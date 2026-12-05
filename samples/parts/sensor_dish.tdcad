@@ -1,0 +1,9 @@
+# Reusable Greeble Sub-Model: Deep-Space Sensor Array
+MAT dish_metal  COLOR #C4CEDB  ROUGH 0.35  METAL 0.65
+MAT dish_frame  COLOR #3D4654  ROUGH 0.50  METAL 0.75
+MAT beacon      COLOR #FF5E36  ROUGH 0.15  METAL 0.0   EMISSIVE 3.0
+
+BOX dish_frame  POS 0 0.15 0   SIZE 0.9 0.3 0.9
+CYL dish_frame  POS 0 0.65 0   RAD 0.14  LEN 0.8  SEG 12
+CYL dish_metal  POS 0 1.05 0   RAD 0.78  LEN 0.12 SEG 18  ROT 18 0 0
+CYL beacon      POS 0 1.38 0.1 RAD 0.08  LEN 0.45 SEG 10  ROT 18 0 0

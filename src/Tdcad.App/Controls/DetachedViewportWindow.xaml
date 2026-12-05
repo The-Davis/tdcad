@@ -1,0 +1,12 @@
+<Window x:Class="Tdcad.App.Controls.DetachedViewportWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ctrl="clr-namespace:Tdcad.App.Controls"
+        Title="TDCAD — Detached Viewport"
+        Width="760" Height="560"
+        WindowStartupLocation="CenterOwner"
+        Background="#14181F">
+    <Grid>
+        <ctrl:ViewportControl x:Name="Viewport"/>
+    </Grid>
+</Window>

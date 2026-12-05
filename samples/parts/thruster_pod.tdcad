@@ -1,0 +1,9 @@
+# Reusable External Sub-Model: Sci-Fi Ion Thruster Pod
+MAT pod_casing   COLOR #586372  ROUGH 0.42  METAL 0.72
+MAT pod_ring     COLOR #2B313B  ROUGH 0.35  METAL 0.85
+MAT ion_core     COLOR #38E0FF  ROUGH 0.12  METAL 0.0   EMISSIVE 3.8
+
+CYL pod_casing   POS 0 0 0      RAD 0.85  LEN 3.2   SEG 20  ROT 90 0 0
+CYL pod_ring     POS 0 0 -1.55  RAD 0.96  LEN 0.45  SEG 20  ROT 90 0 0
+CYL ion_core     POS 0 0 -1.72  RAD 0.68  LEN 0.25  SEG 20  ROT 90 0 0
+BOX pod_ring     POS 0 0.75 0.2 SIZE 0.35 0.6 2.2
