@@ -13,6 +13,8 @@ public sealed class UserSettings
     public bool IsMaximized { get; set; } = true;
     public string? LastFilePath { get; set; }
     public string? LastDirectory { get; set; }
+    public string LastDesignMode { get; set; } = "Starships";
+    public bool ShowReferenceOverlay { get; set; } = false;
 }
 
 /// <summary>

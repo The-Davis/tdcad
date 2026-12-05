@@ -262,6 +262,80 @@ public static class ActionDialogs
         return null;
     }
 
+    public static List<TdcadElement>? ShowTankTreadDialog(Window owner)
+    {
+        var win = CreateBaseDialog(owner, "Tank Tread Assembly Helper", 390, 390);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var lenBox = AddLabeledTextBox(grid, 0, "Track Length (m):", "5.8");
+        var hBox = AddLabeledTextBox(grid, 1, "Track Height (m):", "1.05");
+        var wBox = AddLabeledTextBox(grid, 2, "Track Width (m):", "0.62");
+        var spanBox = AddLabeledTextBox(grid, 3, "Half-Span X (m):", "1.45");
+        var wheelsBox = AddLabeledTextBox(grid, 4, "Road Wheels (2–10):", "5");
+
+        var symCb = new CheckBox { Content = "Generate Symmetric Pair (Left + Right)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(symCb, 5); Grid.SetColumn(symCb, 0); Grid.SetColumnSpan(symCb, 2);
+        grid.Children.Add(symCb);
+
+        var skirtCb = new CheckBox { Content = "Include Armored Side Skirts", IsChecked = true, Margin = new Thickness(0, 4, 0, 6) };
+        Grid.SetRow(skirtCb, 6); Grid.SetColumn(skirtCb, 0); Grid.SetColumnSpan(skirtCb, 2);
+        grid.Children.Add(skirtCb);
+
+        AddOkCancel(grid, 8, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            return Core.Modes.DesignModeHelpers.BuildTankTreadAssembly(
+                trackLength: System.Math.Max(1.5, ParseD(lenBox.Text, 5.8)),
+                trackHeight: System.Math.Max(0.4, ParseD(hBox.Text, 1.05)),
+                trackWidth: System.Math.Max(0.2, ParseD(wBox.Text, 0.62)),
+                halfTrackSpan: System.Math.Max(0.4, ParseD(spanBox.Text, 1.45)),
+                roadWheels: System.Math.Clamp((int)ParseD(wheelsBox.Text, 5), 2, 10),
+                symmetricPair: symCb.IsChecked == true,
+                includeSkirts: skirtCb.IsChecked == true);
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowSweptWingDialog(Window owner, IEnumerable<string> materialNames)
+    {
+        var win = CreateBaseDialog(owner, "Aerospace Swept Wing Pair Helper", 400, 390);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.ToList();
+        if (mats.Count == 0) mats.Add("armor_white");
+
+        var spanBox = AddLabeledTextBox(grid, 0, "Half-Span (m):", "6.5");
+        var rootBox = AddLabeledTextBox(grid, 1, "Root Chord (m):", "4.8");
+        var tipBox = AddLabeledTextBox(grid, 2, "Tip Chord (m):", "1.6");
+        var sweepBox = AddLabeledTextBox(grid, 3, "Sweep Back (m):", "3.2");
+        var dihBox = AddLabeledTextBox(grid, 4, "Dihedral Angle (°):", "4.0");
+        var matCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 4, 0, 4) };
+        AddRowControl(grid, 5, "Wing Material:", matCombo);
+
+        AddOkCancel(grid, 8, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            return Core.Modes.DesignModeHelpers.BuildSweptWingPair(
+                halfSpan: System.Math.Max(1.5, ParseD(spanBox.Text, 6.5)),
+                rootChord: System.Math.Max(0.5, ParseD(rootBox.Text, 4.8)),
+                tipChord: System.Math.Max(0.3, ParseD(tipBox.Text, 1.6)),
+                sweepBack: ParseD(sweepBox.Text, 3.2),
+                dihedralDeg: System.Math.Clamp(ParseD(dihBox.Text, 4.0), -25.0, 35.0),
+                wingMat: matCombo.SelectedItem?.ToString() ?? "armor_white");
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height) => new()
     {
         Owner = owner,

@@ -5,6 +5,7 @@ using System.Windows.Media;
 using OpenTK.Wpf;
 using Tdcad.App.Rendering;
 using Tdcad.Core.Math;
+using Tdcad.Core.Modes;
 using Tdcad.Core.Scene;
 
 namespace Tdcad.App.Controls;
@@ -17,6 +18,8 @@ public partial class ViewportControl : UserControl
     public Func<ClipPlaneSettings?>? ClipPlaneProvider { get; set; }
     public Func<FacePickHit?>? WorkplaneProvider { get; set; }
     public Func<bool>? ShowGridProvider { get; set; }
+    public Func<DesignModeProfile?>? ModeProfileProvider { get; set; }
+    public Func<ReferenceOverlayData?>? ReferenceOverlayProvider { get; set; }
 
     public event Action<ViewportControl>? Activated;
     public event Action<ViewportControl, FacePickHit?, bool, bool>? ElementPicked;
@@ -166,7 +169,10 @@ public partial class ViewportControl : UserControl
             h,
             clip,
             WorkplaneProvider?.Invoke(),
-            ShowGridProvider?.Invoke() ?? true);
+            ShowGridProvider?.Invoke() ?? true,
+            transparentBackground: false,
+            modeProfile: ModeProfileProvider?.Invoke(),
+            referenceOverlay: ReferenceOverlayProvider?.Invoke());
         LastGlError = OpenTK.Graphics.OpenGL4.GL.GetError().ToString();
     }
 

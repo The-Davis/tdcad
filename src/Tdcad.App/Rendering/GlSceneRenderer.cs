@@ -5,6 +5,7 @@ using OpenTK.Graphics.OpenGL4;
 using GlPixelFormat = OpenTK.Graphics.OpenGL4.PixelFormat;
 using Tdcad.Core.Document;
 using Tdcad.Core.Math;
+using Tdcad.Core.Modes;
 using Tdcad.Core.Scene;
 
 namespace Tdcad.App.Rendering;
@@ -192,7 +193,9 @@ public sealed class GlSceneRenderer : IDisposable
         ClipPlaneSettings? clipPlane,
         FacePickHit? activeWorkplane,
         bool showGrid = true,
-        bool transparentBackground = false)
+        bool transparentBackground = false,
+        DesignModeProfile? modeProfile = null,
+        ReferenceOverlayData? referenceOverlay = null)
     {
         if (pixelWidth <= 0 || pixelHeight <= 0) return;
         EnsureInitialized();
@@ -223,7 +226,7 @@ public sealed class GlSceneRenderer : IDisposable
         camera.GetCameraVectors(out var eye, out _, out _, out _);
 
         if (showGrid && (camera.DisplayMode != DisplayMode.CoolRender || camera.CoolStyle == CoolRenderStyle.Blueprint))
-            DrawReferenceGrid(vpArr, camera);
+            DrawReferenceGrid(vpArr, camera, modeProfile);
 
         if (activeWorkplane is not null && camera.DisplayMode != DisplayMode.CoolRender)
             DrawWorkplaneGizmo(vpArr, activeWorkplane);
@@ -235,6 +238,9 @@ public sealed class GlSceneRenderer : IDisposable
 
             DrawLinesAndMarkers(data, vpArr, camera);
         }
+
+        if (referenceOverlay is not null && camera.DisplayMode != DisplayMode.CoolRender)
+            DrawReferenceOverlay(vpArr, eye, referenceOverlay);
 
         GL.BindVertexArray(0);
         GL.UseProgram(0);
@@ -457,11 +463,12 @@ public sealed class GlSceneRenderer : IDisposable
         GL.LineWidth(1.0f);
     }
 
-    private void DrawReferenceGrid(float[] vpArr, ViewportCamera camera)
+    private void DrawReferenceGrid(float[] vpArr, ViewportCamera camera, DesignModeProfile? modeProfile)
     {
         var verts = new List<float>();
-        int half = 20;
-        double step = 1.0;
+        int half = modeProfile?.GridHalfCount ?? 20;
+        double step = modeProfile?.GridSpacing ?? 1.0;
+        int majorEvery = modeProfile?.GridMajorEvery ?? 5;
 
         int plane = camera.Preset switch
         {
@@ -473,7 +480,7 @@ public sealed class GlSceneRenderer : IDisposable
         for (int i = -half; i <= half; i++)
         {
             if (i == 0) continue;
-            bool major = i % 5 == 0;
+            bool major = i % majorEvery == 0;
             float c = major ? 0.30f : 0.21f;
             float a = major ? 0.50f : 0.28f;
             double d = i * step;
@@ -520,6 +527,94 @@ public sealed class GlSceneRenderer : IDisposable
         GL.LineWidth(1.0f);
         GL.BufferData(BufferTarget.ArrayBuffer, arr.Length * sizeof(float), arr, BufferUsageHint.StreamDraw);
         GL.DrawArrays(PrimitiveType.Lines, 0, arr.Length / 7);
+    }
+
+    private void DrawReferenceOverlay(float[] vpArr, Vec3 eye, ReferenceOverlayData overlay)
+    {
+        // 1. Translucent ghost boxes (e.g., 1.8m human mannequin / seated pilot / mech torso)
+        if (overlay.GhostBoxes.Count > 0)
+        {
+            GL.UseProgram(_surfaceProgram);
+            GL.UniformMatrix4(GL.GetUniformLocation(_surfaceProgram, "uVP"), 1, false, vpArr);
+            GL.Uniform3(GL.GetUniformLocation(_surfaceProgram, "uEye"), (float)eye.X, (float)eye.Y, (float)eye.Z);
+            GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uRenderMode"), 0);
+            GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uClipEnabled"), 0);
+            GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uHasTex"), 0);
+            GL.Uniform2(GL.GetUniformLocation(_surfaceProgram, "uTile"), 1f, 1f);
+            GL.Uniform3(GL.GetUniformLocation(_surfaceProgram, "uPbr"), 0.4f, 0.1f, 0.35f);
+            GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uSelected"), 0);
+
+            GL.ActiveTexture(TextureUnit.Texture0);
+            GL.BindTexture(TextureTarget.Texture2D, _textures.WhiteTexture);
+            GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uTex"), 0);
+
+            GL.DepthMask(false);
+            GL.BindVertexArray(_triVao);
+            GL.BindBuffer(BufferTarget.ArrayBuffer, _triVbo);
+
+            foreach (var box in overlay.GhostBoxes)
+            {
+                GL.Uniform4(GL.GetUniformLocation(_surfaceProgram, "uColor"), box.R, box.G, box.B, box.A);
+                float[] verts = BuildOverlayBoxTriangles(box);
+                GL.BufferData(BufferTarget.ArrayBuffer, verts.Length * sizeof(float), verts, BufferUsageHint.StreamDraw);
+                GL.DrawArrays(PrimitiveType.Triangles, 0, verts.Length / 8);
+            }
+            GL.DepthMask(true);
+        }
+
+        // 2. Crisp holographic guide lines (skeleton, envelopes, sweep lines, deck rails)
+        if (overlay.Lines.Count > 0)
+        {
+            var lineVerts = new List<float>(overlay.Lines.Count * 14);
+            foreach (var ln in overlay.Lines)
+            {
+                AddLineVert(lineVerts, ln.P0, ln.R, ln.G, ln.B, ln.A);
+                AddLineVert(lineVerts, ln.P1, ln.R, ln.G, ln.B, ln.A);
+            }
+            GL.UseProgram(_lineProgram);
+            GL.UniformMatrix4(GL.GetUniformLocation(_lineProgram, "uVP"), 1, false, vpArr);
+            GL.BindVertexArray(_lineVao);
+            GL.BindBuffer(BufferTarget.ArrayBuffer, _lineVbo);
+            float[] arr = lineVerts.ToArray();
+            GL.LineWidth(1.5f);
+            GL.BufferData(BufferTarget.ArrayBuffer, arr.Length * sizeof(float), arr, BufferUsageHint.StreamDraw);
+            GL.DrawArrays(PrimitiveType.Lines, 0, arr.Length / 7);
+            GL.LineWidth(1.0f);
+        }
+    }
+
+    private static float[] BuildOverlayBoxTriangles(OverlayBox box)
+    {
+        Mat4 m = Mat4.FromTRS(box.Center, box.RotationDeg, Vec3.One);
+        double hx = box.Size.X * 0.5, hy = box.Size.Y * 0.5, hz = box.Size.Z * 0.5;
+        Vec3[] v =
+        [
+            m.TransformPoint(new Vec3(-hx, -hy,  hz)),
+            m.TransformPoint(new Vec3( hx, -hy,  hz)),
+            m.TransformPoint(new Vec3( hx,  hy,  hz)),
+            m.TransformPoint(new Vec3(-hx,  hy,  hz)),
+            m.TransformPoint(new Vec3(-hx, -hy, -hz)),
+            m.TransformPoint(new Vec3( hx, -hy, -hz)),
+            m.TransformPoint(new Vec3( hx,  hy, -hz)),
+            m.TransformPoint(new Vec3(-hx,  hy, -hz)),
+        ];
+        int[,] faces = { {0,1,2,3}, {5,4,7,6}, {1,5,6,2}, {4,0,3,7}, {3,2,6,7}, {4,5,1,0} };
+        var list = new List<float>(36 * 8);
+        for (int f = 0; f < 6; f++)
+        {
+            Vec3 a = v[faces[f, 0]], b = v[faces[f, 1]], c = v[faces[f, 2]], d = v[faces[f, 3]];
+            Vec3 n = Vec3.Cross(b - a, c - a).Normalized();
+            EmitV(a, n); EmitV(b, n); EmitV(c, n);
+            EmitV(a, n); EmitV(c, n); EmitV(d, n);
+        }
+        return list.ToArray();
+
+        void EmitV(Vec3 p, Vec3 n)
+        {
+            list.Add((float)p.X); list.Add((float)p.Y); list.Add((float)p.Z);
+            list.Add((float)n.X); list.Add((float)n.Y); list.Add((float)n.Z);
+            list.Add(0f); list.Add(0f);
+        }
     }
 
     private void DrawWorkplaneGizmo(float[] vpArr, FacePickHit hit)

@@ -15,6 +15,8 @@ public sealed class NudgeSettings
     public double StepZ { get; set; } = 0.5;
     public double RotationStepDeg { get; set; } = 15.0;
 
+    public NudgePreset[] ActivePresets { get; private set; } = DefaultPresets;
+
     public static readonly NudgePreset[] DefaultPresets =
     [
         new("Coarse (F9)", 1.0, 1.0, 1.0, 45.0),
@@ -23,10 +25,17 @@ public sealed class NudgeSettings
         new("Micro (F12)", 0.01, 0.01, 0.01, 1.0)
     ];
 
+    public void SetPresets(NudgePreset[] presets, int selectIndex = 1)
+    {
+        if (presets.Length > 0)
+            ActivePresets = presets;
+        ApplyPreset(System.Math.Clamp(selectIndex, 0, ActivePresets.Length - 1));
+    }
+
     public void ApplyPreset(int index)
     {
-        if (index < 0 || index >= DefaultPresets.Length) return;
-        var p = DefaultPresets[index];
+        if (index < 0 || index >= ActivePresets.Length) return;
+        var p = ActivePresets[index];
         StepX = p.StepX;
         StepY = p.StepY;
         StepZ = p.StepZ;
@@ -195,6 +204,70 @@ public static class TransformService
             if (docLine?.Element is not GeometryElement geom) continue;
             var rotated = Rotate(geom, deltaEulerDeg);
             lines[ln - 1] = FormatPreservingIndentAndComment(lines[ln - 1], rotated);
+        }
+        return string.Join(Environment.NewLine, lines);
+    }
+
+    public static TdcadElement MirrorX(TdcadElement element)
+    {
+        var clone = element.Clone();
+        static Vec3 Flip(Vec3 v) => new(-v.X, v.Y, v.Z);
+        static Vec3 FlipRot(Vec3 r) => new(r.X, -r.Y, -r.Z);
+
+        switch (clone)
+        {
+            case PtElement pt:
+                pt.Name = pt.Name.EndsWith("_L") ? pt.Name[..^2] + "_R" : pt.Name + "_mir";
+                pt.Position = Flip(pt.Position);
+                break;
+            case LineElement ln:
+                ln.P1 = Flip(ln.P1);
+                ln.P2 = Flip(ln.P2);
+                break;
+            case TriElement tri:
+                // Flip X and reverse winding so outward face normal stays consistent
+                (tri.P1, tri.P2, tri.P3) = (Flip(tri.P1), Flip(tri.P3), Flip(tri.P2));
+                if (tri.HasExplicitUv) (tri.Uv2, tri.Uv3) = (tri.Uv3, tri.Uv2);
+                break;
+            case QuadElement q:
+                (q.P1, q.P2, q.P3, q.P4) = (Flip(q.P1), Flip(q.P4), Flip(q.P3), Flip(q.P2));
+                if (q.HasExplicitUv) (q.Uv2, q.Uv4) = (q.Uv4, q.Uv2);
+                break;
+            case BoxElement b:
+                b.Position = Flip(b.Position);
+                b.RotationDeg = NormalizeEuler(FlipRot(b.RotationDeg));
+                break;
+            case WedgeElement w:
+                w.Position = Flip(w.Position);
+                w.RotationDeg = NormalizeEuler(FlipRot(w.RotationDeg));
+                break;
+            case CylElement c:
+                c.Position = Flip(c.Position);
+                c.RotationDeg = NormalizeEuler(FlipRot(c.RotationDeg));
+                break;
+            case RefElement r:
+                r.Position = Flip(r.Position);
+                r.RotationDeg = NormalizeEuler(FlipRot(r.RotationDeg));
+                break;
+            case GreebleElement g:
+                g.Position = Flip(g.Position);
+                g.RotationDeg = NormalizeEuler(FlipRot(g.RotationDeg));
+                break;
+        }
+        return clone;
+    }
+
+    public static string MirrorLinesX(string source, TdcadDocument doc, IEnumerable<int> lineNumbers)
+    {
+        var lines = source.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n').ToList();
+        var sorted = lineNumbers.Distinct().OrderByDescending(x => x).ToList();
+        foreach (int ln in sorted)
+        {
+            var docLine = doc.GetLine(ln);
+            if (docLine?.Element is not GeometryElement geom) continue;
+            var mirrored = MirrorX(geom);
+            string formatted = FormatPreservingIndentAndComment(lines[ln - 1], mirrored);
+            lines.Insert(ln, formatted);
         }
         return string.Join(Environment.NewLine, lines);
     }
