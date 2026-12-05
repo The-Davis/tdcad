@@ -195,7 +195,8 @@ public sealed class GlSceneRenderer : IDisposable
         bool showGrid = true,
         bool transparentBackground = false,
         DesignModeProfile? modeProfile = null,
-        ReferenceOverlayData? referenceOverlay = null)
+        ReferenceOverlayData? referenceOverlay = null,
+        bool showSelection = true)
     {
         if (pixelWidth <= 0 || pixelHeight <= 0) return;
         EnsureInitialized();
@@ -234,9 +235,9 @@ public sealed class GlSceneRenderer : IDisposable
         if (data is not null)
         {
             if (camera.DisplayMode != DisplayMode.Wireframe)
-                DrawTriangleBatches(data, vpArr, eye, camera, clipPlane);
+                DrawTriangleBatches(data, vpArr, eye, camera, clipPlane, showSelection);
 
-            DrawLinesAndMarkers(data, vpArr, camera);
+            DrawLinesAndMarkers(data, vpArr, camera, showSelection);
         }
 
         if (referenceOverlay is not null && camera.DisplayMode != DisplayMode.CoolRender)
@@ -276,7 +277,7 @@ public sealed class GlSceneRenderer : IDisposable
             GL.RenderbufferStorage(RenderbufferTarget.Renderbuffer, RenderbufferStorage.Depth24Stencil8, width, height);
             GL.FramebufferRenderbuffer(FramebufferTarget.Framebuffer, FramebufferAttachment.DepthStencilAttachment, RenderbufferTarget.Renderbuffer, depthRbo);
 
-            RenderViewport(data, camera, width, height, clipPlane, null, showGrid: false, transparentBackground: transparentBackground);
+            RenderViewport(data, camera, width, height, clipPlane, null, showGrid: false, transparentBackground: transparentBackground, showSelection: false);
             GL.Finish();
 
             byte[] rgba = new byte[width * height * 4];
@@ -328,7 +329,7 @@ public sealed class GlSceneRenderer : IDisposable
         GL.Enable(EnableCap.DepthTest);
     }
 
-    private void DrawTriangleBatches(SceneRenderData data, float[] vpArr, Vec3 eye, ViewportCamera camera, ClipPlaneSettings? clip)
+    private void DrawTriangleBatches(SceneRenderData data, float[] vpArr, Vec3 eye, ViewportCamera camera, ClipPlaneSettings? clip, bool showSelection)
     {
         GL.UseProgram(_surfaceProgram);
         GL.UniformMatrix4(GL.GetUniformLocation(_surfaceProgram, "uVP"), 1, false, vpArr);
@@ -373,14 +374,14 @@ public sealed class GlSceneRenderer : IDisposable
         bool forceXRay = camera.DisplayMode == DisplayMode.CutawayXRay;
         GL.DepthMask(!forceXRay);
         foreach (var b in data.OpaqueBatches)
-            DrawSingleBatch(b, data.BaseDir, forceXRay ? 0.28f : b.Alpha);
+            DrawSingleBatch(b, data.BaseDir, forceXRay ? 0.28f : b.Alpha, showSelection);
 
         if (data.TransparentBatches.Count > 0)
         {
             GL.DepthMask(false);
             var sorted = data.TransparentBatches.OrderByDescending(b => (b.Centroid - eye).LengthSquared);
             foreach (var b in sorted)
-                DrawSingleBatch(b, data.BaseDir, forceXRay ? System.Math.Min(0.22f, b.Alpha) : b.Alpha);
+                DrawSingleBatch(b, data.BaseDir, forceXRay ? System.Math.Min(0.22f, b.Alpha) : b.Alpha, showSelection);
             GL.DepthMask(true);
         }
         else if (forceXRay)
@@ -391,7 +392,7 @@ public sealed class GlSceneRenderer : IDisposable
         if (offset) GL.Disable(EnableCap.PolygonOffsetFill);
     }
 
-    private void DrawSingleBatch(SceneRenderData.TriBatch batch, string? baseDir, float effectiveAlpha)
+    private void DrawSingleBatch(SceneRenderData.TriBatch batch, string? baseDir, float effectiveAlpha, bool showSelection)
     {
         if (batch.Vertices.Length == 0) return;
 
@@ -407,13 +408,13 @@ public sealed class GlSceneRenderer : IDisposable
             batch.Material.Color.R, batch.Material.Color.G, batch.Material.Color.B, effectiveAlpha);
         GL.Uniform3(GL.GetUniformLocation(_surfaceProgram, "uPbr"),
             batch.Material.Roughness, batch.Material.Metallic, batch.Material.Emissive);
-        GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uSelected"), batch.Selected ? 1 : 0);
+        GL.Uniform1(GL.GetUniformLocation(_surfaceProgram, "uSelected"), (showSelection && batch.Selected) ? 1 : 0);
 
         GL.BufferData(BufferTarget.ArrayBuffer, batch.Vertices.Length * sizeof(float), batch.Vertices, BufferUsageHint.StreamDraw);
         GL.DrawArrays(PrimitiveType.Triangles, 0, batch.Vertices.Length / 8);
     }
 
-    private void DrawLinesAndMarkers(SceneRenderData data, float[] vpArr, ViewportCamera camera)
+    private void DrawLinesAndMarkers(SceneRenderData data, float[] vpArr, ViewportCamera camera, bool showSelection)
     {
         GL.UseProgram(_lineProgram);
         GL.UniformMatrix4(GL.GetUniformLocation(_lineProgram, "uVP"), 1, false, vpArr);
@@ -445,7 +446,7 @@ public sealed class GlSceneRenderer : IDisposable
             GL.DrawArrays(PrimitiveType.Lines, 0, toDraw.Length / 7);
         }
 
-        if (data.SelectedLineVerts.Length > 0 && camera.DisplayMode != DisplayMode.CoolRender)
+        if (showSelection && data.SelectedLineVerts.Length > 0)
         {
             GL.Disable(EnableCap.DepthTest);
             GL.LineWidth(2.2f);
@@ -890,8 +891,8 @@ public sealed class GlSceneRenderer : IDisposable
                 if (emissive > 0.05) finalRgb += baseColor * min(emissive * 0.35, 0.9);
             }
 
-            if (uSelected == 1 && uRenderMode < 2) {
-                finalRgb = mix(finalRgb, vec3(1.0, 0.65, 0.15), 0.28);
+            if (uSelected == 1) {
+                finalRgb = mix(finalRgb, vec3(1.0, 0.65, 0.15), (uRenderMode < 2) ? 0.30 : 0.22);
             }
 
             FragColor = vec4(finalRgb, alpha);

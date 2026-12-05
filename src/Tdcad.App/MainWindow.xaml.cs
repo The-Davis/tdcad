@@ -59,7 +59,10 @@ public partial class MainWindow : Window
         SourceInitialized += (_, _) => UserSettingsService.ApplyWindowState(this, _settings);
 
         CodeEditor.SyntaxHighlighting = TdcadSyntaxHighlighting.Create();
+        CodeEditor.Options.HighlightCurrentLine = true;
         CodeEditor.TextArea.Caret.PositionChanged += Caret_PositionChanged;
+        CodeEditor.TextArea.SelectionChanged += Editor_SelectionChanged;
+        CodeEditor.PreviewMouseLeftButtonUp += CodeEditor_PreviewMouseLeftButtonUp;
 
         _viewports = [VpTopLeft, VpTopRight, VpBotLeft, VpBotRight];
         _activeViewport = VpBotRight;
@@ -365,18 +368,83 @@ public partial class MainWindow : Window
         _suppressEditorSync = false;
     }
 
-    private void Caret_PositionChanged(object? sender, EventArgs e)
+    private void Caret_PositionChanged(object? sender, EventArgs e) => SyncSelectionFromEditor();
+
+    private void Editor_SelectionChanged(object? sender, EventArgs e) => SyncSelectionFromEditor();
+
+    private void CodeEditor_PreviewMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
     {
-        if (_suppressEditorSync || !CodeEditor.TextArea.IsKeyboardFocusWithin) return;
-        int lineNum = CodeEditor.TextArea.Caret.Line;
-        var docLine = _document.GetLine(lineNum);
-        if (docLine?.Element is GeometryElement && docLine.SubmodelScope is null)
+        // Run after AvalonEdit finishes placing the caret on the clicked line
+        Dispatcher.BeginInvoke(SyncSelectionFromEditor, DispatcherPriority.Input);
+    }
+
+    private void SyncSelectionFromEditor()
+    {
+        if (_suppressEditorSync || CodeEditor.Document is null) return;
+
+        int startLine;
+        int endLine;
+        if (CodeEditor.SelectionLength > 0)
+        {
+            startLine = CodeEditor.Document.GetLineByOffset(CodeEditor.SelectionStart).LineNumber;
+            endLine = CodeEditor.Document.GetLineByOffset(CodeEditor.SelectionStart + CodeEditor.SelectionLength).LineNumber;
+        }
+        else
+        {
+            startLine = endLine = CodeEditor.TextArea.Caret.Line;
+        }
+
+        var nextSelection = new HashSet<int>();
+        for (int ln = startLine; ln <= endLine; ln++)
+        {
+            var docLine = _document.GetLine(ln);
+            if (docLine is null) continue;
+
+            if (docLine.Element is GeometryElement && docLine.SubmodelScope is null)
+            {
+                nextSelection.Add(ln);
+            }
+            else if (docLine.SubmodelScope is string smScope)
+            {
+                AddSubmodelRefLines(smScope, nextSelection);
+            }
+            else if (docLine.Element is SubmodelBegin smBegin)
+            {
+                AddSubmodelRefLines(smBegin.Name, nextSelection);
+            }
+            else if (docLine.Element is MaterialDef matDef)
+            {
+                foreach (var gl in _document.GetMainGeometryLines())
+                {
+                    if (gl.Element is GeometryElement g &&
+                        (g.Material.Equals(matDef.Name, StringComparison.OrdinalIgnoreCase) ||
+                         (g is RefElement r && string.Equals(r.MaterialOverride, matDef.Name, StringComparison.OrdinalIgnoreCase))))
+                    {
+                        nextSelection.Add(gl.LineNumber);
+                    }
+                }
+            }
+        }
+
+        if (!_selectedLines.SetEquals(nextSelection))
         {
             _selectedLines.Clear();
-            _selectedLines.Add(lineNum);
+            foreach (int ln in nextSelection) _selectedLines.Add(ln);
             RebuildSelectionRenderData();
             UpdateSelectionStatus();
             RedrawAllViewports();
+        }
+    }
+
+    private void AddSubmodelRefLines(string submodelName, HashSet<int> target)
+    {
+        foreach (var gl in _document.GetMainGeometryLines())
+        {
+            if (gl.Element is RefElement r && r.IsInlineSubmodel &&
+                r.InlineSubmodelName.Equals(submodelName, StringComparison.OrdinalIgnoreCase))
+            {
+                target.Add(gl.LineNumber);
+            }
         }
     }
 
@@ -852,7 +920,15 @@ public partial class MainWindow : Window
 
     private void AppendElementLines(IEnumerable<TdcadElement> elements, string status)
     {
-        var newLines = elements.Select(el => TdcadSerializer.SerializeElement(el)).ToList();
+        var newLines = new List<string>();
+        bool insideSubmodel = false;
+        foreach (var el in elements)
+        {
+            if (el is SubmodelEnd) insideSubmodel = false;
+            string indent = insideSubmodel ? "  " : "";
+            newLines.Add(TdcadSerializer.SerializeElement(el, null, indent));
+            if (el is SubmodelBegin) insideSubmodel = true;
+        }
         if (newLines.Count == 0) return;
 
         string sep = CodeEditor.Text.EndsWith('\n') || string.IsNullOrEmpty(CodeEditor.Text) ? "" : Environment.NewLine;
@@ -1389,25 +1465,72 @@ public partial class MainWindow : Window
 
             case DesignMode.Aircraft:
                 AddToolButton(
-                    "Swept Wing Pair Generator...",
-                    "Parametric half-span, root/tip chord, sweep back, and dihedral angle for symmetric L+R wings.",
+                    "Fuselage Generator (Cross-Section Loft & Mounts)...",
+                    "Root aircraft builder: stealth/elliptical/octagonal/box loft + nose cone + bolt-on PT sockets.",
                     () =>
                     {
-                        var els = ActionDialogs.ShowSweptWingDialog(this, _document.Materials.Keys.OrderBy(x => x));
-                        if (els is not null) AppendElementLines(els, $"Inserted parametric swept wing pair ({els.Count} quads).");
+                        var dlg = new FuselageGeneratorDialog(this, _document.Materials.Keys);
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted {dlg.CurrentSpec.CrossSection} fuselage ({dlg.Result.GeometryElements.Count} panels + {dlg.Result.MountPoints.Count} bolt-on mounts).");
+                            FrameAllViewports();
+                        }
                     });
                 AddToolButton(
-                    "Insert Aerospace Fighter Fuselage & Canopy",
-                    "Adds sleek nose wedge, transparent bubble canopy, dorsal spine, and pitot/pylon anchors.",
-                    () => AppendElementLines(DesignModeHelpers.BuildFighterFuselage(), "Inserted aerospace fighter fuselage & canopy."));
+                    "Bolt On Cockpit Canopy",
+                    "Auto-snaps a transparent bubble canopy & frame onto the fuselage's mount_cockpit socket.",
+                    () =>
+                    {
+                        bool snapped = AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var mount);
+                        AppendElementLines(
+                            DesignModeHelpers.BuildBoltOnCockpit(snapped ? mount : null),
+                            snapped ? "Bolted cockpit canopy onto fuselage mount_cockpit." : "Inserted cockpit canopy at default position.");
+                    });
                 AddToolButton(
-                    "Insert Canted Twin Tail Fins (L+R)",
-                    "Drops symmetric 20-degree outward-canted vertical stabilizers with accent wingtips.",
-                    () => AppendElementLines(DesignModeHelpers.BuildTwinTailFins(), "Inserted canted twin tail fins."));
+                    "Bolt On Swept Wing Pair...",
+                    "Parametric wings (span, chord, sweep, dihedral) auto-snapped to fuselage mount_wing_L/R.",
+                    () =>
+                    {
+                        bool snapped = AircraftHardpoints.TryGet(_document, AircraftHardpoints.WingRight, out var wingMount);
+                        var els = ActionDialogs.ShowSweptWingDialog(this, _document.Materials.Keys.OrderBy(x => x), snapped ? wingMount : null);
+                        if (els is not null)
+                            AppendElementLines(els, snapped ? $"Bolted swept wing pair onto fuselage mount_wing_L/R ({els.Count} quads)." : $"Inserted swept wing pair ({els.Count} quads).");
+                    });
                 AddToolButton(
-                    "Insert Twin Afterburner Nacelles (L+R)",
-                    "Adds symmetric rear jet/aerospace engine nacelles with glowing exhaust cores.",
-                    () => AppendElementLines(DesignModeHelpers.BuildAfterburnerNacellePair(), "Inserted twin afterburner nacelles."));
+                    "Bolt On Canted Twin Tail Fins (L+R)",
+                    "Auto-snaps symmetric 20-degree canted vertical stabilizers onto fuselage mount_tail_L/R.",
+                    () =>
+                    {
+                        bool snapped = AircraftHardpoints.TryGet(_document, AircraftHardpoints.TailRight, out var tailMount);
+                        AppendElementLines(
+                            DesignModeHelpers.BuildTwinTailFins(rightTailMount: snapped ? tailMount : null),
+                            snapped ? "Bolted twin tail fins onto fuselage mount_tail_L/R." : "Inserted twin tail fins at default position.");
+                    });
+                AddToolButton(
+                    "Bolt On Twin Afterburner Nacelles (L+R)",
+                    "Auto-snaps twin rear jet/aerospace engine nacelles onto fuselage mount_engine_L/R.",
+                    () =>
+                    {
+                        bool snapped = AircraftHardpoints.TryGet(_document, AircraftHardpoints.EngineRight, out var engMount);
+                        AppendElementLines(
+                            DesignModeHelpers.BuildAfterburnerNacellePair(rightEngineMount: snapped ? engMount : null),
+                            snapped ? "Bolted twin afterburner nacelles onto fuselage mount_engine_L/R." : "Inserted twin afterburner nacelles at default position.");
+                    });
+                AddToolButton(
+                    "Bolt On Tricycle Landing Gear (Toggleable Layer)",
+                    "Drops nose + main gear struts from mount_gear_* to ground Y=0 on layer 'landing_gear'.",
+                    () =>
+                    {
+                        var mounts = AircraftHardpoints.FindMounts(_document);
+                        Vec3? nose = mounts.TryGetValue(AircraftHardpoints.GearNose, out var n) ? n : null;
+                        Vec3? ml = mounts.TryGetValue(AircraftHardpoints.GearMainLeft, out var l) ? l : null;
+                        Vec3? mr = mounts.TryGetValue(AircraftHardpoints.GearMainRight, out var r) ? r : null;
+                        AppendElementLines(
+                            DesignModeHelpers.BuildBoltOnLandingGear(nose, ml, mr),
+                            nose.HasValue ? "Bolted tricycle landing gear onto fuselage belly mounts (layer 'landing_gear')." : "Inserted tricycle landing gear on layer 'landing_gear'.");
+                    });
                 break;
 
             case DesignMode.Starships:

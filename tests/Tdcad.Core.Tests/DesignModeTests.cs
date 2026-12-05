@@ -88,4 +88,74 @@ public class DesignModeTests
         Assert.Equal(-1.0, quads[1].P1.X, 4);
         Assert.Equal(-3.0, quads[1].P3.X, 4);
     }
+
+    [Theory]
+    [InlineData(FuselageArchetype.AirSuperiority)]
+    [InlineData(FuselageArchetype.Interceptor)]
+    [InlineData(FuselageArchetype.SpaceViper)]
+    [InlineData(FuselageArchetype.HeavyGunship)]
+    public void FuselageBuilder_AllArchetypesLoftCleanlyWithExpectedDimensionsAndMounts(FuselageArchetype archetype)
+    {
+        var spec = FuselageSpec.FromArchetype(archetype);
+        var built = AircraftFuselageBuilder.Build(spec);
+
+        Assert.Equal(7, built.Stations.Count);
+        Assert.NotEmpty(built.GeometryElements);
+        Assert.True(built.MountPoints.Count >= 10);
+
+        string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(text);
+        Assert.Empty(doc.Diagnostics);
+
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.Triangles.Count >= 40);
+        Assert.Equal(spec.Length, scene.TotalBounds.Size.Z, 1);
+        Assert.Equal(spec.MaxWidth, scene.TotalBounds.Size.X, 1);
+
+        var mounts = AircraftHardpoints.FindMounts(doc);
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.Cockpit));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.WingLeft));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.WingRight));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.TailLeft));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.EngineRight));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.GearNose));
+    }
+
+    [Fact]
+    public void FuselageBuilder_SubmodelPackagingAndFullBoltOnAssemblyWorksEndToEnd()
+    {
+        var spec = FuselageSpec.FromArchetype(FuselageArchetype.AirSuperiority);
+        spec.PackageAsSubmodel = true;
+        var built = AircraftFuselageBuilder.Build(spec);
+
+        string fuselageText = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(fuselageText);
+        Assert.Empty(doc.Diagnostics);
+        Assert.Single(doc.Submodels);
+
+        var mounts = AircraftHardpoints.FindMounts(doc);
+        var cockpit = DesignModeHelpers.BuildBoltOnCockpit(mounts[AircraftHardpoints.Cockpit]);
+        var wings = DesignModeHelpers.BuildSweptWingPair(
+            rootX: System.Math.Abs(mounts[AircraftHardpoints.WingRight].X),
+            rootY: mounts[AircraftHardpoints.WingRight].Y,
+            rootLeadZ: mounts[AircraftHardpoints.WingRight].Z + 2.0);
+        var tails = DesignModeHelpers.BuildTwinTailFins(rightTailMount: mounts[AircraftHardpoints.TailRight]);
+        var engines = DesignModeHelpers.BuildAfterburnerNacellePair(rightEngineMount: mounts[AircraftHardpoints.EngineRight]);
+        var gear = DesignModeHelpers.BuildBoltOnLandingGear(
+            mounts[AircraftHardpoints.GearNose],
+            mounts[AircraftHardpoints.GearMainLeft],
+            mounts[AircraftHardpoints.GearMainRight]);
+
+        var allBoltOns = cockpit.Concat(wings).Concat(tails).Concat(engines).Concat(gear);
+        string fullText = fuselageText + Environment.NewLine +
+            string.Join(Environment.NewLine, allBoltOns.Select(e => TdcadSerializer.SerializeElement(e)));
+
+        var fullDoc = TdcadParser.Parse(fullText);
+        Assert.Empty(fullDoc.Diagnostics);
+
+        var fullScene = SceneBuilder.Build(fullDoc);
+        Assert.True(fullScene.Triangles.Count > 200);
+        // Landing gear should reach cleanly to ground Y = 0
+        Assert.InRange(fullScene.TotalBounds.Min.Y, -0.05, 0.05);
+    }
 }

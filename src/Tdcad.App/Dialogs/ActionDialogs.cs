@@ -301,11 +301,11 @@ public static class ActionDialogs
         return null;
     }
 
-    public static List<TdcadElement>? ShowSweptWingDialog(Window owner, IEnumerable<string> materialNames)
+    public static List<TdcadElement>? ShowSweptWingDialog(Window owner, IEnumerable<string> materialNames, Vec3? rightWingMount = null)
     {
-        var win = CreateBaseDialog(owner, "Aerospace Swept Wing Pair Helper", 400, 390);
+        var win = CreateBaseDialog(owner, "Aerospace Swept Wing Pair Helper", 420, 415);
         var grid = new Grid { Margin = new Thickness(14) };
-        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
         grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
 
@@ -320,17 +320,37 @@ public static class ActionDialogs
         var matCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 4, 0, 4) };
         AddRowControl(grid, 5, "Wing Material:", matCombo);
 
-        AddOkCancel(grid, 8, win);
+        var snapNote = new TextBlock
+        {
+            Text = rightWingMount.HasValue
+                ? $"✓ Auto-bolting wing roots to fuselage mount_wing_L/R at X=±{System.Math.Abs(rightWingMount.Value.X):0.##}, Y={rightWingMount.Value.Y:0.##}"
+                : "Tip: Generate a fuselage with Wing Mounts to auto-snap wing roots.",
+            FontSize = 11,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 6, 0, 4)
+        };
+        Grid.SetRow(snapNote, 6); Grid.SetColumn(snapNote, 0); Grid.SetColumnSpan(snapNote, 2);
+        grid.Children.Add(snapNote);
+
+        AddOkCancel(grid, 9, win);
         win.Content = grid;
 
         if (win.ShowDialog() == true)
         {
+            double rootChord = System.Math.Max(0.5, ParseD(rootBox.Text, 4.8));
+            double rootX = rightWingMount.HasValue ? System.Math.Abs(rightWingMount.Value.X) : 1.15;
+            double rootY = rightWingMount.HasValue ? rightWingMount.Value.Y : 1.45;
+            double rootLeadZ = rightWingMount.HasValue ? rightWingMount.Value.Z + rootChord * 0.45 : 1.8;
+
             return Core.Modes.DesignModeHelpers.BuildSweptWingPair(
-                halfSpan: System.Math.Max(1.5, ParseD(spanBox.Text, 6.5)),
-                rootChord: System.Math.Max(0.5, ParseD(rootBox.Text, 4.8)),
+                halfSpan: System.Math.Max(rootX + 1.0, ParseD(spanBox.Text, 6.5)),
+                rootChord: rootChord,
                 tipChord: System.Math.Max(0.3, ParseD(tipBox.Text, 1.6)),
                 sweepBack: ParseD(sweepBox.Text, 3.2),
                 dihedralDeg: System.Math.Clamp(ParseD(dihBox.Text, 4.0), -25.0, 35.0),
+                rootX: rootX,
+                rootY: rootY,
+                rootLeadZ: rootLeadZ,
                 wingMat: matCombo.SelectedItem?.ToString() ?? "armor_white");
         }
         return null;
