@@ -37,6 +37,7 @@ public partial class MainWindow : Window
     private DesignModeProfile _activeProfile = DesignModeCatalog.Get(DesignMode.Starships);
     private ReferenceOverlayData _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Starships);
     private bool _showReferenceOverlay;
+    private bool _liveSymmetryX;
 
     private readonly ViewportControl[] _viewports;
     private readonly List<DetachedViewportWindow> _detachedWindows = [];
@@ -59,7 +60,10 @@ public partial class MainWindow : Window
         SourceInitialized += (_, _) => UserSettingsService.ApplyWindowState(this, _settings);
 
         CodeEditor.SyntaxHighlighting = TdcadSyntaxHighlighting.Create();
+        CodeEditor.Options.HighlightCurrentLine = true;
         CodeEditor.TextArea.Caret.PositionChanged += Caret_PositionChanged;
+        CodeEditor.TextArea.SelectionChanged += Editor_SelectionChanged;
+        CodeEditor.PreviewMouseLeftButtonUp += CodeEditor_PreviewMouseLeftButtonUp;
 
         _viewports = [VpTopLeft, VpTopRight, VpBotLeft, VpBotRight];
         _activeViewport = VpBotRight;
@@ -80,6 +84,8 @@ public partial class MainWindow : Window
             _activeMode = savedMode;
         _showReferenceOverlay = _settings.ShowReferenceOverlay;
         ScaleOverlayCheck.IsChecked = _showReferenceOverlay;
+        _liveSymmetryX = _settings.LiveSymmetryX;
+        LiveSymmetryCheck.IsChecked = _liveSymmetryX;
         SetDesignMode(_activeMode, announce: false);
 
         _parseDebounce = new DispatcherTimer(TimeSpan.FromMilliseconds(120), DispatcherPriority.Background, (_, _) =>
@@ -100,6 +106,7 @@ public partial class MainWindow : Window
                 UserSettingsService.RememberFile(_settings, _document.FilePath);
             _settings.LastDesignMode = _activeMode.ToString();
             _settings.ShowReferenceOverlay = _showReferenceOverlay;
+            _settings.LiveSymmetryX = _liveSymmetryX;
             UserSettingsService.Save(_settings);
         };
         Closed += (_, _) =>
@@ -256,6 +263,13 @@ public partial class MainWindow : Window
             ? System.IO.Path.GetDirectoryName(_document.FilePath)
             : null;
 
+        // Keep Aircraft Mode pilot sight-line cone dynamically anchored to fuselage mount_cockpit
+        if (_activeMode == DesignMode.Aircraft)
+        {
+            Vec3? cockpitMount = AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
+            _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, cockpitMount);
+        }
+
         _renderData = new SceneRenderData(_scene, baseDir, _selectedLines);
         RedrawAllViewports();
 
@@ -365,18 +379,83 @@ public partial class MainWindow : Window
         _suppressEditorSync = false;
     }
 
-    private void Caret_PositionChanged(object? sender, EventArgs e)
+    private void Caret_PositionChanged(object? sender, EventArgs e) => SyncSelectionFromEditor();
+
+    private void Editor_SelectionChanged(object? sender, EventArgs e) => SyncSelectionFromEditor();
+
+    private void CodeEditor_PreviewMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
     {
-        if (_suppressEditorSync || !CodeEditor.TextArea.IsKeyboardFocusWithin) return;
-        int lineNum = CodeEditor.TextArea.Caret.Line;
-        var docLine = _document.GetLine(lineNum);
-        if (docLine?.Element is GeometryElement && docLine.SubmodelScope is null)
+        // Run after AvalonEdit finishes placing the caret on the clicked line
+        Dispatcher.BeginInvoke(SyncSelectionFromEditor, DispatcherPriority.Input);
+    }
+
+    private void SyncSelectionFromEditor()
+    {
+        if (_suppressEditorSync || CodeEditor.Document is null) return;
+
+        int startLine;
+        int endLine;
+        if (CodeEditor.SelectionLength > 0)
+        {
+            startLine = CodeEditor.Document.GetLineByOffset(CodeEditor.SelectionStart).LineNumber;
+            endLine = CodeEditor.Document.GetLineByOffset(CodeEditor.SelectionStart + CodeEditor.SelectionLength).LineNumber;
+        }
+        else
+        {
+            startLine = endLine = CodeEditor.TextArea.Caret.Line;
+        }
+
+        var nextSelection = new HashSet<int>();
+        for (int ln = startLine; ln <= endLine; ln++)
+        {
+            var docLine = _document.GetLine(ln);
+            if (docLine is null) continue;
+
+            if (docLine.Element is GeometryElement && docLine.SubmodelScope is null)
+            {
+                nextSelection.Add(ln);
+            }
+            else if (docLine.SubmodelScope is string smScope)
+            {
+                AddSubmodelRefLines(smScope, nextSelection);
+            }
+            else if (docLine.Element is SubmodelBegin smBegin)
+            {
+                AddSubmodelRefLines(smBegin.Name, nextSelection);
+            }
+            else if (docLine.Element is MaterialDef matDef)
+            {
+                foreach (var gl in _document.GetMainGeometryLines())
+                {
+                    if (gl.Element is GeometryElement g &&
+                        (g.Material.Equals(matDef.Name, StringComparison.OrdinalIgnoreCase) ||
+                         (g is RefElement r && string.Equals(r.MaterialOverride, matDef.Name, StringComparison.OrdinalIgnoreCase))))
+                    {
+                        nextSelection.Add(gl.LineNumber);
+                    }
+                }
+            }
+        }
+
+        if (!_selectedLines.SetEquals(nextSelection))
         {
             _selectedLines.Clear();
-            _selectedLines.Add(lineNum);
+            foreach (int ln in nextSelection) _selectedLines.Add(ln);
             RebuildSelectionRenderData();
             UpdateSelectionStatus();
             RedrawAllViewports();
+        }
+    }
+
+    private void AddSubmodelRefLines(string submodelName, HashSet<int> target)
+    {
+        foreach (var gl in _document.GetMainGeometryLines())
+        {
+            if (gl.Element is RefElement r && r.IsInlineSubmodel &&
+                r.InlineSubmodelName.Equals(submodelName, StringComparison.OrdinalIgnoreCase))
+            {
+                target.Add(gl.LineNumber);
+            }
         }
     }
 
@@ -479,15 +558,21 @@ public partial class MainWindow : Window
             StatusText.Text = "Click an element in any viewport (or a line in Text Editor) first to move it.";
             return;
         }
-        string updated = TransformService.TranslateLines(CodeEditor.Text, _document, _selectedLines, delta);
-        ApplyProgrammaticEdit(updated, $"Moved {_selectedLines.Count} element(s) by ({delta.X:0.###}, {delta.Y:0.###}, {delta.Z:0.###})");
+        string updated = _liveSymmetryX
+            ? TransformService.TranslateLinesSymmetricX(CodeEditor.Text, _document, _selectedLines, delta)
+            : TransformService.TranslateLines(CodeEditor.Text, _document, _selectedLines, delta);
+        string symTag = _liveSymmetryX ? " [Live X-Symmetry]" : "";
+        ApplyProgrammaticEdit(updated, $"Moved {_selectedLines.Count} element(s) by ({delta.X:0.###}, {delta.Y:0.###}, {delta.Z:0.###}){symTag}");
     }
 
     private void RotateSelected(Vec3 deltaRotDeg)
     {
         if (_selectedLines.Count == 0) return;
-        string updated = TransformService.RotateLines(CodeEditor.Text, _document, _selectedLines, deltaRotDeg);
-        ApplyProgrammaticEdit(updated, $"Rotated {_selectedLines.Count} element(s) by ({deltaRotDeg.X:0.#}°, {deltaRotDeg.Y:0.#}°, {deltaRotDeg.Z:0.#}°)");
+        string updated = _liveSymmetryX
+            ? TransformService.RotateLinesSymmetricX(CodeEditor.Text, _document, _selectedLines, deltaRotDeg)
+            : TransformService.RotateLines(CodeEditor.Text, _document, _selectedLines, deltaRotDeg);
+        string symTag = _liveSymmetryX ? " [Live X-Symmetry]" : "";
+        ApplyProgrammaticEdit(updated, $"Rotated {_selectedLines.Count} element(s) by ({deltaRotDeg.X:0.#}°, {deltaRotDeg.Y:0.#}°, {deltaRotDeg.Z:0.#}°){symTag}");
     }
 
     private void ApplyNudgePreset(int idx)
@@ -810,9 +895,11 @@ public partial class MainWindow : Window
     private void DeleteSelected_Click(object s, RoutedEventArgs e)
     {
         if (_selectedLines.Count == 0) return;
-        string updated = TransformService.DeleteLines(CodeEditor.Text, _selectedLines);
+        string updated = _liveSymmetryX
+            ? TransformService.DeleteLinesSymmetricX(CodeEditor.Text, _document, _selectedLines)
+            : TransformService.DeleteLines(CodeEditor.Text, _selectedLines);
         _selectedLines.Clear();
-        ApplyProgrammaticEdit(updated, "Deleted selected element(s).");
+        ApplyProgrammaticEdit(updated, _liveSymmetryX ? "Deleted selected element(s) + mirrored twin(s)." : "Deleted selected element(s).");
     }
 
     private void NumericTransform_Click(object s, RoutedEventArgs e)
@@ -828,12 +915,18 @@ public partial class MainWindow : Window
             var doc = _document;
             if (dp.LengthSquared > 1e-12)
             {
-                src = TransformService.TranslateLines(src, doc, _selectedLines, dp);
+                src = _liveSymmetryX
+                    ? TransformService.TranslateLinesSymmetricX(src, doc, _selectedLines, dp)
+                    : TransformService.TranslateLines(src, doc, _selectedLines, dp);
                 doc = TdcadParser.Parse(src, _document.FilePath);
             }
             if (dr.LengthSquared > 1e-12)
-                src = TransformService.RotateLines(src, doc, _selectedLines, dr);
-            ApplyProgrammaticEdit(src, "Applied numeric transform.");
+            {
+                src = _liveSymmetryX
+                    ? TransformService.RotateLinesSymmetricX(src, doc, _selectedLines, dr)
+                    : TransformService.RotateLines(src, doc, _selectedLines, dr);
+            }
+            ApplyProgrammaticEdit(src, _liveSymmetryX ? "Applied numeric transform [Live X-Symmetry]." : "Applied numeric transform.");
         }
     }
 
@@ -850,9 +943,21 @@ public partial class MainWindow : Window
             ApplyProgrammaticEdit(updated, $"Exploded line {ln} into editable lines.");
     }
 
-    private void AppendElementLines(IEnumerable<TdcadElement> elements, string status)
+    private void AppendElementLines(IEnumerable<TdcadElement> elements, string status, bool allowLiveSymmetryMirror = false)
     {
-        var newLines = elements.Select(el => TdcadSerializer.SerializeElement(el)).ToList();
+        var list = allowLiveSymmetryMirror && _liveSymmetryX
+            ? TransformService.ExpandOffCenterWithMirrorX(elements)
+            : elements.ToList();
+
+        var newLines = new List<string>();
+        bool insideSubmodel = false;
+        foreach (var el in list)
+        {
+            if (el is SubmodelEnd) insideSubmodel = false;
+            string indent = insideSubmodel ? "  " : "";
+            newLines.Add(TdcadSerializer.SerializeElement(el, null, indent));
+            if (el is SubmodelBegin) insideSubmodel = true;
+        }
         if (newLines.Count == 0) return;
 
         string sep = CodeEditor.Text.EndsWith('\n') || string.IsNullOrEmpty(CodeEditor.Text) ? "" : Environment.NewLine;
@@ -910,19 +1015,19 @@ public partial class MainWindow : Window
     private void InsertBox_Click(object s, RoutedEventArgs e)
     {
         var (pos, rot) = GetPlacementPose(0.5);
-        AppendElementLines([new BoxElement { Material = DefaultMat(), Position = pos, Size = new Vec3(2, 1, 2), RotationDeg = rot }], "Inserted BOX.");
+        AppendElementLines([new BoxElement { Material = DefaultMat(), Position = pos, Size = new Vec3(2, 1, 2), RotationDeg = rot }], "Inserted BOX.", allowLiveSymmetryMirror: true);
     }
 
     private void InsertWedge_Click(object s, RoutedEventArgs e)
     {
         var (pos, rot) = GetPlacementPose(0.5);
-        AppendElementLines([new WedgeElement { Material = DefaultMat(), Position = pos, Size = new Vec3(2, 1, 2.5), RotationDeg = rot }], "Inserted WEDGE.");
+        AppendElementLines([new WedgeElement { Material = DefaultMat(), Position = pos, Size = new Vec3(2, 1, 2.5), RotationDeg = rot }], "Inserted WEDGE.", allowLiveSymmetryMirror: true);
     }
 
     private void InsertCyl_Click(object s, RoutedEventArgs e)
     {
         var (pos, rot) = GetPlacementPose(0.6);
-        AppendElementLines([new CylElement { Material = DefaultMat(), Position = pos, Radius = 0.6, Length = 1.2, Segments = 20, RotationDeg = rot }], "Inserted CYL.");
+        AppendElementLines([new CylElement { Material = DefaultMat(), Position = pos, Radius = 0.6, Length = 1.2, Segments = 20, RotationDeg = rot }], "Inserted CYL.", allowLiveSymmetryMirror: true);
     }
 
     private void InsertExternalRef_Click(object s, RoutedEventArgs e)
@@ -1256,7 +1361,8 @@ public partial class MainWindow : Window
     {
         _activeMode = mode;
         _activeProfile = DesignModeCatalog.Get(mode);
-        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode);
+        Vec3? cockpitMount = mode == DesignMode.Aircraft && AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, cockpitMount);
 
         // Apply mode-calibrated coarse/medium/fine/micro nudge steps
         _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
@@ -1389,25 +1495,82 @@ public partial class MainWindow : Window
 
             case DesignMode.Aircraft:
                 AddToolButton(
-                    "Swept Wing Pair Generator...",
-                    "Parametric half-span, root/tip chord, sweep back, and dihedral angle for symmetric L+R wings.",
+                    "1. Fuselage Generator (Cross-Section Loft & Mounts)...",
+                    "Root aircraft builder: Stealth, X-Class Hex, Interceptor, Viper, Gunship + Ogive/Sharp/Chisel/Blunt nose + bolt-on PT sockets.",
                     () =>
                     {
-                        var els = ActionDialogs.ShowSweptWingDialog(this, _document.Materials.Keys.OrderBy(x => x));
-                        if (els is not null) AppendElementLines(els, $"Inserted parametric swept wing pair ({els.Count} quads).");
+                        var dlg = new FuselageGeneratorDialog(this, _document.Materials.Keys);
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted {dlg.CurrentSpec.CrossSection} fuselage ({dlg.Result.GeometryElements.Count} panels + {dlg.Result.MountPoints.Count} bolt-on mounts).");
+                            FrameAllViewports();
+                        }
                     });
                 AddToolButton(
-                    "Insert Aerospace Fighter Fuselage & Canopy",
-                    "Adds sleek nose wedge, transparent bubble canopy, dorsal spine, and pitot/pylon anchors.",
-                    () => AppendElementLines(DesignModeHelpers.BuildFighterFuselage(), "Inserted aerospace fighter fuselage & canopy."));
+                    "2. Wing & Airfoil Studio (Mono / X-Foils / Gull / Biplane)...",
+                    "NACA / Diamond / Wedge airfoils, mid-crank/gull-wing, flaps/ailerons/slats/LERX, root engines & wingtip cannons.",
+                    () =>
+                    {
+                        bool snapped = AircraftHardpoints.TryGet(_document, AircraftHardpoints.WingRight, out var wingMount);
+                        var dlg = new WingGeneratorDialog(this, _document.Materials.Keys, snapped ? wingMount : null);
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                snapped
+                                    ? $"Bolted {dlg.CurrentSpec.Layout} wings ({dlg.CurrentSpec.Airfoil}) onto fuselage mount_wing_L/R."
+                                    : $"Inserted {dlg.CurrentSpec.Layout} wings ({dlg.CurrentSpec.Airfoil}).");
+                            FrameAllViewports();
+                        }
+                    });
                 AddToolButton(
-                    "Insert Canted Twin Tail Fins (L+R)",
-                    "Drops symmetric 20-degree outward-canted vertical stabilizers with accent wingtips.",
-                    () => AppendElementLines(DesignModeHelpers.BuildTwinTailFins(), "Inserted canted twin tail fins."));
+                    "3. Canopy & Cockpit Studio...",
+                    "Multi-segment Bubble, Framed Stealth, or Tandem Two-Seat canopy with frame ribs, seats/HUD & optional astromech droid.",
+                    () =>
+                    {
+                        var mounts = AircraftHardpoints.FindMounts(_document);
+                        Vec3? cockpit = mounts.TryGetValue(AircraftHardpoints.Cockpit, out var c) ? c : null;
+                        Vec3? droid = mounts.TryGetValue(AircraftHardpoints.DroidSocket, out var d) ? d : null;
+                        var els = ActionDialogs.ShowCanopyStudioDialog(this, _document.Materials.Keys, cockpit, droid);
+                        if (els is not null)
+                            AppendElementLines(els, cockpit.HasValue ? "Bolted canopy onto fuselage mount_cockpit." : "Inserted canopy assembly.");
+                    });
                 AddToolButton(
-                    "Insert Twin Afterburner Nacelles (L+R)",
-                    "Adds symmetric rear jet/aerospace engine nacelles with glowing exhaust cores.",
-                    () => AppendElementLines(DesignModeHelpers.BuildAfterburnerNacellePair(), "Inserted twin afterburner nacelles."));
+                    "4. Intakes & Vectoring Nozzles Studio...",
+                    "DSI, Caret Stealth, or Box intakes (side/ventral/dorsal) + Circular or Stealth 2D vectoring nozzles with afterburner plumes.",
+                    () =>
+                    {
+                        var mounts = AircraftHardpoints.FindMounts(_document);
+                        var els = ActionDialogs.ShowIntakesAndNozzlesDialog(this, _document.Materials.Keys, mounts);
+                        if (els is not null)
+                            AppendElementLines(els, $"Inserted intakes & propulsion nozzles ({els.Count} elements).");
+                    });
+                AddToolButton(
+                    "5. Tail Stabilizers, Canards & Strakes...",
+                    "Twin-Cant, V-Tail, H-Tail, or Single Fin + optional horizontal stabilators, forward canards & ventral stability strakes.",
+                    () =>
+                    {
+                        var mounts = AircraftHardpoints.FindMounts(_document);
+                        var els = ActionDialogs.ShowTailAndCanardsDialog(this, _document.Materials.Keys, mounts);
+                        if (els is not null)
+                            AppendElementLines(els, $"Inserted tail & control stabilizers ({els.Count} elements).");
+                    });
+                AddToolButton(
+                    "6. Ordnance Pylons & Landing Gear Studio...",
+                    "Underwing/belly pylons (Missiles, Drop Tanks, Gun Pods, Sensor Pods) + Tricycle/VTOL gear with ground-clearance check.",
+                    () =>
+                    {
+                        var mounts = AircraftHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowOrdnanceAndGearDialog(this, mounts, _scene.TotalBounds);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "Toggle Landing Gear (Deployed ↔ Retracted)",
+                    "Flips visibility between 'landing_gear_deployed' struts and 'landing_gear_retracted' flush bay doors.",
+                    ToggleLandingGearDeployedRetracted);
                 break;
 
             case DesignMode.Starships:
@@ -1449,6 +1612,34 @@ public partial class MainWindow : Window
         StatusText.Text = _showReferenceOverlay
             ? $"Showing {_activeProfile.DisplayName} 3D scale reference overlay."
             : "Scale reference overlay hidden.";
+    }
+
+    private void LiveSymmetryCheck_Changed(object s, RoutedEventArgs e)
+    {
+        if (LiveSymmetryCheck is null) return;
+        _liveSymmetryX = LiveSymmetryCheck.IsChecked == true;
+        StatusText.Text = _liveSymmetryX
+            ? "Live Bilateral Symmetry (X) ENABLED — moves, rotations, deletes, and off-center inserts automatically mirror across X=0."
+            : "Live Bilateral Symmetry (X) disabled.";
+    }
+
+    private void ToggleLandingGearDeployedRetracted()
+    {
+        var depLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("landing_gear_deployed", StringComparison.OrdinalIgnoreCase));
+        var retLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("landing_gear_retracted", StringComparison.OrdinalIgnoreCase));
+        if (depLine is null)
+        {
+            StatusText.Text = "Generate Landing Gear via '6. Ordnance Pylons & Landing Gear Studio...' first.";
+            return;
+        }
+
+        var dep = (LayerDef)depLine.Element!;
+        bool nextDeployedVisible = dep.Hidden; // flip!
+        string src = TdcadSerializer.ReplaceLineInSource(CodeEditor.Text, depLine.LineNumber, new LayerDef { Name = "landing_gear_deployed", Hidden = !nextDeployedVisible });
+        if (retLine is not null)
+            src = TdcadSerializer.ReplaceLineInSource(src, retLine.LineNumber, new LayerDef { Name = "landing_gear_retracted", Hidden = nextDeployedVisible });
+
+        ApplyProgrammaticEdit(src, nextDeployedVisible ? "Landing Gear: DEPLOYED" : "Landing Gear: RETRACTED (bay doors closed)");
     }
 
     private void MirrorSelectedX_Click(object s, RoutedEventArgs e)

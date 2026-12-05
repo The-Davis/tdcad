@@ -6,27 +6,28 @@ All mode helpers generate standard, hand-editable `.tdcad` text lines so you nev
 
 ---
 
-## Next PR Focus: Aircraft Mode (Deep-Dive Plan)
-Because **Aircraft Mode** is the immediate next milestone, here is a focused feature plan to take it from POC to a dedicated sci-fi aerospace fighter / dropship workbench:
+## Completed Milestone: Aircraft Mode (Full Workbench)
+All 6 planned Aircraft Mode pillars are now implemented with standard, hand-editable `.tdcad` geometry and auto-snapping `PT mount_*` hardpoints:
 
-1. **Parametric Wing & Airfoil Studio**
-   - Multi-section wing lofting (root → mid-crank → tip) supporting **swept**, **delta**, **forward-swept**, **gull-wing**, and **biplane/X-wing** layouts.
-   - True NACA / diamond-supersonic / wedge airfoil cross-sections (generated cleanly as `QUAD`/`TRI` skins or a declarative `WING` line that can be baked).
-   - Automatic **ailerons, flaps, slats, and leading-edge root extensions (LERX)** with optional deflection angles.
-2. **Cross-Section Fuselage Loft Builder**
-   - Define fuselage stations along `Z` (nose cone, cockpit section, intake transition, mid-hull, tail boom) with elliptical, octagonal, chined stealth, or box cross-sections — lofted smoothly into editable quads.
-   - Parametric **radome / nose cone** generator (ogive, conical, or stealth-faceted chine).
-3. **Canopy & Cockpit Ergonomics**
-   - Curved multi-segment **bubble canopy**, **framed stealth canopy**, or **tandem two-seat canopy** generator with automatic frame ribs.
-   - **Seated Pilot Sight-Line Cone:** toggleable visibility lines from the pilot dummy's eyes over the nose & canopy rails to check realistic cockpit visibility.
-4. **Intakes, Engines & Control Surfaces**
-   - Side/ventral/dorsal **diverterless supersonic intakes (DSI)**, **caret intakes**, and **variable-geometry vectoring nozzles** (circular or stealth 2D rectangular paddles).
-   - **V-tail, H-tail, Twin-cant, Canard, and Ventral Strake** stabilizers.
-5. **Ordnance Pylons, Hardpoints & Landing Gear**
-   - Auto-aligned underwing/centerline **weapon pylons** with snap `PT` hardpoints + starter sub-models (missiles, drop tanks, gun pods, sensor pods).
-   - **Tricycle / VTOL Landing Gear** generator with a **Retracted / Deployed** layer toggle and ground-clearance check.
-6. **Live Bilateral Symmetry Mode (X-Mirror)**
-   - Toggleable live symmetry while editing: moving or adding any wing/fin/nacelle element on `+X` automatically creates or updates its `-X` twin.
+1. **Parametric Wing & Airfoil Studio** *(Implemented)*
+   - Multi-section wing lofting (root → mid-crank → tip) supporting **swept**, **delta**, **forward-swept**, **gull-wing**, and **biplane / X-Wing S-Foils** (Attack/Cruise spread) layouts.
+   - True **NACA cambered**, **diamond supersonic**, and **wedge flat** airfoil cross-sections.
+   - Automatic **ailerons, flaps, leading-edge slats** (with configurable deflection angles), **LERX root strakes**, inboard S-Foil engines, wingtip laser cannons, and squadron stripes.
+2. **Cross-Section Fuselage Loft Builder** *(Implemented)*
+   - Longitudinal station lofter with **StealthChine**, **HexStarfighter (X-Class)**, **Elliptical**, **Octagonal**, and **BoxHull** cross-sections + live 3-view blueprint preview.
+   - Parametric nose cones: **OgiveCurve**, **SharpPoint (Conical)**, **ChiselStealth**, and **BluntSensor** + auto-generated bolt-on `PT mount_*` sockets.
+3. **Canopy & Cockpit Ergonomics** *(Implemented)*
+   - Multi-segment **Bubble**, **Framed Stealth**, and **Tandem Two-Seat** canopy generator with automatic transverse frame ribs, ejection seat(s)/HUD, and optional astromech droid dome.
+   - **Seated Pilot Sight-Line Cone:** dynamically anchored to `mount_cockpit` inside the 3D Scale Guide overlay (`0°` HUD, `-12°/-15°` over-nose landing check, `±55°` sill vision, `+35°` upward view).
+4. **Intakes, Engines & Control Surfaces** *(Implemented)*
+   - **DSI (Diverterless Supersonic)**, **Caret Stealth**, and **Box Ram** intakes (side flanks, ventral belly, or dorsal spine).
+   - **Circular Variable-Geometry** and **Stealth 2D Rectangular Paddle** thrust-vectoring nozzles (Single, Twin, or Quad) with pitch vectoring and afterburner plumes.
+   - **Twin-Cant**, **V-Tail**, **H-Tail**, and **Single Center Fin** stabilizers + horizontal stabilators, **Forward Canards**, and **Ventral Stability Strakes**.
+5. **Ordnance Pylons, Hardpoints & Landing Gear** *(Implemented)*
+   - Auto-snapping underwing & centerline weapon pylons with `PT mount_ordnance_*` sockets + **Air-to-Air Missiles**, **Drop Tanks**, **Gun Pods**, and **Sensor Pods**.
+   - **Tricycle** and **Quad VTOL Skid** landing gear with **Retracted / Deployed** layer toggle (`landing_gear_deployed` vs. `landing_gear_retracted`) and belly ground-clearance / tail-strike pitch validation.
+6. **Live Bilateral Symmetry Mode (X-Mirror)** *(Implemented)*
+   - Global **Live Symmetry (X)** toggle: translating, rotating, deleting, or inserting off-center parts automatically updates/creates their mirrored twin across `X = 0`.
 
 ---
 

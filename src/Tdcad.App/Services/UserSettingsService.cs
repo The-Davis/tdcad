@@ -15,6 +15,7 @@ public sealed class UserSettings
     public string? LastDirectory { get; set; }
     public string LastDesignMode { get; set; } = "Starships";
     public bool ShowReferenceOverlay { get; set; } = false;
+    public bool LiveSymmetryX { get; set; } = false;
 }
 
 /// <summary>

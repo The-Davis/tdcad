@@ -94,7 +94,11 @@
                     <CheckBox x:Name="ScaleOverlayCheck" Content="Show Scale Guide" VerticalAlignment="Center"
                               FontSize="11.5" Foreground="#38BDF8"
                               Checked="ScaleOverlayCheck_Changed" Unchecked="ScaleOverlayCheck_Changed"
-                              ToolTip="Toggle non-destructive 3D scale reference overlay (human mannequin, vehicle envelope, mech skeleton, aircraft sweep guides, starship decks)"/>
+                              ToolTip="Toggle non-destructive 3D scale reference overlay (includes Pilot Sight-Line Cone in Aircraft Mode)"/>
+                    <CheckBox x:Name="LiveSymmetryCheck" Content="Live Symmetry (X)" VerticalAlignment="Center"
+                              FontSize="11.5" Foreground="#FBBF24" Margin="10,0,0,0"
+                              Checked="LiveSymmetryCheck_Changed" Unchecked="LiveSymmetryCheck_Changed"
+                              ToolTip="Bilateral X-Symmetry: moving, rotating, deleting, or inserting off-center parts automatically updates their mirrored twin across X=0"/>
                     <Button Content="Mirror X" Padding="7,2" Margin="8,0,0,0" FontSize="11"
                             Click="MirrorSelectedX_Click" ToolTip="Duplicate &amp; mirror selected element(s) across X=0"/>
                 </StackPanel>

@@ -331,22 +331,30 @@ public static class DesignModeHelpers
         ];
     }
 
-    public static List<TdcadElement> BuildTwinTailFins(double cantDeg = 20.0, string finMat = "armor_white")
+    public static List<TdcadElement> BuildTwinTailFins(
+        double cantDeg = 20.0,
+        string finMat = "armor_white",
+        Vec3? rightTailMount = null)
     {
+        double mx = rightTailMount.HasValue ? System.Math.Abs(rightTailMount.Value.X) : 1.45;
+        double my = rightTailMount.HasValue ? rightTailMount.Value.Y + 1.05 : 2.85;
+        double mz = rightTailMount.HasValue ? rightTailMount.Value.Z : -4.2;
+        double tipOffset = System.Math.Sin(cantDeg * System.Math.PI / 180.0) * 1.15;
+
         var list = new List<TdcadElement>();
         foreach (double s in new[] { -1.0, 1.0 })
         {
             list.Add(new WedgeElement
             {
                 Material = finMat,
-                Position = new Vec3(s * 1.45, 2.85, -4.2),
+                Position = new Vec3(s * mx, my, mz),
                 Size = new Vec3(0.18, 2.3, 3.2),
                 RotationDeg = new Vec3(0, 180, -s * cantDeg)
             });
             list.Add(new BoxElement
             {
                 Material = "accent_orange",
-                Position = new Vec3(s * 1.82, 3.92, -4.6),
+                Position = new Vec3(s * (mx + tipOffset), my + 1.07, mz - 0.4),
                 Size = new Vec3(0.20, 0.25, 1.35),
                 RotationDeg = new Vec3(0, 0, -s * cantDeg)
             });
@@ -354,15 +362,122 @@ public static class DesignModeHelpers
         return list;
     }
 
-    public static List<TdcadElement> BuildAfterburnerNacellePair(string casingMat = "hull_dark")
+    public static List<TdcadElement> BuildAfterburnerNacellePair(
+        string casingMat = "hull_dark",
+        Vec3? rightEngineMount = null)
     {
+        double ex = rightEngineMount.HasValue ? System.Math.Max(0.45, System.Math.Abs(rightEngineMount.Value.X)) : 0.82;
+        double ey = rightEngineMount.HasValue ? rightEngineMount.Value.Y : 1.42;
+        double ez = rightEngineMount.HasValue ? rightEngineMount.Value.Z - 0.55 : -5.2;
+
         var list = new List<TdcadElement>();
         foreach (double s in new[] { -1.0, 1.0 })
         {
-            double x = s * 0.82;
-            list.Add(new CylElement { Material = casingMat, Position = new Vec3(x, 1.42, -5.2), Radius = 0.58, Length = 2.6, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
-            list.Add(new CylElement { Material = "glow_cyan", Position = new Vec3(x, 1.42, -6.55), Radius = 0.44, Length = 0.25, Segments = 16, RotationDeg = new Vec3(90, 0, 0) });
+            double x = s * ex;
+            list.Add(new CylElement { Material = casingMat, Position = new Vec3(x, ey, ez), Radius = 0.52, Length = 1.9, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
+            list.Add(new CylElement { Material = "glow_cyan", Position = new Vec3(x, ey, ez - 0.98), Radius = 0.40, Length = 0.24, Segments = 16, RotationDeg = new Vec3(90, 0, 0) });
         }
+        return list;
+    }
+
+    /// <summary>
+    /// Bolts a transparent bubble cockpit canopy + windscreen + frame rail onto a fuselage mount_cockpit anchor.
+    /// </summary>
+    public static List<TdcadElement> BuildBoltOnCockpit(Vec3? cockpitMount = null, string frameMat = "hull_dark")
+    {
+        Vec3 c = cockpitMount ?? new Vec3(0, 2.20, 2.4);
+        return
+        [
+            new BoxElement { Material = frameMat, Position = c + new Vec3(0, 0.04, 0), Size = new Vec3(1.26, 0.14, 3.1) },
+            new BoxElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.36, -0.15), Size = new Vec3(1.16, 0.66, 2.55), RotationDeg = new Vec3(6, 0, 0) },
+            new WedgeElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.30, 1.55), Size = new Vec3(1.08, 0.56, 1.15) },
+            new WedgeElement { Material = frameMat, Position = c + new Vec3(0, 0.28, -1.85), Size = new Vec3(1.08, 0.50, 1.05), RotationDeg = new Vec3(0, 180, 0) }
+        ];
+    }
+
+    /// <summary>
+    /// Bolts an angular, faceted starfighter canopy (sloped windscreen + canopy frame rails + headrest fairing)
+    /// onto mount_cockpit, and optionally adds a recessed astromech/utility droid dome at mount_droid_socket.
+    /// </summary>
+    public static List<TdcadElement> BuildFacetedStarfighterCanopy(
+        Vec3? cockpitMount = null,
+        Vec3? droidMount = null,
+        string frameMat = "hull_dark",
+        string hullMat = "armor_white")
+    {
+        Vec3 c = cockpitMount ?? new Vec3(0, 2.20, -0.8);
+        var list = new List<TdcadElement>
+        {
+            // Canopy sill frame
+            new BoxElement { Material = frameMat, Position = c + new Vec3(0, 0.04, 0), Size = new Vec3(1.06, 0.10, 2.7) },
+            // Forward angled flat windscreen (glass)
+            new WedgeElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.28, 1.05), Size = new Vec3(0.92, 0.48, 1.10) },
+            // Main faceted mid-canopy glass
+            new BoxElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.30, -0.05), Size = new Vec3(0.94, 0.46, 1.15) },
+            // Canopy frame ribs (left, right, center bow)
+            new BoxElement { Material = frameMat, Position = c + new Vec3(0, 0.54, 0.50), Size = new Vec3(0.96, 0.05, 0.08) },
+            new BoxElement { Material = frameMat, Position = c + new Vec3(-0.47, 0.52, -0.05), Size = new Vec3(0.06, 0.06, 1.18) },
+            new BoxElement { Material = frameMat, Position = c + new Vec3( 0.47, 0.52, -0.05), Size = new Vec3(0.06, 0.06, 1.18) },
+            // Armored rear cockpit spine fairing
+            new WedgeElement { Material = hullMat, Position = c + new Vec3(0, 0.28, -1.10), Size = new Vec3(0.96, 0.50, 1.00), RotationDeg = new Vec3(0, 180, 0) }
+        };
+
+        if (droidMount.HasValue)
+        {
+            Vec3 d = droidMount.Value;
+            // Recessed astromech / utility droid bay collar + dome + optical sensor
+            list.Add(new CylElement { Material = frameMat, Position = d + new Vec3(0, 0.05, 0), Radius = 0.34, Length = 0.14, Segments = 16 });
+            list.Add(new CylElement { Material = hullMat, Position = d + new Vec3(0, 0.22, 0), Radius = 0.28, Length = 0.24, Segments = 16 });
+            list.Add(new CylElement { Material = "hull_gray", Position = d + new Vec3(0, 0.37, 0), Radius = 0.20, Length = 0.10, Segments = 16 });
+            list.Add(new BoxElement { Material = "glow_cyan", Position = d + new Vec3(0, 0.26, 0.26), Size = new Vec3(0.11, 0.09, 0.06) });
+        }
+
+        return list;
+    }
+
+    /// <summary>
+    /// Bolts a tricycle landing gear set (nose + main L/R struts & wheels) from fuselage belly mounts down to Y=0.
+    /// Placed on a dedicated 'landing_gear' layer so you can toggle gear Retracted/Deployed cleanly!
+    /// </summary>
+    public static List<TdcadElement> BuildBoltOnLandingGear(
+        Vec3? noseMount = null,
+        Vec3? mainLeftMount = null,
+        Vec3? mainRightMount = null)
+    {
+        const string layer = "landing_gear";
+        Vec3 nose = noseMount ?? new Vec3(0, 0.95, 4.2);
+        Vec3 mainL = mainLeftMount ?? new Vec3(-1.1, 0.85, -1.2);
+        Vec3 mainR = mainRightMount ?? new Vec3(1.1, 0.85, -1.2);
+
+        var list = new List<TdcadElement> { new LayerDef { Name = layer, Hidden = false } };
+
+        void AddGearLeg(Vec3 mount, double wheelRad, double wheelW)
+        {
+            double strutLen = System.Math.Max(0.25, mount.Y - wheelRad);
+            list.Add(new CylElement
+            {
+                Material = "hull_gray",
+                Layer = layer,
+                Position = new Vec3(mount.X, wheelRad + strutLen * 0.5, mount.Z),
+                Radius = 0.075,
+                Length = strutLen,
+                Segments = 10
+            });
+            list.Add(new CylElement
+            {
+                Material = "hull_dark",
+                Layer = layer,
+                Position = new Vec3(mount.X, wheelRad, mount.Z),
+                Radius = wheelRad,
+                Length = wheelW,
+                Segments = 16,
+                RotationDeg = new Vec3(0, 0, 90)
+            });
+        }
+
+        AddGearLeg(nose, 0.24, 0.18);
+        AddGearLeg(mainL, 0.34, 0.26);
+        AddGearLeg(mainR, 0.34, 0.26);
         return list;
     }
 

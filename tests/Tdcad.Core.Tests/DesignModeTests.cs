@@ -88,4 +88,284 @@ public class DesignModeTests
         Assert.Equal(-1.0, quads[1].P1.X, 4);
         Assert.Equal(-3.0, quads[1].P3.X, 4);
     }
+
+    [Theory]
+    [InlineData(FuselageArchetype.AirSuperiority)]
+    [InlineData(FuselageArchetype.Interceptor)]
+    [InlineData(FuselageArchetype.SpaceViper)]
+    [InlineData(FuselageArchetype.StarfighterX)]
+    [InlineData(FuselageArchetype.HeavyGunship)]
+    public void FuselageBuilder_AllArchetypesLoftCleanlyWithExpectedDimensionsAndMounts(FuselageArchetype archetype)
+    {
+        var spec = FuselageSpec.FromArchetype(archetype);
+        var built = AircraftFuselageBuilder.Build(spec);
+
+        Assert.Equal(7, built.Stations.Count);
+        Assert.NotEmpty(built.GeometryElements);
+        Assert.True(built.MountPoints.Count >= 10);
+
+        string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(text);
+        Assert.Empty(doc.Diagnostics);
+
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.Triangles.Count >= 40);
+        var hullBounds = BBox.Empty;
+        foreach (var t in scene.Triangles)
+        {
+            hullBounds.Expand(t.P0);
+            hullBounds.Expand(t.P1);
+            hullBounds.Expand(t.P2);
+        }
+        Assert.Equal(spec.Length, hullBounds.Size.Z, 1);
+        Assert.Equal(spec.MaxWidth, hullBounds.Size.X, 1);
+
+        var mounts = AircraftHardpoints.FindMounts(doc);
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.Cockpit));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.WingLeft));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.WingRight));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.EngineRight));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.GearNose));
+        if (spec.Mounts.IncludeTail)
+            Assert.True(mounts.ContainsKey(AircraftHardpoints.TailLeft));
+        if (spec.Mounts.IncludeDroidSocket)
+            Assert.True(mounts.ContainsKey(AircraftHardpoints.DroidSocket));
+        if (spec.Mounts.IncludeQuadEngines)
+            Assert.True(mounts.ContainsKey(AircraftHardpoints.EngineUpperRight));
+    }
+
+    [Fact]
+    public void FuselageBuilder_SubmodelPackagingAndFullBoltOnAssemblyWorksEndToEnd()
+    {
+        var spec = FuselageSpec.FromArchetype(FuselageArchetype.AirSuperiority);
+        spec.PackageAsSubmodel = true;
+        var built = AircraftFuselageBuilder.Build(spec);
+
+        string fuselageText = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(fuselageText);
+        Assert.Empty(doc.Diagnostics);
+        Assert.Single(doc.Submodels);
+
+        var mounts = AircraftHardpoints.FindMounts(doc);
+        var cockpit = DesignModeHelpers.BuildBoltOnCockpit(mounts[AircraftHardpoints.Cockpit]);
+        var wings = DesignModeHelpers.BuildSweptWingPair(
+            rootX: System.Math.Abs(mounts[AircraftHardpoints.WingRight].X),
+            rootY: mounts[AircraftHardpoints.WingRight].Y,
+            rootLeadZ: mounts[AircraftHardpoints.WingRight].Z + 2.0);
+        var tails = DesignModeHelpers.BuildTwinTailFins(rightTailMount: mounts[AircraftHardpoints.TailRight]);
+        var engines = DesignModeHelpers.BuildAfterburnerNacellePair(rightEngineMount: mounts[AircraftHardpoints.EngineRight]);
+        var gear = DesignModeHelpers.BuildBoltOnLandingGear(
+            mounts[AircraftHardpoints.GearNose],
+            mounts[AircraftHardpoints.GearMainLeft],
+            mounts[AircraftHardpoints.GearMainRight]);
+
+        var allBoltOns = cockpit.Concat(wings).Concat(tails).Concat(engines).Concat(gear);
+        string fullText = fuselageText + Environment.NewLine +
+            string.Join(Environment.NewLine, allBoltOns.Select(e => TdcadSerializer.SerializeElement(e)));
+
+        var fullDoc = TdcadParser.Parse(fullText);
+        Assert.Empty(fullDoc.Diagnostics);
+
+        var fullScene = SceneBuilder.Build(fullDoc);
+        Assert.True(fullScene.Triangles.Count > 200);
+        // Landing gear should reach cleanly to ground Y = 0
+        Assert.InRange(fullScene.TotalBounds.Min.Y, -0.05, 0.05);
+    }
+
+    [Fact]
+    public void XWingAssembly_FullHexFuselageSFoilsQuadEnginesCannonsAndDroidBuildsCleanly()
+    {
+        // 1. Generate X-Class Hex Starfighter fuselage
+        var fuseSpec = FuselageSpec.FromArchetype(FuselageArchetype.StarfighterX);
+        var fuse = AircraftFuselageBuilder.Build(fuseSpec);
+        string fuseText = string.Join(Environment.NewLine, fuse.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var fuseDoc = TdcadParser.Parse(fuseText);
+        Assert.Empty(fuseDoc.Diagnostics);
+
+        var mounts = AircraftHardpoints.FindMounts(fuseDoc);
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.DroidSocket));
+        Assert.True(mounts.ContainsKey(AircraftHardpoints.WingRight));
+
+        // 2. Bolt on S-Foils in Attack Position (4 wings + 4 inboard engines + 4 wingtip laser cannons!)
+        var attackSpec = WingSpec.FromArchetype(WingArchetype.XWingAttack, mounts[AircraftHardpoints.WingRight]);
+        var attackWings = AircraftWingBuilder.Build(attackSpec);
+        Assert.Equal(4, attackWings.Previews.Count);
+        Assert.Equal(4, attackWings.MountPoints.Count);
+        Assert.All(attackWings.Previews, p =>
+        {
+            Assert.NotNull(p.EngineCenter);
+            Assert.NotNull(p.CannonEnd);
+        });
+
+        // Verify upper and lower wingtips spread vertically in Attack mode vs flat in Cruise mode
+        double attackSpreadY = attackWings.Previews.Max(p => p.TipLead.Y) - attackWings.Previews.Min(p => p.TipLead.Y);
+        var cruiseSpec = WingSpec.FromArchetype(WingArchetype.XWingCruise, mounts[AircraftHardpoints.WingRight]);
+        var cruiseWings = AircraftWingBuilder.Build(cruiseSpec);
+        double cruiseSpreadY = cruiseWings.Previews.Max(p => p.TipLead.Y) - cruiseWings.Previews.Min(p => p.TipLead.Y);
+        Assert.True(attackSpreadY > cruiseSpreadY + 1.5);
+
+        // 3. Bolt on Faceted Starfighter Canopy + Astromech Droid + Landing Gear
+        var canopyAndDroid = DesignModeHelpers.BuildFacetedStarfighterCanopy(
+            mounts[AircraftHardpoints.Cockpit],
+            mounts[AircraftHardpoints.DroidSocket]);
+        var gear = DesignModeHelpers.BuildBoltOnLandingGear(
+            mounts[AircraftHardpoints.GearNose],
+            mounts[AircraftHardpoints.GearMainLeft],
+            mounts[AircraftHardpoints.GearMainRight]);
+
+        var fullElements = fuse.AllDocumentElements
+            .Concat(attackWings.AllDocumentElements)
+            .Concat(canopyAndDroid)
+            .Concat(gear);
+        string fullText = string.Join(Environment.NewLine, fullElements.Select(e => TdcadSerializer.SerializeElement(e)));
+
+        var fullDoc = TdcadParser.Parse(fullText);
+        Assert.Empty(fullDoc.Diagnostics);
+        var scene = SceneBuilder.Build(fullDoc);
+        Assert.True(scene.Triangles.Count > 500);
+        // Full span should be ~11m+ across X and ~12.6m long across Z
+        Assert.True(scene.TotalBounds.Size.X > 10.0);
+        Assert.True(scene.TotalBounds.Size.Z >= 12.5);
+    }
+
+    [Theory]
+    [InlineData(WingArchetype.XWingAttack)]
+    [InlineData(WingArchetype.XWingCruise)]
+    [InlineData(WingArchetype.StealthSwept)]
+    [InlineData(WingArchetype.DeltaInterceptor)]
+    [InlineData(WingArchetype.ForwardSwept)]
+    [InlineData(WingArchetype.GullWingCranked)]
+    public void WingBuilder_AllArchetypesBuildWithoutDiagnostics(WingArchetype archetype)
+    {
+        var spec = WingSpec.FromArchetype(archetype);
+        var built = AircraftWingBuilder.Build(spec);
+        string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(text);
+        Assert.Empty(doc.Diagnostics);
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.Triangles.Count > 10);
+    }
+
+    [Fact]
+    public void AircraftSuite_CanopiesIntakesNozzlesTailsOrdnanceAndVtolGearAllRoundTripCleanly()
+    {
+        // Build Ogive stealth fuselage to populate all standard mount points
+        var fuseSpec = FuselageSpec.FromArchetype(FuselageArchetype.AirSuperiority);
+        fuseSpec.NoseStyle = NoseConeStyle.OgiveCurve;
+        fuseSpec.Mounts.IncludeDroidSocket = true;
+        fuseSpec.Mounts.IncludeQuadEngines = true;
+        var fuse = AircraftFuselageBuilder.Build(fuseSpec);
+        string fuseText = string.Join(Environment.NewLine, fuse.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var fuseDoc = TdcadParser.Parse(fuseText);
+        Assert.Empty(fuseDoc.Diagnostics);
+        var mounts = AircraftHardpoints.FindMounts(fuseDoc);
+
+        // 1. All 3 canopy styles + sight-line cone
+        foreach (var style in Enum.GetValues<CanopyStyle>())
+        {
+            var cSpec = CanopySpec.FromStyle(style, mounts[AircraftHardpoints.Cockpit], mounts[AircraftHardpoints.DroidSocket]);
+            var els = AircraftCanopyBuilder.Build(cSpec);
+            string txt = string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(txt);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 20);
+        }
+
+        var overlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Aircraft, mounts[AircraftHardpoints.Cockpit]);
+        Assert.True(overlay.Lines.Count >= 20);
+
+        // 2. All Intake styles & placements
+        foreach (var iStyle in Enum.GetValues<IntakeStyle>())
+        foreach (var iPlace in Enum.GetValues<IntakePlacement>())
+        {
+            var els = AircraftPropulsionAndTailBuilder.BuildIntakes(new IntakeSpec { Style = iStyle, Placement = iPlace }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+        }
+
+        // 3. Both Nozzle styles & all Engine layouts
+        foreach (var nStyle in Enum.GetValues<NozzleStyle>())
+        foreach (var eLayout in Enum.GetValues<EngineMountLayout>())
+        {
+            var els = AircraftPropulsionAndTailBuilder.BuildNozzles(new NozzleSpec { Style = nStyle, Layout = eLayout, VectorPitchDeg = 12 }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+        }
+
+        // 4. All 4 Tail styles + Canards + Ventral Strakes
+        foreach (var tStyle in Enum.GetValues<TailStyle>())
+        {
+            var els = AircraftPropulsionAndTailBuilder.BuildTailAndStabilizers(new TailSpec
+            {
+                Style = tStyle,
+                IncludeHorizStabilators = true,
+                IncludeCanards = true,
+                IncludeVentralStrakes = true
+            }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+        }
+
+        // 5. All 4 Ordnance stores & both Landing Gear styles + Clearance check
+        foreach (var oType in Enum.GetValues<OrdnanceType>())
+        {
+            var els = AircraftOrdnanceAndGearBuilder.BuildOrdnancePylons(new OrdnanceSpec { Loadout = oType }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+        }
+
+        var fuseScene = SceneBuilder.Build(fuseDoc);
+        foreach (var gStyle in Enum.GetValues<LandingGearStyle>())
+        {
+            var (els, report) = AircraftOrdnanceAndGearBuilder.BuildLandingGear(new LandingGearSpec { Style = gStyle }, mounts, fuseScene.TotalBounds);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Layers.ContainsKey("landing_gear_deployed"));
+            Assert.True(doc.Layers.ContainsKey("landing_gear_retracted"));
+            Assert.True(report.BellyClearanceMeters > 0.2);
+            Assert.True(report.MaxTailStrikePitchDeg > 0);
+        }
+    }
+
+    [Fact]
+    public void LiveBilateralSymmetry_MovesRotatesDeletesAndInsertsMirroredTwins()
+    {
+        var src = """
+            BOX hull_gray POS  2.0 1.0 -1.0 SIZE 1 1 2 ROT 5 10 15
+            BOX hull_gray POS -2.0 1.0 -1.0 SIZE 1 1 2 ROT 5 -10 -15
+            BOX hull_gray POS  0.0 1.0  0.0 SIZE 2 1 4
+            """;
+        var doc = TdcadParser.Parse(src);
+
+        // Moving line 1 (+X) by (+0.5, +0.2, -0.3) must automatically move line 2 (-X) by (-0.5, +0.2, -0.3)!
+        string moved = TransformService.TranslateLinesSymmetricX(src, doc, [1], new Vec3(0.5, 0.2, -0.3));
+        var movedDoc = TdcadParser.Parse(moved);
+        var b1 = Assert.IsType<BoxElement>(movedDoc.GetLine(1)!.Element);
+        var b2 = Assert.IsType<BoxElement>(movedDoc.GetLine(2)!.Element);
+        Assert.Equal(2.5, b1.Position.X, 4);
+        Assert.Equal(-2.5, b2.Position.X, 4);
+        Assert.Equal(1.2, b2.Position.Y, 4);
+        Assert.Equal(-1.3, b2.Position.Z, 4);
+
+        // Rotating line 1 by (0, +15, 0) must rotate twin line 2 by (0, -15, 0)
+        string rotated = TransformService.RotateLinesSymmetricX(moved, movedDoc, [1], new Vec3(0, 15, 0));
+        var rotDoc = TdcadParser.Parse(rotated);
+        var rb1 = Assert.IsType<BoxElement>(rotDoc.GetLine(1)!.Element);
+        var rb2 = Assert.IsType<BoxElement>(rotDoc.GetLine(2)!.Element);
+        Assert.Equal(25.0, rb1.RotationDeg.Y, 4);
+        Assert.Equal(-25.0, rb2.RotationDeg.Y, 4);
+
+        // Deleting line 1 must also delete twin line 2 while keeping centerline line 3
+        string deleted = TransformService.DeleteLinesSymmetricX(rotated, rotDoc, [1]);
+        var delDoc = TdcadParser.Parse(deleted);
+        Assert.Single(delDoc.GetMainGeometryLines());
+
+        // Inserting an off-center element expands with its mirror; centerline element stays single
+        var expanded = TransformService.ExpandOffCenterWithMirrorX(
+        [
+            new BoxElement { Material = "hull_gray", Position = new Vec3(3.0, 1.0, 0), Size = Vec3.One },
+            new BoxElement { Material = "hull_gray", Position = new Vec3(0.0, 1.0, 0), Size = Vec3.One }
+        ]);
+        Assert.Equal(3, expanded.Count);
+    }
 }

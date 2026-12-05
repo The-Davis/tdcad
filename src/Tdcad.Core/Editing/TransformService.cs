@@ -257,6 +257,122 @@ public static class TransformService
         return clone;
     }
 
+    public static Vec3 GetAnchorPosition(GeometryElement element) => element switch
+    {
+        PtElement pt => pt.Position,
+        LineElement ln => (ln.P1 + ln.P2) * 0.5,
+        TriElement tri => (tri.P1 + tri.P2 + tri.P3) / 3.0,
+        QuadElement q => (q.P1 + q.P2 + q.P3 + q.P4) * 0.25,
+        BoxElement b => b.Position,
+        WedgeElement w => w.Position,
+        CylElement c => c.Position,
+        RefElement r => r.Position,
+        GreebleElement g => g.Position,
+        _ => Vec3.Zero
+    };
+
+    /// <summary>
+    /// Finds a matching X-mirrored twin line in the same document (same element type at (-X, Y, Z) within tolerance).
+    /// Returns null for centerline elements (|X| &lt; 0.04) or if no twin exists.
+    /// </summary>
+    public static int? FindMirroredTwinLine(TdcadDocument doc, int lineNumber, double tolerance = 0.08)
+    {
+        var srcLine = doc.GetLine(lineNumber);
+        if (srcLine?.Element is not GeometryElement srcGeom || srcLine.SubmodelScope is not null)
+            return null;
+
+        Vec3 anchor = GetAnchorPosition(srcGeom);
+        if (System.Math.Abs(anchor.X) < 0.04) return null;
+
+        Vec3 target = new(-anchor.X, anchor.Y, anchor.Z);
+        double bestDist = tolerance;
+        int? bestLine = null;
+
+        foreach (var cand in doc.GetMainGeometryLines())
+        {
+            if (cand.LineNumber == lineNumber) continue;
+            if (cand.Element is not GeometryElement candGeom) continue;
+            if (candGeom.GetType() != srcGeom.GetType()) continue;
+
+            double dist = Vec3.Distance(GetAnchorPosition(candGeom), target);
+            if (dist <= bestDist)
+            {
+                bestDist = dist;
+                bestLine = cand.LineNumber;
+            }
+        }
+        return bestLine;
+    }
+
+    public static string TranslateLinesSymmetricX(string source, TdcadDocument doc, IEnumerable<int> lineNumbers, Vec3 delta)
+    {
+        var selected = new HashSet<int>(lineNumbers);
+        var lines = source.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n');
+        var mirroredDelta = new Vec3(-delta.X, delta.Y, delta.Z);
+        var movedTwins = new HashSet<int>();
+
+        foreach (int ln in selected)
+        {
+            var docLine = doc.GetLine(ln);
+            if (docLine?.Element is not GeometryElement geom) continue;
+            lines[ln - 1] = FormatPreservingIndentAndComment(lines[ln - 1], Translate(geom, delta));
+
+            int? twin = FindMirroredTwinLine(doc, ln);
+            if (twin.HasValue && !selected.Contains(twin.Value) && movedTwins.Add(twin.Value))
+            {
+                var twinGeom = (GeometryElement)doc.GetLine(twin.Value)!.Element!;
+                lines[twin.Value - 1] = FormatPreservingIndentAndComment(lines[twin.Value - 1], Translate(twinGeom, mirroredDelta));
+            }
+        }
+        return string.Join(Environment.NewLine, lines);
+    }
+
+    public static string RotateLinesSymmetricX(string source, TdcadDocument doc, IEnumerable<int> lineNumbers, Vec3 deltaEulerDeg)
+    {
+        var selected = new HashSet<int>(lineNumbers);
+        var lines = source.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n');
+        var mirroredRot = new Vec3(deltaEulerDeg.X, -deltaEulerDeg.Y, -deltaEulerDeg.Z);
+        var movedTwins = new HashSet<int>();
+
+        foreach (int ln in selected)
+        {
+            var docLine = doc.GetLine(ln);
+            if (docLine?.Element is not GeometryElement geom) continue;
+            lines[ln - 1] = FormatPreservingIndentAndComment(lines[ln - 1], Rotate(geom, deltaEulerDeg));
+
+            int? twin = FindMirroredTwinLine(doc, ln);
+            if (twin.HasValue && !selected.Contains(twin.Value) && movedTwins.Add(twin.Value))
+            {
+                var twinGeom = (GeometryElement)doc.GetLine(twin.Value)!.Element!;
+                lines[twin.Value - 1] = FormatPreservingIndentAndComment(lines[twin.Value - 1], Rotate(twinGeom, mirroredRot));
+            }
+        }
+        return string.Join(Environment.NewLine, lines);
+    }
+
+    public static string DeleteLinesSymmetricX(string source, TdcadDocument doc, IEnumerable<int> lineNumbers)
+    {
+        var toDelete = new HashSet<int>(lineNumbers);
+        foreach (int ln in lineNumbers.ToList())
+        {
+            int? twin = FindMirroredTwinLine(doc, ln);
+            if (twin.HasValue) toDelete.Add(twin.Value);
+        }
+        return DeleteLines(source, toDelete);
+    }
+
+    public static List<TdcadElement> ExpandOffCenterWithMirrorX(IEnumerable<TdcadElement> elements)
+    {
+        var result = new List<TdcadElement>();
+        foreach (var el in elements)
+        {
+            result.Add(el);
+            if (el is GeometryElement g && System.Math.Abs(GetAnchorPosition(g).X) > 0.05)
+                result.Add(MirrorX(g));
+        }
+        return result;
+    }
+
     public static string MirrorLinesX(string source, TdcadDocument doc, IEnumerable<int> lineNumbers)
     {
         var lines = source.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n').ToList();
