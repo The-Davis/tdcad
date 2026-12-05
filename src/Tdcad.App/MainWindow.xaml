@@ -33,6 +33,7 @@
                 <MenuItem Header="_Redo" InputGestureText="Ctrl+Y" Click="Redo_Click"/>
                 <Separator/>
                 <MenuItem Header="_Duplicate Selected" InputGestureText="Ctrl+D" Click="Duplicate_Click"/>
+                <MenuItem Header="_Mirror Selected Across X (L ↔ R)" Click="MirrorSelectedX_Click"/>
                 <MenuItem Header="De_lete Selected" InputGestureText="Del" Click="DeleteSelected_Click"/>
                 <MenuItem Header="_Numeric Move / Rotate..." InputGestureText="Ctrl+M" Click="NumericTransform_Click"/>
                 <Separator/>
@@ -70,6 +71,38 @@
                 <MenuItem Header="_Clear Face Workplane" Click="ClearWorkplane_Click"/>
             </MenuItem>
         </Menu>
+
+        <!-- Design Mode Switcher Strip -->
+        <Border DockPanel.Dock="Top" Background="#161D28" BorderBrush="#2C3545" BorderThickness="0,1,0,0" Padding="6,4">
+            <DockPanel LastChildFill="False">
+                <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" VerticalAlignment="Center">
+                    <TextBlock Text="Design Mode:" VerticalAlignment="Center" Margin="2,0,6,0"
+                               Foreground="#9FB0C9" FontWeight="SemiBold" FontSize="11.5"/>
+                    <Button x:Name="ModeBtnHuman" Content="Human Scale" Padding="9,3" Margin="2,0" FontSize="11.5"
+                            Click="ModeBtnHuman_Click" ToolTip="1.8m scale — Battle armor, weapons, human-sized drones"/>
+                    <Button x:Name="ModeBtnVehicles" Content="Vehicles" Padding="9,3" Margin="2,0" FontSize="11.5"
+                            Click="ModeBtnVehicles_Click" ToolTip="4–10m scale — Tanks, APCs, wheeled &amp; tracked ground craft"/>
+                    <Button x:Name="ModeBtnMechs" Content="Mechs" Padding="9,3" Margin="2,0" FontSize="11.5"
+                            Click="ModeBtnMechs_Click" ToolTip="8–16m scale — Bipedal &amp; quadrupedal combat walkers"/>
+                    <Button x:Name="ModeBtnAircraft" Content="Aircraft" Padding="9,3" Margin="2,0" FontSize="11.5"
+                            Click="ModeBtnAircraft_Click" ToolTip="10–24m scale — Aerospace fighters, gunships, VTOLs"/>
+                    <Button x:Name="ModeBtnStarships" Content="Starships" Padding="9,3" Margin="2,0" FontSize="11.5"
+                            Click="ModeBtnStarships_Click" ToolTip="30–300m+ scale — Corvettes, frigates, capital ships"/>
+
+                    <Border Width="1" Background="#323D50" Margin="10,2"/>
+
+                    <CheckBox x:Name="ScaleOverlayCheck" Content="Show Scale Guide" VerticalAlignment="Center"
+                              FontSize="11.5" Foreground="#38BDF8"
+                              Checked="ScaleOverlayCheck_Changed" Unchecked="ScaleOverlayCheck_Changed"
+                              ToolTip="Toggle non-destructive 3D scale reference overlay (human mannequin, vehicle envelope, mech skeleton, aircraft sweep guides, starship decks)"/>
+                    <Button Content="Mirror X" Padding="7,2" Margin="8,0,0,0" FontSize="11"
+                            Click="MirrorSelectedX_Click" ToolTip="Duplicate &amp; mirror selected element(s) across X=0"/>
+                </StackPanel>
+
+                <TextBlock x:Name="ModeScaleSummaryText" DockPanel.Dock="Right" VerticalAlignment="Center"
+                           FontSize="11.5" Foreground="#7DD3FC" Margin="8,0,4,0"/>
+            </DockPanel>
+        </Border>
 
         <!-- MLCad-Inspired Precision Movement & Cutaway Toolbar -->
         <Border DockPanel.Dock="Top" Background="#1B212B" BorderBrush="#2C3545" BorderThickness="0,1,0,1" Padding="6,4">
@@ -273,6 +306,48 @@
                                 <Button Content="Insert Selected Part" Padding="8,4" Margin="0,0,6,0" Click="InsertSelectedPart_Click"/>
                                 <Button Content="Save Selection as Sub-Model" Padding="8,4" Click="SaveSelectionAsSubmodel_Click"/>
                             </StackPanel>
+                        </StackPanel>
+                    </ScrollViewer>
+                </TabItem>
+
+                <!-- Tab 4: Contextual Design Mode Helpers -->
+                <TabItem x:Name="ModeHelpersTab" Header="Mode Helpers">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel Margin="10">
+                            <Border Background="#1B2535" BorderBrush="#38BDF8" BorderThickness="1" CornerRadius="4" Padding="9" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <TextBlock x:Name="ModeHelperTitleText" Text="Starships Mode" FontSize="13.5" FontWeight="SemiBold" Foreground="#38BDF8"/>
+                                    <TextBlock x:Name="ModeHelperScaleText" Text="30–300 m+ capital scale | Grid: 5.0 m" FontSize="11" Foreground="#93C5FD" Margin="0,2,0,4"/>
+                                    <TextBlock x:Name="ModeHelperDescText" FontSize="11.5" Foreground="#CBD5E1" TextWrapping="Wrap"/>
+                                    <WrapPanel Margin="0,8,0,0">
+                                        <Button Content="New Blank in Mode" Padding="8,4" Margin="0,0,6,4" FontSize="11"
+                                                Click="NewBlankInMode_Click"
+                                                ToolTip="Start a fresh model calibrated for this design mode with the 3D scale guide enabled"/>
+                                        <Button Content="Frame Scale Guide" Padding="8,4" Margin="0,0,6,4" FontSize="11"
+                                                Click="FrameScaleGuide_Click"
+                                                ToolTip="Zoom all viewports to this mode's scale reference"/>
+                                        <Button Content="Mirror Selected (X)" Padding="8,4" Margin="0,0,0,4" FontSize="11"
+                                                Click="MirrorSelectedX_Click"/>
+                                    </WrapPanel>
+                                </StackPanel>
+                            </Border>
+
+                            <TextBlock Text="Mode Helper Tools (POC)" FontWeight="SemiBold" Margin="0,0,0,6"/>
+                            <StackPanel x:Name="ModeHelperButtonsPanel" Margin="0,0,0,12"/>
+
+                            <Border Background="#151B24" BorderBrush="#2C3545" BorderThickness="1" CornerRadius="4" Padding="9">
+                                <StackPanel>
+                                    <TextBlock Text="Planned Roadmap for This Mode" FontWeight="SemiBold" Foreground="#A5B4FC" Margin="0,0,0,4"/>
+                                    <ItemsControl x:Name="ModeRoadmapList">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <TextBlock Text="{Binding}" FontSize="11.5" Foreground="#94A3B8"
+                                                           TextWrapping="Wrap" Margin="0,2,0,2"/>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </Border>
                         </StackPanel>
                     </ScrollViewer>
                 </TabItem>

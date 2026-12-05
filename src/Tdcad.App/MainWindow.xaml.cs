@@ -16,6 +16,7 @@ using Tdcad.Core.Editing;
 using Tdcad.Core.Export;
 using Tdcad.Core.Greebling;
 using Tdcad.Core.Math;
+using Tdcad.Core.Modes;
 using Tdcad.Core.Parser;
 using Tdcad.Core.Scene;
 
@@ -32,6 +33,10 @@ public partial class MainWindow : Window
     private readonly ClipPlaneSettings _clipPlane = new();
     private FacePickHit? _activeWorkplane;
     private bool _showGrid = true;
+    private DesignMode _activeMode = DesignMode.Starships;
+    private DesignModeProfile _activeProfile = DesignModeCatalog.Get(DesignMode.Starships);
+    private ReferenceOverlayData _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Starships);
+    private bool _showReferenceOverlay;
 
     private readonly ViewportControl[] _viewports;
     private readonly List<DetachedViewportWindow> _detachedWindows = [];
@@ -70,6 +75,13 @@ public partial class MainWindow : Window
 
         SetActiveViewport(VpBotRight);
 
+        // Restore persisted design mode & scale overlay toggle
+        if (Enum.TryParse<DesignMode>(_settings.LastDesignMode, true, out var savedMode))
+            _activeMode = savedMode;
+        _showReferenceOverlay = _settings.ShowReferenceOverlay;
+        ScaleOverlayCheck.IsChecked = _showReferenceOverlay;
+        SetDesignMode(_activeMode, announce: false);
+
         _parseDebounce = new DispatcherTimer(TimeSpan.FromMilliseconds(120), DispatcherPriority.Background, (_, _) =>
         {
             _parseDebounce?.Stop();
@@ -86,6 +98,8 @@ public partial class MainWindow : Window
             UserSettingsService.CaptureWindowPlacement(this, _settings);
             if (!string.IsNullOrWhiteSpace(_document.FilePath))
                 UserSettingsService.RememberFile(_settings, _document.FilePath);
+            _settings.LastDesignMode = _activeMode.ToString();
+            _settings.ShowReferenceOverlay = _showReferenceOverlay;
             UserSettingsService.Save(_settings);
         };
         Closed += (_, _) =>
@@ -136,6 +150,8 @@ public partial class MainWindow : Window
         vp.ClipPlaneProvider = () => _clipPlane;
         vp.WorkplaneProvider = () => _activeWorkplane;
         vp.ShowGridProvider = () => _showGrid;
+        vp.ModeProfileProvider = () => _activeProfile;
+        vp.ReferenceOverlayProvider = () => _showReferenceOverlay ? _referenceOverlay : null;
         vp.Activated += SetActiveViewport;
         vp.ElementPicked += Viewport_ElementPicked;
         vp.MaximizeRequested += ToggleMaximizeViewport;
@@ -483,7 +499,7 @@ public partial class MainWindow : Window
         StepZBox.Text = _nudge.StepZ.ToString("0.###", CultureInfo.InvariantCulture);
         RotStepBox.Text = _nudge.RotationStepDeg.ToString("0.###", CultureInfo.InvariantCulture);
         _suppressStepSync = false;
-        StatusText.Text = $"Grid step set to {NudgeSettings.DefaultPresets[idx].Name} (ΔX={_nudge.StepX}, ΔY={_nudge.StepY}, ΔZ={_nudge.StepZ}, Rot={_nudge.RotationStepDeg}°)";
+        StatusText.Text = $"Grid step set to {_nudge.ActivePresets[idx].Name} (ΔX={_nudge.StepX}, ΔY={_nudge.StepY}, ΔZ={_nudge.StepZ}, Rot={_nudge.RotationStepDeg}°)";
     }
 
     private void StepBox_TextChanged(object sender, TextChangedEventArgs e)
@@ -1229,5 +1245,274 @@ public partial class MainWindow : Window
         string withoutOld = TransformService.DeleteLines(CodeEditor.Text, _selectedLines);
         _selectedLines.Clear();
         ApplyProgrammaticEdit(withoutOld + sb.ToString(), $"Packaged {geomLines.Count} element(s) into reusable sub-model #{smName}.");
+    }
+
+    // === Design Modes & Contextual Mode Helpers ===
+
+    private static readonly SolidColorBrush ModeActiveBg = new(Color.FromRgb(0x0E, 0x4A, 0x6F));
+    private static readonly SolidColorBrush ModeActiveBorder = new(Color.FromRgb(0x38, 0xBD, 0xF8));
+
+    private void SetDesignMode(DesignMode mode, bool announce = true)
+    {
+        _activeMode = mode;
+        _activeProfile = DesignModeCatalog.Get(mode);
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode);
+
+        // Apply mode-calibrated coarse/medium/fine/micro nudge steps
+        _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
+        _suppressStepSync = true;
+        StepXBox.Text = _nudge.StepX.ToString("0.###", CultureInfo.InvariantCulture);
+        StepYBox.Text = _nudge.StepY.ToString("0.###", CultureInfo.InvariantCulture);
+        StepZBox.Text = _nudge.StepZ.ToString("0.###", CultureInfo.InvariantCulture);
+        RotStepBox.Text = _nudge.RotationStepDeg.ToString("0.###", CultureInfo.InvariantCulture);
+        _suppressStepSync = false;
+
+        // Highlight active mode button
+        var modeButtons = new (DesignMode Mode, Button Btn)[]
+        {
+            (DesignMode.HumanScale, ModeBtnHuman),
+            (DesignMode.Vehicles, ModeBtnVehicles),
+            (DesignMode.Mechs, ModeBtnMechs),
+            (DesignMode.Aircraft, ModeBtnAircraft),
+            (DesignMode.Starships, ModeBtnStarships)
+        };
+        foreach (var (m, btn) in modeButtons)
+        {
+            bool active = m == mode;
+            if (active)
+            {
+                btn.Background = ModeActiveBg;
+                btn.BorderBrush = ModeActiveBorder;
+                btn.FontWeight = FontWeights.SemiBold;
+            }
+            else
+            {
+                btn.ClearValue(BackgroundProperty);
+                btn.ClearValue(BorderBrushProperty);
+                btn.FontWeight = FontWeights.Normal;
+            }
+        }
+
+        ModeScaleSummaryText.Text = _activeProfile.ScaleSummary;
+        ModeHelpersTab.Header = $"Mode: {_activeProfile.ShortLabel}";
+        ModeHelperTitleText.Text = $"{_activeProfile.DisplayName} Mode";
+        ModeHelperScaleText.Text = _activeProfile.ScaleSummary;
+        ModeHelperDescText.Text = _activeProfile.Description;
+        ModeRoadmapList.ItemsSource = _activeProfile.RoadmapHighlights.Select(h => "• " + h).ToList();
+
+        RebuildModeHelperButtons();
+        RedrawAllViewports();
+
+        if (announce)
+            StatusText.Text = $"Switched to {_activeProfile.DisplayName} mode ({_activeProfile.ScaleSummary})";
+    }
+
+    private void RebuildModeHelperButtons()
+    {
+        ModeHelperButtonsPanel.Children.Clear();
+
+        void AddToolButton(string title, string subtitle, Action action)
+        {
+            var sp = new StackPanel { HorizontalAlignment = HorizontalAlignment.Left };
+            sp.Children.Add(new TextBlock { Text = title, FontWeight = FontWeights.SemiBold, FontSize = 12 });
+            sp.Children.Add(new TextBlock { Text = subtitle, FontSize = 10.5, Foreground = new SolidColorBrush(Color.FromRgb(0x94, 0xA3, 0xB8)), TextWrapping = TextWrapping.Wrap });
+
+            var btn = new Button
+            {
+                Content = sp,
+                HorizontalContentAlignment = HorizontalAlignment.Left,
+                Padding = new Thickness(10, 6, 10, 6),
+                Margin = new Thickness(0, 0, 0, 6)
+            };
+            btn.Click += (_, _) => action();
+            ModeHelperButtonsPanel.Children.Add(btn);
+        }
+
+        switch (_activeMode)
+        {
+            case DesignMode.HumanScale:
+                AddToolButton(
+                    "Insert 1.8m Human Dummy (Cutaway Layer)",
+                    "Adds an editable 1.80m human mannequin on cutaway layer 'ref_human' to build armor around.",
+                    () => AppendElementLines(DesignModeHelpers.BuildHumanMannequinCutaway(), "Inserted 1.8m human dummy on cutaway layer 'ref_human'."));
+                AddToolButton(
+                    "Insert Battle Armor Starter Kit",
+                    "Drops chest cuirass, backplate, helmet + visor, symmetric pauldrons, and greaves aligned to 1.8m dummy.",
+                    () => AppendElementLines(DesignModeHelpers.BuildBattleArmorStarter(), "Inserted human-scale battle armor starter kit."));
+                AddToolButton(
+                    "Insert Infantry Pulse Rifle Blank (0.86m)",
+                    "Adds an ergonomic human-scale sci-fi carbine receiver, barrel, optic, and muzzle anchor.",
+                    () => AppendElementLines(DesignModeHelpers.BuildInfantryRifleBlank(), "Inserted 0.86m infantry rifle blank."));
+                break;
+
+            case DesignMode.Vehicles:
+                AddToolButton(
+                    "Tank Tread Assembly Generator...",
+                    "Parametric track loop, drive sprocket, idler, road wheels, symmetric L+R pair, and optional side skirts.",
+                    () =>
+                    {
+                        var els = ActionDialogs.ShowTankTreadDialog(this);
+                        if (els is not null) AppendElementLines(els, $"Inserted parametric tank tread assembly ({els.Count} elements).");
+                    });
+                AddToolButton(
+                    "Quick MBT Twin Treads (5-Wheel Pair)",
+                    "One-click 5.8m tracked running gear pair with armored side skirts.",
+                    () => AppendElementLines(DesignModeHelpers.BuildTankTreadAssembly(), "Inserted MBT twin tank tread pair."));
+                AddToolButton(
+                    "Insert 6x6 Armored Wheel & Axle Set",
+                    "Generates 3 axles of rugged sci-fi armored wheels and hubs.",
+                    () => AppendElementLines(DesignModeHelpers.BuildArmoredWheelPair(), "Inserted 6x6 armored wheel & axle set."));
+                AddToolButton(
+                    "Insert Sloped Tank Turret & Main Cannon",
+                    "Adds turret ring, sloped glacis, mantlet, main cannon barrel, cupola, and muzzle anchor.",
+                    () => AppendElementLines(DesignModeHelpers.BuildTankTurret(), "Inserted sloped tank turret & main cannon."));
+                break;
+
+            case DesignMode.Mechs:
+                AddToolButton(
+                    "Insert Digitigrade Mech Leg Pair (L+R)",
+                    "Generates pelvis, hip axle, angled thighs, reverse knees, shins, ankles, and armored feet.",
+                    () => AppendElementLines(DesignModeHelpers.BuildMechLegPair(), "Inserted digitigrade mech leg pair."));
+                AddToolButton(
+                    "Insert Armored Cockpit Torso & Waist Ring",
+                    "Adds torso hull, transparent canopy, reactor backpack, and left/right shoulder hardpoint anchors.",
+                    () => AppendElementLines(DesignModeHelpers.BuildMechCockpitTorso(), "Inserted mech cockpit torso & hardpoints."));
+                AddToolButton(
+                    "Insert 9-Tube Shoulder Missile Pod",
+                    "Places a glowing 3x3 missile launcher pod at the picked face or right shoulder mount.",
+                    () =>
+                    {
+                        Vec3 pos = _activeWorkplane?.HitPoint ?? new Vec3(2.3, 8.8, 0.0);
+                        AppendElementLines(DesignModeHelpers.BuildMechMissilePod(pos), "Inserted 9-tube mech missile pod.");
+                    });
+                break;
+
+            case DesignMode.Aircraft:
+                AddToolButton(
+                    "Swept Wing Pair Generator...",
+                    "Parametric half-span, root/tip chord, sweep back, and dihedral angle for symmetric L+R wings.",
+                    () =>
+                    {
+                        var els = ActionDialogs.ShowSweptWingDialog(this, _document.Materials.Keys.OrderBy(x => x));
+                        if (els is not null) AppendElementLines(els, $"Inserted parametric swept wing pair ({els.Count} quads).");
+                    });
+                AddToolButton(
+                    "Insert Aerospace Fighter Fuselage & Canopy",
+                    "Adds sleek nose wedge, transparent bubble canopy, dorsal spine, and pitot/pylon anchors.",
+                    () => AppendElementLines(DesignModeHelpers.BuildFighterFuselage(), "Inserted aerospace fighter fuselage & canopy."));
+                AddToolButton(
+                    "Insert Canted Twin Tail Fins (L+R)",
+                    "Drops symmetric 20-degree outward-canted vertical stabilizers with accent wingtips.",
+                    () => AppendElementLines(DesignModeHelpers.BuildTwinTailFins(), "Inserted canted twin tail fins."));
+                AddToolButton(
+                    "Insert Twin Afterburner Nacelles (L+R)",
+                    "Adds symmetric rear jet/aerospace engine nacelles with glowing exhaust cores.",
+                    () => AppendElementLines(DesignModeHelpers.BuildAfterburnerNacellePair(), "Inserted twin afterburner nacelles."));
+                break;
+
+            case DesignMode.Starships:
+                AddToolButton(
+                    "Insert 3-Deck Modular Hull Section (Cutaway)",
+                    "Creates outer hull plates on 'outer_hull' layer + 3 interior decks & core conduit on 'interior' layer.",
+                    () => AppendElementLines(DesignModeHelpers.BuildStarshipDeckSection(), "Inserted 3-deck modular starship hull section."));
+                AddToolButton(
+                    "Insert Command Bridge Tower & Sensor Mast",
+                    "Drops tiered command superstructure with transparent bridge windows and comms array.",
+                    () => AppendElementLines(DesignModeHelpers.BuildBridgeTower(), "Inserted starship command bridge tower."));
+                AddToolButton(
+                    "Insert 2x2 Capital Engine Thruster Bank",
+                    "Adds a symmetric cluster of 4 heavy ion engines with glowing thrust cores.",
+                    () => AppendElementLines(DesignModeHelpers.BuildEngineBank(), "Inserted 2x2 capital engine bank."));
+                AddToolButton(
+                    "Insert Twin-Barrel Capital Turret",
+                    "Places a naval dual-gun turret at the picked face or dorsal centerline.",
+                    () =>
+                    {
+                        Vec3 pos = _activeWorkplane?.HitPoint ?? new Vec3(0, 5.0, 4.0);
+                        AppendElementLines(DesignModeHelpers.BuildCapitalTurret(pos), "Inserted twin-barrel capital turret.");
+                    });
+                break;
+        }
+    }
+
+    private void ModeBtnHuman_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.HumanScale);
+    private void ModeBtnVehicles_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Vehicles);
+    private void ModeBtnMechs_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Mechs);
+    private void ModeBtnAircraft_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Aircraft);
+    private void ModeBtnStarships_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Starships);
+
+    private void ScaleOverlayCheck_Changed(object s, RoutedEventArgs e)
+    {
+        if (ScaleOverlayCheck is null) return;
+        _showReferenceOverlay = ScaleOverlayCheck.IsChecked == true;
+        RedrawAllViewports();
+        StatusText.Text = _showReferenceOverlay
+            ? $"Showing {_activeProfile.DisplayName} 3D scale reference overlay."
+            : "Scale reference overlay hidden.";
+    }
+
+    private void MirrorSelectedX_Click(object s, RoutedEventArgs e)
+    {
+        if (_selectedLines.Count == 0)
+        {
+            StatusText.Text = "Select one or more elements first to mirror across X=0.";
+            return;
+        }
+        string updated = TransformService.MirrorLinesX(CodeEditor.Text, _document, _selectedLines);
+        ApplyProgrammaticEdit(updated, $"Mirrored {_selectedLines.Count} element(s) across X=0.");
+    }
+
+    private void NewBlankInMode_Click(object s, RoutedEventArgs e)
+    {
+        string template = $"""
+            # TDCAD {_activeProfile.DisplayName} Design ({_activeProfile.ScaleSummary})
+            UNIT meters
+
+            MAT armor_white   COLOR #DCE3EC  ROUGH 0.36  METAL 0.40
+            MAT hull_gray     COLOR #7A8696  ROUGH 0.45  METAL 0.62
+            MAT hull_dark     COLOR #363E4A  ROUGH 0.52  METAL 0.75
+            MAT accent_orange COLOR #E87A24  ROUGH 0.35  METAL 0.30
+            MAT glass_cyan    COLOR #48C4FF  ALPHA 0.30  ROUGH 0.10
+            MAT glow_cyan     COLOR #38E0FF  EMISSIVE 3.5
+            MAT glow_amber    COLOR #FFB020  EMISSIVE 3.0
+
+            LAYER outer_hull
+            LAYER interior
+            """;
+
+        _fileWatcher.Stop();
+        _activeWorkplane = null;
+        _selectedLines.Clear();
+        _showReferenceOverlay = true;
+        ScaleOverlayCheck.IsChecked = true;
+        SetEditorText(template, null, resetUndo: true, frameAll: false);
+        FrameScaleGuide_Click(s, e);
+        _isDirty = false;
+        UpdateTitle();
+        StatusText.Text = $"Started new blank {_activeProfile.DisplayName} design with 3D scale guide enabled.";
+    }
+
+    private void FrameScaleGuide_Click(object s, RoutedEventArgs e)
+    {
+        Vec3 target = _activeMode switch
+        {
+            DesignMode.HumanScale => new Vec3(0, 0.9, 0),
+            DesignMode.Vehicles => new Vec3(0, 1.2, 0),
+            DesignMode.Mechs => new Vec3(0, 4.8, 0),
+            DesignMode.Aircraft => new Vec3(0, 1.5, 0),
+            _ => Vec3.Zero
+        };
+        foreach (var vp in _viewports)
+        {
+            vp.Camera.Target = target;
+            vp.Camera.Distance = _activeProfile.DefaultCameraDistance;
+            vp.RequestRedraw();
+        }
+        foreach (var dw in _detachedWindows)
+        {
+            dw.Viewport.Camera.Target = target;
+            dw.Viewport.Camera.Distance = _activeProfile.DefaultCameraDistance;
+            dw.Viewport.RequestRedraw();
+        }
     }
 }
