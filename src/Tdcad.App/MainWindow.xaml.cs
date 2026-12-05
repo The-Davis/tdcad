@@ -40,6 +40,7 @@ public partial class MainWindow : Window
 
     private readonly DispatcherTimer _parseDebounce;
     private readonly ExternalFileWatcher _fileWatcher;
+    private readonly UserSettings _settings;
     private bool _suppressEditorSync;
     private bool _suppressStepSync;
     private bool _isDirty;
@@ -47,6 +48,10 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+
+        _settings = UserSettingsService.Load();
+        UserSettingsService.ApplyWindowBounds(this, _settings);
+        SourceInitialized += (_, _) => UserSettingsService.ApplyWindowState(this, _settings);
 
         CodeEditor.SyntaxHighlighting = TdcadSyntaxHighlighting.Create();
         CodeEditor.TextArea.Caret.PositionChanged += Caret_PositionChanged;
@@ -76,6 +81,13 @@ public partial class MainWindow : Window
         _fileWatcher.ExternalFileChanged += OnExternalFileChanged;
 
         Loaded += MainWindow_Loaded;
+        Closing += (_, _) =>
+        {
+            UserSettingsService.CaptureWindowPlacement(this, _settings);
+            if (!string.IsNullOrWhiteSpace(_document.FilePath))
+                UserSettingsService.RememberFile(_settings, _document.FilePath);
+            UserSettingsService.Save(_settings);
+        };
         Closed += (_, _) =>
         {
             _fileWatcher.Dispose();
@@ -87,6 +99,12 @@ public partial class MainWindow : Window
     {
         try
         {
+            if (!string.IsNullOrWhiteSpace(_settings.LastFilePath) && File.Exists(_settings.LastFilePath))
+            {
+                LoadDocumentFromFile(_settings.LastFilePath, frameAll: true);
+                return;
+            }
+
             string workspaceRoot = FindWorkspaceRoot();
             string samplePath = SampleAssets.EnsureSampleWorkspace(workspaceRoot);
             LoadDocumentFromFile(samplePath, frameAll: true);
@@ -154,9 +172,23 @@ public partial class MainWindow : Window
         string text = File.ReadAllText(path);
         SetEditorText(text, path, resetUndo: true, frameAll: frameAll);
         _fileWatcher.Watch(path);
+        UserSettingsService.RememberFile(_settings, path);
         _isDirty = false;
         UpdateTitle();
         StatusText.Text = $"Loaded {System.IO.Path.GetFileName(path)} (watching for external text edits)";
+    }
+
+    private string? GetPreferredDialogDirectory()
+    {
+        if (!string.IsNullOrWhiteSpace(_document.FilePath))
+        {
+            string? docDir = System.IO.Path.GetDirectoryName(_document.FilePath);
+            if (!string.IsNullOrWhiteSpace(docDir) && Directory.Exists(docDir))
+                return docDir;
+        }
+        if (!string.IsNullOrWhiteSpace(_settings.LastDirectory) && Directory.Exists(_settings.LastDirectory))
+            return _settings.LastDirectory;
+        return null;
     }
 
     private void SetEditorText(string text, string? filePath, bool resetUndo, bool frameAll)
@@ -589,6 +621,8 @@ public partial class MainWindow : Window
             Title = "Open TDCAD Model",
             Filter = "TDCAD Models (*.tdcad;*.txt)|*.tdcad;*.txt|All Files (*.*)|*.*"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            ofd.InitialDirectory = initDir;
         if (ofd.ShowDialog(this) == true)
             LoadDocumentFromFile(ofd.FileName, frameAll: true);
     }
@@ -608,6 +642,7 @@ public partial class MainWindow : Window
         }
         _fileWatcher.SuppressBriefly(800);
         File.WriteAllText(_document.FilePath, CodeEditor.Text);
+        UserSettingsService.RememberFile(_settings, _document.FilePath);
         _isDirty = false;
         UpdateTitle();
         StatusText.Text = $"Saved {_document.FilePath}";
@@ -621,12 +656,15 @@ public partial class MainWindow : Window
             Filter = "TDCAD Model (*.tdcad)|*.tdcad|All Files (*.*)|*.*",
             DefaultExt = ".tdcad"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
         if (sfd.ShowDialog(this) == true)
         {
             _document.FilePath = sfd.FileName;
             _fileWatcher.SuppressBriefly(800);
             File.WriteAllText(sfd.FileName, CodeEditor.Text);
             _fileWatcher.Watch(sfd.FileName);
+            UserSettingsService.RememberFile(_settings, sfd.FileName);
             _isDirty = false;
             UpdateTitle();
             StatusText.Text = $"Saved {sfd.FileName}";
@@ -642,6 +680,8 @@ public partial class MainWindow : Window
             DefaultExt = ".pov",
             FileName = "model.pov"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
         if (sfd.ShowDialog(this) == true)
         {
             string? baseDir = !string.IsNullOrWhiteSpace(_document.FilePath) ? System.IO.Path.GetDirectoryName(_document.FilePath) : null;
@@ -660,6 +700,8 @@ public partial class MainWindow : Window
             DefaultExt = ".glb",
             FileName = "model.glb"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
         if (sfd.ShowDialog(this) == true)
         {
             string? baseDir = !string.IsNullOrWhiteSpace(_document.FilePath) ? System.IO.Path.GetDirectoryName(_document.FilePath) : null;
@@ -678,6 +720,8 @@ public partial class MainWindow : Window
             DefaultExt = ".obj",
             FileName = "model.obj"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
         if (sfd.ShowDialog(this) == true)
         {
             string mtlName = System.IO.Path.GetFileNameWithoutExtension(sfd.FileName) + ".mtl";
@@ -701,6 +745,8 @@ public partial class MainWindow : Window
             DefaultExt = ".png",
             FileName = "tdcad_render.png"
         };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
         if (sfd.ShowDialog(this) != true) return;
 
         _activeViewport.QueueSnapshotPng(
