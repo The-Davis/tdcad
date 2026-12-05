@@ -1,0 +1,282 @@
+﻿<Window x:Class="Tdcad.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:avalon="http://icsharpcode.net/sharpdevelop/avalonedit"
+        xmlns:ctrl="clr-namespace:Tdcad.App.Controls"
+        Title="TDCAD — Sci-Fi 3D Text CAD"
+        Width="1540" Height="920"
+        MinWidth="1020" MinHeight="640"
+        WindowStartupLocation="CenterScreen"
+        Background="#14181F"
+        PreviewKeyDown="Window_OnPreviewKeyDown">
+    <DockPanel LastChildFill="True">
+        <!-- Top Menu Bar -->
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_File">
+                <MenuItem Header="_New Model" InputGestureText="Ctrl+N" Click="NewFile_Click"/>
+                <MenuItem Header="_Open .tdcad..." InputGestureText="Ctrl+O" Click="OpenFile_Click"/>
+                <MenuItem Header="Load Sci-Fi _Sample (Corvette)" Click="LoadSample_Click"/>
+                <Separator/>
+                <MenuItem Header="_Save" InputGestureText="Ctrl+S" Click="SaveFile_Click"/>
+                <MenuItem Header="Save _As..." Click="SaveAsFile_Click"/>
+                <Separator/>
+                <MenuItem Header="Export _POV-Ray Scene (.pov)..." Click="ExportPovRay_Click"/>
+                <MenuItem Header="Export _glTF 2.0 / Blender (.glb)..." Click="ExportGlb_Click"/>
+                <MenuItem Header="Export Wavefront _OBJ (.obj)..." Click="ExportObj_Click"/>
+                <MenuItem Header="Render Cool _HD Snapshot (.png)..." Click="RenderSnapshot_Click"/>
+                <Separator/>
+                <MenuItem Header="E_xit" Click="Exit_Click"/>
+            </MenuItem>
+
+            <MenuItem Header="_Edit">
+                <MenuItem Header="_Undo" InputGestureText="Ctrl+Z" Click="Undo_Click"/>
+                <MenuItem Header="_Redo" InputGestureText="Ctrl+Y" Click="Redo_Click"/>
+                <Separator/>
+                <MenuItem Header="_Duplicate Selected" InputGestureText="Ctrl+D" Click="Duplicate_Click"/>
+                <MenuItem Header="De_lete Selected" InputGestureText="Del" Click="DeleteSelected_Click"/>
+                <MenuItem Header="_Numeric Move / Rotate..." InputGestureText="Ctrl+M" Click="NumericTransform_Click"/>
+                <Separator/>
+                <MenuItem Header="_Explode / Bake Selected to Lines" Click="ExplodeSelected_Click"/>
+                <MenuItem Header="Save Selected as _Sub-Model" Click="SaveSelectionAsSubmodel_Click"/>
+            </MenuItem>
+
+            <MenuItem Header="_Insert">
+                <MenuItem Header="_Point (PT)" Click="InsertPt_Click"/>
+                <MenuItem Header="_Line (LINE)" Click="InsertLine_Click"/>
+                <MenuItem Header="_Triangle (TRI)" Click="InsertTri_Click"/>
+                <MenuItem Header="_Quad (QUAD)" Click="InsertQuad_Click"/>
+                <Separator/>
+                <MenuItem Header="_Box (BOX)" Click="InsertBox_Click"/>
+                <MenuItem Header="_Wedge / Slope (WEDGE)" Click="InsertWedge_Click"/>
+                <MenuItem Header="_Cylinder (CYL)" Click="InsertCyl_Click"/>
+                <Separator/>
+                <MenuItem Header="External _Sub-Model File (REF)..." Click="InsertExternalRef_Click"/>
+                <MenuItem Header="_Greeble Surface Patch..." Click="InsertGreeble_Click"/>
+                <MenuItem Header="Pipe / _Conduit from Selected Points" Click="BuildPipeFromPts_Click"/>
+            </MenuItem>
+
+            <MenuItem Header="_View">
+                <MenuItem Header="_Quad View (4 Viewports)" Click="QuadLayout_Click"/>
+                <MenuItem Header="Open _Detached Viewport Window" Click="OpenDetachedWindow_Click"/>
+                <Separator/>
+                <MenuItem Header="_Frame All Viewports" InputGestureText="F" Click="FrameAll_Click"/>
+                <MenuItem Header="_Reset Default Angles (Top / Front / Right / Free)" Click="ResetDefaultViews_Click"/>
+                <MenuItem x:Name="GridToggleMenu" Header="Show Reference _Grid" IsCheckable="True" IsChecked="True" Click="ToggleGrid_Click"/>
+            </MenuItem>
+
+            <MenuItem Header="_Tools">
+                <MenuItem Header="New _Material / Import Texture..." Click="NewMaterial_Click"/>
+                <MenuItem Header="_Greeble Generator..." Click="InsertGreeble_Click"/>
+                <MenuItem Header="_Clear Face Workplane" Click="ClearWorkplane_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <!-- MLCad-Inspired Precision Movement & Cutaway Toolbar -->
+        <Border DockPanel.Dock="Top" Background="#1B212B" BorderBrush="#2C3545" BorderThickness="0,1,0,1" Padding="6,4">
+            <WrapPanel VerticalAlignment="Center">
+                <!-- Step Presets -->
+                <TextBlock Text="Step:" VerticalAlignment="Center" Margin="2,0,4,0" Foreground="#9FB0C9" FontSize="11.5"/>
+                <Button Content="Coarse (F9)" Padding="6,2" Margin="1,0" FontSize="11" Click="PresetCoarse_Click"/>
+                <Button Content="Med (F10)" Padding="6,2" Margin="1,0" FontSize="11" Click="PresetMed_Click"/>
+                <Button Content="Fine (F11)" Padding="6,2" Margin="1,0" FontSize="11" Click="PresetFine_Click"/>
+                <Button Content="Micro (F12)" Padding="6,2" Margin="1,0" FontSize="11" Click="PresetMicro_Click"/>
+
+                <Border Width="1" Background="#323D50" Margin="8,2"/>
+
+                <!-- Per-Axis X / Y / Z Step Inputs -->
+                <TextBlock Text="ΔX:" VerticalAlignment="Center" Foreground="#F87171" FontWeight="SemiBold" Margin="2,0,3,0"/>
+                <TextBox x:Name="StepXBox" Text="0.5" Width="46" FontSize="11.5" Padding="3,1" TextChanged="StepBox_TextChanged"/>
+                <TextBlock Text="ΔY:" VerticalAlignment="Center" Foreground="#4ADE80" FontWeight="SemiBold" Margin="6,0,3,0"/>
+                <TextBox x:Name="StepYBox" Text="0.5" Width="46" FontSize="11.5" Padding="3,1" TextChanged="StepBox_TextChanged"/>
+                <TextBlock Text="ΔZ:" VerticalAlignment="Center" Foreground="#60A5FA" FontWeight="SemiBold" Margin="6,0,3,0"/>
+                <TextBox x:Name="StepZBox" Text="0.5" Width="46" FontSize="11.5" Padding="3,1" TextChanged="StepBox_TextChanged"/>
+                <TextBlock Text="Rot°:" VerticalAlignment="Center" Foreground="#FBBF24" FontWeight="SemiBold" Margin="6,0,3,0"/>
+                <TextBox x:Name="RotStepBox" Text="15" Width="40" FontSize="11.5" Padding="3,1" TextChanged="StepBox_TextChanged"/>
+
+                <Border Width="1" Background="#323D50" Margin="8,2"/>
+
+                <!-- Quick Nudge Buttons -->
+                <Button Content="-X" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgeNegX_Click" ToolTip="Move selected -ΔX"/>
+                <Button Content="+X" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgePosX_Click" ToolTip="Move selected +ΔX"/>
+                <Button Content="-Y" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgeNegY_Click" ToolTip="Move selected -ΔY"/>
+                <Button Content="+Y" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgePosY_Click" ToolTip="Move selected +ΔY"/>
+                <Button Content="-Z" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgeNegZ_Click" ToolTip="Move selected -ΔZ"/>
+                <Button Content="+Z" Padding="5,2" Margin="1,0" FontSize="11" Click="NudgePosZ_Click" ToolTip="Move selected +ΔZ"/>
+                <Button Content="↺Y" Padding="5,2" Margin="3,0,1,0" FontSize="11" Click="RotNegY_Click" ToolTip="Rotate selected -Rot° (Q)"/>
+                <Button Content="↻Y" Padding="5,2" Margin="1,0" FontSize="11" Click="RotPosY_Click" ToolTip="Rotate selected +Rot° (E)"/>
+
+                <Border Width="1" Background="#323D50" Margin="8,2"/>
+
+                <!-- Interactive Cutaway Section Clipping Plane -->
+                <CheckBox x:Name="ClipEnableCheck" Content="Cutaway Slice" VerticalAlignment="Center" FontSize="11.5"
+                          Checked="ClipSetting_Changed" Unchecked="ClipSetting_Changed"/>
+                <ComboBox x:Name="ClipAxisCombo" Style="{StaticResource HudComboStyle}" Width="56" Margin="5,0,4,0"
+                          SelectedIndex="0" SelectionChanged="ClipSetting_Changed">
+                    <ComboBoxItem Content="X"/>
+                    <ComboBoxItem Content="Y"/>
+                    <ComboBoxItem Content="Z"/>
+                </ComboBox>
+                <Slider x:Name="ClipPosSlider" Width="110" Minimum="-12" Maximum="12" Value="0" VerticalAlignment="Center"
+                        ValueChanged="ClipSetting_Changed"/>
+                <CheckBox x:Name="ClipInvertCheck" Content="Flip" VerticalAlignment="Center" FontSize="11" Margin="4,0,0,0"
+                          Checked="ClipSetting_Changed" Unchecked="ClipSetting_Changed"/>
+            </WrapPanel>
+        </Border>
+
+        <!-- Bottom Status Bar -->
+        <StatusBar DockPanel.Dock="Bottom" Background="#161C26" BorderBrush="#2C3545" BorderThickness="0,1,0,0">
+            <StatusBarItem>
+                <TextBlock x:Name="StatusText" Text="Ready — Arrow keys nudge selected elements | Shift+Click a surface to Stick-to-Face" FontSize="11.5"/>
+            </StatusBarItem>
+            <Separator/>
+            <StatusBarItem>
+                <TextBlock x:Name="SelectionStatusText" Text="No selection" FontSize="11.5" Foreground="#38BDF8"/>
+            </StatusBarItem>
+            <Separator/>
+            <StatusBarItem HorizontalAlignment="Right">
+                <TextBlock x:Name="StatsStatusText" Text="0 tris" FontSize="11.5" Foreground="#9FB0C9"/>
+            </StatusBarItem>
+        </StatusBar>
+
+        <!-- Main Workspace: 4-Viewport Quad Grid (Left) + Docked Studio Tabs (Right) -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2.2*" MinWidth="460"/>
+                <ColumnDefinition Width="5"/>
+                <ColumnDefinition Width="1*" MinWidth="320"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Quad Viewport Grid -->
+            <Grid x:Name="ViewportGrid" Grid.Column="0" Background="#0F1319">
+                <Grid.RowDefinitions>
+                    <RowDefinition x:Name="VpRow0" Height="*"/>
+                    <RowDefinition x:Name="VpSplitRow" Height="4"/>
+                    <RowDefinition x:Name="VpRow1" Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition x:Name="VpCol0" Width="*"/>
+                    <ColumnDefinition x:Name="VpSplitCol" Width="4"/>
+                    <ColumnDefinition x:Name="VpCol1" Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <ctrl:ViewportControl x:Name="VpTopLeft" Grid.Row="0" Grid.Column="0"/>
+                <ctrl:ViewportControl x:Name="VpTopRight" Grid.Row="0" Grid.Column="2"/>
+                <ctrl:ViewportControl x:Name="VpBotLeft" Grid.Row="2" Grid.Column="0"/>
+                <ctrl:ViewportControl x:Name="VpBotRight" Grid.Row="2" Grid.Column="2"/>
+
+                <GridSplitter x:Name="HGridSplitter" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3"
+                              Height="4" HorizontalAlignment="Stretch" Background="#263042"/>
+                <GridSplitter x:Name="VGridSplitter" Grid.Row="0" Grid.Column="1" Grid.RowSpan="3"
+                              Width="4" VerticalAlignment="Stretch" Background="#263042"/>
+            </Grid>
+
+            <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Stretch" Background="#263042"/>
+
+            <!-- Right Studio Panel: Text Editor | Materials & Layers | Greeble & Parts -->
+            <TabControl Grid.Column="2" Background="#161B24" Margin="0">
+                <!-- Tab 1: Live Text / Line Editor -->
+                <TabItem Header="Text / Lines">
+                    <DockPanel>
+                        <Border DockPanel.Dock="Top" Background="#1B212B" Padding="6,4" BorderBrush="#2C3545" BorderThickness="0,0,0,1">
+                            <DockPanel>
+                                <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                                    <Button Content="+ Box" Padding="6,2" FontSize="11" Margin="2,0" Click="InsertBox_Click"/>
+                                    <Button Content="+ Quad" Padding="6,2" FontSize="11" Margin="2,0" Click="InsertQuad_Click"/>
+                                    <Button Content="+ Tri" Padding="6,2" FontSize="11" Margin="2,0" Click="InsertTri_Click"/>
+                                    <Button Content="Explode" Padding="6,2" FontSize="11" Margin="2,0" Click="ExplodeSelected_Click"
+                                            ToolTip="Convert selected BOX or GREEBLE into explicit editable lines"/>
+                                </StackPanel>
+                                <TextBlock x:Name="FileBadgeText" Text="Unsaved (.tdcad)" VerticalAlignment="Center"
+                                           FontSize="11.5" Foreground="#9FB0C9" TextTrimming="CharacterEllipsis"/>
+                            </DockPanel>
+                        </Border>
+
+                        <!-- Parse Diagnostics Bar -->
+                        <Border x:Name="DiagnosticsBar" DockPanel.Dock="Bottom" Background="#3B1A1F"
+                                BorderBrush="#EF4444" BorderThickness="0,1,0,0" Padding="6,4" Visibility="Collapsed">
+                            <TextBlock x:Name="DiagnosticsText" Foreground="#FCA5A5" FontSize="11" TextWrapping="Wrap"/>
+                        </Border>
+
+                        <avalon:TextEditor x:Name="CodeEditor"
+                                           FontFamily="Cascadia Mono, Consolas, Courier New"
+                                           FontSize="12.5"
+                                           ShowLineNumbers="True"
+                                           Background="#11151C"
+                                           Foreground="#E6ECF5"
+                                           LineNumbersForeground="#5A6980"
+                                           WordWrap="False"
+                                           TextChanged="CodeEditor_TextChanged"/>
+                    </DockPanel>
+                </TabItem>
+
+                <!-- Tab 2: Materials, Textures & Cutaway Layers -->
+                <TabItem Header="Materials &amp; Layers">
+                    <Grid Margin="8">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="1.3*"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="1*"/>
+                        </Grid.RowDefinitions>
+
+                        <DockPanel Grid.Row="0" Margin="0,0,0,6">
+                            <TextBlock Text="Materials (Colors, Textures &amp; Transparency)" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <Button Content="+ New / Texture" Padding="8,3" FontSize="11" Margin="4,0,0,0" Click="NewMaterial_Click"/>
+                                <Button Content="Edit" Padding="8,3" FontSize="11" Margin="4,0,0,0" Click="EditSelectedMaterial_Click"/>
+                                <Button Content="Apply" Padding="8,3" FontSize="11" Margin="4,0,0,0" Click="ApplySelectedMaterial_Click"
+                                        ToolTip="Apply selected material to currently selected 3D element(s)"/>
+                            </StackPanel>
+                        </DockPanel>
+
+                        <ListBox x:Name="MaterialsList" Grid.Row="1" Background="#11151C" BorderBrush="#2C3545"
+                                 MouseDoubleClick="MaterialsList_DoubleClick"/>
+
+                        <TextBlock Grid.Row="2" Text="Layers (Visibility &amp; One-Click Cutaway Transparency)"
+                                   FontWeight="SemiBold" Margin="0,10,0,6"/>
+
+                        <ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto" Background="#11151C"
+                                      BorderBrush="#2C3545" BorderThickness="1">
+                            <StackPanel x:Name="LayersPanel" Margin="6"/>
+                        </ScrollViewer>
+                    </Grid>
+                </TabItem>
+
+                <!-- Tab 3: Greebling & Sub-Models -->
+                <TabItem Header="Greeble &amp; Parts">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel Margin="10">
+                            <Border Background="#1D2533" BorderBrush="#38BDF8" BorderThickness="1" CornerRadius="4" Padding="8" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <TextBlock Text="Stick-to-Face Workplane" FontWeight="SemiBold" Foreground="#38BDF8"/>
+                                    <TextBlock x:Name="WorkplaneStatusText" Margin="0,3,0,6" FontSize="11.5" TextWrapping="Wrap"
+                                               Text="Shift+Click any polygon face in a viewport to align new greebles &amp; sub-models flush onto angled armor plates."/>
+                                    <Button Content="Clear Workplane (Reset to World Origin)" FontSize="11" Padding="6,3"
+                                            HorizontalAlignment="Left" Click="ClearWorkplane_Click"/>
+                                </StackPanel>
+                            </Border>
+
+                            <TextBlock Text="Procedural Greeble Generators" FontWeight="SemiBold" Margin="0,0,0,6"/>
+                            <UniformGrid Columns="2" Margin="0,0,0,6">
+                                <Button Content="Armor Panels" Margin="2" Padding="6,6" Click="QuickGreeblePanels_Click"/>
+                                <Button Content="Hull Ribs" Margin="2" Padding="6,6" Click="QuickGreebleRibs_Click"/>
+                                <Button Content="Louver Vents" Margin="2" Padding="6,6" Click="QuickGreebleVents_Click"/>
+                                <Button Content="Tech Scatter" Margin="2" Padding="6,6" Click="QuickGreebleScatter_Click"/>
+                            </UniformGrid>
+                            <Button Content="Custom Greeble Generator Dialog..." Padding="8,6" Margin="2,0,2,4" Click="InsertGreeble_Click"/>
+                            <Button Content="Build Conduit / Pipe from Selected PT Points" Padding="8,6" Margin="2,0,2,10" Click="BuildPipeFromPts_Click"/>
+
+                            <TextBlock Text="Sub-Models &amp; Reusable Kitbash Parts (Click to Insert)" FontWeight="SemiBold" Margin="0,4,0,6"/>
+                            <ListBox x:Name="PartsLibraryList" Height="170" Background="#11151C" BorderBrush="#2C3545"
+                                     MouseDoubleClick="PartsLibraryList_DoubleClick"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                <Button Content="Insert Selected Part" Padding="8,4" Margin="0,0,6,0" Click="InsertSelectedPart_Click"/>
+                                <Button Content="Save Selection as Sub-Model" Padding="8,4" Click="SaveSelectionAsSubmodel_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </ScrollViewer>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </DockPanel>
+</Window>

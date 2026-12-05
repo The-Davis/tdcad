@@ -1,0 +1,55 @@
+<UserControl x:Class="Tdcad.App.Controls.ViewportControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:gl="clr-namespace:OpenTK.Wpf;assembly=GLWpfControl"
+             Focusable="True">
+    <Border x:Name="OuterBorder" BorderBrush="#2C3545" BorderThickness="1.5" Background="#14181F">
+        <Grid>
+            <gl:GLWpfControl x:Name="GlControl"
+                             Render="GlControl_OnRender"
+                             MouseDown="GlControl_OnMouseDown"
+                             MouseUp="GlControl_OnMouseUp"
+                             MouseMove="GlControl_OnMouseMove"
+                             MouseWheel="GlControl_OnMouseWheel"/>
+
+            <!-- Floating top HUD bar -->
+            <Border VerticalAlignment="Top" HorizontalAlignment="Stretch"
+                    Background="#B8121720" Padding="4,3" BorderBrush="#4038BDF8" BorderThickness="0,0,0,1">
+                <DockPanel LastChildFill="False">
+                    <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" VerticalAlignment="Center">
+                        <ComboBox x:Name="PresetCombo" Style="{StaticResource HudComboStyle}" Width="84"
+                                  ToolTip="Toggle between fixed preprogrammed angles and Free 3D orbit"
+                                  SelectionChanged="PresetCombo_OnSelectionChanged"/>
+                        <Button x:Name="OrbitToggleButton" Style="{StaticResource HudButtonStyle}"
+                                Click="OrbitToggleButton_OnClick"
+                                ToolTip="Quick toggle between Locked Fixed Angle and Free Orbit"/>
+                        <ComboBox x:Name="DisplayModeCombo" Style="{StaticResource HudComboStyle}" Width="118" Margin="3,0,0,0"
+                                  ToolTip="Viewport display mode (includes Cool Render Mode)"
+                                  SelectionChanged="DisplayModeCombo_OnSelectionChanged"/>
+                        <ComboBox x:Name="CoolStyleCombo" Style="{StaticResource HudComboStyle}" Width="108" Margin="3,0,0,0"
+                                  Visibility="Collapsed"
+                                  ToolTip="Cool Render lighting style"
+                                  SelectionChanged="CoolStyleCombo_OnSelectionChanged"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
+                        <Button x:Name="ProjButton" Content="Ortho" Style="{StaticResource HudButtonStyle}"
+                                Click="ProjButton_OnClick" ToolTip="Toggle Orthographic / Perspective projection"/>
+                        <Button Content="Fit" Style="{StaticResource HudButtonStyle}"
+                                Click="FitButton_OnClick" ToolTip="Zoom to fit model (F)"/>
+                        <Button x:Name="PopOutButton" Content="↗" Style="{StaticResource HudButtonStyle}" Width="28" Padding="0"
+                                Click="PopOutButton_OnClick" ToolTip="Open this viewport in a separate detached window"/>
+                        <Button x:Name="MaxButton" Content="⤢" Style="{StaticResource HudButtonStyle}" Width="28" Padding="0"
+                                Click="MaxButton_OnClick" ToolTip="Maximize / Restore this viewport"/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+
+            <!-- Bottom-left subtle camera readout -->
+            <Border VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="6,4"
+                    Background="#9010141C" CornerRadius="3" Padding="6,2" IsHitTestVisible="False">
+                <TextBlock x:Name="InfoLabel" FontSize="10.5" Foreground="#B4C2D8" FontFamily="Consolas"/>
+            </Border>
+        </Grid>
+    </Border>
+</UserControl>

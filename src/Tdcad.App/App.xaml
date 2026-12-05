@@ -1,0 +1,33 @@
+﻿<Application x:Class="Tdcad.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ThemeMode="Dark"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <SolidColorBrush x:Key="CadBgBrush" Color="#14181F"/>
+            <SolidColorBrush x:Key="CadPanelBrush" Color="#1B212B"/>
+            <SolidColorBrush x:Key="CadBorderBrush" Color="#2C3545"/>
+            <SolidColorBrush x:Key="CadAccentBrush" Color="#38BDF8"/>
+            <SolidColorBrush x:Key="CadTextBrush" Color="#E6ECF5"/>
+            <SolidColorBrush x:Key="CadMutedBrush" Color="#8E9BB0"/>
+
+            <!-- Preserve Fluent Dark template via BasedOn while making HUD controls compact and crisp -->
+            <Style x:Key="HudComboStyle" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+                <Setter Property="FontSize" Value="11"/>
+                <Setter Property="Padding" Value="6,2,2,2"/>
+                <Setter Property="MinHeight" Value="24"/>
+                <Setter Property="Height" Value="26"/>
+                <Setter Property="VerticalContentAlignment" Value="Center"/>
+            </Style>
+
+            <Style x:Key="HudButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="FontSize" Value="11"/>
+                <Setter Property="Padding" Value="6,2"/>
+                <Setter Property="MinHeight" Value="24"/>
+                <Setter Property="Height" Value="26"/>
+                <Setter Property="Margin" Value="2,0"/>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
