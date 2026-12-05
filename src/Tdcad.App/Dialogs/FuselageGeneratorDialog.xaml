@@ -32,6 +32,7 @@
                     <TextBlock Text="Archetype Presets" FontWeight="SemiBold" Foreground="#9FB0C9" Margin="0,0,0,5"/>
                     <UniformGrid Columns="2" Margin="0,0,0,10">
                         <Button Content="Air Superiority (Stealth)" Margin="2" Padding="6,4" FontSize="11.5" Click="PresetAirSup_Click"/>
+                        <Button Content="Starfighter (X-Class)" Margin="2" Padding="6,4" FontSize="11.5" Click="PresetStarfighterX_Click"/>
                         <Button Content="Interceptor (Sleek)" Margin="2" Padding="6,4" FontSize="11.5" Click="PresetInterceptor_Click"/>
                         <Button Content="Space Viper (Angular)" Margin="2" Padding="6,4" FontSize="11.5" Click="PresetViper_Click"/>
                         <Button Content="Heavy Gunship (Box)" Margin="2" Padding="6,4" FontSize="11.5" Click="PresetGunship_Click"/>
@@ -91,7 +92,7 @@
                         <TextBlock x:Name="HeightVal" Grid.Row="2" Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center" FontFamily="Consolas"/>
 
                         <TextBlock Grid.Row="3" Grid.Column="0" Text="Nose Ratio:" VerticalAlignment="Center"/>
-                        <Slider x:Name="NoseRatioSlider" Grid.Row="3" Grid.Column="1" Minimum="0.18" Maximum="0.50" Value="0.34" TickFrequency="0.02" IsSnapToTickEnabled="True" ValueChanged="AnyParam_Changed"/>
+                        <Slider x:Name="NoseRatioSlider" Grid.Row="3" Grid.Column="1" Minimum="0.18" Maximum="0.66" Value="0.34" TickFrequency="0.02" IsSnapToTickEnabled="True" ValueChanged="AnyParam_Changed"/>
                         <TextBlock x:Name="NoseRatioVal" Grid.Row="3" Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center" FontFamily="Consolas"/>
 
                         <TextBlock Grid.Row="4" Grid.Column="0" Text="Tail Width Taper:" VerticalAlignment="Center"/>
@@ -147,9 +148,11 @@
                                        FontSize="10.5" Foreground="#94A3B8" TextWrapping="Wrap" Margin="0,0,0,6"/>
                             <UniformGrid Columns="2">
                                 <CheckBox x:Name="MountCockpitCb" Content="Cockpit Canopy" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
+                                <CheckBox x:Name="MountDroidCb" Content="Droid / Sensor Socket" IsChecked="False" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountWingsCb" Content="Wings (L + R)" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountTailCb" Content="Tail Fins (C / L / R)" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountEnginesCb" Content="Engines (C / L / R)" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
+                                <CheckBox x:Name="MountQuadEngCb" Content="Quad Engines (4x)" IsChecked="False" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountIntakesCb" Content="Side Intakes (L + R)" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountGearCb" Content="Landing Gear (3-pt)" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>
                                 <CheckBox x:Name="MountPylonsCb" Content="Belly Ordnance Pylon" IsChecked="True" Margin="0,2" Checked="AnyParam_Changed" Unchecked="AnyParam_Changed"/>

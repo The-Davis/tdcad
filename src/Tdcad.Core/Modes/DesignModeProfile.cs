@@ -189,9 +189,9 @@ public static class DesignModeCatalog
 
     /// <summary>
     /// Builds a non-destructive 3D visual scale reference overlay (human mannequin, vehicle envelope,
-    /// mech skeleton + pilot, aircraft sweep guides + seated pilot, or starship deck/scale bars).
+    /// mech skeleton + pilot, aircraft sweep guides + seated pilot sight-line cone, or starship deck/scale bars).
     /// </summary>
-    public static ReferenceOverlayData BuildReferenceOverlay(DesignMode mode)
+    public static ReferenceOverlayData BuildReferenceOverlay(DesignMode mode, Vec3? activeCockpitMount = null)
     {
         var data = new ReferenceOverlayData();
         switch (mode)
@@ -232,8 +232,12 @@ public static class DesignModeCatalog
                 data.Lines.Add(new OverlayLine(new Vec3(0, 1.5, 2.0), new Vec3(-span, 1.5, z30), 0.95f, 0.78f, 0.25f, 0.65f));
                 data.Lines.Add(new OverlayLine(new Vec3(0, 1.5, 2.0), new Vec3(span, 1.5, z45), 0.45f, 0.95f, 0.65f, 0.55f));
                 data.Lines.Add(new OverlayLine(new Vec3(0, 1.5, 2.0), new Vec3(-span, 1.5, z45), 0.45f, 0.95f, 0.65f, 0.55f));
-                // Seated 1.8m pilot silhouette in cockpit area (+Z = nose)
-                AddSeatedPilotOverlay(data, new Vec3(0, 1.35, 3.2), 0.95f, 0.82f, 0.30f);
+                // Seated 1.8m pilot silhouette + Pilot Sight-Line Cone (anchored to fuselage mount_cockpit when present!)
+                Vec3 seatPos = activeCockpitMount.HasValue
+                    ? activeCockpitMount.Value + new Vec3(0, -0.35, 0)
+                    : new Vec3(0, 1.35, 3.2);
+                AddSeatedPilotOverlay(data, seatPos, 0.95f, 0.82f, 0.30f);
+                AircraftCanopyBuilder.AppendPilotSightLines(data, activeCockpitMount ?? new Vec3(0, 1.75, 3.2));
                 break;
 
             case DesignMode.Starships:

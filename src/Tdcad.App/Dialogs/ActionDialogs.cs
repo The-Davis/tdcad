@@ -356,6 +356,294 @@ public static class ActionDialogs
         return null;
     }
 
+    public static List<TdcadElement>? ShowCanopyStudioDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Vec3? cockpitMount,
+        Vec3? droidMount)
+    {
+        var win = CreateBaseDialog(owner, "Canopy & Cockpit Studio", 430, 440);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 12; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(140) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["glass_cyan", "hull_dark", "armor_white"]);
+
+        var styleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.CanopyStyle>(), SelectedItem = Core.Modes.CanopyStyle.BubbleMultiSegment, Margin = new Thickness(0, 4, 0, 4) };
+        AddRowControl(grid, 0, "Canopy Style:", styleCombo);
+
+        var lenBox = AddLabeledTextBox(grid, 1, "Length (m):", "3.3");
+        var wBox = AddLabeledTextBox(grid, 2, "Width (m):", "1.18");
+        var hBox = AddLabeledTextBox(grid, 3, "Height (m):", "0.74");
+        var ribsBox = AddLabeledTextBox(grid, 4, "Frame Ribs (0–5):", "2");
+
+        var glassCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glass_cyan") ? "glass_cyan" : mats[0], Margin = new Thickness(0, 4, 0, 4) };
+        AddRowControl(grid, 5, "Glass Material:", glassCombo);
+
+        var seatsCb = new CheckBox { Content = "Include Ejection Seat(s) & HUD Glass", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(seatsCb, 6); Grid.SetColumn(seatsCb, 0); Grid.SetColumnSpan(seatsCb, 2);
+        grid.Children.Add(seatsCb);
+
+        var droidCb = new CheckBox { Content = "Include Astromech / Utility Droid Dome Behind Canopy", IsChecked = droidMount.HasValue, Margin = new Thickness(0, 4, 0, 4) };
+        Grid.SetRow(droidCb, 7); Grid.SetColumn(droidCb, 0); Grid.SetColumnSpan(droidCb, 2);
+        grid.Children.Add(droidCb);
+
+        var note = new TextBlock
+        {
+            Text = cockpitMount.HasValue
+                ? $"✓ Auto-snapping to mount_cockpit ({cockpitMount.Value.X:0.##}, {cockpitMount.Value.Y:0.##}, {cockpitMount.Value.Z:0.##}). Enable 'Show Scale Guide' to inspect Pilot Sight-Line Cone!"
+                : "Tip: Enable 'Show Scale Guide' to inspect the Seated Pilot Sight-Line Cone over the nose.",
+            FontSize = 11,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(note, 8); Grid.SetColumn(note, 0); Grid.SetColumnSpan(note, 2);
+        grid.Children.Add(note);
+
+        styleCombo.SelectionChanged += (_, _) =>
+        {
+            if (styleCombo.SelectedItem is Core.Modes.CanopyStyle st)
+            {
+                var def = Core.Modes.CanopySpec.FromStyle(st, cockpitMount, droidMount);
+                lenBox.Text = def.Length.ToString("0.##", CultureInfo.InvariantCulture);
+                wBox.Text = def.Width.ToString("0.##", CultureInfo.InvariantCulture);
+                hBox.Text = def.Height.ToString("0.##", CultureInfo.InvariantCulture);
+                ribsBox.Text = def.FrameRibCount.ToString(CultureInfo.InvariantCulture);
+            }
+        };
+
+        AddOkCancel(grid, 10, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.CanopySpec
+            {
+                Style = styleCombo.SelectedItem is Core.Modes.CanopyStyle st ? st : Core.Modes.CanopyStyle.BubbleMultiSegment,
+                MountPos = cockpitMount ?? new Vec3(0, 2.20, 2.0),
+                DroidMountPos = droidMount,
+                Length = System.Math.Max(1.6, ParseD(lenBox.Text, 3.3)),
+                Width = System.Math.Max(0.6, ParseD(wBox.Text, 1.18)),
+                Height = System.Math.Max(0.35, ParseD(hBox.Text, 0.74)),
+                FrameRibCount = System.Math.Clamp((int)ParseD(ribsBox.Text, 2), 0, 5),
+                IncludePilotSeats = seatsCb.IsChecked == true,
+                IncludeDroidDome = droidCb.IsChecked == true,
+                GlassMaterial = glassCombo.SelectedItem?.ToString() ?? "glass_cyan"
+            };
+            return Core.Modes.AircraftCanopyBuilder.Build(spec);
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowIntakesAndNozzlesDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Intakes & Vectoring Nozzles Studio", 440, 470);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 13; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "glow_cyan", "glow_amber"]);
+
+        var addIntakesCb = new CheckBox { Content = "Generate Air Intakes", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(addIntakesCb, 0); Grid.SetColumn(addIntakesCb, 0); Grid.SetColumnSpan(addIntakesCb, 2);
+        grid.Children.Add(addIntakesCb);
+
+        var intakeStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.IntakeStyle>(), SelectedItem = Core.Modes.IntakeStyle.CaretStealth, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Intake Style:", intakeStyle);
+        var intakePlace = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.IntakePlacement>(), SelectedItem = Core.Modes.IntakePlacement.SideFlanks, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 2, "Intake Placement:", intakePlace);
+        var intakeLen = AddLabeledTextBox(grid, 3, "Intake Length (m):", "3.2");
+
+        var addNozzlesCb = new CheckBox { Content = "Generate Variable-Geometry Vectoring Nozzles", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 10, 0, 4) };
+        Grid.SetRow(addNozzlesCb, 4); Grid.SetColumn(addNozzlesCb, 0); Grid.SetColumnSpan(addNozzlesCb, 2);
+        grid.Children.Add(addNozzlesCb);
+
+        var nozzleStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.NozzleStyle>(), SelectedItem = Core.Modes.NozzleStyle.Stealth2DPaddles, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 5, "Nozzle Type:", nozzleStyle);
+        var engLayout = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.EngineMountLayout>(), SelectedItem = Core.Modes.EngineMountLayout.TwinPair, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 6, "Engine Layout:", engLayout);
+        var vecPitch = AddLabeledTextBox(grid, 7, "Vector Pitch (°):", "0");
+        var glowCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 8, "Afterburner Glow:", glowCombo);
+
+        var plumeCb = new CheckBox { Content = "Include Glowing Afterburner Plume", IsChecked = true, Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(plumeCb, 9); Grid.SetColumn(plumeCb, 0); Grid.SetColumnSpan(plumeCb, 2);
+        grid.Children.Add(plumeCb);
+
+        AddOkCancel(grid, 11, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            var result = new List<TdcadElement>();
+            if (addIntakesCb.IsChecked == true)
+            {
+                var iSpec = new Core.Modes.IntakeSpec
+                {
+                    Style = intakeStyle.SelectedItem is Core.Modes.IntakeStyle s ? s : Core.Modes.IntakeStyle.CaretStealth,
+                    Placement = intakePlace.SelectedItem is Core.Modes.IntakePlacement p ? p : Core.Modes.IntakePlacement.SideFlanks,
+                    Length = System.Math.Max(1.0, ParseD(intakeLen.Text, 3.2))
+                };
+                result.AddRange(Core.Modes.AircraftPropulsionAndTailBuilder.BuildIntakes(iSpec, mounts));
+            }
+            if (addNozzlesCb.IsChecked == true)
+            {
+                var nSpec = new Core.Modes.NozzleSpec
+                {
+                    Style = nozzleStyle.SelectedItem is Core.Modes.NozzleStyle ns ? ns : Core.Modes.NozzleStyle.CircularVectoring,
+                    Layout = engLayout.SelectedItem is Core.Modes.EngineMountLayout el ? el : Core.Modes.EngineMountLayout.TwinPair,
+                    VectorPitchDeg = System.Math.Clamp(ParseD(vecPitch.Text, 0), -22, 22),
+                    IncludeAfterburnerPlume = plumeCb.IsChecked == true,
+                    GlowMaterial = glowCombo.SelectedItem?.ToString() ?? "glow_cyan"
+                };
+                result.AddRange(Core.Modes.AircraftPropulsionAndTailBuilder.BuildNozzles(nSpec, mounts));
+            }
+            return result.Count > 0 ? result : null;
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowTailAndCanardsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Tail Stabilizers, Canards & Strakes", 420, 380);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(140) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.Add("hull_gray");
+
+        var tailStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.TailStyle>(), SelectedItem = Core.Modes.TailStyle.TwinCant, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Tail Layout:", tailStyle);
+        var finH = AddLabeledTextBox(grid, 1, "Fin Height (m):", "2.2");
+        var cantDeg = AddLabeledTextBox(grid, 2, "Cant / V-Angle (°):", "22");
+        var matCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 3, "Main Material:", matCombo);
+
+        var horizCb = new CheckBox { Content = "Include Horizontal Stabilators (for Twin/Single)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(horizCb, 4); Grid.SetColumn(horizCb, 0); Grid.SetColumnSpan(horizCb, 2);
+        grid.Children.Add(horizCb);
+
+        var canardsCb = new CheckBox { Content = "Include Forward Canards (L + R)", IsChecked = false, Margin = new Thickness(0, 4, 0, 2) };
+        Grid.SetRow(canardsCb, 5); Grid.SetColumn(canardsCb, 0); Grid.SetColumnSpan(canardsCb, 2);
+        grid.Children.Add(canardsCb);
+
+        var strakesCb = new CheckBox { Content = "Include Ventral Stability Strakes (L + R)", IsChecked = false, Margin = new Thickness(0, 4, 0, 4) };
+        Grid.SetRow(strakesCb, 6); Grid.SetColumn(strakesCb, 0); Grid.SetColumnSpan(strakesCb, 2);
+        grid.Children.Add(strakesCb);
+
+        AddOkCancel(grid, 8, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.TailSpec
+            {
+                Style = tailStyle.SelectedItem is Core.Modes.TailStyle ts ? ts : Core.Modes.TailStyle.TwinCant,
+                FinHeight = System.Math.Max(0.8, ParseD(finH.Text, 2.2)),
+                CantDeg = System.Math.Clamp(ParseD(cantDeg.Text, 22), 0, 62),
+                IncludeHorizStabilators = horizCb.IsChecked == true,
+                IncludeCanards = canardsCb.IsChecked == true,
+                IncludeVentralStrakes = strakesCb.IsChecked == true,
+                MainMaterial = matCombo.SelectedItem?.ToString() ?? "hull_gray"
+            };
+            return Core.Modes.AircraftPropulsionAndTailBuilder.BuildTailAndStabilizers(spec, mounts);
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowOrdnanceAndGearDialog(
+        Window owner,
+        Dictionary<string, Vec3> mounts,
+        BBox existingBounds)
+    {
+        var win = CreateBaseDialog(owner, "Ordnance Pylons & Landing Gear Studio", 450, 430);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var addOrdCb = new CheckBox { Content = "Generate Weapon Pylons & Ordnance", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(addOrdCb, 0); Grid.SetColumn(addOrdCb, 0); Grid.SetColumnSpan(addOrdCb, 2);
+        grid.Children.Add(addOrdCb);
+
+        var ordType = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.OrdnanceType>(), SelectedItem = Core.Modes.OrdnanceType.AirToAirMissiles, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Ordnance Store:", ordType);
+
+        var wingPylonsCb = new CheckBox { Content = "Underwing Pylon Pair (L + R)", IsChecked = true, Margin = new Thickness(18, 2, 0, 2) };
+        Grid.SetRow(wingPylonsCb, 2); Grid.SetColumn(wingPylonsCb, 0); Grid.SetColumnSpan(wingPylonsCb, 2);
+        grid.Children.Add(wingPylonsCb);
+
+        var centerPylonCb = new CheckBox { Content = "Centerline Belly Pylon", IsChecked = true, Margin = new Thickness(18, 2, 0, 6) };
+        Grid.SetRow(centerPylonCb, 3); Grid.SetColumn(centerPylonCb, 0); Grid.SetColumnSpan(centerPylonCb, 2);
+        grid.Children.Add(centerPylonCb);
+
+        var addGearCb = new CheckBox { Content = "Generate Landing Gear (Retracted & Deployed Layers)", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 8, 0, 4) };
+        Grid.SetRow(addGearCb, 4); Grid.SetColumn(addGearCb, 0); Grid.SetColumnSpan(addGearCb, 2);
+        grid.Children.Add(addGearCb);
+
+        var gearStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.LandingGearStyle>(), SelectedItem = Core.Modes.LandingGearStyle.Tricycle, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 5, "Gear Configuration:", gearStyle);
+
+        var wheelRad = AddLabeledTextBox(grid, 6, "Wheel Radius (m):", "0.34");
+
+        var (_, previewReport) = Core.Modes.AircraftOrdnanceAndGearBuilder.BuildLandingGear(new Core.Modes.LandingGearSpec(), mounts, existingBounds);
+        var clearanceText = new TextBlock
+        {
+            Text = previewReport.Summary,
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 6, 0, 4)
+        };
+        Grid.SetRow(clearanceText, 7); Grid.SetColumn(clearanceText, 0); Grid.SetColumnSpan(clearanceText, 2);
+        grid.Children.Add(clearanceText);
+
+        AddOkCancel(grid, 9, win);
+        win.Content = grid;
+
+        if (win.ShowDialog() == true)
+        {
+            var els = new List<TdcadElement>();
+            string status = "";
+            if (addOrdCb.IsChecked == true)
+            {
+                var oSpec = new Core.Modes.OrdnanceSpec
+                {
+                    Loadout = ordType.SelectedItem is Core.Modes.OrdnanceType ot ? ot : Core.Modes.OrdnanceType.AirToAirMissiles,
+                    IncludeUnderwingPair = wingPylonsCb.IsChecked == true,
+                    IncludeCenterline = centerPylonCb.IsChecked == true
+                };
+                els.AddRange(Core.Modes.AircraftOrdnanceAndGearBuilder.BuildOrdnancePylons(oSpec, mounts));
+                status = $"Added {oSpec.Loadout} pylons";
+            }
+            if (addGearCb.IsChecked == true)
+            {
+                var gSpec = new Core.Modes.LandingGearSpec
+                {
+                    Style = gearStyle.SelectedItem is Core.Modes.LandingGearStyle gs ? gs : Core.Modes.LandingGearStyle.Tricycle,
+                    WheelRadius = System.Math.Max(0.16, ParseD(wheelRad.Text, 0.34)),
+                    IncludeRetractedBayDoors = true
+                };
+                var (gearEls, report) = Core.Modes.AircraftOrdnanceAndGearBuilder.BuildLandingGear(gSpec, mounts, existingBounds);
+                els.AddRange(gearEls);
+                status = string.IsNullOrEmpty(status) ? report.Summary : $"{status} + {report.Summary}";
+            }
+            return els.Count > 0 ? (els, status) : null;
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height) => new()
     {
         Owner = owner,

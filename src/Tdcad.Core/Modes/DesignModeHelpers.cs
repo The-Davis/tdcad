@@ -396,6 +396,46 @@ public static class DesignModeHelpers
     }
 
     /// <summary>
+    /// Bolts an angular, faceted starfighter canopy (sloped windscreen + canopy frame rails + headrest fairing)
+    /// onto mount_cockpit, and optionally adds a recessed astromech/utility droid dome at mount_droid_socket.
+    /// </summary>
+    public static List<TdcadElement> BuildFacetedStarfighterCanopy(
+        Vec3? cockpitMount = null,
+        Vec3? droidMount = null,
+        string frameMat = "hull_dark",
+        string hullMat = "armor_white")
+    {
+        Vec3 c = cockpitMount ?? new Vec3(0, 2.20, -0.8);
+        var list = new List<TdcadElement>
+        {
+            // Canopy sill frame
+            new BoxElement { Material = frameMat, Position = c + new Vec3(0, 0.04, 0), Size = new Vec3(1.06, 0.10, 2.7) },
+            // Forward angled flat windscreen (glass)
+            new WedgeElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.28, 1.05), Size = new Vec3(0.92, 0.48, 1.10) },
+            // Main faceted mid-canopy glass
+            new BoxElement { Material = "glass_cyan", Position = c + new Vec3(0, 0.30, -0.05), Size = new Vec3(0.94, 0.46, 1.15) },
+            // Canopy frame ribs (left, right, center bow)
+            new BoxElement { Material = frameMat, Position = c + new Vec3(0, 0.54, 0.50), Size = new Vec3(0.96, 0.05, 0.08) },
+            new BoxElement { Material = frameMat, Position = c + new Vec3(-0.47, 0.52, -0.05), Size = new Vec3(0.06, 0.06, 1.18) },
+            new BoxElement { Material = frameMat, Position = c + new Vec3( 0.47, 0.52, -0.05), Size = new Vec3(0.06, 0.06, 1.18) },
+            // Armored rear cockpit spine fairing
+            new WedgeElement { Material = hullMat, Position = c + new Vec3(0, 0.28, -1.10), Size = new Vec3(0.96, 0.50, 1.00), RotationDeg = new Vec3(0, 180, 0) }
+        };
+
+        if (droidMount.HasValue)
+        {
+            Vec3 d = droidMount.Value;
+            // Recessed astromech / utility droid bay collar + dome + optical sensor
+            list.Add(new CylElement { Material = frameMat, Position = d + new Vec3(0, 0.05, 0), Radius = 0.34, Length = 0.14, Segments = 16 });
+            list.Add(new CylElement { Material = hullMat, Position = d + new Vec3(0, 0.22, 0), Radius = 0.28, Length = 0.24, Segments = 16 });
+            list.Add(new CylElement { Material = "hull_gray", Position = d + new Vec3(0, 0.37, 0), Radius = 0.20, Length = 0.10, Segments = 16 });
+            list.Add(new BoxElement { Material = "glow_cyan", Position = d + new Vec3(0, 0.26, 0.26), Size = new Vec3(0.11, 0.09, 0.06) });
+        }
+
+        return list;
+    }
+
+    /// <summary>
     /// Bolts a tricycle landing gear set (nose + main L/R struts & wheels) from fuselage belly mounts down to Y=0.
     /// Placed on a dedicated 'landing_gear' layer so you can toggle gear Retracted/Deployed cleanly!
     /// </summary>

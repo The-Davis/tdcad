@@ -67,9 +67,11 @@ public partial class FuselageGeneratorDialog : Window
         SelectMaterial(RadomeMatCombo, spec.RadomeMaterial);
 
         MountCockpitCb.IsChecked = spec.Mounts.IncludeCockpit;
+        MountDroidCb.IsChecked = spec.Mounts.IncludeDroidSocket;
         MountWingsCb.IsChecked = spec.Mounts.IncludeWings;
         MountTailCb.IsChecked = spec.Mounts.IncludeTail;
         MountEnginesCb.IsChecked = spec.Mounts.IncludeEngines;
+        MountQuadEngCb.IsChecked = spec.Mounts.IncludeQuadEngines;
         MountIntakesCb.IsChecked = spec.Mounts.IncludeIntakes;
         MountGearCb.IsChecked = spec.Mounts.IncludeLandingGear;
         MountPylonsCb.IsChecked = spec.Mounts.IncludeOrdnancePylons;
@@ -88,6 +90,7 @@ public partial class FuselageGeneratorDialog : Window
     }
 
     private void PresetAirSup_Click(object s, RoutedEventArgs e) => ApplySpecToControls(FuselageSpec.FromArchetype(FuselageArchetype.AirSuperiority));
+    private void PresetStarfighterX_Click(object s, RoutedEventArgs e) => ApplySpecToControls(FuselageSpec.FromArchetype(FuselageArchetype.StarfighterX));
     private void PresetInterceptor_Click(object s, RoutedEventArgs e) => ApplySpecToControls(FuselageSpec.FromArchetype(FuselageArchetype.Interceptor));
     private void PresetViper_Click(object s, RoutedEventArgs e) => ApplySpecToControls(FuselageSpec.FromArchetype(FuselageArchetype.SpaceViper));
     private void PresetGunship_Click(object s, RoutedEventArgs e) => ApplySpecToControls(FuselageSpec.FromArchetype(FuselageArchetype.HeavyGunship));
@@ -127,9 +130,11 @@ public partial class FuselageGeneratorDialog : Window
             Mounts = new FuselageMountOptions
             {
                 IncludeCockpit = MountCockpitCb.IsChecked == true,
+                IncludeDroidSocket = MountDroidCb.IsChecked == true,
                 IncludeWings = MountWingsCb.IsChecked == true,
                 IncludeTail = MountTailCb.IsChecked == true,
                 IncludeEngines = MountEnginesCb.IsChecked == true,
+                IncludeQuadEngines = MountQuadEngCb.IsChecked == true,
                 IncludeIntakes = MountIntakesCb.IsChecked == true,
                 IncludeLandingGear = MountGearCb.IsChecked == true,
                 IncludeOrdnancePylons = MountPylonsCb.IsChecked == true
@@ -326,10 +331,12 @@ public partial class FuselageGeneratorDialog : Window
     private static string ShortMountLabel(string name) => name switch
     {
         AircraftHardpoints.Cockpit => "cockpit",
+        AircraftHardpoints.DroidSocket => "droid",
         AircraftHardpoints.WingRight => "wing",
         AircraftHardpoints.IntakeRight => "intake",
         AircraftHardpoints.TailCenter => "tail",
         AircraftHardpoints.EngineCenter => "eng",
+        AircraftHardpoints.EngineUpperRight => "quad",
         AircraftHardpoints.GearNose => "gear",
         AircraftHardpoints.GearMainRight => "gear",
         AircraftHardpoints.PylonCenter => "pylon",

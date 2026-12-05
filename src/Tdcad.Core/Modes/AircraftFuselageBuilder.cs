@@ -6,6 +6,7 @@ namespace Tdcad.Core.Modes;
 public enum FuselageCrossSection
 {
     StealthChine,
+    HexStarfighter,
     Elliptical,
     Octagonal,
     BoxHull
@@ -14,6 +15,7 @@ public enum FuselageCrossSection
 public enum NoseConeStyle
 {
     SharpPoint,
+    OgiveCurve,
     ChiselStealth,
     BluntSensor
 }
@@ -23,6 +25,7 @@ public enum FuselageArchetype
     AirSuperiority,
     Interceptor,
     SpaceViper,
+    StarfighterX,
     HeavyGunship
 }
 
@@ -36,9 +39,11 @@ public sealed record FuselageStation(
 public sealed class FuselageMountOptions
 {
     public bool IncludeCockpit { get; set; } = true;
+    public bool IncludeDroidSocket { get; set; } = false;
     public bool IncludeWings { get; set; } = true;
     public bool IncludeTail { get; set; } = true;
     public bool IncludeEngines { get; set; } = true;
+    public bool IncludeQuadEngines { get; set; } = false;
     public bool IncludeIntakes { get; set; } = true;
     public bool IncludeLandingGear { get; set; } = true;
     public bool IncludeOrdnancePylons { get; set; } = true;
@@ -129,6 +134,38 @@ public sealed class FuselageSpec
             BellyMaterial = "hull_dark",
             RadomeMaterial = "accent_orange"
         },
+        FuselageArchetype.StarfighterX => new FuselageSpec
+        {
+            Name = "fuselage_xwing",
+            Archetype = archetype,
+            CrossSection = FuselageCrossSection.HexStarfighter,
+            NoseStyle = NoseConeStyle.BluntSensor,
+            Length = 12.6,
+            MaxWidth = 1.65,
+            MaxHeight = 1.28,
+            NoseLengthRatio = 0.58,
+            TailTaperWidth = 0.96,
+            TailTaperHeight = 0.96,
+            NoseDroop = -0.22,
+            SpineRise = 0.08,
+            DatumY = 1.55,
+            MainMaterial = "armor_white",
+            BellyMaterial = "hull_gray",
+            RadomeMaterial = "hull_dark",
+            TwoToneBelly = true,
+            Mounts = new FuselageMountOptions
+            {
+                IncludeCockpit = true,
+                IncludeDroidSocket = true,
+                IncludeWings = true,
+                IncludeTail = false,
+                IncludeEngines = true,
+                IncludeQuadEngines = true,
+                IncludeIntakes = false,
+                IncludeLandingGear = true,
+                IncludeOrdnancePylons = false
+            }
+        },
         FuselageArchetype.HeavyGunship => new FuselageSpec
         {
             Name = "fuselage_gunship",
@@ -166,6 +203,7 @@ public static class AircraftHardpoints
 {
     public const string NoseTip = "mount_nose_tip";
     public const string Cockpit = "mount_cockpit";
+    public const string DroidSocket = "mount_droid_socket";
     public const string WingLeft = "mount_wing_L";
     public const string WingRight = "mount_wing_R";
     public const string IntakeLeft = "mount_intake_L";
@@ -176,6 +214,10 @@ public static class AircraftHardpoints
     public const string EngineCenter = "mount_engine_center";
     public const string EngineLeft = "mount_engine_L";
     public const string EngineRight = "mount_engine_R";
+    public const string EngineUpperLeft = "mount_engine_UL";
+    public const string EngineUpperRight = "mount_engine_UR";
+    public const string EngineLowerLeft = "mount_engine_LL";
+    public const string EngineLowerRight = "mount_engine_LR";
     public const string GearNose = "mount_gear_nose";
     public const string GearMainLeft = "mount_gear_main_L";
     public const string GearMainRight = "mount_gear_main_R";
@@ -208,7 +250,7 @@ public static class AircraftFuselageBuilder
         double len = System.Math.Max(4.0, spec.Length);
         double w = System.Math.Max(0.6, spec.MaxWidth);
         double h = System.Math.Max(0.4, spec.MaxHeight);
-        double noseRatio = System.Math.Clamp(spec.NoseLengthRatio, 0.16, 0.52);
+        double noseRatio = System.Math.Clamp(spec.NoseLengthRatio, 0.16, 0.66);
         double tailW = System.Math.Clamp(spec.TailTaperWidth, 0.25, 1.10);
         double tailH = System.Math.Clamp(spec.TailTaperHeight, 0.30, 1.05);
 
@@ -226,28 +268,32 @@ public static class AircraftFuselageBuilder
         double y0 = spec.DatumY;
         double tipW = spec.NoseStyle switch
         {
-            NoseConeStyle.SharpPoint => 0.0,
+            NoseConeStyle.SharpPoint or NoseConeStyle.OgiveCurve => 0.0,
             NoseConeStyle.ChiselStealth => w * 0.26,
-            NoseConeStyle.BluntSensor => w * 0.32,
+            NoseConeStyle.BluntSensor => spec.CrossSection == FuselageCrossSection.HexStarfighter ? w * 0.22 : w * 0.32,
             _ => 0.0
         };
         double tipH = spec.NoseStyle switch
         {
-            NoseConeStyle.SharpPoint => 0.0,
+            NoseConeStyle.SharpPoint or NoseConeStyle.OgiveCurve => 0.0,
             NoseConeStyle.ChiselStealth => h * 0.12,
-            NoseConeStyle.BluntSensor => h * 0.34,
+            NoseConeStyle.BluntSensor => spec.CrossSection == FuselageCrossSection.HexStarfighter ? h * 0.24 : h * 0.34,
             _ => 0.0
         };
 
+        // Ogive curve stays fuller farther forward than linear conical taper (authentic supersonic radome!)
+        double radomeWFactor = spec.NoseStyle == NoseConeStyle.OgiveCurve ? 0.62 : 0.48;
+        double radomeHFactor = spec.NoseStyle == NoseConeStyle.OgiveCurve ? 0.68 : 0.56;
+
         return
         [
-            new("NoseTip",    zNose,       tipW,        tipH,         y0 + spec.NoseDroop),
-            new("RadomeMid",  zRadomeMid,  w * 0.48,    h * 0.56,     y0 + spec.NoseDroop * 0.45),
-            new("CockpitFwd", zCockpitFwd, w * 0.78,    h * 0.84,     y0),
-            new("CockpitAft", zCockpitAft, w * 0.96,    h * 1.00,     y0 + spec.SpineRise * 0.65),
-            new("MidBody",    zMidBody,    w * 1.00,    h * 0.98,     y0 + spec.SpineRise),
+            new("NoseTip",    zNose,       tipW,               tipH,               y0 + spec.NoseDroop),
+            new("RadomeMid",  zRadomeMid,  w * radomeWFactor,  h * radomeHFactor,  y0 + spec.NoseDroop * 0.45),
+            new("CockpitFwd", zCockpitFwd, w * 0.78,           h * 0.84,           y0),
+            new("CockpitAft", zCockpitAft, w * 0.96,           h * 1.00,           y0 + spec.SpineRise * 0.65),
+            new("MidBody",    zMidBody,    w * 1.00,           h * 0.98,           y0 + spec.SpineRise),
             new("EngineDeck", zEngineDeck, w * (0.5 + tailW * 0.45), h * (0.5 + tailH * 0.42), y0 + spec.SpineRise * 0.45),
-            new("TailEnd",    zTail,       w * tailW,   h * tailH,    y0)
+            new("TailEnd",    zTail,       w * tailW,          h * tailH,          y0)
         ];
     }
 
@@ -272,6 +318,18 @@ public static class AircraftFuselageBuilder
                     new( 0.34, -0.44), // 5 lower right belly edge
                     new( 0.50, -0.05), // 6 right sharp chine
                     new( 0.30,  0.34)  // 7 upper right shoulder
+                ];
+
+            case FuselageCrossSection.HexStarfighter:
+                // Iconic 6-sided flattened hexagon (T-65 X-Wing / classic space superiority starfighter profile)
+                return
+                [
+                    new( 0.28,  0.50), // 0 top right
+                    new(-0.28,  0.50), // 1 top left
+                    new(-0.50,  0.00), // 2 left chine
+                    new(-0.30, -0.50), // 3 bottom left
+                    new( 0.30, -0.50), // 4 bottom right
+                    new( 0.50,  0.00)  // 5 right chine
                 ];
 
             case FuselageCrossSection.Octagonal:
@@ -347,7 +405,7 @@ public static class AircraftFuselageBuilder
             var stB = stations[s + 1];
             var rA = rings[s];
             var rB = rings[s + 1];
-            bool isPointTip = s == 0 && spec.NoseStyle == NoseConeStyle.SharpPoint;
+            bool isPointTip = s == 0 && spec.NoseStyle is NoseConeStyle.SharpPoint or NoseConeStyle.OgiveCurve;
             bool isRadome = s == 0;
 
             for (int i = 0; i < ringCount; i++)
@@ -386,7 +444,7 @@ public static class AircraftFuselageBuilder
         }
 
         // 2. Nose cap if blunt/chisel (non-point)
-        if (spec.NoseStyle != NoseConeStyle.SharpPoint)
+        if (spec.NoseStyle is not (NoseConeStyle.SharpPoint or NoseConeStyle.OgiveCurve))
         {
             var frontRing = rings[0];
             Vec3 frontCenter = new(0, stations[0].CenterY, stations[0].Z);
@@ -470,14 +528,25 @@ public static class AircraftFuselageBuilder
             mounts.Add(new PtElement { Name = AircraftHardpoints.Cockpit, Position = new Vec3(0, topY, z) });
         }
 
+        if (spec.Mounts.IncludeDroidSocket)
+        {
+            double z = (stCockpitAft.Z + stMid.Z) * 0.5 - 0.15;
+            double topY = ((stCockpitAft.CenterY + stCockpitAft.Height * 0.5) +
+                           (stMid.CenterY + stMid.Height * 0.5)) * 0.5;
+            mounts.Add(new PtElement { Name = AircraftHardpoints.DroidSocket, Position = new Vec3(0, topY, z) });
+        }
+
         if (spec.Mounts.IncludeWings)
         {
-            // Place wing root sockets right on the mid-body left/right chine flank
+            // Place wing root sockets right on the hull flank (aft-biased for long-nose starfighters like X-Wings!)
             double chineY = spec.CrossSection == FuselageCrossSection.StealthChine
                 ? stMid.CenterY - stMid.Height * 0.05
                 : stMid.CenterY;
-            double wingX = stMid.Width * 0.48;
-            double wingZ = (stCockpitAft.Z + stMid.Z) * 0.5;
+            var wingStation = spec.NoseLengthRatio > 0.48 ? stEng : stMid;
+            double wingX = wingStation.Width * 0.48;
+            double wingZ = spec.NoseLengthRatio > 0.48
+                ? (stMid.Z + stEng.Z) * 0.5
+                : (stCockpitAft.Z + stMid.Z) * 0.5;
             mounts.Add(new PtElement { Name = AircraftHardpoints.WingLeft, Position = new Vec3(-wingX, chineY, wingZ) });
             mounts.Add(new PtElement { Name = AircraftHardpoints.WingRight, Position = new Vec3(wingX, chineY, wingZ) });
         }
@@ -506,6 +575,17 @@ public static class AircraftFuselageBuilder
             double engSepX = stTail.Width * 0.26;
             mounts.Add(new PtElement { Name = AircraftHardpoints.EngineLeft, Position = new Vec3(-engSepX, stTail.CenterY, stTail.Z) });
             mounts.Add(new PtElement { Name = AircraftHardpoints.EngineRight, Position = new Vec3(engSepX, stTail.CenterY, stTail.Z) });
+        }
+
+        if (spec.Mounts.IncludeQuadEngines)
+        {
+            double qx = stTail.Width * 0.56;
+            double qy = stTail.Height * 0.30;
+            double qz = stTail.Z + 0.5;
+            mounts.Add(new PtElement { Name = AircraftHardpoints.EngineUpperLeft, Position = new Vec3(-qx, stTail.CenterY + qy, qz) });
+            mounts.Add(new PtElement { Name = AircraftHardpoints.EngineUpperRight, Position = new Vec3( qx, stTail.CenterY + qy, qz) });
+            mounts.Add(new PtElement { Name = AircraftHardpoints.EngineLowerLeft, Position = new Vec3(-qx, stTail.CenterY - qy, qz) });
+            mounts.Add(new PtElement { Name = AircraftHardpoints.EngineLowerRight, Position = new Vec3( qx, stTail.CenterY - qy, qz) });
         }
 
         if (spec.Mounts.IncludeLandingGear)
