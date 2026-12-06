@@ -190,12 +190,13 @@ public static class DesignModeCatalog
     /// <summary>
     /// Builds a non-destructive 3D visual scale reference overlay (human mannequin, vehicle envelope,
     /// mech skeleton + pilot + live CG/footprint stability polygon, aircraft sweep guides + seated pilot sight-line cone,
-    /// or starship deck/scale bars).
+    /// or starship deck/scale bars + turret firing arcs + thrust axis + hangar bay envelope).
     /// </summary>
     public static ReferenceOverlayData BuildReferenceOverlay(
         DesignMode mode,
         Vec3? activeMountAnchor = null,
-        MechStabilityReport? mechStability = null)
+        MechStabilityReport? mechStability = null,
+        StarshipOverlayInfo? starshipInfo = null)
     {
         var data = new ReferenceOverlayData();
         switch (mode)
@@ -250,19 +251,29 @@ public static class DesignModeCatalog
                 break;
 
             case DesignMode.Starships:
-                // 60m Corvette/Frigate bounding envelope + 3m deck-level planes + 15m fighter hangar silhouette
-                AddWireBox(data, new Vec3(0, 0, 0), new Vec3(24.0, 15.0, 60.0), 0.25f, 0.80f, 1.0f, 0.35f);
-                // Deck level guide rails every 3.0m along spine
-                for (double dy = -6.0; dy <= 6.0; dy += 3.0)
+                if (starshipInfo != null)
                 {
-                    data.Lines.Add(new OverlayLine(new Vec3(-12, dy, -30), new Vec3(-12, dy, 30), 0.35f, 0.90f, 0.70f, 0.45f));
-                    data.Lines.Add(new OverlayLine(new Vec3(12, dy, -30), new Vec3(12, dy, 30), 0.35f, 0.90f, 0.70f, 0.45f));
+                    StarshipSystemsBuilder.AppendStarshipOverlay(data, starshipInfo);
+                    // 14m fighter comparison silhouette beside ship for scale feel
+                    double refX = starshipInfo.ShipBounds.Min.X - 16.0;
+                    AddWireBox(data, new Vec3(refX, 0, 0), new Vec3(12.0, 3.0, 15.0), 0.95f, 0.78f, 0.25f, 0.60f);
                 }
-                // 14m fighter comparison silhouette next to hull for scale feel
-                AddWireBox(data, new Vec3(-22, 0, 0), new Vec3(12.0, 3.0, 15.0), 0.95f, 0.78f, 0.25f, 0.60f);
-                data.Lines.Add(new OverlayLine(new Vec3(-22, 0, 7.5), new Vec3(-28, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
-                data.Lines.Add(new OverlayLine(new Vec3(-22, 0, 7.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
-                data.Lines.Add(new OverlayLine(new Vec3(-28, 0, -4.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
+                else
+                {
+                    // 60m Corvette/Frigate bounding envelope + 3m deck-level planes + 15m fighter hangar silhouette
+                    AddWireBox(data, new Vec3(0, 0, 0), new Vec3(24.0, 15.0, 60.0), 0.25f, 0.80f, 1.0f, 0.35f);
+                    // Deck level guide rails every 3.0m along spine
+                    for (double dy = -6.0; dy <= 6.0; dy += 3.0)
+                    {
+                        data.Lines.Add(new OverlayLine(new Vec3(-12, dy, -30), new Vec3(-12, dy, 30), 0.35f, 0.90f, 0.70f, 0.45f));
+                        data.Lines.Add(new OverlayLine(new Vec3(12, dy, -30), new Vec3(12, dy, 30), 0.35f, 0.90f, 0.70f, 0.45f));
+                    }
+                    // 14m fighter comparison silhouette next to hull for scale feel
+                    AddWireBox(data, new Vec3(-22, 0, 0), new Vec3(12.0, 3.0, 15.0), 0.95f, 0.78f, 0.25f, 0.60f);
+                    data.Lines.Add(new OverlayLine(new Vec3(-22, 0, 7.5), new Vec3(-28, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
+                    data.Lines.Add(new OverlayLine(new Vec3(-22, 0, 7.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
+                    data.Lines.Add(new OverlayLine(new Vec3(-28, 0, -4.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
+                }
                 break;
         }
         return data;

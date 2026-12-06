@@ -78,15 +78,17 @@ All 6 planned Aircraft Mode pillars are now implemented with standard, hand-edit
 
 ---
 
-### 5. Starships Mode (Corvettes, Frigates, Capital Ships, Stations — ~30 m to 500 m+)
-**POC Implemented:** 5.0 m grid, coarse capital nudge steps (`5 / 1 / 0.25 / 0.05 m`), 60 m hull envelope + 3 m deck-level guide rails + 14 m fighter scale silhouette overlay; 3-deck cutaway modular hull section, command bridge tower, 2×2 capital engine bank, twin-barrel capital turret.
-
-**Roadmap:**
-- **Multi-Deck Cutaway Planner:** Define deck levels (`Deck 1..N`) with automatic bulkheads, corridor spines, elevator shafts, and named cutaway view presets.
-- **Cross-Mode Hangar Validator:** Import your saved **Aircraft** or **Mech** `.tdcad` files directly as `REF` sub-models inside a starship hangar bay to verify realistic bay clearances.
-- **Procedural Lit Window Strips & Hull Markings:** Generate recessed glowing porthole arrays, docking airlocks, and registration stripes along curved/angled hull walls to immediately convey massive scale.
-- **Radial & Linear Hull Rib Arrays:** `ARRAY RADIAL` for rotating centrifuge habitat rings, spinal superstructures, and circular space stations.
-- **Turret Firing Arcs & Thrust Axis Indicator:** Visualize dorsal/ventral/broadside coverage cones and verify main thruster alignment with the ship's center of mass.
+### 5. Starships Mode (Corvettes, Frigates, Capital Ships, Organic Cruisers & Stations — ~30 m to 500 m+) — ✅ Implemented
+- **Starship Capital Hull & Multi-Deck Cutaway Planner:** 8 sci-fi archetypes (`WedgeDestroyer`, `NavalFrigate`, `HammerheadCorvette`, `CarrierHangarShip`, `SaucerExplorer`, `RotatingRingStation`, plus organic `MonCalOrganicCruiser` and `CovenantBioCruiser`) with configurable 2–10 deck levels (`3.0 m` deck pitch), longitudinal corridor spine, bulkheads, central elevator/reactor core shaft, embedded hangar bay (`hangar_bay`), live side/top blueprint preview, bolt-on `PT mount_*` hardpoints, and one-click **Toggle Outer Hull Cutaway**.
+- **Procedural Organic & Naval Shipyard (Lay Keel → Set Ribs → Wrap Hull Plates):** True 3-stage drydock workflow supporting both step-by-step manual sculpting in the `.tdcad` document and 1-click full-ship builds:
+  1. **Lay the Keel (`keel_spine` + `PT keel_00..N`):** Sculptable curved spines (`StraightNaval`, `CovenantArch`, `SwanSwoop`, `MantaWave`, `CrescentSpine`) with live camber control.
+  2. **Set the Ribs (`hull_ribs` + `PT rib_SS_VV`):** 6 organic & architectural cross-section profiles (`MonCalEllipsoid`, `CovenantTeardrop`, `MantaBioWing`, `VorlonPetal`, `NautilusCarapace`, `FacetedNaval`) + 5 longitudinal swell envelopes (`OrganicSpindle`, `CovenantBulbBow`, `MantaBroadMid`, `MonCalBlistered`, `SpearheadCruiser`) that automatically follow user-edited keel points.
+  3. **Wrap Hull Plates Around Ribs (`outer_hull`):** Reads sculpted rib rings straight from the document and wraps watertight curved `QUAD`/`TRI` plating in 4 styles (`SmoothOrganic`, `OverlappingBioScales`, `ArmoredStrakeBands`, `BioLuminescentVeins`) with optional organic blister pods, swept keel fins, and derived `PT mount_*` hardpoints.
+- **Capital Engines & Command Bridge Studio:** `IonClusterBank`, `HeavyFusionBells`, `LinearWarpNacelles`, and `RingDriveToroid` propulsion architectures + `TerracedImperialTower` (twin shield domes), `ArmoredCicCitadel`, and `ObservationDome` command bridges auto-snapping onto `mount_engines` and `mount_bridge`.
+- **Capital Turret Batteries & Spinal Weapons:** `QuadHeavyTurbolaser`, `TwinRailBattery`, `PointDefenseCluster`, `MissileVlsSiloBank`, and bow-mounted `SpinalMacCannon` auto-snapping onto dorsal, broadside, ventral, and prow spine hardpoints.
+- **Procedural Lit Window Strips, Hull Ribs & Rotating Centrifuge Habitat Ring:** Generates recessed glowing porthole arrays across decks, docking airlocks, exterior hull rib cages, and multi-segment rotating habitat rings (both vertical XY around a ship spine and horizontal XZ orbital station rings) with radial elevator spokes.
+- **Cross-Mode Hangar Bay Validator:** Browse and import any saved **Aircraft**, **Mech**, or **Vehicle** `.tdcad` file directly into `mount_hangar_bay` as a floor-aligned `REF` sub-model — computing exact 3D width/height/length clearance margins (`PASS` / `TIGHT FIT` / `COLLISION`) against the hangar interior!
+- **Live 3D Tactical Overlay:** Dynamically renders 3.0 m deck rails, dorsal & broadside turret firing arcs, main thrust axis vector vs. Center-of-Mass alignment indicator, and the hangar bay clearance envelope.
 
 ---
 

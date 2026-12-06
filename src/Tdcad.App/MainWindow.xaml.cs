@@ -263,7 +263,7 @@ public partial class MainWindow : Window
             ? System.IO.Path.GetDirectoryName(_document.FilePath)
             : null;
 
-        // Keep Aircraft Mode pilot sight-line cone, Vehicle Mode turret arcs, & Mech Mode CG/stability overlay dynamically anchored!
+        // Keep Aircraft Mode pilot sight-line cone, Vehicle Mode turret arcs, Mech Mode CG/stability, & Starship Mode tactical overlay dynamically anchored!
         if (_activeMode == DesignMode.Aircraft)
         {
             Vec3? cockpitMount = AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
@@ -278,6 +278,11 @@ public partial class MainWindow : Window
         {
             var stability = ComputeLiveMechStability();
             _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, null, stability);
+        }
+        else if (_activeMode == DesignMode.Starships)
+        {
+            var starshipInfo = ComputeLiveStarshipOverlayInfo();
+            _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, null, null, starshipInfo);
         }
 
         _renderData = new SceneRenderData(_scene, baseDir, _selectedLines);
@@ -1378,7 +1383,8 @@ public partial class MainWindow : Window
             _ => null
         };
         MechStabilityReport? mechStability = mode == DesignMode.Mechs ? ComputeLiveMechStability() : null;
-        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount, mechStability);
+        StarshipOverlayInfo? starshipInfo = mode == DesignMode.Starships ? ComputeLiveStarshipOverlayInfo() : null;
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount, mechStability, starshipInfo);
 
         // Apply mode-calibrated coarse/medium/fine/micro nudge steps
         _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
@@ -1669,25 +1675,101 @@ public partial class MainWindow : Window
 
             case DesignMode.Starships:
                 AddToolButton(
-                    "Insert 3-Deck Modular Hull Section (Cutaway)",
-                    "Creates outer hull plates on 'outer_hull' layer + 3 interior decks & core conduit on 'interior' layer.",
-                    () => AppendElementLines(DesignModeHelpers.BuildStarshipDeckSection(), "Inserted 3-deck modular starship hull section."));
-                AddToolButton(
-                    "Insert Command Bridge Tower & Sensor Mast",
-                    "Drops tiered command superstructure with transparent bridge windows and comms array.",
-                    () => AppendElementLines(DesignModeHelpers.BuildBridgeTower(), "Inserted starship command bridge tower."));
-                AddToolButton(
-                    "Insert 2x2 Capital Engine Thruster Bank",
-                    "Adds a symmetric cluster of 4 heavy ion engines with glowing thrust cores.",
-                    () => AppendElementLines(DesignModeHelpers.BuildEngineBank(), "Inserted 2x2 capital engine bank."));
-                AddToolButton(
-                    "Insert Twin-Barrel Capital Turret",
-                    "Places a naval dual-gun turret at the picked face or dorsal centerline.",
+                    "1. Starship Hull & Multi-Deck Planner...",
+                    "Wedge, Frigate, Corvette, Carrier, Saucer, Ring Station + Mon Cal & Covenant organic hulls with decks & hangar.",
                     () =>
                     {
-                        Vec3 pos = _activeWorkplane?.HitPoint ?? new Vec3(0, 5.0, 4.0);
-                        AppendElementLines(DesignModeHelpers.BuildCapitalTurret(pos), "Inserted twin-barrel capital turret.");
+                        var dlg = new StarshipHullDialog(_document.Materials.Keys) { Owner = this };
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            if (dlg.Result.HangarBay != null)
+                                _lastStarshipHangarSize = dlg.Result.HangarBay.InteriorSize;
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted {dlg.CurrentSpec.Archetype} ({dlg.Result.GeometryElements.Count} parts, {dlg.CurrentSpec.DeckCount} decks, thrust Δ{dlg.Result.ThrustOffsetMeters:0.1}m).");
+                            FrameAllViewports();
+                        }
                     });
+                AddToolButton(
+                    "2. Organic Shipyard (Lay Keel → Set Ribs → Wrap Hull)...",
+                    "Procedural naval drydock: sculpt curving keel spine, set organic/faceted ribs (Mon Cal, Covenant, Manta, Vorlon), and skin!",
+                    () =>
+                    {
+                        var existingKeel = StarshipKeelRibSkinBuilder.DetectKeelStations(_document);
+                        var dlg = new StarshipShipyardDialog(_document.Materials.Keys, existingKeel) { Owner = this };
+                        if (dlg.ShowDialog() == true && dlg.OutputElements.Count > 0)
+                        {
+                            AppendElementLines(dlg.OutputElements, dlg.OutputStatus);
+                            FrameAllViewports();
+                        }
+                    });
+                AddToolButton(
+                    "3. Wrap Hull Plates Around Existing Ribs...",
+                    "Stage 3 skinning: reads your sculpted PT rib_SS_VV rings and wraps watertight organic/armored QUAD hull plates around them!",
+                    () =>
+                    {
+                        var rings = StarshipKeelRibSkinBuilder.DetectRibRingsFromDocument(_document);
+                        var skinSpec = ActionDialogs.ShowWrapHullAroundRibsDialog(this, _document.Materials.Keys, rings.Count);
+                        if (skinSpec is null) return;
+                        if (rings.Count < 2)
+                        {
+                            MessageBox.Show(this, "Need at least 2 rib station rings (PT rib_SS_VV). Run '2. Organic Shipyard -> Lay Keel / Set Ribs Only' first!", "Wrap Hull Plates", MessageBoxButton.OK, MessageBoxImage.Information);
+                            return;
+                        }
+                        var skinned = StarshipKeelRibSkinBuilder.WrapHullPlates(rings, skinSpec);
+                        AppendElementLines(skinned.AllElements, $"Wrapped {skinned.SkinGeometry.Count} {skinSpec.SkinStyle} hull plates around {rings.Count} rib stations (+{skinned.DerivedMounts.Count} hardpoints).");
+                    });
+                AddToolButton(
+                    "4. Capital Engines & Command Bridge Studio...",
+                    "Ion Clusters, Heavy Fusion Bells, Linear Warp Nacelles, Ring Drive + Imperial Tower, CIC Citadel, or Observation Dome.",
+                    () =>
+                    {
+                        var mounts = StarshipHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowStarshipEnginesAndBridgeDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "5. Capital Turret Batteries & Spinal MAC...",
+                    "Quad Turbolasers, Twin Rail Batteries, Point-Defense, VLS Missile Silos & Prow Spinal MAC Cannon onto hardpoints.",
+                    () =>
+                    {
+                        var mounts = StarshipHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowStarshipWeaponsDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "6. Lit Window Strips, Hull Ribs & Habitat Ring...",
+                    "Procedural glowing porthole arrays, docking airlocks, armored hull ribs & rotating centrifuge habitat rings.",
+                    () =>
+                    {
+                        var mounts = StarshipHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowStarshipWindowsAndRingsDialog(this, _document.Materials.Keys, _scene.TotalBounds, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "7. Cross-Mode Hangar Bay Validator...",
+                    "Import any saved Aircraft, Mech, or Vehicle .tdcad file into your hangar bay and validate exact 3D clearances!",
+                    () =>
+                    {
+                        var mounts = StarshipHardpoints.FindMounts(_document);
+                        Vec3 hCenter = mounts.TryGetValue(StarshipHardpoints.HangarBay, out var hc) ? hc : Vec3.Zero;
+                        string? docDir = !string.IsNullOrWhiteSpace(_document.FilePath) ? System.IO.Path.GetDirectoryName(_document.FilePath) : _settings.LastDirectory;
+                        var res = ActionDialogs.ShowHangarValidatorDialog(this, docDir, hCenter, _lastStarshipHangarSize);
+                        if (res is not null)
+                        {
+                            if (res.Value.Elements.Count > 0)
+                                AppendElementLines(res.Value.Elements, res.Value.Status);
+                            else
+                                StatusText.Text = res.Value.Status;
+                        }
+                    });
+                AddToolButton(
+                    "Toggle Outer Hull Cutaway (Inspect Keel, Ribs & Decks)",
+                    "Flips 'outer_hull' between solid armor and transparent cutaway mode to inspect internal keel, ribs, decks & hangar.",
+                    ToggleOuterHullCutaway);
                 break;
         }
     }
@@ -1807,6 +1889,41 @@ public partial class MainWindow : Window
         var els = ActionDialogs.ShowMechConnectorDialog(this, _document.Materials.Keys, positions[0], positions[1]);
         if (els is not null)
             AppendElementLines(els, $"Auto-routed mech actuator/cable ({els.Count} lines).");
+    }
+
+    private Vec3 _lastStarshipHangarSize = new(18.0, 9.0, 24.0);
+
+    private StarshipOverlayInfo? ComputeLiveStarshipOverlayInfo()
+    {
+        if (!_scene.TotalBounds.IsValid) return null;
+        var mounts = StarshipHardpoints.FindMounts(_document);
+        var geom = _document.Lines
+            .Where(l => l.SubmodelScope is null && l.Element is GeometryElement)
+            .Select(l => (GeometryElement)l.Element!)
+            .ToList();
+        if (geom.Count == 0) return null;
+
+        Vec3 com = MechChassisBuilder.EstimateCenterOfGravity(geom);
+        Vec3? eng = mounts.TryGetValue(StarshipHardpoints.Engines, out var e) ? e : null;
+        Vec3? hangar = mounts.TryGetValue(StarshipHardpoints.HangarBay, out var h) ? h : null;
+
+        var turrets = new List<Vec3>();
+        foreach (string key in new[]
+        {
+            StarshipHardpoints.DorsalTurret1,
+            StarshipHardpoints.DorsalTurret2,
+            StarshipHardpoints.BroadsideLeft,
+            StarshipHardpoints.BroadsideRight
+        })
+        {
+            if (mounts.TryGetValue(key, out var tp)) turrets.Add(tp);
+        }
+
+        double offset = eng.HasValue
+            ? System.Math.Sqrt((com.X - eng.Value.X) * (com.X - eng.Value.X) + (com.Y - eng.Value.Y) * (com.Y - eng.Value.Y))
+            : 0.0;
+
+        return new StarshipOverlayInfo(_scene.TotalBounds, com, eng, hangar, _lastStarshipHangarSize, turrets, offset);
     }
 
     private void CheckMechStability_Click()
