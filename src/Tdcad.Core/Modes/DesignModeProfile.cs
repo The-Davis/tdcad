@@ -189,9 +189,13 @@ public static class DesignModeCatalog
 
     /// <summary>
     /// Builds a non-destructive 3D visual scale reference overlay (human mannequin, vehicle envelope,
-    /// mech skeleton + pilot, aircraft sweep guides + seated pilot sight-line cone, or starship deck/scale bars).
+    /// mech skeleton + pilot + live CG/footprint stability polygon, aircraft sweep guides + seated pilot sight-line cone,
+    /// or starship deck/scale bars).
     /// </summary>
-    public static ReferenceOverlayData BuildReferenceOverlay(DesignMode mode, Vec3? activeMountAnchor = null)
+    public static ReferenceOverlayData BuildReferenceOverlay(
+        DesignMode mode,
+        Vec3? activeMountAnchor = null,
+        MechStabilityReport? mechStability = null)
     {
         var data = new ReferenceOverlayData();
         switch (mode)
@@ -219,6 +223,9 @@ public static class DesignModeCatalog
                 // Standing 1.8m pilot at foot for dramatic scale contrast
                 AddHumanMannequinOverlay(data, new Vec3(-3.6, 0, 1.8), 1.0, 0.95f, 0.80f, 0.30f);
                 AddAxisTickLine(data, new Vec3(-4.6, 0, 0), new Vec3(-4.6, 10.0, 0), 1.0, 0.4f, 0.9f, 0.7f);
+                // Live 3D Center-of-Gravity Plumb Line & Support Footprint Stability Polygon!
+                if (mechStability != null)
+                    MechWeaponAndArmorBuilder.AppendMechStabilityOverlay(data, mechStability);
                 break;
 
             case DesignMode.Aircraft:
