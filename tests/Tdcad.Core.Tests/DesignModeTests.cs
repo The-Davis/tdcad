@@ -635,4 +635,224 @@ public class DesignModeTests
         var stabilityOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Mechs, null, chassis.Stability);
         Assert.True(stabilityOverlay.Lines.Count > baseOverlay.Lines.Count + 20);
     }
+
+    [Fact]
+    public void StarshipAllSixArchetypesBuildMultiDeckCutawaysAndMountsCleanly()
+    {
+        foreach (var archetype in Enum.GetValues<StarshipArchetype>())
+        {
+            var spec = StarshipHullSpec.FromArchetype(archetype);
+            var built = StarshipHullBuilder.Build(spec);
+
+            Assert.NotEmpty(built.GeometryElements);
+            Assert.NotNull(built.HangarBay);
+
+            string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(text);
+            Assert.Empty(doc.Diagnostics);
+
+            Assert.True(doc.Layers.ContainsKey("outer_hull"));
+            Assert.True(doc.Layers.ContainsKey("interior"));
+            Assert.True(doc.Layers.ContainsKey("hangar_bay"));
+
+            var mounts = StarshipHardpoints.FindMounts(doc);
+            Assert.True(mounts.ContainsKey(StarshipHardpoints.Bridge));
+            Assert.True(mounts.ContainsKey(StarshipHardpoints.Engines));
+            Assert.True(mounts.ContainsKey(StarshipHardpoints.HangarBay));
+            Assert.True(mounts.ContainsKey(StarshipHardpoints.DorsalTurret1));
+            Assert.True(mounts.ContainsKey(StarshipHardpoints.BroadsideLeft));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 300);
+        }
+    }
+
+    [Fact]
+    public void StarshipEnginesBridgesWeaponsWindowsRingsAndOverlayRoundTripCleanly()
+    {
+        var hull = StarshipHullBuilder.Build(StarshipHullSpec.FromArchetype(StarshipArchetype.NavalFrigate));
+        var hullDoc = TdcadParser.Parse(string.Join(Environment.NewLine, hull.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e))));
+        var mounts = StarshipHardpoints.FindMounts(hullDoc);
+
+        foreach (var engStyle in Enum.GetValues<StarshipEngineStyle>())
+        {
+            var els = StarshipSystemsBuilder.BuildCapitalEngines(new StarshipEngineSpec { Style = engStyle }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 40);
+        }
+
+        foreach (var bStyle in Enum.GetValues<StarshipBridgeStyle>())
+        {
+            var els = StarshipSystemsBuilder.BuildBridgeTower(new StarshipBridgeSpec { Style = bStyle }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 24);
+        }
+
+        foreach (var tStyle in Enum.GetValues<StarshipTurretStyle>())
+        {
+            var els = StarshipSystemsBuilder.BuildCapitalWeapons(new StarshipTurretSpec { Style = tStyle, PlaceOnVentral = true }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 24);
+        }
+
+        var winEls = StarshipSystemsBuilder.BuildLitWindowStrips(new StarshipWindowStripSpec { DeckRows = 4, IncludeAirlocks = true, IncludeHullRibs = true });
+        Assert.Empty(TdcadParser.Parse(string.Join(Environment.NewLine, winEls.Select(e => TdcadSerializer.SerializeElement(e)))).Diagnostics);
+
+        var ringVert = StarshipSystemsBuilder.BuildHabitatRing(new StarshipRingSpec { HorizontalPlane = false, Segments = 16, SpokeCount = 4 });
+        var ringHoriz = StarshipSystemsBuilder.BuildHabitatRing(new StarshipRingSpec { HorizontalPlane = true, Segments = 18, SpokeCount = 3 });
+        Assert.Empty(TdcadParser.Parse(string.Join(Environment.NewLine, ringVert.Select(e => TdcadSerializer.SerializeElement(e)))).Diagnostics);
+        Assert.Empty(TdcadParser.Parse(string.Join(Environment.NewLine, ringHoriz.Select(e => TdcadSerializer.SerializeElement(e)))).Diagnostics);
+
+        var hullScene = SceneBuilder.Build(hullDoc);
+        var overlayInfo = new StarshipOverlayInfo(
+            hullScene.TotalBounds,
+            hull.CenterOfMass,
+            mounts[StarshipHardpoints.Engines],
+            mounts[StarshipHardpoints.HangarBay],
+            hull.HangarBay!.InteriorSize,
+            [mounts[StarshipHardpoints.DorsalTurret1], mounts[StarshipHardpoints.BroadsideLeft], mounts[StarshipHardpoints.BroadsideRight]],
+            hull.ThrustOffsetMeters);
+        var overlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Starships, null, null, overlayInfo);
+        Assert.True(overlay.Lines.Count > 60);
+        Assert.NotEmpty(overlay.GhostBoxes);
+    }
+
+    [Fact]
+    public void CrossModeHangarValidatorChecksRealBattleMechAndFighterClearances()
+    {
+        var carrier = StarshipHullBuilder.Build(StarshipHullSpec.FromArchetype(StarshipArchetype.CarrierHangarShip));
+        Vec3 bay = carrier.HangarBay!.InteriorSize; // 28 x 14 x 52 m
+
+        // Real generated Heavy OmniMech fits inside Fleet Carrier bay!
+        var mech = MechChassisBuilder.Build(MechChassisSpec.FromArchetype(MechArchetype.HeavyOmniMech));
+        var mechDoc = TdcadParser.Parse(string.Join(Environment.NewLine, mech.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e))));
+        var mechBounds = SceneBuilder.Build(mechDoc).TotalBounds;
+
+        var mechFit = StarshipSystemsBuilder.ValidateHangarFit("HeavyOmniMech", bay, mechBounds.Size);
+        Assert.True(mechFit.FitsCleanly, mechFit.Summary);
+
+        // Standard 14x3.5x16m fighter fits cleanly
+        var fighterFit = StarshipSystemsBuilder.ValidateHangarFit("AerospaceFighter", bay, new Vec3(14.0, 3.5, 16.0));
+        Assert.True(fighterFit.FitsCleanly);
+        Assert.False(fighterFit.IsTightFit);
+
+        // Oversized 60m corvette fails with collision!
+        var tooBig = StarshipSystemsBuilder.ValidateHangarFit("Corvette", bay, new Vec3(24.0, 12.0, 68.0));
+        Assert.False(tooBig.FitsCleanly);
+        Assert.Contains("COLLISION", tooBig.Summary);
+    }
+
+    [Fact]
+    public void ProceduralShipyardThreeStageKeelRibSkinWorkflowRoundTripsThroughDocument()
+    {
+        // Stage 1: Lay curving organic keel and parse from .tdcad text
+        var keelSpec = new StarshipKeelSpec
+        {
+            Length = 130.0,
+            StationCount = 9,
+            CurveStyle = KeelCurveStyle.CovenantArch,
+            CamberHeight = 10.0
+        };
+        var keel = StarshipKeelRibSkinBuilder.LayKeel(keelSpec);
+        string keelSrc = string.Join(Environment.NewLine, keel.Elements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var keelDoc = TdcadParser.Parse(keelSrc);
+        Assert.Empty(keelDoc.Diagnostics);
+
+        var detectedKeel = StarshipKeelRibSkinBuilder.DetectKeelStations(keelDoc);
+        Assert.Equal(9, detectedKeel.Count);
+
+        // Stage 2: Set organic ribs along detected keel and parse from .tdcad text
+        var ribSpec = new StarshipRibSpec
+        {
+            Profile = OrganicRibProfile.CovenantTeardrop,
+            Envelope = HullLongitudinalEnvelope.CovenantBulbBow,
+            MaxBeamWidth = 44.0,
+            MaxHullHeight = 20.0,
+            EmitRibPoints = true
+        };
+        var ribs = StarshipKeelRibSkinBuilder.SetRibsOnKeel(detectedKeel, ribSpec);
+        string ribSrc = string.Join(Environment.NewLine, ribs.Elements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var ribDoc = TdcadParser.Parse(keelSrc + Environment.NewLine + ribSrc);
+        Assert.Empty(ribDoc.Diagnostics);
+
+        var detectedRings = StarshipKeelRibSkinBuilder.DetectRibRingsFromDocument(ribDoc);
+        Assert.Equal(9, detectedRings.Count);
+        Assert.All(detectedRings, r => Assert.Equal(16, r.Vertices.Count));
+
+        // Stage 3: Wrap watertight organic hull plates around detected rib rings
+        var skinSpec = new StarshipSkinSpec
+        {
+            SkinStyle = HullSkinStyle.BioLuminescentVeins,
+            IncludeOrganicBlisters = true,
+            IncludeKeelFin = true,
+            IncludeHardpointMounts = true
+        };
+        var skin = StarshipKeelRibSkinBuilder.WrapHullPlates(detectedRings, skinSpec);
+        string fullSrc = keelSrc + Environment.NewLine + ribSrc + Environment.NewLine +
+                         string.Join(Environment.NewLine, skin.AllElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var fullDoc = TdcadParser.Parse(fullSrc);
+        Assert.Empty(fullDoc.Diagnostics);
+
+        Assert.True(fullDoc.Layers.ContainsKey("keel_spine"));
+        Assert.True(fullDoc.Layers.ContainsKey("hull_ribs"));
+        Assert.True(fullDoc.Layers.ContainsKey("outer_hull"));
+
+        var mounts = StarshipHardpoints.FindMounts(fullDoc);
+        Assert.True(mounts.ContainsKey(StarshipHardpoints.Bridge));
+        Assert.True(mounts.ContainsKey(StarshipHardpoints.Engines));
+        Assert.True(mounts.ContainsKey(StarshipHardpoints.HangarBay));
+
+        var scene = SceneBuilder.Build(fullDoc);
+        Assert.True(scene.Triangles.Count > 400);
+
+        // Verify RemoveConstructionPointsFromSource strips keel_*/rib_* while preserving mount_* hardpoints!
+        var (cleanedSrc, removedCount) = StarshipKeelRibSkinBuilder.RemoveConstructionPointsFromSource(fullSrc);
+        Assert.Equal(9 + 9 * 16, removedCount);
+        var cleanedDoc = TdcadParser.Parse(cleanedSrc);
+        Assert.Empty(cleanedDoc.Diagnostics);
+        Assert.Empty(StarshipKeelRibSkinBuilder.DetectKeelStations(cleanedDoc));
+        Assert.Empty(StarshipKeelRibSkinBuilder.DetectRibRingsFromDocument(cleanedDoc));
+        Assert.True(StarshipHardpoints.FindMounts(cleanedDoc).ContainsKey(StarshipHardpoints.Bridge));
+        Assert.True(StarshipHardpoints.FindMounts(cleanedDoc).ContainsKey(StarshipHardpoints.Engines));
+
+        // Verify Organic Material Palette serializes & parses cleanly
+        var organicMats = StarshipKeelRibSkinBuilder.BuildOrganicMaterialPalette();
+        string matSrc = string.Join(Environment.NewLine, organicMats.Select(m => TdcadSerializer.SerializeElement(m)));
+        var matDoc = TdcadParser.Parse(matSrc);
+        Assert.Empty(matDoc.Diagnostics);
+        Assert.True(matDoc.Materials.ContainsKey("bio_pearl"));
+        Assert.True(matDoc.Materials.ContainsKey("covenant_violet"));
+        Assert.True(matDoc.Materials.ContainsKey("bio_chitin"));
+        Assert.True(matDoc.Materials.ContainsKey("bio_glow_teal"));
+    }
+
+    [Fact]
+    public void ProceduralShipyardAllOrganicProfilesAndSkinStylesGenerateValidGeometry()
+    {
+        foreach (string presetKey in new[] { "moncal", "covenant", "manta", "vorlon", "naval" })
+        {
+            var preset = StarshipKeelRibSkinBuilder.GetPreset(presetKey);
+            var (_, _, skin, combined) = StarshipKeelRibSkinBuilder.BuildCompleteShipyard(preset.Keel, preset.Ribs, preset.Skin);
+            Assert.NotEmpty(skin.SkinGeometry);
+            string src = string.Join(Environment.NewLine, combined.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(src);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 300);
+        }
+
+        // Verify all 6 rib profiles & all 4 skin styles individually
+        var keelPts = StarshipKeelRibSkinBuilder.ComputeKeelCurve(new StarshipKeelSpec { StationCount = 6 });
+        foreach (var profile in Enum.GetValues<OrganicRibProfile>())
+        {
+            var ribs = StarshipKeelRibSkinBuilder.SetRibsOnKeel(keelPts, new StarshipRibSpec { Profile = profile });
+            foreach (var style in Enum.GetValues<HullSkinStyle>())
+            {
+                var skin = StarshipKeelRibSkinBuilder.WrapHullPlates(ribs.Rings, new StarshipSkinSpec { SkinStyle = style });
+                Assert.True(skin.SkinGeometry.Count >= 80);
+            }
+        }
+    }
 }

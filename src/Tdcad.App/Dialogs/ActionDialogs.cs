@@ -1120,6 +1120,482 @@ public static class ActionDialogs
         return null;
     }
 
+    public static (List<TdcadElement> Elements, string Status)? ShowStarshipEnginesAndBridgeDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Starship Engines & Command Bridge Studio", 480, 480);
+        var grid = new Grid();
+        for (int i = 0; i < 12; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["armor_white", "hull_gray", "hull_dark", "glow_cyan", "glow_amber"]);
+
+        var addEngCb = new CheckBox { Content = "Generate Capital Propulsion Engines (mount_engines)", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(addEngCb, 0); Grid.SetColumn(addEngCb, 0); Grid.SetColumnSpan(addEngCb, 2);
+        grid.Children.Add(addEngCb);
+
+        var engStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.StarshipEngineStyle>(), SelectedItem = Core.Modes.StarshipEngineStyle.IonClusterBank, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Engine Architecture:", engStyle);
+
+        var bankCols = AddLabeledTextBox(grid, 2, "Ion Cluster Cols x Rows:", "2 2");
+
+        var addBridgeCb = new CheckBox { Content = "Generate Command Bridge Tower (mount_bridge)", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 8, 0, 4) };
+        Grid.SetRow(addBridgeCb, 3); Grid.SetColumn(addBridgeCb, 0); Grid.SetColumnSpan(addBridgeCb, 2);
+        grid.Children.Add(addBridgeCb);
+
+        var bridgeStyle = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.StarshipBridgeStyle>(), SelectedItem = Core.Modes.StarshipBridgeStyle.TerracedImperialTower, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 4, "Bridge Superstructure:", bridgeStyle);
+
+        var scaleBox = AddLabeledTextBox(grid, 5, "Assembly Scale (0.5–2.5):", "1.0");
+        var armorMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 6, "Hull Armor Mat:", armorMat);
+        var engGlow = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 7, "Engine Plume Glow:", engGlow);
+        var winGlow = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_amber") ? "glow_amber" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 8, "Bridge Viewport Glow:", winGlow);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            double s = System.Math.Clamp(ParseD(scaleBox.Text, 1.0), 0.4, 3.0);
+            var els = new List<TdcadElement>();
+            var tags = new List<string>();
+            if (addEngCb.IsChecked == true)
+            {
+                var cr = bankCols.Text.Split([' ', ',', 'x', 'X'], StringSplitOptions.RemoveEmptyEntries);
+                int cols = cr.Length > 0 ? System.Math.Clamp((int)ParseD(cr[0], 2), 1, 4) : 2;
+                int rows = cr.Length > 1 ? System.Math.Clamp((int)ParseD(cr[1], 2), 1, 3) : 2;
+                var eSpec = new Core.Modes.StarshipEngineSpec
+                {
+                    Style = engStyle.SelectedItem is Core.Modes.StarshipEngineStyle es ? es : Core.Modes.StarshipEngineStyle.IonClusterBank,
+                    Scale = s,
+                    Columns = cols,
+                    Rows = rows,
+                    ArmorMaterial = armorMat.SelectedItem?.ToString() ?? "armor_white",
+                    GlowMaterial = engGlow.SelectedItem?.ToString() ?? "glow_cyan"
+                };
+                els.AddRange(Core.Modes.StarshipSystemsBuilder.BuildCapitalEngines(eSpec, mounts));
+                tags.Add(eSpec.Style.ToString());
+            }
+            if (addBridgeCb.IsChecked == true)
+            {
+                var bSpec = new Core.Modes.StarshipBridgeSpec
+                {
+                    Style = bridgeStyle.SelectedItem is Core.Modes.StarshipBridgeStyle bs ? bs : Core.Modes.StarshipBridgeStyle.TerracedImperialTower,
+                    Scale = s,
+                    ArmorMaterial = armorMat.SelectedItem?.ToString() ?? "armor_white",
+                    WindowMaterial = winGlow.SelectedItem?.ToString() ?? "glow_amber"
+                };
+                els.AddRange(Core.Modes.StarshipSystemsBuilder.BuildBridgeTower(bSpec, mounts));
+                tags.Add(bSpec.Style.ToString());
+            }
+            return els.Count > 0 ? (els, $"Added {string.Join(" + ", tags)} ({els.Count} lines)") : null;
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowStarshipWeaponsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Capital Turret Batteries & Spinal Weapons", 470, 430);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "glow_cyan"]);
+
+        var styleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.StarshipTurretStyle>(), SelectedItem = Core.Modes.StarshipTurretStyle.QuadHeavyTurbolaser, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Battery Type:", styleCombo);
+        var scaleBox = AddLabeledTextBox(grid, 1, "Turret Scale (0.5–2.5):", "1.0");
+
+        var dorsalCb = new CheckBox { Content = "Mount on Dorsal Turret Hardpoints (mount_dorsal_turret_1/2)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(dorsalCb, 2); Grid.SetColumn(dorsalCb, 0); Grid.SetColumnSpan(dorsalCb, 2);
+        grid.Children.Add(dorsalCb);
+
+        var broadCb = new CheckBox { Content = "Mount on Port & Starboard Broadsides (mount_broadside_L/R)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(broadCb, 3); Grid.SetColumn(broadCb, 0); Grid.SetColumnSpan(broadCb, 2);
+        grid.Children.Add(broadCb);
+
+        var ventCb = new CheckBox { Content = "Mount on Ventral Keel Hardpoint (mount_ventral_turret)", IsChecked = false, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(ventCb, 4); Grid.SetColumn(ventCb, 0); Grid.SetColumnSpan(ventCb, 2);
+        grid.Children.Add(ventCb);
+
+        var armorMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 5, "Turret Armor Mat:", armorMat);
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 6, "Weapon Glow Mat:", glowMat);
+
+        var tip = new TextBlock
+        {
+            Text = "Tip: 'SpinalMacCannon' snaps directly into 'mount_prow_spine'. Enable Scale Guide to view live 3D turret firing arcs!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(tip, 7); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.StarshipTurretSpec
+            {
+                Style = styleCombo.SelectedItem is Core.Modes.StarshipTurretStyle st ? st : Core.Modes.StarshipTurretStyle.QuadHeavyTurbolaser,
+                Scale = System.Math.Clamp(ParseD(scaleBox.Text, 1.0), 0.4, 3.0),
+                PlaceOnDorsalMounts = dorsalCb.IsChecked == true,
+                PlaceOnBroadsides = broadCb.IsChecked == true,
+                PlaceOnVentral = ventCb.IsChecked == true,
+                ArmorMaterial = armorMat.SelectedItem?.ToString() ?? "hull_gray",
+                GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_cyan"
+            };
+            var els = Core.Modes.StarshipSystemsBuilder.BuildCapitalWeapons(spec, mounts);
+            return els.Count > 0 ? (els, $"Installed {spec.Style} battery ({els.Count} lines)") : null;
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowStarshipWindowsAndRingsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        BBox existingBounds,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Lit Window Strips, Hull Ribs & Rotating Habitat Ring", 490, 520);
+        var grid = new Grid();
+        for (int i = 0; i < 14; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(170) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["armor_white", "hull_dark", "glow_amber", "glow_cyan"]);
+
+        double autoLen = existingBounds.IsValid && existingBounds.Size.Z > 15 ? existingBounds.Size.Z * 0.55 : 48.0;
+        double autoHalfX = existingBounds.IsValid && existingBounds.Size.X > 8 ? existingBounds.Size.X * 0.48 : 14.0;
+
+        var winCb = new CheckBox { Content = "Generate Lit Window Strips & Docking Airlocks", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(winCb, 0); Grid.SetColumn(winCb, 0); Grid.SetColumnSpan(winCb, 2);
+        grid.Children.Add(winCb);
+
+        var stripLenBox = AddLabeledTextBox(grid, 1, "Strip Length (m):", autoLen.ToString("0.#", CultureInfo.InvariantCulture));
+        var halfBeamBox = AddLabeledTextBox(grid, 2, "Hull Wall Half-Width X:", autoHalfX.ToString("0.#", CultureInfo.InvariantCulture));
+        var deckRowsBox = AddLabeledTextBox(grid, 3, "Deck Rows (1–8):", "3");
+        var ribsCb = new CheckBox { Content = "Include Armored Exterior Hull Rib Cages", IsChecked = true, Margin = new Thickness(0, 2, 0, 6) };
+        Grid.SetRow(ribsCb, 4); Grid.SetColumn(ribsCb, 0); Grid.SetColumnSpan(ribsCb, 2);
+        grid.Children.Add(ribsCb);
+
+        var ringCb = new CheckBox { Content = "Generate Rotating Centrifuge Habitat Ring", IsChecked = false, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(ringCb, 5); Grid.SetColumn(ringCb, 0); Grid.SetColumnSpan(ringCb, 2);
+        grid.Children.Add(ringCb);
+
+        var ringRadBox = AddLabeledTextBox(grid, 6, "Ring Radius (m):", "32");
+        var ringSegBox = AddLabeledTextBox(grid, 7, "Ring Segments / Spokes:", "20 4");
+        var ringPlaneCombo = new ComboBox
+        {
+            ItemsSource = new[] { "Vertical XY Ring (Around Ship Z Spine)", "Horizontal XZ Ring (Orbital Station)" },
+            SelectedIndex = 0,
+            Margin = new Thickness(0, 3, 0, 3)
+        };
+        AddRowControl(grid, 8, "Ring Orientation:", ringPlaneCombo);
+
+        var hullMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 9, "Ring / Rib Material:", hullMat);
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_amber") ? "glow_amber" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 10, "Lit Window Glow Mat:", glowMat);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var els = new List<TdcadElement>();
+            var parts = new List<string>();
+            if (winCb.IsChecked == true)
+            {
+                var wSpec = new Core.Modes.StarshipWindowStripSpec
+                {
+                    StripLength = System.Math.Max(10.0, ParseD(stripLenBox.Text, autoLen)),
+                    HalfBeamX = System.Math.Max(3.0, ParseD(halfBeamBox.Text, autoHalfX)),
+                    DeckRows = System.Math.Clamp((int)ParseD(deckRowsBox.Text, 3), 1, 8),
+                    IncludeAirlocks = true,
+                    IncludeHullRibs = ribsCb.IsChecked == true,
+                    GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_amber"
+                };
+                els.AddRange(Core.Modes.StarshipSystemsBuilder.BuildLitWindowStrips(wSpec));
+                parts.Add($"{wSpec.DeckRows}-deck lit windows");
+            }
+            if (ringCb.IsChecked == true)
+            {
+                var ss = ringSegBox.Text.Split([' ', ','], StringSplitOptions.RemoveEmptyEntries);
+                int segs = ss.Length > 0 ? System.Math.Clamp((int)ParseD(ss[0], 20), 8, 36) : 20;
+                int spokes = ss.Length > 1 ? System.Math.Clamp((int)ParseD(ss[1], 4), 2, 8) : 4;
+                Vec3 center = mounts.TryGetValue(Core.Modes.StarshipHardpoints.HabitatRing, out var hc) ? hc : Vec3.Zero;
+                var rSpec = new Core.Modes.StarshipRingSpec
+                {
+                    RingRadius = System.Math.Max(10.0, ParseD(ringRadBox.Text, 32)),
+                    Segments = segs,
+                    SpokeCount = spokes,
+                    HorizontalPlane = ringPlaneCombo.SelectedIndex == 1,
+                    Center = center,
+                    HullMaterial = hullMat.SelectedItem?.ToString() ?? "armor_white",
+                    GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_amber"
+                };
+                els.AddRange(Core.Modes.StarshipSystemsBuilder.BuildHabitatRing(rSpec));
+                parts.Add($"{rSpec.RingRadius:0}m habitat ring");
+            }
+            return els.Count > 0 ? (els, $"Added {string.Join(" + ", parts)} ({els.Count} lines)") : null;
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowHangarValidatorDialog(
+        Window owner,
+        string? currentDocumentDir,
+        Vec3 hangarCenter,
+        Vec3 bayInteriorSize)
+    {
+        var win = CreateBaseDialog(owner, "Cross-Mode Hangar Bay Validator (Import Fighter / Mech / Tank)", 510, 480);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var bayWBox = AddLabeledTextBox(grid, 0, "Bay Width X (m):", bayInteriorSize.X.ToString("0.#", CultureInfo.InvariantCulture));
+        var bayHBox = AddLabeledTextBox(grid, 1, "Bay Height Y (m):", bayInteriorSize.Y.ToString("0.#", CultureInfo.InvariantCulture));
+        var bayLBox = AddLabeledTextBox(grid, 2, "Bay Length Z (m):", bayInteriorSize.Z.ToString("0.#", CultureInfo.InvariantCulture));
+
+        var presets = new (string Label, Vec3 Size)[]
+        {
+            ("Aerospace Fighter / X-Wing (14.0 × 3.5 × 16.0 m)", new Vec3(14.0, 3.5, 16.0)),
+            ("Dropship / Shuttle (12.0 × 5.2 × 18.0 m)", new Vec3(12.0, 5.2, 18.0)),
+            ("Heavy BattleMech (6.5 × 11.2 × 6.0 m)", new Vec3(6.5, 11.2, 6.0)),
+            ("Main Battle Tank (3.6 × 2.6 × 7.0 m)", new Vec3(3.6, 2.6, 7.0))
+        };
+
+        var presetCombo = new ComboBox
+        {
+            ItemsSource = presets.Select(p => p.Label).ToList(),
+            SelectedIndex = 0,
+            Margin = new Thickness(0, 3, 0, 3)
+        };
+        AddRowControl(grid, 3, "Standard Craft Envelope:", presetCombo);
+
+        string? selectedRefFile = null;
+        string craftLabel = presets[0].Label;
+        Vec3 craftSize = presets[0].Size;
+        double craftMinY = 0.0;
+
+        var browseBtn = new Button { Content = "Browse Saved .tdcad Craft (Aircraft / Mech / Tank)...", Padding = new Thickness(10, 5, 10, 5), Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(browseBtn, 4); Grid.SetColumn(browseBtn, 0); Grid.SetColumnSpan(browseBtn, 2);
+        grid.Children.Add(browseBtn);
+
+        var fileLbl = new TextBlock { Text = "No external .tdcad selected (using standard craft envelope above).", FontSize = 11, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 4) };
+        Grid.SetRow(fileLbl, 5); Grid.SetColumn(fileLbl, 0); Grid.SetColumnSpan(fileLbl, 2);
+        grid.Children.Add(fileLbl);
+
+        var reportText = new TextBlock { FontSize = 12, FontWeight = FontWeights.SemiBold, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 6, 0, 6) };
+        Grid.SetRow(reportText, 6); Grid.SetColumn(reportText, 0); Grid.SetColumnSpan(reportText, 2);
+        grid.Children.Add(reportText);
+
+        var insertCb = new CheckBox { Content = "Insert craft REF (or clearance envelope box) onto Hangar Bay floor", IsChecked = true, Margin = new Thickness(0, 4, 0, 4) };
+        Grid.SetRow(insertCb, 7); Grid.SetColumn(insertCb, 0); Grid.SetColumnSpan(insertCb, 2);
+        grid.Children.Add(insertCb);
+
+        Core.Modes.StarshipHangarClearanceReport lastReport = Core.Modes.StarshipSystemsBuilder.ValidateHangarFit(craftLabel, bayInteriorSize, craftSize);
+
+        void Recompute()
+        {
+            var baySz = new Vec3(
+                System.Math.Max(4.0, ParseD(bayWBox.Text, bayInteriorSize.X)),
+                System.Math.Max(3.0, ParseD(bayHBox.Text, bayInteriorSize.Y)),
+                System.Math.Max(6.0, ParseD(bayLBox.Text, bayInteriorSize.Z)));
+            lastReport = Core.Modes.StarshipSystemsBuilder.ValidateHangarFit(craftLabel, baySz, craftSize);
+            reportText.Text = lastReport.Summary;
+            reportText.Foreground = !lastReport.FitsCleanly
+                ? new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(248, 113, 113))
+                : (lastReport.IsTightFit
+                    ? new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(251, 191, 36))
+                    : new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(74, 222, 128)));
+        }
+
+        presetCombo.SelectionChanged += (_, _) =>
+        {
+            if (presetCombo.SelectedIndex >= 0 && presetCombo.SelectedIndex < presets.Length)
+            {
+                selectedRefFile = null;
+                craftLabel = presets[presetCombo.SelectedIndex].Label;
+                craftSize = presets[presetCombo.SelectedIndex].Size;
+                craftMinY = 0.0;
+                fileLbl.Text = "Using standard craft envelope.";
+                Recompute();
+            }
+        };
+        bayWBox.TextChanged += (_, _) => Recompute();
+        bayHBox.TextChanged += (_, _) => Recompute();
+        bayLBox.TextChanged += (_, _) => Recompute();
+
+        browseBtn.Click += (_, _) =>
+        {
+            var ofd = new Microsoft.Win32.OpenFileDialog
+            {
+                Filter = "TDCAD Models (*.tdcad)|*.tdcad|All files (*.*)|*.*",
+                Title = "Select Aircraft, Mech, or Vehicle .tdcad Model to Dock in Hangar Bay",
+                InitialDirectory = !string.IsNullOrWhiteSpace(currentDocumentDir) && System.IO.Directory.Exists(currentDocumentDir) ? currentDocumentDir : ""
+            };
+            if (ofd.ShowDialog(win) == true)
+            {
+                try
+                {
+                    string src = System.IO.File.ReadAllText(ofd.FileName);
+                    var doc = Core.Parser.TdcadParser.Parse(src, ofd.FileName);
+                    var scene = Core.Scene.SceneBuilder.Build(doc);
+                    if (scene.TotalBounds.IsValid)
+                    {
+                        selectedRefFile = ofd.FileName;
+                        craftLabel = System.IO.Path.GetFileName(ofd.FileName);
+                        craftSize = scene.TotalBounds.Size;
+                        craftMinY = scene.TotalBounds.Min.Y;
+                        fileLbl.Text = $"Loaded '{craftLabel}' — Actual 3D Bounds: {craftSize.X:0.0}m W × {craftSize.Y:0.0}m H × {craftSize.Z:0.0}m L";
+                        Recompute();
+                    }
+                    else
+                    {
+                        fileLbl.Text = "Selected file had no measurable 3D geometry.";
+                    }
+                }
+                catch (Exception ex)
+                {
+                    fileLbl.Text = $"Could not read model: {ex.Message}";
+                }
+            }
+        };
+
+        Recompute();
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var baySz = new Vec3(
+                System.Math.Max(4.0, ParseD(bayWBox.Text, bayInteriorSize.X)),
+                System.Math.Max(3.0, ParseD(bayHBox.Text, bayInteriorSize.Y)),
+                System.Math.Max(6.0, ParseD(bayLBox.Text, bayInteriorSize.Z)));
+            double floorY = hangarCenter.Y - baySz.Y * 0.5 + 0.25;
+            var els = new List<TdcadElement>();
+
+            if (insertCb.IsChecked == true)
+            {
+                if (!string.IsNullOrWhiteSpace(selectedRefFile))
+                {
+                    string target = selectedRefFile;
+                    if (!string.IsNullOrWhiteSpace(currentDocumentDir))
+                    {
+                        try { target = System.IO.Path.GetRelativePath(currentDocumentDir, selectedRefFile).Replace('\\', '/'); } catch { }
+                    }
+                    els.Add(new RefElement
+                    {
+                        Target = target,
+                        Layer = "hangar_bay",
+                        Position = new Vec3(hangarCenter.X, floorY - craftMinY, hangarCenter.Z),
+                        RotationDeg = Vec3.Zero
+                    });
+                }
+                else
+                {
+                    els.Add(new BoxElement
+                    {
+                        Material = lastReport.FitsCleanly ? "glass_cyan" : "accent_orange",
+                        Layer = "hangar_bay",
+                        Position = new Vec3(hangarCenter.X, floorY + craftSize.Y * 0.5, hangarCenter.Z),
+                        Size = craftSize
+                    });
+                }
+            }
+            return (els, lastReport.Summary);
+        }
+        return null;
+    }
+
+    public static Core.Modes.StarshipSkinSpec? ShowWrapHullAroundRibsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        int detectedRibStations)
+    {
+        var win = CreateBaseDialog(owner, "Stage 3: Wrap Hull Plates Around Existing Ribs", 470, 420);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["armor_white", "hull_gray", "hull_dark", "accent_orange", "glow_cyan", "glow_amber"]);
+
+        var statusLbl = new TextBlock
+        {
+            Text = detectedRibStations >= 2
+                ? $"Detected {detectedRibStations} rib station ring(s) (PT rib_SS_VV) — watertight QUAD hull plates will wrap cleanly around your ribs!"
+                : "No rib station rings (PT rib_SS_VV) found yet. Run 'Procedural Organic Shipyard -> 2. Set Ribs Only' first!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 2, 0, 6)
+        };
+        Grid.SetRow(statusLbl, 0); Grid.SetColumn(statusLbl, 0); Grid.SetColumnSpan(statusLbl, 2);
+        grid.Children.Add(statusLbl);
+
+        var styleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.HullSkinStyle>(), SelectedItem = Core.Modes.HullSkinStyle.SmoothOrganic, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Hull Plating Style:", styleCombo);
+
+        var hullMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 2, "Hull Armor Mat:", hullMat);
+
+        var accentMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 3, "Accent / Strake Mat:", accentMat);
+
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 4, "Bio-Vein Glow Mat:", glowMat);
+
+        var blistersCb = new CheckBox { Content = "Add Organic Hull Blister Pods (Mon-Cal style)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(blistersCb, 5); Grid.SetColumn(blistersCb, 0); Grid.SetColumnSpan(blistersCb, 2);
+        grid.Children.Add(blistersCb);
+
+        var finCb = new CheckBox { Content = "Add Swept Ventral Stabilizer Keel Fin", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(finCb, 6); Grid.SetColumn(finCb, 0); Grid.SetColumnSpan(finCb, 2);
+        grid.Children.Add(finCb);
+
+        var mountsCb = new CheckBox { Content = "Derive Bolt-On Starship Hardpoint Mounts (PT mount_*)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(mountsCb, 7); Grid.SetColumn(mountsCb, 0); Grid.SetColumnSpan(mountsCb, 2);
+        grid.Children.Add(mountsCb);
+
+        var submodelCb = new CheckBox { Content = "Package Hull Skin as Inline SUBMODEL", IsChecked = false, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(submodelCb, 8); Grid.SetColumn(submodelCb, 0); Grid.SetColumnSpan(submodelCb, 2);
+        grid.Children.Add(submodelCb);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            return new Core.Modes.StarshipSkinSpec
+            {
+                SkinStyle = styleCombo.SelectedItem is Core.Modes.HullSkinStyle hs ? hs : Core.Modes.HullSkinStyle.SmoothOrganic,
+                IncludeOrganicBlisters = blistersCb.IsChecked == true,
+                IncludeKeelFin = finCb.IsChecked == true,
+                IncludeHardpointMounts = mountsCb.IsChecked == true,
+                PackageSkinAsSubmodel = submodelCb.IsChecked == true,
+                HullMaterial = hullMat.SelectedItem?.ToString() ?? "armor_white",
+                AccentMaterial = accentMat.SelectedItem?.ToString() ?? "hull_gray",
+                BioGlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_cyan"
+            };
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height)
     {
         double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);
