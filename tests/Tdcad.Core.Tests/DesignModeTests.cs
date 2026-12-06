@@ -11,9 +11,9 @@ namespace Tdcad.Core.Tests;
 public class DesignModeTests
 {
     [Fact]
-    public void Catalog_ProvidesAllFiveModesWithDistinctScalesAndOverlays()
+    public void Catalog_ProvidesAllSixModesWithDistinctScalesAndOverlays()
     {
-        Assert.Equal(5, DesignModeCatalog.All.Count);
+        Assert.Equal(6, DesignModeCatalog.All.Count);
 
         var human = DesignModeCatalog.Get(DesignMode.HumanScale);
         var ship = DesignModeCatalog.Get(DesignMode.Starships);
@@ -854,5 +854,117 @@ public class DesignModeTests
                 Assert.True(skin.SkinGeometry.Count >= 80);
             }
         }
+    }
+
+    [Fact]
+    public void HumanScaleAllPosesArmorArchetypesCurvedPlatesWeaponsAndHeatmapRoundTripCleanly()
+    {
+        foreach (var pose in Enum.GetValues<HumanPosePreset>())
+        {
+            var built = HumanScaleRigAndArmorBuilder.BuildRigAndArmor(new HumanRigArmorSpec
+            {
+                Pose = pose,
+                WalkCyclePhaseDeg = 60.0,
+                ArmorStyle = ArmorArchetype.TacticalSpaceMarine
+            });
+            Assert.NotEmpty(built.DummyGeometry);
+            Assert.NotEmpty(built.ArmorGeometry);
+            Assert.Equal(12, built.MountPoints.Count);
+            Assert.NotEmpty(built.Clearance.Joints);
+
+            string src = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(src);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 200);
+
+            var overlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.HumanScale, null, null, null, built.Clearance);
+            Assert.True(overlay.Lines.Count > 40);
+        }
+
+        foreach (var armor in Enum.GetValues<ArmorArchetype>())
+        {
+            var res = HumanScaleRigAndArmorBuilder.BuildRigAndArmor(new HumanRigArmorSpec { ArmorStyle = armor });
+            string src = string.Join(Environment.NewLine, res.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+            Assert.Empty(TdcadParser.Parse(src).Diagnostics);
+        }
+
+        // Curved Armor Plate & Visor Contour QUAD grid
+        var plateEls = HumanScaleRigAndArmorBuilder.BuildCurvedArmorPlate(new CurvedPlateSpec { Columns = 8, Rows = 4, VerticalDomeCurve = 0.35 });
+        var plateDoc = TdcadParser.Parse(string.Join(Environment.NewLine, plateEls.Select(e => TdcadSerializer.SerializeElement(e))));
+        Assert.Empty(plateDoc.Diagnostics);
+        Assert.Equal(64, SceneBuilder.Build(plateDoc).Triangles.Count); // 8*4 quads = 32 quads = 64 tris
+
+        // All 5 Infantry Weapon Kitbasher layouts
+        foreach (var layout in Enum.GetValues<WeaponLayout>())
+        {
+            var weapEls = HumanScaleRigAndArmorBuilder.BuildInfantryWeapon(new InfantryWeaponSpec
+            {
+                Layout = layout,
+                Optic = WeaponOpticType.LongScope,
+                Muzzle = WeaponMuzzleType.Suppressor,
+                GripAngleDeg = 24
+            });
+            var wDoc = TdcadParser.Parse(string.Join(Environment.NewLine, weapEls.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(wDoc.Diagnostics);
+            Assert.True(SceneBuilder.Build(wDoc).Triangles.Count > 60);
+        }
+    }
+
+    [Fact]
+    public void BuildingAllArchetypesDoorsCirculationAndCatwalksRoundTripCleanly()
+    {
+        foreach (var archetype in Enum.GetValues<BuildingArchetype>())
+        {
+            var spec = BuildingSpec.FromArchetype(archetype);
+            var built = BuildingArchitectureBuilder.Build(spec);
+            Assert.NotEmpty(built.GeometryElements);
+            Assert.True(built.TotalWidth > 0 && built.TotalDepth > 0 && built.TotalHeight > 0);
+
+            string src = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(src);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Layers.ContainsKey("outer_walls"));
+            Assert.True(doc.Layers.ContainsKey("roof"));
+            Assert.True(doc.Layers.ContainsKey("story_1"));
+
+            var mounts = BuildingHardpoints.FindMounts(doc);
+            Assert.True(mounts.ContainsKey(BuildingHardpoints.Entrance));
+            Assert.True(mounts.ContainsKey(BuildingHardpoints.Roof));
+            Assert.True(mounts.ContainsKey(BuildingHardpoints.LandingPad));
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 150);
+        }
+
+        // Doors & Airlocks with Open / Closed toggleable layers
+        foreach (var doorStyle in Enum.GetValues<ArchDoorStyle>())
+        {
+            var els = BuildingArchitectureBuilder.BuildDoorOrAirlock(new ArchDoorSpec { Style = doorStyle });
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Layers.ContainsKey("doors_open"));
+            Assert.True(doc.Layers.ContainsKey("doors_closed"));
+            Assert.False(doc.Layers["doors_open"].Hidden);
+            Assert.True(doc.Layers["doors_closed"].Hidden);
+        }
+
+        // Stairs, Ramps & Glass Elevators
+        foreach (var circKind in Enum.GetValues<VerticalCirculationType>())
+        {
+            var (els, summary) = BuildingArchitectureBuilder.BuildVerticalCirculation(new VerticalCirculationSpec { Kind = circKind });
+            Assert.False(string.IsNullOrWhiteSpace(summary));
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 30);
+        }
+
+        // Catwalks, Solar Arrays & Facade Ribs
+        var catEls = BuildingArchitectureBuilder.BuildCatwalkAndFacade(new CatwalkFacadeSpec
+        {
+            IncludeCatwalk = true,
+            IncludeSolarRadiatorArray = true,
+            IncludeFacadeCurtainRibs = true
+        });
+        var catDoc = TdcadParser.Parse(string.Join(Environment.NewLine, catEls.Select(e => TdcadSerializer.SerializeElement(e))));
+        Assert.Empty(catDoc.Diagnostics);
+        Assert.True(SceneBuilder.Build(catDoc).Triangles.Count > 100);
     }
 }

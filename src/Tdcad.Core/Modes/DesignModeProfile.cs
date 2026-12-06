@@ -9,7 +9,8 @@ public enum DesignMode
     Vehicles,
     Mechs,
     Aircraft,
-    Starships
+    Starships,
+    Buildings
 }
 
 public sealed record DesignModeProfile(
@@ -173,6 +174,33 @@ public static class DesignModeCatalog
                 "Window strip & lit-porthole procedural generator for instant capital-ship scale",
                 "Broadside turret arc-of-fire & thruster thrust-axis alignment indicators",
                 "Radial/linear hull-rib & rotating habitat-ring array generators"
+            ]),
+
+        [DesignMode.Buildings] = new DesignModeProfile(
+            Mode: DesignMode.Buildings,
+            DisplayName: "Buildings & Architecture",
+            ShortLabel: "Buildings",
+            ScaleSummary: "3–200 m+ architectural scale | Grid: 1.0 m (4 m bays)",
+            Description: "Sci-fi outposts, armored bunkers, colony corridors, orbital towers, starport hangars & multi-floor interiors.",
+            GridSpacing: 1.0,
+            GridHalfCount: 24,
+            GridMajorEvery: 4,
+            DefaultCameraDistance: 28.0,
+            NudgePresets:
+            [
+                new("Bay (F9)", 4.00, 4.00, 4.00, 45.0),
+                new("Meter (F10)", 1.00, 1.00, 1.00, 15.0),
+                new("Fine (F11)", 0.25, 0.25, 0.25, 5.0),
+                new("Trim (F12)", 0.05, 0.05, 0.05, 1.0)
+            ],
+            DefaultNudgePresetIndex: 1,
+            RoadmapHighlights:
+            [
+                "Modular bay & structural frame generator (Columns × Rows × Stories on 3m/4m/6m grids)",
+                "Sci-fi archetypes: Habitat Dome, Armored Bunker, Colony Corridor, Orbital Tower & Starport Pad",
+                "Parametric sliding airlocks, circular pressure hatches & mech/vehicle garage doors (Open ↔ Closed)",
+                "Code-calibrated staircases, sloped vehicle/mech access ramps & glass/armored elevator shafts",
+                "Gridded catwalks with safety railings, illuminated curtain-wall facades & multi-floor cutaway inspector"
             ])
     };
 
@@ -182,7 +210,8 @@ public static class DesignModeCatalog
         Profiles[DesignMode.Vehicles],
         Profiles[DesignMode.Mechs],
         Profiles[DesignMode.Aircraft],
-        Profiles[DesignMode.Starships]
+        Profiles[DesignMode.Starships],
+        Profiles[DesignMode.Buildings]
     ];
 
     public static DesignModeProfile Get(DesignMode mode) => Profiles[mode];
@@ -196,7 +225,8 @@ public static class DesignModeCatalog
         DesignMode mode,
         Vec3? activeMountAnchor = null,
         MechStabilityReport? mechStability = null,
-        StarshipOverlayInfo? starshipInfo = null)
+        StarshipOverlayInfo? starshipInfo = null,
+        HumanClearanceReport? humanClearance = null)
     {
         var data = new ReferenceOverlayData();
         switch (mode)
@@ -205,6 +235,9 @@ public static class DesignModeCatalog
                 AddHumanMannequinOverlay(data, Vec3.Zero, 1.0, 0.22f, 0.85f, 1.0f);
                 // 1.8m height guide line beside mannequin
                 AddAxisTickLine(data, new Vec3(-0.75, 0, 0), new Vec3(-0.75, 1.80, 0), 0.2, 0.4f, 0.9f, 0.7f);
+                // Live 3D Joint Clearance Heatmap & Articulated Pose Bones!
+                if (humanClearance != null)
+                    HumanScaleRigAndArmorBuilder.AppendHumanClearanceOverlay(data, humanClearance);
                 break;
 
             case DesignMode.Vehicles:
@@ -274,6 +307,21 @@ public static class DesignModeCatalog
                     data.Lines.Add(new OverlayLine(new Vec3(-22, 0, 7.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
                     data.Lines.Add(new OverlayLine(new Vec3(-28, 0, -4.5), new Vec3(-16, 0, -4.5), 0.95f, 0.78f, 0.25f, 0.75f));
                 }
+                break;
+
+            case DesignMode.Buildings:
+                // 16m x 12m x 16m architectural 4m-bay reference envelope + 4.0m story elevation rails
+                AddWireBox(data, new Vec3(0, 6.0, 0), new Vec3(16.0, 12.0, 16.0), 0.25f, 0.82f, 1.0f, 0.40f);
+                for (double sy = 4.0; sy <= 12.0; sy += 4.0)
+                {
+                    data.Lines.Add(new OverlayLine(new Vec3(-8, sy, -8), new Vec3(8, sy, -8), 0.35f, 0.92f, 0.70f, 0.45f));
+                    data.Lines.Add(new OverlayLine(new Vec3(-8, sy,  8), new Vec3(8, sy,  8), 0.35f, 0.92f, 0.70f, 0.45f));
+                }
+                // Standing 1.8m human scale figure + 2.4m standard doorway frame right beside entrance!
+                AddHumanMannequinOverlay(data, new Vec3(-1.4, 0, 9.2), 1.0, 0.95f, 0.82f, 0.30f);
+                AddWireBox(data, new Vec3(0, 1.2, 8.0), new Vec3(1.6, 2.4, 0.25), 0.45f, 0.95f, 0.55f, 0.85f);
+                // Vertical story elevation ruler (0..16m in 4m story ticks)
+                AddAxisTickLine(data, new Vec3(-9.5, 0, 8.0), new Vec3(-9.5, 16.0, 8.0), 4.0, 0.4f, 0.9f, 0.7f);
                 break;
         }
         return data;
