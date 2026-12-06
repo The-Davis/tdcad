@@ -8,14 +8,16 @@ public enum StarshipEngineStyle
     IonClusterBank,     // 2x2 or 3x2 capital ion thruster cluster
     HeavyFusionBells,   // Triple massive Star Destroyer / dreadnought fusion bells
     LinearWarpNacelles, // Twin pylon-mounted FTL warp nacelles
-    RingDriveToroid     // Radial toroidal Alcubierre / jump-ring drive
+    RingDriveToroid,    // Radial toroidal Alcubierre / jump-ring drive
+    OrganicBioTendrils  // Sculpted biomimetic plasma heart ringed by curving organic thruster tendrils
 }
 
 public enum StarshipBridgeStyle
 {
     TerracedImperialTower, // Elevated armored tower with twin shield generator domes
     ArmoredCicCitadel,     // Low-profile naval warship armored bridge + radar mast
-    ObservationDome        // Panoramic explorer command dome + comms spire
+    ObservationDome,       // Panoramic explorer command dome + comms spire
+    OrganicSpireCrest      // Swept biomimetic command crest & glowing bio-sensor crown
 }
 
 public enum StarshipTurretStyle
@@ -206,6 +208,55 @@ public static class StarshipSystemsBuilder
                 outEls.AddRange(ringEls);
                 break;
             }
+
+            case StarshipEngineStyle.OrganicBioTendrils:
+            {
+                // Glowing biomimetic impulse heart recessed in a petaled stern housing
+                outEls.Add(new CylElement { Material = spec.ArmorMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 0, 1.8 * s), Radius = 4.6 * s, Length = 5.4 * s, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
+                outEls.Add(new CylElement { Material = spec.GlowMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 0, -1.6 * s), Radius = 3.2 * s, Length = 2.6 * s, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
+
+                // 6 curving segmented organic thruster tendrils / bio-fins sweeping gracefully aft!
+                const int tendrilCount = 6;
+                const int segs = 4;
+                for (int i = 0; i < tendrilCount; i++)
+                {
+                    double baseAng = i * 2.0 * System.Math.PI / tendrilCount;
+                    double ca = System.Math.Cos(baseAng);
+                    double sa = System.Math.Sin(baseAng);
+
+                    Vec3 prev = anchor + new Vec3(ca * 3.8 * s, sa * 3.8 * s, 1.5 * s);
+                    for (int k = 1; k <= segs; k++)
+                    {
+                        double t = k / (double)segs;
+                        // Flare outward then curl gently inward like Vorlon / Covenant bio-fins!
+                        double radialR = (3.8 + 5.2 * System.Math.Sin(t * System.Math.PI * 0.78)) * s;
+                        double zPos = (1.5 - t * 18.5) * s;
+                        Vec3 next = anchor + new Vec3(ca * radialR, sa * radialR, zPos);
+
+                        Vec3 delta = next - prev;
+                        double len = delta.Length;
+                        Vec3 dir = delta / System.Math.Max(1e-4, len);
+                        Vec3 refV = System.Math.Abs(dir.Y) < 0.9 ? Vec3.UnitY : Vec3.UnitX;
+                        Vec3 right = Vec3.Cross(refV, dir).Normalized();
+                        Vec3 up = Vec3.Cross(dir, right).Normalized();
+                        Vec3 rot = Mat4.FromBasis((prev + next) * 0.5, right, dir, up).ExtractEulerDeg();
+
+                        double segRadius = (1.45 * (1.0 - t * 0.62)) * s;
+                        outEls.Add(new CylElement
+                        {
+                            Material = (k == segs) ? spec.GlowMaterial : ((k % 2 == 1) ? spec.ArmorMaterial : spec.DarkMaterial),
+                            Layer = spec.Layer,
+                            Position = (prev + next) * 0.5,
+                            Radius = segRadius,
+                            Length = len * 1.12,
+                            Segments = 10,
+                            RotationDeg = rot
+                        });
+                        prev = next;
+                    }
+                }
+                break;
+            }
         }
 
         return outEls;
@@ -253,6 +304,16 @@ public static class StarshipSystemsBuilder
                 outEls.Add(new CylElement { Material = spec.ArmorMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 1.2 * s, 0), Radius = 6.2 * s, Length = 2.4 * s, Segments = 20 });
                 outEls.Add(new CylElement { Material = spec.WindowMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 2.9 * s, 0), Radius = 4.4 * s, Length = 1.4 * s, Segments = 20 });
                 outEls.Add(new CylElement { Material = spec.ArmorMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 3.8 * s, 0), Radius = 3.2 * s, Length = 0.9 * s, Segments = 18 });
+                break;
+
+            case StarshipBridgeStyle.OrganicSpireCrest:
+                // Sleek swept organic command carapace + recessed bio-luminescent optical crown
+                outEls.Add(new CylElement { Material = spec.ArmorMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 1.4 * s, 0.5 * s), Radius = 3.6 * s, Length = 12.5 * s, Segments = 16, RotationDeg = new Vec3(84, 0, 0) });
+                outEls.Add(new CylElement { Material = spec.DarkMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 3.6 * s, -0.8 * s), Radius = 2.2 * s, Length = 9.2 * s, Segments = 14, RotationDeg = new Vec3(76, 0, 0) });
+                outEls.Add(new CylElement { Material = spec.WindowMaterial, Layer = spec.Layer, Position = anchor + new Vec3(0, 2.9 * s, 5.0 * s), Radius = 1.45 * s, Length = 2.6 * s, Segments = 14, RotationDeg = new Vec3(90, 0, 0) });
+                // Swept organic twin lateral antenna crest fins
+                foreach (double side in new[] { -1.0, 1.0 })
+                    outEls.Add(new WedgeElement { Material = spec.ArmorMaterial, Layer = spec.Layer, Position = anchor + new Vec3(side * 3.4 * s, 2.8 * s, -2.5 * s), Size = new Vec3(1.1 * s, 3.4 * s, 9.6 * s), RotationDeg = new Vec3(12, 0, side * -28) });
                 break;
         }
 

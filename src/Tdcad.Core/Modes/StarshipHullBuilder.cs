@@ -167,11 +167,11 @@ public sealed class StarshipHullSpec
             HangarWidth = 18.0,
             HangarHeight = 9.0,
             HangarLength = 26.0,
-            HullMaterial = "armor_white",
+            HullMaterial = "bio_pearl",
             DarkMaterial = "hull_dark",
             AccentMaterial = "hull_gray",
             WindowGlowMaterial = "glow_amber",
-            EngineGlowMaterial = "glow_cyan"
+            EngineGlowMaterial = "bio_glow_teal"
         },
         StarshipArchetype.CovenantBioCruiser => new StarshipHullSpec
         {
@@ -185,11 +185,11 @@ public sealed class StarshipHullSpec
             HangarWidth = 20.0,
             HangarHeight = 9.5,
             HangarLength = 26.0,
-            HullMaterial = "hull_gray",
+            HullMaterial = "covenant_violet",
             DarkMaterial = "hull_dark",
             AccentMaterial = "hull_dark",
-            WindowGlowMaterial = "glow_cyan",
-            EngineGlowMaterial = "glow_cyan"
+            WindowGlowMaterial = "bio_glow_teal",
+            EngineGlowMaterial = "bio_glow_teal"
         },
         _ => new StarshipHullSpec()
     };
@@ -369,6 +369,7 @@ public static class StarshipHullBuilder
             {
                 StarshipArchetype.WedgeDestroyer => StarshipBridgeStyle.TerracedImperialTower,
                 StarshipArchetype.SaucerExplorer => StarshipBridgeStyle.ObservationDome,
+                StarshipArchetype.MonCalOrganicCruiser or StarshipArchetype.CovenantBioCruiser => StarshipBridgeStyle.OrganicSpireCrest,
                 _ => StarshipBridgeStyle.ArmoredCicCitadel
             };
             var bEls = StarshipSystemsBuilder.BuildBridgeTower(new StarshipBridgeSpec
@@ -384,9 +385,15 @@ public static class StarshipHullBuilder
 
         if (spec.IncludeEngineCluster && spec.Archetype != StarshipArchetype.RotatingRingStation && spec.Archetype != StarshipArchetype.SaucerExplorer)
         {
+            var eStyle = spec.Archetype switch
+            {
+                StarshipArchetype.WedgeDestroyer => StarshipEngineStyle.HeavyFusionBells,
+                StarshipArchetype.MonCalOrganicCruiser or StarshipArchetype.CovenantBioCruiser => StarshipEngineStyle.OrganicBioTendrils,
+                _ => StarshipEngineStyle.IonClusterBank
+            };
             var eEls = StarshipSystemsBuilder.BuildCapitalEngines(new StarshipEngineSpec
             {
-                Style = spec.Archetype == StarshipArchetype.WedgeDestroyer ? StarshipEngineStyle.HeavyFusionBells : StarshipEngineStyle.IonClusterBank,
+                Style = eStyle,
                 Scale = System.Math.Clamp(L / 95.0, 0.65, 1.9),
                 ArmorMaterial = spec.HullMaterial,
                 DarkMaterial = spec.DarkMaterial,

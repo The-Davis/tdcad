@@ -122,28 +122,28 @@ public static class StarshipKeelRibSkinBuilder
             DisplayName = "Mon Calamari Bio-Cruiser",
             Keel = new StarshipKeelSpec { Length = 140, StationCount = 11, CurveStyle = KeelCurveStyle.MantaWave, CamberHeight = 3.5, KeelWidth = 2.6, KeelDepth = 3.2 },
             Ribs = new StarshipRibSpec { Profile = OrganicRibProfile.MonCalEllipsoid, Envelope = HullLongitudinalEnvelope.MonCalBlistered, MaxBeamWidth = 42, MaxHullHeight = 20, OrganicUndulation = 0.22, PinchBow = false, PinchStern = false },
-            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.SmoothOrganic, IncludeOrganicBlisters = true, IncludeKeelFin = false, HullMaterial = "armor_white", AccentMaterial = "hull_gray", BioGlowMaterial = "glow_cyan" }
+            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.SmoothOrganic, IncludeOrganicBlisters = true, IncludeKeelFin = false, HullMaterial = "bio_pearl", AccentMaterial = "hull_gray", BioGlowMaterial = "bio_glow_teal" }
         },
         "covenant" => new StarshipShipyardPreset
         {
             DisplayName = "Covenant Arch Cruiser",
             Keel = new StarshipKeelSpec { Length = 135, StationCount = 11, CurveStyle = KeelCurveStyle.CovenantArch, CamberHeight = 11.0, KeelWidth = 2.2, KeelDepth = 3.0 },
             Ribs = new StarshipRibSpec { Profile = OrganicRibProfile.CovenantTeardrop, Envelope = HullLongitudinalEnvelope.CovenantBulbBow, MaxBeamWidth = 46, MaxHullHeight = 22, OrganicUndulation = 0.10, PinchBow = false, PinchStern = true },
-            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.BioLuminescentVeins, IncludeOrganicBlisters = false, IncludeKeelFin = true, HullMaterial = "hull_gray", AccentMaterial = "hull_dark", BioGlowMaterial = "glow_cyan" }
+            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.BioLuminescentVeins, IncludeOrganicBlisters = false, IncludeKeelFin = true, HullMaterial = "covenant_violet", AccentMaterial = "hull_dark", BioGlowMaterial = "bio_glow_teal" }
         },
         "manta" => new StarshipShipyardPreset
         {
             DisplayName = "Manta Leviathan Bio-Ship",
             Keel = new StarshipKeelSpec { Length = 118, StationCount = 10, CurveStyle = KeelCurveStyle.SwanSwoop, CamberHeight = 7.5, KeelWidth = 2.0, KeelDepth = 2.4 },
             Ribs = new StarshipRibSpec { Profile = OrganicRibProfile.MantaBioWing, Envelope = HullLongitudinalEnvelope.MantaBroadMid, MaxBeamWidth = 78, MaxHullHeight = 16, OrganicUndulation = 0.16, PinchBow = true, PinchStern = true },
-            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.OverlappingBioScales, IncludeOrganicBlisters = true, IncludeKeelFin = true, HullMaterial = "hull_gray", AccentMaterial = "accent_orange", BioGlowMaterial = "glow_amber" }
+            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.OverlappingBioScales, IncludeOrganicBlisters = true, IncludeKeelFin = true, HullMaterial = "bio_chitin", AccentMaterial = "bio_pearl", BioGlowMaterial = "glow_amber" }
         },
         "vorlon" => new StarshipShipyardPreset
         {
             DisplayName = "Vorlon Fluted Bio-Dreadnought",
             Keel = new StarshipKeelSpec { Length = 110, StationCount = 10, CurveStyle = KeelCurveStyle.CrescentSpine, CamberHeight = 6.5, KeelWidth = 2.0, KeelDepth = 2.6 },
             Ribs = new StarshipRibSpec { Profile = OrganicRibProfile.VorlonPetal, Envelope = HullLongitudinalEnvelope.OrganicSpindle, MaxBeamWidth = 38, MaxHullHeight = 32, OrganicUndulation = 0.18, PinchBow = true, PinchStern = true },
-            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.BioLuminescentVeins, IncludeOrganicBlisters = false, IncludeKeelFin = true, HullMaterial = "accent_orange", AccentMaterial = "hull_dark", BioGlowMaterial = "glow_amber" }
+            Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.BioLuminescentVeins, IncludeOrganicBlisters = false, IncludeKeelFin = true, HullMaterial = "bio_chitin", AccentMaterial = "hull_dark", BioGlowMaterial = "glow_amber" }
         },
         _ => new StarshipShipyardPreset
         {
@@ -153,6 +153,45 @@ public static class StarshipKeelRibSkinBuilder
             Skin = new StarshipSkinSpec { SkinStyle = HullSkinStyle.ArmoredStrakeBands, IncludeOrganicBlisters = false, IncludeKeelFin = true, HullMaterial = "armor_white", AccentMaterial = "hull_gray", BioGlowMaterial = "glow_cyan" }
         }
     };
+
+    /// <summary>
+    /// Standard organic/alien sci-fi materials seeded cleanly for Mon Cal, Covenant, Manta &amp; Vorlon hulls.
+    /// </summary>
+    public static List<MaterialDef> BuildOrganicMaterialPalette() =>
+    [
+        new() { Name = "bio_pearl",       Color = new Color4(0.89f, 0.84f, 0.77f, 1.0f), Roughness = 0.34f, Metallic = 0.18f },
+        new() { Name = "covenant_violet", Color = new Color4(0.43f, 0.31f, 0.62f, 1.0f), Roughness = 0.24f, Metallic = 0.72f },
+        new() { Name = "bio_chitin",      Color = new Color4(0.62f, 0.45f, 0.26f, 1.0f), Roughness = 0.38f, Metallic = 0.45f },
+        new() { Name = "bio_glow_teal",   Color = new Color4(0.14f, 1.00f, 0.82f, 1.0f), Roughness = 0.20f, Metallic = 0.10f, Emissive = 3.4f }
+    ];
+
+    /// <summary>
+    /// Removes temporary procedural shipyard construction points (`PT keel_*` and `PT rib_*`) from document source
+    /// while preserving all hull geometry, layers, materials, and `PT mount_*` hardpoints!
+    /// </summary>
+    public static (string CleanedSource, int RemovedCount) RemoveConstructionPointsFromSource(string source)
+    {
+        var lines = source.Replace("\r\n", "\n").Replace('\r', '\n').Split('\n');
+        var kept = new List<string>(lines.Length);
+        int removed = 0;
+
+        foreach (string line in lines)
+        {
+            string trimmed = line.TrimStart();
+            if (trimmed.StartsWith("PT ", StringComparison.OrdinalIgnoreCase))
+            {
+                var parts = trimmed.Split([' ', '\t'], StringSplitOptions.RemoveEmptyEntries);
+                if (parts.Length >= 2 && (KeelPtRegex.IsMatch(parts[1]) || RibPtRegex.IsMatch(parts[1])))
+                {
+                    removed++;
+                    continue;
+                }
+            }
+            kept.Add(line);
+        }
+
+        return (string.Join(Environment.NewLine, kept), removed);
+    }
 
     // =========================================================================
     // STAGE 1: LAY THE KEEL

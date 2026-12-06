@@ -26,7 +26,11 @@ public partial class StarshipHullDialog : Window
         MaxWidth = SystemParameters.WorkArea.Width * 0.95;
 
         _suppress = true;
-        var mats = availableMaterials.ToList();
+        var mats = availableMaterials
+            .Concat(StarshipKeelRibSkinBuilder.BuildOrganicMaterialPalette().Select(m => m.Name))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .OrderBy(x => x)
+            .ToList();
         if (mats.Count == 0) mats.AddRange(["armor_white", "hull_gray", "hull_dark", "accent_orange", "glow_amber", "glow_cyan"]);
         HullMatCombo.ItemsSource = mats;
         WinGlowCombo.ItemsSource = mats;

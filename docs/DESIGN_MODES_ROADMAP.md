@@ -84,7 +84,8 @@ All 6 planned Aircraft Mode pillars are now implemented with standard, hand-edit
   1. **Lay the Keel (`keel_spine` + `PT keel_00..N`):** Sculptable curved spines (`StraightNaval`, `CovenantArch`, `SwanSwoop`, `MantaWave`, `CrescentSpine`) with live camber control.
   2. **Set the Ribs (`hull_ribs` + `PT rib_SS_VV`):** 6 organic & architectural cross-section profiles (`MonCalEllipsoid`, `CovenantTeardrop`, `MantaBioWing`, `VorlonPetal`, `NautilusCarapace`, `FacetedNaval`) + 5 longitudinal swell envelopes (`OrganicSpindle`, `CovenantBulbBow`, `MantaBroadMid`, `MonCalBlistered`, `SpearheadCruiser`) that automatically follow user-edited keel points.
   3. **Wrap Hull Plates Around Ribs (`outer_hull`):** Reads sculpted rib rings straight from the document and wraps watertight curved `QUAD`/`TRI` plating in 4 styles (`SmoothOrganic`, `OverlappingBioScales`, `ArmoredStrakeBands`, `BioLuminescentVeins`) with optional organic blister pods, swept keel fins, and derived `PT mount_*` hardpoints.
-- **Capital Engines & Command Bridge Studio:** `IonClusterBank`, `HeavyFusionBells`, `LinearWarpNacelles`, and `RingDriveToroid` propulsion architectures + `TerracedImperialTower` (twin shield domes), `ArmoredCicCitadel`, and `ObservationDome` command bridges auto-snapping onto `mount_engines` and `mount_bridge`.
+- **Capital Engines & Command Bridge Studio:** `IonClusterBank`, `HeavyFusionBells`, `LinearWarpNacelles`, `RingDriveToroid`, and sculpted **`OrganicBioTendrils`** propulsion architectures + `TerracedImperialTower` (twin shield domes), `ArmoredCicCitadel`, `ObservationDome`, and **`OrganicSpireCrest`** command bridges auto-snapping onto `mount_engines` and `mount_bridge`.
+- **Organic Material Palette & Construction Point Cleanup:** Seeds iridescent organic sci-fi materials (`bio_pearl`, `covenant_violet`, `bio_chitin`, `bio_glow_teal`) automatically and includes one-click **Clean Construction Points (`keel_*` / `rib_*`)** once hull skinning is finished.
 - **Capital Turret Batteries & Spinal Weapons:** `QuadHeavyTurbolaser`, `TwinRailBattery`, `PointDefenseCluster`, `MissileVlsSiloBank`, and bow-mounted `SpinalMacCannon` auto-snapping onto dorsal, broadside, ventral, and prow spine hardpoints.
 - **Procedural Lit Window Strips, Hull Ribs & Rotating Centrifuge Habitat Ring:** Generates recessed glowing porthole arrays across decks, docking airlocks, exterior hull rib cages, and multi-segment rotating habitat rings (both vertical XY around a ship spine and horizontal XZ orbital station rings) with radial elevator spokes.
 - **Cross-Mode Hangar Bay Validator:** Browse and import any saved **Aircraft**, **Mech**, or **Vehicle** `.tdcad` file directly into `mount_hangar_bay` as a floor-aligned `REF` sub-model — computing exact 3D width/height/length clearance margins (`PASS` / `TIGHT FIT` / `COLLISION`) against the hangar interior!
@@ -92,5 +93,15 @@ All 6 planned Aircraft Mode pillars are now implemented with standard, hand-edit
 
 ---
 
-### Future 6th Mode Idea: Buildings & Sci-Fi Architecture
-- Modular wall/floor/column snapping on standard architectural grids (`3.0 m` / `4.0 m` bay modules), stair & ramp slope helpers, airlock door frames, catwalk & railing generators, and multi-floor interior cutaway presets.
+### 6. Buildings & Sci-Fi Architecture Mode (Outposts, Bases, Megastructures & Interiors — ~3 m to 200 m+) *(Planned)*
+**Target Scale & Workspace Calibration:**
+- **Grid:** `1.0 m` architectural grid with major `4.0 m` structural bay lines (`Nudge Presets: 4.0 / 1.0 / 0.25 / 0.05 m`) so walls, floors, pillars, and doorways align cleanly on modular structural grids.
+- **3D Reference Overlay:** Standing `1.8 m` human scale figure + `2.4 m` standard doorway frame + `3.5 m` / `4.0 m` story-height elevation ticks + optional `20 m` landing pad apron guide so rooms, corridors, and exteriors always feel architecturally believable.
+
+**Planned Features:**
+- **Modular Bay & Structural Frame Generator:** Define building footprint (`Columns × Rows × Stories`, configurable bay pitch `3.0 m` / `4.0 m` / `6.0 m`) to generate structural steel/concrete columns, floor slabs (`floor_1`, `floor_2`, ...), roof trusses, and exterior curtain/bunker walls on a cutaway-ready `outer_walls` layer.
+- **Sci-Fi Architectural Archetypes:** Outpost Habitat Dome, Armored Bunker / Command Center, Modular Colony Corridor Kit, Orbital Tower / Skyscraper Module, and Starport Hangar / Landing Pad Complex (integrating directly with **Aircraft**, **Vehicle**, and **Mech** models via `REF`!).
+- **Doors, Bulkhead Airlocks & Blast Hatches:** Parametric sliding sci-fi airlocks, circular pressure hatches, and oversized vehicle/mech garage bay doors with **Open ↔ Closed** layer toggles.
+- **Vertical Circulation (Stairs, Ramps & Elevators):** Code-calibrated parametric staircases (auto-computing risers/treads between story heights with handrails), vehicle/mech access ramps (with live slope-angle readout), and glass/armored elevator shafts.
+- **Catwalks, Balconies & Exterior Facades:** Modular gridded catwalks with safety railings, support struts, exterior solar/radiator arrays, recessed illuminated window facades, antenna spires, and rooftop HVAC/comms greeble clusters.
+- **Multi-Floor Cutaway & Roof-Off Inspector:** One-click toggles to hide the roof or peel away individual stories (`Story 1..N`) to build and inspect multi-level interiors cleanly.

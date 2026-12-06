@@ -41,7 +41,11 @@ public partial class StarshipShipyardDialog : Window
         EnvelopeCombo.ItemsSource = Enum.GetValues<HullLongitudinalEnvelope>();
         SkinStyleCombo.ItemsSource = Enum.GetValues<HullSkinStyle>();
 
-        var mats = availableMaterials.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        var mats = availableMaterials
+            .Concat(StarshipKeelRibSkinBuilder.BuildOrganicMaterialPalette().Select(m => m.Name))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .OrderBy(x => x)
+            .ToList();
         if (mats.Count == 0) mats.AddRange(["armor_white", "hull_gray", "hull_dark", "accent_orange", "glow_cyan", "glow_amber"]);
         HullMatCombo.ItemsSource = mats;
         AccentMatCombo.ItemsSource = mats;
@@ -326,6 +330,8 @@ public partial class StarshipShipyardDialog : Window
     private void BuildFull_Click(object sender, RoutedEventArgs e)
     {
         var (keelSpec, ribSpec, skinSpec) = ReadSpecs();
+        // Suppress 176+ temporary rib anchor dots on 1-click full ship builds so the viewport stays clean!
+        ribSpec.EmitRibPoints = false;
         var keelPts = GetActiveKeelStations(keelSpec);
         var els = new List<TdcadElement>();
         if (!(UseDocKeelCb.IsChecked == true && _existingDocKeel.Count >= 2))

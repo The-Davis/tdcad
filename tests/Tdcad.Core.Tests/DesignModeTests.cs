@@ -807,6 +807,26 @@ public class DesignModeTests
 
         var scene = SceneBuilder.Build(fullDoc);
         Assert.True(scene.Triangles.Count > 400);
+
+        // Verify RemoveConstructionPointsFromSource strips keel_*/rib_* while preserving mount_* hardpoints!
+        var (cleanedSrc, removedCount) = StarshipKeelRibSkinBuilder.RemoveConstructionPointsFromSource(fullSrc);
+        Assert.Equal(9 + 9 * 16, removedCount);
+        var cleanedDoc = TdcadParser.Parse(cleanedSrc);
+        Assert.Empty(cleanedDoc.Diagnostics);
+        Assert.Empty(StarshipKeelRibSkinBuilder.DetectKeelStations(cleanedDoc));
+        Assert.Empty(StarshipKeelRibSkinBuilder.DetectRibRingsFromDocument(cleanedDoc));
+        Assert.True(StarshipHardpoints.FindMounts(cleanedDoc).ContainsKey(StarshipHardpoints.Bridge));
+        Assert.True(StarshipHardpoints.FindMounts(cleanedDoc).ContainsKey(StarshipHardpoints.Engines));
+
+        // Verify Organic Material Palette serializes & parses cleanly
+        var organicMats = StarshipKeelRibSkinBuilder.BuildOrganicMaterialPalette();
+        string matSrc = string.Join(Environment.NewLine, organicMats.Select(m => TdcadSerializer.SerializeElement(m)));
+        var matDoc = TdcadParser.Parse(matSrc);
+        Assert.Empty(matDoc.Diagnostics);
+        Assert.True(matDoc.Materials.ContainsKey("bio_pearl"));
+        Assert.True(matDoc.Materials.ContainsKey("covenant_violet"));
+        Assert.True(matDoc.Materials.ContainsKey("bio_chitin"));
+        Assert.True(matDoc.Materials.ContainsKey("bio_glow_teal"));
     }
 
     [Fact]

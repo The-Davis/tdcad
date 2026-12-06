@@ -1684,8 +1684,9 @@ public partial class MainWindow : Window
                         {
                             if (dlg.Result.HangarBay != null)
                                 _lastStarshipHangarSize = dlg.Result.HangarBay.InteriorSize;
+                            var elsToInsert = PrependMissingOrganicMaterials(dlg.Result.AllDocumentElements);
                             AppendElementLines(
-                                dlg.Result.AllDocumentElements,
+                                elsToInsert,
                                 $"Inserted {dlg.CurrentSpec.Archetype} ({dlg.Result.GeometryElements.Count} parts, {dlg.CurrentSpec.DeckCount} decks, thrust Δ{dlg.Result.ThrustOffsetMeters:0.1}m).");
                             FrameAllViewports();
                         }
@@ -1699,7 +1700,8 @@ public partial class MainWindow : Window
                         var dlg = new StarshipShipyardDialog(_document.Materials.Keys, existingKeel) { Owner = this };
                         if (dlg.ShowDialog() == true && dlg.OutputElements.Count > 0)
                         {
-                            AppendElementLines(dlg.OutputElements, dlg.OutputStatus);
+                            var elsToInsert = PrependMissingOrganicMaterials(dlg.OutputElements);
+                            AppendElementLines(elsToInsert, dlg.OutputStatus);
                             FrameAllViewports();
                         }
                     });
@@ -1717,7 +1719,8 @@ public partial class MainWindow : Window
                             return;
                         }
                         var skinned = StarshipKeelRibSkinBuilder.WrapHullPlates(rings, skinSpec);
-                        AppendElementLines(skinned.AllElements, $"Wrapped {skinned.SkinGeometry.Count} {skinSpec.SkinStyle} hull plates around {rings.Count} rib stations (+{skinned.DerivedMounts.Count} hardpoints).");
+                        var elsToInsert = PrependMissingOrganicMaterials(skinned.AllElements);
+                        AppendElementLines(elsToInsert, $"Wrapped {skinned.SkinGeometry.Count} {skinSpec.SkinStyle} hull plates around {rings.Count} rib stations (+{skinned.DerivedMounts.Count} hardpoints).");
                     });
                 AddToolButton(
                     "4. Capital Engines & Command Bridge Studio...",
@@ -1766,6 +1769,10 @@ public partial class MainWindow : Window
                                 StatusText.Text = res.Value.Status;
                         }
                     });
+                AddToolButton(
+                    "Clean Construction Points (keel_* / rib_*)",
+                    "Removes temporary keel_00..N and rib_SS_VV anchor dots once your hull skin is wrapped, keeping all hull plates & mounts.",
+                    CleanShipyardConstructionPoints);
                 AddToolButton(
                     "Toggle Outer Hull Cutaway (Inspect Keel, Ribs & Decks)",
                     "Flips 'outer_hull' between solid armor and transparent cutaway mode to inspect internal keel, ribs, decks & hangar.",
@@ -1891,6 +1898,27 @@ public partial class MainWindow : Window
             AppendElementLines(els, $"Auto-routed mech actuator/cable ({els.Count} lines).");
     }
 
+    private List<TdcadElement> PrependMissingOrganicMaterials(List<TdcadElement> elements)
+    {
+        var palette = StarshipKeelRibSkinBuilder.BuildOrganicMaterialPalette();
+        var usedMats = elements.OfType<GeometryElement>().Select(g => g.Material).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var missing = palette.Where(m => usedMats.Contains(m.Name) && !_document.Materials.ContainsKey(m.Name)).Cast<TdcadElement>().ToList();
+        if (missing.Count == 0) return elements;
+        missing.AddRange(elements);
+        return missing;
+    }
+
+    private void CleanShipyardConstructionPoints()
+    {
+        var (cleaned, count) = StarshipKeelRibSkinBuilder.RemoveConstructionPointsFromSource(CodeEditor.Text);
+        if (count == 0)
+        {
+            StatusText.Text = "No temporary keel_* or rib_* construction points found in document.";
+            return;
+        }
+        ApplyProgrammaticEdit(cleaned, $"Cleaned {count} temporary keel_*/rib_* construction point(s).");
+    }
+
     private Vec3 _lastStarshipHangarSize = new(18.0, 9.0, 24.0);
 
     private StarshipOverlayInfo? ComputeLiveStarshipOverlayInfo()
@@ -1962,9 +1990,13 @@ public partial class MainWindow : Window
             MAT hull_gray     COLOR #7A8696  ROUGH 0.45  METAL 0.62
             MAT hull_dark     COLOR #363E4A  ROUGH 0.52  METAL 0.75
             MAT accent_orange COLOR #E87A24  ROUGH 0.35  METAL 0.30
-            MAT glass_cyan    COLOR #48C4FF  ALPHA 0.30  ROUGH 0.10
-            MAT glow_cyan     COLOR #38E0FF  EMISSIVE 3.5
-            MAT glow_amber    COLOR #FFB020  EMISSIVE 3.0
+            MAT glass_cyan      COLOR #48C4FF  ALPHA 0.30  ROUGH 0.10
+            MAT glow_cyan       COLOR #38E0FF  EMISSIVE 3.5
+            MAT glow_amber      COLOR #FFB020  EMISSIVE 3.0
+            MAT bio_pearl       COLOR #E4D7C5  ROUGH 0.34  METAL 0.18
+            MAT covenant_violet COLOR #6E4E9E  ROUGH 0.24  METAL 0.72
+            MAT bio_chitin      COLOR #9E7342  ROUGH 0.38  METAL 0.45
+            MAT bio_glow_teal   COLOR #24FFD0  EMISSIVE 3.4
 
             LAYER outer_hull
             LAYER interior
