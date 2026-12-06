@@ -27,7 +27,7 @@
             </Grid.ColumnDefinitions>
 
             <!-- Left Column: Parameters -->
-            <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" Padding="0,0,6,0">
+            <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,6,0">
                 <StackPanel>
                     <TextBlock Text="Archetype Presets" FontWeight="SemiBold" Foreground="#9FB0C9" Margin="0,0,0,5"/>
                     <UniformGrid Columns="2" Margin="0,0,0,10">

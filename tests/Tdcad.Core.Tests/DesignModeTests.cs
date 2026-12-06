@@ -368,4 +368,135 @@ public class DesignModeTests
         ]);
         Assert.Equal(3, expanded.Count);
     }
+
+    [Theory]
+    [InlineData(VehicleArchetype.MainBattleTank)]
+    [InlineData(VehicleArchetype.ArmoredPersonnelCarrier)]
+    [InlineData(VehicleArchetype.ScoutBuggy)]
+    [InlineData(VehicleArchetype.Hovertank)]
+    [InlineData(VehicleArchetype.MobileArtillery)]
+    public void VehicleHullBuilder_AllArchetypesGenerateValidSlopedHullsAndMounts(VehicleArchetype archetype)
+    {
+        var spec = VehicleHullSpec.FromArchetype(archetype);
+        var built = VehicleHullBuilder.Build(spec);
+
+        Assert.NotEmpty(built.GeometryElements);
+        Assert.True(built.ApproachAngleDeg > 10 && built.ApproachAngleDeg < 85);
+        Assert.True(built.DepartureAngleDeg > 10 && built.DepartureAngleDeg < 85);
+
+        string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(text);
+        Assert.Empty(doc.Diagnostics);
+        Assert.True(SceneBuilder.Build(doc).Triangles.Count >= 30);
+
+        var mounts = VehicleHardpoints.FindMounts(doc);
+        Assert.True(mounts.ContainsKey(VehicleHardpoints.Turret));
+        Assert.True(mounts.ContainsKey(VehicleHardpoints.PropulsionLeft));
+        Assert.True(mounts.ContainsKey(VehicleHardpoints.PropulsionRight));
+        Assert.True(mounts.ContainsKey(VehicleHardpoints.Glacis));
+        Assert.True(mounts.ContainsKey(VehicleHardpoints.InteriorDriver));
+    }
+
+    [Theory]
+    [InlineData(VehiclePropulsionType.TrackedWithAxles)]
+    [InlineData(VehiclePropulsionType.TrackWheelsAndAxlesOnly)]
+    [InlineData(VehiclePropulsionType.WheeledWithAxles)]
+    [InlineData(VehiclePropulsionType.SkirtedHover)]
+    [InlineData(VehiclePropulsionType.MagLev)]
+    [InlineData(VehiclePropulsionType.AntiGravity)]
+    [InlineData(VehiclePropulsionType.RepulsorLift)]
+    public void VehiclePropulsionBuilder_AllSevenSystemsBuildCleanlyWithMobilityReport(VehiclePropulsionType type)
+    {
+        var hull = VehicleHullBuilder.Build(VehicleHullSpec.FromArchetype(VehicleArchetype.MainBattleTank));
+        var hullDoc = TdcadParser.Parse(string.Join(Environment.NewLine, hull.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e))));
+        var mounts = VehicleHardpoints.FindMounts(hullDoc);
+        var hullBounds = SceneBuilder.Build(hullDoc).TotalBounds;
+
+        var (els, mobility) = VehiclePropulsionBuilder.Build(new VehiclePropulsionSpec { Type = type }, mounts, hullBounds);
+        string text = string.Join(Environment.NewLine, els.Select(e => TdcadSerializer.SerializeElement(e)));
+        var doc = TdcadParser.Parse(text);
+
+        Assert.Empty(doc.Diagnostics);
+        Assert.True(SceneBuilder.Build(doc).Triangles.Count > 20);
+        Assert.True(mobility.BellyClearanceMeters > 0);
+        Assert.True(mobility.ApproachAngleDeg > 0);
+    }
+
+    [Fact]
+    public void VehicleTreadWrapper_DetectsPrePlacedWheelsAndWrapsTreadsIntelligently()
+    {
+        // Step 1: Place ONLY track wheels + axles first (including raised front idler & rear drive sprocket)
+        var wheelSpec = new VehiclePropulsionSpec
+        {
+            Type = VehiclePropulsionType.TrackWheelsAndAxlesOnly,
+            RoadWheelsOrAxles = 5,
+            ReturnRollers = 3,
+            IncludeAxles = true
+        };
+        var wheelsOnly = VehiclePropulsionBuilder.BuildTrackWheelsAndAxles(wheelSpec, out var created);
+        Assert.Equal((5 + 2 + 3) * 2, created.Count); // 5 road + 2 sprocket/idler + 3 return rollers per side!
+
+        string wheelsText = string.Join(Environment.NewLine, wheelsOnly.Select(e => TdcadSerializer.SerializeElement(e)));
+        var wheelsDoc = TdcadParser.Parse(wheelsText);
+        Assert.Empty(wheelsDoc.Diagnostics);
+
+        // Step 2: Detect wheels from the parsed document (automatically excluding transverse axles!)
+        var detected = VehiclePropulsionBuilder.DetectWheelsFromDocument(wheelsDoc);
+        Assert.True(detected.Count >= 14); // All wheel cylinders detected on both L and R flanks
+
+        // Step 3: Intelligently wrap segmented treads around those detected wheels!
+        var wrapped = VehiclePropulsionBuilder.WrapTreadsAroundWheels(detected, new TreadWrapOptions
+        {
+            UseSubmodelLink = true,
+            TopRunSag = 0.06,
+            IncludeSideSkirts = true
+        });
+        string combined = wheelsText + Environment.NewLine + string.Join(Environment.NewLine, wrapped.Select(e => TdcadSerializer.SerializeElement(e)));
+        var combinedDoc = TdcadParser.Parse(combined);
+        Assert.Empty(combinedDoc.Diagnostics);
+        Assert.True(combinedDoc.Submodels.ContainsKey("track_link_shoe"));
+
+        var scene = SceneBuilder.Build(combinedDoc);
+        Assert.True(scene.Triangles.Count > 400);
+        // Wrapped tread bottom links should reach near ground Y=0
+        Assert.InRange(scene.TotalBounds.Min.Y, -0.08, 0.15);
+    }
+
+    [Fact]
+    public void VehicleTurretsEraStowageInteriorAndOverlayAllRoundTripCleanly()
+    {
+        var hull = VehicleHullBuilder.Build(VehicleHullSpec.FromArchetype(VehicleArchetype.MainBattleTank));
+        var hullDoc = TdcadParser.Parse(string.Join(Environment.NewLine, hull.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e))));
+        var mounts = VehicleHardpoints.FindMounts(hullDoc);
+
+        foreach (var style in Enum.GetValues<VehicleTurretStyle>())
+        {
+            var turret = VehicleTurretAndDetailBuilder.BuildTurret(new VehicleTurretSpec
+            {
+                Style = style,
+                MountPos = mounts[VehicleHardpoints.Turret],
+                GunElevationDeg = 8,
+                TurretYawDeg = 20
+            });
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, turret.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 20);
+        }
+
+        var details = VehicleTurretAndDetailBuilder.BuildEraAndStowage(new VehicleEraAndStowageSpec
+        {
+            IncludeGlacisEra = true,
+            IncludeSideEra = true,
+            IncludeStowageAndHardware = true,
+            IncludeInteriorCrew = true
+        }, mounts);
+        var detDoc = TdcadParser.Parse(string.Join(Environment.NewLine, details.Select(e => TdcadSerializer.SerializeElement(e))));
+        Assert.Empty(detDoc.Diagnostics);
+        Assert.True(detDoc.Layers.ContainsKey("era_armor"));
+        Assert.True(detDoc.Layers.ContainsKey("stowage"));
+        Assert.True(detDoc.Layers.ContainsKey("interior"));
+
+        var overlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Vehicles, mounts[VehicleHardpoints.Turret]);
+        Assert.True(overlay.Lines.Count > 60); // Envelope + crewman + traverse ring + gun arc + slope lines
+    }
 }

@@ -30,8 +30,7 @@ public static class ActionDialogs
         var ry = AddLabeledTextBox(grid, 4, "Rotate ΔY (°):", "0");
         var rz = AddLabeledTextBox(grid, 5, "Rotate ΔZ (°):", "0");
 
-        AddOkCancel(grid, 7, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -99,8 +98,7 @@ public static class ActionDialogs
         Grid.SetRow(cutawayCb, 8); Grid.SetColumn(cutawayCb, 1);
         grid.Children.Add(cutawayCb);
 
-        AddOkCancel(grid, 10, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -185,8 +183,7 @@ public static class ActionDialogs
         Grid.SetRow(bakeCb, 8); Grid.SetColumn(bakeCb, 0); Grid.SetColumnSpan(bakeCb, 2);
         grid.Children.Add(bakeCb);
 
-        AddOkCancel(grid, 10, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -245,8 +242,7 @@ public static class ActionDialogs
         Grid.SetRow(transpCb, 2); Grid.SetColumn(transpCb, 1);
         grid.Children.Add(transpCb);
 
-        AddOkCancel(grid, 4, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -284,8 +280,7 @@ public static class ActionDialogs
         Grid.SetRow(skirtCb, 6); Grid.SetColumn(skirtCb, 0); Grid.SetColumnSpan(skirtCb, 2);
         grid.Children.Add(skirtCb);
 
-        AddOkCancel(grid, 8, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -332,8 +327,7 @@ public static class ActionDialogs
         Grid.SetRow(snapNote, 6); Grid.SetColumn(snapNote, 0); Grid.SetColumnSpan(snapNote, 2);
         grid.Children.Add(snapNote);
 
-        AddOkCancel(grid, 9, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -414,8 +408,7 @@ public static class ActionDialogs
             }
         };
 
-        AddOkCancel(grid, 10, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -477,8 +470,7 @@ public static class ActionDialogs
         Grid.SetRow(plumeCb, 9); Grid.SetColumn(plumeCb, 0); Grid.SetColumnSpan(plumeCb, 2);
         grid.Children.Add(plumeCb);
 
-        AddOkCancel(grid, 11, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -543,8 +535,7 @@ public static class ActionDialogs
         Grid.SetRow(strakesCb, 6); Grid.SetColumn(strakesCb, 0); Grid.SetColumnSpan(strakesCb, 2);
         grid.Children.Add(strakesCb);
 
-        AddOkCancel(grid, 8, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -609,8 +600,7 @@ public static class ActionDialogs
         Grid.SetRow(clearanceText, 7); Grid.SetColumn(clearanceText, 0); Grid.SetColumnSpan(clearanceText, 2);
         grid.Children.Add(clearanceText);
 
-        AddOkCancel(grid, 9, win);
-        win.Content = grid;
+        AttachScrollableContentWithOkCancel(win, grid);
 
         if (win.ShowDialog() == true)
         {
@@ -644,42 +634,319 @@ public static class ActionDialogs
         return null;
     }
 
-    private static Window CreateBaseDialog(Window owner, string title, double width, double height) => new()
+    public static (List<TdcadElement> Elements, string Status)? ShowVehiclePropulsionDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts,
+        BBox existingBounds)
     {
-        Owner = owner,
-        Title = title,
-        Width = width,
-        Height = height,
-        WindowStartupLocation = WindowStartupLocation.CenterOwner,
-        ResizeMode = ResizeMode.NoResize
-    };
+        var win = CreateBaseDialog(owner, "Vehicle Propulsion & Running Gear Studio", 470, 520);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 14; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["glow_cyan", "glow_amber", "hull_dark", "hull_gray"]);
+
+        var typeCombo = new ComboBox
+        {
+            ItemsSource = Enum.GetValues<Core.Modes.VehiclePropulsionType>(),
+            SelectedItem = Core.Modes.VehiclePropulsionType.TrackedWithAxles,
+            Margin = new Thickness(0, 3, 0, 3)
+        };
+        AddRowControl(grid, 0, "Propulsion System:", typeCombo);
+
+        var wheelsBox = AddLabeledTextBox(grid, 1, "Road Wheels / Axles:", "5");
+        var rollersBox = AddLabeledTextBox(grid, 2, "Return Rollers (Treads):", "3");
+        var radBox = AddLabeledTextBox(grid, 3, "Wheel Radius (m):", "0.42");
+        var widthBox = AddLabeledTextBox(grid, 4, "Track / Tire Width (m):", "0.62");
+        var sagBox = AddLabeledTextBox(grid, 5, "Top-Run Track Sag (m):", "0.05");
+        var steerBox = AddLabeledTextBox(grid, 6, "Front Steer / Artic (°,m):", "0 0");
+
+        var glowCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 7, "Hover/Grav/Mag Glow:", glowCombo);
+
+        var axlesCb = new CheckBox { Content = "Include Transverse Axles & Hubs (Wheels / Treads)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(axlesCb, 8); Grid.SetColumn(axlesCb, 0); Grid.SetColumnSpan(axlesCb, 2);
+        grid.Children.Add(axlesCb);
+
+        var skirtsCb = new CheckBox { Content = "Include Armored Side Skirts / Wheel Fenders", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(skirtsCb, 9); Grid.SetColumn(skirtsCb, 0); Grid.SetColumnSpan(skirtsCb, 2);
+        grid.Children.Add(skirtsCb);
+
+        var subLinkCb = new CheckBox { Content = "Use Inline #track_link_shoe Sub-Model for Treads", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(subLinkCb, 10); Grid.SetColumn(subLinkCb, 0); Grid.SetColumnSpan(subLinkCb, 2);
+        grid.Children.Add(subLinkCb);
+
+        var hintText = new TextBlock
+        {
+            Text = "Tip: Pick 'TrackWheelsAndAxlesOnly' to place/rearrange wheels & axles first, then use 'Wrap Treads Around Existing Wheels'!",
+            FontSize = 11,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(hintText, 11); Grid.SetColumn(hintText, 0); Grid.SetColumnSpan(hintText, 2);
+        grid.Children.Add(hintText);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var steerParts = steerBox.Text.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            double steer = steerParts.Length >= 1 ? ParseD(steerParts[0], 0) : 0;
+            double artic = steerParts.Length >= 2 ? ParseD(steerParts[1], 0) : 0;
+
+            var spec = new Core.Modes.VehiclePropulsionSpec
+            {
+                Type = typeCombo.SelectedItem is Core.Modes.VehiclePropulsionType pt ? pt : Core.Modes.VehiclePropulsionType.TrackedWithAxles,
+                RoadWheelsOrAxles = System.Math.Clamp((int)ParseD(wheelsBox.Text, 5), 2, 10),
+                ReturnRollers = System.Math.Clamp((int)ParseD(rollersBox.Text, 3), 0, 5),
+                WheelRadius = System.Math.Max(0.20, ParseD(radBox.Text, 0.42)),
+                TrackOrTireWidth = System.Math.Max(0.22, ParseD(widthBox.Text, 0.62)),
+                TopRunSag = System.Math.Clamp(ParseD(sagBox.Text, 0.05), 0.0, 0.25),
+                FrontWheelSteerDeg = System.Math.Clamp(steer, -35, 35),
+                SuspensionArticulation = System.Math.Clamp(artic, -0.25, 0.25),
+                IncludeAxles = axlesCb.IsChecked == true,
+                IncludeSideSkirtsOrFenders = skirtsCb.IsChecked == true,
+                UseSubmodelTrackLink = subLinkCb.IsChecked == true,
+                GlowMaterial = glowCombo.SelectedItem?.ToString() ?? "glow_cyan"
+            };
+            var (els, mob) = Core.Modes.VehiclePropulsionBuilder.Build(spec, mounts, existingBounds);
+            return (els, mob.Summary);
+        }
+        return null;
+    }
+
+    public static Core.Modes.TreadWrapOptions? ShowWrapTreadsDialog(Window owner, int detectedWheelCount)
+    {
+        var win = CreateBaseDialog(owner, "Intelligent Tread Wrapper (Wrap Around Wheels)", 440, 370);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(155) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var banner = new TextBlock
+        {
+            Text = detectedWheelCount >= 2
+                ? $"✓ Detected {detectedWheelCount} wheel CYL elements — will compute outer-tangent convex hull & wrap segmented track links around every wheel!"
+                : "No wheel CYL elements detected yet. Place wheels/axles first (or select wheel CYL lines) before wrapping treads.",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 0, 0, 8)
+        };
+        Grid.SetRow(banner, 0); Grid.SetColumn(banner, 0); Grid.SetColumnSpan(banner, 2);
+        grid.Children.Add(banner);
+
+        var widthBox = AddLabeledTextBox(grid, 1, "Track Width (m):", "0.64");
+        var thickBox = AddLabeledTextBox(grid, 2, "Link Thickness (m):", "0.11");
+        var pitchBox = AddLabeledTextBox(grid, 3, "Link Pitch (m):", "0.28");
+        var sagBox = AddLabeledTextBox(grid, 4, "Top-Run Sag (m):", "0.05");
+
+        var subCb = new CheckBox { Content = "Use Inline #track_link_shoe Sub-Model (Recommended)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(subCb, 5); Grid.SetColumn(subCb, 0); Grid.SetColumnSpan(subCb, 2);
+        grid.Children.Add(subCb);
+
+        var skirtCb = new CheckBox { Content = "Also Add Armored Ballistic Side Skirts", IsChecked = false, Margin = new Thickness(0, 4, 0, 4) };
+        Grid.SetRow(skirtCb, 6); Grid.SetColumn(skirtCb, 0); Grid.SetColumnSpan(skirtCb, 2);
+        grid.Children.Add(skirtCb);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            return new Core.Modes.TreadWrapOptions
+            {
+                TrackWidth = System.Math.Max(0.20, ParseD(widthBox.Text, 0.64)),
+                LinkThickness = System.Math.Max(0.04, ParseD(thickBox.Text, 0.11)),
+                LinkPitch = System.Math.Max(0.10, ParseD(pitchBox.Text, 0.28)),
+                TopRunSag = System.Math.Clamp(ParseD(sagBox.Text, 0.05), 0.0, 0.25),
+                UseSubmodelLink = subCb.IsChecked == true,
+                IncludeSideSkirts = skirtCb.IsChecked == true
+            };
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowVehicleTurretDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Vec3? turretMount)
+    {
+        var win = CreateBaseDialog(owner, "Vehicle Turret & Cannon Studio", 430, 415);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(145) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "glow_cyan"]);
+
+        var styleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.VehicleTurretStyle>(), SelectedItem = Core.Modes.VehicleTurretStyle.MainBattleCannon, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Turret Style:", styleCombo);
+        var bLen = AddLabeledTextBox(grid, 1, "Barrel Length (m):", "3.8");
+        var elev = AddLabeledTextBox(grid, 2, "Gun Elevation (°):", "0");
+        var yaw = AddLabeledTextBox(grid, 3, "Turret Yaw (°):", "0");
+        var matCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 4, "Armor Material:", matCombo);
+
+        var smokeCb = new CheckBox { Content = "Include Smoke Grenade Dischargers (2x3)", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(smokeCb, 5); Grid.SetColumn(smokeCb, 0); Grid.SetColumnSpan(smokeCb, 2);
+        grid.Children.Add(smokeCb);
+
+        var pintleCb = new CheckBox { Content = "Include Roof Pintle MG Mount", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(pintleCb, 6); Grid.SetColumn(pintleCb, 0); Grid.SetColumnSpan(pintleCb, 2);
+        grid.Children.Add(pintleCb);
+
+        var cupolaCb = new CheckBox { Content = "Include Commander Cupola & Periscope", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(cupolaCb, 7); Grid.SetColumn(cupolaCb, 0); Grid.SetColumnSpan(cupolaCb, 2);
+        grid.Children.Add(cupolaCb);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.VehicleTurretSpec
+            {
+                Style = styleCombo.SelectedItem is Core.Modes.VehicleTurretStyle ts ? ts : Core.Modes.VehicleTurretStyle.MainBattleCannon,
+                MountPos = turretMount ?? new Vec3(0, 1.55, 0.25),
+                BarrelLength = System.Math.Max(1.2, ParseD(bLen.Text, 3.8)),
+                GunElevationDeg = System.Math.Clamp(ParseD(elev.Text, 0), -12, 50),
+                TurretYawDeg = ParseD(yaw.Text, 0),
+                IncludeSmokeDischargers = smokeCb.IsChecked == true,
+                IncludeRoofPintle = pintleCb.IsChecked == true,
+                IncludeCupola = cupolaCb.IsChecked == true,
+                ArmorMaterial = matCombo.SelectedItem?.ToString() ?? "hull_gray"
+            };
+            return Core.Modes.VehicleTurretAndDetailBuilder.BuildTurret(spec);
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowVehicleArmorAndInteriorDialog(
+        Window owner,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "ERA Armor, Stowage & Crew Interior Studio", 440, 380);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(155) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var glacisEraCb = new CheckBox { Content = "Sloped Front Glacis ERA Reactive Armor Bricks", IsChecked = true, Margin = new Thickness(0, 3, 0, 2) };
+        Grid.SetRow(glacisEraCb, 0); Grid.SetColumn(glacisEraCb, 0); Grid.SetColumnSpan(glacisEraCb, 2);
+        grid.Children.Add(glacisEraCb);
+
+        var sideEraCb = new CheckBox { Content = "Hull Flank ERA Reactive Armor Tiles (L + R)", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(sideEraCb, 1); Grid.SetColumn(sideEraCb, 0); Grid.SetColumnSpan(sideEraCb, 2);
+        grid.Children.Add(sideEraCb);
+
+        var colsBox = AddLabeledTextBox(grid, 2, "Glacis ERA Columns:", "5");
+        var slopeBox = AddLabeledTextBox(grid, 3, "Glacis Slope (°):", "28");
+
+        var stowCb = new CheckBox { Content = "Stowage Rack, Jerrycans, Tow Hooks & Mudguards", IsChecked = true, Margin = new Thickness(0, 8, 0, 2) };
+        Grid.SetRow(stowCb, 4); Grid.SetColumn(stowCb, 0); Grid.SetColumnSpan(stowCb, 2);
+        grid.Children.Add(stowCb);
+
+        var crewCb = new CheckBox { Content = "Interior Crew Compartment (Driver/Gunner/Cmdr + Engine + Ammo)", IsChecked = true, Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(crewCb, 5); Grid.SetColumn(crewCb, 0); Grid.SetColumnSpan(crewCb, 2);
+        grid.Children.Add(crewCb);
+
+        var tip = new TextBlock
+        {
+            Text = "Tip: Toggle 'outer_hull' to Cutaway in Materials & Layers to inspect the interior crew & engine!",
+            FontSize = 11,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(tip, 6); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.VehicleEraAndStowageSpec
+            {
+                IncludeGlacisEra = glacisEraCb.IsChecked == true,
+                IncludeSideEra = sideEraCb.IsChecked == true,
+                EraColumns = System.Math.Clamp((int)ParseD(colsBox.Text, 5), 2, 9),
+                GlacisSlopeDeg = System.Math.Clamp(ParseD(slopeBox.Text, 28), 0, 65),
+                IncludeStowageAndHardware = stowCb.IsChecked == true,
+                IncludeInteriorCrew = crewCb.IsChecked == true
+            };
+            var els = Core.Modes.VehicleTurretAndDetailBuilder.BuildEraAndStowage(spec, mounts);
+            return els.Count > 0 ? els : null;
+        }
+        return null;
+    }
+
+    private static Window CreateBaseDialog(Window owner, string title, double width, double height)
+    {
+        double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);
+        double effectiveW = System.Math.Max(width + 40, 440);
+        return new Window
+        {
+            Owner = owner,
+            Title = title,
+            Width = effectiveW,
+            MinWidth = System.Math.Min(effectiveW, 400),
+            MinHeight = 260,
+            MaxHeight = maxH,
+            SizeToContent = SizeToContent.Height,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ResizeMode = ResizeMode.CanResizeWithGrip
+        };
+    }
 
     private static TextBox AddLabeledTextBox(Grid grid, int row, string label, string initial)
     {
-        var tb = new TextBox { Text = initial, Margin = new Thickness(0, 4, 0, 4) };
+        var tb = new TextBox { Text = initial, Margin = new Thickness(0, 3, 0, 3) };
         AddRowControl(grid, row, label, tb);
         return tb;
     }
 
     private static void AddRowControl(Grid grid, int row, string label, UIElement ctrl)
     {
-        var lbl = new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 4, 8, 4) };
+        var lbl = new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 3, 8, 3) };
         Grid.SetRow(lbl, row); Grid.SetColumn(lbl, 0);
         grid.Children.Add(lbl);
         Grid.SetRow(ctrl, row); Grid.SetColumn(ctrl, 1);
         grid.Children.Add(ctrl);
     }
 
-    private static void AddOkCancel(Grid grid, int row, Window win)
+    private static void AttachScrollableContentWithOkCancel(Window win, Grid formGrid)
     {
-        var sp = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 14, 0, 0) };
-        var ok = new Button { Content = "OK", Width = 80, IsDefault = true, Margin = new Thickness(0, 0, 8, 0) };
-        var cancel = new Button { Content = "Cancel", Width = 80, IsCancel = true };
+        formGrid.Margin = new Thickness(14, 12, 14, 10);
+
+        var root = new DockPanel { LastChildFill = true };
+
+        // Pinned bottom OK / Cancel footer (never clipped or scrolled out of view)
+        var footerBorder = new Border
+        {
+            BorderThickness = new Thickness(0, 1, 0, 0),
+            BorderBrush = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0x2C, 0x35, 0x45)),
+            Padding = new Thickness(14, 10, 14, 12)
+        };
+        var sp = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        var ok = new Button { Content = "OK", Width = 88, Padding = new Thickness(10, 5, 10, 5), IsDefault = true, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Cancel", Width = 88, Padding = new Thickness(10, 5, 10, 5), IsCancel = true };
         ok.Click += (_, _) => { win.DialogResult = true; win.Close(); };
         sp.Children.Add(ok);
         sp.Children.Add(cancel);
-        Grid.SetRow(sp, row); Grid.SetColumn(sp, 0); Grid.SetColumnSpan(sp, 2);
-        grid.Children.Add(sp);
+        footerBorder.Child = sp;
+        DockPanel.SetDock(footerBorder, Dock.Bottom);
+        root.Children.Add(footerBorder);
+
+        var scroller = new ScrollViewer
+        {
+            VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
+            HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
+            Content = formGrid
+        };
+        root.Children.Add(scroller);
+
+        win.Content = root;
     }
 
     private static double ParseD(string s, double fallback = 0) =>

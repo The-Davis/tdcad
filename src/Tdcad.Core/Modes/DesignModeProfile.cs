@@ -191,7 +191,7 @@ public static class DesignModeCatalog
     /// Builds a non-destructive 3D visual scale reference overlay (human mannequin, vehicle envelope,
     /// mech skeleton + pilot, aircraft sweep guides + seated pilot sight-line cone, or starship deck/scale bars).
     /// </summary>
-    public static ReferenceOverlayData BuildReferenceOverlay(DesignMode mode, Vec3? activeCockpitMount = null)
+    public static ReferenceOverlayData BuildReferenceOverlay(DesignMode mode, Vec3? activeMountAnchor = null)
     {
         var data = new ReferenceOverlayData();
         switch (mode)
@@ -209,6 +209,8 @@ public static class DesignModeCatalog
                 AddWireBox(data, new Vec3(0, 0.225, 0), new Vec3(3.4, 0.45, 6.4), 0.95f, 0.72f, 0.22f, 0.45f);
                 // Standing 1.8m crew silhouette beside vehicle for instant scale feel
                 AddHumanMannequinOverlay(data, new Vec3(-2.8, 0, 1.2), 1.0, 0.95f, 0.80f, 0.30f);
+                // Turret Traverse Ring, Gun Depression/Elevation Arcs & 30-deg Slope Clearance Lines
+                VehicleTurretAndDetailBuilder.AppendVehicleOverlayGuides(data, activeMountAnchor ?? new Vec3(0, 1.55, 0.25));
                 break;
 
             case DesignMode.Mechs:
@@ -233,11 +235,11 @@ public static class DesignModeCatalog
                 data.Lines.Add(new OverlayLine(new Vec3(0, 1.5, 2.0), new Vec3(span, 1.5, z45), 0.45f, 0.95f, 0.65f, 0.55f));
                 data.Lines.Add(new OverlayLine(new Vec3(0, 1.5, 2.0), new Vec3(-span, 1.5, z45), 0.45f, 0.95f, 0.65f, 0.55f));
                 // Seated 1.8m pilot silhouette + Pilot Sight-Line Cone (anchored to fuselage mount_cockpit when present!)
-                Vec3 seatPos = activeCockpitMount.HasValue
-                    ? activeCockpitMount.Value + new Vec3(0, -0.35, 0)
+                Vec3 seatPos = activeMountAnchor.HasValue
+                    ? activeMountAnchor.Value + new Vec3(0, -0.35, 0)
                     : new Vec3(0, 1.35, 3.2);
                 AddSeatedPilotOverlay(data, seatPos, 0.95f, 0.82f, 0.30f);
-                AircraftCanopyBuilder.AppendPilotSightLines(data, activeCockpitMount ?? new Vec3(0, 1.75, 3.2));
+                AircraftCanopyBuilder.AppendPilotSightLines(data, activeMountAnchor ?? new Vec3(0, 1.75, 3.2));
                 break;
 
             case DesignMode.Starships:

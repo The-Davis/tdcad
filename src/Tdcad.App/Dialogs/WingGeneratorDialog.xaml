@@ -26,7 +26,7 @@
             </Grid.ColumnDefinitions>
 
             <!-- Left Column: Controls -->
-            <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" Padding="0,0,6,0">
+            <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,6,0">
                 <StackPanel>
                     <Border x:Name="MountBanner" Background="#16293A" BorderBrush="#38BDF8" BorderThickness="1"
                             CornerRadius="4" Padding="7,5" Margin="0,0,0,8">

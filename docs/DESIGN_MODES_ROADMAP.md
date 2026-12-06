@@ -46,16 +46,15 @@ All 6 planned Aircraft Mode pillars are now implemented with standard, hand-edit
 
 ---
 
-### 2. Vehicles Mode (Tanks, APCs, Ground Craft — ~3 m to 14 m)
-**POC Implemented:** 0.5 m grid, 3.6×2.6×7.0 m vehicle envelope + ground clearance box + 1.8 m standing crewman overlay, parametric tank tread assembly generator (track loop, sprocket, idler, road wheels, side skirts), 6×6 wheel/axle set, sloped tank turret & main cannon.
-
-**Roadmap:**
-- **Interactive Track Path & Tensioner:** Click/drag wheel & idler positions and automatically wrap segmented individual track links (`REF` instances) cleanly around the convex hull with configurable sag.
-- **Suspension & Terrain Slope Visualizer:** Preview wheel articulation over uneven terrain and verify approach/departure angles and belly ground clearance.
-- **Turret Traverse & Gun Depression Arcs:** Visual fan overlays showing turret sweep clearance (catching hull-deck collisions) and gun elevation/depression limits.
-- **Sloped Reactive Armor (ERA) & Stowage Generators:** Tile angled ERA bricks flush along sloped glacis plates, add tow hooks, smoke grenade dischargers, mudguards, and roof pintle mounts.
-- **Interior Crew Cutaway Templates:** Drop driver, gunner, commander seats, engine block, and ammo rack blocks on an `interior` layer for classic cutaway vehicle illustrations.
-- **Hover / Grav-Skirt Helper:** Ventral thruster plenum and armored hover skirts for grav-tanks.
+### 2. Vehicles Mode (Tanks, APCs, Ground Craft — ~3 m to 14 m) *(Implemented!)*
+- **Vehicle Hull & Chassis Generator:** 5 archetypes (`MainBattleTank`, `ArmoredPersonnelCarrier`, `ScoutBuggy`, `Hovertank`, `MobileArtillery`) with sloped glacis, side sponsons, live blueprint preview, approach/departure angle calculation, and bolt-on `PT mount_*` sockets.
+- **Full Propulsion & Running Gear Studio:**
+  - **Tracked with Axles** & **Wheels-First + Axles Only** workflow: place/reposition road wheels, sprockets, idlers, return rollers, and transverse axles first, then run **Wrap Treads Around Existing Wheels** (exact 2D circle-tangent convex hull in `(Z, Y)` + catenary top-run sag + inline `#track_link_shoe` sub-model + optional side skirts).
+  - **Wheeled with Axles** (4×4–12×12 tires, transverse axles, differentials, shock struts, fenders, front steering & suspension articulation preview).
+  - **Skirted Hover** (segmented flex skirt, ventral plenum, twin stern shrouded fans), **Mag-Lev** (superconducting skis + induction coils), **Anti-Gravity** (4 armored grav-field projector pods), and **Repulsor Lift** (underslung repulsor plates + angled stabilizer vanes).
+  - Live **Mobility & Terrain Slope Clearance Report** (belly clearance, approach, departure, breakover angles).
+- **Turret & Cannon Studio + 3D Traverse/Gun Arc Overlay:** `MainBattleCannon`, `TwinAutocannon`, `RailgunLance`, `MissileArtillery`, and `ReconRemote` with elevation/yaw, cupola, roof pintle MG, and smoke dischargers — paired with a dynamic 360° turret traverse ring, `-10°/+25°` gun depression/elevation arc, and `30°` slope guides in the Scale Guide overlay.
+- **ERA Armor, Stowage & Crew Interior Cutaway:** Sloped front/side ERA reactive armor tiles, rear stowage rack + jerrycans + tow hooks + mudguards, cutaway-ready `interior` crew compartment (driver, gunner, commander, ammo drum, rear powerpack engine), and one-click **Toggle Hull Cutaway**.
 
 ---
 
