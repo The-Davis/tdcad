@@ -284,6 +284,10 @@ public partial class MainWindow : Window
             var starshipInfo = ComputeLiveStarshipOverlayInfo();
             _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, null, null, starshipInfo);
         }
+        else if (_activeMode == DesignMode.HumanScale)
+        {
+            _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, null, null, null, _lastHumanClearance);
+        }
 
         _renderData = new SceneRenderData(_scene, baseDir, _selectedLines);
         RedrawAllViewports();
@@ -1384,7 +1388,8 @@ public partial class MainWindow : Window
         };
         MechStabilityReport? mechStability = mode == DesignMode.Mechs ? ComputeLiveMechStability() : null;
         StarshipOverlayInfo? starshipInfo = mode == DesignMode.Starships ? ComputeLiveStarshipOverlayInfo() : null;
-        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount, mechStability, starshipInfo);
+        HumanClearanceReport? humanClearance = mode == DesignMode.HumanScale ? _lastHumanClearance : null;
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount, mechStability, starshipInfo, humanClearance);
 
         // Apply mode-calibrated coarse/medium/fine/micro nudge steps
         _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
@@ -1402,7 +1407,8 @@ public partial class MainWindow : Window
             (DesignMode.Vehicles, ModeBtnVehicles),
             (DesignMode.Mechs, ModeBtnMechs),
             (DesignMode.Aircraft, ModeBtnAircraft),
-            (DesignMode.Starships, ModeBtnStarships)
+            (DesignMode.Starships, ModeBtnStarships),
+            (DesignMode.Buildings, ModeBtnBuildings)
         };
         foreach (var (m, btn) in modeButtons)
         {
@@ -1461,17 +1467,48 @@ public partial class MainWindow : Window
         {
             case DesignMode.HumanScale:
                 AddToolButton(
-                    "Insert 1.8m Human Dummy (Cutaway Layer)",
-                    "Adds an editable 1.80m human mannequin on cutaway layer 'ref_human' to build armor around.",
-                    () => AppendElementLines(DesignModeHelpers.BuildHumanMannequinCutaway(), "Inserted 1.8m human dummy on cutaway layer 'ref_human'."));
+                    "1. Articulated Human Rig, Battle Armor & Clearance Studio...",
+                    "5 poses (A-Pose, Combat, Kneeling, Sprint, Cockpit), 4 armor suits, live motion loop & 3D joint clearance heatmap!",
+                    () =>
+                    {
+                        var dlg = new HumanArmorDialog(_document.Materials.Keys) { Owner = this };
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            _lastHumanClearance = dlg.Result.Clearance;
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted human rig & armor ({dlg.Result.ArmorGeometry.Count} armor parts, {dlg.Result.MountPoints.Count} mounts) — {dlg.Result.Clearance.Summary}");
+                            FrameAllViewports();
+                        }
+                    });
                 AddToolButton(
-                    "Insert Battle Armor Starter Kit",
-                    "Drops chest cuirass, backplate, helmet + visor, symmetric pauldrons, and greaves aligned to 1.8m dummy.",
-                    () => AppendElementLines(DesignModeHelpers.BuildBattleArmorStarter(), "Inserted human-scale battle armor starter kit."));
+                    "2. Curved Armor Plate & Visor Contour Tool...",
+                    "Bend custom QUAD grids around cylindrical/spherical contours for helmet visors, cuirasses, pauldrons & greaves.",
+                    () =>
+                    {
+                        var mounts = HumanAnatomicalMounts.FindMounts(_document);
+                        var res = ActionDialogs.ShowCurvedArmorPlateDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
                 AddToolButton(
-                    "Insert Infantry Pulse Rifle Blank (0.86m)",
-                    "Adds an ergonomic human-scale sci-fi carbine receiver, barrel, optic, and muzzle anchor.",
-                    () => AppendElementLines(DesignModeHelpers.BuildInfantryRifleBlank(), "Inserted 0.86m infantry rifle blank."));
+                    "3. Infantry Weapon Kitbasher Studio...",
+                    "Conventional, Bullpup, Pulse LMG, Rail Sniper & Pistol with Picatinny rails, optics, suppressors & ergonomic grip angle.",
+                    () =>
+                    {
+                        var mounts = HumanAnatomicalMounts.FindMounts(_document);
+                        var res = ActionDialogs.ShowInfantryWeaponDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "Toggle Reference Human Dummy Cutaway ('ref_human')",
+                    "Toggles visibility of the cutaway 'ref_human' articulated dummy layer while sculpting armor plates.",
+                    () =>
+                    {
+                        var layer = _document.ResolveLayer("ref_human");
+                        UpdateLayerState("ref_human", hidden: !layer.Hidden, cutaway: true);
+                    });
                 break;
 
             case DesignMode.Vehicles:
@@ -1778,6 +1815,77 @@ public partial class MainWindow : Window
                     "Flips 'outer_hull' between solid armor and transparent cutaway mode to inspect internal keel, ribs, decks & hangar.",
                     ToggleOuterHullCutaway);
                 break;
+
+            case DesignMode.Buildings:
+                AddToolButton(
+                    "1. Sci-Fi Architecture & Modular Building Planner...",
+                    "Command Bunker, Colony Dome, Modular Corridor, Orbital Tower & Starport Hangar on 3m/4m/6m structural bays.",
+                    () =>
+                    {
+                        var dlg = new BuildingStudioDialog(_document.Materials.Keys) { Owner = this };
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted {dlg.CurrentSpec.Archetype} ({dlg.Result.TotalWidth:0.#}×{dlg.Result.TotalDepth:0.#}×{dlg.Result.TotalHeight:0.#}m, {dlg.Result.GeometryElements.Count} parts).");
+                            FrameAllViewports();
+                        }
+                    });
+                AddToolButton(
+                    "2. Doors, Bulkhead Airlocks & Blast Hatches...",
+                    "Sliding sci-fi airlocks, circular pressure hatches & giant mech/vehicle garage doors with Open/Closed layers.",
+                    () =>
+                    {
+                        var mounts = BuildingHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowArchDoorDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "3. Staircases, Vehicle/Mech Ramps & Elevators...",
+                    "Code-calibrated staircases with railings, sloped vehicle/mech access ramps (with slope pitch) & glass elevators.",
+                    () =>
+                    {
+                        var mounts = BuildingHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowVerticalCirculationDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "4. Catwalks, Solar Arrays & Exterior Facade Kits...",
+                    "Gridded elevated catwalks with safety railings, rooftop solar/radiator wings & illuminated curtain-wall ribs.",
+                    () =>
+                    {
+                        var mounts = BuildingHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowCatwalkFacadeDialog(this, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "5. Park Saved Craft on Landing Pad (mount_landing_pad)...",
+                    "Import any saved Aircraft, Mech, or Vehicle .tdcad file and land it floor-aligned onto your Starport or rooftop pad!",
+                    ParkSavedCraftOnLandingPad);
+                AddToolButton(
+                    "Toggle Doors & Airlocks (Open ↔ Closed)",
+                    "Flips visibility between 'doors_open' and 'doors_closed' layers across all sliding airlocks & blast doors.",
+                    ToggleArchDoorsOpenClosed);
+                AddToolButton(
+                    "Toggle Roof Visibility (Roof-Off Interior Inspector)",
+                    "Hides or shows the 'roof' layer so you can inspect and furnish top-floor interiors from above.",
+                    () =>
+                    {
+                        var layer = _document.ResolveLayer("roof");
+                        UpdateLayerState("roof", hidden: !layer.Hidden, cutaway: layer.Cutaway);
+                    });
+                AddToolButton(
+                    "Toggle Exterior Walls Cutaway ('outer_walls')",
+                    "Flips 'outer_walls' between solid masonry/armor and transparent cutaway mode to inspect multi-story rooms.",
+                    () =>
+                    {
+                        var layer = _document.ResolveLayer("outer_walls");
+                        UpdateLayerState("outer_walls", hidden: layer.Hidden, cutaway: !layer.Cutaway);
+                    });
+                break;
         }
     }
 
@@ -1786,6 +1894,7 @@ public partial class MainWindow : Window
     private void ModeBtnMechs_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Mechs);
     private void ModeBtnAircraft_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Aircraft);
     private void ModeBtnStarships_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Starships);
+    private void ModeBtnBuildings_Click(object s, RoutedEventArgs e) => SetDesignMode(DesignMode.Buildings);
 
     private void ScaleOverlayCheck_Changed(object s, RoutedEventArgs e)
     {
@@ -1919,6 +2028,74 @@ public partial class MainWindow : Window
         ApplyProgrammaticEdit(cleaned, $"Cleaned {count} temporary keel_*/rib_* construction point(s).");
     }
 
+    private HumanClearanceReport? _lastHumanClearance;
+
+    private void ToggleArchDoorsOpenClosed()
+    {
+        var openLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("doors_open", StringComparison.OrdinalIgnoreCase));
+        var closedLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("doors_closed", StringComparison.OrdinalIgnoreCase));
+        if (openLine is null)
+        {
+            StatusText.Text = "Insert a Door/Airlock via '2. Doors, Bulkhead Airlocks & Blast Hatches...' first.";
+            return;
+        }
+        var openDef = (LayerDef)openLine.Element!;
+        bool nextOpenVisible = openDef.Hidden;
+        string src = TdcadSerializer.ReplaceLineInSource(CodeEditor.Text, openLine.LineNumber, new LayerDef { Name = "doors_open", Hidden = !nextOpenVisible });
+        if (closedLine is not null)
+            src = TdcadSerializer.ReplaceLineInSource(src, closedLine.LineNumber, new LayerDef { Name = "doors_closed", Hidden = nextOpenVisible });
+        ApplyProgrammaticEdit(src, nextOpenVisible ? "Doors & Airlocks: OPEN" : "Doors & Airlocks: CLOSED (sealed)");
+    }
+
+    private void ParkSavedCraftOnLandingPad()
+    {
+        var mounts = BuildingHardpoints.FindMounts(_document);
+        Vec3 padPos = mounts.TryGetValue(BuildingHardpoints.LandingPad, out var lp)
+            ? lp
+            : (mounts.TryGetValue(BuildingHardpoints.Roof, out var rp) ? rp : new Vec3(0, 0.35, 16.0));
+
+        string? docDir = !string.IsNullOrWhiteSpace(_document.FilePath)
+            ? System.IO.Path.GetDirectoryName(_document.FilePath)
+            : _settings.LastDirectory;
+
+        var ofd = new Microsoft.Win32.OpenFileDialog
+        {
+            Filter = "TDCAD Models (*.tdcad)|*.tdcad|All files (*.*)|*.*",
+            Title = "Select Aircraft, Mech, or Vehicle .tdcad Craft to Park on Landing Pad",
+            InitialDirectory = !string.IsNullOrWhiteSpace(docDir) && Directory.Exists(docDir) ? docDir : ""
+        };
+        if (ofd.ShowDialog(this) != true) return;
+
+        try
+        {
+            string src = File.ReadAllText(ofd.FileName);
+            var craftDoc = TdcadParser.Parse(src, ofd.FileName);
+            var craftScene = SceneBuilder.Build(craftDoc);
+            double minY = craftScene.TotalBounds.IsValid ? craftScene.TotalBounds.Min.Y : 0.0;
+            Vec3 sz = craftScene.TotalBounds.IsValid ? craftScene.TotalBounds.Size : Vec3.Zero;
+
+            string target = ofd.FileName;
+            if (!string.IsNullOrWhiteSpace(docDir))
+            {
+                try { target = System.IO.Path.GetRelativePath(docDir, ofd.FileName).Replace('\\', '/'); } catch { }
+            }
+
+            var refEl = new RefElement
+            {
+                Target = target,
+                Layer = "roof",
+                Position = new Vec3(padPos.X, padPos.Y + 0.28 - minY, padPos.Z),
+                RotationDeg = Vec3.Zero
+            };
+            AppendElementLines([refEl], $"Parked '{System.IO.Path.GetFileName(ofd.FileName)}' ({sz.X:0.#}×{sz.Y:0.#}×{sz.Z:0.#}m) onto landing pad.");
+            FrameAllViewports();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(this, $"Could not load craft model: {ex.Message}", "Park Craft", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
     private Vec3 _lastStarshipHangarSize = new(18.0, 9.0, 24.0);
 
     private StarshipOverlayInfo? ComputeLiveStarshipOverlayInfo()
@@ -2022,6 +2199,7 @@ public partial class MainWindow : Window
             DesignMode.Vehicles => new Vec3(0, 1.2, 0),
             DesignMode.Mechs => new Vec3(0, 4.8, 0),
             DesignMode.Aircraft => new Vec3(0, 1.5, 0),
+            DesignMode.Buildings => new Vec3(0, 6.0, 0),
             _ => Vec3.Zero
         };
         foreach (var vp in _viewports)

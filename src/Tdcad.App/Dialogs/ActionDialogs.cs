@@ -1596,6 +1596,319 @@ public static class ActionDialogs
         return null;
     }
 
+    public static (List<TdcadElement> Elements, string Status)? ShowCurvedArmorPlateDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Curved Armor Plate & Visor Contour Tool", 460, 440);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["armor_white", "glass_cyan", "hull_gray", "accent_orange"]);
+
+        var presetCombo = new ComboBox
+        {
+            ItemsSource = new[] { "Curved Chest Cuirass", "Spherical Helmet Visor", "Domed Shoulder Pauldron", "Cylindrical Shin Greave" },
+            SelectedIndex = 0,
+            Margin = new Thickness(0, 3, 0, 3)
+        };
+        AddRowControl(grid, 0, "Contour Preset:", presetCombo);
+
+        var radBox = AddLabeledTextBox(grid, 1, "Bend Radius (m):", "0.22");
+        var sweepBox = AddLabeledTextBox(grid, 2, "Arc Sweep (°):", "130");
+        var heightBox = AddLabeledTextBox(grid, 3, "Plate Height (m):", "0.34");
+        var domeBox = AddLabeledTextBox(grid, 4, "Vertical Dome (0–0.8):", "0.18");
+        var gridBox = AddLabeledTextBox(grid, 5, "QUAD Grid (Cols Rows):", "8 4");
+
+        var matCombo = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("armor_white") ? "armor_white" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 6, "Plate Material:", matCombo);
+
+        presetCombo.SelectionChanged += (_, _) =>
+        {
+            switch (presetCombo.SelectedIndex)
+            {
+                case 0: radBox.Text = "0.22"; sweepBox.Text = "130"; heightBox.Text = "0.34"; domeBox.Text = "0.18"; break;
+                case 1: radBox.Text = "0.13"; sweepBox.Text = "155"; heightBox.Text = "0.13"; domeBox.Text = "0.42"; if (mats.Contains("glass_cyan")) matCombo.SelectedItem = "glass_cyan"; break;
+                case 2: radBox.Text = "0.12"; sweepBox.Text = "165"; heightBox.Text = "0.18"; domeBox.Text = "0.45"; break;
+                case 3: radBox.Text = "0.085"; sweepBox.Text = "180"; heightBox.Text = "0.36"; domeBox.Text = "0.0"; break;
+            }
+        };
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var cr = gridBox.Text.Split([' ', ','], StringSplitOptions.RemoveEmptyEntries);
+            int cols = cr.Length > 0 ? System.Math.Clamp((int)ParseD(cr[0], 8), 2, 24) : 8;
+            int rows = cr.Length > 1 ? System.Math.Clamp((int)ParseD(cr[1], 4), 1, 12) : 4;
+
+            Vec3 center = presetCombo.SelectedIndex switch
+            {
+                1 when mounts.TryGetValue(Core.Modes.HumanAnatomicalMounts.HelmetVisor, out var hv) => hv + new Vec3(0, 0, -0.09),
+                2 when mounts.TryGetValue(Core.Modes.HumanAnatomicalMounts.ShoulderRight, out var sr) => sr,
+                3 when mounts.TryGetValue(Core.Modes.HumanAnatomicalMounts.ShinRight, out var sh) => sh,
+                _ when mounts.TryGetValue(Core.Modes.HumanAnatomicalMounts.Sternum, out var st) => st + new Vec3(0, 0, -0.14),
+                _ => new Vec3(0, 1.32, 0.0)
+            };
+
+            var spec = new Core.Modes.CurvedPlateSpec
+            {
+                Radius = System.Math.Max(0.05, ParseD(radBox.Text, 0.22)),
+                ArcSweepDeg = System.Math.Clamp(ParseD(sweepBox.Text, 130), 15, 350),
+                Height = System.Math.Max(0.05, ParseD(heightBox.Text, 0.34)),
+                VerticalDomeCurve = System.Math.Clamp(ParseD(domeBox.Text, 0.18), 0, 0.85),
+                Columns = cols,
+                Rows = rows,
+                Center = center,
+                Material = matCombo.SelectedItem?.ToString() ?? "armor_white"
+            };
+            var els = Core.Modes.HumanScaleRigAndArmorBuilder.BuildCurvedArmorPlate(spec);
+            return (els, $"Generated curved {cols}×{rows} QUAD contour plate ({els.Count} lines).");
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowInfantryWeaponDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Infantry Weapon Kitbasher Studio", 470, 470);
+        var grid = new Grid();
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_dark", "hull_gray", "glow_cyan"]);
+
+        var layoutCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.WeaponLayout>(), SelectedItem = Core.Modes.WeaponLayout.BullpupCarbine, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Receiver Layout:", layoutCombo);
+
+        var opticCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.WeaponOpticType>(), SelectedItem = Core.Modes.WeaponOpticType.RedDotHolo, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Top Optic:", opticCombo);
+
+        var muzzleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.WeaponMuzzleType>(), SelectedItem = Core.Modes.WeaponMuzzleType.Suppressor, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 2, "Muzzle Device:", muzzleCombo);
+
+        var barrelBox = AddLabeledTextBox(grid, 3, "Barrel Length (m):", "0.42");
+        var gripBox = AddLabeledTextBox(grid, 4, "Ergonomic Grip Angle (°):", "22");
+
+        var railsCb = new CheckBox { Content = "Include Top Picatinny / Sci-Fi Accessory Rail", IsChecked = true, Margin = new Thickness(0, 5, 0, 2) };
+        Grid.SetRow(railsCb, 5); Grid.SetColumn(railsCb, 0); Grid.SetColumnSpan(railsCb, 2);
+        grid.Children.Add(railsCb);
+
+        var underCb = new CheckBox { Content = "Include Tactical Foregrip & Underbarrel Laser", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(underCb, 6); Grid.SetColumn(underCb, 0); Grid.SetColumnSpan(underCb, 2);
+        grid.Children.Add(underCb);
+
+        var bodyMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_dark") ? "hull_dark" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 7, "Receiver Body Mat:", bodyMat);
+
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 8, "Optic / Rail Glow:", glowMat);
+
+        var snapCb = new CheckBox { Content = "Snap grip near Right Hand mount (mount_wrist_R)", IsChecked = mounts.ContainsKey(Core.Modes.HumanAnatomicalMounts.WristRight), Margin = new Thickness(0, 4, 0, 4) };
+        Grid.SetRow(snapCb, 9); Grid.SetColumn(snapCb, 0); Grid.SetColumnSpan(snapCb, 2);
+        grid.Children.Add(snapCb);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            Vec3 origin = (snapCb.IsChecked == true && mounts.TryGetValue(Core.Modes.HumanAnatomicalMounts.WristRight, out var wr))
+                ? wr + new Vec3(0, 0.08, 0.14)
+                : new Vec3(0, 1.22, 0.42);
+            var spec = new Core.Modes.InfantryWeaponSpec
+            {
+                Layout = layoutCombo.SelectedItem is Core.Modes.WeaponLayout wl ? wl : Core.Modes.WeaponLayout.BullpupCarbine,
+                Optic = opticCombo.SelectedItem is Core.Modes.WeaponOpticType wo ? wo : Core.Modes.WeaponOpticType.RedDotHolo,
+                Muzzle = muzzleCombo.SelectedItem is Core.Modes.WeaponMuzzleType wm ? wm : Core.Modes.WeaponMuzzleType.Compensator,
+                BarrelLength = System.Math.Clamp(ParseD(barrelBox.Text, 0.42), 0.14, 0.95),
+                GripAngleDeg = System.Math.Clamp(ParseD(gripBox.Text, 22), 10, 36),
+                IncludePicatinnyRails = railsCb.IsChecked == true,
+                IncludeUnderbarrel = underCb.IsChecked == true,
+                Origin = origin,
+                BodyMaterial = bodyMat.SelectedItem?.ToString() ?? "hull_dark",
+                GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_cyan"
+            };
+            var els = Core.Modes.HumanScaleRigAndArmorBuilder.BuildInfantryWeapon(spec);
+            return (els, $"Built {spec.Layout} with {spec.Optic} & {spec.Muzzle} ({els.Count} lines).");
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowArchDoorDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Doors, Bulkhead Airlocks & Blast Hatches", 460, 380);
+        var grid = new Grid();
+        for (int i = 0; i < 8; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "glow_cyan"]);
+
+        var styleCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.ArchDoorStyle>(), SelectedItem = Core.Modes.ArchDoorStyle.SlidingSciFiAirlock, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Door / Airlock Style:", styleCombo);
+
+        var widthBox = AddLabeledTextBox(grid, 1, "Opening Width (m):", "2.6");
+        var heightBox = AddLabeledTextBox(grid, 2, "Opening Height (m):", "2.8");
+
+        var doorMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 3, "Blast Door Mat:", doorMat);
+
+        styleCombo.SelectionChanged += (_, _) =>
+        {
+            if (styleCombo.SelectedItem is Core.Modes.ArchDoorStyle.VehicleMechGarageDoor)
+            {
+                widthBox.Text = "8.0"; heightBox.Text = "6.0";
+            }
+            else if (styleCombo.SelectedItem is Core.Modes.ArchDoorStyle.CircularPressureHatch)
+            {
+                widthBox.Text = "2.4"; heightBox.Text = "2.4";
+            }
+            else
+            {
+                widthBox.Text = "2.6"; heightBox.Text = "2.8";
+            }
+        };
+
+        var tip = new TextBlock
+        {
+            Text = "Generates toggleable 'doors_open' & 'doors_closed' layers — use 'Toggle Doors & Airlocks (Open ↔ Closed)' in Mode: Buildings!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 6, 0, 4)
+        };
+        Grid.SetRow(tip, 4); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            Vec3 pos = mounts.TryGetValue(Core.Modes.BuildingHardpoints.Entrance, out var en) ? en : new Vec3(0, 0, 8.0);
+            var spec = new Core.Modes.ArchDoorSpec
+            {
+                Style = styleCombo.SelectedItem is Core.Modes.ArchDoorStyle ds ? ds : Core.Modes.ArchDoorStyle.SlidingSciFiAirlock,
+                Width = System.Math.Max(1.0, ParseD(widthBox.Text, 2.6)),
+                Height = System.Math.Max(2.0, ParseD(heightBox.Text, 2.8)),
+                Position = pos,
+                DoorMaterial = doorMat.SelectedItem?.ToString() ?? "hull_gray"
+            };
+            var els = Core.Modes.BuildingArchitectureBuilder.BuildDoorOrAirlock(spec);
+            return (els, $"Installed {spec.Style} ({spec.Width:0.#}×{spec.Height:0.#}m) with Open/Closed layers.");
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowVerticalCirculationDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Staircases, Vehicle/Mech Ramps & Elevators", 460, 380);
+        var grid = new Grid();
+        for (int i = 0; i < 8; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var kindCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.VerticalCirculationType>(), SelectedItem = Core.Modes.VerticalCirculationType.CodeStaircase, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Circulation Type:", kindCombo);
+
+        var riseBox = AddLabeledTextBox(grid, 1, "Vertical Rise (m):", "4.0");
+        var runBox = AddLabeledTextBox(grid, 2, "Horizontal Run (m):", "6.0");
+        var widthBox = AddLabeledTextBox(grid, 3, "Width (m):", "2.2");
+
+        var slopeHint = new TextBlock { FontSize = 11.5, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(slopeHint, 4); Grid.SetColumn(slopeHint, 0); Grid.SetColumnSpan(slopeHint, 2);
+        grid.Children.Add(slopeHint);
+
+        void UpdateSlope()
+        {
+            double rise = System.Math.Max(0.5, ParseD(riseBox.Text, 4.0));
+            double run = System.Math.Max(0.5, ParseD(runBox.Text, 6.0));
+            double deg = System.Math.Atan2(rise, run) * 180.0 / System.Math.PI;
+            slopeHint.Text = $"Calculated Pitch: {deg:0.#}°  |  Stairs ideal: 30°–37°, Vehicle ramps ideal: ≤15°, Mech ramps: ≤24°.";
+        }
+        riseBox.TextChanged += (_, _) => UpdateSlope();
+        runBox.TextChanged += (_, _) => UpdateSlope();
+        UpdateSlope();
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            Vec3 basePos = mounts.TryGetValue(Core.Modes.BuildingHardpoints.Stairwell, out var sw) ? sw : Vec3.Zero;
+            var spec = new Core.Modes.VerticalCirculationSpec
+            {
+                Kind = kindCombo.SelectedItem is Core.Modes.VerticalCirculationType vk ? vk : Core.Modes.VerticalCirculationType.CodeStaircase,
+                RiseHeight = System.Math.Max(1.0, ParseD(riseBox.Text, 4.0)),
+                RunLength = System.Math.Max(1.5, ParseD(runBox.Text, 6.0)),
+                Width = System.Math.Max(0.9, ParseD(widthBox.Text, 2.2)),
+                BasePosition = basePos
+            };
+            var (els, summary) = Core.Modes.BuildingArchitectureBuilder.BuildVerticalCirculation(spec);
+            return (els, summary);
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowCatwalkFacadeDialog(
+        Window owner,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Catwalks, Solar Arrays & Exterior Facade Kits", 460, 390);
+        var grid = new Grid();
+        for (int i = 0; i < 8; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var catCb = new CheckBox { Content = "Generate Gridded Catwalk Deck, Railings & Support Struts", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(catCb, 0); Grid.SetColumn(catCb, 0); Grid.SetColumnSpan(catCb, 2);
+        grid.Children.Add(catCb);
+
+        var lenBox = AddLabeledTextBox(grid, 1, "Catwalk Length (m):", "12.0");
+        var widBox = AddLabeledTextBox(grid, 2, "Catwalk Width (m):", "2.0");
+        var elevBox = AddLabeledTextBox(grid, 3, "Elevation Y (m):", "4.0");
+
+        var solarCb = new CheckBox { Content = "Include Rooftop Solar / Thermal Radiator Wing Array", IsChecked = true, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(solarCb, 4); Grid.SetColumn(solarCb, 0); Grid.SetColumnSpan(solarCb, 2);
+        grid.Children.Add(solarCb);
+
+        var facadeCb = new CheckBox { Content = "Include Illuminated Vertical Curtain-Wall Facade Ribs", IsChecked = false, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(facadeCb, 5); Grid.SetColumn(facadeCb, 0); Grid.SetColumnSpan(facadeCb, 2);
+        grid.Children.Add(facadeCb);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            Vec3 anchor = mounts.TryGetValue(Core.Modes.BuildingHardpoints.Catwalk, out var cw) ? cw : new Vec3(0, 0, 9.5);
+            var spec = new Core.Modes.CatwalkFacadeSpec
+            {
+                IncludeCatwalk = catCb.IsChecked == true,
+                CatwalkLength = System.Math.Max(3.0, ParseD(lenBox.Text, 12.0)),
+                CatwalkWidth = System.Math.Max(1.0, ParseD(widBox.Text, 2.0)),
+                CatwalkElevationY = System.Math.Max(0.5, ParseD(elevBox.Text, 4.0)),
+                IncludeSolarRadiatorArray = solarCb.IsChecked == true,
+                IncludeFacadeCurtainRibs = facadeCb.IsChecked == true,
+                Anchor = anchor
+            };
+            var els = Core.Modes.BuildingArchitectureBuilder.BuildCatwalkAndFacade(spec);
+            return els.Count > 0 ? (els, $"Inserted architectural catwalk/facade details ({els.Count} lines).") : null;
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height)
     {
         double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);
