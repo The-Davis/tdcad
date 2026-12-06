@@ -58,15 +58,16 @@ All 6 planned Aircraft Mode pillars are now implemented with standard, hand-edit
 
 ---
 
-### 3. Mechs Mode (Bipedal & Quadrupedal Walkers — ~6 m to 20 m)
-**POC Implemented:** 1.0 m grid, 10 m digitigrade mech skeleton overlay + 1.8 m pilot figure at foot, digitigrade leg pair generator, armored cockpit torso with shoulder `PT` hardpoints, 9-tube shoulder missile pod.
-
-**Roadmap:**
-- **Live Inverse Kinematics (IK) Leg Posing:** Drag foot targets and pelvis height; thigh/knee/ankle sub-models rotate automatically — supporting **humanoid**, **digitigrade (chicken-walker)**, and **quadruped/spider** leg layouts.
-- **Center-of-Gravity & Stability Polygon:** Projects the mech's mass centroid onto the ground plane inside its foot polygon so poses look physically plausible.
-- **Dynamic Hydraulic Pistons & Cable Routing:** Attach piston endpoints to two separate limbs so cylinders telescope automatically as you pose the mech.
-- **Hardpoint Weapon Socket Library:** Snap shoulder cannons, rotary autocannons, energy shields, jump jets, and cockpit hatches onto named `PT` hardpoints.
-- **Walk-Cycle & Torso-Twist Previewer:** Scrub a simple stride/twist timeline to inspect mechanical range of motion before finalizing armor shrouds.
+### 3. Mechs Mode (Bipedal, Quadruped, Spider & Tripod Walkers — ~6 m to 20 m) — ✅ Implemented
+- **Mech Chassis, IK Rigging & Walk-Cycle Studio:**
+  - Full analytical 3D 2-bone Inverse Kinematics (IK) leg posing supporting **6 walker configurations**: `DigitigradeBiped` (chicken-walker), `HumanoidBiped`, `QuadrupedWalker` (4-leg BattleMech), `SpiderMultiLeg` (4–8 independent radially splayed legs), `TripodWalker` (3-leg radial superheavy), and `IndustrialLoader`.
+  - 5 one-click BattleTech-inspired archetypes (`HeavyOmniMech`, `AssaultHumanoid`, `QuadBattleMech`, `ArachnidSpider`, `SuperheavyTripod`) plus Industrial Loader preset.
+  - **Live Animated Walk-Cycle & Torso-Twist Previewer:** Scrub stride phase (`0–360°`), stride amplitude, waist twist (`-60°..+60°`), and torso pitch (`-18°..+18°`), or press **Play Walk** to watch the live side IK skeleton and top footprint polygon animate in real time!
+  - Automatic bolt-on `PT mount_*` hardpoint sockets (`mount_head`, `mount_torso_center`, `mount_torso_L/R`, `mount_shoulder_L/R`, `mount_arm_L/R`, `mount_back_jets`, `mount_foot_0..N`).
+- **Center-of-Gravity & Support Footprint Stability Indicator:** Computes mass-weighted 3D CG and 2D convex-hull ground support polygon, visualizing balance live both in the Studio preview and in the 3D viewport Scale Guide overlay (green when stable, red/amber when unbalanced, with vertical CG plumb line & ground target reticle).
+- **External BattleTech Weapons Studio:** `ShoulderLrmPod` (15-tube ear pod), `RotaryAutocannon` (6-barrel Gatling RAC), `ParticleCannonPpc` (twin-shroud plasma PPC), `GaussRifle` (electromagnetic rail cannon), `DualLaserPod`, and `ArmoredBattleFist` (articulated gauntlet + wrist lasers + forearm battle-shield) with automatic hardpoint snapping (`ShouldersBoth`, `ArmsBoth`, individual L/R, or `DorsalHead`).
+- **Internal Missile Bays, Jump Jets & Heatsinks:** Recessed LT/RT/CT internal missile banks on toggleable `mech_bays_open` (hinged open doors + warheads) and `mech_bays_closed` (flush sealed armor) layers with one-click **Toggle Internal Missile Bays (Open ↔ Closed)**, plus 2×/4× dorsal jump-jet thruster packs, double heatsink radiator fins, ECM/radar mast, and cockpit roll-cage.
+- **Dynamic Hydraulic Pistons & Cable Auto-Routing:** Built-in telescoping leg hydraulic actuators plus an interactive **Route Hydraulic Piston / Armored Cable** tool that connects any two selected points/elements with a 2-stage telescoping hydraulic cylinder or catenary drooping armored power-cable bundle.
 
 ---
 

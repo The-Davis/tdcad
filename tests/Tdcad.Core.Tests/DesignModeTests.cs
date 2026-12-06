@@ -499,4 +499,140 @@ public class DesignModeTests
         var overlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Vehicles, mounts[VehicleHardpoints.Turret]);
         Assert.True(overlay.Lines.Count > 60); // Envelope + crewman + traverse ring + gun arc + slope lines
     }
+
+    [Fact]
+    public void MechChassisAllArchetypesAndLegConfigsRoundTripWithValidStability()
+    {
+        foreach (var archetype in Enum.GetValues<MechArchetype>())
+        {
+            var spec = MechChassisSpec.FromArchetype(archetype);
+            var built = MechChassisBuilder.Build(spec);
+
+            Assert.NotEmpty(built.GeometryElements);
+            Assert.NotEmpty(built.LegSkeletons);
+            Assert.True(built.Stability.IsStaticallyStable, $"Neutral {archetype} should be statically stable: {built.Stability.Summary}");
+            Assert.True(built.Stability.FootprintPolygonXZ.Count >= 4);
+
+            string text = string.Join(Environment.NewLine, built.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e)));
+            var doc = TdcadParser.Parse(text);
+            Assert.Empty(doc.Diagnostics);
+
+            var mounts = MechHardpoints.FindMounts(doc);
+            Assert.True(mounts.ContainsKey(MechHardpoints.Head));
+            Assert.True(mounts.ContainsKey(MechHardpoints.ShoulderLeft));
+            Assert.True(mounts.ContainsKey(MechHardpoints.ShoulderRight));
+            Assert.True(mounts.ContainsKey(MechHardpoints.BackJets));
+
+            var feet = MechHardpoints.FindFootMounts(doc);
+            Assert.Equal(built.LegSkeletons.Count, feet.Count);
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 200);
+        }
+    }
+
+    [Theory]
+    [InlineData(4)]
+    [InlineData(6)]
+    [InlineData(8)]
+    public void SpiderMechGeneratesIndependentMultiLegConfigsAndRespondsToWalkCycle(int legCount)
+    {
+        var neutralSpec = MechChassisSpec.FromArchetype(MechArchetype.ArachnidSpider);
+        neutralSpec.SpiderLegCount = legCount;
+        neutralSpec.StrideAmplitude = 0.0;
+        var neutral = MechChassisBuilder.Build(neutralSpec);
+
+        Assert.Equal(legCount, neutral.LegSkeletons.Count);
+        Assert.True(neutral.Stability.IsStaticallyStable);
+
+        var walkingSpec = MechChassisSpec.FromArchetype(MechArchetype.ArachnidSpider);
+        walkingSpec.SpiderLegCount = legCount;
+        walkingSpec.StrideAmplitude = 1.1;
+        walkingSpec.StridePhaseDeg = 75.0;
+        walkingSpec.TorsoTwistDeg = 25.0;
+        var walking = MechChassisBuilder.Build(walkingSpec);
+
+        Assert.Equal(legCount, walking.LegSkeletons.Count);
+        // Active walk cycle should visibly displace foot/knee IK positions
+        bool anyMoved = false;
+        for (int i = 0; i < legCount; i++)
+        {
+            if (Vec3.Distance(neutral.LegSkeletons[i].Foot, walking.LegSkeletons[i].Foot) > 0.1)
+            {
+                anyMoved = true;
+                break;
+            }
+        }
+        Assert.True(anyMoved, "Walk cycle stride amplitude should displace IK foot targets.");
+    }
+
+    [Fact]
+    public void MechStabilitySolverDetectsUnbalancedCgOutsideFootprint()
+    {
+        var feet = new List<Vec3>
+        {
+            new(-1.5, 0, 0),
+            new(1.5, 0, 0)
+        };
+        var balanced = MechChassisBuilder.AnalyzeStability(new Vec3(0, 6.0, 0), feet);
+        Assert.True(balanced.IsStaticallyStable);
+        Assert.True(balanced.StabilityMarginMeters > 0);
+
+        var tippingForward = MechChassisBuilder.AnalyzeStability(new Vec3(0, 6.0, 4.5), feet);
+        Assert.False(tippingForward.IsStaticallyStable);
+        Assert.True(tippingForward.StabilityMarginMeters < 0);
+    }
+
+    [Fact]
+    public void MechWeaponsInternalBaysSystemsHydraulicsAndOverlayRoundTripCleanly()
+    {
+        var chassis = MechChassisBuilder.Build(MechChassisSpec.FromArchetype(MechArchetype.HeavyOmniMech));
+        var chassisDoc = TdcadParser.Parse(string.Join(Environment.NewLine, chassis.AllDocumentElements.Select(e => TdcadSerializer.SerializeElement(e))));
+        var mounts = MechHardpoints.FindMounts(chassisDoc);
+
+        // All 6 BattleTech external weapons
+        foreach (var wt in Enum.GetValues<MechWeaponType>())
+        {
+            var weapEls = MechWeaponAndArmorBuilder.BuildExternalWeapons(new MechWeaponSpec
+            {
+                WeaponType = wt,
+                MountSlot = wt == MechWeaponType.ShoulderLrmPod ? MechMountSlot.ShouldersBoth : MechMountSlot.ArmsBoth
+            }, mounts);
+            var doc = TdcadParser.Parse(string.Join(Environment.NewLine, weapEls.Select(e => TdcadSerializer.SerializeElement(e))));
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(SceneBuilder.Build(doc).Triangles.Count > 40);
+        }
+
+        // Toggleable internal torso missile bays (open & closed layers)
+        var bayEls = MechWeaponAndArmorBuilder.BuildInternalMissileBays(new MechInternalBaySpec
+        {
+            IncludeLeftTorsoBay = true,
+            IncludeRightTorsoBay = true,
+            IncludeCenterTorsoBay = true,
+            TubesPerBay = 6
+        }, mounts);
+        var bayDoc = TdcadParser.Parse(string.Join(Environment.NewLine, bayEls.Select(e => TdcadSerializer.SerializeElement(e))));
+        Assert.Empty(bayDoc.Diagnostics);
+        Assert.True(bayDoc.Layers.ContainsKey("mech_bays_open"));
+        Assert.True(bayDoc.Layers.ContainsKey("mech_bays_closed"));
+        Assert.False(bayDoc.Layers["mech_bays_open"].Hidden);
+        Assert.True(bayDoc.Layers["mech_bays_closed"].Hidden);
+
+        // Dorsal jump jets, heatsinks, sensor mast & cockpit roll-cage
+        var sysEls = MechWeaponAndArmorBuilder.BuildJumpJetsAndSystems(new MechSystemsSpec(), mounts);
+        var sysDoc = TdcadParser.Parse(string.Join(Environment.NewLine, sysEls.Select(e => TdcadSerializer.SerializeElement(e))));
+        Assert.Empty(sysDoc.Diagnostics);
+        Assert.True(SceneBuilder.Build(sysDoc).Triangles.Count > 100);
+
+        // Hydraulic piston & drooping armored power-cable bundle connectors
+        var pistonEls = MechWeaponAndArmorBuilder.BuildHydraulicOrCableConnector(new Vec3(-1, 5, 0), new Vec3(-1.4, 2.2, 0.8), isCableBundle: false);
+        var cableEls = MechWeaponAndArmorBuilder.BuildHydraulicOrCableConnector(new Vec3(-1.5, 8, -0.5), new Vec3(1.5, 7.5, -0.5), isCableBundle: true);
+        Assert.Empty(TdcadParser.Parse(string.Join(Environment.NewLine, pistonEls.Select(e => TdcadSerializer.SerializeElement(e)))).Diagnostics);
+        Assert.Empty(TdcadParser.Parse(string.Join(Environment.NewLine, cableEls.Select(e => TdcadSerializer.SerializeElement(e)))).Diagnostics);
+
+        // 3D Mech stability overlay adds CG plumb line, crosshairs, and footprint polygon
+        var baseOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Mechs);
+        var stabilityOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Mechs, null, chassis.Stability);
+        Assert.True(stabilityOverlay.Lines.Count > baseOverlay.Lines.Count + 20);
+    }
 }

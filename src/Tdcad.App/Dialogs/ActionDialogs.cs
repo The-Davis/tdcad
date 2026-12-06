@@ -881,6 +881,245 @@ public static class ActionDialogs
         return null;
     }
 
+    public static (List<TdcadElement> Elements, string Status)? ShowMechWeaponsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Mech External Weapons Studio (BattleTech Loadouts)", 480, 490);
+        var grid = new Grid();
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "accent_orange", "glow_cyan"]);
+
+        var weapCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.MechWeaponType>(), SelectedItem = Core.Modes.MechWeaponType.ShoulderLrmPod, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 0, "Weapon System:", weapCombo);
+
+        var slotCombo = new ComboBox { ItemsSource = Enum.GetValues<Core.Modes.MechMountSlot>(), SelectedItem = Core.Modes.MechMountSlot.ShouldersBoth, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 1, "Hardpoint Slot:", slotCombo);
+
+        var scaleBox = AddLabeledTextBox(grid, 2, "Weapon Scale (0.5–2.0):", "1.0");
+        var pitchBox = AddLabeledTextBox(grid, 3, "Elevation Pitch (°):", "0");
+
+        var armorMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_gray") ? "hull_gray" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 4, "Housing Armor Mat:", armorMat);
+
+        var gunMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_dark") ? "hull_dark" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 5, "Barrel / Receiver Mat:", gunMat);
+
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 6, "Plasma / Laser Glow:", glowMat);
+
+        var shieldCb = new CheckBox { Content = "Include Forearm Battle-Shield (for ArmoredBattleFist)", IsChecked = true, Margin = new Thickness(0, 6, 0, 4) };
+        Grid.SetRow(shieldCb, 7); Grid.SetColumn(shieldCb, 0); Grid.SetColumnSpan(shieldCb, 2);
+        grid.Children.Add(shieldCb);
+
+        int mechMountCount = mounts.Keys.Count(k => k.StartsWith("mount_", StringComparison.OrdinalIgnoreCase));
+        var tip = new TextBlock
+        {
+            Text = mechMountCount > 0
+                ? $"Detected {mechMountCount} bolt-on hardpoint PT mounts — weapons will auto-snap cleanly onto shoulders, arms, or dorsal head!"
+                : "No PT mounts detected yet — weapons will place at standard 11m BattleMech coordinates. Generate a Mech Chassis first for auto-snap!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(tip, 8); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            var spec = new Core.Modes.MechWeaponSpec
+            {
+                WeaponType = weapCombo.SelectedItem is Core.Modes.MechWeaponType wt ? wt : Core.Modes.MechWeaponType.ShoulderLrmPod,
+                MountSlot = slotCombo.SelectedItem is Core.Modes.MechMountSlot ms ? ms : Core.Modes.MechMountSlot.ShouldersBoth,
+                Scale = System.Math.Clamp(ParseD(scaleBox.Text, 1.0), 0.4, 2.5),
+                PitchDeg = System.Math.Clamp(ParseD(pitchBox.Text, 0.0), -45, 65),
+                IncludeShieldOnFist = shieldCb.IsChecked == true,
+                ArmorMaterial = armorMat.SelectedItem?.ToString() ?? "hull_gray",
+                GunMaterial = gunMat.SelectedItem?.ToString() ?? "hull_dark",
+                GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_cyan"
+            };
+            var els = Core.Modes.MechWeaponAndArmorBuilder.BuildExternalWeapons(spec, mounts);
+            return (els, $"Mounted {spec.WeaponType} on {spec.MountSlot} ({els.Count} lines)");
+        }
+        return null;
+    }
+
+    public static (List<TdcadElement> Elements, string Status)? ShowMechSystemsDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Dictionary<string, Vec3> mounts)
+    {
+        var win = CreateBaseDialog(owner, "Internal Missile Bays, Jump Jets & Heatsinks", 480, 520);
+        var grid = new Grid();
+        for (int i = 0; i < 14; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_gray", "hull_dark", "accent_orange", "glow_cyan"]);
+
+        var baysHdr = new TextBlock { Text = "Internal Torso Missile Bays (Toggleable Open / Closed)", FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(baysHdr, 0); Grid.SetColumn(baysHdr, 0); Grid.SetColumnSpan(baysHdr, 2);
+        grid.Children.Add(baysHdr);
+
+        var ltBayCb = new CheckBox { Content = "Left Torso Internal Missile Bay (mount_torso_L)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(ltBayCb, 1); Grid.SetColumn(ltBayCb, 0); Grid.SetColumnSpan(ltBayCb, 2);
+        grid.Children.Add(ltBayCb);
+
+        var rtBayCb = new CheckBox { Content = "Right Torso Internal Missile Bay (mount_torso_R)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(rtBayCb, 2); Grid.SetColumn(rtBayCb, 0); Grid.SetColumnSpan(rtBayCb, 2);
+        grid.Children.Add(rtBayCb);
+
+        var ctBayCb = new CheckBox { Content = "Center Torso Internal Missile Bay (mount_torso_center)", IsChecked = false, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(ctBayCb, 3); Grid.SetColumn(ctBayCb, 0); Grid.SetColumnSpan(ctBayCb, 2);
+        grid.Children.Add(ctBayCb);
+
+        var tubesBox = AddLabeledTextBox(grid, 4, "Tubes per Bay (4–20):", "6");
+
+        var sysHdr = new TextBlock { Text = "Dorsal Jump Jets, Heatsinks & Sensors", FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 8, 0, 4) };
+        Grid.SetRow(sysHdr, 5); Grid.SetColumn(sysHdr, 0); Grid.SetColumnSpan(sysHdr, 2);
+        grid.Children.Add(sysHdr);
+
+        var jetsCb = new CheckBox { Content = "Dorsal Jump-Jet Thruster Pack (mount_back_jets)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(jetsCb, 6); Grid.SetColumn(jetsCb, 0); Grid.SetColumnSpan(jetsCb, 2);
+        grid.Children.Add(jetsCb);
+
+        var jetCountBox = AddLabeledTextBox(grid, 7, "Jump Jet Nozzles (2/4):", "4");
+
+        var hsCb = new CheckBox { Content = "Double Heatsink Radiator Fin Arrays (L + R)", IsChecked = true, Margin = new Thickness(0, 4, 0, 2) };
+        Grid.SetRow(hsCb, 8); Grid.SetColumn(hsCb, 0); Grid.SetColumnSpan(hsCb, 2);
+        grid.Children.Add(hsCb);
+
+        var mastCb = new CheckBox { Content = "Tactical Radar / ECM Sensor Mast + Whip Antenna", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(mastCb, 9); Grid.SetColumn(mastCb, 0); Grid.SetColumnSpan(mastCb, 2);
+        grid.Children.Add(mastCb);
+
+        var cageCb = new CheckBox { Content = "Reinforced Cockpit Roll-Cage & Brow Guard", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(cageCb, 10); Grid.SetColumn(cageCb, 0); Grid.SetColumnSpan(cageCb, 2);
+        grid.Children.Add(cageCb);
+
+        var scaleBox = AddLabeledTextBox(grid, 11, "System Scale (0.5–2.0):", "1.0");
+        var glowMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("glow_cyan") ? "glow_cyan" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 12, "Thruster Glow Mat:", glowMat);
+
+        var tip = new TextBlock
+        {
+            Text = "Tip: Use 'Toggle Internal Missile Bays (Open ↔ Closed)' in Mode: Mechs to swing the torso bay doors open or sealed shut!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(tip, 13); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            double sc = System.Math.Clamp(ParseD(scaleBox.Text, 1.0), 0.5, 2.2);
+            var els = new List<TdcadElement>();
+            var parts = new List<string>();
+
+            if (ltBayCb.IsChecked == true || rtBayCb.IsChecked == true || ctBayCb.IsChecked == true)
+            {
+                var baySpec = new Core.Modes.MechInternalBaySpec
+                {
+                    IncludeLeftTorsoBay = ltBayCb.IsChecked == true,
+                    IncludeRightTorsoBay = rtBayCb.IsChecked == true,
+                    IncludeCenterTorsoBay = ctBayCb.IsChecked == true,
+                    TubesPerBay = System.Math.Clamp((int)ParseD(tubesBox.Text, 6), 4, 20),
+                    Scale = sc
+                };
+                els.AddRange(Core.Modes.MechWeaponAndArmorBuilder.BuildInternalMissileBays(baySpec, mounts));
+                parts.Add($"Internal {baySpec.TubesPerBay}-tube missile bays");
+            }
+
+            if (jetsCb.IsChecked == true || hsCb.IsChecked == true || mastCb.IsChecked == true || cageCb.IsChecked == true)
+            {
+                var sysSpec = new Core.Modes.MechSystemsSpec
+                {
+                    IncludeJumpJets = jetsCb.IsChecked == true,
+                    JumpJetNozzleCount = (int)ParseD(jetCountBox.Text, 4) <= 2 ? 2 : 4,
+                    IncludeHeatsinkFins = hsCb.IsChecked == true,
+                    IncludeSensorMast = mastCb.IsChecked == true,
+                    IncludeCockpitRollCage = cageCb.IsChecked == true,
+                    Scale = sc,
+                    GlowMaterial = glowMat.SelectedItem?.ToString() ?? "glow_cyan"
+                };
+                els.AddRange(Core.Modes.MechWeaponAndArmorBuilder.BuildJumpJetsAndSystems(sysSpec, mounts));
+                parts.Add("Mech dorsal systems");
+            }
+
+            return els.Count > 0 ? (els, $"Added {string.Join(" + ", parts)} ({els.Count} lines)") : null;
+        }
+        return null;
+    }
+
+    public static List<TdcadElement>? ShowMechConnectorDialog(
+        Window owner,
+        IEnumerable<string> materialNames,
+        Vec3 pointA,
+        Vec3 pointB)
+    {
+        var win = CreateBaseDialog(owner, "Route Hydraulic Piston / Armored Cable", 450, 360);
+        var grid = new Grid();
+        for (int i = 0; i < 8; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(160) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var mats = materialNames.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(x => x).ToList();
+        if (mats.Count == 0) mats.AddRange(["hull_dark", "metal_chrome", "accent_orange"]);
+
+        double dist = Vec3.Distance(pointA, pointB);
+        var info = new TextBlock
+        {
+            Text = $"Spanning {dist:0.00} m from ({pointA.X:0.##}, {pointA.Y:0.##}, {pointA.Z:0.##}) → ({pointB.X:0.##}, {pointB.Y:0.##}, {pointB.Z:0.##})",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 2, 0, 6)
+        };
+        Grid.SetRow(info, 0); Grid.SetColumn(info, 0); Grid.SetColumnSpan(info, 2);
+        grid.Children.Add(info);
+
+        var modeCombo = new ComboBox
+        {
+            ItemsSource = new[] { "2-Stage Telescoping Hydraulic Piston", "Drooping Armored Power-Cable Bundle" },
+            SelectedIndex = 0,
+            Margin = new Thickness(0, 3, 0, 3)
+        };
+        AddRowControl(grid, 1, "Connector Type:", modeCombo);
+
+        var radBox = AddLabeledTextBox(grid, 2, "Outer Radius (m):", "0.11");
+        var droopBox = AddLabeledTextBox(grid, 3, "Cable Droop Sag (m):", "0.45");
+
+        var barrelMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("hull_dark") ? "hull_dark" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 4, "Barrel / Conduit Mat:", barrelMat);
+
+        var rodMat = new ComboBox { ItemsSource = mats, SelectedItem = mats.Contains("metal_chrome") ? "metal_chrome" : mats[0], Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 5, "Rod / Rib Accent Mat:", rodMat);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            bool isCable = modeCombo.SelectedIndex == 1;
+            double r = System.Math.Clamp(ParseD(radBox.Text, 0.11), 0.03, 0.5);
+            double droop = System.Math.Clamp(ParseD(droopBox.Text, 0.45), 0.0, 2.5);
+            return Core.Modes.MechWeaponAndArmorBuilder.BuildHydraulicOrCableConnector(
+                pointA, pointB, isCable, r, droop,
+                barrelMat.SelectedItem?.ToString() ?? "hull_dark",
+                rodMat.SelectedItem?.ToString() ?? "metal_chrome");
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height)
     {
         double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);

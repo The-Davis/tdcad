@@ -263,7 +263,7 @@ public partial class MainWindow : Window
             ? System.IO.Path.GetDirectoryName(_document.FilePath)
             : null;
 
-        // Keep Aircraft Mode pilot sight-line cone & Vehicle Mode turret traverse/gun arcs dynamically anchored!
+        // Keep Aircraft Mode pilot sight-line cone, Vehicle Mode turret arcs, & Mech Mode CG/stability overlay dynamically anchored!
         if (_activeMode == DesignMode.Aircraft)
         {
             Vec3? cockpitMount = AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
@@ -273,6 +273,11 @@ public partial class MainWindow : Window
         {
             Vec3? turretMount = VehicleHardpoints.TryGet(_document, VehicleHardpoints.Turret, out var tm) ? tm : null;
             _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, turretMount);
+        }
+        else if (_activeMode == DesignMode.Mechs)
+        {
+            var stability = ComputeLiveMechStability();
+            _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, null, stability);
         }
 
         _renderData = new SceneRenderData(_scene, baseDir, _selectedLines);
@@ -1372,7 +1377,8 @@ public partial class MainWindow : Window
             DesignMode.Vehicles when VehicleHardpoints.TryGet(_document, VehicleHardpoints.Turret, out var tm) => tm,
             _ => null
         };
-        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount);
+        MechStabilityReport? mechStability = mode == DesignMode.Mechs ? ComputeLiveMechStability() : null;
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount, mechStability);
 
         // Apply mode-calibrated coarse/medium/fine/micro nudge steps
         _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
@@ -1534,21 +1540,51 @@ public partial class MainWindow : Window
 
             case DesignMode.Mechs:
                 AddToolButton(
-                    "Insert Digitigrade Mech Leg Pair (L+R)",
-                    "Generates pelvis, hip axle, angled thighs, reverse knees, shins, ankles, and armored feet.",
-                    () => AppendElementLines(DesignModeHelpers.BuildMechLegPair(), "Inserted digitigrade mech leg pair."));
-                AddToolButton(
-                    "Insert Armored Cockpit Torso & Waist Ring",
-                    "Adds torso hull, transparent canopy, reactor backpack, and left/right shoulder hardpoint anchors.",
-                    () => AppendElementLines(DesignModeHelpers.BuildMechCockpitTorso(), "Inserted mech cockpit torso & hardpoints."));
-                AddToolButton(
-                    "Insert 9-Tube Shoulder Missile Pod",
-                    "Places a glowing 3x3 missile launcher pod at the picked face or right shoulder mount.",
+                    "1. Mech Chassis, IK Rigging & Walk-Cycle Studio...",
+                    "Digitigrade OmniMech, Assault Humanoid, Quad, 4–8 Leg Spider, Tripod & Loader with live IK walk cycle & CG solver.",
                     () =>
                     {
-                        Vec3 pos = _activeWorkplane?.HitPoint ?? new Vec3(2.3, 8.8, 0.0);
-                        AppendElementLines(DesignModeHelpers.BuildMechMissilePod(pos), "Inserted 9-tube mech missile pod.");
+                        var dlg = new MechChassisDialog(_document.Materials.Keys) { Owner = this };
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted mech chassis ({dlg.Result.GeometryElements.Count} parts, {dlg.Result.MountPoints.Count} mounts) — {dlg.Result.Stability.Summary}");
+                            FrameAllViewports();
+                        }
                     });
+                AddToolButton(
+                    "2. External BattleTech Weapons Studio...",
+                    "Shoulder LRM-15 Pods, 6-Barrel Rotary Autocannons, PPCs, Gauss Rifles, Dual Lasers & BattleFist + Shield.",
+                    () =>
+                    {
+                        var mounts = MechHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowMechWeaponsDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "3. Internal Missile Bays, Jump Jets & Heatsinks...",
+                    "Recessed LT/RT/CT missile bays (open/closed toggle layers), 2x/4x Jump Jets, Double Heatsinks, ECM Mast & Roll-Cage.",
+                    () =>
+                    {
+                        var mounts = MechHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowMechSystemsDialog(this, _document.Materials.Keys, mounts);
+                        if (res is not null)
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                    });
+                AddToolButton(
+                    "Toggle Internal Missile Bays (Open ↔ Closed)",
+                    "Flips visibility between 'mech_bays_open' hinged doors + warheads and 'mech_bays_closed' flush armor panels.",
+                    ToggleMechMissileBaysOpenClosed);
+                AddToolButton(
+                    "Route Hydraulic Piston / Cable (2 Selected Elements)...",
+                    "Select any 2 PT mounts or geometry parts to auto-route a telescoping hydraulic actuator or drooping power cable.",
+                    RouteMechHydraulicOrCable);
+                AddToolButton(
+                    "Check Center of Gravity & Footprint Stability",
+                    "Evaluates live mech CG vs. foot support polygon and illuminates the 3D stability overlay in all viewports.",
+                    CheckMechStability_Click);
                 break;
 
             case DesignMode.Aircraft:
@@ -1704,6 +1740,88 @@ public partial class MainWindow : Window
     {
         var layer = _document.ResolveLayer("outer_hull");
         UpdateLayerState("outer_hull", hidden: layer.Hidden, cutaway: !layer.Cutaway);
+    }
+
+    private MechStabilityReport? ComputeLiveMechStability()
+    {
+        var feet = MechHardpoints.FindFootMounts(_document);
+        if (feet.Count < 2) return null;
+
+        var geom = _document.Lines
+            .Where(l => l.SubmodelScope is null && l.Element is GeometryElement)
+            .Select(l => (GeometryElement)l.Element!)
+            .ToList();
+        if (geom.Count == 0) return null;
+
+        Vec3 cg = MechChassisBuilder.EstimateCenterOfGravity(geom);
+        return MechChassisBuilder.AnalyzeStability(cg, feet);
+    }
+
+    private void ToggleMechMissileBaysOpenClosed()
+    {
+        var openLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("mech_bays_open", StringComparison.OrdinalIgnoreCase));
+        var closedLine = _document.Lines.FirstOrDefault(l => l.Element is LayerDef ld && ld.Name.Equals("mech_bays_closed", StringComparison.OrdinalIgnoreCase));
+        if (openLine is null)
+        {
+            StatusText.Text = "Generate Internal Missile Bays via '3. Internal Missile Bays, Jump Jets & Heatsinks...' first.";
+            return;
+        }
+
+        var openDef = (LayerDef)openLine.Element!;
+        bool nextOpenVisible = openDef.Hidden; // flip!
+        string src = TdcadSerializer.ReplaceLineInSource(CodeEditor.Text, openLine.LineNumber, new LayerDef { Name = "mech_bays_open", Hidden = !nextOpenVisible });
+        if (closedLine is not null)
+            src = TdcadSerializer.ReplaceLineInSource(src, closedLine.LineNumber, new LayerDef { Name = "mech_bays_closed", Hidden = nextOpenVisible });
+
+        ApplyProgrammaticEdit(src, nextOpenVisible ? "Internal Missile Bays: OPEN (warheads armed)" : "Internal Missile Bays: CLOSED (bay doors sealed)");
+    }
+
+    private void RouteMechHydraulicOrCable()
+    {
+        var positions = new List<Vec3>();
+        foreach (int ln in _selectedLines.Order())
+        {
+            var el = _document.GetLine(ln)?.Element;
+            Vec3? p = el switch
+            {
+                PtElement pt => pt.Position,
+                BoxElement b => b.Position,
+                WedgeElement w => w.Position,
+                CylElement c => c.Position,
+                _ => null
+            };
+            if (p.HasValue) positions.Add(p.Value);
+        }
+
+        if (positions.Count < 2)
+        {
+            MessageBox.Show(
+                this,
+                "Select at least 2 PT mounts or geometry elements (Shift+Click in a viewport or select lines) to route a telescoping hydraulic piston or drooping power cable between them.",
+                "Hydraulic / Cable Router",
+                MessageBoxButton.OK,
+                MessageBoxImage.Information);
+            return;
+        }
+
+        var els = ActionDialogs.ShowMechConnectorDialog(this, _document.Materials.Keys, positions[0], positions[1]);
+        if (els is not null)
+            AppendElementLines(els, $"Auto-routed mech actuator/cable ({els.Count} lines).");
+    }
+
+    private void CheckMechStability_Click()
+    {
+        var report = ComputeLiveMechStability();
+        if (report is null)
+        {
+            StatusText.Text = "No mech chassis with mount_foot_* hardpoints detected yet — generate a mech via '1. Mech Chassis Studio...' first.";
+            return;
+        }
+        _showReferenceOverlay = true;
+        ScaleOverlayCheck.IsChecked = true;
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(DesignMode.Mechs, null, report);
+        RedrawAllViewports();
+        StatusText.Text = report.Summary;
     }
 
     private void MirrorSelectedX_Click(object s, RoutedEventArgs e)
