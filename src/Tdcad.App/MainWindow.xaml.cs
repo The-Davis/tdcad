@@ -263,11 +263,16 @@ public partial class MainWindow : Window
             ? System.IO.Path.GetDirectoryName(_document.FilePath)
             : null;
 
-        // Keep Aircraft Mode pilot sight-line cone dynamically anchored to fuselage mount_cockpit
+        // Keep Aircraft Mode pilot sight-line cone & Vehicle Mode turret traverse/gun arcs dynamically anchored!
         if (_activeMode == DesignMode.Aircraft)
         {
             Vec3? cockpitMount = AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
             _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, cockpitMount);
+        }
+        else if (_activeMode == DesignMode.Vehicles)
+        {
+            Vec3? turretMount = VehicleHardpoints.TryGet(_document, VehicleHardpoints.Turret, out var tm) ? tm : null;
+            _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(_activeMode, turretMount);
         }
 
         _renderData = new SceneRenderData(_scene, baseDir, _selectedLines);
@@ -1361,8 +1366,13 @@ public partial class MainWindow : Window
     {
         _activeMode = mode;
         _activeProfile = DesignModeCatalog.Get(mode);
-        Vec3? cockpitMount = mode == DesignMode.Aircraft && AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) ? cm : null;
-        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, cockpitMount);
+        Vec3? anchorMount = mode switch
+        {
+            DesignMode.Aircraft when AircraftHardpoints.TryGet(_document, AircraftHardpoints.Cockpit, out var cm) => cm,
+            DesignMode.Vehicles when VehicleHardpoints.TryGet(_document, VehicleHardpoints.Turret, out var tm) => tm,
+            _ => null
+        };
+        _referenceOverlay = DesignModeCatalog.BuildReferenceOverlay(mode, anchorMount);
 
         // Apply mode-calibrated coarse/medium/fine/micro nudge steps
         _nudge.SetPresets(_activeProfile.NudgePresets, _activeProfile.DefaultNudgePresetIndex);
@@ -1419,14 +1429,15 @@ public partial class MainWindow : Window
 
         void AddToolButton(string title, string subtitle, Action action)
         {
-            var sp = new StackPanel { HorizontalAlignment = HorizontalAlignment.Left };
-            sp.Children.Add(new TextBlock { Text = title, FontWeight = FontWeights.SemiBold, FontSize = 12 });
+            var sp = new StackPanel { HorizontalAlignment = HorizontalAlignment.Stretch };
+            sp.Children.Add(new TextBlock { Text = title, FontWeight = FontWeights.SemiBold, FontSize = 12, TextWrapping = TextWrapping.Wrap });
             sp.Children.Add(new TextBlock { Text = subtitle, FontSize = 10.5, Foreground = new SolidColorBrush(Color.FromRgb(0x94, 0xA3, 0xB8)), TextWrapping = TextWrapping.Wrap });
 
             var btn = new Button
             {
                 Content = sp,
-                HorizontalContentAlignment = HorizontalAlignment.Left,
+                HorizontalAlignment = HorizontalAlignment.Stretch,
+                HorizontalContentAlignment = HorizontalAlignment.Stretch,
                 Padding = new Thickness(10, 6, 10, 6),
                 Margin = new Thickness(0, 0, 0, 6)
             };
@@ -1453,25 +1464,72 @@ public partial class MainWindow : Window
 
             case DesignMode.Vehicles:
                 AddToolButton(
-                    "Tank Tread Assembly Generator...",
-                    "Parametric track loop, drive sprocket, idler, road wheels, symmetric L+R pair, and optional side skirts.",
+                    "1. Vehicle Hull & Chassis Generator...",
+                    "Root vehicle builder: MBT, APC, Scout, Hovertank, Mobile Artillery + live preview & bolt-on mounts.",
                     () =>
                     {
-                        var els = ActionDialogs.ShowTankTreadDialog(this);
-                        if (els is not null) AppendElementLines(els, $"Inserted parametric tank tread assembly ({els.Count} elements).");
+                        var dlg = new VehicleHullDialog(this, _document.Materials.Keys);
+                        if (dlg.ShowDialog() == true && dlg.Result is not null)
+                        {
+                            AppendElementLines(
+                                dlg.Result.AllDocumentElements,
+                                $"Inserted {dlg.CurrentSpec.Archetype} hull ({dlg.Result.GeometryElements.Count} panels, Approach {dlg.Result.ApproachAngleDeg:0.#}°).");
+                            FrameAllViewports();
+                        }
                     });
                 AddToolButton(
-                    "Quick MBT Twin Treads (5-Wheel Pair)",
-                    "One-click 5.8m tracked running gear pair with armored side skirts.",
-                    () => AppendElementLines(DesignModeHelpers.BuildTankTreadAssembly(), "Inserted MBT twin tank tread pair."));
+                    "2. Propulsion & Running Gear Studio...",
+                    "Treads+Axles, Wheels-Only+Axles, Wheeled Tires+Axles, Skirted Hover, Mag-Lev, Anti-Gravity & Repulsorlift.",
+                    () =>
+                    {
+                        var mounts = VehicleHardpoints.FindMounts(_document);
+                        var res = ActionDialogs.ShowVehiclePropulsionDialog(this, _document.Materials.Keys, mounts, _scene.TotalBounds);
+                        if (res is not null)
+                        {
+                            AppendElementLines(res.Value.Elements, res.Value.Status);
+                            FrameAllViewports();
+                        }
+                    });
                 AddToolButton(
-                    "Insert 6x6 Armored Wheel & Axle Set",
-                    "Generates 3 axles of rugged sci-fi armored wheels and hubs.",
-                    () => AppendElementLines(DesignModeHelpers.BuildArmoredWheelPair(), "Inserted 6x6 armored wheel & axle set."));
+                    "3. Wrap Treads Around Existing Wheels...",
+                    "Place/adjust wheel CYLs first, then intelligently wrap convex-hull segmented treads + catenary sag around them!",
+                    () =>
+                    {
+                        var wheels = VehiclePropulsionBuilder.DetectWheelsFromDocument(_document, _selectedLines);
+                        var opts = ActionDialogs.ShowWrapTreadsDialog(this, wheels.Count);
+                        if (opts is null) return;
+                        if (wheels.Count < 2)
+                        {
+                            MessageBox.Show(this, "Need at least 2 wheel CYL elements (use '2. Propulsion Studio -> TrackWheelsAndAxlesOnly' or select wheel CYLs first).", "Wrap Treads", MessageBoxButton.OK, MessageBoxImage.Information);
+                            return;
+                        }
+                        var treads = VehiclePropulsionBuilder.WrapTreadsAroundWheels(wheels, opts);
+                        AppendElementLines(treads, $"Wrapped segmented treads around {wheels.Count} wheel(s) ({treads.Count} lines).");
+                    });
                 AddToolButton(
-                    "Insert Sloped Tank Turret & Main Cannon",
-                    "Adds turret ring, sloped glacis, mantlet, main cannon barrel, cupola, and muzzle anchor.",
-                    () => AppendElementLines(DesignModeHelpers.BuildTankTurret(), "Inserted sloped tank turret & main cannon."));
+                    "4. Turret & Cannon Studio...",
+                    "MBT Cannon, Twin Autocannon, Railgun Lance, Missile Artillery, or Remote RWS + elevation/yaw, smoke & pintle.",
+                    () =>
+                    {
+                        bool snapped = VehicleHardpoints.TryGet(_document, VehicleHardpoints.Turret, out var tm);
+                        var els = ActionDialogs.ShowVehicleTurretDialog(this, _document.Materials.Keys, snapped ? tm : null);
+                        if (els is not null)
+                            AppendElementLines(els, snapped ? "Bolted turret assembly onto mount_turret." : "Inserted turret assembly.");
+                    });
+                AddToolButton(
+                    "5. ERA Armor, Stowage & Crew Interior...",
+                    "Sloped glacis/side ERA brick arrays, stowage rack + tow hooks + mudguards, and cutaway crew/engine interior.",
+                    () =>
+                    {
+                        var mounts = VehicleHardpoints.FindMounts(_document);
+                        var els = ActionDialogs.ShowVehicleArmorAndInteriorDialog(this, mounts);
+                        if (els is not null)
+                            AppendElementLines(els, $"Inserted vehicle armor/stowage/interior details ({els.Count} elements).");
+                    });
+                AddToolButton(
+                    "Toggle Hull Cutaway (Inspect Crew & Engine)",
+                    "Flips the 'outer_hull' layer between solid armor and transparent cutaway mode.",
+                    ToggleOuterHullCutaway);
                 break;
 
             case DesignMode.Mechs:
@@ -1640,6 +1698,12 @@ public partial class MainWindow : Window
             src = TdcadSerializer.ReplaceLineInSource(src, retLine.LineNumber, new LayerDef { Name = "landing_gear_retracted", Hidden = nextDeployedVisible });
 
         ApplyProgrammaticEdit(src, nextDeployedVisible ? "Landing Gear: DEPLOYED" : "Landing Gear: RETRACTED (bay doors closed)");
+    }
+
+    private void ToggleOuterHullCutaway()
+    {
+        var layer = _document.ResolveLayer("outer_hull");
+        UpdateLayerState("outer_hull", hidden: layer.Hidden, cutaway: !layer.Cutaway);
     }
 
     private void MirrorSelectedX_Click(object s, RoutedEventArgs e)
