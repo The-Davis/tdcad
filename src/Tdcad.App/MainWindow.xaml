@@ -15,6 +15,7 @@
             <MenuItem Header="_File">
                 <MenuItem Header="_New Model" InputGestureText="Ctrl+N" Click="NewFile_Click"/>
                 <MenuItem Header="_Open .tdcad..." InputGestureText="Ctrl+O" Click="OpenFile_Click"/>
+                <MenuItem Header="_Import LDraw Model (.ldr / .mpd)..." Click="ImportLDraw_Click"/>
                 <MenuItem Header="Load Sci-Fi _Sample (Corvette)" Click="LoadSample_Click"/>
                 <Separator/>
                 <MenuItem Header="_Save" InputGestureText="Ctrl+S" Click="SaveFile_Click"/>

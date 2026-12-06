@@ -120,6 +120,37 @@ public partial class MainWindow : Window
     {
         try
         {
+            var cmdArgs = Environment.GetCommandLineArgs();
+            int snapIdx = Array.FindIndex(cmdArgs, a => a.Equals("--snapshot", StringComparison.OrdinalIgnoreCase));
+            if (snapIdx >= 0 && snapIdx + 2 < cmdArgs.Length)
+            {
+                string inFile = cmdArgs[snapIdx + 1];
+                string outPng = cmdArgs[snapIdx + 2];
+                double yaw = (snapIdx + 3 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 3], CultureInfo.InvariantCulture, out double yv)) ? yv : 42.0;
+                double pitch = (snapIdx + 4 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 4], CultureInfo.InvariantCulture, out double pv)) ? pv : 22.0;
+                double distScale = (snapIdx + 5 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 5], CultureInfo.InvariantCulture, out double dv)) ? dv : 0.92;
+
+                _showReferenceOverlay = false;
+                ScaleOverlayCheck.IsChecked = false;
+                LoadDocumentFromFile(inFile, frameAll: true);
+                VpBotRight.Configure(ViewPreset.Free, DisplayMode.CoolRender);
+                VpBotRight.Camera.YawDeg = yaw;
+                VpBotRight.Camera.PitchDeg = pitch;
+                VpBotRight.Camera.Distance *= distScale;
+                VpBotRight.Camera.CoolStyle = CoolRenderStyle.SpaceStudio;
+
+                var timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(550) };
+                timer.Tick += (_, _) =>
+                {
+                    timer.Stop();
+                    VpBotRight.QueueSnapshotPng(
+                        outPng, 1280, 800, CoolRenderStyle.SpaceStudio, false,
+                        _ => Dispatcher.BeginInvoke(Close));
+                };
+                timer.Start();
+                return;
+            }
+
             if (!string.IsNullOrWhiteSpace(_settings.LastFilePath) && File.Exists(_settings.LastFilePath))
             {
                 LoadDocumentFromFile(_settings.LastFilePath, frameAll: true);
@@ -751,6 +782,41 @@ public partial class MainWindow : Window
     {
         string samplePath = SampleAssets.EnsureSampleWorkspace(FindWorkspaceRoot());
         LoadDocumentFromFile(samplePath, frameAll: true);
+    }
+
+    private void ImportLDraw_Click(object s, RoutedEventArgs e)
+    {
+        var ofd = new OpenFileDialog
+        {
+            Title = "Import LDraw Model (.ldr / .mpd)",
+            Filter = "LDraw Models (*.ldr;*.mpd;*.dat)|*.ldr;*.mpd;*.dat|All Files (*.*)|*.*"
+        };
+        string wsModels = System.IO.Path.Combine(FindWorkspaceRoot(), "Models");
+        if (Directory.Exists(wsModels)) ofd.InitialDirectory = wsModels;
+        else if (GetPreferredDialogDirectory() is string initDir) ofd.InitialDirectory = initDir;
+
+        if (ofd.ShowDialog(this) != true) return;
+
+        string defaultLib = System.IO.Path.Combine(FindWorkspaceRoot(), "ldraw");
+        var opts = ActionDialogs.ShowImportLDrawDialog(this, defaultLib);
+        if (opts is null) return;
+
+        try
+        {
+            var (tdcadSrc, _, rep) = Core.Interop.LDraw.LDrawConverter.ConvertModelToTdcad(ofd.FileName, opts);
+            _fileWatcher.Stop();
+            _activeWorkplane = null;
+            _selectedLines.Clear();
+            SetEditorText(tdcadSrc, null, resetUndo: true, frameAll: true);
+            _isDirty = true;
+            UpdateTitle();
+            string missNote = rep.MissingParts.Count > 0 ? $" | Missing: {string.Join(", ", rep.MissingParts)}" : "";
+            StatusText.Text = $"Imported LDraw '{System.IO.Path.GetFileName(ofd.FileName)}': {rep.FinalFaces:N0} faces ({rep.StudsStripped} studs stripped, {rep.InternalFacesWelded:N0} internal faces welded){missNote}";
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(this, $"LDraw import failed: {ex.Message}", "Import LDraw", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
     }
 
     private void SaveFile_Click(object s, RoutedEventArgs e)

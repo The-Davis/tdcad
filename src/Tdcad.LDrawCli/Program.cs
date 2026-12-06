@@ -1,0 +1,132 @@
+using System.Globalization;
+using System.Text;
+using Tdcad.Core.Interop.LDraw;
+
+if (args.Length == 0 || args[0] is "-h" or "--help")
+{
+    PrintHelp();
+    return 0;
+}
+
+string command = args[0].ToLowerInvariant();
+string? GetArg(string name, string? fallback = null)
+{
+    for (int i = 1; i < args.Length - 1; i++)
+        if (args[i].Equals(name, StringComparison.OrdinalIgnoreCase))
+            return args[i + 1];
+    return fallback;
+}
+bool HasFlag(string name) => args.Any(a => a.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+string libRoot = GetArg("--ldraw", "ldraw")!;
+double scale = double.TryParse(GetArg("--scale", "0.10"), NumberStyles.Float, CultureInfo.InvariantCulture, out double sc) ? sc : 0.10;
+
+var opts = new LDrawImportOptions
+{
+    LDrawLibraryRoot = libRoot,
+    LduToMeters = scale,
+    StripLegoStuds = !HasFlag("--keep-studs"),
+    StripUndersideCavities = !HasFlag("--keep-studs"),
+    WeldInternalFaces = !HasFlag("--no-weld"),
+    ModernizeSciFiMaterials = !HasFlag("--raw-materials"),
+    IncludeEdgeLines = HasFlag("--edge-lines"),
+    PreserveSubmodelBlocks = HasFlag("--submodels"),
+    KeepLayerPerSubmodel = true
+};
+
+switch (command)
+{
+    case "library":
+    {
+        string outRoot = GetArg("--out", "ldraw_tdcad")!;
+        string pattern = GetArg("--pattern", "*.dat")!;
+        string? forModel = GetArg("--for-model");
+        int maxCount = int.TryParse(GetArg("--max"), out int m) ? m : int.MaxValue;
+
+        IEnumerable<string>? onlyFiles = null;
+        if (!string.IsNullOrWhiteSpace(forModel))
+        {
+            Console.WriteLine($"Scanning LDraw dependency closure for: {forModel}");
+            var (_, _, modelReport) = LDrawConverter.ConvertModelToTdcad(forModel, opts);
+            onlyFiles = modelReport.UsedLibraryFiles;
+            Console.WriteLine($"Found {modelReport.UsedLibraryFiles.Count} library parts/primitives referenced by model.");
+        }
+
+        var libOpts = new LDrawImportOptions
+        {
+            LDrawLibraryRoot = libRoot,
+            LduToMeters = double.TryParse(GetArg("--scale", "0.01"), NumberStyles.Float, CultureInfo.InvariantCulture, out double ls) ? ls : 0.01,
+            StripLegoStuds = opts.StripLegoStuds,
+            StripUndersideCavities = opts.StripUndersideCavities,
+            WeldInternalFaces = opts.WeldInternalFaces,
+            ModernizeSciFiMaterials = opts.ModernizeSciFiMaterials
+        };
+
+        var rep = LDrawConverter.ConvertLibraryPartsAndPrimitives(libRoot, outRoot, libOpts, pattern, onlyFiles, maxCount);
+        Console.WriteLine($"Converted {rep.PrimitivesConverted} primitives (p/) + {rep.PartsConverted} parts (parts/) -> {rep.OutputRoot}");
+        if (rep.FailedCount > 0)
+        {
+            Console.WriteLine($"Failed: {rep.FailedCount}");
+            foreach (string e in rep.Errors.Take(10)) Console.WriteLine("  " + e);
+        }
+        return rep.FailedCount == 0 ? 0 : 1;
+    }
+
+    case "model":
+    {
+        string? input = GetArg("--in");
+        if (string.IsNullOrWhiteSpace(input) || !File.Exists(input))
+        {
+            Console.Error.WriteLine("Missing or invalid --in <model.ldr>");
+            return 2;
+        }
+        string output = GetArg("--out", Path.ChangeExtension(input, ".tdcad"))!;
+        var (src, _, rep) = LDrawConverter.ConvertModelToTdcad(input, opts);
+        string? dir = Path.GetDirectoryName(Path.GetFullPath(output));
+        if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
+        File.WriteAllText(output, src, Encoding.UTF8);
+
+        Console.WriteLine($"Converted: {rep.SourceFile} -> {output}");
+        Console.WriteLine($"  Submodels: {rep.SourceSubmodels} | Part Instances: {rep.SourcePartInstances} | Library Files Used: {rep.UsedLibraryFiles.Count}");
+        Console.WriteLine($"  LEGO Studs/Cavities Stripped: {rep.StudsStripped}");
+        Console.WriteLine($"  Faces: {rep.RawFacesEmitted} raw -> -{rep.InternalFacesWelded} internal welded -> {rep.FinalFaces} final");
+        Console.WriteLine($"  Bounds (m): {rep.BoundsMeters.Size.X:0.00} W x {rep.BoundsMeters.Size.Y:0.00} H x {rep.BoundsMeters.Size.Z:0.00} L");
+        if (rep.MissingParts.Count > 0)
+            Console.WriteLine($"  Missing Parts ({rep.MissingParts.Count}): {string.Join(", ", rep.MissingParts)}");
+        return 0;
+    }
+
+    case "avenger-modernize":
+    {
+        string input = GetArg("--in", Path.Combine("Models", "Avenger Class Battlecruiser", "Avenger.ldr"))!;
+        string output = GetArg("--out", Path.Combine("Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad"))!;
+        var (src, rep) = AvengerModernizer.Modernize(input, libRoot, scale);
+        string? dir = Path.GetDirectoryName(Path.GetFullPath(output));
+        if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
+        File.WriteAllText(output, src, Encoding.UTF8);
+
+        Console.WriteLine($"Modernized Avenger Class Battlecruiser -> {output}");
+        Console.WriteLine($"  De-studded Base Hull Elements: {rep.BaseHullElements:N0}");
+        Console.WriteLine($"  Modernized Sci-Fi Elements:    {rep.ModernizedElements:N0}");
+        Console.WriteLine($"  Upgraded Systems: {rep.HellgunTurretsUpgraded} Hellgun Turrets | {rep.BroadsideBatteriesUpgraded} Broadside Casemates | {rep.MissileBaysUpgraded} Missile Bays | {rep.EngineNacellesUpgraded} Fusion Engines");
+        Console.WriteLine($"  Final Bounds (m): {rep.FinalBoundsMeters.Size.X:0.0} W x {rep.FinalBoundsMeters.Size.Y:0.0} H x {rep.FinalBoundsMeters.Size.Z:0.0} L");
+        return 0;
+    }
+
+    default:
+        Console.Error.WriteLine($"Unknown command '{command}'.");
+        PrintHelp();
+        return 2;
+}
+
+static void PrintHelp()
+{
+    Console.WriteLine("""
+        TDCAD LDraw Parts, Primitives & Model Converter CLI
+
+        Usage:
+          dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
+          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
+        """);
+}

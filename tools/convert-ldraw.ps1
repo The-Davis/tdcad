@@ -1,0 +1,52 @@
+<#
+.SYNOPSIS
+    Repeatable TDCAD script to convert LDraw parts/primitives (p/ and parts/) or LDraw models (.ldr/.mpd) to .tdcad.
+.EXAMPLE
+    .\tools\convert-ldraw.ps1 -Mode library -ForModel "Models\Avenger Class Battlecruiser\Avenger.ldr"
+.EXAMPLE
+    .\tools\convert-ldraw.ps1 -Mode library -Pattern "300*.dat"
+.EXAMPLE
+    .\tools\convert-ldraw.ps1 -Mode model -InputPath "Models\Avenger Class Battlecruiser\Avenger.ldr" -OutputPath "Models\Avenger Class Battlecruiser\Avenger_Imported.tdcad" -Scale 0.10
+#>
+param(
+    [Parameter(Mandatory = $true)]
+    [ValidateSet("library", "model", "avenger-modernize")]
+    [string]$Mode,
+
+    [string]$LDrawRoot = "ldraw",
+    [string]$InputPath = "",
+    [string]$OutputPath = "",
+    [string]$ForModel = "",
+    [string]$Pattern = "*.dat",
+    [double]$Scale = 0.10,
+    [int]$MaxCount = 0,
+    [switch]$KeepStuds,
+    [switch]$NoWeld,
+    [switch]$Submodels,
+    [switch]$RawMaterials
+)
+
+$ErrorActionPreference = "Stop"
+$cliArgs = @("run", "--project", "src/Tdcad.LDrawCli/Tdcad.LDrawCli.csproj", "--", $Mode, "--ldraw", $LDrawRoot, "--scale", $Scale.ToString([System.Globalization.CultureInfo]::InvariantCulture))
+
+if ($Mode -eq "library") {
+    $out = if ($OutputPath) { $OutputPath } else { "ldraw_tdcad" }
+    $cliArgs += @("--out", $out, "--pattern", $Pattern)
+    if ($ForModel) { $cliArgs += @("--for-model", $ForModel) }
+    if ($MaxCount -gt 0) { $cliArgs += @("--max", $MaxCount.ToString()) }
+} elseif ($Mode -eq "avenger-modernize") {
+    if ($InputPath)  { $cliArgs += @("--in", $InputPath) }
+    if ($OutputPath) { $cliArgs += @("--out", $OutputPath) }
+} else {
+    if (-not $InputPath) { throw "Provide -InputPath <file.ldr> for model mode." }
+    $cliArgs += @("--in", $InputPath)
+    if ($OutputPath) { $cliArgs += @("--out", $OutputPath) }
+}
+
+if ($KeepStuds)    { $cliArgs += "--keep-studs" }
+if ($NoWeld)       { $cliArgs += "--no-weld" }
+if ($Submodels)    { $cliArgs += "--submodels" }
+if ($RawMaterials) { $cliArgs += "--raw-materials" }
+
+& dotnet @cliArgs
+exit $LASTEXITCODE

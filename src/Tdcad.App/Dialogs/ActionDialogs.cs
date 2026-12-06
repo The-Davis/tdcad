@@ -1909,6 +1909,69 @@ public static class ActionDialogs
         return null;
     }
 
+    public static Core.Interop.LDraw.LDrawImportOptions? ShowImportLDrawDialog(
+        Window owner,
+        string defaultLDrawRoot)
+    {
+        var win = CreateBaseDialog(owner, "Import LDraw Model (.ldr / .mpd) to TDCAD", 490, 440);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var libBox = AddLabeledTextBox(grid, 0, "LDraw Library Folder:", defaultLDrawRoot);
+        var scaleBox = AddLabeledTextBox(grid, 1, "Scale (m per LDU):", "0.10");
+
+        var stripStudsCb = new CheckBox { Content = "Strip LEGO Studs, Logos & Underside Brick Cavities", IsChecked = true, FontWeight = FontWeights.SemiBold, Margin = new Thickness(0, 6, 0, 2) };
+        Grid.SetRow(stripStudsCb, 2); Grid.SetColumn(stripStudsCb, 0); Grid.SetColumnSpan(stripStudsCb, 2);
+        grid.Children.Add(stripStudsCb);
+
+        var weldCb = new CheckBox { Content = "Weld / Cull Hidden Internal Touching Brick Faces", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(weldCb, 3); Grid.SetColumn(weldCb, 0); Grid.SetColumnSpan(weldCb, 2);
+        grid.Children.Add(weldCb);
+
+        var modMatCb = new CheckBox { Content = "Modernize Materials (Brushed Sci-Fi Armor / Gunmetal PBR)", IsChecked = true, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(modMatCb, 4); Grid.SetColumn(modMatCb, 0); Grid.SetColumnSpan(modMatCb, 2);
+        grid.Children.Add(modMatCb);
+
+        var submodelsCb = new CheckBox { Content = "Package Sub-Models into Inline BEGIN SUBMODEL Blocks", IsChecked = false, Margin = new Thickness(0, 2, 0, 2) };
+        Grid.SetRow(submodelsCb, 5); Grid.SetColumn(submodelsCb, 0); Grid.SetColumnSpan(submodelsCb, 2);
+        grid.Children.Add(submodelsCb);
+
+        var centerCb = new CheckBox { Content = "Center Imported Model on Origin (Y-Up, +Z Bow)", IsChecked = true, Margin = new Thickness(0, 2, 0, 4) };
+        Grid.SetRow(centerCb, 6); Grid.SetColumn(centerCb, 0); Grid.SetColumnSpan(centerCb, 2);
+        grid.Children.Add(centerCb);
+
+        var tip = new TextBlock
+        {
+            Text = "Tip: Scale 0.10 m/LDU turns a 1280-LDU LEGO starship into a 128 m capital ship (0.0004 = real LEGO millimeters). Each .ldr sub-model gets its own toggleable LAYER!",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        Grid.SetRow(tip, 7); Grid.SetColumn(tip, 0); Grid.SetColumnSpan(tip, 2);
+        grid.Children.Add(tip);
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            return new Core.Interop.LDraw.LDrawImportOptions
+            {
+                LDrawLibraryRoot = libBox.Text.Trim(),
+                LduToMeters = System.Math.Max(0.0001, ParseD(scaleBox.Text, 0.10)),
+                StripLegoStuds = stripStudsCb.IsChecked == true,
+                StripUndersideCavities = stripStudsCb.IsChecked == true,
+                WeldInternalFaces = weldCb.IsChecked == true,
+                ModernizeSciFiMaterials = modMatCb.IsChecked == true,
+                PreserveSubmodelBlocks = submodelsCb.IsChecked == true,
+                CenterModelOnOrigin = centerCb.IsChecked == true,
+                KeepLayerPerSubmodel = true
+            };
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height)
     {
         double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);
