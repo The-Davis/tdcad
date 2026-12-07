@@ -40,6 +40,7 @@ public sealed class GlFilmRenderer : IDisposable
     private bool _initialized;
     private int _skyProgram;
     private int _meshProgram;
+    private int _decalProgram;
     private int _vfxQuadProgram;
     private int _brightProgram;
     private int _blurProgram;
@@ -47,6 +48,7 @@ public sealed class GlFilmRenderer : IDisposable
 
     private int _fullscreenVao;
     private int _vfxVao, _vfxVbo;
+    private int _decalVao, _decalVbo;
 
     // Offscreen HDR + Bloom ping-pong + Export output FBOs
     private int _fboWidth, _fboHeight;
@@ -68,12 +70,25 @@ public sealed class GlFilmRenderer : IDisposable
 
         _skyProgram       = CompileProgram(FullscreenVertSrc, SkyFragSrc);
         _meshProgram      = CompileProgram(MeshVertSrc, MeshFragSrc);
+        _decalProgram     = CompileProgram(DecalVertSrc, DecalFragSrc);
         _vfxQuadProgram   = CompileProgram(VfxVertSrc, VfxFragSrc);
         _brightProgram    = CompileProgram(FullscreenVertSrc, BrightFragSrc);
         _blurProgram      = CompileProgram(FullscreenVertSrc, BlurFragSrc);
         _compositeProgram = CompileProgram(FullscreenVertSrc, CompositeFragSrc);
 
         _fullscreenVao = GL.GenVertexArray();
+
+        _decalVao = GL.GenVertexArray();
+        _decalVbo = GL.GenBuffer();
+        GL.BindVertexArray(_decalVao);
+        GL.BindBuffer(BufferTarget.ArrayBuffer, _decalVbo);
+        int dStride = 8 * sizeof(float); // pos(3), norm(3), uv(2)
+        GL.EnableVertexAttribArray(0);
+        GL.VertexAttribPointer(0, 3, VertexAttribPointerType.Float, false, dStride, 0);
+        GL.EnableVertexAttribArray(1);
+        GL.VertexAttribPointer(1, 3, VertexAttribPointerType.Float, false, dStride, 3 * sizeof(float));
+        GL.EnableVertexAttribArray(2);
+        GL.VertexAttribPointer(2, 2, VertexAttribPointerType.Float, false, dStride, 6 * sizeof(float));
 
         _vfxVao = GL.GenVertexArray();
         _vfxVbo = GL.GenBuffer();
@@ -246,10 +261,16 @@ public sealed class GlFilmRenderer : IDisposable
         // 1A. 3D Deep-space starfield & nebula skybox
         DrawSpaceSkybox(fwd, right, up, cam.FovDeg, aspect);
 
-        // 1B. PBR ship & missile meshes with dynamic point lights & emissive glow overrides
+        // 1B. PBR ship & missile meshes with dynamic point lights & emissive/albedo overrides
         DrawMeshes(frame, vpArr, cam.Eye);
 
-        // 1C. Additive volumetric VFX pass (beams, velocity-stretched particles, shock rings, dual-layer gauss arcs!)
+        // 1C. 3D Battle-Damage "Sticker" Decals (alpha-blended + glowing molten slag rims!)
+        DrawDecals(frame, vpArr);
+
+        // 1D. Alpha-blended volumetric smoke & atmosphere vapor clouds (back-to-front sorted!)
+        DrawAlphaBlendedSmoke(frame, vpArr, cam.Eye, right, up);
+
+        // 1E. Additive volumetric VFX pass (beams, fire/plasma particles, shock rings, dual-layer gauss arcs!)
         DrawVolumetricVfx(frame, vpArr, cam.Eye, right, up);
 
         // =========================================================================
@@ -353,6 +374,7 @@ public sealed class GlFilmRenderer : IDisposable
         int uPbr      = GL.GetUniformLocation(_meshProgram, "uPbr");
         int uEmOver   = GL.GetUniformLocation(_meshProgram, "uEmissiveOverride");
         int uEmTint   = GL.GetUniformLocation(_meshProgram, "uEmissiveTint");
+        int uGlobSc   = GL.GetUniformLocation(_meshProgram, "uGlobalScales");
 
         GL.Uniform1(uTexLoc, 0);
 
@@ -363,6 +385,7 @@ public sealed class GlFilmRenderer : IDisposable
             if (!_gpuAssets.TryGetValue(call.AssetId, out var asset)) continue;
             float[] mArr = call.ModelMatrix.ToColumnMajorFloatArray();
             GL.UniformMatrix4(uModelLoc, 1, false, mArr);
+            GL.Uniform2(uGlobSc, call.GlobalEmissiveScale, call.GlobalAlbedoScale);
             foreach (var batch in asset.Opaque)
                 DrawGpuBatch(batch, call.MaterialOverrides, uHasTex, uTile, uColor, uPbr, uEmOver, uEmTint);
         }
@@ -374,6 +397,7 @@ public sealed class GlFilmRenderer : IDisposable
             if (!_gpuAssets.TryGetValue(call.AssetId, out var asset) || asset.Transparent.Count == 0) continue;
             float[] mArr = call.ModelMatrix.ToColumnMajorFloatArray();
             GL.UniformMatrix4(uModelLoc, 1, false, mArr);
+            GL.Uniform2(uGlobSc, call.GlobalEmissiveScale, call.GlobalAlbedoScale);
             foreach (var batch in asset.Transparent)
                 DrawGpuBatch(batch, call.MaterialOverrides, uHasTex, uTile, uColor, uPbr, uEmOver, uEmTint);
         }
@@ -397,17 +421,102 @@ public sealed class GlFilmRenderer : IDisposable
 
         if (overrides is not null && overrides.TryGetValue(batch.Material.Name, out var ov))
         {
-            GL.Uniform2(uEmOver, ov.EmissiveMultiplier, ov.AdditiveEmissive);
+            GL.Uniform3(uEmOver, ov.EmissiveMultiplier, ov.AdditiveEmissive, ov.AlbedoScale);
             GL.Uniform4(uEmTint, ov.TintR, ov.TintG, ov.TintB, ov.TintBlend);
         }
         else
         {
-            GL.Uniform2(uEmOver, 1f, 0f);
+            GL.Uniform3(uEmOver, 1f, 0f, 1f);
             GL.Uniform4(uEmTint, 1f, 1f, 1f, 0f);
         }
 
         GL.BindVertexArray(batch.Vao);
         GL.DrawArrays(PrimitiveType.Triangles, 0, batch.VertexCount);
+    }
+
+    private void DrawDecals(FilmFrameState frame, float[] vpArr)
+    {
+        if (frame.Decals.Count == 0) return;
+
+        GL.Enable(EnableCap.PolygonOffsetFill);
+        GL.PolygonOffset(-2.0f, -2.0f);
+        GL.DepthMask(false);
+        GL.Enable(EnableCap.Blend);
+        GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
+
+        GL.UseProgram(_decalProgram);
+        GL.UniformMatrix4(GL.GetUniformLocation(_decalProgram, "uVP"), 1, false, vpArr);
+        GL.Uniform1(GL.GetUniformLocation(_decalProgram, "uTex"), 0);
+        int uOpHeat = GL.GetUniformLocation(_decalProgram, "uOpacityHeat");
+
+        GL.BindVertexArray(_decalVao);
+        GL.BindBuffer(BufferTarget.ArrayBuffer, _decalVbo);
+
+        float[] quad = new float[6 * 8];
+        foreach (var d in frame.Decals)
+        {
+            int tex = _textures.GetOrLoadTexture(d.TexturePath, _assetBaseDir);
+            GL.ActiveTexture(TextureUnit.Texture0);
+            GL.BindTexture(TextureTarget.Texture2D, tex);
+            GL.Uniform2(uOpHeat, d.Opacity, d.HeatGlow01);
+
+            Vec3 hw = d.Right * (d.Width * 0.5);
+            Vec3 hh = d.Up * (d.Height * 0.5);
+            Vec3 p0 = d.Center - hw - hh;
+            Vec3 p1 = d.Center + hw - hh;
+            Vec3 p2 = d.Center + hw + hh;
+            Vec3 p3 = d.Center - hw + hh;
+
+            WriteDecalVert(quad, 0, p0, d.Normal, 0f, 0f);
+            WriteDecalVert(quad, 1, p1, d.Normal, 1f, 0f);
+            WriteDecalVert(quad, 2, p2, d.Normal, 1f, 1f);
+            WriteDecalVert(quad, 3, p0, d.Normal, 0f, 0f);
+            WriteDecalVert(quad, 4, p2, d.Normal, 1f, 1f);
+            WriteDecalVert(quad, 5, p3, d.Normal, 0f, 1f);
+
+            GL.BufferData(BufferTarget.ArrayBuffer, quad.Length * sizeof(float), quad, BufferUsageHint.StreamDraw);
+            GL.DrawArrays(PrimitiveType.Triangles, 0, 6);
+        }
+
+        GL.DepthMask(true);
+        GL.Disable(EnableCap.PolygonOffsetFill);
+    }
+
+    private static void WriteDecalVert(float[] buf, int idx, Vec3 p, Vec3 n, float u, float v)
+    {
+        int o = idx * 8;
+        buf[o] = (float)p.X; buf[o + 1] = (float)p.Y; buf[o + 2] = (float)p.Z;
+        buf[o + 3] = (float)n.X; buf[o + 4] = (float)n.Y; buf[o + 5] = (float)n.Z;
+        buf[o + 6] = u; buf[o + 7] = v;
+    }
+
+    private void DrawAlphaBlendedSmoke(FilmFrameState frame, float[] vpArr, Vec3 camEye, Vec3 camRight, Vec3 camUp)
+    {
+        // Collect & sort back-to-front all alpha-blended billowing dark smoke & misty atmosphere particles!
+        var smoke = new List<(double DistSq, VfxParticle P)>();
+        foreach (var p in frame.Particles)
+        {
+            if (p.IsAlphaBlended)
+                smoke.Add(((p.Position - camEye).LengthSquared, p));
+        }
+        if (smoke.Count == 0) return;
+        smoke.Sort((a, b) => b.DistSq.CompareTo(a.DistSq));
+
+        _vfxVerts.Clear();
+        foreach (var (_, p) in smoke)
+            EmitParticleBillboard(p, camEye, camRight, camUp, mode: 2f);
+
+        GL.DepthMask(false);
+        GL.Enable(EnableCap.Blend);
+        GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
+        GL.UseProgram(_vfxQuadProgram);
+        GL.UniformMatrix4(GL.GetUniformLocation(_vfxQuadProgram, "uVP"), 1, false, vpArr);
+        GL.BindVertexArray(_vfxVao);
+        GL.BindBuffer(BufferTarget.ArrayBuffer, _vfxVbo);
+        float[] arr = _vfxVerts.ToArray();
+        GL.BufferData(BufferTarget.ArrayBuffer, arr.Length * sizeof(float), arr, BufferUsageHint.StreamDraw);
+        GL.DrawArrays(PrimitiveType.Triangles, 0, arr.Length / 11);
+        GL.DepthMask(true);
     }
 
     private void DrawVolumetricVfx(FilmFrameState frame, float[] vpArr, Vec3 camEye, Vec3 camRight, Vec3 camUp)
@@ -489,33 +598,11 @@ public sealed class GlFilmRenderer : IDisposable
             }
         }
 
-        // 4. Soft Additive Glowing Particles (with velocity motion-streaking!) — Mode 0
+        // 4. Soft Additive Glowing Particles (skip alpha-blended smoke which rendered in DrawAlphaBlendedSmoke!) — Mode 0
         foreach (var p in frame.Particles)
         {
-            float half = p.Size * 0.5f;
-            Vec3 axisRight = camRight * half;
-            Vec3 axisUp = camUp * half;
-
-            if (p.StretchFactor > 0.01f && p.Velocity.LengthSquared > 4.0)
-            {
-                Vec3 toCam = (camEye - p.Position).Normalized();
-                Vec3 vProj = p.Velocity - toCam * Vec3.Dot(p.Velocity, toCam);
-                double vLen = vProj.Length;
-                if (vLen > 1.0)
-                {
-                    Vec3 streakDir = vProj / vLen;
-                    Vec3 perpDir = Vec3.Cross(toCam, streakDir).Normalized();
-                    double stretchLen = half + System.Math.Min(p.Size * 3.8, vLen * p.StretchFactor * 0.045);
-                    axisUp = streakDir * stretchLen;
-                    axisRight = perpDir * half;
-                }
-            }
-
-            Vec3 p0 = p.Position - axisRight - axisUp;
-            Vec3 p1 = p.Position + axisRight - axisUp;
-            Vec3 p2 = p.Position + axisRight + axisUp;
-            Vec3 p3 = p.Position - axisRight + axisUp;
-            EmitVfxQuad(p0, p1, p2, p3, p.R, p.G, p.B, p.Alpha, mode: 0f, coreWhite: p.CoreWhite);
+            if (p.IsAlphaBlended) continue;
+            EmitParticleBillboard(p, camEye, camRight, camUp, mode: 0f);
         }
 
         if (_vfxVerts.Count == 0) return;
@@ -534,6 +621,34 @@ public sealed class GlFilmRenderer : IDisposable
 
         GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
         GL.DepthMask(true);
+    }
+
+    private void EmitParticleBillboard(VfxParticle p, Vec3 camEye, Vec3 camRight, Vec3 camUp, float mode)
+    {
+        float half = p.Size * 0.5f;
+        Vec3 axisRight = camRight * half;
+        Vec3 axisUp = camUp * half;
+
+        if (p.StretchFactor > 0.01f && p.Velocity.LengthSquared > 4.0)
+        {
+            Vec3 toCam = (camEye - p.Position).Normalized();
+            Vec3 vProj = p.Velocity - toCam * Vec3.Dot(p.Velocity, toCam);
+            double vLen = vProj.Length;
+            if (vLen > 1.0)
+            {
+                Vec3 streakDir = vProj / vLen;
+                Vec3 perpDir = Vec3.Cross(toCam, streakDir).Normalized();
+                double stretchLen = half + System.Math.Min(p.Size * 3.8, vLen * p.StretchFactor * 0.045);
+                axisUp = streakDir * stretchLen;
+                axisRight = perpDir * half;
+            }
+        }
+
+        Vec3 p0 = p.Position - axisRight - axisUp;
+        Vec3 p1 = p.Position + axisRight - axisUp;
+        Vec3 p2 = p.Position + axisRight + axisUp;
+        Vec3 p3 = p.Position - axisRight + axisUp;
+        EmitVfxQuad(p0, p1, p2, p3, p.R, p.G, p.B, p.Alpha, mode: mode, coreWhite: p.CoreWhite);
     }
 
     private void EmitVfxQuad(Vec3 p0, Vec3 p1, Vec3 p2, Vec3 p3, float r, float g, float b, float a, float mode, float coreWhite)
@@ -678,9 +793,12 @@ public sealed class GlFilmRenderer : IDisposable
         if (!_initialized) return;
         GL.DeleteBuffer(_vfxVbo);
         GL.DeleteVertexArray(_vfxVao);
+        GL.DeleteBuffer(_decalVbo);
+        GL.DeleteVertexArray(_decalVao);
         GL.DeleteVertexArray(_fullscreenVao);
         GL.DeleteProgram(_skyProgram);
         GL.DeleteProgram(_meshProgram);
+        GL.DeleteProgram(_decalProgram);
         GL.DeleteProgram(_vfxQuadProgram);
         GL.DeleteProgram(_brightProgram);
         GL.DeleteProgram(_blurProgram);
@@ -824,8 +942,9 @@ public sealed class GlFilmRenderer : IDisposable
         uniform sampler2D uTex;
         uniform int uHasTex;
         uniform vec2 uTile;
-        uniform vec2 uEmissiveOverride; // x = multiplier, y = additive emissive
+        uniform vec3 uEmissiveOverride; // x = multiplier, y = additive emissive, z = per-mat albedo scale
         uniform vec4 uEmissiveTint;     // rgb = tint color, a = blend factor
+        uniform vec2 uGlobalScales;     // x = global emissive scale, y = global albedo scale
 
         uniform int uLightCount;
         uniform vec4 uLightPosRange[4];
@@ -867,11 +986,11 @@ public sealed class GlFilmRenderer : IDisposable
             vec3 V = normalize(uEye - vWorldPos);
 
             vec4 texSample = (uHasTex == 1) ? texture(uTex, vUv * uTile) : vec4(1.0);
-            vec3 baseColor = (uHasTex == 1) ? texSample.rgb : uColor.rgb;
+            vec3 baseColor = ((uHasTex == 1) ? texSample.rgb : uColor.rgb) * (uEmissiveOverride.z * uGlobalScales.y);
             float alpha = uColor.a * ((uHasTex == 1) ? texSample.a : 1.0);
             float rough = clamp(uPbr.x, 0.06, 0.98);
             float metal = clamp(uPbr.y, 0.0, 1.0);
-            float emissive = uPbr.z * uEmissiveOverride.x + uEmissiveOverride.y;
+            float emissive = (uPbr.z * uEmissiveOverride.x * uGlobalScales.x) + uEmissiveOverride.y;
 
             vec3 albedo = pow(baseColor, vec3(2.2));
             vec3 F0 = mix(vec3(0.04), albedo, metal);
@@ -916,6 +1035,49 @@ public sealed class GlFilmRenderer : IDisposable
         }
         """;
 
+    private const string DecalVertSrc = """
+        #version 330 core
+        layout(location = 0) in vec3 aPos;
+        layout(location = 1) in vec3 aNorm;
+        layout(location = 2) in vec2 aUv;
+
+        uniform mat4 uVP;
+        out vec3 vNormal;
+        out vec2 vUv;
+
+        void main() {
+            vNormal = aNorm;
+            vUv = aUv;
+            gl_Position = uVP * vec4(aPos, 1.0);
+        }
+        """;
+
+    private const string DecalFragSrc = """
+        #version 330 core
+        in vec3 vNormal;
+        in vec2 vUv;
+        out vec4 FragColor;
+
+        uniform sampler2D uTex;
+        uniform vec2 uOpacityHeat; // x = opacity, y = molten ember heat glow (0..1)
+
+        void main() {
+            vec4 s = texture(uTex, vUv);
+            float a = s.a * uOpacityHeat.x;
+            if (a < 0.02) discard;
+
+            // Detect hot orange/yellow molten ember pixels in the battle-damage sticker texture!
+            float hotMask = smoothstep(0.35, 0.78, s.r - s.b * 1.4);
+            vec3 N = normalize(vNormal);
+            float ndl = max(dot(N, normalize(vec3(0.65, 0.60, 0.45))), 0.12);
+
+            vec3 soot = pow(s.rgb, vec3(2.2)) * (0.28 + 0.85 * ndl);
+            vec3 molten = vec3(1.0, 0.44, 0.06) * (0.8 + 4.8 * uOpacityHeat.y);
+            vec3 rgb = mix(soot, molten, hotMask * clamp(uOpacityHeat.y * 1.25, 0.0, 1.0));
+            FragColor = vec4(rgb, a);
+        }
+        """;
+
     private const string VfxVertSrc = """
         #version 330 core
         layout(location = 0) in vec3 aPos;
@@ -947,7 +1109,14 @@ public sealed class GlFilmRenderer : IDisposable
             float mode = vModeCore.x;
             float coreWhite = vModeCore.y;
 
-            if (mode < 0.5) {
+            if (mode > 1.5) {
+                // Mode 2: Alpha-blended soft billowing dark smoke & vacuum atmosphere vapor cloud!
+                vec2 p = vUv * 2.0 - 1.0;
+                float r2 = dot(p, p);
+                if (r2 > 1.0) discard;
+                float cloud = pow(1.0 - r2, 1.65);
+                FragColor = vec4(vCol.rgb, vCol.a * cloud);
+            } else if (mode < 0.5) {
                 // Mode 0: Soft glowing volumetric particle orb / stretched plasma spark!
                 vec2 p = vUv * 2.0 - 1.0;
                 float r2 = dot(p, p);

@@ -131,10 +131,11 @@ public partial class MainWindow : Window
                 int width = (movieIdx + 4 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 4], CultureInfo.InvariantCulture, out int wv)) ? wv : 1280;
                 int height = (movieIdx + 5 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 5], CultureInfo.InvariantCulture, out int hv)) ? hv : 720;
                 int fps = (movieIdx + 6 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 6], CultureInfo.InvariantCulture, out int fv)) ? fv : 30;
-                string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7])) ? cmdArgs[movieIdx + 7] : null;
+                string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7]) && cmdArgs[movieIdx + 7] != "-") ? cmdArgs[movieIdx + 7] : null;
+                string scenarioId = (movieIdx + 8 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 8])) ? cmdArgs[movieIdx + 8] : "avenger_showcase";
 
                 string modelDir = FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
-                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir);
+                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId);
                 var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
                 studio.ShowDialog();
                 Dispatcher.BeginInvoke(Close);

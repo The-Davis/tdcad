@@ -85,12 +85,57 @@ public sealed class ActiveMissileState
 }
 
 /// <summary>
+/// Per-section structural damage, power-down, and detachment state for an Avenger actor.
+/// Enables Power Loss, Hull Breaches, Engine Shear-Off, Bridge Decapitation, Magazine Cook-Off,
+/// Keel Snap-In-Half, and Full Reactor Breach with real separable 3D rigid assemblies.
+/// </summary>
+public sealed class AvengerDamageState
+{
+    public float PowerLevel01 { get; set; } = 1.0f;            // 1 = nominal, 0 = dead dark blackout (textures darken!)
+    public float HullCharred01 { get; set; } = 0.0f;           // 0 = clean armor, 1 = blackened scorched wreck
+    public float InternalOverload01 { get; set; } = 0.0f;      // 0..1 reactor breach orange-white core overpressure glow
+    public bool HullSnappedInHalf { get; set; }
+    public bool ShipShattered { get; set; }                    // True after full reactor detonation (hides intact halves if shattered)
+
+    // Independent world transforms for forward (Z >= SplitZ) & aft (Z < SplitZ) hull halves when snapped!
+    public Mat4 ForwardHalfTransform { get; set; } = Mat4.Identity;
+    public Mat4 AftHalfTransform { get; set; } = Mat4.Identity;
+
+    // Separable Command Bridge Citadel
+    public bool BridgeDetached { get; set; }
+    public bool BridgeVisible { get; set; } = true;
+    public Mat4 BridgeDetachedTransform { get; set; } = Mat4.Identity;
+    public float BridgePower01 { get; set; } = 1.0f;
+
+    // Separable Aft Engine Core + 6 individual Industrial Fusion Nacelles!
+    public bool EngineCoreDetached { get; set; }
+    public Mat4 EngineCoreDetachedTransform { get; set; } = Mat4.Identity;
+    public bool[] NacelleDetached { get; } = new bool[6];
+    public bool[] NacelleVisible { get; } = [true, true, true, true, true, true];
+    public float[] NacelleGlow01 { get; } = [1f, 1f, 1f, 1f, 1f, 1f];
+    public Mat4[] NacelleDetachedTransform { get; } = [Mat4.Identity, Mat4.Identity, Mat4.Identity, Mat4.Identity, Mat4.Identity, Mat4.Identity];
+
+    // Separable Hellgun turrets (3x) & blown-off dorsal VLS doors (5x)
+    public bool[] HellgunDetached { get; } = new bool[3];
+    public Mat4[] HellgunDetachedTransform { get; } = [Mat4.Identity, Mat4.Identity, Mat4.Identity];
+    public bool[] DorsalVlsDoorBlownOff { get; } = new bool[5];
+    public bool[] LateralSalvoDoorBlownOff { get; } = new bool[2];
+}
+
+/// <summary>
 /// Hardpoint geometry & modular mesh loader for the modernized Avenger Class Battlecruiser.
-/// Loads all static & articulated sub-assemblies ONCE so hundreds of frames render smoothly.
+/// Loads all static, articulated, and fracture-separable sub-assemblies ONCE so hundreds of frames render smoothly.
 /// </summary>
 public static class AvengerShipRig
 {
     public const string AssetStaticHull      = "avenger_static_hull";
+    public const string AssetHullFwdHalf     = "avenger_hull_fwd_half";
+    public const string AssetHullAftHalf     = "avenger_hull_aft_half";
+    public const string AssetBridgeCitadel   = "avenger_bridge_citadel";
+    public const string AssetEngineCore      = "avenger_engine_core";
+    public const string AssetEngineNacelle   = "avenger_engine_nacelle";
+    public const string AssetDebrisArmorSlab = "avenger_debris_armor_slab";
+    public const string AssetDebrisGirder    = "avenger_debris_girder";
     public const string AssetHellgunTurret   = "avenger_hellgun_turret";
     public const string AssetHellgunBarrels  = "avenger_hellgun_barrels";
     public const string AssetMissile         = "avenger_missile";
@@ -100,6 +145,25 @@ public static class AvengerShipRig
     public const string AssetVlsDoorStbd     = "avenger_vls_door_starboard";
     public const string AssetSalvoDoorUpper  = "avenger_salvo_door_upper";
     public const string AssetSalvoDoorLower  = "avenger_salvo_door_lower";
+
+    // Midship fracture plane (Z = +3.5m in ship-local space — clean waist between Dorsal Hellgun #1 and aft spine!)
+    public const double KeelSnapSplitZ = 3.5;
+
+    // 6 Individual Engine Nacelle mount centers in Avenger ship-local space!
+    public static readonly Vec3[] EngineNacelleShipPositions =
+    [
+        new(-9.0, -2.1, -53.0),
+        new(-3.0, -2.1, -53.0),
+        new( 3.0, -2.1, -53.0),
+        new( 9.0, -2.1, -53.0),
+        new(-3.0,  5.1, -53.0),
+        new( 3.0,  5.1, -53.0)
+    ];
+
+    // Battle-damage "sticker" decal texture relative paths
+    public const string DecalScorchBlast = "textures/damage_scorch_blast.png";
+    public const string DecalArmorBreach = "textures/damage_armor_breach.png";
+    public const string DecalSlashedBurn = "textures/damage_slashed_burn.png";
 
     // Upper/Lower hull mount offset inside Avenger_Modernized.tdcad
     public static readonly Vec3 HullMountOffset = new(0.0, -5.5, 9.1);
@@ -227,25 +291,232 @@ public static class AvengerShipRig
                 library.Assets[submodelAssetMap[smName]] = BuildIsolatedSubmodel(hullTopDoc, smName);
         }
 
-        // 3. Build unified static Avenger hull mesh:
-        //    Bridge + Engines + Lower Hull + 3x Hellgun Bases + Static Upper Hull (minus animated doors/PD/missiles!)
-        var staticHull = new BuiltScene();
-        MergeBuiltScene(staticHull, ParseAndBuild(Path.Combine(dir, AvengerBridgeBuilder.BridgeSubmodelFileName)),
-            Mat4.Translation(AvengerBridgeBuilder.DefaultMountPositionInAvenger));
-        MergeBuiltScene(staticHull, ParseAndBuild(Path.Combine(dir, AvengerEngineBuilder.EngineSubmodelFileName)),
-            Mat4.Translation(AvengerEngineBuilder.DefaultMountPositionInAvenger));
-        MergeBuiltScene(staticHull, ParseAndBuild(Path.Combine(dir, AvengerHullBottomBuilder.HullBottomSubmodelFileName)),
-            Mat4.Translation(AvengerHullBottomBuilder.DefaultMountPositionInAvenger));
-
+        // 3. Build unified static Avenger hull mesh AND separable fracture-ready assemblies!
+        var bridgeScene = ParseAndBuild(Path.Combine(dir, AvengerBridgeBuilder.BridgeSubmodelFileName));
+        var engineDocPath = Path.Combine(dir, AvengerEngineBuilder.EngineSubmodelFileName);
+        var engineDoc = TdcadParser.Parse(File.ReadAllText(engineDocPath), engineDocPath);
+        var engineFullScene = SceneBuilder.Build(engineDoc);
+        var engineCoreScene = SceneBuilder.Build(CreateFilteredDocument(engineDoc, ["#avenger_industrial_nacelle"]));
+        var singleNacelleScene = BuildIsolatedSubmodel(engineDoc, "avenger_industrial_nacelle", "avenger_engines");
+        var hullBottomScene = ParseAndBuild(Path.Combine(dir, AvengerHullBottomBuilder.HullBottomSubmodelFileName));
         var hgBase = ParseAndBuild(Path.Combine(dir, AvengerHellgunBuilder.BaseFileName));
+        var staticTopDoc = CreateFilteredHullTopDocument(hullTopDoc, dynamicSubmodels);
+        var staticTopScene = SceneBuilder.Build(staticTopDoc);
+
+        var staticHull = new BuiltScene();
+        MergeBuiltScene(staticHull, bridgeScene, Mat4.Translation(AvengerBridgeBuilder.DefaultMountPositionInAvenger));
+        MergeBuiltScene(staticHull, engineFullScene, Mat4.Translation(AvengerEngineBuilder.DefaultMountPositionInAvenger));
+        MergeBuiltScene(staticHull, hullBottomScene, Mat4.Translation(AvengerHullBottomBuilder.DefaultMountPositionInAvenger));
         foreach (var (_, basePos, _, rollDeg) in HellgunMounts)
             MergeBuiltScene(staticHull, hgBase, Mat4.FromTRS(basePos, new Vec3(0, 0, rollDeg), Vec3.One));
-
-        // Filter HullTop document to keep only static hull shell, VLS housings, PD bases, bow MAC lance, etc.
-        var staticTopDoc = CreateFilteredHullTopDocument(hullTopDoc, dynamicSubmodels);
-        MergeBuiltScene(staticHull, SceneBuilder.Build(staticTopDoc), Mat4.Translation(HullMountOffset));
-
+        MergeBuiltScene(staticHull, staticTopScene, Mat4.Translation(HullMountOffset));
         library.Assets[AssetStaticHull] = staticHull;
+
+        // 4. Separable Bridge, Engine Core, and Single Engine Nacelle assets!
+        library.Assets[AssetBridgeCitadel] = bridgeScene;
+        library.Assets[AssetEngineCore]    = engineCoreScene;
+        library.Assets[AssetEngineNacelle] = singleNacelleScene;
+
+        // 5. Separable Forward & Aft Hull Halves (exact plane-clipped at KeelSnapSplitZ + molten interior bulkhead caps!)
+        var coreHullOnly = new BuiltScene();
+        MergeBuiltScene(coreHullOnly, hullBottomScene, Mat4.Translation(AvengerHullBottomBuilder.DefaultMountPositionInAvenger));
+        MergeBuiltScene(coreHullOnly, staticTopScene, Mat4.Translation(HullMountOffset));
+        foreach (var (_, basePos, _, rollDeg) in HellgunMounts)
+            MergeBuiltScene(coreHullOnly, hgBase, Mat4.FromTRS(basePos, new Vec3(0, 0, rollDeg), Vec3.One));
+
+        SplitSceneAlongZ(coreHullOnly, KeelSnapSplitZ, out var fwdHalf, out var aftHalf);
+        AddFractureBulkheadCap(fwdHalf, KeelSnapSplitZ, faceAft: true);
+        AddFractureBulkheadCap(aftHalf, KeelSnapSplitZ, faceAft: false);
+        library.Assets[AssetHullFwdHalf] = fwdHalf;
+        library.Assets[AssetHullAftHalf] = aftHalf;
+
+        // 6. Procedural 3D Torn Armor Slab & Twisted Girder Debris chunks for breaches, keel snaps & reactor breach!
+        library.Assets[AssetDebrisArmorSlab] = BuildDebrisArmorSlabScene();
+        library.Assets[AssetDebrisGirder]    = BuildDebrisGirderScene();
+    }
+
+    /// <summary>
+    /// Emits all separable rigid &amp; articulated MeshDrawCalls for a damage/destruction-capable Avenger actor.
+    /// Supports real power-loss darkening, detachable nacelles, bridge decapitation, keel snap-in-half, and full breakup!
+    /// </summary>
+    public static void EmitFracturableActorDrawCalls(
+        AvengerActorState actor, AvengerDamageState dmg, List<MeshDrawCall> outCalls)
+    {
+        Mat4 fwdM = dmg.HullSnappedInHalf ? dmg.ForwardHalfTransform : actor.WorldTransform;
+        Mat4 aftM = dmg.HullSnappedInHalf ? dmg.AftHalfTransform     : actor.WorldTransform;
+
+        float pwr = System.Math.Clamp(dmg.PowerLevel01, 0f, 1f);
+        float albedoHull = 1.0f - dmg.HullCharred01 * 0.48f - (1.0f - pwr) * 0.24f;
+        float ovl = System.Math.Clamp(dmg.InternalOverload01, 0f, 1f);
+
+        // Materials whose underlying lit textures MUST go dark during Power Loss!
+        var powerMatOverrides = BuildPowerAndOverloadOverrides(actor, pwr, ovl, dmg.HullSnappedInHalf);
+
+        // 1. Forward & Aft Hull Halves (hidden only if shattered into pure cloud, though reactor breach keeps tumbling halves too!)
+        if (!dmg.ShipShattered)
+        {
+            outCalls.Add(new MeshDrawCall(AssetHullFwdHalf, fwdM, powerMatOverrides, GlobalEmissiveScale: pwr + ovl * 2.5f, GlobalAlbedoScale: albedoHull));
+            outCalls.Add(new MeshDrawCall(AssetHullAftHalf, aftM, powerMatOverrides, GlobalEmissiveScale: pwr + ovl * 2.5f, GlobalAlbedoScale: albedoHull));
+        }
+
+        // 2. Separable Command Bridge Citadel
+        if (dmg.BridgeVisible)
+        {
+            float bPwr = System.Math.Clamp(dmg.BridgePower01 * pwr, 0f, 1f);
+            Mat4 brM = dmg.BridgeDetached
+                ? dmg.BridgeDetachedTransform
+                : aftM * Mat4.Translation(AvengerBridgeBuilder.DefaultMountPositionInAvenger);
+            var brOverrides = BuildPowerAndOverloadOverrides(actor, bPwr, ovl, dmg.HullSnappedInHalf);
+            outCalls.Add(new MeshDrawCall(AssetBridgeCitadel, brM, brOverrides, GlobalEmissiveScale: bPwr + ovl * 2.0f, GlobalAlbedoScale: 1.0f - dmg.HullCharred01 * 0.45f - (1f - bPwr) * 0.25f));
+        }
+
+        // 3. Separable Aft Engine Core + 6 Individual Industrial Fusion Nacelles!
+        Mat4 engCoreM = dmg.EngineCoreDetached
+            ? dmg.EngineCoreDetachedTransform
+            : aftM * Mat4.Translation(AvengerEngineBuilder.DefaultMountPositionInAvenger);
+        outCalls.Add(new MeshDrawCall(AssetEngineCore, engCoreM, powerMatOverrides, GlobalEmissiveScale: pwr + ovl * 2.2f, GlobalAlbedoScale: albedoHull));
+
+        float pulseWave = 0.5f + 0.5f * MathF.Sin(actor.EnginePulsePhase);
+        for (int n = 0; n < 6; n++)
+        {
+            if (!dmg.NacelleVisible[n]) continue;
+            Mat4 nacM = dmg.NacelleDetached[n]
+                ? dmg.NacelleDetachedTransform[n]
+                : aftM * Mat4.Translation(EngineNacelleShipPositions[n]);
+
+            float nGlow = System.Math.Clamp(dmg.NacelleGlow01[n] * pwr, 0f, 1.5f);
+            float engInt = nGlow * (0.75f + actor.EngineThrottle01 * 0.9f + actor.EngineAccel01 * (1.8f + 1.35f * pulseWave));
+            var nacOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+            {
+                ["eng_plasma_tex"]  = new(engInt, nGlow * actor.EngineAccel01 * 2.0f + ovl * 4.5f, ovl > 0.2f ? 1.0f : 0.08f, ovl > 0.2f ? 0.55f : 0.44f, ovl > 0.2f ? 0.15f : 1.00f, 0.92f, AlbedoScale: 0.14f + 0.86f * System.Math.Min(1f, nGlow)),
+                ["eng_plasma_core"] = new(engInt * 1.15f, nGlow * actor.EngineAccel01 * 2.6f + ovl * 5.0f, ovl > 0.2f ? 1.0f : 0.12f, ovl > 0.2f ? 0.65f : 0.54f, ovl > 0.2f ? 0.18f : 1.00f, 0.95f, AlbedoScale: 0.12f + 0.88f * System.Math.Min(1f, nGlow)),
+                ["eng_bus_cyan"]    = new(nGlow * (0.8f + actor.EngineAccel01 * 1.6f), nGlow * actor.EngineAccel01 * 0.9f, 0.08f, 0.48f, 1.00f, 0.90f, AlbedoScale: 0.15f + 0.85f * System.Math.Min(1f, nGlow))
+            };
+            outCalls.Add(new MeshDrawCall(AssetEngineNacelle, nacM, nacOverrides, GlobalEmissiveScale: System.Math.Max(nGlow, ovl * 2.0f), GlobalAlbedoScale: albedoHull));
+        }
+
+        // 4. All 3 Articulated Hellguns (locked to Forward Half or Aft Half, or detached tumbling!)
+        for (int i = 0; i < 3; i++)
+        {
+            var (_, _, pivotPos, rollDeg) = HellgunMounts[i];
+            Mat4 hostM = pivotPos.Z >= KeelSnapSplitZ ? fwdM : aftM;
+            double yaw = actor.HellgunYawDeg[i];
+            double pitch = actor.HellgunPitchDeg[i];
+            float glow = actor.HellgunChargeGlow01[i] * pwr;
+            double recoil = actor.HellgunRecoilMeters[i];
+
+            Mat4 turretM = dmg.HellgunDetached[i]
+                ? dmg.HellgunDetachedTransform[i]
+                : hostM * Mat4.FromTRS(pivotPos, new Vec3(0, yaw, rollDeg), Vec3.One);
+            Mat4 barrelsM = dmg.HellgunDetached[i]
+                ? dmg.HellgunDetachedTransform[i] * Mat4.RotationX(pitch)
+                : hostM * Mat4.FromTRS(pivotPos, new Vec3(pitch, yaw, rollDeg), Vec3.One) * Mat4.Translation(new Vec3(0, 0, -recoil));
+
+            var hgOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+            {
+                ["hg_cyan_glow"]   = new(pwr * (1.0f + glow * 4.2f), glow * 3.0f, 0.08f, 0.46f, 1.00f, 0.90f, AlbedoScale: 0.05f + 0.95f * pwr),
+                ["hg_barrel_coil"] = new(pwr, glow * 1.80f, 0.08f, 0.48f, 1.00f, glow * 0.80f, AlbedoScale: 0.42f + 0.58f * pwr),
+                ["hg_cap_drum"]    = new(pwr * (1.0f + glow * 1.6f), glow * 0.9f, 0.10f, 0.50f, 1.00f, glow * 0.65f, AlbedoScale: 0.30f + 0.70f * pwr)
+            };
+            outCalls.Add(new MeshDrawCall(AssetHellgunTurret, turretM, hgOverrides, GlobalEmissiveScale: pwr, GlobalAlbedoScale: albedoHull));
+            outCalls.Add(new MeshDrawCall(AssetHellgunBarrels, barrelsM, hgOverrides, GlobalEmissiveScale: pwr, GlobalAlbedoScale: albedoHull));
+        }
+
+        // 5. All 18 Articulated PD Turrets (bound to Forward or Aft half!)
+        var pdOv = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["ht_lance_cyan"] = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: 0.05f + 0.95f * pwr)
+        };
+        for (int i = 0; i < 18; i++)
+        {
+            Vec3 pivot = PdMounts[i].ShipLocalPivot;
+            Mat4 hostM = pivot.Z >= KeelSnapSplitZ ? fwdM : aftM;
+            outCalls.Add(new MeshDrawCall(AssetPdTurretHead, hostM * Mat4.FromTRS(pivot, new Vec3(0, actor.PdYawDeg[i], 0), Vec3.One), pdOv, pwr, albedoHull));
+            outCalls.Add(new MeshDrawCall(AssetPdBarrels,    hostM * Mat4.FromTRS(pivot, new Vec3(actor.PdPitchDeg[i], actor.PdYawDeg[i], 0), Vec3.One), pdOv, pwr, albedoHull));
+        }
+
+        // 6. 5 Dorsal VLS Bays (bound to Forward or Aft half!)
+        int mSlot = 0;
+        for (int b = 0; b < 5; b++)
+        {
+            Vec3 bayShip = DorsalVlsLocalPositions[b] + HullMountOffset;
+            Mat4 hostM = bayShip.Z >= KeelSnapSplitZ ? fwdM : aftM;
+            double openDeg = System.Math.Clamp(actor.DorsalVlsDoorOpen01[b], 0.0, 1.0) * 108.0;
+
+            if (!dmg.DorsalVlsDoorBlownOff[b])
+            {
+                outCalls.Add(new MeshDrawCall(AssetVlsDoorPort, hostM * Mat4.FromTRS(bayShip + new Vec3( 2.20, 0.78, 0.0), new Vec3(0, 0, -openDeg), Vec3.One), null, pwr, albedoHull));
+                outCalls.Add(new MeshDrawCall(AssetVlsDoorStbd, hostM * Mat4.FromTRS(bayShip + new Vec3(-2.20, 0.78, 0.0), new Vec3(0, 0,  openDeg), Vec3.One), null, pwr, albedoHull));
+            }
+            for (int row = -1; row <= 1; row += 2)
+            {
+                double mx = row * 1.12;
+                for (int c = 0; c < 4; c++)
+                {
+                    if (actor.MissileStillStowed[mSlot])
+                    {
+                        double mz = -1.95 + c * 1.30;
+                        outCalls.Add(new MeshDrawCall(AssetMissile, hostM * Mat4.Translation(bayShip + new Vec3(mx, -1.13, mz)), null, pwr, albedoHull));
+                    }
+                    mSlot++;
+                }
+            }
+        }
+
+        // 7. 2 Lateral Salvo Bays (on Aft half, Z = +3.1)
+        for (int sIdx = 0; sIdx < 2; sIdx++)
+        {
+            var (side, localBay) = LateralSalvoMounts[sIdx];
+            Vec3 bayShip = localBay + HullMountOffset;
+            Mat4 hostM = bayShip.Z >= KeelSnapSplitZ ? fwdM : aftM;
+            double bayYaw = side > 0 ? 0.0 : 180.0;
+            double openDeg = System.Math.Clamp(actor.LateralSalvoDoorOpen01[sIdx], 0.0, 1.0) * 110.0;
+
+            if (!dmg.LateralSalvoDoorBlownOff[sIdx])
+            {
+                outCalls.Add(new MeshDrawCall(AssetSalvoDoorUpper, hostM * Mat4.FromTRS(bayShip + new Vec3(side * 1.16,  1.48, 0.0), new Vec3(0, bayYaw,  side * openDeg), Vec3.One), null, pwr, albedoHull));
+                outCalls.Add(new MeshDrawCall(AssetSalvoDoorLower, hostM * Mat4.FromTRS(bayShip + new Vec3(side * 1.16, -1.48, 0.0), new Vec3(0, bayYaw, -side * openDeg), Vec3.One), null, pwr, albedoHull));
+            }
+            for (int r = -1; r <= 1; r += 2)
+            {
+                double my = r * 0.72;
+                for (int c = 0; c < 5; c++)
+                {
+                    if (actor.MissileStillStowed[mSlot])
+                    {
+                        double mz = -2.9 + c * 1.45;
+                        outCalls.Add(new MeshDrawCall(AssetMissile, hostM * Mat4.FromTRS(bayShip + new Vec3(side * -0.77, my, mz), new Vec3(0, 0, side > 0 ? -90.0 : 90.0), Vec3.One), null, pwr, albedoHull));
+                    }
+                    mSlot++;
+                }
+            }
+        }
+    }
+
+    private static Dictionary<string, MaterialGlowOverride> BuildPowerAndOverloadOverrides(AvengerActorState actor, float pwr, float overload, bool hullSnapped)
+    {
+        float darkLitTex = 0.05f + 0.95f * pwr; // Underlying lit viewport/casemate/emitter textures go genuinely PITCH DARK at power=0!
+        var ov = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+        {
+            // Bridge viewports, radar displays, nav beacons
+            ["br_viewport_glow"] = new(pwr, overload * 3.5f, 1.0f, 0.50f, 0.12f, overload, AlbedoScale: darkLitTex),
+            ["br_radar_array"]   = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: 0.12f + 0.88f * pwr),
+            ["br_nav_port"]      = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: darkLitTex),
+            ["br_nav_stbd"]      = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: darkLitTex),
+            ["br_beacon_white"]  = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: darkLitTex),
+            // Upper & lower hull lit window belts, emitters, docking lights, spinal lance
+            ["ht_casemate_lit"]  = new(pwr, overload * 2.8f, 1.0f, 0.46f, 0.10f, overload, AlbedoScale: 0.22f + 0.78f * pwr),
+            ["ht_lance_cyan"]    = new(pwr * (1.0f + actor.SpinalMacCharge01 * 4.5f), overload * 4.0f, overload > 0.1f ? 1.0f : 0.55f, overload > 0.1f ? 0.52f : 0.90f, overload > 0.1f ? 0.14f : 1.00f, System.Math.Max(overload, actor.SpinalMacCharge01), AlbedoScale: darkLitTex),
+            ["hb_emitter_tex"]   = new(pwr, overload * 3.5f, 1.0f, 0.45f, 0.10f, overload, AlbedoScale: darkLitTex),
+            ["hb_nav_cyan"]      = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: darkLitTex),
+            ["hb_dock_amber"]    = new(pwr, 0f, 1f, 1f, 1f, 0f, AlbedoScale: darkLitTex),
+            // Aft reactor turbines & fracture molten edges (fracture edges stay invisible/dark until snapped!)
+            ["eng_reactor_hot"]  = new(pwr + overload * 4.5f, overload * 3.8f, 1.0f, 0.48f, 0.10f, overload, AlbedoScale: 0.08f + 0.92f * System.Math.Min(1f, pwr + overload)),
+            ["fx_molten_edge"]   = hullSnapped
+                ? new(1.0f, 2.8f + overload * 3.5f, 1.0f, 0.42f, 0.08f, 0.90f, AlbedoScale: 1.0f)
+                : new(0.0f, 0.0f, 1f, 1f, 1f, 0f, AlbedoScale: 0.10f)
+        };
+        return ov;
     }
 
     /// <summary>
@@ -433,6 +704,14 @@ public static class AvengerShipRig
 
     private static void EnsureModernizedSubmodelsExist(string modelDir)
     {
+        string texDir = Path.Combine(modelDir, "textures");
+        if (!File.Exists(Path.Combine(texDir, "damage_scorch_blast.png")) ||
+            !File.Exists(Path.Combine(texDir, "damage_armor_breach.png")) ||
+            !File.Exists(Path.Combine(texDir, "damage_slashed_burn.png")))
+        {
+            IndustrialTextureGenerator.GenerateBattleDamageDecalTextures(texDir);
+        }
+
         if (!File.Exists(Path.Combine(modelDir, AvengerEngineBuilder.EngineSubmodelFileName)))
             AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
         if (!File.Exists(Path.Combine(modelDir, AvengerHullBottomBuilder.HullBottomSubmodelFileName)))
@@ -451,14 +730,171 @@ public static class AvengerShipRig
         return SceneBuilder.Build(doc);
     }
 
-    private static BuiltScene BuildIsolatedSubmodel(TdcadDocument hostDoc, string submodelName)
+    private static BuiltScene BuildIsolatedSubmodel(TdcadDocument hostDoc, string submodelName, string layerName = "avenger_hull_top")
     {
         var miniDoc = new TdcadDocument { FilePath = hostDoc.FilePath };
         foreach (var kv in hostDoc.Materials) miniDoc.Materials[kv.Key] = kv.Value;
         foreach (var kv in hostDoc.Layers) miniDoc.Layers[kv.Key] = kv.Value;
         foreach (var kv in hostDoc.Submodels) miniDoc.Submodels[kv.Key] = kv.Value;
-        miniDoc.Lines.Add(new DocumentLine { LineNumber = 1, RawText = "", Element = new RefElement { Target = "#" + submodelName, Layer = "avenger_hull_top" } });
+        miniDoc.Lines.Add(new DocumentLine { LineNumber = 1, RawText = "", Element = new RefElement { Target = "#" + submodelName, Layer = layerName } });
         return SceneBuilder.Build(miniDoc);
+    }
+
+    private static TdcadDocument CreateFilteredDocument(TdcadDocument hostDoc, string[] skipRefTargets)
+    {
+        var skip = new HashSet<string>(skipRefTargets, StringComparer.OrdinalIgnoreCase);
+        var filtered = new TdcadDocument { FilePath = hostDoc.FilePath };
+        foreach (var kv in hostDoc.Materials) filtered.Materials[kv.Key] = kv.Value;
+        foreach (var kv in hostDoc.Layers) filtered.Layers[kv.Key] = kv.Value;
+        foreach (var kv in hostDoc.Submodels) filtered.Submodels[kv.Key] = kv.Value;
+        foreach (var line in hostDoc.Lines)
+        {
+            if (line.Element is RefElement r && skip.Contains(r.Target))
+                continue;
+            filtered.Lines.Add(line);
+        }
+        return filtered;
+    }
+
+    /// <summary>
+    /// Clips a BuiltScene cleanly along plane Z = splitZ into Forward (Z >= splitZ) and Aft (Z &lt;= splitZ) scenes!
+    /// Triangles straddling the plane are accurately clipped with interpolated UVs so zero holes appear.
+    /// </summary>
+    private static void SplitSceneAlongZ(BuiltScene src, double splitZ, out BuiltScene fwd, out BuiltScene aft)
+    {
+        fwd = new BuiltScene();
+        aft = new BuiltScene();
+        foreach (var kv in src.Materials)
+        {
+            fwd.Materials[kv.Key] = kv.Value;
+            aft.Materials[kv.Key] = kv.Value;
+        }
+
+        foreach (var tri in src.Triangles)
+        {
+            ClipTriAgainstZ(tri, splitZ, keepForward: true, fwd);
+            ClipTriAgainstZ(tri, splitZ, keepForward: false, aft);
+        }
+    }
+
+    private static void ClipTriAgainstZ(RenderTriangle tri, double splitZ, bool keepForward, BuiltScene dest)
+    {
+        var pts = new (Vec3 P, Vec2 Uv, double D)[]
+        {
+            (tri.P0, tri.Uv0, keepForward ? tri.P0.Z - splitZ : splitZ - tri.P0.Z),
+            (tri.P1, tri.Uv1, keepForward ? tri.P1.Z - splitZ : splitZ - tri.P1.Z),
+            (tri.P2, tri.Uv2, keepForward ? tri.P2.Z - splitZ : splitZ - tri.P2.Z)
+        };
+
+        var poly = new List<(Vec3 P, Vec2 Uv)>(4);
+        for (int i = 0; i < 3; i++)
+        {
+            var a = pts[i];
+            var b = pts[(i + 1) % 3];
+            bool aIn = a.D >= -1e-6;
+            bool bIn = b.D >= -1e-6;
+            if (aIn) poly.Add((a.P, a.Uv));
+            if (aIn != bIn)
+            {
+                double t = a.D / (a.D - b.D);
+                Vec3 ip = Vec3.Lerp(a.P, b.P, t);
+                Vec2 iuv = new(a.Uv.X + (b.Uv.X - a.Uv.X) * t, a.Uv.Y + (b.Uv.Y - a.Uv.Y) * t);
+                poly.Add((ip, iuv));
+            }
+        }
+
+        if (poly.Count < 3) return;
+        for (int i = 1; i < poly.Count - 1; i++)
+        {
+            dest.Triangles.Add(tri with
+            {
+                P0 = poly[0].P, Uv0 = poly[0].Uv,
+                P1 = poly[i].P, Uv1 = poly[i].Uv,
+                P2 = poly[i + 1].P, Uv2 = poly[i + 1].Uv
+            });
+        }
+    }
+
+    /// <summary>
+    /// Caps the broken midship fracture cross-section of each snapped hull half with recessed dark interior
+    /// bulkhead decks, torn structural girders, and a glowing molten sheared-steel outer rim!
+    /// </summary>
+    private static void AddFractureBulkheadCap(BuiltScene target, double splitZ, bool faceAft)
+    {
+        target.Materials["fx_interior_dark"] = new MaterialDef { Name = "fx_interior_dark", Color = new Color4(0.08f, 0.085f, 0.10f, 1f), Roughness = 0.78f, Metallic = 0.65f };
+        target.Materials["fx_molten_edge"]   = new MaterialDef { Name = "fx_molten_edge",   Color = new Color4(1.00f, 0.42f, 0.08f, 1f), Roughness = 0.25f, Metallic = 0.20f, Emissive = 3.2f };
+
+        double nSign = faceAft ? -1.0 : 1.0;
+        Vec3 norm = new(0, 0, nSign);
+        double zCap = splitZ + (faceAft ? 0.18 : -0.18); // Slightly recessed so zero Z-fighting when intact!
+
+        void EmitQuad(Vec3 a, Vec3 b, Vec3 c, Vec3 d, string mat)
+        {
+            if (faceAft)
+            {
+                target.Triangles.Add(new RenderTriangle(a, c, b, norm, default, default, default, mat, "fracture", 0, 1f, false));
+                target.Triangles.Add(new RenderTriangle(a, d, c, norm, default, default, default, mat, "fracture", 0, 1f, false));
+            }
+            else
+            {
+                target.Triangles.Add(new RenderTriangle(a, b, c, norm, default, default, default, mat, "fracture", 0, 1f, false));
+                target.Triangles.Add(new RenderTriangle(a, c, d, norm, default, default, default, mat, "fracture", 0, 1f, false));
+            }
+        }
+
+        // Main dark interior bulkhead cross-section inset cleanly inside midship hull (-5.1..+5.1 X, -7.8..+5.4 Y)
+        // so ZERO pixels poke through the outer hull skin before the keel snaps!
+        EmitQuad(new(-5.0, -7.6, zCap), new(5.0, -7.6, zCap), new(5.0, 5.2, zCap), new(-5.0, 5.2, zCap), "fx_interior_dark");
+        // Glowing molten sheared perimeter collar strips + twisted interior deck ribs!
+        double zHot = splitZ + (faceAft ? 0.10 : -0.10);
+        EmitQuad(new(-5.1,  4.5, zHot), new( 5.1,  4.5, zHot), new( 5.1,  5.4, zHot), new(-5.1,  5.4, zHot), "fx_molten_edge");
+        EmitQuad(new(-5.1, -7.8, zHot), new( 5.1, -7.8, zHot), new( 5.1, -6.9, zHot), new(-5.1, -6.9, zHot), "fx_molten_edge");
+        EmitQuad(new(-5.2, -7.6, zHot), new(-4.5, -7.6, zHot), new(-4.5,  5.2, zHot), new(-5.2,  5.2, zHot), "fx_molten_edge");
+        EmitQuad(new( 4.5, -7.6, zHot), new( 5.2, -7.6, zHot), new( 5.2,  5.2, zHot), new( 4.5,  5.2, zHot), "fx_molten_edge");
+        // Protruding snapped longitudinal interior keel beams sticking out across the break!
+        double zStub = splitZ + (faceAft ? -1.4 : 1.4);
+        foreach (double gx in new[] { -3.2, 0.0, 3.2 })
+        {
+            foreach (double gy in new[] { -5.2, -1.2, 2.8 })
+            {
+                var box = new TdcadDocument();
+                box.Materials["fx_interior_dark"] = target.Materials["fx_interior_dark"];
+                box.Lines.Add(new DocumentLine
+                {
+                    LineNumber = 1,
+                    Element = new BoxElement
+                    {
+                        Material = "fx_interior_dark",
+                        Layer = "fracture",
+                        Position = new Vec3(gx, gy, (zCap + zStub) * 0.5),
+                        Size = new Vec3(0.55, 0.55, System.Math.Abs(zStub - zCap))
+                    }
+                });
+                MergeBuiltScene(target, SceneBuilder.Build(box), Mat4.Identity);
+            }
+        }
+    }
+
+    private static BuiltScene BuildDebrisArmorSlabScene()
+    {
+        var doc = new TdcadDocument();
+        doc.Materials["deb_armor"] = new MaterialDef { Name = "deb_armor", Color = new Color4(0.58f, 0.62f, 0.56f, 1f), Roughness = 0.55f, Metallic = 0.65f, TexturePath = "textures/hull_top_armor_sage.png", Tile = new Vec2(1, 1) };
+        doc.Materials["deb_char"]  = new MaterialDef { Name = "deb_char",  Color = new Color4(0.14f, 0.14f, 0.15f, 1f), Roughness = 0.72f, Metallic = 0.70f };
+        doc.Materials["fx_molten_edge"] = new MaterialDef { Name = "fx_molten_edge", Color = new Color4(1.0f, 0.42f, 0.08f, 1f), Roughness = 0.25f, Metallic = 0.20f, Emissive = 2.6f };
+        doc.Lines.Add(new DocumentLine { LineNumber = 1, Element = new BoxElement { Material = "deb_armor", Position = Vec3.Zero, Size = new Vec3(4.6, 0.55, 6.2) } });
+        doc.Lines.Add(new DocumentLine { LineNumber = 2, Element = new BoxElement { Material = "deb_char",  Position = new Vec3(0.4, -0.35, 0.2), Size = new Vec3(3.8, 0.35, 5.2) } });
+        doc.Lines.Add(new DocumentLine { LineNumber = 3, Element = new BoxElement { Material = "fx_molten_edge", Position = new Vec3(-2.35, 0, 0), Size = new Vec3(0.28, 0.58, 5.8) } });
+        return SceneBuilder.Build(doc);
+    }
+
+    private static BuiltScene BuildDebrisGirderScene()
+    {
+        var doc = new TdcadDocument();
+        doc.Materials["deb_steel"] = new MaterialDef { Name = "deb_steel", Color = new Color4(0.22f, 0.24f, 0.28f, 1f), Roughness = 0.58f, Metallic = 0.82f };
+        doc.Lines.Add(new DocumentLine { LineNumber = 1, Element = new BoxElement { Material = "deb_steel", Position = Vec3.Zero, Size = new Vec3(0.65, 0.65, 9.5) } });
+        doc.Lines.Add(new DocumentLine { LineNumber = 2, Element = new BoxElement { Material = "deb_steel", Position = new Vec3(0, 0, -2.5), Size = new Vec3(2.8, 0.45, 0.55) } });
+        doc.Lines.Add(new DocumentLine { LineNumber = 3, Element = new BoxElement { Material = "deb_steel", Position = new Vec3(0, 0,  2.5), Size = new Vec3(2.2, 0.45, 0.55) } });
+        return SceneBuilder.Build(doc);
     }
 
     private static TdcadDocument CreateFilteredHullTopDocument(TdcadDocument hostDoc, string[] dynamicSubmodels)

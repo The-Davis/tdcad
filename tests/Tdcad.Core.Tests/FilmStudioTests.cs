@@ -1,4 +1,5 @@
 using Tdcad.Core.FilmStudio;
+using Tdcad.Core.Interop.LDraw;
 
 namespace Tdcad.Core.Tests;
 
@@ -129,5 +130,85 @@ public sealed class FilmStudioTests
         // Custom known-length helper
         double customScale = ScaleConversionRules.ComputeLduToMetersForKnownLength(856.0, 16.5);
         Assert.Equal(16.5, 856.0 * customScale, 6);
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesThreeValidBattleDamageDecalPngs()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_dmg_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateBattleDamageDecalTextures(tempDir);
+            string[] expected = ["damage_scorch_blast.png", "damage_armor_breach.png", "damage_slashed_burn.png"];
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string f in expected)
+            {
+                string path = Path.Combine(tempDir, f);
+                Assert.True(File.Exists(path), $"Expected damage decal {f}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 4096, $"Decal {f} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerDestructionSuite_AllNineModesProduceValidFractureDecalsSmokeAndAudio()
+    {
+        string? modelDir = FindAvengerModelDir();
+        if (modelDir is null) return;
+
+        var assets = new FilmAssetLibrary(modelDir);
+        AvengerShipRig.LoadAssets(assets);
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetHullFwdHalf));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetHullAftHalf));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetBridgeCitadel));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetEngineNacelle));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetDebrisArmorSlab));
+
+        string[] destructionIds =
+        [
+            "avenger_power_loss",
+            "avenger_battle_damage",
+            "avenger_hull_breach",
+            "avenger_engines_sheared",
+            "avenger_bridge_decapitation",
+            "avenger_magazine_cookoff",
+            "avenger_keel_snap",
+            "avenger_reactor_breach",
+            "avenger_destruction_reel"
+        ];
+
+        foreach (string id in destructionIds)
+        {
+            var cfg = new FilmProjectConfig { ScenarioId = id, DurationSeconds = 6.0, Fps = 15, Seed = 77, ModelBaseDirectory = modelDir };
+            var dir = FilmStudioRegistry.CreateDirector(cfg, assets);
+            Assert.Equal(90, dir.Frames.Count);
+            Assert.NotEmpty(dir.AudioEvents);
+
+            // Verify every mode synthesizes valid non-silent stereo audio
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(6.0, dir.AudioTelemetry, dir.AudioEvents, 77);
+            Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 5_000, $"Mode {id} produced quiet/empty audio");
+        }
+
+        // Spot-check key signature features:
+        // 1. Power loss darkens global emissive & albedo to blackout
+        var pwrDir = FilmStudioRegistry.CreateDirector(new FilmProjectConfig { ScenarioId = "avenger_power_loss", DurationSeconds = 6.0, Fps = 15, Seed = 77, ModelBaseDirectory = modelDir }, assets);
+        Assert.True(pwrDir.Frames[0].Meshes[0].GlobalEmissiveScale > 0.9f);
+        Assert.True(pwrDir.Frames[^1].Meshes[0].GlobalEmissiveScale < 0.05f);
+        Assert.True(pwrDir.Frames[^1].Meshes[0].GlobalAlbedoScale < 0.85f);
+        Assert.Contains(pwrDir.AudioEvents, e => e.Kind == FilmAudioEventKind.PowerDownSpool);
+
+        // 2. Full destruction reel emits decals, alpha-blended smoke, keel snap, and reactor breach detonation!
+        var reelDir = FilmStudioRegistry.CreateDirector(new FilmProjectConfig { ScenarioId = "avenger_destruction_reel", DurationSeconds = 8.0, Fps = 15, Seed = 77, ModelBaseDirectory = modelDir }, assets);
+        Assert.Contains(reelDir.Frames, f => f.Decals.Count >= 3);
+        Assert.Contains(reelDir.Frames, f => f.Particles.Any(p => p.IsAlphaBlended));
+        Assert.Contains(reelDir.AudioEvents, e => e.Kind == FilmAudioEventKind.MetalShearSnap);
+        Assert.Contains(reelDir.AudioEvents, e => e.Kind == FilmAudioEventKind.HullBreachDecompression);
+        Assert.Contains(reelDir.AudioEvents, e => e.Kind == FilmAudioEventKind.ReactorBreachDetonation);
     }
 }

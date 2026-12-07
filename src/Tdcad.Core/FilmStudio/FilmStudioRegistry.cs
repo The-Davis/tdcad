@@ -1,29 +1,98 @@
 namespace Tdcad.Core.FilmStudio;
 
 /// <summary>
-/// Central registry of Film Studio scenarios.
-/// Adding new modernized ships or full multi-ship fleet battle scripts is as simple as
-/// registering a new ScenarioInfo + IFilmDirector factory here!
+/// Central registry of Film Studio scenarios — includes the primary Weapons &amp; Maneuver Showcase
+/// plus the complete suite of 9 procedural Disabling &amp; Destruction animation prefixes!
+/// Adding future ships or multi-ship fleet battles simply registers new entries here.
 /// </summary>
 public static class FilmStudioRegistry
 {
+    public static readonly FilmScenarioInfo PowerLossScenario = new(
+        "avenger_power_loss",
+        "Avenger [Disable] — Total Power Loss & Darkening Blackout",
+        "Cascading brownouts extinguish engines, viewports, casemates, and darken all underlying textures as the dead ship drifts.",
+        10.0);
+
+    public static readonly FilmScenarioInfo BattleDamageScenario = new(
+        "avenger_battle_damage",
+        "Avenger [Damage] — Battle Damage Decals, Fires & Dark Smoke",
+        "Enemy barrage stamps scorch, breach, and slash decals across the armor with pouring black smoke, deck fires, and sparks.",
+        12.0);
+
+    public static readonly FilmScenarioInfo HullBreachScenario = new(
+        "avenger_hull_breach",
+        "Avenger [Damage] — Hull Breach, Atmosphere & Fire Venting",
+        "Armor sections blow open with tumbling hull plates, violent white-blue atmosphere decompression plumes, and brief flame jets.",
+        10.0);
+
+    public static readonly FilmScenarioInfo EnginesShearedScenario = new(
+        "avenger_engines_sheared",
+        "Avenger [Disable] — Engine Nacelles Sheared Off",
+        "Aft hits rip individual fusion nacelles clean off the engineering bulkhead, tumbling away venting plasma & fire.",
+        11.0);
+
+    public static readonly FilmScenarioInfo BridgeDecapitationScenario = new(
+        "avenger_bridge_decapitation",
+        "Avenger [Disable] — Command Bridge Decapitation",
+        "Heavy strike shears the flagship bridge citadel off its plinth, plunging the headless battlecruiser into immediate blackout.",
+        10.0);
+
+    public static readonly FilmScenarioInfo MagazineCookOffScenario = new(
+        "avenger_magazine_cookoff",
+        "Avenger [Destroy] — VLS Missile Magazine Cook-Off",
+        "Blast doors blow off as burning magazines misfire wild spiraling orange missiles amidst chained dorsal explosions.",
+        11.0);
+
+    public static readonly FilmScenarioInfo KeelSnapScenario = new(
+        "avenger_keel_snap",
+        "Avenger [Destroy] — Keel-Breaker: Hull Snaps in Half",
+        "Devastating midship siege beam slices the battlecruiser cleanly in two; forward & aft halves drift apart with molten broken bulkheads.",
+        12.0);
+
+    public static readonly FilmScenarioInfo ReactorBreachScenario = new(
+        "avenger_reactor_breach",
+        "Avenger [Destroy] — Catastrophic Core Reactor Breach",
+        "Internal fusion containment collapse triggers a colossal thermonuclear detonation shattering the entire Avenger into tumbling chunks.",
+        12.0);
+
+    public static readonly FilmScenarioInfo FullDestructionReelScenario = new(
+        "avenger_destruction_reel",
+        "Avenger [Full Suite] — Progressive Battle Damage to Reactor Breach",
+        "Complete cinematic escalation: battle-damage stickers & fires → hull breach venting → engines sheared → keel snap-in-half → reactor breach!",
+        15.0);
+
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
-        AvengerShowcaseDirector.ScenarioMetadata
+        AvengerShowcaseDirector.ScenarioMetadata,
+        FullDestructionReelScenario,
+        PowerLossScenario,
+        BattleDamageScenario,
+        HullBreachScenario,
+        EnginesShearedScenario,
+        BridgeDecapitationScenario,
+        MagazineCookOffScenario,
+        KeelSnapScenario,
+        ReactorBreachScenario
     ];
 
     public static IFilmDirector CreateDirector(FilmProjectConfig config, FilmAssetLibrary? cachedAssets = null)
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
-            "avenger_showcase" => new AvengerShowcaseDirector(config, cachedAssets),
-            _ => new AvengerShowcaseDirector(config, cachedAssets)
+            "avenger_showcase"            => new AvengerShowcaseDirector(config, cachedAssets),
+            "avenger_power_loss"          => new AvengerDestructionDirector(config, ShipDestructionMode.PowerLoss, PowerLossScenario, cachedAssets),
+            "avenger_battle_damage"       => new AvengerDestructionDirector(config, ShipDestructionMode.BattleDamageAndFire, BattleDamageScenario, cachedAssets),
+            "avenger_hull_breach"         => new AvengerDestructionDirector(config, ShipDestructionMode.HullBreachVenting, HullBreachScenario, cachedAssets),
+            "avenger_engines_sheared"     => new AvengerDestructionDirector(config, ShipDestructionMode.EnginesShearedOff, EnginesShearedScenario, cachedAssets),
+            "avenger_bridge_decapitation" => new AvengerDestructionDirector(config, ShipDestructionMode.BridgeDecapitation, BridgeDecapitationScenario, cachedAssets),
+            "avenger_magazine_cookoff"    => new AvengerDestructionDirector(config, ShipDestructionMode.MagazineCookOff, MagazineCookOffScenario, cachedAssets),
+            "avenger_keel_snap"           => new AvengerDestructionDirector(config, ShipDestructionMode.KeelSnapInHalf, KeelSnapScenario, cachedAssets),
+            "avenger_reactor_breach"      => new AvengerDestructionDirector(config, ShipDestructionMode.ReactorBreach, ReactorBreachScenario, cachedAssets),
+            "avenger_destruction_reel"    => new AvengerDestructionDirector(config, ShipDestructionMode.FullDestructionReel, FullDestructionReelScenario, cachedAssets),
+            _                             => new AvengerShowcaseDirector(config, cachedAssets)
         };
     }
 
-    /// <summary>
-    /// Locates the Avenger Class Battlecruiser model directory from a workspace root or app base directory.
-    /// </summary>
     public static string ResolveDefaultAvengerModelDirectory(string? startDirectory = null)
     {
         string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;

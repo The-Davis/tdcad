@@ -18,7 +18,8 @@ public partial class FilmStudioDialog : Window
         int Width,
         int Height,
         int Fps,
-        string? KeyframeOutputDir = null);
+        string? KeyframeOutputDir = null,
+        string ScenarioId = "avenger_showcase");
 
     private readonly string _modelBaseDir;
     private readonly AutoExportOptions? _autoExport;
@@ -65,6 +66,14 @@ public partial class FilmStudioDialog : Window
 
         if (_autoExport is not null)
         {
+            for (int i = 0; i < FilmStudioRegistry.Scenarios.Count; i++)
+            {
+                if (FilmStudioRegistry.Scenarios[i].Id.Equals(_autoExport.ScenarioId, StringComparison.OrdinalIgnoreCase))
+                {
+                    ScenarioCombo.SelectedIndex = i;
+                    break;
+                }
+            }
             DurationBox.Text = _autoExport.DurationSeconds.ToString("0.##", CultureInfo.InvariantCulture);
             SeedBox.Text = _autoExport.Seed.ToString(CultureInfo.InvariantCulture);
             if (_autoExport.Width == 1920) ResCombo.SelectedIndex = 1;
@@ -194,12 +203,12 @@ public partial class FilmStudioDialog : Window
             // Capture 6 representative showcase keyframes spanning every major beat!
             kfSet =
             [
-                (int)(total * 0.10), // Full blue engine acceleration burn
-                (int)(total * 0.30), // Missile bay doors open + orange missile launches
-                (int)(total * 0.44), // Hellgun blue glow + gauss arcs + PD rapid fire
-                (int)(total * 0.60), // Deceleration calm blue engines + bow alignment
-                (int)(total * 0.77), // Spinal MAC stern-to-bow charge-up lightning
-                (int)(total * 0.83)  // Spinal MAC HEROIC BLAST + shockwave rings!
+                (int)(total * 0.14),
+                (int)(total * 0.30),
+                (int)(total * 0.48),
+                (int)(total * 0.65),
+                (int)(total * 0.78),
+                (int)(total * 0.87)
             ];
         }
 
@@ -434,7 +443,7 @@ public partial class FilmStudioDialog : Window
         {
             Title = "Export TDCAD Film Studio Movie (H.264 + AAC MP4)",
             Filter = "MP4 Video (*.mp4)|*.mp4",
-            FileName = $"Avenger_Showcase_seed{_director.Config.Seed}_{_director.Config.DurationSeconds:0}s.mp4"
+            FileName = $"{_director.Config.ScenarioId}_seed{_director.Config.Seed}_{_director.Config.DurationSeconds:0}s.mp4"
         };
         if (dlg.ShowDialog(this) != true) return;
 

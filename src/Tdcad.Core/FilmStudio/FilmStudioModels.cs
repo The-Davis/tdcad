@@ -32,9 +32,9 @@ public sealed record FilmScenarioInfo(
     double DefaultDurationSeconds);
 
 /// <summary>
-/// Per-material dynamic emissive override applied per mesh instance during rendering.
+/// Per-material dynamic emissive &amp; albedo override applied per mesh instance during rendering.
 /// Allows engine nozzles, Hellgun blue rail coils, missile thrusters, and the spinal MAC
-/// barrel to pulse and brighten dynamically without rebuilding vertex buffers.
+/// barrel to pulse brightly — OR to flicker and go completely dark during Power Loss!
 /// </summary>
 public readonly record struct MaterialGlowOverride(
     float EmissiveMultiplier,
@@ -42,18 +42,22 @@ public readonly record struct MaterialGlowOverride(
     float TintR,
     float TintG,
     float TintB,
-    float TintBlend);
+    float TintBlend,
+    float AlbedoScale = 1.0f);
 
 /// <summary>
 /// One rigid mesh draw call emitted into a film frame.
+/// Supports global power/darkening scaling for ship-wide power loss &amp; charred wreck chunks.
 /// </summary>
 public sealed record MeshDrawCall(
     string AssetId,
     Mat4 ModelMatrix,
-    IReadOnlyDictionary<string, MaterialGlowOverride>? MaterialOverrides = null);
+    IReadOnlyDictionary<string, MaterialGlowOverride>? MaterialOverrides = null,
+    float GlobalEmissiveScale = 1.0f,
+    float GlobalAlbedoScale = 1.0f);
 
 /// <summary>
-/// Additive glowing billboard particle (engine plasma, missile exhaust, sparks, muzzle flash).
+/// Glowing additive plasma/fire particle OR alpha-blended billowing smoke/vapor particle.
 /// Supports velocity stretching for crisp high-speed motion streaks.
 /// </summary>
 public readonly record struct VfxParticle(
@@ -65,7 +69,23 @@ public readonly record struct VfxParticle(
     float G,
     float B,
     float Alpha,
-    float CoreWhite = 0.65f);
+    float CoreWhite = 0.65f,
+    bool IsAlphaBlended = false);
+
+/// <summary>
+/// Oriented 3D battle-damage "sticker" decal quad projected onto a ship hull surface
+/// (blast scorch, torn armor breach, or glancing energy slash) with optional cooling molten glow.
+/// </summary>
+public readonly record struct VfxDecal(
+    string TexturePath,
+    Vec3 Center,
+    Vec3 Normal,
+    Vec3 Right,
+    Vec3 Up,
+    float Width,
+    float Height,
+    float Opacity,
+    float HeatGlow01);
 
 /// <summary>
 /// Additive volumetric glowing beam or projectile bolt (PD shots, Hellgun railgun bolts,
@@ -137,6 +157,7 @@ public sealed class FilmFrameState
     public int FrameIndex { get; init; }
     public FilmCameraState Camera { get; set; }
     public List<MeshDrawCall> Meshes { get; } = [];
+    public List<VfxDecal> Decals { get; } = [];
     public List<VfxParticle> Particles { get; } = [];
     public List<VfxBeam> Beams { get; } = [];
     public List<VfxLightningArc> LightningArcs { get; } = [];
@@ -154,7 +175,32 @@ public enum FilmAudioEventKind
     HellgunGaussCrackle,
     SpinalMacCharge,
     SpinalMacBlast,
-    ManeuverThrusterPulse
+    ManeuverThrusterPulse,
+    // Disabling & Destruction Audio Suite
+    PowerDownSpool,
+    PowerFlickerBuzz,
+    HullImpactHit,
+    HullBreachDecompression,
+    MetalShearSnap,
+    SecondaryExplosion,
+    ReactorOverloadAlarm,
+    ReactorBreachDetonation
+}
+
+/// <summary>
+/// Procedural disabling &amp; destruction choreography presets ("prefixes") applicable to capital ships.
+/// </summary>
+public enum ShipDestructionMode
+{
+    PowerLoss,
+    BattleDamageAndFire,
+    HullBreachVenting,
+    EnginesShearedOff,
+    BridgeDecapitation,
+    MagazineCookOff,
+    KeelSnapInHalf,
+    ReactorBreach,
+    FullDestructionReel
 }
 
 /// <summary>

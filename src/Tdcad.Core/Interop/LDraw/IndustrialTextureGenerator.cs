@@ -1008,6 +1008,223 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates transparent-alpha battle-damage "sticker" decal PNGs used across all Film Studio
+    /// ship destruction &amp; combat damage animations (blast scorch, torn hull breach, and railgun/beam slash).
+    /// </summary>
+    public static void GenerateBattleDamageDecalTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateDamageScorchBlastPng(Path.Combine(texturesDir, "damage_scorch_blast.png"), 512, 512);
+        GenerateDamageArmorBreachPng(Path.Combine(texturesDir, "damage_armor_breach.png"), 512, 512);
+        GenerateDamageSlashedBurnPng(Path.Combine(texturesDir, "damage_slashed_burn.png"), 512, 512);
+    }
+
+    private static double ValueNoise2(double x, double y, int seed)
+    {
+        int ix = (int)System.Math.Floor(x);
+        int iy = (int)System.Math.Floor(y);
+        double fx = x - ix;
+        double fy = y - iy;
+        fx = fx * fx * (3.0 - 2.0 * fx);
+        fy = fy * fy * (3.0 - 2.0 * fy);
+        double n00 = (Hash2(ix + seed * 17, iy + seed * 31) % 1000) / 1000.0;
+        double n10 = (Hash2(ix + 1 + seed * 17, iy + seed * 31) % 1000) / 1000.0;
+        double n01 = (Hash2(ix + seed * 17, iy + 1 + seed * 31) % 1000) / 1000.0;
+        double n11 = (Hash2(ix + 1 + seed * 17, iy + 1 + seed * 31) % 1000) / 1000.0;
+        double nx0 = n00 + (n10 - n00) * fx;
+        double nx1 = n01 + (n11 - n01) * fx;
+        return nx0 + (nx1 - nx0) * fy;
+    }
+
+    private static double Fbm2(double x, double y, int seed)
+    {
+        double sum = 0.0, amp = 0.5;
+        for (int o = 0; o < 4; o++)
+        {
+            sum += amp * ValueNoise2(x, y, seed + o * 13);
+            x *= 2.05;
+            y *= 2.05;
+            amp *= 0.5;
+        }
+        return sum;
+    }
+
+    private static void GenerateDamageScorchBlastPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double ny = (y / (double)(h - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                double nx = (x / (double)(w - 1)) * 2.0 - 1.0;
+                double r = System.Math.Sqrt(nx * nx + ny * ny);
+                double ang = System.Math.Atan2(ny, nx);
+
+                // Seamless starburst soot rays (periodic cos/sin avoids atan2 wrap seam!) + FBM roughness
+                double rays = ValueNoise2(System.Math.Cos(ang) * 2.8 + 10.0, System.Math.Sin(ang) * 2.8 + 10.0, 11) * 0.34
+                            + Fbm2(nx * 5.0 + 4.0, ny * 5.0 + 4.0, 23) * 0.28;
+                double effR = r - rays * 0.42;
+
+                if (effR > 0.88)
+                {
+                    SetPixel(rgba, w, x, y, 0, 0, 0, 0);
+                    continue;
+                }
+
+                // Soft feathered outer carbon soot -> deep blackened crater -> molten glowing cracks at center
+                double alpha = System.Math.Clamp((0.88 - effR) / 0.50, 0.0, 1.0);
+                alpha = alpha * alpha * (3.0 - 2.0 * alpha);
+
+                double crackNoise = Fbm2(nx * 14.0 + 8.0, ny * 14.0 + 8.0, 37);
+                bool inCrater = effR < 0.26;
+                bool hotRim = effR >= 0.18 && effR < 0.36 && crackNoise > 0.52;
+                bool hotCore = effR < 0.16 && crackNoise > 0.42;
+
+                double cr = 18, cg = 17, cb = 16;
+                if (inCrater)
+                {
+                    cr = 8; cg = 7; cb = 7;
+                    alpha = System.Math.Max(alpha, 0.96);
+                }
+                if (hotRim || hotCore)
+                {
+                    double heat = hotCore ? 1.0 : (crackNoise - 0.52) / 0.30;
+                    heat = System.Math.Clamp(heat, 0.0, 1.0);
+                    cr = 255;
+                    cg = 85 + heat * 145;
+                    cb = 12 + heat * 65;
+                    alpha = 1.0;
+                }
+                else if (effR < 0.52)
+                {
+                    double charFade = (effR - 0.26) / 0.26;
+                    cr = 14 + charFade * 24;
+                    cg = 13 + charFade * 21;
+                    cb = 14 + charFade * 19;
+                }
+
+                SetPixel(rgba, w, x, y, cr, cg, cb, (byte)(alpha * 255));
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateDamageArmorBreachPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double ny = (y / (double)(h - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                double nx = (x / (double)(w - 1)) * 2.0 - 1.0;
+                // Slightly elongated hull puncture silhouette
+                double r = System.Math.Sqrt(nx * nx * 0.85 + ny * ny * 1.25);
+                double ang = System.Math.Atan2(ny, nx);
+                double jagged = Fbm2(nx * 6.5 + 3.0, ny * 6.5 + 3.0, 51) * 0.34
+                              + ValueNoise2(System.Math.Cos(ang) * 3.2 + 5.0, System.Math.Sin(ang) * 3.2 + 5.0, 67) * 0.18;
+                double effR = r - jagged * 0.55;
+
+                if (effR > 0.84)
+                {
+                    SetPixel(rgba, w, x, y, 0, 0, 0, 0);
+                    continue;
+                }
+
+                if (effR < 0.34)
+                {
+                    // Deep pitch-black interior deck void crossed by broken dark-steel bulkhead girders!
+                    bool horizGirder = System.Math.Abs(((ny + 0.08 * nx) * 6.0) % 1.0) < 0.14;
+                    bool vertRib = System.Math.Abs(((nx - 0.12 * ny) * 5.0) % 1.0) < 0.11;
+                    double ember = Fbm2(nx * 16.0, ny * 16.0, 79);
+                    if (horizGirder || vertRib)
+                    {
+                        double steel = 36 + ember * 26;
+                        SetPixel(rgba, w, x, y, steel, steel - 2, steel - 4, 255);
+                    }
+                    else if (ember > 0.72)
+                    {
+                        // Interior deck fire glow peeking through breach
+                        SetPixel(rgba, w, x, y, 255, 118, 22, 255);
+                    }
+                    else
+                    {
+                        SetPixel(rgba, w, x, y, 5, 6, 9, 255);
+                    }
+                }
+                else if (effR < 0.44)
+                {
+                    // Torn, glowing incandescent molten armor rim!
+                    double t = (effR - 0.34) / 0.10;
+                    double hot = 1.0 - t;
+                    double n = Fbm2(nx * 18.0, ny * 18.0, 83);
+                    if (hot * n > 0.20)
+                        SetPixel(rgba, w, x, y, 255, 70 + hot * 155, 15 + hot * 55, 255);
+                    else
+                        SetPixel(rgba, w, x, y, 48, 44, 42, 255);
+                }
+                else
+                {
+                    // Outer scorched soot & peeled steel blast halo
+                    double a = System.Math.Clamp((0.84 - effR) / 0.40, 0.0, 1.0);
+                    a = a * a * 0.92;
+                    double s = 18 + (1.0 - a) * 16;
+                    SetPixel(rgba, w, x, y, s, s - 1, s - 2, (byte)(a * 255));
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateDamageSlashedBurnPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double ny = (y / (double)(h - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                double nx = (x / (double)(w - 1)) * 2.0 - 1.0;
+                // Diagonal railgun/beam slash along u = (nx + ny) * 0.707, perpendicular v = (-nx + ny) * 0.707
+                double u = (nx * 0.86 + ny * 0.51);
+                double v = (-nx * 0.51 + ny * 0.86);
+                double n = Fbm2(nx * 9.0 + 2.0, ny * 9.0 + 2.0, 97);
+
+                double alongMask = 1.0 - System.Math.Clamp((System.Math.Abs(u) - 0.55) / 0.35, 0.0, 1.0);
+                double dist = System.Math.Abs(v + (n - 0.5) * 0.16);
+                double widthAtU = 0.06 + 0.18 * alongMask;
+
+                if (alongMask <= 0.01 || dist > widthAtU * 2.6)
+                {
+                    SetPixel(rgba, w, x, y, 0, 0, 0, 0);
+                    continue;
+                }
+
+                if (dist < widthAtU * 0.38)
+                {
+                    // Blazing white-orange molten slag trench!
+                    double core = 1.0 - dist / (widthAtU * 0.38);
+                    SetPixel(rgba, w, x, y, 255, 105 + core * 135, 18 + core * 90, (byte)(alongMask * 255));
+                }
+                else if (dist < widthAtU * 0.85)
+                {
+                    // Charred black armor gouge lip
+                    SetPixel(rgba, w, x, y, 16, 14, 14, (byte)(alongMask * 245));
+                }
+                else
+                {
+                    // Feathered soot scorch halo flanking the slash
+                    double fade = System.Math.Clamp(1.0 - (dist - widthAtU * 0.85) / (widthAtU * 1.75), 0.0, 1.0);
+                    double a = fade * fade * alongMask * 0.82;
+                    SetPixel(rgba, w, x, y, 22, 20, 20, (byte)(a * 255));
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static int Hash2(int x, int y)
     {
         unchecked

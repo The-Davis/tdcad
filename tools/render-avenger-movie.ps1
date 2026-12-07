@@ -7,6 +7,7 @@
     .\tools\render-avenger-movie.ps1 -Duration 15 -Seed 42 -Output "Models\Avenger Class Battlecruiser\Avenger_Showcase_15s.mp4"
 #>
 param(
+    [string]$Scenario = "avenger_showcase",
     [double]$Duration = 15.0,
     [int]$Seed = 0,
     [int]$Width = 1280,
@@ -24,7 +25,7 @@ try {
         $Seed = Get-Random -Minimum 100 -Maximum 999999
     }
     if ([string]::IsNullOrWhiteSpace($Output)) {
-        $Output = Join-Path $repoRoot "Models\Avenger Class Battlecruiser\Avenger_Showcase_seed${Seed}_${Duration}s.mp4"
+        $Output = Join-Path $repoRoot "Models\Avenger Class Battlecruiser\${Scenario}_seed${Seed}_${Duration}s.mp4"
     }
     elseif (-not [System.IO.Path]::IsPathRooted($Output)) {
         $Output = Join-Path $repoRoot $Output
@@ -37,11 +38,9 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "dotnet build failed" }
     }
 
-    Write-Host "Rendering ${Duration}s Avenger Film Studio showcase (Seed=$Seed, ${Width}x${Height} @ ${Fps}fps) -> $Output"
-    $argList = @("--render-movie", "`"$Output`"", "$Duration", "$Seed", "$Width", "$Height", "$Fps")
-    if (-not [string]::IsNullOrWhiteSpace($KeyframeDir)) {
-        $argList += "`"$KeyframeDir`""
-    }
+    Write-Host "Rendering ${Duration}s Film Studio scenario '$Scenario' (Seed=$Seed, ${Width}x${Height} @ ${Fps}fps) -> $Output"
+    $kfArg = if ([string]::IsNullOrWhiteSpace($KeyframeDir)) { "-" } else { "`"$KeyframeDir`"" }
+    $argList = @("--render-movie", "`"$Output`"", "$Duration", "$Seed", "$Width", "$Height", "$Fps", $kfArg, $Scenario)
     $proc = Start-Process -FilePath $exe -ArgumentList $argList -Wait -PassThru
     if ($proc.ExitCode -ne 0) {
         throw "TDCAD Film Studio exited with code $($proc.ExitCode)"

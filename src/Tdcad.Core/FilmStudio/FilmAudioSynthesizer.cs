@@ -55,6 +55,30 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.SpinalMacBlast:
                     AddSpinalMacBlast(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.PowerDownSpool:
+                    AddPowerDownSpool(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.PowerFlickerBuzz:
+                    AddPowerFlickerBuzz(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.HullImpactHit:
+                    AddHullImpactHit(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.HullBreachDecompression:
+                    AddHullBreachDecompression(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.MetalShearSnap:
+                    AddMetalShearSnap(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.SecondaryExplosion:
+                    AddSecondaryExplosion(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.ReactorOverloadAlarm:
+                    AddReactorOverloadAlarm(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.ReactorBreachDetonation:
+                    AddReactorBreachDetonation(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -377,6 +401,240 @@ public static class FilmAudioSynthesizer
             // Huge centered cinema impact with subtle stereo spread
             left[idx]  += s * (0.65f + 0.35f * gL);
             right[idx] += s * (0.65f + 0.35f * gR);
+        }
+    }
+
+    private static void AddPowerDownSpool(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        double ph1 = 0, ph2 = 0, ph3 = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            // Ominous descending multi-harmonic capital reactor turbine spool-down + breaker trip clunks!
+            float drop = MathF.Pow(1f - f, 1.55f);
+            double f1 = 22.0 + 185.0 * drop;
+            double f2 = 44.0 + 460.0 * drop;
+            double f3 = 88.0 + 980.0 * drop;
+            ph1 += 2.0 * System.Math.PI * f1 / SampleRate;
+            ph2 += 2.0 * System.Math.PI * f2 / SampleRate;
+            ph3 += 2.0 * System.Math.PI * f3 / SampleRate;
+
+            // Cascading heavy relay/breaker clunks at 18%, 45%, 72%
+            float clunk = 0f;
+            foreach (float cPos in new[] { 0.18f, 0.45f, 0.72f })
+            {
+                float d = f - cPos;
+                if (d >= 0f && d < 0.04f)
+                    clunk += (float)(rng.NextDouble() * 2.0 - 1.0) * MathF.Exp(-d * 140f) * 0.75f;
+            }
+
+            float env = MathF.Min(1f, f * 12f) * (1f - f * 0.85f);
+            float tone = (float)(System.Math.Sin(ph1) * 0.55 + System.Math.Sin(ph2) * 0.30 + System.Math.Sin(ph3) * 0.14);
+            float s = (tone * 0.55f + clunk * 0.55f) * env * 0.62f * ev.Intensity;
+            left[idx] += s;
+            right[idx] += s;
+        }
+    }
+
+    private static void AddPowerFlickerBuzz(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Sin(f * MathF.PI);
+            ph += 2.0 * System.Math.PI * (120.0 * ev.PitchScale) / SampleRate;
+            float buzz = MathF.Sign((float)System.Math.Sin(ph)) * 0.35f;
+            float snap = rng.NextDouble() < 0.09 ? (float)(rng.NextDouble() * 2.0 - 1.0) * 1.1f : 0f;
+            float s = (buzz + snap) * env * 0.24f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddHullImpactHit(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phLow = 0, phMetal = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            double fLow = (160.0 * MathF.Exp(-f * 9.0f) + 38.0) * ev.PitchScale;
+            phLow += 2.0 * System.Math.PI * fLow / SampleRate;
+            phMetal += 2.0 * System.Math.PI * (420.0 * ev.PitchScale) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.28f * MathF.Exp(-f * 4.0f) + 0.04f) * (w - lp);
+            float crunch = (w - lp) * MathF.Exp(-f * 14.0f) * 0.90f;
+            float thud = (float)System.Math.Sin(phLow) * MathF.Exp(-f * 5.0f) * 0.85f;
+            float ring = (float)System.Math.Sin(phMetal) * MathF.Exp(-f * 8.0f) * 0.22f;
+            float s = (thud + crunch + lp * 0.55f + ring) * 0.62f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddHullBreachDecompression(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        float lp = 0f, bp = 0f;
+        double phTear = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Min(1f, f * 22f) * MathF.Pow(1f - f, 1.35f);
+
+            // Violent pressurized vacuum decompression hiss + high-frequency escaping air jet + brief metal rip!
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            float cut = 0.08f + 0.35f * (1f - f);
+            lp += cut * (w - lp);
+            bp += 0.32f * ((w - lp) - bp);
+
+            phTear += 2.0 * System.Math.PI * (340.0 + 480.0 * MathF.Exp(-f * 12.0f)) * ev.PitchScale / SampleRate;
+            float tear = (float)System.Math.Sin(phTear) * MathF.Exp(-f * 11.0f) * 0.38f;
+            float s = (bp * 0.85f + lp * 0.45f + tear) * env * 0.56f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddMetalShearSnap(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phGroan = 0, phRip = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+
+            // Deep metallic bulkhead groan -> violent catastrophic structural snap & ripping steel!
+            double fGroan = (95.0 + 75.0 * MathF.Sin(f * 9.0f)) * ev.PitchScale;
+            double fRip = (290.0 * MathF.Exp(-f * 3.5f) + 65.0) * ev.PitchScale;
+            phGroan += 2.0 * System.Math.PI * fGroan / SampleRate;
+            phRip   += 2.0 * System.Math.PI * fRip / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.16f * (w - lp);
+            float groan = MathF.Tanh((float)(System.Math.Sin(phGroan) * 1.9 + System.Math.Sin(phRip) * 0.8)) * MathF.Exp(-f * 2.0f);
+            float snap = w * MathF.Exp(-MathF.Abs(f - 0.18f) * 48.0f) * 1.1f;
+            float s = (groan * 0.52f + snap * 0.72f + lp * 0.45f * MathF.Exp(-f * 2.4f)) * 0.68f * ev.Intensity;
+            left[idx] += s * (0.45f + 0.55f * gL);
+            right[idx] += s * (0.45f + 0.55f * gR);
+        }
+    }
+
+    private static void AddSecondaryExplosion(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            double freq = (135.0 * MathF.Exp(-f * 7.5f) + 28.0) * ev.PitchScale;
+            ph += 2.0 * System.Math.PI * freq / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.30f * MathF.Exp(-f * 3.5f) + 0.025f) * (w - lp);
+            float boom = MathF.Tanh((float)System.Math.Sin(ph) * 1.8f) * MathF.Exp(-f * 3.8f);
+            float crack = w * MathF.Exp(-f * 22.0f) * 0.85f;
+            float s = (boom * 0.68f + lp * 0.85f * MathF.Exp(-f * 2.3f) + crack) * 0.65f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddReactorOverloadAlarm(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        double phCore = 0, phAlarm = 0, phPulse = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float rise = MathF.Pow(f, 1.35f);
+            // Unstable rising containment rumble + accelerating critical klaxon throb!
+            phCore  += 2.0 * System.Math.PI * (52.0 + 340.0 * rise) / SampleRate;
+            phAlarm += 2.0 * System.Math.PI * (440.0 + 520.0 * rise) / SampleRate;
+            phPulse += 2.0 * System.Math.PI * (3.2 + 16.0 * rise) / SampleRate;
+
+            float pulse = 0.5f + 0.5f * (float)System.Math.Sin(phPulse);
+            float rumble = (float)System.Math.Sin(phCore) * 0.55f + (float)(rng.NextDouble() * 2.0 - 1.0) * 0.14f * rise;
+            float klaxon = (float)System.Math.Sin(phAlarm) * pulse * (0.18f + 0.28f * rise);
+            float s = (rumble + klaxon) * (0.25f + 0.75f * rise) * 0.60f * ev.Intensity;
+            left[idx] += s;
+            right[idx] += s;
+        }
+    }
+
+    private static void AddReactorBreachDetonation(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        double phSub = 0, phShock = 0;
+        float lp1 = 0f, lp2 = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+
+            // Monumental multi-stage thermonuclear reactor annihilation!
+            double fSub = 190.0 * MathF.Exp(-f * 7.0f) + 21.0;
+            double fShock = 480.0 * MathF.Exp(-f * 5.0f) + 52.0;
+            phSub   += 2.0 * System.Math.PI * fSub / SampleRate;
+            phShock += 2.0 * System.Math.PI * fShock / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            float cut = 0.45f * MathF.Exp(-f * 2.6f) + 0.022f;
+            lp1 += cut * (w - lp1);
+            lp2 += (cut * 0.45f) * (lp1 - lp2);
+
+            float sub = MathF.Tanh((float)System.Math.Sin(phSub) * 2.6f) * MathF.Exp(-f * 1.9f);
+            float shock = (float)System.Math.Sin(phShock) * MathF.Exp(-f * 3.2f) * 0.42f;
+            float blastCrack = w * MathF.Exp(-f * 18.0f) * 1.25f;
+            float fireball = (lp1 * 0.65f + lp2 * 0.90f) * MathF.Exp(-f * 1.55f);
+            // Secondary rattling shrapnel pops in the debris tail
+            float shrapnel = (f > 0.12f && rng.NextDouble() < 0.008) ? (float)(rng.NextDouble() * 2.0 - 1.0) * 0.55f * (1f - f) : 0f;
+
+            float s = (sub * 0.95f + shock + fireball * 0.92f + blastCrack + shrapnel) * 1.05f * ev.Intensity;
+            left[idx] += s;
+            right[idx] += s;
         }
     }
 
