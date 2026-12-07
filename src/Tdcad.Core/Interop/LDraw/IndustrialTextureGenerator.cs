@@ -30,6 +30,15 @@ public static class IndustrialTextureGenerator
         GenerateSensorEmitterPng(Path.Combine(texturesDir, "hull_sensor_emitter.png"), 512, 512);
     }
 
+    public static void GenerateAvengerHullTopTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hull_top_armor_sage.png"), 1024, 1024, baseR: 146, baseG: 164, baseB: 146, stripeR: 72, stripeG: 88, stripeB: 68, addTacticalStripe: true);
+        GenerateDorsalDeckOlivePng(Path.Combine(texturesDir, "hull_top_deck_olive.png"), 1024, 1024);
+        GenerateCasemateViewportBeltPng(Path.Combine(texturesDir, "hull_top_casemate_lit.png"), 1024, 1024);
+        GenerateVlsSiloDeckPng(Path.Combine(texturesDir, "hull_vls_silo_deck.png"), 512, 512);
+    }
+
     /// <summary>
     /// Heavy dark gunmetal machined turbine barrel casing with riveted seam rings, cooling flutes,
     /// bolted inspection hatches, stencil service bands, and subtle heat-tempering discoloration.
@@ -578,6 +587,187 @@ public static class IndustrialTextureGenerator
                     // Concentric machined baffle louvers
                     double baffle = (((int)(r * 36)) % 2 == 0) ? 74 : 46;
                     SetPixel(rgba, w, x, y, baffle + grain, baffle + 6 + grain, baffle + 10 + grain, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Dark olive-drab dorsal capital-ship weather deck plating with riveted panels,
+    /// central industrial anti-slip walkway grating, yellow safety guide dashes, and blast hatches.
+    /// </summary>
+    private static void GenerateDorsalDeckOlivePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        const int cell = 128;
+        for (int y = 0; y < h; y++)
+        {
+            int py = y / cell;
+            int ly = y % cell;
+            bool inWalkway = y >= 430 && y <= 594;
+            bool onSafetyLine = (y >= 414 && y <= 426) || (y >= 598 && y <= 610);
+
+            for (int x = 0; x < w; x++)
+            {
+                int px = x / cell;
+                int lx = x % cell;
+                int hash = Hash2(px * 19 + py * 7, py * 23 + 3);
+                double grain = (Hash2(x / 4, y / 2) % 9) - 4;
+
+                double r = 82 + (hash % 15) - 7 + grain;
+                double g = 100 + (hash % 15) - 7 + grain;
+                double b = 76 + (hash % 13) - 6 + grain;
+
+                if (inWalkway)
+                {
+                    // Dark diamond-plate / grated industrial service catwalk down center of dorsal deck
+                    bool grate = ((x % 16) < 4) || ((y % 16) < 4);
+                    double gv = grate ? 72 + grain : 44 + grain;
+                    r = gv - 2; g = gv + 2; b = gv + 4;
+                }
+                else if (onSafetyLine && ((x / 36) % 2 == 0))
+                {
+                    r = 198 + grain; g = 152 + grain; b = 38;
+                }
+                else
+                {
+                    bool seam = lx < 3 || lx >= cell - 3 || ly < 3 || ly >= cell - 3;
+                    bool bevel = (lx == 3 || ly == 3) && !seam;
+                    if (seam) { r -= 34; g -= 36; b -= 32; }
+                    else if (bevel) { r += 14; g += 15; b += 13; }
+
+                    // Bolted deck equipment hatches
+                    if ((hash % 4) == 0 && lx >= 24 && lx <= 104 && ly >= 24 && ly <= 104)
+                    {
+                        r -= 8; g -= 8; b -= 7;
+                        if (lx is 24 or 25 or 103 or 104 || ly is 24 or 25 or 103 or 104)
+                        {
+                            r -= 24; g -= 24; b -= 22;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Armored warship casemate hull belt plating featuring recessed horizontal armored viewport strips
+    /// (mix of warm amber-lit crew decks and darkened shuttered ports) framed by blast mullions &amp; rivets.
+    /// </summary>
+    private static void GenerateCasemateViewportBeltPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        const int rowH = 128;
+        const int colW = 192;
+
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / rowH;
+            int ly = y % rowH;
+            int xOff = (row % 2 == 1) ? colW / 2 : 0;
+
+            for (int x = 0; x < w; x++)
+            {
+                int sx = (x + xOff) % w;
+                int col = sx / colW;
+                int lx = sx % colW;
+                int pHash = Hash2(col * 29 + row * 13, row * 17 + 5);
+                double grain = (Hash2(x / 5, y) % 9) - 4;
+
+                double r = 132 + (pHash % 19) - 9 + grain;
+                double g = 148 + (pHash % 19) - 9 + grain;
+                double b = 132 + (pHash % 17) - 8 + grain;
+
+                // Panel seams & bevels
+                bool seam = ly < 3 || ly >= rowH - 3 || lx < 3 || lx >= colW - 3;
+                if (seam) { r -= 42; g -= 44; b -= 42; }
+                else if (ly == 3 || lx == 3) { r += 16; g += 16; b += 15; }
+
+                // Recessed armored deck viewport slit band across rows 2 & 5!
+                if ((row == 2 || row == 5) && ly >= 46 && ly <= 82)
+                {
+                    // Dark armored window frame coaming
+                    if (ly < 52 || ly > 76)
+                    {
+                        r = 40 + grain; g = 44 + grain; b = 48 + grain;
+                    }
+                    else
+                    {
+                        int winIdx = x / 28;
+                        int wx = x % 28;
+                        if (wx < 6 || wx > 23)
+                        {
+                            // Heavy armored vertical window mullion
+                            r = 46 + grain; g = 50 + grain; b = 54 + grain;
+                        }
+                        else
+                        {
+                            // Realistic pattern: ~55% warm illuminated crew cabins, ~45% dark shuttered bays
+                            int wHash = Hash2(winIdx, row * 41 + 9);
+                            if ((wHash % 11) < 6)
+                            {
+                                double warm = 0.85 + 0.15 * ((wHash % 5) / 4.0);
+                                r = 248 * warm; g = 204 * warm; b = 112 * warm;
+                            }
+                            else
+                            {
+                                r = 28; g = 34; b = 42;
+                            }
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Blast-scorched dark gunmetal VLS missile silo deck plating with diagonal yellow-black blast perimeter
+    /// and riveted deflector panels.
+    /// </summary>
+    private static void GenerateVlsSiloDeckPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y / 2) % 11) - 5;
+                bool outerTrim = x < 24 || x >= w - 24 || y < 24 || y >= h - 24;
+                bool hazardBorder = !outerTrim && (x < 46 || x >= w - 46 || y < 46 || y >= h - 46);
+
+                if (outerTrim)
+                {
+                    double v = 54 + grain;
+                    SetPixel(rgba, w, x, y, v - 1, v + 1, v + 5, 255);
+                }
+                else if (hazardBorder)
+                {
+                    bool yellow = (((x + y) / 22) % 2) == 0;
+                    double r = yellow ? 210 + grain : 36 + grain * 0.5;
+                    double g = yellow ? 152 + grain : 38 + grain * 0.5;
+                    double b = yellow ? 28 + grain * 0.4 : 42 + grain * 0.5;
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                }
+                else
+                {
+                    // Dark heat-scorched silo deck grid with riveted seam dividers
+                    int lx = x % 64, ly = y % 64;
+                    double v = 46 + grain;
+                    if (lx < 3 || ly < 3) v -= 18;
+                    else if (lx == 3 || ly == 3) v += 12;
+                    // Subtle blast soot around center launch cells
+                    double dx = (x - w * 0.5) / (w * 0.5);
+                    double dy = (y - h * 0.5) / (h * 0.5);
+                    double soot = System.Math.Max(0, 1.0 - (dx * dx + dy * dy));
+                    v -= soot * 10;
+                    SetPixel(rgba, w, x, y, v, v + 1, v + 4, 255);
                 }
             }
         }

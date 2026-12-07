@@ -92,6 +92,7 @@ public static class AvengerModernizer
         baseOpts.ExcludedSubmodels.Add("Avenger_Bridge.ldr");
         baseOpts.ExcludedSubmodels.Add("Avenger_Engine.ldr");
         baseOpts.ExcludedSubmodels.Add("Avenger_Hull_Bottom.ldr");
+        baseOpts.ExcludedSubmodels.Add("Avenger_Hull_Top.ldr");
         baseOpts.ExcludedSubmodels.Add("Avenger_Hellgun.ldr");
         baseOpts.ExcludedParts.Add("2921.dat");
         baseOpts.ExcludedParts.Add("x978.dat");
@@ -153,12 +154,13 @@ public static class AvengerModernizer
             BuildModernHellgunTurret(upgradedEls, adjusted, isVentral);
         }
 
-        // 3. Modernized High-Res Industrial 6-Nacelle Capital Drive & Monolithic Lower Hull Sub-Model References!
+        // 3. Modernized High-Res Industrial Engine, Lower Hull & Upper Hull Sub-Model References!
         string? modelDir = Path.GetDirectoryName(Path.GetFullPath(avengerLdrPath));
         if (!string.IsNullOrWhiteSpace(modelDir))
         {
             AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
             AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
+            AvengerHullTopBuilder.BuildStandaloneHullTop(modelDir);
         }
 
         double engineMountZ = engineBox.IsValid
@@ -183,18 +185,25 @@ public static class AvengerModernizer
             Layer = "avenger_hull_bottom"
         });
 
-        // 4. Modernized Broadside Twin-Barrel Casemate Batteries (replacing 2921 + missing x978 clips!)
+        Vec3 topHullMount = AvengerHullTopBuilder.DefaultMountPositionInAvenger;
+        upgradedEls.Add(new RefElement
+        {
+            Target = AvengerHullTopBuilder.HullTopSubmodelFileName,
+            Position = topHullMount,
+            RotationDeg = Vec3.Zero,
+            Scale = Vec3.One,
+            Layer = "avenger_hull_top"
+        });
+
+        // 4. Ventral Broadside Twin-Barrel Casemates (Upper-hull 18x PD casemates are integrated into Avenger_Hull_Top_Modernized.tdcad!)
         var broadsideClusters = ClusterPoints(broadsideHandles, mergeDist: 3.2);
-        foreach (var pos in broadsideClusters)
+        foreach (var pos in broadsideClusters.Where(p => p.Y < -5.0))
             BuildModernBroadsideCasemate(upgradedEls, pos);
 
-        // 5. Modernized Recessed Armored Missile Bays (Open / Closed Toggleable Layers!)
+        // 5. Ventral Recessed Missile Bays (5x Dorsal VLS & 2x Lateral Salvo Bays are integrated into Avenger_Hull_Top_Modernized.tdcad!)
         var missileClusters = ClusterPoints(missileTiles, mergeDist: 4.5);
-        foreach (var pos in missileClusters)
+        foreach (var pos in missileClusters.Where(p => p.Y < -5.0))
             BuildModernMissileBay(upgradedEls, pos, topHullBox);
-
-        // 6. Serious Sci-Fi Hull Greebling, Seam Fairings, Bow Lance & Multi-Deck Lit Viewport Strips!
-        BuildModernHullGreeblingAndWindows(upgradedEls, topHullBox, botHullBox, bridgeBase);
 
         // 7. Bolt-On Hardpoint PT Mounts for further editing in TDCAD Starships Mode
         upgradedEls.Add(new PtElement { Name = "mount_bridge", Position = bridgeBase + new Vec3(0, 8.2, 0) });
@@ -206,10 +215,11 @@ public static class AvengerModernizer
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("# EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)");
         sb.AppendLine("# Original LDraw Design: Justin Rahn & James Davis");
-        sb.AppendLine("# Modernized in TDCAD: De-studded & brick-joined dorsal hull + upgraded Command Bridge,");
-        sb.AppendLine("# Heavy Rail/Plasma Hellguns, High-Res Textured Engine Sub-Model (REF Avenger_Engine_Modernized.tdcad),");
-        sb.AppendLine("# Monolithic Industrial Lower Hull Sub-Model (REF Avenger_Hull_Bottom_Modernized.tdcad),");
-        sb.AppendLine("# Broadside Casemates, Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.");
+        sb.AppendLine("# Modernized in TDCAD: 100% Monolithic Industrial Capital Warship Architecture!");
+        sb.AppendLine("#   - REF Avenger_Hull_Top_Modernized.tdcad    (Monolithic Upper Hull, 5x VLS, 2x Salvo Bays, 18x PD Turrets)");
+        sb.AppendLine("#   - REF Avenger_Hull_Bottom_Modernized.tdcad (Monolithic Lower Hull, 4x Ventral Emitters, Drop-Bay Citadel)");
+        sb.AppendLine("#   - REF Avenger_Engine_Modernized.tdcad      (6x High-Res Industrial Fusion Nacelles & 3x Reactor Turbines)");
+        sb.AppendLine("#   - Upgraded Command Bridge Citadel, Heavy Rail/Plasma Hellguns & Ventral Broadsides.");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");
         sb.AppendLine();
@@ -422,77 +432,6 @@ public static class AvengerModernizer
             // Closed layer: flush armored flank bay doors
             els.Add(new BoxElement { Material = "av_armor_mid", Layer = "missile_bays_closed", Position = pos + new Vec3(side * 0.52, 0, 0), Size = new Vec3(0.28, 2.8, 7.6) });
         }
-    }
-
-    private static void BuildModernHullGreeblingAndWindows(List<TdcadElement> els, BBox topHull, BBox botHull, Vec3 bridgeBase)
-    {
-        const string L = "avenger_greebling";
-
-        // 1. Multi-Deck Illuminated Capital Ship Viewport Strips positioned cleanly on the upper aft armor belt (above broadside casemates!)
-        double aftHalfX = topHull.IsValid ? topHull.Size.X * 0.502 : 11.4;
-        foreach (double side in new[] { -1.0, 1.0 })
-        {
-            // Upper aft citadel flank windows (2 crisp deck rows at Y=+3.0 and Y=+4.8, Z=-37..-11)
-            for (int row = 0; row < 2; row++)
-            {
-                double wy = 2.8 + row * 1.9;
-                els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(side * aftHalfX, wy, -24.0), Size = new Vec3(0.32, 0.54, 24.5) });
-                for (int c = 0; c < 11; c++)
-                {
-                    if ((c + row * 2) % 4 == 0) continue;
-                    double wz = -35.0 + c * 2.2;
-                    els.Add(new BoxElement { Material = "av_window_glow", Layer = L, Position = new Vec3(side * (aftHalfX + 0.14), wy, wz), Size = new Vec3(0.14, 0.30, 1.15) });
-                }
-            }
-
-            // Armored hull seam strake ribs along upper aft flank (breaks up flat LEGO walls!)
-            for (int r = 0; r < 5; r++)
-            {
-                double rz = -36.5 + r * 6.2;
-                els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = new Vec3(side * (aftHalfX + 0.16), 3.6, rz), Size = new Vec3(0.40, 4.8, 0.68) });
-            }
-
-            // Sleek armored deck railing / radiator strakes framing the long midship dorsal deck
-            els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = new Vec3(side * 4.8, 6.7, -4.0), Size = new Vec3(0.75, 0.65, 34.0) });
-            els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(side * 5.2, 6.95, -4.0), Size = new Vec3(0.35, 0.35, 32.0) });
-        }
-
-        // 2. Integrated Armored Prow Nose Cannon Shroud (tucked flush into the bow tip around the original nose gun!)
-        double bowZ = topHull.IsValid ? topHull.Max.Z : 65.0;
-        els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(0, -6.1, bowZ - 1.4), Size = new Vec3(2.8, 2.0, 5.2) });
-        els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(0, -6.1, bowZ + 1.6), Radius = 0.72, Length = 2.4, Segments = 14, RotationDeg = new Vec3(90, 0, 0) });
-        els.Add(new CylElement { Material = "av_weapon_glow", Layer = L, Position = new Vec3(0, -6.1, bowZ + 2.8), Radius = 0.48, Length = 0.55, Segments = 14, RotationDeg = new Vec3(90, 0, 0) });
-
-        // 3. Dorsal Spine Armored Conduit Runs, Escape Pod Hatches & Procedural Greeble Panel Strips!
-        els.Add(new BoxElement { Material = "av_armor_dark", Layer = L, Position = new Vec3(0, 6.65, -4.0), Size = new Vec3(1.8, 0.75, 36.0) });
-        foreach (double sx in new[] { -1.35, 1.35 })
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(sx, 6.95, -4.0), Radius = 0.24, Length = 34.0, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
-
-        // Procedural GREEBLE armor detail patches breaking up the long midship & aft dorsal decks!
-        els.Add(new GreebleElement
-        {
-            Material = "av_armor_sage",
-            AccentMaterial = "av_gunmetal",
-            Layer = L,
-            Position = new Vec3(0, bridgeBase.Y - 0.05, bridgeBase.Z + 14.5),
-            Size = new Vec3(11.5, 0.50, 12.0),
-            Style = GreebleStyle.Panels,
-            Density = 5,
-            Height = 0.50,
-            Seed = 4201
-        });
-        els.Add(new GreebleElement
-        {
-            Material = "av_armor_mid",
-            AccentMaterial = "av_gunmetal",
-            Layer = L,
-            Position = new Vec3(0, 6.55, -2.0),
-            Size = new Vec3(8.2, 0.45, 22.0),
-            Style = GreebleStyle.Ribs,
-            Density = 5,
-            Height = 0.45,
-            Seed = 7712
-        });
     }
 
     private static List<Vec3> ClusterPoints(List<Vec3> pts, double mergeDist)

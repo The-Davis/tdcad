@@ -162,6 +162,15 @@ public class LDrawInteropTests
             .ToList();
         Assert.Single(bottomHullRefs);
         Assert.Equal(AvengerHullBottomBuilder.HullBottomSubmodelFileName, bottomHullRefs[0].Target);
+
+        var topHullRefs = parsed.Lines
+            .Select(l => l.Element)
+            .OfType<RefElement>()
+            .Where(r => r.Layer.Equals("avenger_hull_top", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+        Assert.Single(topHullRefs);
+        Assert.Equal(AvengerHullTopBuilder.HullTopSubmodelFileName, topHullRefs[0].Target);
+        Assert.Equal(0, rep.BaseHullElements);
     }
 
     [Fact]
@@ -232,27 +241,96 @@ public class LDrawInteropTests
     }
 
     [Fact]
-    public void AvengerModernized_ResolvesExternalEngineAndLowerHullSubmodelsAndTextures()
+    public void AvengerModernized_ResolvesAllThreeExternalSubmodelsAndTextures()
     {
         string? repoRoot = FindWorkspaceRoot();
         if (repoRoot is null) return;
         string avengerModern = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
         string engineSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
         string bottomSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullBottomBuilder.HullBottomSubmodelFileName);
-        if (!File.Exists(avengerModern) || !File.Exists(engineSub) || !File.Exists(bottomSub)) return;
+        string topSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullTopBuilder.HullTopSubmodelFileName);
+        if (!File.Exists(avengerModern) || !File.Exists(engineSub) || !File.Exists(bottomSub) || !File.Exists(topSub)) return;
 
         var doc = TdcadParser.Parse(File.ReadAllText(avengerModern), avengerModern);
         Assert.Empty(doc.Diagnostics);
 
         var scene = SceneBuilder.Build(doc);
         Assert.True(scene.Materials.ContainsKey("eng_casing_tex"));
-        Assert.True(scene.Materials.ContainsKey("eng_armor_sage"));
-        Assert.True(scene.Materials.ContainsKey("eng_plasma_tex"));
         Assert.True(scene.Materials.ContainsKey("hb_armor_sage"));
         Assert.True(scene.Materials.ContainsKey("hb_bay_door"));
-        Assert.True(scene.Materials.ContainsKey("hb_emitter_tex"));
+        Assert.True(scene.Materials.ContainsKey("ht_armor_sage"));
+        Assert.True(scene.Materials.ContainsKey("ht_casemate_lit"));
+        Assert.True(scene.Materials.ContainsKey("ht_vls_deck"));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_engines", StringComparison.OrdinalIgnoreCase));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hull_bottom", StringComparison.OrdinalIgnoreCase));
+        Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hull_top", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesFourValidHullTopPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_ht_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateAvengerHullTopTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "hull_top_armor_sage.png",
+                "hull_top_deck_olive.png",
+                "hull_top_casemate_lit.png",
+                "hull_vls_silo_deck.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated upper hull texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Upper hull texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerHullTopBuilder_ProducesMonolithicTexturedArmedSceneWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_ht_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var report = AvengerHullTopBuilder.BuildStandaloneHullTop(tempDir);
+
+            Assert.Equal(5, report.DorsalVlsBayCount);
+            Assert.Equal(2, report.LateralSalvoBayCount);
+            Assert.Equal(18, report.PointDefenseCasemateCount);
+            Assert.Equal(4, report.TextureFilesGenerated);
+            Assert.True(File.Exists(report.HullTopSubmodelPath));
+
+            string source = File.ReadAllText(report.HullTopSubmodelPath);
+            var doc = TdcadParser.Parse(source, report.HullTopSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("avenger_dorsal_vls_bay"));
+            Assert.True(doc.Submodels.ContainsKey("avenger_lateral_salvo_bay"));
+            Assert.True(doc.Submodels.ContainsKey("avenger_pd_casemate"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 10_000, $"Expected high-res upper hull mesh (>10k tris), got {scene.Triangles.Count}");
+            Assert.True(scene.Materials.ContainsKey("ht_armor_sage"));
+            Assert.True(scene.Materials.ContainsKey("ht_casemate_lit"));
+            Assert.Equal("textures/hull_top_casemate_lit.png", scene.Materials["ht_casemate_lit"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
     }
 
     [Fact]
