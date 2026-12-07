@@ -1,0 +1,14 @@
+﻿# ============================================================================
+# EXODUS WARS — AVENGER CLASS BATTLECRUISER: DUAL-RAILGUN HELLGUN BATTERY
+# Standalone Articulated Showcase Assembly (Avenger_Hellgun_Modernized.tdcad)
+#   - Edit Ry on Turret + Barrels for 360-deg azimuth rotation
+#   - Edit Rx on Barrels (negative = aim UP, e.g. -10..-60) for elevation
+#   - Set Rz = 180 on Base + Turret + Barrels for ventral upside-down mounts
+# ============================================================================
+UNIT meters
+
+LAYER avenger_hellgun
+
+REF Avenger_Hellgun_Base.tdcad POS 0 0 0 LAYER avenger_hellgun
+REF Avenger_Hellgun_Turret.tdcad POS 0 2.65 0 LAYER avenger_hellgun
+REF Avenger_Hellgun_Barrels.tdcad POS 0 2.65 0 ROT -10 0 0 LAYER avenger_hellgun

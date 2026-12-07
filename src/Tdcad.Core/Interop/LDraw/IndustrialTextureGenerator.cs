@@ -1,0 +1,1108 @@
+﻿using System.Buffers.Binary;
+using System.IO.Compression;
+
+namespace Tdcad.Core.Interop.LDraw;
+
+/// <summary>
+/// Zero-dependency procedural PNG texture generator for mass-produced industrial sci-fi spacecraft surfaces
+/// (riveted armor panels, machined turbine casings, louvered heat-exchanger vents, hazard trim, and plasma cores).
+/// </summary>
+public static class IndustrialTextureGenerator
+{
+    public static void GenerateAvengerEngineTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateTurbineCasingPng(Path.Combine(texturesDir, "engine_casing_industrial.png"), 1024, 1024);
+        GenerateArmorPlatingPng(Path.Combine(texturesDir, "engine_armor_sage.png"), 1024, 1024, baseR: 138, baseG: 156, baseB: 138, accentHazard: true);
+        GenerateArmorPlatingPng(Path.Combine(texturesDir, "engine_armor_olive.png"), 1024, 1024, baseR: 84, baseG: 102, baseB: 78, accentHazard: false);
+        GenerateRadiatorVentPng(Path.Combine(texturesDir, "engine_radiator_vent.png"), 1024, 1024);
+        GenerateHazardTrimPng(Path.Combine(texturesDir, "engine_hazard_trim.png"), 512, 512);
+        GeneratePlasmaCorePng(Path.Combine(texturesDir, "engine_plasma_core.png"), 512, 512);
+    }
+
+    public static void GenerateAvengerHullBottomTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hull_armor_sage_plates.png"), 1024, 1024, baseR: 142, baseG: 160, baseB: 142, stripeR: 78, stripeG: 94, stripeB: 72, addTacticalStripe: true);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hull_armor_olive_heavy.png"), 1024, 1024, baseR: 84, baseG: 102, baseB: 78, stripeR: 168, stripeG: 128, stripeB: 42, addTacticalStripe: true);
+        GenerateKeelStructuralPng(Path.Combine(texturesDir, "hull_keel_gunmetal.png"), 1024, 1024);
+        GenerateVentralBayDoorPng(Path.Combine(texturesDir, "hull_ventral_bay_door.png"), 1024, 1024);
+        GenerateSensorEmitterPng(Path.Combine(texturesDir, "hull_sensor_emitter.png"), 512, 512);
+    }
+
+    public static void GenerateAvengerHullTopTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hull_top_armor_sage.png"), 1024, 1024, baseR: 146, baseG: 164, baseB: 146, stripeR: 72, stripeG: 88, stripeB: 68, addTacticalStripe: true);
+        GenerateDorsalDeckOlivePng(Path.Combine(texturesDir, "hull_top_deck_olive.png"), 1024, 1024);
+        GenerateCasemateViewportBeltPng(Path.Combine(texturesDir, "hull_top_casemate_lit.png"), 1024, 1024);
+        GenerateVlsSiloDeckPng(Path.Combine(texturesDir, "hull_vls_silo_deck.png"), 512, 512);
+    }
+
+    public static void GenerateAvengerBridgeTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "bridge_citadel_armor.png"), 1024, 1024, baseR: 150, baseG: 168, baseB: 150, stripeR: 74, stripeG: 92, stripeB: 70, addTacticalStripe: true);
+        GenerateBridgeViewportGlowPng(Path.Combine(texturesDir, "bridge_viewport_glow.png"), 1024, 512);
+        GeneratePhasedArrayRadarPng(Path.Combine(texturesDir, "bridge_radar_array.png"), 512, 512);
+        GenerateDorsalDeckOlivePng(Path.Combine(texturesDir, "bridge_deck_olive.png"), 1024, 1024);
+    }
+
+    public static void GenerateAvengerHellgunTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hellgun_turret_armor.png"), 1024, 1024, baseR: 138, baseG: 158, baseB: 136, stripeR: 204, stripeG: 148, stripeB: 32, addTacticalStripe: true);
+        GenerateRailgunBarrelCoilPng(Path.Combine(texturesDir, "hellgun_barrel_coil.png"), 1024, 512);
+        GenerateCapacitorDrumPng(Path.Combine(texturesDir, "hellgun_capacitor_drum.png"), 512, 512);
+    }
+
+    /// <summary>
+    /// Heavy dark gunmetal machined turbine barrel casing with riveted seam rings, cooling flutes,
+    /// bolted inspection hatches, stencil service bands, and subtle heat-tempering discoloration.
+    /// </summary>
+    private static void GenerateTurbineCasingPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h;
+            // Subtle thermal bluing/browning near the exhaust end (bottom/top band)
+            double heat = System.Math.Pow(System.Math.Max(0, (vNorm - 0.68) / 0.32), 1.6);
+
+            for (int x = 0; x < w; x++)
+            {
+                int panelX = x / 128;
+                int panelY = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+
+                // Machined circumferential grain + panel tonal variation
+                int hash = Hash2(panelX, panelY);
+                double baseVal = 60 + (hash % 15) - 7;
+                double brush = (Hash2(x / 4, y) % 9) - 4;
+                double v = baseVal + brush;
+
+                // Fine longitudinal machined cooling flutes on middle bands
+                if (panelY is 2 or 3 or 5)
+                {
+                    int flute = x % 16;
+                    if (flute < 3) v -= 18;
+                    else if (flute == 3) v += 10;
+                }
+
+                // Deep recessed panel seam grooves & crisp highlight bevels
+                bool seamH = ly < 3 || ly > 125;
+                bool seamV = lx < 3 || lx > 125;
+                bool bevel = (ly == 3 || lx == 3) && !seamH && !seamV;
+                if (seamH || seamV) v -= 32;
+                else if (bevel) v += 14;
+
+                // Heavy circumferential bolted reinforcement bands at y = 256 & y = 768
+                if (System.Math.Abs(y - 256) < 18 || System.Math.Abs(y - 768) < 18)
+                {
+                    v += 16;
+                    if (System.Math.Abs(y - 256) is 17 or 16 || System.Math.Abs(y - 768) is 17 or 16)
+                        v -= 35;
+                    int bx = x % 32;
+                    int by = (y % 256);
+                    if (by > 128) by -= 256;
+                    if ((bx - 16) * (bx - 16) + by * by < 24)
+                        v = (bx < 16) ? v + 22 : v - 26; // 3D hex bolt head!
+                }
+
+                // Recessed inspection hatch panels with corner rivets
+                bool inHatch = (panelX + panelY) % 3 == 0 && lx >= 22 && lx <= 106 && ly >= 26 && ly <= 102;
+                if (inHatch)
+                {
+                    v -= 6;
+                    if (lx is 22 or 23 or 105 or 106 || ly is 26 or 27 or 101 or 102)
+                        v -= 22;
+                    // 4 corner bolts
+                    bool bolt = (lx is >= 29 and <= 33 || lx is >= 95 and <= 99) &&
+                                (ly is >= 33 and <= 37 || ly is >= 91 and <= 95);
+                    if (bolt) v += 24;
+                }
+
+                // Industrial yellow/amber stencil service stripe along one circumferential band
+                bool isStencilBand = y >= 500 && y <= 516 && ((x / 18) % 3 != 0);
+                double r = v - 2 + heat * 18;
+                double g = v + 1 + heat * 4;
+                double b = v + 6 + heat * 24;
+
+                if (isStencilBand)
+                {
+                    r = 185 + brush * 2;
+                    g = 138 + brush * 2;
+                    b = 36;
+                }
+
+                // Soot weathering along panel seams
+                if (ly is >= 4 and <= 9 || ly is >= 119 and <= 124)
+                {
+                    double soot = 0.88;
+                    r *= soot; g *= soot; b *= soot;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Mass-produced Exodus Wars military armored hull plating with beveled panel seams,
+    /// corner rivets, inspection access doors, subtle brushed metal grain, and weathering.
+    /// </summary>
+    private static void GenerateArmorPlatingPng(string path, int w, int h, int baseR, int baseG, int baseB, bool accentHazard)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                int cx = x / 128;
+                int cy = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+
+                int panelOffset = (Hash2(cx, cy) % 19) - 9;
+                int brush = (Hash2(x, y / 3) % 7) - 3;
+                double delta = panelOffset + brush;
+
+                // Secondary sub-panel split on alternating rows for realistic industrial fabrication
+                bool subSplit = (cy % 2 == 0) ? (lx is 63 or 64) : (ly is 63 or 64);
+                bool seam = lx < 3 || ly < 3 || lx > 125 || ly > 125 || subSplit;
+                bool bevel = (lx == 3 || ly == 3) && !seam;
+
+                if (seam) delta -= 44;
+                else if (bevel) delta += 16;
+
+                // Rivet rows along top & bottom edges of every armor plate
+                bool rivetY = ly is >= 9 and <= 12 || ly is >= 116 and <= 119;
+                bool rivetX = (lx % 24) is >= 10 and <= 13;
+                if (rivetY && rivetX && !seam) delta -= 24;
+
+                // Subtle grime streak beneath horizontal seams
+                if (ly is >= 4 and <= 14)
+                {
+                    int streak = Hash2(x / 6, cy) % 10;
+                    if (streak < 4) delta -= (14 - ly) * 1.1;
+                }
+
+                double r = baseR + delta;
+                double g = baseG + delta;
+                double b = baseB + delta;
+
+                // Subtle stenciled maintenance warning stripe near edge of plate 3
+                if (accentHazard && cy == 6 && ly >= 56 && ly <= 70 && ((x + y) / 14) % 2 == 0 && (cx % 2 == 0))
+                {
+                    r = 195 + brush; g = 148 + brush; b = 42;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-density industrial heat-exchanger louver grill with riveted steel frame
+    /// and deep recessed warm thermal glow between angled radiator slats.
+    /// </summary>
+    private static void GenerateRadiatorVentPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                bool border = x < 34 || x >= w - 34 || y < 34 || y >= h - 34;
+                bool midBar = System.Math.Abs(x - w / 2) < 14;
+                int noise = (Hash2(x / 2, y / 2) % 9) - 4;
+
+                if (border || midBar)
+                {
+                    double v = 76 + noise;
+                    if (x is 33 or 34 || x == w - 35 || y is 33 or 34 || y == h - 35) v -= 30;
+                    // Perimeter frame bolts
+                    int bx = x % 48, by = y % 48;
+                    if (border && (bx - 24) * (bx - 24) + (by - 24) * (by - 24) < 36) v += 24;
+                    SetPixel(rgba, w, x, y, v - 2, v, v + 4, 255);
+                    continue;
+                }
+
+                // Louvered radiator slats (period 32 px)
+                int sy = y % 32;
+                if (sy < 6)
+                {
+                    // Deep shadowed vent throat with faint warm reactor heat glow!
+                    double heatPulse = 0.65 + 0.35 * System.Math.Sin((x / (double)w) * System.Math.PI);
+                    SetPixel(rgba, w, x, y, 58 + 52 * heatPulse, 26 + 18 * heatPulse, 18, 255);
+                }
+                else if (sy < 11)
+                {
+                    // Bright metallic top bevel of angled louver blade
+                    double v = 118 + noise;
+                    SetPixel(rgba, w, x, y, v, v + 2, v + 6, 255);
+                }
+                else
+                {
+                    // Sloped dark steel slat face shading smoothly downward
+                    double t = (sy - 11) / 21.0;
+                    double v = 86 - t * 44 + noise;
+                    SetPixel(rgba, w, x, y, v - 2, v, v + 4, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+
+    /// <summary>
+    /// Industrial weathered black-and-amber diagonal safety chevron striping.
+    /// </summary>
+    private static void GenerateHazardTrimPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                bool edgeTrim = y < 22 || y >= h - 22;
+                int wear = (Hash2(x / 2, y / 2) % 21) - 10;
+                bool scratch = (Hash2(x, y / 4) % 97) == 0;
+
+                if (edgeTrim)
+                {
+                    double v = 54 + wear * 0.5;
+                    SetPixel(rgba, w, x, y, v, v + 2, v + 5, 255);
+                    continue;
+                }
+
+                bool yellow = (((x + y) / 44) % 2) == 0;
+                double r = yellow ? 214 + wear : 36 + wear * 0.5;
+                double g = yellow ? 156 + wear : 38 + wear * 0.5;
+                double b = yellow ? 28 + wear * 0.4 : 42 + wear * 0.5;
+                if (scratch) { r = 140; g = 144; b = 150; }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+
+    /// <summary>
+    /// Radial concentric magnetic fusion containment grid over blazing cyan-white plasma core.
+    /// </summary>
+    private static void GeneratePlasmaCorePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        double maxR = w * 0.5;
+
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                // Blazing white-hot center -> luminous electric cyan -> deep magnetic rim
+                double core = System.Math.Clamp(1.0 - dist * 0.92, 0.0, 1.0);
+                double ringWave = 0.85 + 0.15 * System.Math.Cos(dist * 26.0);
+                double turb = 0.92 + 0.08 * System.Math.Sin(ang * 12.0 + dist * 10.0);
+
+                // Dark radial magnetic containment stator vanes (6 spokes + concentric ring)
+                double spokeDist = System.Math.Abs(System.Math.Sin(ang * 3.0)) * dist;
+                bool isVane = (spokeDist < 0.032 && dist > 0.22 && dist < 0.94) ||
+                              (System.Math.Abs(dist - 0.62) < 0.028) ||
+                              (dist > 0.90);
+
+                double r, g, b;
+                if (isVane)
+                {
+                    r = 34; g = 52; b = 64;
+                }
+                else
+                {
+                    double intensity = core * ringWave * turb;
+                    r = 40 + 215 * System.Math.Pow(intensity, 1.7);
+                    g = 170 + 85 * System.Math.Pow(intensity, 0.8);
+                    b = 225 + 30 * intensity;
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Running-bond staggered military warship armor hull plating with varied plate widths,
+    /// crisp 3D beveled seams, perimeter rivet lines, recessed service hatches, directional weathering,
+    /// and painted tactical identification bands.
+    /// </summary>
+    private static void GenerateNavalHullPlatingPng(
+        string path, int w, int h,
+        int baseR, int baseG, int baseB,
+        int stripeR, int stripeG, int stripeB,
+        bool addTacticalStripe)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        const int rowH = 128; // 8 horizontal strake courses across 1024 px
+
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / rowH;
+            int ly = y % rowH;
+            // Stagger every other strake course like real riveted/welded naval armor belts!
+            int colW = (row % 3 == 0) ? 256 : 192;
+            int xOff = (row % 2 == 1) ? colW / 2 : 0;
+
+            for (int x = 0; x < w; x++)
+            {
+                int sx = (x + xOff) % w;
+                int col = sx / colW;
+                int lx = sx % colW;
+
+                int pHash = Hash2(col * 17 + row * 31, row * 13 + 7);
+                double toneShift = (pHash % 23) - 11; // distinct factory-forged plate-to-plate tint
+                double brush = (Hash2(x / 6, y) % 9) - 4;
+                // Subtle longitudinal micrometeorite/grime weathering streak
+                double streakHash = (Hash2(x / 3, y / 40) % 100) / 100.0;
+                double grime = streakHash > 0.86 ? -10.0 * (streakHash - 0.86) / 0.14 : 0.0;
+
+                double r = baseR + toneShift + brush + grime;
+                double g = baseG + toneShift + brush + grime;
+                double b = baseB + toneShift * 0.9 + brush + grime;
+
+                // Subtle painted tactical armor trim band along strake 3
+                if (addTacticalStripe && row == 3 && ly >= 42 && ly <= 64)
+                {
+                    bool dash = ((x / 48) % 5) != 0;
+                    if (dash)
+                    {
+                        r = stripeR + brush;
+                        g = stripeG + brush;
+                        b = stripeB + brush * 0.6;
+                    }
+                }
+
+                // Crisp recessed panel weld grooves & metallic edge highlight bevels
+                bool seamH = ly < 3 || ly >= rowH - 3;
+                bool seamV = lx < 3 || lx >= colW - 3;
+                bool hiBevel = (ly == 3 || lx == 3) && !seamH && !seamV;
+                bool loBevel = (ly == rowH - 4 || lx == colW - 4) && !seamH && !seamV;
+
+                if (seamH || seamV)
+                {
+                    r -= 46; g -= 48; b -= 46;
+                }
+                else if (hiBevel)
+                {
+                    r += 18; g += 18; b += 17;
+                }
+                else if (loBevel)
+                {
+                    r -= 16; g -= 16; b -= 15;
+                }
+
+                // Seam grime halo right beside weld lines
+                if (!seamH && !seamV && (ly is >= 4 and <= 11 || ly is >= rowH - 12 and <= rowH - 5))
+                {
+                    r *= 0.94; g *= 0.94; b *= 0.94;
+                }
+
+                // Periodic industrial edge rivets along plate borders
+                if (!seamH && !seamV)
+                {
+                    bool onTopBotRivetLine = (ly >= 10 && ly <= 14) || (ly >= rowH - 15 && ly <= rowH - 11);
+                    if (onTopBotRivetLine && (lx % 24 is >= 10 and <= 13) && lx > 8 && lx < colW - 8)
+                    {
+                        bool bright = (lx % 24) <= 11;
+                        double rv = bright ? 16 : -22;
+                        r += rv; g += rv; b += rv;
+                    }
+                }
+
+                // Recessed inspection access hatches with double seam & corner fasteners on selected plates
+                if ((pHash % 5) == 0 && lx >= 28 && lx <= colW - 28 && ly >= 24 && ly <= rowH - 24)
+                {
+                    r -= 9; g -= 9; b -= 8;
+                    if (lx is 28 or 29 || lx == colW - 28 || lx == colW - 29 ||
+                        ly is 24 or 25 || ly == rowH - 24 || ly == rowH - 25)
+                    {
+                        r -= 28; g -= 28; b -= 28;
+                    }
+                    // Diagonal ventilation micro-slits inside hatch
+                    if (lx >= 42 && lx <= 76 && ly >= 42 && ly <= rowH - 42 && (ly % 8) < 3)
+                    {
+                        r -= 32; g -= 32; b -= 30;
+                    }
+                }
+
+                // Subtle bare-steel edge scratches near corners
+                if ((Hash2(x / 2, y) % 389) == 0 && (ly < 24 || ly > rowH - 24))
+                {
+                    r += 26; g += 28; b += 30;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy cast dark gunmetal keel box-girder plating with structural cross-ribs,
+    /// bolted splice flanges, and recessed industrial conduit grates.
+    /// </summary>
+    private static void GenerateKeelStructuralPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int bandY = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int cellX = x % 128;
+                int hash = Hash2(x / 128, y / 128);
+                double grain = (Hash2(x / 3, y) % 9) - 4;
+                double v = 54 + (hash % 13) - 6 + grain;
+
+                // Heavy transverse cast-steel box girder ribs
+                if (bandY < 20 || bandY > 108)
+                {
+                    v += 16;
+                    if (bandY is 19 or 109) v -= 28;
+                    int bx = x % 24;
+                    int by = bandY < 20 ? bandY - 10 : bandY - 118;
+                    if ((bx - 12) * (bx - 12) + by * by < 18)
+                        v += (bx < 12) ? 18 : -20;
+                }
+                else
+                {
+                    // Recessed structural bay with diagonal X-gusset shadow & longitudinal ribs
+                    if (cellX < 8 || cellX > 120) v += 12;
+                    else if ((x % 16) < 3) v -= 14;
+                }
+
+                SetPixel(rgba, w, x, y, v - 2, v, v + 5, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Armored ventral auxiliary drop-bay / docking clamshell door plating with diagonal hazard border,
+    /// hydraulic locking latches, central split seam, and directional bay guide markings.
+    /// </summary>
+    private static void GenerateVentralBayDoorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 3, y / 2) % 11) - 5;
+                bool border = x < 44 || x >= w - 44 || y < 44 || y >= h - 44;
+                bool innerFrame = (x >= 44 && x < 72) || (x >= w - 72 && x < w - 44) ||
+                                  (y >= 44 && y < 72) || (y >= h - 72 && y < h - 44);
+
+                if (border)
+                {
+                    double v = 58 + grain;
+                    SetPixel(rgba, w, x, y, v - 1, v + 1, v + 4, 255);
+                    continue;
+                }
+                if (innerFrame)
+                {
+                    bool yellow = (((x + y) / 28) % 2) == 0;
+                    double r = yellow ? 204 + grain : 38 + grain * 0.5;
+                    double g = yellow ? 148 + grain : 40 + grain * 0.5;
+                    double b = yellow ? 32 + grain * 0.4 : 44 + grain * 0.5;
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                    continue;
+                }
+
+                // Heavy armored door panels split cleanly down the centerline (x = w/2)
+                double rv = 76 + grain;
+                double gv = 84 + grain;
+                double bv = 78 + grain;
+
+                // Corrugated blast stiffening ribs running across door leaves
+                int rib = y % 64;
+                if (rib < 6) { rv -= 24; gv -= 24; bv -= 22; }
+                else if (rib < 10) { rv += 14; gv += 14; bv += 13; }
+
+                // Centerline clamshell split seal + heavy hydraulic locking dogs
+                int dxMid = System.Math.Abs(x - w / 2);
+                if (dxMid < 5) { rv = 22; gv = 24; bv = 28; }
+                else if (dxMid < 26 && ((y / 96) % 2 == 0) && (y % 96) > 22 && (y % 96) < 74)
+                {
+                    rv = 128 + grain; gv = 132 + grain; bv = 136 + grain;
+                }
+
+                // Glowing amber center docking alignment chevron dashes near top/bottom
+                if (dxMid > 55 && dxMid < 85 && (y % 128) < 42 && y > 120 && y < h - 120)
+                {
+                    rv = 216; gv = 166; bv = 48;
+                }
+
+                SetPixel(rgba, w, x, y, rv, gv, bv, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Circular armored ventral sensor / shield-condenser emitter grid with concentric titanium baffles
+    /// and a crisp cyan-teal diagnostic core ring.
+    /// </summary>
+    private static void GenerateSensorEmitterPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5, maxR = w * 0.5;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double r = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double grain = (Hash2(x, y) % 9) - 4;
+
+                if (r > 0.94)
+                {
+                    SetPixel(rgba, w, x, y, 42 + grain, 46 + grain, 52 + grain, 255);
+                    continue;
+                }
+
+                // Concentric cooling/emitter rings
+                bool outerGlow = r is >= 0.66 and <= 0.76;
+                bool innerGlow = r is >= 0.24 and <= 0.36;
+                double spoke = System.Math.Abs(System.Math.Sin(ang * 4.0));
+                bool onSpoke = spoke < 0.08 && r > 0.16;
+
+                if (onSpoke)
+                {
+                    SetPixel(rgba, w, x, y, 52 + grain, 58 + grain, 64 + grain, 255);
+                }
+                else if (outerGlow || innerGlow)
+                {
+                    double pulse = 0.85 + 0.15 * System.Math.Sin(ang * 8.0);
+                    SetPixel(rgba, w, x, y, 48 * pulse, 210 * pulse, 232 * pulse, 255);
+                }
+                else if (r < 0.18)
+                {
+                    SetPixel(rgba, w, x, y, 90 + grain, 102 + grain, 110 + grain, 255);
+                }
+                else
+                {
+                    // Concentric machined baffle louvers
+                    double baffle = (((int)(r * 36)) % 2 == 0) ? 74 : 46;
+                    SetPixel(rgba, w, x, y, baffle + grain, baffle + 6 + grain, baffle + 10 + grain, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Dark olive-drab dorsal capital-ship weather deck plating with riveted panels,
+    /// central industrial anti-slip walkway grating, yellow safety guide dashes, and blast hatches.
+    /// </summary>
+    private static void GenerateDorsalDeckOlivePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        const int cell = 128;
+        for (int y = 0; y < h; y++)
+        {
+            int py = y / cell;
+            int ly = y % cell;
+            bool inWalkway = y >= 430 && y <= 594;
+            bool onSafetyLine = (y >= 414 && y <= 426) || (y >= 598 && y <= 610);
+
+            for (int x = 0; x < w; x++)
+            {
+                int px = x / cell;
+                int lx = x % cell;
+                int hash = Hash2(px * 19 + py * 7, py * 23 + 3);
+                double grain = (Hash2(x / 4, y / 2) % 9) - 4;
+
+                double r = 82 + (hash % 15) - 7 + grain;
+                double g = 100 + (hash % 15) - 7 + grain;
+                double b = 76 + (hash % 13) - 6 + grain;
+
+                if (inWalkway)
+                {
+                    // Dark diamond-plate / grated industrial service catwalk down center of dorsal deck
+                    bool grate = ((x % 16) < 4) || ((y % 16) < 4);
+                    double gv = grate ? 72 + grain : 44 + grain;
+                    r = gv - 2; g = gv + 2; b = gv + 4;
+                }
+                else if (onSafetyLine && ((x / 36) % 2 == 0))
+                {
+                    r = 198 + grain; g = 152 + grain; b = 38;
+                }
+                else
+                {
+                    bool seam = lx < 3 || lx >= cell - 3 || ly < 3 || ly >= cell - 3;
+                    bool bevel = (lx == 3 || ly == 3) && !seam;
+                    if (seam) { r -= 34; g -= 36; b -= 32; }
+                    else if (bevel) { r += 14; g += 15; b += 13; }
+
+                    // Bolted deck equipment hatches
+                    if ((hash % 4) == 0 && lx >= 24 && lx <= 104 && ly >= 24 && ly <= 104)
+                    {
+                        r -= 8; g -= 8; b -= 7;
+                        if (lx is 24 or 25 or 103 or 104 || ly is 24 or 25 or 103 or 104)
+                        {
+                            r -= 24; g -= 24; b -= 22;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Armored warship casemate hull belt plating featuring recessed horizontal armored viewport strips
+    /// (mix of warm amber-lit crew decks and darkened shuttered ports) framed by blast mullions &amp; rivets.
+    /// </summary>
+    private static void GenerateCasemateViewportBeltPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        const int rowH = 128;
+        const int colW = 192;
+
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / rowH;
+            int ly = y % rowH;
+            int xOff = (row % 2 == 1) ? colW / 2 : 0;
+
+            for (int x = 0; x < w; x++)
+            {
+                int sx = (x + xOff) % w;
+                int col = sx / colW;
+                int lx = sx % colW;
+                int pHash = Hash2(col * 29 + row * 13, row * 17 + 5);
+                double grain = (Hash2(x / 5, y) % 9) - 4;
+
+                double r = 132 + (pHash % 19) - 9 + grain;
+                double g = 148 + (pHash % 19) - 9 + grain;
+                double b = 132 + (pHash % 17) - 8 + grain;
+
+                // Panel seams & bevels
+                bool seam = ly < 3 || ly >= rowH - 3 || lx < 3 || lx >= colW - 3;
+                if (seam) { r -= 42; g -= 44; b -= 42; }
+                else if (ly == 3 || lx == 3) { r += 16; g += 16; b += 15; }
+
+                // Recessed armored deck viewport slit band across rows 2 & 5!
+                if ((row == 2 || row == 5) && ly >= 46 && ly <= 82)
+                {
+                    // Dark armored window frame coaming
+                    if (ly < 52 || ly > 76)
+                    {
+                        r = 40 + grain; g = 44 + grain; b = 48 + grain;
+                    }
+                    else
+                    {
+                        int winIdx = x / 28;
+                        int wx = x % 28;
+                        if (wx < 6 || wx > 23)
+                        {
+                            // Heavy armored vertical window mullion
+                            r = 46 + grain; g = 50 + grain; b = 54 + grain;
+                        }
+                        else
+                        {
+                            // Realistic pattern: ~55% warm illuminated crew cabins, ~45% dark shuttered bays
+                            int wHash = Hash2(winIdx, row * 41 + 9);
+                            if ((wHash % 11) < 6)
+                            {
+                                double warm = 0.85 + 0.15 * ((wHash % 5) / 4.0);
+                                r = 248 * warm; g = 204 * warm; b = 112 * warm;
+                            }
+                            else
+                            {
+                                r = 28; g = 34; b = 42;
+                            }
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Blast-scorched dark gunmetal VLS missile silo deck plating with diagonal yellow-black blast perimeter
+    /// and riveted deflector panels.
+    /// </summary>
+    private static void GenerateVlsSiloDeckPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y / 2) % 11) - 5;
+                bool outerTrim = x < 24 || x >= w - 24 || y < 24 || y >= h - 24;
+                bool hazardBorder = !outerTrim && (x < 46 || x >= w - 46 || y < 46 || y >= h - 46);
+
+                if (outerTrim)
+                {
+                    double v = 54 + grain;
+                    SetPixel(rgba, w, x, y, v - 1, v + 1, v + 5, 255);
+                }
+                else if (hazardBorder)
+                {
+                    bool yellow = (((x + y) / 22) % 2) == 0;
+                    double r = yellow ? 210 + grain : 36 + grain * 0.5;
+                    double g = yellow ? 152 + grain : 38 + grain * 0.5;
+                    double b = yellow ? 28 + grain * 0.4 : 42 + grain * 0.5;
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                }
+                else
+                {
+                    // Dark heat-scorched silo deck grid with riveted seam dividers
+                    int lx = x % 64, ly = y % 64;
+                    double v = 46 + grain;
+                    if (lx < 3 || ly < 3) v -= 18;
+                    else if (lx == 3 || ly == 3) v += 12;
+                    // Subtle blast soot around center launch cells
+                    double dx = (x - w * 0.5) / (w * 0.5);
+                    double dy = (y - h * 0.5) / (h * 0.5);
+                    double soot = System.Math.Max(0, 1.0 - (dx * dx + dy * dy));
+                    v -= soot * 10;
+                    SetPixel(rgba, w, x, y, v, v + 1, v + 4, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Illuminated panoramic capital-ship command bridge viewport texture:
+    /// heavy dark titanium frame &amp; angled armored window mullions revealing warm amber-gold
+    /// tactical CIC consoles and a subtle cyan holographic command display in the center!
+    /// </summary>
+    private static void GenerateBridgeViewportGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h;
+            bool frameH = y < 44 || y >= h - 44;
+            bool sillBevel = (y >= 44 && y < 56) || (y >= h - 56 && y < h - 44);
+
+            for (int x = 0; x < w; x++)
+            {
+                double uNorm = x / (double)w;
+                double grain = (Hash2(x / 2, y / 2) % 9) - 4;
+
+                // 6 wide armored panoramic bridge panes separated by heavy vertical titanium mullions
+                int pane = x / 170;
+                int lx = x % 170;
+                bool mullion = lx < 14 || lx > 156 || x < 18 || x >= w - 18;
+
+                if (frameH || mullion)
+                {
+                    double v = 42 + grain;
+                    if (lx is 14 or 15 or 155 or 156) v += 14;
+                    SetPixel(rgba, w, x, y, v - 1, v + 2, v + 6, 255);
+                    continue;
+                }
+                if (sillBevel)
+                {
+                    double v = 64 + grain;
+                    SetPixel(rgba, w, x, y, v, v + 3, v + 8, 255);
+                    continue;
+                }
+
+                // Interior CIC lighting: bright warm amber command deck below, cooler cyan holo-glow in center panes!
+                double centerFactor = System.Math.Max(0.0, 1.0 - System.Math.Abs(uNorm - 0.5) * 2.4);
+                double floorGlow = System.Math.Pow(System.Math.Clamp((vNorm - 0.20) / 0.72, 0.0, 1.0), 1.25);
+
+                // Subtle console indicator bars near lower window sill
+                bool consoleLine = vNorm > 0.68 && vNorm < 0.80 && ((x % 22) < 14);
+                // Ceiling dark structural rib overhang near top of pane
+                double ceilingShade = vNorm < 0.28 ? (vNorm / 0.28) : 1.0;
+
+                double r = (88 + 168 * floorGlow) * ceilingShade;
+                double g = (102 + 114 * floorGlow + 42 * centerFactor) * ceilingShade;
+                double b = (92 + 34 * floorGlow + 128 * centerFactor) * ceilingShade;
+
+                if (consoleLine)
+                {
+                    bool isCyanPip = ((x / 22) + pane) % 3 == 0;
+                    if (isCyanPip) { r = 82; g = 236; b = 255; }
+                    else { r = 255; g = 198; b = 88; }
+                }
+
+                // Subtle diagonal glass specular reflection streak
+                double refl = System.Math.Abs(((uNorm * 2.4 + vNorm * 0.9) % 1.0) - 0.5);
+                if (refl < 0.045)
+                {
+                    r += 28; g += 36; b += 42;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Active Electronically Scanned Array (AESA) fire-control radar panel texture:
+    /// dark bronze-slate emitter matrix tiles, bolted gunmetal bezel, and glowing emerald active ticks.
+    /// </summary>
+    private static void GeneratePhasedArrayRadarPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x, y) % 9) - 4;
+                bool bezel = x < 34 || x >= w - 34 || y < 34 || y >= h - 34;
+                if (bezel)
+                {
+                    double v = 54 + grain;
+                    // Perimeter hex bolts
+                    if ((x is >= 14 and <= 20 || x >= w - 20 && x <= w - 14) && (y % 48 is >= 20 and <= 26))
+                        v += 28;
+                    SetPixel(rgba, w, x, y, v - 1, v + 1, v + 5, 255);
+                    continue;
+                }
+
+                int tx = x % 24, ty = y % 24;
+                bool gridGap = tx < 3 || ty < 3;
+                int cellHash = Hash2(x / 24, y / 24);
+                if (gridGap)
+                {
+                    SetPixel(rgba, w, x, y, 24, 28, 32, 255);
+                }
+                else
+                {
+                    double r = 68 + (cellHash % 13) - 6 + grain;
+                    double g = 74 + (cellHash % 11) - 5 + grain;
+                    double b = 64 + (cellHash % 9) - 4 + grain;
+                    // Active emerald-cyan transceiver status pip in selected center elements
+                    if ((cellHash % 17) == 0 && tx >= 9 && tx <= 15 && ty >= 9 && ty <= 15)
+                    {
+                        r = 68; g = 238; b = 178;
+                    }
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-tech rapid-fire electromagnetic railgun barrel texture:
+    /// repeating linear-accelerator induction coils, slotted rotary cooling perforations,
+    /// copper superconducting bus rails, glowing emerald-cyan plasma charge cells, and muzzle heat bluing!
+    /// </summary>
+    private static void GenerateRailgunBarrelCoilPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h; // 0 = breech, 1 = muzzle end
+            double muzzleHeat = System.Math.Pow(System.Math.Max(0.0, (vNorm - 0.65) / 0.35), 1.5);
+            int coilBand = y % 64;
+
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 3, y) % 9) - 4;
+                double v = 58 + grain;
+
+                // Longitudinal machined rotary barrel flutes & heat-dissipation cooling slots
+                int slotX = x % 32;
+                bool inCoolingSlot = (slotX >= 6 && slotX <= 14) && (coilBand >= 14 && coilBand <= 48);
+                bool inCopperBus = (x >= 230 && x <= 262) || (x >= 760 && x <= 792);
+                bool inChargeCell = (coilBand >= 24 && coilBand <= 38) && ((x % 128) >= 48 && (x % 128) <= 80);
+
+                if (inChargeCell)
+                {
+                    // Glowing emerald-cyan magnetic accelerator charge cell window!
+                    double pulse = 0.80 + 0.20 * System.Math.Sin((x % 32) * 0.2);
+                    SetPixel(rgba, w, x, y, 42 * pulse, 238 * pulse, 188 * pulse, 255);
+                    continue;
+                }
+
+                if (inCopperBus && coilBand >= 8 && coilBand <= 56)
+                {
+                    // Copper superconducting induction bus bar running down the barrel!
+                    double r = 168 + grain;
+                    double g = 112 + grain;
+                    double b = 68 + grain * 0.5;
+                    if (coilBand % 16 < 3) { r -= 38; g -= 28; b -= 18; }
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                    continue;
+                }
+
+                if (coilBand < 8 || coilBand >= 56)
+                {
+                    // Heavy raised machined titanium induction collar ring with bolts
+                    v += 22;
+                    if (coilBand is 7 or 56) v -= 36;
+                    if ((x % 32) is >= 14 and <= 18 && (coilBand is >= 2 and <= 5)) v += 24;
+                }
+                else if (inCoolingSlot)
+                {
+                    // Deep dark recessed rapid-fire heat vent perforation with faint cyan plasma reflection
+                    SetPixel(rgba, w, x, y, 22, 42 + muzzleHeat * 25, 48 + muzzleHeat * 40, 255);
+                    continue;
+                }
+
+                double rr = v - 2 + muzzleHeat * 28;
+                double gg = v + 2 + muzzleHeat * 8;
+                double bb = v + 8 + muzzleHeat * 36;
+                SetPixel(rgba, w, x, y, rr, gg, bb, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-energy rotary capacitor / rapid-feed autoloader drum texture with dark gunmetal ribs
+    /// and glowing cyan-emerald energy charge level bars.
+    /// </summary>
+    private static void GenerateCapacitorDrumPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int band = y % 64;
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                int seg = x % 64;
+                bool isGlowCell = (band >= 20 && band <= 44) && (seg >= 16 && seg <= 48) && ((y / 64) % 2 == 1);
+                if (isGlowCell)
+                {
+                    bool barGap = (seg % 8) < 2;
+                    if (barGap) SetPixel(rgba, w, x, y, 24, 30, 34, 255);
+                    else SetPixel(rgba, w, x, y, 48, 226, 206, 255);
+                    continue;
+                }
+
+                double v = 54 + grain;
+                if (band < 6 || band > 58) v -= 24;
+                else if (seg < 5 || seg > 59) v += 16;
+                SetPixel(rgba, w, x, y, v - 1, v + 3, v + 5, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static int Hash2(int x, int y)
+    {
+        unchecked
+        {
+            int h = x * 374761393 + y * 668265263;
+            h = (h ^ (h >> 13)) * 1274126177;
+            return (h ^ (h >> 16)) & 0x7FFFFFFF;
+        }
+    }
+
+    private static void SetPixel(byte[] rgba, int w, int x, int y, double r, double g, double b, byte a)
+    {
+        int i = (y * w + x) * 4;
+        rgba[i] = (byte)System.Math.Clamp((int)r, 0, 255);
+        rgba[i + 1] = (byte)System.Math.Clamp((int)g, 0, 255);
+        rgba[i + 2] = (byte)System.Math.Clamp((int)b, 0, 255);
+        rgba[i + 3] = a;
+    }
+
+    /// <summary>
+    /// Writes a standard uncompressed-filter RGBA PNG using .NET ZLibStream + IEEE CRC32 (zero external dependencies).
+    /// </summary>
+    public static void WriteRgbaPng(string path, int width, int height, byte[] rgba)
+    {
+        using var fs = File.Create(path);
+        // PNG Signature
+        fs.Write([137, 80, 78, 71, 13, 10, 26, 10]);
+
+        // IHDR
+        byte[] ihdr = new byte[13];
+        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(0, 4), width);
+        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(4, 4), height);
+        ihdr[8] = 8; // bit depth
+        ihdr[9] = 6; // color type RGBA
+        ihdr[10] = 0; ihdr[11] = 0; ihdr[12] = 0;
+        WriteChunk(fs, "IHDR", ihdr);
+
+        // IDAT (filter byte 0 per scanline + RGBA bytes compressed with ZLib)
+        byte[] rawScanlines = new byte[height * (1 + width * 4)];
+        int rowBytes = width * 4;
+        for (int y = 0; y < height; y++)
+        {
+            int dst = y * (1 + rowBytes);
+            rawScanlines[dst] = 0;
+            Buffer.BlockCopy(rgba, y * rowBytes, rawScanlines, dst + 1, rowBytes);
+        }
+
+        byte[] compressed;
+        using (var ms = new MemoryStream())
+        {
+            using (var zlib = new ZLibStream(ms, CompressionLevel.Fastest, leaveOpen: true))
+                zlib.Write(rawScanlines, 0, rawScanlines.Length);
+            compressed = ms.ToArray();
+        }
+        WriteChunk(fs, "IDAT", compressed);
+
+        // IEND
+        WriteChunk(fs, "IEND", []);
+    }
+
+    private static void WriteChunk(Stream s, string type, byte[] data)
+    {
+        byte[] lenBuf = new byte[4];
+        BinaryPrimitives.WriteInt32BigEndian(lenBuf, data.Length);
+        s.Write(lenBuf);
+
+        byte[] typeBytes = System.Text.Encoding.ASCII.GetBytes(type);
+        s.Write(typeBytes);
+        if (data.Length > 0) s.Write(data);
+
+        uint crc = ComputeCrc32(typeBytes, data);
+        byte[] crcBuf = new byte[4];
+        BinaryPrimitives.WriteUInt32BigEndian(crcBuf, crc);
+        s.Write(crcBuf);
+    }
+
+    private static readonly uint[] CrcTable = BuildCrcTable();
+    private static uint[] BuildCrcTable()
+    {
+        var t = new uint[256];
+        for (uint n = 0; n < 256; n++)
+        {
+            uint c = n;
+            for (int k = 0; k < 8; k++)
+                c = (c & 1) != 0 ? 0xEDB88320u ^ (c >> 1) : c >> 1;
+            t[n] = c;
+        }
+        return t;
+    }
+
+    private static uint ComputeCrc32(byte[] a, byte[] b)
+    {
+        uint c = 0xFFFFFFFFu;
+        foreach (byte x in a) c = CrcTable[(c ^ x) & 0xFF] ^ (c >> 8);
+        foreach (byte x in b) c = CrcTable[(c ^ x) & 0xFF] ^ (c >> 8);
+        return c ^ 0xFFFFFFFFu;
+    }
+}
