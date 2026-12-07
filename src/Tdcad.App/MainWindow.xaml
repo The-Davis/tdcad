@@ -67,6 +67,8 @@
             </MenuItem>
 
             <MenuItem Header="_Tools">
+                <MenuItem Header="_Film Studio (Animate &amp; Render Movie)..." Click="OpenFilmStudio_Click"/>
+                <Separator/>
                 <MenuItem Header="New _Material / Import Texture..." Click="NewMaterial_Click"/>
                 <MenuItem Header="_Greeble Generator..." Click="InsertGreeble_Click"/>
                 <MenuItem Header="_Clear Face Workplane" Click="ClearWorkplane_Click"/>
@@ -104,6 +106,9 @@
                               ToolTip="Bilateral X-Symmetry: moving, rotating, deleting, or inserting off-center parts automatically updates their mirrored twin across X=0"/>
                     <Button Content="Mirror X" Padding="7,2" Margin="8,0,0,0" FontSize="11"
                             Click="MirrorSelectedX_Click" ToolTip="Duplicate &amp; mirror selected element(s) across X=0"/>
+                    <Button Content="🎬 Film Studio" Padding="8,2" Margin="8,0,0,0" FontSize="11.5"
+                            Background="#1B3252" Foreground="#7DD3FC" BorderBrush="#38BDF8" FontWeight="SemiBold"
+                            Click="OpenFilmStudio_Click" ToolTip="Open TDCAD Film Studio to animate ships, add VFX &amp; audio, and render MP4 movies"/>
                 </StackPanel>
 
                 <TextBlock x:Name="ModeScaleSummaryText" DockPanel.Dock="Right" VerticalAlignment="Center"

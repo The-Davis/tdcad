@@ -1,0 +1,113 @@
+using Tdcad.Core.FilmStudio;
+
+namespace Tdcad.Core.Tests;
+
+public sealed class FilmStudioTests
+{
+    private static string? FindAvengerModelDir()
+    {
+        var cur = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Avenger Class Battlecruiser");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        return null;
+    }
+
+    [Fact]
+    public void AvengerShowcaseDirector_ProducesAllRequiredVfxAndVariesBySeed()
+    {
+        string? modelDir = FindAvengerModelDir();
+        if (modelDir is null) return;
+
+        var assets = new FilmAssetLibrary(modelDir);
+        AvengerShipRig.LoadAssets(assets);
+
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetStaticHull));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetHellgunTurret));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetHellgunBarrels));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetMissile));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetPdTurretHead));
+        Assert.True(assets.Assets.ContainsKey(AvengerShipRig.AssetPdBarrels));
+
+        var cfgA = new FilmProjectConfig { DurationSeconds = 10.0, Fps = 20, Seed = 101, ModelBaseDirectory = modelDir };
+        var cfgB = new FilmProjectConfig { DurationSeconds = 10.0, Fps = 20, Seed = 909, ModelBaseDirectory = modelDir };
+
+        var dirA1 = FilmStudioRegistry.CreateDirector(cfgA, assets);
+        var dirA2 = FilmStudioRegistry.CreateDirector(cfgA, assets);
+        var dirB  = FilmStudioRegistry.CreateDirector(cfgB, assets);
+
+        Assert.Equal(200, dirA1.Frames.Count);
+        Assert.Equal(200, dirA1.AudioTelemetry.Count);
+
+        // Determinism: identical seed yields identical camera & audio event count
+        Assert.Equal(dirA1.AudioEvents.Count, dirA2.AudioEvents.Count);
+        Assert.Equal(dirA1.Frames[100].Camera.Eye.X, dirA2.Frames[100].Camera.Eye.X, 6);
+
+        // Seed randomization: different seeds vary flight/camera choreography
+        Assert.True((dirA1.Frames[100].Camera.Eye - dirB.Frames[100].Camera.Eye).Length > 1.0);
+
+        // Verify acceleration-driven engine pulse rate & glow variation (burn vs. deceleration!)
+        float minAccel = dirA1.AudioTelemetry.Min(t => t.EngineAcceleration01);
+        float maxAccel = dirA1.AudioTelemetry.Max(t => t.EngineAcceleration01);
+        float minPulse = dirA1.AudioTelemetry.Min(t => t.EnginePulseRateHz);
+        float maxPulse = dirA1.AudioTelemetry.Max(t => t.EnginePulseRateHz);
+        Assert.True(maxAccel - minAccel > 0.5f, $"Expected clear acceleration/deceleration contrast, got {minAccel:0.00}..{maxAccel:0.00}");
+        Assert.True(maxPulse > minPulse * 2.5f, $"Expected engine pulse rate to scale with acceleration, got {minPulse:0.0}..{maxPulse:0.0} Hz");
+
+        // Verify all required weapon & VFX systems fire during the showcase
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.MissileBayDoorServo);
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.MissileLaunch);
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.PointDefenseShot);
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.HellgunShot);
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.SpinalMacCharge);
+        Assert.Contains(dirA1.AudioEvents, e => e.Kind == FilmAudioEventKind.SpinalMacBlast);
+
+        // Verify particles (blue engine + orange missiles), gauss lightning arcs, beams, and MAC shockwave rings
+        Assert.Contains(dirA1.Frames, f => f.Particles.Any(p => p.B > 0.8f && p.R < 0.4f)); // Blue engine particles
+        Assert.Contains(dirA1.Frames, f => f.Particles.Any(p => p.R > 0.9f && p.G > 0.25f && p.B < 0.2f)); // Orange missile particles
+        Assert.Contains(dirA1.Frames, f => f.LightningArcs.Count > 4); // Hellgun & Spinal MAC gauss arcs
+        Assert.Contains(dirA1.Frames, f => f.ShockRings.Count >= 3); // Heroic Spinal MAC blast shockwaves
+    }
+
+    [Fact]
+    public void FilmAudioSynthesizer_SynthesizesNonSilentStereoPcmAndValidWav()
+    {
+        var telemetry = new List<FilmAudioTelemetry>
+        {
+            new(0.0, 0.5f, 0.2f, 4.0f, 0.8f, 0.0f, 0.0f, 0),
+            new(1.0, 1.0f, 1.0f, 16.0f, 1.0f, -0.2f, 0.8f, 4),
+            new(2.0, 0.4f, 0.1f, 3.0f, 0.7f, 0.2f, 0.0f, 0)
+        };
+        var events = new List<FilmAudioEvent>
+        {
+            new(0.2, FilmAudioEventKind.MissileLaunch, 0.9f, -0.4f, 1.0f, 0.5),
+            new(0.5, FilmAudioEventKind.PointDefenseShot, 0.5f, 0.3f, 1.0f, 0.08),
+            new(0.7, FilmAudioEventKind.HellgunShot, 0.8f, 0.1f, 1.0f, 0.16),
+            new(0.8, FilmAudioEventKind.HellgunGaussCrackle, 0.5f, 0.1f, 1.0f, 0.12),
+            new(1.0, FilmAudioEventKind.SpinalMacCharge, 1.0f, 0.0f, 1.0f, 0.5),
+            new(1.5, FilmAudioEventKind.SpinalMacBlast, 1.0f, 0.0f, 1.0f, 0.5)
+        };
+
+        short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, telemetry, events, seed: 42);
+        Assert.Equal(FilmAudioSynthesizer.SampleRate * 2 * 2, pcm.Length);
+        int peak = pcm.Max(s => System.Math.Abs((int)s));
+        Assert.True(peak > 12_000, $"Expected punchy synthesized waveform peak > 12000, got {peak}");
+
+        string tmpWav = Path.Combine(Path.GetTempPath(), $"tdcad_audio_{Guid.NewGuid():N}.wav");
+        try
+        {
+            FilmAudioSynthesizer.WriteWavFile(tmpWav, pcm);
+            byte[] header = File.ReadAllBytes(tmpWav).Take(12).ToArray();
+            Assert.Equal("RIFF", System.Text.Encoding.ASCII.GetString(header, 0, 4));
+            Assert.Equal("WAVE", System.Text.Encoding.ASCII.GetString(header, 8, 4));
+        }
+        finally
+        {
+            if (File.Exists(tmpWav)) File.Delete(tmpWav);
+        }
+    }
+}
