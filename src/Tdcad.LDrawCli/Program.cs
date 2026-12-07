@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Text;
+using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
 
 if (args.Length == 0 || args[0] is "-h" or "--help")
@@ -31,6 +32,8 @@ var opts = new LDrawImportOptions
     ModernizeSciFiMaterials = !HasFlag("--raw-materials"),
     IncludeEdgeLines = HasFlag("--edge-lines"),
     PreserveSubmodelBlocks = HasFlag("--submodels"),
+    PreserveExternalSubmodelRefs = HasFlag("--preserve-refs"),
+    CenterModelOnOrigin = !HasFlag("--preserve-refs") && !HasFlag("--no-center"),
     KeepLayerPerSubmodel = true
 };
 
@@ -93,6 +96,28 @@ switch (command)
         Console.WriteLine($"  Bounds (m): {rep.BoundsMeters.Size.X:0.00} W x {rep.BoundsMeters.Size.Y:0.00} H x {rep.BoundsMeters.Size.Z:0.00} L");
         if (rep.MissingParts.Count > 0)
             Console.WriteLine($"  Missing Parts ({rep.MissingParts.Count}): {string.Join(", ", rep.MissingParts)}");
+        return 0;
+    }
+
+    case "folder":
+    {
+        string? inDir = GetArg("--in");
+        if (string.IsNullOrWhiteSpace(inDir) || !Directory.Exists(inDir))
+        {
+            Console.Error.WriteLine("Missing or invalid --in <directory>");
+            return 2;
+        }
+        string outDir = GetArg("--out", inDir)!;
+        var rep = LDrawConverter.ConvertModelDirectoryPreservingRefs(inDir, outDir, opts);
+        Console.WriteLine($"Converted {rep.FilesConverted} .ldr files -> {outDir} (Preserved {rep.TotalSubmodelRefsEmitted} external sub-model REF links)");
+        foreach (string f in rep.OutputFiles)
+            Console.WriteLine("  " + Path.GetFileName(f));
+        if (rep.FailedCount > 0)
+        {
+            Console.WriteLine($"Failed: {rep.FailedCount}");
+            foreach (string e in rep.Errors) Console.WriteLine("  " + e);
+            return 1;
+        }
         return 0;
     }
 
@@ -181,6 +206,126 @@ switch (command)
         return 0;
     }
 
+    case "kirov-head":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovHeadBuilder.BuildStandaloneHead(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Hammerhead Bow -> {rep.HeadSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.ArticulatedTurretCount} 2-axis turrets, {rep.VlsPodCount} hinged cobalt VLS pods)");
+        return 0;
+    }
+
+    case "kirov-spine":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovSpineBuilder.BuildStandaloneSpines(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Armored Midship Spine ->");
+        Console.WriteLine($"  Port Half:      {rep.Spine1SubmodelPath} ({rep.Spine1Elements:N0} elements)");
+        Console.WriteLine($"  Starboard+Core: {rep.Spine2SubmodelPath} ({rep.Spine2Elements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Armament: {rep.ArticulatedTurretCount} 2-axis turrets, {rep.TorpedoCasemateCount} twin-cell broadside torpedo casemates");
+        return 0;
+    }
+
+    case "kirov-top-bottomdeck":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovTopBottomDeckBuilder.BuildStandaloneDeck(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Dorsal/Ventral Citadel Deck -> {rep.DeckSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.ArticulatedTurretCount} 2-axis turrets, {rep.VlsPodCount} corner 8-cell VLS drums)");
+        return 0;
+    }
+
+    case "kirov-side-decks":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovSideDeckBuilder.BuildStandaloneSideDecks(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov 37-deg Broadside Wing Decks ->");
+        Console.WriteLine($"  Left-Chine  (side-deckl): {rep.SideDeckLeftPath} ({rep.SideDeckLeftElements:N0} elements)");
+        Console.WriteLine($"  Right-Chine (side-deckr): {rep.SideDeckRightPath} ({rep.SideDeckRightElements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Armament per deck (4x ship-wide): {rep.ArticulatedTurretCountPerDeck} 2-axis twin turrets, {rep.TorpedoDrumCountPerDeck} 4-cell torpedo drums");
+        return 0;
+    }
+
+    case "kirov-rear":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovRearBuilder.BuildStandaloneRear(modelDir);
+        Console.WriteLine($"Built Final Stage 5 Kirov Aft Reactor Core, Stern Drive & Mid-Aft CIC Superstructure ->");
+        Console.WriteLine($"  Rear Skeleton: {rep.RearSkeletonSubmodelPath} ({rep.RearSkeletonElements:N0} elements)");
+        Console.WriteLine($"  Rear Assembly: {rep.RearSubmodelPath} ({rep.RearElements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Systems: {rep.MainEngineNozzleCount} fusion drive nozzles, {rep.ArticulatedTurretCount} 2-axis PD turrets");
+        return 0;
+    }
+
+    case "registry":
+    {
+        string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
+        string modelsDir = GetArg("--models-dir", ModelRegistry.ResolveModelsDirectory(Environment.CurrentDirectory))!;
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+
+        if (sub == "init")
+        {
+            var reg = ModelRegistry.CreateBuiltInDefault();
+            foreach (var entry in reg.Models)
+            {
+                string abs = reg.ResolveAbsoluteModelPath(entry.Id, modelsDir);
+                if (File.Exists(abs))
+                {
+                    entry.CadDimensions = ModelRegistry.MeasureModelFile(abs);
+                    if (entry.Id.Equals("kirov_destroyer", StringComparison.OrdinalIgnoreCase))
+                    {
+                        // Calibrate Kirov's exact canonical length to Avenger's exact CAD scale (same scale!)
+                        var avenger = reg.GetById("avenger_battlecruiser");
+                        double mPerCad = avenger is not null ? avenger.RealMetersPerCadUnit : ScaleConversionRules.StarshipCad010ToRealMeters;
+                        entry.CanonicalLengthMeters = System.Math.Round(entry.CadDimensions.LengthZ * mPerCad, 1);
+                    }
+                }
+            }
+            reg.SaveToFile(regPath);
+            Console.WriteLine($"Initialized & measured TDCAD Model Registry -> {regPath}");
+            sub = "list";
+        }
+
+        if (sub == "list")
+        {
+            var reg = File.Exists(regPath) ? ModelRegistry.LoadFromFile(regPath) : ModelRegistry.CreateBuiltInDefault();
+            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models) — Anchor: {reg.CanonicalAnchorId}");
+            Console.WriteLine($"{"ID",-24} {"Display Name",-30} {"Class",-16} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
+            Console.WriteLine(new string('-', 128));
+            foreach (var m in reg.Models)
+            {
+                string cad = $"{m.CadDimensions.WidthX:0.##} x {m.CadDimensions.HeightY:0.##} x {m.CadDimensions.LengthZ:0.##}";
+                double rel = reg.TryGetById(reg.CanonicalAnchorId, out _)
+                    ? reg.GetRelativeScaleFactor(m.Id, reg.CanonicalAnchorId)
+                    : 1.0;
+                Console.WriteLine($"{m.Id,-24} {m.DisplayName,-30} {m.ScaleClass,-16} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
+            }
+            return 0;
+        }
+
+        if (sub == "measure")
+        {
+            string? input = GetArg("--in");
+            if (string.IsNullOrWhiteSpace(input) || !File.Exists(input))
+            {
+                Console.Error.WriteLine("Provide --in <model.tdcad>");
+                return 2;
+            }
+            var dim = ModelRegistry.MeasureModelFile(input);
+            Console.WriteLine($"Measured {Path.GetFileName(input)}: {dim.WidthX:0.###} W x {dim.HeightY:0.###} H x {dim.LengthZ:0.###} L (CAD units)");
+            Console.WriteLine($"  At CapitalStarship 0.10 scale (x{ScaleConversionRules.StarshipCad010ToRealMeters:0.0000}): {dim.WidthX * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m W x {dim.HeightY * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m H x {dim.LengthZ * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m L");
+            return 0;
+        }
+
+        Console.Error.WriteLine($"Unknown registry subcommand '{sub}'. Use: init | list | measure");
+        return 2;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -194,7 +339,8 @@ static void PrintHelp()
 
         Usage:
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
-          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--preserve-refs] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- folder --in <dir> [--out <dir>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]
@@ -202,5 +348,11 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hellgun [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-head [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-spine [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

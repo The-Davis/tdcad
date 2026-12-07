@@ -19,6 +19,7 @@ public sealed class LDrawImportOptions
     public bool CenterModelOnOrigin { get; set; } = true;     // Centers bounding box XZ on origin
     public bool KeepLayerPerSubmodel { get; set; } = true;    // Assigns each .ldr submodel to its own toggleable LAYER
     public bool PreserveSubmodelBlocks { get; set; } = false; // Packages each .ldr submodel into BEGIN SUBMODEL / END SUBMODEL
+    public bool PreserveExternalSubmodelRefs { get; set; } = false; // Emits REF <child>.tdcad instead of inlining child .ldr submodels!
     public int MaxRecursionDepth { get; set; } = 24;
     public Dictionary<string, string> PartSubstitutions { get; } = new(StringComparer.OrdinalIgnoreCase);
     public HashSet<string> ExcludedSubmodels { get; } = new(StringComparer.OrdinalIgnoreCase);
@@ -51,6 +52,13 @@ public sealed record LDrawLibraryBatchReport(
     int FailedCount,
     List<string> Errors,
     string OutputRoot);
+
+public sealed record LDrawDirectoryBatchReport(
+    int FilesConverted,
+    int TotalSubmodelRefsEmitted,
+    int FailedCount,
+    List<string> OutputFiles,
+    List<string> Errors);
 
 internal readonly struct LDrawMatrix3x4
 {
@@ -166,6 +174,7 @@ public static class LDrawConverter
         var emittedFaces = new List<EmittedFace>();
         var emittedBoxes = new List<JoinedBox>();
         var emittedLines = new List<LineElement>();
+        var emittedRefs  = new List<RefElement>();
         int studsStripped = 0;
         int submodelCount = 0;
 
@@ -436,6 +445,22 @@ public static class LDrawConverter
                             childLayer = SanitizeLayerName(Path.GetFileNameWithoutExtension(refName));
                             submodelLayers.Add(childLayer);
                         }
+
+                        // Preserve external .ldr submodel as a modular TDCAD REF instead of inlining!
+                        if (options.PreserveExternalSubmodelRefs && depth == 0)
+                        {
+                            string targetTdcad = Path.ChangeExtension(Path.GetFileName(refName.Replace('\\', '/')), ".tdcad");
+                            DecomposeLDrawSubmodelToTdcad(combined, options.LduToMeters, out Vec3 refPos, out Vec3 refRot, out Vec3 refScale);
+                            emittedRefs.Add(new RefElement
+                            {
+                                Target = targetTdcad,
+                                Position = refPos,
+                                RotationDeg = refRot,
+                                Scale = refScale,
+                                Layer = childLayer
+                            });
+                            continue;
+                        }
                     }
                     else if (depth <= 2)
                     {
@@ -601,6 +626,20 @@ public static class LDrawConverter
         }
         sb.AppendLine();
 
+        // Emit external sub-model REF lines (when PreserveExternalSubmodelRefs is enabled)
+        if (emittedRefs.Count > 0)
+        {
+            sb.AppendLine($"# --- Preserved External Sub-Model References ({emittedRefs.Count}) ---");
+            foreach (var r in emittedRefs)
+            {
+                if (options.CenterModelOnOrigin && offset.LengthSquared > 1e-12)
+                    r.Position += offset;
+                allElements.Add(r);
+                sb.AppendLine(TdcadSerializer.SerializeElement(r));
+            }
+            sb.AppendLine();
+        }
+
         // Emit geometry grouped cleanly by sub-model layer
         var allLayersWithGeom = emittedBoxes.Select(b => b.Layer)
             .Concat(emittedFaces.Select(f => f.Layer))
@@ -761,6 +800,133 @@ public static class LDrawConverter
 
         return new LDrawLibraryBatchReport(primCount, partCount, failed, errors, outRoot);
     }
+
+    /// <summary>
+    /// Converts every `.ldr` file in <paramref name="sourceDirectory"/> into a corresponding `.tdcad` file
+    /// in <paramref name="outputDirectory"/>, preserving all `.ldr` sub-model references as modular
+    /// `REF &lt;submodel&gt;.tdcad` elements rather than inlining them!
+    /// Disables per-file origin recentering so every sub-model keeps its exact LDraw local origin.
+    /// </summary>
+    public static LDrawDirectoryBatchReport ConvertModelDirectoryPreservingRefs(
+        string sourceDirectory,
+        string outputDirectory,
+        LDrawImportOptions baseOptions)
+    {
+        string fullSrc = Path.GetFullPath(sourceDirectory);
+        string fullOut = Path.GetFullPath(outputDirectory);
+        Directory.CreateDirectory(fullOut);
+
+        var opts = new LDrawImportOptions
+        {
+            LDrawLibraryRoot = baseOptions.LDrawLibraryRoot,
+            LduToMeters = baseOptions.LduToMeters,
+            StripLegoStuds = baseOptions.StripLegoStuds,
+            StripUndersideCavities = baseOptions.StripUndersideCavities,
+            WeldInternalFaces = baseOptions.WeldInternalFaces,
+            JoinAdjacentBlocks = baseOptions.JoinAdjacentBlocks,
+            ModernizeSciFiMaterials = baseOptions.ModernizeSciFiMaterials,
+            IncludeEdgeLines = baseOptions.IncludeEdgeLines,
+            CenterModelOnOrigin = false, // Must preserve true local origins so parent REF transforms align exactly!
+            KeepLayerPerSubmodel = baseOptions.KeepLayerPerSubmodel,
+            PreserveSubmodelBlocks = false,
+            PreserveExternalSubmodelRefs = true,
+            MaxRecursionDepth = baseOptions.MaxRecursionDepth
+        };
+        foreach (var kv in baseOptions.PartSubstitutions) opts.PartSubstitutions[kv.Key] = kv.Value;
+        foreach (var ex in baseOptions.ExcludedSubmodels) opts.ExcludedSubmodels.Add(ex);
+        foreach (var ex in baseOptions.ExcludedParts) opts.ExcludedParts.Add(ex);
+
+        var ldrFiles = Directory.EnumerateFiles(fullSrc, "*.ldr", SearchOption.TopDirectoryOnly)
+            .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
+        var outFiles = new List<string>();
+        var errors = new List<string>();
+        int totalRefs = 0;
+
+        foreach (string ldrPath in ldrFiles)
+        {
+            try
+            {
+                var (tdcadSrc, elements, _) = ConvertModelToTdcad(ldrPath, opts);
+                string outFile = Path.Combine(fullOut, Path.ChangeExtension(Path.GetFileName(ldrPath), ".tdcad"));
+                File.WriteAllText(outFile, tdcadSrc, Encoding.UTF8);
+                outFiles.Add(outFile);
+                totalRefs += elements.OfType<RefElement>().Count();
+            }
+            catch (Exception ex)
+            {
+                errors.Add($"{Path.GetFileName(ldrPath)}: {ex.Message}");
+            }
+        }
+
+        return new LDrawDirectoryBatchReport(outFiles.Count, totalRefs, errors.Count, outFiles, errors);
+    }
+
+    /// <summary>
+    /// Converts an LDraw 3x4 sub-model placement matrix into exact TDCAD `REF` TRS parameters
+    /// (`POS`, `ROT pitch yaw roll`, `SCALE`) using the exact axis-change conjugation `C * R_ldu * C`
+    /// where `C = diag(1, -1, -1)` (180° X rotation mapping LDraw Y-down/-Z-bow to TDCAD Y-up/+Z-bow).
+    /// </summary>
+    internal static void DecomposeLDrawSubmodelToTdcad(
+        LDrawMatrix3x4 m,
+        double scale,
+        out Vec3 pos,
+        out Vec3 rotDeg,
+        out Vec3 scaleVec)
+    {
+        pos = new Vec3(
+            CleanZero(m.Tx * scale),
+            CleanZero(-m.Ty * scale),
+            CleanZero(-m.Tz * scale));
+
+        // Conjugate 3x3: R_tdcad = C * R_ldu * C
+        Vec3 c0 = new( m.A, -m.D, -m.G);
+        Vec3 c1 = new(-m.B,  m.E,  m.H);
+        Vec3 c2 = new(-m.C,  m.F,  m.I);
+
+        double sx = c0.Length;
+        double sy = c1.Length;
+        double sz = c2.Length;
+        if (sx < 1e-8) sx = 1.0;
+        if (sy < 1e-8) sy = 1.0;
+        if (sz < 1e-8) sz = 1.0;
+
+        Vec3 q0 = c0 / sx;
+        Vec3 q1 = c1 / sy;
+        Vec3 q2 = c2 / sz;
+
+        // Handle reflections cleanly via negative X scale so Q is a proper right-handed rotation (det = +1)
+        double det = Vec3.Dot(q0, Vec3.Cross(q1, q2));
+        if (det < 0.0)
+        {
+            sx = -sx;
+            q0 = -q0;
+        }
+
+        // Decompose Q = Rz(rz) * Ry(ry) * Rx(rx) matching Mat4.FromEulerDeg(rx, ry, rz)
+        double sinY = System.Math.Clamp(-q0.Z, -1.0, 1.0);
+        double ry = System.Math.Asin(sinY);
+        double cosY = System.Math.Cos(ry);
+        double rx, rz;
+        if (System.Math.Abs(cosY) > 1e-6)
+        {
+            rx = System.Math.Atan2(q1.Z, q2.Z);
+            rz = System.Math.Atan2(q0.Y, q0.X);
+        }
+        else
+        {
+            rz = 0.0;
+            rx = System.Math.Atan2(-q2.Y, q1.Y);
+        }
+
+        const double radToDeg = 180.0 / System.Math.PI;
+        rotDeg = new Vec3(CleanZero(rx * radToDeg), CleanZero(ry * radToDeg), CleanZero(rz * radToDeg));
+        scaleVec = new Vec3(CleanOne(sx), CleanOne(sy), CleanOne(sz));
+    }
+
+    private static double CleanZero(double v) => System.Math.Abs(v) < 1e-4 ? 0.0 : v;
+    private static double CleanOne(double v) => System.Math.Abs(v - 1.0) < 1e-4 ? 1.0 : (System.Math.Abs(v + 1.0) < 1e-4 ? -1.0 : v);
 
     private sealed record EmittedFace(int ColorCode, string Layer, bool IsQuad, Vec3 P1, Vec3 P2, Vec3 P3, Vec3 P4);
     private sealed record JoinedBox(int ColorCode, string Layer, Vec3 Min, Vec3 Max);

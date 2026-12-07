@@ -1,0 +1,276 @@
+﻿# ============================================================================
+# KIROV CLASS DESTROYER — MODERNIZED HAMMERHEAD COMMAND & WEAPONS BOW
+# High-Resolution Animation-Ready Replacement for Kirov_head.ldr
+#
+# ANIMATION & TURRET RIGGING GUIDE:
+#   1. Heavy Flank Cheek Twin-Cannons (2x 2-axis gimbal):
+#      - Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_cheek_turret_head & #kirov_cheek_barrels
+#      - Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_cheek_barrels (negative = aim UP)
+#      - VFX:   PT kirov_cheek_muzzle_upper & PT kirov_cheek_muzzle_lower
+#   2. Dorsal Forward Point-Defense Turrets (2x 2-axis gimbal):
+#      - Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_pd_turret_head & #kirov_pd_barrels
+#      - Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_pd_barrels (negative = aim UP)
+#      - VFX:   PT kirov_pd_muzzle_left & PT kirov_pd_muzzle_right
+#   3. Aft Dorsal Cobalt Rotary VLS Pods (2x hinged lids):
+#      - Lid open: ROT <openDeg> 0 0 on #kirov_vls_lid (0 = closed, -65 = open)
+#   4. Dorsal Fire-Control Radar Yoke:
+#      - Spin/Track: ROT 0 <yawDeg> 0 on #kirov_radar_yoke
+# ============================================================================
+UNIT meters
+
+MAT kr_armor_bronze COLOR #F5F0EB ROUGH 0.44 METAL 0.62 TEXTURE "textures/kirov_armor_bronze.png"
+MAT kr_cobalt_trim COLOR #F2F5FF ROUGH 0.36 METAL 0.66 TEXTURE "textures/kirov_cobalt_trim.png"
+MAT kr_deck_metal COLOR #F0F2F7 ROUGH 0.42 METAL 0.78 TEXTURE "textures/kirov_deck_gunmetal.png"
+MAT kr_sensor_lit COLOR #FFFAF2 ROUGH 0.18 METAL 0.2 EMISSIVE 2.6 TEXTURE "textures/kirov_sensor_viewport.png"
+MAT kr_tan_alloy COLOR #998F78 ROUGH 0.4 METAL 0.68
+MAT kr_gunmetal COLOR #333842 ROUGH 0.36 METAL 0.86
+MAT kr_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT kr_chrome COLOR #CCD6E0 ROUGH 0.16 METAL 0.95
+MAT kr_copper COLOR #A36B42 ROUGH 0.3 METAL 0.88
+MAT kr_glow_cyan COLOR #42E0FF ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT kr_glow_amber COLOR #FFA82E ROUGH 0.16 METAL 0.1 EMISSIVE 3.2
+MAT kr_missile_tip COLOR #EB4224 ROUGH 0.28 EMISSIVE 1.4
+
+LAYER kirov_head
+
+# --- Heavy Cheek Twin-Cannon Turret Head (Origin = Vertical Yaw Axle) ---
+BEGIN SUBMODEL kirov_cheek_turret_head
+  CYL kr_gunmetal POS 0 -0.35 0 RAD 0.92 LEN 0.65 SEG 18 LAYER kirov_head
+  BOX kr_armor_bronze POS 0 0.15 -0.35 SIZE 1.55 1.35 2.25 LAYER kirov_head
+  WEDGE kr_cobalt_trim POS 0 0.88 -0.15 SIZE 1.38 0.42 1.85 LAYER kirov_head
+  BOX kr_tan_alloy POS 0 0.12 -1.65 SIZE 1.28 1.02 0.85 LAYER kirov_head
+  CYL kr_glow_cyan POS 0 0.92 0.55 RAD 0.24 LEN 0.35 SEG 12 ROT 90 0 0 LAYER kirov_head
+END SUBMODEL
+
+# --- Heavy Cheek Twin-Cannon Barrels (Origin = Trunnion Axle | Pitch + Yaw) ---
+BEGIN SUBMODEL kirov_cheek_barrels
+  BOX kr_gunmetal POS 0 0 0.65 SIZE 1.05 1.12 1.45 LAYER kirov_head
+  CYL kr_dark_steel POS 0 0.34 2.45 RAD 0.22 LEN 3.2 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_copper POS 0 0.34 1.85 RAD 0.27 LEN 0.32 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_cobalt_trim POS 0 0.34 2.95 RAD 0.26 LEN 0.36 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_chrome POS 0 0.34 4.25 RAD 0.16 LEN 0.95 SEG 14 ROT 90 0 0 LAYER kirov_head
+  CYL kr_glow_amber POS 0 0.34 4.76 RAD 0.14 LEN 0.14 SEG 14 ROT 90 0 0 LAYER kirov_head
+  CYL kr_dark_steel POS 0 -0.34 2.45 RAD 0.22 LEN 3.2 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_copper POS 0 -0.34 1.85 RAD 0.27 LEN 0.32 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_cobalt_trim POS 0 -0.34 2.95 RAD 0.26 LEN 0.36 SEG 16 ROT 90 0 0 LAYER kirov_head
+  CYL kr_chrome POS 0 -0.34 4.25 RAD 0.16 LEN 0.95 SEG 14 ROT 90 0 0 LAYER kirov_head
+  CYL kr_glow_amber POS 0 -0.34 4.76 RAD 0.14 LEN 0.14 SEG 14 ROT 90 0 0 LAYER kirov_head
+  PT kirov_cheek_muzzle_upper 0 0.34 4.88 LAYER kirov_head
+  PT kirov_cheek_muzzle_lower 0 -0.34 4.88 LAYER kirov_head
+END SUBMODEL
+
+# --- Forward Dorsal Point-Defense Turret Head (Origin = Vertical Yaw Axle) ---
+BEGIN SUBMODEL kirov_pd_turret_head
+  CYL kr_gunmetal POS 0 0.12 0 RAD 1.24 LEN 0.42 SEG 24 LAYER kirov_head
+  BOX kr_armor_bronze POS 0 0.56 -0.15 SIZE 1.52 0.68 1.65 LAYER kirov_head
+  WEDGE kr_tan_alloy POS 0 0.96 -0.25 SIZE 1.25 0.34 1.35 LAYER kirov_head
+  BOX kr_glow_cyan POS 0.45 0.72 0.68 SIZE 0.32 0.18 0.14 LAYER kirov_head
+END SUBMODEL
+
+# --- Forward Dorsal Point-Defense Twin Barrels (Origin = Trunnion Axle) ---
+BEGIN SUBMODEL kirov_pd_barrels
+  BOX kr_dark_steel POS 0 0.55 0.45 SIZE 0.88 0.42 0.75 LAYER kirov_head
+  CYL kr_gunmetal POS -0.28 0.55 1.55 RAD 0.12 LEN 1.95 SEG 12 ROT 90 0 0 LAYER kirov_head
+  CYL kr_chrome POS -0.28 0.55 2.75 RAD 0.08 LEN 0.65 SEG 12 ROT 90 0 0 LAYER kirov_head
+  CYL kr_glow_cyan POS -0.28 0.55 3.12 RAD 0.075 LEN 0.12 SEG 12 ROT 90 0 0 LAYER kirov_head
+  CYL kr_gunmetal POS 0.28 0.55 1.55 RAD 0.12 LEN 1.95 SEG 12 ROT 90 0 0 LAYER kirov_head
+  CYL kr_chrome POS 0.28 0.55 2.75 RAD 0.08 LEN 0.65 SEG 12 ROT 90 0 0 LAYER kirov_head
+  CYL kr_glow_cyan POS 0.28 0.55 3.12 RAD 0.075 LEN 0.12 SEG 12 ROT 90 0 0 LAYER kirov_head
+  PT kirov_pd_muzzle_left -0.28 0.55 3.22 LAYER kirov_head
+  PT kirov_pd_muzzle_right 0.28 0.55 3.22 LAYER kirov_head
+END SUBMODEL
+
+# --- Cobalt-Blue 6-Cell Rotary VLS Missile Drum Housing ---
+BEGIN SUBMODEL kirov_vls_pod_housing
+  CYL kr_gunmetal POS 0 0.25 0 RAD 1.92 LEN 0.55 SEG 24 LAYER kirov_head
+  CYL kr_cobalt_trim POS 0 0.65 0 RAD 1.78 LEN 0.52 SEG 24 LAYER kirov_head
+  CYL kr_dark_steel POS 0 0.86 0 RAD 1.52 LEN 0.16 SEG 24 LAYER kirov_head
+  CYL kr_gunmetal POS 0.92 0.96 0 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS 0.92 1.04 0 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_1 0.92 1.15 0 LAYER kirov_head
+  CYL kr_gunmetal POS 0.46 0.96 0.7967 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS 0.46 1.04 0.7967 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_2 0.46 1.15 0.7967 LAYER kirov_head
+  CYL kr_gunmetal POS -0.46 0.96 0.7967 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS -0.46 1.04 0.7967 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_3 -0.46 1.15 0.7967 LAYER kirov_head
+  CYL kr_gunmetal POS -0.92 0.96 0 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS -0.92 1.04 0 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_4 -0.92 1.15 0 LAYER kirov_head
+  CYL kr_gunmetal POS -0.46 0.96 -0.7967 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS -0.46 1.04 -0.7967 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_5 -0.46 1.15 -0.7967 LAYER kirov_head
+  CYL kr_gunmetal POS 0.46 0.96 -0.7967 RAD 0.34 LEN 0.18 SEG 14 LAYER kirov_head
+  CYL kr_missile_tip POS 0.46 1.04 -0.7967 RAD 0.21 LEN 0.22 SEG 12 LAYER kirov_head
+  PT kirov_vls_silo_6 0.46 1.15 -0.7967 LAYER kirov_head
+  CYL kr_copper POS 0 0.98 0 RAD 0.32 LEN 0.24 SEG 14 LAYER kirov_head
+END SUBMODEL
+
+# --- Hinged Cobalt-Blue VLS Blast Lid (Origin = Aft Hinge Pin | Rx 0=Closed, -65=Open) ---
+BEGIN SUBMODEL kirov_vls_lid
+  BOX kr_gunmetal POS 0 0.05 0.05 SIZE 1.65 0.24 0.32 LAYER kirov_head
+  CYL kr_cobalt_trim POS 0 0.12 1.78 RAD 1.78 LEN 0.22 SEG 24 LAYER kirov_head
+  BOX kr_armor_bronze POS 0 0.24 1.78 SIZE 0.45 0.1 3.15 LAYER kirov_head
+  BOX kr_armor_bronze POS 0 0.24 1.78 SIZE 3.15 0.1 0.45 LAYER kirov_head
+END SUBMODEL
+
+# --- Rotating Twin-Horn Fire-Control Radar Yoke ---
+BEGIN SUBMODEL kirov_radar_yoke
+  CYL kr_gunmetal POS 0 0.35 0 RAD 0.42 LEN 0.72 SEG 16 LAYER kirov_head
+  BOX kr_gunmetal POS 0 0.82 0 SIZE 3.8 0.26 0.34 LAYER kirov_head
+  BOX kr_cobalt_trim POS -1.95 0.92 0.38 SIZE 0.42 0.56 1.25 ROT 0 18 0 LAYER kirov_head
+  CYL kr_tan_alloy POS -2.15 0.92 0.92 RAD 0.46 LEN 0.16 SEG 16 ROT 90 18 0 LAYER kirov_head
+  CYL kr_glow_cyan POS -2.18 0.92 1.05 RAD 0.14 LEN 0.16 SEG 12 ROT 90 18 0 LAYER kirov_head
+  BOX kr_cobalt_trim POS 1.95 0.92 0.38 SIZE 0.42 0.56 1.25 ROT 0 -18 0 LAYER kirov_head
+  CYL kr_tan_alloy POS 2.15 0.92 0.92 RAD 0.46 LEN 0.16 SEG 16 ROT 90 -18 0 LAYER kirov_head
+  CYL kr_glow_cyan POS 2.18 0.92 1.05 RAD 0.14 LEN 0.16 SEG 12 ROT 90 -18 0 LAYER kirov_head
+  BOX kr_tan_alloy POS 0 1.06 -0.15 SIZE 1.45 0.28 0.55 LAYER kirov_head
+END SUBMODEL
+
+# --- Monolithic Hammerhead Armored Prow Shell, Ventral Ram-Chins & Spine Collar ---
+QUAD kr_deck_metal -7.2 3.45 -7   -8 3.65 -5.2   4 3.65 -5.2   3.2 3.45 -7 UV 0.1 0 0.28 0 0.28 1 0.1 1 LAYER kirov_head
+QUAD kr_deck_metal -6.4 -2.55 -7   2.4 -2.55 -7   3.4 -2.8 -5.2   -7.4 -2.8 -5.2 UV 0.1 0 0.1 0.8 0.28 0.8 0.28 0 LAYER kirov_head
+QUAD kr_armor_bronze 3.2 3.45 -7   4 3.65 -5.2   5.2 2.6 -5.2   4.2 2.45 -7 UV 0.1 0 0.28 0 0.28 0.25 0.1 0.25 LAYER kirov_head
+QUAD kr_armor_bronze 4.2 2.45 -7   5.2 2.6 -5.2   5.2 -1.75 -5.2   4.2 -1.65 -7 UV 0.1 0.25 0.28 0.25 0.28 0.75 0.1 0.75 LAYER kirov_head
+QUAD kr_cobalt_trim 4.2 -1.65 -7   5.2 -1.75 -5.2   3.4 -2.8 -5.2   2.4 -2.55 -7 UV 0.1 0 0.28 0 0.28 0.35 0.1 0.35 LAYER kirov_head
+QUAD kr_armor_bronze -7.2 3.45 -7   -8.2 2.45 -7   -9.2 2.6 -5.2   -8 3.65 -5.2 UV 0.1 0 0.1 0.25 0.28 0.25 0.28 0 LAYER kirov_head
+QUAD kr_armor_bronze -8.2 2.45 -7   -8.2 -1.65 -7   -9.2 -1.75 -5.2   -9.2 2.6 -5.2 UV 0.1 0.25 0.1 0.75 0.28 0.75 0.28 0.25 LAYER kirov_head
+QUAD kr_cobalt_trim -8.2 -1.65 -7   -6.4 -2.55 -7   -7.4 -2.8 -5.2   -9.2 -1.75 -5.2 UV 0.1 0 0.1 0.35 0.28 0.35 0.28 0 LAYER kirov_head
+QUAD kr_deck_metal -8 3.65 -5.2   -8 3.65 1.6   4 3.65 1.6   4 3.65 -5.2 UV 0.28 0 0.96 0 0.96 1 0.28 1 LAYER kirov_head
+QUAD kr_deck_metal -7.4 -2.8 -5.2   3.4 -2.8 -5.2   3.8 -2.85 1.6   -7.8 -2.85 1.6 UV 0.28 0 0.28 0.8 0.96 0.8 0.96 0 LAYER kirov_head
+QUAD kr_armor_bronze 4 3.65 -5.2   4 3.65 1.6   5.2 2.6 1.6   5.2 2.6 -5.2 UV 0.28 0 0.96 0 0.96 0.25 0.28 0.25 LAYER kirov_head
+QUAD kr_armor_bronze 5.2 2.6 -5.2   5.2 2.6 1.6   5.2 -1.75 1.6   5.2 -1.75 -5.2 UV 0.28 0.25 0.96 0.25 0.96 0.75 0.28 0.75 LAYER kirov_head
+QUAD kr_cobalt_trim 5.2 -1.75 -5.2   5.2 -1.75 1.6   3.8 -2.85 1.6   3.4 -2.8 -5.2 UV 0.28 0 0.96 0 0.96 0.35 0.28 0.35 LAYER kirov_head
+QUAD kr_armor_bronze -8 3.65 -5.2   -9.2 2.6 -5.2   -9.2 2.6 1.6   -8 3.65 1.6 UV 0.28 0 0.28 0.25 0.96 0.25 0.96 0 LAYER kirov_head
+QUAD kr_armor_bronze -9.2 2.6 -5.2   -9.2 -1.75 -5.2   -9.2 -1.75 1.6   -9.2 2.6 1.6 UV 0.28 0.25 0.28 0.75 0.96 0.75 0.96 0.25 LAYER kirov_head
+QUAD kr_cobalt_trim -9.2 -1.75 -5.2   -7.4 -2.8 -5.2   -7.8 -2.85 1.6   -9.2 -1.75 1.6 UV 0.28 0 0.28 0.35 0.96 0.35 0.96 0 LAYER kirov_head
+QUAD kr_deck_metal -8 3.65 1.6   -7.5 3.35 5.4   3.5 3.35 5.4   4 3.65 1.6 UV 0.96 0 1.34 0 1.34 1 0.96 1 LAYER kirov_head
+QUAD kr_deck_metal -7.8 -2.85 1.6   3.8 -2.85 1.6   3.2 -2.45 5.4   -7.2 -2.45 5.4 UV 0.96 0 0.96 0.8 1.34 0.8 1.34 0 LAYER kirov_head
+QUAD kr_armor_bronze 4 3.65 1.6   3.5 3.35 5.4   4.5 2.4 5.4   5.2 2.6 1.6 UV 0.96 0 1.34 0 1.34 0.25 0.96 0.25 LAYER kirov_head
+QUAD kr_armor_bronze 5.2 2.6 1.6   4.5 2.4 5.4   4.5 -1.35 5.4   5.2 -1.75 1.6 UV 0.96 0.25 1.34 0.25 1.34 0.75 0.96 0.75 LAYER kirov_head
+QUAD kr_cobalt_trim 5.2 -1.75 1.6   4.5 -1.35 5.4   3.2 -2.45 5.4   3.8 -2.85 1.6 UV 0.96 0 1.34 0 1.34 0.35 0.96 0.35 LAYER kirov_head
+QUAD kr_armor_bronze -8 3.65 1.6   -9.2 2.6 1.6   -8.5 2.4 5.4   -7.5 3.35 5.4 UV 0.96 0 0.96 0.25 1.34 0.25 1.34 0 LAYER kirov_head
+QUAD kr_armor_bronze -9.2 2.6 1.6   -9.2 -1.75 1.6   -8.5 -1.35 5.4   -8.5 2.4 5.4 UV 0.96 0.25 0.96 0.75 1.34 0.75 1.34 0.25 LAYER kirov_head
+QUAD kr_cobalt_trim -9.2 -1.75 1.6   -7.8 -2.85 1.6   -7.2 -2.45 5.4   -8.5 -1.35 5.4 UV 0.96 0 0.96 0.35 1.34 0.35 1.34 0 LAYER kirov_head
+QUAD kr_deck_metal -7.5 3.35 5.4   -6.7 2.85 6.4   2.7 2.85 6.4   3.5 3.35 5.4 UV 1.34 0 1.44 0 1.44 1 1.34 1 LAYER kirov_head
+QUAD kr_deck_metal -7.2 -2.45 5.4   3.2 -2.45 5.4   2.4 -1.75 6.4   -6.4 -1.75 6.4 UV 1.34 0 1.34 0.8 1.44 0.8 1.44 0 LAYER kirov_head
+QUAD kr_armor_bronze 3.5 3.35 5.4   2.7 2.85 6.4   3.6 2.05 6.4   4.5 2.4 5.4 UV 1.34 0 1.44 0 1.44 0.25 1.34 0.25 LAYER kirov_head
+QUAD kr_armor_bronze 4.5 2.4 5.4   3.6 2.05 6.4   3.6 -0.75 6.4   4.5 -1.35 5.4 UV 1.34 0.25 1.44 0.25 1.44 0.75 1.34 0.75 LAYER kirov_head
+QUAD kr_cobalt_trim 4.5 -1.35 5.4   3.6 -0.75 6.4   2.4 -1.75 6.4   3.2 -2.45 5.4 UV 1.34 0 1.44 0 1.44 0.35 1.34 0.35 LAYER kirov_head
+QUAD kr_armor_bronze -7.5 3.35 5.4   -8.5 2.4 5.4   -7.6 2.05 6.4   -6.7 2.85 6.4 UV 1.34 0 1.34 0.25 1.44 0.25 1.44 0 LAYER kirov_head
+QUAD kr_armor_bronze -8.5 2.4 5.4   -8.5 -1.35 5.4   -7.6 -0.75 6.4   -7.6 2.05 6.4 UV 1.34 0.25 1.34 0.75 1.44 0.75 1.44 0.25 LAYER kirov_head
+QUAD kr_cobalt_trim -8.5 -1.35 5.4   -7.2 -2.45 5.4   -6.4 -1.75 6.4   -7.6 -0.75 6.4 UV 1.34 0 1.34 0.35 1.44 0.35 1.44 0 LAYER kirov_head
+QUAD kr_gunmetal -7.6 -0.75 6.4   3.6 -0.75 6.4   3.6 2.05 6.4   -7.6 2.05 6.4 UV 0 0 1 0 1 0.4 0 0.4 LAYER kirov_head
+QUAD kr_armor_bronze -7.6 2.05 6.4   3.6 2.05 6.4   2.7 2.85 6.4   -6.7 2.85 6.4 UV 0 0 1 0 0.85 0.25 0.15 0.25 LAYER kirov_head
+QUAD kr_armor_bronze -6.4 -1.75 6.4   2.4 -1.75 6.4   3.6 -0.75 6.4   -7.6 -0.75 6.4 UV 0.15 0 0.85 0 1 0.25 0 0.25 LAYER kirov_head
+QUAD kr_deck_metal 4.2 -1.65 -7   -8.2 -1.65 -7   -8.2 2.45 -7   4.2 2.45 -7 UV 0 0 1 0 1 0.6 0 0.6 LAYER kirov_head
+BOX kr_deck_metal POS -2 0.85 -8.9 SIZE 9.4 4.4 4.4 LAYER kirov_head
+BOX kr_armor_bronze POS -2 3.25 -9.2 SIZE 9.8 0.72 4.2 LAYER kirov_head
+BOX kr_gunmetal POS -2 -1.65 -8.5 SIZE 7.6 1.25 3.6 LAYER kirov_head
+WEDGE kr_armor_bronze POS -6.5 -0.45 -8.8 SIZE 1.1 2.4 3.4 ROT 0 180 180 LAYER kirov_head
+BOX kr_cobalt_trim POS -7 2.25 -8.9 SIZE 0.62 1.65 3.8 LAYER kirov_head
+WEDGE kr_armor_bronze POS 2.5 -0.45 -8.8 SIZE 1.1 2.4 3.4 ROT 0 180 180 LAYER kirov_head
+BOX kr_cobalt_trim POS 3 2.25 -8.9 SIZE 0.62 1.65 3.8 LAYER kirov_head
+BOX kr_tan_alloy POS -4.85 -3.1 3.55 SIZE 3.15 2.35 4.4 LAYER kirov_head
+WEDGE kr_armor_bronze POS -4.85 -3.1 6.25 SIZE 2.95 2.2 1.1 ROT 0 0 180 LAYER kirov_head
+WEDGE kr_gunmetal POS -4.85 -3.45 0.75 SIZE 2.8 1.55 1.5 ROT 0 180 180 LAYER kirov_head
+WEDGE kr_cobalt_trim POS -7.65 -2.95 2.95 SIZE 1.85 1.65 3.6 ROT 0 -90 180 LAYER kirov_head
+BOX kr_armor_bronze POS -8.45 -2.55 -2.65 SIZE 2.15 2.05 5.2 LAYER kirov_head
+CYL kr_tan_alloy POS -8.95 -3.72 -2.65 RAD 0.88 LEN 0.42 SEG 18 LAYER kirov_head
+CYL kr_glow_cyan POS -8.95 -3.95 -2.65 RAD 0.45 LEN 0.14 SEG 16 LAYER kirov_head
+BOX kr_tan_alloy POS 0.85 -3.1 3.55 SIZE 3.15 2.35 4.4 LAYER kirov_head
+WEDGE kr_armor_bronze POS 0.85 -3.1 6.25 SIZE 2.95 2.2 1.1 ROT 0 0 180 LAYER kirov_head
+WEDGE kr_gunmetal POS 0.85 -3.45 0.75 SIZE 2.8 1.55 1.5 ROT 0 180 180 LAYER kirov_head
+WEDGE kr_cobalt_trim POS 3.65 -2.95 2.95 SIZE 1.85 1.65 3.6 ROT 0 90 180 LAYER kirov_head
+BOX kr_armor_bronze POS 4.45 -2.55 -2.65 SIZE 2.15 2.05 5.2 LAYER kirov_head
+CYL kr_tan_alloy POS 4.95 -3.72 -2.65 RAD 0.88 LEN 0.42 SEG 18 LAYER kirov_head
+CYL kr_glow_cyan POS 4.95 -3.95 -2.65 RAD 0.45 LEN 0.14 SEG 16 LAYER kirov_head
+BOX kr_dark_steel POS -2 -3.05 3.65 SIZE 2.45 1.95 4.65 LAYER kirov_head
+BOX kr_glow_amber POS -2 -2.85 5.95 SIZE 1.45 0.45 0.22 LAYER kirov_head
+
+# --- Forward Bow Sensor Trench, Fire-Control Hood, Cooling Deck & Asymmetric Lance/Cannon ---
+BOX kr_dark_steel POS -2 0.62 6.38 SIZE 10.6 1.25 0.48 LAYER kirov_head
+QUAD kr_sensor_lit -6.85 0.18 6.64   2.85 0.18 6.64   2.85 1.06 6.64   -6.85 1.06 6.64 UV 0 0 1 0 1 1 0 1 LAYER kirov_head
+BOX kr_armor_bronze POS -2 1.85 6.35 SIZE 11.4 0.78 1.05 LAYER kirov_head
+BOX kr_cobalt_trim POS -2 2.38 6.15 SIZE 9.6 0.34 0.85 LAYER kirov_head
+BOX kr_armor_bronze POS -6.95 2.75 5.2 SIZE 1.55 0.86 2.65 LAYER kirov_head
+WEDGE kr_armor_bronze POS -6.95 2.86 6.85 SIZE 1.38 0.62 0.85 ROT 0 180 0 LAYER kirov_head
+BOX kr_glow_cyan POS -6.95 2.58 6.62 SIZE 0.55 0.22 0.16 LAYER kirov_head
+BOX kr_armor_bronze POS 2.95 2.75 5.2 SIZE 1.55 0.86 2.65 LAYER kirov_head
+WEDGE kr_armor_bronze POS 2.95 2.86 6.85 SIZE 1.38 0.62 0.85 ROT 0 180 0 LAYER kirov_head
+BOX kr_glow_cyan POS 2.95 2.58 6.62 SIZE 0.55 0.22 0.16 LAYER kirov_head
+BOX kr_tan_alloy POS -2 4.02 2.05 SIZE 3.65 1.05 4.1 LAYER kirov_head
+WEDGE kr_tan_alloy POS -2 3.88 4.85 SIZE 3.4 0.68 1.55 LAYER kirov_head
+WEDGE kr_gunmetal POS -2 4.55 0.25 SIZE 3.25 0.65 1.35 ROT 0 180 0 LAYER kirov_head
+BOX kr_dark_steel POS -2 4.3 4.08 SIZE 2.9 0.44 0.24 LAYER kirov_head
+QUAD kr_sensor_lit -3.25 4.15 4.22   -0.75 4.15 4.22   -0.85 4.46 4.22   -3.15 4.46 4.22 UV 0.05 0.15 0.95 0.15 0.95 0.85 0.05 0.85 LAYER kirov_head
+BOX kr_armor_bronze POS -6.95 4.08 -3.25 SIZE 1.85 1.15 6.8 LAYER kirov_head
+WEDGE kr_armor_bronze POS -6.95 4.08 0.95 SIZE 1.75 1.05 1.65 LAYER kirov_head
+BOX kr_cobalt_trim POS -5.75 4.35 -1.65 SIZE 0.68 0.68 3.2 LAYER kirov_head
+BOX kr_gunmetal POS -8.55 1.45 -2 SIZE 1.65 2.35 4.2 LAYER kirov_head
+CYL kr_tan_alloy POS -9.15 0.85 -2 RAD 1.18 LEN 0.68 LAYER kirov_head
+CYL kr_gunmetal POS -5.85 3.55 2.55 RAD 1.68 LEN 0.56 SEG 24 LAYER kirov_head
+CYL kr_cobalt_trim POS -5.85 3.72 2.55 RAD 1.42 LEN 0.28 SEG 24 LAYER kirov_head
+CYL kr_copper POS -8.7 2.7 -1 RAD 0.14 LEN 9.6052 SEG 12 ROT 90.5965 1.7899 0 LAYER kirov_head
+CYL kr_chrome POS -8.7 2.35 -1 RAD 0.09 LEN 9.6052 SEG 12 ROT 90.5965 1.7899 0 LAYER kirov_head
+BOX kr_armor_bronze POS 2.95 4.08 -3.25 SIZE 1.85 1.15 6.8 LAYER kirov_head
+WEDGE kr_armor_bronze POS 2.95 4.08 0.95 SIZE 1.75 1.05 1.65 LAYER kirov_head
+BOX kr_cobalt_trim POS 1.75 4.35 -1.65 SIZE 0.68 0.68 3.2 LAYER kirov_head
+BOX kr_gunmetal POS 4.55 1.45 -2 SIZE 1.65 2.35 4.2 LAYER kirov_head
+CYL kr_tan_alloy POS 5.15 0.85 -2 RAD 1.18 LEN 0.68 LAYER kirov_head
+CYL kr_gunmetal POS 1.85 3.55 2.55 RAD 1.68 LEN 0.56 SEG 24 LAYER kirov_head
+CYL kr_cobalt_trim POS 1.85 3.72 2.55 RAD 1.42 LEN 0.28 SEG 24 LAYER kirov_head
+CYL kr_copper POS 4.7 2.7 -1 RAD 0.14 LEN 9.6052 SEG 12 ROT 90.5965 -1.7899 0 LAYER kirov_head
+CYL kr_chrome POS 4.7 2.35 -1 RAD 0.09 LEN 9.6052 SEG 12 ROT 90.5965 -1.7899 0 LAYER kirov_head
+BOX kr_deck_metal POS -2 3.82 -3.65 SIZE 7.4 0.42 5.8 LAYER kirov_head
+GREEBLE kr_gunmetal POS -2 4.12 -3.45 SIZE 6.2 0.45 4.8 STYLE ribs DENSITY 5 HEIGHT 0.55 SEED 6109 ACCENT kr_copper LAYER kirov_head
+BOX kr_cobalt_trim POS -2.95 4.45 -1.55 SIZE 2.45 1.15 2.45 LAYER kirov_head
+BOX kr_gunmetal POS -1.15 4.38 -1.55 SIZE 1.55 0.95 2.25 LAYER kirov_head
+QUAD kr_sensor_lit -3.95 4.25 -0.3   -1.95 4.25 -0.3   -1.95 4.82 -0.3   -3.95 4.82 -0.3 UV 0 0 1 0 1 1 0 1 LAYER kirov_head
+CYL kr_gunmetal POS 1.05 4.65 -1.55 RAD 0.48 LEN 1.25 SEG 16 LAYER kirov_head
+CYL kr_tan_alloy POS 1.05 6.25 -1.55 RAD 0.24 LEN 2.4 SEG 14 LAYER kirov_head
+CYL kr_chrome POS 1.05 7.95 -1.55 RAD 0.11 LEN 1.65 SEG 12 LAYER kirov_head
+CYL kr_cobalt_trim POS 1.05 5.65 -1.55 RAD 0.38 LEN 0.14 SEG 16 LAYER kirov_head
+CYL kr_cobalt_trim POS 1.05 6.45 -1.55 RAD 0.38 LEN 0.14 SEG 16 LAYER kirov_head
+CYL kr_cobalt_trim POS 1.05 7.25 -1.55 RAD 0.38 LEN 0.14 SEG 16 LAYER kirov_head
+CYL kr_glow_amber POS 1.05 8.85 -1.55 RAD 0.15 LEN 0.22 SEG 12 LAYER kirov_head
+BOX kr_cobalt_trim POS -8.95 -2.45 2.25 SIZE 1.55 1.35 3.2 LAYER kirov_head
+CYL kr_gunmetal POS -8.95 -2.45 4.65 RAD 0.56 LEN 2.6 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_tan_alloy POS -8.95 -2.45 12.2 RAD 0.19 LEN 13.2 SEG 12 ROT 90 0 0 LAYER kirov_head
+CYL kr_gunmetal POS -8.4 -2.2 7.2 RAD 0.08 LEN 6.1205 SEG 12 ROT 94.6859 -10.3889 0 LAYER kirov_head
+CYL kr_cobalt_trim POS -8.95 -2.45 7.8 RAD 0.34 LEN 0.26 SEG 16 ROT 90 0 0 LAYER kirov_head
+CYL kr_cobalt_trim POS -8.95 -2.45 11.4 RAD 0.34 LEN 0.26 SEG 16 ROT 90 0 0 LAYER kirov_head
+CYL kr_cobalt_trim POS -8.95 -2.45 14.8 RAD 0.34 LEN 0.26 SEG 16 ROT 90 0 0 LAYER kirov_head
+CYL kr_cobalt_trim POS -8.95 -2.45 17.6 RAD 0.34 LEN 0.26 SEG 16 ROT 90 0 0 LAYER kirov_head
+CYL kr_glow_cyan POS -8.95 -2.45 19.05 RAD 0.28 LEN 0.45 SEG 16 ROT 90 0 0 LAYER kirov_head
+PT kirov_sensor_lance_tip -8.95 -2.45 19.3 LAYER kirov_head
+BOX kr_cobalt_trim POS 4.95 -2.45 2.25 SIZE 1.75 1.55 3.5 LAYER kirov_head
+CYL kr_gunmetal POS 4.95 -2.45 5.2 RAD 0.72 LEN 3.2 ROT 90 0 0 LAYER kirov_head
+CYL kr_tan_alloy POS 4.95 -2.45 8.2 RAD 0.42 LEN 4.2 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_copper POS 4.95 -2.45 6.6 RAD 0.52 LEN 0.22 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_copper POS 4.95 -2.45 7.8 RAD 0.52 LEN 0.22 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_copper POS 4.95 -2.45 9 RAD 0.52 LEN 0.22 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_gunmetal POS 4.95 -2.45 10.35 RAD 0.5 LEN 0.65 SEG 18 ROT 90 0 0 LAYER kirov_head
+CYL kr_glow_amber POS 4.95 -2.45 10.72 RAD 0.34 LEN 0.18 SEG 16 ROT 90 0 0 LAYER kirov_head
+PT kirov_chin_cannon_muzzle 4.95 -2.45 10.85 LAYER kirov_head
+
+# --- 2x Articulated Heavy Cheek Twin-Cannons (Port & Starboard Flanks) ---
+REF #kirov_cheek_turret_head POS -9.15 1.55 -2 ROT 0 -14 0 LAYER kirov_head
+REF #kirov_cheek_barrels POS -9.15 1.55 -2 ROT -6 -14 0 LAYER kirov_head
+REF #kirov_cheek_turret_head POS 5.15 1.55 -2 ROT 0 14 0 LAYER kirov_head
+REF #kirov_cheek_barrels POS 5.15 1.55 -2 ROT -6 14 0 LAYER kirov_head
+
+# --- 2x Articulated Forward Dorsal Point-Defense Turrets ---
+REF #kirov_pd_turret_head POS -5.85 3.82 2.55 ROT 0 -18 0 LAYER kirov_head
+REF #kirov_pd_barrels POS -5.85 3.82 2.55 ROT -12 -18 0 LAYER kirov_head
+REF #kirov_pd_turret_head POS 1.85 3.82 2.55 ROT 0 18 0 LAYER kirov_head
+REF #kirov_pd_barrels POS 1.85 3.82 2.55 ROT -12 18 0 LAYER kirov_head
+
+# --- 2x Aft Dorsal Cobalt Rotary 6-Cell VLS Missile Pods (Hinged Lids!) ---
+REF #kirov_vls_pod_housing POS -4.25 3.7 -9.25 LAYER kirov_head
+REF #kirov_vls_lid POS -4.25 4.62 -11.03 ROT -62 0 0 LAYER kirov_head
+REF #kirov_vls_pod_housing POS 0.25 3.7 -9.25 LAYER kirov_head
+REF #kirov_vls_lid POS 0.25 4.62 -11.03 ROT -62 0 0 LAYER kirov_head
+
+# --- Rotating Dorsal Fire-Control Radar Yoke ---
+REF #kirov_radar_yoke POS -2 4.95 -4.45 ROT 0 12 0 LAYER kirov_head

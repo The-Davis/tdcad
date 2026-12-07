@@ -1009,6 +1009,817 @@ public static class IndustrialTextureGenerator
     }
 
     /// <summary>
+    /// Generates the reusable weathered rust-bronze armor, royal cobalt-blue tactical trim,
+    /// gunmetal radiator deck, illuminated sensor-bay, thermal radiator fin, and spine machinery
+    /// PNG textures for the Kirov Class Destroyer.
+    /// </summary>
+    public static void GenerateKirovTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateKirovArmorBronzePng(Path.Combine(texturesDir, "kirov_armor_bronze.png"), 1024, 1024);
+        GenerateKirovCobaltTrimPng(Path.Combine(texturesDir, "kirov_cobalt_trim.png"), 512, 512);
+        GenerateKirovDeckGunmetalPng(Path.Combine(texturesDir, "kirov_deck_gunmetal.png"), 1024, 1024);
+        GenerateKirovSensorViewportPng(Path.Combine(texturesDir, "kirov_sensor_viewport.png"), 512, 256);
+        GenerateKirovRadiatorFinsPng(Path.Combine(texturesDir, "kirov_radiator_fins.png"), 1024, 512);
+        GenerateKirovSpineMachineryPng(Path.Combine(texturesDir, "kirov_spine_machinery.png"), 1024, 1024);
+        GenerateKirovCitadelArmorPng(Path.Combine(texturesDir, "kirov_citadel_armor.png"), 1024, 1024);
+        GenerateKirovTurretPlatingPng(Path.Combine(texturesDir, "kirov_turret_plating.png"), 1024, 512);
+        GenerateKirovBroadsideArmorPng(Path.Combine(texturesDir, "kirov_broadside_armor.png"), 1024, 1024);
+        GenerateKirovBroadsideCasematePng(Path.Combine(texturesDir, "kirov_broadside_casemate.png"), 512, 512);
+        GenerateKirovReactorBulkheadPng(Path.Combine(texturesDir, "kirov_reactor_bulkhead.png"), 1024, 1024);
+        GenerateKirovEnginePlasmaPng(Path.Combine(texturesDir, "kirov_engine_plasma.png"), 512, 512);
+    }
+
+    private static void GenerateKirovArmorBronzePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = (x + (row % 2) * 128) / 256;
+                int lx = (x + (row % 2) * 128) % 256;
+                int pHash = Hash2(col * 31 + 7, row * 19 + 3);
+                double toneShift = ((pHash % 19) - 9) * 1.1;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 72.0, y / 72.0, 41) - 0.5) * 16.0;
+
+                // Industrial weathered bronze-brown naval armor (honors Kirov's signature dark brown!)
+                double r = 104 + toneShift + grain * 0.7 + wear;
+                double g =  75 + toneShift * 0.78 + grain * 0.6 + wear * 0.75;
+                double b =  56 + toneShift * 0.62 + grain * 0.5 + wear * 0.55;
+
+                // Crisp panel weld seams & beveled highlight edge
+                bool seam = ly < 3 || lx < 3;
+                bool bevel = ly == 3 || lx == 3;
+                if (seam) { r *= 0.42; g *= 0.42; b *= 0.45; }
+                else if (bevel) { r += 16; g += 13; b += 10; }
+
+                // Rivet lines inset 12px from panel seams
+                if (!seam && ((ly is >= 10 and <= 13) || (ly is >= 114 and <= 117)) && (lx % 24) is >= 10 and <= 13)
+                {
+                    r += 22; g += 18; b += 14;
+                }
+
+                // Subtle recessed armor access hatch on selected panels
+                if ((pHash % 5 == 0) && lx >= 44 && lx <= 112 && ly >= 34 && ly <= 92)
+                {
+                    if (lx is 44 or 45 or 111 or 112 || ly is 34 or 35 or 91 or 92)
+                    {
+                        r *= 0.45; g *= 0.45; b *= 0.45;
+                    }
+                    else
+                    {
+                        r -= 10; g -= 8; b -= 6;
+                    }
+                }
+
+                // Subtle weathered dark-steel expansion joint strip every 4th row
+                if (row % 4 == 2 && ly >= 56 && ly <= 70)
+                {
+                    r = r * 0.55 + 18; g = g * 0.55 + 18; b = b * 0.55 + 22;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateKirovCobaltTrimPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int ly = y % 64;
+            for (int x = 0; x < w; x++)
+            {
+                int lx = x % 128;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 48.0, y / 48.0, 59) - 0.5) * 18.0;
+
+                // Deep royal tactical cobalt-blue armor plating (honors Kirov's bold blue accents!)
+                double r =  32 + grain * 0.5 + wear * 0.45;
+                double g =  66 + grain * 0.6 + wear * 0.65;
+                double b = 158 + grain * 0.9 + wear * 0.90;
+
+                // Subtle metallic chamfer stripe & panel seams
+                if (ly < 3 || lx < 3) { r *= 0.40; g *= 0.42; b *= 0.48; }
+                else if (ly == 3 || lx == 3) { r += 26; g += 32; b += 42; }
+
+                // Thin tactical light-ice-blue fleet stripe along center band
+                if (y >= 244 && y <= 268)
+                {
+                    bool dash = ((x / 32) % 3) != 0;
+                    if (dash) { r += 48; g += 74; b += 78; }
+                }
+
+                // Rivet dots
+                if ((ly is >= 10 and <= 13) && (lx % 24) is >= 10 and <= 13)
+                {
+                    r += 24; g += 28; b += 34;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateKirovDeckGunmetalPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+
+                double r = 52 + grain * 0.6;
+                double g = 56 + grain * 0.6;
+                double b = 64 + grain * 0.7;
+
+                // Alternating industrial radiator louver grates & bolted steel deck tiles
+                bool isGratePanel = ((row + col) % 2 == 0) && lx >= 16 && lx <= 112 && ly >= 16 && ly <= 112;
+                if (isGratePanel)
+                {
+                    int slat = ly % 12;
+                    if (slat < 5) { r = 20; g = 22; b = 26; }
+                    else if (slat == 5) { r = 74; g = 78; b = 86; }
+                    else { r = 44; g = 47; b = 54; }
+                }
+                else
+                {
+                    if (lx < 3 || ly < 3) { r *= 0.45; g *= 0.45; b *= 0.45; }
+                    else if (lx == 3 || ly == 3) { r += 16; g += 16; b += 18; }
+                    // Subtle caution amber trim stripe on non-grate tiles
+                    if (ly >= 112 && ly <= 120 && ((lx / 16) % 2 == 0))
+                    {
+                        r = 165; g = 114; b = 34;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateKirovSensorViewportPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 7) - 3;
+                // Armored gunmetal surround with segmented illuminated amber-gold & cyan fire-control optics!
+                double r = 42 + grain, g = 46 + grain, b = 54 + grain;
+
+                bool inMainBand = y >= 72 && y <= 184 && x >= 28 && x <= w - 28;
+                if (inMainBand)
+                {
+                    int mullion = x % 64;
+                    if (mullion < 7 || y < 80 || y > 176)
+                    {
+                        r = 26; g = 28; b = 34; // Armored window frame mullion
+                    }
+                    else
+                    {
+                        double vGrad = 1.0 - System.Math.Abs((y - 128.0) / 56.0);
+                        bool isCyanCore = ((x / 64) == 3 || (x / 64) == 4);
+                        if (isCyanCore)
+                        {
+                            r = 70 + 110 * vGrad;
+                            g = 205 + 48 * vGrad;
+                            b = 240 + 15 * vGrad;
+                        }
+                        else
+                        {
+                            r = 225 + 30 * vGrad;
+                            g = 148 + 72 * vGrad;
+                            b = 38 + 42 * vGrad;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-contrast armored thermal radiator wing plating: dark-graphite heat-sink louver slats
+    /// with deep recessed amber-copper radiant heat glow, riveted titanium structural cross-spars,
+    /// and caution thermal border trim for the Kirov spine radiator fins and cooling decks.
+    /// </summary>
+    private static void GenerateKirovRadiatorFinsPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 56.0, y / 56.0, 73) - 0.5) * 14.0;
+
+                // Outer armored titanium-gray radiator wing cuff & cross-ribs (3 bays across 1024px)
+                bool outerBorder = y < 34 || y >= h - 34 || x < 28 || x >= w - 28;
+                int sparX = x % 340;
+                bool crossSpar = (sparX < 18 || sparX > 322) && !outerBorder;
+                bool midSpar = (y >= h / 2 - 12 && y <= h / 2 + 12) && !outerBorder;
+
+                if (outerBorder || crossSpar || midSpar)
+                {
+                    double r = 74 + grain * 0.6 + wear * 0.6;
+                    double g = 78 + grain * 0.6 + wear * 0.6;
+                    double b = 82 + grain * 0.7 + wear * 0.5;
+
+                    // Crisp frame seams & metallic rivet bolts along structural spars
+                    bool seam = (y is 33 or 34 || y == h - 35 || x is 27 or 28 || x == w - 29 || sparX == 17 || sparX == 323);
+                    if (seam) { r *= 0.42; g *= 0.42; b *= 0.44; }
+                    else if ((y is >= 14 and <= 18 || y is >= 494 and <= 498) && (x % 32) is >= 12 and <= 16)
+                    {
+                        r += 34; g += 34; b += 36;
+                    }
+
+                    // Caution amber-black thermal warning dashes along leading/trailing edge strip
+                    if ((y >= 22 && y <= 30) || (y >= h - 31 && y <= h - 23))
+                    {
+                        if (((x + y) / 20) % 2 == 0) { r = 188; g = 128; b = 32; }
+                        else { r = 28; g = 30; b = 34; }
+                    }
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                    continue;
+                }
+
+                // Inside radiator louver bays: tightly spaced dark-graphite heat-sink blades with subtle thermal glow!
+                int fin = y % 14;
+                double heatBand = 1.0 - System.Math.Abs(((x % 340) - 170.0) / 152.0);
+                heatBand = System.Math.Clamp(heatBand, 0.0, 1.0);
+                double glow = heatBand * heatBand;
+
+                double cr, cg, cb;
+                if (fin < 4)
+                {
+                    // Deep thermal channel glowing warm dull-copper/amber inside the core!
+                    cr = 44 + 148 * glow;
+                    cg = 22 + 58 * glow;
+                    cb = 16 + 14 * glow;
+                }
+                else if (fin == 4 || fin == 5)
+                {
+                    // Machined metallic fin crest catching studio key light
+                    cr = 92 + grain * 0.7;
+                    cg = 96 + grain * 0.7;
+                    cb = 104 + grain * 0.7;
+                }
+                else
+                {
+                    // Dark anodized titanium heat-sink fin face
+                    double slope = (fin - 5) / 9.0;
+                    cr = 58 - slope * 22 + grain * 0.5 + wear * 0.4;
+                    cg = 61 - slope * 22 + grain * 0.5 + wear * 0.4;
+                    cb = 68 - slope * 20 + grain * 0.5 + wear * 0.4;
+                }
+
+                SetPixel(rgba, w, x, y, cr, cg, cb, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Recessed industrial spine keel machinery plating: dark-steel structural bulkhead trusses,
+    /// longitudinal copper &amp; gunmetal coolant manifolds, bolted inspection hatches, and faint
+    /// cyan reactor bus telemetry indicators for the Kirov inter-rib mechanical trenches.
+    /// </summary>
+    private static void GenerateKirovSpineMachineryPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double grime = (Fbm2(x / 64.0, y / 64.0, 89) - 0.5) * 18.0;
+
+                // Deep recessed gunmetal bulkhead background
+                double r = 34 + grain * 0.6 + grime * 0.5;
+                double g = 37 + grain * 0.6 + grime * 0.5;
+                double b = 43 + grain * 0.7 + grime * 0.6;
+
+                // Heavy riveted structural frame ribs every 128px
+                bool frame = lx < 12 || lx >= 116 || ly < 12 || ly >= 116;
+                if (frame)
+                {
+                    r = 56 + grain * 0.6 + grime * 0.4;
+                    g = 60 + grain * 0.6 + grime * 0.4;
+                    b = 68 + grain * 0.6 + grime * 0.4;
+                    if (lx is 0 or 1 or 11 or 116 or 127 || ly is 0 or 1 or 11 or 116 or 127)
+                    {
+                        r *= 0.45; g *= 0.45; b *= 0.48;
+                    }
+                    else if ((lx is 5 or 6 || lx is 121 or 122) && (ly % 24) is 5 or 6)
+                    {
+                        r += 28; g += 28; b += 30;
+                    }
+                }
+                else
+                {
+                    int cellType = (row * 3 + col * 5) % 4;
+                    if (cellType == 0 || cellType == 2)
+                    {
+                        // Longitudinal copper & steel coolant conduit pipes with flanged clamp collars
+                        int pipeBand = (lx - 16) % 32;
+                        bool clamp = (ly % 36) < 8;
+                        if (pipeBand >= 4 && pipeBand <= 24)
+                        {
+                            double cyl = System.Math.Sin(((pipeBand - 4) / 20.0) * System.Math.PI);
+                            bool isCopper = (lx >= 48 && lx < 80);
+                            if (clamp)
+                            {
+                                r = 46 + cyl * 36; g = 50 + cyl * 38; b = 56 + cyl * 42;
+                            }
+                            else if (isCopper)
+                            {
+                                r = 74 + cyl * 88; g = 46 + cyl * 54; b = 28 + cyl * 32;
+                            }
+                            else
+                            {
+                                r = 42 + cyl * 58; g = 46 + cyl * 62; b = 54 + cyl * 68;
+                            }
+                        }
+                    }
+                    else if (cellType == 1)
+                    {
+                        // Bolted heavy steel armor inspection hatch with cyan power-bus status bar
+                        if (lx >= 24 && lx <= 104 && ly >= 24 && ly <= 104)
+                        {
+                            r = 48 + grain * 0.5; g = 52 + grain * 0.5; b = 59 + grain * 0.6;
+                            if (lx is 24 or 25 or 103 or 104 || ly is 24 or 25 or 103 or 104)
+                            {
+                                r *= 0.40; g *= 0.40; b *= 0.42;
+                            }
+                            else if (ly >= 58 && ly <= 68 && lx >= 40 && lx <= 88)
+                            {
+                                // Crisp glowing cyan reactor conduit telemetry bar
+                                r = 48; g = 188; b = 228;
+                            }
+                        }
+                    }
+                    else
+                    {
+                        // Cross-braced dark industrial vent louver bay
+                        int slat = (lx + ly) % 16;
+                        if (slat < 5) { r = 18; g = 20; b = 24; }
+                        else if (slat == 5) { r = 68; g = 72; b = 80; }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy sloped capital-ship citadel glacis plating: staggered dark rust-bronze composite
+    /// armor slabs, heavy bolted structural rib stiffeners, tactical cobalt/amber fleet identification
+    /// stripes, recessed maintenance access hatches, and weathered micrometeorite pitting.
+    /// </summary>
+    private static void GenerateKirovCitadelArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int stagger = (row % 2) * 160;
+                int col = (x + stagger) / 256;
+                int lx = (x + stagger) % 256;
+                int pHash = Hash2(col * 29 + 11, row * 23 + 5);
+                double toneShift = ((pHash % 21) - 10) * 1.15;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 64.0, y / 64.0, 103) - 0.5) * 18.0;
+
+                // Deep fortified rust-bronze naval citadel armor (slightly richer & heavier than bow skin)
+                double r = 100 + toneShift + grain * 0.7 + wear;
+                double g =  72 + toneShift * 0.76 + grain * 0.6 + wear * 0.72;
+                double b =  54 + toneShift * 0.60 + grain * 0.5 + wear * 0.55;
+
+                // Longitudinal heavy dark-gunmetal rib stiffener beams at x = 0..22 and 512..534
+                bool mainRib = (x % 512) < 22;
+                if (mainRib)
+                {
+                    int rx = x % 512;
+                    r = 46 + grain * 0.6 + wear * 0.4;
+                    g = 50 + grain * 0.6 + wear * 0.4;
+                    b = 58 + grain * 0.6 + wear * 0.4;
+                    if (rx is 0 or 1 or 20 or 21) { r *= 0.42; g *= 0.42; b *= 0.44; }
+                    else if (rx is 9 or 10 or 11 && (y % 28) is >= 10 and <= 15) { r += 36; g += 36; b += 40; }
+                }
+                else
+                {
+                    // Staggered interlocking composite armor weld seams & machined bevels
+                    bool seam = ly < 4 || lx < 4;
+                    bool bevel = (ly == 4 || lx == 4) && !seam;
+                    if (seam) { r *= 0.38; g *= 0.38; b *= 0.42; }
+                    else if (bevel) { r += 20; g += 16; b += 12; }
+
+                    // Perimeter heavy naval armor bolts
+                    if (!seam && ((ly is >= 11 and <= 15) || (ly is >= 113 and <= 117)) && (lx % 28) is >= 10 and <= 14)
+                    {
+                        r += 26; g += 22; b += 18;
+                    }
+
+                    // Signature Kirov cobalt & amber tactical citadel stripe band on strake 2 & 6
+                    if ((row == 2 || row == 6) && ly >= 44 && ly <= 84)
+                    {
+                        if (ly < 50 || ly > 78)
+                        {
+                            r = 24; g = 26; b = 32; // Dark trim border
+                        }
+                        else if (((x / 36) % 4) != 0)
+                        {
+                            r = 34 + grain * 0.5; g = 68 + grain * 0.6; b = 156 + grain * 0.8;
+                        }
+                        else
+                        {
+                            r = 186 + grain * 0.5; g = 132 + grain * 0.5; b = 38 + grain * 0.4;
+                        }
+                    }
+
+                    // Recessed dark armor inspection hatch with warm amber latch marker
+                    if ((pHash % 4 == 0) && row != 2 && row != 6 && lx >= 64 && lx <= 168 && ly >= 28 && ly <= 96)
+                    {
+                        if (lx is 64 or 65 or 167 or 168 || ly is 28 or 29 or 95 or 96)
+                        {
+                            r *= 0.40; g *= 0.40; b *= 0.44;
+                        }
+                        else if (lx >= 74 && lx <= 84 && ly >= 56 && ly <= 68)
+                        {
+                            r = 205; g = 140; b = 34; // Recessed hatch lock indicator
+                        }
+                        else
+                        {
+                            r -= 14; g -= 11; b -= 9;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy capital-ship main-battery gunhouse armor plating: dark gunmetal-bronze composite
+    /// cheek slabs, riveted mantlet seams, recoil venting louvers, metallic bevel wear, and
+    /// stenciled amber-white naval battery markings.
+    /// </summary>
+    private static void GenerateKirovTurretPlatingPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                int pHash = Hash2(col * 17 + 5, row * 29 + 11);
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 48.0, y / 48.0, 131) - 0.5) * 16.0;
+
+                // Dark heavy gunhouse forged gunmetal-bronze alloy
+                double r = 68 + ((pHash % 13) - 6) + grain * 0.6 + wear * 0.6;
+                double g = 60 + ((pHash % 11) - 5) + grain * 0.6 + wear * 0.55;
+                double b = 56 + ((pHash % 11) - 5) + grain * 0.6 + wear * 0.5;
+
+                // Crisp recessed armor slab seams & worn titanium highlight edge
+                bool seam = lx < 3 || ly < 3;
+                bool bevel = (lx == 3 || ly == 3) && !seam;
+                if (seam) { r *= 0.36; g *= 0.36; b *= 0.40; }
+                else if (bevel) { r += 26; g += 24; b += 22; }
+
+                // Corner armored hex bolts
+                if (!seam && ((lx is >= 10 and <= 15) || (lx is >= 113 and <= 118)) && ((ly is >= 10 and <= 15) || (ly is >= 113 and <= 118)))
+                {
+                    r += 34; g += 34; b += 38;
+                }
+
+                // Recoil heat-vent louver bay on alternating gunhouse panels
+                if (row == 1 && (col % 2 == 1) && lx >= 22 && lx <= 106 && ly >= 26 && ly <= 102)
+                {
+                    int slat = ly % 10;
+                    if (slat < 4) { r = 18; g = 20; b = 24; }
+                    else if (slat == 4) { r = 84; g = 86; b = 94; }
+                    else { r = 46; g = 48; b = 54; }
+                }
+
+                // Stenciled tactical white-amber turret identification chevron band along lower skirt (row 3)
+                if (row == 3 && ly >= 46 && ly <= 78)
+                {
+                    int chev = ((x + y) / 28) % 2;
+                    if (ly < 50 || ly > 74) { r = 24; g = 26; b = 30; }
+                    else if (chev == 0) { r = 212 + grain * 0.5; g = 152 + grain * 0.5; b = 42 + grain * 0.3; }
+                    else { r = 34; g = 38; b = 44; }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy angled broadside belt armor plating for the 4 canted 37-deg Kirov side wing decks:
+    /// riveted dark rust-bronze interlocking armor slabs, reinforced longitudinal dark-steel blast
+    /// strakes, subtle muzzle-blast scorch weathering, and thin tactical cobalt-blue seam bands.
+    /// </summary>
+    private static void GenerateKirovBroadsideArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = (x + (row % 2) * 96) / 192;
+                int lx = (x + (row % 2) * 96) % 192;
+                int pHash = Hash2(col * 37 + 13, row * 23 + 9);
+                double toneShift = ((pHash % 19) - 9) * 1.1;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 68.0, y / 68.0, 157) - 0.5) * 18.0;
+
+                // Heavy weathered rust-bronze broadside armor
+                double r = 102 + toneShift + grain * 0.7 + wear;
+                double g =  73 + toneShift * 0.76 + grain * 0.6 + wear * 0.72;
+                double b =  54 + toneShift * 0.60 + grain * 0.5 + wear * 0.55;
+
+                // Reinforced longitudinal dark-steel armor blast-belt strake every 4 rows
+                bool steelStrake = (row == 0 || row == 4) && ly >= 10 && ly <= 42;
+                if (steelStrake)
+                {
+                    r = 44 + grain * 0.6 + wear * 0.4;
+                    g = 48 + grain * 0.6 + wear * 0.4;
+                    b = 56 + grain * 0.6 + wear * 0.4;
+                    if (ly is 10 or 11 or 41 or 42) { r *= 0.42; g *= 0.42; b *= 0.45; }
+                    else if (ly >= 23 && ly <= 29 && ((x / 40) % 2 == 0))
+                    {
+                        r = 34; g = 68; b = 158; // Royal cobalt dashed flank trim stripe!
+                    }
+                }
+                else
+                {
+                    bool seam = ly < 3 || lx < 3;
+                    bool bevel = (ly == 3 || lx == 3) && !seam;
+                    if (seam) { r *= 0.40; g *= 0.40; b *= 0.44; }
+                    else if (bevel) { r += 18; g += 15; b += 12; }
+
+                    // Perimeter heavy naval armor rivets
+                    if (!seam && ((ly is >= 10 and <= 13) || (ly is >= 114 and <= 117)) && (lx % 24) is >= 9 and <= 12)
+                    {
+                        r += 24; g += 20; b += 16;
+                    }
+
+                    // Recessed armored munitions-feed hatch on selected broadside plates
+                    if ((pHash % 5 == 0) && lx >= 42 && lx <= 136 && ly >= 30 && ly <= 94)
+                    {
+                        if (lx is 42 or 43 or 135 or 136 || ly is 30 or 31 or 93 or 94)
+                        {
+                            r *= 0.38; g *= 0.38; b *= 0.42;
+                        }
+                        else if (ly >= 56 && ly <= 64 && lx >= 62 && lx <= 116)
+                        {
+                            // Recessed cooling slit
+                            r = 22; g = 24; b = 28;
+                        }
+                        else
+                        {
+                            r -= 12; g -= 9; b -= 7;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy dark-gunmetal broadside torpedo silo hatch &amp; reactor capacitor vault plating:
+    /// cross-braced structural blast doors, caution amber-black launch-hazard borders, riveted
+    /// perimeter frame, and glowing cyan interlock status telemetry strips.
+    /// </summary>
+    private static void GenerateKirovBroadsideCasematePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 42.0, y / 42.0, 179) - 0.5) * 14.0;
+
+                double r = 46 + grain * 0.6 + wear * 0.5;
+                double g = 50 + grain * 0.6 + wear * 0.5;
+                double b = 58 + grain * 0.6 + wear * 0.5;
+
+                // Outer bolted steel blast frame & diagonal amber-black hazard launch border
+                bool outerRim = x < 24 || x >= w - 24 || y < 24 || y >= h - 24;
+                bool hazardBand = !outerRim && (x < 44 || x >= w - 44 || y < 44 || y >= h - 44);
+                bool centerSplit = System.Math.Abs(x - w / 2) < 8 || System.Math.Abs(y - h / 2) < 8;
+
+                if (outerRim)
+                {
+                    r = 62 + grain * 0.6; g = 66 + grain * 0.6; b = 74 + grain * 0.6;
+                    if (x is 0 or 1 or 23 || x == w - 24 || y is 0 or 1 or 23 || y == h - 24)
+                    {
+                        r *= 0.42; g *= 0.42; b *= 0.46;
+                    }
+                    else if (((x is >= 9 and <= 14) || (x >= w - 15 && x <= w - 10)) && (y % 32) is >= 12 and <= 17)
+                    {
+                        r += 34; g += 34; b += 38;
+                    }
+                }
+                else if (hazardBand)
+                {
+                    bool amber = (((x + y) / 22) % 2) == 0;
+                    if (amber) { r = 202 + grain * 0.5; g = 142 + grain * 0.5; b = 34; }
+                    else { r = 26; g = 28; b = 32; }
+                }
+                else if (centerSplit)
+                {
+                    // Heavy armored cross-seam blast lock rib
+                    r = 28 + grain * 0.4; g = 30 + grain * 0.4; b = 36 + grain * 0.4;
+                }
+                else
+                {
+                    // Recessed quadrant blast plate with diagonal reinforcement ribbing & cyan interlock bar
+                    int qx = x % (w / 2);
+                    int qy = y % (h / 2);
+                    int diag = System.Math.Abs(qx - qy);
+                    if (diag < 8)
+                    {
+                        r += 16; g += 16; b += 18;
+                    }
+                    else if (qy >= 118 && qy <= 136 && qx >= 88 && qx <= 168)
+                    {
+                        // Glowing cyan launch-interlock status bar
+                        r = 44; g = 196; b = 236;
+                    }
+                    else if ((qx % 24) < 3 && qy >= 64 && qy <= 92)
+                    {
+                        r = 24; g = 26; b = 30;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy stern reactor transom &amp; aft hexagonal core bulkhead armor: dark forged gunmetal-steel
+    /// radiation-shielding slabs, bolted cross-girders, recessed warm amber-copper thermal expansion
+    /// louvers, reactor warning chevrons, and exhaust soot weathering.
+    /// </summary>
+    private static void GenerateKirovReactorBulkheadPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                int pHash = Hash2(col * 23 + 9, row * 31 + 17);
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double soot = (Fbm2(x / 58.0, y / 58.0, 211) - 0.5) * 24.0;
+
+                // Heavy soot-weathered forged reactor bulkhead steel-bronze
+                double r = 46 + ((pHash % 13) - 6) + grain * 0.6 + soot * 0.6;
+                double g = 48 + ((pHash % 11) - 5) + grain * 0.6 + soot * 0.55;
+                double b = 55 + ((pHash % 11) - 5) + grain * 0.6 + soot * 0.55;
+
+                // Heavy bolted blast frame beams every 256px
+                bool heavyGirder = (x % 256) < 18 || (y % 256) < 18;
+                if (heavyGirder)
+                {
+                    r = 66 + grain * 0.6 + soot * 0.4;
+                    g = 62 + grain * 0.6 + soot * 0.4;
+                    b = 58 + grain * 0.6 + soot * 0.4;
+                    if ((x % 256) is 0 or 1 or 16 or 17 || (y % 256) is 0 or 1 or 16 or 17)
+                    {
+                        r *= 0.40; g *= 0.40; b *= 0.44;
+                    }
+                    else if (((x % 256) is >= 7 and <= 10 && (y % 32) is >= 12 and <= 16) ||
+                             ((y % 256) is >= 7 and <= 10 && (x % 32) is >= 12 and <= 16))
+                    {
+                        r += 34; g += 34; b += 36;
+                    }
+                }
+                else
+                {
+                    bool seam = lx < 3 || ly < 3;
+                    if (seam) { r *= 0.42; g *= 0.42; b *= 0.45; }
+
+                    // Recessed amber-glowing reactor thermal exhaust louvers on alternating panels
+                    if (((row + col) % 3 == 0) && lx >= 22 && lx <= 108 && ly >= 26 && ly <= 102)
+                    {
+                        int slat = ly % 12;
+                        if (slat < 4) { r = 138; g = 62; b = 18; }
+                        else if (slat == 4) { r = 82; g = 86; b = 94; }
+                        else { r = 34; g = 36; b = 42; }
+                    }
+                    // Caution radiation warning band across row 3 & 7
+                    else if ((row == 3 || row == 7) && ly >= 92 && ly <= 112)
+                    {
+                        bool amber = (((x + y) / 20) % 2) == 0;
+                        if (amber) { r = 198; g = 136; b = 30; }
+                        else { r = 24; g = 26; b = 30; }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Concentric radial fusion drive plasma core for the Kirov stern propulsion engine bells:
+    /// incandescent white-cyan center fading through electric cobalt-blue into deep magnetic
+    /// containment stator vanes (8 radial spokes + 2 induction rings).
+    /// </summary>
+    private static void GenerateKirovEnginePlasmaPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        double maxR = w * 0.5;
+
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                double core = System.Math.Clamp(1.0 - dist * 0.90, 0.0, 1.0);
+                double pulse = 0.86 + 0.14 * System.Math.Cos(dist * 30.0);
+                double swirl = 0.93 + 0.07 * System.Math.Sin(ang * 16.0 + dist * 12.0);
+
+                // 8 radial dark-steel magnetic containment turbine vanes + 2 concentric induction rings
+                double spokeDist = System.Math.Abs(System.Math.Sin(ang * 4.0)) * dist;
+                bool isVane = (spokeDist < 0.028 && dist > 0.24 && dist < 0.95) ||
+                              (System.Math.Abs(dist - 0.56) < 0.024) ||
+                              (System.Math.Abs(dist - 0.82) < 0.024) ||
+                              (dist > 0.92);
+
+                double r, g, b;
+                if (isVane)
+                {
+                    r = 28; g = 38; b = 56;
+                }
+                else
+                {
+                    double intensity = core * pulse * swirl;
+                    // Royal electric cobalt-blue -> blazing cyan-white core (signature Kirov stern drive glow!)
+                    r = 26 + 229 * System.Math.Pow(intensity, 2.0);
+                    g = 118 + 137 * System.Math.Pow(intensity, 1.05);
+                    b = 220 + 35 * intensity;
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
     /// Generates transparent-alpha battle-damage "sticker" decal PNGs used across all Film Studio
     /// ship destruction &amp; combat damage animations (blast scorch, torn hull breach, and railgun/beam slash).
     /// </summary>

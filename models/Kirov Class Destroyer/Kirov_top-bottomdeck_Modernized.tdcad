@@ -1,0 +1,265 @@
+﻿# ============================================================================
+# KIROV CLASS DESTROYER — MODERNIZED DORSAL / VENTRAL AFT CITADEL ARMOR DECK
+# High-Resolution Animation-Ready Replacement for Kirov_top-bottomdeck.ldr
+# Instantiated 2x in Kirov_rear.tdcad (Dorsal Upright + Ventral Flipped -180Z)
+#
+# ANIMATION & TURRET RIGGING GUIDE:
+#   1. Super-Heavy Main-Battery Twin-Railgun Turret (360-deg 2-axis gimbal):
+#      - Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_citadel_turret_head & #kirov_citadel_turret_barrels
+#      - Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_citadel_turret_barrels (negative = aim UP)
+#      - VFX:   PT kirov_citadel_muzzle_left & PT kirov_citadel_muzzle_right
+#   2. Forward Flanking CIWS Point-Defense Turrets (2x 2-axis gimbal):
+#      - Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_citadel_ciws_head & #kirov_citadel_ciws_barrels
+#      - Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_citadel_ciws_barrels
+#      - VFX:   PT kirov_citadel_ciws_muzzle_left & PT kirov_citadel_ciws_muzzle_right
+#   3. 4x Corner Cobalt 8-Cell Heavy VLS Silo Drums (hinged blast lids):
+#      - Lid open: ROT <openDeg> <yawDeg> 0 on #kirov_citadel_vls_lid (0 = closed, -55 = open)
+# ============================================================================
+UNIT meters
+
+MAT kr_armor_bronze COLOR #F5F0EB ROUGH 0.44 METAL 0.62 TEXTURE "textures/kirov_armor_bronze.png"
+MAT kr_cobalt_trim COLOR #F2F5FF ROUGH 0.36 METAL 0.66 TEXTURE "textures/kirov_cobalt_trim.png"
+MAT kr_deck_metal COLOR #F0F2F7 ROUGH 0.42 METAL 0.78 TEXTURE "textures/kirov_deck_gunmetal.png"
+MAT kr_sensor_lit COLOR #FFFAF2 ROUGH 0.18 METAL 0.2 EMISSIVE 2.6 TEXTURE "textures/kirov_sensor_viewport.png"
+MAT kr_tan_alloy COLOR #998F78 ROUGH 0.4 METAL 0.68
+MAT kr_gunmetal COLOR #333842 ROUGH 0.36 METAL 0.86
+MAT kr_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT kr_chrome COLOR #CCD6E0 ROUGH 0.16 METAL 0.95
+MAT kr_copper COLOR #A36B42 ROUGH 0.3 METAL 0.88
+MAT kr_glow_cyan COLOR #42E0FF ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT kr_glow_amber COLOR #FFA82E ROUGH 0.16 METAL 0.1 EMISSIVE 3.2
+MAT kr_missile_tip COLOR #EB4224 ROUGH 0.28 EMISSIVE 1.4
+MAT kr_radiator_fins COLOR #FAF5F0 ROUGH 0.34 METAL 0.76 EMISSIVE 0.68 TEXTURE "textures/kirov_radiator_fins.png"
+MAT kr_spine_machinery COLOR #F2F5FA ROUGH 0.46 METAL 0.8 TEXTURE "textures/kirov_spine_machinery.png"
+MAT kr_citadel_armor COLOR #F5F0EB ROUGH 0.42 METAL 0.65 TEXTURE "textures/kirov_citadel_armor.png"
+MAT kr_turret_plating COLOR #F2F0ED ROUGH 0.38 METAL 0.74 TEXTURE "textures/kirov_turret_plating.png"
+
+LAYER kirov_top_bottomdeck
+
+# --- Super-Heavy Main-Battery Twin-Railgun Turret Head (Origin = Yaw Axle) ---
+BEGIN SUBMODEL kirov_citadel_turret_head
+  CYL kr_dark_steel POS 0 0.18 0 RAD 1.88 LEN 0.34 SEG 24 LAYER kirov_top_bottomdeck
+  BOX kr_turret_plating POS 0 0.96 -0.35 SIZE 3.45 1.32 3.55 LAYER kirov_top_bottomdeck
+  WEDGE kr_turret_plating POS 0 0.94 1.88 SIZE 3.05 1.24 0.96 LAYER kirov_top_bottomdeck
+  BOX kr_cobalt_trim POS -1.86 0.92 -0.25 SIZE 0.32 1.08 2.85 LAYER kirov_top_bottomdeck
+  BOX kr_cobalt_trim POS 1.86 0.92 -0.25 SIZE 0.32 1.08 2.85 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS 0 1.72 -0.45 SIZE 2.85 0.28 2.95 LAYER kirov_top_bottomdeck
+  BOX kr_tan_alloy POS 0 1.98 -0.78 SIZE 1.85 0.32 1.35 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0 1.96 -0.78 RAD 0.24 LEN 2.85 SEG 14 ROT 0 0 90 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS 0 1.98 -0.09 SIZE 1.38 0.14 0.08 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS 0 0.98 -2.52 SIZE 2.85 1.02 0.88 LAYER kirov_top_bottomdeck
+  BOX kr_radiator_fins POS 0 1.52 -2.52 SIZE 2.25 0.12 0.64 LAYER kirov_top_bottomdeck
+  BOX kr_glow_amber POS 0 1.12 -2.98 SIZE 1.45 0.16 0.08 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Super-Heavy Main-Battery Twin-Railgun Barrels (Origin = Trunnion Axle) ---
+BEGIN SUBMODEL kirov_citadel_turret_barrels
+  CYL kr_chrome POS 0 0.96 1.25 RAD 0.44 LEN 2.85 SEG 16 ROT 0 0 90 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS -0.98 0.96 2.05 SIZE 0.68 0.72 2.05 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS -0.98 1.34 1.95 SIZE 0.56 0.16 1.65 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS -0.98 0.96 4.15 RAD 0.24 LEN 3.55 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_cobalt_trim POS -0.98 0.96 3.25 RAD 0.31 LEN 0.62 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_copper POS -0.98 0.96 4.25 RAD 0.28 LEN 0.42 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_cobalt_trim POS -0.98 0.96 5.05 RAD 0.27 LEN 0.36 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS -0.98 1.21 4.25 SIZE 0.11 0.08 2.65 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS -0.98 0.71 4.25 SIZE 0.11 0.08 2.65 LAYER kirov_top_bottomdeck
+  CYL kr_chrome POS -0.98 0.96 5.82 RAD 0.3 LEN 0.42 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_muzzle_left -0.98 0.96 6.08 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS 0.98 0.96 2.05 SIZE 0.68 0.72 2.05 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS 0.98 1.34 1.95 SIZE 0.56 0.16 1.65 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS 0.98 0.96 4.15 RAD 0.24 LEN 3.55 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_cobalt_trim POS 0.98 0.96 3.25 RAD 0.31 LEN 0.62 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_copper POS 0.98 0.96 4.25 RAD 0.28 LEN 0.42 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_cobalt_trim POS 0.98 0.96 5.05 RAD 0.27 LEN 0.36 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS 0.98 1.21 4.25 SIZE 0.11 0.08 2.65 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS 0.98 0.71 4.25 SIZE 0.11 0.08 2.65 LAYER kirov_top_bottomdeck
+  CYL kr_chrome POS 0.98 0.96 5.82 RAD 0.3 LEN 0.42 SEG 16 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_muzzle_right 0.98 0.96 6.08 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Flanking CIWS Point-Defense Turret Head (Origin = Yaw Axle) ---
+BEGIN SUBMODEL kirov_citadel_ciws_head
+  CYL kr_dark_steel POS 0 0.12 0 RAD 0.72 LEN 0.24 SEG 18 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS 0 0.52 -0.1 SIZE 1.12 0.64 1.24 LAYER kirov_top_bottomdeck
+  BOX kr_cobalt_trim POS 0 0.9 -0.15 SIZE 0.92 0.18 0.98 LAYER kirov_top_bottomdeck
+  BOX kr_tan_alloy POS 0 1.06 -0.22 SIZE 0.58 0.18 0.56 LAYER kirov_top_bottomdeck
+  BOX kr_glow_cyan POS 0 1.06 0.08 SIZE 0.42 0.1 0.08 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Flanking CIWS Point-Defense Twin Barrels (Origin = Trunnion Axle) ---
+BEGIN SUBMODEL kirov_citadel_ciws_barrels
+  CYL kr_chrome POS 0 0.52 0.44 RAD 0.18 LEN 1.1 SEG 12 ROT 0 0 90 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS -0.28 0.52 0.85 SIZE 0.22 0.24 0.78 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS -0.28 0.52 1.85 RAD 0.08 LEN 1.65 SEG 10 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_glow_amber POS -0.28 0.52 2.62 RAD 0.1 LEN 0.14 SEG 10 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_ciws_muzzle_left -0.28 0.52 2.72 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS 0.28 0.52 0.85 SIZE 0.22 0.24 0.78 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS 0.28 0.52 1.85 RAD 0.08 LEN 1.65 SEG 10 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  CYL kr_glow_amber POS 0.28 0.52 2.62 RAD 0.1 LEN 0.14 SEG 10 ROT 90 0 0 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_ciws_muzzle_right 0.28 0.52 2.72 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Corner Royal-Cobalt 8-Cell Heavy Cruise-Missile VLS Silo Drum ---
+BEGIN SUBMODEL kirov_citadel_vls_housing
+  CYL kr_cobalt_trim POS 0 0.36 0 RAD 1.82 LEN 0.72 SEG 24 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0 0.74 0 RAD 1.66 LEN 0.14 SEG 24 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS 0 0.62 0 RAD 1.44 LEN 0.28 SEG 24 LAYER kirov_top_bottomdeck
+  CYL kr_tan_alloy POS 0 0.78 0 RAD 0.36 LEN 0.18 SEG 14 LAYER kirov_top_bottomdeck
+  CYL kr_glow_cyan POS 0 0.89 0 RAD 0.16 LEN 0.06 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0.8869 0.66 0.3674 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS 0.8869 0.79 0.3674 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_1 0.8869 0.96 0.3674 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0.3674 0.66 0.8869 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS 0.3674 0.79 0.8869 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_2 0.3674 0.96 0.8869 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS -0.3674 0.66 0.8869 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS -0.3674 0.79 0.8869 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_3 -0.3674 0.96 0.8869 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS -0.8869 0.66 0.3674 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS -0.8869 0.79 0.3674 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_4 -0.8869 0.96 0.3674 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS -0.8869 0.66 -0.3674 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS -0.8869 0.79 -0.3674 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_5 -0.8869 0.96 -0.3674 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS -0.3674 0.66 -0.8869 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS -0.3674 0.79 -0.8869 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_6 -0.3674 0.96 -0.8869 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0.3674 0.66 -0.8869 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS 0.3674 0.79 -0.8869 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_7 0.3674 0.96 -0.8869 LAYER kirov_top_bottomdeck
+  CYL kr_gunmetal POS 0.8869 0.66 -0.3674 RAD 0.3 LEN 0.22 SEG 12 LAYER kirov_top_bottomdeck
+  CYL kr_missile_tip POS 0.8869 0.79 -0.3674 RAD 0.21 LEN 0.14 SEG 12 LAYER kirov_top_bottomdeck
+  PT kirov_citadel_vls_8 0.8869 0.96 -0.3674 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Hinged Royal-Cobalt VLS Blast Lid (Origin = Hinge Pin | Rx 0=Closed, -55=Open) ---
+BEGIN SUBMODEL kirov_citadel_vls_lid
+  CYL kr_chrome POS 0 0 0 RAD 0.14 LEN 1.25 SEG 12 ROT 0 0 90 LAYER kirov_top_bottomdeck
+  BOX kr_gunmetal POS 0 0 0.28 SIZE 0.95 0.16 0.55 LAYER kirov_top_bottomdeck
+  CYL kr_cobalt_trim POS 0 0.06 1.63 RAD 1.68 LEN 0.22 SEG 24 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS 0 0.19 1.63 SIZE 2.85 0.1 0.36 LAYER kirov_top_bottomdeck
+  BOX kr_armor_bronze POS 0 0.19 1.63 SIZE 0.36 0.1 2.85 LAYER kirov_top_bottomdeck
+  CYL kr_dark_steel POS 0 0.22 1.63 RAD 0.42 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+END SUBMODEL
+
+# --- Base Armored Citadel Deck Plinth & Monolithic Sloped Glacis Redoubt ---
+BOX kr_armor_bronze POS 0 -0.25 0 SIZE 11.85 1.1 27.85 LAYER kirov_top_bottomdeck
+BOX kr_deck_metal POS 0 0.31 0 SIZE 11.35 0.08 27.3 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -5.88 -0.2 0 SIZE 0.28 1.16 27.95 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS -5.95 0.15 0 SIZE 0.14 0.36 13.8 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 5.88 -0.2 0 SIZE 0.28 1.16 27.95 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 5.95 0.15 0 SIZE 0.14 0.36 13.8 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0 -0.2 -13.88 SIZE 11.95 1.16 0.28 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0 -0.2 13.88 SIZE 11.95 1.16 0.28 LAYER kirov_top_bottomdeck
+BOX kr_citadel_armor POS 0 1.66 0 SIZE 6.2 2.72 12.2 LAYER kirov_top_bottomdeck
+QUAD kr_cobalt_trim 5.58 0.3 -6.35   5.58 0.3 6.35   3.05 3.02 6.35   3.05 3.02 -6.35 UV 0 0 2 0 2 1 0 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 3.05 0.3 6.35   5.58 0.3 6.35   3.05 3.02 6.35 UV 0 0 0.5 0 0 0.5 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 5.58 0.3 -6.35   3.05 0.3 -6.35   3.05 3.02 -6.35 UV 0 0 0.5 0 0 0.5 LAYER kirov_top_bottomdeck
+QUAD kr_cobalt_trim -5.58 0.3 6.35   -5.58 0.3 -6.35   -3.05 3.02 -6.35   -3.05 3.02 6.35 UV 0 0 2 0 2 1 0 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -5.58 0.3 6.35   -3.05 0.3 6.35   -3.05 3.02 6.35 UV 0 0 0.5 0 0 0.5 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -3.05 0.3 -6.35   -5.58 0.3 -6.35   -3.05 3.02 -6.35 UV 0 0 0.5 0 0 0.5 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -4.35 1.66 -5.1 SIZE 0.45 3.85 0.46 ROT 0 0 -43 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -4.35 1.66 0 SIZE 0.45 3.85 0.46 ROT 0 0 -43 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -4.35 1.66 5.1 SIZE 0.45 3.85 0.46 ROT 0 0 -43 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS -5.62 0.44 0 SIZE 0.32 0.28 12.75 LAYER kirov_top_bottomdeck
+BOX kr_glow_cyan POS -5.79 0.44 2.55 SIZE 0.06 0.14 2.65 LAYER kirov_top_bottomdeck
+BOX kr_glow_cyan POS -5.79 0.44 -2.55 SIZE 0.06 0.14 2.65 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 4.35 1.66 -5.1 SIZE 0.45 3.85 0.46 ROT 0 0 43 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 4.35 1.66 0 SIZE 0.45 3.85 0.46 ROT 0 0 43 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 4.35 1.66 5.1 SIZE 0.45 3.85 0.46 ROT 0 0 43 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 5.62 0.44 0 SIZE 0.32 0.28 12.75 LAYER kirov_top_bottomdeck
+BOX kr_glow_cyan POS 5.79 0.44 2.55 SIZE 0.06 0.14 2.65 LAYER kirov_top_bottomdeck
+BOX kr_glow_cyan POS 5.79 0.44 -2.55 SIZE 0.06 0.14 2.65 LAYER kirov_top_bottomdeck
+QUAD kr_citadel_armor -3.05 3.02 6.32   3.05 3.02 6.32   2.05 2.58 8.15   -2.05 2.58 8.15 UV 0 0 1 0 0.8 0.35 0.2 0.35 LAYER kirov_top_bottomdeck
+QUAD kr_citadel_armor -2.05 2.58 8.15   2.05 2.58 8.15   1.55 0.3 12.55   -1.55 0.3 12.55 UV 0.15 0.35 0.85 0.35 0.75 1 0.25 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 3.05 3.02 6.32   4.1 0.3 6.32   2.05 2.58 8.15 UV 0 0 0.5 0 0.3 0.65 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 2.05 2.58 8.15   4.1 0.3 6.32   1.55 0.3 12.55 UV 0.3 0.65 0.5 0 1 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -4.1 0.3 6.32   -3.05 3.02 6.32   -2.05 2.58 8.15 UV 0.5 0 0 0 0.3 0.65 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -4.1 0.3 6.32   -2.05 2.58 8.15   -1.55 0.3 12.55 UV 0.5 0 0.3 0.65 1 1 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 0 0.92 7.65 SIZE 3 1.24 3.1 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -0.95 1.48 10.25 SIZE 0.24 0.24 4.85 ROT 27.5 0 0 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0.95 1.48 10.25 SIZE 0.24 0.24 4.85 ROT 27.5 0 0 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 0 2.66 7.85 SIZE 2.55 0.34 0.65 LAYER kirov_top_bottomdeck
+BOX kr_glow_amber POS 0 2.68 8.19 SIZE 1.85 0.14 0.08 LAYER kirov_top_bottomdeck
+QUAD kr_citadel_armor 3.05 3.02 -6.32   -3.05 3.02 -6.32   -2.05 2.58 -8.15   2.05 2.58 -8.15 UV 0 0 1 0 0.8 0.35 0.2 0.35 LAYER kirov_top_bottomdeck
+QUAD kr_citadel_armor 2.05 2.58 -8.15   -2.05 2.58 -8.15   -1.55 0.3 -12.55   1.55 0.3 -12.55 UV 0.15 0.35 0.85 0.35 0.75 1 0.25 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 4.1 0.3 -6.32   3.05 3.02 -6.32   2.05 2.58 -8.15 UV 0.5 0 0 0 0.3 0.65 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor 4.1 0.3 -6.32   2.05 2.58 -8.15   1.55 0.3 -12.55 UV 0.5 0 0.3 0.65 1 1 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -3.05 3.02 -6.32   -4.1 0.3 -6.32   -2.05 2.58 -8.15 UV 0 0 0.5 0 0.3 0.65 LAYER kirov_top_bottomdeck
+TRI kr_citadel_armor -2.05 2.58 -8.15   -4.1 0.3 -6.32   -1.55 0.3 -12.55 UV 0.3 0.65 0.5 0 1 1 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 0 0.92 -7.65 SIZE 3 1.24 3.1 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -0.95 1.48 -10.25 SIZE 0.24 0.24 4.85 ROT -27.5 0 0 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0.95 1.48 -10.25 SIZE 0.24 0.24 4.85 ROT -27.5 0 0 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 0 2.66 -7.85 SIZE 2.55 0.34 0.65 LAYER kirov_top_bottomdeck
+BOX kr_glow_amber POS 0 2.68 -8.19 SIZE 1.85 0.14 0.08 LAYER kirov_top_bottomdeck
+
+# --- Thermal Louver Decks, Fire-Control Cupolas, Aft Exhausts & Axial RCS Ports ---
+BOX kr_radiator_fins POS 0 3.06 3.85 SIZE 3.85 0.16 3.95 LAYER kirov_top_bottomdeck
+BOX kr_radiator_fins POS 0 3.06 -4.75 SIZE 3.85 0.16 2.25 LAYER kirov_top_bottomdeck
+BOX kr_armor_bronze POS -2.55 3.18 0 SIZE 0.95 0.34 11.4 LAYER kirov_top_bottomdeck
+BOX kr_tan_alloy POS -2.55 3.38 -2.5 SIZE 0.52 0.12 4.65 LAYER kirov_top_bottomdeck
+BOX kr_tan_alloy POS -2.55 3.38 2.5 SIZE 0.52 0.12 3.45 LAYER kirov_top_bottomdeck
+WEDGE kr_cobalt_trim POS -2.85 3.68 -0.95 SIZE 2.45 0.85 0.78 ROT 0 -90 0 LAYER kirov_top_bottomdeck
+CYL kr_gunmetal POS -2.55 3.48 4.85 RAD 0.68 LEN 0.38 SEG 18 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS -2.55 3.74 4.85 RAD 0.48 LEN 0.22 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS -2.55 3.88 4.85 RAD 0.24 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+BOX kr_armor_bronze POS 2.55 3.18 0 SIZE 0.95 0.34 11.4 LAYER kirov_top_bottomdeck
+BOX kr_tan_alloy POS 2.55 3.38 -2.5 SIZE 0.52 0.12 4.65 LAYER kirov_top_bottomdeck
+BOX kr_tan_alloy POS 2.55 3.38 2.5 SIZE 0.52 0.12 3.45 LAYER kirov_top_bottomdeck
+WEDGE kr_cobalt_trim POS 2.85 3.68 -0.95 SIZE 2.45 0.85 0.78 ROT 0 90 0 LAYER kirov_top_bottomdeck
+CYL kr_gunmetal POS 2.55 3.48 4.85 RAD 0.68 LEN 0.38 SEG 18 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS 2.55 3.74 4.85 RAD 0.48 LEN 0.22 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS 2.55 3.88 4.85 RAD 0.24 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+CYL kr_gunmetal POS 0 3.1 -0.95 RAD 2.38 LEN 0.34 SEG 28 LAYER kirov_top_bottomdeck
+CYL kr_cobalt_trim POS 0 3.22 -0.95 RAD 2.18 LEN 0.2 SEG 28 LAYER kirov_top_bottomdeck
+CYL kr_chrome POS 0 3.3 -0.95 RAD 1.92 LEN 0.1 SEG 28 LAYER kirov_top_bottomdeck
+WEDGE kr_dark_steel POS 0 3.32 1.65 SIZE 2.95 0.52 0.92 LAYER kirov_top_bottomdeck
+WEDGE kr_dark_steel POS 0 3.32 -3.55 SIZE 2.95 0.52 0.92 ROT 0 180 0 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS -4.65 0.44 7.85 SIZE 2.15 0.3 2.75 LAYER kirov_top_bottomdeck
+CYL kr_cobalt_trim POS -4.65 0.64 7.85 RAD 0.88 LEN 0.2 SEG 18 LAYER kirov_top_bottomdeck
+GREEBLE kr_dark_steel POS -4.65 0.36 9.55 SIZE 1.85 0.14 0.72 STYLE ribs DENSITY 4 HEIGHT 0.18 SEED 419 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS -4.6 0.48 -7.85 SIZE 2.25 0.38 2.85 LAYER kirov_top_bottomdeck
+BOX kr_radiator_fins POS -4.6 0.7 -7.85 SIZE 1.85 0.14 2.35 LAYER kirov_top_bottomdeck
+CYL kr_copper POS -3.65 0.62 -7.85 RAD 0.18 LEN 2.45 SEG 12 ROT 90 0 0 LAYER kirov_top_bottomdeck
+BOX kr_glow_amber POS -5.74 0.5 -7.85 SIZE 0.06 0.12 1.85 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 4.65 0.44 7.85 SIZE 2.15 0.3 2.75 LAYER kirov_top_bottomdeck
+CYL kr_cobalt_trim POS 4.65 0.64 7.85 RAD 0.88 LEN 0.2 SEG 18 LAYER kirov_top_bottomdeck
+GREEBLE kr_dark_steel POS 4.65 0.36 9.55 SIZE 1.85 0.14 0.72 STYLE ribs DENSITY 4 HEIGHT 0.18 SEED 411 LAYER kirov_top_bottomdeck
+BOX kr_dark_steel POS 4.6 0.48 -7.85 SIZE 2.25 0.38 2.85 LAYER kirov_top_bottomdeck
+BOX kr_radiator_fins POS 4.6 0.7 -7.85 SIZE 1.85 0.14 2.35 LAYER kirov_top_bottomdeck
+CYL kr_copper POS 3.65 0.62 -7.85 RAD 0.18 LEN 2.45 SEG 12 ROT 90 0 0 LAYER kirov_top_bottomdeck
+BOX kr_glow_amber POS 5.74 0.5 -7.85 SIZE 0.06 0.12 1.85 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0 0.42 -13.1 SIZE 3.35 0.28 1.25 LAYER kirov_top_bottomdeck
+CYL kr_tan_alloy POS -0.95 0.62 -13.1 RAD 0.56 LEN 0.24 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS -0.95 0.74 -13.1 RAD 0.36 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS -0.95 0.78 -13.1 RAD 0.16 LEN 0.06 SEG 12 LAYER kirov_top_bottomdeck
+CYL kr_tan_alloy POS 0.95 0.62 -13.1 RAD 0.56 LEN 0.24 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS 0.95 0.74 -13.1 RAD 0.36 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS 0.95 0.78 -13.1 RAD 0.16 LEN 0.06 SEG 12 LAYER kirov_top_bottomdeck
+BOX kr_gunmetal POS 0 0.42 13.1 SIZE 3.35 0.28 1.25 LAYER kirov_top_bottomdeck
+CYL kr_tan_alloy POS -0.95 0.62 13.1 RAD 0.56 LEN 0.24 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS -0.95 0.74 13.1 RAD 0.36 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS -0.95 0.78 13.1 RAD 0.16 LEN 0.06 SEG 12 LAYER kirov_top_bottomdeck
+CYL kr_tan_alloy POS 0.95 0.62 13.1 RAD 0.56 LEN 0.24 SEG 16 LAYER kirov_top_bottomdeck
+CYL kr_dark_steel POS 0.95 0.74 13.1 RAD 0.36 LEN 0.1 SEG 14 LAYER kirov_top_bottomdeck
+CYL kr_glow_cyan POS 0.95 0.78 13.1 RAD 0.16 LEN 0.06 SEG 12 LAYER kirov_top_bottomdeck
+
+# --- Super-Heavy 2-Axis Main-Battery Twin-Railgun Turret (Center Redoubt, Z = -0.95) ---
+REF #kirov_citadel_turret_head POS 0 3.28 -0.95 ROT 0 10 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_turret_barrels POS 0 3.28 -0.95 ROT -7 10 0 LAYER kirov_top_bottomdeck
+
+# --- 2x Forward Flanking Articulated 2-Axis CIWS Point-Defense Turrets ---
+REF #kirov_citadel_ciws_head POS 4.65 0.72 7.85 ROT 0 28 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_ciws_barrels POS 4.65 0.72 7.85 ROT -12 28 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_ciws_head POS -4.65 0.72 7.85 ROT 0 -28 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_ciws_barrels POS -4.65 0.72 7.85 ROT -12 -28 0 LAYER kirov_top_bottomdeck
+
+# --- 4x Corner Royal-Cobalt 8-Cell Heavy Cruise-Missile VLS Silo Drums ---
+REF #kirov_citadel_vls_housing POS -4.05 0.3 11.85 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_lid POS -4.05 1.18 10.22 ROT -50 0 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_housing POS 4.05 0.3 11.85 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_lid POS 4.05 1.18 10.22 ROT -50 0 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_housing POS -4.05 0.3 -11.85 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_lid POS -4.05 1.18 -10.22 ROT 0 180 0 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_housing POS 4.05 0.3 -11.85 LAYER kirov_top_bottomdeck
+REF #kirov_citadel_vls_lid POS 4.05 1.18 -10.22 ROT 0 180 0 LAYER kirov_top_bottomdeck

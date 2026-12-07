@@ -1,0 +1,343 @@
+using System.Globalization;
+using System.Text.Encodings.Web;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Tdcad.Core.Math;
+using Tdcad.Core.Parser;
+using Tdcad.Core.Scene;
+
+namespace Tdcad.Core.FilmStudio;
+
+/// <summary>
+/// Axis-aligned 3D bounding dimensions of a model (Width = X, Height = Y, Length = Z).
+/// </summary>
+public sealed record ModelDimensions3D(double WidthX, double HeightY, double LengthZ);
+
+/// <summary>
+/// Canonical metadata and scale calibration record for a TDCAD model registered in
+/// <c>Models/model_registry.json</c>, enabling accurate multi-scale scene composition,
+/// renders, and Film Studio animations across ships, aircraft, and vehicles.
+/// </summary>
+public sealed class ModelRegistryEntry
+{
+    public string Id { get; set; } = string.Empty;
+    public string DisplayName { get; set; } = string.Empty;
+    public string Role { get; set; } = string.Empty;
+
+    /// <summary>Path to the root .tdcad model relative to the workspace Models/ directory (forward slashes).</summary>
+    public string RelativeModelPath { get; set; } = string.Empty;
+
+    [JsonConverter(typeof(JsonStringEnumConverter))]
+    public ModelScaleClass ScaleClass { get; set; } = ModelScaleClass.CapitalStarship;
+
+    /// <summary>Canonical real-world overall length in meters (used as the authoritative scale ruler).</summary>
+    public double CanonicalLengthMeters { get; set; }
+
+    /// <summary>Optional real-world hull-only length in meters (excluding bow antennas, spires, or lances).</summary>
+    public double? HullLengthMeters { get; set; }
+
+    /// <summary>Original raw LDraw length in LDU (1 LEGO stud = 20 LDU), if imported from LDraw.</summary>
+    public double? RawLduLength { get; set; }
+
+    /// <summary>CAD import scale factor (CAD units per LDU, typically 0.10 for legacy modernized ships).</summary>
+    public double CadImportScale { get; set; } = 0.10;
+
+    /// <summary>Measured axis-aligned dimensions of the root .tdcad model in its native CAD units.</summary>
+    public ModelDimensions3D CadDimensions { get; set; } = new(0, 0, 1);
+
+    /// <summary>Ship/aircraft nose direction in local model space (typically "+Z").</summary>
+    public string ForwardAxis { get; set; } = "+Z";
+
+    /// <summary>Current conversion status (e.g., "Modernized", "Imported", "Planned").</summary>
+    public string Status { get; set; } = "Modernized";
+
+    /// <summary>Human-readable provenance, scale calibration, and length notes.</summary>
+    public string LengthNotes { get; set; } = string.Empty;
+
+    /// <summary>Modular sub-model .tdcad files belonging to this asset (if any).</summary>
+    public List<string> Submodels { get; set; } = [];
+
+    /// <summary>
+    /// Uniform scale multiplier converting this model's native CAD units directly to 1:1 real-world meters:
+    /// <c>CanonicalLengthMeters / CadDimensions.LengthZ</c>.
+    /// </summary>
+    [JsonIgnore]
+    public double RealMetersPerCadUnit =>
+        CadDimensions.LengthZ > 1e-6
+            ? CanonicalLengthMeters / CadDimensions.LengthZ
+            : ScaleConversionRules.StarshipCad010ToRealMeters;
+
+    /// <summary>Computed real-world dimensions (Beam, Height, Overall Length) in meters.</summary>
+    [JsonIgnore]
+    public ModelDimensions3D RealWorldDimensionsMeters
+    {
+        get
+        {
+            double s = RealMetersPerCadUnit;
+            return new ModelDimensions3D(
+                System.Math.Round(CadDimensions.WidthX * s, 2),
+                System.Math.Round(CadDimensions.HeightY * s, 2),
+                System.Math.Round(CadDimensions.LengthZ * s, 2));
+        }
+    }
+}
+
+/// <summary>
+/// Central JSON-backed registry of TDCAD models with canonical real-world lengths and scale notes.
+/// Computes exact uniform scale multipliers so models authored at different scales (capital starships,
+/// minifig-scale aircraft, 1:1 vehicles) can be combined accurately in scenes, renders, and animations.
+/// </summary>
+public sealed class ModelRegistry
+{
+    public const string DefaultFileName = "model_registry.json";
+
+    private static readonly JsonSerializerOptions JsonOpts = new()
+    {
+        WriteIndented = true,
+        PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+        Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+        ReadCommentHandling = JsonCommentHandling.Skip,
+        AllowTrailingCommas = true,
+        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
+    };
+
+    public int SchemaVersion { get; set; } = 1;
+    public string CanonicalAnchorId { get; set; } = "avenger_battlecruiser";
+    public string Notes { get; set; } =
+        "Canonical TDCAD model scale registry. Capital starships are calibrated to the Avenger Class Battlecruiser = 665.0 m (0.51075269 m/LDU, ~1:1277 physical LEGO scale; 5.10752688 m per 0.10-scale CAD unit).";
+
+    public List<ModelRegistryEntry> Models { get; set; } = [];
+
+    public ModelRegistryEntry? GetById(string id) =>
+        Models.FirstOrDefault(m => m.Id.Equals(id, StringComparison.OrdinalIgnoreCase));
+
+    public bool TryGetById(string id, out ModelRegistryEntry? entry)
+    {
+        entry = GetById(id);
+        return entry is not null;
+    }
+
+    public IReadOnlyList<ModelRegistryEntry> FindByName(string query) =>
+        Models.Where(m =>
+            m.Id.Contains(query, StringComparison.OrdinalIgnoreCase) ||
+            m.DisplayName.Contains(query, StringComparison.OrdinalIgnoreCase) ||
+            m.Role.Contains(query, StringComparison.OrdinalIgnoreCase))
+            .ToList();
+
+    public void AddOrUpdate(ModelRegistryEntry entry)
+    {
+        ArgumentNullException.ThrowIfNull(entry);
+        if (string.IsNullOrWhiteSpace(entry.Id))
+            throw new ArgumentException("Model registry entry Id cannot be empty.", nameof(entry));
+
+        int idx = Models.FindIndex(m => m.Id.Equals(entry.Id, StringComparison.OrdinalIgnoreCase));
+        if (idx >= 0) Models[idx] = entry;
+        else Models.Add(entry);
+    }
+
+    /// <summary>
+    /// Uniform scale factor converting <paramref name="modelId"/> from its native CAD units into 1:1 real-world meters.
+    /// </summary>
+    public double GetRealWorldScaleFactor(string modelId)
+    {
+        var entry = RequireEntry(modelId);
+        return entry.RealMetersPerCadUnit;
+    }
+
+    /// <summary>
+    /// Uniform scale factor required to place <paramref name="modelId"/> accurately into
+    /// <paramref name="referenceModelId"/>'s native CAD coordinate space (so both appear at their
+    /// exact relative real-world sizes in a combined render or animation).
+    /// </summary>
+    public double GetRelativeScaleFactor(string modelId, string referenceModelId)
+    {
+        var subject = RequireEntry(modelId);
+        var reference = RequireEntry(referenceModelId);
+        return subject.RealMetersPerCadUnit / reference.RealMetersPerCadUnit;
+    }
+
+    /// <summary>
+    /// Returns the real-world dimensions (Width/Beam, Height, Length) in meters for a registered model.
+    /// </summary>
+    public ModelDimensions3D GetRealWorldDimensions(string modelId) =>
+        RequireEntry(modelId).RealWorldDimensionsMeters;
+
+    /// <summary>
+    /// Resolves the absolute filesystem path to a registered model's root .tdcad file.
+    /// </summary>
+    public string ResolveAbsoluteModelPath(string modelId, string? modelsRootDirectory = null)
+    {
+        var entry = RequireEntry(modelId);
+        string root = string.IsNullOrWhiteSpace(modelsRootDirectory)
+            ? ResolveModelsDirectory()
+            : modelsRootDirectory;
+        string normalized = entry.RelativeModelPath.Replace('/', Path.DirectorySeparatorChar);
+        return Path.Combine(root, normalized);
+    }
+
+    /// <summary>
+    /// Formats a ready-to-paste TDCAD <c>REF</c> statement placing <paramref name="modelId"/> into either
+    /// 1:1 real-world meter space (<paramref name="referenceModelId"/> = null) or into another registered
+    /// model's native CAD space (e.g., placing a minifig-scale fighter alongside Avenger or Kirov).
+    /// </summary>
+    public string FormatCombinedRefLine(
+        string modelId,
+        Vec3 position,
+        Vec3 rotationDeg,
+        string? referenceModelId = null,
+        string? layer = null)
+    {
+        var entry = RequireEntry(modelId);
+        double scale = string.IsNullOrWhiteSpace(referenceModelId)
+            ? entry.RealMetersPerCadUnit
+            : GetRelativeScaleFactor(modelId, referenceModelId);
+
+        string F(double v) => v.ToString("0.####", CultureInfo.InvariantCulture);
+        string target = entry.RelativeModelPath.Contains(' ')
+            ? $"\"{entry.RelativeModelPath}\""
+            : entry.RelativeModelPath;
+
+        var parts = new List<string>
+        {
+            $"REF {target}",
+            $"POS {F(position.X)} {F(position.Y)} {F(position.Z)}"
+        };
+        if (rotationDeg.Length > 1e-6)
+            parts.Add($"ROT {F(rotationDeg.X)} {F(rotationDeg.Y)} {F(rotationDeg.Z)}");
+        if (System.Math.Abs(scale - 1.0) > 1e-5)
+            parts.Add($"SCALE {F(scale)}");
+        if (!string.IsNullOrWhiteSpace(layer))
+            parts.Add($"LAYER {layer}");
+
+        return string.Join(" ", parts);
+    }
+
+    /// <summary>
+    /// Parses and builds any .tdcad file via <see cref="SceneBuilder"/> to measure its exact CAD bounding dimensions.
+    /// </summary>
+    public static ModelDimensions3D MeasureModelFile(string tdcadPath)
+    {
+        string fullPath = Path.GetFullPath(tdcadPath);
+        string source = File.ReadAllText(fullPath);
+        var doc = TdcadParser.Parse(source, fullPath);
+        var scene = SceneBuilder.Build(doc);
+        if (!scene.TotalBounds.IsValid)
+            return new ModelDimensions3D(0, 0, 0);
+
+        return new ModelDimensions3D(
+            System.Math.Round(scene.TotalBounds.Size.X, 3),
+            System.Math.Round(scene.TotalBounds.Size.Y, 3),
+            System.Math.Round(scene.TotalBounds.Size.Z, 3));
+    }
+
+    public void SaveToFile(string jsonPath)
+    {
+        string? dir = Path.GetDirectoryName(Path.GetFullPath(jsonPath));
+        if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
+        string json = JsonSerializer.Serialize(this, JsonOpts);
+        File.WriteAllText(jsonPath, json + Environment.NewLine);
+    }
+
+    public static ModelRegistry LoadFromFile(string jsonPath)
+    {
+        string json = File.ReadAllText(jsonPath);
+        return JsonSerializer.Deserialize<ModelRegistry>(json, JsonOpts)
+               ?? throw new InvalidDataException($"Failed to deserialize model registry from '{jsonPath}'.");
+    }
+
+    public static string ResolveModelsDirectory(string? startDirectory = null)
+    {
+        string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;
+        var cur = new DirectoryInfo(dir);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        string cwdModels = Path.Combine(Environment.CurrentDirectory, "Models");
+        return Directory.Exists(cwdModels) ? cwdModels : Environment.CurrentDirectory;
+    }
+
+    public static string ResolveRegistryPath(string? startDirectory = null) =>
+        Path.Combine(ResolveModelsDirectory(startDirectory), DefaultFileName);
+
+    public static ModelRegistry LoadDefault(string? startDirectory = null)
+    {
+        string path = ResolveRegistryPath(startDirectory);
+        return File.Exists(path) ? LoadFromFile(path) : CreateBuiltInDefault();
+    }
+
+    public static ModelRegistry CreateBuiltInDefault() => new()
+    {
+        SchemaVersion = 1,
+        CanonicalAnchorId = "avenger_battlecruiser",
+        Models =
+        [
+            new ModelRegistryEntry
+            {
+                Id = "avenger_battlecruiser",
+                DisplayName = "Avenger Class Battlecruiser",
+                Role = "Battlecruiser",
+                RelativeModelPath = "Avenger Class Battlecruiser/Avenger_Modernized.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = ScaleConversionRules.AvengerCanonicalLengthMeters,
+                HullLengthMeters = ScaleConversionRules.AvengerCanonicalLengthMeters,
+                RawLduLength = ScaleConversionRules.AvengerRawLduLength,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(28.88, 42.25, 133.878),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Canonical capital-starship scale anchor (665.0 m overall length, including spinal Mass Accelerator Cannon prow). " +
+                    "Original LDraw Avenger.ldr = 1302.0 LDU (65.1 LEGO studs) -> 0.51075269 m/LDU (~1:1277 physical LEGO scale). " +
+                    "Modernized CAD model measures 133.878 units at 0.10 units/LDU (x4.9672 for 1:1 meters).",
+                Submodels =
+                [
+                    "Avenger_Engine_Modernized.tdcad",
+                    "Avenger_Hull_Bottom_Modernized.tdcad",
+                    "Avenger_Hull_Top_Modernized.tdcad",
+                    "Avenger_Bridge_Modernized.tdcad",
+                    "Avenger_Hellgun_Base.tdcad",
+                    "Avenger_Hellgun_Turret.tdcad",
+                    "Avenger_Hellgun_Barrels.tdcad",
+                    "Avenger_Missile_Modernized.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "kirov_destroyer",
+                DisplayName = "Kirov Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Kirov Class Destroyer/Kirov.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 477.9,
+                HullLengthMeters = 439.0,
+                RawLduLength = 980.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(34.86, 24.16, 96.21),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~1:1277 physical LEGO scale). " +
+                    "Modernized Kirov.tdcad measures 96.21 CAD units -> 477.9 m overall length including starboard bow targeting lance (~439.0 m main hull prow-to-stern; original raw LDraw Kirov.ldr = 980.0 LDU / 500.5 m with longer LEGO antenna).",
+                Submodels =
+                [
+                    "Kirov_forehull.tdcad",
+                    "Kirov_head_Modernized.tdcad",
+                    "Kirov_spine1_Modernized.tdcad",
+                    "Kirov_spine2_Modernized.tdcad",
+                    "Kirov_rear_Modernized.tdcad",
+                    "Kirov_rearskeleton_Modernized.tdcad",
+                    "Kirov_top-bottomdeck_Modernized.tdcad",
+                    "Kirov_side-deckl_Modernized.tdcad",
+                    "Kirov_side-deckr_Modernized.tdcad"
+                ]
+            }
+        ]
+    };
+
+    private ModelRegistryEntry RequireEntry(string modelId) =>
+        GetById(modelId) ?? throw new KeyNotFoundException($"Model '{modelId}' is not registered in the TDCAD model registry.");
+}
