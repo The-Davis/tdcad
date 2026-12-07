@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Text;
+using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
 
 if (args.Length == 0 || args[0] is "-h" or "--help")
@@ -261,6 +262,70 @@ switch (command)
         return 0;
     }
 
+    case "registry":
+    {
+        string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
+        string modelsDir = GetArg("--models-dir", ModelRegistry.ResolveModelsDirectory(Environment.CurrentDirectory))!;
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+
+        if (sub == "init")
+        {
+            var reg = ModelRegistry.CreateBuiltInDefault();
+            foreach (var entry in reg.Models)
+            {
+                string abs = reg.ResolveAbsoluteModelPath(entry.Id, modelsDir);
+                if (File.Exists(abs))
+                {
+                    entry.CadDimensions = ModelRegistry.MeasureModelFile(abs);
+                    if (entry.Id.Equals("kirov_destroyer", StringComparison.OrdinalIgnoreCase))
+                    {
+                        // Calibrate Kirov's exact canonical length to Avenger's exact CAD scale (same scale!)
+                        var avenger = reg.GetById("avenger_battlecruiser");
+                        double mPerCad = avenger is not null ? avenger.RealMetersPerCadUnit : ScaleConversionRules.StarshipCad010ToRealMeters;
+                        entry.CanonicalLengthMeters = System.Math.Round(entry.CadDimensions.LengthZ * mPerCad, 1);
+                    }
+                }
+            }
+            reg.SaveToFile(regPath);
+            Console.WriteLine($"Initialized & measured TDCAD Model Registry -> {regPath}");
+            sub = "list";
+        }
+
+        if (sub == "list")
+        {
+            var reg = File.Exists(regPath) ? ModelRegistry.LoadFromFile(regPath) : ModelRegistry.CreateBuiltInDefault();
+            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models) — Anchor: {reg.CanonicalAnchorId}");
+            Console.WriteLine($"{"ID",-24} {"Display Name",-30} {"Class",-16} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
+            Console.WriteLine(new string('-', 128));
+            foreach (var m in reg.Models)
+            {
+                string cad = $"{m.CadDimensions.WidthX:0.##} x {m.CadDimensions.HeightY:0.##} x {m.CadDimensions.LengthZ:0.##}";
+                double rel = reg.TryGetById(reg.CanonicalAnchorId, out _)
+                    ? reg.GetRelativeScaleFactor(m.Id, reg.CanonicalAnchorId)
+                    : 1.0;
+                Console.WriteLine($"{m.Id,-24} {m.DisplayName,-30} {m.ScaleClass,-16} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
+            }
+            return 0;
+        }
+
+        if (sub == "measure")
+        {
+            string? input = GetArg("--in");
+            if (string.IsNullOrWhiteSpace(input) || !File.Exists(input))
+            {
+                Console.Error.WriteLine("Provide --in <model.tdcad>");
+                return 2;
+            }
+            var dim = ModelRegistry.MeasureModelFile(input);
+            Console.WriteLine($"Measured {Path.GetFileName(input)}: {dim.WidthX:0.###} W x {dim.HeightY:0.###} H x {dim.LengthZ:0.###} L (CAD units)");
+            Console.WriteLine($"  At CapitalStarship 0.10 scale (x{ScaleConversionRules.StarshipCad010ToRealMeters:0.0000}): {dim.WidthX * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m W x {dim.HeightY * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m H x {dim.LengthZ * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m L");
+            return 0;
+        }
+
+        Console.Error.WriteLine($"Unknown registry subcommand '{sub}'. Use: init | list | measure");
+        return 2;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -288,5 +353,6 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }
