@@ -1,3 +1,4 @@
+using Tdcad.Core.Document;
 using Tdcad.Core.Interop.LDraw;
 using Tdcad.Core.Parser;
 using Tdcad.Core.Scene;
@@ -144,5 +145,112 @@ public class LDrawInteropTests
         Assert.True(parsed.Layers.ContainsKey("avenger_hellgun"));
         Assert.True(parsed.Layers.ContainsKey("missile_bays_open"));
         Assert.True(parsed.Layers.ContainsKey("missile_bays_closed"));
+
+        // Verify engine layer uses the external high-res submodel REF!
+        var engineRefs = parsed.Lines
+            .Select(l => l.Element)
+            .OfType<RefElement>()
+            .Where(r => r.Layer.Equals("avenger_engines", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+        Assert.Single(engineRefs);
+        Assert.Equal(AvengerEngineBuilder.EngineSubmodelFileName, engineRefs[0].Target);
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesSixValidPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_eng_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateAvengerEngineTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "engine_casing_industrial.png",
+                "engine_armor_sage.png",
+                "engine_armor_olive.png",
+                "engine_radiator_vent.png",
+                "engine_hazard_trim.png",
+                "engine_plasma_core.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerEngineBuilder_ProducesHighResTexturedSceneWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_eng_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var report = AvengerEngineBuilder.BuildStandaloneEngine(tempDir);
+
+            Assert.Equal(6, report.NacelleCount);
+            Assert.Equal(3, report.ReactorTurbineCount);
+            Assert.Equal(6, report.TextureFilesGenerated);
+            Assert.True(File.Exists(report.EngineSubmodelPath));
+
+            string source = File.ReadAllText(report.EngineSubmodelPath);
+            var doc = TdcadParser.Parse(source, report.EngineSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("avenger_industrial_nacelle"));
+            Assert.True(doc.Submodels.ContainsKey("avenger_reactor_turbine"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 10_000, $"Expected high-res engine mesh (>10k tris), got {scene.Triangles.Count}");
+            Assert.True(scene.Materials.ContainsKey("eng_casing_tex"));
+            Assert.True(scene.Materials.ContainsKey("eng_plasma_tex"));
+            Assert.Equal("textures/engine_casing_industrial.png", scene.Materials["eng_casing_tex"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerModernized_ResolvesExternalEngineSubmodelAndTextures()
+    {
+        string? repoRoot = FindWorkspaceRoot();
+        if (repoRoot is null) return;
+        string avengerModern = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
+        string engineSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
+        if (!File.Exists(avengerModern) || !File.Exists(engineSub)) return;
+
+        var doc = TdcadParser.Parse(File.ReadAllText(avengerModern), avengerModern);
+        Assert.Empty(doc.Diagnostics);
+
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.Materials.ContainsKey("eng_casing_tex"));
+        Assert.True(scene.Materials.ContainsKey("eng_armor_sage"));
+        Assert.True(scene.Materials.ContainsKey("eng_plasma_tex"));
+        Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_engines", StringComparison.OrdinalIgnoreCase));
+    }
+
+    private static string? FindWorkspaceRoot()
+    {
+        var dir = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && dir is not null; i++)
+        {
+            if (File.Exists(Path.Combine(dir.FullName, "tdcad.slnx")))
+                return dir.FullName;
+            dir = dir.Parent;
+        }
+        return null;
     }
 }

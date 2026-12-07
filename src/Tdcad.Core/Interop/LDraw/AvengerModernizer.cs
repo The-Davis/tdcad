@@ -152,8 +152,22 @@ public static class AvengerModernizer
             BuildModernHellgunTurret(upgradedEls, adjusted, isVentral);
         }
 
-        // 3. Modernized 6-Nacelle Capital Drive Block
-        BuildModernEngineBlock(upgradedEls, engineNacelles, engineBox);
+        // 3. Modernized High-Res Industrial 6-Nacelle Capital Drive Sub-Model Reference!
+        string? modelDir = Path.GetDirectoryName(Path.GetFullPath(avengerLdrPath));
+        if (!string.IsNullOrWhiteSpace(modelDir))
+            AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
+
+        double engineMountZ = engineBox.IsValid
+            ? engineBox.Center.Z
+            : AvengerEngineBuilder.DefaultMountPositionInAvenger.Z;
+        upgradedEls.Add(new RefElement
+        {
+            Target = AvengerEngineBuilder.EngineSubmodelFileName,
+            Position = new Vec3(0.0, 0.0, engineMountZ),
+            RotationDeg = Vec3.Zero,
+            Scale = Vec3.One,
+            Layer = "avenger_engines"
+        });
 
         // 4. Modernized Broadside Twin-Barrel Casemate Batteries (replacing 2921 + missing x978 clips!)
         var broadsideClusters = ClusterPoints(broadsideHandles, mergeDist: 3.2);
@@ -179,8 +193,8 @@ public static class AvengerModernizer
         sb.AppendLine("# EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)");
         sb.AppendLine("# Original LDraw Design: Justin Rahn & James Davis");
         sb.AppendLine("# Modernized in TDCAD: De-studded & brick-joined hull + upgraded Command Bridge,");
-        sb.AppendLine("# Heavy Rail/Plasma Hellguns, 6-Nacelle Fusion Drive, Broadside Casemates,");
-        sb.AppendLine("# Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.");
+        sb.AppendLine("# Heavy Rail/Plasma Hellguns, High-Res Textured Engine Sub-Model (REF Avenger_Engine_Modernized.tdcad),");
+        sb.AppendLine("# Broadside Casemates, Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");
         sb.AppendLine();
@@ -324,67 +338,6 @@ public static class AvengerModernizer
             els.Add(new BoxElement { Material = "av_weapon_glow", Layer = L, Position = root + dir * 7.4, Size = new Vec3(0.28, 0.28, 8.4), RotationDeg = new Vec3(pitchDeg, 0, 0) });
             // Heavy muzzle brake
             els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = root + dir * 12.2, Size = new Vec3(0.95, 1.05, 1.25), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-        }
-    }
-
-    private static void BuildModernEngineBlock(List<TdcadElement> els, List<Vec3> nacelleCenters, BBox engineBox)
-    {
-        const string L = "avenger_engines";
-        if (nacelleCenters.Count < 4)
-        {
-            // Fallback to Avenger's exact 4-lower + 2-upper stern layout
-            double ez = engineBox.IsValid ? engineBox.Center.Z : -52.0;
-            nacelleCenters =
-            [
-                new(-9.0, -3.5, ez), new(-3.0, -3.5, ez), new(3.0, -3.5, ez), new(9.0, -3.5, ez),
-                new(-3.0,  3.6, ez), new(3.0,  3.6, ez)
-            ];
-        }
-
-        double maxZ = engineBox.IsValid ? engineBox.Max.Z : -36.0;
-        double minZ = engineBox.IsValid ? engineBox.Min.Z : -65.0;
-        double engLen = System.Math.Max(18.0, maxZ - minZ);
-        double midZ = (maxZ + minZ) * 0.5;
-
-        // Armored Engineering Bulkhead Spine & Dorsal Radiator Strakes linking into aft hull
-        els.Add(new BoxElement { Material = "av_armor_dark", Layer = L, Position = new Vec3(0, 0, maxZ - 3.5), Size = new Vec3(18.5, 10.5, 7.5) });
-        els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = new Vec3(0, 6.2, midZ + 4.5), Size = new Vec3(10.8, 2.2, engLen * 0.68) });
-        foreach (double sx in new[] { -5.4, 5.4 })
-        {
-            // Signature dorsal olive-armored engine radiator rails
-            els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = new Vec3(sx, 7.4, midZ + 1.5), Size = new Vec3(1.8, 1.2, engLen * 0.85) });
-            // Glowing recessed reactor thermal vents
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = new Vec3(sx * 0.55, 7.45, midZ + 3.0), Radius = 1.65, Length = 0.5, Segments = 14 });
-            els.Add(new CylElement { Material = "av_warhead_tip", Layer = L, Position = new Vec3(sx * 0.55, 7.72, midZ + 3.0), Radius = 1.15, Length = 0.25, Segments = 14 });
-        }
-
-        // 6 Massive Armored Capital Fusion/Ion Thruster Nacelles!
-        foreach (var nc in nacelleCenters)
-        {
-            Vec3 p = new(nc.X, nc.Y, midZ);
-            // Forward armored cowling sleeve
-            els.Add(new CylElement { Material = "av_armor_dark", Layer = L, Position = p + new Vec3(0, 0, engLen * 0.16), Radius = 2.85, Length = engLen * 0.52, Segments = 20, RotationDeg = new Vec3(90, 0, 0) });
-            // Main ribbed gunmetal engine barrel
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = p + new Vec3(0, 0, -engLen * 0.16), Radius = 2.60, Length = engLen * 0.44, Segments = 20, RotationDeg = new Vec3(90, 0, 0) });
-            // Cooling clamp collar rings
-            els.Add(new CylElement { Material = "av_armor_sage", Layer = L, Position = p + new Vec3(0, 0, -engLen * 0.04), Radius = 3.02, Length = 1.35, Segments = 20, RotationDeg = new Vec3(90, 0, 0) });
-            els.Add(new CylElement { Material = "av_armor_mid", Layer = L, Position = p + new Vec3(0, 0, -engLen * 0.36), Radius = 2.95, Length = 1.45, Segments = 20, RotationDeg = new Vec3(90, 0, 0) });
-            // Flared vectored thrust bell + blazing cyan-blue plasma drive core!
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = p + new Vec3(0, 0, -engLen * 0.44), Radius = 2.75, Length = 2.2, Segments = 20, RotationDeg = new Vec3(90, 0, 0) });
-            els.Add(new CylElement { Material = "av_engine_glow", Layer = L, Position = p + new Vec3(0, 0, -engLen * 0.49), Radius = 2.18, Length = 0.95, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
-            // Side longitudinal heat-sink radiator fins
-            foreach (double angDeg in new[] { 0.0, 90.0, 180.0, 270.0 })
-            {
-                double rad = angDeg * System.Math.PI / 180.0;
-                els.Add(new BoxElement
-                {
-                    Material = "av_gunmetal",
-                    Layer = L,
-                    Position = p + new Vec3(System.Math.Cos(rad) * 2.85, System.Math.Sin(rad) * 2.85, -engLen * 0.14),
-                    Size = new Vec3(0.32, 0.65, engLen * 0.48),
-                    RotationDeg = new Vec3(0, 0, angDeg + 90)
-                });
-            }
         }
     }
 

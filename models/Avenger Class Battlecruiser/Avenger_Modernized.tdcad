@@ -2,8 +2,8 @@
 # EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)
 # Original LDraw Design: Justin Rahn & James Davis
 # Modernized in TDCAD: De-studded & brick-joined hull + upgraded Command Bridge,
-# Heavy Rail/Plasma Hellguns, 6-Nacelle Fusion Drive, Broadside Casemates,
-# Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.
+# Heavy Rail/Plasma Hellguns, High-Res Textured Engine Sub-Model (REF Avenger_Engine_Modernized.tdcad),
+# Broadside Casemates, Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.
 # ============================================================================
 UNIT meters
 
@@ -96,74 +96,7 @@ BOX av_gunmetal POS 1.45 -12.4577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER aven
 BOX av_gunmetal POS 1.45 -13.0577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER avenger_hellgun
 BOX av_weapon_glow POS 1.45 -12.7299 12.228 SIZE 0.28 0.28 8.4 ROT 8 0 0 LAYER avenger_hellgun
 BOX av_gunmetal POS 1.45 -13.3979 16.9813 SIZE 0.95 1.05 1.25 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_armor_dark POS 0 0 -44.4 SIZE 18.5 10.5 7.5 LAYER avenger_engines
-BOX av_armor_sage POS 0 6.2 -48.5 SIZE 10.8 2.2 16.456 LAYER avenger_engines
-BOX av_armor_mid POS -5.4 7.4 -51.5 SIZE 1.8 1.2 20.57 LAYER avenger_engines
-CYL av_gunmetal POS -2.97 7.45 -50 RAD 1.65 LEN 0.5 SEG 14 LAYER avenger_engines
-CYL av_warhead_tip POS -2.97 7.72 -50 RAD 1.15 LEN 0.25 SEG 14 LAYER avenger_engines
-BOX av_armor_mid POS 5.4 7.4 -51.5 SIZE 1.8 1.2 20.57 LAYER avenger_engines
-CYL av_gunmetal POS 2.97 7.45 -50 RAD 1.65 LEN 0.5 SEG 14 LAYER avenger_engines
-CYL av_warhead_tip POS 2.97 7.72 -50 RAD 1.15 LEN 0.25 SEG 14 LAYER avenger_engines
-CYL av_armor_dark POS -9 -2.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -9 -2.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS -9 -2.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS -9 -2.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -9 -2.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS -9 -2.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS -6.15 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS -9 0.75 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS -11.85 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS -9 -4.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
-CYL av_armor_dark POS -3 -2.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -3 -2.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS -3 -2.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS -3 -2.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -3 -2.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS -3 -2.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS -0.15 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS -3 0.75 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS -5.85 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS -3 -4.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
-CYL av_armor_dark POS 3 -2.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 3 -2.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS 3 -2.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS 3 -2.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 3 -2.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS 3 -2.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS 5.85 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS 3 0.75 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS 0.15 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS 3 -4.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
-CYL av_armor_dark POS 9 -2.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 9 -2.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS 9 -2.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS 9 -2.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 9 -2.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS 9 -2.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS 11.85 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS 9 0.75 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS 6.15 -2.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS 9 -4.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
-CYL av_armor_dark POS -3 5.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -3 5.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS -3 5.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS -3 5.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS -3 5.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS -3 5.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS -0.15 5.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS -3 7.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS -5.85 5.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS -3 2.25 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
-CYL av_armor_dark POS 3 5.1 -49.128 RAD 2.85 LEN 12.584 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 3 5.1 -56.872 RAD 2.6 LEN 10.648 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_sage POS 3 5.1 -53.968 RAD 3.02 LEN 1.35 ROT 90 0 0 LAYER avenger_engines
-CYL av_armor_mid POS 3 5.1 -61.712 RAD 2.95 LEN 1.45 ROT 90 0 0 LAYER avenger_engines
-CYL av_gunmetal POS 3 5.1 -63.648 RAD 2.75 LEN 2.2 ROT 90 0 0 LAYER avenger_engines
-CYL av_engine_glow POS 3 5.1 -64.858 RAD 2.18 LEN 0.95 SEG 18 ROT 90 0 0 LAYER avenger_engines
-BOX av_gunmetal POS 5.85 5.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 90 LAYER avenger_engines
-BOX av_gunmetal POS 3 7.95 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 180 LAYER avenger_engines
-BOX av_gunmetal POS 0.15 5.1 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 270 LAYER avenger_engines
-BOX av_gunmetal POS 3 2.25 -56.388 SIZE 0.32 0.65 11.616 ROT 0 0 360 LAYER avenger_engines
+REF Avenger_Engine_Modernized.tdcad POS 0 0 -53 LAYER avenger_engines
 BOX av_armor_mid POS -5.45 -10.3 -31.9 SIZE 1.6 2.2 3.2 LAYER avenger_broadsides
 CYL av_gunmetal POS -6.15 -10.3 -31.9 RAD 0.85 LEN 1.6 SEG 12 LAYER avenger_broadsides
 CYL av_gunmetal POS -7.15 -10.72 -31.55 RAD 0.2 LEN 2.8 SEG 10 ROT 0 -12 90 LAYER avenger_broadsides

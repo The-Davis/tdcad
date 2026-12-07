@@ -113,6 +113,16 @@ switch (command)
         return 0;
     }
 
+    case "avenger-engine":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        var rep = AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
+        Console.WriteLine($"Built High-Res Industrial Avenger Engine -> {rep.EngineSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.NacelleCount} industrial nacelles, {rep.ReactorTurbineCount} recessed reactor turbines)");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -128,5 +138,6 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
           dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
         """);
 }

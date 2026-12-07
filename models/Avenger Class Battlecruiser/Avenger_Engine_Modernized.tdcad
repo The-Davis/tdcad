@@ -1,0 +1,1024 @@
+﻿# ============================================================================
+# EXODUS WARS — AVENGER CLASS BATTLECRUISER: INDUSTRIAL CAPITAL DRIVE MODULE
+# High-Resolution Modernized Replacement for Avenger_Engine.ldr
+# 6 Mass-Produced Industrial Fusion Nacelles (32-seg tapered nozzles,
+# 16 articulated thrust-vectoring petals, 8 hydraulic actuators, coolant pipes,
+# recessed plasma cores) + 3 Recessed Reactor Turbines + Textured Armor Core.
+# ============================================================================
+UNIT meters
+
+MAT eng_casing_tex COLOR #E0E6F0 ROUGH 0.36 METAL 0.8 TEXTURE "textures/engine_casing_industrial.png" TILE 2 1
+MAT eng_armor_sage COLOR #F2F5F2 ROUGH 0.42 METAL 0.58 TEXTURE "textures/engine_armor_sage.png" TILE 2 2
+MAT eng_armor_olive COLOR #F2F5F0 ROUGH 0.44 METAL 0.55 TEXTURE "textures/engine_armor_olive.png" TILE 2 1
+MAT eng_radiator COLOR #F2F0EB ROUGH 0.48 METAL 0.72 TEXTURE "textures/engine_radiator_vent.png"
+MAT eng_hazard COLOR #FAF5EB ROUGH 0.4 TEXTURE "textures/engine_hazard_trim.png" TILE 4 1
+MAT eng_plasma_tex COLOR #F2FFFF ROUGH 0.12 METAL 0.08 EMISSIVE 4.2 TEXTURE "textures/engine_plasma_core.png"
+MAT eng_gunmetal COLOR #333842 ROUGH 0.38 METAL 0.84
+MAT eng_scorched COLOR #1C1C21 ROUGH 0.62 METAL 0.72
+MAT eng_chrome COLOR #D1DBE6 ROUGH 0.16 METAL 0.95
+MAT eng_copper_pipe COLOR #946B4C ROUGH 0.32 METAL 0.86
+MAT eng_plasma_core COLOR #73F5FF ROUGH 0.1 METAL 0.05 EMISSIVE 5
+MAT eng_reactor_hot COLOR #FF571F ROUGH 0.22 METAL 0.1 EMISSIVE 3.2
+MAT eng_bus_cyan COLOR #33E0F5 ROUGH 0.2 METAL 0.2 EMISSIVE 2.4
+
+LAYER avenger_engines
+
+# --- Reusable High-Res Industrial Thruster Nacelle (instantiated 6x) ---
+BEGIN SUBMODEL avenger_industrial_nacelle
+  QUAD eng_gunmetal 2.94 0 11.8   2.98 0 10.2   2.9227 0.5814 10.2   2.8835 0.5736 11.8 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.8835 0.5736 11.8   2.9227 0.5814 10.2   2.7532 1.1404 10.2   2.7162 1.1251 11.8 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.7162 1.1251 11.8   2.7532 1.1404 10.2   2.4778 1.6556 10.2   2.4445 1.6334 11.8 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.4445 1.6334 11.8   2.4778 1.6556 10.2   2.1072 2.1072 10.2   2.0789 2.0789 11.8 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0789 2.0789 11.8   2.1072 2.1072 10.2   1.6556 2.4778 10.2   1.6334 2.4445 11.8 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.6334 2.4445 11.8   1.6556 2.4778 10.2   1.1404 2.7532 10.2   1.1251 2.7162 11.8 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.1251 2.7162 11.8   1.1404 2.7532 10.2   0.5814 2.9227 10.2   0.5736 2.8835 11.8 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.5736 2.8835 11.8   0.5814 2.9227 10.2   0 2.98 10.2   0 2.94 11.8 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 2.94 11.8   0 2.98 10.2   -0.5814 2.9227 10.2   -0.5736 2.8835 11.8 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.5736 2.8835 11.8   -0.5814 2.9227 10.2   -1.1404 2.7532 10.2   -1.1251 2.7162 11.8 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.1251 2.7162 11.8   -1.1404 2.7532 10.2   -1.6556 2.4778 10.2   -1.6334 2.4445 11.8 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.6334 2.4445 11.8   -1.6556 2.4778 10.2   -2.1072 2.1072 10.2   -2.0789 2.0789 11.8 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0789 2.0789 11.8   -2.1072 2.1072 10.2   -2.4778 1.6556 10.2   -2.4445 1.6334 11.8 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.4445 1.6334 11.8   -2.4778 1.6556 10.2   -2.7532 1.1404 10.2   -2.7162 1.1251 11.8 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.7162 1.1251 11.8   -2.7532 1.1404 10.2   -2.9227 0.5814 10.2   -2.8835 0.5736 11.8 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.8835 0.5736 11.8   -2.9227 0.5814 10.2   -2.98 0 10.2   -2.94 0 11.8 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.94 0 11.8   -2.98 0 10.2   -2.9227 -0.5814 10.2   -2.8835 -0.5736 11.8 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.8835 -0.5736 11.8   -2.9227 -0.5814 10.2   -2.7532 -1.1404 10.2   -2.7162 -1.1251 11.8 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.7162 -1.1251 11.8   -2.7532 -1.1404 10.2   -2.4778 -1.6556 10.2   -2.4445 -1.6334 11.8 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.4445 -1.6334 11.8   -2.4778 -1.6556 10.2   -2.1072 -2.1072 10.2   -2.0789 -2.0789 11.8 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0789 -2.0789 11.8   -2.1072 -2.1072 10.2   -1.6556 -2.4778 10.2   -1.6334 -2.4445 11.8 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.6334 -2.4445 11.8   -1.6556 -2.4778 10.2   -1.1404 -2.7532 10.2   -1.1251 -2.7162 11.8 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.1251 -2.7162 11.8   -1.1404 -2.7532 10.2   -0.5814 -2.9227 10.2   -0.5736 -2.8835 11.8 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.5736 -2.8835 11.8   -0.5814 -2.9227 10.2   0 -2.98 10.2   0 -2.94 11.8 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -2.94 11.8   0 -2.98 10.2   0.5814 -2.9227 10.2   0.5736 -2.8835 11.8 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.5736 -2.8835 11.8   0.5814 -2.9227 10.2   1.1404 -2.7532 10.2   1.1251 -2.7162 11.8 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.1251 -2.7162 11.8   1.1404 -2.7532 10.2   1.6556 -2.4778 10.2   1.6334 -2.4445 11.8 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.6334 -2.4445 11.8   1.6556 -2.4778 10.2   2.1072 -2.1072 10.2   2.0789 -2.0789 11.8 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0789 -2.0789 11.8   2.1072 -2.1072 10.2   2.4778 -1.6556 10.2   2.4445 -1.6334 11.8 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.4445 -1.6334 11.8   2.4778 -1.6556 10.2   2.7532 -1.1404 10.2   2.7162 -1.1251 11.8 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.7162 -1.1251 11.8   2.7532 -1.1404 10.2   2.9227 -0.5814 10.2   2.8835 -0.5736 11.8 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.8835 -0.5736 11.8   2.9227 -0.5814 10.2   2.98 0 10.2   2.94 0 11.8 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_hazard 2.98 0 10.2   2.84 0 9.7   2.7854 0.5541 9.7   2.9227 0.5814 10.2 UV 0 0 0 1 0.0938 1 0.0938 0 LAYER avenger_engines
+  QUAD eng_hazard 2.9227 0.5814 10.2   2.7854 0.5541 9.7   2.6238 1.0868 9.7   2.7532 1.1404 10.2 UV 0.0938 0 0.0938 1 0.1875 1 0.1875 0 LAYER avenger_engines
+  QUAD eng_hazard 2.7532 1.1404 10.2   2.6238 1.0868 9.7   2.3614 1.5778 9.7   2.4778 1.6556 10.2 UV 0.1875 0 0.1875 1 0.2813 1 0.2813 0 LAYER avenger_engines
+  QUAD eng_hazard 2.4778 1.6556 10.2   2.3614 1.5778 9.7   2.0082 2.0082 9.7   2.1072 2.1072 10.2 UV 0.2813 0 0.2813 1 0.375 1 0.375 0 LAYER avenger_engines
+  QUAD eng_hazard 2.1072 2.1072 10.2   2.0082 2.0082 9.7   1.5778 2.3614 9.7   1.6556 2.4778 10.2 UV 0.375 0 0.375 1 0.4688 1 0.4688 0 LAYER avenger_engines
+  QUAD eng_hazard 1.6556 2.4778 10.2   1.5778 2.3614 9.7   1.0868 2.6238 9.7   1.1404 2.7532 10.2 UV 0.4688 0 0.4688 1 0.5625 1 0.5625 0 LAYER avenger_engines
+  QUAD eng_hazard 1.1404 2.7532 10.2   1.0868 2.6238 9.7   0.5541 2.7854 9.7   0.5814 2.9227 10.2 UV 0.5625 0 0.5625 1 0.6563 1 0.6563 0 LAYER avenger_engines
+  QUAD eng_hazard 0.5814 2.9227 10.2   0.5541 2.7854 9.7   0 2.84 9.7   0 2.98 10.2 UV 0.6563 0 0.6563 1 0.75 1 0.75 0 LAYER avenger_engines
+  QUAD eng_hazard 0 2.98 10.2   0 2.84 9.7   -0.5541 2.7854 9.7   -0.5814 2.9227 10.2 UV 0.75 0 0.75 1 0.8438 1 0.8438 0 LAYER avenger_engines
+  QUAD eng_hazard -0.5814 2.9227 10.2   -0.5541 2.7854 9.7   -1.0868 2.6238 9.7   -1.1404 2.7532 10.2 UV 0.8438 0 0.8438 1 0.9375 1 0.9375 0 LAYER avenger_engines
+  QUAD eng_hazard -1.1404 2.7532 10.2   -1.0868 2.6238 9.7   -1.5778 2.3614 9.7   -1.6556 2.4778 10.2 UV 0.9375 0 0.9375 1 1.0313 1 1.0313 0 LAYER avenger_engines
+  QUAD eng_hazard -1.6556 2.4778 10.2   -1.5778 2.3614 9.7   -2.0082 2.0082 9.7   -2.1072 2.1072 10.2 UV 1.0313 0 1.0313 1 1.125 1 1.125 0 LAYER avenger_engines
+  QUAD eng_hazard -2.1072 2.1072 10.2   -2.0082 2.0082 9.7   -2.3614 1.5778 9.7   -2.4778 1.6556 10.2 UV 1.125 0 1.125 1 1.2188 1 1.2188 0 LAYER avenger_engines
+  QUAD eng_hazard -2.4778 1.6556 10.2   -2.3614 1.5778 9.7   -2.6238 1.0868 9.7   -2.7532 1.1404 10.2 UV 1.2188 0 1.2188 1 1.3125 1 1.3125 0 LAYER avenger_engines
+  QUAD eng_hazard -2.7532 1.1404 10.2   -2.6238 1.0868 9.7   -2.7854 0.5541 9.7   -2.9227 0.5814 10.2 UV 1.3125 0 1.3125 1 1.4063 1 1.4063 0 LAYER avenger_engines
+  QUAD eng_hazard -2.9227 0.5814 10.2   -2.7854 0.5541 9.7   -2.84 0 9.7   -2.98 0 10.2 UV 1.4063 0 1.4063 1 1.5 1 1.5 0 LAYER avenger_engines
+  QUAD eng_hazard -2.98 0 10.2   -2.84 0 9.7   -2.7854 -0.5541 9.7   -2.9227 -0.5814 10.2 UV 1.5 0 1.5 1 1.5938 1 1.5938 0 LAYER avenger_engines
+  QUAD eng_hazard -2.9227 -0.5814 10.2   -2.7854 -0.5541 9.7   -2.6238 -1.0868 9.7   -2.7532 -1.1404 10.2 UV 1.5938 0 1.5938 1 1.6875 1 1.6875 0 LAYER avenger_engines
+  QUAD eng_hazard -2.7532 -1.1404 10.2   -2.6238 -1.0868 9.7   -2.3614 -1.5778 9.7   -2.4778 -1.6556 10.2 UV 1.6875 0 1.6875 1 1.7813 1 1.7813 0 LAYER avenger_engines
+  QUAD eng_hazard -2.4778 -1.6556 10.2   -2.3614 -1.5778 9.7   -2.0082 -2.0082 9.7   -2.1072 -2.1072 10.2 UV 1.7813 0 1.7813 1 1.875 1 1.875 0 LAYER avenger_engines
+  QUAD eng_hazard -2.1072 -2.1072 10.2   -2.0082 -2.0082 9.7   -1.5778 -2.3614 9.7   -1.6556 -2.4778 10.2 UV 1.875 0 1.875 1 1.9688 1 1.9688 0 LAYER avenger_engines
+  QUAD eng_hazard -1.6556 -2.4778 10.2   -1.5778 -2.3614 9.7   -1.0868 -2.6238 9.7   -1.1404 -2.7532 10.2 UV 1.9688 0 1.9688 1 2.0625 1 2.0625 0 LAYER avenger_engines
+  QUAD eng_hazard -1.1404 -2.7532 10.2   -1.0868 -2.6238 9.7   -0.5541 -2.7854 9.7   -0.5814 -2.9227 10.2 UV 2.0625 0 2.0625 1 2.1563 1 2.1563 0 LAYER avenger_engines
+  QUAD eng_hazard -0.5814 -2.9227 10.2   -0.5541 -2.7854 9.7   0 -2.84 9.7   0 -2.98 10.2 UV 2.1563 0 2.1563 1 2.25 1 2.25 0 LAYER avenger_engines
+  QUAD eng_hazard 0 -2.98 10.2   0 -2.84 9.7   0.5541 -2.7854 9.7   0.5814 -2.9227 10.2 UV 2.25 0 2.25 1 2.3438 1 2.3438 0 LAYER avenger_engines
+  QUAD eng_hazard 0.5814 -2.9227 10.2   0.5541 -2.7854 9.7   1.0868 -2.6238 9.7   1.1404 -2.7532 10.2 UV 2.3438 0 2.3438 1 2.4375 1 2.4375 0 LAYER avenger_engines
+  QUAD eng_hazard 1.1404 -2.7532 10.2   1.0868 -2.6238 9.7   1.5778 -2.3614 9.7   1.6556 -2.4778 10.2 UV 2.4375 0 2.4375 1 2.5313 1 2.5313 0 LAYER avenger_engines
+  QUAD eng_hazard 1.6556 -2.4778 10.2   1.5778 -2.3614 9.7   2.0082 -2.0082 9.7   2.1072 -2.1072 10.2 UV 2.5313 0 2.5313 1 2.625 1 2.625 0 LAYER avenger_engines
+  QUAD eng_hazard 2.1072 -2.1072 10.2   2.0082 -2.0082 9.7   2.3614 -1.5778 9.7   2.4778 -1.6556 10.2 UV 2.625 0 2.625 1 2.7188 1 2.7188 0 LAYER avenger_engines
+  QUAD eng_hazard 2.4778 -1.6556 10.2   2.3614 -1.5778 9.7   2.6238 -1.0868 9.7   2.7532 -1.1404 10.2 UV 2.7188 0 2.7188 1 2.8125 1 2.8125 0 LAYER avenger_engines
+  QUAD eng_hazard 2.7532 -1.1404 10.2   2.6238 -1.0868 9.7   2.7854 -0.5541 9.7   2.9227 -0.5814 10.2 UV 2.8125 0 2.8125 1 2.9063 1 2.9063 0 LAYER avenger_engines
+  QUAD eng_hazard 2.9227 -0.5814 10.2   2.7854 -0.5541 9.7   2.84 0 9.7   2.98 0 10.2 UV 2.9063 0 2.9063 1 3 1 3 0 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.94 0 11.8   2.8835 0.5736 11.8 UV 0.5 0.5 1 0.5 0.9904 0.5975 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.8835 0.5736 11.8   2.7162 1.1251 11.8 UV 0.5 0.5 0.9904 0.5975 0.9619 0.6913 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.7162 1.1251 11.8   2.4445 1.6334 11.8 UV 0.5 0.5 0.9619 0.6913 0.9157 0.7778 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.4445 1.6334 11.8   2.0789 2.0789 11.8 UV 0.5 0.5 0.9157 0.7778 0.8536 0.8536 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.0789 2.0789 11.8   1.6334 2.4445 11.8 UV 0.5 0.5 0.8536 0.8536 0.7778 0.9157 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   1.6334 2.4445 11.8   1.1251 2.7162 11.8 UV 0.5 0.5 0.7778 0.9157 0.6913 0.9619 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   1.1251 2.7162 11.8   0.5736 2.8835 11.8 UV 0.5 0.5 0.6913 0.9619 0.5975 0.9904 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   0.5736 2.8835 11.8   0 2.94 11.8 UV 0.5 0.5 0.5975 0.9904 0.5 1 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   0 2.94 11.8   -0.5736 2.8835 11.8 UV 0.5 0.5 0.5 1 0.4025 0.9904 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -0.5736 2.8835 11.8   -1.1251 2.7162 11.8 UV 0.5 0.5 0.4025 0.9904 0.3087 0.9619 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -1.1251 2.7162 11.8   -1.6334 2.4445 11.8 UV 0.5 0.5 0.3087 0.9619 0.2222 0.9157 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -1.6334 2.4445 11.8   -2.0789 2.0789 11.8 UV 0.5 0.5 0.2222 0.9157 0.1464 0.8536 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.0789 2.0789 11.8   -2.4445 1.6334 11.8 UV 0.5 0.5 0.1464 0.8536 0.0843 0.7778 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.4445 1.6334 11.8   -2.7162 1.1251 11.8 UV 0.5 0.5 0.0843 0.7778 0.0381 0.6913 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.7162 1.1251 11.8   -2.8835 0.5736 11.8 UV 0.5 0.5 0.0381 0.6913 0.0096 0.5975 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.8835 0.5736 11.8   -2.94 0 11.8 UV 0.5 0.5 0.0096 0.5975 0 0.5 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.94 0 11.8   -2.8835 -0.5736 11.8 UV 0.5 0.5 0 0.5 0.0096 0.4025 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.8835 -0.5736 11.8   -2.7162 -1.1251 11.8 UV 0.5 0.5 0.0096 0.4025 0.0381 0.3087 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.7162 -1.1251 11.8   -2.4445 -1.6334 11.8 UV 0.5 0.5 0.0381 0.3087 0.0843 0.2222 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.4445 -1.6334 11.8   -2.0789 -2.0789 11.8 UV 0.5 0.5 0.0843 0.2222 0.1464 0.1464 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -2.0789 -2.0789 11.8   -1.6334 -2.4445 11.8 UV 0.5 0.5 0.1464 0.1464 0.2222 0.0843 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -1.6334 -2.4445 11.8   -1.1251 -2.7162 11.8 UV 0.5 0.5 0.2222 0.0843 0.3087 0.0381 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -1.1251 -2.7162 11.8   -0.5736 -2.8835 11.8 UV 0.5 0.5 0.3087 0.0381 0.4025 0.0096 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   -0.5736 -2.8835 11.8   0 -2.94 11.8 UV 0.5 0.5 0.4025 0.0096 0.5 0 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   0 -2.94 11.8   0.5736 -2.8835 11.8 UV 0.5 0.5 0.5 0 0.5975 0.0096 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   0.5736 -2.8835 11.8   1.1251 -2.7162 11.8 UV 0.5 0.5 0.5975 0.0096 0.6913 0.0381 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   1.1251 -2.7162 11.8   1.6334 -2.4445 11.8 UV 0.5 0.5 0.6913 0.0381 0.7778 0.0843 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   1.6334 -2.4445 11.8   2.0789 -2.0789 11.8 UV 0.5 0.5 0.7778 0.0843 0.8536 0.1464 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.0789 -2.0789 11.8   2.4445 -1.6334 11.8 UV 0.5 0.5 0.8536 0.1464 0.9157 0.2222 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.4445 -1.6334 11.8   2.7162 -1.1251 11.8 UV 0.5 0.5 0.9157 0.2222 0.9619 0.3087 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.7162 -1.1251 11.8   2.8835 -0.5736 11.8 UV 0.5 0.5 0.9619 0.3087 0.9904 0.4025 LAYER avenger_engines
+  TRI eng_gunmetal 0 0 11.8   2.8835 -0.5736 11.8   2.94 0 11.8 UV 0.5 0.5 0.9904 0.4025 1 0.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.96 0 10.8 SIZE 0.46 0.38 1.95 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.093 2.093 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 45 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 2.96 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 90 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.093 2.093 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 135 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.96 0 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 180 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.093 -2.093 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 225 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 -2.96 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 270 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.093 -2.093 10.8 SIZE 0.46 0.38 1.95 ROT 0 0 315 LAYER avenger_engines
+  QUAD eng_casing_tex 2.86 0 9.7   2.86 0 6.2   2.805 0.558 6.2   2.805 0.558 9.7 UV 0 0 0 0.5 0.0625 0.5 0.0625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 0.558 9.7   2.805 0.558 6.2   2.6423 1.0945 6.2   2.6423 1.0945 9.7 UV 0.0625 0 0.0625 0.5 0.125 0.5 0.125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 1.0945 9.7   2.6423 1.0945 6.2   2.378 1.5889 6.2   2.378 1.5889 9.7 UV 0.125 0 0.125 0.5 0.1875 0.5 0.1875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 1.5889 9.7   2.378 1.5889 6.2   2.0223 2.0223 6.2   2.0223 2.0223 9.7 UV 0.1875 0 0.1875 0.5 0.25 0.5 0.25 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 2.0223 9.7   2.0223 2.0223 6.2   1.5889 2.378 6.2   1.5889 2.378 9.7 UV 0.25 0 0.25 0.5 0.3125 0.5 0.3125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 2.378 9.7   1.5889 2.378 6.2   1.0945 2.6423 6.2   1.0945 2.6423 9.7 UV 0.3125 0 0.3125 0.5 0.375 0.5 0.375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 2.6423 9.7   1.0945 2.6423 6.2   0.558 2.805 6.2   0.558 2.805 9.7 UV 0.375 0 0.375 0.5 0.4375 0.5 0.4375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 2.805 9.7   0.558 2.805 6.2   0 2.86 6.2   0 2.86 9.7 UV 0.4375 0 0.4375 0.5 0.5 0.5 0.5 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0 2.86 9.7   0 2.86 6.2   -0.558 2.805 6.2   -0.558 2.805 9.7 UV 0.5 0 0.5 0.5 0.5625 0.5 0.5625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 2.805 9.7   -0.558 2.805 6.2   -1.0945 2.6423 6.2   -1.0945 2.6423 9.7 UV 0.5625 0 0.5625 0.5 0.625 0.5 0.625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 2.6423 9.7   -1.0945 2.6423 6.2   -1.5889 2.378 6.2   -1.5889 2.378 9.7 UV 0.625 0 0.625 0.5 0.6875 0.5 0.6875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 2.378 9.7   -1.5889 2.378 6.2   -2.0223 2.0223 6.2   -2.0223 2.0223 9.7 UV 0.6875 0 0.6875 0.5 0.75 0.5 0.75 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 2.0223 9.7   -2.0223 2.0223 6.2   -2.378 1.5889 6.2   -2.378 1.5889 9.7 UV 0.75 0 0.75 0.5 0.8125 0.5 0.8125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 1.5889 9.7   -2.378 1.5889 6.2   -2.6423 1.0945 6.2   -2.6423 1.0945 9.7 UV 0.8125 0 0.8125 0.5 0.875 0.5 0.875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 1.0945 9.7   -2.6423 1.0945 6.2   -2.805 0.558 6.2   -2.805 0.558 9.7 UV 0.875 0 0.875 0.5 0.9375 0.5 0.9375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 0.558 9.7   -2.805 0.558 6.2   -2.86 0 6.2   -2.86 0 9.7 UV 0.9375 0 0.9375 0.5 1 0.5 1 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.86 0 9.7   -2.86 0 6.2   -2.805 -0.558 6.2   -2.805 -0.558 9.7 UV 1 0 1 0.5 1.0625 0.5 1.0625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 -0.558 9.7   -2.805 -0.558 6.2   -2.6423 -1.0945 6.2   -2.6423 -1.0945 9.7 UV 1.0625 0 1.0625 0.5 1.125 0.5 1.125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 -1.0945 9.7   -2.6423 -1.0945 6.2   -2.378 -1.5889 6.2   -2.378 -1.5889 9.7 UV 1.125 0 1.125 0.5 1.1875 0.5 1.1875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 -1.5889 9.7   -2.378 -1.5889 6.2   -2.0223 -2.0223 6.2   -2.0223 -2.0223 9.7 UV 1.1875 0 1.1875 0.5 1.25 0.5 1.25 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 -2.0223 9.7   -2.0223 -2.0223 6.2   -1.5889 -2.378 6.2   -1.5889 -2.378 9.7 UV 1.25 0 1.25 0.5 1.3125 0.5 1.3125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 -2.378 9.7   -1.5889 -2.378 6.2   -1.0945 -2.6423 6.2   -1.0945 -2.6423 9.7 UV 1.3125 0 1.3125 0.5 1.375 0.5 1.375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 -2.6423 9.7   -1.0945 -2.6423 6.2   -0.558 -2.805 6.2   -0.558 -2.805 9.7 UV 1.375 0 1.375 0.5 1.4375 0.5 1.4375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 -2.805 9.7   -0.558 -2.805 6.2   0 -2.86 6.2   0 -2.86 9.7 UV 1.4375 0 1.4375 0.5 1.5 0.5 1.5 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0 -2.86 9.7   0 -2.86 6.2   0.558 -2.805 6.2   0.558 -2.805 9.7 UV 1.5 0 1.5 0.5 1.5625 0.5 1.5625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 -2.805 9.7   0.558 -2.805 6.2   1.0945 -2.6423 6.2   1.0945 -2.6423 9.7 UV 1.5625 0 1.5625 0.5 1.625 0.5 1.625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 -2.6423 9.7   1.0945 -2.6423 6.2   1.5889 -2.378 6.2   1.5889 -2.378 9.7 UV 1.625 0 1.625 0.5 1.6875 0.5 1.6875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 -2.378 9.7   1.5889 -2.378 6.2   2.0223 -2.0223 6.2   2.0223 -2.0223 9.7 UV 1.6875 0 1.6875 0.5 1.75 0.5 1.75 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 -2.0223 9.7   2.0223 -2.0223 6.2   2.378 -1.5889 6.2   2.378 -1.5889 9.7 UV 1.75 0 1.75 0.5 1.8125 0.5 1.8125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 -1.5889 9.7   2.378 -1.5889 6.2   2.6423 -1.0945 6.2   2.6423 -1.0945 9.7 UV 1.8125 0 1.8125 0.5 1.875 0.5 1.875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 -1.0945 9.7   2.6423 -1.0945 6.2   2.805 -0.558 6.2   2.805 -0.558 9.7 UV 1.875 0 1.875 0.5 1.9375 0.5 1.9375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 -0.558 9.7   2.805 -0.558 6.2   2.86 0 6.2   2.86 0 9.7 UV 1.9375 0 1.9375 0.5 2 0.5 2 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.86 0 6.2   3.04 0 6   2.9816 0.5931 6   2.805 0.558 6.2 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.805 0.558 6.2   2.9816 0.5931 6   2.8086 1.1634 6   2.6423 1.0945 6.2 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.6423 1.0945 6.2   2.8086 1.1634 6   2.5277 1.6889 6   2.378 1.5889 6.2 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.378 1.5889 6.2   2.5277 1.6889 6   2.1496 2.1496 6   2.0223 2.0223 6.2 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0223 2.0223 6.2   2.1496 2.1496 6   1.6889 2.5277 6   1.5889 2.378 6.2 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5889 2.378 6.2   1.6889 2.5277 6   1.1634 2.8086 6   1.0945 2.6423 6.2 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.0945 2.6423 6.2   1.1634 2.8086 6   0.5931 2.9816 6   0.558 2.805 6.2 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.558 2.805 6.2   0.5931 2.9816 6   0 3.04 6   0 2.86 6.2 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 2.86 6.2   0 3.04 6   -0.5931 2.9816 6   -0.558 2.805 6.2 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.558 2.805 6.2   -0.5931 2.9816 6   -1.1634 2.8086 6   -1.0945 2.6423 6.2 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.0945 2.6423 6.2   -1.1634 2.8086 6   -1.6889 2.5277 6   -1.5889 2.378 6.2 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5889 2.378 6.2   -1.6889 2.5277 6   -2.1496 2.1496 6   -2.0223 2.0223 6.2 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0223 2.0223 6.2   -2.1496 2.1496 6   -2.5277 1.6889 6   -2.378 1.5889 6.2 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.378 1.5889 6.2   -2.5277 1.6889 6   -2.8086 1.1634 6   -2.6423 1.0945 6.2 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.6423 1.0945 6.2   -2.8086 1.1634 6   -2.9816 0.5931 6   -2.805 0.558 6.2 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.805 0.558 6.2   -2.9816 0.5931 6   -3.04 0 6   -2.86 0 6.2 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.86 0 6.2   -3.04 0 6   -2.9816 -0.5931 6   -2.805 -0.558 6.2 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.805 -0.558 6.2   -2.9816 -0.5931 6   -2.8086 -1.1634 6   -2.6423 -1.0945 6.2 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.6423 -1.0945 6.2   -2.8086 -1.1634 6   -2.5277 -1.6889 6   -2.378 -1.5889 6.2 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.378 -1.5889 6.2   -2.5277 -1.6889 6   -2.1496 -2.1496 6   -2.0223 -2.0223 6.2 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0223 -2.0223 6.2   -2.1496 -2.1496 6   -1.6889 -2.5277 6   -1.5889 -2.378 6.2 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5889 -2.378 6.2   -1.6889 -2.5277 6   -1.1634 -2.8086 6   -1.0945 -2.6423 6.2 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.0945 -2.6423 6.2   -1.1634 -2.8086 6   -0.5931 -2.9816 6   -0.558 -2.805 6.2 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.558 -2.805 6.2   -0.5931 -2.9816 6   0 -3.04 6   0 -2.86 6.2 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -2.86 6.2   0 -3.04 6   0.5931 -2.9816 6   0.558 -2.805 6.2 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.558 -2.805 6.2   0.5931 -2.9816 6   1.1634 -2.8086 6   1.0945 -2.6423 6.2 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.0945 -2.6423 6.2   1.1634 -2.8086 6   1.6889 -2.5277 6   1.5889 -2.378 6.2 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5889 -2.378 6.2   1.6889 -2.5277 6   2.1496 -2.1496 6   2.0223 -2.0223 6.2 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0223 -2.0223 6.2   2.1496 -2.1496 6   2.5277 -1.6889 6   2.378 -1.5889 6.2 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.378 -1.5889 6.2   2.5277 -1.6889 6   2.8086 -1.1634 6   2.6423 -1.0945 6.2 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.6423 -1.0945 6.2   2.8086 -1.1634 6   2.9816 -0.5931 6   2.805 -0.558 6.2 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.805 -0.558 6.2   2.9816 -0.5931 6   3.04 0 6   2.86 0 6.2 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_armor_sage 3.04 0 6   3.04 0 4.8   2.9816 0.5931 4.8   2.9816 0.5931 6 UV 0 0 0 0.3 0.0625 0.3 0.0625 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.9816 0.5931 6   2.9816 0.5931 4.8   2.8086 1.1634 4.8   2.8086 1.1634 6 UV 0.0625 0 0.0625 0.3 0.125 0.3 0.125 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.8086 1.1634 6   2.8086 1.1634 4.8   2.5277 1.6889 4.8   2.5277 1.6889 6 UV 0.125 0 0.125 0.3 0.1875 0.3 0.1875 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.5277 1.6889 6   2.5277 1.6889 4.8   2.1496 2.1496 4.8   2.1496 2.1496 6 UV 0.1875 0 0.1875 0.3 0.25 0.3 0.25 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1496 2.1496 6   2.1496 2.1496 4.8   1.6889 2.5277 4.8   1.6889 2.5277 6 UV 0.25 0 0.25 0.3 0.3125 0.3 0.3125 0 LAYER avenger_engines
+  QUAD eng_armor_sage 1.6889 2.5277 6   1.6889 2.5277 4.8   1.1634 2.8086 4.8   1.1634 2.8086 6 UV 0.3125 0 0.3125 0.3 0.375 0.3 0.375 0 LAYER avenger_engines
+  QUAD eng_armor_sage 1.1634 2.8086 6   1.1634 2.8086 4.8   0.5931 2.9816 4.8   0.5931 2.9816 6 UV 0.375 0 0.375 0.3 0.4375 0.3 0.4375 0 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5931 2.9816 6   0.5931 2.9816 4.8   0 3.04 4.8   0 3.04 6 UV 0.4375 0 0.4375 0.3 0.5 0.3 0.5 0 LAYER avenger_engines
+  QUAD eng_armor_sage 0 3.04 6   0 3.04 4.8   -0.5931 2.9816 4.8   -0.5931 2.9816 6 UV 0.5 0 0.5 0.3 0.5625 0.3 0.5625 0 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5931 2.9816 6   -0.5931 2.9816 4.8   -1.1634 2.8086 4.8   -1.1634 2.8086 6 UV 0.5625 0 0.5625 0.3 0.625 0.3 0.625 0 LAYER avenger_engines
+  QUAD eng_armor_sage -1.1634 2.8086 6   -1.1634 2.8086 4.8   -1.6889 2.5277 4.8   -1.6889 2.5277 6 UV 0.625 0 0.625 0.3 0.6875 0.3 0.6875 0 LAYER avenger_engines
+  QUAD eng_armor_sage -1.6889 2.5277 6   -1.6889 2.5277 4.8   -2.1496 2.1496 4.8   -2.1496 2.1496 6 UV 0.6875 0 0.6875 0.3 0.75 0.3 0.75 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1496 2.1496 6   -2.1496 2.1496 4.8   -2.5277 1.6889 4.8   -2.5277 1.6889 6 UV 0.75 0 0.75 0.3 0.8125 0.3 0.8125 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.5277 1.6889 6   -2.5277 1.6889 4.8   -2.8086 1.1634 4.8   -2.8086 1.1634 6 UV 0.8125 0 0.8125 0.3 0.875 0.3 0.875 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.8086 1.1634 6   -2.8086 1.1634 4.8   -2.9816 0.5931 4.8   -2.9816 0.5931 6 UV 0.875 0 0.875 0.3 0.9375 0.3 0.9375 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.9816 0.5931 6   -2.9816 0.5931 4.8   -3.04 0 4.8   -3.04 0 6 UV 0.9375 0 0.9375 0.3 1 0.3 1 0 LAYER avenger_engines
+  QUAD eng_armor_sage -3.04 0 6   -3.04 0 4.8   -2.9816 -0.5931 4.8   -2.9816 -0.5931 6 UV 1 0 1 0.3 1.0625 0.3 1.0625 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.9816 -0.5931 6   -2.9816 -0.5931 4.8   -2.8086 -1.1634 4.8   -2.8086 -1.1634 6 UV 1.0625 0 1.0625 0.3 1.125 0.3 1.125 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.8086 -1.1634 6   -2.8086 -1.1634 4.8   -2.5277 -1.6889 4.8   -2.5277 -1.6889 6 UV 1.125 0 1.125 0.3 1.1875 0.3 1.1875 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.5277 -1.6889 6   -2.5277 -1.6889 4.8   -2.1496 -2.1496 4.8   -2.1496 -2.1496 6 UV 1.1875 0 1.1875 0.3 1.25 0.3 1.25 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1496 -2.1496 6   -2.1496 -2.1496 4.8   -1.6889 -2.5277 4.8   -1.6889 -2.5277 6 UV 1.25 0 1.25 0.3 1.3125 0.3 1.3125 0 LAYER avenger_engines
+  QUAD eng_armor_sage -1.6889 -2.5277 6   -1.6889 -2.5277 4.8   -1.1634 -2.8086 4.8   -1.1634 -2.8086 6 UV 1.3125 0 1.3125 0.3 1.375 0.3 1.375 0 LAYER avenger_engines
+  QUAD eng_armor_sage -1.1634 -2.8086 6   -1.1634 -2.8086 4.8   -0.5931 -2.9816 4.8   -0.5931 -2.9816 6 UV 1.375 0 1.375 0.3 1.4375 0.3 1.4375 0 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5931 -2.9816 6   -0.5931 -2.9816 4.8   0 -3.04 4.8   0 -3.04 6 UV 1.4375 0 1.4375 0.3 1.5 0.3 1.5 0 LAYER avenger_engines
+  QUAD eng_armor_sage 0 -3.04 6   0 -3.04 4.8   0.5931 -2.9816 4.8   0.5931 -2.9816 6 UV 1.5 0 1.5 0.3 1.5625 0.3 1.5625 0 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5931 -2.9816 6   0.5931 -2.9816 4.8   1.1634 -2.8086 4.8   1.1634 -2.8086 6 UV 1.5625 0 1.5625 0.3 1.625 0.3 1.625 0 LAYER avenger_engines
+  QUAD eng_armor_sage 1.1634 -2.8086 6   1.1634 -2.8086 4.8   1.6889 -2.5277 4.8   1.6889 -2.5277 6 UV 1.625 0 1.625 0.3 1.6875 0.3 1.6875 0 LAYER avenger_engines
+  QUAD eng_armor_sage 1.6889 -2.5277 6   1.6889 -2.5277 4.8   2.1496 -2.1496 4.8   2.1496 -2.1496 6 UV 1.6875 0 1.6875 0.3 1.75 0.3 1.75 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1496 -2.1496 6   2.1496 -2.1496 4.8   2.5277 -1.6889 4.8   2.5277 -1.6889 6 UV 1.75 0 1.75 0.3 1.8125 0.3 1.8125 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.5277 -1.6889 6   2.5277 -1.6889 4.8   2.8086 -1.1634 4.8   2.8086 -1.1634 6 UV 1.8125 0 1.8125 0.3 1.875 0.3 1.875 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.8086 -1.1634 6   2.8086 -1.1634 4.8   2.9816 -0.5931 4.8   2.9816 -0.5931 6 UV 1.875 0 1.875 0.3 1.9375 0.3 1.9375 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.9816 -0.5931 6   2.9816 -0.5931 4.8   3.04 0 4.8   3.04 0 6 UV 1.9375 0 1.9375 0.3 2 0.3 2 0 LAYER avenger_engines
+  QUAD eng_gunmetal 3.04 0 4.8   2.86 0 4.6   2.805 0.558 4.6   2.9816 0.5931 4.8 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.9816 0.5931 4.8   2.805 0.558 4.6   2.6423 1.0945 4.6   2.8086 1.1634 4.8 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.8086 1.1634 4.8   2.6423 1.0945 4.6   2.378 1.5889 4.6   2.5277 1.6889 4.8 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.5277 1.6889 4.8   2.378 1.5889 4.6   2.0223 2.0223 4.6   2.1496 2.1496 4.8 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.1496 2.1496 4.8   2.0223 2.0223 4.6   1.5889 2.378 4.6   1.6889 2.5277 4.8 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.6889 2.5277 4.8   1.5889 2.378 4.6   1.0945 2.6423 4.6   1.1634 2.8086 4.8 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.1634 2.8086 4.8   1.0945 2.6423 4.6   0.558 2.805 4.6   0.5931 2.9816 4.8 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.5931 2.9816 4.8   0.558 2.805 4.6   0 2.86 4.6   0 3.04 4.8 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 3.04 4.8   0 2.86 4.6   -0.558 2.805 4.6   -0.5931 2.9816 4.8 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.5931 2.9816 4.8   -0.558 2.805 4.6   -1.0945 2.6423 4.6   -1.1634 2.8086 4.8 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.1634 2.8086 4.8   -1.0945 2.6423 4.6   -1.5889 2.378 4.6   -1.6889 2.5277 4.8 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.6889 2.5277 4.8   -1.5889 2.378 4.6   -2.0223 2.0223 4.6   -2.1496 2.1496 4.8 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.1496 2.1496 4.8   -2.0223 2.0223 4.6   -2.378 1.5889 4.6   -2.5277 1.6889 4.8 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.5277 1.6889 4.8   -2.378 1.5889 4.6   -2.6423 1.0945 4.6   -2.8086 1.1634 4.8 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.8086 1.1634 4.8   -2.6423 1.0945 4.6   -2.805 0.558 4.6   -2.9816 0.5931 4.8 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.9816 0.5931 4.8   -2.805 0.558 4.6   -2.86 0 4.6   -3.04 0 4.8 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -3.04 0 4.8   -2.86 0 4.6   -2.805 -0.558 4.6   -2.9816 -0.5931 4.8 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.9816 -0.5931 4.8   -2.805 -0.558 4.6   -2.6423 -1.0945 4.6   -2.8086 -1.1634 4.8 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.8086 -1.1634 4.8   -2.6423 -1.0945 4.6   -2.378 -1.5889 4.6   -2.5277 -1.6889 4.8 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.5277 -1.6889 4.8   -2.378 -1.5889 4.6   -2.0223 -2.0223 4.6   -2.1496 -2.1496 4.8 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.1496 -2.1496 4.8   -2.0223 -2.0223 4.6   -1.5889 -2.378 4.6   -1.6889 -2.5277 4.8 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.6889 -2.5277 4.8   -1.5889 -2.378 4.6   -1.0945 -2.6423 4.6   -1.1634 -2.8086 4.8 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.1634 -2.8086 4.8   -1.0945 -2.6423 4.6   -0.558 -2.805 4.6   -0.5931 -2.9816 4.8 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.5931 -2.9816 4.8   -0.558 -2.805 4.6   0 -2.86 4.6   0 -3.04 4.8 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -3.04 4.8   0 -2.86 4.6   0.558 -2.805 4.6   0.5931 -2.9816 4.8 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.5931 -2.9816 4.8   0.558 -2.805 4.6   1.0945 -2.6423 4.6   1.1634 -2.8086 4.8 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.1634 -2.8086 4.8   1.0945 -2.6423 4.6   1.5889 -2.378 4.6   1.6889 -2.5277 4.8 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.6889 -2.5277 4.8   1.5889 -2.378 4.6   2.0223 -2.0223 4.6   2.1496 -2.1496 4.8 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.1496 -2.1496 4.8   2.0223 -2.0223 4.6   2.378 -1.5889 4.6   2.5277 -1.6889 4.8 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.5277 -1.6889 4.8   2.378 -1.5889 4.6   2.6423 -1.0945 4.6   2.8086 -1.1634 4.8 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.8086 -1.1634 4.8   2.6423 -1.0945 4.6   2.805 -0.558 4.6   2.9816 -0.5931 4.8 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.9816 -0.5931 4.8   2.805 -0.558 4.6   2.86 0 4.6   3.04 0 4.8 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.86 0 4.6   2.86 0 1.4   2.805 0.558 1.4   2.805 0.558 4.6 UV 0 0.5 0 1 0.0625 1 0.0625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 0.558 4.6   2.805 0.558 1.4   2.6423 1.0945 1.4   2.6423 1.0945 4.6 UV 0.0625 0.5 0.0625 1 0.125 1 0.125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 1.0945 4.6   2.6423 1.0945 1.4   2.378 1.5889 1.4   2.378 1.5889 4.6 UV 0.125 0.5 0.125 1 0.1875 1 0.1875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 1.5889 4.6   2.378 1.5889 1.4   2.0223 2.0223 1.4   2.0223 2.0223 4.6 UV 0.1875 0.5 0.1875 1 0.25 1 0.25 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 2.0223 4.6   2.0223 2.0223 1.4   1.5889 2.378 1.4   1.5889 2.378 4.6 UV 0.25 0.5 0.25 1 0.3125 1 0.3125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 2.378 4.6   1.5889 2.378 1.4   1.0945 2.6423 1.4   1.0945 2.6423 4.6 UV 0.3125 0.5 0.3125 1 0.375 1 0.375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 2.6423 4.6   1.0945 2.6423 1.4   0.558 2.805 1.4   0.558 2.805 4.6 UV 0.375 0.5 0.375 1 0.4375 1 0.4375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 2.805 4.6   0.558 2.805 1.4   0 2.86 1.4   0 2.86 4.6 UV 0.4375 0.5 0.4375 1 0.5 1 0.5 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 0 2.86 4.6   0 2.86 1.4   -0.558 2.805 1.4   -0.558 2.805 4.6 UV 0.5 0.5 0.5 1 0.5625 1 0.5625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 2.805 4.6   -0.558 2.805 1.4   -1.0945 2.6423 1.4   -1.0945 2.6423 4.6 UV 0.5625 0.5 0.5625 1 0.625 1 0.625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 2.6423 4.6   -1.0945 2.6423 1.4   -1.5889 2.378 1.4   -1.5889 2.378 4.6 UV 0.625 0.5 0.625 1 0.6875 1 0.6875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 2.378 4.6   -1.5889 2.378 1.4   -2.0223 2.0223 1.4   -2.0223 2.0223 4.6 UV 0.6875 0.5 0.6875 1 0.75 1 0.75 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 2.0223 4.6   -2.0223 2.0223 1.4   -2.378 1.5889 1.4   -2.378 1.5889 4.6 UV 0.75 0.5 0.75 1 0.8125 1 0.8125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 1.5889 4.6   -2.378 1.5889 1.4   -2.6423 1.0945 1.4   -2.6423 1.0945 4.6 UV 0.8125 0.5 0.8125 1 0.875 1 0.875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 1.0945 4.6   -2.6423 1.0945 1.4   -2.805 0.558 1.4   -2.805 0.558 4.6 UV 0.875 0.5 0.875 1 0.9375 1 0.9375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 0.558 4.6   -2.805 0.558 1.4   -2.86 0 1.4   -2.86 0 4.6 UV 0.9375 0.5 0.9375 1 1 1 1 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.86 0 4.6   -2.86 0 1.4   -2.805 -0.558 1.4   -2.805 -0.558 4.6 UV 1 0.5 1 1 1.0625 1 1.0625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 -0.558 4.6   -2.805 -0.558 1.4   -2.6423 -1.0945 1.4   -2.6423 -1.0945 4.6 UV 1.0625 0.5 1.0625 1 1.125 1 1.125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 -1.0945 4.6   -2.6423 -1.0945 1.4   -2.378 -1.5889 1.4   -2.378 -1.5889 4.6 UV 1.125 0.5 1.125 1 1.1875 1 1.1875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 -1.5889 4.6   -2.378 -1.5889 1.4   -2.0223 -2.0223 1.4   -2.0223 -2.0223 4.6 UV 1.1875 0.5 1.1875 1 1.25 1 1.25 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 -2.0223 4.6   -2.0223 -2.0223 1.4   -1.5889 -2.378 1.4   -1.5889 -2.378 4.6 UV 1.25 0.5 1.25 1 1.3125 1 1.3125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 -2.378 4.6   -1.5889 -2.378 1.4   -1.0945 -2.6423 1.4   -1.0945 -2.6423 4.6 UV 1.3125 0.5 1.3125 1 1.375 1 1.375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 -2.6423 4.6   -1.0945 -2.6423 1.4   -0.558 -2.805 1.4   -0.558 -2.805 4.6 UV 1.375 0.5 1.375 1 1.4375 1 1.4375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 -2.805 4.6   -0.558 -2.805 1.4   0 -2.86 1.4   0 -2.86 4.6 UV 1.4375 0.5 1.4375 1 1.5 1 1.5 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 0 -2.86 4.6   0 -2.86 1.4   0.558 -2.805 1.4   0.558 -2.805 4.6 UV 1.5 0.5 1.5 1 1.5625 1 1.5625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 -2.805 4.6   0.558 -2.805 1.4   1.0945 -2.6423 1.4   1.0945 -2.6423 4.6 UV 1.5625 0.5 1.5625 1 1.625 1 1.625 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 -2.6423 4.6   1.0945 -2.6423 1.4   1.5889 -2.378 1.4   1.5889 -2.378 4.6 UV 1.625 0.5 1.625 1 1.6875 1 1.6875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 -2.378 4.6   1.5889 -2.378 1.4   2.0223 -2.0223 1.4   2.0223 -2.0223 4.6 UV 1.6875 0.5 1.6875 1 1.75 1 1.75 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 -2.0223 4.6   2.0223 -2.0223 1.4   2.378 -1.5889 1.4   2.378 -1.5889 4.6 UV 1.75 0.5 1.75 1 1.8125 1 1.8125 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 -1.5889 4.6   2.378 -1.5889 1.4   2.6423 -1.0945 1.4   2.6423 -1.0945 4.6 UV 1.8125 0.5 1.8125 1 1.875 1 1.875 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 -1.0945 4.6   2.6423 -1.0945 1.4   2.805 -0.558 1.4   2.805 -0.558 4.6 UV 1.875 0.5 1.875 1 1.9375 1 1.9375 0.5 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 -0.558 4.6   2.805 -0.558 1.4   2.86 0 1.4   2.86 0 4.6 UV 1.9375 0.5 1.9375 1 2 1 2 0.5 LAYER avenger_engines
+  CYL eng_copper_pipe POS 2.1213 2.1213 5.8 RAD 0.17 LEN 8.902 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_copper_pipe POS 1.8102 1.8102 -2.75 RAD 0.145 LEN 8.4335 SEG 12 ROT -94.2755 -4.2875 180 LAYER avenger_engines
+  CYL eng_chrome POS 1.9233 2.3193 5.8 RAD 0.095 LEN 8.857 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_chrome POS 1.6122 2.0082 -2.75 RAD 0.085 LEN 8.3975 SEG 12 ROT -94.2755 -4.2875 180 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.0153 2.185 8.4 SIZE 0.34 0.72 0.42 ROT 0 0 45 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.0153 2.185 3 SIZE 0.34 0.72 0.42 ROT 0 0 45 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.7004 1.8701 -2.8 SIZE 0.34 0.72 0.42 ROT 0 0 45 LAYER avenger_engines
+  CYL eng_copper_pipe POS -2.1213 2.1213 5.8 RAD 0.17 LEN 8.902 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_copper_pipe POS -1.8102 1.8102 -2.75 RAD 0.145 LEN 8.4335 SEG 12 ROT -94.2755 4.2875 180 LAYER avenger_engines
+  CYL eng_chrome POS -2.3193 1.9233 5.8 RAD 0.095 LEN 8.857 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_chrome POS -2.0082 1.6122 -2.75 RAD 0.085 LEN 8.3975 SEG 12 ROT -94.2755 4.2875 180 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.185 2.0153 8.4 SIZE 0.34 0.72 0.42 ROT 0 0 135 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.185 2.0153 3 SIZE 0.34 0.72 0.42 ROT 0 0 135 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.8701 1.7004 -2.8 SIZE 0.34 0.72 0.42 ROT 0 0 135 LAYER avenger_engines
+  CYL eng_copper_pipe POS -2.1213 -2.1213 5.8 RAD 0.17 LEN 8.902 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_copper_pipe POS -1.8102 -1.8102 -2.75 RAD 0.145 LEN 8.4335 SEG 12 ROT -85.7245 4.2875 180 LAYER avenger_engines
+  CYL eng_chrome POS -1.9233 -2.3193 5.8 RAD 0.095 LEN 8.857 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_chrome POS -1.6122 -2.0082 -2.75 RAD 0.085 LEN 8.3975 SEG 12 ROT -85.7245 4.2875 180 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.0153 -2.185 8.4 SIZE 0.34 0.72 0.42 ROT 0 0 225 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.0153 -2.185 3 SIZE 0.34 0.72 0.42 ROT 0 0 225 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.7004 -1.8701 -2.8 SIZE 0.34 0.72 0.42 ROT 0 0 225 LAYER avenger_engines
+  CYL eng_copper_pipe POS 2.1213 -2.1213 5.8 RAD 0.17 LEN 8.902 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_copper_pipe POS 1.8102 -1.8102 -2.75 RAD 0.145 LEN 8.4335 SEG 12 ROT -85.7245 -4.2875 180 LAYER avenger_engines
+  CYL eng_chrome POS 2.3193 -1.9233 5.8 RAD 0.095 LEN 8.857 SEG 12 ROT -90 0 180 LAYER avenger_engines
+  CYL eng_chrome POS 2.0082 -1.6122 -2.75 RAD 0.085 LEN 8.3975 SEG 12 ROT -85.7245 -4.2875 180 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.185 -2.0153 8.4 SIZE 0.34 0.72 0.42 ROT 0 0 315 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.185 -2.0153 3 SIZE 0.34 0.72 0.42 ROT 0 0 315 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.8701 -1.7004 -2.8 SIZE 0.34 0.72 0.42 ROT 0 0 315 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.88 0 7.9 SIZE 0.36 1.35 3 LAYER avenger_engines
+  BOX eng_radiator POS 3 0 7.9 SIZE 0.18 1.12 2.65 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 2.88 7.9 SIZE 0.36 1.35 3 ROT 0 0 90 LAYER avenger_engines
+  BOX eng_radiator POS 0 3 7.9 SIZE 0.18 1.12 2.65 ROT 0 0 90 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.88 0 7.9 SIZE 0.36 1.35 3 ROT 0 0 180 LAYER avenger_engines
+  BOX eng_radiator POS -3 0 7.9 SIZE 0.18 1.12 2.65 ROT 0 0 180 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 -2.88 7.9 SIZE 0.36 1.35 3 ROT 0 0 270 LAYER avenger_engines
+  BOX eng_radiator POS 0 -3 7.9 SIZE 0.18 1.12 2.65 ROT 0 0 270 LAYER avenger_engines
+  QUAD eng_casing_tex 2.86 0 1.4   2.44 0 -2.4   2.3931 0.476 -2.4   2.805 0.558 1.4 UV 0 0 0 0.52 0.0625 0.52 0.0625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 0.558 1.4   2.3931 0.476 -2.4   2.2543 0.9337 -2.4   2.6423 1.0945 1.4 UV 0.0625 0 0.0625 0.52 0.125 0.52 0.125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 1.0945 1.4   2.2543 0.9337 -2.4   2.0288 1.3556 -2.4   2.378 1.5889 1.4 UV 0.125 0 0.125 0.52 0.1875 0.52 0.1875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 1.5889 1.4   2.0288 1.3556 -2.4   1.7253 1.7253 -2.4   2.0223 2.0223 1.4 UV 0.1875 0 0.1875 0.52 0.25 0.52 0.25 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 2.0223 1.4   1.7253 1.7253 -2.4   1.3556 2.0288 -2.4   1.5889 2.378 1.4 UV 0.25 0 0.25 0.52 0.3125 0.52 0.3125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 2.378 1.4   1.3556 2.0288 -2.4   0.9337 2.2543 -2.4   1.0945 2.6423 1.4 UV 0.3125 0 0.3125 0.52 0.375 0.52 0.375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 2.6423 1.4   0.9337 2.2543 -2.4   0.476 2.3931 -2.4   0.558 2.805 1.4 UV 0.375 0 0.375 0.52 0.4375 0.52 0.4375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 2.805 1.4   0.476 2.3931 -2.4   0 2.44 -2.4   0 2.86 1.4 UV 0.4375 0 0.4375 0.52 0.5 0.52 0.5 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0 2.86 1.4   0 2.44 -2.4   -0.476 2.3931 -2.4   -0.558 2.805 1.4 UV 0.5 0 0.5 0.52 0.5625 0.52 0.5625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 2.805 1.4   -0.476 2.3931 -2.4   -0.9337 2.2543 -2.4   -1.0945 2.6423 1.4 UV 0.5625 0 0.5625 0.52 0.625 0.52 0.625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 2.6423 1.4   -0.9337 2.2543 -2.4   -1.3556 2.0288 -2.4   -1.5889 2.378 1.4 UV 0.625 0 0.625 0.52 0.6875 0.52 0.6875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 2.378 1.4   -1.3556 2.0288 -2.4   -1.7253 1.7253 -2.4   -2.0223 2.0223 1.4 UV 0.6875 0 0.6875 0.52 0.75 0.52 0.75 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 2.0223 1.4   -1.7253 1.7253 -2.4   -2.0288 1.3556 -2.4   -2.378 1.5889 1.4 UV 0.75 0 0.75 0.52 0.8125 0.52 0.8125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 1.5889 1.4   -2.0288 1.3556 -2.4   -2.2543 0.9337 -2.4   -2.6423 1.0945 1.4 UV 0.8125 0 0.8125 0.52 0.875 0.52 0.875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 1.0945 1.4   -2.2543 0.9337 -2.4   -2.3931 0.476 -2.4   -2.805 0.558 1.4 UV 0.875 0 0.875 0.52 0.9375 0.52 0.9375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 0.558 1.4   -2.3931 0.476 -2.4   -2.44 0 -2.4   -2.86 0 1.4 UV 0.9375 0 0.9375 0.52 1 0.52 1 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.86 0 1.4   -2.44 0 -2.4   -2.3931 -0.476 -2.4   -2.805 -0.558 1.4 UV 1 0 1 0.52 1.0625 0.52 1.0625 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.805 -0.558 1.4   -2.3931 -0.476 -2.4   -2.2543 -0.9337 -2.4   -2.6423 -1.0945 1.4 UV 1.0625 0 1.0625 0.52 1.125 0.52 1.125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.6423 -1.0945 1.4   -2.2543 -0.9337 -2.4   -2.0288 -1.3556 -2.4   -2.378 -1.5889 1.4 UV 1.125 0 1.125 0.52 1.1875 0.52 1.1875 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.378 -1.5889 1.4   -2.0288 -1.3556 -2.4   -1.7253 -1.7253 -2.4   -2.0223 -2.0223 1.4 UV 1.1875 0 1.1875 0.52 1.25 0.52 1.25 0 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0223 -2.0223 1.4   -1.7253 -1.7253 -2.4   -1.3556 -2.0288 -2.4   -1.5889 -2.378 1.4 UV 1.25 0 1.25 0.52 1.3125 0.52 1.3125 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.5889 -2.378 1.4   -1.3556 -2.0288 -2.4   -0.9337 -2.2543 -2.4   -1.0945 -2.6423 1.4 UV 1.3125 0 1.3125 0.52 1.375 0.52 1.375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -1.0945 -2.6423 1.4   -0.9337 -2.2543 -2.4   -0.476 -2.3931 -2.4   -0.558 -2.805 1.4 UV 1.375 0 1.375 0.52 1.4375 0.52 1.4375 0 LAYER avenger_engines
+  QUAD eng_casing_tex -0.558 -2.805 1.4   -0.476 -2.3931 -2.4   0 -2.44 -2.4   0 -2.86 1.4 UV 1.4375 0 1.4375 0.52 1.5 0.52 1.5 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0 -2.86 1.4   0 -2.44 -2.4   0.476 -2.3931 -2.4   0.558 -2.805 1.4 UV 1.5 0 1.5 0.52 1.5625 0.52 1.5625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 0.558 -2.805 1.4   0.476 -2.3931 -2.4   0.9337 -2.2543 -2.4   1.0945 -2.6423 1.4 UV 1.5625 0 1.5625 0.52 1.625 0.52 1.625 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.0945 -2.6423 1.4   0.9337 -2.2543 -2.4   1.3556 -2.0288 -2.4   1.5889 -2.378 1.4 UV 1.625 0 1.625 0.52 1.6875 0.52 1.6875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 1.5889 -2.378 1.4   1.3556 -2.0288 -2.4   1.7253 -1.7253 -2.4   2.0223 -2.0223 1.4 UV 1.6875 0 1.6875 0.52 1.75 0.52 1.75 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0223 -2.0223 1.4   1.7253 -1.7253 -2.4   2.0288 -1.3556 -2.4   2.378 -1.5889 1.4 UV 1.75 0 1.75 0.52 1.8125 0.52 1.8125 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.378 -1.5889 1.4   2.0288 -1.3556 -2.4   2.2543 -0.9337 -2.4   2.6423 -1.0945 1.4 UV 1.8125 0 1.8125 0.52 1.875 0.52 1.875 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.6423 -1.0945 1.4   2.2543 -0.9337 -2.4   2.3931 -0.476 -2.4   2.805 -0.558 1.4 UV 1.875 0 1.875 0.52 1.9375 0.52 1.9375 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.805 -0.558 1.4   2.3931 -0.476 -2.4   2.44 0 -2.4   2.86 0 1.4 UV 1.9375 0 1.9375 0.52 2 0.52 2 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.44 0 -2.4   2.58 0 -2.6   2.5304 0.5033 -2.6   2.3931 0.476 -2.4 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.3931 0.476 -2.4   2.5304 0.5033 -2.6   2.3836 0.9873 -2.6   2.2543 0.9337 -2.4 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.2543 0.9337 -2.4   2.3836 0.9873 -2.6   2.1452 1.4334 -2.6   2.0288 1.3556 -2.4 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0288 1.3556 -2.4   2.1452 1.4334 -2.6   1.8243 1.8243 -2.6   1.7253 1.7253 -2.4 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.7253 1.7253 -2.4   1.8243 1.8243 -2.6   1.4334 2.1452 -2.6   1.3556 2.0288 -2.4 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.3556 2.0288 -2.4   1.4334 2.1452 -2.6   0.9873 2.3836 -2.6   0.9337 2.2543 -2.4 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.9337 2.2543 -2.4   0.9873 2.3836 -2.6   0.5033 2.5304 -2.6   0.476 2.3931 -2.4 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.476 2.3931 -2.4   0.5033 2.5304 -2.6   0 2.58 -2.6   0 2.44 -2.4 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 2.44 -2.4   0 2.58 -2.6   -0.5033 2.5304 -2.6   -0.476 2.3931 -2.4 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.476 2.3931 -2.4   -0.5033 2.5304 -2.6   -0.9873 2.3836 -2.6   -0.9337 2.2543 -2.4 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.9337 2.2543 -2.4   -0.9873 2.3836 -2.6   -1.4334 2.1452 -2.6   -1.3556 2.0288 -2.4 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.3556 2.0288 -2.4   -1.4334 2.1452 -2.6   -1.8243 1.8243 -2.6   -1.7253 1.7253 -2.4 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.7253 1.7253 -2.4   -1.8243 1.8243 -2.6   -2.1452 1.4334 -2.6   -2.0288 1.3556 -2.4 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0288 1.3556 -2.4   -2.1452 1.4334 -2.6   -2.3836 0.9873 -2.6   -2.2543 0.9337 -2.4 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.2543 0.9337 -2.4   -2.3836 0.9873 -2.6   -2.5304 0.5033 -2.6   -2.3931 0.476 -2.4 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.3931 0.476 -2.4   -2.5304 0.5033 -2.6   -2.58 0 -2.6   -2.44 0 -2.4 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.44 0 -2.4   -2.58 0 -2.6   -2.5304 -0.5033 -2.6   -2.3931 -0.476 -2.4 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.3931 -0.476 -2.4   -2.5304 -0.5033 -2.6   -2.3836 -0.9873 -2.6   -2.2543 -0.9337 -2.4 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.2543 -0.9337 -2.4   -2.3836 -0.9873 -2.6   -2.1452 -1.4334 -2.6   -2.0288 -1.3556 -2.4 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0288 -1.3556 -2.4   -2.1452 -1.4334 -2.6   -1.8243 -1.8243 -2.6   -1.7253 -1.7253 -2.4 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.7253 -1.7253 -2.4   -1.8243 -1.8243 -2.6   -1.4334 -2.1452 -2.6   -1.3556 -2.0288 -2.4 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.3556 -2.0288 -2.4   -1.4334 -2.1452 -2.6   -0.9873 -2.3836 -2.6   -0.9337 -2.2543 -2.4 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.9337 -2.2543 -2.4   -0.9873 -2.3836 -2.6   -0.5033 -2.5304 -2.6   -0.476 -2.3931 -2.4 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.476 -2.3931 -2.4   -0.5033 -2.5304 -2.6   0 -2.58 -2.6   0 -2.44 -2.4 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -2.44 -2.4   0 -2.58 -2.6   0.5033 -2.5304 -2.6   0.476 -2.3931 -2.4 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.476 -2.3931 -2.4   0.5033 -2.5304 -2.6   0.9873 -2.3836 -2.6   0.9337 -2.2543 -2.4 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.9337 -2.2543 -2.4   0.9873 -2.3836 -2.6   1.4334 -2.1452 -2.6   1.3556 -2.0288 -2.4 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.3556 -2.0288 -2.4   1.4334 -2.1452 -2.6   1.8243 -1.8243 -2.6   1.7253 -1.7253 -2.4 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.7253 -1.7253 -2.4   1.8243 -1.8243 -2.6   2.1452 -1.4334 -2.6   2.0288 -1.3556 -2.4 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0288 -1.3556 -2.4   2.1452 -1.4334 -2.6   2.3836 -0.9873 -2.6   2.2543 -0.9337 -2.4 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.2543 -0.9337 -2.4   2.3836 -0.9873 -2.6   2.5304 -0.5033 -2.6   2.3931 -0.476 -2.4 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.3931 -0.476 -2.4   2.5304 -0.5033 -2.6   2.58 0 -2.6   2.44 0 -2.4 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.58 0 -2.6   2.56 0 -2.95   2.5108 0.4994 -2.95   2.5304 0.5033 -2.6 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.5304 0.5033 -2.6   2.5108 0.4994 -2.95   2.3651 0.9797 -2.95   2.3836 0.9873 -2.6 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.3836 0.9873 -2.6   2.3651 0.9797 -2.95   2.1286 1.4223 -2.95   2.1452 1.4334 -2.6 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.1452 1.4334 -2.6   2.1286 1.4223 -2.95   1.8102 1.8102 -2.95   1.8243 1.8243 -2.6 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 1.8243 1.8243 -2.6   1.8102 1.8102 -2.95   1.4223 2.1286 -2.95   1.4334 2.1452 -2.6 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 1.4334 2.1452 -2.6   1.4223 2.1286 -2.95   0.9797 2.3651 -2.95   0.9873 2.3836 -2.6 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0.9873 2.3836 -2.6   0.9797 2.3651 -2.95   0.4994 2.5108 -2.95   0.5033 2.5304 -2.6 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0.5033 2.5304 -2.6   0.4994 2.5108 -2.95   0 2.56 -2.95   0 2.58 -2.6 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0 2.58 -2.6   0 2.56 -2.95   -0.4994 2.5108 -2.95   -0.5033 2.5304 -2.6 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -0.5033 2.5304 -2.6   -0.4994 2.5108 -2.95   -0.9797 2.3651 -2.95   -0.9873 2.3836 -2.6 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -0.9873 2.3836 -2.6   -0.9797 2.3651 -2.95   -1.4223 2.1286 -2.95   -1.4334 2.1452 -2.6 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -1.4334 2.1452 -2.6   -1.4223 2.1286 -2.95   -1.8102 1.8102 -2.95   -1.8243 1.8243 -2.6 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -1.8243 1.8243 -2.6   -1.8102 1.8102 -2.95   -2.1286 1.4223 -2.95   -2.1452 1.4334 -2.6 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.1452 1.4334 -2.6   -2.1286 1.4223 -2.95   -2.3651 0.9797 -2.95   -2.3836 0.9873 -2.6 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.3836 0.9873 -2.6   -2.3651 0.9797 -2.95   -2.5108 0.4994 -2.95   -2.5304 0.5033 -2.6 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.5304 0.5033 -2.6   -2.5108 0.4994 -2.95   -2.56 0 -2.95   -2.58 0 -2.6 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.58 0 -2.6   -2.56 0 -2.95   -2.5108 -0.4994 -2.95   -2.5304 -0.5033 -2.6 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.5304 -0.5033 -2.6   -2.5108 -0.4994 -2.95   -2.3651 -0.9797 -2.95   -2.3836 -0.9873 -2.6 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.3836 -0.9873 -2.6   -2.3651 -0.9797 -2.95   -2.1286 -1.4223 -2.95   -2.1452 -1.4334 -2.6 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -2.1452 -1.4334 -2.6   -2.1286 -1.4223 -2.95   -1.8102 -1.8102 -2.95   -1.8243 -1.8243 -2.6 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -1.8243 -1.8243 -2.6   -1.8102 -1.8102 -2.95   -1.4223 -2.1286 -2.95   -1.4334 -2.1452 -2.6 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -1.4334 -2.1452 -2.6   -1.4223 -2.1286 -2.95   -0.9797 -2.3651 -2.95   -0.9873 -2.3836 -2.6 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -0.9873 -2.3836 -2.6   -0.9797 -2.3651 -2.95   -0.4994 -2.5108 -2.95   -0.5033 -2.5304 -2.6 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan -0.5033 -2.5304 -2.6   -0.4994 -2.5108 -2.95   0 -2.56 -2.95   0 -2.58 -2.6 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0 -2.58 -2.6   0 -2.56 -2.95   0.4994 -2.5108 -2.95   0.5033 -2.5304 -2.6 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0.5033 -2.5304 -2.6   0.4994 -2.5108 -2.95   0.9797 -2.3651 -2.95   0.9873 -2.3836 -2.6 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 0.9873 -2.3836 -2.6   0.9797 -2.3651 -2.95   1.4223 -2.1286 -2.95   1.4334 -2.1452 -2.6 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 1.4334 -2.1452 -2.6   1.4223 -2.1286 -2.95   1.8102 -1.8102 -2.95   1.8243 -1.8243 -2.6 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 1.8243 -1.8243 -2.6   1.8102 -1.8102 -2.95   2.1286 -1.4223 -2.95   2.1452 -1.4334 -2.6 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.1452 -1.4334 -2.6   2.1286 -1.4223 -2.95   2.3651 -0.9797 -2.95   2.3836 -0.9873 -2.6 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.3836 -0.9873 -2.6   2.3651 -0.9797 -2.95   2.5108 -0.4994 -2.95   2.5304 -0.5033 -2.6 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_bus_cyan 2.5304 -0.5033 -2.6   2.5108 -0.4994 -2.95   2.56 0 -2.95   2.58 0 -2.6 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.56 0 -2.95   2.42 0 -3.45   2.3735 0.4721 -3.45   2.5108 0.4994 -2.95 UV 0 0 0 0.3 0.0625 0.3 0.0625 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.5108 0.4994 -2.95   2.3735 0.4721 -3.45   2.2358 0.9261 -3.45   2.3651 0.9797 -2.95 UV 0.0625 0 0.0625 0.3 0.125 0.3 0.125 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.3651 0.9797 -2.95   2.2358 0.9261 -3.45   2.0122 1.3445 -3.45   2.1286 1.4223 -2.95 UV 0.125 0 0.125 0.3 0.1875 0.3 0.1875 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.1286 1.4223 -2.95   2.0122 1.3445 -3.45   1.7112 1.7112 -3.45   1.8102 1.8102 -2.95 UV 0.1875 0 0.1875 0.3 0.25 0.3 0.25 0 LAYER avenger_engines
+  QUAD eng_armor_olive 1.8102 1.8102 -2.95   1.7112 1.7112 -3.45   1.3445 2.0122 -3.45   1.4223 2.1286 -2.95 UV 0.25 0 0.25 0.3 0.3125 0.3 0.3125 0 LAYER avenger_engines
+  QUAD eng_armor_olive 1.4223 2.1286 -2.95   1.3445 2.0122 -3.45   0.9261 2.2358 -3.45   0.9797 2.3651 -2.95 UV 0.3125 0 0.3125 0.3 0.375 0.3 0.375 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0.9797 2.3651 -2.95   0.9261 2.2358 -3.45   0.4721 2.3735 -3.45   0.4994 2.5108 -2.95 UV 0.375 0 0.375 0.3 0.4375 0.3 0.4375 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0.4994 2.5108 -2.95   0.4721 2.3735 -3.45   0 2.42 -3.45   0 2.56 -2.95 UV 0.4375 0 0.4375 0.3 0.5 0.3 0.5 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0 2.56 -2.95   0 2.42 -3.45   -0.4721 2.3735 -3.45   -0.4994 2.5108 -2.95 UV 0.5 0 0.5 0.3 0.5625 0.3 0.5625 0 LAYER avenger_engines
+  QUAD eng_armor_olive -0.4994 2.5108 -2.95   -0.4721 2.3735 -3.45   -0.9261 2.2358 -3.45   -0.9797 2.3651 -2.95 UV 0.5625 0 0.5625 0.3 0.625 0.3 0.625 0 LAYER avenger_engines
+  QUAD eng_armor_olive -0.9797 2.3651 -2.95   -0.9261 2.2358 -3.45   -1.3445 2.0122 -3.45   -1.4223 2.1286 -2.95 UV 0.625 0 0.625 0.3 0.6875 0.3 0.6875 0 LAYER avenger_engines
+  QUAD eng_armor_olive -1.4223 2.1286 -2.95   -1.3445 2.0122 -3.45   -1.7112 1.7112 -3.45   -1.8102 1.8102 -2.95 UV 0.6875 0 0.6875 0.3 0.75 0.3 0.75 0 LAYER avenger_engines
+  QUAD eng_armor_olive -1.8102 1.8102 -2.95   -1.7112 1.7112 -3.45   -2.0122 1.3445 -3.45   -2.1286 1.4223 -2.95 UV 0.75 0 0.75 0.3 0.8125 0.3 0.8125 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.1286 1.4223 -2.95   -2.0122 1.3445 -3.45   -2.2358 0.9261 -3.45   -2.3651 0.9797 -2.95 UV 0.8125 0 0.8125 0.3 0.875 0.3 0.875 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.3651 0.9797 -2.95   -2.2358 0.9261 -3.45   -2.3735 0.4721 -3.45   -2.5108 0.4994 -2.95 UV 0.875 0 0.875 0.3 0.9375 0.3 0.9375 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.5108 0.4994 -2.95   -2.3735 0.4721 -3.45   -2.42 0 -3.45   -2.56 0 -2.95 UV 0.9375 0 0.9375 0.3 1 0.3 1 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.56 0 -2.95   -2.42 0 -3.45   -2.3735 -0.4721 -3.45   -2.5108 -0.4994 -2.95 UV 1 0 1 0.3 1.0625 0.3 1.0625 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.5108 -0.4994 -2.95   -2.3735 -0.4721 -3.45   -2.2358 -0.9261 -3.45   -2.3651 -0.9797 -2.95 UV 1.0625 0 1.0625 0.3 1.125 0.3 1.125 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.3651 -0.9797 -2.95   -2.2358 -0.9261 -3.45   -2.0122 -1.3445 -3.45   -2.1286 -1.4223 -2.95 UV 1.125 0 1.125 0.3 1.1875 0.3 1.1875 0 LAYER avenger_engines
+  QUAD eng_armor_olive -2.1286 -1.4223 -2.95   -2.0122 -1.3445 -3.45   -1.7112 -1.7112 -3.45   -1.8102 -1.8102 -2.95 UV 1.1875 0 1.1875 0.3 1.25 0.3 1.25 0 LAYER avenger_engines
+  QUAD eng_armor_olive -1.8102 -1.8102 -2.95   -1.7112 -1.7112 -3.45   -1.3445 -2.0122 -3.45   -1.4223 -2.1286 -2.95 UV 1.25 0 1.25 0.3 1.3125 0.3 1.3125 0 LAYER avenger_engines
+  QUAD eng_armor_olive -1.4223 -2.1286 -2.95   -1.3445 -2.0122 -3.45   -0.9261 -2.2358 -3.45   -0.9797 -2.3651 -2.95 UV 1.3125 0 1.3125 0.3 1.375 0.3 1.375 0 LAYER avenger_engines
+  QUAD eng_armor_olive -0.9797 -2.3651 -2.95   -0.9261 -2.2358 -3.45   -0.4721 -2.3735 -3.45   -0.4994 -2.5108 -2.95 UV 1.375 0 1.375 0.3 1.4375 0.3 1.4375 0 LAYER avenger_engines
+  QUAD eng_armor_olive -0.4994 -2.5108 -2.95   -0.4721 -2.3735 -3.45   0 -2.42 -3.45   0 -2.56 -2.95 UV 1.4375 0 1.4375 0.3 1.5 0.3 1.5 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0 -2.56 -2.95   0 -2.42 -3.45   0.4721 -2.3735 -3.45   0.4994 -2.5108 -2.95 UV 1.5 0 1.5 0.3 1.5625 0.3 1.5625 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0.4994 -2.5108 -2.95   0.4721 -2.3735 -3.45   0.9261 -2.2358 -3.45   0.9797 -2.3651 -2.95 UV 1.5625 0 1.5625 0.3 1.625 0.3 1.625 0 LAYER avenger_engines
+  QUAD eng_armor_olive 0.9797 -2.3651 -2.95   0.9261 -2.2358 -3.45   1.3445 -2.0122 -3.45   1.4223 -2.1286 -2.95 UV 1.625 0 1.625 0.3 1.6875 0.3 1.6875 0 LAYER avenger_engines
+  QUAD eng_armor_olive 1.4223 -2.1286 -2.95   1.3445 -2.0122 -3.45   1.7112 -1.7112 -3.45   1.8102 -1.8102 -2.95 UV 1.6875 0 1.6875 0.3 1.75 0.3 1.75 0 LAYER avenger_engines
+  QUAD eng_armor_olive 1.8102 -1.8102 -2.95   1.7112 -1.7112 -3.45   2.0122 -1.3445 -3.45   2.1286 -1.4223 -2.95 UV 1.75 0 1.75 0.3 1.8125 0.3 1.8125 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.1286 -1.4223 -2.95   2.0122 -1.3445 -3.45   2.2358 -0.9261 -3.45   2.3651 -0.9797 -2.95 UV 1.8125 0 1.8125 0.3 1.875 0.3 1.875 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.3651 -0.9797 -2.95   2.2358 -0.9261 -3.45   2.3735 -0.4721 -3.45   2.5108 -0.4994 -2.95 UV 1.875 0 1.875 0.3 1.9375 0.3 1.9375 0 LAYER avenger_engines
+  QUAD eng_armor_olive 2.5108 -0.4994 -2.95   2.3735 -0.4721 -3.45   2.42 0 -3.45   2.56 0 -2.95 UV 1.9375 0 1.9375 0.3 2 0.3 2 0 LAYER avenger_engines
+  QUAD eng_casing_tex 2.42 0 -3.45   1.92 0 -7.2   1.8831 0.3746 -7.2   2.3735 0.4721 -3.45 UV 0 0.52 0 1 0.0625 1 0.0625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.3735 0.4721 -3.45   1.8831 0.3746 -7.2   1.7738 0.7348 -7.2   2.2358 0.9261 -3.45 UV 0.0625 0.52 0.0625 1 0.125 1 0.125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.2358 0.9261 -3.45   1.7738 0.7348 -7.2   1.5964 1.0667 -7.2   2.0122 1.3445 -3.45 UV 0.125 0.52 0.125 1 0.1875 1 0.1875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0122 1.3445 -3.45   1.5964 1.0667 -7.2   1.3576 1.3576 -7.2   1.7112 1.7112 -3.45 UV 0.1875 0.52 0.1875 1 0.25 1 0.25 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 1.7112 1.7112 -3.45   1.3576 1.3576 -7.2   1.0667 1.5964 -7.2   1.3445 2.0122 -3.45 UV 0.25 0.52 0.25 1 0.3125 1 0.3125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 1.3445 2.0122 -3.45   1.0667 1.5964 -7.2   0.7348 1.7738 -7.2   0.9261 2.2358 -3.45 UV 0.3125 0.52 0.3125 1 0.375 1 0.375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0.9261 2.2358 -3.45   0.7348 1.7738 -7.2   0.3746 1.8831 -7.2   0.4721 2.3735 -3.45 UV 0.375 0.52 0.375 1 0.4375 1 0.4375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0.4721 2.3735 -3.45   0.3746 1.8831 -7.2   0 1.92 -7.2   0 2.42 -3.45 UV 0.4375 0.52 0.4375 1 0.5 1 0.5 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0 2.42 -3.45   0 1.92 -7.2   -0.3746 1.8831 -7.2   -0.4721 2.3735 -3.45 UV 0.5 0.52 0.5 1 0.5625 1 0.5625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -0.4721 2.3735 -3.45   -0.3746 1.8831 -7.2   -0.7348 1.7738 -7.2   -0.9261 2.2358 -3.45 UV 0.5625 0.52 0.5625 1 0.625 1 0.625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -0.9261 2.2358 -3.45   -0.7348 1.7738 -7.2   -1.0667 1.5964 -7.2   -1.3445 2.0122 -3.45 UV 0.625 0.52 0.625 1 0.6875 1 0.6875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -1.3445 2.0122 -3.45   -1.0667 1.5964 -7.2   -1.3576 1.3576 -7.2   -1.7112 1.7112 -3.45 UV 0.6875 0.52 0.6875 1 0.75 1 0.75 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -1.7112 1.7112 -3.45   -1.3576 1.3576 -7.2   -1.5964 1.0667 -7.2   -2.0122 1.3445 -3.45 UV 0.75 0.52 0.75 1 0.8125 1 0.8125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0122 1.3445 -3.45   -1.5964 1.0667 -7.2   -1.7738 0.7348 -7.2   -2.2358 0.9261 -3.45 UV 0.8125 0.52 0.8125 1 0.875 1 0.875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.2358 0.9261 -3.45   -1.7738 0.7348 -7.2   -1.8831 0.3746 -7.2   -2.3735 0.4721 -3.45 UV 0.875 0.52 0.875 1 0.9375 1 0.9375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.3735 0.4721 -3.45   -1.8831 0.3746 -7.2   -1.92 0 -7.2   -2.42 0 -3.45 UV 0.9375 0.52 0.9375 1 1 1 1 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.42 0 -3.45   -1.92 0 -7.2   -1.8831 -0.3746 -7.2   -2.3735 -0.4721 -3.45 UV 1 0.52 1 1 1.0625 1 1.0625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.3735 -0.4721 -3.45   -1.8831 -0.3746 -7.2   -1.7738 -0.7348 -7.2   -2.2358 -0.9261 -3.45 UV 1.0625 0.52 1.0625 1 1.125 1 1.125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.2358 -0.9261 -3.45   -1.7738 -0.7348 -7.2   -1.5964 -1.0667 -7.2   -2.0122 -1.3445 -3.45 UV 1.125 0.52 1.125 1 1.1875 1 1.1875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -2.0122 -1.3445 -3.45   -1.5964 -1.0667 -7.2   -1.3576 -1.3576 -7.2   -1.7112 -1.7112 -3.45 UV 1.1875 0.52 1.1875 1 1.25 1 1.25 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -1.7112 -1.7112 -3.45   -1.3576 -1.3576 -7.2   -1.0667 -1.5964 -7.2   -1.3445 -2.0122 -3.45 UV 1.25 0.52 1.25 1 1.3125 1 1.3125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -1.3445 -2.0122 -3.45   -1.0667 -1.5964 -7.2   -0.7348 -1.7738 -7.2   -0.9261 -2.2358 -3.45 UV 1.3125 0.52 1.3125 1 1.375 1 1.375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -0.9261 -2.2358 -3.45   -0.7348 -1.7738 -7.2   -0.3746 -1.8831 -7.2   -0.4721 -2.3735 -3.45 UV 1.375 0.52 1.375 1 1.4375 1 1.4375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex -0.4721 -2.3735 -3.45   -0.3746 -1.8831 -7.2   0 -1.92 -7.2   0 -2.42 -3.45 UV 1.4375 0.52 1.4375 1 1.5 1 1.5 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0 -2.42 -3.45   0 -1.92 -7.2   0.3746 -1.8831 -7.2   0.4721 -2.3735 -3.45 UV 1.5 0.52 1.5 1 1.5625 1 1.5625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0.4721 -2.3735 -3.45   0.3746 -1.8831 -7.2   0.7348 -1.7738 -7.2   0.9261 -2.2358 -3.45 UV 1.5625 0.52 1.5625 1 1.625 1 1.625 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 0.9261 -2.2358 -3.45   0.7348 -1.7738 -7.2   1.0667 -1.5964 -7.2   1.3445 -2.0122 -3.45 UV 1.625 0.52 1.625 1 1.6875 1 1.6875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 1.3445 -2.0122 -3.45   1.0667 -1.5964 -7.2   1.3576 -1.3576 -7.2   1.7112 -1.7112 -3.45 UV 1.6875 0.52 1.6875 1 1.75 1 1.75 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 1.7112 -1.7112 -3.45   1.3576 -1.3576 -7.2   1.5964 -1.0667 -7.2   2.0122 -1.3445 -3.45 UV 1.75 0.52 1.75 1 1.8125 1 1.8125 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.0122 -1.3445 -3.45   1.5964 -1.0667 -7.2   1.7738 -0.7348 -7.2   2.2358 -0.9261 -3.45 UV 1.8125 0.52 1.8125 1 1.875 1 1.875 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.2358 -0.9261 -3.45   1.7738 -0.7348 -7.2   1.8831 -0.3746 -7.2   2.3735 -0.4721 -3.45 UV 1.875 0.52 1.875 1 1.9375 1 1.9375 0.52 LAYER avenger_engines
+  QUAD eng_casing_tex 2.3735 -0.4721 -3.45   1.8831 -0.3746 -7.2   1.92 0 -7.2   2.42 0 -3.45 UV 1.9375 0.52 1.9375 1 2 1 2 0.52 LAYER avenger_engines
+  QUAD eng_gunmetal 1.92 0 -7.2   2.16 0 -7.4   2.1185 0.4214 -7.4   1.8831 0.3746 -7.2 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.8831 0.3746 -7.2   2.1185 0.4214 -7.4   1.9956 0.8266 -7.4   1.7738 0.7348 -7.2 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.7738 0.7348 -7.2   1.9956 0.8266 -7.4   1.796 1.2 -7.4   1.5964 1.0667 -7.2 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5964 1.0667 -7.2   1.796 1.2 -7.4   1.5274 1.5274 -7.4   1.3576 1.3576 -7.2 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.3576 1.3576 -7.2   1.5274 1.5274 -7.4   1.2 1.796 -7.4   1.0667 1.5964 -7.2 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.0667 1.5964 -7.2   1.2 1.796 -7.4   0.8266 1.9956 -7.4   0.7348 1.7738 -7.2 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.7348 1.7738 -7.2   0.8266 1.9956 -7.4   0.4214 2.1185 -7.4   0.3746 1.8831 -7.2 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.3746 1.8831 -7.2   0.4214 2.1185 -7.4   0 2.16 -7.4   0 1.92 -7.2 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 1.92 -7.2   0 2.16 -7.4   -0.4214 2.1185 -7.4   -0.3746 1.8831 -7.2 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.3746 1.8831 -7.2   -0.4214 2.1185 -7.4   -0.8266 1.9956 -7.4   -0.7348 1.7738 -7.2 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.7348 1.7738 -7.2   -0.8266 1.9956 -7.4   -1.2 1.796 -7.4   -1.0667 1.5964 -7.2 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.0667 1.5964 -7.2   -1.2 1.796 -7.4   -1.5274 1.5274 -7.4   -1.3576 1.3576 -7.2 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.3576 1.3576 -7.2   -1.5274 1.5274 -7.4   -1.796 1.2 -7.4   -1.5964 1.0667 -7.2 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5964 1.0667 -7.2   -1.796 1.2 -7.4   -1.9956 0.8266 -7.4   -1.7738 0.7348 -7.2 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.7738 0.7348 -7.2   -1.9956 0.8266 -7.4   -2.1185 0.4214 -7.4   -1.8831 0.3746 -7.2 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.8831 0.3746 -7.2   -2.1185 0.4214 -7.4   -2.16 0 -7.4   -1.92 0 -7.2 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.92 0 -7.2   -2.16 0 -7.4   -2.1185 -0.4214 -7.4   -1.8831 -0.3746 -7.2 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.8831 -0.3746 -7.2   -2.1185 -0.4214 -7.4   -1.9956 -0.8266 -7.4   -1.7738 -0.7348 -7.2 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.7738 -0.7348 -7.2   -1.9956 -0.8266 -7.4   -1.796 -1.2 -7.4   -1.5964 -1.0667 -7.2 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5964 -1.0667 -7.2   -1.796 -1.2 -7.4   -1.5274 -1.5274 -7.4   -1.3576 -1.3576 -7.2 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.3576 -1.3576 -7.2   -1.5274 -1.5274 -7.4   -1.2 -1.796 -7.4   -1.0667 -1.5964 -7.2 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.0667 -1.5964 -7.2   -1.2 -1.796 -7.4   -0.8266 -1.9956 -7.4   -0.7348 -1.7738 -7.2 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.7348 -1.7738 -7.2   -0.8266 -1.9956 -7.4   -0.4214 -2.1185 -7.4   -0.3746 -1.8831 -7.2 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.3746 -1.8831 -7.2   -0.4214 -2.1185 -7.4   0 -2.16 -7.4   0 -1.92 -7.2 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -1.92 -7.2   0 -2.16 -7.4   0.4214 -2.1185 -7.4   0.3746 -1.8831 -7.2 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.3746 -1.8831 -7.2   0.4214 -2.1185 -7.4   0.8266 -1.9956 -7.4   0.7348 -1.7738 -7.2 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.7348 -1.7738 -7.2   0.8266 -1.9956 -7.4   1.2 -1.796 -7.4   1.0667 -1.5964 -7.2 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.0667 -1.5964 -7.2   1.2 -1.796 -7.4   1.5274 -1.5274 -7.4   1.3576 -1.3576 -7.2 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.3576 -1.3576 -7.2   1.5274 -1.5274 -7.4   1.796 -1.2 -7.4   1.5964 -1.0667 -7.2 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5964 -1.0667 -7.2   1.796 -1.2 -7.4   1.9956 -0.8266 -7.4   1.7738 -0.7348 -7.2 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.7738 -0.7348 -7.2   1.9956 -0.8266 -7.4   2.1185 -0.4214 -7.4   1.8831 -0.3746 -7.2 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.8831 -0.3746 -7.2   2.1185 -0.4214 -7.4   2.16 0 -7.4   1.92 0 -7.2 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  QUAD eng_hazard 2.16 0 -7.4   2.16 0 -7.85   2.1185 0.4214 -7.85   2.1185 0.4214 -7.4 UV 0 0 0 1 0.0938 1 0.0938 0 LAYER avenger_engines
+  QUAD eng_hazard 2.1185 0.4214 -7.4   2.1185 0.4214 -7.85   1.9956 0.8266 -7.85   1.9956 0.8266 -7.4 UV 0.0938 0 0.0938 1 0.1875 1 0.1875 0 LAYER avenger_engines
+  QUAD eng_hazard 1.9956 0.8266 -7.4   1.9956 0.8266 -7.85   1.796 1.2 -7.85   1.796 1.2 -7.4 UV 0.1875 0 0.1875 1 0.2813 1 0.2813 0 LAYER avenger_engines
+  QUAD eng_hazard 1.796 1.2 -7.4   1.796 1.2 -7.85   1.5274 1.5274 -7.85   1.5274 1.5274 -7.4 UV 0.2813 0 0.2813 1 0.375 1 0.375 0 LAYER avenger_engines
+  QUAD eng_hazard 1.5274 1.5274 -7.4   1.5274 1.5274 -7.85   1.2 1.796 -7.85   1.2 1.796 -7.4 UV 0.375 0 0.375 1 0.4688 1 0.4688 0 LAYER avenger_engines
+  QUAD eng_hazard 1.2 1.796 -7.4   1.2 1.796 -7.85   0.8266 1.9956 -7.85   0.8266 1.9956 -7.4 UV 0.4688 0 0.4688 1 0.5625 1 0.5625 0 LAYER avenger_engines
+  QUAD eng_hazard 0.8266 1.9956 -7.4   0.8266 1.9956 -7.85   0.4214 2.1185 -7.85   0.4214 2.1185 -7.4 UV 0.5625 0 0.5625 1 0.6563 1 0.6563 0 LAYER avenger_engines
+  QUAD eng_hazard 0.4214 2.1185 -7.4   0.4214 2.1185 -7.85   0 2.16 -7.85   0 2.16 -7.4 UV 0.6563 0 0.6563 1 0.75 1 0.75 0 LAYER avenger_engines
+  QUAD eng_hazard 0 2.16 -7.4   0 2.16 -7.85   -0.4214 2.1185 -7.85   -0.4214 2.1185 -7.4 UV 0.75 0 0.75 1 0.8438 1 0.8438 0 LAYER avenger_engines
+  QUAD eng_hazard -0.4214 2.1185 -7.4   -0.4214 2.1185 -7.85   -0.8266 1.9956 -7.85   -0.8266 1.9956 -7.4 UV 0.8438 0 0.8438 1 0.9375 1 0.9375 0 LAYER avenger_engines
+  QUAD eng_hazard -0.8266 1.9956 -7.4   -0.8266 1.9956 -7.85   -1.2 1.796 -7.85   -1.2 1.796 -7.4 UV 0.9375 0 0.9375 1 1.0313 1 1.0313 0 LAYER avenger_engines
+  QUAD eng_hazard -1.2 1.796 -7.4   -1.2 1.796 -7.85   -1.5274 1.5274 -7.85   -1.5274 1.5274 -7.4 UV 1.0313 0 1.0313 1 1.125 1 1.125 0 LAYER avenger_engines
+  QUAD eng_hazard -1.5274 1.5274 -7.4   -1.5274 1.5274 -7.85   -1.796 1.2 -7.85   -1.796 1.2 -7.4 UV 1.125 0 1.125 1 1.2188 1 1.2188 0 LAYER avenger_engines
+  QUAD eng_hazard -1.796 1.2 -7.4   -1.796 1.2 -7.85   -1.9956 0.8266 -7.85   -1.9956 0.8266 -7.4 UV 1.2188 0 1.2188 1 1.3125 1 1.3125 0 LAYER avenger_engines
+  QUAD eng_hazard -1.9956 0.8266 -7.4   -1.9956 0.8266 -7.85   -2.1185 0.4214 -7.85   -2.1185 0.4214 -7.4 UV 1.3125 0 1.3125 1 1.4063 1 1.4063 0 LAYER avenger_engines
+  QUAD eng_hazard -2.1185 0.4214 -7.4   -2.1185 0.4214 -7.85   -2.16 0 -7.85   -2.16 0 -7.4 UV 1.4063 0 1.4063 1 1.5 1 1.5 0 LAYER avenger_engines
+  QUAD eng_hazard -2.16 0 -7.4   -2.16 0 -7.85   -2.1185 -0.4214 -7.85   -2.1185 -0.4214 -7.4 UV 1.5 0 1.5 1 1.5938 1 1.5938 0 LAYER avenger_engines
+  QUAD eng_hazard -2.1185 -0.4214 -7.4   -2.1185 -0.4214 -7.85   -1.9956 -0.8266 -7.85   -1.9956 -0.8266 -7.4 UV 1.5938 0 1.5938 1 1.6875 1 1.6875 0 LAYER avenger_engines
+  QUAD eng_hazard -1.9956 -0.8266 -7.4   -1.9956 -0.8266 -7.85   -1.796 -1.2 -7.85   -1.796 -1.2 -7.4 UV 1.6875 0 1.6875 1 1.7813 1 1.7813 0 LAYER avenger_engines
+  QUAD eng_hazard -1.796 -1.2 -7.4   -1.796 -1.2 -7.85   -1.5274 -1.5274 -7.85   -1.5274 -1.5274 -7.4 UV 1.7813 0 1.7813 1 1.875 1 1.875 0 LAYER avenger_engines
+  QUAD eng_hazard -1.5274 -1.5274 -7.4   -1.5274 -1.5274 -7.85   -1.2 -1.796 -7.85   -1.2 -1.796 -7.4 UV 1.875 0 1.875 1 1.9688 1 1.9688 0 LAYER avenger_engines
+  QUAD eng_hazard -1.2 -1.796 -7.4   -1.2 -1.796 -7.85   -0.8266 -1.9956 -7.85   -0.8266 -1.9956 -7.4 UV 1.9688 0 1.9688 1 2.0625 1 2.0625 0 LAYER avenger_engines
+  QUAD eng_hazard -0.8266 -1.9956 -7.4   -0.8266 -1.9956 -7.85   -0.4214 -2.1185 -7.85   -0.4214 -2.1185 -7.4 UV 2.0625 0 2.0625 1 2.1563 1 2.1563 0 LAYER avenger_engines
+  QUAD eng_hazard -0.4214 -2.1185 -7.4   -0.4214 -2.1185 -7.85   0 -2.16 -7.85   0 -2.16 -7.4 UV 2.1563 0 2.1563 1 2.25 1 2.25 0 LAYER avenger_engines
+  QUAD eng_hazard 0 -2.16 -7.4   0 -2.16 -7.85   0.4214 -2.1185 -7.85   0.4214 -2.1185 -7.4 UV 2.25 0 2.25 1 2.3438 1 2.3438 0 LAYER avenger_engines
+  QUAD eng_hazard 0.4214 -2.1185 -7.4   0.4214 -2.1185 -7.85   0.8266 -1.9956 -7.85   0.8266 -1.9956 -7.4 UV 2.3438 0 2.3438 1 2.4375 1 2.4375 0 LAYER avenger_engines
+  QUAD eng_hazard 0.8266 -1.9956 -7.4   0.8266 -1.9956 -7.85   1.2 -1.796 -7.85   1.2 -1.796 -7.4 UV 2.4375 0 2.4375 1 2.5313 1 2.5313 0 LAYER avenger_engines
+  QUAD eng_hazard 1.2 -1.796 -7.4   1.2 -1.796 -7.85   1.5274 -1.5274 -7.85   1.5274 -1.5274 -7.4 UV 2.5313 0 2.5313 1 2.625 1 2.625 0 LAYER avenger_engines
+  QUAD eng_hazard 1.5274 -1.5274 -7.4   1.5274 -1.5274 -7.85   1.796 -1.2 -7.85   1.796 -1.2 -7.4 UV 2.625 0 2.625 1 2.7188 1 2.7188 0 LAYER avenger_engines
+  QUAD eng_hazard 1.796 -1.2 -7.4   1.796 -1.2 -7.85   1.9956 -0.8266 -7.85   1.9956 -0.8266 -7.4 UV 2.7188 0 2.7188 1 2.8125 1 2.8125 0 LAYER avenger_engines
+  QUAD eng_hazard 1.9956 -0.8266 -7.4   1.9956 -0.8266 -7.85   2.1185 -0.4214 -7.85   2.1185 -0.4214 -7.4 UV 2.8125 0 2.8125 1 2.9063 1 2.9063 0 LAYER avenger_engines
+  QUAD eng_hazard 2.1185 -0.4214 -7.4   2.1185 -0.4214 -7.85   2.16 0 -7.85   2.16 0 -7.4 UV 2.9063 0 2.9063 1 3 1 3 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.16 0 -7.85   1.94 0 -8.05   1.9027 0.3785 -8.05   2.1185 0.4214 -7.85 UV 0 0 0 0.2 0.0625 0.2 0.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.1185 0.4214 -7.85   1.9027 0.3785 -8.05   1.7923 0.7424 -8.05   1.9956 0.8266 -7.85 UV 0.0625 0 0.0625 0.2 0.125 0.2 0.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.9956 0.8266 -7.85   1.7923 0.7424 -8.05   1.6131 1.0778 -8.05   1.796 1.2 -7.85 UV 0.125 0 0.125 0.2 0.1875 0.2 0.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.796 1.2 -7.85   1.6131 1.0778 -8.05   1.3718 1.3718 -8.05   1.5274 1.5274 -7.85 UV 0.1875 0 0.1875 0.2 0.25 0.2 0.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5274 1.5274 -7.85   1.3718 1.3718 -8.05   1.0778 1.6131 -8.05   1.2 1.796 -7.85 UV 0.25 0 0.25 0.2 0.3125 0.2 0.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.2 1.796 -7.85   1.0778 1.6131 -8.05   0.7424 1.7923 -8.05   0.8266 1.9956 -7.85 UV 0.3125 0 0.3125 0.2 0.375 0.2 0.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.8266 1.9956 -7.85   0.7424 1.7923 -8.05   0.3785 1.9027 -8.05   0.4214 2.1185 -7.85 UV 0.375 0 0.375 0.2 0.4375 0.2 0.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.4214 2.1185 -7.85   0.3785 1.9027 -8.05   0 1.94 -8.05   0 2.16 -7.85 UV 0.4375 0 0.4375 0.2 0.5 0.2 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 2.16 -7.85   0 1.94 -8.05   -0.3785 1.9027 -8.05   -0.4214 2.1185 -7.85 UV 0.5 0 0.5 0.2 0.5625 0.2 0.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.4214 2.1185 -7.85   -0.3785 1.9027 -8.05   -0.7424 1.7923 -8.05   -0.8266 1.9956 -7.85 UV 0.5625 0 0.5625 0.2 0.625 0.2 0.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.8266 1.9956 -7.85   -0.7424 1.7923 -8.05   -1.0778 1.6131 -8.05   -1.2 1.796 -7.85 UV 0.625 0 0.625 0.2 0.6875 0.2 0.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.2 1.796 -7.85   -1.0778 1.6131 -8.05   -1.3718 1.3718 -8.05   -1.5274 1.5274 -7.85 UV 0.6875 0 0.6875 0.2 0.75 0.2 0.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5274 1.5274 -7.85   -1.3718 1.3718 -8.05   -1.6131 1.0778 -8.05   -1.796 1.2 -7.85 UV 0.75 0 0.75 0.2 0.8125 0.2 0.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.796 1.2 -7.85   -1.6131 1.0778 -8.05   -1.7923 0.7424 -8.05   -1.9956 0.8266 -7.85 UV 0.8125 0 0.8125 0.2 0.875 0.2 0.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.9956 0.8266 -7.85   -1.7923 0.7424 -8.05   -1.9027 0.3785 -8.05   -2.1185 0.4214 -7.85 UV 0.875 0 0.875 0.2 0.9375 0.2 0.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.1185 0.4214 -7.85   -1.9027 0.3785 -8.05   -1.94 0 -8.05   -2.16 0 -7.85 UV 0.9375 0 0.9375 0.2 1 0.2 1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.16 0 -7.85   -1.94 0 -8.05   -1.9027 -0.3785 -8.05   -2.1185 -0.4214 -7.85 UV 1 0 1 0.2 1.0625 0.2 1.0625 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.1185 -0.4214 -7.85   -1.9027 -0.3785 -8.05   -1.7923 -0.7424 -8.05   -1.9956 -0.8266 -7.85 UV 1.0625 0 1.0625 0.2 1.125 0.2 1.125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.9956 -0.8266 -7.85   -1.7923 -0.7424 -8.05   -1.6131 -1.0778 -8.05   -1.796 -1.2 -7.85 UV 1.125 0 1.125 0.2 1.1875 0.2 1.1875 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.796 -1.2 -7.85   -1.6131 -1.0778 -8.05   -1.3718 -1.3718 -8.05   -1.5274 -1.5274 -7.85 UV 1.1875 0 1.1875 0.2 1.25 0.2 1.25 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5274 -1.5274 -7.85   -1.3718 -1.3718 -8.05   -1.0778 -1.6131 -8.05   -1.2 -1.796 -7.85 UV 1.25 0 1.25 0.2 1.3125 0.2 1.3125 0 LAYER avenger_engines
+  QUAD eng_gunmetal -1.2 -1.796 -7.85   -1.0778 -1.6131 -8.05   -0.7424 -1.7923 -8.05   -0.8266 -1.9956 -7.85 UV 1.3125 0 1.3125 0.2 1.375 0.2 1.375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.8266 -1.9956 -7.85   -0.7424 -1.7923 -8.05   -0.3785 -1.9027 -8.05   -0.4214 -2.1185 -7.85 UV 1.375 0 1.375 0.2 1.4375 0.2 1.4375 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.4214 -2.1185 -7.85   -0.3785 -1.9027 -8.05   0 -1.94 -8.05   0 -2.16 -7.85 UV 1.4375 0 1.4375 0.2 1.5 0.2 1.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -2.16 -7.85   0 -1.94 -8.05   0.3785 -1.9027 -8.05   0.4214 -2.1185 -7.85 UV 1.5 0 1.5 0.2 1.5625 0.2 1.5625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.4214 -2.1185 -7.85   0.3785 -1.9027 -8.05   0.7424 -1.7923 -8.05   0.8266 -1.9956 -7.85 UV 1.5625 0 1.5625 0.2 1.625 0.2 1.625 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.8266 -1.9956 -7.85   0.7424 -1.7923 -8.05   1.0778 -1.6131 -8.05   1.2 -1.796 -7.85 UV 1.625 0 1.625 0.2 1.6875 0.2 1.6875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.2 -1.796 -7.85   1.0778 -1.6131 -8.05   1.3718 -1.3718 -8.05   1.5274 -1.5274 -7.85 UV 1.6875 0 1.6875 0.2 1.75 0.2 1.75 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5274 -1.5274 -7.85   1.3718 -1.3718 -8.05   1.6131 -1.0778 -8.05   1.796 -1.2 -7.85 UV 1.75 0 1.75 0.2 1.8125 0.2 1.8125 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.796 -1.2 -7.85   1.6131 -1.0778 -8.05   1.7923 -0.7424 -8.05   1.9956 -0.8266 -7.85 UV 1.8125 0 1.8125 0.2 1.875 0.2 1.875 0 LAYER avenger_engines
+  QUAD eng_gunmetal 1.9956 -0.8266 -7.85   1.7923 -0.7424 -8.05   1.9027 -0.3785 -8.05   2.1185 -0.4214 -7.85 UV 1.875 0 1.875 0.2 1.9375 0.2 1.9375 0 LAYER avenger_engines
+  QUAD eng_gunmetal 2.1185 -0.4214 -7.85   1.9027 -0.3785 -8.05   1.94 0 -8.05   2.16 0 -7.85 UV 1.9375 0 1.9375 0.2 2 0.2 2 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.245 0.9299 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 112.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.9299 2.245 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 157.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.9299 2.245 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 -157.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.245 0.9299 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 -112.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.245 -0.9299 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 -67.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.9299 -2.245 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 -22.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.9299 -2.245 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 22.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.245 -0.9299 -2.9 SIZE 0.26 0.22 8.4481 ROT -173.8845 0 67.5 LAYER avenger_engines
+  CYL eng_gunmetal POS 2.1552 0 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -90 -3.7113 180 LAYER avenger_engines
+  CYL eng_chrome POS 2.0352 0 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -90 -3.7113 180 LAYER avenger_engines
+  BOX eng_armor_sage POS 2.22 0 -7.35 SIZE 0.3 0.3 0.36 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.98 0 -11.05 SIZE 0.26 0.26 0.3 LAYER avenger_engines
+  CYL eng_gunmetal POS 1.524 1.524 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -92.6234 -2.6261 180 LAYER avenger_engines
+  CYL eng_chrome POS 1.4391 1.4391 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -92.6234 -2.6261 180 LAYER avenger_engines
+  BOX eng_armor_sage POS 1.5698 1.5698 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 45 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.4001 1.4001 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 45 LAYER avenger_engines
+  CYL eng_gunmetal POS 0 2.1552 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -93.7113 0 180 LAYER avenger_engines
+  CYL eng_chrome POS 0 2.0352 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -93.7113 0 180 LAYER avenger_engines
+  BOX eng_armor_sage POS 0 2.22 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 90 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 1.98 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 90 LAYER avenger_engines
+  CYL eng_gunmetal POS -1.524 1.524 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -92.6234 2.6261 180 LAYER avenger_engines
+  CYL eng_chrome POS -1.4391 1.4391 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -92.6234 2.6261 180 LAYER avenger_engines
+  BOX eng_armor_sage POS -1.5698 1.5698 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 135 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.4001 1.4001 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 135 LAYER avenger_engines
+  CYL eng_gunmetal POS -2.1552 0 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -90 3.7113 180 LAYER avenger_engines
+  CYL eng_chrome POS -2.0352 0 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -90 3.7113 180 LAYER avenger_engines
+  BOX eng_armor_sage POS -2.22 0 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 180 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.98 0 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 180 LAYER avenger_engines
+  CYL eng_gunmetal POS -1.524 -1.524 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -87.3766 2.6261 180 LAYER avenger_engines
+  CYL eng_chrome POS -1.4391 -1.4391 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -87.3766 2.6261 180 LAYER avenger_engines
+  BOX eng_armor_sage POS -1.5698 -1.5698 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 225 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.4001 -1.4001 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 225 LAYER avenger_engines
+  CYL eng_gunmetal POS 0 -2.1552 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -86.2887 0 180 LAYER avenger_engines
+  CYL eng_chrome POS 0 -2.0352 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -86.2887 0 180 LAYER avenger_engines
+  BOX eng_armor_sage POS 0 -2.22 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 270 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 -1.98 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 270 LAYER avenger_engines
+  CYL eng_gunmetal POS 1.524 -1.524 -8.349 RAD 0.135 LEN 2.0832 SEG 12 ROT -87.3766 -2.6261 180 LAYER avenger_engines
+  CYL eng_chrome POS 1.4391 -1.4391 -10.199 RAD 0.08 LEN 1.7536 SEG 12 ROT -87.3766 -2.6261 180 LAYER avenger_engines
+  BOX eng_armor_sage POS 1.5698 -1.5698 -7.35 SIZE 0.3 0.3 0.36 ROT 0 0 315 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.4001 -1.4001 -11.05 SIZE 0.26 0.26 0.3 ROT 0 0 315 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.95 0 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 90 LAYER avenger_engines
+  BOX eng_armor_olive POS 1.9235 0 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 90 LAYER avenger_engines
+  BOX eng_scorched POS 1.7369 0.7194 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 112.5 LAYER avenger_engines
+  BOX eng_armor_olive POS 1.7124 0.7093 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 112.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.3789 1.3789 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 135 LAYER avenger_engines
+  BOX eng_armor_olive POS 1.3601 1.3601 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 135 LAYER avenger_engines
+  BOX eng_scorched POS 0.7194 1.7369 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 157.5 LAYER avenger_engines
+  BOX eng_armor_olive POS 0.7093 1.7124 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 157.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 1.95 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 180 LAYER avenger_engines
+  BOX eng_armor_olive POS 0 1.9235 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 180 LAYER avenger_engines
+  BOX eng_scorched POS -0.7194 1.7369 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -157.5 LAYER avenger_engines
+  BOX eng_armor_olive POS -0.7093 1.7124 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -157.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.3789 1.3789 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -135 LAYER avenger_engines
+  BOX eng_armor_olive POS -1.3601 1.3601 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -135 LAYER avenger_engines
+  BOX eng_scorched POS -1.7369 0.7194 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -112.5 LAYER avenger_engines
+  BOX eng_armor_olive POS -1.7124 0.7093 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -112.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.95 0 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -90 LAYER avenger_engines
+  BOX eng_armor_olive POS -1.9235 0 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -90 LAYER avenger_engines
+  BOX eng_scorched POS -1.7369 -0.7194 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -67.5 LAYER avenger_engines
+  BOX eng_armor_olive POS -1.7124 -0.7093 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -67.5 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.3789 -1.3789 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -45 LAYER avenger_engines
+  BOX eng_armor_olive POS -1.3601 -1.3601 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -45 LAYER avenger_engines
+  BOX eng_scorched POS -0.7194 -1.7369 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 -22.5 LAYER avenger_engines
+  BOX eng_armor_olive POS -0.7093 -1.7124 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 -22.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 -1.95 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 0 LAYER avenger_engines
+  BOX eng_armor_olive POS 0 -1.9235 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 0 LAYER avenger_engines
+  BOX eng_scorched POS 0.7194 -1.7369 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 22.5 LAYER avenger_engines
+  BOX eng_armor_olive POS 0.7093 -1.7124 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 22.5 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.3789 -1.3789 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 45 LAYER avenger_engines
+  BOX eng_armor_olive POS 1.3601 -1.3601 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 45 LAYER avenger_engines
+  BOX eng_scorched POS 1.7369 -0.7194 -10.05 SIZE 0.78 0.13 4.2039 ROT -177.546 0 67.5 LAYER avenger_engines
+  BOX eng_armor_olive POS 1.7124 -0.7093 -11.835 SIZE 0.62 0.11 0.6306 ROT -177.546 0 67.5 LAYER avenger_engines
+  QUAD eng_scorched 1.88 0 -12.15   1.66 0 -12.15   1.6281 0.3238 -12.15   1.8439 0.3668 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.8439 0.3668 -12.15   1.6281 0.3238 -12.15   1.5336 0.6353 -12.15   1.7369 0.7194 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.7369 0.7194 -12.15   1.5336 0.6353 -12.15   1.3802 0.9222 -12.15   1.5632 1.0445 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.5632 1.0445 -12.15   1.3802 0.9222 -12.15   1.1738 1.1738 -12.15   1.3294 1.3294 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.3294 1.3294 -12.15   1.1738 1.1738 -12.15   0.9222 1.3802 -12.15   1.0445 1.5632 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.0445 1.5632 -12.15   0.9222 1.3802 -12.15   0.6353 1.5336 -12.15   0.7194 1.7369 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0.7194 1.7369 -12.15   0.6353 1.5336 -12.15   0.3238 1.6281 -12.15   0.3668 1.8439 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0.3668 1.8439 -12.15   0.3238 1.6281 -12.15   0 1.66 -12.15   0 1.88 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0 1.88 -12.15   0 1.66 -12.15   -0.3238 1.6281 -12.15   -0.3668 1.8439 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -0.3668 1.8439 -12.15   -0.3238 1.6281 -12.15   -0.6353 1.5336 -12.15   -0.7194 1.7369 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -0.7194 1.7369 -12.15   -0.6353 1.5336 -12.15   -0.9222 1.3802 -12.15   -1.0445 1.5632 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.0445 1.5632 -12.15   -0.9222 1.3802 -12.15   -1.1738 1.1738 -12.15   -1.3294 1.3294 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.3294 1.3294 -12.15   -1.1738 1.1738 -12.15   -1.3802 0.9222 -12.15   -1.5632 1.0445 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.5632 1.0445 -12.15   -1.3802 0.9222 -12.15   -1.5336 0.6353 -12.15   -1.7369 0.7194 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.7369 0.7194 -12.15   -1.5336 0.6353 -12.15   -1.6281 0.3238 -12.15   -1.8439 0.3668 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.8439 0.3668 -12.15   -1.6281 0.3238 -12.15   -1.66 0 -12.15   -1.88 0 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.88 0 -12.15   -1.66 0 -12.15   -1.6281 -0.3238 -12.15   -1.8439 -0.3668 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.8439 -0.3668 -12.15   -1.6281 -0.3238 -12.15   -1.5336 -0.6353 -12.15   -1.7369 -0.7194 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.7369 -0.7194 -12.15   -1.5336 -0.6353 -12.15   -1.3802 -0.9222 -12.15   -1.5632 -1.0445 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.5632 -1.0445 -12.15   -1.3802 -0.9222 -12.15   -1.1738 -1.1738 -12.15   -1.3294 -1.3294 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.3294 -1.3294 -12.15   -1.1738 -1.1738 -12.15   -0.9222 -1.3802 -12.15   -1.0445 -1.5632 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -1.0445 -1.5632 -12.15   -0.9222 -1.3802 -12.15   -0.6353 -1.5336 -12.15   -0.7194 -1.7369 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -0.7194 -1.7369 -12.15   -0.6353 -1.5336 -12.15   -0.3238 -1.6281 -12.15   -0.3668 -1.8439 -12.15 LAYER avenger_engines
+  QUAD eng_scorched -0.3668 -1.8439 -12.15   -0.3238 -1.6281 -12.15   0 -1.66 -12.15   0 -1.88 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0 -1.88 -12.15   0 -1.66 -12.15   0.3238 -1.6281 -12.15   0.3668 -1.8439 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0.3668 -1.8439 -12.15   0.3238 -1.6281 -12.15   0.6353 -1.5336 -12.15   0.7194 -1.7369 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 0.7194 -1.7369 -12.15   0.6353 -1.5336 -12.15   0.9222 -1.3802 -12.15   1.0445 -1.5632 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.0445 -1.5632 -12.15   0.9222 -1.3802 -12.15   1.1738 -1.1738 -12.15   1.3294 -1.3294 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.3294 -1.3294 -12.15   1.1738 -1.1738 -12.15   1.3802 -0.9222 -12.15   1.5632 -1.0445 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.5632 -1.0445 -12.15   1.3802 -0.9222 -12.15   1.5336 -0.6353 -12.15   1.7369 -0.7194 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.7369 -0.7194 -12.15   1.5336 -0.6353 -12.15   1.6281 -0.3238 -12.15   1.8439 -0.3668 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.8439 -0.3668 -12.15   1.6281 -0.3238 -12.15   1.66 0 -12.15   1.88 0 -12.15 LAYER avenger_engines
+  QUAD eng_scorched 1.66 0 -12.15   1.6281 0.3238 -12.15   1.4123 0.2809 -9.1   1.44 0 -9.1 UV 0 0 0.0625 0 0.0625 1 0 1 LAYER avenger_engines
+  QUAD eng_scorched 1.6281 0.3238 -12.15   1.5336 0.6353 -12.15   1.3304 0.5511 -9.1   1.4123 0.2809 -9.1 UV 0.0625 0 0.125 0 0.125 1 0.0625 1 LAYER avenger_engines
+  QUAD eng_scorched 1.5336 0.6353 -12.15   1.3802 0.9222 -12.15   1.1973 0.8 -9.1   1.3304 0.5511 -9.1 UV 0.125 0 0.1875 0 0.1875 1 0.125 1 LAYER avenger_engines
+  QUAD eng_scorched 1.3802 0.9222 -12.15   1.1738 1.1738 -12.15   1.0182 1.0182 -9.1   1.1973 0.8 -9.1 UV 0.1875 0 0.25 0 0.25 1 0.1875 1 LAYER avenger_engines
+  QUAD eng_scorched 1.1738 1.1738 -12.15   0.9222 1.3802 -12.15   0.8 1.1973 -9.1   1.0182 1.0182 -9.1 UV 0.25 0 0.3125 0 0.3125 1 0.25 1 LAYER avenger_engines
+  QUAD eng_scorched 0.9222 1.3802 -12.15   0.6353 1.5336 -12.15   0.5511 1.3304 -9.1   0.8 1.1973 -9.1 UV 0.3125 0 0.375 0 0.375 1 0.3125 1 LAYER avenger_engines
+  QUAD eng_scorched 0.6353 1.5336 -12.15   0.3238 1.6281 -12.15   0.2809 1.4123 -9.1   0.5511 1.3304 -9.1 UV 0.375 0 0.4375 0 0.4375 1 0.375 1 LAYER avenger_engines
+  QUAD eng_scorched 0.3238 1.6281 -12.15   0 1.66 -12.15   0 1.44 -9.1   0.2809 1.4123 -9.1 UV 0.4375 0 0.5 0 0.5 1 0.4375 1 LAYER avenger_engines
+  QUAD eng_scorched 0 1.66 -12.15   -0.3238 1.6281 -12.15   -0.2809 1.4123 -9.1   0 1.44 -9.1 UV 0.5 0 0.5625 0 0.5625 1 0.5 1 LAYER avenger_engines
+  QUAD eng_scorched -0.3238 1.6281 -12.15   -0.6353 1.5336 -12.15   -0.5511 1.3304 -9.1   -0.2809 1.4123 -9.1 UV 0.5625 0 0.625 0 0.625 1 0.5625 1 LAYER avenger_engines
+  QUAD eng_scorched -0.6353 1.5336 -12.15   -0.9222 1.3802 -12.15   -0.8 1.1973 -9.1   -0.5511 1.3304 -9.1 UV 0.625 0 0.6875 0 0.6875 1 0.625 1 LAYER avenger_engines
+  QUAD eng_scorched -0.9222 1.3802 -12.15   -1.1738 1.1738 -12.15   -1.0182 1.0182 -9.1   -0.8 1.1973 -9.1 UV 0.6875 0 0.75 0 0.75 1 0.6875 1 LAYER avenger_engines
+  QUAD eng_scorched -1.1738 1.1738 -12.15   -1.3802 0.9222 -12.15   -1.1973 0.8 -9.1   -1.0182 1.0182 -9.1 UV 0.75 0 0.8125 0 0.8125 1 0.75 1 LAYER avenger_engines
+  QUAD eng_scorched -1.3802 0.9222 -12.15   -1.5336 0.6353 -12.15   -1.3304 0.5511 -9.1   -1.1973 0.8 -9.1 UV 0.8125 0 0.875 0 0.875 1 0.8125 1 LAYER avenger_engines
+  QUAD eng_scorched -1.5336 0.6353 -12.15   -1.6281 0.3238 -12.15   -1.4123 0.2809 -9.1   -1.3304 0.5511 -9.1 UV 0.875 0 0.9375 0 0.9375 1 0.875 1 LAYER avenger_engines
+  QUAD eng_scorched -1.6281 0.3238 -12.15   -1.66 0 -12.15   -1.44 0 -9.1   -1.4123 0.2809 -9.1 UV 0.9375 0 1 0 1 1 0.9375 1 LAYER avenger_engines
+  QUAD eng_scorched -1.66 0 -12.15   -1.6281 -0.3238 -12.15   -1.4123 -0.2809 -9.1   -1.44 0 -9.1 UV 1 0 1.0625 0 1.0625 1 1 1 LAYER avenger_engines
+  QUAD eng_scorched -1.6281 -0.3238 -12.15   -1.5336 -0.6353 -12.15   -1.3304 -0.5511 -9.1   -1.4123 -0.2809 -9.1 UV 1.0625 0 1.125 0 1.125 1 1.0625 1 LAYER avenger_engines
+  QUAD eng_scorched -1.5336 -0.6353 -12.15   -1.3802 -0.9222 -12.15   -1.1973 -0.8 -9.1   -1.3304 -0.5511 -9.1 UV 1.125 0 1.1875 0 1.1875 1 1.125 1 LAYER avenger_engines
+  QUAD eng_scorched -1.3802 -0.9222 -12.15   -1.1738 -1.1738 -12.15   -1.0182 -1.0182 -9.1   -1.1973 -0.8 -9.1 UV 1.1875 0 1.25 0 1.25 1 1.1875 1 LAYER avenger_engines
+  QUAD eng_scorched -1.1738 -1.1738 -12.15   -0.9222 -1.3802 -12.15   -0.8 -1.1973 -9.1   -1.0182 -1.0182 -9.1 UV 1.25 0 1.3125 0 1.3125 1 1.25 1 LAYER avenger_engines
+  QUAD eng_scorched -0.9222 -1.3802 -12.15   -0.6353 -1.5336 -12.15   -0.5511 -1.3304 -9.1   -0.8 -1.1973 -9.1 UV 1.3125 0 1.375 0 1.375 1 1.3125 1 LAYER avenger_engines
+  QUAD eng_scorched -0.6353 -1.5336 -12.15   -0.3238 -1.6281 -12.15   -0.2809 -1.4123 -9.1   -0.5511 -1.3304 -9.1 UV 1.375 0 1.4375 0 1.4375 1 1.375 1 LAYER avenger_engines
+  QUAD eng_scorched -0.3238 -1.6281 -12.15   0 -1.66 -12.15   0 -1.44 -9.1   -0.2809 -1.4123 -9.1 UV 1.4375 0 1.5 0 1.5 1 1.4375 1 LAYER avenger_engines
+  QUAD eng_scorched 0 -1.66 -12.15   0.3238 -1.6281 -12.15   0.2809 -1.4123 -9.1   0 -1.44 -9.1 UV 1.5 0 1.5625 0 1.5625 1 1.5 1 LAYER avenger_engines
+  QUAD eng_scorched 0.3238 -1.6281 -12.15   0.6353 -1.5336 -12.15   0.5511 -1.3304 -9.1   0.2809 -1.4123 -9.1 UV 1.5625 0 1.625 0 1.625 1 1.5625 1 LAYER avenger_engines
+  QUAD eng_scorched 0.6353 -1.5336 -12.15   0.9222 -1.3802 -12.15   0.8 -1.1973 -9.1   0.5511 -1.3304 -9.1 UV 1.625 0 1.6875 0 1.6875 1 1.625 1 LAYER avenger_engines
+  QUAD eng_scorched 0.9222 -1.3802 -12.15   1.1738 -1.1738 -12.15   1.0182 -1.0182 -9.1   0.8 -1.1973 -9.1 UV 1.6875 0 1.75 0 1.75 1 1.6875 1 LAYER avenger_engines
+  QUAD eng_scorched 1.1738 -1.1738 -12.15   1.3802 -0.9222 -12.15   1.1973 -0.8 -9.1   1.0182 -1.0182 -9.1 UV 1.75 0 1.8125 0 1.8125 1 1.75 1 LAYER avenger_engines
+  QUAD eng_scorched 1.3802 -0.9222 -12.15   1.5336 -0.6353 -12.15   1.3304 -0.5511 -9.1   1.1973 -0.8 -9.1 UV 1.8125 0 1.875 0 1.875 1 1.8125 1 LAYER avenger_engines
+  QUAD eng_scorched 1.5336 -0.6353 -12.15   1.6281 -0.3238 -12.15   1.4123 -0.2809 -9.1   1.3304 -0.5511 -9.1 UV 1.875 0 1.9375 0 1.9375 1 1.875 1 LAYER avenger_engines
+  QUAD eng_scorched 1.6281 -0.3238 -12.15   1.66 0 -12.15   1.44 0 -9.1   1.4123 -0.2809 -9.1 UV 1.9375 0 2 0 2 1 1.9375 1 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.4319 0.2848 -9.12   1.46 0 -9.12 UV 0.5 0.5 0.9904 0.5975 1 0.5 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.3489 0.5587 -9.12   1.4319 0.2848 -9.12 UV 0.5 0.5 0.9619 0.6913 0.9904 0.5975 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.2139 0.8111 -9.12   1.3489 0.5587 -9.12 UV 0.5 0.5 0.9157 0.7778 0.9619 0.6913 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.0324 1.0324 -9.12   1.2139 0.8111 -9.12 UV 0.5 0.5 0.8536 0.8536 0.9157 0.7778 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.8111 1.2139 -9.12   1.0324 1.0324 -9.12 UV 0.5 0.5 0.7778 0.9157 0.8536 0.8536 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.5587 1.3489 -9.12   0.8111 1.2139 -9.12 UV 0.5 0.5 0.6913 0.9619 0.7778 0.9157 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.2848 1.4319 -9.12   0.5587 1.3489 -9.12 UV 0.5 0.5 0.5975 0.9904 0.6913 0.9619 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0 1.46 -9.12   0.2848 1.4319 -9.12 UV 0.5 0.5 0.5 1 0.5975 0.9904 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.2848 1.4319 -9.12   0 1.46 -9.12 UV 0.5 0.5 0.4025 0.9904 0.5 1 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.5587 1.3489 -9.12   -0.2848 1.4319 -9.12 UV 0.5 0.5 0.3087 0.9619 0.4025 0.9904 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.8111 1.2139 -9.12   -0.5587 1.3489 -9.12 UV 0.5 0.5 0.2222 0.9157 0.3087 0.9619 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.0324 1.0324 -9.12   -0.8111 1.2139 -9.12 UV 0.5 0.5 0.1464 0.8536 0.2222 0.9157 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.2139 0.8111 -9.12   -1.0324 1.0324 -9.12 UV 0.5 0.5 0.0843 0.7778 0.1464 0.8536 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.3489 0.5587 -9.12   -1.2139 0.8111 -9.12 UV 0.5 0.5 0.0381 0.6913 0.0843 0.7778 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.4319 0.2848 -9.12   -1.3489 0.5587 -9.12 UV 0.5 0.5 0.0096 0.5975 0.0381 0.6913 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.46 0 -9.12   -1.4319 0.2848 -9.12 UV 0.5 0.5 0 0.5 0.0096 0.5975 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.4319 -0.2848 -9.12   -1.46 0 -9.12 UV 0.5 0.5 0.0096 0.4025 0 0.5 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.3489 -0.5587 -9.12   -1.4319 -0.2848 -9.12 UV 0.5 0.5 0.0381 0.3087 0.0096 0.4025 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.2139 -0.8111 -9.12   -1.3489 -0.5587 -9.12 UV 0.5 0.5 0.0843 0.2222 0.0381 0.3087 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -1.0324 -1.0324 -9.12   -1.2139 -0.8111 -9.12 UV 0.5 0.5 0.1464 0.1464 0.0843 0.2222 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.8111 -1.2139 -9.12   -1.0324 -1.0324 -9.12 UV 0.5 0.5 0.2222 0.0843 0.1464 0.1464 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.5587 -1.3489 -9.12   -0.8111 -1.2139 -9.12 UV 0.5 0.5 0.3087 0.0381 0.2222 0.0843 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   -0.2848 -1.4319 -9.12   -0.5587 -1.3489 -9.12 UV 0.5 0.5 0.4025 0.0096 0.3087 0.0381 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0 -1.46 -9.12   -0.2848 -1.4319 -9.12 UV 0.5 0.5 0.5 0 0.4025 0.0096 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.2848 -1.4319 -9.12   0 -1.46 -9.12 UV 0.5 0.5 0.5975 0.0096 0.5 0 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.5587 -1.3489 -9.12   0.2848 -1.4319 -9.12 UV 0.5 0.5 0.6913 0.0381 0.5975 0.0096 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   0.8111 -1.2139 -9.12   0.5587 -1.3489 -9.12 UV 0.5 0.5 0.7778 0.0843 0.6913 0.0381 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.0324 -1.0324 -9.12   0.8111 -1.2139 -9.12 UV 0.5 0.5 0.8536 0.1464 0.7778 0.0843 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.2139 -0.8111 -9.12   1.0324 -1.0324 -9.12 UV 0.5 0.5 0.9157 0.2222 0.8536 0.1464 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.3489 -0.5587 -9.12   1.2139 -0.8111 -9.12 UV 0.5 0.5 0.9619 0.3087 0.9157 0.2222 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.4319 -0.2848 -9.12   1.3489 -0.5587 -9.12 UV 0.5 0.5 0.9904 0.4025 0.9619 0.3087 LAYER avenger_engines
+  TRI eng_plasma_tex 0 0 -9.12   1.46 0 -9.12   1.4319 -0.2848 -9.12 UV 0.5 0.5 1 0.5 0.9904 0.4025 LAYER avenger_engines
+  QUAD eng_plasma_core 1.47 0 -9.65   1.4418 0.2868 -9.65   1.4025 0.279 -9.15   1.43 0 -9.15 UV 0 0 0.0313 0 0.0313 1 0 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.4418 0.2868 -9.65   1.3581 0.5625 -9.65   1.3211 0.5472 -9.15   1.4025 0.279 -9.15 UV 0.0313 0 0.0625 0 0.0625 1 0.0313 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.3581 0.5625 -9.65   1.2223 0.8167 -9.65   1.189 0.7945 -9.15   1.3211 0.5472 -9.15 UV 0.0625 0 0.0938 0 0.0938 1 0.0625 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.2223 0.8167 -9.65   1.0394 1.0394 -9.65   1.0112 1.0112 -9.15   1.189 0.7945 -9.15 UV 0.0938 0 0.125 0 0.125 1 0.0938 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.0394 1.0394 -9.65   0.8167 1.2223 -9.65   0.7945 1.189 -9.15   1.0112 1.0112 -9.15 UV 0.125 0 0.1563 0 0.1563 1 0.125 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.8167 1.2223 -9.65   0.5625 1.3581 -9.65   0.5472 1.3211 -9.15   0.7945 1.189 -9.15 UV 0.1563 0 0.1875 0 0.1875 1 0.1563 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.5625 1.3581 -9.65   0.2868 1.4418 -9.65   0.279 1.4025 -9.15   0.5472 1.3211 -9.15 UV 0.1875 0 0.2188 0 0.2188 1 0.1875 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.2868 1.4418 -9.65   0 1.47 -9.65   0 1.43 -9.15   0.279 1.4025 -9.15 UV 0.2188 0 0.25 0 0.25 1 0.2188 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0 1.47 -9.65   -0.2868 1.4418 -9.65   -0.279 1.4025 -9.15   0 1.43 -9.15 UV 0.25 0 0.2813 0 0.2813 1 0.25 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.2868 1.4418 -9.65   -0.5625 1.3581 -9.65   -0.5472 1.3211 -9.15   -0.279 1.4025 -9.15 UV 0.2813 0 0.3125 0 0.3125 1 0.2813 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.5625 1.3581 -9.65   -0.8167 1.2223 -9.65   -0.7945 1.189 -9.15   -0.5472 1.3211 -9.15 UV 0.3125 0 0.3438 0 0.3438 1 0.3125 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.8167 1.2223 -9.65   -1.0394 1.0394 -9.65   -1.0112 1.0112 -9.15   -0.7945 1.189 -9.15 UV 0.3438 0 0.375 0 0.375 1 0.3438 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.0394 1.0394 -9.65   -1.2223 0.8167 -9.65   -1.189 0.7945 -9.15   -1.0112 1.0112 -9.15 UV 0.375 0 0.4063 0 0.4063 1 0.375 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.2223 0.8167 -9.65   -1.3581 0.5625 -9.65   -1.3211 0.5472 -9.15   -1.189 0.7945 -9.15 UV 0.4063 0 0.4375 0 0.4375 1 0.4063 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.3581 0.5625 -9.65   -1.4418 0.2868 -9.65   -1.4025 0.279 -9.15   -1.3211 0.5472 -9.15 UV 0.4375 0 0.4688 0 0.4688 1 0.4375 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.4418 0.2868 -9.65   -1.47 0 -9.65   -1.43 0 -9.15   -1.4025 0.279 -9.15 UV 0.4688 0 0.5 0 0.5 1 0.4688 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.47 0 -9.65   -1.4418 -0.2868 -9.65   -1.4025 -0.279 -9.15   -1.43 0 -9.15 UV 0.5 0 0.5313 0 0.5313 1 0.5 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.4418 -0.2868 -9.65   -1.3581 -0.5625 -9.65   -1.3211 -0.5472 -9.15   -1.4025 -0.279 -9.15 UV 0.5313 0 0.5625 0 0.5625 1 0.5313 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.3581 -0.5625 -9.65   -1.2223 -0.8167 -9.65   -1.189 -0.7945 -9.15   -1.3211 -0.5472 -9.15 UV 0.5625 0 0.5938 0 0.5938 1 0.5625 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.2223 -0.8167 -9.65   -1.0394 -1.0394 -9.65   -1.0112 -1.0112 -9.15   -1.189 -0.7945 -9.15 UV 0.5938 0 0.625 0 0.625 1 0.5938 1 LAYER avenger_engines
+  QUAD eng_plasma_core -1.0394 -1.0394 -9.65   -0.8167 -1.2223 -9.65   -0.7945 -1.189 -9.15   -1.0112 -1.0112 -9.15 UV 0.625 0 0.6563 0 0.6563 1 0.625 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.8167 -1.2223 -9.65   -0.5625 -1.3581 -9.65   -0.5472 -1.3211 -9.15   -0.7945 -1.189 -9.15 UV 0.6563 0 0.6875 0 0.6875 1 0.6563 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.5625 -1.3581 -9.65   -0.2868 -1.4418 -9.65   -0.279 -1.4025 -9.15   -0.5472 -1.3211 -9.15 UV 0.6875 0 0.7188 0 0.7188 1 0.6875 1 LAYER avenger_engines
+  QUAD eng_plasma_core -0.2868 -1.4418 -9.65   0 -1.47 -9.65   0 -1.43 -9.15   -0.279 -1.4025 -9.15 UV 0.7188 0 0.75 0 0.75 1 0.7188 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0 -1.47 -9.65   0.2868 -1.4418 -9.65   0.279 -1.4025 -9.15   0 -1.43 -9.15 UV 0.75 0 0.7813 0 0.7813 1 0.75 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.2868 -1.4418 -9.65   0.5625 -1.3581 -9.65   0.5472 -1.3211 -9.15   0.279 -1.4025 -9.15 UV 0.7813 0 0.8125 0 0.8125 1 0.7813 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.5625 -1.3581 -9.65   0.8167 -1.2223 -9.65   0.7945 -1.189 -9.15   0.5472 -1.3211 -9.15 UV 0.8125 0 0.8438 0 0.8438 1 0.8125 1 LAYER avenger_engines
+  QUAD eng_plasma_core 0.8167 -1.2223 -9.65   1.0394 -1.0394 -9.65   1.0112 -1.0112 -9.15   0.7945 -1.189 -9.15 UV 0.8438 0 0.875 0 0.875 1 0.8438 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.0394 -1.0394 -9.65   1.2223 -0.8167 -9.65   1.189 -0.7945 -9.15   1.0112 -1.0112 -9.15 UV 0.875 0 0.9063 0 0.9063 1 0.875 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.2223 -0.8167 -9.65   1.3581 -0.5625 -9.65   1.3211 -0.5472 -9.15   1.189 -0.7945 -9.15 UV 0.9063 0 0.9375 0 0.9375 1 0.9063 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.3581 -0.5625 -9.65   1.4418 -0.2868 -9.65   1.4025 -0.279 -9.15   1.3211 -0.5472 -9.15 UV 0.9375 0 0.9688 0 0.9688 1 0.9375 1 LAYER avenger_engines
+  QUAD eng_plasma_core 1.4418 -0.2868 -9.65   1.47 0 -9.65   1.43 0 -9.15   1.4025 -0.279 -9.15 UV 0.9688 0 1 0 1 1 0.9688 1 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.94 0 -9.5 SIZE 1.12 0.13 0.52 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.47 0.8141 -9.5 SIZE 1.12 0.13 0.52 ROT 0 0 60 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.47 0.8141 -9.5 SIZE 1.12 0.13 0.52 ROT 0 0 120 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.94 0 -9.5 SIZE 1.12 0.13 0.52 ROT 0 0 180 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.47 -0.8141 -9.5 SIZE 1.12 0.13 0.52 ROT 0 0 240 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.47 -0.8141 -9.5 SIZE 1.12 0.13 0.52 ROT 0 0 300 LAYER avenger_engines
+  QUAD eng_gunmetal 0.5 0 -9.12   0.21 0 -10.85   0.1973 0.0718 -10.85   0.4698 0.171 -9.12 UV 0 0 0 1 0.0556 1 0.0556 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.4698 0.171 -9.12   0.1973 0.0718 -10.85   0.1609 0.135 -10.85   0.383 0.3214 -9.12 UV 0.0556 0 0.0556 1 0.1111 1 0.1111 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.383 0.3214 -9.12   0.1609 0.135 -10.85   0.105 0.1819 -10.85   0.25 0.433 -9.12 UV 0.1111 0 0.1111 1 0.1667 1 0.1667 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.25 0.433 -9.12   0.105 0.1819 -10.85   0.0365 0.2068 -10.85   0.0868 0.4924 -9.12 UV 0.1667 0 0.1667 1 0.2222 1 0.2222 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.0868 0.4924 -9.12   0.0365 0.2068 -10.85   -0.0365 0.2068 -10.85   -0.0868 0.4924 -9.12 UV 0.2222 0 0.2222 1 0.2778 1 0.2778 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.0868 0.4924 -9.12   -0.0365 0.2068 -10.85   -0.105 0.1819 -10.85   -0.25 0.433 -9.12 UV 0.2778 0 0.2778 1 0.3333 1 0.3333 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.25 0.433 -9.12   -0.105 0.1819 -10.85   -0.1609 0.135 -10.85   -0.383 0.3214 -9.12 UV 0.3333 0 0.3333 1 0.3889 1 0.3889 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.383 0.3214 -9.12   -0.1609 0.135 -10.85   -0.1973 0.0718 -10.85   -0.4698 0.171 -9.12 UV 0.3889 0 0.3889 1 0.4444 1 0.4444 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.4698 0.171 -9.12   -0.1973 0.0718 -10.85   -0.21 0 -10.85   -0.5 0 -9.12 UV 0.4444 0 0.4444 1 0.5 1 0.5 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.5 0 -9.12   -0.21 0 -10.85   -0.1973 -0.0718 -10.85   -0.4698 -0.171 -9.12 UV 0.5 0 0.5 1 0.5556 1 0.5556 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.4698 -0.171 -9.12   -0.1973 -0.0718 -10.85   -0.1609 -0.135 -10.85   -0.383 -0.3214 -9.12 UV 0.5556 0 0.5556 1 0.6111 1 0.6111 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.383 -0.3214 -9.12   -0.1609 -0.135 -10.85   -0.105 -0.1819 -10.85   -0.25 -0.433 -9.12 UV 0.6111 0 0.6111 1 0.6667 1 0.6667 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.25 -0.433 -9.12   -0.105 -0.1819 -10.85   -0.0365 -0.2068 -10.85   -0.0868 -0.4924 -9.12 UV 0.6667 0 0.6667 1 0.7222 1 0.7222 0 LAYER avenger_engines
+  QUAD eng_gunmetal -0.0868 -0.4924 -9.12   -0.0365 -0.2068 -10.85   0.0365 -0.2068 -10.85   0.0868 -0.4924 -9.12 UV 0.7222 0 0.7222 1 0.7778 1 0.7778 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.0868 -0.4924 -9.12   0.0365 -0.2068 -10.85   0.105 -0.1819 -10.85   0.25 -0.433 -9.12 UV 0.7778 0 0.7778 1 0.8333 1 0.8333 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.25 -0.433 -9.12   0.105 -0.1819 -10.85   0.1609 -0.135 -10.85   0.383 -0.3214 -9.12 UV 0.8333 0 0.8333 1 0.8889 1 0.8889 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.383 -0.3214 -9.12   0.1609 -0.135 -10.85   0.1973 -0.0718 -10.85   0.4698 -0.171 -9.12 UV 0.8889 0 0.8889 1 0.9444 1 0.9444 0 LAYER avenger_engines
+  QUAD eng_gunmetal 0.4698 -0.171 -9.12   0.1973 -0.0718 -10.85   0.21 0 -10.85   0.5 0 -9.12 UV 0.9444 0 0.9444 1 1 1 1 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.21 0 -10.85   0.04 0 -11.55   0.0376 0.0137 -11.55   0.1973 0.0718 -10.85 UV 0 0 0 1 0.0556 1 0.0556 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.1973 0.0718 -10.85   0.0376 0.0137 -11.55   0.0306 0.0257 -11.55   0.1609 0.135 -10.85 UV 0.0556 0 0.0556 1 0.1111 1 0.1111 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.1609 0.135 -10.85   0.0306 0.0257 -11.55   0.02 0.0346 -11.55   0.105 0.1819 -10.85 UV 0.1111 0 0.1111 1 0.1667 1 0.1667 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.105 0.1819 -10.85   0.02 0.0346 -11.55   0.0069 0.0394 -11.55   0.0365 0.2068 -10.85 UV 0.1667 0 0.1667 1 0.2222 1 0.2222 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.0365 0.2068 -10.85   0.0069 0.0394 -11.55   -0.0069 0.0394 -11.55   -0.0365 0.2068 -10.85 UV 0.2222 0 0.2222 1 0.2778 1 0.2778 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.0365 0.2068 -10.85   -0.0069 0.0394 -11.55   -0.02 0.0346 -11.55   -0.105 0.1819 -10.85 UV 0.2778 0 0.2778 1 0.3333 1 0.3333 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.105 0.1819 -10.85   -0.02 0.0346 -11.55   -0.0306 0.0257 -11.55   -0.1609 0.135 -10.85 UV 0.3333 0 0.3333 1 0.3889 1 0.3889 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.1609 0.135 -10.85   -0.0306 0.0257 -11.55   -0.0376 0.0137 -11.55   -0.1973 0.0718 -10.85 UV 0.3889 0 0.3889 1 0.4444 1 0.4444 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.1973 0.0718 -10.85   -0.0376 0.0137 -11.55   -0.04 0 -11.55   -0.21 0 -10.85 UV 0.4444 0 0.4444 1 0.5 1 0.5 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.21 0 -10.85   -0.04 0 -11.55   -0.0376 -0.0137 -11.55   -0.1973 -0.0718 -10.85 UV 0.5 0 0.5 1 0.5556 1 0.5556 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.1973 -0.0718 -10.85   -0.0376 -0.0137 -11.55   -0.0306 -0.0257 -11.55   -0.1609 -0.135 -10.85 UV 0.5556 0 0.5556 1 0.6111 1 0.6111 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.1609 -0.135 -10.85   -0.0306 -0.0257 -11.55   -0.02 -0.0346 -11.55   -0.105 -0.1819 -10.85 UV 0.6111 0 0.6111 1 0.6667 1 0.6667 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.105 -0.1819 -10.85   -0.02 -0.0346 -11.55   -0.0069 -0.0394 -11.55   -0.0365 -0.2068 -10.85 UV 0.6667 0 0.6667 1 0.7222 1 0.7222 0 LAYER avenger_engines
+  QUAD eng_plasma_core -0.0365 -0.2068 -10.85   -0.0069 -0.0394 -11.55   0.0069 -0.0394 -11.55   0.0365 -0.2068 -10.85 UV 0.7222 0 0.7222 1 0.7778 1 0.7778 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.0365 -0.2068 -10.85   0.0069 -0.0394 -11.55   0.02 -0.0346 -11.55   0.105 -0.1819 -10.85 UV 0.7778 0 0.7778 1 0.8333 1 0.8333 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.105 -0.1819 -10.85   0.02 -0.0346 -11.55   0.0306 -0.0257 -11.55   0.1609 -0.135 -10.85 UV 0.8333 0 0.8333 1 0.8889 1 0.8889 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.1609 -0.135 -10.85   0.0306 -0.0257 -11.55   0.0376 -0.0137 -11.55   0.1973 -0.0718 -10.85 UV 0.8889 0 0.8889 1 0.9444 1 0.9444 0 LAYER avenger_engines
+  QUAD eng_plasma_core 0.1973 -0.0718 -10.85   0.0376 -0.0137 -11.55   0.04 0 -11.55   0.21 0 -10.85 UV 0.9444 0 0.9444 1 1 1 1 0 LAYER avenger_engines
+END SUBMODEL
+
+# --- Reusable Recessed Reactor Exhaust Turbine (replaces 3x red 4150ps1) ---
+BEGIN SUBMODEL avenger_reactor_turbine
+  QUAD eng_gunmetal 2.16 -0.1 0   2.16 0.72 0   2.0864 0.72 0.559   2.0864 -0.1 0.559 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0864 -0.1 0.559   2.0864 0.72 0.559   1.8706 0.72 1.08   1.8706 -0.1 1.08 LAYER avenger_engines
+  QUAD eng_gunmetal 1.8706 -0.1 1.08   1.8706 0.72 1.08   1.5274 0.72 1.5274   1.5274 -0.1 1.5274 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5274 -0.1 1.5274   1.5274 0.72 1.5274   1.08 0.72 1.8706   1.08 -0.1 1.8706 LAYER avenger_engines
+  QUAD eng_gunmetal 1.08 -0.1 1.8706   1.08 0.72 1.8706   0.559 0.72 2.0864   0.559 -0.1 2.0864 LAYER avenger_engines
+  QUAD eng_gunmetal 0.559 -0.1 2.0864   0.559 0.72 2.0864   0 0.72 2.16   0 -0.1 2.16 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -0.1 2.16   0 0.72 2.16   -0.559 0.72 2.0864   -0.559 -0.1 2.0864 LAYER avenger_engines
+  QUAD eng_gunmetal -0.559 -0.1 2.0864   -0.559 0.72 2.0864   -1.08 0.72 1.8706   -1.08 -0.1 1.8706 LAYER avenger_engines
+  QUAD eng_gunmetal -1.08 -0.1 1.8706   -1.08 0.72 1.8706   -1.5274 0.72 1.5274   -1.5274 -0.1 1.5274 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5274 -0.1 1.5274   -1.5274 0.72 1.5274   -1.8706 0.72 1.08   -1.8706 -0.1 1.08 LAYER avenger_engines
+  QUAD eng_gunmetal -1.8706 -0.1 1.08   -1.8706 0.72 1.08   -2.0864 0.72 0.559   -2.0864 -0.1 0.559 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0864 -0.1 0.559   -2.0864 0.72 0.559   -2.16 0.72 0   -2.16 -0.1 0 LAYER avenger_engines
+  QUAD eng_gunmetal -2.16 -0.1 0   -2.16 0.72 0   -2.0864 0.72 -0.559   -2.0864 -0.1 -0.559 LAYER avenger_engines
+  QUAD eng_gunmetal -2.0864 -0.1 -0.559   -2.0864 0.72 -0.559   -1.8706 0.72 -1.08   -1.8706 -0.1 -1.08 LAYER avenger_engines
+  QUAD eng_gunmetal -1.8706 -0.1 -1.08   -1.8706 0.72 -1.08   -1.5274 0.72 -1.5274   -1.5274 -0.1 -1.5274 LAYER avenger_engines
+  QUAD eng_gunmetal -1.5274 -0.1 -1.5274   -1.5274 0.72 -1.5274   -1.08 0.72 -1.8706   -1.08 -0.1 -1.8706 LAYER avenger_engines
+  QUAD eng_gunmetal -1.08 -0.1 -1.8706   -1.08 0.72 -1.8706   -0.559 0.72 -2.0864   -0.559 -0.1 -2.0864 LAYER avenger_engines
+  QUAD eng_gunmetal -0.559 -0.1 -2.0864   -0.559 0.72 -2.0864   0 0.72 -2.16   0 -0.1 -2.16 LAYER avenger_engines
+  QUAD eng_gunmetal 0 -0.1 -2.16   0 0.72 -2.16   0.559 0.72 -2.0864   0.559 -0.1 -2.0864 LAYER avenger_engines
+  QUAD eng_gunmetal 0.559 -0.1 -2.0864   0.559 0.72 -2.0864   1.08 0.72 -1.8706   1.08 -0.1 -1.8706 LAYER avenger_engines
+  QUAD eng_gunmetal 1.08 -0.1 -1.8706   1.08 0.72 -1.8706   1.5274 0.72 -1.5274   1.5274 -0.1 -1.5274 LAYER avenger_engines
+  QUAD eng_gunmetal 1.5274 -0.1 -1.5274   1.5274 0.72 -1.5274   1.8706 0.72 -1.08   1.8706 -0.1 -1.08 LAYER avenger_engines
+  QUAD eng_gunmetal 1.8706 -0.1 -1.08   1.8706 0.72 -1.08   2.0864 0.72 -0.559   2.0864 -0.1 -0.559 LAYER avenger_engines
+  QUAD eng_gunmetal 2.0864 -0.1 -0.559   2.0864 0.72 -0.559   2.16 0.72 0   2.16 -0.1 0 LAYER avenger_engines
+  QUAD eng_scorched 1.72 0.36 0   1.6614 0.36 0.4452   1.6614 0.72 0.4452   1.72 0.72 0 LAYER avenger_engines
+  QUAD eng_scorched 1.6614 0.36 0.4452   1.4896 0.36 0.86   1.4896 0.72 0.86   1.6614 0.72 0.4452 LAYER avenger_engines
+  QUAD eng_scorched 1.4896 0.36 0.86   1.2162 0.36 1.2162   1.2162 0.72 1.2162   1.4896 0.72 0.86 LAYER avenger_engines
+  QUAD eng_scorched 1.2162 0.36 1.2162   0.86 0.36 1.4896   0.86 0.72 1.4896   1.2162 0.72 1.2162 LAYER avenger_engines
+  QUAD eng_scorched 0.86 0.36 1.4896   0.4452 0.36 1.6614   0.4452 0.72 1.6614   0.86 0.72 1.4896 LAYER avenger_engines
+  QUAD eng_scorched 0.4452 0.36 1.6614   0 0.36 1.72   0 0.72 1.72   0.4452 0.72 1.6614 LAYER avenger_engines
+  QUAD eng_scorched 0 0.36 1.72   -0.4452 0.36 1.6614   -0.4452 0.72 1.6614   0 0.72 1.72 LAYER avenger_engines
+  QUAD eng_scorched -0.4452 0.36 1.6614   -0.86 0.36 1.4896   -0.86 0.72 1.4896   -0.4452 0.72 1.6614 LAYER avenger_engines
+  QUAD eng_scorched -0.86 0.36 1.4896   -1.2162 0.36 1.2162   -1.2162 0.72 1.2162   -0.86 0.72 1.4896 LAYER avenger_engines
+  QUAD eng_scorched -1.2162 0.36 1.2162   -1.4896 0.36 0.86   -1.4896 0.72 0.86   -1.2162 0.72 1.2162 LAYER avenger_engines
+  QUAD eng_scorched -1.4896 0.36 0.86   -1.6614 0.36 0.4452   -1.6614 0.72 0.4452   -1.4896 0.72 0.86 LAYER avenger_engines
+  QUAD eng_scorched -1.6614 0.36 0.4452   -1.72 0.36 0   -1.72 0.72 0   -1.6614 0.72 0.4452 LAYER avenger_engines
+  QUAD eng_scorched -1.72 0.36 0   -1.6614 0.36 -0.4452   -1.6614 0.72 -0.4452   -1.72 0.72 0 LAYER avenger_engines
+  QUAD eng_scorched -1.6614 0.36 -0.4452   -1.4896 0.36 -0.86   -1.4896 0.72 -0.86   -1.6614 0.72 -0.4452 LAYER avenger_engines
+  QUAD eng_scorched -1.4896 0.36 -0.86   -1.2162 0.36 -1.2162   -1.2162 0.72 -1.2162   -1.4896 0.72 -0.86 LAYER avenger_engines
+  QUAD eng_scorched -1.2162 0.36 -1.2162   -0.86 0.36 -1.4896   -0.86 0.72 -1.4896   -1.2162 0.72 -1.2162 LAYER avenger_engines
+  QUAD eng_scorched -0.86 0.36 -1.4896   -0.4452 0.36 -1.6614   -0.4452 0.72 -1.6614   -0.86 0.72 -1.4896 LAYER avenger_engines
+  QUAD eng_scorched -0.4452 0.36 -1.6614   0 0.36 -1.72   0 0.72 -1.72   -0.4452 0.72 -1.6614 LAYER avenger_engines
+  QUAD eng_scorched 0 0.36 -1.72   0.4452 0.36 -1.6614   0.4452 0.72 -1.6614   0 0.72 -1.72 LAYER avenger_engines
+  QUAD eng_scorched 0.4452 0.36 -1.6614   0.86 0.36 -1.4896   0.86 0.72 -1.4896   0.4452 0.72 -1.6614 LAYER avenger_engines
+  QUAD eng_scorched 0.86 0.36 -1.4896   1.2162 0.36 -1.2162   1.2162 0.72 -1.2162   0.86 0.72 -1.4896 LAYER avenger_engines
+  QUAD eng_scorched 1.2162 0.36 -1.2162   1.4896 0.36 -0.86   1.4896 0.72 -0.86   1.2162 0.72 -1.2162 LAYER avenger_engines
+  QUAD eng_scorched 1.4896 0.36 -0.86   1.6614 0.36 -0.4452   1.6614 0.72 -0.4452   1.4896 0.72 -0.86 LAYER avenger_engines
+  QUAD eng_scorched 1.6614 0.36 -0.4452   1.72 0.36 0   1.72 0.72 0   1.6614 0.72 -0.4452 LAYER avenger_engines
+  QUAD eng_armor_sage 2.22 0.72 0   1.72 0.72 0   1.6614 0.72 0.4452   2.1444 0.72 0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1444 0.72 0.5746   1.6614 0.72 0.4452   1.4896 0.72 0.86   1.9226 0.72 1.11 LAYER avenger_engines
+  QUAD eng_armor_sage 1.9226 0.72 1.11   1.4896 0.72 0.86   1.2162 0.72 1.2162   1.5698 0.72 1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage 1.5698 0.72 1.5698   1.2162 0.72 1.2162   0.86 0.72 1.4896   1.11 0.72 1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage 1.11 0.72 1.9226   0.86 0.72 1.4896   0.4452 0.72 1.6614   0.5746 0.72 2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5746 0.72 2.1444   0.4452 0.72 1.6614   0 0.72 1.72   0 0.72 2.22 LAYER avenger_engines
+  QUAD eng_armor_sage 0 0.72 2.22   0 0.72 1.72   -0.4452 0.72 1.6614   -0.5746 0.72 2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5746 0.72 2.1444   -0.4452 0.72 1.6614   -0.86 0.72 1.4896   -1.11 0.72 1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage -1.11 0.72 1.9226   -0.86 0.72 1.4896   -1.2162 0.72 1.2162   -1.5698 0.72 1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage -1.5698 0.72 1.5698   -1.2162 0.72 1.2162   -1.4896 0.72 0.86   -1.9226 0.72 1.11 LAYER avenger_engines
+  QUAD eng_armor_sage -1.9226 0.72 1.11   -1.4896 0.72 0.86   -1.6614 0.72 0.4452   -2.1444 0.72 0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1444 0.72 0.5746   -1.6614 0.72 0.4452   -1.72 0.72 0   -2.22 0.72 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.22 0.72 0   -1.72 0.72 0   -1.6614 0.72 -0.4452   -2.1444 0.72 -0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1444 0.72 -0.5746   -1.6614 0.72 -0.4452   -1.4896 0.72 -0.86   -1.9226 0.72 -1.11 LAYER avenger_engines
+  QUAD eng_armor_sage -1.9226 0.72 -1.11   -1.4896 0.72 -0.86   -1.2162 0.72 -1.2162   -1.5698 0.72 -1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage -1.5698 0.72 -1.5698   -1.2162 0.72 -1.2162   -0.86 0.72 -1.4896   -1.11 0.72 -1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage -1.11 0.72 -1.9226   -0.86 0.72 -1.4896   -0.4452 0.72 -1.6614   -0.5746 0.72 -2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5746 0.72 -2.1444   -0.4452 0.72 -1.6614   0 0.72 -1.72   0 0.72 -2.22 LAYER avenger_engines
+  QUAD eng_armor_sage 0 0.72 -2.22   0 0.72 -1.72   0.4452 0.72 -1.6614   0.5746 0.72 -2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5746 0.72 -2.1444   0.4452 0.72 -1.6614   0.86 0.72 -1.4896   1.11 0.72 -1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage 1.11 0.72 -1.9226   0.86 0.72 -1.4896   1.2162 0.72 -1.2162   1.5698 0.72 -1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage 1.5698 0.72 -1.5698   1.2162 0.72 -1.2162   1.4896 0.72 -0.86   1.9226 0.72 -1.11 LAYER avenger_engines
+  QUAD eng_armor_sage 1.9226 0.72 -1.11   1.4896 0.72 -0.86   1.6614 0.72 -0.4452   2.1444 0.72 -0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1444 0.72 -0.5746   1.6614 0.72 -0.4452   1.72 0.72 0   2.22 0.72 0 LAYER avenger_engines
+  QUAD eng_armor_sage 2.22 0.62 0   2.22 0.72 0   2.1444 0.72 0.5746   2.1444 0.62 0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1444 0.62 0.5746   2.1444 0.72 0.5746   1.9226 0.72 1.11   1.9226 0.62 1.11 LAYER avenger_engines
+  QUAD eng_armor_sage 1.9226 0.62 1.11   1.9226 0.72 1.11   1.5698 0.72 1.5698   1.5698 0.62 1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage 1.5698 0.62 1.5698   1.5698 0.72 1.5698   1.11 0.72 1.9226   1.11 0.62 1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage 1.11 0.62 1.9226   1.11 0.72 1.9226   0.5746 0.72 2.1444   0.5746 0.62 2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5746 0.62 2.1444   0.5746 0.72 2.1444   0 0.72 2.22   0 0.62 2.22 LAYER avenger_engines
+  QUAD eng_armor_sage 0 0.62 2.22   0 0.72 2.22   -0.5746 0.72 2.1444   -0.5746 0.62 2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5746 0.62 2.1444   -0.5746 0.72 2.1444   -1.11 0.72 1.9226   -1.11 0.62 1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage -1.11 0.62 1.9226   -1.11 0.72 1.9226   -1.5698 0.72 1.5698   -1.5698 0.62 1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage -1.5698 0.62 1.5698   -1.5698 0.72 1.5698   -1.9226 0.72 1.11   -1.9226 0.62 1.11 LAYER avenger_engines
+  QUAD eng_armor_sage -1.9226 0.62 1.11   -1.9226 0.72 1.11   -2.1444 0.72 0.5746   -2.1444 0.62 0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1444 0.62 0.5746   -2.1444 0.72 0.5746   -2.22 0.72 0   -2.22 0.62 0 LAYER avenger_engines
+  QUAD eng_armor_sage -2.22 0.62 0   -2.22 0.72 0   -2.1444 0.72 -0.5746   -2.1444 0.62 -0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage -2.1444 0.62 -0.5746   -2.1444 0.72 -0.5746   -1.9226 0.72 -1.11   -1.9226 0.62 -1.11 LAYER avenger_engines
+  QUAD eng_armor_sage -1.9226 0.62 -1.11   -1.9226 0.72 -1.11   -1.5698 0.72 -1.5698   -1.5698 0.62 -1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage -1.5698 0.62 -1.5698   -1.5698 0.72 -1.5698   -1.11 0.72 -1.9226   -1.11 0.62 -1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage -1.11 0.62 -1.9226   -1.11 0.72 -1.9226   -0.5746 0.72 -2.1444   -0.5746 0.62 -2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage -0.5746 0.62 -2.1444   -0.5746 0.72 -2.1444   0 0.72 -2.22   0 0.62 -2.22 LAYER avenger_engines
+  QUAD eng_armor_sage 0 0.62 -2.22   0 0.72 -2.22   0.5746 0.72 -2.1444   0.5746 0.62 -2.1444 LAYER avenger_engines
+  QUAD eng_armor_sage 0.5746 0.62 -2.1444   0.5746 0.72 -2.1444   1.11 0.72 -1.9226   1.11 0.62 -1.9226 LAYER avenger_engines
+  QUAD eng_armor_sage 1.11 0.62 -1.9226   1.11 0.72 -1.9226   1.5698 0.72 -1.5698   1.5698 0.62 -1.5698 LAYER avenger_engines
+  QUAD eng_armor_sage 1.5698 0.62 -1.5698   1.5698 0.72 -1.5698   1.9226 0.72 -1.11   1.9226 0.62 -1.11 LAYER avenger_engines
+  QUAD eng_armor_sage 1.9226 0.62 -1.11   1.9226 0.72 -1.11   2.1444 0.72 -0.5746   2.1444 0.62 -0.5746 LAYER avenger_engines
+  QUAD eng_armor_sage 2.1444 0.62 -0.5746   2.1444 0.72 -0.5746   2.22 0.72 0   2.22 0.62 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 2.02 0.74 0 SIZE 0.32 0.14 0.24 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.4284 0.74 1.4284 SIZE 0.32 0.14 0.24 ROT 0 -45 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.74 2.02 SIZE 0.32 0.14 0.24 ROT 0 -90 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.4284 0.74 1.4284 SIZE 0.32 0.14 0.24 ROT 0 -135 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -2.02 0.74 0 SIZE 0.32 0.14 0.24 ROT 0 -180 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.4284 0.74 -1.4284 SIZE 0.32 0.14 0.24 ROT 0 -225 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.74 -2.02 SIZE 0.32 0.14 0.24 ROT 0 -270 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.4284 0.74 -1.4284 SIZE 0.32 0.14 0.24 ROT 0 -315 0 LAYER avenger_engines
+  CYL eng_reactor_hot POS 0 0.32 0 RAD 1.74 LEN 0.22 SEG 24 LAYER avenger_engines
+  CYL eng_gunmetal POS 0 0.56 0 RAD 0.44 LEN 0.36 SEG 14 LAYER avenger_engines
+  CYL eng_chrome POS 0 0.77 0 RAD 0.2 LEN 0.12 SEG 12 LAYER avenger_engines
+  BOX eng_gunmetal POS 1.04 0.56 0 SIZE 1.18 0.08 0.22 ROT 26 0 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.9007 0.56 0.52 SIZE 1.18 0.08 0.22 ROT 26 -30 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.52 0.56 0.9007 SIZE 1.18 0.08 0.22 ROT 26 -60 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.56 1.04 SIZE 1.18 0.08 0.22 ROT 26 -90 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.52 0.56 0.9007 SIZE 1.18 0.08 0.22 ROT 26 -120 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.9007 0.56 0.52 SIZE 1.18 0.08 0.22 ROT 26 -150 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -1.04 0.56 0 SIZE 1.18 0.08 0.22 ROT 26 -180 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.9007 0.56 -0.52 SIZE 1.18 0.08 0.22 ROT 26 -210 0 LAYER avenger_engines
+  BOX eng_gunmetal POS -0.52 0.56 -0.9007 SIZE 1.18 0.08 0.22 ROT 26 -240 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.56 -1.04 SIZE 1.18 0.08 0.22 ROT 26 -270 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.52 0.56 -0.9007 SIZE 1.18 0.08 0.22 ROT 26 -300 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0.9007 0.56 -0.52 SIZE 1.18 0.08 0.22 ROT 26 -330 0 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.76 0 SIZE 3.5 0.1 0.14 LAYER avenger_engines
+  BOX eng_gunmetal POS 0 0.76 0 SIZE 0.14 0.1 3.5 LAYER avenger_engines
+END SUBMODEL
+
+# --- 6x Mass-Produced Industrial Thruster Nacelles (4 Lower + 2 Upper) ---
+REF #avenger_industrial_nacelle POS -9 -2.1 0 LAYER avenger_engines
+REF #avenger_industrial_nacelle POS -3 -2.1 0 LAYER avenger_engines
+REF #avenger_industrial_nacelle POS 3 -2.1 0 LAYER avenger_engines
+REF #avenger_industrial_nacelle POS 9 -2.1 0 LAYER avenger_engines
+REF #avenger_industrial_nacelle POS -3 5.1 0 LAYER avenger_engines
+REF #avenger_industrial_nacelle POS 3 5.1 0 LAYER avenger_engines
+
+# --- 3x Recessed Reactor Heat-Exchange Turbines (Top Center + Outer Lower Flanks) ---
+REF #avenger_reactor_turbine POS 0 8.15 3.6 LAYER avenger_engines
+REF #avenger_reactor_turbine POS -6 1.05 3.6 LAYER avenger_engines
+REF #avenger_reactor_turbine POS 6 1.05 3.6 LAYER avenger_engines
+
+# --- Sloped Trapezoidal Bulkhead Core, Armored Radiator Rails & Industrial Manifolds ---
+BOX eng_armor_sage POS 0 -1.6 9.8 SIZE 21.6 7.2 5.2 LAYER avenger_engines
+BOX eng_armor_sage POS 0 4.8 9.8 SIZE 11.6 6.2 5.2 LAYER avenger_engines
+WEDGE eng_armor_sage POS -8.2 4.6 9.8 SIZE 5.2 5.8 5 ROT 0 -90 0 LAYER avenger_engines
+BOX eng_gunmetal POS -8.25 4.7 9.8 SIZE 0.55 0.45 7.4411 ROT 48.8141 -90 0 LAYER avenger_engines
+BOX eng_radiator POS -8.25 4.7 8.4 SIZE 1.65 0.26 3.7206 ROT 48.8141 -90 0 LAYER avenger_engines
+BOX eng_gunmetal POS -6 0.9 7.1 SIZE 0.7 5.8 0.72 LAYER avenger_engines
+BOX eng_gunmetal POS -10.6 -1.6 7.1 SIZE 0.62 6.4 0.72 LAYER avenger_engines
+WEDGE eng_armor_sage POS 8.2 4.6 9.8 SIZE 5.2 5.8 5 ROT 0 90 0 LAYER avenger_engines
+BOX eng_gunmetal POS 8.25 4.7 9.8 SIZE 0.55 0.45 7.4411 ROT 48.8141 90 0 LAYER avenger_engines
+BOX eng_radiator POS 8.25 4.7 8.4 SIZE 1.65 0.26 3.7206 ROT 48.8141 90 0 LAYER avenger_engines
+BOX eng_gunmetal POS 6 0.9 7.1 SIZE 0.7 5.8 0.72 LAYER avenger_engines
+BOX eng_gunmetal POS 10.6 -1.6 7.1 SIZE 0.62 6.4 0.72 LAYER avenger_engines
+BOX eng_casing_tex POS 0 1.6 3.8 SIZE 3.4 11.2 11.4 LAYER avenger_engines
+BOX eng_radiator POS 0 1.6 -1.95 SIZE 2.8 4.6 0.35 LAYER avenger_engines
+BOX eng_gunmetal POS -6 -1.5 4.4 SIZE 3.2 4.6 9.6 LAYER avenger_engines
+BOX eng_gunmetal POS 6 -1.5 4.4 SIZE 3.2 4.6 9.6 LAYER avenger_engines
+BOX eng_armor_olive POS -3 8.42 2.2 SIZE 2.15 0.88 16.4 LAYER avenger_engines
+WEDGE eng_armor_olive POS -3 8.42 -6.9 SIZE 2.05 0.84 1.8 ROT 0 180 0 LAYER avenger_engines
+BOX eng_radiator POS -3 8.88 2.2 SIZE 1.45 0.14 13.8 LAYER avenger_engines
+BOX eng_gunmetal POS -3 8.05 7.8 SIZE 1.65 0.74 1.2 LAYER avenger_engines
+BOX eng_gunmetal POS -3 8.05 2.2 SIZE 1.65 0.74 1.2 LAYER avenger_engines
+BOX eng_gunmetal POS -3 7.87 -2.8 SIZE 1.65 1.1 1.2 LAYER avenger_engines
+CYL eng_gunmetal POS -3 7.585 -4.7 RAD 0.16 LEN 2.4618 SEG 12 ROT 68.4235 0 0 LAYER avenger_engines
+BOX eng_armor_olive POS 3 8.42 2.2 SIZE 2.15 0.88 16.4 LAYER avenger_engines
+WEDGE eng_armor_olive POS 3 8.42 -6.9 SIZE 2.05 0.84 1.8 ROT 0 180 0 LAYER avenger_engines
+BOX eng_radiator POS 3 8.88 2.2 SIZE 1.45 0.14 13.8 LAYER avenger_engines
+BOX eng_gunmetal POS 3 8.05 7.8 SIZE 1.65 0.74 1.2 LAYER avenger_engines
+BOX eng_gunmetal POS 3 8.05 2.2 SIZE 1.65 0.74 1.2 LAYER avenger_engines
+BOX eng_gunmetal POS 3 7.87 -2.8 SIZE 1.65 1.1 1.2 LAYER avenger_engines
+CYL eng_gunmetal POS 3 7.585 -4.7 RAD 0.16 LEN 2.4618 SEG 12 ROT 68.4235 0 0 LAYER avenger_engines
+CYL eng_copper_pipe POS 0 8.02 6.2 RAD 0.24 LEN 6.144 SEG 12 ROT -90 90 0 LAYER avenger_engines
+CYL eng_copper_pipe POS 0 8.02 1 RAD 0.24 LEN 6.144 SEG 12 ROT -90 90 0 LAYER avenger_engines
+BOX eng_armor_sage POS -9 1.08 2.4 SIZE 2.15 0.76 15.8 LAYER avenger_engines
+BOX eng_radiator POS -9 1.48 2.4 SIZE 1.35 0.12 13 LAYER avenger_engines
+BOX eng_hazard POS -9 1.08 -5.55 SIZE 2.18 0.78 0.35 LAYER avenger_engines
+BOX eng_armor_sage POS -3 1.5 2.2 SIZE 2.3 1.15 16 LAYER avenger_engines
+BOX eng_hazard POS -3 1.5 -5.85 SIZE 2.36 1.18 0.42 LAYER avenger_engines
+BOX eng_armor_sage POS -3 -5.28 2.2 SIZE 2.25 0.78 16 LAYER avenger_engines
+BOX eng_hazard POS -3 -5.28 -5.85 SIZE 2.28 0.8 0.38 LAYER avenger_engines
+BOX eng_armor_olive POS -11.7 -1.6 8.8 SIZE 1.45 3.6 3.8 LAYER avenger_engines
+CYL eng_gunmetal POS -12.55 -2.5 8.8 RAD 0.46 LEN 0.85 SEG 14 ROT 0 0 90 LAYER avenger_engines
+CYL eng_bus_cyan POS -12.98 -2.5 8.8 RAD 0.3 LEN 0.16 SEG 12 ROT 0 0 90 LAYER avenger_engines
+CYL eng_gunmetal POS -12.55 -0.7 8.8 RAD 0.46 LEN 0.85 SEG 14 ROT 0 0 90 LAYER avenger_engines
+CYL eng_bus_cyan POS -12.98 -0.7 8.8 RAD 0.3 LEN 0.16 SEG 12 ROT 0 0 90 LAYER avenger_engines
+BOX eng_armor_sage POS 9 1.08 2.4 SIZE 2.15 0.76 15.8 LAYER avenger_engines
+BOX eng_radiator POS 9 1.48 2.4 SIZE 1.35 0.12 13 LAYER avenger_engines
+BOX eng_hazard POS 9 1.08 -5.55 SIZE 2.18 0.78 0.35 LAYER avenger_engines
+BOX eng_armor_sage POS 3 1.5 2.2 SIZE 2.3 1.15 16 LAYER avenger_engines
+BOX eng_hazard POS 3 1.5 -5.85 SIZE 2.36 1.18 0.42 LAYER avenger_engines
+BOX eng_armor_sage POS 3 -5.28 2.2 SIZE 2.25 0.78 16 LAYER avenger_engines
+BOX eng_hazard POS 3 -5.28 -5.85 SIZE 2.28 0.8 0.38 LAYER avenger_engines
+BOX eng_armor_olive POS 11.7 -1.6 8.8 SIZE 1.45 3.6 3.8 LAYER avenger_engines
+CYL eng_gunmetal POS 12.55 -2.5 8.8 RAD 0.46 LEN 0.85 SEG 14 ROT 0 0 90 LAYER avenger_engines
+CYL eng_bus_cyan POS 12.98 -2.5 8.8 RAD 0.3 LEN 0.16 SEG 12 ROT 0 0 90 LAYER avenger_engines
+CYL eng_gunmetal POS 12.55 -0.7 8.8 RAD 0.46 LEN 0.85 SEG 14 ROT 0 0 90 LAYER avenger_engines
+CYL eng_bus_cyan POS 12.98 -0.7 8.8 RAD 0.3 LEN 0.16 SEG 12 ROT 0 0 90 LAYER avenger_engines
+GREEBLE eng_armor_sage POS 0 7.95 9.6 SIZE 8.6 0.45 4.4 STYLE panels DENSITY 5 HEIGHT 0.45 SEED 9102 ACCENT eng_gunmetal LAYER avenger_engines
+GREEBLE eng_gunmetal POS 0 -5.35 8.6 SIZE 14 0.42 4.6 STYLE ribs DENSITY 5 HEIGHT 0.42 SEED 5431 ACCENT eng_copper_pipe LAYER avenger_engines
