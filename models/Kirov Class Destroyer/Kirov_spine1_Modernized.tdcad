@@ -1,0 +1,148 @@
+﻿# ============================================================================
+# KIROV CLASS DESTROYER — MODERNIZED MIDSHIP ARMORED SPINE (PORT HALF)
+# High-Resolution Animation-Ready Replacement for Kirov_spine1.ldr
+# Local Centerline = X +1.0 (maps to X_fore = -2.0 when placed at POS -3 0 -23.5)
+#
+# ANIMATION & TURRET RIGGING GUIDE:
+#   - Port Broadside Point-Defense Autocannon Turret (2-axis gimbal):
+#       Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_spine_flank_pd_head & #kirov_spine_flank_pd_barrels
+#       Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_spine_flank_pd_barrels
+#       VFX:   PT kirov_spine_flank_muzzle_upper & PT kirov_spine_flank_muzzle_lower
+#   - Port Broadside Torpedo Casemates: PT kirov_spine_torp_port_fwd & PT kirov_spine_torp_port_aft
+# ============================================================================
+UNIT meters
+
+MAT kr_armor_bronze COLOR #F5F0EB ROUGH 0.44 METAL 0.62 TEXTURE "textures/kirov_armor_bronze.png"
+MAT kr_cobalt_trim COLOR #F2F5FF ROUGH 0.36 METAL 0.66 TEXTURE "textures/kirov_cobalt_trim.png"
+MAT kr_deck_metal COLOR #F0F2F7 ROUGH 0.42 METAL 0.78 TEXTURE "textures/kirov_deck_gunmetal.png"
+MAT kr_sensor_lit COLOR #FFFAF2 ROUGH 0.18 METAL 0.2 EMISSIVE 2.6 TEXTURE "textures/kirov_sensor_viewport.png"
+MAT kr_tan_alloy COLOR #998F78 ROUGH 0.4 METAL 0.68
+MAT kr_gunmetal COLOR #333842 ROUGH 0.36 METAL 0.86
+MAT kr_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT kr_chrome COLOR #CCD6E0 ROUGH 0.16 METAL 0.95
+MAT kr_copper COLOR #A36B42 ROUGH 0.3 METAL 0.88
+MAT kr_glow_cyan COLOR #42E0FF ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT kr_glow_amber COLOR #FFA82E ROUGH 0.16 METAL 0.1 EMISSIVE 3.2
+MAT kr_missile_tip COLOR #EB4224 ROUGH 0.28 EMISSIVE 1.4
+MAT kr_radiator_fins COLOR #FAF5F0 ROUGH 0.34 METAL 0.76 EMISSIVE 0.68 TEXTURE "textures/kirov_radiator_fins.png"
+MAT kr_spine_machinery COLOR #F2F5FA ROUGH 0.46 METAL 0.8 TEXTURE "textures/kirov_spine_machinery.png"
+
+LAYER kirov_spine1
+
+# --- Articulated Broadside Point-Defense Turret Head (Origin = Yaw Axle) ---
+BEGIN SUBMODEL kirov_spine_flank_pd_head
+  CYL kr_dark_steel POS 0 0.1 0 RAD 0.56 LEN 0.2 SEG 16 LAYER kirov_spine1
+  BOX kr_armor_bronze POS 0 0.44 -0.08 SIZE 0.88 0.58 0.96 LAYER kirov_spine1
+  BOX kr_cobalt_trim POS 0 0.78 -0.12 SIZE 0.72 0.16 0.78 LAYER kirov_spine1
+  BOX kr_glow_cyan POS 0 0.8 0.28 SIZE 0.42 0.1 0.08 LAYER kirov_spine1
+END SUBMODEL
+
+# --- Articulated Broadside Point-Defense Twin Barrels (Origin = Trunnion Axle) ---
+BEGIN SUBMODEL kirov_spine_flank_pd_barrels
+  CYL kr_chrome POS 0 0.44 0.34 RAD 0.16 LEN 0.92 SEG 12 ROT 0 0 90 LAYER kirov_spine1
+  BOX kr_gunmetal POS 0 0.58 0.68 SIZE 0.24 0.18 0.65 LAYER kirov_spine1
+  CYL kr_dark_steel POS 0 0.58 1.52 RAD 0.07 LEN 1.45 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+  CYL kr_glow_amber POS 0 0.58 2.22 RAD 0.09 LEN 0.12 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+  PT kirov_spine_flank_muzzle_upper 0 0.58 2.3 LAYER kirov_spine1
+  BOX kr_gunmetal POS 0 0.3 0.68 SIZE 0.24 0.18 0.65 LAYER kirov_spine1
+  CYL kr_dark_steel POS 0 0.3 1.52 RAD 0.07 LEN 1.45 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+  CYL kr_glow_amber POS 0 0.3 2.22 RAD 0.09 LEN 0.12 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+  PT kirov_spine_flank_muzzle_lower 0 0.3 2.3 LAYER kirov_spine1
+END SUBMODEL
+
+# --- Port (+X) Alternating Bronze/Cobalt Armored Spine Ribs, Radiator Wing & Casemates ---
+BOX kr_spine_machinery POS 4.35 0.35 3.8 SIZE 2.75 3.65 22.8 LAYER kirov_spine1
+BOX kr_dark_steel POS 5.78 -0.45 3.8 SIZE 0.42 0.68 22.4 LAYER kirov_spine1
+BOX kr_gunmetal POS 5.75 2.05 3.8 SIZE 0.36 0.44 22 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.9 0.72 13.1 SIZE 3.7 3.7 2.95 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.2 2.98 13.1 SIZE 2.95 0.88 1.12 ROT 0 90 0 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.34 2.98 13.1 SIZE 2.6 0.88 2.95 LAYER kirov_spine1
+BOX kr_gunmetal POS 6.89 0.72 13.1 SIZE 0.28 2.35 2.301 LAYER kirov_spine1
+BOX kr_glow_amber POS 7.04 1.48 13.1 SIZE 0.08 0.22 1.534 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.15 -1.85 13.1 SIZE 2.55 1.55 2.773 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.05 -1.85 13.1 SIZE 2.773 1.55 1.35 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_gunmetal POS 3.85 -2.78 13.1 SIZE 1.85 0.34 2.596 LAYER kirov_spine1
+GREEBLE kr_gunmetal POS 4.55 3.46 13.1 SIZE 2.2 0.16 2.124 STYLE panels DENSITY 4 HEIGHT 0.18 SEED 233 LAYER kirov_spine1
+BOX kr_gunmetal POS 4.25 0.65 15.2 SIZE 2.55 3.45 1.35 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 5.45 0.65 15.15 SIZE 0.34 2.55 1.25 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 5 0.72 9.05 SIZE 3.9 3.7 2.25 LAYER kirov_spine1
+WEDGE kr_cobalt_trim POS 6.4 2.98 9.05 SIZE 2.25 0.88 1.12 ROT 0 90 0 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 4.44 2.98 9.05 SIZE 2.8 0.88 2.25 LAYER kirov_spine1
+BOX kr_armor_bronze POS 7.09 0.72 9.05 SIZE 0.28 2.35 1.755 LAYER kirov_spine1
+BOX kr_glow_cyan POS 7.24 1.48 9.05 SIZE 0.08 0.22 1.17 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 4.15 -1.85 9.05 SIZE 2.55 1.55 2.115 LAYER kirov_spine1
+WEDGE kr_cobalt_trim POS 6.05 -1.85 9.05 SIZE 2.115 1.55 1.35 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_gunmetal POS 3.85 -2.78 9.05 SIZE 1.85 0.34 1.98 LAYER kirov_spine1
+BOX kr_tan_alloy POS 4.45 3.52 9.05 SIZE 2.25 0.24 1.53 LAYER kirov_spine1
+BOX kr_dark_steel POS 4.45 3.66 9.05 SIZE 1.15 0.12 0.945 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.9 0.72 4 SIZE 3.7 3.7 4.15 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.2 2.98 4 SIZE 4.15 0.88 1.12 ROT 0 90 0 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.34 2.98 4 SIZE 2.6 0.88 4.15 LAYER kirov_spine1
+BOX kr_gunmetal POS 6.89 0.72 4 SIZE 0.28 2.35 3.237 LAYER kirov_spine1
+BOX kr_glow_amber POS 7.04 1.48 4 SIZE 0.08 0.22 2.158 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.15 -1.85 4 SIZE 2.55 1.55 3.901 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.05 -1.85 4 SIZE 3.901 1.55 1.35 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_gunmetal POS 3.85 -2.78 4 SIZE 1.85 0.34 3.652 LAYER kirov_spine1
+BOX kr_radiator_fins POS 4.55 3.48 4 SIZE 2.35 0.18 3.486 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 5 0.72 -1.05 SIZE 3.9 3.7 2.25 LAYER kirov_spine1
+WEDGE kr_cobalt_trim POS 6.4 2.98 -1.05 SIZE 2.25 0.88 1.12 ROT 0 90 0 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 4.44 2.98 -1.05 SIZE 2.8 0.88 2.25 LAYER kirov_spine1
+BOX kr_armor_bronze POS 7.09 0.72 -1.05 SIZE 0.28 2.35 1.755 LAYER kirov_spine1
+BOX kr_glow_cyan POS 7.24 1.48 -1.05 SIZE 0.08 0.22 1.17 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 4.15 -1.85 -1.05 SIZE 2.55 1.55 2.115 LAYER kirov_spine1
+WEDGE kr_cobalt_trim POS 6.05 -1.85 -1.05 SIZE 2.115 1.55 1.35 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_gunmetal POS 3.85 -2.78 -1.05 SIZE 1.85 0.34 1.98 LAYER kirov_spine1
+BOX kr_tan_alloy POS 4.45 3.52 -1.05 SIZE 2.25 0.24 1.53 LAYER kirov_spine1
+BOX kr_dark_steel POS 4.45 3.66 -1.05 SIZE 1.15 0.12 0.945 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.9 0.72 -6 SIZE 3.7 3.7 3.95 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.2 2.98 -6 SIZE 3.95 0.88 1.12 ROT 0 90 0 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.34 2.98 -6 SIZE 2.6 0.88 3.95 LAYER kirov_spine1
+BOX kr_gunmetal POS 6.89 0.72 -6 SIZE 0.28 2.35 3.081 LAYER kirov_spine1
+BOX kr_glow_amber POS 7.04 1.48 -6 SIZE 0.08 0.22 2.054 LAYER kirov_spine1
+BOX kr_armor_bronze POS 4.15 -1.85 -6 SIZE 2.55 1.55 3.713 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.05 -1.85 -6 SIZE 3.713 1.55 1.35 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_gunmetal POS 3.85 -2.78 -6 SIZE 1.85 0.34 3.476 LAYER kirov_spine1
+GREEBLE kr_gunmetal POS 4.55 3.46 -6 SIZE 2.2 0.16 2.844 STYLE panels DENSITY 4 HEIGHT 0.18 SEED 113 LAYER kirov_spine1
+BOX kr_armor_bronze POS 7.05 -0.35 4 SIZE 1.15 1.42 4.35 LAYER kirov_spine1
+WEDGE kr_gunmetal POS 7.95 0.62 4 SIZE 3.25 0.82 1.55 ROT 0 90 0 LAYER kirov_spine1
+WEDGE kr_gunmetal POS 7.85 -1.32 4 SIZE 3.05 0.76 1.4 ROT 0 -90 180 LAYER kirov_spine1
+BOX kr_radiator_fins POS 10.15 -0.35 4 SIZE 5.35 0.44 3.35 LAYER kirov_spine1
+BOX kr_armor_bronze POS 10.1 -0.35 5.82 SIZE 5.45 0.56 0.34 LAYER kirov_spine1
+WEDGE kr_gunmetal POS 10.1 -0.35 6.24 SIZE 5.35 0.52 0.54 LAYER kirov_spine1
+BOX kr_armor_bronze POS 10.1 -0.35 2.18 SIZE 5.45 0.56 0.34 LAYER kirov_spine1
+WEDGE kr_gunmetal POS 10.1 -0.35 1.76 SIZE 5.35 0.52 0.54 ROT 0 180 0 LAYER kirov_spine1
+BOX kr_gunmetal POS 8.45 -0.35 4 SIZE 0.28 0.64 3.85 LAYER kirov_spine1
+CYL kr_copper POS 8.69 -0.35 4 RAD 0.14 LEN 3.65 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+BOX kr_gunmetal POS 10.15 -0.35 4 SIZE 0.28 0.64 3.85 LAYER kirov_spine1
+CYL kr_copper POS 10.39 -0.35 4 RAD 0.14 LEN 3.65 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+BOX kr_gunmetal POS 11.85 -0.35 4 SIZE 0.28 0.64 3.85 LAYER kirov_spine1
+CYL kr_copper POS 12.09 -0.35 4 RAD 0.14 LEN 3.65 SEG 10 ROT 90 0 0 LAYER kirov_spine1
+BOX kr_armor_bronze POS 13.05 -0.35 4 SIZE 0.62 0.86 3.55 LAYER kirov_spine1
+BOX kr_cobalt_trim POS 13.35 -0.35 4 SIZE 0.24 0.64 2.45 LAYER kirov_spine1
+BOX kr_glow_amber POS 13.5 -0.35 4.85 SIZE 0.14 0.24 0.55 LAYER kirov_spine1
+CYL kr_dark_steel POS 13.05 0.18 3.05 RAD 0.22 LEN 0.26 SEG 12 LAYER kirov_spine1
+CYL kr_dark_steel POS 13.05 -0.88 3.05 RAD 0.22 LEN 0.26 SEG 12 LAYER kirov_spine1
+BOX kr_dark_steel POS 6.05 0.55 10.95 SIZE 0.95 1.85 1.25 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.15 1.72 10.95 SIZE 1.25 0.52 0.95 ROT 0 90 0 LAYER kirov_spine1
+CYL kr_gunmetal POS 6.42 0.97 10.95 RAD 0.26 LEN 0.62 SEG 14 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_missile_tip POS 6.64 0.97 10.95 RAD 0.14 LEN 0.12 SEG 10 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_gunmetal POS 6.42 0.17 10.95 RAD 0.26 LEN 0.62 SEG 14 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_missile_tip POS 6.64 0.17 10.95 RAD 0.14 LEN 0.12 SEG 10 ROT 0 0 90 LAYER kirov_spine1
+PT kirov_spine_torp_port_fwd 6.8 0.55 10.95 LAYER kirov_spine1
+BOX kr_dark_steel POS 6.05 0.55 -3.1 SIZE 0.95 1.85 1.25 LAYER kirov_spine1
+WEDGE kr_armor_bronze POS 6.15 1.72 -3.1 SIZE 1.25 0.52 0.95 ROT 0 90 0 LAYER kirov_spine1
+CYL kr_gunmetal POS 6.42 0.97 -3.1 RAD 0.26 LEN 0.62 SEG 14 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_missile_tip POS 6.64 0.97 -3.1 RAD 0.14 LEN 0.12 SEG 10 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_gunmetal POS 6.42 0.17 -3.1 RAD 0.26 LEN 0.62 SEG 14 ROT 0 0 90 LAYER kirov_spine1
+CYL kr_missile_tip POS 6.64 0.17 -3.1 RAD 0.14 LEN 0.12 SEG 10 ROT 0 0 90 LAYER kirov_spine1
+PT kirov_spine_torp_port_aft 6.8 0.55 -3.1 LAYER kirov_spine1
+BOX kr_gunmetal POS 5.95 0.45 7 SIZE 1.15 1.1 1.45 LAYER kirov_spine1
+CYL kr_cobalt_trim POS 6.35 0.85 7 RAD 0.62 LEN 0.36 SEG 16 LAYER kirov_spine1
+BOX kr_dark_steel POS 6 0.55 1 SIZE 0.92 2.05 1.45 LAYER kirov_spine1
+CYL kr_copper POS 6.38 1.15 1 RAD 0.22 LEN 1.25 SEG 12 ROT 90 0 0 LAYER kirov_spine1
+BOX kr_glow_cyan POS 6.48 0.52 1 SIZE 0.08 0.18 1.15 LAYER kirov_spine1
+CYL kr_gunmetal POS 6.46 -0.18 1 RAD 0.32 LEN 0.44 SEG 14 ROT 0 0 90 LAYER kirov_spine1
+
+# --- Port Broadside Articulated 2-Axis Point-Defense Autocannon Turret ---
+REF #kirov_spine_flank_pd_head POS 6.35 1.05 7 ROT 0 74 0 LAYER kirov_spine1
+REF #kirov_spine_flank_pd_barrels POS 6.35 1.05 7 ROT -10 74 0 LAYER kirov_spine1

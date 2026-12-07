@@ -1,0 +1,186 @@
+﻿# ============================================================================
+# KIROV CLASS DESTROYER — MODERNIZED 37-DEG BROADSIDE WING DECK (RIGHT-CHINE (side-deckr))
+# High-Resolution Animation-Ready Replacement for Kirov_side-deckr.ldr
+#
+# ANIMATION & TURRET RIGGING GUIDE:
+#   1. 2x Heavy Broadside Twin-Railgun Turrets (Z = +5.0 fwd, Z = -5.0 aft | 2-axis gimbal):
+#      - Yaw:   ROT 0 <yawDeg> 0 on BOTH #kirov_side_turret_head & #kirov_side_turret_barrels
+#      - Pitch: ROT <pitchDeg> <yawDeg> 0 on #kirov_side_turret_barrels (negative = aim UP/outward)
+#      - VFX:   PT kirov_side_muzzle_left & PT kirov_side_muzzle_right
+#   2. 2x Circular 4-Cell Broadside Anti-Ship Torpedo Drums (Z = +10.0 fwd, Z = -10.0 aft):
+#      - Split clam-shell blast doors: ROT 0 0 <±openDeg> on #kirov_side_silo_door_l / _r (0=closed, 105=open)
+#      - VFX:   PT kirov_side_torp_1 .. PT kirov_side_torp_4
+# ============================================================================
+UNIT meters
+
+MAT kr_armor_bronze COLOR #F5F0EB ROUGH 0.44 METAL 0.62 TEXTURE "textures/kirov_armor_bronze.png"
+MAT kr_cobalt_trim COLOR #F2F5FF ROUGH 0.36 METAL 0.66 TEXTURE "textures/kirov_cobalt_trim.png"
+MAT kr_deck_metal COLOR #F0F2F7 ROUGH 0.42 METAL 0.78 TEXTURE "textures/kirov_deck_gunmetal.png"
+MAT kr_sensor_lit COLOR #FFFAF2 ROUGH 0.18 METAL 0.2 EMISSIVE 2.6 TEXTURE "textures/kirov_sensor_viewport.png"
+MAT kr_tan_alloy COLOR #998F78 ROUGH 0.4 METAL 0.68
+MAT kr_gunmetal COLOR #333842 ROUGH 0.36 METAL 0.86
+MAT kr_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT kr_chrome COLOR #CCD6E0 ROUGH 0.16 METAL 0.95
+MAT kr_copper COLOR #A36B42 ROUGH 0.3 METAL 0.88
+MAT kr_glow_cyan COLOR #42E0FF ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT kr_glow_amber COLOR #FFA82E ROUGH 0.16 METAL 0.1 EMISSIVE 3.2
+MAT kr_missile_tip COLOR #EB4224 ROUGH 0.28 EMISSIVE 1.4
+MAT kr_radiator_fins COLOR #FAF5F0 ROUGH 0.34 METAL 0.76 EMISSIVE 0.68 TEXTURE "textures/kirov_radiator_fins.png"
+MAT kr_spine_machinery COLOR #F2F5FA ROUGH 0.46 METAL 0.8 TEXTURE "textures/kirov_spine_machinery.png"
+MAT kr_citadel_armor COLOR #F5F0EB ROUGH 0.42 METAL 0.65 TEXTURE "textures/kirov_citadel_armor.png"
+MAT kr_turret_plating COLOR #F2F0ED ROUGH 0.38 METAL 0.74 TEXTURE "textures/kirov_turret_plating.png"
+MAT kr_broadside_armor COLOR #F5F0EB ROUGH 0.43 METAL 0.64 TEXTURE "textures/kirov_broadside_armor.png"
+MAT kr_broadside_casemate COLOR #F2F5FA ROUGH 0.4 METAL 0.78 TEXTURE "textures/kirov_broadside_casemate.png"
+
+LAYER kirov_side_deckr
+
+# --- Heavy Broadside Twin-Railgun Turret Head (Origin = Yaw Axle) ---
+BEGIN SUBMODEL kirov_side_turret_head
+  CYL kr_dark_steel POS 0 0.14 0 RAD 1.32 LEN 0.28 LAYER kirov_side_deckr
+  BOX kr_turret_plating POS 0 0.66 -0.2 SIZE 2.25 0.86 2.35 LAYER kirov_side_deckr
+  WEDGE kr_turret_plating POS 0 0.64 1.28 SIZE 1.95 0.78 0.68 LAYER kirov_side_deckr
+  BOX kr_cobalt_trim POS -1.2 0.64 -0.15 SIZE 0.22 0.72 1.85 LAYER kirov_side_deckr
+  BOX kr_cobalt_trim POS 1.2 0.64 -0.15 SIZE 0.22 0.72 1.85 LAYER kirov_side_deckr
+  BOX kr_armor_bronze POS 0 1.18 -0.28 SIZE 1.75 0.22 1.85 LAYER kirov_side_deckr
+  BOX kr_tan_alloy POS 0 1.36 -0.48 SIZE 1.12 0.22 0.82 LAYER kirov_side_deckr
+  BOX kr_glow_cyan POS 0 1.36 -0.06 SIZE 0.84 0.1 0.08 LAYER kirov_side_deckr
+  BOX kr_gunmetal POS 0 0.68 -1.65 SIZE 1.82 0.64 0.56 LAYER kirov_side_deckr
+  BOX kr_glow_amber POS 0 0.8 -1.95 SIZE 0.92 0.12 0.08 LAYER kirov_side_deckr
+END SUBMODEL
+
+# --- Heavy Broadside Twin-Railgun Barrels (Origin = Trunnion Axle) ---
+BEGIN SUBMODEL kirov_side_turret_barrels
+  CYL kr_chrome POS 0 0.66 0.86 RAD 0.3 LEN 1.85 SEG 14 ROT 0 0 90 LAYER kirov_side_deckr
+  BOX kr_gunmetal POS -0.56 0.66 1.48 SIZE 0.44 0.46 1.45 LAYER kirov_side_deckr
+  CYL kr_dark_steel POS -0.56 0.66 2.85 RAD 0.15 LEN 2.25 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  CYL kr_cobalt_trim POS -0.56 0.66 2.38 RAD 0.2 LEN 0.44 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  CYL kr_copper POS -0.56 0.66 3.12 RAD 0.18 LEN 0.26 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  BOX kr_glow_cyan POS -0.56 0.83 2.95 SIZE 0.08 0.06 1.65 LAYER kirov_side_deckr
+  CYL kr_chrome POS -0.56 0.66 3.92 RAD 0.19 LEN 0.28 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  PT kirov_side_muzzle_left -0.56 0.66 4.1 LAYER kirov_side_deckr
+  BOX kr_gunmetal POS 0.56 0.66 1.48 SIZE 0.44 0.46 1.45 LAYER kirov_side_deckr
+  CYL kr_dark_steel POS 0.56 0.66 2.85 RAD 0.15 LEN 2.25 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  CYL kr_cobalt_trim POS 0.56 0.66 2.38 RAD 0.2 LEN 0.44 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  CYL kr_copper POS 0.56 0.66 3.12 RAD 0.18 LEN 0.26 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  BOX kr_glow_cyan POS 0.56 0.83 2.95 SIZE 0.08 0.06 1.65 LAYER kirov_side_deckr
+  CYL kr_chrome POS 0.56 0.66 3.92 RAD 0.19 LEN 0.28 SEG 14 ROT 90 0 0 LAYER kirov_side_deckr
+  PT kirov_side_muzzle_right 0.56 0.66 4.1 LAYER kirov_side_deckr
+END SUBMODEL
+
+# --- Heavy Circular 4-Cell Broadside Anti-Ship Torpedo Silo Drum ---
+BEGIN SUBMODEL kirov_side_torp_drum
+  CYL kr_gunmetal POS 0 0.26 0 RAD 1.88 LEN 0.52 SEG 24 LAYER kirov_side_deckr
+  CYL kr_dark_steel POS 0 0.52 0 RAD 1.68 LEN 0.16 SEG 24 LAYER kirov_side_deckr
+  CYL kr_copper POS 0 0.56 0 RAD 1.48 LEN 0.08 SEG 24 LAYER kirov_side_deckr
+  CYL kr_dark_steel POS 0 0.44 0 RAD 1.38 LEN 0.24 SEG 24 LAYER kirov_side_deckr
+  CYL kr_gunmetal POS -0.58 0.48 -0.58 RAD 0.42 LEN 0.24 SEG 14 LAYER kirov_side_deckr
+  CYL kr_missile_tip POS -0.58 0.61 -0.58 RAD 0.29 LEN 0.14 SEG 14 LAYER kirov_side_deckr
+  PT kirov_side_torp_1 -0.58 0.8 -0.58 LAYER kirov_side_deckr
+  CYL kr_gunmetal POS -0.58 0.48 0.58 RAD 0.42 LEN 0.24 SEG 14 LAYER kirov_side_deckr
+  CYL kr_missile_tip POS -0.58 0.61 0.58 RAD 0.29 LEN 0.14 SEG 14 LAYER kirov_side_deckr
+  PT kirov_side_torp_2 -0.58 0.8 0.58 LAYER kirov_side_deckr
+  CYL kr_gunmetal POS 0.58 0.48 -0.58 RAD 0.42 LEN 0.24 SEG 14 LAYER kirov_side_deckr
+  CYL kr_missile_tip POS 0.58 0.61 -0.58 RAD 0.29 LEN 0.14 SEG 14 LAYER kirov_side_deckr
+  PT kirov_side_torp_3 0.58 0.8 -0.58 LAYER kirov_side_deckr
+  CYL kr_gunmetal POS 0.58 0.48 0.58 RAD 0.42 LEN 0.24 SEG 14 LAYER kirov_side_deckr
+  CYL kr_missile_tip POS 0.58 0.61 0.58 RAD 0.29 LEN 0.14 SEG 14 LAYER kirov_side_deckr
+  PT kirov_side_torp_4 0.58 0.8 0.58 LAYER kirov_side_deckr
+END SUBMODEL
+
+# --- Articulated Split Clam-Shell Torpedo Blast Door Left (Hinge at X = 0, spans +X) ---
+BEGIN SUBMODEL kirov_side_silo_door_l
+  CYL kr_chrome POS 0 0 0 RAD 0.11 LEN 1.85 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+  BOX kr_broadside_casemate POS 0.72 0.06 0 SIZE 1.42 0.16 2.38 LAYER kirov_side_deckr
+  BOX kr_armor_bronze POS 0.72 0.16 0 SIZE 1.24 0.08 0.34 LAYER kirov_side_deckr
+  BOX kr_cobalt_trim POS 1.3 0.15 0 SIZE 0.2 0.08 1.92 LAYER kirov_side_deckr
+END SUBMODEL
+
+# --- Articulated Split Clam-Shell Torpedo Blast Door Right (Hinge at X = 0, spans -X) ---
+BEGIN SUBMODEL kirov_side_silo_door_r
+  CYL kr_chrome POS 0 0 0 RAD 0.11 LEN 1.85 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+  BOX kr_broadside_casemate POS -0.72 0.06 0 SIZE 1.42 0.16 2.38 LAYER kirov_side_deckr
+  BOX kr_armor_bronze POS -0.72 0.16 0 SIZE 1.24 0.08 0.34 LAYER kirov_side_deckr
+  BOX kr_cobalt_trim POS -1.3 0.15 0 SIZE 0.2 0.08 1.92 LAYER kirov_side_deckr
+END SUBMODEL
+
+# --- Armored Broadside Hull Deck, Inboard Chine Fairing & Multi-Vane Radiator Banks ---
+BOX kr_broadside_armor POS 0 -0.2 0 SIZE 7.92 1.2 27.85 LAYER kirov_side_deckr
+BOX kr_deck_metal POS 0 0.42 0 SIZE 5.65 0.08 25.4 LAYER kirov_side_deckr
+BOX kr_broadside_armor POS 4.96 -0.26 0 SIZE 2.04 1.06 27.85 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 5.88 -0.22 0 SIZE 0.24 1.12 27.95 LAYER kirov_side_deckr
+BOX kr_dark_steel POS 4.18 0.36 0 SIZE 0.36 0.24 27.4 LAYER kirov_side_deckr
+GREEBLE kr_gunmetal POS 5.02 0.34 0 SIZE 1.15 0.14 24.8 STYLE ribs DENSITY 10 HEIGHT 0.18 SEED 509 LAYER kirov_side_deckr
+BOX kr_gunmetal POS -3.88 -0.15 0 SIZE 0.28 1.24 27.95 LAYER kirov_side_deckr
+BOX kr_glow_cyan POS -4.04 0.1 7.5 SIZE 0.06 0.14 3.2 LAYER kirov_side_deckr
+BOX kr_glow_cyan POS -4.04 0.1 -7.5 SIZE 0.06 0.14 3.2 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS -2.98 0.68 -10 SIZE 1.45 0.56 4.35 LAYER kirov_side_deckr
+BOX kr_tan_alloy POS -2.98 1 -10 SIZE 0.82 0.14 3.45 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS -2.98 0.68 10 SIZE 1.45 0.56 4.35 LAYER kirov_side_deckr
+BOX kr_tan_alloy POS -2.98 1 10 SIZE 0.82 0.14 3.45 LAYER kirov_side_deckr
+BOX kr_dark_steel POS 2.96 0.56 -10 SIZE 1.58 0.34 4.95 LAYER kirov_side_deckr
+BOX kr_radiator_fins POS 2.96 0.74 -10 SIZE 1.26 0.08 4.55 LAYER kirov_side_deckr
+CYL kr_copper POS 3.68 0.86 -10 RAD 0.16 LEN 4.65 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -12.1 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -11.5 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -10.9 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -10.3 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -9.7 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -9.1 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -8.5 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 -7.9 SIZE 1.36 0.46 0.16 ROT -18 0 0 LAYER kirov_side_deckr
+BOX kr_dark_steel POS 2.96 0.56 10 SIZE 1.58 0.34 4.95 LAYER kirov_side_deckr
+BOX kr_radiator_fins POS 2.96 0.74 10 SIZE 1.26 0.08 4.55 LAYER kirov_side_deckr
+CYL kr_copper POS 3.68 0.86 10 RAD 0.16 LEN 4.65 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 7.9 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 8.5 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 9.1 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 9.7 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 10.3 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 10.9 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 11.5 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 2.92 0.96 12.1 SIZE 1.36 0.46 0.16 ROT 18 0 0 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS 0 0.76 -13.05 SIZE 4.35 0.72 1.55 LAYER kirov_side_deckr
+WEDGE kr_gunmetal POS 0 1.24 -13.05 SIZE 3.45 0.32 1.15 ROT 0 180 0 LAYER kirov_side_deckr
+BOX kr_glow_amber POS 0 0.84 -13.86 SIZE 2.15 0.16 0.08 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS 0 0.76 13.05 SIZE 4.35 0.72 1.55 LAYER kirov_side_deckr
+WEDGE kr_gunmetal POS 0 1.24 13.05 SIZE 3.45 0.32 1.15 LAYER kirov_side_deckr
+BOX kr_glow_amber POS 0 0.84 13.86 SIZE 2.15 0.16 0.08 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS 0 0.56 -5 SIZE 4.35 0.34 4.15 LAYER kirov_side_deckr
+CYL kr_gunmetal POS 0 0.78 -5 RAD 1.66 LEN 0.24 SEG 22 LAYER kirov_side_deckr
+CYL kr_cobalt_trim POS 0 0.9 -5 RAD 1.48 LEN 0.14 SEG 22 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS -3.05 0.92 -5 SIZE 2.25 0.98 1.45 ROT 0 -90 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS 3.05 0.92 -5 SIZE 2.25 0.98 1.45 ROT 0 90 0 LAYER kirov_side_deckr
+WEDGE kr_dark_steel POS 0 0.86 -2.85 SIZE 3.15 0.78 0.92 LAYER kirov_side_deckr
+WEDGE kr_dark_steel POS 0 0.86 -7.15 SIZE 3.15 0.78 0.92 ROT 0 180 0 LAYER kirov_side_deckr
+BOX kr_armor_bronze POS 0 0.56 5 SIZE 4.35 0.34 4.15 LAYER kirov_side_deckr
+CYL kr_gunmetal POS 0 0.78 5 RAD 1.66 LEN 0.24 SEG 22 LAYER kirov_side_deckr
+CYL kr_cobalt_trim POS 0 0.9 5 RAD 1.48 LEN 0.14 SEG 22 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS -3.05 0.92 5 SIZE 2.25 0.98 1.45 ROT 0 -90 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS 3.05 0.92 5 SIZE 2.25 0.98 1.45 ROT 0 90 0 LAYER kirov_side_deckr
+WEDGE kr_dark_steel POS 0 0.86 7.15 SIZE 3.15 0.78 0.92 LAYER kirov_side_deckr
+WEDGE kr_dark_steel POS 0 0.86 2.85 SIZE 3.15 0.78 0.92 ROT 0 180 0 LAYER kirov_side_deckr
+BOX kr_broadside_casemate POS 0 0.56 0 SIZE 4.25 0.36 3.65 LAYER kirov_side_deckr
+BOX kr_gunmetal POS 0 0.88 0 SIZE 2.55 0.36 2.35 LAYER kirov_side_deckr
+BOX kr_tan_alloy POS 0 1.12 0 SIZE 1.85 0.16 1.65 LAYER kirov_side_deckr
+BOX kr_glow_cyan POS 0 1.22 -0.45 SIZE 1.45 0.08 0.24 LAYER kirov_side_deckr
+BOX kr_glow_cyan POS 0 1.22 0.45 SIZE 1.45 0.08 0.24 LAYER kirov_side_deckr
+CYL kr_copper POS -1.55 0.88 0 RAD 0.16 LEN 2.85 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+CYL kr_copper POS 1.55 0.88 0 RAD 0.16 LEN 2.85 SEG 10 ROT 90 0 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS -3.05 0.9 -1.02 SIZE 1.72 0.94 1.45 ROT 0 -90 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS -3.05 0.9 1.02 SIZE 1.72 0.94 1.45 ROT 0 -90 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS 3.05 0.9 -1.02 SIZE 1.72 0.94 1.45 ROT 0 90 0 LAYER kirov_side_deckr
+WEDGE kr_cobalt_trim POS 3.05 0.9 1.02 SIZE 1.72 0.94 1.45 ROT 0 90 0 LAYER kirov_side_deckr
+
+# --- 2x Articulated 2-Axis Heavy Broadside Twin-Railgun Turrets (Z = +5.0 fwd, Z = -5.0 aft) ---
+REF #kirov_side_turret_head POS 0 0.92 5 ROT 0 -14 0 LAYER kirov_side_deckr
+REF #kirov_side_turret_barrels POS 0 0.92 5 ROT -8 -14 0 LAYER kirov_side_deckr
+REF #kirov_side_turret_head POS 0 0.92 -5 ROT 0 194 0 LAYER kirov_side_deckr
+REF #kirov_side_turret_barrels POS 0 0.92 -5 ROT -8 194 0 LAYER kirov_side_deckr
+
+# --- 2x Circular 4-Cell Broadside Anti-Ship Torpedo Silo Drums (Fwd Open, Aft Sealed) ---
+REF #kirov_side_torp_drum POS 0 0.4 10 LAYER kirov_side_deckr
+REF #kirov_side_silo_door_l POS -1.46 1.06 10 ROT 0 0 105 LAYER kirov_side_deckr
+REF #kirov_side_silo_door_r POS 1.46 1.06 10 ROT 0 0 -105 LAYER kirov_side_deckr
+REF #kirov_side_torp_drum POS 0 0.4 -10 LAYER kirov_side_deckr
+REF #kirov_side_silo_door_l POS -1.46 1.06 -10 LAYER kirov_side_deckr
+REF #kirov_side_silo_door_r POS 1.46 1.06 -10 LAYER kirov_side_deckr

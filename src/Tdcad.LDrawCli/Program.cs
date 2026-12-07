@@ -205,6 +205,62 @@ switch (command)
         return 0;
     }
 
+    case "kirov-head":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovHeadBuilder.BuildStandaloneHead(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Hammerhead Bow -> {rep.HeadSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.ArticulatedTurretCount} 2-axis turrets, {rep.VlsPodCount} hinged cobalt VLS pods)");
+        return 0;
+    }
+
+    case "kirov-spine":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovSpineBuilder.BuildStandaloneSpines(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Armored Midship Spine ->");
+        Console.WriteLine($"  Port Half:      {rep.Spine1SubmodelPath} ({rep.Spine1Elements:N0} elements)");
+        Console.WriteLine($"  Starboard+Core: {rep.Spine2SubmodelPath} ({rep.Spine2Elements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Armament: {rep.ArticulatedTurretCount} 2-axis turrets, {rep.TorpedoCasemateCount} twin-cell broadside torpedo casemates");
+        return 0;
+    }
+
+    case "kirov-top-bottomdeck":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovTopBottomDeckBuilder.BuildStandaloneDeck(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov Dorsal/Ventral Citadel Deck -> {rep.DeckSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.ArticulatedTurretCount} 2-axis turrets, {rep.VlsPodCount} corner 8-cell VLS drums)");
+        return 0;
+    }
+
+    case "kirov-side-decks":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovSideDeckBuilder.BuildStandaloneSideDecks(modelDir);
+        Console.WriteLine($"Built High-Res Articulated Kirov 37-deg Broadside Wing Decks ->");
+        Console.WriteLine($"  Left-Chine  (side-deckl): {rep.SideDeckLeftPath} ({rep.SideDeckLeftElements:N0} elements)");
+        Console.WriteLine($"  Right-Chine (side-deckr): {rep.SideDeckRightPath} ({rep.SideDeckRightElements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Armament per deck (4x ship-wide): {rep.ArticulatedTurretCountPerDeck} 2-axis twin turrets, {rep.TorpedoDrumCountPerDeck} 4-cell torpedo drums");
+        return 0;
+    }
+
+    case "kirov-rear":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        var rep = KirovRearBuilder.BuildStandaloneRear(modelDir);
+        Console.WriteLine($"Built Final Stage 5 Kirov Aft Reactor Core, Stern Drive & Mid-Aft CIC Superstructure ->");
+        Console.WriteLine($"  Rear Skeleton: {rep.RearSkeletonSubmodelPath} ({rep.RearSkeletonElements:N0} elements)");
+        Console.WriteLine($"  Rear Assembly: {rep.RearSubmodelPath} ({rep.RearElements:N0} elements)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Systems: {rep.MainEngineNozzleCount} fusion drive nozzles, {rep.ArticulatedTurretCount} 2-axis PD turrets");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -227,5 +283,10 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hellgun [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-head [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-spine [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Kirov Class Destroyer"]
         """);
 }

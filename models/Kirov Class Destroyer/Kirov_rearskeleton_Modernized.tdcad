@@ -1,0 +1,288 @@
+﻿# ============================================================================
+# KIROV CLASS DESTROYER — MODERNIZED AFT HEXAGONAL REACTOR CORE & STERN DRIVE
+# High-Resolution Animation-Ready Replacement for Kirov_rearskeleton.ldr
+# Placed in Kirov_rear_Modernized.tdcad at POS -2 -0.8 -6.5
+#
+# ANIMATION, ENGINE VFX & WEAPON RIGGING GUIDE:
+#   1. Stern Main & Auxiliary Fusion Propulsion Cluster (4 nozzles):
+#      - Thrust Plumes: PT kirov_engine_main_upper, PT kirov_engine_main_lower,
+#                       PT kirov_engine_aux_port, PT kirov_engine_aux_stbd
+#   2. Twin Forward-Firing Heavy Flank Axial Particle Lances:
+#      - VFX: PT kirov_flank_lance_port & PT kirov_flank_lance_stbd
+#   3. Stern Defensive 2-Axis Rear Point-Defense Tail Turret:
+#      - Yaw/Pitch: #kirov_stern_pd_head & #kirov_stern_pd_barrels
+#      - VFX: PT kirov_stern_pd_muzzle_left & PT kirov_stern_pd_muzzle_right
+# ============================================================================
+UNIT meters
+
+MAT kr_armor_bronze COLOR #F5F0EB ROUGH 0.44 METAL 0.62 TEXTURE "textures/kirov_armor_bronze.png"
+MAT kr_cobalt_trim COLOR #F2F5FF ROUGH 0.36 METAL 0.66 TEXTURE "textures/kirov_cobalt_trim.png"
+MAT kr_deck_metal COLOR #F0F2F7 ROUGH 0.42 METAL 0.78 TEXTURE "textures/kirov_deck_gunmetal.png"
+MAT kr_sensor_lit COLOR #FFFAF2 ROUGH 0.18 METAL 0.2 EMISSIVE 2.6 TEXTURE "textures/kirov_sensor_viewport.png"
+MAT kr_tan_alloy COLOR #998F78 ROUGH 0.4 METAL 0.68
+MAT kr_gunmetal COLOR #333842 ROUGH 0.36 METAL 0.86
+MAT kr_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT kr_chrome COLOR #CCD6E0 ROUGH 0.16 METAL 0.95
+MAT kr_copper COLOR #A36B42 ROUGH 0.3 METAL 0.88
+MAT kr_glow_cyan COLOR #42E0FF ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT kr_glow_amber COLOR #FFA82E ROUGH 0.16 METAL 0.1 EMISSIVE 3.2
+MAT kr_missile_tip COLOR #EB4224 ROUGH 0.28 EMISSIVE 1.4
+MAT kr_radiator_fins COLOR #FAF5F0 ROUGH 0.34 METAL 0.76 EMISSIVE 0.68 TEXTURE "textures/kirov_radiator_fins.png"
+MAT kr_spine_machinery COLOR #F2F5FA ROUGH 0.46 METAL 0.8 TEXTURE "textures/kirov_spine_machinery.png"
+MAT kr_citadel_armor COLOR #F5F0EB ROUGH 0.42 METAL 0.65 TEXTURE "textures/kirov_citadel_armor.png"
+MAT kr_turret_plating COLOR #F2F0ED ROUGH 0.38 METAL 0.74 TEXTURE "textures/kirov_turret_plating.png"
+MAT kr_broadside_armor COLOR #F5F0EB ROUGH 0.43 METAL 0.64 TEXTURE "textures/kirov_broadside_armor.png"
+MAT kr_broadside_casemate COLOR #F2F5FA ROUGH 0.4 METAL 0.78 TEXTURE "textures/kirov_broadside_casemate.png"
+MAT kr_reactor_bulkhead COLOR #F2F0F0 ROUGH 0.46 METAL 0.78 TEXTURE "textures/kirov_reactor_bulkhead.png"
+MAT kr_engine_plasma COLOR #FFFFFF ROUGH 0.12 METAL 0.1 EMISSIVE 4.2 TEXTURE "textures/kirov_engine_plasma.png"
+
+LAYER kirov_rearskeleton
+
+# --- Stern Defensive 2-Axis Point-Defense Tail Turret Head ---
+BEGIN SUBMODEL kirov_stern_pd_head
+  CYL kr_dark_steel POS 0 0 0.14 RAD 0.68 LEN 0.28 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+  BOX kr_armor_bronze POS 0 0 0.56 SIZE 1.18 0.88 0.82 LAYER kirov_rearskeleton
+  BOX kr_cobalt_trim POS 0 0.48 0.52 SIZE 0.92 0.18 0.68 LAYER kirov_rearskeleton
+  BOX kr_glow_cyan POS 0 0.48 0.88 SIZE 0.56 0.1 0.08 LAYER kirov_rearskeleton
+END SUBMODEL
+
+# --- Stern Defensive 2-Axis Point-Defense Twin Barrels ---
+BEGIN SUBMODEL kirov_stern_pd_barrels
+  CYL kr_chrome POS 0 0 0.86 RAD 0.18 LEN 1.05 SEG 12 ROT 0 0 90 LAYER kirov_rearskeleton
+  BOX kr_gunmetal POS -0.3 0 1.25 SIZE 0.24 0.26 0.82 LAYER kirov_rearskeleton
+  CYL kr_dark_steel POS -0.3 0 2.25 RAD 0.08 LEN 1.65 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+  CYL kr_glow_amber POS -0.3 0 3.04 RAD 0.1 LEN 0.14 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+  PT kirov_stern_pd_muzzle_left -0.3 0 3.16 LAYER kirov_rearskeleton
+  BOX kr_gunmetal POS 0.3 0 1.25 SIZE 0.24 0.26 0.82 LAYER kirov_rearskeleton
+  CYL kr_dark_steel POS 0.3 0 2.25 RAD 0.08 LEN 1.65 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+  CYL kr_glow_amber POS 0.3 0 3.04 RAD 0.1 LEN 0.14 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+  PT kirov_stern_pd_muzzle_right 0.3 0 3.16 LAYER kirov_rearskeleton
+END SUBMODEL
+
+# --- Hexagonal Armored Reactor Core, Equatorial Mid-Belt & Outboard Ring Sensors ---
+BOX kr_reactor_bulkhead POS 0 -1 -15 SIZE 12.2 11.4 27.6 LAYER kirov_rearskeleton
+BOX kr_reactor_bulkhead POS 0 -1 -15 SIZE 22.4 6.4 27.6 LAYER kirov_rearskeleton
+BOX kr_spine_machinery POS 0 -1 -15 SIZE 28.4 2.95 27.6 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS 0 -1 -1.1 SIZE 27.8 3.1 0.55 LAYER kirov_rearskeleton
+BOX kr_citadel_armor POS 0 -1 -1.15 SIZE 19.5 8.2 0.5 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS -14.55 -1 -5.6 SIZE 0.95 2.75 8.8 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS -14.55 -1 -24.2 SIZE 0.95 2.75 9.2 LAYER kirov_rearskeleton
+BOX kr_cobalt_trim POS -14.68 -1 -10.9 SIZE 1.05 2.85 2.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -14.72 -1 -8.8 SIZE 0.88 2.45 2.05 LAYER kirov_rearskeleton
+BOX kr_dark_steel POS -14.42 -1 -15.8 SIZE 0.75 2.65 7.6 LAYER kirov_rearskeleton
+BOX kr_radiator_fins POS -14.82 -1 -15.8 SIZE 0.1 2.25 7.1 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -19 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -18.28 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -17.56 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -16.84 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -16.12 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -15.4 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -14.68 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -13.96 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -13.24 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS -15.02 -1 -12.52 SIZE 0.46 2.35 0.16 ROT 0 18 0 LAYER kirov_rearskeleton
+BOX kr_glow_amber POS -15.08 -1 -4.8 SIZE 0.08 0.24 4.2 LAYER kirov_rearskeleton
+BOX kr_glow_cyan POS -15.08 -1 -25.4 SIZE 0.08 0.24 3.6 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -15.55 -1 -22.2 RAD 0.42 LEN 1.45 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_copper POS -16.05 -1 -22.2 RAD 0.28 LEN 0.85 SEG 12 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.7619 -21.3113 SIZE 0.26 0.5362 0.22 ROT -15 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.3495 -21.5495 SIZE 0.26 0.5362 0.22 ROT -45 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.1113 -21.9619 SIZE 0.26 0.5362 0.22 ROT -75 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.1113 -22.4381 SIZE 0.26 0.5362 0.22 ROT -105 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.3495 -22.8505 SIZE 0.26 0.5362 0.22 ROT -135 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -0.7619 -23.0887 SIZE 0.26 0.5362 0.22 ROT -165 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.2381 -23.0887 SIZE 0.26 0.5362 0.22 ROT -195 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.6505 -22.8505 SIZE 0.26 0.5362 0.22 ROT -225 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.8887 -22.4381 SIZE 0.26 0.5362 0.22 ROT -255 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.8887 -21.9619 SIZE 0.26 0.5362 0.22 ROT -285 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.6505 -21.5495 SIZE 0.26 0.5362 0.22 ROT -315 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -17.25 -1.2381 -21.3113 SIZE 0.26 0.5362 0.22 ROT -345 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS -17.25 -1 -22.2 RAD 0.22 LEN 0.36 SEG 12 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS 14.55 -1 -5.6 SIZE 0.95 2.75 8.8 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS 14.55 -1 -24.2 SIZE 0.95 2.75 9.2 LAYER kirov_rearskeleton
+BOX kr_cobalt_trim POS 14.68 -1 -10.9 SIZE 1.05 2.85 2.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 14.72 -1 -8.8 SIZE 0.88 2.45 2.05 LAYER kirov_rearskeleton
+BOX kr_dark_steel POS 14.42 -1 -15.8 SIZE 0.75 2.65 7.6 LAYER kirov_rearskeleton
+BOX kr_radiator_fins POS 14.82 -1 -15.8 SIZE 0.1 2.25 7.1 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -19 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -18.28 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -17.56 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -16.84 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -16.12 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -15.4 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -14.68 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -13.96 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -13.24 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 15.02 -1 -12.52 SIZE 0.46 2.35 0.16 ROT 0 -18 0 LAYER kirov_rearskeleton
+BOX kr_glow_amber POS 15.08 -1 -4.8 SIZE 0.08 0.24 4.2 LAYER kirov_rearskeleton
+BOX kr_glow_cyan POS 15.08 -1 -25.4 SIZE 0.08 0.24 3.6 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 15.55 -1 -22.2 RAD 0.42 LEN 1.45 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_copper POS 16.05 -1 -22.2 RAD 0.28 LEN 0.85 SEG 12 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.7619 -21.3113 SIZE 0.26 0.5362 0.22 ROT -15 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.3495 -21.5495 SIZE 0.26 0.5362 0.22 ROT -45 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.1113 -21.9619 SIZE 0.26 0.5362 0.22 ROT -75 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.1113 -22.4381 SIZE 0.26 0.5362 0.22 ROT -105 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.3495 -22.8505 SIZE 0.26 0.5362 0.22 ROT -135 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -0.7619 -23.0887 SIZE 0.26 0.5362 0.22 ROT -165 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.2381 -23.0887 SIZE 0.26 0.5362 0.22 ROT -195 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.6505 -22.8505 SIZE 0.26 0.5362 0.22 ROT -225 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.8887 -22.4381 SIZE 0.26 0.5362 0.22 ROT -255 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.8887 -21.9619 SIZE 0.26 0.5362 0.22 ROT -285 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.6505 -21.5495 SIZE 0.26 0.5362 0.22 ROT -315 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 17.25 -1.2381 -21.3113 SIZE 0.26 0.5362 0.22 ROT -345 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 17.25 -1 -22.2 RAD 0.22 LEN 0.36 SEG 12 ROT 0 0 90 LAYER kirov_rearskeleton
+
+# --- Twin Forward-Firing Heavy Flank Axial Particle-Lance / Coilgun Nacelles ---
+BOX kr_armor_bronze POS 11.4 -1.05 0.6 SIZE 3.15 2.85 5.4 LAYER kirov_rearskeleton
+BOX kr_cobalt_trim POS 12.88 -0.5 0.8 SIZE 0.55 1.45 4.2 LAYER kirov_rearskeleton
+WEDGE kr_tan_alloy POS 11.4 0.67 1.4 SIZE 2.45 0.72 3.6 LAYER kirov_rearskeleton
+BOX kr_radiator_fins POS 11.4 -2.53 0.6 SIZE 2.25 0.16 4.2 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 11.82 -1.57 5.8 RAD 0.96 LEN 6.2 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS 11.82 -1.57 4.4 RAD 1.12 LEN 1.45 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 11.82 -1.57 6.8 RAD 1.06 LEN 0.55 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS 11.82 -1.57 8.9 RAD 0.82 LEN 1.25 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_amber POS 11.82 -1.57 9.55 RAD 0.56 LEN 0.18 SEG 16 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 11.82 -0.53 5.8 SIZE 1.15 0.48 4.6 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS 10.68 -1.2 10.6 RAD 0.34 LEN 16.8 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 10.68 -1.2 5.2 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 10.68 -1.2 8.6 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 10.68 -1.2 12 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 10.68 -1.2 15.4 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 10.68 -1.2 17.8 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_glow_cyan POS 10.68 -0.84 11.2 SIZE 0.12 0.08 13.8 LAYER kirov_rearskeleton
+CYL kr_chrome POS 10.68 -1.2 18.85 RAD 0.44 LEN 0.48 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 10.68 -1.2 19.22 RAD 0.32 LEN 0.28 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_flank_lance_port 10.68 -1.2 19.45 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS -11.4 -1.05 0.6 SIZE 3.15 2.85 5.4 LAYER kirov_rearskeleton
+BOX kr_cobalt_trim POS -12.88 -0.5 0.8 SIZE 0.55 1.45 4.2 LAYER kirov_rearskeleton
+WEDGE kr_tan_alloy POS -11.4 0.67 1.4 SIZE 2.45 0.72 3.6 LAYER kirov_rearskeleton
+BOX kr_radiator_fins POS -11.4 -2.53 0.6 SIZE 2.25 0.16 4.2 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -11.82 -1.57 5.8 RAD 0.96 LEN 6.2 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS -11.82 -1.57 4.4 RAD 1.12 LEN 1.45 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -11.82 -1.57 6.8 RAD 1.06 LEN 0.55 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS -11.82 -1.57 8.9 RAD 0.82 LEN 1.25 SEG 18 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_amber POS -11.82 -1.57 9.55 RAD 0.56 LEN 0.18 SEG 16 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -11.82 -0.53 5.8 SIZE 1.15 0.48 4.6 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS -10.68 -1.2 10.6 RAD 0.34 LEN 16.8 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS -10.68 -1.2 5.2 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS -10.68 -1.2 8.6 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS -10.68 -1.2 12 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS -10.68 -1.2 15.4 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS -10.68 -1.2 17.8 RAD 0.46 LEN 0.65 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_glow_cyan POS -10.68 -0.84 11.2 SIZE 0.12 0.08 13.8 LAYER kirov_rearskeleton
+CYL kr_chrome POS -10.68 -1.2 18.85 RAD 0.44 LEN 0.48 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS -10.68 -1.2 19.22 RAD 0.32 LEN 0.28 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_flank_lance_stbd -10.68 -1.2 19.45 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -8.2 2.2 0.2 RAD 0.42 LEN 2.4 SEG 14 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS -8.2 3.65 0.2 RAD 0.92 LEN 0.55 SEG 18 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS -8.2 3.98 0.2 RAD 0.45 LEN 0.14 SEG 14 LAYER kirov_rearskeleton
+
+# --- Stern Transom, 4-Nozzle Fusion Drive Cluster, Exhaust Manifolds & Baffles ---
+BOX kr_reactor_bulkhead POS 0 -1 -29.15 SIZE 18.8 10.6 0.95 LAYER kirov_rearskeleton
+BOX kr_reactor_bulkhead POS 0 -1 -29.05 SIZE 26.2 4.4 0.85 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS 0 3.85 -29.75 SIZE 14.8 1.35 1.15 LAYER kirov_rearskeleton
+BOX kr_armor_bronze POS 0 -5.85 -29.75 SIZE 14.8 1.35 1.15 LAYER kirov_rearskeleton
+CYL kr_armor_bronze POS 0 1.95 -30.033 RAD 2.5792 LEN 1.316 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 0 1.95 -30.879 RAD 2.3808 LEN 0.564 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS 0 1.95 -31.443 RAD 2.2816 LEN 0.752 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 2.3808 1.95 -31.302 SIZE 0.24 0.8432 1.034 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 1.6835 3.6335 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 45 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 0 4.3308 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -1.6835 3.6335 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 135 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -2.3808 1.95 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 180 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -1.6835 0.2665 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 225 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 0 -0.4308 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 270 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 1.6835 0.2665 -31.302 SIZE 0.24 0.8432 1.034 ROT 0 0 315 LAYER kirov_rearskeleton
+CYL kr_engine_plasma POS 0 1.95 -31.866 RAD 1.984 LEN 0.14 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 0 1.95 -31.946 RAD 1.0416 LEN 0.06 SEG 24 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_engine_main_upper 0 1.95 -32.066 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 0 -3.65 -29.955 RAD 2.8288 LEN 1.26 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 0 -3.65 -30.765 RAD 2.6112 LEN 0.54 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS 0 -3.65 -31.305 RAD 2.5024 LEN 0.72 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 2.6112 -3.65 -31.17 SIZE 0.24 0.9248 0.99 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 1.8464 -1.8036 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 45 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 0 -1.0388 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -1.8464 -1.8036 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 135 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -2.6112 -3.65 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 180 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -1.8464 -5.4964 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 225 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 0 -6.2612 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 270 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 1.8464 -5.4964 -31.17 SIZE 0.24 0.9248 0.99 ROT 0 0 315 LAYER kirov_rearskeleton
+CYL kr_engine_plasma POS 0 -3.65 -31.71 RAD 2.176 LEN 0.14 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 0 -3.65 -31.79 RAD 1.1424 LEN 0.06 SEG 24 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_engine_main_lower 0 -3.65 -31.91 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 6.45 -1.05 -29.743 RAD 1.5392 LEN 1.036 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 6.45 -1.05 -30.409 RAD 1.4208 LEN 0.444 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS 6.45 -1.05 -30.853 RAD 1.3616 LEN 0.592 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 7.8708 -1.05 -30.742 SIZE 0.24 0.5032 0.814 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 7.4547 -0.0453 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 45 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 6.45 0.3708 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 5.4453 -0.0453 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 135 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 5.0292 -1.05 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 180 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 5.4453 -2.0547 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 225 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 6.45 -2.4708 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 270 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 7.4547 -2.0547 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 315 LAYER kirov_rearskeleton
+CYL kr_engine_plasma POS 6.45 -1.05 -31.186 RAD 1.184 LEN 0.14 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 6.45 -1.05 -31.266 RAD 0.6216 LEN 0.06 SEG 24 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_engine_aux_port 6.45 -1.05 -31.386 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -6.45 -1.05 -29.743 RAD 1.5392 LEN 1.036 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -6.45 -1.05 -30.409 RAD 1.4208 LEN 0.444 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_dark_steel POS -6.45 -1.05 -30.853 RAD 1.3616 LEN 0.592 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -5.0292 -1.05 -30.742 SIZE 0.24 0.5032 0.814 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -5.4453 -0.0453 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 45 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -6.45 0.3708 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -7.4547 -0.0453 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 135 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -7.8708 -1.05 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 180 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -7.4547 -2.0547 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 225 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -6.45 -2.4708 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 270 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -5.4453 -2.0547 -30.742 SIZE 0.24 0.5032 0.814 ROT 0 0 315 LAYER kirov_rearskeleton
+CYL kr_engine_plasma POS -6.45 -1.05 -31.186 RAD 1.184 LEN 0.14 SEG 28 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS -6.45 -1.05 -31.266 RAD 0.6216 LEN 0.06 SEG 24 ROT 90 0 0 LAYER kirov_rearskeleton
+PT kirov_engine_aux_stbd -6.45 -1.05 -31.386 LAYER kirov_rearskeleton
+BOX kr_dark_steel POS -10.4 -1 -29.65 SIZE 2.45 7.6 0.72 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -9.45 -1 -30.35 SIZE 0.18 7.25 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -9.93 -1 -30.35 SIZE 0.18 6.8 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -10.41 -1 -30.35 SIZE 0.18 6.35 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -10.89 -1 -30.35 SIZE 0.18 5.9 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -11.37 -1 -30.35 SIZE 0.18 5.45 1.15 LAYER kirov_rearskeleton
+BOX kr_glow_amber POS -12.1 -1 -29.75 SIZE 0.14 3.6 0.16 LAYER kirov_rearskeleton
+BOX kr_dark_steel POS 10.4 -1 -29.65 SIZE 2.45 7.6 0.72 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 9.45 -1 -30.35 SIZE 0.18 7.25 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 9.93 -1 -30.35 SIZE 0.18 6.8 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 10.41 -1 -30.35 SIZE 0.18 6.35 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 10.89 -1 -30.35 SIZE 0.18 5.9 1.15 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 11.37 -1 -30.35 SIZE 0.18 5.45 1.15 LAYER kirov_rearskeleton
+BOX kr_glow_amber POS 12.1 -1 -29.75 SIZE 0.14 3.6 0.16 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -6.15 -2.55 -32.25 RAD 0.34 LEN 6.1 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -3.15 -2.55 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -3.15 -2.55 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -9.15 -2.55 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -9.15 -2.55 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_chrome POS -6.15 -2.55 -32.25 RAD 0.43 LEN 0.42 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -6.15 -4.45 -32.25 RAD 0.34 LEN 6.1 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -3.15 -4.45 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -3.15 -4.45 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS -9.15 -4.45 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS -9.15 -4.45 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_chrome POS -6.15 -4.45 -32.25 RAD 0.43 LEN 0.42 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS -8.95 -3.5 -32.15 SIZE 0.55 2.85 0.72 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 6.15 -2.55 -32.25 RAD 0.34 LEN 6.1 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 3.15 -2.55 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 3.15 -2.55 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 9.15 -2.55 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 9.15 -2.55 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_chrome POS 6.15 -2.55 -32.25 RAD 0.43 LEN 0.42 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 6.15 -4.45 -32.25 RAD 0.34 LEN 6.1 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 3.15 -4.45 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 3.15 -4.45 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_gunmetal POS 9.15 -4.45 -30.8 RAD 0.34 LEN 2.95 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_copper POS 9.15 -4.45 -32.18 RAD 0.42 LEN 0.36 SEG 14 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_chrome POS 6.15 -4.45 -32.25 RAD 0.43 LEN 0.42 SEG 14 ROT 0 0 90 LAYER kirov_rearskeleton
+BOX kr_tan_alloy POS 8.95 -3.5 -32.15 SIZE 0.55 2.85 0.72 LAYER kirov_rearskeleton
+CYL kr_tan_alloy POS 4.2 -0.85 -31.8 RAD 0.24 LEN 4.6 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_cobalt_trim POS 4.2 -0.85 -32.6 RAD 0.34 LEN 0.45 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+CYL kr_glow_cyan POS 4.2 -0.85 -34.25 RAD 0.18 LEN 0.32 SEG 12 ROT 90 0 0 LAYER kirov_rearskeleton
+BOX kr_gunmetal POS 0 -0.78 -29.85 SIZE 2.35 1.55 1.35 LAYER kirov_rearskeleton
+
+# --- Articulated Stern Defensive 2-Axis Point-Defense Tail Turret (Aiming Aft -Z) ---
+REF #kirov_stern_pd_head POS 0 -0.78 -30.55 ROT 0 180 0 LAYER kirov_rearskeleton
+REF #kirov_stern_pd_barrels POS 0 -0.78 -30.55 ROT -8 180 0 LAYER kirov_rearskeleton
