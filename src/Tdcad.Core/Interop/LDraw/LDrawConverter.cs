@@ -284,6 +284,57 @@ public static class LDrawConverter
             return bb;
         }
 
+        var dirCaseCache = new Dictionary<string, Dictionary<string, string>>(StringComparer.OrdinalIgnoreCase);
+
+        string? TryFindCaseInsensitive(string candidatePath)
+        {
+            if (File.Exists(candidatePath))
+                return Path.GetFullPath(candidatePath);
+
+            // Fast path: LDraw library files are typically all-lowercase on disk
+            string? dir = Path.GetDirectoryName(candidatePath);
+            string fileName = Path.GetFileName(candidatePath);
+            if (string.IsNullOrEmpty(dir) || string.IsNullOrEmpty(fileName))
+                return null;
+
+            string lowerInDir = Path.Combine(dir, fileName.ToLowerInvariant());
+            if (File.Exists(lowerInDir))
+                return Path.GetFullPath(lowerInDir);
+
+            // Resolve intermediate subdirectory case if needed (e.g. s\3001S01.DAT)
+            if (!Directory.Exists(dir))
+            {
+                string? parent = Path.GetDirectoryName(dir);
+                string subName = Path.GetFileName(dir);
+                if (!string.IsNullOrEmpty(parent) && Directory.Exists(parent))
+                {
+                    string lowerSub = Path.Combine(parent, subName.ToLowerInvariant());
+                    if (Directory.Exists(lowerSub))
+                        dir = lowerSub;
+                    else
+                        return null;
+                }
+                else
+                {
+                    return null;
+                }
+            }
+
+            if (!dirCaseCache.TryGetValue(dir, out var fileMap))
+            {
+                fileMap = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                try
+                {
+                    foreach (string f in Directory.EnumerateFiles(dir))
+                        fileMap.TryAdd(Path.GetFileName(f), f);
+                }
+                catch { }
+                dirCaseCache[dir] = fileMap;
+            }
+
+            return fileMap.TryGetValue(fileName, out string? actual) ? Path.GetFullPath(actual) : null;
+        }
+
         string? ResolveFilePath(string rawRef, string currentDir)
         {
             string norm = rawRef.Trim().Replace('\\', Path.DirectorySeparatorChar).Replace('/', Path.DirectorySeparatorChar);
@@ -302,7 +353,8 @@ public static class LDrawConverter
             ];
             foreach (string c in candidates)
             {
-                if (File.Exists(c)) return Path.GetFullPath(c);
+                string? found = TryFindCaseInsensitive(c);
+                if (found is not null) return found;
             }
             return null;
         }

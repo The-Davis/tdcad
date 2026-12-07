@@ -1,6 +1,9 @@
 using System.Globalization;
 using System.Text;
+using Tdcad.Core.Export;
 using Tdcad.Core.Interop.LDraw;
+using Tdcad.Core.Parser;
+using Tdcad.Core.Scene;
 
 if (args.Length == 0 || args[0] is "-h" or "--help")
 {
@@ -181,6 +184,69 @@ switch (command)
         return 0;
     }
 
+    case "export-blend":
+    {
+        string? input = GetArg("--in");
+        if (string.IsNullOrWhiteSpace(input) || !File.Exists(input))
+        {
+            Console.Error.WriteLine("Missing or invalid --in <model.tdcad|model.ldr|model.mpd>");
+            return 2;
+        }
+
+        string fullInput = Path.GetFullPath(input);
+        string output = Path.GetFullPath(GetArg("--out", Path.ChangeExtension(fullInput, ".blend"))!);
+        string ext = Path.GetExtension(fullInput).ToLowerInvariant();
+
+        Tdcad.Core.Document.TdcadDocument doc;
+        string? baseDir = Path.GetDirectoryName(fullInput);
+
+        if (ext is ".ldr" or ".mpd" or ".dat")
+        {
+            var (tdcadSrc, _, rep) = LDrawConverter.ConvertModelToTdcad(fullInput, opts);
+            if (HasFlag("--save-tdcad"))
+            {
+                string tdcadOut = Path.ChangeExtension(output, ".tdcad");
+                File.WriteAllText(tdcadOut, tdcadSrc, new UTF8Encoding(false));
+            }
+            doc = TdcadParser.Parse(tdcadSrc, fullInput);
+            Console.WriteLine($"Converted LDraw '{Path.GetFileName(fullInput)}': {rep.FinalFaces:N0} faces | Bounds: {rep.BoundsMeters.Size.X:0.0}W x {rep.BoundsMeters.Size.Y:0.0}H x {rep.BoundsMeters.Size.Z:0.0}L");
+        }
+        else
+        {
+            string tdcadSrc = File.ReadAllText(fullInput);
+            doc = TdcadParser.Parse(tdcadSrc, fullInput);
+        }
+
+        var scene = SceneBuilder.Build(doc);
+        string engineArg = GetArg("--engine", "cycles")!;
+        var blendOpts = new BlenderExportOptions
+        {
+            ModelName = Path.GetFileNameWithoutExtension(output),
+            RenderEngine = engineArg.Equals("eevee", StringComparison.OrdinalIgnoreCase)
+                ? BlenderRenderEngine.Eevee
+                : BlenderRenderEngine.Cycles,
+            SplitObjectsByLayer = !HasFlag("--single-mesh"),
+            IncludeCameraAndLighting = !HasFlag("--no-studio"),
+            IncludeAnchorsAndLines = !HasFlag("--no-anchors"),
+            PackTextures = !HasFlag("--no-pack"),
+            BlenderExecutablePath = GetArg("--blender")
+        };
+
+        var result = await BlenderExporter.ExportBlendAsync(scene, output, null, baseDir, blendOpts);
+        if (!result.Success)
+        {
+            Console.Error.WriteLine($"Blender export failed: {result.ErrorMessage}");
+            if (!string.IsNullOrWhiteSpace(result.LogOutput))
+                Console.Error.WriteLine(result.LogOutput);
+            return 1;
+        }
+
+        double kb = File.Exists(result.OutputPath) ? new FileInfo(result.OutputPath).Length / 1024.0 : 0.0;
+        Console.WriteLine($"Exported Blender scene: {result.OutputPath} ({kb:0.#} KB) [Blender {result.BlenderVersion}]");
+        Console.WriteLine($"  Meshes: {result.MeshObjectCount} | Polygons: {result.PolygonCount:N0} | Materials: {result.MaterialCount} | Packed Textures: {result.PackedTextureCount}");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -195,6 +261,7 @@ static void PrintHelp()
         Usage:
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
           dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- export-blend --in <model.tdcad|model.ldr|model.mpd> [--out <model.blend>] [--ldraw ldraw] [--scale 0.10] [--engine cycles|eevee] [--single-mesh] [--no-studio] [--no-anchors] [--save-tdcad]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]
