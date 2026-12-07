@@ -57,10 +57,20 @@ $$k_{\text{custom}} = \frac{L_{\text{known}}}{L_{\text{LDU}}}$$
 
 ---
 
-## 3. Combining Starships & Fighters in Film Studio Scenes
-When composing multi-scale battles in **Film Studio**, normalize every actor to **1:1 real-world meters** using `ScaleConversionRules` (`src/Tdcad.Core/FilmStudio/ScaleConversionRules.cs`):
-- **Starships built at `0.10` CAD scale** (like `Avenger_Modernized.tdcad`): multiply transform by `5.107527` (`130.2 u -> 665.0 m`).
-- **Starships imported directly at `--scale 0.510753`**: already `1:1` meters (`scale = 1.0`).
-- **Fighters imported at `--scale 0.01875`** (or `L_known / L_LDU`): already `1:1` meters (`scale = 1.0`).
-- **Relative to Avenger-native `130.2 u` space** (if keeping Avenger at `scale = 1.0`): scale any other model by:
-  $$s_{\text{inAvengerSpace}} = \frac{L_{\text{canonical, m}}}{5.107527 \times L_{\text{currentCadUnits}}}$$
+## 3. Model Registry (`Models\model_registry.json`) & Multi-Scale Scene Composition
+Registered models, their measured CAD dimensions, canonical real-world lengths, and length notes are maintained in **`Models\model_registry.json`** and accessed programmatically via `ModelRegistry` (`src/Tdcad.Core/FilmStudio/ModelRegistry.cs`) or via CLI:
+```powershell
+dotnet run --project src/Tdcad.LDrawCli -- registry list
+dotnet run --project src/Tdcad.LDrawCli -- registry measure --in "Models\MyShip\MyShip.tdcad"
+```
+
+### Currently Registered Modernized Models
+| Registry ID | Model | Scale Class | Measured CAD (`W × H × L`) | Canonical Real Length | Relative Scale vs. Avenger |
+|---|---|---|---:|---:|---:|
+| `avenger_battlecruiser` *(anchor)* | **Avenger Class Battlecruiser** | `CapitalStarship` | `28.88 × 42.25 × 133.88` | **`665.0 m`** | `1.0000×` |
+| `kirov_destroyer` | **Kirov Class Destroyer** | `CapitalStarship` | `34.86 × 24.16 × 96.21` | **`477.9 m`** *(~439 m hull)* | `1.0000×` |
+
+When composing multi-scale renders or Film Studio battles, use `ModelRegistry`:
+- `registry.GetRealWorldScaleFactor(modelId)` → uniform multiplier to bring any registered `.tdcad` model to **1:1 real-world meters**.
+- `registry.GetRelativeScaleFactor(modelId, referenceModelId)` → exact uniform multiplier to place `modelId` into `referenceModelId`'s native CAD space (e.g., `1.0000×` for Kirov beside Avenger, or `~0.037×` for a minifig-scale fighter beside Avenger/Kirov).
+- `registry.FormatCombinedRefLine(modelId, pos, rot, referenceModelId)` → emits a ready-to-paste `REF ... POS ... ROT ... SCALE ...` line for combined `.tdcad` scenes.

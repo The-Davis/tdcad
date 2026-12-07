@@ -10,7 +10,7 @@
 #>
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet("library", "model", "avenger-modernize", "avenger-engine", "avenger-hull-bottom", "avenger-hull-top", "avenger-missile", "avenger-bridge", "avenger-hellgun")]
+    [ValidateSet("library", "model", "folder", "avenger-modernize", "avenger-engine", "avenger-hull-bottom", "avenger-hull-top", "avenger-missile", "avenger-bridge", "avenger-hellgun", "kirov-head", "kirov-spine", "kirov-top-bottomdeck", "kirov-side-decks", "kirov-rear")]
     [string]$Mode,
 
     [string]$LDrawRoot = "ldraw",
@@ -23,6 +23,7 @@ param(
     [switch]$KeepStuds,
     [switch]$NoWeld,
     [switch]$Submodels,
+    [switch]$PreserveRefs,
     [switch]$RawMaterials
 )
 
@@ -30,14 +31,22 @@ $ErrorActionPreference = "Stop"
 $cliArgs = @("run", "--project", "src/Tdcad.LDrawCli/Tdcad.LDrawCli.csproj", "--", $Mode, "--ldraw", $LDrawRoot, "--scale", $Scale.ToString([System.Globalization.CultureInfo]::InvariantCulture))
 
 if ($Mode -eq "library") {
-    $out = if ($OutputPath) { $OutputPath } else { "ldraw_tdcad" }
+    $out = if ($OutputPath) { $OutputPath } elseif ($Mode -eq "folder") {
+    if (-not $InputPath) { throw "Provide -InputPath <directory> for folder mode." }
+    $cliArgs += @("--in", $InputPath)
+    if ($OutputPath) { $cliArgs += @("--out", $OutputPath) }
+} else { "ldraw_tdcad" }
     $cliArgs += @("--out", $out, "--pattern", $Pattern)
     if ($ForModel) { $cliArgs += @("--for-model", $ForModel) }
     if ($MaxCount -gt 0) { $cliArgs += @("--max", $MaxCount.ToString()) }
-} elseif ($Mode -eq "avenger-engine" -or $Mode -eq "avenger-hull-bottom" -or $Mode -eq "avenger-hull-top" -or $Mode -eq "avenger-missile" -or $Mode -eq "avenger-bridge" -or $Mode -eq "avenger-hellgun") {
+} elseif ($Mode -eq "avenger-engine" -or $Mode -eq "avenger-hull-bottom" -or $Mode -eq "avenger-hull-top" -or $Mode -eq "avenger-missile" -or $Mode -eq "avenger-bridge" -or $Mode -eq "avenger-hellgun" -or $Mode -eq "kirov-head" -or $Mode -eq "kirov-spine" -or $Mode -eq "kirov-top-bottomdeck" -or $Mode -eq "kirov-side-decks" -or $Mode -eq "kirov-rear") {
     if ($OutputPath) { $cliArgs += @("--dir", $OutputPath) }
 } elseif ($Mode -eq "avenger-modernize") {
     if ($InputPath)  { $cliArgs += @("--in", $InputPath) }
+    if ($OutputPath) { $cliArgs += @("--out", $OutputPath) }
+} elseif ($Mode -eq "folder") {
+    if (-not $InputPath) { throw "Provide -InputPath <directory> for folder mode." }
+    $cliArgs += @("--in", $InputPath)
     if ($OutputPath) { $cliArgs += @("--out", $OutputPath) }
 } else {
     if (-not $InputPath) { throw "Provide -InputPath <file.ldr> for model mode." }
@@ -48,6 +57,7 @@ if ($Mode -eq "library") {
 if ($KeepStuds)    { $cliArgs += "--keep-studs" }
 if ($NoWeld)       { $cliArgs += "--no-weld" }
 if ($Submodels)    { $cliArgs += "--submodels" }
+if ($PreserveRefs) { $cliArgs += "--preserve-refs" }
 if ($RawMaterials) { $cliArgs += "--raw-materials" }
 
 & dotnet @cliArgs

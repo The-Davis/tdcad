@@ -1,0 +1,137 @@
+using Tdcad.Core.FilmStudio;
+using Tdcad.Core.Math;
+using Tdcad.Core.Parser;
+using Xunit;
+
+namespace Tdcad.Core.Tests;
+
+public class ModelRegistryTests
+{
+    [Fact]
+    public void WorkspaceModelRegistryJson_LoadsAvengerAndKirovWithValidPathsAndMatchingScale()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        Assert.True(File.Exists(regPath), $"Expected workspace model registry at {regPath}");
+
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal("avenger_battlecruiser", reg.CanonicalAnchorId);
+
+        var avenger = reg.GetById("avenger_battlecruiser");
+        var kirov = reg.GetById("kirov_destroyer");
+        Assert.NotNull(avenger);
+        Assert.NotNull(kirov);
+
+        Assert.Equal(665.0, avenger!.CanonicalLengthMeters, 2);
+        Assert.Equal(ModelScaleClass.CapitalStarship, avenger.ScaleClass);
+        Assert.Equal(ModelScaleClass.CapitalStarship, kirov!.ScaleClass);
+        Assert.InRange(kirov.CanonicalLengthMeters, 470.0, 505.0);
+        Assert.False(string.IsNullOrWhiteSpace(avenger.LengthNotes));
+        Assert.False(string.IsNullOrWhiteSpace(kirov.LengthNotes));
+
+        // Kirov and Avenger share the exact same capital-starship CAD scale (~1.000x relative)
+        double kirovVsAvenger = reg.GetRelativeScaleFactor("kirov_destroyer", "avenger_battlecruiser");
+        Assert.InRange(kirovVsAvenger, 0.99, 1.01);
+
+        // Both registered .tdcad root files exist and parse cleanly with zero diagnostics
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer" })
+        {
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+        }
+    }
+
+    [Fact]
+    public void ModelRegistry_ComputesAccurateCrossScaleFactorsForMinifigAircraftAndRealMeterModels()
+    {
+        var reg = ModelRegistry.CreateBuiltInDefault();
+
+        // Register a hypothetical minifig-scale carrier fighter (11.0 m real, 58.6 CAD units at 0.10 LDU)
+        reg.AddOrUpdate(new ModelRegistryEntry
+        {
+            Id = "f09_valkyrie",
+            DisplayName = "F-09 Valkyrie Carrier Fighter",
+            Role = "Carrier Fighter",
+            RelativeModelPath = "Fighters/Valkyrie.tdcad",
+            ScaleClass = ModelScaleClass.MinifigAircraft,
+            CanonicalLengthMeters = 11.0,
+            RawLduLength = 586.0,
+            CadImportScale = 0.10,
+            CadDimensions = new ModelDimensions3D(64.8, 19.7, 58.6),
+            LengthNotes = "Minifig-scale carrier fighter (11.0 m real length)."
+        });
+
+        // Register a hypothetical 1:1 real-meter orbital station module (100.0 m real, 100.0 CAD units)
+        reg.AddOrUpdate(new ModelRegistryEntry
+        {
+            Id = "orbital_drydock",
+            DisplayName = "Orbital Drydock",
+            Role = "Station",
+            RelativeModelPath = "Stations/Drydock.tdcad",
+            ScaleClass = ModelScaleClass.RealWorldMeters,
+            CanonicalLengthMeters = 100.0,
+            CadImportScale = 1.0,
+            CadDimensions = new ModelDimensions3D(40.0, 30.0, 100.0),
+            LengthNotes = "Authored directly 1:1 in meters."
+        });
+
+        // Fighter placed into Avenger space should scale down so its CAD length = 11.0 / 665.0 * 133.878 ≈ 2.214 units!
+        double fighterInAvenger = reg.GetRelativeScaleFactor("f09_valkyrie", "avenger_battlecruiser");
+        double fighterScaledLen = 58.6 * fighterInAvenger;
+        double expectedRatio = 11.0 / 665.0;
+        Assert.InRange(fighterScaledLen / 133.878, expectedRatio - 0.0005, expectedRatio + 0.0005);
+
+        // Real-meter station placed into real-world 1:1 space should have scale = 1.0
+        Assert.Equal(1.0, reg.GetRealWorldScaleFactor("orbital_drydock"), 5);
+
+        // FormatCombinedRefLine omits SCALE when 1:1 (Kirov in Avenger space) and emits SCALE when cross-scale!
+        string kirovRef = reg.FormatCombinedRefLine("kirov_destroyer", new Vec3(60, 0, -20), Vec3.Zero, referenceModelId: "avenger_battlecruiser");
+        Assert.Contains("Kirov Class Destroyer/Kirov.tdcad", kirovRef);
+        Assert.Contains("POS 60 0 -20", kirovRef);
+
+        string fighterRef = reg.FormatCombinedRefLine("f09_valkyrie", new Vec3(20, 5, 10), new Vec3(0, 15, 0), referenceModelId: "avenger_battlecruiser", layer: "fighters");
+        Assert.Contains("SCALE ", fighterRef);
+        Assert.Contains("ROT 0 15 0", fighterRef);
+        Assert.Contains("LAYER fighters", fighterRef);
+    }
+
+    [Fact]
+    public void ModelRegistry_RoundTripsCleanlyThroughJsonFile()
+    {
+        string tempPath = Path.Combine(Path.GetTempPath(), $"tdcad_reg_{Guid.NewGuid():N}.json");
+        try
+        {
+            var original = ModelRegistry.CreateBuiltInDefault();
+            original.SaveToFile(tempPath);
+
+            string rawJson = File.ReadAllText(tempPath);
+            Assert.Contains("\"+Z\"", rawJson); // Clean unescaped forward axis
+
+            var loaded = ModelRegistry.LoadFromFile(tempPath);
+            Assert.Equal(original.CanonicalAnchorId, loaded.CanonicalAnchorId);
+            Assert.Equal(original.Models.Count, loaded.Models.Count);
+            Assert.Equal(original.GetById("kirov_destroyer")!.LengthNotes, loaded.GetById("kirov_destroyer")!.LengthNotes);
+        }
+        finally
+        {
+            if (File.Exists(tempPath)) File.Delete(tempPath);
+        }
+    }
+
+    private static string? FindWorkspaceRoot()
+    {
+        var dir = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && dir is not null; i++)
+        {
+            if (File.Exists(Path.Combine(dir.FullName, "tdcad.slnx")))
+                return dir.FullName;
+            dir = dir.Parent;
+        }
+        return null;
+    }
+}

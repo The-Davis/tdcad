@@ -616,6 +616,285 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void LDrawConverter_PreservesExternalSubmodelRefsForKirovClassDestroyer()
+    {
+        string? repoRoot = FindWorkspaceRoot();
+        if (repoRoot is null) return;
+        string kirovDir = Path.Combine(repoRoot, "Models", "Kirov Class Destroyer");
+        string kirovRoot = Path.Combine(kirovDir, "Kirov.tdcad");
+        if (!File.Exists(kirovRoot)) return;
+
+        var doc = TdcadParser.Parse(File.ReadAllText(kirovRoot), kirovRoot);
+        Assert.Empty(doc.Diagnostics);
+
+        // Root Kirov.tdcad preserves its two top-level sub-model REFs instead of inlining geometry
+        var rootRefs = doc.Lines.Select(l => l.Element).OfType<RefElement>().ToList();
+        Assert.Equal(2, rootRefs.Count);
+        Assert.Contains(rootRefs, r => r.Target == "Kirov_rear_Modernized.tdcad");
+        Assert.Contains(rootRefs, r => r.Target == "Kirov_forehull.tdcad");
+
+        // Nested Kirov_rear_Modernized.tdcad preserves all 7 angled/flipped modernized sub-model REFs
+        string rearPath = Path.Combine(kirovDir, "Kirov_rear_Modernized.tdcad");
+        var rearDoc = TdcadParser.Parse(File.ReadAllText(rearPath), rearPath);
+        Assert.Empty(rearDoc.Diagnostics);
+        Assert.Equal(7, rearDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => !r.Target.StartsWith('#')));
+
+        // Full recursive SceneBuilder resolution produces the exact 100%-modernized Kirov bounds!
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.TotalBounds.IsValid);
+        Assert.InRange(scene.TotalBounds.Size.X, 34.0, 41.0);
+        Assert.InRange(scene.TotalBounds.Size.Y, 23.0, 28.0);
+        Assert.InRange(scene.TotalBounds.Size.Z, 95.0, 102.0);
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesTwelveValidKirovPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateKirovTextures(tempDir);
+            string[] expected =
+            [
+                "kirov_armor_bronze.png",
+                "kirov_cobalt_trim.png",
+                "kirov_deck_gunmetal.png",
+                "kirov_sensor_viewport.png",
+                "kirov_radiator_fins.png",
+                "kirov_spine_machinery.png",
+                "kirov_citadel_armor.png",
+                "kirov_turret_plating.png",
+                "kirov_broadside_armor.png",
+                "kirov_broadside_casemate.png",
+                "kirov_reactor_bulkhead.png",
+                "kirov_engine_plasma.png"
+            ];
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expected)
+            {
+                string p = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(p), $"Expected Kirov texture {name}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 2048);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void KirovRearBuilder_ProducesCompleteAftCoreAndSuperstructureWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_rear_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            // Build all aft deck dependencies into tempDir so Kirov_rear_Modernized resolves all 7 REFs!
+            KirovTopBottomDeckBuilder.BuildStandaloneDeck(tempDir);
+            KirovSideDeckBuilder.BuildStandaloneSideDecks(tempDir);
+            var rep = KirovRearBuilder.BuildStandaloneRear(tempDir);
+
+            Assert.Equal(3, rep.ArticulatedTurretCount);
+            Assert.Equal(4, rep.MainEngineNozzleCount);
+            Assert.Equal(12, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.RearSkeletonSubmodelPath));
+            Assert.True(File.Exists(rep.RearSubmodelPath));
+
+            var skelDoc = TdcadParser.Parse(File.ReadAllText(rep.RearSkeletonSubmodelPath), rep.RearSkeletonSubmodelPath);
+            var rearDoc = TdcadParser.Parse(File.ReadAllText(rep.RearSubmodelPath), rep.RearSubmodelPath);
+            Assert.Empty(skelDoc.Diagnostics);
+            Assert.Empty(rearDoc.Diagnostics);
+
+            Assert.True(skelDoc.Submodels.ContainsKey("kirov_stern_pd_head"));
+            Assert.True(skelDoc.Submodels.ContainsKey("kirov_stern_pd_barrels"));
+            Assert.True(rearDoc.Submodels.ContainsKey("kirov_rear_neck_pd_head"));
+            Assert.True(rearDoc.Submodels.ContainsKey("kirov_rear_neck_pd_barrels"));
+            Assert.True(rearDoc.Submodels.ContainsKey("kirov_rear_radar_array"));
+
+            var skelScene = SceneBuilder.Build(skelDoc);
+            Assert.True(skelScene.Triangles.Count > 3_000, $"Expected high-res rearskeleton mesh (>3k tris), got {skelScene.Triangles.Count}");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_engine_main_upper");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_engine_main_lower");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_engine_aux_port");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_engine_aux_stbd");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_flank_lance_port");
+            Assert.Contains(skelScene.Points, p => p.Name == "kirov_stern_pd_muzzle_left");
+            Assert.Equal("textures/kirov_reactor_bulkhead.png", skelScene.Materials["kr_reactor_bulkhead"].TexturePath);
+            Assert.Equal("textures/kirov_engine_plasma.png", skelScene.Materials["kr_engine_plasma"].TexturePath);
+
+            var rearScene = SceneBuilder.Build(rearDoc);
+            Assert.True(rearScene.Triangles.Count > 15_000, $"Expected full modernized Kirov aft hull mesh (>15k tris), got {rearScene.Triangles.Count}");
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void KirovSideDeckBuilder_ProducesMirroredArticulatedSideDecksWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_sides_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = KirovSideDeckBuilder.BuildStandaloneSideDecks(tempDir);
+            Assert.Equal(2, rep.ArticulatedTurretCountPerDeck);
+            Assert.Equal(2, rep.TorpedoDrumCountPerDeck);
+            Assert.Equal(10, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.SideDeckLeftPath));
+            Assert.True(File.Exists(rep.SideDeckRightPath));
+
+            var docL = TdcadParser.Parse(File.ReadAllText(rep.SideDeckLeftPath), rep.SideDeckLeftPath);
+            var docR = TdcadParser.Parse(File.ReadAllText(rep.SideDeckRightPath), rep.SideDeckRightPath);
+            Assert.Empty(docL.Diagnostics);
+            Assert.Empty(docR.Diagnostics);
+
+            foreach (var doc in new[] { docL, docR })
+            {
+                Assert.True(doc.Submodels.ContainsKey("kirov_side_turret_head"));
+                Assert.True(doc.Submodels.ContainsKey("kirov_side_turret_barrels"));
+                Assert.True(doc.Submodels.ContainsKey("kirov_side_torp_drum"));
+                Assert.True(doc.Submodels.ContainsKey("kirov_side_silo_door_l"));
+                Assert.True(doc.Submodels.ContainsKey("kirov_side_silo_door_r"));
+            }
+
+            var scL = SceneBuilder.Build(docL);
+            var scR = SceneBuilder.Build(docR);
+            Assert.True(scL.Triangles.Count > 2_000, $"Expected high-res side-deckl mesh (>2k tris), got {scL.Triangles.Count}");
+            Assert.True(scR.Triangles.Count > 2_000, $"Expected high-res side-deckr mesh (>2k tris), got {scR.Triangles.Count}");
+            Assert.Contains(scL.Points, p => p.Name == "kirov_side_muzzle_left");
+            Assert.Contains(scL.Points, p => p.Name == "kirov_side_torp_1");
+            Assert.Equal("textures/kirov_broadside_armor.png", scL.Materials["kr_broadside_armor"].TexturePath);
+            Assert.Equal("textures/kirov_broadside_casemate.png", scR.Materials["kr_broadside_casemate"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void KirovTopBottomDeckBuilder_ProducesArticulatedCitadelDeckWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_topbot_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = KirovTopBottomDeckBuilder.BuildStandaloneDeck(tempDir);
+            Assert.Equal(3, rep.ArticulatedTurretCount);
+            Assert.Equal(4, rep.VlsPodCount);
+            Assert.Equal(8, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.DeckSubmodelPath));
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.DeckSubmodelPath), rep.DeckSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_turret_head"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_turret_barrels"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_ciws_head"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_ciws_barrels"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_vls_housing"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_citadel_vls_lid"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 3_000, $"Expected high-res Kirov citadel deck mesh (>3k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_citadel_muzzle_left");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_citadel_muzzle_right");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_citadel_ciws_muzzle_left");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_citadel_vls_1");
+            Assert.Equal("textures/kirov_citadel_armor.png", scene.Materials["kr_citadel_armor"].TexturePath);
+            Assert.Equal("textures/kirov_turret_plating.png", scene.Materials["kr_turret_plating"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void KirovSpineBuilder_ProducesArticulatedDualHalfSpineWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_spine_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = KirovSpineBuilder.BuildStandaloneSpines(tempDir);
+            Assert.Equal(4, rep.ArticulatedTurretCount);
+            Assert.Equal(4, rep.TorpedoCasemateCount);
+            Assert.Equal(6, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.Spine1SubmodelPath));
+            Assert.True(File.Exists(rep.Spine2SubmodelPath));
+
+            var doc1 = TdcadParser.Parse(File.ReadAllText(rep.Spine1SubmodelPath), rep.Spine1SubmodelPath);
+            var doc2 = TdcadParser.Parse(File.ReadAllText(rep.Spine2SubmodelPath), rep.Spine2SubmodelPath);
+            Assert.Empty(doc1.Diagnostics);
+            Assert.Empty(doc2.Diagnostics);
+
+            Assert.True(doc1.Submodels.ContainsKey("kirov_spine_flank_pd_head"));
+            Assert.True(doc1.Submodels.ContainsKey("kirov_spine_flank_pd_barrels"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_dorsal_head"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_dorsal_barrels"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_ventral_head"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_ventral_barrels"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_flank_pd_head"));
+            Assert.True(doc2.Submodels.ContainsKey("kirov_spine_flank_pd_barrels"));
+
+            var sc1 = SceneBuilder.Build(doc1);
+            var sc2 = SceneBuilder.Build(doc2);
+            Assert.True(sc1.Triangles.Count > 1_000, $"Expected high-res spine1 mesh (>1k tris), got {sc1.Triangles.Count}");
+            Assert.True(sc2.Triangles.Count > 2_000, $"Expected high-res spine2 mesh (>2k tris), got {sc2.Triangles.Count}");
+            Assert.Contains(sc1.Points, p => p.Name == "kirov_spine_torp_port_fwd");
+            Assert.Contains(sc1.Points, p => p.Name == "kirov_spine_flank_muzzle_upper");
+            Assert.Contains(sc2.Points, p => p.Name == "kirov_spine_dorsal_muzzle_left");
+            Assert.Contains(sc2.Points, p => p.Name == "kirov_spine_ventral_muzzle_right");
+            Assert.Contains(sc2.Points, p => p.Name == "kirov_spine_torp_stbd_aft");
+            Assert.Equal("textures/kirov_radiator_fins.png", sc2.Materials["kr_radiator_fins"].TexturePath);
+            Assert.Equal("textures/kirov_spine_machinery.png", sc2.Materials["kr_spine_machinery"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void KirovHeadBuilder_ProducesArticulatedHammerheadBowWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_kr_head_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = KirovHeadBuilder.BuildStandaloneHead(tempDir);
+            Assert.Equal(4, rep.ArticulatedTurretCount);
+            Assert.Equal(2, rep.VlsPodCount);
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.HeadSubmodelPath));
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.HeadSubmodelPath), rep.HeadSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("kirov_cheek_turret_head"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_cheek_barrels"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_pd_turret_head"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_pd_barrels"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_vls_pod_housing"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_vls_lid"));
+            Assert.True(doc.Submodels.ContainsKey("kirov_radar_yoke"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 2_000, $"Expected high-res Kirov head mesh (>2k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_cheek_muzzle_upper");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_pd_muzzle_left");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_chin_cannon_muzzle");
+            Assert.Contains(scene.Points, p => p.Name == "kirov_sensor_lance_tip");
+            Assert.True(scene.Materials.ContainsKey("kr_armor_bronze"));
+            Assert.True(scene.Materials.ContainsKey("kr_cobalt_trim"));
+            Assert.True(scene.Materials.ContainsKey("kr_sensor_lit"));
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

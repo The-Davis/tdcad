@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "canonicalAnchorId": "avenger_battlecruiser",
+  "notes": "Canonical TDCAD model scale registry. Capital starships are calibrated to the Avenger Class Battlecruiser = 665.0 m (0.51075269 m/LDU, ~1:1277 physical LEGO scale; 5.10752688 m per 0.10-scale CAD unit).",
+  "models": [
+    {
+      "id": "avenger_battlecruiser",
+      "displayName": "Avenger Class Battlecruiser",
+      "role": "Battlecruiser",
+      "relativeModelPath": "Avenger Class Battlecruiser/Avenger_Modernized.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 665,
+      "hullLengthMeters": 665,
+      "rawLduLength": 1302,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 28.88,
+        "heightY": 42.25,
+        "lengthZ": 133.878
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "Canonical capital-starship scale anchor (665.0 m overall length, including spinal Mass Accelerator Cannon prow). Original LDraw Avenger.ldr = 1302.0 LDU (65.1 LEGO studs) -> 0.51075269 m/LDU (~1:1277 physical LEGO scale). Modernized CAD model measures 133.878 units at 0.10 units/LDU (x4.9672 for 1:1 meters).",
+      "submodels": [
+        "Avenger_Engine_Modernized.tdcad",
+        "Avenger_Hull_Bottom_Modernized.tdcad",
+        "Avenger_Hull_Top_Modernized.tdcad",
+        "Avenger_Bridge_Modernized.tdcad",
+        "Avenger_Hellgun_Base.tdcad",
+        "Avenger_Hellgun_Turret.tdcad",
+        "Avenger_Hellgun_Barrels.tdcad",
+        "Avenger_Missile_Modernized.tdcad"
+      ]
+    },
+    {
+      "id": "kirov_destroyer",
+      "displayName": "Kirov Class Destroyer",
+      "role": "Destroyer",
+      "relativeModelPath": "Kirov Class Destroyer/Kirov.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 477.9,
+      "hullLengthMeters": 439,
+      "rawLduLength": 980,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 34.86,
+        "heightY": 24.16,
+        "lengthZ": 96.21
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~1:1277 physical LEGO scale). Modernized Kirov.tdcad measures 96.21 CAD units -> 477.9 m overall length including starboard bow targeting lance (~439.0 m main hull prow-to-stern; original raw LDraw Kirov.ldr = 980.0 LDU / 500.5 m with longer LEGO antenna).",
+      "submodels": [
+        "Kirov_forehull.tdcad",
+        "Kirov_head_Modernized.tdcad",
+        "Kirov_spine1_Modernized.tdcad",
+        "Kirov_spine2_Modernized.tdcad",
+        "Kirov_rear_Modernized.tdcad",
+        "Kirov_rearskeleton_Modernized.tdcad",
+        "Kirov_top-bottomdeck_Modernized.tdcad",
+        "Kirov_side-deckl_Modernized.tdcad",
+        "Kirov_side-deckr_Modernized.tdcad"
+      ]
+    }
+  ]
+}
