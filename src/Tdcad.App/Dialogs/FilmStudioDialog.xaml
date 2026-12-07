@@ -1,0 +1,98 @@
+<Window x:Class="Tdcad.App.Dialogs.FilmStudioDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:gl="clr-namespace:OpenTK.Wpf;assembly=GLWpfControl"
+        Title="TDCAD Film Studio — Sci-Fi Animation &amp; Movie Renderer"
+        Width="1180" Height="760"
+        MinWidth="900" MinHeight="620"
+        WindowStartupLocation="CenterOwner"
+        Background="#10141C"
+        Foreground="#E2E8F0">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top Controls Bar -->
+        <Border Grid.Row="0" Background="#171E2B" BorderBrush="#2C3545" BorderThickness="1" CornerRadius="4" Padding="10,8" Margin="0,0,0,8">
+            <WrapPanel VerticalAlignment="Center">
+                <TextBlock Text="Scenario:" VerticalAlignment="Center" Foreground="#9FB0C9" FontWeight="SemiBold" Margin="0,0,6,0"/>
+                <ComboBox x:Name="ScenarioCombo" Style="{StaticResource HudComboStyle}" Width="330" Margin="0,0,12,0"
+                          DisplayMemberPath="DisplayName"/>
+
+                <TextBlock Text="Length (s):" VerticalAlignment="Center" Foreground="#9FB0C9" Margin="0,0,5,0"/>
+                <TextBox x:Name="DurationBox" Text="15" Width="48" Padding="4,2" Margin="0,0,12,0"/>
+
+                <TextBlock Text="Seed:" VerticalAlignment="Center" Foreground="#9FB0C9" Margin="0,0,5,0"/>
+                <TextBox x:Name="SeedBox" Text="1337" Width="70" Padding="4,2" Margin="0,0,4,0"/>
+                <Button Content="🎲" Padding="6,2" Margin="0,0,12,0" Click="RandomSeed_Click" ToolTip="Pick a new random choreography seed"/>
+
+                <TextBlock Text="Resolution:" VerticalAlignment="Center" Foreground="#9FB0C9" Margin="0,0,5,0"/>
+                <ComboBox x:Name="ResCombo" Style="{StaticResource HudComboStyle}" Width="118" Margin="0,0,12,0" SelectedIndex="0">
+                    <ComboBoxItem Content="1280 × 720 (HD)"/>
+                    <ComboBoxItem Content="1920 × 1080 (FHD)"/>
+                    <ComboBoxItem Content="960 × 540 (Fast)"/>
+                </ComboBox>
+
+                <TextBlock Text="FPS:" VerticalAlignment="Center" Foreground="#9FB0C9" Margin="0,0,5,0"/>
+                <ComboBox x:Name="FpsCombo" Style="{StaticResource HudComboStyle}" Width="62" Margin="0,0,12,0" SelectedIndex="0">
+                    <ComboBoxItem Content="30"/>
+                    <ComboBoxItem Content="60"/>
+                </ComboBox>
+
+                <Button x:Name="RegenerateBtn" Content="Generate Sequence" Padding="10,3" Margin="0,0,8,0"
+                        Background="#1E3A5F" Foreground="#E0F2FE" BorderBrush="#38BDF8" FontWeight="SemiBold"
+                        Click="Regenerate_Click"/>
+                <Button x:Name="ExportMp4Btn" Content="Export MP4 (Video + Audio)..." Padding="12,3"
+                        Background="#0F5132" Foreground="#D1FAE5" BorderBrush="#34D399" FontWeight="SemiBold"
+                        Click="ExportMp4_Click"/>
+            </WrapPanel>
+        </Border>
+
+        <!-- OpenGL Cinema Preview Viewport -->
+        <Border Grid.Row="1" BorderBrush="#38BDF8" BorderThickness="1.5" Background="#070A12">
+            <Grid>
+                <gl:GLWpfControl x:Name="GlPreview" Render="GlPreview_OnRender"/>
+
+                <!-- Top-left live cinema telemetry overlay -->
+                <Border VerticalAlignment="Top" HorizontalAlignment="Left" Margin="10,8"
+                        Background="#A80C121D" BorderBrush="#4038BDF8" BorderThickness="1" CornerRadius="4" Padding="10,5"
+                        IsHitTestVisible="False">
+                    <StackPanel>
+                        <TextBlock x:Name="BeatCaptionText" Text="LOADING AVENGER FILM RIG..." FontFamily="Consolas" FontSize="12" FontWeight="Bold" Foreground="#38BDF8"/>
+                        <TextBlock x:Name="TelemetryText" Text="Ready" FontFamily="Consolas" FontSize="10.5" Foreground="#CBD5E1"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- Transport & Timeline Scrubber -->
+        <Border Grid.Row="2" Background="#171E2B" BorderBrush="#2C3545" BorderThickness="1" CornerRadius="4" Padding="10,7" Margin="0,8,0,0">
+            <DockPanel LastChildFill="True">
+                <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" Margin="0,0,10,0">
+                    <Button x:Name="PlayPauseBtn" Content="▶ Play" Width="76" Padding="6,3" Margin="0,0,6,0" Click="PlayPause_Click"/>
+                    <Button Content="⏮" Width="32" Padding="4,3" Margin="0,0,6,0" Click="Rewind_Click" ToolTip="Jump to start"/>
+                </StackPanel>
+                <TextBlock x:Name="TimeReadoutText" DockPanel.Dock="Right" VerticalAlignment="Center"
+                           FontFamily="Consolas" FontSize="12" Foreground="#7DD3FC" Margin="10,0,0,0" Text="00.00s / 15.00s"/>
+                <Slider x:Name="TimelineSlider" VerticalAlignment="Center" Minimum="0" Maximum="449" Value="0"
+                        IsSnapToTickEnabled="True" TickFrequency="1" ValueChanged="TimelineSlider_ValueChanged"/>
+            </DockPanel>
+        </Border>
+
+        <!-- Export Status & Progress Bar -->
+        <Grid Grid.Row="3" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="260"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="StatusText" Grid.Column="0" VerticalAlignment="Center" Foreground="#94A3B8" FontSize="11.5"
+                       Text="Tip: Change the Seed or Length and click Generate Sequence for a fresh maneuver &amp; combat choreography."/>
+            <ProgressBar x:Name="ExportProgress" Grid.Column="1" Height="16" Minimum="0" Maximum="100" Value="0"
+                         Background="#1B2230" Foreground="#38BDF8"/>
+        </Grid>
+    </Grid>
+</Window>

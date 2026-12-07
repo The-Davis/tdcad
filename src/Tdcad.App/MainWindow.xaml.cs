@@ -14,6 +14,7 @@ using Tdcad.App.Services;
 using Tdcad.Core.Document;
 using Tdcad.Core.Editing;
 using Tdcad.Core.Export;
+using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Greebling;
 using Tdcad.Core.Math;
 using Tdcad.Core.Modes;
@@ -121,6 +122,25 @@ public partial class MainWindow : Window
         try
         {
             var cmdArgs = Environment.GetCommandLineArgs();
+            int movieIdx = Array.FindIndex(cmdArgs, a => a.Equals("--render-movie", StringComparison.OrdinalIgnoreCase));
+            if (movieIdx >= 0 && movieIdx + 1 < cmdArgs.Length)
+            {
+                string outMp4 = cmdArgs[movieIdx + 1];
+                double dur = (movieIdx + 2 < cmdArgs.Length && double.TryParse(cmdArgs[movieIdx + 2], CultureInfo.InvariantCulture, out double dv)) ? dv : 15.0;
+                int seed = (movieIdx + 3 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 3], CultureInfo.InvariantCulture, out int sv)) ? sv : 1337;
+                int width = (movieIdx + 4 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 4], CultureInfo.InvariantCulture, out int wv)) ? wv : 1280;
+                int height = (movieIdx + 5 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 5], CultureInfo.InvariantCulture, out int hv)) ? hv : 720;
+                int fps = (movieIdx + 6 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 6], CultureInfo.InvariantCulture, out int fv)) ? fv : 30;
+                string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7])) ? cmdArgs[movieIdx + 7] : null;
+
+                string modelDir = FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
+                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir);
+                var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
+                studio.ShowDialog();
+                Dispatcher.BeginInvoke(Close);
+                return;
+            }
+
             int snapIdx = Array.FindIndex(cmdArgs, a => a.Equals("--snapshot", StringComparison.OrdinalIgnoreCase));
             if (snapIdx >= 0 && snapIdx + 2 < cmdArgs.Length)
             {
@@ -942,6 +962,13 @@ public partial class MainWindow : Window
             opts.Value.Style,
             opts.Value.TransparentBg,
             msg => Dispatcher.BeginInvoke(() => StatusText.Text = msg));
+    }
+
+    private void OpenFilmStudio_Click(object s, RoutedEventArgs e)
+    {
+        string modelDir = FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
+        var studio = new FilmStudioDialog(modelDir) { Owner = this };
+        studio.ShowDialog();
     }
 
     private void Exit_Click(object s, RoutedEventArgs e) => Close();
