@@ -110,4 +110,24 @@ public sealed class FilmStudioTests
             if (File.Exists(tmpWav)) File.Delete(tmpWav);
         }
     }
+
+    [Fact]
+    public void ScaleConversionRules_CalibratesStarshipsAndFightersTo665mAvengerAnchor()
+    {
+        // Avenger canonical anchor: 1302 LDU -> 665.0 m
+        Assert.Equal(665.0, ScaleConversionRules.LduToRealMeters(1302.0, ModelScaleClass.CapitalStarship), 6);
+        Assert.Equal(665.0, 130.2 * ScaleConversionRules.StarshipCad010ToRealMeters, 6);
+
+        // Alexandrovna Corvette (463.12 LDU) -> ~236.54 m
+        double corvetteM = ScaleConversionRules.LduToRealMeters(463.12, ModelScaleClass.CapitalStarship);
+        Assert.InRange(corvetteM, 236.0, 237.0);
+
+        // F-09 Valkyrie fighter (586 LDU at minifig scale) -> ~10.99 m (~1/60th of Avenger!)
+        double valkyrieM = ScaleConversionRules.LduToRealMeters(586.0, ModelScaleClass.MinifigAircraft);
+        Assert.InRange(valkyrieM, 10.5, 11.5);
+
+        // Custom known-length helper
+        double customScale = ScaleConversionRules.ComputeLduToMetersForKnownLength(856.0, 16.5);
+        Assert.Equal(16.5, 856.0 * customScale, 6);
+    }
 }
