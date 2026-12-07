@@ -91,6 +91,7 @@ public static class AvengerModernizer
         };
         baseOpts.ExcludedSubmodels.Add("Avenger_Bridge.ldr");
         baseOpts.ExcludedSubmodels.Add("Avenger_Engine.ldr");
+        baseOpts.ExcludedSubmodels.Add("Avenger_Hull_Bottom.ldr");
         baseOpts.ExcludedSubmodels.Add("Avenger_Hellgun.ldr");
         baseOpts.ExcludedParts.Add("2921.dat");
         baseOpts.ExcludedParts.Add("x978.dat");
@@ -152,10 +153,13 @@ public static class AvengerModernizer
             BuildModernHellgunTurret(upgradedEls, adjusted, isVentral);
         }
 
-        // 3. Modernized High-Res Industrial 6-Nacelle Capital Drive Sub-Model Reference!
+        // 3. Modernized High-Res Industrial 6-Nacelle Capital Drive & Monolithic Lower Hull Sub-Model References!
         string? modelDir = Path.GetDirectoryName(Path.GetFullPath(avengerLdrPath));
         if (!string.IsNullOrWhiteSpace(modelDir))
+        {
             AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
+            AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
+        }
 
         double engineMountZ = engineBox.IsValid
             ? engineBox.Center.Z
@@ -167,6 +171,16 @@ public static class AvengerModernizer
             RotationDeg = Vec3.Zero,
             Scale = Vec3.One,
             Layer = "avenger_engines"
+        });
+
+        Vec3 bottomHullMount = AvengerHullBottomBuilder.DefaultMountPositionInAvenger;
+        upgradedEls.Add(new RefElement
+        {
+            Target = AvengerHullBottomBuilder.HullBottomSubmodelFileName,
+            Position = bottomHullMount,
+            RotationDeg = Vec3.Zero,
+            Scale = Vec3.One,
+            Layer = "avenger_hull_bottom"
         });
 
         // 4. Modernized Broadside Twin-Barrel Casemate Batteries (replacing 2921 + missing x978 clips!)
@@ -192,8 +206,9 @@ public static class AvengerModernizer
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("# EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)");
         sb.AppendLine("# Original LDraw Design: Justin Rahn & James Davis");
-        sb.AppendLine("# Modernized in TDCAD: De-studded & brick-joined hull + upgraded Command Bridge,");
+        sb.AppendLine("# Modernized in TDCAD: De-studded & brick-joined dorsal hull + upgraded Command Bridge,");
         sb.AppendLine("# Heavy Rail/Plasma Hellguns, High-Res Textured Engine Sub-Model (REF Avenger_Engine_Modernized.tdcad),");
+        sb.AppendLine("# Monolithic Industrial Lower Hull Sub-Model (REF Avenger_Hull_Bottom_Modernized.tdcad),");
         sb.AppendLine("# Broadside Casemates, Toggleable Open/Closed Missile Bays, Lit Capital Viewports & Hull Greebling.");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");

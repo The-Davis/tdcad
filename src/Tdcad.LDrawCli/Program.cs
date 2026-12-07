@@ -123,6 +123,16 @@ switch (command)
         return 0;
     }
 
+    case "avenger-hull-bottom":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        var rep = AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
+        Console.WriteLine($"Built High-Res Industrial Avenger Lower Hull -> {rep.HullBottomSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.VentralEmitterCount} recessed ventral emitters, monolithic lofted armor hull)");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -139,5 +149,6 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]
         """);
 }

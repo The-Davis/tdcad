@@ -10,7 +10,7 @@
 #>
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet("library", "model", "avenger-modernize", "avenger-engine")]
+    [ValidateSet("library", "model", "avenger-modernize", "avenger-engine", "avenger-hull-bottom")]
     [string]$Mode,
 
     [string]$LDrawRoot = "ldraw",
@@ -34,7 +34,7 @@ if ($Mode -eq "library") {
     $cliArgs += @("--out", $out, "--pattern", $Pattern)
     if ($ForModel) { $cliArgs += @("--for-model", $ForModel) }
     if ($MaxCount -gt 0) { $cliArgs += @("--max", $MaxCount.ToString()) }
-} elseif ($Mode -eq "avenger-engine") {
+} elseif ($Mode -eq "avenger-engine" -or $Mode -eq "avenger-hull-bottom") {
     if ($OutputPath) { $cliArgs += @("--dir", $OutputPath) }
 } elseif ($Mode -eq "avenger-modernize") {
     if ($InputPath)  { $cliArgs += @("--in", $InputPath) }

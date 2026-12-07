@@ -146,7 +146,7 @@ public class LDrawInteropTests
         Assert.True(parsed.Layers.ContainsKey("missile_bays_open"));
         Assert.True(parsed.Layers.ContainsKey("missile_bays_closed"));
 
-        // Verify engine layer uses the external high-res submodel REF!
+        // Verify engine & lower hull layers use their external high-res submodel REFs!
         var engineRefs = parsed.Lines
             .Select(l => l.Element)
             .OfType<RefElement>()
@@ -154,6 +154,14 @@ public class LDrawInteropTests
             .ToList();
         Assert.Single(engineRefs);
         Assert.Equal(AvengerEngineBuilder.EngineSubmodelFileName, engineRefs[0].Target);
+
+        var bottomHullRefs = parsed.Lines
+            .Select(l => l.Element)
+            .OfType<RefElement>()
+            .Where(r => r.Layer.Equals("avenger_hull_bottom", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+        Assert.Single(bottomHullRefs);
+        Assert.Equal(AvengerHullBottomBuilder.HullBottomSubmodelFileName, bottomHullRefs[0].Target);
     }
 
     [Fact]
@@ -224,13 +232,14 @@ public class LDrawInteropTests
     }
 
     [Fact]
-    public void AvengerModernized_ResolvesExternalEngineSubmodelAndTextures()
+    public void AvengerModernized_ResolvesExternalEngineAndLowerHullSubmodelsAndTextures()
     {
         string? repoRoot = FindWorkspaceRoot();
         if (repoRoot is null) return;
         string avengerModern = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
         string engineSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
-        if (!File.Exists(avengerModern) || !File.Exists(engineSub)) return;
+        string bottomSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullBottomBuilder.HullBottomSubmodelFileName);
+        if (!File.Exists(avengerModern) || !File.Exists(engineSub) || !File.Exists(bottomSub)) return;
 
         var doc = TdcadParser.Parse(File.ReadAllText(avengerModern), avengerModern);
         Assert.Empty(doc.Diagnostics);
@@ -239,7 +248,76 @@ public class LDrawInteropTests
         Assert.True(scene.Materials.ContainsKey("eng_casing_tex"));
         Assert.True(scene.Materials.ContainsKey("eng_armor_sage"));
         Assert.True(scene.Materials.ContainsKey("eng_plasma_tex"));
+        Assert.True(scene.Materials.ContainsKey("hb_armor_sage"));
+        Assert.True(scene.Materials.ContainsKey("hb_bay_door"));
+        Assert.True(scene.Materials.ContainsKey("hb_emitter_tex"));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_engines", StringComparison.OrdinalIgnoreCase));
+        Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hull_bottom", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesFiveValidHullBottomPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_hb_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateAvengerHullBottomTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "hull_armor_sage_plates.png",
+                "hull_armor_olive_heavy.png",
+                "hull_keel_gunmetal.png",
+                "hull_ventral_bay_door.png",
+                "hull_sensor_emitter.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated hull texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Hull texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerHullBottomBuilder_ProducesMonolithicTexturedSceneWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_hb_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var report = AvengerHullBottomBuilder.BuildStandaloneHullBottom(tempDir);
+
+            Assert.Equal(4, report.VentralEmitterCount);
+            Assert.Equal(5, report.TextureFilesGenerated);
+            Assert.True(File.Exists(report.HullBottomSubmodelPath));
+
+            string source = File.ReadAllText(report.HullBottomSubmodelPath);
+            var doc = TdcadParser.Parse(source, report.HullBottomSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("avenger_ventral_emitter"));
+            Assert.True(doc.Submodels.ContainsKey("avenger_ventral_rcs"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 2_500, $"Expected high-res lower hull mesh (>2.5k tris), got {scene.Triangles.Count}");
+            Assert.True(scene.Materials.ContainsKey("hb_armor_sage"));
+            Assert.True(scene.Materials.ContainsKey("hb_bay_door"));
+            Assert.Equal("textures/hull_armor_sage_plates.png", scene.Materials["hb_armor_sage"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
     }
 
     private static string? FindWorkspaceRoot()
