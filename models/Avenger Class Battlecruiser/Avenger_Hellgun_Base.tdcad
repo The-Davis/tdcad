@@ -1,0 +1,104 @@
+﻿# ============================================================================
+# EXODUS WARS — AVENGER CLASS BATTLECRUISER: HELLGUN FIXED BARBETTE BASE
+# Origin (0,0,0) = hull deck mount; turret & barrels pivot sits cleanly at Y = +2.65
+# ============================================================================
+UNIT meters
+
+MAT hg_armor_sage COLOR #F5F7F5 ROUGH 0.38 METAL 0.62 TEXTURE "textures/hellgun_turret_armor.png"
+MAT hg_barrel_coil COLOR #F5FAFA ROUGH 0.3 METAL 0.82 EMISSIVE 0.45 TEXTURE "textures/hellgun_barrel_coil.png" TILE 2 1
+MAT hg_cap_drum COLOR #F2FAFA ROUGH 0.36 METAL 0.78 EMISSIVE 0.35 TEXTURE "textures/hellgun_capacitor_drum.png" TILE 2 1
+MAT hg_radiator COLOR #F2F0EB ROUGH 0.48 METAL 0.72 EMISSIVE 0.28 TEXTURE "textures/engine_radiator_vent.png"
+MAT hg_hazard COLOR #FAF5EB ROUGH 0.4 TEXTURE "textures/engine_hazard_trim.png" TILE 3 1
+MAT hg_armor_olive COLOR #52664C ROUGH 0.44 METAL 0.6
+MAT hg_gunmetal COLOR #303640 ROUGH 0.36 METAL 0.86
+MAT hg_dark_steel COLOR #1F2129 ROUGH 0.5 METAL 0.78
+MAT hg_chrome COLOR #D6E0EB ROUGH 0.14 METAL 0.96
+MAT hg_copper COLOR #9E6B47 ROUGH 0.28 METAL 0.88
+MAT hg_rail_emerald COLOR #42FFAD ROUGH 0.12 METAL 0.15 EMISSIVE 4.2
+MAT hg_core_cyan COLOR #33F0FF ROUGH 0.1 METAL 0.1 EMISSIVE 4.8
+MAT hg_amber_strobe COLOR #FFBD33 ROUGH 0.18 METAL 0.12 EMISSIVE 3.2
+
+LAYER avenger_hellgun
+
+QUAD hg_gunmetal 2.85 0 0   2.52 0.65 0   2.4341 0.65 0.6522   2.7529 0 0.7376 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.7529 0 0.7376   2.4341 0.65 0.6522   2.1824 0.65 1.26   2.4682 0 1.425 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.4682 0 1.425   2.1824 0.65 1.26   1.7819 0.65 1.7819   2.0153 0 2.0153 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.0153 0 2.0153   1.7819 0.65 1.7819   1.26 0.65 2.1824   1.425 0 2.4682 LAYER avenger_hellgun
+QUAD hg_gunmetal 1.425 0 2.4682   1.26 0.65 2.1824   0.6522 0.65 2.4341   0.7376 0 2.7529 LAYER avenger_hellgun
+QUAD hg_gunmetal 0.7376 0 2.7529   0.6522 0.65 2.4341   0 0.65 2.52   0 0 2.85 LAYER avenger_hellgun
+QUAD hg_gunmetal 0 0 2.85   0 0.65 2.52   -0.6522 0.65 2.4341   -0.7376 0 2.7529 LAYER avenger_hellgun
+QUAD hg_gunmetal -0.7376 0 2.7529   -0.6522 0.65 2.4341   -1.26 0.65 2.1824   -1.425 0 2.4682 LAYER avenger_hellgun
+QUAD hg_gunmetal -1.425 0 2.4682   -1.26 0.65 2.1824   -1.7819 0.65 1.7819   -2.0153 0 2.0153 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.0153 0 2.0153   -1.7819 0.65 1.7819   -2.1824 0.65 1.26   -2.4682 0 1.425 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.4682 0 1.425   -2.1824 0.65 1.26   -2.4341 0.65 0.6522   -2.7529 0 0.7376 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.7529 0 0.7376   -2.4341 0.65 0.6522   -2.52 0.65 0   -2.85 0 0 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.85 0 0   -2.52 0.65 0   -2.4341 0.65 -0.6522   -2.7529 0 -0.7376 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.7529 0 -0.7376   -2.4341 0.65 -0.6522   -2.1824 0.65 -1.26   -2.4682 0 -1.425 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.4682 0 -1.425   -2.1824 0.65 -1.26   -1.7819 0.65 -1.7819   -2.0153 0 -2.0153 LAYER avenger_hellgun
+QUAD hg_gunmetal -2.0153 0 -2.0153   -1.7819 0.65 -1.7819   -1.26 0.65 -2.1824   -1.425 0 -2.4682 LAYER avenger_hellgun
+QUAD hg_gunmetal -1.425 0 -2.4682   -1.26 0.65 -2.1824   -0.6522 0.65 -2.4341   -0.7376 0 -2.7529 LAYER avenger_hellgun
+QUAD hg_gunmetal -0.7376 0 -2.7529   -0.6522 0.65 -2.4341   0 0.65 -2.52   0 0 -2.85 LAYER avenger_hellgun
+QUAD hg_gunmetal 0 0 -2.85   0 0.65 -2.52   0.6522 0.65 -2.4341   0.7376 0 -2.7529 LAYER avenger_hellgun
+QUAD hg_gunmetal 0.7376 0 -2.7529   0.6522 0.65 -2.4341   1.26 0.65 -2.1824   1.425 0 -2.4682 LAYER avenger_hellgun
+QUAD hg_gunmetal 1.425 0 -2.4682   1.26 0.65 -2.1824   1.7819 0.65 -1.7819   2.0153 0 -2.0153 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.0153 0 -2.0153   1.7819 0.65 -1.7819   2.1824 0.65 -1.26   2.4682 0 -1.425 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.4682 0 -1.425   2.1824 0.65 -1.26   2.4341 0.65 -0.6522   2.7529 0 -0.7376 LAYER avenger_hellgun
+QUAD hg_gunmetal 2.7529 0 -0.7376   2.4341 0.65 -0.6522   2.52 0.65 0   2.85 0 0 LAYER avenger_hellgun
+QUAD hg_hazard 2.52 0.65 0   2.48 0.88 0   2.3955 0.88 0.6419   2.4341 0.65 0.6522 LAYER avenger_hellgun
+QUAD hg_hazard 2.4341 0.65 0.6522   2.3955 0.88 0.6419   2.1477 0.88 1.24   2.1824 0.65 1.26 LAYER avenger_hellgun
+QUAD hg_hazard 2.1824 0.65 1.26   2.1477 0.88 1.24   1.7536 0.88 1.7536   1.7819 0.65 1.7819 LAYER avenger_hellgun
+QUAD hg_hazard 1.7819 0.65 1.7819   1.7536 0.88 1.7536   1.24 0.88 2.1477   1.26 0.65 2.1824 LAYER avenger_hellgun
+QUAD hg_hazard 1.26 0.65 2.1824   1.24 0.88 2.1477   0.6419 0.88 2.3955   0.6522 0.65 2.4341 LAYER avenger_hellgun
+QUAD hg_hazard 0.6522 0.65 2.4341   0.6419 0.88 2.3955   0 0.88 2.48   0 0.65 2.52 LAYER avenger_hellgun
+QUAD hg_hazard 0 0.65 2.52   0 0.88 2.48   -0.6419 0.88 2.3955   -0.6522 0.65 2.4341 LAYER avenger_hellgun
+QUAD hg_hazard -0.6522 0.65 2.4341   -0.6419 0.88 2.3955   -1.24 0.88 2.1477   -1.26 0.65 2.1824 LAYER avenger_hellgun
+QUAD hg_hazard -1.26 0.65 2.1824   -1.24 0.88 2.1477   -1.7536 0.88 1.7536   -1.7819 0.65 1.7819 LAYER avenger_hellgun
+QUAD hg_hazard -1.7819 0.65 1.7819   -1.7536 0.88 1.7536   -2.1477 0.88 1.24   -2.1824 0.65 1.26 LAYER avenger_hellgun
+QUAD hg_hazard -2.1824 0.65 1.26   -2.1477 0.88 1.24   -2.3955 0.88 0.6419   -2.4341 0.65 0.6522 LAYER avenger_hellgun
+QUAD hg_hazard -2.4341 0.65 0.6522   -2.3955 0.88 0.6419   -2.48 0.88 0   -2.52 0.65 0 LAYER avenger_hellgun
+QUAD hg_hazard -2.52 0.65 0   -2.48 0.88 0   -2.3955 0.88 -0.6419   -2.4341 0.65 -0.6522 LAYER avenger_hellgun
+QUAD hg_hazard -2.4341 0.65 -0.6522   -2.3955 0.88 -0.6419   -2.1477 0.88 -1.24   -2.1824 0.65 -1.26 LAYER avenger_hellgun
+QUAD hg_hazard -2.1824 0.65 -1.26   -2.1477 0.88 -1.24   -1.7536 0.88 -1.7536   -1.7819 0.65 -1.7819 LAYER avenger_hellgun
+QUAD hg_hazard -1.7819 0.65 -1.7819   -1.7536 0.88 -1.7536   -1.24 0.88 -2.1477   -1.26 0.65 -2.1824 LAYER avenger_hellgun
+QUAD hg_hazard -1.26 0.65 -2.1824   -1.24 0.88 -2.1477   -0.6419 0.88 -2.3955   -0.6522 0.65 -2.4341 LAYER avenger_hellgun
+QUAD hg_hazard -0.6522 0.65 -2.4341   -0.6419 0.88 -2.3955   0 0.88 -2.48   0 0.65 -2.52 LAYER avenger_hellgun
+QUAD hg_hazard 0 0.65 -2.52   0 0.88 -2.48   0.6419 0.88 -2.3955   0.6522 0.65 -2.4341 LAYER avenger_hellgun
+QUAD hg_hazard 0.6522 0.65 -2.4341   0.6419 0.88 -2.3955   1.24 0.88 -2.1477   1.26 0.65 -2.1824 LAYER avenger_hellgun
+QUAD hg_hazard 1.26 0.65 -2.1824   1.24 0.88 -2.1477   1.7536 0.88 -1.7536   1.7819 0.65 -1.7819 LAYER avenger_hellgun
+QUAD hg_hazard 1.7819 0.65 -1.7819   1.7536 0.88 -1.7536   2.1477 0.88 -1.24   2.1824 0.65 -1.26 LAYER avenger_hellgun
+QUAD hg_hazard 2.1824 0.65 -1.26   2.1477 0.88 -1.24   2.3955 0.88 -0.6419   2.4341 0.65 -0.6522 LAYER avenger_hellgun
+QUAD hg_hazard 2.4341 0.65 -0.6522   2.3955 0.88 -0.6419   2.48 0.88 0   2.52 0.65 0 LAYER avenger_hellgun
+QUAD hg_armor_olive 2.5 0.88 0   1.55 0.88 0   1.4972 0.88 0.4012   2.4148 0.88 0.647 LAYER avenger_hellgun
+QUAD hg_armor_olive 2.4148 0.88 0.647   1.4972 0.88 0.4012   1.3423 0.88 0.775   2.1651 0.88 1.25 LAYER avenger_hellgun
+QUAD hg_armor_olive 2.1651 0.88 1.25   1.3423 0.88 0.775   1.096 0.88 1.096   1.7678 0.88 1.7678 LAYER avenger_hellgun
+QUAD hg_armor_olive 1.7678 0.88 1.7678   1.096 0.88 1.096   0.775 0.88 1.3423   1.25 0.88 2.1651 LAYER avenger_hellgun
+QUAD hg_armor_olive 1.25 0.88 2.1651   0.775 0.88 1.3423   0.4012 0.88 1.4972   0.647 0.88 2.4148 LAYER avenger_hellgun
+QUAD hg_armor_olive 0.647 0.88 2.4148   0.4012 0.88 1.4972   0 0.88 1.55   0 0.88 2.5 LAYER avenger_hellgun
+QUAD hg_armor_olive 0 0.88 2.5   0 0.88 1.55   -0.4012 0.88 1.4972   -0.647 0.88 2.4148 LAYER avenger_hellgun
+QUAD hg_armor_olive -0.647 0.88 2.4148   -0.4012 0.88 1.4972   -0.775 0.88 1.3423   -1.25 0.88 2.1651 LAYER avenger_hellgun
+QUAD hg_armor_olive -1.25 0.88 2.1651   -0.775 0.88 1.3423   -1.096 0.88 1.096   -1.7678 0.88 1.7678 LAYER avenger_hellgun
+QUAD hg_armor_olive -1.7678 0.88 1.7678   -1.096 0.88 1.096   -1.3423 0.88 0.775   -2.1651 0.88 1.25 LAYER avenger_hellgun
+QUAD hg_armor_olive -2.1651 0.88 1.25   -1.3423 0.88 0.775   -1.4972 0.88 0.4012   -2.4148 0.88 0.647 LAYER avenger_hellgun
+QUAD hg_armor_olive -2.4148 0.88 0.647   -1.4972 0.88 0.4012   -1.55 0.88 0   -2.5 0.88 0 LAYER avenger_hellgun
+QUAD hg_armor_olive -2.5 0.88 0   -1.55 0.88 0   -1.4972 0.88 -0.4012   -2.4148 0.88 -0.647 LAYER avenger_hellgun
+QUAD hg_armor_olive -2.4148 0.88 -0.647   -1.4972 0.88 -0.4012   -1.3423 0.88 -0.775   -2.1651 0.88 -1.25 LAYER avenger_hellgun
+QUAD hg_armor_olive -2.1651 0.88 -1.25   -1.3423 0.88 -0.775   -1.096 0.88 -1.096   -1.7678 0.88 -1.7678 LAYER avenger_hellgun
+QUAD hg_armor_olive -1.7678 0.88 -1.7678   -1.096 0.88 -1.096   -0.775 0.88 -1.3423   -1.25 0.88 -2.1651 LAYER avenger_hellgun
+QUAD hg_armor_olive -1.25 0.88 -2.1651   -0.775 0.88 -1.3423   -0.4012 0.88 -1.4972   -0.647 0.88 -2.4148 LAYER avenger_hellgun
+QUAD hg_armor_olive -0.647 0.88 -2.4148   -0.4012 0.88 -1.4972   0 0.88 -1.55   0 0.88 -2.5 LAYER avenger_hellgun
+QUAD hg_armor_olive 0 0.88 -2.5   0 0.88 -1.55   0.4012 0.88 -1.4972   0.647 0.88 -2.4148 LAYER avenger_hellgun
+QUAD hg_armor_olive 0.647 0.88 -2.4148   0.4012 0.88 -1.4972   0.775 0.88 -1.3423   1.25 0.88 -2.1651 LAYER avenger_hellgun
+QUAD hg_armor_olive 1.25 0.88 -2.1651   0.775 0.88 -1.3423   1.096 0.88 -1.096   1.7678 0.88 -1.7678 LAYER avenger_hellgun
+QUAD hg_armor_olive 1.7678 0.88 -1.7678   1.096 0.88 -1.096   1.3423 0.88 -0.775   2.1651 0.88 -1.25 LAYER avenger_hellgun
+QUAD hg_armor_olive 2.1651 0.88 -1.25   1.3423 0.88 -0.775   1.4972 0.88 -0.4012   2.4148 0.88 -0.647 LAYER avenger_hellgun
+QUAD hg_armor_olive 2.4148 0.88 -0.647   1.4972 0.88 -0.4012   1.55 0.88 0   2.5 0.88 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS 2.68 0.34 0 SIZE 0.55 0.68 0.38 LAYER avenger_hellgun
+BOX hg_gunmetal POS 1.895 0.34 1.895 SIZE 0.55 0.68 0.38 ROT 0 -45 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS 0 0.34 2.68 SIZE 0.55 0.68 0.38 ROT 0 -90 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS -1.895 0.34 1.895 SIZE 0.55 0.68 0.38 ROT 0 -135 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS -2.68 0.34 0 SIZE 0.55 0.68 0.38 ROT 0 -180 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS -1.895 0.34 -1.895 SIZE 0.55 0.68 0.38 ROT 0 -225 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS 0 0.34 -2.68 SIZE 0.55 0.68 0.38 ROT 0 -270 0 LAYER avenger_hellgun
+BOX hg_gunmetal POS 1.895 0.34 -1.895 SIZE 0.55 0.68 0.38 ROT 0 -315 0 LAYER avenger_hellgun
+CYL hg_dark_steel POS 0 1.15 0 RAD 1.62 LEN 0.56 SEG 24 LAYER avenger_hellgun
+CYL hg_chrome POS 0 1.46 0 RAD 1.48 LEN 0.14 SEG 24 LAYER avenger_hellgun

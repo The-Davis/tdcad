@@ -138,8 +138,9 @@ public static class AvengerHullBottomBuilder
             Emit(el);
         sb.AppendLine();
 
-        sb.AppendLine("# --- 4x Recessed Ventral Condenser/Emitter Assemblies along Forward Keel ---");
-        foreach (double ez in new[] { 6.0, 18.0, 30.0, 42.0 })
+        sb.AppendLine("# --- 4x Recessed Ventral Condenser/Emitter Assemblies along Midship Keel ---");
+        // Positioned evenly between aft citadel & forward ventral bow Hellgun (honors Avenger_Hull_Bottom.ldr!)
+        foreach (double ez in new[] { -8.0, 4.0, 16.0, 28.0 })
             Emit(new RefElement { Target = "#avenger_ventral_emitter", Layer = "avenger_hull_bottom", Position = new Vec3(0, -4.45, ez), RotationDeg = Vec3.Zero });
         sb.AppendLine();
 
@@ -449,24 +450,25 @@ public static class AvengerHullBottomBuilder
         var g = new List<GeometryElement>();
         const string L = "avenger_hull_bottom";
 
-        // 1. Reinforced Ventral Hellgun Armored Barbette Foundation Collar (world Z = +3.1 -> local Z = -6.0!)
-        const double hgZ = -6.0;
-        AddVerticalRingWall(g, 24, y0: -4.55, r0: 3.20, y1: -3.72, r1: 3.65, mat: "hb_gunmetal", layer: L, inwardNormals: false, cz: hgZ);
-        AddHorizontalAnnularRing(g, 24, y: -4.55, rInner: 2.65, rOuter: 3.22, faceUp: false, mat: "hb_armor_olive", layer: L, cz: hgZ);
-        AddHorizontalDisc(g, 24, y: -4.48, rOuter: 2.68, faceUp: false, mat: "hb_keel_tex", layer: L, cz: hgZ);
-        // 8 radial heavy cast buttress gussets anchoring the Hellgun barbette cleanly into the keel!
-        for (int i = 0; i < 8; i++)
+        // 1. Twin Reinforced Ventral Hellgun Armored Barbette Foundations (Bow Chin Z=+40.4 & Stern Apron Z=-49.2!)
+        foreach (var (hgZ, yRim, yTop) in new[] { (40.4, -4.48, -3.72), (-49.2, -3.95, -3.35) })
         {
-            double angDeg = i * 45.0;
-            double rad = angDeg * System.Math.PI / 180.0;
-            g.Add(new BoxElement
+            AddVerticalRingWall(g, 24, y0: yRim, r0: 2.95, y1: yTop, r1: 3.35, mat: "hb_gunmetal", layer: L, inwardNormals: false, cz: hgZ);
+            AddHorizontalAnnularRing(g, 24, y: yRim, rInner: 2.35, rOuter: 2.98, faceUp: false, mat: "hb_armor_olive", layer: L, cz: hgZ);
+            AddHorizontalDisc(g, 24, y: yRim + 0.06, rOuter: 2.38, faceUp: false, mat: "hb_keel_tex", layer: L, cz: hgZ);
+            for (int i = 0; i < 8; i++)
             {
-                Material = "hb_gunmetal",
-                Layer = L,
-                Position = new Vec3(System.Math.Cos(rad) * 3.35, -4.05, hgZ + System.Math.Sin(rad) * 3.35),
-                Size = new Vec3(0.55, 0.65, 0.36),
-                RotationDeg = new Vec3(0, -angDeg, 0)
-            });
+                double angDeg = i * 45.0;
+                double rad = angDeg * System.Math.PI / 180.0;
+                g.Add(new BoxElement
+                {
+                    Material = "hb_gunmetal",
+                    Layer = L,
+                    Position = new Vec3(System.Math.Cos(rad) * 3.12, (yRim + yTop) * 0.5, hgZ + System.Math.Sin(rad) * 3.12),
+                    Size = new Vec3(0.48, 0.56, 0.34),
+                    RotationDeg = new Vec3(0, -angDeg, 0)
+                });
+            }
         }
 
         // 2. MONOLITHIC BEVELED AFT VENTRAL ENGINEERING CITADEL (local Z = -20.5 -> -44.0, honoring Avenger_Hull_Bottom.ldr!)

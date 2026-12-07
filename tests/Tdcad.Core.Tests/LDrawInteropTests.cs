@@ -133,7 +133,7 @@ public class LDrawInteropTests
         if (!File.Exists(avengerPath) || !Directory.Exists(ldrawRoot)) return;
 
         var (src, rep) = AvengerModernizer.Modernize(avengerPath, ldrawRoot, scale: 0.10);
-        Assert.Equal(2, rep.HellgunTurretsUpgraded);
+        Assert.Equal(3, rep.HellgunTurretsUpgraded);
         Assert.True(rep.BroadsideBatteriesUpgraded >= 16);
         Assert.True(rep.MissileBaysUpgraded >= 6);
         Assert.Equal(6, rep.EngineNacellesUpgraded);
@@ -178,6 +178,17 @@ public class LDrawInteropTests
             .ToList();
         Assert.Single(bridgeRefs);
         Assert.Equal(AvengerBridgeBuilder.BridgeSubmodelFileName, bridgeRefs[0].Target);
+
+        // Verify all 3 articulated Hellgun batteries (Base + Turret + Barrels x 3 = 9 REFs)
+        var hellgunRefs = parsed.Lines
+            .Select(l => l.Element)
+            .OfType<RefElement>()
+            .Where(r => r.Layer.Equals("avenger_hellgun", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+        Assert.Equal(9, hellgunRefs.Count);
+        Assert.Equal(3, hellgunRefs.Count(r => r.Target == AvengerHellgunBuilder.BaseFileName));
+        Assert.Equal(3, hellgunRefs.Count(r => r.Target == AvengerHellgunBuilder.TurretFileName));
+        Assert.Equal(3, hellgunRefs.Count(r => r.Target == AvengerHellgunBuilder.BarrelsFileName));
         Assert.Equal(0, rep.BaseHullElements);
     }
 
@@ -249,16 +260,17 @@ public class LDrawInteropTests
     }
 
     [Fact]
-    public void AvengerModernized_ResolvesAllFourExternalSubmodelsAndTextures()
+    public void AvengerModernized_ResolvesAllFiveExternalSubmodelsAndTextures()
     {
         string? repoRoot = FindWorkspaceRoot();
         if (repoRoot is null) return;
         string avengerModern = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
         string bridgeSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerBridgeBuilder.BridgeSubmodelFileName);
+        string hellgunSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHellgunBuilder.BarrelsFileName);
         string engineSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
         string bottomSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullBottomBuilder.HullBottomSubmodelFileName);
         string topSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullTopBuilder.HullTopSubmodelFileName);
-        if (!File.Exists(avengerModern) || !File.Exists(bridgeSub) || !File.Exists(engineSub) || !File.Exists(bottomSub) || !File.Exists(topSub)) return;
+        if (!File.Exists(avengerModern) || !File.Exists(bridgeSub) || !File.Exists(hellgunSub) || !File.Exists(engineSub) || !File.Exists(bottomSub) || !File.Exists(topSub)) return;
 
         var doc = TdcadParser.Parse(File.ReadAllText(avengerModern), avengerModern);
         Assert.Empty(doc.Diagnostics);
@@ -267,6 +279,9 @@ public class LDrawInteropTests
         Assert.True(scene.Materials.ContainsKey("br_armor_sage"));
         Assert.True(scene.Materials.ContainsKey("br_viewport_glow"));
         Assert.True(scene.Materials.ContainsKey("br_radar_array"));
+        Assert.True(scene.Materials.ContainsKey("hg_armor_sage"));
+        Assert.True(scene.Materials.ContainsKey("hg_barrel_coil"));
+        Assert.True(scene.Materials.ContainsKey("hg_cap_drum"));
         Assert.True(scene.Materials.ContainsKey("eng_casing_tex"));
         Assert.True(scene.Materials.ContainsKey("hb_armor_sage"));
         Assert.True(scene.Materials.ContainsKey("hb_bay_door"));
@@ -274,9 +289,81 @@ public class LDrawInteropTests
         Assert.True(scene.Materials.ContainsKey("ht_casemate_lit"));
         Assert.True(scene.Materials.ContainsKey("ht_vls_deck"));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_bridge", StringComparison.OrdinalIgnoreCase));
+        Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hellgun", StringComparison.OrdinalIgnoreCase));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_engines", StringComparison.OrdinalIgnoreCase));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hull_bottom", StringComparison.OrdinalIgnoreCase));
         Assert.Contains(scene.Triangles, t => t.LayerName.Equals("avenger_hull_top", StringComparison.OrdinalIgnoreCase));
+        Assert.Equal(3, scene.Points.Count(p => p.Name == "hellgun_muzzle_left"));
+        Assert.Equal(3, scene.Points.Count(p => p.Name == "hellgun_muzzle_right"));
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesThreeValidHellgunPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_hg_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GenerateAvengerHellgunTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "hellgun_turret_armor.png",
+                "hellgun_barrel_coil.png",
+                "hellgun_capacitor_drum.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated Hellgun texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Hellgun texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AvengerHellgunBuilder_ProducesArticulatedDualRailgunSubmodelsWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_hg_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var report = AvengerHellgunBuilder.BuildStandaloneHellgun(tempDir);
+
+            Assert.Equal(3, report.TextureFilesGenerated);
+            Assert.True(File.Exists(report.BaseSubmodelPath));
+            Assert.True(File.Exists(report.TurretSubmodelPath));
+            Assert.True(File.Exists(report.BarrelsSubmodelPath));
+            Assert.True(File.Exists(report.ShowcaseSubmodelPath));
+
+            foreach (string path in new[] { report.BaseSubmodelPath, report.TurretSubmodelPath, report.BarrelsSubmodelPath, report.ShowcaseSubmodelPath })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(path), path);
+                Assert.Empty(doc.Diagnostics);
+            }
+
+            var showcaseDoc = TdcadParser.Parse(File.ReadAllText(report.ShowcaseSubmodelPath), report.ShowcaseSubmodelPath);
+            var scene = SceneBuilder.Build(showcaseDoc);
+            Assert.True(scene.Triangles.Count > 2_000, $"Expected high-res Hellgun mesh (>2k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "hellgun_muzzle_left");
+            Assert.Contains(scene.Points, p => p.Name == "hellgun_muzzle_right");
+            Assert.True(scene.Materials.ContainsKey("hg_armor_sage"));
+            Assert.True(scene.Materials.ContainsKey("hg_barrel_coil"));
+            Assert.True(scene.Materials.ContainsKey("hg_cap_drum"));
+            Assert.Equal("textures/hellgun_barrel_coil.png", scene.Materials["hg_barrel_coil"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
     }
 
     [Fact]

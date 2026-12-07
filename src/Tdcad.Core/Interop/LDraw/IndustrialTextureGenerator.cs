@@ -48,6 +48,14 @@ public static class IndustrialTextureGenerator
         GenerateDorsalDeckOlivePng(Path.Combine(texturesDir, "bridge_deck_olive.png"), 1024, 1024);
     }
 
+    public static void GenerateAvengerHellgunTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "hellgun_turret_armor.png"), 1024, 1024, baseR: 138, baseG: 158, baseB: 136, stripeR: 204, stripeG: 148, stripeB: 32, addTacticalStripe: true);
+        GenerateRailgunBarrelCoilPng(Path.Combine(texturesDir, "hellgun_barrel_coil.png"), 1024, 512);
+        GenerateCapacitorDrumPng(Path.Combine(texturesDir, "hellgun_capacitor_drum.png"), 512, 512);
+    }
+
     /// <summary>
     /// Heavy dark gunmetal machined turbine barrel casing with riveted seam rings, cooling flutes,
     /// bolted inspection hatches, stencil service bands, and subtle heat-tempering discoloration.
@@ -896,6 +904,105 @@ public static class IndustrialTextureGenerator
                     }
                     SetPixel(rgba, w, x, y, r, g, b, 255);
                 }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-tech rapid-fire electromagnetic railgun barrel texture:
+    /// repeating linear-accelerator induction coils, slotted rotary cooling perforations,
+    /// copper superconducting bus rails, glowing emerald-cyan plasma charge cells, and muzzle heat bluing!
+    /// </summary>
+    private static void GenerateRailgunBarrelCoilPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h; // 0 = breech, 1 = muzzle end
+            double muzzleHeat = System.Math.Pow(System.Math.Max(0.0, (vNorm - 0.65) / 0.35), 1.5);
+            int coilBand = y % 64;
+
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 3, y) % 9) - 4;
+                double v = 58 + grain;
+
+                // Longitudinal machined rotary barrel flutes & heat-dissipation cooling slots
+                int slotX = x % 32;
+                bool inCoolingSlot = (slotX >= 6 && slotX <= 14) && (coilBand >= 14 && coilBand <= 48);
+                bool inCopperBus = (x >= 230 && x <= 262) || (x >= 760 && x <= 792);
+                bool inChargeCell = (coilBand >= 24 && coilBand <= 38) && ((x % 128) >= 48 && (x % 128) <= 80);
+
+                if (inChargeCell)
+                {
+                    // Glowing emerald-cyan magnetic accelerator charge cell window!
+                    double pulse = 0.80 + 0.20 * System.Math.Sin((x % 32) * 0.2);
+                    SetPixel(rgba, w, x, y, 42 * pulse, 238 * pulse, 188 * pulse, 255);
+                    continue;
+                }
+
+                if (inCopperBus && coilBand >= 8 && coilBand <= 56)
+                {
+                    // Copper superconducting induction bus bar running down the barrel!
+                    double r = 168 + grain;
+                    double g = 112 + grain;
+                    double b = 68 + grain * 0.5;
+                    if (coilBand % 16 < 3) { r -= 38; g -= 28; b -= 18; }
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
+                    continue;
+                }
+
+                if (coilBand < 8 || coilBand >= 56)
+                {
+                    // Heavy raised machined titanium induction collar ring with bolts
+                    v += 22;
+                    if (coilBand is 7 or 56) v -= 36;
+                    if ((x % 32) is >= 14 and <= 18 && (coilBand is >= 2 and <= 5)) v += 24;
+                }
+                else if (inCoolingSlot)
+                {
+                    // Deep dark recessed rapid-fire heat vent perforation with faint cyan plasma reflection
+                    SetPixel(rgba, w, x, y, 22, 42 + muzzleHeat * 25, 48 + muzzleHeat * 40, 255);
+                    continue;
+                }
+
+                double rr = v - 2 + muzzleHeat * 28;
+                double gg = v + 2 + muzzleHeat * 8;
+                double bb = v + 8 + muzzleHeat * 36;
+                SetPixel(rgba, w, x, y, rr, gg, bb, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// High-energy rotary capacitor / rapid-feed autoloader drum texture with dark gunmetal ribs
+    /// and glowing cyan-emerald energy charge level bars.
+    /// </summary>
+    private static void GenerateCapacitorDrumPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int band = y % 64;
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                int seg = x % 64;
+                bool isGlowCell = (band >= 20 && band <= 44) && (seg >= 16 && seg <= 48) && ((y / 64) % 2 == 1);
+                if (isGlowCell)
+                {
+                    bool barGap = (seg % 8) < 2;
+                    if (barGap) SetPixel(rgba, w, x, y, 24, 30, 34, 255);
+                    else SetPixel(rgba, w, x, y, 48, 226, 206, 255);
+                    continue;
+                }
+
+                double v = 54 + grain;
+                if (band < 6 || band > 58) v -= 24;
+                else if (seg < 5 || seg > 59) v += 16;
+                SetPixel(rgba, w, x, y, v - 1, v + 3, v + 5, 255);
             }
         }
         WriteRgbaPng(path, w, h, rgba);

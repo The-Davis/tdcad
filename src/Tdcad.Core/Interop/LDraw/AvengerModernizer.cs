@@ -152,18 +152,18 @@ public static class AvengerModernizer
             Layer = "avenger_bridge"
         });
 
-        // 2. Modernized Heavy Dual-Barrel Rail/Plasma Hellgun Turrets (Dorsal raised cleanly over forecastle VLS + Ventral chin!)
-        foreach (var (hgPos, isVentral) in hellgunPos)
-        {
-            Vec3 adjusted = isVentral ? hgPos + new Vec3(0, -0.4, 0) : hgPos + new Vec3(0, 1.35, -0.6);
-            BuildModernHellgunTurret(upgradedEls, adjusted, isVentral);
-        }
+        // 2. ALL THREE Articulated 2-Axis Dual-Railgun Hellgun Batteries (1 Dorsal + 2 Ventral, matching Avenger.ldr!)
+        //    Each battery uses Base + Turret (ROT 0 yaw roll) + Barrels (ROT pitch yaw roll) for smooth animation!
+        EmitArticulatedHellgunBattery(upgradedEls, AvengerHellgunBuilder.DorsalMountBase,       isVentral: false, yawDeg:   0.0, pitchDeg: -10.0);
+        EmitArticulatedHellgunBattery(upgradedEls, AvengerHellgunBuilder.VentralBowMountBase,   isVentral: true,  yawDeg:   0.0, pitchDeg:  -6.0);
+        EmitArticulatedHellgunBattery(upgradedEls, AvengerHellgunBuilder.VentralSternMountBase, isVentral: true,  yawDeg: 180.0, pitchDeg:  -8.0);
 
-        // 3. Modernized High-Res Industrial Bridge, Engine, Lower Hull & Upper Hull Sub-Model References!
+        // 3. Modernized High-Res Industrial Bridge, Hellgun, Engine, Lower Hull & Upper Hull Sub-Model References!
         string? modelDir = Path.GetDirectoryName(Path.GetFullPath(avengerLdrPath));
         if (!string.IsNullOrWhiteSpace(modelDir))
         {
             AvengerBridgeBuilder.BuildStandaloneBridge(modelDir);
+            AvengerHellgunBuilder.BuildStandaloneHellgun(modelDir);
             AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
             AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
             AvengerHullTopBuilder.BuildStandaloneHullTop(modelDir);
@@ -223,10 +223,10 @@ public static class AvengerModernizer
         sb.AppendLine("# Original LDraw Design: Justin Rahn & James Davis");
         sb.AppendLine("# Modernized in TDCAD: 100% Monolithic Industrial Capital Warship Architecture!");
         sb.AppendLine("#   - REF Avenger_Bridge_Modernized.tdcad      (Hero Flagship Bridge Citadel, Dishes, AESA Radar & Mast)");
+        sb.AppendLine("#   - REF Avenger_Hellgun_Base/Turret/Barrels  (3x Articulated 2-Axis Dual-Railgun Hellguns: 1 Dorsal + 2 Ventral)");
         sb.AppendLine("#   - REF Avenger_Hull_Top_Modernized.tdcad    (Monolithic Upper Hull, 5x VLS, 2x Salvo Bays, 18x PD Turrets)");
         sb.AppendLine("#   - REF Avenger_Hull_Bottom_Modernized.tdcad (Monolithic Lower Hull, 4x Ventral Emitters, Drop-Bay Citadel)");
         sb.AppendLine("#   - REF Avenger_Engine_Modernized.tdcad      (6x High-Res Industrial Fusion Nacelles & 3x Reactor Turbines)");
-        sb.AppendLine("#   - Upgraded Heavy Rail/Plasma Hellguns & Ventral Broadsides.");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");
         sb.AppendLine();
@@ -269,7 +269,7 @@ public static class AvengerModernizer
             BroadsideBatteriesUpgraded: broadsideClusters.Count,
             MissileBaysUpgraded: missileClusters.Count,
             EngineNacellesUpgraded: System.Math.Max(6, engineNacelles.Count),
-            HellgunTurretsUpgraded: hellgunPos.Count,
+            HellgunTurretsUpgraded: 3,
             FinalBoundsMeters: finalBounds);
 
         return (sb.ToString(), report);
@@ -289,46 +289,17 @@ public static class AvengerModernizer
         new() { Name = "av_warhead_tip",  Color = new Color4(0.92f, 0.36f, 0.16f, 1f), Roughness = 0.32f, Metallic = 0.35f, Emissive = 0.4f }
     ];
 
-    private static void BuildModernHellgunTurret(List<TdcadElement> els, Vec3 pos, bool isVentral)
+    private static void EmitArticulatedHellgunBattery(
+        List<TdcadElement> els, Vec3 deckBase, bool isVentral, double yawDeg, double pitchDeg)
     {
         const string L = "avenger_hellgun";
         double dirY = isVentral ? -1.0 : 1.0;
+        double rollDeg = isVentral ? 180.0 : 0.0;
+        Vec3 pivotPos = deckBase + new Vec3(0, dirY * AvengerHellgunBuilder.TrunnionPivotHeight, 0);
 
-        // Heavy Armored Barbette Ring
-        els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = pos + new Vec3(0, dirY * 0.7, 0), Radius = 3.1, Length = 1.4, Segments = 18 });
-        els.Add(new CylElement { Material = "av_armor_mid", Layer = L, Position = pos + new Vec3(0, dirY * 1.45, 0), Radius = 2.7, Length = 0.6, Segments = 18 });
-
-        // Sloped Armored Heavy Gunhouse + Rear Counterweight Bustle
-        Vec3 ghCenter = pos + new Vec3(0, dirY * 2.75, -0.6);
-        els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = ghCenter, Size = new Vec3(5.4, 2.3, 6.2) });
-        els.Add(new WedgeElement { Material = "av_armor_sage", Layer = L, Position = ghCenter + new Vec3(0, 0, 4.1), Size = new Vec3(5.0, 2.1, 2.2), RotationDeg = new Vec3(0, 0, isVentral ? 180 : 0) });
-        els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = ghCenter + new Vec3(0, dirY * 0.2, -3.6), Size = new Vec3(4.6, 1.8, 1.8) });
-
-        // Targeting Rangefinder Optics & Side Armor Cheeks
-        foreach (double side in new[] { -1.0, 1.0 })
-        {
-            els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = ghCenter + new Vec3(side * 2.95, dirY * 0.35, -0.8), Size = new Vec3(0.75, 0.95, 2.6) });
-            els.Add(new BoxElement { Material = "av_weapon_glow", Layer = L, Position = ghCenter + new Vec3(side * 2.95, dirY * 0.35, 0.52), Size = new Vec3(0.45, 0.42, 0.12) });
-        }
-
-        // Twin Heavy Long-Barreled Shrouded Rail/Plasma Hellgun Cannons (~13.5m reach!)
-        double pitchDeg = isVentral ? 8.0 : -10.0; // commanding combat elevation clearing forecastle!
-        double pitchRad = System.Math.Abs(pitchDeg) * System.Math.PI / 180.0;
-        foreach (double bx in new[] { -1.45, 1.45 })
-        {
-            Vec3 root = ghCenter + new Vec3(bx, dirY * 0.15, 2.4);
-            Vec3 dir = new(0, dirY * System.Math.Sin(pitchRad), System.Math.Cos(pitchRad));
-
-            // Armored breech recoil shroud
-            els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = root + dir * 2.4, Size = new Vec3(1.15, 1.15, 4.8), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-            // Twin upper/lower rail barrel jackets
-            els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = root + dir * 7.6 + new Vec3(0, 0.30, 0), Size = new Vec3(0.72, 0.34, 8.8), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-            els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = root + dir * 7.6 + new Vec3(0, -0.30, 0), Size = new Vec3(0.72, 0.34, 8.8), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-            // Glowing emerald-mint plasma accelerator channel between rails!
-            els.Add(new BoxElement { Material = "av_weapon_glow", Layer = L, Position = root + dir * 7.4, Size = new Vec3(0.28, 0.28, 8.4), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-            // Heavy muzzle brake
-            els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = root + dir * 12.2, Size = new Vec3(0.95, 1.05, 1.25), RotationDeg = new Vec3(pitchDeg, 0, 0) });
-        }
+        els.Add(new RefElement { Target = AvengerHellgunBuilder.BaseFileName,    Layer = L, Position = deckBase, RotationDeg = new Vec3(0, 0, rollDeg) });
+        els.Add(new RefElement { Target = AvengerHellgunBuilder.TurretFileName,  Layer = L, Position = pivotPos, RotationDeg = new Vec3(0, yawDeg, rollDeg) });
+        els.Add(new RefElement { Target = AvengerHellgunBuilder.BarrelsFileName, Layer = L, Position = pivotPos, RotationDeg = new Vec3(pitchDeg, yawDeg, rollDeg) });
     }
 
     private static void BuildModernBroadsideCasemate(List<TdcadElement> els, Vec3 pos)

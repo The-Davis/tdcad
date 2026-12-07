@@ -170,6 +170,17 @@ switch (command)
         return 0;
     }
 
+    case "avenger-hellgun":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        var rep = AvengerHellgunBuilder.BuildStandaloneHellgun(modelDir);
+        Console.WriteLine($"Built Articulated Dual-Railgun Avenger Hellgun -> {rep.ShowcaseSubmodelPath}");
+        Console.WriteLine($"  Rig Sub-Models: Base + Turret (yaw) + Barrels (pitch+yaw)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Total Elements: {rep.TotalElements:N0}");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -190,5 +201,6 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-top [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-hellgun [--dir "Models\Avenger Class Battlecruiser"]
         """);
 }

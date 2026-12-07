@@ -3,10 +3,10 @@
 # Original LDraw Design: Justin Rahn & James Davis
 # Modernized in TDCAD: 100% Monolithic Industrial Capital Warship Architecture!
 #   - REF Avenger_Bridge_Modernized.tdcad      (Hero Flagship Bridge Citadel, Dishes, AESA Radar & Mast)
+#   - REF Avenger_Hellgun_Base/Turret/Barrels  (3x Articulated 2-Axis Dual-Railgun Hellguns: 1 Dorsal + 2 Ventral)
 #   - REF Avenger_Hull_Top_Modernized.tdcad    (Monolithic Upper Hull, 5x VLS, 2x Salvo Bays, 18x PD Turrets)
 #   - REF Avenger_Hull_Bottom_Modernized.tdcad (Monolithic Lower Hull, 4x Ventral Emitters, Drop-Bay Citadel)
 #   - REF Avenger_Engine_Modernized.tdcad      (6x High-Res Industrial Fusion Nacelles & 3x Reactor Turbines)
-#   - Upgraded Heavy Rail/Plasma Hellguns & Ventral Broadsides.
 # ============================================================================
 UNIT meters
 
@@ -33,44 +33,15 @@ LAYER avenger_greebling
 
 # === MODERNIZED CAPITAL SHIP SUPERSTRUCTURE, WEAPONS, ENGINES & GREEBLING ===
 REF Avenger_Bridge_Modernized.tdcad POS 0 8.78 -30.4 LAYER avenger_bridge
-CYL av_gunmetal POS 0 8.25 19 RAD 3.1 LEN 1.4 SEG 18 LAYER avenger_hellgun
-CYL av_armor_mid POS 0 9 19 RAD 2.7 LEN 0.6 SEG 18 LAYER avenger_hellgun
-BOX av_armor_sage POS 0 10.3 18.4 SIZE 5.4 2.3 6.2 LAYER avenger_hellgun
-WEDGE av_armor_sage POS 0 10.3 22.5 SIZE 5 2.1 2.2 LAYER avenger_hellgun
-BOX av_armor_mid POS 0 10.5 14.8 SIZE 4.6 1.8 1.8 LAYER avenger_hellgun
-BOX av_gunmetal POS -2.95 10.65 17.6 SIZE 0.75 0.95 2.6 LAYER avenger_hellgun
-BOX av_weapon_glow POS -2.95 10.65 18.92 SIZE 0.45 0.42 0.12 LAYER avenger_hellgun
-BOX av_gunmetal POS 2.95 10.65 17.6 SIZE 0.75 0.95 2.6 LAYER avenger_hellgun
-BOX av_weapon_glow POS 2.95 10.65 18.92 SIZE 0.45 0.42 0.12 LAYER avenger_hellgun
-BOX av_armor_mid POS -1.45 10.8668 23.1635 SIZE 1.15 1.15 4.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 12.0697 28.2845 SIZE 0.72 0.34 8.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 11.4697 28.2845 SIZE 0.72 0.34 8.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_weapon_glow POS -1.45 11.735 28.0876 SIZE 0.28 0.28 8.4 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 12.5685 32.8147 SIZE 0.95 1.05 1.25 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_armor_mid POS 1.45 10.8668 23.1635 SIZE 1.15 1.15 4.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 12.0697 28.2845 SIZE 0.72 0.34 8.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 11.4697 28.2845 SIZE 0.72 0.34 8.8 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_weapon_glow POS 1.45 11.735 28.0876 SIZE 0.28 0.28 8.4 ROT -10 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 12.5685 32.8147 SIZE 0.95 1.05 1.25 ROT -10 0 0 LAYER avenger_hellgun
-CYL av_gunmetal POS 0 -9.5 3.1 RAD 3.1 LEN 1.4 SEG 18 LAYER avenger_hellgun
-CYL av_armor_mid POS 0 -10.25 3.1 RAD 2.7 LEN 0.6 SEG 18 LAYER avenger_hellgun
-BOX av_armor_sage POS 0 -11.55 2.5 SIZE 5.4 2.3 6.2 LAYER avenger_hellgun
-WEDGE av_armor_sage POS 0 -11.55 6.6 SIZE 5 2.1 2.2 ROT 0 0 180 LAYER avenger_hellgun
-BOX av_armor_mid POS 0 -11.75 -1.1 SIZE 4.6 1.8 1.8 LAYER avenger_hellgun
-BOX av_gunmetal POS -2.95 -11.9 1.7 SIZE 0.75 0.95 2.6 LAYER avenger_hellgun
-BOX av_weapon_glow POS -2.95 -11.9 3.02 SIZE 0.45 0.42 0.12 LAYER avenger_hellgun
-BOX av_gunmetal POS 2.95 -11.9 1.7 SIZE 0.75 0.95 2.6 LAYER avenger_hellgun
-BOX av_weapon_glow POS 2.95 -11.9 3.02 SIZE 0.45 0.42 0.12 LAYER avenger_hellgun
-BOX av_armor_mid POS -1.45 -12.034 7.2766 SIZE 1.15 1.15 4.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 -12.4577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 -13.0577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_weapon_glow POS -1.45 -12.7299 12.228 SIZE 0.28 0.28 8.4 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS -1.45 -13.3979 16.9813 SIZE 0.95 1.05 1.25 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_armor_mid POS 1.45 -12.034 7.2766 SIZE 1.15 1.15 4.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 -12.4577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 -13.0577 12.426 SIZE 0.72 0.34 8.8 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_weapon_glow POS 1.45 -12.7299 12.228 SIZE 0.28 0.28 8.4 ROT 8 0 0 LAYER avenger_hellgun
-BOX av_gunmetal POS 1.45 -13.3979 16.9813 SIZE 0.95 1.05 1.25 ROT 8 0 0 LAYER avenger_hellgun
+REF Avenger_Hellgun_Base.tdcad POS 0 7.12 19 LAYER avenger_hellgun
+REF Avenger_Hellgun_Turret.tdcad POS 0 9.77 19 LAYER avenger_hellgun
+REF Avenger_Hellgun_Barrels.tdcad POS 0 9.77 19 ROT -10 0 0 LAYER avenger_hellgun
+REF Avenger_Hellgun_Base.tdcad POS 0 -9.9 49.5 ROT 0 0 180 LAYER avenger_hellgun
+REF Avenger_Hellgun_Turret.tdcad POS 0 -12.55 49.5 ROT 0 0 180 LAYER avenger_hellgun
+REF Avenger_Hellgun_Barrels.tdcad POS 0 -12.55 49.5 ROT -6 0 180 LAYER avenger_hellgun
+REF Avenger_Hellgun_Base.tdcad POS 0 -9.35 -40.1 ROT 0 0 180 LAYER avenger_hellgun
+REF Avenger_Hellgun_Turret.tdcad POS 0 -12 -40.1 ROT 0 180 180 LAYER avenger_hellgun
+REF Avenger_Hellgun_Barrels.tdcad POS 0 -12 -40.1 ROT -8 180 180 LAYER avenger_hellgun
 REF Avenger_Engine_Modernized.tdcad POS 0 0 -53 LAYER avenger_engines
 REF Avenger_Hull_Bottom_Modernized.tdcad POS 0 -5.5 9.1 LAYER avenger_hull_bottom
 REF Avenger_Hull_Top_Modernized.tdcad POS 0 -5.5 9.1 LAYER avenger_hull_top
