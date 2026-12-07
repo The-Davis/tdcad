@@ -136,10 +136,37 @@ switch (command)
     case "avenger-hull-top":
     {
         string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
-        var rep = AvengerHullTopBuilder.BuildStandaloneHullTop(modelDir);
+        double dorsalOpen = double.TryParse(GetArg("--dorsal-door", "108"), NumberStyles.Float, CultureInfo.InvariantCulture, out double ddo) ? ddo : 108.0;
+        double latOpen    = double.TryParse(GetArg("--lateral-door", "110"), NumberStyles.Float, CultureInfo.InvariantCulture, out double ldo) ? ldo : 110.0;
+        double portYaw    = double.TryParse(GetArg("--port-yaw", "90"), NumberStyles.Float, CultureInfo.InvariantCulture, out double py) ? py : 90.0;
+        double stbdYaw    = double.TryParse(GetArg("--stbd-yaw", "-90"), NumberStyles.Float, CultureInfo.InvariantCulture, out double sy) ? sy : -90.0;
+        double pdPitch    = double.TryParse(GetArg("--pd-pitch", "0"), NumberStyles.Float, CultureInfo.InvariantCulture, out double pp) ? pp : 0.0;
+        double launchLift = double.TryParse(GetArg("--demo-launch", "0"), NumberStyles.Float, CultureInfo.InvariantCulture, out double dl) ? dl : 0.0;
+        var rig = new AvengerHullTopRigOptions(dorsalOpen, latOpen, portYaw, stbdYaw, pdPitch, launchLift);
+        var rep = AvengerHullTopBuilder.BuildStandaloneHullTop(modelDir, rig);
         Console.WriteLine($"Built High-Res Industrial Avenger Upper Hull -> {rep.HullTopSubmodelPath}");
+        Console.WriteLine($"  Missile Sub-Model:  {rep.MissileSubmodelPath} ({rep.LaunchableMissileCount} launchable instances)");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
-        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.DorsalVlsBayCount} dorsal VLS bays, {rep.LateralSalvoBayCount} lateral salvo bays, {rep.PointDefenseCasemateCount} PD casemates)");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.DorsalVlsBayCount} dorsal VLS bays, {rep.LateralSalvoBayCount} lateral salvo bays, {rep.PointDefenseCasemateCount} 2-axis PD turrets)");
+        return 0;
+    }
+
+    case "avenger-missile":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        var rep = AvengerMissileBuilder.BuildStandaloneMissile(modelDir);
+        Console.WriteLine($"Built Standalone Launchable Avenger Cruise Missile -> {rep.MissileSubmodelPath}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} | Length: {rep.LengthMeters:0.00}m | Max Radius: {rep.MaxRadiusMeters:0.00}m");
+        return 0;
+    }
+
+    case "avenger-bridge":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        var rep = AvengerBridgeBuilder.BuildStandaloneBridge(modelDir);
+        Console.WriteLine($"Built Hero Flagship Avenger Command Bridge -> {rep.BridgeSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} ({rep.ParabolicDishCount} concave 3D parabolic dishes, {rep.CiwsTurretCount} wing CIWS turrets)");
         return 0;
     }
 
@@ -161,5 +188,7 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-top [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Avenger Class Battlecruiser"]
         """);
 }

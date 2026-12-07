@@ -141,11 +141,16 @@ public static class AvengerModernizer
 
         var upgradedEls = new List<TdcadElement>();
 
-        // 1. Modernized Command Bridge Citadel
-        Vec3 bridgeBase = bridgeBox.IsValid
-            ? new Vec3(bridgeBox.Center.X, bridgeBox.Min.Y - 0.35, bridgeBox.Center.Z)
-            : new Vec3(0, 7.6, -29.0);
-        BuildModernBridge(upgradedEls, bridgeBase);
+        // 1. Modernized Flagship Command Bridge Citadel Sub-Model Reference!
+        Vec3 bridgeBase = AvengerBridgeBuilder.DefaultMountPositionInAvenger;
+        upgradedEls.Add(new RefElement
+        {
+            Target = AvengerBridgeBuilder.BridgeSubmodelFileName,
+            Position = bridgeBase,
+            RotationDeg = Vec3.Zero,
+            Scale = Vec3.One,
+            Layer = "avenger_bridge"
+        });
 
         // 2. Modernized Heavy Dual-Barrel Rail/Plasma Hellgun Turrets (Dorsal raised cleanly over forecastle VLS + Ventral chin!)
         foreach (var (hgPos, isVentral) in hellgunPos)
@@ -154,10 +159,11 @@ public static class AvengerModernizer
             BuildModernHellgunTurret(upgradedEls, adjusted, isVentral);
         }
 
-        // 3. Modernized High-Res Industrial Engine, Lower Hull & Upper Hull Sub-Model References!
+        // 3. Modernized High-Res Industrial Bridge, Engine, Lower Hull & Upper Hull Sub-Model References!
         string? modelDir = Path.GetDirectoryName(Path.GetFullPath(avengerLdrPath));
         if (!string.IsNullOrWhiteSpace(modelDir))
         {
+            AvengerBridgeBuilder.BuildStandaloneBridge(modelDir);
             AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
             AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
             AvengerHullTopBuilder.BuildStandaloneHullTop(modelDir);
@@ -216,10 +222,11 @@ public static class AvengerModernizer
         sb.AppendLine("# EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)");
         sb.AppendLine("# Original LDraw Design: Justin Rahn & James Davis");
         sb.AppendLine("# Modernized in TDCAD: 100% Monolithic Industrial Capital Warship Architecture!");
+        sb.AppendLine("#   - REF Avenger_Bridge_Modernized.tdcad      (Hero Flagship Bridge Citadel, Dishes, AESA Radar & Mast)");
         sb.AppendLine("#   - REF Avenger_Hull_Top_Modernized.tdcad    (Monolithic Upper Hull, 5x VLS, 2x Salvo Bays, 18x PD Turrets)");
         sb.AppendLine("#   - REF Avenger_Hull_Bottom_Modernized.tdcad (Monolithic Lower Hull, 4x Ventral Emitters, Drop-Bay Citadel)");
         sb.AppendLine("#   - REF Avenger_Engine_Modernized.tdcad      (6x High-Res Industrial Fusion Nacelles & 3x Reactor Turbines)");
-        sb.AppendLine("#   - Upgraded Command Bridge Citadel, Heavy Rail/Plasma Hellguns & Ventral Broadsides.");
+        sb.AppendLine("#   - Upgraded Heavy Rail/Plasma Hellguns & Ventral Broadsides.");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");
         sb.AppendLine();
@@ -281,48 +288,6 @@ public static class AvengerModernizer
         new() { Name = "av_weapon_glow",  Color = new Color4(0.34f, 1.00f, 0.62f, 1f), Roughness = 0.18f, Metallic = 0.15f, Emissive = 3.2f },
         new() { Name = "av_warhead_tip",  Color = new Color4(0.92f, 0.36f, 0.16f, 1f), Roughness = 0.32f, Metallic = 0.35f, Emissive = 0.4f }
     ];
-
-    private static void BuildModernBridge(List<TdcadElement> els, Vec3 b)
-    {
-        const string L = "avenger_bridge";
-        // Lower armored citadel plinth integrating smoothly into aft dorsal deck
-        els.Add(new BoxElement { Material = "av_armor_mid", Layer = L, Position = b + new Vec3(0, 1.2, 0), Size = new Vec3(8.6, 2.4, 15.2) });
-        els.Add(new WedgeElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(0, 1.3, 9.6), Size = new Vec3(7.6, 2.2, 4.2) });
-        els.Add(new WedgeElement { Material = "av_armor_mid", Layer = L, Position = b + new Vec3(0, 1.3, -9.2), Size = new Vec3(7.6, 2.2, 3.6), RotationDeg = new Vec3(0, 180, 0) });
-
-        // Side armored observation wings & fire-control blisters
-        foreach (double side in new[] { -1.0, 1.0 })
-        {
-            els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(side * 5.2, 2.4, -0.8), Size = new Vec3(2.8, 1.8, 7.2) });
-            els.Add(new BoxElement { Material = "av_window_glow", Layer = L, Position = b + new Vec3(side * 6.62, 2.5, -0.8), Size = new Vec3(0.14, 0.55, 4.6) });
-            // Point-defense twin micro-turret on bridge wing
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = b + new Vec3(side * 5.4, 3.6, 1.2), Radius = 0.55, Length = 0.65, Segments = 12 });
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = b + new Vec3(side * 5.4, 3.7, 2.3), Radius = 0.10, Length = 2.0, Segments = 8, RotationDeg = new Vec3(84, 0, 0) });
-        }
-
-        // Main armored command tower neck & angled citadel bridge head
-        els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(0, 3.7, -0.6), Size = new Vec3(6.8, 2.8, 10.6) });
-        els.Add(new WedgeElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(0, 3.7, 6.2), Size = new Vec3(6.4, 2.6, 3.2) });
-
-        // Recessed panoramic armored command viewport deck (warm glow interior + tinted cyan armored glass!)
-        els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = b + new Vec3(0, 5.6, -0.4), Size = new Vec3(5.6, 1.35, 7.6) });
-        els.Add(new BoxElement { Material = "av_window_glow", Layer = L, Position = b + new Vec3(0, 5.65, 3.42), Size = new Vec3(4.6, 0.68, 0.14) });
-        els.Add(new BoxElement { Material = "av_bridge_glass", Layer = L, Position = b + new Vec3(0, 5.65, 3.62), Size = new Vec3(5.2, 0.96, 0.24) });
-        foreach (double side in new[] { -1.0, 1.0 })
-            els.Add(new BoxElement { Material = "av_bridge_glass", Layer = L, Position = b + new Vec3(side * 2.88, 5.65, 0.6), Size = new Vec3(0.22, 0.85, 5.2) });
-
-        // Overhanging armored bridge brow roof
-        els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(0, 6.65, -0.2), Size = new Vec3(6.4, 0.85, 8.8) });
-        els.Add(new WedgeElement { Material = "av_armor_mid", Layer = L, Position = b + new Vec3(0, 7.35, -1.2), Size = new Vec3(5.2, 0.70, 6.4) });
-
-        // Dorsal Fire-Control Radar Mast, Phased-Array Sensor Wings & Comms Spires!
-        els.Add(new BoxElement { Material = "av_gunmetal", Layer = L, Position = b + new Vec3(0, 9.2, -2.4), Size = new Vec3(1.1, 3.6, 1.6) });
-        els.Add(new BoxElement { Material = "av_armor_sage", Layer = L, Position = b + new Vec3(0, 10.6, -2.4), Size = new Vec3(5.8, 0.65, 0.9) });
-        els.Add(new BoxElement { Material = "av_weapon_glow", Layer = L, Position = b + new Vec3(0, 10.6, -1.92), Size = new Vec3(4.8, 0.22, 0.12) });
-        els.Add(new CylElement { Material = "av_chrome", Layer = L, Position = b + new Vec3(0, 12.6, -2.4), Radius = 0.12, Length = 4.2, Segments = 10 });
-        foreach (double side in new[] { -1.4, 1.4 })
-            els.Add(new CylElement { Material = "av_gunmetal", Layer = L, Position = b + new Vec3(side, 9.0, -4.2), Radius = 0.08, Length = 3.6, Segments = 8, RotationDeg = new Vec3(-14, 0, 0) });
-    }
 
     private static void BuildModernHellgunTurret(List<TdcadElement> els, Vec3 pos, bool isVentral)
     {

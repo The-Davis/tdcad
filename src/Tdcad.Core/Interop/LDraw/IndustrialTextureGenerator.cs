@@ -39,6 +39,15 @@ public static class IndustrialTextureGenerator
         GenerateVlsSiloDeckPng(Path.Combine(texturesDir, "hull_vls_silo_deck.png"), 512, 512);
     }
 
+    public static void GenerateAvengerBridgeTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateNavalHullPlatingPng(Path.Combine(texturesDir, "bridge_citadel_armor.png"), 1024, 1024, baseR: 150, baseG: 168, baseB: 150, stripeR: 74, stripeG: 92, stripeB: 70, addTacticalStripe: true);
+        GenerateBridgeViewportGlowPng(Path.Combine(texturesDir, "bridge_viewport_glow.png"), 1024, 512);
+        GeneratePhasedArrayRadarPng(Path.Combine(texturesDir, "bridge_radar_array.png"), 512, 512);
+        GenerateDorsalDeckOlivePng(Path.Combine(texturesDir, "bridge_deck_olive.png"), 1024, 1024);
+    }
+
     /// <summary>
     /// Heavy dark gunmetal machined turbine barrel casing with riveted seam rings, cooling flutes,
     /// bolted inspection hatches, stencil service bands, and subtle heat-tempering discoloration.
@@ -768,6 +777,124 @@ public static class IndustrialTextureGenerator
                     double soot = System.Math.Max(0, 1.0 - (dx * dx + dy * dy));
                     v -= soot * 10;
                     SetPixel(rgba, w, x, y, v, v + 1, v + 4, 255);
+                }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Illuminated panoramic capital-ship command bridge viewport texture:
+    /// heavy dark titanium frame &amp; angled armored window mullions revealing warm amber-gold
+    /// tactical CIC consoles and a subtle cyan holographic command display in the center!
+    /// </summary>
+    private static void GenerateBridgeViewportGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h;
+            bool frameH = y < 44 || y >= h - 44;
+            bool sillBevel = (y >= 44 && y < 56) || (y >= h - 56 && y < h - 44);
+
+            for (int x = 0; x < w; x++)
+            {
+                double uNorm = x / (double)w;
+                double grain = (Hash2(x / 2, y / 2) % 9) - 4;
+
+                // 6 wide armored panoramic bridge panes separated by heavy vertical titanium mullions
+                int pane = x / 170;
+                int lx = x % 170;
+                bool mullion = lx < 14 || lx > 156 || x < 18 || x >= w - 18;
+
+                if (frameH || mullion)
+                {
+                    double v = 42 + grain;
+                    if (lx is 14 or 15 or 155 or 156) v += 14;
+                    SetPixel(rgba, w, x, y, v - 1, v + 2, v + 6, 255);
+                    continue;
+                }
+                if (sillBevel)
+                {
+                    double v = 64 + grain;
+                    SetPixel(rgba, w, x, y, v, v + 3, v + 8, 255);
+                    continue;
+                }
+
+                // Interior CIC lighting: bright warm amber command deck below, cooler cyan holo-glow in center panes!
+                double centerFactor = System.Math.Max(0.0, 1.0 - System.Math.Abs(uNorm - 0.5) * 2.4);
+                double floorGlow = System.Math.Pow(System.Math.Clamp((vNorm - 0.20) / 0.72, 0.0, 1.0), 1.25);
+
+                // Subtle console indicator bars near lower window sill
+                bool consoleLine = vNorm > 0.68 && vNorm < 0.80 && ((x % 22) < 14);
+                // Ceiling dark structural rib overhang near top of pane
+                double ceilingShade = vNorm < 0.28 ? (vNorm / 0.28) : 1.0;
+
+                double r = (88 + 168 * floorGlow) * ceilingShade;
+                double g = (102 + 114 * floorGlow + 42 * centerFactor) * ceilingShade;
+                double b = (92 + 34 * floorGlow + 128 * centerFactor) * ceilingShade;
+
+                if (consoleLine)
+                {
+                    bool isCyanPip = ((x / 22) + pane) % 3 == 0;
+                    if (isCyanPip) { r = 82; g = 236; b = 255; }
+                    else { r = 255; g = 198; b = 88; }
+                }
+
+                // Subtle diagonal glass specular reflection streak
+                double refl = System.Math.Abs(((uNorm * 2.4 + vNorm * 0.9) % 1.0) - 0.5);
+                if (refl < 0.045)
+                {
+                    r += 28; g += 36; b += 42;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Active Electronically Scanned Array (AESA) fire-control radar panel texture:
+    /// dark bronze-slate emitter matrix tiles, bolted gunmetal bezel, and glowing emerald active ticks.
+    /// </summary>
+    private static void GeneratePhasedArrayRadarPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x, y) % 9) - 4;
+                bool bezel = x < 34 || x >= w - 34 || y < 34 || y >= h - 34;
+                if (bezel)
+                {
+                    double v = 54 + grain;
+                    // Perimeter hex bolts
+                    if ((x is >= 14 and <= 20 || x >= w - 20 && x <= w - 14) && (y % 48 is >= 20 and <= 26))
+                        v += 28;
+                    SetPixel(rgba, w, x, y, v - 1, v + 1, v + 5, 255);
+                    continue;
+                }
+
+                int tx = x % 24, ty = y % 24;
+                bool gridGap = tx < 3 || ty < 3;
+                int cellHash = Hash2(x / 24, y / 24);
+                if (gridGap)
+                {
+                    SetPixel(rgba, w, x, y, 24, 28, 32, 255);
+                }
+                else
+                {
+                    double r = 68 + (cellHash % 13) - 6 + grain;
+                    double g = 74 + (cellHash % 11) - 5 + grain;
+                    double b = 64 + (cellHash % 9) - 4 + grain;
+                    // Active emerald-cyan transceiver status pip in selected center elements
+                    if ((cellHash % 17) == 0 && tx >= 9 && tx <= 15 && ty >= 9 && ty <= 15)
+                    {
+                        r = 68; g = 238; b = 178;
+                    }
+                    SetPixel(rgba, w, x, y, r, g, b, 255);
                 }
             }
         }

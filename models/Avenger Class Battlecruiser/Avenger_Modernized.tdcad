@@ -2,10 +2,11 @@
 # EXODUS WARS — AVENGER CLASS BATTLECRUISER (Modernized Sci-Fi Edition)
 # Original LDraw Design: Justin Rahn & James Davis
 # Modernized in TDCAD: 100% Monolithic Industrial Capital Warship Architecture!
+#   - REF Avenger_Bridge_Modernized.tdcad      (Hero Flagship Bridge Citadel, Dishes, AESA Radar & Mast)
 #   - REF Avenger_Hull_Top_Modernized.tdcad    (Monolithic Upper Hull, 5x VLS, 2x Salvo Bays, 18x PD Turrets)
 #   - REF Avenger_Hull_Bottom_Modernized.tdcad (Monolithic Lower Hull, 4x Ventral Emitters, Drop-Bay Citadel)
 #   - REF Avenger_Engine_Modernized.tdcad      (6x High-Res Industrial Fusion Nacelles & 3x Reactor Turbines)
-#   - Upgraded Command Bridge Citadel, Heavy Rail/Plasma Hellguns & Ventral Broadsides.
+#   - Upgraded Heavy Rail/Plasma Hellguns & Ventral Broadsides.
 # ============================================================================
 UNIT meters
 
@@ -31,32 +32,7 @@ LAYER missile_bays_closed HIDDEN
 LAYER avenger_greebling
 
 # === MODERNIZED CAPITAL SHIP SUPERSTRUCTURE, WEAPONS, ENGINES & GREEBLING ===
-BOX av_armor_mid POS 0 8.95 -32.9 SIZE 8.6 2.4 15.2 LAYER avenger_bridge
-WEDGE av_armor_sage POS 0 9.05 -23.3 SIZE 7.6 2.2 4.2 LAYER avenger_bridge
-WEDGE av_armor_mid POS 0 9.05 -42.1 SIZE 7.6 2.2 3.6 ROT 0 180 0 LAYER avenger_bridge
-BOX av_armor_sage POS -5.2 10.15 -33.7 SIZE 2.8 1.8 7.2 LAYER avenger_bridge
-BOX av_window_glow POS -6.62 10.25 -33.7 SIZE 0.14 0.55 4.6 LAYER avenger_bridge
-CYL av_gunmetal POS -5.4 11.35 -31.7 RAD 0.55 LEN 0.65 SEG 12 LAYER avenger_bridge
-CYL av_gunmetal POS -5.4 11.45 -30.6 RAD 0.1 LEN 2 SEG 8 ROT 84 0 0 LAYER avenger_bridge
-BOX av_armor_sage POS 5.2 10.15 -33.7 SIZE 2.8 1.8 7.2 LAYER avenger_bridge
-BOX av_window_glow POS 6.62 10.25 -33.7 SIZE 0.14 0.55 4.6 LAYER avenger_bridge
-CYL av_gunmetal POS 5.4 11.35 -31.7 RAD 0.55 LEN 0.65 SEG 12 LAYER avenger_bridge
-CYL av_gunmetal POS 5.4 11.45 -30.6 RAD 0.1 LEN 2 SEG 8 ROT 84 0 0 LAYER avenger_bridge
-BOX av_armor_sage POS 0 11.45 -33.5 SIZE 6.8 2.8 10.6 LAYER avenger_bridge
-WEDGE av_armor_sage POS 0 11.45 -26.7 SIZE 6.4 2.6 3.2 LAYER avenger_bridge
-BOX av_gunmetal POS 0 13.35 -33.3 SIZE 5.6 1.35 7.6 LAYER avenger_bridge
-BOX av_window_glow POS 0 13.4 -29.48 SIZE 4.6 0.68 0.14 LAYER avenger_bridge
-BOX av_bridge_glass POS 0 13.4 -29.28 SIZE 5.2 0.96 0.24 LAYER avenger_bridge
-BOX av_bridge_glass POS -2.88 13.4 -32.3 SIZE 0.22 0.85 5.2 LAYER avenger_bridge
-BOX av_bridge_glass POS 2.88 13.4 -32.3 SIZE 0.22 0.85 5.2 LAYER avenger_bridge
-BOX av_armor_sage POS 0 14.4 -33.1 SIZE 6.4 0.85 8.8 LAYER avenger_bridge
-WEDGE av_armor_mid POS 0 15.1 -34.1 SIZE 5.2 0.7 6.4 LAYER avenger_bridge
-BOX av_gunmetal POS 0 16.95 -35.3 SIZE 1.1 3.6 1.6 LAYER avenger_bridge
-BOX av_armor_sage POS 0 18.35 -35.3 SIZE 5.8 0.65 0.9 LAYER avenger_bridge
-BOX av_weapon_glow POS 0 18.35 -34.82 SIZE 4.8 0.22 0.12 LAYER avenger_bridge
-CYL av_chrome POS 0 20.35 -35.3 RAD 0.12 LEN 4.2 SEG 10 LAYER avenger_bridge
-CYL av_gunmetal POS -1.4 16.75 -37.1 RAD 0.08 LEN 3.6 SEG 8 ROT -14 0 0 LAYER avenger_bridge
-CYL av_gunmetal POS 1.4 16.75 -37.1 RAD 0.08 LEN 3.6 SEG 8 ROT -14 0 0 LAYER avenger_bridge
+REF Avenger_Bridge_Modernized.tdcad POS 0 8.78 -30.4 LAYER avenger_bridge
 CYL av_gunmetal POS 0 8.25 19 RAD 3.1 LEN 1.4 SEG 18 LAYER avenger_hellgun
 CYL av_armor_mid POS 0 9 19 RAD 2.7 LEN 0.6 SEG 18 LAYER avenger_hellgun
 BOX av_armor_sage POS 0 10.3 18.4 SIZE 5.4 2.3 6.2 LAYER avenger_hellgun
@@ -166,7 +142,7 @@ BOX av_armor_mid POS 2.15 -10.05 -28.9 SIZE 0.24 1.65 5.1 ROT 0 0 -18 LAYER miss
 BOX av_armor_mid POS -0.92 -10.68 -28.9 SIZE 1.75 0.28 5.1 LAYER missile_bays_closed
 BOX av_armor_mid POS 0.92 -10.68 -28.9 SIZE 1.75 0.28 5.1 LAYER missile_bays_closed
 BOX av_warhead_tip POS 0 -10.52 -28.9 SIZE 0.18 0.08 4.8 LAYER missile_bays_closed
-PT mount_bridge 0 15.95 -32.9
+PT mount_bridge 0 16.98 -30.4
 PT mount_engines 0 0 -65.1
 PT mount_prow_spine 0 0 65.1
 

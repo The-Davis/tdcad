@@ -1,10 +1,22 @@
 ﻿# ============================================================================
 # EXODUS WARS — AVENGER CLASS BATTLECRUISER: INDUSTRIAL UPPER HULL MODULE
-# High-Resolution Monolithic Replacement for Avenger_Hull_Top.ldr
-# Smooth lofted warship armor hull (zero LEGO studs/steps), custom naval PNG
-# plating & lit casemate belts, 5 high-detail dorsal VLS missile batteries,
-# 2 lateral broadside missile salvo bays, 18 twin-barrel point-defense
-# casemate turrets, axial bow plasma lance, targeting booms & deck greebles.
+# High-Resolution Animation-Ready Replacement for Avenger_Hull_Top.ldr
+#
+# ANIMATION & ARTICULATION GUIDE:
+#   1. Point-Defense Turrets (18x 2-axis gimbal):
+#      - Yaw (azimuth):   edit Ry on both #avenger_pd_turret_head & #avenger_pd_barrels
+#                         (Port broadside = 90 deg [30..150]; Starboard = -90 deg [-150..-30])
+#      - Pitch (elev.):   edit Rx on #avenger_pd_barrels (negative = aim UP, e.g. -35; positive = DOWN)
+#      - Laser VFX tips:  PT pd_muzzle_upper & PT pd_muzzle_lower inside #avenger_pd_barrels
+#   2. Dorsal VLS Bay Doors (5x hinged pairs):
+#      - Edit Rz on #avenger_vls_door_port (0 = CLOSED, -108 = OPEN)
+#        and #avenger_vls_door_starboard   (0 = CLOSED, +108 = OPEN)
+#   3. Lateral Broadside Salvo Doors (2x hinged pairs):
+#      - Port (+X):      upper Rz = 0 (CLOSED) .. +110 (OPEN), lower Rz = 0 .. -110
+#      - Starboard (-X): upper Rz = 0 (CLOSED) .. -110 (OPEN), lower Rz = 0 .. +110
+#   4. Individual Launchable Missiles (60x REF Avenger_Missile_Modernized.tdcad):
+#      - Dorsal silos:   translate POS.Y upward to launch (+Y)
+#      - Lateral tubes:  translate POS.X outward (+X port / -X starboard) to launch
 # ============================================================================
 UNIT meters
 
@@ -25,168 +37,748 @@ MAT ht_strobe_amber COLOR #FFBD38 ROUGH 0.2 METAL 0.15 EMISSIVE 2.8
 
 LAYER avenger_hull_top
 
-# --- Reusable High-Detail 8-Cell Dorsal VLS Missile Battery (5x) ---
-BEGIN SUBMODEL avenger_dorsal_vls_bay
-  BOX ht_gunmetal POS 0 0.22 0 SIZE 4.45 0.46 6.45 LAYER avenger_hull_top
-  QUAD ht_vls_deck -2.18 0.47 -3.18   -2.18 0.47 3.18   2.18 0.47 3.18   2.18 0.47 -3.18 UV 0 0 0 1 1 1 1 0 LAYER avenger_hull_top
-  WEDGE ht_deck_olive POS 0 0.26 3.62 SIZE 4.35 0.48 0.85 LAYER avenger_hull_top
-  WEDGE ht_deck_olive POS 0 0.26 -3.62 SIZE 4.35 0.48 0.85 ROT 0 180 0 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS -1.85 0.52 -3.15 SIZE 0.28 0.14 0.22 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.85 0.52 -3.15 SIZE 0.28 0.14 0.22 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS -1.85 0.52 3.15 SIZE 0.28 0.14 0.22 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.85 0.52 3.15 SIZE 0.28 0.14 0.22 LAYER avenger_hull_top
-  BOX ht_radiator POS 0 0.5 0 SIZE 0.62 0.12 5.1 LAYER avenger_hull_top
-  BOX ht_dark_steel POS -1.12 0.5 -1.95 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -1.12 0.58 -1.95 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS -1.12 0.66 -1.95 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS -1.12 0.82 -1.95 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS -1.12 0.96 -1.95 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS -1.12 1.1 -1.95 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS -1.12 0.5 -0.65 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -1.12 0.58 -0.65 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS -1.12 0.66 -0.65 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS -1.12 0.82 -0.65 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS -1.12 0.96 -0.65 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS -1.12 1.1 -0.65 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS -1.12 0.5 0.65 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -1.12 0.58 0.65 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS -1.12 0.66 0.65 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS -1.12 0.82 0.65 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS -1.12 0.96 0.65 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS -1.12 1.1 0.65 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS -1.12 0.5 1.95 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -1.12 0.58 1.95 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS -1.12 0.66 1.95 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS -1.12 0.82 1.95 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS -1.12 0.96 1.95 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS -1.12 1.1 1.95 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS 1.12 0.5 -1.95 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.12 0.58 -1.95 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.12 0.66 -1.95 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS 1.12 0.82 -1.95 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.12 0.96 -1.95 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.12 1.1 -1.95 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS 1.12 0.5 -0.65 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.12 0.58 -0.65 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.12 0.66 -0.65 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS 1.12 0.82 -0.65 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.12 0.96 -0.65 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.12 1.1 -0.65 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS 1.12 0.5 0.65 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.12 0.58 0.65 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.12 0.66 0.65 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS 1.12 0.82 0.65 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.12 0.96 0.65 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.12 1.1 0.65 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_dark_steel POS 1.12 0.5 1.95 SIZE 1.12 0.14 1.12 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.12 0.58 1.95 RAD 0.44 LEN 0.24 SEG 14 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.12 0.66 1.95 RAD 0.3 LEN 0.3 SEG 12 LAYER avenger_hull_top
-  CYL ht_copper POS 1.12 0.82 1.95 RAD 0.28 LEN 0.08 SEG 12 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.12 0.96 1.95 RAD 0.22 LEN 0.24 SEG 12 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.12 1.1 1.95 RAD 0.1 LEN 0.1 SEG 10 LAYER avenger_hull_top
-  BOX ht_deck_olive POS -2.48 1.32 0 SIZE 0.24 1.85 5.75 ROT 0 0 22 LAYER avenger_hull_top
-  BOX ht_gunmetal POS -2.34 1.28 0 SIZE 0.12 1.55 5.35 ROT 0 0 22 LAYER avenger_hull_top
-  BOX ht_gunmetal POS -2.18 0.54 -2.2 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  BOX ht_gunmetal POS -2.18 0.54 0 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  BOX ht_gunmetal POS -2.18 0.54 2.2 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -2.1068 0.7893 -1.45 RAD 0.09 LEN 0.6171 SEG 10 ROT -33.2317 -90 0 LAYER avenger_hull_top
-  CYL ht_chrome POS -2.3918 1.2243 -1.45 RAD 0.055 LEN 0.4955 SEG 10 ROT -33.2317 -90 0 LAYER avenger_hull_top
-  CYL ht_gunmetal POS -2.1068 0.7893 1.45 RAD 0.09 LEN 0.6171 SEG 10 ROT -33.2317 -90 0 LAYER avenger_hull_top
-  CYL ht_chrome POS -2.3918 1.2243 1.45 RAD 0.055 LEN 0.4955 SEG 10 ROT -33.2317 -90 0 LAYER avenger_hull_top
-  BOX ht_deck_olive POS 2.48 1.32 0 SIZE 0.24 1.85 5.75 ROT 0 0 -22 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.34 1.28 0 SIZE 0.12 1.55 5.35 ROT 0 0 -22 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.18 0.54 -2.2 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.18 0.54 0 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.18 0.54 2.2 SIZE 0.36 0.26 0.44 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 2.1068 0.7893 -1.45 RAD 0.09 LEN 0.6171 SEG 10 ROT -33.2317 90 0 LAYER avenger_hull_top
-  CYL ht_chrome POS 2.3918 1.2243 -1.45 RAD 0.055 LEN 0.4955 SEG 10 ROT -33.2317 90 0 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 2.1068 0.7893 1.45 RAD 0.09 LEN 0.6171 SEG 10 ROT -33.2317 90 0 LAYER avenger_hull_top
-  CYL ht_chrome POS 2.3918 1.2243 1.45 RAD 0.055 LEN 0.4955 SEG 10 ROT -33.2317 90 0 LAYER avenger_hull_top
+# --- Dorsal VLS Fixed Housing & 8 Open Hollow Launch Silos ---
+BEGIN SUBMODEL avenger_dorsal_vls_housing
+  BOX ht_gunmetal POS 0 0.25 0 SIZE 4.5 0.5 6.45 LAYER avenger_hull_top
+  QUAD ht_vls_deck -2.2 0.51 -3.18   -2.2 0.51 3.18   2.2 0.51 3.18   2.2 0.51 -3.18 UV 0 0 0 1 1 1 1 0 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 0.63 3.06 SIZE 4.5 0.26 0.34 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 0.63 -3.06 SIZE 4.5 0.26 0.34 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -2.16 0.63 0 SIZE 0.22 0.26 5.95 LAYER avenger_hull_top
+  CYL ht_chrome POS -2.2 0.78 -2.2 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS -2.2 0.78 0 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS -2.2 0.78 2.2 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 2.16 0.63 0 SIZE 0.22 0.26 5.95 LAYER avenger_hull_top
+  CYL ht_chrome POS 2.2 0.78 -2.2 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 2.2 0.78 0 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 2.2 0.78 2.2 RAD 0.11 LEN 0.46 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  WEDGE ht_deck_olive POS 0 0.36 3.65 SIZE 4.4 0.7 0.9 LAYER avenger_hull_top
+  WEDGE ht_deck_olive POS 0 0.36 -3.65 SIZE 4.4 0.7 0.9 ROT 0 180 0 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS -1.85 0.79 -3.12 SIZE 0.28 0.1 0.2 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.85 0.79 -3.12 SIZE 0.28 0.1 0.2 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS -1.85 0.79 3.12 SIZE 0.28 0.1 0.2 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.85 0.79 3.12 SIZE 0.28 0.1 0.2 LAYER avenger_hull_top
+  BOX ht_radiator POS 0 0.56 0 SIZE 0.58 0.12 5.1 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.66 0.5 -1.95   -0.68 0.59 -1.95   -0.7236 0.59 -1.7591   -0.7056 0.5 -1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 -1.7504   -0.7236 0.59 -1.7591   -0.8457 0.59 -1.606   -0.8332 0.5 -1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 -1.5904   -0.8457 0.59 -1.606   -1.0221 0.59 -1.521   -1.0176 0.5 -1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 -1.5015   -1.0221 0.59 -1.521   -1.2179 0.59 -1.521   -1.2224 0.5 -1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 -1.5015   -1.2179 0.59 -1.521   -1.3943 0.59 -1.606   -1.4068 0.5 -1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 -1.5904   -1.3943 0.59 -1.606   -1.5164 0.59 -1.7591   -1.5344 0.5 -1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 -1.7504   -1.5164 0.59 -1.7591   -1.56 0.59 -1.95   -1.58 0.5 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.58 0.5 -1.95   -1.56 0.59 -1.95   -1.5164 0.59 -2.1409   -1.5344 0.5 -2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 -2.1496   -1.5164 0.59 -2.1409   -1.3943 0.59 -2.294   -1.4068 0.5 -2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 -2.3096   -1.3943 0.59 -2.294   -1.2179 0.59 -2.379   -1.2224 0.5 -2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 -2.3985   -1.2179 0.59 -2.379   -1.0221 0.59 -2.379   -1.0176 0.5 -2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 -2.3985   -1.0221 0.59 -2.379   -0.8457 0.59 -2.294   -0.8332 0.5 -2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 -2.3096   -0.8457 0.59 -2.294   -0.7236 0.59 -2.1409   -0.7056 0.5 -2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 -2.1496   -0.7236 0.59 -2.1409   -0.68 0.59 -1.95   -0.66 0.5 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.76 0.5 -1.95   -0.7957 0.5 -1.7938   -0.7957 0.59 -1.7938   -0.76 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 -1.7938   -0.8955 0.5 -1.6685   -0.8955 0.59 -1.6685   -0.7957 0.59 -1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 -1.6685   -1.0399 0.5 -1.599   -1.0399 0.59 -1.599   -0.8955 0.59 -1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 -1.599   -1.2001 0.5 -1.599   -1.2001 0.59 -1.599   -1.0399 0.59 -1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 -1.599   -1.3445 0.5 -1.6685   -1.3445 0.59 -1.6685   -1.2001 0.59 -1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 -1.6685   -1.4443 0.5 -1.7938   -1.4443 0.59 -1.7938   -1.3445 0.59 -1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 -1.7938   -1.48 0.5 -1.95   -1.48 0.59 -1.95   -1.4443 0.59 -1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.48 0.5 -1.95   -1.4443 0.5 -2.1062   -1.4443 0.59 -2.1062   -1.48 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 -2.1062   -1.3445 0.5 -2.2315   -1.3445 0.59 -2.2315   -1.4443 0.59 -2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 -2.2315   -1.2001 0.5 -2.301   -1.2001 0.59 -2.301   -1.3445 0.59 -2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 -2.301   -1.0399 0.5 -2.301   -1.0399 0.59 -2.301   -1.2001 0.59 -2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 -2.301   -0.8955 0.5 -2.2315   -0.8955 0.59 -2.2315   -1.0399 0.59 -2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 -2.2315   -0.7957 0.5 -2.1062   -0.7957 0.59 -2.1062   -0.8955 0.59 -2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 -2.1062   -0.76 0.5 -1.95   -0.76 0.59 -1.95   -0.7957 0.59 -2.1062 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.67 0.59 -1.95   -0.76 0.59 -1.95   -0.7957 0.59 -1.7938   -0.7146 0.59 -1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 -1.7548   -0.7957 0.59 -1.7938   -0.8955 0.59 -1.6685   -0.8394 0.59 -1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 -1.5982   -0.8955 0.59 -1.6685   -1.0399 0.59 -1.599   -1.0199 0.59 -1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 -1.5113   -1.0399 0.59 -1.599   -1.2001 0.59 -1.599   -1.2201 0.59 -1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 -1.5113   -1.2001 0.59 -1.599   -1.3445 0.59 -1.6685   -1.4006 0.59 -1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 -1.5982   -1.3445 0.59 -1.6685   -1.4443 0.59 -1.7938   -1.5254 0.59 -1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 -1.7548   -1.4443 0.59 -1.7938   -1.48 0.59 -1.95   -1.57 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.57 0.59 -1.95   -1.48 0.59 -1.95   -1.4443 0.59 -2.1062   -1.5254 0.59 -2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 -2.1452   -1.4443 0.59 -2.1062   -1.3445 0.59 -2.2315   -1.4006 0.59 -2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 -2.3018   -1.3445 0.59 -2.2315   -1.2001 0.59 -2.301   -1.2201 0.59 -2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 -2.3887   -1.2001 0.59 -2.301   -1.0399 0.59 -2.301   -1.0199 0.59 -2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 -2.3887   -1.0399 0.59 -2.301   -0.8955 0.59 -2.2315   -0.8394 0.59 -2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 -2.3018   -0.8955 0.59 -2.2315   -0.7957 0.59 -2.1062   -0.7146 0.59 -2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 -2.1452   -0.7957 0.59 -2.1062   -0.76 0.59 -1.95   -0.67 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.66 0.5 -0.65   -0.68 0.59 -0.65   -0.7236 0.59 -0.4591   -0.7056 0.5 -0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 -0.4504   -0.7236 0.59 -0.4591   -0.8457 0.59 -0.306   -0.8332 0.5 -0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 -0.2904   -0.8457 0.59 -0.306   -1.0221 0.59 -0.221   -1.0176 0.5 -0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 -0.2015   -1.0221 0.59 -0.221   -1.2179 0.59 -0.221   -1.2224 0.5 -0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 -0.2015   -1.2179 0.59 -0.221   -1.3943 0.59 -0.306   -1.4068 0.5 -0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 -0.2904   -1.3943 0.59 -0.306   -1.5164 0.59 -0.4591   -1.5344 0.5 -0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 -0.4504   -1.5164 0.59 -0.4591   -1.56 0.59 -0.65   -1.58 0.5 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.58 0.5 -0.65   -1.56 0.59 -0.65   -1.5164 0.59 -0.8409   -1.5344 0.5 -0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 -0.8496   -1.5164 0.59 -0.8409   -1.3943 0.59 -0.994   -1.4068 0.5 -1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 -1.0096   -1.3943 0.59 -0.994   -1.2179 0.59 -1.079   -1.2224 0.5 -1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 -1.0985   -1.2179 0.59 -1.079   -1.0221 0.59 -1.079   -1.0176 0.5 -1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 -1.0985   -1.0221 0.59 -1.079   -0.8457 0.59 -0.994   -0.8332 0.5 -1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 -1.0096   -0.8457 0.59 -0.994   -0.7236 0.59 -0.8409   -0.7056 0.5 -0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 -0.8496   -0.7236 0.59 -0.8409   -0.68 0.59 -0.65   -0.66 0.5 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.76 0.5 -0.65   -0.7957 0.5 -0.4938   -0.7957 0.59 -0.4938   -0.76 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 -0.4938   -0.8955 0.5 -0.3685   -0.8955 0.59 -0.3685   -0.7957 0.59 -0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 -0.3685   -1.0399 0.5 -0.299   -1.0399 0.59 -0.299   -0.8955 0.59 -0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 -0.299   -1.2001 0.5 -0.299   -1.2001 0.59 -0.299   -1.0399 0.59 -0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 -0.299   -1.3445 0.5 -0.3685   -1.3445 0.59 -0.3685   -1.2001 0.59 -0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 -0.3685   -1.4443 0.5 -0.4938   -1.4443 0.59 -0.4938   -1.3445 0.59 -0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 -0.4938   -1.48 0.5 -0.65   -1.48 0.59 -0.65   -1.4443 0.59 -0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.48 0.5 -0.65   -1.4443 0.5 -0.8062   -1.4443 0.59 -0.8062   -1.48 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 -0.8062   -1.3445 0.5 -0.9315   -1.3445 0.59 -0.9315   -1.4443 0.59 -0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 -0.9315   -1.2001 0.5 -1.001   -1.2001 0.59 -1.001   -1.3445 0.59 -0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 -1.001   -1.0399 0.5 -1.001   -1.0399 0.59 -1.001   -1.2001 0.59 -1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 -1.001   -0.8955 0.5 -0.9315   -0.8955 0.59 -0.9315   -1.0399 0.59 -1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 -0.9315   -0.7957 0.5 -0.8062   -0.7957 0.59 -0.8062   -0.8955 0.59 -0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 -0.8062   -0.76 0.5 -0.65   -0.76 0.59 -0.65   -0.7957 0.59 -0.8062 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.67 0.59 -0.65   -0.76 0.59 -0.65   -0.7957 0.59 -0.4938   -0.7146 0.59 -0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 -0.4548   -0.7957 0.59 -0.4938   -0.8955 0.59 -0.3685   -0.8394 0.59 -0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 -0.2982   -0.8955 0.59 -0.3685   -1.0399 0.59 -0.299   -1.0199 0.59 -0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 -0.2113   -1.0399 0.59 -0.299   -1.2001 0.59 -0.299   -1.2201 0.59 -0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 -0.2113   -1.2001 0.59 -0.299   -1.3445 0.59 -0.3685   -1.4006 0.59 -0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 -0.2982   -1.3445 0.59 -0.3685   -1.4443 0.59 -0.4938   -1.5254 0.59 -0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 -0.4548   -1.4443 0.59 -0.4938   -1.48 0.59 -0.65   -1.57 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.57 0.59 -0.65   -1.48 0.59 -0.65   -1.4443 0.59 -0.8062   -1.5254 0.59 -0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 -0.8452   -1.4443 0.59 -0.8062   -1.3445 0.59 -0.9315   -1.4006 0.59 -1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 -1.0018   -1.3445 0.59 -0.9315   -1.2001 0.59 -1.001   -1.2201 0.59 -1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 -1.0887   -1.2001 0.59 -1.001   -1.0399 0.59 -1.001   -1.0199 0.59 -1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 -1.0887   -1.0399 0.59 -1.001   -0.8955 0.59 -0.9315   -0.8394 0.59 -1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 -1.0018   -0.8955 0.59 -0.9315   -0.7957 0.59 -0.8062   -0.7146 0.59 -0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 -0.8452   -0.7957 0.59 -0.8062   -0.76 0.59 -0.65   -0.67 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.66 0.5 0.65   -0.68 0.59 0.65   -0.7236 0.59 0.8409   -0.7056 0.5 0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 0.8496   -0.7236 0.59 0.8409   -0.8457 0.59 0.994   -0.8332 0.5 1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 1.0096   -0.8457 0.59 0.994   -1.0221 0.59 1.079   -1.0176 0.5 1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 1.0985   -1.0221 0.59 1.079   -1.2179 0.59 1.079   -1.2224 0.5 1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 1.0985   -1.2179 0.59 1.079   -1.3943 0.59 0.994   -1.4068 0.5 1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 1.0096   -1.3943 0.59 0.994   -1.5164 0.59 0.8409   -1.5344 0.5 0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 0.8496   -1.5164 0.59 0.8409   -1.56 0.59 0.65   -1.58 0.5 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.58 0.5 0.65   -1.56 0.59 0.65   -1.5164 0.59 0.4591   -1.5344 0.5 0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 0.4504   -1.5164 0.59 0.4591   -1.3943 0.59 0.306   -1.4068 0.5 0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 0.2904   -1.3943 0.59 0.306   -1.2179 0.59 0.221   -1.2224 0.5 0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 0.2015   -1.2179 0.59 0.221   -1.0221 0.59 0.221   -1.0176 0.5 0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 0.2015   -1.0221 0.59 0.221   -0.8457 0.59 0.306   -0.8332 0.5 0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 0.2904   -0.8457 0.59 0.306   -0.7236 0.59 0.4591   -0.7056 0.5 0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 0.4504   -0.7236 0.59 0.4591   -0.68 0.59 0.65   -0.66 0.5 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.76 0.5 0.65   -0.7957 0.5 0.8062   -0.7957 0.59 0.8062   -0.76 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 0.8062   -0.8955 0.5 0.9315   -0.8955 0.59 0.9315   -0.7957 0.59 0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 0.9315   -1.0399 0.5 1.001   -1.0399 0.59 1.001   -0.8955 0.59 0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 1.001   -1.2001 0.5 1.001   -1.2001 0.59 1.001   -1.0399 0.59 1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 1.001   -1.3445 0.5 0.9315   -1.3445 0.59 0.9315   -1.2001 0.59 1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 0.9315   -1.4443 0.5 0.8062   -1.4443 0.59 0.8062   -1.3445 0.59 0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 0.8062   -1.48 0.5 0.65   -1.48 0.59 0.65   -1.4443 0.59 0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.48 0.5 0.65   -1.4443 0.5 0.4938   -1.4443 0.59 0.4938   -1.48 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 0.4938   -1.3445 0.5 0.3685   -1.3445 0.59 0.3685   -1.4443 0.59 0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 0.3685   -1.2001 0.5 0.299   -1.2001 0.59 0.299   -1.3445 0.59 0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 0.299   -1.0399 0.5 0.299   -1.0399 0.59 0.299   -1.2001 0.59 0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 0.299   -0.8955 0.5 0.3685   -0.8955 0.59 0.3685   -1.0399 0.59 0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 0.3685   -0.7957 0.5 0.4938   -0.7957 0.59 0.4938   -0.8955 0.59 0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 0.4938   -0.76 0.5 0.65   -0.76 0.59 0.65   -0.7957 0.59 0.4938 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.67 0.59 0.65   -0.76 0.59 0.65   -0.7957 0.59 0.8062   -0.7146 0.59 0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 0.8452   -0.7957 0.59 0.8062   -0.8955 0.59 0.9315   -0.8394 0.59 1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 1.0018   -0.8955 0.59 0.9315   -1.0399 0.59 1.001   -1.0199 0.59 1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 1.0887   -1.0399 0.59 1.001   -1.2001 0.59 1.001   -1.2201 0.59 1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 1.0887   -1.2001 0.59 1.001   -1.3445 0.59 0.9315   -1.4006 0.59 1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 1.0018   -1.3445 0.59 0.9315   -1.4443 0.59 0.8062   -1.5254 0.59 0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 0.8452   -1.4443 0.59 0.8062   -1.48 0.59 0.65   -1.57 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.57 0.59 0.65   -1.48 0.59 0.65   -1.4443 0.59 0.4938   -1.5254 0.59 0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 0.4548   -1.4443 0.59 0.4938   -1.3445 0.59 0.3685   -1.4006 0.59 0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 0.2982   -1.3445 0.59 0.3685   -1.2001 0.59 0.299   -1.2201 0.59 0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 0.2113   -1.2001 0.59 0.299   -1.0399 0.59 0.299   -1.0199 0.59 0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 0.2113   -1.0399 0.59 0.299   -0.8955 0.59 0.3685   -0.8394 0.59 0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 0.2982   -0.8955 0.59 0.3685   -0.7957 0.59 0.4938   -0.7146 0.59 0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 0.4548   -0.7957 0.59 0.4938   -0.76 0.59 0.65   -0.67 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.66 0.5 1.95   -0.68 0.59 1.95   -0.7236 0.59 2.1409   -0.7056 0.5 2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 2.1496   -0.7236 0.59 2.1409   -0.8457 0.59 2.294   -0.8332 0.5 2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 2.3096   -0.8457 0.59 2.294   -1.0221 0.59 2.379   -1.0176 0.5 2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 2.3985   -1.0221 0.59 2.379   -1.2179 0.59 2.379   -1.2224 0.5 2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 2.3985   -1.2179 0.59 2.379   -1.3943 0.59 2.294   -1.4068 0.5 2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 2.3096   -1.3943 0.59 2.294   -1.5164 0.59 2.1409   -1.5344 0.5 2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 2.1496   -1.5164 0.59 2.1409   -1.56 0.59 1.95   -1.58 0.5 1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.58 0.5 1.95   -1.56 0.59 1.95   -1.5164 0.59 1.7591   -1.5344 0.5 1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5344 0.5 1.7504   -1.5164 0.59 1.7591   -1.3943 0.59 1.606   -1.4068 0.5 1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4068 0.5 1.5904   -1.3943 0.59 1.606   -1.2179 0.59 1.521   -1.2224 0.5 1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2224 0.5 1.5015   -1.2179 0.59 1.521   -1.0221 0.59 1.521   -1.0176 0.5 1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0176 0.5 1.5015   -1.0221 0.59 1.521   -0.8457 0.59 1.606   -0.8332 0.5 1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8332 0.5 1.5904   -0.8457 0.59 1.606   -0.7236 0.59 1.7591   -0.7056 0.5 1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7056 0.5 1.7504   -0.7236 0.59 1.7591   -0.68 0.59 1.95   -0.66 0.5 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.76 0.5 1.95   -0.7957 0.5 2.1062   -0.7957 0.59 2.1062   -0.76 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 2.1062   -0.8955 0.5 2.2315   -0.8955 0.59 2.2315   -0.7957 0.59 2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 2.2315   -1.0399 0.5 2.301   -1.0399 0.59 2.301   -0.8955 0.59 2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 2.301   -1.2001 0.5 2.301   -1.2001 0.59 2.301   -1.0399 0.59 2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 2.301   -1.3445 0.5 2.2315   -1.3445 0.59 2.2315   -1.2001 0.59 2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 2.2315   -1.4443 0.5 2.1062   -1.4443 0.59 2.1062   -1.3445 0.59 2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 2.1062   -1.48 0.5 1.95   -1.48 0.59 1.95   -1.4443 0.59 2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.48 0.5 1.95   -1.4443 0.5 1.7938   -1.4443 0.59 1.7938   -1.48 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.4443 0.5 1.7938   -1.3445 0.5 1.6685   -1.3445 0.59 1.6685   -1.4443 0.59 1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.3445 0.5 1.6685   -1.2001 0.5 1.599   -1.2001 0.59 1.599   -1.3445 0.59 1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.2001 0.5 1.599   -1.0399 0.5 1.599   -1.0399 0.59 1.599   -1.2001 0.59 1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel -1.0399 0.5 1.599   -0.8955 0.5 1.6685   -0.8955 0.59 1.6685   -1.0399 0.59 1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.8955 0.5 1.6685   -0.7957 0.5 1.7938   -0.7957 0.59 1.7938   -0.8955 0.59 1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel -0.7957 0.5 1.7938   -0.76 0.5 1.95   -0.76 0.59 1.95   -0.7957 0.59 1.7938 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.67 0.59 1.95   -0.76 0.59 1.95   -0.7957 0.59 2.1062   -0.7146 0.59 2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 2.1452   -0.7957 0.59 2.1062   -0.8955 0.59 2.2315   -0.8394 0.59 2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 2.3018   -0.8955 0.59 2.2315   -1.0399 0.59 2.301   -1.0199 0.59 2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 2.3887   -1.0399 0.59 2.301   -1.2001 0.59 2.301   -1.2201 0.59 2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 2.3887   -1.2001 0.59 2.301   -1.3445 0.59 2.2315   -1.4006 0.59 2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 2.3018   -1.3445 0.59 2.2315   -1.4443 0.59 2.1062   -1.5254 0.59 2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 2.1452   -1.4443 0.59 2.1062   -1.48 0.59 1.95   -1.57 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.57 0.59 1.95   -1.48 0.59 1.95   -1.4443 0.59 1.7938   -1.5254 0.59 1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.5254 0.59 1.7548   -1.4443 0.59 1.7938   -1.3445 0.59 1.6685   -1.4006 0.59 1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.4006 0.59 1.5982   -1.3445 0.59 1.6685   -1.2001 0.59 1.599   -1.2201 0.59 1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.2201 0.59 1.5113   -1.2001 0.59 1.599   -1.0399 0.59 1.599   -1.0199 0.59 1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal -1.0199 0.59 1.5113   -1.0399 0.59 1.599   -0.8955 0.59 1.6685   -0.8394 0.59 1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.8394 0.59 1.5982   -0.8955 0.59 1.6685   -0.7957 0.59 1.7938   -0.7146 0.59 1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal -0.7146 0.59 1.7548   -0.7957 0.59 1.7938   -0.76 0.59 1.95   -0.67 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.58 0.5 -1.95   1.56 0.59 -1.95   1.5164 0.59 -1.7591   1.5344 0.5 -1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 -1.7504   1.5164 0.59 -1.7591   1.3943 0.59 -1.606   1.4068 0.5 -1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 -1.5904   1.3943 0.59 -1.606   1.2179 0.59 -1.521   1.2224 0.5 -1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 -1.5015   1.2179 0.59 -1.521   1.0221 0.59 -1.521   1.0176 0.5 -1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 -1.5015   1.0221 0.59 -1.521   0.8457 0.59 -1.606   0.8332 0.5 -1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 -1.5904   0.8457 0.59 -1.606   0.7236 0.59 -1.7591   0.7056 0.5 -1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 -1.7504   0.7236 0.59 -1.7591   0.68 0.59 -1.95   0.66 0.5 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.66 0.5 -1.95   0.68 0.59 -1.95   0.7236 0.59 -2.1409   0.7056 0.5 -2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 -2.1496   0.7236 0.59 -2.1409   0.8457 0.59 -2.294   0.8332 0.5 -2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 -2.3096   0.8457 0.59 -2.294   1.0221 0.59 -2.379   1.0176 0.5 -2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 -2.3985   1.0221 0.59 -2.379   1.2179 0.59 -2.379   1.2224 0.5 -2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 -2.3985   1.2179 0.59 -2.379   1.3943 0.59 -2.294   1.4068 0.5 -2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 -2.3096   1.3943 0.59 -2.294   1.5164 0.59 -2.1409   1.5344 0.5 -2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 -2.1496   1.5164 0.59 -2.1409   1.56 0.59 -1.95   1.58 0.5 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.48 0.5 -1.95   1.4443 0.5 -1.7938   1.4443 0.59 -1.7938   1.48 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 -1.7938   1.3445 0.5 -1.6685   1.3445 0.59 -1.6685   1.4443 0.59 -1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 -1.6685   1.2001 0.5 -1.599   1.2001 0.59 -1.599   1.3445 0.59 -1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 -1.599   1.0399 0.5 -1.599   1.0399 0.59 -1.599   1.2001 0.59 -1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 -1.599   0.8955 0.5 -1.6685   0.8955 0.59 -1.6685   1.0399 0.59 -1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 -1.6685   0.7957 0.5 -1.7938   0.7957 0.59 -1.7938   0.8955 0.59 -1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 -1.7938   0.76 0.5 -1.95   0.76 0.59 -1.95   0.7957 0.59 -1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.76 0.5 -1.95   0.7957 0.5 -2.1062   0.7957 0.59 -2.1062   0.76 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 -2.1062   0.8955 0.5 -2.2315   0.8955 0.59 -2.2315   0.7957 0.59 -2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 -2.2315   1.0399 0.5 -2.301   1.0399 0.59 -2.301   0.8955 0.59 -2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 -2.301   1.2001 0.5 -2.301   1.2001 0.59 -2.301   1.0399 0.59 -2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 -2.301   1.3445 0.5 -2.2315   1.3445 0.59 -2.2315   1.2001 0.59 -2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 -2.2315   1.4443 0.5 -2.1062   1.4443 0.59 -2.1062   1.3445 0.59 -2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 -2.1062   1.48 0.5 -1.95   1.48 0.59 -1.95   1.4443 0.59 -2.1062 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.57 0.59 -1.95   1.48 0.59 -1.95   1.4443 0.59 -1.7938   1.5254 0.59 -1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 -1.7548   1.4443 0.59 -1.7938   1.3445 0.59 -1.6685   1.4006 0.59 -1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 -1.5982   1.3445 0.59 -1.6685   1.2001 0.59 -1.599   1.2201 0.59 -1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 -1.5113   1.2001 0.59 -1.599   1.0399 0.59 -1.599   1.0199 0.59 -1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 -1.5113   1.0399 0.59 -1.599   0.8955 0.59 -1.6685   0.8394 0.59 -1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 -1.5982   0.8955 0.59 -1.6685   0.7957 0.59 -1.7938   0.7146 0.59 -1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 -1.7548   0.7957 0.59 -1.7938   0.76 0.59 -1.95   0.67 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.67 0.59 -1.95   0.76 0.59 -1.95   0.7957 0.59 -2.1062   0.7146 0.59 -2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 -2.1452   0.7957 0.59 -2.1062   0.8955 0.59 -2.2315   0.8394 0.59 -2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 -2.3018   0.8955 0.59 -2.2315   1.0399 0.59 -2.301   1.0199 0.59 -2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 -2.3887   1.0399 0.59 -2.301   1.2001 0.59 -2.301   1.2201 0.59 -2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 -2.3887   1.2001 0.59 -2.301   1.3445 0.59 -2.2315   1.4006 0.59 -2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 -2.3018   1.3445 0.59 -2.2315   1.4443 0.59 -2.1062   1.5254 0.59 -2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 -2.1452   1.4443 0.59 -2.1062   1.48 0.59 -1.95   1.57 0.59 -1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.58 0.5 -0.65   1.56 0.59 -0.65   1.5164 0.59 -0.4591   1.5344 0.5 -0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 -0.4504   1.5164 0.59 -0.4591   1.3943 0.59 -0.306   1.4068 0.5 -0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 -0.2904   1.3943 0.59 -0.306   1.2179 0.59 -0.221   1.2224 0.5 -0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 -0.2015   1.2179 0.59 -0.221   1.0221 0.59 -0.221   1.0176 0.5 -0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 -0.2015   1.0221 0.59 -0.221   0.8457 0.59 -0.306   0.8332 0.5 -0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 -0.2904   0.8457 0.59 -0.306   0.7236 0.59 -0.4591   0.7056 0.5 -0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 -0.4504   0.7236 0.59 -0.4591   0.68 0.59 -0.65   0.66 0.5 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.66 0.5 -0.65   0.68 0.59 -0.65   0.7236 0.59 -0.8409   0.7056 0.5 -0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 -0.8496   0.7236 0.59 -0.8409   0.8457 0.59 -0.994   0.8332 0.5 -1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 -1.0096   0.8457 0.59 -0.994   1.0221 0.59 -1.079   1.0176 0.5 -1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 -1.0985   1.0221 0.59 -1.079   1.2179 0.59 -1.079   1.2224 0.5 -1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 -1.0985   1.2179 0.59 -1.079   1.3943 0.59 -0.994   1.4068 0.5 -1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 -1.0096   1.3943 0.59 -0.994   1.5164 0.59 -0.8409   1.5344 0.5 -0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 -0.8496   1.5164 0.59 -0.8409   1.56 0.59 -0.65   1.58 0.5 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.48 0.5 -0.65   1.4443 0.5 -0.4938   1.4443 0.59 -0.4938   1.48 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 -0.4938   1.3445 0.5 -0.3685   1.3445 0.59 -0.3685   1.4443 0.59 -0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 -0.3685   1.2001 0.5 -0.299   1.2001 0.59 -0.299   1.3445 0.59 -0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 -0.299   1.0399 0.5 -0.299   1.0399 0.59 -0.299   1.2001 0.59 -0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 -0.299   0.8955 0.5 -0.3685   0.8955 0.59 -0.3685   1.0399 0.59 -0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 -0.3685   0.7957 0.5 -0.4938   0.7957 0.59 -0.4938   0.8955 0.59 -0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 -0.4938   0.76 0.5 -0.65   0.76 0.59 -0.65   0.7957 0.59 -0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.76 0.5 -0.65   0.7957 0.5 -0.8062   0.7957 0.59 -0.8062   0.76 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 -0.8062   0.8955 0.5 -0.9315   0.8955 0.59 -0.9315   0.7957 0.59 -0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 -0.9315   1.0399 0.5 -1.001   1.0399 0.59 -1.001   0.8955 0.59 -0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 -1.001   1.2001 0.5 -1.001   1.2001 0.59 -1.001   1.0399 0.59 -1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 -1.001   1.3445 0.5 -0.9315   1.3445 0.59 -0.9315   1.2001 0.59 -1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 -0.9315   1.4443 0.5 -0.8062   1.4443 0.59 -0.8062   1.3445 0.59 -0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 -0.8062   1.48 0.5 -0.65   1.48 0.59 -0.65   1.4443 0.59 -0.8062 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.57 0.59 -0.65   1.48 0.59 -0.65   1.4443 0.59 -0.4938   1.5254 0.59 -0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 -0.4548   1.4443 0.59 -0.4938   1.3445 0.59 -0.3685   1.4006 0.59 -0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 -0.2982   1.3445 0.59 -0.3685   1.2001 0.59 -0.299   1.2201 0.59 -0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 -0.2113   1.2001 0.59 -0.299   1.0399 0.59 -0.299   1.0199 0.59 -0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 -0.2113   1.0399 0.59 -0.299   0.8955 0.59 -0.3685   0.8394 0.59 -0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 -0.2982   0.8955 0.59 -0.3685   0.7957 0.59 -0.4938   0.7146 0.59 -0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 -0.4548   0.7957 0.59 -0.4938   0.76 0.59 -0.65   0.67 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.67 0.59 -0.65   0.76 0.59 -0.65   0.7957 0.59 -0.8062   0.7146 0.59 -0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 -0.8452   0.7957 0.59 -0.8062   0.8955 0.59 -0.9315   0.8394 0.59 -1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 -1.0018   0.8955 0.59 -0.9315   1.0399 0.59 -1.001   1.0199 0.59 -1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 -1.0887   1.0399 0.59 -1.001   1.2001 0.59 -1.001   1.2201 0.59 -1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 -1.0887   1.2001 0.59 -1.001   1.3445 0.59 -0.9315   1.4006 0.59 -1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 -1.0018   1.3445 0.59 -0.9315   1.4443 0.59 -0.8062   1.5254 0.59 -0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 -0.8452   1.4443 0.59 -0.8062   1.48 0.59 -0.65   1.57 0.59 -0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.58 0.5 0.65   1.56 0.59 0.65   1.5164 0.59 0.8409   1.5344 0.5 0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 0.8496   1.5164 0.59 0.8409   1.3943 0.59 0.994   1.4068 0.5 1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 1.0096   1.3943 0.59 0.994   1.2179 0.59 1.079   1.2224 0.5 1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 1.0985   1.2179 0.59 1.079   1.0221 0.59 1.079   1.0176 0.5 1.0985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 1.0985   1.0221 0.59 1.079   0.8457 0.59 0.994   0.8332 0.5 1.0096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 1.0096   0.8457 0.59 0.994   0.7236 0.59 0.8409   0.7056 0.5 0.8496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 0.8496   0.7236 0.59 0.8409   0.68 0.59 0.65   0.66 0.5 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.66 0.5 0.65   0.68 0.59 0.65   0.7236 0.59 0.4591   0.7056 0.5 0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 0.4504   0.7236 0.59 0.4591   0.8457 0.59 0.306   0.8332 0.5 0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 0.2904   0.8457 0.59 0.306   1.0221 0.59 0.221   1.0176 0.5 0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 0.2015   1.0221 0.59 0.221   1.2179 0.59 0.221   1.2224 0.5 0.2015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 0.2015   1.2179 0.59 0.221   1.3943 0.59 0.306   1.4068 0.5 0.2904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 0.2904   1.3943 0.59 0.306   1.5164 0.59 0.4591   1.5344 0.5 0.4504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 0.4504   1.5164 0.59 0.4591   1.56 0.59 0.65   1.58 0.5 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.48 0.5 0.65   1.4443 0.5 0.8062   1.4443 0.59 0.8062   1.48 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 0.8062   1.3445 0.5 0.9315   1.3445 0.59 0.9315   1.4443 0.59 0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 0.9315   1.2001 0.5 1.001   1.2001 0.59 1.001   1.3445 0.59 0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 1.001   1.0399 0.5 1.001   1.0399 0.59 1.001   1.2001 0.59 1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 1.001   0.8955 0.5 0.9315   0.8955 0.59 0.9315   1.0399 0.59 1.001 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 0.9315   0.7957 0.5 0.8062   0.7957 0.59 0.8062   0.8955 0.59 0.9315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 0.8062   0.76 0.5 0.65   0.76 0.59 0.65   0.7957 0.59 0.8062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.76 0.5 0.65   0.7957 0.5 0.4938   0.7957 0.59 0.4938   0.76 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 0.4938   0.8955 0.5 0.3685   0.8955 0.59 0.3685   0.7957 0.59 0.4938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 0.3685   1.0399 0.5 0.299   1.0399 0.59 0.299   0.8955 0.59 0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 0.299   1.2001 0.5 0.299   1.2001 0.59 0.299   1.0399 0.59 0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 0.299   1.3445 0.5 0.3685   1.3445 0.59 0.3685   1.2001 0.59 0.299 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 0.3685   1.4443 0.5 0.4938   1.4443 0.59 0.4938   1.3445 0.59 0.3685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 0.4938   1.48 0.5 0.65   1.48 0.59 0.65   1.4443 0.59 0.4938 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.57 0.59 0.65   1.48 0.59 0.65   1.4443 0.59 0.8062   1.5254 0.59 0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 0.8452   1.4443 0.59 0.8062   1.3445 0.59 0.9315   1.4006 0.59 1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 1.0018   1.3445 0.59 0.9315   1.2001 0.59 1.001   1.2201 0.59 1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 1.0887   1.2001 0.59 1.001   1.0399 0.59 1.001   1.0199 0.59 1.0887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 1.0887   1.0399 0.59 1.001   0.8955 0.59 0.9315   0.8394 0.59 1.0018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 1.0018   0.8955 0.59 0.9315   0.7957 0.59 0.8062   0.7146 0.59 0.8452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 0.8452   0.7957 0.59 0.8062   0.76 0.59 0.65   0.67 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.67 0.59 0.65   0.76 0.59 0.65   0.7957 0.59 0.4938   0.7146 0.59 0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 0.4548   0.7957 0.59 0.4938   0.8955 0.59 0.3685   0.8394 0.59 0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 0.2982   0.8955 0.59 0.3685   1.0399 0.59 0.299   1.0199 0.59 0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 0.2113   1.0399 0.59 0.299   1.2001 0.59 0.299   1.2201 0.59 0.2113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 0.2113   1.2001 0.59 0.299   1.3445 0.59 0.3685   1.4006 0.59 0.2982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 0.2982   1.3445 0.59 0.3685   1.4443 0.59 0.4938   1.5254 0.59 0.4548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 0.4548   1.4443 0.59 0.4938   1.48 0.59 0.65   1.57 0.59 0.65 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.58 0.5 1.95   1.56 0.59 1.95   1.5164 0.59 2.1409   1.5344 0.5 2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 2.1496   1.5164 0.59 2.1409   1.3943 0.59 2.294   1.4068 0.5 2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 2.3096   1.3943 0.59 2.294   1.2179 0.59 2.379   1.2224 0.5 2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 2.3985   1.2179 0.59 2.379   1.0221 0.59 2.379   1.0176 0.5 2.3985 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 2.3985   1.0221 0.59 2.379   0.8457 0.59 2.294   0.8332 0.5 2.3096 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 2.3096   0.8457 0.59 2.294   0.7236 0.59 2.1409   0.7056 0.5 2.1496 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 2.1496   0.7236 0.59 2.1409   0.68 0.59 1.95   0.66 0.5 1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.66 0.5 1.95   0.68 0.59 1.95   0.7236 0.59 1.7591   0.7056 0.5 1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7056 0.5 1.7504   0.7236 0.59 1.7591   0.8457 0.59 1.606   0.8332 0.5 1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8332 0.5 1.5904   0.8457 0.59 1.606   1.0221 0.59 1.521   1.0176 0.5 1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0176 0.5 1.5015   1.0221 0.59 1.521   1.2179 0.59 1.521   1.2224 0.5 1.5015 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2224 0.5 1.5015   1.2179 0.59 1.521   1.3943 0.59 1.606   1.4068 0.5 1.5904 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4068 0.5 1.5904   1.3943 0.59 1.606   1.5164 0.59 1.7591   1.5344 0.5 1.7504 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5344 0.5 1.7504   1.5164 0.59 1.7591   1.56 0.59 1.95   1.58 0.5 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.48 0.5 1.95   1.4443 0.5 2.1062   1.4443 0.59 2.1062   1.48 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 2.1062   1.3445 0.5 2.2315   1.3445 0.59 2.2315   1.4443 0.59 2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 2.2315   1.2001 0.5 2.301   1.2001 0.59 2.301   1.3445 0.59 2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 2.301   1.0399 0.5 2.301   1.0399 0.59 2.301   1.2001 0.59 2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 2.301   0.8955 0.5 2.2315   0.8955 0.59 2.2315   1.0399 0.59 2.301 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 2.2315   0.7957 0.5 2.1062   0.7957 0.59 2.1062   0.8955 0.59 2.2315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 2.1062   0.76 0.5 1.95   0.76 0.59 1.95   0.7957 0.59 2.1062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.76 0.5 1.95   0.7957 0.5 1.7938   0.7957 0.59 1.7938   0.76 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.7957 0.5 1.7938   0.8955 0.5 1.6685   0.8955 0.59 1.6685   0.7957 0.59 1.7938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.8955 0.5 1.6685   1.0399 0.5 1.599   1.0399 0.59 1.599   0.8955 0.59 1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.0399 0.5 1.599   1.2001 0.5 1.599   1.2001 0.59 1.599   1.0399 0.59 1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.2001 0.5 1.599   1.3445 0.5 1.6685   1.3445 0.59 1.6685   1.2001 0.59 1.599 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.3445 0.5 1.6685   1.4443 0.5 1.7938   1.4443 0.59 1.7938   1.3445 0.59 1.6685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 1.4443 0.5 1.7938   1.48 0.5 1.95   1.48 0.59 1.95   1.4443 0.59 1.7938 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.57 0.59 1.95   1.48 0.59 1.95   1.4443 0.59 2.1062   1.5254 0.59 2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 2.1452   1.4443 0.59 2.1062   1.3445 0.59 2.2315   1.4006 0.59 2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 2.3018   1.3445 0.59 2.2315   1.2001 0.59 2.301   1.2201 0.59 2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 2.3887   1.2001 0.59 2.301   1.0399 0.59 2.301   1.0199 0.59 2.3887 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 2.3887   1.0399 0.59 2.301   0.8955 0.59 2.2315   0.8394 0.59 2.3018 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 2.3018   0.8955 0.59 2.2315   0.7957 0.59 2.1062   0.7146 0.59 2.1452 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 2.1452   0.7957 0.59 2.1062   0.76 0.59 1.95   0.67 0.59 1.95 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.67 0.59 1.95   0.76 0.59 1.95   0.7957 0.59 1.7938   0.7146 0.59 1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.7146 0.59 1.7548   0.7957 0.59 1.7938   0.8955 0.59 1.6685   0.8394 0.59 1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.8394 0.59 1.5982   0.8955 0.59 1.6685   1.0399 0.59 1.599   1.0199 0.59 1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.0199 0.59 1.5113   1.0399 0.59 1.599   1.2001 0.59 1.599   1.2201 0.59 1.5113 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.2201 0.59 1.5113   1.2001 0.59 1.599   1.3445 0.59 1.6685   1.4006 0.59 1.5982 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.4006 0.59 1.5982   1.3445 0.59 1.6685   1.4443 0.59 1.7938   1.5254 0.59 1.7548 LAYER avenger_hull_top
+  QUAD ht_gunmetal 1.5254 0.59 1.7548   1.4443 0.59 1.7938   1.48 0.59 1.95   1.57 0.59 1.95 LAYER avenger_hull_top
 END SUBMODEL
 
-# --- Reusable High-Detail 10-Cell Lateral Broadside Missile Salvo Bay (2x) ---
-BEGIN SUBMODEL avenger_lateral_salvo_bay
+# --- Dorsal VLS Hinged Port Blast Door (Origin = +X Hinge Pin | Rz 0=Closed, -108=Open) ---
+BEGIN SUBMODEL avenger_vls_door_port
+  BOX ht_deck_olive POS -1.09 0.1 0 SIZE 2.16 0.16 5.76 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -1.09 0 0 SIZE 1.96 0.08 5.36 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -1.05 0.19 -2.2 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -1.05 0.19 0 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -1.05 0.19 2.2 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_hazard POS -2.11 0.1 0 SIZE 0.14 0.17 5.65 LAYER avenger_hull_top
+  BOX ht_chrome POS -0.48 -0.06 -1.45 SIZE 0.28 0.12 0.22 LAYER avenger_hull_top
+  BOX ht_chrome POS -0.48 -0.06 1.45 SIZE 0.28 0.12 0.22 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Dorsal VLS Hinged Starboard Blast Door (Origin = -X Hinge Pin | Rz 0=Closed, +108=Open) ---
+BEGIN SUBMODEL avenger_vls_door_starboard
+  BOX ht_deck_olive POS 1.09 0.1 0 SIZE 2.16 0.16 5.76 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.09 0 0 SIZE 1.96 0.08 5.36 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.05 0.19 -2.2 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.05 0.19 0 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.05 0.19 2.2 SIZE 1.95 0.08 0.24 LAYER avenger_hull_top
+  BOX ht_hazard POS 2.11 0.1 0 SIZE 0.14 0.17 5.65 LAYER avenger_hull_top
+  BOX ht_chrome POS 0.48 -0.06 -1.45 SIZE 0.28 0.12 0.22 LAYER avenger_hull_top
+  BOX ht_chrome POS 0.48 -0.06 1.45 SIZE 0.28 0.12 0.22 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Lateral Broadside Salvo Fixed Sponson & 10 Open Horizontal Launch Tubes ---
+BEGIN SUBMODEL avenger_lateral_salvo_housing
   BOX ht_deck_olive POS 0.45 0 0 SIZE 1.15 3.35 8.6 LAYER avenger_hull_top
   WEDGE ht_deck_olive POS 0.42 0 5.05 SIZE 3.25 1.05 1.55 ROT 0 0 -90 LAYER avenger_hull_top
   WEDGE ht_deck_olive POS 0.42 0 -5.05 SIZE 3.25 1.05 1.55 ROT 0 180 90 LAYER avenger_hull_top
-  BOX ht_dark_steel POS 0.95 0 0 SIZE 0.32 2.75 7.8 LAYER avenger_hull_top
-  BOX ht_hazard POS 0.98 0 4.12 SIZE 0.28 2.95 0.34 LAYER avenger_hull_top
-  BOX ht_hazard POS 0.98 0 -4.12 SIZE 0.28 2.95 0.34 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 -0.72 -2.9 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 -0.72 -2.9 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 -0.72 -2.9 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 -0.72 -2.9 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 -0.72 -1.45 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 -0.72 -1.45 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 -0.72 -1.45 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 -0.72 -1.45 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 -0.72 0 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 -0.72 0 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 -0.72 0 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 -0.72 0 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 -0.72 1.45 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 -0.72 1.45 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 -0.72 1.45 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 -0.72 1.45 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 -0.72 2.9 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 -0.72 2.9 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 -0.72 2.9 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 -0.72 2.9 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 0.72 -2.9 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 0.72 -2.9 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 0.72 -2.9 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 0.72 -2.9 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 0.72 -1.45 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 0.72 -1.45 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 0.72 -1.45 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 0.72 -1.45 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 0.72 0 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 0.72 0 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 0.72 0 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 0.72 0 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 0.72 1.45 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 0.72 1.45 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 0.72 1.45 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 0.72 1.45 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.06 0.72 2.9 RAD 0.44 LEN 0.38 SEG 14 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_dark_steel POS 1.18 0.72 2.9 RAD 0.3 LEN 0.3 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_copper POS 1.32 0.72 2.9 RAD 0.28 LEN 0.08 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  CYL ht_warhead_hot POS 1.44 0.72 2.9 RAD 0.22 LEN 0.22 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  BOX ht_deck_olive POS 1.52 -1.72 0 SIZE 1.35 0.22 8 ROT 0 0 -24 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 1.46 -1.58 0 SIZE 1.1 0.1 7.5 ROT 0 0 -24 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.375 -1.55 -2.8 RAD 0.075 LEN 0.9173 SEG 10 ROT -121.5222 90 0 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.06 -1.5 -3.78 SIZE 0.2 0.18 0.28 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.375 -1.55 2.8 RAD 0.075 LEN 0.9173 SEG 10 ROT -121.5222 90 0 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.06 -1.5 3.78 SIZE 0.2 0.18 0.28 LAYER avenger_hull_top
-  BOX ht_deck_olive POS 1.52 1.72 0 SIZE 1.35 0.22 8 ROT 0 0 24 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 1.46 1.58 0 SIZE 1.1 0.1 7.5 ROT 0 0 24 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.375 1.55 -2.8 RAD 0.075 LEN 0.9173 SEG 10 ROT -58.4778 90 0 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.06 1.5 -3.78 SIZE 0.2 0.18 0.28 LAYER avenger_hull_top
-  CYL ht_chrome POS 1.375 1.55 2.8 RAD 0.075 LEN 0.9173 SEG 10 ROT -58.4778 90 0 LAYER avenger_hull_top
-  BOX ht_strobe_amber POS 1.06 1.5 3.78 SIZE 0.2 0.18 0.28 LAYER avenger_hull_top
+  BOX ht_dark_steel POS 0.84 0 0 SIZE 0.22 2.85 7.8 LAYER avenger_hull_top
+  BOX ht_hazard POS 1.02 0 4.12 SIZE 0.32 3.05 0.34 LAYER avenger_hull_top
+  BOX ht_hazard POS 1.02 0 -4.12 SIZE 0.32 3.05 0.34 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.04 -1.54 0 SIZE 0.3 0.24 8.2 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 -1.48 -2.8 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 -1.48 0 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 -1.48 2.8 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.12 -1.56 -3.75 SIZE 0.18 0.16 0.26 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.12 -1.56 3.75 SIZE 0.18 0.16 0.26 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 1.04 1.54 0 SIZE 0.3 0.24 8.2 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 1.48 -2.8 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 1.48 0 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  CYL ht_chrome POS 1.16 1.48 2.8 RAD 0.09 LEN 0.44 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.12 1.56 -3.75 SIZE 0.18 0.16 0.26 LAYER avenger_hull_top
+  BOX ht_strobe_amber POS 1.12 1.56 3.75 SIZE 0.18 0.16 0.26 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.26 -2.9   0.85 -0.3056 -2.7004   0.96 -0.3236 -2.7091   0.96 -0.28 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 -2.7004   0.85 -0.4332 -2.5404   0.96 -0.4457 -2.556   0.96 -0.3236 -2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 -2.5404   0.85 -0.6176 -2.4515   0.96 -0.6221 -2.471   0.96 -0.4457 -2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 -2.4515   0.85 -0.8224 -2.4515   0.96 -0.8179 -2.471   0.96 -0.6221 -2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 -2.4515   0.85 -1.0068 -2.5404   0.96 -0.9943 -2.556   0.96 -0.8179 -2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 -2.5404   0.85 -1.1344 -2.7004   0.96 -1.1164 -2.7091   0.96 -0.9943 -2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 -2.7004   0.85 -1.18 -2.9   0.96 -1.16 -2.9   0.96 -1.1164 -2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.18 -2.9   0.85 -1.1344 -3.0996   0.96 -1.1164 -3.0909   0.96 -1.16 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 -3.0996   0.85 -1.0068 -3.2596   0.96 -0.9943 -3.244   0.96 -1.1164 -3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 -3.2596   0.85 -0.8224 -3.3485   0.96 -0.8179 -3.329   0.96 -0.9943 -3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 -3.3485   0.85 -0.6176 -3.3485   0.96 -0.6221 -3.329   0.96 -0.8179 -3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 -3.3485   0.85 -0.4332 -3.2596   0.96 -0.4457 -3.244   0.96 -0.6221 -3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 -3.2596   0.85 -0.3056 -3.0996   0.96 -0.3236 -3.0909   0.96 -0.4457 -3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 -3.0996   0.85 -0.26 -2.9   0.96 -0.28 -2.9   0.96 -0.3236 -3.0909 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.36 -2.9   0.96 -0.36 -2.9   0.96 -0.3957 -2.7438   0.85 -0.3957 -2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 -2.7438   0.96 -0.3957 -2.7438   0.96 -0.4955 -2.6185   0.85 -0.4955 -2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 -2.6185   0.96 -0.4955 -2.6185   0.96 -0.6399 -2.549   0.85 -0.6399 -2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 -2.549   0.96 -0.6399 -2.549   0.96 -0.8001 -2.549   0.85 -0.8001 -2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 -2.549   0.96 -0.8001 -2.549   0.96 -0.9445 -2.6185   0.85 -0.9445 -2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 -2.6185   0.96 -0.9445 -2.6185   0.96 -1.0443 -2.7438   0.85 -1.0443 -2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 -2.7438   0.96 -1.0443 -2.7438   0.96 -1.08 -2.9   0.85 -1.08 -2.9 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.08 -2.9   0.96 -1.08 -2.9   0.96 -1.0443 -3.0562   0.85 -1.0443 -3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 -3.0562   0.96 -1.0443 -3.0562   0.96 -0.9445 -3.1815   0.85 -0.9445 -3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 -3.1815   0.96 -0.9445 -3.1815   0.96 -0.8001 -3.251   0.85 -0.8001 -3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 -3.251   0.96 -0.8001 -3.251   0.96 -0.6399 -3.251   0.85 -0.6399 -3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 -3.251   0.96 -0.6399 -3.251   0.96 -0.4955 -3.1815   0.85 -0.4955 -3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 -3.1815   0.96 -0.4955 -3.1815   0.96 -0.3957 -3.0562   0.85 -0.3957 -3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 -3.0562   0.96 -0.3957 -3.0562   0.96 -0.36 -2.9   0.85 -0.36 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.26 -1.45   0.85 -0.3056 -1.2504   0.96 -0.3236 -1.2591   0.96 -0.28 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 -1.2504   0.85 -0.4332 -1.0904   0.96 -0.4457 -1.106   0.96 -0.3236 -1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 -1.0904   0.85 -0.6176 -1.0015   0.96 -0.6221 -1.021   0.96 -0.4457 -1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 -1.0015   0.85 -0.8224 -1.0015   0.96 -0.8179 -1.021   0.96 -0.6221 -1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 -1.0015   0.85 -1.0068 -1.0904   0.96 -0.9943 -1.106   0.96 -0.8179 -1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 -1.0904   0.85 -1.1344 -1.2504   0.96 -1.1164 -1.2591   0.96 -0.9943 -1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 -1.2504   0.85 -1.18 -1.45   0.96 -1.16 -1.45   0.96 -1.1164 -1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.18 -1.45   0.85 -1.1344 -1.6496   0.96 -1.1164 -1.6409   0.96 -1.16 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 -1.6496   0.85 -1.0068 -1.8096   0.96 -0.9943 -1.794   0.96 -1.1164 -1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 -1.8096   0.85 -0.8224 -1.8985   0.96 -0.8179 -1.879   0.96 -0.9943 -1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 -1.8985   0.85 -0.6176 -1.8985   0.96 -0.6221 -1.879   0.96 -0.8179 -1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 -1.8985   0.85 -0.4332 -1.8096   0.96 -0.4457 -1.794   0.96 -0.6221 -1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 -1.8096   0.85 -0.3056 -1.6496   0.96 -0.3236 -1.6409   0.96 -0.4457 -1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 -1.6496   0.85 -0.26 -1.45   0.96 -0.28 -1.45   0.96 -0.3236 -1.6409 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.36 -1.45   0.96 -0.36 -1.45   0.96 -0.3957 -1.2938   0.85 -0.3957 -1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 -1.2938   0.96 -0.3957 -1.2938   0.96 -0.4955 -1.1685   0.85 -0.4955 -1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 -1.1685   0.96 -0.4955 -1.1685   0.96 -0.6399 -1.099   0.85 -0.6399 -1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 -1.099   0.96 -0.6399 -1.099   0.96 -0.8001 -1.099   0.85 -0.8001 -1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 -1.099   0.96 -0.8001 -1.099   0.96 -0.9445 -1.1685   0.85 -0.9445 -1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 -1.1685   0.96 -0.9445 -1.1685   0.96 -1.0443 -1.2938   0.85 -1.0443 -1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 -1.2938   0.96 -1.0443 -1.2938   0.96 -1.08 -1.45   0.85 -1.08 -1.45 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.08 -1.45   0.96 -1.08 -1.45   0.96 -1.0443 -1.6062   0.85 -1.0443 -1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 -1.6062   0.96 -1.0443 -1.6062   0.96 -0.9445 -1.7315   0.85 -0.9445 -1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 -1.7315   0.96 -0.9445 -1.7315   0.96 -0.8001 -1.801   0.85 -0.8001 -1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 -1.801   0.96 -0.8001 -1.801   0.96 -0.6399 -1.801   0.85 -0.6399 -1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 -1.801   0.96 -0.6399 -1.801   0.96 -0.4955 -1.7315   0.85 -0.4955 -1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 -1.7315   0.96 -0.4955 -1.7315   0.96 -0.3957 -1.6062   0.85 -0.3957 -1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 -1.6062   0.96 -0.3957 -1.6062   0.96 -0.36 -1.45   0.85 -0.36 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.26 0   0.85 -0.3056 0.1996   0.96 -0.3236 0.1909   0.96 -0.28 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 0.1996   0.85 -0.4332 0.3596   0.96 -0.4457 0.344   0.96 -0.3236 0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 0.3596   0.85 -0.6176 0.4485   0.96 -0.6221 0.429   0.96 -0.4457 0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 0.4485   0.85 -0.8224 0.4485   0.96 -0.8179 0.429   0.96 -0.6221 0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 0.4485   0.85 -1.0068 0.3596   0.96 -0.9943 0.344   0.96 -0.8179 0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 0.3596   0.85 -1.1344 0.1996   0.96 -1.1164 0.1909   0.96 -0.9943 0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 0.1996   0.85 -1.18 0   0.96 -1.16 0   0.96 -1.1164 0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.18 0   0.85 -1.1344 -0.1996   0.96 -1.1164 -0.1909   0.96 -1.16 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 -0.1996   0.85 -1.0068 -0.3596   0.96 -0.9943 -0.344   0.96 -1.1164 -0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 -0.3596   0.85 -0.8224 -0.4485   0.96 -0.8179 -0.429   0.96 -0.9943 -0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 -0.4485   0.85 -0.6176 -0.4485   0.96 -0.6221 -0.429   0.96 -0.8179 -0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 -0.4485   0.85 -0.4332 -0.3596   0.96 -0.4457 -0.344   0.96 -0.6221 -0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 -0.3596   0.85 -0.3056 -0.1996   0.96 -0.3236 -0.1909   0.96 -0.4457 -0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 -0.1996   0.85 -0.26 0   0.96 -0.28 0   0.96 -0.3236 -0.1909 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.36 0   0.96 -0.36 0   0.96 -0.3957 0.1562   0.85 -0.3957 0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 0.1562   0.96 -0.3957 0.1562   0.96 -0.4955 0.2815   0.85 -0.4955 0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 0.2815   0.96 -0.4955 0.2815   0.96 -0.6399 0.351   0.85 -0.6399 0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 0.351   0.96 -0.6399 0.351   0.96 -0.8001 0.351   0.85 -0.8001 0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 0.351   0.96 -0.8001 0.351   0.96 -0.9445 0.2815   0.85 -0.9445 0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 0.2815   0.96 -0.9445 0.2815   0.96 -1.0443 0.1562   0.85 -1.0443 0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 0.1562   0.96 -1.0443 0.1562   0.96 -1.08 0   0.85 -1.08 0 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.08 0   0.96 -1.08 0   0.96 -1.0443 -0.1562   0.85 -1.0443 -0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 -0.1562   0.96 -1.0443 -0.1562   0.96 -0.9445 -0.2815   0.85 -0.9445 -0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 -0.2815   0.96 -0.9445 -0.2815   0.96 -0.8001 -0.351   0.85 -0.8001 -0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 -0.351   0.96 -0.8001 -0.351   0.96 -0.6399 -0.351   0.85 -0.6399 -0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 -0.351   0.96 -0.6399 -0.351   0.96 -0.4955 -0.2815   0.85 -0.4955 -0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 -0.2815   0.96 -0.4955 -0.2815   0.96 -0.3957 -0.1562   0.85 -0.3957 -0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 -0.1562   0.96 -0.3957 -0.1562   0.96 -0.36 0   0.85 -0.36 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.26 1.45   0.85 -0.3056 1.6496   0.96 -0.3236 1.6409   0.96 -0.28 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 1.6496   0.85 -0.4332 1.8096   0.96 -0.4457 1.794   0.96 -0.3236 1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 1.8096   0.85 -0.6176 1.8985   0.96 -0.6221 1.879   0.96 -0.4457 1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 1.8985   0.85 -0.8224 1.8985   0.96 -0.8179 1.879   0.96 -0.6221 1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 1.8985   0.85 -1.0068 1.8096   0.96 -0.9943 1.794   0.96 -0.8179 1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 1.8096   0.85 -1.1344 1.6496   0.96 -1.1164 1.6409   0.96 -0.9943 1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 1.6496   0.85 -1.18 1.45   0.96 -1.16 1.45   0.96 -1.1164 1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.18 1.45   0.85 -1.1344 1.2504   0.96 -1.1164 1.2591   0.96 -1.16 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 1.2504   0.85 -1.0068 1.0904   0.96 -0.9943 1.106   0.96 -1.1164 1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 1.0904   0.85 -0.8224 1.0015   0.96 -0.8179 1.021   0.96 -0.9943 1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 1.0015   0.85 -0.6176 1.0015   0.96 -0.6221 1.021   0.96 -0.8179 1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 1.0015   0.85 -0.4332 1.0904   0.96 -0.4457 1.106   0.96 -0.6221 1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 1.0904   0.85 -0.3056 1.2504   0.96 -0.3236 1.2591   0.96 -0.4457 1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 1.2504   0.85 -0.26 1.45   0.96 -0.28 1.45   0.96 -0.3236 1.2591 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.36 1.45   0.96 -0.36 1.45   0.96 -0.3957 1.6062   0.85 -0.3957 1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 1.6062   0.96 -0.3957 1.6062   0.96 -0.4955 1.7315   0.85 -0.4955 1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 1.7315   0.96 -0.4955 1.7315   0.96 -0.6399 1.801   0.85 -0.6399 1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 1.801   0.96 -0.6399 1.801   0.96 -0.8001 1.801   0.85 -0.8001 1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 1.801   0.96 -0.8001 1.801   0.96 -0.9445 1.7315   0.85 -0.9445 1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 1.7315   0.96 -0.9445 1.7315   0.96 -1.0443 1.6062   0.85 -1.0443 1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 1.6062   0.96 -1.0443 1.6062   0.96 -1.08 1.45   0.85 -1.08 1.45 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.08 1.45   0.96 -1.08 1.45   0.96 -1.0443 1.2938   0.85 -1.0443 1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 1.2938   0.96 -1.0443 1.2938   0.96 -0.9445 1.1685   0.85 -0.9445 1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 1.1685   0.96 -0.9445 1.1685   0.96 -0.8001 1.099   0.85 -0.8001 1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 1.099   0.96 -0.8001 1.099   0.96 -0.6399 1.099   0.85 -0.6399 1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 1.099   0.96 -0.6399 1.099   0.96 -0.4955 1.1685   0.85 -0.4955 1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 1.1685   0.96 -0.4955 1.1685   0.96 -0.3957 1.2938   0.85 -0.3957 1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 1.2938   0.96 -0.3957 1.2938   0.96 -0.36 1.45   0.85 -0.36 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.26 2.9   0.85 -0.3056 3.0996   0.96 -0.3236 3.0909   0.96 -0.28 2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 3.0996   0.85 -0.4332 3.2596   0.96 -0.4457 3.244   0.96 -0.3236 3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 3.2596   0.85 -0.6176 3.3485   0.96 -0.6221 3.329   0.96 -0.4457 3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 3.3485   0.85 -0.8224 3.3485   0.96 -0.8179 3.329   0.96 -0.6221 3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 3.3485   0.85 -1.0068 3.2596   0.96 -0.9943 3.244   0.96 -0.8179 3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 3.2596   0.85 -1.1344 3.0996   0.96 -1.1164 3.0909   0.96 -0.9943 3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 3.0996   0.85 -1.18 2.9   0.96 -1.16 2.9   0.96 -1.1164 3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.18 2.9   0.85 -1.1344 2.7004   0.96 -1.1164 2.7091   0.96 -1.16 2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.1344 2.7004   0.85 -1.0068 2.5404   0.96 -0.9943 2.556   0.96 -1.1164 2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -1.0068 2.5404   0.85 -0.8224 2.4515   0.96 -0.8179 2.471   0.96 -0.9943 2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.8224 2.4515   0.85 -0.6176 2.4515   0.96 -0.6221 2.471   0.96 -0.8179 2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.6176 2.4515   0.85 -0.4332 2.5404   0.96 -0.4457 2.556   0.96 -0.6221 2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.4332 2.5404   0.85 -0.3056 2.7004   0.96 -0.3236 2.7091   0.96 -0.4457 2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 -0.3056 2.7004   0.85 -0.26 2.9   0.96 -0.28 2.9   0.96 -0.3236 2.7091 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.36 2.9   0.96 -0.36 2.9   0.96 -0.3957 3.0562   0.85 -0.3957 3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 3.0562   0.96 -0.3957 3.0562   0.96 -0.4955 3.1815   0.85 -0.4955 3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 3.1815   0.96 -0.4955 3.1815   0.96 -0.6399 3.251   0.85 -0.6399 3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 3.251   0.96 -0.6399 3.251   0.96 -0.8001 3.251   0.85 -0.8001 3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 3.251   0.96 -0.8001 3.251   0.96 -0.9445 3.1815   0.85 -0.9445 3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 3.1815   0.96 -0.9445 3.1815   0.96 -1.0443 3.0562   0.85 -1.0443 3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 3.0562   0.96 -1.0443 3.0562   0.96 -1.08 2.9   0.85 -1.08 2.9 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.08 2.9   0.96 -1.08 2.9   0.96 -1.0443 2.7438   0.85 -1.0443 2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -1.0443 2.7438   0.96 -1.0443 2.7438   0.96 -0.9445 2.6185   0.85 -0.9445 2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.9445 2.6185   0.96 -0.9445 2.6185   0.96 -0.8001 2.549   0.85 -0.8001 2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.8001 2.549   0.96 -0.8001 2.549   0.96 -0.6399 2.549   0.85 -0.6399 2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.6399 2.549   0.96 -0.6399 2.549   0.96 -0.4955 2.6185   0.85 -0.4955 2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.4955 2.6185   0.96 -0.4955 2.6185   0.96 -0.3957 2.7438   0.85 -0.3957 2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 -0.3957 2.7438   0.96 -0.3957 2.7438   0.96 -0.36 2.9   0.85 -0.36 2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.18 -2.9   0.85 1.1344 -2.7004   0.96 1.1164 -2.7091   0.96 1.16 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 -2.7004   0.85 1.0068 -2.5404   0.96 0.9943 -2.556   0.96 1.1164 -2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 -2.5404   0.85 0.8224 -2.4515   0.96 0.8179 -2.471   0.96 0.9943 -2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 -2.4515   0.85 0.6176 -2.4515   0.96 0.6221 -2.471   0.96 0.8179 -2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 -2.4515   0.85 0.4332 -2.5404   0.96 0.4457 -2.556   0.96 0.6221 -2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 -2.5404   0.85 0.3056 -2.7004   0.96 0.3236 -2.7091   0.96 0.4457 -2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 -2.7004   0.85 0.26 -2.9   0.96 0.28 -2.9   0.96 0.3236 -2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.26 -2.9   0.85 0.3056 -3.0996   0.96 0.3236 -3.0909   0.96 0.28 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 -3.0996   0.85 0.4332 -3.2596   0.96 0.4457 -3.244   0.96 0.3236 -3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 -3.2596   0.85 0.6176 -3.3485   0.96 0.6221 -3.329   0.96 0.4457 -3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 -3.3485   0.85 0.8224 -3.3485   0.96 0.8179 -3.329   0.96 0.6221 -3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 -3.3485   0.85 1.0068 -3.2596   0.96 0.9943 -3.244   0.96 0.8179 -3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 -3.2596   0.85 1.1344 -3.0996   0.96 1.1164 -3.0909   0.96 0.9943 -3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 -3.0996   0.85 1.18 -2.9   0.96 1.16 -2.9   0.96 1.1164 -3.0909 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.08 -2.9   0.96 1.08 -2.9   0.96 1.0443 -2.7438   0.85 1.0443 -2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 -2.7438   0.96 1.0443 -2.7438   0.96 0.9445 -2.6185   0.85 0.9445 -2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 -2.6185   0.96 0.9445 -2.6185   0.96 0.8001 -2.549   0.85 0.8001 -2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 -2.549   0.96 0.8001 -2.549   0.96 0.6399 -2.549   0.85 0.6399 -2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 -2.549   0.96 0.6399 -2.549   0.96 0.4955 -2.6185   0.85 0.4955 -2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 -2.6185   0.96 0.4955 -2.6185   0.96 0.3957 -2.7438   0.85 0.3957 -2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 -2.7438   0.96 0.3957 -2.7438   0.96 0.36 -2.9   0.85 0.36 -2.9 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.36 -2.9   0.96 0.36 -2.9   0.96 0.3957 -3.0562   0.85 0.3957 -3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 -3.0562   0.96 0.3957 -3.0562   0.96 0.4955 -3.1815   0.85 0.4955 -3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 -3.1815   0.96 0.4955 -3.1815   0.96 0.6399 -3.251   0.85 0.6399 -3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 -3.251   0.96 0.6399 -3.251   0.96 0.8001 -3.251   0.85 0.8001 -3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 -3.251   0.96 0.8001 -3.251   0.96 0.9445 -3.1815   0.85 0.9445 -3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 -3.1815   0.96 0.9445 -3.1815   0.96 1.0443 -3.0562   0.85 1.0443 -3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 -3.0562   0.96 1.0443 -3.0562   0.96 1.08 -2.9   0.85 1.08 -2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.18 -1.45   0.85 1.1344 -1.2504   0.96 1.1164 -1.2591   0.96 1.16 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 -1.2504   0.85 1.0068 -1.0904   0.96 0.9943 -1.106   0.96 1.1164 -1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 -1.0904   0.85 0.8224 -1.0015   0.96 0.8179 -1.021   0.96 0.9943 -1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 -1.0015   0.85 0.6176 -1.0015   0.96 0.6221 -1.021   0.96 0.8179 -1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 -1.0015   0.85 0.4332 -1.0904   0.96 0.4457 -1.106   0.96 0.6221 -1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 -1.0904   0.85 0.3056 -1.2504   0.96 0.3236 -1.2591   0.96 0.4457 -1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 -1.2504   0.85 0.26 -1.45   0.96 0.28 -1.45   0.96 0.3236 -1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.26 -1.45   0.85 0.3056 -1.6496   0.96 0.3236 -1.6409   0.96 0.28 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 -1.6496   0.85 0.4332 -1.8096   0.96 0.4457 -1.794   0.96 0.3236 -1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 -1.8096   0.85 0.6176 -1.8985   0.96 0.6221 -1.879   0.96 0.4457 -1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 -1.8985   0.85 0.8224 -1.8985   0.96 0.8179 -1.879   0.96 0.6221 -1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 -1.8985   0.85 1.0068 -1.8096   0.96 0.9943 -1.794   0.96 0.8179 -1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 -1.8096   0.85 1.1344 -1.6496   0.96 1.1164 -1.6409   0.96 0.9943 -1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 -1.6496   0.85 1.18 -1.45   0.96 1.16 -1.45   0.96 1.1164 -1.6409 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.08 -1.45   0.96 1.08 -1.45   0.96 1.0443 -1.2938   0.85 1.0443 -1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 -1.2938   0.96 1.0443 -1.2938   0.96 0.9445 -1.1685   0.85 0.9445 -1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 -1.1685   0.96 0.9445 -1.1685   0.96 0.8001 -1.099   0.85 0.8001 -1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 -1.099   0.96 0.8001 -1.099   0.96 0.6399 -1.099   0.85 0.6399 -1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 -1.099   0.96 0.6399 -1.099   0.96 0.4955 -1.1685   0.85 0.4955 -1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 -1.1685   0.96 0.4955 -1.1685   0.96 0.3957 -1.2938   0.85 0.3957 -1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 -1.2938   0.96 0.3957 -1.2938   0.96 0.36 -1.45   0.85 0.36 -1.45 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.36 -1.45   0.96 0.36 -1.45   0.96 0.3957 -1.6062   0.85 0.3957 -1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 -1.6062   0.96 0.3957 -1.6062   0.96 0.4955 -1.7315   0.85 0.4955 -1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 -1.7315   0.96 0.4955 -1.7315   0.96 0.6399 -1.801   0.85 0.6399 -1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 -1.801   0.96 0.6399 -1.801   0.96 0.8001 -1.801   0.85 0.8001 -1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 -1.801   0.96 0.8001 -1.801   0.96 0.9445 -1.7315   0.85 0.9445 -1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 -1.7315   0.96 0.9445 -1.7315   0.96 1.0443 -1.6062   0.85 1.0443 -1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 -1.6062   0.96 1.0443 -1.6062   0.96 1.08 -1.45   0.85 1.08 -1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.18 0   0.85 1.1344 0.1996   0.96 1.1164 0.1909   0.96 1.16 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 0.1996   0.85 1.0068 0.3596   0.96 0.9943 0.344   0.96 1.1164 0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 0.3596   0.85 0.8224 0.4485   0.96 0.8179 0.429   0.96 0.9943 0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 0.4485   0.85 0.6176 0.4485   0.96 0.6221 0.429   0.96 0.8179 0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 0.4485   0.85 0.4332 0.3596   0.96 0.4457 0.344   0.96 0.6221 0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 0.3596   0.85 0.3056 0.1996   0.96 0.3236 0.1909   0.96 0.4457 0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 0.1996   0.85 0.26 0   0.96 0.28 0   0.96 0.3236 0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.26 0   0.85 0.3056 -0.1996   0.96 0.3236 -0.1909   0.96 0.28 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 -0.1996   0.85 0.4332 -0.3596   0.96 0.4457 -0.344   0.96 0.3236 -0.1909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 -0.3596   0.85 0.6176 -0.4485   0.96 0.6221 -0.429   0.96 0.4457 -0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 -0.4485   0.85 0.8224 -0.4485   0.96 0.8179 -0.429   0.96 0.6221 -0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 -0.4485   0.85 1.0068 -0.3596   0.96 0.9943 -0.344   0.96 0.8179 -0.429 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 -0.3596   0.85 1.1344 -0.1996   0.96 1.1164 -0.1909   0.96 0.9943 -0.344 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 -0.1996   0.85 1.18 0   0.96 1.16 0   0.96 1.1164 -0.1909 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.08 0   0.96 1.08 0   0.96 1.0443 0.1562   0.85 1.0443 0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 0.1562   0.96 1.0443 0.1562   0.96 0.9445 0.2815   0.85 0.9445 0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 0.2815   0.96 0.9445 0.2815   0.96 0.8001 0.351   0.85 0.8001 0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 0.351   0.96 0.8001 0.351   0.96 0.6399 0.351   0.85 0.6399 0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 0.351   0.96 0.6399 0.351   0.96 0.4955 0.2815   0.85 0.4955 0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 0.2815   0.96 0.4955 0.2815   0.96 0.3957 0.1562   0.85 0.3957 0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 0.1562   0.96 0.3957 0.1562   0.96 0.36 0   0.85 0.36 0 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.36 0   0.96 0.36 0   0.96 0.3957 -0.1562   0.85 0.3957 -0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 -0.1562   0.96 0.3957 -0.1562   0.96 0.4955 -0.2815   0.85 0.4955 -0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 -0.2815   0.96 0.4955 -0.2815   0.96 0.6399 -0.351   0.85 0.6399 -0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 -0.351   0.96 0.6399 -0.351   0.96 0.8001 -0.351   0.85 0.8001 -0.351 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 -0.351   0.96 0.8001 -0.351   0.96 0.9445 -0.2815   0.85 0.9445 -0.2815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 -0.2815   0.96 0.9445 -0.2815   0.96 1.0443 -0.1562   0.85 1.0443 -0.1562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 -0.1562   0.96 1.0443 -0.1562   0.96 1.08 0   0.85 1.08 0 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.18 1.45   0.85 1.1344 1.6496   0.96 1.1164 1.6409   0.96 1.16 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 1.6496   0.85 1.0068 1.8096   0.96 0.9943 1.794   0.96 1.1164 1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 1.8096   0.85 0.8224 1.8985   0.96 0.8179 1.879   0.96 0.9943 1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 1.8985   0.85 0.6176 1.8985   0.96 0.6221 1.879   0.96 0.8179 1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 1.8985   0.85 0.4332 1.8096   0.96 0.4457 1.794   0.96 0.6221 1.879 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 1.8096   0.85 0.3056 1.6496   0.96 0.3236 1.6409   0.96 0.4457 1.794 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 1.6496   0.85 0.26 1.45   0.96 0.28 1.45   0.96 0.3236 1.6409 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.26 1.45   0.85 0.3056 1.2504   0.96 0.3236 1.2591   0.96 0.28 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 1.2504   0.85 0.4332 1.0904   0.96 0.4457 1.106   0.96 0.3236 1.2591 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 1.0904   0.85 0.6176 1.0015   0.96 0.6221 1.021   0.96 0.4457 1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 1.0015   0.85 0.8224 1.0015   0.96 0.8179 1.021   0.96 0.6221 1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 1.0015   0.85 1.0068 1.0904   0.96 0.9943 1.106   0.96 0.8179 1.021 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 1.0904   0.85 1.1344 1.2504   0.96 1.1164 1.2591   0.96 0.9943 1.106 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 1.2504   0.85 1.18 1.45   0.96 1.16 1.45   0.96 1.1164 1.2591 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.08 1.45   0.96 1.08 1.45   0.96 1.0443 1.6062   0.85 1.0443 1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 1.6062   0.96 1.0443 1.6062   0.96 0.9445 1.7315   0.85 0.9445 1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 1.7315   0.96 0.9445 1.7315   0.96 0.8001 1.801   0.85 0.8001 1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 1.801   0.96 0.8001 1.801   0.96 0.6399 1.801   0.85 0.6399 1.801 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 1.801   0.96 0.6399 1.801   0.96 0.4955 1.7315   0.85 0.4955 1.7315 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 1.7315   0.96 0.4955 1.7315   0.96 0.3957 1.6062   0.85 0.3957 1.6062 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 1.6062   0.96 0.3957 1.6062   0.96 0.36 1.45   0.85 0.36 1.45 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.36 1.45   0.96 0.36 1.45   0.96 0.3957 1.2938   0.85 0.3957 1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 1.2938   0.96 0.3957 1.2938   0.96 0.4955 1.1685   0.85 0.4955 1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 1.1685   0.96 0.4955 1.1685   0.96 0.6399 1.099   0.85 0.6399 1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 1.099   0.96 0.6399 1.099   0.96 0.8001 1.099   0.85 0.8001 1.099 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 1.099   0.96 0.8001 1.099   0.96 0.9445 1.1685   0.85 0.9445 1.1685 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 1.1685   0.96 0.9445 1.1685   0.96 1.0443 1.2938   0.85 1.0443 1.2938 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 1.2938   0.96 1.0443 1.2938   0.96 1.08 1.45   0.85 1.08 1.45 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.18 2.9   0.85 1.1344 3.0996   0.96 1.1164 3.0909   0.96 1.16 2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 3.0996   0.85 1.0068 3.2596   0.96 0.9943 3.244   0.96 1.1164 3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 3.2596   0.85 0.8224 3.3485   0.96 0.8179 3.329   0.96 0.9943 3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 3.3485   0.85 0.6176 3.3485   0.96 0.6221 3.329   0.96 0.8179 3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 3.3485   0.85 0.4332 3.2596   0.96 0.4457 3.244   0.96 0.6221 3.329 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 3.2596   0.85 0.3056 3.0996   0.96 0.3236 3.0909   0.96 0.4457 3.244 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 3.0996   0.85 0.26 2.9   0.96 0.28 2.9   0.96 0.3236 3.0909 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.26 2.9   0.85 0.3056 2.7004   0.96 0.3236 2.7091   0.96 0.28 2.9 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.3056 2.7004   0.85 0.4332 2.5404   0.96 0.4457 2.556   0.96 0.3236 2.7091 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.4332 2.5404   0.85 0.6176 2.4515   0.96 0.6221 2.471   0.96 0.4457 2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.6176 2.4515   0.85 0.8224 2.4515   0.96 0.8179 2.471   0.96 0.6221 2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 0.8224 2.4515   0.85 1.0068 2.5404   0.96 0.9943 2.556   0.96 0.8179 2.471 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.0068 2.5404   0.85 1.1344 2.7004   0.96 1.1164 2.7091   0.96 0.9943 2.556 LAYER avenger_hull_top
+  QUAD ht_gunmetal 0.85 1.1344 2.7004   0.85 1.18 2.9   0.96 1.16 2.9   0.96 1.1164 2.7091 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.08 2.9   0.96 1.08 2.9   0.96 1.0443 3.0562   0.85 1.0443 3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 3.0562   0.96 1.0443 3.0562   0.96 0.9445 3.1815   0.85 0.9445 3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 3.1815   0.96 0.9445 3.1815   0.96 0.8001 3.251   0.85 0.8001 3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 3.251   0.96 0.8001 3.251   0.96 0.6399 3.251   0.85 0.6399 3.251 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 3.251   0.96 0.6399 3.251   0.96 0.4955 3.1815   0.85 0.4955 3.1815 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 3.1815   0.96 0.4955 3.1815   0.96 0.3957 3.0562   0.85 0.3957 3.0562 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 3.0562   0.96 0.3957 3.0562   0.96 0.36 2.9   0.85 0.36 2.9 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.36 2.9   0.96 0.36 2.9   0.96 0.3957 2.7438   0.85 0.3957 2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.3957 2.7438   0.96 0.3957 2.7438   0.96 0.4955 2.6185   0.85 0.4955 2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.4955 2.6185   0.96 0.4955 2.6185   0.96 0.6399 2.549   0.85 0.6399 2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.6399 2.549   0.96 0.6399 2.549   0.96 0.8001 2.549   0.85 0.8001 2.549 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.8001 2.549   0.96 0.8001 2.549   0.96 0.9445 2.6185   0.85 0.9445 2.6185 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 0.9445 2.6185   0.96 0.9445 2.6185   0.96 1.0443 2.7438   0.85 1.0443 2.7438 LAYER avenger_hull_top
+  QUAD ht_dark_steel 0.85 1.0443 2.7438   0.96 1.0443 2.7438   0.96 1.08 2.9   0.85 1.08 2.9 LAYER avenger_hull_top
 END SUBMODEL
 
-# --- Reusable High-Detail Twin-Barrel Point-Defense Casemate Turret (18x) ---
-BEGIN SUBMODEL avenger_pd_casemate
+# --- Lateral Salvo Hinged Upper Door (Origin = Upper Hinge Pin | Rz 0=Closed, ±110=Open) ---
+BEGIN SUBMODEL avenger_salvo_door_upper
+  BOX ht_deck_olive POS 0.08 -0.73 0 SIZE 0.16 1.44 7.95 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -0.02 -0.73 0 SIZE 0.08 1.3 7.55 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 -0.72 -2.8 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 -0.72 0 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 -0.72 2.8 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_hazard POS 0.08 -1.4 0 SIZE 0.17 0.12 7.8 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Lateral Salvo Hinged Lower Door (Origin = Lower Hinge Pin | Rz 0=Closed, ∓110=Open) ---
+BEGIN SUBMODEL avenger_salvo_door_lower
+  BOX ht_deck_olive POS 0.08 0.73 0 SIZE 0.16 1.44 7.95 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -0.02 0.73 0 SIZE 0.08 1.3 7.55 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 0.72 -2.8 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 0.72 0 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0.17 0.72 2.8 SIZE 0.08 1.28 0.24 LAYER avenger_hull_top
+  BOX ht_hazard POS 0.08 1.4 0 SIZE 0.17 0.12 7.8 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Point-Defense Fixed Casemate Blister (Mounted Flush to Hull Flank) ---
+BEGIN SUBMODEL avenger_pd_base
   BOX ht_deck_olive POS 0.25 0 0 SIZE 1.15 2.35 3.45 LAYER avenger_hull_top
   BOX ht_gunmetal POS 0.75 0 0 SIZE 0.32 2.05 3.05 LAYER avenger_hull_top
   BOX ht_hazard POS 0.45 -1.2 0 SIZE 0.95 0.1 3.15 LAYER avenger_hull_top
-  CYL ht_gunmetal POS 1.12 0 0 RAD 0.88 LEN 1.65 SEG 16 LAYER avenger_hull_top
-  CYL ht_deck_olive POS 1.12 0.86 0 RAD 0.78 LEN 0.18 SEG 16 LAYER avenger_hull_top
-  BOX ht_armor_sage POS 1.25 0 0 SIZE 1.15 1.38 1.32 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 0.88 0.1 -0.82 SIZE 0.68 0.92 0.56 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 1.42 0.42 0.82 SIZE 0.82 0.48 0.46 LAYER avenger_hull_top
-  CYL ht_weapon_glow POS 1.86 0.42 0.82 RAD 0.14 LEN 0.12 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.4 -0.38 0 SIZE 1.85 0.42 0.42 LAYER avenger_hull_top
-  BOX ht_weapon_glow POS 2.5 -0.38 0 SIZE 1.45 0.12 0.46 LAYER avenger_hull_top
-  CYL ht_chrome POS 3.75 -0.38 0 RAD 0.135 LEN 1.3675 SEG 10 ROT -90 90 0 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 4.43 -0.38 0 SIZE 0.46 0.34 0.34 LAYER avenger_hull_top
-  CYL ht_weapon_glow POS 4.69 -0.38 0 RAD 0.11 LEN 0.16 SEG 10 ROT 0 0 90 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 2.4 0.38 0 SIZE 1.85 0.42 0.42 LAYER avenger_hull_top
-  BOX ht_weapon_glow POS 2.5 0.38 0 SIZE 1.45 0.12 0.46 LAYER avenger_hull_top
-  CYL ht_chrome POS 3.75 0.38 0 RAD 0.135 LEN 1.3675 SEG 10 ROT -90 90 0 LAYER avenger_hull_top
-  BOX ht_gunmetal POS 4.43 0.38 0 SIZE 0.46 0.34 0.34 LAYER avenger_hull_top
-  CYL ht_weapon_glow POS 4.69 0.38 0 RAD 0.11 LEN 0.16 SEG 10 ROT 0 0 90 LAYER avenger_hull_top
+  CYL ht_dark_steel POS 1.12 0.88 0 RAD 0.92 LEN 0.22 SEG 16 LAYER avenger_hull_top
+  CYL ht_dark_steel POS 1.12 -0.88 0 RAD 0.92 LEN 0.22 SEG 16 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Point-Defense Rotating Turret Head (Origin = Vertical Yaw Axle | Aim via ROT 0 yaw 0) ---
+BEGIN SUBMODEL avenger_pd_turret_head
+  CYL ht_gunmetal POS 0 0 0 RAD 0.84 LEN 1.56 SEG 16 LAYER avenger_hull_top
+  CYL ht_deck_olive POS 0 0.82 0 RAD 0.74 LEN 0.16 SEG 16 LAYER avenger_hull_top
+  BOX ht_armor_sage POS -0.56 0 0.18 SIZE 0.32 1.36 1.18 LAYER avenger_hull_top
+  BOX ht_armor_sage POS 0.56 0 0.18 SIZE 0.32 1.36 1.18 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 0.08 -0.78 SIZE 1.1 0.96 0.58 LAYER avenger_hull_top
+  BOX ht_copper POS 0 -0.45 -0.74 SIZE 0.76 0.18 0.34 LAYER avenger_hull_top
+  BOX ht_gunmetal POS -0.82 0.42 0.32 SIZE 0.44 0.46 0.82 LAYER avenger_hull_top
+  CYL ht_weapon_glow POS -0.82 0.42 0.76 RAD 0.14 LEN 0.12 SEG 12 ROT 90 0 0 LAYER avenger_hull_top
+END SUBMODEL
+
+# --- Point-Defense Elevating Twin Barrels (Origin = Horizontal Trunnion | Aim via ROT pitch yaw 0) ---
+BEGIN SUBMODEL avenger_pd_barrels
+  PT pd_muzzle_upper 0 0.38 3.28
+  PT pd_muzzle_lower 0 -0.38 3.28
+  BOX ht_gunmetal POS 0 0 0.16 SIZE 0.74 1.16 0.84 LAYER avenger_hull_top
+  CYL ht_chrome POS 0 0 0 RAD 0.16 LEN 1.48 SEG 12 ROT 0 0 90 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 -0.38 1.18 SIZE 0.42 0.4 1.85 LAYER avenger_hull_top
+  BOX ht_weapon_glow POS 0 -0.38 1.28 SIZE 0.46 0.11 1.45 LAYER avenger_hull_top
+  CYL ht_chrome POS 0 -0.38 2.38 RAD 0.135 LEN 1.45 SEG 12 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 -0.38 3 SIZE 0.34 0.34 0.46 LAYER avenger_hull_top
+  CYL ht_weapon_glow POS 0 -0.38 3.24 RAD 0.11 LEN 0.16 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 0.38 1.18 SIZE 0.42 0.4 1.85 LAYER avenger_hull_top
+  BOX ht_weapon_glow POS 0 0.38 1.28 SIZE 0.46 0.11 1.45 LAYER avenger_hull_top
+  CYL ht_chrome POS 0 0.38 2.38 RAD 0.135 LEN 1.45 SEG 12 ROT 90 0 0 LAYER avenger_hull_top
+  BOX ht_gunmetal POS 0 0.38 3 SIZE 0.34 0.34 0.46 LAYER avenger_hull_top
+  CYL ht_weapon_glow POS 0 0.38 3.24 RAD 0.11 LEN 0.16 SEG 10 ROT 90 0 0 LAYER avenger_hull_top
 END SUBMODEL
 
 # --- Monolithic Lofted Capital-Ship Upper Hull Shell (Stern -54m -> Bow +54m) ---
@@ -422,33 +1014,168 @@ GREEBLE ht_gunmetal POS 2.95 12.78 -4 SIZE 1.15 0.34 11.5 STYLE panels DENSITY 4
 BOX ht_gunmetal POS 0 12.74 -15.6 SIZE 5.2 0.35 3.8 LAYER avenger_hull_top
 BOX ht_radiator POS 0 14.32 -22.2 SIZE 4.2 0.22 3.2 LAYER avenger_hull_top
 
-# --- 5x High-Detail Dorsal VLS Missile Batteries (Forecastle, Midship & Aft) ---
-REF #avenger_dorsal_vls_bay POS 0 14.32 24 LAYER avenger_hull_top
-REF #avenger_dorsal_vls_bay POS 0 12.62 0 LAYER avenger_hull_top
-REF #avenger_dorsal_vls_bay POS 0 12.62 -8 LAYER avenger_hull_top
-REF #avenger_dorsal_vls_bay POS 0 14.22 -28 LAYER avenger_hull_top
-REF #avenger_dorsal_vls_bay POS 0 14.22 -50.2 LAYER avenger_hull_top
+# --- 5x Articulated Dorsal VLS Missile Batteries (Hinged Doors + 40x Launchable Missiles) ---
+# Dorsal VLS Bay #1: Forecastle VLS
+REF #avenger_dorsal_vls_housing POS 0 14.32 24 LAYER avenger_hull_top
+REF #avenger_vls_door_port POS 2.2 15.1 24 ROT 0 0 -108 LAYER avenger_hull_top
+REF #avenger_vls_door_starboard POS -2.2 15.1 24 ROT 0 0 108 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.19 22.05 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.19 23.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.19 24.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.19 25.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.19 22.05 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.19 23.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.19 24.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.19 25.95 LAYER avenger_hull_top
+# Dorsal VLS Bay #2: Midship Forward VLS
+REF #avenger_dorsal_vls_housing POS 0 12.62 0 LAYER avenger_hull_top
+REF #avenger_vls_door_port POS 2.2 13.4 0 ROT 0 0 -108 LAYER avenger_hull_top
+REF #avenger_vls_door_starboard POS -2.2 13.4 0 ROT 0 0 108 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -1.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -0.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 0.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 1.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -1.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -0.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 0.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 1.95 LAYER avenger_hull_top
+# Dorsal VLS Bay #3: Midship Aft VLS
+REF #avenger_dorsal_vls_housing POS 0 12.62 -8 LAYER avenger_hull_top
+REF #avenger_vls_door_port POS 2.2 13.4 -8 ROT 0 0 -108 LAYER avenger_hull_top
+REF #avenger_vls_door_starboard POS -2.2 13.4 -8 ROT 0 0 108 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -9.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -8.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -7.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 11.49 -6.05 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -9.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -8.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -7.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 11.49 -6.05 LAYER avenger_hull_top
+# Dorsal VLS Bay #4: Aft Forward VLS
+REF #avenger_dorsal_vls_housing POS 0 14.22 -28 LAYER avenger_hull_top
+REF #avenger_vls_door_port POS 2.2 15 -28 ROT 0 0 -108 LAYER avenger_hull_top
+REF #avenger_vls_door_starboard POS -2.2 15 -28 ROT 0 0 108 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -29.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -28.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -27.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -26.05 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -29.95 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -28.65 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -27.35 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -26.05 LAYER avenger_hull_top
+# Dorsal VLS Bay #5: Aft Stern VLS
+REF #avenger_dorsal_vls_housing POS 0 14.22 -50.2 LAYER avenger_hull_top
+REF #avenger_vls_door_port POS 2.2 15 -50.2 ROT 0 0 -108 LAYER avenger_hull_top
+REF #avenger_vls_door_starboard POS -2.2 15 -50.2 ROT 0 0 108 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -52.15 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -50.85 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -49.55 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -1.12 13.09 -48.25 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -52.15 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -50.85 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -49.55 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 1.12 13.09 -48.25 LAYER avenger_hull_top
 
-# --- 2x High-Detail Lateral Broadside Missile Salvo Bays (Port & Starboard Midship) ---
-REF #avenger_lateral_salvo_bay POS 6.02 4.2 -6 LAYER avenger_hull_top
-REF #avenger_lateral_salvo_bay POS -6.02 4.2 -6 ROT 0 180 0 LAYER avenger_hull_top
+# --- 2x Articulated Lateral Broadside Salvo Bays (Hinged Doors + 20x Launchable Missiles) ---
+# Lateral Salvo Bay: Port (+X)
+REF #avenger_lateral_salvo_housing POS 6.02 4.2 -6 LAYER avenger_hull_top
+REF #avenger_salvo_door_upper POS 7.18 5.68 -6 ROT 0 0 110 LAYER avenger_hull_top
+REF #avenger_salvo_door_lower POS 7.18 2.72 -6 ROT 0 0 -110 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 3.48 -8.9 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 3.48 -7.45 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 3.48 -6 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 3.48 -4.55 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 3.48 -3.1 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 4.92 -8.9 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 4.92 -7.45 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 4.92 -6 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 4.92 -4.55 ROT 0 0 -90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS 5.25 4.92 -3.1 ROT 0 0 -90 LAYER avenger_hull_top
+# Lateral Salvo Bay: Starboard (-X)
+REF #avenger_lateral_salvo_housing POS -6.02 4.2 -6 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_salvo_door_upper POS -7.18 5.68 -6 ROT 0 180 -110 LAYER avenger_hull_top
+REF #avenger_salvo_door_lower POS -7.18 2.72 -6 ROT 0 180 110 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 3.48 -8.9 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 3.48 -7.45 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 3.48 -6 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 3.48 -4.55 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 3.48 -3.1 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 4.92 -8.9 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 4.92 -7.45 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 4.92 -6 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 4.92 -4.55 ROT 0 0 90 LAYER avenger_hull_top
+REF Avenger_Missile_Modernized.tdcad POS -5.25 4.92 -3.1 ROT 0 0 90 LAYER avenger_hull_top
 
-# --- 18x High-Detail Twin-Barrel Point-Defense / Broadside Casemate Cannons (9 Pairs) ---
-REF #avenger_pd_casemate POS 10 5.2 -43 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -10 5.2 -43 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 10 5.2 -33 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -10 5.2 -33 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 10 5.2 -23 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -10 5.2 -23 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 4 7 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 4 7 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 4 17 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 4 17 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 4 27 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 4 27 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 4 37 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 4 37 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 8.8 19 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 8.8 19 ROT 0 180 0 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS 6 8.8 29 LAYER avenger_hull_top
-REF #avenger_pd_casemate POS -6 8.8 29 ROT 0 180 0 LAYER avenger_hull_top
+# --- 18x Articulated 2-Axis Point-Defense Casemate Turrets (Yaw + Pitch + Muzzle PTs) ---
+# PD Turret Port Aft 1 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 10 5.2 -43 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 11.12 5.2 -43 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 11.12 5.2 -43 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Aft 1 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -10 5.2 -43 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -11.12 5.2 -43 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -11.12 5.2 -43 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Aft 2 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 10 5.2 -33 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 11.12 5.2 -33 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 11.12 5.2 -33 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Aft 2 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -10 5.2 -33 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -11.12 5.2 -33 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -11.12 5.2 -33 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Aft 3 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 10 5.2 -23 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 11.12 5.2 -23 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 11.12 5.2 -23 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Aft 3 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -10 5.2 -23 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -11.12 5.2 -23 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -11.12 5.2 -23 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Fwd Lower 1 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 4 7 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 4 7 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 4 7 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Fwd Lower 1 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 4 7 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 4 7 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 4 7 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Fwd Lower 2 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 4 17 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 4 17 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 4 17 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Fwd Lower 2 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 4 17 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 4 17 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 4 17 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Fwd Lower 3 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 4 27 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 4 27 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 4 27 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Fwd Lower 3 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 4 27 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 4 27 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 4 27 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Fwd Lower 4 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 4 37 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 4 37 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 4 37 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Fwd Lower 4 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 4 37 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 4 37 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 4 37 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Forecastle 1 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 8.8 19 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 8.8 19 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 8.8 19 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Forecastle 1 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 8.8 19 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 8.8 19 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 8.8 19 ROT 0 -90 0 LAYER avenger_hull_top
+# PD Turret Port Forecastle 2 (Yaw Ry=90, Pitch Rx=0)
+REF #avenger_pd_base POS 6 8.8 29 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS 7.12 8.8 29 ROT 0 90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS 7.12 8.8 29 ROT 0 90 0 LAYER avenger_hull_top
+# PD Turret Starboard Forecastle 2 (Yaw Ry=-90, Pitch Rx=0)
+REF #avenger_pd_base POS -6 8.8 29 ROT 0 180 0 LAYER avenger_hull_top
+REF #avenger_pd_turret_head POS -7.12 8.8 29 ROT 0 -90 0 LAYER avenger_hull_top
+REF #avenger_pd_barrels POS -7.12 8.8 29 ROT 0 -90 0 LAYER avenger_hull_top

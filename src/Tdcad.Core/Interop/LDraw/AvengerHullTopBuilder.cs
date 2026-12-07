@@ -5,23 +5,34 @@ using Tdcad.Core.Parser;
 
 namespace Tdcad.Core.Interop.LDraw;
 
+public sealed record AvengerHullTopRigOptions(
+    double DorsalDoorOpenDeg = 108.0,
+    double LateralDoorOpenDeg = 110.0,
+    double PortPdYawDeg = 90.0,
+    double StarboardPdYawDeg = -90.0,
+    double PdPitchDeg = 0.0,
+    double DemoLaunchOffsetMeters = 0.0);
+
 public sealed record AvengerHullTopBuildReport(
     string HullTopSubmodelPath,
+    string MissileSubmodelPath,
     string TexturesDirectory,
     int TotalElements,
     int DorsalVlsBayCount,
     int LateralSalvoBayCount,
     int PointDefenseCasemateCount,
+    int LaunchableMissileCount,
     int TextureFilesGenerated);
 
 /// <summary>
 /// Builds the standalone, high-resolution, monolithic shipyard-forged industrial upper hull module
 /// (`Avenger_Hull_Top_Modernized.tdcad`) faithfully replacing `Avenger_Hull_Top.ldr`.
-/// Eliminates all LEGO studs and stepped brick ledges with a continuous lofted armored hull shell,
-/// custom procedural naval armor/deck/viewport/silo PNG textures, heavy axial bow plasma lance,
-/// twin aerospace targeting booms, 5 high-detail open dorsal VLS missile batteries,
-/// 2 lateral broadside missile salvo bays, 18 high-detail twin-barrel point-defense casemate turrets,
-/// dorsal Hellgun &amp; Bridge foundations, sloped armor ribs, radiator louvers, and industrial conduits.
+/// Features animation-ready articulated weapon rigs:
+///  - 18x 2-axis gimbal Point-Defense turrets (#avenger_pd_base + #avenger_pd_turret_head + #avenger_pd_barrels
+///    with PT muzzle_upper/muzzle_lower anchors; ROT pitch yaw 0 aims any turret cleanly with zero roll drift)
+///  - 5x Dorsal VLS bays &amp; 2x Lateral Salvo bays with true hinge-axis blast doors (ROT 0 0 0 = flush closed,
+///    ROT 0 0 ±108 = swung wide open)
+///  - 60x individual launchable missile sub-model instances (REF Avenger_Missile_Modernized.tdcad).
 /// </summary>
 public static class AvengerHullTopBuilder
 {
@@ -39,7 +50,7 @@ public static class AvengerHullTopBuilder
         double YDeck,
         bool LitCasemateBelt = true);
 
-    public static AvengerHullTopBuildReport BuildStandaloneHullTop(string modelDirectory)
+    public static AvengerHullTopBuildReport BuildStandaloneHullTop(string modelDirectory, AvengerHullTopRigOptions? rig = null)
     {
         Directory.CreateDirectory(modelDirectory);
         string texDir = Path.Combine(modelDirectory, "textures");
@@ -50,17 +61,22 @@ public static class AvengerHullTopBuilder
             IndustrialTextureGenerator.GenerateAvengerEngineTextures(texDir);
         }
 
+        // Always build/refresh the standalone launchable missile sub-model referenced by all 60 silos!
+        var missileReport = AvengerMissileBuilder.BuildStandaloneMissile(modelDirectory);
+
         string outPath = Path.Combine(modelDirectory, HullTopSubmodelFileName);
-        var (source, count) = GenerateHullTopTdcadSource();
+        var (source, count) = GenerateHullTopTdcadSource(rig);
         File.WriteAllText(outPath, source, Encoding.UTF8);
 
         return new AvengerHullTopBuildReport(
             HullTopSubmodelPath: outPath,
+            MissileSubmodelPath: missileReport.MissileSubmodelPath,
             TexturesDirectory: texDir,
             TotalElements: count,
             DorsalVlsBayCount: 5,
             LateralSalvoBayCount: 2,
             PointDefenseCasemateCount: 18,
+            LaunchableMissileCount: 60,
             TextureFilesGenerated: 4);
     }
 
@@ -82,8 +98,9 @@ public static class AvengerHullTopBuilder
         new() { Name = "ht_strobe_amber", Color = new Color4(1.00f, 0.74f, 0.22f, 1f), Roughness = 0.20f, Metallic = 0.15f, Emissive = 2.8f }
     ];
 
-    public static (string Source, int ElementCount) GenerateHullTopTdcadSource()
+    public static (string Source, int ElementCount) GenerateHullTopTdcadSource(AvengerHullTopRigOptions? rig = null)
     {
+        rig ??= new AvengerHullTopRigOptions();
         var sb = new StringBuilder();
         int totalCount = 0;
 
@@ -95,11 +112,23 @@ public static class AvengerHullTopBuilder
 
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("# EXODUS WARS — AVENGER CLASS BATTLECRUISER: INDUSTRIAL UPPER HULL MODULE");
-        sb.AppendLine("# High-Resolution Monolithic Replacement for Avenger_Hull_Top.ldr");
-        sb.AppendLine("# Smooth lofted warship armor hull (zero LEGO studs/steps), custom naval PNG");
-        sb.AppendLine("# plating & lit casemate belts, 5 high-detail dorsal VLS missile batteries,");
-        sb.AppendLine("# 2 lateral broadside missile salvo bays, 18 twin-barrel point-defense");
-        sb.AppendLine("# casemate turrets, axial bow plasma lance, targeting booms & deck greebles.");
+        sb.AppendLine("# High-Resolution Animation-Ready Replacement for Avenger_Hull_Top.ldr");
+        sb.AppendLine("#");
+        sb.AppendLine("# ANIMATION & ARTICULATION GUIDE:");
+        sb.AppendLine("#   1. Point-Defense Turrets (18x 2-axis gimbal):");
+        sb.AppendLine("#      - Yaw (azimuth):   edit Ry on both #avenger_pd_turret_head & #avenger_pd_barrels");
+        sb.AppendLine("#                         (Port broadside = 90 deg [30..150]; Starboard = -90 deg [-150..-30])");
+        sb.AppendLine("#      - Pitch (elev.):   edit Rx on #avenger_pd_barrels (negative = aim UP, e.g. -35; positive = DOWN)");
+        sb.AppendLine("#      - Laser VFX tips:  PT pd_muzzle_upper & PT pd_muzzle_lower inside #avenger_pd_barrels");
+        sb.AppendLine("#   2. Dorsal VLS Bay Doors (5x hinged pairs):");
+        sb.AppendLine("#      - Edit Rz on #avenger_vls_door_port (0 = CLOSED, -108 = OPEN)");
+        sb.AppendLine("#        and #avenger_vls_door_starboard   (0 = CLOSED, +108 = OPEN)");
+        sb.AppendLine("#   3. Lateral Broadside Salvo Doors (2x hinged pairs):");
+        sb.AppendLine("#      - Port (+X):      upper Rz = 0 (CLOSED) .. +110 (OPEN), lower Rz = 0 .. -110");
+        sb.AppendLine("#      - Starboard (-X): upper Rz = 0 (CLOSED) .. -110 (OPEN), lower Rz = 0 .. +110");
+        sb.AppendLine("#   4. Individual Launchable Missiles (60x REF Avenger_Missile_Modernized.tdcad):");
+        sb.AppendLine("#      - Dorsal silos:   translate POS.Y upward to launch (+Y)");
+        sb.AppendLine("#      - Lateral tubes:  translate POS.X outward (+X port / -X starboard) to launch");
         sb.AppendLine("# ============================================================================");
         sb.AppendLine("UNIT meters");
         sb.AppendLine();
@@ -112,32 +141,65 @@ public static class AvengerHullTopBuilder
         sb.AppendLine();
 
         // =========================================================================
-        // SUBMODEL 1: HIGH-DETAIL 8-CELL DORSAL VLS MISSILE BATTERY (5x)
+        // ARTICULATED DORSAL VLS SUBMODELS (Housing + Hinged Port & Starboard Doors)
         // =========================================================================
-        sb.AppendLine("# --- Reusable High-Detail 8-Cell Dorsal VLS Missile Battery (5x) ---");
-        Emit(new SubmodelBegin { Name = "avenger_dorsal_vls_bay" });
-        foreach (var el in BuildDorsalVlsBattery())
-            Emit(el, "  ");
+        sb.AppendLine("# --- Dorsal VLS Fixed Housing & 8 Open Hollow Launch Silos ---");
+        Emit(new SubmodelBegin { Name = "avenger_dorsal_vls_housing" });
+        foreach (var el in BuildDorsalVlsHousing()) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Dorsal VLS Hinged Port Blast Door (Origin = +X Hinge Pin | Rz 0=Closed, -108=Open) ---");
+        Emit(new SubmodelBegin { Name = "avenger_vls_door_port" });
+        foreach (var el in BuildDorsalVlsDoor(isPortPositiveX: true)) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Dorsal VLS Hinged Starboard Blast Door (Origin = -X Hinge Pin | Rz 0=Closed, +108=Open) ---");
+        Emit(new SubmodelBegin { Name = "avenger_vls_door_starboard" });
+        foreach (var el in BuildDorsalVlsDoor(isPortPositiveX: false)) Emit(el, "  ");
         Emit(new SubmodelEnd());
         sb.AppendLine();
 
         // =========================================================================
-        // SUBMODEL 2: HIGH-DETAIL 10-CELL LATERAL BROADSIDE SALVO BAY (2x)
+        // ARTICULATED LATERAL SALVO SUBMODELS (Housing + Hinged Upper & Lower Doors)
         // =========================================================================
-        sb.AppendLine("# --- Reusable High-Detail 10-Cell Lateral Broadside Missile Salvo Bay (2x) ---");
-        Emit(new SubmodelBegin { Name = "avenger_lateral_salvo_bay" });
-        foreach (var el in BuildLateralSalvoBay())
-            Emit(el, "  ");
+        sb.AppendLine("# --- Lateral Broadside Salvo Fixed Sponson & 10 Open Horizontal Launch Tubes ---");
+        Emit(new SubmodelBegin { Name = "avenger_lateral_salvo_housing" });
+        foreach (var el in BuildLateralSalvoHousing()) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Lateral Salvo Hinged Upper Door (Origin = Upper Hinge Pin | Rz 0=Closed, ±110=Open) ---");
+        Emit(new SubmodelBegin { Name = "avenger_salvo_door_upper" });
+        foreach (var el in BuildLateralSalvoDoor(isUpper: true)) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Lateral Salvo Hinged Lower Door (Origin = Lower Hinge Pin | Rz 0=Closed, ∓110=Open) ---");
+        Emit(new SubmodelBegin { Name = "avenger_salvo_door_lower" });
+        foreach (var el in BuildLateralSalvoDoor(isUpper: false)) Emit(el, "  ");
         Emit(new SubmodelEnd());
         sb.AppendLine();
 
         // =========================================================================
-        // SUBMODEL 3: HIGH-DETAIL TWIN-BARREL POINT-DEFENSE CASEMATE CANNON (18x)
+        // ARTICULATED 2-AXIS POINT-DEFENSE TURRET SUBMODELS (Base + Yaw Head + Pitch Barrels)
         // =========================================================================
-        sb.AppendLine("# --- Reusable High-Detail Twin-Barrel Point-Defense Casemate Turret (18x) ---");
-        Emit(new SubmodelBegin { Name = "avenger_pd_casemate" });
-        foreach (var el in BuildPointDefenseCasemate())
-            Emit(el, "  ");
+        sb.AppendLine("# --- Point-Defense Fixed Casemate Blister (Mounted Flush to Hull Flank) ---");
+        Emit(new SubmodelBegin { Name = "avenger_pd_base" });
+        foreach (var el in BuildPointDefenseBase()) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Point-Defense Rotating Turret Head (Origin = Vertical Yaw Axle | Aim via ROT 0 yaw 0) ---");
+        Emit(new SubmodelBegin { Name = "avenger_pd_turret_head" });
+        foreach (var el in BuildPointDefenseTurretHead()) Emit(el, "  ");
+        Emit(new SubmodelEnd());
+        sb.AppendLine();
+
+        sb.AppendLine("# --- Point-Defense Elevating Twin Barrels (Origin = Horizontal Trunnion | Aim via ROT pitch yaw 0) ---");
+        Emit(new SubmodelBegin { Name = "avenger_pd_barrels" });
+        foreach (var el in BuildPointDefenseBarrels()) Emit(el, "  ");
         Emit(new SubmodelEnd());
         sb.AppendLine();
 
@@ -154,45 +216,134 @@ public static class AvengerHullTopBuilder
             Emit(el);
         sb.AppendLine();
 
-        sb.AppendLine("# --- 5x High-Detail Dorsal VLS Missile Batteries (Forecastle, Midship & Aft) ---");
-        Vec3[] dorsalVlsCoords =
+        // =========================================================================
+        // 5x ARTICULATED DORSAL VLS MISSILE BATTERIES (Hinged Doors + 40x Launchable Missiles)
+        // =========================================================================
+        sb.AppendLine("# --- 5x Articulated Dorsal VLS Missile Batteries (Hinged Doors + 40x Launchable Missiles) ---");
+        (string Label, Vec3 Pos)[] dorsalVlsBays =
         [
-            new(0.0, 14.32,  24.0), // Forecastle forward VLS (world Z = +33.1)
-            new(0.0, 12.62,   0.0), // Midship forward VLS    (world Z = +9.1)
-            new(0.0, 12.62,  -8.0), // Midship aft VLS        (world Z = +1.1)
-            new(0.0, 14.22, -28.0), // Aft fore-of-bridge VLS (world Z = -18.9)
-            new(0.0, 14.22, -50.2)  // Aft stern VLS          (world Z = -41.1, clears stern transom cleanly!)
+            ("Forecastle VLS",      new(0.0, 14.32,  24.0)), // world Z = +33.1
+            ("Midship Forward VLS", new(0.0, 12.62,   0.0)), // world Z = +9.1
+            ("Midship Aft VLS",     new(0.0, 12.62,  -8.0)), // world Z = +1.1
+            ("Aft Forward VLS",     new(0.0, 14.22, -28.0)), // world Z = -18.9
+            ("Aft Stern VLS",       new(0.0, 14.22, -50.2))  // world Z = -41.1
         ];
-        foreach (var p in dorsalVlsCoords)
-            Emit(new RefElement { Target = "#avenger_dorsal_vls_bay", Layer = "avenger_hull_top", Position = p, RotationDeg = Vec3.Zero });
-        sb.AppendLine();
-
-        sb.AppendLine("# --- 2x High-Detail Lateral Broadside Missile Salvo Bays (Port & Starboard Midship) ---");
-        // Local submodel faces +X outward; rotate 180 deg around Y for -X flank!
-        Emit(new RefElement { Target = "#avenger_lateral_salvo_bay", Layer = "avenger_hull_top", Position = new Vec3( 6.02, 4.2, -6.0), RotationDeg = Vec3.Zero });
-        Emit(new RefElement { Target = "#avenger_lateral_salvo_bay", Layer = "avenger_hull_top", Position = new Vec3(-6.02, 4.2, -6.0), RotationDeg = new Vec3(0, 180, 0) });
-        sb.AppendLine();
-
-        sb.AppendLine("# --- 18x High-Detail Twin-Barrel Point-Defense / Broadside Casemate Cannons (9 Pairs) ---");
-        (double X, double Y, double Z)[] pdPairs =
-        [
-            // 3 Aft wide-hull casemate pairs seated 100% flush behind the -21m flare shoulder!
-            (10.0, 5.2, -43.0),
-            (10.0, 5.2, -33.0),
-            (10.0, 5.2, -23.0),
-            // 4 Forward lower-tier casemate pairs (world Y = -1.5, Z = +16.1, +26.1, +36.1, +46.1)
-            ( 6.0, 4.0,   7.0),
-            ( 6.0, 4.0,  17.0),
-            ( 6.0, 4.0,  27.0),
-            ( 6.0, 4.0,  37.0),
-            // 2 Forecastle upper-tier casemate pairs (world Y = +3.3, Z = +28.1, +38.1)
-            ( 6.0, 8.8,  19.0),
-            ( 6.0, 8.8,  29.0)
-        ];
-        foreach (var (px, py, pz) in pdPairs)
+        for (int bIdx = 0; bIdx < dorsalVlsBays.Length; bIdx++)
         {
-            Emit(new RefElement { Target = "#avenger_pd_casemate", Layer = "avenger_hull_top", Position = new Vec3( px, py, pz), RotationDeg = Vec3.Zero });
-            Emit(new RefElement { Target = "#avenger_pd_casemate", Layer = "avenger_hull_top", Position = new Vec3(-px, py, pz), RotationDeg = new Vec3(0, 180, 0) });
+            var (label, p) = dorsalVlsBays[bIdx];
+            sb.AppendLine($"# Dorsal VLS Bay #{bIdx + 1}: {label}");
+            Emit(new RefElement { Target = "#avenger_dorsal_vls_housing", Layer = "avenger_hull_top", Position = p, RotationDeg = Vec3.Zero });
+            // Hinged blast doors (Rz: 0 = closed flush, -108 / +108 = open!)
+            Emit(new RefElement { Target = "#avenger_vls_door_port",      Layer = "avenger_hull_top", Position = p + new Vec3( 2.20, 0.78, 0.0), RotationDeg = new Vec3(0, 0, -rig.DorsalDoorOpenDeg) });
+            Emit(new RefElement { Target = "#avenger_vls_door_starboard", Layer = "avenger_hull_top", Position = p + new Vec3(-2.20, 0.78, 0.0), RotationDeg = new Vec3(0, 0,  rig.DorsalDoorOpenDeg) });
+
+            // 8 individual launchable missiles staged cleanly inside the 8 vertical silo tubes!
+            int mIdx = 0;
+            for (int row = -1; row <= 1; row += 2)
+            {
+                double mx = row * 1.12;
+                for (int c = 0; c < 4; c++)
+                {
+                    double mz = -1.95 + c * 1.30;
+                    // Optional staggered launch lift for animation verification poses
+                    double lift = (rig.DemoLaunchOffsetMeters > 0.0 && bIdx == 1 && mIdx is 1 or 5)
+                        ? rig.DemoLaunchOffsetMeters * (mIdx == 1 ? 1.0 : 0.55)
+                        : 0.0;
+                    // Stowed at p.Y - 1.13 -> nose tip sits at p.Y + 0.75 (clears closed doors at p.Y + 0.78 while showing glowing warheads when open!)
+                    Emit(new RefElement
+                    {
+                        Target = AvengerMissileBuilder.MissileSubmodelFileName,
+                        Layer = "avenger_hull_top",
+                        Position = p + new Vec3(mx, -1.13 + lift, mz),
+                        RotationDeg = Vec3.Zero
+                    });
+                    mIdx++;
+                }
+            }
+        }
+        sb.AppendLine();
+
+        // =========================================================================
+        // 2x ARTICULATED LATERAL BROADSIDE SALVO BAYS (Hinged Doors + 20x Launchable Missiles)
+        // =========================================================================
+        sb.AppendLine("# --- 2x Articulated Lateral Broadside Salvo Bays (Hinged Doors + 20x Launchable Missiles) ---");
+        foreach (double side in new[] { 1.0, -1.0 })
+        {
+            string sideName = side > 0 ? "Port (+X)" : "Starboard (-X)";
+            Vec3 bayPos = new(side * 6.02, 4.2, -6.0);
+            double bayYaw = side > 0 ? 0.0 : 180.0;
+            sb.AppendLine($"# Lateral Salvo Bay: {sideName}");
+            Emit(new RefElement { Target = "#avenger_lateral_salvo_housing", Layer = "avenger_hull_top", Position = bayPos, RotationDeg = new Vec3(0, bayYaw, 0) });
+            // Hinged upper & lower salvo blast doors (Rz: 0 = flush closed, ±110 = open!)
+            Emit(new RefElement
+            {
+                Target = "#avenger_salvo_door_upper",
+                Layer = "avenger_hull_top",
+                Position = bayPos + new Vec3(side * 1.16, 1.48, 0.0),
+                RotationDeg = new Vec3(0, bayYaw, side * rig.LateralDoorOpenDeg)
+            });
+            Emit(new RefElement
+            {
+                Target = "#avenger_salvo_door_lower",
+                Layer = "avenger_hull_top",
+                Position = bayPos + new Vec3(side * 1.16, -1.48, 0.0),
+                RotationDeg = new Vec3(0, bayYaw, -side * rig.LateralDoorOpenDeg)
+            });
+
+            // 10 individual launchable missiles staged horizontally inside the 10 launch tubes!
+            int smIdx = 0;
+            for (int r = -1; r <= 1; r += 2)
+            {
+                double my = r * 0.72;
+                for (int c = 0; c < 5; c++)
+                {
+                    double mz = -2.9 + c * 1.45;
+                    double launchOut = (rig.DemoLaunchOffsetMeters > 0.0 && side > 0 && smIdx is 2 or 7)
+                        ? rig.DemoLaunchOffsetMeters * (smIdx == 2 ? 0.95 : 0.48)
+                        : 0.0;
+                    // Stowed at bayPos.X - side*0.77 -> nose tip sits at bayPos.X + side*1.11 (clears closed doors while showing warheads brightly when open!)
+                    Emit(new RefElement
+                    {
+                        Target = AvengerMissileBuilder.MissileSubmodelFileName,
+                        Layer = "avenger_hull_top",
+                        Position = bayPos + new Vec3(side * (-0.77 + launchOut), my, mz),
+                        RotationDeg = new Vec3(0, 0, side > 0 ? -90.0 : 90.0)
+                    });
+                    smIdx++;
+                }
+            }
+        }
+        sb.AppendLine();
+
+        // =========================================================================
+        // 18x ARTICULATED 2-AXIS POINT-DEFENSE CASEMATE TURRETS (9 Port + 9 Starboard)
+        // =========================================================================
+        sb.AppendLine("# --- 18x Articulated 2-Axis Point-Defense Casemate Turrets (Yaw + Pitch + Muzzle PTs) ---");
+        (string Name, double X, double Y, double Z)[] pdPairs =
+        [
+            ("Aft 1",         10.0, 5.2, -43.0),
+            ("Aft 2",         10.0, 5.2, -33.0),
+            ("Aft 3",         10.0, 5.2, -23.0),
+            ("Fwd Lower 1",    6.0, 4.0,   7.0),
+            ("Fwd Lower 2",    6.0, 4.0,  17.0),
+            ("Fwd Lower 3",    6.0, 4.0,  27.0),
+            ("Fwd Lower 4",    6.0, 4.0,  37.0),
+            ("Forecastle 1",   6.0, 8.8,  19.0),
+            ("Forecastle 2",   6.0, 8.8,  29.0)
+        ];
+        foreach (var (name, px, py, pz) in pdPairs)
+        {
+            // Port (+X) articulated 2-axis turret
+            sb.AppendLine($"# PD Turret Port {name} (Yaw Ry={rig.PortPdYawDeg:0.#}, Pitch Rx={rig.PdPitchDeg:0.#})");
+            Emit(new RefElement { Target = "#avenger_pd_base",        Layer = "avenger_hull_top", Position = new Vec3(px,        py, pz), RotationDeg = Vec3.Zero });
+            Emit(new RefElement { Target = "#avenger_pd_turret_head", Layer = "avenger_hull_top", Position = new Vec3(px + 1.12, py, pz), RotationDeg = new Vec3(0, rig.PortPdYawDeg, 0) });
+            Emit(new RefElement { Target = "#avenger_pd_barrels",     Layer = "avenger_hull_top", Position = new Vec3(px + 1.12, py, pz), RotationDeg = new Vec3(rig.PdPitchDeg, rig.PortPdYawDeg, 0) });
+
+            // Starboard (-X) articulated 2-axis turret
+            sb.AppendLine($"# PD Turret Starboard {name} (Yaw Ry={rig.StarboardPdYawDeg:0.#}, Pitch Rx={rig.PdPitchDeg:0.#})");
+            Emit(new RefElement { Target = "#avenger_pd_base",        Layer = "avenger_hull_top", Position = new Vec3(-px,        py, pz), RotationDeg = new Vec3(0, 180, 0) });
+            Emit(new RefElement { Target = "#avenger_pd_turret_head", Layer = "avenger_hull_top", Position = new Vec3(-px - 1.12, py, pz), RotationDeg = new Vec3(0, rig.StarboardPdYawDeg, 0) });
+            Emit(new RefElement { Target = "#avenger_pd_barrels",     Layer = "avenger_hull_top", Position = new Vec3(-px - 1.12, py, pz), RotationDeg = new Vec3(rig.PdPitchDeg, rig.StarboardPdYawDeg, 0) });
         }
 
         return (sb.ToString(), totalCount);
@@ -476,83 +627,54 @@ public static class AvengerHullTopBuilder
     }
 
     /// <summary>
-    /// High-resolution 8-cell (2x4) Dorsal VLS Missile Battery with textured blast deck,
-    /// machined silo launch collars, staged warhead missiles, central exhaust plenum louver,
-    /// articulated split armored blast doors, 4 telescoping chrome hydraulic door rams &amp; armed strobes!
+    /// Fixed Dorsal VLS armored coaming housing with blast-scorched deck, 8 hollow open launch collars,
+    /// central exhaust plenum louver, amber strobes, and 6 physical door-hinge pin knuckles.
     /// </summary>
-    private static List<GeometryElement> BuildDorsalVlsBattery()
+    private static List<GeometryElement> BuildDorsalVlsHousing()
     {
         var g = new List<GeometryElement>();
         const string L = "avenger_hull_top";
 
-        // Heavy beveled armored silo coaming housing (4.4W x 0.52H x 6.4L)
-        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0.22, 0), Size = new Vec3(4.45, 0.46, 6.45) });
-        // UV-mapped blast-scorched VLS silo deck top plate (`hull_vls_silo_deck.png`)
+        // Heavy beveled armored silo coaming housing (top deck at Y = +0.52; perimeter rim up to +0.76)
+        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0.25, 0), Size = new Vec3(4.50, 0.50, 6.45) });
+        // UV-mapped blast-scorched VLS silo deck (`hull_vls_silo_deck.png`)
         AddUvQuad(g, "ht_vls_deck", L,
-            new Vec3(-2.18, 0.47, -3.18), new Vec3(-2.18, 0.47, 3.18),
-            new Vec3( 2.18, 0.47,  3.18), new Vec3( 2.18, 0.47, -3.18),
+            new Vec3(-2.20, 0.51, -3.18), new Vec3(-2.20, 0.51, 3.18),
+            new Vec3( 2.20, 0.51,  3.18), new Vec3( 2.20, 0.51, -3.18),
             new Vec2(0, 0), new Vec2(0, 1), new Vec2(1, 1), new Vec2(1, 0));
 
+        // Raised perimeter armored coaming rails (Y = 0.50 -> 0.76) so stowed missiles sit cleanly below closed doors!
+        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0.63,  3.06), Size = new Vec3(4.50, 0.26, 0.34) });
+        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0.63, -3.06), Size = new Vec3(4.50, 0.26, 0.34) });
+        foreach (double side in new[] { -1.0, 1.0 })
+        {
+            g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(side * 2.16, 0.63, 0), Size = new Vec3(0.22, 0.26, 5.95) });
+            // 3 Physical cast-steel hinge knuckles aligned on the door hinge pin axis (X = ±2.20, Y = 0.78)
+            foreach (double hz in new[] { -2.2, 0.0, 2.2 })
+                g.Add(new CylElement { Material = "ht_chrome", Layer = L, Position = new Vec3(side * 2.20, 0.78, hz), Radius = 0.11, Length = 0.46, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
+        }
+
         // Fore & aft beveled armored blast-deflector glacis ramps + amber armed-bay status strobes
-        g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0, 0.26,  3.62), Size = new Vec3(4.35, 0.48, 0.85) });
-        g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0, 0.26, -3.62), Size = new Vec3(4.35, 0.48, 0.85), RotationDeg = new Vec3(0, 180, 0) });
-        foreach (double sz in new[] { -3.15, 3.15 })
+        g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0, 0.36,  3.65), Size = new Vec3(4.40, 0.70, 0.90) });
+        g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0, 0.36, -3.65), Size = new Vec3(4.40, 0.70, 0.90), RotationDeg = new Vec3(0, 180, 0) });
+        foreach (double sz in new[] { -3.12, 3.12 })
             foreach (double sx in new[] { -1.85, 1.85 })
-                g.Add(new BoxElement { Material = "ht_strobe_amber", Layer = L, Position = new Vec3(sx, 0.52, sz), Size = new Vec3(0.28, 0.14, 0.22) });
+                g.Add(new BoxElement { Material = "ht_strobe_amber", Layer = L, Position = new Vec3(sx, 0.79, sz), Size = new Vec3(0.28, 0.10, 0.20) });
 
         // Central longitudinal exhaust gas-management plenum vent grate between missile rows
-        g.Add(new BoxElement { Material = "ht_radiator", Layer = L, Position = new Vec3(0, 0.50, 0), Size = new Vec3(0.62, 0.12, 5.1) });
+        g.Add(new BoxElement { Material = "ht_radiator", Layer = L, Position = new Vec3(0, 0.56, 0), Size = new Vec3(0.58, 0.12, 5.1) });
 
-        // 8 Recessed Machined Vertical Launch Cells (2 rows x 4 columns) with staged cruise missiles!
+        // 8 Open Hollow Machined Launch Silo Collars (missiles are referenced externally via Avenger_Missile_Modernized.tdcad!)
         for (int row = -1; row <= 1; row += 2)
         {
             double mx = row * 1.12;
             for (int c = 0; c < 4; c++)
             {
                 double mz = -1.95 + c * 1.30;
-                // Heavy armored square silo cell bezel + circular machined launch ring
-                g.Add(new BoxElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(mx, 0.50, mz), Size = new Vec3(1.12, 0.14, 1.12) });
-                g.Add(new CylElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(mx, 0.58, mz), Radius = 0.44, Length = 0.24, Segments = 14 });
-                // Staged cruise missile body + copper guidance ring + glowing crimson-orange seeker warhead!
-                g.Add(new CylElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(mx, 0.66, mz), Radius = 0.30, Length = 0.30, Segments = 12 });
-                g.Add(new CylElement { Material = "ht_copper",     Layer = L, Position = new Vec3(mx, 0.82, mz), Radius = 0.28, Length = 0.08, Segments = 12 });
-                g.Add(new CylElement { Material = "ht_warhead_hot",Layer = L, Position = new Vec3(mx, 0.96, mz), Radius = 0.22, Length = 0.24, Segments = 12 });
-                g.Add(new CylElement { Material = "ht_chrome",     Layer = L, Position = new Vec3(mx, 1.10, mz), Radius = 0.10, Length = 0.10, Segments = 10 });
-            }
-        }
-
-        // Articulated Split Armored Blast Doors swung open on port & starboard + 4 telescoping chrome hydraulic rams!
-        foreach (double side in new[] { -1.0, 1.0 })
-        {
-            // Main outer olive armored blast door leaf
-            g.Add(new BoxElement
-            {
-                Material = "ht_deck_olive",
-                Layer = L,
-                Position = new Vec3(side * 2.48, 1.32, 0),
-                Size = new Vec3(0.24, 1.85, 5.75),
-                RotationDeg = new Vec3(0, 0, side * -22)
-            });
-            // Inner dark gunmetal blast-deflector ribbing plate
-            g.Add(new BoxElement
-            {
-                Material = "ht_gunmetal",
-                Layer = L,
-                Position = new Vec3(side * 2.34, 1.28, 0),
-                Size = new Vec3(0.12, 1.55, 5.35),
-                RotationDeg = new Vec3(0, 0, side * -22)
-            });
-            // 3 Heavy cast steel door hinge knuckles along deck edge
-            foreach (double hz in new[] { -2.2, 0.0, 2.2 })
-                g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(side * 2.18, 0.54, hz), Size = new Vec3(0.36, 0.26, 0.44) });
-            // 2 Telescoping chrome/steel hydraulic door-actuator struts
-            foreach (double pz in new[] { -1.45, 1.45 })
-            {
-                Vec3 a = new(side * 1.95, 0.55, pz);
-                Vec3 b = new(side * 2.52, 1.42, pz);
-                Vec3 m = Vec3.Lerp(a, b, 0.55);
-                AddPipeSegment(g, a, m, radius: 0.09, mat: "ht_gunmetal", layer: L);
-                AddPipeSegment(g, m, b, radius: 0.055, mat: "ht_chrome", layer: L);
+                // Hollow circular machined launch tube collar (low profile so crimson warheads pop when doors open!)
+                AddVerticalRingWallAt(g, 14, mx, mz, y0: 0.50, r0: 0.46, y1: 0.59, r1: 0.44, mat: "ht_gunmetal", layer: L, inwardNormals: false);
+                AddVerticalRingWallAt(g, 14, mx, mz, y0: 0.50, r0: 0.36, y1: 0.59, r1: 0.36, mat: "ht_dark_steel", layer: L, inwardNormals: true);
+                AddHorizontalAnnularRingAt(g, 14, mx, mz, y: 0.59, rInner: 0.36, rOuter: 0.45, faceUp: true, mat: "ht_gunmetal", layer: L);
             }
         }
 
@@ -560,10 +682,35 @@ public static class AvengerHullTopBuilder
     }
 
     /// <summary>
-    /// High-resolution 10-cell (2x5) Lateral Broadside Missile Salvo Bay mounted flush on +X hull flank
-    /// (rotated 180 deg around Y for -X flank).
+    /// Hinged Dorsal VLS armored blast door leaf. Origin (0,0,0) lies directly on the hinge pin axis!
+    /// Rz = 0 lies flat &amp; flush closed; Rz = -108 (port) / +108 (starboard) swings wide open.
     /// </summary>
-    private static List<GeometryElement> BuildLateralSalvoBay()
+    private static List<GeometryElement> BuildDorsalVlsDoor(bool isPortPositiveX)
+    {
+        var g = new List<GeometryElement>();
+        const string L = "avenger_hull_top";
+        double dir = isPortPositiveX ? -1.0 : 1.0; // leaf extends inward toward X = 0 when closed!
+
+        // Main outer olive armored blast door leaf (extends from 0 to dir*2.18)
+        g.Add(new BoxElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(dir * 1.09, 0.10, 0), Size = new Vec3(2.16, 0.16, 5.76) });
+        // Inner dark gunmetal blast-deflector ribbing plate
+        g.Add(new BoxElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(dir * 1.09, 0.00, 0), Size = new Vec3(1.96, 0.08, 5.36) });
+        // Heavy outer reinforcing ribs + hazard leading-edge seal trim
+        foreach (double rz in new[] { -2.2, 0.0, 2.2 })
+            g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(dir * 1.05, 0.19, rz), Size = new Vec3(1.95, 0.08, 0.24) });
+        g.Add(new BoxElement { Material = "ht_hazard", Layer = L, Position = new Vec3(dir * 2.11, 0.10, 0), Size = new Vec3(0.14, 0.17, 5.65) });
+        // Twin chrome hydraulic actuator clevis knuckles mounted on inner face
+        foreach (double pz in new[] { -1.45, 1.45 })
+            g.Add(new BoxElement { Material = "ht_chrome", Layer = L, Position = new Vec3(dir * 0.48, -0.06, pz), Size = new Vec3(0.28, 0.12, 0.22) });
+
+        return g;
+    }
+
+    /// <summary>
+    /// Fixed Lateral Broadside Salvo armored sponson housing with 10 hollow open horizontal launch tubes,
+    /// hazard border trim, amber strobes, and upper/lower door hinge pins.
+    /// </summary>
+    private static List<GeometryElement> BuildLateralSalvoHousing()
     {
         var g = new List<GeometryElement>();
         const string L = "avenger_hull_top";
@@ -573,48 +720,30 @@ public static class AvengerHullTopBuilder
         g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0.42, 0,  5.05), Size = new Vec3(3.25, 1.05, 1.55), RotationDeg = new Vec3(0, 0, -90) });
         g.Add(new WedgeElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0.42, 0, -5.05), Size = new Vec3(3.25, 1.05, 1.55), RotationDeg = new Vec3(0, 180, 90) });
 
-        // Recessed dark gunmetal launch matrix well + hazard border trim
-        g.Add(new BoxElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(0.95, 0, 0), Size = new Vec3(0.32, 2.75, 7.8) });
-        g.Add(new BoxElement { Material = "ht_hazard",     Layer = L, Position = new Vec3(0.98, 0,  4.12), Size = new Vec3(0.28, 2.95, 0.34) });
-        g.Add(new BoxElement { Material = "ht_hazard",     Layer = L, Position = new Vec3(0.98, 0, -4.12), Size = new Vec3(0.28, 2.95, 0.34) });
+        // Recessed dark gunmetal launch matrix backing plate + perimeter coaming frame + hazard border trim
+        g.Add(new BoxElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(0.84, 0, 0), Size = new Vec3(0.22, 2.85, 7.8) });
+        g.Add(new BoxElement { Material = "ht_hazard",     Layer = L, Position = new Vec3(1.02, 0,  4.12), Size = new Vec3(0.32, 3.05, 0.34) });
+        g.Add(new BoxElement { Material = "ht_hazard",     Layer = L, Position = new Vec3(1.02, 0, -4.12), Size = new Vec3(0.32, 3.05, 0.34) });
 
-        // 10 Machined Horizontal Missile / Torpedo Launch Tubes (2 rows x 5 cols) with staged warheads!
+        // Upper & lower hinge pin knuckles (X = +1.16, Y = ±1.48) + amber bay-armed status strobes
+        foreach (double vDir in new[] { -1.0, 1.0 })
+        {
+            g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(1.04, vDir * 1.54, 0), Size = new Vec3(0.30, 0.24, 8.2) });
+            foreach (double hz in new[] { -2.8, 0.0, 2.8 })
+                g.Add(new CylElement { Material = "ht_chrome", Layer = L, Position = new Vec3(1.16, vDir * 1.48, hz), Radius = 0.09, Length = 0.44, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
+            foreach (double sz in new[] { -3.75, 3.75 })
+                g.Add(new BoxElement { Material = "ht_strobe_amber", Layer = L, Position = new Vec3(1.12, vDir * 1.56, sz), Size = new Vec3(0.18, 0.16, 0.26) });
+        }
+
+        // 10 Hollow Horizontal Launch Tube Collars (missiles referenced externally via Avenger_Missile_Modernized.tdcad!)
         for (int r = -1; r <= 1; r += 2)
         {
             double my = r * 0.72;
             for (int c = 0; c < 5; c++)
             {
                 double mz = -2.9 + c * 1.45;
-                g.Add(new CylElement { Material = "ht_gunmetal",    Layer = L, Position = new Vec3(1.06, my, mz), Radius = 0.44, Length = 0.38, Segments = 14, RotationDeg = new Vec3(0, 0, 90) });
-                g.Add(new CylElement { Material = "ht_dark_steel",  Layer = L, Position = new Vec3(1.18, my, mz), Radius = 0.30, Length = 0.30, Segments = 12, RotationDeg = new Vec3(0, 0, 90) });
-                g.Add(new CylElement { Material = "ht_copper",      Layer = L, Position = new Vec3(1.32, my, mz), Radius = 0.28, Length = 0.08, Segments = 12, RotationDeg = new Vec3(0, 0, 90) });
-                g.Add(new CylElement { Material = "ht_warhead_hot", Layer = L, Position = new Vec3(1.44, my, mz), Radius = 0.22, Length = 0.22, Segments = 12, RotationDeg = new Vec3(0, 0, 90) });
-            }
-        }
-
-        // Articulated Upper & Lower Armored Salvo Blast Doors + Telescoping Chrome Hydraulic Struts + Amber Strobes!
-        foreach (double vDir in new[] { -1.0, 1.0 })
-        {
-            g.Add(new BoxElement
-            {
-                Material = "ht_deck_olive",
-                Layer = L,
-                Position = new Vec3(1.52, vDir * 1.72, 0),
-                Size = new Vec3(1.35, 0.22, 8.0),
-                RotationDeg = new Vec3(0, 0, vDir * 24)
-            });
-            g.Add(new BoxElement
-            {
-                Material = "ht_gunmetal",
-                Layer = L,
-                Position = new Vec3(1.46, vDir * 1.58, 0),
-                Size = new Vec3(1.10, 0.10, 7.5),
-                RotationDeg = new Vec3(0, 0, vDir * 24)
-            });
-            foreach (double pz in new[] { -2.8, 2.8 })
-            {
-                AddPipeSegment(g, new Vec3(1.00, vDir * 1.32, pz), new Vec3(1.75, vDir * 1.78, pz), radius: 0.075, mat: "ht_chrome", layer: L);
-                g.Add(new BoxElement { Material = "ht_strobe_amber", Layer = L, Position = new Vec3(1.06, vDir * 1.50, pz * 1.35), Size = new Vec3(0.20, 0.18, 0.28) });
+                AddHorizontalXRingWallAt(g, 14, my, mz, x0: 0.85, r0: 0.46, x1: 0.96, r1: 0.44, mat: "ht_gunmetal", layer: L, inwardNormals: false);
+                AddHorizontalXRingWallAt(g, 14, my, mz, x0: 0.85, r0: 0.36, x1: 0.96, r1: 0.36, mat: "ht_dark_steel", layer: L, inwardNormals: true);
             }
         }
 
@@ -622,80 +751,163 @@ public static class AvengerHullTopBuilder
     }
 
     /// <summary>
-    /// High-resolution Twin-Barrel Naval Point-Defense / Broadside Casemate Autocannon Turret.
-    /// Oriented facing +X outward (rotated 180 deg around Y for -X flank).
+    /// Hinged Lateral Salvo armored blast door leaf. Origin (0,0,0) lies directly on the horizontal hinge pin!
+    /// Rz = 0 lies flush closed; Rz = +110 (upper port) / -110 (lower port) swings wide open.
     /// </summary>
-    private static List<GeometryElement> BuildPointDefenseCasemate()
+    private static List<GeometryElement> BuildLateralSalvoDoor(bool isUpper)
+    {
+        var g = new List<GeometryElement>();
+        const string L = "avenger_hull_top";
+        double dirY = isUpper ? -1.0 : 1.0; // extends toward Y = 0 centerline when closed!
+
+        g.Add(new BoxElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0.08, dirY * 0.73, 0), Size = new Vec3(0.16, 1.44, 7.95) });
+        g.Add(new BoxElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(-0.02, dirY * 0.73, 0), Size = new Vec3(0.08, 1.30, 7.55) });
+        foreach (double rz in new[] { -2.8, 0.0, 2.8 })
+            g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0.17, dirY * 0.72, rz), Size = new Vec3(0.08, 1.28, 0.24) });
+        g.Add(new BoxElement { Material = "ht_hazard", Layer = L, Position = new Vec3(0.08, dirY * 1.40, 0), Size = new Vec3(0.17, 0.12, 7.80) });
+
+        return g;
+    }
+
+    /// <summary>
+    /// Fixed Point-Defense armored casemate blister mounted flush to the hull flank.
+    /// Turret azimuth ring axis sits cleanly at local (1.12, 0, 0).
+    /// </summary>
+    private static List<GeometryElement> BuildPointDefenseBase()
     {
         var g = new List<GeometryElement>();
         const string L = "avenger_hull_top";
 
-        // 1. Flush Bolted Armored Casemate Barbette Sponson Blister + Fore/Aft Bevels + Hazard Trim
         g.Add(new BoxElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0.25, 0, 0), Size = new Vec3(1.15, 2.35, 3.45) });
         g.Add(new BoxElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(0.75, 0, 0), Size = new Vec3(0.32, 2.05, 3.05) });
         g.Add(new BoxElement { Material = "ht_hazard",     Layer = L, Position = new Vec3(0.45, -1.20, 0), Size = new Vec3(0.95, 0.10, 3.15) });
+        // Fixed upper & lower armored turret ring collars at local X = 1.12
+        g.Add(new CylElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(1.12,  0.88, 0), Radius = 0.92, Length = 0.22, Segments = 16 });
+        g.Add(new CylElement { Material = "ht_dark_steel", Layer = L, Position = new Vec3(1.12, -0.88, 0), Radius = 0.92, Length = 0.22, Segments = 16 });
 
-        // 2. Rotating 16-Seg Armored Turret Drum + Side Trunnion Cheeks + Rear Ammo-Feed Bustle
-        g.Add(new CylElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(1.12, 0, 0), Radius = 0.88, Length = 1.65, Segments = 16 });
-        g.Add(new CylElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(1.12, 0.86, 0), Radius = 0.78, Length = 0.18, Segments = 16 });
-        g.Add(new BoxElement { Material = "ht_armor_sage", Layer = L, Position = new Vec3(1.25, 0, 0), Size = new Vec3(1.15, 1.38, 1.32) });
-        // Rear armored ammo-drum feed magazine + copper hydraulic power loop
-        g.Add(new BoxElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(0.88, 0.10, -0.82), Size = new Vec3(0.68, 0.92, 0.56) });
+        return g;
+    }
 
-        // 3. Offset Electro-Optical / FLIR Fire-Control Targeting Pod with Glowing Emerald Lens!
-        g.Add(new BoxElement { Material = "ht_gunmetal",    Layer = L, Position = new Vec3(1.42, 0.42, 0.82), Size = new Vec3(0.82, 0.48, 0.46) });
-        g.Add(new CylElement { Material = "ht_weapon_glow", Layer = L, Position = new Vec3(1.86, 0.42, 0.82), Radius = 0.14, Length = 0.12, Segments = 12, RotationDeg = new Vec3(0, 0, 90) });
+    /// <summary>
+    /// Rotating Point-Defense turret head (Origin = vertical azimuth yaw axle, facing +Z!).
+    /// Aim horizontally by setting ROT 0 &lt;yawDeg&gt; 0 (Port broadside = 90, Starboard = -90).
+    /// </summary>
+    private static List<GeometryElement> BuildPointDefenseTurretHead()
+    {
+        var g = new List<GeometryElement>();
+        const string L = "avenger_hull_top";
 
-        // 4. Twin Heavy Shrouded Rapid-Fire PD / Rail-Autocannon Barrels (symmetric perpendicular naval broadside aim!)
-        const double yawDeg = 0.0;
-        double yawRad = yawDeg * System.Math.PI / 180.0;
-        Vec3 dir = new(System.Math.Cos(yawRad), 0, System.Math.Sin(yawRad));
+        // 16-segment rotating armored turret drum + olive top hatch
+        g.Add(new CylElement { Material = "ht_gunmetal",   Layer = L, Position = new Vec3(0, 0, 0), Radius = 0.84, Length = 1.56, Segments = 16 });
+        g.Add(new CylElement { Material = "ht_deck_olive", Layer = L, Position = new Vec3(0, 0.82, 0), Radius = 0.74, Length = 0.16, Segments = 16 });
 
+        // Twin open side trunnion armor cheeks (X = ±0.58) leaving central elevation slot open for barrels!
+        foreach (double side in new[] { -1.0, 1.0 })
+            g.Add(new BoxElement { Material = "ht_armor_sage", Layer = L, Position = new Vec3(side * 0.56, 0, 0.18), Size = new Vec3(0.32, 1.36, 1.18) });
+
+        // Rear armored counterweight / ammo-feed drum bustle (Z = -0.78)
+        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0.08, -0.78), Size = new Vec3(1.10, 0.96, 0.58) });
+        g.Add(new BoxElement { Material = "ht_copper",   Layer = L, Position = new Vec3(0, -0.45, -0.74), Size = new Vec3(0.76, 0.18, 0.34) });
+
+        // Side-mounted Electro-Optical / FLIR Fire-Control Targeting Pod with Glowing Emerald Lens facing +Z!
+        g.Add(new BoxElement { Material = "ht_gunmetal",    Layer = L, Position = new Vec3(-0.82, 0.42, 0.32), Size = new Vec3(0.44, 0.46, 0.82) });
+        g.Add(new CylElement { Material = "ht_weapon_glow", Layer = L, Position = new Vec3(-0.82, 0.42, 0.76), Radius = 0.14, Length = 0.12, Segments = 12, RotationDeg = new Vec3(90, 0, 0) });
+
+        return g;
+    }
+
+    /// <summary>
+    /// Elevating Twin-Barrel Point-Defense weapon pod (Origin = horizontal elevation trunnion axle, facing +Z!).
+    /// Aim cleanly in 2 axes via ROT &lt;pitchDeg&gt; &lt;yawDeg&gt; 0 (negative pitch aims UP, e.g. -35; positive aims DOWN).
+    /// Includes named PT muzzle_upper &amp; PT muzzle_lower anchors for future laser beam VFX!
+    /// </summary>
+    private static List<GeometryElement> BuildPointDefenseBarrels()
+    {
+        var g = new List<GeometryElement>();
+        const string L = "avenger_hull_top";
+
+        // Named laser / muzzle-flash VFX attachment points at barrel tips!
+        g.Add(new PtElement { Name = "pd_muzzle_upper", Position = new Vec3(0,  0.38, 3.28) });
+        g.Add(new PtElement { Name = "pd_muzzle_lower", Position = new Vec3(0, -0.38, 3.28) });
+
+        // Central cast-steel elevation breech block + chrome trunnion axle pins
+        g.Add(new BoxElement { Material = "ht_gunmetal", Layer = L, Position = new Vec3(0, 0, 0.16), Size = new Vec3(0.74, 1.16, 0.84) });
+        g.Add(new CylElement { Material = "ht_chrome",   Layer = L, Position = new Vec3(0, 0, 0.00), Radius = 0.16, Length = 1.48, Segments = 12, RotationDeg = new Vec3(0, 0, 90) });
+
+        // Twin heavy shrouded rapid-fire rail-autocannon barrels pointing along +Z!
         foreach (double dy in new[] { -0.38, 0.38 })
         {
-            Vec3 root = new(1.45, dy, 0.0);
-            // Armored rectangular perforated cooling shroud jacket
-            g.Add(new BoxElement
-            {
-                Material = "ht_gunmetal",
-                Layer = L,
-                Position = root + dir * 0.95,
-                Size = new Vec3(1.85, 0.42, 0.42),
-                RotationDeg = new Vec3(0, -yawDeg, 0)
-            });
-            // Glowing emerald magnetic accelerator rail strip embedded along shroud side
-            g.Add(new BoxElement
-            {
-                Material = "ht_weapon_glow",
-                Layer = L,
-                Position = root + dir * 1.05,
-                Size = new Vec3(1.45, 0.12, 0.46),
-                RotationDeg = new Vec3(0, -yawDeg, 0)
-            });
+            // Armored perforated cooling shroud jacket
+            g.Add(new BoxElement { Material = "ht_gunmetal",    Layer = L, Position = new Vec3(0, dy, 1.18), Size = new Vec3(0.42, 0.40, 1.85) });
+            // Glowing emerald magnetic accelerator rail strips embedded along shroud sides
+            g.Add(new BoxElement { Material = "ht_weapon_glow", Layer = L, Position = new Vec3(0, dy, 1.28), Size = new Vec3(0.46, 0.11, 1.45) });
             // Gleaming chrome heavy reciprocating inner barrel
-            AddPipeSegment(g, root + dir * 1.65, root + dir * 2.95, radius: 0.135, mat: "ht_chrome", layer: L);
-            // Slotted heavy steel muzzle brake + emerald muzzle coil
-            g.Add(new BoxElement
-            {
-                Material = "ht_gunmetal",
-                Layer = L,
-                Position = root + dir * 2.98,
-                Size = new Vec3(0.46, 0.34, 0.34),
-                RotationDeg = new Vec3(0, -yawDeg, 0)
-            });
-            g.Add(new CylElement
-            {
-                Material = "ht_weapon_glow",
-                Layer = L,
-                Position = root + dir * 3.24,
-                Radius = 0.11,
-                Length = 0.16,
-                Segments = 10,
-                RotationDeg = new Vec3(0, -yawDeg, 90)
-            });
+            g.Add(new CylElement { Material = "ht_chrome",      Layer = L, Position = new Vec3(0, dy, 2.38), Radius = 0.135, Length = 1.45, Segments = 12, RotationDeg = new Vec3(90, 0, 0) });
+            // Slotted heavy steel muzzle brake + glowing emerald muzzle coil
+            g.Add(new BoxElement { Material = "ht_gunmetal",    Layer = L, Position = new Vec3(0, dy, 3.00), Size = new Vec3(0.34, 0.34, 0.46) });
+            g.Add(new CylElement { Material = "ht_weapon_glow", Layer = L, Position = new Vec3(0, dy, 3.24), Radius = 0.11, Length = 0.16, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
         }
 
         return g;
+    }
+
+    private static void AddVerticalRingWallAt(
+        List<GeometryElement> g, int segs, double cx, double cz,
+        double y0, double r0, double y1, double r1,
+        string mat, string layer, bool inwardNormals)
+    {
+        for (int i = 0; i < segs; i++)
+        {
+            double a0 = i * 2.0 * System.Math.PI / segs;
+            double a1 = (i + 1) * 2.0 * System.Math.PI / segs;
+            Vec3 p00 = new(cx + System.Math.Cos(a0) * r0, y0, cz + System.Math.Sin(a0) * r0);
+            Vec3 p01 = new(cx + System.Math.Cos(a1) * r0, y0, cz + System.Math.Sin(a1) * r0);
+            Vec3 p11 = new(cx + System.Math.Cos(a1) * r1, y1, cz + System.Math.Sin(a1) * r1);
+            Vec3 p10 = new(cx + System.Math.Cos(a0) * r1, y1, cz + System.Math.Sin(a0) * r1);
+            if (!inwardNormals)
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = p00, P2 = p10, P3 = p11, P4 = p01 });
+            else
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = p00, P2 = p01, P3 = p11, P4 = p10 });
+        }
+    }
+
+    private static void AddHorizontalAnnularRingAt(
+        List<GeometryElement> g, int segs, double cx, double cz, double y,
+        double rInner, double rOuter, bool faceUp, string mat, string layer)
+    {
+        for (int i = 0; i < segs; i++)
+        {
+            double a0 = i * 2.0 * System.Math.PI / segs;
+            double a1 = (i + 1) * 2.0 * System.Math.PI / segs;
+            Vec3 in0 = new(cx + System.Math.Cos(a0) * rInner, y, cz + System.Math.Sin(a0) * rInner);
+            Vec3 in1 = new(cx + System.Math.Cos(a1) * rInner, y, cz + System.Math.Sin(a1) * rInner);
+            Vec3 out1 = new(cx + System.Math.Cos(a1) * rOuter, y, cz + System.Math.Sin(a1) * rOuter);
+            Vec3 out0 = new(cx + System.Math.Cos(a0) * rOuter, y, cz + System.Math.Sin(a0) * rOuter);
+            if (faceUp)
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = out0, P2 = in0, P3 = in1, P4 = out1 });
+            else
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = out0, P2 = out1, P3 = in1, P4 = in0 });
+        }
+    }
+
+    private static void AddHorizontalXRingWallAt(
+        List<GeometryElement> g, int segs, double cy, double cz,
+        double x0, double r0, double x1, double r1,
+        string mat, string layer, bool inwardNormals)
+    {
+        for (int i = 0; i < segs; i++)
+        {
+            double a0 = i * 2.0 * System.Math.PI / segs;
+            double a1 = (i + 1) * 2.0 * System.Math.PI / segs;
+            Vec3 p00 = new(x0, cy + System.Math.Cos(a0) * r0, cz + System.Math.Sin(a0) * r0);
+            Vec3 p01 = new(x0, cy + System.Math.Cos(a1) * r0, cz + System.Math.Sin(a1) * r0);
+            Vec3 p11 = new(x1, cy + System.Math.Cos(a1) * r1, cz + System.Math.Sin(a1) * r1);
+            Vec3 p10 = new(x1, cy + System.Math.Cos(a0) * r1, cz + System.Math.Sin(a0) * r1);
+            if (!inwardNormals)
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = p00, P2 = p01, P3 = p11, P4 = p10 });
+            else
+                g.Add(new QuadElement { Material = mat, Layer = layer, P1 = p00, P2 = p10, P3 = p11, P4 = p01 });
+        }
     }
 
     // === Lofted Geometry & Alignment Helpers ===

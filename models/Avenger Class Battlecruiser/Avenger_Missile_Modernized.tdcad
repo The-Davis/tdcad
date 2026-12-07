@@ -1,0 +1,87 @@
+﻿# ============================================================================
+# EXODUS WARS — AVENGER CLASS BATTLECRUISER: LAUNCHABLE CRUISE MISSILE
+# Reusable Animation-Ready Sub-Model (Avenger_Missile_Modernized.tdcad)
+# Origin (0,0,0) = Booster exhaust rim | Axis = +Y (1.88m total length)
+# Attach thruster trails to PT exhaust_origin; target lock to PT warhead_tip.
+# ============================================================================
+UNIT meters
+
+MAT msl_body_olive COLOR #52634F ROUGH 0.42 METAL 0.65
+MAT msl_gunmetal COLOR #2E333D ROUGH 0.38 METAL 0.85
+MAT msl_chrome COLOR #D6E0EB ROUGH 0.16 METAL 0.95
+MAT msl_copper COLOR #A37047 ROUGH 0.3 METAL 0.88
+MAT msl_hazard COLOR #FAF5EB ROUGH 0.4 TEXTURE "textures/engine_hazard_trim.png" TILE 2 1
+MAT msl_warhead_hot COLOR #FA521A ROUGH 0.24 METAL 0.22 EMISSIVE 1.6
+MAT msl_thruster COLOR #FFA82E ROUGH 0.15 METAL 0.1 EMISSIVE 4
+
+LAYER avenger_missiles
+
+PT exhaust_origin 0 0 0
+PT warhead_tip 0 1.88 0
+
+QUAD msl_gunmetal 0.25 0 0   0.19 0.24 0   0.1755 0.24 0.0727   0.231 0 0.0957 LAYER avenger_missiles
+QUAD msl_gunmetal 0.231 0 0.0957   0.1755 0.24 0.0727   0.1344 0.24 0.1344   0.1768 0 0.1768 LAYER avenger_missiles
+QUAD msl_gunmetal 0.1768 0 0.1768   0.1344 0.24 0.1344   0.0727 0.24 0.1755   0.0957 0 0.231 LAYER avenger_missiles
+QUAD msl_gunmetal 0.0957 0 0.231   0.0727 0.24 0.1755   0 0.24 0.19   0 0 0.25 LAYER avenger_missiles
+QUAD msl_gunmetal 0 0 0.25   0 0.24 0.19   -0.0727 0.24 0.1755   -0.0957 0 0.231 LAYER avenger_missiles
+QUAD msl_gunmetal -0.0957 0 0.231   -0.0727 0.24 0.1755   -0.1344 0.24 0.1344   -0.1768 0 0.1768 LAYER avenger_missiles
+QUAD msl_gunmetal -0.1768 0 0.1768   -0.1344 0.24 0.1344   -0.1755 0.24 0.0727   -0.231 0 0.0957 LAYER avenger_missiles
+QUAD msl_gunmetal -0.231 0 0.0957   -0.1755 0.24 0.0727   -0.19 0.24 0   -0.25 0 0 LAYER avenger_missiles
+QUAD msl_gunmetal -0.25 0 0   -0.19 0.24 0   -0.1755 0.24 -0.0727   -0.231 0 -0.0957 LAYER avenger_missiles
+QUAD msl_gunmetal -0.231 0 -0.0957   -0.1755 0.24 -0.0727   -0.1344 0.24 -0.1344   -0.1768 0 -0.1768 LAYER avenger_missiles
+QUAD msl_gunmetal -0.1768 0 -0.1768   -0.1344 0.24 -0.1344   -0.0727 0.24 -0.1755   -0.0957 0 -0.231 LAYER avenger_missiles
+QUAD msl_gunmetal -0.0957 0 -0.231   -0.0727 0.24 -0.1755   0 0.24 -0.19   0 0 -0.25 LAYER avenger_missiles
+QUAD msl_gunmetal 0 0 -0.25   0 0.24 -0.19   0.0727 0.24 -0.1755   0.0957 0 -0.231 LAYER avenger_missiles
+QUAD msl_gunmetal 0.0957 0 -0.231   0.0727 0.24 -0.1755   0.1344 0.24 -0.1344   0.1768 0 -0.1768 LAYER avenger_missiles
+QUAD msl_gunmetal 0.1768 0 -0.1768   0.1344 0.24 -0.1344   0.1755 0.24 -0.0727   0.231 0 -0.0957 LAYER avenger_missiles
+QUAD msl_gunmetal 0.231 0 -0.0957   0.1755 0.24 -0.0727   0.19 0.24 0   0.25 0 0 LAYER avenger_missiles
+CYL msl_thruster POS 0 0.04 0 RAD 0.16 LEN 0.06 SEG 14 LAYER avenger_missiles
+BOX msl_gunmetal POS 0.1697 0.32 0.1697 SIZE 0.2 0.44 0.045 ROT 0 -45 0 LAYER avenger_missiles
+BOX msl_body_olive POS 0.2263 0.26 0.2263 SIZE 0.05 0.32 0.055 ROT 0 -45 0 LAYER avenger_missiles
+BOX msl_gunmetal POS -0.1697 0.32 0.1697 SIZE 0.2 0.44 0.045 ROT 0 -135 0 LAYER avenger_missiles
+BOX msl_body_olive POS -0.2263 0.26 0.2263 SIZE 0.05 0.32 0.055 ROT 0 -135 0 LAYER avenger_missiles
+BOX msl_gunmetal POS -0.1697 0.32 -0.1697 SIZE 0.2 0.44 0.045 ROT 0 -225 0 LAYER avenger_missiles
+BOX msl_body_olive POS -0.2263 0.26 -0.2263 SIZE 0.05 0.32 0.055 ROT 0 -225 0 LAYER avenger_missiles
+BOX msl_gunmetal POS 0.1697 0.32 -0.1697 SIZE 0.2 0.44 0.045 ROT 0 -315 0 LAYER avenger_missiles
+BOX msl_body_olive POS 0.2263 0.26 -0.2263 SIZE 0.05 0.32 0.055 ROT 0 -315 0 LAYER avenger_missiles
+CYL msl_gunmetal POS 0 0.48 0 RAD 0.22 LEN 0.48 SEG 16 LAYER avenger_missiles
+CYL msl_hazard POS 0 0.79 0 RAD 0.23 LEN 0.14 SEG 16 LAYER avenger_missiles
+CYL msl_body_olive POS 0 1.05 0 RAD 0.23 LEN 0.38 SEG 16 LAYER avenger_missiles
+BOX msl_chrome POS 0.26 1.18 0 SIZE 0.11 0.14 0.035 LAYER avenger_missiles
+BOX msl_chrome POS 0 1.18 0.26 SIZE 0.11 0.14 0.035 ROT 0 -90 0 LAYER avenger_missiles
+BOX msl_chrome POS -0.26 1.18 0 SIZE 0.11 0.14 0.035 ROT 0 -180 0 LAYER avenger_missiles
+BOX msl_chrome POS 0 1.18 -0.26 SIZE 0.11 0.14 0.035 ROT 0 -270 0 LAYER avenger_missiles
+CYL msl_copper POS 0 1.31 0 RAD 0.24 LEN 0.14 SEG 16 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.23 1.38 0   0.14 1.62 0   0.1293 1.62 0.0536   0.2125 1.38 0.088 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.2125 1.38 0.088   0.1293 1.62 0.0536   0.099 1.62 0.099   0.1626 1.38 0.1626 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.1626 1.38 0.1626   0.099 1.62 0.099   0.0536 1.62 0.1293   0.088 1.38 0.2125 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.088 1.38 0.2125   0.0536 1.62 0.1293   0 1.62 0.14   0 1.38 0.23 LAYER avenger_missiles
+QUAD msl_warhead_hot 0 1.38 0.23   0 1.62 0.14   -0.0536 1.62 0.1293   -0.088 1.38 0.2125 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.088 1.38 0.2125   -0.0536 1.62 0.1293   -0.099 1.62 0.099   -0.1626 1.38 0.1626 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.1626 1.38 0.1626   -0.099 1.62 0.099   -0.1293 1.62 0.0536   -0.2125 1.38 0.088 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.2125 1.38 0.088   -0.1293 1.62 0.0536   -0.14 1.62 0   -0.23 1.38 0 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.23 1.38 0   -0.14 1.62 0   -0.1293 1.62 -0.0536   -0.2125 1.38 -0.088 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.2125 1.38 -0.088   -0.1293 1.62 -0.0536   -0.099 1.62 -0.099   -0.1626 1.38 -0.1626 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.1626 1.38 -0.1626   -0.099 1.62 -0.099   -0.0536 1.62 -0.1293   -0.088 1.38 -0.2125 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.088 1.38 -0.2125   -0.0536 1.62 -0.1293   0 1.62 -0.14   0 1.38 -0.23 LAYER avenger_missiles
+QUAD msl_warhead_hot 0 1.38 -0.23   0 1.62 -0.14   0.0536 1.62 -0.1293   0.088 1.38 -0.2125 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.088 1.38 -0.2125   0.0536 1.62 -0.1293   0.099 1.62 -0.099   0.1626 1.38 -0.1626 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.1626 1.38 -0.1626   0.099 1.62 -0.099   0.1293 1.62 -0.0536   0.2125 1.38 -0.088 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.2125 1.38 -0.088   0.1293 1.62 -0.0536   0.14 1.62 0   0.23 1.38 0 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.14 1.62 0   0.05 1.76 0   0.0462 1.76 0.0191   0.1293 1.62 0.0536 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.1293 1.62 0.0536   0.0462 1.76 0.0191   0.0354 1.76 0.0354   0.099 1.62 0.099 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.099 1.62 0.099   0.0354 1.76 0.0354   0.0191 1.76 0.0462   0.0536 1.62 0.1293 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.0536 1.62 0.1293   0.0191 1.76 0.0462   0 1.76 0.05   0 1.62 0.14 LAYER avenger_missiles
+QUAD msl_warhead_hot 0 1.62 0.14   0 1.76 0.05   -0.0191 1.76 0.0462   -0.0536 1.62 0.1293 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.0536 1.62 0.1293   -0.0191 1.76 0.0462   -0.0354 1.76 0.0354   -0.099 1.62 0.099 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.099 1.62 0.099   -0.0354 1.76 0.0354   -0.0462 1.76 0.0191   -0.1293 1.62 0.0536 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.1293 1.62 0.0536   -0.0462 1.76 0.0191   -0.05 1.76 0   -0.14 1.62 0 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.14 1.62 0   -0.05 1.76 0   -0.0462 1.76 -0.0191   -0.1293 1.62 -0.0536 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.1293 1.62 -0.0536   -0.0462 1.76 -0.0191   -0.0354 1.76 -0.0354   -0.099 1.62 -0.099 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.099 1.62 -0.099   -0.0354 1.76 -0.0354   -0.0191 1.76 -0.0462   -0.0536 1.62 -0.1293 LAYER avenger_missiles
+QUAD msl_warhead_hot -0.0536 1.62 -0.1293   -0.0191 1.76 -0.0462   0 1.76 -0.05   0 1.62 -0.14 LAYER avenger_missiles
+QUAD msl_warhead_hot 0 1.62 -0.14   0 1.76 -0.05   0.0191 1.76 -0.0462   0.0536 1.62 -0.1293 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.0536 1.62 -0.1293   0.0191 1.76 -0.0462   0.0354 1.76 -0.0354   0.099 1.62 -0.099 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.099 1.62 -0.099   0.0354 1.76 -0.0354   0.0462 1.76 -0.0191   0.1293 1.62 -0.0536 LAYER avenger_missiles
+QUAD msl_warhead_hot 0.1293 1.62 -0.0536   0.0462 1.76 -0.0191   0.05 1.76 0   0.14 1.62 0 LAYER avenger_missiles
+CYL msl_chrome POS 0 1.82 0 RAD 0.035 LEN 0.14 SEG 10 LAYER avenger_missiles
