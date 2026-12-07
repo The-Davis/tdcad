@@ -12,6 +12,20 @@
                              MouseMove="GlControl_OnMouseMove"
                              MouseWheel="GlControl_OnMouseWheel"/>
 
+            <Border x:Name="FallbackGlHost"
+                    Visibility="Collapsed"
+                    Background="#14181F"
+                    MouseDown="GlControl_OnMouseDown"
+                    MouseUp="GlControl_OnMouseUp"
+                    MouseMove="GlControl_OnMouseMove"
+                    MouseWheel="GlControl_OnMouseWheel"
+                    SizeChanged="FallbackGlImage_OnSizeChanged">
+                <Image x:Name="FallbackGlImage"
+                       Stretch="Fill"
+                       SnapsToDevicePixels="True"
+                       IsHitTestVisible="False"/>
+            </Border>
+
             <!-- Floating top HUD bar -->
             <Border VerticalAlignment="Top" HorizontalAlignment="Stretch"
                     Background="#B8121720" Padding="4,3" BorderBrush="#4038BDF8" BorderThickness="0,0,0,1">
