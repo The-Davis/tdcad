@@ -1,4 +1,4 @@
-﻿<Window x:Class="Tdcad.App.MainWindow"
+<Window x:Class="Tdcad.App.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:avalon="http://icsharpcode.net/sharpdevelop/avalonedit"
@@ -22,7 +22,8 @@
                 <MenuItem Header="Save _As..." Click="SaveAsFile_Click"/>
                 <Separator/>
                 <MenuItem Header="Export _POV-Ray Scene (.pov)..." Click="ExportPovRay_Click"/>
-                <MenuItem Header="Export _glTF 2.0 / Blender (.glb)..." Click="ExportGlb_Click"/>
+                <MenuItem Header="Export _Blender Scene (.blend)..." Click="ExportBlender_Click"/>
+                <MenuItem Header="Export _glTF 2.0 (.glb)..." Click="ExportGlb_Click"/>
                 <MenuItem Header="Export Wavefront _OBJ (.obj)..." Click="ExportObj_Click"/>
                 <MenuItem Header="Render Cool _HD Snapshot (.png)..." Click="RenderSnapshot_Click"/>
                 <Separator/>

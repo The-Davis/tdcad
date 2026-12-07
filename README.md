@@ -26,7 +26,7 @@ Built with **C# (.NET 10) + WPF (Windows 11 Fluent) + OpenTK (OpenGL 3.3 Core) +
    - Reusable inline sub-models and external `parts/*.tdcad` kitbash library.
 6. **Rendering & Export**
    - **Built-in "Cool Render Mode"** per viewport (PBR metallic/roughness, Space Studio / Hangar Bay / Blueprint / Clay Model styles) + up to **4K PNG Snapshot** export (with optional transparent background).
-   - Native **POV-Ray (`.pov`)**, self-contained **glTF 2.0 Binary (`.glb`)** (Blender, Unreal, Windows 3D Viewer), and Wavefront **OBJ/MTL** exporters.
+   - Native **Blender (`.blend`)** (Collections per layer, Principled BSDF PBR materials with packed textures & HDR emissive, `PT` anchor empties, `LINE` curves, active camera & 3-point studio lighting; works seamlessly with host Linux Blender under Wine or native Windows Blender), **POV-Ray (`.pov`)**, self-contained **glTF 2.0 Binary (`.glb`)**, and Wavefront **OBJ/MTL** exporters.
 
 ---
 

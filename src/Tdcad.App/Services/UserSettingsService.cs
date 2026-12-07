@@ -16,6 +16,8 @@ public sealed class UserSettings
     public string LastDesignMode { get; set; } = "Starships";
     public bool ShowReferenceOverlay { get; set; } = false;
     public bool LiveSymmetryX { get; set; } = false;
+    public string? BlenderExecutablePath { get; set; }
+    public string LastBlenderRenderEngine { get; set; } = "Cycles";
 }
 
 /// <summary>

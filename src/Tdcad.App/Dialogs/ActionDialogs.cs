@@ -5,6 +5,7 @@ using System.Windows.Controls;
 using Microsoft.Win32;
 using Tdcad.App.Rendering;
 using Tdcad.Core.Document;
+using Tdcad.Core.Export;
 using Tdcad.Core.Math;
 using Tdcad.Core.Scene;
 
@@ -254,6 +255,148 @@ public static class ActionDialogs
             };
             var st = styleCombo.SelectedItem is CoolRenderStyle cs ? cs : currentStyle;
             return (w, h, st, transpCb.IsChecked == true);
+        }
+        return null;
+    }
+
+    public static BlenderExportOptions? ShowBlenderExportDialog(
+        Window owner,
+        string? savedBlenderPath,
+        string? savedRenderEngine)
+    {
+        var win = CreateBaseDialog(owner, "Export Blender Scene (.blend)", 480, 420);
+        var grid = new Grid { Margin = new Thickness(14) };
+        for (int i = 0; i < 11; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(140) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var initialEngine = Enum.TryParse<BlenderRenderEngine>(savedRenderEngine, true, out var parsedEngine)
+            ? parsedEngine
+            : BlenderRenderEngine.Cycles;
+
+        var engineCombo = new ComboBox
+        {
+            ItemsSource = new[] { "Cycles (Path Traced)", "EEVEE (Real-Time)" },
+            SelectedIndex = initialEngine == BlenderRenderEngine.Eevee ? 1 : 0,
+            Margin = new Thickness(0, 4, 0, 4)
+        };
+        AddRowControl(grid, 0, "Render Engine:", engineCombo);
+
+        var splitLayerCb = new CheckBox
+        {
+            Content = "Organize TDCAD Layers into Blender Collections",
+            IsChecked = true,
+            Margin = new Thickness(0, 8, 0, 2)
+        };
+        Grid.SetRow(splitLayerCb, 1); Grid.SetColumn(splitLayerCb, 0); Grid.SetColumnSpan(splitLayerCb, 2);
+        grid.Children.Add(splitLayerCb);
+
+        var studioCb = new CheckBox
+        {
+            Content = "Include Active Camera, 3-Point Studio Lighting & Space World",
+            IsChecked = true,
+            Margin = new Thickness(0, 3, 0, 2)
+        };
+        Grid.SetRow(studioCb, 2); Grid.SetColumn(studioCb, 0); Grid.SetColumnSpan(studioCb, 2);
+        grid.Children.Add(studioCb);
+
+        var anchorsCb = new CheckBox
+        {
+            Content = "Include Anchor Points (PT Empties) & Explicit Lines (3D Curves)",
+            IsChecked = true,
+            Margin = new Thickness(0, 3, 0, 2)
+        };
+        Grid.SetRow(anchorsCb, 3); Grid.SetColumn(anchorsCb, 0); Grid.SetColumnSpan(anchorsCb, 2);
+        grid.Children.Add(anchorsCb);
+
+        var packTexCb = new CheckBox
+        {
+            Content = "Pack Textures into .blend File (Self-Contained)",
+            IsChecked = true,
+            Margin = new Thickness(0, 3, 0, 2)
+        };
+        Grid.SetRow(packTexCb, 4); Grid.SetColumn(packTexCb, 0); Grid.SetColumnSpan(packTexCb, 2);
+        grid.Children.Add(packTexCb);
+
+        var openCb = new CheckBox
+        {
+            Content = "Open Exported Scene in Blender After Export",
+            IsChecked = false,
+            Margin = new Thickness(0, 3, 0, 8)
+        };
+        Grid.SetRow(openCb, 5); Grid.SetColumn(openCb, 0); Grid.SetColumnSpan(openCb, 2);
+        grid.Children.Add(openCb);
+
+        string? detected = BlenderExporter.DetectBlenderExecutable(savedBlenderPath);
+
+        var exePanel = new DockPanel { Margin = new Thickness(0, 4, 0, 4) };
+        var browseBtn = new Button { Content = "Browse...", Padding = new Thickness(8, 2, 8, 2), Margin = new Thickness(6, 0, 0, 0) };
+        DockPanel.SetDock(browseBtn, Dock.Right);
+        var exeBox = new TextBox { Text = detected ?? savedBlenderPath ?? "" };
+        exePanel.Children.Add(browseBtn);
+        exePanel.Children.Add(exeBox);
+        AddRowControl(grid, 6, "Blender Binary:", exePanel);
+
+        var statusNote = new TextBlock
+        {
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 6, 0, 4)
+        };
+        Grid.SetRow(statusNote, 7); Grid.SetColumn(statusNote, 0); Grid.SetColumnSpan(statusNote, 2);
+        grid.Children.Add(statusNote);
+
+        void UpdateBlenderStatus()
+        {
+            string? resolved = BlenderExporter.DetectBlenderExecutable(exeBox.Text);
+            if (!string.IsNullOrWhiteSpace(resolved))
+            {
+                bool wineHost = BlenderExporter.IsWineNativeUnixBlender(resolved);
+                statusNote.Text = wineHost
+                    ? $"✓ Detected host Linux Blender: {resolved} (will invoke directly from Wine)"
+                    : $"✓ Detected Blender: {resolved}";
+                statusNote.Foreground = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0x4A, 0xDE, 0x80));
+            }
+            else
+            {
+                statusNote.Text = "⚠ Blender executable not found. Select the Blender binary above to write .blend files, or save as a standalone .py script in the next dialog.";
+                statusNote.Foreground = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(0xFB, 0xBF, 0x24));
+            }
+        }
+
+        UpdateBlenderStatus();
+        exeBox.TextChanged += (_, _) => UpdateBlenderStatus();
+
+        browseBtn.Click += (_, _) =>
+        {
+            var ofd = new OpenFileDialog
+            {
+                Title = "Locate Blender Executable",
+                Filter = "Blender Executable (blender;blender.exe)|blender;blender.exe|All Files (*.*)|*.*"
+            };
+            if (ofd.ShowDialog(win) == true)
+            {
+                string picked = ofd.FileName;
+                if (BlenderExporter.IsWineNativeUnixBlender(picked))
+                    picked = BlenderExporter.TryConvertWindowsPathToUnix(picked);
+                exeBox.Text = picked;
+            }
+        };
+
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            return new BlenderExportOptions
+            {
+                RenderEngine = engineCombo.SelectedIndex == 1 ? BlenderRenderEngine.Eevee : BlenderRenderEngine.Cycles,
+                SplitObjectsByLayer = splitLayerCb.IsChecked == true,
+                IncludeCameraAndLighting = studioCb.IsChecked == true,
+                IncludeAnchorsAndLines = anchorsCb.IsChecked == true,
+                PackTextures = packTexCb.IsChecked == true,
+                OpenInBlenderAfterExport = openCb.IsChecked == true,
+                BlenderExecutablePath = string.IsNullOrWhiteSpace(exeBox.Text) ? null : exeBox.Text.Trim()
+            };
         }
         return null;
     }

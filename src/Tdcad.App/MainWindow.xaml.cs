@@ -1,4 +1,4 @@
-﻿using System.Globalization;
+using System.Globalization;
 using System.IO;
 using System.Windows;
 using System.Windows.Controls;
@@ -51,6 +51,7 @@ public partial class MainWindow : Window
     private bool _suppressEditorSync;
     private bool _suppressStepSync;
     private bool _isDirty;
+    private bool _isExportingBlender;
 
     public MainWindow()
     {
@@ -172,6 +173,15 @@ public partial class MainWindow : Window
                 return;
             }
 
+            int blendIdx = Array.FindIndex(cmdArgs, a => a.Equals("--export-blend", StringComparison.OrdinalIgnoreCase));
+            if (blendIdx >= 0 && blendIdx + 2 < cmdArgs.Length)
+            {
+                string inFile = cmdArgs[blendIdx + 1];
+                string outBlend = cmdArgs[blendIdx + 2];
+                RunCliBlenderExportAsync(inFile, outBlend);
+                return;
+            }
+
             if (!string.IsNullOrWhiteSpace(_settings.LastFilePath) && File.Exists(_settings.LastFilePath))
             {
                 LoadDocumentFromFile(_settings.LastFilePath, frameAll: true);
@@ -185,6 +195,38 @@ public partial class MainWindow : Window
         catch
         {
             SetEditorText(SampleAssets.FrigateSampleTdcad, null, resetUndo: true, frameAll: true);
+        }
+    }
+
+    private async void RunCliBlenderExportAsync(string inFile, string outBlend)
+    {
+        try
+        {
+            LoadDocumentFromFile(inFile, frameAll: true);
+            string? baseDir = !string.IsNullOrWhiteSpace(_document.FilePath)
+                ? System.IO.Path.GetDirectoryName(_document.FilePath)
+                : null;
+            var opts = new BlenderExportOptions
+            {
+                ModelName = System.IO.Path.GetFileNameWithoutExtension(inFile),
+                BlenderExecutablePath = _settings.BlenderExecutablePath
+            };
+            var result = await BlenderExporter.ExportBlendAsync(
+                _scene,
+                outBlend,
+                _activeViewport.Camera.ToExportInfo(),
+                baseDir,
+                opts);
+
+            if (!result.Success)
+                Console.Error.WriteLine($"Blender export failed: {result.ErrorMessage}\n{result.LogOutput}");
+
+            Application.Current.Shutdown(result.Success ? 0 : 1);
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"Blender CLI export error: {ex}");
+            Application.Current.Shutdown(1);
         }
     }
 
@@ -896,6 +938,116 @@ public partial class MainWindow : Window
             File.WriteAllText(sfd.FileName, pov);
             StatusText.Text = $"Exported POV-Ray scene to {sfd.FileName}";
         }
+    }
+
+    private async void ExportBlender_Click(object s, RoutedEventArgs e)
+    {
+        if (_isExportingBlender)
+        {
+            StatusText.Text = "A Blender export is already in progress...";
+            return;
+        }
+
+        var opts = ActionDialogs.ShowBlenderExportDialog(
+            this,
+            _settings.BlenderExecutablePath,
+            _settings.LastBlenderRenderEngine);
+        if (opts is null) return;
+
+        _settings.BlenderExecutablePath = opts.BlenderExecutablePath;
+        _settings.LastBlenderRenderEngine = opts.RenderEngine.ToString();
+        UserSettingsService.Save(_settings);
+
+        string defaultStem = !string.IsNullOrWhiteSpace(_document.FilePath)
+            ? System.IO.Path.GetFileNameWithoutExtension(_document.FilePath)
+            : "model";
+        if (string.IsNullOrWhiteSpace(defaultStem))
+            defaultStem = "model";
+        opts.ModelName = defaultStem;
+
+        string? detectedBlender = BlenderExporter.DetectBlenderExecutable(opts.BlenderExecutablePath);
+        bool preferPythonFallback = string.IsNullOrWhiteSpace(detectedBlender);
+
+        var sfd = new SaveFileDialog
+        {
+            Title = "Export Blender Scene",
+            Filter = "Blender Scene (*.blend)|*.blend|Blender Python Script (*.py)|*.py",
+            FilterIndex = preferPythonFallback ? 2 : 1,
+            DefaultExt = preferPythonFallback ? ".py" : ".blend",
+            FileName = preferPythonFallback ? $"{defaultStem}.py" : $"{defaultStem}.blend"
+        };
+        if (GetPreferredDialogDirectory() is string initDir)
+            sfd.InitialDirectory = initDir;
+
+        if (sfd.ShowDialog(this) != true) return;
+
+        string? baseDir = !string.IsNullOrWhiteSpace(_document.FilePath)
+            ? System.IO.Path.GetDirectoryName(_document.FilePath)
+            : null;
+        var camInfo = _activeViewport.Camera.ToExportInfo();
+
+        if (System.IO.Path.GetExtension(sfd.FileName).Equals(".py", StringComparison.OrdinalIgnoreCase))
+        {
+            try
+            {
+                string py = BlenderExporter.ExportPythonScript(_scene, camInfo, baseDir, opts);
+                File.WriteAllText(sfd.FileName, py);
+                StatusText.Text = $"Exported standalone Blender Python script ({py.Length / 1024.0:0.#} KB) to {sfd.FileName}";
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(this, $"Blender script export failed: {ex.Message}", "Export Blender Scene", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+            return;
+        }
+
+        _isExportingBlender = true;
+        var prevCursor = Mouse.OverrideCursor;
+        Mouse.OverrideCursor = Cursors.Wait;
+        StatusText.Text = "Exporting native Blender scene (.blend) via Blender CLI...";
+
+        try
+        {
+            var sceneSnapshot = _scene;
+            var result = await Task.Run(() => BlenderExporter.ExportBlendAsync(
+                sceneSnapshot,
+                sfd.FileName,
+                camInfo,
+                baseDir,
+                opts));
+
+            if (result.Success)
+            {
+                double kb = File.Exists(result.OutputPath) ? new FileInfo(result.OutputPath).Length / 1024.0 : 0.0;
+                string verTag = !string.IsNullOrWhiteSpace(result.BlenderVersion) ? $" [Blender {result.BlenderVersion}]" : "";
+                string texTag = result.PackedTextureCount > 0 ? $", {result.PackedTextureCount} packed tex" : "";
+                StatusText.Text = $"Exported Blender scene ({kb:0.#} KB){verTag}: {result.MeshObjectCount} mesh(es), {result.PolygonCount:N0} tris, {result.MaterialCount} mat(s){texTag} → {result.OutputPath}";
+            }
+            else
+            {
+                StatusText.Text = $"Blender export failed: {result.ErrorMessage}";
+                string detail = string.IsNullOrWhiteSpace(result.LogOutput)
+                    ? result.ErrorMessage ?? "Unknown error."
+                    : $"{result.ErrorMessage}\n\nBlender Log:\n{TrimLog(result.LogOutput, 1200)}";
+                MessageBox.Show(this, detail, "Export Blender Scene", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+        catch (Exception ex)
+        {
+            StatusText.Text = $"Blender export failed: {ex.Message}";
+            MessageBox.Show(this, $"Blender export failed: {ex.Message}", "Export Blender Scene", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+        finally
+        {
+            Mouse.OverrideCursor = prevCursor;
+            _isExportingBlender = false;
+        }
+    }
+
+    private static string TrimLog(string log, int maxChars)
+    {
+        if (log.Length <= maxChars) return log;
+        return "...\n" + log[^maxChars..];
     }
 
     private void ExportGlb_Click(object s, RoutedEventArgs e)
