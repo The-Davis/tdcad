@@ -31,6 +31,8 @@ var opts = new LDrawImportOptions
     ModernizeSciFiMaterials = !HasFlag("--raw-materials"),
     IncludeEdgeLines = HasFlag("--edge-lines"),
     PreserveSubmodelBlocks = HasFlag("--submodels"),
+    PreserveExternalSubmodelRefs = HasFlag("--preserve-refs"),
+    CenterModelOnOrigin = !HasFlag("--preserve-refs") && !HasFlag("--no-center"),
     KeepLayerPerSubmodel = true
 };
 
@@ -93,6 +95,28 @@ switch (command)
         Console.WriteLine($"  Bounds (m): {rep.BoundsMeters.Size.X:0.00} W x {rep.BoundsMeters.Size.Y:0.00} H x {rep.BoundsMeters.Size.Z:0.00} L");
         if (rep.MissingParts.Count > 0)
             Console.WriteLine($"  Missing Parts ({rep.MissingParts.Count}): {string.Join(", ", rep.MissingParts)}");
+        return 0;
+    }
+
+    case "folder":
+    {
+        string? inDir = GetArg("--in");
+        if (string.IsNullOrWhiteSpace(inDir) || !Directory.Exists(inDir))
+        {
+            Console.Error.WriteLine("Missing or invalid --in <directory>");
+            return 2;
+        }
+        string outDir = GetArg("--out", inDir)!;
+        var rep = LDrawConverter.ConvertModelDirectoryPreservingRefs(inDir, outDir, opts);
+        Console.WriteLine($"Converted {rep.FilesConverted} .ldr files -> {outDir} (Preserved {rep.TotalSubmodelRefsEmitted} external sub-model REF links)");
+        foreach (string f in rep.OutputFiles)
+            Console.WriteLine("  " + Path.GetFileName(f));
+        if (rep.FailedCount > 0)
+        {
+            Console.WriteLine($"Failed: {rep.FailedCount}");
+            foreach (string e in rep.Errors) Console.WriteLine("  " + e);
+            return 1;
+        }
         return 0;
     }
 
@@ -194,7 +218,8 @@ static void PrintHelp()
 
         Usage:
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
-          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--preserve-refs] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- folder --in <dir> [--out <dir>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]

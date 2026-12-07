@@ -616,6 +616,38 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void LDrawConverter_PreservesExternalSubmodelRefsForKirovClassDestroyer()
+    {
+        string? repoRoot = FindWorkspaceRoot();
+        if (repoRoot is null) return;
+        string kirovDir = Path.Combine(repoRoot, "Models", "Kirov Class Destroyer");
+        string kirovRoot = Path.Combine(kirovDir, "Kirov.tdcad");
+        if (!File.Exists(kirovRoot)) return;
+
+        var doc = TdcadParser.Parse(File.ReadAllText(kirovRoot), kirovRoot);
+        Assert.Empty(doc.Diagnostics);
+
+        // Root Kirov.tdcad preserves its two top-level sub-model REFs instead of inlining geometry
+        var rootRefs = doc.Lines.Select(l => l.Element).OfType<RefElement>().ToList();
+        Assert.Equal(2, rootRefs.Count);
+        Assert.Contains(rootRefs, r => r.Target == "Kirov_rear.tdcad");
+        Assert.Contains(rootRefs, r => r.Target == "Kirov_forehull.tdcad");
+
+        // Nested Kirov_rear.tdcad preserves its 7 angled/flipped sub-model REFs
+        string rearPath = Path.Combine(kirovDir, "Kirov_rear.tdcad");
+        var rearDoc = TdcadParser.Parse(File.ReadAllText(rearPath), rearPath);
+        Assert.Empty(rearDoc.Diagnostics);
+        Assert.Equal(7, rearDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count());
+
+        // Full recursive SceneBuilder resolution produces the exact 37.40 W x 25.60 H x 98.00 L Kirov bounds!
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.TotalBounds.IsValid);
+        Assert.InRange(scene.TotalBounds.Size.X, 37.3, 37.5);
+        Assert.InRange(scene.TotalBounds.Size.Y, 25.5, 25.7);
+        Assert.InRange(scene.TotalBounds.Size.Z, 97.9, 98.1);
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
