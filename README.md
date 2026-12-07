@@ -67,3 +67,17 @@ dotnet run --project src/Tdcad.App/Tdcad.App.csproj
 ```
 
 On first launch, TDCAD creates and opens `samples/frigate_bow.tdcad` along with sample textures (`samples/textures/`) and reusable external parts (`samples/parts/`).
+
+### Building & Running on Linux (via Wine)
+
+Requires **.NET 10 SDK**, **Wine**, and **winetricks** (e.g. `paru -S wine winetricks` on Arch Linux):
+
+```bash
+dotnet test
+./run-wine.sh            # Initializes .wine/, publishes self-contained win-x64, and launches via Wine
+./run-wine.sh --no-build # Re-launch without rebuilding
+./run-wine.sh --debug    # Build & run Debug configuration
+```
+
+When `WGL_NV_DX_interop` is unavailable (such as under Wine), viewports automatically fall back to an offscreen OpenGL 3.3 Core FBO renderer (`OffscreenGlHost`) backed by a WPF `WriteableBitmap`. Set `TDCAD_GL_FALLBACK=1` to force this path manually.
+

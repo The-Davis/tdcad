@@ -33,6 +33,11 @@ public partial class ViewportControl : UserControl
     private bool _isOrbiting;
     private Point _lastMouse;
     private bool _glStarted;
+    private bool _useFallbackGl;
+    private bool _fallbackRenderQueued;
+    private OffscreenGlTarget? _fallbackTarget;
+
+    private FrameworkElement ActiveSurface => _useFallbackGl ? FallbackGlHost : GlControl;
 
     private sealed record PendingSnapshot(string Path, int Width, int Height, CoolRenderStyle Style, bool TransparentBg, bool ForceCoolRender, Action<string>? OnDone);
     private PendingSnapshot? _pendingSnapshot;
@@ -77,25 +82,98 @@ public partial class ViewportControl : UserControl
     {
         if (_glStarted) return;
         _glStarted = true;
-        var settings = new GLWpfControlSettings
+
+        bool forceFallback = string.Equals(
+            Environment.GetEnvironmentVariable("TDCAD_GL_FALLBACK"),
+            "1",
+            StringComparison.OrdinalIgnoreCase);
+
+        if (!forceFallback)
         {
-            MajorVersion = 3,
-            MinorVersion = 3,
-            Profile = OpenTK.Windowing.Common.ContextProfile.Core,
-            RenderContinuously = false
-        };
-        GlControl.Start(settings);
+            try
+            {
+                var settings = new GLWpfControlSettings
+                {
+                    MajorVersion = 3,
+                    MinorVersion = 3,
+                    Profile = OpenTK.Windowing.Common.ContextProfile.Core,
+                    RenderContinuously = false
+                };
+                GlControl.Start(settings);
+            }
+            catch (PlatformNotSupportedException)
+            {
+                EnableFallbackGl();
+            }
+        }
+        else
+        {
+            EnableFallbackGl();
+        }
+
         SyncHudFromCamera();
         RequestRedraw();
     }
 
-    public void RequestRedraw()
+    private void EnableFallbackGl()
     {
-        if (_glStarted)
-            GlControl.InvalidateVisual();
+        _useFallbackGl = true;
+        _fallbackTarget = new OffscreenGlTarget();
+        GlControl.Visibility = Visibility.Collapsed;
+        FallbackGlHost.Visibility = Visibility.Visible;
     }
 
-    public void DisposeRenderer() => _renderer.Dispose();
+    public void RequestRedraw()
+    {
+        if (!_glStarted) return;
+
+        if (_useFallbackGl)
+        {
+            if (_fallbackRenderQueued) return;
+            _fallbackRenderQueued = true;
+            Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Render, RenderFallbackFrame);
+        }
+        else
+        {
+            GlControl.InvalidateVisual();
+        }
+    }
+
+    private void FallbackGlImage_OnSizeChanged(object sender, SizeChangedEventArgs e)
+    {
+        if (_useFallbackGl)
+            RequestRedraw();
+    }
+
+    private void RenderFallbackFrame()
+    {
+        _fallbackRenderQueued = false;
+        if (!_useFallbackGl || _fallbackTarget is null || !IsLoaded) return;
+
+        var dpi = VisualTreeHelper.GetDpi(this);
+        int w = (int)System.Math.Round(FallbackGlHost.ActualWidth * dpi.DpiScaleX);
+        int h = (int)System.Math.Round(FallbackGlHost.ActualHeight * dpi.DpiScaleY);
+        if (w <= 0 || h <= 0) return;
+
+        var bmp = _fallbackTarget.Render(w, h, RenderSceneIntoCurrentContext);
+        if (bmp is not null && !ReferenceEquals(FallbackGlImage.Source, bmp))
+            FallbackGlImage.Source = bmp;
+    }
+
+    public void DisposeRenderer()
+    {
+        if (_useFallbackGl)
+        {
+            try { OffscreenGlContext.EnsureCurrent(); } catch { }
+            _renderer.Dispose();
+            _fallbackTarget?.Dispose();
+            _fallbackTarget = null;
+        }
+        else
+        {
+            _renderer.Dispose();
+        }
+    }
 
     private void PopulateCombos()
     {
@@ -133,6 +211,13 @@ public partial class ViewportControl : UserControl
 
     private void GlControl_OnRender(TimeSpan delta)
     {
+        int w = (int)System.Math.Max(1, GlControl.FrameBufferWidth);
+        int h = (int)System.Math.Max(1, GlControl.FrameBufferHeight);
+        RenderSceneIntoCurrentContext(w, h);
+    }
+
+    private void RenderSceneIntoCurrentContext(int w, int h)
+    {
         RenderCount++;
         var data = RenderDataProvider?.Invoke();
         var clip = ClipPlaneProvider?.Invoke();
@@ -160,8 +245,6 @@ public partial class ViewportControl : UserControl
             }
         }
 
-        int w = (int)System.Math.Max(1, GlControl.FrameBufferWidth);
-        int h = (int)System.Math.Max(1, GlControl.FrameBufferHeight);
         _renderer.RenderViewport(
             data,
             Camera,
@@ -180,13 +263,14 @@ public partial class ViewportControl : UserControl
     {
         Focus();
         Activated?.Invoke(this);
-        _lastMouse = e.GetPosition(GlControl);
+        var surface = ActiveSurface;
+        _lastMouse = e.GetPosition(surface);
 
         if (e.ChangedButton == MouseButton.Middle ||
             (e.ChangedButton == MouseButton.Left && Keyboard.Modifiers.HasFlag(ModifierKeys.Alt)))
         {
             _isPanning = true;
-            GlControl.CaptureMouse();
+            surface.CaptureMouse();
             e.Handled = true;
             return;
         }
@@ -197,7 +281,7 @@ public partial class ViewportControl : UserControl
                 _isOrbiting = true;
             else
                 _isPanning = true;
-            GlControl.CaptureMouse();
+            surface.CaptureMouse();
             e.Handled = true;
             return;
         }
@@ -207,8 +291,8 @@ public partial class ViewportControl : UserControl
             var scene = SceneProvider?.Invoke();
             if (scene is not null)
             {
-                var pos = e.GetPosition(GlControl);
-                var ray = Camera.ScreenPointToRay(pos.X, pos.Y, GlControl.ActualWidth, GlControl.ActualHeight);
+                var pos = e.GetPosition(surface);
+                var ray = Camera.ScreenPointToRay(pos.X, pos.Y, surface.ActualWidth, surface.ActualHeight);
                 double tol = System.Math.Max(0.15, Camera.Distance * 0.02);
                 var hit = scene.Pick(ray, tol);
                 bool ctrl = Keyboard.Modifiers.HasFlag(ModifierKeys.Control);
@@ -222,14 +306,15 @@ public partial class ViewportControl : UserControl
     private void GlControl_OnMouseMove(object sender, MouseEventArgs e)
     {
         if (!_isPanning && !_isOrbiting) return;
-        Point cur = e.GetPosition(GlControl);
+        var surface = ActiveSurface;
+        Point cur = e.GetPosition(surface);
         double dx = cur.X - _lastMouse.X;
         double dy = cur.Y - _lastMouse.Y;
         _lastMouse = cur;
 
         if (_isPanning)
         {
-            Camera.PanPixels(dx, dy, GlControl.ActualWidth, GlControl.ActualHeight);
+            Camera.PanPixels(dx, dy, surface.ActualWidth, surface.ActualHeight);
             UpdateInfoLabel();
             RequestRedraw();
         }
@@ -247,7 +332,7 @@ public partial class ViewportControl : UserControl
         {
             _isPanning = false;
             _isOrbiting = false;
-            GlControl.ReleaseMouseCapture();
+            ActiveSurface.ReleaseMouseCapture();
         }
     }
 
