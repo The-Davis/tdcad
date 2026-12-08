@@ -334,6 +334,65 @@ public sealed class ModelRegistry
                     "Kirov_side-deckl_Modernized.tdcad",
                     "Kirov_side-deckr_Modernized.tdcad"
                 ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f16_piranha",
+                DisplayName = "F-16 Piranha Superiority Fighter (Attack)",
+                Role = "Space/Air Superiority Fighter",
+                RelativeModelPath = "F-16 Piranha Superiority Fighter/Piranha.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.3,
+                HullLengthMeters = 13.84,
+                RawLduLength = 668.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(14.157, 5.818, 14.3),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Avenger-faction carrier superiority fighter (Attack Flight configuration: forward-swept wings folded -30 deg, " +
+                    "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles). " +
+                    "Authored at minifig real-world scale (0.01875 m/LDU = 1:1 meters; 1.0000 m/CAD). " +
+                    "Overall length 14.30 m including nose pitot probe (13.84 m fuselage nose-to-afterburner), " +
+                    "14.16 m folded wingspan, 5.82 m height. Scale by ~0.2013x to place directly into Avenger/Kirov 0.10 CAD space.",
+                Submodels =
+                [
+                    "Piranha_Body_Modernized.tdcad",
+                    "Piranha_Wing_Left_Modernized.tdcad",
+                    "Piranha_Wing_Right_Modernized.tdcad",
+                    "Piranha_Hound_Modernized.tdcad",
+                    "Piranha_NoseGear_Retracted.tdcad",
+                    "Piranha_WingGear_Retracted.tdcad",
+                    "Piranha_Pilot.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f16_piranha_landed",
+                DisplayName = "F-16 Piranha Superiority Fighter (Landed)",
+                Role = "Space/Air Superiority Fighter",
+                RelativeModelPath = "F-16 Piranha Superiority Fighter/Piranha_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.3,
+                HullLengthMeters = 13.84,
+                RawLduLength = 668.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(14.836, 5.334, 14.3),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Avenger-faction carrier superiority fighter (Landed Parasol configuration: forward-swept wings raised to +2 deg parasol, " +
+                    "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg). " +
+                    "Authored 1:1 in real-world meters (14.30 m length, 14.84 m parasol wingspan, 5.33 m parked height).",
+                Submodels =
+                [
+                    "Piranha_Body_Parked.tdcad",
+                    "Piranha_Wing_Left_GearDown.tdcad",
+                    "Piranha_Wing_Right_GearDown.tdcad",
+                    "Piranha_NoseGear_Extended.tdcad",
+                    "Piranha_WingGear_Extended.tdcad",
+                    "Piranha_Pilot.tdcad"
+                ]
             }
         ]
     };

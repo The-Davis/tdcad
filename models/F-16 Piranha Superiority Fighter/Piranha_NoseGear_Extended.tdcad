@@ -1,0 +1,55 @@
+﻿# ============================================================================
+# F-16 PIRANHA — FORWARD NOSE LANDING GEAR (OPEN / EXTENDED (DEAD-LEVEL WITH WING MAIN GEAR))
+# Local Origin (0,0,0) = Forward Wheel-Well Trunnion Pivot (+Z Forward, +Y Up)
+# ============================================================================
+UNIT meters
+
+MAT pb_armor_sage COLOR #F5FAF5 ROUGH 0.44 METAL 0.56 TEXTURE "textures/piranha_body_armor_sage.png"
+MAT pb_belly_olive COLOR #F2F7F2 ROUGH 0.5 METAL 0.5 TEXTURE "textures/piranha_body_belly_olive.png"
+MAT pb_tail_sage COLOR #F5FAF5 ROUGH 0.44 METAL 0.56 TEXTURE "textures/piranha_tailfin_sage.png"
+MAT pb_canard_sage COLOR #F5FAF5 ROUGH 0.42 METAL 0.58 TEXTURE "textures/piranha_wing_skin_sage.png"
+MAT pb_avionics_lit COLOR #FAFFFA ROUGH 0.18 METAL 0.15 EMISSIVE 1.6 TEXTURE "textures/piranha_cockpit_avionics.png"
+MAT pb_afterburner COLOR #FFF5EB ROUGH 0.14 METAL 0.1 EMISSIVE 3.8 TEXTURE "textures/piranha_afterburner_glow.png"
+MAT pb_bay_primer COLOR #F5F5EB ROUGH 0.54 TEXTURE "textures/piranha_gear_bay_interior.png"
+MAT pb_tire_rubber COLOR #F0F0F5 ROUGH 0.84 METAL 0.06 TEXTURE "textures/piranha_tire_tread.png"
+MAT pb_gunmetal COLOR #384047 ROUGH 0.38 METAL 0.84
+MAT pb_dark_intake COLOR #14171C ROUGH 0.72 METAL 0.4
+MAT pb_titanium COLOR #858F9E ROUGH 0.28 METAL 0.9
+MAT pb_cannon_steel COLOR #525C6B ROUGH 0.24 METAL 0.94
+MAT pb_chrome COLOR #DBE6F0 ROUGH 0.12 METAL 0.96
+MAT pb_copper COLOR #BD7542 ROUGH 0.26 METAL 0.9
+MAT pb_sage_solid COLOR #8CA18C ROUGH 0.46 METAL 0.52
+MAT pb_olive_solid COLOR #57694F ROUGH 0.48 METAL 0.5
+MAT pb_ochre_trim COLOR #CC9626 ROUGH 0.36 METAL 0.32
+MAT pb_cockpit_dark COLOR #24292E ROUGH 0.68 METAL 0.3
+MAT pb_canopy_glass COLOR #ADD6E6 ALPHA 0.28 ROUGH 0.06 METAL 0.25
+MAT pb_hud_glass COLOR #38FAA3 ALPHA 0.42 ROUGH 0.1 METAL 0.1 EMISSIVE 2.4
+MAT pb_eots_sapphire COLOR #1F3D5C ROUGH 0.06 METAL 0.62
+MAT pb_eots_glow COLOR #52E6FF ROUGH 0.12 METAL 0.1 EMISSIVE 2.8
+MAT pb_beacon_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.2
+MAT pb_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+MAT pb_hydro_red COLOR #C23329 ROUGH 0.36 METAL 0.45
+
+LAYER piranha_nose_gear
+
+CYL pb_titanium POS 0 0 0 RAD 0.095 LEN 0.5 SEG 16 ROT 0 0 90 LAYER piranha_nose_gear
+BOX pb_gunmetal POS 0 -0.06 0 SIZE 0.28 0.18 0.24 LAYER piranha_nose_gear
+CYL pb_olive_solid POS 0 -0.55 0 RAD 0.105 LEN 0.82 SEG 18 LAYER piranha_nose_gear
+CYL pb_ochre_trim POS 0 -0.36 0 RAD 0.109 LEN 0.08 SEG 18 LAYER piranha_nose_gear
+CYL pb_titanium POS 0 -0.94 0 RAD 0.118 LEN 0.075 SEG 18 LAYER piranha_nose_gear
+CYL pb_chrome POS 0 -1.32 0 RAD 0.074 LEN 0.75 SEG 18 LAYER piranha_nose_gear
+BOX pb_titanium POS 0 -1.16 -0.13 SIZE 0.07 0.048 0.26 ROT -34 0 0 LAYER piranha_nose_gear
+BOX pb_titanium POS 0 -1.38 -0.13 SIZE 0.07 0.048 0.26 ROT 34 0 0 LAYER piranha_nose_gear
+CYL pb_chrome POS 0 -1.27 -0.23 RAD 0.026 LEN 0.1 SEG 10 ROT 0 0 90 LAYER piranha_nose_gear
+CYL pb_titanium POS 0 -0.38 -0.36 RAD 0.04 LEN 1 SEG 12 ROT -37 0 0 LAYER piranha_nose_gear
+CYL pb_chrome POS 0 -0.18 -0.51 RAD 0.026 LEN 0.42 SEG 10 ROT -37 0 0 LAYER piranha_nose_gear
+BOX pb_gunmetal POS 0 -0.76 0.14 SIZE 0.24 0.11 0.1 LAYER piranha_nose_gear
+CYL pb_taxi_light POS -0.06 -0.76 0.19 RAD 0.042 LEN 0.02 SEG 14 ROT 90 0 0 LAYER piranha_nose_gear
+CYL pb_taxi_light POS 0.06 -0.76 0.19 RAD 0.042 LEN 0.02 SEG 14 ROT 90 0 0 LAYER piranha_nose_gear
+CYL pb_chrome POS 0 -1.69 0 RAD 0.05 LEN 0.46 SEG 16 ROT 0 0 90 LAYER piranha_nose_gear
+CYL pb_tire_rubber POS -0.145 -1.69 0 RAD 0.28 LEN 0.145 SEG 24 ROT 0 0 90 LAYER piranha_nose_gear
+CYL pb_sage_solid POS -0.145 -1.69 0 RAD 0.14 LEN 0.165 SEG 18 ROT 0 0 90 LAYER piranha_nose_gear
+CYL pb_tire_rubber POS 0.145 -1.69 0 RAD 0.28 LEN 0.145 SEG 24 ROT 0 0 90 LAYER piranha_nose_gear
+CYL pb_sage_solid POS 0.145 -1.69 0 RAD 0.14 LEN 0.165 SEG 18 ROT 0 0 90 LAYER piranha_nose_gear
+BOX pb_olive_solid POS 0 -1.42 -0.2 SIZE 0.4 0.032 0.22 ROT -24 0 0 LAYER piranha_nose_gear
+PT nose_gear_contact 0 -1.97 0 LAYER piranha_nose_gear

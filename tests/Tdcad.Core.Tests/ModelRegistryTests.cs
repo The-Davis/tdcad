@@ -37,7 +37,16 @@ public class ModelRegistryTests
         Assert.InRange(kirovVsAvenger, 0.99, 1.01);
 
         // Both registered .tdcad root files exist and parse cleanly with zero diagnostics
-        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer" })
+        var piranha = reg.GetById("f16_piranha");
+        var piranhaLanded = reg.GetById("f16_piranha_landed");
+        Assert.NotNull(piranha);
+        Assert.NotNull(piranhaLanded);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, piranha!.ScaleClass);
+        Assert.InRange(piranha.CanonicalLengthMeters, 14.0, 14.6);
+        Assert.Equal(1.0, piranha.RealMetersPerCadUnit, 3);
+        Assert.InRange(reg.GetRelativeScaleFactor("f16_piranha", "avenger_battlecruiser"), 0.195, 0.210);
+
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
             Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");

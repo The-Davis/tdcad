@@ -1820,6 +1820,221 @@ public static class IndustrialTextureGenerator
     }
 
     /// <summary>
+    /// Generates bespoke aerospace PBR PNG textures for the modernized F-16 Piranha Hound
+    /// supersonic air-to-air missile: matte obsidian composite body plating with NATO tactical
+    /// ordnance bands, brushed titanium fin skin, off-white ceramic seeker radome, and fiery
+    /// solid-propellant rocket motor throat glow.
+    /// </summary>
+    public static void GeneratePiranhaHoundTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateHoundBodyPlatingPng(Path.Combine(texturesDir, "hound_body_plating.png"), 1024, 512);
+        GenerateHoundFinTitaniumPng(Path.Combine(texturesDir, "hound_fin_titanium.png"), 512, 512);
+        GenerateHoundRadomeCeramicPng(Path.Combine(texturesDir, "hound_radome_ceramic.png"), 512, 512);
+        GenerateHoundNozzleGlowPng(Path.Combine(texturesDir, "hound_nozzle_glow.png"), 256, 256);
+    }
+
+    private static void GenerateHoundBodyPlatingPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1); // 0..1 along missile axis
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double streak = (Fbm2(x / 24.0, y / 96.0, 241) - 0.5) * 14.0;
+
+                // Matte tactical obsidian-graphite aerospace composite fuselage skin
+                double r = 34 + grain * 0.5 + streak * 0.5;
+                double g = 37 + grain * 0.5 + streak * 0.5;
+                double b = 44 + grain * 0.6 + streak * 0.6;
+
+                // Circumferential panel weld joints & flush countersunk rivets every 128px along V
+                int ly = y % 128;
+                int lx = x % 256;
+                bool seam = ly < 3 || lx < 3;
+                bool bevel = (ly == 3 || lx == 3) && !seam;
+                if (seam) { r *= 0.40; g *= 0.40; b *= 0.44; }
+                else if (bevel) { r += 20; g += 22; b += 26; }
+
+                if (!seam && ((ly is >= 10 and <= 13) || (ly is >= 115 and <= 118)) && (lx % 24) is >= 10 and <= 13)
+                {
+                    r += 32; g += 34; b += 38;
+                }
+
+                // NATO Tactical Ordnance Bands (matches real air-to-air missiles & Piranha black-yellow livery!)
+                // Yellow High-Explosive Live Warhead Band (v = 0.14..0.24)
+                if (v >= 0.14 && v <= 0.24)
+                {
+                    if (v < 0.155 || v > 0.225) { r = 20; g = 22; b = 26; }
+                    else
+                    {
+                        r = 222 + grain * 0.6 + streak * 0.4;
+                        g = 178 + grain * 0.5 + streak * 0.4;
+                        b =  26 + grain * 0.3;
+                    }
+                }
+                // Burnt-Copper / Brown Live Solid-Propellant Rocket Motor Band (v = 0.72..0.80)
+                else if (v >= 0.72 && v <= 0.80)
+                {
+                    if (v < 0.735 || v > 0.785) { r = 20; g = 22; b = 26; }
+                    else
+                    {
+                        r = 148 + grain * 0.6 + streak * 0.4;
+                        g =  76 + grain * 0.5 + streak * 0.3;
+                        b =  36 + grain * 0.3;
+                    }
+                }
+                // Stenciled aerospace warning hatch & technical dashed nomenclature markings (v = 0.42..0.58)
+                else if (v >= 0.44 && v <= 0.56)
+                {
+                    if (lx >= 64 && lx <= 164 && ly >= 42 && ly <= 84)
+                    {
+                        if (lx is 64 or 65 or 163 or 164 || ly is 42 or 43 or 83 or 84)
+                        {
+                            r = 165; g = 132; b = 28; // Yellow stencil access outline
+                        }
+                        else if ((ly is >= 54 and <= 58 || ly is >= 68 and <= 72) && ((lx / 10) % 2 == 0))
+                        {
+                            r = 178; g = 184; b = 194; // Crisp white-gray tactical stencil ticks
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateHoundFinTitaniumPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1);
+                double brush = (Hash2(x, y / 4) % 11) - 5;
+                double heat = (Fbm2(x / 40.0, y / 40.0, 263) - 0.5) * 16.0;
+
+                // Brushed dark gunmetal-titanium supersonic aero surface (honors Hound's dark gray fins!)
+                double r = 92 + brush * 0.7 + heat * 0.6;
+                double g = 96 + brush * 0.7 + heat * 0.55;
+                double b = 104 + brush * 0.8 + heat * 0.5;
+
+                // Heat-darkened supersonic leading-edge carbon-composite strip (u < 0.14)
+                if (u < 0.14)
+                {
+                    double t = u / 0.14;
+                    r = 44 + t * 48 + brush * 0.5;
+                    g = 46 + t * 50 + brush * 0.5;
+                    b = 52 + t * 52 + brush * 0.5;
+                }
+                // Crisp yellow-gold tactical tip safety stripe (v > 0.84)
+                else if (v >= 0.85 && v <= 0.94)
+                {
+                    r = 216 + brush * 0.5;
+                    g = 172 + brush * 0.5;
+                    b =  28 + brush * 0.3;
+                }
+
+                // Machined structural panel ribs & flush countersunk rivets
+                int lx = x % 128;
+                int ly = y % 128;
+                if (lx < 2 || ly < 2) { r *= 0.48; g *= 0.48; b *= 0.52; }
+                else if (lx == 2 || ly == 2) { r += 18; g += 18; b += 20; }
+                else if ((lx is >= 10 and <= 13) && (ly % 24) is >= 10 and <= 13)
+                {
+                    r += 24; g += 24; b += 28;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateHoundRadomeCeramicPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+                double patina = (Fbm2(x / 52.0, y / 52.0, 277) - 0.5) * 10.0;
+
+                // High-temperature matte off-white ceramic dielectric seeker radome (honors Hound's white nose!)
+                double r = 226 + grain * 0.6 + patina * 0.5;
+                double g = 228 + grain * 0.6 + patina * 0.5;
+                double b = 232 + grain * 0.6 + patina * 0.4;
+
+                // 4 longitudinal metallic anti-static lightning diverter strips around the radome
+                int div = x % 128;
+                if (div >= 60 && div <= 66 && v > 0.12 && v < 0.88)
+                {
+                    r = 128 + grain; g = 132 + grain; b = 140 + grain;
+                }
+
+                // Precision thermal expansion ring seam & dark titanium base joint
+                if (y is >= 462 and <= 470 || y is >= 96 and <= 100)
+                {
+                    r *= 0.58; g *= 0.58; b *= 0.62;
+                }
+                else if (y > 470)
+                {
+                    r = 68 + grain; g = 72 + grain; b = 80 + grain;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateHoundNozzleGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5, maxR = w * 0.5;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                // 4 dark solid-graphite thrust-vectoring jet deflector vanes (0, 90, 180, 270 deg)
+                double vaneDist = System.Math.Min(System.Math.Abs(dx), System.Math.Abs(dy));
+                bool isVane = (vaneDist < 0.055 && dist > 0.28 && dist < 0.92) || dist > 0.88;
+
+                double r, g, b;
+                if (isVane)
+                {
+                    r = 34; g = 32; b = 36;
+                }
+                else
+                {
+                    double core = System.Math.Clamp(1.0 - dist * 0.94, 0.0, 1.0);
+                    double turb = 0.88 + 0.12 * System.Math.Cos(ang * 8.0 + dist * 16.0);
+                    double it = core * turb;
+                    // Fiery incandescent yellow-white -> deep rocket-orange solid-propellant throat glow!
+                    r = 165 + 90 * System.Math.Pow(it, 0.55);
+                    g =  48 + 198 * System.Math.Pow(it, 1.35);
+                    b =  12 + 135 * System.Math.Pow(it, 2.50);
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
     /// Generates transparent-alpha battle-damage "sticker" decal PNGs used across all Film Studio
     /// ship destruction &amp; combat damage animations (blast scorch, torn hull breach, and railgun/beam slash).
     /// </summary>
@@ -2031,6 +2246,703 @@ public static class IndustrialTextureGenerator
                     double a = fade * fade * alongMask * 0.82;
                     SetPixel(rgba, w, x, y, 22, 20, 20, (byte)(a * 255));
                 }
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    public static void GeneratePiranhaWingTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GeneratePiranhaWingSkinSagePng(Path.Combine(texturesDir, "piranha_wing_skin_sage.png"), 1024, 1024);
+        GeneratePiranhaWingBellyOlivePng(Path.Combine(texturesDir, "piranha_wing_belly_olive.png"), 1024, 1024);
+        GeneratePiranhaGearBayInteriorPng(Path.Combine(texturesDir, "piranha_gear_bay_interior.png"), 512, 512);
+        GeneratePiranhaTireTreadPng(Path.Combine(texturesDir, "piranha_tire_tread.png"), 512, 512);
+    }
+
+    /// <summary>
+    /// Avenger-faction sage military-green supersonic fighter upper wing skin (U = span root->tip, V = chord TE->LE).
+    /// Includes dark gunmetal thermal leading-edge erosion strip, Avenger olive-drab structural ribs, dual
+    /// ochre-gold tactical squadron identification stripes, flush riveted aerospace panels, and airflow streaks.
+    /// </summary>
+    private static void GeneratePiranhaWingSkinSagePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = Leading Edge (OpenGL V=1), 1 = Trailing Edge (OpenGL V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // 0 = Root, 1 = Tip
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                int hash = Hash2(px, py);
+
+                // Avenger flagship sage military-green base (RGB 144, 162, 144) with per-panel tonal shift
+                double delta = (hash % 15) - 7;
+                double grain = (Hash2(x / 2, y / 6) % 7) - 3; // subtle chordwise airflow brush
+                double r = 144 + delta + grain;
+                double g = 162 + delta + grain;
+                double b = 144 + delta + grain;
+
+                // Subtle airflow grime streaks trailing aft from panel seams
+                double streak = ((Hash2(x / 3, py) % 100) < 16) ? -7.0 * (1.0 - ly / 128.0) : 0.0;
+                r += streak; g += streak; b += streak;
+
+                // Structural Avenger olive-drab reinforcement zone along mid-spar & trailing control bay
+                if ((yNorm > 0.72 && yNorm < 0.80) || (xNorm < 0.11 && yNorm > 0.12 && yNorm < 0.86))
+                {
+                    r = 86 + delta * 0.6 + grain;
+                    g = 104 + delta * 0.6 + grain;
+                    b = 80 + delta * 0.6 + grain;
+                }
+
+                // Dual Avenger ochre-gold tactical squadron stripes (inboard bold + outboard slim)
+                bool inMainStripe = xNorm >= 0.13 && xNorm <= 0.23 && yNorm >= 0.09 && yNorm <= 0.88;
+                bool inOutStripe  = xNorm >= 0.68 && xNorm <= 0.74 && yNorm >= 0.09 && yNorm <= 0.86;
+                if (inMainStripe || inOutStripe)
+                {
+                    bool edge = (inMainStripe && (xNorm < 0.138 || xNorm > 0.222))
+                             || (inOutStripe  && (xNorm < 0.686 || xNorm > 0.734));
+                    if (edge)
+                    {
+                        r = 56 + grain; g = 64 + grain; b = 52 + grain;
+                    }
+                    else
+                    {
+                        r = 198 + delta * 0.5 + grain;
+                        g = 150 + delta * 0.5 + grain;
+                        b = 38 + delta * 0.3 + grain;
+                    }
+                }
+
+                // Leading-edge dark gunmetal titanium thermal erosion strip (yNorm < 0.085 -> OpenGL V > 0.915)
+                if (yNorm < 0.085)
+                {
+                    r = 62 + grain; g = 68 + grain; b = 74 + grain;
+                    if (yNorm > 0.076) { r -= 26; g -= 26; b -= 26; }
+                }
+
+                // Trailing-edge dark graphite flap/flaperon hinge gutter (yNorm > 0.885)
+                if (yNorm > 0.885)
+                {
+                    r = 66 + grain; g = 74 + grain; b = 70 + grain;
+                    if (yNorm < 0.896) { r -= 28; g -= 28; b -= 28; }
+                }
+
+                // Aerospace panel seams, bevel highlights, & flush countersunk rivets
+                bool seamH = ly < 2 || ly > 125;
+                bool seamV = lx < 2 || lx > 125;
+                bool bevel = (ly == 2 || lx == 2) && !seamH && !seamV;
+                if (seamH || seamV)
+                {
+                    r -= 34; g -= 34; b -= 34;
+                }
+                else if (bevel)
+                {
+                    r += 12; g += 12; b += 12;
+                }
+                else if ((ly is 9 or 118 && lx % 16 == 8) || (lx is 9 or 118 && ly % 16 == 8))
+                {
+                    r -= 20; g -= 20; b -= 20;
+                }
+
+                // Recessed avionics inspection hatches with dark border & amber caution stencil tick
+                bool isHatch = ((px == 3 && py == 3) || (px == 4 && py == 4) || (px == 2 && py == 5))
+                               && lx >= 22 && lx <= 106 && ly >= 26 && ly <= 102;
+                if (isHatch)
+                {
+                    if (lx is 22 or 23 or 105 or 106 || ly is 26 or 27 or 101 or 102)
+                    {
+                        r -= 28; g -= 28; b -= 28;
+                    }
+                    else if (ly >= 34 && ly <= 40 && lx >= 32 && lx <= 66)
+                    {
+                        r = 188; g = 142; b = 38; // "NO STEP" tactical stencil bar
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Avenger-faction olive-drab ventral wing underside & gear-bay door skin with recessed maintenance
+    /// hatches, heavy spar rivets, subtle hydraulic oil weathering, and tactical bay-door safety borders.
+    /// </summary>
+    private static void GeneratePiranhaWingBellyOlivePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                int hash = Hash2(px + 17, py + 29);
+
+                double delta = (hash % 13) - 6;
+                double grain = (Hash2(x / 2, y / 4) % 7) - 3;
+                // Avenger deep military olive-drab (RGB 88, 106, 82)
+                double r = 88 + delta + grain;
+                double g = 106 + delta + grain;
+                double b = 82 + delta + grain;
+
+                // Leading-edge dark steel strip
+                if (yNorm < 0.08)
+                {
+                    r = 56 + grain; g = 62 + grain; b = 68 + grain;
+                }
+
+                // Panel seams & bolts
+                bool seamH = ly < 2 || ly > 125;
+                bool seamV = lx < 2 || lx > 125;
+                if (seamH || seamV)
+                {
+                    r -= 28; g -= 28; b -= 28;
+                }
+                else if (ly == 2 || lx == 2)
+                {
+                    r += 10; g += 10; b += 10;
+                }
+                else if ((ly is 10 or 117 && lx % 16 == 8) || (lx is 10 or 117 && ly % 16 == 8))
+                {
+                    r -= 16; g -= 16; b -= 16;
+                }
+
+                // Recessed bolted access plates + ochre-yellow hazard corner chevrons
+                bool inPlate = ((px + py) % 2 == 0) && lx >= 24 && lx <= 104 && ly >= 24 && ly <= 104;
+                if (inPlate)
+                {
+                    r -= 5; g -= 5; b -= 5;
+                    if (lx is 24 or 25 or 103 or 104 || ly is 24 or 25 or 103 or 104)
+                    {
+                        r -= 24; g -= 24; b -= 24;
+                    }
+                    else if (ly >= 92 && ly <= 98 && lx >= 32 && lx <= 96 && ((lx / 8) % 2 == 0))
+                    {
+                        r = 186; g = 144; b = 36;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Fighter wheel-well interior bulkhead texture in military zinc-chromate primer green/cream
+    /// with structural rib stiffeners, circular lightening holes, rivet rows, and hydraulic markings.
+    /// </summary>
+    private static void GeneratePiranhaGearBayInteriorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                int cx = x % 128;
+                int cy = y % 128;
+                double grain = (Hash2(x, y) % 9) - 4;
+
+                // Zinc-chromate primer olive-cream
+                double r = 158 + grain;
+                double g = 166 + grain;
+                double b = 122 + grain;
+
+                // Heavy dark structural bulkhead rib frames every 128 px
+                bool rib = cx < 10 || cx > 118 || cy < 10 || cy > 118;
+                if (rib)
+                {
+                    r = 86 + grain; g = 94 + grain; b = 72 + grain;
+                    if (cx is 9 or 119 || cy is 9 or 119) { r -= 26; g -= 26; b -= 26; }
+                }
+                else
+                {
+                    // Machined circular lightening hole with flanged bevel ring in each structural bay!
+                    double dx = cx - 64.0;
+                    double dy = cy - 64.0;
+                    double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                    if (dist < 28.0)
+                    {
+                        // Recessed dark cavity inside lightening hole
+                        r = 46 + grain; g = 50 + grain; b = 44 + grain;
+                    }
+                    else if (dist < 34.0)
+                    {
+                        // Stamped bevel flange catching light
+                        double lit = (dx + dy < 0) ? 24.0 : -22.0;
+                        r += lit; g += lit; b += lit;
+                    }
+                    else if ((cx is 16 or 112) && (cy % 16 == 8))
+                    {
+                        r -= 24; g -= 24; b -= 24; // rivets
+                    }
+                }
+
+                // Red/amber hydraulic pressure line stencil band across middle
+                if (y >= 248 && y <= 264)
+                {
+                    r = ((x / 16) % 2 == 0) ? 185 : 210;
+                    g = ((x / 16) % 2 == 0) ? 54 : 162;
+                    b = 34;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy radial aircraft vulcanized rubber tire tread with 5 deep circumferential hydroplane grooves,
+    /// cross-cut shoulder tread sipes, subtle tarmac wear grain, and dark beveled sidewalls.
+    /// </summary>
+    private static void GeneratePiranhaTireTreadPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double uNorm = x / (double)w;
+                double grain = (Hash2(x, y) % 11) - 5;
+
+                double r = 42 + grain;
+                double g = 44 + grain;
+                double b = 48 + grain;
+
+                // 5 deep circumferential anti-hydroplaning grooves along tire width (vNorm)
+                bool inGroove = System.Math.Abs(vNorm - 0.22) < 0.025
+                             || System.Math.Abs(vNorm - 0.36) < 0.022
+                             || System.Math.Abs(vNorm - 0.50) < 0.025
+                             || System.Math.Abs(vNorm - 0.64) < 0.022
+                             || System.Math.Abs(vNorm - 0.78) < 0.025;
+                if (inGroove)
+                {
+                    r = 18 + grain * 0.4; g = 19 + grain * 0.4; b = 22 + grain * 0.4;
+                }
+                else if (vNorm < 0.14 || vNorm > 0.86)
+                {
+                    // Shoulder tread blocks + sidewall dark shading
+                    bool sipe = ((x % 24) < 4) && (vNorm > 0.06 && vNorm < 0.94);
+                    double shade = sipe ? -16 : -6;
+                    r += shade; g += shade; b += shade;
+                }
+                else
+                {
+                    // Subtle tarmac dust wear on center contact ribs
+                    double dust = 6.0 * (1.0 - System.Math.Abs(vNorm - 0.50) * 2.0);
+                    r += dust; g += dust * 0.95; b += dust * 0.85;
+                }
+
+                // Subtle vulcanization rib highlight lines
+                if ((x % 32) == 0 && !inGroove && vNorm > 0.18 && vNorm < 0.82)
+                {
+                    r -= 8; g -= 8; b -= 8;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    public static void GeneratePiranhaBodyTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GeneratePiranhaBodyArmorSagePng(Path.Combine(texturesDir, "piranha_body_armor_sage.png"), 1024, 1024);
+        GeneratePiranhaBodyBellyOlivePng(Path.Combine(texturesDir, "piranha_body_belly_olive.png"), 1024, 1024);
+        GeneratePiranhaTailfinSagePng(Path.Combine(texturesDir, "piranha_tailfin_sage.png"), 512, 512);
+        GeneratePiranhaCockpitAvionicsPng(Path.Combine(texturesDir, "piranha_cockpit_avionics.png"), 512, 512);
+        GeneratePiranhaAfterburnerGlowPng(Path.Combine(texturesDir, "piranha_afterburner_glow.png"), 512, 512);
+    }
+
+    /// <summary>
+    /// Avenger-faction sage military-green stealth fighter fuselage plating (U = circumferential, V = tail->nose).
+    /// Features riveted aerospace panels, olive-drab dorsal spine tone, ochre-gold squadron chine stripe,
+    /// stealth sawtooth access hatches, and subtle supersonic airflow weathering.
+    /// </summary>
+    private static void GeneratePiranhaBodyArmorSagePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = nose (OpenGL V=1), 1 = tail (OpenGL V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w;
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                int hash = Hash2(px + 41, py + 73);
+
+                double delta = (hash % 15) - 7;
+                double grain = (Hash2(x / 2, y / 6) % 7) - 3;
+
+                // Avenger flagship sage military-green armor (RGB 144, 162, 144)
+                double r = 144 + delta + grain;
+                double g = 162 + delta + grain;
+                double b = 144 + delta + grain;
+
+                // Subtle airflow streak darkening aft of panel joints
+                double streak = ((Hash2(x / 3, py) % 100) < 18) ? -8.0 * (1.0 - ly / 128.0) : 0.0;
+                r += streak; g += streak; b += streak;
+
+                // Dark gunmetal radar-absorbent nose radome cap (top 14% of PNG -> OpenGL V > 0.86)
+                if (yNorm < 0.145)
+                {
+                    r = 66 + grain; g = 72 + grain; b = 76 + grain;
+                    if (yNorm > 0.136) { r -= 26; g -= 26; b -= 26; }
+                }
+                else
+                {
+                    // Avenger olive-drab dorsal/mid longitudinal accent band along center U & aft engine bay
+                    bool isAftDeck = yNorm > 0.80;
+                    if (isAftDeck)
+                    {
+                        r = 88 + delta * 0.6 + grain;
+                        g = 104 + delta * 0.6 + grain;
+                        b = 82 + delta * 0.6 + grain;
+                    }
+
+                    // Crisp Avenger ochre-gold tactical chine stripe running along side bands (xNorm ~ 0.24 & 0.76)
+                    double dStripe = System.Math.Min(System.Math.Abs(xNorm - 0.24), System.Math.Abs(xNorm - 0.76));
+                    if (dStripe < 0.032 && yNorm > 0.16 && yNorm < 0.90)
+                    {
+                        if (dStripe > 0.026) { r = 52; g = 60; b = 48; }
+                        else { r = 198 + delta * 0.4 + grain; g = 150 + delta * 0.4 + grain; b = 38 + grain; }
+                    }
+                }
+
+                // Aerospace panel seams, subtle bevel highlight & flush countersunk rivets
+                bool seamH = ly < 2 || ly > 125;
+                bool seamV = lx < 2 || lx > 125;
+                if (seamH || seamV)
+                {
+                    r -= 34; g -= 34; b -= 34;
+                }
+                else if (ly == 2 || lx == 2)
+                {
+                    r += 12; g += 12; b += 12;
+                }
+                else if ((ly is 9 or 118 && lx % 16 == 8) || (lx is 9 or 118 && ly % 16 == 8))
+                {
+                    r -= 19; g -= 19; b -= 19;
+                }
+
+                // Stealth diamond/beveled avionics access panels with red/amber service stencil tick
+                bool isHatch = ((px + py) % 3 == 1) && yNorm > 0.18 && yNorm < 0.86
+                               && lx >= 24 && lx <= 104 && ly >= 26 && ly <= 102;
+                if (isHatch)
+                {
+                    if (lx is 24 or 25 or 103 or 104 || ly is 26 or 27 or 101 or 102)
+                    {
+                        r -= 28; g -= 28; b -= 28;
+                    }
+                    else if (ly >= 34 && ly <= 40 && lx >= 34 && lx <= 56)
+                    {
+                        r = 196; g = 58; b = 36; // Rescue / avionics warning stencil
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Avenger-faction olive-drab ventral stealth belly plating with recessed chaff/flare dispenser arrays,
+    /// heavy bolted maintenance bays, and hydraulic soot streaks.
+    /// </summary>
+    private static void GeneratePiranhaBodyBellyOlivePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                int hash = Hash2(px + 91, py + 13);
+
+                double delta = (hash % 13) - 6;
+                double grain = (Hash2(x / 2, y / 5) % 7) - 3;
+
+                double r = 84 + delta + grain;
+                double g = 102 + delta + grain;
+                double b = 78 + delta + grain;
+
+                // Recessed panel joints & fasteners
+                bool seamH = ly < 2 || ly > 125;
+                bool seamV = lx < 2 || lx > 125;
+                if (seamH || seamV)
+                {
+                    r -= 30; g -= 30; b -= 30;
+                }
+                else if (ly == 2 || lx == 2)
+                {
+                    r += 10; g += 10; b += 10;
+                }
+                else if ((ly is 10 or 117 && lx % 16 == 8) || (lx is 10 or 117 && ly % 16 == 8))
+                {
+                    r -= 16; g -= 16; b -= 16;
+                }
+
+                // Chaff/flare countermeasure cassette grid on aft belly panels
+                if (py >= 5 && (px is 2 or 5) && lx >= 28 && lx <= 100 && ly >= 28 && ly <= 100)
+                {
+                    int gx = (lx - 28) % 18;
+                    int gy = (ly - 28) % 18;
+                    if (gx >= 3 && gx <= 14 && gy >= 3 && gy <= 14)
+                    {
+                        r = 46 + grain; g = 50 + grain; b = 52 + grain;
+                    }
+                    else
+                    {
+                        r = 66 + grain; g = 74 + grain; b = 64 + grain;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Avenger-faction vertical tail stabilizer skin (U = chord LE->TE, V = root->tip).
+    /// Features dark gunmetal supersonic leading edge, ochre-gold &amp; olive squadron tip flash,
+    /// rudder articulation seam, and riveted sage-green composite skin.
+    /// </summary>
+    private static void GeneratePiranhaTailfinSagePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = fin tip (OpenGL V=1), 1 = fin root (OpenGL V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // 0 = Leading Edge, 1 = Trailing Edge
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                double delta = (Hash2(px + 7, py + 19) % 13) - 6;
+                double grain = (Hash2(x / 2, y / 4) % 7) - 3;
+
+                // Avenger sage military green
+                double r = 144 + delta + grain;
+                double g = 162 + delta + grain;
+                double b = 144 + delta + grain;
+
+                // Articulated rudder zone (aft 28% chord, xNorm > 0.72) in slightly darker olive-sage
+                if (xNorm > 0.72)
+                {
+                    r = 112 + delta * 0.6 + grain;
+                    g = 130 + delta * 0.6 + grain;
+                    b = 110 + delta * 0.6 + grain;
+                    if (xNorm < 0.735) { r -= 42; g -= 42; b -= 42; } // deep rudder hinge gap
+                }
+
+                // Bold Avenger ochre-gold squadron tip flash band (near top of PNG: yNorm 0.08..0.21)
+                if (yNorm >= 0.08 && yNorm <= 0.21 && xNorm > 0.10)
+                {
+                    if (yNorm < 0.095 || yNorm > 0.195)
+                    {
+                        r = 54; g = 62; b = 50; // crisp dark-olive pin-stripe border
+                    }
+                    else
+                    {
+                        r = 204 + grain; g = 154 + grain; b = 36 + grain;
+                    }
+                }
+                // Secondary olive squadron carrier-wing badge bar below tip flash
+                else if (yNorm >= 0.24 && yNorm <= 0.31 && xNorm > 0.18 && xNorm < 0.68)
+                {
+                    r = 78 + grain; g = 96 + grain; b = 72 + grain;
+                }
+
+                // Supersonic dark gunmetal leading-edge erosion strip (xNorm < 0.12)
+                if (xNorm < 0.12)
+                {
+                    r = 60 + grain; g = 66 + grain; b = 72 + grain;
+                    if (xNorm > 0.108) { r -= 26; g -= 26; b -= 26; }
+                }
+
+                // Panel joints & flush rivets
+                if (lx < 2 || ly < 2) { r -= 30; g -= 30; b -= 30; }
+                else if ((lx == 9 && ly % 16 == 8) || (ly == 9 && lx % 16 == 8)) { r -= 18; g -= 18; b -= 18; }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Illuminated fighter cockpit glass avionics panel with 3 active multi-function displays
+    /// (radar PPI scope, attitude director horizon, engine/weapons telemetry) and backlit switch rows.
+    /// </summary>
+    private static void GeneratePiranhaCockpitAvionicsPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x, y) % 7) - 3;
+                // Matte dark charcoal cockpit bezel
+                double r = 24 + grain;
+                double g = 27 + grain;
+                double b = 32 + grain;
+
+                // 3 Glass MFDs across upper half (y = 56..296)
+                int mfd = -1;
+                int mx = 0, my = y - 56;
+                if (y >= 56 && y < 296)
+                {
+                    if (x >= 26 && x < 166)       { mfd = 0; mx = x - 26; }
+                    else if (x >= 186 && x < 326) { mfd = 1; mx = x - 186; }
+                    else if (x >= 346 && x < 486) { mfd = 2; mx = x - 346; }
+                }
+
+                if (mfd >= 0)
+                {
+                    bool bezel = mx < 6 || mx > 133 || my < 6 || my > 233;
+                    if (bezel)
+                    {
+                        r = 46; g = 50; b = 56;
+                    }
+                    else
+                    {
+                        // Deep glowing emerald-teal glass screen background
+                        r = 10; g = 34; b = 28;
+                        if (mfd == 0)
+                        {
+                            // Tactical Radar PPI scope with concentric rings & sweep wedge
+                            double dx = mx - 70.0, dy = my - 120.0;
+                            double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                            if (System.Math.Abs(rad - 24) < 1.6 || System.Math.Abs(rad - 48) < 1.6 || System.Math.Abs(dx) < 1.2 || System.Math.Abs(dy) < 1.2)
+                            { r = 40; g = 225; b = 155; }
+                            // Hostile radar blips
+                            if ((mx - 54) * (mx - 54) + (my - 88) * (my - 88) < 20 || (mx - 94) * (mx - 94) + (my - 98) * (my - 98) < 20)
+                            { r = 255; g = 188; b = 42; }
+                        }
+                        else if (mfd == 1)
+                        {
+                            // Artificial Horizon Attitude Director (cyan sky / amber ground + pitch ladder)
+                            if (my < 120) { r = 16; g = 92; b = 138; }
+                            else          { r = 92; g = 62; b = 24; }
+                            if (System.Math.Abs(my - 120) < 2 || (my % 24 == 0 && mx > 34 && mx < 106))
+                            { r = 82; g = 255; b = 168; }
+                        }
+                        else
+                        {
+                            // Engine & Weapons Telemetry Bar Graphs (4 Hound status + GAU-20 ammo)
+                            int bar = (mx - 18) / 26;
+                            int bx = (mx - 18) % 26;
+                            if (bar >= 0 && bar < 4 && bx < 16 && my > 48 + bar * 18 && my < 210)
+                            { r = 56; g = 228; b = 148; }
+                            if (my >= 18 && my <= 36 && mx >= 18 && mx <= 122)
+                            { r = 245; g = 178; b = 38; }
+                        }
+                    }
+                }
+                else if (y >= 332 && y <= 474 && x >= 32 && x <= 480)
+                {
+                    // Lower backlit tactical switch matrix & master-caution annunciator strip
+                    int sx = (x - 32) % 32;
+                    int sy = (y - 332) % 28;
+                    if (sx >= 6 && sx <= 22 && sy >= 6 && sy <= 18)
+                    {
+                        int h2 = Hash2(x / 32, y / 28) % 10;
+                        if (h2 < 2)      { r = 245; g = 164; b = 28; } // amber caution
+                        else if (h2 < 6) { r = 48;  g = 216; b = 142; } // green active
+                        else             { r = 52;  g = 62;  b = 70; }  // dark toggle
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Supersonic vectoring afterburner throat core texture: incandescent blue-white central Mach shock core,
+    /// radial flameholder spraybars, fiery amber-orange outer combustion ring, and charred dark ceramic rim.
+    /// </summary>
+    private static void GeneratePiranhaAfterburnerGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        double maxR = w * 0.48;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                double r, g, b;
+                if (rad > 1.0)
+                {
+                    r = 28; g = 30; b = 34;
+                }
+                else
+                {
+                    // Swirling afterburner flame turbulence + 12 radial spraybar flameholders
+                    double flame = 0.88 + 0.12 * System.Math.Sin(ang * 12.0 + rad * 5.0);
+                    double core = System.Math.Pow(System.Math.Max(0, 1.0 - rad), 0.72) * flame;
+
+                    // Blue-white Mach diamond core -> brilliant gold-amber -> deep fiery orange rim
+                    if (rad < 0.34)
+                    {
+                        double t = rad / 0.34;
+                        r = 210 + 45 * t;
+                        g = 235 + 15 * (1.0 - t);
+                        b = 255 - 120 * t;
+                    }
+                    else
+                    {
+                        double t = (rad - 0.34) / 0.66;
+                        r = 255 - 70 * t;
+                        g = 225 * (1.0 - t * 0.78);
+                        b = 135 * (1.0 - t * 0.94);
+                    }
+
+                    // Dark concentric flameholder rings & radial struts silhouetted against the afterburner!
+                    bool ring = System.Math.Abs(rad - 0.42) < 0.022 || System.Math.Abs(rad - 0.74) < 0.024;
+                    double strutPhase = System.Math.Abs(System.Math.Sin(ang * 6.0));
+                    bool spoke = rad > 0.24 && rad < 0.94 && strutPhase < 0.045;
+                    if (ring || spoke)
+                    {
+                        r *= 0.32; g *= 0.26; b *= 0.22;
+                    }
+                    else
+                    {
+                        r *= (0.72 + 0.38 * core);
+                        g *= (0.72 + 0.38 * core);
+                        b *= (0.72 + 0.38 * core);
+                    }
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
             }
         }
         WriteRgbaPng(path, w, h, rgba);

@@ -1,0 +1,18 @@
+﻿# Imported from LDraw: Piranha_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER piranha_a
+LAYER piranha_body
+LAYER piranha_landinggear
+LAYER piranha_pilot
+LAYER piranha_wing_left
+LAYER piranha_wing_right
+
+# --- Preserved External Sub-Model References (4 — Landed Parasol Config: Wings Level +2 deg, Canopy & All Gear Open) ---
+REF Piranha_Wing_Left_GearDown.tdcad POS 1.5602 0.8387 -6.75 ROT 0 0 2 LAYER piranha_wing_left
+REF Piranha_Wing_Right_GearDown.tdcad POS -0.8102 0.8387 -6.75 ROT 0 0 -2 LAYER piranha_wing_right
+REF Piranha_Pilot.tdcad POS 0.375 -0.64 -1.85 LAYER piranha_pilot
+REF Piranha_Body_Parked.tdcad POS 0.375 0 0 LAYER piranha_body
+
