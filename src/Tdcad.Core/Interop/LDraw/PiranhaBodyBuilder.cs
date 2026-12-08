@@ -426,20 +426,20 @@ public static class PiranhaBodyBuilder
         geom.Add(new CylElement { Material = "pb_copper",    Layer = LBay, Position = new Vec3( 0.28, -0.25,  0.10), Radius = 0.014, Length = 1.65, Segments = 8,  RotationDeg = new Vec3(90, 0, 0) });
 
         // -------------------------------------------------------------------------
-        // F. AERODYNAMIC CHEEK CANARDS BENEATH & BEHIND COCKPIT (NOT BLOCKY!)
+        // F. AERODYNAMIC CHEEK CANARDS FORWARD OF ENGINE INTAKES (ZERO COLLISION!)
         // -------------------------------------------------------------------------
         foreach (double side in new[] { -1.0, 1.0 })
         {
-            // Machined titanium rotary canard spindle boss tucked cleanly into lower fuselage flank
-            geom.Add(new CylElement { Material = "pb_titanium", Layer = L, Position = new Vec3(side * 1.04, -0.24, -2.55), Radius = 0.11, Length = 0.20, Segments = 14, RotationDeg = new Vec3(0, 0, 90) });
-            // Razor-beveled supersonic diamond-airfoil aerodynamic canard blade (slight 6 deg anhedral, swept sleekly!)
+            // Machined titanium rotary canard spindle boss tucked cleanly into cockpit-flank chine ahead of DSI intake (Z_intake = -2.20)
+            geom.Add(new CylElement { Material = "pb_titanium", Layer = L, Position = new Vec3(side * 0.98, -0.18, -0.92), Radius = 0.105, Length = 0.22, Segments = 14, RotationDeg = new Vec3(0, 0, 90) });
+            // Razor-beveled supersonic diamond-airfoil aerodynamic canard blade (trailing edge at -1.85m, clear of intake lip at -2.20m!)
             AddCanardBlade(
                 geom, "pb_canard_sage", L, side,
-                xRoot: 0.98, xTip: 2.38,
-                yRoot: -0.24, yTip: -0.38,
-                zRootLead: -1.45, zRootTrail: -3.55,
-                zTipLead:  -2.40, zTipTrail:  -3.32,
-                rootHalfThick: 0.075, tipHalfThick: 0.022);
+                xRoot: 0.92, xTip: 2.30,
+                yRoot: -0.18, yTip: -0.32,
+                zRootLead:  0.10, zRootTrail: -1.85,
+                zTipLead:  -0.82, zTipTrail:  -1.68,
+                rootHalfThick: 0.072, tipHalfThick: 0.022);
         }
 
         // -------------------------------------------------------------------------
