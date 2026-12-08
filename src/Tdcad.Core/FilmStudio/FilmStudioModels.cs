@@ -70,7 +70,8 @@ public readonly record struct VfxParticle(
     float B,
     float Alpha,
     float CoreWhite = 0.65f,
-    bool IsAlphaBlended = false);
+    bool IsAlphaBlended = false,
+    bool IsHeatShimmer = false);
 
 /// <summary>
 /// Oriented 3D battle-damage "sticker" decal quad projected onto a ship hull surface
@@ -163,6 +164,7 @@ public sealed class FilmFrameState
     public List<VfxLightningArc> LightningArcs { get; } = [];
     public List<VfxShockRing> ShockRings { get; } = [];
     public List<VfxPointLight> DynamicLights { get; } = [];
+    public FilmAtmosphereState? Atmosphere { get; set; }
     public string HudCaption { get; set; } = "";
 }
 
@@ -184,7 +186,13 @@ public enum FilmAudioEventKind
     MetalShearSnap,
     SecondaryExplosion,
     ReactorOverloadAlarm,
-    ReactorBreachDetonation
+    ReactorBreachDetonation,
+    // Atmospheric Jet Fighter Audio Suite
+    CanopySealServo,
+    JetAfterburnerIgnite,
+    GearAndWingFoldServo,
+    Gau20CannonBurst,
+    SonicFlybyWhoosh
 }
 
 /// <summary>
@@ -225,7 +233,9 @@ public readonly record struct FilmAudioTelemetry(
     float EngineCameraProximity,
     float EngineStereoPan,
     float SpinalMacCharge01,
-    int ActiveMissilesCount);
+    int ActiveMissilesCount,
+    bool IsAtmosphericJet = false,
+    float Afterburner01 = 0f);
 
 /// <summary>
 /// Named collection of pre-built static sub-assembly scenes ready for GPU upload.

@@ -79,6 +79,21 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.ReactorBreachDetonation:
                     AddReactorBreachDetonation(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.CanopySealServo:
+                    AddCanopySealServo(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.JetAfterburnerIgnite:
+                    AddJetAfterburnerIgnite(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.GearAndWingFoldServo:
+                    AddGearAndWingFoldServo(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.Gau20CannonBurst:
+                    AddGau20CannonBurst(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.SonicFlybyWhoosh:
+                    AddSonicFlybyWhoosh(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -157,28 +172,58 @@ public static class FilmAudioSynthesizer
             float prox = a.EngineCameraProximity + (b.EngineCameraProximity - a.EngineCameraProximity) * frac;
             float pan = a.EngineStereoPan + (b.EngineStereoPan - a.EngineStereoPan) * frac;
             float activeMsl = a.ActiveMissilesCount + (b.ActiveMissilesCount - a.ActiveMissilesCount) * frac;
+            bool isJet = a.IsAtmosphericJet || b.IsAtmosphericJet;
+            float ab = a.Afterburner01 + (b.Afterburner01 - a.Afterburner01) * frac;
 
-            // Fusion engine fundamental pitch rises with acceleration (42 Hz -> 78 Hz) + turbine harmonic!
-            double baseFreq = 40.0 + throttle * 14.0 + accel * 34.0;
-            phaseBass    += 2.0 * System.Math.PI * baseFreq / SampleRate;
-            phaseMid     += 2.0 * System.Math.PI * (baseFreq * 2.01) / SampleRate;
-            phaseTurbine += 2.0 * System.Math.PI * (145.0 + accel * 210.0) / SampleRate;
-            phasePulse   += 2.0 * System.Math.PI * pulseHz / SampleRate;
+            float engSample;
+            if (isJet)
+            {
+                // Authentic Fighter Turbofan Jet Spool Whine (850..2150 Hz) + Supersonic Afterburner Broadband Roar!
+                double whineHz = 780.0 + throttle * 1180.0 + ab * 340.0;
+                double lowHz = 68.0 + throttle * 46.0 + ab * 55.0;
+                phaseBass    += 2.0 * System.Math.PI * lowHz / SampleRate;
+                phaseMid     += 2.0 * System.Math.PI * (lowHz * 1.98) / SampleRate;
+                phaseTurbine += 2.0 * System.Math.PI * whineHz / SampleRate;
+                phasePulse   += 2.0 * System.Math.PI * (whineHz * 1.503) / SampleRate;
 
-            float pulseMod = 0.72f + (0.14f + accel * 0.24f) * (float)System.Math.Sin(phasePulse);
-            float white = (float)(rng.NextDouble() * 2.0 - 1.0);
+                float white = (float)(rng.NextDouble() * 2.0 - 1.0);
+                float cut = 0.025f + throttle * 0.055f + ab * 0.16f;
+                lpNoise += cut * (white - lpNoise);
+                bpNoise += 0.14f * ((white - lpNoise) - bpNoise);
 
-            // Low-passed jet thruster roar (cutoff opens brightly as acceleration rises!)
-            float cut = 0.015f + accel * 0.085f;
-            lpNoise += cut * (white - lpNoise);
-            bpNoise += 0.22f * ((white - lpNoise) - bpNoise);
+                // Crisp compressor whine dominates at idle/taxi; deep roaring Mach crackle dominates in afterburner!
+                float turbine = ((float)System.Math.Sin(phaseTurbine) * 0.65f + (float)System.Math.Sin(phasePulse) * 0.35f) * (0.09f + throttle * 0.11f) * (1.0f - ab * 0.42f);
+                float jetWash = lpNoise * (0.32f + throttle * 0.42f + ab * 1.25f) + bpNoise * (0.14f + ab * 0.62f);
+                float burnerSub = (float)(System.Math.Sin(phaseBass) * 0.6 + System.Math.Sin(phaseMid) * 0.3) * (0.12f + ab * 0.65f);
+                // Afterburner turbulent low-frequency crackle modulation
+                float abCrackle = ab > 0.05f ? (0.82f + 0.28f * MathF.Sin((float)t * 47.0f + lpNoise * 6.0f)) : 1.0f;
 
-            float bass = (float)(System.Math.Sin(phaseBass) * 0.55 + System.Math.Sin(phaseMid) * 0.26);
-            float turbine = (float)System.Math.Sin(phaseTurbine) * (0.04f + accel * 0.09f);
-            float roar = lpNoise * (0.28f + accel * 0.95f) + bpNoise * (0.04f + accel * 0.22f);
+                engSample = (turbine + (jetWash * 0.72f + burnerSub * 0.55f) * abCrackle) * (0.28f + throttle * 0.25f + ab * 0.52f) * prox;
+            }
+            else
+            {
+                // Fusion engine fundamental pitch rises with acceleration (42 Hz -> 78 Hz) + turbine harmonic!
+                double baseFreq = 40.0 + throttle * 14.0 + accel * 34.0;
+                phaseBass    += 2.0 * System.Math.PI * baseFreq / SampleRate;
+                phaseMid     += 2.0 * System.Math.PI * (baseFreq * 2.01) / SampleRate;
+                phaseTurbine += 2.0 * System.Math.PI * (145.0 + accel * 210.0) / SampleRate;
+                phasePulse   += 2.0 * System.Math.PI * pulseHz / SampleRate;
 
-            float engGain = (0.14f + throttle * 0.14f + accel * 0.34f) * prox * pulseMod;
-            float engSample = (bass * 0.62f + turbine + roar * 0.58f) * engGain;
+                float pulseMod = 0.72f + (0.14f + accel * 0.24f) * (float)System.Math.Sin(phasePulse);
+                float white = (float)(rng.NextDouble() * 2.0 - 1.0);
+
+                // Low-passed jet thruster roar (cutoff opens brightly as acceleration rises!)
+                float cut = 0.015f + accel * 0.085f;
+                lpNoise += cut * (white - lpNoise);
+                bpNoise += 0.22f * ((white - lpNoise) - bpNoise);
+
+                float bass = (float)(System.Math.Sin(phaseBass) * 0.55 + System.Math.Sin(phaseMid) * 0.26);
+                float turbine = (float)System.Math.Sin(phaseTurbine) * (0.04f + accel * 0.09f);
+                float roar = lpNoise * (0.28f + accel * 0.95f) + bpNoise * (0.04f + accel * 0.22f);
+
+                float engGain = (0.14f + throttle * 0.14f + accel * 0.34f) * prox * pulseMod;
+                engSample = (bass * 0.62f + turbine + roar * 0.58f) * engGain;
+            }
 
             // Background fiery swoosh from airborne orange-plume missiles
             float mslSample = 0f;
@@ -635,6 +680,152 @@ public static class FilmAudioSynthesizer
             float s = (sub * 0.95f + shock + fireball * 0.92f + blastCrack + shrapnel) * 1.05f * ev.Intensity;
             left[idx] += s;
             right[idx] += s;
+        }
+    }
+
+    private static void AddCanopySealServo(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph = 0, phLatch = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float s = 0f;
+            if (f < 0.86f)
+            {
+                float u = f / 0.86f;
+                ph += 2.0 * System.Math.PI * (340.0 - 95.0 * u) / SampleRate;
+                float env = MathF.Sin(u * MathF.PI);
+                float hiss = (float)(rng.NextDouble() * 2.0 - 1.0) * 0.08f;
+                s = ((float)System.Math.Sin(ph) * 0.42f + (float)System.Math.Sin(ph * 2.0) * 0.18f + hiss) * env * 0.24f;
+            }
+            else
+            {
+                // Crisp pneumatic canopy lock clunk & pressure seal!
+                float u = (f - 0.86f) / 0.14f;
+                phLatch += 2.0 * System.Math.PI * (140.0 * MathF.Exp(-u * 6.0f) + 65.0) / SampleRate;
+                float clunk = (float)System.Math.Sin(phLatch) * MathF.Exp(-u * 9.0f) * 0.55f;
+                float hiss = (float)(rng.NextDouble() * 2.0 - 1.0) * MathF.Exp(-u * 5.0f) * 0.22f;
+                s = clunk + hiss;
+            }
+            s *= ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddJetAfterburnerIgnite(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phBoom = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            // Iconic F-16 burner-light "WHUMP!" ignition shock + roaring broadband surge
+            phBoom += 2.0 * System.Math.PI * (125.0 * MathF.Exp(-f * 9.0f) + 34.0) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.28f * MathF.Exp(-f * 2.5f) + 0.06f) * (w - lp);
+            float thump = MathF.Tanh((float)System.Math.Sin(phBoom) * 2.2f) * MathF.Exp(-f * 4.5f) * 0.78f;
+            float roar = lp * MathF.Pow(f, 0.25f) * MathF.Exp(-f * 1.4f) * 0.85f;
+            float s = (thump + roar) * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddGearAndWingFoldServo(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            ph1 += 2.0 * System.Math.PI * (190.0 + 165.0 * MathF.Sin(f * MathF.PI)) / SampleRate;
+            ph2 += 2.0 * System.Math.PI * (420.0 + 110.0 * f) / SampleRate;
+            float env = MathF.Sin(f * MathF.PI);
+            float motor = ((float)System.Math.Sin(ph1) * 0.45f + (float)System.Math.Sin(ph2) * 0.22f) * env * 0.26f;
+            // Heavy wing-lock mechanical thud at end of travel (f = 0.88)
+            float lockThud = f > 0.86f ? (float)(rng.NextDouble() * 2.0 - 1.0) * MathF.Exp(-(f - 0.86f) * 45.0f) * 0.42f : 0f;
+            float s = (motor + lockThud) * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddGau20CannonBurst(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Signature F-16 M61A1 / GAU-20 Vulcan 6000 RPM (100 Hz) brutal "BRRRRRRT" rotary cannon burst!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phGun = 0, phHarm = 0, phSub = 0;
+        float lp = 0f;
+        double fireRateHz = 96.0 * ev.PitchScale;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = System.Math.Min(1f, f * 24f) * System.Math.Min(1f, (1f - f) * 14f);
+
+            phGun  += 2.0 * System.Math.PI * fireRateHz / SampleRate;
+            phHarm += 2.0 * System.Math.PI * (fireRateHz * 3.01) / SampleRate;
+            phSub  += 2.0 * System.Math.PI * (fireRateHz * 0.5) / SampleRate;
+
+            // Sharp asymmetric rotary impulse sawtooth + supersonic muzzle crack noise
+            float cycle = (float)((phGun / (2.0 * System.Math.PI)) % 1.0);
+            float pulse = MathF.Exp(-cycle * 5.5f);
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.34f * (w - lp);
+
+            float brrrt = MathF.Tanh((pulse * 1.4f + (float)System.Math.Sin(phHarm) * 0.35f + (float)System.Math.Sin(phSub) * 0.45f) * 1.8f);
+            float muzzleCrack = lp * (0.45f + 0.85f * pulse);
+            float s = (brrrt * 0.58f + muzzleCrack * 0.54f) * env * 0.72f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddSonicFlybyWhoosh(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        float lp = 0f;
+        double ph = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            // Dramatic stereo pan sweep left->right + Doppler pitch drop!
+            float pan = -0.85f + 1.70f * f;
+            GetPanGains(pan, out float gL, out float gR);
+            float doppler = 1.45f - 0.85f * f;
+            ph += 2.0 * System.Math.PI * (240.0 * doppler) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.04f + 0.24f * MathF.Sin(f * MathF.PI)) * (w - lp);
+            float env = MathF.Pow(MathF.Sin(f * MathF.PI), 1.4f);
+            float s = (lp * 0.85f + (float)System.Math.Sin(ph) * 0.18f) * env * 0.65f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
         }
     }
 

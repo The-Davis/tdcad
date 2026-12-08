@@ -145,6 +145,10 @@ public partial class FilmStudioDialog : Window
             _ => (1280, 720)
         };
 
+        string targetDir = scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
+            ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(_modelBaseDir)
+            : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(_modelBaseDir);
+
         return new FilmProjectConfig
         {
             ScenarioId = scenarioId,
@@ -153,15 +157,16 @@ public partial class FilmStudioDialog : Window
             Fps = fps,
             Width = w,
             Height = h,
-            ModelBaseDirectory = _modelBaseDir
+            ModelBaseDirectory = targetDir
         };
     }
 
     private void BuildSequenceFromUi()
     {
-        StatusText.Text = "Loading Avenger modular meshes and simulating procedural choreography...";
         var cfg = ReadConfigFromUi();
-        _cachedAssets ??= new FilmAssetLibrary(_modelBaseDir);
+        StatusText.Text = $"Loading modular meshes & landscape for {cfg.ScenarioId}...";
+        if (_cachedAssets is null || !string.Equals(_cachedAssets.BaseDirectory, cfg.ModelBaseDirectory, StringComparison.OrdinalIgnoreCase))
+            _cachedAssets = new FilmAssetLibrary(cfg.ModelBaseDirectory);
         _director = FilmStudioRegistry.CreateDirector(cfg, _cachedAssets);
         _assetsUploaded = false;
 
@@ -200,15 +205,17 @@ public partial class FilmStudioDialog : Window
         {
             Directory.CreateDirectory(keyframeDir);
             int total = _director.Frames.Count;
-            // Capture 6 representative showcase keyframes spanning every major beat!
+            // Capture 8 representative showcase keyframes spanning every major beat!
             kfSet =
             [
-                (int)(total * 0.14),
-                (int)(total * 0.30),
-                (int)(total * 0.48),
+                (int)(total * 0.05),
+                (int)(total * 0.16),
+                (int)(total * 0.27),
+                (int)(total * 0.38),
+                (int)(total * 0.54),
                 (int)(total * 0.65),
                 (int)(total * 0.78),
-                (int)(total * 0.87)
+                (int)(total * 0.90)
             ];
         }
 
