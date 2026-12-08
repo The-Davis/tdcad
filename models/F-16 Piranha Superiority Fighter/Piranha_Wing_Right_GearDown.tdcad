@@ -1,0 +1,212 @@
+﻿# ============================================================================
+# F-16 PIRANHA SUPERIORITY FIGHTER — MODERNIZED RIGHT (STARBOARD) WING (GEAR OPEN / EXTENDED)
+# Avenger-Faction Forward-Swept Supercritical Cambered Airfoil + Wing Gear Bay
+# Local Origin (0,0,0) = Root Fold-Hinge Pivot | Attack: ROT 0 0 +/-30 | Landed: ROT 0 0 +/-2
+# ============================================================================
+UNIT meters
+
+MAT pw_skin_sage COLOR #F5FAF5 ROUGH 0.44 METAL 0.56 TEXTURE "textures/piranha_wing_skin_sage.png"
+MAT pw_belly_olive COLOR #F2F7F2 ROUGH 0.5 METAL 0.52 TEXTURE "textures/piranha_wing_belly_olive.png"
+MAT pw_bay_primer COLOR #F5F5EB ROUGH 0.54 TEXTURE "textures/piranha_gear_bay_interior.png"
+MAT pw_tire_rubber COLOR #F0F0F5 ROUGH 0.84 METAL 0.06 TEXTURE "textures/piranha_tire_tread.png"
+MAT pw_gunmetal COLOR #3D454C ROUGH 0.4 METAL 0.82
+MAT pw_titanium COLOR #808A94 ROUGH 0.3 METAL 0.88
+MAT pw_chrome COLOR #D6E0EB ROUGH 0.12 METAL 0.96
+MAT pw_sage_solid COLOR #8CA18C ROUGH 0.46 METAL 0.52
+MAT pw_olive_solid COLOR #57694F ROUGH 0.48 METAL 0.5
+MAT pw_ochre_trim COLOR #C79429 ROUGH 0.38 METAL 0.32
+MAT pw_copper COLOR #AD6B3D ROUGH 0.28 METAL 0.88
+MAT pw_hydro_red COLOR #C23329 ROUGH 0.36 METAL 0.45
+MAT pw_nav_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.2
+MAT pw_nav_green COLOR #29FF61 ROUGH 0.14 METAL 0.1 EMISSIVE 3.2
+MAT pw_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+MAT pw_bay_lamp COLOR #FFD68F ROUGH 0.18 METAL 0.1 EMISSIVE 2.4
+
+LAYER piranha_wing_right
+LAYER piranha_wing_gear_bay
+
+BEGIN SUBMODEL wing_gear_door_fwd
+  QUAD pw_belly_olive 0.775 -0.0252 -0.1808   -0.775 0.0252 0.1808   -0.775 0.0452 -0.3631   0.775 -0.0004 -0.8117 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_gear_bay
+  QUAD pw_bay_primer 0.775 0.0108 -0.1808   0.775 0.0356 -0.8117   -0.775 0.0812 -0.3631   -0.775 0.0612 0.1808 UV 0 1 0 0 1 0 1 1 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal 0.775 -0.0252 -0.1808   0.775 0.0108 -0.1808   -0.775 0.0612 0.1808   -0.775 0.0252 0.1808 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal -0.775 0.0452 -0.3631   -0.775 0.0812 -0.3631   0.775 0.0356 -0.8117   0.775 -0.0004 -0.8117 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal 0.775 -0.0004 -0.8117   0.775 0.0356 -0.8117   0.775 0.0108 -0.1808   0.775 -0.0252 -0.1808 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal -0.775 0.0252 0.1808   -0.775 0.0612 0.1808   -0.775 0.0812 -0.3631   -0.775 0.0452 -0.3631 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  BOX pw_titanium POS 0 0.0592 -0.2937 SIZE 1.25 0.024 0.055 LAYER piranha_wing_gear_bay
+  BOX pw_ochre_trim POS 0 0.0632 -0.5537 SIZE 1.1 0.018 0.04 LAYER piranha_wing_gear_bay
+END SUBMODEL
+
+BEGIN SUBMODEL wing_gear_door_aft
+  QUAD pw_belly_olive 0.775 -0.0452 0.3631   -0.775 0.0004 0.8117   -0.775 0.0204 0.2678   0.775 -0.0204 -0.2678 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_gear_bay
+  QUAD pw_bay_primer 0.775 -0.0092 0.3631   0.775 0.0156 -0.2678   -0.775 0.0564 0.2678   -0.775 0.0364 0.8117 UV 0 1 0 0 1 0 1 1 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal 0.775 -0.0452 0.3631   0.775 -0.0092 0.3631   -0.775 0.0364 0.8117   -0.775 0.0004 0.8117 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal -0.775 0.0204 0.2678   -0.775 0.0564 0.2678   0.775 0.0156 -0.2678   0.775 -0.0204 -0.2678 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal 0.775 -0.0204 -0.2678   0.775 0.0156 -0.2678   0.775 -0.0092 0.3631   0.775 -0.0452 0.3631 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  QUAD pw_gunmetal -0.775 0.0004 0.8117   -0.775 0.0364 0.8117   -0.775 0.0564 0.2678   -0.775 0.0204 0.2678 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+  BOX pw_titanium POS 0 0.0368 0.2937 SIZE 1.25 0.024 0.055 LAYER piranha_wing_gear_bay
+  BOX pw_ochre_trim POS 0 0.0408 0.5537 SIZE 1.1 0.018 0.04 LAYER piranha_wing_gear_bay
+END SUBMODEL
+
+QUAD pw_skin_sage 0 0 1.75   0 0.1792 1.575   -0.3 0.1736 1.6195   -0.3 0 1.79 UV 0 1 0 0.95 0.05 0.95 0.05 1 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 0 1.75   -0.3 0 1.79   -0.3 -0.124 1.6195   0 -0.128 1.575 UV 0 1 0.05 1 0.05 0.95 0 0.95 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.1792 1.575   0 0.288 1.26   -0.3 0.279 1.3126   -0.3 0.1736 1.6195 UV 0 0.95 0 0.86 0.05 0.86 0.05 0.95 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.128 1.575   -0.3 -0.124 1.6195   -0.3 -0.2108 1.3126   0 -0.2176 1.26 UV 0 0.95 0.05 0.95 0.05 0.86 0 0.86 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.288 1.26   0 0.3456 0.77   -0.3 0.3348 0.8352   -0.3 0.279 1.3126 UV 0 0.86 0 0.72 0.05 0.72 0.05 0.86 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.2176 1.26   -0.3 -0.2108 1.3126   -0.3 -0.2604 0.8352   0 -0.2688 0.77 UV 0 0.86 0.05 0.86 0.05 0.72 0 0.72 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.3456 0.77   0 0.352 0.175   -0.3 0.341 0.2555   -0.3 0.3348 0.8352 UV 0 0.72 0 0.55 0.05 0.55 0.05 0.72 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.2688 0.77   -0.3 -0.2604 0.8352   -0.3 -0.2666 0.2555   0 -0.2752 0.175 UV 0 0.72 0.05 0.72 0.05 0.55 0 0.55 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.352 0.175   0 0.2816 -0.525   -0.3 0.2728 -0.4265   -0.3 0.341 0.2555 UV 0 0.55 0 0.35 0.05 0.35 0.05 0.55 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.2752 0.175   -0.3 -0.2666 0.2555   -0.3 -0.2108 -0.4265   0 -0.2176 -0.525 UV 0 0.55 0.05 0.55 0.05 0.35 0 0.35 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.2816 -0.525   0 0.1664 -1.12   -0.3 0.1612 -1.0062   -0.3 0.2728 -0.4265 UV 0 0.35 0 0.18 0.05 0.18 0.05 0.35 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.2176 -0.525   -0.3 -0.2108 -0.4265   -0.3 -0.1116 -1.0062   0 -0.1152 -1.12 UV 0 0.35 0.05 0.35 0.05 0.18 0 0.18 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.1664 -1.12   0 0.064 -1.54   -0.3 0.062 -1.4154   -0.3 0.1612 -1.0062 UV 0 0.18 0 0.06 0.05 0.06 0.05 0.18 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.1152 -1.12   -0.3 -0.1116 -1.0062   -0.3 -0.0434 -1.4154   0 -0.0448 -1.54 UV 0 0.18 0.05 0.18 0.05 0.06 0 0.06 LAYER piranha_wing_right
+QUAD pw_skin_sage 0 0.064 -1.54   0 0 -1.75   -0.3 0 -1.62   -0.3 0.062 -1.4154 UV 0 0.06 0 0 0.05 0 0.05 0.06 LAYER piranha_wing_right
+QUAD pw_belly_olive 0 -0.0448 -1.54   -0.3 -0.0434 -1.4154   -0.3 0 -1.62   0 0 -1.75 UV 0 0.06 0.05 0.06 0.05 0 0 0 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0 1.79   -0.3 0.1736 1.6195   -1.85 0.14 1.873   -1.85 0 2.02 UV 0.05 1 0.05 0.95 0.3 0.95 0.3 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 0 1.79   -1.85 0 2.02   -1.85 -0.1 1.873   -0.3 -0.124 1.6195 UV 0.05 1 0.3 1 0.3 0.95 0.05 0.95 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.1736 1.6195   -0.3 0.279 1.3126   -1.85 0.225 1.6084   -1.85 0.14 1.873 UV 0.05 0.95 0.05 0.86 0.3 0.86 0.3 0.95 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 -0.124 1.6195   -1.85 -0.1 1.873   -1.85 -0.17 1.6084   -0.3 -0.2108 1.3126 UV 0.05 0.95 0.3 0.95 0.3 0.86 0.05 0.86 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.279 1.3126   -0.3 0.3348 0.8352   -1.85 0.27 1.1968   -1.85 0.225 1.6084 UV 0.05 0.86 0.05 0.72 0.3 0.72 0.3 0.86 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 -0.2108 1.3126   -1.85 -0.17 1.6084   -1.85 -0.21 1.1968   -0.3 -0.2604 0.8352 UV 0.05 0.86 0.3 0.86 0.3 0.72 0.05 0.72 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.3348 0.8352   -0.3 0.341 0.2555   -1.85 0.275 0.697   -1.85 0.27 1.1968 UV 0.05 0.72 0.05 0.55 0.3 0.55 0.3 0.72 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.341 0.2555   -0.3 0.2728 -0.4265   -1.85 0.22 0.109   -1.85 0.275 0.697 UV 0.05 0.55 0.05 0.35 0.3 0.35 0.3 0.55 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.2728 -0.4265   -0.3 0.1612 -1.0062   -1.85 0.13 -0.3908   -1.85 0.22 0.109 UV 0.05 0.35 0.05 0.18 0.3 0.18 0.3 0.35 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 -0.2108 -0.4265   -1.85 -0.17 0.109   -1.85 -0.09 -0.3908   -0.3 -0.1116 -1.0062 UV 0.05 0.35 0.3 0.35 0.3 0.18 0.05 0.18 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.1612 -1.0062   -0.3 0.062 -1.4154   -1.85 0.05 -0.7436   -1.85 0.13 -0.3908 UV 0.05 0.18 0.05 0.06 0.3 0.06 0.3 0.18 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 -0.1116 -1.0062   -1.85 -0.09 -0.3908   -1.85 -0.035 -0.7436   -0.3 -0.0434 -1.4154 UV 0.05 0.18 0.3 0.18 0.3 0.06 0.05 0.06 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.3 0.062 -1.4154   -0.3 0 -1.62   -1.85 0 -0.92   -1.85 0.05 -0.7436 UV 0.05 0.06 0.05 0 0.3 0 0.3 0.06 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.3 -0.0434 -1.4154   -1.85 -0.035 -0.7436   -1.85 0 -0.92   -0.3 0 -1.62 UV 0.05 0.06 0.3 0.06 0.3 0 0.05 0 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0 2.02   -1.85 0.14 1.873   -3.85 0.07 2.332   -3.85 0 2.44 UV 0.3 1 0.3 0.95 0.63 0.95 0.63 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 0 2.02   -3.85 0 2.44   -3.85 -0.05 2.332   -1.85 -0.1 1.873 UV 0.3 1 0.63 1 0.63 0.95 0.3 0.95 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.14 1.873   -1.85 0.225 1.6084   -3.85 0.1125 2.1376   -3.85 0.07 2.332 UV 0.3 0.95 0.3 0.86 0.63 0.86 0.63 0.95 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.1 1.873   -3.85 -0.05 2.332   -3.85 -0.085 2.1376   -1.85 -0.17 1.6084 UV 0.3 0.95 0.63 0.95 0.63 0.86 0.3 0.86 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.225 1.6084   -1.85 0.27 1.1968   -3.85 0.135 1.8352   -3.85 0.1125 2.1376 UV 0.3 0.86 0.3 0.72 0.63 0.72 0.63 0.86 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.17 1.6084   -3.85 -0.085 2.1376   -3.85 -0.105 1.8352   -1.85 -0.21 1.1968 UV 0.3 0.86 0.63 0.86 0.63 0.72 0.3 0.72 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.27 1.1968   -1.85 0.275 0.697   -3.85 0.1375 1.468   -3.85 0.135 1.8352 UV 0.3 0.72 0.3 0.55 0.63 0.55 0.63 0.72 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.21 1.1968   -3.85 -0.105 1.8352   -3.85 -0.1075 1.468   -1.85 -0.215 0.697 UV 0.3 0.72 0.63 0.72 0.63 0.55 0.3 0.55 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.275 0.697   -1.85 0.22 0.109   -3.85 0.11 1.036   -3.85 0.1375 1.468 UV 0.3 0.55 0.3 0.35 0.63 0.35 0.63 0.55 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.215 0.697   -3.85 -0.1075 1.468   -3.85 -0.085 1.036   -1.85 -0.17 0.109 UV 0.3 0.55 0.63 0.55 0.63 0.35 0.3 0.35 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.22 0.109   -1.85 0.13 -0.3908   -3.85 0.065 0.6688   -3.85 0.11 1.036 UV 0.3 0.35 0.3 0.18 0.63 0.18 0.63 0.35 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.17 0.109   -3.85 -0.085 1.036   -3.85 -0.045 0.6688   -1.85 -0.09 -0.3908 UV 0.3 0.35 0.63 0.35 0.63 0.18 0.3 0.18 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.13 -0.3908   -1.85 0.05 -0.7436   -3.85 0.025 0.4096   -3.85 0.065 0.6688 UV 0.3 0.18 0.3 0.06 0.63 0.06 0.63 0.18 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.09 -0.3908   -3.85 -0.045 0.6688   -3.85 -0.0175 0.4096   -1.85 -0.035 -0.7436 UV 0.3 0.18 0.63 0.18 0.63 0.06 0.3 0.06 LAYER piranha_wing_right
+QUAD pw_skin_sage -1.85 0.05 -0.7436   -1.85 0 -0.92   -3.85 0 0.28   -3.85 0.025 0.4096 UV 0.3 0.06 0.3 0 0.63 0 0.63 0.06 LAYER piranha_wing_right
+QUAD pw_belly_olive -1.85 -0.035 -0.7436   -3.85 -0.0175 0.4096   -3.85 0 0.28   -1.85 0 -0.92 UV 0.3 0.06 0.63 0.06 0.63 0 0.3 0 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0 2.44   -3.85 0.07 2.332   -6.1 0.0364 2.791   -6.1 0 2.86 UV 0.63 1 0.63 0.95 1 0.95 1 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 0 2.44   -6.1 0 2.86   -6.1 -0.026 2.791   -3.85 -0.05 2.332 UV 0.63 1 1 1 1 0.95 0.63 0.95 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.07 2.332   -3.85 0.1125 2.1376   -6.1 0.0585 2.6668   -6.1 0.0364 2.791 UV 0.63 0.95 0.63 0.86 1 0.86 1 0.95 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.05 2.332   -6.1 -0.026 2.791   -6.1 -0.0442 2.6668   -3.85 -0.085 2.1376 UV 0.63 0.95 1 0.95 1 0.86 0.63 0.86 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.1125 2.1376   -3.85 0.135 1.8352   -6.1 0.0702 2.4736   -6.1 0.0585 2.6668 UV 0.63 0.86 0.63 0.72 1 0.72 1 0.86 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.085 2.1376   -6.1 -0.0442 2.6668   -6.1 -0.0546 2.4736   -3.85 -0.105 1.8352 UV 0.63 0.86 1 0.86 1 0.72 0.63 0.72 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.135 1.8352   -3.85 0.1375 1.468   -6.1 0.0715 2.239   -6.1 0.0702 2.4736 UV 0.63 0.72 0.63 0.55 1 0.55 1 0.72 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.105 1.8352   -6.1 -0.0546 2.4736   -6.1 -0.0559 2.239   -3.85 -0.1075 1.468 UV 0.63 0.72 1 0.72 1 0.55 0.63 0.55 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.1375 1.468   -3.85 0.11 1.036   -6.1 0.0572 1.963   -6.1 0.0715 2.239 UV 0.63 0.55 0.63 0.35 1 0.35 1 0.55 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.1075 1.468   -6.1 -0.0559 2.239   -6.1 -0.0442 1.963   -3.85 -0.085 1.036 UV 0.63 0.55 1 0.55 1 0.35 0.63 0.35 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.11 1.036   -3.85 0.065 0.6688   -6.1 0.0338 1.7284   -6.1 0.0572 1.963 UV 0.63 0.35 0.63 0.18 1 0.18 1 0.35 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.085 1.036   -6.1 -0.0442 1.963   -6.1 -0.0234 1.7284   -3.85 -0.045 0.6688 UV 0.63 0.35 1 0.35 1 0.18 0.63 0.18 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.065 0.6688   -3.85 0.025 0.4096   -6.1 0.013 1.5628   -6.1 0.0338 1.7284 UV 0.63 0.18 0.63 0.06 1 0.06 1 0.18 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.045 0.6688   -6.1 -0.0234 1.7284   -6.1 -0.0091 1.5628   -3.85 -0.0175 0.4096 UV 0.63 0.18 1 0.18 1 0.06 0.63 0.06 LAYER piranha_wing_right
+QUAD pw_skin_sage -3.85 0.025 0.4096   -3.85 0 0.28   -6.1 0 1.48   -6.1 0.013 1.5628 UV 0.63 0.06 0.63 0 1 0 1 0.06 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.85 -0.0175 0.4096   -6.1 -0.0091 1.5628   -6.1 0 1.48   -3.85 0 0.28 UV 0.63 0.06 1 0.06 1 0 0.63 0 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0 1.75   0 0.1792 1.575   0 -0.128 1.575   0 0 1.75 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.1792 1.575   0 0.288 1.26   0 -0.2176 1.26   0 -0.128 1.575 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.288 1.26   0 0.3456 0.77   0 -0.2688 0.77   0 -0.2176 1.26 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.3456 0.77   0 0.352 0.175   0 -0.2752 0.175   0 -0.2688 0.77 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.352 0.175   0 0.2816 -0.525   0 -0.2176 -0.525   0 -0.2752 0.175 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.2816 -0.525   0 0.1664 -1.12   0 -0.1152 -1.12   0 -0.2176 -0.525 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.1664 -1.12   0 0.064 -1.54   0 -0.0448 -1.54   0 -0.1152 -1.12 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal 0 0.064 -1.54   0 0 -1.75   0 0 -1.75   0 -0.0448 -1.54 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0 2.86   -6.1 0 2.86   -6.1 -0.026 2.791   -6.1 0.0364 2.791 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0364 2.791   -6.1 -0.026 2.791   -6.1 -0.0442 2.6668   -6.1 0.0585 2.6668 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0585 2.6668   -6.1 -0.0442 2.6668   -6.1 -0.0546 2.4736   -6.1 0.0702 2.4736 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0702 2.4736   -6.1 -0.0546 2.4736   -6.1 -0.0559 2.239   -6.1 0.0715 2.239 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0715 2.239   -6.1 -0.0559 2.239   -6.1 -0.0442 1.963   -6.1 0.0572 1.963 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0572 1.963   -6.1 -0.0442 1.963   -6.1 -0.0234 1.7284   -6.1 0.0338 1.7284 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.0338 1.7284   -6.1 -0.0234 1.7284   -6.1 -0.0091 1.5628   -6.1 0.013 1.5628 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -6.1 0.013 1.5628   -6.1 -0.0091 1.5628   -6.1 0 1.48   -6.1 0 1.48 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_bay_primer -0.3 0.2248 0.8352   -1.85 0.17 1.1968   -1.85 0.13 0.109   -0.3 0.1728 -0.4265 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_gear_bay
+QUAD pw_bay_primer -0.3 -0.2604 0.8352   -0.3 0.2248 0.8352   -1.85 0.17 1.1968   -1.85 -0.21 1.1968 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+QUAD pw_bay_primer -1.85 -0.17 0.109   -1.85 0.13 0.109   -0.3 0.1728 -0.4265   -0.3 -0.2108 -0.4265 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+QUAD pw_bay_primer -0.3 -0.2108 -0.4265   -0.3 0.1728 -0.4265   -0.3 0.2248 0.8352   -0.3 -0.2604 0.8352 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+QUAD pw_bay_primer -1.85 -0.21 1.1968   -1.85 0.17 1.1968   -1.85 0.13 0.109   -1.85 -0.17 0.109 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_gear_bay
+CYL pw_hydro_red POS -0.56 0.08 0.56 RAD 0.048 LEN 0.38 SEG 12 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_ochre_trim POS -1.54 0.06 0.58 RAD 0.052 LEN 0.32 SEG 12 ROT 90 0 0 LAYER piranha_wing_gear_bay
+CYL pw_copper POS -1.075 0.11 0.72 RAD 0.016 LEN 1.34 SEG 8 ROT 0 0 90 LAYER piranha_wing_gear_bay
+BOX pw_bay_lamp POS -1.075 0.1 -0.05 SIZE 0.28 0.022 0.09 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -0.52 -0.2532 0.8865 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -0.52 -0.205 -0.3505 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -1.08 -0.235 1.0172 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -1.08 -0.1903 -0.157 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -1.62 -0.2175 1.1431 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -1.62 -0.1761 0.0295 RAD 0.024 LEN 0.14 SEG 10 ROT 0 0 90 LAYER piranha_wing_gear_bay
+CYL pw_titanium POS -0.03 0.04 -1.25 RAD 0.11 LEN 0.34 SEG 16 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_chrome POS -0.02 0.04 -1.25 RAD 0.065 LEN 0.44 SEG 14 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_titanium POS -0.03 0.04 -0.45 RAD 0.11 LEN 0.34 SEG 16 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_chrome POS -0.02 0.04 -0.45 RAD 0.065 LEN 0.44 SEG 14 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_titanium POS -0.03 0.04 0.35 RAD 0.11 LEN 0.34 SEG 16 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_chrome POS -0.02 0.04 0.35 RAD 0.065 LEN 0.44 SEG 14 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_titanium POS -0.03 0.04 1.15 RAD 0.11 LEN 0.34 SEG 16 ROT 90 0 0 LAYER piranha_wing_right
+CYL pw_chrome POS -0.02 0.04 1.15 RAD 0.065 LEN 0.44 SEG 14 ROT 90 0 0 LAYER piranha_wing_right
+BOX pw_olive_solid POS -0.36 0.31 -0.1 SIZE 0.46 0.14 1.65 LAYER piranha_wing_right
+WEDGE pw_olive_solid POS -0.36 0.31 0.94 SIZE 0.46 0.14 0.44 LAYER piranha_wing_right
+WEDGE pw_gunmetal POS -0.36 0.31 -1.14 SIZE 0.46 0.14 0.44 ROT 0 180 0 LAYER piranha_wing_right
+QUAD pw_skin_sage -0.02 0.11 2.55   -0.02 0.11 1.72   -0.92 0.11 1.87   -0.34 0.11 2.26 UV 0 1 0 0.8 0.2 0.8 0.1 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -0.02 -0.07 2.55   -0.34 -0.07 2.26   -0.92 -0.07 1.87   -0.02 -0.07 1.72 UV 0 1 0.1 1 0.2 0.8 0 0.8 LAYER piranha_wing_right
+QUAD pw_gunmetal -0.02 -0.07 2.55   -0.02 0.11 2.55   -0.34 0.11 2.26   -0.34 -0.07 2.26 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -0.34 -0.07 2.26   -0.34 0.11 2.26   -0.92 0.11 1.87   -0.92 -0.07 1.87 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+BOX pw_gunmetal POS -2.18 0.2569 0.7961 SIZE 0.032 0.14 2.0241 LAYER piranha_wing_right
+BOX pw_ochre_trim POS -2.18 0.3319 0.7961 SIZE 0.036 0.022 1.8622 LAYER piranha_wing_right
+BOX pw_gunmetal POS -2.65 0.18 0.5586 SIZE 0.68 0.036 0.3 ROT 0 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -2.65 0.2 0.4586 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -2.65 0.2 0.5086 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -2.65 0.2 0.5586 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -2.65 0.2 0.6086 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -2.65 0.2 0.6586 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_gunmetal POS -3.57 0.1283 0.9743 SIZE 0.68 0.036 0.3 ROT 0 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -3.57 0.1483 0.8743 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -3.57 0.1483 0.9243 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -3.57 0.1483 0.9743 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -3.57 0.1483 1.0243 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+BOX pw_titanium POS -3.57 0.1483 1.0743 SIZE 0.6 0.015 0.024 ROT 18 22 0 LAYER piranha_wing_right
+QUAD pw_olive_solid -2 0.0481 -0.6715   -2 -0.2458 -1.2506   -3.82 -0.1823 -0.055   -3.82 0.0254 0.3814 UV 0 1 0 0 1 0 1 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -2 -0.0481 -0.6715   -3.82 -0.0254 0.3814   -3.82 -0.2063 -0.055   -2 -0.2698 -1.2506 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -2 -0.0481 -0.6715   -2 0.0481 -0.6715   -3.82 0.0254 0.3814   -3.82 -0.0254 0.3814 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -3.82 -0.2063 -0.055   -3.82 -0.1823 -0.055   -2 -0.2458 -1.2506   -2 -0.2698 -1.2506 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -2 0.0481 -0.6715   -2 -0.2458 -1.2506   -2 -0.2698 -1.2506   -2 -0.0481 -0.6715 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal -3.82 0.0254 0.3814   -3.82 -0.0254 0.3814   -3.82 -0.2063 -0.055   -3.82 -0.1823 -0.055 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_sage_solid -3.92 0.0246 0.4241   -3.92 -0.0474 0.0011   -5.95 -0.0279 1.188   -5.95 0.0138 1.4716 UV 0 1 0 0 1 0 1 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -3.92 -0.0246 0.4241   -5.95 -0.0138 1.4716   -5.95 -0.0519 1.188   -3.92 -0.0714 0.0011 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -3.92 -0.0246 0.4241   -3.92 0.0246 0.4241   -5.95 0.0138 1.4716   -5.95 -0.0138 1.4716 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -5.95 -0.0519 1.188   -5.95 -0.0279 1.188   -3.92 -0.0474 0.0011   -3.92 -0.0714 0.0011 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -3.92 0.0246 0.4241   -3.92 -0.0474 0.0011   -3.92 -0.0714 0.0011   -3.92 -0.0246 0.4241 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal -5.95 0.0138 1.4716   -5.95 -0.0138 1.4716   -5.95 -0.0519 1.188   -5.95 -0.0279 1.188 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -2.1 0.0739 2.2312   -2.1 0.0469 1.983   -5.85 0.0143 2.7671   -5.85 0.0439 2.8952 UV 0 1 0 0 1 0 1 1 LAYER piranha_wing_right
+QUAD pw_belly_olive -2.1 0.0499 2.2312   -5.85 0.0199 2.8952   -5.85 -0.0143 2.7671   -2.1 -0.0469 1.983 UV 0 1 1 1 1 0 0 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -2.1 0.0499 2.2312   -2.1 0.0739 2.2312   -5.85 0.0439 2.8952   -5.85 0.0199 2.8952 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -5.85 -0.0143 2.7671   -5.85 0.0143 2.7671   -2.1 0.0469 1.983   -2.1 -0.0469 1.983 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+QUAD pw_gunmetal -2.1 0.0739 2.2312   -2.1 0.0469 1.983   -2.1 -0.0469 1.983   -2.1 0.0499 2.2312 UV 0 0 1 0 1 1 0 1 LAYER piranha_wing_right
+QUAD pw_gunmetal -5.85 0.0439 2.8952   -5.85 0.0199 2.8952   -5.85 -0.0143 2.7671   -5.85 0.0143 2.7671 UV 0 0 0 1 1 1 1 0 LAYER piranha_wing_right
+BOX pw_gunmetal POS -2.35 -0.2425 -0.5 SIZE 0.085 0.11 0.72 LAYER piranha_wing_right
+WEDGE pw_titanium POS -2.35 -0.2425 -0.98 SIZE 0.085 0.11 0.24 ROT 0 180 0 LAYER piranha_wing_right
+CYL pw_chrome POS -2.35 0 -0.76 RAD 0.008 LEN 0.26 SEG 6 ROT 90 0 0 LAYER piranha_wing_right
+BOX pw_gunmetal POS -3.6 -0.1738 0.25 SIZE 0.085 0.11 0.72 LAYER piranha_wing_right
+WEDGE pw_titanium POS -3.6 -0.1738 -0.23 SIZE 0.085 0.11 0.24 ROT 0 180 0 LAYER piranha_wing_right
+CYL pw_chrome POS -3.6 0 -0.01 RAD 0.008 LEN 0.26 SEG 6 ROT 90 0 0 LAYER piranha_wing_right
+BOX pw_gunmetal POS -4.95 -0.1342 0.9867 SIZE 0.085 0.11 0.72 LAYER piranha_wing_right
+WEDGE pw_titanium POS -4.95 -0.1342 0.5067 SIZE 0.085 0.11 0.24 ROT 0 180 0 LAYER piranha_wing_right
+CYL pw_chrome POS -4.95 0 0.7267 RAD 0.008 LEN 0.26 SEG 6 ROT 90 0 0 LAYER piranha_wing_right
+BOX pw_olive_solid POS -2.9 -0.18 1 SIZE 0.11 0.24 1.48 LAYER piranha_wing_right
+WEDGE pw_gunmetal POS -2.9 -0.18 1.92 SIZE 0.11 0.24 0.36 LAYER piranha_wing_right
+BOX pw_titanium POS -2.9 -0.29 0.92 SIZE 0.14 0.06 1.72 LAYER piranha_wing_right
+PT mount_hound_inboard -2.9 -0.44 0.92 LAYER piranha_wing_right
+BOX pw_gunmetal POS -6.14 0 2.18 SIZE 0.12 0.14 1.82 LAYER piranha_wing_right
+BOX pw_titanium POS -6.21 0 2.15 SIZE 0.05 0.09 1.96 LAYER piranha_wing_right
+WEDGE pw_olive_solid POS -6.14 0 3.24 SIZE 0.12 0.13 0.3 LAYER piranha_wing_right
+BOX pw_nav_green POS -6.18 0.02 2.98 SIZE 0.06 0.06 0.16 LAYER piranha_wing_right
+BOX pw_taxi_light POS -6.14 0.01 1.24 SIZE 0.05 0.05 0.07 LAYER piranha_wing_right
+PT mount_hound_wingtip -6.22 -0.02 2.15 LAYER piranha_wing_right
+
+REF #wing_gear_door_fwd POS -1.075 -0.2352 1.016 ROT -88 0 0 LAYER piranha_wing_gear_bay
+REF #wing_gear_door_aft POS -1.075 -0.1904 -0.1588 ROT 84 0 0 LAYER piranha_wing_gear_bay
+REF Piranha_WingGear_Extended.tdcad POS -1.05 0.03 -0.18 LAYER piranha_wing_gear_bay

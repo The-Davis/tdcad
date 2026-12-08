@@ -895,6 +895,242 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesFourValidPiranhaHoundPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_ph_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GeneratePiranhaHoundTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "hound_body_plating.png",
+                "hound_fin_titanium.png",
+                "hound_radome_ceramic.png",
+                "hound_nozzle_glow.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated Hound texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 1024, $"Hound texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PiranhaHoundBuilder_ProducesHighResAerospaceMissileWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_ph_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PiranhaHoundBuilder.BuildStandaloneHound(tempDir);
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.True(rep.TotalElements > 500, $"Expected high-res Hound missile (>500 elements), got {rep.TotalElements}");
+            Assert.True(File.Exists(rep.MissileSubmodelPath));
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.MissileSubmodelPath), rep.MissileSubmodelPath);
+            Assert.Empty(doc.Diagnostics);
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 1_500, $"Expected high-res Hound mesh (>1.5k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "hound_seeker_tip");
+            Assert.Contains(scene.Points, p => p.Name == "hound_exhaust");
+            Assert.True(scene.Materials.ContainsKey("hd_body_obsidian"));
+            Assert.True(scene.Materials.ContainsKey("hd_fin_titanium"));
+            Assert.True(scene.Materials.ContainsKey("hd_radome_white"));
+            Assert.True(scene.Materials.ContainsKey("hd_nozzle_glow"));
+            Assert.Equal("textures/hound_body_plating.png", scene.Materials["hd_body_obsidian"].TexturePath);
+            Assert.Equal("textures/hound_nozzle_glow.png", scene.Materials["hd_nozzle_glow"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesFourValidPiranhaWingPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_pw_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GeneratePiranhaWingTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "piranha_wing_skin_sage.png",
+                "piranha_wing_belly_olive.png",
+                "piranha_gear_bay_interior.png",
+                "piranha_tire_tread.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated Piranha wing texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Wing texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PiranhaWingBuilder_ProducesForwardSweptWingsAndExtendedRetractedGearSubmodels()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_pw_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PiranhaWingBuilder.BuildStandaloneWingsAndGear(tempDir);
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.LeftWingRetractedPath));
+            Assert.True(File.Exists(rep.RightWingRetractedPath));
+            Assert.True(File.Exists(rep.LeftWingExtendedPath));
+            Assert.True(File.Exists(rep.RightWingExtendedPath));
+            Assert.True(File.Exists(rep.GearExtendedSubmodelPath));
+            Assert.True(File.Exists(rep.GearRetractedSubmodelPath));
+
+            // Verify all 6 generated files parse with zero diagnostics & resolve external wing-gear REFs cleanly
+            foreach (string file in new[]
+            {
+                rep.LeftWingRetractedPath, rep.RightWingRetractedPath,
+                rep.LeftWingExtendedPath, rep.RightWingExtendedPath,
+                rep.GearExtendedSubmodelPath, rep.GearRetractedSubmodelPath
+            })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(file), file);
+                Assert.Empty(doc.Diagnostics);
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 100, $"Expected triangulated mesh in {Path.GetFileName(file)}");
+            }
+
+            // Verify extended left wing references Piranha_WingGear_Extended.tdcad & contains articulated bay doors + hardpoints
+            var extDoc = TdcadParser.Parse(File.ReadAllText(rep.LeftWingExtendedPath), rep.LeftWingExtendedPath);
+            Assert.True(extDoc.Submodels.ContainsKey("wing_gear_door_fwd"));
+            Assert.True(extDoc.Submodels.ContainsKey("wing_gear_door_aft"));
+            Assert.Contains(extDoc.Lines.Select(l => l.Element).OfType<RefElement>(),
+                r => r.Target.Equals(PiranhaWingBuilder.GearExtendedFileName, StringComparison.OrdinalIgnoreCase));
+
+            var extScene = SceneBuilder.Build(extDoc);
+            Assert.Contains(extScene.Points, p => p.Name == "mount_hound_inboard");
+            Assert.Contains(extScene.Points, p => p.Name == "mount_hound_wingtip");
+            Assert.Contains(extScene.Points, p => p.Name == "gear_contact_patch");
+            Assert.True(extScene.Materials.ContainsKey("pw_skin_sage"));
+            Assert.Equal("textures/piranha_wing_skin_sage.png", extScene.Materials["pw_skin_sage"].TexturePath);
+
+            // Verify retracted wing references Piranha_WingGear_Retracted.tdcad
+            var retDoc = TdcadParser.Parse(File.ReadAllText(rep.LeftWingRetractedPath), rep.LeftWingRetractedPath);
+            Assert.Contains(retDoc.Lines.Select(l => l.Element).OfType<RefElement>(),
+                r => r.Target.Equals(PiranhaWingBuilder.GearRetractedFileName, StringComparison.OrdinalIgnoreCase));
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void IndustrialTextureGenerator_CreatesFiveValidPiranhaBodyPngTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_pb_tex_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            IndustrialTextureGenerator.GeneratePiranhaBodyTextures(tempDir);
+
+            string[] expectedFiles =
+            [
+                "piranha_body_armor_sage.png",
+                "piranha_body_belly_olive.png",
+                "piranha_tailfin_sage.png",
+                "piranha_cockpit_avionics.png",
+                "piranha_afterburner_glow.png"
+            ];
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string name in expectedFiles)
+            {
+                string path = Path.Combine(tempDir, name);
+                Assert.True(File.Exists(path), $"Expected generated Piranha body texture {name}");
+                byte[] bytes = File.ReadAllBytes(path);
+                Assert.True(bytes.Length > 2048, $"Body texture {name} unexpectedly small ({bytes.Length} bytes)");
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PiranhaBodyBuilder_ProducesAerodynamicFuselageCanopyAndNoseGearWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_pb_build_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PiranhaBodyBuilder.BuildStandaloneBodyAndNoseGear(tempDir);
+            Assert.Equal(5, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.BodyFlightPath));
+            Assert.True(File.Exists(rep.BodyParkedPath));
+            Assert.True(File.Exists(rep.NoseGearExtendedPath));
+            Assert.True(File.Exists(rep.NoseGearRetractedPath));
+
+            foreach (string file in new[]
+            {
+                rep.BodyFlightPath, rep.BodyParkedPath,
+                rep.NoseGearExtendedPath, rep.NoseGearRetractedPath
+            })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(file), file);
+                Assert.Empty(doc.Diagnostics);
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 150, $"Expected triangulated mesh in {Path.GetFileName(file)}");
+            }
+
+            // Verify flight fuselage has articulated canopy, nose bay doors, GAU-20 muzzles, afterburner socket & retracted gear REF
+            var flightDoc = TdcadParser.Parse(File.ReadAllText(rep.BodyFlightPath), rep.BodyFlightPath);
+            Assert.True(flightDoc.Submodels.ContainsKey("piranha_canopy"));
+            Assert.True(flightDoc.Submodels.ContainsKey("nose_gear_door_L"));
+            Assert.True(flightDoc.Submodels.ContainsKey("nose_gear_door_R"));
+            Assert.Contains(flightDoc.Lines.Select(l => l.Element).OfType<RefElement>(),
+                r => r.Target.Equals(PiranhaBodyBuilder.NoseGearRetractedFileName, StringComparison.OrdinalIgnoreCase));
+
+            var flightScene = SceneBuilder.Build(flightDoc);
+            Assert.True(flightScene.Triangles.Count > 2_000, $"Expected high-res fuselage mesh (>2k tris), got {flightScene.Triangles.Count}");
+            Assert.Contains(flightScene.Points, p => p.Name == "piranha_cannon_L");
+            Assert.Contains(flightScene.Points, p => p.Name == "piranha_cannon_R");
+            Assert.Contains(flightScene.Points, p => p.Name == "piranha_exhaust");
+            Assert.Equal("textures/piranha_body_armor_sage.png", flightScene.Materials["pb_armor_sage"].TexturePath);
+            Assert.Equal("textures/piranha_cockpit_avionics.png", flightScene.Materials["pb_avionics_lit"].TexturePath);
+
+            // Verify parked fuselage references extended nose gear & exposes ground contact patch
+            var parkedDoc = TdcadParser.Parse(File.ReadAllText(rep.BodyParkedPath), rep.BodyParkedPath);
+            Assert.Contains(parkedDoc.Lines.Select(l => l.Element).OfType<RefElement>(),
+                r => r.Target.Equals(PiranhaBodyBuilder.NoseGearExtendedFileName, StringComparison.OrdinalIgnoreCase));
+            var parkedScene = SceneBuilder.Build(parkedDoc);
+            Assert.Contains(parkedScene.Points, p => p.Name == "nose_gear_contact");
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

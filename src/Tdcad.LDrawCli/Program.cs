@@ -262,6 +262,40 @@ switch (command)
         return 0;
     }
 
+    case "piranha-hound":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        var rep = PiranhaHoundBuilder.BuildStandaloneHound(modelDir);
+        Console.WriteLine($"Built High-Res Aerospace F-16 Piranha Hound Missile -> {rep.MissileSubmodelPath}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        Console.WriteLine($"  Elements: {rep.TotalElements:N0} | Length: {rep.LengthMeters:0.00} m | Fin Span: {rep.FinSpanMeters:0.00} m");
+        return 0;
+    }
+
+    case "piranha-wings":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        var rep = PiranhaWingBuilder.BuildStandaloneWingsAndGear(modelDir);
+        Console.WriteLine($"Built Avenger-Faction Forward-Swept F-16 Piranha Wings & Wing-Mounted Landing Gear ->");
+        Console.WriteLine($"  Left/Right Flight (Retracted): {Path.GetFileName(rep.LeftWingRetractedPath)} / {Path.GetFileName(rep.RightWingRetractedPath)} ({rep.LeftWingElements:N0} elements each)");
+        Console.WriteLine($"  Left/Right Landed (GearDown):  {Path.GetFileName(rep.LeftWingExtendedPath)} / {Path.GetFileName(rep.RightWingExtendedPath)}");
+        Console.WriteLine($"  Wing Gear Sub-Models:          {Path.GetFileName(rep.GearExtendedSubmodelPath)} ({rep.GearExtendedElements}) & {Path.GetFileName(rep.GearRetractedSubmodelPath)} ({rep.GearRetractedElements})");
+        Console.WriteLine($"  Textures Generated:            {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "piranha-body":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        var rep = PiranhaBodyBuilder.BuildStandaloneBodyAndNoseGear(modelDir);
+        Console.WriteLine($"Built Avenger-Faction Aerodynamic F-16 Piranha Fuselage & Retractable Nose Gear ->");
+        Console.WriteLine($"  Flight Body (Closed Canopy/Gear): {Path.GetFileName(rep.BodyFlightPath)} ({rep.BodyFlightElements:N0} elements)");
+        Console.WriteLine($"  Parked Body (Open Canopy/Gear):   {Path.GetFileName(rep.BodyParkedPath)} ({rep.BodyParkedElements:N0} elements)");
+        Console.WriteLine($"  Nose Gear Sub-Models:             {Path.GetFileName(rep.NoseGearExtendedPath)} ({rep.NoseGearExtendedElements}) & {Path.GetFileName(rep.NoseGearRetractedPath)} ({rep.NoseGearRetractedElements})");
+        Console.WriteLine($"  Textures Generated:               {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -353,6 +387,9 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

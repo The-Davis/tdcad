@@ -1,0 +1,60 @@
+﻿# ============================================================================
+# F-16 PIRANHA — WING-MOUNTED MAIN LANDING GEAR (OPEN / EXTENDED (LANDED PARASOL STANCE))
+# Avenger-Faction Aerospace Telescoping Oleo Strut & Heavy Radial Aircraft Wheel
+# Local Origin (0,0,0) = Wing Root Wheel-Well Trunnion Pivot (+Z Forward, +Y Up)
+# ============================================================================
+UNIT meters
+
+MAT pw_skin_sage COLOR #F5FAF5 ROUGH 0.44 METAL 0.56 TEXTURE "textures/piranha_wing_skin_sage.png"
+MAT pw_belly_olive COLOR #F2F7F2 ROUGH 0.5 METAL 0.52 TEXTURE "textures/piranha_wing_belly_olive.png"
+MAT pw_bay_primer COLOR #F5F5EB ROUGH 0.54 TEXTURE "textures/piranha_gear_bay_interior.png"
+MAT pw_tire_rubber COLOR #F0F0F5 ROUGH 0.84 METAL 0.06 TEXTURE "textures/piranha_tire_tread.png"
+MAT pw_gunmetal COLOR #3D454C ROUGH 0.4 METAL 0.82
+MAT pw_titanium COLOR #808A94 ROUGH 0.3 METAL 0.88
+MAT pw_chrome COLOR #D6E0EB ROUGH 0.12 METAL 0.96
+MAT pw_sage_solid COLOR #8CA18C ROUGH 0.46 METAL 0.52
+MAT pw_olive_solid COLOR #57694F ROUGH 0.48 METAL 0.5
+MAT pw_ochre_trim COLOR #C79429 ROUGH 0.38 METAL 0.32
+MAT pw_copper COLOR #AD6B3D ROUGH 0.28 METAL 0.88
+MAT pw_hydro_red COLOR #C23329 ROUGH 0.36 METAL 0.45
+MAT pw_nav_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.2
+MAT pw_nav_green COLOR #29FF61 ROUGH 0.14 METAL 0.1 EMISSIVE 3.2
+MAT pw_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+MAT pw_bay_lamp COLOR #FFD68F ROUGH 0.18 METAL 0.1 EMISSIVE 2.4
+
+LAYER piranha_wing_gear
+
+CYL pw_titanium POS 0 0 0 RAD 0.115 LEN 0.68 SEG 18 ROT 0 0 90 LAYER piranha_wing_gear
+BOX pw_gunmetal POS -0.28 0.04 0 SIZE 0.12 0.24 0.26 LAYER piranha_wing_gear
+BOX pw_gunmetal POS 0.28 0.04 0 SIZE 0.12 0.24 0.26 LAYER piranha_wing_gear
+BOX pw_olive_solid POS 0 -0.14 0 SIZE 0.32 0.26 0.3 LAYER piranha_wing_gear
+CYL pw_olive_solid POS 0 -0.85 0 RAD 0.128 LEN 1.34 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -0.32 0 RAD 0.142 LEN 0.06 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -0.86 0 RAD 0.142 LEN 0.06 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -1.36 0 RAD 0.142 LEN 0.06 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -1.52 0 RAD 0.142 LEN 0.06 LAYER piranha_wing_gear
+CYL pw_ochre_trim POS 0 -0.58 0 RAD 0.132 LEN 0.11 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -1.8 0 RAD 0.104 LEN 0.56 LAYER piranha_wing_gear
+CYL pw_gunmetal POS 0 -2.06 0 RAD 0.116 LEN 0.07 LAYER piranha_wing_gear
+CYL pw_chrome POS 0 -2.4 0 RAD 0.082 LEN 0.68 LAYER piranha_wing_gear
+BOX pw_titanium POS 0 -2.2 -0.15 SIZE 0.085 0.06 0.32 ROT -34 0 0 LAYER piranha_wing_gear
+BOX pw_titanium POS 0 -2.46 -0.15 SIZE 0.085 0.06 0.32 ROT 34 0 0 LAYER piranha_wing_gear
+CYL pw_chrome POS 0 -2.33 -0.28 RAD 0.034 LEN 0.12 SEG 12 ROT 0 0 90 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -0.46 0.42 RAD 0.048 LEN 1.22 SEG 12 ROT 34.5 0 0 LAYER piranha_wing_gear
+CYL pw_chrome POS 0 -0.22 0.58 RAD 0.032 LEN 0.52 SEG 10 ROT 34.5 0 0 LAYER piranha_wing_gear
+CYL pw_titanium POS 0 -0.94 0.12 RAD 0.052 LEN 0.22 SEG 12 ROT 0 0 90 LAYER piranha_wing_gear
+CYL pw_gunmetal POS 0.14 -0.45 -0.02 RAD 0.04 LEN 0.94 SEG 12 ROT 0 0 -17.4 LAYER piranha_wing_gear
+CYL pw_gunmetal POS -0.14 -0.45 -0.02 RAD 0.04 LEN 0.94 SEG 12 ROT 0 0 17.4 LAYER piranha_wing_gear
+CYL pw_hydro_red POS 0.135 -1.2 -0.04 RAD 0.014 LEN 1.92 SEG 8 LAYER piranha_wing_gear
+CYL pw_copper POS -0.135 -1.2 -0.04 RAD 0.013 LEN 1.92 SEG 8 LAYER piranha_wing_gear
+CYL pw_gunmetal POS 0 -1.22 0.18 RAD 0.088 LEN 0.12 SEG 16 ROT 90 0 0 LAYER piranha_wing_gear
+CYL pw_taxi_light POS 0 -1.22 0.24 RAD 0.072 LEN 0.025 SEG 16 ROT 90 0 0 LAYER piranha_wing_gear
+BOX pw_gunmetal POS 0 -2.6 0 SIZE 0.46 0.14 0.22 LAYER piranha_wing_gear
+BOX pw_titanium POS -0.23 -2.68 0 SIZE 0.08 0.26 0.18 LAYER piranha_wing_gear
+BOX pw_titanium POS 0.23 -2.68 0 SIZE 0.08 0.26 0.18 LAYER piranha_wing_gear
+CYL pw_chrome POS 0 -2.74 0 RAD 0.068 LEN 0.56 SEG 16 ROT 0 0 90 LAYER piranha_wing_gear
+CYL pw_tire_rubber POS 0 -2.74 0 RAD 0.42 LEN 0.34 SEG 28 ROT 0 0 90 LAYER piranha_wing_gear
+CYL pw_sage_solid POS 0 -2.74 0 RAD 0.22 LEN 0.36 ROT 0 0 90 LAYER piranha_wing_gear
+CYL pw_gunmetal POS 0 -2.74 0 RAD 0.14 LEN 0.38 SEG 16 ROT 0 0 90 LAYER piranha_wing_gear
+BOX pw_olive_solid POS 0 -2.34 -0.32 SIZE 0.38 0.04 0.32 ROT -28 0 0 LAYER piranha_wing_gear
+PT gear_contact_patch 0 -3.16 0 LAYER piranha_wing_gear

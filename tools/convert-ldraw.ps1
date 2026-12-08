@@ -10,7 +10,7 @@
 #>
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet("library", "model", "folder", "avenger-modernize", "avenger-engine", "avenger-hull-bottom", "avenger-hull-top", "avenger-missile", "avenger-bridge", "avenger-hellgun", "kirov-head", "kirov-spine", "kirov-top-bottomdeck", "kirov-side-decks", "kirov-rear")]
+    [ValidateSet("library", "model", "folder", "avenger-modernize", "avenger-engine", "avenger-hull-bottom", "avenger-hull-top", "avenger-missile", "avenger-bridge", "avenger-hellgun", "kirov-head", "kirov-spine", "kirov-top-bottomdeck", "kirov-side-decks", "kirov-rear", "piranha-hound", "piranha-wings", "piranha-body")]
     [string]$Mode,
 
     [string]$LDrawRoot = "ldraw",
@@ -39,7 +39,7 @@ if ($Mode -eq "library") {
     $cliArgs += @("--out", $out, "--pattern", $Pattern)
     if ($ForModel) { $cliArgs += @("--for-model", $ForModel) }
     if ($MaxCount -gt 0) { $cliArgs += @("--max", $MaxCount.ToString()) }
-} elseif ($Mode -eq "avenger-engine" -or $Mode -eq "avenger-hull-bottom" -or $Mode -eq "avenger-hull-top" -or $Mode -eq "avenger-missile" -or $Mode -eq "avenger-bridge" -or $Mode -eq "avenger-hellgun" -or $Mode -eq "kirov-head" -or $Mode -eq "kirov-spine" -or $Mode -eq "kirov-top-bottomdeck" -or $Mode -eq "kirov-side-decks" -or $Mode -eq "kirov-rear") {
+} elseif ($Mode -eq "avenger-engine" -or $Mode -eq "avenger-hull-bottom" -or $Mode -eq "avenger-hull-top" -or $Mode -eq "avenger-missile" -or $Mode -eq "avenger-bridge" -or $Mode -eq "avenger-hellgun" -or $Mode -eq "kirov-head" -or $Mode -eq "kirov-spine" -or $Mode -eq "kirov-top-bottomdeck" -or $Mode -eq "kirov-side-decks" -or $Mode -eq "kirov-rear" -or $Mode -eq "piranha-hound" -or $Mode -eq "piranha-wings" -or $Mode -eq "piranha-body") {
     if ($OutputPath) { $cliArgs += @("--dir", $OutputPath) }
 } elseif ($Mode -eq "avenger-modernize") {
     if ($InputPath)  { $cliArgs += @("--in", $InputPath) }
