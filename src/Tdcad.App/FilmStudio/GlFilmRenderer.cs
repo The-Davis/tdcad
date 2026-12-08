@@ -240,7 +240,7 @@ public sealed class GlFilmRenderer : IDisposable
         Vec3 up = Vec3.Cross(right, fwd).Normalized();
 
         Mat4 view = Mat4.LookAt(cam.Eye, cam.Target, up);
-        Mat4 proj = Mat4.Perspective(cam.FovDeg, aspect, 0.4, 2400.0);
+        Mat4 proj = Mat4.Perspective(cam.FovDeg, aspect, 0.35, 6500.0);
         Mat4 vp = proj * view;
         float[] vpArr = vp.ToColumnMajorFloatArray();
 
@@ -258,8 +258,8 @@ public sealed class GlFilmRenderer : IDisposable
         GL.ClearColor(0.01f, 0.015f, 0.03f, 1f);
         GL.Clear(ClearBufferMask.ColorBufferBit | ClearBufferMask.DepthBufferBit);
 
-        // 1A. 3D Deep-space starfield & nebula skybox
-        DrawSpaceSkybox(fwd, right, up, cam.FovDeg, aspect);
+        // 1A. 3D Deep-space starfield OR Procedural Atmospheric Sky + Volumetric Clouds!
+        DrawSkybox(frame, fwd, right, up, cam.FovDeg, aspect);
 
         // 1B. PBR ship & missile meshes with dynamic point lights & emissive/albedo overrides
         DrawMeshes(frame, vpArr, cam.Eye);
@@ -334,7 +334,7 @@ public sealed class GlFilmRenderer : IDisposable
         GL.Enable(EnableCap.Blend);
     }
 
-    private void DrawSpaceSkybox(Vec3 fwd, Vec3 right, Vec3 up, double fovDeg, double aspect)
+    private void DrawSkybox(FilmFrameState frame, Vec3 fwd, Vec3 right, Vec3 up, double fovDeg, double aspect)
     {
         GL.Disable(EnableCap.DepthTest);
         GL.DepthMask(false);
@@ -344,6 +344,26 @@ public sealed class GlFilmRenderer : IDisposable
         GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uCamUp"), (float)up.X, (float)up.Y, (float)up.Z);
         float tanHalf = (float)System.Math.Tan(fovDeg * System.Math.PI / 360.0);
         GL.Uniform2(GL.GetUniformLocation(_skyProgram, "uTanHalf"), tanHalf * (float)aspect, tanHalf);
+
+        if (frame.Atmosphere is { Mode: FilmEnvironmentMode.AtmosphereGround } atmo)
+        {
+            GL.Uniform1(GL.GetUniformLocation(_skyProgram, "uAtmoBlend"), 1.0f - System.Math.Clamp(atmo.SpaceBlend01, 0f, 1f));
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSunDir"), (float)atmo.SunDir.X, (float)atmo.SunDir.Y, (float)atmo.SunDir.Z);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSunCol"), atmo.SunR, atmo.SunG, atmo.SunB);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSkyZenith"), atmo.ZenithR, atmo.ZenithG, atmo.ZenithB);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSkyHorizon"), atmo.HorizonR, atmo.HorizonG, atmo.HorizonB);
+            GL.Uniform2(GL.GetUniformLocation(_skyProgram, "uCloudTime"), atmo.CloudCoverage, atmo.TimeSeconds);
+        }
+        else
+        {
+            GL.Uniform1(GL.GetUniformLocation(_skyProgram, "uAtmoBlend"), 0.0f);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSunDir"), 0.65f, 0.60f, 0.45f);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSunCol"), 1f, 0.95f, 0.85f);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSkyZenith"), 0.1f, 0.3f, 0.7f);
+            GL.Uniform3(GL.GetUniformLocation(_skyProgram, "uSkyHorizon"), 0.8f, 0.7f, 0.6f);
+            GL.Uniform2(GL.GetUniformLocation(_skyProgram, "uCloudTime"), 0.0f, (float)frame.TimeSeconds);
+        }
+
         GL.BindVertexArray(_fullscreenVao);
         GL.DrawArrays(PrimitiveType.Triangles, 0, 3);
         GL.DepthMask(true);
@@ -355,6 +375,22 @@ public sealed class GlFilmRenderer : IDisposable
         GL.UseProgram(_meshProgram);
         GL.UniformMatrix4(GL.GetUniformLocation(_meshProgram, "uVP"), 1, false, vpArr);
         GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uEye"), (float)eye.X, (float)eye.Y, (float)eye.Z);
+
+        if (frame.Atmosphere is { Mode: FilmEnvironmentMode.AtmosphereGround } atmo)
+        {
+            float atmoW = 1.0f - System.Math.Clamp(atmo.SpaceBlend01, 0f, 1f);
+            GL.Uniform1(GL.GetUniformLocation(_meshProgram, "uAtmoBlend"), atmoW);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunDir"), (float)atmo.SunDir.X, (float)atmo.SunDir.Y, (float)atmo.SunDir.Z);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunCol"), atmo.SunR, atmo.SunG, atmo.SunB);
+            GL.Uniform4(GL.GetUniformLocation(_meshProgram, "uFogColDens"), atmo.FogR, atmo.FogG, atmo.FogB, atmo.FogDensity * atmoW);
+        }
+        else
+        {
+            GL.Uniform1(GL.GetUniformLocation(_meshProgram, "uAtmoBlend"), 0.0f);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunDir"), 0.65f, 0.60f, 0.45f);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunCol"), 1.0f, 0.94f, 0.86f);
+            GL.Uniform4(GL.GetUniformLocation(_meshProgram, "uFogColDens"), 0f, 0f, 0f, 0f);
+        }
 
         // Upload up to 4 dynamic point lights (engine glow, firing Hellguns, Spinal MAC charge/blast!)
         int lightCount = System.Math.Min(4, frame.DynamicLights.Count);
@@ -504,13 +540,14 @@ public sealed class GlFilmRenderer : IDisposable
 
         _vfxVerts.Clear();
         foreach (var (_, p) in smoke)
-            EmitParticleBillboard(p, camEye, camRight, camUp, mode: 2f);
+            EmitParticleBillboard(p, camEye, camRight, camUp, mode: p.IsHeatShimmer ? 3f : 2f);
 
         GL.DepthMask(false);
         GL.Enable(EnableCap.Blend);
         GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
         GL.UseProgram(_vfxQuadProgram);
         GL.UniformMatrix4(GL.GetUniformLocation(_vfxQuadProgram, "uVP"), 1, false, vpArr);
+        GL.Uniform1(GL.GetUniformLocation(_vfxQuadProgram, "uTime"), (float)frame.TimeSeconds);
         GL.BindVertexArray(_vfxVao);
         GL.BindBuffer(BufferTarget.ArrayBuffer, _vfxVbo);
         float[] arr = _vfxVerts.ToArray();
@@ -829,6 +866,12 @@ public sealed class GlFilmRenderer : IDisposable
         uniform vec3 uCamRight;
         uniform vec3 uCamUp;
         uniform vec2 uTanHalf;
+        uniform float uAtmoBlend;
+        uniform vec3 uSunDir;
+        uniform vec3 uSunCol;
+        uniform vec3 uSkyZenith;
+        uniform vec3 uSkyHorizon;
+        uniform vec2 uCloudTime; // x = coverage, y = timeSeconds
 
         float hash31(vec3 p) {
             p = fract(p * vec3(443.8975, 397.2973, 491.1871));
@@ -903,6 +946,40 @@ public sealed class GlFilmRenderer : IDisposable
             col += starLayer(dir, 145.0, 0.992, 1.55);
             col += starLayer(dir, 280.0, 0.995, 1.15);
 
+            if (uAtmoBlend > 0.005) {
+                // Procedural Atmospheric Sky Dome (Rayleigh gradient, Mie solar glow, drifting volumetric cloud canopy!)
+                float h = clamp(dir.y, -0.25, 1.0);
+                float horizonPow = pow(1.0 - max(h, 0.0), 2.35);
+                vec3 atmoCol = mix(uSkyZenith, uSkyHorizon, horizonPow);
+
+                // Warm ground haze below horizon
+                if (dir.y < 0.0) {
+                    atmoCol = mix(uSkyHorizon * 0.92, uSkyHorizon * 0.45, clamp(-dir.y * 4.0, 0.0, 1.0));
+                }
+
+                // Sun disc & golden Mie atmospheric scattering halo
+                vec3 sDir = normalize(uSunDir);
+                float sDot = max(dot(dir, sDir), 0.0);
+                atmoCol += uSunCol * pow(sDot, 8.0) * 0.42;
+                atmoCol += uSunCol * pow(sDot, 64.0) * 0.85;
+                atmoCol += vec3(1.0, 0.98, 0.92) * smoothstep(0.9982, 0.9994, sDot) * 4.5;
+
+                // Animated multi-layered drifting sky clouds projected onto upper sky hemisphere!
+                if (dir.y > 0.025 && uCloudTime.x > 0.02) {
+                    vec2 cUv = dir.xz / (dir.y + 0.14);
+                    vec3 cp = vec3(cUv * 0.55 + vec2(uCloudTime.y * 0.018, uCloudTime.y * 0.008), 1.4);
+                    float c1 = fbm(cp);
+                    float c2 = fbm(cp * 2.4 + vec3(4.2, -1.7, 0.5));
+                    float density = smoothstep(0.66 - uCloudTime.x * 0.34, 0.86, c1 * 0.72 + c2 * 0.36);
+                    float horizonFade = smoothstep(0.025, 0.24, dir.y);
+                    // Sunlit golden cloud rims + soft slate underside shading
+                    vec3 cloudLit = mix(vec3(0.74, 0.78, 0.84), uSunCol * 1.18 + vec3(0.28), smoothstep(0.25, 0.85, sDot * 0.7 + c2 * 0.5));
+                    atmoCol = mix(atmoCol, cloudLit, density * horizonFade * 0.84);
+                }
+
+                col = mix(col, atmoCol, uAtmoBlend);
+            }
+
             FragColor = vec4(col, 1.0);
         }
         """;
@@ -949,6 +1026,10 @@ public sealed class GlFilmRenderer : IDisposable
         uniform int uLightCount;
         uniform vec4 uLightPosRange[4];
         uniform vec4 uLightColInt[4];
+        uniform float uAtmoBlend;
+        uniform vec3 uSunDir;
+        uniform vec3 uSunCol;
+        uniform vec4 uFogColDens; // rgb = fog color, a = exponential fog density
 
         const float PI = 3.14159265359;
 
@@ -995,13 +1076,17 @@ public sealed class GlFilmRenderer : IDisposable
             vec3 albedo = pow(baseColor, vec3(2.2));
             vec3 F0 = mix(vec3(0.04), albedo, metal);
 
-            // Dramatic space key / blue bounce / crisp rim lighting
+            // Dramatic space lighting OR warm golden-hour atmospheric sunlight + sky hemisphere!
             vec3 Lo = vec3(0.0);
-            Lo += EvalPbrLight(N, V, normalize(vec3(0.65, 0.60, 0.45)),  vec3(3.3, 3.1, 2.85), albedo, rough, metal, F0);
-            Lo += EvalPbrLight(N, V, normalize(vec3(-0.75, 0.25, -0.55)), vec3(0.60, 1.00, 1.75), albedo, rough, metal, F0);
-            Lo += EvalPbrLight(N, V, normalize(vec3(-0.20, -0.45, -0.85)), vec3(0.85, 1.35, 2.15), albedo, rough, metal, F0);
+            vec3 keyDir = normalize(mix(vec3(0.65, 0.60, 0.45), normalize(uSunDir), uAtmoBlend));
+            vec3 keyCol = mix(vec3(3.3, 3.1, 2.85), uSunCol * 3.85, uAtmoBlend);
+            vec3 fillCol = mix(vec3(0.60, 1.00, 1.75), vec3(0.72, 0.92, 1.25), uAtmoBlend);
+            vec3 bounceCol = mix(vec3(0.85, 1.35, 2.15), vec3(0.65, 0.52, 0.40), uAtmoBlend);
+            Lo += EvalPbrLight(N, V, keyDir, keyCol, albedo, rough, metal, F0);
+            Lo += EvalPbrLight(N, V, normalize(vec3(-0.75, 0.25, -0.55)), fillCol, albedo, rough, metal, F0);
+            Lo += EvalPbrLight(N, V, normalize(vec3(-0.20, -0.45, -0.85)), bounceCol, albedo, rough, metal, F0);
 
-            // Dynamic local point lights from engines, Hellguns & Spinal MAC!
+            // Dynamic local point lights from engines, afterburners, GAU-20 muzzles & missiles!
             for (int i = 0; i < uLightCount; i++) {
                 vec3 toL = uLightPosRange[i].xyz - vWorldPos;
                 float dist = length(toL);
@@ -1016,20 +1101,32 @@ public sealed class GlFilmRenderer : IDisposable
 
             vec3 R = reflect(-V, N);
             float skyT = clamp(R.y * 0.5 + 0.5, 0.0, 1.0);
-            vec3 envCol = mix(vec3(0.03, 0.05, 0.10), vec3(0.24, 0.36, 0.58), skyT);
+            vec3 spaceEnv = mix(vec3(0.03, 0.05, 0.10), vec3(0.24, 0.36, 0.58), skyT);
+            vec3 atmoEnv  = mix(vec3(0.22, 0.18, 0.14), vec3(0.45, 0.68, 0.96), skyT);
+            vec3 envCol   = mix(spaceEnv, atmoEnv, uAtmoBlend);
             float fresnel = pow(1.0 - max(dot(N, V), 0.0), 4.0);
-            vec3 ambient = albedo * (1.0 - metal * 0.65) * mix(vec3(0.055, 0.075, 0.12), vec3(0.16, 0.21, 0.28), N.y * 0.5 + 0.5);
+            vec3 spaceAmb = mix(vec3(0.055, 0.075, 0.12), vec3(0.16, 0.21, 0.28), N.y * 0.5 + 0.5);
+            vec3 atmoAmb  = mix(vec3(0.22, 0.18, 0.14), vec3(0.32, 0.44, 0.62), N.y * 0.5 + 0.5);
+            vec3 ambient = albedo * (1.0 - metal * 0.65) * mix(spaceAmb, atmoAmb, uAtmoBlend);
             vec3 iblSpec = envCol * mix(F0, vec3(1.0), fresnel) * (1.0 - rough * 0.70) * (0.45 + 0.78 * metal);
 
-            // Dynamic tinted emissive glow! (On textured barrels, boost specifically bright cyan/blue texels!)
+            // Dynamic tinted emissive glow!
             vec3 emCol = mix(albedo, uEmissiveTint.rgb, uEmissiveTint.a);
             float texGlowMask = 1.0;
             if (uHasTex == 1 && uEmissiveOverride.y > 0.05 && uPbr.z < 0.25) {
-                // Only make cyan/blue glowing sections of barrel texture light up brightly!
                 float blueDominance = clamp((baseColor.b + baseColor.g * 0.7 - baseColor.r * 1.4), 0.0, 1.0);
                 texGlowMask = smoothstep(0.12, 0.55, blueDominance);
             }
             vec3 hdr = ambient + Lo + iblSpec + emCol * emissive * texGlowMask * 1.35;
+
+            // Height-aware atmospheric aerial perspective fog (softens distant mountains into golden haze!)
+            if (uFogColDens.a > 0.00001) {
+                float dist = length(uEye - vWorldPos);
+                float heightAtten = exp(-max(vWorldPos.y, 0.0) * 0.0018);
+                float fogFactor = 1.0 - exp(-dist * uFogColDens.a * (0.65 + 0.45 * heightAtten));
+                vec3 fogLinear = pow(uFogColDens.rgb, vec3(2.0)) * 0.92;
+                hdr = mix(hdr, fogLinear, clamp(fogFactor * 0.88, 0.0, 0.88));
+            }
 
             FragColor = vec4(hdr, alpha);
         }
@@ -1104,12 +1201,22 @@ public sealed class GlFilmRenderer : IDisposable
         in vec4 vCol;
         in vec2 vModeCore;
         out vec4 FragColor;
+        uniform float uTime;
 
         void main() {
             float mode = vModeCore.x;
             float coreWhite = vModeCore.y;
 
-            if (mode > 1.5) {
+            if (mode > 2.5) {
+                // Mode 3: Translucent convective atmospheric jet-exhaust heat shimmer ripples!
+                vec2 p = vUv * 2.0 - 1.0;
+                float r2 = dot(p, p);
+                if (r2 > 1.0) discard;
+                float ripple = 0.55 + 0.45 * sin(p.x * 18.0 + uTime * 34.0 + sin(p.y * 14.0 - uTime * 22.0) * 2.4);
+                float edge = pow(1.0 - r2, 1.4) * smoothstep(0.0, 0.35, r2 + 0.15);
+                vec3 tint = mix(vCol.rgb, vec3(0.92, 0.96, 1.0), ripple * 0.45);
+                FragColor = vec4(tint, vCol.a * edge * (0.45 + 0.55 * ripple));
+            } else if (mode > 1.5) {
                 // Mode 2: Alpha-blended soft billowing dark smoke & vacuum atmosphere vapor cloud!
                 vec2 p = vUv * 2.0 - 1.0;
                 float r2 = dot(p, p);

@@ -134,7 +134,9 @@ public partial class MainWindow : Window
                 string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7]) && cmdArgs[movieIdx + 7] != "-") ? cmdArgs[movieIdx + 7] : null;
                 string scenarioId = (movieIdx + 8 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 8])) ? cmdArgs[movieIdx + 8] : "avenger_showcase";
 
-                string modelDir = FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
+                string modelDir = scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
+                    ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(FindWorkspaceRoot())
+                    : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
                 var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId);
                 var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
                 studio.ShowDialog();

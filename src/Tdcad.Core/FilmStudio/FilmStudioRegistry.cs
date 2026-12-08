@@ -63,6 +63,8 @@ public static class FilmStudioRegistry
 
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
+        PiranhaShowcaseDirector.CanyonSortieMetadata,
+        PiranhaShowcaseDirector.SpacePatrolMetadata,
         AvengerShowcaseDirector.ScenarioMetadata,
         FullDestructionReelScenario,
         PowerLossScenario,
@@ -79,6 +81,8 @@ public static class FilmStudioRegistry
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
+            "piranha_canyon_sortie"       => new PiranhaShowcaseDirector(config, spaceMode: false, cachedAssets),
+            "piranha_space_patrol"        => new PiranhaShowcaseDirector(config, spaceMode: true,  cachedAssets),
             "avenger_showcase"            => new AvengerShowcaseDirector(config, cachedAssets),
             "avenger_power_loss"          => new AvengerDestructionDirector(config, ShipDestructionMode.PowerLoss, PowerLossScenario, cachedAssets),
             "avenger_battle_damage"       => new AvengerDestructionDirector(config, ShipDestructionMode.BattleDamageAndFire, BattleDamageScenario, cachedAssets),
@@ -105,6 +109,21 @@ public static class FilmStudioRegistry
             cur = cur.Parent;
         }
         string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Avenger Class Battlecruiser");
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
+    }
+
+    public static string ResolveDefaultPiranhaModelDirectory(string? startDirectory = null)
+    {
+        string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;
+        var cur = new DirectoryInfo(dir);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "F-16 Piranha Superiority Fighter");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "F-16 Piranha Superiority Fighter");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }

@@ -2948,6 +2948,159 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    public static void GenerateLandscapeTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateRunwayAsphaltPng(Path.Combine(texturesDir, "env_runway_asphalt.png"), 1024, 1024);
+        GenerateCanyonRockPng(Path.Combine(texturesDir, "env_canyon_rock.png"), 1024, 1024);
+        GenerateValleyTerrainPng(Path.Combine(texturesDir, "env_valley_terrain.png"), 1024, 1024);
+        GenerateAlpineSnowPng(Path.Combine(texturesDir, "env_alpine_snow.png"), 512, 512);
+    }
+
+    /// <summary>
+    /// Military airfield asphalt runway texture (U = width across runway 0..1, V = repeating along runway).
+    /// Features weathered dark tarmac aggregate, crisp white centerline dashes, edge sidelines,
+    /// yellow shoulder chevrons, and subtle rubber tire touchdown skid marks.
+    /// </summary>
+    private static void GenerateRunwayAsphaltPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double grain = (Hash2(x, y) % 19) - 9;
+                double coarse = (Hash2(x / 4, y / 4) % 11) - 5;
+
+                // Weathered dark charcoal asphalt concrete
+                double r = 54 + grain + coarse;
+                double g = 56 + grain + coarse;
+                double b = 60 + grain + coarse;
+
+                // Subtle twin dark rubber tire wear tracks near runway center (u ~ 0.36..0.44 & 0.56..0.64)
+                double track = System.Math.Exp(-System.Math.Pow((System.Math.Abs(u - 0.5) - 0.10) / 0.055, 2.0));
+                r -= track * 16.0; g -= track * 16.0; b -= track * 16.0;
+
+                // Concrete expansion joint seams every 256px along length
+                if ((y % 256) < 3) { r -= 18; g -= 18; b -= 18; }
+
+                // Solid crisp white outer runway boundary lines (u = 0.075..0.095 & 0.905..0.925)
+                bool edgeStripe = (u >= 0.075 && u <= 0.095) || (u >= 0.905 && u <= 0.925);
+                // Dashed white runway centerline (u = 0.486..0.514, dashed 60% on / 40% off)
+                bool centerDash = System.Math.Abs(u - 0.5) < 0.015 && ((y % 256) < 156);
+                // Touchdown zone twin aiming blocks (v = 0.08..0.20)
+                bool aimBars = (v >= 0.06 && v <= 0.18) && ((u >= 0.24 && u <= 0.32) || (u >= 0.68 && u <= 0.76));
+
+                if (edgeStripe || centerDash || aimBars)
+                {
+                    double paintWear = (Hash2(x / 2, y / 2) % 16);
+                    r = 228 - paintWear;
+                    g = 228 - paintWear;
+                    b = 222 - paintWear;
+                }
+                else if (u < 0.055 || u > 0.945)
+                {
+                    // Shoulder blast zone with angled tactical ochre-yellow chevrons
+                    r = 46 + grain * 0.7; g = 48 + grain * 0.7; b = 46 + grain * 0.7;
+                    double diag = ((x + y) % 128) / 128.0;
+                    if (diag < 0.18 && (u > 0.015 && u < 0.985))
+                    {
+                        r = 196; g = 152; b = 38;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Stratified sandstone, terracotta ochre, and dark granite canyon cliff rock texture.
+    /// </summary>
+    private static void GenerateCanyonRockPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            // Sedimentary geological strata bands
+            double strata = System.Math.Sin(v * 34.0) * 14.0 + System.Math.Sin(v * 92.0) * 7.0 + System.Math.Cos(v * 15.0) * 18.0;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double warp = System.Math.Sin(u * 12.56 + v * 6.28) * 6.0;
+                double fine = (Hash2(x / 2, y / 2) % 21) - 10;
+                double crack = ((Hash2(x / 6, y / 18) % 100) < 7) ? -28.0 : 0.0;
+
+                // Warm red-ochre & weathered desert granite cliffs
+                double r = 138 + strata * 1.15 + warp + fine + crack;
+                double g = 96  + strata * 0.80 + warp * 0.6 + fine + crack;
+                double b = 70  + strata * 0.55 + fine * 0.8 + crack;
+
+                // Occasional dark iron-rich basalt band
+                if (System.Math.Sin(v * 18.0 + u * 2.0) > 0.72)
+                {
+                    r *= 0.68; g *= 0.70; b *= 0.74;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Highland valley arid sage-grass, dusty gravel, and rocky earth terrain texture.
+    /// </summary>
+    private static void GenerateValleyTerrainPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double n1 = ((Hash2(x / 16, y / 16) % 100) / 100.0);
+                double n2 = ((Hash2(x / 4, y / 4) % 100) / 100.0);
+                double fine = (Hash2(x, y) % 15) - 7;
+
+                // Blend dusty desert earth with dry highland sagebrush patches
+                double grassMask = System.Math.Clamp((n1 * 0.65 + n2 * 0.35 - 0.35) * 2.2, 0.0, 1.0);
+                double r = (128 * (1.0 - grassMask) + 86 * grassMask) + fine;
+                double g = (108 * (1.0 - grassMask) + 102 * grassMask) + fine;
+                double b = (82  * (1.0 - grassMask) + 70 * grassMask) + fine;
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Sunlit alpine mountain snow &amp; windswept dark slate granite ridge texture.
+    /// </summary>
+    private static void GenerateAlpineSnowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double n1 = (Hash2(x / 12, y / 12) % 100) / 100.0;
+                double fine = (Hash2(x / 2, y / 2) % 15) - 7;
+                bool rockStreak = n1 < 0.24;
+
+                double r = rockStreak ? 96 + fine : 228 + fine * 0.6;
+                double g = rockStreak ? 100 + fine : 234 + fine * 0.6;
+                double b = rockStreak ? 108 + fine : 244 + fine * 0.5;
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static int Hash2(int x, int y)
     {
         unchecked

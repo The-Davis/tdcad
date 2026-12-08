@@ -211,4 +211,153 @@ public sealed class FilmStudioTests
         Assert.Contains(reelDir.AudioEvents, e => e.Kind == FilmAudioEventKind.HullBreachDecompression);
         Assert.Contains(reelDir.AudioEvents, e => e.Kind == FilmAudioEventKind.ReactorBreachDetonation);
     }
+
+    private static string? FindPiranhaModelDir()
+    {
+        var cur = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "F-16 Piranha Superiority Fighter");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        return null;
+    }
+
+    [Fact]
+    public void LandscapeConfig_RoundTripsJsonAndCarvesFlatRunwayAndCanyon()
+    {
+        var cfg = LandscapeConfig.CreatePiranhaCanyonAirbase(seed: 1337);
+        string tmpJson = Path.Combine(Path.GetTempPath(), $"tdcad_landscape_{Guid.NewGuid():N}.json");
+        string tmpTex = Path.Combine(Path.GetTempPath(), $"tdcad_land_tex_{Guid.NewGuid():N}");
+        try
+        {
+            cfg.SaveToFile(tmpJson);
+            var loaded = LandscapeConfig.LoadFromFile(tmpJson);
+
+            Assert.Equal(cfg.Name, loaded.Name);
+            Assert.Equal(FilmEnvironmentMode.AtmosphereGround, loaded.EnvironmentMode);
+            Assert.Equal(SkyAtmospherePreset.GoldenHourAlpine, loaded.SkyPreset);
+            Assert.Equal(1337, loaded.Seed);
+            Assert.True(loaded.Runway.Enabled);
+            Assert.Equal(cfg.Runway.Length, loaded.Runway.Length, 4);
+
+            // Dead-flat runway pad along tarmac centerline (18cm beneath Y=0 tarmac mesh)
+            Assert.Equal(-0.18, loaded.EvaluateTerrainHeight(0.0, 0.0), 4);
+            Assert.Equal(-0.18, loaded.EvaluateTerrainHeight(0.0, 300.0), 4);
+
+            // Winding canyon walls rise dramatically outside CanyonHalfWidth
+            double canyonMidZ = 1500.0;
+            double cx = loaded.GetCanyonCenterX(canyonMidZ);
+            double floorY = loaded.EvaluateTerrainHeight(cx, canyonMidZ);
+            double wallY = loaded.EvaluateTerrainHeight(cx + loaded.CanyonHalfWidth * 2.5, canyonMidZ);
+            Assert.True(wallY > floorY + 80.0, $"Expected dramatic canyon walls, floor={floorY:0.0} wall={wallY:0.0}");
+
+            // Landscape geometry & procedural PNG texture generation
+            var lib = new FilmAssetLibrary(tmpTex);
+            LandscapeGeometryGenerator.BuildIntoLibrary(lib, loaded, tmpTex);
+            Assert.True(lib.Assets["env_terrain"].Triangles.Count > 10_000);
+            Assert.True(lib.Assets["env_runway"].Triangles.Count > 100);
+            foreach (string f in new[] { "env_runway_asphalt.png", "env_canyon_rock.png", "env_valley_terrain.png", "env_alpine_snow.png" })
+                Assert.True(File.Exists(Path.Combine(tmpTex, f)), $"Expected landscape texture {f}");
+        }
+        finally
+        {
+            if (File.Exists(tmpJson)) File.Delete(tmpJson);
+            if (Directory.Exists(tmpTex)) Directory.Delete(tmpTex, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PiranhaShowcase_CanyonAndSpaceModes_LoadArticulatedRigAndSynthesizeCinemaAudio()
+    {
+        string? piranhaDir = FindPiranhaModelDir();
+        if (piranhaDir is null) return;
+
+        // 1. Verify articulated fighter rig extracts every sub-assembly (including transparent canopy & bay doors!)
+        var rig = new PiranhaFighterRig(piranhaDir);
+        string[] requiredAssets =
+        [
+            "piranha_body_shell", "piranha_canopy",
+            "piranha_nose_door_L", "piranha_nose_door_R",
+            "piranha_wing_L", "piranha_wing_R",
+            "piranha_wing_door_fwd_L", "piranha_wing_door_aft_L",
+            "piranha_wing_door_fwd_R", "piranha_wing_door_aft_R",
+            "piranha_nose_gear", "piranha_wing_gear", "piranha_hound"
+        ];
+        foreach (string id in requiredAssets)
+        {
+            Assert.True(rig.Assets.Assets.ContainsKey(id), $"Missing articulated rig asset '{id}'");
+            Assert.True(rig.Assets.Assets[id].Triangles.Count > 0, $"Articulated rig asset '{id}' has zero triangles");
+        }
+
+        // 2. Canyon Ground Mode Sortie (atmosphere, heat shimmer, afterburner, GAU-20, 4x Hound missiles, jet audio)
+        var canyonCfg = new FilmProjectConfig
+        {
+            ScenarioId = "piranha_canyon_sortie",
+            DurationSeconds = 10.0,
+            Fps = 15,
+            Seed = 4207,
+            ModelBaseDirectory = piranhaDir
+        };
+        var canyonDir = FilmStudioRegistry.CreateDirector(canyonCfg, rig.Assets);
+        Assert.Equal(150, canyonDir.Frames.Count);
+        Assert.All(canyonDir.Frames, f => Assert.NotNull(f.Atmosphere));
+        Assert.Contains(canyonDir.Frames, f => f.Particles.Any(p => p.IsHeatShimmer));
+        Assert.Contains(canyonDir.Frames, f => f.Meshes.Any(m => m.AssetId == "env_runway"));
+        Assert.Contains(canyonDir.Frames, f => f.Meshes.Any(m => m.AssetId == "piranha_canopy"));
+        Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.CanopySealServo);
+        Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.JetAfterburnerIgnite);
+        Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.GearAndWingFoldServo);
+        Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.Gau20CannonBurst);
+        Assert.Equal(4, canyonDir.AudioEvents.Count(e => e.Kind == FilmAudioEventKind.MissileLaunch));
+        Assert.Contains(canyonDir.AudioTelemetry, t => t.IsAtmosphericJet && t.Afterburner01 > 0.8f);
+        // Verify steep climb breaks atmosphere into deep space (SpaceBlend01 -> 1.0) & hands off to ion drive!
+        Assert.True(canyonDir.Frames[^1].Atmosphere!.Value.SpaceBlend01 >= 0.95f);
+        Assert.False(canyonDir.AudioTelemetry[^1].IsAtmosphericJet);
+        // Verify landing gear retracts BEFORE wings fold down to -30 deg attack anhedral (measured in body-local frame!)
+        var taxiFrame = canyonDir.Frames[30];          // nt ~ 4.0s (gear down, parasol wings +2 deg)
+        var gearRetractedFrame = canyonDir.Frames[55]; // nt ~ 7.3s (gear retracted, wings STILL level +2 deg)
+        var foldedFrame = canyonDir.Frames[70];        // nt ~ 9.3s (wings folded down -30 deg!)
+        Assert.Contains(taxiFrame.Meshes, m => m.AssetId == "piranha_wing_gear");
+        Assert.DoesNotContain(gearRetractedFrame.Meshes, m => m.AssetId == "piranha_wing_gear");
+        static double LeftWingBodyUpDot(FilmFrameState f)
+        {
+            var bodyUp = f.Meshes.First(m => m.AssetId == "piranha_body_shell").ModelMatrix.TransformDirection(Tdcad.Core.Math.Vec3.UnitY).Normalized();
+            var wingSpan = f.Meshes.First(m => m.AssetId == "piranha_wing_L").ModelMatrix.TransformDirection(Tdcad.Core.Math.Vec3.UnitX).Normalized();
+            return Tdcad.Core.Math.Vec3.Dot(wingSpan, bodyUp);
+        }
+        Assert.True(LeftWingBodyUpDot(gearRetractedFrame) > 0.0, "Wings should still be level/parasol (+2 deg) right when gear finishes retracting");
+        Assert.True(LeftWingBodyUpDot(foldedFrame) < -0.45, "Wings should fold down -30 deg after gear retraction");
+
+        short[] canyonPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, canyonDir.AudioTelemetry, canyonDir.AudioEvents, 4207);
+        Assert.True(canyonPcm.Max(s => System.Math.Abs((int)s)) > 10_000, "Canyon audio too quiet/silent");
+
+        // 3. Space Patrol Mode (deep space starfield, wings ALREADY folded down -30 deg, Avenger-style plasma particles, GAU-20, 4x Hound missiles)
+        var spaceCfg = new FilmProjectConfig
+        {
+            ScenarioId = "piranha_space_patrol",
+            DurationSeconds = 8.0,
+            Fps = 15,
+            Seed = 4207,
+            ModelBaseDirectory = piranhaDir
+        };
+        var spaceDir = FilmStudioRegistry.CreateDirector(spaceCfg, rig.Assets);
+        Assert.Equal(120, spaceDir.Frames.Count);
+        Assert.All(spaceDir.Frames, f => Assert.Null(f.Atmosphere));
+        // Frame 0 in space patrol already has wings folded down (-30 deg anhedral)!
+        var spBody = spaceDir.Frames[0].Meshes.First(m => m.AssetId == "piranha_body_shell").ModelMatrix;
+        var spWingL = spaceDir.Frames[0].Meshes.First(m => m.AssetId == "piranha_wing_L").ModelMatrix;
+        var bodyUp = spBody.TransformDirection(Tdcad.Core.Math.Vec3.UnitY).Normalized();
+        var wingSpanDir = spWingL.TransformDirection(Tdcad.Core.Math.Vec3.UnitX).Normalized();
+        Assert.True(Tdcad.Core.Math.Vec3.Dot(wingSpanDir, bodyUp) < -0.45, "Space patrol left wing should already be folded down -30 deg");
+        Assert.Contains(spaceDir.Frames, f => f.Particles.Any(p => !p.IsHeatShimmer && !p.IsAlphaBlended && p.B > 0.7f));
+        Assert.Contains(spaceDir.AudioEvents, e => e.Kind == FilmAudioEventKind.Gau20CannonBurst);
+        Assert.Equal(4, spaceDir.AudioEvents.Count(e => e.Kind == FilmAudioEventKind.MissileLaunch));
+        Assert.All(spaceDir.AudioTelemetry, t => Assert.False(t.IsAtmosphericJet));
+
+        short[] spacePcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(8.0, spaceDir.AudioTelemetry, spaceDir.AudioEvents, 4207);
+        Assert.True(spacePcm.Max(s => System.Math.Abs((int)s)) > 8_000, "Space patrol audio too quiet/silent");
+    }
 }
