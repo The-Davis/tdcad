@@ -337,6 +337,134 @@ public sealed class ModelRegistry
             },
             new ModelRegistryEntry
             {
+                Id = "vigilant_frigate",
+                DisplayName = "Vigilant Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Vigilant Class Frigate/Vigilant.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 410.3,
+                HullLengthMeters = 410.3,
+                RawLduLength = 826.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(21.6, 18.9, 82.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 82.60 CAD units -> 410.3 m overall length x 107.29 m beam x 93.88 m height (raw LDraw Vigilant.ldr = 826.0 LDU / 421.9 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Vigilant_Hull.tdcad",
+                    "Vigilant_GaussCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "dauntless_destroyer",
+                DisplayName = "Dauntless Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Starships/Dauntless Class Destroyer/Dauntless.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 452.0,
+                HullLengthMeters = 452.0,
+                RawLduLength = 910.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(52.2, 21.9, 91.0),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 91.00 CAD units -> 452.0 m overall length x 259.28 m beam x 108.78 m height (raw LDraw Dauntless.ldr = 910.0 LDU / 464.8 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Dauntless_Hull.tdcad",
+                    "Dauntless_GaussCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "atlas_carrier",
+                DisplayName = "Atlas Class Carrier",
+                Role = "Carrier",
+                RelativeModelPath = "Starships/Atlas Class Carrier/Atlas_Modernized.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 776.9,
+                HullLengthMeters = 693.9,
+                RawLduLength = 1564.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.861, 40.5, 156.4),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Reimagined Avenger-faction modernized Atlas Class Carrier calibrated to Avenger Class Battlecruiser scale (1.0000x relative scale in 0.10 CAD space; ~4.9674 m/CAD). " +
+                    "Measures 78.861 W x 40.50 H x 156.40 CAD units -> 391.73 m beam x 201.18 m height x 776.9 m overall length (~693.9 m main prow-to-stern excluding bow approach lances). " +
+                    "Features 3 articulated fighter launch bays (1 bow + 2 wing sponsons) with retractable 34-slat sectional armored garage doors riding internal C1 J-tracks (AtlasCarrierRig), 24x 2-axis PD turrets, stepped Avenger-faction bridge citadel, and 6 industrial fusion nacelles.",
+                Submodels =
+                [
+                    "Atlas_Hull_Modernized.tdcad",
+                    "Atlas_BowHangar_Modernized.tdcad",
+                    "Atlas_BowHangar_Slat.tdcad",
+                    "Atlas_BowHangar_LeadSlat.tdcad",
+                    "Atlas_WingSponson_Port_Modernized.tdcad",
+                    "Atlas_WingSponson_Starboard_Modernized.tdcad",
+                    "Atlas_WingHangar_Slat.tdcad",
+                    "Atlas_WingHangar_LeadSlat.tdcad",
+                    "Atlas_Bridge_Modernized.tdcad",
+                    "Atlas_Engine_Modernized.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alexandrovna_corvette",
+                DisplayName = "Alexandrovna Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Alexandrovna Class Corvette/Alexandrovna.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 230.0,
+                HullLengthMeters = 230.0,
+                RawLduLength = 463.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10.0, 12.2, 46.312),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 46.312 CAD units -> 230.0 m overall length x 49.66 m beam x 60.59 m height (raw LDraw Alexandrovna.ldr = 463.12 LDU / 236.5 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "alexandrovna_Hull_Center.tdcad",
+                    "alexandrovna_Hull_Bottom.tdcad",
+                    "alexandrovna_Hull_Top.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "petrov_frigate",
+                DisplayName = "Petrov Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Petrov Class Frigate/Petrov.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 488.8,
+                HullLengthMeters = 488.8,
+                RawLduLength = 984.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(16.0, 16.0, 98.412),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 98.412 CAD units -> 488.8 m overall length x 79.47 m beam x 79.47 m height (raw LDraw Petrov.ldr = 984.12 LDU / 502.6 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Petrov_Hull_Middle.tdcad",
+                    "Petrov_Hull_Front_Top.tdcad",
+                    "Petrov_Hull_Front_Bottom.tdcad",
+                    "Petrov_Hull_Side_Front.tdcad",
+                    "Petrov_Hull_Side_Back.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
                 Id = "f16_piranha",
                 DisplayName = "F-16 Piranha Superiority Fighter (Attack)",
                 Role = "Space/Air Superiority Fighter",

@@ -1,5 +1,7 @@
 using Tdcad.Core.Document;
+using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
+using Tdcad.Core.Math;
 using Tdcad.Core.Parser;
 using Tdcad.Core.Scene;
 using Xunit;
@@ -2042,6 +2044,189 @@ public class LDrawInteropTests
         var diskDoc = TdcadParser.Parse(File.ReadAllText(tdcadPath), tdcadPath);
         Assert.Empty(diskDoc.Diagnostics);
         Assert.Equal(3, diskDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count());
+    }
+
+    [Theory]
+    [InlineData("Dauntless Class Destroyer", "Dauntless.ldr", "Dauntless.tdcad", 6)]
+    [InlineData("Atlas Class Carrier", "Atlas.ldr", "Atlas.tdcad", 7)]
+    [InlineData("Alexandrovna Class Corvette", "Alexandrovna.ldr", "Alexandrovna.tdcad", 3)]
+    [InlineData("Petrov Class Frigate", "Petrov.ldr", "Petrov.tdcad", 7)]
+    public void ImportedStarship_ConvertsWithZeroMissingPartsAndPreservedSubmodelRefs(
+        string folderName,
+        string ldrFile,
+        string tdcadFile,
+        int expectedRootRefs)
+    {
+        string? wsRoot = FindWorkspaceRoot();
+        Assert.NotNull(wsRoot);
+
+        string shipDir = Path.Combine(wsRoot!, "models", "Starships", folderName);
+        string ldrPath = Path.Combine(shipDir, ldrFile);
+        string tdcadPath = Path.Combine(shipDir, tdcadFile);
+        Assert.True(File.Exists(ldrPath), $"Missing {ldrPath}");
+        Assert.True(File.Exists(tdcadPath), $"Missing {tdcadPath}");
+
+        var opts = new LDrawImportOptions
+        {
+            LDrawLibraryRoot = Path.Combine(wsRoot!, "ldraw"),
+            LduToMeters = 0.10,
+            StripLegoStuds = true,
+            WeldInternalFaces = true,
+            ModernizeSciFiMaterials = true
+        };
+
+        var (src, _, rep) = LDrawConverter.ConvertModelToTdcad(ldrPath, opts);
+        Assert.Empty(rep.MissingParts);
+
+        var parsed = TdcadParser.Parse(src);
+        Assert.Empty(parsed.Diagnostics);
+        Assert.True(SceneBuilder.Build(parsed).Triangles.Count > 500);
+
+        var diskDoc = TdcadParser.Parse(File.ReadAllText(tdcadPath), tdcadPath);
+        Assert.Empty(diskDoc.Diagnostics);
+        var refs = diskDoc.Lines.Select(l => l.Element).OfType<RefElement>().Where(r => !r.IsInlineSubmodel).ToList();
+        Assert.Equal(expectedRootRefs, refs.Count);
+        Assert.All(refs, r => Assert.EndsWith(".tdcad", r.Target, StringComparison.OrdinalIgnoreCase));
+        Assert.True(SceneBuilder.Build(diskDoc).Triangles.Count > 500);
+    }
+
+    [Fact]
+    public void AtlasCarrierBuilder_BuildsModularAvengerFactionCarrierWithOpeningHangarDoors()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_carrier_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasCarrierBuilder.BuildStandaloneCarrier(tempDir);
+            Assert.True(File.Exists(rep.CarrierPath));
+            Assert.True(File.Exists(rep.HalfOpenCarrierPath));
+            Assert.True(File.Exists(rep.ClosedCarrierPath));
+            Assert.Equal(3, rep.HangarBayCount);
+            Assert.Equal(34, rep.TotalDoorSlats);
+            Assert.Equal(6, rep.NacelleCount);
+            Assert.Equal(10, rep.SubmodelFiles.Count);
+
+            foreach (string tex in new[] { "atlas_flight_deck.png", "atlas_hangar_door.png", "atlas_squadron_roundel.png", "engine_casing_industrial.png", "hull_top_armor_sage.png", "bridge_viewport_glow.png" })
+                Assert.True(File.Exists(Path.Combine(rep.TexturesDirectory, tex)), $"Missing texture {tex}");
+
+            foreach (string sub in rep.SubmodelFiles)
+            {
+                string subPath = Path.Combine(tempDir, sub);
+                Assert.True(File.Exists(subPath), $"Missing submodel {sub}");
+                var subDoc = TdcadParser.Parse(File.ReadAllText(subPath), subPath);
+                Assert.Empty(subDoc.Diagnostics);
+            }
+
+            var openDoc = TdcadParser.Parse(File.ReadAllText(rep.CarrierPath), rep.CarrierPath);
+            Assert.Empty(openDoc.Diagnostics);
+            var openRefs = openDoc.Lines.Select(l => l.Element).OfType<RefElement>().Where(r => !r.IsInlineSubmodel).ToList();
+            Assert.Equal(40, openRefs.Count);
+            Assert.Equal(34, openRefs.Count(r => r.Target.Contains("Slat", StringComparison.OrdinalIgnoreCase)));
+            Assert.Equal(3, openRefs.Count(r => r.Target.Contains("LeadSlat", StringComparison.OrdinalIgnoreCase)));
+
+            var openScene = SceneBuilder.Build(openDoc);
+            Assert.True(openScene.Triangles.Count > 5000);
+            Assert.InRange(openScene.TotalBounds.Size.Z, 154.0, 159.0);
+            Assert.InRange(openScene.TotalBounds.Size.X, 75.0, 82.0);
+            Assert.InRange(openScene.TotalBounds.Size.Y, 39.5, 41.5);
+
+            var halfDoc = TdcadParser.Parse(File.ReadAllText(rep.HalfOpenCarrierPath), rep.HalfOpenCarrierPath);
+            Assert.Empty(halfDoc.Diagnostics);
+            var halfScene = SceneBuilder.Build(halfDoc);
+            Assert.InRange(halfScene.TotalBounds.Size.Y, 39.5, 41.5);
+
+            var closedDoc = TdcadParser.Parse(File.ReadAllText(rep.ClosedCarrierPath), rep.ClosedCarrierPath);
+            Assert.Empty(closedDoc.Diagnostics);
+            var closedRefs = closedDoc.Lines.Select(l => l.Element).OfType<RefElement>().Where(r => !r.IsInlineSubmodel).ToList();
+            Assert.Equal(34, closedRefs.Count(r => r.Target.Contains("Slat", StringComparison.OrdinalIgnoreCase)));
+            // All closed slats sit at positive bay slope (~14.1 deg Bow, ~15.1 deg Wing)
+            Assert.All(closedRefs.Where(r => r.Target.Contains("Slat", StringComparison.OrdinalIgnoreCase)),
+                r => Assert.InRange(r.RotationDeg.X, 13.5, 16.0));
+
+            var closedScene = SceneBuilder.Build(closedDoc);
+            Assert.True(closedScene.Triangles.Count > 5000);
+            Assert.InRange(closedScene.TotalBounds.Size.Z, 154.0, 159.0);
+            // Garage doors stay strictly inside hull bounds across open, half-open, and closed poses!
+            Assert.Equal(openScene.TotalBounds.Size.Y, closedScene.TotalBounds.Size.Y, 3);
+            Assert.Equal(openScene.TotalBounds.Size.Y, halfScene.TotalBounds.Size.Y, 3);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AtlasCarrierRig_GarageDoorTracksStayContinuousAndInsideHullBounds()
+    {
+        // Verify C1 track continuity at every segment junction for Bow & Wing tracks
+        foreach (var track in new[] { AtlasCarrierRig.BowBayTrack, AtlasCarrierRig.PortWingBayTrack, AtlasCarrierRig.StarboardWingBayTrack })
+        {
+            foreach (double boundary in new[] { track.S_BStart, track.S_CStart, track.S_DStart, track.S_EStart })
+            {
+                var before = track.EvaluatePoseAtArcLength(boundary - 1e-6);
+                var after = track.EvaluatePoseAtArcLength(boundary + 1e-6);
+                Assert.True((before.Position - after.Position).Length < 1e-3, $"{track.Name} discontinuity at s={boundary}");
+                Assert.InRange(System.Math.Abs(before.PitchDeg - after.PitchDeg), 0.0, 0.25);
+            }
+        }
+
+        // Sweep openFraction01 and verify every retracted slat corner stays strictly inside hull & wing sponson bounds
+        static double EvalHullXBot(double z) => 7.2 + 2.0 * ((z - 20.0) / 14.5);
+        static double EvalHullXDeck(double z) => 7.4 + 3.4 * ((z - 20.0) / 14.5);
+
+        foreach (double open01 in new[] { 0.0, 0.25, 0.5, 0.75, 1.0 })
+        {
+            foreach (var pose in AtlasCarrierRig.BowBayTrack.EvaluateSlats(open01))
+            {
+                foreach (Vec3 corner in AtlasCarrierRig.BowBayTrack.EvaluateSlatBoundsCorners(pose))
+                {
+                    Assert.True(corner.Y <= 8.20, $"Bow slat exceeded roof height at open={open01}: Y={corner.Y}");
+                    Assert.True(corner.Y >= -4.80, $"Bow slat penetrated belly at open={open01}: Y={corner.Y}");
+                    if (corner.Z <= 34.45)
+                    {
+                        Assert.True(corner.Z >= 20.5, $"Bow slat reached midship waist pinch at open={open01}: Z={corner.Z}");
+                        double minHullHalfX = System.Math.Min(EvalHullXBot(corner.Z), EvalHullXDeck(corner.Z));
+                        Assert.True(System.Math.Abs(corner.X) < minHullHalfX, $"Bow slat clipped hull wall at Z={corner.Z}: |X|={System.Math.Abs(corner.X)} >= {minHullHalfX}");
+                    }
+                }
+            }
+
+            foreach (var wingTrack in new[] { AtlasCarrierRig.PortWingBayTrack, AtlasCarrierRig.StarboardWingBayTrack })
+            {
+                foreach (var pose in wingTrack.EvaluateSlats(open01))
+                {
+                    foreach (Vec3 corner in wingTrack.EvaluateSlatBoundsCorners(pose))
+                    {
+                        double zLocal = corner.Z + 39.0; // relative to wing mount Z = -39.0
+                        Assert.True(corner.Y <= 8.30, $"{wingTrack.Name} slat exceeded roof at open={open01}: Y={corner.Y}");
+                        Assert.True(corner.Y >= -3.80, $"{wingTrack.Name} slat pierced belly at open={open01}: Y={corner.Y}");
+                        Assert.True(zLocal >= -17.30, $"{wingTrack.Name} slat poked out aft wing wall at open={open01}: zLocal={zLocal}");
+                    }
+                }
+            }
+        }
+
+        // Verify Film Studio rig loader & per-frame draw calls
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_rig_{Guid.NewGuid():N}");
+        try
+        {
+            var lib = new FilmAssetLibrary(tempDir);
+            AtlasCarrierRig.LoadAssets(lib);
+            Assert.True(lib.Assets.ContainsKey(AtlasCarrierRig.AssetStaticHull));
+            Assert.True(lib.Assets.ContainsKey(AtlasCarrierRig.AssetBowSlat));
+            Assert.True(lib.Assets.ContainsKey(AtlasCarrierRig.AssetBowLeadSlat));
+            Assert.True(lib.Assets.ContainsKey(AtlasCarrierRig.AssetWingSlat));
+            Assert.True(lib.Assets.ContainsKey(AtlasCarrierRig.AssetWingLeadSlat));
+
+            var actor = new AtlasCarrierActorState { BowDoorOpen01 = 0.5, PortWingDoorOpen01 = 0.75, StarboardWingDoorOpen01 = 0.25 };
+            var calls = new List<MeshDrawCall>();
+            AtlasCarrierRig.EmitActorDrawCalls(actor, calls);
+            Assert.Equal(1 + AtlasCarrierRig.TotalSlatCount, calls.Count);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
     }
 
     private static string? FindWorkspaceRoot()

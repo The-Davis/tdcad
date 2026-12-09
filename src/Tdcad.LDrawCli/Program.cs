@@ -463,6 +463,20 @@ switch (command)
         return 0;
     }
 
+    case "atlas-carrier":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Atlas Class Carrier"))!;
+        double bowOpen = double.TryParse(GetArg("--bow-open", "1.0"), NumberStyles.Float, CultureInfo.InvariantCulture, out double bd) ? bd : 1.0;
+        double wingOpen = double.TryParse(GetArg("--wing-open", "1.0"), NumberStyles.Float, CultureInfo.InvariantCulture, out double wd) ? wd : 1.0;
+        var rep = AtlasCarrierBuilder.BuildStandaloneCarrier(modelDir, new AtlasCarrierRigOptions(bowOpen, wingOpen, wingOpen));
+        Console.WriteLine($"Built Reimagined Avenger-Faction Atlas Class Carrier -> {rep.CarrierPath}");
+        Console.WriteLine($"  Half-Open Pose:     {rep.HalfOpenCarrierPath}");
+        Console.WriteLine($"  Closed Pose:        {rep.ClosedCarrierPath}");
+        Console.WriteLine($"  Submodels:          {rep.SubmodelFiles.Count} modular .tdcad files ({rep.HangarBayCount} garage-door bays, {rep.TotalDoorSlats} slats, {rep.NacelleCount} nacelles, {rep.PointDefenseTurretCount} PD turrets)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -519,7 +533,7 @@ switch (command)
             }
             var dim = ModelRegistry.MeasureModelFile(input);
             Console.WriteLine($"Measured {Path.GetFileName(input)}: {dim.WidthX:0.###} W x {dim.HeightY:0.###} H x {dim.LengthZ:0.###} L (CAD units)");
-            Console.WriteLine($"  At CapitalStarship 0.10 scale (x{ScaleConversionRules.StarshipCad010ToRealMeters:0.0000}): {dim.WidthX * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m W x {dim.HeightY * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m H x {dim.LengthZ * ScaleConversionRules.StarshipCad010ToRealMeters:0.1} m L");
+            Console.WriteLine($"  At CapitalStarship 0.10 scale (x{ScaleConversionRules.StarshipCad010ToRealMeters:0.0000}): {dim.WidthX * ScaleConversionRules.StarshipCad010ToRealMeters:0.0} m W x {dim.HeightY * ScaleConversionRules.StarshipCad010ToRealMeters:0.0} m H x {dim.LengthZ * ScaleConversionRules.StarshipCad010ToRealMeters:0.0} m L");
             return 0;
         }
 
@@ -565,6 +579,7 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-carrier [--dir "Models\Starships\Atlas Class Carrier"] [--bow-open 1.0] [--wing-open 1.0]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

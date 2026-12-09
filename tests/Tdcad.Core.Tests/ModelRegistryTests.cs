@@ -75,12 +75,38 @@ public class ModelRegistryTests
         Assert.StartsWith("Vehicles/", arrow4.RelativeModelPath);
         Assert.StartsWith("Mechs/", atlas.RelativeModelPath);
 
-        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle", "atlas_mw4_mech" })
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "vigilant_frigate", "dauntless_destroyer", "atlas_carrier", "alexandrovna_corvette", "petrov_frigate", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle", "atlas_mw4_mech" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
             Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");
             var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
             Assert.Empty(doc.Diagnostics);
+        }
+
+        // Verify all 5 starships match Avenger scale (~1.000x relative) and preserve external sub-model REFs
+        var expectedSubmodelRefs = new (string Id, int ExpectedRootRefs, string ExpectedStatus)[]
+        {
+            ("vigilant_frigate", 3, "Imported"),
+            ("dauntless_destroyer", 6, "Imported"),
+            ("atlas_carrier", 40, "Modernized"),
+            ("alexandrovna_corvette", 3, "Imported"),
+            ("petrov_frigate", 7, "Imported")
+        };
+        foreach (var (shipId, expectedRootRefs, expectedStatus) in expectedSubmodelRefs)
+        {
+            var entry = reg.GetById(shipId);
+            Assert.NotNull(entry);
+            Assert.Equal(expectedStatus, entry!.Status);
+            Assert.Equal(ModelScaleClass.CapitalStarship, entry.ScaleClass);
+            Assert.StartsWith("Starships/", entry.RelativeModelPath);
+            Assert.InRange(reg.GetRelativeScaleFactor(shipId, "avenger_battlecruiser"), 0.99, 1.01);
+
+            string shipPath = reg.ResolveAbsoluteModelPath(shipId, modelsDir);
+            var shipDoc = TdcadParser.Parse(File.ReadAllText(shipPath), shipPath);
+            var refs = shipDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel).ToList();
+            Assert.Equal(expectedRootRefs, refs.Count);
+            foreach (var r in refs)
+                Assert.EndsWith(".tdcad", r.Target, StringComparison.OrdinalIgnoreCase);
         }
 
         // Verify Arrow-IVTank preserves 9 external sub-model REFs (1 chassis + 4 lower racks + 4 upper racks) and inlined 43898.dat

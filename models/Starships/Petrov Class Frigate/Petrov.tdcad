@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Petrov.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER petrov
+LAYER petrov_hull_front_bottom
+LAYER petrov_hull_front_top
+LAYER petrov_hull_middle
+LAYER petrov_hull_side_back
+LAYER petrov_hull_side_front
+
+# --- Preserved External Sub-Model References (7) ---
+REF Petrov_Hull_Front_Bottom.tdcad POS 7 -3.4 48.8 ROT 0 0 -180 LAYER petrov_hull_front_bottom
+REF Petrov_Hull_Side_Front.tdcad POS 0.8 -1 52.9 ROT 0 0 90 LAYER petrov_hull_side_front
+REF Petrov_Hull_Side_Back.tdcad POS 0.2 1 12.4 ROT 180 0 -90 LAYER petrov_hull_side_back
+REF Petrov_Hull_Side_Back.tdcad POS 3.8 1 12.4 ROT 180 0 90 LAYER petrov_hull_side_back
+REF Petrov_Hull_Side_Front.tdcad POS 3.2 3 52.9 ROT 0 0 -90 LAYER petrov_hull_side_front
+REF Petrov_Hull_Front_Top.tdcad POS -3 5.4 48.8 LAYER petrov_hull_front_top
+REF Petrov_Hull_Middle.tdcad POS 0 0 0 ROT 90 0 0 LAYER petrov_hull_middle
+

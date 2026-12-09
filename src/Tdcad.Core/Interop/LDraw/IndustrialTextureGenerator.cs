@@ -56,6 +56,18 @@ public static class IndustrialTextureGenerator
         GenerateCapacitorDrumPng(Path.Combine(texturesDir, "hellgun_capacitor_drum.png"), 512, 512);
     }
 
+    public static void GenerateAtlasCarrierTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateAvengerEngineTextures(texturesDir);
+        GenerateAvengerHullTopTextures(texturesDir);
+        GenerateAvengerHullBottomTextures(texturesDir);
+        GenerateAvengerBridgeTextures(texturesDir);
+        GenerateAtlasFlightDeckPng(Path.Combine(texturesDir, "atlas_flight_deck.png"), 512, 512);
+        GenerateAtlasHangarDoorPng(Path.Combine(texturesDir, "atlas_hangar_door.png"), 512, 512);
+        GenerateAtlasSquadronRoundelPng(Path.Combine(texturesDir, "atlas_squadron_roundel.png"), 512, 512);
+    }
+
     /// <summary>
     /// Heavy dark gunmetal machined turbine barrel casing with riveted seam rings, cooling flutes,
     /// bolted inspection hatches, stencil service bands, and subtle heat-tempering discoloration.
@@ -2942,6 +2954,162 @@ public static class IndustrialTextureGenerator
                         b *= (0.72 + 0.38 * core);
                     }
                 }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasFlightDeckPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double grain = (Hash2(x, y) % 13) - 6;
+                double panel = (Hash2(x / 64, y / 64) % 11) - 5;
+
+                // Weathered gunmetal carrier flight deck
+                double r = 48 + grain + panel;
+                double g = 52 + grain + panel;
+                double b = 58 + grain + panel;
+
+                // Steel deck plate seams
+                if ((x % 64) < 2 || (y % 64) < 2)
+                {
+                    r -= 16; g -= 16; b -= 16;
+                }
+
+                // Subtle thruster/landing skid marks along twin catapult lanes (u ~ 0.30 & 0.70)
+                double skidL = System.Math.Exp(-System.Math.Pow((u - 0.30) / 0.08, 2.0));
+                double skidR = System.Math.Exp(-System.Math.Pow((u - 0.70) / 0.08, 2.0));
+                double skid = System.Math.Max(skidL, skidR) * 12.0;
+                r -= skid; g -= skid; b -= skid;
+
+                // Outer amber/yellow hazard border stripes
+                if (u < 0.06 || u > 0.94)
+                {
+                    bool stripe = (((x + y) / 18) % 2) == 0;
+                    r = stripe ? 204 : 30;
+                    g = stripe ? 152 : 32;
+                    b = stripe ? 34 : 36;
+                }
+                else if (System.Math.Abs(u - 0.50) < 0.014 && ((y / 28) % 2 == 0))
+                {
+                    // Centerline yellow dashed deck divider
+                    r = 212; g = 164; b = 42;
+                }
+                else
+                {
+                    // Twin cyan electromagnetic catapult rails + launch chevrons
+                    bool catRail = System.Math.Abs(u - 0.30) < 0.014 || System.Math.Abs(u - 0.70) < 0.014;
+                    double laneDist = System.Math.Min(System.Math.Abs(u - 0.30), System.Math.Abs(u - 0.70));
+                    double chevPhase = (v * 6.0 - laneDist * 4.0);
+                    bool chevron = laneDist < 0.11 && laneDist > 0.024 && (chevPhase - System.Math.Floor(chevPhase)) < 0.16;
+                    if (catRail)
+                    {
+                        r = 56; g = 218; b = 248;
+                    }
+                    else if (chevron)
+                    {
+                        r = 205; g = 160; b = 44;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasHangarDoorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double panel = (Hash2(x / 64, y / 64) % 13) - 6;
+
+                // Dark military olive armored blast-door plating
+                double r = 74 + grain + panel;
+                double g = 92 + grain + panel;
+                double b = 70 + grain + panel;
+
+                // Corrugated horizontal blast ribs
+                int ribY = y % 64;
+                if (ribY < 5) { r -= 22; g -= 22; b -= 22; }
+                else if (ribY is >= 5 and <= 10) { r += 12; g += 12; b += 12; }
+
+                // Vertical armored panel seams & corner bolts
+                int lx = x % 128;
+                if (lx < 3 || lx > 125) { r -= 20; g -= 20; b -= 20; }
+                bool bolt = (lx is >= 10 and <= 14 || lx is >= 114 and <= 118) && (ribY is >= 18 and <= 22 || ribY is >= 50 and <= 54);
+                if (bolt) { r += 26; g += 26; b += 26; }
+
+                // Amber/black leading-edge hazard stripe at front lip (v > 0.88)
+                if (v > 0.88)
+                {
+                    bool stripe = (((x + y) / 20) % 2) == 0;
+                    r = stripe ? 204 : 28;
+                    g = stripe ? 152 : 30;
+                    b = stripe ? 34 : 34;
+                }
+                else if (v is > 0.14 and < 0.22 && u is > 0.20 and < 0.80 && ((x / 24) % 2 == 0))
+                {
+                    // Stencil naval hangar marking dashes
+                    r = 188; g = 196; b = 182;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasSquadronRoundelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double grain = (Hash2(x / 3, y) % 9) - 4;
+                double r = 146 + grain;
+                double g = 164 + grain;
+                double b = 146 + grain;
+
+                // Subtle sage hull panel seams
+                if ((x % 128) < 2 || (y % 128) < 2)
+                {
+                    r -= 20; g -= 20; b -= 20;
+                }
+
+                // Crisp royal-blue circular squadron ring emblem matching reference bow marking
+                double dx = u - 0.5;
+                double dy = v - 0.5;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                if (dist is >= 0.21 and <= 0.34)
+                {
+                    r = 36 + grain * 0.5;
+                    g = 72 + grain * 0.5;
+                    b = 186 + grain * 0.5;
+                }
+                else if (dist is >= 0.34 and <= 0.365 || dist is >= 0.185 and <= 0.21)
+                {
+                    r = 212 + grain * 0.4;
+                    g = 220 + grain * 0.4;
+                    b = 212 + grain * 0.4;
+                }
+
                 SetPixel(rgba, w, x, y, r, g, b, 255);
             }
         }

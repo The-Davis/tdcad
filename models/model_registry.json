@@ -63,6 +63,133 @@
       ]
     },
     {
+      "id": "vigilant_frigate",
+      "displayName": "Vigilant Class Frigate",
+      "role": "Frigate",
+      "relativeModelPath": "Starships/Vigilant Class Frigate/Vigilant.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 410.3,
+      "hullLengthMeters": 410.3,
+      "rawLduLength": 826,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 21.6,
+        "heightY": 18.9,
+        "lengthZ": 82.6
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 82.60 CAD units -> 410.3 m overall length x 107.29 m beam x 93.88 m height (raw LDraw Vigilant.ldr = 826.0 LDU / 421.9 m at 0.51075 m/LDU).",
+      "submodels": [
+        "Vigilant_Hull.tdcad",
+        "Vigilant_GaussCannon.tdcad"
+      ]
+    },
+    {
+      "id": "dauntless_destroyer",
+      "displayName": "Dauntless Class Destroyer",
+      "role": "Destroyer",
+      "relativeModelPath": "Starships/Dauntless Class Destroyer/Dauntless.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 452,
+      "hullLengthMeters": 452,
+      "rawLduLength": 910,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 52.2,
+        "heightY": 21.9,
+        "lengthZ": 91
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 91.00 CAD units -> 452.0 m overall length x 259.28 m beam x 108.78 m height (raw LDraw Dauntless.ldr = 910.0 LDU / 464.8 m at 0.51075 m/LDU).",
+      "submodels": [
+        "Dauntless_Hull.tdcad",
+        "Dauntless_GaussCannon.tdcad"
+      ]
+    },
+    {
+      "id": "atlas_carrier",
+      "displayName": "Atlas Class Carrier",
+      "role": "Carrier",
+      "relativeModelPath": "Starships/Atlas Class Carrier/Atlas_Modernized.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 776.9,
+      "hullLengthMeters": 693.9,
+      "rawLduLength": 1564,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 78.861,
+        "heightY": 40.5,
+        "lengthZ": 156.4
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "Reimagined Avenger-faction modernized Atlas Class Carrier calibrated to Avenger Class Battlecruiser scale (1.0000x relative scale in 0.10 CAD space; ~4.9674 m/CAD). Measures 78.861 W x 40.50 H x 156.40 CAD units -> 391.73 m beam x 201.18 m height x 776.9 m overall length (~693.9 m main prow-to-stern excluding bow approach lances). Features 3 articulated fighter launch bays (1 bow + 2 wing sponsons) with retractable 34-slat sectional armored garage doors riding internal C1 J-tracks (AtlasCarrierRig), 24x 2-axis PD turrets, stepped Avenger-faction bridge citadel, and 6 industrial fusion nacelles.",
+      "submodels": [
+        "Atlas_Hull_Modernized.tdcad",
+        "Atlas_BowHangar_Modernized.tdcad",
+        "Atlas_BowHangar_Slat.tdcad",
+        "Atlas_BowHangar_LeadSlat.tdcad",
+        "Atlas_WingSponson_Port_Modernized.tdcad",
+        "Atlas_WingSponson_Starboard_Modernized.tdcad",
+        "Atlas_WingHangar_Slat.tdcad",
+        "Atlas_WingHangar_LeadSlat.tdcad",
+        "Atlas_Bridge_Modernized.tdcad",
+        "Atlas_Engine_Modernized.tdcad"
+      ]
+    },
+    {
+      "id": "alexandrovna_corvette",
+      "displayName": "Alexandrovna Class Corvette",
+      "role": "Corvette",
+      "relativeModelPath": "Starships/Alexandrovna Class Corvette/Alexandrovna.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 230,
+      "hullLengthMeters": 230,
+      "rawLduLength": 463.12,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 10,
+        "heightY": 12.2,
+        "lengthZ": 46.312
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 46.312 CAD units -> 230.0 m overall length x 49.66 m beam x 60.59 m height (raw LDraw Alexandrovna.ldr = 463.12 LDU / 236.5 m at 0.51075 m/LDU).",
+      "submodels": [
+        "alexandrovna_Hull_Center.tdcad",
+        "alexandrovna_Hull_Bottom.tdcad",
+        "alexandrovna_Hull_Top.tdcad"
+      ]
+    },
+    {
+      "id": "petrov_frigate",
+      "displayName": "Petrov Class Frigate",
+      "role": "Frigate",
+      "relativeModelPath": "Starships/Petrov Class Frigate/Petrov.tdcad",
+      "scaleClass": "CapitalStarship",
+      "canonicalLengthMeters": 488.8,
+      "hullLengthMeters": 488.8,
+      "rawLduLength": 984.12,
+      "cadImportScale": 0.1,
+      "cadDimensions": {
+        "widthX": 16,
+        "heightY": 16,
+        "lengthZ": 98.412
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 98.412 CAD units -> 488.8 m overall length x 79.47 m beam x 79.47 m height (raw LDraw Petrov.ldr = 984.12 LDU / 502.6 m at 0.51075 m/LDU).",
+      "submodels": [
+        "Petrov_Hull_Middle.tdcad",
+        "Petrov_Hull_Front_Top.tdcad",
+        "Petrov_Hull_Front_Bottom.tdcad",
+        "Petrov_Hull_Side_Front.tdcad",
+        "Petrov_Hull_Side_Back.tdcad"
+      ]
+    },
+    {
       "id": "f16_piranha",
       "displayName": "F-16 Piranha Superiority Fighter (Attack)",
       "role": "Space/Air Superiority Fighter",

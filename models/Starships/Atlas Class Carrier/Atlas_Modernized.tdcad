@@ -1,0 +1,66 @@
+﻿# ============================================================================
+# EXODUS WARS — ATLAS CLASS CARRIER (Avenger-Faction Modernized Edition)
+# Modular Capital Carrier with 3 Retractable Sectional Garage-Door Launch Bays:
+#   - Bay #1: Bow Launch Bay  (12 articulated slats along internal C1 J-track)
+#   - Bay #2: Port Wing Bay   (11 articulated slats recessed inside wing sponson)
+#   - Bay #3: Stbd Wing Bay   (11 articulated slats recessed inside wing sponson)
+#   - Driven deterministically via Tdcad.Core.FilmStudio.AtlasCarrierRig
+# Configuration: LAUNCH BAYS RETRACTED INSIDE HULL (OPEN) (Bow=1.00, Port=1.00, Stbd=1.00)
+# ============================================================================
+UNIT meters
+
+LAYER atlas_hull
+LAYER atlas_bow_hangar
+LAYER atlas_bow_door
+LAYER atlas_wing_sponsons
+LAYER atlas_wing_doors
+LAYER atlas_bridge
+LAYER atlas_engines
+
+REF Atlas_Hull_Modernized.tdcad POS 0 0 0 LAYER atlas_hull
+REF Atlas_BowHangar_Modernized.tdcad POS 0 0 0 LAYER atlas_bow_hangar
+REF Atlas_WingSponson_Port_Modernized.tdcad POS 16 0 -39 LAYER atlas_wing_sponsons
+REF Atlas_WingSponson_Starboard_Modernized.tdcad POS -16 0 -39 LAYER atlas_wing_sponsons
+REF Atlas_Bridge_Modernized.tdcad POS 0 8.6 -39 LAYER atlas_bridge
+REF Atlas_Engine_Modernized.tdcad POS 0 0 -61.5 LAYER atlas_engines
+
+# --- Articulated Sectional Garage-Door Slats (Bow #1: 12 Slats) ---
+REF Atlas_BowHangar_LeadSlat.tdcad POS 0 7.5185 35.5673 ROT 14.1361 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.75 33.5934 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.75 31.5934 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.75 29.5934 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.75 27.5934 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.75 25.5934 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 7.3605 23.6818 ROT -38.4059 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 5.5709 23 ROT -90 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 3.5709 23 ROT -90 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 1.5709 23 ROT -90 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 -0.4291 23 ROT -90 0 0 LAYER atlas_bow_door
+REF Atlas_BowHangar_Slat.tdcad POS 0 -2.4291 23 ROT -90 0 0 LAYER atlas_bow_door
+
+# --- Articulated Sectional Garage-Door Slats (Port Wing #2: 11 Slats) ---
+REF Atlas_WingHangar_LeadSlat.tdcad POS 25.5 7.5813 -44.5515 ROT 15.1118 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 7.8 -46.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 7.8 -48.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 7.8 -50.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 7.8 -52.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 7.7671 -54.523 ROT -11.6471 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 6.3876 -55.789 ROT -83.2668 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 4.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 2.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 0.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS 25.5 -1.612 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+
+# --- Articulated Sectional Garage-Door Slats (Starboard Wing #3: 11 Slats) ---
+REF Atlas_WingHangar_LeadSlat.tdcad POS -25.5 7.5813 -44.5515 ROT 15.1118 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 7.8 -46.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 7.8 -48.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 7.8 -50.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 7.8 -52.5252 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 7.7671 -54.523 ROT -11.6471 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 6.3876 -55.789 ROT -83.2668 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 4.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 2.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 0.388 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+REF Atlas_WingHangar_Slat.tdcad POS -25.5 -1.612 -55.8 ROT -90 0 0 LAYER atlas_wing_doors
+
