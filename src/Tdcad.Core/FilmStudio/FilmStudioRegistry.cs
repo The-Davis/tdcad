@@ -63,6 +63,7 @@ public static class FilmStudioRegistry
 
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
+        Arrow4SwampDirector.ScenarioMetadata,
         PartisanUrbanDirector.ScenarioMetadata,
         PiranhaShowcaseDirector.CanyonSortieMetadata,
         PiranhaShowcaseDirector.SpacePatrolMetadata,
@@ -82,6 +83,7 @@ public static class FilmStudioRegistry
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
+            "arrow4_swamp_strike"         => new Arrow4SwampDirector(config, cachedAssets),
             "partisan_urban_ambush"       => new PartisanUrbanDirector(config, cachedAssets),
             "piranha_canyon_sortie"       => new PiranhaShowcaseDirector(config, spaceMode: false, cachedAssets),
             "piranha_space_patrol"        => new PiranhaShowcaseDirector(config, spaceMode: true,  cachedAssets),
@@ -141,6 +143,21 @@ public static class FilmStudioRegistry
             cur = cur.Parent;
         }
         string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Partisan AA Vehicle");
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
+    }
+
+    public static string ResolveDefaultArrow4ModelDirectory(string? startDirectory = null)
+    {
+        string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;
+        var cur = new DirectoryInfo(dir);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Arrow IV Assault Vehicle");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Arrow IV Assault Vehicle");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }

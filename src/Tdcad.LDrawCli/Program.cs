@@ -327,6 +327,39 @@ switch (command)
         return 0;
     }
 
+    case "arrow4-missile":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        var rep = Arrow4MissileBuilder.BuildStandaloneMissiles(modelDir);
+        Console.WriteLine($"Built High-Res Arrow IV Heavy Artillery Homing Missiles ->");
+        Console.WriteLine($"  Deployed / Stowed:  {Path.GetFileName(rep.DeployedMissilePath)} & {Path.GetFileName(rep.StowedMissilePath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Tail Fin Submodel: {rep.TailFinElements}, Canard Submodel: {rep.CanardFinElements})");
+        Console.WriteLine($"  Dimensions:         {rep.TotalLengthMeters:0.00} m L x {rep.BodyDiameterMeters:0.00} m Dia (Deployed Fin Span: {rep.DeployedFinSpanMeters:0.00} m)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "arrow4-racks":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        var rep = Arrow4RackBuilder.BuildStandaloneRacks(modelDir);
+        Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Missile Launcher Racks ->");
+        Console.WriteLine($"  Closed Upper/Lower: {Path.GetFileName(rep.UpperRackPath)} & {Path.GetFileName(rep.LowerRackPath)} ({rep.ElementsPerTube:N0} elements/tube)");
+        Console.WriteLine($"  Open Upper/Lower:   {Path.GetFileName(rep.UpperRackOpenPath)} & {Path.GetFileName(rep.LowerRackOpenPath)} (Front Door: {rep.FrontDoorElements}, Rear Door: {rep.RearDoorElements})");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "arrow4-chassis":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        var rep = Arrow4ChassisBuilder.BuildStandaloneChassis(modelDir);
+        Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Heavy Tracked Chassis -> {Path.GetFileName(rep.ChassisPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.RoadwheelCount} roadwheels, {rep.SprocketCount} sprockets, {rep.TrackLinkCount} articulated track links, perimeter {rep.TrackLoopPerimeterMeters:0.00} m)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -424,6 +457,9 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Partisan AA Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Partisan AA Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

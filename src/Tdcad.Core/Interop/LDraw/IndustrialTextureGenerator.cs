@@ -4128,44 +4128,915 @@ public static class IndustrialTextureGenerator
     }
 
     /// <summary>
+    /// Generates 4 bespoke futuristic-industrial aerospace PBR PNG textures for the modernized
+    /// Arrow IV Heavy Artillery Homing Missile: matte crimson ablative radome plating, dark slate-titanium
+    /// composite booster body with NATO ordnance bands &amp; hatches, carbon-titanium stabilizer fin skin,
+    /// and solid-propellant rocket throat core glow.
+    /// </summary>
+    public static int GenerateArrow4MissileTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateArrow4NoseCrimsonPng(Path.Combine(texturesDir, "arrow4_nose_crimson.png"), 512, 512);
+        GenerateArrow4BodyArmorPng(Path.Combine(texturesDir, "arrow4_body_armor.png"), 1024, 512);
+        GenerateArrow4FinCompositePng(Path.Combine(texturesDir, "arrow4_fin_composite.png"), 512, 512);
+        GenerateArrow4NozzleGlowPng(Path.Combine(texturesDir, "arrow4_nozzle_glow.png"), 256, 256);
+        return 4;
+    }
+
+    private static void GenerateArrow4NoseCrimsonPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1); // 0 = base collar, 1 = nose apex
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 36.0, y / 36.0, 701);
+                double streak = Fbm2(x / 12.0, y / 90.0, 709);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                // Rich matte military crimson-red ablative ceramic warhead nosecone
+                double r = 166.0 + (f - 0.5) * 24.0 - (streak - 0.5) * 18.0 + grit * 0.55;
+                double g =  34.0 + (f - 0.5) * 10.0 - (streak - 0.5) *  8.0 + grit * 0.35;
+                double b =  32.0 + (f - 0.5) * 10.0 - (streak - 0.5) *  8.0 + grit * 0.35;
+
+                // Axial seam lines (4 quadrants) & circumferential ablative tile joint rings
+                int lx = x % 128;
+                int ly = y % 128;
+                bool seam = lx < 2 || ly < 2;
+                bool bevel = (lx == 2 || ly == 2) && !seam;
+                if (seam) { r *= 0.42; g *= 0.40; b *= 0.42; }
+                else if (bevel) { r += 22; g += 10; b += 10; }
+
+                // Flush titanium micro-fasteners flanking circumferential joints
+                if (!seam && ((ly is >= 8 and <= 11) || (ly is >= 117 and <= 120)) && (lx % 24) is >= 10 and <= 12)
+                {
+                    r = 162; g = 166; b = 172;
+                }
+
+                // Subtle dark titanium heat-shield shoulder ring near base (v < 0.09)
+                if (v < 0.085)
+                {
+                    r = 58 + grit * 0.5; g = 62 + grit * 0.5; b = 68 + grit * 0.5;
+                    if (v > 0.072) { r = 205; g = 158; b = 34; } // crisp gold-yellow warning hairline
+                }
+                // Subtle charred aero-heating darkening right near apex (v > 0.86)
+                else if (v > 0.86)
+                {
+                    double heat = (v - 0.86) / 0.14;
+                    r = r * (1.0 - heat * 0.42) + 46 * heat * 0.42;
+                    g = g * (1.0 - heat * 0.30) + 48 * heat * 0.30;
+                    b = b * (1.0 - heat * 0.25) + 52 * heat * 0.25;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4BodyArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1); // 0..1 along rocket fuselage length
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 44.0, y / 44.0, 719);
+                double streak = Fbm2(x / 18.0, y / 96.0, 727);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                // Futuristic-industrial dark gunmetal-slate aerospace composite body with subtle cool steel sheen
+                double r = 64.0 + (f - 0.5) * 22.0 + (streak - 0.5) * 14.0 + grit * 0.55;
+                double g = 70.0 + (f - 0.5) * 22.0 + (streak - 0.5) * 14.0 + grit * 0.55;
+                double b = 78.0 + (f - 0.5) * 24.0 + (streak - 0.5) * 16.0 + grit * 0.60;
+
+                // Subtle alternating panel tone variation per hull plate
+                int cellX = x / 256, cellY = y / 128;
+                double cellShift = ((Hash2(cellX + 3, cellY + 11) & 15) - 7) * 1.1;
+                r += cellShift; g += cellShift; b += cellShift * 1.1;
+
+                // Panel weld joints, bevel highlights & countersunk aerospace rivets
+                int lx = x % 256, ly = y % 128;
+                bool seam = lx < 3 || ly < 3;
+                bool bevel = (lx == 3 || ly == 3) && !seam;
+                if (seam) { r *= 0.38; g *= 0.38; b *= 0.42; }
+                else if (bevel) { r += 20; g += 22; b += 26; }
+
+                if (!seam && ((ly is >= 10 and <= 13) || (ly is >= 114 and <= 117)) && (lx % 24) is >= 10 and <= 13)
+                {
+                    r += 34; g += 36; b += 40;
+                }
+
+                // NATO High-Explosive Live Artillery Warhead Yellow Hazard Band (v = 0.14..0.22)
+                if (v >= 0.14 && v <= 0.22)
+                {
+                    if (v < 0.152 || v > 0.208) { r = 20; g = 22; b = 26; }
+                    else
+                    {
+                        bool chev = (((x / 20) + (y / 20)) % 2 == 0) && (v < 0.168 || v > 0.192);
+                        if (chev) { r = 24; g = 26; b = 28; }
+                        else { r = 220 + grit * 0.5; g = 174 + grit * 0.4; b = 28 + grit * 0.3; }
+                    }
+                }
+                // Crimson-Red Arrow IV Artillery Faction Identification Band (v = 0.24..0.29)
+                else if (v >= 0.24 && v <= 0.29)
+                {
+                    if (v < 0.248 || v > 0.282) { r = 22; g = 24; b = 28; }
+                    else { r = 162 + grit * 0.5; g = 34 + grit * 0.3; b = 34 + grit * 0.3; }
+                }
+                // Live Solid-Propellant Sustainer Motor Burnt-Copper Ordnance Band (v = 0.70..0.77)
+                else if (v >= 0.70 && v <= 0.77)
+                {
+                    if (v < 0.712 || v > 0.758) { r = 20; g = 22; b = 26; }
+                    else { r = 152 + grit * 0.5; g = 78 + grit * 0.4; b = 38 + grit * 0.3; }
+                }
+                // Recessed Avionics Service Hatches & Tactical Stencil Ticks on mid-body panels
+                else if (v >= 0.38 && v <= 0.62 && lx >= 48 && lx <= 204 && ly >= 28 && ly <= 96)
+                {
+                    if (lx is 48 or 49 or 203 or 204 || ly is 28 or 29 or 95 or 96)
+                    {
+                        r = 26; g = 28; b = 32;
+                    }
+                    else if (lx is 50 or 202 || ly is 30 or 94)
+                    {
+                        r += 24; g += 24; b += 26;
+                    }
+                    else if ((ly is >= 48 and <= 52 || ly is >= 64 and <= 68) && ((lx / 12) % 2 == 0) && lx > 70 && lx < 184)
+                    {
+                        r = 186; g = 190; b = 196; // crisp technical stencil bars
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4FinCompositePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1); // 0 = root, 1 = fin tip
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1); // 0 = trailing edge, 1 = leading edge
+                double f = Fbm2(x / 30.0, y / 30.0, 739);
+                double brush = Fbm2(x / 6.0, y / 64.0, 743);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 12.0;
+
+                // Brushed dark carbon-titanium stabilizer fin skin
+                double r = 56.0 + (f - 0.5) * 18.0 + (brush - 0.5) * 14.0 + grit * 0.5;
+                double g = 60.0 + (f - 0.5) * 18.0 + (brush - 0.5) * 14.0 + grit * 0.5;
+                double b = 67.0 + (f - 0.5) * 20.0 + (brush - 0.5) * 16.0 + grit * 0.5;
+
+                // Structural rib seams & access panel lines
+                int lx = x % 128, ly = y % 128;
+                if (lx < 2 || ly < 2) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                else if (lx == 2 || ly == 2) { r += 18; g += 18; b += 20; }
+
+                // Bright forged titanium leading-edge thermal ablation strip (u > 0.86)
+                if (u > 0.86)
+                {
+                    r = 128 + grit * 0.5; g = 132 + grit * 0.5; b = 138 + grit * 0.5;
+                    if (u < 0.875) { r *= 0.45; g *= 0.45; b *= 0.45; }
+                }
+                // Crimson-red & tactical yellow tip visibility stripe (v > 0.84)
+                else if (v > 0.84 && v < 0.94)
+                {
+                    r = 166 + grit * 0.5; g = 36 + grit * 0.3; b = 34 + grit * 0.3;
+                }
+                else if (v >= 0.94)
+                {
+                    r = 216; g = 172; b = 32;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4NozzleGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5, maxR = w * 0.5;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR, dy = (y - cy) / maxR;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double core = System.Math.Clamp(1.0 - dist * 0.92, 0.0, 1.0);
+                double ripple = 0.88 + 0.12 * System.Math.Cos(dist * 26.0 + System.Math.Sin(ang * 8.0));
+
+                bool isRing = (System.Math.Abs(dist - 0.72) < 0.03) || dist > 0.90;
+                double r, g, b;
+                if (isRing)
+                {
+                    r = 42; g = 36; b = 34;
+                }
+                else
+                {
+                    double k = core * ripple;
+                    r = 120 + 135 * System.Math.Pow(k, 0.55);
+                    g =  32 + 215 * System.Math.Pow(k, 1.25);
+                    b =  12 + 220 * System.Math.Pow(k, 2.50);
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 4 procedural muddy-camouflage &amp; dark-gray armored launcher PBR PNG textures for
+    /// the modernized Arrow IV Assault Vehicle missile racks (and shared with the chassis):
+    /// muddy field camouflage armor, dark-gray reinforced end-cap armor, solid X-braced blast door
+    /// with crimson warhead-ready reticle, and armored cooling/vent louver grille.
+    /// </summary>
+    public static int GenerateArrow4RackTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateArrow4CamoMuddyOlivePng(Path.Combine(texturesDir, "arrow4_camo_muddy_olive.png"), 512, 512);
+        GenerateArrow4CamoDarkArmorPng(Path.Combine(texturesDir, "arrow4_camo_dark_armor.png"), 512, 512);
+        GenerateArrow4BlastDoorPng(Path.Combine(texturesDir, "arrow4_blast_door.png"), 512, 512);
+        GenerateArrow4LauncherLouverPng(Path.Combine(texturesDir, "arrow4_launcher_louver.png"), 512, 512);
+        return 4;
+    }
+
+    private static void GenerateArrow4CamoMuddyOlivePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                // Multi-scale warped field-mud camouflage blotches (mud brown, olive drab, ochre clay, peat charcoal)
+                double wx = x / 72.0 + (Fbm2(x / 42.0, y / 42.0, 809) - 0.5) * 1.15;
+                double wy = y / 72.0 + (Fbm2(x / 42.0, y / 42.0, 811) - 0.5) * 1.15;
+                double patchA = Fbm2(wx, wy, 821);
+                double patchB = Fbm2(wx * 1.45 + 3.1, wy * 1.45 - 1.7, 823);
+                double mudFleck = Fbm2(x / 14.0, y / 14.0, 827);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                double r, g, b;
+                if (patchA < 0.39)
+                {
+                    // Rich wet field-mud brown
+                    r = 96; g = 75; b = 52;
+                }
+                else if (patchB > 0.57)
+                {
+                    // Dark peat-charcoal mud shadow patch
+                    r = 54; g = 52; b = 44;
+                }
+                else if (patchA > 0.62)
+                {
+                    // Dried clay ochre-khaki tactical patch
+                    r = 126; g = 109; b = 78;
+                }
+                else
+                {
+                    // Field olive-drab armored base coat
+                    r = 82; g = 91; b = 60;
+                }
+
+                // Subtle dried mud splatter specks & matte weathered armor texture
+                if (mudFleck > 0.68)
+                {
+                    double m = (mudFleck - 0.68) * 1.9;
+                    r = r * (1.0 - m * 0.45) + 104 * m * 0.45;
+                    g = g * (1.0 - m * 0.45) +  84 * m * 0.45;
+                    b = b * (1.0 - m * 0.45) +  58 * m * 0.45;
+                }
+                r += grit * 0.65; g += grit * 0.62; b += grit * 0.55;
+
+                // Bolted armor plate grid (128x128px panels) with dark grime seams & worn steel bevels
+                int lx = x % 128, ly = y % 128;
+                bool seam = lx < 3 || ly < 3;
+                bool bevel = (lx == 3 || ly == 3) && !seam;
+                if (seam) { r *= 0.42; g *= 0.41; b *= 0.39; }
+                else if (bevel) { r += 18; g += 17; b += 15; }
+
+                // Recessed corner bolt rivets along panel edges
+                if (!seam && ((lx is >= 9 and <= 12) || (lx is >= 116 and <= 119)) && (ly % 32) is >= 14 and <= 17)
+                {
+                    r += 24; g += 22; b += 18;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4CamoDarkArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 46.0, y / 46.0, 839);
+                double mudDust = Fbm2(x / 24.0, y / 24.0, 853);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                // Heavy dark charcoal-gray forged steel armor (honoring original dark-gray caps) with earthy dust
+                double r = 64.0 + (f - 0.5) * 20.0 + grit * 0.6;
+                double g = 67.0 + (f - 0.5) * 20.0 + grit * 0.6;
+                double b = 71.0 + (f - 0.5) * 20.0 + grit * 0.6;
+
+                if (mudDust > 0.62)
+                {
+                    double m = (mudDust - 0.62) * 1.4;
+                    r += m * 24.0; g += m * 17.0; b += m * 7.0;
+                }
+
+                // Heavy bolted armor plate seams & corner hex bolts
+                int lx = x % 128, ly = y % 128;
+                bool seam = lx < 3 || ly < 3;
+                bool bevel = (lx == 3 || ly == 3) && !seam;
+                if (seam) { r *= 0.40; g *= 0.40; b *= 0.42; }
+                else if (bevel) { r += 22; g += 22; b += 24; }
+
+                if (!seam && ((lx is >= 10 and <= 14) || (lx is >= 114 and <= 118)) &&
+                    ((ly is >= 10 and <= 14) || (ly is >= 114 and <= 118)))
+                {
+                    r += 34; g += 34; b += 36;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4BlastDoorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1);
+                double f = Fbm2(x / 36.0, y / 36.0, 859);
+                double mud = Fbm2(x / 20.0, y / 20.0, 863);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                // Heavy gunmetal-charcoal armored blast door face with mud-dusted edges
+                double r = 68.0 + (f - 0.5) * 20.0 + grit * 0.6;
+                double g = 70.0 + (f - 0.5) * 20.0 + grit * 0.6;
+                double b = 74.0 + (f - 0.5) * 20.0 + grit * 0.6;
+                if (mud > 0.60)
+                {
+                    double m = (mud - 0.60) * 1.5;
+                    r += m * 28.0; g += m * 20.0; b += m * 8.0;
+                }
+
+                // Heavy perimeter armored frame & black blast-gasket groove
+                double edge = System.Math.Min(System.Math.Min(u, 1.0 - u), System.Math.Min(v, 1.0 - v));
+                if (edge < 0.045)
+                {
+                    r = 32; g = 34; b = 36; // Blast rubber perimeter seal
+                }
+                else if (edge < 0.105)
+                {
+                    // Stamped outer armor frame with subtle hazard ticks on top & bottom lip
+                    r += 14; g += 14; b += 14;
+                    if ((v < 0.095 || v > 0.905) && u > 0.14 && u < 0.86 && (((x + y) / 22) % 2 == 0))
+                    {
+                        r = 186; g = 144; b = 32; // worn ordnance caution ticks
+                    }
+                }
+                else if (edge < 0.118)
+                {
+                    r *= 0.42; g *= 0.42; b *= 0.44;
+                }
+
+                // Stamped diagonal X-channel recess shading (reinforced by real 3D X-ribs on the door!)
+                double d1 = System.Math.Abs(u - v);
+                double d2 = System.Math.Abs(u - (1.0 - v));
+                if ((d1 < 0.045 || d2 < 0.045) && edge > 0.11)
+                {
+                    r += 16; g += 16; b += 18;
+                    if (System.Math.Abs(d1 - 0.042) < 0.008 || System.Math.Abs(d2 - 0.042) < 0.008)
+                    {
+                        r *= 0.45; g *= 0.45; b *= 0.46;
+                    }
+                }
+
+                // Signature Crimson-Red Warhead-Loaded Center Reticle & Armored Viewport Ring
+                // (evokes the iconic crimson Arrow IV missile tip "peeking" behind the solid door!)
+                double dx = (x - cx) / (w * 0.5);
+                double dy = (y - cy) / (h * 0.5);
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                if (dist < 0.30)
+                {
+                    if (dist > 0.25)
+                    {
+                        r = 38; g = 40; b = 44; // Machined dark bezel ring
+                    }
+                    else if (dist > 0.19)
+                    {
+                        // Bold crimson-red warhead-loaded armored reticle ring!
+                        r = 176 + grit * 0.5; g = 34 + grit * 0.3; b = 32 + grit * 0.3;
+                    }
+                    else if (dist > 0.165)
+                    {
+                        r = 26; g = 28; b = 32; // Recessed armored shadow lip
+                    }
+                    else
+                    {
+                        // Deep dark-crimson armored sight-plug core (suggesting the crimson cone just behind!)
+                        double coreGlow = System.Math.Clamp(1.0 - dist / 0.165, 0.0, 1.0);
+                        r = 98 + coreGlow * 74 + grit * 0.4;
+                        g = 22 + coreGlow * 18 + grit * 0.2;
+                        b = 22 + coreGlow * 16 + grit * 0.2;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4LauncherLouverPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+                double soot = Fbm2(x / 32.0, y / 32.0, 877);
+
+                // Heavy horizontal armored exhaust/cooling louvers with vertical reinforcing bars
+                int slat = y % 32;
+                int bayX = x % 128;
+                double r, g, b;
+                if (bayX < 10 || bayX > 118)
+                {
+                    r = 68 + grit * 0.5; g = 70 + grit * 0.5; b = 74 + grit * 0.5;
+                }
+                else if (slat < 9)
+                {
+                    r = 18 + grit * 0.2; g = 19 + grit * 0.2; b = 22 + grit * 0.2; // deep dark vent cavity
+                }
+                else if (slat < 14)
+                {
+                    r = 104 + grit * 0.5; g = 106 + grit * 0.5; b = 110 + grit * 0.5; // chamfered steel louver edge
+                }
+                else
+                {
+                    r = 56 + grit * 0.5 - (soot - 0.5) * 18.0;
+                    g = 58 + grit * 0.5 - (soot - 0.5) * 18.0;
+                    b = 62 + grit * 0.5 - (soot - 0.5) * 18.0;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 3 chassis-specific procedural PBR PNG textures for the modernized tracked
+    /// Arrow IV Assault Vehicle chassis (and ensures the 4 shared muddy-camo rack textures exist):
+    /// mud-spattered reactive side-skirt camo armor, manganese-steel mud-caked tank track tread,
+    /// and radial machined artillery turntable ring gear deck.
+    /// </summary>
+    public static int GenerateArrow4ChassisTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "arrow4_camo_muddy_olive.png")))
+            GenerateArrow4RackTextures(texturesDir);
+
+        GenerateArrow4CamoMuddySkirtPng(Path.Combine(texturesDir, "arrow4_camo_muddy_skirt.png"), 512, 512);
+        GenerateArrow4TrackSteelPng(Path.Combine(texturesDir, "arrow4_track_steel.png"), 512, 512);
+        GenerateArrow4TurntableDeckPng(Path.Combine(texturesDir, "arrow4_turntable_deck.png"), 512, 512);
+        return 3;
+    }
+
+    private static void GenerateArrow4CamoMuddySkirtPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1); // 0 = top of skirt, 1 = bottom mud-splashed edge
+            for (int x = 0; x < w; x++)
+            {
+                double wx = x / 66.0 + (Fbm2(x / 38.0, y / 38.0, 907) - 0.5) * 1.1;
+                double wy = y / 66.0 + (Fbm2(x / 38.0, y / 38.0, 911) - 0.5) * 1.1;
+                double patch = Fbm2(wx, wy, 919);
+                double mudNoise = Fbm2(x / 16.0, y / 22.0, 929);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 16.0;
+
+                // Muddy dark-charcoal & field-olive reactive armor side skirt base
+                double r, g, b;
+                if (patch < 0.40) { r = 88; g = 70; b = 49; }      // wet earth mud brown
+                else if (patch > 0.64) { r = 56; g = 58; b = 54; } // dark charcoal steel
+                else { r = 76; g = 84; b = 58; }                   // field olive drab
+
+                // Heavy realistic dried & wet mud splash buildup along lower skirt edge (v > 0.58)
+                double splashThresh = 0.84 - v * 0.58;
+                if (mudNoise > splashThresh)
+                {
+                    double m = System.Math.Clamp((mudNoise - splashThresh) * 3.2, 0.0, 0.92);
+                    double darkMud = v > 0.80 ? 0.78 : 1.0;
+                    r = r * (1.0 - m) + (102 * darkMud) * m;
+                    g = g * (1.0 - m) + ( 81 * darkMud) * m;
+                    b = b * (1.0 - m) + ( 54 * darkMud) * m;
+                }
+
+                r += grit * 0.7; g += grit * 0.65; b += grit * 0.55;
+
+                // Heavy vertical modular armor-block seam & perimeter bolts
+                int lx = x % 128, ly = y % 256;
+                if (lx < 4 || ly < 4) { r *= 0.38; g *= 0.38; b *= 0.40; }
+                else if (lx == 4 || ly == 4) { r += 20; g += 18; b += 16; }
+                else if ((lx is >= 12 and <= 16 || lx is >= 112 and <= 116) && (ly is >= 18 and <= 24 || ly is >= 230 and <= 236))
+                {
+                    r += 32; g += 30; b += 26;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4TrackSteelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 24.0, y / 24.0, 937);
+                double mud = Fbm2(x / 18.0, y / 18.0, 941);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 20.0;
+
+                // Forged dark manganese track steel with caked brown mud in recessed troughs
+                double r = 46 + (f - 0.5) * 18 + grit * 0.6;
+                double g = 47 + (f - 0.5) * 18 + grit * 0.6;
+                double b = 50 + (f - 0.5) * 18 + grit * 0.6;
+
+                int ly = y % 64;
+                int lx = x % 128;
+                bool grouserBar = (ly is >= 14 and <= 26) || (ly is >= 42 and <= 54);
+                bool centerGap = (lx is >= 54 and <= 74);
+
+                if (centerGap)
+                {
+                    // Dark sprocket tooth pocket with compacted mud
+                    r = 32 + mud * 34; g = 28 + mud * 26; b = 22 + mud * 14;
+                }
+                else if (grouserBar)
+                {
+                    // Ground-polished bright steel track cleat ridge!
+                    r = 108 + grit * 0.5; g = 109 + grit * 0.5; b = 112 + grit * 0.5;
+                    if (ly == 14 || ly == 26 || ly == 42 || ly == 54) { r *= 0.45; g *= 0.45; b *= 0.45; }
+                }
+                else if (mud > 0.48)
+                {
+                    // Mud packed between rubber track pads
+                    double m = (mud - 0.48) * 1.6;
+                    r = r * (1.0 - m * 0.7) + 94 * m * 0.7;
+                    g = g * (1.0 - m * 0.7) + 74 * m * 0.7;
+                    b = b * (1.0 - m * 0.7) + 48 * m * 0.7;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateArrow4TurntableDeckPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5, maxR = w * 0.5;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR, dy = (y - cy) / maxR;
+                double dist = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+                double grease = Fbm2(x / 32.0, y / 32.0, 953);
+
+                double r = 64 + grit * 0.6 - (grease - 0.5) * 16;
+                double g = 66 + grit * 0.6 - (grease - 0.5) * 16;
+                double b = 70 + grit * 0.6 - (grease - 0.5) * 16;
+
+                // Exposed radial heavy gear teeth around outer bearing ring (dist = 0.76..0.94, matching Matt Plog drawing!)
+                double tooth = System.Math.Sin(ang * 36.0);
+                double spoke = System.Math.Abs(System.Math.Sin(ang * 8.0));
+                if (dist > 0.78 && dist < 0.94)
+                {
+                    if (tooth > 0.15) { r = 104 + grit * 0.5; g = 106 + grit * 0.5; b = 110 + grit * 0.5; }
+                    else { r = 24; g = 25; b = 28; }
+                }
+                else if (dist > 0.54 && dist <= 0.78)
+                {
+                    // Radial structural stiffener ribs inside the turntable well!
+                    if (spoke < 0.14) { r = 92 + grit * 0.5; g = 90 + grit * 0.5; b = 86 + grit * 0.5; }
+                    else { r = 42 + grease * 14; g = 43 + grease * 12; b = 45 + grease * 10; }
+                }
+                else if (System.Math.Abs(dist - 0.52) < 0.03)
+                {
+                    r = 136; g = 102; b = 62; // Bronze slewing bearing ring
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    // =========================================================================
+    // GROUND-MODE SWAMP, VOLUMETRIC FOG, ARTICULATED FOLIAGE & TARGET BUNKER TEXTURES
+    // =========================================================================
+
+    /// <summary>
+    /// Generates 6 procedural 512x512 RGBA PNG textures for Ground-Mode Foggy Swamp environments,
+    /// articulated foliage (bark, leaf clusters), wet muddy terrain, track mud ruts, and the distant
+    /// fortified enemy command building targeted by the Arrow IV artillery missile.
+    /// </summary>
+    public static int GenerateSwampEnvironmentTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateSwampMudGroundPng(Path.Combine(texturesDir, "swamp_mud_ground.png"), 512, 512);
+        GenerateSwampWaterMurkPng(Path.Combine(texturesDir, "swamp_water_murk.png"), 512, 512);
+        GenerateSwampBarkMossPng(Path.Combine(texturesDir, "swamp_bark_moss.png"), 512, 512);
+        GenerateSwampLeafClusterPng(Path.Combine(texturesDir, "swamp_leaf_cluster.png"), 512, 512);
+        GenerateSwampMudRutDecalPng(Path.Combine(texturesDir, "swamp_mud_rut_decal.png"), 256, 256);
+        GenerateSwampTargetBunkerPng(Path.Combine(texturesDir, "swamp_target_bunker.png"), 512, 512);
+        return 6;
+    }
+
+    private static void GenerateSwampMudGroundPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double macro = Fbm2(x / 62.0, y / 62.0, 911);
+                double micro = Fbm2(x / 16.0, y / 16.0, 919);
+                double moss  = Fbm2(x / 36.0 + 4.1, y / 36.0 - 2.3, 929);
+                double grit  = ((Hash2(x, y) % 13) - 6) * 0.9;
+
+                // Rich dark wet peat mud base
+                double r = 56 + macro * 26 + micro * 12 + grit;
+                double g = 46 + macro * 21 + micro * 10 + grit * 0.8;
+                double b = 32 + macro * 13 + micro * 7 + grit * 0.6;
+
+                // Wet glistening black-brown silt puddles
+                if (macro < 0.42)
+                {
+                    double t = System.Math.Clamp((0.42 - macro) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + (28 + micro * 10) * t;
+                    g = g * (1 - t) + (26 + micro * 10) * t;
+                    b = b * (1 - t) + (22 + micro * 9) * t;
+                }
+                // Damp olive-emerald marsh moss patches on slightly drier hummocks
+                else if (moss > 0.60)
+                {
+                    double t = System.Math.Clamp((moss - 0.60) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + (48 + micro * 14) * t;
+                    g = g * (1 - t) + (74 + micro * 18) * t;
+                    b = b * (1 - t) + (38 + micro * 10) * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampWaterMurkPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double swirl = Fbm2(x / 48.0, y / 48.0, 941);
+                double ripple = System.Math.Sin(x * 0.14 + swirl * 6.5) * 0.5 + 0.5;
+                double duckweed = Fbm2(x / 18.0 + 3.2, y / 18.0 - 1.7, 953);
+
+                double r = 24 + swirl * 18 + ripple * 5;
+                double g = 38 + swirl * 24 + ripple * 7;
+                double b = 34 + swirl * 20 + ripple * 8;
+
+                // Floating swamp algae / duckweed mats
+                if (duckweed > 0.68)
+                {
+                    double t = System.Math.Clamp((duckweed - 0.68) / 0.18, 0.0, 1.0);
+                    r = r * (1 - t) + 52 * t;
+                    g = g * (1 - t) + 78 * t;
+                    b = b * (1 - t) + 36 * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampBarkMossPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double ridge = Fbm2(x / 9.5, y / 68.0, 967);
+                double moss  = Fbm2(x / 28.0 + 1.9, y / 34.0, 977);
+                double grain = ((Hash2(x, y / 2) % 11) - 5) * 0.8;
+
+                double r = 54 + ridge * 32 + grain;
+                double g = 44 + ridge * 24 + grain * 0.8;
+                double b = 33 + ridge * 17 + grain * 0.6;
+
+                // Vertical furrowed bark cracks
+                if (ridge < 0.34) { r *= 0.55; g *= 0.55; b *= 0.58; }
+
+                // Wet green swamp moss clinging to bark grooves
+                if (moss > 0.58)
+                {
+                    double t = System.Math.Clamp((moss - 0.58) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + 46 * t;
+                    g = g * (1 - t) + 84 * t;
+                    b = b * (1 - t) + 40 * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampLeafClusterPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double leafVar = Fbm2(x / 26.0, y / 26.0, 983);
+                double fine    = Fbm2(x / 8.0, y / 8.0, 991);
+                // Central leaf midrib vein + angled lateral veins
+                double dxCenter = System.Math.Abs(u - 0.5);
+                double midrib = System.Math.Exp(-dxCenter * 48.0);
+                double lateral = System.Math.Sin((v * 18.0 - dxCenter * 16.0) * System.Math.PI);
+                double vein = System.Math.Max(midrib, lateral > 0.86 ? 0.45 : 0.0);
+
+                // Lush swamp olive-emerald foliage with warm sunlit tip gradient
+                double r = 42 + leafVar * 32 + fine * 10 + v * 16 + vein * 18;
+                double g = 88 + leafVar * 46 + fine * 16 + v * 26 + vein * 24;
+                double b = 38 + leafVar * 18 + fine * 8 + v * 8 + vein * 8;
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampMudRutDecalPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double ny = (y / (double)(h - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                double nx = (x / (double)(w - 1)) * 2.0 - 1.0;
+                // Heavy armored grouser bar tread imprint across the width of one track!
+                double grouser = System.Math.Sin(y * 0.48) * 0.5 + 0.5;
+                double edgeX = 1.0 - System.Math.Pow(System.Math.Min(1.0, System.Math.Abs(nx)), 3.2);
+                double edgeY = 1.0 - System.Math.Pow(System.Math.Min(1.0, System.Math.Abs(ny)), 2.4);
+                double n = Fbm2(x / 18.0, y / 18.0, 1009);
+                double alpha = System.Math.Clamp(edgeX * edgeY * (0.52 + 0.48 * grouser) * (0.75 + 0.35 * n), 0.0, 1.0);
+
+                // Dark churned wet mud trough with raised outer mud berms
+                double berm = System.Math.Abs(nx) > 0.72 ? 1.35 : 0.65;
+                double r = (30 + n * 16) * berm;
+                double g = (23 + n * 12) * berm;
+                double b = (15 + n * 8) * berm;
+
+                SetPixel(rgba, w, x, y, r, g, b, (byte)System.Math.Clamp((int)System.Math.Round(alpha * 235.0), 0, 255));
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampTargetBunkerPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                double concrete = Fbm2(x / 34.0, y / 34.0, 1021);
+                double grime = Fbm2(x / 16.0, y / 52.0, 1031);
+                double grit = ((Hash2(x, y) % 11) - 5) * 0.8;
+
+                // Reinforced military bunker concrete slabs
+                double r = 104 + concrete * 28 - grime * 18 + grit;
+                double g = 108 + concrete * 28 - grime * 16 + grit;
+                double b = 104 + concrete * 26 - grime * 14 + grit;
+
+                // Expansion joints & bolt seams
+                if (lx < 4 || ly < 4) { r *= 0.44; g *= 0.44; b *= 0.46; }
+                // Caution amber/black blast stripe along lower concrete dado
+                else if (row == 3 && ly >= 96 && ly <= 114)
+                {
+                    bool stripe = ((x + y) / 14) % 2 == 0;
+                    if (stripe) { r = 204; g = 148; b = 32; }
+                    else        { r = 28;  g = 30;  b = 32; }
+                }
+                // Fortified recessed slit command windows with warm amber/teal interior light!
+                else if (row is 1 or 2 && lx >= 24 && lx <= 104 && ly >= 42 && ly <= 84)
+                {
+                    if (lx < 29 || lx > 99 || ly < 47 || ly > 79)
+                    {
+                        r = 42; g = 45; b = 48; // Armored steel window frame
+                    }
+                    else
+                    {
+                        bool cyanRoom = (col + row) % 3 == 0;
+                        if (cyanRoom) { r = 110; g = 215; b = 235; }
+                        else          { r = 248; g = 186; b = 88;  }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static readonly object PngWriteLock = new();
+
+    /// <summary>
     /// Writes a standard uncompressed-filter RGBA PNG using .NET ZLibStream + IEEE CRC32 (zero external dependencies).
     /// </summary>
     public static void WriteRgbaPng(string path, int width, int height, byte[] rgba)
     {
-        using var fs = File.Create(path);
-        // PNG Signature
-        fs.Write([137, 80, 78, 71, 13, 10, 26, 10]);
-
-        // IHDR
-        byte[] ihdr = new byte[13];
-        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(0, 4), width);
-        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(4, 4), height);
-        ihdr[8] = 8; // bit depth
-        ihdr[9] = 6; // color type RGBA
-        ihdr[10] = 0; ihdr[11] = 0; ihdr[12] = 0;
-        WriteChunk(fs, "IHDR", ihdr);
-
-        // IDAT (filter byte 0 per scanline + RGBA bytes compressed with ZLib)
-        byte[] rawScanlines = new byte[height * (1 + width * 4)];
-        int rowBytes = width * 4;
-        for (int y = 0; y < height; y++)
+        lock (PngWriteLock)
         {
-            int dst = y * (1 + rowBytes);
-            rawScanlines[dst] = 0;
-            Buffer.BlockCopy(rgba, y * rowBytes, rawScanlines, dst + 1, rowBytes);
-        }
+            using var fs = File.Create(path);
+            // PNG Signature
+            fs.Write([137, 80, 78, 71, 13, 10, 26, 10]);
 
-        byte[] compressed;
-        using (var ms = new MemoryStream())
-        {
-            using (var zlib = new ZLibStream(ms, CompressionLevel.Fastest, leaveOpen: true))
-                zlib.Write(rawScanlines, 0, rawScanlines.Length);
-            compressed = ms.ToArray();
-        }
-        WriteChunk(fs, "IDAT", compressed);
+            // IHDR
+            byte[] ihdr = new byte[13];
+            BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(0, 4), width);
+            BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(4, 4), height);
+            ihdr[8] = 8; // bit depth
+            ihdr[9] = 6; // color type RGBA
+            ihdr[10] = 0; ihdr[11] = 0; ihdr[12] = 0;
+            WriteChunk(fs, "IHDR", ihdr);
 
-        // IEND
-        WriteChunk(fs, "IEND", []);
+            // IDAT (filter byte 0 per scanline + RGBA bytes compressed with ZLib)
+            byte[] rawScanlines = new byte[height * (1 + width * 4)];
+            int rowBytes = width * 4;
+            for (int y = 0; y < height; y++)
+            {
+                int dst = y * (1 + rowBytes);
+                rawScanlines[dst] = 0;
+                Buffer.BlockCopy(rgba, y * rowBytes, rawScanlines, dst + 1, rowBytes);
+            }
+
+            byte[] compressed;
+            using (var ms = new MemoryStream())
+            {
+                using (var zlib = new ZLibStream(ms, CompressionLevel.Fastest, leaveOpen: true))
+                    zlib.Write(rawScanlines, 0, rawScanlines.Length);
+                compressed = ms.ToArray();
+            }
+            WriteChunk(fs, "IDAT", compressed);
+
+            // IEND
+            WriteChunk(fs, "IEND", []);
+        }
     }
 
     private static void WriteChunk(Stream s, string type, byte[] data)

@@ -118,6 +118,24 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.PiranhaAerialHit:
                     AddPiranhaAerialHit(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.LauncherHydraulicElevate:
+                    AddLauncherHydraulicElevate(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.BlastDoorOpenClank:
+                    AddBlastDoorOpenClank(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.Arrow4RocketLaunch:
+                    AddArrow4RocketLaunch(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.MissileFinDeploySnap:
+                    AddMissileFinDeploySnap(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.MissileTerminalDive:
+                    AddMissileTerminalDive(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.BuildingDemolitionBlast:
+                    AddBuildingDemolitionBlast(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -202,9 +220,57 @@ public static class FilmAudioSynthesizer
             float rpm = a.VehicleRpm01 + (b.VehicleRpm01 - a.VehicleRpm01) * frac;
             float speed = a.VehicleSpeed01 + (b.VehicleSpeed01 - a.VehicleSpeed01) * frac;
             float skid = a.TireSkid01 + (b.TireSkid01 - a.TireSkid01) * frac;
+            bool isTrackedTank = a.IsTrackedTank || b.IsTrackedTank;
+            float mudSplash = a.MudSplash01 + (b.MudSplash01 - a.MudSplash01) * frac;
+            float rocketProx = a.RocketFlightProximity + (b.RocketFlightProximity - a.RocketFlightProximity) * frac;
 
             float engSample;
-            if (isGroundVeh)
+            if (isTrackedTank)
+            {
+                // Heavy Tracked Artillery Tank Diesel + Metallic Steel Track Clank + Wet Swamp Mud Splash + Night Wind!
+                double baseHz = 23.0 + rpm * 38.0 + throttle * 8.0;
+                phaseBass    += 2.0 * System.Math.PI * baseHz / SampleRate;
+                phaseMid     += 2.0 * System.Math.PI * (baseHz * 1.50) / SampleRate;
+                phasePulse   += 2.0 * System.Math.PI * (6.5 + speed * 21.0) / SampleRate; // Steel track shoe grouser cadence!
+                phaseTurbine += 2.0 * System.Math.PI * (340.0 + speed * 290.0) / SampleRate; // Metallic track pin squeak!
+
+                float cylRaw =
+                    (float)System.Math.Sin(phaseBass) * 0.90f +
+                    (float)System.Math.Sin(phaseMid) * 0.56f +
+                    (float)System.Math.Sin(phaseBass * 2.02) * 0.42f;
+                float heavyDiesel = MathF.Tanh(cylRaw * (1.45f + throttle * 1.25f));
+
+                float white = (float)(rng.NextDouble() * 2.0 - 1.0);
+                lpNoise += (0.025f + rpm * 0.045f + mudSplash * 0.08f) * (white - lpNoise);
+                bpNoise += 0.14f * ((white - lpNoise) - bpNoise);
+
+                // Rhythmic heavy steel track clanking & squeaking locked to forward tank speed
+                float linkPulse = MathF.Pow(MathF.Max(0f, (float)System.Math.Sin(phasePulse)), 6.0f);
+                float trackClank = (linkPulse * 0.34f + (float)System.Math.Sin(phaseTurbine) * 0.05f * linkPulse) * speed;
+
+                // Wet swamp mud squelch & splash spray thrown up by the moving treads
+                float mudBub = (mudSplash > 0.05f && rng.NextDouble() < 0.008 * mudSplash) ? (float)(rng.NextDouble() * 0.65) : 0f;
+                float mudWash = (bpNoise * 0.62f + lpNoise * 0.38f + mudBub) * mudSplash * 0.52f;
+
+                // Eerie low-light swamp breeze & distant night mist ambience
+                float swampWind = lpNoise * (0.09f + 0.04f * MathF.Sin((float)t * 0.65f));
+
+                float tankGain = (0.30f + throttle * 0.32f + rpm * 0.28f) * prox;
+                engSample = (heavyDiesel * 0.58f + lpNoise * 0.26f) * tankGain
+                          + (trackClank + mudWash) * prox
+                          + swampWind;
+
+                // Continuous roaring solid-propellant Arrow IV missile sustainer during aerial chase!
+                if (rocketProx > 0.02f)
+                {
+                    float rWhite = (float)(rng.NextDouble() * 2.0 - 1.0);
+                    mslLp += 0.16f * (rWhite - mslLp);
+                    float crackle = 0.80f + 0.28f * MathF.Sin((float)t * 62.0f + mslLp * 8.0f);
+                    float supersonicRush = (mslLp * 0.85f + rWhite * 0.22f) * crackle * rocketProx * 0.72f;
+                    engSample += supersonicRush;
+                }
+            }
+            else if (isGroundVeh)
             {
                 // Deep Armored V12 Turbo-Diesel Carrier Engine Roar + Turbo Whine + Gravel/Asphalt Tire Rumble!
                 // Fundamental firing pulse rises from guttural 27 Hz idle -> ferocious 82 Hz full-load roar
@@ -1131,6 +1197,202 @@ public static class FilmAudioSynthesizer
             float metalTear = (float)System.Math.Sin(phRip) * MathF.Exp(-f * 14f) * 0.45f;
             float boom = MathF.Tanh((float)System.Math.Sin(phSub) * 2.2f) * MathF.Exp(-f * 5.0f) * 0.75f;
             float s = (boom + lp * 0.92f + metalTear) * env * 0.95f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    // -------------------------------------------------------------------------
+    // TRACKED ARTILLERY, SWAMP & ARROW IV MISSILE STRIKE AUDIO SUITE
+    // -------------------------------------------------------------------------
+
+    private static void AddLauncherHydraulicElevate(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Deep heavy artillery hydraulic elevation pump whine + pressurized fluid hiss + steel trunnion groan!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phPump = 0, phHarm = 0, phGroan = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Min(1f, f * 9f) * MathF.Min(1f, (1f - f) * 7f);
+            double pumpHz = (165.0 + 75.0 * f) * ev.PitchScale;
+            phPump  += 2.0 * System.Math.PI * pumpHz / SampleRate;
+            phHarm  += 2.0 * System.Math.PI * (pumpHz * 2.98) / SampleRate;
+            phGroan += 2.0 * System.Math.PI * (58.0 + 14.0 * MathF.Sin(f * 12f)) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.08f * (w - lp);
+            float s = ((float)System.Math.Sin(phPump) * 0.32f
+                     + (float)System.Math.Sin(phHarm) * 0.16f
+                     + (float)System.Math.Sin(phGroan) * 0.28f
+                     + lp * 0.24f) * env * 0.42f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddBlastDoorOpenClank(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Pneumatic unlatch hiss + armored blast door hydraulic swing + heavy steel stop CLANK!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phMotor = 0, phClank = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.22f * (w - lp);
+
+            // Initial latch release hiss (0..0.15)
+            float hiss = f < 0.22f ? (w - lp) * MathF.Exp(-f * 18f) * 0.55f : 0f;
+            // Hydraulic hinge swing (0.08..0.85)
+            phMotor += 2.0 * System.Math.PI * (240.0 + 95.0 * f) / SampleRate;
+            float motorEnv = (f > 0.05f && f < 0.88f) ? MathF.Sin((f - 0.05f) / 0.83f * MathF.PI) : 0f;
+            float motor = (float)System.Math.Sin(phMotor) * motorEnv * 0.24f;
+            // Heavy armored steel stop CLANK at f = 0.84!
+            float clank = 0f;
+            if (f >= 0.82f)
+            {
+                float cf = (f - 0.82f) / 0.18f;
+                phClank += 2.0 * System.Math.PI * (142.0 * MathF.Exp(-cf * 4f) + 64.0) / SampleRate;
+                clank = (MathF.Tanh((float)System.Math.Sin(phClank) * 2.4f) * 0.65f + lp * 0.45f) * MathF.Exp(-cf * 9.5f);
+            }
+
+            float s = (hiss + motor + clank) * 0.58f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddArrow4RocketLaunch(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Colossal solid-propellant Arrow IV artillery missile ignition WHOOSH-BOOM + tearing backblast roar!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phSub = 0, phTear = 0;
+        float lp = 0f, bp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float attack = MathF.Min(1f, f * 38f);
+            float decay = MathF.Pow(1f - f, 0.85f);
+
+            phSub  += 2.0 * System.Math.PI * (78.0 * MathF.Exp(-f * 3.8f) + 26.0) / SampleRate;
+            phTear += 2.0 * System.Math.PI * (185.0 - 80.0 * f) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.24f - 0.14f * f) * (w - lp);
+            bp += 0.18f * ((w - lp) - bp);
+
+            float igniteThump = MathF.Tanh((float)System.Math.Sin(phSub) * 2.5f) * MathF.Exp(-f * 5.2f) * 0.85f;
+            float crackleMod = 0.78f + 0.34f * MathF.Sin(f * 165f + lp * 9f);
+            float backblastRoar = (lp * 0.95f + bp * 0.62f + (float)System.Math.Sin(phTear) * 0.18f) * crackleMod * decay;
+
+            float s = (igniteThump + backblastRoar * 0.92f) * attack * 0.95f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddMissileFinDeploySnap(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Crisp twin-stage spring-actuated aerospace fin deployment SNAP-CLICK + supersonic airflow pitch bite!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            // Crisp metallic spring lock ping at f = 0.0 and secondary canard lock at f = 0.28
+            ph1 += 2.0 * System.Math.PI * (1680.0 * ev.PitchScale) / SampleRate;
+            ph2 += 2.0 * System.Math.PI * (2420.0 * ev.PitchScale) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+
+            float snap1 = MathF.Exp(-f * 24f) * ((float)System.Math.Sin(ph1) * 0.55f + w * 0.45f);
+            float snap2 = f >= 0.26f ? MathF.Exp(-(f - 0.26f) * 26f) * ((float)System.Math.Sin(ph2) * 0.50f + w * 0.38f) : 0f;
+            float airBite = MathF.Sin(f * MathF.PI) * w * 0.18f;
+
+            float s = (snap1 + snap2 + airBite) * 0.62f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddMissileTerminalDive(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Iconic incoming artillery shriek / supersonic Doppler pitch-rise scream right before impact!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phWhine = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Pow(f, 1.35f) * MathF.Min(1f, (1f - f) * 28f);
+            double freq = (320.0 + 780.0 * f * f) * ev.PitchScale;
+            phWhine += 2.0 * System.Math.PI * freq / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.08f + 0.28f * f) * (w - lp);
+            float s = ((float)System.Math.Sin(phWhine) * 0.34f + lp * 0.85f) * env * 0.72f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddBuildingDemolitionBlast(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Earth-shattering Arrow IV 200-kg artillery warhead detonation + shattering concrete & collapsing building roar!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phSub = 0, phRumble = 0;
+        float lp = 0f, bp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float attack = MathF.Min(1f, f * 95f);
+
+            // Seismic shockwave sub-drop (88 Hz -> 20 Hz)
+            phSub    += 2.0 * System.Math.PI * (88.0 * MathF.Exp(-f * 5.0f) + 20.0) / SampleRate;
+            phRumble += 2.0 * System.Math.PI * (34.0 + 12.0 * MathF.Sin(f * 26f)) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.34f * MathF.Exp(-f * 2.2f) + 0.035f) * (w - lp);
+            bp += 0.22f * ((w - lp) - bp);
+
+            float shock = MathF.Tanh((float)System.Math.Sin(phSub) * 3.0f) * MathF.Exp(-f * 2.8f) * 0.95f;
+            float crack = (w * 0.65f + bp * 0.85f) * MathF.Exp(-f * 16.0f) * 0.85f;
+            float collapseRumble = (lp * 0.95f + (float)System.Math.Sin(phRumble) * 0.35f) * MathF.Pow(1f - f, 1.15f) * 0.82f;
+            // Cascading falling concrete masonry debris pops!
+            float debrisPop = (f > 0.14f && rng.NextDouble() < 0.0055 * (1f - f)) ? (float)(rng.NextDouble() * 0.72) : 0f;
+
+            float s = (shock + crack + collapseRumble + debrisPop) * attack * 1.12f * ev.Intensity;
             left[idx] += s * gL;
             right[idx] += s * gR;
         }

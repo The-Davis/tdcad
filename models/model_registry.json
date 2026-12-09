@@ -141,6 +141,32 @@
         "PartisanLGun_Modernized.tdcad",
         "PartisanRGun_Modernized.tdcad"
       ]
+    },
+    {
+      "id": "arrow_iv_assault_vehicle",
+      "displayName": "Arrow IV Assault Vehicle",
+      "role": "Tracked Artillery & Missile Tank",
+      "relativeModelPath": "Arrow IV Assault Vehicle/Arrow-IVTank.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.083,
+      "hullLengthMeters": 10.05,
+      "rawLduLength": 537.76,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 6.45,
+        "heightY": 6.061,
+        "lengthZ": 10.083
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "Heavy tracked Arrow IV artillery tank with 8-tube muddy-camo missile launcher (4x lower Arrow-IVLRack_Modernized + 4x upper Arrow-IVRack_Modernized with articulated X-braced blast doors & 8 loaded ArrowIV_Missile_Stowed rockets), modernized tracked chassis (12 roadwheels, 4 toothed sprockets, 112 articulated 3D track links, 2 rotating side small-laser turrets, fixed forward twin medium-laser battery, and exposed-gear artillery turntable). Authored at 1:1 real-world meters (0.01875 m/LDU; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha).",
+      "submodels": [
+        "ArrowIVTankChassis_Modernized.tdcad",
+        "Arrow-IVLRack_Modernized.tdcad",
+        "Arrow-IVRack_Modernized.tdcad",
+        "ArrowIV_Missile_Modernized.tdcad",
+        "ArrowIV_Missile_Stowed.tdcad"
+      ]
     }
   ]
 }

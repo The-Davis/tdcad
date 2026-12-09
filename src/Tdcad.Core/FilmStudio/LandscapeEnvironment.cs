@@ -20,7 +20,8 @@ public enum SkyAtmospherePreset
     CrispDaylight,
     SunsetCanyon,
     OvercastTactical,
-    UrbanCombatDusk
+    UrbanCombatDusk,
+    FoggySwampNight
 }
 
 /// <summary>
@@ -224,6 +225,20 @@ public sealed class LandscapeConfig
                 TimeSeconds: (float)timeSeconds,
                 SpaceBlend01: spaceBlend01),
 
+            SkyAtmospherePreset.FoggySwampNight => new FilmAtmosphereState(
+                EnvironmentMode, sun,
+                SunR: 0.16f, SunG: 0.22f, SunB: 0.30f,
+                ZenithR: 0.020f, ZenithG: 0.038f, ZenithB: 0.068f,
+                HorizonR: 0.085f, HorizonG: 0.125f, HorizonB: 0.145f,
+                FogR: 0.105f, FogG: 0.145f, FogB: 0.155f,
+                FogDensity: FogDensity,
+                CloudCoverage: 0.86f,
+                TimeSeconds: (float)timeSeconds,
+                SpaceBlend01: spaceBlend01,
+                AmbientScale: 0.20f,
+                FogHeightFalloff: 0.16f,
+                VolumetricScatter: 0.65f),
+
             _ => new FilmAtmosphereState( // GoldenHourAlpine (heroic warm sunlight + crisp alpine azure zenith!)
                 EnvironmentMode, sun,
                 SunR: 1.00f, SunG: 0.86f, SunB: 0.62f,
@@ -308,7 +323,10 @@ public readonly record struct FilmAtmosphereState(
     float FogDensity,
     float CloudCoverage,
     float TimeSeconds,
-    float SpaceBlend01 = 0f);
+    float SpaceBlend01 = 0f,
+    float AmbientScale = 1.0f,
+    float FogHeightFalloff = 0.0018f,
+    float VolumetricScatter = 0.0f);
 
 /// <summary>
 /// Procedurally builds high-resolution 3D GPU-ready terrain, mountain peaks, canyon walls,
