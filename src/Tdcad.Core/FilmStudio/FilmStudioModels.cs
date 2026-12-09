@@ -208,7 +208,18 @@ public enum FilmAudioEventKind
     Arrow4RocketLaunch,
     MissileFinDeploySnap,
     MissileTerminalDive,
-    BuildingDemolitionBlast
+    BuildingDemolitionBlast,
+    // 100-Ton BattleMech & Freesound CC0 Sample-Backed Combat Audio Suite
+    AtlasFootstepHeavy,
+    AtlasFootstepQuick,
+    AtlasHydraulicServo,
+    AtlasAc20Cannon,
+    AtlasMediumLaser,
+    AtlasMissileSalvo,
+    AtlasAmsCiwsBurst,
+    AtlasMissileWarning,
+    AtlasFlakIntercept,
+    AtlasTargetDetonation
 }
 
 /// <summary>
@@ -258,7 +269,8 @@ public readonly record struct FilmAudioTelemetry(
     float TireSkid01 = 0f,
     bool IsTrackedTank = false,
     float MudSplash01 = 0f,
-    float RocketFlightProximity = 0f);
+    float RocketFlightProximity = 0f,
+    bool IsBattleMech = false);
 
 /// <summary>
 /// Named collection of pre-built static sub-assembly scenes ready for GPU upload.

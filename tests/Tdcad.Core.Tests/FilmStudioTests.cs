@@ -654,4 +654,104 @@ public sealed class FilmStudioTests
         short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, dir.AudioTelemetry, dir.AudioEvents, 8421);
         Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 14_000, "Arrow IV swamp strike audio too quiet/silent");
     }
+
+    [Fact]
+    public void CameraShakeRig_FootstepImpulseDisplacesCameraThenSettlesAndAttenuatesWithDistance()
+    {
+        var rig = new CameraShakeRig();
+        rig.AddFootstepImpact(1.0, new Tdcad.Core.Math.Vec3(0, 0, 0), intensity: 1.0, seed: 7);
+        var baseNear = new FilmCameraState(new Tdcad.Core.Math.Vec3(0, 3, -10), new Tdcad.Core.Math.Vec3(0, 8, 0), Tdcad.Core.Math.Vec3.UnitY, 45.0);
+        var baseFar  = baseNear with { Eye = new Tdcad.Core.Math.Vec3(0, 3, -400), Target = new Tdcad.Core.Math.Vec3(0, 8, -390) };
+
+        // Before impact & long after: unchanged
+        Assert.Equal(baseNear.Eye, rig.Apply(baseNear, 0.5).Eye);
+        Assert.Equal(baseNear.Eye, rig.Apply(baseNear, 3.0).Eye);
+
+        double maxNear = 0, maxFar = 0;
+        for (double t = 1.0; t < 1.7; t += 0.01)
+        {
+            maxNear = System.Math.Max(maxNear, (rig.Apply(baseNear, t).Eye - baseNear.Eye).Length);
+            maxFar  = System.Math.Max(maxFar,  (rig.Apply(baseFar, t).Eye - baseFar.Eye).Length);
+            var shaken = rig.Apply(baseNear, t);
+            Assert.InRange(shaken.Up.Length, 0.999, 1.001);
+            Assert.InRange(shaken.FovDeg, 18.0, 92.0);
+        }
+        Assert.True(maxNear > 0.08, $"Footstep shake too weak near the mech: {maxNear:0.000} m");
+        Assert.True(maxFar < maxNear, "Shake should attenuate with distance");
+    }
+
+    [Fact]
+    public void AtlasShowcaseClips_AnimateRigShakeCameraAndMixFreesoundAudio()
+    {
+        string? atlasDir = FindAtlasModelDir();
+        if (atlasDir is null) return;
+
+        FilmAssetLibrary? shared = null;
+        foreach (var (id, kind, required) in new[]
+        {
+            ("atlas_citadel_march", AtlasClipKind.CitadelMarch, FilmAudioEventKind.AtlasFootstepHeavy),
+            ("atlas_ams_intercept", AtlasClipKind.AmsIntercept, FilmAudioEventKind.AtlasAmsCiwsBurst),
+            ("atlas_alpha_strike",  AtlasClipKind.AlphaStrike,  FilmAudioEventKind.AtlasAc20Cannon)
+        })
+        {
+            var cfg = new FilmProjectConfig { ScenarioId = id, DurationSeconds = 8.0, Fps = 10, Seed = 77, ModelBaseDirectory = atlasDir };
+            var dir = (AtlasShowcaseDirector)FilmStudioRegistry.CreateDirector(cfg, shared);
+            shared = dir.Assets;
+            Assert.Equal(kind, dir.ClipKind);
+            Assert.Equal(80, dir.Frames.Count);
+
+            foreach (string asset in new[]
+            {
+                AtlasFilmActor.TorsoAsset, AtlasFilmActor.FootAsset, AtlasFilmActor.AmsRadarAsset, AtlasFilmActor.LeftHandOpenAsset,
+                AtlasCitadelEnvironment.CommandTowerAssetId, AtlasCitadelEnvironment.PlazaGroundAssetId,
+                "partisan_chassis_body", "arrow4_chassis_hull"
+            })
+                Assert.True(dir.Assets.Assets.ContainsKey(asset), $"Missing asset {asset}");
+
+            // Every frame contains the full 16-bone Atlas + AMS (2 feet, 2 lower legs) and both parked vehicles
+            var f0 = dir.Frames[5];
+            Assert.Equal(2, f0.Meshes.Count(m => m.AssetId == AtlasFilmActor.FootAsset));
+            Assert.Equal(2, f0.Meshes.Count(m => m.AssetId == AtlasFilmActor.LowerLegAsset));
+            Assert.Contains(f0.Meshes, m => m.AssetId == AtlasFilmActor.AmsBodyAsset);
+            Assert.Contains(f0.Meshes, m => m.AssetId == "partisan_chassis_body");
+            Assert.Contains(f0.Meshes, m => m.AssetId == "arrow4_chassis_hull");
+
+            Assert.NotEmpty(dir.CameraShake.Impulses);
+            Assert.Contains(dir.AudioEvents, e => e.Kind == required);
+            Assert.All(dir.AudioTelemetry, t => Assert.True(t.IsBattleMech));
+
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(8.0, dir.AudioTelemetry, dir.AudioEvents, 77);
+            Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 9_000, $"{id} audio too quiet/silent");
+        }
+    }
+
+    [Fact]
+    public void FilmAudioSampleBank_LoadsBreviceps557594MechWalkWhenPresent()
+    {
+        string? dir = FilmAudioSampleBank.ResolveFreesoundDirectory(AppContext.BaseDirectory);
+        if (dir is null || !File.Exists(Path.Combine(dir, "mech_walk_557594.wav"))) return;
+
+        var clip = FilmAudioSampleBank.TryGetSample("mech_walk_557594", dir);
+        Assert.NotNull(clip);
+        Assert.Equal(44100, clip!.SampleRate);
+        Assert.InRange(clip.DurationSeconds, 6.0, 7.5);
+
+        var l = new float[44100 * 3];
+        var r = new float[44100 * 3];
+        Assert.True(FilmAudioSampleBank.TryMixSlice(l, r, 44100, "mech_walk_557594", 0.5, 3.22, 1.7, 1.0f, 0f, audioDirectory: dir));
+        Assert.True(l.Max(System.Math.Abs) > 0.2f);
+        Assert.False(FilmAudioSampleBank.TryMixSlice(l, r, 44100, "does_not_exist_123", 0, 0, 1, 1f, 0f, audioDirectory: dir));
+    }
+
+    private static string? FindAtlasModelDir()
+    {
+        var cur = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string c = Path.Combine(cur.FullName, "Models", "Mechs", "Atlas");
+            if (File.Exists(Path.Combine(c, "AtlasMW4-Torso_Modernized.tdcad"))) return c;
+            cur = cur.Parent;
+        }
+        return null;
+    }
 }

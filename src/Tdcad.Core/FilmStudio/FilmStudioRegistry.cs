@@ -63,6 +63,9 @@ public static class FilmStudioRegistry
 
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
+        AtlasShowcaseDirector.CitadelMarchMetadata,
+        AtlasShowcaseDirector.AmsInterceptMetadata,
+        AtlasShowcaseDirector.AlphaStrikeMetadata,
         Arrow4SwampDirector.ScenarioMetadata,
         PartisanUrbanDirector.ScenarioMetadata,
         PiranhaShowcaseDirector.CanyonSortieMetadata,
@@ -83,6 +86,9 @@ public static class FilmStudioRegistry
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
+            "atlas_citadel_march"         => new AtlasShowcaseDirector(config, AtlasClipKind.CitadelMarch, cachedAssets),
+            "atlas_ams_intercept"         => new AtlasShowcaseDirector(config, AtlasClipKind.AmsIntercept, cachedAssets),
+            "atlas_alpha_strike"          => new AtlasShowcaseDirector(config, AtlasClipKind.AlphaStrike,  cachedAssets),
             "arrow4_swamp_strike"         => new Arrow4SwampDirector(config, cachedAssets),
             "partisan_urban_ambush"       => new PartisanUrbanDirector(config, cachedAssets),
             "piranha_canyon_sortie"       => new PiranhaShowcaseDirector(config, spaceMode: false, cachedAssets),
@@ -158,6 +164,21 @@ public static class FilmStudioRegistry
             cur = cur.Parent;
         }
         string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Vehicles", "Arrow IV Assault Vehicle");
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
+    }
+
+    public static string ResolveDefaultAtlasModelDirectory(string? startDirectory = null)
+    {
+        string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;
+        var cur = new DirectoryInfo(dir);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Mechs", "Atlas");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Mechs", "Atlas");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }
