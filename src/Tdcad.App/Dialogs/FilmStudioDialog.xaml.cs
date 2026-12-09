@@ -19,7 +19,8 @@ public partial class FilmStudioDialog : Window
         int Height,
         int Fps,
         string? KeyframeOutputDir = null,
-        string ScenarioId = "avenger_showcase");
+        string ScenarioId = "avenger_showcase",
+        int? VideoBitrateBps = null);
 
     private readonly string _modelBaseDir;
     private readonly AutoExportOptions? _autoExport;
@@ -118,7 +119,7 @@ public partial class FilmStudioDialog : Window
             startTimer.Tick += (_, _) =>
             {
                 startTimer.Stop();
-                StartExportJob(_autoExport.OutputMp4Path, _autoExport.Width, _autoExport.Height, _autoExport.Fps, _autoExport.KeyframeOutputDir, closeWhenDone: true);
+                StartExportJob(_autoExport.OutputMp4Path, _autoExport.Width, _autoExport.Height, _autoExport.Fps, _autoExport.KeyframeOutputDir, closeWhenDone: true, videoBitrateBps: _autoExport.VideoBitrateBps);
             };
             startTimer.Start();
         }
@@ -185,7 +186,7 @@ public partial class FilmStudioDialog : Window
         GlPreview.InvalidateVisual();
     }
 
-    private void StartExportJob(string outMp4Path, int width, int height, int fps, string? keyframeDir, bool closeWhenDone)
+    private void StartExportJob(string outMp4Path, int width, int height, int fps, string? keyframeDir, bool closeWhenDone, int? videoBitrateBps = null)
     {
         if (_director is null || _isExporting) return;
 
@@ -223,9 +224,10 @@ public partial class FilmStudioDialog : Window
             ];
         }
 
+        int bitrateBps = videoBitrateBps ?? (width >= 1920 ? 16_000_000 : width <= 960 ? 4_000_000 : 10_000_000);
         var encoder = new Mp4MediaFoundationEncoder(
             outMp4Path, width, height, fps,
-            videoBitrateBps: width >= 1920 ? 16_000_000 : 10_000_000,
+            videoBitrateBps: bitrateBps,
             includeAudio: true);
 
         _pendingExport = new PendingExportJob

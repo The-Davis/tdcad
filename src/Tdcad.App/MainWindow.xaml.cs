@@ -133,13 +133,16 @@ public partial class MainWindow : Window
                 int fps = (movieIdx + 6 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 6], CultureInfo.InvariantCulture, out int fv)) ? fv : 30;
                 string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7]) && cmdArgs[movieIdx + 7] != "-") ? cmdArgs[movieIdx + 7] : null;
                 string scenarioId = (movieIdx + 8 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 8])) ? cmdArgs[movieIdx + 8] : "avenger_showcase";
+                int? bitrateBps = (movieIdx + 9 < cmdArgs.Length && double.TryParse(cmdArgs[movieIdx + 9], CultureInfo.InvariantCulture, out double mbps) && mbps > 0.2)
+                    ? (int)System.Math.Round(mbps * 1_000_000.0)
+                    : null;
 
                 string modelDir = scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
                     ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(FindWorkspaceRoot())
                     : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
                         ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(FindWorkspaceRoot())
                         : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
-                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId);
+                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId, bitrateBps);
                 var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
                 studio.ShowDialog();
                 Dispatcher.BeginInvoke(Close);
