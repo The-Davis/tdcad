@@ -6069,6 +6069,135 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates 2 concept-art metallic PBR textures specifically for the AS7-D Atlas heavy armored shoulder
+    /// pauldrons (<c>atlas_shoulder_pauldron.png</c> and <c>atlas_shoulder_slate_rib.png</c>), while ensuring
+    /// shared Atlas base metallic textures exist.
+    /// </summary>
+    public static int GenerateAtlasShoulderTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_shin_louver.png")))
+            GenerateAtlasLowerLegTextures(texturesDir);
+
+        GenerateAtlasShoulderPauldronPng(Path.Combine(texturesDir, "atlas_shoulder_pauldron.png"), 512, 512);
+        GenerateAtlasShoulderSlateRibPng(Path.Combine(texturesDir, "atlas_shoulder_slate_rib.png"), 512, 512);
+        return 2;
+    }
+
+    private static void GenerateAtlasShoulderPauldronPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 30.0, y / 30.0, 1721);
+                double grime   = Fbm2(x / 18.0, y / 56.0, 1733);
+                double scratch = Fbm2(x / 6.0,  y / 42.0, 1747);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Weathered desert-khaki heavy pauldron armor grading subtly to warm bronze-umber near lower skirt
+                double mud = System.Math.Clamp((v - 0.56) / 0.44, 0.0, 1.0);
+                double r = (172 * (1.0 - mud * 0.34) + 108 * (mud * 0.34)) + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                double g = (156 * (1.0 - mud * 0.36) +  88 * (mud * 0.36)) + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                double b = (128 * (1.0 - mud * 0.42) +  66 * (mud * 0.42)) + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                // Heavy recessed ballistic pauldron seams + subtle slate outer border stripe
+                bool seamH = (y >= 166 && y <= 170) || (y >= 344 && y <= 348) || y < 5 || y >= h - 5;
+                bool seamV = (x >= 254 && x <= 258) || x < 5 || x >= w - 5;
+                bool bevel = y == 171 || y == 349 || x == 259 || y == 5 || x == 5;
+                bool lowerStripe = y >= h - 42 && y < h - 10;
+
+                if (seamH || seamV)
+                {
+                    r *= 0.35; g *= 0.35; b *= 0.38;
+                }
+                else if (lowerStripe)
+                {
+                    r = 82 + (wear - 0.5) * 22.0 + brush;
+                    g = 88 + (wear - 0.5) * 22.0 + brush;
+                    b = 98 + (wear - 0.5) * 20.0 + brush;
+                }
+                else if (bevel)
+                {
+                    r += 26; g += 24; b += 20;
+                }
+                else
+                {
+                    int lx = x % 256;
+                    int ly = y % 174;
+                    bool rivet = ((lx >= 14 && lx <= 18 || lx >= 238 && lx <= 242) && (ly % 32) is >= 14 and <= 18)
+                              || ((ly >= 14 && ly <= 18 || ly >= 154 && ly <= 158) && (lx % 32) is >= 14 and <= 18);
+                    if (rivet)
+                    {
+                        r = 184; g = 178; b = 170;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 34; g += 32; b += 28;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasShoulderSlateRibPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int band = y % 64;
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 26.0, y / 26.0, 1759);
+                double scratch = Fbm2(x / 6.0,  y / 40.0, 1777);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Concept-art weathered blue-slate arched inner shoulder armor ribs!
+                double r = 86 + (wear - 0.5) * 26.0 + brush;
+                double g = 96 + (wear - 0.5) * 26.0 + brush;
+                double b = 112 + (wear - 0.5) * 24.0 + brush;
+
+                bool ribGroove = band < 7;
+                bool ribHighlight = band >= 7 && band < 12;
+                bool edgeFrame = x < 24 || x >= w - 24;
+
+                if (ribGroove)
+                {
+                    r *= 0.34; g *= 0.36; b *= 0.40;
+                }
+                else if (ribHighlight)
+                {
+                    r += 34; g += 34; b += 34;
+                }
+                else if (edgeFrame)
+                {
+                    r = 128 + (wear - 0.5) * 24.0 + brush;
+                    g = 118 + (wear - 0.5) * 22.0 + brush;
+                    b = 102 + (wear - 0.5) * 18.0 + brush;
+                    if (((x >= 9 && x <= 15) || (x >= w - 15 && x <= w - 9)) && band is >= 28 and <= 36)
+                    {
+                        r = 192; g = 190; b = 186;
+                    }
+                }
+                else if (scratch > 0.78)
+                {
+                    r += 36; g += 36; b += 34;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static readonly object PngWriteLock = new();
 
     /// <summary>

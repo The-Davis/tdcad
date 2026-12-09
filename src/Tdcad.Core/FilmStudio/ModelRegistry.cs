@@ -468,8 +468,8 @@ public sealed class ModelRegistry
                 [
                     "AtlasMW4-Torso_Modernized.tdcad",
                     "AtlasMW4-Hips_Modernized.tdcad",
-                    "AtlasMW4-LShoulder.tdcad",
-                    "AtlasMW4-RShoulder.tdcad",
+                    "AtlasMW4-LShoulder_Modernized.tdcad",
+                    "AtlasMW4-RShoulder_Modernized.tdcad",
                     "AtlasMW4-ULArm.tdcad",
                     "AtlasMW4-URArm.tdcad",
                     "AtlasMW4-LowerArm.tdcad",

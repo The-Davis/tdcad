@@ -1750,6 +1750,68 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AtlasShoulderBuilder_BuildsMirroredConceptArtPauldronsSlateArchAndTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_sh_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasShoulderBuilder.BuildBothShoulders(tempDir, updateRootAtlas: false);
+            Assert.True(File.Exists(rep.LeftShoulderPath));
+            Assert.True(File.Exists(rep.RightShoulderPath));
+            Assert.Equal(2, rep.NewTextureFilesGenerated);
+            Assert.True(rep.LeftTotalElements >= 60);
+            Assert.True(rep.RightTotalElements >= 60);
+            Assert.True(rep.ShoulderJointElements >= 25);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_shoulder_pauldron.png",
+                "atlas_shoulder_slate_rib.png",
+                "atlas_armor_khaki.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Atlas shoulder texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var leftDoc  = TdcadParser.Parse(File.ReadAllText(rep.LeftShoulderPath), rep.LeftShoulderPath);
+            var rightDoc = TdcadParser.Parse(File.ReadAllText(rep.RightShoulderPath), rep.RightShoulderPath);
+            Assert.Empty(leftDoc.Diagnostics);
+            Assert.Empty(rightDoc.Diagnostics);
+            Assert.True(leftDoc.Submodels.ContainsKey("atlas_shoulder_joint"));
+            Assert.True(rightDoc.Submodels.ContainsKey("atlas_shoulder_joint"));
+
+            var leftScene  = SceneBuilder.Build(leftDoc);
+            var rightScene = SceneBuilder.Build(rightDoc);
+            Assert.True(leftScene.Triangles.Count > 2_000, $"Expected high-res LShoulder (>2000 tris), got {leftScene.Triangles.Count}");
+            Assert.True(rightScene.Triangles.Count > 2_000, $"Expected high-res RShoulder (>2000 tris), got {rightScene.Triangles.Count}");
+
+            // Verify mirrored outer pauldron boss X signs & flush alignment onto Torso shoulder pivots!
+            var lBoss = Assert.Single(leftScene.Points, p => p.Name == "pauldron_outer_boss");
+            var rBoss = Assert.Single(rightScene.Points, p => p.Name == "pauldron_outer_boss");
+            Assert.True(lBoss.Position.X > 2.0 && rBoss.Position.X < -2.0);
+            Assert.Contains(leftScene.Points, p => p.Name == "shoulder_pitch_pivot");
+            Assert.Contains(leftScene.Points, p => p.Name == "upper_arm_mount");
+
+            var torsoLeftPivotWorld = AtlasTorsoBuilder.TorsoMountInAtlas + new Tdcad.Core.Math.Vec3(3.28, 4.35, 0.18);
+            var torsoRightPivotWorld = AtlasTorsoBuilder.TorsoMountInAtlas + new Tdcad.Core.Math.Vec3(-3.28, 4.35, 0.18);
+            Assert.True((AtlasShoulderBuilder.LeftShoulderMountInAtlas - torsoLeftPivotWorld).Length < 0.001);
+            Assert.True((AtlasShoulderBuilder.RightShoulderMountInAtlas - torsoRightPivotWorld).Length < 0.001);
+
+            Assert.Equal("textures/atlas_shoulder_pauldron.png", leftScene.Materials["as_pauldron"].TexturePath);
+            Assert.Equal("textures/atlas_shoulder_slate_rib.png", leftScene.Materials["as_slaterib"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

@@ -419,6 +419,17 @@ switch (command)
         return 0;
     }
 
+    case "atlas-shoulders":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasShoulderBuilder.BuildBothShoulders(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Heavy Shoulder Pauldrons ->");
+        Console.WriteLine($"  Left Shoulder:      {Path.GetFileName(rep.LeftShoulderPath)} ({rep.LeftTotalElements:N0} elements)");
+        Console.WriteLine($"  Right Shoulder:     {Path.GetFileName(rep.RightShoulderPath)} ({rep.RightTotalElements:N0} elements)");
+        Console.WriteLine($"  Shoulder Joint:     {rep.ShoulderJointElements} elements | New Textures Added: {rep.NewTextureFilesGenerated} PNGs");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
