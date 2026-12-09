@@ -1,0 +1,28 @@
+﻿# Imported from LDraw: Vampire.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER vampire
+LAYER vampire_body
+LAYER vampire_hound
+LAYER vampire_landinggear_back
+LAYER vampire_landinggear_front
+LAYER vampire_pilot
+LAYER vampire_tail_left
+LAYER vampire_tail_right
+LAYER vampire_wren
+
+# --- Preserved External Sub-Model References (11) ---
+REF Vampire_Wren.tdcad POS -1.875 0.6 -2.475 LAYER vampire_wren
+REF Vampire_Wren.tdcad POS 3 0.6 -2.475 LAYER vampire_wren
+REF Vampire_Hound.tdcad POS -1.3125 -0.75 -0.4875 LAYER vampire_hound
+REF Vampire_Hound.tdcad POS 1.3125 -0.75 -0.4875 LAYER vampire_hound
+REF Vampire_LandingGear_Front.tdcad POS 0.1875 0.375 3.3375 ROT -45 0 0 LAYER vampire_landinggear_front
+REF Vampire_LandingGear_Back.tdcad POS -0.9375 0.1125 -4.5938 ROT 90 0 -180 LAYER vampire_landinggear_back
+REF Vampire_LandingGear_Back.tdcad POS 0.9375 0.1125 -4.5938 ROT 90 0 0 LAYER vampire_landinggear_back
+REF Vampire_Body.tdcad POS 0 0 0 LAYER vampire_body
+REF Vampire_Pilot.tdcad POS 0 0 1.5 LAYER vampire_pilot
+REF Vampire_Tail_Right.tdcad POS -0.75 1.3313 -5.0625 ROT 0 0 -45 LAYER vampire_tail_right
+REF Vampire_Tail_Left.tdcad POS 2.3438 2.925 -5.0625 ROT 0 0 45 LAYER vampire_tail_left
+

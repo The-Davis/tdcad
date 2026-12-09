@@ -847,10 +847,14 @@ public static class LDrawConverter
             MaxRecursionDepth = baseOptions.MaxRecursionDepth
         };
         foreach (var kv in baseOptions.PartSubstitutions) opts.PartSubstitutions[kv.Key] = kv.Value;
+        foreach (var ip in baseOptions.InlineParts) opts.InlineParts.Add(ip);
         foreach (var ex in baseOptions.ExcludedSubmodels) opts.ExcludedSubmodels.Add(ex);
         foreach (var ex in baseOptions.ExcludedParts) opts.ExcludedParts.Add(ex);
 
-        var ldrFiles = Directory.EnumerateFiles(fullSrc, "*.ldr", SearchOption.TopDirectoryOnly)
+        var ldrFiles = Directory.EnumerateFiles(fullSrc, "*.*", SearchOption.TopDirectoryOnly)
+            .Where(f => (f.EndsWith(".ldr", StringComparison.OrdinalIgnoreCase) ||
+                         f.EndsWith(".dat", StringComparison.OrdinalIgnoreCase)) &&
+                        !opts.InlineParts.Contains(Path.GetFileName(f)))
             .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
             .ToList();
 

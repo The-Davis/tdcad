@@ -1,0 +1,63 @@
+﻿# EXODUS WARS — ATLAS CLASS CARRIER: BOW LAUNCH BAY #1
+UNIT meters
+
+MAT at_armor_sage COLOR #F5F7F5 ROUGH 0.42 METAL 0.6 TEXTURE "textures/hull_top_armor_sage.png"
+MAT at_armor_olive COLOR #F2F5F0 ROUGH 0.46 METAL 0.56 TEXTURE "textures/hull_top_deck_olive.png"
+MAT at_armor_mint COLOR #9EC29E ROUGH 0.38 METAL 0.54
+MAT at_casemate_lit COLOR #F7F7F5 ROUGH 0.4 METAL 0.58 EMISSIVE 0.18 TEXTURE "textures/hull_top_casemate_lit.png"
+MAT at_keel_steel COLOR #E0E6EB ROUGH 0.44 METAL 0.78 TEXTURE "textures/hull_keel_gunmetal.png"
+MAT at_flight_deck COLOR #F5F7FA ROUGH 0.42 METAL 0.68 TEXTURE "textures/atlas_flight_deck.png"
+MAT at_hangar_door COLOR #F2F5F0 ROUGH 0.44 METAL 0.6 TEXTURE "textures/atlas_hangar_door.png"
+MAT at_roundel COLOR #F5F7F5 ROUGH 0.42 METAL 0.58 TEXTURE "textures/atlas_squadron_roundel.png"
+MAT at_radiator COLOR #F2F0EB ROUGH 0.48 METAL 0.72 EMISSIVE 0.24 TEXTURE "textures/engine_radiator_vent.png"
+MAT at_hazard COLOR #FAF5EB ROUGH 0.4 TEXTURE "textures/engine_hazard_trim.png" TILE 2 1
+MAT at_casing_tex COLOR #E0E6F0 ROUGH 0.36 METAL 0.8 TEXTURE "textures/engine_casing_industrial.png" TILE 2 1
+MAT at_plasma_tex COLOR #F2FFFF ROUGH 0.12 METAL 0.08 EMISSIVE 4.2 TEXTURE "textures/engine_plasma_core.png"
+MAT at_bridge_glow COLOR #FFFAF2 ROUGH 0.14 METAL 0.25 EMISSIVE 1.75 TEXTURE "textures/bridge_viewport_glow.png"
+MAT at_radar_array COLOR #F5F7F2 ROUGH 0.36 METAL 0.68 EMISSIVE 0.35 TEXTURE "textures/bridge_radar_array.png"
+MAT at_gunmetal COLOR #333842 ROUGH 0.38 METAL 0.84
+MAT at_dark_steel COLOR #21242B ROUGH 0.52 METAL 0.78
+MAT at_scorched COLOR #1C1C21 ROUGH 0.62 METAL 0.72
+MAT at_chrome COLOR #D1DBE6 ROUGH 0.16 METAL 0.95
+MAT at_copper COLOR #946B4C ROUGH 0.32 METAL 0.86
+MAT at_glass COLOR #5CDBFF ALPHA 0.4 ROUGH 0.08
+MAT at_plasma_core COLOR #59F0FF ROUGH 0.12 METAL 0.05 EMISSIVE 4.6
+MAT at_weapon_glow COLOR #52FAA3 ROUGH 0.18 METAL 0.15 EMISSIVE 3.2
+MAT at_hangar_glow COLOR #6BE6FF ROUGH 0.14 METAL 0.12 EMISSIVE 2.8
+MAT at_strobe_amber COLOR #FFBD38 ROUGH 0.2 METAL 0.15 EMISSIVE 2.8
+MAT at_reactor_hot COLOR #FF571F ROUGH 0.22 METAL 0.1 EMISSIVE 3.2
+MAT at_nav_red COLOR #FF3329 ROUGH 0.18 METAL 0.12 EMISSIVE 3.8
+MAT at_nav_green COLOR #2EFF5C ROUGH 0.18 METAL 0.12 EMISSIVE 3.8
+
+LAYER atlas_bow_hangar
+
+QUAD at_flight_deck -7.15 3 35   7.15 3 35   7.15 0.6 61.2   -7.15 0.6 61.2 UV 0 0 1 0 1 1.5 0 1.5 LAYER atlas_bow_hangar
+BOX at_hangar_glow POS -2.86 1.86 48.4 SIZE 0.28 0.1 24.5177 ROT 5.6176 0 0 LAYER atlas_bow_hangar
+BOX at_hangar_glow POS 2.86 1.86 48.4 SIZE 0.28 0.1 24.5177 ROT 5.6176 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 0 1 60.2 SIZE 14.3 0.8 1.95 LAYER atlas_bow_hangar
+BOX at_hazard POS 0 1.42 59.35 SIZE 14.1 0.14 0.38 LAYER atlas_bow_hangar
+QUAD at_hangar_glow -6.8 3.2 34.85   6.8 3.2 34.85   6.8 7.05 34.85   -6.8 7.05 34.85 UV 0 0 1 0 1 1 0 1 LAYER atlas_bow_hangar
+BOX at_dark_steel POS -5.6 5.12 35.1 SIZE 0.45 3.9 0.55 LAYER atlas_bow_hangar
+BOX at_dark_steel POS -2.8 5.12 35.1 SIZE 0.45 3.9 0.55 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 0 5.12 35.1 SIZE 0.45 3.9 0.55 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 2.8 5.12 35.1 SIZE 0.45 3.9 0.55 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 5.6 5.12 35.1 SIZE 0.45 3.9 0.55 LAYER atlas_bow_hangar
+BOX at_armor_olive POS 0 8.24 34.95 SIZE 14.5 0.42 1.35 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 0 7.12 34.95 SIZE 14.4 0.32 1.05 LAYER atlas_bow_hangar
+CYL at_gunmetal POS 0 7.26 35.15 RAD 0.21 LEN 14.3 SEG 14 ROT 0 0 90 LAYER atlas_bow_hangar
+CYL at_chrome POS 0 7.98 34.7 RAD 0.14 LEN 14.3 SEG 12 ROT 0 0 90 LAYER atlas_bow_hangar
+BOX at_gunmetal POS -6.3 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS -4.2 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS -2.1 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 0 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 2.1 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 4.2 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 6.3 8.38 34.95 SIZE 0.55 0.24 1.25 ROT 14.1 0 0 LAYER atlas_bow_hangar
+BOX at_dark_steel POS -7.06 4.3457 46.9367 SIZE 0.24 0.14 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_dark_steel POS -7.06 4.9275 47.0832 SIZE 0.24 0.14 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_gunmetal POS -7.17 4.6366 47.0099 SIZE 0.1 0.63 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 7.06 4.3457 46.9367 SIZE 0.24 0.14 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_dark_steel POS 7.06 4.9275 47.0832 SIZE 0.24 0.14 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_gunmetal POS 7.17 4.6366 47.0099 SIZE 0.1 0.63 25 ROT 165.8639 0 180 LAYER atlas_bow_hangar
+BOX at_strobe_amber POS -6.8 1.05 60 SIZE 0.38 0.35 0.85 LAYER atlas_bow_hangar
+BOX at_strobe_amber POS 6.8 1.05 60 SIZE 0.38 0.35 0.85 LAYER atlas_bow_hangar

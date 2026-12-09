@@ -337,6 +337,134 @@ public sealed class ModelRegistry
             },
             new ModelRegistryEntry
             {
+                Id = "vigilant_frigate",
+                DisplayName = "Vigilant Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Vigilant Class Frigate/Vigilant.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 410.3,
+                HullLengthMeters = 410.3,
+                RawLduLength = 826.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(21.6, 18.9, 82.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 82.60 CAD units -> 410.3 m overall length x 107.29 m beam x 93.88 m height (raw LDraw Vigilant.ldr = 826.0 LDU / 421.9 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Vigilant_Hull.tdcad",
+                    "Vigilant_GaussCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "dauntless_destroyer",
+                DisplayName = "Dauntless Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Starships/Dauntless Class Destroyer/Dauntless.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 452.0,
+                HullLengthMeters = 452.0,
+                RawLduLength = 910.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(52.2, 21.9, 91.0),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 91.00 CAD units -> 452.0 m overall length x 259.28 m beam x 108.78 m height (raw LDraw Dauntless.ldr = 910.0 LDU / 464.8 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Dauntless_Hull.tdcad",
+                    "Dauntless_GaussCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "atlas_carrier",
+                DisplayName = "Atlas Class Carrier",
+                Role = "Carrier",
+                RelativeModelPath = "Starships/Atlas Class Carrier/Atlas_Modernized.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 776.9,
+                HullLengthMeters = 693.9,
+                RawLduLength = 1564.0,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.861, 40.5, 156.4),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Reimagined Avenger-faction modernized Atlas Class Carrier calibrated to Avenger Class Battlecruiser scale (1.0000x relative scale in 0.10 CAD space; ~4.9674 m/CAD). " +
+                    "Measures 78.861 W x 40.50 H x 156.40 CAD units -> 391.73 m beam x 201.18 m height x 776.9 m overall length (~693.9 m main prow-to-stern excluding bow approach lances). " +
+                    "Features 3 articulated fighter launch bays (1 bow + 2 wing sponsons) with retractable 34-slat sectional armored garage doors riding internal C1 J-tracks (AtlasCarrierRig), 24x 2-axis PD turrets, stepped Avenger-faction bridge citadel, and 6 industrial fusion nacelles.",
+                Submodels =
+                [
+                    "Atlas_Hull_Modernized.tdcad",
+                    "Atlas_BowHangar_Modernized.tdcad",
+                    "Atlas_BowHangar_Slat.tdcad",
+                    "Atlas_BowHangar_LeadSlat.tdcad",
+                    "Atlas_WingSponson_Port_Modernized.tdcad",
+                    "Atlas_WingSponson_Starboard_Modernized.tdcad",
+                    "Atlas_WingHangar_Slat.tdcad",
+                    "Atlas_WingHangar_LeadSlat.tdcad",
+                    "Atlas_Bridge_Modernized.tdcad",
+                    "Atlas_Engine_Modernized.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alexandrovna_corvette",
+                DisplayName = "Alexandrovna Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Alexandrovna Class Corvette/Alexandrovna.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 230.0,
+                HullLengthMeters = 230.0,
+                RawLduLength = 463.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10.0, 12.2, 46.312),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 46.312 CAD units -> 230.0 m overall length x 49.66 m beam x 60.59 m height (raw LDraw Alexandrovna.ldr = 463.12 LDU / 236.5 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "alexandrovna_Hull_Center.tdcad",
+                    "alexandrovna_Hull_Bottom.tdcad",
+                    "alexandrovna_Hull_Top.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "petrov_frigate",
+                DisplayName = "Petrov Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Petrov Class Frigate/Petrov.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 488.8,
+                HullLengthMeters = 488.8,
+                RawLduLength = 984.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(16.0, 16.0, 98.412),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
+                    "Measures 98.412 CAD units -> 488.8 m overall length x 79.47 m beam x 79.47 m height (raw LDraw Petrov.ldr = 984.12 LDU / 502.6 m at 0.51075 m/LDU).",
+                Submodels =
+                [
+                    "Petrov_Hull_Middle.tdcad",
+                    "Petrov_Hull_Front_Top.tdcad",
+                    "Petrov_Hull_Front_Bottom.tdcad",
+                    "Petrov_Hull_Side_Front.tdcad",
+                    "Petrov_Hull_Side_Back.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
                 Id = "f16_piranha",
                 DisplayName = "F-16 Piranha Superiority Fighter (Attack)",
                 Role = "Space/Air Superiority Fighter",
@@ -392,6 +520,343 @@ public sealed class ModelRegistry
                     "Piranha_NoseGear_Extended.tdcad",
                     "Piranha_WingGear_Extended.tdcad",
                     "Piranha_Pilot.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "cheetah_fighter",
+                DisplayName = "Cheetah Light Aerospace Fighter",
+                Role = "Light Aerospace Fighter",
+                RelativeModelPath = "Aircraft/Cheetah/Cheetah.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.625,
+                HullLengthMeters = 8.625,
+                RawLduLength = 460.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.75, 2.756, 8.625),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale light aerospace fighter imported from LDraw Cheetah.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
+                    "Inlines custom canopies 4284xx.ldr and 4594xx.ldr. Measures 8.63 m length x 6.75 m wingspan x 2.76 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "corsair_fighter",
+                DisplayName = "Corsair Aerospace Fighter",
+                Role = "Medium Aerospace Fighter",
+                RelativeModelPath = "Aircraft/Corsair/Corsair.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.275,
+                HullLengthMeters = 13.275,
+                RawLduLength = 708.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.938, 6.9, 13.275),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale BattleTech/FASA Corsair aerospace fighter imported from Corsair.dat (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
+                    "Preserves external left/right engine pod submodels. Measures 13.28 m length x 12.94 m wingspan x 6.90 m height.",
+                Submodels =
+                [
+                    "CorsairLeftEngine.tdcad",
+                    "CorsairRightEngine.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f11_stuka",
+                DisplayName = "F-11 Stuka Heavy Fighter",
+                Role = "Heavy Strike Fighter",
+                RelativeModelPath = "Aircraft/F-11 Heavy Fighter - Stuka/Stuka.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 16.05,
+                HullLengthMeters = 16.05,
+                RawLduLength = 856.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(15.074, 3.831, 16.05),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Exodus Wars minifig-scale F-11 Heavy Strike Fighter imported from Stuka.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
+                    "Preserves modular fuselage, gull wingtips, vertical tails, landing gear, pilot, and Hound missiles. Measures 16.05 m length x 15.07 m wingspan x 3.83 m height.",
+                Submodels =
+                [
+                    "Stuka_Body.tdcad",
+                    "Stuka_Hound.tdcad",
+                    "Stuka_LandingGear.tdcad",
+                    "Stuka_Pilot.tdcad",
+                    "Stuka_Tail_Left.tdcad",
+                    "Stuka_Tail_Right.tdcad",
+                    "Stuka_Wing_Tip_Left.tdcad",
+                    "Stuka_Wing_Tip_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f12_vampire",
+                DisplayName = "F-12 Vampire Fighter (Attack)",
+                Role = "Interceptor / Multi-Role Fighter",
+                RelativeModelPath = "Aircraft/F-12 Fighter - Vampire/Vampire.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.5,
+                HullLengthMeters = 13.5,
+                RawLduLength = 720.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.5, 3.914, 13.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale F-12 Vampire armed configuration (2x Wren + 2x Hound missiles, gear retracted) imported from Vampire.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 13.50 m length x 7.50 m wingspan x 3.91 m height.",
+                Submodels =
+                [
+                    "Vampire_Body.tdcad",
+                    "Vampire_Hound.tdcad",
+                    "Vampire_Wren.tdcad",
+                    "Vampire_LandingGear_Front.tdcad",
+                    "Vampire_LandingGear_Back.tdcad",
+                    "Vampire_Pilot.tdcad",
+                    "Vampire_Tail_Left.tdcad",
+                    "Vampire_Tail_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f12_vampire_landed",
+                DisplayName = "F-12 Vampire Fighter (Landed)",
+                Role = "Interceptor / Multi-Role Fighter",
+                RelativeModelPath = "Aircraft/F-12 Fighter - Vampire/Vampire_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.5,
+                HullLengthMeters = 13.5,
+                RawLduLength = 720.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.5, 4.046, 13.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale F-12 Vampire landed configuration (extended nose/main gear) imported from Vampire_A.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 13.50 m length x 7.50 m wingspan x 4.05 m parked height.",
+                Submodels =
+                [
+                    "Vampire_Body.tdcad",
+                    "Vampire_LandingGear_Front.tdcad",
+                    "Vampire_LandingGear_Back.tdcad",
+                    "Vampire_Pilot.tdcad",
+                    "Vampire_Tail_Left.tdcad",
+                    "Vampire_Tail_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f09_valkyrie",
+                DisplayName = "F-09 Valkyrie Carrier Fighter (Attack)",
+                Role = "Carrier Superiority Fighter",
+                RelativeModelPath = "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.988,
+                HullLengthMeters = 10.988,
+                RawLduLength = 586.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.152, 3.701, 10.988),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Hound + 2x Apocalypse missiles, gear retracted) imported from Valkyrie.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 10.99 m length x 12.15 m wingspan x 3.70 m height.",
+                Submodels =
+                [
+                    "Valkyrie_Body.tdcad",
+                    "Valkyrie_Intake.tdcad",
+                    "Valkyrie_Hound.tdcad",
+                    "Valkyrie_Apocalypse.tdcad",
+                    "Valkyrie_LandingGear_Front.tdcad",
+                    "Valkyrie_LandingGear_Rear.tdcad",
+                    "Valkyrie_Pilot.tdcad",
+                    "Valkyrie_Tail_Bottom_Left.tdcad",
+                    "Valkyrie_Tail_Bottom_Right.tdcad",
+                    "Valkyrie_Tail_Top_Left.tdcad",
+                    "Valkyrie_Tail_Top_Right.tdcad",
+                    "Valkyrie_Wing_Tip_Left.tdcad",
+                    "Valkyrie_Wing_Tip_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "f09_valkyrie_landed",
+                DisplayName = "F-09 Valkyrie Carrier Fighter (Landed)",
+                Role = "Carrier Superiority Fighter",
+                RelativeModelPath = "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie with Landing Gear down.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.988,
+                HullLengthMeters = 10.988,
+                RawLduLength = 586.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.774, 3.847, 10.988),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended nose/main gear) imported at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 10.99 m length x 11.77 m wingspan x 3.85 m parked height.",
+                Submodels =
+                [
+                    "Valkyrie_Body.tdcad",
+                    "Valkyrie_Intake.tdcad",
+                    "Valkyrie_LandingGear_Front.tdcad",
+                    "Valkyrie_LandingGear_Rear.tdcad",
+                    "Valkyrie_Pilot.tdcad",
+                    "Valkyrie_Tail_Bottom_Left.tdcad",
+                    "Valkyrie_Tail_Bottom_Right.tdcad",
+                    "Valkyrie_Tail_Top_Left.tdcad",
+                    "Valkyrie_Tail_Top_Right.tdcad",
+                    "Valkyrie_Wing_Tip_Left.tdcad",
+                    "Valkyrie_Wing_Tip_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sabutai_omnifighter",
+                DisplayName = "Sabutai Heavy OmniFighter",
+                Role = "Heavy OmniFighter",
+                RelativeModelPath = "Aircraft/Sabutai/Sabutai.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.375,
+                HullLengthMeters = 12.375,
+                RawLduLength = 660.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.888, 3.069, 12.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale BattleTech/FASA Sabutai Heavy OmniFighter imported from Sabutai.dat at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha). " +
+                    "Preserves external Mechwarrior pilot submodel. Measures 12.38 m length x 11.89 m wingspan x 3.07 m height.",
+                Submodels =
+                [
+                    "Mechwarrior.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sholagar_fighter",
+                DisplayName = "Sholagar Light Aerospace Fighter",
+                Role = "Light Aerospace Fighter",
+                RelativeModelPath = "Aircraft/Sholagar/Sholagar.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.05,
+                HullLengthMeters = 13.05,
+                RawLduLength = 696.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.5, 3.6, 13.05),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Sholagar saucer-wing light aerospace fighter imported from Sholagar.dat at 0.01875 m/LDU (1:1 meters). " +
+                    "Inlines unofficial 41883.dat 4x6x2 windscreen canopy and preserves AerospacePilot submodel. Measures 13.05 m length x 7.50 m beam x 3.60 m height.",
+                Submodels =
+                [
+                    "AerospacePilot.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sparrowhawk_interceptor",
+                DisplayName = "Sparrowhawk Interceptor",
+                Role = "Light Interceptor",
+                RelativeModelPath = "Aircraft/Sparrowhawk/Sparrowhawk.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.059,
+                HullLengthMeters = 12.059,
+                RawLduLength = 643.1,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.714, 5.7, 12.059),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale BattleTech/FASA Sparrowhawk Interceptor imported from Sparrowhawk.dat at 0.01875 m/LDU (1:1 meters). " +
+                    "Preserves external Pilot, SpHawkLengine, and SpHawkRengine submodels. Measures 12.06 m length x 12.71 m wingspan x 5.70 m height.",
+                Submodels =
+                [
+                    "Pilot.tdcad",
+                    "SpHawkLengine.tdcad",
+                    "SpHawkRengine.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "stingray_fighter",
+                DisplayName = "Stingray Heavy Aerospace Fighter",
+                Role = "Heavy Aerospace Fighter",
+                RelativeModelPath = "Aircraft/Stingray/Stingray.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.65,
+                HullLengthMeters = 13.65,
+                RawLduLength = 728.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.5, 2.888, 13.65),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale F-90 Stingray heavy aerospace fighter imported from Stingray.dat at 0.01875 m/LDU (1:1 meters). " +
+                    "Extrapolated missing yellow tapered nose wedge core 10034.dat seamlessly joining upper curved slopes and lower inverted wedges. Measures 13.65 m length x 13.50 m wingspan x 2.89 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "yak163_supercobra",
+                DisplayName = "Yak-163 Supercobra Fighter (Attack)",
+                Role = "Heavy Strike Fighter",
+                RelativeModelPath = "Aircraft/Yak-163 Fighter - Supercobra/Yak163.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.85,
+                HullLengthMeters = 14.85,
+                RawLduLength = 792.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.25, 3.55, 14.85),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Yak-163 Supercobra armed attack configuration (4x Alkali missile hardpoints, gear retracted) imported from Yak163.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 14.85 m length x 11.25 m wingspan x 3.55 m height.",
+                Submodels =
+                [
+                    "Yak163_Body.tdcad",
+                    "Yak163_Engine.tdcad",
+                    "Yak163_Hardpoint_A.tdcad",
+                    "Yak163_Alkali.tdcad",
+                    "Yak163_Landing_Back.tdcad",
+                    "Yak163_Landing_Wings.tdcad",
+                    "Yak163_Wing_Left.tdcad",
+                    "Yak163_Wing_Right.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "yak163_supercobra_landed",
+                DisplayName = "Yak-163 Supercobra Fighter (Landed)",
+                Role = "Heavy Strike Fighter",
+                RelativeModelPath = "Aircraft/Yak-163 Fighter - Supercobra/Yak163_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.85,
+                HullLengthMeters = 14.85,
+                RawLduLength = 792.0,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.25, 4.243, 14.85),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Yak-163 Supercobra landed configuration (extended wing & tail landing gear, empty hardpoints) imported from Yak163_A.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 14.85 m length x 11.25 m wingspan x 4.24 m parked height.",
+                Submodels =
+                [
+                    "Yak163_Body.tdcad",
+                    "Yak163_Engine.tdcad",
+                    "Yak163_Hardpoint.tdcad",
+                    "Yak163_Landing_Back.tdcad",
+                    "Yak163_Landing_Wings.tdcad",
+                    "Yak163_Wing_Left.tdcad",
+                    "Yak163_Wing_Right.tdcad"
                 ]
             },
             new ModelRegistryEntry

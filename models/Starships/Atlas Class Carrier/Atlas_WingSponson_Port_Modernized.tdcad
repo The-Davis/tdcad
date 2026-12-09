@@ -1,0 +1,115 @@
+﻿# EXODUS WARS — ATLAS CLASS CARRIER: PORT WING SPONSON LAUNCH BAY
+UNIT meters
+
+MAT at_armor_sage COLOR #F5F7F5 ROUGH 0.42 METAL 0.6 TEXTURE "textures/hull_top_armor_sage.png"
+MAT at_armor_olive COLOR #F2F5F0 ROUGH 0.46 METAL 0.56 TEXTURE "textures/hull_top_deck_olive.png"
+MAT at_armor_mint COLOR #9EC29E ROUGH 0.38 METAL 0.54
+MAT at_casemate_lit COLOR #F7F7F5 ROUGH 0.4 METAL 0.58 EMISSIVE 0.18 TEXTURE "textures/hull_top_casemate_lit.png"
+MAT at_keel_steel COLOR #E0E6EB ROUGH 0.44 METAL 0.78 TEXTURE "textures/hull_keel_gunmetal.png"
+MAT at_flight_deck COLOR #F5F7FA ROUGH 0.42 METAL 0.68 TEXTURE "textures/atlas_flight_deck.png"
+MAT at_hangar_door COLOR #F2F5F0 ROUGH 0.44 METAL 0.6 TEXTURE "textures/atlas_hangar_door.png"
+MAT at_roundel COLOR #F5F7F5 ROUGH 0.42 METAL 0.58 TEXTURE "textures/atlas_squadron_roundel.png"
+MAT at_radiator COLOR #F2F0EB ROUGH 0.48 METAL 0.72 EMISSIVE 0.24 TEXTURE "textures/engine_radiator_vent.png"
+MAT at_hazard COLOR #FAF5EB ROUGH 0.4 TEXTURE "textures/engine_hazard_trim.png" TILE 2 1
+MAT at_casing_tex COLOR #E0E6F0 ROUGH 0.36 METAL 0.8 TEXTURE "textures/engine_casing_industrial.png" TILE 2 1
+MAT at_plasma_tex COLOR #F2FFFF ROUGH 0.12 METAL 0.08 EMISSIVE 4.2 TEXTURE "textures/engine_plasma_core.png"
+MAT at_bridge_glow COLOR #FFFAF2 ROUGH 0.14 METAL 0.25 EMISSIVE 1.75 TEXTURE "textures/bridge_viewport_glow.png"
+MAT at_radar_array COLOR #F5F7F2 ROUGH 0.36 METAL 0.68 EMISSIVE 0.35 TEXTURE "textures/bridge_radar_array.png"
+MAT at_gunmetal COLOR #333842 ROUGH 0.38 METAL 0.84
+MAT at_dark_steel COLOR #21242B ROUGH 0.52 METAL 0.78
+MAT at_scorched COLOR #1C1C21 ROUGH 0.62 METAL 0.72
+MAT at_chrome COLOR #D1DBE6 ROUGH 0.16 METAL 0.95
+MAT at_copper COLOR #946B4C ROUGH 0.32 METAL 0.86
+MAT at_glass COLOR #5CDBFF ALPHA 0.4 ROUGH 0.08
+MAT at_plasma_core COLOR #59F0FF ROUGH 0.12 METAL 0.05 EMISSIVE 4.6
+MAT at_weapon_glow COLOR #52FAA3 ROUGH 0.18 METAL 0.15 EMISSIVE 3.2
+MAT at_hangar_glow COLOR #6BE6FF ROUGH 0.14 METAL 0.12 EMISSIVE 2.8
+MAT at_strobe_amber COLOR #FFBD38 ROUGH 0.2 METAL 0.15 EMISSIVE 2.8
+MAT at_reactor_hot COLOR #FF571F ROUGH 0.22 METAL 0.1 EMISSIVE 3.2
+MAT at_nav_red COLOR #FF3329 ROUGH 0.18 METAL 0.12 EMISSIVE 3.8
+MAT at_nav_green COLOR #2EFF5C ROUGH 0.18 METAL 0.12 EMISSIVE 3.8
+
+LAYER atlas_wing_sponsons
+
+BEGIN SUBMODEL atlas_wing_pd_base
+  BOX at_armor_olive POS 0.2 0 0 SIZE 0.95 1.85 2.75 LAYER atlas_wing_sponsons
+  BOX at_gunmetal POS 0.6 0 0 SIZE 0.28 1.62 2.4 LAYER atlas_wing_sponsons
+  CYL at_dark_steel POS 0.92 0.7 0 RAD 0.72 LEN 0.18 SEG 14 LAYER atlas_wing_sponsons
+  CYL at_dark_steel POS 0.92 -0.7 0 RAD 0.72 LEN 0.18 SEG 14 LAYER atlas_wing_sponsons
+END SUBMODEL
+BEGIN SUBMODEL atlas_wing_pd_turret
+  CYL at_gunmetal POS 0 0 0 RAD 0.66 LEN 1.22 SEG 14 LAYER atlas_wing_sponsons
+  CYL at_armor_olive POS 0 0.64 0 RAD 0.58 LEN 0.14 SEG 14 LAYER atlas_wing_sponsons
+  BOX at_gunmetal POS 0 0.06 -0.62 SIZE 0.86 0.76 0.46 LAYER atlas_wing_sponsons
+  BOX at_gunmetal POS -0.64 0.32 0.25 SIZE 0.34 0.36 0.64 LAYER atlas_wing_sponsons
+  CYL at_weapon_glow POS -0.64 0.32 0.6 RAD 0.11 LEN 0.1 SEG 10 ROT 90 0 0 LAYER atlas_wing_sponsons
+  BOX at_armor_mint POS -0.44 0 0.14 SIZE 0.26 1.08 0.94 LAYER atlas_wing_sponsons
+  BOX at_armor_mint POS 0.44 0 0.14 SIZE 0.26 1.08 0.94 LAYER atlas_wing_sponsons
+END SUBMODEL
+BEGIN SUBMODEL atlas_wing_pd_barrels
+  BOX at_gunmetal POS 0 0 0.12 SIZE 0.58 0.92 0.66 LAYER atlas_wing_sponsons
+  CYL at_chrome POS 0 0 0 RAD 0.12 LEN 1.16 SEG 10 ROT 0 0 90 LAYER atlas_wing_sponsons
+  BOX at_gunmetal POS 0 -0.3 0.94 SIZE 0.32 0.32 1.46 LAYER atlas_wing_sponsons
+  BOX at_weapon_glow POS 0 -0.3 1.02 SIZE 0.36 0.09 1.14 LAYER atlas_wing_sponsons
+  CYL at_chrome POS 0 -0.3 1.88 RAD 0.105 LEN 1.15 SEG 10 ROT 90 0 0 LAYER atlas_wing_sponsons
+  CYL at_weapon_glow POS 0 -0.3 2.52 RAD 0.085 LEN 0.14 SEG 10 ROT 90 0 0 LAYER atlas_wing_sponsons
+  BOX at_gunmetal POS 0 0.3 0.94 SIZE 0.32 0.32 1.46 LAYER atlas_wing_sponsons
+  BOX at_weapon_glow POS 0 0.3 1.02 SIZE 0.36 0.09 1.14 LAYER atlas_wing_sponsons
+  CYL at_chrome POS 0 0.3 1.88 RAD 0.105 LEN 1.15 SEG 10 ROT 90 0 0 LAYER atlas_wing_sponsons
+  CYL at_weapon_glow POS 0 0.3 2.52 RAD 0.085 LEN 0.14 SEG 10 ROT 90 0 0 LAYER atlas_wing_sponsons
+END SUBMODEL
+BOX at_armor_sage POS -1.1 1.8 -1.5 SIZE 7.4 9.2 29 LAYER atlas_wing_sponsons
+BOX at_armor_olive POS -1.1 6.55 -1.5 SIZE 7.2 0.55 27.5 LAYER atlas_wing_sponsons
+WEDGE at_armor_sage POS -1.1 1.8 14.5 SIZE 7 8.8 4 LAYER atlas_wing_sponsons
+WEDGE at_armor_sage POS -1.1 1.8 -17.5 SIZE 7 8.8 4 ROT 0 180 0 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 9.5 -1.4 5.5 SIZE 17.8 5.2 22.8 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 9.5 -3.6 -12 SIZE 17.8 0.8 11.8 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 9.5 1.9 -11 SIZE 14.5 10.4 8.6 LAYER atlas_wing_sponsons
+BOX at_armor_olive POS 9.5 8.65 -12.2 SIZE 15.2 0.55 11.6 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 9.5 2.45 -17.65 SIZE 17.8 12.9 0.75 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 1.6 2.45 -12.2 SIZE 2 12.9 11.4 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 17.4 2.45 -12.2 SIZE 2 12.9 11.4 LAYER atlas_wing_sponsons
+WEDGE at_armor_sage POS 9.5 4.2 -18.8 SIZE 17.4 8.4 3.2 ROT 0 180 0 LAYER atlas_wing_sponsons
+QUAD at_flight_deck 2.4 3.2 -6.2   16.6 3.2 -6.2   16.6 0.8 17.2   2.4 0.8 17.2 UV 0 0 1 0 1 1.5 0 1.5 LAYER atlas_wing_sponsons
+BOX at_hangar_glow POS 6.64 2.06 5.7 SIZE 0.28 0.1 21.9317 ROT 6.2825 0 0 LAYER atlas_wing_sponsons
+BOX at_hangar_glow POS 12.36 2.06 5.7 SIZE 0.28 0.1 21.9317 ROT 6.2825 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 9.5 1.25 16.35 SIZE 14.3 0.85 1.65 LAYER atlas_wing_sponsons
+BOX at_hazard POS 9.5 1.7 15.62 SIZE 14.1 0.14 0.36 LAYER atlas_wing_sponsons
+QUAD at_hangar_glow 2.7 3.3 -6.35   16.3 3.3 -6.35   16.3 7.1 -6.35   2.7 7.1 -6.35 UV 0 0 1 0 1 1 0 1 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 3.9 5.2 -6.1 SIZE 0.45 3.85 0.55 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 6.7 5.2 -6.1 SIZE 0.45 3.85 0.55 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 9.5 5.2 -6.1 SIZE 0.45 3.85 0.55 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 12.3 5.2 -6.1 SIZE 0.45 3.85 0.55 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 15.1 5.2 -6.1 SIZE 0.45 3.85 0.55 LAYER atlas_wing_sponsons
+BOX at_armor_olive POS 9.5 8.3 -6.1 SIZE 14.6 0.4 1.25 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 9.5 7.18 -6.1 SIZE 14.4 0.32 1.05 LAYER atlas_wing_sponsons
+CYL at_gunmetal POS 9.5 7.32 -5.9 RAD 0.2 LEN 14.4 SEG 14 ROT 0 0 90 LAYER atlas_wing_sponsons
+CYL at_chrome POS 9.5 8.04 -6.35 RAD 0.14 LEN 14.4 SEG 12 ROT 0 0 90 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 3.2 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 5.3 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 7.4 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 9.5 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 11.6 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 13.7 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 15.8 8.42 -6.1 SIZE 0.55 0.22 1.15 ROT 15.1 0 0 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 2.32 4.5282 4.6037 SIZE 0.24 0.14 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 2.32 5.1075 4.7602 SIZE 0.24 0.14 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 2.21 4.8179 4.682 SIZE 0.1 0.63 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 16.68 4.5282 4.6037 SIZE 0.24 0.14 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+BOX at_dark_steel POS 16.68 5.1075 4.7602 SIZE 0.24 0.14 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+BOX at_gunmetal POS 16.79 4.8179 4.682 SIZE 0.1 0.63 22.4 ROT 164.8882 0 180 LAYER atlas_wing_sponsons
+QUAD at_armor_sage 0.95 8.6 -6.5   0.95 2.2 17.2   3.55 2.2 17.2   3.55 8.6 -6.5 UV 0 0 0 1.4 0.4 1.4 0.4 0 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 2.25 3 5.2 SIZE 2.6 4.4 23.8 LAYER atlas_wing_sponsons
+QUAD at_armor_sage 15.45 8.6 -6.5   15.45 2.2 17.2   18.05 2.2 17.2   18.05 8.6 -6.5 UV 0 0 0 1.4 0.4 1.4 0.4 0 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 16.75 3 5.2 SIZE 2.6 4.4 23.8 LAYER atlas_wing_sponsons
+QUAD at_armor_sage 17.9 8.5 -17   17.9 4.5 17   21.3 2 15.5   21.3 2 -16.5 UV 0 0 1.5 0 1.5 0.8 0 0.8 LAYER atlas_wing_sponsons
+QUAD at_armor_sage 17.9 -3.8 -17   17.9 -3.8 17   21.3 1.4 15.5   21.3 1.4 -16.5 UV 0 0 1.5 0 1.5 0.8 0 0.8 LAYER atlas_wing_sponsons
+BOX at_armor_sage POS 19.6 1.7 -0.5 SIZE 3.2 1 32.5 LAYER atlas_wing_sponsons
+BOX at_nav_green POS 21.3 1.7 14.2 SIZE 0.35 0.35 0.95 LAYER atlas_wing_sponsons
+
+REF #atlas_wing_pd_base POS 19.9 2.2 -8.5 LAYER atlas_wing_sponsons
+REF #atlas_wing_pd_turret POS 20.82 2.2 -8.5 ROT 0 90 0 LAYER atlas_wing_sponsons
+REF #atlas_wing_pd_barrels POS 20.82 2.2 -8.5 ROT -4 90 0 LAYER atlas_wing_sponsons
+REF #atlas_wing_pd_base POS 19.9 2.2 2.5 LAYER atlas_wing_sponsons
+REF #atlas_wing_pd_turret POS 20.82 2.2 2.5 ROT 0 90 0 LAYER atlas_wing_sponsons
+REF #atlas_wing_pd_barrels POS 20.82 2.2 2.5 ROT -4 90 0 LAYER atlas_wing_sponsons
