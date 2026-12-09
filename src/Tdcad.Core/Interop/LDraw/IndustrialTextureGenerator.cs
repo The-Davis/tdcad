@@ -4763,45 +4763,280 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    // =========================================================================
+    // GROUND-MODE SWAMP, VOLUMETRIC FOG, ARTICULATED FOLIAGE & TARGET BUNKER TEXTURES
+    // =========================================================================
+
+    /// <summary>
+    /// Generates 6 procedural 512x512 RGBA PNG textures for Ground-Mode Foggy Swamp environments,
+    /// articulated foliage (bark, leaf clusters), wet muddy terrain, track mud ruts, and the distant
+    /// fortified enemy command building targeted by the Arrow IV artillery missile.
+    /// </summary>
+    public static int GenerateSwampEnvironmentTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateSwampMudGroundPng(Path.Combine(texturesDir, "swamp_mud_ground.png"), 512, 512);
+        GenerateSwampWaterMurkPng(Path.Combine(texturesDir, "swamp_water_murk.png"), 512, 512);
+        GenerateSwampBarkMossPng(Path.Combine(texturesDir, "swamp_bark_moss.png"), 512, 512);
+        GenerateSwampLeafClusterPng(Path.Combine(texturesDir, "swamp_leaf_cluster.png"), 512, 512);
+        GenerateSwampMudRutDecalPng(Path.Combine(texturesDir, "swamp_mud_rut_decal.png"), 256, 256);
+        GenerateSwampTargetBunkerPng(Path.Combine(texturesDir, "swamp_target_bunker.png"), 512, 512);
+        return 6;
+    }
+
+    private static void GenerateSwampMudGroundPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double macro = Fbm2(x / 62.0, y / 62.0, 911);
+                double micro = Fbm2(x / 16.0, y / 16.0, 919);
+                double moss  = Fbm2(x / 36.0 + 4.1, y / 36.0 - 2.3, 929);
+                double grit  = ((Hash2(x, y) % 13) - 6) * 0.9;
+
+                // Rich dark wet peat mud base
+                double r = 56 + macro * 26 + micro * 12 + grit;
+                double g = 46 + macro * 21 + micro * 10 + grit * 0.8;
+                double b = 32 + macro * 13 + micro * 7 + grit * 0.6;
+
+                // Wet glistening black-brown silt puddles
+                if (macro < 0.42)
+                {
+                    double t = System.Math.Clamp((0.42 - macro) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + (28 + micro * 10) * t;
+                    g = g * (1 - t) + (26 + micro * 10) * t;
+                    b = b * (1 - t) + (22 + micro * 9) * t;
+                }
+                // Damp olive-emerald marsh moss patches on slightly drier hummocks
+                else if (moss > 0.60)
+                {
+                    double t = System.Math.Clamp((moss - 0.60) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + (48 + micro * 14) * t;
+                    g = g * (1 - t) + (74 + micro * 18) * t;
+                    b = b * (1 - t) + (38 + micro * 10) * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampWaterMurkPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double swirl = Fbm2(x / 48.0, y / 48.0, 941);
+                double ripple = System.Math.Sin(x * 0.14 + swirl * 6.5) * 0.5 + 0.5;
+                double duckweed = Fbm2(x / 18.0 + 3.2, y / 18.0 - 1.7, 953);
+
+                double r = 24 + swirl * 18 + ripple * 5;
+                double g = 38 + swirl * 24 + ripple * 7;
+                double b = 34 + swirl * 20 + ripple * 8;
+
+                // Floating swamp algae / duckweed mats
+                if (duckweed > 0.68)
+                {
+                    double t = System.Math.Clamp((duckweed - 0.68) / 0.18, 0.0, 1.0);
+                    r = r * (1 - t) + 52 * t;
+                    g = g * (1 - t) + 78 * t;
+                    b = b * (1 - t) + 36 * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampBarkMossPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double ridge = Fbm2(x / 9.5, y / 68.0, 967);
+                double moss  = Fbm2(x / 28.0 + 1.9, y / 34.0, 977);
+                double grain = ((Hash2(x, y / 2) % 11) - 5) * 0.8;
+
+                double r = 54 + ridge * 32 + grain;
+                double g = 44 + ridge * 24 + grain * 0.8;
+                double b = 33 + ridge * 17 + grain * 0.6;
+
+                // Vertical furrowed bark cracks
+                if (ridge < 0.34) { r *= 0.55; g *= 0.55; b *= 0.58; }
+
+                // Wet green swamp moss clinging to bark grooves
+                if (moss > 0.58)
+                {
+                    double t = System.Math.Clamp((moss - 0.58) / 0.22, 0.0, 1.0);
+                    r = r * (1 - t) + 46 * t;
+                    g = g * (1 - t) + 84 * t;
+                    b = b * (1 - t) + 40 * t;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampLeafClusterPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double leafVar = Fbm2(x / 26.0, y / 26.0, 983);
+                double fine    = Fbm2(x / 8.0, y / 8.0, 991);
+                // Central leaf midrib vein + angled lateral veins
+                double dxCenter = System.Math.Abs(u - 0.5);
+                double midrib = System.Math.Exp(-dxCenter * 48.0);
+                double lateral = System.Math.Sin((v * 18.0 - dxCenter * 16.0) * System.Math.PI);
+                double vein = System.Math.Max(midrib, lateral > 0.86 ? 0.45 : 0.0);
+
+                // Lush swamp olive-emerald foliage with warm sunlit tip gradient
+                double r = 42 + leafVar * 32 + fine * 10 + v * 16 + vein * 18;
+                double g = 88 + leafVar * 46 + fine * 16 + v * 26 + vein * 24;
+                double b = 38 + leafVar * 18 + fine * 8 + v * 8 + vein * 8;
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampMudRutDecalPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double ny = (y / (double)(h - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                double nx = (x / (double)(w - 1)) * 2.0 - 1.0;
+                // Heavy armored grouser bar tread imprint across the width of one track!
+                double grouser = System.Math.Sin(y * 0.48) * 0.5 + 0.5;
+                double edgeX = 1.0 - System.Math.Pow(System.Math.Min(1.0, System.Math.Abs(nx)), 3.2);
+                double edgeY = 1.0 - System.Math.Pow(System.Math.Min(1.0, System.Math.Abs(ny)), 2.4);
+                double n = Fbm2(x / 18.0, y / 18.0, 1009);
+                double alpha = System.Math.Clamp(edgeX * edgeY * (0.52 + 0.48 * grouser) * (0.75 + 0.35 * n), 0.0, 1.0);
+
+                // Dark churned wet mud trough with raised outer mud berms
+                double berm = System.Math.Abs(nx) > 0.72 ? 1.35 : 0.65;
+                double r = (30 + n * 16) * berm;
+                double g = (23 + n * 12) * berm;
+                double b = (15 + n * 8) * berm;
+
+                SetPixel(rgba, w, x, y, r, g, b, (byte)System.Math.Clamp((int)System.Math.Round(alpha * 235.0), 0, 255));
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateSwampTargetBunkerPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int col = x / 128;
+                int lx = x % 128;
+                double concrete = Fbm2(x / 34.0, y / 34.0, 1021);
+                double grime = Fbm2(x / 16.0, y / 52.0, 1031);
+                double grit = ((Hash2(x, y) % 11) - 5) * 0.8;
+
+                // Reinforced military bunker concrete slabs
+                double r = 104 + concrete * 28 - grime * 18 + grit;
+                double g = 108 + concrete * 28 - grime * 16 + grit;
+                double b = 104 + concrete * 26 - grime * 14 + grit;
+
+                // Expansion joints & bolt seams
+                if (lx < 4 || ly < 4) { r *= 0.44; g *= 0.44; b *= 0.46; }
+                // Caution amber/black blast stripe along lower concrete dado
+                else if (row == 3 && ly >= 96 && ly <= 114)
+                {
+                    bool stripe = ((x + y) / 14) % 2 == 0;
+                    if (stripe) { r = 204; g = 148; b = 32; }
+                    else        { r = 28;  g = 30;  b = 32; }
+                }
+                // Fortified recessed slit command windows with warm amber/teal interior light!
+                else if (row is 1 or 2 && lx >= 24 && lx <= 104 && ly >= 42 && ly <= 84)
+                {
+                    if (lx < 29 || lx > 99 || ly < 47 || ly > 79)
+                    {
+                        r = 42; g = 45; b = 48; // Armored steel window frame
+                    }
+                    else
+                    {
+                        bool cyanRoom = (col + row) % 3 == 0;
+                        if (cyanRoom) { r = 110; g = 215; b = 235; }
+                        else          { r = 248; g = 186; b = 88;  }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static readonly object PngWriteLock = new();
+
     /// <summary>
     /// Writes a standard uncompressed-filter RGBA PNG using .NET ZLibStream + IEEE CRC32 (zero external dependencies).
     /// </summary>
     public static void WriteRgbaPng(string path, int width, int height, byte[] rgba)
     {
-        using var fs = File.Create(path);
-        // PNG Signature
-        fs.Write([137, 80, 78, 71, 13, 10, 26, 10]);
-
-        // IHDR
-        byte[] ihdr = new byte[13];
-        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(0, 4), width);
-        BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(4, 4), height);
-        ihdr[8] = 8; // bit depth
-        ihdr[9] = 6; // color type RGBA
-        ihdr[10] = 0; ihdr[11] = 0; ihdr[12] = 0;
-        WriteChunk(fs, "IHDR", ihdr);
-
-        // IDAT (filter byte 0 per scanline + RGBA bytes compressed with ZLib)
-        byte[] rawScanlines = new byte[height * (1 + width * 4)];
-        int rowBytes = width * 4;
-        for (int y = 0; y < height; y++)
+        lock (PngWriteLock)
         {
-            int dst = y * (1 + rowBytes);
-            rawScanlines[dst] = 0;
-            Buffer.BlockCopy(rgba, y * rowBytes, rawScanlines, dst + 1, rowBytes);
-        }
+            using var fs = File.Create(path);
+            // PNG Signature
+            fs.Write([137, 80, 78, 71, 13, 10, 26, 10]);
 
-        byte[] compressed;
-        using (var ms = new MemoryStream())
-        {
-            using (var zlib = new ZLibStream(ms, CompressionLevel.Fastest, leaveOpen: true))
-                zlib.Write(rawScanlines, 0, rawScanlines.Length);
-            compressed = ms.ToArray();
-        }
-        WriteChunk(fs, "IDAT", compressed);
+            // IHDR
+            byte[] ihdr = new byte[13];
+            BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(0, 4), width);
+            BinaryPrimitives.WriteInt32BigEndian(ihdr.AsSpan(4, 4), height);
+            ihdr[8] = 8; // bit depth
+            ihdr[9] = 6; // color type RGBA
+            ihdr[10] = 0; ihdr[11] = 0; ihdr[12] = 0;
+            WriteChunk(fs, "IHDR", ihdr);
 
-        // IEND
-        WriteChunk(fs, "IEND", []);
+            // IDAT (filter byte 0 per scanline + RGBA bytes compressed with ZLib)
+            byte[] rawScanlines = new byte[height * (1 + width * 4)];
+            int rowBytes = width * 4;
+            for (int y = 0; y < height; y++)
+            {
+                int dst = y * (1 + rowBytes);
+                rawScanlines[dst] = 0;
+                Buffer.BlockCopy(rgba, y * rowBytes, rawScanlines, dst + 1, rowBytes);
+            }
+
+            byte[] compressed;
+            using (var ms = new MemoryStream())
+            {
+                using (var zlib = new ZLibStream(ms, CompressionLevel.Fastest, leaveOpen: true))
+                    zlib.Write(rawScanlines, 0, rawScanlines.Length);
+                compressed = ms.ToArray();
+            }
+            WriteChunk(fs, "IDAT", compressed);
+
+            // IEND
+            WriteChunk(fs, "IEND", []);
+        }
     }
 
     private static void WriteChunk(Stream s, string type, byte[] data)

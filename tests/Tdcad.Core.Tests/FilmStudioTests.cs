@@ -486,4 +486,172 @@ public sealed class FilmStudioTests
         short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, dir.AudioTelemetry, dir.AudioEvents, 7742);
         Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 12_000, "Partisan urban combat audio too quiet/silent");
     }
+
+    private static string? FindArrow4ModelDir()
+    {
+        var cur = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Arrow IV Assault Vehicle");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        return null;
+    }
+
+    [Fact]
+    public void SwampEnvironment_RoundTripsJsonGeneratesTexturesAndSimulatesArticulatedPlantsFogAndDemolition()
+    {
+        var cfg = SwampEnvironmentConfig.CreateBlackwaterSwamp(seed: 8421);
+        string tmpJson = Path.Combine(Path.GetTempPath(), $"tdcad_swamp_{Guid.NewGuid():N}.json");
+        string tmpTex  = Path.Combine(Path.GetTempPath(), $"tdcad_swamp_tex_{Guid.NewGuid():N}");
+        try
+        {
+            cfg.SaveToFile(tmpJson);
+            var loaded = SwampEnvironmentConfig.LoadFromFile(tmpJson);
+            Assert.Equal(cfg.Name, loaded.Name);
+            Assert.Equal(SkyAtmospherePreset.FoggySwampNight, loaded.SkyPreset);
+            Assert.Equal(8421, loaded.Seed);
+
+            var lib = new FilmAssetLibrary(tmpTex);
+            var anchors = SwampEnvironmentBuilder.BuildIntoLibrary(lib, loaded, tmpTex);
+            foreach (string id in new[]
+            {
+                SwampEnvironmentBuilder.TerrainAssetId,
+                SwampEnvironmentBuilder.WaterAssetId,
+                SwampEnvironmentBuilder.TreesAssetId,
+                SwampEnvironmentBuilder.TargetCompoundAssetId,
+                SwampEnvironmentBuilder.GrassSegmentAssetId,
+                SwampEnvironmentBuilder.GrassTipAssetId,
+                SwampEnvironmentBuilder.BushTrunkAssetId,
+                SwampEnvironmentBuilder.BushBranchAssetId,
+                SwampEnvironmentBuilder.LeafClusterAssetId,
+                SwampEnvironmentBuilder.MudClodAssetId,
+                SwampEnvironmentBuilder.TargetWallSlabAssetId,
+                SwampEnvironmentBuilder.TargetCornerPillarAssetId,
+                SwampEnvironmentBuilder.TargetRoofDeckAssetId,
+                SwampEnvironmentBuilder.TargetSteelGirderAssetId,
+                SwampEnvironmentBuilder.TargetRadarDishAssetId
+            })
+            {
+                Assert.True(lib.Assets.ContainsKey(id), $"Missing swamp asset '{id}'");
+                Assert.True(lib.Assets[id].Triangles.Count > 0, $"Empty triangles for '{id}'");
+            }
+
+            foreach (string f in new[]
+            {
+                "swamp_mud_ground.png", "swamp_water_murk.png",
+                "swamp_bark_moss.png", "swamp_leaf_cluster.png",
+                "swamp_mud_rut_decal.png", "swamp_target_bunker.png"
+            })
+            {
+                Assert.True(File.Exists(Path.Combine(tmpTex, f)), $"Expected swamp texture '{f}'");
+            }
+            Assert.True(File.Exists(anchors.MudRutDecalTexturePath));
+
+            // Verify multi-segment grass, independent multi-branch/multi-cluster bushes, volumetric fog displacement, and demolition!
+            var sim = new SwampDynamicSimulation(loaded);
+            Assert.True(sim.GrassBlades.Count >= 100);
+            Assert.All(sim.GrassBlades, g => Assert.Equal(5, g.SegmentCount));
+            Assert.True(sim.Bushes.Count >= 12);
+            Assert.All(sim.Bushes, b =>
+            {
+                Assert.True(b.Branches.Count >= 5);
+                Assert.All(b.Branches, br => Assert.True(br.LeafClusters.Count >= 3));
+            });
+            Assert.True(sim.FogPuffs.Count >= 200);
+            Assert.Equal(36, sim.BuildingChunks.Count);
+
+            // Roll a vehicle right through the foggy swamp & verify grass bends, bushes deflect, and fog displaces!
+            for (int step = 0; step < 30; step++)
+            {
+                double z = -4.0 + step * 0.45;
+                sim.Step(1.0 / 30.0, step / 30.0,
+                    new Tdcad.Core.Math.Vec3(0, 0, z),
+                    new Tdcad.Core.Math.Vec3(0, 0, 4.0),
+                    Tdcad.Core.Math.Vec3.UnitZ);
+            }
+            Assert.Contains(sim.GrassBlades, g => System.Math.Abs(g.DeflectX) + System.Math.Abs(g.DeflectZ) > 0.35);
+            Assert.Contains(sim.Bushes, b => b.Branches.Any(br => System.Math.Abs(br.DeflectXDeg) + System.Math.Abs(br.DeflectZDeg) > 4.0));
+            Assert.Contains(sim.FogPuffs, p => (p.Position - p.HomePosition).Length > 0.6);
+
+            // Detonate the distant target building and verify structural chunks fly outward!
+            sim.DetonateTargetBuilding(anchors.TargetBuildingCenter, 8421);
+            Assert.True(sim.BuildingDetonated);
+            for (int step = 0; step < 20; step++)
+                sim.Step(1.0 / 30.0, 22.5 + step / 30.0, Tdcad.Core.Math.Vec3.Zero, Tdcad.Core.Math.Vec3.Zero, Tdcad.Core.Math.Vec3.UnitZ);
+            Assert.True(sim.BuildingChunks.Count(c => (c.Position - c.IntactPosition).Length > 4.0) >= 30);
+        }
+        finally
+        {
+            if (File.Exists(tmpJson)) File.Delete(tmpJson);
+            if (Directory.Exists(tmpTex)) Directory.Delete(tmpTex, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void Arrow4SwampStrike_AnimatesTracksLauncherDoorsMissileFinDeployDemolitionAndAudio()
+    {
+        string? arrow4Dir = FindArrow4ModelDir();
+        if (arrow4Dir is null) return;
+
+        var cfg = new FilmProjectConfig
+        {
+            ScenarioId = "arrow4_swamp_strike",
+            DurationSeconds = 10.0,
+            Fps = 15,
+            Seed = 8421,
+            ModelBaseDirectory = arrow4Dir
+        };
+        var dir = (Arrow4SwampDirector)FilmStudioRegistry.CreateDirector(cfg);
+        Assert.Equal(150, dir.Frames.Count);
+
+        // Verify all articulated Arrow IV tank + missile assets loaded
+        foreach (string id in new[]
+        {
+            "arrow4_chassis_hull", "arrow4_roadwheel", "arrow4_drive_sprocket",
+            "arrow4_track_link", "arrow4_side_laser_turret",
+            "arrow4_upper_tube", "arrow4_upper_fdoor", "arrow4_upper_rdoor",
+            "arrow4_lower_tube", "arrow4_lower_fdoor", "arrow4_lower_rdoor",
+            "arrow4_missile_stowed", "arrow4_missile_body",
+            "arrow4_tail_fin", "arrow4_canard_fin", "arrow4_elev_ram"
+        })
+        {
+            Assert.True(dir.Assets.Assets.ContainsKey(id), $"Missing Arrow IV rig asset '{id}'");
+            Assert.True(dir.Assets.Assets[id].Triangles.Count > 0, $"Empty triangles for '{id}'");
+        }
+
+        // Verify frame 10 (swamp traversal): 112 crawling track links, 12 roadwheels, 4 sprockets, 5-seg grass, bushes, mud ruts & volumetric fog!
+        var fSwamp = dir.Frames[18];
+        Assert.Equal(112, fSwamp.Meshes.Count(m => m.AssetId == "arrow4_track_link"));
+        Assert.Equal(12,  fSwamp.Meshes.Count(m => m.AssetId == "arrow4_roadwheel"));
+        Assert.Equal(4,   fSwamp.Meshes.Count(m => m.AssetId == "arrow4_drive_sprocket"));
+        Assert.Contains(fSwamp.Meshes, m => m.AssetId == SwampEnvironmentBuilder.GrassSegmentAssetId);
+        Assert.Contains(fSwamp.Meshes, m => m.AssetId == SwampEnvironmentBuilder.BushBranchAssetId);
+        Assert.Contains(fSwamp.Meshes, m => m.AssetId == SwampEnvironmentBuilder.LeafClusterAssetId);
+        Assert.True(fSwamp.Particles.Count(p => p.IsAlphaBlended) >= 150, "Expected layered volumetric swamp fog clouds");
+        Assert.True(fSwamp.Atmosphere is { Mode: FilmEnvironmentMode.AtmosphereGround, VolumetricScatter: > 0.5f });
+
+        // Verify launcher elevation, flight missile with 4 tail fins + 4 canard fins, and building demolition!
+        Assert.Contains(dir.Frames, f => f.Meshes.Any(m => m.AssetId == "arrow4_elev_ram"));
+        Assert.Contains(dir.Frames, f =>
+            f.Meshes.Any(m => m.AssetId == "arrow4_missile_body") &&
+            f.Meshes.Count(m => m.AssetId == "arrow4_tail_fin") == 4 &&
+            f.Meshes.Count(m => m.AssetId == "arrow4_canard_fin") == 4);
+        Assert.True(dir.SwampSimulation.BuildingDetonated, "Target building should be detonated by end of Arrow IV strike");
+        Assert.Contains(dir.Frames, f => f.ShockRings.Count >= 2);
+
+        // Verify full Arrow IV swamp strike stereo audio suite
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.LauncherHydraulicElevate);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.BlastDoorOpenClank);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.Arrow4RocketLaunch);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.MissileFinDeploySnap);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.MissileTerminalDive);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.BuildingDemolitionBlast);
+        Assert.All(dir.AudioTelemetry, t => Assert.True(t.IsTrackedTank));
+
+        short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, dir.AudioTelemetry, dir.AudioEvents, 8421);
+        Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 14_000, "Arrow IV swamp strike audio too quiet/silent");
+    }
 }

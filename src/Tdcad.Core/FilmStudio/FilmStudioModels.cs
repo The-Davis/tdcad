@@ -201,7 +201,14 @@ public enum FilmAudioEventKind
     RadarTrackPing,
     TurretHydraulicSlew,
     QuadAutocannonRound,
-    PiranhaAerialHit
+    PiranhaAerialHit,
+    // Tracked Artillery, Swamp & Arrow IV Missile Strike Audio Suite
+    LauncherHydraulicElevate,
+    BlastDoorOpenClank,
+    Arrow4RocketLaunch,
+    MissileFinDeploySnap,
+    MissileTerminalDive,
+    BuildingDemolitionBlast
 }
 
 /// <summary>
@@ -248,7 +255,10 @@ public readonly record struct FilmAudioTelemetry(
     bool IsArmoredGroundVehicle = false,
     float VehicleRpm01 = 0f,
     float VehicleSpeed01 = 0f,
-    float TireSkid01 = 0f);
+    float TireSkid01 = 0f,
+    bool IsTrackedTank = false,
+    float MudSplash01 = 0f,
+    float RocketFlightProximity = 0f);
 
 /// <summary>
 /// Named collection of pre-built static sub-assembly scenes ready for GPU upload.

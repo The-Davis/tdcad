@@ -383,6 +383,7 @@ public sealed class GlFilmRenderer : IDisposable
             GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunDir"), (float)atmo.SunDir.X, (float)atmo.SunDir.Y, (float)atmo.SunDir.Z);
             GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunCol"), atmo.SunR, atmo.SunG, atmo.SunB);
             GL.Uniform4(GL.GetUniformLocation(_meshProgram, "uFogColDens"), atmo.FogR, atmo.FogG, atmo.FogB, atmo.FogDensity * atmoW);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uAtmoExtra"), atmo.AmbientScale, atmo.FogHeightFalloff, atmo.VolumetricScatter * atmoW);
         }
         else
         {
@@ -390,6 +391,7 @@ public sealed class GlFilmRenderer : IDisposable
             GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunDir"), 0.65f, 0.60f, 0.45f);
             GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uSunCol"), 1.0f, 0.94f, 0.86f);
             GL.Uniform4(GL.GetUniformLocation(_meshProgram, "uFogColDens"), 0f, 0f, 0f, 0f);
+            GL.Uniform3(GL.GetUniformLocation(_meshProgram, "uAtmoExtra"), 1.0f, 0.0018f, 0.0f);
         }
 
         // Upload up to 4 dynamic point lights (engine glow, firing Hellguns, Spinal MAC charge/blast!)
@@ -1030,6 +1032,7 @@ public sealed class GlFilmRenderer : IDisposable
         uniform vec3 uSunDir;
         uniform vec3 uSunCol;
         uniform vec4 uFogColDens; // rgb = fog color, a = exponential fog density
+        uniform vec3 uAtmoExtra;  // x = ambient scale, y = fog height falloff, z = volumetric light-in-fog scatter
 
         const float PI = 3.14159265359;
 
@@ -1076,17 +1079,18 @@ public sealed class GlFilmRenderer : IDisposable
             vec3 albedo = pow(baseColor, vec3(2.2));
             vec3 F0 = mix(vec3(0.04), albedo, metal);
 
-            // Dramatic space lighting OR warm golden-hour atmospheric sunlight + sky hemisphere!
+            // Dramatic space lighting OR warm golden-hour / low-light foggy atmospheric sunlight + sky hemisphere!
+            float ambSc = mix(1.0, clamp(uAtmoExtra.x, 0.08, 1.5), uAtmoBlend);
             vec3 Lo = vec3(0.0);
             vec3 keyDir = normalize(mix(vec3(0.65, 0.60, 0.45), normalize(uSunDir), uAtmoBlend));
             vec3 keyCol = mix(vec3(3.3, 3.1, 2.85), uSunCol * 3.85, uAtmoBlend);
-            vec3 fillCol = mix(vec3(0.60, 1.00, 1.75), vec3(0.72, 0.92, 1.25), uAtmoBlend);
-            vec3 bounceCol = mix(vec3(0.85, 1.35, 2.15), vec3(0.65, 0.52, 0.40), uAtmoBlend);
+            vec3 fillCol = mix(vec3(0.60, 1.00, 1.75), vec3(0.72, 0.92, 1.25) * ambSc, uAtmoBlend);
+            vec3 bounceCol = mix(vec3(0.85, 1.35, 2.15), vec3(0.65, 0.52, 0.40) * ambSc, uAtmoBlend);
             Lo += EvalPbrLight(N, V, keyDir, keyCol, albedo, rough, metal, F0);
             Lo += EvalPbrLight(N, V, normalize(vec3(-0.75, 0.25, -0.55)), fillCol, albedo, rough, metal, F0);
             Lo += EvalPbrLight(N, V, normalize(vec3(-0.20, -0.45, -0.85)), bounceCol, albedo, rough, metal, F0);
 
-            // Dynamic local point lights from engines, afterburners, GAU-20 muzzles & missiles!
+            // Dynamic local point lights from engines, headlights, taillights, explosions & missiles!
             for (int i = 0; i < uLightCount; i++) {
                 vec3 toL = uLightPosRange[i].xyz - vWorldPos;
                 float dist = length(toL);
@@ -1102,11 +1106,11 @@ public sealed class GlFilmRenderer : IDisposable
             vec3 R = reflect(-V, N);
             float skyT = clamp(R.y * 0.5 + 0.5, 0.0, 1.0);
             vec3 spaceEnv = mix(vec3(0.03, 0.05, 0.10), vec3(0.24, 0.36, 0.58), skyT);
-            vec3 atmoEnv  = mix(vec3(0.22, 0.18, 0.14), vec3(0.45, 0.68, 0.96), skyT);
+            vec3 atmoEnv  = mix(vec3(0.22, 0.18, 0.14), vec3(0.45, 0.68, 0.96), skyT) * ambSc;
             vec3 envCol   = mix(spaceEnv, atmoEnv, uAtmoBlend);
             float fresnel = pow(1.0 - max(dot(N, V), 0.0), 4.0);
             vec3 spaceAmb = mix(vec3(0.055, 0.075, 0.12), vec3(0.16, 0.21, 0.28), N.y * 0.5 + 0.5);
-            vec3 atmoAmb  = mix(vec3(0.22, 0.18, 0.14), vec3(0.32, 0.44, 0.62), N.y * 0.5 + 0.5);
+            vec3 atmoAmb  = mix(vec3(0.22, 0.18, 0.14), vec3(0.32, 0.44, 0.62), N.y * 0.5 + 0.5) * ambSc;
             vec3 ambient = albedo * (1.0 - metal * 0.65) * mix(spaceAmb, atmoAmb, uAtmoBlend);
             vec3 iblSpec = envCol * mix(F0, vec3(1.0), fresnel) * (1.0 - rough * 0.70) * (0.45 + 0.78 * metal);
 
@@ -1119,13 +1123,36 @@ public sealed class GlFilmRenderer : IDisposable
             }
             vec3 hdr = ambient + Lo + iblSpec + emCol * emissive * texGlowMask * 1.35;
 
-            // Height-aware atmospheric aerial perspective fog (softens distant mountains into golden haze!)
+            // Height-aware volumetric atmospheric fog + dynamic point-light in-scattering (headlights/taillights/blasts!)
             if (uFogColDens.a > 0.00001) {
-                float dist = length(uEye - vWorldPos);
-                float heightAtten = exp(-max(vWorldPos.y, 0.0) * 0.0018);
-                float fogFactor = 1.0 - exp(-dist * uFogColDens.a * (0.65 + 0.45 * heightAtten));
+                vec3 rayVec = vWorldPos - uEye;
+                float dist = length(rayVec);
+                vec3 rayDir = rayVec / max(dist, 0.001);
+                float hFalloff = max(uAtmoExtra.y, 0.0005);
+                float avgY = max(0.5 * (uEye.y + vWorldPos.y), 0.0);
+                float heightAtten = exp(-avgY * hFalloff);
+                float fogFactor = 1.0 - exp(-dist * uFogColDens.a * (0.45 + 0.85 * heightAtten));
                 vec3 fogLinear = pow(uFogColDens.rgb, vec3(2.0)) * 0.92;
                 hdr = mix(hdr, fogLinear, clamp(fogFactor * 0.88, 0.0, 0.88));
+
+                // Analytical volumetric fog glow along the view ray through each dynamic point light!
+                if (uAtmoExtra.z > 0.01 && uLightCount > 0) {
+                    vec3 volGlow = vec3(0.0);
+                    for (int i = 0; i < uLightCount; i++) {
+                        vec3 lPos = uLightPosRange[i].xyz;
+                        float lRange = max(uLightPosRange[i].w, 1.0);
+                        float tClosest = clamp(dot(lPos - uEye, rayDir), 0.0, dist);
+                        vec3 pClosest = uEye + rayDir * tClosest;
+                        float dPerp = length(lPos - pClosest);
+                        if (dPerp < lRange) {
+                            float falloff = 1.0 - (dPerp / lRange);
+                            float pathInSphere = clamp(dist / lRange, 0.10, 1.0);
+                            vec3 contrib = uLightColInt[i].rgb * min(uLightColInt[i].w, 36.0) * (falloff * falloff * falloff) * pathInSphere * 0.0055;
+                            volGlow += min(contrib, vec3(0.28));
+                        }
+                    }
+                    hdr += volGlow * uAtmoExtra.z;
+                }
             }
 
             FragColor = vec4(hdr, alpha);
