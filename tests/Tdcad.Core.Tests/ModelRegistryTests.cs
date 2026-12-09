@@ -60,6 +60,13 @@ public class ModelRegistryTests
         Assert.Equal(1.0, arrow4.RealMetersPerCadUnit, 3);
         Assert.Equal(1.0, reg.GetRelativeScaleFactor("arrow_iv_assault_vehicle", "partisan_aa_vehicle"), 3);
 
+        Assert.StartsWith("Starships/", avenger.RelativeModelPath);
+        Assert.StartsWith("Starships/", kirov.RelativeModelPath);
+        Assert.StartsWith("Aircraft/", piranha.RelativeModelPath);
+        Assert.StartsWith("Aircraft/", piranhaLanded.RelativeModelPath);
+        Assert.StartsWith("Vehicles/", partisan.RelativeModelPath);
+        Assert.StartsWith("Vehicles/", arrow4.RelativeModelPath);
+
         foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
@@ -121,7 +128,7 @@ public class ModelRegistryTests
 
         // FormatCombinedRefLine omits SCALE when 1:1 (Kirov in Avenger space) and emits SCALE when cross-scale!
         string kirovRef = reg.FormatCombinedRefLine("kirov_destroyer", new Vec3(60, 0, -20), Vec3.Zero, referenceModelId: "avenger_battlecruiser");
-        Assert.Contains("Kirov Class Destroyer/Kirov.tdcad", kirovRef);
+        Assert.Contains("Starships/Kirov Class Destroyer/Kirov.tdcad", kirovRef);
         Assert.Contains("POS 60 0 -20", kirovRef);
 
         string fighterRef = reg.FormatCombinedRefLine("f09_valkyrie", new Vec3(20, 5, 10), new Vec3(0, 15, 0), referenceModelId: "avenger_battlecruiser", layer: "fighters");

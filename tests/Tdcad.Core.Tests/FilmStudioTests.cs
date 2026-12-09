@@ -10,7 +10,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Avenger Class Battlecruiser");
+            string candidate = Path.Combine(cur.FullName, "Models", "Starships", "Avenger Class Battlecruiser");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
@@ -217,7 +217,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "F-16 Piranha Superiority Fighter");
+            string candidate = Path.Combine(cur.FullName, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
@@ -366,7 +366,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Partisan AA Vehicle");
+            string candidate = Path.Combine(cur.FullName, "Models", "Vehicles", "Partisan AA Vehicle");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
@@ -492,7 +492,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Arrow IV Assault Vehicle");
+            string candidate = Path.Combine(cur.FullName, "Models", "Vehicles", "Arrow IV Assault Vehicle");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
