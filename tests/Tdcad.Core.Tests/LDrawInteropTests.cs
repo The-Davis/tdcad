@@ -1684,6 +1684,72 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AtlasTorsoBuilder_BuildsSculptedSkullDistinctLrm10Srm6Ac20WaistGearsAndTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_torso_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasTorsoBuilder.BuildStandaloneTorso(tempDir, updateRootAtlas: false);
+            Assert.True(File.Exists(rep.TorsoPath));
+            Assert.Equal(4, rep.NewTextureFilesGenerated);
+            Assert.True(rep.TotalElements >= 140);
+            Assert.True(rep.SkullHeadElements >= 450);
+            Assert.True(rep.WaistGearElements >= 55);
+            Assert.True(rep.Lrm10PodElements >= 30);
+            Assert.True(rep.Srm6PodElements >= 20);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_skull_bone.png",
+                "atlas_torso_armor.png",
+                "atlas_chest_era.png",
+                "atlas_reactor_grille.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Atlas torso texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.TorsoPath), rep.TorsoPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("atlas_skull_head"));
+            Assert.True(doc.Submodels.ContainsKey("atlas_lrm10_pod"));
+            Assert.True(doc.Submodels.ContainsKey("atlas_srm6_pod"));
+            Assert.True(doc.Submodels.ContainsKey("atlas_torso_waist_gear"));
+            Assert.True(doc.Submodels.ContainsKey("atlas_torso_drive_pinion"));
+            Assert.Equal(2, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#atlas_lrm10_pod"));
+            Assert.Single(doc.Lines.Select(l => l.Element).OfType<RefElement>(), r => r.Target == "#atlas_srm6_pod");
+            Assert.Equal(3, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#atlas_torso_drive_pinion"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 6_000, $"Expected high-res Atlas torso (>6000 tris), got {scene.Triangles.Count}");
+
+            // Verify SRM-6 and AC/20 sit parallel in elevation (Y) on opposite sides of the lower torso!
+            var srmMuzzle = Assert.Single(scene.Points, p => p.Name == "srm6_left_muzzle");
+            var acMuzzle  = Assert.Single(scene.Points, p => p.Name == "ac20_right_muzzle");
+            Assert.InRange(System.Math.Abs(srmMuzzle.Position.Y - acMuzzle.Position.Y), 0.0, 0.01);
+            Assert.True(srmMuzzle.Position.X > 1.8 && acMuzzle.Position.X < -1.8);
+
+            // Verify Torso waist_twist_pivot locks cleanly onto Hips waist turntable!
+            var hipsWaistWorld = AtlasHipsBuilder.HipsMountInAtlas + new Tdcad.Core.Math.Vec3(0, AtlasHipsBuilder.WaistTurntableTopY, 0.04);
+            Assert.True((AtlasTorsoBuilder.TorsoMountInAtlas - hipsWaistWorld).Length < 0.001);
+
+            Assert.Equal("textures/atlas_skull_bone.png", scene.Materials["at_skull"].TexturePath);
+            Assert.Equal("textures/atlas_torso_armor.png", scene.Materials["at_torso"].TexturePath);
+            Assert.Equal("textures/atlas_chest_era.png", scene.Materials["at_era"].TexturePath);
+            Assert.Equal("textures/atlas_reactor_grille.png", scene.Materials["at_reactor"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

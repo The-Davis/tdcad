@@ -462,11 +462,11 @@ public sealed class ModelRegistry
                 Status = "InProgress",
                 LengthNotes =
                     "100-ton MW4 Atlas Assault BattleMech imported from Burkhard Schloemer's AtlasMW4.dat at minifig real-world scale (0.01875 m/LDU = 1:1 meters; 1.0000x relative to Arrow IV, Partisan AA Vehicle & F-16 Piranha). " +
-                    "Stands 17.81 m tall x 11.25 m shoulder width x 6.96 m fore-aft depth with complete modernized wide-stance (5.075 m) lower body: widened pelvis, waist-twist turntable & deeply lowered codpiece/buttock keel (AtlasMW4-Hips_Modernized), ball-and-socket hip X-braced upper legs (AtlasMW4-ULLeg_Modernized & AtlasMW4-URLeg_Modernized), shin greaves & knee rotors (AtlasMW4-LowerLeg_Modernized), and 3-toe/heel-spur feet (AtlasMW4-Foot_Modernized). " +
+                    "Stands 17.81 m tall x 11.25 m shoulder width x 6.96 m fore-aft depth with modernized torso, death's-head skull, dorsal cowling, twin distinct LRM-10s, lower-left SRM-6 parallel to AC/20 & exposed waist gear train (AtlasMW4-Torso_Modernized), plus complete wide-stance (5.075 m) lower body (AtlasMW4-Hips_Modernized, ULLeg/URLeg_Modernized, LowerLeg_Modernized, Foot_Modernized). " +
                     "Preserves 14 modular articulated sub-model REFs with all 9 custom LDraw parts inlined.",
                 Submodels =
                 [
-                    "AtlasMW4-Torso.tdcad",
+                    "AtlasMW4-Torso_Modernized.tdcad",
                     "AtlasMW4-Hips_Modernized.tdcad",
                     "AtlasMW4-LShoulder.tdcad",
                     "AtlasMW4-RShoulder.tdcad",
