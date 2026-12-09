@@ -146,13 +146,15 @@ public partial class FilmStudioDialog : Window
             _ => (1280, 720)
         };
 
-        string targetDir = scenarioId.StartsWith("arrow4_", StringComparison.OrdinalIgnoreCase)
-            ? FilmStudioRegistry.ResolveDefaultArrow4ModelDirectory(_modelBaseDir)
-            : scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
-                ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(_modelBaseDir)
-                : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
-                    ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(_modelBaseDir)
-                    : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(_modelBaseDir);
+        string targetDir = scenarioId.StartsWith("atlas_", StringComparison.OrdinalIgnoreCase)
+            ? FilmStudioRegistry.ResolveDefaultAtlasModelDirectory(_modelBaseDir)
+            : scenarioId.StartsWith("arrow4_", StringComparison.OrdinalIgnoreCase)
+                ? FilmStudioRegistry.ResolveDefaultArrow4ModelDirectory(_modelBaseDir)
+                : scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
+                    ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(_modelBaseDir)
+                    : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
+                        ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(_modelBaseDir)
+                        : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(_modelBaseDir);
 
         return new FilmProjectConfig
         {

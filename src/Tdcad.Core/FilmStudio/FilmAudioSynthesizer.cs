@@ -136,6 +136,36 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.BuildingDemolitionBlast:
                     AddBuildingDemolitionBlast(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.AtlasFootstepHeavy:
+                    AddAtlasFootstep(left, right, ev, rng, isHeavy: true);
+                    break;
+                case FilmAudioEventKind.AtlasFootstepQuick:
+                    AddAtlasFootstep(left, right, ev, rng, isHeavy: false);
+                    break;
+                case FilmAudioEventKind.AtlasHydraulicServo:
+                    AddAtlasHydraulicServo(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasAc20Cannon:
+                    AddAtlasAc20Cannon(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasMediumLaser:
+                    AddAtlasMediumLaser(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasMissileSalvo:
+                    AddAtlasMissileSalvo(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasAmsCiwsBurst:
+                    AddAtlasAmsCiwsBurst(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasMissileWarning:
+                    AddAtlasMissileWarning(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasFlakIntercept:
+                    AddAtlasFlakIntercept(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.AtlasTargetDetonation:
+                    AddAtlasTargetDetonation(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -223,9 +253,28 @@ public static class FilmAudioSynthesizer
             bool isTrackedTank = a.IsTrackedTank || b.IsTrackedTank;
             float mudSplash = a.MudSplash01 + (b.MudSplash01 - a.MudSplash01) * frac;
             float rocketProx = a.RocketFlightProximity + (b.RocketFlightProximity - a.RocketFlightProximity) * frac;
+            bool isBattleMech = a.IsBattleMech || b.IsBattleMech;
 
             float engSample;
-            if (isTrackedTank)
+            if (isBattleMech)
+            {
+                // Subtle, majestic 300-rated Fusion Engine sub-bass purr + urban plaza wind air bed
+                // (intentionally restrained so Breviceps footsteps & Freesound combat weapons punch right through!)
+                double baseHz = 36.0 + throttle * 14.0;
+                phaseBass    += 2.0 * System.Math.PI * baseHz / SampleRate;
+                phaseMid     += 2.0 * System.Math.PI * (baseHz * 2.01) / SampleRate;
+                phaseTurbine += 2.0 * System.Math.PI * (148.0 + throttle * 45.0) / SampleRate;
+                phasePulse   += 2.0 * System.Math.PI * (1.8 + throttle * 1.4) / SampleRate;
+
+                float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+                lpNoise += 0.018f * (w - lpNoise);
+                float pulse = 0.85f + 0.15f * (float)System.Math.Sin(phasePulse);
+                float fusionHum = ((float)System.Math.Sin(phaseBass) * 0.65f + (float)System.Math.Sin(phaseMid) * 0.25f
+                                 + (float)System.Math.Sin(phaseTurbine) * 0.08f) * pulse * (0.06f + 0.07f * throttle) * prox;
+                float plazaWind = lpNoise * 0.055f;
+                engSample = fusionHum + plazaWind;
+            }
+            else if (isTrackedTank)
             {
                 // Heavy Tracked Artillery Tank Diesel + Metallic Steel Track Clank + Wet Swamp Mud Splash + Night Wind!
                 double baseHz = 23.0 + rpm * 38.0 + throttle * 8.0;
@@ -1396,6 +1445,274 @@ public static class FilmAudioSynthesizer
             left[idx] += s * gL;
             right[idx] += s * gR;
         }
+    }
+
+    // =========================================================================
+    // 100-TON BATTLEMECH FREESOUND CC0 SAMPLE-BACKED AUDIO SUITE
+    // =========================================================================
+    private static void AddAtlasFootstep(float[] left, float[] right, FilmAudioEvent ev, Random rng, bool isHeavy)
+    {
+        // Breviceps "Battle Mech walks (fast & slow sequence)" (Freesound #557594, CC0)
+        // Slow step A: 3.22..4.94s (impact @ +1.00s) | Slow step B: 5.02..6.80s (impact @ +1.02s)
+        // Fast step A: 0.06..1.38s (impact @ +0.74s) | Fast step B: 1.44..2.78s (impact @ +0.80s)
+        bool alt = rng.Next(2) == 1;
+        double srcStart, srcDur, impactOffset;
+        if (isHeavy)
+        {
+            srcStart = alt ? 5.02 : 3.22;
+            srcDur = alt ? 1.78 : 1.72;
+            impactOffset = alt ? 1.02 : 1.00;
+        }
+        else
+        {
+            srcStart = alt ? 1.44 : 0.06;
+            srcDur = alt ? 1.34 : 1.32;
+            impactOffset = alt ? 0.80 : 0.74;
+        }
+
+        float pitch = System.Math.Clamp(ev.PitchScale * (isHeavy ? 0.94f : 1.02f), 0.70f, 1.35f);
+        double alignedStart = ev.TimeSeconds - (impactOffset / pitch);
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "mech_walk_557594",
+            destStartSeconds: alignedStart,
+            srcStartSeconds: srcStart,
+            srcDurationSeconds: srcDur,
+            gain: 1.35f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: pitch,
+            fadeInSeconds: 0.035,
+            fadeOutSeconds: 0.12);
+
+        // Layer a tight sub-bass seismic concrete slam right on ev.TimeSeconds (adds theater chest-thump + fallback!)
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)((isHeavy ? 0.62 : 0.42) * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phSub = 0;
+        float lp = 0f;
+        float subGain = mixed ? 0.42f : 0.92f;
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float atk = MathF.Min(1f, f * 75f);
+            phSub += 2.0 * System.Math.PI * (64.0 * MathF.Exp(-f * 5.2f) + 23.0) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.09f * (w - lp);
+            float thump = MathF.Tanh((float)System.Math.Sin(phSub) * 2.2f) * MathF.Exp(-f * 4.4f) + lp * MathF.Exp(-f * 6.5f) * 0.45f;
+            float s = thump * atk * subGain * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddAtlasHydraulicServo(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "mech_servo_875419",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.02,
+            srcDurationSeconds: System.Math.Min(1.08, System.Math.Max(0.45, ev.DurationSeconds)),
+            gain: 0.85f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 0.86f,
+            fadeInSeconds: 0.03,
+            fadeOutSeconds: 0.08);
+        if (!mixed)
+            AddTurretHydraulicSlew(left, right, ev, rng);
+    }
+
+    private static void AddAtlasAc20Cannon(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Freesound #853281 "Deep Boom Heavy Cannon Fire" + #757038 crisp concussion punch
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "ac20_boom_853281",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.0,
+            srcDurationSeconds: 2.35,
+            gain: 1.55f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 0.90f,
+            fadeInSeconds: 0.004,
+            fadeOutSeconds: 0.14);
+
+        // Layer a tight 120mm muzzle crack + sub-bass recoil shock
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(0.75 * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph = 0;
+        float subGain = mixed ? 0.50f : 1.05f;
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            ph += 2.0 * System.Math.PI * (96.0 * MathF.Exp(-f * 6.5f) + 28.0) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            float crack = w * MathF.Exp(-f * 36f) * 0.72f;
+            float boom = MathF.Tanh((float)System.Math.Sin(ph) * 2.8f) * MathF.Exp(-f * 4.5f) * 0.88f;
+            float s = (crack + boom) * subGain * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddAtlasMediumLaser(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Freesound #567308 "PlasmaCannon" + #814049 "Ion Cannon" transient blend for punchy emerald Medium Laser!
+        bool m1 = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "laser_blast_567308",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.0,
+            srcDurationSeconds: System.Math.Min(1.50, System.Math.Max(0.75, ev.DurationSeconds + 0.35)),
+            gain: 1.25f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 1.08f,
+            fadeInSeconds: 0.005,
+            fadeOutSeconds: 0.12);
+        FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "laser_ion_814049",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.05,
+            srcDurationSeconds: 0.95,
+            gain: 0.45f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 1.18f,
+            fadeInSeconds: 0.008,
+            fadeOutSeconds: 0.18);
+
+        if (!m1)
+            AddHellgunShot(left, right, ev, rng);
+    }
+
+    private static void AddAtlasMissileSalvo(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Real Freesound #854476 "M142 HIMARS Rocket Launch 8" (multiple crisp MLRS ignition bursts!)
+        double[] offsets = [0.0, 2.65, 4.10];
+        double srcOff = offsets[rng.Next(offsets.Length)];
+        double dur = System.Math.Clamp(ev.DurationSeconds, 0.75, 2.40);
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "missile_launch_854476",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: srcOff,
+            srcDurationSeconds: dur,
+            gain: 0.92f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale,
+            fadeInSeconds: 0.015,
+            fadeOutSeconds: 0.16);
+        if (!mixed)
+            AddMissileLaunch(left, right, ev, rng);
+    }
+
+    private static void AddAtlasAmsCiwsBurst(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Layer Freesound #500304 "Minigun Fire" (looped cleanly across burst) + #162259 "Mk 46 30mm automatic fire"!
+        double dur = System.Math.Max(0.35, ev.DurationSeconds);
+        bool mixed = false;
+        double tCursor = 0.0;
+        while (tCursor < dur)
+        {
+            double sliceDur = System.Math.Min(0.52, dur - tCursor);
+            if (sliceDur < 0.08) break;
+            mixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "ams_minigun_500304",
+                destStartSeconds: ev.TimeSeconds + tCursor,
+                srcStartSeconds: 0.02,
+                srcDurationSeconds: sliceDur + 0.06,
+                gain: 0.82f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: ev.PitchScale * 1.06f,
+                fadeInSeconds: 0.018,
+                fadeOutSeconds: 0.05);
+            tCursor += 0.44;
+        }
+
+        FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "ams_autocannon_162259",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.40 + rng.NextDouble() * 4.0,
+            srcDurationSeconds: dur,
+            gain: 0.55f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 1.25f,
+            fadeInSeconds: 0.02,
+            fadeOutSeconds: 0.08);
+
+        if (!mixed)
+            AddGau20CannonBurst(left, right, ev, rng);
+    }
+
+    private static void AddAtlasMissileWarning(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "missile_warning_882940",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.0,
+            srcDurationSeconds: System.Math.Min(3.2, ev.DurationSeconds),
+            gain: 0.52f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale,
+            fadeInSeconds: 0.03,
+            fadeOutSeconds: 0.12);
+        if (!mixed)
+            AddRadarTrackPing(left, right, ev, rng);
+    }
+
+    private static void AddAtlasFlakIntercept(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Mid-air missile intercept detonation: Freesound #757038 "fx_explosion" + bright airburst snap
+        bool mixed = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "explosion_close_757038",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.0,
+            srcDurationSeconds: 1.85,
+            gain: 1.05f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * (float)(0.96 + rng.NextDouble() * 0.16),
+            fadeInSeconds: 0.005,
+            fadeOutSeconds: 0.14);
+        if (!mixed)
+            AddSecondaryExplosion(left, right, ev, rng);
+    }
+
+    private static void AddAtlasTargetDetonation(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Massive bunker / distant target obliteration: Freesound #757038 + #324277 "distant explosion"
+        bool m1 = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "explosion_close_757038",
+            destStartSeconds: ev.TimeSeconds,
+            srcStartSeconds: 0.0,
+            srcDurationSeconds: 2.05,
+            gain: 1.15f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 0.82f,
+            fadeInSeconds: 0.005,
+            fadeOutSeconds: 0.18);
+        bool m2 = FilmAudioSampleBank.TryMixSlice(
+            left, right, SampleRate,
+            "explosion_distant_324277",
+            destStartSeconds: ev.TimeSeconds + 0.08,
+            srcStartSeconds: 0.15,
+            srcDurationSeconds: 3.60,
+            gain: 0.95f * ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale * 0.92f,
+            fadeInSeconds: 0.02,
+            fadeOutSeconds: 0.35);
+        if (!m1 && !m2)
+            AddBuildingDemolitionBlast(left, right, ev, rng);
     }
 
     private static void GetPanGains(float pan, out float gainL, out float gainR)

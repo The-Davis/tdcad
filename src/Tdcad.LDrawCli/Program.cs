@@ -36,6 +36,12 @@ var opts = new LDrawImportOptions
     CenterModelOnOrigin = !HasFlag("--preserve-refs") && !HasFlag("--no-center"),
     KeepLayerPerSubmodel = true
 };
+string? inlinePartsArg = GetArg("--inline-parts");
+if (!string.IsNullOrWhiteSpace(inlinePartsArg))
+{
+    foreach (string p in inlinePartsArg.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+        opts.InlineParts.Add(p);
+}
 
 switch (command)
 {
@@ -360,6 +366,103 @@ switch (command)
         return 0;
     }
 
+    case "atlas-foot":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasFootBuilder.BuildStandaloneFoot(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Armored Foot -> {Path.GetFileName(rep.FootPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.ToeCount} distinct armored toes, Ankle Gear: {rep.AnkleGearElements} els, Drive Pinion: {rep.PinionGearElements} els)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-lowerleg":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasLowerLegBuilder.BuildStandaloneLowerLeg(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Lower Leg -> {Path.GetFileName(rep.LowerLegPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Knee Actuator Rotor: {rep.KneeRotorElements} els)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-upperlegs":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasUpperLegBuilder.BuildBothUpperLegs(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper Legs (Ball-and-Socket Hip + Wide Stance) ->");
+        Console.WriteLine($"  Left Upper Leg:     {Path.GetFileName(rep.LeftUpperLegPath)} ({rep.LeftTotalElements:N0} elements)");
+        Console.WriteLine($"  Right Upper Leg:    {Path.GetFileName(rep.RightUpperLegPath)} ({rep.RightTotalElements:N0} elements)");
+        Console.WriteLine($"  Hip Ball-Socket:    {rep.HipJointElements} elements | Wide Stance Spacing: {rep.WideStanceHalfSpacingMeters * 2.0:0.000} m");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-hips":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasHipsBuilder.BuildStandaloneHips(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Widened Hips, Waist & Lowered Keel -> {Path.GetFileName(rep.HipsPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Waist Turntable: {rep.WaistTurntableElements} els)");
+        Console.WriteLine($"  Dimensions:         Width {rep.PelvisWidthMeters:0.00} m | Vertical Keel Depth {rep.LoweredKeelDepthMeters:0.00} m");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-torso":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasTorsoBuilder.BuildStandaloneTorso(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Torso, Death's-Head Skull & Weapons -> {Path.GetFileName(rep.TorsoPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Skull: {rep.SkullHeadElements}, Waist Gears: {rep.WaistGearElements}, LRM-10: {rep.Lrm10PodElements}, SRM-6: {rep.Srm6PodElements})");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-shoulders":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasShoulderBuilder.BuildBothShoulders(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Heavy Shoulder Pauldrons ->");
+        Console.WriteLine($"  Left Shoulder:      {Path.GetFileName(rep.LeftShoulderPath)} ({rep.LeftTotalElements:N0} elements)");
+        Console.WriteLine($"  Right Shoulder:     {Path.GetFileName(rep.RightShoulderPath)} ({rep.RightTotalElements:N0} elements)");
+        Console.WriteLine($"  Shoulder Joint:     {rep.ShoulderJointElements} elements | New Textures Added: {rep.NewTextureFilesGenerated} PNGs");
+        return 0;
+    }
+
+    case "atlas-arms":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasArmBuilder.BuildAllArms(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper/Lower Arms & Medium Laser ->");
+        Console.WriteLine($"  Upper Arms (L/R):   {Path.GetFileName(rep.LeftUpperArmPath)} / {Path.GetFileName(rep.RightUpperArmPath)} ({rep.UpperArmElements:N0} els, Elbow Rotor: {rep.ElbowRotorElements} els)");
+        Console.WriteLine($"  Lower Arm Gauntlet: {Path.GetFileName(rep.LowerArmPath)} ({rep.LowerArmElements:N0} els, Medium Laser Pod: {rep.MediumLaserElements} els)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-hands-ams":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasHandsAndAmsBuilder.BuildHandsAndAms(modelDir);
+        Console.WriteLine($"Built Dark-Metallic AS7-D Atlas Anti-Missile System & Articulated Battle-Fists ->");
+        Console.WriteLine($"  AMS Defense Pod:    {Path.GetFileName(rep.AmsPath)} ({rep.AmsElements:N0} els, Radar Turret: {rep.AmsRadarElements} els)");
+        Console.WriteLine($"  Battle-Fists (L/R): {Path.GetFileName(rep.LeftHandPath)} / {Path.GetFileName(rep.RightHandPath)} ({rep.HandElementsPerSide:N0} els each)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-pose":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string poseName = GetArg("--pose", "hero")!.ToLowerInvariant();
+        var pose = poseName == "neutral" ? AtlasMechPose.NeutralStanding : AtlasMechPose.ConceptArtHero;
+        string outFile = GetArg("--out", poseName == "neutral" ? "AtlasMW4_NeutralRigged.tdcad" : AtlasMechRig.HeroPoseFileName)!;
+        string path = AtlasMechRig.ExportPosedAtlasAssembly(modelDir, pose, outFile);
+        Console.WriteLine($"Exported Fully Rigged AS7-D Atlas Pose ({poseName}) -> {path}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -460,6 +563,8 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Atlas"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

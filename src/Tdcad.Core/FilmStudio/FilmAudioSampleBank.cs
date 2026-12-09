@@ -1,0 +1,216 @@
+using System.Collections.Concurrent;
+
+namespace Tdcad.Core.FilmStudio;
+
+/// <summary>
+/// Loaded 44.1 kHz Stereo floating-point audio clip decoded from a local PCM16 WAV asset
+/// (such as curated Freesound CC0 BattleMech, cannon, missile, laser, and CIWS recordings).
+/// </summary>
+public sealed class StereoAudioSample
+{
+    public string Name { get; }
+    public int SampleRate { get; }
+    public float[] Left { get; }
+    public float[] Right { get; }
+    public double DurationSeconds => Left.Length / (double)SampleRate;
+
+    public StereoAudioSample(string name, int sampleRate, float[] left, float[] right)
+    {
+        Name = name;
+        SampleRate = sampleRate;
+        Left = left;
+        Right = right;
+    }
+}
+
+/// <summary>
+/// Pure-C# offline PCM16 WAV sample loader, slicer, pitch-shifter, and stereo mixer for TDCAD Film Studio.
+/// Loads curated Freesound CC0 WAV clips from <c>Models/Audio/Freesound/</c> with graceful fallback when absent.
+/// </summary>
+public static class FilmAudioSampleBank
+{
+    private static readonly ConcurrentDictionary<string, StereoAudioSample?> Cache = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Freesound</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveFreesoundDirectory(string? startDirectory = null)
+    {
+        string modelsDir = ModelRegistry.ResolveModelsDirectory(startDirectory);
+        string candidate = Path.Combine(modelsDir, "Audio", "Freesound");
+        if (Directory.Exists(candidate))
+            return candidate;
+
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Audio", "Freesound");
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : null;
+    }
+
+    /// <summary>Loads (and caches) a named WAV sample (without <c>.wav</c> extension) from the Freesound bank.</summary>
+    public static StereoAudioSample? TryGetSample(string sampleName, string? audioDirectory = null)
+    {
+        string? dir = string.IsNullOrWhiteSpace(audioDirectory) ? ResolveFreesoundDirectory() : audioDirectory;
+        if (string.IsNullOrWhiteSpace(dir))
+            return null;
+
+        string fullPath = Path.Combine(dir, sampleName.EndsWith(".wav", StringComparison.OrdinalIgnoreCase)
+            ? sampleName
+            : sampleName + ".wav");
+
+        return Cache.GetOrAdd(fullPath, static path => File.Exists(path) ? ReadPcm16Wav(path) : null);
+    }
+
+    /// <summary>
+    /// Mixes a time-sliced window of a stereo Freesound sample into <paramref name="outL"/> / <paramref name="outR"/>
+    /// with linear-interpolated pitch shifting, stereo panning, and click-free raised-cosine edge fades.
+    /// Returns <c>true</c> if the sample was found and mixed.
+    /// </summary>
+    public static bool TryMixSlice(
+        float[] outL,
+        float[] outR,
+        int outputSampleRate,
+        string sampleName,
+        double destStartSeconds,
+        double srcStartSeconds,
+        double srcDurationSeconds,
+        float gain,
+        float pan,
+        float pitchScale = 1.0f,
+        double fadeInSeconds = 0.012,
+        double fadeOutSeconds = 0.045,
+        string? audioDirectory = null)
+    {
+        var clip = TryGetSample(sampleName, audioDirectory);
+        if (clip is null || clip.Left.Length == 0)
+            return false;
+
+        double rateRatio = (clip.SampleRate / (double)outputSampleRate) * System.Math.Clamp(pitchScale, 0.35f, 2.5f);
+        double srcStartSample = System.Math.Max(0.0, srcStartSeconds * clip.SampleRate);
+        double maxAvailableSec = System.Math.Max(0.0, (clip.Left.Length - srcStartSample) / clip.SampleRate);
+        double actualSrcDur = srcDurationSeconds <= 0.0 ? maxAvailableSec : System.Math.Min(srcDurationSeconds, maxAvailableSec);
+        if (actualSrcDur <= 0.002)
+            return false;
+
+        double outDurationSec = actualSrcDur / System.Math.Clamp(pitchScale, 0.35f, 2.5f);
+        int outCount = (int)System.Math.Round(outDurationSec * outputSampleRate);
+        int destStartIdx = (int)System.Math.Round(destStartSeconds * outputSampleRate);
+
+        float clampedPan = System.Math.Clamp(pan, -1f, 1f);
+        // Constant-power stereo balance that preserves stereo width of source recording
+        float panL = MathF.Sqrt(0.5f * (1f - clampedPan * 0.72f)) * 1.22f * gain;
+        float panR = MathF.Sqrt(0.5f * (1f + clampedPan * 0.72f)) * 1.22f * gain;
+
+        int fadeInN = System.Math.Max(1, (int)(fadeInSeconds * outputSampleRate));
+        int fadeOutN = System.Math.Max(1, (int)(fadeOutSeconds * outputSampleRate));
+        int maxSrcIdx = clip.Left.Length - 2;
+
+        for (int i = 0; i < outCount; i++)
+        {
+            int dst = destStartIdx + i;
+            if (dst < 0) continue;
+            if (dst >= outL.Length) break;
+
+            double srcPos = srcStartSample + i * rateRatio;
+            int idx0 = (int)srcPos;
+            if (idx0 < 0 || idx0 > maxSrcIdx) break;
+            float frac = (float)(srcPos - idx0);
+
+            float sL = clip.Left[idx0] + (clip.Left[idx0 + 1] - clip.Left[idx0]) * frac;
+            float sR = clip.Right[idx0] + (clip.Right[idx0 + 1] - clip.Right[idx0]) * frac;
+
+            float env = 1f;
+            if (i < fadeInN)
+            {
+                float u = i / (float)fadeInN;
+                env *= 0.5f - 0.5f * MathF.Cos(u * MathF.PI);
+            }
+            int rem = outCount - 1 - i;
+            if (rem < fadeOutN)
+            {
+                float u = rem / (float)fadeOutN;
+                env *= 0.5f - 0.5f * MathF.Cos(u * MathF.PI);
+            }
+
+            outL[dst] += sL * panL * env;
+            outR[dst] += sR * panR * env;
+        }
+
+        return true;
+    }
+
+    private static StereoAudioSample? ReadPcm16Wav(string path)
+    {
+        using var fs = File.OpenRead(path);
+        using var br = new BinaryReader(fs);
+        if (fs.Length < 44) return null;
+
+        string riff = new(br.ReadChars(4));
+        if (riff != "RIFF") return null;
+        br.ReadInt32(); // file size
+        string wave = new(br.ReadChars(4));
+        if (wave != "WAVE") return null;
+
+        int channels = 0, sampleRate = 0, bitsPerSample = 0;
+        byte[]? pcmBytes = null;
+
+        while (fs.Position + 8 <= fs.Length)
+        {
+            string chunkId = new(br.ReadChars(4));
+            int chunkSize = br.ReadInt32();
+            if (chunkSize < 0 || fs.Position + chunkSize > fs.Length) break;
+
+            if (chunkId == "fmt ")
+            {
+                long nextPos = fs.Position + chunkSize;
+                short audioFormat = br.ReadInt16();
+                channels = br.ReadInt16();
+                sampleRate = br.ReadInt32();
+                br.ReadInt32(); // byteRate
+                br.ReadInt16(); // blockAlign
+                bitsPerSample = br.ReadInt16();
+                if (audioFormat != 1 || bitsPerSample != 16 || (channels != 1 && channels != 2))
+                    return null;
+                fs.Position = nextPos;
+            }
+            else if (chunkId == "data")
+            {
+                pcmBytes = br.ReadBytes(chunkSize);
+                break;
+            }
+            else
+            {
+                fs.Position += chunkSize;
+            }
+
+            if ((chunkSize & 1) == 1 && fs.Position < fs.Length)
+                fs.Position++;
+        }
+
+        if (pcmBytes is null || sampleRate <= 0 || channels <= 0)
+            return null;
+
+        int bytesPerFrame = channels * 2;
+        int frames = pcmBytes.Length / bytesPerFrame;
+        var left = new float[frames];
+        var right = new float[frames];
+        const float inv32768 = 1f / 32768f;
+
+        if (channels == 2)
+        {
+            for (int i = 0; i < frames; i++)
+            {
+                int off = i * 4;
+                left[i]  = BitConverter.ToInt16(pcmBytes, off) * inv32768;
+                right[i] = BitConverter.ToInt16(pcmBytes, off + 2) * inv32768;
+            }
+        }
+        else
+        {
+            for (int i = 0; i < frames; i++)
+            {
+                float s = BitConverter.ToInt16(pcmBytes, i * 2) * inv32768;
+                left[i] = s;
+                right[i] = s;
+            }
+        }
+
+        return new StereoAudioSample(Path.GetFileNameWithoutExtension(path), sampleRate, left, right);
+    }
+}

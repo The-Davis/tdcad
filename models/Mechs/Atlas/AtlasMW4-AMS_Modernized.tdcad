@@ -1,0 +1,75 @@
+﻿# ============================================================================
+# AS7-D ATLAS ASSAULT BATTLEMECH — MODERNIZED ANTI-MISSILE SYSTEM (AMS)
+# Dark Charcoal-Steel CIWS Defense Pod | 5-Barrel Interceptor Battery + Radar
+# ============================================================================
+UNIT meters
+
+MAT am_dark COLOR #F5F7FC ROUGH 0.36 METAL 0.78 TEXTURE "textures/atlas_ams_dark_steel.png"
+MAT am_slate COLOR #EBF0FA ROUGH 0.4 METAL 0.72 TEXTURE "textures/atlas_armor_slate.png"
+MAT am_gear COLOR #F0F0F5 ROUGH 0.34 METAL 0.86 TEXTURE "textures/atlas_mech_gear_steel.png"
+MAT am_louver COLOR #F0F2FA ROUGH 0.42 METAL 0.74 TEXTURE "textures/atlas_shin_louver.png"
+MAT am_steel COLOR #575C66 ROUGH 0.28 METAL 0.88
+MAT am_iron COLOR #24262B ROUGH 0.48 METAL 0.82
+MAT am_bore COLOR #0D0D0F ROUGH 0.88 METAL 0.2
+MAT am_chrome COLOR #D6DEEB ROUGH 0.12 METAL 0.96
+MAT am_bronze COLOR #AD7A42 ROUGH 0.26 METAL 0.88
+MAT am_cyan COLOR #2EE0FF ROUGH 0.12 METAL 0.1 EMISSIVE 2.2
+MAT am_amber COLOR #FF9E1F ROUGH 0.14 METAL 0.1 EMISSIVE 1.8
+LAYER atlas_ams_hull
+LAYER atlas_ams_barrels
+LAYER atlas_ams_radar
+BEGIN SUBMODEL atlas_ams_radar
+  CYL am_gear POS 0 0.06 0 RAD 0.26 LEN 0.14 SEG 18 LAYER atlas_ams_radar
+  CYL am_bronze POS 0 0.15 0 RAD 0.22 LEN 0.06 SEG 18 LAYER atlas_ams_radar
+  BOX am_iron POS 0 0.3 -0.02 SIZE 0.38 0.26 0.34 LAYER atlas_ams_radar
+  BOX am_slate POS 0 0.36 0.14 SIZE 0.42 0.26 0.08 ROT -18 0 0 LAYER atlas_ams_radar
+  CYL am_steel POS 0.1 0.34 0.18 RAD 0.075 LEN 0.08 SEG 14 ROT 72 0 0 LAYER atlas_ams_radar
+  CYL am_cyan POS 0.1 0.35 0.22 RAD 0.052 LEN 0.04 SEG 14 ROT 72 0 0 LAYER atlas_ams_radar
+  CYL am_amber POS -0.12 0.38 0.18 RAD 0.036 LEN 0.04 SEG 10 ROT 72 0 0 LAYER atlas_ams_radar
+  CYL am_chrome POS -0.14 0.58 -0.1 RAD 0.012 LEN 0.36 SEG 8 ROT -12 0 8 LAYER atlas_ams_radar
+END SUBMODEL
+REF #atlas_ams_radar POS 0.06 0.78 -0.08 LAYER atlas_ams_radar
+BOX am_dark POS 0.06 0 -0.14 SIZE 0.76 1.5 1.18 LAYER atlas_ams_hull
+BOX am_slate POS 0.06 0.74 -0.16 SIZE 0.68 0.14 1.06 LAYER atlas_ams_hull
+BOX am_iron POS 0.06 -0.76 -0.14 SIZE 0.68 0.14 1.04 LAYER atlas_ams_hull
+BOX am_dark POS 0.06 0 -0.76 SIZE 0.66 1.32 0.16 LAYER atlas_ams_hull
+BOX am_steel POS -0.34 0 -0.1 SIZE 0.14 1.24 0.86 LAYER atlas_ams_hull
+CYL am_gear POS 0.45 -0.22 -0.2 RAD 0.34 LEN 0.12 ROT 0 0 90 LAYER atlas_ams_hull
+CYL am_bronze POS 0.5 -0.22 -0.2 RAD 0.22 LEN 0.08 SEG 18 ROT 0 0 90 LAYER atlas_ams_hull
+CYL am_chrome POS 0.54 -0.22 -0.2 RAD 0.07 LEN 0.06 SEG 6 ROT 0 0 90 LAYER atlas_ams_hull
+BOX am_louver POS 0.46 0.4 -0.2 SIZE 0.06 0.48 0.74 LAYER atlas_ams_hull
+BOX am_iron POS 0.06 0.02 0.48 SIZE 0.54 1.42 0.18 LAYER atlas_ams_barrels
+CYL am_chrome POS -0.16 0.54 0.76 RAD 0.024 LEN 0.54 SEG 10 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_chrome POS -0.16 -0.5 0.76 RAD 0.024 LEN 0.54 SEG 10 ROT 90 0 0 LAYER atlas_ams_barrels
+BOX am_steel POS -0.16 0.02 0.94 SIZE 0.07 1.32 0.07 LAYER atlas_ams_barrels
+CYL am_chrome POS 0.28 0.54 0.76 RAD 0.024 LEN 0.54 SEG 10 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_chrome POS 0.28 -0.5 0.76 RAD 0.024 LEN 0.54 SEG 10 ROT 90 0 0 LAYER atlas_ams_barrels
+BOX am_steel POS 0.28 0.02 0.94 SIZE 0.07 1.32 0.07 LAYER atlas_ams_barrels
+CYL am_steel POS 0.06 0.54 0.72 RAD 0.095 LEN 0.42 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_iron POS 0.06 0.54 0.96 RAD 0.074 LEN 0.44 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bronze POS 0.06 0.54 0.86 RAD 0.104 LEN 0.05 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_gear POS 0.06 0.54 1.18 RAD 0.092 LEN 0.12 SEG 14 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bore POS 0.06 0.54 1.23 RAD 0.062 LEN 0.05 SEG 12 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_steel POS 0.06 0.28 0.72 RAD 0.095 LEN 0.42 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_iron POS 0.06 0.28 0.96 RAD 0.074 LEN 0.44 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bronze POS 0.06 0.28 0.86 RAD 0.104 LEN 0.05 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_gear POS 0.06 0.28 1.18 RAD 0.092 LEN 0.12 SEG 14 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bore POS 0.06 0.28 1.23 RAD 0.062 LEN 0.05 SEG 12 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_steel POS 0.06 0.02 0.72 RAD 0.095 LEN 0.42 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_iron POS 0.06 0.02 0.96 RAD 0.074 LEN 0.44 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bronze POS 0.06 0.02 0.86 RAD 0.104 LEN 0.05 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_gear POS 0.06 0.02 1.18 RAD 0.092 LEN 0.12 SEG 14 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bore POS 0.06 0.02 1.23 RAD 0.062 LEN 0.05 SEG 12 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_steel POS 0.06 -0.24 0.72 RAD 0.095 LEN 0.42 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_iron POS 0.06 -0.24 0.96 RAD 0.074 LEN 0.44 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bronze POS 0.06 -0.24 0.86 RAD 0.104 LEN 0.05 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_gear POS 0.06 -0.24 1.18 RAD 0.092 LEN 0.12 SEG 14 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bore POS 0.06 -0.24 1.23 RAD 0.062 LEN 0.05 SEG 12 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_steel POS 0.06 -0.5 0.72 RAD 0.095 LEN 0.42 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_iron POS 0.06 -0.5 0.96 RAD 0.074 LEN 0.44 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bronze POS 0.06 -0.5 0.86 RAD 0.104 LEN 0.05 SEG 16 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_gear POS 0.06 -0.5 1.18 RAD 0.092 LEN 0.12 SEG 14 ROT 90 0 0 LAYER atlas_ams_barrels
+CYL am_bore POS 0.06 -0.5 1.23 RAD 0.062 LEN 0.05 SEG 12 ROT 90 0 0 LAYER atlas_ams_barrels
+PT ams_mount_origin 0 0 0 LAYER atlas_ams_hull
+PT ams_radar_pivot 0.06 0.78 -0.08 LAYER atlas_ams_radar
+PT ams_battery_muzzle 0.06 0.02 1.26 LAYER atlas_ams_barrels
