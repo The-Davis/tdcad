@@ -5393,6 +5393,448 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates 3 concept-art metallic PBR textures specifically for the AS7-D Atlas upper leg &amp; hip
+    /// ball-and-socket assemblies (<c>atlas_thigh_xpanel.png</c>, <c>atlas_thigh_armor.png</c>,
+    /// <c>atlas_hip_socket.png</c>), while ensuring the shared Atlas base metallic textures exist.
+    /// </summary>
+    public static int GenerateAtlasUpperLegTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+
+        GenerateAtlasThighXPanelPng(Path.Combine(texturesDir, "atlas_thigh_xpanel.png"), 512, 512);
+        GenerateAtlasThighArmorPng(Path.Combine(texturesDir, "atlas_thigh_armor.png"), 512, 512);
+        GenerateAtlasHipSocketPng(Path.Combine(texturesDir, "atlas_hip_socket.png"), 512, 512);
+        return 3;
+    }
+
+    private static void GenerateAtlasThighXPanelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1);
+                double wear    = Fbm2(x / 30.0, y / 30.0, 1409);
+                double grime   = Fbm2(x / 18.0, y / 52.0, 1423);
+                double scratch = Fbm2(x / 7.0,  y / 44.0, 1439);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 0.9;
+
+                bool outerFrame = x < 42 || x >= w - 42 || y < 42 || y >= h - 42;
+                bool innerSeam  = !outerFrame && (x < 48 || x >= w - 48 || y < 48 || y >= h - 48);
+
+                double r, g, b;
+                if (outerFrame)
+                {
+                    // Weathered desert-khaki chamfered armor border frame
+                    r = 166 + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                    g = 150 + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                    b = 122 + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                    // Outer dark chamfer lip & inner bright edge wear
+                    if (x < 4 || x >= w - 4 || y < 4 || y >= h - 4)
+                    {
+                        r *= 0.42; g *= 0.42; b *= 0.44;
+                    }
+                    else if ((x >= 38 && x < 42) || (x >= w - 42 && x < w - 38) || (y >= 38 && y < 42) || (y >= h - 42 && y < h - 38))
+                    {
+                        r = 198 + brush; g = 194 + brush; b = 186 + brush; // Chipped steel bevel
+                    }
+                    else
+                    {
+                        // Heavy recessed hex bolts around khaki border
+                        int bx = x % 64;
+                        int by = y % 64;
+                        bool boltRowH = (y >= 16 && y <= 24 || y >= h - 24 && y <= h - 16) && bx >= 28 && bx <= 36;
+                        bool boltRowV = (x >= 16 && x <= 24 || x >= w - 24 && x <= w - 16) && by >= 28 && by <= 36;
+                        if (boltRowH || boltRowV)
+                        {
+                            r = 178; g = 174; b = 168;
+                        }
+                    }
+                }
+                else if (innerSeam)
+                {
+                    // Deep dark recessed channel bordering the slate X-panel
+                    r = 26 + brush * 0.4; g = 29 + brush * 0.4; b = 34 + brush * 0.4;
+                }
+                else
+                {
+                    // Concept-art iconic dark blue-slate steel X-braced thigh shield face
+                    r = 88 + (wear - 0.5) * 26.0 + (grime - 0.5) * 18.0 + brush;
+                    g = 96 + (wear - 0.5) * 26.0 + (grime - 0.5) * 18.0 + brush;
+                    b = 104 + (wear - 0.5) * 24.0 + (grime - 0.5) * 16.0 + brush;
+
+                    // Mud & oil vertical run-down weathering near lower edge
+                    double mud = System.Math.Max(0.0, (v - 0.62) / 0.38) * (0.45 + 0.55 * grime);
+                    r = r * (1.0 - mud * 0.36) + 84.0 * mud * 0.36;
+                    g = g * (1.0 - mud * 0.38) + 66.0 * mud * 0.38;
+                    b = b * (1.0 - mud * 0.42) + 46.0 * mud * 0.42;
+
+                    // Stamped dark forged-steel diagonal X-brace channels with bright metallic bevel edges
+                    double du = (u - 0.5) * 2.0;
+                    double dv = (v - 0.5) * 2.0;
+                    double d1 = System.Math.Abs(du - dv);
+                    double d2 = System.Math.Abs(du + dv);
+                    double minDiag = System.Math.Min(d1, d2);
+
+                    if (minDiag < 0.085)
+                    {
+                        // Deep recessed/stamped X bar face
+                        r = 46 + (wear - 0.5) * 18.0 + brush;
+                        g = 50 + (wear - 0.5) * 18.0 + brush;
+                        b = 56 + (wear - 0.5) * 18.0 + brush;
+                    }
+                    else if (minDiag < 0.115)
+                    {
+                        // Bright scraped metallic edge highlight along X-rib bevel
+                        r = 156 + brush; g = 158 + brush; b = 160 + brush;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 28; g += 28; b += 26;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasThighArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 32.0, y / 32.0, 1451);
+                double grime   = Fbm2(x / 18.0, y / 60.0, 1471);
+                double scratch = Fbm2(x / 6.0,  y / 42.0, 1483);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Vertical weathering gradient: weathered desert-khaki steel upper -> bronze-umber lower
+                double mudBlend = System.Math.Clamp((v - 0.42) / 0.58, 0.0, 1.0);
+                double baseR = 166 * (1.0 - mudBlend * 0.36) + 106 * (mudBlend * 0.36);
+                double baseG = 150 * (1.0 - mudBlend * 0.38) +  86 * (mudBlend * 0.38);
+                double baseB = 122 * (1.0 - mudBlend * 0.44) +  64 * (mudBlend * 0.44);
+
+                double r = baseR + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                double g = baseG + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                double b = baseB + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                // Armored sub-panel seams (2x2 heavy ballistic plates + upper inspection strip)
+                bool seamV = (x >= 254 && x <= 258) || x < 4 || x >= w - 4;
+                bool seamH = (y >= 168 && y <= 172) || (y >= 344 && y <= 348) || y < 4 || y >= h - 4;
+                bool bevel = x == 259 || x == 4 || y == 173 || y == 349 || y == 4;
+
+                if (seamV || seamH)
+                {
+                    r *= 0.36; g *= 0.36; b *= 0.38;
+                }
+                else if (bevel)
+                {
+                    r += 24; g += 22; b += 20;
+                }
+                else
+                {
+                    // Perimeter hex rivets along panel borders
+                    int lx = x % 256;
+                    int ly = y % 172;
+                    bool rivet = ((lx >= 12 && lx <= 16 || lx >= 240 && lx <= 244) && (ly % 32) is >= 14 and <= 18)
+                              || ((ly >= 12 && ly <= 16 || ly >= 156 && ly <= 160) && (lx % 32) is >= 14 and <= 18);
+                    if (rivet)
+                    {
+                        r = 178; g = 172; b = 164;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 32; g += 30; b += 26;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasHipSocketPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = (w - 1) * 0.5;
+        double cy = (h - 1) * 0.5;
+        double maxR = w * 0.49;
+
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double wear = Fbm2(x / 22.0, y / 22.0, 1493);
+                double brush = ((Hash2(x, y) % 9) - 4) * 0.9;
+
+                // Heavy forged gunmetal ball-socket retaining collar
+                double r = 68 + (wear - 0.5) * 20.0 + brush;
+                double g = 72 + (wear - 0.5) * 20.0 + brush;
+                double b = 78 + (wear - 0.5) * 20.0 + brush;
+
+                if (rad > 0.86)
+                {
+                    // Outer dark slate-steel mounting flange
+                    r = 92 + (wear - 0.5) * 20.0; g = 96 + (wear - 0.5) * 20.0; b = 104 + (wear - 0.5) * 18.0;
+                }
+                else if (rad is > 0.80 and <= 0.86 || rad is > 0.58 and <= 0.63 || rad is > 0.34 and <= 0.38)
+                {
+                    // Deep machined hydraulic seal / grease grooves
+                    r = 24; g = 26; b = 30;
+                }
+                else if (rad is > 0.44 and <= 0.58)
+                {
+                    // Heavy forged bronze spherical bearing seat
+                    r = 162 + brush; g = 118 + brush * 0.8; b = 70 + brush * 0.6;
+                }
+                else if (rad <= 0.34)
+                {
+                    // Polished hardened chrome-steel socket ball crown
+                    double spec = System.Math.Max(0.0, 1.0 - rad / 0.34) * 44.0;
+                    r = 132 + spec + brush; g = 138 + spec + brush; b = 146 + spec + brush;
+                }
+
+                // 16 radial flange bolts + 8 machined oil channels
+                double boltPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 16.0;
+                double boltDist = System.Math.Abs(boltPhase - System.Math.Round(boltPhase));
+                if (rad > 0.70 && rad < 0.79 && boltDist < 0.16)
+                {
+                    r = 194; g = 194; b = 196;
+                }
+                else if (rad > 0.38 && rad < 0.44 && boltDist < 0.08)
+                {
+                    r *= 0.42; g *= 0.42; b *= 0.45;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 3 concept-art metallic PBR textures specifically for the AS7-D Atlas widened pelvis,
+    /// lowered codpiece/buttock keel, and waist-twist turntable (<c>atlas_hip_armor.png</c>,
+    /// <c>atlas_pelvis_codpiece.png</c>, <c>atlas_waist_turntable.png</c>), while ensuring the shared
+    /// Atlas base metallic textures exist.
+    /// </summary>
+    public static int GenerateAtlasHipsTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_shin_louver.png")))
+            GenerateAtlasLowerLegTextures(texturesDir);
+
+        GenerateAtlasHipArmorPng(Path.Combine(texturesDir, "atlas_hip_armor.png"), 512, 512);
+        GenerateAtlasPelvisCodpiecePng(Path.Combine(texturesDir, "atlas_pelvis_codpiece.png"), 512, 512);
+        GenerateAtlasWaistTurntablePng(Path.Combine(texturesDir, "atlas_waist_turntable.png"), 512, 512);
+        return 3;
+    }
+
+    private static void GenerateAtlasHipArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 30.0, y / 30.0, 1511);
+                double grime   = Fbm2(x / 18.0, y / 56.0, 1523);
+                double scratch = Fbm2(x / 7.0,  y / 44.0, 1531);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 0.9;
+
+                // Weathered desert-khaki upper pelvis grading gently into warm bronze-umber lower edge
+                double mud = System.Math.Clamp((v - 0.50) / 0.50, 0.0, 1.0);
+                double baseR = 168 * (1.0 - mud * 0.34) + 108 * (mud * 0.34);
+                double baseG = 152 * (1.0 - mud * 0.36) +  88 * (mud * 0.36);
+                double baseB = 124 * (1.0 - mud * 0.42) +  66 * (mud * 0.42);
+
+                double r = baseR + (wear - 0.5) * 32.0 + (grime - 0.5) * 20.0 + brush;
+                double g = baseG + (wear - 0.5) * 28.0 + (grime - 0.5) * 18.0 + brush;
+                double b = baseB + (wear - 0.5) * 22.0 + (grime - 0.5) * 14.0 + brush;
+
+                // Heavy ballistic sub-panel seams + top slate trim band
+                bool topBand = y >= 10 && y <= 38;
+                bool seamH = (y >= 176 && y <= 180) || (y >= 348 && y <= 352) || y < 5 || y >= h - 5;
+                bool seamV = (x >= 254 && x <= 258) || x < 5 || x >= w - 5;
+                bool bevel = y == 181 || y == 353 || x == 259 || y == 5 || x == 5;
+
+                if (seamH || seamV)
+                {
+                    r *= 0.36; g *= 0.36; b *= 0.38;
+                }
+                else if (topBand)
+                {
+                    // Dark blue-slate reinforced upper tasset edge strip
+                    r = 80 + (wear - 0.5) * 22.0 + brush;
+                    g = 86 + (wear - 0.5) * 22.0 + brush;
+                    b = 96 + (wear - 0.5) * 20.0 + brush;
+                }
+                else if (bevel)
+                {
+                    r += 24; g += 22; b += 18;
+                }
+                else
+                {
+                    int lx = x % 256;
+                    int ly = y % 174;
+                    bool rivet = ((lx >= 14 && lx <= 18 || lx >= 238 && lx <= 242) && (ly % 32) is >= 14 and <= 18)
+                              || ((ly >= 14 && ly <= 18 || ly >= 156 && ly <= 160) && (lx % 32) is >= 14 and <= 18);
+                    if (rivet)
+                    {
+                        r = 180; g = 174; b = 166;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 32; g += 30; b += 26;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasPelvisCodpiecePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1);
+                double wear    = Fbm2(x / 26.0, y / 26.0, 1543);
+                double grime   = Fbm2(x / 16.0, y / 52.0, 1553);
+                double scratch = Fbm2(x / 6.0,  y / 40.0, 1567);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Vertical weathering gradient: khaki upper codpiece -> mud-scuffed bronze-umber keel
+                double mud = System.Math.Clamp((v - 0.34) / 0.66, 0.0, 1.0);
+                double r = (162 * (1.0 - mud * 0.44) + 96 * (mud * 0.44)) + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                double g = (146 * (1.0 - mud * 0.46) + 78 * (mud * 0.46)) + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                double b = (118 * (1.0 - mud * 0.52) + 56 * (mud * 0.52)) + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                // Vertical dark-slate center reinforcement channel + flanged borders
+                bool sideFrame = x < 34 || x >= w - 34;
+                bool centerChannel = System.Math.Abs(u - 0.5) < 0.085;
+                bool centerSeam = System.Math.Abs(u - 0.5) >= 0.085 && System.Math.Abs(u - 0.5) < 0.102;
+                bool horizSeam = (y >= 124 && y <= 128) || (y >= 260 && y <= 264) || (y >= 392 && y <= 396);
+                bool edgeChip = (x >= 34 && x <= 38) || (x >= w - 38 && x <= w - 34) || y == 129 || y == 265 || y == 397;
+
+                if (centerSeam || horizSeam)
+                {
+                    r *= 0.34; g *= 0.34; b *= 0.36;
+                }
+                else if (sideFrame || centerChannel)
+                {
+                    r = 72 + (wear - 0.5) * 22.0 + brush;
+                    g = 78 + (wear - 0.5) * 22.0 + brush;
+                    b = 86 + (wear - 0.5) * 20.0 + brush;
+                }
+                else if (edgeChip)
+                {
+                    r = 194 + brush; g = 190 + brush; b = 184 + brush;
+                }
+                else
+                {
+                    bool rivet = ((x >= 50 && x <= 56) || (x >= w - 56 && x <= w - 50)) && (y % 48) is >= 20 and <= 26;
+                    if (rivet)
+                    {
+                        r = 178; g = 172; b = 164;
+                    }
+                    else if (scratch > 0.77)
+                    {
+                        r += 32; g += 30; b += 26;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasWaistTurntablePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = (w - 1) * 0.5;
+        double cy = (h - 1) * 0.5;
+        double maxR = w * 0.49;
+
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double wear = Fbm2(x / 22.0, y / 22.0, 1579);
+                double brush = ((Hash2(x, y) % 9) - 4) * 0.9;
+
+                double r = 64 + (wear - 0.5) * 20.0 + brush;
+                double g = 68 + (wear - 0.5) * 20.0 + brush;
+                double b = 74 + (wear - 0.5) * 20.0 + brush;
+
+                // Outer slewing ring gear teeth (32 teeth!)
+                double toothPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 32.0;
+                double toothFrac = System.Math.Abs(toothPhase - System.Math.Round(toothPhase));
+                if (rad > 0.84)
+                {
+                    bool tooth = toothFrac < 0.24;
+                    r = tooth ? 116 + brush : 32;
+                    g = tooth ? 120 + brush : 34;
+                    b = tooth ? 126 + brush : 38;
+                }
+                else if (rad is > 0.78 and <= 0.84 || rad is > 0.54 and <= 0.58 || rad is > 0.28 and <= 0.32)
+                {
+                    r = 26; g = 28; b = 32;
+                }
+                else if (rad is > 0.58 and <= 0.70)
+                {
+                    // Heavy forged bronze slewing thrust race
+                    r = 160 + brush; g = 116 + brush * 0.8; b = 68 + brush * 0.6;
+                }
+                else if (rad <= 0.28)
+                {
+                    // Central forged steel reactor/gyro torque shaft boss
+                    r = 128 + brush; g = 132 + brush; b = 138 + brush;
+                }
+
+                // 16 perimeter chrome mounting bolts
+                double boltPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 16.0;
+                double boltDist = System.Math.Abs(boltPhase - System.Math.Round(boltPhase));
+                if (rad > 0.71 && rad < 0.78 && boltDist < 0.16)
+                {
+                    r = 194; g = 194; b = 196;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static readonly object PngWriteLock = new();
 
     /// <summary>

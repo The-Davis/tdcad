@@ -32,11 +32,11 @@ public static class AtlasLowerLegBuilder
 {
     public const string LowerLegFileName = "AtlasMW4-LowerLeg_Modernized.tdcad";
 
-    // Exact upright standing alignment constants relative to ankle pitch pivot (0, 0, 0):
-    //   Left Leg root mount in AtlasMW4.tdcad:  POS  1.6811 -12.5925 -2.3935 (ROT 0 0 0)
-    //   Right Leg root mount in AtlasMW4.tdcad: POS -1.6939 -12.5925 -2.3935 (ROT 0 0 0)
-    public static readonly Vec3 LeftLegMountInAtlas  = new( 1.6811, -12.5925, -2.3935);
-    public static readonly Vec3 RightLegMountInAtlas = new(-1.6939, -12.5925, -2.3935);
+    // Exact upright standing alignment constants relative to ankle pitch pivot (0, 0, 0) in wide BattleMech stance:
+    //   Left Leg root mount in AtlasMW4.tdcad:  POS  2.5311 -12.5925 -2.3935 (ROT 0 0 0)
+    //   Right Leg root mount in AtlasMW4.tdcad: POS -2.5439 -12.5925 -2.3935 (ROT 0 0 0)
+    public static readonly Vec3 LeftLegMountInAtlas  = AtlasUpperLegBuilder.LeftLowerLegWideMountInAtlas;
+    public static readonly Vec3 RightLegMountInAtlas = AtlasUpperLegBuilder.RightLowerLegWideMountInAtlas;
     public static readonly Vec3 KneePivotLocal       = new(0.0, 3.35, 0.02);
 
     public static AtlasLowerLegBuildReport BuildStandaloneLowerLeg(string atlasModelDir, bool updateRootAtlas = true)

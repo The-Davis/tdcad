@@ -386,6 +386,29 @@ switch (command)
         return 0;
     }
 
+    case "atlas-upperlegs":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasUpperLegBuilder.BuildBothUpperLegs(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper Legs (Ball-and-Socket Hip + Wide Stance) ->");
+        Console.WriteLine($"  Left Upper Leg:     {Path.GetFileName(rep.LeftUpperLegPath)} ({rep.LeftTotalElements:N0} elements)");
+        Console.WriteLine($"  Right Upper Leg:    {Path.GetFileName(rep.RightUpperLegPath)} ({rep.RightTotalElements:N0} elements)");
+        Console.WriteLine($"  Hip Ball-Socket:    {rep.HipJointElements} elements | Wide Stance Spacing: {rep.WideStanceHalfSpacingMeters * 2.0:0.000} m");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-hips":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasHipsBuilder.BuildStandaloneHips(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Widened Hips, Waist & Lowered Keel -> {Path.GetFileName(rep.HipsPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Waist Turntable: {rep.WaistTurntableElements} els)");
+        Console.WriteLine($"  Dimensions:         Width {rep.PelvisWidthMeters:0.00} m | Vertical Keel Depth {rep.LoweredKeelDepthMeters:0.00} m");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
