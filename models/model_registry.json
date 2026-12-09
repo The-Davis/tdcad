@@ -116,6 +116,31 @@
         "Piranha_WingGear_Extended.tdcad",
         "Piranha_Pilot.tdcad"
       ]
+    },
+    {
+      "id": "partisan_aa_vehicle",
+      "displayName": "Partisan AA Vehicle (MWDA)",
+      "role": "Wheeled Anti-Aircraft Vehicle",
+      "relativeModelPath": "Partisan AA Vehicle/Partisan.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 9.075,
+      "hullLengthMeters": 9.075,
+      "rawLduLength": 484,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 5.25,
+        "heightY": 5.152,
+        "lengthZ": 9.075
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "6x6 heavy wheeled anti-aircraft vehicle with twin urban-camo quad-autocannon pods, independent 2-axis phased-array radar turret, and sculpted 6x6 chassis with 3D chevron-lugged tires. Authored at 1:1 real-world meters (0.01875 m/LDU; 1.0000x relative to F-16 Piranha). Measures 9.08 m overall length, 5.25 m hull width, 5.15 m height.",
+      "submodels": [
+        "PartisanMWDAChassis_Modernized.tdcad",
+        "PartisanMWDATurret_Modernized.tdcad",
+        "PartisanLGun_Modernized.tdcad",
+        "PartisanRGun_Modernized.tdcad"
+      ]
     }
   ]
 }

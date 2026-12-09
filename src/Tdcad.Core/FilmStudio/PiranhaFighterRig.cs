@@ -166,6 +166,7 @@ public sealed class PiranhaFighterRig
             });
         }
         Assets.Assets[assetId] = SceneBuilder.Build(subDoc);
+        ResolveMaterialTexturesAbsolute(Assets.Assets[assetId], Path.GetDirectoryName(sourceDoc.FilePath) ?? "");
     }
 
     private static BuiltScene BuildFilteredRootScene(TdcadDocument sourceDoc, Func<RefElement, bool> keepRef)
@@ -179,14 +180,28 @@ public sealed class PiranhaFighterRig
             if (line.Element is RefElement r && !keepRef(r)) continue;
             filtered.Lines.Add(line);
         }
-        return SceneBuilder.Build(filtered);
+        var built = SceneBuilder.Build(filtered);
+        ResolveMaterialTexturesAbsolute(built, Path.GetDirectoryName(sourceDoc.FilePath) ?? "");
+        return built;
     }
 
     private void LoadSimpleAsset(string dir, string fileName, string assetId)
     {
         string path = Path.Combine(dir, fileName);
         var doc = TdcadParser.Parse(File.ReadAllText(path), path);
-        Assets.Assets[assetId] = SceneBuilder.Build(doc);
+        var built = SceneBuilder.Build(doc);
+        ResolveMaterialTexturesAbsolute(built, dir);
+        Assets.Assets[assetId] = built;
+    }
+
+    private static void ResolveMaterialTexturesAbsolute(BuiltScene scene, string baseDir)
+    {
+        if (string.IsNullOrWhiteSpace(baseDir)) return;
+        foreach (var mat in scene.Materials.Values)
+        {
+            if (!string.IsNullOrWhiteSpace(mat.TexturePath) && !Path.IsPathRooted(mat.TexturePath))
+                mat.TexturePath = Path.GetFullPath(Path.Combine(baseDir, mat.TexturePath));
+        }
     }
 
     public static Mat4 BuildFighterWorldMatrix(PiranhaRigPose pose) =>

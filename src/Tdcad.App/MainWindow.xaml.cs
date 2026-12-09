@@ -133,11 +133,16 @@ public partial class MainWindow : Window
                 int fps = (movieIdx + 6 < cmdArgs.Length && int.TryParse(cmdArgs[movieIdx + 6], CultureInfo.InvariantCulture, out int fv)) ? fv : 30;
                 string? keyframeDir = (movieIdx + 7 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 7]) && cmdArgs[movieIdx + 7] != "-") ? cmdArgs[movieIdx + 7] : null;
                 string scenarioId = (movieIdx + 8 < cmdArgs.Length && !string.IsNullOrWhiteSpace(cmdArgs[movieIdx + 8])) ? cmdArgs[movieIdx + 8] : "avenger_showcase";
+                int? bitrateBps = (movieIdx + 9 < cmdArgs.Length && double.TryParse(cmdArgs[movieIdx + 9], CultureInfo.InvariantCulture, out double mbps) && mbps > 0.2)
+                    ? (int)System.Math.Round(mbps * 1_000_000.0)
+                    : null;
 
-                string modelDir = scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
-                    ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(FindWorkspaceRoot())
-                    : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
-                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId);
+                string modelDir = scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
+                    ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(FindWorkspaceRoot())
+                    : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
+                        ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(FindWorkspaceRoot())
+                        : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
+                var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId, bitrateBps);
                 var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
                 studio.ShowDialog();
                 Dispatcher.BeginInvoke(Close);
@@ -152,6 +157,19 @@ public partial class MainWindow : Window
                 double yaw = (snapIdx + 3 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 3], CultureInfo.InvariantCulture, out double yv)) ? yv : 42.0;
                 double pitch = (snapIdx + 4 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 4], CultureInfo.InvariantCulture, out double pv)) ? pv : 22.0;
                 double distScale = (snapIdx + 5 < cmdArgs.Length && double.TryParse(cmdArgs[snapIdx + 5], CultureInfo.InvariantCulture, out double dv)) ? dv : 0.92;
+                CoolRenderStyle snapStyle = CoolRenderStyle.SpaceStudio;
+                if (snapIdx + 6 < cmdArgs.Length)
+                {
+                    string styleArg = cmdArgs[snapIdx + 6].Trim().ToLowerInvariant();
+                    snapStyle = styleArg switch
+                    {
+                        "ground" or "groundoutdoor" or "outdoor" => CoolRenderStyle.GroundOutdoor,
+                        "hangar" or "hangarbay" => CoolRenderStyle.HangarBay,
+                        "blueprint" => CoolRenderStyle.Blueprint,
+                        "clay" or "claymodel" => CoolRenderStyle.ClayModel,
+                        _ => CoolRenderStyle.SpaceStudio
+                    };
+                }
 
                 _showReferenceOverlay = false;
                 ScaleOverlayCheck.IsChecked = false;
@@ -160,14 +178,14 @@ public partial class MainWindow : Window
                 VpBotRight.Camera.YawDeg = yaw;
                 VpBotRight.Camera.PitchDeg = pitch;
                 VpBotRight.Camera.Distance *= distScale;
-                VpBotRight.Camera.CoolStyle = CoolRenderStyle.SpaceStudio;
+                VpBotRight.Camera.CoolStyle = snapStyle;
 
                 var timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(550) };
                 timer.Tick += (_, _) =>
                 {
                     timer.Stop();
                     VpBotRight.QueueSnapshotPng(
-                        outPng, 1280, 800, CoolRenderStyle.SpaceStudio, false,
+                        outPng, 1280, 800, snapStyle, false,
                         _ => Dispatcher.BeginInvoke(Close));
                 };
                 timer.Start();

@@ -46,7 +46,14 @@ public class ModelRegistryTests
         Assert.Equal(1.0, piranha.RealMetersPerCadUnit, 3);
         Assert.InRange(reg.GetRelativeScaleFactor("f16_piranha", "avenger_battlecruiser"), 0.195, 0.210);
 
-        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed" })
+        var partisan = reg.GetById("partisan_aa_vehicle");
+        Assert.NotNull(partisan);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, partisan!.ScaleClass);
+        Assert.InRange(partisan.CanonicalLengthMeters, 9.0, 9.15);
+        Assert.Equal(1.0, partisan.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("partisan_aa_vehicle", "f16_piranha"), 3);
+
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
             Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");

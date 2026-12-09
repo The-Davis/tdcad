@@ -94,6 +94,30 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.SonicFlybyWhoosh:
                     AddSonicFlybyWhoosh(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.HeadlightRelayClick:
+                    AddHeadlightRelayClick(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.DieselEngineRevSurge:
+                    AddDieselEngineRevSurge(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.TireCornerChirp:
+                    AddTireCornerChirp(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.TireScreechBrakeHalt:
+                    AddTireScreechBrakeHalt(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.RadarTrackPing:
+                    AddRadarTrackPing(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.TurretHydraulicSlew:
+                    AddTurretHydraulicSlew(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.QuadAutocannonRound:
+                    AddQuadAutocannonRound(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.PiranhaAerialHit:
+                    AddPiranhaAerialHit(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -174,9 +198,50 @@ public static class FilmAudioSynthesizer
             float activeMsl = a.ActiveMissilesCount + (b.ActiveMissilesCount - a.ActiveMissilesCount) * frac;
             bool isJet = a.IsAtmosphericJet || b.IsAtmosphericJet;
             float ab = a.Afterburner01 + (b.Afterburner01 - a.Afterburner01) * frac;
+            bool isGroundVeh = a.IsArmoredGroundVehicle || b.IsArmoredGroundVehicle;
+            float rpm = a.VehicleRpm01 + (b.VehicleRpm01 - a.VehicleRpm01) * frac;
+            float speed = a.VehicleSpeed01 + (b.VehicleSpeed01 - a.VehicleSpeed01) * frac;
+            float skid = a.TireSkid01 + (b.TireSkid01 - a.TireSkid01) * frac;
 
             float engSample;
-            if (isJet)
+            if (isGroundVeh)
+            {
+                // Deep Armored V12 Turbo-Diesel Carrier Engine Roar + Turbo Whine + Gravel/Asphalt Tire Rumble!
+                // Fundamental firing pulse rises from guttural 27 Hz idle -> ferocious 82 Hz full-load roar
+                double baseHz = 27.0 + rpm * 55.0 + throttle * 10.0;
+                double turboHz = 860.0 + rpm * 1550.0 + throttle * 320.0;
+                phaseBass    += 2.0 * System.Math.PI * baseHz / SampleRate;
+                phaseMid     += 2.0 * System.Math.PI * (baseHz * 1.50) / SampleRate; // throaty V12 odd-order growl!
+                phasePulse   += 2.0 * System.Math.PI * (baseHz * 2.01) / SampleRate;
+                phaseTurbine += 2.0 * System.Math.PI * turboHz / SampleRate;
+
+                // Dual-bank cylinder firing wave shaped through warm exhaust manifold saturation
+                float cylRaw =
+                    (float)System.Math.Sin(phaseBass) * 0.85f +
+                    (float)System.Math.Sin(phaseMid) * 0.58f +
+                    (float)System.Math.Sin(phasePulse) * 0.44f +
+                    (float)System.Math.Sin(phaseBass * 3.0) * 0.26f;
+                float dieselGrowl = MathF.Tanh(cylRaw * (1.35f + throttle * 1.45f));
+
+                // Low-passed diesel exhaust chuff & road/gravel tire rumble
+                float white = (float)(rng.NextDouble() * 2.0 - 1.0);
+                float exhaustCut = 0.022f + rpm * 0.068f + throttle * 0.055f;
+                lpNoise += exhaustCut * (white - lpNoise);
+                bpNoise += 0.16f * ((white - lpNoise) - bpNoise);
+
+                // Heavy turbocharger whine rises smoothly when accelerating
+                float turboWhine = (float)System.Math.Sin(phaseTurbine) * (0.015f + rpm * throttle * 0.095f);
+
+                // Gravel & road debris rumble under the 6 heavy chevron tires
+                float gravelPop = (speed > 0.12f && rng.NextDouble() < 0.004 * speed) ? (float)(rng.NextDouble() * 0.55) : 0f;
+                float roadRumble = (lpNoise * 0.65f + bpNoise * 0.35f + gravelPop) * speed * 0.42f;
+                float skidScrub = bpNoise * skid * 0.55f;
+
+                float engLevel = (0.34f + throttle * 0.38f + rpm * 0.32f) * prox;
+                engSample = (dieselGrowl * 0.64f + lpNoise * (0.28f + throttle * 0.55f) + turboWhine) * engLevel
+                            + (roadRumble + skidScrub) * prox;
+            }
+            else if (isJet)
             {
                 // Authentic Fighter Turbofan Jet Spool Whine (850..2150 Hz) + Supersonic Afterburner Broadband Roar!
                 double whineHz = 780.0 + throttle * 1180.0 + ab * 340.0;
@@ -824,6 +889,248 @@ public static class FilmAudioSynthesizer
             lp += (0.04f + 0.24f * MathF.Sin(f * MathF.PI)) * (w - lp);
             float env = MathF.Pow(MathF.Sin(f * MathF.PI), 1.4f);
             float s = (lp * 0.85f + (float)System.Math.Sin(ph) * 0.18f) * env * 0.65f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddHeadlightRelayClick(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            // Heavy military toggle clack transient + rising high-voltage xenon/LED ballast hum
+            float click = MathF.Exp(-f * 65f) * ((float)(rng.NextDouble() * 2.0 - 1.0) * 0.65f + MathF.Sin(f * 180f) * 0.55f);
+            ph += 2.0 * System.Math.PI * (340.0 + 480.0 * f) / SampleRate;
+            float hum = (float)System.Math.Sin(ph) * MathF.Sin(f * MathF.PI) * 0.14f;
+            float s = (click * 0.65f + hum) * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddDieselEngineRevSurge(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Chest-rattling armored V12 turbo-diesel bark & exhaust roar as the Partisan launches!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0, phTurbo = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Min(1f, f * 12f) * MathF.Pow(1f - f, 0.72f);
+            double revFreq = (34.0 + 68.0 * MathF.Sin(f * MathF.PI * 0.85f)) * ev.PitchScale;
+            ph1 += 2.0 * System.Math.PI * revFreq / SampleRate;
+            ph2 += 2.0 * System.Math.PI * (revFreq * 1.50) / SampleRate;
+            phTurbo += 2.0 * System.Math.PI * (950.0 + 1350.0 * f) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.045f + 0.085f * MathF.Sin(f * MathF.PI)) * (w - lp);
+            float bark = MathF.Tanh(((float)System.Math.Sin(ph1) * 0.95f + (float)System.Math.Sin(ph2) * 0.65f + (float)System.Math.Sin(ph1 * 3.0) * 0.35f) * 2.2f);
+            float turbo = (float)System.Math.Sin(phTurbo) * 0.09f * f;
+            float s = (bark * 0.62f + lp * 0.68f + turbo) * env * 0.82f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddTireCornerChirp(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Pow(MathF.Sin(f * MathF.PI), 0.7f);
+            float wobble = MathF.Sin(f * 38f) * 65f;
+            double f1 = (1080.0 + wobble - 140.0 * f) * ev.PitchScale;
+            double f2 = (1490.0 - wobble * 0.7 - 190.0 * f) * ev.PitchScale;
+            ph1 += 2.0 * System.Math.PI * f1 / SampleRate;
+            ph2 += 2.0 * System.Math.PI * f2 / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.22f * (w - lp);
+            float chirp = MathF.Tanh(((float)System.Math.Sin(ph1) * 0.6f + (float)System.Math.Sin(ph2) * 0.45f) * 1.4f);
+            float s = (chirp * 0.36f + (w - lp) * 0.28f) * env * 0.56f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddTireScreechBrakeHalt(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Dramatic multi-harmonic screeching locked tires + asphalt grit roar + pneumatic air-brake PSSSHHH!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0, ph3 = 0, phLow = 0;
+        float lp = 0f, hp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+
+            // Tire screech phase occupies 0.00..0.76, followed by heavy suspension thud + pneumatic air-brake release (0.72..1.00)!
+            float screechEnv = f < 0.78f
+                ? MathF.Min(1f, f * 14f) * MathF.Pow(1f - (f / 0.78f), 0.35f)
+                : 0f;
+            float flutter = 0.78f + 0.22f * MathF.Sin(f * 95f) * MathF.Cos(f * 41f);
+
+            // Pitch droops slightly as vehicle decelerates into full lock
+            float droop = 1.0f - 0.30f * f;
+            double f1 = (940.0 * droop + MathF.Sin(f * 52f) * 48f) * ev.PitchScale;
+            double f2 = (1385.0 * droop - MathF.Sin(f * 67f) * 55f) * ev.PitchScale;
+            double f3 = (1960.0 * droop + MathF.Cos(f * 83f) * 60f) * ev.PitchScale;
+            ph1 += 2.0 * System.Math.PI * f1 / SampleRate;
+            ph2 += 2.0 * System.Math.PI * f2 / SampleRate;
+            ph3 += 2.0 * System.Math.PI * f3 / SampleRate;
+            phLow += 2.0 * System.Math.PI * (64.0 * droop) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += 0.14f * (w - lp);
+            hp = w - lp;
+
+            // Resonant rubber squeal + coarse asphalt skid noise
+            float squeal = MathF.Tanh((
+                (float)System.Math.Sin(ph1) * 0.55f +
+                (float)System.Math.Sin(ph2) * 0.45f +
+                (float)System.Math.Sin(ph3) * 0.30f) * 1.55f) * flutter;
+            float skidNoise = (lp * 0.65f + hp * 0.42f + (float)System.Math.Sin(phLow) * 0.30f);
+
+            // Pneumatic air-brake hiss ("PSSSHHH!") & heavy suspension rebound clunk as the 6x6 stops dead!
+            float brakeHiss = 0f;
+            if (f >= 0.70f)
+            {
+                float bf = (f - 0.70f) / 0.30f;
+                float bEnv = MathF.Min(1f, bf * 14f) * MathF.Exp(-bf * 4.2f);
+                brakeHiss = hp * bEnv * 0.72f + (float)System.Math.Sin(phLow) * MathF.Exp(-bf * 22f) * 0.45f;
+            }
+
+            float s = ((squeal * 0.50f + skidNoise * 0.42f) * screechEnv + brakeHiss) * 0.85f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddRadarTrackPing(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Min(1f, f * 30f) * MathF.Exp(-f * 4.2f);
+            double freq = (1650.0 + 520.0 * MathF.Min(1f, f * 3.5f)) * ev.PitchScale;
+            ph1 += 2.0 * System.Math.PI * freq / SampleRate;
+            ph2 += 2.0 * System.Math.PI * (freq * 1.50) / SampleRate;
+            float s = ((float)System.Math.Sin(ph1) * 0.55f + (float)System.Math.Sin(ph2) * 0.20f) * env * 0.28f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+        _ = rng;
+    }
+
+    private static void AddTurretHydraulicSlew(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double ph1 = 0, ph2 = 0;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Sin(f * MathF.PI);
+            double freq = (145.0 + 135.0 * MathF.Sin(f * MathF.PI)) * ev.PitchScale;
+            ph1 += 2.0 * System.Math.PI * freq / SampleRate;
+            ph2 += 2.0 * System.Math.PI * (freq * 2.65) / SampleRate;
+            float grit = (float)(rng.NextDouble() * 2.0 - 1.0) * 0.08f;
+            float s = ((float)System.Math.Sin(ph1) * 0.45f + (float)System.Math.Sin(ph2) * 0.25f + grit) * env * 0.34f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddQuadAutocannonRound(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // Heavy 30mm rotary AA flak autocannon THOOM-CRACK + metallic rotary breech clatter!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phSub = 0, phClang = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float thumpEnv = MathF.Exp(-f * 9.5f);
+            float crackEnv = MathF.Exp(-f * 24.0f);
+            double subFreq = (118.0 * MathF.Exp(-f * 6.5f) + 34.0) * ev.PitchScale;
+            phSub += 2.0 * System.Math.PI * subFreq / SampleRate;
+            phClang += 2.0 * System.Math.PI * (1420.0 * ev.PitchScale) / SampleRate;
+
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.28f - 0.20f * f) * (w - lp);
+            float thump = MathF.Tanh((float)System.Math.Sin(phSub) * 1.9f) * thumpEnv * 0.72f;
+            float crack = (w * 0.55f + lp * 0.85f) * crackEnv * 0.65f;
+            float bolt = (float)System.Math.Sin(phClang) * MathF.Exp(-f * 40f) * 0.22f;
+            float s = (thump + crack + bolt) * 0.78f * ev.Intensity;
+            left[idx] += s * gL;
+            right[idx] += s * gR;
+        }
+    }
+
+    private static void AddPiranhaAerialHit(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        // High-energy flak / autocannon detonation ripping into aerospace alloy!
+        int start = (int)(ev.TimeSeconds * SampleRate);
+        int len = (int)(ev.DurationSeconds * SampleRate);
+        GetPanGains(ev.Pan, out float gL, out float gR);
+        double phSub = 0, phRip = 0;
+        float lp = 0f;
+
+        for (int i = 0; i < len; i++)
+        {
+            int idx = start + i;
+            if ((uint)idx >= (uint)left.Length) break;
+            float f = i / (float)len;
+            float env = MathF.Min(1f, f * 35f) * MathF.Pow(1f - f, 1.45f);
+            phSub += 2.0 * System.Math.PI * (92.0 * MathF.Exp(-f * 4.5f) + 28.0) / SampleRate;
+            phRip += 2.0 * System.Math.PI * (640.0 + 420.0 * MathF.Exp(-f * 10f)) / SampleRate;
+            float w = (float)(rng.NextDouble() * 2.0 - 1.0);
+            lp += (0.32f - 0.24f * f) * (w - lp);
+            float metalTear = (float)System.Math.Sin(phRip) * MathF.Exp(-f * 14f) * 0.45f;
+            float boom = MathF.Tanh((float)System.Math.Sin(phSub) * 2.2f) * MathF.Exp(-f * 5.0f) * 0.75f;
+            float s = (boom + lp * 0.92f + metalTear) * env * 0.95f * ev.Intensity;
             left[idx] += s * gL;
             right[idx] += s * gR;
         }

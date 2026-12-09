@@ -1,0 +1,364 @@
+﻿# ============================================================================
+# PARTISAN AA VEHICLE (MWDA) — MODERNIZED ROTATING AA TURRET & 2-AXIS RADAR
+# Urban Splinter Camouflage Armor (Concrete/Olive/Slate/Charcoal), Sculpted
+# Twin-Bay Ammo Bustle & Independent 360-deg Yaw / Tilt Phased-Array Radar
+# Rigging: Yaw turret around turret_yaw_pivot; yaw #partisan_radar_pedestal
+#          around radar_yaw_pivot; tilt #partisan_radar_dish around radar_tilt_pivot
+# ============================================================================
+UNIT meters
+
+MAT pt_camo_concrete COLOR #F7F7FA ROUGH 0.56 METAL 0.28 TEXTURE "textures/partisan_camo_urban_concrete.png"
+MAT pt_camo_slate COLOR #F5F7FC ROUGH 0.5 METAL 0.38 TEXTURE "textures/partisan_camo_urban_slate.png"
+MAT pt_camo_olive COLOR #F5F7F2 ROUGH 0.54 METAL 0.32 TEXTURE "textures/partisan_camo_urban_olive.png"
+MAT pt_camo_charcoal COLOR #F5F7FA ROUGH 0.52 METAL 0.44 TEXTURE "textures/partisan_camo_urban_charcoal.png"
+MAT pt_mech_detail COLOR #F5F7FA ROUGH 0.36 METAL 0.8 TEXTURE "textures/partisan_gun_mech_detail.png"
+MAT pt_cannon_steel COLOR #F5F7FC ROUGH 0.28 METAL 0.88 TEXTURE "textures/partisan_cannon_steel.png"
+MAT pt_radar_face COLOR #FAFAFC ROUGH 0.34 METAL 0.56 TEXTURE "textures/partisan_radar_face.png"
+MAT pt_aft_panel COLOR #FAFAFA ROUGH 0.44 METAL 0.52 TEXTURE "textures/partisan_turret_aft_panel.png"
+MAT pt_chrome COLOR #C2CCD9 ROUGH 0.16 METAL 0.94
+MAT pt_bronze COLOR #947047 ROUGH 0.3 METAL 0.88
+MAT pt_dark_recess COLOR #121417 ROUGH 0.9 METAL 0.15
+MAT pt_optics_glass COLOR #1C4770 ROUGH 0.06 METAL 0.65
+MAT pt_sensor_cyan COLOR #42EBFF ROUGH 0.12 METAL 0.1 EMISSIVE 3
+MAT pt_status_amber COLOR #FFB82E ROUGH 0.14 METAL 0.1 EMISSIVE 2.8
+MAT pt_beacon_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 2.8
+LAYER partisan_turret
+LAYER partisan_radar
+BEGIN SUBMODEL partisan_radar_pedestal
+  CYL pt_cannon_steel POS 0 0.05 0 RAD 0.44 LEN 0.1 SEG 24 LAYER partisan_radar
+  CYL pt_mech_detail POS 0 0.16 0 RAD 0.39 LEN 0.16 SEG 24 LAYER partisan_radar
+  CYL pt_bronze POS 0 0.11 0 RAD 0.42 LEN 0.035 SEG 24 LAYER partisan_radar
+  CYL pt_chrome POS 0.41 0.105 0 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0.3551 0.105 0.205 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0.205 0.105 0.3551 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0 0.105 0.41 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS -0.205 0.105 0.3551 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS -0.3551 0.105 0.205 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS -0.41 0.105 0 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS -0.3551 0.105 -0.205 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS -0.205 0.105 -0.3551 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0 0.105 -0.41 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0.205 0.105 -0.3551 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  CYL pt_chrome POS 0.3551 0.105 -0.205 RAD 0.018 LEN 0.05 SEG 8 LAYER partisan_radar
+  BOX pt_camo_charcoal POS 0 0.3 -0.02 SIZE 0.74 0.16 0.42 LAYER partisan_radar
+  WEDGE pt_camo_slate POS 0 0.3 0.24 SIZE 0.58 0.14 0.1 LAYER partisan_radar
+  BOX pt_camo_charcoal POS -0.36 0.52 -0.04 SIZE 0.14 0.38 0.34 ROT -8 0 0 LAYER partisan_radar
+  BOX pt_camo_concrete POS -0.43 0.52 -0.04 SIZE 0.04 0.28 0.24 ROT -8 0 0 LAYER partisan_radar
+  CYL pt_cannon_steel POS -0.38 0.7 0 RAD 0.125 LEN 0.18 SEG 18 ROT 0 0 90 LAYER partisan_radar
+  CYL pt_bronze POS -0.47 0.7 0 RAD 0.075 LEN 0.04 SEG 14 ROT 0 0 90 LAYER partisan_radar
+  CYL pt_mech_detail POS -0.22 0.44 -0.18 RAD 0.048 LEN 0.3 SEG 12 ROT 18 0 0 LAYER partisan_radar
+  CYL pt_chrome POS -0.22 0.6 -0.12 RAD 0.026 LEN 0.22 SEG 10 ROT 18 0 0 LAYER partisan_radar
+  BOX pt_camo_charcoal POS 0.36 0.52 -0.04 SIZE 0.14 0.38 0.34 ROT -8 0 0 LAYER partisan_radar
+  BOX pt_camo_concrete POS 0.43 0.52 -0.04 SIZE 0.04 0.28 0.24 ROT -8 0 0 LAYER partisan_radar
+  CYL pt_cannon_steel POS 0.38 0.7 0 RAD 0.125 LEN 0.18 SEG 18 ROT 0 0 90 LAYER partisan_radar
+  CYL pt_bronze POS 0.47 0.7 0 RAD 0.075 LEN 0.04 SEG 14 ROT 0 0 90 LAYER partisan_radar
+  CYL pt_mech_detail POS 0.22 0.44 -0.18 RAD 0.048 LEN 0.3 SEG 12 ROT 18 0 0 LAYER partisan_radar
+  CYL pt_chrome POS 0.22 0.6 -0.12 RAD 0.026 LEN 0.22 SEG 10 ROT 18 0 0 LAYER partisan_radar
+  CYL pt_mech_detail POS 0 0.7 0 RAD 0.068 LEN 0.68 SEG 16 ROT 0 0 90 LAYER partisan_radar
+  BOX pt_mech_detail POS 0 0.38 -0.34 SIZE 0.46 0.22 0.2 LAYER partisan_radar
+  BOX pt_status_amber POS 0 0.5 -0.36 SIZE 0.1 0.04 0.06 LAYER partisan_radar
+END SUBMODEL
+BEGIN SUBMODEL partisan_radar_dish
+  QUAD pt_radar_face -0.9116 -0.4368 0.345   -0.6077 -0.52 0.2561   -0.7067 -0.26 0.1999   -1.06 -0.26 0.2888 UV 0 1 0.1667 1 0.1667 0.75 0 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.8751 -0.415 0.25   -1.0176 -0.247 0.1938   -0.6784 -0.247 0.1049   -0.5834 -0.494 0.1611 UV 0 1 0 0.75 0.1667 0.75 0.1667 1 LAYER partisan_radar
+  QUAD pt_radar_face -1.06 -0.26 0.2888   -0.7067 -0.26 0.1999   -0.7067 0 0.1811   -1.06 0 0.27 UV 0 0.75 0.1667 0.75 0.1667 0.5 0 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete -1.0176 -0.247 0.1938   -1.0176 0 0.175   -0.6784 0 0.0861   -0.6784 -0.247 0.1049 UV 0 0.75 0 0.5 0.1667 0.5 0.1667 0.75 LAYER partisan_radar
+  QUAD pt_radar_face -1.06 0 0.27   -0.7067 0 0.1811   -0.7067 0.26 0.1999   -1.06 0.26 0.2888 UV 0 0.5 0.1667 0.5 0.1667 0.25 0 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete -1.0176 0 0.175   -1.0176 0.247 0.1938   -0.6784 0.247 0.1049   -0.6784 0 0.0861 UV 0 0.5 0 0.25 0.1667 0.25 0.1667 0.5 LAYER partisan_radar
+  QUAD pt_radar_face -1.06 0.26 0.2888   -0.7067 0.26 0.1999   -0.6077 0.52 0.2561   -0.9116 0.4368 0.345 UV 0 0.25 0.1667 0.25 0.1667 0 0 0 LAYER partisan_radar
+  QUAD pt_camo_concrete -1.0176 0.247 0.1938   -0.8751 0.415 0.25   -0.5834 0.494 0.1611   -0.6784 0.247 0.1049 UV 0 0.25 0 0 0.1667 0 0.1667 0.25 LAYER partisan_radar
+  QUAD pt_radar_face -0.6077 -0.52 0.2561   -0.3039 -0.52 0.2028   -0.3533 -0.26 0.1465   -0.7067 -0.26 0.1999 UV 0.1667 1 0.3333 1 0.3333 0.75 0.1667 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.5834 -0.494 0.1611   -0.6784 -0.247 0.1049   -0.3392 -0.247 0.0515   -0.2917 -0.494 0.1078 UV 0.1667 1 0.1667 0.75 0.3333 0.75 0.3333 1 LAYER partisan_radar
+  QUAD pt_radar_face -0.7067 -0.26 0.1999   -0.3533 -0.26 0.1465   -0.3533 0 0.1278   -0.7067 0 0.1811 UV 0.1667 0.75 0.3333 0.75 0.3333 0.5 0.1667 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.6784 -0.247 0.1049   -0.6784 0 0.0861   -0.3392 0 0.0328   -0.3392 -0.247 0.0515 UV 0.1667 0.75 0.1667 0.5 0.3333 0.5 0.3333 0.75 LAYER partisan_radar
+  QUAD pt_radar_face -0.7067 0 0.1811   -0.3533 0 0.1278   -0.3533 0.26 0.1465   -0.7067 0.26 0.1999 UV 0.1667 0.5 0.3333 0.5 0.3333 0.25 0.1667 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.6784 0 0.0861   -0.6784 0.247 0.1049   -0.3392 0.247 0.0515   -0.3392 0 0.0328 UV 0.1667 0.5 0.1667 0.25 0.3333 0.25 0.3333 0.5 LAYER partisan_radar
+  QUAD pt_radar_face -0.7067 0.26 0.1999   -0.3533 0.26 0.1465   -0.3039 0.52 0.2028   -0.6077 0.52 0.2561 UV 0.1667 0.25 0.3333 0.25 0.3333 0 0.1667 0 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.6784 0.247 0.1049   -0.5834 0.494 0.1611   -0.2917 0.494 0.1078   -0.3392 0.247 0.0515 UV 0.1667 0.25 0.1667 0 0.3333 0 0.3333 0.25 LAYER partisan_radar
+  QUAD pt_radar_face -0.3039 -0.52 0.2028   0 -0.52 0.185   0 -0.26 0.1288   -0.3533 -0.26 0.1465 UV 0.3333 1 0.5 1 0.5 0.75 0.3333 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.2917 -0.494 0.1078   -0.3392 -0.247 0.0515   0 -0.247 0.0338   0 -0.494 0.09 UV 0.3333 1 0.3333 0.75 0.5 0.75 0.5 1 LAYER partisan_radar
+  QUAD pt_radar_face -0.3533 -0.26 0.1465   0 -0.26 0.1288   0 0 0.11   -0.3533 0 0.1278 UV 0.3333 0.75 0.5 0.75 0.5 0.5 0.3333 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.3392 -0.247 0.0515   -0.3392 0 0.0328   0 0 0.015   0 -0.247 0.0338 UV 0.3333 0.75 0.3333 0.5 0.5 0.5 0.5 0.75 LAYER partisan_radar
+  QUAD pt_radar_face -0.3533 0 0.1278   0 0 0.11   0 0.26 0.1288   -0.3533 0.26 0.1465 UV 0.3333 0.5 0.5 0.5 0.5 0.25 0.3333 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.3392 0 0.0328   -0.3392 0.247 0.0515   0 0.247 0.0338   0 0 0.015 UV 0.3333 0.5 0.3333 0.25 0.5 0.25 0.5 0.5 LAYER partisan_radar
+  QUAD pt_radar_face -0.3533 0.26 0.1465   0 0.26 0.1288   0 0.52 0.185   -0.3039 0.52 0.2028 UV 0.3333 0.25 0.5 0.25 0.5 0 0.3333 0 LAYER partisan_radar
+  QUAD pt_camo_concrete -0.3392 0.247 0.0515   -0.2917 0.494 0.1078   0 0.494 0.09   0 0.247 0.0338 UV 0.3333 0.25 0.3333 0 0.5 0 0.5 0.25 LAYER partisan_radar
+  QUAD pt_radar_face 0 -0.52 0.185   0.3039 -0.52 0.2028   0.3533 -0.26 0.1465   0 -0.26 0.1288 UV 0.5 1 0.6667 1 0.6667 0.75 0.5 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete 0 -0.494 0.09   0 -0.247 0.0338   0.3392 -0.247 0.0515   0.2917 -0.494 0.1078 UV 0.5 1 0.5 0.75 0.6667 0.75 0.6667 1 LAYER partisan_radar
+  QUAD pt_radar_face 0 -0.26 0.1288   0.3533 -0.26 0.1465   0.3533 0 0.1278   0 0 0.11 UV 0.5 0.75 0.6667 0.75 0.6667 0.5 0.5 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete 0 -0.247 0.0338   0 0 0.015   0.3392 0 0.0328   0.3392 -0.247 0.0515 UV 0.5 0.75 0.5 0.5 0.6667 0.5 0.6667 0.75 LAYER partisan_radar
+  QUAD pt_radar_face 0 0 0.11   0.3533 0 0.1278   0.3533 0.26 0.1465   0 0.26 0.1288 UV 0.5 0.5 0.6667 0.5 0.6667 0.25 0.5 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete 0 0 0.015   0 0.247 0.0338   0.3392 0.247 0.0515   0.3392 0 0.0328 UV 0.5 0.5 0.5 0.25 0.6667 0.25 0.6667 0.5 LAYER partisan_radar
+  QUAD pt_radar_face 0 0.26 0.1288   0.3533 0.26 0.1465   0.3039 0.52 0.2028   0 0.52 0.185 UV 0.5 0.25 0.6667 0.25 0.6667 0 0.5 0 LAYER partisan_radar
+  QUAD pt_camo_concrete 0 0.247 0.0338   0 0.494 0.09   0.2917 0.494 0.1078   0.3392 0.247 0.0515 UV 0.5 0.25 0.5 0 0.6667 0 0.6667 0.25 LAYER partisan_radar
+  QUAD pt_radar_face 0.3039 -0.52 0.2028   0.6077 -0.52 0.2561   0.7067 -0.26 0.1999   0.3533 -0.26 0.1465 UV 0.6667 1 0.8333 1 0.8333 0.75 0.6667 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.2917 -0.494 0.1078   0.3392 -0.247 0.0515   0.6784 -0.247 0.1049   0.5834 -0.494 0.1611 UV 0.6667 1 0.6667 0.75 0.8333 0.75 0.8333 1 LAYER partisan_radar
+  QUAD pt_radar_face 0.3533 -0.26 0.1465   0.7067 -0.26 0.1999   0.7067 0 0.1811   0.3533 0 0.1278 UV 0.6667 0.75 0.8333 0.75 0.8333 0.5 0.6667 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.3392 -0.247 0.0515   0.3392 0 0.0328   0.6784 0 0.0861   0.6784 -0.247 0.1049 UV 0.6667 0.75 0.6667 0.5 0.8333 0.5 0.8333 0.75 LAYER partisan_radar
+  QUAD pt_radar_face 0.3533 0 0.1278   0.7067 0 0.1811   0.7067 0.26 0.1999   0.3533 0.26 0.1465 UV 0.6667 0.5 0.8333 0.5 0.8333 0.25 0.6667 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.3392 0 0.0328   0.3392 0.247 0.0515   0.6784 0.247 0.1049   0.6784 0 0.0861 UV 0.6667 0.5 0.6667 0.25 0.8333 0.25 0.8333 0.5 LAYER partisan_radar
+  QUAD pt_radar_face 0.3533 0.26 0.1465   0.7067 0.26 0.1999   0.6077 0.52 0.2561   0.3039 0.52 0.2028 UV 0.6667 0.25 0.8333 0.25 0.8333 0 0.6667 0 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.3392 0.247 0.0515   0.2917 0.494 0.1078   0.5834 0.494 0.1611   0.6784 0.247 0.1049 UV 0.6667 0.25 0.6667 0 0.8333 0 0.8333 0.25 LAYER partisan_radar
+  QUAD pt_radar_face 0.6077 -0.52 0.2561   0.9116 -0.4368 0.345   1.06 -0.26 0.2888   0.7067 -0.26 0.1999 UV 0.8333 1 1 1 1 0.75 0.8333 0.75 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.5834 -0.494 0.1611   0.6784 -0.247 0.1049   1.0176 -0.247 0.1938   0.8751 -0.415 0.25 UV 0.8333 1 0.8333 0.75 1 0.75 1 1 LAYER partisan_radar
+  QUAD pt_radar_face 0.7067 -0.26 0.1999   1.06 -0.26 0.2888   1.06 0 0.27   0.7067 0 0.1811 UV 0.8333 0.75 1 0.75 1 0.5 0.8333 0.5 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.6784 -0.247 0.1049   0.6784 0 0.0861   1.0176 0 0.175   1.0176 -0.247 0.1938 UV 0.8333 0.75 0.8333 0.5 1 0.5 1 0.75 LAYER partisan_radar
+  QUAD pt_radar_face 0.7067 0 0.1811   1.06 0 0.27   1.06 0.26 0.2888   0.7067 0.26 0.1999 UV 0.8333 0.5 1 0.5 1 0.25 0.8333 0.25 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.6784 0 0.0861   0.6784 0.247 0.1049   1.0176 0.247 0.1938   1.0176 0 0.175 UV 0.8333 0.5 0.8333 0.25 1 0.25 1 0.5 LAYER partisan_radar
+  QUAD pt_radar_face 0.7067 0.26 0.1999   1.06 0.26 0.2888   0.9116 0.4368 0.345   0.6077 0.52 0.2561 UV 0.8333 0.25 1 0.25 1 0 0.8333 0 LAYER partisan_radar
+  QUAD pt_camo_concrete 0.6784 0.247 0.1049   0.5834 0.494 0.1611   0.8751 0.415 0.25   1.0176 0.247 0.1938 UV 0.8333 0.25 0.8333 0 1 0 1 0.25 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.8751 -0.415 0.25   -0.5834 -0.494 0.1611   -0.6077 -0.52 0.2561   -0.9116 -0.4368 0.345 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.9116 0.4368 0.345   -0.6077 0.52 0.2561   -0.5834 0.494 0.1611   -0.8751 0.415 0.25 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.5834 -0.494 0.1611   -0.2917 -0.494 0.1078   -0.3039 -0.52 0.2028   -0.6077 -0.52 0.2561 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.6077 0.52 0.2561   -0.3039 0.52 0.2028   -0.2917 0.494 0.1078   -0.5834 0.494 0.1611 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.2917 -0.494 0.1078   0 -0.494 0.09   0 -0.52 0.185   -0.3039 -0.52 0.2028 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.3039 0.52 0.2028   0 0.52 0.185   0 0.494 0.09   -0.2917 0.494 0.1078 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0 -0.494 0.09   0.2917 -0.494 0.1078   0.3039 -0.52 0.2028   0 -0.52 0.185 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0 0.52 0.185   0.3039 0.52 0.2028   0.2917 0.494 0.1078   0 0.494 0.09 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0.2917 -0.494 0.1078   0.5834 -0.494 0.1611   0.6077 -0.52 0.2561   0.3039 -0.52 0.2028 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0.3039 0.52 0.2028   0.6077 0.52 0.2561   0.5834 0.494 0.1611   0.2917 0.494 0.1078 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0.5834 -0.494 0.1611   0.8751 -0.415 0.25   0.9116 -0.4368 0.345   0.6077 -0.52 0.2561 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0.6077 0.52 0.2561   0.9116 0.4368 0.345   0.8751 0.415 0.25   0.5834 0.494 0.1611 LAYER partisan_radar
+  QUAD pt_camo_charcoal -0.9116 -0.4368 0.345   -1.06 -0.26 0.2888   -1.0176 -0.247 0.1938   -0.8751 -0.415 0.25 LAYER partisan_radar
+  QUAD pt_camo_charcoal 0.8751 -0.415 0.25   1.0176 -0.247 0.1938   1.06 -0.26 0.2888   0.9116 -0.4368 0.345 LAYER partisan_radar
+  QUAD pt_camo_charcoal -1.06 -0.26 0.2888   -1.06 0 0.27   -1.0176 0 0.175   -1.0176 -0.247 0.1938 LAYER partisan_radar
+  QUAD pt_camo_charcoal 1.0176 -0.247 0.1938   1.0176 0 0.175   1.06 0 0.27   1.06 -0.26 0.2888 LAYER partisan_radar
+  QUAD pt_camo_charcoal -1.06 0 0.27   -1.06 0.26 0.2888   -1.0176 0.247 0.1938   -1.0176 0 0.175 LAYER partisan_radar
+  QUAD pt_camo_charcoal 1.0176 0 0.175   1.0176 0.247 0.1938   1.06 0.26 0.2888   1.06 0 0.27 LAYER partisan_radar
+  QUAD pt_camo_charcoal -1.06 0.26 0.2888   -0.9116 0.4368 0.345   -0.8751 0.415 0.25   -1.0176 0.247 0.1938 LAYER partisan_radar
+  QUAD pt_camo_charcoal 1.0176 0.247 0.1938   0.8751 0.415 0.25   0.9116 0.4368 0.345   1.06 0.26 0.2888 LAYER partisan_radar
+  BOX pt_mech_detail POS 0 0 0.44 SIZE 0.18 0.14 0.16 LAYER partisan_radar
+  CYL pt_bronze POS 0 0 0.34 RAD 0.065 LEN 0.08 SEG 16 ROT 90 0 0 LAYER partisan_radar
+  BOX pt_sensor_cyan POS 0 0 0.525 SIZE 0.08 0.035 0.025 LAYER partisan_radar
+  QUAD pt_cannon_steel 0.5307 -0.26 0.1601   0.0407 -0.04 0.3901   0.0425 -0.0604 0.4135   0.5325 -0.2804 0.1835 LAYER partisan_radar
+  QUAD pt_cannon_steel 0.5325 -0.2804 0.1835   0.0425 -0.0604 0.4135   0.0593 -0.04 0.4299   0.5493 -0.26 0.1999 LAYER partisan_radar
+  QUAD pt_cannon_steel 0.5493 -0.26 0.1999   0.0593 -0.04 0.4299   0.0575 -0.0196 0.4065   0.5475 -0.2396 0.1765 LAYER partisan_radar
+  QUAD pt_cannon_steel 0.5475 -0.2396 0.1765   0.0575 -0.0196 0.4065   0.0407 -0.04 0.3901   0.5307 -0.26 0.1601 LAYER partisan_radar
+  QUAD pt_cannon_steel -0.5493 -0.26 0.1999   -0.0593 -0.04 0.4299   -0.0425 -0.0604 0.4135   -0.5325 -0.2804 0.1835 LAYER partisan_radar
+  QUAD pt_cannon_steel -0.5325 -0.2804 0.1835   -0.0425 -0.0604 0.4135   -0.0407 -0.04 0.3901   -0.5307 -0.26 0.1601 LAYER partisan_radar
+  QUAD pt_cannon_steel -0.5307 -0.26 0.1601   -0.0407 -0.04 0.3901   -0.0575 -0.0196 0.4065   -0.5475 -0.2396 0.1765 LAYER partisan_radar
+  QUAD pt_cannon_steel -0.5475 -0.2396 0.1765   -0.0575 -0.0196 0.4065   -0.0593 -0.04 0.4299   -0.5493 -0.26 0.1999 LAYER partisan_radar
+  QUAD pt_cannon_steel -0.022 0.38 0.16   -0.022 0.05 0.41   0 0.0367 0.3925   0 0.3667 0.1425 LAYER partisan_radar
+  QUAD pt_cannon_steel 0 0.3667 0.1425   0 0.0367 0.3925   0.022 0.05 0.41   0.022 0.38 0.16 LAYER partisan_radar
+  QUAD pt_cannon_steel 0.022 0.38 0.16   0.022 0.05 0.41   0 0.0633 0.4275   0 0.3933 0.1775 LAYER partisan_radar
+  QUAD pt_cannon_steel 0 0.3933 0.1775   0 0.0633 0.4275   -0.022 0.05 0.41   -0.022 0.38 0.16 LAYER partisan_radar
+  BOX pt_mech_detail POS 0 0.53 0.16 SIZE 1.18 0.05 0.07 LAYER partisan_radar
+  BOX pt_beacon_red POS -0.98 0.38 0.24 SIZE 0.04 0.08 0.05 LAYER partisan_radar
+  BOX pt_beacon_red POS 0.98 0.38 0.24 SIZE 0.04 0.08 0.05 LAYER partisan_radar
+  BOX pt_camo_charcoal POS 0 0.02 -0.06 SIZE 0.58 0.48 0.22 LAYER partisan_radar
+  BOX pt_camo_slate POS 0 0.02 -0.16 SIZE 1.52 0.18 0.09 LAYER partisan_radar
+  WEDGE pt_camo_concrete POS 0 0.28 -0.08 SIZE 0.5 0.14 0.2 ROT 0 180 0 LAYER partisan_radar
+  BOX pt_mech_detail POS -0.18 0.02 -0.19 SIZE 0.03 0.36 0.06 LAYER partisan_radar
+  BOX pt_mech_detail POS -0.09 0.02 -0.19 SIZE 0.03 0.36 0.06 LAYER partisan_radar
+  BOX pt_mech_detail POS 0 0.02 -0.19 SIZE 0.03 0.36 0.06 LAYER partisan_radar
+  BOX pt_mech_detail POS 0.09 0.02 -0.19 SIZE 0.03 0.36 0.06 LAYER partisan_radar
+  BOX pt_mech_detail POS 0.18 0.02 -0.19 SIZE 0.03 0.36 0.06 LAYER partisan_radar
+  CYL pt_cannon_steel POS -0.26 0 0 RAD 0.095 LEN 0.1 SEG 16 ROT 0 0 90 LAYER partisan_radar
+  CYL pt_cannon_steel POS 0.26 0 0 RAD 0.095 LEN 0.1 SEG 16 ROT 0 0 90 LAYER partisan_radar
+END SUBMODEL
+REF #partisan_radar_pedestal POS 0 0.96 -0.46 LAYER partisan_radar
+REF #partisan_radar_dish POS 0 1.66 -0.46 ROT -10 0 0 LAYER partisan_radar
+CYL pt_cannon_steel POS 0 -0.82 -1.3125 RAD 0.88 LEN 0.16 SEG 28
+CYL pt_mech_detail POS 0 -0.64 -1.3125 RAD 0.96 LEN 0.22 SEG 28
+CYL pt_camo_charcoal POS 0 -0.46 -1.3125 RAD 1.04 LEN 0.18 SEG 24
+BOX pt_cannon_steel POS 0.97 -0.64 -1.3125 SIZE 0.08 0.14 0.07
+BOX pt_cannon_steel POS 0.8962 -0.64 -0.9413 SIZE 0.08 0.14 0.07 ROT 0 -22.5 0
+BOX pt_cannon_steel POS 0.6859 -0.64 -0.6266 SIZE 0.08 0.14 0.07 ROT 0 -45 0
+BOX pt_cannon_steel POS 0.3712 -0.64 -0.4163 SIZE 0.08 0.14 0.07 ROT 0 -67.5 0
+BOX pt_cannon_steel POS 0 -0.64 -0.3425 SIZE 0.08 0.14 0.07 ROT 0 -90 0
+BOX pt_cannon_steel POS -0.3712 -0.64 -0.4163 SIZE 0.08 0.14 0.07 ROT 0 -112.5 0
+BOX pt_cannon_steel POS -0.6859 -0.64 -0.6266 SIZE 0.08 0.14 0.07 ROT 0 -135 0
+BOX pt_cannon_steel POS -0.8962 -0.64 -0.9413 SIZE 0.08 0.14 0.07 ROT 0 -157.5 0
+BOX pt_cannon_steel POS -0.97 -0.64 -1.3125 SIZE 0.08 0.14 0.07 ROT 0 -180 0
+BOX pt_cannon_steel POS -0.8962 -0.64 -1.6837 SIZE 0.08 0.14 0.07 ROT 0 -202.5 0
+BOX pt_cannon_steel POS -0.6859 -0.64 -1.9984 SIZE 0.08 0.14 0.07 ROT 0 -225 0
+BOX pt_cannon_steel POS -0.3712 -0.64 -2.2087 SIZE 0.08 0.14 0.07 ROT 0 -247.5 0
+BOX pt_cannon_steel POS 0 -0.64 -2.2825 SIZE 0.08 0.14 0.07 ROT 0 -270 0
+BOX pt_cannon_steel POS 0.3712 -0.64 -2.2087 SIZE 0.08 0.14 0.07 ROT 0 -292.5 0
+BOX pt_cannon_steel POS 0.6859 -0.64 -1.9984 SIZE 0.08 0.14 0.07 ROT 0 -315 0
+BOX pt_cannon_steel POS 0.8962 -0.64 -1.6837 SIZE 0.08 0.14 0.07 ROT 0 -337.5 0
+QUAD pt_camo_concrete -1.02 0.34 -3.28   -1.02 0.34 -0.18   1.02 0.34 -0.18   1.02 0.34 -3.28 UV 0 0 1.395 0 1.395 0.918 0 0.918
+QUAD pt_camo_concrete 1.02 0.34 -3.28   1.02 0.34 -0.18   1.18 0.18 -0.18   1.18 0.18 -3.28 UV 0 0.918 1.395 0.918 1.395 1.0198 0 1.0198
+QUAD pt_camo_concrete 1.18 0.18 -3.28   1.18 0.18 -0.18   1.18 -0.24 -0.18   1.18 -0.24 -3.28 UV 0 1.0198 1.395 1.0198 1.395 1.2088 0 1.2088
+QUAD pt_camo_concrete 1.18 -0.24 -3.28   1.18 -0.24 -0.18   1.02 -0.4 -0.18   1.02 -0.4 -3.28 UV 0 1.2088 1.395 1.2088 1.395 1.3106 0 1.3106
+QUAD pt_camo_concrete 1.02 -0.4 -3.28   1.02 -0.4 -0.18   -1.02 -0.4 -0.18   -1.02 -0.4 -3.28 UV 0 1.3106 1.395 1.3106 1.395 2.2286 0 2.2286
+QUAD pt_camo_concrete -1.02 -0.4 -3.28   -1.02 -0.4 -0.18   -1.18 -0.24 -0.18   -1.18 -0.24 -3.28 UV 0 2.2286 1.395 2.2286 1.395 2.3305 0 2.3305
+QUAD pt_camo_concrete -1.18 -0.24 -3.28   -1.18 -0.24 -0.18   -1.18 0.18 -0.18   -1.18 0.18 -3.28 UV 0 2.3305 1.395 2.3305 1.395 2.5195 0 2.5195
+QUAD pt_camo_concrete -1.18 0.18 -3.28   -1.18 0.18 -0.18   -1.02 0.34 -0.18   -1.02 0.34 -3.28 UV 0 2.5195 1.395 2.5195 1.395 2.6213 0 2.6213
+QUAD pt_camo_concrete -1.02 0.34 -0.18   -0.84 0.14 0.66   0.84 0.14 0.66   1.02 0.34 -0.18 UV 0 0 0.378 0 0.378 0.918 0 0.918
+QUAD pt_camo_concrete 1.02 0.34 -0.18   0.84 0.14 0.66   0.96 0.02 0.66   1.18 0.18 -0.18 UV 0 0.918 0.378 0.918 0.378 1.0198 0 1.0198
+QUAD pt_camo_concrete 1.18 0.18 -0.18   0.96 0.02 0.66   0.96 0.08 0.66   1.18 -0.24 -0.18 UV 0 1.0198 0.378 1.0198 0.378 1.2088 0 1.2088
+QUAD pt_camo_concrete 1.18 -0.24 -0.18   0.96 0.08 0.66   0.84 -0.04 0.66   1.02 -0.4 -0.18 UV 0 1.2088 0.378 1.2088 0.378 1.3106 0 1.3106
+QUAD pt_camo_concrete 1.02 -0.4 -0.18   0.84 -0.04 0.66   -0.84 -0.04 0.66   -1.02 -0.4 -0.18 UV 0 1.3106 0.378 1.3106 0.378 2.2286 0 2.2286
+QUAD pt_camo_concrete -1.02 -0.4 -0.18   -0.84 -0.04 0.66   -0.96 0.08 0.66   -1.18 -0.24 -0.18 UV 0 2.2286 0.378 2.2286 0.378 2.3305 0 2.3305
+QUAD pt_camo_concrete -1.18 -0.24 -0.18   -0.96 0.08 0.66   -0.96 0.02 0.66   -1.18 0.18 -0.18 UV 0 2.3305 0.378 2.3305 0.378 2.5195 0 2.5195
+QUAD pt_camo_concrete -1.18 0.18 -0.18   -0.96 0.02 0.66   -0.84 0.14 0.66   -1.02 0.34 -0.18 UV 0 2.5195 0.378 2.5195 0.378 2.6213 0 2.6213
+TRI pt_camo_slate 0 0.05 0.66   0.84 0.14 0.66   -0.84 0.14 0.66 UV 0.5 0.5 0.836 0.536 0.164 0.536
+TRI pt_camo_slate 0 0.05 0.66   0.96 0.02 0.66   0.84 0.14 0.66 UV 0.5 0.5 0.884 0.488 0.836 0.536
+TRI pt_camo_slate 0 0.05 0.66   0.96 0.08 0.66   0.96 0.02 0.66 UV 0.5 0.5 0.884 0.512 0.884 0.488
+TRI pt_camo_slate 0 0.05 0.66   0.84 -0.04 0.66   0.96 0.08 0.66 UV 0.5 0.5 0.836 0.464 0.884 0.512
+TRI pt_camo_slate 0 0.05 0.66   -0.84 -0.04 0.66   0.84 -0.04 0.66 UV 0.5 0.5 0.164 0.464 0.836 0.464
+TRI pt_camo_slate 0 0.05 0.66   -0.96 0.08 0.66   -0.84 -0.04 0.66 UV 0.5 0.5 0.116 0.512 0.164 0.464
+TRI pt_camo_slate 0 0.05 0.66   -0.96 0.02 0.66   -0.96 0.08 0.66 UV 0.5 0.5 0.116 0.488 0.116 0.512
+TRI pt_camo_slate 0 0.05 0.66   -0.84 0.14 0.66   -0.96 0.02 0.66 UV 0.5 0.5 0.164 0.536 0.116 0.488
+QUAD pt_camo_concrete -1 1.18 -1.25   -0.96 0.88 -0.14   0.96 0.88 -0.14   1 1.18 -1.25 UV 0 0 0.5328 0 0.5328 0.96 0 0.96
+QUAD pt_camo_concrete 1 1.18 -1.25   0.96 0.88 -0.14   1.14 0.7 -0.14   1.18 1 -1.25 UV 0 0.96 0.5328 0.96 0.5328 1.0822 0 1.0822
+QUAD pt_camo_concrete 1.18 1 -1.25   1.14 0.7 -0.14   1.14 0.52 -0.14   1.18 0.52 -1.25 UV 0 1.0822 0.5328 1.0822 0.5328 1.3126 0 1.3126
+QUAD pt_camo_concrete 1.18 0.52 -1.25   1.14 0.52 -0.14   0.96 0.34 -0.14   1 0.34 -1.25 UV 0 1.3126 0.5328 1.3126 0.5328 1.4348 0 1.4348
+QUAD pt_camo_concrete 1 0.34 -1.25   0.96 0.34 -0.14   -0.96 0.34 -0.14   -1 0.34 -1.25 UV 0 1.4348 0.5328 1.4348 0.5328 2.3948 0 2.3948
+QUAD pt_camo_concrete -1 0.34 -1.25   -0.96 0.34 -0.14   -1.14 0.52 -0.14   -1.18 0.52 -1.25 UV 0 2.3948 0.5328 2.3948 0.5328 2.517 0 2.517
+QUAD pt_camo_concrete -1.18 0.52 -1.25   -1.14 0.52 -0.14   -1.14 0.7 -0.14   -1.18 1 -1.25 UV 0 2.517 0.5328 2.517 0.5328 2.7474 0 2.7474
+QUAD pt_camo_concrete -1.18 1 -1.25   -1.14 0.7 -0.14   -0.96 0.88 -0.14   -1 1.18 -1.25 UV 0 2.7474 0.5328 2.7474 0.5328 2.8696 0 2.8696
+QUAD pt_camo_slate -0.96 0.88 -0.14   -0.8 0.46 0.42   0.8 0.46 0.42   0.96 0.88 -0.14 UV 0 0 0.28 0 0.28 0.96 0 0.96
+QUAD pt_camo_slate 0.96 0.88 -0.14   0.8 0.46 0.42   0.94 0.32 0.42   1.14 0.7 -0.14 UV 0 0.96 0.28 0.96 0.28 1.0873 0 1.0873
+QUAD pt_camo_slate 1.14 0.7 -0.14   0.94 0.32 0.42   0.94 0.28 0.42   1.14 0.52 -0.14 UV 0 1.0873 0.28 1.0873 0.28 1.1773 0 1.1773
+QUAD pt_camo_slate 1.14 0.52 -0.14   0.94 0.28 0.42   0.8 0.14 0.42   0.96 0.34 -0.14 UV 0 1.1773 0.28 1.1773 0.28 1.3046 0 1.3046
+QUAD pt_camo_slate 0.96 0.34 -0.14   0.8 0.14 0.42   -0.8 0.14 0.42   -0.96 0.34 -0.14 UV 0 1.3046 0.28 1.3046 0.28 2.2646 0 2.2646
+QUAD pt_camo_slate -0.96 0.34 -0.14   -0.8 0.14 0.42   -0.94 0.28 0.42   -1.14 0.52 -0.14 UV 0 2.2646 0.28 2.2646 0.28 2.3918 0 2.3918
+QUAD pt_camo_slate -1.14 0.52 -0.14   -0.94 0.28 0.42   -0.94 0.32 0.42   -1.14 0.7 -0.14 UV 0 2.3918 0.28 2.3918 0.28 2.4818 0 2.4818
+QUAD pt_camo_slate -1.14 0.7 -0.14   -0.94 0.32 0.42   -0.8 0.46 0.42   -0.96 0.88 -0.14 UV 0 2.4818 0.28 2.4818 0.28 2.6091 0 2.6091
+TRI pt_camo_slate 0 0.3 0.42   0.8 0.46 0.42   -0.8 0.46 0.42 UV 0.5 0.5 0.82 0.564 0.18 0.564
+TRI pt_camo_slate 0 0.3 0.42   0.94 0.32 0.42   0.8 0.46 0.42 UV 0.5 0.5 0.876 0.508 0.82 0.564
+TRI pt_camo_slate 0 0.3 0.42   0.94 0.28 0.42   0.94 0.32 0.42 UV 0.5 0.5 0.876 0.492 0.876 0.508
+TRI pt_camo_slate 0 0.3 0.42   0.8 0.14 0.42   0.94 0.28 0.42 UV 0.5 0.5 0.82 0.436 0.876 0.492
+TRI pt_camo_slate 0 0.3 0.42   -0.8 0.14 0.42   0.8 0.14 0.42 UV 0.5 0.5 0.18 0.436 0.82 0.436
+TRI pt_camo_slate 0 0.3 0.42   -0.94 0.28 0.42   -0.8 0.14 0.42 UV 0.5 0.5 0.124 0.492 0.18 0.436
+TRI pt_camo_slate 0 0.3 0.42   -0.94 0.32 0.42   -0.94 0.28 0.42 UV 0.5 0.5 0.124 0.508 0.124 0.492
+TRI pt_camo_slate 0 0.3 0.42   -0.8 0.46 0.42   -0.94 0.32 0.42 UV 0.5 0.5 0.18 0.564 0.124 0.508
+QUAD pt_camo_olive -0.72 0.96 -1.04   -0.64 0.96 0.14   0.64 0.96 0.14   0.72 0.96 -1.04 UV 0 0 0.885 0 0.885 1.08 0 1.08
+QUAD pt_camo_olive 0.72 0.96 -1.04   0.64 0.96 0.14   0.7 0.9 0.14   0.78 0.9 -1.04 UV 0 1.08 0.885 1.08 0.885 1.1436 0 1.1436
+QUAD pt_camo_olive 0.78 0.9 -1.04   0.7 0.9 0.14   0.7 0.86 0.14   0.78 0.88 -1.04 UV 0 1.1436 0.885 1.1436 0.885 1.1586 0 1.1586
+QUAD pt_camo_olive 0.78 0.88 -1.04   0.7 0.86 0.14   0.64 0.8 0.14   0.72 0.82 -1.04 UV 0 1.1586 0.885 1.1586 0.885 1.2223 0 1.2223
+QUAD pt_camo_olive 0.72 0.82 -1.04   0.64 0.8 0.14   -0.64 0.8 0.14   -0.72 0.82 -1.04 UV 0 1.2223 0.885 1.2223 0.885 2.3023 0 2.3023
+QUAD pt_camo_olive -0.72 0.82 -1.04   -0.64 0.8 0.14   -0.7 0.86 0.14   -0.78 0.88 -1.04 UV 0 2.3023 0.885 2.3023 0.885 2.3659 0 2.3659
+QUAD pt_camo_olive -0.78 0.88 -1.04   -0.7 0.86 0.14   -0.7 0.9 0.14   -0.78 0.9 -1.04 UV 0 2.3659 0.885 2.3659 0.885 2.3809 0 2.3809
+QUAD pt_camo_olive -0.78 0.9 -1.04   -0.7 0.9 0.14   -0.64 0.96 0.14   -0.72 0.96 -1.04 UV 0 2.3809 0.885 2.3809 0.885 2.4446 0 2.4446
+TRI pt_camo_olive 0 0.88 0.14   0.64 0.96 0.14   -0.64 0.96 0.14 UV 0.5 0.5 0.756 0.532 0.244 0.532
+TRI pt_camo_olive 0 0.88 0.14   0.7 0.9 0.14   0.64 0.96 0.14 UV 0.5 0.5 0.78 0.508 0.756 0.532
+TRI pt_camo_olive 0 0.88 0.14   0.7 0.86 0.14   0.7 0.9 0.14 UV 0.5 0.5 0.78 0.492 0.78 0.508
+TRI pt_camo_olive 0 0.88 0.14   0.64 0.8 0.14   0.7 0.86 0.14 UV 0.5 0.5 0.756 0.468 0.78 0.492
+TRI pt_camo_olive 0 0.88 0.14   -0.64 0.8 0.14   0.64 0.8 0.14 UV 0.5 0.5 0.244 0.468 0.756 0.468
+TRI pt_camo_olive 0 0.88 0.14   -0.7 0.86 0.14   -0.64 0.8 0.14 UV 0.5 0.5 0.22 0.492 0.244 0.468
+TRI pt_camo_olive 0 0.88 0.14   -0.7 0.9 0.14   -0.7 0.86 0.14 UV 0.5 0.5 0.22 0.508 0.22 0.492
+TRI pt_camo_olive 0 0.88 0.14   -0.64 0.96 0.14   -0.7 0.9 0.14 UV 0.5 0.5 0.244 0.532 0.22 0.508
+BOX pt_camo_charcoal POS 0 0.62 0.34 SIZE 0.76 0.18 0.24
+BOX pt_optics_glass POS 0 0.63 0.465 SIZE 0.58 0.1 0.03
+BOX pt_sensor_cyan POS 0 0.63 0.482 SIZE 0.46 0.025 0.015
+BOX pt_camo_charcoal POS -0.94 0.44 0.34 SIZE 0.24 0.16 0.22 ROT 0 -18 0
+CYL pt_cannon_steel POS -0.88 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 -18 0
+CYL pt_dark_recess POS -0.88 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 -18 0
+CYL pt_cannon_steel POS -0.94 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 -18 0
+CYL pt_dark_recess POS -0.94 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 -18 0
+CYL pt_cannon_steel POS -1 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 -18 0
+CYL pt_dark_recess POS -1 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 -18 0
+BOX pt_camo_charcoal POS 0.94 0.44 0.34 SIZE 0.24 0.16 0.22 ROT 0 18 0
+CYL pt_cannon_steel POS 0.88 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 18 0
+CYL pt_dark_recess POS 0.88 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 18 0
+CYL pt_cannon_steel POS 0.94 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 18 0
+CYL pt_dark_recess POS 0.94 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 18 0
+CYL pt_cannon_steel POS 1 0.54 0.44 RAD 0.034 LEN 0.24 SEG 12 ROT 58 18 0
+CYL pt_dark_recess POS 1 0.6 0.54 RAD 0.024 LEN 0.03 SEG 10 ROT 58 18 0
+QUAD pt_camo_concrete -1 1.24 -3.32   -1 1.24 -1.25   1 1.24 -1.25   1 1.24 -3.32 UV 0 0 0.9315 0 0.9315 0.9 0 0.9
+QUAD pt_camo_concrete 1 1.24 -3.32   1 1.24 -1.25   1.18 1.06 -1.25   1.18 1.06 -3.32 UV 0 0.9 0.9315 0.9 0.9315 1.0146 0 1.0146
+QUAD pt_camo_concrete 1.18 1.06 -3.32   1.18 1.06 -1.25   1.18 0.52 -1.25   1.18 0.52 -3.32 UV 0 1.0146 0.9315 1.0146 0.9315 1.2576 0 1.2576
+QUAD pt_camo_concrete 1.18 0.52 -3.32   1.18 0.52 -1.25   1 0.34 -1.25   1 0.34 -3.32 UV 0 1.2576 0.9315 1.2576 0.9315 1.3721 0 1.3721
+QUAD pt_camo_concrete 1 0.34 -3.32   1 0.34 -1.25   -1 0.34 -1.25   -1 0.34 -3.32 UV 0 1.3721 0.9315 1.3721 0.9315 2.2721 0 2.2721
+QUAD pt_camo_concrete -1 0.34 -3.32   -1 0.34 -1.25   -1.18 0.52 -1.25   -1.18 0.52 -3.32 UV 0 2.2721 0.9315 2.2721 0.9315 2.3867 0 2.3867
+QUAD pt_camo_concrete -1.18 0.52 -3.32   -1.18 0.52 -1.25   -1.18 1.06 -1.25   -1.18 1.06 -3.32 UV 0 2.3867 0.9315 2.3867 0.9315 2.6297 0 2.6297
+QUAD pt_camo_concrete -1.18 1.06 -3.32   -1.18 1.06 -1.25   -1 1.24 -1.25   -1 1.24 -3.32 UV 0 2.6297 0.9315 2.6297 0.9315 2.7442 0 2.7442
+TRI pt_camo_charcoal 0 0.79 -3.32   -1 1.24 -3.32   1 1.24 -3.32 UV 0.5 0.5 0.9 0.68 0.1 0.68
+TRI pt_camo_charcoal 0 0.79 -3.32   1 1.24 -3.32   1.18 1.06 -3.32 UV 0.5 0.5 0.972 0.608 0.9 0.68
+TRI pt_camo_charcoal 0 0.79 -3.32   1.18 1.06 -3.32   1.18 0.52 -3.32 UV 0.5 0.5 0.972 0.392 0.972 0.608
+TRI pt_camo_charcoal 0 0.79 -3.32   1.18 0.52 -3.32   1 0.34 -3.32 UV 0.5 0.5 0.9 0.32 0.972 0.392
+TRI pt_camo_charcoal 0 0.79 -3.32   1 0.34 -3.32   -1 0.34 -3.32 UV 0.5 0.5 0.1 0.32 0.9 0.32
+TRI pt_camo_charcoal 0 0.79 -3.32   -1 0.34 -3.32   -1.18 0.52 -3.32 UV 0.5 0.5 0.028 0.392 0.1 0.32
+TRI pt_camo_charcoal 0 0.79 -3.32   -1.18 0.52 -3.32   -1.18 1.06 -3.32 UV 0.5 0.5 0.028 0.608 0.028 0.392
+TRI pt_camo_charcoal 0 0.79 -3.32   -1.18 1.06 -3.32   -1 1.24 -3.32 UV 0.5 0.5 0.1 0.68 0.028 0.608
+TRI pt_camo_charcoal 0 -0.03 -3.28   -1.02 0.34 -3.28   1.02 0.34 -3.28 UV 0.5 0.5 0.908 0.648 0.092 0.648
+TRI pt_camo_charcoal 0 -0.03 -3.28   1.02 0.34 -3.28   1.18 0.18 -3.28 UV 0.5 0.5 0.972 0.584 0.908 0.648
+TRI pt_camo_charcoal 0 -0.03 -3.28   1.18 0.18 -3.28   1.18 -0.24 -3.28 UV 0.5 0.5 0.972 0.416 0.972 0.584
+TRI pt_camo_charcoal 0 -0.03 -3.28   1.18 -0.24 -3.28   1.02 -0.4 -3.28 UV 0.5 0.5 0.908 0.352 0.972 0.416
+TRI pt_camo_charcoal 0 -0.03 -3.28   1.02 -0.4 -3.28   -1.02 -0.4 -3.28 UV 0.5 0.5 0.092 0.352 0.908 0.352
+TRI pt_camo_charcoal 0 -0.03 -3.28   -1.02 -0.4 -3.28   -1.18 -0.24 -3.28 UV 0.5 0.5 0.028 0.416 0.092 0.352
+TRI pt_camo_charcoal 0 -0.03 -3.28   -1.18 -0.24 -3.28   -1.18 0.18 -3.28 UV 0.5 0.5 0.028 0.584 0.028 0.416
+TRI pt_camo_charcoal 0 -0.03 -3.28   -1.18 0.18 -3.28   -1.02 0.34 -3.28 UV 0.5 0.5 0.092 0.648 0.028 0.584
+BOX pt_camo_olive POS -0.52 1.28 -2.34 SIZE 0.84 0.1 1.62
+BOX pt_camo_charcoal POS -0.52 1.335 -2.34 SIZE 0.68 0.025 1.38
+BOX pt_dark_recess POS -0.52 1.35 -1.78 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -1.805 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS -0.52 1.35 -2 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -2.025 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS -0.52 1.35 -2.22 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -2.245 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS -0.52 1.35 -2.44 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -2.465 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS -0.52 1.35 -2.66 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -2.685 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS -0.52 1.35 -2.88 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS -0.52 1.362 -2.905 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_camo_olive POS 0.52 1.28 -2.34 SIZE 0.84 0.1 1.62
+BOX pt_camo_charcoal POS 0.52 1.335 -2.34 SIZE 0.68 0.025 1.38
+BOX pt_dark_recess POS 0.52 1.35 -1.78 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -1.805 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS 0.52 1.35 -2 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -2.025 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS 0.52 1.35 -2.22 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -2.245 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS 0.52 1.35 -2.44 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -2.465 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS 0.52 1.35 -2.66 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -2.685 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_dark_recess POS 0.52 1.35 -2.88 SIZE 0.56 0.025 0.09
+BOX pt_mech_detail POS 0.52 1.362 -2.905 SIZE 0.58 0.02 0.06 ROT -22 0 0
+BOX pt_camo_slate POS 0 1.26 -2.26 SIZE 0.18 0.09 1.88
+CYL pt_mech_detail POS -0.96 1.3 -3.14 RAD 0.065 LEN 0.14 SEG 12
+CYL pt_cannon_steel POS -0.96 1.78 -3.18 RAD 0.016 LEN 0.92 SEG 8 ROT -6 0 0
+CYL pt_beacon_red POS -0.96 2.24 -3.22 RAD 0.024 LEN 0.05 SEG 8
+CYL pt_mech_detail POS 0.96 1.3 -3.14 RAD 0.065 LEN 0.14 SEG 12
+CYL pt_cannon_steel POS 0.96 1.78 -3.18 RAD 0.016 LEN 0.92 SEG 8 ROT -6 0 0
+CYL pt_beacon_red POS 0.96 2.24 -3.22 RAD 0.024 LEN 0.05 SEG 8
+BOX pt_camo_charcoal POS 0 0.44 -3.35 SIZE 1.88 1.34 0.14
+QUAD pt_aft_panel 0.88 -0.18 -3.425   -0.88 -0.18 -3.425   -0.88 1.06 -3.425   0.88 1.06 -3.425 UV 0 0 1 0 1 1 0 1
+BOX pt_camo_olive POS 0 1.14 -3.38 SIZE 1.94 0.09 0.22
+BOX pt_mech_detail POS 0 -0.26 -3.36 SIZE 1.94 0.12 0.18
+BOX pt_beacon_red POS -0.88 1.15 -3.49 SIZE 0.12 0.05 0.03
+BOX pt_beacon_red POS 0.88 1.15 -3.49 SIZE 0.12 0.05 0.03
+BOX pt_camo_slate POS -1.19 0.74 -0.68 SIZE 0.12 0.62 1.04
+CYL pt_cannon_steel POS -1.24 0.744 -0.43 RAD 0.34 LEN 0.16 SEG 22 ROT 0 0 90
+CYL pt_bronze POS -1.31 0.744 -0.43 RAD 0.27 LEN 0.06 ROT 0 0 90
+CYL pt_mech_detail POS -1.35 0.744 -0.43 RAD 0.21 LEN 0.12 ROT 0 0 90
+BOX pt_mech_detail POS -1.24 0.56 -0.92 SIZE 0.18 0.3 0.44
+BOX pt_camo_charcoal POS -1.17 -0.06 -1.92 SIZE 0.1 0.36 2.38
+CYL pt_cannon_steel POS -1.25 -0.08 -1.92 RAD 0.085 LEN 2.24 SEG 14 ROT 90 0 0
+CYL pt_bronze POS -1.23 0.05 -1.92 RAD 0.036 LEN 2.16 SEG 10 ROT 90 0 0
+CYL pt_mech_detail POS -1.26 -0.08 -1.16 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS -1.32 -0.08 -1.16 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS -1.26 -0.08 -1.68 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS -1.32 -0.08 -1.68 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS -1.26 -0.08 -2.2 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS -1.32 -0.08 -2.2 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS -1.26 -0.08 -2.72 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS -1.32 -0.08 -2.72 SIZE 0.04 0.08 0.06
+BOX pt_mech_detail POS -1.19 0.38 -0.1 SIZE 0.06 0.3 0.46
+BOX pt_camo_slate POS 1.19 0.74 -0.68 SIZE 0.12 0.62 1.04
+CYL pt_cannon_steel POS 1.24 0.744 -0.43 RAD 0.34 LEN 0.16 SEG 22 ROT 0 0 90
+CYL pt_bronze POS 1.31 0.744 -0.43 RAD 0.27 LEN 0.06 ROT 0 0 90
+CYL pt_mech_detail POS 1.35 0.744 -0.43 RAD 0.21 LEN 0.12 ROT 0 0 90
+BOX pt_mech_detail POS 1.24 0.56 -0.92 SIZE 0.18 0.3 0.44
+BOX pt_camo_charcoal POS 1.17 -0.06 -1.92 SIZE 0.1 0.36 2.38
+CYL pt_cannon_steel POS 1.25 -0.08 -1.92 RAD 0.085 LEN 2.24 SEG 14 ROT 90 0 0
+CYL pt_bronze POS 1.23 0.05 -1.92 RAD 0.036 LEN 2.16 SEG 10 ROT 90 0 0
+CYL pt_mech_detail POS 1.26 -0.08 -1.16 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS 1.32 -0.08 -1.16 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS 1.26 -0.08 -1.68 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS 1.32 -0.08 -1.68 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS 1.26 -0.08 -2.2 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS 1.32 -0.08 -2.2 SIZE 0.04 0.08 0.06
+CYL pt_mech_detail POS 1.26 -0.08 -2.72 RAD 0.115 LEN 0.12 SEG 14 ROT 90 0 0
+BOX pt_chrome POS 1.32 -0.08 -2.72 SIZE 0.04 0.08 0.06
+BOX pt_mech_detail POS 1.19 0.38 -0.1 SIZE 0.06 0.3 0.46
+PT turret_yaw_pivot 0 -0.9 -1.3125
+PT trunnion_socket_L 1.24 0.744 -0.43
+PT trunnion_socket_R -1.24 0.744 -0.43
+PT radar_yaw_pivot 0 0.96 -0.46
+PT radar_tilt_pivot 0 1.66 -0.46

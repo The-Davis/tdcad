@@ -313,6 +313,13 @@ public static class LDrawConverter
             {
                 if (File.Exists(c)) return Path.GetFullPath(c);
             }
+            // Legacy unofficial LDraw parts (e.g. x464.dat) graduated to official numbers by dropping the 'x' prefix (464.dat -> 42022.dat)
+            string baseFile = Path.GetFileName(norm);
+            if (baseFile.Length > 5 && (baseFile[0] == 'x' || baseFile[0] == 'X') && char.IsDigit(baseFile[1]))
+            {
+                string stripped = Path.Combine(libRoot, "parts", baseFile[1..]);
+                if (File.Exists(stripped)) return Path.GetFullPath(stripped);
+            }
             return null;
         }
 

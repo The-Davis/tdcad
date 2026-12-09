@@ -30,6 +30,7 @@ public enum DisplayMode
 public enum CoolRenderStyle
 {
     SpaceStudio,
+    GroundOutdoor,
     HangarBay,
     Blueprint,
     ClayModel

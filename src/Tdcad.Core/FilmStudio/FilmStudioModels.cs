@@ -192,7 +192,16 @@ public enum FilmAudioEventKind
     JetAfterburnerIgnite,
     GearAndWingFoldServo,
     Gau20CannonBurst,
-    SonicFlybyWhoosh
+    SonicFlybyWhoosh,
+    // Armored Ground Vehicle & Urban Combat Audio Suite
+    HeadlightRelayClick,
+    DieselEngineRevSurge,
+    TireCornerChirp,
+    TireScreechBrakeHalt,
+    RadarTrackPing,
+    TurretHydraulicSlew,
+    QuadAutocannonRound,
+    PiranhaAerialHit
 }
 
 /// <summary>
@@ -235,7 +244,11 @@ public readonly record struct FilmAudioTelemetry(
     float SpinalMacCharge01,
     int ActiveMissilesCount,
     bool IsAtmosphericJet = false,
-    float Afterburner01 = 0f);
+    float Afterburner01 = 0f,
+    bool IsArmoredGroundVehicle = false,
+    float VehicleRpm01 = 0f,
+    float VehicleSpeed01 = 0f,
+    float TireSkid01 = 0f);
 
 /// <summary>
 /// Named collection of pre-built static sub-assembly scenes ready for GPU upload.

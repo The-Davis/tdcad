@@ -1131,6 +1131,158 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void PartisanGunBuilder_ProducesHighResUrbanCamoArticulatedPodsWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_partisan_guns_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PartisanGunBuilder.BuildStandaloneGunPods(tempDir, updateRootPartisan: false);
+            Assert.Equal(5, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.LeftGunPath));
+            Assert.True(File.Exists(rep.RightGunPath));
+            Assert.InRange(rep.TotalLengthMeters, 7.0, 7.3);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "partisan_camo_urban_slate.png",
+                "partisan_camo_urban_concrete.png",
+                "partisan_camo_urban_charcoal.png",
+                "partisan_cannon_steel.png",
+                "partisan_gun_mech_detail.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Partisan texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            foreach (string podPath in new[] { rep.LeftGunPath, rep.RightGunPath })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(podPath), podPath);
+                Assert.Empty(doc.Diagnostics);
+                Assert.True(doc.Submodels.ContainsKey("partisan_quad_barrels"));
+                Assert.True(doc.Submodels["partisan_quad_barrels"].Count >= 100);
+
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 4_000, $"Expected high-res gun pod (>4k tris), got {scene.Triangles.Count}");
+                Assert.Contains(scene.Points, p => p.Name == "trunnion_pivot");
+                Assert.Contains(scene.Points, p => p.Name == "barrel_spin_axis");
+                Assert.Contains(scene.Points, p => p.Name == "muzzle_top_fire");
+                Assert.Contains(scene.Points, p => p.Name == "shell_ejection_port");
+                Assert.Equal("textures/partisan_camo_urban_slate.png", scene.Materials["pg_camo_slate"].TexturePath);
+                Assert.Equal("textures/partisan_cannon_steel.png", scene.Materials["pg_cannon_steel"].TexturePath);
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PartisanTurretBuilder_ProducesHighResUrbanCamoTurretAndTwoAxisRadarWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_partisan_turret_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PartisanTurretBuilder.BuildStandaloneTurret(tempDir, updateRootPartisan: false);
+            Assert.Equal(3, rep.NewTextureFilesGenerated);
+            Assert.True(File.Exists(rep.TurretPath));
+            Assert.True(rep.RadarPedestalElements >= 20);
+            Assert.True(rep.RadarDishElements >= 60);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "partisan_camo_urban_olive.png",
+                "partisan_radar_face.png",
+                "partisan_turret_aft_panel.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Partisan turret texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.TurretPath), rep.TurretPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("partisan_radar_pedestal"));
+            Assert.True(doc.Submodels.ContainsKey("partisan_radar_dish"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 2_000, $"Expected high-res turret mesh (>2k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "turret_yaw_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "trunnion_socket_L");
+            Assert.Contains(scene.Points, p => p.Name == "trunnion_socket_R");
+            Assert.Contains(scene.Points, p => p.Name == "radar_yaw_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "radar_tilt_pivot");
+            Assert.Equal("textures/partisan_radar_face.png", scene.Materials["pt_radar_face"].TexturePath);
+            Assert.Equal("textures/partisan_turret_aft_panel.png", scene.Materials["pt_aft_panel"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PartisanChassisBuilder_ProducesHighResUrbanCamoChassisAndChevronWheelsWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_partisan_chassis_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = PartisanChassisBuilder.BuildStandaloneChassis(tempDir, updateRootPartisan: false);
+            Assert.Equal(3, rep.NewTextureFilesGenerated);
+            Assert.True(File.Exists(rep.ChassisPath));
+            Assert.True(rep.WheelSubmodelElements >= 150, $"Expected sculpted wheel submodel (>=150 elements), got {rep.WheelSubmodelElements}");
+            Assert.InRange(rep.WheelRadiusMeters, 1.05, 1.12);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "partisan_heavy_tire_tread.png",
+                "partisan_wheel_hub.png",
+                "partisan_chassis_grille.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Partisan chassis texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.ChassisPath), rep.ChassisPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("partisan_wheel"));
+            Assert.Equal(6, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#partisan_wheel"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 10_000, $"Expected high-res 6x6 chassis mesh (>10k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_FL");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_FR");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_ML");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_MR");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_RL");
+            Assert.Contains(scene.Points, p => p.Name == "wheel_hub_RR");
+            Assert.Contains(scene.Points, p => p.Name == "turret_ring_seat");
+            Assert.Contains(scene.Points, p => p.Name == "ground_contact");
+            Assert.Equal("textures/partisan_heavy_tire_tread.png", scene.Materials["pc_tire_rubber"].TexturePath);
+            Assert.Equal("textures/partisan_wheel_hub.png", scene.Materials["pc_wheel_hub"].TexturePath);
+            Assert.Equal("textures/partisan_chassis_grille.png", scene.Materials["pc_grille"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
