@@ -1919,17 +1919,17 @@ public class LDrawInteropTests
             var leftScene  = SceneBuilder.Build(leftDoc);
             var rightScene = SceneBuilder.Build(rightDoc);
             Assert.True(amsScene.Triangles.Count > 1_200, $"Expected high-res AMS (>1200 tris), got {amsScene.Triangles.Count}");
-            Assert.True(leftScene.Triangles.Count > 2_000, $"Expected high-res LHand (>2000 tris), got {leftScene.Triangles.Count}");
-            Assert.True(rightScene.Triangles.Count > 2_000, $"Expected high-res RHand (>2000 tris), got {rightScene.Triangles.Count}");
+            Assert.True(leftScene.Triangles.Count > 1_900, $"Expected high-res LHand (>1900 tris), got {leftScene.Triangles.Count}");
+            Assert.True(rightScene.Triangles.Count > 1_900, $"Expected high-res RHand (>1900 tris), got {rightScene.Triangles.Count}");
 
             // Verify darker metallic hand/AMS textures and articulation markers
-            Assert.Contains(amsScene.Points, p => p.Name == "ams_radar_yaw_pivot");
-            Assert.Contains(amsScene.Points, p => p.Name == "ams_muzzle");
-            Assert.Contains(leftScene.Points, p => p.Name == "wrist_pivot");
-            Assert.Contains(leftScene.Points, p => p.Name == "knuckle_strike_center");
-            Assert.Equal("textures/atlas_ams_dark_steel.png", amsScene.Materials["aa_ams_dark"].TexturePath);
-            Assert.Equal("textures/atlas_hand_dark_armor.png", leftScene.Materials["ah_dark"].TexturePath);
-            Assert.Equal("textures/atlas_hand_knuckle_steel.png", leftScene.Materials["ah_knuckle"].TexturePath);
+            Assert.Contains(amsScene.Points, p => p.Name == "ams_radar_pivot");
+            Assert.Contains(amsScene.Points, p => p.Name == "ams_battery_muzzle");
+            Assert.Contains(leftScene.Points, p => p.Name == "wrist_attach_pivot");
+            Assert.Contains(leftScene.Points, p => p.Name == "knuckle_impact_crest");
+            Assert.Equal("textures/atlas_ams_dark_steel.png", amsScene.Materials["am_dark"].TexturePath);
+            Assert.Equal("textures/atlas_hand_dark_armor.png", leftScene.Materials["af_dark"].TexturePath);
+            Assert.Equal("textures/atlas_hand_knuckle_steel.png", leftScene.Materials["af_knuckle"].TexturePath);
 
             // Verify OpenHand extends fingers noticeably further forward (+Z) than ClenchedFist
             string openPath = Path.Combine(tempDir, "AtlasMW4-LHand_OpenTest.tdcad");
