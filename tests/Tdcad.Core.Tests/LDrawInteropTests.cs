@@ -2004,6 +2004,46 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void VigilantFrigate_ConvertsWithZeroMissingPartsAndValidBounds()
+    {
+        string? wsRoot = FindWorkspaceRoot();
+        Assert.NotNull(wsRoot);
+
+        string vigilantDir = Path.Combine(wsRoot!, "models", "Starships", "Vigilant Class Frigate");
+        string ldrPath = Path.Combine(vigilantDir, "Vigilant.ldr");
+        string tdcadPath = Path.Combine(vigilantDir, "Vigilant.tdcad");
+        Assert.True(File.Exists(ldrPath), $"Missing {ldrPath}");
+        Assert.True(File.Exists(tdcadPath), $"Missing {tdcadPath}");
+
+        var opts = new LDrawImportOptions
+        {
+            LDrawLibraryRoot = Path.Combine(wsRoot!, "ldraw"),
+            LduToMeters = 0.10,
+            StripLegoStuds = true,
+            WeldInternalFaces = true,
+            ModernizeSciFiMaterials = true
+        };
+
+        var (src, _, rep) = LDrawConverter.ConvertModelToTdcad(ldrPath, opts);
+        Assert.Empty(rep.MissingParts);
+
+        Assert.Equal(28, rep.PartInstances.Count(p => p.PartName.Equals("X978.DAT", StringComparison.OrdinalIgnoreCase)));
+        Assert.Equal(4, rep.PartInstances.Count(p => p.PartName.Equals("clickit3.dat", StringComparison.OrdinalIgnoreCase)));
+
+        var parsed = TdcadParser.Parse(src);
+        Assert.Empty(parsed.Diagnostics);
+        Assert.True(SceneBuilder.Build(parsed).Triangles.Count > 1000);
+
+        Assert.InRange(rep.BoundsMeters.Size.X, 20.0, 24.0);
+        Assert.InRange(rep.BoundsMeters.Size.Y, 18.0, 22.0);
+        Assert.InRange(rep.BoundsMeters.Size.Z, 80.0, 85.0);
+
+        var diskDoc = TdcadParser.Parse(File.ReadAllText(tdcadPath), tdcadPath);
+        Assert.Empty(diskDoc.Diagnostics);
+        Assert.Equal(3, diskDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count());
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
