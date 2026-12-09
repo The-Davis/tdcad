@@ -1283,6 +1283,178 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void Arrow4MissileBuilder_ProducesDeployedAndStowedArticulatedArtilleryMissilesWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_arrow4_msl_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = Arrow4MissileBuilder.BuildStandaloneMissiles(tempDir);
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.DeployedMissilePath));
+            Assert.True(File.Exists(rep.StowedMissilePath));
+            Assert.InRange(rep.TotalLengthMeters, 6.5, 6.85);
+            Assert.InRange(rep.BodyDiameterMeters, 0.58, 0.66);
+            Assert.InRange(rep.DeployedFinSpanMeters, 1.9, 2.2);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "arrow4_nose_crimson.png",
+                "arrow4_body_armor.png",
+                "arrow4_fin_composite.png",
+                "arrow4_nozzle_glow.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Arrow IV missile texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 2048);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var depDoc = TdcadParser.Parse(File.ReadAllText(rep.DeployedMissilePath), rep.DeployedMissilePath);
+            var stoDoc = TdcadParser.Parse(File.ReadAllText(rep.StowedMissilePath), rep.StowedMissilePath);
+            Assert.Empty(depDoc.Diagnostics);
+            Assert.Empty(stoDoc.Diagnostics);
+
+            Assert.True(depDoc.Submodels.ContainsKey("arrow4_tail_fin"));
+            Assert.True(depDoc.Submodels.ContainsKey("arrow4_canard_fin"));
+            Assert.Equal(4, depDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_tail_fin"));
+            Assert.Equal(4, depDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_canard_fin"));
+
+            var depScene = SceneBuilder.Build(depDoc);
+            var stoScene = SceneBuilder.Build(stoDoc);
+            Assert.True(depScene.Triangles.Count > 2_000, $"Expected high-res Arrow IV missile mesh (>2k tris), got {depScene.Triangles.Count}");
+            // Stowed missile width fits tightly inside the 1.125 m launcher tube; deployed fins expand dramatically!
+            Assert.True(stoScene.TotalBounds.Size.X < 0.85, $"Stowed missile too wide for launcher tube: {stoScene.TotalBounds.Size.X:0.00} m");
+            Assert.True(depScene.TotalBounds.Size.X > 1.35, $"Deployed fins should expand significantly: {depScene.TotalBounds.Size.X:0.00} m");
+            Assert.Contains(depScene.Points, p => p.Name == "nose_tip");
+            Assert.Contains(depScene.Points, p => p.Name == "exhaust_nozzle");
+            Assert.Equal("textures/arrow4_nose_crimson.png", depScene.Materials["a4_nose_crimson"].TexturePath);
+            Assert.Equal("textures/arrow4_body_armor.png", depScene.Materials["a4_body_armor"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void Arrow4RackBuilder_ProducesMuddyCamoHollowRacksArticulatedDoorsAndLoadedMissiles()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_arrow4_racks_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = Arrow4RackBuilder.BuildStandaloneRacks(tempDir, updateRootTank: false);
+            Assert.Equal(4, rep.NewTextureFilesGenerated);
+            Assert.True(File.Exists(rep.UpperRackPath));
+            Assert.True(File.Exists(rep.LowerRackPath));
+            Assert.True(File.Exists(rep.UpperRackOpenPath));
+            Assert.True(File.Exists(rep.LowerRackOpenPath));
+            Assert.True(rep.FrontDoorElements >= 12);
+            Assert.True(rep.RearDoorElements >= 10);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "arrow4_camo_muddy_olive.png",
+                "arrow4_camo_dark_armor.png",
+                "arrow4_blast_door.png",
+                "arrow4_launcher_louver.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Arrow IV rack texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            foreach (string rackPath in new[] { rep.UpperRackPath, rep.LowerRackPath, rep.UpperRackOpenPath, rep.LowerRackOpenPath })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(rackPath), rackPath);
+                Assert.Empty(doc.Diagnostics);
+                Assert.True(doc.Submodels.ContainsKey("arrow4_front_door"));
+                Assert.True(doc.Submodels.ContainsKey("arrow4_rear_door"));
+                // Verify each launcher tube embeds the stowed Arrow IV rocket sub-model!
+                Assert.Contains(doc.Lines.Select(l => l.Element).OfType<RefElement>(),
+                    r => r.Target.Equals(Arrow4MissileBuilder.StowedFileName, StringComparison.OrdinalIgnoreCase));
+
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 2_500, $"Expected high-res loaded rack mesh (>2.5k tris), got {scene.Triangles.Count}");
+                Assert.Contains(scene.Points, p => p.Name == "front_door_hinge");
+                Assert.Contains(scene.Points, p => p.Name == "rear_door_hinge");
+                Assert.Contains(scene.Points, p => p.Name == "launch_muzzle");
+                Assert.Contains(scene.Points, p => p.Name == "backblast_exit");
+                Assert.Equal("textures/arrow4_camo_muddy_olive.png", scene.Materials["ar_camo_muddy"].TexturePath);
+                Assert.Equal("textures/arrow4_blast_door.png", scene.Materials["ar_blast_door"].TexturePath);
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void Arrow4ChassisBuilder_ProducesMuddyCamoTrackedChassisWithArticulatedTracksWheelsAndSideTurrets()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_arrow4_chassis_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = Arrow4ChassisBuilder.BuildStandaloneChassis(tempDir, updateRootTank: false);
+            Assert.Equal(3, rep.NewTextureFilesGenerated);
+            Assert.True(File.Exists(rep.ChassisPath));
+            Assert.Equal(12, rep.RoadwheelCount);
+            Assert.Equal(4, rep.SprocketCount);
+            Assert.Equal(112, rep.TrackLinkCount);
+            Assert.InRange(rep.TrackLoopPerimeterMeters, 17.5, 20.0);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "arrow4_camo_muddy_skirt.png",
+                "arrow4_track_steel.png",
+                "arrow4_turntable_deck.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Arrow IV chassis texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.ChassisPath), rep.ChassisPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("arrow4_roadwheel"));
+            Assert.True(doc.Submodels.ContainsKey("arrow4_drive_sprocket"));
+            Assert.True(doc.Submodels.ContainsKey("arrow4_track_link"));
+            Assert.True(doc.Submodels.ContainsKey("arrow4_side_laser_turret"));
+            Assert.Equal(12, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_roadwheel"));
+            Assert.Equal(4, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_drive_sprocket"));
+            Assert.Equal(112, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_track_link"));
+            Assert.Equal(2, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#arrow4_side_laser_turret"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 15_000, $"Expected high-res tracked chassis (>15k tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "side_laser_pivot_L");
+            Assert.Contains(scene.Points, p => p.Name == "side_laser_pivot_R");
+            Assert.Contains(scene.Points, p => p.Name == "turntable_yaw_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "ground_contact");
+            Assert.Contains(scene.Points, p => p.Name == "med_laser_muzzle_L");
+            Assert.Contains(scene.Points, p => p.Name == "med_laser_muzzle_R");
+            Assert.Equal("textures/arrow4_camo_muddy_skirt.png", scene.Materials["ac_camo_skirt"].TexturePath);
+            Assert.Equal("textures/arrow4_track_steel.png", scene.Materials["ac_track_steel"].TexturePath);
+            Assert.Equal("textures/arrow4_turntable_deck.png", scene.Materials["ac_turntable"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

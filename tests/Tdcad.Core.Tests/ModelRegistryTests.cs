@@ -53,13 +53,27 @@ public class ModelRegistryTests
         Assert.Equal(1.0, partisan.RealMetersPerCadUnit, 3);
         Assert.Equal(1.0, reg.GetRelativeScaleFactor("partisan_aa_vehicle", "f16_piranha"), 3);
 
-        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle" })
+        var arrow4 = reg.GetById("arrow_iv_assault_vehicle");
+        Assert.NotNull(arrow4);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, arrow4!.ScaleClass);
+        Assert.InRange(arrow4.CanonicalLengthMeters, 10.0, 10.15);
+        Assert.Equal(1.0, arrow4.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("arrow_iv_assault_vehicle", "partisan_aa_vehicle"), 3);
+
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
             Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");
             var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
             Assert.Empty(doc.Diagnostics);
         }
+
+        // Verify Arrow-IVTank preserves 9 external sub-model REFs (1 chassis + 4 lower racks + 4 upper racks) and inlined 43898.dat
+        string arrowPath = reg.ResolveAbsoluteModelPath("arrow_iv_assault_vehicle", modelsDir);
+        string arrowText = File.ReadAllText(arrowPath);
+        Assert.DoesNotContain("43898", arrowText, StringComparison.OrdinalIgnoreCase);
+        var arrowDoc = TdcadParser.Parse(arrowText, arrowPath);
+        Assert.Equal(9, arrowDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Count());
     }
 
     [Fact]

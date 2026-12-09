@@ -1,0 +1,612 @@
+﻿# ============================================================================
+# ARROW IV ASSAULT VEHICLE — MODERNIZED HEAVY TRACKED ARTILLERY CHASSIS
+# Muddy Field Camouflage + Dark-Gray Armor, 12 Roadwheels, 4 Toothed Sprockets,
+# 112 Articulated 3D Track Links, 2 Rotating Side Small-Laser Turrets, Fixed
+# Forward Twin Medium-Laser Battery & Exposed-Gear Artillery Turntable Pedestal
+# ============================================================================
+UNIT meters
+
+MAT ac_camo_muddy COLOR #F5F5F0 ROUGH 0.62 METAL 0.28 TEXTURE "textures/arrow4_camo_muddy_olive.png"
+MAT ac_camo_skirt COLOR #F5F5F0 ROUGH 0.66 METAL 0.26 TEXTURE "textures/arrow4_camo_muddy_skirt.png"
+MAT ac_dark_armor COLOR #F5F5FA ROUGH 0.5 METAL 0.56 TEXTURE "textures/arrow4_camo_dark_armor.png"
+MAT ac_track_steel COLOR #F5F5F5 ROUGH 0.68 METAL 0.64 TEXTURE "textures/arrow4_track_steel.png"
+MAT ac_turntable COLOR #F5F5FA ROUGH 0.44 METAL 0.72 TEXTURE "textures/arrow4_turntable_deck.png"
+MAT ac_louver COLOR #F5F5FA ROUGH 0.46 METAL 0.68 TEXTURE "textures/arrow4_launcher_louver.png"
+MAT ac_steel COLOR #61666E ROUGH 0.34 METAL 0.86
+MAT ac_gunmetal COLOR #383D45 ROUGH 0.32 METAL 0.88
+MAT ac_rubber COLOR #242424 ROUGH 0.88 METAL 0.06
+MAT ac_bronze COLOR #997042 ROUGH 0.28 METAL 0.88
+MAT ac_chrome COLOR #D1DBE6 ROUGH 0.14 METAL 0.96
+MAT ac_armor_glass COLOR #244761 ROUGH 0.08 METAL 0.62
+MAT ac_laser_cyan COLOR #2EF5E0 ROUGH 0.1 METAL 0.12 EMISSIVE 3.2
+MAT ac_laser_ruby COLOR #FF3D24 ROUGH 0.1 METAL 0.12 EMISSIVE 3.4
+MAT ac_headlamp COLOR #FFF5D1 ROUGH 0.12 METAL 0.1 EMISSIVE 3.4
+MAT ac_taillight COLOR #FF2E1F ROUGH 0.14 METAL 0.1 EMISSIVE 2.8
+LAYER arrow4_chassis_hull
+LAYER arrow4_chassis_tracks
+LAYER arrow4_chassis_wheels
+LAYER arrow4_chassis_weapons
+BEGIN SUBMODEL arrow4_roadwheel
+  CYL ac_rubber POS -0.24 0 0 RAD 0.43 LEN 0.24 SEG 22 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_dark_armor POS -0.24 0 0 RAD 0.365 LEN 0.26 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_rubber POS 0.24 0 0 RAD 0.43 LEN 0.24 SEG 22 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_dark_armor POS 0.24 0 0 RAD 0.365 LEN 0.26 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_steel POS 0 0 0 RAD 0.19 LEN 0.72 SEG 18 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_bronze POS 0.36 0 0 RAD 0.145 LEN 0.08 SEG 16 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_steel POS 0.41 0 0 RAD 0.095 LEN 0.06 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 0 0.24 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 0.2078 0.12 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 0.2078 -0.12 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 0 -0.24 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 -0.2078 -0.12 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+  BOX ac_chrome POS 0.38 -0.2078 0.12 SIZE 0.04 0.045 0.045 LAYER arrow4_chassis_wheels
+END SUBMODEL
+BEGIN SUBMODEL arrow4_drive_sprocket
+  CYL ac_steel POS -0.28 0 0 RAD 0.39 LEN 0.1 SEG 22 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_steel POS 0.28 0 0 RAD 0.39 LEN 0.1 SEG 22 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_dark_armor POS 0 0 0 RAD 0.28 LEN 0.72 SEG 18 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  CYL ac_bronze POS 0.39 0 0 RAD 0.18 LEN 0.1 SEG 16 ROT 0 0 90 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0 0.43 SIZE 0.085 0.11 0.075 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0 0.43 SIZE 0.085 0.11 0.075 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0.215 0.3724 SIZE 0.085 0.11 0.075 ROT -30 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0.215 0.3724 SIZE 0.085 0.11 0.075 ROT -30 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0.3724 0.215 SIZE 0.085 0.11 0.075 ROT -60 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0.3724 0.215 SIZE 0.085 0.11 0.075 ROT -60 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0.43 0 SIZE 0.085 0.11 0.075 ROT -90 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0.43 0 SIZE 0.085 0.11 0.075 ROT -90 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0.3724 -0.215 SIZE 0.085 0.11 0.075 ROT -120 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0.3724 -0.215 SIZE 0.085 0.11 0.075 ROT -120 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0.215 -0.3724 SIZE 0.085 0.11 0.075 ROT -150 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0.215 -0.3724 SIZE 0.085 0.11 0.075 ROT -150 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 0 -0.43 SIZE 0.085 0.11 0.075 ROT -180 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 0 -0.43 SIZE 0.085 0.11 0.075 ROT -180 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 -0.215 -0.3724 SIZE 0.085 0.11 0.075 ROT -210 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 -0.215 -0.3724 SIZE 0.085 0.11 0.075 ROT -210 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 -0.3724 -0.215 SIZE 0.085 0.11 0.075 ROT -240 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 -0.3724 -0.215 SIZE 0.085 0.11 0.075 ROT -240 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 -0.43 0 SIZE 0.085 0.11 0.075 ROT -270 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 -0.43 0 SIZE 0.085 0.11 0.075 ROT -270 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 -0.3724 0.215 SIZE 0.085 0.11 0.075 ROT -300 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 -0.3724 0.215 SIZE 0.085 0.11 0.075 ROT -300 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS -0.28 -0.215 0.3724 SIZE 0.085 0.11 0.075 ROT -330 0 0 LAYER arrow4_chassis_wheels
+  BOX ac_steel POS 0.28 -0.215 0.3724 SIZE 0.085 0.11 0.075 ROT -330 0 0 LAYER arrow4_chassis_wheels
+END SUBMODEL
+BEGIN SUBMODEL arrow4_track_link
+  BOX ac_track_steel POS 0 0 0 SIZE 0.92 0.055 0.25 LAYER arrow4_chassis_tracks
+  BOX ac_rubber POS -0.24 0.042 0 SIZE 0.32 0.036 0.17 LAYER arrow4_chassis_tracks
+  BOX ac_rubber POS 0.24 0.042 0 SIZE 0.32 0.036 0.17 LAYER arrow4_chassis_tracks
+  CYL ac_steel POS 0 0 0.13 RAD 0.026 LEN 0.96 SEG 8 ROT 0 0 90 LAYER arrow4_chassis_tracks
+  BOX ac_steel POS 0 -0.055 0 SIZE 0.065 0.075 0.11 LAYER arrow4_chassis_tracks
+END SUBMODEL
+BEGIN SUBMODEL arrow4_side_laser_turret
+  CYL ac_steel POS 0 0.04 0 RAD 0.56 LEN 0.08 SEG 22 LAYER arrow4_chassis_weapons
+  CYL ac_bronze POS 0 0.09 0 RAD 0.52 LEN 0.04 SEG 22 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.5 0.11 0   0.4755 0.11 0.1545   0.4558 0.2411 0.1481   0.4793 0.2411 0 UV 0 0 0.05 0 0.05 0.2 0 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4755 0.11 0.1545   0.4045 0.11 0.2939   0.3877 0.2411 0.2817   0.4558 0.2411 0.1481 UV 0.05 0 0.1 0 0.1 0.2 0.05 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4045 0.11 0.2939   0.2939 0.11 0.4045   0.2817 0.2411 0.3877   0.3877 0.2411 0.2817 UV 0.1 0 0.15 0 0.15 0.2 0.1 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2939 0.11 0.4045   0.1545 0.11 0.4755   0.1481 0.2411 0.4558   0.2817 0.2411 0.3877 UV 0.15 0 0.2 0 0.2 0.2 0.15 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1545 0.11 0.4755   0 0.11 0.5   0 0.2411 0.4793   0.1481 0.2411 0.4558 UV 0.2 0 0.25 0 0.25 0.2 0.2 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.11 0.5   -0.1545 0.11 0.4755   -0.1481 0.2411 0.4558   0 0.2411 0.4793 UV 0.25 0 0.3 0 0.3 0.2 0.25 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1545 0.11 0.4755   -0.2939 0.11 0.4045   -0.2817 0.2411 0.3877   -0.1481 0.2411 0.4558 UV 0.3 0 0.35 0 0.35 0.2 0.3 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2939 0.11 0.4045   -0.4045 0.11 0.2939   -0.3877 0.2411 0.2817   -0.2817 0.2411 0.3877 UV 0.35 0 0.4 0 0.4 0.2 0.35 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4045 0.11 0.2939   -0.4755 0.11 0.1545   -0.4558 0.2411 0.1481   -0.3877 0.2411 0.2817 UV 0.4 0 0.45 0 0.45 0.2 0.4 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4755 0.11 0.1545   -0.5 0.11 0   -0.4793 0.2411 0   -0.4558 0.2411 0.1481 UV 0.45 0 0.5 0 0.5 0.2 0.45 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.5 0.11 0   -0.4755 0.11 -0.1545   -0.4558 0.2411 -0.1481   -0.4793 0.2411 0 UV 0.5 0 0.55 0 0.55 0.2 0.5 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4755 0.11 -0.1545   -0.4045 0.11 -0.2939   -0.3877 0.2411 -0.2817   -0.4558 0.2411 -0.1481 UV 0.55 0 0.6 0 0.6 0.2 0.55 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4045 0.11 -0.2939   -0.2939 0.11 -0.4045   -0.2817 0.2411 -0.3877   -0.3877 0.2411 -0.2817 UV 0.6 0 0.65 0 0.65 0.2 0.6 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2939 0.11 -0.4045   -0.1545 0.11 -0.4755   -0.1481 0.2411 -0.4558   -0.2817 0.2411 -0.3877 UV 0.65 0 0.7 0 0.7 0.2 0.65 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1545 0.11 -0.4755   0 0.11 -0.5   0 0.2411 -0.4793   -0.1481 0.2411 -0.4558 UV 0.7 0 0.75 0 0.75 0.2 0.7 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.11 -0.5   0.1545 0.11 -0.4755   0.1481 0.2411 -0.4558   0 0.2411 -0.4793 UV 0.75 0 0.8 0 0.8 0.2 0.75 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1545 0.11 -0.4755   0.2939 0.11 -0.4045   0.2817 0.2411 -0.3877   0.1481 0.2411 -0.4558 UV 0.8 0 0.85 0 0.85 0.2 0.8 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2939 0.11 -0.4045   0.4045 0.11 -0.2939   0.3877 0.2411 -0.2817   0.2817 0.2411 -0.3877 UV 0.85 0 0.9 0 0.9 0.2 0.85 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4045 0.11 -0.2939   0.4755 0.11 -0.1545   0.4558 0.2411 -0.1481   0.3877 0.2411 -0.2817 UV 0.9 0 0.95 0 0.95 0.2 0.9 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4755 0.11 -0.1545   0.5 0.11 0   0.4793 0.2411 0   0.4558 0.2411 -0.1481 UV 0.95 0 1 0 1 0.2 0.95 0.2 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4793 0.2411 0   0.4558 0.2411 0.1481   0.3983 0.3613 0.1294   0.4188 0.3613 0 UV 0 0.2 0.05 0.2 0.05 0.4 0 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4558 0.2411 0.1481   0.3877 0.2411 0.2817   0.3388 0.3613 0.2461   0.3983 0.3613 0.1294 UV 0.05 0.2 0.1 0.2 0.1 0.4 0.05 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3877 0.2411 0.2817   0.2817 0.2411 0.3877   0.2461 0.3613 0.3388   0.3388 0.3613 0.2461 UV 0.1 0.2 0.15 0.2 0.15 0.4 0.1 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2817 0.2411 0.3877   0.1481 0.2411 0.4558   0.1294 0.3613 0.3983   0.2461 0.3613 0.3388 UV 0.15 0.2 0.2 0.2 0.2 0.4 0.15 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1481 0.2411 0.4558   0 0.2411 0.4793   0 0.3613 0.4188   0.1294 0.3613 0.3983 UV 0.2 0.2 0.25 0.2 0.25 0.4 0.2 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.2411 0.4793   -0.1481 0.2411 0.4558   -0.1294 0.3613 0.3983   0 0.3613 0.4188 UV 0.25 0.2 0.3 0.2 0.3 0.4 0.25 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1481 0.2411 0.4558   -0.2817 0.2411 0.3877   -0.2461 0.3613 0.3388   -0.1294 0.3613 0.3983 UV 0.3 0.2 0.35 0.2 0.35 0.4 0.3 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2817 0.2411 0.3877   -0.3877 0.2411 0.2817   -0.3388 0.3613 0.2461   -0.2461 0.3613 0.3388 UV 0.35 0.2 0.4 0.2 0.4 0.4 0.35 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3877 0.2411 0.2817   -0.4558 0.2411 0.1481   -0.3983 0.3613 0.1294   -0.3388 0.3613 0.2461 UV 0.4 0.2 0.45 0.2 0.45 0.4 0.4 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4558 0.2411 0.1481   -0.4793 0.2411 0   -0.4188 0.3613 0   -0.3983 0.3613 0.1294 UV 0.45 0.2 0.5 0.2 0.5 0.4 0.45 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4793 0.2411 0   -0.4558 0.2411 -0.1481   -0.3983 0.3613 -0.1294   -0.4188 0.3613 0 UV 0.5 0.2 0.55 0.2 0.55 0.4 0.5 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4558 0.2411 -0.1481   -0.3877 0.2411 -0.2817   -0.3388 0.3613 -0.2461   -0.3983 0.3613 -0.1294 UV 0.55 0.2 0.6 0.2 0.6 0.4 0.55 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3877 0.2411 -0.2817   -0.2817 0.2411 -0.3877   -0.2461 0.3613 -0.3388   -0.3388 0.3613 -0.2461 UV 0.6 0.2 0.65 0.2 0.65 0.4 0.6 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2817 0.2411 -0.3877   -0.1481 0.2411 -0.4558   -0.1294 0.3613 -0.3983   -0.2461 0.3613 -0.3388 UV 0.65 0.2 0.7 0.2 0.7 0.4 0.65 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1481 0.2411 -0.4558   0 0.2411 -0.4793   0 0.3613 -0.4188   -0.1294 0.3613 -0.3983 UV 0.7 0.2 0.75 0.2 0.75 0.4 0.7 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.2411 -0.4793   0.1481 0.2411 -0.4558   0.1294 0.3613 -0.3983   0 0.3613 -0.4188 UV 0.75 0.2 0.8 0.2 0.8 0.4 0.75 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1481 0.2411 -0.4558   0.2817 0.2411 -0.3877   0.2461 0.3613 -0.3388   0.1294 0.3613 -0.3983 UV 0.8 0.2 0.85 0.2 0.85 0.4 0.8 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2817 0.2411 -0.3877   0.3877 0.2411 -0.2817   0.3388 0.3613 -0.2461   0.2461 0.3613 -0.3388 UV 0.85 0.2 0.9 0.2 0.9 0.4 0.85 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3877 0.2411 -0.2817   0.4558 0.2411 -0.1481   0.3983 0.3613 -0.1294   0.3388 0.3613 -0.2461 UV 0.9 0.2 0.95 0.2 0.95 0.4 0.9 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4558 0.2411 -0.1481   0.4793 0.2411 0   0.4188 0.3613 0   0.3983 0.3613 -0.1294 UV 0.95 0.2 1 0.2 1 0.4 0.95 0.4 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.4188 0.3613 0   0.3983 0.3613 0.1294   0.3077 0.4607 0.1   0.3235 0.4607 0 UV 0 0.4 0.05 0.4 0.05 0.6 0 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3983 0.3613 0.1294   0.3388 0.3613 0.2461   0.2617 0.4607 0.1902   0.3077 0.4607 0.1 UV 0.05 0.4 0.1 0.4 0.1 0.6 0.05 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3388 0.3613 0.2461   0.2461 0.3613 0.3388   0.1902 0.4607 0.2617   0.2617 0.4607 0.1902 UV 0.1 0.4 0.15 0.4 0.15 0.6 0.1 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2461 0.3613 0.3388   0.1294 0.3613 0.3983   0.1 0.4607 0.3077   0.1902 0.4607 0.2617 UV 0.15 0.4 0.2 0.4 0.2 0.6 0.15 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1294 0.3613 0.3983   0 0.3613 0.4188   0 0.4607 0.3235   0.1 0.4607 0.3077 UV 0.2 0.4 0.25 0.4 0.25 0.6 0.2 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.3613 0.4188   -0.1294 0.3613 0.3983   -0.1 0.4607 0.3077   0 0.4607 0.3235 UV 0.25 0.4 0.3 0.4 0.3 0.6 0.25 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1294 0.3613 0.3983   -0.2461 0.3613 0.3388   -0.1902 0.4607 0.2617   -0.1 0.4607 0.3077 UV 0.3 0.4 0.35 0.4 0.35 0.6 0.3 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2461 0.3613 0.3388   -0.3388 0.3613 0.2461   -0.2617 0.4607 0.1902   -0.1902 0.4607 0.2617 UV 0.35 0.4 0.4 0.4 0.4 0.6 0.35 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3388 0.3613 0.2461   -0.3983 0.3613 0.1294   -0.3077 0.4607 0.1   -0.2617 0.4607 0.1902 UV 0.4 0.4 0.45 0.4 0.45 0.6 0.4 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3983 0.3613 0.1294   -0.4188 0.3613 0   -0.3235 0.4607 0   -0.3077 0.4607 0.1 UV 0.45 0.4 0.5 0.4 0.5 0.6 0.45 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.4188 0.3613 0   -0.3983 0.3613 -0.1294   -0.3077 0.4607 -0.1   -0.3235 0.4607 0 UV 0.5 0.4 0.55 0.4 0.55 0.6 0.5 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3983 0.3613 -0.1294   -0.3388 0.3613 -0.2461   -0.2617 0.4607 -0.1902   -0.3077 0.4607 -0.1 UV 0.55 0.4 0.6 0.4 0.6 0.6 0.55 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3388 0.3613 -0.2461   -0.2461 0.3613 -0.3388   -0.1902 0.4607 -0.2617   -0.2617 0.4607 -0.1902 UV 0.6 0.4 0.65 0.4 0.65 0.6 0.6 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2461 0.3613 -0.3388   -0.1294 0.3613 -0.3983   -0.1 0.4607 -0.3077   -0.1902 0.4607 -0.2617 UV 0.65 0.4 0.7 0.4 0.7 0.6 0.65 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1294 0.3613 -0.3983   0 0.3613 -0.4188   0 0.4607 -0.3235   -0.1 0.4607 -0.3077 UV 0.7 0.4 0.75 0.4 0.75 0.6 0.7 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.3613 -0.4188   0.1294 0.3613 -0.3983   0.1 0.4607 -0.3077   0 0.4607 -0.3235 UV 0.75 0.4 0.8 0.4 0.8 0.6 0.75 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1294 0.3613 -0.3983   0.2461 0.3613 -0.3388   0.1902 0.4607 -0.2617   0.1 0.4607 -0.3077 UV 0.8 0.4 0.85 0.4 0.85 0.6 0.8 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2461 0.3613 -0.3388   0.3388 0.3613 -0.2461   0.2617 0.4607 -0.1902   0.1902 0.4607 -0.2617 UV 0.85 0.4 0.9 0.4 0.9 0.6 0.85 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3388 0.3613 -0.2461   0.3983 0.3613 -0.1294   0.3077 0.4607 -0.1   0.2617 0.4607 -0.1902 UV 0.9 0.4 0.95 0.4 0.95 0.6 0.9 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3983 0.3613 -0.1294   0.4188 0.3613 0   0.3235 0.4607 0   0.3077 0.4607 -0.1 UV 0.95 0.4 1 0.4 1 0.6 0.95 0.6 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3235 0.4607 0   0.3077 0.4607 0.1   0.1916 0.531 0.0623   0.2015 0.531 0 UV 0 0.6 0.05 0.6 0.05 0.8 0 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3077 0.4607 0.1   0.2617 0.4607 0.1902   0.163 0.531 0.1184   0.1916 0.531 0.0623 UV 0.05 0.6 0.1 0.6 0.1 0.8 0.05 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2617 0.4607 0.1902   0.1902 0.4607 0.2617   0.1184 0.531 0.163   0.163 0.531 0.1184 UV 0.1 0.6 0.15 0.6 0.15 0.8 0.1 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1902 0.4607 0.2617   0.1 0.4607 0.3077   0.0623 0.531 0.1916   0.1184 0.531 0.163 UV 0.15 0.6 0.2 0.6 0.2 0.8 0.15 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1 0.4607 0.3077   0 0.4607 0.3235   0 0.531 0.2015   0.0623 0.531 0.1916 UV 0.2 0.6 0.25 0.6 0.25 0.8 0.2 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.4607 0.3235   -0.1 0.4607 0.3077   -0.0623 0.531 0.1916   0 0.531 0.2015 UV 0.25 0.6 0.3 0.6 0.3 0.8 0.25 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1 0.4607 0.3077   -0.1902 0.4607 0.2617   -0.1184 0.531 0.163   -0.0623 0.531 0.1916 UV 0.3 0.6 0.35 0.6 0.35 0.8 0.3 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1902 0.4607 0.2617   -0.2617 0.4607 0.1902   -0.163 0.531 0.1184   -0.1184 0.531 0.163 UV 0.35 0.6 0.4 0.6 0.4 0.8 0.35 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2617 0.4607 0.1902   -0.3077 0.4607 0.1   -0.1916 0.531 0.0623   -0.163 0.531 0.1184 UV 0.4 0.6 0.45 0.6 0.45 0.8 0.4 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3077 0.4607 0.1   -0.3235 0.4607 0   -0.2015 0.531 0   -0.1916 0.531 0.0623 UV 0.45 0.6 0.5 0.6 0.5 0.8 0.45 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3235 0.4607 0   -0.3077 0.4607 -0.1   -0.1916 0.531 -0.0623   -0.2015 0.531 0 UV 0.5 0.6 0.55 0.6 0.55 0.8 0.5 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.3077 0.4607 -0.1   -0.2617 0.4607 -0.1902   -0.163 0.531 -0.1184   -0.1916 0.531 -0.0623 UV 0.55 0.6 0.6 0.6 0.6 0.8 0.55 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2617 0.4607 -0.1902   -0.1902 0.4607 -0.2617   -0.1184 0.531 -0.163   -0.163 0.531 -0.1184 UV 0.6 0.6 0.65 0.6 0.65 0.8 0.6 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1902 0.4607 -0.2617   -0.1 0.4607 -0.3077   -0.0623 0.531 -0.1916   -0.1184 0.531 -0.163 UV 0.65 0.6 0.7 0.6 0.7 0.8 0.65 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1 0.4607 -0.3077   0 0.4607 -0.3235   0 0.531 -0.2015   -0.0623 0.531 -0.1916 UV 0.7 0.6 0.75 0.6 0.75 0.8 0.7 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.4607 -0.3235   0.1 0.4607 -0.3077   0.0623 0.531 -0.1916   0 0.531 -0.2015 UV 0.75 0.6 0.8 0.6 0.8 0.8 0.75 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1 0.4607 -0.3077   0.1902 0.4607 -0.2617   0.1184 0.531 -0.163   0.0623 0.531 -0.1916 UV 0.8 0.6 0.85 0.6 0.85 0.8 0.8 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1902 0.4607 -0.2617   0.2617 0.4607 -0.1902   0.163 0.531 -0.1184   0.1184 0.531 -0.163 UV 0.85 0.6 0.9 0.6 0.9 0.8 0.85 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2617 0.4607 -0.1902   0.3077 0.4607 -0.1   0.1916 0.531 -0.0623   0.163 0.531 -0.1184 UV 0.9 0.6 0.95 0.6 0.95 0.8 0.9 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.3077 0.4607 -0.1   0.3235 0.4607 0   0.2015 0.531 0   0.1916 0.531 -0.0623 UV 0.95 0.6 1 0.6 1 0.8 0.95 0.8 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.2015 0.531 0   0.1916 0.531 0.0623   0.0596 0.5664 0.0194   0.0627 0.5664 0 UV 0 0.8 0.05 0.8 0.05 1 0 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1916 0.531 0.0623   0.163 0.531 0.1184   0.0507 0.5664 0.0368   0.0596 0.5664 0.0194 UV 0.05 0.8 0.1 0.8 0.1 1 0.05 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.163 0.531 0.1184   0.1184 0.531 0.163   0.0368 0.5664 0.0507   0.0507 0.5664 0.0368 UV 0.1 0.8 0.15 0.8 0.15 1 0.1 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1184 0.531 0.163   0.0623 0.531 0.1916   0.0194 0.5664 0.0596   0.0368 0.5664 0.0507 UV 0.15 0.8 0.2 0.8 0.2 1 0.15 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.0623 0.531 0.1916   0 0.531 0.2015   0 0.5664 0.0627   0.0194 0.5664 0.0596 UV 0.2 0.8 0.25 0.8 0.25 1 0.2 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.531 0.2015   -0.0623 0.531 0.1916   -0.0194 0.5664 0.0596   0 0.5664 0.0627 UV 0.25 0.8 0.3 0.8 0.3 1 0.25 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.0623 0.531 0.1916   -0.1184 0.531 0.163   -0.0368 0.5664 0.0507   -0.0194 0.5664 0.0596 UV 0.3 0.8 0.35 0.8 0.35 1 0.3 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1184 0.531 0.163   -0.163 0.531 0.1184   -0.0507 0.5664 0.0368   -0.0368 0.5664 0.0507 UV 0.35 0.8 0.4 0.8 0.4 1 0.35 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.163 0.531 0.1184   -0.1916 0.531 0.0623   -0.0596 0.5664 0.0194   -0.0507 0.5664 0.0368 UV 0.4 0.8 0.45 0.8 0.45 1 0.4 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1916 0.531 0.0623   -0.2015 0.531 0   -0.0627 0.5664 0   -0.0596 0.5664 0.0194 UV 0.45 0.8 0.5 0.8 0.5 1 0.45 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.2015 0.531 0   -0.1916 0.531 -0.0623   -0.0596 0.5664 -0.0194   -0.0627 0.5664 0 UV 0.5 0.8 0.55 0.8 0.55 1 0.5 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1916 0.531 -0.0623   -0.163 0.531 -0.1184   -0.0507 0.5664 -0.0368   -0.0596 0.5664 -0.0194 UV 0.55 0.8 0.6 0.8 0.6 1 0.55 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.163 0.531 -0.1184   -0.1184 0.531 -0.163   -0.0368 0.5664 -0.0507   -0.0507 0.5664 -0.0368 UV 0.6 0.8 0.65 0.8 0.65 1 0.6 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.1184 0.531 -0.163   -0.0623 0.531 -0.1916   -0.0194 0.5664 -0.0596   -0.0368 0.5664 -0.0507 UV 0.65 0.8 0.7 0.8 0.7 1 0.65 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor -0.0623 0.531 -0.1916   0 0.531 -0.2015   0 0.5664 -0.0627   -0.0194 0.5664 -0.0596 UV 0.7 0.8 0.75 0.8 0.75 1 0.7 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0 0.531 -0.2015   0.0623 0.531 -0.1916   0.0194 0.5664 -0.0596   0 0.5664 -0.0627 UV 0.75 0.8 0.8 0.8 0.8 1 0.75 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.0623 0.531 -0.1916   0.1184 0.531 -0.163   0.0368 0.5664 -0.0507   0.0194 0.5664 -0.0596 UV 0.8 0.8 0.85 0.8 0.85 1 0.8 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1184 0.531 -0.163   0.163 0.531 -0.1184   0.0507 0.5664 -0.0368   0.0368 0.5664 -0.0507 UV 0.85 0.8 0.9 0.8 0.9 1 0.85 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.163 0.531 -0.1184   0.1916 0.531 -0.0623   0.0596 0.5664 -0.0194   0.0507 0.5664 -0.0368 UV 0.9 0.8 0.95 0.8 0.95 1 0.9 1 LAYER arrow4_chassis_weapons
+  QUAD ac_dark_armor 0.1916 0.531 -0.0623   0.2015 0.531 0   0.0627 0.5664 0   0.0596 0.5664 -0.0194 UV 0.95 0.8 1 0.8 1 1 0.95 1 LAYER arrow4_chassis_weapons
+  CYL ac_camo_muddy POS 0 0.56 0 RAD 0.24 LEN 0.05 SEG 18 LAYER arrow4_chassis_weapons
+  BOX ac_gunmetal POS 0 0.34 0.36 SIZE 0.54 0.26 0.32 LAYER arrow4_chassis_weapons
+  BOX ac_armor_glass POS 0 0.48 0.34 SIZE 0.28 0.06 0.06 LAYER arrow4_chassis_weapons
+  CYL ac_gunmetal POS -0.14 0.32 0.72 RAD 0.072 LEN 0.62 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_bronze POS -0.14 0.32 0.66 RAD 0.082 LEN 0.07 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_bronze POS -0.14 0.32 0.86 RAD 0.082 LEN 0.07 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_steel POS -0.14 0.32 1.08 RAD 0.052 LEN 0.28 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_laser_cyan POS -0.14 0.32 1.225 RAD 0.036 LEN 0.02 SEG 12 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_gunmetal POS 0.14 0.32 0.72 RAD 0.072 LEN 0.62 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_bronze POS 0.14 0.32 0.66 RAD 0.082 LEN 0.07 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_bronze POS 0.14 0.32 0.86 RAD 0.082 LEN 0.07 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_steel POS 0.14 0.32 1.08 RAD 0.052 LEN 0.28 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  CYL ac_laser_cyan POS 0.14 0.32 1.225 RAD 0.036 LEN 0.02 SEG 12 ROT 90 0 0 LAYER arrow4_chassis_weapons
+  BOX ac_camo_muddy POS 0 0.3 -0.44 SIZE 0.44 0.24 0.22 LAYER arrow4_chassis_weapons
+END SUBMODEL
+REF #arrow4_roadwheel POS 1.8575 -1.68 -1.5 LAYER arrow4_chassis_wheels
+PT roadwheel_L0 1.8575 -1.68 -1.5 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -1.64 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS 1.8575 -1.68 -2.625 LAYER arrow4_chassis_wheels
+PT roadwheel_L1 1.8575 -1.68 -2.625 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -2.765 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS 1.8575 -1.68 -3.75 LAYER arrow4_chassis_wheels
+PT roadwheel_L2 1.8575 -1.68 -3.75 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -3.89 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS 1.8575 -1.68 -4.875 LAYER arrow4_chassis_wheels
+PT roadwheel_L3 1.8575 -1.68 -4.875 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -5.015 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS 1.8575 -1.68 -6 LAYER arrow4_chassis_wheels
+PT roadwheel_L4 1.8575 -1.68 -6 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -6.14 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS 1.8575 -1.68 -7.125 LAYER arrow4_chassis_wheels
+PT roadwheel_L5 1.8575 -1.68 -7.125 LAYER arrow4_chassis_wheels
+BOX ac_steel POS 1.3175 -1.52 -7.265 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_drive_sprocket POS 1.8575 -1.24 -0.22 LAYER arrow4_chassis_wheels
+REF #arrow4_drive_sprocket POS 1.8575 -1.24 -8.02 LAYER arrow4_chassis_wheels
+PT sprocket_FL 1.8575 -1.24 -0.22 LAYER arrow4_chassis_wheels
+PT sprocket_RL 1.8575 -1.24 -8.02 LAYER arrow4_chassis_wheels
+REF #arrow4_track_link POS 1.8575 -0.77 -8.02 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -7.6855 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -7.351 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -7.0164 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -6.6819 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -6.3474 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -6.0129 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -5.6783 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -5.3438 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -5.0093 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -4.6748 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -4.3402 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -4.0057 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -3.6712 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -3.3367 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -3.0021 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -2.6676 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -2.3331 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -1.9986 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -1.664 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -1.3295 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -0.995 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -0.6605 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.77 -0.3259 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.8198 -0 ROT 35.5 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.0617 0.2207 ROT 59.1667 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.3864 0.2266 ROT 106.5 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.6351 0.0255 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.7421 -0.2914 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.8491 -0.6084 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.9561 -0.9254 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.063 -1.2423 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -1.5626 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -1.8971 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -2.2316 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -2.5661 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -2.9007 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -3.2352 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -3.5697 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -3.9042 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -4.2388 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -4.5733 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -4.9078 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -5.2423 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -5.5769 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -5.9114 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -6.2459 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -6.5804 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.15 -6.915 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -2.0928 -7.2355 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.9389 -7.5326 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.7851 -7.8297 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.6313 -8.1267 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.4775 -8.4238 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -1.1634 -8.4839 ROT -82.8333 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS 1.8575 -0.8814 -8.3262 ROT -35.5 0 0 LAYER arrow4_chassis_tracks
+CYL ac_gunmetal POS 1.8575 -0.93 -2.1 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+CYL ac_gunmetal POS 1.8575 -0.93 -4.3 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+CYL ac_gunmetal POS 1.8575 -0.93 -6.5 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+REF #arrow4_roadwheel POS -2.9825 -1.68 -1.5 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R0 -2.9825 -1.68 -1.5 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -1.64 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS -2.9825 -1.68 -2.625 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R1 -2.9825 -1.68 -2.625 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -2.765 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS -2.9825 -1.68 -3.75 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R2 -2.9825 -1.68 -3.75 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -3.89 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS -2.9825 -1.68 -4.875 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R3 -2.9825 -1.68 -4.875 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -5.015 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS -2.9825 -1.68 -6 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R4 -2.9825 -1.68 -6 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -6.14 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_roadwheel POS -2.9825 -1.68 -7.125 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT roadwheel_R5 -2.9825 -1.68 -7.125 LAYER arrow4_chassis_wheels
+BOX ac_steel POS -2.4425 -1.52 -7.265 SIZE 0.56 0.16 0.38 ROT 22 0 0 LAYER arrow4_chassis_hull
+REF #arrow4_drive_sprocket POS -2.9825 -1.24 -0.22 ROT 0 180 0 LAYER arrow4_chassis_wheels
+REF #arrow4_drive_sprocket POS -2.9825 -1.24 -8.02 ROT 0 180 0 LAYER arrow4_chassis_wheels
+PT sprocket_FR -2.9825 -1.24 -0.22 LAYER arrow4_chassis_wheels
+PT sprocket_RR -2.9825 -1.24 -8.02 LAYER arrow4_chassis_wheels
+REF #arrow4_track_link POS -2.9825 -0.77 -8.02 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -7.6855 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -7.351 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -7.0164 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -6.6819 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -6.3474 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -6.0129 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -5.6783 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -5.3438 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -5.0093 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -4.6748 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -4.3402 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -4.0057 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -3.6712 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -3.3367 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -3.0021 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -2.6676 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -2.3331 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -1.9986 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -1.664 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -1.3295 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -0.995 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -0.6605 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.77 -0.3259 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.8198 -0 ROT 35.5 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.0617 0.2207 ROT 59.1667 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.3864 0.2266 ROT 106.5 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.6351 0.0255 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.7421 -0.2914 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.8491 -0.6084 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.9561 -0.9254 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.063 -1.2423 ROT 161.3499 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -1.5626 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -1.8971 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -2.2316 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -2.5661 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -2.9007 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -3.2352 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -3.5697 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -3.9042 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -4.2388 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -4.5733 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -4.9078 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -5.2423 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -5.5769 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -5.9114 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -6.2459 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -6.5804 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.15 -6.915 ROT -180 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -2.0928 -7.2355 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.9389 -7.5326 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.7851 -7.8297 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.6313 -8.1267 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.4775 -8.4238 ROT -152.6252 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -1.1634 -8.4839 ROT -82.8333 0 0 LAYER arrow4_chassis_tracks
+REF #arrow4_track_link POS -2.9825 -0.8814 -8.3262 ROT -35.5 0 0 LAYER arrow4_chassis_tracks
+CYL ac_gunmetal POS -2.9825 -0.93 -2.1 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+CYL ac_gunmetal POS -2.9825 -0.93 -4.3 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+CYL ac_gunmetal POS -2.9825 -0.93 -6.5 RAD 0.13 LEN 0.64 SEG 14 ROT 0 0 90 LAYER arrow4_chassis_wheels
+REF #arrow4_side_laser_turret POS 1.0975 0.44 -2.92 ROT 0 22 0 LAYER arrow4_chassis_weapons
+REF #arrow4_side_laser_turret POS -2.2225 0.44 -2.92 ROT 0 -22 0 LAYER arrow4_chassis_weapons
+PT side_laser_pivot_L 1.0975 0.44 -2.92 LAYER arrow4_chassis_weapons
+PT side_laser_pivot_R -2.2225 0.44 -2.92 LAYER arrow4_chassis_weapons
+QUAD ac_dark_armor -2.2025 -0.44 -8.35   -2.2025 -0.44 -0.1   1.0775 -0.44 -0.1   1.0775 -0.44 -8.35 UV 0 0 2.97 0 2.97 1.1808 0 1.1808 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor 1.0775 -0.44 -8.35   1.0775 -0.44 -0.1   1.3175 -0.68 -0.1   1.3175 -0.68 -8.35 UV 0 1.1808 2.97 1.1808 2.97 1.303 0 1.303 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor 1.3175 -0.68 -8.35   1.3175 -0.68 -0.1   1.3175 -1.38 -0.1   1.3175 -1.38 -8.35 UV 0 1.303 2.97 1.303 2.97 1.555 0 1.555 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor 1.3175 -1.38 -8.35   1.3175 -1.38 -0.1   1.0775 -1.62 -0.1   1.0775 -1.62 -8.35 UV 0 1.555 2.97 1.555 2.97 1.6772 0 1.6772 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor 1.0775 -1.62 -8.35   1.0775 -1.62 -0.1   -2.2025 -1.62 -0.1   -2.2025 -1.62 -8.35 UV 0 1.6772 2.97 1.6772 2.97 2.858 0 2.858 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor -2.2025 -1.62 -8.35   -2.2025 -1.62 -0.1   -2.4425 -1.38 -0.1   -2.4425 -1.38 -8.35 UV 0 2.858 2.97 2.858 2.97 2.9802 0 2.9802 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor -2.4425 -1.38 -8.35   -2.4425 -1.38 -0.1   -2.4425 -0.68 -0.1   -2.4425 -0.68 -8.35 UV 0 2.9802 2.97 2.9802 2.97 3.2322 0 3.2322 LAYER arrow4_chassis_hull
+QUAD ac_dark_armor -2.4425 -0.68 -8.35   -2.4425 -0.68 -0.1   -2.2025 -0.44 -0.1   -2.2025 -0.44 -8.35 UV 0 3.2322 2.97 3.2322 2.97 3.3544 0 3.3544 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   -2.2025 -0.44 -8.35   1.0775 -0.44 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   1.0775 -0.44 -8.35   1.3175 -0.68 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   1.3175 -0.68 -8.35   1.3175 -1.38 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   1.3175 -1.38 -8.35   1.0775 -1.62 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   1.0775 -1.62 -8.35   -2.2025 -1.62 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   -2.2025 -1.62 -8.35   -2.4425 -1.38 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   -2.4425 -1.38 -8.35   -2.4425 -0.68 -8.35 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -1.03 -8.35   -2.4425 -0.68 -8.35   -2.2025 -0.44 -8.35 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.5625 -1.04 -8.38 SIZE 2.2 0.72 0.08 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.2825 -0.24 -0.1   -2.2425 -0.42 0.96   1.1175 -0.42 0.96   1.1575 -0.24 -0.1 UV 0 0 0.4664 0 0.4664 1.5136 0 1.5136 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.1575 -0.24 -0.1   1.1175 -0.42 0.96   1.2775 -0.58 0.96   1.3775 -0.46 -0.1 UV 0 1.5136 0.4664 1.5136 0.4664 1.6505 0 1.6505 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.3775 -0.46 -0.1   1.2775 -0.58 0.96   1.2775 -0.88 0.96   1.3775 -1.4 -0.1 UV 0 1.6505 0.4664 1.6505 0.4664 2.0641 0 2.0641 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.3775 -1.4 -0.1   1.2775 -0.88 0.96   1.1175 -1.04 0.96   1.1575 -1.62 -0.1 UV 0 2.0641 0.4664 2.0641 0.4664 2.201 0 2.201 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.1575 -1.62 -0.1   1.1175 -1.04 0.96   -2.2425 -1.04 0.96   -2.2825 -1.62 -0.1 UV 0 2.201 0.4664 2.201 0.4664 3.7146 0 3.7146 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.2825 -1.62 -0.1   -2.2425 -1.04 0.96   -2.4025 -0.88 0.96   -2.5025 -1.4 -0.1 UV 0 3.7146 0.4664 3.7146 0.4664 3.8515 0 3.8515 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.5025 -1.4 -0.1   -2.4025 -0.88 0.96   -2.4025 -0.58 0.96   -2.5025 -0.46 -0.1 UV 0 3.8515 0.4664 3.8515 0.4664 4.2651 0 4.2651 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.5025 -0.46 -0.1   -2.4025 -0.58 0.96   -2.2425 -0.42 0.96   -2.2825 -0.24 -0.1 UV 0 4.2651 0.4664 4.2651 0.4664 4.402 0 4.402 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   1.1175 -0.42 0.96   -2.2425 -0.42 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   1.2775 -0.58 0.96   1.1175 -0.42 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   1.2775 -0.88 0.96   1.2775 -0.58 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   1.1175 -1.04 0.96   1.2775 -0.88 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   -2.2425 -1.04 0.96   1.1175 -1.04 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   -2.4025 -0.88 0.96   -2.2425 -1.04 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   -2.4025 -0.58 0.96   -2.4025 -0.88 0.96 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 -0.73 0.96   -2.2425 -0.42 0.96   -2.4025 -0.58 0.96 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -0.5625 -0.74 1.02 SIZE 3.48 0.46 0.18 LAYER arrow4_chassis_hull
+BOX ac_steel POS -2.0125 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.7225 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.4325 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.1425 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.8525 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.5625 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.2725 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.0175 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.3075 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.5975 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.8875 -0.74 1.12 SIZE 0.085 0.5 0.16 ROT -14 0 0 LAYER arrow4_chassis_hull
+BOX ac_bronze POS -1.9125 -0.92 1.14 SIZE 0.18 0.16 0.24 LAYER arrow4_chassis_hull
+BOX ac_bronze POS 0.7875 -0.92 1.14 SIZE 0.18 0.16 0.24 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.4025 0.46 -2.55   -2.3225 -0.22 0.72   1.1975 -0.22 0.72   1.2775 0.46 -2.55 UV 0 0 1.2426 0 1.2426 1.3984 0 1.3984 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.2775 0.46 -2.55   1.1975 -0.22 0.72   1.3375 -0.36 0.72   1.4575 0.28 -2.55 UV 0 1.3984 1.2426 1.3984 1.2426 1.4951 0 1.4951 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.4575 0.28 -2.55   1.3375 -0.36 0.72   1.3375 -0.3 0.72   1.4575 -0.26 -2.55 UV 0 1.4951 1.2426 1.4951 1.2426 1.7003 0 1.7003 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.4575 -0.26 -2.55   1.3375 -0.3 0.72   1.1975 -0.44 0.72   1.2775 -0.44 -2.55 UV 0 1.7003 1.2426 1.7003 1.2426 1.7971 0 1.7971 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.2775 -0.44 -2.55   1.1975 -0.44 0.72   -2.3225 -0.44 0.72   -2.4025 -0.44 -2.55 UV 0 1.7971 1.2426 1.7971 1.2426 3.1955 0 3.1955 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.4025 -0.44 -2.55   -2.3225 -0.44 0.72   -2.4625 -0.3 0.72   -2.5825 -0.26 -2.55 UV 0 3.1955 1.2426 3.1955 1.2426 3.2922 0 3.2922 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.5825 -0.26 -2.55   -2.4625 -0.3 0.72   -2.4625 -0.36 0.72   -2.5825 0.28 -2.55 UV 0 3.2922 1.2426 3.2922 1.2426 3.4974 0 3.4974 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.5825 0.28 -2.55   -2.4625 -0.36 0.72   -2.3225 -0.22 0.72   -2.4025 0.46 -2.55 UV 0 3.4974 1.2426 3.4974 1.2426 3.5941 0 3.5941 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.4425 0.46 -8.45   -2.4425 0.46 -2.5   1.3175 0.46 -2.5   1.3175 0.46 -8.45 UV 0 0 2.142 0 2.142 1.3536 0 1.3536 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.3175 0.46 -8.45   1.3175 0.46 -2.5   1.4775 0.3 -2.5   1.4775 0.3 -8.45 UV 0 1.3536 2.142 1.3536 2.142 1.4351 0 1.4351 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.4775 0.3 -8.45   1.4775 0.3 -2.5   1.4775 -0.28 -2.5   1.4775 -0.28 -8.45 UV 0 1.4351 2.142 1.4351 2.142 1.6439 0 1.6439 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.4775 -0.28 -8.45   1.4775 -0.28 -2.5   1.3175 -0.44 -2.5   1.3175 -0.44 -8.45 UV 0 1.6439 2.142 1.6439 2.142 1.7253 0 1.7253 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy 1.3175 -0.44 -8.45   1.3175 -0.44 -2.5   -2.4425 -0.44 -2.5   -2.4425 -0.44 -8.45 UV 0 1.7253 2.142 1.7253 2.142 3.0789 0 3.0789 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.4425 -0.44 -8.45   -2.4425 -0.44 -2.5   -2.6025 -0.28 -2.5   -2.6025 -0.28 -8.45 UV 0 3.0789 2.142 3.0789 2.142 3.1604 0 3.1604 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.6025 -0.28 -8.45   -2.6025 -0.28 -2.5   -2.6025 0.3 -2.5   -2.6025 0.3 -8.45 UV 0 3.1604 2.142 3.1604 2.142 3.3692 0 3.3692 LAYER arrow4_chassis_hull
+QUAD ac_camo_muddy -2.6025 0.3 -8.45   -2.6025 0.3 -2.5   -2.4425 0.46 -2.5   -2.4425 0.46 -8.45 UV 0 3.3692 2.142 3.3692 2.142 3.4506 0 3.4506 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   -2.4425 0.46 -8.45   1.3175 0.46 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   1.3175 0.46 -8.45   1.4775 0.3 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   1.4775 0.3 -8.45   1.4775 -0.28 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   1.4775 -0.28 -8.45   1.3175 -0.44 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   1.3175 -0.44 -8.45   -2.4425 -0.44 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   -2.4425 -0.44 -8.45   -2.6025 -0.28 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   -2.6025 -0.28 -8.45   -2.6025 0.3 -8.45 LAYER arrow4_chassis_hull
+TRI ac_dark_armor -0.5625 0.01 -8.45   -2.6025 0.3 -8.45   -2.4425 0.46 -8.45 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS -3.0425 -0.34 -3.96 SIZE 1.18 0.24 9.12 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS -3.0425 -0.52 0.74 SIZE 1.14 0.22 0.56 ROT 26 0 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.0425 -0.34 0.58 SIZE 0.56 0.26 0.28 LAYER arrow4_chassis_hull
+CYL ac_headlamp POS -2.9225 -0.34 0.73 RAD 0.085 LEN 0.04 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_headlamp POS -3.1625 -0.34 0.73 RAD 0.085 LEN 0.04 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.0425 -0.54 -8.58 SIZE 1.14 0.36 0.18 ROT -18 0 0 LAYER arrow4_chassis_hull
+BOX ac_taillight POS -3.0425 -0.3 -8.56 SIZE 0.32 0.11 0.05 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS -3.6225 -0.84 -0.62 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.5825 -0.33 -0.62 SIZE 0.24 0.12 1.52 ROT 0 0 22 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -1.18 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -0.06 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -3.6225 -1.33 -0.62 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS -3.6225 -0.84 -2.3 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.5825 -0.33 -2.3 SIZE 0.24 0.12 1.52 ROT 0 0 22 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -2.86 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -1.74 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -3.6225 -1.33 -2.3 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS -3.6225 -0.84 -3.98 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.5825 -0.33 -3.98 SIZE 0.24 0.12 1.52 ROT 0 0 22 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -4.54 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -3.42 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -3.6225 -1.33 -3.98 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS -3.6225 -0.84 -5.66 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.5825 -0.33 -5.66 SIZE 0.24 0.12 1.52 ROT 0 0 22 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -6.22 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -5.1 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -3.6225 -1.33 -5.66 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS -3.6225 -0.84 -7.34 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.5825 -0.33 -7.34 SIZE 0.24 0.12 1.52 ROT 0 0 22 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -7.9 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS -3.7375 -0.44 -6.78 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -3.6225 -1.33 -7.34 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -3.0425 -0.08 -6.55 SIZE 0.74 0.3 1.48 LAYER arrow4_chassis_hull
+BOX ac_bronze POS -3.0425 0.08 -6.55 SIZE 0.68 0.04 0.12 LAYER arrow4_chassis_hull
+QUAD ac_louver -3.3825 -0.215 -1.85   -3.3825 -0.215 -0.35   -2.7025 -0.215 -0.35   -2.7025 -0.215 -1.85 UV 0 0 0 2 1 2 1 0 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS -2.2225 0.18 -2.92 SIZE 1.18 0.52 1.24 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -2.2225 0.42 -2.92 SIZE 1.1 0.08 1.14 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS 1.9175 -0.34 -3.96 SIZE 1.18 0.24 9.12 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS 1.9175 -0.52 0.74 SIZE 1.14 0.22 0.56 ROT 26 0 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.9175 -0.34 0.58 SIZE 0.56 0.26 0.28 LAYER arrow4_chassis_hull
+CYL ac_headlamp POS 1.7975 -0.34 0.73 RAD 0.085 LEN 0.04 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_headlamp POS 2.0375 -0.34 0.73 RAD 0.085 LEN 0.04 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.9175 -0.54 -8.58 SIZE 1.14 0.36 0.18 ROT -18 0 0 LAYER arrow4_chassis_hull
+BOX ac_taillight POS 1.9175 -0.3 -8.56 SIZE 0.32 0.11 0.05 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS 2.4975 -0.84 -0.62 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 2.4575 -0.33 -0.62 SIZE 0.24 0.12 1.52 ROT 0 0 -22 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -1.18 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -0.06 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 2.4975 -1.33 -0.62 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS 2.4975 -0.84 -2.3 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 2.4575 -0.33 -2.3 SIZE 0.24 0.12 1.52 ROT 0 0 -22 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -2.86 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -1.74 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 2.4975 -1.33 -2.3 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS 2.4975 -0.84 -3.98 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 2.4575 -0.33 -3.98 SIZE 0.24 0.12 1.52 ROT 0 0 -22 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -4.54 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -3.42 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 2.4975 -1.33 -3.98 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS 2.4975 -0.84 -5.66 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 2.4575 -0.33 -5.66 SIZE 0.24 0.12 1.52 ROT 0 0 -22 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -6.22 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -5.1 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 2.4975 -1.33 -5.66 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_camo_skirt POS 2.4975 -0.84 -7.34 SIZE 0.22 0.96 1.56 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 2.4575 -0.33 -7.34 SIZE 0.24 0.12 1.52 ROT 0 0 -22 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -7.9 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_steel POS 2.6125 -0.44 -6.78 SIZE 0.03 0.1 0.12 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 2.4975 -1.33 -7.34 SIZE 0.2 0.05 1.54 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.9175 -0.08 -6.55 SIZE 0.74 0.3 1.48 LAYER arrow4_chassis_hull
+BOX ac_bronze POS 1.9175 0.08 -6.55 SIZE 0.68 0.04 0.12 LAYER arrow4_chassis_hull
+QUAD ac_louver 1.5775 -0.215 -1.85   1.5775 -0.215 -0.35   2.2575 -0.215 -0.35   2.2575 -0.215 -1.85 UV 0 0 0 2 1 2 1 0 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS 1.0975 0.18 -2.92 SIZE 1.18 0.52 1.24 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.0975 0.42 -2.92 SIZE 1.1 0.08 1.14 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -0.5625 0.38 -1.28 SIZE 1.52 0.52 1.56 LAYER arrow4_chassis_hull
+WEDGE ac_dark_armor POS -0.5625 0.34 -0.32 SIZE 1.48 0.46 0.38 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.5625 0.66 -1.55 SIZE 1.24 0.24 0.72 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -0.5625 0.72 -0.82 SIZE 0.32 0.18 0.44 LAYER arrow4_chassis_hull
+BOX ac_laser_cyan POS -0.5625 0.73 -0.59 SIZE 0.18 0.08 0.03 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -0.9025 0.56 -0.95 SIZE 0.3 0.32 0.96 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS -0.9025 0.56 0.02 RAD 0.115 LEN 1.24 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -0.9025 0.56 -0.26 RAD 0.132 LEN 0.09 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -0.9025 0.56 0.22 RAD 0.132 LEN 0.09 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_steel POS -0.9025 0.56 0.76 RAD 0.086 LEN 0.34 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_laser_ruby POS -0.9025 0.56 0.935 RAD 0.062 LEN 0.025 SEG 16 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.9025 0.685 -0.04 SIZE 0.055 0.045 1.18 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS -0.2225 0.56 -0.95 SIZE 0.3 0.32 0.96 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS -0.2225 0.56 0.02 RAD 0.115 LEN 1.24 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -0.2225 0.56 -0.26 RAD 0.132 LEN 0.09 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -0.2225 0.56 0.22 RAD 0.132 LEN 0.09 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_steel POS -0.2225 0.56 0.76 RAD 0.086 LEN 0.34 SEG 18 ROT 90 0 0 LAYER arrow4_chassis_hull
+CYL ac_laser_ruby POS -0.2225 0.56 0.935 RAD 0.062 LEN 0.025 SEG 16 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.2225 0.685 -0.04 SIZE 0.055 0.045 1.18 LAYER arrow4_chassis_hull
+CYL ac_dark_armor POS 0.6175 0.28 -1.15 RAD 0.44 LEN 0.16 LAYER arrow4_chassis_hull
+CYL ac_camo_muddy POS 0.6175 0.38 -1.15 RAD 0.34 LEN 0.08 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 0.3941 0.36 -0.8426 SIZE 0.14 0.09 0.1 ROT 0 -36 0 LAYER arrow4_chassis_hull
+BOX ac_armor_glass POS 0.3648 0.36 -0.8021 SIZE 0.1 0.05 0.02 ROT 0 -36 0 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 0.6175 0.36 -0.77 SIZE 0.14 0.09 0.1 LAYER arrow4_chassis_hull
+BOX ac_armor_glass POS 0.6175 0.36 -0.72 SIZE 0.1 0.05 0.02 LAYER arrow4_chassis_hull
+BOX ac_gunmetal POS 0.8409 0.36 -0.8426 SIZE 0.14 0.09 0.1 ROT 0 36 0 LAYER arrow4_chassis_hull
+BOX ac_armor_glass POS 0.8702 0.36 -0.8021 SIZE 0.1 0.05 0.02 ROT 0 36 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -1.8025 0.26 -1.15 SIZE 0.66 0.12 0.86 ROT 14 0 0 LAYER arrow4_chassis_hull
+BOX ac_bronze POS -1.8025 0.33 -1.52 SIZE 0.52 0.05 0.08 LAYER arrow4_chassis_hull
+BOX ac_camo_muddy POS -0.5625 0.68 -2.54 SIZE 1.92 0.48 0.28 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -0.5625 0.93 -2.54 SIZE 1.96 0.06 0.32 LAYER arrow4_chassis_hull
+QUAD ac_louver -2.1225 0.47 -8.28   -2.1225 0.47 -7.24   0.9975 0.47 -7.24   0.9975 0.47 -8.28 UV 0 0 0 1.4 2.4 1.4 2.4 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -0.5625 0.12 -8.62 SIZE 2.86 0.62 0.42 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS -1.5225 0.18 -8.84 RAD 0.14 LEN 0.26 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_bronze POS -1.7625 -0.1 -8.84 SIZE 0.16 0.18 0.22 LAYER arrow4_chassis_hull
+CYL ac_steel POS -2.4633 0.72 -8.22 RAD 0.022 LEN 1.1 SEG 8 ROT -18 0 -7.68 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS 0.3975 0.18 -8.84 RAD 0.14 LEN 0.26 SEG 14 ROT 90 0 0 LAYER arrow4_chassis_hull
+BOX ac_bronze POS 0.6375 -0.1 -8.84 SIZE 0.16 0.18 0.22 LAYER arrow4_chassis_hull
+CYL ac_steel POS 1.3383 0.72 -8.22 RAD 0.022 LEN 1.1 SEG 8 ROT -18 0 7.68 LAYER arrow4_chassis_hull
+CYL ac_dark_armor POS -0.5625 0.56 -5.1875 RAD 1.96 LEN 0.22 SEG 32 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.3206 0.68 -4.8129   1.3575 0.68 -5.1875 UV 0.5 0.5 0.9904 0.5975 1 0.5 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.2113 0.68 -4.4527   1.3206 0.68 -4.8129 UV 0.5 0.5 0.9619 0.6913 0.9904 0.5975 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.0339 0.68 -4.1208   1.2113 0.68 -4.4527 UV 0.5 0.5 0.9157 0.7778 0.9619 0.6913 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.7951 0.68 -3.8299   1.0339 0.68 -4.1208 UV 0.5 0.5 0.8536 0.8536 0.9157 0.7778 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.5042 0.68 -3.5911   0.7951 0.68 -3.8299 UV 0.5 0.5 0.7778 0.9157 0.8536 0.8536 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.1723 0.68 -3.4137   0.5042 0.68 -3.5911 UV 0.5 0.5 0.6913 0.9619 0.7778 0.9157 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.1879 0.68 -3.3044   0.1723 0.68 -3.4137 UV 0.5 0.5 0.5975 0.9904 0.6913 0.9619 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.5625 0.68 -3.2675   -0.1879 0.68 -3.3044 UV 0.5 0.5 0.5 1 0.5975 0.9904 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.9371 0.68 -3.3044   -0.5625 0.68 -3.2675 UV 0.5 0.5 0.4025 0.9904 0.5 1 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.2973 0.68 -3.4137   -0.9371 0.68 -3.3044 UV 0.5 0.5 0.3087 0.9619 0.4025 0.9904 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.6292 0.68 -3.5911   -1.2973 0.68 -3.4137 UV 0.5 0.5 0.2222 0.9157 0.3087 0.9619 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.9201 0.68 -3.8299   -1.6292 0.68 -3.5911 UV 0.5 0.5 0.1464 0.8536 0.2222 0.9157 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.1589 0.68 -4.1208   -1.9201 0.68 -3.8299 UV 0.5 0.5 0.0843 0.7778 0.1464 0.8536 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.3363 0.68 -4.4527   -2.1589 0.68 -4.1208 UV 0.5 0.5 0.0381 0.6913 0.0843 0.7778 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.4456 0.68 -4.8129   -2.3363 0.68 -4.4527 UV 0.5 0.5 0.0096 0.5975 0.0381 0.6913 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.4825 0.68 -5.1875   -2.4456 0.68 -4.8129 UV 0.5 0.5 0 0.5 0.0096 0.5975 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.4456 0.68 -5.5621   -2.4825 0.68 -5.1875 UV 0.5 0.5 0.0096 0.4025 0 0.5 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.3363 0.68 -5.9223   -2.4456 0.68 -5.5621 UV 0.5 0.5 0.0381 0.3087 0.0096 0.4025 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -2.1589 0.68 -6.2542   -2.3363 0.68 -5.9223 UV 0.5 0.5 0.0843 0.2222 0.0381 0.3087 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.9201 0.68 -6.5451   -2.1589 0.68 -6.2542 UV 0.5 0.5 0.1464 0.1464 0.0843 0.2222 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.6292 0.68 -6.7839   -1.9201 0.68 -6.5451 UV 0.5 0.5 0.2222 0.0843 0.1464 0.1464 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -1.2973 0.68 -6.9613   -1.6292 0.68 -6.7839 UV 0.5 0.5 0.3087 0.0381 0.2222 0.0843 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.9371 0.68 -7.0706   -1.2973 0.68 -6.9613 UV 0.5 0.5 0.4025 0.0096 0.3087 0.0381 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.5625 0.68 -7.1075   -0.9371 0.68 -7.0706 UV 0.5 0.5 0.5 0 0.4025 0.0096 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   -0.1879 0.68 -7.0706   -0.5625 0.68 -7.1075 UV 0.5 0.5 0.5975 0.0096 0.5 0 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.1723 0.68 -6.9613   -0.1879 0.68 -7.0706 UV 0.5 0.5 0.6913 0.0381 0.5975 0.0096 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.5042 0.68 -6.7839   0.1723 0.68 -6.9613 UV 0.5 0.5 0.7778 0.0843 0.6913 0.0381 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   0.7951 0.68 -6.5451   0.5042 0.68 -6.7839 UV 0.5 0.5 0.8536 0.1464 0.7778 0.0843 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.0339 0.68 -6.2542   0.7951 0.68 -6.5451 UV 0.5 0.5 0.9157 0.2222 0.8536 0.1464 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.2113 0.68 -5.9223   1.0339 0.68 -6.2542 UV 0.5 0.5 0.9619 0.3087 0.9157 0.2222 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.3206 0.68 -5.5621   1.2113 0.68 -5.9223 UV 0.5 0.5 0.9904 0.4025 0.9619 0.3087 LAYER arrow4_chassis_hull
+TRI ac_turntable -0.5625 0.68 -5.1875   1.3575 0.68 -5.1875   1.3206 0.68 -5.5621 UV 0.5 0.5 1 0.5 0.9904 0.4025 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.5625 0.64 -3.3075 SIZE 0.14 0.22 0.26 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 0.1569 0.64 -3.4506 SIZE 0.14 0.22 0.26 ROT 0 22.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.7669 0.64 -3.8581 SIZE 0.14 0.22 0.26 ROT 0 45 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.1744 0.64 -4.4681 SIZE 0.14 0.22 0.26 ROT 0 67.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 1.3175 0.64 -5.1875 SIZE 0.14 0.22 0.26 ROT 0 90 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 1.1744 0.64 -5.9069 SIZE 0.14 0.22 0.26 ROT 0 112.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.7669 0.64 -6.5169 SIZE 0.14 0.22 0.26 ROT 0 135 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS 0.1569 0.64 -6.9244 SIZE 0.14 0.22 0.26 ROT 0 157.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -0.5625 0.64 -7.0675 SIZE 0.14 0.22 0.26 ROT 0 180 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -1.2819 0.64 -6.9244 SIZE 0.14 0.22 0.26 ROT 0 202.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.8919 0.64 -6.5169 SIZE 0.14 0.22 0.26 ROT 0 225 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -2.2994 0.64 -5.9069 SIZE 0.14 0.22 0.26 ROT 0 247.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -2.4425 0.64 -5.1875 SIZE 0.14 0.22 0.26 ROT 0 270 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -2.2994 0.64 -4.4681 SIZE 0.14 0.22 0.26 ROT 0 292.5 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.8919 0.64 -3.8581 SIZE 0.14 0.22 0.26 ROT 0 315 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -1.2819 0.64 -3.4506 SIZE 0.14 0.22 0.26 ROT 0 337.5 0 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -0.5625 0.74 -5.1875 RAD 1.38 LEN 0.12 SEG 28 LAYER arrow4_chassis_hull
+CYL ac_dark_armor POS -0.5625 0.96 -5.1875 RAD 1.24 LEN 0.36 SEG 28 LAYER arrow4_chassis_hull
+BOX ac_steel POS -1.5225 1.24 -5.1875 SIZE 0.32 0.42 1.64 LAYER arrow4_chassis_hull
+CYL ac_bronze POS -1.5225 1.32 -5.1875 RAD 0.18 LEN 0.42 SEG 16 ROT 0 0 90 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS -1.2537 0.96 -4.4075 RAD 0.1 LEN 0.62 SEG 14 ROT 26 0 0 LAYER arrow4_chassis_hull
+CYL ac_chrome POS -1.2537 1.2 -4.2875 RAD 0.055 LEN 0.48 SEG 12 ROT 26 0 0 LAYER arrow4_chassis_hull
+BOX ac_steel POS 0.3975 1.24 -5.1875 SIZE 0.32 0.42 1.64 LAYER arrow4_chassis_hull
+CYL ac_bronze POS 0.3975 1.32 -5.1875 RAD 0.18 LEN 0.42 SEG 16 ROT 0 0 90 LAYER arrow4_chassis_hull
+CYL ac_gunmetal POS 0.1287 0.96 -4.4075 RAD 0.1 LEN 0.62 SEG 14 ROT 26 0 0 LAYER arrow4_chassis_hull
+CYL ac_chrome POS 0.1287 1.2 -4.2875 RAD 0.055 LEN 0.48 SEG 12 ROT 26 0 0 LAYER arrow4_chassis_hull
+BOX ac_dark_armor POS -0.5625 1.33 -5.1875 SIZE 3.64 0.14 1.18 LAYER arrow4_chassis_hull
+PT turntable_yaw_pivot -0.5625 1.35 -5.1875 LAYER arrow4_chassis_hull
+PT ground_contact -0.5625 -2.205 -4.3 LAYER arrow4_chassis_tracks
+PT med_laser_muzzle_L -0.2225 0.56 0.96 LAYER arrow4_chassis_weapons
+PT med_laser_muzzle_R -0.9025 0.56 0.96 LAYER arrow4_chassis_weapons

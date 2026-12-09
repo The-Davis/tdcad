@@ -1,0 +1,38 @@
+﻿# Imported from LDraw: Arrow-IVTank.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dith_44443b COLOR #44443B ROUGH 0.46 METAL 0.78
+
+LAYER arrow_ivlrack
+LAYER arrow_ivrack
+LAYER arrow_ivtank
+LAYER arrowivtankchassis
+
+# --- Preserved External Sub-Model References (9) ---
+REF ArrowIVTankChassis_Modernized.tdcad POS 0.5625 -1.05 4.6875 LAYER arrowivtankchassis
+REF Arrow-IVLRack_Modernized.tdcad POS 0.5625 1.0499 -0.123 ROT -6 0 0 LAYER arrow_ivlrack
+REF Arrow-IVLRack_Modernized.tdcad POS 1.6875 1.0499 -0.123 ROT -6 0 0 LAYER arrow_ivlrack
+REF Arrow-IVLRack_Modernized.tdcad POS -0.5625 1.0499 -0.123 ROT -6 0 0 LAYER arrow_ivlrack
+REF Arrow-IVLRack_Modernized.tdcad POS -1.6875 1.0499 -0.123 ROT -6 0 0 LAYER arrow_ivlrack
+REF Arrow-IVRack_Modernized.tdcad POS 0.5625 2.2434 -0.2484 ROT -6 0 0 LAYER arrow_ivrack
+REF Arrow-IVRack_Modernized.tdcad POS 1.6875 2.2434 -0.2484 ROT -6 0 0 LAYER arrow_ivrack
+REF Arrow-IVRack_Modernized.tdcad POS -0.5625 2.2434 -0.2484 ROT -6 0 0 LAYER arrow_ivrack
+REF Arrow-IVRack_Modernized.tdcad POS -1.6875 2.2434 -0.2484 ROT -6 0 0 LAYER arrow_ivrack
+
+# --- Sub-model / Layer: arrow_ivtank (0 joined blocks, 230 detail faces) ---
+QUAD ld_dith_44443b -1.8 1.1367 -2.8847   1.8 1.1367 -2.8847   1.8 1.3562 -0.7962   -1.8 1.3562 -0.7962 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.8 1.1367 -2.8847   -1.8 1.0621 -2.8769   1.8 1.0621 -2.8769   1.8 1.1367 -2.8847 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.8 1.3562 -0.7962   -1.8 1.2816 -0.7884   -1.8 1.0621 -2.8769   -1.8 1.1367 -2.8847 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.8 1.3562 -0.7962   1.8 1.2816 -0.7884   -1.8 1.2816 -0.7884   -1.8 1.3562 -0.7962 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.8 1.1367 -2.8847   1.8 1.0621 -2.8769   1.8 1.2816 -0.7884   1.8 1.3562 -0.7962 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.875 1.0543 -2.9515   1.8 1.0621 -2.8769   -1.8 1.0621 -2.8769   -1.875 1.0543 -2.9515 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.875 1.2895 -0.7138   -1.875 1.2895 -0.7138   -1.8 1.2816 -0.7884   1.8 1.2816 -0.7884 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.875 1.0543 -2.9515   1.875 1.2895 -0.7138   1.8 1.2816 -0.7884   1.8 1.0621 -2.8769 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.875 1.0543 -2.9515   -1.8 1.0621 -2.8769   -1.8 1.2816 -0.7884   -1.875 1.2895 -0.7138 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.875 1.2035 -2.9671   -1.875 1.4387 -0.7295   1.875 1.4387 -0.7295   1.875 1.2035 -2.9671 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.875 1.2035 -2.9671   1.875 1.2035 -2.9671   1.875 1.0543 -2.9515   -1.875 1.0543 -2.9515 LAYER arrow_ivtank
+QUAD ld_dith_44443b -1.875 1.4387 -0.7295   -1.875 1.2035 -2.9671   -1.875 1.0543 -2.9515   -1.875 1.2895 -0.7138 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.875 1.4387 -0.7295   -1.875 1.4387 -0.7295   -1.875 1.2895 -0.7138   1.875 1.2895 -0.7138 LAYER arrow_ivtank
+QUAD ld_dith_44443b 1.875 1.2035 -2.9671   1.875 1.4387 -0.7295   1.875 1.2895 -0.7138   1.875 1.0543 -2.9515 LAYER arrow_ivtank
+
