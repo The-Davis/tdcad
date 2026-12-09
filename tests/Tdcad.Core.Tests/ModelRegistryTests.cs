@@ -60,14 +60,22 @@ public class ModelRegistryTests
         Assert.Equal(1.0, arrow4.RealMetersPerCadUnit, 3);
         Assert.Equal(1.0, reg.GetRelativeScaleFactor("arrow_iv_assault_vehicle", "partisan_aa_vehicle"), 3);
 
+        var atlas = reg.GetById("atlas_mw4_mech");
+        Assert.NotNull(atlas);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, atlas!.ScaleClass);
+        Assert.InRange(atlas.CadDimensions.HeightY, 17.7, 17.95);
+        Assert.Equal(1.0, atlas.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("atlas_mw4_mech", "arrow_iv_assault_vehicle"), 3);
+
         Assert.StartsWith("Starships/", avenger.RelativeModelPath);
         Assert.StartsWith("Starships/", kirov.RelativeModelPath);
         Assert.StartsWith("Aircraft/", piranha.RelativeModelPath);
         Assert.StartsWith("Aircraft/", piranhaLanded.RelativeModelPath);
         Assert.StartsWith("Vehicles/", partisan.RelativeModelPath);
         Assert.StartsWith("Vehicles/", arrow4.RelativeModelPath);
+        Assert.StartsWith("Mechs/", atlas.RelativeModelPath);
 
-        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle" })
+        foreach (string id in new[] { "avenger_battlecruiser", "kirov_destroyer", "f16_piranha", "f16_piranha_landed", "partisan_aa_vehicle", "arrow_iv_assault_vehicle", "atlas_mw4_mech" })
         {
             string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
             Assert.True(File.Exists(absPath), $"Missing registered model file for {id}: {absPath}");
@@ -81,6 +89,26 @@ public class ModelRegistryTests
         Assert.DoesNotContain("43898", arrowText, StringComparison.OrdinalIgnoreCase);
         var arrowDoc = TdcadParser.Parse(arrowText, arrowPath);
         Assert.Equal(9, arrowDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Count());
+
+        // Verify AtlasMW4 preserves 14 root sub-model REFs + 3 nested sub-model REFs and inlines all 9 custom parts
+        string atlasPath = reg.ResolveAbsoluteModelPath("atlas_mw4_mech", modelsDir);
+        string atlasDir = Path.GetDirectoryName(atlasPath)!;
+        var atlasDoc = TdcadParser.Parse(File.ReadAllText(atlasPath), atlasPath);
+        Assert.Equal(14, atlasDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Count());
+        foreach (string customPart in new[] { "1-8rin18", "30363as1", "30363bs1", "30363ps1", "30363ps2", "30535", "43710", "43711", "50950" })
+        {
+            Assert.False(File.Exists(Path.Combine(atlasDir, customPart + ".tdcad")), $"Custom part {customPart} should be inlined, not standalone .tdcad");
+        }
+        foreach (string tdcadFile in Directory.GetFiles(atlasDir, "AtlasMW4*.tdcad"))
+        {
+            var subDoc = TdcadParser.Parse(File.ReadAllText(tdcadFile), tdcadFile);
+            Assert.Empty(subDoc.Diagnostics);
+            foreach (var r in subDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>())
+            {
+                Assert.StartsWith("AtlasMW4-", r.Target, StringComparison.OrdinalIgnoreCase);
+                Assert.True(File.Exists(Path.Combine(atlasDir, r.Target)), $"Missing referenced Atlas sub-model {r.Target}");
+            }
+        }
     }
 
     [Fact]

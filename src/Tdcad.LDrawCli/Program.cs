@@ -36,6 +36,12 @@ var opts = new LDrawImportOptions
     CenterModelOnOrigin = !HasFlag("--preserve-refs") && !HasFlag("--no-center"),
     KeepLayerPerSubmodel = true
 };
+string? inlinePartsArg = GetArg("--inline-parts");
+if (!string.IsNullOrWhiteSpace(inlinePartsArg))
+{
+    foreach (string p in inlinePartsArg.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+        opts.InlineParts.Add(p);
+}
 
 switch (command)
 {

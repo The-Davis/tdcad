@@ -24,6 +24,8 @@ public sealed class LDrawImportOptions
     public Dictionary<string, string> PartSubstitutions { get; } = new(StringComparer.OrdinalIgnoreCase);
     public HashSet<string> ExcludedSubmodels { get; } = new(StringComparer.OrdinalIgnoreCase);
     public HashSet<string> ExcludedParts { get; } = new(StringComparer.OrdinalIgnoreCase);
+    /// <summary>Custom part filenames in the model directory that must always be inlined (never emitted as external REFs).</summary>
+    public HashSet<string> InlineParts { get; } = new(StringComparer.OrdinalIgnoreCase);
 }
 
 public sealed record LDrawPartReferenceInfo(
@@ -299,6 +301,7 @@ public static class LDrawConverter
             if (options.PartSubstitutions.TryGetValue(Path.GetFileName(norm), out string? sub))
                 norm = sub;
 
+            string baseFile = Path.GetFileName(norm);
             string[] candidates =
             [
                 Path.Combine(currentDir, norm),
@@ -307,14 +310,16 @@ public static class LDrawConverter
                 Path.Combine(libRoot, "p", norm),
                 Path.Combine(libRoot, "parts", "s", norm),
                 Path.Combine(libRoot, "p", "48", norm),
-                Path.Combine(libRoot, "models", norm)
+                Path.Combine(libRoot, "models", norm),
+                // Fallback for flat custom subparts (e.g. s\30363bs1.dat placed directly in the model folder)
+                Path.Combine(currentDir, baseFile),
+                Path.Combine(modelDir, baseFile)
             ];
             foreach (string c in candidates)
             {
                 if (File.Exists(c)) return Path.GetFullPath(c);
             }
             // Legacy unofficial LDraw parts (e.g. x464.dat) graduated to official numbers by dropping the 'x' prefix (464.dat -> 42022.dat)
-            string baseFile = Path.GetFileName(norm);
             if (baseFile.Length > 5 && (baseFile[0] == 'x' || baseFile[0] == 'X') && char.IsDigit(baseFile[1]))
             {
                 string stripped = Path.Combine(libRoot, "parts", baseFile[1..]);
@@ -345,8 +350,10 @@ public static class LDrawConverter
             resolvedPath = path;
             resolvedDir = Path.GetDirectoryName(path) ?? currentDir;
             bool inLibrary = path.StartsWith(libRoot, StringComparison.OrdinalIgnoreCase);
-            isUserSubmodel = path.EndsWith(".ldr", StringComparison.OrdinalIgnoreCase) ||
-                             (!inLibrary && path.StartsWith(modelDir, StringComparison.OrdinalIgnoreCase));
+            bool forceInline = options.InlineParts.Contains(Path.GetFileName(path));
+            isUserSubmodel = !forceInline &&
+                             (path.EndsWith(".ldr", StringComparison.OrdinalIgnoreCase) ||
+                              (!inLibrary && path.StartsWith(modelDir, StringComparison.OrdinalIgnoreCase)));
             if (!isUserSubmodel)
                 usedLibFiles.Add(path);
 
