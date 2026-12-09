@@ -1,0 +1,115 @@
+﻿# ============================================================================
+# AS7-D ATLAS ASSAULT BATTLEMECH — MODERNIZED RIGHT BATTLE-FIST (RHand)
+# Origin (0,0,0) = Wrist Pivot | Dark Charcoal-Titanium Armor + 12 Bronze Knuckles
+# 4x 3-Phalanx Articulated Fingers + Opposable 2-Phalanx Armored Battle-Thumb
+# ============================================================================
+UNIT meters
+
+MAT af_dark COLOR #F2F5FA ROUGH 0.36 METAL 0.78 TEXTURE "textures/atlas_hand_dark_armor.png"
+MAT af_knuckle COLOR #F5F7FC ROUGH 0.32 METAL 0.84 TEXTURE "textures/atlas_hand_knuckle_steel.png"
+MAT af_gear COLOR #EBEDF5 ROUGH 0.34 METAL 0.86 TEXTURE "textures/atlas_mech_gear_steel.png"
+MAT af_slate COLOR #BDC4D1 ROUGH 0.4 METAL 0.74 TEXTURE "textures/atlas_armor_slate.png"
+MAT af_steel COLOR #525761 ROUGH 0.28 METAL 0.88
+MAT af_iron COLOR #24262B ROUGH 0.48 METAL 0.82
+MAT af_chrome COLOR #D6DEEB ROUGH 0.12 METAL 0.96
+MAT af_bronze COLOR #AD7A42 ROUGH 0.26 METAL 0.88
+LAYER atlas_rhand_palm
+LAYER atlas_rhand_fingers
+LAYER atlas_rhand_mech
+CYL af_gear POS 0 0 0.08 RAD 0.58 LEN 0.24 SEG 24 ROT 90 0 0 LAYER atlas_rhand_mech
+CYL af_bronze POS 0 0 0.22 RAD 0.5 LEN 0.1 ROT 90 0 0 LAYER atlas_rhand_mech
+BOX af_iron POS 0 0 0.72 SIZE 0.86 1.48 0.98 LAYER atlas_rhand_mech
+BOX af_dark POS -0.48 0 0.78 SIZE 0.28 1.56 1.06 ROT 0 -5 0 LAYER atlas_rhand_palm
+BOX af_dark POS -0.1 -0.82 0.76 SIZE 0.76 0.2 1.04 ROT 0 0 12 LAYER atlas_rhand_palm
+BOX af_knuckle POS -0.42 -0.84 0.84 SIZE 0.24 0.18 0.92 ROT 0 0 24 LAYER atlas_rhand_palm
+BOX af_dark POS -0.16 0.8 0.68 SIZE 0.68 0.18 0.86 ROT 0 0 -12 LAYER atlas_rhand_palm
+BOX af_knuckle POS -0.56 0 1.24 SIZE 0.22 1.54 0.24 ROT 0 -14 0 LAYER atlas_rhand_palm
+BOX af_iron POS 0.44 0 0.76 SIZE 0.16 1.38 0.92 LAYER atlas_rhand_palm
+BOX af_steel POS 0.52 0.48 0.78 SIZE 0.06 0.14 0.76 LAYER atlas_rhand_mech
+BOX af_steel POS 0.52 0.16 0.78 SIZE 0.06 0.14 0.76 LAYER atlas_rhand_mech
+BOX af_steel POS 0.52 -0.16 0.78 SIZE 0.06 0.14 0.76 LAYER atlas_rhand_mech
+BOX af_steel POS 0.52 -0.48 0.78 SIZE 0.06 0.14 0.76 LAYER atlas_rhand_mech
+BOX af_steel POS -0.64 0.56 0.72 SIZE 0.07 0.14 0.86 LAYER atlas_rhand_mech
+BOX af_knuckle POS -0.62 0.56 1.3 SIZE 0.18 0.276 0.22 ROT 0 -22 0 LAYER atlas_rhand_palm
+CYL af_bronze POS -0.28 0.56 1.24 RAD 0.1232 LEN 0.336 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS -0.28 0.56 1.24 RAD 0.0504 LEN 0.354 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS -0.0094 0.56 1.3119 SIZE 0.2296 0.264 0.5264 ROT 0 75.12 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS -0.0266 0.56 1.3768 SIZE 0.1456 0.3 0.5488 ROT 0 75.12 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.0151 0.56 1.2199 SIZE 0.0616 0.234 0.4032 ROT 0 75.12 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.2612 0.56 1.3838 RAD 0.11 LEN 0.3158 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.2612 0.56 1.3838 RAD 0.045 LEN 0.3328 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.3577 0.56 1.1861 SIZE 0.205 0.2482 0.4136 ROT 0 154 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.4116 0.56 1.2124 SIZE 0.13 0.282 0.4312 ROT 0 154 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.2813 0.56 1.1488 SIZE 0.055 0.22 0.3168 ROT 0 154 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.4541 0.56 0.9883 RAD 0.0968 LEN 0.289 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.4541 0.56 0.9883 RAD 0.0396 LEN 0.3044 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.3565 0.56 0.8491 SIZE 0.1804 0.227 0.3196 ROT 0 -144.96 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.3997 0.56 0.8188 SIZE 0.1144 0.258 0.3332 ROT 0 -144.96 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.2953 0.56 0.8921 SIZE 0.0484 0.2012 0.2448 ROT 0 -144.96 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.2819 0.56 0.7427 SIZE 0.1628 0.2167 0.12 ROT 0 -144.96 0 LAYER atlas_rhand_fingers
+BOX af_steel POS -0.64 0.19 0.72 SIZE 0.07 0.14 0.86 LAYER atlas_rhand_mech
+BOX af_knuckle POS -0.62 0.19 1.3 SIZE 0.18 0.2944 0.22 ROT 0 -22 0 LAYER atlas_rhand_palm
+CYL af_bronze POS -0.28 0.19 1.24 RAD 0.1232 LEN 0.3584 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS -0.28 0.19 1.24 RAD 0.0504 LEN 0.3776 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.0233 0.19 1.304 SIZE 0.2296 0.2816 0.5828 ROT 0 78.08 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.0094 0.19 1.3698 SIZE 0.1456 0.32 0.6076 ROT 0 78.08 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.043 0.19 1.2109 SIZE 0.0616 0.2496 0.4464 ROT 0 78.08 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.3266 0.19 1.3681 RAD 0.11 LEN 0.3369 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.3266 0.19 1.3681 RAD 0.045 LEN 0.3549 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.4087 0.19 1.1425 SIZE 0.205 0.2647 0.4512 ROT 0 160 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.4651 0.19 1.1631 SIZE 0.13 0.3008 0.4704 ROT 0 160 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.3288 0.19 1.1135 SIZE 0.055 0.2346 0.3456 ROT 0 160 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.4908 0.19 0.917 RAD 0.0968 LEN 0.3082 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.4908 0.19 0.917 RAD 0.0396 LEN 0.3247 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.3672 0.19 0.7861 SIZE 0.1804 0.2422 0.3384 ROT 0 -136.64 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.4056 0.19 0.7499 SIZE 0.1144 0.2752 0.3528 ROT 0 -136.64 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.3128 0.19 0.8375 SIZE 0.0484 0.2147 0.2592 ROT 0 -136.64 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.2711 0.19 0.6843 SIZE 0.1628 0.2312 0.12 ROT 0 -136.64 0 LAYER atlas_rhand_fingers
+BOX af_steel POS -0.64 -0.18 0.72 SIZE 0.07 0.14 0.86 LAYER atlas_rhand_mech
+BOX af_knuckle POS -0.62 -0.18 1.3 SIZE 0.18 0.276 0.22 ROT 0 -22 0 LAYER atlas_rhand_palm
+CYL af_bronze POS -0.28 -0.18 1.24 RAD 0.1232 LEN 0.336 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS -0.28 -0.18 1.24 RAD 0.0504 LEN 0.354 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.0009 -0.18 1.288 SIZE 0.2296 0.264 0.5358 ROT 0 80.3 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS -0.0104 -0.18 1.3543 SIZE 0.1456 0.3 0.5586 ROT 0 80.3 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.017 -0.18 1.1942 SIZE 0.0616 0.234 0.4104 ROT 0 80.3 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.2819 -0.18 1.336 RAD 0.11 LEN 0.3158 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.2819 -0.18 1.336 RAD 0.045 LEN 0.3328 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.3406 -0.18 1.124 SIZE 0.205 0.2482 0.4136 ROT 0 164.5 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.3985 -0.18 1.1401 SIZE 0.13 0.282 0.4312 ROT 0 164.5 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.2587 -0.18 1.1013 SIZE 0.055 0.22 0.3168 ROT 0 164.5 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.3994 -0.18 0.912 RAD 0.0968 LEN 0.289 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.3994 -0.18 0.912 RAD 0.0396 LEN 0.3044 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.27 -0.18 0.8019 SIZE 0.1804 0.227 0.3196 ROT 0 -130.4 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.3042 -0.18 0.7617 SIZE 0.1144 0.258 0.3332 ROT 0 -130.4 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.2215 -0.18 0.8588 SIZE 0.0484 0.2012 0.2448 ROT 0 -130.4 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.171 -0.18 0.7176 SIZE 0.1628 0.2167 0.12 ROT 0 -130.4 0 LAYER atlas_rhand_fingers
+BOX af_steel POS -0.64 -0.54 0.72 SIZE 0.07 0.14 0.86 LAYER atlas_rhand_mech
+BOX af_knuckle POS -0.62 -0.54 1.3 SIZE 0.18 0.2392 0.22 ROT 0 -22 0 LAYER atlas_rhand_palm
+CYL af_bronze POS -0.28 -0.54 1.24 RAD 0.1232 LEN 0.2912 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS -0.28 -0.54 1.24 RAD 0.0504 LEN 0.3068 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS -0.042 -0.54 1.2712 SIZE 0.2296 0.2288 0.4512 ROT 0 82.52 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS -0.0508 -0.54 1.3379 SIZE 0.1456 0.26 0.4704 ROT 0 82.52 0 LAYER atlas_rhand_fingers
+BOX af_steel POS -0.0296 -0.54 1.1769 SIZE 0.0616 0.2028 0.3456 ROT 0 82.52 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.1959 -0.54 1.3025 RAD 0.11 LEN 0.2737 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.1959 -0.54 1.3025 RAD 0.045 LEN 0.2884 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.2322 -0.54 1.116 SIZE 0.205 0.2151 0.3572 ROT 0 169 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.2911 -0.54 1.1274 SIZE 0.13 0.2444 0.3724 ROT 0 169 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.1487 -0.54 1.0998 SIZE 0.055 0.1906 0.2736 ROT 0 169 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.2684 -0.54 0.9295 RAD 0.0968 LEN 0.2504 SEG 12 LAYER atlas_rhand_fingers
+CYL af_chrome POS 0.2684 -0.54 0.9295 RAD 0.0396 LEN 0.2638 SEG 6 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.1443 -0.54 0.8452 SIZE 0.1804 0.1968 0.282 ROT 0 -124.16 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.1739 -0.54 0.8016 SIZE 0.1144 0.2236 0.294 ROT 0 -124.16 0 LAYER atlas_rhand_fingers
+BOX af_steel POS 0.1023 -0.54 0.9071 SIZE 0.0484 0.1744 0.216 ROT 0 -124.16 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.0533 -0.54 0.7835 SIZE 0.1628 0.1878 0.12 ROT 0 -124.16 0 LAYER atlas_rhand_fingers
+BOX af_dark POS 0.16 0.72 0.56 SIZE 0.42 0.38 0.46 ROT 0 0 -22 LAYER atlas_rhand_palm
+CYL af_bronze POS 0.24 0.7 0.58 RAD 0.135 LEN 0.34 SEG 14 ROT 0 0 -45 LAYER atlas_rhand_mech
+CYL af_bronze POS 0.24 0.7 0.58 RAD 0.15 LEN 0.357 SEG 12 ROT 0 0 90 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.3312 0.6738 0.854 SIZE 0.2924 0.5452 0.252 ROT 95.175 18.4154 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.3312 0.6738 0.854 SIZE 0.34 0.5104 0.192 ROT 95.175 18.4154 0 LAYER atlas_rhand_fingers
+CYL af_bronze POS 0.4225 0.6477 1.1281 RAD 0.13 LEN 0.315 SEG 12 ROT 0 0 90 LAYER atlas_rhand_fingers
+BOX af_iron POS 0.2692 0.481 1.2075 SIZE 0.258 0.4512 0.2184 ROT 134.0021 -62.616 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.2692 0.481 1.2075 SIZE 0.3 0.4224 0.1664 ROT 134.0021 -62.616 0 LAYER atlas_rhand_fingers
+BOX af_knuckle POS 0.1414 0.342 1.2736 SIZE 0.246 0.14 0.1976 ROT 134.0021 -62.616 0 LAYER atlas_rhand_fingers
+PT wrist_attach_pivot 0 0 0 LAYER atlas_rhand_mech
+PT palm_grip_center 0.36 0 1.38 LAYER atlas_rhand_palm
+PT knuckle_impact_crest -0.68 0 1.34 LAYER atlas_rhand_palm

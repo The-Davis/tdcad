@@ -65,11 +65,12 @@ public static class AtlasUpperLegBuilder
         string texDir = Path.Combine(atlasModelDir, "textures");
         int newTex = IndustrialTextureGenerator.GenerateAtlasUpperLegTextures(texDir);
 
-        // Preserve external AtlasMW4-AMS.tdcad submodel reference on Left Upper Leg if present in the Atlas dir
-        bool hasAmsSubmodel = File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-AMS.tdcad"));
+        // Preserve external AMS submodel reference on Left Upper Leg (preferring modernized AMS!)
+        bool hasModernAms = File.Exists(Path.Combine(atlasModelDir, AtlasHandsAndAmsBuilder.AmsFileName));
+        bool hasAmsSubmodel = hasModernAms || File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-AMS.tdcad"));
 
         string leftPath = Path.Combine(atlasModelDir, LeftUpperLegFileName);
-        var (leftSrc, leftEls, hipEls) = BuildUpperLegTdcad(isLeft: true, includeAmsRef: hasAmsSubmodel);
+        var (leftSrc, leftEls, hipEls) = BuildUpperLegTdcad(isLeft: true, includeAmsRef: hasAmsSubmodel, useModernAms: hasModernAms);
         File.WriteAllText(leftPath, leftSrc, Encoding.UTF8);
 
         string rightPath = Path.Combine(atlasModelDir, RightUpperLegFileName);
@@ -140,7 +141,7 @@ public static class AtlasUpperLegBuilder
             "REF {0} POS {1:0.####} {2:0.####} {3:0.####} LAYER {4}",
             target, pos.X, pos.Y, pos.Z, layer);
 
-    private static (string Source, int TotalElements, int HipJointElements) BuildUpperLegTdcad(bool isLeft, bool includeAmsRef)
+    private static (string Source, int TotalElements, int HipJointElements) BuildUpperLegTdcad(bool isLeft, bool includeAmsRef, bool useModernAms = false)
     {
         double s  = isLeft ? 1.0 : -1.0;        // +1 = Left (+X outboard), -1 = Right (-X outboard)
         double cx = s * FemurLateralOffset;     // Thigh & knee centerline X
@@ -670,13 +671,24 @@ public static class AtlasUpperLegBuilder
             AddRoot(new CylElement { Material = "au_bronze", Position = new Vec3(outerX + 0.34, -0.82, -0.58), Radius = 0.09, Length = 0.22, Segments = 12, RotationDeg = new Vec3(0, 0, 90) }, layerMech);
             if (includeAmsRef)
             {
-                // Mounted snug onto armored hardpoint pylon, matching original ROT 90 0 0 orientation
-                AddRoot(new RefElement
+                if (useModernAms)
                 {
-                    Target = "AtlasMW4-AMS.tdcad",
-                    Position = new Vec3(outerX + 0.62, -0.35, -0.32),
-                    RotationDeg = new Vec3(90, 0, 0)
-                }, layerAms);
+                    AddRoot(new RefElement
+                    {
+                        Target = AtlasHandsAndAmsBuilder.AmsFileName,
+                        Position = AtlasHandsAndAmsBuilder.AmsMountInLeftUpperLeg
+                    }, layerAms);
+                }
+                else
+                {
+                    // Mounted snug onto armored hardpoint pylon, matching original ROT 90 0 0 orientation
+                    AddRoot(new RefElement
+                    {
+                        Target = "AtlasMW4-AMS.tdcad",
+                        Position = new Vec3(outerX + 0.62, -0.35, -0.32),
+                        RotationDeg = new Vec3(90, 0, 0)
+                    }, layerAms);
+                }
             }
         }
         else

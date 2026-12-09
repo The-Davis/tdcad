@@ -71,6 +71,13 @@ public static class AtlasShoulderBuilder
             jointEls);
     }
 
+    /// <summary>Writes a shoulder pauldron sub-model without nested child arm REF (used by <see cref="FilmStudio.AtlasMechRig"/> for independent arm posing).</summary>
+    public static void WriteStandaloneShoulderOnly(string outputPath, bool isLeft)
+    {
+        var (src, _, _) = BuildShoulderTdcad(isLeft, includeChildArmRef: false, useModernChildArm: false);
+        File.WriteAllText(outputPath, src, Encoding.UTF8);
+    }
+
     private static void UpdateRootAtlasShoulderRefs(string rootPath)
     {
         if (!File.Exists(rootPath)) return;

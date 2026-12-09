@@ -441,6 +441,28 @@ switch (command)
         return 0;
     }
 
+    case "atlas-hands-ams":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasHandsAndAmsBuilder.BuildHandsAndAms(modelDir);
+        Console.WriteLine($"Built Dark-Metallic AS7-D Atlas Anti-Missile System & Articulated Battle-Fists ->");
+        Console.WriteLine($"  AMS Defense Pod:    {Path.GetFileName(rep.AmsPath)} ({rep.AmsElements:N0} els, Radar Turret: {rep.AmsRadarElements} els)");
+        Console.WriteLine($"  Battle-Fists (L/R): {Path.GetFileName(rep.LeftHandPath)} / {Path.GetFileName(rep.RightHandPath)} ({rep.HandElementsPerSide:N0} els each)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-pose":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string poseName = GetArg("--pose", "hero")!.ToLowerInvariant();
+        var pose = poseName == "neutral" ? AtlasMechPose.NeutralStanding : AtlasMechPose.ConceptArtHero;
+        string outFile = GetArg("--out", poseName == "neutral" ? "AtlasMW4_NeutralRigged.tdcad" : AtlasMechRig.HeroPoseFileName)!;
+        string path = AtlasMechRig.ExportPosedAtlasAssembly(modelDir, pose, outFile);
+        Console.WriteLine($"Exported Fully Rigged AS7-D Atlas Pose ({poseName}) -> {path}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";

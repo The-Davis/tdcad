@@ -1877,6 +1877,133 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AtlasHandsAndAmsBuilder_BuildsDarkMetallicAmsRadarAndArticulatedBattleFists()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_hands_ams_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasHandsAndAmsBuilder.BuildHandsAndAms(tempDir, updateParentFiles: false);
+            Assert.True(File.Exists(rep.AmsPath));
+            Assert.True(File.Exists(rep.LeftHandPath));
+            Assert.True(File.Exists(rep.RightHandPath));
+            Assert.Equal(3, rep.NewTextureFilesGenerated);
+            Assert.True(rep.AmsElements >= 35);
+            Assert.True(rep.AmsRadarElements >= 6);
+            Assert.True(rep.HandElementsPerSide >= 85);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_hand_dark_armor.png",
+                "atlas_hand_knuckle_steel.png",
+                "atlas_ams_dark_steel.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected dark Atlas texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var amsDoc   = TdcadParser.Parse(File.ReadAllText(rep.AmsPath), rep.AmsPath);
+            var leftDoc  = TdcadParser.Parse(File.ReadAllText(rep.LeftHandPath), rep.LeftHandPath);
+            var rightDoc = TdcadParser.Parse(File.ReadAllText(rep.RightHandPath), rep.RightHandPath);
+            Assert.Empty(amsDoc.Diagnostics);
+            Assert.Empty(leftDoc.Diagnostics);
+            Assert.Empty(rightDoc.Diagnostics);
+            Assert.True(amsDoc.Submodels.ContainsKey("atlas_ams_radar"));
+
+            var amsScene   = SceneBuilder.Build(amsDoc);
+            var leftScene  = SceneBuilder.Build(leftDoc);
+            var rightScene = SceneBuilder.Build(rightDoc);
+            Assert.True(amsScene.Triangles.Count > 1_200, $"Expected high-res AMS (>1200 tris), got {amsScene.Triangles.Count}");
+            Assert.True(leftScene.Triangles.Count > 2_000, $"Expected high-res LHand (>2000 tris), got {leftScene.Triangles.Count}");
+            Assert.True(rightScene.Triangles.Count > 2_000, $"Expected high-res RHand (>2000 tris), got {rightScene.Triangles.Count}");
+
+            // Verify darker metallic hand/AMS textures and articulation markers
+            Assert.Contains(amsScene.Points, p => p.Name == "ams_radar_yaw_pivot");
+            Assert.Contains(amsScene.Points, p => p.Name == "ams_muzzle");
+            Assert.Contains(leftScene.Points, p => p.Name == "wrist_pivot");
+            Assert.Contains(leftScene.Points, p => p.Name == "knuckle_strike_center");
+            Assert.Equal("textures/atlas_ams_dark_steel.png", amsScene.Materials["aa_ams_dark"].TexturePath);
+            Assert.Equal("textures/atlas_hand_dark_armor.png", leftScene.Materials["ah_dark"].TexturePath);
+            Assert.Equal("textures/atlas_hand_knuckle_steel.png", leftScene.Materials["ah_knuckle"].TexturePath);
+
+            // Verify OpenHand extends fingers noticeably further forward (+Z) than ClenchedFist
+            string openPath = Path.Combine(tempDir, "AtlasMW4-LHand_OpenTest.tdcad");
+            AtlasHandsAndAmsBuilder.WritePosedHand(openPath, isLeft: true, AtlasHandFingerPose.OpenHand);
+            var openDoc = TdcadParser.Parse(File.ReadAllText(openPath), openPath);
+            Assert.Empty(openDoc.Diagnostics);
+            var openScene = SceneBuilder.Build(openDoc);
+            Assert.True(openScene.TotalBounds.Max.Z > leftScene.TotalBounds.Max.Z + 0.35,
+                $"OpenHand should extend farther in +Z ({openScene.TotalBounds.Max.Z:0.00}) than ClenchedFist ({leftScene.TotalBounds.Max.Z:0.00})");
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AtlasMechRig_EvaluatesFullKinematicChainGroundSnapsAndExportsHeroPose()
+    {
+        var heroState = Tdcad.Core.FilmStudio.AtlasMechRig.Evaluate(Tdcad.Core.FilmStudio.AtlasMechPose.ConceptArtHero, groundY: 0.0);
+        Assert.InRange(heroState.LowestFootSoleY, -0.002, 0.002);
+
+        // Verify exact 0.000 m world joint continuity across all articulated kinematic links
+        var leftKneeFromHip   = heroState.LeftUpperLeg.TransformPoint(new Tdcad.Core.Math.Vec3(AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0));
+        var leftKneeFromShin  = heroState.LeftLowerLeg.TransformPoint(AtlasLowerLegBuilder.KneePivotLocal);
+        Assert.True((leftKneeFromHip - leftKneeFromShin).Length < 0.002, $"Left knee split: {leftKneeFromHip} vs {leftKneeFromShin}");
+
+        var rightKneeFromHip  = heroState.RightUpperLeg.TransformPoint(new Tdcad.Core.Math.Vec3(-AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0));
+        var rightKneeFromShin = heroState.RightLowerLeg.TransformPoint(AtlasLowerLegBuilder.KneePivotLocal);
+        Assert.True((rightKneeFromHip - rightKneeFromShin).Length < 0.002, $"Right knee split: {rightKneeFromHip} vs {rightKneeFromShin}");
+
+        var leftAnkleFromShin = heroState.LeftLowerLeg.TransformPoint(Tdcad.Core.Math.Vec3.Zero);
+        var leftAnkleFromFoot = heroState.LeftFoot.TransformPoint(new Tdcad.Core.Math.Vec3(1.125, 0.12, -1.22));
+        Assert.True((leftAnkleFromShin - leftAnkleFromFoot).Length < 0.002, $"Left ankle split: {leftAnkleFromShin} vs {leftAnkleFromFoot}");
+
+        var leftElbowFromArm  = heroState.LeftUpperArm.TransformPoint(new Tdcad.Core.Math.Vec3(0.0913, -AtlasArmBuilder.UpperArmElbowDropY, 0.0));
+        var leftElbowFromFore = heroState.LeftLowerArm.TransformPoint(new Tdcad.Core.Math.Vec3(0.0, -1.05, 0.22));
+        Assert.True((leftElbowFromArm - leftElbowFromFore).Length < 0.002, $"Left elbow split: {leftElbowFromArm} vs {leftElbowFromFore}");
+
+        var leftWristFromFore = heroState.LeftLowerArm.TransformPoint(new Tdcad.Core.Math.Vec3(0.0, -1.18, 3.28));
+        var leftWristFromHand = heroState.LeftHand.TransformPoint(Tdcad.Core.Math.Vec3.Zero);
+        Assert.True((leftWristFromFore - leftWristFromHand).Length < 0.002, $"Left wrist split: {leftWristFromFore} vs {leftWristFromHand}");
+
+        // Verify world weapon muzzles sit at realistic combat height on the 17.8 m BattleMech
+        Assert.InRange(heroState.Ac20MuzzleWorld.Y, 9.5, 13.5);
+        Assert.InRange(heroState.Lrm10LeftMuzzleWorld.Y, 12.0, 15.5);
+        Assert.InRange(heroState.LeftLaserMuzzleWorld.Y, 6.0, 12.0);
+
+        // Verify Euler round-trip & clean zero-diagnostic Hero Pose export
+        var euler = Tdcad.Core.FilmStudio.AtlasMechRig.ExtractEulerDegZYX(heroState.LeftUpperLeg);
+        var rebuilt = Tdcad.Core.Math.Mat4.FromEulerDeg(euler);
+        var testVec = new Tdcad.Core.Math.Vec3(1.0, -2.0, 0.5);
+        Assert.True((heroState.LeftUpperLeg.TransformDirection(testVec) - rebuilt.TransformDirection(testVec)).Length < 0.001);
+
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_rig_{Guid.NewGuid():N}");
+        try
+        {
+            string heroPath = Tdcad.Core.FilmStudio.AtlasMechRig.ExportPosedAtlasAssembly(
+                tempDir,
+                Tdcad.Core.FilmStudio.AtlasMechPose.ConceptArtHero);
+            Assert.True(File.Exists(heroPath));
+            Assert.True(File.Exists(Path.Combine(tempDir, "AtlasMW4-LShoulder_Rigged.tdcad")));
+            Assert.True(File.Exists(Path.Combine(tempDir, "AtlasMW4-RShoulder_Rigged.tdcad")));
+
+            var heroDoc = TdcadParser.Parse(File.ReadAllText(heroPath), heroPath);
+            Assert.Empty(heroDoc.Diagnostics);
+            Assert.Equal(16, heroDoc.Lines.Select(l => l.Element).OfType<RefElement>().Count());
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
