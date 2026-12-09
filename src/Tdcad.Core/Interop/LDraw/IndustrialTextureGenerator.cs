@@ -6198,6 +6198,325 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates 2 concept-art metallic PBR textures specifically for the AS7-D Atlas upper/lower arm gauntlets
+    /// and arm-mounted Medium Laser weapon pods (<c>atlas_arm_armor.png</c> and <c>atlas_laser_housing.png</c>),
+    /// while ensuring shared Atlas base metallic textures exist.
+    /// </summary>
+    public static int GenerateAtlasArmTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_shin_louver.png")))
+            GenerateAtlasLowerLegTextures(texturesDir);
+
+        GenerateAtlasArmArmorPng(Path.Combine(texturesDir, "atlas_arm_armor.png"), 512, 512);
+        GenerateAtlasLaserHousingPng(Path.Combine(texturesDir, "atlas_laser_housing.png"), 512, 512);
+        return 2;
+    }
+
+    private static void GenerateAtlasArmArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 28.0, y / 28.0, 1811);
+                double grime   = Fbm2(x / 18.0, y / 52.0, 1823);
+                double scratch = Fbm2(x / 6.0,  y / 38.0, 1831);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Weathered desert-khaki gauntlet plating grading toward battle-worn bronze-umber lower edge
+                double mud = System.Math.Clamp((v - 0.50) / 0.50, 0.0, 1.0);
+                double r = (170 * (1.0 - mud * 0.36) + 106 * (mud * 0.36)) + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                double g = (154 * (1.0 - mud * 0.38) +  86 * (mud * 0.38)) + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                double b = (126 * (1.0 - mud * 0.44) +  64 * (mud * 0.44)) + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                bool seamH = (y >= 170 && y <= 174) || (y >= 342 && y <= 346) || y < 5 || y >= h - 5;
+                bool seamV = (x >= 254 && x <= 258) || x < 5 || x >= w - 5;
+                bool bevel = y == 175 || y == 347 || x == 259 || y == 5 || x == 5;
+
+                if (seamH || seamV)
+                {
+                    r *= 0.35; g *= 0.35; b *= 0.38;
+                }
+                else if (bevel)
+                {
+                    r += 24; g += 22; b += 18;
+                }
+                else
+                {
+                    int lx = x % 256;
+                    int ly = y % 172;
+                    bool rivet = ((lx >= 14 && lx <= 18 || lx >= 238 && lx <= 242) && (ly % 32) is >= 14 and <= 18)
+                              || ((ly >= 14 && ly <= 18 || ly >= 154 && ly <= 158) && (lx % 32) is >= 14 and <= 18);
+                    if (rivet)
+                    {
+                        r = 184; g = 178; b = 170;
+                    }
+                    else if (scratch > 0.77)
+                    {
+                        r += 34; g += 32; b += 28;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasLaserHousingPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 24.0, y / 24.0, 1847);
+                double scratch = Fbm2(x / 6.0,  y / 38.0, 1861);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 0.9;
+
+                // Military-industrial dark blue-slate & forged gunmetal laser emitter housing
+                double r = 64 + (wear - 0.5) * 22.0 + brush;
+                double g = 72 + (wear - 0.5) * 22.0 + brush;
+                double b = 84 + (wear - 0.5) * 22.0 + brush;
+
+                bool border = x < 18 || x >= w - 18 || y < 18 || y >= h - 18;
+                bool seamH = (y >= 126 && y <= 130) || (y >= 382 && y <= 386);
+                bool hazardBand = y >= 404 && y <= 434 && x >= 32 && x < w - 32;
+                bool copperCooling = y >= 152 && y <= 358 && x >= 36 && x < w - 36 && (y % 22) < 9;
+
+                if (border)
+                {
+                    r = 46 + brush; g = 50 + brush; b = 58 + brush;
+                    if (((x >= 7 && x <= 11) || (x >= w - 11 && x <= w - 7)) && (y % 48) is >= 20 and <= 26)
+                    {
+                        r = 188; g = 186; b = 184;
+                    }
+                }
+                else if (seamH)
+                {
+                    r = 22; g = 24; b = 28;
+                }
+                else if (hazardBand)
+                {
+                    // High-voltage laser emitter amber/black diagonal caution stripe!
+                    bool stripe = (((x + y) / 18) % 2) == 0;
+                    r = stripe ? 204 : 30;
+                    g = stripe ? 148 : 32;
+                    b = stripe ?  34 : 34;
+                }
+                else if (copperCooling)
+                {
+                    // Forged copper-bronze thermal dissipation fin ribs
+                    r = 152 + brush; g = 104 + brush * 0.8; b = 62 + brush * 0.6;
+                }
+                else if (scratch > 0.78)
+                {
+                    r += 34; g += 34; b += 34;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 3 darker, high-detail concept-art metallic PBR textures specifically for the AS7-D Atlas
+    /// Battle-Fists and Anti-Missile System (<c>atlas_hand_dark_armor.png</c>, <c>atlas_hand_knuckle_steel.png</c>,
+    /// and <c>atlas_ams_dark_steel.png</c>) so the hands and AMS stand out sharply against the khaki-umber chassis.
+    /// </summary>
+    public static int GenerateAtlasHandsAndAmsTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_shin_louver.png")))
+            GenerateAtlasLowerLegTextures(texturesDir);
+
+        GenerateAtlasHandDarkArmorPng(Path.Combine(texturesDir, "atlas_hand_dark_armor.png"), 512, 512);
+        GenerateAtlasHandKnuckleSteelPng(Path.Combine(texturesDir, "atlas_hand_knuckle_steel.png"), 512, 512);
+        GenerateAtlasAmsDarkSteelPng(Path.Combine(texturesDir, "atlas_ams_dark_steel.png"), 512, 512);
+        return 3;
+    }
+
+    private static void GenerateAtlasHandDarkArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 24.0, y / 24.0, 1901);
+                double dust    = Fbm2(x / 18.0, y / 44.0, 1913);
+                double scratch = Fbm2(x / 5.0,  y / 32.0, 1931);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.1;
+
+                // Dark blackened charcoal-gunmetal battle-fist dorsal armor (much darker than khaki gauntlets!)
+                double r = 54 + (wear - 0.5) * 24.0 + dust * 10.0 + brush;
+                double g = 56 + (wear - 0.5) * 22.0 + dust *  8.0 + brush;
+                double b = 62 + (wear - 0.5) * 22.0 + dust *  4.0 + brush;
+
+                // Heavy forged metacarpal armor panel seams & diagonal impact chamfers
+                bool seamH = (y >= 126 && y <= 130) || (y >= 254 && y <= 258) || (y >= 382 && y <= 386) || y < 6 || y >= h - 6;
+                bool seamV = (x >= 168 && x <= 172) || (x >= 340 && x <= 344) || x < 6 || x >= w - 6;
+                bool edgeChip = y == 131 || y == 259 || y == 387 || x == 173 || x == 345 || y == 6 || x == 6;
+
+                if (seamH || seamV)
+                {
+                    r = 18; g = 19; b = 22;
+                }
+                else if (edgeChip)
+                {
+                    // Bright battle-scuffed bare forged steel highlights along armor ridges!
+                    r = 148 + brush; g = 152 + brush; b = 158 + brush;
+                }
+                else
+                {
+                    // Subtle warm battle-dust pooled near seam corners + crisp titanium hex-rivets
+                    int lx = x % 172;
+                    int ly = y % 128;
+                    bool rivet = ((lx >= 12 && lx <= 16) || (lx >= 156 && lx <= 160)) && ((ly >= 12 && ly <= 16) || (ly >= 110 && ly <= 114));
+                    bool stencil = y >= 218 && y <= 230 && x >= 204 && x <= 308 && ((x / 10) % 2 == 0);
+                    if (rivet)
+                    {
+                        r = 166; g = 168; b = 172;
+                    }
+                    else if (stencil)
+                    {
+                        r = 176; g = 118; b = 34; // Subtle amber hydraulic warning tick bar
+                    }
+                    else if (scratch > 0.76)
+                    {
+                        // Heavy melee-combat silver steel scratches across fist armor!
+                        r += 58; g += 60; b += 62;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasHandKnuckleSteelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 20.0, y / 20.0, 1949);
+                double scratch = Fbm2(x / 5.0,  y / 28.0, 1973);
+                double brush   = ((Hash2(x, y / 2) % 9) - 4) * 1.1;
+
+                // Deep dark forged iron-titanium finger/knuckle plating with high-contrast impact bevels
+                double r = 46 + (wear - 0.5) * 22.0 + brush;
+                double g = 49 + (wear - 0.5) * 22.0 + brush;
+                double b = 55 + (wear - 0.5) * 22.0 + brush;
+
+                bool border = x < 16 || x >= w - 16 || y < 16 || y >= h - 16;
+                bool knuckleRidge = System.Math.Abs(v - 0.5) < 0.08;
+                bool gripGroove = (y > 360) && ((x % 24) < 8);
+
+                if (border)
+                {
+                    r = 26 + brush; g = 28 + brush; b = 32 + brush;
+                    if (x == 15 || x == w - 16 || y == 15 || y == h - 16) { r = 132; g = 136; b = 142; }
+                }
+                else if (knuckleRidge)
+                {
+                    // Battle-worn bright brushed-titanium knuckle impact strike ridge!
+                    r = 128 + (wear - 0.5) * 30.0 + brush;
+                    g = 132 + (wear - 0.5) * 30.0 + brush;
+                    b = 138 + (wear - 0.5) * 28.0 + brush;
+                }
+                else if (gripGroove)
+                {
+                    r = 24; g = 26; b = 30;
+                }
+                else if (((x >= 32 && x <= 38) || (x >= w - 38 && x <= w - 32)) && ((y >= 40 && y <= 46) || (y >= h - 46 && y <= h - 40)))
+                {
+                    r = 178; g = 142; b = 90; // Bronze hinge pin rivets
+                }
+                else if (scratch > 0.75)
+                {
+                    r += 54; g += 56; b += 58;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasAmsDarkSteelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 24.0, y / 24.0, 1987);
+                double scratch = Fbm2(x / 6.0,  y / 38.0, 1993);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Dark matte tactical charcoal-slate Anti-Missile System defense pod armor
+                double r = 46 + (wear - 0.5) * 20.0 + brush;
+                double g = 50 + (wear - 0.5) * 20.0 + brush;
+                double b = 58 + (wear - 0.5) * 20.0 + brush;
+
+                bool seamH = (y >= 120 && y <= 124) || (y >= 376 && y <= 380) || y < 6 || y >= h - 6;
+                bool seamV = (x >= 254 && x <= 258) || x < 6 || x >= w - 6;
+                bool hazardBar = y >= 408 && y <= 446 && x >= 28 && x < w - 28;
+                bool redAccent = y >= 54 && y <= 76 && x >= 36 && x < w - 36;
+                bool ventSlot  = y >= 164 && y <= 340 && x >= 44 && x < 224 && (y % 22) < 9;
+
+                if (seamH || seamV)
+                {
+                    r = 18; g = 20; b = 24;
+                }
+                else if (hazardBar)
+                {
+                    bool stripe = (((x + y) / 20) % 2) == 0;
+                    r = stripe ? 208 : 26;
+                    g = stripe ? 152 : 28;
+                    b = stripe ?  30 : 32;
+                }
+                else if (redAccent)
+                {
+                    // High-contrast crimson CIWS defense warning band
+                    r = 166 + brush; g = 36 + brush; b = 34 + brush;
+                }
+                else if (ventSlot)
+                {
+                    r = 20; g = 22; b = 26;
+                }
+                else
+                {
+                    bool rivet = ((x >= 18 && x <= 22) || (x >= w - 22 && x <= w - 18)) && (y % 48) is >= 20 and <= 26;
+                    if (rivet)
+                    {
+                        r = 172; g = 174; b = 178;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 44; g += 44; b += 46;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static readonly object PngWriteLock = new();
 
     /// <summary>

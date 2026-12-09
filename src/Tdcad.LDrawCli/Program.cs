@@ -430,6 +430,17 @@ switch (command)
         return 0;
     }
 
+    case "atlas-arms":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasArmBuilder.BuildAllArms(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper/Lower Arms & Medium Laser ->");
+        Console.WriteLine($"  Upper Arms (L/R):   {Path.GetFileName(rep.LeftUpperArmPath)} / {Path.GetFileName(rep.RightUpperArmPath)} ({rep.UpperArmElements:N0} els, Elbow Rotor: {rep.ElbowRotorElements} els)");
+        Console.WriteLine($"  Lower Arm Gauntlet: {Path.GetFileName(rep.LowerArmPath)} ({rep.LowerArmElements:N0} els, Medium Laser Pod: {rep.MediumLaserElements} els)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";

@@ -1812,6 +1812,71 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AtlasArmBuilder_BuildsUpperArmsElbowRotorsLowerArmGauntletAndMediumLaserPod()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_arms_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasArmBuilder.BuildAllArms(tempDir, updateParentFiles: false);
+            Assert.True(File.Exists(rep.LeftUpperArmPath));
+            Assert.True(File.Exists(rep.RightUpperArmPath));
+            Assert.True(File.Exists(rep.LowerArmPath));
+            Assert.Equal(2, rep.NewTextureFilesGenerated);
+            Assert.True(rep.UpperArmElements >= 40);
+            Assert.True(rep.ElbowRotorElements >= 25);
+            Assert.True(rep.LowerArmElements >= 65);
+            Assert.True(rep.MediumLaserElements >= 45);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_arm_armor.png",
+                "atlas_laser_housing.png",
+                "atlas_armor_khaki.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Atlas arm texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var leftDoc  = TdcadParser.Parse(File.ReadAllText(rep.LeftUpperArmPath), rep.LeftUpperArmPath);
+            var rightDoc = TdcadParser.Parse(File.ReadAllText(rep.RightUpperArmPath), rep.RightUpperArmPath);
+            var lowerDoc = TdcadParser.Parse(File.ReadAllText(rep.LowerArmPath), rep.LowerArmPath);
+            Assert.Empty(leftDoc.Diagnostics);
+            Assert.Empty(rightDoc.Diagnostics);
+            Assert.Empty(lowerDoc.Diagnostics);
+            Assert.True(leftDoc.Submodels.ContainsKey("atlas_elbow_rotor"));
+            Assert.True(rightDoc.Submodels.ContainsKey("atlas_elbow_rotor"));
+            Assert.True(lowerDoc.Submodels.ContainsKey("atlas_arm_medium_laser"));
+
+            var leftScene  = SceneBuilder.Build(leftDoc);
+            var lowerScene = SceneBuilder.Build(lowerDoc);
+            Assert.True(leftScene.Triangles.Count > 1_800, $"Expected high-res ULArm (>1800 tris), got {leftScene.Triangles.Count}");
+            Assert.True(lowerScene.Triangles.Count > 3_500, $"Expected high-res LowerArm+Laser (>3500 tris), got {lowerScene.Triangles.Count}");
+
+            // Verify exact 0.000 m elbow lock between Shoulder -> UpperArm -> LowerArm!
+            var ulElbow = Assert.Single(leftScene.Points, p => p.Name == "elbow_pitch_pivot");
+            var laElbow = Assert.Single(lowerScene.Points, p => p.Name == "elbow_socket_pivot");
+            var ulElbowWorld = AtlasShoulderBuilder.LeftShoulderMountInAtlas + AtlasArmBuilder.LeftUpperArmMountInShoulder + ulElbow.Position;
+            var laElbowWorld = AtlasArmBuilder.LeftLowerArmMountInAtlas + laElbow.Position;
+            Assert.True((ulElbowWorld - laElbowWorld).Length < 0.002, $"Elbow mismatch: upper={ulElbowWorld}, lower={laElbowWorld}");
+
+            Assert.Contains(lowerScene.Points, p => p.Name == "wrist_pivot");
+            Assert.Contains(lowerScene.Points, p => p.Name == "medium_laser_muzzle");
+            Assert.Equal("textures/atlas_arm_armor.png", lowerScene.Materials["al_arm"].TexturePath);
+            Assert.Equal("textures/atlas_laser_housing.png", lowerScene.Materials["al_laser"].TexturePath);
+            Assert.True(lowerScene.Materials["al_laser_glow"].Emissive > 1.5f);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

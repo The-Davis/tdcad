@@ -45,15 +45,17 @@ public static class AtlasShoulderBuilder
         string texDir = Path.Combine(atlasModelDir, "textures");
         int newTex = IndustrialTextureGenerator.GenerateAtlasShoulderTextures(texDir);
 
-        bool hasUlArm = File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-ULArm.tdcad"));
-        bool hasUrArm = File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-URArm.tdcad"));
+        bool hasModernUlArm = File.Exists(Path.Combine(atlasModelDir, AtlasArmBuilder.LeftUpperArmFileName));
+        bool hasModernUrArm = File.Exists(Path.Combine(atlasModelDir, AtlasArmBuilder.RightUpperArmFileName));
+        bool hasUlArm = hasModernUlArm || File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-ULArm.tdcad"));
+        bool hasUrArm = hasModernUrArm || File.Exists(Path.Combine(atlasModelDir, "AtlasMW4-URArm.tdcad"));
 
         string leftPath = Path.Combine(atlasModelDir, LeftShoulderFileName);
-        var (leftSrc, leftEls, jointEls) = BuildShoulderTdcad(isLeft: true, includeChildArmRef: hasUlArm);
+        var (leftSrc, leftEls, jointEls) = BuildShoulderTdcad(isLeft: true, includeChildArmRef: hasUlArm, useModernChildArm: hasModernUlArm);
         File.WriteAllText(leftPath, leftSrc, Encoding.UTF8);
 
         string rightPath = Path.Combine(atlasModelDir, RightShoulderFileName);
-        var (rightSrc, rightEls, _) = BuildShoulderTdcad(isLeft: false, includeChildArmRef: hasUrArm);
+        var (rightSrc, rightEls, _) = BuildShoulderTdcad(isLeft: false, includeChildArmRef: hasUrArm, useModernChildArm: hasModernUrArm);
         File.WriteAllText(rightPath, rightSrc, Encoding.UTF8);
 
         if (updateRootAtlas)
@@ -101,7 +103,7 @@ public static class AtlasShoulderBuilder
         File.WriteAllText(rootPath, string.Join(Environment.NewLine, outLines) + Environment.NewLine, Encoding.UTF8);
     }
 
-    private static (string Source, int TotalElements, int JointElements) BuildShoulderTdcad(bool isLeft, bool includeChildArmRef)
+    private static (string Source, int TotalElements, int JointElements) BuildShoulderTdcad(bool isLeft, bool includeChildArmRef, bool useModernChildArm = false)
     {
         double s = isLeft ? 1.0 : -1.0; // +1 = Left (+X outboard), -1 = Right (-X outboard)
 
@@ -439,7 +441,15 @@ public static class AtlasShoulderBuilder
         // =====================================================================
         if (includeChildArmRef)
         {
-            if (isLeft)
+            if (useModernChildArm)
+            {
+                AddRoot(new RefElement
+                {
+                    Target = isLeft ? AtlasArmBuilder.LeftUpperArmFileName : AtlasArmBuilder.RightUpperArmFileName,
+                    Position = isLeft ? AtlasArmBuilder.LeftUpperArmMountInShoulder : AtlasArmBuilder.RightUpperArmMountInShoulder
+                }, layerChild);
+            }
+            else if (isLeft)
             {
                 AddRoot(new RefElement
                 {
