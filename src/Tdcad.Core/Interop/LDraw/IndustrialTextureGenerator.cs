@@ -5835,6 +5835,240 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates 4 concept-art metallic PBR textures specifically for the AS7-D Atlas Torso &amp; Death's-Head Skull
+    /// (<c>atlas_skull_bone.png</c>, <c>atlas_torso_armor.png</c>, <c>atlas_chest_era.png</c>,
+    /// <c>atlas_reactor_grille.png</c>), while ensuring shared Atlas base metallic textures exist.
+    /// </summary>
+    public static int GenerateAtlasTorsoTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_armor_khaki.png")))
+            GenerateAtlasFootTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_shin_louver.png")))
+            GenerateAtlasLowerLegTextures(texturesDir);
+        if (!File.Exists(Path.Combine(texturesDir, "atlas_waist_turntable.png")))
+            GenerateAtlasHipsTextures(texturesDir);
+
+        GenerateAtlasSkullBonePng(Path.Combine(texturesDir, "atlas_skull_bone.png"), 512, 512);
+        GenerateAtlasTorsoArmorPng(Path.Combine(texturesDir, "atlas_torso_armor.png"), 512, 512);
+        GenerateAtlasChestEraPng(Path.Combine(texturesDir, "atlas_chest_era.png"), 512, 512);
+        GenerateAtlasReactorGrillePng(Path.Combine(texturesDir, "atlas_reactor_grille.png"), 512, 512);
+        return 4;
+    }
+
+    private static void GenerateAtlasSkullBonePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 32.0, y / 32.0, 1601);
+                double grime   = Fbm2(x / 18.0, y / 56.0, 1609);
+                double scratch = Fbm2(x / 6.0,  y / 42.0, 1619);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 0.8;
+
+                // Battle-scarred bone-white / pale-titanium armored skull plating (matches concept art!)
+                double r = 212 + (wear - 0.5) * 26.0 + (grime - 0.5) * 18.0 + brush;
+                double g = 210 + (wear - 0.5) * 26.0 + (grime - 0.5) * 18.0 + brush;
+                double b = 206 + (wear - 0.5) * 24.0 + (grime - 0.5) * 16.0 + brush;
+
+                // Subtle cranial armor panel seams & recessed hex rivets
+                bool seamV = (x >= 254 && x <= 257) || (x >= 126 && x <= 128) || (x >= 384 && x <= 386);
+                bool seamH = (y >= 170 && y <= 173) || (y >= 342 && y <= 345);
+                bool bevel = x == 258 || y == 174 || y == 346;
+
+                if (seamV || seamH)
+                {
+                    r *= 0.44; g *= 0.44; b *= 0.46;
+                }
+                else if (bevel)
+                {
+                    r += 18; g += 18; b += 18;
+                }
+                else
+                {
+                    // Subtle crimson tactical micro-stencils (like the tiny red warning ticks on the concept-art skull!)
+                    bool redTick = (y >= 142 && y <= 152 && ((x >= 88 && x <= 114) || (x >= 398 && x <= 424)))
+                                || (y >= 316 && y <= 324 && x >= 220 && x <= 246);
+                    int lx = x % 128;
+                    int ly = y % 172;
+                    bool rivet = ((lx >= 12 && lx <= 16) || (lx >= 112 && lx <= 116)) && ((ly >= 14 && ly <= 18) || (ly >= 152 && ly <= 156));
+                    if (redTick)
+                    {
+                        r = 186; g = 46; b = 42;
+                    }
+                    else if (rivet)
+                    {
+                        r = 112; g = 114; b = 118;
+                    }
+                    else if (scratch > 0.79)
+                    {
+                        r -= 42; g -= 42; b -= 40; // Dark battle-scar steel gouges
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasTorsoArmorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            for (int x = 0; x < w; x++)
+            {
+                double wear    = Fbm2(x / 30.0, y / 30.0, 1627);
+                double grime   = Fbm2(x / 18.0, y / 58.0, 1637);
+                double scratch = Fbm2(x / 7.0,  y / 44.0, 1657);
+                double brush   = ((Hash2(x / 2, y) % 9) - 4) * 1.0;
+
+                // Weathered desert-khaki upper carapace grading softly into warm umber-bronze shadow
+                double mud = System.Math.Clamp((v - 0.52) / 0.48, 0.0, 1.0);
+                double r = (170 * (1.0 - mud * 0.30) + 110 * (mud * 0.30)) + (wear - 0.5) * 34.0 + (grime - 0.5) * 20.0 + brush;
+                double g = (154 * (1.0 - mud * 0.32) +  90 * (mud * 0.32)) + (wear - 0.5) * 30.0 + (grime - 0.5) * 18.0 + brush;
+                double b = (126 * (1.0 - mud * 0.38) +  68 * (mud * 0.38)) + (wear - 0.5) * 24.0 + (grime - 0.5) * 14.0 + brush;
+
+                bool seamV = (x >= 254 && x <= 258) || x < 5 || x >= w - 5;
+                bool seamH = (y >= 170 && y <= 174) || (y >= 342 && y <= 346) || y < 5 || y >= h - 5;
+                bool bevel = x == 259 || y == 175 || y == 347 || x == 5 || y == 5;
+
+                if (seamV || seamH)
+                {
+                    r *= 0.36; g *= 0.36; b *= 0.38;
+                }
+                else if (bevel)
+                {
+                    r += 24; g += 22; b += 18;
+                }
+                else
+                {
+                    int lx = x % 256;
+                    int ly = y % 172;
+                    bool rivet = ((lx >= 14 && lx <= 18 || lx >= 238 && lx <= 242) && (ly % 32) is >= 14 and <= 18)
+                              || ((ly >= 14 && ly <= 18 || ly >= 154 && ly <= 158) && (lx % 32) is >= 14 and <= 18);
+                    if (rivet)
+                    {
+                        r = 182; g = 176; b = 168;
+                    }
+                    else if (scratch > 0.78)
+                    {
+                        r += 32; g += 30; b += 26;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasChestEraPng(string path, int w, int h)
+    {
+        // Concept-art 3x2 X-stamped reactive armor (ERA) center chest tiles!
+        byte[] rgba = new byte[w * h * 4];
+        int tileW = w / 3;
+        int tileH = h / 2;
+
+        for (int y = 0; y < h; y++)
+        {
+            int ly = y % tileH;
+            double tv = (ly / (double)(tileH - 1)) * 2.0 - 1.0;
+            for (int x = 0; x < w; x++)
+            {
+                int lx = x % tileW;
+                double tu = (lx / (double)(tileW - 1)) * 2.0 - 1.0;
+                double wear  = Fbm2(x / 24.0, y / 24.0, 1667);
+                double brush = ((Hash2(x / 2, y) % 9) - 4) * 0.9;
+
+                bool border = lx < 8 || lx >= tileW - 8 || ly < 10 || ly >= tileH - 10;
+                double r, g, b;
+                if (border)
+                {
+                    // Deep dark recessed tile perimeter gap
+                    r = 28 + brush * 0.4; g = 30 + brush * 0.4; b = 34 + brush * 0.4;
+                }
+                else
+                {
+                    // Weathered desert-khaki metallic ERA brick face
+                    r = 154 + (wear - 0.5) * 32.0 + brush;
+                    g = 138 + (wear - 0.5) * 28.0 + brush;
+                    b = 112 + (wear - 0.5) * 22.0 + brush;
+
+                    // Crisp stamped diagonal X relief across each ERA tile!
+                    double d1 = System.Math.Abs(tu - tv);
+                    double d2 = System.Math.Abs(tu + tv);
+                    double md = System.Math.Min(d1, d2);
+                    if (md < 0.095)
+                    {
+                        r = 56 + brush; g = 58 + brush; b = 62 + brush;
+                    }
+                    else if (md < 0.135)
+                    {
+                        r = 192 + brush; g = 186 + brush; b = 176 + brush; // Bright metallic bevel edge
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateAtlasReactorGrillePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int slotY = y % 48;
+            for (int x = 0; x < w; x++)
+            {
+                double wear  = Fbm2(x / 24.0, y / 24.0, 1693);
+                double brush = ((Hash2(x, y) % 9) - 4) * 0.9;
+                bool border = x < 30 || x >= w - 30 || y < 22 || y >= h - 22;
+
+                double r, g, b;
+                if (border)
+                {
+                    // Soot-darkened forged bronze-steel reactor exhaust collar
+                    r = 78 + (wear - 0.5) * 22.0 + brush;
+                    g = 72 + (wear - 0.5) * 20.0 + brush;
+                    b = 64 + (wear - 0.5) * 18.0 + brush;
+                    if (((x >= 12 && x <= 18) || (x >= w - 18 && x <= w - 12)) && (y % 48) is >= 20 and <= 26)
+                    {
+                        r = 176; g = 166; b = 152;
+                    }
+                }
+                else if (slotY < 14)
+                {
+                    // Warm dark-amber fusion reactor core thermal glow recessed deep inside vent slot!
+                    double glow = 0.55 + 0.45 * System.Math.Sin((x / (double)w) * System.Math.PI);
+                    r = 112 * glow + 26;
+                    g =  54 * glow + 18;
+                    b =  18 * glow + 14;
+                }
+                else if (slotY < 20)
+                {
+                    r = 142 + brush; g = 136 + brush; b = 128 + brush;
+                }
+                else
+                {
+                    r = 46 + (wear - 0.5) * 16.0 + brush;
+                    g = 48 + (wear - 0.5) * 16.0 + brush;
+                    b = 54 + (wear - 0.5) * 16.0 + brush;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static readonly object PngWriteLock = new();
 
     /// <summary>

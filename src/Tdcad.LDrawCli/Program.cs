@@ -409,6 +409,16 @@ switch (command)
         return 0;
     }
 
+    case "atlas-torso":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasTorsoBuilder.BuildStandaloneTorso(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Torso, Death's-Head Skull & Weapons -> {Path.GetFileName(rep.TorsoPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Skull: {rep.SkullHeadElements}, Waist Gears: {rep.WaistGearElements}, LRM-10: {rep.Lrm10PodElements}, SRM-6: {rep.Srm6PodElements})");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
