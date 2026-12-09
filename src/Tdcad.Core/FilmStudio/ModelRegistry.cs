@@ -453,17 +453,17 @@ public sealed class ModelRegistry
                 Role = "100-Ton Assault BattleMech",
                 RelativeModelPath = "Mechs/Atlas/AtlasMW4.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
-                CanonicalLengthMeters = 6.754,
-                HullLengthMeters = 6.754,
+                CanonicalLengthMeters = 6.963,
+                HullLengthMeters = 6.963,
                 RawLduLength = 360.21,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(11.250, 17.812, 6.754),
+                CadDimensions = new ModelDimensions3D(11.250, 17.812, 6.963),
                 ForwardAxis = "+Z",
-                Status = "Imported",
+                Status = "InProgress",
                 LengthNotes =
                     "100-ton MW4 Atlas Assault BattleMech imported from Burkhard Schloemer's AtlasMW4.dat at minifig real-world scale (0.01875 m/LDU = 1:1 meters; 1.0000x relative to Arrow IV, Partisan AA Vehicle & F-16 Piranha). " +
-                    "Stands 17.81 m tall (950.0 LDU) x 11.25 m shoulder width (600.0 LDU) x 6.75 m fore-aft depth (360.2 LDU). " +
-                    "Preserves 14 modular articulated sub-model REFs (torso, hips, shoulders, upper/lower arms, hands, upper/lower legs, feet, AMS) with all 9 custom LDraw parts inlined.",
+                    "Stands 17.81 m tall (950.0 LDU) x 11.25 m shoulder width (600.0 LDU) x 6.96 m fore-aft depth with modernized articulated 3-toe/heel-spur feet (AtlasMW4-Foot_Modernized). " +
+                    "Preserves 14 modular articulated sub-model REFs with all 9 custom LDraw parts inlined.",
                 Submodels =
                 [
                     "AtlasMW4-Torso.tdcad",
@@ -477,8 +477,8 @@ public sealed class ModelRegistry
                     "AtlasMW4-RHand.tdcad",
                     "AtlasMW4-ULLeg.tdcad",
                     "AtlasMW4-URLeg.tdcad",
-                    "AtlasMW4-LowerLeg.tdcad",
-                    "AtlasMW4-Foot.tdcad",
+                    "AtlasMW4-LowerLeg_Modernized.tdcad",
+                    "AtlasMW4-Foot_Modernized.tdcad",
                     "AtlasMW4-AMS.tdcad"
                 ]
             }

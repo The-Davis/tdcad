@@ -1455,6 +1455,110 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AtlasFootBuilder_BuildsHighResThreeToeHeelSpurAndMeshingAnkleGearsWithMetallicTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_foot_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasFootBuilder.BuildStandaloneFoot(tempDir, updateRootAtlas: false);
+            Assert.True(File.Exists(rep.FootPath));
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.Equal(3, rep.ToeCount);
+            Assert.True(rep.TotalElements >= 280);
+            Assert.True(rep.AnkleGearElements >= 25);
+            Assert.True(rep.PinionGearElements >= 10);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_armor_khaki.png",
+                "atlas_armor_umber.png",
+                "atlas_armor_slate.png",
+                "atlas_mech_gear_steel.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Atlas foot texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.FootPath), rep.FootPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("atlas_ankle_gear"));
+            Assert.True(doc.Submodels.ContainsKey("atlas_ankle_pinion"));
+            Assert.Equal(2, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#atlas_ankle_gear"));
+            Assert.Equal(2, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#atlas_ankle_pinion"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 3_500, $"Expected high-res Atlas foot (>3500 tris), got {scene.Triangles.Count}");
+            Assert.InRange(scene.TotalBounds.Min.Y, AtlasFootBuilder.GroundY - 0.02, AtlasFootBuilder.GroundY + 0.02);
+            Assert.Contains(scene.Points, p => p.Name == "ankle_pitch_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "foot_ground_center");
+            Assert.Contains(scene.Points, p => p.Name == "toe_tip_center");
+            Assert.Contains(scene.Points, p => p.Name == "heel_tip_center");
+            Assert.Equal("textures/atlas_armor_khaki.png", scene.Materials["at_khaki"].TexturePath);
+            Assert.Equal("textures/atlas_armor_umber.png", scene.Materials["at_umber"].TexturePath);
+            Assert.Equal("textures/atlas_armor_slate.png", scene.Materials["at_slate"].TexturePath);
+            Assert.Equal("textures/atlas_mech_gear_steel.png", scene.Materials["at_gear"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void AtlasLowerLegBuilder_BuildsHighResShinGreaveLouversKneeRotorsAndMetallicTextures()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), $"tdcad_atlas_ll_{Guid.NewGuid():N}");
+        try
+        {
+            var rep = AtlasLowerLegBuilder.BuildStandaloneLowerLeg(tempDir, updateRootAtlas: false);
+            Assert.True(File.Exists(rep.LowerLegPath));
+            Assert.Equal(3, rep.NewTextureFilesGenerated);
+            Assert.True(rep.TotalElements >= 240);
+            Assert.True(rep.KneeRotorElements >= 60);
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "atlas_shin_greave.png",
+                "atlas_shin_louver.png",
+                "atlas_knee_actuator.png",
+                "atlas_armor_khaki.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Atlas lower-leg texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.LowerLegPath), rep.LowerLegPath);
+            Assert.Empty(doc.Diagnostics);
+            Assert.True(doc.Submodels.ContainsKey("atlas_knee_rotor"));
+            Assert.Equal(2, doc.Lines.Select(l => l.Element).OfType<RefElement>().Count(r => r.Target == "#atlas_knee_rotor"));
+
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 3_500, $"Expected high-res Atlas lower leg (>3500 tris), got {scene.Triangles.Count}");
+            Assert.Contains(scene.Points, p => p.Name == "ankle_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "knee_pivot");
+            Assert.Contains(scene.Points, p => p.Name == "kneecap_front");
+            Assert.Contains(scene.Points, p => p.Name == "shin_center");
+            Assert.Equal("textures/atlas_shin_greave.png", scene.Materials["al_shin"].TexturePath);
+            Assert.Equal("textures/atlas_shin_louver.png", scene.Materials["al_louver"].TexturePath);
+            Assert.Equal("textures/atlas_knee_actuator.png", scene.Materials["al_knee"].TexturePath);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

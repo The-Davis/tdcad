@@ -366,6 +366,26 @@ switch (command)
         return 0;
     }
 
+    case "atlas-foot":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasFootBuilder.BuildStandaloneFoot(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Armored Foot -> {Path.GetFileName(rep.FootPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.ToeCount} distinct armored toes, Ankle Gear: {rep.AnkleGearElements} els, Drive Pinion: {rep.PinionGearElements} els)");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "atlas-lowerleg":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        var rep = AtlasLowerLegBuilder.BuildStandaloneLowerLeg(modelDir);
+        Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Lower Leg -> {Path.GetFileName(rep.LowerLegPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Knee Actuator Rotor: {rep.KneeRotorElements} els)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -466,6 +486,8 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Atlas"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

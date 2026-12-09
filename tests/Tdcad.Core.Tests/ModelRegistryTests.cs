@@ -103,7 +103,7 @@ public class ModelRegistryTests
         {
             var subDoc = TdcadParser.Parse(File.ReadAllText(tdcadFile), tdcadFile);
             Assert.Empty(subDoc.Diagnostics);
-            foreach (var r in subDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>())
+            foreach (var r in subDoc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
             {
                 Assert.StartsWith("AtlasMW4-", r.Target, StringComparison.OrdinalIgnoreCase);
                 Assert.True(File.Exists(Path.Combine(atlasDir, r.Target)), $"Missing referenced Atlas sub-model {r.Target}");
