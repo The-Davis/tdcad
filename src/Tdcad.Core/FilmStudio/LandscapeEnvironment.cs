@@ -19,7 +19,8 @@ public enum SkyAtmospherePreset
     GoldenHourAlpine,
     CrispDaylight,
     SunsetCanyon,
-    OvercastTactical
+    OvercastTactical,
+    UrbanCombatDusk
 }
 
 /// <summary>
@@ -209,6 +210,17 @@ public sealed class LandscapeConfig
                 FogR: 0.62f, FogG: 0.66f, FogB: 0.70f,
                 FogDensity: FogDensity * 1.45f,
                 CloudCoverage: 0.85f,
+                TimeSeconds: (float)timeSeconds,
+                SpaceBlend01: spaceBlend01),
+
+            SkyAtmospherePreset.UrbanCombatDusk => new FilmAtmosphereState(
+                EnvironmentMode, sun,
+                SunR: 1.00f, SunG: 0.78f, SunB: 0.56f,
+                ZenithR: 0.14f, ZenithG: 0.19f, ZenithB: 0.28f,
+                HorizonR: 0.54f, HorizonG: 0.46f, HorizonB: 0.40f,
+                FogR: 0.40f, FogG: 0.37f, FogB: 0.35f,
+                FogDensity: FogDensity * 2.2f,
+                CloudCoverage: 0.78f,
                 TimeSeconds: (float)timeSeconds,
                 SpaceBlend01: spaceBlend01),
 

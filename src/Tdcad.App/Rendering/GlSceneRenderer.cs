@@ -35,6 +35,7 @@ public sealed class SceneRenderData
     }
 
     public string? BaseDir { get; }
+    public BBox Bounds { get; }
     public List<TriBatch> OpaqueBatches { get; } = [];
     public List<TriBatch> TransparentBatches { get; } = [];
     public float[] EdgeLineVerts { get; }
@@ -44,6 +45,7 @@ public sealed class SceneRenderData
     public SceneRenderData(BuiltScene scene, string? baseDir, IReadOnlySet<int> selectedLines)
     {
         BaseDir = baseDir;
+        Bounds = scene.TotalBounds;
 
         var batchMap = new Dictionary<(string Mat, int AlphaKey, bool Sel), (TriBatch Batch, List<float> Verts, Vec3 Sum, int Count)>();
 
@@ -208,6 +210,8 @@ public sealed class GlSceneRenderer : IDisposable
         GL.Enable(EnableCap.Blend);
         GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
 
+        double aspect = pixelWidth / (double)pixelHeight;
+
         if (transparentBackground)
         {
             GL.ClearColor(0f, 0f, 0f, 0f);
@@ -216,10 +220,9 @@ public sealed class GlSceneRenderer : IDisposable
         else
         {
             GL.Clear(ClearBufferMask.DepthBufferBit);
-            DrawBackground(camera);
+            DrawBackground(camera, data, aspect);
         }
 
-        double aspect = pixelWidth / (double)pixelHeight;
         Mat4 view = camera.GetViewMatrix();
         Mat4 proj = camera.GetProjectionMatrix(aspect);
         Mat4 vp = proj * view;
@@ -303,7 +306,7 @@ public sealed class GlSceneRenderer : IDisposable
         }
     }
 
-    private void DrawBackground(ViewportCamera camera)
+    private void DrawBackground(ViewportCamera camera, SceneRenderData? data, double aspect)
     {
         GL.Disable(EnableCap.DepthTest);
         GL.DepthMask(false);
@@ -318,10 +321,31 @@ public sealed class GlSceneRenderer : IDisposable
                 CoolRenderStyle.HangarBay => 2,
                 CoolRenderStyle.Blueprint => 3,
                 CoolRenderStyle.ClayModel => 4,
+                CoolRenderStyle.GroundOutdoor => 5,
                 _ => 1
             };
         }
         GL.Uniform1(GL.GetUniformLocation(_bgProgram, "uBgMode"), mode);
+
+        if (mode == 5)
+        {
+            camera.GetCameraVectors(out var eye, out var fwd, out var right, out var up);
+            double tanHalfY = System.Math.Tan(camera.FovDeg * System.Math.PI / 360.0);
+            double tanHalfX = tanHalfY * System.Math.Max(0.1, aspect);
+            GL.Uniform3(GL.GetUniformLocation(_bgProgram, "uCamEye"), (float)eye.X, (float)eye.Y, (float)eye.Z);
+            GL.Uniform3(GL.GetUniformLocation(_bgProgram, "uCamFwd"), (float)fwd.X, (float)fwd.Y, (float)fwd.Z);
+            GL.Uniform3(GL.GetUniformLocation(_bgProgram, "uCamRight"), (float)right.X, (float)right.Y, (float)right.Z);
+            GL.Uniform3(GL.GetUniformLocation(_bgProgram, "uCamUp"), (float)up.X, (float)up.Y, (float)up.Z);
+            GL.Uniform2(GL.GetUniformLocation(_bgProgram, "uTanHalf"), (float)tanHalfX, (float)tanHalfY);
+
+            Vec3 gCenter = (data is not null && data.Bounds.IsValid)
+                ? new Vec3(data.Bounds.Center.X, data.Bounds.Min.Y, data.Bounds.Center.Z)
+                : Vec3.Zero;
+            double fpX = (data is not null && data.Bounds.IsValid) ? System.Math.Max(1.0, data.Bounds.Size.X * 0.52) : 3.0;
+            double fpZ = (data is not null && data.Bounds.IsValid) ? System.Math.Max(1.0, data.Bounds.Size.Z * 0.52) : 4.0;
+            GL.Uniform3(GL.GetUniformLocation(_bgProgram, "uGroundCenter"), (float)gCenter.X, (float)gCenter.Y, (float)gCenter.Z);
+            GL.Uniform2(GL.GetUniformLocation(_bgProgram, "uFootprint"), (float)fpX, (float)fpZ);
+        }
 
         GL.BindVertexArray(_bgVao);
         GL.DrawArrays(PrimitiveType.Triangles, 0, 3);
@@ -343,6 +367,7 @@ public sealed class GlSceneRenderer : IDisposable
                 CoolRenderStyle.HangarBay => 3,
                 CoolRenderStyle.Blueprint => 4,
                 CoolRenderStyle.ClayModel => 5,
+                CoolRenderStyle.GroundOutdoor => 6,
                 _ => 2
             },
             DisplayMode.CutawayXRay => 1,
@@ -711,11 +736,40 @@ public sealed class GlSceneRenderer : IDisposable
         in vec2 vUv;
         out vec4 FragColor;
         uniform int uBgMode;
+        uniform vec3 uCamEye;
+        uniform vec3 uCamFwd;
+        uniform vec3 uCamRight;
+        uniform vec3 uCamUp;
+        uniform vec2 uTanHalf;
+        uniform vec3 uGroundCenter;
+        uniform vec2 uFootprint;
 
         float hash21(vec2 p) {
             p = fract(p * vec2(234.34, 435.345));
             p += dot(p, p + 34.23);
             return fract(p.x * p.y);
+        }
+
+        float noise2(vec2 p) {
+            vec2 i = floor(p);
+            vec2 f = fract(p);
+            f = f * f * (3.0 - 2.0 * f);
+            float a = hash21(i);
+            float b = hash21(i + vec2(1.0, 0.0));
+            float c = hash21(i + vec2(0.0, 1.0));
+            float d = hash21(i + vec2(1.0, 1.0));
+            return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+        }
+
+        float fbm2(vec2 p) {
+            float v = 0.0;
+            float a = 0.5;
+            for (int i = 0; i < 4; i++) {
+                v += a * noise2(p);
+                p *= 2.06;
+                a *= 0.5;
+            }
+            return v;
         }
 
         void main() {
@@ -743,6 +797,87 @@ public sealed class GlSceneRenderer : IDisposable
             } else if (uBgMode == 3) {
                 vec3 col = mix(vec3(0.03, 0.12, 0.26), vec3(0.05, 0.20, 0.40), vUv.y);
                 FragColor = vec4(col, 1.0);
+            } else if (uBgMode == 5) {
+                // Outdoor Proving Ground: Sunlit Blue Sky + Clouds + Distant Hills + Textured Ground Plane & Contact Shadow!
+                vec2 ndc = vUv * 2.0 - 1.0;
+                vec3 dir = normalize(uCamFwd + uCamRight * (ndc.x * uTanHalf.x) + uCamUp * (ndc.y * uTanHalf.y));
+                vec3 sunDir = normalize(vec3(0.55, 0.52, 0.65));
+
+                // Horizon & Sky Dome
+                vec3 zenith = vec3(0.18, 0.42, 0.78);
+                vec3 horizon = vec3(0.76, 0.83, 0.88);
+                float hSky = pow(1.0 - clamp(dir.y, 0.0, 1.0), 2.4);
+                vec3 sky = mix(zenith, horizon, hSky);
+                float sDot = max(dot(dir, sunDir), 0.0);
+                sky += vec3(1.0, 0.92, 0.72) * pow(sDot, 12.0) * 0.25;
+                sky += vec3(1.0, 0.96, 0.86) * pow(sDot, 180.0) * 0.75;
+
+                // Soft sunlit sky clouds
+                if (dir.y > 0.02) {
+                    vec2 cUv = dir.xz / (dir.y + 0.18);
+                    float c = fbm2(cUv * 0.55 + vec2(1.7, -0.8));
+                    float mask = smoothstep(0.46, 0.76, c) * smoothstep(0.02, 0.20, dir.y);
+                    vec3 cloudCol = mix(vec3(0.78, 0.82, 0.88), vec3(1.0, 0.98, 0.94), 0.55 + 0.45 * sDot);
+                    sky = mix(sky, cloudCol, mask * 0.75);
+                }
+
+                // Distant misty alpine ridge silhouette along the horizon
+                float az = atan(dir.x, dir.z);
+                float ridge = 0.014 + 0.032 * fbm2(vec2(az * 3.2 + 4.1, 1.3));
+                if (dir.y >= 0.0 && dir.y < ridge) {
+                    float mShade = 0.55 + 0.45 * smoothstep(0.0, ridge, dir.y);
+                    vec3 ridgeCol = mix(vec3(0.46, 0.52, 0.58), horizon * 0.92, 0.48) * mShade;
+                    sky = mix(ridgeCol, sky, smoothstep(ridge - 0.004, ridge, dir.y));
+                }
+
+                // Exact ray-plane intersection with the sunlit ground plane at y = uGroundCenter.y!
+                if (dir.y < -0.0008 && uCamEye.y > uGroundCenter.y + 0.01) {
+                    float tHit = (uGroundCenter.y - uCamEye.y) / dir.y;
+                    vec3 hit = uCamEye + dir * tHit;
+                    vec2 rel = hit.xz - uGroundCenter.xz;
+
+                    // Multi-scale compacted earth & gravel terrain grain
+                    float nMacro = fbm2(hit.xz * 0.09);
+                    float nMid   = fbm2(hit.xz * 0.65);
+                    float nFine  = noise2(hit.xz * 4.2);
+                    vec3 earthCol = mix(vec3(0.44, 0.41, 0.34), vec3(0.56, 0.51, 0.41), nMacro);
+                    earthCol = mix(earthCol, vec3(0.36, 0.40, 0.29), smoothstep(0.54, 0.80, nMacro) * 0.48); // dry grass patches
+                    earthCol *= 0.88 + 0.16 * nMid + 0.08 * nFine;
+
+                    // Weathered concrete military motor-pool / proving-ground pad right under the vehicle!
+                    float padRx = max(uFootprint.x * 1.95, 5.5);
+                    float padRz = max(uFootprint.y * 1.75, 7.0);
+                    vec2 padNorm = abs(rel) / vec2(padRx, padRz);
+                    float padEdge = max(padNorm.x, padNorm.y);
+                    float onPad = 1.0 - smoothstep(0.95, 1.04, padEdge);
+
+                    // Subtle expansion joint grid on concrete pad
+                    vec2 tileF = abs(fract(rel * 0.35 + 0.5) - 0.5);
+                    float seam = 1.0 - smoothstep(0.0, 0.025, min(tileF.x, tileF.y));
+                    vec3 concreteCol = vec3(0.42, 0.43, 0.42) * (0.90 + 0.14 * nMid + 0.07 * nFine);
+                    concreteCol *= (1.0 - seam * 0.16);
+                    // Subtle yellow hazard perimeter stripe near pad border
+                    float stripe = smoothstep(0.89, 0.905, padEdge) * (1.0 - smoothstep(0.935, 0.95, padEdge));
+                    concreteCol = mix(concreteCol, vec3(0.68, 0.56, 0.22), stripe * 0.72);
+
+                    vec3 groundCol = mix(earthCol, concreteCol, onPad);
+
+                    // Soft ambient-occlusion & directional sunlight contact shadow under the vehicle!
+                    vec2 aoEll = rel / (uFootprint * 1.15);
+                    float aoDist = length(aoEll);
+                    float aoShadow = 1.0 - 0.52 * smoothstep(1.18, 0.18, aoDist);
+                    vec2 sunOff = rel + sunDir.xz * 1.45;
+                    float castDist = length(sunOff / (uFootprint * 1.25));
+                    float castShadow = 1.0 - 0.36 * smoothstep(1.15, 0.32, castDist);
+                    groundCol *= min(aoShadow, castShadow);
+
+                    // Smooth atmospheric perspective haze into horizon!
+                    float fog = 1.0 - exp(-tHit * 0.011);
+                    vec3 finalGround = mix(groundCol, horizon * 0.96, clamp(fog, 0.0, 1.0));
+                    FragColor = vec4(finalGround, 1.0);
+                } else {
+                    FragColor = vec4(sky, 1.0);
+                }
             } else {
                 vec3 col = mix(vec3(0.16, 0.17, 0.19), vec3(0.28, 0.30, 0.33), vUv.y);
                 FragColor = vec4(col, 1.0);
@@ -849,18 +984,22 @@ public sealed class GlSceneRenderer : IDisposable
                 float hemi = 0.5 + 0.5 * N.y;
                 float rim = pow(1.0 - max(dot(N, V), 0.0), 3.0);
                 finalRgb = clay * (0.28 + 0.22 * hemi + 0.72 * d1 + 0.25 * d2) + vec3(0.14) * rim;
-            } else if (uRenderMode == 2 || uRenderMode == 3) {
+            } else if (uRenderMode == 2 || uRenderMode == 3 || uRenderMode == 6) {
                 vec3 albedo = pow(baseColor, vec3(2.2));
                 vec3 F0 = mix(vec3(0.04), albedo, metal);
 
-                vec3 Lkey  = (uRenderMode == 2) ? normalize(vec3(0.65, 0.75, 0.45)) : normalize(vec3(0.35, 0.90, 0.55));
-                vec3 Ckey  = (uRenderMode == 2) ? vec3(3.1, 2.95, 2.70) : vec3(2.5, 2.55, 2.65);
+                vec3 Lkey  = (uRenderMode == 6) ? normalize(vec3(0.55, 0.68, 0.58))
+                           : (uRenderMode == 2) ? normalize(vec3(0.65, 0.75, 0.45)) : normalize(vec3(0.35, 0.90, 0.55));
+                vec3 Ckey  = (uRenderMode == 6) ? vec3(3.25, 3.05, 2.65)
+                           : (uRenderMode == 2) ? vec3(3.1, 2.95, 2.70) : vec3(2.5, 2.55, 2.65);
 
-                vec3 Lfill = normalize(vec3(-0.75, 0.25, -0.55));
-                vec3 Cfill = (uRenderMode == 2) ? vec3(0.65, 1.05, 1.75) : vec3(1.10, 1.25, 1.45);
+                vec3 Lfill = (uRenderMode == 6) ? normalize(vec3(-0.65, 0.45, -0.55)) : normalize(vec3(-0.75, 0.25, -0.55));
+                vec3 Cfill = (uRenderMode == 6) ? vec3(0.85, 1.15, 1.55)
+                           : (uRenderMode == 2) ? vec3(0.65, 1.05, 1.75) : vec3(1.10, 1.25, 1.45);
 
-                vec3 Lrim  = normalize(vec3(-0.20, -0.45, -0.85));
-                vec3 Crim  = (uRenderMode == 2) ? vec3(0.90, 1.35, 2.10) : vec3(1.30, 0.95, 0.65);
+                vec3 Lrim  = (uRenderMode == 6) ? normalize(vec3(0.0, -0.85, -0.35)) : normalize(vec3(-0.20, -0.45, -0.85));
+                vec3 Crim  = (uRenderMode == 6) ? vec3(0.85, 0.76, 0.60)
+                           : (uRenderMode == 2) ? vec3(0.90, 1.35, 2.10) : vec3(1.30, 0.95, 0.65);
 
                 vec3 Lo = vec3(0.0);
                 Lo += EvalPbrLight(N, V, Lkey,  Ckey,  albedo, rough, metal, F0);
@@ -869,11 +1008,15 @@ public sealed class GlSceneRenderer : IDisposable
 
                 vec3 R = reflect(-V, N);
                 float skyT = clamp(R.y * 0.5 + 0.5, 0.0, 1.0);
-                vec3 envCol = (uRenderMode == 2)
-                    ? mix(vec3(0.03, 0.05, 0.09), vec3(0.24, 0.36, 0.56), skyT)
-                    : mix(vec3(0.10, 0.11, 0.13), vec3(0.45, 0.50, 0.56), skyT);
+                vec3 envCol = (uRenderMode == 6)
+                    ? mix(vec3(0.32, 0.29, 0.24), vec3(0.42, 0.62, 0.88), skyT)
+                    : (uRenderMode == 2)
+                        ? mix(vec3(0.03, 0.05, 0.09), vec3(0.24, 0.36, 0.56), skyT)
+                        : mix(vec3(0.10, 0.11, 0.13), vec3(0.45, 0.50, 0.56), skyT);
                 float fresnel = pow(1.0 - max(dot(N, V), 0.0), 4.0);
-                vec3 ambient = albedo * (1.0 - metal * 0.65) * mix(vec3(0.06, 0.08, 0.12), vec3(0.18, 0.22, 0.28), N.y * 0.5 + 0.5);
+                vec3 ambBot = (uRenderMode == 6) ? vec3(0.18, 0.16, 0.13) : vec3(0.06, 0.08, 0.12);
+                vec3 ambTop = (uRenderMode == 6) ? vec3(0.26, 0.36, 0.52) : vec3(0.18, 0.22, 0.28);
+                vec3 ambient = albedo * (1.0 - metal * 0.65) * mix(ambBot, ambTop, N.y * 0.5 + 0.5);
                 vec3 iblSpec = envCol * mix(F0, vec3(1.0), fresnel) * (1.0 - rough * 0.72) * (0.45 + 0.75 * metal);
 
                 vec3 hdr = ambient + Lo + iblSpec + albedo * emissive * 1.45;

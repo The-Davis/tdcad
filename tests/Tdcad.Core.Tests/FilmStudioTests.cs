@@ -360,4 +360,130 @@ public sealed class FilmStudioTests
         short[] spacePcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(8.0, spaceDir.AudioTelemetry, spaceDir.AudioEvents, 4207);
         Assert.True(spacePcm.Max(s => System.Math.Abs((int)s)) > 8_000, "Space patrol audio too quiet/silent");
     }
+
+    private static string? FindPartisanModelDir()
+    {
+        var cur = new DirectoryInfo(AppContext.BaseDirectory);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Partisan AA Vehicle");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        return null;
+    }
+
+    [Fact]
+    public void UrbanEnvironment_RoundTripsJsonGeneratesSixTexturesAndBuildsCitySetPieces()
+    {
+        var cfg = UrbanEnvironmentConfig.CreateIronhavenAmbushSector(seed: 7742);
+        string tmpJson = Path.Combine(Path.GetTempPath(), $"tdcad_urban_{Guid.NewGuid():N}.json");
+        string tmpTex  = Path.Combine(Path.GetTempPath(), $"tdcad_urban_tex_{Guid.NewGuid():N}");
+        try
+        {
+            cfg.SaveToFile(tmpJson);
+            var loaded = UrbanEnvironmentConfig.LoadFromFile(tmpJson);
+            Assert.Equal(cfg.Name, loaded.Name);
+            Assert.Equal(SkyAtmospherePreset.UrbanCombatDusk, loaded.SkyPreset);
+            Assert.Equal(7742, loaded.Seed);
+
+            var lib = new FilmAssetLibrary(tmpTex);
+            var anchors = UrbanEnvironmentBuilder.BuildIntoLibrary(lib, loaded, tmpTex);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.CityStreetsAssetId].Triangles.Count > 50);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.CityBuildingsAssetId].Triangles.Count > 1_000);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.CityPropsAssetId].Triangles.Count > 500);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.TrashScrapAssetId].Triangles.Count >= 4);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.GravelChunkAssetId].Triangles.Count >= 12);
+            Assert.True(lib.Assets[UrbanEnvironmentBuilder.BrassCasingAssetId].Triangles.Count >= 16);
+            Assert.NotEmpty(anchors.SmolderingWreckPoints);
+            Assert.True(File.Exists(anchors.TireSkidDecalTexturePath));
+
+            foreach (string f in new[]
+            {
+                "urban_street_asphalt.png", "urban_sidewalk_concrete.png",
+                "urban_building_concrete.png", "urban_building_brick.png",
+                "urban_rubble_debris.png", "urban_tire_skid_decal.png"
+            })
+            {
+                Assert.True(File.Exists(Path.Combine(tmpTex, f)), $"Expected urban texture {f}");
+            }
+        }
+        finally
+        {
+            if (File.Exists(tmpJson)) File.Delete(tmpJson);
+            if (Directory.Exists(tmpTex)) Directory.Delete(tmpTex, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void PartisanUrbanAmbush_LoadsBothRigsAnimatesEveryBeatAndSynthesizesDieselAndScreechAudio()
+    {
+        string? partisanDir = FindPartisanModelDir();
+        if (partisanDir is null) return;
+
+        // Verify MechWarrior minifig was removed from main Partisan.tdcad assembly
+        string rootPartisanText = File.ReadAllText(Path.Combine(partisanDir, "Partisan.tdcad"));
+        Assert.DoesNotContain("Mechwarrior.tdcad", rootPartisanText, StringComparison.OrdinalIgnoreCase);
+
+        var cfg = new FilmProjectConfig
+        {
+            ScenarioId = "partisan_urban_ambush",
+            DurationSeconds = 10.0,
+            Fps = 15,
+            Seed = 7742,
+            ModelBaseDirectory = partisanDir
+        };
+        var dir = FilmStudioRegistry.CreateDirector(cfg);
+        Assert.Equal(150, dir.Frames.Count);
+
+        // Verify all 7 Partisan articulated rig meshes + Piranha + Urban city loaded cleanly
+        foreach (string id in new[]
+        {
+            "partisan_chassis_body", "partisan_wheel", "partisan_turret_body",
+            "partisan_radar_pedestal", "partisan_radar_dish",
+            "partisan_lgun_body", "partisan_rgun_body", "partisan_quad_barrels",
+            "piranha_body_shell", "piranha_wing_L", "piranha_wing_R",
+            UrbanEnvironmentBuilder.CityStreetsAssetId,
+            UrbanEnvironmentBuilder.CityBuildingsAssetId,
+            UrbanEnvironmentBuilder.CityPropsAssetId
+        })
+        {
+            Assert.True(dir.Assets.Assets.ContainsKey(id), $"Missing asset '{id}'");
+            Assert.True(dir.Assets.Assets[id].Triangles.Count > 0, $"Zero triangles in '{id}'");
+        }
+
+        // Verify key urban combat choreography beats:
+        // 1. Headlights OFF at start (no low ground beams/lights) -> ON with 4 volumetric beams & headlight point light once triggered
+        Assert.DoesNotContain(dir.Frames[0].Beams, b => b.Start.Y < 5.0);
+        Assert.DoesNotContain(dir.Frames[0].DynamicLights, l => l.Position.Y < 5.0);
+        Assert.Contains(dir.Frames, f => f.Beams.Count(b => b.Start.Y < 5.0) >= 4 && f.DynamicLights.Any(l => l.Position.Y < 5.0));
+        // 2. Tumbling 3D trash/gravel debris & brass casings + tire skid decals + billowing smoke
+        Assert.Contains(dir.Frames, f => f.Meshes.Any(m => m.AssetId == UrbanEnvironmentBuilder.TrashScrapAssetId));
+        Assert.Contains(dir.Frames, f => f.Meshes.Any(m => m.AssetId == UrbanEnvironmentBuilder.GravelChunkAssetId));
+        Assert.Contains(dir.Frames, f => f.Meshes.Any(m => m.AssetId == UrbanEnvironmentBuilder.BrassCasingAssetId));
+        Assert.Contains(dir.Frames, f => f.Decals.Count >= 4);
+        // 3. Piranha overhead has wings folded DOWN (-30 deg attack anhedral!)
+        var fMid = dir.Frames[55];
+        var pBodyUp = fMid.Meshes.First(m => m.AssetId == "piranha_body_shell").ModelMatrix.TransformDirection(Tdcad.Core.Math.Vec3.UnitY).Normalized();
+        var pWingSpan = fMid.Meshes.First(m => m.AssetId == "piranha_wing_L").ModelMatrix.TransformDirection(Tdcad.Core.Math.Vec3.UnitX).Normalized();
+        Assert.True(Tdcad.Core.Math.Vec3.Dot(pWingSpan, pBodyUp) < -0.45, "Overhead Piranha wings should be folded down (-30 deg attack mode)");
+        // 4. Final frame smash-cuts to black
+        Assert.Equal(0.0f, dir.Frames[^1].Camera.ExposureBoost);
+
+        // 5. All signature audio events & armored V12 diesel telemetry present + strong stereo PCM
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.HeadlightRelayClick);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.DieselEngineRevSurge);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.RadarTrackPing);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.SonicFlybyWhoosh);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.TireCornerChirp);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.TireScreechBrakeHalt);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.TurretHydraulicSlew);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.QuadAutocannonRound);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.PiranhaAerialHit);
+        Assert.All(dir.AudioTelemetry, t => Assert.True(t.IsArmoredGroundVehicle));
+
+        short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, dir.AudioTelemetry, dir.AudioEvents, 7742);
+        Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 12_000, "Partisan urban combat audio too quiet/silent");
+    }
 }

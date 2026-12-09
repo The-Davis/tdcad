@@ -296,6 +296,37 @@ switch (command)
         return 0;
     }
 
+    case "partisan-guns":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        var rep = PartisanGunBuilder.BuildStandaloneGunPods(modelDir);
+        Console.WriteLine($"Built High-Res Urban-Camo Partisan Quad-Autocannon Gun Pods ->");
+        Console.WriteLine($"  Left/Right Pods:   {Path.GetFileName(rep.LeftGunPath)} & {Path.GetFileName(rep.RightGunPath)} ({rep.ElementsPerPod:N0} elements each; {rep.BarrelClusterElements} rotating barrel-cluster elements)");
+        Console.WriteLine($"  Total Length:      {rep.TotalLengthMeters:0.00} m");
+        Console.WriteLine($"  Textures Generated:{rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "partisan-turret":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        var rep = PartisanTurretBuilder.BuildStandaloneTurret(modelDir);
+        Console.WriteLine($"Built High-Res Urban-Camo Partisan AA Turret & 2-Axis Radar -> {Path.GetFileName(rep.TurretPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Radar Pedestal: {rep.RadarPedestalElements}, Radar Dish: {rep.RadarDishElements})");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "partisan-chassis":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        var rep = PartisanChassisBuilder.BuildStandaloneChassis(modelDir);
+        Console.WriteLine($"Built High-Res Urban-Camo Partisan 6x6 Armored Chassis & Heavy Off-Road Tires -> {Path.GetFileName(rep.ChassisPath)}");
+        Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Articulated Wheel Submodel: {rep.WheelSubmodelElements}, Tire Radius: {rep.WheelRadiusMeters:0.000} m)");
+        Console.WriteLine($"  New Textures Added: {rep.NewTextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -390,6 +421,9 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Partisan AA Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

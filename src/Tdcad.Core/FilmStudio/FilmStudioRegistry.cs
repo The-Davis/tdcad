@@ -63,6 +63,7 @@ public static class FilmStudioRegistry
 
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
+        PartisanUrbanDirector.ScenarioMetadata,
         PiranhaShowcaseDirector.CanyonSortieMetadata,
         PiranhaShowcaseDirector.SpacePatrolMetadata,
         AvengerShowcaseDirector.ScenarioMetadata,
@@ -81,6 +82,7 @@ public static class FilmStudioRegistry
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
+            "partisan_urban_ambush"       => new PartisanUrbanDirector(config, cachedAssets),
             "piranha_canyon_sortie"       => new PiranhaShowcaseDirector(config, spaceMode: false, cachedAssets),
             "piranha_space_patrol"        => new PiranhaShowcaseDirector(config, spaceMode: true,  cachedAssets),
             "avenger_showcase"            => new AvengerShowcaseDirector(config, cachedAssets),
@@ -124,6 +126,21 @@ public static class FilmStudioRegistry
             cur = cur.Parent;
         }
         string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "F-16 Piranha Superiority Fighter");
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
+    }
+
+    public static string ResolveDefaultPartisanModelDirectory(string? startDirectory = null)
+    {
+        string dir = string.IsNullOrWhiteSpace(startDirectory) ? AppContext.BaseDirectory : startDirectory;
+        var cur = new DirectoryInfo(dir);
+        for (int i = 0; i < 8 && cur is not null; i++)
+        {
+            string candidate = Path.Combine(cur.FullName, "Models", "Partisan AA Vehicle");
+            if (Directory.Exists(candidate))
+                return candidate;
+            cur = cur.Parent;
+        }
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Partisan AA Vehicle");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }

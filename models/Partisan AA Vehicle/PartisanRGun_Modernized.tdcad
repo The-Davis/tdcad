@@ -1,0 +1,305 @@
+﻿# ============================================================================
+# PARTISAN AA VEHICLE (MWDA) — MODERNIZED RIGHT (STARBOARD) QUAD-AUTOCANNON POD
+# Urban Splinter Camouflage Armor (Slate/Concrete/Charcoal), Sculpted Octagonal
+# Breech, FLIR Tracker & Articulated Rotating 4-Barrel Heavy Autocannon Cluster
+# Rigging: Pitch pod around PT trunnion_pivot; spin #partisan_quad_barrels around Z
+# ============================================================================
+UNIT meters
+
+MAT pg_camo_slate COLOR #F5F7FC ROUGH 0.5 METAL 0.38 TEXTURE "textures/partisan_camo_urban_slate.png"
+MAT pg_camo_concrete COLOR #F7F7FA ROUGH 0.56 METAL 0.28 TEXTURE "textures/partisan_camo_urban_concrete.png"
+MAT pg_camo_charcoal COLOR #F5F7FA ROUGH 0.52 METAL 0.44 TEXTURE "textures/partisan_camo_urban_charcoal.png"
+MAT pg_cannon_steel COLOR #F5F7FC ROUGH 0.28 METAL 0.88 TEXTURE "textures/partisan_cannon_steel.png"
+MAT pg_mech_detail COLOR #F5F7FA ROUGH 0.36 METAL 0.8 TEXTURE "textures/partisan_gun_mech_detail.png"
+MAT pg_chrome COLOR #C2CCD9 ROUGH 0.16 METAL 0.94
+MAT pg_copper COLOR #947047 ROUGH 0.3 METAL 0.88
+MAT pg_bore_black COLOR #0F1214 ROUGH 0.92 METAL 0.12
+MAT pg_flir_lens COLOR #1C426B ROUGH 0.06 METAL 0.62
+MAT pg_sensor_cyan COLOR #47EBFF ROUGH 0.12 METAL 0.1 EMISSIVE 3
+MAT pg_status_amber COLOR #FFB82E ROUGH 0.14 METAL 0.1 EMISSIVE 2.8
+MAT pg_beacon_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 2.8
+LAYER partisan_rgun
+LAYER partisan_rgun_barrels
+BEGIN SUBMODEL partisan_quad_barrels
+  CYL pg_mech_detail POS 0 0 1.54 RAD 0.092 LEN 3.08 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0 0 3.12 RAD 0.068 LEN 0.14 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 0 0.34 RAD 0.115 LEN 0.12 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0 0.09 RAD 0.365 LEN 0.18 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.378 0 0.09 SIZE 0.048 0.052 0.14 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.3492 0.1447 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 22.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.2673 0.2673 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 45 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.1447 0.3492 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 67.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 0.378 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 90 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.1447 0.3492 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 112.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.2673 0.2673 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 135 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.3492 0.1447 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 157.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.378 0 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.3492 -0.1447 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 202.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.2673 -0.2673 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 225 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.1447 -0.3492 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 247.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 -0.378 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 270 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.1447 -0.3492 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 292.5 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.2673 -0.2673 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 315 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.3492 -0.1447 0.09 SIZE 0.048 0.052 0.14 ROT 0 0 337.5 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0 0.68 RAD 0.372 LEN 0.24 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0 0.68 RAD 0.386 LEN 0.07 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 0 0.81 RAD 0.34 LEN 0.032 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0 1.76 RAD 0.338 LEN 0.26 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0 1.76 RAD 0.354 LEN 0.1 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_camo_concrete POS 0 0 1.76 RAD 0.362 LEN 0.04 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.1556 0.1556 1.76 SIZE 0.24 0.075 0.24 ROT 0 0 45 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0.2461 0.2461 1.76 RAD 0.022 LEN 0.29 SEG 10 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.1556 0.1556 1.76 SIZE 0.24 0.075 0.24 ROT 0 0 135 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS -0.2461 0.2461 1.76 RAD 0.022 LEN 0.29 SEG 10 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.1556 -0.1556 1.76 SIZE 0.24 0.075 0.24 ROT 0 0 225 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS -0.2461 -0.2461 1.76 RAD 0.022 LEN 0.29 SEG 10 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.1556 -0.1556 1.76 SIZE 0.24 0.075 0.24 ROT 0 0 315 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0.2461 -0.2461 1.76 RAD 0.022 LEN 0.29 SEG 10 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0 2.98 RAD 0.312 LEN 0.16 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0 3.08 RAD 0.295 LEN 0.07 SEG 24 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0.235 0.53 RAD 0.132 LEN 1.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0.235 1.08 RAD 0.12 LEN 0.12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.134 0.235 0.52 SIZE 0.022 0.026 0.94 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.067 0.351 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 60 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.067 0.351 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 120 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.134 0.235 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.067 0.119 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 240 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.067 0.119 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 300 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0.235 1.7 RAD 0.098 LEN 1.16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 0.235 1.24 RAD 0.106 LEN 0.06 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0 0.127 1.65 RAD 0.022 LEN 1.75 SEG 12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0.235 2.66 RAD 0.084 LEN 0.78 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0.235 2.34 RAD 0.094 LEN 0.09 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 0.235 3.24 RAD 0.108 LEN 0.4 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 0.235 3.08 RAD 0.114 LEN 0.05 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 0.235 3.41 RAD 0.112 LEN 0.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.0721 0.3071 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 45 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.112 0.235 3.25 SIZE 0.022 0.036 0.34 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.0721 0.3071 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 135 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 0.347 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 90 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.0721 0.1629 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 225 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.112 0.235 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.0721 0.1629 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 315 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 0.123 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 270 LAYER partisan_rgun_barrels
+  CYL pg_bore_black POS 0 0.235 3.435 RAD 0.06 LEN 0.04 SEG 16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0.235 0 0.53 RAD 0.132 LEN 1.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0.235 0 1.08 RAD 0.12 LEN 0.12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.369 0 0.52 SIZE 0.022 0.026 0.94 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.302 0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 60 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.168 0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 120 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.101 0 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.168 -0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 240 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.302 -0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 300 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0.235 0 1.7 RAD 0.098 LEN 1.16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0.235 0 1.24 RAD 0.106 LEN 0.06 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0.127 0 1.65 RAD 0.022 LEN 1.75 SEG 12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0.235 0 2.66 RAD 0.084 LEN 0.78 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0.235 0 2.34 RAD 0.094 LEN 0.09 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0.235 0 3.24 RAD 0.108 LEN 0.4 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0.235 0 3.08 RAD 0.114 LEN 0.05 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0.235 0 3.41 RAD 0.112 LEN 0.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.3071 0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 45 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.347 0 3.25 SIZE 0.022 0.036 0.34 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.1629 0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 135 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.235 0.112 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 90 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.1629 -0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 225 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.123 0 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.3071 -0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 315 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.235 -0.112 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 270 LAYER partisan_rgun_barrels
+  CYL pg_bore_black POS 0.235 0 3.435 RAD 0.06 LEN 0.04 SEG 16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 -0.235 0.53 RAD 0.132 LEN 1.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 -0.235 1.08 RAD 0.12 LEN 0.12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.134 -0.235 0.52 SIZE 0.022 0.026 0.94 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.067 -0.119 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 60 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.067 -0.119 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 120 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.134 -0.235 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.067 -0.351 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 240 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS 0.067 -0.351 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 300 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 -0.235 1.7 RAD 0.098 LEN 1.16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 -0.235 1.24 RAD 0.106 LEN 0.06 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS 0 -0.127 1.65 RAD 0.022 LEN 1.75 SEG 12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 -0.235 2.66 RAD 0.084 LEN 0.78 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 -0.235 2.34 RAD 0.094 LEN 0.09 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS 0 -0.235 3.24 RAD 0.108 LEN 0.4 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS 0 -0.235 3.08 RAD 0.114 LEN 0.05 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS 0 -0.235 3.41 RAD 0.112 LEN 0.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.0721 -0.1629 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 45 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0.112 -0.235 3.25 SIZE 0.022 0.036 0.34 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.0721 -0.1629 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 135 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 -0.123 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 90 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.0721 -0.3071 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 225 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.112 -0.235 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS 0.0721 -0.3071 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 315 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS 0 -0.347 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 270 LAYER partisan_rgun_barrels
+  CYL pg_bore_black POS 0 -0.235 3.435 RAD 0.06 LEN 0.04 SEG 16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS -0.235 0 0.53 RAD 0.132 LEN 1.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS -0.235 0 1.08 RAD 0.12 LEN 0.12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.101 0 0.52 SIZE 0.022 0.026 0.94 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.168 0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 60 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.302 0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 120 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.369 0 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.302 -0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 240 LAYER partisan_rgun_barrels
+  BOX pg_mech_detail POS -0.168 -0.116 0.52 SIZE 0.022 0.026 0.94 ROT 0 0 300 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS -0.235 0 1.7 RAD 0.098 LEN 1.16 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS -0.235 0 1.24 RAD 0.106 LEN 0.06 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_chrome POS -0.127 0 1.65 RAD 0.022 LEN 1.75 SEG 12 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS -0.235 0 2.66 RAD 0.084 LEN 0.78 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS -0.235 0 2.34 RAD 0.094 LEN 0.09 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_cannon_steel POS -0.235 0 3.24 RAD 0.108 LEN 0.4 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_copper POS -0.235 0 3.08 RAD 0.114 LEN 0.05 SEG 18 ROT 90 0 0 LAYER partisan_rgun_barrels
+  CYL pg_mech_detail POS -0.235 0 3.41 RAD 0.112 LEN 0.06 ROT 90 0 0 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.1629 0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 45 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.123 0 3.25 SIZE 0.022 0.036 0.34 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.3071 0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 135 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.235 0.112 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 90 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.3071 -0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 225 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.347 0 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 180 LAYER partisan_rgun_barrels
+  BOX pg_bore_black POS -0.1629 -0.0721 3.24 SIZE 0.024 0.044 0.18 ROT 0 0 315 LAYER partisan_rgun_barrels
+  BOX pg_cannon_steel POS -0.235 -0.112 3.25 SIZE 0.022 0.036 0.34 ROT 0 0 270 LAYER partisan_rgun_barrels
+  CYL pg_bore_black POS -0.235 0 3.435 RAD 0.06 LEN 0.04 SEG 16 ROT 90 0 0 LAYER partisan_rgun_barrels
+END SUBMODEL
+REF #partisan_quad_barrels POS -0.1875 0.006 -0.78 LAYER partisan_rgun_barrels
+CYL pg_mech_detail POS -0.1875 0.006 -0.58 RAD 0.445 LEN 0.48 SEG 24 ROT 90 0 0
+CYL pg_camo_concrete POS -0.1875 0.006 -0.74 RAD 0.478 LEN 0.18 SEG 16 ROT 90 0 0
+CYL pg_cannon_steel POS -0.1875 0.006 -0.32 RAD 0.42 LEN 0.1 SEG 24 ROT 90 0 0
+BOX pg_camo_concrete POS -0.1875 0.461 -0.56 SIZE 0.46 0.11 0.48
+WEDGE pg_camo_slate POS -0.1875 0.461 -0.24 SIZE 0.42 0.1 0.18
+CYL pg_camo_charcoal POS 0.1201 0.3136 -0.62 RAD 0.064 LEN 0.56 SEG 14 ROT 90 0 0
+CYL pg_chrome POS 0.1201 0.3136 -0.22 RAD 0.036 LEN 0.3 SEG 12 ROT 90 0 0
+CYL pg_copper POS 0.1201 0.3136 -0.35 RAD 0.072 LEN 0.05 SEG 14 ROT 90 0 0
+CYL pg_camo_charcoal POS -0.4951 0.3136 -0.62 RAD 0.064 LEN 0.56 SEG 14 ROT 90 0 0
+CYL pg_chrome POS -0.4951 0.3136 -0.22 RAD 0.036 LEN 0.3 SEG 12 ROT 90 0 0
+CYL pg_copper POS -0.4951 0.3136 -0.35 RAD 0.072 LEN 0.05 SEG 14 ROT 90 0 0
+CYL pg_camo_charcoal POS -0.4951 -0.3016 -0.62 RAD 0.064 LEN 0.56 SEG 14 ROT 90 0 0
+CYL pg_chrome POS -0.4951 -0.3016 -0.22 RAD 0.036 LEN 0.3 SEG 12 ROT 90 0 0
+CYL pg_copper POS -0.4951 -0.3016 -0.35 RAD 0.072 LEN 0.05 SEG 14 ROT 90 0 0
+CYL pg_camo_charcoal POS 0.1201 -0.3016 -0.62 RAD 0.064 LEN 0.56 SEG 14 ROT 90 0 0
+CYL pg_chrome POS 0.1201 -0.3016 -0.22 RAD 0.036 LEN 0.3 SEG 12 ROT 90 0 0
+CYL pg_copper POS 0.1201 -0.3016 -0.35 RAD 0.072 LEN 0.05 SEG 14 ROT 90 0 0
+QUAD pg_camo_slate -0.5375 0.546 -2.28   -0.5375 0.546 -0.96   0.1625 0.546 -0.96   0.1625 0.546 -2.28 UV 0 0 0.8184 0 0.8184 0.434 0 0.434
+QUAD pg_camo_slate 0.1625 0.546 -2.28   0.1625 0.546 -0.96   0.3725 0.336 -0.96   0.3725 0.336 -2.28 UV 0 0.434 0.8184 0.434 0.8184 0.6181 0 0.6181
+QUAD pg_camo_slate 0.3725 0.336 -2.28   0.3725 0.336 -0.96   0.3725 -0.324 -0.96   0.3725 -0.324 -2.28 UV 0 0.6181 0.8184 0.6181 0.8184 1.0273 0 1.0273
+QUAD pg_camo_slate 0.3725 -0.324 -2.28   0.3725 -0.324 -0.96   0.1625 -0.534 -0.96   0.1625 -0.534 -2.28 UV 0 1.0273 0.8184 1.0273 0.8184 1.2115 0 1.2115
+QUAD pg_camo_slate 0.1625 -0.534 -2.28   0.1625 -0.534 -0.96   -0.5375 -0.534 -0.96   -0.5375 -0.534 -2.28 UV 0 1.2115 0.8184 1.2115 0.8184 1.6455 0 1.6455
+QUAD pg_camo_slate -0.5375 -0.534 -2.28   -0.5375 -0.534 -0.96   -0.7475 -0.324 -0.96   -0.7475 -0.324 -2.28 UV 0 1.6455 0.8184 1.6455 0.8184 1.8296 0 1.8296
+QUAD pg_camo_slate -0.7475 -0.324 -2.28   -0.7475 -0.324 -0.96   -0.7475 0.336 -0.96   -0.7475 0.336 -2.28 UV 0 1.8296 0.8184 1.8296 0.8184 2.2388 0 2.2388
+QUAD pg_camo_slate -0.7475 0.336 -2.28   -0.7475 0.336 -0.96   -0.5375 0.546 -0.96   -0.5375 0.546 -2.28 UV 0 2.2388 0.8184 2.2388 0.8184 2.4229 0 2.4229
+QUAD pg_camo_slate -0.5375 0.546 -0.96   -0.4875 0.466 -0.76   0.1125 0.466 -0.76   0.1625 0.546 -0.96 UV 0 0 0.124 0 0.124 0.434 0 0.434
+QUAD pg_camo_slate 0.1625 0.546 -0.96   0.1125 0.466 -0.76   0.2825 0.296 -0.76   0.3725 0.336 -0.96 UV 0 0.434 0.124 0.434 0.124 0.6181 0 0.6181
+QUAD pg_camo_slate 0.3725 0.336 -0.96   0.2825 0.296 -0.76   0.2825 -0.284 -0.76   0.3725 -0.324 -0.96 UV 0 0.6181 0.124 0.6181 0.124 1.0273 0 1.0273
+QUAD pg_camo_slate 0.3725 -0.324 -0.96   0.2825 -0.284 -0.76   0.1125 -0.454 -0.76   0.1625 -0.534 -0.96 UV 0 1.0273 0.124 1.0273 0.124 1.2115 0 1.2115
+QUAD pg_camo_slate 0.1625 -0.534 -0.96   0.1125 -0.454 -0.76   -0.4875 -0.454 -0.76   -0.5375 -0.534 -0.96 UV 0 1.2115 0.124 1.2115 0.124 1.6455 0 1.6455
+QUAD pg_camo_slate -0.5375 -0.534 -0.96   -0.4875 -0.454 -0.76   -0.6575 -0.284 -0.76   -0.7475 -0.324 -0.96 UV 0 1.6455 0.124 1.6455 0.124 1.8296 0 1.8296
+QUAD pg_camo_slate -0.7475 -0.324 -0.96   -0.6575 -0.284 -0.76   -0.6575 0.296 -0.76   -0.7475 0.336 -0.96 UV 0 1.8296 0.124 1.8296 0.124 2.2388 0 2.2388
+QUAD pg_camo_slate -0.7475 0.336 -0.96   -0.6575 0.296 -0.76   -0.4875 0.466 -0.76   -0.5375 0.546 -0.96 UV 0 2.2388 0.124 2.2388 0.124 2.4229 0 2.4229
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   -0.5375 0.546 -2.28   0.1625 0.546 -2.28 UV 0.5 0.5 0.78 0.932 0.22 0.932
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   0.1625 0.546 -2.28   0.3725 0.336 -2.28 UV 0.5 0.5 0.948 0.764 0.78 0.932
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   0.3725 0.336 -2.28   0.3725 -0.324 -2.28 UV 0.5 0.5 0.948 0.236 0.948 0.764
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   0.3725 -0.324 -2.28   0.1625 -0.534 -2.28 UV 0.5 0.5 0.78 0.068 0.948 0.236
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   0.1625 -0.534 -2.28   -0.5375 -0.534 -2.28 UV 0.5 0.5 0.22 0.068 0.78 0.068
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   -0.5375 -0.534 -2.28   -0.7475 -0.324 -2.28 UV 0.5 0.5 0.052 0.236 0.22 0.068
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   -0.7475 -0.324 -2.28   -0.7475 0.336 -2.28 UV 0.5 0.5 0.052 0.764 0.052 0.236
+TRI pg_camo_charcoal -0.1875 0.006 -2.28   -0.7475 0.336 -2.28   -0.5375 0.546 -2.28 UV 0.5 0.5 0.22 0.932 0.052 0.764
+TRI pg_mech_detail -0.1875 0.006 -0.76   0.1125 0.466 -0.76   -0.4875 0.466 -0.76 UV 0.5 0.5 0.74 0.868 0.26 0.868
+TRI pg_mech_detail -0.1875 0.006 -0.76   0.2825 0.296 -0.76   0.1125 0.466 -0.76 UV 0.5 0.5 0.876 0.732 0.74 0.868
+TRI pg_mech_detail -0.1875 0.006 -0.76   0.2825 -0.284 -0.76   0.2825 0.296 -0.76 UV 0.5 0.5 0.876 0.268 0.876 0.732
+TRI pg_mech_detail -0.1875 0.006 -0.76   0.1125 -0.454 -0.76   0.2825 -0.284 -0.76 UV 0.5 0.5 0.74 0.132 0.876 0.268
+TRI pg_mech_detail -0.1875 0.006 -0.76   -0.4875 -0.454 -0.76   0.1125 -0.454 -0.76 UV 0.5 0.5 0.26 0.132 0.74 0.132
+TRI pg_mech_detail -0.1875 0.006 -0.76   -0.6575 -0.284 -0.76   -0.4875 -0.454 -0.76 UV 0.5 0.5 0.124 0.268 0.26 0.132
+TRI pg_mech_detail -0.1875 0.006 -0.76   -0.6575 0.296 -0.76   -0.6575 -0.284 -0.76 UV 0.5 0.5 0.124 0.732 0.124 0.268
+TRI pg_mech_detail -0.1875 0.006 -0.76   -0.4875 0.466 -0.76   -0.6575 0.296 -0.76 UV 0.5 0.5 0.26 0.868 0.124 0.732
+BOX pg_camo_concrete POS -0.1875 0.561 -1.56 SIZE 0.66 0.09 1.24
+WEDGE pg_camo_concrete POS -0.1875 0.561 -0.86 SIZE 0.62 0.09 0.18
+BOX pg_bore_black POS -0.1875 0.608 -1.16 SIZE 0.46 0.025 0.11
+BOX pg_mech_detail POS -0.1875 0.62 -1.19 SIZE 0.48 0.022 0.07 ROT -22 0 0
+BOX pg_bore_black POS -0.1875 0.608 -1.4 SIZE 0.46 0.025 0.11
+BOX pg_mech_detail POS -0.1875 0.62 -1.43 SIZE 0.48 0.022 0.07 ROT -22 0 0
+BOX pg_bore_black POS -0.1875 0.608 -1.64 SIZE 0.46 0.025 0.11
+BOX pg_mech_detail POS -0.1875 0.62 -1.67 SIZE 0.48 0.022 0.07 ROT -22 0 0
+BOX pg_bore_black POS -0.1875 0.608 -1.88 SIZE 0.46 0.025 0.11
+BOX pg_mech_detail POS -0.1875 0.62 -1.91 SIZE 0.48 0.022 0.07 ROT -22 0 0
+BOX pg_camo_concrete POS -0.7725 -0.054 -1.58 SIZE 0.08 0.34 1.18
+BOX pg_mech_detail POS -0.8075 -0.054 -1.18 SIZE 0.05 0.38 0.1
+BOX pg_mech_detail POS -0.8075 -0.054 -1.58 SIZE 0.05 0.38 0.1
+BOX pg_mech_detail POS -0.8075 -0.054 -1.98 SIZE 0.05 0.38 0.1
+BOX pg_camo_charcoal POS -0.6875 0.446 -1.18 SIZE 0.24 0.22 0.54
+WEDGE pg_camo_concrete POS -0.6875 0.456 -1.54 SIZE 0.22 0.2 0.2 ROT 0 180 0
+CYL pg_mech_detail POS -0.6875 0.446 -0.9 RAD 0.086 LEN 0.08 SEG 16 ROT 90 0 0
+CYL pg_flir_lens POS -0.6875 0.446 -0.86 RAD 0.066 LEN 0.03 SEG 16 ROT 90 0 0
+BOX pg_sensor_cyan POS -0.7475 0.496 -0.89 SIZE 0.04 0.022 0.03
+BOX pg_status_amber POS -0.8025 0.186 -1.04 SIZE 0.03 0.05 0.14
+CYL pg_mech_detail POS 0.4525 0.006 -1.55 RAD 0.255 LEN 0.42 ROT 0 0 90
+CYL pg_cannon_steel POS 0.3725 0.006 -1.55 RAD 0.325 LEN 0.1 ROT 0 0 90
+CYL pg_copper POS 0.4725 0.006 -1.55 RAD 0.275 LEN 0.05 ROT 0 0 90
+BOX pg_mech_detail POS 0.4125 -0.154 -2.02 SIZE 0.32 0.26 0.42
+BOX pg_camo_charcoal POS 0.0925 -0.574 -1.35 SIZE 0.3 0.14 0.46
+BOX pg_bore_black POS 0.0925 -0.644 -1.35 SIZE 0.22 0.03 0.34
+QUAD pg_camo_charcoal -0.4875 0.326 -4.48   -0.5075 0.366 -2.26   0.1325 0.366 -2.26   0.1125 0.326 -4.48 UV 0 0 1.221 0 1.221 0.33 0 0.33
+QUAD pg_camo_charcoal 0.1125 0.326 -4.48   0.1325 0.366 -2.26   0.2725 0.226 -2.26   0.2325 0.206 -4.48 UV 0 0.33 1.221 0.33 1.221 0.4233 0 0.4233
+QUAD pg_camo_charcoal 0.2325 0.206 -4.48   0.2725 0.226 -2.26   0.2725 -0.334 -2.26   0.2325 -0.314 -4.48 UV 0 0.4233 1.221 0.4233 1.221 0.7093 0 0.7093
+QUAD pg_camo_charcoal 0.2325 -0.314 -4.48   0.2725 -0.334 -2.26   0.1325 -0.474 -2.26   0.1125 -0.434 -4.48 UV 0 0.7093 1.221 0.7093 1.221 0.8027 0 0.8027
+QUAD pg_camo_charcoal 0.1125 -0.434 -4.48   0.1325 -0.474 -2.26   -0.5075 -0.474 -2.26   -0.4875 -0.434 -4.48 UV 0 0.8027 1.221 0.8027 1.221 1.1327 0 1.1327
+QUAD pg_camo_charcoal -0.4875 -0.434 -4.48   -0.5075 -0.474 -2.26   -0.6475 -0.334 -2.26   -0.6075 -0.314 -4.48 UV 0 1.1327 1.221 1.1327 1.221 1.226 0 1.226
+QUAD pg_camo_charcoal -0.6075 -0.314 -4.48   -0.6475 -0.334 -2.26   -0.6475 0.226 -2.26   -0.6075 0.206 -4.48 UV 0 1.226 1.221 1.226 1.221 1.512 0 1.512
+QUAD pg_camo_charcoal -0.6075 0.206 -4.48   -0.6475 0.226 -2.26   -0.5075 0.366 -2.26   -0.4875 0.326 -4.48 UV 0 1.512 1.221 1.512 1.221 1.6054 0 1.6054
+TRI pg_mech_detail -0.1875 -0.054 -4.48   -0.4875 0.326 -4.48   0.1125 0.326 -4.48 UV 0.5 0.5 0.74 0.804 0.26 0.804
+TRI pg_mech_detail -0.1875 -0.054 -4.48   0.1125 0.326 -4.48   0.2325 0.206 -4.48 UV 0.5 0.5 0.836 0.708 0.74 0.804
+TRI pg_mech_detail -0.1875 -0.054 -4.48   0.2325 0.206 -4.48   0.2325 -0.314 -4.48 UV 0.5 0.5 0.836 0.292 0.836 0.708
+TRI pg_mech_detail -0.1875 -0.054 -4.48   0.2325 -0.314 -4.48   0.1125 -0.434 -4.48 UV 0.5 0.5 0.74 0.196 0.836 0.292
+TRI pg_mech_detail -0.1875 -0.054 -4.48   0.1125 -0.434 -4.48   -0.4875 -0.434 -4.48 UV 0.5 0.5 0.26 0.196 0.74 0.196
+TRI pg_mech_detail -0.1875 -0.054 -4.48   -0.4875 -0.434 -4.48   -0.6075 -0.314 -4.48 UV 0.5 0.5 0.164 0.292 0.26 0.196
+TRI pg_mech_detail -0.1875 -0.054 -4.48   -0.6075 -0.314 -4.48   -0.6075 0.206 -4.48 UV 0.5 0.5 0.164 0.708 0.164 0.292
+TRI pg_mech_detail -0.1875 -0.054 -4.48   -0.6075 0.206 -4.48   -0.4875 0.326 -4.48 UV 0.5 0.5 0.26 0.804 0.164 0.708
+QUAD pg_camo_charcoal -0.4675 0.726 -3.76   -0.4675 0.726 -2.92   0.0925 0.726 -2.92   0.0925 0.726 -3.76 UV 0 0 0.546 0 0.546 0.364 0 0.364
+QUAD pg_camo_charcoal -0.6075 0.306 -4.18   -0.4675 0.726 -3.76   0.0925 0.726 -3.76   0.2325 0.306 -4.18 UV 0 0 0.3967 0 0.3967 0.546 0 0.546
+QUAD pg_camo_charcoal 0.2325 0.306 -2.3   0.0925 0.726 -2.92   -0.4675 0.726 -2.92   -0.6075 0.306 -2.3 UV 0 0 0.4952 0 0.4952 0.546 0 0.546
+QUAD pg_camo_charcoal -0.6075 0.306 -2.3   -0.4675 0.726 -2.92   -0.4675 0.726 -3.76   -0.6075 0.306 -4.18 UV 0 0 0.4952 0 0.4952 1.222 0 1.222
+QUAD pg_camo_charcoal 0.2325 0.306 -4.18   0.0925 0.726 -3.76   0.0925 0.726 -2.92   0.2325 0.306 -2.3 UV 0 0 0.3967 0 0.3967 1.222 0 1.222
+BOX pg_camo_concrete POS -0.1875 0.741 -3.34 SIZE 0.46 0.055 0.86
+BOX pg_mech_detail POS -0.5475 0.526 -3.02 SIZE 0.08 0.16 0.1 ROT 0 0 -22
+BOX pg_mech_detail POS 0.1725 0.526 -3.02 SIZE 0.08 0.16 0.1 ROT 0 0 22
+BOX pg_mech_detail POS -0.5475 0.526 -3.22 SIZE 0.08 0.16 0.1 ROT 0 0 -22
+BOX pg_mech_detail POS 0.1725 0.526 -3.22 SIZE 0.08 0.16 0.1 ROT 0 0 22
+BOX pg_mech_detail POS -0.5475 0.526 -3.42 SIZE 0.08 0.16 0.1 ROT 0 0 -22
+BOX pg_mech_detail POS 0.1725 0.526 -3.42 SIZE 0.08 0.16 0.1 ROT 0 0 22
+BOX pg_mech_detail POS -0.5475 0.526 -3.62 SIZE 0.08 0.16 0.1 ROT 0 0 -22
+BOX pg_mech_detail POS 0.1725 0.526 -3.62 SIZE 0.08 0.16 0.1 ROT 0 0 22
+QUAD pg_camo_charcoal -0.8275 -0.054 -4.22   -0.8375 -0.034 -2.44   -0.5775 -0.034 -2.44   -0.5875 -0.054 -4.22 UV 0 0 1.2816 0 1.2816 0.1728 0 0.1728
+QUAD pg_camo_charcoal -0.5875 -0.054 -4.22   -0.5775 -0.034 -2.44   -0.4875 -0.124 -2.44   -0.5075 -0.134 -4.22 UV 0 0.1728 1.2816 0.1728 1.2816 0.2543 0 0.2543
+QUAD pg_camo_charcoal -0.5075 -0.134 -4.22   -0.4875 -0.124 -2.44   -0.4875 -0.584 -2.44   -0.5075 -0.574 -4.22 UV 0 0.2543 1.2816 0.2543 1.2816 0.5711 0 0.5711
+QUAD pg_camo_charcoal -0.5075 -0.574 -4.22   -0.4875 -0.584 -2.44   -0.5775 -0.674 -2.44   -0.5875 -0.654 -4.22 UV 0 0.5711 1.2816 0.5711 1.2816 0.6525 0 0.6525
+QUAD pg_camo_charcoal -0.5875 -0.654 -4.22   -0.5775 -0.674 -2.44   -0.8375 -0.674 -2.44   -0.8275 -0.654 -4.22 UV 0 0.6525 1.2816 0.6525 1.2816 0.8253 0 0.8253
+QUAD pg_camo_charcoal -0.8275 -0.654 -4.22   -0.8375 -0.674 -2.44   -0.9275 -0.584 -2.44   -0.9075 -0.574 -4.22 UV 0 0.8253 1.2816 0.8253 1.2816 0.9068 0 0.9068
+QUAD pg_camo_charcoal -0.9075 -0.574 -4.22   -0.9275 -0.584 -2.44   -0.9275 -0.124 -2.44   -0.9075 -0.134 -4.22 UV 0 0.9068 1.2816 0.9068 1.2816 1.2236 0 1.2236
+QUAD pg_camo_charcoal -0.9075 -0.134 -4.22   -0.9275 -0.124 -2.44   -0.8375 -0.034 -2.44   -0.8275 -0.054 -4.22 UV 0 1.2236 1.2816 1.2236 1.2816 1.305 0 1.305
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.8275 -0.054 -4.22   -0.5875 -0.054 -4.22 UV 0.5 0.5 0.596 0.74 0.404 0.74
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.5875 -0.054 -4.22   -0.5075 -0.134 -4.22 UV 0.5 0.5 0.66 0.676 0.596 0.74
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.5075 -0.134 -4.22   -0.5075 -0.574 -4.22 UV 0.5 0.5 0.66 0.324 0.66 0.676
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.5075 -0.574 -4.22   -0.5875 -0.654 -4.22 UV 0.5 0.5 0.596 0.26 0.66 0.324
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.5875 -0.654 -4.22   -0.8275 -0.654 -4.22 UV 0.5 0.5 0.404 0.26 0.596 0.26
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.8275 -0.654 -4.22   -0.9075 -0.574 -4.22 UV 0.5 0.5 0.34 0.324 0.404 0.26
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.9075 -0.574 -4.22   -0.9075 -0.134 -4.22 UV 0.5 0.5 0.34 0.676 0.34 0.324
+TRI pg_mech_detail -0.7075 -0.354 -4.22   -0.9075 -0.134 -4.22   -0.8275 -0.054 -4.22 UV 0.5 0.5 0.404 0.74 0.34 0.676
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.5775 -0.034 -2.44   -0.8375 -0.034 -2.44 UV 0.5 0.5 0.604 0.756 0.396 0.756
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.4875 -0.124 -2.44   -0.5775 -0.034 -2.44 UV 0.5 0.5 0.676 0.684 0.604 0.756
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.4875 -0.584 -2.44   -0.4875 -0.124 -2.44 UV 0.5 0.5 0.676 0.316 0.676 0.684
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.5775 -0.674 -2.44   -0.4875 -0.584 -2.44 UV 0.5 0.5 0.604 0.244 0.676 0.316
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.8375 -0.674 -2.44   -0.5775 -0.674 -2.44 UV 0.5 0.5 0.396 0.244 0.604 0.244
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.9275 -0.584 -2.44   -0.8375 -0.674 -2.44 UV 0.5 0.5 0.324 0.316 0.396 0.244
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.9275 -0.124 -2.44   -0.9275 -0.584 -2.44 UV 0.5 0.5 0.324 0.684 0.324 0.316
+TRI pg_camo_concrete -0.7075 -0.354 -2.44   -0.8375 -0.034 -2.44   -0.9275 -0.124 -2.44 UV 0.5 0.5 0.396 0.756 0.324 0.684
+BOX pg_camo_concrete POS -0.9125 -0.314 -3.32 SIZE 0.04 0.3 1.32
+CYL pg_mech_detail POS -0.7475 0.046 -3.02 RAD 0.082 LEN 1.15 SEG 14 ROT 90 0 0
+CYL pg_copper POS -0.7475 0.046 -2.52 RAD 0.092 LEN 0.07 SEG 14 ROT 90 0 0
+CYL pg_copper POS -0.7475 0.046 -3.48 RAD 0.092 LEN 0.07 SEG 14 ROT 90 0 0
+CYL pg_chrome POS -0.8075 -0.074 -2.62 RAD 0.026 LEN 0.84 SEG 10 ROT 90 0 0
+BOX pg_camo_concrete POS -0.1875 -0.554 -3.22 SIZE 0.68 0.32 1.72
+WEDGE pg_camo_charcoal POS -0.1875 -0.554 -4.22 SIZE 0.64 0.3 0.3 ROT 180 0 0
+CYL pg_mech_detail POS -0.1875 -0.714 -2.68 RAD 0.14 LEN 0.12 SEG 16
+BOX pg_mech_detail POS -0.1875 -0.054 -4.5 SIZE 0.56 0.42 0.06
+BOX pg_beacon_red POS -0.4675 0.166 -4.51 SIZE 0.1 0.055 0.04
+BOX pg_status_amber POS 0.0925 0.166 -4.51 SIZE 0.1 0.055 0.04
+PT trunnion_pivot -0.1875 0.006 -1.55
+PT barrel_spin_axis -0.1875 0.006 -0.78
+PT muzzle_top_fire -0.1875 0.241 2.66
+PT shell_ejection_port 0.0925 -0.654 -1.35

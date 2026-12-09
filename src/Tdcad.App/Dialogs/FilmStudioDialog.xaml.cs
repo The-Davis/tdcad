@@ -145,9 +145,11 @@ public partial class FilmStudioDialog : Window
             _ => (1280, 720)
         };
 
-        string targetDir = scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
-            ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(_modelBaseDir)
-            : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(_modelBaseDir);
+        string targetDir = scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
+            ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(_modelBaseDir)
+            : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
+                ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(_modelBaseDir)
+                : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(_modelBaseDir);
 
         return new FilmProjectConfig
         {
@@ -205,17 +207,19 @@ public partial class FilmStudioDialog : Window
         {
             Directory.CreateDirectory(keyframeDir);
             int total = _director.Frames.Count;
-            // Capture 8 representative showcase keyframes spanning every major beat!
+            // Capture 10 representative showcase keyframes spanning every major beat!
             kfSet =
             [
-                (int)(total * 0.05),
-                (int)(total * 0.16),
-                (int)(total * 0.27),
-                (int)(total * 0.38),
-                (int)(total * 0.54),
-                (int)(total * 0.65),
-                (int)(total * 0.78),
-                (int)(total * 0.90)
+                (int)(total * 0.02),
+                (int)(total * 0.07),
+                (int)(total * 0.19),
+                (int)(total * 0.30),
+                (int)(total * 0.39),
+                (int)(total * 0.49),
+                (int)(total * 0.57),
+                (int)(total * 0.67),
+                (int)(total * 0.81),
+                (int)(total * 0.93)
             ];
         }
 

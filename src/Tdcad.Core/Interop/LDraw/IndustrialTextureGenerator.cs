@@ -3120,6 +3120,1013 @@ public static class IndustrialTextureGenerator
         rgba[i + 3] = a;
     }
 
+    // =========================================================================
+    // PARTISAN AA VEHICLE (MWDA) — URBAN SPLINTER CAMO & HEAVY ORDNANCE TEXTURES
+    // =========================================================================
+
+    /// <summary>
+    /// Generates 5 high-resolution (512x512) procedural PNG textures for the modernized
+    /// Partisan AA Vehicle quad-autocannon gun pods: 3 distinct urban splinter camouflage
+    /// armor zones (Urban Slate-Blue receiver, Urban Concrete upper cowl, Urban Charcoal
+    /// aft ammo bustle), machined heat-blued heavy cannon steel, and hydraulic/mech detail.
+    /// </summary>
+    public static int GeneratePartisanGunTextures(string texturesDirectory)
+    {
+        Directory.CreateDirectory(texturesDirectory);
+        GenerateUrbanCamoArmorPng(
+            Path.Combine(texturesDirectory, "partisan_camo_urban_slate.png"), 512, 512,
+            c0: (68, 92, 116),   // Cool Urban Steel-Blue base (distinct center receiver zone!)
+            c1: (40, 58, 78),    // Deep Storm Navy splinter
+            c2: (126, 142, 156), // Cool Pale Slate splinter
+            c3: (30, 38, 48),    // Tactical Charcoal splinter
+            seed: 411, includeHazardBand: true, includeLouvers: false);
+
+        GenerateUrbanCamoArmorPng(
+            Path.Combine(texturesDirectory, "partisan_camo_urban_concrete.png"), 512, 512,
+            c0: (148, 154, 158), // Matte Weathered Urban Concrete base (distinct light armor zone!)
+            c1: (102, 110, 118), // Medium Urban Slate splinter
+            c2: (176, 181, 185), // Pale Ash Concrete splinter
+            c3: (64, 70, 76),    // Dark Basalt splinter
+            seed: 523, includeHazardBand: false, includeLouvers: false);
+
+        GenerateUrbanCamoArmorPng(
+            Path.Combine(texturesDirectory, "partisan_camo_urban_charcoal.png"), 512, 512,
+            c0: (48, 52, 58),    // Dark Urban Charcoal / Basalt base (distinct aft bustle zone!)
+            c1: (74, 80, 88),    // Weathered Steel-Gray splinter
+            c2: (32, 36, 42),    // Night Basalt splinter
+            c3: (92, 98, 106),   // Subtle Concrete-Ash splinter accent
+            seed: 637, includeHazardBand: false, includeLouvers: true);
+
+        GeneratePartisanCannonSteelPng(Path.Combine(texturesDirectory, "partisan_cannon_steel.png"), 512, 512);
+        GeneratePartisanGunMechDetailPng(Path.Combine(texturesDirectory, "partisan_gun_mech_detail.png"), 512, 512);
+        return 5;
+    }
+
+    /// <summary>
+    /// Generates 3 additional high-resolution (512x512) procedural PNG textures for the modernized
+    /// Partisan AA Vehicle rotating turret &amp; independent 2-axis AA radar mini-turret (while also
+    /// ensuring the shared Partisan urban-camo base textures exist).
+    /// </summary>
+    public static int GeneratePartisanTurretTextures(string texturesDirectory)
+    {
+        GeneratePartisanGunTextures(texturesDirectory);
+
+        // Distinct Warm Urban Khaki-Olive / Tactical Field-Gray splinter camo (replaces LEGO tan/dark-gray midsection!)
+        GenerateUrbanCamoArmorPng(
+            Path.Combine(texturesDirectory, "partisan_camo_urban_olive.png"), 512, 512,
+            c0: (108, 110, 96),  // Urban Olive-Khaki Gray base
+            c1: (74, 78, 68),    // Tactical Field Olive splinter
+            c2: (146, 148, 138), // Pale Limestone Gray splinter
+            c3: (48, 52, 48),    // Dark Basalt-Olive splinter
+            seed: 743, includeHazardBand: false, includeLouvers: false);
+
+        GeneratePartisanRadarFacePng(Path.Combine(texturesDirectory, "partisan_radar_face.png"), 512, 512);
+        GeneratePartisanTurretAftPanelPng(Path.Combine(texturesDirectory, "partisan_turret_aft_panel.png"), 512, 512);
+        return 3;
+    }
+
+    /// <summary>
+    /// Generates 3 additional high-resolution (512x512) procedural PNG textures for the modernized
+    /// Partisan AA Vehicle 6x6 armored chassis: realistic heavy military off-road V-chevron tire
+    /// tread rubber, bolted planetary-hub wheel rim, and armored radiator/exhaust louver grille.
+    /// </summary>
+    public static int GeneratePartisanChassisTextures(string texturesDirectory)
+    {
+        GeneratePartisanTurretTextures(texturesDirectory);
+        GeneratePartisanHeavyTireTreadPng(Path.Combine(texturesDirectory, "partisan_heavy_tire_tread.png"), 512, 512);
+        GeneratePartisanWheelHubPng(Path.Combine(texturesDirectory, "partisan_wheel_hub.png"), 512, 512);
+        GeneratePartisanChassisGrillePng(Path.Combine(texturesDirectory, "partisan_chassis_grille.png"), 512, 512);
+        return 3;
+    }
+
+    /// <summary>
+    /// Realistic heavy military off-road vulcanized rubber tire tread:
+    /// alternating V-chevron tread lugs, shoulder bite ribs, siping micro-grooves,
+    /// subtle dusty earth accumulation in recessed tread channels, and matte rubber grain.
+    /// </summary>
+    private static void GeneratePartisanHeavyTireTreadPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h; // across tire width (0 = inner sidewall, 0.5 = crown center, 1 = outer sidewall)
+            double distCtr = System.Math.Abs(v - 0.5);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w; // around tire circumference
+                double grain = (Hash2(x, y) % 11) - 5;
+                double micro = (Fbm2(u * 32.0, v * 24.0, 911) - 0.5) * 14.0;
+
+                // Dark matte vulcanized military tire rubber base
+                double r = 34 + grain * 0.55 + micro * 0.45;
+                double g = 35 + grain * 0.55 + micro * 0.45;
+                double b = 37 + grain * 0.55 + micro * 0.45;
+
+                if (distCtr < 0.36)
+                {
+                    // Main tread crown: staggered angled V-chevron lugs!
+                    double sideSign = v < 0.5 ? -1.0 : 1.0;
+                    double phase = (u * 12.0 + distCtr * 2.15 + (sideSign > 0 ? 0.5 : 0.0));
+                    double cell = phase - System.Math.Floor(phase);
+                    bool centerGroove = distCtr < 0.028;
+                    bool onLug = !centerGroove && cell >= 0.22 && cell <= 0.80;
+
+                    if (onLug)
+                    {
+                        // Raised matte vulcanized rubber lug block with subtle top scuffing & siping cut
+                        double scuff = (Fbm2(u * 18.0, v * 18.0, 947) - 0.5) * 12.0;
+                        r = 46 + grain * 0.5 + scuff;
+                        g = 47 + grain * 0.5 + scuff;
+                        b = 49 + grain * 0.5 + scuff;
+                        // Thin traction sipe cut across middle of lug
+                        if (cell > 0.49 && cell < 0.53) { r *= 0.55; g *= 0.55; b *= 0.58; }
+                        // Crisp beveled lug edge highlight
+                        else if (cell < 0.26 || cell > 0.76) { r += 10; g += 10; b += 10; }
+                    }
+                    else
+                    {
+                        // Deep mud-clearing tread trough with subtle dusty olive-tan proving-ground dirt!
+                        double dust = System.Math.Clamp(Fbm2(u * 22.0, v * 14.0, 977), 0.0, 1.0);
+                        r = 22 + dust * 28.0 + grain * 0.4;
+                        g = 22 + dust * 25.0 + grain * 0.4;
+                        b = 21 + dust * 19.0 + grain * 0.4;
+                    }
+                }
+                else
+                {
+                    // Sidewall region: radial armor protector ribs + concentric sidewall scuff ring
+                    double ribPhase = (u * 24.0) - System.Math.Floor(u * 24.0);
+                    if (distCtr < 0.43 && ribPhase < 0.46)
+                    {
+                        r = 44 + grain * 0.5; g = 45 + grain * 0.5; b = 47 + grain * 0.5;
+                    }
+                    else if (distCtr > 0.45 && distCtr < 0.475)
+                    {
+                        r += 12; g += 12; b += 12; // Molded sidewall curb-guard rib
+                    }
+                    else
+                    {
+                        r = 28 + grain * 0.5 + micro * 0.35;
+                        g = 29 + grain * 0.5 + micro * 0.35;
+                        b = 31 + grain * 0.5 + micro * 0.35;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Heavy armored 6x6 military wheel rim &amp; planetary reduction hub texture:
+    /// matte urban-olive/gunmetal dish, 16-bolt beadlock ring, 8 recessed lug nuts,
+    /// CTIS valve guard ring, and subtle brake-dust weathering.
+    /// </summary>
+    private static void GeneratePartisanWheelHubPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double dy = (y / (double)h - 0.5) * 2.0;
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x / (double)w - 0.5) * 2.0;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+                double grain = (Hash2(x, y) % 9) - 4;
+                double dust = (Fbm2(dx * 5.0 + 3.0, dy * 5.0 + 3.0, 1021) - 0.5) * 14.0;
+
+                // Weathered dark tactical steel-olive wheel rim base
+                double r = 68 + grain * 0.6 + dust * 0.6;
+                double g = 72 + grain * 0.6 + dust * 0.6;
+                double b = 70 + grain * 0.6 + dust * 0.5;
+
+                // Outer beadlock steel clamping ring (rad = 0.80..0.98)
+                if (rad >= 0.80 && rad <= 0.98)
+                {
+                    r = 52 + grain * 0.5; g = 56 + grain * 0.5; b = 62 + grain * 0.5;
+                    if (System.Math.Abs(rad - 0.80) < 0.025 || System.Math.Abs(rad - 0.96) < 0.025) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                    // 16 beadlock bolts around ring
+                    double bPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 16.0;
+                    double bCell = System.Math.Abs(bPhase - System.Math.Round(bPhase));
+                    if (bCell < 0.14 && System.Math.Abs(rad - 0.89) < 0.045) { r = 165; g = 168; b = 174; }
+                }
+                // 6 armored cooling cutouts in mid wheel dish (rad = 0.52..0.72)
+                else if (rad >= 0.52 && rad <= 0.72)
+                {
+                    double slotPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 6.0;
+                    double slotCell = System.Math.Abs(slotPhase - System.Math.Round(slotPhase));
+                    if (slotCell < 0.22)
+                    {
+                        r = 22 + grain * 0.3; g = 24 + grain * 0.3; b = 27 + grain * 0.3;
+                    }
+                    else if (slotCell < 0.27)
+                    {
+                        r += 24; g += 24; b += 26; // Machined slot bevel
+                    }
+                }
+                // Central planetary reduction hubcap & 8 heavy lug nuts (rad < 0.42)
+                else if (rad < 0.42)
+                {
+                    r = 46 + grain * 0.5; g = 50 + grain * 0.5; b = 56 + grain * 0.5;
+                    if (System.Math.Abs(rad - 0.40) < 0.025) { r = 136; g = 104; b = 64; } // Bronze CTIS ring
+                    double lugPhase = ((ang + System.Math.PI) / (2.0 * System.Math.PI)) * 8.0;
+                    double lugCell = System.Math.Abs(lugPhase - System.Math.Round(lugPhase));
+                    if (lugCell < 0.16 && System.Math.Abs(rad - 0.28) < 0.05) { r = 178; g = 182; b = 188; }
+                    if (rad < 0.16) { r = 34 + grain * 0.4; g = 38 + grain * 0.4; b = 42 + grain * 0.4; }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Armored radiator louver grille &amp; engine-bay exhaust deck grate texture for the Partisan chassis.
+    /// </summary>
+    private static void GeneratePartisanChassisGrillePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double soot = Fbm2(x / 85.0, y / 85.0, 1103) * 18.0;
+                bool border = x < 14 || x >= w - 14 || y < 14 || y >= h - 14;
+                double r, g, b;
+                if (border)
+                {
+                    r = 62 + grain; g = 66 + grain; b = 70 + grain;
+                    if (x is 12 or 13 || x == w - 15 || y is 12 or 13 || y == h - 15) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                }
+                else
+                {
+                    int slat = y % 18;
+                    int rib = x % 64;
+                    if (rib < 6)
+                    {
+                        r = 74 + grain; g = 78 + grain; b = 84 + grain; // Vertical armored support bar
+                    }
+                    else if (slat < 7)
+                    {
+                        r = 14; g = 16; b = 19; // Deep dark radiator cavity
+                    }
+                    else if (slat == 7 || slat == 8)
+                    {
+                        r = 116 - soot * 0.5; g = 120 - soot * 0.5; b = 124 - soot * 0.5; // Machined louver edge
+                    }
+                    else
+                    {
+                        r = 56 - soot + grain * 0.5; g = 60 - soot + grain * 0.5; b = 64 - soot + grain * 0.5;
+                    }
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Active Phased-Array (AESA) AA Acquisition &amp; Fire-Control Radar Face:
+    /// metallic hexagonal T/R emitter cell matrix, segmented dielectric radome seams,
+    /// calibration target ring, and glowing golden-amber central waveguide emitter bars.
+    /// </summary>
+    private static void GeneratePartisanRadarFacePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            double dy = v - 0.5;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double dx = u - 0.5;
+                double dist = System.Math.Sqrt(dx * dx * 1.45 + dy * dy * 1.45);
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+
+                // Subtle hexagonal / staggered AESA T/R module grid
+                int cellH = 16, cellW = 16;
+                int row = y / cellH;
+                int lx = (x + (row % 2) * 8) % cellW;
+                int ly = y % cellH;
+                bool cellBorder = lx == 0 || ly == 0 || lx == 15;
+
+                // Brushed dielectric radar-gray radome face with subtle concentric gain shading
+                double radShade = 1.0 - 0.16 * System.Math.Clamp(dist * 1.3, 0.0, 1.0);
+                double r = (138 + grain) * radShade;
+                double g = (146 + grain) * radShade;
+                double b = (154 + grain) * radShade;
+
+                if (cellBorder) { r *= 0.80; g *= 0.82; b *= 0.84; }
+                else if (lx == 8 && ly == 8) { r += 18; g += 20; b += 22; } // T/R emitter pin glint
+
+                // Structural quadrant panel seams & recessed mounting flange frame
+                bool frame = x < 18 || x >= w - 18 || y < 22 || y >= h - 22;
+                if (frame)
+                {
+                    r = 62 + grain; g = 68 + grain; b = 76 + grain;
+                    if (x is 16 or 17 || x == w - 19 || y is 20 or 21 || y == h - 23) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                    if ((x % 48) is >= 22 and <= 26 && (y is >= 8 and <= 12 || y >= h - 13 && y <= h - 9))
+                    { r += 36; g += 36; b += 38; } // perimeter bolts
+                }
+                else
+                {
+                    // Horizontal & vertical radome sub-panel joints
+                    if (System.Math.Abs(y - h / 2) <= 2 || System.Math.Abs(x - w / 3) <= 1 || System.Math.Abs(x - (2 * w) / 3) <= 1)
+                    {
+                        r *= 0.48; g *= 0.50; b *= 0.54;
+                    }
+
+                    // Calibration crosshair & thin gold-amber phased-array focus ring (honoring original radar ring!)
+                    double ringDist = System.Math.Abs(dist - 0.30);
+                    if (ringDist < 0.011)
+                    {
+                        r = 212; g = 166; b = 46;
+                    }
+                    else if (ringDist < 0.018)
+                    {
+                        r *= 0.58; g *= 0.60; b *= 0.64;
+                    }
+
+                    // Iconic 4 Central Golden-Amber Active Phased-Array Emitter Bars (upgraded from original yellow bars!)
+                    if (y >= h / 2 - 42 && y <= h / 2 + 42)
+                    {
+                        for (int bar = 0; bar < 4; bar++)
+                        {
+                            int bx0 = w / 2 - 64 + bar * 36;
+                            int bx1 = bx0 + 20;
+                            if (x >= bx0 && x <= bx1)
+                            {
+                                bool inner = x >= bx0 + 3 && x <= bx1 - 3 && y >= h / 2 - 36 && y <= h / 2 + 36;
+                                if (inner)
+                                {
+                                    r = 236; g = 182; b = 44;
+                                }
+                                else
+                                {
+                                    r = 40; g = 44; b = 50; // Dark emitter bezel
+                                }
+                            }
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Twin-Bay Aft Turret Ammunition-Loader &amp; Fire-Control Electronics Panel:
+    /// honors the iconic dual rear mechanical/computer bay doors on the original Partisan turret
+    /// with louvered heat exchangers, rotary drum access hatches, gauges, hazard trim &amp; status LEDs.
+    /// </summary>
+    private static void GeneratePartisanTurretAftPanelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                // Mirror two symmetric bays side-by-side (left bay x=0..255, right bay x=256..511)
+                int lx = x % 256;
+                int ly = y;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+
+                // Heavy urban olive-slate armored bulkhead frame
+                double r = 92 + grain * 0.7;
+                double g = 96 + grain * 0.7;
+                double b = 94 + grain * 0.7;
+
+                bool outerSeam = lx < 10 || lx >= 246 || ly < 12 || ly >= 500;
+                if (outerSeam)
+                {
+                    r = 46 + grain * 0.5; g = 50 + grain * 0.5; b = 54 + grain * 0.5;
+                    if (lx is 9 or 246 || ly is 11 or 500) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                }
+                else
+                {
+                    // Upper recessed diagnostic viewport / exhaust intake hood (ly = 30..108)
+                    if (lx >= 28 && lx <= 228 && ly >= 30 && ly <= 112)
+                    {
+                        if (lx < 34 || lx > 222 || ly < 36 || ly > 106) { r = 24; g = 27; b = 32; }
+                        else if (ly >= 44 && ly <= 96 && lx >= 44 && lx <= 186)
+                        {
+                            // Slatted heat-exchanger grille
+                            int sl = ly % 10;
+                            if (sl < 4) { r = 16; g = 18; b = 22; }
+                            else { r = 64 + grain; g = 68 + grain; b = 74 + grain; }
+                        }
+                        else if (lx >= 196 && lx <= 214)
+                        {
+                            // Vertical diagnostic LED status column (amber/red/green!)
+                            if (ly >= 46 && ly <= 62) { r = 224; g = 52; b = 38; }
+                            else if (ly >= 68 && ly <= 84) { r = 232; g = 172; b = 38; }
+                            else if (ly >= 88 && ly <= 100) { r = 56; g = 212; b = 112; }
+                            else { r = 22; g = 25; b = 30; }
+                        }
+                        else { r = 38; g = 42; b = 48; }
+                    }
+                    // Center armored heat-sink fin array & cooling conduits (ly = 132..268)
+                    else if (lx >= 26 && lx <= 230 && ly >= 132 && ly <= 268)
+                    {
+                        bool inCenterVent = lx >= 64 && lx <= 192 && ly >= 144 && ly <= 254;
+                        if (inCenterVent)
+                        {
+                            int fin = lx % 12;
+                            if (fin < 5) { r = 20; g = 23; b = 28; }
+                            else if (fin == 5) { r = 128; g = 134; b = 142; }
+                            else { r = 66 + grain; g = 70 + grain; b = 76 + grain; }
+                            // Center amber thermal breaker LED
+                            if (lx >= 120 && lx <= 136 && ly >= 190 && ly <= 210) { r = 228; g = 68; b = 36; }
+                        }
+                        else
+                        {
+                            // Armored side conduit channels framing the fins
+                            r = 42 + grain * 0.5; g = 46 + grain * 0.5; b = 52 + grain * 0.5;
+                            if (lx is 26 or 27 or 229 or 230 || ly is 132 or 133 or 267 or 268) { r *= 0.45; g *= 0.45; b *= 0.50; }
+                        }
+                    }
+                    // Lower bolted rotary ammo-drum reload hatch (ly = 288..452)
+                    else if (lx >= 36 && lx <= 220 && ly >= 288 && ly <= 452)
+                    {
+                        r = 126 + grain * 0.7; g = 130 + grain * 0.7; b = 134 + grain * 0.7;
+                        if (lx < 40 || lx > 216 || ly < 292 || ly > 448) { r = 26; g = 29; b = 34; }
+                        // 4 corner heavy hex access bolts
+                        bool cornerBolt = ((lx >= 50 && lx <= 66) || (lx >= 190 && lx <= 206)) && ((ly >= 302 && ly <= 318) || (ly >= 422 && ly <= 438));
+                        if (cornerBolt) { r = 54; g = 58; b = 64; }
+                        // Recessed center ammo-drum latch bar
+                        if (lx >= 94 && lx <= 162 && ly >= 358 && ly <= 382) { r = 42; g = 46; b = 52; }
+                    }
+                    // Bottom caution stripe band (ly = 466..488)
+                    else if (ly >= 466 && ly <= 488 && lx >= 16 && lx <= 240)
+                    {
+                        int chev = ((lx + ly) / 20) % 2;
+                        if (chev == 0) { r = 204; g = 152; b = 36; }
+                        else { r = 28; g = 31; b = 36; }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static int EvalUrbanSplinterZone(double u, double v, int seed)
+    {
+        // Crisp razor-sharp angular military urban splinter polygons (piecewise-linear tilted Voronoi/half-plane cells)
+        static double Saw(double x) => x - System.Math.Floor(x);
+
+        // Layer 1: Large sharp diagonal urban splinter shards (tilted 28 deg & -52 deg)
+        double a1 = u * 2.4 + v * 1.25 + seed * 0.13;
+        double b1 = -u * 1.35 + v * 2.65 - seed * 0.21;
+        int ix1 = (int)System.Math.Floor(a1);
+        int iy1 = (int)System.Math.Floor(b1);
+        double fx1 = Saw(a1), fy1 = Saw(b1);
+        // Diagonal triangle split inside each tilted parallelogram cell -> crisp straight polygonal edges!
+        int tri1 = (fx1 + fy1 * 0.85 > 0.92) ? 1 : 0;
+        int h1 = Hash2(ix1 * 17 + tri1 * 5 + seed, iy1 * 29 + 3);
+
+        // Layer 2: Secondary sharper intersecting angular shard overlay (gives authentic multi-scale splinter camo!)
+        double a2 = u * 4.2 - v * 2.1 + seed * 0.37;
+        double b2 = u * 1.9 + v * 4.0 + seed * 0.19;
+        int ix2 = (int)System.Math.Floor(a2);
+        int iy2 = (int)System.Math.Floor(b2);
+        double fx2 = Saw(a2), fy2 = Saw(b2);
+        int tri2 = (fx2 * 1.15 - fy2 > 0.18) ? 1 : 0;
+        int h2 = Hash2(ix2 * 23 + tri2 * 7 + seed * 3, iy2 * 31 + 11);
+
+        if ((h2 % 7) == 0) return 2; // Sharp pale highlight shard
+        if ((h2 % 9) == 1) return 3; // Sharp dark shadow shard
+        return (h1 % 10) switch
+        {
+            0 or 1 or 2 => 1,
+            3 or 4 => 2,
+            5 => 3,
+            _ => 0
+        };
+    }
+
+    private static void GenerateUrbanCamoArmorPng(
+        string path, int w, int h,
+        (double R, double G, double B) c0,
+        (double R, double G, double B) c1,
+        (double R, double G, double B) c2,
+        (double R, double G, double B) c3,
+        int seed, bool includeHazardBand, bool includeLouvers)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                int col = (x + (row % 2) * 64) / 128;
+                int lx = (x + (row % 2) * 64) % 128;
+                double u = x / (double)w;
+
+                int zone = EvalUrbanSplinterZone(u, v, seed);
+                var baseCol = zone switch { 1 => c1, 2 => c2, 3 => c3, _ => c0 };
+
+                int pHash = Hash2(col * 31 + seed, row * 19 + 7);
+                double panelShift = ((pHash % 13) - 6) * 0.9;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(u * 9.0, v * 9.0, seed + 17) - 0.5) * 18.0;
+                double streak = (Fbm2(u * 26.0, v * 4.5, seed + 53) - 0.5) * 14.0;
+
+                double r = baseCol.R + panelShift + grain * 0.65 + wear * 0.65 + streak * 0.45;
+                double g = baseCol.G + panelShift + grain * 0.65 + wear * 0.65 + streak * 0.45;
+                double b = baseCol.B + panelShift + grain * 0.65 + wear * 0.65 + streak * 0.45;
+
+                bool seam = lx < 3 || ly < 3;
+                bool bevel = !seam && (lx == 3 || ly == 3 || lx == 4 || ly == 4);
+                if (seam)
+                {
+                    r *= 0.34; g *= 0.35; b *= 0.38;
+                }
+                else if (bevel)
+                {
+                    double chip = (Hash2(x, y) % 10 < 7) ? 24.0 : 8.0;
+                    r += chip; g += chip; b += chip + 2.0;
+                }
+
+                if (!seam && ((lx is >= 10 and <= 14) || (lx is >= 114 and <= 118)) && ((ly is >= 10 and <= 14) || (ly is >= 114 and <= 118)))
+                {
+                    bool center = (lx is 12 or 116) && (ly is 12 or 116);
+                    if (center) { r *= 0.45; g *= 0.45; b *= 0.48; }
+                    else { r += 26; g += 26; b += 28; }
+                }
+
+                if (includeLouvers && (row == 1 || row == 2) && (col % 2 == 1) && lx >= 18 && lx <= 110 && ly >= 22 && ly <= 106)
+                {
+                    int slat = ly % 10;
+                    if (slat < 4) { r = 16; g = 18; b = 22; }
+                    else if (slat == 4) { r = 92; g = 96; b = 104; }
+                    else { r = 42 + grain * 0.5; g = 46 + grain * 0.5; b = 52 + grain * 0.5; }
+                }
+
+                if (!includeLouvers && (pHash % 5 == 0) && row != 3 && lx >= 34 && lx <= 96 && ly >= 30 && ly <= 96)
+                {
+                    if (lx is 34 or 35 or 95 or 96 || ly is 30 or 31 or 95 or 96)
+                    {
+                        r *= 0.40; g *= 0.40; b *= 0.44;
+                    }
+                    else if (lx >= 82 && lx <= 90 && ly >= 58 && ly <= 68)
+                    {
+                        r = 210; g = 152; b = 38;
+                    }
+                }
+
+                if (includeHazardBand && row == 3 && ly >= 82 && ly <= 102)
+                {
+                    if (ly < 85 || ly > 99) { r = 24; g = 26; b = 30; }
+                    else
+                    {
+                        int stripe = ((x + y) / 18) % 2;
+                        if (stripe == 0) { r = 196 + grain * 0.5; g = 148 + grain * 0.4; b = 36 + grain * 0.3; }
+                        else { r = 34; g = 38; b = 44; }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GeneratePartisanCannonSteelPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double grain = (Hash2(x, y / 2) % 9) - 4;
+                double wear = (Fbm2(u * 14.0, v * 10.0, 709) - 0.5) * 18.0;
+
+                double fluteWave = System.Math.Sin(u * System.Math.PI * 24.0);
+                double fluteShade = fluteWave > 0.35 ? 16.0 : (fluteWave < -0.45 ? -18.0 : 0.0);
+
+                double r = 74 + fluteShade + grain * 0.65 + wear * 0.7;
+                double g = 79 + fluteShade + grain * 0.65 + wear * 0.7;
+                double b = 88 + fluteShade * 1.05 + grain * 0.65 + wear * 0.75;
+
+                int ringBand = y % 64;
+                if (ringBand is 0 or 1 or 2)
+                {
+                    r *= 0.38; g *= 0.40; b *= 0.44;
+                }
+                else if (ringBand is 3 or 4)
+                {
+                    r += 34; g += 36; b += 40;
+                }
+
+                if (v >= 0.22 && v <= 0.56)
+                {
+                    int cellX = x % 32;
+                    int cellY = y % 28;
+                    double dx = (cellX - 16.0) / 7.0;
+                    double dy = (cellY - 14.0) / 5.0;
+                    double d2 = dx * dx + dy * dy;
+                    if (d2 < 0.85) { r = 16; g = 18; b = 22; }
+                    else if (d2 < 1.25) { r += 24; g += 24; b += 26; }
+                }
+
+                if (v > 0.72 && v <= 0.90)
+                {
+                    // Realistic subtle tempered gun-steel & warm straw-bronze heat patina (no purple cast!)
+                    double ht = System.Math.Sin(((v - 0.72) / 0.18) * System.Math.PI);
+                    r += ht * 16.0;
+                    g += ht * 13.0;
+                    b += ht * 8.0;
+                }
+                else if (v > 0.90)
+                {
+                    double soot = (v - 0.90) / 0.10;
+                    r *= (1.0 - 0.56 * soot);
+                    g *= (1.0 - 0.57 * soot);
+                    b *= (1.0 - 0.54 * soot);
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GeneratePartisanGunMechDetailPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 128;
+            int ly = y % 128;
+            for (int x = 0; x < w; x++)
+            {
+                int lx = x % 128;
+                double grain = (Hash2(x / 2, y) % 9) - 4;
+                double wear = (Fbm2(x / 42.0, y / 42.0, 821) - 0.5) * 16.0;
+
+                double r = 96 + grain * 0.7 + wear * 0.6;
+                double g = 101 + grain * 0.7 + wear * 0.6;
+                double b = 108 + grain * 0.7 + wear * 0.65;
+
+                if (row == 0 && ly >= 20 && ly <= 108)
+                {
+                    int rib = lx % 14;
+                    if (rib < 5) { r = 24; g = 27; b = 32; }
+                    else if (rib == 5) { r = 132; g = 136; b = 144; }
+                    else { r = 68 + grain * 0.5; g = 72 + grain * 0.5; b = 78 + grain * 0.5; }
+                }
+                else if (row == 1 && ly >= 36 && ly <= 92)
+                {
+                    if (ly < 42 || ly > 86) { r = 26; g = 28; b = 32; }
+                    else if ((ly % 16) is >= 4 and <= 11)
+                    {
+                        double cyl = System.Math.Sin(((ly % 16) - 4) / 7.0 * System.Math.PI);
+                        r = 142 + cyl * 56 + grain * 0.5;
+                        g = 94 + cyl * 42 + grain * 0.4;
+                        b = 46 + cyl * 22 + grain * 0.3;
+                    }
+                    else { r = 34; g = 38; b = 44; }
+                }
+                else if (row == 3 && ly >= 34 && ly <= 94)
+                {
+                    if (ly < 38 || ly > 90) { r = 22; g = 24; b = 28; }
+                    else
+                    {
+                        int chev = ((x + y) / 22) % 2;
+                        if (chev == 0) { r = 208 + grain * 0.5; g = 156 + grain * 0.5; b = 36 + grain * 0.3; }
+                        else { r = 30; g = 33; b = 38; }
+                    }
+                }
+                else
+                {
+                    bool seam = lx < 3 || ly < 3;
+                    if (seam) { r *= 0.36; g *= 0.38; b *= 0.42; }
+                    else if (lx == 3 || ly == 3) { r += 26; g += 26; b += 28; }
+                    if (!seam && (lx % 24) is >= 10 and <= 13 && (ly is >= 12 and <= 15 or >= 112 and <= 115))
+                    {
+                        r += 30; g += 30; b += 32;
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 6 procedural urban combat environment PNG textures for Film Studio Ground Mode:
+    /// cracked city asphalt, weathered sidewalk concrete, war-torn concrete building facade,
+    /// derelict industrial brick facade, rubble/gravel piles, and alpha-blended heavy tire skid-mark decal.
+    /// </summary>
+    public static int GenerateUrbanCombatTextures(string texturesDir)
+    {
+        Directory.CreateDirectory(texturesDir);
+        GenerateUrbanStreetAsphaltPng(Path.Combine(texturesDir, "urban_street_asphalt.png"), 512, 512);
+        GenerateUrbanSidewalkConcretePng(Path.Combine(texturesDir, "urban_sidewalk_concrete.png"), 512, 512);
+        GenerateUrbanBuildingConcretePng(Path.Combine(texturesDir, "urban_building_concrete.png"), 512, 512);
+        GenerateUrbanBuildingBrickPng(Path.Combine(texturesDir, "urban_building_brick.png"), 512, 512);
+        GenerateUrbanRubbleDebrisPng(Path.Combine(texturesDir, "urban_rubble_debris.png"), 512, 512);
+        GenerateUrbanTireSkidDecalPng(Path.Combine(texturesDir, "urban_tire_skid_decal.png"), 256, 512);
+        return 6;
+    }
+
+    private static void GenerateUrbanStreetAsphaltPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)h;
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)w;
+                double coarse = Fbm2(x / 54.0, y / 54.0, 501);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 26.0;
+                double oil = Fbm2(x / 26.0, y / 82.0, 509);
+
+                // Dark weathered charcoal-gray asphalt with dusty patches & oil tire tracks
+                double baseVal = 52.0 + (coarse - 0.5) * 24.0 + grit * 0.65;
+                // Subtle tire wear ruts in both lanes
+                double laneTrack = System.Math.Exp(-System.Math.Pow((u - 0.28) * 14.0, 2)) +
+                                   System.Math.Exp(-System.Math.Pow((u - 0.72) * 14.0, 2));
+                baseVal -= laneTrack * 9.0;
+
+                // Dusty curb debris accumulation along outer edges (u < 0.08 or u > 0.92)
+                double edgeDust = System.Math.Max(0.0, 1.0 - System.Math.Min(u, 1.0 - u) / 0.11);
+                double r = baseVal + edgeDust * 34.0 + (oil - 0.5) * 8.0;
+                double g = baseVal + edgeDust * 30.0 + (oil - 0.5) * 7.0;
+                double b = baseVal + 2.0 + edgeDust * 22.0 + (oil - 0.5) * 5.0;
+
+                // Jagged dark asphalt cracks using ridged FBM
+                double crackN = System.Math.Abs(Fbm2(x / 34.0, y / 34.0, 523) - 0.50);
+                if (crackN < 0.011 && coarse > 0.42)
+                {
+                    r *= 0.36; g *= 0.36; b *= 0.38;
+                }
+
+                // Faded double-yellow center divider & worn white shoulder lines
+                bool yellowLine = (System.Math.Abs(u - 0.488) < 0.008 || System.Math.Abs(u - 0.512) < 0.008)
+                                  && ((int)(v * 4.0) % 2 == 0 || System.Math.Abs(u - 0.488) < 0.008);
+                bool whiteEdge = System.Math.Abs(u - 0.055) < 0.008 || System.Math.Abs(u - 0.945) < 0.008;
+                double paintWear = Fbm2(x / 12.0, y / 12.0, 541);
+                if (yellowLine && paintWear > 0.36)
+                {
+                    r = r * 0.35 + 196.0 * 0.65;
+                    g = g * 0.35 + 152.0 * 0.65;
+                    b = b * 0.35 +  44.0 * 0.65;
+                }
+                else if (whiteEdge && paintWear > 0.40)
+                {
+                    r = r * 0.45 + 188.0 * 0.55;
+                    g = g * 0.45 + 186.0 * 0.55;
+                    b = b * 0.45 + 180.0 * 0.55;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateUrbanSidewalkConcretePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 46.0, y / 46.0, 557);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 18.0;
+                double r = 128.0 + (f - 0.5) * 36.0 + grit;
+                double g = 124.0 + (f - 0.5) * 34.0 + grit;
+                double b = 116.0 + (f - 0.5) * 32.0 + grit;
+
+                // Concrete paving slab grid (128x128px joints)
+                int lx = x % 128, ly = y % 128;
+                if (lx < 3 || ly < 3) { r *= 0.48; g *= 0.48; b *= 0.48; }
+                else if (lx == 3 || ly == 3) { r += 16; g += 15; b += 14; }
+
+                // Diagonal stress fractures & soot blotches
+                double cr = System.Math.Abs(Fbm2(x / 28.0, y / 28.0, 563) - 0.5);
+                if (cr < 0.009) { r *= 0.44; g *= 0.44; b *= 0.44; }
+                double soot = Fbm2(x / 70.0, y / 70.0, 569);
+                if (soot > 0.66)
+                {
+                    double s = (soot - 0.66) * 2.2;
+                    r *= (1.0 - s * 0.45); g *= (1.0 - s * 0.46); b *= (1.0 - s * 0.48);
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateUrbanBuildingConcretePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double f = Fbm2(x / 48.0, y / 48.0, 577);
+                double streak = Fbm2(x / 14.0, y / 96.0, 587);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 16.0;
+
+                // Weathered brutalist precast concrete panels with vertical rain/soot streaks
+                double r = 114.0 + (f - 0.5) * 30.0 - (streak - 0.5) * 26.0 + grit * 0.7;
+                double g = 112.0 + (f - 0.5) * 28.0 - (streak - 0.5) * 26.0 + grit * 0.7;
+                double b = 107.0 + (f - 0.5) * 26.0 - (streak - 0.5) * 24.0 + grit * 0.7;
+
+                // Floor slab bands every 128px vertically, column joints every 128px horizontally
+                int lx = x % 128, ly = y % 128;
+                int cellX = x / 128, cellY = y / 128;
+                int cellHash = Hash2(cellX + 17, cellY + 31);
+
+                bool slabBand = ly < 16 || ly > 118;
+                bool pillar = lx < 18 || lx > 112;
+                if (slabBand || pillar)
+                {
+                    r += 10; g += 9; b += 8;
+                    if (ly == 0 || ly == 16 || lx == 0) { r *= 0.55; g *= 0.55; b *= 0.56; }
+                }
+                else
+                {
+                    // Recessed blown-out / shattered dark window bays!
+                    bool frame = lx < 22 || lx > 108 || ly < 20 || ly > 114 || System.Math.Abs(lx - 65) < 3;
+                    if (frame)
+                    {
+                        r = 56 + grit * 0.4; g = 58 + grit * 0.4; b = 60 + grit * 0.4;
+                    }
+                    else
+                    {
+                        // Dark cavernous blasted interior with occasional jagged remaining glass shards
+                        double shard = Fbm2(x / 10.0, y / 10.0, 593 + (cellHash & 15));
+                        bool hasGlass = (cellHash % 3 != 0) && (ly > 78 || shard > 0.64);
+                        if (hasGlass)
+                        {
+                            // Dusty reflective broken pane
+                            r = 44 + shard * 26; g = 54 + shard * 30; b = 64 + shard * 34;
+                        }
+                        else
+                        {
+                            // Hollow bombed interior shadow
+                            r = 16 + grit * 0.2; g = 17 + grit * 0.2; b = 19 + grit * 0.2;
+                        }
+                    }
+                }
+
+                // Fire-soot plume staining rising above blown-out windows
+                if ((cellHash % 4 == 0) && lx > 20 && lx < 110 && ly < 28)
+                {
+                    double sootAmt = (1.0 - ly / 28.0) * (0.45 + 0.45 * streak);
+                    r *= (1.0 - sootAmt * 0.65);
+                    g *= (1.0 - sootAmt * 0.66);
+                    b *= (1.0 - sootAmt * 0.68);
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateUrbanBuildingBrickPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            int row = y / 16;
+            int offset = (row % 2) * 20;
+            int by = y % 16;
+            for (int x = 0; x < w; x++)
+            {
+                int bx = (x + offset) % 40;
+                int col = (x + offset) / 40;
+                int bHash = Hash2(col, row);
+                double f = Fbm2(x / 40.0, y / 40.0, 601);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 14.0;
+
+                double r, g, b;
+                if (by < 2 || bx < 2)
+                {
+                    // Cracked dusty mortar line
+                    r = 104 + grit * 0.5; g = 98 + grit * 0.5; b = 90 + grit * 0.5;
+                }
+                else
+                {
+                    double shade = ((bHash & 31) - 15) * 1.1;
+                    r = 118 + shade + (f - 0.5) * 26.0 + grit * 0.6;
+                    g =  68 + shade * 0.7 + (f - 0.5) * 18.0 + grit * 0.5;
+                    b =  54 + shade * 0.6 + (f - 0.5) * 14.0 + grit * 0.5;
+                }
+
+                // Scorched soot & weathered concrete lintels + blown industrial windows every 128px
+                int lx = x % 128, ly = y % 128;
+                if (lx >= 24 && lx <= 104 && ly >= 24 && ly <= 108)
+                {
+                    if (ly < 30 || ly > 102)
+                    {
+                        r = 108 + grit * 0.5; g = 104 + grit * 0.5; b = 96 + grit * 0.5; // stone lintel/sill
+                    }
+                    else if (lx < 28 || lx > 100)
+                    {
+                        r = 46; g = 46; b = 48;
+                    }
+                    else
+                    {
+                        r = 18; g = 19; b = 22; // dark hollow window bay
+                    }
+                }
+
+                double soot = Fbm2(x / 64.0, y / 64.0, 613);
+                if (soot > 0.60)
+                {
+                    double s = (soot - 0.60) * 1.8;
+                    r *= (1.0 - s * 0.55); g *= (1.0 - s * 0.56); b *= (1.0 - s * 0.56);
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateUrbanRubbleDebrisPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double f1 = Fbm2(x / 36.0, y / 36.0, 631);
+                double f2 = Fbm2(x / 10.0, y / 10.0, 641);
+                int chunk = Hash2(x / 9, y / 9);
+                double grit = ((Hash2(x, y) & 0xFF) / 255.0 - 0.5) * 28.0;
+
+                // Mix of crushed gray concrete chunks, dusty brown dirt, and scattered broken brick chips
+                double r = 92 + (f1 - 0.5) * 44.0 + (f2 - 0.5) * 32.0 + grit;
+                double g = 86 + (f1 - 0.5) * 40.0 + (f2 - 0.5) * 30.0 + grit;
+                double b = 78 + (f1 - 0.5) * 36.0 + (f2 - 0.5) * 26.0 + grit;
+
+                if ((chunk % 7) == 0)
+                {
+                    // Scattered red-brown broken brick chunks
+                    r += 34; g -= 6; b -= 14;
+                }
+                else if ((chunk % 5) == 0)
+                {
+                    // Lighter fractured concrete slab pieces
+                    r += 26; g += 24; b += 20;
+                }
+                else if ((chunk % 11) == 0)
+                {
+                    // Dark ash/charred wood pockets
+                    r *= 0.45; g *= 0.45; b *= 0.47;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateUrbanTireSkidDecalPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double v = y / (double)(h - 1);
+            // Smooth lengthwise fade-in (brakes biting) and abrupt stop at end
+            double lenFade = System.Math.Min(1.0, v / 0.22) * System.Math.Min(1.0, (1.0 - v) / 0.08);
+            for (int x = 0; x < w; x++)
+            {
+                double u = x / (double)(w - 1);
+                // Heavy single tire track with subtle V-chevron rubber smudge striations
+                double edge = 1.0 - System.Math.Pow(System.Math.Abs(u - 0.5) * 2.0, 2.4);
+                double chevron = 0.72 + 0.28 * System.Math.Sin((v * 46.0 - System.Math.Abs(u - 0.5) * 14.0) * System.Math.PI);
+                double noise = 0.75 + 0.25 * Fbm2(x / 12.0, y / 22.0, 653);
+                double alpha = System.Math.Clamp(edge * lenFade * chevron * noise * 0.88, 0.0, 1.0);
+                double shade = 14.0 + (1.0 - noise) * 16.0;
+                SetPixel(rgba, w, x, y, shade, shade, shade + 2.0, (byte)System.Math.Clamp((int)System.Math.Round(alpha * 255.0), 0, 255));
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     /// <summary>
     /// Writes a standard uncompressed-filter RGBA PNG using .NET ZLibStream + IEEE CRC32 (zero external dependencies).
     /// </summary>
