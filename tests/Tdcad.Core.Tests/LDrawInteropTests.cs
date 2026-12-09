@@ -2229,6 +2229,61 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void AircraftMinifigConversions_ResolveCustomAndExtrapolatedPartsAndBuildCleanly()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string ldrawDir = Path.Combine(root, "ldraw");
+        string aircraftDir = Path.Combine(root, "models", "Aircraft");
+        Assert.True(File.Exists(Path.Combine(ldrawDir, "parts", "10034.dat")));
+
+        // Verify Stingray.dat converts cleanly at 0.01875 minifig scale using extrapolated 10034.dat with zero missing parts
+        var opts = new LDrawImportOptions
+        {
+            LDrawLibraryRoot = ldrawDir,
+            LduToMeters = ScaleConversionRules.MinifigLduToMeters,
+            StripLegoStuds = true,
+            WeldInternalFaces = true,
+            ModernizeSciFiMaterials = true
+        };
+        var (stingraySrc, _, stingrayRep) = LDrawConverter.ConvertModelToTdcad(
+            Path.Combine(aircraftDir, "Stingray", "Stingray.dat"), opts);
+        Assert.Empty(stingrayRep.MissingParts);
+        var stingrayDoc = TdcadParser.Parse(stingraySrc);
+        Assert.Empty(stingrayDoc.Diagnostics);
+        var stingrayScene = SceneBuilder.Build(stingrayDoc);
+        Assert.True(stingrayScene.Triangles.Count > 200);
+
+        // Verify all 13 newly converted aircraft roots parse and build cleanly on disk
+        string[] aircraftTdcads =
+        [
+            "Cheetah/Cheetah.tdcad",
+            "Corsair/Corsair.tdcad",
+            "F-11 Heavy Fighter - Stuka/Stuka.tdcad",
+            "F-12 Fighter - Vampire/Vampire.tdcad",
+            "F-12 Fighter - Vampire/Vampire_A.tdcad",
+            "F-9 Carrier Fighter - Valkyrie/Valkyrie.tdcad",
+            "F-9 Carrier Fighter - Valkyrie/Valkyrie with Landing Gear down.tdcad",
+            "Sabutai/Sabutai.tdcad",
+            "Sholagar/Sholagar.tdcad",
+            "Sparrowhawk/Sparrowhawk.tdcad",
+            "Stingray/Stingray.tdcad",
+            "Yak-163 Fighter - Supercobra/Yak163.tdcad",
+            "Yak-163 Fighter - Supercobra/Yak163_A.tdcad"
+        ];
+        foreach (string rel in aircraftTdcads)
+        {
+            string fullPath = Path.Combine(aircraftDir, rel.Replace('/', Path.DirectorySeparatorChar));
+            Assert.True(File.Exists(fullPath), $"Missing converted aircraft file: {fullPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(fullPath), fullPath);
+            Assert.Empty(doc.Diagnostics);
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 200, $"Expected built triangles for {rel}");
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

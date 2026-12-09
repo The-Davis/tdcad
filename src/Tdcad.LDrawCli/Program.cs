@@ -115,7 +115,7 @@ switch (command)
         }
         string outDir = GetArg("--out", inDir)!;
         var rep = LDrawConverter.ConvertModelDirectoryPreservingRefs(inDir, outDir, opts);
-        Console.WriteLine($"Converted {rep.FilesConverted} .ldr files -> {outDir} (Preserved {rep.TotalSubmodelRefsEmitted} external sub-model REF links)");
+        Console.WriteLine($"Converted {rep.FilesConverted} .ldr/.dat files -> {outDir} (Preserved {rep.TotalSubmodelRefsEmitted} external sub-model REF links)");
         foreach (string f in rep.OutputFiles)
             Console.WriteLine("  " + Path.GetFileName(f));
         if (rep.FailedCount > 0)

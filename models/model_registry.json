@@ -245,6 +245,345 @@
       ]
     },
     {
+      "id": "cheetah_fighter",
+      "displayName": "Cheetah Light Aerospace Fighter",
+      "role": "Light Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Cheetah/Cheetah.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 8.625,
+      "hullLengthMeters": 8.625,
+      "rawLduLength": 460,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 6.75,
+        "heightY": 2.756,
+        "lengthZ": 8.625
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale light aerospace fighter imported from LDraw Cheetah.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). Inlines custom canopies 4284xx.ldr and 4594xx.ldr. Measures 8.63 m length x 6.75 m wingspan x 2.76 m height.",
+      "submodels": []
+    },
+    {
+      "id": "corsair_fighter",
+      "displayName": "Corsair Aerospace Fighter",
+      "role": "Medium Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Corsair/Corsair.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.275,
+      "hullLengthMeters": 13.275,
+      "rawLduLength": 708,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12.938,
+        "heightY": 6.9,
+        "lengthZ": 13.275
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale BattleTech/FASA Corsair aerospace fighter imported from Corsair.dat (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). Preserves external left/right engine pod submodels. Measures 13.28 m length x 12.94 m wingspan x 6.90 m height.",
+      "submodels": [
+        "CorsairLeftEngine.tdcad",
+        "CorsairRightEngine.tdcad"
+      ]
+    },
+    {
+      "id": "f11_stuka",
+      "displayName": "F-11 Stuka Heavy Fighter",
+      "role": "Heavy Strike Fighter",
+      "relativeModelPath": "Aircraft/F-11 Heavy Fighter - Stuka/Stuka.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 16.05,
+      "hullLengthMeters": 16.05,
+      "rawLduLength": 856,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 15.074,
+        "heightY": 3.831,
+        "lengthZ": 16.05
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Exodus Wars minifig-scale F-11 Heavy Strike Fighter imported from Stuka.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). Preserves modular fuselage, gull wingtips, vertical tails, landing gear, pilot, and Hound missiles. Measures 16.05 m length x 15.07 m wingspan x 3.83 m height.",
+      "submodels": [
+        "Stuka_Body.tdcad",
+        "Stuka_Hound.tdcad",
+        "Stuka_LandingGear.tdcad",
+        "Stuka_Pilot.tdcad",
+        "Stuka_Tail_Left.tdcad",
+        "Stuka_Tail_Right.tdcad",
+        "Stuka_Wing_Tip_Left.tdcad",
+        "Stuka_Wing_Tip_Right.tdcad"
+      ]
+    },
+    {
+      "id": "f12_vampire",
+      "displayName": "F-12 Vampire Fighter (Attack)",
+      "role": "Interceptor / Multi-Role Fighter",
+      "relativeModelPath": "Aircraft/F-12 Fighter - Vampire/Vampire.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.5,
+      "hullLengthMeters": 13.5,
+      "rawLduLength": 720,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 7.5,
+        "heightY": 3.914,
+        "lengthZ": 13.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale F-12 Vampire armed configuration (2x Wren + 2x Hound missiles, gear retracted) imported from Vampire.ldr at 0.01875 m/LDU (1:1 meters). Measures 13.50 m length x 7.50 m wingspan x 3.91 m height.",
+      "submodels": [
+        "Vampire_Body.tdcad",
+        "Vampire_Hound.tdcad",
+        "Vampire_Wren.tdcad",
+        "Vampire_LandingGear_Front.tdcad",
+        "Vampire_LandingGear_Back.tdcad",
+        "Vampire_Pilot.tdcad",
+        "Vampire_Tail_Left.tdcad",
+        "Vampire_Tail_Right.tdcad"
+      ]
+    },
+    {
+      "id": "f12_vampire_landed",
+      "displayName": "F-12 Vampire Fighter (Landed)",
+      "role": "Interceptor / Multi-Role Fighter",
+      "relativeModelPath": "Aircraft/F-12 Fighter - Vampire/Vampire_A.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.5,
+      "hullLengthMeters": 13.5,
+      "rawLduLength": 720,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 7.5,
+        "heightY": 4.046,
+        "lengthZ": 13.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale F-12 Vampire landed configuration (extended nose/main gear) imported from Vampire_A.ldr at 0.01875 m/LDU (1:1 meters). Measures 13.50 m length x 7.50 m wingspan x 4.05 m parked height.",
+      "submodels": [
+        "Vampire_Body.tdcad",
+        "Vampire_LandingGear_Front.tdcad",
+        "Vampire_LandingGear_Back.tdcad",
+        "Vampire_Pilot.tdcad",
+        "Vampire_Tail_Left.tdcad",
+        "Vampire_Tail_Right.tdcad"
+      ]
+    },
+    {
+      "id": "f09_valkyrie",
+      "displayName": "F-09 Valkyrie Carrier Fighter (Attack)",
+      "role": "Carrier Superiority Fighter",
+      "relativeModelPath": "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.988,
+      "hullLengthMeters": 10.988,
+      "rawLduLength": 586,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12.152,
+        "heightY": 3.701,
+        "lengthZ": 10.988
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Hound + 2x Apocalypse missiles, gear retracted) imported from Valkyrie.ldr at 0.01875 m/LDU (1:1 meters). Measures 10.99 m length x 12.15 m wingspan x 3.70 m height.",
+      "submodels": [
+        "Valkyrie_Body.tdcad",
+        "Valkyrie_Intake.tdcad",
+        "Valkyrie_Hound.tdcad",
+        "Valkyrie_Apocalypse.tdcad",
+        "Valkyrie_LandingGear_Front.tdcad",
+        "Valkyrie_LandingGear_Rear.tdcad",
+        "Valkyrie_Pilot.tdcad",
+        "Valkyrie_Tail_Bottom_Left.tdcad",
+        "Valkyrie_Tail_Bottom_Right.tdcad",
+        "Valkyrie_Tail_Top_Left.tdcad",
+        "Valkyrie_Tail_Top_Right.tdcad",
+        "Valkyrie_Wing_Tip_Left.tdcad",
+        "Valkyrie_Wing_Tip_Right.tdcad"
+      ]
+    },
+    {
+      "id": "f09_valkyrie_landed",
+      "displayName": "F-09 Valkyrie Carrier Fighter (Landed)",
+      "role": "Carrier Superiority Fighter",
+      "relativeModelPath": "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie with Landing Gear down.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.988,
+      "hullLengthMeters": 10.988,
+      "rawLduLength": 586,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 11.774,
+        "heightY": 3.847,
+        "lengthZ": 10.988
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended nose/main gear) imported at 0.01875 m/LDU (1:1 meters). Measures 10.99 m length x 11.77 m wingspan x 3.85 m parked height.",
+      "submodels": [
+        "Valkyrie_Body.tdcad",
+        "Valkyrie_Intake.tdcad",
+        "Valkyrie_LandingGear_Front.tdcad",
+        "Valkyrie_LandingGear_Rear.tdcad",
+        "Valkyrie_Pilot.tdcad",
+        "Valkyrie_Tail_Bottom_Left.tdcad",
+        "Valkyrie_Tail_Bottom_Right.tdcad",
+        "Valkyrie_Tail_Top_Left.tdcad",
+        "Valkyrie_Tail_Top_Right.tdcad",
+        "Valkyrie_Wing_Tip_Left.tdcad",
+        "Valkyrie_Wing_Tip_Right.tdcad"
+      ]
+    },
+    {
+      "id": "sabutai_omnifighter",
+      "displayName": "Sabutai Heavy OmniFighter",
+      "role": "Heavy OmniFighter",
+      "relativeModelPath": "Aircraft/Sabutai/Sabutai.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 12.375,
+      "hullLengthMeters": 12.375,
+      "rawLduLength": 660,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 11.888,
+        "heightY": 3.069,
+        "lengthZ": 12.375
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale BattleTech/FASA Sabutai Heavy OmniFighter imported from Sabutai.dat at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha). Preserves external Mechwarrior pilot submodel. Measures 12.38 m length x 11.89 m wingspan x 3.07 m height.",
+      "submodels": [
+        "Mechwarrior.tdcad"
+      ]
+    },
+    {
+      "id": "sholagar_fighter",
+      "displayName": "Sholagar Light Aerospace Fighter",
+      "role": "Light Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Sholagar/Sholagar.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.05,
+      "hullLengthMeters": 13.05,
+      "rawLduLength": 696,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 7.5,
+        "heightY": 3.6,
+        "lengthZ": 13.05
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Sholagar saucer-wing light aerospace fighter imported from Sholagar.dat at 0.01875 m/LDU (1:1 meters). Inlines unofficial 41883.dat 4x6x2 windscreen canopy and preserves AerospacePilot submodel. Measures 13.05 m length x 7.50 m beam x 3.60 m height.",
+      "submodels": [
+        "AerospacePilot.tdcad"
+      ]
+    },
+    {
+      "id": "sparrowhawk_interceptor",
+      "displayName": "Sparrowhawk Interceptor",
+      "role": "Light Interceptor",
+      "relativeModelPath": "Aircraft/Sparrowhawk/Sparrowhawk.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 12.059,
+      "hullLengthMeters": 12.059,
+      "rawLduLength": 643.1,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12.714,
+        "heightY": 5.7,
+        "lengthZ": 12.059
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale BattleTech/FASA Sparrowhawk Interceptor imported from Sparrowhawk.dat at 0.01875 m/LDU (1:1 meters). Preserves external Pilot, SpHawkLengine, and SpHawkRengine submodels. Measures 12.06 m length x 12.71 m wingspan x 5.70 m height.",
+      "submodels": [
+        "Pilot.tdcad",
+        "SpHawkLengine.tdcad",
+        "SpHawkRengine.tdcad"
+      ]
+    },
+    {
+      "id": "stingray_fighter",
+      "displayName": "Stingray Heavy Aerospace Fighter",
+      "role": "Heavy Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Stingray/Stingray.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.65,
+      "hullLengthMeters": 13.65,
+      "rawLduLength": 728,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 13.5,
+        "heightY": 2.888,
+        "lengthZ": 13.65
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale F-90 Stingray heavy aerospace fighter imported from Stingray.dat at 0.01875 m/LDU (1:1 meters). Extrapolated missing yellow tapered nose wedge core 10034.dat seamlessly joining upper curved slopes and lower inverted wedges. Measures 13.65 m length x 13.50 m wingspan x 2.89 m height.",
+      "submodels": []
+    },
+    {
+      "id": "yak163_supercobra",
+      "displayName": "Yak-163 Supercobra Fighter (Attack)",
+      "role": "Heavy Strike Fighter",
+      "relativeModelPath": "Aircraft/Yak-163 Fighter - Supercobra/Yak163.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 14.85,
+      "hullLengthMeters": 14.85,
+      "rawLduLength": 792,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 11.25,
+        "heightY": 3.55,
+        "lengthZ": 14.85
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Yak-163 Supercobra armed attack configuration (4x Alkali missile hardpoints, gear retracted) imported from Yak163.ldr at 0.01875 m/LDU (1:1 meters). Measures 14.85 m length x 11.25 m wingspan x 3.55 m height.",
+      "submodels": [
+        "Yak163_Body.tdcad",
+        "Yak163_Engine.tdcad",
+        "Yak163_Hardpoint_A.tdcad",
+        "Yak163_Alkali.tdcad",
+        "Yak163_Landing_Back.tdcad",
+        "Yak163_Landing_Wings.tdcad",
+        "Yak163_Wing_Left.tdcad",
+        "Yak163_Wing_Right.tdcad"
+      ]
+    },
+    {
+      "id": "yak163_supercobra_landed",
+      "displayName": "Yak-163 Supercobra Fighter (Landed)",
+      "role": "Heavy Strike Fighter",
+      "relativeModelPath": "Aircraft/Yak-163 Fighter - Supercobra/Yak163_A.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 14.85,
+      "hullLengthMeters": 14.85,
+      "rawLduLength": 792,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 11.25,
+        "heightY": 4.243,
+        "lengthZ": 14.85
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Yak-163 Supercobra landed configuration (extended wing & tail landing gear, empty hardpoints) imported from Yak163_A.ldr at 0.01875 m/LDU (1:1 meters). Measures 14.85 m length x 11.25 m wingspan x 4.24 m parked height.",
+      "submodels": [
+        "Yak163_Body.tdcad",
+        "Yak163_Engine.tdcad",
+        "Yak163_Hardpoint.tdcad",
+        "Yak163_Landing_Back.tdcad",
+        "Yak163_Landing_Wings.tdcad",
+        "Yak163_Wing_Left.tdcad",
+        "Yak163_Wing_Right.tdcad"
+      ]
+    },
+    {
       "id": "partisan_aa_vehicle",
       "displayName": "Partisan AA Vehicle (MWDA)",
       "role": "Wheeled Anti-Aircraft Vehicle",

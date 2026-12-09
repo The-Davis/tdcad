@@ -1,0 +1,33 @@
+0 Wedge  6 x  6 Tapered Nose Core Block (Extrapolated for Stingray.dat)
+0 Name: 10034.dat
+0 Author: TDCAD Reconstruction (from Stingray.dat cavity bounds)
+0 !LDRAW_ORG Unofficial_Part
+0 BFC CERTIFY CCW
+0 Top surface Y=0 (-Y normal): front Z=-50 (X=[0..80]) -> Z=+30 (X=[-20..100]) -> Z=+50 (X=[-20..100]) + cheek arms Z=+50..+70
+4 16 0 0 -50 80 0 -50 100 0 30 -20 0 30
+4 16 -20 0 30 100 0 30 100 0 50 -20 0 50
+4 16 -20 0 50 0 0 50 0 0 70 -20 0 70
+4 16 80 0 50 100 0 50 100 0 70 80 0 70
+0 Bottom surface Y=24 (+Y normal)
+4 16 -20 24 30 100 24 30 80 24 -50 0 24 -50
+4 16 -20 24 50 100 24 50 100 24 30 -20 24 30
+4 16 -20 24 70 0 24 70 0 24 50 -20 24 50
+4 16 80 24 70 100 24 70 100 24 50 80 24 50
+0 Front nose face Z=-50 (-Z normal)
+4 16 80 0 -50 0 0 -50 0 24 -50 80 24 -50
+0 Left angled taper (-X/-Z normal)
+4 16 0 0 -50 -20 0 30 -20 24 30 0 24 -50
+0 Right angled taper (+X/-Z normal)
+4 16 100 0 30 80 0 -50 80 24 -50 100 24 30
+0 Left straight flank X=-20 (-X normal)
+4 16 -20 0 30 -20 0 70 -20 24 70 -20 24 30
+0 Right straight flank X=100 (+X normal)
+4 16 100 0 70 100 0 30 100 24 30 100 24 70
+0 Rear notch face Z=+50 (+Z normal) & inner arm walls
+4 16 0 0 50 80 0 50 80 24 50 0 24 50
+4 16 0 0 70 0 0 50 0 24 50 0 24 70
+4 16 80 0 50 80 0 70 80 24 70 80 24 50
+0 Rear cheek arm faces Z=+70 (+Z normal)
+4 16 -20 0 70 0 0 70 0 24 70 -20 24 70
+4 16 80 0 70 100 0 70 100 24 70 80 24 70
+0

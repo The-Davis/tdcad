@@ -1,0 +1,568 @@
+﻿# Imported from LDraw: Vampire_Tail_Right.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_47 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER vampire_tail_right
+
+# --- Sub-model / Layer: vampire_tail_right (6 joined blocks, 550 detail faces) ---
+BOX ld_black POS -1.4736 0.0375 -0.0264 SIZE 0.2681 0.075 0.2681 LAYER vampire_tail_right
+BOX ld_black POS -1.0986 0.0375 0.3486 SIZE 0.2681 0.075 0.2681 LAYER vampire_tail_right
+BOX ld_color_47 POS -1.6875 0.225 -0.5625 SIZE 0.375 0.15 0.375 LAYER vampire_tail_right
+BOX ld_yellow POS -0.9375 0.225 -0.1875 SIZE 0.375 0.15 1.125 LAYER vampire_tail_right
+BOX ld_black POS -1.3125 0.225 -0.375 SIZE 0.375 0.15 0.75 LAYER vampire_tail_right
+BOX ld_black POS -0.5625 0.225 0 SIZE 0.375 0.15 1.5 LAYER vampire_tail_right
+QUAD ld_black -1.125 0 -0.375   -1.125 -0.15 -0.375   -1.125 -0.15 0   -1.125 0 0 LAYER vampire_tail_right
+QUAD ld_black -0.375 0 -0.375   -0.375 -0.15 -0.375   -1.125 -0.15 -0.375   -1.125 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 -0.3   -0.45 -0.075 -0.3   -0.45 -0.075 -0.075   -1.05 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 -0.3   -1.05 -0.15 -0.3   -0.45 -0.15 -0.3   -0.45 -0.075 -0.3 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 -0.075   -1.05 -0.15 -0.075   -1.05 -0.15 -0.3   -1.05 -0.075 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.45 -0.075 -0.075   -0.45 -0.15 -0.075   -1.05 -0.15 -0.075   -1.05 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.45 -0.075 -0.3   -0.45 -0.15 -0.3   -0.45 -0.15 -0.075   -0.45 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.375 -0.15 -0.375   -0.45 -0.15 -0.3   -1.05 -0.15 -0.3   -1.125 -0.15 -0.375 LAYER vampire_tail_right
+QUAD ld_black -1.125 -0.15 -0.375   -1.05 -0.15 -0.3   -1.05 -0.15 -0.075   -1.125 -0.15 0 LAYER vampire_tail_right
+QUAD ld_black -1.125 -0.15 0   -1.05 -0.15 -0.075   -0.45 -0.15 -0.075   -0.375 -0.15 0 LAYER vampire_tail_right
+QUAD ld_black -0.375 -0.15 0   -0.45 -0.15 -0.075   -0.45 -0.15 -0.3   -0.375 -0.15 -0.375 LAYER vampire_tail_right
+QUAD ld_black -1.125 0 -0.375   -1.125 0 0   -0.375 0 0   -0.375 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 -0.075   -0.3088 -0.1443 0   -0.3375 -0.15 0   -0.3375 -0.15 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 -0.075   -0.2845 -0.128 0   -0.3088 -0.1443 0   -0.3088 -0.1443 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 -0.075   -0.2682 -0.1037 0   -0.2845 -0.128 0   -0.2845 -0.128 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 -0.075   -0.2625 -0.075 0   -0.2682 -0.1037 0   -0.2682 -0.1037 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 -0.075   -0.2682 -0.0463 0   -0.2625 -0.075 0   -0.2625 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 -0.075   -0.2845 -0.022 0   -0.2682 -0.0463 0   -0.2682 -0.0463 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 -0.075   -0.3088 -0.0057 0   -0.2845 -0.022 0   -0.2845 -0.022 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 -0.075   -0.3375 0 0   -0.3088 -0.0057 0   -0.3088 -0.0057 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1588 -0.1443 -0.15   -0.1875 -0.15 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1345 -0.128 -0.15   -0.1588 -0.1443 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1182 -0.1037 -0.15   -0.1345 -0.128 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1125 -0.075 -0.15   -0.1182 -0.1037 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1182 -0.0463 -0.15   -0.1125 -0.075 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1345 -0.022 -0.15   -0.1182 -0.0463 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1588 -0.0057 -0.15   -0.1345 -0.022 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.15   -0.1875 0 -0.15   -0.1588 -0.0057 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 -0.075   -0.1875 -0.15 -0.075   -0.1875 -0.15 -0.15   -0.1588 -0.1443 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 -0.075   -0.1588 -0.1443 -0.075   -0.1588 -0.1443 -0.15   -0.1345 -0.128 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 -0.075   -0.1345 -0.128 -0.075   -0.1345 -0.128 -0.15   -0.1182 -0.1037 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 -0.075   -0.1182 -0.1037 -0.075   -0.1182 -0.1037 -0.15   -0.1125 -0.075 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 -0.075   -0.1125 -0.075 -0.075   -0.1125 -0.075 -0.15   -0.1182 -0.0463 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 -0.075   -0.1182 -0.0463 -0.075   -0.1182 -0.0463 -0.15   -0.1345 -0.022 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 -0.075   -0.1345 -0.022 -0.075   -0.1345 -0.022 -0.15   -0.1588 -0.0057 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.075   -0.1588 -0.0057 -0.075   -0.1588 -0.0057 -0.15   -0.1875 0 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 -0.225   -0.3088 -0.1443 -0.15   -0.3375 -0.15 -0.15   -0.3375 -0.15 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 -0.225   -0.2845 -0.128 -0.15   -0.3088 -0.1443 -0.15   -0.3088 -0.1443 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 -0.225   -0.2682 -0.1037 -0.15   -0.2845 -0.128 -0.15   -0.2845 -0.128 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 -0.225   -0.2625 -0.075 -0.15   -0.2682 -0.1037 -0.15   -0.2682 -0.1037 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 -0.225   -0.2682 -0.0463 -0.15   -0.2625 -0.075 -0.15   -0.2625 -0.075 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 -0.225   -0.2845 -0.022 -0.15   -0.2682 -0.0463 -0.15   -0.2682 -0.0463 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 -0.225   -0.3088 -0.0057 -0.15   -0.2845 -0.022 -0.15   -0.2845 -0.022 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 -0.225   -0.3375 0 -0.15   -0.3088 -0.0057 -0.15   -0.3088 -0.0057 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1875 -0.15 -0.225   -0.1588 -0.1443 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1588 -0.1443 -0.225   -0.1345 -0.128 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1345 -0.128 -0.225   -0.1182 -0.1037 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1182 -0.1037 -0.225   -0.1125 -0.075 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1125 -0.075 -0.225   -0.1182 -0.0463 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1182 -0.0463 -0.225   -0.1345 -0.022 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1345 -0.022 -0.225   -0.1588 -0.0057 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.225   -0.1588 -0.0057 -0.225   -0.1875 0 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 -0.3   -0.1588 -0.1443 -0.225   -0.1875 -0.15 -0.225   -0.1875 -0.15 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 -0.3   -0.1345 -0.128 -0.225   -0.1588 -0.1443 -0.225   -0.1588 -0.1443 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 -0.3   -0.1182 -0.1037 -0.225   -0.1345 -0.128 -0.225   -0.1345 -0.128 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 -0.3   -0.1125 -0.075 -0.225   -0.1182 -0.1037 -0.225   -0.1182 -0.1037 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 -0.3   -0.1182 -0.0463 -0.225   -0.1125 -0.075 -0.225   -0.1125 -0.075 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 -0.3   -0.1345 -0.022 -0.225   -0.1182 -0.0463 -0.225   -0.1182 -0.0463 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 -0.3   -0.1588 -0.0057 -0.225   -0.1345 -0.022 -0.225   -0.1345 -0.022 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.3   -0.1875 0 -0.225   -0.1588 -0.0057 -0.225   -0.1588 -0.0057 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.3088 -0.1443 -0.375   -0.3375 -0.15 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.2845 -0.128 -0.375   -0.3088 -0.1443 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.2682 -0.1037 -0.375   -0.2845 -0.128 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.2625 -0.075 -0.375   -0.2682 -0.1037 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.2682 -0.0463 -0.375   -0.2625 -0.075 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.2845 -0.022 -0.375   -0.2682 -0.0463 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.3088 -0.0057 -0.375   -0.2845 -0.022 -0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 -0.375   -0.3375 0 -0.375   -0.3088 -0.0057 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 -0.3   -0.3375 -0.15 -0.3   -0.3375 -0.15 -0.375   -0.3088 -0.1443 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 -0.3   -0.3088 -0.1443 -0.3   -0.3088 -0.1443 -0.375   -0.2845 -0.128 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 -0.3   -0.2845 -0.128 -0.3   -0.2845 -0.128 -0.375   -0.2682 -0.1037 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 -0.3   -0.2682 -0.1037 -0.3   -0.2682 -0.1037 -0.375   -0.2625 -0.075 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 -0.3   -0.2625 -0.075 -0.3   -0.2625 -0.075 -0.375   -0.2682 -0.0463 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 -0.3   -0.2682 -0.0463 -0.3   -0.2682 -0.0463 -0.375   -0.2845 -0.022 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 -0.3   -0.2845 -0.022 -0.3   -0.2845 -0.022 -0.375   -0.3088 -0.0057 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 -0.3   -0.3088 -0.0057 -0.3   -0.3088 -0.0057 -0.375   -0.3375 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 -0.375   -0.3375 -0.15 -0.375   -0.375 -0.15 -0.375   -0.375 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 0   -0.3375 0 -0.375   -0.375 0 -0.375   -0.375 0 0 LAYER vampire_tail_right
+QUAD ld_black -0.3375 -0.15 -0.375   -0.3375 -0.15 0   -0.375 -0.15 0   -0.375 -0.15 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 -0.075   -0.3375 -0.15 -0.075   -0.3375 -0.15 -0.15   -0.1875 -0.15 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.15   -0.3375 0 -0.15   -0.3375 0 -0.075   -0.1875 0 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 -0.225   -0.3375 -0.15 -0.225   -0.3375 -0.15 -0.3   -0.1875 -0.15 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.3   -0.3375 0 -0.3   -0.3375 0 -0.225   -0.1875 0 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 -0.0813   -0.142 -0.0938 -0.0813   -0.1269 -0.1001 -0.075   -0.1219 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 -0.0813   -0.1527 -0.1098 -0.0813   -0.1411 -0.1214 -0.075   -0.1269 -0.1001 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 -0.0813   -0.1687 -0.1205 -0.0813   -0.1624 -0.1356 -0.075   -0.1411 -0.1214 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 -0.0813   -0.1875 -0.1242 -0.0813   -0.1875 -0.1406 -0.075   -0.1624 -0.1356 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 -0.0813   -0.2063 -0.1205 -0.0813   -0.2126 -0.1356 -0.075   -0.1875 -0.1406 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 -0.0813   -0.2223 -0.1098 -0.0813   -0.2339 -0.1214 -0.075   -0.2126 -0.1356 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 -0.0813   -0.233 -0.0938 -0.0813   -0.2481 -0.1001 -0.075   -0.2339 -0.1214 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 -0.0813   -0.2367 -0.075 -0.0813   -0.2531 -0.075 -0.075   -0.2481 -0.1001 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 -0.0813   -0.233 -0.0562 -0.0813   -0.2481 -0.0499 -0.075   -0.2531 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 -0.0813   -0.2223 -0.0402 -0.0813   -0.2339 -0.0286 -0.075   -0.2481 -0.0499 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 -0.0813   -0.2063 -0.0295 -0.0813   -0.2126 -0.0144 -0.075   -0.2339 -0.0286 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 -0.0813   -0.1875 -0.0258 -0.0813   -0.1875 -0.0094 -0.075   -0.2126 -0.0144 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 -0.0813   -0.1687 -0.0295 -0.0813   -0.1624 -0.0144 -0.075   -0.1875 -0.0094 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 -0.0813   -0.1527 -0.0402 -0.0813   -0.1411 -0.0286 -0.075   -0.1624 -0.0144 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 -0.0813   -0.142 -0.0562 -0.0813   -0.1269 -0.0499 -0.075   -0.1411 -0.0286 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 -0.0813   -0.1383 -0.075 -0.0813   -0.1219 -0.075 -0.075   -0.1269 -0.0499 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 -0.0813   -0.1629 -0.075 -0.0877   -0.1648 -0.0844 -0.0877   -0.142 -0.0938 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 -0.0813   -0.1648 -0.0844 -0.0877   -0.1701 -0.0924 -0.0877   -0.1527 -0.1098 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 -0.0813   -0.1701 -0.0924 -0.0877   -0.1781 -0.0977 -0.0877   -0.1687 -0.1205 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 -0.0813   -0.1781 -0.0977 -0.0877   -0.1875 -0.0996 -0.0877   -0.1875 -0.1242 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 -0.0813   -0.1875 -0.0996 -0.0877   -0.1969 -0.0977 -0.0877   -0.2063 -0.1205 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 -0.0813   -0.1969 -0.0977 -0.0877   -0.2049 -0.0924 -0.0877   -0.2223 -0.1098 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 -0.0813   -0.2049 -0.0924 -0.0877   -0.2102 -0.0844 -0.0877   -0.233 -0.0938 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 -0.0813   -0.2102 -0.0844 -0.0877   -0.2121 -0.075 -0.0877   -0.2367 -0.075 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 -0.0813   -0.2121 -0.075 -0.0877   -0.2102 -0.0656 -0.0877   -0.233 -0.0562 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 -0.0813   -0.2102 -0.0656 -0.0877   -0.2049 -0.0576 -0.0877   -0.2223 -0.0402 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 -0.0813   -0.2049 -0.0576 -0.0877   -0.1969 -0.0523 -0.0877   -0.2063 -0.0295 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 -0.0813   -0.1969 -0.0523 -0.0877   -0.1875 -0.0504 -0.0877   -0.1875 -0.0258 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 -0.0813   -0.1875 -0.0504 -0.0877   -0.1781 -0.0523 -0.0877   -0.1687 -0.0295 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 -0.0813   -0.1781 -0.0523 -0.0877   -0.1701 -0.0576 -0.0877   -0.1527 -0.0402 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 -0.0813   -0.1701 -0.0576 -0.0877   -0.1648 -0.0656 -0.0877   -0.142 -0.0562 -0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 -0.0813   -0.1648 -0.0656 -0.0877   -0.1629 -0.075 -0.0877   -0.1383 -0.075 -0.0813 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1648 -0.0844 -0.0877   -0.1629 -0.075 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1701 -0.0924 -0.0877   -0.1648 -0.0844 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1781 -0.0977 -0.0877   -0.1701 -0.0924 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1875 -0.0996 -0.0877   -0.1781 -0.0977 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1969 -0.0977 -0.0877   -0.1875 -0.0996 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.2049 -0.0924 -0.0877   -0.1969 -0.0977 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.2102 -0.0844 -0.0877   -0.2049 -0.0924 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.2121 -0.075 -0.0877   -0.2102 -0.0844 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.2102 -0.0656 -0.0877   -0.2121 -0.075 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.2049 -0.0576 -0.0877   -0.2102 -0.0656 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1969 -0.0523 -0.0877   -0.2049 -0.0576 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1875 -0.0504 -0.0877   -0.1969 -0.0523 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1781 -0.0523 -0.0877   -0.1875 -0.0504 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1701 -0.0576 -0.0877   -0.1781 -0.0523 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1648 -0.0656 -0.0877   -0.1701 -0.0576 -0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.0891   -0.1629 -0.075 -0.0877   -0.1648 -0.0656 -0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 -0.075   -0.1269 -0.0499 -0.075   -0.1219 -0.075 -0.075   -0.1125 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 -0.075   -0.1411 -0.0286 -0.075   -0.1269 -0.0499 -0.075   -0.1182 -0.0463 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 -0.075   -0.1624 -0.0144 -0.075   -0.1411 -0.0286 -0.075   -0.1345 -0.022 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.075   -0.1875 -0.0094 -0.075   -0.1624 -0.0144 -0.075   -0.1588 -0.0057 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.0057 -0.075   -0.2126 -0.0144 -0.075   -0.1875 -0.0094 -0.075   -0.1875 0 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.022 -0.075   -0.2339 -0.0286 -0.075   -0.2126 -0.0144 -0.075   -0.2162 -0.0057 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.0463 -0.075   -0.2481 -0.0499 -0.075   -0.2339 -0.0286 -0.075   -0.2405 -0.022 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 -0.075   -0.2531 -0.075 -0.075   -0.2481 -0.0499 -0.075   -0.2568 -0.0463 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.1037 -0.075   -0.2481 -0.1001 -0.075   -0.2531 -0.075 -0.075   -0.2625 -0.075 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.128 -0.075   -0.2339 -0.1214 -0.075   -0.2481 -0.1001 -0.075   -0.2568 -0.1037 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.1443 -0.075   -0.2126 -0.1356 -0.075   -0.2339 -0.1214 -0.075   -0.2405 -0.128 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 -0.075   -0.1875 -0.1406 -0.075   -0.2126 -0.1356 -0.075   -0.2162 -0.1443 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 -0.075   -0.1624 -0.1356 -0.075   -0.1875 -0.1406 -0.075   -0.1875 -0.15 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 -0.075   -0.1411 -0.1214 -0.075   -0.1624 -0.1356 -0.075   -0.1588 -0.1443 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 -0.075   -0.1269 -0.1001 -0.075   -0.1411 -0.1214 -0.075   -0.1345 -0.128 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 -0.075   -0.1219 -0.075 -0.075   -0.1269 -0.1001 -0.075   -0.1182 -0.1037 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.0057 -0.075   -0.1875 0 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.022 -0.075   -0.2162 -0.0057 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.0463 -0.075   -0.2405 -0.022 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.075   -0.2568 -0.0463 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.1037 -0.075   -0.2625 -0.075 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.128 -0.075   -0.2568 -0.1037 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.1443 -0.075   -0.2405 -0.128 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.15 -0.075   -0.2162 -0.1443 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 -0.075   -0.3375 -0.15 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 -0.075   -0.3088 -0.1443 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 -0.075   -0.2845 -0.128 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.075   -0.2682 -0.1037 -0.075   -0.2625 -0.15 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 -0.075   -0.2625 -0.075 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 -0.075   -0.2682 -0.0463 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 -0.075   -0.2845 -0.022 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 -0.075   -0.3088 -0.0057 -0.075   -0.2625 0 -0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 -0.2937   -0.1219 -0.075 -0.3   -0.1269 -0.1001 -0.3   -0.142 -0.0938 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 -0.2937   -0.1269 -0.1001 -0.3   -0.1411 -0.1214 -0.3   -0.1527 -0.1098 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 -0.2937   -0.1411 -0.1214 -0.3   -0.1624 -0.1356 -0.3   -0.1687 -0.1205 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 -0.2937   -0.1624 -0.1356 -0.3   -0.1875 -0.1406 -0.3   -0.1875 -0.1242 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 -0.2937   -0.1875 -0.1406 -0.3   -0.2126 -0.1356 -0.3   -0.2063 -0.1205 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 -0.2937   -0.2126 -0.1356 -0.3   -0.2339 -0.1214 -0.3   -0.2223 -0.1098 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 -0.2937   -0.2339 -0.1214 -0.3   -0.2481 -0.1001 -0.3   -0.233 -0.0938 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 -0.2937   -0.2481 -0.1001 -0.3   -0.2531 -0.075 -0.3   -0.2367 -0.075 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 -0.2937   -0.2531 -0.075 -0.3   -0.2481 -0.0499 -0.3   -0.233 -0.0562 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 -0.2937   -0.2481 -0.0499 -0.3   -0.2339 -0.0286 -0.3   -0.2223 -0.0402 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 -0.2937   -0.2339 -0.0286 -0.3   -0.2126 -0.0144 -0.3   -0.2063 -0.0295 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 -0.2937   -0.2126 -0.0144 -0.3   -0.1875 -0.0094 -0.3   -0.1875 -0.0258 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 -0.2937   -0.1875 -0.0094 -0.3   -0.1624 -0.0144 -0.3   -0.1687 -0.0295 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 -0.2937   -0.1624 -0.0144 -0.3   -0.1411 -0.0286 -0.3   -0.1527 -0.0402 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 -0.2937   -0.1411 -0.0286 -0.3   -0.1269 -0.0499 -0.3   -0.142 -0.0562 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 -0.2937   -0.1269 -0.0499 -0.3   -0.1219 -0.075 -0.3   -0.1383 -0.075 -0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 -0.2937   -0.142 -0.0938 -0.2937   -0.1648 -0.0844 -0.2873   -0.1629 -0.075 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 -0.2937   -0.1527 -0.1098 -0.2937   -0.1701 -0.0924 -0.2873   -0.1648 -0.0844 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 -0.2937   -0.1687 -0.1205 -0.2937   -0.1781 -0.0977 -0.2873   -0.1701 -0.0924 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 -0.2937   -0.1875 -0.1242 -0.2937   -0.1875 -0.0996 -0.2873   -0.1781 -0.0977 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 -0.2937   -0.2063 -0.1205 -0.2937   -0.1969 -0.0977 -0.2873   -0.1875 -0.0996 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 -0.2937   -0.2223 -0.1098 -0.2937   -0.2049 -0.0924 -0.2873   -0.1969 -0.0977 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 -0.2937   -0.233 -0.0938 -0.2937   -0.2102 -0.0844 -0.2873   -0.2049 -0.0924 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 -0.2937   -0.2367 -0.075 -0.2937   -0.2121 -0.075 -0.2873   -0.2102 -0.0844 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 -0.2937   -0.233 -0.0562 -0.2937   -0.2102 -0.0656 -0.2873   -0.2121 -0.075 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 -0.2937   -0.2223 -0.0402 -0.2937   -0.2049 -0.0576 -0.2873   -0.2102 -0.0656 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 -0.2937   -0.2063 -0.0295 -0.2937   -0.1969 -0.0523 -0.2873   -0.2049 -0.0576 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 -0.2937   -0.1875 -0.0258 -0.2937   -0.1875 -0.0504 -0.2873   -0.1969 -0.0523 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 -0.2937   -0.1687 -0.0295 -0.2937   -0.1781 -0.0523 -0.2873   -0.1875 -0.0504 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 -0.2937   -0.1527 -0.0402 -0.2937   -0.1701 -0.0576 -0.2873   -0.1781 -0.0523 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 -0.2937   -0.142 -0.0562 -0.2937   -0.1648 -0.0656 -0.2873   -0.1701 -0.0576 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 -0.2937   -0.1383 -0.075 -0.2937   -0.1629 -0.075 -0.2873   -0.1648 -0.0656 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1629 -0.075 -0.2873   -0.1648 -0.0844 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1648 -0.0844 -0.2873   -0.1701 -0.0924 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1701 -0.0924 -0.2873   -0.1781 -0.0977 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1781 -0.0977 -0.2873   -0.1875 -0.0996 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1875 -0.0996 -0.2873   -0.1969 -0.0977 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1969 -0.0977 -0.2873   -0.2049 -0.0924 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.2049 -0.0924 -0.2873   -0.2102 -0.0844 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.2102 -0.0844 -0.2873   -0.2121 -0.075 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.2121 -0.075 -0.2873   -0.2102 -0.0656 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.2102 -0.0656 -0.2873   -0.2049 -0.0576 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.2049 -0.0576 -0.2873   -0.1969 -0.0523 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1969 -0.0523 -0.2873   -0.1875 -0.0504 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1875 -0.0504 -0.2873   -0.1781 -0.0523 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1781 -0.0523 -0.2873   -0.1701 -0.0576 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1701 -0.0576 -0.2873   -0.1648 -0.0656 -0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 -0.2859   -0.1648 -0.0656 -0.2873   -0.1629 -0.075 -0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 -0.3   -0.1125 -0.075 -0.3   -0.1219 -0.075 -0.3   -0.1269 -0.0499 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 -0.3   -0.1182 -0.0463 -0.3   -0.1269 -0.0499 -0.3   -0.1411 -0.0286 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 -0.3   -0.1345 -0.022 -0.3   -0.1411 -0.0286 -0.3   -0.1624 -0.0144 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 -0.3   -0.1588 -0.0057 -0.3   -0.1624 -0.0144 -0.3   -0.1875 -0.0094 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.0057 -0.3   -0.1875 0 -0.3   -0.1875 -0.0094 -0.3   -0.2126 -0.0144 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.022 -0.3   -0.2162 -0.0057 -0.3   -0.2126 -0.0144 -0.3   -0.2339 -0.0286 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.0463 -0.3   -0.2405 -0.022 -0.3   -0.2339 -0.0286 -0.3   -0.2481 -0.0499 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 -0.3   -0.2568 -0.0463 -0.3   -0.2481 -0.0499 -0.3   -0.2531 -0.075 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.1037 -0.3   -0.2625 -0.075 -0.3   -0.2531 -0.075 -0.3   -0.2481 -0.1001 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.128 -0.3   -0.2568 -0.1037 -0.3   -0.2481 -0.1001 -0.3   -0.2339 -0.1214 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.1443 -0.3   -0.2405 -0.128 -0.3   -0.2339 -0.1214 -0.3   -0.2126 -0.1356 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 -0.3   -0.2162 -0.1443 -0.3   -0.2126 -0.1356 -0.3   -0.1875 -0.1406 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 -0.3   -0.1875 -0.15 -0.3   -0.1875 -0.1406 -0.3   -0.1624 -0.1356 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 -0.3   -0.1588 -0.1443 -0.3   -0.1624 -0.1356 -0.3   -0.1411 -0.1214 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 -0.3   -0.1345 -0.128 -0.3   -0.1411 -0.1214 -0.3   -0.1269 -0.1001 -0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 -0.3   -0.1182 -0.1037 -0.3   -0.1269 -0.1001 -0.3   -0.1219 -0.075 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.0057 -0.3   -0.2625 0 -0.3   -0.1875 0 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.022 -0.3   -0.2625 0 -0.3   -0.2162 -0.0057 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.0463 -0.3   -0.2625 0 -0.3   -0.2405 -0.022 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.3   -0.2625 0 -0.3   -0.2568 -0.0463 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.1037 -0.3   -0.2625 -0.15 -0.3   -0.2625 -0.075 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.128 -0.3   -0.2625 -0.15 -0.3   -0.2568 -0.1037 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.1443 -0.3   -0.2625 -0.15 -0.3   -0.2405 -0.128 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.15 -0.3   -0.2625 -0.15 -0.3   -0.2162 -0.1443 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 -0.3   -0.2625 -0.15 -0.3   -0.3375 -0.15 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 -0.3   -0.2625 -0.15 -0.3   -0.3088 -0.1443 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 -0.3   -0.2625 -0.15 -0.3   -0.2845 -0.128 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.3   -0.2625 -0.15 -0.3   -0.2682 -0.1037 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 -0.3   -0.2625 0 -0.3   -0.2625 -0.075 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 -0.3   -0.2625 0 -0.3   -0.2682 -0.0463 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 -0.3   -0.2625 0 -0.3   -0.2845 -0.022 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 -0.3   -0.2625 0 -0.3   -0.3088 -0.0057 -0.3 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 -0.225   -0.3375 -0.15 -0.225   -0.2625 -0.15 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 -0.225   -0.3088 -0.1443 -0.225   -0.2625 -0.15 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 -0.225   -0.2845 -0.128 -0.225   -0.2625 -0.15 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.225   -0.2682 -0.1037 -0.225   -0.2625 -0.15 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 -0.225   -0.2625 -0.075 -0.225   -0.2625 0 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 -0.225   -0.2682 -0.0463 -0.225   -0.2625 0 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 -0.225   -0.2845 -0.022 -0.225   -0.2625 0 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 -0.225   -0.3088 -0.0057 -0.225   -0.2625 0 -0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2625 0 -0.225   -0.2625 -0.15 -0.225   -0.1875 -0.15 -0.225   -0.1875 0 -0.225 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 -0.15   -0.2625 -0.15 -0.15   -0.3375 -0.15 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 -0.15   -0.2625 -0.15 -0.15   -0.3088 -0.1443 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 -0.15   -0.2625 -0.15 -0.15   -0.2845 -0.128 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 -0.15   -0.2625 -0.15 -0.15   -0.2682 -0.1037 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 -0.15   -0.2625 0 -0.15   -0.2625 -0.075 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 -0.15   -0.2625 0 -0.15   -0.2682 -0.0463 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 -0.15   -0.2625 0 -0.15   -0.2845 -0.022 -0.15 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 -0.15   -0.2625 0 -0.15   -0.3088 -0.0057 -0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.15 -0.15   -0.2625 0 -0.15   -0.1875 0 -0.15   -0.1875 -0.15 -0.15 LAYER vampire_tail_right
+QUAD ld_black -1.125 0 0   -1.125 -0.15 0   -1.125 -0.15 0.375   -1.125 0 0.375 LAYER vampire_tail_right
+QUAD ld_black -1.125 0 0.375   -1.125 -0.15 0.375   -0.375 -0.15 0.375   -0.375 0 0.375 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 0.075   -0.45 -0.075 0.075   -0.45 -0.075 0.3   -1.05 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 0.075   -1.05 -0.15 0.075   -0.45 -0.15 0.075   -0.45 -0.075 0.075 LAYER vampire_tail_right
+QUAD ld_black -1.05 -0.075 0.3   -1.05 -0.15 0.3   -1.05 -0.15 0.075   -1.05 -0.075 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.45 -0.075 0.3   -0.45 -0.15 0.3   -1.05 -0.15 0.3   -1.05 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.45 -0.075 0.075   -0.45 -0.15 0.075   -0.45 -0.15 0.3   -0.45 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.375 -0.15 0   -0.45 -0.15 0.075   -1.05 -0.15 0.075   -1.125 -0.15 0 LAYER vampire_tail_right
+QUAD ld_black -1.125 -0.15 0   -1.05 -0.15 0.075   -1.05 -0.15 0.3   -1.125 -0.15 0.375 LAYER vampire_tail_right
+QUAD ld_black -1.125 -0.15 0.375   -1.05 -0.15 0.3   -0.45 -0.15 0.3   -0.375 -0.15 0.375 LAYER vampire_tail_right
+QUAD ld_black -0.375 -0.15 0.375   -0.45 -0.15 0.3   -0.45 -0.15 0.075   -0.375 -0.15 0 LAYER vampire_tail_right
+QUAD ld_black -1.125 0 0   -1.125 0 0.375   -0.375 0 0.375   -0.375 0 0 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.3375 -0.15 0.375   -0.3088 -0.1443 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.3088 -0.1443 0.375   -0.2845 -0.128 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.2845 -0.128 0.375   -0.2682 -0.1037 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.2682 -0.1037 0.375   -0.2625 -0.075 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.2625 -0.075 0.375   -0.2682 -0.0463 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.2682 -0.0463 0.375   -0.2845 -0.022 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.2845 -0.022 0.375   -0.3088 -0.0057 0.375 LAYER vampire_tail_right
+TRI ld_black -0.3375 -0.075 0.375   -0.3088 -0.0057 0.375   -0.3375 0 0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 0.3   -0.3088 -0.1443 0.375   -0.3375 -0.15 0.375   -0.3375 -0.15 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 0.3   -0.2845 -0.128 0.375   -0.3088 -0.1443 0.375   -0.3088 -0.1443 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 0.3   -0.2682 -0.1037 0.375   -0.2845 -0.128 0.375   -0.2845 -0.128 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 0.3   -0.2625 -0.075 0.375   -0.2682 -0.1037 0.375   -0.2682 -0.1037 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 0.3   -0.2682 -0.0463 0.375   -0.2625 -0.075 0.375   -0.2625 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 0.3   -0.2845 -0.022 0.375   -0.2682 -0.0463 0.375   -0.2682 -0.0463 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 0.3   -0.3088 -0.0057 0.375   -0.2845 -0.022 0.375   -0.2845 -0.022 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 0.3   -0.3375 0 0.375   -0.3088 -0.0057 0.375   -0.3088 -0.0057 0.3 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1588 -0.1443 0.225   -0.1875 -0.15 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1345 -0.128 0.225   -0.1588 -0.1443 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1182 -0.1037 0.225   -0.1345 -0.128 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1125 -0.075 0.225   -0.1182 -0.1037 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1182 -0.0463 0.225   -0.1125 -0.075 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1345 -0.022 0.225   -0.1182 -0.0463 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1588 -0.0057 0.225   -0.1345 -0.022 0.225 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.225   -0.1875 0 0.225   -0.1588 -0.0057 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 0.3   -0.1875 -0.15 0.3   -0.1875 -0.15 0.225   -0.1588 -0.1443 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 0.3   -0.1588 -0.1443 0.3   -0.1588 -0.1443 0.225   -0.1345 -0.128 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 0.3   -0.1345 -0.128 0.3   -0.1345 -0.128 0.225   -0.1182 -0.1037 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 0.3   -0.1182 -0.1037 0.3   -0.1182 -0.1037 0.225   -0.1125 -0.075 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 0.3   -0.1125 -0.075 0.3   -0.1125 -0.075 0.225   -0.1182 -0.0463 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 0.3   -0.1182 -0.0463 0.3   -0.1182 -0.0463 0.225   -0.1345 -0.022 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 0.3   -0.1345 -0.022 0.3   -0.1345 -0.022 0.225   -0.1588 -0.0057 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.3   -0.1588 -0.0057 0.3   -0.1588 -0.0057 0.225   -0.1875 0 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 0.15   -0.3088 -0.1443 0.225   -0.3375 -0.15 0.225   -0.3375 -0.15 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 0.15   -0.2845 -0.128 0.225   -0.3088 -0.1443 0.225   -0.3088 -0.1443 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 0.15   -0.2682 -0.1037 0.225   -0.2845 -0.128 0.225   -0.2845 -0.128 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 0.15   -0.2625 -0.075 0.225   -0.2682 -0.1037 0.225   -0.2682 -0.1037 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 0.15   -0.2682 -0.0463 0.225   -0.2625 -0.075 0.225   -0.2625 -0.075 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 0.15   -0.2845 -0.022 0.225   -0.2682 -0.0463 0.225   -0.2682 -0.0463 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 0.15   -0.3088 -0.0057 0.225   -0.2845 -0.022 0.225   -0.2845 -0.022 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 0.15   -0.3375 0 0.225   -0.3088 -0.0057 0.225   -0.3088 -0.0057 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1875 -0.15 0.15   -0.1588 -0.1443 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1588 -0.1443 0.15   -0.1345 -0.128 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1345 -0.128 0.15   -0.1182 -0.1037 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1182 -0.1037 0.15   -0.1125 -0.075 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1125 -0.075 0.15   -0.1182 -0.0463 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1182 -0.0463 0.15   -0.1345 -0.022 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1345 -0.022 0.15   -0.1588 -0.0057 0.15 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.15   -0.1588 -0.0057 0.15   -0.1875 0 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 0.075   -0.1588 -0.1443 0.15   -0.1875 -0.15 0.15   -0.1875 -0.15 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 0.075   -0.1345 -0.128 0.15   -0.1588 -0.1443 0.15   -0.1588 -0.1443 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 0.075   -0.1182 -0.1037 0.15   -0.1345 -0.128 0.15   -0.1345 -0.128 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 0.075   -0.1125 -0.075 0.15   -0.1182 -0.1037 0.15   -0.1182 -0.1037 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 0.075   -0.1182 -0.0463 0.15   -0.1125 -0.075 0.15   -0.1125 -0.075 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 0.075   -0.1345 -0.022 0.15   -0.1182 -0.0463 0.15   -0.1182 -0.0463 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 0.075   -0.1588 -0.0057 0.15   -0.1345 -0.022 0.15   -0.1345 -0.022 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.075   -0.1875 0 0.15   -0.1588 -0.0057 0.15   -0.1588 -0.0057 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.1443 0.075   -0.3375 -0.15 0.075   -0.3375 -0.15 0   -0.3088 -0.1443 0 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.128 0.075   -0.3088 -0.1443 0.075   -0.3088 -0.1443 0   -0.2845 -0.128 0 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.1037 0.075   -0.2845 -0.128 0.075   -0.2845 -0.128 0   -0.2682 -0.1037 0 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 0.075   -0.2682 -0.1037 0.075   -0.2682 -0.1037 0   -0.2625 -0.075 0 LAYER vampire_tail_right
+QUAD ld_black -0.2682 -0.0463 0.075   -0.2625 -0.075 0.075   -0.2625 -0.075 0   -0.2682 -0.0463 0 LAYER vampire_tail_right
+QUAD ld_black -0.2845 -0.022 0.075   -0.2682 -0.0463 0.075   -0.2682 -0.0463 0   -0.2845 -0.022 0 LAYER vampire_tail_right
+QUAD ld_black -0.3088 -0.0057 0.075   -0.2845 -0.022 0.075   -0.2845 -0.022 0   -0.3088 -0.0057 0 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 0.075   -0.3088 -0.0057 0.075   -0.3088 -0.0057 0   -0.3375 0 0 LAYER vampire_tail_right
+QUAD ld_black -0.3375 0 0.375   -0.3375 0 0   -0.375 0 0   -0.375 0 0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3375 -0.15 0.375   -0.3375 0 0.375   -0.375 0 0.375   -0.375 -0.15 0.375 LAYER vampire_tail_right
+QUAD ld_black -0.3375 -0.15 0   -0.3375 -0.15 0.375   -0.375 -0.15 0.375   -0.375 -0.15 0 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 0.3   -0.3375 -0.15 0.3   -0.3375 -0.15 0.225   -0.1875 -0.15 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.225   -0.3375 0 0.225   -0.3375 0 0.3   -0.1875 0 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 0.15   -0.3375 -0.15 0.15   -0.3375 -0.15 0.075   -0.1875 -0.15 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.075   -0.3375 0 0.075   -0.3375 0 0.15   -0.1875 0 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 0.2937   -0.142 -0.0938 0.2937   -0.1269 -0.1001 0.3   -0.1219 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 0.2937   -0.1527 -0.1098 0.2937   -0.1411 -0.1214 0.3   -0.1269 -0.1001 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 0.2937   -0.1687 -0.1205 0.2937   -0.1624 -0.1356 0.3   -0.1411 -0.1214 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 0.2937   -0.1875 -0.1242 0.2937   -0.1875 -0.1406 0.3   -0.1624 -0.1356 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 0.2937   -0.2063 -0.1205 0.2937   -0.2126 -0.1356 0.3   -0.1875 -0.1406 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 0.2937   -0.2223 -0.1098 0.2937   -0.2339 -0.1214 0.3   -0.2126 -0.1356 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 0.2937   -0.233 -0.0938 0.2937   -0.2481 -0.1001 0.3   -0.2339 -0.1214 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 0.2937   -0.2367 -0.075 0.2937   -0.2531 -0.075 0.3   -0.2481 -0.1001 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 0.2937   -0.233 -0.0562 0.2937   -0.2481 -0.0499 0.3   -0.2531 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 0.2937   -0.2223 -0.0402 0.2937   -0.2339 -0.0286 0.3   -0.2481 -0.0499 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 0.2937   -0.2063 -0.0295 0.2937   -0.2126 -0.0144 0.3   -0.2339 -0.0286 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 0.2937   -0.1875 -0.0258 0.2937   -0.1875 -0.0094 0.3   -0.2126 -0.0144 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 0.2937   -0.1687 -0.0295 0.2937   -0.1624 -0.0144 0.3   -0.1875 -0.0094 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 0.2937   -0.1527 -0.0402 0.2937   -0.1411 -0.0286 0.3   -0.1624 -0.0144 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 0.2937   -0.142 -0.0562 0.2937   -0.1269 -0.0499 0.3   -0.1411 -0.0286 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 0.2937   -0.1383 -0.075 0.2937   -0.1219 -0.075 0.3   -0.1269 -0.0499 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 0.2937   -0.1629 -0.075 0.2873   -0.1648 -0.0844 0.2873   -0.142 -0.0938 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 0.2937   -0.1648 -0.0844 0.2873   -0.1701 -0.0924 0.2873   -0.1527 -0.1098 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 0.2937   -0.1701 -0.0924 0.2873   -0.1781 -0.0977 0.2873   -0.1687 -0.1205 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 0.2937   -0.1781 -0.0977 0.2873   -0.1875 -0.0996 0.2873   -0.1875 -0.1242 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 0.2937   -0.1875 -0.0996 0.2873   -0.1969 -0.0977 0.2873   -0.2063 -0.1205 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 0.2937   -0.1969 -0.0977 0.2873   -0.2049 -0.0924 0.2873   -0.2223 -0.1098 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 0.2937   -0.2049 -0.0924 0.2873   -0.2102 -0.0844 0.2873   -0.233 -0.0938 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 0.2937   -0.2102 -0.0844 0.2873   -0.2121 -0.075 0.2873   -0.2367 -0.075 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 0.2937   -0.2121 -0.075 0.2873   -0.2102 -0.0656 0.2873   -0.233 -0.0562 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 0.2937   -0.2102 -0.0656 0.2873   -0.2049 -0.0576 0.2873   -0.2223 -0.0402 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 0.2937   -0.2049 -0.0576 0.2873   -0.1969 -0.0523 0.2873   -0.2063 -0.0295 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 0.2937   -0.1969 -0.0523 0.2873   -0.1875 -0.0504 0.2873   -0.1875 -0.0258 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 0.2937   -0.1875 -0.0504 0.2873   -0.1781 -0.0523 0.2873   -0.1687 -0.0295 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 0.2937   -0.1781 -0.0523 0.2873   -0.1701 -0.0576 0.2873   -0.1527 -0.0402 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 0.2937   -0.1701 -0.0576 0.2873   -0.1648 -0.0656 0.2873   -0.142 -0.0562 0.2937 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 0.2937   -0.1648 -0.0656 0.2873   -0.1629 -0.075 0.2873   -0.1383 -0.075 0.2937 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1648 -0.0844 0.2873   -0.1629 -0.075 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1701 -0.0924 0.2873   -0.1648 -0.0844 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1781 -0.0977 0.2873   -0.1701 -0.0924 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1875 -0.0996 0.2873   -0.1781 -0.0977 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1969 -0.0977 0.2873   -0.1875 -0.0996 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.2049 -0.0924 0.2873   -0.1969 -0.0977 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.2102 -0.0844 0.2873   -0.2049 -0.0924 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.2121 -0.075 0.2873   -0.2102 -0.0844 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.2102 -0.0656 0.2873   -0.2121 -0.075 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.2049 -0.0576 0.2873   -0.2102 -0.0656 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1969 -0.0523 0.2873   -0.2049 -0.0576 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1875 -0.0504 0.2873   -0.1969 -0.0523 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1781 -0.0523 0.2873   -0.1875 -0.0504 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1701 -0.0576 0.2873   -0.1781 -0.0523 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1648 -0.0656 0.2873   -0.1701 -0.0576 0.2873 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.2859   -0.1629 -0.075 0.2873   -0.1648 -0.0656 0.2873 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 0.3   -0.1269 -0.0499 0.3   -0.1219 -0.075 0.3   -0.1125 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 0.3   -0.1411 -0.0286 0.3   -0.1269 -0.0499 0.3   -0.1182 -0.0463 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 0.3   -0.1624 -0.0144 0.3   -0.1411 -0.0286 0.3   -0.1345 -0.022 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.3   -0.1875 -0.0094 0.3   -0.1624 -0.0144 0.3   -0.1588 -0.0057 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.0057 0.3   -0.2126 -0.0144 0.3   -0.1875 -0.0094 0.3   -0.1875 0 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.022 0.3   -0.2339 -0.0286 0.3   -0.2126 -0.0144 0.3   -0.2162 -0.0057 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.0463 0.3   -0.2481 -0.0499 0.3   -0.2339 -0.0286 0.3   -0.2405 -0.022 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 0.3   -0.2531 -0.075 0.3   -0.2481 -0.0499 0.3   -0.2568 -0.0463 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.1037 0.3   -0.2481 -0.1001 0.3   -0.2531 -0.075 0.3   -0.2625 -0.075 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.128 0.3   -0.2339 -0.1214 0.3   -0.2481 -0.1001 0.3   -0.2568 -0.1037 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.1443 0.3   -0.2126 -0.1356 0.3   -0.2339 -0.1214 0.3   -0.2405 -0.128 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 0.3   -0.1875 -0.1406 0.3   -0.2126 -0.1356 0.3   -0.2162 -0.1443 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 0.3   -0.1624 -0.1356 0.3   -0.1875 -0.1406 0.3   -0.1875 -0.15 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 0.3   -0.1411 -0.1214 0.3   -0.1624 -0.1356 0.3   -0.1588 -0.1443 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 0.3   -0.1269 -0.1001 0.3   -0.1411 -0.1214 0.3   -0.1345 -0.128 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 0.3   -0.1219 -0.075 0.3   -0.1269 -0.1001 0.3   -0.1182 -0.1037 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.0057 0.3   -0.1875 0 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.022 0.3   -0.2162 -0.0057 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.0463 0.3   -0.2405 -0.022 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.3   -0.2568 -0.0463 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.1037 0.3   -0.2625 -0.075 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.128 0.3   -0.2568 -0.1037 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.1443 0.3   -0.2405 -0.128 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.15 0.3   -0.2162 -0.1443 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 0.3   -0.3375 -0.15 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 0.3   -0.3088 -0.1443 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 0.3   -0.2845 -0.128 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.3   -0.2682 -0.1037 0.3   -0.2625 -0.15 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 0.3   -0.2625 -0.075 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 0.3   -0.2682 -0.0463 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 0.3   -0.2845 -0.022 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 0.3   -0.3088 -0.0057 0.3   -0.2625 0 0.3 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 0.0813   -0.1219 -0.075 0.075   -0.1269 -0.1001 0.075   -0.142 -0.0938 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 0.0813   -0.1269 -0.1001 0.075   -0.1411 -0.1214 0.075   -0.1527 -0.1098 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 0.0813   -0.1411 -0.1214 0.075   -0.1624 -0.1356 0.075   -0.1687 -0.1205 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 0.0813   -0.1624 -0.1356 0.075   -0.1875 -0.1406 0.075   -0.1875 -0.1242 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 0.0813   -0.1875 -0.1406 0.075   -0.2126 -0.1356 0.075   -0.2063 -0.1205 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 0.0813   -0.2126 -0.1356 0.075   -0.2339 -0.1214 0.075   -0.2223 -0.1098 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 0.0813   -0.2339 -0.1214 0.075   -0.2481 -0.1001 0.075   -0.233 -0.0938 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 0.0813   -0.2481 -0.1001 0.075   -0.2531 -0.075 0.075   -0.2367 -0.075 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 0.0813   -0.2531 -0.075 0.075   -0.2481 -0.0499 0.075   -0.233 -0.0562 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 0.0813   -0.2481 -0.0499 0.075   -0.2339 -0.0286 0.075   -0.2223 -0.0402 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 0.0813   -0.2339 -0.0286 0.075   -0.2126 -0.0144 0.075   -0.2063 -0.0295 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 0.0813   -0.2126 -0.0144 0.075   -0.1875 -0.0094 0.075   -0.1875 -0.0258 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 0.0813   -0.1875 -0.0094 0.075   -0.1624 -0.0144 0.075   -0.1687 -0.0295 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 0.0813   -0.1624 -0.0144 0.075   -0.1411 -0.0286 0.075   -0.1527 -0.0402 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 0.0813   -0.1411 -0.0286 0.075   -0.1269 -0.0499 0.075   -0.142 -0.0562 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 0.0813   -0.1269 -0.0499 0.075   -0.1219 -0.075 0.075   -0.1383 -0.075 0.0813 LAYER vampire_tail_right
+QUAD ld_black -0.1383 -0.075 0.0813   -0.142 -0.0938 0.0813   -0.1648 -0.0844 0.0877   -0.1629 -0.075 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0938 0.0813   -0.1527 -0.1098 0.0813   -0.1701 -0.0924 0.0877   -0.1648 -0.0844 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.1098 0.0813   -0.1687 -0.1205 0.0813   -0.1781 -0.0977 0.0877   -0.1701 -0.0924 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.1205 0.0813   -0.1875 -0.1242 0.0813   -0.1875 -0.0996 0.0877   -0.1781 -0.0977 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.1242 0.0813   -0.2063 -0.1205 0.0813   -0.1969 -0.0977 0.0877   -0.1875 -0.0996 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.1205 0.0813   -0.2223 -0.1098 0.0813   -0.2049 -0.0924 0.0877   -0.1969 -0.0977 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.1098 0.0813   -0.233 -0.0938 0.0813   -0.2102 -0.0844 0.0877   -0.2049 -0.0924 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0938 0.0813   -0.2367 -0.075 0.0813   -0.2121 -0.075 0.0877   -0.2102 -0.0844 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.2367 -0.075 0.0813   -0.233 -0.0562 0.0813   -0.2102 -0.0656 0.0877   -0.2121 -0.075 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.233 -0.0562 0.0813   -0.2223 -0.0402 0.0813   -0.2049 -0.0576 0.0877   -0.2102 -0.0656 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.2223 -0.0402 0.0813   -0.2063 -0.0295 0.0813   -0.1969 -0.0523 0.0877   -0.2049 -0.0576 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.2063 -0.0295 0.0813   -0.1875 -0.0258 0.0813   -0.1875 -0.0504 0.0877   -0.1969 -0.0523 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.0258 0.0813   -0.1687 -0.0295 0.0813   -0.1781 -0.0523 0.0877   -0.1875 -0.0504 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1687 -0.0295 0.0813   -0.1527 -0.0402 0.0813   -0.1701 -0.0576 0.0877   -0.1781 -0.0523 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1527 -0.0402 0.0813   -0.142 -0.0562 0.0813   -0.1648 -0.0656 0.0877   -0.1701 -0.0576 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.142 -0.0562 0.0813   -0.1383 -0.075 0.0813   -0.1629 -0.075 0.0877   -0.1648 -0.0656 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1629 -0.075 0.0877   -0.1648 -0.0844 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1648 -0.0844 0.0877   -0.1701 -0.0924 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1701 -0.0924 0.0877   -0.1781 -0.0977 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1781 -0.0977 0.0877   -0.1875 -0.0996 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1875 -0.0996 0.0877   -0.1969 -0.0977 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1969 -0.0977 0.0877   -0.2049 -0.0924 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.2049 -0.0924 0.0877   -0.2102 -0.0844 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.2102 -0.0844 0.0877   -0.2121 -0.075 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.2121 -0.075 0.0877   -0.2102 -0.0656 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.2102 -0.0656 0.0877   -0.2049 -0.0576 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.2049 -0.0576 0.0877   -0.1969 -0.0523 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1969 -0.0523 0.0877   -0.1875 -0.0504 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1875 -0.0504 0.0877   -0.1781 -0.0523 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1781 -0.0523 0.0877   -0.1701 -0.0576 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1701 -0.0576 0.0877   -0.1648 -0.0656 0.0877 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.075 0.0891   -0.1648 -0.0656 0.0877   -0.1629 -0.075 0.0877 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.0463 0.075   -0.1125 -0.075 0.075   -0.1219 -0.075 0.075   -0.1269 -0.0499 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.022 0.075   -0.1182 -0.0463 0.075   -0.1269 -0.0499 0.075   -0.1411 -0.0286 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.0057 0.075   -0.1345 -0.022 0.075   -0.1411 -0.0286 0.075   -0.1624 -0.0144 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 0 0.075   -0.1588 -0.0057 0.075   -0.1624 -0.0144 0.075   -0.1875 -0.0094 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.0057 0.075   -0.1875 0 0.075   -0.1875 -0.0094 0.075   -0.2126 -0.0144 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.022 0.075   -0.2162 -0.0057 0.075   -0.2126 -0.0144 0.075   -0.2339 -0.0286 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.0463 0.075   -0.2405 -0.022 0.075   -0.2339 -0.0286 0.075   -0.2481 -0.0499 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.075 0.075   -0.2568 -0.0463 0.075   -0.2481 -0.0499 0.075   -0.2531 -0.075 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2568 -0.1037 0.075   -0.2625 -0.075 0.075   -0.2531 -0.075 0.075   -0.2481 -0.1001 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2405 -0.128 0.075   -0.2568 -0.1037 0.075   -0.2481 -0.1001 0.075   -0.2339 -0.1214 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.2162 -0.1443 0.075   -0.2405 -0.128 0.075   -0.2339 -0.1214 0.075   -0.2126 -0.1356 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1875 -0.15 0.075   -0.2162 -0.1443 0.075   -0.2126 -0.1356 0.075   -0.1875 -0.1406 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1588 -0.1443 0.075   -0.1875 -0.15 0.075   -0.1875 -0.1406 0.075   -0.1624 -0.1356 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1345 -0.128 0.075   -0.1588 -0.1443 0.075   -0.1624 -0.1356 0.075   -0.1411 -0.1214 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1182 -0.1037 0.075   -0.1345 -0.128 0.075   -0.1411 -0.1214 0.075   -0.1269 -0.1001 0.075 LAYER vampire_tail_right
+QUAD ld_black -0.1125 -0.075 0.075   -0.1182 -0.1037 0.075   -0.1269 -0.1001 0.075   -0.1219 -0.075 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.0057 0.075   -0.2625 0 0.075   -0.1875 0 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.022 0.075   -0.2625 0 0.075   -0.2162 -0.0057 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.0463 0.075   -0.2625 0 0.075   -0.2405 -0.022 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.075   -0.2625 0 0.075   -0.2568 -0.0463 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2568 -0.1037 0.075   -0.2625 -0.15 0.075   -0.2625 -0.075 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2405 -0.128 0.075   -0.2625 -0.15 0.075   -0.2568 -0.1037 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2162 -0.1443 0.075   -0.2625 -0.15 0.075   -0.2405 -0.128 0.075 LAYER vampire_tail_right
+TRI ld_black -0.1875 -0.15 0.075   -0.2625 -0.15 0.075   -0.2162 -0.1443 0.075 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 0.075   -0.2625 -0.15 0.075   -0.3375 -0.15 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 0.075   -0.2625 -0.15 0.075   -0.3088 -0.1443 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 0.075   -0.2625 -0.15 0.075   -0.2845 -0.128 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.075   -0.2625 -0.15 0.075   -0.2682 -0.1037 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 0.075   -0.2625 0 0.075   -0.2625 -0.075 0.075 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 0.075   -0.2625 0 0.075   -0.2682 -0.0463 0.075 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 0.075   -0.2625 0 0.075   -0.2845 -0.022 0.075 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 0.075   -0.2625 0 0.075   -0.3088 -0.0057 0.075 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 0.15   -0.3375 -0.15 0.15   -0.2625 -0.15 0.15 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 0.15   -0.3088 -0.1443 0.15   -0.2625 -0.15 0.15 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 0.15   -0.2845 -0.128 0.15   -0.2625 -0.15 0.15 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.15   -0.2682 -0.1037 0.15   -0.2625 -0.15 0.15 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 0.15   -0.2625 -0.075 0.15   -0.2625 0 0.15 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 0.15   -0.2682 -0.0463 0.15   -0.2625 0 0.15 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 0.15   -0.2845 -0.022 0.15   -0.2625 0 0.15 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 0.15   -0.3088 -0.0057 0.15   -0.2625 0 0.15 LAYER vampire_tail_right
+QUAD ld_black -0.2625 0 0.15   -0.2625 -0.15 0.15   -0.1875 -0.15 0.15   -0.1875 0 0.15 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.1443 0.225   -0.2625 -0.15 0.225   -0.3375 -0.15 0.225 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.128 0.225   -0.2625 -0.15 0.225   -0.3088 -0.1443 0.225 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.1037 0.225   -0.2625 -0.15 0.225   -0.2845 -0.128 0.225 LAYER vampire_tail_right
+TRI ld_black -0.2625 -0.075 0.225   -0.2625 -0.15 0.225   -0.2682 -0.1037 0.225 LAYER vampire_tail_right
+TRI ld_black -0.2682 -0.0463 0.225   -0.2625 0 0.225   -0.2625 -0.075 0.225 LAYER vampire_tail_right
+TRI ld_black -0.2845 -0.022 0.225   -0.2625 0 0.225   -0.2682 -0.0463 0.225 LAYER vampire_tail_right
+TRI ld_black -0.3088 -0.0057 0.225   -0.2625 0 0.225   -0.2845 -0.022 0.225 LAYER vampire_tail_right
+TRI ld_black -0.3375 0 0.225   -0.2625 0 0.225   -0.3088 -0.0057 0.225 LAYER vampire_tail_right
+QUAD ld_black -0.2625 -0.15 0.225   -0.2625 0 0.225   -0.1875 0 0.225   -0.1875 -0.15 0.225 LAYER vampire_tail_right
+QUAD ld_black -1.875 0 -0.375   -1.8 0 -0.4059   -1.7139 0 -0.3201   -1.767 0 -0.267 LAYER vampire_tail_right
+QUAD ld_black -1.875 0 -0.75   -1.8 0 -0.675   -1.8 0 -0.4059   -1.875 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -0.375 0 -0.75   -0.45 0 -0.675   -1.8 0 -0.675   -1.875 0 -0.75 LAYER vampire_tail_right
+QUAD ld_black -0.375 0 0.75   -0.45 0 0.675   -0.45 0 -0.675   -0.375 0 -0.75 LAYER vampire_tail_right
+QUAD ld_black -0.75 0 0.75   -0.7191 0 0.675   -0.45 0 0.675   -0.375 0 0.75 LAYER vampire_tail_right
+QUAD ld_black -0.75 0 0.75   -0.858 0 0.642   -0.8049 0 0.5889   -0.7191 0 0.675 LAYER vampire_tail_right
+QUAD ld_black -1.7145 0 -0.3203   -1.8 0 -0.4058   -1.8 0.075 -0.4058   -1.7145 0.075 -0.3203 LAYER vampire_tail_right
+QUAD ld_black -1.7145 0 -0.3203   -1.7145 0.075 -0.3203   -1.7674 0.075 -0.2674   -1.7674 0 -0.2674 LAYER vampire_tail_right
+QUAD ld_black -1.8 0 -0.4058   -1.8 0 -0.675   -1.8 0.075 -0.675   -1.8 0.075 -0.4058 LAYER vampire_tail_right
+QUAD ld_black -0.45 0 -0.675   -0.45 0.075 -0.675   -1.8 0.075 -0.675   -1.8 0 -0.675 LAYER vampire_tail_right
+QUAD ld_black -0.45 0 -0.675   -0.45 0 0.675   -0.45 0.075 0.675   -0.45 0.075 -0.675 LAYER vampire_tail_right
+QUAD ld_black -0.7193 0 0.675   -0.7193 0.075 0.675   -0.45 0.075 0.675   -0.45 0 0.675 LAYER vampire_tail_right
+QUAD ld_black -0.8048 0 0.5895   -0.8048 0.075 0.5895   -0.7193 0.075 0.675   -0.7193 0 0.675 LAYER vampire_tail_right
+QUAD ld_black -0.8048 0 0.5895   -0.8576 0 0.6424   -0.8576 0.075 0.6424   -0.8048 0.075 0.5895 LAYER vampire_tail_right
+QUAD ld_black -0.75 0.15 0.75   -0.858 0.075 0.642   -0.858 0 0.642   -0.75 0 0.75 LAYER vampire_tail_right
+QUAD ld_black -0.75 0 0.75   -0.375 0 0.75   -0.375 0.15 0.75   -0.75 0.15 0.75 LAYER vampire_tail_right
+QUAD ld_black -0.375 0 -0.75   -1.875 0 -0.75   -1.875 0.15 -0.75   -0.375 0.15 -0.75 LAYER vampire_tail_right
+QUAD ld_black -0.375 0 -0.75   -0.375 0.15 -0.75   -0.375 0.15 0.75   -0.375 0 0.75 LAYER vampire_tail_right
+QUAD ld_black -1.875 0.15 -0.375   -1.875 0.15 -0.75   -1.875 0 -0.75   -1.875 0 -0.375 LAYER vampire_tail_right
+QUAD ld_black -1.767 0.075 -0.267   -1.875 0.15 -0.375   -1.875 0 -0.375   -1.767 0 -0.267 LAYER vampire_tail_right
+QUAD ld_black -1.5548 0.075 -0.1609   -1.6076 0.075 -0.108   -1.767 0.075 -0.2674   -1.7141 0.075 -0.3203 LAYER vampire_tail_right
+QUAD ld_black -1.1798 0.075 0.2141   -1.2326 0.075 0.267   -1.392 0.075 0.1076   -1.3391 0.075 0.0548 LAYER vampire_tail_right
+QUAD ld_black -0.8048 0.075 0.5891   -0.8576 0.075 0.642   -1.017 0.075 0.4826   -0.9641 0.075 0.4298 LAYER vampire_tail_right
+QUAD ld_black -0.75 0.15 0.75   -1.875 0.15 -0.375   -1.767 0.075 -0.2674   -0.8588 0.075 0.642 LAYER vampire_tail_right
+QUAD ld_black -0.45 0.075 0.675   -0.7191 0.075 0.675   -1.8 0.075 -0.4059   -1.8 0.075 -0.675 LAYER vampire_tail_right
+TRI ld_black -0.45 0.075 0.675   -1.8 0.075 -0.675   -0.45 0.075 -0.675 LAYER vampire_tail_right
+QUAD ld_black -0.375 0.15 0.75   -1.875 0.15 -0.75   -1.875 0.15 -0.375   -0.75 0.15 0.75 LAYER vampire_tail_right
+TRI ld_black -0.375 0.15 0.75   -0.375 0.15 -0.75   -1.875 0.15 -0.75 LAYER vampire_tail_right
+
