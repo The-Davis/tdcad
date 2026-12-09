@@ -123,8 +123,8 @@ switch (command)
 
     case "avenger-modernize":
     {
-        string input = GetArg("--in", Path.Combine("Models", "Avenger Class Battlecruiser", "Avenger.ldr"))!;
-        string output = GetArg("--out", Path.Combine("Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad"))!;
+        string input = GetArg("--in", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser", "Avenger.ldr"))!;
+        string output = GetArg("--out", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad"))!;
         var (src, rep) = AvengerModernizer.Modernize(input, libRoot, scale);
         string? dir = Path.GetDirectoryName(Path.GetFullPath(output));
         if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
@@ -140,7 +140,7 @@ switch (command)
 
     case "avenger-engine":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         var rep = AvengerEngineBuilder.BuildStandaloneEngine(modelDir);
         Console.WriteLine($"Built High-Res Industrial Avenger Engine -> {rep.EngineSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -150,7 +150,7 @@ switch (command)
 
     case "avenger-hull-bottom":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         var rep = AvengerHullBottomBuilder.BuildStandaloneHullBottom(modelDir);
         Console.WriteLine($"Built High-Res Industrial Avenger Lower Hull -> {rep.HullBottomSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -160,7 +160,7 @@ switch (command)
 
     case "avenger-hull-top":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         double dorsalOpen = double.TryParse(GetArg("--dorsal-door", "108"), NumberStyles.Float, CultureInfo.InvariantCulture, out double ddo) ? ddo : 108.0;
         double latOpen    = double.TryParse(GetArg("--lateral-door", "110"), NumberStyles.Float, CultureInfo.InvariantCulture, out double ldo) ? ldo : 110.0;
         double portYaw    = double.TryParse(GetArg("--port-yaw", "90"), NumberStyles.Float, CultureInfo.InvariantCulture, out double py) ? py : 90.0;
@@ -178,7 +178,7 @@ switch (command)
 
     case "avenger-missile":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         var rep = AvengerMissileBuilder.BuildStandaloneMissile(modelDir);
         Console.WriteLine($"Built Standalone Launchable Avenger Cruise Missile -> {rep.MissileSubmodelPath}");
         Console.WriteLine($"  Elements: {rep.TotalElements:N0} | Length: {rep.LengthMeters:0.00}m | Max Radius: {rep.MaxRadiusMeters:0.00}m");
@@ -187,7 +187,7 @@ switch (command)
 
     case "avenger-bridge":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         var rep = AvengerBridgeBuilder.BuildStandaloneBridge(modelDir);
         Console.WriteLine($"Built Hero Flagship Avenger Command Bridge -> {rep.BridgeSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -197,7 +197,7 @@ switch (command)
 
     case "avenger-hellgun":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Avenger Class Battlecruiser"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Avenger Class Battlecruiser"))!;
         var rep = AvengerHellgunBuilder.BuildStandaloneHellgun(modelDir);
         Console.WriteLine($"Built Articulated Dual-Railgun Avenger Hellgun -> {rep.ShowcaseSubmodelPath}");
         Console.WriteLine($"  Rig Sub-Models: Base + Turret (yaw) + Barrels (pitch+yaw)");
@@ -208,7 +208,7 @@ switch (command)
 
     case "kirov-head":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Kirov Class Destroyer"))!;
         var rep = KirovHeadBuilder.BuildStandaloneHead(modelDir);
         Console.WriteLine($"Built High-Res Articulated Kirov Hammerhead Bow -> {rep.HeadSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -218,7 +218,7 @@ switch (command)
 
     case "kirov-spine":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Kirov Class Destroyer"))!;
         var rep = KirovSpineBuilder.BuildStandaloneSpines(modelDir);
         Console.WriteLine($"Built High-Res Articulated Kirov Armored Midship Spine ->");
         Console.WriteLine($"  Port Half:      {rep.Spine1SubmodelPath} ({rep.Spine1Elements:N0} elements)");
@@ -230,7 +230,7 @@ switch (command)
 
     case "kirov-top-bottomdeck":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Kirov Class Destroyer"))!;
         var rep = KirovTopBottomDeckBuilder.BuildStandaloneDeck(modelDir);
         Console.WriteLine($"Built High-Res Articulated Kirov Dorsal/Ventral Citadel Deck -> {rep.DeckSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -240,7 +240,7 @@ switch (command)
 
     case "kirov-side-decks":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Kirov Class Destroyer"))!;
         var rep = KirovSideDeckBuilder.BuildStandaloneSideDecks(modelDir);
         Console.WriteLine($"Built High-Res Articulated Kirov 37-deg Broadside Wing Decks ->");
         Console.WriteLine($"  Left-Chine  (side-deckl): {rep.SideDeckLeftPath} ({rep.SideDeckLeftElements:N0} elements)");
@@ -252,7 +252,7 @@ switch (command)
 
     case "kirov-rear":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Kirov Class Destroyer"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Starships", "Kirov Class Destroyer"))!;
         var rep = KirovRearBuilder.BuildStandaloneRear(modelDir);
         Console.WriteLine($"Built Final Stage 5 Kirov Aft Reactor Core, Stern Drive & Mid-Aft CIC Superstructure ->");
         Console.WriteLine($"  Rear Skeleton: {rep.RearSkeletonSubmodelPath} ({rep.RearSkeletonElements:N0} elements)");
@@ -264,7 +264,7 @@ switch (command)
 
     case "piranha-hound":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaHoundBuilder.BuildStandaloneHound(modelDir);
         Console.WriteLine($"Built High-Res Aerospace F-16 Piranha Hound Missile -> {rep.MissileSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -274,7 +274,7 @@ switch (command)
 
     case "piranha-wings":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaWingBuilder.BuildStandaloneWingsAndGear(modelDir);
         Console.WriteLine($"Built Avenger-Faction Forward-Swept F-16 Piranha Wings & Wing-Mounted Landing Gear ->");
         Console.WriteLine($"  Left/Right Flight (Retracted): {Path.GetFileName(rep.LeftWingRetractedPath)} / {Path.GetFileName(rep.RightWingRetractedPath)} ({rep.LeftWingElements:N0} elements each)");
@@ -286,7 +286,7 @@ switch (command)
 
     case "piranha-body":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaBodyBuilder.BuildStandaloneBodyAndNoseGear(modelDir);
         Console.WriteLine($"Built Avenger-Faction Aerodynamic F-16 Piranha Fuselage & Retractable Nose Gear ->");
         Console.WriteLine($"  Flight Body (Closed Canopy/Gear): {Path.GetFileName(rep.BodyFlightPath)} ({rep.BodyFlightElements:N0} elements)");
@@ -298,7 +298,7 @@ switch (command)
 
     case "partisan-guns":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
         var rep = PartisanGunBuilder.BuildStandaloneGunPods(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan Quad-Autocannon Gun Pods ->");
         Console.WriteLine($"  Left/Right Pods:   {Path.GetFileName(rep.LeftGunPath)} & {Path.GetFileName(rep.RightGunPath)} ({rep.ElementsPerPod:N0} elements each; {rep.BarrelClusterElements} rotating barrel-cluster elements)");
@@ -309,7 +309,7 @@ switch (command)
 
     case "partisan-turret":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
         var rep = PartisanTurretBuilder.BuildStandaloneTurret(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan AA Turret & 2-Axis Radar -> {Path.GetFileName(rep.TurretPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Radar Pedestal: {rep.RadarPedestalElements}, Radar Dish: {rep.RadarDishElements})");
@@ -319,7 +319,7 @@ switch (command)
 
     case "partisan-chassis":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
         var rep = PartisanChassisBuilder.BuildStandaloneChassis(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan 6x6 Armored Chassis & Heavy Off-Road Tires -> {Path.GetFileName(rep.ChassisPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Articulated Wheel Submodel: {rep.WheelSubmodelElements}, Tire Radius: {rep.WheelRadiusMeters:0.000} m)");
@@ -329,7 +329,7 @@ switch (command)
 
     case "arrow4-missile":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4MissileBuilder.BuildStandaloneMissiles(modelDir);
         Console.WriteLine($"Built High-Res Arrow IV Heavy Artillery Homing Missiles ->");
         Console.WriteLine($"  Deployed / Stowed:  {Path.GetFileName(rep.DeployedMissilePath)} & {Path.GetFileName(rep.StowedMissilePath)}");
@@ -341,7 +341,7 @@ switch (command)
 
     case "arrow4-racks":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4RackBuilder.BuildStandaloneRacks(modelDir);
         Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Missile Launcher Racks ->");
         Console.WriteLine($"  Closed Upper/Lower: {Path.GetFileName(rep.UpperRackPath)} & {Path.GetFileName(rep.LowerRackPath)} ({rep.ElementsPerTube:N0} elements/tube)");
@@ -352,7 +352,7 @@ switch (command)
 
     case "arrow4-chassis":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4ChassisBuilder.BuildStandaloneChassis(modelDir);
         Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Heavy Tracked Chassis -> {Path.GetFileName(rep.ChassisPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.RoadwheelCount} roadwheels, {rep.SprocketCount} sprockets, {rep.TrackLinkCount} articulated track links, perimeter {rep.TrackLoopPerimeterMeters:0.00} m)");
@@ -439,27 +439,27 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
           dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--preserve-refs] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- folder --in <dir> [--out <dir>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--raw-materials]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-top [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- avenger-hellgun [--dir "Models\Avenger Class Battlecruiser"]
-          dotnet run --project src/Tdcad.LDrawCli -- kirov-head [--dir "Models\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- kirov-spine [--dir "Models\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Arrow IV Assault Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Arrow IV Assault Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Starships\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Starships\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-bottom [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-hull-top [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-missile [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-bridge [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- avenger-hellgun [--dir "Models\Starships\Avenger Class Battlecruiser"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-head [--dir "Models\Starships\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-spine [--dir "Models\Starships\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Starships\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Starships\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Starships\Kirov Class Destroyer"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Vehicles\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Vehicles\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Vehicles\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }

@@ -128,7 +128,7 @@ public class LDrawInteropTests
         }
         if (wsRoot is null) return;
 
-        string avengerPath = Path.Combine(wsRoot, "Models", "Avenger Class Battlecruiser", "Avenger.ldr");
+        string avengerPath = Path.Combine(wsRoot, "Models", "Starships", "Avenger Class Battlecruiser", "Avenger.ldr");
         string ldrawRoot = Path.Combine(wsRoot, "ldraw");
         if (!File.Exists(avengerPath) || !Directory.Exists(ldrawRoot)) return;
 
@@ -264,12 +264,12 @@ public class LDrawInteropTests
     {
         string? repoRoot = FindWorkspaceRoot();
         if (repoRoot is null) return;
-        string avengerModern = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
-        string bridgeSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerBridgeBuilder.BridgeSubmodelFileName);
-        string hellgunSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHellgunBuilder.BarrelsFileName);
-        string engineSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
-        string bottomSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullBottomBuilder.HullBottomSubmodelFileName);
-        string topSub = Path.Combine(repoRoot, "Models", "Avenger Class Battlecruiser", AvengerHullTopBuilder.HullTopSubmodelFileName);
+        string avengerModern = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", "Avenger_Modernized.tdcad");
+        string bridgeSub = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", AvengerBridgeBuilder.BridgeSubmodelFileName);
+        string hellgunSub = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", AvengerHellgunBuilder.BarrelsFileName);
+        string engineSub = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", AvengerEngineBuilder.EngineSubmodelFileName);
+        string bottomSub = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", AvengerHullBottomBuilder.HullBottomSubmodelFileName);
+        string topSub = Path.Combine(repoRoot, "Models", "Starships", "Avenger Class Battlecruiser", AvengerHullTopBuilder.HullTopSubmodelFileName);
         if (!File.Exists(avengerModern) || !File.Exists(bridgeSub) || !File.Exists(hellgunSub) || !File.Exists(engineSub) || !File.Exists(bottomSub) || !File.Exists(topSub)) return;
 
         var doc = TdcadParser.Parse(File.ReadAllText(avengerModern), avengerModern);
@@ -621,7 +621,7 @@ public class LDrawInteropTests
     {
         string? repoRoot = FindWorkspaceRoot();
         if (repoRoot is null) return;
-        string kirovDir = Path.Combine(repoRoot, "Models", "Kirov Class Destroyer");
+        string kirovDir = Path.Combine(repoRoot, "Models", "Starships", "Kirov Class Destroyer");
         string kirovRoot = Path.Combine(kirovDir, "Kirov.tdcad");
         if (!File.Exists(kirovRoot)) return;
 

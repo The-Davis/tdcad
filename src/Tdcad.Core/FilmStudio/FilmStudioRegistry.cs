@@ -107,12 +107,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Avenger Class Battlecruiser");
+            string candidate = Path.Combine(cur.FullName, "Models", "Starships", "Avenger Class Battlecruiser");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Avenger Class Battlecruiser");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Starships", "Avenger Class Battlecruiser");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 
@@ -122,12 +122,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "F-16 Piranha Superiority Fighter");
+            string candidate = Path.Combine(cur.FullName, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "F-16 Piranha Superiority Fighter");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 
@@ -137,12 +137,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Partisan AA Vehicle");
+            string candidate = Path.Combine(cur.FullName, "Models", "Vehicles", "Partisan AA Vehicle");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Partisan AA Vehicle");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Vehicles", "Partisan AA Vehicle");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 
@@ -152,12 +152,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Arrow IV Assault Vehicle");
+            string candidate = Path.Combine(cur.FullName, "Models", "Vehicles", "Arrow IV Assault Vehicle");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Arrow IV Assault Vehicle");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Vehicles", "Arrow IV Assault Vehicle");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }

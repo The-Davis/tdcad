@@ -40,7 +40,7 @@ public static class ScaleConversionRules
     /// <summary>Canonical real-world length of the Avenger Class Battlecruiser (meters).</summary>
     public const double AvengerCanonicalLengthMeters = 665.0;
 
-    /// <summary>Measured raw LDraw length of Models\Avenger Class Battlecruiser\Avenger.ldr (LDU).</summary>
+    /// <summary>Measured raw LDraw length of Models\Starships\Avenger Class Battlecruiser\Avenger.ldr (LDU).</summary>
     public const double AvengerRawLduLength = 1302.0;
 
     /// <summary>Current length of Avenger_Modernized.tdcad built at 0.10 CAD units/LDU.</summary>
