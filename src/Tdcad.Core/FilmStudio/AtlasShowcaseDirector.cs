@@ -14,7 +14,9 @@ public enum AtlasClipKind
     /// <summary>Hostile 6-missile salvo intercepted mid-air by the Atlas's tracking radar &amp; 5-barrel Anti-Missile System (AMS).</summary>
     AmsIntercept,
     /// <summary>Full AS7-D Alpha Strike: Twin Arm Emerald Medium Lasers, 120mm AC/20 Cannon, and 26-missile LRM-10 + SRM-6 barrage obliterating the range bunker.</summary>
-    AlphaStrike
+    AlphaStrike,
+    /// <summary>Complete 28-second IK showcase: 100-ton March past parked vehicles -> Dynamic Combat Pose -> Full Alpha Strike.</summary>
+    FullMarchAndAlphaStrike
 }
 
 /// <summary>
@@ -298,6 +300,12 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         "Atlas steps into a braced combat stance and unleashes its complete arsenal: twin emerald Medium Lasers, earth-shaking 120mm AC/20 shots, and a 26-missile LRM-10 + SRM-6 barrage obliterating the range bunker.",
         17.0);
 
+    public static readonly FilmScenarioInfo FullMarchAndAlphaStrikeMetadata = new(
+        "atlas_march_and_alpha_strike",
+        "Atlas [Full Showcase] — 100-Ton IK March, Dynamic Pose & Alpha Strike",
+        "Full 28s IK-grounded showcase: 100-ton AS7-D Atlas marches past the parked Partisan AA & Arrow IV vehicles with zero-slip footplants and ground-hit impact physics, pivots into a crouched dynamic combat pose, and unleashes its complete Alpha Strike on the target bunker.",
+        28.0);
+
     private sealed class SimParticle
     {
         public Vec3 Position, Velocity;
@@ -331,7 +339,7 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
     private sealed class SalvoRocket
     {
-        public Vec3 StartPos, TargetPos;
+        public Vec3 StartPos, P1, P2, TargetPos;
         public double LaunchTime, ImpactTime;
         public double ArcHeight, LateralSway;
         public bool Detonated;
@@ -362,9 +370,10 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         ClipKind = clipKind;
         Info = clipKind switch
         {
-            AtlasClipKind.CitadelMarch => CitadelMarchMetadata,
-            AtlasClipKind.AmsIntercept => AmsInterceptMetadata,
-            _                          => AlphaStrikeMetadata
+            AtlasClipKind.CitadelMarch            => CitadelMarchMetadata,
+            AtlasClipKind.AmsIntercept            => AmsInterceptMetadata,
+            AtlasClipKind.AlphaStrike             => AlphaStrikeMetadata,
+            _                                     => FullMarchAndAlphaStrikeMetadata
         };
 
         string atlasDir = string.IsNullOrWhiteSpace(config.ModelBaseDirectory)
@@ -384,9 +393,10 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
         switch (clipKind)
         {
-            case AtlasClipKind.CitadelMarch: SimulateCitadelMarch(); break;
-            case AtlasClipKind.AmsIntercept: SimulateAmsIntercept(); break;
-            default:                         SimulateAlphaStrike();  break;
+            case AtlasClipKind.CitadelMarch:            SimulateCitadelMarch(); break;
+            case AtlasClipKind.AmsIntercept:            SimulateAmsIntercept(); break;
+            case AtlasClipKind.AlphaStrike:             SimulateAlphaStrike();  break;
+            default:                                    SimulateFullMarchAndAlphaStrike(); break;
         }
     }
 
@@ -405,65 +415,45 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         var shockRings = new List<SimShockRing>(24);
         var footDecals = new List<VfxDecal>(16);
 
-        // 7 thunderous footsteps walking North from Z = -8.0 m -> Z = +19.2 m along X = +4.2 m!
-        // Right beside the 12-story Aegis Tower (X = -16) and parked Partisan (Z=10.5) & Arrow IV (Z=25.0)!
-        double stepPeriod = 1.56 * tScale;
-        double tWalkEnd   = 11.15 * tScale;
-        double startZ     = -8.0;
-        double stridePerStep = 3.85; // 7 steps * 3.85 m = 26.95 m -> halts at Z = +18.95 m!
+        // 7 thunderous IK-grounded footsteps walking North past parked Partisan & Arrow IV!
+        double centerX = 4.2;
+        double startZ  = -8.0;
+        var steps = BuildWalkFootstepPlan(
+            centerX, startZ, stepCount: 7, stridePerStep: 3.45,
+            firstStepStart: 0.08 * tScale, stepDuration: 1.54 * tScale,
+            liftHeightMeters: 1.30);
 
-        // Pre-register every exact footfall impact for seismic CameraShakeRig + Breviceps #557594 audio!
-        var stepImpactTimes = new List<(double Time, bool IsLeft, Vec3 FootApproxPos)>();
-        for (int s = 1; s <= 7; s++)
-        {
-            double tImpact = s * stepPeriod;
-            if (tImpact > tWalkEnd + 0.15) break;
-            bool isLeft = (s % 2) == 1;
-            double zAtStep = startZ + s * stridePerStep;
-            Vec3 footPos = new(4.2 + (isLeft ? 2.55 : -2.55), 0.0, zAtStep);
-            stepImpactTimes.Add((tImpact, isLeft, footPos));
-
-            CameraShake.AddFootstepImpact(tImpact, footPos, intensity: 1.15, seed: 100 + s * 17);
-            _audioEvents.Add(new FilmAudioEvent(
-                tImpact,
-                FilmAudioEventKind.AtlasFootstepHeavy,
-                Intensity: 1.18f,
-                Pan: isLeft ? -0.18f : 0.18f,
-                PitchScale: (float)(0.94 + (s % 3) * 0.03),
-                DurationSeconds: 1.75));
-        }
+        var controller = new AtlasGaitController(
+            new AtlasFootTarget(centerX + 2.55, startZ, 0.0,  2.0),
+            new AtlasFootTarget(centerX - 2.55, startZ, 0.0, -2.0),
+            steps);
+        var suspension = new AtlasSuspensionDynamics();
+        double tWalkEnd = 11.15 * tScale;
 
         // Hydraulic servo on final combat halt + hero torso twist!
         _audioEvents.Add(new FilmAudioEvent(11.65 * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.90f, 0.05f, 0.92f, 1.10));
         _audioEvents.Add(new FilmAudioEvent(13.10 * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.78f, -0.10f, 1.05f, 0.90));
 
-        int nextStepVfxIdx = 0;
+        bool prevLeftGrounded = true;
+        bool prevRightGrounded = true;
+        int footImpactSeed = 100;
 
         for (int f = 0; f < totalFrames; f++)
         {
             double t = f * dt;
-            double sT = t / tScale; // Normalized 0..16.0 s timeline
+            double sT = t / tScale;
 
-            // 1. Compute bipedal walk pose transitioning smoothly into ConceptArtHero stance after t = 11.15 s!
-            AtlasMechPose pose;
-            double atlasZ;
-            bool leftHandOpen = false;
+            double crouchBlend = SmoothStep(tWalkEnd - 0.35 * tScale, tWalkEnd + 1.85 * tScale, t);
+            bool leftHandOpen = sT >= 12.6 && sT <= 13.85;
 
-            if (t <= tWalkEnd)
-            {
-                double stepFloat = t / stepPeriod;
-                atlasZ = startZ + stepFloat * stridePerStep;
-                pose = EvaluateBipedalWalkPose(stepFloat);
-            }
-            else
-            {
-                atlasZ = startZ + (tWalkEnd / stepPeriod) * stridePerStep;
-                double blend = SmoothStep(tWalkEnd, tWalkEnd + 1.85 * tScale, t);
-                var endWalkPose = EvaluateBipedalWalkPose(tWalkEnd / stepPeriod);
-                pose = LerpPose(endWalkPose, AtlasMechPose.ConceptArtHero, blend);
-                // Showcase articulated 5-finger flex on the darker left battle-fist between 12.8..14.0 s!
-                leftHandOpen = sT >= 12.6 && sT <= 13.85;
-            }
+            var ik = StepAtlasIkWithGroundHits(
+                controller, suspension, AtlasMechPose.ConceptArtHero, crouchBlend,
+                t, dt, FilmAudioEventKind.AtlasFootstepHeavy,
+                ref prevLeftGrounded, ref prevRightGrounded, ref footImpactSeed,
+                particles, shockRings, footDecals, rng);
+
+            double pelvisX = ik.WorldState.Pelvis.M03;
+            double pelvisZ = ik.WorldState.Pelvis.M23;
 
             var frame = new FilmFrameState
             {
@@ -471,61 +461,46 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 FrameIndex = f,
                 Atmosphere = AtlasCitadelEnvironment.CreateHeroAtmosphere(t, dramaticCombatSky: false),
                 HudCaption = sT < 5.5
-                    ? "AS7-D ATLAS (100 TONS / 17.8 m) — AEGIS COMMAND PLAZA"
+                    ? "AS7-D ATLAS (100 TONS / 17.8 m) — IK GROUNDED MARCH"
                     : sT < 11.2
-                        ? "SCALE COMPARISON — 5 STORIES TALL PAST PARTISAN AA & ARROW IV"
+                        ? "SCALE COMPARISON — ZERO-SLIP FOOTPLANTS PAST PARTISAN AA & ARROW IV"
                         : "CONCEPT-ART COMBAT HALT — FULL KINEMATIC RIG"
             };
 
             EmitStaticPlazaAndParkedVehicles(frame, t, includeBunker: false, bunkerBlastTime: -1);
 
-            var (rig, _, _, _) = _atlas.EmitToFrame(
-                frame, pose,
+            _atlas.EmitToFrame(
+                frame, ik.Pose,
                 worldHeadingYawDeg: 0.0,
-                worldOrigin: new Vec3(4.2, 0.0, atlasZ),
+                worldOrigin: Vec3.Zero,
                 amsRadarYawDeg: 25.0 * System.Math.Sin(t * 1.4),
                 leftHandOpen: leftHandOpen,
                 eyeGlowBoost: sT > 11.5 ? 1.85f : 1.25f);
 
-            // Emit concrete footstep dust clouds, shock rings & decals on each footplant!
-            while (nextStepVfxIdx < stepImpactTimes.Count && t >= stepImpactTimes[nextStepVfxIdx].Time)
-            {
-                var st = stepImpactTimes[nextStepVfxIdx++];
-                Vec3 footWorld = st.IsLeft
-                    ? rig.LeftFoot.TransformPoint(new Vec3(1.125, -1.45, 0.25))
-                    : rig.RightFoot.TransformPoint(new Vec3(1.125, -1.45, 0.25));
-                footWorld = new Vec3(footWorld.X, 0.10, footWorld.Z);
-                SpawnFootstepImpactVfx(particles, shockRings, footDecals, footWorld, rng);
-            }
-
             StepVfx(particles, shockRings, null, dt, frame, footDecals);
 
-            // 2. Heroic Scale Camera Choreography + Seismic Footstep Camera Shake!
             FilmCameraState baseCam;
             if (sT < 5.2)
             {
-                // Shot 1: Ultra-low human eye-level camera beside the parked Partisan AA looking back at approaching Atlas!
                 double u = SmoothStep(0.0, 5.2, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(-2.6, 2.35, 19.5), new Vec3(-4.2, 2.85, 22.8), u);
-                Vec3 target = new(3.2, 10.6 + u * 1.2, atlasZ + 1.0);
+                Vec3 eye = Vec3.Lerp(new Vec3(-2.4, 2.0, 18.5), new Vec3(-4.0, 2.5, 22.0), u);
+                Vec3 target = new(pelvisX - 0.8, 9.2 + u * 1.4, pelvisZ + 1.0);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 46.0 - u * 4.0);
             }
             else if (sT < 10.8)
             {
-                // Shot 2: Dramatic wide scale sweep across parked Partisan & Arrow IV + 12-story glass Command Tower!
                 double u = SmoothStep(5.2, 10.8, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(22.5, 4.4, 30.5), new Vec3(19.5, 6.8, 39.5), u);
-                Vec3 target = new(-1.2, 10.5, atlasZ + 2.0);
+                Vec3 target = new(-1.2, 9.8, pelvisZ + 2.0);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 44.0);
             }
             else
             {
-                // Shot 3: Low heroic crane-up orbiting into the iconic Concept-Art Hero Stance!
                 double u = SmoothStep(10.8, 16.0, sT);
                 double ang = (-22.0 + u * 52.0) * System.Math.PI / 180.0;
                 double dist = 25.5 - u * 3.5;
-                Vec3 eye = new(4.2 + System.Math.Sin(ang) * dist, 3.2 + u * 6.8, atlasZ + System.Math.Cos(ang) * dist);
-                Vec3 target = new(3.6, 9.6 + u * 0.8, atlasZ + 0.5);
+                Vec3 eye = new(pelvisX + System.Math.Sin(ang) * dist, 3.0 + u * 6.4, pelvisZ + System.Math.Cos(ang) * dist);
+                Vec3 target = new(pelvisX - 0.5, 8.8 + u * 0.8, pelvisZ + 0.5);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 42.0 - u * 3.0);
             }
 
@@ -551,7 +526,24 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         var debris     = new List<SimDebris>(128);
         var footDecals = new List<VfxDecal>(8);
 
-        Vec3 atlasOrigin = new(4.2, 0.0, 18.0);
+        double centerX = 4.2;
+        double baseZ   = 17.8;
+
+        // Single defensive pivot step widening left stance foot onto exact ground!
+        var controller = new AtlasGaitController(
+            new AtlasFootTarget(centerX + 2.55, baseZ, 0.0, 4.0),
+            new AtlasFootTarget(centerX - 2.55, baseZ - 0.8, 0.0, -8.0),
+            [
+                new AtlasFootstepPlan(
+                    IsLeft: true,
+                    TargetX: centerX + 3.25,
+                    TargetZ: baseZ + 1.85,
+                    TargetYawDeg: 22.0,
+                    StepStartTime: 1.95 * tScale,
+                    StepDuration: 1.15 * tScale,
+                    LiftHeightMeters: 1.15)
+            ]);
+        var suspension = new AtlasSuspensionDynamics();
 
         // 6 hostile incoming missiles arching down from across the skyline toward the Atlas & Command Plaza!
         var missiles = new List<IncomingMissile>
@@ -564,11 +556,8 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             new() { StartPos = new Vec3( 22, 64, 140), TargetPos = new Vec3(4.2, 12.5, 18.0), LaunchTime = 4.30 * tScale, InterceptTime = 12.10 * tScale, ArcHeight = 10 }
         };
 
-        // Schedule Freesound audio + Camera Shake!
         _audioEvents.Add(new FilmAudioEvent(0.35 * tScale, FilmAudioEventKind.AtlasMissileWarning, 0.85f, 0.0f, 1.0f, 3.0 * tScale));
-        _audioEvents.Add(new FilmAudioEvent(2.70 * tScale, FilmAudioEventKind.AtlasFootstepQuick, 1.08f, -0.15f, 1.0f, 1.35));
         _audioEvents.Add(new FilmAudioEvent(3.05 * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.85f, -0.20f, 1.05f, 0.95));
-        CameraShake.AddFootstepImpact(2.70 * tScale, new Vec3(6.8, 0.0, 19.5), intensity: 0.95, seed: 210);
 
         for (int i = 0; i < missiles.Count; i++)
         {
@@ -579,27 +568,20 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             CameraShake.AddRotaryVibration(burstStart, burstDur, new Vec3(7.0, 8.8, 17.5), intensity: 0.85, seed: 300 + i * 11);
 
             _audioEvents.Add(new FilmAudioEvent(m.InterceptTime, FilmAudioEventKind.AtlasFlakIntercept, 1.15f + (i == 5 ? 0.25f : 0f), (i % 2 == 0) ? 0.22f : -0.22f, 0.96f + i * 0.03f, 1.85));
-            // Compute approximate intercept world pos for distance-attenuated explosion shake
             double uInt = (m.InterceptTime - m.LaunchTime) / (5.6 * tScale);
             Vec3 intPos = EvalArc(m.StartPos, m.TargetPos, System.Math.Clamp(uInt, 0.1, 0.92), m.ArcHeight);
             m.InterceptWorldPos = intPos;
             CameraShake.AddExplosionShockwave(m.InterceptTime, intPos, intensity: i == 5 ? 1.35 : 0.82, durationSeconds: 0.95, seed: 400 + i * 19);
         }
 
-        // Defensive braced AMS stance (left leg stepped forward-outward to give AMS pod wide sky arc!)
         var amsStance = AtlasMechPose.ConceptArtHero with
         {
             PelvisYawDeg = 18.0,
             TorsoYawDeg = -10.0,
-            LeftHipPitchDeg = -18.0,
-            LeftHipRollDeg = 16.0,
-            LeftHipYawDeg = 18.0,
-            LeftKneePitchDeg = 28.0,
             LeftShoulderPitchDeg = -16.0,
             LeftShoulderRollDeg = 22.0,
             LeftElbowPitchDeg = 32.0
         };
-        // Reflexive shield-arm raise when the 6th missile explodes close overhead!
         var braceShieldPose = amsStance with
         {
             TorsoPitchDeg = 9.0,
@@ -609,23 +591,31 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             RightShoulderRollDeg = -24.0
         };
 
+        bool prevLeftGrounded = true;
+        bool prevRightGrounded = true;
+        int footSeed = 210;
+
         for (int f = 0; f < totalFrames; f++)
         {
             double t = f * dt;
             double sT = t / tScale;
 
-            // Smooth stance pivot + final close-blast shield brace!
-            double pivotBlend = SmoothStep(2.0 * tScale, 3.1 * tScale, t);
-            AtlasMechPose pose = LerpPose(AtlasMechPose.NeutralStanding, amsStance, pivotBlend);
+            double pivotBlend = SmoothStep(2.0 * tScale, 3.2 * tScale, t);
+            AtlasMechPose armOverlay = amsStance;
             if (sT > 11.3 && sT < 13.8)
             {
                 double shieldU = sT < 12.15
                     ? SmoothStep(11.3, 12.15, sT)
                     : 1.0 - SmoothStep(12.4, 13.8, sT);
-                pose = LerpPose(pose, braceShieldPose, shieldU);
+                armOverlay = LerpPose(amsStance, braceShieldPose, shieldU);
             }
 
-            // Pick active missile currently being tracked & engaged by the AMS!
+            var ik = StepAtlasIkWithGroundHits(
+                controller, suspension, armOverlay, pivotBlend,
+                t, dt, FilmAudioEventKind.AtlasFootstepQuick,
+                ref prevLeftGrounded, ref prevRightGrounded, ref footSeed,
+                particles, shockRings, footDecals, rng);
+
             IncomingMissile? tracked = null;
             bool amsFiring = false;
             int activeMissileCount = 0;
@@ -640,14 +630,13 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 }
             }
 
-            // Compute AMS turret azimuth/elevation aiming directly toward tracked missile!
             double amsYaw = 0.0, amsPitch = 28.0, radarYaw = t * 140.0;
             Vec3 trackedPos = new(14.0, 38.0, 75.0);
             if (tracked is not null)
             {
                 double u = System.Math.Clamp((t - tracked.LaunchTime) / (5.6 * tScale), 0.0, 0.95);
                 trackedPos = EvalArc(tracked.StartPos, tracked.TargetPos, u, tracked.ArcHeight);
-                Vec3 roughAms = atlasOrigin + new Vec3(5.2, 8.8, -0.5);
+                Vec3 roughAms = new(centerX + 1.0, 8.8, baseZ - 0.5);
                 Vec3 toTgt = (trackedPos - roughAms).Normalized();
                 amsYaw = System.Math.Atan2(toTgt.X, toTgt.Z) * 180.0 / System.Math.PI - 36.0;
                 amsYaw = System.Math.Clamp(amsYaw, -48.0, 48.0);
@@ -670,16 +659,15 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             EmitStaticPlazaAndParkedVehicles(frame, t, includeBunker: false, bunkerBlastTime: -1, partisanRadarTrackTarget: trackedPos);
 
             var (_, amsMuzzle, amsFwd, amsRadarPos) = _atlas.EmitToFrame(
-                frame, pose,
+                frame, ik.Pose,
                 worldHeadingYawDeg: 0.0,
-                worldOrigin: atlasOrigin,
+                worldOrigin: Vec3.Zero,
                 amsYawDeg: amsYaw,
                 amsPitchDeg: amsPitch,
                 amsRadarYawDeg: radarYaw,
                 amsRadarGlowBoost: tracked is not null ? 2.6f : 1.1f,
                 eyeGlowBoost: 1.9f);
 
-            // Render active hostile incoming missiles + fiery exhaust plumes + AMS intercept flak!
             foreach (var m in missiles)
             {
                 if (t < m.LaunchTime) continue;
@@ -687,14 +675,11 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 if (t < m.InterceptTime)
                 {
                     double u = System.Math.Clamp((t - m.LaunchTime) / (5.6 * tScale), 0.0, 0.95);
-                    Vec3 pos = EvalArc(m.StartPos, m.TargetPos, u, m.ArcHeight);
-                    Vec3 posNext = EvalArc(m.StartPos, m.TargetPos, System.Math.Min(0.98, u + 0.02), m.ArcHeight);
-                    Vec3 dir = (posNext - pos).Normalized();
+                    var (pos, dir) = EvaluateParabolicArc(m.StartPos, m.TargetPos, u, m.ArcHeight);
 
-                    Mat4 mMat = BuildOrientedMatrix(pos, dir, t * 240.0);
+                    Mat4 mMat = BuildOrientedMatrix(pos, dir, (t - m.LaunchTime) * 140.0);
                     frame.Meshes.Add(new MeshDrawCall(AtlasCitadelEnvironment.IncomingMissileAssetId, mMat));
 
-                    // Fiery exhaust flame cone + smoke contrail behind hostile missile
                     frame.Beams.Add(new VfxBeam(pos - dir * 1.1, pos - dir * 4.2, 0.24f, 0.06f, 1.0f, 0.56f, 0.14f, 0.95f, 0.90f));
                     frame.DynamicLights.Add(new VfxPointLight(pos - dir * 1.5, 1.0f, 0.52f, 0.14f, 18f, 22f));
 
@@ -715,18 +700,14 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 }
             }
 
-            // Blistering AMS 5-barrel CIWS tracer stream + muzzle flash + glowing radar lock beam!
             if (amsFiring && tracked is not null)
             {
                 Vec3 aimDir = (trackedPos - amsMuzzle).Normalized();
                 double distToMsl = (trackedPos - amsMuzzle).Length;
 
-                // Subtle translucent cyan radar-lock glint at AMS sensor
                 frame.DynamicLights.Add(new VfxPointLight(amsRadarPos, 0.15f, 0.88f, 1.0f, 14f, 12f));
-                // Blazing orange-white CIWS muzzle flash light
                 frame.DynamicLights.Add(new VfxPointLight(amsMuzzle + aimDir * 0.6, 1.0f, 0.72f, 0.28f, 48f, 26f));
 
-                // 3 staggered high-velocity golden-white tracer bolts per frame streaking from AMS to incoming missile!
                 for (int b = 0; b < 3; b++)
                 {
                     double phase = ((f * 0.37 + b * 0.333) % 1.0);
@@ -738,7 +719,6 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                     frame.Beams.Add(new VfxBeam(p0, p1, 0.10f, 0.07f, 1.0f, 0.82f, 0.34f, 0.96f, 0.95f));
                 }
 
-                // Muzzle flash star particle + white cordite smoke puffs!
                 particles.Add(new SimParticle
                 {
                     Position = amsMuzzle + aimDir * 0.35,
@@ -761,7 +741,6 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             }
             else if (sT > 12.2 && f % 3 == 0)
             {
-                // Lingering white heat-vent wisps rising from hot AMS barrels after neutralizing the salvo!
                 particles.Add(new SimParticle
                 {
                     Position = amsMuzzle + amsFwd * 0.2,
@@ -774,11 +753,9 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
             StepVfx(particles, shockRings, debris, dt, frame, footDecals);
 
-            // Cinematic Camera Choreography for AMS Intercept!
             FilmCameraState baseCam;
             if (sT < 3.0)
             {
-                // Shot 1: Wide low shot looking up past Atlas's shoulder toward incoming missiles streaking over skyline
                 double u = SmoothStep(0.0, 3.0, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(14.5, 4.2, 3.5), new Vec3(12.0, 5.6, 5.0), u);
                 Vec3 target = Vec3.Lerp(new Vec3(10.0, 32.0, 62.0), new Vec3(7.2, 11.2, 22.0), u);
@@ -786,7 +763,6 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             }
             else if (sT < 6.8)
             {
-                // Shot 2: Crisp tight 3/4 hero close-up right on the Atlas's dark-metallic AMS pod & spinning radar firing!
                 double u = SmoothStep(3.0, 6.8, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(13.8, 9.2, 22.8), new Vec3(16.2, 10.2, 26.5), u);
                 Vec3 target = Vec3.Lerp(amsMuzzle + new Vec3(-0.6, 0.5, 0.5), new Vec3(8.5, 16.0, 36.0), u * 0.65);
@@ -794,7 +770,6 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             }
             else if (sT < 12.6)
             {
-                // Shot 3: Wide over-the-shoulder action shot framing Atlas + blazing AMS tracers + exploding missiles across sky!
                 double u = SmoothStep(6.8, 12.6, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(17.5, 5.2, 1.5), new Vec3(19.5, 4.4, 3.5), u);
                 Vec3 target = Vec3.Lerp(new Vec3(9.0, 22.0, 52.0), new Vec3(7.0, 17.0, 34.0), u);
@@ -802,7 +777,6 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             }
             else
             {
-                // Shot 4: Heroic slow push-in on the triumphant, smoke-wreathed Atlas!
                 double u = SmoothStep(12.6, 15.0, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(16.5, 5.0, 38.5), new Vec3(13.5, 6.2, 34.0), u);
                 Vec3 target = new(4.5, 10.5, 18.0);
@@ -817,45 +791,118 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
     // =========================================================================
     // CLIP 3: FULL ALPHA STRIKE WEAPONS SHOWCASE (17.0 s)
-    //   Twin Arm Medium Lasers -> 120mm AC/20 Cannon -> 26-Missile LRM-10 + SRM-6 Salvo!
     // =========================================================================
     private void SimulateAlphaStrike()
+    {
+        double tScale = Config.DurationSeconds / 17.0;
+        var steps = new List<AtlasFootstepPlan>
+        {
+            new(IsLeft: false, TargetX: 1.50, TargetZ: 15.8, TargetYawDeg: -10.0,
+                StepStartTime: 0.15 * tScale, StepDuration: 1.30 * tScale, LiftHeightMeters: 1.22),
+            new(IsLeft: true, TargetX: 7.60, TargetZ: 19.2, TargetYawDeg: 26.0,
+                StepStartTime: 1.50 * tScale, StepDuration: 1.40 * tScale, LiftHeightMeters: 1.32)
+        };
+        var controller = new AtlasGaitController(
+            new AtlasFootTarget(6.75, 12.0, 0.0,  2.0),
+            new AtlasFootTarget(1.65, 12.0, 0.0, -2.0),
+            steps);
+
+        SimulateAlphaStrikeChoreography(
+            controller,
+            defaultDuration: 17.0,
+            marchEndScaleT: 3.10,
+            poseHoldEndScaleT: 3.45,
+            tLaser1StartScaleT: 3.70, tLaser1EndScaleT: 4.65,
+            tLaser2StartScaleT: 4.85, tLaser2EndScaleT: 5.80,
+            tAc1ScaleT: 7.35, tAc2ScaleT: 8.85,
+            tSalvoStartScaleT: 10.65,
+            tBunkerCollapseScaleT: 13.45,
+            includeAct1WalkShots: false);
+    }
+
+    // =========================================================================
+    // CLIP 4: FULL 28s IK MARCH PAST VEHICLES -> DYNAMIC POSE -> ALPHA STRIKE
+    // =========================================================================
+    private void SimulateFullMarchAndAlphaStrike()
+    {
+        double tScale = Config.DurationSeconds / 28.0;
+        const double centerX = 4.2;
+        const double startZ  = -3.0;
+
+        // Act 1 (0..12.1 s): 7 heavy footsteps marching North past parked Partisan AA (Z=10.5) & Arrow IV (Z=25.0)
+        var steps = BuildWalkFootstepPlan(
+            centerX, startZ, stepCount: 7, stridePerStep: 3.20,
+            firstStepStart: 0.12 * tScale, stepDuration: 1.66 * tScale,
+            liftHeightMeters: 1.32);
+
+        // Act 2 (12.15..15.35 s): Heavy combat pivot into crouched wide Concept-Art Dynamic Pose!
+        steps.Add(new AtlasFootstepPlan(
+            IsLeft: false, TargetX: 1.45, TargetZ: 18.2, TargetYawDeg: -10.0,
+            StepStartTime: 12.18 * tScale, StepDuration: 1.48 * tScale, LiftHeightMeters: 1.15));
+        steps.Add(new AtlasFootstepPlan(
+            IsLeft: true, TargetX: 7.65, TargetZ: 21.6, TargetYawDeg: 26.0,
+            StepStartTime: 13.75 * tScale, StepDuration: 1.55 * tScale, LiftHeightMeters: 1.38));
+
+        var controller = new AtlasGaitController(
+            new AtlasFootTarget(centerX + 2.55, startZ, 0.0,  2.0),
+            new AtlasFootTarget(centerX - 2.55, startZ, 0.0, -2.0),
+            steps);
+
+        SimulateAlphaStrikeChoreography(
+            controller,
+            defaultDuration: 28.0,
+            marchEndScaleT: 11.95,
+            poseHoldEndScaleT: 16.25,
+            tLaser1StartScaleT: 16.70, tLaser1EndScaleT: 17.65,
+            tLaser2StartScaleT: 17.85, tLaser2EndScaleT: 18.80,
+            tAc1ScaleT: 19.90, tAc2ScaleT: 21.25,
+            tSalvoStartScaleT: 22.35,
+            tBunkerCollapseScaleT: 25.05,
+            includeAct1WalkShots: true);
+    }
+
+    private void SimulateAlphaStrikeChoreography(
+        AtlasGaitController controller,
+        double defaultDuration,
+        double marchEndScaleT,
+        double poseHoldEndScaleT,
+        double tLaser1StartScaleT, double tLaser1EndScaleT,
+        double tLaser2StartScaleT, double tLaser2EndScaleT,
+        double tAc1ScaleT, double tAc2ScaleT,
+        double tSalvoStartScaleT,
+        double tBunkerCollapseScaleT,
+        bool includeAct1WalkShots)
     {
         int totalFrames = Config.TotalFrames;
         double duration = Config.DurationSeconds;
         double dt = 1.0 / System.Math.Max(1, Config.Fps);
-        double tScale = duration / 17.0;
+        double tScale = duration / defaultDuration;
         var rng = new Random(Config.Seed ^ 0xA1FA57);
 
         var particles  = new List<SimParticle>(2048);
         var shockRings = new List<SimShockRing>(48);
         var debris     = new List<SimDebris>(256);
-        var footDecals = new List<VfxDecal>(8);
+        var footDecals = new List<VfxDecal>(16);
+        var suspension = new AtlasSuspensionDynamics();
 
         Vec3 bunkerHitCenter = _anchors.BunkerCenter + new Vec3(0.0, 4.8, -4.8);
-        double tBunkerCollapse = 13.45 * tScale;
+        double tBunkerCollapse = tBunkerCollapseScaleT * tScale;
 
-        // 2 heavy advancing combat steps into firing line (Z = 10.5 -> 18.0 m)
-        double tStep1 = 1.35 * tScale;
-        double tStep2 = 2.75 * tScale;
-        CameraShake.AddFootstepImpact(tStep1, new Vec3(6.7, 0.0, 14.2), intensity: 1.15, seed: 501);
-        CameraShake.AddFootstepImpact(tStep2, new Vec3(1.7, 0.0, 18.0), intensity: 1.25, seed: 502);
-        _audioEvents.Add(new FilmAudioEvent(tStep1, FilmAudioEventKind.AtlasFootstepHeavy, 1.15f, -0.15f, 0.96f, 1.75));
-        _audioEvents.Add(new FilmAudioEvent(tStep2, FilmAudioEventKind.AtlasFootstepHeavy, 1.22f,  0.15f, 0.92f, 1.75));
-        _audioEvents.Add(new FilmAudioEvent(3.05 * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.85f, 0.0f, 0.95f, 0.95));
+        double tLaser1Start = tLaser1StartScaleT * tScale, tLaser1End = tLaser1EndScaleT * tScale;
+        double tLaser2Start = tLaser2StartScaleT * tScale, tLaser2End = tLaser2EndScaleT * tScale;
+        double tAc1 = tAc1ScaleT * tScale, tAc1Hit = (tAc1ScaleT + 0.33) * tScale;
+        double tAc2 = tAc2ScaleT * tScale, tAc2Hit = (tAc2ScaleT + 0.33) * tScale;
 
-        // Phase 1: Twin Emerald Medium Lasers (t = 3.70..5.75 s)
-        double tLaser1Start = 3.70 * tScale, tLaser1End = 4.65 * tScale;
-        double tLaser2Start = 4.85 * tScale, tLaser2End = 5.80 * tScale;
+        _audioEvents.Add(new FilmAudioEvent((marchEndScaleT + 0.45) * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.90f, 0.0f, 0.94f, 1.05));
+        if (includeAct1WalkShots)
+            _audioEvents.Add(new FilmAudioEvent((poseHoldEndScaleT - 1.05) * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.85f, -0.10f, 1.02f, 0.90));
+
         _audioEvents.Add(new FilmAudioEvent(tLaser1Start, FilmAudioEventKind.AtlasMediumLaser, 1.05f, -0.22f, 1.00f, 1.05));
-        _audioEvents.Add(new FilmAudioEvent(tLaser1Start + 0.06 * tScale, FilmAudioEventKind.AtlasMediumLaser, 1.05f,  0.22f, 1.06f, 1.05));
+        _audioEvents.Add(new FilmAudioEvent(tLaser1Start + 0.06 * tScale, FilmAudioEventKind.AtlasMediumLaser, 1.05f, 0.22f, 1.06f, 1.05));
         _audioEvents.Add(new FilmAudioEvent(tLaser2Start, FilmAudioEventKind.AtlasMediumLaser, 1.08f, -0.20f, 0.98f, 1.05));
-        _audioEvents.Add(new FilmAudioEvent(tLaser2Start + 0.05 * tScale, FilmAudioEventKind.AtlasMediumLaser, 1.08f,  0.20f, 1.04f, 1.05));
+        _audioEvents.Add(new FilmAudioEvent(tLaser2Start + 0.05 * tScale, FilmAudioEventKind.AtlasMediumLaser, 1.08f, 0.20f, 1.04f, 1.05));
 
-        // Phase 2: Twin 120mm AC/20 Heavy Autocannon Shots (t = 7.35 s & 8.85 s)!
-        double tAc1 = 7.35 * tScale, tAc1Hit = 7.68 * tScale;
-        double tAc2 = 8.85 * tScale, tAc2Hit = 9.18 * tScale;
-        _audioEvents.Add(new FilmAudioEvent(6.45 * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.82f, 0.12f, 0.88f, 0.85));
+        _audioEvents.Add(new FilmAudioEvent((tAc1ScaleT - 0.80) * tScale, FilmAudioEventKind.AtlasHydraulicServo, 0.82f, 0.12f, 0.88f, 0.85));
         _audioEvents.Add(new FilmAudioEvent(tAc1, FilmAudioEventKind.AtlasAc20Cannon, 1.30f, 0.18f, 0.96f, 2.35));
         _audioEvents.Add(new FilmAudioEvent(tAc1Hit, FilmAudioEventKind.AtlasFlakIntercept, 0.85f, 0.05f, 0.84f, 1.65));
         _audioEvents.Add(new FilmAudioEvent(tAc2, FilmAudioEventKind.AtlasAc20Cannon, 1.35f, 0.18f, 0.92f, 2.35));
@@ -865,11 +912,10 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         CameraShake.AddExplosionShockwave(tAc1Hit, bunkerHitCenter, intensity: 0.65, durationSeconds: 0.80, seed: 603);
         CameraShake.AddExplosionShockwave(tAc2Hit, bunkerHitCenter, intensity: 0.72, durationSeconds: 0.85, seed: 604);
 
-        // Phase 3: Full 26-Missile Alpha Salvo (20x LRM-10 + 6x SRM-6) ripple-firing 10.65..12.55 s -> obliterating bunker @ 13.3..14.6 s!
         var salvoRockets = new List<SalvoRocket>(26);
         for (int i = 0; i < 26; i++)
         {
-            double lTime = (10.65 + i * 0.072) * tScale;
+            double lTime = (tSalvoStartScaleT + i * 0.072) * tScale;
             double flightDur = (2.55 + (i % 5) * 0.14) * tScale;
             Vec3 spread = new((rng.NextDouble() * 2 - 1) * 6.5, (rng.NextDouble() * 2 - 1) * 3.5, (rng.NextDouble() * 2 - 1) * 3.0);
             salvoRockets.Add(new SalvoRocket
@@ -877,51 +923,60 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 LaunchTime = lTime,
                 ImpactTime = lTime + flightDur,
                 TargetPos = bunkerHitCenter + spread,
-                ArcHeight = i < 20 ? 15.0 + (i % 4) * 3.5 : 5.5 + (i % 3) * 1.8, // LRM-10s high loft, SRM-6s flatter punch!
+                ArcHeight = i < 20 ? 15.0 + (i % 4) * 3.5 : 5.5 + (i % 3) * 1.8,
                 LateralSway = (i % 2 == 0 ? 1.0 : -1.0) * (1.8 + (i % 3) * 1.2)
             });
         }
-        // Freesound M142 HIMARS rocket launch layers!
-        _audioEvents.Add(new FilmAudioEvent(10.62 * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.15f, -0.22f, 0.96f, 2.20));
-        _audioEvents.Add(new FilmAudioEvent(11.18 * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.12f,  0.22f, 1.04f, 2.10));
-        _audioEvents.Add(new FilmAudioEvent(11.78 * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.08f, -0.10f, 1.00f, 1.80));
-        CameraShake.AddRotaryVibration(10.65 * tScale, 2.10 * tScale, new Vec3(4.2, 13.5, 20.0), intensity: 0.90, seed: 701);
+        _audioEvents.Add(new FilmAudioEvent((tSalvoStartScaleT - 0.03) * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.15f, -0.22f, 0.96f, 2.20));
+        _audioEvents.Add(new FilmAudioEvent((tSalvoStartScaleT + 0.53) * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.12f,  0.22f, 1.04f, 2.10));
+        _audioEvents.Add(new FilmAudioEvent((tSalvoStartScaleT + 1.13) * tScale, FilmAudioEventKind.AtlasMissileSalvo, 1.08f, -0.10f, 1.00f, 1.80));
+        CameraShake.AddRotaryVibration(tSalvoStartScaleT * tScale, 2.10 * tScale, new Vec3(4.2, 13.5, 20.0), intensity: 0.90, seed: 701);
 
-        // Colossal bunker demolition audio & shockwave camera shake!
         _audioEvents.Add(new FilmAudioEvent(tBunkerCollapse, FilmAudioEventKind.AtlasTargetDetonation, 1.38f, 0.0f, 0.95f, 3.80));
         _audioEvents.Add(new FilmAudioEvent(tBunkerCollapse + 0.45 * tScale, FilmAudioEventKind.AtlasFlakIntercept, 1.05f, -0.25f, 0.88f, 1.80));
         _audioEvents.Add(new FilmAudioEvent(tBunkerCollapse + 0.90 * tScale, FilmAudioEventKind.AtlasFlakIntercept, 0.98f,  0.28f, 0.82f, 1.80));
         CameraShake.AddExplosionShockwave(tBunkerCollapse, bunkerHitCenter, intensity: 1.55, durationSeconds: 1.55, seed: 801);
         CameraShake.AddExplosionShockwave(tBunkerCollapse + 0.48 * tScale, bunkerHitCenter, intensity: 1.10, durationSeconds: 1.15, seed: 802);
 
-        // Braced weapon-firing poses
-        var laserAimPose = AtlasMechPose.ConceptArtHero with
+        var heroCombatPose = AtlasMechPose.ConceptArtHero with
+        {
+            PelvisYawDeg = 14.0,
+            PelvisPitchDeg = 4.0,
+            PelvisRollDeg = -2.5,
+            TorsoYawDeg = -16.0,
+            TorsoPitchDeg = 6.0,
+            LeftShoulderPitchDeg = 4.0,  LeftShoulderRollDeg = 18.0,  LeftElbowPitchDeg = 54.0,
+            RightShoulderPitchDeg = 8.0, RightShoulderRollDeg = -22.0, RightElbowPitchDeg = 48.0
+        };
+        var laserAimPose = heroCombatPose with
         {
             PelvisYawDeg = 4.0,
             TorsoYawDeg = -4.0,
-            LeftShoulderPitchDeg = -18.0, LeftShoulderRollDeg = 8.0, LeftElbowPitchDeg = 8.0,
+            LeftShoulderPitchDeg = -18.0,  LeftShoulderRollDeg = 8.0,  LeftElbowPitchDeg = 8.0,
             RightShoulderPitchDeg = -18.0, RightShoulderRollDeg = -8.0, RightElbowPitchDeg = 8.0
         };
-        var ac20AimPose = AtlasMechPose.ConceptArtHero with
+        var ac20AimPose = heroCombatPose with
         {
             PelvisYawDeg = 10.0,
             TorsoYawDeg = -8.0,
             TorsoPitchDeg = 4.0,
             RightShoulderRollDeg = -22.0, RightElbowPitchDeg = 44.0,
-            LeftShoulderRollDeg = 16.0, LeftElbowPitchDeg = 42.0
+            LeftShoulderRollDeg = 16.0,   LeftElbowPitchDeg = 42.0
         };
-        var salvoBracePose = AtlasMechPose.ConceptArtHero with
+        var salvoBracePose = heroCombatPose with
         {
             PelvisYawDeg = 6.0,
             TorsoYawDeg = -4.0,
-            TorsoPitchDeg = -6.0, // Lean slightly back bracing against 26-missile back-thrust!
+            TorsoPitchDeg = -6.0,
             RightShoulderRollDeg = -24.0, RightElbowPitchDeg = 50.0,
-            LeftShoulderRollDeg = 22.0, LeftElbowPitchDeg = 48.0
+            LeftShoulderRollDeg = 22.0,   LeftElbowPitchDeg = 48.0
         };
 
-        bool step1Done = false, step2Done = false;
-        bool ac1MuzzleDone = false, ac1HitDone = false;
-        bool ac2MuzzleDone = false, ac2HitDone = false;
+        bool prevLeftGrounded = true;
+        bool prevRightGrounded = true;
+        int footSeed = 501;
+        bool ac1MuzzleDone = false, ac1HitDone = false, ac1RecoilApplied = false;
+        bool ac2MuzzleDone = false, ac2HitDone = false, ac2RecoilApplied = false;
         bool bunkerBoomDone = false;
 
         for (int f = 0; f < totalFrames; f++)
@@ -929,100 +984,114 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
             double t = f * dt;
             double sT = t / tScale;
 
-            // 1. Atlas locomotion & combat posing across all 3 firing phases!
-            double atlasZ;
-            AtlasMechPose pose;
-            if (t < tStep2)
+            double combatBlend = SmoothStep(marchEndScaleT, marchEndScaleT + 1.85, sT);
+            AtlasMechPose overlayPose;
+            if (sT < poseHoldEndScaleT)
             {
-                double stepFloat = t / tStep1;
-                atlasZ = 10.4 + stepFloat * 3.8;
-                pose = EvaluateBipedalWalkPose(stepFloat);
+                overlayPose = heroCombatPose;
+            }
+            else if (sT < tLaser2EndScaleT + 0.55)
+            {
+                double u = SmoothStep(poseHoldEndScaleT - 0.15, tLaser1StartScaleT - 0.05, sT);
+                overlayPose = LerpPose(heroCombatPose, laserAimPose, u);
+            }
+            else if (sT < tSalvoStartScaleT - 0.35)
+            {
+                double u = SmoothStep(tLaser2EndScaleT + 0.55, tAc1ScaleT - 0.15, sT);
+                overlayPose = LerpPose(laserAimPose, ac20AimPose, u);
+                double recoil = ComputeRecoilKick(t, tAc1, 0.55) + ComputeRecoilKick(t, tAc2, 0.55);
+                if (recoil > 0.001)
+                {
+                    overlayPose = overlayPose with
+                    {
+                        TorsoPitchDeg = overlayPose.TorsoPitchDeg - recoil * 7.5,
+                        TorsoYawDeg = overlayPose.TorsoYawDeg - recoil * 6.0,
+                        RightShoulderPitchDeg = overlayPose.RightShoulderPitchDeg + recoil * 12.0
+                    };
+                }
             }
             else
             {
-                atlasZ = 18.0;
-                if (sT < 6.4)
-                {
-                    double u = SmoothStep(2.75, 3.60, sT);
-                    pose = LerpPose(EvaluateBipedalWalkPose(2.0), laserAimPose, u);
-                }
-                else if (sT < 10.3)
-                {
-                    double u = SmoothStep(6.4, 7.15, sT);
-                    pose = LerpPose(laserAimPose, ac20AimPose, u);
-                    // Crisp physical AC/20 torso & shoulder recoil kickback!
-                    double recoil = ComputeRecoilKick(t, tAc1, 0.55) + ComputeRecoilKick(t, tAc2, 0.55);
-                    if (recoil > 0.001)
-                    {
-                        pose = pose with
-                        {
-                            TorsoPitchDeg = pose.TorsoPitchDeg - recoil * 7.5,
-                            TorsoYawDeg = pose.TorsoYawDeg - recoil * 6.0,
-                            RightShoulderPitchDeg = pose.RightShoulderPitchDeg + recoil * 12.0
-                        };
-                    }
-                }
-                else
-                {
-                    double u = SmoothStep(10.3, 10.8, sT);
-                    pose = LerpPose(ac20AimPose, salvoBracePose, u);
-                }
+                double u = SmoothStep(tSalvoStartScaleT - 0.35, tSalvoStartScaleT + 0.15, sT);
+                overlayPose = LerpPose(ac20AimPose, salvoBracePose, u);
             }
 
+            if (!ac1RecoilApplied && t >= tAc1)
+            {
+                ac1RecoilApplied = true;
+                suspension.ApplyWeaponRecoil(pitchKickDeg: -38.0, rollKickDeg: -14.0, downwardDropImpulseMps: 1.65);
+            }
+            if (!ac2RecoilApplied && t >= tAc2)
+            {
+                ac2RecoilApplied = true;
+                suspension.ApplyWeaponRecoil(pitchKickDeg: -42.0, rollKickDeg: -16.0, downwardDropImpulseMps: 1.80);
+            }
+
+            var ik = StepAtlasIkWithGroundHits(
+                controller, suspension, overlayPose, combatBlend,
+                t, dt, FilmAudioEventKind.AtlasFootstepHeavy,
+                ref prevLeftGrounded, ref prevRightGrounded, ref footSeed,
+                particles, shockRings, footDecals, rng);
+
+            double pelvisX = ik.WorldState.Pelvis.M03;
+            double pelvisZ = ik.WorldState.Pelvis.M23;
+
+            bool leftHandOpen = includeAct1WalkShots && sT >= poseHoldEndScaleT - 1.35 && sT <= poseHoldEndScaleT - 0.35;
             bool lasersActive = (t >= tLaser1Start && t <= tLaser1End) || (t >= tLaser2Start && t <= tLaser2End);
             float laserGlow = lasersActive ? 3.8f : 1.15f;
+
+            string caption = includeAct1WalkShots
+                ? sT < 5.2
+                    ? "AS7-D ATLAS (100 TONS) — IK GROUND-CONTACT MARCH"
+                    : sT < marchEndScaleT
+                        ? "MARCHING PAST PARKED PARTISAN AA & ARROW IV VEHICLES"
+                        : sT < poseHoldEndScaleT
+                            ? "COMBAT PIVOT — 100-TON DYNAMIC CROUCH STANCE"
+                            : sT < tLaser2EndScaleT + 0.55
+                                ? "ALPHA STRIKE [1/3] — TWIN EMERALD MEDIUM LASERS"
+                                : sT < tSalvoStartScaleT - 0.35
+                                    ? "ALPHA STRIKE [2/3] — 120mm AC/20 RECOIL ABSORPTION"
+                                    : "ALPHA STRIKE [3/3] — FULL 26-MISSILE LRM-10 + SRM-6 SALVO"
+                : sT < poseHoldEndScaleT
+                    ? "AS7-D ATLAS — ADVANCING TO FIRING LINE"
+                    : sT < tLaser2EndScaleT + 0.55
+                        ? "WEAPON 1: TWIN ARM-MOUNTED EMERALD MEDIUM LASERS"
+                        : sT < tSalvoStartScaleT - 0.35
+                            ? "WEAPON 2: RIGHT-TORSO 120mm AC/20 HEAVY AUTOCANNON"
+                            : "WEAPON 3: FULL 26-MISSILE ALPHA STRIKE (2x LRM-10 + SRM-6)";
 
             var frame = new FilmFrameState
             {
                 TimeSeconds = t,
                 FrameIndex = f,
                 Atmosphere = AtlasCitadelEnvironment.CreateHeroAtmosphere(t, dramaticCombatSky: false),
-                HudCaption = sT < 3.4
-                    ? "AS7-D ATLAS — ADVANCING TO FIRING LINE"
-                    : sT < 6.4
-                        ? "WEAPON 1: TWIN ARM-MOUNTED EMERALD MEDIUM LASERS"
-                        : sT < 10.4
-                            ? "WEAPON 2: RIGHT-TORSO 120mm AC/20 HEAVY AUTOCANNON"
-                            : "WEAPON 3: FULL 26-MISSILE ALPHA STRIKE (2x LRM-10 + SRM-6)"
+                HudCaption = caption
             };
 
             EmitStaticPlazaAndParkedVehicles(frame, t, includeBunker: true, bunkerBlastTime: tBunkerCollapse);
 
-            var (rig, _, _, _) = _atlas.EmitToFrame(
-                frame, pose,
+            var rig = ik.WorldState;
+            _atlas.EmitToFrame(
+                frame, ik.Pose,
                 worldHeadingYawDeg: 0.0,
-                worldOrigin: new Vec3(4.2, 0.0, atlasZ),
+                worldOrigin: Vec3.Zero,
                 amsRadarYawDeg: System.Math.Sin(t * 2.0) * 18.0,
+                leftHandOpen: leftHandOpen,
                 laserGlowBoost: laserGlow,
-                eyeGlowBoost: lasersActive || sT > 7.2 ? 2.2f : 1.4f);
+                eyeGlowBoost: lasersActive || sT > marchEndScaleT ? 2.2f : 1.4f);
 
-            // Footstep dust VFX on advancing steps
-            if (!step1Done && t >= tStep1)
-            {
-                step1Done = true;
-                SpawnFootstepImpactVfx(particles, shockRings, footDecals, new Vec3(6.7, 0.1, 14.2), rng);
-            }
-            if (!step2Done && t >= tStep2)
-            {
-                step2Done = true;
-                SpawnFootstepImpactVfx(particles, shockRings, footDecals, new Vec3(1.7, 0.1, 18.0), rng);
-            }
-
-            // PHASE 1 VFX: Searing Twin Emerald Arm Medium Laser Beams!
             if (lasersActive)
             {
                 double sweep = System.Math.Sin(t * 5.2) * 3.2;
                 Vec3 tgtL = bunkerHitCenter + new Vec3(-2.4 + sweep,  0.6, 0.0);
                 Vec3 tgtR = bunkerHitCenter + new Vec3( 2.4 + sweep, -0.4, 0.0);
 
-                // Dual-layer emerald beams (hot white-green core + wider emerald halo!)
                 frame.Beams.Add(new VfxBeam(rig.LeftLaserMuzzleWorld,  tgtL, 0.22f, 0.30f, 0.18f, 1.0f, 0.42f, 0.96f, 0.90f));
                 frame.Beams.Add(new VfxBeam(rig.RightLaserMuzzleWorld, tgtR, 0.22f, 0.30f, 0.18f, 1.0f, 0.42f, 0.96f, 0.90f));
                 frame.DynamicLights.Add(new VfxPointLight(rig.LeftLaserMuzzleWorld,  0.18f, 1.0f, 0.42f, 38f, 24f));
                 frame.DynamicLights.Add(new VfxPointLight(rig.RightLaserMuzzleWorld, 0.18f, 1.0f, 0.42f, 38f, 24f));
                 frame.DynamicLights.Add(new VfxPointLight(tgtL, 0.25f, 1.0f, 0.45f, 55f, 32f));
 
-                // Molten sparks & superheated steam erupting off the bunker face!
                 for (int sp = 0; sp < 4; sp++)
                 {
                     Vec3 hitP = (sp % 2 == 0) ? tgtL : tgtR;
@@ -1037,11 +1106,9 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 }
             }
 
-            // PHASE 2 VFX: Earth-Shattering 120mm AC/20 Shots!
             EmitAc20ShotVfx(t, tAc1, tAc1Hit, rig.Ac20MuzzleWorld, bunkerHitCenter + new Vec3(-2.0, 0.5, 0), ref ac1MuzzleDone, ref ac1HitDone, frame, particles, shockRings, debris, rng);
             EmitAc20ShotVfx(t, tAc2, tAc2Hit, rig.Ac20MuzzleWorld, bunkerHitCenter + new Vec3( 2.2, 1.2, 0), ref ac2MuzzleDone, ref ac2HitDone, frame, particles, shockRings, debris, rng);
 
-            // PHASE 3 VFX: 26-Missile LRM-10 + SRM-6 Alpha Salvo!
             int activeRockets = 0;
             for (int i = 0; i < salvoRockets.Count; i++)
             {
@@ -1050,16 +1117,26 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
                 if (r.StartPos.Length < 1e-9)
                 {
-                    // Pick exact launch pod (0..9 Left LRM-10, 10..19 Right LRM-10, 20..25 Lower-Left SRM-6)
                     Vec3 basePod = i < 10 ? rig.Lrm10LeftMuzzleWorld : i < 20 ? rig.Lrm10RightMuzzleWorld : rig.Srm6MuzzleWorld;
                     Vec3 tubeJitter = new(((i % 5) - 2) * 0.24, ((i / 5) % 2 - 0.5) * 0.26, 0.15);
                     r.StartPos = basePod + tubeJitter;
 
-                    // Crisp launch puff right at the missile pod face!
+                    // Compute exact angled chest/torso launcher forward vector matching AtlasTorsoBuilder!
+                    Vec3 localPodEuler = i < 10
+                        ? new Vec3(-12.0, -20.0,  16.0)
+                        : i < 20
+                            ? new Vec3(-12.0,  20.0, -16.0)
+                            : new Vec3(  0.0,  -6.0,   0.0);
+                    Vec3 localPodFwd = Mat4.FromEulerDeg(localPodEuler).TransformDirection(Vec3.UnitZ).Normalized();
+                    Vec3 launchDir = rig.Torso.TransformDirection(localPodFwd).Normalized();
+
+                    r.P1 = r.StartPos + launchDir * (i < 20 ? 18.0 : 16.0);
+                    r.P2 = r.TargetPos + new Vec3(r.LateralSway * 0.35, i < 20 ? r.ArcHeight * 0.95 : r.ArcHeight * 0.45, -26.0);
+
                     particles.Add(new SimParticle
                     {
                         Position = r.StartPos,
-                        Velocity = new Vec3(0, 1.2, 6.0) + RandVec(rng, 1.8),
+                        Velocity = launchDir * 6.0 + RandVec(rng, 1.8),
                         Age = 0, Lifetime = 0.72, Gravity = 0.8, Drag = 2.0,
                         StartSize = 0.70f, EndSize = 2.4f,
                         R = 1.0f, G = 0.72f, B = 0.30f, Alpha = 0.85f, CoreWhite = 0.85f
@@ -1070,11 +1147,9 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 {
                     activeRockets++;
                     double u = System.Math.Clamp((t - r.LaunchTime) / System.Math.Max(0.1, r.ImpactTime - r.LaunchTime), 0.0, 1.0);
-                    Vec3 pos = EvalSalvoArc(r.StartPos, r.TargetPos, u, r.ArcHeight, r.LateralSway);
-                    Vec3 posNext = EvalSalvoArc(r.StartPos, r.TargetPos, System.Math.Min(1.0, u + 0.02), r.ArcHeight, r.LateralSway);
-                    Vec3 dir = (posNext - pos).Normalized();
+                    var (pos, dir) = EvaluateGuidedCubic(r.StartPos, r.P1, r.P2, r.TargetPos, u);
 
-                    frame.Meshes.Add(new MeshDrawCall(AtlasCitadelEnvironment.SalvoRocketAssetId, BuildOrientedMatrix(pos, dir, t * 300.0)));
+                    frame.Meshes.Add(new MeshDrawCall(AtlasCitadelEnvironment.SalvoRocketAssetId, BuildOrientedMatrix(pos, dir, (t - r.LaunchTime) * 140.0)));
                     frame.Beams.Add(new VfxBeam(pos - dir * 0.7, pos - dir * 3.1, 0.18f, 0.05f, 1.0f, 0.65f, 0.20f, 0.94f, 0.92f));
 
                     if ((f + i) % 2 == 0)
@@ -1097,10 +1172,9 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
                 }
             }
 
-            if (activeRockets > 0 && sT < 12.8)
+            if (activeRockets > 0 && sT < tSalvoStartScaleT + 2.15)
                 frame.DynamicLights.Add(new VfxPointLight(rig.Lrm10LeftMuzzleWorld + new Vec3(0, 0, 1.2), 1.0f, 0.66f, 0.22f, 45f, 28f));
 
-            // Colossal main bunker obliteration fireball!
             if (!bunkerBoomDone && t >= tBunkerCollapse)
             {
                 bunkerBoomDone = true;
@@ -1109,54 +1183,69 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
 
             StepVfx(particles, shockRings, debris, dt, frame, footDecals);
 
-            // Dynamic Alpha Strike Camera Choreography!
             FilmCameraState baseCam;
-            if (sT < 3.4)
+            if (includeAct1WalkShots && sT < 5.2)
             {
-                // Shot 1: Low-angle advancing march past parked vehicles into firing line
-                double u = SmoothStep(0.0, 3.4, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(-2.5, 3.2, 34.0), new Vec3(-4.5, 4.2, 37.5), u);
-                Vec3 target = new(3.8, 9.8, atlasZ + 1.0);
-                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 44.0);
+                // Shot 1: Low-angle concrete-level camera framing planted feet up to full skull beside Partisan AA!
+                double u = SmoothStep(0.0, 5.2, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(-1.5, 1.85, 19.5), new Vec3(-3.0, 2.35, 24.5), u);
+                Vec3 target = new(pelvisX - 0.5, 7.8 + u * 0.8, pelvisZ + 0.5);
+                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 52.0);
             }
-            else if (sT < 6.4)
+            else if (includeAct1WalkShots && sT < marchEndScaleT)
             {
-                // Shot 2: Over-the-shoulder firing view showcasing BOTH emerald Medium Laser beams lancing into the bunker!
-                double u = SmoothStep(3.4, 6.4, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(14.5, 9.5, 6.5), new Vec3(16.8, 10.5, 11.0), u);
+                // Shot 2: Clean unobstructed boulevard front-3/4 view past parked Partisan AA, Arrow IV & Aegis Tower!
+                double u = SmoothStep(5.2, marchEndScaleT, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(15.8, 4.2, 24.0), new Vec3(16.2, 5.8, 40.5), u);
+                Vec3 target = new(pelvisX - 2.6, 8.2, pelvisZ + 1.0);
+                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 52.0);
+            }
+            else if (sT < poseHoldEndScaleT)
+            {
+                // Shot 3 / Combat Pivot: Heroic low-angle orbit showing full Atlas head-to-toe in wide dynamic crouch!
+                double segStart = includeAct1WalkShots ? marchEndScaleT : 0.0;
+                double u = SmoothStep(segStart, poseHoldEndScaleT, sT);
+                double ang = (-28.0 + u * 54.0) * System.Math.PI / 180.0;
+                double dist = 26.5 - u * 1.5;
+                Vec3 eye = includeAct1WalkShots
+                    ? new(pelvisX + System.Math.Sin(ang) * dist, 2.8 + u * 3.8, pelvisZ + System.Math.Cos(ang) * dist)
+                    : Vec3.Lerp(new Vec3(-2.5, 2.8, 34.0), new Vec3(-4.5, 3.8, 37.5), u);
+                Vec3 target = new(pelvisX - 0.4, 7.8, pelvisZ + 0.5);
+                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 46.0);
+            }
+            else if (sT < tLaser2EndScaleT + 0.55)
+            {
+                double u = SmoothStep(poseHoldEndScaleT, tLaser2EndScaleT + 0.55, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(14.5, 9.5, pelvisZ - 11.5), new Vec3(16.8, 10.5, pelvisZ - 7.0), u);
                 Vec3 target = Vec3.Lerp(new Vec3(5.5, 8.8, 42.0), new Vec3(6.2, 6.8, 68.0), u);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 46.0);
             }
-            else if (sT < 10.3)
+            else if (sT < tSalvoStartScaleT - 0.35)
             {
-                // Shot 3: Dramatic tight 3/4 right-torso AC/20 showcase capturing recoil & colossal muzzle blast!
-                double u = SmoothStep(6.4, 10.3, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(-9.5, 9.2, 33.5), new Vec3(-12.5, 8.2, 36.0), u);
-                Vec3 target = new(2.6, 11.4, 20.5);
-                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 40.0);
+                double u = SmoothStep(tLaser2EndScaleT + 0.55, tSalvoStartScaleT - 0.35, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(-9.5, 8.2, pelvisZ + 15.5), new Vec3(-12.5, 7.2, pelvisZ + 18.0), u);
+                Vec3 target = new(pelvisX - 1.4, 10.0, pelvisZ + 2.0);
+                baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 41.0);
             }
-            else if (sT < 12.9)
+            else if (sT < tSalvoStartScaleT + 2.25)
             {
-                // Shot 4: Heroic low-angle front-quarter looking up as 26 LRM/SRM rockets erupt out of chest & torso pods!
-                double u = SmoothStep(10.3, 12.9, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(17.0, 4.6, 35.5), new Vec3(20.5, 6.4, 38.5), u);
-                Vec3 target = new(4.2, 13.5 + u * 3.0, 22.0 + u * 8.0);
+                double u = SmoothStep(tSalvoStartScaleT - 0.35, tSalvoStartScaleT + 2.25, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(17.0, 4.4, pelvisZ + 17.5), new Vec3(20.5, 6.2, pelvisZ + 20.5), u);
+                Vec3 target = new(pelvisX, 12.8 + u * 3.0, pelvisZ + 4.0 + u * 8.0);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 48.0);
             }
-            else if (sT < 15.1)
+            else if (sT < tBunkerCollapseScaleT + 1.65)
             {
-                // Shot 5: Dramatic downrange target camera as all 26 missiles slam into the bunker and blow it sky-high!
-                double u = SmoothStep(12.9, 15.1, sT);
+                double u = SmoothStep(tSalvoStartScaleT + 2.25, tBunkerCollapseScaleT + 1.65, sT);
                 Vec3 eye = Vec3.Lerp(new Vec3(-14.0, 8.0, 82.0), new Vec3(-19.0, 12.5, 76.0), u);
                 Vec3 target = bunkerHitCenter + new Vec3(0, 3.5, 0);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 46.0);
             }
             else
             {
-                // Shot 6: Victorious wide finale framing the smoking bunker horizon, Aegis Tower, parked vehicles & unshaken Atlas!
-                double u = SmoothStep(15.1, 17.0, sT);
-                Vec3 eye = Vec3.Lerp(new Vec3(21.0, 5.4, 38.0), new Vec3(23.5, 7.2, 41.0), u);
-                Vec3 target = new(2.5, 10.0, 18.5);
+                double u = SmoothStep(tBunkerCollapseScaleT + 1.65, defaultDuration, sT);
+                Vec3 eye = Vec3.Lerp(new Vec3(21.0, 5.2, pelvisZ + 20.0), new Vec3(23.5, 7.0, pelvisZ + 23.0), u);
+                Vec3 target = new(pelvisX - 1.5, 9.2, pelvisZ + 0.5);
                 baseCam = new FilmCameraState(eye, target, Vec3.UnitY, 44.0);
             }
 
@@ -1242,62 +1331,113 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         }
     }
 
-    private static AtlasMechPose EvaluateBipedalWalkPose(double stepCount)
+    private static List<AtlasFootstepPlan> BuildWalkFootstepPlan(
+        double centerX,
+        double startZ,
+        int stepCount,
+        double stridePerStep,
+        double firstStepStart,
+        double stepDuration,
+        double liftHeightMeters,
+        double leftOutboardX = 2.55,
+        double rightOutboardX = -2.55)
     {
-        // One full gait cycle (Left step + Right step) = 2.0 steps -> phase in [0, 2pi)
-        double phase = stepCount * System.Math.PI;
-        double sL = System.Math.Sin(phase);
-        double cL = System.Math.Cos(phase);
-        double liftL = System.Math.Max(0.0, sL);
-        double liftR = System.Math.Max(0.0, -sL);
-
-        // Heavy 100-ton mechanical stride: pronounced knee lift when swinging forward, firm planted push-off!
-        double lHipPitch = -cL * 20.0 - liftL * 14.0;
-        double rHipPitch =  cL * 20.0 - liftR * 14.0;
-        double lKnee     = 10.0 + liftL * 38.0 + System.Math.Max(0.0, -cL) * 10.0;
-        double rKnee     = 10.0 + liftR * 38.0 + System.Math.Max(0.0,  cL) * 10.0;
-
-        // Heavy pelvis roll weight-transfer over planted stance foot + subtle vertical bob!
-        double pelvisRoll = -sL * 4.2;
-        double pelvisYaw  =  cL * 5.5;
-        double torsoYaw   = -cL * 7.5;
-        double torsoPitch =  4.0 + System.Math.Abs(cL) * 2.5;
-
-        // Counter-swinging muscular arms (opposite to legs!)
-        double lArmPitch =  cL * 14.0 + 4.0;
-        double rArmPitch = -cL * 14.0 + 4.0;
-
-        return new AtlasMechPose
+        var steps = new List<AtlasFootstepPlan>(stepCount);
+        for (int s = 0; s < stepCount; s++)
         {
-            PelvisRollDeg = pelvisRoll,
-            PelvisYawDeg = pelvisYaw,
-            PelvisPitchDeg = 2.5,
+            bool isLeft = (s % 2) == 0;
+            double targetZ = startZ + (s + 1) * stridePerStep;
+            steps.Add(new AtlasFootstepPlan(
+                IsLeft: isLeft,
+                TargetX: centerX + (isLeft ? leftOutboardX : rightOutboardX),
+                TargetZ: targetZ,
+                TargetYawDeg: isLeft ? 3.0 : -3.0,
+                StepStartTime: firstStepStart + s * stepDuration,
+                StepDuration: stepDuration * 0.96,
+                LiftHeightMeters: liftHeightMeters));
+        }
+        return steps;
+    }
 
-            TorsoYawDeg = torsoYaw,
-            TorsoPitchDeg = torsoPitch,
-            TorsoRollDeg = -pelvisRoll * 0.45,
+    private AtlasIkSolveResult StepAtlasIkWithGroundHits(
+        AtlasGaitController controller,
+        AtlasSuspensionDynamics suspension,
+        AtlasMechPose upperOverlay,
+        double combatCrouchBlend01,
+        double t,
+        double dt,
+        FilmAudioEventKind footAudioKind,
+        ref bool prevLeftGrounded,
+        ref bool prevRightGrounded,
+        ref int footImpactSeed,
+        List<SimParticle> particles,
+        List<SimShockRing> shockRings,
+        List<VfxDecal> footDecals,
+        Random rng)
+    {
+        var gait = controller.Evaluate(t, combatCrouchBlend01, suspension, upperOverlay);
+        double w = System.Math.Clamp(combatCrouchBlend01, 0.0, 1.0);
+        double L(double a, double b) => a + (b - a) * w;
 
-            LeftHipPitchDeg = lHipPitch,
-            LeftHipRollDeg = 4.0 + liftL * 3.0,
-            LeftKneePitchDeg = lKnee,
-            LeftAnkleYawDeg = 3.0,
-
-            RightHipPitchDeg = rHipPitch,
-            RightHipRollDeg = -4.0 - liftR * 3.0,
-            RightKneePitchDeg = rKnee,
-            RightAnkleYawDeg = -3.0,
-
-            LeftShoulderPitchDeg = lArmPitch,
-            LeftShoulderRollDeg = 12.0,
-            LeftElbowPitchDeg = 48.0 - cL * 8.0,
-
-            RightShoulderPitchDeg = rArmPitch,
-            RightShoulderRollDeg = -12.0,
-            RightElbowPitchDeg = 48.0 + cL * 8.0,
-
-            AutoLevelFeet = true,
-            SnapLowestFootToGround = true
+        var upperTemplate = upperOverlay with
+        {
+            TorsoPitchDeg = gait.TorsoPitchDeg,
+            TorsoYawDeg   = gait.TorsoYawDeg,
+            TorsoRollDeg  = gait.TorsoRollDeg,
+            LeftShoulderPitchDeg  = gait.LeftShoulderPitchDeg,
+            LeftShoulderYawDeg    = L(0.0, upperOverlay.LeftShoulderYawDeg),
+            LeftShoulderRollDeg   = gait.LeftShoulderRollDeg,
+            LeftUpperArmYawDeg    = L(0.0, upperOverlay.LeftUpperArmYawDeg),
+            LeftElbowPitchDeg     = gait.LeftElbowPitchDeg,
+            LeftWristPitchDeg     = L(0.0, upperOverlay.LeftWristPitchDeg),
+            LeftWristRollDeg      = L(0.0, upperOverlay.LeftWristRollDeg),
+            RightShoulderPitchDeg = gait.RightShoulderPitchDeg,
+            RightShoulderYawDeg   = L(0.0, upperOverlay.RightShoulderYawDeg),
+            RightShoulderRollDeg  = gait.RightShoulderRollDeg,
+            RightUpperArmYawDeg   = L(0.0, upperOverlay.RightUpperArmYawDeg),
+            RightElbowPitchDeg    = gait.RightElbowPitchDeg,
+            RightWristPitchDeg    = L(0.0, upperOverlay.RightWristPitchDeg),
+            RightWristRollDeg     = L(0.0, upperOverlay.RightWristRollDeg)
         };
+
+        var ik = AtlasLegIkSolver.Solve(
+            gait.LeftFoot,
+            gait.RightFoot,
+            new Vec3(gait.PelvisBaseX, gait.PelvisBaseY, gait.PelvisBaseZ),
+            gait.PelvisPitchDeg,
+            gait.PelvisYawDeg,
+            gait.PelvisRollDeg,
+            upperTemplate,
+            AtlasCitadelEnvironment.SampleGroundHeight,
+            prevLeftGrounded,
+            prevRightGrounded,
+            gait.LeftFootVelY,
+            gait.RightFootVelY);
+
+        void HandleTouchdown(AtlasFootContactState c, bool isLeft, ref int seed)
+        {
+            if (!c.JustTouchedDown) return;
+            seed += 17;
+            double spd = System.Math.Abs(c.VerticalVelocityMps) + 2.4;
+            suspension.ApplyFootImpact(spd, isLeft);
+            double shakeAmp = footAudioKind == FilmAudioEventKind.AtlasFootstepHeavy ? 1.15 : 0.95;
+            CameraShake.AddFootstepImpact(t, c.SoleCenterWorld, intensity: shakeAmp, seed: seed);
+            _audioEvents.Add(new FilmAudioEvent(
+                t,
+                footAudioKind,
+                Intensity: footAudioKind == FilmAudioEventKind.AtlasFootstepHeavy ? 1.18f : 1.08f,
+                Pan: isLeft ? -0.18f : 0.18f,
+                PitchScale: (float)(0.94 + (seed % 3) * 0.03),
+                DurationSeconds: footAudioKind == FilmAudioEventKind.AtlasFootstepHeavy ? 1.75 : 1.35));
+            SpawnFootstepImpactVfx(particles, shockRings, footDecals, c.SoleCenterWorld, rng);
+        }
+
+        HandleTouchdown(ik.LeftFoot, isLeft: true, ref footImpactSeed);
+        HandleTouchdown(ik.RightFoot, isLeft: false, ref footImpactSeed);
+        prevLeftGrounded = ik.LeftFoot.IsGrounded;
+        prevRightGrounded = ik.RightFoot.IsGrounded;
+        suspension.Step(dt);
+        return ik;
     }
 
     private static AtlasMechPose LerpPose(AtlasMechPose a, AtlasMechPose b, double u)
@@ -1553,18 +1693,53 @@ public sealed class AtlasShowcaseDirector : IFilmDirector
         return new Vec3(p.X, p.Y + 4.0 * u * (1.0 - u) * arcHeight, p.Z);
     }
 
-    private static Vec3 EvalSalvoArc(Vec3 a, Vec3 b, double u, double arcHeight, double lateralSway)
+    public static (Vec3 Pos, Vec3 Forward) EvaluateParabolicArc(Vec3 a, Vec3 b, double u, double arcHeight)
     {
-        Vec3 p = Vec3.Lerp(a, b, u);
-        double loft = 4.0 * u * (1.0 - u);
-        return new Vec3(p.X + System.Math.Sin(u * System.Math.PI) * lateralSway, p.Y + loft * arcHeight, p.Z);
+        double uc = System.Math.Clamp(u, 0.0, 1.0);
+        Vec3 pos = EvalArc(a, b, uc, arcHeight);
+        Vec3 tang = (b - a) + new Vec3(0.0, 4.0 * (1.0 - 2.0 * uc) * arcHeight, 0.0);
+        Vec3 fwd = tang.LengthSquared > 1e-12 ? tang.Normalized() : Vec3.UnitZ;
+        return (pos, fwd);
     }
 
-    private static Mat4 BuildOrientedMatrix(Vec3 pos, Vec3 unitForward, double rollDeg)
+    /// <summary>
+    /// Evaluates a fin-stabilized Cubic Bézier guided missile trajectory and its exact tangent velocity direction.
+    /// Guarantees nose-first alignment along the launcher tube axis at <c>u = 0</c> and into the target at <c>u = 1</c>.
+    /// </summary>
+    public static (Vec3 Pos, Vec3 Forward) EvaluateGuidedCubic(Vec3 p0, Vec3 p1, Vec3 p2, Vec3 p3, double u)
     {
-        double yaw = System.Math.Atan2(unitForward.X, unitForward.Z) * 180.0 / System.Math.PI;
-        double pitch = -System.Math.Asin(System.Math.Clamp(unitForward.Y, -0.999, 0.999)) * 180.0 / System.Math.PI;
-        return Mat4.FromTRS(pos, new Vec3(pitch, yaw, rollDeg), Vec3.One);
+        double t = System.Math.Clamp(u, 0.0, 1.0);
+        double omt = 1.0 - t;
+        double omt2 = omt * omt;
+        double t2 = t * t;
+
+        Vec3 pos = p0 * (omt2 * omt)
+                 + p1 * (3.0 * omt2 * t)
+                 + p2 * (3.0 * omt * t2)
+                 + p3 * (t2 * t);
+
+        Vec3 deriv = (p1 - p0) * (3.0 * omt2)
+                   + (p2 - p1) * (6.0 * omt * t)
+                   + (p3 - p2) * (3.0 * t2);
+
+        Vec3 fallback = p3 - p0;
+        Vec3 fwd = deriv.LengthSquared > 1e-12
+            ? deriv.Normalized()
+            : (fallback.LengthSquared > 1e-12 ? fallback.Normalized() : Vec3.UnitZ);
+        return (pos, fwd);
+    }
+
+    /// <summary>
+    /// Builds an orthonormal transform placing local <c>+Z</c> (missile nose) strictly along
+    /// <paramref name="unitForward"/> and spinning <paramref name="rollDeg"/> around the longitudinal missile axis.
+    /// </summary>
+    public static Mat4 BuildOrientedMatrix(Vec3 pos, Vec3 unitForward, double rollDeg)
+    {
+        Vec3 fwd = unitForward.LengthSquared > 1e-12 ? unitForward.Normalized() : Vec3.UnitZ;
+        Vec3 refUp = System.Math.Abs(fwd.Y) > 0.96 ? Vec3.UnitX : Vec3.UnitY;
+        Vec3 right = Vec3.Cross(refUp, fwd).Normalized();
+        Vec3 up = Vec3.Cross(fwd, right).Normalized();
+        return Mat4.FromBasis(pos, right, up, fwd) * Mat4.RotationZ(rollDeg);
     }
 
     private static double ComputeRecoilKick(double t, double tFire, double dur)

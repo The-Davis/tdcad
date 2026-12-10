@@ -1,5 +1,6 @@
 using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
+using Tdcad.Core.Math;
 
 namespace Tdcad.Core.Tests;
 
@@ -689,9 +690,10 @@ public sealed class FilmStudioTests
         FilmAssetLibrary? shared = null;
         foreach (var (id, kind, required) in new[]
         {
-            ("atlas_citadel_march", AtlasClipKind.CitadelMarch, FilmAudioEventKind.AtlasFootstepHeavy),
-            ("atlas_ams_intercept", AtlasClipKind.AmsIntercept, FilmAudioEventKind.AtlasAmsCiwsBurst),
-            ("atlas_alpha_strike",  AtlasClipKind.AlphaStrike,  FilmAudioEventKind.AtlasAc20Cannon)
+            ("atlas_citadel_march",          AtlasClipKind.CitadelMarch,            FilmAudioEventKind.AtlasFootstepHeavy),
+            ("atlas_ams_intercept",          AtlasClipKind.AmsIntercept,            FilmAudioEventKind.AtlasAmsCiwsBurst),
+            ("atlas_alpha_strike",           AtlasClipKind.AlphaStrike,             FilmAudioEventKind.AtlasAc20Cannon),
+            ("atlas_march_and_alpha_strike", AtlasClipKind.FullMarchAndAlphaStrike, FilmAudioEventKind.AtlasAc20Cannon)
         })
         {
             var cfg = new FilmProjectConfig { ScenarioId = id, DurationSeconds = 8.0, Fps = 10, Seed = 77, ModelBaseDirectory = atlasDir };
@@ -1291,6 +1293,194 @@ public sealed class FilmStudioTests
         short[] revPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.2, [], [revEv], seed: 304);
         int revPeak = revPcm.Max(s => System.Math.Abs((int)s));
         Assert.True(revPeak > 3_000, $"Expected wheeled_vehicle_engine_start rev surge > 3000, got peak={revPeak}");
+    }
+
+    [Fact]
+    public void AtlasLegIkSolver_HitsExactAnkleAndGroundTargetsAcrossPoses()
+    {
+        double UnevenGround(double x, double z) =>
+            0.12 * System.Math.Sin(x * 0.25) + 0.18 * System.Math.Cos(z * 0.18);
+
+        var testCases = new (AtlasFootTarget L, AtlasFootTarget R, Vec3 Pelvis, double Yaw, double Pitch, double Roll)[]
+        {
+            // Flat ground neutral & walking strides
+            (new(6.75, 0.0, 0.0,  2.0),         new(1.65, 0.0, 0.0, -2.0),         new(4.20, 9.20, 0.0),   0.0, 0.0,  0.0),
+            (new(6.75, 2.4, 0.0,  3.0),         new(1.65, -1.8, 0.0, -3.0),        new(4.20, 8.95, 0.3),   4.0, 2.5,  1.5),
+            (new(6.75, 1.2, 1.35, 3.0, -10.0),  new(1.65, -0.5, 0.0, -3.0),        new(1.90, 9.00, 0.35), -5.0, 3.0, -3.5),
+            (new(6.75, -1.2, 0.0, 3.0),         new(1.65, 2.1, 1.10, -3.0, +14.0), new(6.40, 8.90, 0.45),  5.0, 2.5,  3.5),
+            // Wide dynamic combat pose + crouch
+            (new(7.65, 19.2, 0.0, 26.0),        new(1.45, 16.2, 0.0, -10.0),       new(4.55, 8.35, 17.7), 14.0, 4.0, -2.5),
+            (new(7.65, 19.2, 0.0, 26.0),        new(1.45, 16.2, 0.0, -10.0),       new(4.55, 7.60, 17.7), 16.0, 6.0, -3.0),
+            // Heel-first & toe-off extremes on uneven terrain
+            (new(3.8,  5.0, 0.0, 12.0, -12.0),  new(-1.8, 3.2, 0.0, -8.0, +16.0),  new(1.00, 8.85, 4.1),   8.0, 2.0,  1.0),
+            (new(2.8,  8.5, 0.8, -5.0, +12.0),  new(-2.4, 7.0, 0.0,  4.0,  -8.0),  new(0.20, 9.10, 7.7),  -6.0, 3.5, -2.0),
+            (new(4.5, -6.0, 0.0, 18.0,  0.0, 4),new(-1.5,-7.5, 0.0,-14.0,  0.0,-4),new(1.50, 8.55,-6.75), 10.0, 4.0,  0.0),
+            (new(5.2, 12.0, 0.0, 24.0),         new(-0.8,10.0, 0.5, -12.0),        new(2.20, 8.80, 11.0), 12.0, 3.0,  2.0),
+        };
+
+        for (int pass = 0; pass < 2; pass++)
+        {
+            Func<double, double, double> sampler = pass == 0 ? (_, _) => 0.0 : UnevenGround;
+            foreach (var tc in testCases)
+            {
+                var res = AtlasLegIkSolver.Solve(
+                    tc.L, tc.R, tc.Pelvis, tc.Pitch, tc.Yaw, tc.Roll,
+                    AtlasMechPose.NeutralStanding, sampler);
+
+                double expectedLG = AtlasLegIkSolver.SampleFootGroundY(tc.L.WorldX, tc.L.WorldZ, tc.L.FootYawDeg, sampler);
+                double expectedRG = AtlasLegIkSolver.SampleFootGroundY(tc.R.WorldX, tc.R.WorldZ, tc.R.FootYawDeg, sampler);
+
+                // Exact ankle XZ alignment (< 2 mm!)
+                Vec3 lAnkle = res.WorldState.LeftLowerLeg.TransformPoint(Vec3.Zero);
+                Vec3 rAnkle = res.WorldState.RightLowerLeg.TransformPoint(Vec3.Zero);
+                Assert.True(System.Math.Abs(lAnkle.X - tc.L.WorldX) < 0.002, $"Left ankle X drift: {lAnkle.X} vs {tc.L.WorldX}");
+                Assert.True(System.Math.Abs(lAnkle.Z - tc.L.WorldZ) < 0.002, $"Left ankle Z drift: {lAnkle.Z} vs {tc.L.WorldZ}");
+                Assert.True(System.Math.Abs(rAnkle.X - tc.R.WorldX) < 0.002, $"Right ankle X drift: {rAnkle.X} vs {tc.R.WorldX}");
+                Assert.True(System.Math.Abs(rAnkle.Z - tc.R.WorldZ) < 0.002, $"Right ankle Z drift: {rAnkle.Z} vs {tc.R.WorldZ}");
+
+                // Exact ground contact & clearance (< 2 mm!)
+                double expectedLY = expectedLG + tc.L.ClearanceY;
+                double expectedRY = expectedRG + tc.R.ClearanceY;
+                Assert.True(System.Math.Abs(res.LeftFoot.LowestSoleY - expectedLY) < 0.002,
+                    $"Left sole Y {res.LeftFoot.LowestSoleY:F4} != expected {expectedLY:F4}");
+                Assert.True(System.Math.Abs(res.RightFoot.LowestSoleY - expectedRY) < 0.002,
+                    $"Right sole Y {res.RightFoot.LowestSoleY:F4} != expected {expectedRY:F4}");
+
+                // Knees never hyperextend or bend backwards
+                Assert.InRange(res.Pose.LeftKneePitchDeg,  4.0, 115.0);
+                Assert.InRange(res.Pose.RightKneePitchDeg, 4.0, 115.0);
+            }
+        }
+    }
+
+    [Fact]
+    public void AtlasFullMarchAndAlphaStrike_LocksFeetZeroSlipTriggersGroundHitsAndFiresAlphaStrike()
+    {
+        string? atlasDir = FindAtlasModelDir();
+        if (atlasDir is null) return;
+
+        var cfg = new FilmProjectConfig
+        {
+            ScenarioId = "atlas_march_and_alpha_strike",
+            DurationSeconds = 14.0,
+            Fps = 15,
+            Seed = 99,
+            ModelBaseDirectory = atlasDir
+        };
+        var dir = (AtlasShowcaseDirector)FilmStudioRegistry.CreateDirector(cfg);
+        Assert.Equal(AtlasClipKind.FullMarchAndAlphaStrike, dir.ClipKind);
+        Assert.Equal(210, dir.Frames.Count);
+
+        var plantedLockedAnchors = new List<Vec3>(2);
+        int combatStartFrame = (int)(dir.Frames.Count * (15.6 / 28.0));
+
+        for (int f = 0; f < dir.Frames.Count; f++)
+        {
+            var footDraws = dir.Frames[f].Meshes.Where(m => m.AssetId == AtlasFilmActor.FootAsset).ToList();
+            Assert.Equal(2, footDraws.Count);
+
+            double y0 = AtlasMechRig.ComputeFootLowestSoleY(footDraws[0].ModelMatrix);
+            double y1 = AtlasMechRig.ComputeFootLowestSoleY(footDraws[1].ModelMatrix);
+
+            // Never sink below boulevard concrete (Y = 0), and at least one foot is always planted!
+            Assert.True(y0 >= -0.015 && y1 >= -0.015, $"Frame {f}: foot sunk below ground (y0={y0:F4}, y1={y1:F4})");
+            Assert.True(System.Math.Min(y0, y1) <= 0.025, $"Frame {f}: both feet floating (y0={y0:F4}, y1={y1:F4})");
+
+            // Once in Dynamic Combat Pose & Alpha Strike, BOTH feet remain simultaneously planted with zero XZ slip
+            if (f >= combatStartFrame)
+            {
+                Assert.True(y0 <= 0.025 && y1 <= 0.025, $"Combat frame {f}: foot lifted during alpha strike (y0={y0:F4}, y1={y1:F4})");
+                var p0 = AtlasMechRig.ComputeFootSoleCenter(footDraws[0].ModelMatrix);
+                var p1 = AtlasMechRig.ComputeFootSoleCenter(footDraws[1].ModelMatrix);
+                if (plantedLockedAnchors.Count == 0)
+                {
+                    plantedLockedAnchors.Add(p0);
+                    plantedLockedAnchors.Add(p1);
+                }
+                else
+                {
+                    double slip0 = System.Math.Sqrt(System.Math.Pow(p0.X - plantedLockedAnchors[0].X, 2) + System.Math.Pow(p0.Z - plantedLockedAnchors[0].Z, 2));
+                    double slip1 = System.Math.Sqrt(System.Math.Pow(p1.X - plantedLockedAnchors[1].X, 2) + System.Math.Pow(p1.Z - plantedLockedAnchors[1].Z, 2));
+                    Assert.True(slip0 < 0.01 && slip1 < 0.01, $"Combat frame {f}: foot slipped (slip0={slip0:F4}, slip1={slip1:F4})");
+                }
+            }
+        }
+
+        Assert.True(dir.AudioEvents.Count(e => e.Kind == FilmAudioEventKind.AtlasFootstepHeavy) >= 7,
+            "Expected >= 7 ground-hit footstep audio events from march + combat pivot");
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.AtlasMediumLaser);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.AtlasAc20Cannon);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.AtlasMissileSalvo);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.AtlasTargetDetonation);
+    }
+
+    [Fact]
+    public void AtlasMissiles_StabilizeNoseFirstAlongVelocityVectorAndStrikeTargetHeadOn()
+    {
+        // 1. Verify BuildOrientedMatrix locks local +Z nose onto unitForward across steep climbs, dives, and roll
+        Vec3[] dirs =
+        [
+            new Vec3(0.35, 0.70, 0.62).Normalized(),
+            new Vec3(-0.42, -0.65, 0.63).Normalized(),
+            new Vec3(0.0, 0.99, 0.14).Normalized(),
+            new Vec3(0.18, -0.45, 0.87).Normalized()
+        ];
+        foreach (var d in dirs)
+        {
+            foreach (double roll in new[] { 0.0, 45.0, 180.0, 540.0, 1080.0 })
+            {
+                Mat4 m = AtlasShowcaseDirector.BuildOrientedMatrix(new Vec3(4, 12, 30), d, roll);
+                Vec3 nose = m.TransformDirection(Vec3.UnitZ).Normalized();
+                double dot = Vec3.Dot(nose, d);
+                Assert.True(dot > 0.9999, $"Missile nose {nose} misaligned from velocity {d} (dot={dot:F6}, roll={roll})");
+            }
+        }
+
+        // 2. Verify EvaluateGuidedCubic exits cleanly along canted launcher tube and dives nose-first at impact
+        Vec3 p0 = new(2.2, 13.0, 21.0);
+        Vec3 launchDir = new Vec3(-0.34, 0.21, 0.91).Normalized();
+        Vec3 p3 = new(6.5, 4.8, 107.2);
+        Vec3 p1 = p0 + launchDir * 18.0;
+        Vec3 p2 = p3 + new Vec3(0.6, 16.0, -26.0);
+        var (_, fwdStart) = AtlasShowcaseDirector.EvaluateGuidedCubic(p0, p1, p2, p3, 0.0);
+        var (_, fwdEnd)   = AtlasShowcaseDirector.EvaluateGuidedCubic(p0, p1, p2, p3, 1.0);
+        Assert.True(Vec3.Dot(fwdStart, launchDir) > 0.999, $"Launch exit tangent {fwdStart} vs launcher {launchDir}");
+        Assert.True(Vec3.Dot(fwdEnd, (p3 - p2).Normalized()) > 0.999, $"Terminal dive tangent {fwdEnd}");
+
+        // 3. Simulate full scenario and verify every in-flight SalvoRocket faces nose-first along velocity -> bunker
+        string? atlasDir = FindAtlasModelDir();
+        if (atlasDir is null) return;
+
+        var cfg = new FilmProjectConfig
+        {
+            ScenarioId = "atlas_march_and_alpha_strike",
+            DurationSeconds = 14.0,
+            Fps = 15,
+            Seed = 1337,
+            ModelBaseDirectory = atlasDir
+        };
+        var dir = (AtlasShowcaseDirector)FilmStudioRegistry.CreateDirector(cfg);
+
+        int checkedMissiles = 0;
+        int terminalChecked = 0;
+        int salvoStartFrame = (int)(dir.Frames.Count * (22.35 / 28.0));
+        int terminalFrame   = (int)(dir.Frames.Count * (25.80 / 28.0));
+        for (int f = salvoStartFrame; f < dir.Frames.Count; f++)
+        {
+            foreach (var draw in dir.Frames[f].Meshes.Where(m => m.AssetId == AtlasCitadelEnvironment.SalvoRocketAssetId))
+            {
+                checkedMissiles++;
+                Vec3 nose = draw.ModelMatrix.TransformDirection(Vec3.UnitZ).Normalized();
+                Assert.True(nose.Z > 0.55, $"Frame {f}: missile pointing sideways/backwards (nose={nose})");
+                if (f >= terminalFrame)
+                {
+                    terminalChecked++;
+                    Assert.True(nose.Z > 0.55 && nose.Y < 0.05, $"Terminal frame {f}: missile not diving nose-first into target (nose={nose})");
+                }
+            }
+        }
+        Assert.True(checkedMissiles > 20, "Expected in-flight salvo rockets during salvo window");
+        Assert.True(terminalChecked > 5, "Expected terminal-phase rockets diving nose-first into bunker");
     }
 
     private static string? FindAtlasModelDir()

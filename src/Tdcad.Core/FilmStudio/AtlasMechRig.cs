@@ -174,15 +174,26 @@ public static class AtlasMechRig
 {
     public const string HeroPoseFileName = "AtlasMW4_HeroPose.tdcad";
 
-    // Exact local joint offsets matching our modernized builders to 0.0001 m!
-    private static readonly Vec3 PelvisToTorsoWaist      = new(0.0, AtlasHipsBuilder.WaistTurntableTopY, 0.04);
-    private static readonly Vec3 PelvisToLeftHipBall     = new( AtlasHipsBuilder.HipBallHalfSpacingX, 0.0, 0.0);
-    private static readonly Vec3 PelvisToRightHipBall    = new(-AtlasHipsBuilder.HipBallHalfSpacingX, 0.0, 0.0);
+    public const double NeutralPelvisHeightY = 9.5625;
 
-    private static readonly Vec3 LeftHipToKnee           = new( AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0);
-    private static readonly Vec3 RightHipToKnee          = new(-AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0);
-    private static readonly Vec3 LowerLegAnkleToKnee     = AtlasLowerLegBuilder.KneePivotLocal; // (0, +3.35, +0.02)
-    private static readonly Vec3 FootOriginToAnkle       = new(1.125, 0.12, -1.22);
+    // Exact local joint offsets matching our modernized builders to 0.0001 m!
+    public static readonly Vec3 PelvisToTorsoWaist      = new(0.0, AtlasHipsBuilder.WaistTurntableTopY, 0.04);
+    public static readonly Vec3 PelvisToLeftHipBall     = new( AtlasHipsBuilder.HipBallHalfSpacingX, 0.0, 0.0);
+    public static readonly Vec3 PelvisToRightHipBall    = new(-AtlasHipsBuilder.HipBallHalfSpacingX, 0.0, 0.0);
+
+    public static readonly Vec3 LeftHipToKnee           = new( AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0);
+    public static readonly Vec3 RightHipToKnee          = new(-AtlasUpperLegBuilder.FemurLateralOffset, -AtlasUpperLegBuilder.HipToKneeDropY, 0.0);
+    public static readonly Vec3 LowerLegAnkleToKnee     = AtlasLowerLegBuilder.KneePivotLocal; // (0, +3.35, +0.02)
+    public static readonly Vec3 FootOriginToAnkle       = new(1.125, 0.12, -1.22);
+
+    /// <summary>The four ground-contact points along the foot sole in Foot local space.</summary>
+    public static readonly Vec3[] SoleContactLocalPoints =
+    [
+        new(1.125, AtlasFootBuilder.GroundY,  2.20),
+        new(1.125, AtlasFootBuilder.GroundY, -3.35),
+        new(0.000, AtlasFootBuilder.GroundY,  1.80),
+        new(2.250, AtlasFootBuilder.GroundY,  1.80)
+    ];
 
     private static readonly Vec3 TorsoToLeftShoulder     = new( 3.28, 4.35, 0.18);
     private static readonly Vec3 TorsoToRightShoulder    = new(-3.28, 4.35, 0.18);
@@ -207,7 +218,7 @@ public static class AtlasMechRig
     private static AtlasRigWorldState EvaluateInternal(AtlasMechPose pose, double verticalShiftY)
     {
         // 1. Pelvis Root
-        Vec3 rootPos = new(pose.PelvisOffset.X, pose.PelvisOffset.Y + 9.5625 + verticalShiftY, pose.PelvisOffset.Z);
+        Vec3 rootPos = new(pose.PelvisOffset.X, pose.PelvisOffset.Y + NeutralPelvisHeightY + verticalShiftY, pose.PelvisOffset.Z);
         Mat4 mPelvis = Mat4.FromTRS(rootPos, new Vec3(pose.PelvisPitchDeg, pose.PelvisYawDeg, pose.PelvisRollDeg), Vec3.One);
 
         // 2. Left Leg Chain: Pelvis -> Hip Ball -> Knee -> Ankle -> Foot
@@ -328,23 +339,21 @@ public static class AtlasMechRig
             * Mat4.Translation(-FootOriginToAnkle);
     }
 
-    private static double ComputeFootLowestSoleY(Mat4 mFoot)
+    /// <summary>Computes the lowest Y coordinate across the four ground-contact points of the foot sole.</summary>
+    public static double ComputeFootLowestSoleY(Mat4 mFoot)
     {
         double minY = double.PositiveInfinity;
-        Vec3[] solePts =
-        [
-            new(1.125, AtlasFootBuilder.GroundY,  2.20),
-            new(1.125, AtlasFootBuilder.GroundY, -3.35),
-            new(0.000, AtlasFootBuilder.GroundY,  1.80),
-            new(2.250, AtlasFootBuilder.GroundY,  1.80)
-        ];
-        foreach (var p in solePts)
+        foreach (var p in SoleContactLocalPoints)
         {
             double y = mFoot.TransformPoint(p).Y;
             if (y < minY) minY = y;
         }
         return minY;
     }
+
+    /// <summary>Computes the world-space center of the foot sole pressure patch.</summary>
+    public static Vec3 ComputeFootSoleCenter(Mat4 mFoot) =>
+        mFoot.TransformPoint(new Vec3(AtlasFootBuilder.Cx, AtlasFootBuilder.GroundY, -0.55));
 
     /// <summary>
     /// Exports a fully rigged, independently posed <c>.tdcad</c> assembly (such as <c>AtlasMW4_HeroPose.tdcad</c>)

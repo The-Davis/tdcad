@@ -63,6 +63,7 @@ public static class FilmStudioRegistry
 
     public static IReadOnlyList<FilmScenarioInfo> Scenarios { get; } =
     [
+        AtlasShowcaseDirector.FullMarchAndAlphaStrikeMetadata,
         AtlasShowcaseDirector.CitadelMarchMetadata,
         AtlasShowcaseDirector.AmsInterceptMetadata,
         AtlasShowcaseDirector.AlphaStrikeMetadata,
@@ -89,6 +90,7 @@ public static class FilmStudioRegistry
     {
         return config.ScenarioId.ToLowerInvariant() switch
         {
+            "atlas_march_and_alpha_strike"=> new AtlasShowcaseDirector(config, AtlasClipKind.FullMarchAndAlphaStrike, cachedAssets),
             "atlas_citadel_march"         => new AtlasShowcaseDirector(config, AtlasClipKind.CitadelMarch, cachedAssets),
             "atlas_ams_intercept"         => new AtlasShowcaseDirector(config, AtlasClipKind.AmsIntercept, cachedAssets),
             "atlas_alpha_strike"          => new AtlasShowcaseDirector(config, AtlasClipKind.AlphaStrike,  cachedAssets),
