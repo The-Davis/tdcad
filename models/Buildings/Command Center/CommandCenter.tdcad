@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: CommandCenter.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER commandcenter
+LAYER commandcentermainhall
+LAYER commandcentermonolith
+LAYER commandcentersidewing
+LAYER commandcentertower
+
+# --- Preserved External Sub-Model References (6) ---
+REF CommandCenterMainHall.tdcad POS 0.5625 -1.8 0 LAYER commandcentermainhall
+REF CommandCenterTower.tdcad POS 0.5625 -1.8 -1.5 LAYER commandcentertower
+REF CommandCenterSideWing.tdcad POS 0.5625 -1.8 0 LAYER commandcentersidewing
+REF CommandCenterMonolith.tdcad POS 17.0625 -1.65 -5.0625 LAYER commandcentermonolith
+REF CommandCenterMonolith.tdcad POS -15.5625 -1.65 -5.0625 ROT 180 0 -180 LAYER commandcentermonolith
+REF CommandCenterSideWing.tdcad POS 0.9375 -1.8 -10.125 ROT 180 0 -180 LAYER commandcentersidewing
+

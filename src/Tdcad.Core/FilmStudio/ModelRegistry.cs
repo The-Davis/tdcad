@@ -1033,6 +1033,726 @@ public sealed class ModelRegistry
                     "AtlasMW4-Foot_Modernized.tdcad",
                     "AtlasMW4-AMS_Modernized.tdcad"
                 ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "air_control_tower",
+                DisplayName = "Air Control Tower",
+                Role = "Airfield Control Tower",
+                RelativeModelPath = "Buildings/Air Control Tower/AirControlTower.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.849,
+                HullLengthMeters = 10.849,
+                RawLduLength = 578.61,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(16.661, 17.100, 10.849),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Air Control Tower imported from AirControlTower.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 3144x.dat. " +
+                    "Measures 10.85 m length x 16.66 m width x 17.10 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bt_gun_turret",
+                DisplayName = "BT Gun Turret",
+                Role = "Defensive Gun Turret",
+                RelativeModelPath = "Buildings/BT Gun Turret/BTGunTurret.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.000,
+                HullLengthMeters = 6.000,
+                RawLduLength = 320.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.227, 2.838, 6.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale BT Gun Turret imported from BTGunTurret.dat at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 6.00 m length x 6.23 m width x 2.84 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bt_missile_turret",
+                DisplayName = "BT Missile Turret",
+                Role = "Defensive Missile Turret",
+                RelativeModelPath = "Buildings/BT Gun Turret/BTMissileTurret.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.000,
+                HullLengthMeters = 6.000,
+                RawLduLength = 319.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.000, 3.141, 6.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale BT Missile Turret imported from BTMissileTurret.dat at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 6.00 m length x 6.00 m width x 3.14 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "clan_admin_building",
+                DisplayName = "Clan Admin Building",
+                Role = "Clan Administration Complex",
+                RelativeModelPath = "Buildings/Clan Admin Building/ClanAdminBuilding.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.736,
+                HullLengthMeters = 14.736,
+                RawLduLength = 785.92,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(21.128, 12.375, 14.736),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Clan Admin Building imported from ClanAdminBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining custom 7930x.dat and preserving 5 modular submodels. " +
+                    "Measures 14.74 m length x 21.13 m width x 12.38 m height.",
+                Submodels =
+                [
+                    "ClanAdmin-Dome.tdcad",
+                    "Tree1.tdcad",
+                    "Staisright.tdcad",
+                    "stairsleft.tdcad",
+                    "Clanwarrior.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "command_center",
+                DisplayName = "Command Center",
+                Role = "Base Command Complex",
+                RelativeModelPath = "Buildings/Command Center/CommandCenter.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 34.500,
+                HullLengthMeters = 34.500,
+                RawLduLength = 1840.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(34.500, 26.588, 34.500),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Command Center imported from CommandCenter.dat at 0.01875 m/LDU (1:1 meters), inlining custom 3939x.dat, 43708.dat, and 73435x.dat, substituting 4740.dat for missing 214.dat, and preserving 4 modular submodels. " +
+                    "Measures 34.50 m length x 34.50 m width x 26.59 m height.",
+                Submodels =
+                [
+                    "CommandCenterMainHall.tdcad",
+                    "CommandCenterTower.tdcad",
+                    "CommandCenterSideWing.tdcad",
+                    "CommandCenterMonolith.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "component_warehouse",
+                DisplayName = "Component Warehouse",
+                Role = "Logistics & Supply Warehouse",
+                RelativeModelPath = "Buildings/Component Warehouse/ComponentWarehouse.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 16.500,
+                HullLengthMeters = 16.500,
+                RawLduLength = 880.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(25.500, 5.700, 16.500),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Component Warehouse imported from ComponentWarehouse.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 16.50 m length x 25.50 m width x 5.70 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "container_stack",
+                DisplayName = "Container Stack",
+                Role = "Cargo Container Stack",
+                RelativeModelPath = "Buildings/Container Stack/ContainerStack.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.000,
+                HullLengthMeters = 15.000,
+                RawLduLength = 800.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.750, 7.800, 15.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Container Stack imported from ArtyCrate.mpd at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 15.00 m length x 6.75 m width x 7.80 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "elemental_barracks",
+                DisplayName = "Elemental Barracks",
+                Role = "Elemental Troop Barracks",
+                RelativeModelPath = "Buildings/Elemental Barracks/ElementalBarracks.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 22.957,
+                HullLengthMeters = 22.957,
+                RawLduLength = 1224.38,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(15.000, 8.576, 22.957),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Elemental Barracks imported from ElementalBarracks.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat and preserving ClanElementalArmor.tdcad submodel. " +
+                    "Measures 22.96 m length x 15.00 m width x 8.58 m height.",
+                Submodels =
+                [
+                    "ClanElementalArmor.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "farmhouse",
+                DisplayName = "Farmhouse",
+                Role = "Civilian Farmhouse",
+                RelativeModelPath = "Buildings/Farmhouse/Farmhouse.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.375,
+                HullLengthMeters = 15.375,
+                RawLduLength = 820.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(17.006, 6.525, 15.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Farmhouse imported from Farmhouse.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 15.38 m length x 17.01 m width x 6.53 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "fighter_hangar",
+                DisplayName = "Fighter Hangar",
+                Role = "Aerospace Fighter Hangar",
+                RelativeModelPath = "Buildings/Fighter Hangar/FighterHanger.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 29.625,
+                HullLengthMeters = 29.625,
+                RawLduLength = 1580.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(21.000, 9.825, 29.625),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Fighter Hangar imported from FighterHanger.ldr at 0.01875 m/LDU (1:1 meters), inlining 41883.dat and preserving Sholagar.tdcad & AerospacePilot.tdcad submodels. " +
+                    "Measures 29.63 m length x 21.00 m width x 9.83 m height.",
+                Submodels =
+                [
+                    "Sholagar.tdcad",
+                    "AerospacePilot.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "gas_tank",
+                DisplayName = "Gas Tank",
+                Role = "Industrial Storage Tank",
+                RelativeModelPath = "Buildings/Gas Tank/GasTank.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.875,
+                HullLengthMeters = 7.875,
+                RawLduLength = 420.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.500, 7.350, 7.875),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Gas Tank imported from GasTank.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 7.88 m length x 4.50 m width x 7.35 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "gate_control",
+                DisplayName = "Gate Control",
+                Role = "Perimeter Gate Control",
+                RelativeModelPath = "Buildings/Gate Control/GateControl.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 5.250,
+                HullLengthMeters = 5.250,
+                RawLduLength = 280.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(10.125, 15.938, 5.250),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Gate Control tower imported from GateControl.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 5.25 m length x 10.13 m width x 15.94 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hazmat_tank_and_sphere",
+                DisplayName = "HazMat Tank & Sphere",
+                Role = "Hazardous Material Storage",
+                RelativeModelPath = "Buildings/HazMat Sphere/TankAndSphere.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.711,
+                HullLengthMeters = 14.711,
+                RawLduLength = 784.59,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(15.248, 10.500, 14.711),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale HazMat Tank & Sphere assembly imported from TankAndSphere.ldr at 0.01875 m/LDU (1:1 meters), substituting 4070.dat for 4070p01.dat and preserving FuelTank.tdcad & HazMat-Sphere.tdcad submodels. " +
+                    "Measures 14.71 m length x 15.25 m width x 10.50 m height.",
+                Submodels =
+                [
+                    "FuelTank.tdcad",
+                    "HazMat-Sphere.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "heavy_gate",
+                DisplayName = "Heavy Gate",
+                Role = "Fortified Perimeter Gate",
+                RelativeModelPath = "Buildings/Heavy Gate/HeavyGate.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.500,
+                HullLengthMeters = 10.500,
+                RawLduLength = 560.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(25.500, 12.300, 10.500),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Heavy Gate imported from HeavyGate.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 10.50 m length x 25.50 m width x 12.30 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "heavy_wall_segment",
+                DisplayName = "Heavy Wall Segment",
+                Role = "Fortified Perimeter Wall",
+                RelativeModelPath = "Buildings/Heavy Wall/HeavyWallSegment.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.500,
+                HullLengthMeters = 10.500,
+                RawLduLength = 560.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(25.500, 12.300, 10.500),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Heavy Wall segment imported from HeavyWallSegment.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 10.50 m length x 25.50 m width x 12.30 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "heavy_wall_corner",
+                DisplayName = "Heavy Wall Corner",
+                Role = "Fortified Wall Corner",
+                RelativeModelPath = "Buildings/Heavy Wall Corner/HeavyWallCornerpiece.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 19.125,
+                HullLengthMeters = 19.125,
+                RawLduLength = 1020.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(19.125, 12.300, 19.125),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Heavy Wall cornerpiece imported from HeavyWallCornerpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 19.13 m length x 19.13 m width x 12.30 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "heavy_wall_end",
+                DisplayName = "Heavy Wall End",
+                Role = "Fortified Wall Endpiece",
+                RelativeModelPath = "Buildings/Heavy Wall End/HeavyWallEndpiece.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.500,
+                HullLengthMeters = 10.500,
+                RawLduLength = 560.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.000, 12.300, 10.500),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Heavy Wall endpiece imported from HeavyWallEndpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 10.50 m length x 12.00 m width x 12.30 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "heavy_wall_t_piece",
+                DisplayName = "Heavy Wall T-Piece",
+                Role = "Fortified Wall Junction",
+                RelativeModelPath = "Buildings/Heavy Wall T-Piece/HeavyWallTpiece.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 19.125,
+                HullLengthMeters = 19.125,
+                RawLduLength = 1020.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(27.750, 12.300, 19.125),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Heavy Wall T-piece junction imported from HeavyWallTpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 19.13 m length x 27.75 m width x 12.30 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "house_with_pool",
+                DisplayName = "House with Pool",
+                Role = "Civilian Residence",
+                RelativeModelPath = "Buildings/House with Pool/House-with-pool.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 23.625,
+                HullLengthMeters = 23.625,
+                RawLduLength = 1260.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(22.790, 8.550, 23.625),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale House with Pool imported from House-with-pool.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 23.63 m length x 22.79 m width x 8.55 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hpg_station",
+                DisplayName = "HPG Station",
+                Role = "HyperPulse Generator Facility",
+                RelativeModelPath = "Buildings/HPG/HPG.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 19.741,
+                HullLengthMeters = 19.741,
+                RawLduLength = 1052.85,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(20.760, 18.863, 19.741),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale HPG Station imported from HPG.dat at 0.01875 m/LDU (1:1 meters), inlining custom 42060/42061/50304/50304s01/50305 parts, resolving official 45729.dat dish, and preserving 8 modular submodels. " +
+                    "Measures 19.74 m length x 20.76 m width x 18.86 m height.",
+                Submodels =
+                [
+                    "HPG-Center.tdcad",
+                    "HPG-Antenna.tdcad",
+                    "HPG-Dish.tdcad",
+                    "HPG-Wing-A.tdcad",
+                    "HPG-CenterPanel.tdcad",
+                    "HPG-Wall-B.tdcad",
+                    "HPG-Wall-A.tdcad",
+                    "HPG-Wing-B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hq_building",
+                DisplayName = "HQ Building",
+                Role = "Military Headquarters",
+                RelativeModelPath = "Buildings/HQ/HQ.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.588,
+                HullLengthMeters = 13.588,
+                RawLduLength = 724.71,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(16.650, 15.820, 13.588),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale HQ Building imported from HQ.ldr at 0.01875 m/LDU (1:1 meters), inlining 2454dg/2875dg/3660dg/3660s01dg/3754dg/4216dg/4460red/30249dg parts and preserving 5 modular submodels. " +
+                    "Measures 13.59 m length x 16.65 m width x 15.82 m height.",
+                Submodels =
+                [
+                    "HQ-building.dat.tdcad",
+                    "HQ-dish.tdcad",
+                    "HQ-supportA.tdcad",
+                    "HQ-supportB.tdcad",
+                    "HQ-windows.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "large_gate_control",
+                DisplayName = "Large Gate Control",
+                Role = "Heavy Perimeter Gate Control",
+                RelativeModelPath = "Buildings/Large Gate Control/LargeGateControl.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 5.250,
+                HullLengthMeters = 5.250,
+                RawLduLength = 280.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(10.875, 15.047, 5.250),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Large Gate Control tower imported from LargeGateControl.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 5.25 m length x 10.88 m width x 15.05 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "main_power_generator",
+                DisplayName = "Main Power Generator",
+                Role = "Base Fusion Power Plant",
+                RelativeModelPath = "Buildings/Main Power Generator/PowerGenerator.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 20.250,
+                HullLengthMeters = 20.250,
+                RawLduLength = 1080.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(21.000, 10.575, 20.250),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Main Power Generator imported from PowerGenerator.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat. " +
+                    "Measures 20.25 m length x 21.00 m width x 10.58 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mechbay",
+                DisplayName = "Mechbay",
+                Role = "BattleMech Repair & Gantry Bay",
+                RelativeModelPath = "Buildings/Mechbay/Mechbay.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 18.443,
+                HullLengthMeters = 18.443,
+                RawLduLength = 983.65,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(21.135, 14.400, 18.443),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Mechbay imported from Mechbay.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 18.44 m length x 21.14 m width x 14.40 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mechwarrior_barracks",
+                DisplayName = "Mechwarrior Barracks",
+                Role = "MechWarrior Quarters",
+                RelativeModelPath = "Buildings/Mechwarrior Barracks/MechwarriorBarracks.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 18.000,
+                HullLengthMeters = 18.000,
+                RawLduLength = 960.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(18.188, 11.719, 18.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Mechwarrior Barracks imported from MechwarriorBarracks.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 18.00 m length x 18.19 m width x 11.72 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mission_control",
+                DisplayName = "Mission Control",
+                Role = "Tactical Mission Control",
+                RelativeModelPath = "Buildings/Mission Control/MissionControl.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 24.000,
+                HullLengthMeters = 24.000,
+                RawLduLength = 1280.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(27.375, 6.225, 24.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Mission Control building imported from MissionControl.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 24.00 m length x 27.38 m width x 6.23 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "orbital_power_uplink",
+                DisplayName = "Orbital Power Uplink",
+                Role = "Orbital Power & HPG Uplink",
+                RelativeModelPath = "Buildings/Orbital Power Uplink/HPGBuilding.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 17.040,
+                HullLengthMeters = 17.040,
+                RawLduLength = 908.78,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(21.614, 19.791, 17.040),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Orbital Power Uplink imported from HPGBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining 3185x/4476x/7930x parts and preserving PowerGenerator.tdcad & HPGDish.tdcad submodels. " +
+                    "Measures 17.04 m length x 21.61 m width x 19.79 m height.",
+                Submodels =
+                [
+                    "PowerGenerator.tdcad",
+                    "HPGDish.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "perimeter_alarm",
+                DisplayName = "Perimeter Alarm",
+                Role = "Perimeter Sensor Tower",
+                RelativeModelPath = "Buildings/Perimeter Alarm/PerimeterAlarm.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 3.750,
+                HullLengthMeters = 3.750,
+                RawLduLength = 200.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.250, 9.244, 3.750),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Perimeter Alarm tower imported from PerimeterAlarm.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 3.75 m length x 5.25 m width x 9.24 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "primus_palace",
+                DisplayName = "Primus Palace",
+                Role = "ComStar Primus Citadel",
+                RelativeModelPath = "Buildings/Primus Palace/PrimusPalace.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 33.750,
+                HullLengthMeters = 33.750,
+                RawLduLength = 1800.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(33.750, 35.962, 33.750),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Primus Palace imported from PrimusPalace.dat at 0.01875 m/LDU (1:1 meters), preserving PrimusPalacePillar.tdcad & ComStarPrimus2.tdcad submodels. " +
+                    "Measures 33.75 m length x 33.75 m width x 35.96 m height.",
+                Submodels =
+                [
+                    "PrimusPalacePillar.tdcad",
+                    "ComStarPrimus2.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "resource_bunker",
+                DisplayName = "Resource Bunker",
+                Role = "Armored Supply & Fuel Bunker",
+                RelativeModelPath = "Buildings/Resource Bunker/ResourceBunker.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.000,
+                HullLengthMeters = 15.000,
+                RawLduLength = 800.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.578, 4.275, 15.000),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Resource Bunker imported from ResourceBunker.ldr at 0.01875 m/LDU (1:1 meters), substituting 3004p01.dat for m3004p01.dat and preserving FuelTruck.tdcad submodel. " +
+                    "Measures 15.00 m length x 12.58 m width x 4.28 m height.",
+                Submodels =
+                [
+                    "FuelTruck.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "service_vehicle",
+                DisplayName = "Service Vehicle",
+                Role = "Airfield Support Vehicle",
+                RelativeModelPath = "Buildings/Service Vehicle/ServiceVehicle.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 4.012,
+                HullLengthMeters = 4.012,
+                RawLduLength = 214.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(2.250, 2.231, 4.012),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Service Vehicle imported from ServiceVehicle.ldr at 0.01875 m/LDU (1:1 meters), inlining s8.dat. " +
+                    "Measures 4.01 m length x 2.25 m width x 2.23 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "support_building",
+                DisplayName = "Support Building",
+                Role = "Base Support Facility",
+                RelativeModelPath = "Buildings/Support Building/SupportBuilding.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.844,
+                HullLengthMeters = 12.844,
+                RawLduLength = 685.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.625, 5.100, 12.844),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Support Building imported from SupportBuilding.ldr at 0.01875 m/LDU (1:1 meters). " +
+                    "Measures 12.84 m length x 11.63 m width x 5.10 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "turret_control",
+                DisplayName = "Turret Control",
+                Role = "Defensive Turret Control Tower",
+                RelativeModelPath = "Buildings/Turret Control/TurretControl.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.594,
+                HullLengthMeters = 7.594,
+                RawLduLength = 405.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.875, 14.835, 7.594),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Turret Control tower imported from TurretControl.ldr at 0.01875 m/LDU (1:1 meters), stripping 2 invalid MLCad Unknown placeholders. " +
+                    "Measures 7.59 m length x 7.88 m width x 14.84 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "underground_bunker",
+                DisplayName = "Underground Bunker",
+                Role = "Hardened Underground Bunker",
+                RelativeModelPath = "Buildings/Underground Bunker/UndergroundBunker.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 20.250,
+                HullLengthMeters = 20.250,
+                RawLduLength = 1080.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(18.000, 5.550, 20.250),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Underground Bunker imported from UndergroundBunker.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 6187x.dat. " +
+                    "Measures 20.25 m length x 18.00 m width x 5.55 m height.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "vehicle_hangar",
+                DisplayName = "Vehicle Hangar",
+                Role = "Combat Vehicle Hangar",
+                RelativeModelPath = "Buildings/Vehicle Hangar/Vehiclehangar.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.762,
+                HullLengthMeters = 13.762,
+                RawLduLength = 734.00,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.000, 5.175, 13.762),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                LengthNotes =
+                    "Minifig-scale Vehicle Hangar imported from Vehiclehangar.ldr at 0.01875 m/LDU (1:1 meters), preserving FuelTruck.tdcad submodel. " +
+                    "Measures 13.76 m length x 12.00 m width x 5.18 m height.",
+                Submodels =
+                [
+                    "FuelTruck.tdcad"
+                ]
             }
         ]
     };
