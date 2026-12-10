@@ -1158,6 +1158,50 @@ public sealed class FilmStudioTests
         }
     }
 
+    [Fact]
+    public void FilmAudioSampleBank_DemolitionChainAndBuildingBlastUseAllSixteenExplosionWavs()
+    {
+        string? expDir = FilmAudioSampleBank.ResolveExplosionsDirectory(AppContext.BaseDirectory);
+        if (expDir is null) return;
+
+        Assert.Equal(16, FilmAudioSampleBank.AllExplosionSamples.Length);
+        foreach (string stem in FilmAudioSampleBank.AllExplosionSamples)
+        {
+            var sample = FilmAudioSampleBank.TryGetSample(stem, expDir);
+            Assert.NotNull(sample);
+            Assert.Equal(22050, sample!.SampleRate);
+            Assert.True(sample.DurationSeconds > 1.0, $"Unexpected short explosion {stem} ({sample.DurationSeconds:F2}s)");
+        }
+
+        int sr = FilmAudioSynthesizer.SampleRate;
+        float[] l = new float[sr * 6];
+        float[] r = new float[sr * 6];
+        bool ok = FilmAudioSampleBank.TryMixChainedExplosions(
+            l, r, sr, ExplosionChainStyle.DemolitionChain,
+            startSeconds: 0.4, durationSeconds: 4.4, gain: 1.05f, pan: 0.05f, pitchScale: 1.0f,
+            rng: new Random(5150), explosionsDirectory: expDir);
+        Assert.True(ok);
+        Assert.True(l.Skip((int)(0.4 * sr)).Take(sr).Max(System.Math.Abs) > 0.1f, "Expected strong opening warhead hit in DemolitionChain");
+        Assert.True(l.Skip(2 * sr).Take(sr).Max(System.Math.Abs) > 0.05f, "Expected sustained mid-collapse blasts in DemolitionChain");
+        Assert.True(l.Skip((int)(3.5 * sr)).Take(sr).Max(System.Math.Abs) > 0.03f, "Expected late collapse tail blasts in DemolitionChain");
+
+        foreach (var kind in new[] { FilmAudioEventKind.BuildingDemolitionBlast, FilmAudioEventKind.SecondaryExplosion })
+        {
+            double dur = kind == FilmAudioEventKind.BuildingDemolitionBlast ? 4.40 : 1.80;
+            var ev = new FilmAudioEvent(0.3, kind, 1.15f, -0.1f, 1.0f, dur);
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(5.0, [], [ev], seed: 808);
+            int peak = pcm.Max(s => System.Math.Abs((int)s));
+            Assert.True(peak > 8_000, $"Expected loud WAV-chained audio for {kind}, got peak={peak}");
+        }
+
+        string modelsDir = ModelRegistry.ResolveModelsDirectory(AppContext.BaseDirectory);
+        string guidePath = Path.Combine(modelsDir, "Audio", "SOUND_CATALOGING_GUIDE.md");
+        Assert.True(File.Exists(guidePath), $"Missing cataloging guide at {guidePath}");
+        string guideText = File.ReadAllText(guidePath);
+        foreach (string term in new[] { "Stage 1", "Stage 7", "ReadPcm16Wav", "SOUND_LIBRARY.md", "WEAPON_SOUND_CATALOG.md" })
+            Assert.Contains(term, guideText);
+    }
+
     private static string? FindAtlasModelDir()
     {
         var cur = new DirectoryInfo(AppContext.BaseDirectory);

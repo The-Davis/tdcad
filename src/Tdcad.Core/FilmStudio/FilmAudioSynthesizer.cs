@@ -1122,6 +1122,17 @@ public static class FilmAudioSynthesizer
 
     private static void AddSecondaryExplosion(float[] left, float[] right, FilmAudioEvent ev, Random rng)
     {
+        if (FilmAudioSampleBank.TryMixChainedExplosions(
+                left, right, SampleRate,
+                ExplosionChainStyle.SmallChain,
+                ev.TimeSeconds,
+                ev.DurationSeconds,
+                0.92f * ev.Intensity,
+                ev.Pan,
+                ev.PitchScale,
+                rng))
+            return;
+
         int start = (int)(ev.TimeSeconds * SampleRate);
         int len = (int)(ev.DurationSeconds * SampleRate);
         GetPanGains(ev.Pan, out float gL, out float gR);
@@ -2023,6 +2034,37 @@ public static class FilmAudioSynthesizer
 
     private static void AddBuildingDemolitionBlast(float[] left, float[] right, FilmAudioEvent ev, Random rng)
     {
+        bool wavMixed = FilmAudioSampleBank.TryMixChainedExplosions(
+            left, right, SampleRate,
+            ExplosionChainStyle.DemolitionChain,
+            ev.TimeSeconds,
+            ev.DurationSeconds,
+            1.05f * ev.Intensity,
+            ev.Pan,
+            ev.PitchScale,
+            rng);
+        if (wavMixed)
+        {
+            string? mechDir = FilmAudioSampleBank.ResolveMechanicalAudioDirectory();
+            if (!string.IsNullOrWhiteSpace(mechDir))
+            {
+                string crunchClip = FilmAudioSampleBank.HullMetalCrunchSamples[rng.Next(FilmAudioSampleBank.HullMetalCrunchSamples.Length)];
+                FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate,
+                    crunchClip,
+                    destStartSeconds: ev.TimeSeconds + 0.18,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: System.Math.Min(4.0, System.Math.Max(0.8, ev.DurationSeconds)),
+                    gain: 0.72f * ev.Intensity,
+                    pan: ev.Pan,
+                    pitchScale: System.Math.Clamp((ev.PitchScale <= 0f ? 1f : ev.PitchScale) * 0.85f, 0.55f, 1.55f),
+                    fadeInSeconds: 0.04,
+                    fadeOutSeconds: 0.35,
+                    audioDirectory: mechDir);
+            }
+            return;
+        }
+
         // Earth-shattering Arrow IV 200-kg artillery warhead detonation + shattering concrete & collapsing building roar!
         int start = (int)(ev.TimeSeconds * SampleRate);
         int len = (int)(ev.DurationSeconds * SampleRate);

@@ -1,6 +1,6 @@
 # TDCAD Film Studio Sound Library Guide
 
-Reference catalog for WAV audio assets in `Models/Audio/` and canonical engine sound profile assignments for TDCAD starships, aircraft, and vehicles.
+Reference catalog for WAV audio assets in `Models/Audio/` and canonical engine sound profile assignments for TDCAD starships, aircraft, and vehicles. For onboarding new WAV drops, see the [Sound Cataloging Guide](SOUND_CATALOGING_GUIDE.md).
 
 ---
 

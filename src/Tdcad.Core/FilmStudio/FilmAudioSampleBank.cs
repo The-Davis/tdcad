@@ -30,7 +30,8 @@ public enum ExplosionChainStyle
 {
     SmallChain,
     SparksChain,
-    CataclysmChain
+    CataclysmChain,
+    DemolitionChain
 }
 
 /// <summary>
@@ -55,6 +56,20 @@ public static class FilmAudioSampleBank
 
     public static readonly string[] HeavyExplosionSamples =
     [
+        "EXPLOSIONSTARSHIP1", "EXPLOSIONSTARSHIP2"
+    ];
+
+    public static readonly string[] DemolitionExplosionSamples =
+    [
+        "EXPLOSIONBIG1", "EXPLOSIONBREAK1", "EXPLOSIONFREIGHTER1", "EXPLOSIONCONTAINER1"
+    ];
+
+    public static readonly string[] AllExplosionSamples =
+    [
+        "EXPLOSIONBIG1", "EXPLOSIONBREAK1", "EXPLOSIONCONTAINER1", "EXPLOSIONFIGHTER1", "EXPLOSIONFREIGHTER1",
+        "EXPLOSIONSML1", "EXPLOSIONSML2", "EXPLOSIONSML3", "EXPLOSIONSML4",
+        "EXPLOSIONSML5", "EXPLOSIONSML6", "EXPLOSIONSML7", "EXPLOSIONSML8",
+        "EXPLOSIONSPARKS1",
         "EXPLOSIONSTARSHIP1", "EXPLOSIONSTARSHIP2"
     ];
 
@@ -776,6 +791,80 @@ public static class FilmAudioSampleBank
                         audioDirectory: dir);
                 }
                 cursor += step;
+            }
+            return mixedAny;
+        }
+
+        if (style == ExplosionChainStyle.DemolitionChain)
+        {
+            // Opening heavy warhead detonation + structural rupture, then cascading building collapse explosions
+            mixedAny |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "EXPLOSIONBIG1",
+                destStartSeconds: startSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 2.31,
+                gain: gain * 1.30f,
+                pan: pan,
+                pitchScale: pitchScale * 0.90f,
+                fadeInSeconds: 0.005,
+                fadeOutSeconds: 0.28,
+                audioDirectory: dir);
+
+            mixedAny |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "EXPLOSIONBREAK1",
+                destStartSeconds: startSeconds + 0.06,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 2.27,
+                gain: gain * 1.05f,
+                pan: System.Math.Clamp(pan - 0.14f, -1f, 1f),
+                pitchScale: pitchScale * 0.92f,
+                fadeInSeconds: 0.008,
+                fadeOutSeconds: 0.25,
+                audioDirectory: dir);
+
+            string[] cascadePool =
+            [
+                "EXPLOSIONFREIGHTER1",
+                "EXPLOSIONCONTAINER1",
+                "EXPLOSIONSTARSHIP1",
+                "EXPLOSIONSTARSHIP2"
+            ];
+            int cascadeIdx = rng.Next(cascadePool.Length);
+            double demCursor = 0.42;
+            int demStep = 0;
+            while (demCursor < totalDur)
+            {
+                double prog = demCursor / totalDur;
+                string clipName = (demStep % 3 == 2)
+                    ? SparkExplosionSamples[0]
+                    : (demStep % 2 == 0
+                        ? cascadePool[(cascadeIdx + demStep / 2) % cascadePool.Length]
+                        : PickSmall());
+
+                var clip = TryGetSample(clipName, dir);
+                double clipLen = clip?.DurationSeconds ?? 1.8;
+                double srcDur = System.Math.Min(clipLen, System.Math.Max(0.75, totalDur - demCursor + 0.35));
+                float stepGain = gain * (float)(1.08 - prog * 0.46);
+                float stepPan = System.Math.Clamp(pan + (float)(rng.NextDouble() * 0.52 - 0.26), -1f, 1f);
+                float stepPitch = pitchScale * (float)(0.84 + rng.NextDouble() * 0.21);
+
+                mixedAny |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    clipName,
+                    destStartSeconds: startSeconds + demCursor,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: srcDur,
+                    gain: stepGain,
+                    pan: stepPan,
+                    pitchScale: stepPitch,
+                    fadeInSeconds: 0.015,
+                    fadeOutSeconds: 0.24,
+                    audioDirectory: dir);
+
+                demCursor += 0.62 + rng.NextDouble() * 0.36;
+                demStep++;
             }
             return mixedAny;
         }
