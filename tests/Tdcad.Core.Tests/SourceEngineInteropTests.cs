@@ -219,6 +219,7 @@ public class SourceEngineInteropTests
         [
             "citizen_rebel_male",
             "rda_flight_pilot",
+            "hre_fighter_pilot",
             "rda_marine",
             "unsc_fleet_officer",
             "lambda_marine"
@@ -258,8 +259,17 @@ public class SourceEngineInteropTests
             Assert.InRange(scene.TotalBounds.Size.Y, 1.65, 2.05);
             Assert.InRange(scene.TotalBounds.Min.Y, -0.02, 0.02);
 
-            // Rig manifest parses and matches vertex skinning invariants
+            // Rig manifest parses and matches vertex skinning invariants (resolving shared mesh rigs via MESH target)
             string rigPath = Path.ChangeExtension(absTdcad, ".rig.json");
+            if (!File.Exists(rigPath))
+            {
+                var meshEl = doc.Lines.Select(l => l.Element).OfType<MeshElement>().FirstOrDefault();
+                if (meshEl is not null)
+                {
+                    string objPath = Path.GetFullPath(Path.Combine(charDir, meshEl.Target));
+                    rigPath = Path.ChangeExtension(objPath, ".rig.json");
+                }
+            }
             Assert.True(File.Exists(rigPath), $"Missing rig manifest: {rigPath}");
             var rig = JsonSerializer.Deserialize<SourceRigManifest>(File.ReadAllText(rigPath), new JsonSerializerOptions
             {
@@ -397,6 +407,54 @@ public class SourceEngineInteropTests
             Assert.True(scene.Triangles.Count > 5000, $"Expected > 5000 tris for {id}");
             Assert.InRange(scene.TotalBounds.Min.Y, -0.02, 0.02);
         }
+    }
+
+    [Fact]
+    public void FighterPilotVariants_ShareBasicFolderAndHreErasesLetters()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string charsDir = Path.Combine(root, "models", "Characters");
+        string basicDir = Path.Combine(charsDir, "Basic Fighter Pilot");
+        string rdaDir = Path.Combine(charsDir, "RDA Flight Pilot");
+        string hreDir = Path.Combine(charsDir, "HRE Fighter Pilot");
+
+        Assert.True(File.Exists(Path.Combine(basicDir, "FighterPilot.obj")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "FighterPilot.rig.json")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "textures", "mask_glass_mesh.png")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "textures", "blank_transparent.png")));
+
+        // Exclusive variant folders do not duplicate the shared mesh or rig
+        Assert.Empty(Directory.GetFiles(rdaDir, "*.obj"));
+        Assert.Empty(Directory.GetFiles(rdaDir, "*.rig.json"));
+        Assert.Empty(Directory.GetFiles(hreDir, "*.obj"));
+        Assert.Empty(Directory.GetFiles(hreDir, "*.rig.json"));
+
+        var rdaPath = Path.Combine(rdaDir, "RDAFlightPilot.tdcad");
+        var hrePath = Path.Combine(hreDir, "HREFighterPilot.tdcad");
+        var rdaDoc = TdcadParser.Parse(File.ReadAllText(rdaPath), rdaPath);
+        var hreDoc = TdcadParser.Parse(File.ReadAllText(hrePath), hrePath);
+        Assert.Empty(rdaDoc.Diagnostics);
+        Assert.Empty(hreDoc.Diagnostics);
+
+        Assert.Equal("../Basic Fighter Pilot/FighterPilot.obj",
+            rdaDoc.Lines.Select(l => l.Element).OfType<MeshElement>().Single().Target);
+        Assert.Equal("../Basic Fighter Pilot/FighterPilot.obj",
+            hreDoc.Lines.Select(l => l.Element).OfType<MeshElement>().Single().Target);
+
+        var rdaScene = SceneBuilder.Build(rdaDoc);
+        var hreScene = SceneBuilder.Build(hreDoc);
+        Assert.Equal(rdaScene.Triangles.Count, hreScene.Triangles.Count);
+
+        // HRE variant erases all letter decals and replaces RDA emblems with HRE emblems
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_letters"].TexturePath);
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_company_name"].TexturePath);
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_back_company_name"].TexturePath);
+        Assert.EndsWith("hre_emblem.png", hreDoc.Materials["mark_rda_emblem"].TexturePath);
+        Assert.EndsWith("hre_back_emblem.png", hreDoc.Materials["mark_rda_back_emblem"].TexturePath);
+        Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_left_patch"].TexturePath);
+        Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_right_patch"].TexturePath);
     }
 
     private static string? FindWorkspaceRoot()

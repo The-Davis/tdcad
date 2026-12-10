@@ -1,0 +1,28 @@
+// HRE Fighter Pilot Variant (Cel-Shaded, HRE Emblem, Zero Letters)
+// Shared Mesh & Rig: ../Basic Fighter Pilot/FighterPilot.obj & FighterPilot.rig.json
+// Bounds: 1.301m W x 1.880m H x 0.440m L | Bones: 76 | Verts: 26148
+UNIT meters
+
+MAT pilot_00 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_00.png"
+MAT pilot_01 COLOR #FFFFFF ROUGH 0.25 METAL 0.0 TEXTURE "textures/pilot_01.png"
+MAT pilot_02 COLOR #FFFFFF ROUGH 0.25 METAL 0.0 TEXTURE "textures/pilot_01.png"
+MAT pilot_03 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_03.png"
+MAT pilot_04 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_04.png"
+MAT pilot_05 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_05.png"
+MAT mark_rda_emblem COLOR #FFFFFF ROUGH 0.85 METAL 0.0 TEXTURE "textures/hre_emblem.png"
+MAT mark_rda_letters COLOR #FFFFFF ROUGH 0.90 METAL 0.0 TEXTURE "../Basic Fighter Pilot/textures/blank_transparent.png"
+MAT mark_rda_back_emblem COLOR #FFFFFF ROUGH 0.85 METAL 0.0 TEXTURE "textures/hre_back_emblem.png"
+MAT mark_rda_back_company_name COLOR #FFFFFF ROUGH 0.90 METAL 0.0 TEXTURE "../Basic Fighter Pilot/textures/blank_transparent.png"
+MAT pilot_06 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_06.png"
+MAT pilot_07 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_07.png"
+MAT pilot_08 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_08.png"
+MAT pilot_09 COLOR #FFFFFF ROUGH 0.65 METAL 0.0 TEXTURE "textures/pilot_09.png"
+MAT pilot_10 COLOR #FFFFFF ROUGH 0.88 METAL 0.0 TEXTURE "textures/pilot_10.png"
+MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.35 METAL 0.05 TEXTURE "../Basic Fighter Pilot/textures/mask_glass_mesh.png"
+MAT mask_rubber COLOR #FFFFFF ROUGH 0.55 METAL 0.0 TEXTURE "textures/mask_rubber.png"
+MAT mark_rda_company_name COLOR #FFFFFF ROUGH 0.90 METAL 0.0 TEXTURE "../Basic Fighter Pilot/textures/blank_transparent.png"
+MAT r14_left_patch COLOR #FFFFFF ROUGH 0.85 METAL 0.0 TEXTURE "textures/hre_shoulder_patch.png"
+MAT r14_right_patch COLOR #FFFFFF ROUGH 0.85 METAL 0.0 TEXTURE "textures/hre_shoulder_patch.png"
+
+LAYER character_mesh
+MESH "../Basic Fighter Pilot/FighterPilot.obj" POS 0 0 0 LAYER character_mesh
