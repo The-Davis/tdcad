@@ -1,0 +1,74 @@
+﻿# ============================================================================
+# SPR-H5 SPARROWHAWK: SECTION 2 HINGED FRAMED BUBBLE CANOPY (ORIGIN = HINGE)
+# ============================================================================
+UNIT meters
+
+MAT sp_boom_skin COLOR #F7FAFF ROUGH 0.24 METAL 0.84 TEXTURE "textures/sparrowhawk_metal_boom.png"
+MAT sp_wing_skin COLOR #F7FAFF ROUGH 0.26 METAL 0.84 TEXTURE "textures/sparrowhawk_metal_wing.png"
+MAT sp_tail_skin COLOR #F7FAFF ROUGH 0.26 METAL 0.84 TEXTURE "textures/sparrowhawk_metal_tail.png"
+MAT sp_pod_skin COLOR #F5F7FC ROUGH 0.28 METAL 0.82 TEXTURE "textures/sparrowhawk_metal_pod.png"
+MAT sp_intake_fan COLOR #F2F5FA ROUGH 0.34 METAL 0.74 TEXTURE "textures/sparrowhawk_intake_fan.png"
+MAT sp_avionics COLOR #F2FFFA ROUGH 0.18 METAL 0.14 EMISSIVE 1.65 TEXTURE "textures/sparrowhawk_cockpit_avionics.png"
+MAT sp_gear_bay COLOR #F0F2EB ROUGH 0.56 METAL 0.16 TEXTURE "textures/sparrowhawk_gear_bay.png"
+MAT sp_tire_rubber COLOR #E6E6F0 ROUGH 0.86 METAL 0.06 TEXTURE "textures/sparrowhawk_tire_tread.png"
+MAT sp_thruster_glow COLOR #F5FAFF ROUGH 0.14 METAL 0.1 EMISSIVE 3.8 TEXTURE "textures/sparrowhawk_thruster_glow.png"
+MAT sp_metal_solid COLOR #C2C9D4 ROUGH 0.26 METAL 0.88
+MAT sp_frame_metal COLOR #949EAD ROUGH 0.28 METAL 0.88
+MAT sp_titanium COLOR #A8B2C2 ROUGH 0.24 METAL 0.9
+MAT sp_chrome COLOR #DBE6F0 ROUGH 0.14 METAL 0.95
+MAT sp_gunmetal COLOR #333842 ROUGH 0.4 METAL 0.84
+MAT sp_dark_steel COLOR #1C1F26 ROUGH 0.54 METAL 0.8
+MAT sp_copper COLOR #BD733D ROUGH 0.26 METAL 0.9
+MAT sp_red_trim COLOR #C71F24 ROUGH 0.34 METAL 0.36
+MAT sp_white_trim COLOR #F0F2F7 ROUGH 0.34 METAL 0.24
+MAT sp_cockpit_dark COLOR #24292E ROUGH 0.68 METAL 0.28
+MAT sp_canopy_glass COLOR #ADD6EB ALPHA 0.28 ROUGH 0.06 METAL 0.25
+MAT sp_hud_glass COLOR #38F59E ALPHA 0.44 ROUGH 0.1 METAL 0.1 EMISSIVE 2.4
+MAT sp_sapphire COLOR #142647 ROUGH 0.06 METAL 0.58
+MAT sp_nav_green COLOR #24F266 ROUGH 0.14 METAL 0.1 EMISSIVE 3
+MAT sp_nav_red COLOR #FA2E2E ROUGH 0.14 METAL 0.1 EMISSIVE 3
+MAT sp_taxi_light COLOR #FFF5D1 ROUGH 0.12 METAL 0.1 EMISSIVE 3.6
+
+LAYER sparrowhawk_canopy
+
+QUAD sp_canopy_glass -0.55 -0.25 0   -0.555 -0.26 0.62   -0.5128 -0.0572 0.62   -0.5081 -0.0625 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.5081 -0.0625 0   -0.5128 -0.0572 0.62   -0.3924 0.1148 0.62   -0.3889 0.0965 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.3889 0.0965 0   -0.3924 0.1148 0.62   -0.2124 0.2297 0.62   -0.2105 0.2027 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.2105 0.2027 0   -0.2124 0.2297 0.62   0 0.27 0.62   0 0.24 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0 0.24 0   0 0.27 0.62   0.2124 0.2297 0.62   0.2105 0.2027 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.2105 0.2027 0   0.2124 0.2297 0.62   0.3924 0.1148 0.62   0.3889 0.0965 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.3889 0.0965 0   0.3924 0.1148 0.62   0.5128 -0.0572 0.62   0.5081 -0.0625 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.5081 -0.0625 0   0.5128 -0.0572 0.62   0.555 -0.26 0.62   0.55 -0.25 0 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.555 -0.26 0.62   -0.54 -0.26 1.25   -0.4989 -0.0725 1.25   -0.5128 -0.0572 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.5128 -0.0572 0.62   -0.4989 -0.0725 1.25   -0.3818 0.0865 1.25   -0.3924 0.1148 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.3924 0.1148 0.62   -0.3818 0.0865 1.25   -0.2066 0.1927 1.25   -0.2124 0.2297 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass -0.2124 0.2297 0.62   -0.2066 0.1927 1.25   0 0.23 1.25   0 0.27 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0 0.27 0.62   0 0.23 1.25   0.2066 0.1927 1.25   0.2124 0.2297 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.2124 0.2297 0.62   0.2066 0.1927 1.25   0.3818 0.0865 1.25   0.3924 0.1148 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.3924 0.1148 0.62   0.3818 0.0865 1.25   0.4989 -0.0725 1.25   0.5128 -0.0572 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+QUAD sp_canopy_glass 0.5128 -0.0572 0.62   0.4989 -0.0725 1.25   0.54 -0.26 1.25   0.555 -0.26 0.62 UV 0 0 0 1 1 1 1 0 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.5406 -0.1615 0.02 SIZE 0.2167 0.048 0.068 ROT 0 0 77.7531 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.4583 0.0206 0.02 SIZE 0.2218 0.048 0.068 ROT 0 0 53.902 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.3062 0.16 0.02 SIZE 0.2288 0.048 0.068 ROT 0 0 31.4791 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.1075 0.2354 0.02 SIZE 0.2336 0.048 0.068 ROT 0 0 10.3303 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.1075 0.2354 0.02 SIZE 0.2336 0.048 0.068 ROT 0 0 -10.3303 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.3062 0.16 0.02 SIZE 0.2288 0.048 0.068 ROT 0 0 -31.4791 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.4583 0.0206 0.02 SIZE 0.2218 0.048 0.068 ROT 0 0 -53.902 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.5406 -0.1615 0.02 SIZE 0.2167 0.048 0.068 ROT 0 0 -77.7531 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.531 -0.1715 1.23 SIZE 0.2165 0.048 0.068 ROT 0 0 77.9646 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.4502 0.0106 1.23 SIZE 0.2205 0.048 0.068 ROT 0 0 54.3904 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.3008 0.15 1.23 SIZE 0.226 0.048 0.068 ROT 0 0 31.9391 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.1056 0.2254 1.23 SIZE 0.2298 0.048 0.068 ROT 0 0 10.5133 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.1056 0.2254 1.23 SIZE 0.2298 0.048 0.068 ROT 0 0 -10.5133 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.3008 0.15 1.23 SIZE 0.226 0.048 0.068 ROT 0 0 -31.9391 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.4502 0.0106 1.23 SIZE 0.2205 0.048 0.068 ROT 0 0 -54.3904 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.531 -0.1715 1.23 SIZE 0.2165 0.048 0.068 ROT 0 0 -77.9646 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS -0.3522 0.138 0.31 RAD 0.022 LEN 0.6281 SEG 10 ROT 88.0767 -0.2945 0 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS 0 0.255 0.31 RAD 0.028 LEN 0.6305 SEG 10 ROT 87.2298 0 0 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS 0.3522 0.138 0.31 RAD 0.022 LEN 0.6281 SEG 10 ROT 88.0767 0.2945 0 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS -0.349 0.133 0.935 RAD 0.022 LEN 0.6385 SEG 10 ROT 92.8004 0.8695 0 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS 0 0.25 0.935 RAD 0.028 LEN 0.6411 SEG 10 ROT 93.633 0 0 LAYER sparrowhawk_canopy
+CYL sp_frame_metal POS 0.349 0.133 0.935 RAD 0.022 LEN 0.6385 SEG 10 ROT 92.8004 -0.8695 0 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS 0.545 -0.25 0.625 SIZE 0.055 0.055 1.25 LAYER sparrowhawk_canopy
+BOX sp_frame_metal POS -0.545 -0.25 0.625 SIZE 0.055 0.055 1.25 LAYER sparrowhawk_canopy
+CYL sp_titanium POS 0 0 0 RAD 0.036 LEN 0.66 SEG 10 ROT 0 0 90 LAYER sparrowhawk_canopy

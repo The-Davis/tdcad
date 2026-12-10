@@ -82,7 +82,8 @@ public class ModelRegistryTests
             "f16_piranha", "f16_piranha_landed",
             "cheetah_fighter", "corsair_fighter", "f11_stuka",
             "f12_vampire", "f12_vampire_landed", "f09_valkyrie", "f09_valkyrie_landed",
-            "sabutai_omnifighter", "sabutai_omnifighter_landed", "sholagar_fighter", "sparrowhawk_interceptor", "stingray_fighter",
+            "sabutai_omnifighter", "sabutai_omnifighter_landed", "sholagar_fighter",
+            "sparrowhawk_interceptor", "sparrowhawk_interceptor_landed", "stingray_fighter",
             "yak163_supercobra", "yak163_supercobra_landed",
             "partisan_aa_vehicle", "arrow_iv_assault_vehicle", "atlas_mw4_mech"
         ];
@@ -107,7 +108,8 @@ public class ModelRegistryTests
             ("sabutai_omnifighter", 20, "Modernized"),
             ("sabutai_omnifighter_landed", 20, "Modernized"),
             ("sholagar_fighter", 1, "Imported"),
-            ("sparrowhawk_interceptor", 3, "Imported"),
+            ("sparrowhawk_interceptor", 16, "Modernized"),
+            ("sparrowhawk_interceptor_landed", 18, "Modernized"),
             ("stingray_fighter", 0, "Imported"),
             ("yak163_supercobra", 12, "Imported"),
             ("yak163_supercobra_landed", 12, "Imported")

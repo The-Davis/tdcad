@@ -1,4 +1,4 @@
-# CLAN SABUTAI: CURVED CRESCENT BAT-WING RIGHT (-X) WITH EMBEDDED INTAKE & PYLONS
+﻿# CLAN SABUTAI: CURVED CRESCENT BAT-WING RIGHT (-X) WITH EMBEDDED INTAKE & PYLONS
 UNIT meters
 
 MAT sb_hull_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_hull.png"
@@ -209,7 +209,8 @@ QUAD sb_gunmetal -4.2786 -0.2414 0.65   -4.2352 -0.1765 0.65   -4.2629 -0.1651 1
 QUAD sb_gunmetal -4.2352 -0.1765 0.65   -4.22 -0.1 0.65   -4.25 -0.1 1.15   -4.2629 -0.1651 1.15 UV 0.9375 0.5 1 0.5 1 1 0.9375 1 LAYER sabutai_wings
 CYL sb_titanium POS -5.32 0.28 0.35 RAD 0.24 LEN 0.14 SEG 18 LAYER sabutai_wings
 CYL sb_base_solid POS -5.32 0.35 0.35 RAD 0.16 LEN 0.08 SEG 16 LAYER sabutai_wings
-BOX sb_nav_red POS -5.7 -0.06 0.55 SIZE 0.1 0.08 0.34 LAYER sabutai_wings
+BOX sb_base_solid POS -5.82 -0.06 -0.35 SIZE 0.46 0.16 2.35 ROT 0 14 0 LAYER sabutai_wings
+BOX sb_nav_red POS -6.02 -0.06 0.55 SIZE 0.1 0.08 0.34 LAYER sabutai_wings
 BOX sb_gunmetal POS -1.85 -0.32 -0.55 SIZE 0.08 0.18 0.82 LAYER sabutai_wings
 WEDGE sb_gunmetal POS -1.85 -0.32 -0.07 SIZE 0.08 0.18 0.16 LAYER sabutai_wings
 BOX sb_gunmetal POS -2.65 -0.32 -0.65 SIZE 0.08 0.18 0.82 LAYER sabutai_wings
