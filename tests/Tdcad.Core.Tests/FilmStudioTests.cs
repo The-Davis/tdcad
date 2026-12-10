@@ -1016,6 +1016,148 @@ public sealed class FilmStudioTests
         }
     }
 
+    [Fact]
+    public void FilmAudioSampleBank_AllCataloguedWeaponAndVehicleWavsLoadCleanly()
+    {
+        string? clanDir = FilmAudioSampleBank.ResolveClanWeaponsDirectory(AppContext.BaseDirectory);
+        string? isDir   = FilmAudioSampleBank.ResolveInnerSphereWeaponsDirectory(AppContext.BaseDirectory);
+        string? vehDir  = FilmAudioSampleBank.ResolveVehiclesAudioDirectory(AppContext.BaseDirectory);
+        if (clanDir is null || isDir is null || vehDir is null) return;
+
+        string[] clanWavs = Directory.GetFiles(clanDir, "*.wav", SearchOption.TopDirectoryOnly);
+        string[] isWavs   = Directory.GetFiles(isDir, "*.wav", SearchOption.TopDirectoryOnly);
+        string[] vehWavs  = Directory.GetFiles(vehDir, "*.wav", SearchOption.TopDirectoryOnly);
+
+        Assert.Equal(99, clanWavs.Length);
+        Assert.Equal(76, isWavs.Length);
+        Assert.Equal(2, vehWavs.Length);
+
+        foreach (string path in clanWavs.Concat(isWavs).Concat(vehWavs))
+        {
+            string dir = Path.GetDirectoryName(path)!;
+            string stem = Path.GetFileNameWithoutExtension(path);
+            var sample = FilmAudioSampleBank.TryGetSample(stem, dir);
+            Assert.NotNull(sample);
+            Assert.True(sample!.DurationSeconds > 0.2, $"Unexpected short duration ({sample.DurationSeconds:F2}s) for {path}");
+            float peak = sample.Left.Max(System.Math.Abs);
+            Assert.True(peak > 0.005f, $"Silent/empty audio in {path} (peak={peak})");
+        }
+
+        string modelsDir = ModelRegistry.ResolveModelsDirectory(AppContext.BaseDirectory);
+        string catalogPath = Path.Combine(modelsDir, "Audio", "WEAPON_SOUND_CATALOG.md");
+        Assert.True(File.Exists(catalogPath), $"Missing catalog file at {catalogPath}");
+        string catalogText = File.ReadAllText(catalogPath);
+        foreach (string required in new[]
+        {
+            "clan_gauss_charge_start.wav",
+            "clan_gauss_charge_hold_loop.wav",
+            "clan_gauss_discharge.wav",
+            "mech_stomp_heavy.wav",
+            "tank_motor_treads_loop.wav"
+        })
+        {
+            Assert.Contains(required, catalogText);
+        }
+    }
+
+    [Fact]
+    public void FilmAudioSynthesizer_UsesCataloguedWeaponMechAndTankWavsAcrossScenarios()
+    {
+        string? clanDir = FilmAudioSampleBank.ResolveClanWeaponsDirectory(AppContext.BaseDirectory);
+        string? isDir   = FilmAudioSampleBank.ResolveInnerSphereWeaponsDirectory(AppContext.BaseDirectory);
+        string? vehDir  = FilmAudioSampleBank.ResolveVehiclesAudioDirectory(AppContext.BaseDirectory);
+        if (clanDir is null || isDir is null || vehDir is null) return;
+
+        var rng = new Random(909);
+        float[] bufL = new float[FilmAudioSynthesizer.SampleRate * 4];
+        float[] bufR = new float[FilmAudioSynthesizer.SampleRate * 4];
+        Assert.True(FilmAudioSampleBank.TryMixGaussWeaponFire(bufL, bufR, FilmAudioSynthesizer.SampleRate, false, 0.2, 0.9f, -0.2f, 1.0f, rng, clanDir, isDir));
+        Assert.True(FilmAudioSampleBank.TryMixGaussWeaponFire(bufL, bufR, FilmAudioSynthesizer.SampleRate, true,  1.2, 1.0f,  0.1f, 1.0f, rng, clanDir, isDir));
+        Assert.True(FilmAudioSampleBank.TryMixLoopedBurstWithTail(bufL, bufR, FilmAudioSynthesizer.SampleRate, "is_rotary_minigun_start", "is_rotary_minigun_loop", "is_rotary_minigun_tail", 0.3, 1.6, 0.9f, 0f, 1.0f, isDir));
+        Assert.True(FilmAudioSampleBank.TryMixLoopedBurstWithTail(bufL, bufR, FilmAudioSynthesizer.SampleRate, null, "clan_beam_laser_loop", "clan_beam_laser_tail", 0.5, 1.8, 0.85f, 0.2f, 1.0f, clanDir));
+        Assert.True(bufL.Max(System.Math.Abs) > 0.1f);
+
+        FilmAudioEventKind[] kinds =
+        [
+            FilmAudioEventKind.SpinalMacCharge,
+            FilmAudioEventKind.SpinalMacBlast,
+            FilmAudioEventKind.HellgunShot,
+            FilmAudioEventKind.PointDefenseShot,
+            FilmAudioEventKind.Gau20CannonBurst,
+            FilmAudioEventKind.QuadAutocannonRound,
+            FilmAudioEventKind.TurretHydraulicSlew,
+            FilmAudioEventKind.Arrow4RocketLaunch,
+            FilmAudioEventKind.AtlasFootstepHeavy,
+            FilmAudioEventKind.AtlasAc20Cannon,
+            FilmAudioEventKind.AtlasMediumLaser,
+            FilmAudioEventKind.AtlasMissileSalvo,
+            FilmAudioEventKind.AtlasAmsCiwsBurst,
+            FilmAudioEventKind.GearAndWingFoldServo,
+            FilmAudioEventKind.LauncherHydraulicElevate,
+            FilmAudioEventKind.BlastDoorOpenClank,
+            FilmAudioEventKind.MissileBayDoorServo,
+            FilmAudioEventKind.CanopySealServo,
+            FilmAudioEventKind.MetalShearSnap,
+            FilmAudioEventKind.HullImpactHit
+        ];
+
+        foreach (var kind in kinds)
+        {
+            double dur = kind is FilmAudioEventKind.SpinalMacCharge or FilmAudioEventKind.Gau20CannonBurst or FilmAudioEventKind.AtlasAmsCiwsBurst
+                ? 1.5
+                : 0.65;
+            var ev = new FilmAudioEvent(0.3, kind, 1.0f, 0.1f, 1.0f, dur);
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.5, [], [ev], seed: 303);
+            int peak = pcm.Max(s => System.Math.Abs((int)s));
+            Assert.True(peak > 4_000, $"Expected punchy catalogued WAV output for {kind}, got peak={peak}");
+        }
+
+        var tankTelemetry = new List<FilmAudioTelemetry>
+        {
+            new(0.0, 0.75f, 0.45f, 0f, 0.95f, 0f, 0f, 0, IsTrackedTank: true, VehicleRpm01: 0.70f, VehicleSpeed01: 0.65f, MudSplash01: 0.3f, RocketFlightProximity: 0.8f),
+            new(2.0, 0.85f, 0.55f, 0f, 0.95f, 0f, 0f, 0, IsTrackedTank: true, VehicleRpm01: 0.82f, VehicleSpeed01: 0.78f, MudSplash01: 0.4f, RocketFlightProximity: 0.8f)
+        };
+        short[] tankPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, tankTelemetry, [], seed: 404);
+        int tankPeak = tankPcm.Max(s => System.Math.Abs((int)s));
+        Assert.True(tankPeak > 4_000, $"Expected loud tank_motor_treads_loop + rocket trail mix, got peak={tankPeak}");
+    }
+
+    [Fact]
+    public void FilmAudioSampleBank_AllCataloguedMechanicalWavsLoadCleanly()
+    {
+        string? mechDir = FilmAudioSampleBank.ResolveMechanicalAudioDirectory(AppContext.BaseDirectory);
+        if (mechDir is null) return;
+
+        string audioRoot = Path.GetDirectoryName(mechDir)!;
+        Assert.Empty(Directory.GetFiles(audioRoot, "*.wav", SearchOption.TopDirectoryOnly));
+        Assert.Equal(8, Directory.GetFiles(mechDir, "*.wav", SearchOption.TopDirectoryOnly).Length);
+
+        foreach (string stem in FilmAudioSampleBank.AllMechanicalAudioSamples)
+        {
+            var sample = FilmAudioSampleBank.TryGetSample(stem, mechDir);
+            Assert.NotNull(sample);
+            Assert.Equal(22050, sample!.SampleRate);
+            Assert.True(sample.DurationSeconds > 0.3, $"Unexpected short duration ({sample.DurationSeconds:F2}s) for {stem}");
+            float peak = sample.Left.Max(System.Math.Abs);
+            Assert.True(peak > 0.05f, $"Silent/empty audio in {stem} (peak={peak})");
+        }
+
+        string catalogText = File.ReadAllText(Path.Combine(audioRoot, "WEAPON_SOUND_CATALOG.md"));
+        string libraryText = File.ReadAllText(Path.Combine(audioRoot, "SOUND_LIBRARY.md"));
+        foreach (string required in new[]
+        {
+            "landing_gear_retract.wav",
+            "landing_gear_deploy.wav",
+            "heavy_locking_arm_door.wav",
+            "turret_motor_start.wav",
+            "hull_metal_crunch_01.wav"
+        })
+        {
+            Assert.Contains(required, catalogText);
+            Assert.Contains(required, libraryText);
+        }
+    }
+
     private static string? FindAtlasModelDir()
     {
         var cur = new DirectoryInfo(AppContext.BaseDirectory);

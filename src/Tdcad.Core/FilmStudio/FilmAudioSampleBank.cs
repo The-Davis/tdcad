@@ -69,6 +69,26 @@ public static class FilmAudioSampleBank
         "FLYBYYW", "FLYBYYW3D"
     ];
 
+    public static readonly string[] HullMetalCrunchSamples =
+    [
+        "hull_metal_crunch_01",
+        "hull_metal_crunch_02",
+        "hull_metal_crunch_03",
+        "hull_metal_crunch_04"
+    ];
+
+    public static readonly string[] AllMechanicalAudioSamples =
+    [
+        "landing_gear_retract",
+        "landing_gear_deploy",
+        "heavy_locking_arm_door",
+        "turret_motor_start",
+        "hull_metal_crunch_01",
+        "hull_metal_crunch_02",
+        "hull_metal_crunch_03",
+        "hull_metal_crunch_04"
+    ];
+
     /// <summary>Locates the workspace <c>Models/Audio/Freesound</c> directory from <paramref name="startDirectory"/>.</summary>
     public static string? ResolveFreesoundDirectory(string? startDirectory = null) =>
         ResolveAudioSubdirectory("Freesound", startDirectory);
@@ -80,6 +100,22 @@ public static class FilmAudioSampleBank
     /// <summary>Locates the workspace <c>Models/Audio/Aircraft Engines</c> directory from <paramref name="startDirectory"/>.</summary>
     public static string? ResolveAircraftEnginesDirectory(string? startDirectory = null) =>
         ResolveAudioSubdirectory("Aircraft Engines", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Weapons/Clan</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveClanWeaponsDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory(Path.Combine("Weapons", "Clan"), startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Weapons/InnerSphere</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveInnerSphereWeaponsDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory(Path.Combine("Weapons", "InnerSphere"), startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Vehicles</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveVehiclesAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Vehicles", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Mechanical</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveMechanicalAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Mechanical", startDirectory);
 
     /// <summary>Maps an <see cref="EngineSoundProfile"/> to its ambient continuous WAV stem in <c>Aircraft Engines/</c>.</summary>
     public static string GetAmbientEngineSampleName(EngineSoundProfile profile, bool isAtmosphericJet = false) => profile switch
@@ -308,6 +344,303 @@ public static class FilmAudioSampleBank
         }
 
         return true;
+    }
+
+    /// <summary>
+    /// Mixes a multi-part burst weapon from optional <paramref name="startSampleName"/>, tiled crossfaded
+    /// <paramref name="loopSampleName"/> across <paramref name="durationSeconds"/>, and optional release <paramref name="tailSampleName"/>.
+    /// </summary>
+    public static bool TryMixLoopedBurstWithTail(
+        float[] outL,
+        float[] outR,
+        int outputSampleRate,
+        string? startSampleName,
+        string loopSampleName,
+        string? tailSampleName,
+        double startSeconds,
+        double durationSeconds,
+        float gain,
+        float pan,
+        float pitchScale,
+        string? audioDirectory)
+    {
+        if (string.IsNullOrWhiteSpace(audioDirectory))
+            return false;
+
+        double totalDur = System.Math.Max(0.12, durationSeconds);
+        float pitch = System.Math.Clamp(pitchScale <= 0f ? 1f : pitchScale, 0.45f, 2.0f);
+        bool mixed = false;
+        double loopStartOffset = 0.0;
+
+        if (!string.IsNullOrWhiteSpace(startSampleName))
+        {
+            var startClip = TryGetSample(startSampleName, audioDirectory);
+            if (startClip is not null && startClip.Left.Length > 4)
+            {
+                double startOutDur = System.Math.Min(startClip.DurationSeconds / pitch, System.Math.Min(0.35, totalDur * 0.30));
+                if (startOutDur > 0.04)
+                {
+                    mixed |= TryMixSlice(
+                        outL, outR, outputSampleRate,
+                        startSampleName,
+                        destStartSeconds: startSeconds,
+                        srcStartSeconds: 0.0,
+                        srcDurationSeconds: startOutDur * pitch,
+                        gain: gain,
+                        pan: pan,
+                        pitchScale: pitch,
+                        fadeInSeconds: 0.008,
+                        fadeOutSeconds: 0.045,
+                        audioDirectory: audioDirectory);
+                    loopStartOffset = System.Math.Max(0.0, startOutDur - 0.05);
+                }
+            }
+        }
+
+        var loopClip = TryGetSample(loopSampleName, audioDirectory);
+        if (loopClip is not null && loopClip.Left.Length > 4)
+        {
+            double clipOutDur = loopClip.DurationSeconds / pitch;
+            double usableOut = System.Math.Max(0.18, clipOutDur - 0.12);
+            double cursor = loopStartOffset;
+            bool firstChunk = true;
+            while (cursor < totalDur - 0.03)
+            {
+                double rem = totalDur - cursor;
+                double chunkOut = System.Math.Min(usableOut, rem + 0.06);
+                if (chunkOut < 0.06) break;
+
+                mixed |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    loopSampleName,
+                    destStartSeconds: startSeconds + cursor,
+                    srcStartSeconds: firstChunk ? 0.02 : 0.06,
+                    srcDurationSeconds: chunkOut * pitch,
+                    gain: gain,
+                    pan: pan,
+                    pitchScale: pitch,
+                    fadeInSeconds: firstChunk && loopStartOffset <= 0.01 ? 0.012 : 0.055,
+                    fadeOutSeconds: 0.065,
+                    audioDirectory: audioDirectory);
+
+                cursor += System.Math.Max(0.12, chunkOut - 0.06);
+                firstChunk = false;
+            }
+        }
+
+        if (!string.IsNullOrWhiteSpace(tailSampleName))
+        {
+            double tailOffset = System.Math.Max(0.05, totalDur - 0.08);
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                tailSampleName,
+                destStartSeconds: startSeconds + tailOffset,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 0.0,
+                gain: gain * 0.92f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.02,
+                fadeOutSeconds: 0.14,
+                audioDirectory: audioDirectory);
+        }
+
+        return mixed;
+    }
+
+    /// <summary>
+    /// Layers multi-stem Gauss / Railgun / Spinal MAC firing audio (punch, coil discharge, sonic boom,
+    /// projectile flight zip, and tail/cooldown) from the catalogued Clan &amp; Inner Sphere weapon libraries.
+    /// </summary>
+    public static bool TryMixGaussWeaponFire(
+        float[] outL,
+        float[] outR,
+        int outputSampleRate,
+        bool isHeavyCapital,
+        double startSeconds,
+        float gain,
+        float pan,
+        float pitchScale,
+        Random rng,
+        string? clanDir = null,
+        string? isDir = null)
+    {
+        clanDir ??= ResolveClanWeaponsDirectory();
+        isDir ??= ResolveInnerSphereWeaponsDirectory();
+        if (string.IsNullOrWhiteSpace(clanDir) && string.IsNullOrWhiteSpace(isDir))
+            return false;
+
+        float pitch = System.Math.Clamp(pitchScale <= 0f ? 1f : pitchScale, 0.55f, 1.75f);
+        bool mixed = false;
+
+        if (isHeavyCapital)
+        {
+            if (!string.IsNullOrWhiteSpace(isDir))
+            {
+                mixed |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    "is_heavy_gauss_fire",
+                    destStartSeconds: startSeconds,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 3.6,
+                    gain: gain * 1.15f,
+                    pan: pan * 0.5f,
+                    pitchScale: pitch * 0.78f,
+                    fadeInSeconds: 0.005,
+                    fadeOutSeconds: 0.35,
+                    audioDirectory: isDir);
+
+                mixed |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    "is_heavy_gauss_cooldown_tail",
+                    destStartSeconds: startSeconds + 0.55,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 2.6,
+                    gain: gain * 0.72f,
+                    pan: pan * 0.4f,
+                    pitchScale: pitch * 0.92f,
+                    fadeInSeconds: 0.08,
+                    fadeOutSeconds: 0.45,
+                    audioDirectory: isDir);
+            }
+
+            if (!string.IsNullOrWhiteSpace(clanDir))
+            {
+                mixed |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    "clan_gauss_discharge",
+                    destStartSeconds: startSeconds,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 1.03,
+                    gain: gain * 0.88f,
+                    pan: pan * 0.5f,
+                    pitchScale: pitch * 0.82f,
+                    fadeInSeconds: 0.005,
+                    fadeOutSeconds: 0.20,
+                    audioDirectory: clanDir);
+
+                mixed |= TryMixSlice(
+                    outL, outR, outputSampleRate,
+                    "clan_gauss_sonic_boom_01",
+                    destStartSeconds: startSeconds + 0.02,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 2.4,
+                    gain: gain * 0.92f,
+                    pan: pan * 0.5f,
+                    pitchScale: pitch * 0.80f,
+                    fadeInSeconds: 0.006,
+                    fadeOutSeconds: 0.35,
+                    audioDirectory: clanDir);
+            }
+
+            return mixed;
+        }
+
+        if (!string.IsNullOrWhiteSpace(clanDir))
+        {
+            string boomClip = rng.Next(2) == 0 ? "clan_gauss_sonic_boom_01" : "clan_gauss_sonic_boom_02";
+            string flightClip = rng.Next(3) switch
+            {
+                0 => "clan_gauss_projectile_flight_01",
+                1 => "clan_gauss_projectile_flight_02",
+                _ => "clan_gauss_projectile_flight_03"
+            };
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "clan_gauss_fire_punch",
+                destStartSeconds: startSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 0.32,
+                gain: gain * 0.90f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.004,
+                fadeOutSeconds: 0.06,
+                audioDirectory: clanDir);
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "clan_gauss_discharge",
+                destStartSeconds: startSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 0.95,
+                gain: gain * 0.85f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.004,
+                fadeOutSeconds: 0.16,
+                audioDirectory: clanDir);
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                boomClip,
+                destStartSeconds: startSeconds + 0.01,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 1.45,
+                gain: gain * 0.72f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.005,
+                fadeOutSeconds: 0.25,
+                audioDirectory: clanDir);
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                flightClip,
+                destStartSeconds: startSeconds + 0.02,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 0.95,
+                gain: gain * 0.58f,
+                pan: pan,
+                pitchScale: pitch * 1.04f,
+                fadeInSeconds: 0.006,
+                fadeOutSeconds: 0.22,
+                audioDirectory: clanDir);
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "clan_gauss_fire_tail",
+                destStartSeconds: startSeconds + 0.18,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 1.30,
+                gain: gain * 0.55f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.03,
+                fadeOutSeconds: 0.25,
+                audioDirectory: clanDir);
+        }
+        else if (!string.IsNullOrWhiteSpace(isDir))
+        {
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "is_gauss_discharge",
+                destStartSeconds: startSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 1.0,
+                gain: gain * 0.90f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.005,
+                fadeOutSeconds: 0.18,
+                audioDirectory: isDir);
+
+            mixed |= TryMixSlice(
+                outL, outR, outputSampleRate,
+                "is_gauss_projectile_flight",
+                destStartSeconds: startSeconds + 0.02,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 1.0,
+                gain: gain * 0.65f,
+                pan: pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.008,
+                fadeOutSeconds: 0.22,
+                audioDirectory: isDir);
+        }
+
+        return mixed;
     }
 
     private static string? ResolveAudioSubdirectory(string subDirName, string? startDirectory)
