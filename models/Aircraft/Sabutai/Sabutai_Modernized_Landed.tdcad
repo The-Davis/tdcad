@@ -1,0 +1,60 @@
+﻿# ============================================================================
+# CLAN SABUTAI HEAVY OMNIFIGHTER — MODERNIZED AERODYNAMIC EDITION (Clan Red / Pearl White (TRO Cutaway))
+# Configuration: LANDED (Canopy Open -46°, Ventral Fins Folded +102°, Gear Extended)
+# Modular Airframe + Reusable Weapon Submodels (models/Weapons/*.tdcad)
+# ============================================================================
+UNIT meters
+
+MAT sb_hull_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_hull.png"
+MAT sb_wing_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_wing.png"
+MAT sb_tail_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_tail.png"
+MAT sb_base_solid COLOR #E6E9EE ROUGH 0.4 METAL 0.56
+MAT sb_accent_solid COLOR #C02024 ROUGH 0.38 METAL 0.44
+MAT sb_trim_solid COLOR #B2B8C0 ROUGH 0.42 METAL 0.58
+MAT sb_belly_solid COLOR #A8AEBA ROUGH 0.46 METAL 0.54
+MAT sb_avionics COLOR #FAFFFA ROUGH 0.16 METAL 0.12 EMISSIVE 1.8 TEXTURE "textures/sabutai_cockpit_avionics.png"
+MAT sb_gear_bay COLOR #F2F5EB ROUGH 0.55 METAL 0.32 TEXTURE "textures/sabutai_gear_bay.png"
+MAT sb_tire_rubber COLOR #F0F0F5 ROUGH 0.85 METAL 0.06 TEXTURE "textures/sabutai_tire_tread.png"
+MAT sb_thruster_glow COLOR #F5FCFF ROUGH 0.12 METAL 0.08 EMISSIVE 4 TEXTURE "textures/sabutai_thruster_glow.png"
+MAT sb_intake_louver COLOR #EBF0F5 ROUGH 0.44 METAL 0.72 TEXTURE "textures/sabutai_intake_louvers.png"
+MAT sb_gunmetal COLOR #333842 ROUGH 0.4 METAL 0.84
+MAT sb_dark_steel COLOR #1C1F26 ROUGH 0.54 METAL 0.78
+MAT sb_titanium COLOR #8F99A8 ROUGH 0.28 METAL 0.9
+MAT sb_chrome COLOR #D6E0EB ROUGH 0.14 METAL 0.96
+MAT sb_copper COLOR #BD7540 ROUGH 0.26 METAL 0.88
+MAT sb_cockpit_dark COLOR #24262E ROUGH 0.68 METAL 0.28
+MAT sb_canopy_glass COLOR #9EDBF0 ALPHA 0.34 ROUGH 0.06 METAL 0.22
+MAT sb_hud_glass COLOR #38FAA3 ALPHA 0.46 ROUGH 0.1 METAL 0.1 EMISSIVE 2.6
+MAT sb_visor_gold COLOR #F2B838 ROUGH 0.1 METAL 0.92
+MAT sb_nav_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_nav_green COLOR #2EFF5C ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+
+LAYER sabutai_fuselage
+LAYER sabutai_wings
+LAYER sabutai_canopy
+LAYER sabutai_ventral_fins
+LAYER sabutai_gear
+LAYER sabutai_weapons
+LAYER sabutai_ordnance
+
+REF Sabutai_Fuselage_Modernized.tdcad POS 0 0 0 LAYER sabutai_fuselage
+REF Sabutai_Wing_Left_Modernized.tdcad POS 0 0 0 LAYER sabutai_wings
+REF Sabutai_Wing_Right_Modernized.tdcad POS 0 0 0 LAYER sabutai_wings
+REF Sabutai_Canopy_Modernized.tdcad POS 0 0.72 1.55 ROT -46 0 0 LAYER sabutai_canopy
+REF Sabutai_VentralFin_Left_Modernized.tdcad POS 0.72 -0.3 -3.35 ROT 0 0 96 LAYER sabutai_ventral_fins
+REF Sabutai_VentralFin_Right_Modernized.tdcad POS -0.72 -0.3 -3.35 ROT 0 0 -96 LAYER sabutai_ventral_fins
+REF Sabutai_NoseGear_Modernized.tdcad POS 0 -0.46 3.6 LAYER sabutai_gear
+REF Sabutai_MainGear_Modernized.tdcad POS 2.9 -0.18 -1.1 LAYER sabutai_gear
+REF Sabutai_MainGear_Modernized.tdcad POS -2.9 -0.18 -1.1 LAYER sabutai_gear
+REF "../../Weapons/Clan_ERLargeLaser.tdcad" POS 0 -0.24 4.4 LAYER sabutai_weapons
+REF "../../Weapons/Clan_ERPPC.tdcad" POS 5.32 -0.05 1.35 LAYER sabutai_weapons
+REF "../../Weapons/Clan_ERPPC.tdcad" POS -5.32 -0.05 1.35 LAYER sabutai_weapons
+REF "../../Weapons/Clan_MediumPulseLaser.tdcad" POS 4.42 -0.1 1.15 LAYER sabutai_weapons
+REF "../../Weapons/Clan_MediumPulseLaser.tdcad" POS -4.42 -0.1 1.15 LAYER sabutai_weapons
+REF "../../Weapons/Aero_AAMissile.tdcad" POS 1.85 -0.49 -0.55 LAYER sabutai_ordnance
+REF "../../Weapons/Aero_HeavyBomb.tdcad" POS 2.65 -0.56 -0.65 LAYER sabutai_ordnance
+REF "../../Weapons/Aero_HeavyBomb.tdcad" POS 3.35 -0.54 -0.55 LAYER sabutai_ordnance
+REF "../../Weapons/Aero_AAMissile.tdcad" POS -1.85 -0.49 -0.55 LAYER sabutai_ordnance
+REF "../../Weapons/Aero_HeavyBomb.tdcad" POS -2.65 -0.56 -0.65 LAYER sabutai_ordnance
+REF "../../Weapons/Aero_HeavyBomb.tdcad" POS -3.35 -0.54 -0.55 LAYER sabutai_ordnance

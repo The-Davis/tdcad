@@ -442,22 +442,68 @@
       "id": "sabutai_omnifighter",
       "displayName": "Sabutai Heavy OmniFighter",
       "role": "Heavy OmniFighter",
-      "relativeModelPath": "Aircraft/Sabutai/Sabutai.tdcad",
+      "relativeModelPath": "Aircraft/Sabutai/Sabutai_Modernized.tdcad",
       "scaleClass": "MinifigAircraft",
-      "canonicalLengthMeters": 12.375,
-      "hullLengthMeters": 12.375,
-      "rawLduLength": 660,
+      "canonicalLengthMeters": 12.35,
+      "hullLengthMeters": 11.4,
+      "rawLduLength": 658.7,
       "cadImportScale": 0.01875,
       "cadDimensions": {
-        "widthX": 11.888,
-        "heightY": 3.069,
-        "lengthZ": 12.375
+        "widthX": 12.655,
+        "heightY": 3.888,
+        "lengthZ": 12.35
       },
       "forwardAxis": "+Z",
-      "status": "Imported",
-      "lengthNotes": "Minifig-scale BattleTech/FASA Sabutai Heavy OmniFighter imported from Sabutai.dat at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha). Preserves external Mechwarrior pilot submodel. Measures 12.38 m length x 11.89 m wingspan x 3.07 m height.",
+      "status": "Modernized",
+      "lengthNotes": "Aerodynamically modernized TRO 3055 Clan Sabutai Heavy OmniFighter (Combat Flight configuration: ventral stabilizer fins deployed ±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, embedded wing air intakes & radiator louvers). Shares 5 reusable weapon/ordnance submodels in Weapons/ (Nose ER Large Laser, 2x ER PPC, 2x Medium Pulse Laser, 4x Aero Heavy Bombs, 2x AA Missiles) and ships in 4 color variants (ClanRed, ClanTeal, JadeFalcon, Stealth). Authored 1:1 in meters (12.35 m x 12.66 m span x 3.89 m).",
       "submodels": [
-        "Mechwarrior.tdcad"
+        "Sabutai_Fuselage_Modernized.tdcad",
+        "Sabutai_Canopy_Modernized.tdcad",
+        "Sabutai_Wing_Left_Modernized.tdcad",
+        "Sabutai_Wing_Right_Modernized.tdcad",
+        "Sabutai_VentralFin_Left_Modernized.tdcad",
+        "Sabutai_VentralFin_Right_Modernized.tdcad",
+        "Sabutai_NoseGear_Modernized.tdcad",
+        "Sabutai_MainGear_Modernized.tdcad",
+        "../../Weapons/Clan_ERLargeLaser.tdcad",
+        "../../Weapons/Clan_ERPPC.tdcad",
+        "../../Weapons/Clan_MediumPulseLaser.tdcad",
+        "../../Weapons/Aero_HeavyBomb.tdcad",
+        "../../Weapons/Aero_AAMissile.tdcad"
+      ]
+    },
+    {
+      "id": "sabutai_omnifighter_landed",
+      "displayName": "Sabutai Heavy OmniFighter (Landed)",
+      "role": "Heavy OmniFighter",
+      "relativeModelPath": "Aircraft/Sabutai/Sabutai_Modernized_Landed.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 12.35,
+      "hullLengthMeters": 11.4,
+      "rawLduLength": 658.7,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12.655,
+        "heightY": 4.352,
+        "lengthZ": 12.35
+      },
+      "forwardAxis": "+Z",
+      "status": "Modernized",
+      "lengthNotes": "Aerodynamically modernized Sabutai Heavy OmniFighter (Landed / Parked configuration: tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up ±96 deg flush against lower-aft fuselage flanks, semi-transparent bubble canopy hinged open -46 deg exposing backlit MFD/HUD cockpit & pilot). Measures 12.35 m x 12.66 m x 4.35 m parked height.",
+      "submodels": [
+        "Sabutai_Fuselage_Modernized.tdcad",
+        "Sabutai_Canopy_Modernized.tdcad",
+        "Sabutai_Wing_Left_Modernized.tdcad",
+        "Sabutai_Wing_Right_Modernized.tdcad",
+        "Sabutai_VentralFin_Left_Modernized.tdcad",
+        "Sabutai_VentralFin_Right_Modernized.tdcad",
+        "Sabutai_NoseGear_Modernized.tdcad",
+        "Sabutai_MainGear_Modernized.tdcad",
+        "../../Weapons/Clan_ERLargeLaser.tdcad",
+        "../../Weapons/Clan_ERPPC.tdcad",
+        "../../Weapons/Clan_MediumPulseLaser.tdcad",
+        "../../Weapons/Aero_HeavyBomb.tdcad",
+        "../../Weapons/Aero_AAMissile.tdcad"
       ]
     },
     {

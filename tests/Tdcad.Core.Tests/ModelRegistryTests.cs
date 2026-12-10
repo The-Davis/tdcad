@@ -82,7 +82,7 @@ public class ModelRegistryTests
             "f16_piranha", "f16_piranha_landed",
             "cheetah_fighter", "corsair_fighter", "f11_stuka",
             "f12_vampire", "f12_vampire_landed", "f09_valkyrie", "f09_valkyrie_landed",
-            "sabutai_omnifighter", "sholagar_fighter", "sparrowhawk_interceptor", "stingray_fighter",
+            "sabutai_omnifighter", "sabutai_omnifighter_landed", "sholagar_fighter", "sparrowhawk_interceptor", "stingray_fighter",
             "yak163_supercobra", "yak163_supercobra_landed",
             "partisan_aa_vehicle", "arrow_iv_assault_vehicle", "atlas_mw4_mech"
         ];
@@ -94,28 +94,29 @@ public class ModelRegistryTests
             Assert.Empty(doc.Diagnostics);
         }
 
-        // Verify all 13 newly converted minifig-scale aircraft entries match F-16 Piranha scale (1.0 m/CAD) & preserve REFs
-        var expectedAircraftRefs = new (string Id, int ExpectedRootRefs)[]
+        // Verify all newly converted & modernized minifig-scale aircraft entries match F-16 Piranha scale (1.0 m/CAD) & preserve REFs
+        var expectedAircraftRefs = new (string Id, int ExpectedRootRefs, string ExpectedStatus)[]
         {
-            ("cheetah_fighter", 0),
-            ("corsair_fighter", 2),
-            ("f11_stuka", 18),
-            ("f12_vampire", 11),
-            ("f12_vampire_landed", 7),
-            ("f09_valkyrie", 18),
-            ("f09_valkyrie_landed", 12),
-            ("sabutai_omnifighter", 1),
-            ("sholagar_fighter", 1),
-            ("sparrowhawk_interceptor", 3),
-            ("stingray_fighter", 0),
-            ("yak163_supercobra", 12),
-            ("yak163_supercobra_landed", 12)
+            ("cheetah_fighter", 0, "Imported"),
+            ("corsair_fighter", 2, "Imported"),
+            ("f11_stuka", 18, "Imported"),
+            ("f12_vampire", 11, "Imported"),
+            ("f12_vampire_landed", 7, "Imported"),
+            ("f09_valkyrie", 18, "Imported"),
+            ("f09_valkyrie_landed", 12, "Imported"),
+            ("sabutai_omnifighter", 20, "Modernized"),
+            ("sabutai_omnifighter_landed", 20, "Modernized"),
+            ("sholagar_fighter", 1, "Imported"),
+            ("sparrowhawk_interceptor", 3, "Imported"),
+            ("stingray_fighter", 0, "Imported"),
+            ("yak163_supercobra", 12, "Imported"),
+            ("yak163_supercobra_landed", 12, "Imported")
         };
-        foreach (var (acId, expectedRefs) in expectedAircraftRefs)
+        foreach (var (acId, expectedRefs, expectedStatus) in expectedAircraftRefs)
         {
             var entry = reg.GetById(acId);
             Assert.NotNull(entry);
-            Assert.Equal("Imported", entry!.Status);
+            Assert.Equal(expectedStatus, entry!.Status);
             Assert.Equal(ModelScaleClass.MinifigAircraft, entry.ScaleClass);
             Assert.StartsWith("Aircraft/", entry.RelativeModelPath);
             Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);

@@ -298,9 +298,32 @@ public static class SceneBuilder
                         var extDoc = loadExternal(r.Target);
                         if (extDoc is not null)
                         {
+                            string? scopeDir = !string.IsNullOrWhiteSpace(scopeDoc.FilePath) ? Path.GetDirectoryName(scopeDoc.FilePath) : null;
+                            string? extDir = !string.IsNullOrWhiteSpace(extDoc.FilePath) ? Path.GetDirectoryName(extDoc.FilePath) : null;
+                            bool diffDir = !string.IsNullOrWhiteSpace(extDir) &&
+                                           !string.Equals(Path.GetFullPath(extDir), scopeDir is null ? "" : Path.GetFullPath(scopeDir), StringComparison.OrdinalIgnoreCase);
+
                             foreach (var kv in extDoc.Materials)
+                            {
                                 if (!scene.Materials.ContainsKey(kv.Key))
-                                    scene.Materials[kv.Key] = kv.Value;
+                                {
+                                    MaterialDef extMat = kv.Value;
+                                    if (diffDir && !string.IsNullOrWhiteSpace(extMat.TexturePath) && !Path.IsPathRooted(extMat.TexturePath))
+                                    {
+                                        string rebased = Path.GetFullPath(Path.Combine(extDir!, extMat.TexturePath.Replace('/', Path.DirectorySeparatorChar)));
+                                        if (File.Exists(rebased))
+                                        {
+                                            extMat = new MaterialDef
+                                            {
+                                                Name = extMat.Name, Color = extMat.Color, Alpha = extMat.Alpha,
+                                                Roughness = extMat.Roughness, Metallic = extMat.Metallic, Emissive = extMat.Emissive,
+                                                TexturePath = rebased, Tile = extMat.Tile, IsCutaway = extMat.IsCutaway
+                                            };
+                                        }
+                                    }
+                                    scene.Materials[kv.Key] = extMat;
+                                }
+                            }
 
                             foreach (var line in extDoc.Lines)
                             {

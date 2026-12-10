@@ -1,0 +1,98 @@
+﻿# CLAN SABUTAI: SEMI-TRANSPARENT TEARDROP CANOPY (HINGED AT Z=0)
+UNIT meters
+
+MAT sb_hull_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_hull.png"
+MAT sb_wing_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_wing.png"
+MAT sb_tail_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_tail.png"
+MAT sb_base_solid COLOR #E6E9EE ROUGH 0.4 METAL 0.56
+MAT sb_accent_solid COLOR #C02024 ROUGH 0.38 METAL 0.44
+MAT sb_trim_solid COLOR #B2B8C0 ROUGH 0.42 METAL 0.58
+MAT sb_belly_solid COLOR #A8AEBA ROUGH 0.46 METAL 0.54
+MAT sb_avionics COLOR #FAFFFA ROUGH 0.16 METAL 0.12 EMISSIVE 1.8 TEXTURE "textures/sabutai_cockpit_avionics.png"
+MAT sb_gear_bay COLOR #F2F5EB ROUGH 0.55 METAL 0.32 TEXTURE "textures/sabutai_gear_bay.png"
+MAT sb_tire_rubber COLOR #F0F0F5 ROUGH 0.85 METAL 0.06 TEXTURE "textures/sabutai_tire_tread.png"
+MAT sb_thruster_glow COLOR #F5FCFF ROUGH 0.12 METAL 0.08 EMISSIVE 4 TEXTURE "textures/sabutai_thruster_glow.png"
+MAT sb_intake_louver COLOR #EBF0F5 ROUGH 0.44 METAL 0.72 TEXTURE "textures/sabutai_intake_louvers.png"
+MAT sb_gunmetal COLOR #333842 ROUGH 0.4 METAL 0.84
+MAT sb_dark_steel COLOR #1C1F26 ROUGH 0.54 METAL 0.78
+MAT sb_titanium COLOR #8F99A8 ROUGH 0.28 METAL 0.9
+MAT sb_chrome COLOR #D6E0EB ROUGH 0.14 METAL 0.96
+MAT sb_copper COLOR #BD7540 ROUGH 0.26 METAL 0.88
+MAT sb_cockpit_dark COLOR #24262E ROUGH 0.68 METAL 0.28
+MAT sb_canopy_glass COLOR #9EDBF0 ALPHA 0.34 ROUGH 0.06 METAL 0.22
+MAT sb_hud_glass COLOR #38FAA3 ALPHA 0.46 ROUGH 0.1 METAL 0.1 EMISSIVE 2.6
+MAT sb_visor_gold COLOR #F2B838 ROUGH 0.1 METAL 0.92
+MAT sb_nav_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_nav_green COLOR #2EFF5C ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+
+LAYER sabutai_canopy
+
+QUAD sb_base_solid 0.42 0 0   0.388 0.0077 0   0.4435 0.0442 0.35   0.48 -0.04 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid 0.388 0.0077 0   0.297 0.0141 0   0.3394 0.1156 0.35   0.4435 0.0442 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid 0.297 0.0141 0   0.1607 0.0185 0   0.1837 0.1633 0.35   0.3394 0.1156 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid 0.1607 0.0185 0   0 0.02 0   0 0.18 0.35   0.1837 0.1633 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid 0 0.02 0   -0.1607 0.0185 0   -0.1837 0.1633 0.35   0 0.18 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid -0.1607 0.0185 0   -0.297 0.0141 0   -0.3394 0.1156 0.35   -0.1837 0.1633 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid -0.297 0.0141 0   -0.388 0.0077 0   -0.4435 0.0442 0.35   -0.3394 0.1156 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_base_solid -0.388 0.0077 0   -0.42 0 0   -0.48 -0.04 0.35   -0.4435 0.0442 0.35 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.48 -0.04 0.35   0.4435 0.0442 0.35   0.4435 0.0301 0.95   0.48 -0.1 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.4435 0.0442 0.35   0.3394 0.1156 0.35   0.3394 0.1404 0.95   0.4435 0.0301 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.3394 0.1156 0.35   0.1837 0.1633 0.35   0.1837 0.2141 0.95   0.3394 0.1404 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.1837 0.1633 0.35   0 0.18 0.35   0 0.24 0.95   0.1837 0.2141 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0 0.18 0.35   -0.1837 0.1633 0.35   -0.1837 0.2141 0.95   0 0.24 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.1837 0.1633 0.35   -0.3394 0.1156 0.35   -0.3394 0.1404 0.95   -0.1837 0.2141 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.3394 0.1156 0.35   -0.4435 0.0442 0.35   -0.4435 0.0301 0.95   -0.3394 0.1404 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.4435 0.0442 0.35   -0.48 -0.04 0.35   -0.48 -0.1 0.95   -0.4435 0.0301 0.95 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.48 -0.1 0.95   0.4435 0.0301 0.95   0.4065 -0.0728 1.65   0.44 -0.18 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.4435 0.0301 0.95   0.3394 0.1404 0.95   0.3111 0.018 1.65   0.4065 -0.0728 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.3394 0.1404 0.95   0.1837 0.2141 0.95   0.1684 0.0787 1.65   0.3111 0.018 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.1837 0.2141 0.95   0 0.24 0.95   0 0.1 1.65   0.1684 0.0787 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0 0.24 0.95   -0.1837 0.2141 0.95   -0.1684 0.0787 1.65   0 0.1 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.1837 0.2141 0.95   -0.3394 0.1404 0.95   -0.3111 0.018 1.65   -0.1684 0.0787 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.3394 0.1404 0.95   -0.4435 0.0301 0.95   -0.4065 -0.0728 1.65   -0.3111 0.018 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.4435 0.0301 0.95   -0.48 -0.1 0.95   -0.44 -0.18 1.65   -0.4065 -0.0728 1.65 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.44 -0.18 1.65   0.4065 -0.0728 1.65   0.3141 -0.1964 2.25   0.34 -0.25 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.4065 -0.0728 1.65   0.3111 0.018 1.65   0.2404 -0.151 2.25   0.3141 -0.1964 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.3111 0.018 1.65   0.1684 0.0787 1.65   0.1301 -0.1207 2.25   0.2404 -0.151 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.1684 0.0787 1.65   0 0.1 1.65   0 -0.11 2.25   0.1301 -0.1207 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0 0.1 1.65   -0.1684 0.0787 1.65   -0.1301 -0.1207 2.25   0 -0.11 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.1684 0.0787 1.65   -0.3111 0.018 1.65   -0.2404 -0.151 2.25   -0.1301 -0.1207 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.3111 0.018 1.65   -0.4065 -0.0728 1.65   -0.3141 -0.1964 2.25   -0.2404 -0.151 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.4065 -0.0728 1.65   -0.44 -0.18 1.65   -0.34 -0.25 2.25   -0.3141 -0.1964 2.25 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.34 -0.25 2.25   0.3141 -0.1964 2.25   0.1478 -0.3162 2.68   0.16 -0.32 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.3141 -0.1964 2.25   0.2404 -0.151 2.25   0.1131 -0.3129 2.68   0.1478 -0.3162 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.2404 -0.151 2.25   0.1301 -0.1207 2.25   0.0612 -0.3108 2.68   0.1131 -0.3129 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0.1301 -0.1207 2.25   0 -0.11 2.25   0 -0.31 2.68   0.0612 -0.3108 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass 0 -0.11 2.25   -0.1301 -0.1207 2.25   -0.0612 -0.3108 2.68   0 -0.31 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.1301 -0.1207 2.25   -0.2404 -0.151 2.25   -0.1131 -0.3129 2.68   -0.0612 -0.3108 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.2404 -0.151 2.25   -0.3141 -0.1964 2.25   -0.1478 -0.3162 2.68   -0.1131 -0.3129 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+QUAD sb_canopy_glass -0.3141 -0.1964 2.25   -0.34 -0.25 2.25   -0.16 -0.32 2.68   -0.1478 -0.3162 2.68 UV 0 0 1 0 1 1 0 1 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.4733 0.0044 0.35 RAD 0.032 LEN 0.1092 SEG 10 ROT -22.8715 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.4012 0.0864 0.35 RAD 0.032 LEN 0.1433 SEG 10 ROT -54.7887 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.2681 0.1492 0.35 RAD 0.032 LEN 0.1802 SEG 10 ROT -72.5116 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.0941 0.1832 0.35 RAD 0.032 LEN 0.2019 SEG 10 ROT -84.6416 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.0941 0.1832 0.35 RAD 0.032 LEN 0.2019 SEG 10 ROT -95.3584 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.2681 0.1492 0.35 RAD 0.032 LEN 0.1802 SEG 10 ROT -107.4884 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.4012 0.0864 0.35 RAD 0.032 LEN 0.1433 SEG 10 ROT -125.2113 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.4733 0.0044 0.35 RAD 0.032 LEN 0.1092 SEG 10 ROT 157.1285 90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.4733 -0.0326 0.95 RAD 0.032 LEN 0.1526 SEG 10 ROT -15.5373 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.4012 0.0918 0.95 RAD 0.032 LEN 0.1691 SEG 10 ROT -43.0434 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.2681 0.1871 0.95 RAD 0.032 LEN 0.1897 SEG 10 ROT -64.45 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.0941 0.2386 0.95 RAD 0.032 LEN 0.203 SEG 10 ROT -81.9005 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.0941 0.2386 0.95 RAD 0.032 LEN 0.203 SEG 10 ROT -98.0995 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.2681 0.1871 0.95 RAD 0.032 LEN 0.1897 SEG 10 ROT -115.55 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.4012 0.0918 0.95 RAD 0.032 LEN 0.1691 SEG 10 ROT -136.9566 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.4733 -0.0326 0.95 RAD 0.032 LEN 0.1526 SEG 10 ROT 164.4627 90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.4348 -0.1241 1.65 RAD 0.032 LEN 0.1297 SEG 10 ROT -17.1139 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.3686 -0.0209 1.65 RAD 0.032 LEN 0.1491 SEG 10 ROT -45.9661 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.2463 0.0581 1.65 RAD 0.032 LEN 0.1725 SEG 10 ROT -66.6523 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.0865 0.1009 1.65 RAD 0.032 LEN 0.1872 SEG 10 ROT -82.6776 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.0865 0.1009 1.65 RAD 0.032 LEN 0.1872 SEG 10 ROT -97.3224 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.2463 0.0581 1.65 RAD 0.032 LEN 0.1725 SEG 10 ROT -113.3477 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.3686 -0.0209 1.65 RAD 0.032 LEN 0.1491 SEG 10 ROT -134.0339 -90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.4348 -0.1241 1.65 RAD 0.032 LEN 0.1297 SEG 10 ROT 162.8861 90 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS -0.38 -0.125 1.125 RAD 0.038 LEN 2.2805 SEG 10 ROT 83.6638 2.0363 0 LAYER sabutai_canopy
+CYL sb_chrome POS -0.36 -0.1 0.25 RAD 0.026 LEN 0.3862 SEG 10 ROT 64.7989 0 0 LAYER sabutai_canopy
+CYL sb_gunmetal POS 0.38 -0.125 1.125 RAD 0.038 LEN 2.2805 SEG 10 ROT 83.6638 -2.0363 0 LAYER sabutai_canopy
+CYL sb_chrome POS 0.36 -0.1 0.25 RAD 0.026 LEN 0.3862 SEG 10 ROT 64.7989 0 0 LAYER sabutai_canopy

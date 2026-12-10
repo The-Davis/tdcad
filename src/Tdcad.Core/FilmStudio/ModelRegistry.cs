@@ -720,21 +720,71 @@ public sealed class ModelRegistry
                 Id = "sabutai_omnifighter",
                 DisplayName = "Sabutai Heavy OmniFighter",
                 Role = "Heavy OmniFighter",
-                RelativeModelPath = "Aircraft/Sabutai/Sabutai.tdcad",
+                RelativeModelPath = "Aircraft/Sabutai/Sabutai_Modernized.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
-                CanonicalLengthMeters = 12.375,
-                HullLengthMeters = 12.375,
-                RawLduLength = 660.0,
+                CanonicalLengthMeters = 12.35,
+                HullLengthMeters = 11.40,
+                RawLduLength = 658.7,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(11.888, 3.069, 12.375),
+                CadDimensions = new ModelDimensions3D(12.655, 3.888, 12.35),
                 ForwardAxis = "+Z",
-                Status = "Imported",
+                Status = "Modernized",
                 LengthNotes =
-                    "Minifig-scale BattleTech/FASA Sabutai Heavy OmniFighter imported from Sabutai.dat at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha). " +
-                    "Preserves external Mechwarrior pilot submodel. Measures 12.38 m length x 11.89 m wingspan x 3.07 m height.",
+                    "Aerodynamically modernized TRO 3055 Clan Sabutai Heavy OmniFighter (Combat Flight configuration: " +
+                    "ventral stabilizer fins deployed ±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, " +
+                    "embedded wing air intakes & radiator louvers). Shares 5 reusable weapon/ordnance submodels in Weapons/ " +
+                    "(Nose ER Large Laser, 2x ER PPC, 2x Medium Pulse Laser, 4x Aero Heavy Bombs, 2x AA Missiles) and " +
+                    "ships in 4 color variants (ClanRed, ClanTeal, JadeFalcon, Stealth). Authored 1:1 in meters (12.35 m x 12.66 m span x 3.89 m).",
                 Submodels =
                 [
-                    "Mechwarrior.tdcad"
+                    "Sabutai_Fuselage_Modernized.tdcad",
+                    "Sabutai_Canopy_Modernized.tdcad",
+                    "Sabutai_Wing_Left_Modernized.tdcad",
+                    "Sabutai_Wing_Right_Modernized.tdcad",
+                    "Sabutai_VentralFin_Left_Modernized.tdcad",
+                    "Sabutai_VentralFin_Right_Modernized.tdcad",
+                    "Sabutai_NoseGear_Modernized.tdcad",
+                    "Sabutai_MainGear_Modernized.tdcad",
+                    "../../Weapons/Clan_ERLargeLaser.tdcad",
+                    "../../Weapons/Clan_ERPPC.tdcad",
+                    "../../Weapons/Clan_MediumPulseLaser.tdcad",
+                    "../../Weapons/Aero_HeavyBomb.tdcad",
+                    "../../Weapons/Aero_AAMissile.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sabutai_omnifighter_landed",
+                DisplayName = "Sabutai Heavy OmniFighter (Landed)",
+                Role = "Heavy OmniFighter",
+                RelativeModelPath = "Aircraft/Sabutai/Sabutai_Modernized_Landed.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.35,
+                HullLengthMeters = 11.40,
+                RawLduLength = 658.7,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.655, 4.352, 12.35),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Aerodynamically modernized Sabutai Heavy OmniFighter (Landed / Parked configuration: " +
+                    "tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up ±96 deg flush against lower-aft fuselage flanks, " +
+                    "semi-transparent bubble canopy hinged open -46 deg exposing backlit MFD/HUD cockpit & pilot). Measures 12.35 m x 12.66 m x 4.35 m parked height.",
+                Submodels =
+                [
+                    "Sabutai_Fuselage_Modernized.tdcad",
+                    "Sabutai_Canopy_Modernized.tdcad",
+                    "Sabutai_Wing_Left_Modernized.tdcad",
+                    "Sabutai_Wing_Right_Modernized.tdcad",
+                    "Sabutai_VentralFin_Left_Modernized.tdcad",
+                    "Sabutai_VentralFin_Right_Modernized.tdcad",
+                    "Sabutai_NoseGear_Modernized.tdcad",
+                    "Sabutai_MainGear_Modernized.tdcad",
+                    "../../Weapons/Clan_ERLargeLaser.tdcad",
+                    "../../Weapons/Clan_ERPPC.tdcad",
+                    "../../Weapons/Clan_MediumPulseLaser.tdcad",
+                    "../../Weapons/Aero_HeavyBomb.tdcad",
+                    "../../Weapons/Aero_AAMissile.tdcad"
                 ]
             },
             new ModelRegistryEntry

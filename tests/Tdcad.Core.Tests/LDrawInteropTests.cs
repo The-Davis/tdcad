@@ -2284,6 +2284,85 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void ClanWeaponBuilder_AndSabutaiBuilder_ProduceReusableWeaponsVariantsAndRig()
+    {
+        string tempRoot = Path.Combine(Path.GetTempPath(), $"tdcad_sabutai_mod_{Guid.NewGuid():N}");
+        string weaponsDir = Path.Combine(tempRoot, "Weapons");
+        string sabutaiDir = Path.Combine(tempRoot, "Aircraft", "Sabutai");
+        try
+        {
+            var wRep = ClanWeaponBuilder.BuildAllWeapons(weaponsDir);
+            Assert.Equal(5, wRep.WeaponFiles.Count);
+            Assert.Equal(4, wRep.TextureFilesGenerated);
+            foreach (string wf in wRep.WeaponFiles)
+            {
+                string wPath = Path.Combine(weaponsDir, wf);
+                Assert.True(File.Exists(wPath), $"Missing weapon {wf}");
+                var wDoc = TdcadParser.Parse(File.ReadAllText(wPath), wPath);
+                Assert.Empty(wDoc.Diagnostics);
+                var wScene = SceneBuilder.Build(wDoc);
+                Assert.True(wScene.Triangles.Count > 100);
+                Assert.NotEmpty(wScene.Points);
+            }
+
+            var sRep = SabutaiBuilder.BuildModernizedSabutai(sabutaiDir, weaponsDir);
+            Assert.Equal(8, sRep.SubmodelFiles.Count);
+            Assert.Equal(3, sRep.VariantPaths.Count);
+
+            // Verify all 5 root configurations (Flight, Landed, ClanTeal, JadeFalcon, Stealth) parse cleanly with distinct liveries
+            string[] allRoots = [sRep.FlightPath, sRep.LandedPath, .. sRep.VariantPaths];
+            var seenHullTextures = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (string rootPath in allRoots)
+            {
+                Assert.True(File.Exists(rootPath), $"Missing root variant {rootPath}");
+                var doc = TdcadParser.Parse(File.ReadAllText(rootPath), rootPath);
+                Assert.Empty(doc.Diagnostics);
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 2500);
+                Assert.Contains(scene.Points, pt => pt.Name == "sabutai_exhaust_L");
+                Assert.Contains(scene.Points, pt => pt.Name == "weapon_muzzle");
+                Assert.Contains(scene.Points, pt => pt.Name == "ordnance_tail");
+                seenHullTextures.Add(scene.Materials["sb_hull_skin"].TexturePath!);
+
+                // Verify cross-directory weapon textures resolved to absolute existing PNG paths in temp weaponsDir/textures
+                Assert.True(Path.IsPathRooted(scene.Materials["wp_bomb_tex"].TexturePath));
+                Assert.True(File.Exists(scene.Materials["wp_bomb_tex"].TexturePath));
+
+                // Verify ventral stabilizer fins anchor solidly into the lower-aft fuselage flanks in EVERY variant
+                var rootRefs = doc.Lines.Select(l => l.Element).OfType<RefElement>().ToList();
+                var finRefs = rootRefs.Where(r => r.Target.Contains("VentralFin", StringComparison.OrdinalIgnoreCase)).ToList();
+                Assert.Equal(2, finRefs.Count);
+                Assert.All(finRefs, fr =>
+                {
+                    Assert.InRange(System.Math.Abs(fr.Position.X), 0.55, 0.90);
+                    Assert.InRange(fr.Position.Z, -4.50, -2.50);
+                });
+            }
+            Assert.Equal(4, seenHullTextures.Count);
+
+            // Verify landed configuration opens canopy, folds ventral fins upward, and rests gear level at Y = -1.90 m
+            var landedDoc = TdcadParser.Parse(File.ReadAllText(sRep.LandedPath), sRep.LandedPath);
+            var landedRefs = landedDoc.Lines.Select(l => l.Element).OfType<RefElement>().ToList();
+            Assert.Equal(20, landedRefs.Count);
+            Assert.Contains(landedRefs, r => r.Target == SabutaiBuilder.CanopySubmodelFileName && System.Math.Abs(r.RotationDeg.X + 46.0) < 0.01);
+            Assert.Contains(landedRefs, r => r.Target == SabutaiBuilder.VentralFinLeftFileName && System.Math.Abs(r.RotationDeg.Z - 96.0) < 0.01);
+            Assert.Contains(landedRefs, r => r.Target == SabutaiBuilder.NoseGearSubmodelFileName && System.Math.Abs(r.RotationDeg.X) < 0.01);
+
+            // Verify SabutaiFighterRig asset loader & dynamic draw calls
+            var rig = new SabutaiFighterRig(sabutaiDir, weaponsDir);
+            var pose = new SabutaiRigPose { CanopyOpen01 = 1.0, VentralFinFold01 = 1.0, GearDeploy01 = 1.0 };
+            pose.OrdnanceMounted[0] = false; // drop 1 missile
+            var calls = new List<MeshDrawCall>();
+            SabutaiFighterRig.EmitDrawCalls(pose, calls);
+            Assert.Equal(19, calls.Count); // 1 fuselage + 2 wings + 1 canopy + 2 ventral fins + 3 gear + 5 fixed weapons + 5 remaining ordnance
+        }
+        finally
+        {
+            if (Directory.Exists(tempRoot)) Directory.Delete(tempRoot, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
