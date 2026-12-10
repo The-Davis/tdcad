@@ -380,7 +380,7 @@ public sealed class PartisanUrbanDirector : IFilmDirector
             if (!firedJetFlyby && st >= 9.65)
             {
                 firedJetFlyby = true;
-                _audioEvents.Add(new FilmAudioEvent(realT, FilmAudioEventKind.SonicFlybyWhoosh, 0.92f, 0f, 1.0f, 2.65));
+                _audioEvents.Add(new FilmAudioEvent(realT, FilmAudioEventKind.SonicFlybyWhoosh, 0.92f, 0f, 1.0f, 2.65, EngineSoundProfile.SmallSuperiorityXW, Prefer3DStereoFlyby: true));
             }
             if (!firedChirpRight && st >= 13.15)
             {

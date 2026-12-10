@@ -328,12 +328,12 @@ public sealed class PiranhaShowcaseDirector : IFilmDirector
             if (!flybyFired && nt >= 11.4)
             {
                 flybyFired = true;
-                _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.SonicFlybyWhoosh, 0.95f, 0.15f, 1.0f, 1.25 * tScale));
+                _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.SonicFlybyWhoosh, 0.95f, 0.15f, 1.0f, 1.25 * tScale, EngineSoundProfile.SmallSuperiorityXW, Prefer3DStereoFlyby: true));
             }
             if (!spaceBreakWhooshFired && nt >= 17.8)
             {
                 spaceBreakWhooshFired = true;
-                _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.SonicFlybyWhoosh, 0.85f, 0f, 0.72f, 1.6 * tScale));
+                _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.SonicFlybyWhoosh, 0.85f, -0.2f, 0.86f, 1.6 * tScale, EngineSoundProfile.SmallSuperiorityXW, Prefer3DStereoFlyby: true));
             }
 
             // 4. Dual GAU-20 6-Barrel Rotary Cannon Bursts (9.9..11.0s & 12.2..13.1s)
@@ -482,7 +482,8 @@ public sealed class PiranhaShowcaseDirector : IFilmDirector
                 SpinalMacCharge01: 0f,
                 ActiveMissilesCount: activeMissiles.Count(m => !m.Detonated),
                 IsAtmosphericJet: inAtmoAudio,
-                Afterburner01: inAtmoAudio ? pose.Afterburner01 * (1f - (float)SmoothStep(17.5, 18.2, nt)) : 0f));
+                Afterburner01: inAtmoAudio ? pose.Afterburner01 * (1f - (float)SmoothStep(17.5, 18.2, nt)) : 0f,
+                EngineProfile: EngineSoundProfile.SmallSuperiorityXW));
         }
     }
 
@@ -505,6 +506,7 @@ public sealed class PiranhaShowcaseDirector : IFilmDirector
         bool[] missileLaunched = new bool[4];
         double[] missileTimes = [T(5.8), T(6.3), T(6.8), T(7.3)];
         bool gauFired = false;
+        bool evasiveFlybyFired = false;
 
         for (int f = 0; f < totalFrames; f++)
         {
@@ -540,6 +542,11 @@ public sealed class PiranhaShowcaseDirector : IFilmDirector
             {
                 gauFired = true;
                 _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.Gau20CannonBurst, 0.95f, 0f, 1.02f, 1.5 * tScale));
+            }
+            if (!evasiveFlybyFired && nt >= 8.5)
+            {
+                evasiveFlybyFired = true;
+                _audioEvents.Add(new FilmAudioEvent(t, FilmAudioEventKind.SonicFlybyWhoosh, 0.88f, 0.2f, 1.0f, 1.8 * tScale, EngineSoundProfile.SmallSuperiorityXW, Prefer3DStereoFlyby: true));
             }
 
             Mat4 fw = PiranhaFighterRig.BuildFighterWorldMatrix(pose);
@@ -608,7 +615,8 @@ public sealed class PiranhaShowcaseDirector : IFilmDirector
                 SpinalMacCharge01: 0f,
                 ActiveMissilesCount: activeMissiles.Count(m => !m.Detonated),
                 IsAtmosphericJet: false,
-                Afterburner01: 0f));
+                Afterburner01: 0f,
+                EngineProfile: EngineSoundProfile.SmallSuperiorityXW));
         }
     }
 

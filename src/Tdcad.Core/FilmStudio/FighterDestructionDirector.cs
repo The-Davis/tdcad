@@ -178,6 +178,21 @@ public sealed class FighterDestructionDirector : IFilmDirector
         bool didStbdShear = false;
         bool startedCoreChain = false;
         bool didDetonate = false;
+        EngineSoundProfile engineProfile = _craft switch
+        {
+            FighterDestructionCraft.Sabutai     => EngineSoundProfile.SmallHeavyAssaultAG,
+            FighterDestructionCraft.Sparrowhawk => EngineSoundProfile.SmallInterceptorAW,
+            _                                   => EngineSoundProfile.SmallSuperiorityXW
+        };
+        _audioEvents.Add(new FilmAudioEvent(
+            0.15,
+            FilmAudioEventKind.SonicFlybyWhoosh,
+            0.65f,
+            0.25f,
+            1.0f,
+            1.8,
+            engineProfile,
+            Prefer3DStereoFlyby: true));
         double flashEnergy = 0.0;
 
         // Precompute clean explosion + debris spawn helper
@@ -807,7 +822,8 @@ public sealed class FighterDestructionDirector : IFilmDirector
                 EngineCameraProximity: breakup.PowerLevel01 * 0.80f,
                 EngineStereoPan: 0f,
                 SpinalMacCharge01: breakup.CoreOverload01,
-                ActiveMissilesCount: 0));
+                ActiveMissilesCount: 0,
+                EngineProfile: engineProfile));
         }
     }
 

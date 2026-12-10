@@ -1031,7 +1031,8 @@ public sealed class AvengerDestructionDirector : IFilmDirector
                 EngineCameraProximity: prox,
                 EngineStereoPan: ComputeStereoPan(sternW, camera),
                 SpinalMacCharge01: dmg.InternalOverload01,
-                ActiveMissilesCount: wildMissiles.Count));
+                ActiveMissilesCount: wildMissiles.Count,
+                EngineProfile: EngineSoundProfile.CapitalWarshipCort));
         }
     }
 

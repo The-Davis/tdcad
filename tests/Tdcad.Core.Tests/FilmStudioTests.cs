@@ -835,6 +835,187 @@ public sealed class FilmStudioTests
         }
     }
 
+    [Fact]
+    public void FilmAudioSampleBank_LoadsAndMixesAllAircraftEngineAmbientAndFlybyWavs()
+    {
+        string? engDir = FilmAudioSampleBank.ResolveAircraftEnginesDirectory(AppContext.BaseDirectory);
+        if (engDir is null) return;
+
+        Assert.Equal(17, FilmAudioSampleBank.AllAircraftEngineSamples.Length);
+        foreach (string name in FilmAudioSampleBank.AllAircraftEngineSamples)
+        {
+            var clip = FilmAudioSampleBank.TryGetSample(name, engDir);
+            Assert.NotNull(clip);
+            Assert.Equal(22050, clip!.SampleRate);
+            Assert.True(clip.DurationSeconds > 1.0, $"Expected duration > 1.0s for {name}, got {clip.DurationSeconds:F2}s");
+        }
+
+        EngineSoundProfile[] profiles =
+        [
+            EngineSoundProfile.SmallInterceptorAW,
+            EngineSoundProfile.SmallSuperiorityXW,
+            EngineSoundProfile.SmallStrikeYW,
+            EngineSoundProfile.SmallHeavyAssaultAG,
+            EngineSoundProfile.CapitalWarshipCort,
+            EngineSoundProfile.CapitalEscortFalc
+        ];
+
+        foreach (var profile in profiles)
+        {
+            bool isSmall = FilmAudioSampleBank.IsSmallCraftProfile(profile);
+            var telemetry = new List<FilmAudioTelemetry>
+            {
+                new(0.0, 0.85f, 0.65f, 9.0f, 1.0f, 0f, 0f, 0, IsAtmosphericJet: isSmall, Afterburner01: isSmall ? 0.5f : 0f, EngineProfile: profile),
+                new(2.0, 0.90f, 0.70f, 9.5f, 1.0f, 0f, 0f, 0, IsAtmosphericJet: isSmall, Afterburner01: isSmall ? 0.6f : 0f, EngineProfile: profile)
+            };
+
+            short[] ambientPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, telemetry, [], seed: 101);
+            int ambientPeak = ambientPcm.Max(s => System.Math.Abs((int)s));
+            Assert.True(ambientPeak > 3_000, $"Ambient WAV mix for {profile} too quiet (peak={ambientPeak})");
+
+            foreach (bool prefer3d in new[] { false, true })
+            {
+                var ev = new FilmAudioEvent(
+                    0.2,
+                    FilmAudioEventKind.SonicFlybyWhoosh,
+                    0.95f,
+                    0.35f,
+                    1.0f,
+                    1.6,
+                    profile,
+                    Prefer3DStereoFlyby: prefer3d);
+                short[] flybyPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.2, [], [ev], seed: 202);
+                int flybyPeak = flybyPcm.Max(s => System.Math.Abs((int)s));
+                Assert.True(flybyPeak > 3_000, $"Flyby WAV mix for {profile} (3D={prefer3d}) too quiet (peak={flybyPeak})");
+
+                if (prefer3d)
+                {
+                    int maxStereoDiff = 0;
+                    for (int i = 0; i < flybyPcm.Length; i += 2)
+                        maxStereoDiff = System.Math.Max(maxStereoDiff, System.Math.Abs(flybyPcm[i] - flybyPcm[i + 1]));
+                    Assert.True(maxStereoDiff > 100, $"Expected genuine L/R stereo separation in 3D flyby for {profile}, got diff={maxStereoDiff}");
+                }
+            }
+        }
+
+        Assert.Equal(EngineSoundProfile.CapitalWarshipCort, FilmAudioSampleBank.ResolveEngineProfileForModelId("avenger_battlecruiser"));
+        Assert.Equal(EngineSoundProfile.CapitalWarshipCort, FilmAudioSampleBank.ResolveEngineProfileForModelId("atlas_carrier"));
+        Assert.Equal(EngineSoundProfile.CapitalWarshipCort, FilmAudioSampleBank.ResolveEngineProfileForModelId("kirov_destroyer"));
+        Assert.Equal(EngineSoundProfile.CapitalWarshipCort, FilmAudioSampleBank.ResolveEngineProfileForModelId("dauntless_destroyer"));
+        Assert.Equal(EngineSoundProfile.CapitalEscortFalc,  FilmAudioSampleBank.ResolveEngineProfileForModelId("alexandrovna_corvette"));
+        Assert.Equal(EngineSoundProfile.CapitalEscortFalc,  FilmAudioSampleBank.ResolveEngineProfileForModelId("vigilant_frigate"));
+        Assert.Equal(EngineSoundProfile.CapitalEscortFalc,  FilmAudioSampleBank.ResolveEngineProfileForModelId("petrov_frigate"));
+        Assert.Equal(EngineSoundProfile.CapitalEscortFalc,  FilmAudioSampleBank.ResolveEngineProfileForModelId("mercury_transport"));
+        Assert.Equal(EngineSoundProfile.SmallInterceptorAW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("sparrowhawk_interceptor"));
+        Assert.Equal(EngineSoundProfile.SmallInterceptorAW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("sparrowhawk_interceptor_landed"));
+        Assert.Equal(EngineSoundProfile.SmallInterceptorAW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("cheetah_fighter"));
+        Assert.Equal(EngineSoundProfile.SmallInterceptorAW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("f12_vampire"));
+        Assert.Equal(EngineSoundProfile.SmallSuperiorityXW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("f16_piranha"));
+        Assert.Equal(EngineSoundProfile.SmallSuperiorityXW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("f09_valkyrie"));
+        Assert.Equal(EngineSoundProfile.SmallSuperiorityXW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("corsair_fighter"));
+        Assert.Equal(EngineSoundProfile.SmallSuperiorityXW,  FilmAudioSampleBank.ResolveEngineProfileForModelId("yak163_supercobra"));
+        Assert.Equal(EngineSoundProfile.SmallStrikeYW,       FilmAudioSampleBank.ResolveEngineProfileForModelId("f11_stuka"));
+        Assert.Equal(EngineSoundProfile.SmallStrikeYW,       FilmAudioSampleBank.ResolveEngineProfileForModelId("sholagar_fighter"));
+        Assert.Equal(EngineSoundProfile.SmallHeavyAssaultAG, FilmAudioSampleBank.ResolveEngineProfileForModelId("sabutai_omnifighter"));
+        Assert.Equal(EngineSoundProfile.SmallHeavyAssaultAG, FilmAudioSampleBank.ResolveEngineProfileForModelId("stingray_fighter"));
+    }
+
+    [Fact]
+    public void Directors_UseAircraftEngineProfilesForStarshipsAndFighters()
+    {
+        string? avengerDir = FindAvengerModelDir();
+        if (avengerDir is not null)
+        {
+            var avShowcase = FilmStudioRegistry.CreateDirector(new FilmProjectConfig
+            {
+                ScenarioId = "avenger_showcase",
+                DurationSeconds = 10.0,
+                Fps = 10,
+                Seed = 1337,
+                ModelBaseDirectory = avengerDir
+            });
+            Assert.All(avShowcase.AudioTelemetry, t => Assert.Equal(EngineSoundProfile.CapitalWarshipCort, t.EngineProfile));
+            Assert.Contains(avShowcase.AudioEvents, e =>
+                e.Kind == FilmAudioEventKind.SonicFlybyWhoosh &&
+                e.EngineProfile == EngineSoundProfile.CapitalWarshipCort &&
+                e.Prefer3DStereoFlyby);
+            short[] showcasePcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(10.0, avShowcase.AudioTelemetry, avShowcase.AudioEvents, 1337);
+            Assert.True(showcasePcm.Max(s => System.Math.Abs((int)s)) > 12_000);
+
+            var avDestruct = FilmStudioRegistry.CreateDirector(new FilmProjectConfig
+            {
+                ScenarioId = "avenger_battle_damage",
+                DurationSeconds = 8.0,
+                Fps = 10,
+                Seed = 77,
+                ModelBaseDirectory = avengerDir
+            });
+            Assert.All(avDestruct.AudioTelemetry, t => Assert.Equal(EngineSoundProfile.CapitalWarshipCort, t.EngineProfile));
+
+            foreach (var (id, expected) in new[]
+            {
+                ("sabutai_explosion",     EngineSoundProfile.SmallHeavyAssaultAG),
+                ("sparrowhawk_explosion", EngineSoundProfile.SmallInterceptorAW),
+                ("piranha_explosion",     EngineSoundProfile.SmallSuperiorityXW)
+            })
+            {
+                string craftDir = FilmStudioRegistry.ResolveModelDirectoryForScenario(id, AppContext.BaseDirectory);
+                var fd = FilmStudioRegistry.CreateDirector(new FilmProjectConfig
+                {
+                    ScenarioId = id,
+                    DurationSeconds = 8.0,
+                    Fps = 10,
+                    Seed = 404,
+                    ModelBaseDirectory = craftDir
+                });
+                Assert.All(fd.AudioTelemetry, t => Assert.Equal(expected, t.EngineProfile));
+                Assert.Contains(fd.AudioEvents, e =>
+                    e.Kind == FilmAudioEventKind.SonicFlybyWhoosh &&
+                    e.EngineProfile == expected &&
+                    e.Prefer3DStereoFlyby);
+            }
+        }
+
+        string? piranhaDir = FindPiranhaModelDir();
+        if (piranhaDir is not null)
+        {
+            foreach (string scenarioId in new[] { "piranha_canyon_sortie", "piranha_space_patrol" })
+            {
+                var pDir = FilmStudioRegistry.CreateDirector(new FilmProjectConfig
+                {
+                    ScenarioId = scenarioId,
+                    DurationSeconds = 12.0,
+                    Fps = 10,
+                    Seed = 314,
+                    ModelBaseDirectory = piranhaDir
+                });
+                Assert.All(pDir.AudioTelemetry, t => Assert.Equal(EngineSoundProfile.SmallSuperiorityXW, t.EngineProfile));
+                Assert.Contains(pDir.AudioEvents, e =>
+                    e.Kind == FilmAudioEventKind.SonicFlybyWhoosh &&
+                    e.EngineProfile == EngineSoundProfile.SmallSuperiorityXW &&
+                    e.Prefer3DStereoFlyby);
+            }
+        }
+
+        string? partisanDir = FindPartisanModelDir();
+        if (partisanDir is not null)
+        {
+            var partisan = FilmStudioRegistry.CreateDirector(new FilmProjectConfig
+            {
+                ScenarioId = "partisan_urban_ambush",
+                DurationSeconds = 10.0,
+                Fps = 15,
+                Seed = 7742,
+                ModelBaseDirectory = partisanDir
+            });
+            Assert.All(partisan.AudioTelemetry, t => Assert.True(t.IsArmoredGroundVehicle));
+            Assert.Contains(partisan.AudioEvents, e =>
+                e.Kind == FilmAudioEventKind.SonicFlybyWhoosh &&
+                e.EngineProfile == EngineSoundProfile.SmallSuperiorityXW &&
+                e.Prefer3DStereoFlyby);
+        }
+    }
+
     private static string? FindAtlasModelDir()
     {
         var cur = new DirectoryInfo(AppContext.BaseDirectory);

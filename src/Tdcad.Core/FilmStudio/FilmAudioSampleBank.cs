@@ -58,6 +58,17 @@ public static class FilmAudioSampleBank
         "EXPLOSIONSTARSHIP1", "EXPLOSIONSTARSHIP2"
     ];
 
+    public static readonly string[] AllAircraftEngineSamples =
+    [
+        "ENGINEINTAG", "ENGINEINTAW", "ENGINEINTCORT", "ENGINEINTFALC", "ENGINEINTXW", "ENGINEINTYW",
+        "FLY",
+        "FLYBYAG", "FLYBYAG3D",
+        "FLYBYAW", "FLYBYAW3D",
+        "FLYBYCORT", "FLYBYCORT3D",
+        "FLYBYXW", "FLYBYXW3D",
+        "FLYBYYW", "FLYBYYW3D"
+    ];
+
     /// <summary>Locates the workspace <c>Models/Audio/Freesound</c> directory from <paramref name="startDirectory"/>.</summary>
     public static string? ResolveFreesoundDirectory(string? startDirectory = null) =>
         ResolveAudioSubdirectory("Freesound", startDirectory);
@@ -65,6 +76,239 @@ public static class FilmAudioSampleBank
     /// <summary>Locates the workspace <c>Models/Audio/Explosions</c> directory from <paramref name="startDirectory"/>.</summary>
     public static string? ResolveExplosionsDirectory(string? startDirectory = null) =>
         ResolveAudioSubdirectory("Explosions", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Aircraft Engines</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveAircraftEnginesDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Aircraft Engines", startDirectory);
+
+    /// <summary>Maps an <see cref="EngineSoundProfile"/> to its ambient continuous WAV stem in <c>Aircraft Engines/</c>.</summary>
+    public static string GetAmbientEngineSampleName(EngineSoundProfile profile, bool isAtmosphericJet = false) => profile switch
+    {
+        EngineSoundProfile.SmallInterceptorAW   => "ENGINEINTAW",
+        EngineSoundProfile.SmallSuperiorityXW   => "ENGINEINTXW",
+        EngineSoundProfile.SmallStrikeYW        => "ENGINEINTYW",
+        EngineSoundProfile.SmallHeavyAssaultAG  => "ENGINEINTAG",
+        EngineSoundProfile.CapitalWarshipCort   => "ENGINEINTCORT",
+        EngineSoundProfile.CapitalEscortFalc    => "ENGINEINTFALC",
+        _ => isAtmosphericJet ? "ENGINEINTXW" : "ENGINEINTCORT"
+    };
+
+    /// <summary>Maps an <see cref="EngineSoundProfile"/> to its close-pass flyby WAV stem (and default pitch trim).</summary>
+    public static string GetFlybyEngineSampleName(
+        EngineSoundProfile profile,
+        bool prefer3DStereo,
+        out float defaultPitchMultiplier)
+    {
+        defaultPitchMultiplier = profile == EngineSoundProfile.CapitalEscortFalc ? 0.88f : 1.0f;
+        return profile switch
+        {
+            EngineSoundProfile.SmallInterceptorAW  => prefer3DStereo ? "FLYBYAW3D"   : "FLYBYAW",
+            EngineSoundProfile.SmallStrikeYW       => prefer3DStereo ? "FLYBYYW3D"   : "FLYBYYW",
+            EngineSoundProfile.SmallHeavyAssaultAG => prefer3DStereo ? "FLYBYAG3D"   : "FLYBYAG",
+            EngineSoundProfile.CapitalWarshipCort  => prefer3DStereo ? "FLYBYCORT3D" : "FLYBYCORT",
+            EngineSoundProfile.CapitalEscortFalc   => prefer3DStereo ? "FLYBYCORT3D" : "FLYBYCORT",
+            _                                      => prefer3DStereo ? "FLYBYXW3D"   : "FLYBYXW"
+        };
+    }
+
+    /// <summary>Resolves the recommended <see cref="EngineSoundProfile"/> for a registered starship or aircraft ID.</summary>
+    public static EngineSoundProfile ResolveEngineProfileForModelId(string? modelId)
+    {
+        if (string.IsNullOrWhiteSpace(modelId))
+            return EngineSoundProfile.Default;
+
+        string id = modelId.Trim().ToLowerInvariant();
+        if (id.EndsWith("_landed", StringComparison.Ordinal))
+            id = id[..^7];
+
+        return id switch
+        {
+            "avenger_battlecruiser" or "atlas_carrier" or "kirov_destroyer" or "dauntless_destroyer"
+                => EngineSoundProfile.CapitalWarshipCort,
+            "alexandrovna_corvette" or "vigilant_frigate" or "petrov_frigate" or "mercury_transport"
+                => EngineSoundProfile.CapitalEscortFalc,
+            "sparrowhawk_interceptor" or "cheetah_fighter" or "f12_vampire"
+                => EngineSoundProfile.SmallInterceptorAW,
+            "f16_piranha" or "f09_valkyrie" or "corsair_fighter" or "yak163_supercobra"
+                => EngineSoundProfile.SmallSuperiorityXW,
+            "f11_stuka" or "sholagar_fighter"
+                => EngineSoundProfile.SmallStrikeYW,
+            "sabutai_omnifighter" or "stingray_fighter"
+                => EngineSoundProfile.SmallHeavyAssaultAG,
+            _ => EngineSoundProfile.Default
+        };
+    }
+
+    /// <summary>Returns <c>true</c> for small aircraft/fighter profiles (<c>AW</c>, <c>XW</c>, <c>YW</c>, <c>AG</c>).</summary>
+    public static bool IsSmallCraftProfile(EngineSoundProfile profile) => profile is
+        EngineSoundProfile.SmallInterceptorAW or
+        EngineSoundProfile.SmallSuperiorityXW or
+        EngineSoundProfile.SmallStrikeYW or
+        EngineSoundProfile.SmallHeavyAssaultAG;
+
+    /// <summary>
+    /// Evaluates one linearly interpolated sample from a continuous ambient engine loop with a raised-cosine
+    /// overlap crossfade across the loop wrap boundary (skipping the initial WAV ramp-in).
+    /// </summary>
+    public static float SampleLoopedEngine(
+        StereoAudioSample clip,
+        ref double loopOffset,
+        double pitchRate,
+        int outputSampleRate)
+    {
+        int len = clip.Left.Length;
+        if (len < 4) return 0f;
+
+        int loopStart = System.Math.Min(len / 4, (int)(clip.SampleRate * 0.25));
+        int loopEnd = System.Math.Max(loopStart + 64, len - (int)(clip.SampleRate * 0.12));
+        loopEnd = System.Math.Min(loopEnd, len - 2);
+        int regionLen = System.Math.Max(32, loopEnd - loopStart);
+        int crossfadeLen = System.Math.Clamp(regionLen / 3, 1, (int)(clip.SampleRate * 0.22));
+        int loopSpan = System.Math.Max(16, regionLen - crossfadeLen);
+
+        double posInSpan = loopOffset % loopSpan;
+        if (posInSpan < 0) posInSpan += loopSpan;
+
+        float ReadAt(double srcPos)
+        {
+            int idx0 = System.Math.Clamp((int)srcPos, 0, len - 2);
+            float frac = (float)(srcPos - idx0);
+            return clip.Left[idx0] + (clip.Left[idx0 + 1] - clip.Left[idx0]) * frac;
+        }
+
+        float s = ReadAt(loopStart + posInSpan);
+        if (posInSpan < crossfadeLen && crossfadeLen > 0)
+        {
+            float sTail = ReadAt(loopStart + loopSpan + posInSpan);
+            float w = 0.5f - 0.5f * MathF.Cos((float)(posInSpan / crossfadeLen) * MathF.PI);
+            s = sTail * (1f - w) + s * w;
+        }
+
+        double step = (clip.SampleRate / (double)System.Math.Max(1, outputSampleRate))
+                    * System.Math.Clamp(pitchRate, 0.45, 2.2);
+        loopOffset = (posInSpan + step) % loopSpan;
+        return s;
+    }
+
+    /// <summary>
+    /// Mixes a close-range flyby WAV from <c>Models/Audio/Aircraft Engines/</c>, optionally synthesizing
+    /// a continuous 3D L/R stereo Doppler pan + interaural Haas delay sweep when <paramref name="prefer3DStereo"/> is set.
+    /// </summary>
+    public static bool TryMixEngineFlyby(
+        float[] outL,
+        float[] outR,
+        int outputSampleRate,
+        EngineSoundProfile profile,
+        bool prefer3DStereo,
+        double startSeconds,
+        double durationSeconds,
+        float gain,
+        float pan,
+        float pitchScale,
+        string? enginesDirectory = null)
+    {
+        string? dir = string.IsNullOrWhiteSpace(enginesDirectory)
+            ? ResolveAircraftEnginesDirectory()
+            : enginesDirectory;
+        if (string.IsNullOrWhiteSpace(dir))
+            return false;
+
+        string clipName = GetFlybyEngineSampleName(profile, prefer3DStereo, out float profilePitch);
+        var clip = TryGetSample(clipName, dir);
+        if (clip is null || clip.Left.Length < 4)
+            return false;
+
+        float effectivePitch = System.Math.Clamp((pitchScale <= 0f ? 1f : pitchScale) * profilePitch, 0.55f, 1.85f);
+
+        if (!prefer3DStereo)
+        {
+            double srcDur = durationSeconds > 0.1
+                ? System.Math.Min(clip.DurationSeconds, durationSeconds * effectivePitch)
+                : clip.DurationSeconds;
+            return TryMixSlice(
+                outL, outR, outputSampleRate,
+                clipName,
+                destStartSeconds: startSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: srcDur,
+                gain: gain * 1.15f,
+                pan: pan,
+                pitchScale: effectivePitch,
+                fadeInSeconds: 0.03,
+                fadeOutSeconds: 0.16,
+                audioDirectory: dir);
+        }
+
+        double naturalDur = clip.DurationSeconds / effectivePitch;
+        double outDur = durationSeconds > 0.25
+            ? System.Math.Min(naturalDur, System.Math.Max(durationSeconds, System.Math.Min(naturalDur, 1.4)))
+            : naturalDur;
+        double srcWindowDur = System.Math.Min(clip.DurationSeconds, outDur * effectivePitch);
+        double srcStartSec = 0.0;
+        if (srcWindowDur < clip.DurationSeconds - 0.01)
+        {
+            double peakCenter = clip.DurationSeconds * 0.34;
+            srcStartSec = System.Math.Clamp(peakCenter - srcWindowDur * 0.5, 0.0, clip.DurationSeconds - srcWindowDur);
+        }
+
+        int outCount = (int)System.Math.Round(outDur * outputSampleRate);
+        if (outCount <= 1) return false;
+        int destStartIdx = (int)System.Math.Round(startSeconds * outputSampleRate);
+
+        double srcStartSample = srcStartSec * clip.SampleRate;
+        double rateRatio = (clip.SampleRate / (double)outputSampleRate) * effectivePitch;
+        int fadeInN = System.Math.Max(1, (int)(0.06 * outputSampleRate));
+        int fadeOutN = System.Math.Max(1, (int)(0.22 * outputSampleRate));
+        float sweepStartPan = pan >= 0f ? -0.86f : 0.86f;
+        float sweepEndPan = -sweepStartPan;
+        double maxHaasSamples = 0.00035 * clip.SampleRate;
+        int maxIdx = clip.Left.Length - 2;
+        float masterGain = gain * 1.35f;
+
+        float ReadClipLinear(double pos)
+        {
+            int i0 = System.Math.Clamp((int)pos, 0, maxIdx);
+            float frac = (float)System.Math.Clamp(pos - i0, 0.0, 1.0);
+            return clip.Left[i0] + (clip.Left[i0 + 1] - clip.Left[i0]) * frac;
+        }
+
+        for (int i = 0; i < outCount; i++)
+        {
+            int dst = destStartIdx + i;
+            if (dst < 0) continue;
+            if (dst >= outL.Length) break;
+
+            float f = i / (float)(outCount - 1);
+            float instPan = sweepStartPan + (sweepEndPan - sweepStartPan) * f;
+            double srcPos = srcStartSample + i * rateRatio;
+            if (srcPos > maxIdx) break;
+
+            double itd = instPan * maxHaasSamples;
+            float sL = ReadClipLinear(srcPos - itd);
+            float sR = ReadClipLinear(srcPos + itd);
+
+            float panL = MathF.Sqrt(0.5f * (1f - instPan * 0.85f)) * masterGain;
+            float panR = MathF.Sqrt(0.5f * (1f + instPan * 0.85f)) * masterGain;
+
+            float env = 1f;
+            if (i < fadeInN)
+            {
+                float u = i / (float)fadeInN;
+                env *= 0.5f - 0.5f * MathF.Cos(u * MathF.PI);
+            }
+            int rem = outCount - 1 - i;
+            if (rem < fadeOutN)
+            {
+                float u = rem / (float)fadeOutN;
+                env *= 0.5f - 0.5f * MathF.Cos(u * MathF.PI);
+            }
+
+            outL[dst] += sL * panL * env;
+            outR[dst] += sR * panR * env;
+        }
+
+        return true;
+    }
 
     private static string? ResolveAudioSubdirectory(string subDirName, string? startDirectory)
     {

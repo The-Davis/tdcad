@@ -243,6 +243,20 @@ public enum ShipDestructionMode
 }
 
 /// <summary>
+/// Engine WAV acoustic profile selector mapped to <c>Models/Audio/Aircraft Engines/</c>.
+/// </summary>
+public enum EngineSoundProfile
+{
+    Default = 0,
+    SmallInterceptorAW,
+    SmallSuperiorityXW,
+    SmallStrikeYW,
+    SmallHeavyAssaultAG,
+    CapitalWarshipCort,
+    CapitalEscortFalc
+}
+
+/// <summary>
 /// Discrete timestamped sound event emitted during simulation for lock-step audio synthesis.
 /// </summary>
 public readonly record struct FilmAudioEvent(
@@ -251,7 +265,9 @@ public readonly record struct FilmAudioEvent(
     float Intensity,
     float Pan,        // -1 (left) .. +1 (right)
     float PitchScale, // 1.0 = nominal
-    double DurationSeconds = 0.25);
+    double DurationSeconds = 0.25,
+    EngineSoundProfile EngineProfile = EngineSoundProfile.Default,
+    bool Prefer3DStereoFlyby = true);
 
 /// <summary>
 /// Continuous per-frame telemetry used to drive engine hum, pulse rate, thruster roar, and MAC hum.
@@ -274,7 +290,8 @@ public readonly record struct FilmAudioTelemetry(
     bool IsTrackedTank = false,
     float MudSplash01 = 0f,
     float RocketFlightProximity = 0f,
-    bool IsBattleMech = false);
+    bool IsBattleMech = false,
+    EngineSoundProfile EngineProfile = EngineSoundProfile.Default);
 
 /// <summary>
 /// Named collection of pre-built static sub-assembly scenes ready for GPU upload.
