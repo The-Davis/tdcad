@@ -17,10 +17,10 @@ public sealed record SparrowhawkBuildReport(
 /// Ground-up aerodynamic modernization of the **SPR-H5 Sparrowhawk Interceptor** (BattleTech TRO lineart):
 ///  - Twin massive brushed-metal cylindrical forward-thrusting booms (`X = ±1.42 m`) with red-and-white
 ///    checkerboard squadron bands and `"AS 404"` nose stencils
-///  - Twin huge dorsal circular scoop intakes (`sparrowhawk_intake_fan.png`) atop boom shoulders
+///  - Twin elongated dorsal circular scoop intakes (`sparrowhawk_intake_fan.png`) tapering along the aft boom shoulders
 ///  - Central recessed pod with 3-section framed semi-transparent cockpit (fixed front windshield,
 ///    hinged middle bubble canopy `ROT -46°`, fixed aft quarter window) + backlit avionics, HUD &amp; pilot
-///  - Tall outward-canted twin vertical tails (`±24°`) with red/white checkerboard &amp; tip cylindrical ECM pods
+///  - Single central swept vertical tailfin (`X = 0`) with red/white checkerboard &amp; top cylindrical ECM/thruster pod
 ///  - Sleek swept aerodynamic wings with embedded wing medium laser pods, bi-directional wingtip endplate
 ///    stabilizers (upward &amp; downward winglets), and 4x Piranha Hound air-to-air missiles on 4 under-wing pylons
 ///  - Retractable 5-wheel inline tandem bogie "sled" landing gear inside each boom pylon (`Y = -2.02 m` level tarmac,
@@ -284,12 +284,12 @@ public static class SparrowhawkBuilder
     }
 
     // =========================================================================
-    // 1. FUSELAGE SUBMODEL (TWIN BOOMS + DORSAL SCOOPS + 3-SECTION COCKPIT + V-TAILS)
+    // 1. FUSELAGE SUBMODEL (TWIN BOOMS + ELONGATED DORSAL SCOOPS + 3-SECTION COCKPIT + SINGLE CENTRAL TAIL)
     // =========================================================================
     private static string BuildFuselageSource()
     {
         const string L = "sparrowhawk_fuselage";
-        var sb = BeginSubmodel("SPR-H5 SPARROWHAWK: TWIN-BOOM METALLIC FUSELAGE, DORSAL SCOOPS & FRAMED COCKPIT", L);
+        var sb = BeginSubmodel("SPR-H5 SPARROWHAWK: TWIN-BOOM METALLIC FUSELAGE, DORSAL SCOOPS & SINGLE TAIL", L);
         var g = new List<GeometryElement>();
 
         // Pilot inline submodel (#sparrowhawk_pilot) inside cockpit
@@ -383,15 +383,16 @@ public static class SparrowhawkBuilder
             g.Add(new CylElement { Material = "sp_titanium",  Layer = L, Position = new Vec3(bx + side * 0.68, -0.10, 1.15), Radius = 0.065, Length = 1.65, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
             g.Add(new CylElement { Material = "sp_copper",    Layer = L, Position = new Vec3(bx - side * 0.72, 0.16, -2.20), Radius = 0.032, Length = 2.10, Segments = 10, RotationDeg = new Vec3(90, 0, 0) });
 
-            // B. HUGE DORSAL CIRCULAR AIR-INTAKE SCOOPS ON TOP OF BOTH BOOMS (X = ±1.40, Y = +0.72)
+            // B. LENGTHENED DORSAL CIRCULAR AIR-INTAKE SCOOPS ON TOP OF BOTH BOOMS (Z = -3.55 .. +0.70)
             double ix = side * 1.40, iy = 0.74;
-            AddOffsetRevolution(g, "sp_pod_skin", L, new Vec3(ix, iy, 0), 22,
+            AddSlopedNacelleLoft(g, "sp_pod_skin", L, ix, 22,
             [
-                (-1.65, 0.18, 0.00),
-                (-1.10, 0.36, 0.24),
-                (-0.35, 0.52, 0.56),
-                ( 0.45, 0.56, 0.86),
-                ( 0.70, 0.52, 0.98)
+                (-3.55, 0.48, 0.14, 0.00),
+                (-2.65, 0.58, 0.34, 0.24),
+                (-1.60, 0.68, 0.48, 0.50),
+                (-0.45, 0.73, 0.55, 0.72),
+                ( 0.45, 0.74, 0.56, 0.86),
+                ( 0.70, 0.74, 0.52, 0.98)
             ]);
             // Polished chrome/titanium intake lip ring & dark compressor tunnel + radial fan face + splitter vanes
             AddOffsetRevolution(g, "sp_chrome", L, new Vec3(ix, iy, 0), 22,
@@ -407,29 +408,7 @@ public static class SparrowhawkBuilder
             g.Add(new BoxElement { Material = "sp_titanium",   Layer = L, Position = new Vec3(ix, iy - 0.10, 0.62), Size = new Vec3(0.76, 0.04, 0.24) });
             g.Add(new BoxElement { Material = "sp_dark_steel", Layer = L, Position = new Vec3(ix, iy,        0.58), Size = new Vec3(0.05, 0.76, 0.22) });
 
-            // C. TALL OUTWARD-CANTED VERTICAL TAIL FINS + TIP CYLINDRICAL ECM/THRUSTER PODS
-            const double cantDeg = 24.0;
-            const double tailSpan = 2.48;
-            AddVerticalTailFin(g, L, "sp_tail_skin",
-                rootCenter: new Vec3(bx, 0.44, -2.95),
-                rootChord: 2.35, tipChord: 1.05,
-                span: tailSpan, tipOffsetZ: -1.10, cantDeg: side * cantDeg, rootThick: 0.14, tipThick: 0.05);
-
-            double tipX = bx + side * tailSpan * System.Math.Sin(cantDeg * System.Math.PI / 180.0);
-            double tipY = 0.44 + tailSpan * System.Math.Cos(cantDeg * System.Math.PI / 180.0);
-            double tipZ = -2.95 - 1.10;
-            AddOffsetRevolution(g, "sp_metal_solid", L, new Vec3(tipX, tipY, tipZ), 18,
-            [
-                (-0.62, 0.12, 0.00),
-                (-0.48, 0.21, 0.22),
-                ( 0.45, 0.21, 0.80),
-                ( 0.62, 0.15, 0.96)
-            ]);
-            g.Add(new CylElement { Material = "sp_titanium", Layer = L, Position = new Vec3(tipX, tipY, tipZ + 0.48), Radius = 0.215, Length = 0.06, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
-            AddDiscAt(g, 16, new Vec3(tipX, tipY, tipZ + 0.62), 0.145, faceForward: true,  "sp_sapphire", L);
-            AddDiscAt(g, 16, new Vec3(tipX, tipY, tipZ - 0.62), 0.115, faceForward: false, "sp_gunmetal", L);
-
-            // D. TWIN AFT FUSION THRUSTER BELLS (Z = -4.25 -> -4.65)
+            // C. TWIN AFT FUSION THRUSTER BELLS (Z = -4.25 -> -4.65)
             AddOffsetRevolution(g, "sp_gunmetal", L, new Vec3(bx, 0.00, 0), 24,
             [
                 (-4.20, 0.50, 0.0),
@@ -450,6 +429,30 @@ public static class SparrowhawkBuilder
             AddDiscAt(g, 20, new Vec3(bx, 0.00, -4.48), 0.35, faceForward: false, "sp_thruster_glow", L);
             g.Add(new PtElement { Name = side > 0 ? "sparrowhawk_exhaust_L" : "sparrowhawk_exhaust_R", Layer = L, Position = new Vec3(bx, 0.00, -4.68) });
         }
+
+        // D. SINGLE CENTRAL VERTICAL TAILFIN + DORSAL SPINE FILLET + TOP CYLINDRICAL ECM/THRUSTER POD
+        const double centralTailSpan = 2.68;
+        var centralTailRoot = new Vec3(0.00, 0.34, -2.55);
+        AddVerticalTailFin(g, L, "sp_tail_skin",
+            rootCenter: centralTailRoot,
+            rootChord: 2.45, tipChord: 1.15,
+            span: centralTailSpan, tipOffsetZ: -1.18, cantDeg: 0.0, rootThick: 0.16, tipThick: 0.06);
+        // Sleek dorsal spine fillet fairing blending central tail root into aft Section 3 turtledeck
+        g.Add(new BoxElement   { Material = "sp_pod_skin", Layer = L, Position = new Vec3(0, 0.48, -2.50), Size = new Vec3(0.20, 0.24, 2.55) });
+        g.Add(new WedgeElement { Material = "sp_pod_skin", Layer = L, Position = new Vec3(0, 0.58, -1.25), Size = new Vec3(0.18, 0.18, 0.42) });
+
+        double cTipY = centralTailRoot.Y + centralTailSpan;
+        double cTipZ = centralTailRoot.Z - 1.18;
+        AddOffsetRevolution(g, "sp_metal_solid", L, new Vec3(0.0, cTipY, cTipZ), 18,
+        [
+            (-0.69, 0.13, 0.00),
+            (-0.52, 0.24, 0.22),
+            ( 0.48, 0.24, 0.80),
+            ( 0.69, 0.16, 0.96)
+        ]);
+        g.Add(new CylElement { Material = "sp_titanium", Layer = L, Position = new Vec3(0.0, cTipY, cTipZ + 0.52), Radius = 0.245, Length = 0.06, Segments = 18, RotationDeg = new Vec3(90, 0, 0) });
+        AddDiscAt(g, 16, new Vec3(0.0, cTipY, cTipZ + 0.69), 0.155, faceForward: true,  "sp_sapphire", L);
+        AddDiscAt(g, 16, new Vec3(0.0, cTipY, cTipZ - 0.69), 0.125, faceForward: false, "sp_gunmetal", L);
 
         // E. CENTRAL RECESSED COCKPIT POD & AERODYNAMIC NOSE RADOME
         for (int s = 0; s < CenterPodStations.Length - 1; s++)
@@ -938,6 +941,35 @@ public static class SparrowhawkBuilder
             new Vec2(0.5, 0.90), new Vec2(0.5, 0.90), new Vec2(0.5, 0.98), new Vec2(0.5, 0.98), tCent - spanVec.Normalized() * 0.2);
         EmitOutwardQuad(g, mat, L, rRing[3], rRing[2], rRing[1], rRing[0],
             new Vec2(0.5, 0.02), new Vec2(0.5, 0.02), new Vec2(0.5, 0.05), new Vec2(0.5, 0.05), interior + spanVec.Normalized() * 0.2);
+    }
+
+    private static void AddSlopedNacelleLoft(
+        List<GeometryElement> g, string mat, string L, double cx, int segs,
+        (double Z, double Y, double R, double V)[] profile)
+    {
+        for (int s = 0; s < profile.Length - 1; s++)
+        {
+            var a = profile[s];
+            var b = profile[s + 1];
+            Vec3 interior = new(cx, (a.Y + b.Y) * 0.5, (a.Z + b.Z) * 0.5);
+            for (int i = 0; i < segs; i++)
+            {
+                double ang0 = i * 2.0 * System.Math.PI / segs;
+                double ang1 = (i + 1) * 2.0 * System.Math.PI / segs;
+                double c0 = System.Math.Cos(ang0), s0 = System.Math.Sin(ang0);
+                double c1 = System.Math.Cos(ang1), s1 = System.Math.Sin(ang1);
+                Vec3 pA0 = new(cx + c0 * a.R, a.Y + s0 * a.R, a.Z);
+                Vec3 pA1 = new(cx + c1 * a.R, a.Y + s1 * a.R, a.Z);
+                Vec3 pB0 = new(cx + c0 * b.R, b.Y + s0 * b.R, b.Z);
+                Vec3 pB1 = new(cx + c1 * b.R, b.Y + s1 * b.R, b.Z);
+                double u0 = (double)i / segs;
+                double u1 = (double)(i + 1) / segs;
+                EmitOutwardQuad(g, mat, L, pA0, pA1, pB1, pB0,
+                    new Vec2(u0, a.V), new Vec2(u1, a.V), new Vec2(u1, b.V), new Vec2(u0, b.V), interior);
+            }
+        }
+        var aft = profile[0];
+        AddDiscAt(g, segs, new Vec3(cx, aft.Y, aft.Z), aft.R, faceForward: false, "sp_dark_steel", L);
     }
 
     private static void AddOffsetRevolution(List<GeometryElement> g, string mat, string L, Vec3 offset, int segs, (double Z, double Radius, double V)[] profile)

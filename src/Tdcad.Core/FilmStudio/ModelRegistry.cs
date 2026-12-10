@@ -820,15 +820,15 @@ public sealed class ModelRegistry
                 HullLengthMeters = 12.11,
                 RawLduLength = 643.1,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(13.023, 4.303, 12.11),
+                CadDimensions = new ModelDimensions3D(13.023, 4.647, 12.11),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
                 LengthNotes =
                     "Aerodynamic bare-metal brushed-titanium modernization of the SPR-H5 Sparrowhawk Interceptor (BattleTech TRO lineart). " +
-                    "Twin cylindrical booms with 'AS 404' stencils & red/white checkerboard markings, twin dorsal circular intake scoops, " +
-                    "central 3-section framed semi-transparent cockpit, tall outward-canted twin vertical tails with tip ECM pods, swept wings " +
+                    "Twin cylindrical booms with 'AS 404' stencils & red/white checkerboard markings, elongated dorsal circular intake nacelles, " +
+                    "central 3-section framed semi-transparent cockpit, single central vertical tailfin with top cylindrical ECM/thruster pod, swept wings " +
                     "with embedded secondary wing lasers, bi-directional wingtip winglets, 2x reusable IS_HeavyNoseLaser + 2x IS_WingMediumLaser, " +
-                    "and 4x under-wing Piranha Hound missiles. Sealed 5-wheel sled landing gear bays; measures 12.11 m length x 13.02 m span x 4.30 m height.",
+                    "and 4x under-wing Piranha Hound missiles. Sealed 5-wheel sled landing gear bays; measures 12.11 m length x 13.02 m span x 4.65 m height.",
                 Submodels =
                 [
                     "Sparrowhawk_Fuselage_Modernized.tdcad",
@@ -849,13 +849,13 @@ public sealed class ModelRegistry
                 HullLengthMeters = 12.11,
                 RawLduLength = 643.1,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(13.023, 4.937, 12.11),
+                CadDimensions = new ModelDimensions3D(13.023, 5.281, 12.11),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
                 LengthNotes =
                     "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), " +
-                    "hinged ventral boom bay doors open (±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
-                    "Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 4.94 m height.",
+                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
+                    "Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
                 Submodels =
                 [
                     "Sparrowhawk_Fuselage_Modernized.tdcad",
