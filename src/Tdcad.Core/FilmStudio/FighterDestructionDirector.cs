@@ -218,12 +218,12 @@ public sealed class FighterDestructionDirector : IFilmDirector
                     Vel = shipVel * 0.30 + d * spd,
                     Age = 0,
                     Lifetime = (1.8 + rng.NextDouble() * 1.9) * System.Math.Sqrt(scale),
-                    SizeStart = (1.3f + (float)rng.NextDouble() * 1.2f) * scale,
-                    SizeEnd = (5.4f + (float)rng.NextDouble() * 3.8f) * scale,
+                    SizeStart = (1.1f + (float)rng.NextDouble() * 0.9f) * scale,
+                    SizeEnd = (2.2f + (float)rng.NextDouble() * 1.4f) * scale,
                     Stretch = 0f,
                     R0 = shade * 1.3f, G0 = shade * 1.15f, B0 = shade,
                     R1 = shade * 0.6f, G1 = shade * 0.6f, B1 = shade * 0.65f,
-                    AlphaStart = 0.66f,
+                    AlphaStart = 0.42f,
                     CoreWhite = 0f,
                     IsAlphaBlended = true
                 });
@@ -587,36 +587,36 @@ public sealed class FighterDestructionDirector : IFilmDirector
                 if (_craft == FighterDestructionCraft.Sabutai)
                 {
                     breakup.DetachPart(SabutaiFighterRig.PartFuselageFwd, SabutaiFighterRig.AssetFuselageFwd,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(3.2, 4.5, 9.5)), new Vec3(-42, 34, 58), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.6, 2.2, 4.0)), new Vec3(-42, 34, 58), t);
                     breakup.DetachPart(SabutaiFighterRig.PartFuselageAft, SabutaiFighterRig.AssetFuselageAft,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-3.8, -3.5, -8.5)), new Vec3(48, -38, -64), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-1.8, -1.6, -3.6)), new Vec3(48, -38, -64), t);
                     breakup.DetachPart(SabutaiFighterRig.PartNoseWeapon, SabutaiFighterRig.AssetErLargeLaser,
                         SabutaiFighterRig.ComputePartWorldMatrix(sabPose, SabutaiFighterRig.PartNoseWeapon),
-                        shipVel, shipPoseBase.TransformDirection(new Vec3(1.5, -6.5, 14.0)), new Vec3(145, 70, -90), t);
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(1.2, -3.4, 6.2)), new Vec3(145, 70, -90), t);
                 }
                 else if (_craft == FighterDestructionCraft.Sparrowhawk)
                 {
                     breakup.DetachPart(SparrowhawkFighterRig.PartBoomRight, SparrowhawkFighterRig.AssetBoomRight,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-9.5, -3.8, -3.0)), new Vec3(-48, 62, -88), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-4.2, -1.8, -1.4)), new Vec3(-48, 62, -88), t);
                     breakup.DetachPart(SparrowhawkFighterRig.PartNoseLaserRight, SparrowhawkFighterRig.AssetHeavyNoseLaser,
                         SparrowhawkFighterRig.ComputePartWorldMatrix(spPose, SparrowhawkFighterRig.PartNoseLaserRight),
-                        shipVel, shipPoseBase.TransformDirection(new Vec3(-11.5, 5.2, 11.0)), new Vec3(135, -75, -95), t);
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(-5.2, 2.6, 5.4)), new Vec3(135, -75, -95), t);
                     breakup.DetachPart(SparrowhawkFighterRig.PartCoreFwd, SparrowhawkFighterRig.AssetCoreFwd,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.8, 5.8, 9.5)), new Vec3(-52, 28, 46), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.2, 2.5, 4.0)), new Vec3(-52, 28, 46), t);
                     breakup.DetachPart(SparrowhawkFighterRig.PartCoreAft, SparrowhawkFighterRig.AssetCoreAft,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-2.2, -3.2, -9.2)), new Vec3(44, -36, -54), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-1.3, -1.5, -3.8)), new Vec3(44, -36, -54), t);
                 }
                 else
                 {
                     breakup.DetachPart(PiranhaFighterRig.PartBodyFwd, PiranhaFighterRig.AssetBodyFwd,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(2.8, 4.8, 9.2)), new Vec3(-44, 38, 52), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.4, 2.2, 3.8)), new Vec3(-44, 38, 52), t);
                     breakup.DetachPart(PiranhaFighterRig.PartBodyAft, PiranhaFighterRig.AssetBodyAft,
-                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-3.4, -3.2, -8.8)), new Vec3(46, -34, -58), t);
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-1.6, -1.5, -3.6)), new Vec3(46, -34, -58), t);
                     if (Assets.Assets.ContainsKey("piranha_pilot"))
                     {
                         breakup.DetachPart(PiranhaFighterRig.PartPilot, "piranha_pilot",
                             PiranhaFighterRig.ComputePartWorldMatrix(pirPose, PiranhaFighterRig.PartPilot),
-                            shipVel, shipPoseBase.TransformDirection(new Vec3(1.5, 11.5, 3.0)), new Vec3(-95, 55, 35), t, emitFire: false, emitSmoke: false);
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(1.2, 5.8, 1.8)), new Vec3(-95, 55, 35), t, emitFire: false, emitSmoke: false);
                     }
                 }
             }
@@ -703,8 +703,8 @@ public sealed class FighterDestructionDirector : IFilmDirector
             // Build frame state
             double orbitAngle = -0.58 + (t / duration) * 0.92;
             double camDist = t < tDetonate
-                ? 21.5 - (t / tDetonate) * 3.0
-                : 18.5 + ((t - tDetonate) / System.Math.Max(1.0, duration - tDetonate)) * 8.5;
+                ? 21.5 - (t / tDetonate) * 2.0
+                : 19.5 + ((t - tDetonate) / System.Math.Max(1.0, duration - tDetonate)) * 10.5;
             Vec3 eyeOffset = new(
                 System.Math.Sin(orbitAngle) * camDist,
                 4.2 + System.Math.Sin(t * 0.6) * 1.4,
