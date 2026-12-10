@@ -545,7 +545,7 @@
       },
       "forwardAxis": "+Z",
       "status": "Modernized",
-      "lengthNotes": "Aerodynamic bare-metal brushed-titanium modernization of the SPR-H5 Sparrowhawk Interceptor (BattleTech TRO lineart). Twin cylindrical booms with \u0027AS 404\u0027 stencils & red/white checkerboard markings, elongated dorsal circular intake nacelles, central 3-section framed semi-transparent cockpit, single central vertical tailfin with top cylindrical ECM/thruster pod, swept wings with embedded secondary wing lasers, bi-directional wingtip winglets, 2x reusable IS_HeavyNoseLaser + 2x IS_WingMediumLaser, and 4x under-wing Piranha Hound missiles. Sealed 5-wheel sled landing gear bays; measures 12.11 m length x 13.02 m span x 4.65 m height.",
+      "lengthNotes": "Aerodynamic bare-metal brushed-titanium modernization of the SPR-H5 Sparrowhawk Interceptor (BattleTech TRO lineart). Twin cylindrical booms with 'AS 404' stencils & red/white checkerboard markings, elongated dorsal circular intake nacelles, central 3-section framed semi-transparent cockpit, single central vertical tailfin with top cylindrical ECM/thruster pod, swept wings with embedded secondary wing lasers, bi-directional wingtip winglets, 2x reusable IS_HeavyNoseLaser + 2x IS_WingMediumLaser, and 4x under-wing Piranha Hound missiles. Sealed 5-wheel sled landing gear bays; measures 12.11 m length x 13.02 m span x 4.65 m height.",
       "submodels": [
         "Sparrowhawk_Fuselage_Modernized.tdcad",
         "Sparrowhawk_Canopy_Modernized.tdcad",
@@ -571,7 +571,7 @@
       },
       "forwardAxis": "+Z",
       "status": "Modernized",
-      "lengthNotes": "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (\u00b184 deg), and twin 5-wheel inline tandem bogie \u0027sled\u0027 landing gear extended level to Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
+      "lengthNotes": "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
       "submodels": [
         "Sparrowhawk_Fuselage_Modernized.tdcad",
         "Sparrowhawk_Canopy_Modernized.tdcad",
@@ -742,6 +742,750 @@
         "AtlasMW4-LowerLeg_Modernized.tdcad",
         "AtlasMW4-Foot_Modernized.tdcad",
         "AtlasMW4-AMS_Modernized.tdcad"
+      ]
+    },
+    {
+      "id": "air_control_tower",
+      "displayName": "Air Control Tower",
+      "role": "Airfield Control Tower",
+      "relativeModelPath": "Buildings/Air Control Tower/AirControlTower.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.849,
+      "hullLengthMeters": 10.849,
+      "rawLduLength": 578.61,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 16.661,
+        "heightY": 17.1,
+        "lengthZ": 10.849
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Air Control Tower imported from AirControlTower.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 3144x.dat. Measures 10.85 m length x 16.66 m width x 17.10 m height.",
+      "submodels": []
+    },
+    {
+      "id": "bt_gun_turret",
+      "displayName": "BT Gun Turret",
+      "role": "Defensive Gun Turret",
+      "relativeModelPath": "Buildings/BT Gun Turret/BTGunTurret.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 6,
+      "hullLengthMeters": 6,
+      "rawLduLength": 320,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 6.227,
+        "heightY": 2.838,
+        "lengthZ": 6
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale BT Gun Turret imported from BTGunTurret.dat at 0.01875 m/LDU (1:1 meters). Measures 6.00 m length x 6.23 m width x 2.84 m height.",
+      "submodels": []
+    },
+    {
+      "id": "bt_missile_turret",
+      "displayName": "BT Missile Turret",
+      "role": "Defensive Missile Turret",
+      "relativeModelPath": "Buildings/BT Gun Turret/BTMissileTurret.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 6,
+      "hullLengthMeters": 6,
+      "rawLduLength": 319.99,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 6,
+        "heightY": 3.141,
+        "lengthZ": 6
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale BT Missile Turret imported from BTMissileTurret.dat at 0.01875 m/LDU (1:1 meters). Measures 6.00 m length x 6.00 m width x 3.14 m height.",
+      "submodels": []
+    },
+    {
+      "id": "clan_admin_building",
+      "displayName": "Clan Admin Building",
+      "role": "Clan Administration Complex",
+      "relativeModelPath": "Buildings/Clan Admin Building/ClanAdminBuilding.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 14.736,
+      "hullLengthMeters": 14.736,
+      "rawLduLength": 785.92,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 21.128,
+        "heightY": 12.375,
+        "lengthZ": 14.736
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Clan Admin Building imported from ClanAdminBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining custom 7930x.dat and preserving 5 modular submodels. Measures 14.74 m length x 21.13 m width x 12.38 m height.",
+      "submodels": [
+        "ClanAdmin-Dome.tdcad",
+        "Tree1.tdcad",
+        "Staisright.tdcad",
+        "stairsleft.tdcad",
+        "Clanwarrior.tdcad"
+      ]
+    },
+    {
+      "id": "command_center",
+      "displayName": "Command Center",
+      "role": "Base Command Complex",
+      "relativeModelPath": "Buildings/Command Center/CommandCenter.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 34.5,
+      "hullLengthMeters": 34.5,
+      "rawLduLength": 1840,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 34.5,
+        "heightY": 26.588,
+        "lengthZ": 34.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Command Center imported from CommandCenter.dat at 0.01875 m/LDU (1:1 meters), inlining custom 3939x.dat, 43708.dat, and 73435x.dat, substituting 4740.dat for missing 214.dat, and preserving 4 modular submodels. Measures 34.50 m length x 34.50 m width x 26.59 m height.",
+      "submodels": [
+        "CommandCenterMainHall.tdcad",
+        "CommandCenterTower.tdcad",
+        "CommandCenterSideWing.tdcad",
+        "CommandCenterMonolith.tdcad"
+      ]
+    },
+    {
+      "id": "component_warehouse",
+      "displayName": "Component Warehouse",
+      "role": "Logistics & Supply Warehouse",
+      "relativeModelPath": "Buildings/Component Warehouse/ComponentWarehouse.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 16.5,
+      "hullLengthMeters": 16.5,
+      "rawLduLength": 880,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 25.5,
+        "heightY": 5.7,
+        "lengthZ": 16.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Component Warehouse imported from ComponentWarehouse.ldr at 0.01875 m/LDU (1:1 meters). Measures 16.50 m length x 25.50 m width x 5.70 m height.",
+      "submodels": []
+    },
+    {
+      "id": "container_stack",
+      "displayName": "Container Stack",
+      "role": "Cargo Container Stack",
+      "relativeModelPath": "Buildings/Container Stack/ContainerStack.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 15,
+      "hullLengthMeters": 15,
+      "rawLduLength": 800,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 6.75,
+        "heightY": 7.8,
+        "lengthZ": 15
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Container Stack imported from ArtyCrate.mpd at 0.01875 m/LDU (1:1 meters). Measures 15.00 m length x 6.75 m width x 7.80 m height.",
+      "submodels": []
+    },
+    {
+      "id": "elemental_barracks",
+      "displayName": "Elemental Barracks",
+      "role": "Elemental Troop Barracks",
+      "relativeModelPath": "Buildings/Elemental Barracks/ElementalBarracks.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 22.957,
+      "hullLengthMeters": 22.957,
+      "rawLduLength": 1224.38,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 15,
+        "heightY": 8.576,
+        "lengthZ": 22.957
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Elemental Barracks imported from ElementalBarracks.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat and preserving ClanElementalArmor.tdcad submodel. Measures 22.96 m length x 15.00 m width x 8.58 m height.",
+      "submodels": [
+        "ClanElementalArmor.tdcad"
+      ]
+    },
+    {
+      "id": "farmhouse",
+      "displayName": "Farmhouse",
+      "role": "Civilian Farmhouse",
+      "relativeModelPath": "Buildings/Farmhouse/Farmhouse.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 15.375,
+      "hullLengthMeters": 15.375,
+      "rawLduLength": 820,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 17.006,
+        "heightY": 6.525,
+        "lengthZ": 15.375
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Farmhouse imported from Farmhouse.ldr at 0.01875 m/LDU (1:1 meters). Measures 15.38 m length x 17.01 m width x 6.53 m height.",
+      "submodels": []
+    },
+    {
+      "id": "fighter_hangar",
+      "displayName": "Fighter Hangar",
+      "role": "Aerospace Fighter Hangar",
+      "relativeModelPath": "Buildings/Fighter Hangar/FighterHanger.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 29.625,
+      "hullLengthMeters": 29.625,
+      "rawLduLength": 1580,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 21,
+        "heightY": 9.825,
+        "lengthZ": 29.625
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Fighter Hangar imported from FighterHanger.ldr at 0.01875 m/LDU (1:1 meters), inlining 41883.dat and preserving Sholagar.tdcad & AerospacePilot.tdcad submodels. Measures 29.63 m length x 21.00 m width x 9.83 m height.",
+      "submodels": [
+        "Sholagar.tdcad",
+        "AerospacePilot.tdcad"
+      ]
+    },
+    {
+      "id": "gas_tank",
+      "displayName": "Gas Tank",
+      "role": "Industrial Storage Tank",
+      "relativeModelPath": "Buildings/Gas Tank/GasTank.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 7.875,
+      "hullLengthMeters": 7.875,
+      "rawLduLength": 420,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 4.5,
+        "heightY": 7.35,
+        "lengthZ": 7.875
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Gas Tank imported from GasTank.ldr at 0.01875 m/LDU (1:1 meters). Measures 7.88 m length x 4.50 m width x 7.35 m height.",
+      "submodels": []
+    },
+    {
+      "id": "gate_control",
+      "displayName": "Gate Control",
+      "role": "Perimeter Gate Control",
+      "relativeModelPath": "Buildings/Gate Control/GateControl.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 5.25,
+      "hullLengthMeters": 5.25,
+      "rawLduLength": 280,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 10.125,
+        "heightY": 15.938,
+        "lengthZ": 5.25
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Gate Control tower imported from GateControl.ldr at 0.01875 m/LDU (1:1 meters). Measures 5.25 m length x 10.13 m width x 15.94 m height.",
+      "submodels": []
+    },
+    {
+      "id": "hazmat_tank_and_sphere",
+      "displayName": "HazMat Tank & Sphere",
+      "role": "Hazardous Material Storage",
+      "relativeModelPath": "Buildings/HazMat Sphere/TankAndSphere.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 14.711,
+      "hullLengthMeters": 14.711,
+      "rawLduLength": 784.59,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 15.248,
+        "heightY": 10.5,
+        "lengthZ": 14.711
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale HazMat Tank & Sphere assembly imported from TankAndSphere.ldr at 0.01875 m/LDU (1:1 meters), substituting 4070.dat for 4070p01.dat and preserving FuelTank.tdcad & HazMat-Sphere.tdcad submodels. Measures 14.71 m length x 15.25 m width x 10.50 m height.",
+      "submodels": [
+        "FuelTank.tdcad",
+        "HazMat-Sphere.tdcad"
+      ]
+    },
+    {
+      "id": "heavy_gate",
+      "displayName": "Heavy Gate",
+      "role": "Fortified Perimeter Gate",
+      "relativeModelPath": "Buildings/Heavy Gate/HeavyGate.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.5,
+      "hullLengthMeters": 10.5,
+      "rawLduLength": 560,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 25.5,
+        "heightY": 12.3,
+        "lengthZ": 10.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Heavy Gate imported from HeavyGate.ldr at 0.01875 m/LDU (1:1 meters). Measures 10.50 m length x 25.50 m width x 12.30 m height.",
+      "submodels": []
+    },
+    {
+      "id": "heavy_wall_segment",
+      "displayName": "Heavy Wall Segment",
+      "role": "Fortified Perimeter Wall",
+      "relativeModelPath": "Buildings/Heavy Wall/HeavyWallSegment.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.5,
+      "hullLengthMeters": 10.5,
+      "rawLduLength": 560,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 25.5,
+        "heightY": 12.3,
+        "lengthZ": 10.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Heavy Wall segment imported from HeavyWallSegment.ldr at 0.01875 m/LDU (1:1 meters). Measures 10.50 m length x 25.50 m width x 12.30 m height.",
+      "submodels": []
+    },
+    {
+      "id": "heavy_wall_corner",
+      "displayName": "Heavy Wall Corner",
+      "role": "Fortified Wall Corner",
+      "relativeModelPath": "Buildings/Heavy Wall Corner/HeavyWallCornerpiece.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 19.125,
+      "hullLengthMeters": 19.125,
+      "rawLduLength": 1020,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 19.125,
+        "heightY": 12.3,
+        "lengthZ": 19.125
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Heavy Wall cornerpiece imported from HeavyWallCornerpiece.ldr at 0.01875 m/LDU (1:1 meters). Measures 19.13 m length x 19.13 m width x 12.30 m height.",
+      "submodels": []
+    },
+    {
+      "id": "heavy_wall_end",
+      "displayName": "Heavy Wall End",
+      "role": "Fortified Wall Endpiece",
+      "relativeModelPath": "Buildings/Heavy Wall End/HeavyWallEndpiece.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 10.5,
+      "hullLengthMeters": 10.5,
+      "rawLduLength": 560,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12,
+        "heightY": 12.3,
+        "lengthZ": 10.5
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Heavy Wall endpiece imported from HeavyWallEndpiece.ldr at 0.01875 m/LDU (1:1 meters). Measures 10.50 m length x 12.00 m width x 12.30 m height.",
+      "submodels": []
+    },
+    {
+      "id": "heavy_wall_t_piece",
+      "displayName": "Heavy Wall T-Piece",
+      "role": "Fortified Wall Junction",
+      "relativeModelPath": "Buildings/Heavy Wall T-Piece/HeavyWallTpiece.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 19.125,
+      "hullLengthMeters": 19.125,
+      "rawLduLength": 1020,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 27.75,
+        "heightY": 12.3,
+        "lengthZ": 19.125
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Heavy Wall T-piece junction imported from HeavyWallTpiece.ldr at 0.01875 m/LDU (1:1 meters). Measures 19.13 m length x 27.75 m width x 12.30 m height.",
+      "submodels": []
+    },
+    {
+      "id": "house_with_pool",
+      "displayName": "House with Pool",
+      "role": "Civilian Residence",
+      "relativeModelPath": "Buildings/House with Pool/House-with-pool.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 23.625,
+      "hullLengthMeters": 23.625,
+      "rawLduLength": 1260,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 22.79,
+        "heightY": 8.55,
+        "lengthZ": 23.625
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale House with Pool imported from House-with-pool.ldr at 0.01875 m/LDU (1:1 meters). Measures 23.63 m length x 22.79 m width x 8.55 m height.",
+      "submodels": []
+    },
+    {
+      "id": "hpg_station",
+      "displayName": "HPG Station",
+      "role": "HyperPulse Generator Facility",
+      "relativeModelPath": "Buildings/HPG/HPG.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 19.741,
+      "hullLengthMeters": 19.741,
+      "rawLduLength": 1052.85,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 20.76,
+        "heightY": 18.863,
+        "lengthZ": 19.741
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale HPG Station imported from HPG.dat at 0.01875 m/LDU (1:1 meters), inlining custom 42060/42061/50304/50304s01/50305 parts, resolving official 45729.dat dish, and preserving 8 modular submodels. Measures 19.74 m length x 20.76 m width x 18.86 m height.",
+      "submodels": [
+        "HPG-Center.tdcad",
+        "HPG-Antenna.tdcad",
+        "HPG-Dish.tdcad",
+        "HPG-Wing-A.tdcad",
+        "HPG-CenterPanel.tdcad",
+        "HPG-Wall-B.tdcad",
+        "HPG-Wall-A.tdcad",
+        "HPG-Wing-B.tdcad"
+      ]
+    },
+    {
+      "id": "hq_building",
+      "displayName": "HQ Building",
+      "role": "Military Headquarters",
+      "relativeModelPath": "Buildings/HQ/HQ.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.588,
+      "hullLengthMeters": 13.588,
+      "rawLduLength": 724.71,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 16.65,
+        "heightY": 15.82,
+        "lengthZ": 13.588
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale HQ Building imported from HQ.ldr at 0.01875 m/LDU (1:1 meters), inlining 2454dg/2875dg/3660dg/3660s01dg/3754dg/4216dg/4460red/30249dg parts and preserving 5 modular submodels. Measures 13.59 m length x 16.65 m width x 15.82 m height.",
+      "submodels": [
+        "HQ-building.dat.tdcad",
+        "HQ-dish.tdcad",
+        "HQ-supportA.tdcad",
+        "HQ-supportB.tdcad",
+        "HQ-windows.tdcad"
+      ]
+    },
+    {
+      "id": "large_gate_control",
+      "displayName": "Large Gate Control",
+      "role": "Heavy Perimeter Gate Control",
+      "relativeModelPath": "Buildings/Large Gate Control/LargeGateControl.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 5.25,
+      "hullLengthMeters": 5.25,
+      "rawLduLength": 280,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 10.875,
+        "heightY": 15.047,
+        "lengthZ": 5.25
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Large Gate Control tower imported from LargeGateControl.ldr at 0.01875 m/LDU (1:1 meters). Measures 5.25 m length x 10.88 m width x 15.05 m height.",
+      "submodels": []
+    },
+    {
+      "id": "main_power_generator",
+      "displayName": "Main Power Generator",
+      "role": "Base Fusion Power Plant",
+      "relativeModelPath": "Buildings/Main Power Generator/PowerGenerator.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 20.25,
+      "hullLengthMeters": 20.25,
+      "rawLduLength": 1080,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 21,
+        "heightY": 10.575,
+        "lengthZ": 20.25
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Main Power Generator imported from PowerGenerator.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat. Measures 20.25 m length x 21.00 m width x 10.58 m height.",
+      "submodels": []
+    },
+    {
+      "id": "mechbay",
+      "displayName": "Mechbay",
+      "role": "BattleMech Repair & Gantry Bay",
+      "relativeModelPath": "Buildings/Mechbay/Mechbay.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 18.443,
+      "hullLengthMeters": 18.443,
+      "rawLduLength": 983.65,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 21.135,
+        "heightY": 14.4,
+        "lengthZ": 18.443
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Mechbay imported from Mechbay.ldr at 0.01875 m/LDU (1:1 meters). Measures 18.44 m length x 21.14 m width x 14.40 m height.",
+      "submodels": []
+    },
+    {
+      "id": "mechwarrior_barracks",
+      "displayName": "Mechwarrior Barracks",
+      "role": "MechWarrior Quarters",
+      "relativeModelPath": "Buildings/Mechwarrior Barracks/MechwarriorBarracks.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 18,
+      "hullLengthMeters": 18,
+      "rawLduLength": 960,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 18.188,
+        "heightY": 11.719,
+        "lengthZ": 18
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Mechwarrior Barracks imported from MechwarriorBarracks.ldr at 0.01875 m/LDU (1:1 meters). Measures 18.00 m length x 18.19 m width x 11.72 m height.",
+      "submodels": []
+    },
+    {
+      "id": "mission_control",
+      "displayName": "Mission Control",
+      "role": "Tactical Mission Control",
+      "relativeModelPath": "Buildings/Mission Control/MissionControl.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 24,
+      "hullLengthMeters": 24,
+      "rawLduLength": 1280,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 27.375,
+        "heightY": 6.225,
+        "lengthZ": 24
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Mission Control building imported from MissionControl.ldr at 0.01875 m/LDU (1:1 meters). Measures 24.00 m length x 27.38 m width x 6.23 m height.",
+      "submodels": []
+    },
+    {
+      "id": "orbital_power_uplink",
+      "displayName": "Orbital Power Uplink",
+      "role": "Orbital Power & HPG Uplink",
+      "relativeModelPath": "Buildings/Orbital Power Uplink/HPGBuilding.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 17.04,
+      "hullLengthMeters": 17.04,
+      "rawLduLength": 908.78,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 21.614,
+        "heightY": 19.791,
+        "lengthZ": 17.04
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Orbital Power Uplink imported from HPGBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining 3185x/4476x/7930x parts and preserving PowerGenerator.tdcad & HPGDish.tdcad submodels. Measures 17.04 m length x 21.61 m width x 19.79 m height.",
+      "submodels": [
+        "PowerGenerator.tdcad",
+        "HPGDish.tdcad"
+      ]
+    },
+    {
+      "id": "perimeter_alarm",
+      "displayName": "Perimeter Alarm",
+      "role": "Perimeter Sensor Tower",
+      "relativeModelPath": "Buildings/Perimeter Alarm/PerimeterAlarm.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 3.75,
+      "hullLengthMeters": 3.75,
+      "rawLduLength": 200,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 5.25,
+        "heightY": 9.244,
+        "lengthZ": 3.75
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Perimeter Alarm tower imported from PerimeterAlarm.ldr at 0.01875 m/LDU (1:1 meters). Measures 3.75 m length x 5.25 m width x 9.24 m height.",
+      "submodels": []
+    },
+    {
+      "id": "primus_palace",
+      "displayName": "Primus Palace",
+      "role": "ComStar Primus Citadel",
+      "relativeModelPath": "Buildings/Primus Palace/PrimusPalace.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 33.75,
+      "hullLengthMeters": 33.75,
+      "rawLduLength": 1800,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 33.75,
+        "heightY": 35.962,
+        "lengthZ": 33.75
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Primus Palace imported from PrimusPalace.dat at 0.01875 m/LDU (1:1 meters), preserving PrimusPalacePillar.tdcad & ComStarPrimus2.tdcad submodels. Measures 33.75 m length x 33.75 m width x 35.96 m height.",
+      "submodels": [
+        "PrimusPalacePillar.tdcad",
+        "ComStarPrimus2.tdcad"
+      ]
+    },
+    {
+      "id": "resource_bunker",
+      "displayName": "Resource Bunker",
+      "role": "Armored Supply & Fuel Bunker",
+      "relativeModelPath": "Buildings/Resource Bunker/ResourceBunker.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 15,
+      "hullLengthMeters": 15,
+      "rawLduLength": 800,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12.578,
+        "heightY": 4.275,
+        "lengthZ": 15
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Resource Bunker imported from ResourceBunker.ldr at 0.01875 m/LDU (1:1 meters), substituting 3004p01.dat for m3004p01.dat and preserving FuelTruck.tdcad submodel. Measures 15.00 m length x 12.58 m width x 4.28 m height.",
+      "submodels": [
+        "FuelTruck.tdcad"
+      ]
+    },
+    {
+      "id": "service_vehicle",
+      "displayName": "Service Vehicle",
+      "role": "Airfield Support Vehicle",
+      "relativeModelPath": "Buildings/Service Vehicle/ServiceVehicle.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 4.012,
+      "hullLengthMeters": 4.012,
+      "rawLduLength": 214,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 2.25,
+        "heightY": 2.231,
+        "lengthZ": 4.012
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Service Vehicle imported from ServiceVehicle.ldr at 0.01875 m/LDU (1:1 meters), inlining s8.dat. Measures 4.01 m length x 2.25 m width x 2.23 m height.",
+      "submodels": []
+    },
+    {
+      "id": "support_building",
+      "displayName": "Support Building",
+      "role": "Base Support Facility",
+      "relativeModelPath": "Buildings/Support Building/SupportBuilding.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 12.844,
+      "hullLengthMeters": 12.844,
+      "rawLduLength": 685,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 11.625,
+        "heightY": 5.1,
+        "lengthZ": 12.844
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Support Building imported from SupportBuilding.ldr at 0.01875 m/LDU (1:1 meters). Measures 12.84 m length x 11.63 m width x 5.10 m height.",
+      "submodels": []
+    },
+    {
+      "id": "turret_control",
+      "displayName": "Turret Control",
+      "role": "Defensive Turret Control Tower",
+      "relativeModelPath": "Buildings/Turret Control/TurretControl.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 7.594,
+      "hullLengthMeters": 7.594,
+      "rawLduLength": 405,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 7.875,
+        "heightY": 14.835,
+        "lengthZ": 7.594
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Turret Control tower imported from TurretControl.ldr at 0.01875 m/LDU (1:1 meters), stripping 2 invalid MLCad Unknown placeholders. Measures 7.59 m length x 7.88 m width x 14.84 m height.",
+      "submodels": []
+    },
+    {
+      "id": "underground_bunker",
+      "displayName": "Underground Bunker",
+      "role": "Hardened Underground Bunker",
+      "relativeModelPath": "Buildings/Underground Bunker/UndergroundBunker.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 20.25,
+      "hullLengthMeters": 20.25,
+      "rawLduLength": 1080,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 18,
+        "heightY": 5.55,
+        "lengthZ": 20.25
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Underground Bunker imported from UndergroundBunker.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 6187x.dat. Measures 20.25 m length x 18.00 m width x 5.55 m height.",
+      "submodels": []
+    },
+    {
+      "id": "vehicle_hangar",
+      "displayName": "Vehicle Hangar",
+      "role": "Combat Vehicle Hangar",
+      "relativeModelPath": "Buildings/Vehicle Hangar/Vehiclehangar.tdcad",
+      "scaleClass": "MinifigAircraft",
+      "canonicalLengthMeters": 13.762,
+      "hullLengthMeters": 13.762,
+      "rawLduLength": 734,
+      "cadImportScale": 0.01875,
+      "cadDimensions": {
+        "widthX": 12,
+        "heightY": 5.175,
+        "lengthZ": 13.762
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Minifig-scale Vehicle Hangar imported from Vehiclehangar.ldr at 0.01875 m/LDU (1:1 meters), preserving FuelTruck.tdcad submodel. Measures 13.76 m length x 12.00 m width x 5.18 m height.",
+      "submodels": [
+        "FuelTruck.tdcad"
       ]
     }
   ]

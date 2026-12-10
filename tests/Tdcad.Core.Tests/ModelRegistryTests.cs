@@ -268,6 +268,62 @@ public class ModelRegistryTests
         }
     }
 
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesAllConvertedMinifigBuildings()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+
+        string[] buildingIds =
+        [
+            "air_control_tower", "bt_gun_turret", "bt_missile_turret", "clan_admin_building",
+            "command_center", "component_warehouse", "container_stack", "elemental_barracks",
+            "farmhouse", "fighter_hangar", "gas_tank", "gate_control",
+            "hazmat_tank_and_sphere", "heavy_gate", "heavy_wall_segment", "heavy_wall_corner",
+            "heavy_wall_end", "heavy_wall_t_piece", "house_with_pool", "hpg_station",
+            "hq_building", "large_gate_control", "main_power_generator", "mechbay",
+            "mechwarrior_barracks", "mission_control", "orbital_power_uplink", "perimeter_alarm",
+            "primus_palace", "resource_bunker", "service_vehicle", "support_building",
+            "turret_control", "underground_bunker", "vehicle_hangar"
+        ];
+
+        foreach (string id in buildingIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Buildings/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.Equal(0.01875, entry.CadImportScale, 5);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "atlas_mw4_mech"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing building model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+
+            string folderDir = Path.GetDirectoryName(absPath)!;
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+                Assert.True(File.Exists(Path.Combine(folderDir, r.Target)), $"Missing REF target {r.Target} for {id}");
+        }
+
+        string buildingsDir = Path.Combine(modelsDir, "Buildings");
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "Air Control Tower", "3144x.tdcad")));
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "Command Center", "43708.tdcad")));
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "HPG", "42060.tdcad")));
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "HQ", "2454dg.tdcad")));
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "Service Vehicle", "s8.tdcad")));
+        Assert.False(File.Exists(Path.Combine(buildingsDir, "Underground Bunker", "6187x.tdcad")));
+
+        Assert.Empty(Directory.GetFiles(buildingsDir, "*.zip", SearchOption.AllDirectories));
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
