@@ -1,0 +1,165 @@
+﻿# ============================================================================
+# INNER SPHERE AEROSPACE WEAPON SUBMODEL: EMBEDDED WING MEDIUM LASER (1:1 METERS)
+# ============================================================================
+UNIT meters
+
+MAT wp_is_laser_metal COLOR #F2F5FC ROUGH 0.25 METAL 0.88 TEXTURE "textures/weapon_is_laser_metal.png"
+MAT wp_is_titanium COLOR #ADB8C7 ROUGH 0.24 METAL 0.9
+MAT wp_is_chrome COLOR #DBE6F0 ROUGH 0.14 METAL 0.95
+MAT wp_is_gunmetal COLOR #333842 ROUGH 0.38 METAL 0.86
+MAT wp_is_dark_steel COLOR #1C1F26 ROUGH 0.5 METAL 0.82
+MAT wp_is_copper COLOR #C27540 ROUGH 0.26 METAL 0.9
+MAT wp_is_brass COLOR #CCA63D ROUGH 0.28 METAL 0.88
+MAT wp_is_sapphire COLOR #142442 ROUGH 0.06 METAL 0.58
+MAT wp_is_ruby_glow COLOR #FF3D42 ROUGH 0.1 METAL 0.1 EMISSIVE 3.8
+MAT wp_is_emerald_glow COLOR #3DFA94 ROUGH 0.1 METAL 0.1 EMISSIVE 3.6
+
+LAYER weapon_is_wing_laser
+
+QUAD wp_is_laser_metal 0.215 0 -0.15   0.2045 0.0664 -0.15   0.2016 0.0655 0.18   0.212 0 0.18 UV 0 0 0.05 0 0.05 0.16 0 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.2045 0.0664 -0.15   0.1739 0.1264 -0.15   0.1715 0.1246 0.18   0.2016 0.0655 0.18 UV 0.05 0 0.1 0 0.1 0.16 0.05 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1739 0.1264 -0.15   0.1264 0.1739 -0.15   0.1246 0.1715 0.18   0.1715 0.1246 0.18 UV 0.1 0 0.15 0 0.15 0.16 0.1 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1264 0.1739 -0.15   0.0664 0.2045 -0.15   0.0655 0.2016 0.18   0.1246 0.1715 0.18 UV 0.15 0 0.2 0 0.2 0.16 0.15 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0664 0.2045 -0.15   0 0.215 -0.15   0 0.212 0.18   0.0655 0.2016 0.18 UV 0.2 0 0.25 0 0.25 0.16 0.2 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 0.215 -0.15   -0.0664 0.2045 -0.15   -0.0655 0.2016 0.18   0 0.212 0.18 UV 0.25 0 0.3 0 0.3 0.16 0.25 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0664 0.2045 -0.15   -0.1264 0.1739 -0.15   -0.1246 0.1715 0.18   -0.0655 0.2016 0.18 UV 0.3 0 0.35 0 0.35 0.16 0.3 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1264 0.1739 -0.15   -0.1739 0.1264 -0.15   -0.1715 0.1246 0.18   -0.1246 0.1715 0.18 UV 0.35 0 0.4 0 0.4 0.16 0.35 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1739 0.1264 -0.15   -0.2045 0.0664 -0.15   -0.2016 0.0655 0.18   -0.1715 0.1246 0.18 UV 0.4 0 0.45 0 0.45 0.16 0.4 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.2045 0.0664 -0.15   -0.215 0 -0.15   -0.212 0 0.18   -0.2016 0.0655 0.18 UV 0.45 0 0.5 0 0.5 0.16 0.45 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.215 0 -0.15   -0.2045 -0.0664 -0.15   -0.2016 -0.0655 0.18   -0.212 0 0.18 UV 0.5 0 0.55 0 0.55 0.16 0.5 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.2045 -0.0664 -0.15   -0.1739 -0.1264 -0.15   -0.1715 -0.1246 0.18   -0.2016 -0.0655 0.18 UV 0.55 0 0.6 0 0.6 0.16 0.55 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1739 -0.1264 -0.15   -0.1264 -0.1739 -0.15   -0.1246 -0.1715 0.18   -0.1715 -0.1246 0.18 UV 0.6 0 0.65 0 0.65 0.16 0.6 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1264 -0.1739 -0.15   -0.0664 -0.2045 -0.15   -0.0655 -0.2016 0.18   -0.1246 -0.1715 0.18 UV 0.65 0 0.7 0 0.7 0.16 0.65 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0664 -0.2045 -0.15   0 -0.215 -0.15   0 -0.212 0.18   -0.0655 -0.2016 0.18 UV 0.7 0 0.75 0 0.75 0.16 0.7 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 -0.215 -0.15   0.0664 -0.2045 -0.15   0.0655 -0.2016 0.18   0 -0.212 0.18 UV 0.75 0 0.8 0 0.8 0.16 0.75 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0664 -0.2045 -0.15   0.1264 -0.1739 -0.15   0.1246 -0.1715 0.18   0.0655 -0.2016 0.18 UV 0.8 0 0.85 0 0.85 0.16 0.8 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1264 -0.1739 -0.15   0.1739 -0.1264 -0.15   0.1715 -0.1246 0.18   0.1246 -0.1715 0.18 UV 0.85 0 0.9 0 0.9 0.16 0.85 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1739 -0.1264 -0.15   0.2045 -0.0664 -0.15   0.2016 -0.0655 0.18   0.1715 -0.1246 0.18 UV 0.9 0 0.95 0 0.95 0.16 0.9 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.2045 -0.0664 -0.15   0.215 0 -0.15   0.212 0 0.18   0.2016 -0.0655 0.18 UV 0.95 0 1 0 1 0.16 0.95 0.16 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.212 0 0.18   0.2016 0.0655 0.18   0.1731 0.0562 0.56   0.182 0 0.56 UV 0 0.16 0.05 0.16 0.05 0.34 0 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.2016 0.0655 0.18   0.1715 0.1246 0.18   0.1472 0.107 0.56   0.1731 0.0562 0.56 UV 0.05 0.16 0.1 0.16 0.1 0.34 0.05 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1715 0.1246 0.18   0.1246 0.1715 0.18   0.107 0.1472 0.56   0.1472 0.107 0.56 UV 0.1 0.16 0.15 0.16 0.15 0.34 0.1 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1246 0.1715 0.18   0.0655 0.2016 0.18   0.0562 0.1731 0.56   0.107 0.1472 0.56 UV 0.15 0.16 0.2 0.16 0.2 0.34 0.15 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0655 0.2016 0.18   0 0.212 0.18   0 0.182 0.56   0.0562 0.1731 0.56 UV 0.2 0.16 0.25 0.16 0.25 0.34 0.2 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 0.212 0.18   -0.0655 0.2016 0.18   -0.0562 0.1731 0.56   0 0.182 0.56 UV 0.25 0.16 0.3 0.16 0.3 0.34 0.25 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0655 0.2016 0.18   -0.1246 0.1715 0.18   -0.107 0.1472 0.56   -0.0562 0.1731 0.56 UV 0.3 0.16 0.35 0.16 0.35 0.34 0.3 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1246 0.1715 0.18   -0.1715 0.1246 0.18   -0.1472 0.107 0.56   -0.107 0.1472 0.56 UV 0.35 0.16 0.4 0.16 0.4 0.34 0.35 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1715 0.1246 0.18   -0.2016 0.0655 0.18   -0.1731 0.0562 0.56   -0.1472 0.107 0.56 UV 0.4 0.16 0.45 0.16 0.45 0.34 0.4 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.2016 0.0655 0.18   -0.212 0 0.18   -0.182 0 0.56   -0.1731 0.0562 0.56 UV 0.45 0.16 0.5 0.16 0.5 0.34 0.45 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.212 0 0.18   -0.2016 -0.0655 0.18   -0.1731 -0.0562 0.56   -0.182 0 0.56 UV 0.5 0.16 0.55 0.16 0.55 0.34 0.5 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.2016 -0.0655 0.18   -0.1715 -0.1246 0.18   -0.1472 -0.107 0.56   -0.1731 -0.0562 0.56 UV 0.55 0.16 0.6 0.16 0.6 0.34 0.55 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1715 -0.1246 0.18   -0.1246 -0.1715 0.18   -0.107 -0.1472 0.56   -0.1472 -0.107 0.56 UV 0.6 0.16 0.65 0.16 0.65 0.34 0.6 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1246 -0.1715 0.18   -0.0655 -0.2016 0.18   -0.0562 -0.1731 0.56   -0.107 -0.1472 0.56 UV 0.65 0.16 0.7 0.16 0.7 0.34 0.65 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0655 -0.2016 0.18   0 -0.212 0.18   0 -0.182 0.56   -0.0562 -0.1731 0.56 UV 0.7 0.16 0.75 0.16 0.75 0.34 0.7 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 -0.212 0.18   0.0655 -0.2016 0.18   0.0562 -0.1731 0.56   0 -0.182 0.56 UV 0.75 0.16 0.8 0.16 0.8 0.34 0.75 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0655 -0.2016 0.18   0.1246 -0.1715 0.18   0.107 -0.1472 0.56   0.0562 -0.1731 0.56 UV 0.8 0.16 0.85 0.16 0.85 0.34 0.8 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1246 -0.1715 0.18   0.1715 -0.1246 0.18   0.1472 -0.107 0.56   0.107 -0.1472 0.56 UV 0.85 0.16 0.9 0.16 0.9 0.34 0.85 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1715 -0.1246 0.18   0.2016 -0.0655 0.18   0.1731 -0.0562 0.56   0.1472 -0.107 0.56 UV 0.9 0.16 0.95 0.16 0.95 0.34 0.9 0.34 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.2016 -0.0655 0.18   0.212 0 0.18   0.182 0 0.56   0.1731 -0.0562 0.56 UV 0.95 0.16 1 0.16 1 0.34 0.95 0.34 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.2045 0.0664 -0.15   0.215 0 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.1739 0.1264 -0.15   0.2045 0.0664 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.1264 0.1739 -0.15   0.1739 0.1264 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.0664 0.2045 -0.15   0.1264 0.1739 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0 0.215 -0.15   0.0664 0.2045 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.0664 0.2045 -0.15   0 0.215 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.1264 0.1739 -0.15   -0.0664 0.2045 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.1739 0.1264 -0.15   -0.1264 0.1739 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.2045 0.0664 -0.15   -0.1739 0.1264 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.215 0 -0.15   -0.2045 0.0664 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.2045 -0.0664 -0.15   -0.215 0 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.1739 -0.1264 -0.15   -0.2045 -0.0664 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.1264 -0.1739 -0.15   -0.1739 -0.1264 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   -0.0664 -0.2045 -0.15   -0.1264 -0.1739 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0 -0.215 -0.15   -0.0664 -0.2045 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.0664 -0.2045 -0.15   0 -0.215 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.1264 -0.1739 -0.15   0.0664 -0.2045 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.1739 -0.1264 -0.15   0.1264 -0.1739 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.2045 -0.0664 -0.15   0.1739 -0.1264 -0.15 LAYER weapon_is_wing_laser
+TRI wp_is_dark_steel 0 0 -0.15   0.215 0 -0.15   0.2045 -0.0664 -0.15 LAYER weapon_is_wing_laser
+CYL wp_is_titanium POS 0 0 0.22 RAD 0.218 LEN 0.05 ROT 90 0 0 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.155 0 0.56   0.1474 0.0479 0.56   0.1408 0.0457 1.14   0.148 0 1.14 UV 0 0.34 0.05 0.34 0.05 0.64 0 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.1474 0.0479 0.56   0.1254 0.0911 0.56   0.1197 0.087 1.14   0.1408 0.0457 1.14 UV 0.05 0.34 0.1 0.34 0.1 0.64 0.05 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.1254 0.0911 0.56   0.0911 0.1254 0.56   0.087 0.1197 1.14   0.1197 0.087 1.14 UV 0.1 0.34 0.15 0.34 0.15 0.64 0.1 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.0911 0.1254 0.56   0.0479 0.1474 0.56   0.0457 0.1408 1.14   0.087 0.1197 1.14 UV 0.15 0.34 0.2 0.34 0.2 0.64 0.15 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.0479 0.1474 0.56   0 0.155 0.56   0 0.148 1.14   0.0457 0.1408 1.14 UV 0.2 0.34 0.25 0.34 0.25 0.64 0.2 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0 0.155 0.56   -0.0479 0.1474 0.56   -0.0457 0.1408 1.14   0 0.148 1.14 UV 0.25 0.34 0.3 0.34 0.3 0.64 0.25 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.0479 0.1474 0.56   -0.0911 0.1254 0.56   -0.087 0.1197 1.14   -0.0457 0.1408 1.14 UV 0.3 0.34 0.35 0.34 0.35 0.64 0.3 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.0911 0.1254 0.56   -0.1254 0.0911 0.56   -0.1197 0.087 1.14   -0.087 0.1197 1.14 UV 0.35 0.34 0.4 0.34 0.4 0.64 0.35 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.1254 0.0911 0.56   -0.1474 0.0479 0.56   -0.1408 0.0457 1.14   -0.1197 0.087 1.14 UV 0.4 0.34 0.45 0.34 0.45 0.64 0.4 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.1474 0.0479 0.56   -0.155 0 0.56   -0.148 0 1.14   -0.1408 0.0457 1.14 UV 0.45 0.34 0.5 0.34 0.5 0.64 0.45 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.155 0 0.56   -0.1474 -0.0479 0.56   -0.1408 -0.0457 1.14   -0.148 0 1.14 UV 0.5 0.34 0.55 0.34 0.55 0.64 0.5 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.1474 -0.0479 0.56   -0.1254 -0.0911 0.56   -0.1197 -0.087 1.14   -0.1408 -0.0457 1.14 UV 0.55 0.34 0.6 0.34 0.6 0.64 0.55 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.1254 -0.0911 0.56   -0.0911 -0.1254 0.56   -0.087 -0.1197 1.14   -0.1197 -0.087 1.14 UV 0.6 0.34 0.65 0.34 0.65 0.64 0.6 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.0911 -0.1254 0.56   -0.0479 -0.1474 0.56   -0.0457 -0.1408 1.14   -0.087 -0.1197 1.14 UV 0.65 0.34 0.7 0.34 0.7 0.64 0.65 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal -0.0479 -0.1474 0.56   0 -0.155 0.56   0 -0.148 1.14   -0.0457 -0.1408 1.14 UV 0.7 0.34 0.75 0.34 0.75 0.64 0.7 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0 -0.155 0.56   0.0479 -0.1474 0.56   0.0457 -0.1408 1.14   0 -0.148 1.14 UV 0.75 0.34 0.8 0.34 0.8 0.64 0.75 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.0479 -0.1474 0.56   0.0911 -0.1254 0.56   0.087 -0.1197 1.14   0.0457 -0.1408 1.14 UV 0.8 0.34 0.85 0.34 0.85 0.64 0.8 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.0911 -0.1254 0.56   0.1254 -0.0911 0.56   0.1197 -0.087 1.14   0.087 -0.1197 1.14 UV 0.85 0.34 0.9 0.34 0.9 0.64 0.85 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.1254 -0.0911 0.56   0.1474 -0.0479 0.56   0.1408 -0.0457 1.14   0.1197 -0.087 1.14 UV 0.9 0.34 0.95 0.34 0.95 0.64 0.9 0.64 LAYER weapon_is_wing_laser
+QUAD wp_is_gunmetal 0.1474 -0.0479 0.56   0.155 0 0.56   0.148 0 1.14   0.1408 -0.0457 1.14 UV 0.95 0.34 1 0.34 1 0.64 0.95 0.64 LAYER weapon_is_wing_laser
+CYL wp_is_titanium POS 0 0 0.64 RAD 0.172 LEN 0.02 ROT 90 0 0 LAYER weapon_is_wing_laser
+CYL wp_is_titanium POS 0 0 0.755 RAD 0.172 LEN 0.02 ROT 90 0 0 LAYER weapon_is_wing_laser
+CYL wp_is_titanium POS 0 0 0.87 RAD 0.172 LEN 0.02 ROT 90 0 0 LAYER weapon_is_wing_laser
+CYL wp_is_titanium POS 0 0 0.985 RAD 0.172 LEN 0.02 ROT 90 0 0 LAYER weapon_is_wing_laser
+CYL wp_is_brass POS 0 0 1.08 RAD 0.164 LEN 0.04 ROT 90 0 0 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.156 0 1.14   0.1484 0.0482 1.14   0.1217 0.0396 1.48   0.128 0 1.48 UV 0 0.64 0.05 0.64 0.05 0.84 0 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1484 0.0482 1.14   0.1262 0.0917 1.14   0.1036 0.0752 1.48   0.1217 0.0396 1.48 UV 0.05 0.64 0.1 0.64 0.1 0.84 0.05 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1262 0.0917 1.14   0.0917 0.1262 1.14   0.0752 0.1036 1.48   0.1036 0.0752 1.48 UV 0.1 0.64 0.15 0.64 0.15 0.84 0.1 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0917 0.1262 1.14   0.0482 0.1484 1.14   0.0396 0.1217 1.48   0.0752 0.1036 1.48 UV 0.15 0.64 0.2 0.64 0.2 0.84 0.15 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0482 0.1484 1.14   0 0.156 1.14   0 0.128 1.48   0.0396 0.1217 1.48 UV 0.2 0.64 0.25 0.64 0.25 0.84 0.2 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 0.156 1.14   -0.0482 0.1484 1.14   -0.0396 0.1217 1.48   0 0.128 1.48 UV 0.25 0.64 0.3 0.64 0.3 0.84 0.25 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0482 0.1484 1.14   -0.0917 0.1262 1.14   -0.0752 0.1036 1.48   -0.0396 0.1217 1.48 UV 0.3 0.64 0.35 0.64 0.35 0.84 0.3 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0917 0.1262 1.14   -0.1262 0.0917 1.14   -0.1036 0.0752 1.48   -0.0752 0.1036 1.48 UV 0.35 0.64 0.4 0.64 0.4 0.84 0.35 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1262 0.0917 1.14   -0.1484 0.0482 1.14   -0.1217 0.0396 1.48   -0.1036 0.0752 1.48 UV 0.4 0.64 0.45 0.64 0.45 0.84 0.4 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1484 0.0482 1.14   -0.156 0 1.14   -0.128 0 1.48   -0.1217 0.0396 1.48 UV 0.45 0.64 0.5 0.64 0.5 0.84 0.45 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.156 0 1.14   -0.1484 -0.0482 1.14   -0.1217 -0.0396 1.48   -0.128 0 1.48 UV 0.5 0.64 0.55 0.64 0.55 0.84 0.5 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1484 -0.0482 1.14   -0.1262 -0.0917 1.14   -0.1036 -0.0752 1.48   -0.1217 -0.0396 1.48 UV 0.55 0.64 0.6 0.64 0.6 0.84 0.55 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1262 -0.0917 1.14   -0.0917 -0.1262 1.14   -0.0752 -0.1036 1.48   -0.1036 -0.0752 1.48 UV 0.6 0.64 0.65 0.64 0.65 0.84 0.6 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0917 -0.1262 1.14   -0.0482 -0.1484 1.14   -0.0396 -0.1217 1.48   -0.0752 -0.1036 1.48 UV 0.65 0.64 0.7 0.64 0.7 0.84 0.65 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0482 -0.1484 1.14   0 -0.156 1.14   0 -0.128 1.48   -0.0396 -0.1217 1.48 UV 0.7 0.64 0.75 0.64 0.75 0.84 0.7 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 -0.156 1.14   0.0482 -0.1484 1.14   0.0396 -0.1217 1.48   0 -0.128 1.48 UV 0.75 0.64 0.8 0.64 0.8 0.84 0.75 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0482 -0.1484 1.14   0.0917 -0.1262 1.14   0.0752 -0.1036 1.48   0.0396 -0.1217 1.48 UV 0.8 0.64 0.85 0.64 0.85 0.84 0.8 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0917 -0.1262 1.14   0.1262 -0.0917 1.14   0.1036 -0.0752 1.48   0.0752 -0.1036 1.48 UV 0.85 0.64 0.9 0.64 0.9 0.84 0.85 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1262 -0.0917 1.14   0.1484 -0.0482 1.14   0.1217 -0.0396 1.48   0.1036 -0.0752 1.48 UV 0.9 0.64 0.95 0.64 0.95 0.84 0.9 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1484 -0.0482 1.14   0.156 0 1.14   0.128 0 1.48   0.1217 -0.0396 1.48 UV 0.95 0.64 1 0.64 1 0.84 0.95 0.84 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.128 0 1.48   0.1217 0.0396 1.48   0.1008 0.0328 1.7   0.106 0 1.7 UV 0 0.84 0.05 0.84 0.05 1 0 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1217 0.0396 1.48   0.1036 0.0752 1.48   0.0858 0.0623 1.7   0.1008 0.0328 1.7 UV 0.05 0.84 0.1 0.84 0.1 1 0.05 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1036 0.0752 1.48   0.0752 0.1036 1.48   0.0623 0.0858 1.7   0.0858 0.0623 1.7 UV 0.1 0.84 0.15 0.84 0.15 1 0.1 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0752 0.1036 1.48   0.0396 0.1217 1.48   0.0328 0.1008 1.7   0.0623 0.0858 1.7 UV 0.15 0.84 0.2 0.84 0.2 1 0.15 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0396 0.1217 1.48   0 0.128 1.48   0 0.106 1.7   0.0328 0.1008 1.7 UV 0.2 0.84 0.25 0.84 0.25 1 0.2 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 0.128 1.48   -0.0396 0.1217 1.48   -0.0328 0.1008 1.7   0 0.106 1.7 UV 0.25 0.84 0.3 0.84 0.3 1 0.25 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0396 0.1217 1.48   -0.0752 0.1036 1.48   -0.0623 0.0858 1.7   -0.0328 0.1008 1.7 UV 0.3 0.84 0.35 0.84 0.35 1 0.3 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0752 0.1036 1.48   -0.1036 0.0752 1.48   -0.0858 0.0623 1.7   -0.0623 0.0858 1.7 UV 0.35 0.84 0.4 0.84 0.4 1 0.35 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1036 0.0752 1.48   -0.1217 0.0396 1.48   -0.1008 0.0328 1.7   -0.0858 0.0623 1.7 UV 0.4 0.84 0.45 0.84 0.45 1 0.4 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1217 0.0396 1.48   -0.128 0 1.48   -0.106 0 1.7   -0.1008 0.0328 1.7 UV 0.45 0.84 0.5 0.84 0.5 1 0.45 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.128 0 1.48   -0.1217 -0.0396 1.48   -0.1008 -0.0328 1.7   -0.106 0 1.7 UV 0.5 0.84 0.55 0.84 0.55 1 0.5 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1217 -0.0396 1.48   -0.1036 -0.0752 1.48   -0.0858 -0.0623 1.7   -0.1008 -0.0328 1.7 UV 0.55 0.84 0.6 0.84 0.6 1 0.55 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.1036 -0.0752 1.48   -0.0752 -0.1036 1.48   -0.0623 -0.0858 1.7   -0.0858 -0.0623 1.7 UV 0.6 0.84 0.65 0.84 0.65 1 0.6 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0752 -0.1036 1.48   -0.0396 -0.1217 1.48   -0.0328 -0.1008 1.7   -0.0623 -0.0858 1.7 UV 0.65 0.84 0.7 0.84 0.7 1 0.65 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal -0.0396 -0.1217 1.48   0 -0.128 1.48   0 -0.106 1.7   -0.0328 -0.1008 1.7 UV 0.7 0.84 0.75 0.84 0.75 1 0.7 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0 -0.128 1.48   0.0396 -0.1217 1.48   0.0328 -0.1008 1.7   0 -0.106 1.7 UV 0.75 0.84 0.8 0.84 0.8 1 0.75 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0396 -0.1217 1.48   0.0752 -0.1036 1.48   0.0623 -0.0858 1.7   0.0328 -0.1008 1.7 UV 0.8 0.84 0.85 0.84 0.85 1 0.8 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.0752 -0.1036 1.48   0.1036 -0.0752 1.48   0.0858 -0.0623 1.7   0.0623 -0.0858 1.7 UV 0.85 0.84 0.9 0.84 0.9 1 0.85 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1036 -0.0752 1.48   0.1217 -0.0396 1.48   0.1008 -0.0328 1.7   0.0858 -0.0623 1.7 UV 0.9 0.84 0.95 0.84 0.95 1 0.9 1 LAYER weapon_is_wing_laser
+QUAD wp_is_laser_metal 0.1217 -0.0396 1.48   0.128 0 1.48   0.106 0 1.7   0.1008 -0.0328 1.7 UV 0.95 0.84 1 0.84 1 1 0.95 1 LAYER weapon_is_wing_laser
+CYL wp_is_chrome POS 0 0 1.66 RAD 0.112 LEN 0.045 ROT 90 0 0 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.098 0 1.69   0.0921 0.0335 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.0921 0.0335 1.69   0.0751 0.063 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.0751 0.063 1.69   0.049 0.0849 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.049 0.0849 1.69   0.017 0.0965 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.017 0.0965 1.69   -0.017 0.0965 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.017 0.0965 1.69   -0.049 0.0849 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.049 0.0849 1.69   -0.0751 0.063 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.0751 0.063 1.69   -0.0921 0.0335 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.0921 0.0335 1.69   -0.098 0 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.098 0 1.69   -0.0921 -0.0335 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.0921 -0.0335 1.69   -0.0751 -0.063 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.0751 -0.063 1.69   -0.049 -0.0849 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.049 -0.0849 1.69   -0.017 -0.0965 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   -0.017 -0.0965 1.69   0.017 -0.0965 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.017 -0.0965 1.69   0.049 -0.0849 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.049 -0.0849 1.69   0.0751 -0.063 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.0751 -0.063 1.69   0.0921 -0.0335 1.69 LAYER weapon_is_wing_laser
+TRI wp_is_sapphire 0 0 1.69   0.0921 -0.0335 1.69   0.098 0 1.69 LAYER weapon_is_wing_laser
+CYL wp_is_emerald_glow POS 0 0 1.695 RAD 0.056 LEN 0.022 SEG 18 ROT 90 0 0 LAYER weapon_is_wing_laser
+PT weapon_muzzle 0 0 1.75 LAYER weapon_is_wing_laser

@@ -154,6 +154,7 @@ public sealed class AvengerShowcaseDirector : IFilmDirector
         bool doorsServoEmitted = false;
         bool macChargeSoundEmitted = false;
         bool macBlastSoundEmitted = false;
+        bool exitFlybyEmitted = false;
         int nextMissileId = 1;
         double macShockTimer = 0.0;
 
@@ -853,6 +854,20 @@ public sealed class AvengerShowcaseDirector : IFilmDirector
             frameState.DynamicLights.AddRange(frameLights);
             _frames.Add(frameState);
 
+            if (u >= tAfterburnerExit && !exitFlybyEmitted)
+            {
+                exitFlybyEmitted = true;
+                _audioEvents.Add(new FilmAudioEvent(
+                    t,
+                    FilmAudioEventKind.SonicFlybyWhoosh,
+                    0.92f,
+                    (float)(sideSign * 0.35),
+                    0.95f,
+                    System.Math.Max(1.6, duration * (1.0 - tAfterburnerExit)),
+                    EngineSoundProfile.CapitalWarshipCort,
+                    Prefer3DStereoFlyby: true));
+            }
+
             // Continuous audio telemetry for sample-accurate engine/MAC synthesis!
             double camDist = (camera.Eye - sternMidW).Length;
             float prox = (float)System.Math.Clamp(115.0 / System.Math.Max(28.0, camDist), 0.25, 1.35);
@@ -864,7 +879,8 @@ public sealed class AvengerShowcaseDirector : IFilmDirector
                 EngineCameraProximity: prox,
                 EngineStereoPan: ComputeStereoPan(sternMidW, camera),
                 SpinalMacCharge01: macCharge01,
-                ActiveMissilesCount: missiles.Count));
+                ActiveMissilesCount: missiles.Count,
+                EngineProfile: EngineSoundProfile.CapitalWarshipCort));
         }
     }
 

@@ -763,7 +763,7 @@ public sealed class ModelRegistry
                 HullLengthMeters = 11.40,
                 RawLduLength = 658.7,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(12.655, 4.352, 12.35),
+                CadDimensions = new ModelDimensions3D(12.655, 4.366, 12.35),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
                 LengthNotes =
@@ -812,25 +812,58 @@ public sealed class ModelRegistry
             new ModelRegistryEntry
             {
                 Id = "sparrowhawk_interceptor",
-                DisplayName = "Sparrowhawk Interceptor",
+                DisplayName = "SPR-H5 Sparrowhawk Interceptor (Modernized Flight)",
                 Role = "Light Interceptor",
-                RelativeModelPath = "Aircraft/Sparrowhawk/Sparrowhawk.tdcad",
+                RelativeModelPath = "Aircraft/Sparrowhawk/Sparrowhawk_Modernized.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
-                CanonicalLengthMeters = 12.059,
-                HullLengthMeters = 12.059,
+                CanonicalLengthMeters = 12.11,
+                HullLengthMeters = 12.11,
                 RawLduLength = 643.1,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(12.714, 5.7, 12.059),
+                CadDimensions = new ModelDimensions3D(13.023, 4.647, 12.11),
                 ForwardAxis = "+Z",
-                Status = "Imported",
+                Status = "Modernized",
                 LengthNotes =
-                    "Minifig-scale BattleTech/FASA Sparrowhawk Interceptor imported from Sparrowhawk.dat at 0.01875 m/LDU (1:1 meters). " +
-                    "Preserves external Pilot, SpHawkLengine, and SpHawkRengine submodels. Measures 12.06 m length x 12.71 m wingspan x 5.70 m height.",
+                    "Aerodynamic bare-metal brushed-titanium modernization of the SPR-H5 Sparrowhawk Interceptor (BattleTech TRO lineart). " +
+                    "Twin cylindrical booms with 'AS 404' stencils & red/white checkerboard markings, elongated dorsal circular intake nacelles, " +
+                    "central 3-section framed semi-transparent cockpit, single central vertical tailfin with top cylindrical ECM/thruster pod, swept wings " +
+                    "with embedded secondary wing lasers, bi-directional wingtip winglets, 2x reusable IS_HeavyNoseLaser + 2x IS_WingMediumLaser, " +
+                    "and 4x under-wing Piranha Hound missiles. Sealed 5-wheel sled landing gear bays; measures 12.11 m length x 13.02 m span x 4.65 m height.",
                 Submodels =
                 [
-                    "Pilot.tdcad",
-                    "SpHawkLengine.tdcad",
-                    "SpHawkRengine.tdcad"
+                    "Sparrowhawk_Fuselage_Modernized.tdcad",
+                    "Sparrowhawk_Canopy_Modernized.tdcad",
+                    "Sparrowhawk_Wing_Left_Modernized.tdcad",
+                    "Sparrowhawk_Wing_Right_Modernized.tdcad",
+                    "Sparrowhawk_BayDoor_Modernized.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sparrowhawk_interceptor_landed",
+                DisplayName = "SPR-H5 Sparrowhawk Interceptor (Landed)",
+                Role = "Light Interceptor",
+                RelativeModelPath = "Aircraft/Sparrowhawk/Sparrowhawk_Modernized_Landed.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.11,
+                HullLengthMeters = 12.11,
+                RawLduLength = 643.1,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.023, 5.281, 12.11),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), " +
+                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
+                    "Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
+                Submodels =
+                [
+                    "Sparrowhawk_Fuselage_Modernized.tdcad",
+                    "Sparrowhawk_Canopy_Modernized.tdcad",
+                    "Sparrowhawk_Wing_Left_Modernized.tdcad",
+                    "Sparrowhawk_Wing_Right_Modernized.tdcad",
+                    "Sparrowhawk_BayDoor_Modernized.tdcad",
+                    "Sparrowhawk_SledGear_Modernized.tdcad"
                 ]
             },
             new ModelRegistryEntry

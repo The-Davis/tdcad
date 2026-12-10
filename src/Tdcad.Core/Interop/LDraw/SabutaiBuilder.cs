@@ -321,8 +321,8 @@ public static class SabutaiBuilder
             for (int i = 0; i < 16; i++)
             {
                 int iNext = (i + 1) % 16;
-                // Dorsal cockpit opening covers ring indices 6..9 (index 8 is top centerline)
-                if (cockpitSeg && i >= 6 && i <= 9)
+                // Dorsal cockpit opening covers top 2 sectors i=7..8 (X in ~[-0.45..+0.45]) matching canopy sill flush
+                if (cockpitSeg && (i == 7 || i == 8))
                     continue;
 
                 Vec3 pA0 = EvalStationVertex(a, i);
@@ -336,7 +336,16 @@ public static class SabutaiBuilder
                     new Vec2(u0, a.V), new Vec2(u1, a.V), new Vec2(u1, b.V), new Vec2(u0, b.V), ringCenter);
             }
         }
-        // Nose & aft bulkheads
+        // Seal aft fuselage bulkhead watertight behind twin fusion thrusters (FuselageStations[0], Z = -5.05)
+        var aftSt = FuselageStations[0];
+        Vec3 aftCenter = new(0, aftSt.ChineY, aftSt.Z);
+        Vec3 aftInterior = new(0, aftSt.ChineY, aftSt.Z + 0.45);
+        for (int i = 0; i < 16; i++)
+        {
+            int iNext = (i + 1) % 16;
+            EmitOutwardTri(g, "sb_gunmetal", L, aftCenter, EvalStationVertex(aftSt, i), EvalStationVertex(aftSt, iNext), aftInterior);
+        }
+        // Nose bulkhead
         g.Add(new BoxElement { Material = "sb_gunmetal", Layer = L, Position = new Vec3(0, -0.09, 5.75), Size = new Vec3(0.18, 0.10, 0.08) });
 
         // B. Recessed Glass Cockpit Interior (Tub, MFD Avionics Console, Emerald HUD, Seat, HOTAS)
@@ -434,11 +443,12 @@ public static class SabutaiBuilder
 
     private static void AddCockpitInterior(List<GeometryElement> g, string L)
     {
-        // Tub floor & armored side walls (Z = 1.75 .. 4.10)
-        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(0,  0.00, 2.92), Size = new Vec3(0.86, 0.12, 2.38) });
-        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3( 0.44, 0.30, 2.92), Size = new Vec3(0.08, 0.56, 2.35) });
-        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(-0.44, 0.30, 2.92), Size = new Vec3(0.08, 0.56, 2.35) });
-        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(0, 0.36, 1.78), Size = new Vec3(0.90, 0.64, 0.14) });
+        // Tub floor & armored side walls tucked cleanly inside i=7..9 hull rim (Z = 1.75 .. 4.10)
+        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(0,  0.00, 2.92), Size = new Vec3(0.88, 0.14, 2.38) });
+        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3( 0.40, 0.22, 2.92), Size = new Vec3(0.10, 0.42, 2.32) });
+        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(-0.40, 0.22, 2.92), Size = new Vec3(0.10, 0.42, 2.32) });
+        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(0, 0.34, 1.78), Size = new Vec3(0.84, 0.58, 0.16) });
+        g.Add(new BoxElement { Material = "sb_cockpit_dark", Layer = L, Position = new Vec3(0, 0.22, 4.02), Size = new Vec3(0.72, 0.36, 0.22) });
         // Pilot seat + headrest
         g.Add(new BoxElement { Material = "sb_gunmetal",     Layer = L, Position = new Vec3(0, 0.36, 2.02), Size = new Vec3(0.42, 0.64, 0.14), RotationDeg = new Vec3(-14, 0, 0) });
         // Glowing emerald MFD avionics dashboard + semi-transparent holographic HUD
@@ -474,15 +484,15 @@ public static class SabutaiBuilder
         var g = new List<GeometryElement>();
 
         // Local coordinates relative to CanopyHingePos = (0, 0.72, 1.55)
-        // Front edge reaches +2.65 (= Z_world 4.20), aft lip at 0.00 (= Z_world 1.55)
+        // Front edge reaches +2.68 (= Z_world 4.23), aft lip at 0.00 (= Z_world 1.55)
         (double Z, double HalfW, double BaseY, double ArchH)[] ribs =
         [
-            (0.00, 0.42, 0.00, 0.02),
-            (0.35, 0.48, -0.04, 0.22),
-            (0.95, 0.48, -0.10, 0.34),
-            (1.65, 0.44, -0.18, 0.28),
-            (2.25, 0.34, -0.25, 0.14),
-            (2.68, 0.16, -0.32, 0.01)
+            (0.00, 0.45, -0.02, 0.02),
+            (0.35, 0.48, -0.05, 0.23),
+            (0.95, 0.48, -0.11, 0.35),
+            (1.65, 0.45, -0.19, 0.29),
+            (2.25, 0.39, -0.27, 0.16),
+            (2.68, 0.20, -0.34, 0.02)
         ];
 
         const int arcSegs = 8;
@@ -520,10 +530,16 @@ public static class SabutaiBuilder
                 AddAlignedStrut(g, pA, pB, 0.032, "sb_gunmetal", L);
             }
         }
-        // Lower sill rails & twin hydraulic lift actuators
+        // Piecewise curved lower sill rails & twin hydraulic lift actuators
         foreach (double sx in new[] { -1.0, 1.0 })
         {
-            AddAlignedStrut(g, new Vec3(sx * ribs[0].HalfW, ribs[0].BaseY, ribs[0].Z), new Vec3(sx * ribs[4].HalfW, ribs[4].BaseY, ribs[4].Z), 0.038, "sb_gunmetal", L);
+            for (int s = 0; s < ribs.Length - 1; s++)
+            {
+                AddAlignedStrut(g,
+                    new Vec3(sx * ribs[s].HalfW,     ribs[s].BaseY,     ribs[s].Z),
+                    new Vec3(sx * ribs[s + 1].HalfW, ribs[s + 1].BaseY, ribs[s + 1].Z),
+                    0.036, "sb_gunmetal", L);
+            }
             AddAlignedStrut(g, new Vec3(sx * 0.36, -0.02, 0.08), new Vec3(sx * 0.36, -0.18, 0.42), 0.026, "sb_chrome", L);
         }
 
@@ -874,7 +890,7 @@ public static class SabutaiBuilder
         Vec3 dir = delta / len;
         Vec3 refV = System.Math.Abs(dir.Y) < 0.9 ? Vec3.UnitY : Vec3.UnitX;
         Vec3 right = Vec3.Cross(refV, dir).Normalized();
-        Vec3 fwd = Vec3.Cross(dir, right).Normalized();
+        Vec3 fwd = Vec3.Cross(right, dir).Normalized(); // Right-handed basis (right=X, dir=Y, fwd=Z, det=+1)
         Vec3 rot = Mat4.FromBasis((a + b) * 0.5, right, dir, fwd).ExtractEulerDeg();
         g.Add(new CylElement { Material = mat, Layer = L, Position = (a + b) * 0.5, Radius = radius, Length = len + radius * 0.4, Segments = 10, RotationDeg = rot });
     }

@@ -2363,6 +2363,92 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void InnerSphereWeaponBuilder_AndSparrowhawkBuilder_ProduceAerodynamicSledGearAndPiranhaMissiles()
+    {
+        string tempRoot = Path.Combine(Path.GetTempPath(), $"tdcad_sparrowhawk_mod_{Guid.NewGuid():N}");
+        string weaponsDir = Path.Combine(tempRoot, "Weapons");
+        string piranhaDir = Path.Combine(tempRoot, "Aircraft", "F-16 Piranha Superiority Fighter");
+        string sparrowhawkDir = Path.Combine(tempRoot, "Aircraft", "Sparrowhawk");
+        try
+        {
+            // Seed a local Piranha Hound missile + texture in the isolated temp tree so sibling REF resolution is 100% self-contained
+            Directory.CreateDirectory(Path.Combine(piranhaDir, "textures"));
+            IndustrialTextureGenerator.WriteRgbaPng(Path.Combine(piranhaDir, "textures", "hound_test.png"), 4, 4, new byte[4 * 4 * 4]);
+            File.WriteAllText(Path.Combine(piranhaDir, SparrowhawkBuilder.PiranhaHoundFileName), """
+                UNIT meters
+                MAT hd_body_obsidian COLOR #F5F5FA ROUGH 0.42 METAL 0.48 TEXTURE "textures/hound_test.png"
+                LAYER piranha_hound
+                CYL hd_body_obsidian POS 0 0 -0.45 RAD 0.14 LEN 2.50 SEG 12 ROT 90 0 0 LAYER piranha_hound
+                PT hound_exhaust 0 0 -1.75 LAYER piranha_hound
+                """);
+
+            var wRep = InnerSphereWeaponBuilder.BuildAllWeapons(weaponsDir);
+            Assert.Equal(2, wRep.WeaponFiles.Count);
+            Assert.Equal(1, wRep.TextureFilesGenerated);
+            foreach (string wf in wRep.WeaponFiles)
+            {
+                string wPath = Path.Combine(weaponsDir, wf);
+                Assert.True(File.Exists(wPath), $"Missing IS weapon {wf}");
+                var wDoc = TdcadParser.Parse(File.ReadAllText(wPath), wPath);
+                Assert.Empty(wDoc.Diagnostics);
+                var wScene = SceneBuilder.Build(wDoc);
+                Assert.True(wScene.Triangles.Count > 100);
+                Assert.Contains(wScene.Points, pt => pt.Name == "weapon_muzzle");
+                Assert.True(Path.IsPathRooted(wScene.Materials["wp_is_laser_metal"].TexturePath) ||
+                            File.Exists(Path.Combine(weaponsDir, wScene.Materials["wp_is_laser_metal"].TexturePath!)));
+            }
+
+            var sRep = SparrowhawkBuilder.BuildModernizedSparrowhawk(sparrowhawkDir, weaponsDir);
+            Assert.Equal(6, sRep.SubmodelFiles.Count);
+            Assert.Equal(9, sRep.TextureFilesGenerated);
+
+            // Both Flight (16 REFs) & Landed (18 REFs) must parse, build with metallic/checkerboard textures & cross-dir REFs
+            var flightDoc = TdcadParser.Parse(File.ReadAllText(sRep.FlightPath), sRep.FlightPath);
+            Assert.Empty(flightDoc.Diagnostics);
+            var flightScene = SceneBuilder.Build(flightDoc);
+            Assert.True(flightScene.Triangles.Count > 2500);
+            Assert.Contains(flightScene.Points, pt => pt.Name == "sparrowhawk_exhaust_L");
+            Assert.Contains(flightScene.Points, pt => pt.Name == "weapon_muzzle");
+            Assert.Contains(flightScene.Points, pt => pt.Name == "hound_exhaust");
+            Assert.True(flightScene.Materials["sp_boom_skin"].Metallic >= 0.80f);
+            Assert.True(Path.IsPathRooted(flightScene.Materials["wp_is_laser_metal"].TexturePath));
+            Assert.True(File.Exists(flightScene.Materials["wp_is_laser_metal"].TexturePath));
+            Assert.True(Path.IsPathRooted(flightScene.Materials["hd_body_obsidian"].TexturePath));
+            Assert.True(File.Exists(flightScene.Materials["hd_body_obsidian"].TexturePath));
+
+            var landedDoc = TdcadParser.Parse(File.ReadAllText(sRep.LandedPath), sRep.LandedPath);
+            Assert.Empty(landedDoc.Diagnostics);
+            var landedScene = SceneBuilder.Build(landedDoc);
+            Assert.True(landedScene.TotalBounds.Min.Y < flightScene.TotalBounds.Min.Y - 0.50);
+            Assert.InRange(landedScene.TotalBounds.Min.Y, -2.06, -1.98);
+
+            var landedRefs = landedDoc.Lines.Select(l => l.Element).OfType<RefElement>().ToList();
+            Assert.Equal(18, landedRefs.Count);
+            Assert.Contains(landedRefs, r => r.Target == SparrowhawkBuilder.CanopySubmodelFileName && System.Math.Abs(r.RotationDeg.X + 46.0) < 0.01);
+            Assert.Equal(2, landedRefs.Count(r => r.Target == SparrowhawkBuilder.SledGearSubmodelFileName));
+            Assert.Equal(4, landedRefs.Count(r => r.Target.EndsWith(SparrowhawkBuilder.PiranhaHoundFileName, StringComparison.OrdinalIgnoreCase)));
+
+            // Verify 5-wheel inline sled geometry contains 5 distinct wheel centers in a row
+            string sledPath = Path.Combine(sparrowhawkDir, SparrowhawkBuilder.SledGearSubmodelFileName);
+            var sledDoc = TdcadParser.Parse(File.ReadAllText(sledPath), sledPath);
+            int sledTires = sledDoc.Lines.Select(l => l.Element).OfType<CylElement>().Count(c => c.Material == "sp_tire_rubber");
+            Assert.Equal(5, sledTires);
+
+            // Verify SparrowhawkFighterRig asset loader & dynamic draw calls
+            var rig = new SparrowhawkFighterRig(sparrowhawkDir, weaponsDir, piranhaDir);
+            var pose = new SparrowhawkRigPose { CanopyOpen01 = 1.0, SledGearDeploy01 = 1.0 };
+            pose.HoundMounted[0] = false; // drop 1 Piranha Hound missile
+            var calls = new List<MeshDrawCall>();
+            SparrowhawkFighterRig.EmitDrawCalls(pose, calls);
+            Assert.Equal(17, calls.Count); // 1 fuselage + 2 wings + 1 canopy + 4 bay doors + 2 sled gear + 4 IS lasers + 3 remaining Hounds
+        }
+        finally
+        {
+            if (Directory.Exists(tempRoot)) Directory.Delete(tempRoot, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

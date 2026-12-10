@@ -501,6 +501,29 @@ switch (command)
         return 0;
     }
 
+    case "weapons-is":
+    {
+        string weaponsDir = GetArg("--dir", Path.Combine("Models", "Weapons"))!;
+        var rep = InnerSphereWeaponBuilder.BuildAllWeapons(weaponsDir);
+        Console.WriteLine($"Built {rep.WeaponFiles.Count} Reusable Inner Sphere Aerospace Weapons -> {rep.WeaponsDirectory}");
+        foreach (string wf in rep.WeaponFiles)
+            Console.WriteLine("  " + wf);
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
+    case "sparrowhawk-modernize":
+    {
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "Sparrowhawk"))!;
+        string weaponsDir = GetArg("--weapons-dir", Path.Combine("Models", "Weapons"))!;
+        var rep = SparrowhawkBuilder.BuildModernizedSparrowhawk(modelDir, weaponsDir);
+        Console.WriteLine($"Built Modernized SPR-H5 Sparrowhawk Interceptor -> {rep.FlightPath}");
+        Console.WriteLine($"  Landed Pose:        {rep.LandedPath}");
+        Console.WriteLine($"  Airframe Submodels: {rep.SubmodelFiles.Count} modular .tdcad files | Reusable Weapons -> {rep.WeaponsDirectory}");
+        Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
+        return 0;
+    }
+
     case "registry":
     {
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
@@ -605,7 +628,9 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-carrier [--dir "Models\Starships\Atlas Class Carrier"] [--bow-open 1.0] [--wing-open 1.0]
           dotnet run --project src/Tdcad.LDrawCli -- weapons-clan [--dir "Models\Weapons"]
+          dotnet run --project src/Tdcad.LDrawCli -- weapons-is [--dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- sabutai-modernize [--dir "Models\Aircraft\Sabutai"] [--weapons-dir "Models\Weapons"]
+          dotnet run --project src/Tdcad.LDrawCli -- sparrowhawk-modernize [--dir "Models\Aircraft\Sparrowhawk"] [--weapons-dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
         """);
 }
