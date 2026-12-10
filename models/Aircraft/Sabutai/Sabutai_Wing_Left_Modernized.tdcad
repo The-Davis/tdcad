@@ -1,0 +1,218 @@
+# CLAN SABUTAI: CURVED CRESCENT BAT-WING LEFT (+X) WITH EMBEDDED INTAKE & PYLONS
+UNIT meters
+
+MAT sb_hull_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_hull.png"
+MAT sb_wing_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_wing.png"
+MAT sb_tail_skin COLOR #F5F7FA ROUGH 0.4 METAL 0.56 TEXTURE "textures/sabutai_clanred_tail.png"
+MAT sb_base_solid COLOR #E6E9EE ROUGH 0.4 METAL 0.56
+MAT sb_accent_solid COLOR #C02024 ROUGH 0.38 METAL 0.44
+MAT sb_trim_solid COLOR #B2B8C0 ROUGH 0.42 METAL 0.58
+MAT sb_belly_solid COLOR #A8AEBA ROUGH 0.46 METAL 0.54
+MAT sb_avionics COLOR #FAFFFA ROUGH 0.16 METAL 0.12 EMISSIVE 1.8 TEXTURE "textures/sabutai_cockpit_avionics.png"
+MAT sb_gear_bay COLOR #F2F5EB ROUGH 0.55 METAL 0.32 TEXTURE "textures/sabutai_gear_bay.png"
+MAT sb_tire_rubber COLOR #F0F0F5 ROUGH 0.85 METAL 0.06 TEXTURE "textures/sabutai_tire_tread.png"
+MAT sb_thruster_glow COLOR #F5FCFF ROUGH 0.12 METAL 0.08 EMISSIVE 4 TEXTURE "textures/sabutai_thruster_glow.png"
+MAT sb_intake_louver COLOR #EBF0F5 ROUGH 0.44 METAL 0.72 TEXTURE "textures/sabutai_intake_louvers.png"
+MAT sb_gunmetal COLOR #333842 ROUGH 0.4 METAL 0.84
+MAT sb_dark_steel COLOR #1C1F26 ROUGH 0.54 METAL 0.78
+MAT sb_titanium COLOR #8F99A8 ROUGH 0.28 METAL 0.9
+MAT sb_chrome COLOR #D6E0EB ROUGH 0.14 METAL 0.96
+MAT sb_copper COLOR #BD7540 ROUGH 0.26 METAL 0.88
+MAT sb_cockpit_dark COLOR #24262E ROUGH 0.68 METAL 0.28
+MAT sb_canopy_glass COLOR #9EDBF0 ALPHA 0.34 ROUGH 0.06 METAL 0.22
+MAT sb_hud_glass COLOR #38FAA3 ALPHA 0.46 ROUGH 0.1 METAL 0.1 EMISSIVE 2.6
+MAT sb_visor_gold COLOR #F2B838 ROUGH 0.1 METAL 0.92
+MAT sb_nav_red COLOR #FF2E24 ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_nav_green COLOR #2EFF5C ROUGH 0.14 METAL 0.1 EMISSIVE 3.4
+MAT sb_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+
+LAYER sabutai_wings
+
+QUAD sb_wing_skin 0.88 0.04 1.25   1.55 0.03 1.28   1.55 0.2408 0.984   0.88 0.2632 0.946 UV 0 1 0.14 1 0.14 0.92 0 0.92 LAYER sabutai_wings
+QUAD sb_wing_skin 0.88 0.2632 0.946   1.55 0.2408 0.984   1.55 0.3496 0.466   0.88 0.3784 0.414 UV 0 0.92 0.14 0.92 0.14 0.78 0 0.78 LAYER sabutai_wings
+QUAD sb_wing_skin 0.88 0.3784 0.414   1.55 0.3496 0.466   1.55 0.37 -0.274   0.88 0.4 -0.346 UV 0 0.78 0.14 0.78 0.14 0.58 0 0.58 LAYER sabutai_wings
+QUAD sb_wing_skin 0.88 0.4 -0.346   1.55 0.37 -0.274   1.55 0.302 -1.088   0.88 0.328 -1.182 UV 0 0.58 0.14 0.58 0.14 0.36 0 0.36 LAYER sabutai_wings
+QUAD sb_wing_skin 0.88 0.328 -1.182   1.55 0.302 -1.088   1.55 0.1796 -1.828   0.88 0.1984 -1.942 UV 0 0.36 0.14 0.36 0.14 0.16 0 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 0.88 0.1984 -1.942   1.55 0.1796 -1.828   1.55 0.03 -2.42   0.88 0.04 -2.55 UV 0 0.16 0.14 0.16 0.14 0 0 0 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 0.04 1.25   0.88 -0.122 0.946   1.55 -0.123 0.984   1.55 0.03 1.28 UV 0 1 0 0.92 0.14 0.92 0.14 1 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 -0.122 0.946   0.88 -0.2408 0.414   1.55 -0.2352 0.466   1.55 -0.123 0.984 UV 0 0.92 0 0.78 0.14 0.78 0.14 0.92 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 -0.2408 0.414   0.88 -0.2624 -0.346   1.55 -0.2556 -0.274   1.55 -0.2352 0.466 UV 0 0.78 0 0.58 0.14 0.58 0.14 0.78 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 -0.2624 -0.346   0.88 -0.1976 -1.182   1.55 -0.1944 -1.088   1.55 -0.2556 -0.274 UV 0 0.58 0 0.36 0.14 0.36 0.14 0.58 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 -0.1976 -1.182   0.88 -0.0824 -1.942   1.55 -0.0856 -1.828   1.55 -0.1944 -1.088 UV 0 0.36 0 0.16 0.14 0.16 0.14 0.36 LAYER sabutai_wings
+QUAD sb_belly_solid 0.88 -0.0824 -1.942   0.88 0.04 -2.55   1.55 0.03 -2.42   1.55 -0.0856 -1.828 UV 0 0.16 0 0 0.14 0 0.14 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.03 1.28   2.75 0 1.32   2.75 0.1736 1.0584   1.55 0.2408 0.984 UV 0.14 1 0.38 1 0.38 0.92 0.14 0.92 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.2408 0.984   2.75 0.1736 1.0584   2.75 0.2632 0.6006   1.55 0.3496 0.466 UV 0.14 0.92 0.38 0.92 0.38 0.78 0.14 0.78 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.3496 0.466   2.75 0.2632 0.6006   2.75 0.28 -0.0534   1.55 0.37 -0.274 UV 0.14 0.78 0.38 0.78 0.38 0.58 0.14 0.58 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.37 -0.274   2.75 0.28 -0.0534   2.75 0.224 -0.7728   1.55 0.302 -1.088 UV 0.14 0.58 0.38 0.58 0.38 0.36 0.14 0.36 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.302 -1.088   2.75 0.224 -0.7728   2.75 0.1232 -1.4268   1.55 0.1796 -1.828 UV 0.14 0.36 0.38 0.36 0.38 0.16 0.14 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 1.55 0.1796 -1.828   2.75 0.1232 -1.4268   2.75 0 -1.95   1.55 0.03 -2.42 UV 0.14 0.16 0.38 0.16 0.38 0 0.14 0 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 0.03 1.28   1.55 -0.123 0.984   2.75 -0.126 1.0584   2.75 0 1.32 UV 0.14 1 0.14 0.92 0.38 0.92 0.38 1 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 -0.123 0.984   1.55 -0.2352 0.466   2.75 -0.2184 0.6006   2.75 -0.126 1.0584 UV 0.14 0.92 0.14 0.78 0.38 0.78 0.38 0.92 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 -0.2352 0.466   1.55 -0.2556 -0.274   2.75 -0.2352 -0.0534   2.75 -0.2184 0.6006 UV 0.14 0.78 0.14 0.58 0.38 0.58 0.38 0.78 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 -0.2556 -0.274   1.55 -0.1944 -1.088   2.75 -0.1848 -0.7728   2.75 -0.2352 -0.0534 UV 0.14 0.58 0.14 0.36 0.38 0.36 0.38 0.58 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 -0.1944 -1.088   1.55 -0.0856 -1.828   2.75 -0.0952 -1.4268   2.75 -0.1848 -0.7728 UV 0.14 0.36 0.14 0.16 0.38 0.16 0.38 0.36 LAYER sabutai_wings
+QUAD sb_belly_solid 1.55 -0.0856 -1.828   1.55 0.03 -2.42   2.75 0 -1.95   2.75 -0.0952 -1.4268 UV 0.14 0.16 0.14 0 0.38 0 0.38 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0 1.32   3.95 -0.03 1.25   3.95 0.094 1.05   2.75 0.1736 1.0584 UV 0.38 1 0.66 1 0.66 0.92 0.38 0.92 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0.1736 1.0584   3.95 0.094 1.05   3.95 0.158 0.7   2.75 0.2632 0.6006 UV 0.38 0.92 0.66 0.92 0.66 0.78 0.38 0.78 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0.2632 0.6006   3.95 0.158 0.7   3.95 0.17 0.2   2.75 0.28 -0.0534 UV 0.38 0.78 0.66 0.78 0.66 0.58 0.38 0.58 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0.28 -0.0534   3.95 0.17 0.2   3.95 0.13 -0.35   2.75 0.224 -0.7728 UV 0.38 0.58 0.66 0.58 0.66 0.36 0.38 0.36 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0.224 -0.7728   3.95 0.13 -0.35   3.95 0.058 -0.85   2.75 0.1232 -1.4268 UV 0.38 0.36 0.66 0.36 0.66 0.16 0.38 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 2.75 0.1232 -1.4268   3.95 0.058 -0.85   3.95 -0.03 -1.25   2.75 0 -1.95 UV 0.38 0.16 0.66 0.16 0.66 0 0.38 0 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 0 1.32   2.75 -0.126 1.0584   3.95 -0.12 1.05   3.95 -0.03 1.25 UV 0.38 1 0.38 0.92 0.66 0.92 0.66 1 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 -0.126 1.0584   2.75 -0.2184 0.6006   3.95 -0.186 0.7   3.95 -0.12 1.05 UV 0.38 0.92 0.38 0.78 0.66 0.78 0.66 0.92 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 -0.2184 0.6006   2.75 -0.2352 -0.0534   3.95 -0.198 0.2   3.95 -0.186 0.7 UV 0.38 0.78 0.38 0.58 0.66 0.58 0.66 0.78 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 -0.2352 -0.0534   2.75 -0.1848 -0.7728   3.95 -0.162 -0.35   3.95 -0.198 0.2 UV 0.38 0.58 0.38 0.36 0.66 0.36 0.66 0.58 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 -0.1848 -0.7728   2.75 -0.0952 -1.4268   3.95 -0.098 -0.85   3.95 -0.162 -0.35 UV 0.38 0.36 0.38 0.16 0.66 0.16 0.66 0.36 LAYER sabutai_wings
+QUAD sb_belly_solid 2.75 -0.0952 -1.4268   2.75 0 -1.95   3.95 -0.03 -1.25   3.95 -0.098 -0.85 UV 0.38 0.16 0.38 0 0.66 0 0.66 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 -0.03 1.25   4.95 -0.05 1.1   4.95 0.043 0.968   3.95 0.094 1.05 UV 0.66 1 0.88 1 0.88 0.92 0.66 0.92 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 0.094 1.05   4.95 0.043 0.968   4.95 0.091 0.737   3.95 0.158 0.7 UV 0.66 0.92 0.88 0.92 0.88 0.78 0.66 0.78 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 0.158 0.7   4.95 0.091 0.737   4.95 0.1 0.407   3.95 0.17 0.2 UV 0.66 0.78 0.88 0.78 0.88 0.58 0.66 0.58 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 0.17 0.2   4.95 0.1 0.407   4.95 0.07 0.044   3.95 0.13 -0.35 UV 0.66 0.58 0.88 0.58 0.88 0.36 0.66 0.36 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 0.13 -0.35   4.95 0.07 0.044   4.95 0.016 -0.286   3.95 0.058 -0.85 UV 0.66 0.36 0.88 0.36 0.88 0.16 0.66 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 3.95 0.058 -0.85   4.95 0.016 -0.286   4.95 -0.05 -0.55   3.95 -0.03 -1.25 UV 0.66 0.16 0.88 0.16 0.88 0 0.66 0 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.03 1.25   3.95 -0.12 1.05   4.95 -0.1175 0.968   4.95 -0.05 1.1 UV 0.66 1 0.66 0.92 0.88 0.92 0.88 1 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.12 1.05   3.95 -0.186 0.7   4.95 -0.167 0.737   4.95 -0.1175 0.968 UV 0.66 0.92 0.66 0.78 0.88 0.78 0.88 0.92 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.186 0.7   3.95 -0.198 0.2   4.95 -0.176 0.407   4.95 -0.167 0.737 UV 0.66 0.78 0.66 0.58 0.88 0.58 0.88 0.78 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.198 0.2   3.95 -0.162 -0.35   4.95 -0.149 0.044   4.95 -0.176 0.407 UV 0.66 0.58 0.66 0.36 0.88 0.36 0.88 0.58 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.162 -0.35   3.95 -0.098 -0.85   4.95 -0.101 -0.286   4.95 -0.149 0.044 UV 0.66 0.36 0.66 0.16 0.88 0.16 0.88 0.36 LAYER sabutai_wings
+QUAD sb_belly_solid 3.95 -0.098 -0.85   3.95 -0.03 -1.25   4.95 -0.05 -0.55   4.95 -0.101 -0.286 UV 0.66 0.16 0.66 0 0.88 0 0.88 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 -0.05 1.1   5.55 -0.06 0.75   5.55 0.0082 0.67   4.95 0.043 0.968 UV 0.88 1 1 1 1 0.92 0.88 0.92 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 0.043 0.968   5.55 0.0082 0.67   5.55 0.0434 0.53   4.95 0.091 0.737 UV 0.88 0.92 1 0.92 1 0.78 0.88 0.78 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 0.091 0.737   5.55 0.0434 0.53   5.55 0.05 0.33   4.95 0.1 0.407 UV 0.88 0.78 1 0.78 1 0.58 0.88 0.58 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 0.1 0.407   5.55 0.05 0.33   5.55 0.028 0.11   4.95 0.07 0.044 UV 0.88 0.58 1 0.58 1 0.36 0.88 0.36 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 0.07 0.044   5.55 0.028 0.11   5.55 -0.0116 -0.09   4.95 0.016 -0.286 UV 0.88 0.36 1 0.36 1 0.16 0.88 0.16 LAYER sabutai_wings
+QUAD sb_wing_skin 4.95 0.016 -0.286   5.55 -0.0116 -0.09   5.55 -0.06 -0.25   4.95 -0.05 -0.55 UV 0.88 0.16 1 0.16 1 0 0.88 0 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.05 1.1   4.95 -0.1175 0.968   5.55 -0.1095 0.67   5.55 -0.06 0.75 UV 0.88 1 0.88 0.92 1 0.92 1 1 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.1175 0.968   4.95 -0.167 0.737   5.55 -0.1458 0.53   5.55 -0.1095 0.67 UV 0.88 0.92 0.88 0.78 1 0.78 1 0.92 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.167 0.737   4.95 -0.176 0.407   5.55 -0.1524 0.33   5.55 -0.1458 0.53 UV 0.88 0.78 0.88 0.58 1 0.58 1 0.78 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.176 0.407   4.95 -0.149 0.044   5.55 -0.1326 0.11   5.55 -0.1524 0.33 UV 0.88 0.58 0.88 0.36 1 0.36 1 0.58 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.149 0.044   4.95 -0.101 -0.286   5.55 -0.0974 -0.09   5.55 -0.1326 0.11 UV 0.88 0.36 0.88 0.16 1 0.16 1 0.36 LAYER sabutai_wings
+QUAD sb_belly_solid 4.95 -0.101 -0.286   4.95 -0.05 -0.55   5.55 -0.06 -0.25   5.55 -0.0974 -0.09 UV 0.88 0.16 0.88 0 1 0 1 0.16 LAYER sabutai_wings
+BOX sb_dark_steel POS 2.02 0.24 0.12 SIZE 1.16 0.16 1.48 ROT -6 0 -4 LAYER sabutai_wings
+BOX sb_intake_louver POS 2.02 0.3 0.12 SIZE 1.06 0.08 1.36 ROT -6 0 -4 LAYER sabutai_wings
+BOX sb_titanium POS 2.02 0.34 0.86 SIZE 1.18 0.08 0.14 ROT -6 0 -4 LAYER sabutai_wings
+BOX sb_dark_steel POS 1.95 0.02 1.24 SIZE 0.92 0.24 0.28 LAYER sabutai_wings
+BOX sb_intake_louver POS 3.85 0.14 -0.35 SIZE 0.88 0.08 0.72 ROT 0 -12 -5 LAYER sabutai_wings
+BOX sb_gear_bay POS 2.15 -0.06 -1.1 SIZE 1.6 0.1 0.66 LAYER sabutai_wings
+BOX sb_gunmetal POS 2.15 -0.14 -0.72 SIZE 1.62 0.06 0.08 LAYER sabutai_wings
+QUAD sb_hull_skin 5.44 -0.05 -1.65   5.4341 -0.0129 -1.65   5.5863 0.0365 -1.15   5.6 -0.05 -1.15 UV 0 0 0.05 0 0.05 0.18 0 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4341 -0.0129 -1.65   5.4171 0.0205 -1.65   5.5465 0.1146 -1.15   5.5863 0.0365 -1.15 UV 0.05 0 0.1 0 0.1 0.18 0.05 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4171 0.0205 -1.65   5.3905 0.0471 -1.65   5.4846 0.1765 -1.15   5.5465 0.1146 -1.15 UV 0.1 0 0.15 0 0.15 0.18 0.1 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.3905 0.0471 -1.65   5.3571 0.0641 -1.65   5.4065 0.2163 -1.15   5.4846 0.1765 -1.15 UV 0.15 0 0.2 0 0.2 0.18 0.15 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.3571 0.0641 -1.65   5.32 0.07 -1.65   5.32 0.23 -1.15   5.4065 0.2163 -1.15 UV 0.2 0 0.25 0 0.25 0.18 0.2 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 0.07 -1.65   5.2829 0.0641 -1.65   5.2335 0.2163 -1.15   5.32 0.23 -1.15 UV 0.25 0 0.3 0 0.3 0.18 0.25 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2829 0.0641 -1.65   5.2495 0.0471 -1.65   5.1554 0.1765 -1.15   5.2335 0.2163 -1.15 UV 0.3 0 0.35 0 0.35 0.18 0.3 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2495 0.0471 -1.65   5.2229 0.0205 -1.65   5.0935 0.1146 -1.15   5.1554 0.1765 -1.15 UV 0.35 0 0.4 0 0.4 0.18 0.35 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2229 0.0205 -1.65   5.2059 -0.0129 -1.65   5.0537 0.0365 -1.15   5.0935 0.1146 -1.15 UV 0.4 0 0.45 0 0.45 0.18 0.4 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2059 -0.0129 -1.65   5.2 -0.05 -1.65   5.04 -0.05 -1.15   5.0537 0.0365 -1.15 UV 0.45 0 0.5 0 0.5 0.18 0.45 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2 -0.05 -1.65   5.2059 -0.0871 -1.65   5.0537 -0.1365 -1.15   5.04 -0.05 -1.15 UV 0.5 0 0.55 0 0.55 0.18 0.5 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2059 -0.0871 -1.65   5.2229 -0.1205 -1.65   5.0935 -0.2146 -1.15   5.0537 -0.1365 -1.15 UV 0.55 0 0.6 0 0.6 0.18 0.55 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2229 -0.1205 -1.65   5.2495 -0.1471 -1.65   5.1554 -0.2765 -1.15   5.0935 -0.2146 -1.15 UV 0.6 0 0.65 0 0.65 0.18 0.6 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2495 -0.1471 -1.65   5.2829 -0.1641 -1.65   5.2335 -0.3163 -1.15   5.1554 -0.2765 -1.15 UV 0.65 0 0.7 0 0.7 0.18 0.65 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2829 -0.1641 -1.65   5.32 -0.17 -1.65   5.32 -0.33 -1.15   5.2335 -0.3163 -1.15 UV 0.7 0 0.75 0 0.75 0.18 0.7 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 -0.17 -1.65   5.3571 -0.1641 -1.65   5.4065 -0.3163 -1.15   5.32 -0.33 -1.15 UV 0.75 0 0.8 0 0.8 0.18 0.75 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.3571 -0.1641 -1.65   5.3905 -0.1471 -1.65   5.4846 -0.2765 -1.15   5.4065 -0.3163 -1.15 UV 0.8 0 0.85 0 0.85 0.18 0.8 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.3905 -0.1471 -1.65   5.4171 -0.1205 -1.65   5.5465 -0.2146 -1.15   5.4846 -0.2765 -1.15 UV 0.85 0 0.9 0 0.9 0.18 0.85 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4171 -0.1205 -1.65   5.4341 -0.0871 -1.65   5.5863 -0.1365 -1.15   5.5465 -0.2146 -1.15 UV 0.9 0 0.95 0 0.95 0.18 0.9 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4341 -0.0871 -1.65   5.44 -0.05 -1.65   5.6 -0.05 -1.15   5.5863 -0.1365 -1.15 UV 0.95 0 1 0 1 0.18 0.95 0.18 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6 -0.05 -1.15   5.5863 0.0365 -1.15   5.6624 0.0612 -0.25   5.68 -0.05 -0.25 UV 0 0.18 0.05 0.18 0.05 0.45 0 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5863 0.0365 -1.15   5.5465 0.1146 -1.15   5.6112 0.1616 -0.25   5.6624 0.0612 -0.25 UV 0.05 0.18 0.1 0.18 0.1 0.45 0.05 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5465 0.1146 -1.15   5.4846 0.1765 -1.15   5.5316 0.2412 -0.25   5.6112 0.1616 -0.25 UV 0.1 0.18 0.15 0.18 0.15 0.45 0.1 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4846 0.1765 -1.15   5.4065 0.2163 -1.15   5.4312 0.2924 -0.25   5.5316 0.2412 -0.25 UV 0.15 0.18 0.2 0.18 0.2 0.45 0.15 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4065 0.2163 -1.15   5.32 0.23 -1.15   5.32 0.31 -0.25   5.4312 0.2924 -0.25 UV 0.2 0.18 0.25 0.18 0.25 0.45 0.2 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 0.23 -1.15   5.2335 0.2163 -1.15   5.2088 0.2924 -0.25   5.32 0.31 -0.25 UV 0.25 0.18 0.3 0.18 0.3 0.45 0.25 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2335 0.2163 -1.15   5.1554 0.1765 -1.15   5.1084 0.2412 -0.25   5.2088 0.2924 -0.25 UV 0.3 0.18 0.35 0.18 0.35 0.45 0.3 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1554 0.1765 -1.15   5.0935 0.1146 -1.15   5.0288 0.1616 -0.25   5.1084 0.2412 -0.25 UV 0.35 0.18 0.4 0.18 0.4 0.45 0.35 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0935 0.1146 -1.15   5.0537 0.0365 -1.15   4.9776 0.0612 -0.25   5.0288 0.1616 -0.25 UV 0.4 0.18 0.45 0.18 0.45 0.45 0.4 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0537 0.0365 -1.15   5.04 -0.05 -1.15   4.96 -0.05 -0.25   4.9776 0.0612 -0.25 UV 0.45 0.18 0.5 0.18 0.5 0.45 0.45 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.04 -0.05 -1.15   5.0537 -0.1365 -1.15   4.9776 -0.1612 -0.25   4.96 -0.05 -0.25 UV 0.5 0.18 0.55 0.18 0.55 0.45 0.5 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0537 -0.1365 -1.15   5.0935 -0.2146 -1.15   5.0288 -0.2616 -0.25   4.9776 -0.1612 -0.25 UV 0.55 0.18 0.6 0.18 0.6 0.45 0.55 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0935 -0.2146 -1.15   5.1554 -0.2765 -1.15   5.1084 -0.3412 -0.25   5.0288 -0.2616 -0.25 UV 0.6 0.18 0.65 0.18 0.65 0.45 0.6 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1554 -0.2765 -1.15   5.2335 -0.3163 -1.15   5.2088 -0.3924 -0.25   5.1084 -0.3412 -0.25 UV 0.65 0.18 0.7 0.18 0.7 0.45 0.65 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2335 -0.3163 -1.15   5.32 -0.33 -1.15   5.32 -0.41 -0.25   5.2088 -0.3924 -0.25 UV 0.7 0.18 0.75 0.18 0.75 0.45 0.7 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 -0.33 -1.15   5.4065 -0.3163 -1.15   5.4312 -0.3924 -0.25   5.32 -0.41 -0.25 UV 0.75 0.18 0.8 0.18 0.8 0.45 0.75 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4065 -0.3163 -1.15   5.4846 -0.2765 -1.15   5.5316 -0.3412 -0.25   5.4312 -0.3924 -0.25 UV 0.8 0.18 0.85 0.18 0.85 0.45 0.8 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4846 -0.2765 -1.15   5.5465 -0.2146 -1.15   5.6112 -0.2616 -0.25   5.5316 -0.3412 -0.25 UV 0.85 0.18 0.9 0.18 0.9 0.45 0.85 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5465 -0.2146 -1.15   5.5863 -0.1365 -1.15   5.6624 -0.1612 -0.25   5.6112 -0.2616 -0.25 UV 0.9 0.18 0.95 0.18 0.95 0.45 0.9 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5863 -0.1365 -1.15   5.6 -0.05 -1.15   5.68 -0.05 -0.25   5.6624 -0.1612 -0.25 UV 0.95 0.18 1 0.18 1 0.45 0.95 0.45 LAYER sabutai_wings
+QUAD sb_hull_skin 5.68 -0.05 -0.25   5.6624 0.0612 -0.25   5.6529 0.0582 0.85   5.67 -0.05 0.85 UV 0 0.45 0.05 0.45 0.05 0.78 0 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6624 0.0612 -0.25   5.6112 0.1616 -0.25   5.6032 0.1557 0.85   5.6529 0.0582 0.85 UV 0.05 0.45 0.1 0.45 0.1 0.78 0.05 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6112 0.1616 -0.25   5.5316 0.2412 -0.25   5.5257 0.2332 0.85   5.6032 0.1557 0.85 UV 0.1 0.45 0.15 0.45 0.15 0.78 0.1 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5316 0.2412 -0.25   5.4312 0.2924 -0.25   5.4282 0.2829 0.85   5.5257 0.2332 0.85 UV 0.15 0.45 0.2 0.45 0.2 0.78 0.15 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4312 0.2924 -0.25   5.32 0.31 -0.25   5.32 0.3 0.85   5.4282 0.2829 0.85 UV 0.2 0.45 0.25 0.45 0.25 0.78 0.2 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 0.31 -0.25   5.2088 0.2924 -0.25   5.2118 0.2829 0.85   5.32 0.3 0.85 UV 0.25 0.45 0.3 0.45 0.3 0.78 0.25 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2088 0.2924 -0.25   5.1084 0.2412 -0.25   5.1143 0.2332 0.85   5.2118 0.2829 0.85 UV 0.3 0.45 0.35 0.45 0.35 0.78 0.3 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1084 0.2412 -0.25   5.0288 0.1616 -0.25   5.0368 0.1557 0.85   5.1143 0.2332 0.85 UV 0.35 0.45 0.4 0.45 0.4 0.78 0.35 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0288 0.1616 -0.25   4.9776 0.0612 -0.25   4.9871 0.0582 0.85   5.0368 0.1557 0.85 UV 0.4 0.45 0.45 0.45 0.45 0.78 0.4 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 4.9776 0.0612 -0.25   4.96 -0.05 -0.25   4.97 -0.05 0.85   4.9871 0.0582 0.85 UV 0.45 0.45 0.5 0.45 0.5 0.78 0.45 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 4.96 -0.05 -0.25   4.9776 -0.1612 -0.25   4.9871 -0.1582 0.85   4.97 -0.05 0.85 UV 0.5 0.45 0.55 0.45 0.55 0.78 0.5 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 4.9776 -0.1612 -0.25   5.0288 -0.2616 -0.25   5.0368 -0.2557 0.85   4.9871 -0.1582 0.85 UV 0.55 0.45 0.6 0.45 0.6 0.78 0.55 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0288 -0.2616 -0.25   5.1084 -0.3412 -0.25   5.1143 -0.3332 0.85   5.0368 -0.2557 0.85 UV 0.6 0.45 0.65 0.45 0.65 0.78 0.6 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1084 -0.3412 -0.25   5.2088 -0.3924 -0.25   5.2118 -0.3829 0.85   5.1143 -0.3332 0.85 UV 0.65 0.45 0.7 0.45 0.7 0.78 0.65 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2088 -0.3924 -0.25   5.32 -0.41 -0.25   5.32 -0.4 0.85   5.2118 -0.3829 0.85 UV 0.7 0.45 0.75 0.45 0.75 0.78 0.7 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 -0.41 -0.25   5.4312 -0.3924 -0.25   5.4282 -0.3829 0.85   5.32 -0.4 0.85 UV 0.75 0.45 0.8 0.45 0.8 0.78 0.75 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4312 -0.3924 -0.25   5.5316 -0.3412 -0.25   5.5257 -0.3332 0.85   5.4282 -0.3829 0.85 UV 0.8 0.45 0.85 0.45 0.85 0.78 0.8 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5316 -0.3412 -0.25   5.6112 -0.2616 -0.25   5.6032 -0.2557 0.85   5.5257 -0.3332 0.85 UV 0.85 0.45 0.9 0.45 0.9 0.78 0.85 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6112 -0.2616 -0.25   5.6624 -0.1612 -0.25   5.6529 -0.1582 0.85   5.6032 -0.2557 0.85 UV 0.9 0.45 0.95 0.45 0.95 0.78 0.9 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6624 -0.1612 -0.25   5.68 -0.05 -0.25   5.67 -0.05 0.85   5.6529 -0.1582 0.85 UV 0.95 0.45 1 0.45 1 0.78 0.95 0.78 LAYER sabutai_wings
+QUAD sb_hull_skin 5.67 -0.05 0.85   5.6529 0.0582 0.85   5.5673 0.0303 1.4   5.58 -0.05 1.4 UV 0 0.78 0.05 0.78 0.05 0.94 0 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6529 0.0582 0.85   5.6032 0.1557 0.85   5.5303 0.1028 1.4   5.5673 0.0303 1.4 UV 0.05 0.78 0.1 0.78 0.1 0.94 0.05 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6032 0.1557 0.85   5.5257 0.2332 0.85   5.4728 0.1603 1.4   5.5303 0.1028 1.4 UV 0.1 0.78 0.15 0.78 0.15 0.94 0.1 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5257 0.2332 0.85   5.4282 0.2829 0.85   5.4003 0.1973 1.4   5.4728 0.1603 1.4 UV 0.15 0.78 0.2 0.78 0.2 0.94 0.15 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4282 0.2829 0.85   5.32 0.3 0.85   5.32 0.21 1.4   5.4003 0.1973 1.4 UV 0.2 0.78 0.25 0.78 0.25 0.94 0.2 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 0.3 0.85   5.2118 0.2829 0.85   5.2397 0.1973 1.4   5.32 0.21 1.4 UV 0.25 0.78 0.3 0.78 0.3 0.94 0.25 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2118 0.2829 0.85   5.1143 0.2332 0.85   5.1672 0.1603 1.4   5.2397 0.1973 1.4 UV 0.3 0.78 0.35 0.78 0.35 0.94 0.3 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1143 0.2332 0.85   5.0368 0.1557 0.85   5.1097 0.1028 1.4   5.1672 0.1603 1.4 UV 0.35 0.78 0.4 0.78 0.4 0.94 0.35 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0368 0.1557 0.85   4.9871 0.0582 0.85   5.0727 0.0303 1.4   5.1097 0.1028 1.4 UV 0.4 0.78 0.45 0.78 0.45 0.94 0.4 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 4.9871 0.0582 0.85   4.97 -0.05 0.85   5.06 -0.05 1.4   5.0727 0.0303 1.4 UV 0.45 0.78 0.5 0.78 0.5 0.94 0.45 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 4.97 -0.05 0.85   4.9871 -0.1582 0.85   5.0727 -0.1303 1.4   5.06 -0.05 1.4 UV 0.5 0.78 0.55 0.78 0.55 0.94 0.5 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 4.9871 -0.1582 0.85   5.0368 -0.2557 0.85   5.1097 -0.2028 1.4   5.0727 -0.1303 1.4 UV 0.55 0.78 0.6 0.78 0.6 0.94 0.55 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.0368 -0.2557 0.85   5.1143 -0.3332 0.85   5.1672 -0.2603 1.4   5.1097 -0.2028 1.4 UV 0.6 0.78 0.65 0.78 0.65 0.94 0.6 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.1143 -0.3332 0.85   5.2118 -0.3829 0.85   5.2397 -0.2973 1.4   5.1672 -0.2603 1.4 UV 0.65 0.78 0.7 0.78 0.7 0.94 0.65 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.2118 -0.3829 0.85   5.32 -0.4 0.85   5.32 -0.31 1.4   5.2397 -0.2973 1.4 UV 0.7 0.78 0.75 0.78 0.75 0.94 0.7 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.32 -0.4 0.85   5.4282 -0.3829 0.85   5.4003 -0.2973 1.4   5.32 -0.31 1.4 UV 0.75 0.78 0.8 0.78 0.8 0.94 0.75 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.4282 -0.3829 0.85   5.5257 -0.3332 0.85   5.4728 -0.2603 1.4   5.4003 -0.2973 1.4 UV 0.8 0.78 0.85 0.78 0.85 0.94 0.8 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.5257 -0.3332 0.85   5.6032 -0.2557 0.85   5.5303 -0.2028 1.4   5.4728 -0.2603 1.4 UV 0.85 0.78 0.9 0.78 0.9 0.94 0.85 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6032 -0.2557 0.85   5.6529 -0.1582 0.85   5.5673 -0.1303 1.4   5.5303 -0.2028 1.4 UV 0.9 0.78 0.95 0.78 0.95 0.94 0.9 0.94 LAYER sabutai_wings
+QUAD sb_hull_skin 5.6529 -0.1582 0.85   5.67 -0.05 0.85   5.58 -0.05 1.4   5.5673 -0.1303 1.4 UV 0.95 0.78 1 0.78 1 0.94 0.95 0.94 LAYER sabutai_wings
+QUAD sb_gunmetal 4.56 -0.1 -0.2   4.5493 -0.0464 -0.2   4.6048 -0.0235 0.65   4.62 -0.1 0.65 UV 0 0 0.0625 0 0.0625 0.5 0 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.5493 -0.0464 -0.2   4.519 -0.001 -0.2   4.5614 0.0414 0.65   4.6048 -0.0235 0.65 UV 0.0625 0 0.125 0 0.125 0.5 0.0625 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.519 -0.001 -0.2   4.4736 0.0293 -0.2   4.4965 0.0848 0.65   4.5614 0.0414 0.65 UV 0.125 0 0.1875 0 0.1875 0.5 0.125 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.4736 0.0293 -0.2   4.42 0.04 -0.2   4.42 0.1 0.65   4.4965 0.0848 0.65 UV 0.1875 0 0.25 0 0.25 0.5 0.1875 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.42 0.04 -0.2   4.3664 0.0293 -0.2   4.3435 0.0848 0.65   4.42 0.1 0.65 UV 0.25 0 0.3125 0 0.3125 0.5 0.25 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.3664 0.0293 -0.2   4.321 -0.001 -0.2   4.2786 0.0414 0.65   4.3435 0.0848 0.65 UV 0.3125 0 0.375 0 0.375 0.5 0.3125 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.321 -0.001 -0.2   4.2907 -0.0464 -0.2   4.2352 -0.0235 0.65   4.2786 0.0414 0.65 UV 0.375 0 0.4375 0 0.4375 0.5 0.375 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2907 -0.0464 -0.2   4.28 -0.1 -0.2   4.22 -0.1 0.65   4.2352 -0.0235 0.65 UV 0.4375 0 0.5 0 0.5 0.5 0.4375 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.28 -0.1 -0.2   4.2907 -0.1536 -0.2   4.2352 -0.1765 0.65   4.22 -0.1 0.65 UV 0.5 0 0.5625 0 0.5625 0.5 0.5 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2907 -0.1536 -0.2   4.321 -0.199 -0.2   4.2786 -0.2414 0.65   4.2352 -0.1765 0.65 UV 0.5625 0 0.625 0 0.625 0.5 0.5625 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.321 -0.199 -0.2   4.3664 -0.2293 -0.2   4.3435 -0.2848 0.65   4.2786 -0.2414 0.65 UV 0.625 0 0.6875 0 0.6875 0.5 0.625 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.3664 -0.2293 -0.2   4.42 -0.24 -0.2   4.42 -0.3 0.65   4.3435 -0.2848 0.65 UV 0.6875 0 0.75 0 0.75 0.5 0.6875 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.42 -0.24 -0.2   4.4736 -0.2293 -0.2   4.4965 -0.2848 0.65   4.42 -0.3 0.65 UV 0.75 0 0.8125 0 0.8125 0.5 0.75 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.4736 -0.2293 -0.2   4.519 -0.199 -0.2   4.5614 -0.2414 0.65   4.4965 -0.2848 0.65 UV 0.8125 0 0.875 0 0.875 0.5 0.8125 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.519 -0.199 -0.2   4.5493 -0.1536 -0.2   4.6048 -0.1765 0.65   4.5614 -0.2414 0.65 UV 0.875 0 0.9375 0 0.9375 0.5 0.875 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.5493 -0.1536 -0.2   4.56 -0.1 -0.2   4.62 -0.1 0.65   4.6048 -0.1765 0.65 UV 0.9375 0 1 0 1 0.5 0.9375 0.5 LAYER sabutai_wings
+QUAD sb_gunmetal 4.62 -0.1 0.65   4.6048 -0.0235 0.65   4.5771 -0.0349 1.15   4.59 -0.1 1.15 UV 0 0.5 0.0625 0.5 0.0625 1 0 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.6048 -0.0235 0.65   4.5614 0.0414 0.65   4.5402 0.0202 1.15   4.5771 -0.0349 1.15 UV 0.0625 0.5 0.125 0.5 0.125 1 0.0625 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.5614 0.0414 0.65   4.4965 0.0848 0.65   4.4851 0.0571 1.15   4.5402 0.0202 1.15 UV 0.125 0.5 0.1875 0.5 0.1875 1 0.125 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.4965 0.0848 0.65   4.42 0.1 0.65   4.42 0.07 1.15   4.4851 0.0571 1.15 UV 0.1875 0.5 0.25 0.5 0.25 1 0.1875 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.42 0.1 0.65   4.3435 0.0848 0.65   4.3549 0.0571 1.15   4.42 0.07 1.15 UV 0.25 0.5 0.3125 0.5 0.3125 1 0.25 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.3435 0.0848 0.65   4.2786 0.0414 0.65   4.2998 0.0202 1.15   4.3549 0.0571 1.15 UV 0.3125 0.5 0.375 0.5 0.375 1 0.3125 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2786 0.0414 0.65   4.2352 -0.0235 0.65   4.2629 -0.0349 1.15   4.2998 0.0202 1.15 UV 0.375 0.5 0.4375 0.5 0.4375 1 0.375 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2352 -0.0235 0.65   4.22 -0.1 0.65   4.25 -0.1 1.15   4.2629 -0.0349 1.15 UV 0.4375 0.5 0.5 0.5 0.5 1 0.4375 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.22 -0.1 0.65   4.2352 -0.1765 0.65   4.2629 -0.1651 1.15   4.25 -0.1 1.15 UV 0.5 0.5 0.5625 0.5 0.5625 1 0.5 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2352 -0.1765 0.65   4.2786 -0.2414 0.65   4.2998 -0.2202 1.15   4.2629 -0.1651 1.15 UV 0.5625 0.5 0.625 0.5 0.625 1 0.5625 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.2786 -0.2414 0.65   4.3435 -0.2848 0.65   4.3549 -0.2571 1.15   4.2998 -0.2202 1.15 UV 0.625 0.5 0.6875 0.5 0.6875 1 0.625 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.3435 -0.2848 0.65   4.42 -0.3 0.65   4.42 -0.27 1.15   4.3549 -0.2571 1.15 UV 0.6875 0.5 0.75 0.5 0.75 1 0.6875 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.42 -0.3 0.65   4.4965 -0.2848 0.65   4.4851 -0.2571 1.15   4.42 -0.27 1.15 UV 0.75 0.5 0.8125 0.5 0.8125 1 0.75 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.4965 -0.2848 0.65   4.5614 -0.2414 0.65   4.5402 -0.2202 1.15   4.4851 -0.2571 1.15 UV 0.8125 0.5 0.875 0.5 0.875 1 0.8125 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.5614 -0.2414 0.65   4.6048 -0.1765 0.65   4.5771 -0.1651 1.15   4.5402 -0.2202 1.15 UV 0.875 0.5 0.9375 0.5 0.9375 1 0.875 1 LAYER sabutai_wings
+QUAD sb_gunmetal 4.6048 -0.1765 0.65   4.62 -0.1 0.65   4.59 -0.1 1.15   4.5771 -0.1651 1.15 UV 0.9375 0.5 1 0.5 1 1 0.9375 1 LAYER sabutai_wings
+CYL sb_titanium POS 5.32 0.28 0.35 RAD 0.24 LEN 0.14 SEG 18 LAYER sabutai_wings
+CYL sb_base_solid POS 5.32 0.35 0.35 RAD 0.16 LEN 0.08 SEG 16 LAYER sabutai_wings
+BOX sb_nav_green POS 5.7 -0.06 0.55 SIZE 0.1 0.08 0.34 LAYER sabutai_wings
+BOX sb_gunmetal POS 1.85 -0.32 -0.55 SIZE 0.08 0.18 0.82 LAYER sabutai_wings
+WEDGE sb_gunmetal POS 1.85 -0.32 -0.07 SIZE 0.08 0.18 0.16 LAYER sabutai_wings
+BOX sb_gunmetal POS 2.65 -0.32 -0.65 SIZE 0.08 0.18 0.82 LAYER sabutai_wings
+WEDGE sb_gunmetal POS 2.65 -0.32 -0.17 SIZE 0.08 0.18 0.16 LAYER sabutai_wings
+BOX sb_gunmetal POS 3.35 -0.31 -0.55 SIZE 0.08 0.18 0.82 LAYER sabutai_wings
+WEDGE sb_gunmetal POS 3.35 -0.31 -0.07 SIZE 0.08 0.18 0.16 LAYER sabutai_wings

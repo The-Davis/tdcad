@@ -1,0 +1,146 @@
+﻿# CLAN AEROSPACE WEAPON SUBMODEL: MEDIUM PULSE LASER (1:1 METERS)
+UNIT meters
+
+MAT wp_titanium_tex COLOR #F2F5FA ROUGH 0.3 METAL 0.86 TEXTURE "textures/weapon_barrel_titanium.png"
+MAT wp_erppc_coil COLOR #F5FAFF ROUGH 0.34 METAL 0.78 EMISSIVE 0.55 TEXTURE "textures/weapon_erppc_coil.png"
+MAT wp_bomb_tex COLOR #FAFAFC ROUGH 0.34 METAL 0.24 TEXTURE "textures/weapon_bomb_striped.png"
+MAT wp_missile_tex COLOR #F7F7FC ROUGH 0.36 METAL 0.38 TEXTURE "textures/weapon_missile_body.png"
+MAT wp_gunmetal COLOR #333842 ROUGH 0.4 METAL 0.84
+MAT wp_dark_steel COLOR #1C1F26 ROUGH 0.5 METAL 0.8
+MAT wp_titanium COLOR #949EAD ROUGH 0.26 METAL 0.9
+MAT wp_chrome COLOR #D6E0EB ROUGH 0.14 METAL 0.95
+MAT wp_copper COLOR #BD733D ROUGH 0.26 METAL 0.9
+MAT wp_brass COLOR #C7A33D ROUGH 0.28 METAL 0.88
+MAT wp_sapphire COLOR #14243D ROUGH 0.06 METAL 0.55
+MAT wp_ppc_glow COLOR #47C7FF ROUGH 0.1 METAL 0.1 EMISSIVE 4.2
+MAT wp_laser_glow COLOR #3DFA9E ROUGH 0.1 METAL 0.1 EMISSIVE 3.8
+MAT wp_amber_glow COLOR #FFA829 ROUGH 0.12 METAL 0.1 EMISSIVE 3.6
+MAT wp_nozzle_hot COLOR #FF6B1F ROUGH 0.16 METAL 0.1 EMISSIVE 4
+
+LAYER weapon_mpl
+
+QUAD wp_titanium_tex 0.155 0 -0.18   0.1474 0.0479 -0.18   0.1522 0.0494 0.2   0.16 0 0.2 UV 0 0.05 0.05 0.05 0.05 0.3 0 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1474 0.0479 -0.18   0.1254 0.0911 -0.18   0.1294 0.094 0.2   0.1522 0.0494 0.2 UV 0.05 0.05 0.1 0.05 0.1 0.3 0.05 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1254 0.0911 -0.18   0.0911 0.1254 -0.18   0.094 0.1294 0.2   0.1294 0.094 0.2 UV 0.1 0.05 0.15 0.05 0.15 0.3 0.1 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0911 0.1254 -0.18   0.0479 0.1474 -0.18   0.0494 0.1522 0.2   0.094 0.1294 0.2 UV 0.15 0.05 0.2 0.05 0.2 0.3 0.15 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0479 0.1474 -0.18   0 0.155 -0.18   0 0.16 0.2   0.0494 0.1522 0.2 UV 0.2 0.05 0.25 0.05 0.25 0.3 0.2 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 0.155 -0.18   -0.0479 0.1474 -0.18   -0.0494 0.1522 0.2   0 0.16 0.2 UV 0.25 0.05 0.3 0.05 0.3 0.3 0.25 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0479 0.1474 -0.18   -0.0911 0.1254 -0.18   -0.094 0.1294 0.2   -0.0494 0.1522 0.2 UV 0.3 0.05 0.35 0.05 0.35 0.3 0.3 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0911 0.1254 -0.18   -0.1254 0.0911 -0.18   -0.1294 0.094 0.2   -0.094 0.1294 0.2 UV 0.35 0.05 0.4 0.05 0.4 0.3 0.35 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1254 0.0911 -0.18   -0.1474 0.0479 -0.18   -0.1522 0.0494 0.2   -0.1294 0.094 0.2 UV 0.4 0.05 0.45 0.05 0.45 0.3 0.4 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1474 0.0479 -0.18   -0.155 0 -0.18   -0.16 0 0.2   -0.1522 0.0494 0.2 UV 0.45 0.05 0.5 0.05 0.5 0.3 0.45 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.155 0 -0.18   -0.1474 -0.0479 -0.18   -0.1522 -0.0494 0.2   -0.16 0 0.2 UV 0.5 0.05 0.55 0.05 0.55 0.3 0.5 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1474 -0.0479 -0.18   -0.1254 -0.0911 -0.18   -0.1294 -0.094 0.2   -0.1522 -0.0494 0.2 UV 0.55 0.05 0.6 0.05 0.6 0.3 0.55 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1254 -0.0911 -0.18   -0.0911 -0.1254 -0.18   -0.094 -0.1294 0.2   -0.1294 -0.094 0.2 UV 0.6 0.05 0.65 0.05 0.65 0.3 0.6 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0911 -0.1254 -0.18   -0.0479 -0.1474 -0.18   -0.0494 -0.1522 0.2   -0.094 -0.1294 0.2 UV 0.65 0.05 0.7 0.05 0.7 0.3 0.65 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0479 -0.1474 -0.18   0 -0.155 -0.18   0 -0.16 0.2   -0.0494 -0.1522 0.2 UV 0.7 0.05 0.75 0.05 0.75 0.3 0.7 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 -0.155 -0.18   0.0479 -0.1474 -0.18   0.0494 -0.1522 0.2   0 -0.16 0.2 UV 0.75 0.05 0.8 0.05 0.8 0.3 0.75 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0479 -0.1474 -0.18   0.0911 -0.1254 -0.18   0.094 -0.1294 0.2   0.0494 -0.1522 0.2 UV 0.8 0.05 0.85 0.05 0.85 0.3 0.8 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0911 -0.1254 -0.18   0.1254 -0.0911 -0.18   0.1294 -0.094 0.2   0.094 -0.1294 0.2 UV 0.85 0.05 0.9 0.05 0.9 0.3 0.85 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1254 -0.0911 -0.18   0.1474 -0.0479 -0.18   0.1522 -0.0494 0.2   0.1294 -0.094 0.2 UV 0.9 0.05 0.95 0.05 0.95 0.3 0.9 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1474 -0.0479 -0.18   0.155 0 -0.18   0.16 0 0.2   0.1522 -0.0494 0.2 UV 0.95 0.05 1 0.05 1 0.3 0.95 0.3 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.16 0 0.2   0.1522 0.0494 0.2   0.1217 0.0396 0.42   0.128 0 0.42 UV 0 0.3 0.05 0.3 0.05 0.5 0 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1522 0.0494 0.2   0.1294 0.094 0.2   0.1036 0.0752 0.42   0.1217 0.0396 0.42 UV 0.05 0.3 0.1 0.3 0.1 0.5 0.05 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1294 0.094 0.2   0.094 0.1294 0.2   0.0752 0.1036 0.42   0.1036 0.0752 0.42 UV 0.1 0.3 0.15 0.3 0.15 0.5 0.1 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.094 0.1294 0.2   0.0494 0.1522 0.2   0.0396 0.1217 0.42   0.0752 0.1036 0.42 UV 0.15 0.3 0.2 0.3 0.2 0.5 0.15 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0494 0.1522 0.2   0 0.16 0.2   0 0.128 0.42   0.0396 0.1217 0.42 UV 0.2 0.3 0.25 0.3 0.25 0.5 0.2 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 0.16 0.2   -0.0494 0.1522 0.2   -0.0396 0.1217 0.42   0 0.128 0.42 UV 0.25 0.3 0.3 0.3 0.3 0.5 0.25 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0494 0.1522 0.2   -0.094 0.1294 0.2   -0.0752 0.1036 0.42   -0.0396 0.1217 0.42 UV 0.3 0.3 0.35 0.3 0.35 0.5 0.3 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.094 0.1294 0.2   -0.1294 0.094 0.2   -0.1036 0.0752 0.42   -0.0752 0.1036 0.42 UV 0.35 0.3 0.4 0.3 0.4 0.5 0.35 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1294 0.094 0.2   -0.1522 0.0494 0.2   -0.1217 0.0396 0.42   -0.1036 0.0752 0.42 UV 0.4 0.3 0.45 0.3 0.45 0.5 0.4 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1522 0.0494 0.2   -0.16 0 0.2   -0.128 0 0.42   -0.1217 0.0396 0.42 UV 0.45 0.3 0.5 0.3 0.5 0.5 0.45 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.16 0 0.2   -0.1522 -0.0494 0.2   -0.1217 -0.0396 0.42   -0.128 0 0.42 UV 0.5 0.3 0.55 0.3 0.55 0.5 0.5 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1522 -0.0494 0.2   -0.1294 -0.094 0.2   -0.1036 -0.0752 0.42   -0.1217 -0.0396 0.42 UV 0.55 0.3 0.6 0.3 0.6 0.5 0.55 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1294 -0.094 0.2   -0.094 -0.1294 0.2   -0.0752 -0.1036 0.42   -0.1036 -0.0752 0.42 UV 0.6 0.3 0.65 0.3 0.65 0.5 0.6 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.094 -0.1294 0.2   -0.0494 -0.1522 0.2   -0.0396 -0.1217 0.42   -0.0752 -0.1036 0.42 UV 0.65 0.3 0.7 0.3 0.7 0.5 0.65 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0494 -0.1522 0.2   0 -0.16 0.2   0 -0.128 0.42   -0.0396 -0.1217 0.42 UV 0.7 0.3 0.75 0.3 0.75 0.5 0.7 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 -0.16 0.2   0.0494 -0.1522 0.2   0.0396 -0.1217 0.42   0 -0.128 0.42 UV 0.75 0.3 0.8 0.3 0.8 0.5 0.75 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0494 -0.1522 0.2   0.094 -0.1294 0.2   0.0752 -0.1036 0.42   0.0396 -0.1217 0.42 UV 0.8 0.3 0.85 0.3 0.85 0.5 0.8 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.094 -0.1294 0.2   0.1294 -0.094 0.2   0.1036 -0.0752 0.42   0.0752 -0.1036 0.42 UV 0.85 0.3 0.9 0.3 0.9 0.5 0.85 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1294 -0.094 0.2   0.1522 -0.0494 0.2   0.1217 -0.0396 0.42   0.1036 -0.0752 0.42 UV 0.9 0.3 0.95 0.3 0.95 0.5 0.9 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1522 -0.0494 0.2   0.16 0 0.2   0.128 0 0.42   0.1217 -0.0396 0.42 UV 0.95 0.3 1 0.3 1 0.5 0.95 0.5 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.128 0 0.42   0.1217 0.0396 0.42   0.1122 0.0365 0.96   0.118 0 0.96 UV 0 0.5 0.05 0.5 0.05 0.8 0 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1217 0.0396 0.42   0.1036 0.0752 0.42   0.0955 0.0694 0.96   0.1122 0.0365 0.96 UV 0.05 0.5 0.1 0.5 0.1 0.8 0.05 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1036 0.0752 0.42   0.0752 0.1036 0.42   0.0694 0.0955 0.96   0.0955 0.0694 0.96 UV 0.1 0.5 0.15 0.5 0.15 0.8 0.1 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0752 0.1036 0.42   0.0396 0.1217 0.42   0.0365 0.1122 0.96   0.0694 0.0955 0.96 UV 0.15 0.5 0.2 0.5 0.2 0.8 0.15 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0396 0.1217 0.42   0 0.128 0.42   0 0.118 0.96   0.0365 0.1122 0.96 UV 0.2 0.5 0.25 0.5 0.25 0.8 0.2 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 0.128 0.42   -0.0396 0.1217 0.42   -0.0365 0.1122 0.96   0 0.118 0.96 UV 0.25 0.5 0.3 0.5 0.3 0.8 0.25 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0396 0.1217 0.42   -0.0752 0.1036 0.42   -0.0694 0.0955 0.96   -0.0365 0.1122 0.96 UV 0.3 0.5 0.35 0.5 0.35 0.8 0.3 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0752 0.1036 0.42   -0.1036 0.0752 0.42   -0.0955 0.0694 0.96   -0.0694 0.0955 0.96 UV 0.35 0.5 0.4 0.5 0.4 0.8 0.35 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1036 0.0752 0.42   -0.1217 0.0396 0.42   -0.1122 0.0365 0.96   -0.0955 0.0694 0.96 UV 0.4 0.5 0.45 0.5 0.45 0.8 0.4 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1217 0.0396 0.42   -0.128 0 0.42   -0.118 0 0.96   -0.1122 0.0365 0.96 UV 0.45 0.5 0.5 0.5 0.5 0.8 0.45 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.128 0 0.42   -0.1217 -0.0396 0.42   -0.1122 -0.0365 0.96   -0.118 0 0.96 UV 0.5 0.5 0.55 0.5 0.55 0.8 0.5 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1217 -0.0396 0.42   -0.1036 -0.0752 0.42   -0.0955 -0.0694 0.96   -0.1122 -0.0365 0.96 UV 0.55 0.5 0.6 0.5 0.6 0.8 0.55 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1036 -0.0752 0.42   -0.0752 -0.1036 0.42   -0.0694 -0.0955 0.96   -0.0955 -0.0694 0.96 UV 0.6 0.5 0.65 0.5 0.65 0.8 0.6 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0752 -0.1036 0.42   -0.0396 -0.1217 0.42   -0.0365 -0.1122 0.96   -0.0694 -0.0955 0.96 UV 0.65 0.5 0.7 0.5 0.7 0.8 0.65 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0396 -0.1217 0.42   0 -0.128 0.42   0 -0.118 0.96   -0.0365 -0.1122 0.96 UV 0.7 0.5 0.75 0.5 0.75 0.8 0.7 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 -0.128 0.42   0.0396 -0.1217 0.42   0.0365 -0.1122 0.96   0 -0.118 0.96 UV 0.75 0.5 0.8 0.5 0.8 0.8 0.75 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0396 -0.1217 0.42   0.0752 -0.1036 0.42   0.0694 -0.0955 0.96   0.0365 -0.1122 0.96 UV 0.8 0.5 0.85 0.5 0.85 0.8 0.8 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0752 -0.1036 0.42   0.1036 -0.0752 0.42   0.0955 -0.0694 0.96   0.0694 -0.0955 0.96 UV 0.85 0.5 0.9 0.5 0.9 0.8 0.85 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1036 -0.0752 0.42   0.1217 -0.0396 0.42   0.1122 -0.0365 0.96   0.0955 -0.0694 0.96 UV 0.9 0.5 0.95 0.5 0.95 0.8 0.9 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1217 -0.0396 0.42   0.128 0 0.42   0.118 0 0.96   0.1122 -0.0365 0.96 UV 0.95 0.5 1 0.5 1 0.8 0.95 0.8 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.118 0 0.96   0.1122 0.0365 0.96   0.0932 0.0303 1.24   0.098 0 1.24 UV 0 0.8 0.05 0.8 0.05 0.96 0 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1122 0.0365 0.96   0.0955 0.0694 0.96   0.0793 0.0576 1.24   0.0932 0.0303 1.24 UV 0.05 0.8 0.1 0.8 0.1 0.96 0.05 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0955 0.0694 0.96   0.0694 0.0955 0.96   0.0576 0.0793 1.24   0.0793 0.0576 1.24 UV 0.1 0.8 0.15 0.8 0.15 0.96 0.1 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0694 0.0955 0.96   0.0365 0.1122 0.96   0.0303 0.0932 1.24   0.0576 0.0793 1.24 UV 0.15 0.8 0.2 0.8 0.2 0.96 0.15 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0365 0.1122 0.96   0 0.118 0.96   0 0.098 1.24   0.0303 0.0932 1.24 UV 0.2 0.8 0.25 0.8 0.25 0.96 0.2 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 0.118 0.96   -0.0365 0.1122 0.96   -0.0303 0.0932 1.24   0 0.098 1.24 UV 0.25 0.8 0.3 0.8 0.3 0.96 0.25 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0365 0.1122 0.96   -0.0694 0.0955 0.96   -0.0576 0.0793 1.24   -0.0303 0.0932 1.24 UV 0.3 0.8 0.35 0.8 0.35 0.96 0.3 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0694 0.0955 0.96   -0.0955 0.0694 0.96   -0.0793 0.0576 1.24   -0.0576 0.0793 1.24 UV 0.35 0.8 0.4 0.8 0.4 0.96 0.35 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0955 0.0694 0.96   -0.1122 0.0365 0.96   -0.0932 0.0303 1.24   -0.0793 0.0576 1.24 UV 0.4 0.8 0.45 0.8 0.45 0.96 0.4 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1122 0.0365 0.96   -0.118 0 0.96   -0.098 0 1.24   -0.0932 0.0303 1.24 UV 0.45 0.8 0.5 0.8 0.5 0.96 0.45 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.118 0 0.96   -0.1122 -0.0365 0.96   -0.0932 -0.0303 1.24   -0.098 0 1.24 UV 0.5 0.8 0.55 0.8 0.55 0.96 0.5 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.1122 -0.0365 0.96   -0.0955 -0.0694 0.96   -0.0793 -0.0576 1.24   -0.0932 -0.0303 1.24 UV 0.55 0.8 0.6 0.8 0.6 0.96 0.55 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0955 -0.0694 0.96   -0.0694 -0.0955 0.96   -0.0576 -0.0793 1.24   -0.0793 -0.0576 1.24 UV 0.6 0.8 0.65 0.8 0.65 0.96 0.6 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0694 -0.0955 0.96   -0.0365 -0.1122 0.96   -0.0303 -0.0932 1.24   -0.0576 -0.0793 1.24 UV 0.65 0.8 0.7 0.8 0.7 0.96 0.65 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex -0.0365 -0.1122 0.96   0 -0.118 0.96   0 -0.098 1.24   -0.0303 -0.0932 1.24 UV 0.7 0.8 0.75 0.8 0.75 0.96 0.7 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0 -0.118 0.96   0.0365 -0.1122 0.96   0.0303 -0.0932 1.24   0 -0.098 1.24 UV 0.75 0.8 0.8 0.8 0.8 0.96 0.75 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0365 -0.1122 0.96   0.0694 -0.0955 0.96   0.0576 -0.0793 1.24   0.0303 -0.0932 1.24 UV 0.8 0.8 0.85 0.8 0.85 0.96 0.8 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0694 -0.0955 0.96   0.0955 -0.0694 0.96   0.0793 -0.0576 1.24   0.0576 -0.0793 1.24 UV 0.85 0.8 0.9 0.8 0.9 0.96 0.85 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.0955 -0.0694 0.96   0.1122 -0.0365 0.96   0.0932 -0.0303 1.24   0.0793 -0.0576 1.24 UV 0.9 0.8 0.95 0.8 0.95 0.96 0.9 0.96 LAYER weapon_mpl
+QUAD wp_titanium_tex 0.1122 -0.0365 0.96   0.118 0 0.96   0.098 0 1.24   0.0932 -0.0303 1.24 UV 0.95 0.8 1 0.8 1 0.96 0.95 0.96 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.1474 0.0479 -0.18   0.155 0 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.1254 0.0911 -0.18   0.1474 0.0479 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.0911 0.1254 -0.18   0.1254 0.0911 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.0479 0.1474 -0.18   0.0911 0.1254 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0 0.155 -0.18   0.0479 0.1474 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.0479 0.1474 -0.18   0 0.155 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.0911 0.1254 -0.18   -0.0479 0.1474 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.1254 0.0911 -0.18   -0.0911 0.1254 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.1474 0.0479 -0.18   -0.1254 0.0911 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.155 0 -0.18   -0.1474 0.0479 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.1474 -0.0479 -0.18   -0.155 0 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.1254 -0.0911 -0.18   -0.1474 -0.0479 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.0911 -0.1254 -0.18   -0.1254 -0.0911 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   -0.0479 -0.1474 -0.18   -0.0911 -0.1254 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0 -0.155 -0.18   -0.0479 -0.1474 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.0479 -0.1474 -0.18   0 -0.155 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.0911 -0.1254 -0.18   0.0479 -0.1474 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.1254 -0.0911 -0.18   0.0911 -0.1254 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.1474 -0.0479 -0.18   0.1254 -0.0911 -0.18 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 -0.18   0.155 0 -0.18   0.1474 -0.0479 -0.18 LAYER weapon_mpl
+BOX wp_gunmetal POS 0 0.12 0.72 SIZE 0.14 0.05 0.68 LAYER weapon_mpl
+CYL wp_titanium POS 0 0 0.54 RAD 0.13 LEN 0.025 SEG 18 ROT 90 0 0 LAYER weapon_mpl
+CYL wp_titanium POS 0 0 0.7 RAD 0.13 LEN 0.025 SEG 18 ROT 90 0 0 LAYER weapon_mpl
+CYL wp_titanium POS 0 0 0.86 RAD 0.13 LEN 0.025 SEG 18 ROT 90 0 0 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.096 0 1.24   0.0887 0.0367 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0887 0.0367 1.24   0.0679 0.0679 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0679 0.0679 1.24   0.0367 0.0887 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0367 0.0887 1.24   0 0.096 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0 0.096 1.24   -0.0367 0.0887 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0367 0.0887 1.24   -0.0679 0.0679 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0679 0.0679 1.24   -0.0887 0.0367 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0887 0.0367 1.24   -0.096 0 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.096 0 1.24   -0.0887 -0.0367 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0887 -0.0367 1.24   -0.0679 -0.0679 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0679 -0.0679 1.24   -0.0367 -0.0887 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   -0.0367 -0.0887 1.24   0 -0.096 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0 -0.096 1.24   0.0367 -0.0887 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0367 -0.0887 1.24   0.0679 -0.0679 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0679 -0.0679 1.24   0.0887 -0.0367 1.24 LAYER weapon_mpl
+TRI wp_dark_steel 0 0 1.24   0.0887 -0.0367 1.24   0.096 0 1.24 LAYER weapon_mpl
+CYL wp_sapphire POS -0.042 0 1.25 RAD 0.032 LEN 0.03 SEG 12 ROT 90 0 0 LAYER weapon_mpl
+CYL wp_laser_glow POS -0.042 0 1.268 RAD 0.02 LEN 0.014 SEG 12 ROT 90 0 0 LAYER weapon_mpl
+CYL wp_sapphire POS 0.042 0 1.25 RAD 0.032 LEN 0.03 SEG 12 ROT 90 0 0 LAYER weapon_mpl
+CYL wp_laser_glow POS 0.042 0 1.268 RAD 0.02 LEN 0.014 SEG 12 ROT 90 0 0 LAYER weapon_mpl
+PT weapon_muzzle 0 0 1.3 LAYER weapon_mpl
