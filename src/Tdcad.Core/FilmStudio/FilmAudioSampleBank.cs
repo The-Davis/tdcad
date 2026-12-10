@@ -70,7 +70,15 @@ public static class FilmAudioSampleBank
         "EXPLOSIONSML1", "EXPLOSIONSML2", "EXPLOSIONSML3", "EXPLOSIONSML4",
         "EXPLOSIONSML5", "EXPLOSIONSML6", "EXPLOSIONSML7", "EXPLOSIONSML8",
         "EXPLOSIONSPARKS1",
-        "EXPLOSIONSTARSHIP1", "EXPLOSIONSTARSHIP2"
+        "EXPLOSIONSTARSHIP1", "EXPLOSIONSTARSHIP2",
+        "explosion_cinema_deep",
+        "explosion_heavy_blast_01",
+        "explosion_heavy_blast_02",
+        "explosion_heavy_blast_03",
+        "reactor_core_detonation_01",
+        "reactor_core_detonation_02",
+        "reactor_core_detonation_03",
+        "reactor_rolling_explosion"
     ];
 
     public static readonly string[] AllAircraftEngineSamples =
@@ -101,7 +109,32 @@ public static class FilmAudioSampleBank
         "hull_metal_crunch_01",
         "hull_metal_crunch_02",
         "hull_metal_crunch_03",
-        "hull_metal_crunch_04"
+        "hull_metal_crunch_04",
+        "bulkhead_door_open",
+        "bulkhead_door_close",
+        "ejection_seat_launch",
+        "boarding_hatch_enter",
+        "hangar_crane_hoist_01",
+        "hangar_crane_hoist_02",
+        "shuttle_wing_flaps_fold",
+        "armored_panel_actuate",
+        "cockpit_pod_open",
+        "sfoil_wing_actuate",
+        "shipyard_metal_bang",
+        "shipyard_compactor_loop",
+        "shipyard_dispenser_whine",
+        "shipyard_door_lock",
+        "hangar_blast_doors_heavy_01",
+        "hangar_blast_doors_heavy_02",
+        "shipyard_metal_groan_01",
+        "shipyard_metal_groan_02",
+        "shipyard_metal_ring",
+        "scrap_metal_clatter_01",
+        "scrap_metal_clatter_02",
+        "scrap_metal_clatter_03",
+        "scrap_metal_clatter_04",
+        "pneumatic_arm_swish",
+        "shipyard_tractor_hum_loop"
     ];
 
     /// <summary>Locates the workspace <c>Models/Audio/Freesound</c> directory from <paramref name="startDirectory"/>.</summary>
@@ -131,6 +164,30 @@ public static class FilmAudioSampleBank
     /// <summary>Locates the workspace <c>Models/Audio/Mechanical</c> directory from <paramref name="startDirectory"/>.</summary>
     public static string? ResolveMechanicalAudioDirectory(string? startDirectory = null) =>
         ResolveAudioSubdirectory("Mechanical", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Weapons/Spacecraft</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveSpacecraftWeaponsDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory(Path.Combine("Weapons", "Spacecraft"), startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Propulsion</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolvePropulsionAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Propulsion", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Impacts</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveImpactsAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Impacts", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/CockpitUI</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveCockpitUiAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("CockpitUI", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/Ambience</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveAmbienceAudioDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("Ambience", startDirectory);
+
+    /// <summary>Locates the workspace <c>Models/Audio/VoicesAndDroids</c> directory from <paramref name="startDirectory"/>.</summary>
+    public static string? ResolveVoicesAndDroidsDirectory(string? startDirectory = null) =>
+        ResolveAudioSubdirectory("VoicesAndDroids", startDirectory);
 
     /// <summary>Maps an <see cref="EngineSoundProfile"/> to its ambient continuous WAV stem in <c>Aircraft Engines/</c>.</summary>
     public static string GetAmbientEngineSampleName(EngineSoundProfile profile, bool isAtmosphericJet = false) => profile switch

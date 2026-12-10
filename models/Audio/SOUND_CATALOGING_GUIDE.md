@@ -41,29 +41,36 @@ What to check in Stage 1 output:
 
 ---
 
-## Stage 2 — Format Standardization (Transcoding Non-PCM16 WAVs)
+## Stage 2 — Format Standardization (Transcoding Non-PCM16 WAVs, 8-Bit PCM & Ogg)
 
-`FilmAudioSampleBank.ReadPcm16Wav` decodes any uncompressed sample rate directly (5.5 kHz, 22,050 Hz, 32,000 Hz, 44,100 Hz, 48,000 Hz, etc.) and resamples dynamically at mix time in `TryMixSlice` / `SampleLoopedEngine`. You do **not** need to resample uncompressed `fmt = 1, bps = 16` clips.
+`FilmAudioSampleBank.ReadPcm16Wav` decodes any uncompressed sample rate directly (5.5 kHz, 11,025 Hz, 22,050 Hz, 32,000 Hz, 44,100 Hz, 48,000 Hz, etc.) and resamples dynamically at mix time in `TryMixSlice` / `SampleLoopedEngine`. You do **not** need to resample uncompressed `fmt = 1, bps = 16` clips.
 
-When a file has a non-PCM codec (for example `fmt = 85` MP3-in-WAV, like the original `mechwalk.wav` and `rolintank.wav`):
-1. Transcode via Windows Media Foundation (`mfplat.dll` + `mfreadwrite.dll`, requesting `MFAudioFormat_PCM` 16-bit integer output and writing a clean 44-byte `RIFF`/`WAVE`/`fmt `/`data` header).
-2. Re-run the Stage 1 inspection script on the transcoded `.wav` to confirm `fmt = 1`, `bps = 16`, `ch = 1|2`, expected duration, and non-zero RMS/peak.
-3. Delete the unstandardized source file only after the transcoded PCM16 file passes verification.
+Standardize any non-PCM16 drops before moving them:
+1. **Compressed WAV wrappers** (e.g., `fmt = 85` MP3-in-WAV, like the original `mechwalk.wav` and `rolintank.wav`): transcode via Windows Media Foundation (`mfplat.dll` + `mfreadwrite.dll`, requesting `MFAudioFormat_PCM` 16-bit integer output and writing a clean 44-byte `RIFF`/`WAVE`/`fmt `/`data` header).
+2. **Unsigned 8-bit PCM WAVs** (`fmt = 1, bps = 8`): decode frames via Python `wave`, promote losslessly to signed 16-bit PCM (`int16 = (b - 128) << 8`), and write a clean `bps = 16` WAV at native sample rate.
+3. **Ogg Vorbis (`.ogg`) / non-WAV assets**: decode via `pygame.mixer` (`SDL_AUDIODRIVER=dummy`) to standard 22,050 Hz 16-bit PCM `.wav`.
+4. **Verify & clean up**: Re-run Stage 1 on every standardized `.wav` to confirm `fmt = 1`, `bps = 16`, `ch = 1|2`, expected duration, and non-zero RMS/peak; delete the unstandardized source only after verification passes.
 
 ---
 
 ## Stage 3 — Folder Taxonomy & Naming Conventions
 
-Never leave loose `.wav` files directly under `Models/Audio/`. Place every clip into its canonical category directory and rename it to lowercase `snake_case`:
+Never leave loose `.wav` or `.ogg` files directly under `Models/Audio/`. Place every clip into its canonical category directory and rename it to lowercase `snake_case`:
 
 | Directory | Contents | Examples |
 |---|---|---|
 | `Models/Audio/Aircraft Engines/` | Ongoing ambient engine drives & close camera flyby sweeps (retains original `ENGINEINT*` / `FLYBY*` naming convention) | `ENGINEINTXW.WAV`, `FLYBYXW3D.WAV` |
-| `Models/Audio/Explosions/` | Primary, secondary, spark, starship, and demolition explosion stems (`AllExplosionSamples`) | `EXPLOSIONBIG1.WAV`, `EXPLOSIONBREAK1.WAV`, `EXPLOSIONSML1..8.WAV` |
+| `Models/Audio/Explosions/` | Primary, secondary, spark, starship, reactor detonation & demolition explosion stems (`AllExplosionSamples`) | `EXPLOSIONBIG1.WAV`, `explosion_cinema_deep.wav`, `reactor_core_detonation_01.wav` |
 | `Models/Audio/Weapons/Clan/` | Clan energy, ballistic, Gauss, missile, flamer, AMS, and reload stems (`clan_*`) | `clan_gauss_charge_start.wav`, `clan_beam_laser_loop.wav` |
 | `Models/Audio/Weapons/InnerSphere/` | Inner Sphere autocannon, RAC/GAU, Gauss, PPC, laser, missile, and turret slew stems (`is_*`) | `is_rotary_minigun_start.wav`, `is_ac20_fire.wav`, `is_turret_slew_servo.wav` |
-| `Models/Audio/Mechanical/` | Landing gear actuators, blast/bay doors, turret startup motors, and structural metal crunch (`*`) | `landing_gear_retract.wav`, `heavy_locking_arm_door.wav`, `hull_metal_crunch_01.wav` |
-| `Models/Audio/Vehicles/` | Ground mech stomp & tracked vehicle motor/tread loop stems | `mech_stomp_heavy.wav`, `tank_motor_treads_loop.wav` |
+| `Models/Audio/Weapons/Spacecraft/` | Spacecraft ion/laser cannons, proton torpedoes, rockets, missiles, ECM/chaff, flares, ordnance reload, and tractor beams | `proton_torpedo_fire.wav`, `ecm_jammer_loop.wav`, `tractor_beam_fire.wav` |
+| `Models/Audio/Propulsion/` | Starship & shuttle takeoff, blastoff, engine wash, drive acceleration/deceleration, and capital drive loops | `starship_engine_wash_loop.wav`, `shuttle_takeoff.wav`, `reactor_drive_accel.wav` |
+| `Models/Audio/Impacts/` | Hull, shield, cockpit-instrument, ion, laser, turbolaser, collision, metal crash, and tree impact hits | `hull_impact_01.wav`, `shield_impact_01.wav`, `metal_crash_01.wav` |
+| `Models/Audio/Mechanical/` | Landing gear actuators, bulkhead/hangar/blast doors, S-foils, cranes, turret startup motors, and metal crunch/scrap | `landing_gear_retract.wav`, `cockpit_pod_open.wav`, `hull_metal_crunch_01.wav` |
+| `Models/Audio/Vehicles/` | Ground mech stomp, tracked tank, wheeled 6x6 engine, naval engine, and helicopter rotor/turbine stems | `mech_stomp_heavy.wav`, `tank_motor_treads_loop.wav`, `wheeled_vehicle_engine_loop.wav` |
+| `Models/Audio/CockpitUI/` | Cockpit alarms, missile/proximity alerts, target track/lock pings, relay switches, power notches, and UI chimes | `target_track_ping.wav`, `switch_relay_click.wav`, `alarm_danger_loop.wav` |
+| `Models/Audio/Ambience/` | Outdoor wind/wetland, ocean waves, rain, fire/steam, interior hum, and hangar bay ambient loops | `outdoor_ambient_loop.wav`, `rain_ambience_loop.wav`, `hangar_ambience_00.wav` |
+| `Models/Audio/VoicesAndDroids/` | Cockpit warning/status voice callouts, astromech/hangar droid vocalizations, and pilot distress yells | `cockpit_warn_pull_up.wav`, `astromech_chirp_01.wav`, `hangar_droid_01.wav` |
 | `Models/Audio/Freesound/` | Attributed CC0 Freesound SFX with numeric ID suffix + `CREDITS.md` | `mech_walk_557594.wav`, `ac20_boom_853281.wav` |
 
 Standard role suffixes for renamed files:

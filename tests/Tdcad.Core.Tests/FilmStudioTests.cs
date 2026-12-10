@@ -1030,7 +1030,7 @@ public sealed class FilmStudioTests
 
         Assert.Equal(99, clanWavs.Length);
         Assert.Equal(76, isWavs.Length);
-        Assert.Equal(2, vehWavs.Length);
+        Assert.Equal(17, vehWavs.Length);
 
         foreach (string path in clanWavs.Concat(isWavs).Concat(vehWavs))
         {
@@ -1130,7 +1130,8 @@ public sealed class FilmStudioTests
 
         string audioRoot = Path.GetDirectoryName(mechDir)!;
         Assert.Empty(Directory.GetFiles(audioRoot, "*.wav", SearchOption.TopDirectoryOnly));
-        Assert.Equal(8, Directory.GetFiles(mechDir, "*.wav", SearchOption.TopDirectoryOnly).Length);
+        Assert.Empty(Directory.GetFiles(audioRoot, "*.ogg", SearchOption.TopDirectoryOnly));
+        Assert.Equal(33, Directory.GetFiles(mechDir, "*.wav", SearchOption.TopDirectoryOnly).Length);
 
         foreach (string stem in FilmAudioSampleBank.AllMechanicalAudioSamples)
         {
@@ -1164,12 +1165,12 @@ public sealed class FilmStudioTests
         string? expDir = FilmAudioSampleBank.ResolveExplosionsDirectory(AppContext.BaseDirectory);
         if (expDir is null) return;
 
-        Assert.Equal(16, FilmAudioSampleBank.AllExplosionSamples.Length);
+        Assert.Equal(24, FilmAudioSampleBank.AllExplosionSamples.Length);
         foreach (string stem in FilmAudioSampleBank.AllExplosionSamples)
         {
             var sample = FilmAudioSampleBank.TryGetSample(stem, expDir);
             Assert.NotNull(sample);
-            Assert.Equal(22050, sample!.SampleRate);
+            Assert.True(sample!.SampleRate is 22050 or 44100, $"Unexpected explosion sample rate {sample.SampleRate} for {stem}");
             Assert.True(sample.DurationSeconds > 1.0, $"Unexpected short explosion {stem} ({sample.DurationSeconds:F2}s)");
         }
 
@@ -1200,6 +1201,96 @@ public sealed class FilmStudioTests
         string guideText = File.ReadAllText(guidePath);
         foreach (string term in new[] { "Stage 1", "Stage 7", "ReadPcm16Wav", "SOUND_LIBRARY.md", "WEAPON_SOUND_CATALOG.md" })
             Assert.Contains(term, guideText);
+    }
+
+    [Fact]
+    public void FilmAudioSynthesizer_ReplacesAllEligibleSynthesizedEventsWithRealLibraryWavs()
+    {
+        if (FilmAudioSampleBank.ResolveInnerSphereWeaponsDirectory(AppContext.BaseDirectory) is null)
+            return;
+
+        FilmAudioEventKind[] newlyReplaced =
+        [
+            FilmAudioEventKind.PowerDownSpool,
+            FilmAudioEventKind.PowerFlickerBuzz,
+            FilmAudioEventKind.HullBreachDecompression,
+            FilmAudioEventKind.ReactorOverloadAlarm,
+            FilmAudioEventKind.ReactorBreachDetonation,
+            FilmAudioEventKind.JetAfterburnerIgnite,
+            FilmAudioEventKind.HeadlightRelayClick,
+            FilmAudioEventKind.RadarTrackPing,
+            FilmAudioEventKind.PiranhaAerialHit,
+            FilmAudioEventKind.MissileFinDeploySnap
+        ];
+
+        foreach (var kind in newlyReplaced)
+        {
+            double dur = kind == FilmAudioEventKind.ReactorBreachDetonation ? 3.5 : 0.85;
+            var ev = new FilmAudioEvent(0.3, kind, 1.0f, 0.1f, 1.0f, dur);
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(4.2, [], [ev], seed: 919);
+            int peak = pcm.Max(s => System.Math.Abs((int)s));
+            Assert.True(peak > 3_000, $"Expected non-silent real WAV replacement output for {kind}, got peak={peak}");
+        }
+
+        var mechTelemetry = new List<FilmAudioTelemetry>
+        {
+            new(0.0, 0.75f, 0.3f, 2.5f, 0.92f, 0f, 0f, 0, IsBattleMech: true),
+            new(2.0, 0.80f, 0.3f, 2.5f, 0.92f, 0f, 0f, 0, IsBattleMech: true)
+        };
+        short[] mechPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, mechTelemetry, [], seed: 101);
+        Assert.True(mechPcm.Max(s => System.Math.Abs((int)s)) > 1_000, "Expected ENGINEINTFALC mech bed > 1000");
+
+        var missileBedTelemetry = new List<FilmAudioTelemetry>
+        {
+            new(0.0, 0f, 0f, 0f, 0f, 0f, 0f, 6),
+            new(2.0, 0f, 0f, 0f, 0f, 0f, 0f, 6)
+        };
+        short[] mslPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, missileBedTelemetry, [], seed: 202);
+        Assert.True(mslPcm.Max(s => System.Math.Abs((int)s)) > 1_000, "Expected is_rocket_flight_trail_loop active missile bed > 1000");
+    }
+
+    [Fact]
+    public void FilmAudioSampleBank_AllNewlyCataloguedLibraryCategoriesLoadCleanly()
+    {
+        var categoryChecks = new (string? Dir, int ExpectedCount)[]
+        {
+            (FilmAudioSampleBank.ResolvePropulsionAudioDirectory(AppContext.BaseDirectory), 8),
+            (FilmAudioSampleBank.ResolveImpactsAudioDirectory(AppContext.BaseDirectory), 24),
+            (FilmAudioSampleBank.ResolveSpacecraftWeaponsDirectory(AppContext.BaseDirectory), 34),
+            (FilmAudioSampleBank.ResolveCockpitUiAudioDirectory(AppContext.BaseDirectory), 47),
+            (FilmAudioSampleBank.ResolveAmbienceAudioDirectory(AppContext.BaseDirectory), 17),
+            (FilmAudioSampleBank.ResolveVoicesAndDroidsDirectory(AppContext.BaseDirectory), 25),
+        };
+        if (categoryChecks.Any(c => c.Dir is null)) return;
+
+        foreach (var (dir, expectedCount) in categoryChecks)
+        {
+            string[] wavs = Directory.GetFiles(dir!, "*.wav", SearchOption.TopDirectoryOnly);
+            Assert.Equal(expectedCount, wavs.Length);
+            foreach (string path in wavs)
+            {
+                string stem = Path.GetFileNameWithoutExtension(path);
+                var sample = FilmAudioSampleBank.TryGetSample(stem, dir);
+                Assert.NotNull(sample);
+                Assert.True(sample!.DurationSeconds > 0.01, $"Empty duration for {path}");
+                float peak = System.Math.Max(sample.Left.Max(System.Math.Abs), sample.Right.Max(System.Math.Abs));
+                Assert.True(peak > 0.005f, $"Silent/empty audio in {path} (peak={peak})");
+            }
+        }
+
+        var groundTelemetry = new List<FilmAudioTelemetry>
+        {
+            new(0.0, 0.70f, 0.4f, 0f, 0.90f, 0f, 0f, 0, IsArmoredGroundVehicle: true, VehicleRpm01: 0.75f, VehicleSpeed01: 0.65f),
+            new(2.0, 0.75f, 0.4f, 0f, 0.90f, 0f, 0f, 0, IsArmoredGroundVehicle: true, VehicleRpm01: 0.80f, VehicleSpeed01: 0.70f),
+        };
+        short[] groundPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.0, groundTelemetry, [], seed: 303);
+        int groundPeak = groundPcm.Max(s => System.Math.Abs((int)s));
+        Assert.True(groundPeak > 3_000, $"Expected wheeled_vehicle_engine_loop continuous bed > 3000, got peak={groundPeak}");
+
+        var revEv = new FilmAudioEvent(0.2, FilmAudioEventKind.DieselEngineRevSurge, 1.0f, 0f, 1.0f, 1.5);
+        short[] revPcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(2.2, [], [revEv], seed: 304);
+        int revPeak = revPcm.Max(s => System.Math.Abs((int)s));
+        Assert.True(revPeak > 3_000, $"Expected wheeled_vehicle_engine_start rev surge > 3000, got peak={revPeak}");
     }
 
     private static string? FindAtlasModelDir()
