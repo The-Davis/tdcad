@@ -743,6 +743,98 @@ public sealed class FilmStudioTests
         Assert.False(FilmAudioSampleBank.TryMixSlice(l, r, 44100, "does_not_exist_123", 0, 0, 1, 1f, 0f, audioDirectory: dir));
     }
 
+    [Fact]
+    public void FilmAudioSampleBank_ChainsAllElevenExplosionWavsAcrossDuration()
+    {
+        string? expDir = FilmAudioSampleBank.ResolveExplosionsDirectory(AppContext.BaseDirectory);
+        Assert.NotNull(expDir);
+
+        string[] expectedWavs =
+        [
+            .. FilmAudioSampleBank.SmallExplosionSamples,
+            .. FilmAudioSampleBank.SparkExplosionSamples,
+            .. FilmAudioSampleBank.HeavyExplosionSamples
+        ];
+        Assert.Equal(11, expectedWavs.Length);
+
+        foreach (string name in expectedWavs)
+        {
+            var sample = FilmAudioSampleBank.TryGetSample(name, expDir);
+            Assert.NotNull(sample);
+            Assert.True(sample!.DurationSeconds > 0.8, $"Unexpectedly short WAV sample: {name}");
+        }
+
+        var rng = new Random(2026);
+        foreach (ExplosionChainStyle style in Enum.GetValues<ExplosionChainStyle>())
+        {
+            var l = new float[44100 * 6];
+            var r = new float[44100 * 6];
+            bool ok = FilmAudioSampleBank.TryMixChainedExplosions(
+                l, r, 44100, style,
+                startSeconds: 0.4,
+                durationSeconds: 4.5,
+                gain: 0.95f,
+                pan: 0.15f,
+                pitchScale: 1.0f,
+                rng: rng,
+                explosionsDirectory: expDir);
+            Assert.True(ok, $"Expected {style} to mix explosion WAV files from {expDir}");
+            Assert.True(l.Skip(44100).Take(44100 * 3).Max(System.Math.Abs) > 0.05f, $"Expected sustained chained audio for {style}");
+            Assert.True(r.Skip(44100).Take(44100 * 3).Max(System.Math.Abs) > 0.05f, $"Expected stereo spread for {style}");
+        }
+    }
+
+    [Fact]
+    public void FighterDestructionDirector_RigsSabutaiSparrowhawkAndPiranhaForBreakApartWithChainedAudio()
+    {
+        string? avengerDir = FindAvengerModelDir();
+        if (avengerDir is null) return;
+
+        var cases = new (string ScenarioId, FighterDestructionCraft Craft, string[] ExpectedSplitAssets)[]
+        {
+            ("sabutai_explosion",     FighterDestructionCraft.Sabutai,     [SabutaiFighterRig.AssetFuselageFwd, SabutaiFighterRig.AssetFuselageAft]),
+            ("sparrowhawk_explosion", FighterDestructionCraft.Sparrowhawk, [SparrowhawkFighterRig.AssetBoomLeft, SparrowhawkFighterRig.AssetBoomRight, SparrowhawkFighterRig.AssetCoreFwd, SparrowhawkFighterRig.AssetCoreAft]),
+            ("piranha_explosion",     FighterDestructionCraft.Piranha,     [PiranhaFighterRig.AssetBodyFwd, PiranhaFighterRig.AssetBodyAft])
+        };
+
+        foreach (var (scenarioId, craft, splitAssets) in cases)
+        {
+            Assert.Contains(FilmStudioRegistry.Scenarios, s => s.Id == scenarioId);
+
+            string modelDir = FilmStudioRegistry.ResolveModelDirectoryForScenario(scenarioId, AppContext.BaseDirectory);
+            var cfg = new FilmProjectConfig { ScenarioId = scenarioId, DurationSeconds = 12.0, Fps = 10, Seed = 404, ModelBaseDirectory = modelDir };
+            var dir = Assert.IsType<FighterDestructionDirector>(FilmStudioRegistry.CreateDirector(cfg));
+
+            Assert.Equal(120, dir.Frames.Count);
+            foreach (string assetId in splitAssets)
+            {
+                Assert.True(dir.Assets.Assets.ContainsKey(assetId), $"{craft} missing split fuselage asset {assetId}");
+                Assert.True(dir.Assets.Assets[assetId].Triangles.Count > 50, $"{craft} split asset {assetId} empty");
+            }
+            Assert.True(dir.Assets.Assets.ContainsKey(FighterBreakupRig.AssetDebrisSlab));
+            Assert.True(dir.Assets.Assets.ContainsKey(FighterBreakupRig.AssetDebrisGirder));
+
+            // Frame 0: intact fuselage; Frame 100: snapped fuselage halves + 3D debris chunks + shockwaves/smoke/fire
+            var fStart = dir.Frames[0];
+            var fMid   = dir.Frames[40];
+            var fEnd   = dir.Frames[100];
+            Assert.DoesNotContain(fStart.Meshes, m => m.AssetId == FighterBreakupRig.AssetDebrisSlab);
+            Assert.Contains(fEnd.Meshes, m => m.AssetId == splitAssets[0]);
+            Assert.Contains(fEnd.Meshes, m => m.AssetId == splitAssets[1]);
+            Assert.True(fEnd.Meshes.Count(m => m.AssetId == FighterBreakupRig.AssetDebrisSlab || m.AssetId == FighterBreakupRig.AssetDebrisGirder) >= 30);
+            Assert.True(fMid.Particles.Count > 0 || dir.Frames[25].Particles.Count > 0);
+            Assert.Contains(dir.Frames, fr => fr.ShockRings.Count > 0);
+
+            // Audio events use the explosion WAV library chains and synthesize loud non-silent stereo audio
+            Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.FighterExplosionSmallChain);
+            Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.FighterExplosionSparksChain);
+            Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.FighterExplosionCataclysmChain);
+
+            short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(12.0, dir.AudioTelemetry, dir.AudioEvents, cfg.Seed);
+            Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 12_000, $"{scenarioId} WAV audio too quiet");
+        }
+    }
+
     private static string? FindAtlasModelDir()
     {
         var cur = new DirectoryInfo(AppContext.BaseDirectory);

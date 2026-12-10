@@ -39,6 +39,10 @@ public sealed class SparrowhawkRigPose
 public sealed class SparrowhawkFighterRig
 {
     public const string AssetFuselage        = "sparrowhawk_fuselage";
+    public const string AssetBoomLeft        = "sparrowhawk_boom_L";
+    public const string AssetBoomRight       = "sparrowhawk_boom_R";
+    public const string AssetCoreFwd         = "sparrowhawk_core_fwd";
+    public const string AssetCoreAft         = "sparrowhawk_core_aft";
     public const string AssetCanopy          = "sparrowhawk_canopy";
     public const string AssetWingLeft        = "sparrowhawk_wing_L";
     public const string AssetWingRight       = "sparrowhawk_wing_R";
@@ -47,6 +51,18 @@ public sealed class SparrowhawkFighterRig
     public const string AssetHeavyNoseLaser  = "weapon_is_nose_laser";
     public const string AssetWingMediumLaser = "weapon_is_wing_laser";
     public const string AssetPiranhaHound    = "piranha_hound_missile";
+
+    public const string PartBoomLeft         = "fuselage_boom_L";
+    public const string PartBoomRight        = "fuselage_boom_R";
+    public const string PartCoreFwd          = "fuselage_core_fwd";
+    public const string PartCoreAft          = "fuselage_core_aft";
+    public const string PartCanopy           = "canopy";
+    public const string PartWingLeft         = "wing_L";
+    public const string PartWingRight        = "wing_R";
+    public const string PartNoseLaserLeft    = "nose_laser_L";
+    public const string PartNoseLaserRight   = "nose_laser_R";
+    public const string PartWingLaserLeft    = "wing_laser_L";
+    public const string PartWingLaserRight   = "wing_laser_R";
 
     public const double SledGroundClearanceY = 2.02;
 
@@ -79,22 +95,35 @@ public sealed class SparrowhawkFighterRig
 
     private void LoadAssets(string sparrowhawkDir, string weaponsDir, string piranhaDir)
     {
-        if (Assets.Assets.ContainsKey(AssetFuselage))
-            return;
+        if (!Assets.Assets.ContainsKey(AssetFuselage))
+        {
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.FuselageSubmodelFileName, AssetFuselage);
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.CanopySubmodelFileName, AssetCanopy);
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.WingLeftSubmodelFileName, AssetWingLeft);
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.WingRightSubmodelFileName, AssetWingRight);
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.SledGearSubmodelFileName, AssetSledGear);
+            LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.BayDoorSubmodelFileName, AssetBayDoor);
 
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.FuselageSubmodelFileName, AssetFuselage);
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.CanopySubmodelFileName, AssetCanopy);
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.WingLeftSubmodelFileName, AssetWingLeft);
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.WingRightSubmodelFileName, AssetWingRight);
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.SledGearSubmodelFileName, AssetSledGear);
-        LoadSceneAsset(sparrowhawkDir, SparrowhawkBuilder.BayDoorSubmodelFileName, AssetBayDoor);
+            LoadSceneAsset(weaponsDir, InnerSphereWeaponBuilder.HeavyNoseLaserFileName, AssetHeavyNoseLaser);
+            LoadSceneAsset(weaponsDir, InnerSphereWeaponBuilder.WingMediumLaserFileName, AssetWingMediumLaser);
 
-        LoadSceneAsset(weaponsDir, InnerSphereWeaponBuilder.HeavyNoseLaserFileName, AssetHeavyNoseLaser);
-        LoadSceneAsset(weaponsDir, InnerSphereWeaponBuilder.WingMediumLaserFileName, AssetWingMediumLaser);
+            string houndFull = Path.Combine(piranhaDir, SparrowhawkBuilder.PiranhaHoundFileName);
+            if (File.Exists(houndFull))
+                LoadSceneAsset(piranhaDir, SparrowhawkBuilder.PiranhaHoundFileName, AssetPiranhaHound);
+        }
 
-        string houndFull = Path.Combine(piranhaDir, SparrowhawkBuilder.PiranhaHoundFileName);
-        if (File.Exists(houndFull))
-            LoadSceneAsset(piranhaDir, SparrowhawkBuilder.PiranhaHoundFileName, AssetPiranhaHound);
+        if (!Assets.Assets.ContainsKey(AssetBoomLeft))
+        {
+            // Slice monolithic fuselage cleanly into Port Boom (+X), Starboard Boom (-X), Forward Pod, and Aft Tail Core
+            FighterBreakupRig.SplitBuiltSceneAlongPlane(Assets.Assets[AssetFuselage], 'X', 0.76, out var boomL, out var centerAndRight);
+            FighterBreakupRig.SplitBuiltSceneAlongPlane(centerAndRight, 'X', -0.76, out var centerPod, out var boomR);
+            FighterBreakupRig.SplitBuiltSceneAlongPlane(centerPod, 'Z', -0.45, out var coreFwd, out var coreAft);
+            Assets.Assets[AssetBoomLeft]  = boomL;
+            Assets.Assets[AssetBoomRight] = boomR;
+            Assets.Assets[AssetCoreFwd]   = coreFwd;
+            Assets.Assets[AssetCoreAft]   = coreAft;
+        }
+        FighterBreakupRig.BuildFighterDebrisAssets(Assets);
     }
 
     private void LoadSceneAsset(string dir, string fileName, string assetId)
@@ -170,5 +199,106 @@ public sealed class SparrowhawkFighterRig
                 continue;
             outCalls.Add(new MeshDrawCall(AssetPiranhaHound, shipM * Mat4.Translation(SparrowhawkBuilder.HoundMissileMounts[i])));
         }
+    }
+
+    public static Mat4 ComputePartWorldMatrix(SparrowhawkRigPose pose, string partKey)
+    {
+        Mat4 shipM = BuildWorldMatrix(pose);
+        double canopyDeg = -46.0 * System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
+        return partKey switch
+        {
+            PartCanopy         => shipM * Mat4.FromTRS(SparrowhawkBuilder.CanopyHingePos, new Vec3(canopyDeg, 0, 0), Vec3.One),
+            PartNoseLaserLeft  => shipM * Mat4.Translation(SparrowhawkBuilder.NoseLaserLeftPos),
+            PartNoseLaserRight => shipM * Mat4.Translation(SparrowhawkBuilder.NoseLaserRightPos),
+            PartWingLaserLeft  => shipM * Mat4.Translation(SparrowhawkBuilder.WingLaserLeftPos),
+            PartWingLaserRight => shipM * Mat4.Translation(SparrowhawkBuilder.WingLaserRightPos),
+            _ when partKey.StartsWith("hound_", StringComparison.OrdinalIgnoreCase)
+                && int.TryParse(partKey.AsSpan(6), out int hIdx)
+                && (uint)hIdx < (uint)SparrowhawkBuilder.HoundMissileMounts.Length =>
+                    shipM * Mat4.Translation(SparrowhawkBuilder.HoundMissileMounts[hIdx]),
+            _ => shipM
+        };
+    }
+
+    /// <summary>
+    /// Emits draw calls with full mid-air structural break-apart support: twin booms, forward pod,
+    /// aft central tail core, canopy, wings, nose/wing lasers, and under-wing Hound missiles break away cleanly.
+    /// </summary>
+    public static void EmitBreakupDrawCalls(SparrowhawkRigPose pose, FighterBreakupState breakup, List<MeshDrawCall> outCalls, bool hasHoundAsset = true)
+    {
+        Mat4 shipM = BuildWorldMatrix(pose);
+        float pwr = System.Math.Clamp(breakup.PowerLevel01, 0f, 1f);
+        float albedo = 1.0f - breakup.HullCharred01 * 0.45f - (1.0f - pwr) * 0.18f;
+        float ovl = System.Math.Clamp(breakup.CoreOverload01, 0f, 1f);
+
+        float thrusterGlow = pose.ExhaustMode switch
+        {
+            EngineExhaustMode.AtmosphereAfterburner => pwr * (0.72f + 2.45f * pose.Afterburner01),
+            EngineExhaustMode.SpaceParticles        => pwr * (0.90f + 1.90f * pose.Throttle01),
+            _                                       => pwr * (0.25f + 0.55f * pose.Throttle01)
+        };
+        var bodyOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["sp_thruster_glow"] = new(thrusterGlow + ovl * 2.5f, pose.Afterburner01 * 1.4f * pwr, 0.30f, 0.85f, 1.00f, 0.35f)
+        };
+        float globalEm = pwr + ovl * 2.4f;
+
+        if (!breakup.HullSplit)
+        {
+            outCalls.Add(new MeshDrawCall(AssetFuselage, shipM, bodyOverrides, globalEm, albedo));
+        }
+        else
+        {
+            if (!breakup.IsDetached(PartBoomLeft))
+                outCalls.Add(new MeshDrawCall(AssetBoomLeft, shipM, bodyOverrides, globalEm, albedo));
+            if (!breakup.IsDetached(PartBoomRight))
+                outCalls.Add(new MeshDrawCall(AssetBoomRight, shipM, bodyOverrides, globalEm, albedo));
+            if (!breakup.IsDetached(PartCoreFwd))
+                outCalls.Add(new MeshDrawCall(AssetCoreFwd, shipM, bodyOverrides, globalEm, albedo));
+            if (!breakup.IsDetached(PartCoreAft))
+                outCalls.Add(new MeshDrawCall(AssetCoreAft, shipM, bodyOverrides, globalEm, albedo));
+        }
+
+        if (!breakup.IsDetached(PartWingLeft))
+            outCalls.Add(new MeshDrawCall(AssetWingLeft, shipM, null, globalEm, albedo));
+        if (!breakup.IsDetached(PartWingRight))
+            outCalls.Add(new MeshDrawCall(AssetWingRight, shipM, null, globalEm, albedo));
+        if (!breakup.IsDetached(PartCanopy))
+            outCalls.Add(new MeshDrawCall(AssetCanopy, ComputePartWorldMatrix(pose, PartCanopy), null, pwr, albedo));
+
+        // Ventral bay doors follow boom attachment state
+        double hx = SparrowhawkBuilder.BayDoorHalfOffsetX;
+        double hy = SparrowhawkBuilder.BayDoorMountY;
+        if (!breakup.IsDetached(PartBoomLeft))
+        {
+            outCalls.Add(new MeshDrawCall(AssetBayDoor, shipM * Mat4.FromTRS(new Vec3( SparrowhawkBuilder.BoomCenterX - hx, hy, 0), Vec3.Zero, Vec3.One), null, pwr, albedo));
+            outCalls.Add(new MeshDrawCall(AssetBayDoor, shipM * Mat4.FromTRS(new Vec3( SparrowhawkBuilder.BoomCenterX + hx, hy, 0), new Vec3(0, 180, 0), Vec3.One), null, pwr, albedo));
+        }
+        if (!breakup.IsDetached(PartBoomRight))
+        {
+            outCalls.Add(new MeshDrawCall(AssetBayDoor, shipM * Mat4.FromTRS(new Vec3(-SparrowhawkBuilder.BoomCenterX - hx, hy, 0), Vec3.Zero, Vec3.One), null, pwr, albedo));
+            outCalls.Add(new MeshDrawCall(AssetBayDoor, shipM * Mat4.FromTRS(new Vec3(-SparrowhawkBuilder.BoomCenterX + hx, hy, 0), new Vec3(0, 180, 0), Vec3.One), null, pwr, albedo));
+        }
+
+        if (!breakup.IsDetached(PartNoseLaserLeft))
+            outCalls.Add(new MeshDrawCall(AssetHeavyNoseLaser, ComputePartWorldMatrix(pose, PartNoseLaserLeft), null, pwr, albedo));
+        if (!breakup.IsDetached(PartNoseLaserRight))
+            outCalls.Add(new MeshDrawCall(AssetHeavyNoseLaser, ComputePartWorldMatrix(pose, PartNoseLaserRight), null, pwr, albedo));
+        if (!breakup.IsDetached(PartWingLaserLeft))
+            outCalls.Add(new MeshDrawCall(AssetWingMediumLaser, ComputePartWorldMatrix(pose, PartWingLaserLeft), null, pwr, albedo));
+        if (!breakup.IsDetached(PartWingLaserRight))
+            outCalls.Add(new MeshDrawCall(AssetWingMediumLaser, ComputePartWorldMatrix(pose, PartWingLaserRight), null, pwr, albedo));
+
+        for (int i = 0; i < SparrowhawkBuilder.HoundMissileMounts.Length; i++)
+        {
+            if (i < pose.HoundMounted.Length && !pose.HoundMounted[i])
+                continue;
+            string key = $"hound_{i}";
+            if (breakup.IsDetached(key) || !hasHoundAsset)
+                continue;
+            outCalls.Add(new MeshDrawCall(AssetPiranhaHound, ComputePartWorldMatrix(pose, key), null, pwr, albedo));
+        }
+
+        breakup.EmitDetachedAndDebrisDrawCalls(outCalls);
     }
 }

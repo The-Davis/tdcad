@@ -52,6 +52,16 @@ public sealed class PiranhaRigPose
 /// </summary>
 public sealed class PiranhaFighterRig
 {
+    public const string AssetBodyFwd = "piranha_body_fwd";
+    public const string AssetBodyAft = "piranha_body_aft";
+
+    public const string PartBodyFwd  = "body_fwd";
+    public const string PartBodyAft  = "body_aft";
+    public const string PartCanopy   = "canopy";
+    public const string PartWingLeft = "wing_L";
+    public const string PartWingRight= "wing_R";
+    public const string PartPilot    = "pilot";
+
     public const double GearGroundClearanceY = 2.253; // Fuselage origin Y above runway tarmac (Y = 0) when gear is extended!
 
     private static readonly Vec3 LeftWingRoot  = new( 1.1852, 0.8387, -6.7500); // Body-local (X_world 1.5602 - 0.375)
@@ -86,50 +96,59 @@ public sealed class PiranhaFighterRig
 
     private void LoadRigAssets(string dir)
     {
-        if (Assets.Assets.ContainsKey("piranha_body_shell"))
+        if (!Assets.Assets.ContainsKey("piranha_body_shell"))
+        {
+            // 1. Modernized Fuselage split into shell + canopy + nose bay doors
+            string bodyPath = Path.Combine(dir, PiranhaBodyBuilder.BodyFlightFileName);
+            var bodyDoc = TdcadParser.Parse(File.ReadAllText(bodyPath), bodyPath);
+            ExtractInlineSubmodelAsset(bodyDoc, "piranha_canopy", "piranha_canopy");
+            ExtractInlineSubmodelAsset(bodyDoc, "nose_gear_door_L", "piranha_nose_door_L");
+            ExtractInlineSubmodelAsset(bodyDoc, "nose_gear_door_R", "piranha_nose_door_R");
+            Assets.Assets["piranha_body_shell"] = BuildFilteredRootScene(bodyDoc, r =>
+                !r.Target.Equals("#piranha_canopy", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Equals("#nose_gear_door_L", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Equals("#nose_gear_door_R", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Contains("NoseGear", StringComparison.OrdinalIgnoreCase));
+
+            // 2. Modernized Left & Right Wings split into wing shell + forward/aft bay doors
+            string wingLPath = Path.Combine(dir, PiranhaWingBuilder.LeftWingRetractedFileName);
+            var wingLDoc = TdcadParser.Parse(File.ReadAllText(wingLPath), wingLPath);
+            ExtractInlineSubmodelAsset(wingLDoc, "wing_gear_door_fwd", "piranha_wing_door_fwd_L");
+            ExtractInlineSubmodelAsset(wingLDoc, "wing_gear_door_aft", "piranha_wing_door_aft_L");
+            Assets.Assets["piranha_wing_L"] = BuildFilteredRootScene(wingLDoc, r =>
+                !r.Target.StartsWith("#wing_gear_door_", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Contains("WingGear", StringComparison.OrdinalIgnoreCase));
+
+            string wingRPath = Path.Combine(dir, PiranhaWingBuilder.RightWingRetractedFileName);
+            var wingRDoc = TdcadParser.Parse(File.ReadAllText(wingRPath), wingRPath);
+            ExtractInlineSubmodelAsset(wingRDoc, "wing_gear_door_fwd", "piranha_wing_door_fwd_R");
+            ExtractInlineSubmodelAsset(wingRDoc, "wing_gear_door_aft", "piranha_wing_door_aft_R");
+            Assets.Assets["piranha_wing_R"] = BuildFilteredRootScene(wingRDoc, r =>
+                !r.Target.StartsWith("#wing_gear_door_", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Contains("WingGear", StringComparison.OrdinalIgnoreCase));
+
+            ExtractDoorHinges(dir);
+
+            // 3. Standalone Landing Gear, Pilot & Launchable Hound Missile
+            LoadSimpleAsset(dir, PiranhaBodyBuilder.NoseGearExtendedFileName, "piranha_nose_gear");
+            LoadSimpleAsset(dir, PiranhaWingBuilder.GearExtendedFileName, "piranha_wing_gear");
+            LoadSimpleAsset(dir, PiranhaHoundBuilder.HoundSubmodelFileName, "piranha_hound");
+            string pilotPath = Path.Combine(dir, "Piranha_Pilot.tdcad");
+            if (File.Exists(pilotPath))
+                LoadSimpleAsset(dir, "Piranha_Pilot.tdcad", "piranha_pilot");
+        }
+        else
         {
             ExtractDoorHinges(dir);
-            return;
         }
 
-        // 1. Modernized Fuselage split into shell + canopy + nose bay doors
-        string bodyPath = Path.Combine(dir, PiranhaBodyBuilder.BodyFlightFileName);
-        var bodyDoc = TdcadParser.Parse(File.ReadAllText(bodyPath), bodyPath);
-        ExtractInlineSubmodelAsset(bodyDoc, "piranha_canopy", "piranha_canopy");
-        ExtractInlineSubmodelAsset(bodyDoc, "nose_gear_door_L", "piranha_nose_door_L");
-        ExtractInlineSubmodelAsset(bodyDoc, "nose_gear_door_R", "piranha_nose_door_R");
-        Assets.Assets["piranha_body_shell"] = BuildFilteredRootScene(bodyDoc, r =>
-            !r.Target.Equals("#piranha_canopy", StringComparison.OrdinalIgnoreCase) &&
-            !r.Target.Equals("#nose_gear_door_L", StringComparison.OrdinalIgnoreCase) &&
-            !r.Target.Equals("#nose_gear_door_R", StringComparison.OrdinalIgnoreCase) &&
-            !r.Target.Contains("NoseGear", StringComparison.OrdinalIgnoreCase));
-
-        // 2. Modernized Left & Right Wings split into wing shell + forward/aft bay doors
-        string wingLPath = Path.Combine(dir, PiranhaWingBuilder.LeftWingRetractedFileName);
-        var wingLDoc = TdcadParser.Parse(File.ReadAllText(wingLPath), wingLPath);
-        ExtractInlineSubmodelAsset(wingLDoc, "wing_gear_door_fwd", "piranha_wing_door_fwd_L");
-        ExtractInlineSubmodelAsset(wingLDoc, "wing_gear_door_aft", "piranha_wing_door_aft_L");
-        Assets.Assets["piranha_wing_L"] = BuildFilteredRootScene(wingLDoc, r =>
-            !r.Target.StartsWith("#wing_gear_door_", StringComparison.OrdinalIgnoreCase) &&
-            !r.Target.Contains("WingGear", StringComparison.OrdinalIgnoreCase));
-
-        string wingRPath = Path.Combine(dir, PiranhaWingBuilder.RightWingRetractedFileName);
-        var wingRDoc = TdcadParser.Parse(File.ReadAllText(wingRPath), wingRPath);
-        ExtractInlineSubmodelAsset(wingRDoc, "wing_gear_door_fwd", "piranha_wing_door_fwd_R");
-        ExtractInlineSubmodelAsset(wingRDoc, "wing_gear_door_aft", "piranha_wing_door_aft_R");
-        Assets.Assets["piranha_wing_R"] = BuildFilteredRootScene(wingRDoc, r =>
-            !r.Target.StartsWith("#wing_gear_door_", StringComparison.OrdinalIgnoreCase) &&
-            !r.Target.Contains("WingGear", StringComparison.OrdinalIgnoreCase));
-
-        ExtractDoorHinges(dir);
-
-        // 3. Standalone Landing Gear, Pilot & Launchable Hound Missile
-        LoadSimpleAsset(dir, PiranhaBodyBuilder.NoseGearExtendedFileName, "piranha_nose_gear");
-        LoadSimpleAsset(dir, PiranhaWingBuilder.GearExtendedFileName, "piranha_wing_gear");
-        LoadSimpleAsset(dir, PiranhaHoundBuilder.HoundSubmodelFileName, "piranha_hound");
-        string pilotPath = Path.Combine(dir, "Piranha_Pilot.tdcad");
-        if (File.Exists(pilotPath))
-            LoadSimpleAsset(dir, "Piranha_Pilot.tdcad", "piranha_pilot");
+        if (!Assets.Assets.ContainsKey(AssetBodyFwd))
+        {
+            FighterBreakupRig.SplitBuiltSceneAlongPlane(Assets.Assets["piranha_body_shell"], 'Z', -5.40, out var bodyFwd, out var bodyAft);
+            Assets.Assets[AssetBodyFwd] = bodyFwd;
+            Assets.Assets[AssetBodyAft] = bodyAft;
+        }
+        FighterBreakupRig.BuildFighterDebrisAssets(Assets);
     }
 
     private void ExtractDoorHinges(string dir)
@@ -341,6 +360,112 @@ public sealed class PiranhaFighterRig
             }
             Vec3 midFlash = bodyWorld.TransformPoint(new Vec3(0, 0.85, -1.55));
             frame.DynamicLights.Add(new VfxPointLight(midFlash, 1.0f, 0.74f, 0.30f, 14.0f, 22.0f));
+        }
+    }
+
+    public static Mat4 ComputePartWorldMatrix(PiranhaRigPose pose, string partKey)
+    {
+        Mat4 bodyWorld = BuildFighterWorldMatrix(pose);
+        double canopyDeg = -42.0 * System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
+        double wingDegL = 2.0 + (-30.0 - 2.0) * System.Math.Clamp(pose.WingAttackFold01, 0.0, 1.0);
+        return partKey switch
+        {
+            PartPilot     => bodyWorld * Mat4.Translation(PilotLocal),
+            PartCanopy    => bodyWorld * Mat4.Translation(PiranhaBodyBuilder.CanopyHingeLocal) * Mat4.RotationX(canopyDeg),
+            PartWingLeft  => bodyWorld * Mat4.Translation(LeftWingRoot) * Mat4.RotationZ(wingDegL),
+            PartWingRight => bodyWorld * Mat4.Translation(RightWingRoot) * Mat4.RotationZ(-wingDegL),
+            _ when partKey.StartsWith("hound_", StringComparison.OrdinalIgnoreCase)
+                && int.TryParse(partKey.AsSpan(6), out int hIdx)
+                && (uint)hIdx < 4u => ComputeHoundStationWorldMatrix(pose, hIdx),
+            _ => bodyWorld
+        };
+    }
+
+    /// <summary>
+    /// Emits articulated Piranha draw calls + break-apart structural separation (fwd/aft body halves,
+    /// canopy, folded wings, Hound missiles, bay doors, and tumbling debris chunks).
+    /// </summary>
+    public void EmitBreakupIntoFrame(
+        FilmFrameState frame, PiranhaRigPose pose, FighterBreakupState breakup, double timeSec, Random rng)
+    {
+        Mat4 bodyWorld = BuildFighterWorldMatrix(pose);
+        float pwr = System.Math.Clamp(breakup.PowerLevel01, 0f, 1f);
+        float albedo = 1.0f - breakup.HullCharred01 * 0.45f - (1.0f - pwr) * 0.18f;
+        float ovl = System.Math.Clamp(breakup.CoreOverload01, 0f, 1f);
+
+        float burnerGlow = pose.ExhaustMode switch
+        {
+            EngineExhaustMode.AtmosphereAfterburner => pwr * (0.55f + 2.45f * pose.Afterburner01),
+            EngineExhaustMode.SpaceParticles        => pwr * (0.85f + 1.80f * pose.Throttle01),
+            _                                       => pwr * (0.14f + 0.35f * pose.Throttle01)
+        };
+        var bodyOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["pb_afterburner"] = new(burnerGlow + ovl * 2.5f, pose.Afterburner01 * 1.4f * pwr, 1.0f, 0.68f, 0.25f, pose.Afterburner01 * 0.45f)
+        };
+        float globalEm = pwr + ovl * 2.4f;
+
+        if (!breakup.HullSplit)
+        {
+            frame.Meshes.Add(new MeshDrawCall("piranha_body_shell", bodyWorld, bodyOverrides, globalEm, albedo));
+        }
+        else
+        {
+            if (!breakup.IsDetached(PartBodyFwd))
+                frame.Meshes.Add(new MeshDrawCall(AssetBodyFwd, bodyWorld, bodyOverrides, globalEm, albedo));
+            if (!breakup.IsDetached(PartBodyAft))
+                frame.Meshes.Add(new MeshDrawCall(AssetBodyAft, bodyWorld, bodyOverrides, globalEm, albedo));
+        }
+
+        if (Assets.Assets.ContainsKey("piranha_pilot") && !breakup.IsDetached(PartPilot))
+            frame.Meshes.Add(new MeshDrawCall("piranha_pilot", ComputePartWorldMatrix(pose, PartPilot), null, pwr, albedo));
+        if (!breakup.IsDetached(PartCanopy))
+            frame.Meshes.Add(new MeshDrawCall("piranha_canopy", ComputePartWorldMatrix(pose, PartCanopy), null, pwr, albedo));
+
+        double doorFrac = System.Math.Clamp(pose.GearDoorsOpen01, 0.0, 1.0);
+        if (!breakup.HullSplit || !breakup.IsDetached(PartBodyFwd))
+        {
+            frame.Meshes.Add(new MeshDrawCall("piranha_nose_door_L", bodyWorld * Mat4.Translation(NoseDoorHingeL) * Mat4.RotationZ(-88.0 * doorFrac), null, pwr, albedo));
+            frame.Meshes.Add(new MeshDrawCall("piranha_nose_door_R", bodyWorld * Mat4.Translation(NoseDoorHingeR) * Mat4.RotationZ( 88.0 * doorFrac), null, pwr, albedo));
+        }
+
+        double fwdDoorDeg = -88.0 * doorFrac;
+        double aftDoorDeg =  84.0 * doorFrac;
+        if (!breakup.IsDetached(PartWingLeft))
+        {
+            Mat4 wingWorldL = ComputePartWorldMatrix(pose, PartWingLeft);
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_L", wingWorldL, null, globalEm, albedo));
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_door_fwd_L", wingWorldL * Mat4.Translation(_wingDoorFwdHingeL) * Mat4.RotationX(fwdDoorDeg), null, pwr, albedo));
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_door_aft_L", wingWorldL * Mat4.Translation(_wingDoorAftHingeL) * Mat4.RotationX(aftDoorDeg), null, pwr, albedo));
+        }
+        if (!breakup.IsDetached(PartWingRight))
+        {
+            Mat4 wingWorldR = ComputePartWorldMatrix(pose, PartWingRight);
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_R", wingWorldR, null, globalEm, albedo));
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_door_fwd_R", wingWorldR * Mat4.Translation(_wingDoorFwdHingeR) * Mat4.RotationX(fwdDoorDeg), null, pwr, albedo));
+            frame.Meshes.Add(new MeshDrawCall("piranha_wing_door_aft_R", wingWorldR * Mat4.Translation(_wingDoorAftHingeR) * Mat4.RotationX(aftDoorDeg), null, pwr, albedo));
+        }
+
+        for (int i = 0; i < 4; i++)
+        {
+            if (!pose.MissileStillMounted[i]) continue;
+            if (breakup.IsDetached($"hound_{i}")) continue;
+            frame.Meshes.Add(new MeshDrawCall("piranha_hound", ComputeHoundStationWorldMatrix(pose, i), null, pwr, albedo));
+        }
+
+        breakup.EmitDetachedAndDebrisDrawCalls(frame.Meshes);
+
+        if (pwr > 0.15f && (!breakup.HullSplit || !breakup.IsDetached(PartBodyAft)))
+        {
+            Vec3 exhaustPos = bodyWorld.TransformPoint(new Vec3(0, 0.10, -10.50));
+            Vec3 exhaustDir = bodyWorld.TransformDirection(new Vec3(0, 0, -1)).Normalized();
+            var scaledPose = new PiranhaRigPose
+            {
+                ExhaustMode = pose.ExhaustMode,
+                Throttle01 = pose.Throttle01 * pwr,
+                Afterburner01 = pose.Afterburner01 * pwr
+            };
+            EmitEngineVfx(frame, scaledPose, exhaustPos, exhaustDir, timeSec, rng);
         }
     }
 

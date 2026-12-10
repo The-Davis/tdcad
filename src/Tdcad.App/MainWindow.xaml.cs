@@ -137,15 +137,7 @@ public partial class MainWindow : Window
                     ? (int)System.Math.Round(mbps * 1_000_000.0)
                     : null;
 
-                string modelDir = scenarioId.StartsWith("atlas_", StringComparison.OrdinalIgnoreCase)
-                    ? FilmStudioRegistry.ResolveDefaultAtlasModelDirectory(FindWorkspaceRoot())
-                    : scenarioId.StartsWith("arrow4_", StringComparison.OrdinalIgnoreCase)
-                        ? FilmStudioRegistry.ResolveDefaultArrow4ModelDirectory(FindWorkspaceRoot())
-                        : scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase)
-                            ? FilmStudioRegistry.ResolveDefaultPartisanModelDirectory(FindWorkspaceRoot())
-                            : scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase)
-                                ? FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(FindWorkspaceRoot())
-                                : FilmStudioRegistry.ResolveDefaultAvengerModelDirectory(FindWorkspaceRoot());
+                string modelDir = FilmStudioRegistry.ResolveModelDirectoryForScenario(scenarioId, FindWorkspaceRoot());
                 var autoOpts = new FilmStudioDialog.AutoExportOptions(outMp4, dur, seed, width, height, fps, keyframeDir, scenarioId, bitrateBps);
                 var studio = new FilmStudioDialog(modelDir, autoOpts) { Owner = this };
                 studio.ShowDialog();

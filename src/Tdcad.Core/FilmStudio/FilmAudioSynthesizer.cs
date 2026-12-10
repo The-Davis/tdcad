@@ -166,6 +166,15 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.AtlasTargetDetonation:
                     AddAtlasTargetDetonation(left, right, ev, rng);
                     break;
+                case FilmAudioEventKind.FighterExplosionSmallChain:
+                    AddFighterExplosionChain(left, right, ev, rng, ExplosionChainStyle.SmallChain);
+                    break;
+                case FilmAudioEventKind.FighterExplosionSparksChain:
+                    AddFighterExplosionChain(left, right, ev, rng, ExplosionChainStyle.SparksChain);
+                    break;
+                case FilmAudioEventKind.FighterExplosionCataclysmChain:
+                    AddFighterExplosionChain(left, right, ev, rng, ExplosionChainStyle.CataclysmChain);
+                    break;
             }
         }
 
@@ -1713,6 +1722,27 @@ public static class FilmAudioSynthesizer
             fadeOutSeconds: 0.35);
         if (!m1 && !m2)
             AddBuildingDemolitionBlast(left, right, ev, rng);
+    }
+
+    private static void AddFighterExplosionChain(
+        float[] left, float[] right, FilmAudioEvent ev, Random rng, ExplosionChainStyle style)
+    {
+        bool mixed = FilmAudioSampleBank.TryMixChainedExplosions(
+            left, right, SampleRate,
+            style,
+            startSeconds: ev.TimeSeconds,
+            durationSeconds: ev.DurationSeconds,
+            gain: ev.Intensity,
+            pan: ev.Pan,
+            pitchScale: ev.PitchScale,
+            rng: rng);
+        if (!mixed)
+        {
+            if (style == ExplosionChainStyle.CataclysmChain)
+                AddReactorBreachDetonation(left, right, ev, rng);
+            else
+                AddSecondaryExplosion(left, right, ev, rng);
+        }
     }
 
     private static void GetPanGains(float pan, out float gainL, out float gainR)

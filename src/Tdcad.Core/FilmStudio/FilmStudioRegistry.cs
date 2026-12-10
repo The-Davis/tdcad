@@ -70,6 +70,9 @@ public static class FilmStudioRegistry
         PartisanUrbanDirector.ScenarioMetadata,
         PiranhaShowcaseDirector.CanyonSortieMetadata,
         PiranhaShowcaseDirector.SpacePatrolMetadata,
+        FighterDestructionDirector.SabutaiExplosionMetadata,
+        FighterDestructionDirector.SparrowhawkExplosionMetadata,
+        FighterDestructionDirector.PiranhaExplosionMetadata,
         AvengerShowcaseDirector.ScenarioMetadata,
         FullDestructionReelScenario,
         PowerLossScenario,
@@ -93,6 +96,9 @@ public static class FilmStudioRegistry
             "partisan_urban_ambush"       => new PartisanUrbanDirector(config, cachedAssets),
             "piranha_canyon_sortie"       => new PiranhaShowcaseDirector(config, spaceMode: false, cachedAssets),
             "piranha_space_patrol"        => new PiranhaShowcaseDirector(config, spaceMode: true,  cachedAssets),
+            "sabutai_explosion"           => new FighterDestructionDirector(config, FighterDestructionCraft.Sabutai, cachedAssets),
+            "sparrowhawk_explosion"       => new FighterDestructionDirector(config, FighterDestructionCraft.Sparrowhawk, cachedAssets),
+            "piranha_explosion"           => new FighterDestructionDirector(config, FighterDestructionCraft.Piranha, cachedAssets),
             "avenger_showcase"            => new AvengerShowcaseDirector(config, cachedAssets),
             "avenger_power_loss"          => new AvengerDestructionDirector(config, ShipDestructionMode.PowerLoss, PowerLossScenario, cachedAssets),
             "avenger_battle_damage"       => new AvengerDestructionDirector(config, ShipDestructionMode.BattleDamageAndFire, BattleDamageScenario, cachedAssets),
@@ -105,6 +111,43 @@ public static class FilmStudioRegistry
             "avenger_destruction_reel"    => new AvengerDestructionDirector(config, ShipDestructionMode.FullDestructionReel, FullDestructionReelScenario, cachedAssets),
             _                             => new AvengerShowcaseDirector(config, cachedAssets)
         };
+    }
+
+    public static string ResolveModelDirectoryForScenario(string scenarioId, string? startDirectory = null)
+    {
+        if (scenarioId.StartsWith("atlas_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultAtlasModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("arrow4_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultArrow4ModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("partisan_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultPartisanModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("piranha_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultPiranhaModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("sabutai_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultSabutaiModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("sparrowhawk_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultSparrowhawkModelDirectory(startDirectory);
+        return ResolveDefaultAvengerModelDirectory(startDirectory);
+    }
+
+    public static string ResolveDefaultSabutaiModelDirectory(string? startDirectory = null) =>
+        ResolveModelsSubpath(startDirectory, "Aircraft", "Sabutai");
+
+    public static string ResolveDefaultSparrowhawkModelDirectory(string? startDirectory = null) =>
+        ResolveModelsSubpath(startDirectory, "Aircraft", "Sparrowhawk");
+
+    public static string ResolveDefaultWeaponsDirectory(string? startDirectory = null) =>
+        ResolveModelsSubpath(startDirectory, "Weapons");
+
+    private static string ResolveModelsSubpath(string? startDirectory, params string[] segments)
+    {
+        string modelsDir = ModelRegistry.ResolveModelsDirectory(startDirectory);
+        string candidate = Path.Combine(new[] { modelsDir }.Concat(segments).ToArray());
+        if (Directory.Exists(candidate))
+            return candidate;
+
+        string cwdCandidate = Path.Combine(new[] { Environment.CurrentDirectory, "Models" }.Concat(segments).ToArray());
+        return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 
     public static string ResolveDefaultAvengerModelDirectory(string? startDirectory = null)

@@ -219,7 +219,11 @@ public enum FilmAudioEventKind
     AtlasAmsCiwsBurst,
     AtlasMissileWarning,
     AtlasFlakIntercept,
-    AtlasTargetDetonation
+    AtlasTargetDetonation,
+    // Fighter Break-Apart Explosion Audio Library Chains (models/Audio/Explosions/*.WAV)
+    FighterExplosionSmallChain,
+    FighterExplosionSparksChain,
+    FighterExplosionCataclysmChain
 }
 
 /// <summary>
