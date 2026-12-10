@@ -1,6 +1,6 @@
 # TDCAD Film Studio Sound Library Guide
 
-Reference catalog for WAV audio assets in `Models/Audio/` and canonical engine sound profile assignments for TDCAD starships, aircraft, and vehicles.
+Reference catalog for WAV audio assets in `Models/Audio/` and canonical engine sound profile assignments for TDCAD starships, aircraft, and vehicles. For onboarding new WAV drops, see the [Sound Cataloging Guide](SOUND_CATALOGING_GUIDE.md).
 
 ---
 
@@ -69,9 +69,17 @@ All 17 clips in `Models/Audio/Aircraft Engines/` are **mono PCM16, 22,050 Hz** W
 
 | Directory / File | Contents & Usage |
 |---|---|
-| **`Models/Audio/Explosions/`** | Chained by `FilmAudioSampleBank.TryMixChainedExplosions` for fighter & structural breakup (`EXPLOSIONSML1..8.WAV`, `EXPLOSIONSPARKS1.WAV`, `EXPLOSIONSTARSHIP1..2.WAV`), plus available large/freighter/container blasts (`EXPLOSIONBIG1.WAV`, `EXPLOSIONBREAK1.WAV`, `EXPLOSIONCONTAINER1.WAV`, `EXPLOSIONFIGHTER1.WAV`, `EXPLOSIONFREIGHTER1.WAV`). |
-| **`Models/Audio/Freesound/`** | Curated CC0 combat & mech SFX used by `AtlasShowcaseDirector` and combat weapons (`ac20_boom_853281.wav`, `ams_autocannon_162259.wav`, `ams_minigun_500304.wav`, `explosion_close_757038.wav`, `explosion_distant_324277.wav`, `laser_blast_567308.wav`, `laser_ion_814049.wav`, `mech_servo_875419.wav`, `mech_walk_557594.wav`, `missile_launch_854476.wav`, `missile_warning_882940.wav`). Attribution documented in [Freesound CREDITS](Freesound/CREDITS.md). |
-| **`Models/Audio/mechwalk.wav`** / **`rolintank.wav`** | Standalone root vehicle/mech WAV samples (`AtlasShowcaseDirector`, `Arrow4SwampDirector`, and `PartisanUrbanDirector` ground propulsion layers currently synthesize dedicated procedural mech, tracked tank, and 6x6 V12 turbo-diesel drives). |
+| **`Models/Audio/Weapons/Clan/`** & **`InnerSphere/`** | 175 renamed PCM16 weapon WAVs from ZData Sounds 3.1 (Gauss 5-part chains, continuous beam loop/tail, rotary minigun start/loop/tail, ACs, UACs, LB-X, PPCs, lasers, missiles, flamers, AMS, reloads, shell casings). Full reference in [Weapon Sound Catalog](WEAPON_SOUND_CATALOG.md). |
+| **`Models/Audio/Weapons/Spacecraft/`** | 34 spacecraft cannon, ion cannon, proton torpedo, rocket, concussion missile, mag-pulse, bomb, decoy, ECM jammer, chaff, countermeasure flare, ordnance reload/rearm, and tractor beam PCM16 WAVs. Full catalog in [Weapon Sound Catalog](WEAPON_SOUND_CATALOG.md). |
+| **`Models/Audio/Vehicles/`** | 17 PCM16 ground, tracked, naval & VTOL vehicle WAVs: `mech_stomp_heavy.wav`, `tank_motor_treads_loop.wav`, `wheeled_vehicle_engine_loop.wav` & `wheeled_vehicle_engine_start.wav` (wired to `PartisanUrbanDirector`), `naval_ship_engine_*`, and 11 `helicopter_*` rotor/turbine stems. |
+| **`Models/Audio/Mechanical/`** | 33 mono PCM16 22,050 Hz actuator, hangar/blast door, S-foil/flap, ejection, crane, shipyard, turret motor, and structural metal crunch/scrap WAVs (`landing_gear_retract.wav`, `landing_gear_deploy.wav`, `heavy_locking_arm_door.wav`, `turret_motor_start.wav`, `cockpit_pod_open.wav`, `hull_metal_crunch_01.wav`–`hull_metal_crunch_04.wav`, etc.). Full catalog in [Weapon Sound Catalog](WEAPON_SOUND_CATALOG.md). |
+| **`Models/Audio/Explosions/`** | 24 explosion stems: 16 core/chained presets (`EXPLOSIONSML1..8.WAV`, `EXPLOSIONSPARKS1.WAV`, `EXPLOSIONSTARSHIP1..2.WAV`, `EXPLOSIONBIG1.WAV`, `EXPLOSIONBREAK1.WAV`, `EXPLOSIONCONTAINER1.WAV`, `EXPLOSIONFIGHTER1.WAV`, `EXPLOSIONFREIGHTER1.WAV`) plus 8 heavy/reactor detonation WAVs (`explosion_cinema_deep.wav`, `explosion_heavy_blast_01..03.wav`, `reactor_core_detonation_01..03.wav`, `reactor_rolling_explosion.wav`). |
+| **`Models/Audio/Propulsion/`** | 8 starship & shuttle propulsion WAVs: `starship_engine_wash_loop.wav`, `capital_drive_engine_loop.wav`, shuttle/freighter takeoffs & shutdowns, and `reactor_drive_accel.wav` / `reactor_drive_decel.wav`. |
+| **`Models/Audio/Impacts/`** | 24 hull, shield, cockpit-instrument, ion, laser, turbolaser, collision, metal crash, and foliage/tree impact WAVs (`hull_impact_01..03.wav` wired into `HullImpactHit`). |
+| **`Models/Audio/CockpitUI/`** | 47 cockpit alarm, target track/lock, relay switch, power-allocation, UI menu, console logon/text, and comm-chime WAVs (`switch_relay_click.wav`, `switch_button_01.wav`, `target_track_ping.wav`, `target_lock_tone.wav`, `alarm_danger.wav`, `alarm_danger_loop.wav`, `alarm_missile_01..03.wav` wired into Film Studio). |
+| **`Models/Audio/Ambience/`** | 17 environmental ambience, weather, fire/steam, interior hum, and hangar bay deck beds (`outdoor_ambient_loop.wav`, `ocean_waves_loop.wav`, `rain_ambience_loop.wav`, `fire_burn_loop.wav`, `hangar_ambience_00..09.wav`, etc.). |
+| **`Models/Audio/VoicesAndDroids/`** | 25 cockpit Bitchin' Betty callouts, astromech droid chirps/alerts, hangar service droids, and pilot yell WAVs. |
+| **`Models/Audio/Freesound/`** | Curated CC0 combat & mech SFX used alongside `Weapons/` & `Vehicles/` (`ac20_boom_853281.wav`, `ams_autocannon_162259.wav`, `ams_minigun_500304.wav`, `explosion_close_757038.wav`, `explosion_distant_324277.wav`, `laser_blast_567308.wav`, `laser_ion_814049.wav`, `mech_servo_875419.wav`, `mech_walk_557594.wav`, `missile_launch_854476.wav`, `missile_warning_882940.wav`). Attribution documented in [Freesound CREDITS](Freesound/CREDITS.md). |
 
 ---
 
