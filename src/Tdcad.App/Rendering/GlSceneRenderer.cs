@@ -61,9 +61,9 @@ public sealed class SceneRenderData
                 entry = (new TriBatch { Material = mat, Alpha = alphaKey / 100f, Selected = sel }, [], Vec3.Zero, 0);
             }
 
-            AddTriVert(entry.Verts, tri.P0, tri.Normal, tri.Uv0);
-            AddTriVert(entry.Verts, tri.P1, tri.Normal, tri.Uv1);
-            AddTriVert(entry.Verts, tri.P2, tri.Normal, tri.Uv2);
+            AddTriVert(entry.Verts, tri.P0, tri.Normal0, tri.Uv0);
+            AddTriVert(entry.Verts, tri.P1, tri.Normal1, tri.Uv1);
+            AddTriVert(entry.Verts, tri.P2, tri.Normal2, tri.Uv2);
             entry.Sum += (tri.P0 + tri.P1 + tri.P2) / 3.0;
             entry.Count++;
             batchMap[key] = entry;
@@ -964,6 +964,7 @@ public sealed class GlSceneRenderer : IDisposable
             vec4 texSample = (uHasTex == 1) ? texture(uTex, vUv * uTile) : vec4(1.0);
             vec3 baseColor = (uHasTex == 1) ? texSample.rgb : uColor.rgb;
             float alpha = uColor.a * ((uHasTex == 1) ? texSample.a : 1.0);
+            if (alpha < 0.02) discard;
             float rough = clamp(uPbr.x, 0.06, 0.98);
             float metal = clamp(uPbr.y, 0.0, 1.0);
             float emissive = uPbr.z;

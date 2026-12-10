@@ -1,0 +1,17 @@
+﻿// Source Engine Import: models/valk_new/halocev/unsc/characters/army/army_male_01.mdl (MDL v48, skin 0)
+// Bounds: 1.331m W x 1.857m H x 0.474m L | Bones: 68 | Verts: 45964
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT mgsv_face_01 COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/mgsv_face_01.png"
+MAT eyeball_r COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_r.png"
+MAT eyeball_l COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_l.png"
+MAT mgsv_mouth COLOR #FFFFFF ROUGH 0.778 METAL 0.04 TEXTURE "textures/mgsv_mouth.png"
+MAT gloves COLOR #FFFFFF ROUGH 0.675 METAL 0.04 TEXTURE "textures/gloves.png"
+MAT marine COLOR #786F66 ROUGH 0.535 METAL 0.04 TEXTURE "textures/marine.png"
+MAT marine_noncolor COLOR #FFFFFF ROUGH 0.535 METAL 0.25 TEXTURE "textures/marine.png"
+MAT marine_decals COLOR #FFFFFF ROUGH 0.535 METAL 0.25 TEXTURE "textures/marine_decals.png"
+MAT marine_fatigues COLOR #595959 ROUGH 0.535 METAL 0.04 TEXTURE "textures/marine.png"
+
+LAYER character_mesh
+MESH "UNSCArmyTrooper.obj" POS 0 0 0 LAYER character_mesh

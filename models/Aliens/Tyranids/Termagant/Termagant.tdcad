@@ -1,0 +1,16 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/termagaunt.mdl (MDL v49, skin 0)
+// Bounds: 1.115m W x 1.395m H x 3.601m L | Bones: 87 | Verts: 27221
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT chitin_ch_hormagaunt_acc_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/chitin_ch_hormagaunt_acc_01.png"
+MAT chitin_ch_hormagaunt_torso COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/chitin_ch_hormagaunt_torso.png"
+MAT default_ch_termagaunt_head COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_termagaunt_head.png"
+MAT default_ch_hormagaunt_head COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_head.png"
+MAT chitin_ch_hormagaunt_head COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_head.png"
+MAT default_ch_hormagaunt_torso COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/chitin_ch_hormagaunt_torso.png"
+MAT default_ch_hormagaunt_legs COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_legs.png"
+MAT chitin_ch_hormagaunt_legs COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_legs.png"
+
+LAYER character_mesh
+MESH "Termagant.obj" POS 0 0 0 LAYER character_mesh

@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/elemental_hq.mdl (MDL v48, skin 0)
+// Bounds: 1.664m W x 2.037m H x 1.096m L | Bones: 19 | Verts: 88539
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT gb_pods COLOR #FFFFFF ROUGH 0.358 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/gb_pods.png"
+MAT gb_rarm COLOR #FFFFFF ROUGH 0.358 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/gb_rarm.png"
+MAT gb_larm COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/gb_larm.png"
+MAT gb_legs COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/gb_legs.png"
+MAT gb_torso COLOR #FFFFFF ROUGH 0.358 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/gb_torso.png"
+
+LAYER character_mesh
+MESH "ClanElemental.obj" POS 0 0 0 LAYER character_mesh

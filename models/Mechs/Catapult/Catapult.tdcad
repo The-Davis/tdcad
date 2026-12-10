@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mrfunreal/mechwarrior_online/catapult.mdl (MDL v48, skin 0)
+// Bounds: 12.570m W x 18.429m H x 10.432m L | Bones: 12 | Verts: 30843
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT catapult_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/catapult_dif.png"
+MAT catapult_window_dif COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/catapult_window_dif.png"
+
+LAYER character_mesh
+MESH "Catapult.obj" POS 0 0 0 LAYER character_mesh

@@ -144,6 +144,10 @@ public static class TdcadParser
                         docLine.Element = ParseRef(tokens, lineNum, doc.Diagnostics);
                         break;
 
+                    case "MESH":
+                        docLine.Element = ParseMesh(tokens, lineNum, doc.Diagnostics);
+                        break;
+
                     case "GREEBLE":
                         docLine.Element = ParseGreeble(tokens, lineNum, doc.Diagnostics);
                         break;
@@ -624,6 +628,50 @@ public static class TdcadParser
                     break;
                 default:
                     diags.Add(new ParseDiagnostic(lineNum, DiagnosticSeverity.Warning, $"Unknown REF token '{t[i]}'."));
+                    i++;
+                    break;
+            }
+        }
+        return el;
+    }
+
+    private static MeshElement? ParseMesh(List<string> t, int lineNum, List<ParseDiagnostic> diags)
+    {
+        if (t.Count < 2)
+        {
+            diags.Add(new ParseDiagnostic(lineNum, DiagnosticSeverity.Error, "MESH syntax: MESH \"file.obj\" [POS x y z] [ROT rx ry rz] [SCALE sx sy sz] [MAT override] [LAYER l]"));
+            return null;
+        }
+        var el = new MeshElement { LineNumber = lineNum, Target = t[1] };
+        int i = 2;
+        while (i < t.Count)
+        {
+            string k = t[i].ToUpperInvariant();
+            switch (k)
+            {
+                case "POS" when i + 3 < t.Count:
+                    el.Position = ParseVec3(t, i + 1, lineNum);
+                    i += 4;
+                    break;
+                case "ROT" when i + 3 < t.Count:
+                    el.RotationDeg = ParseVec3(t, i + 1, lineNum);
+                    i += 4;
+                    break;
+                case "SCALE" when i + 3 < t.Count:
+                    el.Scale = ParseVec3(t, i + 1, lineNum);
+                    i += 4;
+                    break;
+                case "MAT" when i + 1 < t.Count:
+                case "MAT_OVERRIDE" when i + 1 < t.Count:
+                    el.MaterialOverride = t[i + 1];
+                    i += 2;
+                    break;
+                case "LAYER" when i + 1 < t.Count:
+                    el.Layer = t[i + 1];
+                    i += 2;
+                    break;
+                default:
+                    diags.Add(new ParseDiagnostic(lineNum, DiagnosticSeverity.Warning, $"Unknown MESH token '{t[i]}'."));
                     i++;
                     break;
             }

@@ -1487,6 +1487,918 @@
       "submodels": [
         "FuelTruck.tdcad"
       ]
+    },
+    {
+      "id": "citizen_rebel_male",
+      "displayName": "Citizen Rebel Male (HL2)",
+      "role": "Human Rebel Infantry",
+      "relativeModelPath": "Characters/Citizen Rebel Male/CitizenRebelMale.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.489,
+      "hullLengthMeters": 0.489,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.322,
+        "heightY": 1.836,
+        "lengthZ": 0.489
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "High-detail Source Engine human mesh (5,039 tris, 68 ValveBiped bones, 7 PNG textures) imported from Garry's Mod HL2 VPK (models/humans/group03/male_07.mdl) at 0.0254 m/unit (1:1 meters). Stands 1.836 m tall x 1.322 m arm span x 0.489 m depth; rig & skin weights stored in CitizenRebelMale.rig.json.",
+      "submodels": []
+    },
+    {
+      "id": "rda_flight_pilot",
+      "displayName": "RDA Flight Pilot",
+      "role": "Human Aerospace Pilot",
+      "relativeModelPath": "Characters/RDA Flight Pilot/RDAFlightPilot.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.44,
+      "hullLengthMeters": 0.44,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.301,
+        "heightY": 1.88,
+        "lengthZ": 0.44
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "High-detail Source Engine human pilot mesh (34,637 tris, 76 bones, 26 PNG textures including helmet visor & EyeRefract eyes) imported from Workshop 3843070079 .gma (models/player/rda/rda_flight_pilot.mdl) at 0.0254 m/unit (1:1 meters). Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; rig & skin weights stored in RDAFlightPilot.rig.json.",
+      "submodels": []
+    },
+    {
+      "id": "rda_marine",
+      "displayName": "RDA Marine",
+      "role": "Human Colonial Marine",
+      "relativeModelPath": "Characters/RDA Marine/RDAMarine.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.392,
+      "hullLengthMeters": 0.392,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.076,
+        "heightY": 1.836,
+        "lengthZ": 0.392
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "High-detail Source Engine colonial marine mesh (20,115 tris, 50 bones, 19 PNG textures) imported from Workshop 3843070079 .gma (models/player/rda/rda_soldier_marine.mdl) at 0.0254 m/unit (1:1 meters). Stands 1.836 m tall x 1.076 m arm span x 0.392 m depth; rig & skin weights stored in RDAMarine.rig.json.",
+      "submodels": []
+    },
+    {
+      "id": "unsc_fleet_officer",
+      "displayName": "UNSC Fleet Officer",
+      "role": "Human Naval Officer",
+      "relativeModelPath": "Characters/UNSC Fleet Officer/UNSCFleetOfficer.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.376,
+      "hullLengthMeters": 0.376,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.335,
+        "heightY": 1.849,
+        "lengthZ": 0.376
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "High-detail MDL v49 Source Engine naval officer mesh (12,732 tris, 62 bones, 17 PNG textures) imported from Workshop 3017276625 + shared head pack 2956202041 (models/valk/halo4/unsc/characters/fleetofficer/fleet_male_01.mdl) at 0.0254 m/unit (1:1 meters). Stands 1.849 m tall x 1.335 m arm span x 0.376 m depth; rig & skin weights stored in UNSCFleetOfficer.rig.json.",
+      "submodels": []
+    },
+    {
+      "id": "lambda_marine",
+      "displayName": "Lambda Marine",
+      "role": "Human Combat Marine",
+      "relativeModelPath": "Characters/Lambda Marine/LambdaMarine.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.371,
+      "hullLengthMeters": 0.371,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.362,
+        "heightY": 1.851,
+        "lengthZ": 0.371
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "High-detail Source Engine combat marine mesh (2,210 tris, 27 bones, 6 PNG textures) imported from LZMA-compressed Workshop 1104005219 _legacy.bin (models/npc/marine.mdl) at 0.0254 m/unit (1:1 meters). Stands 1.851 m tall x 1.362 m arm span x 0.371 m depth; rig & skin weights stored in LambdaMarine.rig.json.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_zergling",
+      "displayName": "StarCraft II Zergling",
+      "role": "Zerg Fast Swarmer",
+      "relativeModelPath": "Aliens/Zerg/Zergling/Zergling.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.446,
+      "hullLengthMeters": 3.446,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.268,
+        "heightY": 1.963,
+        "lengthZ": 3.446
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Zergling bio-form (3,937 tris, 32 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 1.27m W x 1.96m H x 3.45m L.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_baneling",
+      "displayName": "StarCraft II Baneling",
+      "role": "Zerg Acid Swarmer",
+      "relativeModelPath": "Aliens/Zerg/Baneling/Baneling.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.765,
+      "hullLengthMeters": 3.765,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 3.384,
+        "heightY": 2.407,
+        "lengthZ": 3.765
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Baneling bio-form (16,490 tris, 52 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 3.38m W x 2.41m H x 3.77m L.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_roach",
+      "displayName": "StarCraft II Roach",
+      "role": "Zerg Armored Assault",
+      "relativeModelPath": "Aliens/Zerg/Roach/Roach.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.615,
+      "hullLengthMeters": 3.615,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 3.386,
+        "heightY": 2.143,
+        "lengthZ": 3.615
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Roach bio-form (18,100 tris, 28 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 3.39m W x 2.14m H x 3.62m L.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_hydralisk",
+      "displayName": "StarCraft II Hydralisk",
+      "role": "Zerg Ranged Hunter-Killer",
+      "relativeModelPath": "Aliens/Zerg/Hydralisk/Hydralisk.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 6.968,
+      "hullLengthMeters": 6.968,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 4.733,
+        "heightY": 3.695,
+        "lengthZ": 6.968
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Hydralisk bio-form (15,084 tris, 46 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 4.73m W x 3.70m H x 6.97m L.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_mutalisk",
+      "displayName": "StarCraft II Mutalisk",
+      "role": "Zerg Aerial Flyer",
+      "relativeModelPath": "Aliens/Zerg/Mutalisk/Mutalisk.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.451,
+      "hullLengthMeters": 3.451,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 14.057,
+        "heightY": 5.629,
+        "lengthZ": 3.451
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Mutalisk flyer (10,456 tris, 28 bones, 3 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 14.06m span x 5.63m H x 3.45m L.",
+      "submodels": []
+    },
+    {
+      "id": "zerg_ultralisk",
+      "displayName": "StarCraft II Ultralisk",
+      "role": "Zerg Siege Behemoth",
+      "relativeModelPath": "Aliens/Zerg/Ultralisk/Ultralisk.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 28.535,
+      "hullLengthMeters": 28.535,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 20.739,
+        "heightY": 22.672,
+        "lengthZ": 28.535
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Ultralisk siege bio-titan (14,732 tris, 45 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 20.74m W x 22.67m H x 28.54m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_hormagaunt",
+      "displayName": "Tyranid Hormagaunt",
+      "role": "Tyranid Bio-Swarmer",
+      "relativeModelPath": "Aliens/Tyranids/Hormagaunt/Hormagaunt.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.873,
+      "hullLengthMeters": 3.873,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.726,
+        "heightY": 1.394,
+        "lengthZ": 3.873
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Hormagaunt (42,146 tris, 55 bones, 8 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.73m W x 1.39m H x 3.87m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_termagant",
+      "displayName": "Tyranid Termagant",
+      "role": "Tyranid Bio-Gunner",
+      "relativeModelPath": "Aliens/Tyranids/Termagant/Termagant.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.601,
+      "hullLengthMeters": 3.601,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.115,
+        "heightY": 1.395,
+        "lengthZ": 3.601
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Termagant (41,508 tris, 87 bones, 10 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.12m W x 1.40m H x 3.60m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_warrior",
+      "displayName": "Tyranid Warrior",
+      "role": "Tyranid Synapse Warrior",
+      "relativeModelPath": "Aliens/Tyranids/Tyranid Warrior/TyranidWarrior.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 4.244,
+      "hullLengthMeters": 4.244,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.873,
+        "heightY": 2.754,
+        "lengthZ": 4.244
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Warrior (54,312 tris, 107 bones, 9 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.87m W x 2.75m H x 4.24m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_lictor",
+      "displayName": "Tyranid Lictor",
+      "role": "Tyranid Vanguard Stalker",
+      "relativeModelPath": "Aliens/Tyranids/Lictor/Lictor.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 4.939,
+      "hullLengthMeters": 4.939,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 3.06,
+        "heightY": 3.889,
+        "lengthZ": 4.939
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Lictor (120,067 tris, 76 bones, 16 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 3.06m W x 3.89m H x 4.94m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_carnifex",
+      "displayName": "Tyranid Carnifex",
+      "role": "Tyranid Living Battering Ram",
+      "relativeModelPath": "Aliens/Tyranids/Carnifex/Carnifex.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 8.307,
+      "hullLengthMeters": 8.307,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 4.845,
+        "heightY": 4.024,
+        "lengthZ": 8.307
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Carnifex (295,757 tris, 121 bones, 18 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 4.85m W x 4.02m H x 8.31m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_hive_tyrant",
+      "displayName": "Tyranid Hive Tyrant",
+      "role": "Tyranid Apex Commander",
+      "relativeModelPath": "Aliens/Tyranids/Hive Tyrant/HiveTyrant.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 10.581,
+      "hullLengthMeters": 10.581,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 7.566,
+        "heightY": 6.603,
+        "lengthZ": 10.581
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Hive Tyrant (264,228 tris, 126 bones, 20 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 7.57m W x 6.60m H x 10.58m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_zoanthrope",
+      "displayName": "Tyranid Zoanthrope",
+      "role": "Tyranid Warp Psyker",
+      "relativeModelPath": "Aliens/Tyranids/Zoanthrope/Zoanthrope.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 2.533,
+      "hullLengthMeters": 2.533,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 2.099,
+        "heightY": 5.375,
+        "lengthZ": 2.533
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Space Marine 2 Tyranid Zoanthrope (50,356 tris, 74 bones, 12 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 2.10m W x 5.38m H x 2.53m L.",
+      "submodels": []
+    },
+    {
+      "id": "tyranid_genestealer",
+      "displayName": "Tyranid Genestealer",
+      "role": "Tyranid Shock Ambush Organism",
+      "relativeModelPath": "Aliens/Tyranids/Genestealer/Genestealer.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 1.869,
+      "hullLengthMeters": 1.869,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 2.097,
+        "heightY": 1.825,
+        "lengthZ": 1.869
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Tyranid Genestealer (3,916 tris, 55 bones, 6 PNGs) from Workshop 3827745736 at 0.0254 m/unit (1:1 meters). Measures 2.10m W x 1.83m H x 1.87m L.",
+      "submodels": []
+    },
+    {
+      "id": "mw5_dire_wolf",
+      "displayName": "Dire Wolf (Daishi) OmniMech",
+      "role": "100-Ton Clan Assault OmniMech",
+      "relativeModelPath": "Mechs/Dire Wolf/DireWolf.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 12.411,
+      "hullLengthMeters": 12.411,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 9.429,
+        "heightY": 16.674,
+        "lengthZ": 12.411
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 100-ton Dire Wolf (Daishi) OmniMech (36,051 tris, 56 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 16.67m H x 9.43m W x 12.41m L.",
+      "submodels": []
+    },
+    {
+      "id": "mw5_ebon_jaguar",
+      "displayName": "Ebon Jaguar (Cauldron-Born)",
+      "role": "65-Ton Clan Heavy OmniMech",
+      "relativeModelPath": "Mechs/Ebon Jaguar/EbonJaguar.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 13.245,
+      "hullLengthMeters": 13.245,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 8.815,
+        "heightY": 14.824,
+        "lengthZ": 13.245
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 65-ton Ebon Jaguar OmniMech (42,090 tris, 58 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 14.82m H x 8.82m W x 13.25m L.",
+      "submodels": []
+    },
+    {
+      "id": "mw5_mad_dog",
+      "displayName": "Mad Dog (Vulture) OmniMech",
+      "role": "60-Ton Clan Heavy Fire-Support Mech",
+      "relativeModelPath": "Mechs/Mad Dog/MadDog.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 11.505,
+      "hullLengthMeters": 11.505,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 7.639,
+        "heightY": 15.966,
+        "lengthZ": 11.505
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 60-ton Mad Dog (Vulture) OmniMech (29,526 tris, 62 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.97m H x 7.64m W x 11.51m L.",
+      "submodels": []
+    },
+    {
+      "id": "mw5_summoner",
+      "displayName": "Summoner (Thor) OmniMech",
+      "role": "70-Ton Clan Heavy Jump Mech",
+      "relativeModelPath": "Mechs/Summoner/Summoner.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 11.915,
+      "hullLengthMeters": 11.915,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 8.364,
+        "heightY": 15.881,
+        "lengthZ": 11.915
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 70-ton Summoner (Thor) OmniMech (30,408 tris, 53 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.88m H x 8.36m W x 11.92m L.",
+      "submodels": []
+    },
+    {
+      "id": "mw5_stormcrow",
+      "displayName": "Stormcrow (Ryoken) OmniMech",
+      "role": "55-Ton Clan Medium OmniMech",
+      "relativeModelPath": "Mechs/Stormcrow/Stormcrow.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 10.148,
+      "hullLengthMeters": 10.148,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 6.661,
+        "heightY": 13.8,
+        "lengthZ": 10.148
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 55-ton Stormcrow (Ryoken) OmniMech (35,405 tris, 61 bones, 8 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 13.80m H x 6.66m W x 10.15m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_timber_wolf",
+      "displayName": "Timber Wolf (Mad Cat) OmniMech",
+      "role": "75-Ton Clan Heavy OmniMech",
+      "relativeModelPath": "Mechs/Timber Wolf/TimberWolf.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 8.21,
+      "hullLengthMeters": 8.21,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 12.032,
+        "heightY": 16.663,
+        "lengthZ": 8.21
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 75-ton Timber Wolf (Mad Cat) OmniMech (16,990 tris, 30 bones, 6 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.66m H x 12.03m W x 8.21m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_atlas",
+      "displayName": "AS7-D Atlas (MWO Mesh)",
+      "role": "100-Ton Inner Sphere Assault Mech",
+      "relativeModelPath": "Mechs/Atlas MWO/AtlasMWO.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 7.072,
+      "hullLengthMeters": 7.072,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 14.037,
+        "heightY": 19.577,
+        "lengthZ": 7.072
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 100-ton AS7-D Atlas mesh (47,920 tris, 52 bones, 2 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 19.58m H x 14.04m W x 7.07m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_awesome",
+      "displayName": "AWS-8Q Awesome",
+      "role": "80-Ton Inner Sphere Assault Mech",
+      "relativeModelPath": "Mechs/Awesome/Awesome.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 6.099,
+      "hullLengthMeters": 6.099,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 12.906,
+        "heightY": 18.123,
+        "lengthZ": 6.099
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 80-ton AWS-8Q Awesome (16,544 tris, 18 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.12m H x 12.91m W x 6.10m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_catapult",
+      "displayName": "CPLT-C1 Catapult",
+      "role": "65-Ton Inner Sphere Missile Support Mech",
+      "relativeModelPath": "Mechs/Catapult/Catapult.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 10.432,
+      "hullLengthMeters": 10.432,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 12.57,
+        "heightY": 18.429,
+        "lengthZ": 10.432
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 65-ton CPLT-C1 Catapult (21,866 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.43m H x 12.57m W x 10.43m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_dragon",
+      "displayName": "DRG-1N Dragon",
+      "role": "60-Ton Inner Sphere Heavy Cavalry Mech",
+      "relativeModelPath": "Mechs/Dragon/Dragon.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 9.993,
+      "hullLengthMeters": 9.993,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 15.824,
+        "heightY": 16.517,
+        "lengthZ": 9.993
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 60-ton DRG-1N Dragon (17,555 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.52m H x 15.82m W x 9.99m L.",
+      "submodels": []
+    },
+    {
+      "id": "mwo_raven",
+      "displayName": "RVN-3L Raven",
+      "role": "35-Ton Inner Sphere Recon Light Mech",
+      "relativeModelPath": "Mechs/Raven/Raven.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 8.737,
+      "hullLengthMeters": 8.737,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 6.771,
+        "heightY": 12.132,
+        "lengthZ": 8.737
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MWO 35-ton RVN-3L Raven (15,954 tris, 10 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 12.13m H x 6.77m W x 8.74m L.",
+      "submodels": []
+    },
+    {
+      "id": "bt_hetzer",
+      "displayName": "Hetzer Wheeled Assault Gun",
+      "role": "40-Ton Wheeled AC/20 Tank Destroyer",
+      "relativeModelPath": "Vehicles/Hetzer/Hetzer.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 3.985,
+      "hullLengthMeters": 3.985,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 6.789,
+        "heightY": 3.875,
+        "lengthZ": 3.985
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 Hetzer Wheeled Assault Gun (41,985 tris, 10 bones, 4 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 6.79m x 3.88m H x 3.99m.",
+      "submodels": []
+    },
+    {
+      "id": "bt_lrm_carrier",
+      "displayName": "LRM Carrier",
+      "role": "60-Ton Tracked Missile Support Vehicle",
+      "relativeModelPath": "Vehicles/LRM Carrier/LRMCarrier.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 4.18,
+      "hullLengthMeters": 4.18,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 7.846,
+        "heightY": 4.267,
+        "lengthZ": 4.18
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 60-ton LRM Carrier (26,969 tris, 3 bones, 9 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 7.85m x 4.27m H x 4.18m.",
+      "submodels": []
+    },
+    {
+      "id": "bt_rommel_tank",
+      "displayName": "Rommel Heavy Tank",
+      "role": "65-Ton Tracked Main Battle Tank",
+      "relativeModelPath": "Vehicles/Rommel Tank/RommelTank.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 4.649,
+      "hullLengthMeters": 4.649,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 8.329,
+        "heightY": 3.129,
+        "lengthZ": 4.649
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 65-ton Rommel Heavy Tank (21,045 tris, 4 bones, 7 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 8.33m x 3.13m H x 4.65m.",
+      "submodels": []
+    },
+    {
+      "id": "bt_demolisher",
+      "displayName": "Demolisher Heavy Tank",
+      "role": "80-Ton Twin AC/20 Assault Tank",
+      "relativeModelPath": "Vehicles/Demolisher/Demolisher.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 9.818,
+      "hullLengthMeters": 9.818,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 5.579,
+        "heightY": 4.135,
+        "lengthZ": 9.818
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 80-ton Demolisher Heavy Tank (20,609 tris, 1 bone, 4 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 5.58m W x 4.14m H x 9.82m L.",
+      "submodels": []
+    },
+    {
+      "id": "bt_patton_tank",
+      "displayName": "Patton Heavy Tank",
+      "role": "65-Ton Tracked Heavy Tank",
+      "relativeModelPath": "Vehicles/Patton Tank/PattonTank.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 7.459,
+      "hullLengthMeters": 7.459,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 4.184,
+        "heightY": 2.817,
+        "lengthZ": 7.459
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 65-ton Patton Heavy Tank (20,447 tris, 1 bone, 4 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 4.18m W x 2.82m H x 7.46m L.",
+      "submodels": []
+    },
+    {
+      "id": "bt_jedgar_hover_tank",
+      "displayName": "J. Edgar Light Hover Tank",
+      "role": "25-Ton Fast Hover Tank",
+      "relativeModelPath": "Vehicles/J Edgar Hover Tank/JEdgarHoverTank.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 5.311,
+      "hullLengthMeters": 5.311,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 2.787,
+        "heightY": 2.382,
+        "lengthZ": 5.311
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 25-ton J. Edgar Hover Tank (11,321 tris, 1 bone, 2 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 2.79m W x 2.38m H x 5.31m L.",
+      "submodels": []
+    },
+    {
+      "id": "bt_jagatai_fighter",
+      "displayName": "Jagatai Heavy OmniFighter",
+      "role": "70-Ton Clan Heavy Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Jagatai/Jagatai.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 50.34,
+      "hullLengthMeters": 50.34,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 54.382,
+        "heightY": 14.919,
+        "lengthZ": 50.34
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "BattleTech 3073 Jagatai Heavy OmniFighter (30,099 tris, 1 bone, 3 PNGs) from Workshop 3849451940 at 0.0254 m/unit (1:1 meters). Measures 54.38m span x 14.92m H x 50.34m L.",
+      "submodels": []
+    },
+    {
+      "id": "bt_kirghiz_fighter",
+      "displayName": "Kirghiz Heavy OmniFighter",
+      "role": "100-Ton Clan Assault Aerospace Fighter",
+      "relativeModelPath": "Aircraft/Kirghiz/Kirghiz.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 67.755,
+      "hullLengthMeters": 67.755,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 58.685,
+        "heightY": 18.11,
+        "lengthZ": 67.755
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "BattleTech 3073 Kirghiz Assault OmniFighter (27,780 tris, 1 bone, 5 PNGs) from Workshop 3849451940 at 0.0254 m/unit (1:1 meters). Measures 58.69m span x 18.11m H x 67.76m L.",
+      "submodels": []
+    },
+    {
+      "id": "rda_marine_female",
+      "displayName": "RDA Marine (Female)",
+      "role": "Human Colonial Marine",
+      "relativeModelPath": "Characters/RDA Marine Female/RDAMarineFemale.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.365,
+      "hullLengthMeters": 0.365,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.058,
+        "heightY": 1.806,
+        "lengthZ": 0.365
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "RDA Female Colonial Marine (20,543 tris, 50 bones, 20 PNGs) from Workshop 3843070079 at 0.0254 m/unit (1:1 meters). Stands 1.806m tall.",
+      "submodels": []
+    },
+    {
+      "id": "rda_scientist",
+      "displayName": "RDA Scientist",
+      "role": "Human Research Scientist",
+      "relativeModelPath": "Characters/RDA Scientist/RDAScientist.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.386,
+      "hullLengthMeters": 0.386,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.007,
+        "heightY": 1.843,
+        "lengthZ": 0.386
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "RDA Research Scientist in labcoat (17,892 tris, 59 bones, 16 PNGs) from Workshop 3843070079 at 0.0254 m/unit (1:1 meters). Stands 1.843m tall.",
+      "submodels": []
+    },
+    {
+      "id": "unsc_fleet_officer_female",
+      "displayName": "UNSC Fleet Officer (Female)",
+      "role": "Human Naval Officer",
+      "relativeModelPath": "Characters/UNSC Fleet Officer Female/UNSCFleetOfficerFemale.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.346,
+      "hullLengthMeters": 0.346,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.326,
+        "heightY": 1.883,
+        "lengthZ": 0.346
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Halo 4 UNSC Female Fleet Officer (13,524 tris, 60 bones, 21 PNGs) from Workshop 3017276625 + 2956202041 at 0.0254 m/unit (1:1 meters). Stands 1.883m tall.",
+      "submodels": []
+    },
+    {
+      "id": "unsc_army_trooper",
+      "displayName": "UNSC Army Trooper",
+      "role": "Human Army Infantry",
+      "relativeModelPath": "Characters/UNSC Army Trooper/UNSCArmyTrooper.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.474,
+      "hullLengthMeters": 0.474,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.331,
+        "heightY": 1.857,
+        "lengthZ": 0.474
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Halo CEV UNSC Army Trooper (74,298 tris, 68 bones, 11 PNGs) from Workshop 3809889530 + 2956202041 at 0.0254 m/unit (1:1 meters). Stands 1.857m tall.",
+      "submodels": []
+    },
+    {
+      "id": "mobile_infantry_trooper",
+      "displayName": "Mobile Infantry Trooper",
+      "role": "Human Futuristic Trooper",
+      "relativeModelPath": "Characters/Mobile Infantry Trooper/MobileInfantryTrooper.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.415,
+      "hullLengthMeters": 0.415,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.332,
+        "heightY": 1.864,
+        "lengthZ": 0.415
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "Starship Troopers Extermination Mobile Infantry Trooper (64,881 tris, 60 bones, 10 PNGs) from Workshop 2979500443 at 0.0254 m/unit (1:1 meters). Stands 1.864m tall.",
+      "submodels": []
+    },
+    {
+      "id": "imperial_guardsman",
+      "displayName": "Imperial Guardsman",
+      "role": "Human Shock Infantry",
+      "relativeModelPath": "Characters/Imperial Guardsman/ImperialGuardsman.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.427,
+      "hullLengthMeters": 0.427,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.33,
+        "heightY": 1.855,
+        "lengthZ": 0.427
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "WH40K Imperial Guardsman (4,515 tris, 58 bones, 8 PNGs) from Workshop 863363960 at 0.0254 m/unit (1:1 meters). Stands 1.855m tall.",
+      "submodels": []
+    },
+    {
+      "id": "sc2_terran_marine",
+      "displayName": "SC2 Terran Marine",
+      "role": "CMC Powered Combat Suit Infantry",
+      "relativeModelPath": "Characters/SC2 Terran Marine/SC2TerranMarine.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.825,
+      "hullLengthMeters": 0.825,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.35,
+        "heightY": 1.711,
+        "lengthZ": 0.825
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "StarCraft II Terran Marine (11,152 tris, 53 bones, 8 PNGs) from Workshop 1853303786 _legacy.bin at 0.0254 m/unit (1:1 meters). Stands 1.711m tall.",
+      "submodels": []
+    },
+    {
+      "id": "xcom_citizen_female",
+      "displayName": "XCOM Civilian (Female)",
+      "role": "Human Civilian",
+      "relativeModelPath": "Characters/XCOM Citizen Female/XCOMCitizenFemale.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.323,
+      "hullLengthMeters": 0.323,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.093,
+        "heightY": 1.769,
+        "lengthZ": 0.323
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "XCOM Female Civilian (4,188 tris, 72 bones, 10 PNGs) from Workshop 527846582 _legacy.bin at 0.0254 m/unit (1:1 meters). Stands 1.769m tall.",
+      "submodels": []
+    },
+    {
+      "id": "clan_elemental_ba",
+      "displayName": "Clan Elemental Battle Armor",
+      "role": "2-Meter Genetically Engineered Battle Armor",
+      "relativeModelPath": "Characters/Clan Elemental/ClanElemental.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 1.096,
+      "hullLengthMeters": 1.096,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.664,
+        "heightY": 2.037,
+        "lengthZ": 1.096
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 Clan Elemental Battle Armor (139,437 tris, 19 bones, 10 PNGs) from Workshop 3849011126 at 0.0254 m/unit (1:1 meters). Stands 2.037m tall.",
+      "submodels": []
+    },
+    {
+      "id": "is_battle_armor",
+      "displayName": "Inner Sphere Standard Battle Armor",
+      "role": "IS Powered Battle Armor Suit",
+      "relativeModelPath": "Characters/IS Battle Armor/ISBattleArmor.tdcad",
+      "scaleClass": "RealWorldMeters",
+      "canonicalLengthMeters": 0.777,
+      "hullLengthMeters": 0.777,
+      "cadImportScale": 1,
+      "cadDimensions": {
+        "widthX": 1.881,
+        "heightY": 2.288,
+        "lengthZ": 0.777
+      },
+      "forwardAxis": "+Z",
+      "status": "Imported",
+      "lengthNotes": "MW5 Inner Sphere Battle Armor (40,949 tris, 37 bones, 6 PNGs) from Workshop 3849011126 at 0.0254 m/unit (1:1 meters). Stands 2.288m tall.",
+      "submodels": []
     }
   ]
 }

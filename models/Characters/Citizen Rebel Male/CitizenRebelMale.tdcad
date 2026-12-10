@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/humans/group03/male_07.mdl (MDL v44, skin 0)
+// Bounds: 1.322m W x 1.836m H x 0.489m L | Bones: 68 | Verts: 3562
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT mouth COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mouth.png"
+MAT eyeball_l COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_l.png"
+MAT mike_facemap COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/mike_facemap.png"
+MAT citizen_sheet COLOR #FFFFFF ROUGH 0.638 METAL 0.04 TEXTURE "textures/citizen_sheet.png"
+MAT eyeball_r COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_r.png"
+
+LAYER character_mesh
+MESH "CitizenRebelMale.obj" POS 0 0 0 LAYER character_mesh

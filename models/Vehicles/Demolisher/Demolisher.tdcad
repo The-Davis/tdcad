@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mw5ground/demolisher.mdl (MDL v48, skin 0)
+// Bounds: 5.579m W x 4.135m H x 9.818m L | Bones: 1 | Verts: 19663
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT dm_def COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/dm_def.png"
+MAT dm_wpn COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/dm_wpn.png"
+
+LAYER character_mesh
+MESH "Demolisher.obj" POS 0 0 0 LAYER character_mesh

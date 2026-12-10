@@ -124,6 +124,9 @@ public static class TransformService
             case RefElement r:
                 r.Position += delta;
                 break;
+            case MeshElement m:
+                m.Position += delta;
+                break;
             case GreebleElement g:
                 g.Position += delta;
                 break;
@@ -147,6 +150,9 @@ public static class TransformService
                 break;
             case RefElement r:
                 r.RotationDeg = NormalizeEuler(r.RotationDeg + deltaEulerDeg);
+                break;
+            case MeshElement m:
+                m.RotationDeg = NormalizeEuler(m.RotationDeg + deltaEulerDeg);
                 break;
             case GreebleElement g:
                 g.RotationDeg = NormalizeEuler(g.RotationDeg + deltaEulerDeg);
@@ -249,6 +255,10 @@ public static class TransformService
                 r.Position = Flip(r.Position);
                 r.RotationDeg = NormalizeEuler(FlipRot(r.RotationDeg));
                 break;
+            case MeshElement m:
+                m.Position = Flip(m.Position);
+                m.RotationDeg = NormalizeEuler(FlipRot(m.RotationDeg));
+                break;
             case GreebleElement g:
                 g.Position = Flip(g.Position);
                 g.RotationDeg = NormalizeEuler(FlipRot(g.RotationDeg));
@@ -267,6 +277,7 @@ public static class TransformService
         WedgeElement w => w.Position,
         CylElement c => c.Position,
         RefElement r => r.Position,
+        MeshElement m => m.Position,
         GreebleElement g => g.Position,
         _ => Vec3.Zero
     };

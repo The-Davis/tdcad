@@ -1,0 +1,9 @@
+﻿// Source Engine Import: models/starcraft zerg/zerg/zerg fixer/baneling.mdl (MDL v48, skin 0)
+// Bounds: 3.384m W x 2.407m H x 3.765m L | Bones: 52 | Verts: 9573
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT baneling_body COLOR #FFFFFF ROUGH 0.35 METAL 0.25 TEXTURE "textures/baneling_body.png"
+
+LAYER character_mesh
+MESH "Baneling.obj" POS 0 0 0 LAYER character_mesh

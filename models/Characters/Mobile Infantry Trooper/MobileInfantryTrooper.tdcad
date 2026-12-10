@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/npc/troopernpc.mdl (MDL v49, skin 0)
+// Bounds: 1.332m W x 1.864m H x 0.415m L | Bones: 60 | Verts: 44768
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT mi_trooper_tier_0_male COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/mi_trooper_tier_0_male.png"
+MAT mi_trooper_tier_0_helmet_male COLOR #FFFFFF ROUGH 0.675 METAL 0.04 TEXTURE "textures/mi_trooper_tier_0_helmet_male.png"
+MAT mi_skin_shiro COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/mi_skin_shiro.png"
+MAT mi_eyerefractive COLOR #8C8C8C ROUGH 0.25 METAL 0.25 TEXTURE "textures/mi_eyerefractive.png"
+MAT mi_trooper_tier_0_helmet_glass COLOR #E6E6E6 ROUGH 0.88 METAL 0.04 TEXTURE "textures/mi_trooper_tier_0_helmet_glass.png"
+
+LAYER character_mesh
+MESH "MobileInfantryTrooper.obj" POS 0 0 0 LAYER character_mesh

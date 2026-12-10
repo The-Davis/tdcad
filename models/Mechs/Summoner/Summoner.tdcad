@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/smn_clan2.mdl (MDL v48, skin 0)
+// Bounds: 8.364m W x 15.881m H x 11.915m L | Bones: 53 | Verts: 28062
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT summoner_body_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/summoner_body_woodland_arctic.png"
+MAT summoner_var_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/summoner_var_woodland_arctic.png"
+MAT summoner_glass COLOR #FFFFFF ROUGH 0.25 METAL 0.25 TEXTURE "textures/summoner_glass.png"
+MAT summoner_weapons COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/summoner_weapons.png"
+MAT summoner_missile COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/summoner_missile.png"
+
+LAYER character_mesh
+MESH "Summoner.obj" POS 0 0 0 LAYER character_mesh

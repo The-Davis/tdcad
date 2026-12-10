@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/starcraft zerg/zerg/zerg fixer/mutalisk.mdl (MDL v48, skin 0)
+// Bounds: 14.057m W x 5.629m H x 3.451m L | Bones: 28 | Verts: 6457
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT mutalisk_wings COLOR #FFFFFF ROUGH 0.35 METAL 0.25 TEXTURE "textures/mutalisk_wings.png"
+MAT mutalisk_body COLOR #FFFFFF ROUGH 0.35 METAL 0.25 TEXTURE "textures/mutalisk_body.png"
+
+LAYER character_mesh
+MESH "Mutalisk.obj" POS 0 0 0 LAYER character_mesh

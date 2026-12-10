@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/lrm_carrier4.mdl (MDL v48, skin 0)
+// Bounds: 7.846m W x 4.267m H x 4.180m L | Bones: 3 | Verts: 33621
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT carrier_body_woodland_arctic COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/carrier_body_woodland_arctic.png"
+MAT wheels COLOR #FFFFFF ROUGH 0.467 METAL 0.04 TEXTURE "textures/wheels.png"
+MAT carrier_turret_woodland_arctic COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/carrier_turret_woodland_arctic.png"
+MAT missile COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/missile.png"
+MAT tread COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/tread.png"
+
+LAYER character_mesh
+MESH "LRMCarrier.obj" POS 0 0 0 LAYER character_mesh

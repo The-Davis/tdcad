@@ -1,0 +1,14 @@
+﻿// Source Engine Import: models/npc/marine.mdl (MDL v48, skin 0)
+// Bounds: 1.362m W x 1.851m H x 0.371m L | Bones: 27 | Verts: 1583
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT teeth COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/teeth.png"
+MAT marine_standard COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/marine_standard.png"
+MAT head_banks COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/head_banks.png"
+MAT eyes_brown COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/eyes_brown.png"
+MAT helmet_standard COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/helmet_standard.png"
+MAT packs COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/packs.png"
+
+LAYER character_mesh
+MESH "LambdaMarine.obj" POS 0 0 0 LAYER character_mesh

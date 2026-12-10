@@ -1,5 +1,6 @@
 using Tdcad.Core.Document;
 using Tdcad.Core.Greebling;
+using Tdcad.Core.Interop.Mesh;
 using Tdcad.Core.Math;
 using Tdcad.Core.Parser;
 
@@ -13,7 +14,15 @@ public sealed record RenderTriangle(
     string LayerName,
     int SourceLineNumber,
     float EffectiveAlpha,
-    bool IsCutaway);
+    bool IsCutaway,
+    Vec3? N0 = null,
+    Vec3? N1 = null,
+    Vec3? N2 = null)
+{
+    public Vec3 Normal0 => N0 ?? Normal;
+    public Vec3 Normal1 => N1 ?? Normal;
+    public Vec3 Normal2 => N2 ?? Normal;
+}
 
 public sealed record RenderLine(
     Vec3 P0, Vec3 P1,
@@ -340,7 +349,77 @@ public static class SceneBuilder
                 }
                 break;
             }
+
+            case MeshElement mesh:
+            {
+                if (string.IsNullOrWhiteSpace(mesh.Target)) break;
+                string? scopeDir = !string.IsNullOrWhiteSpace(scopeDoc.FilePath) ? Path.GetDirectoryName(scopeDoc.FilePath) : null;
+                string fullObjPath = Path.IsPathRooted(mesh.Target) || string.IsNullOrWhiteSpace(scopeDir)
+                    ? mesh.Target
+                    : Path.GetFullPath(Path.Combine(scopeDir, mesh.Target.Replace('/', Path.DirectorySeparatorChar)));
+                if (!File.Exists(fullObjPath)) break;
+
+                var objMesh = WavefrontObjLoader.Load(fullObjPath);
+                Mat4 m = xform * Mat4.FromTRS(mesh.Position, mesh.RotationDeg, mesh.Scale);
+                string? effOverride = !string.IsNullOrWhiteSpace(matOverride) ? matOverride : mesh.MaterialOverride;
+
+                foreach (var tri in objMesh.Triangles)
+                {
+                    Vec3 p0 = m.TransformPoint(tri.P0);
+                    Vec3 p1 = m.TransformPoint(tri.P1);
+                    Vec3 p2 = m.TransformPoint(tri.P2);
+                    Vec3 faceNorm = Vec3.Cross(p1 - p0, p2 - p0).Normalized();
+                    if (faceNorm.LengthSquared < 1e-10) faceNorm = Vec3.UnitY;
+
+                    Vec3? n0 = tri.N0.HasValue ? TransformNormal(m, tri.N0.Value) : null;
+                    Vec3? n1 = tri.N1.HasValue ? TransformNormal(m, tri.N1.Value) : null;
+                    Vec3? n2 = tri.N2.HasValue ? TransformNormal(m, tri.N2.Value) : null;
+
+                    string triMatName = !string.IsNullOrWhiteSpace(effOverride) ? effOverride : tri.MaterialName;
+                    var triMat = scopeDoc.ResolveMaterial(triMatName);
+                    if (!scene.Materials.ContainsKey(triMat.Name))
+                        scene.Materials[triMat.Name] = triMat;
+
+                    float triEffAlpha = triMat.Alpha;
+                    bool triCutaway = triMat.IsCutaway || layer.Cutaway;
+                    if (layer.Cutaway)
+                        triEffAlpha = System.Math.Min(triEffAlpha, layer.Alpha);
+
+                    scene.Triangles.Add(new RenderTriangle(
+                        p0, p1, p2, faceNorm,
+                        tri.Uv0, tri.Uv1, tri.Uv2,
+                        triMat.Name, effectiveLayerName, topSourceLine,
+                        triEffAlpha, triCutaway,
+                        n0, n1, n2));
+
+                    ExpandBounds(scene, topSourceLine, p0, ref totalBounds);
+                    ExpandBounds(scene, topSourceLine, p1, ref totalBounds);
+                    ExpandBounds(scene, topSourceLine, p2, ref totalBounds);
+                }
+                break;
+            }
         }
+    }
+
+    private static Vec3 TransformNormal(Mat4 m, Vec3 n)
+    {
+        double c00 = m.M11 * m.M22 - m.M12 * m.M21;
+        double c01 = m.M12 * m.M20 - m.M10 * m.M22;
+        double c02 = m.M10 * m.M21 - m.M11 * m.M20;
+        double c10 = m.M02 * m.M21 - m.M01 * m.M22;
+        double c11 = m.M00 * m.M22 - m.M02 * m.M20;
+        double c12 = m.M01 * m.M20 - m.M00 * m.M21;
+        double c20 = m.M01 * m.M12 - m.M02 * m.M11;
+        double c21 = m.M02 * m.M10 - m.M00 * m.M12;
+        double c22 = m.M00 * m.M11 - m.M01 * m.M10;
+        double det = m.M00 * c00 + m.M01 * c01 + m.M02 * c02;
+        double sign = det < 0 ? -1.0 : 1.0;
+
+        Vec3 tn = new(
+            (c00 * n.X + c01 * n.Y + c02 * n.Z) * sign,
+            (c10 * n.X + c11 * n.Y + c12 * n.Z) * sign,
+            (c20 * n.X + c21 * n.Y + c22 * n.Z) * sign);
+        return tn.LengthSquared > 1e-12 ? tn.Normalized() : Vec3.UnitY;
     }
 
     private static void EmitBox(

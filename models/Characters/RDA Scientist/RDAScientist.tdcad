@@ -1,0 +1,24 @@
+﻿// Source Engine Import: models/player/rda/rda_scientist_labcoat.mdl (MDL v48, skin 0)
+// Bounds: 1.007m W x 1.843m H x 0.386m L | Bones: 59 | Verts: 12972
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT scientist_eye_l COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/scientist_eye_l.png"
+MAT scientist_eye_r COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/scientist_eye_l.png"
+MAT scientist_face_01 COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/scientist_face_01.png"
+MAT scientist_hands_a_col COLOR #FFFFFF ROUGH 0.556 METAL 0.04 TEXTURE "textures/scientist_hands_a_col.png"
+MAT scientist_upperbody_b_col COLOR #FFFFFF ROUGH 0.556 METAL 0.04 TEXTURE "textures/scientist_upperbody_b_col.png"
+MAT scientist_lowerbody_b_col COLOR #FFFFFF ROUGH 0.556 METAL 0.04 TEXTURE "textures/scientist_lowerbody_b_col.png"
+MAT mark_scientist_rda_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_emblem.png"
+MAT mark_scientist_rda_letters COLOR #0E1825 ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_letters.png"
+MAT mark_scientist_rda_back_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_back_emblem.png"
+MAT mark_scientist_rda_back_company_name COLOR #0E1825 ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_back_company_name.png"
+MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mask_glass_mesh.png"
+MAT mask_rubber COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/mask_rubber.png"
+MAT mark_rda_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_emblem.png"
+MAT mark_rda_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_scientist_rda_back_company_name.png"
+MAT r14_left_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+MAT r14_right_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+
+LAYER character_mesh
+MESH "RDAScientist.obj" POS 0 0 0 LAYER character_mesh

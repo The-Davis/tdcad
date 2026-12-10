@@ -1,0 +1,14 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/zoanthrope.mdl (MDL v49, skin 0)
+// Bounds: 2.099m W x 5.375m H x 2.533m L | Bones: 74 | Verts: 30912
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT default_ch_zoanthrope_acc_01 COLOR #8F8F8F ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_acc_01.png"
+MAT default_ch_zoanthrope_head_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_head_01.png"
+MAT default_ch_zoanthrope_acc_03 COLOR #8F8F8F ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_acc_03.png"
+MAT default_ch_zoanthrope_body_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_body_01.png"
+MAT default_ch_zoanthrope_tail_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_tail_01.png"
+MAT default_ch_zoanthrope_back_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_zoanthrope_back_01.png"
+
+LAYER character_mesh
+MESH "Zoanthrope.obj" POS 0 0 0 LAYER character_mesh

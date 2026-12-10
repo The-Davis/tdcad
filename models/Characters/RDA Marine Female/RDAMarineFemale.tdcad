@@ -1,0 +1,25 @@
+﻿// Source Engine Import: models/player/rda/rda_soldier_marine_female.mdl (MDL v48, skin 0)
+// Bounds: 1.058m W x 1.806m H x 0.365m L | Bones: 50 | Verts: 14127
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT marine_legs COLOR #FFFFFF ROUGH 0.453 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/marine_legs.png"
+MAT marine_pants COLOR #FFFFFF ROUGH 0.86 METAL 0.04 TEXTURE "textures/marine_pants.png"
+MAT marine_femalemarine_vest COLOR #FFFFFF ROUGH 0.453 METAL 0.25 TEXTURE "textures/marine_femalemarine_vest.png"
+MAT mark_rda_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_emblem.png"
+MAT mark_rda_letters COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_letters.png"
+MAT mark_rda_back_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_emblem.png"
+MAT mark_rda_back_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_company_name.png"
+MAT marine_female_marine_b COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/marine_female_marine_b.png"
+MAT marine_female_marine_b_eyelash COLOR #1A1A1A ROUGH 0.72 METAL 0.04 TEXTURE "textures/marine_female_marine_b_eyelash.png"
+MAT marine_femalemarine_arms_black COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/marine_femalemarine_arms_black.png"
+MAT marine_armour COLOR #FFFFFF ROUGH 0.453 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/marine_armour.png"
+MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mask_glass_mesh.png"
+MAT mask_rubber COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/mask_rubber.png"
+MAT mark_rda_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_company_name.png"
+MAT hair_cus119_cus_119_haircap COLOR #FFFFFF ROUGH 0.58 METAL 0.04 TEXTURE "textures/hair_cus119_cus_119_haircap.png"
+MAT r14_left_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+MAT r14_right_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+
+LAYER character_mesh
+MESH "RDAMarineFemale.obj" POS 0 0 0 LAYER character_mesh
