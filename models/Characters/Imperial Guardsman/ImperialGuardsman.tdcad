@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/bloocobalt/dow/guardsman.mdl (MDL v48, skin 0)
+// Bounds: 1.330m W x 1.855m H x 0.427m L | Bones: 58 | Verts: 3701
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT arms COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/arms.png"
+MAT guardig_armour_a_dif COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/guardig_armour_a_dif.png"
+MAT ig_trooper_a_dif COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/ig_trooper_a_dif.png"
+MAT bayonet COLOR #FFFFFF ROUGH 0.25 METAL 0.04 TEXTURE "textures/bayonet.png"
+MAT ig_trooper_common_a_dif COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/ig_trooper_common_a_dif.png"
+
+LAYER character_mesh
+MESH "ImperialGuardsman.obj" POS 0 0 0 LAYER character_mesh

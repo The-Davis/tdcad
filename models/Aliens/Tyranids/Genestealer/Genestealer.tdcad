@@ -1,0 +1,11 @@
+﻿// Source Engine Import: models/fronko/tyranids/genestealer.mdl (MDL v48, skin 0)
+// Bounds: 2.097m W x 1.825m H x 1.869m L | Bones: 55 | Verts: 2757
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT genestealer_body COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/genestealer_body.png"
+MAT genestealer_scything_talons COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/genestealer_scything_talons.png"
+MAT genestealer_head COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/genestealer_head.png"
+
+LAYER character_mesh
+MESH "Genestealer.obj" POS 0 0 0 LAYER character_mesh

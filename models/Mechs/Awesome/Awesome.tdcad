@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mrfunreal/mechwarrior_online/awesome.mdl (MDL v48, skin 0)
+// Bounds: 12.906m W x 18.123m H x 6.099m L | Bones: 18 | Verts: 18872
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT awesome_body_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/awesome_body_dif.png"
+MAT awesome_windsheild_dif COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/awesome_windsheild_dif.png"
+
+LAYER character_mesh
+MESH "Awesome.obj" POS 0 0 0 LAYER character_mesh

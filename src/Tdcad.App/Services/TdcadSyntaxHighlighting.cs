@@ -44,6 +44,7 @@ public static class TdcadSyntaxHighlighting
               <Word>WEDGE</Word>
               <Word>CYL</Word>
               <Word>REF</Word>
+              <Word>MESH</Word>
               <Word>GREEBLE</Word>
             </Keywords>
 

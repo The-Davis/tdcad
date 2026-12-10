@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text;
 using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
+using Tdcad.Core.Interop.SourceEngine;
 
 if (args.Length == 0 || args[0] is "-h" or "--help")
 {
@@ -18,6 +19,14 @@ string? GetArg(string name, string? fallback = null)
     return fallback;
 }
 bool HasFlag(string name) => args.Any(a => a.Equals(name, StringComparison.OrdinalIgnoreCase));
+List<string> GetAllArgs(string name)
+{
+    var list = new List<string>();
+    for (int i = 1; i < args.Length - 1; i++)
+        if (args[i].Equals(name, StringComparison.OrdinalIgnoreCase))
+            list.Add(args[i + 1]);
+    return list;
+}
 
 string libRoot = GetArg("--ldraw", "ldraw")!;
 double scale = double.TryParse(GetArg("--scale", "0.10"), NumberStyles.Float, CultureInfo.InvariantCulture, out double sc) ? sc : 0.10;
@@ -588,6 +597,89 @@ switch (command)
         return 2;
     }
 
+    case "source-scan":
+    {
+        string gmodDir = GetArg("--gmod", @"C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod")!;
+        string workshopDir = GetArg("--workshop", @"C:\Program Files (x86)\Steam\steamapps\workshop\content\4000")!;
+        string? filter = GetArg("--filter");
+        int maxCount = int.TryParse(GetArg("--max"), out int mc) ? mc : 50;
+
+        var entries = SourceCatalogScanner.Scan(gmodDir, workshopDir, filter);
+        Console.WriteLine($"Source Engine Catalog Scan ({entries.Count} matching packs, filter='{filter ?? "*"}'):");
+        foreach (var e in entries.Take(maxCount))
+        {
+            Console.WriteLine($"  [{e.SourceKind,-13}] [{e.AddonId,-10}] {e.AddonName} ({e.ModelPaths.Count} mdls) -> {e.ArchivePath}");
+            foreach (string m in e.ModelPaths.Take(8))
+                Console.WriteLine($"      {m}");
+            if (e.ModelPaths.Count > 8)
+                Console.WriteLine($"      ... (+{e.ModelPaths.Count - 8} more)");
+        }
+        return 0;
+    }
+
+    case "source-import":
+    {
+        string? mdlPath = GetArg("--model");
+        if (string.IsNullOrWhiteSpace(mdlPath))
+        {
+            Console.Error.WriteLine("Missing --model <models/.../char.mdl>");
+            return 2;
+        }
+        string gmodDir = GetArg("--gmod", @"C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod")!;
+        string? archive = GetArg("--archive");
+        string? outDir = GetArg("--out");
+        string? modelName = GetArg("--name");
+        int skinIdx = int.TryParse(GetArg("--skin", "0"), out int si) ? si : 0;
+        double yawDeg = double.TryParse(GetArg("--yaw", "0"), NumberStyles.Float, CultureInfo.InvariantCulture, out double yd) ? yd : 0.0;
+        double unitScale = double.TryParse(GetArg("--scale", "0.0254"), NumberStyles.Float, CultureInfo.InvariantCulture, out double us) ? us : 0.0254;
+        bool noNormals = HasFlag("--no-normals");
+
+        string stem = string.IsNullOrWhiteSpace(modelName) ? Path.GetFileNameWithoutExtension(mdlPath) : modelName;
+        outDir ??= Path.Combine("models", "Characters", stem);
+
+        using var fs = new SourceFileSystem();
+        if (!string.IsNullOrWhiteSpace(archive))
+            fs.MountPath(archive);
+        foreach (string extra in GetAllArgs("--mount"))
+            fs.MountPath(extra);
+        if (Directory.Exists(gmodDir))
+            fs.MountGarrysModDefaults(gmodDir);
+
+        var importOpts = new SourceImportOptions
+        {
+            ModelVirtualPath = mdlPath,
+            OutputDirectory = Path.GetFullPath(outDir),
+            ModelName = modelName,
+            SkinIndex = skinIdx,
+            ScaleMetersPerUnit = unitScale,
+            YawOffsetDeg = yawDeg,
+            GroundToOrigin = true,
+            ExportNormalMaps = !noNormals
+        };
+
+        string? bgArg = GetArg("--bodygroups");
+        if (!string.IsNullOrWhiteSpace(bgArg))
+        {
+            foreach (string pair in bgArg.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+            {
+                int eq = pair.IndexOf('=');
+                if (eq > 0 && int.TryParse(pair[(eq + 1)..], out int subIdx))
+                    importOpts.BodygroupSelections[pair[..eq].Trim()] = subIdx;
+            }
+        }
+
+        var rep = SourceModelImporter.Import(fs, importOpts);
+        Console.WriteLine($"Imported Source Model '{rep.ModelName}' -> {rep.TdcadPath}");
+        Console.WriteLine($"  Source:    {rep.SourceMdlPath}");
+        Console.WriteLine($"  Mesh:      {rep.VertexCount:N0} verts | {rep.TriangleCount:N0} tris | {rep.BoneCount} bones");
+        Console.WriteLine($"  Materials: {rep.MaterialsResolved} resolved ({rep.WrittenTextures.Count} PNGs written)");
+        Console.WriteLine($"  Bounds:    {rep.BoundsMeters.Size.X:0.000}m W x {rep.BoundsMeters.Size.Y:0.000}m H x {rep.BoundsMeters.Size.Z:0.000}m L");
+        Console.WriteLine($"  Rig JSON:  {rep.RigPath}");
+        if (rep.MissingMaterials.Count > 0)
+            Console.WriteLine($"  Missing Materials ({rep.MissingMaterials.Count}): {string.Join(", ", rep.MissingMaterials)}");
+        return 0;
+    }
+
     default:
         Console.Error.WriteLine($"Unknown command '{command}'.");
         PrintHelp();
@@ -632,5 +724,7 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- sabutai-modernize [--dir "Models\Aircraft\Sabutai"] [--weapons-dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- sparrowhawk-modernize [--dir "Models\Aircraft\Sparrowhawk"] [--weapons-dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
+          dotnet run --project src/Tdcad.LDrawCli -- source-scan [--gmod <dir>] [--workshop <dir>] [--filter <text>] [--max N]
+          dotnet run --project src/Tdcad.LDrawCli -- source-import --model <models/...mdl> [--archive <gma/bin/vpk/dir>] [--mount <extra>] [--gmod <dir>] [--out <dir>] [--name <Name>] [--skin 0] [--bodygroups "bp=1,..."] [--yaw 0] [--scale 0.0254]
         """);
 }

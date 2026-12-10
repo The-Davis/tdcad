@@ -1,0 +1,17 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/carnifex.mdl (MDL v49, skin 0)
+// Bounds: 4.845m W x 4.024m H x 8.307m L | Bones: 121 | Verts: 190749
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT default_ch_carnifex_tail_01 COLOR #B2B2B2 ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_tail_01.png"
+MAT default_ch_carnifex_body_chitin_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_body_chitin_01.png"
+MAT default_ch_carnifex_body_thorn_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_body_thorn_01.png"
+MAT default_ch_carnifex_body_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_body_01.png"
+MAT default_ch_carnifex_limb_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_limb_01.png"
+MAT default_ch_carnifex_blade_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_blade_01.png"
+MAT default_ch_carnifex_joint_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_joint_01.png"
+MAT default_ch_carnifex_arms_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_arms_01.png"
+MAT default_ch_carnifex_head_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_carnifex_head_01.png"
+
+LAYER character_mesh
+MESH "Carnifex.obj" POS 0 0 0 LAYER character_mesh

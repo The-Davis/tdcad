@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mrfunreal/mechwarrior_online/raven.mdl (MDL v48, skin 0)
+// Bounds: 6.771m W x 12.132m H x 8.737m L | Bones: 10 | Verts: 20513
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT raven_applejack_a_body_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/raven_applejack_a_body_dif.png"
+MAT raven_window_dif COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/raven_window_dif.png"
+
+LAYER character_mesh
+MESH "Raven.obj" POS 0 0 0 LAYER character_mesh

@@ -1,0 +1,9 @@
+﻿// Source Engine Import: models/starcraft zerg/zerg/zerg fixer/hydralisk.mdl (MDL v48, skin 0)
+// Bounds: 4.733m W x 3.695m H x 6.968m L | Bones: 46 | Verts: 9682
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT hydralisk_body COLOR #FFFFFF ROUGH 0.282 METAL 0.25 TEXTURE "textures/hydralisk_body.png"
+
+LAYER character_mesh
+MESH "Hydralisk.obj" POS 0 0 0 LAYER character_mesh

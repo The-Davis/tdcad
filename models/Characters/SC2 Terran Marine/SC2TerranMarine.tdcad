@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/starcraft/playermodels/marine.mdl (MDL v48, skin 0)
+// Bounds: 1.350m W x 1.711m H x 0.825m L | Bones: 53 | Verts: 6939
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT marinebody1_blue COLOR #FFFFFF ROUGH 0.675 METAL 0.25 TEXTURE "textures/marinebody1_blue.png"
+MAT marinebody2_blue COLOR #FFFFFF ROUGH 0.675 METAL 0.25 TEXTURE "textures/marinebody2_blue.png"
+MAT marine_blastshield COLOR #FFFFFF ROUGH 0.25 METAL 0.25 TEXTURE "textures/marine_blastshield.png"
+MAT lightray COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/lightray.png"
+MAT lensflare COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/lensflare.png"
+
+LAYER character_mesh
+MESH "SC2TerranMarine.obj" POS 0 0 0 LAYER character_mesh

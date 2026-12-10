@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mrfunreal/mechwarrior_online/dragon.mdl (MDL v48, skin 0)
+// Bounds: 15.824m W x 16.517m H x 9.993m L | Bones: 12 | Verts: 24083
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT dragon_body_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/dragon_body_dif.png"
+MAT dragon_window_dif COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/dragon_window_dif.png"
+
+LAYER character_mesh
+MESH "Dragon.obj" POS 0 0 0 LAYER character_mesh

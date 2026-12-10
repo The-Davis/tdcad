@@ -144,9 +144,9 @@ public static class GltfExporter
 
             foreach (var tri in tris)
             {
-                WriteVertex(tri.P0, tri.Normal, tri.Uv0);
-                WriteVertex(tri.P1, tri.Normal, tri.Uv1);
-                WriteVertex(tri.P2, tri.Normal, tri.Uv2);
+                WriteVertex(tri.P0, tri.Normal0, tri.Uv0);
+                WriteVertex(tri.P1, tri.Normal1, tri.Uv1);
+                WriteVertex(tri.P2, tri.Normal2, tri.Uv2);
             }
 
             int posBv = AddBufferView(posBytes, 34962);

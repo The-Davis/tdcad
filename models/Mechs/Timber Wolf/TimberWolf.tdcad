@@ -1,0 +1,11 @@
+﻿// Source Engine Import: models/mrfunreal/mechwarrior_online/madcat_timberwolf.mdl (MDL v48, skin 0)
+// Bounds: 12.032m W x 16.663m H x 8.210m L | Bones: 30 | Verts: 23531
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT timberwolf_body_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/timberwolf_body_dif.png"
+MAT timberwolf_variant_dif COLOR #FFFFFF ROUGH 0.453 METAL 0.04 TEXTURE "textures/timberwolf_variant_dif.png"
+MAT timberwolf_window_dif COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/timberwolf_window_dif.png"
+
+LAYER character_mesh
+MESH "TimberWolf.obj" POS 0 0 0 LAYER character_mesh

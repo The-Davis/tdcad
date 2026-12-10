@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/warrior.mdl (MDL v49, skin 0)
+// Bounds: 1.873m W x 2.754m H x 4.244m L | Bones: 107 | Verts: 35043
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT default_ch_tyranid_torso COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_tyranid_torso.png"
+MAT default_ch_tyranid_acc_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_tyranid_acc_01.png"
+MAT default_ch_tyranid_head COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_tyranid_head.png"
+MAT default_ch_tyranid_acc_02 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_tyranid_acc_02.png"
+MAT default_ch_tyranid_legs COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_tyranid_legs.png"
+
+LAYER character_mesh
+MESH "TyranidWarrior.obj" POS 0 0 0 LAYER character_mesh

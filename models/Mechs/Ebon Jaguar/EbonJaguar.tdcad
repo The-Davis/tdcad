@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/ebj_clan1.mdl (MDL v48, skin 0)
+// Bounds: 8.815m W x 14.824m H x 13.245m L | Bones: 58 | Verts: 36854
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT ebonjaguar_body_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/ebonjaguar_body_woodland_arctic.png"
+MAT ebonjaguar_glass COLOR #FFFFFF ROUGH 0.25 METAL 0.25 TEXTURE "textures/ebonjaguar_glass.png"
+MAT ebonjaguar_var_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/ebonjaguar_var_woodland_arctic.png"
+MAT ebonjaguar_weapons COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/ebonjaguar_weapons.png"
+MAT ebonjaguar_missile COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/ebonjaguar_missile.png"
+
+LAYER character_mesh
+MESH "EbonJaguar.obj" POS 0 0 0 LAYER character_mesh

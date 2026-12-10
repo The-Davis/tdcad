@@ -130,9 +130,9 @@ public sealed class GlFilmRenderer : IDisposable
                     entry = (mat, alphaKey / 100f, new List<float>(256));
                 }
 
-                AddMeshVert(entry.Verts, tri.P0, tri.Normal, tri.Uv0);
-                AddMeshVert(entry.Verts, tri.P1, tri.Normal, tri.Uv1);
-                AddMeshVert(entry.Verts, tri.P2, tri.Normal, tri.Uv2);
+                AddMeshVert(entry.Verts, tri.P0, tri.Normal0, tri.Uv0);
+                AddMeshVert(entry.Verts, tri.P1, tri.Normal1, tri.Uv1);
+                AddMeshVert(entry.Verts, tri.P2, tri.Normal2, tri.Uv2);
                 batchMap[key] = entry;
             }
 
@@ -1072,6 +1072,7 @@ public sealed class GlFilmRenderer : IDisposable
             vec4 texSample = (uHasTex == 1) ? texture(uTex, vUv * uTile) : vec4(1.0);
             vec3 baseColor = ((uHasTex == 1) ? texSample.rgb : uColor.rgb) * (uEmissiveOverride.z * uGlobalScales.y);
             float alpha = uColor.a * ((uHasTex == 1) ? texSample.a : 1.0);
+            if (alpha < 0.02) discard;
             float rough = clamp(uPbr.x, 0.06, 0.98);
             float metal = clamp(uPbr.y, 0.0, 1.0);
             float emissive = (uPbr.z * uEmissiveOverride.x * uGlobalScales.x) + uEmissiveOverride.y;

@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mw5ships/jagatai_human.mdl (MDL v48, skin 0)
+// Bounds: 54.382m W x 14.919m H x 50.340m L | Bones: 1 | Verts: 25534
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT jagatai COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/jagatai.png"
+MAT jagatai_glow COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/jagatai_glow.png"
+
+LAYER character_mesh
+MESH "Jagatai.obj" POS 0 0 0 LAYER character_mesh

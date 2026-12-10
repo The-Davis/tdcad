@@ -114,6 +114,14 @@ public static class TdcadSerializer
                 AppendLayer(sb, r.Layer);
                 break;
 
+            case MeshElement m:
+                sb.Append($"MESH {QuoteIfNeeded(m.Target)} POS {F3(m.Position)}");
+                if (IsNonZero(m.RotationDeg)) sb.Append($" ROT {F3(m.RotationDeg)}");
+                if (IsNonOne(m.Scale)) sb.Append($" SCALE {F3(m.Scale)}");
+                if (!string.IsNullOrWhiteSpace(m.MaterialOverride)) sb.Append($" MAT {m.MaterialOverride}");
+                AppendLayer(sb, m.Layer);
+                break;
+
             case GreebleElement g:
                 sb.Append($"GREEBLE {g.Material} POS {F3(g.Position)} SIZE {F3(g.Size)}");
                 if (IsNonZero(g.RotationDeg)) sb.Append($" ROT {F3(g.RotationDeg)}");

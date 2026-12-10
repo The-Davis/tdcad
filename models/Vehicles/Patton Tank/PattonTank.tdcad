@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mw5ground/patton.mdl (MDL v48, skin 0)
+// Bounds: 4.184m W x 2.817m H x 7.459m L | Bones: 1 | Verts: 19574
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT pt_def COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/pt_def.png"
+MAT pt_wpn COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/pt_wpn.png"
+
+LAYER character_mesh
+MESH "PattonTank.obj" POS 0 0 0 LAYER character_mesh

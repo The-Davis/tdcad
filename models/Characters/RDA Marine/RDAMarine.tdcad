@@ -1,0 +1,24 @@
+﻿// Source Engine Import: models/player/rda/rda_soldier_marine.mdl (MDL v48, skin 0)
+// Bounds: 1.076m W x 1.836m H x 0.392m L | Bones: 50 | Verts: 13912
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT marine_legs COLOR #FFFFFF ROUGH 0.453 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/marine_legs.png"
+MAT marine_shirt COLOR #FFFFFF ROUGH 0.86 METAL 0.04 TEXTURE "textures/marine_shirt.png"
+MAT marine_pants COLOR #FFFFFF ROUGH 0.86 METAL 0.04 TEXTURE "textures/marine_pants.png"
+MAT marine_armour COLOR #FFFFFF ROUGH 0.453 METAL 0.04 EMISSIVE 1.5 TEXTURE "textures/marine_armour.png"
+MAT mark_rda_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_emblem.png"
+MAT mark_rda_letters COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_letters.png"
+MAT mark_rda_back_emblem COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_emblem.png"
+MAT mark_rda_back_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_company_name.png"
+MAT marine_alexhead COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/marine_alexhead.png"
+MAT marine_barearm COLOR #FFFFFF ROUGH 0.395 METAL 0.25 TEXTURE "textures/marine_barearm.png"
+MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mask_glass_mesh.png"
+MAT mask_rubber COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/mask_rubber.png"
+MAT mark_rda_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_company_name.png"
+MAT hair_cus119_cus_119_haircap COLOR #FFFFFF ROUGH 0.58 METAL 0.04 TEXTURE "textures/hair_cus119_cus_119_haircap.png"
+MAT r14_left_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+MAT r14_right_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
+
+LAYER character_mesh
+MESH "RDAMarine.obj" POS 0 0 0 LAYER character_mesh

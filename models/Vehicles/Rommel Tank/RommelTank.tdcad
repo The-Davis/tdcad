@@ -1,0 +1,12 @@
+﻿// Source Engine Import: models/mw5/rommel4.mdl (MDL v48, skin 0)
+// Bounds: 8.329m W x 3.129m H x 4.649m L | Bones: 4 | Verts: 26699
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT rommel_body_woodland_arctic COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/rommel_body_woodland_arctic.png"
+MAT tread COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/tread.png"
+MAT weapons COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/weapons.png"
+MAT missile COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/missile.png"
+
+LAYER character_mesh
+MESH "RommelTank.obj" POS 0 0 0 LAYER character_mesh

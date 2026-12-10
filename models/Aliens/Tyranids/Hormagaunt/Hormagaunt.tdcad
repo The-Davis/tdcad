@@ -1,0 +1,12 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/hormagaunt.mdl (MDL v49, skin 0)
+// Bounds: 1.726m W x 1.394m H x 3.873m L | Bones: 55 | Verts: 27430
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT chitin_ch_hormagaunt_acc_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/chitin_ch_hormagaunt_acc_01.png"
+MAT default_ch_hormagaunt_head COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_head.png"
+MAT default_ch_hormagaunt_torso COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_torso.png"
+MAT default_ch_hormagaunt_legs COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_hormagaunt_legs.png"
+
+LAYER character_mesh
+MESH "Hormagaunt.obj" POS 0 0 0 LAYER character_mesh

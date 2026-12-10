@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/dwf_clan2.mdl (MDL v48, skin 0)
+// Bounds: 9.429m W x 16.674m H x 12.411m L | Bones: 56 | Verts: 34104
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT direwolf_body_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/direwolf_body_woodland_arctic.png"
+MAT direwolf_var_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/direwolf_var_woodland_arctic.png"
+MAT direwolf_glass COLOR #FFFFFF ROUGH 0.25 METAL 0.25 TEXTURE "textures/direwolf_glass.png"
+MAT direwolf_weapons COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/direwolf_weapons.png"
+MAT direwolf_missile COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/direwolf_missile.png"
+
+LAYER character_mesh
+MESH "DireWolf.obj" POS 0 0 0 LAYER character_mesh

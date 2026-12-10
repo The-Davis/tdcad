@@ -1,0 +1,10 @@
+﻿// Source Engine Import: models/mw5/hetzer6.mdl (MDL v48, skin 0)
+// Bounds: 6.789m W x 3.875m H x 3.985m L | Bones: 10 | Verts: 37776
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT hetzer_body_woodland_arctic COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/hetzer_body_woodland_arctic.png"
+MAT hetzer_weapons COLOR #FFFFFF ROUGH 0.498 METAL 0.04 TEXTURE "textures/hetzer_weapons.png"
+
+LAYER character_mesh
+MESH "Hetzer.obj" POS 0 0 0 LAYER character_mesh

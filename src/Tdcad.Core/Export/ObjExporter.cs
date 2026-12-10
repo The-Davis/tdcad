@@ -46,9 +46,9 @@ public static class ObjExporter
             obj.AppendLine($"vt {F(tri.Uv1.X)} {F(tri.Uv1.Y)}");
             obj.AppendLine($"vt {F(tri.Uv2.X)} {F(tri.Uv2.Y)}");
 
-            obj.AppendLine($"vn {F(tri.Normal.X)} {F(tri.Normal.Y)} {F(tri.Normal.Z)}");
-            obj.AppendLine($"vn {F(tri.Normal.X)} {F(tri.Normal.Y)} {F(tri.Normal.Z)}");
-            obj.AppendLine($"vn {F(tri.Normal.X)} {F(tri.Normal.Y)} {F(tri.Normal.Z)}");
+            obj.AppendLine($"vn {F(tri.Normal0.X)} {F(tri.Normal0.Y)} {F(tri.Normal0.Z)}");
+            obj.AppendLine($"vn {F(tri.Normal1.X)} {F(tri.Normal1.Y)} {F(tri.Normal1.Z)}");
+            obj.AppendLine($"vn {F(tri.Normal2.X)} {F(tri.Normal2.Y)} {F(tri.Normal2.Z)}");
 
             int a = vIndex, b = vIndex + 1, c = vIndex + 2;
             obj.AppendLine($"f {a}/{a}/{a} {b}/{b}/{b} {c}/{c}/{c}");

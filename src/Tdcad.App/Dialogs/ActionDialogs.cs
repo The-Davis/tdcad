@@ -1972,6 +1972,141 @@ public static class ActionDialogs
         return null;
     }
 
+    public sealed record SourceModelGuiRequest(
+        string? ArchivePath,
+        string GmodDir,
+        string ModelVirtualPath,
+        string OutputDir,
+        string ModelName,
+        int SkinIndex,
+        double YawOffsetDeg);
+
+    public static SourceModelGuiRequest? ShowImportSourceModelDialog(
+        Window owner,
+        string defaultGmodDir,
+        string defaultWorkshopDir,
+        string defaultOutRoot)
+    {
+        var win = CreateBaseDialog(owner, "Import Source Engine / Garry's Mod Model (.gma / .bin / .vpk)", 580, 520);
+        var grid = new Grid();
+        for (int i = 0; i < 10; i++) grid.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(165) });
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+
+        var gmodBox = AddLabeledTextBox(grid, 0, "GMod Install Folder:", defaultGmodDir);
+
+        var archRow = new DockPanel { LastChildFill = true, Margin = new Thickness(0, 3, 0, 3) };
+        var browseBtn = new Button { Content = "Browse Archive...", Padding = new Thickness(8, 2, 8, 2), Margin = new Thickness(6, 0, 0, 0) };
+        DockPanel.SetDock(browseBtn, Dock.Right);
+        string defaultVpk = File.Exists(Path.Combine(defaultGmodDir, "..", "sourceengine", "hl2_misc_dir.vpk"))
+            ? Path.GetFullPath(Path.Combine(defaultGmodDir, "..", "sourceengine", "hl2_misc_dir.vpk"))
+            : "";
+        var archiveBox = new TextBox { Text = defaultVpk };
+        archRow.Children.Add(browseBtn);
+        archRow.Children.Add(archiveBox);
+        AddRowControl(grid, 1, "Source Archive (.gma/.bin/.vpk):", archRow);
+
+        var filterBox = AddLabeledTextBox(grid, 2, "Filter Models:", "");
+        var modelCombo = new ComboBox { IsEditable = true, Margin = new Thickness(0, 3, 0, 3) };
+        AddRowControl(grid, 3, "Model (.mdl path):", modelCombo);
+
+        var nameBox = AddLabeledTextBox(grid, 4, "Character Name:", "ImportedCharacter");
+        var outBox = AddLabeledTextBox(grid, 5, "Output Directory:", Path.Combine(defaultOutRoot, "ImportedCharacter"));
+        var skinBox = AddLabeledTextBox(grid, 6, "Skin Index:", "0");
+        var yawBox = AddLabeledTextBox(grid, 7, "Yaw Offset (deg):", "0");
+
+        var note = new TextBlock
+        {
+            Text = "Tip: Select any Steam Workshop .gma or _legacy.bin (in steamapps/workshop/content/4000) or base VPK. Textures, materials (.tdcad), smooth mesh (.obj), and skeleton weights (.rig.json) are all extracted automatically.",
+            FontSize = 11.5,
+            TextWrapping = TextWrapping.Wrap,
+            Margin = new Thickness(0, 6, 0, 4)
+        };
+        Grid.SetRow(note, 8); Grid.SetColumn(note, 0); Grid.SetColumnSpan(note, 2);
+        grid.Children.Add(note);
+
+        List<string> loadedModels = [];
+        void RefreshArchiveModels()
+        {
+            loadedModels.Clear();
+            string archPath = archiveBox.Text.Trim();
+            if (!string.IsNullOrWhiteSpace(archPath) && (File.Exists(archPath) || Directory.Exists(archPath)))
+            {
+                try
+                {
+                    using var fs = new Core.Interop.SourceEngine.SourceFileSystem();
+                    var arch = fs.MountPath(archPath);
+                    loadedModels = arch.Files
+                        .Where(f => f.EndsWith(".mdl", StringComparison.OrdinalIgnoreCase))
+                        .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
+                        .ToList();
+                }
+                catch { }
+            }
+            ApplyFilter();
+        }
+
+        void ApplyFilter()
+        {
+            string flt = filterBox.Text.Trim();
+            var filtered = string.IsNullOrWhiteSpace(flt)
+                ? loadedModels
+                : loadedModels.Where(m => m.Contains(flt, StringComparison.OrdinalIgnoreCase)).ToList();
+            modelCombo.ItemsSource = filtered;
+            if (filtered.Count > 0)
+            {
+                modelCombo.SelectedIndex = 0;
+                string stem = Path.GetFileNameWithoutExtension(filtered[0]);
+                nameBox.Text = stem;
+                outBox.Text = Path.Combine(defaultOutRoot, stem);
+            }
+        }
+
+        filterBox.TextChanged += (_, _) => ApplyFilter();
+        modelCombo.SelectionChanged += (_, _) =>
+        {
+            if (modelCombo.SelectedItem is string sel && !string.IsNullOrWhiteSpace(sel))
+            {
+                string stem = Path.GetFileNameWithoutExtension(sel);
+                nameBox.Text = stem;
+                outBox.Text = Path.Combine(defaultOutRoot, stem);
+            }
+        };
+        browseBtn.Click += (_, _) =>
+        {
+            var ofd = new Microsoft.Win32.OpenFileDialog
+            {
+                Title = "Select Garry's Mod Addon or VPK Archive",
+                Filter = "Source Archives (*.gma;*.bin;*.vpk)|*.gma;*.bin;*.vpk|All Files (*.*)|*.*"
+            };
+            if (Directory.Exists(defaultWorkshopDir)) ofd.InitialDirectory = defaultWorkshopDir;
+            else if (Directory.Exists(defaultGmodDir)) ofd.InitialDirectory = defaultGmodDir;
+            if (ofd.ShowDialog(win) == true)
+            {
+                archiveBox.Text = ofd.FileName;
+                RefreshArchiveModels();
+            }
+        };
+
+        RefreshArchiveModels();
+        AttachScrollableContentWithOkCancel(win, grid);
+
+        if (win.ShowDialog() == true)
+        {
+            string mdlPath = modelCombo.Text.Trim();
+            if (string.IsNullOrWhiteSpace(mdlPath)) return null;
+            return new SourceModelGuiRequest(
+                string.IsNullOrWhiteSpace(archiveBox.Text) ? null : archiveBox.Text.Trim(),
+                gmodBox.Text.Trim(),
+                mdlPath,
+                outBox.Text.Trim(),
+                nameBox.Text.Trim(),
+                (int)System.Math.Max(0, ParseD(skinBox.Text, 0)),
+                ParseD(yawBox.Text, 0));
+        }
+        return null;
+    }
+
     private static Window CreateBaseDialog(Window owner, string title, double width, double height)
     {
         double maxH = System.Math.Max(480, SystemParameters.WorkArea.Height * 0.86);

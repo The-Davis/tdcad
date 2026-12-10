@@ -16,6 +16,7 @@
                 <MenuItem Header="_New Model" InputGestureText="Ctrl+N" Click="NewFile_Click"/>
                 <MenuItem Header="_Open .tdcad..." InputGestureText="Ctrl+O" Click="OpenFile_Click"/>
                 <MenuItem Header="_Import LDraw Model (.ldr / .mpd)..." Click="ImportLDraw_Click"/>
+                <MenuItem Header="Import _Source Engine / GMod Model (.mdl / .gma / .vpk)..." Click="ImportSourceModel_Click"/>
                 <MenuItem Header="Load Sci-Fi _Sample (Corvette)" Click="LoadSample_Click"/>
                 <Separator/>
                 <MenuItem Header="_Save" InputGestureText="Ctrl+S" Click="SaveFile_Click"/>
@@ -53,6 +54,7 @@
                 <MenuItem Header="_Cylinder (CYL)" Click="InsertCyl_Click"/>
                 <Separator/>
                 <MenuItem Header="External _Sub-Model File (REF)..." Click="InsertExternalRef_Click"/>
+                <MenuItem Header="External _Mesh File (.obj) (MESH)..." Click="InsertExternalMesh_Click"/>
                 <MenuItem Header="_Greeble Surface Patch..." Click="InsertGreeble_Click"/>
                 <MenuItem Header="Pipe / _Conduit from Selected Points" Click="BuildPipeFromPts_Click"/>
             </MenuItem>

@@ -1,0 +1,16 @@
+﻿// Source Engine Import: models/ouch/wh40k/sm2/lictor.mdl (MDL v49, skin 0)
+// Bounds: 3.060m W x 3.889m H x 4.939m L | Bones: 76 | Verts: 70911
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT skin_ch_lictor_head_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/skin_ch_lictor_head_01.png"
+MAT skin_ch_lictor_torso_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/skin_ch_lictor_torso_01.png"
+MAT default_ch_lictor_armor_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_lictor_armor_01.png"
+MAT default_ch_lictor_armor_02 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_lictor_armor_02.png"
+MAT skin_ch_lictor_arm_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/skin_ch_lictor_arm_01.png"
+MAT skin_ch_lictor_claw_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/skin_ch_lictor_claw_01.png"
+MAT default_ch_lictor_legs_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/default_ch_lictor_legs_01.png"
+MAT skin_ch_lictor_tail_01 COLOR #8C8C8C ROUGH 0.535 METAL 0.04 TEXTURE "textures/skin_ch_lictor_tail_01.png"
+
+LAYER character_mesh
+MESH "Lictor.obj" POS 0 0 0 LAYER character_mesh

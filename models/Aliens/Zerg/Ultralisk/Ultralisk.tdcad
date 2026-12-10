@@ -1,0 +1,9 @@
+﻿// Source Engine Import: models/starcraft zerg/zerg/zerg fixer/ultralisk.mdl (MDL v48, skin 0)
+// Bounds: 20.739m W x 22.672m H x 28.535m L | Bones: 45 | Verts: 8899
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT ultralisk_body COLOR #FFFFFF ROUGH 0.35 METAL 0.25 TEXTURE "textures/ultralisk_body.png"
+
+LAYER character_mesh
+MESH "Ultralisk.obj" POS 0 0 0 LAYER character_mesh

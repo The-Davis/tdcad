@@ -258,6 +258,28 @@ public sealed class RefElement : GeometryElement
     };
 }
 
+public sealed class MeshElement : GeometryElement
+{
+    /// <summary>Relative or absolute path to an external Wavefront .obj mesh file.</summary>
+    public string Target { get; set; } = "";
+    public Vec3 Position { get; set; }
+    public Vec3 RotationDeg { get; set; }
+    public Vec3 Scale { get; set; } = Vec3.One;
+    public string? MaterialOverride { get; set; }
+
+    public override TdcadElement Clone() => new MeshElement
+    {
+        LineNumber = LineNumber,
+        Layer = Layer,
+        Material = Material,
+        Target = Target,
+        Position = Position,
+        RotationDeg = RotationDeg,
+        Scale = Scale,
+        MaterialOverride = MaterialOverride
+    };
+}
+
 public enum GreebleStyle
 {
     Panels,

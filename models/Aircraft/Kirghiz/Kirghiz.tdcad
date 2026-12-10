@@ -1,0 +1,11 @@
+﻿// Source Engine Import: models/mw5ships/kirghiz_human.mdl (MDL v48, skin 0)
+// Bounds: 58.685m W x 18.110m H x 67.755m L | Bones: 1 | Verts: 23493
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT kirghiz COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/kirghiz.png"
+MAT kirghiz_det COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/kirghiz_det.png"
+MAT kirghiz_glow COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/kirghiz_glow.png"
+
+LAYER character_mesh
+MESH "Kirghiz.obj" POS 0 0 0 LAYER character_mesh

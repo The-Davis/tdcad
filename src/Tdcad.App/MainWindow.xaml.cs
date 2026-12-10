@@ -856,6 +856,44 @@ public partial class MainWindow : Window
         }
     }
 
+    private void ImportSourceModel_Click(object s, RoutedEventArgs e)
+    {
+        string defaultGmod = @"C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod";
+        string defaultWorkshop = @"C:\Program Files (x86)\Steam\steamapps\workshop\content\4000";
+        string defaultOutRoot = System.IO.Path.Combine(FindWorkspaceRoot(), "Models", "Characters");
+        var req = ActionDialogs.ShowImportSourceModelDialog(this, defaultGmod, defaultWorkshop, defaultOutRoot);
+        if (req is null) return;
+
+        try
+        {
+            using var fs = new Core.Interop.SourceEngine.SourceFileSystem();
+            if (!string.IsNullOrWhiteSpace(req.ArchivePath))
+                fs.MountPath(req.ArchivePath);
+            if (!string.IsNullOrWhiteSpace(req.GmodDir) && Directory.Exists(req.GmodDir))
+                fs.MountGarrysModDefaults(req.GmodDir);
+
+            var opts = new Core.Interop.SourceEngine.SourceImportOptions
+            {
+                ModelVirtualPath = req.ModelVirtualPath,
+                OutputDirectory = req.OutputDir,
+                ModelName = req.ModelName,
+                SkinIndex = req.SkinIndex,
+                YawOffsetDeg = req.YawOffsetDeg,
+                GroundToOrigin = true,
+                ExportNormalMaps = true
+            };
+
+            var rep = Core.Interop.SourceEngine.SourceModelImporter.Import(fs, opts);
+            LoadDocumentFromFile(rep.TdcadPath, frameAll: true);
+            string miss = rep.MissingMaterials.Count > 0 ? $" | Missing mats: {rep.MissingMaterials.Count}" : "";
+            StatusText.Text = $"Imported Source model '{rep.ModelName}': {rep.TriangleCount:N0} tris, {rep.BoneCount} bones, {rep.BoundsMeters.Size.Y:0.00}m tall{miss}";
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(this, $"Source Engine import failed: {ex.Message}", "Import Source Model", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
     private void SaveFile_Click(object s, RoutedEventArgs e)
     {
         if (string.IsNullOrWhiteSpace(_document.FilePath))
@@ -1179,6 +1217,29 @@ public partial class MainWindow : Window
             }
             var (pos, rot) = GetPlacementPose(0);
             AppendElementLines([new RefElement { Target = target, Position = pos, RotationDeg = rot }], $"Inserted external sub-model {target}");
+        }
+    }
+
+    private void InsertExternalMesh_Click(object s, RoutedEventArgs e)
+    {
+        var ofd = new OpenFileDialog
+        {
+            Title = "Insert External Wavefront Mesh (.obj)",
+            Filter = "Wavefront OBJ Meshes (*.obj)|*.obj|All Files (*.*)|*.*"
+        };
+        string? baseDir = !string.IsNullOrWhiteSpace(_document.FilePath) ? System.IO.Path.GetDirectoryName(_document.FilePath) : null;
+        if (!string.IsNullOrWhiteSpace(baseDir) && Directory.Exists(baseDir))
+            ofd.InitialDirectory = baseDir;
+
+        if (ofd.ShowDialog(this) == true)
+        {
+            string target = ofd.FileName;
+            if (!string.IsNullOrWhiteSpace(baseDir))
+            {
+                try { target = System.IO.Path.GetRelativePath(baseDir, target).Replace('\\', '/'); } catch { }
+            }
+            var (pos, rot) = GetPlacementPose(0);
+            AppendElementLines([new MeshElement { Target = target, Position = pos, RotationDeg = rot }], $"Inserted external mesh {target}");
         }
     }
 

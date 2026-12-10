@@ -1,0 +1,15 @@
+﻿// Source Engine Import: models/bloocobalt/citizens/female_01_xcom.mdl (MDL v48, skin 0)
+// Bounds: 1.093m W x 1.769m H x 0.323m L | Bones: 72 | Verts: 2883
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT joey_facemap COLOR #FFFFFF ROUGH 0.88 METAL 0.04 TEXTURE "textures/joey_facemap.png"
+MAT eyeball_r COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_r.png"
+MAT eyeball_l COLOR #FFFFFF ROUGH 0.16 METAL 0.04 TEXTURE "textures/eyeball_r.png"
+MAT mouth COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mouth.png"
+MAT refugee_sheet_green COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/refugee_sheet_green.png"
+MAT citizen_sheet COLOR #FFFFFF ROUGH 0.313 METAL 0.04 TEXTURE "textures/citizen_sheet.png"
+MAT female_hands COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/female_hands.png"
+
+LAYER character_mesh
+MESH "XCOMCitizenFemale.obj" POS 0 0 0 LAYER character_mesh

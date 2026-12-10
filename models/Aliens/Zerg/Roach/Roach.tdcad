@@ -1,0 +1,9 @@
+﻿// Source Engine Import: models/starcraft zerg/zerg/zerg fixer/roach.mdl (MDL v48, skin 0)
+// Bounds: 3.386m W x 2.143m H x 3.615m L | Bones: 28 | Verts: 10828
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT roach_body COLOR #FFFFFF ROUGH 0.35 METAL 0.25 TEXTURE "textures/roach_body.png"
+
+LAYER character_mesh
+MESH "Roach.obj" POS 0 0 0 LAYER character_mesh
