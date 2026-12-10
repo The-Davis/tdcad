@@ -479,7 +479,7 @@ public sealed class ModelRegistry
                 Status = "Modernized",
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Attack Flight configuration: forward-swept wings folded -30 deg, " +
-                    "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles). " +
+                    "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles, seated cel-shaded HRE Fighter Pilot). " +
                     "Authored at minifig real-world scale (0.01875 m/LDU = 1:1 meters; 1.0000 m/CAD). " +
                     "Overall length 14.30 m including nose pitot probe (13.84 m fuselage nose-to-afterburner), " +
                     "14.16 m folded wingspan, 5.82 m height. Scale by ~0.2013x to place directly into Avenger/Kirov 0.10 CAD space.",
@@ -510,7 +510,7 @@ public sealed class ModelRegistry
                 Status = "Modernized",
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Landed Parasol configuration: forward-swept wings raised to +2 deg parasol, " +
-                    "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg). " +
+                    "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg, seated cel-shaded HRE Fighter Pilot). " +
                     "Authored 1:1 in real-world meters (14.30 m length, 14.84 m parasol wingspan, 5.33 m parked height).",
                 Submodels =
                 [
