@@ -308,6 +308,24 @@ public sealed class FilmStudioTests
         Assert.Contains(canyonDir.Frames, f => f.Particles.Any(p => p.IsHeatShimmer));
         Assert.Contains(canyonDir.Frames, f => f.Meshes.Any(m => m.AssetId == "env_runway"));
         Assert.Contains(canyonDir.Frames, f => f.Meshes.Any(m => m.AssetId == "piranha_canopy"));
+        // Verify full canopy closing sweep (-42 deg open -> intermediate closing -> 0 deg sealed) & strut retraction
+        static double CanopyForwardPitchSin(FilmFrameState f)
+        {
+            var fwd = f.Meshes.First(m => m.AssetId == "piranha_canopy").ModelMatrix
+                .TransformDirection(Tdcad.Core.Math.Vec3.UnitZ).Normalized();
+            var bodyUp = f.Meshes.First(m => m.AssetId == "piranha_body_shell").ModelMatrix
+                .TransformDirection(Tdcad.Core.Math.Vec3.UnitY).Normalized();
+            return Tdcad.Core.Math.Vec3.Dot(fwd, bodyUp);
+        }
+        var canopyOpenFrame = canyonDir.Frames[0];
+        var canopyClosingMidFrame = canyonDir.Frames[10]; // nt ~ 1.33s while canopy closes
+        var canopySealedFrame = canyonDir.Frames[30];     // nt = 4.0s (sealed shut)
+        Assert.Contains(canopyOpenFrame.Meshes, m => m.AssetId == "piranha_canopy_strut");
+        Assert.Contains(canopyClosingMidFrame.Meshes, m => m.AssetId == "piranha_canopy_strut");
+        Assert.DoesNotContain(canopySealedFrame.Meshes, m => m.AssetId == "piranha_canopy_strut");
+        Assert.InRange(CanopyForwardPitchSin(canopyOpenFrame), 0.63, 0.70);       // sin(42 deg) ~= 0.669
+        Assert.InRange(CanopyForwardPitchSin(canopyClosingMidFrame), 0.05, 0.60); // smoothly closing downward
+        Assert.InRange(CanopyForwardPitchSin(canopySealedFrame), -0.02, 0.02);    // flush sealed at 0 deg
         Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.CanopySealServo);
         Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.JetAfterburnerIgnite);
         Assert.Contains(canyonDir.AudioEvents, e => e.Kind == FilmAudioEventKind.GearAndWingFoldServo);

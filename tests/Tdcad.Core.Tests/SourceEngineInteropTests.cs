@@ -455,6 +455,20 @@ public class SourceEngineInteropTests
         Assert.EndsWith("hre_back_emblem.png", hreDoc.Materials["mark_rda_back_emblem"].TexturePath);
         Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_left_patch"].TexturePath);
         Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_right_patch"].TexturePath);
+
+        // Standing and seated HRE pilot variants stay in sync across all material textures
+        var hreSeatedPath = Path.Combine(hreDir, "HREFighterPilot_Seated.tdcad");
+        var hreSeatedDoc = TdcadParser.Parse(File.ReadAllText(hreSeatedPath), hreSeatedPath);
+        Assert.Empty(hreSeatedDoc.Diagnostics);
+        Assert.Equal(hreDoc.Materials.Count, hreSeatedDoc.Materials.Count);
+        foreach (var (matName, standMat) in hreDoc.Materials)
+        {
+            Assert.True(hreSeatedDoc.Materials.TryGetValue(matName, out var seatMat),
+                $"Missing material '{matName}' in HREFighterPilot_Seated.tdcad");
+            Assert.Equal(standMat.TexturePath, seatMat!.TexturePath);
+            if (!string.IsNullOrWhiteSpace(seatMat.TexturePath))
+                Assert.True(File.Exists(Path.GetFullPath(Path.Combine(hreDir, seatMat.TexturePath))));
+        }
     }
 
     [Fact]
@@ -559,6 +573,28 @@ public class SourceEngineInteropTests
         var rig = new PiranhaFighterRig(piranhaDir);
         Assert.True(rig.Assets.Assets.TryGetValue("piranha_pilot", out var rigPilot));
         Assert.True(rigPilot!.Triangles.Count > 30_000);
+        Assert.True(rig.Assets.Assets.ContainsKey("piranha_canopy_strut"));
+
+        // Verify sleek lowered bubble canopy geometry sits cleanly over helmet (peak 1.06..1.16m)
+        var canopyAsset = rig.Assets.Assets["piranha_canopy"];
+        double closedCanopyMinY = double.MaxValue, closedCanopyMaxY = double.MinValue;
+        double frontBowMaxY = double.MinValue;
+        foreach (var tri in canopyAsset.Triangles)
+        {
+            foreach (var pLocal in new[] { tri.P0, tri.P1, tri.P2 })
+            {
+                Vec3 pBody = Tdcad.Core.Interop.LDraw.PiranhaBodyBuilder.CanopyHingeLocal + pLocal;
+                closedCanopyMinY = System.Math.Min(closedCanopyMinY, pBody.Y);
+                closedCanopyMaxY = System.Math.Max(closedCanopyMaxY, pBody.Y);
+                if (pBody.Z > -1.05)
+                    frontBowMaxY = System.Math.Max(frontBowMaxY, pBody.Y);
+            }
+        }
+        Assert.InRange(closedCanopyMaxY, 1.06, 1.16);
+        Assert.InRange(frontBowMaxY, 0.85, 1.00);
+        double pilotHelmetTopBodyY = -0.64 + pilotScene.TotalBounds.Max.Y;
+        Assert.True(closedCanopyMaxY > pilotHelmetTopBodyY + 0.06,
+            $"Canopy crown ({closedCanopyMaxY:0.000}m) lacks clearance over helmet ({pilotHelmetTopBodyY:0.000}m)");
     }
 
     private static string? FindWorkspaceRoot()

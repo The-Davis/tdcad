@@ -136,6 +136,16 @@ public sealed class PiranhaFighterRig
             string pilotPath = Path.Combine(dir, "Piranha_Pilot.tdcad");
             if (File.Exists(pilotPath))
                 LoadSimpleAsset(dir, "Piranha_Pilot.tdcad", "piranha_pilot");
+
+            // Unit-length chrome canopy lift actuator piston (scaled live between fuselage anchor and opened canopy)
+            var strutDoc = new TdcadDocument();
+            strutDoc.Materials["pb_chrome"] = new MaterialDef { Name = "pb_chrome", Color = new Color4(0.86f, 0.90f, 0.94f, 1f), Roughness = 0.12f, Metallic = 0.96f };
+            strutDoc.Lines.Add(new DocumentLine
+            {
+                LineNumber = 1,
+                Element = new CylElement { Material = "pb_chrome", Layer = "piranha_cockpit", Position = Vec3.Zero, Radius = 0.024, Length = 1.0, Segments = 10 }
+            });
+            Assets.Assets["piranha_canopy_strut"] = SceneBuilder.Build(strutDoc);
         }
         else
         {
@@ -284,10 +294,25 @@ public sealed class PiranhaFighterRig
         if (Assets.Assets.ContainsKey("piranha_pilot"))
             frame.Meshes.Add(new MeshDrawCall("piranha_pilot", bodyWorld * Mat4.Translation(PilotLocal)));
 
-        // 2. Articulated Transparent Rear Bubble Canopy (0 deg closed -> -42 deg open)
-        double canopyDeg = -42.0 * System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
+        // 2. Articulated Transparent Rear Bubble Canopy (0 deg closed -> CanopyOpenAngleDeg open) + live telescoping lift strut
+        double canopyOpen = System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
+        double canopyDeg = PiranhaBodyBuilder.CanopyOpenAngleDeg * canopyOpen;
         Mat4 canopyWorld = bodyWorld * Mat4.Translation(PiranhaBodyBuilder.CanopyHingeLocal) * Mat4.RotationX(canopyDeg);
         frame.Meshes.Add(new MeshDrawCall("piranha_canopy", canopyWorld));
+
+        if (canopyOpen > 0.02 && Assets.Assets.ContainsKey("piranha_canopy_strut"))
+        {
+            Vec3 pBase = PiranhaBodyBuilder.CanopyActuatorBaseLocal;
+            Vec3 pTop = PiranhaBodyBuilder.CanopyHingeLocal + Mat4.RotationX(canopyDeg).TransformDirection(PiranhaBodyBuilder.CanopyActuatorRoofCanopyLocal);
+            Vec3 d = pTop - pBase;
+            double len = d.Length;
+            if (len > 0.01)
+            {
+                double pitchDeg = System.Math.Atan2(d.Z, d.Y) * 180.0 / System.Math.PI;
+                Mat4 strutWorld = bodyWorld * Mat4.Translation((pBase + pTop) * 0.5) * Mat4.RotationX(pitchDeg) * Mat4.Scale(new Vec3(1.0, len, 1.0));
+                frame.Meshes.Add(new MeshDrawCall("piranha_canopy_strut", strutWorld));
+            }
+        }
 
         // 3. Nose Wheel-Well Bay Doors & Retractable Dual-Wheel Nose Gear
         double doorFrac = System.Math.Clamp(pose.GearDoorsOpen01, 0.0, 1.0);
@@ -366,7 +391,7 @@ public sealed class PiranhaFighterRig
     public static Mat4 ComputePartWorldMatrix(PiranhaRigPose pose, string partKey)
     {
         Mat4 bodyWorld = BuildFighterWorldMatrix(pose);
-        double canopyDeg = -42.0 * System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
+        double canopyDeg = PiranhaBodyBuilder.CanopyOpenAngleDeg * System.Math.Clamp(pose.CanopyOpen01, 0.0, 1.0);
         double wingDegL = 2.0 + (-30.0 - 2.0) * System.Math.Clamp(pose.WingAttackFold01, 0.0, 1.0);
         return partKey switch
         {
