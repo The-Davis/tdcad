@@ -497,7 +497,7 @@ public static class ValkyrieBodyBuilder
         g.Add(new BoxElement { Material = "vk_cockpit_dark", Layer = LCockpit, Position = new Vec3(0, 0.15, -1.50), Size = new Vec3(1.06, 0.08, 2.12) });
         foreach (double side in new[] { +1.0, -1.0 })
         {
-            g.Add(new BoxElement { Material = "vk_cockpit_dark", Layer = LCockpit, Position = new Vec3(side * 0.53, 0.70, -1.50), Size = new Vec3(0.08, 1.06, 2.12) });
+            EmitSlopedCockpitSideWall(g, LCockpit, side);
             // Side HOTAS / throttle console banks
             g.Add(new BoxElement { Material = "vk_gunmetal", Layer = LCockpit, Position = new Vec3(side * 0.44, 0.56, -1.55), Size = new Vec3(0.14, 0.22, 1.25), RotationDeg = new Vec3(0, 0, -side * 14) });
         }
@@ -547,6 +547,42 @@ public static class ValkyrieBodyBuilder
                 RotationDeg = new Vec3(-railPitchDeg, 0, 0)
             });
         }
+    }
+
+    private static void EmitSlopedCockpitSideWall(List<GeometryElement> g, string layer, double side)
+    {
+        double xIn = side * 0.49;
+        double xOut = side * 0.57;
+        double xMin = System.Math.Min(xIn, xOut);
+        double xMax = System.Math.Max(xIn, xOut);
+        const double zBack = -2.56;
+        const double zFront = -0.44;
+        const double yBot = 0.15;
+        double yTopBack = 1.24 - 0.015;
+        double yTopFront = 1.24 + (zFront - (-2.55)) * CanopyRailSlope - 0.015;
+
+        Vec3 outDir = new(side, 0, 0);
+        Vec3 inDir = new(-side, 0, 0);
+        Vec2 uv00 = new(0, 0), uv10 = new(1, 0), uv11 = new(1, 1), uv01 = new(0, 1);
+
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xOut, yBot, zBack), new Vec3(xOut, yBot, zFront), new Vec3(xOut, yTopFront, zFront), new Vec3(xOut, yTopBack, zBack),
+            uv00, uv10, uv11, uv01, outDir);
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xIn, yBot, zFront), new Vec3(xIn, yBot, zBack), new Vec3(xIn, yTopBack, zBack), new Vec3(xIn, yTopFront, zFront),
+            uv00, uv10, uv11, uv01, inDir);
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xMin, yTopBack, zBack), new Vec3(xMax, yTopBack, zBack), new Vec3(xMax, yTopFront, zFront), new Vec3(xMin, yTopFront, zFront),
+            uv00, uv10, uv11, uv01, new Vec3(0, 1, 0));
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xMin, yBot, zFront), new Vec3(xMax, yBot, zFront), new Vec3(xMax, yBot, zBack), new Vec3(xMin, yBot, zBack),
+            uv00, uv10, uv11, uv01, new Vec3(0, -1, 0));
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xMin, yBot, zFront), new Vec3(xMax, yBot, zFront), new Vec3(xMax, yTopFront, zFront), new Vec3(xMin, yTopFront, zFront),
+            uv00, uv10, uv11, uv01, new Vec3(0, 0, 1));
+        EmitOrientedQuad(g, "vk_cockpit_dark", layer,
+            new Vec3(xMax, yBot, zBack), new Vec3(xMin, yBot, zBack), new Vec3(xMin, yTopBack, zBack), new Vec3(xMax, yTopBack, zBack),
+            uv00, uv10, uv11, uv01, new Vec3(0, 0, -1));
     }
 
     private static void EmitRearCockpitArmorHump(List<GeometryElement> g)
