@@ -1,0 +1,475 @@
+﻿# Imported from LDraw: Active_Probe.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER active_probe
+
+# --- Sub-model / Layer: active_probe (0 joined blocks, 464 detail faces) ---
+QUAD ld_black 0.075 0 0.825   0.075 0 0.9   0.0693 0.0287 0.9   0.0693 0.0287 0.825 LAYER active_probe
+QUAD ld_black 0.0693 0.0287 0.825   0.0693 0.0287 0.9   0.053 0.053 0.9   0.053 0.053 0.825 LAYER active_probe
+QUAD ld_black 0.053 0.053 0.825   0.053 0.053 0.9   0.0287 0.0693 0.9   0.0287 0.0693 0.825 LAYER active_probe
+QUAD ld_black 0.0287 0.0693 0.825   0.0287 0.0693 0.9   0 0.075 0.9   0 0.075 0.825 LAYER active_probe
+QUAD ld_black 0 0.075 0.825   0 0.075 0.9   -0.0287 0.0693 0.9   -0.0287 0.0693 0.825 LAYER active_probe
+QUAD ld_black -0.0287 0.0693 0.825   -0.0287 0.0693 0.9   -0.053 0.053 0.9   -0.053 0.053 0.825 LAYER active_probe
+QUAD ld_black -0.053 0.053 0.825   -0.053 0.053 0.9   -0.0693 0.0287 0.9   -0.0693 0.0287 0.825 LAYER active_probe
+QUAD ld_black -0.0693 0.0287 0.825   -0.0693 0.0287 0.9   -0.075 0 0.9   -0.075 0 0.825 LAYER active_probe
+QUAD ld_black -0.075 0 0.825   -0.075 0 0.9   -0.0693 -0.0287 0.9   -0.0693 -0.0287 0.825 LAYER active_probe
+QUAD ld_black -0.0693 -0.0287 0.825   -0.0693 -0.0287 0.9   -0.053 -0.053 0.9   -0.053 -0.053 0.825 LAYER active_probe
+QUAD ld_black -0.053 -0.053 0.825   -0.053 -0.053 0.9   -0.0287 -0.0693 0.9   -0.0287 -0.0693 0.825 LAYER active_probe
+QUAD ld_black -0.0287 -0.0693 0.825   -0.0287 -0.0693 0.9   0 -0.075 0.9   0 -0.075 0.825 LAYER active_probe
+QUAD ld_black 0 -0.075 0.825   0 -0.075 0.9   0.0287 -0.0693 0.9   0.0287 -0.0693 0.825 LAYER active_probe
+QUAD ld_black 0.0287 -0.0693 0.825   0.0287 -0.0693 0.9   0.053 -0.053 0.9   0.053 -0.053 0.825 LAYER active_probe
+QUAD ld_black 0.053 -0.053 0.825   0.053 -0.053 0.9   0.0693 -0.0287 0.9   0.0693 -0.0287 0.825 LAYER active_probe
+QUAD ld_black 0.0693 -0.0287 0.825   0.0693 -0.0287 0.9   0.075 0 0.9   0.075 0 0.825 LAYER active_probe
+QUAD ld_black -0.0574 0.1386 0.9   -0.0431 0.1039 0.9   0 0.1125 0.9   0 0.15 0.9 LAYER active_probe
+QUAD ld_black -0.1061 0.1061 0.9   -0.0795 0.0795 0.9   -0.0431 0.1039 0.9   -0.0574 0.1386 0.9 LAYER active_probe
+QUAD ld_black -0.1386 0.0574 0.9   -0.1039 0.0431 0.9   -0.0795 0.0795 0.9   -0.1061 0.1061 0.9 LAYER active_probe
+QUAD ld_black -0.15 0 0.9   -0.1125 0 0.9   -0.1039 0.0431 0.9   -0.1386 0.0574 0.9 LAYER active_probe
+QUAD ld_black -0.1386 -0.0574 0.9   -0.1039 -0.0431 0.9   -0.1125 0 0.9   -0.15 0 0.9 LAYER active_probe
+QUAD ld_black -0.1061 -0.1061 0.9   -0.0795 -0.0795 0.9   -0.1039 -0.0431 0.9   -0.1386 -0.0574 0.9 LAYER active_probe
+QUAD ld_black -0.0574 -0.1386 0.9   -0.0431 -0.1039 0.9   -0.0795 -0.0795 0.9   -0.1061 -0.1061 0.9 LAYER active_probe
+QUAD ld_black 0 -0.15 0.9   0 -0.1125 0.9   -0.0431 -0.1039 0.9   -0.0574 -0.1386 0.9 LAYER active_probe
+QUAD ld_black 0.0574 -0.1386 0.9   0.0431 -0.1039 0.9   0 -0.1125 0.9   0 -0.15 0.9 LAYER active_probe
+QUAD ld_black 0.1061 -0.1061 0.9   0.0795 -0.0795 0.9   0.0431 -0.1039 0.9   0.0574 -0.1386 0.9 LAYER active_probe
+QUAD ld_black 0.1386 -0.0574 0.9   0.1039 -0.0431 0.9   0.0795 -0.0795 0.9   0.1061 -0.1061 0.9 LAYER active_probe
+QUAD ld_black 0.15 0 0.9   0.1125 0 0.9   0.1039 -0.0431 0.9   0.1386 -0.0574 0.9 LAYER active_probe
+QUAD ld_black 0.1386 0.0574 0.9   0.1039 0.0431 0.9   0.1125 0 0.9   0.15 0 0.9 LAYER active_probe
+QUAD ld_black 0.1061 0.1061 0.9   0.0795 0.0795 0.9   0.1039 0.0431 0.9   0.1386 0.0574 0.9 LAYER active_probe
+QUAD ld_black 0.0574 0.1386 0.9   0.0431 0.1039 0.9   0.0795 0.0795 0.9   0.1061 0.1061 0.9 LAYER active_probe
+QUAD ld_black 0 0.15 0.9   0 0.1125 0.9   0.0431 0.1039 0.9   0.0574 0.1386 0.9 LAYER active_probe
+QUAD ld_black -0.0431 0.1039 0.825   0 0.1125 0.825   0 0.075 0.825   -0.0287 0.0693 0.825 LAYER active_probe
+QUAD ld_black -0.0795 0.0795 0.825   -0.0431 0.1039 0.825   -0.0287 0.0693 0.825   -0.053 0.053 0.825 LAYER active_probe
+QUAD ld_black -0.1039 0.0431 0.825   -0.0795 0.0795 0.825   -0.053 0.053 0.825   -0.0693 0.0287 0.825 LAYER active_probe
+QUAD ld_black -0.1125 0 0.825   -0.1039 0.0431 0.825   -0.0693 0.0287 0.825   -0.075 0 0.825 LAYER active_probe
+QUAD ld_black -0.1039 -0.0431 0.825   -0.1125 0 0.825   -0.075 0 0.825   -0.0693 -0.0287 0.825 LAYER active_probe
+QUAD ld_black -0.0795 -0.0795 0.825   -0.1039 -0.0431 0.825   -0.0693 -0.0287 0.825   -0.053 -0.053 0.825 LAYER active_probe
+QUAD ld_black -0.0431 -0.1039 0.825   -0.0795 -0.0795 0.825   -0.053 -0.053 0.825   -0.0287 -0.0693 0.825 LAYER active_probe
+QUAD ld_black 0 -0.1125 0.825   -0.0431 -0.1039 0.825   -0.0287 -0.0693 0.825   0 -0.075 0.825 LAYER active_probe
+QUAD ld_black 0.0431 -0.1039 0.825   0 -0.1125 0.825   0 -0.075 0.825   0.0287 -0.0693 0.825 LAYER active_probe
+QUAD ld_black 0.0795 -0.0795 0.825   0.0431 -0.1039 0.825   0.0287 -0.0693 0.825   0.053 -0.053 0.825 LAYER active_probe
+QUAD ld_black 0.1039 -0.0431 0.825   0.0795 -0.0795 0.825   0.053 -0.053 0.825   0.0693 -0.0287 0.825 LAYER active_probe
+QUAD ld_black 0.1125 0 0.825   0.1039 -0.0431 0.825   0.0693 -0.0287 0.825   0.075 0 0.825 LAYER active_probe
+QUAD ld_black 0.1039 0.0431 0.825   0.1125 0 0.825   0.075 0 0.825   0.0693 0.0287 0.825 LAYER active_probe
+QUAD ld_black 0.0795 0.0795 0.825   0.1039 0.0431 0.825   0.0693 0.0287 0.825   0.053 0.053 0.825 LAYER active_probe
+QUAD ld_black 0.0431 0.1039 0.825   0.0795 0.0795 0.825   0.053 0.053 0.825   0.0287 0.0693 0.825 LAYER active_probe
+QUAD ld_black 0 0.1125 0.825   0.0431 0.1039 0.825   0.0287 0.0693 0.825   0 0.075 0.825 LAYER active_probe
+QUAD ld_black -0.0718 0.1732 0.9   -0.0574 0.1386 0.9   0 0.15 0.9   0 0.1875 0.9 LAYER active_probe
+QUAD ld_black -0.1326 0.1326 0.9   -0.1061 0.1061 0.9   -0.0574 0.1386 0.9   -0.0718 0.1732 0.9 LAYER active_probe
+QUAD ld_black -0.1732 0.0718 0.9   -0.1386 0.0574 0.9   -0.1061 0.1061 0.9   -0.1326 0.1326 0.9 LAYER active_probe
+QUAD ld_black -0.1875 0 0.9   -0.15 0 0.9   -0.1386 0.0574 0.9   -0.1732 0.0718 0.9 LAYER active_probe
+QUAD ld_black -0.1732 -0.0718 0.9   -0.1386 -0.0574 0.9   -0.15 0 0.9   -0.1875 0 0.9 LAYER active_probe
+QUAD ld_black -0.1326 -0.1326 0.9   -0.1061 -0.1061 0.9   -0.1386 -0.0574 0.9   -0.1732 -0.0718 0.9 LAYER active_probe
+QUAD ld_black -0.0718 -0.1732 0.9   -0.0574 -0.1386 0.9   -0.1061 -0.1061 0.9   -0.1326 -0.1326 0.9 LAYER active_probe
+QUAD ld_black 0 -0.1875 0.9   0 -0.15 0.9   -0.0574 -0.1386 0.9   -0.0718 -0.1732 0.9 LAYER active_probe
+QUAD ld_black 0.0718 -0.1732 0.9   0.0574 -0.1386 0.9   0 -0.15 0.9   0 -0.1875 0.9 LAYER active_probe
+QUAD ld_black 0.1326 -0.1326 0.9   0.1061 -0.1061 0.9   0.0574 -0.1386 0.9   0.0718 -0.1732 0.9 LAYER active_probe
+QUAD ld_black 0.1732 -0.0718 0.9   0.1386 -0.0574 0.9   0.1061 -0.1061 0.9   0.1326 -0.1326 0.9 LAYER active_probe
+QUAD ld_black 0.1875 0 0.9   0.15 0 0.9   0.1386 -0.0574 0.9   0.1732 -0.0718 0.9 LAYER active_probe
+QUAD ld_black 0.1732 0.0718 0.9   0.1386 0.0574 0.9   0.15 0 0.9   0.1875 0 0.9 LAYER active_probe
+QUAD ld_black 0.1326 0.1326 0.9   0.1061 0.1061 0.9   0.1386 0.0574 0.9   0.1732 0.0718 0.9 LAYER active_probe
+QUAD ld_black 0.0718 0.1732 0.9   0.0574 0.1386 0.9   0.1061 0.1061 0.9   0.1326 0.1326 0.9 LAYER active_probe
+QUAD ld_black 0 0.1875 0.9   0 0.15 0.9   0.0574 0.1386 0.9   0.0718 0.1732 0.9 LAYER active_probe
+QUAD ld_black -0.0718 0.1732 0.5438   0 0.1875 0.5438   0 0.15 0.5438   -0.0574 0.1386 0.5438 LAYER active_probe
+QUAD ld_black -0.1326 0.1326 0.5438   -0.0718 0.1732 0.5438   -0.0574 0.1386 0.5438   -0.1061 0.1061 0.5438 LAYER active_probe
+QUAD ld_black -0.1732 0.0718 0.5438   -0.1326 0.1326 0.5438   -0.1061 0.1061 0.5438   -0.1386 0.0574 0.5438 LAYER active_probe
+QUAD ld_black -0.1875 0 0.5438   -0.1732 0.0718 0.5438   -0.1386 0.0574 0.5438   -0.15 0 0.5438 LAYER active_probe
+QUAD ld_black -0.1732 -0.0718 0.5438   -0.1875 0 0.5438   -0.15 0 0.5438   -0.1386 -0.0574 0.5438 LAYER active_probe
+QUAD ld_black -0.1326 -0.1326 0.5438   -0.1732 -0.0718 0.5438   -0.1386 -0.0574 0.5438   -0.1061 -0.1061 0.5438 LAYER active_probe
+QUAD ld_black -0.0718 -0.1732 0.5438   -0.1326 -0.1326 0.5438   -0.1061 -0.1061 0.5438   -0.0574 -0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0 -0.1875 0.5438   -0.0718 -0.1732 0.5438   -0.0574 -0.1386 0.5438   0 -0.15 0.5438 LAYER active_probe
+QUAD ld_black 0.0718 -0.1732 0.5438   0 -0.1875 0.5438   0 -0.15 0.5438   0.0574 -0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0.1326 -0.1326 0.5438   0.0718 -0.1732 0.5438   0.0574 -0.1386 0.5438   0.1061 -0.1061 0.5438 LAYER active_probe
+QUAD ld_black 0.1732 -0.0718 0.5438   0.1326 -0.1326 0.5438   0.1061 -0.1061 0.5438   0.1386 -0.0574 0.5438 LAYER active_probe
+QUAD ld_black 0.1875 0 0.5438   0.1732 -0.0718 0.5438   0.1386 -0.0574 0.5438   0.15 0 0.5438 LAYER active_probe
+QUAD ld_black 0.1732 0.0718 0.5438   0.1875 0 0.5438   0.15 0 0.5438   0.1386 0.0574 0.5438 LAYER active_probe
+QUAD ld_black 0.1326 0.1326 0.5438   0.1732 0.0718 0.5438   0.1386 0.0574 0.5438   0.1061 0.1061 0.5438 LAYER active_probe
+QUAD ld_black 0.0718 0.1732 0.5438   0.1326 0.1326 0.5438   0.1061 0.1061 0.5438   0.0574 0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0 0.1875 0.5438   0.0718 0.1732 0.5438   0.0574 0.1386 0.5438   0 0.15 0.5438 LAYER active_probe
+QUAD ld_black 0.15 0 0.45   0.1386 0.0574 0.45   0.1386 0.0574 0.5438   0.15 0 0.5438 LAYER active_probe
+QUAD ld_black 0.1386 0.0574 0.45   0.1061 0.1061 0.45   0.1061 0.1061 0.5438   0.1386 0.0574 0.5438 LAYER active_probe
+QUAD ld_black 0.1061 0.1061 0.45   0.0574 0.1386 0.45   0.0574 0.1386 0.5438   0.1061 0.1061 0.5438 LAYER active_probe
+QUAD ld_black 0.0574 0.1386 0.45   0 0.15 0.45   0 0.15 0.5438   0.0574 0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0 0.15 0.45   -0.0574 0.1386 0.45   -0.0574 0.1386 0.5438   0 0.15 0.5438 LAYER active_probe
+QUAD ld_black -0.0574 0.1386 0.45   -0.1061 0.1061 0.45   -0.1061 0.1061 0.5438   -0.0574 0.1386 0.5438 LAYER active_probe
+QUAD ld_black -0.1061 0.1061 0.45   -0.1386 0.0574 0.45   -0.1386 0.0574 0.5438   -0.1061 0.1061 0.5438 LAYER active_probe
+QUAD ld_black -0.1386 0.0574 0.45   -0.15 0 0.45   -0.15 0 0.5438   -0.1386 0.0574 0.5438 LAYER active_probe
+QUAD ld_black -0.15 0 0.45   -0.1386 -0.0574 0.45   -0.1386 -0.0574 0.5438   -0.15 0 0.5438 LAYER active_probe
+QUAD ld_black -0.1386 -0.0574 0.45   -0.1061 -0.1061 0.45   -0.1061 -0.1061 0.5438   -0.1386 -0.0574 0.5438 LAYER active_probe
+QUAD ld_black -0.1061 -0.1061 0.45   -0.0574 -0.1386 0.45   -0.0574 -0.1386 0.5438   -0.1061 -0.1061 0.5438 LAYER active_probe
+QUAD ld_black -0.0574 -0.1386 0.45   0 -0.15 0.45   0 -0.15 0.5438   -0.0574 -0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0 -0.15 0.45   0.0574 -0.1386 0.45   0.0574 -0.1386 0.5438   0 -0.15 0.5438 LAYER active_probe
+QUAD ld_black 0.0574 -0.1386 0.45   0.1061 -0.1061 0.45   0.1061 -0.1061 0.5438   0.0574 -0.1386 0.5438 LAYER active_probe
+QUAD ld_black 0.1061 -0.1061 0.45   0.1386 -0.0574 0.45   0.1386 -0.0574 0.5438   0.1061 -0.1061 0.5438 LAYER active_probe
+QUAD ld_black 0.1386 -0.0574 0.45   0.15 0 0.45   0.15 0 0.5438   0.1386 -0.0574 0.5438 LAYER active_probe
+QUAD ld_black 0.1875 0 0.5438   0.1732 0.0718 0.5438   0.1732 0.0718 0.9   0.1875 0 0.9 LAYER active_probe
+QUAD ld_black 0.1732 0.0718 0.5438   0.1326 0.1326 0.5438   0.1326 0.1326 0.9   0.1732 0.0718 0.9 LAYER active_probe
+QUAD ld_black 0.1326 0.1326 0.5438   0.0718 0.1732 0.5438   0.0718 0.1732 0.9   0.1326 0.1326 0.9 LAYER active_probe
+QUAD ld_black 0.0718 0.1732 0.5438   0 0.1875 0.5438   0 0.1875 0.9   0.0718 0.1732 0.9 LAYER active_probe
+QUAD ld_black 0 0.1875 0.5438   -0.0718 0.1732 0.5438   -0.0718 0.1732 0.9   0 0.1875 0.9 LAYER active_probe
+QUAD ld_black -0.0718 0.1732 0.5438   -0.1326 0.1326 0.5438   -0.1326 0.1326 0.9   -0.0718 0.1732 0.9 LAYER active_probe
+QUAD ld_black -0.1326 0.1326 0.5438   -0.1732 0.0718 0.5438   -0.1732 0.0718 0.9   -0.1326 0.1326 0.9 LAYER active_probe
+QUAD ld_black -0.1732 0.0718 0.5438   -0.1875 0 0.5438   -0.1875 0 0.9   -0.1732 0.0718 0.9 LAYER active_probe
+QUAD ld_black -0.1875 0 0.5438   -0.1732 -0.0718 0.5438   -0.1732 -0.0718 0.9   -0.1875 0 0.9 LAYER active_probe
+QUAD ld_black -0.1732 -0.0718 0.5438   -0.1326 -0.1326 0.5438   -0.1326 -0.1326 0.9   -0.1732 -0.0718 0.9 LAYER active_probe
+QUAD ld_black -0.1326 -0.1326 0.5438   -0.0718 -0.1732 0.5438   -0.0718 -0.1732 0.9   -0.1326 -0.1326 0.9 LAYER active_probe
+QUAD ld_black -0.0718 -0.1732 0.5438   0 -0.1875 0.5438   0 -0.1875 0.9   -0.0718 -0.1732 0.9 LAYER active_probe
+QUAD ld_black 0 -0.1875 0.5438   0.0718 -0.1732 0.5438   0.0718 -0.1732 0.9   0 -0.1875 0.9 LAYER active_probe
+QUAD ld_black 0.0718 -0.1732 0.5438   0.1326 -0.1326 0.5438   0.1326 -0.1326 0.9   0.0718 -0.1732 0.9 LAYER active_probe
+QUAD ld_black 0.1326 -0.1326 0.5438   0.1732 -0.0718 0.5438   0.1732 -0.0718 0.9   0.1326 -0.1326 0.9 LAYER active_probe
+QUAD ld_black 0.1732 -0.0718 0.5438   0.1875 0 0.5438   0.1875 0 0.9   0.1732 -0.0718 0.9 LAYER active_probe
+QUAD ld_dark_gray 0.375 0 1.2   0.3465 -0.1435 1.2   0.3465 -0.1435 1.155   0.375 0 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.3465 -0.1435 1.2   0.2652 -0.2652 1.2   0.2652 -0.2652 1.155   0.3465 -0.1435 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.2652 -0.2652 1.2   0.1435 -0.3465 1.2   0.1435 -0.3465 1.155   0.2652 -0.2652 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.1435 -0.3465 1.2   0 -0.375 1.2   0 -0.375 1.155   0.1435 -0.3465 1.155 LAYER active_probe
+QUAD ld_dark_gray 0 -0.375 1.2   -0.1435 -0.3465 1.2   -0.1435 -0.3465 1.155   0 -0.375 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.1435 -0.3465 1.2   -0.2652 -0.2652 1.2   -0.2652 -0.2652 1.155   -0.1435 -0.3465 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.2652 -0.2652 1.2   -0.3465 -0.1435 1.2   -0.3465 -0.1435 1.155   -0.2652 -0.2652 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.3465 -0.1435 1.2   -0.375 0 1.2   -0.375 0 1.155   -0.3465 -0.1435 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.375 0 1.2   -0.3465 0.1435 1.2   -0.3465 0.1435 1.155   -0.375 0 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.3465 0.1435 1.2   -0.2652 0.2652 1.2   -0.2652 0.2652 1.155   -0.3465 0.1435 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.2652 0.2652 1.2   -0.1435 0.3465 1.2   -0.1435 0.3465 1.155   -0.2652 0.2652 1.155 LAYER active_probe
+QUAD ld_dark_gray -0.1435 0.3465 1.2   0 0.375 1.2   0 0.375 1.155   -0.1435 0.3465 1.155 LAYER active_probe
+QUAD ld_dark_gray 0 0.375 1.2   0.1435 0.3465 1.2   0.1435 0.3465 1.155   0 0.375 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.1435 0.3465 1.2   0.2652 0.2652 1.2   0.2652 0.2652 1.155   0.1435 0.3465 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.2652 0.2652 1.2   0.3465 0.1435 1.2   0.3465 0.1435 1.155   0.2652 0.2652 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.3465 0.1435 1.2   0.375 0 1.2   0.375 0 1.155   0.3465 0.1435 1.155 LAYER active_probe
+QUAD ld_dark_gray 0.075 0 1.1006   0.075 0 1.05   0.0693 -0.0287 1.05   0.0693 -0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0693 -0.0287 1.1006   0.0693 -0.0287 1.05   0.053 -0.053 1.05   0.053 -0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.053 -0.053 1.1006   0.053 -0.053 1.05   0.0287 -0.0693 1.05   0.0287 -0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0287 -0.0693 1.1006   0.0287 -0.0693 1.05   0 -0.075 1.05   0 -0.075 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 -0.075 1.1006   0 -0.075 1.05   -0.0287 -0.0693 1.05   -0.0287 -0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0287 -0.0693 1.1006   -0.0287 -0.0693 1.05   -0.053 -0.053 1.05   -0.053 -0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.053 -0.053 1.1006   -0.053 -0.053 1.05   -0.0693 -0.0287 1.05   -0.0693 -0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0693 -0.0287 1.1006   -0.0693 -0.0287 1.05   -0.075 0 1.05   -0.075 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.075 0 1.1006   -0.075 0 1.05   -0.0693 0.0287 1.05   -0.0693 0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0693 0.0287 1.1006   -0.0693 0.0287 1.05   -0.053 0.053 1.05   -0.053 0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.053 0.053 1.1006   -0.053 0.053 1.05   -0.0287 0.0693 1.05   -0.0287 0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0287 0.0693 1.1006   -0.0287 0.0693 1.05   0 0.075 1.05   0 0.075 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 0.075 1.1006   0 0.075 1.05   0.0287 0.0693 1.05   0.0287 0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0287 0.0693 1.1006   0.0287 0.0693 1.05   0.053 0.053 1.05   0.053 0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.053 0.053 1.1006   0.053 0.053 1.05   0.0693 0.0287 1.05   0.0693 0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0693 0.0287 1.1006   0.0693 0.0287 1.05   0.075 0 1.05   0.075 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1125 0 1.1006   0.1039 -0.0431 1.1006   0.1039 -0.0431 1.125   0.1125 0 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.1039 -0.0431 1.1006   0.0795 -0.0795 1.1006   0.0795 -0.0795 1.125   0.1039 -0.0431 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.0795 -0.0795 1.1006   0.0431 -0.1039 1.1006   0.0431 -0.1039 1.125   0.0795 -0.0795 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.0431 -0.1039 1.1006   0 -0.1125 1.1006   0 -0.1125 1.125   0.0431 -0.1039 1.125 LAYER active_probe
+QUAD ld_dark_gray 0 -0.1125 1.1006   -0.0431 -0.1039 1.1006   -0.0431 -0.1039 1.125   0 -0.1125 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.0431 -0.1039 1.1006   -0.0795 -0.0795 1.1006   -0.0795 -0.0795 1.125   -0.0431 -0.1039 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.0795 -0.0795 1.1006   -0.1039 -0.0431 1.1006   -0.1039 -0.0431 1.125   -0.0795 -0.0795 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.1039 -0.0431 1.1006   -0.1125 0 1.1006   -0.1125 0 1.125   -0.1039 -0.0431 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.1125 0 1.1006   -0.1039 0.0431 1.1006   -0.1039 0.0431 1.125   -0.1125 0 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.1039 0.0431 1.1006   -0.0795 0.0795 1.1006   -0.0795 0.0795 1.125   -0.1039 0.0431 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.0795 0.0795 1.1006   -0.0431 0.1039 1.1006   -0.0431 0.1039 1.125   -0.0795 0.0795 1.125 LAYER active_probe
+QUAD ld_dark_gray -0.0431 0.1039 1.1006   0 0.1125 1.1006   0 0.1125 1.125   -0.0431 0.1039 1.125 LAYER active_probe
+QUAD ld_dark_gray 0 0.1125 1.1006   0.0431 0.1039 1.1006   0.0431 0.1039 1.125   0 0.1125 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.0431 0.1039 1.1006   0.0795 0.0795 1.1006   0.0795 0.0795 1.125   0.0431 0.1039 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.0795 0.0795 1.1006   0.1039 0.0431 1.1006   0.1039 0.0431 1.125   0.0795 0.0795 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.1039 0.0431 1.1006   0.1125 0 1.1006   0.1125 0 1.125   0.1039 0.0431 1.125 LAYER active_probe
+QUAD ld_dark_gray 0.15 0 1.1006   0.15 0 1.125   0.1386 -0.0574 1.125   0.1386 -0.0574 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1386 -0.0574 1.1006   0.1386 -0.0574 1.125   0.1061 -0.1061 1.125   0.1061 -0.1061 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1061 -0.1061 1.1006   0.1061 -0.1061 1.125   0.0574 -0.1386 1.125   0.0574 -0.1386 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0574 -0.1386 1.1006   0.0574 -0.1386 1.125   0 -0.15 1.125   0 -0.15 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 -0.15 1.1006   0 -0.15 1.125   -0.0574 -0.1386 1.125   -0.0574 -0.1386 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0574 -0.1386 1.1006   -0.0574 -0.1386 1.125   -0.1061 -0.1061 1.125   -0.1061 -0.1061 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1061 -0.1061 1.1006   -0.1061 -0.1061 1.125   -0.1386 -0.0574 1.125   -0.1386 -0.0574 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1386 -0.0574 1.1006   -0.1386 -0.0574 1.125   -0.15 0 1.125   -0.15 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.15 0 1.1006   -0.15 0 1.125   -0.1386 0.0574 1.125   -0.1386 0.0574 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1386 0.0574 1.1006   -0.1386 0.0574 1.125   -0.1061 0.1061 1.125   -0.1061 0.1061 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1061 0.1061 1.1006   -0.1061 0.1061 1.125   -0.0574 0.1386 1.125   -0.0574 0.1386 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0574 0.1386 1.1006   -0.0574 0.1386 1.125   0 0.15 1.125   0 0.15 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 0.15 1.1006   0 0.15 1.125   0.0574 0.1386 1.125   0.0574 0.1386 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0574 0.1386 1.1006   0.0574 0.1386 1.125   0.1061 0.1061 1.125   0.1061 0.1061 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1061 0.1061 1.1006   0.1061 0.1061 1.125   0.1386 0.0574 1.125   0.1386 0.0574 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1386 0.0574 1.1006   0.1386 0.0574 1.125   0.15 0 1.125   0.15 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0431 -0.1039 1.1006   0 -0.1125 1.1006   0 -0.075 1.1006   -0.0287 -0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0795 -0.0795 1.1006   -0.0431 -0.1039 1.1006   -0.0287 -0.0693 1.1006   -0.053 -0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1039 -0.0431 1.1006   -0.0795 -0.0795 1.1006   -0.053 -0.053 1.1006   -0.0693 -0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1125 0 1.1006   -0.1039 -0.0431 1.1006   -0.0693 -0.0287 1.1006   -0.075 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.1039 0.0431 1.1006   -0.1125 0 1.1006   -0.075 0 1.1006   -0.0693 0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0795 0.0795 1.1006   -0.1039 0.0431 1.1006   -0.0693 0.0287 1.1006   -0.053 0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray -0.0431 0.1039 1.1006   -0.0795 0.0795 1.1006   -0.053 0.053 1.1006   -0.0287 0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 0.1125 1.1006   -0.0431 0.1039 1.1006   -0.0287 0.0693 1.1006   0 0.075 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0431 0.1039 1.1006   0 0.1125 1.1006   0 0.075 1.1006   0.0287 0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0795 0.0795 1.1006   0.0431 0.1039 1.1006   0.0287 0.0693 1.1006   0.053 0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1039 0.0431 1.1006   0.0795 0.0795 1.1006   0.053 0.053 1.1006   0.0693 0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1125 0 1.1006   0.1039 0.0431 1.1006   0.0693 0.0287 1.1006   0.075 0 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.1039 -0.0431 1.1006   0.1125 0 1.1006   0.075 0 1.1006   0.0693 -0.0287 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0795 -0.0795 1.1006   0.1039 -0.0431 1.1006   0.0693 -0.0287 1.1006   0.053 -0.053 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.0431 -0.1039 1.1006   0.0795 -0.0795 1.1006   0.053 -0.053 1.1006   0.0287 -0.0693 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0 -0.1125 1.1006   0.0431 -0.1039 1.1006   0.0287 -0.0693 1.1006   0 -0.075 1.1006 LAYER active_probe
+QUAD ld_dark_gray 0.3 0 1.1588   0.15 0 1.1006   0.1386 -0.0574 1.1006   0.2772 -0.1148 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.2772 -0.1148 1.1588   0.1386 -0.0574 1.1006   0.1061 -0.1061 1.1006   0.2121 -0.2121 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.2121 -0.2121 1.1588   0.1061 -0.1061 1.1006   0.0574 -0.1386 1.1006   0.1148 -0.2772 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.1148 -0.2772 1.1588   0.0574 -0.1386 1.1006   0 -0.15 1.1006   0 -0.3 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0 -0.3 1.1588   0 -0.15 1.1006   -0.0574 -0.1386 1.1006   -0.1148 -0.2772 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.1148 -0.2772 1.1588   -0.0574 -0.1386 1.1006   -0.1061 -0.1061 1.1006   -0.2121 -0.2121 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.2121 -0.2121 1.1588   -0.1061 -0.1061 1.1006   -0.1386 -0.0574 1.1006   -0.2772 -0.1148 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.2772 -0.1148 1.1588   -0.1386 -0.0574 1.1006   -0.15 0 1.1006   -0.3 0 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.3 0 1.1588   -0.15 0 1.1006   -0.1386 0.0574 1.1006   -0.2772 0.1148 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.2772 0.1148 1.1588   -0.1386 0.0574 1.1006   -0.1061 0.1061 1.1006   -0.2121 0.2121 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.2121 0.2121 1.1588   -0.1061 0.1061 1.1006   -0.0574 0.1386 1.1006   -0.1148 0.2772 1.1588 LAYER active_probe
+QUAD ld_dark_gray -0.1148 0.2772 1.1588   -0.0574 0.1386 1.1006   0 0.15 1.1006   0 0.3 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0 0.3 1.1588   0 0.15 1.1006   0.0574 0.1386 1.1006   0.1148 0.2772 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.1148 0.2772 1.1588   0.0574 0.1386 1.1006   0.1061 0.1061 1.1006   0.2121 0.2121 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.2121 0.2121 1.1588   0.1061 0.1061 1.1006   0.1386 0.0574 1.1006   0.2772 0.1148 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.2772 0.1148 1.1588   0.1386 0.0574 1.1006   0.15 0 1.1006   0.3 0 1.1588 LAYER active_probe
+QUAD ld_dark_gray 0.3 0 1.1588   0.2772 -0.1148 1.1588   0.3465 -0.1435 1.2   0.375 0 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.2772 -0.1148 1.1588   0.2121 -0.2121 1.1588   0.2652 -0.2652 1.2   0.3465 -0.1435 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.2121 -0.2121 1.1588   0.1148 -0.2772 1.1588   0.1435 -0.3465 1.2   0.2652 -0.2652 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.1148 -0.2772 1.1588   0 -0.3 1.1588   0 -0.375 1.2   0.1435 -0.3465 1.2 LAYER active_probe
+QUAD ld_dark_gray 0 -0.3 1.1588   -0.1148 -0.2772 1.1588   -0.1435 -0.3465 1.2   0 -0.375 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.1148 -0.2772 1.1588   -0.2121 -0.2121 1.1588   -0.2652 -0.2652 1.2   -0.1435 -0.3465 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.2121 -0.2121 1.1588   -0.2772 -0.1148 1.1588   -0.3465 -0.1435 1.2   -0.2652 -0.2652 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.2772 -0.1148 1.1588   -0.3 0 1.1588   -0.375 0 1.2   -0.3465 -0.1435 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.3 0 1.1588   -0.2772 0.1148 1.1588   -0.3465 0.1435 1.2   -0.375 0 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.2772 0.1148 1.1588   -0.2121 0.2121 1.1588   -0.2652 0.2652 1.2   -0.3465 0.1435 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.2121 0.2121 1.1588   -0.1148 0.2772 1.1588   -0.1435 0.3465 1.2   -0.2652 0.2652 1.2 LAYER active_probe
+QUAD ld_dark_gray -0.1148 0.2772 1.1588   0 0.3 1.1588   0 0.375 1.2   -0.1435 0.3465 1.2 LAYER active_probe
+QUAD ld_dark_gray 0 0.3 1.1588   0.1148 0.2772 1.1588   0.1435 0.3465 1.2   0 0.375 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.1148 0.2772 1.1588   0.2121 0.2121 1.1588   0.2652 0.2652 1.2   0.1435 0.3465 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.2121 0.2121 1.1588   0.2772 0.1148 1.1588   0.3465 0.1435 1.2   0.2652 0.2652 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.2772 0.1148 1.1588   0.3 0 1.1588   0.375 0 1.2   0.3465 0.1435 1.2 LAYER active_probe
+QUAD ld_dark_gray 0.225 0 1.0819   0.2079 -0.0861 1.0819   0.1039 -0.0431 1.05   0.1125 0 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.2079 -0.0861 1.0819   0.1591 -0.1591 1.0819   0.0795 -0.0795 1.05   0.1039 -0.0431 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.1591 -0.1591 1.0819   0.0861 -0.2079 1.0819   0.0431 -0.1039 1.05   0.0795 -0.0795 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.0861 -0.2079 1.0819   0 -0.225 1.0819   0 -0.1125 1.05   0.0431 -0.1039 1.05 LAYER active_probe
+QUAD ld_dark_gray 0 -0.225 1.0819   -0.0861 -0.2079 1.0819   -0.0431 -0.1039 1.05   0 -0.1125 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.0861 -0.2079 1.0819   -0.1591 -0.1591 1.0819   -0.0795 -0.0795 1.05   -0.0431 -0.1039 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.1591 -0.1591 1.0819   -0.2079 -0.0861 1.0819   -0.1039 -0.0431 1.05   -0.0795 -0.0795 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.2079 -0.0861 1.0819   -0.225 0 1.0819   -0.1125 0 1.05   -0.1039 -0.0431 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.225 0 1.0819   -0.2079 0.0861 1.0819   -0.1039 0.0431 1.05   -0.1125 0 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.2079 0.0861 1.0819   -0.1591 0.1591 1.0819   -0.0795 0.0795 1.05   -0.1039 0.0431 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.1591 0.1591 1.0819   -0.0861 0.2079 1.0819   -0.0431 0.1039 1.05   -0.0795 0.0795 1.05 LAYER active_probe
+QUAD ld_dark_gray -0.0861 0.2079 1.0819   0 0.225 1.0819   0 0.1125 1.05   -0.0431 0.1039 1.05 LAYER active_probe
+QUAD ld_dark_gray 0 0.225 1.0819   0.0861 0.2079 1.0819   0.0431 0.1039 1.05   0 0.1125 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.0861 0.2079 1.0819   0.1591 0.1591 1.0819   0.0795 0.0795 1.05   0.0431 0.1039 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.1591 0.1591 1.0819   0.2079 0.0861 1.0819   0.1039 0.0431 1.05   0.0795 0.0795 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.2079 0.0861 1.0819   0.225 0 1.0819   0.1125 0 1.05   0.1039 0.0431 1.05 LAYER active_probe
+QUAD ld_dark_gray 0.225 0 1.0819   0.3 0 1.1119   0.2772 -0.1148 1.1119   0.2079 -0.0861 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.2079 -0.0861 1.0819   0.2772 -0.1148 1.1119   0.2121 -0.2121 1.1119   0.1591 -0.1591 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.1591 -0.1591 1.0819   0.2121 -0.2121 1.1119   0.1148 -0.2772 1.1119   0.0861 -0.2079 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.0861 -0.2079 1.0819   0.1148 -0.2772 1.1119   0 -0.3 1.1119   0 -0.225 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0 -0.225 1.0819   0 -0.3 1.1119   -0.1148 -0.2772 1.1119   -0.0861 -0.2079 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.0861 -0.2079 1.0819   -0.1148 -0.2772 1.1119   -0.2121 -0.2121 1.1119   -0.1591 -0.1591 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.1591 -0.1591 1.0819   -0.2121 -0.2121 1.1119   -0.2772 -0.1148 1.1119   -0.2079 -0.0861 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.2079 -0.0861 1.0819   -0.2772 -0.1148 1.1119   -0.3 0 1.1119   -0.225 0 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.225 0 1.0819   -0.3 0 1.1119   -0.2772 0.1148 1.1119   -0.2079 0.0861 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.2079 0.0861 1.0819   -0.2772 0.1148 1.1119   -0.2121 0.2121 1.1119   -0.1591 0.1591 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.1591 0.1591 1.0819   -0.2121 0.2121 1.1119   -0.1148 0.2772 1.1119   -0.0861 0.2079 1.0819 LAYER active_probe
+QUAD ld_dark_gray -0.0861 0.2079 1.0819   -0.1148 0.2772 1.1119   0 0.3 1.1119   0 0.225 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0 0.225 1.0819   0 0.3 1.1119   0.1148 0.2772 1.1119   0.0861 0.2079 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.0861 0.2079 1.0819   0.1148 0.2772 1.1119   0.2121 0.2121 1.1119   0.1591 0.1591 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.1591 0.1591 1.0819   0.2121 0.2121 1.1119   0.2772 0.1148 1.1119   0.2079 0.0861 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.2079 0.0861 1.0819   0.2772 0.1148 1.1119   0.3 0 1.1119   0.225 0 1.0819 LAYER active_probe
+QUAD ld_dark_gray 0.3 0 1.1119   0.375 0 1.155   0.3465 -0.1435 1.155   0.2772 -0.1148 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.2772 -0.1148 1.1119   0.3465 -0.1435 1.155   0.2652 -0.2652 1.155   0.2121 -0.2121 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.2121 -0.2121 1.1119   0.2652 -0.2652 1.155   0.1435 -0.3465 1.155   0.1148 -0.2772 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.1148 -0.2772 1.1119   0.1435 -0.3465 1.155   0 -0.375 1.155   0 -0.3 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0 -0.3 1.1119   0 -0.375 1.155   -0.1435 -0.3465 1.155   -0.1148 -0.2772 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.1148 -0.2772 1.1119   -0.1435 -0.3465 1.155   -0.2652 -0.2652 1.155   -0.2121 -0.2121 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.2121 -0.2121 1.1119   -0.2652 -0.2652 1.155   -0.3465 -0.1435 1.155   -0.2772 -0.1148 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.2772 -0.1148 1.1119   -0.3465 -0.1435 1.155   -0.375 0 1.155   -0.3 0 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.3 0 1.1119   -0.375 0 1.155   -0.3465 0.1435 1.155   -0.2772 0.1148 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.2772 0.1148 1.1119   -0.3465 0.1435 1.155   -0.2652 0.2652 1.155   -0.2121 0.2121 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.2121 0.2121 1.1119   -0.2652 0.2652 1.155   -0.1435 0.3465 1.155   -0.1148 0.2772 1.1119 LAYER active_probe
+QUAD ld_dark_gray -0.1148 0.2772 1.1119   -0.1435 0.3465 1.155   0 0.375 1.155   0 0.3 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0 0.3 1.1119   0 0.375 1.155   0.1435 0.3465 1.155   0.1148 0.2772 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.1148 0.2772 1.1119   0.1435 0.3465 1.155   0.2652 0.2652 1.155   0.2121 0.2121 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.2121 0.2121 1.1119   0.2652 0.2652 1.155   0.3465 0.1435 1.155   0.2772 0.1148 1.1119 LAYER active_probe
+QUAD ld_dark_gray 0.2772 0.1148 1.1119   0.3465 0.1435 1.155   0.375 0 1.155   0.3 0 1.1119 LAYER active_probe
+TRI ld_dark_gray 0.075 0 1.575   0.0693 0.0287 1.575   0.0693 0 1.6037 LAYER active_probe
+TRI ld_dark_gray 0.0693 0 1.6037   0.0693 0.0287 1.575   0.0588 0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0693 0.0287 1.575   0.053 0.053 1.575   0.0588 0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0588 0.0329 1.6079   0.053 0.053 1.575   0.0329 0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.053 0.053 1.575   0.0287 0.0693 1.575   0.0329 0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0329 0.0588 1.6079   0.0287 0.0693 1.575   0 0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray 0.0287 0.0693 1.575   0 0.075 1.575   0 0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray 0.0693 0 1.6037   0.0588 0.0329 1.6079   0.053 0 1.628 LAYER active_probe
+TRI ld_dark_gray 0.053 0 1.628   0.0588 0.0329 1.6079   0.0329 0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray 0.0588 0.0329 1.6079   0.0329 0.0588 1.6079   0.0329 0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray 0.0329 0.0329 1.6338   0.0329 0.0588 1.6079   0 0.053 1.628 LAYER active_probe
+TRI ld_dark_gray 0.0329 0.0588 1.6079   0 0.0693 1.6037   0 0.053 1.628 LAYER active_probe
+TRI ld_dark_gray 0.053 0 1.628   0.0329 0.0329 1.6338   0.0287 0 1.6443 LAYER active_probe
+TRI ld_dark_gray 0.0287 0 1.6443   0.0329 0.0329 1.6338   0 0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray 0.0329 0.0329 1.6338   0 0.053 1.628   0 0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray 0.0287 0 1.6443   0 0.0287 1.6443   0 0 1.65 LAYER active_probe
+TRI ld_dark_gray 0.075 0 1.575   0.0693 0 1.6037   0.0693 -0.0287 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0693 0 1.6037   0.0588 -0.0329 1.6079   0.0693 -0.0287 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0693 -0.0287 1.575   0.0588 -0.0329 1.6079   0.053 -0.053 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0588 -0.0329 1.6079   0.0329 -0.0588 1.6079   0.053 -0.053 1.575 LAYER active_probe
+TRI ld_dark_gray 0.053 -0.053 1.575   0.0329 -0.0588 1.6079   0.0287 -0.0693 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0329 -0.0588 1.6079   0 -0.0693 1.6037   0.0287 -0.0693 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0287 -0.0693 1.575   0 -0.0693 1.6037   0 -0.075 1.575 LAYER active_probe
+TRI ld_dark_gray 0.0693 0 1.6037   0.053 0 1.628   0.0588 -0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.053 0 1.628   0.0329 -0.0329 1.6338   0.0588 -0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0588 -0.0329 1.6079   0.0329 -0.0329 1.6338   0.0329 -0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0329 -0.0329 1.6338   0 -0.053 1.628   0.0329 -0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray 0.0329 -0.0588 1.6079   0 -0.053 1.628   0 -0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray 0.053 0 1.628   0.0287 0 1.6443   0.0329 -0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray 0.0287 0 1.6443   0 -0.0287 1.6443   0.0329 -0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray 0.0329 -0.0329 1.6338   0 -0.0287 1.6443   0 -0.053 1.628 LAYER active_probe
+TRI ld_dark_gray 0.0287 0 1.6443   0 0 1.65   0 -0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray -0.075 0 1.575   -0.0693 0 1.6037   -0.0693 0.0287 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0693 0 1.6037   -0.0588 0.0329 1.6079   -0.0693 0.0287 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0693 0.0287 1.575   -0.0588 0.0329 1.6079   -0.053 0.053 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0588 0.0329 1.6079   -0.0329 0.0588 1.6079   -0.053 0.053 1.575 LAYER active_probe
+TRI ld_dark_gray -0.053 0.053 1.575   -0.0329 0.0588 1.6079   -0.0287 0.0693 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0329 0.0588 1.6079   0 0.0693 1.6037   -0.0287 0.0693 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0287 0.0693 1.575   0 0.0693 1.6037   0 0.075 1.575 LAYER active_probe
+TRI ld_dark_gray -0.0693 0 1.6037   -0.053 0 1.628   -0.0588 0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.053 0 1.628   -0.0329 0.0329 1.6338   -0.0588 0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0588 0.0329 1.6079   -0.0329 0.0329 1.6338   -0.0329 0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0329 0.0329 1.6338   0 0.053 1.628   -0.0329 0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0329 0.0588 1.6079   0 0.053 1.628   0 0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray -0.053 0 1.628   -0.0287 0 1.6443   -0.0329 0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray -0.0287 0 1.6443   0 0.0287 1.6443   -0.0329 0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray -0.0329 0.0329 1.6338   0 0.0287 1.6443   0 0.053 1.628 LAYER active_probe
+TRI ld_dark_gray -0.0287 0 1.6443   0 0 1.65   0 0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray -0.075 0 1.575   -0.0693 -0.0287 1.575   -0.0693 0 1.6037 LAYER active_probe
+TRI ld_dark_gray -0.0693 0 1.6037   -0.0693 -0.0287 1.575   -0.0588 -0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0693 -0.0287 1.575   -0.053 -0.053 1.575   -0.0588 -0.0329 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0588 -0.0329 1.6079   -0.053 -0.053 1.575   -0.0329 -0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.053 -0.053 1.575   -0.0287 -0.0693 1.575   -0.0329 -0.0588 1.6079 LAYER active_probe
+TRI ld_dark_gray -0.0329 -0.0588 1.6079   -0.0287 -0.0693 1.575   0 -0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray -0.0287 -0.0693 1.575   0 -0.075 1.575   0 -0.0693 1.6037 LAYER active_probe
+TRI ld_dark_gray -0.0693 0 1.6037   -0.0588 -0.0329 1.6079   -0.053 0 1.628 LAYER active_probe
+TRI ld_dark_gray -0.053 0 1.628   -0.0588 -0.0329 1.6079   -0.0329 -0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray -0.0588 -0.0329 1.6079   -0.0329 -0.0588 1.6079   -0.0329 -0.0329 1.6338 LAYER active_probe
+TRI ld_dark_gray -0.0329 -0.0329 1.6338   -0.0329 -0.0588 1.6079   0 -0.053 1.628 LAYER active_probe
+TRI ld_dark_gray -0.0329 -0.0588 1.6079   0 -0.0693 1.6037   0 -0.053 1.628 LAYER active_probe
+TRI ld_dark_gray -0.053 0 1.628   -0.0329 -0.0329 1.6338   -0.0287 0 1.6443 LAYER active_probe
+TRI ld_dark_gray -0.0287 0 1.6443   -0.0329 -0.0329 1.6338   0 -0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray -0.0329 -0.0329 1.6338   0 -0.053 1.628   0 -0.0287 1.6443 LAYER active_probe
+TRI ld_dark_gray -0.0287 0 1.6443   0 -0.0287 1.6443   0 0 1.65 LAYER active_probe
+QUAD ld_dark_gray -0.0431 0.1039 -0.075   0 0.1125 -0.075   0 0.0563 -0.075   -0.0215 0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 0.0795 -0.075   -0.0431 0.1039 -0.075   -0.0215 0.052 -0.075   -0.0398 0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 0.0431 -0.075   -0.0795 0.0795 -0.075   -0.0398 0.0398 -0.075   -0.052 0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1125 0 -0.075   -0.1039 0.0431 -0.075   -0.052 0.0215 -0.075   -0.0563 0 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 -0.0431 -0.075   -0.1125 0 -0.075   -0.0563 0 -0.075   -0.052 -0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 -0.0795 -0.075   -0.1039 -0.0431 -0.075   -0.052 -0.0215 -0.075   -0.0398 -0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0431 -0.1039 -0.075   -0.0795 -0.0795 -0.075   -0.0398 -0.0398 -0.075   -0.0215 -0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0 -0.1125 -0.075   -0.0431 -0.1039 -0.075   -0.0215 -0.052 -0.075   0 -0.0563 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 -0.1039 -0.075   0 -0.1125 -0.075   0 -0.0563 -0.075   0.0215 -0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 -0.0795 -0.075   0.0431 -0.1039 -0.075   0.0215 -0.052 -0.075   0.0398 -0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 -0.0431 -0.075   0.0795 -0.0795 -0.075   0.0398 -0.0398 -0.075   0.052 -0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1125 0 -0.075   0.1039 -0.0431 -0.075   0.052 -0.0215 -0.075   0.0563 0 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 0.0431 -0.075   0.1125 0 -0.075   0.0563 0 -0.075   0.052 0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 0.0795 -0.075   0.1039 0.0431 -0.075   0.052 0.0215 -0.075   0.0398 0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 0.1039 -0.075   0.0795 0.0795 -0.075   0.0398 0.0398 -0.075   0.0215 0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0 0.1125 -0.075   0.0431 0.1039 -0.075   0.0215 0.052 -0.075   0 0.0563 -0.075 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.052 0.0215 0   0.0563 0 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.0398 0.0398 0   0.052 0.0215 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.0215 0.052 0   0.0398 0.0398 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0 0.0563 0   0.0215 0.052 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.0215 0.052 0   0 0.0563 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.0398 0.0398 0   -0.0215 0.052 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.052 0.0215 0   -0.0398 0.0398 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.0563 0 0   -0.052 0.0215 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.052 -0.0215 0   -0.0563 0 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.0398 -0.0398 0   -0.052 -0.0215 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   -0.0215 -0.052 0   -0.0398 -0.0398 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0 -0.0563 0   -0.0215 -0.052 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.0215 -0.052 0   0 -0.0563 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.0398 -0.0398 0   0.0215 -0.052 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.052 -0.0215 0   0.0398 -0.0398 0 LAYER active_probe
+TRI ld_dark_gray 0 0 0   0.0563 0 0   0.052 -0.0215 0 LAYER active_probe
+QUAD ld_dark_gray 0.0563 0 -0.075   0.0563 0 0   0.052 0.0215 0   0.052 0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.052 0.0215 -0.075   0.052 0.0215 0   0.0398 0.0398 0   0.0398 0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0398 0.0398 -0.075   0.0398 0.0398 0   0.0215 0.052 0   0.0215 0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0215 0.052 -0.075   0.0215 0.052 0   0 0.0563 0   0 0.0563 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0 0.0563 -0.075   0 0.0563 0   -0.0215 0.052 0   -0.0215 0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0215 0.052 -0.075   -0.0215 0.052 0   -0.0398 0.0398 0   -0.0398 0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0398 0.0398 -0.075   -0.0398 0.0398 0   -0.052 0.0215 0   -0.052 0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.052 0.0215 -0.075   -0.052 0.0215 0   -0.0563 0 0   -0.0563 0 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0563 0 -0.075   -0.0563 0 0   -0.052 -0.0215 0   -0.052 -0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.052 -0.0215 -0.075   -0.052 -0.0215 0   -0.0398 -0.0398 0   -0.0398 -0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0398 -0.0398 -0.075   -0.0398 -0.0398 0   -0.0215 -0.052 0   -0.0215 -0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0215 -0.052 -0.075   -0.0215 -0.052 0   0 -0.0563 0   0 -0.0563 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0 -0.0563 -0.075   0 -0.0563 0   0.0215 -0.052 0   0.0215 -0.052 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0215 -0.052 -0.075   0.0215 -0.052 0   0.0398 -0.0398 0   0.0398 -0.0398 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0398 -0.0398 -0.075   0.0398 -0.0398 0   0.052 -0.0215 0   0.052 -0.0215 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.052 -0.0215 -0.075   0.052 -0.0215 0   0.0563 0 0   0.0563 0 -0.075 LAYER active_probe
+QUAD ld_dark_gray 0.15 0 -0.075   0.1386 0.0574 -0.075   0.1386 0.0574 0   0.15 0 0 LAYER active_probe
+QUAD ld_dark_gray 0.1386 0.0574 -0.075   0.1061 0.1061 -0.075   0.1061 0.1061 0   0.1386 0.0574 0 LAYER active_probe
+QUAD ld_dark_gray 0.1061 0.1061 -0.075   0.0574 0.1386 -0.075   0.0574 0.1386 0   0.1061 0.1061 0 LAYER active_probe
+QUAD ld_dark_gray 0.0574 0.1386 -0.075   0 0.15 -0.075   0 0.15 0   0.0574 0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0 0.15 -0.075   -0.0574 0.1386 -0.075   -0.0574 0.1386 0   0 0.15 0 LAYER active_probe
+QUAD ld_dark_gray -0.0574 0.1386 -0.075   -0.1061 0.1061 -0.075   -0.1061 0.1061 0   -0.0574 0.1386 0 LAYER active_probe
+QUAD ld_dark_gray -0.1061 0.1061 -0.075   -0.1386 0.0574 -0.075   -0.1386 0.0574 0   -0.1061 0.1061 0 LAYER active_probe
+QUAD ld_dark_gray -0.1386 0.0574 -0.075   -0.15 0 -0.075   -0.15 0 0   -0.1386 0.0574 0 LAYER active_probe
+QUAD ld_dark_gray -0.15 0 -0.075   -0.1386 -0.0574 -0.075   -0.1386 -0.0574 0   -0.15 0 0 LAYER active_probe
+QUAD ld_dark_gray -0.1386 -0.0574 -0.075   -0.1061 -0.1061 -0.075   -0.1061 -0.1061 0   -0.1386 -0.0574 0 LAYER active_probe
+QUAD ld_dark_gray -0.1061 -0.1061 -0.075   -0.0574 -0.1386 -0.075   -0.0574 -0.1386 0   -0.1061 -0.1061 0 LAYER active_probe
+QUAD ld_dark_gray -0.0574 -0.1386 -0.075   0 -0.15 -0.075   0 -0.15 0   -0.0574 -0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0 -0.15 -0.075   0.0574 -0.1386 -0.075   0.0574 -0.1386 0   0 -0.15 0 LAYER active_probe
+QUAD ld_dark_gray 0.0574 -0.1386 -0.075   0.1061 -0.1061 -0.075   0.1061 -0.1061 0   0.0574 -0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0.1061 -0.1061 -0.075   0.1386 -0.0574 -0.075   0.1386 -0.0574 0   0.1061 -0.1061 0 LAYER active_probe
+QUAD ld_dark_gray 0.1386 -0.0574 -0.075   0.15 0 -0.075   0.15 0 0   0.1386 -0.0574 0 LAYER active_probe
+QUAD ld_dark_gray -0.0574 0.1386 0   -0.0431 0.1039 0   0 0.1125 0   0 0.15 0 LAYER active_probe
+QUAD ld_dark_gray -0.1061 0.1061 0   -0.0795 0.0795 0   -0.0431 0.1039 0   -0.0574 0.1386 0 LAYER active_probe
+QUAD ld_dark_gray -0.1386 0.0574 0   -0.1039 0.0431 0   -0.0795 0.0795 0   -0.1061 0.1061 0 LAYER active_probe
+QUAD ld_dark_gray -0.15 0 0   -0.1125 0 0   -0.1039 0.0431 0   -0.1386 0.0574 0 LAYER active_probe
+QUAD ld_dark_gray -0.1386 -0.0574 0   -0.1039 -0.0431 0   -0.1125 0 0   -0.15 0 0 LAYER active_probe
+QUAD ld_dark_gray -0.1061 -0.1061 0   -0.0795 -0.0795 0   -0.1039 -0.0431 0   -0.1386 -0.0574 0 LAYER active_probe
+QUAD ld_dark_gray -0.0574 -0.1386 0   -0.0431 -0.1039 0   -0.0795 -0.0795 0   -0.1061 -0.1061 0 LAYER active_probe
+QUAD ld_dark_gray 0 -0.15 0   0 -0.1125 0   -0.0431 -0.1039 0   -0.0574 -0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0.0574 -0.1386 0   0.0431 -0.1039 0   0 -0.1125 0   0 -0.15 0 LAYER active_probe
+QUAD ld_dark_gray 0.1061 -0.1061 0   0.0795 -0.0795 0   0.0431 -0.1039 0   0.0574 -0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0.1386 -0.0574 0   0.1039 -0.0431 0   0.0795 -0.0795 0   0.1061 -0.1061 0 LAYER active_probe
+QUAD ld_dark_gray 0.15 0 0   0.1125 0 0   0.1039 -0.0431 0   0.1386 -0.0574 0 LAYER active_probe
+QUAD ld_dark_gray 0.1386 0.0574 0   0.1039 0.0431 0   0.1125 0 0   0.15 0 0 LAYER active_probe
+QUAD ld_dark_gray 0.1061 0.1061 0   0.0795 0.0795 0   0.1039 0.0431 0   0.1386 0.0574 0 LAYER active_probe
+QUAD ld_dark_gray 0.0574 0.1386 0   0.0431 0.1039 0   0.0795 0.0795 0   0.1061 0.1061 0 LAYER active_probe
+QUAD ld_dark_gray 0 0.15 0   0 0.1125 0   0.0431 0.1039 0   0.0574 0.1386 0 LAYER active_probe
+QUAD ld_dark_gray 0.1125 0 0   0.1039 0.0431 0   0.1039 0.0431 0.075   0.1125 0 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 0.0431 0   0.0795 0.0795 0   0.0795 0.0795 0.075   0.1039 0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 0.0795 0   0.0431 0.1039 0   0.0431 0.1039 0.075   0.0795 0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 0.1039 0   0 0.1125 0   0 0.1125 0.075   0.0431 0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0 0.1125 0   -0.0431 0.1039 0   -0.0431 0.1039 0.075   0 0.1125 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0431 0.1039 0   -0.0795 0.0795 0   -0.0795 0.0795 0.075   -0.0431 0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 0.0795 0   -0.1039 0.0431 0   -0.1039 0.0431 0.075   -0.0795 0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 0.0431 0   -0.1125 0 0   -0.1125 0 0.075   -0.1039 0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1125 0 0   -0.1039 -0.0431 0   -0.1039 -0.0431 0.075   -0.1125 0 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 -0.0431 0   -0.0795 -0.0795 0   -0.0795 -0.0795 0.075   -0.1039 -0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 -0.0795 0   -0.0431 -0.1039 0   -0.0431 -0.1039 0.075   -0.0795 -0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0431 -0.1039 0   0 -0.1125 0   0 -0.1125 0.075   -0.0431 -0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0 -0.1125 0   0.0431 -0.1039 0   0.0431 -0.1039 0.075   0 -0.1125 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 -0.1039 0   0.0795 -0.0795 0   0.0795 -0.0795 0.075   0.0431 -0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 -0.0795 0   0.1039 -0.0431 0   0.1039 -0.0431 0.075   0.0795 -0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 -0.0431 0   0.1125 0 0   0.1125 0 0.075   0.1039 -0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0431 0.1039 0.075   -0.0287 0.0693 0.075   0 0.075 0.075   0 0.1125 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 0.0795 0.075   -0.053 0.053 0.075   -0.0287 0.0693 0.075   -0.0431 0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 0.0431 0.075   -0.0693 0.0287 0.075   -0.053 0.053 0.075   -0.0795 0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1125 0 0.075   -0.075 0 0.075   -0.0693 0.0287 0.075   -0.1039 0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.1039 -0.0431 0.075   -0.0693 -0.0287 0.075   -0.075 0 0.075   -0.1125 0 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0795 -0.0795 0.075   -0.053 -0.053 0.075   -0.0693 -0.0287 0.075   -0.1039 -0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray -0.0431 -0.1039 0.075   -0.0287 -0.0693 0.075   -0.053 -0.053 0.075   -0.0795 -0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray 0 -0.1125 0.075   0 -0.075 0.075   -0.0287 -0.0693 0.075   -0.0431 -0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 -0.1039 0.075   0.0287 -0.0693 0.075   0 -0.075 0.075   0 -0.1125 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 -0.0795 0.075   0.053 -0.053 0.075   0.0287 -0.0693 0.075   0.0431 -0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 -0.0431 0.075   0.0693 -0.0287 0.075   0.053 -0.053 0.075   0.0795 -0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1125 0 0.075   0.075 0 0.075   0.0693 -0.0287 0.075   0.1039 -0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.1039 0.0431 0.075   0.0693 0.0287 0.075   0.075 0 0.075   0.1125 0 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0795 0.0795 0.075   0.053 0.053 0.075   0.0693 0.0287 0.075   0.1039 0.0431 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.0431 0.1039 0.075   0.0287 0.0693 0.075   0.053 0.053 0.075   0.0795 0.0795 0.075 LAYER active_probe
+QUAD ld_dark_gray 0 0.1125 0.075   0 0.075 0.075   0.0287 0.0693 0.075   0.0431 0.1039 0.075 LAYER active_probe
+QUAD ld_dark_gray 0.075 0 0.075   0.0693 0.0287 0.075   0.0693 0.0287 1.575   0.075 0 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.0693 0.0287 0.075   0.053 0.053 0.075   0.053 0.053 1.575   0.0693 0.0287 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.053 0.053 0.075   0.0287 0.0693 0.075   0.0287 0.0693 1.575   0.053 0.053 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.0287 0.0693 0.075   0 0.075 0.075   0 0.075 1.575   0.0287 0.0693 1.575 LAYER active_probe
+QUAD ld_dark_gray 0 0.075 0.075   -0.0287 0.0693 0.075   -0.0287 0.0693 1.575   0 0.075 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.0287 0.0693 0.075   -0.053 0.053 0.075   -0.053 0.053 1.575   -0.0287 0.0693 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.053 0.053 0.075   -0.0693 0.0287 0.075   -0.0693 0.0287 1.575   -0.053 0.053 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.0693 0.0287 0.075   -0.075 0 0.075   -0.075 0 1.575   -0.0693 0.0287 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.075 0 0.075   -0.0693 -0.0287 0.075   -0.0693 -0.0287 1.575   -0.075 0 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.0693 -0.0287 0.075   -0.053 -0.053 0.075   -0.053 -0.053 1.575   -0.0693 -0.0287 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.053 -0.053 0.075   -0.0287 -0.0693 0.075   -0.0287 -0.0693 1.575   -0.053 -0.053 1.575 LAYER active_probe
+QUAD ld_dark_gray -0.0287 -0.0693 0.075   0 -0.075 0.075   0 -0.075 1.575   -0.0287 -0.0693 1.575 LAYER active_probe
+QUAD ld_dark_gray 0 -0.075 0.075   0.0287 -0.0693 0.075   0.0287 -0.0693 1.575   0 -0.075 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.0287 -0.0693 0.075   0.053 -0.053 0.075   0.053 -0.053 1.575   0.0287 -0.0693 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.053 -0.053 0.075   0.0693 -0.0287 0.075   0.0693 -0.0287 1.575   0.053 -0.053 1.575 LAYER active_probe
+QUAD ld_dark_gray 0.0693 -0.0287 0.075   0.075 0 0.075   0.075 0 1.575   0.0693 -0.0287 1.575 LAYER active_probe
+

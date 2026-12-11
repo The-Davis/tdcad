@@ -12155,6 +12155,85 @@ public sealed class ModelRegistry
                     "Roustabout_Body.tdcad",
                     "Roustabout_Arm_Hand.tdcad"
                 ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mtt_transport",
+                DisplayName = "MTT Multi-Troop Transport",
+                Role = "Hover Troop Transport",
+                RelativeModelPath = "Vehicles/Hover/MTT Multi-Troop Transport/MTT Multi-Troop Transport.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 30.997,
+                HullLengthMeters = 30.997,
+                RawLduLength = 358,
+                CadImportScale = 0.0865849,
+                CadDimensions = new ModelDimensions3D(10.39, 11.083, 30.997),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Trade Federation MTT Multi-Troop Transport (LEGO 4491 MINI) imported with inlined submodels at 0.0865849 m/LDU to match canonical ~31.0 m MTT length (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 30.997 m L x 10.39 m W x 11.083 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sebulba_podracer",
+                DisplayName = "Sebulba's Podracer",
+                Role = "Hover Podracer",
+                RelativeModelPath = "Vehicles/Hover/Sebulba's Podracer/Sebulba's Podracer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.47,
+                HullLengthMeters = 9.47,
+                RawLduLength = 224,
+                CadImportScale = 0.04227679,
+                CadDimensions = new ModelDimensions3D(7.631, 3.858, 9.47),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Sebulba's Plug-F Mammoth Split-X Podracer (extracted from LEGO 4485 MINI; mini Anakin duplicate discarded) imported with inlined engine submodels at 0.04227679 m/LDU to match canonical ~9.47 m length (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 9.47 m L x 7.631 m W x 3.858 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "anakin_podracer",
+                DisplayName = "Anakin's Podracer",
+                Role = "Hover Podracer",
+                RelativeModelPath = "Vehicles/Hover/Anakin's Podracer/Anakin_Podracer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.5,
+                HullLengthMeters = 13.5,
+                RawLduLength = 720,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.35, 3.3, 13.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Anakin's Radon-Ulzer 620C Podracer (LEGO 7131, vehicle only with power couplings and cables) imported from Vehicles/Hover/Anakin's Podracer at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 13.5 m L x 7.35 m W x 3.3 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "anakin_podracer_diorama",
+                DisplayName = "Anakin's Podracer (Diorama)",
+                Role = "Hover Podracer Diorama",
+                RelativeModelPath = "Vehicles/Hover/Anakin's Podracer/Anakin_Podracer_Diorama.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.5,
+                HullLengthMeters = 13.5,
+                RawLduLength = 720,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.448, 3.731, 13.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Anakin's Podracer diorama (LEGO 7131 with Anakin Skywalker, Padme Naberrie, Pit Droid, Flagpole, and Anakin's Podracer) imported from Vehicles/Hover/Anakin's Podracer at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 13.5 m L x 11.448 m W x 3.731 m H. Preserves 5 modular submodel(s).",
+                Submodels =
+                [
+                    "Minifig_AnakinSkywalker.tdcad",
+                    "Minifig_PadmeNaberrie.tdcad",
+                    "Minifig_PitDroid.tdcad",
+                    "Flagpole.tdcad",
+                    "Anakin_Podracer.tdcad"
+                ]
             }
         ]
     };

@@ -1,0 +1,819 @@
+﻿# Imported from LDraw: Flagpole.tdcad.mpd
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_blue COLOR #1E5AA8 ROUGH 0.44 METAL 0.58
+MAT ld_color_19 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER flagpole_tdcad
+
+# --- Sub-model / Layer: flagpole_tdcad (2 joined blocks, 804 detail faces) ---
+BOX ld_color_19 POS 0 -0.075 0 SIZE 0.75 0.15 0.75 LAYER flagpole_tdcad
+BOX ld_color_19 POS 0 0.225 0.1875 SIZE 0.75 0.45 0.375 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.3 0.375   0.0203 0.3 0.3834   0.0287 0.3 0.4037 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.3 0.375   0 0.3 0.375   0.0203 0.3 0.3834 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.3 0.375   -0.0203 0.3 0.3834   0 0.3 0.375 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.3 0.375   -0.0287 0.3 0.4037   -0.0203 0.3 0.3834 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.15 0.375   -0.0203 0.15 0.3834   -0.0287 0.15 0.4037 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.15 0.375   0 0.15 0.375   -0.0203 0.15 0.3834 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.15 0.375   0.0203 0.15 0.3834   0 0.15 0.375 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.15 0.375   0.0287 0.15 0.4037   0.0203 0.15 0.3834 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0203 0.3 0.3834   0.0203 0.15 0.3834   0.0287 0.15 0.4037   0.0287 0.3 0.4037 LAYER flagpole_tdcad
+QUAD ld_color_19 0 0.3 0.375   0 0.15 0.375   0.0203 0.15 0.3834   0.0203 0.3 0.3834 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0203 0.3 0.3834   -0.0203 0.15 0.3834   0 0.15 0.375   0 0.3 0.375 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0287 0.3 0.4037   -0.0287 0.15 0.4037   -0.0203 0.15 0.3834   -0.0203 0.3 0.3834 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.3 0.5912   -0.0693 0.15 0.5912   -0.075 0.15 0.5625   -0.075 0.3 0.5625 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.075 0.3 0.5625   -0.075 0.15 0.5625   -0.0693 0.15 0.5338   -0.0693 0.3 0.5338 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.3 0.5338   -0.0693 0.15 0.5338   -0.053 0.15 0.5095   -0.053 0.3 0.5095 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.053 0.3 0.5095   -0.053 0.15 0.5095   -0.0287 0.15 0.4932   -0.0287 0.3 0.4932 LAYER flagpole_tdcad
+TRI ld_color_19 -0.075 0.15 0.5625   -0.0693 0.15 0.5912   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0693 0.15 0.5338   -0.075 0.15 0.5625   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 -0.053 0.15 0.5095   -0.0693 0.15 0.5338   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.15 0.4932   -0.053 0.15 0.5095   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 -0.075 0.3 0.5625   -0.098 0.3 0.5219   -0.0693 0.3 0.5912 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0693 0.3 0.5338   -0.098 0.3 0.5219   -0.075 0.3 0.5625 LAYER flagpole_tdcad
+TRI ld_color_19 -0.053 0.3 0.5095   -0.098 0.3 0.5219   -0.0693 0.3 0.5338 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.3 0.4932   -0.098 0.3 0.5219   -0.053 0.3 0.5095 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0287 0.15 0.4932   -0.0287 0.15 0.4037   -0.0287 0.3 0.4037   -0.0287 0.3 0.4932 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.3 0.6422   -0.143 0.3 0.6422   -0.143 0.15 0.6422   -0.0693 0.15 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.3 0.6422   -0.0693 0.15 0.6422   -0.0693 0.15 0.5912   -0.0693 0.3 0.5912 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.143 0.3 0.5625   -0.143 0.15 0.5625   -0.143 0.15 0.6422   -0.143 0.3 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.14 0.3 0.5333   -0.14 0.15 0.5333   -0.143 0.15 0.5625   -0.143 0.3 0.5625 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.131 0.3 0.5054   -0.131 0.15 0.5054   -0.14 0.15 0.5333   -0.14 0.3 0.5333 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1166 0.3 0.4798   -0.1166 0.15 0.4798   -0.131 0.15 0.5054   -0.131 0.3 0.5054 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1011 0.3 0.4568   -0.1011 0.15 0.4568   -0.1166 0.15 0.4798   -0.1166 0.3 0.4798 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0938 0.3 0.4271   -0.0938 0.15 0.4271   -0.1011 0.15 0.4568   -0.1011 0.3 0.4568 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0938 0.15 0.4271   -0.0938 0.3 0.4271   -0.1008 0.3 0.3938   -0.1008 0.15 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1226 0.3 0.375   -0.1226 0.15 0.375   -0.1008 0.15 0.3938   -0.1008 0.3 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.3 0.5912   -0.098 0.3 0.5219   -0.143 0.3 0.6422   -0.0693 0.3 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.098 0.3 0.5219   -0.14 0.3 0.5333   -0.143 0.3 0.5625   -0.143 0.3 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1166 0.3 0.4798   -0.131 0.3 0.5054   -0.14 0.3 0.5333   -0.098 0.3 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.098 0.3 0.5219   -0.0287 0.3 0.4932   -0.1011 0.3 0.4568   -0.1166 0.3 0.4798 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0938 0.3 0.4271   -0.1011 0.3 0.4568   -0.0287 0.3 0.4932   -0.0287 0.3 0.4037 LAYER flagpole_tdcad
+TRI ld_color_19 -0.1008 0.3 0.3938   -0.0938 0.3 0.4271   -0.0287 0.3 0.4037 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1226 0.3 0.375   -0.1008 0.3 0.3938   -0.0287 0.3 0.4037   -0.0287 0.3 0.375 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0693 0.15 0.6422   -0.143 0.15 0.6422   -0.098 0.15 0.5219   -0.0693 0.15 0.5912 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.143 0.15 0.6422   -0.143 0.15 0.5625   -0.14 0.15 0.5333   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.14 0.15 0.5333   -0.131 0.15 0.5054   -0.1166 0.15 0.4798   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.1166 0.15 0.4798   -0.1011 0.15 0.4568   -0.0287 0.15 0.4932   -0.098 0.15 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0287 0.15 0.4037   -0.0287 0.15 0.4932   -0.1011 0.15 0.4568   -0.0938 0.15 0.4271 LAYER flagpole_tdcad
+TRI ld_color_19 -0.0287 0.15 0.4037   -0.0938 0.15 0.4271   -0.1008 0.15 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 -0.0287 0.15 0.375   -0.0287 0.15 0.4037   -0.1008 0.15 0.3938   -0.1226 0.15 0.375 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.15 0.5912   0.0693 0.3 0.5912   0.075 0.3 0.5625   0.075 0.15 0.5625 LAYER flagpole_tdcad
+QUAD ld_color_19 0.075 0.15 0.5625   0.075 0.3 0.5625   0.0693 0.3 0.5338   0.0693 0.15 0.5338 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.15 0.5338   0.0693 0.3 0.5338   0.053 0.3 0.5095   0.053 0.15 0.5095 LAYER flagpole_tdcad
+QUAD ld_color_19 0.053 0.15 0.5095   0.053 0.3 0.5095   0.0287 0.3 0.4932   0.0287 0.15 0.4932 LAYER flagpole_tdcad
+TRI ld_color_19 0.075 0.3 0.5625   0.0693 0.3 0.5912   0.098 0.3 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 0.0693 0.3 0.5338   0.075 0.3 0.5625   0.098 0.3 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 0.053 0.3 0.5095   0.0693 0.3 0.5338   0.098 0.3 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.3 0.4932   0.053 0.3 0.5095   0.098 0.3 0.5219 LAYER flagpole_tdcad
+TRI ld_color_19 0.075 0.15 0.5625   0.098 0.15 0.5219   0.0693 0.15 0.5912 LAYER flagpole_tdcad
+TRI ld_color_19 0.0693 0.15 0.5338   0.098 0.15 0.5219   0.075 0.15 0.5625 LAYER flagpole_tdcad
+TRI ld_color_19 0.053 0.15 0.5095   0.098 0.15 0.5219   0.0693 0.15 0.5338 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.15 0.4932   0.098 0.15 0.5219   0.053 0.15 0.5095 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0287 0.3 0.4932   0.0287 0.3 0.4037   0.0287 0.15 0.4037   0.0287 0.15 0.4932 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.15 0.6422   0.143 0.15 0.6422   0.143 0.3 0.6422   0.0693 0.3 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.15 0.6422   0.0693 0.3 0.6422   0.0693 0.3 0.5912   0.0693 0.15 0.5912 LAYER flagpole_tdcad
+QUAD ld_color_19 0.143 0.15 0.5625   0.143 0.3 0.5625   0.143 0.3 0.6422   0.143 0.15 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 0.14 0.15 0.5333   0.14 0.3 0.5333   0.143 0.3 0.5625   0.143 0.15 0.5625 LAYER flagpole_tdcad
+QUAD ld_color_19 0.131 0.15 0.5054   0.131 0.3 0.5054   0.14 0.3 0.5333   0.14 0.15 0.5333 LAYER flagpole_tdcad
+QUAD ld_color_19 0.1166 0.15 0.4798   0.1166 0.3 0.4798   0.131 0.3 0.5054   0.131 0.15 0.5054 LAYER flagpole_tdcad
+QUAD ld_color_19 0.1011 0.15 0.4568   0.1011 0.3 0.4568   0.1166 0.3 0.4798   0.1166 0.15 0.4798 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0938 0.15 0.4271   0.0938 0.3 0.4271   0.1011 0.3 0.4568   0.1011 0.15 0.4568 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0938 0.3 0.4271   0.0938 0.15 0.4271   0.1008 0.15 0.3938   0.1008 0.3 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 0.1226 0.15 0.375   0.1226 0.3 0.375   0.1008 0.3 0.3938   0.1008 0.15 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.3 0.6422   0.143 0.3 0.6422   0.098 0.3 0.5219   0.0693 0.3 0.5912 LAYER flagpole_tdcad
+QUAD ld_color_19 0.143 0.3 0.6422   0.143 0.3 0.5625   0.14 0.3 0.5333   0.098 0.3 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 0.14 0.3 0.5333   0.131 0.3 0.5054   0.1166 0.3 0.4798   0.098 0.3 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 0.1166 0.3 0.4798   0.1011 0.3 0.4568   0.0287 0.3 0.4932   0.098 0.3 0.5219 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0287 0.3 0.4037   0.0287 0.3 0.4932   0.1011 0.3 0.4568   0.0938 0.3 0.4271 LAYER flagpole_tdcad
+TRI ld_color_19 0.0287 0.3 0.4037   0.0938 0.3 0.4271   0.1008 0.3 0.3938 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0287 0.3 0.375   0.0287 0.3 0.4037   0.1008 0.3 0.3938   0.1226 0.3 0.375 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0693 0.15 0.5912   0.098 0.15 0.5219   0.143 0.15 0.6422   0.0693 0.15 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 0.098 0.15 0.5219   0.14 0.15 0.5333   0.143 0.15 0.5625   0.143 0.15 0.6422 LAYER flagpole_tdcad
+QUAD ld_color_19 0.14 0.15 0.5333   0.098 0.15 0.5219   0.1166 0.15 0.4798   0.131 0.15 0.5054 LAYER flagpole_tdcad
+QUAD ld_color_19 0.098 0.15 0.5219   0.0287 0.15 0.4932   0.1011 0.15 0.4568   0.1166 0.15 0.4798 LAYER flagpole_tdcad
+QUAD ld_color_19 0.0938 0.15 0.4271   0.1011 0.15 0.4568   0.0287 0.15 0.4932   0.0287 0.15 0.4037 LAYER flagpole_tdcad
+TRI ld_color_19 0.1008 0.15 0.3938   0.0938 0.15 0.4271   0.0287 0.15 0.4037 LAYER flagpole_tdcad
+QUAD ld_color_19 0.1226 0.15 0.375   0.1008 0.15 0.3938   0.0287 0.15 0.4037   0.0287 0.15 0.375 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.075 0.3375 0.8625   -0.0693 0.3088 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.0693 0.3088 0.8625   -0.053 0.2845 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.053 0.2845 0.8625   -0.0287 0.2682 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.0287 0.2682 0.8625   0 0.2625 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0 0.2625 0.8625   0.0287 0.2682 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.0287 0.2682 0.8625   0.053 0.2845 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.053 0.2845 0.8625   0.0693 0.3088 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.0693 0.3088 0.8625   0.075 0.3375 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.075 0.3375 0.8625   0.0693 0.3662 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.0693 0.3662 0.8625   0.053 0.3905 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.053 0.3905 0.8625   0.0287 0.4068 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0.0287 0.4068 0.8625   0 0.4125 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   0 0.4125 0.8625   -0.0287 0.4068 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.0287 0.4068 0.8625   -0.053 0.3905 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.053 0.3905 0.8625   -0.0693 0.3662 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.3375 0.8625   -0.0693 0.3662 0.8625   -0.075 0.3375 0.8625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.0693 -0.15 0.5912   -0.075 -0.15 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.053 -0.15 0.6155   -0.0693 -0.15 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.0287 -0.15 0.6318   -0.053 -0.15 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0 -0.15 0.6375   -0.0287 -0.15 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.0287 -0.15 0.6318   0 -0.15 0.6375 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.053 -0.15 0.6155   0.0287 -0.15 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.0693 -0.15 0.5912   0.053 -0.15 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.075 -0.15 0.5625   0.0693 -0.15 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.0693 -0.15 0.5338   0.075 -0.15 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.053 -0.15 0.5095   0.0693 -0.15 0.5338 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0.0287 -0.15 0.4932   0.053 -0.15 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   0 -0.15 0.4875   0.0287 -0.15 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.0287 -0.15 0.4932   0 -0.15 0.4875 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.053 -0.15 0.5095   -0.0287 -0.15 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.0693 -0.15 0.5338   -0.053 -0.15 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 -0.15 0.5625   -0.075 -0.15 0.5625   -0.0693 -0.15 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.075 -0.15 0.5625   0.075 0.4875 0.5625   0.0693 0.4875 0.5912   0.0693 -0.15 0.5912 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 -0.15 0.5912   0.0693 0.4875 0.5912   0.053 0.4875 0.6155   0.053 -0.15 0.6155 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 -0.15 0.6155   0.053 0.4875 0.6155   0.0287 0.4875 0.6318   0.0287 -0.15 0.6318 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 -0.15 0.6318   0.0287 0.4875 0.6318   0 0.4875 0.6375   0 -0.15 0.6375 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 -0.15 0.6375   0 0.4875 0.6375   -0.0287 0.4875 0.6318   -0.0287 -0.15 0.6318 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 -0.15 0.6318   -0.0287 0.4875 0.6318   -0.053 0.4875 0.6155   -0.053 -0.15 0.6155 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 -0.15 0.6155   -0.053 0.4875 0.6155   -0.0693 0.4875 0.5912   -0.0693 -0.15 0.5912 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 -0.15 0.5912   -0.0693 0.4875 0.5912   -0.075 0.4875 0.5625   -0.075 -0.15 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.075 -0.15 0.5625   -0.075 0.4875 0.5625   -0.0693 0.4875 0.5338   -0.0693 -0.15 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 -0.15 0.5338   -0.0693 0.4875 0.5338   -0.053 0.4875 0.5095   -0.053 -0.15 0.5095 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 -0.15 0.5095   -0.053 0.4875 0.5095   -0.0287 0.4875 0.4932   -0.0287 -0.15 0.4932 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 -0.15 0.4932   -0.0287 0.4875 0.4932   0 0.4875 0.4875   0 -0.15 0.4875 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 -0.15 0.4875   0 0.4875 0.4875   0.0287 0.4875 0.4932   0.0287 -0.15 0.4932 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 -0.15 0.4932   0.0287 0.4875 0.4932   0.053 0.4875 0.5095   0.053 -0.15 0.5095 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 -0.15 0.5095   0.053 0.4875 0.5095   0.0693 0.4875 0.5338   0.0693 -0.15 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 -0.15 0.5338   0.0693 0.4875 0.5338   0.075 0.4875 0.5625   0.075 -0.15 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.075 0.3375 0.8625   0.0693 0.3088 0.8625   0.0693 0.3088 0.5625   0.075 0.3375 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 0.3088 0.8625   0.053 0.2845 0.8625   0.053 0.2845 0.5625   0.0693 0.3088 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 0.2845 0.8625   0.0287 0.2682 0.8625   0.0287 0.2682 0.5625   0.053 0.2845 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 0.2682 0.8625   0 0.2625 0.8625   0 0.2625 0.5625   0.0287 0.2682 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.2625 0.8625   -0.0287 0.2682 0.8625   -0.0287 0.2682 0.5625   0 0.2625 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 0.2682 0.8625   -0.053 0.2845 0.8625   -0.053 0.2845 0.5625   -0.0287 0.2682 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 0.2845 0.8625   -0.0693 0.3088 0.8625   -0.0693 0.3088 0.5625   -0.053 0.2845 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 0.3088 0.8625   -0.075 0.3375 0.8625   -0.075 0.3375 0.5625   -0.0693 0.3088 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.075 0.3375 0.8625   -0.0693 0.3662 0.8625   -0.0693 0.3662 0.5625   -0.075 0.3375 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 0.3662 0.8625   -0.053 0.3905 0.8625   -0.053 0.3905 0.5625   -0.0693 0.3662 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 0.3905 0.8625   -0.0287 0.4068 0.8625   -0.0287 0.4068 0.5625   -0.053 0.3905 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 0.4068 0.8625   0 0.4125 0.8625   0 0.4125 0.5625   -0.0287 0.4068 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.4125 0.8625   0.0287 0.4068 0.8625   0.0287 0.4068 0.5625   0 0.4125 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 0.4068 0.8625   0.053 0.3905 0.8625   0.053 0.3905 0.5625   0.0287 0.4068 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 0.3905 0.8625   0.0693 0.3662 0.8625   0.0693 0.3662 0.5625   0.053 0.3905 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 0.3662 0.8625   0.075 0.3375 0.8625   0.075 0.3375 0.5625   0.0693 0.3662 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.1732 0.4875 0.6343   -0.1875 0.4875 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.1326 0.4875 0.6951   -0.1732 0.4875 0.6343 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.0718 0.4875 0.7357   -0.1326 0.4875 0.6951 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0 0.4875 0.75   -0.0718 0.4875 0.7357 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.0718 0.4875 0.7357   0 0.4875 0.75 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.1326 0.4875 0.6951   0.0718 0.4875 0.7357 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.1732 0.4875 0.6343   0.1326 0.4875 0.6951 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.1875 0.4875 0.5625   0.1732 0.4875 0.6343 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.1732 0.4875 0.4907   0.1875 0.4875 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.1326 0.4875 0.4299   0.1732 0.4875 0.4907 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0.0718 0.4875 0.3893   0.1326 0.4875 0.4299 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   0 0.4875 0.375   0.0718 0.4875 0.3893 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.0718 0.4875 0.3893   0 0.4875 0.375 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.1326 0.4875 0.4299   -0.0718 0.4875 0.3893 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.1732 0.4875 0.4907   -0.1326 0.4875 0.4299 LAYER flagpole_tdcad
+TRI ld_dark_gray 0 0.4875 0.5625   -0.1875 0.4875 0.5625   -0.1732 0.4875 0.4907 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.075 0.6 0.5625   0.075 3.075 0.5625   0.0693 3.075 0.5912   0.0693 0.6 0.5912 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 0.6 0.5912   0.0693 3.075 0.5912   0.053 3.075 0.6155   0.053 0.6 0.6155 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 0.6 0.6155   0.053 3.075 0.6155   0.0287 3.075 0.6318   0.0287 0.6 0.6318 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 0.6 0.6318   0.0287 3.075 0.6318   0 3.075 0.6375   0 0.6 0.6375 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.6 0.6375   0 3.075 0.6375   -0.0287 3.075 0.6318   -0.0287 0.6 0.6318 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 0.6 0.6318   -0.0287 3.075 0.6318   -0.053 3.075 0.6155   -0.053 0.6 0.6155 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 0.6 0.6155   -0.053 3.075 0.6155   -0.0693 3.075 0.5912   -0.0693 0.6 0.5912 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 0.6 0.5912   -0.0693 3.075 0.5912   -0.075 3.075 0.5625   -0.075 0.6 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.075 0.6 0.5625   -0.075 3.075 0.5625   -0.0693 3.075 0.5338   -0.0693 0.6 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0693 0.6 0.5338   -0.0693 3.075 0.5338   -0.053 3.075 0.5095   -0.053 0.6 0.5095 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.053 0.6 0.5095   -0.053 3.075 0.5095   -0.0287 3.075 0.4932   -0.0287 0.6 0.4932 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0287 0.6 0.4932   -0.0287 3.075 0.4932   0 3.075 0.4875   0 0.6 0.4875 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.6 0.4875   0 3.075 0.4875   0.0287 3.075 0.4932   0.0287 0.6 0.4932 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0287 0.6 0.4932   0.0287 3.075 0.4932   0.053 3.075 0.5095   0.053 0.6 0.5095 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.053 0.6 0.5095   0.053 3.075 0.5095   0.0693 3.075 0.5338   0.0693 0.6 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0693 0.6 0.5338   0.0693 3.075 0.5338   0.075 3.075 0.5625   0.075 0.6 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.075 3.075 0.5625   0.0693 3.1037 0.5625   0.0693 3.075 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.1037 0.5625   0.0588 3.1079 0.5954   0.0693 3.075 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.075 0.5912   0.0588 3.1079 0.5954   0.053 3.075 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0588 3.1079 0.5954   0.0329 3.1079 0.6213   0.053 3.075 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.075 0.6155   0.0329 3.1079 0.6213   0.0287 3.075 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1079 0.6213   0 3.1037 0.6318   0.0287 3.075 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.075 0.6318   0 3.1037 0.6318   0 3.075 0.6375 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.1037 0.5625   0.053 3.128 0.5625   0.0588 3.1079 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.128 0.5625   0.0329 3.1338 0.5954   0.0588 3.1079 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0588 3.1079 0.5954   0.0329 3.1338 0.5954   0.0329 3.1079 0.6213 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1338 0.5954   0 3.128 0.6155   0.0329 3.1079 0.6213 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1079 0.6213   0 3.128 0.6155   0 3.1037 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.128 0.5625   0.0287 3.1443 0.5625   0.0329 3.1338 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.1443 0.5625   0 3.1443 0.5912   0.0329 3.1338 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1338 0.5954   0 3.1443 0.5912   0 3.128 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.1443 0.5625   0 3.15 0.5625   0 3.1443 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.075 3.075 0.5625   0.0693 3.075 0.5338   0.0693 3.1037 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.1037 0.5625   0.0693 3.075 0.5338   0.0588 3.1079 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.075 0.5338   0.053 3.075 0.5095   0.0588 3.1079 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0588 3.1079 0.5296   0.053 3.075 0.5095   0.0329 3.1079 0.5037 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.075 0.5095   0.0287 3.075 0.4932   0.0329 3.1079 0.5037 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1079 0.5037   0.0287 3.075 0.4932   0 3.1037 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.075 0.4932   0 3.075 0.4875   0 3.1037 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0693 3.1037 0.5625   0.0588 3.1079 0.5296   0.053 3.128 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.128 0.5625   0.0588 3.1079 0.5296   0.0329 3.1338 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0588 3.1079 0.5296   0.0329 3.1079 0.5037   0.0329 3.1338 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1338 0.5296   0.0329 3.1079 0.5037   0 3.128 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1079 0.5037   0 3.1037 0.4932   0 3.128 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.053 3.128 0.5625   0.0329 3.1338 0.5296   0.0287 3.1443 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.1443 0.5625   0.0329 3.1338 0.5296   0 3.1443 0.5338 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0329 3.1338 0.5296   0 3.128 0.5095   0 3.1443 0.5338 LAYER flagpole_tdcad
+TRI ld_dark_gray 0.0287 3.1443 0.5625   0 3.1443 0.5338   0 3.15 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.075 3.075 0.5625   -0.0693 3.075 0.5912   -0.0693 3.1037 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.1037 0.5625   -0.0693 3.075 0.5912   -0.0588 3.1079 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.075 0.5912   -0.053 3.075 0.6155   -0.0588 3.1079 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0588 3.1079 0.5954   -0.053 3.075 0.6155   -0.0329 3.1079 0.6213 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.075 0.6155   -0.0287 3.075 0.6318   -0.0329 3.1079 0.6213 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1079 0.6213   -0.0287 3.075 0.6318   0 3.1037 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.075 0.6318   0 3.075 0.6375   0 3.1037 0.6318 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.1037 0.5625   -0.0588 3.1079 0.5954   -0.053 3.128 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.128 0.5625   -0.0588 3.1079 0.5954   -0.0329 3.1338 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0588 3.1079 0.5954   -0.0329 3.1079 0.6213   -0.0329 3.1338 0.5954 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1338 0.5954   -0.0329 3.1079 0.6213   0 3.128 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1079 0.6213   0 3.1037 0.6318   0 3.128 0.6155 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.128 0.5625   -0.0329 3.1338 0.5954   -0.0287 3.1443 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.1443 0.5625   -0.0329 3.1338 0.5954   0 3.1443 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1338 0.5954   0 3.128 0.6155   0 3.1443 0.5912 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.1443 0.5625   0 3.1443 0.5912   0 3.15 0.5625 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.075 3.075 0.5625   -0.0693 3.1037 0.5625   -0.0693 3.075 0.5338 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.1037 0.5625   -0.0588 3.1079 0.5296   -0.0693 3.075 0.5338 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.075 0.5338   -0.0588 3.1079 0.5296   -0.053 3.075 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0588 3.1079 0.5296   -0.0329 3.1079 0.5037   -0.053 3.075 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.075 0.5095   -0.0329 3.1079 0.5037   -0.0287 3.075 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1079 0.5037   0 3.1037 0.4932   -0.0287 3.075 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.075 0.4932   0 3.1037 0.4932   0 3.075 0.4875 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0693 3.1037 0.5625   -0.053 3.128 0.5625   -0.0588 3.1079 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.128 0.5625   -0.0329 3.1338 0.5296   -0.0588 3.1079 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0588 3.1079 0.5296   -0.0329 3.1338 0.5296   -0.0329 3.1079 0.5037 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1338 0.5296   0 3.128 0.5095   -0.0329 3.1079 0.5037 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1079 0.5037   0 3.128 0.5095   0 3.1037 0.4932 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.053 3.128 0.5625   -0.0287 3.1443 0.5625   -0.0329 3.1338 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.1443 0.5625   0 3.1443 0.5338   -0.0329 3.1338 0.5296 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0329 3.1338 0.5296   0 3.1443 0.5338   0 3.128 0.5095 LAYER flagpole_tdcad
+TRI ld_dark_gray -0.0287 3.1443 0.5625   0 3.15 0.5625   0 3.1443 0.5338 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.15 0.525 0.5625   0.075 0.6 0.5625   0.0693 0.6 0.5912   0.1386 0.525 0.6199 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1386 0.525 0.6199   0.0693 0.6 0.5912   0.053 0.6 0.6155   0.1061 0.525 0.6686 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1061 0.525 0.6686   0.053 0.6 0.6155   0.0287 0.6 0.6318   0.0574 0.525 0.7011 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0574 0.525 0.7011   0.0287 0.6 0.6318   0 0.6 0.6375   0 0.525 0.7125 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.525 0.7125   0 0.6 0.6375   -0.0287 0.6 0.6318   -0.0574 0.525 0.7011 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0574 0.525 0.7011   -0.0287 0.6 0.6318   -0.053 0.6 0.6155   -0.1061 0.525 0.6686 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1061 0.525 0.6686   -0.053 0.6 0.6155   -0.0693 0.6 0.5912   -0.1386 0.525 0.6199 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1386 0.525 0.6199   -0.0693 0.6 0.5912   -0.075 0.6 0.5625   -0.15 0.525 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.15 0.525 0.5625   -0.075 0.6 0.5625   -0.0693 0.6 0.5338   -0.1386 0.525 0.5051 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1386 0.525 0.5051   -0.0693 0.6 0.5338   -0.053 0.6 0.5095   -0.1061 0.525 0.4564 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1061 0.525 0.4564   -0.053 0.6 0.5095   -0.0287 0.6 0.4932   -0.0574 0.525 0.4239 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0574 0.525 0.4239   -0.0287 0.6 0.4932   0 0.6 0.4875   0 0.525 0.4125 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.525 0.4125   0 0.6 0.4875   0.0287 0.6 0.4932   0.0574 0.525 0.4239 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0574 0.525 0.4239   0.0287 0.6 0.4932   0.053 0.6 0.5095   0.1061 0.525 0.4564 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1061 0.525 0.4564   0.053 0.6 0.5095   0.0693 0.6 0.5338   0.1386 0.525 0.5051 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1386 0.525 0.5051   0.0693 0.6 0.5338   0.075 0.6 0.5625   0.15 0.525 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.15 0.525 0.5625   0.1386 0.525 0.6199   0.1732 0.4875 0.6343   0.1875 0.4875 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1386 0.525 0.6199   0.1061 0.525 0.6686   0.1326 0.4875 0.6951   0.1732 0.4875 0.6343 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1061 0.525 0.6686   0.0574 0.525 0.7011   0.0718 0.4875 0.7357   0.1326 0.4875 0.6951 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0574 0.525 0.7011   0 0.525 0.7125   0 0.4875 0.75   0.0718 0.4875 0.7357 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.525 0.7125   -0.0574 0.525 0.7011   -0.0718 0.4875 0.7357   0 0.4875 0.75 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0574 0.525 0.7011   -0.1061 0.525 0.6686   -0.1326 0.4875 0.6951   -0.0718 0.4875 0.7357 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1061 0.525 0.6686   -0.1386 0.525 0.6199   -0.1732 0.4875 0.6343   -0.1326 0.4875 0.6951 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1386 0.525 0.6199   -0.15 0.525 0.5625   -0.1875 0.4875 0.5625   -0.1732 0.4875 0.6343 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.15 0.525 0.5625   -0.1386 0.525 0.5051   -0.1732 0.4875 0.4907   -0.1875 0.4875 0.5625 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1386 0.525 0.5051   -0.1061 0.525 0.4564   -0.1326 0.4875 0.4299   -0.1732 0.4875 0.4907 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.1061 0.525 0.4564   -0.0574 0.525 0.4239   -0.0718 0.4875 0.3893   -0.1326 0.4875 0.4299 LAYER flagpole_tdcad
+QUAD ld_dark_gray -0.0574 0.525 0.4239   0 0.525 0.4125   0 0.4875 0.375   -0.0718 0.4875 0.3893 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0 0.525 0.4125   0.0574 0.525 0.4239   0.0718 0.4875 0.3893   0 0.4875 0.375 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.0574 0.525 0.4239   0.1061 0.525 0.4564   0.1326 0.4875 0.4299   0.0718 0.4875 0.3893 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1061 0.525 0.4564   0.1386 0.525 0.5051   0.1732 0.4875 0.4907   0.1326 0.4875 0.4299 LAYER flagpole_tdcad
+QUAD ld_dark_gray 0.1386 0.525 0.5051   0.15 0.525 0.5625   0.1875 0.4875 0.5625   0.1732 0.4875 0.4907 LAYER flagpole_tdcad
+QUAD ld_blue -0.0431 2.6625 0.6664   -0.0287 2.6625 0.6318   0 2.6625 0.6375   0 2.6625 0.675 LAYER flagpole_tdcad
+QUAD ld_blue -0.0795 2.6625 0.642   -0.053 2.6625 0.6155   -0.0287 2.6625 0.6318   -0.0431 2.6625 0.6664 LAYER flagpole_tdcad
+QUAD ld_blue -0.1039 2.6625 0.6056   -0.0693 2.6625 0.5912   -0.053 2.6625 0.6155   -0.0795 2.6625 0.642 LAYER flagpole_tdcad
+QUAD ld_blue -0.1125 2.6625 0.5625   -0.075 2.6625 0.5625   -0.0693 2.6625 0.5912   -0.1039 2.6625 0.6056 LAYER flagpole_tdcad
+QUAD ld_blue -0.1039 2.6625 0.5194   -0.0693 2.6625 0.5338   -0.075 2.6625 0.5625   -0.1125 2.6625 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue -0.0795 2.6625 0.483   -0.053 2.6625 0.5095   -0.0693 2.6625 0.5338   -0.1039 2.6625 0.5194 LAYER flagpole_tdcad
+QUAD ld_blue -0.0431 2.6625 0.4586   -0.0287 2.6625 0.4932   -0.053 2.6625 0.5095   -0.0795 2.6625 0.483 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.45   0 2.6625 0.4875   -0.0287 2.6625 0.4932   -0.0431 2.6625 0.4586 LAYER flagpole_tdcad
+QUAD ld_blue 0.0431 2.6625 0.4586   0.0287 2.6625 0.4932   0 2.6625 0.4875   0 2.6625 0.45 LAYER flagpole_tdcad
+QUAD ld_blue 0.0795 2.6625 0.483   0.053 2.6625 0.5095   0.0287 2.6625 0.4932   0.0431 2.6625 0.4586 LAYER flagpole_tdcad
+QUAD ld_blue 0.1039 2.6625 0.5194   0.0693 2.6625 0.5338   0.053 2.6625 0.5095   0.0795 2.6625 0.483 LAYER flagpole_tdcad
+QUAD ld_blue 0.1125 2.6625 0.5625   0.075 2.6625 0.5625   0.0693 2.6625 0.5338   0.1039 2.6625 0.5194 LAYER flagpole_tdcad
+QUAD ld_blue 0.1039 2.6625 0.6056   0.0693 2.6625 0.5912   0.075 2.6625 0.5625   0.1125 2.6625 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue 0.0795 2.6625 0.642   0.053 2.6625 0.6155   0.0693 2.6625 0.5912   0.1039 2.6625 0.6056 LAYER flagpole_tdcad
+QUAD ld_blue 0.0431 2.6625 0.6664   0.0287 2.6625 0.6318   0.053 2.6625 0.6155   0.0795 2.6625 0.642 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.675   0 2.6625 0.6375   0.0287 2.6625 0.6318   0.0431 2.6625 0.6664 LAYER flagpole_tdcad
+QUAD ld_blue 0.075 2.6625 0.5625   0.075 3.0375 0.5625   0.0693 3.0375 0.5338   0.0693 2.6625 0.5338 LAYER flagpole_tdcad
+QUAD ld_blue 0.0693 2.6625 0.5338   0.0693 3.0375 0.5338   0.053 3.0375 0.5095   0.053 2.6625 0.5095 LAYER flagpole_tdcad
+QUAD ld_blue 0.053 2.6625 0.5095   0.053 3.0375 0.5095   0.0287 3.0375 0.4932   0.0287 2.6625 0.4932 LAYER flagpole_tdcad
+QUAD ld_blue 0.0287 2.6625 0.4932   0.0287 3.0375 0.4932   0 3.0375 0.4875   0 2.6625 0.4875 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.4875   0 3.0375 0.4875   -0.0287 3.0375 0.4932   -0.0287 2.6625 0.4932 LAYER flagpole_tdcad
+QUAD ld_blue -0.0287 2.6625 0.4932   -0.0287 3.0375 0.4932   -0.053 3.0375 0.5095   -0.053 2.6625 0.5095 LAYER flagpole_tdcad
+QUAD ld_blue -0.053 2.6625 0.5095   -0.053 3.0375 0.5095   -0.0693 3.0375 0.5338   -0.0693 2.6625 0.5338 LAYER flagpole_tdcad
+QUAD ld_blue -0.0693 2.6625 0.5338   -0.0693 3.0375 0.5338   -0.075 3.0375 0.5625   -0.075 2.6625 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue -0.075 2.6625 0.5625   -0.075 3.0375 0.5625   -0.0693 3.0375 0.5912   -0.0693 2.6625 0.5912 LAYER flagpole_tdcad
+QUAD ld_blue -0.0693 2.6625 0.5912   -0.0693 3.0375 0.5912   -0.053 3.0375 0.6155   -0.053 2.6625 0.6155 LAYER flagpole_tdcad
+QUAD ld_blue -0.053 2.6625 0.6155   -0.053 3.0375 0.6155   -0.0287 3.0375 0.6318   -0.0287 2.6625 0.6318 LAYER flagpole_tdcad
+QUAD ld_blue -0.0287 2.6625 0.6318   -0.0287 3.0375 0.6318   0 3.0375 0.6375   0 2.6625 0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.6375   0 3.0375 0.6375   0.0287 3.0375 0.6318   0.0287 2.6625 0.6318 LAYER flagpole_tdcad
+QUAD ld_blue 0.0287 2.6625 0.6318   0.0287 3.0375 0.6318   0.053 3.0375 0.6155   0.053 2.6625 0.6155 LAYER flagpole_tdcad
+QUAD ld_blue 0.053 2.6625 0.6155   0.053 3.0375 0.6155   0.0693 3.0375 0.5912   0.0693 2.6625 0.5912 LAYER flagpole_tdcad
+QUAD ld_blue 0.0693 2.6625 0.5912   0.0693 3.0375 0.5912   0.075 3.0375 0.5625   0.075 2.6625 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue 0.15 2.6625 0.5625   0.1386 2.6625 0.5051   0.1386 2.7375 0.5051   0.15 2.7375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue 0.1386 2.6625 0.5051   0.1061 2.6625 0.4564   0.1061 2.7375 0.4564   0.1386 2.7375 0.5051 LAYER flagpole_tdcad
+QUAD ld_blue 0.1061 2.6625 0.4564   0.0574 2.6625 0.4239   0.0574 2.7375 0.4239   0.1061 2.7375 0.4564 LAYER flagpole_tdcad
+QUAD ld_blue 0.0574 2.6625 0.4239   0 2.6625 0.4125   0 2.7375 0.4125   0.0574 2.7375 0.4239 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.4125   -0.0574 2.6625 0.4239   -0.0574 2.7375 0.4239   0 2.7375 0.4125 LAYER flagpole_tdcad
+QUAD ld_blue -0.0574 2.6625 0.4239   -0.1061 2.6625 0.4564   -0.1061 2.7375 0.4564   -0.0574 2.7375 0.4239 LAYER flagpole_tdcad
+QUAD ld_blue -0.1061 2.6625 0.4564   -0.1386 2.6625 0.5051   -0.1386 2.7375 0.5051   -0.1061 2.7375 0.4564 LAYER flagpole_tdcad
+QUAD ld_blue -0.1386 2.6625 0.5051   -0.15 2.6625 0.5625   -0.15 2.7375 0.5625   -0.1386 2.7375 0.5051 LAYER flagpole_tdcad
+QUAD ld_blue -0.15 2.6625 0.5625   -0.1386 2.6625 0.6199   -0.1386 2.7375 0.6199   -0.15 2.7375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue -0.1386 2.6625 0.6199   -0.1061 2.6625 0.6686   -0.1061 2.7375 0.6686   -0.1386 2.7375 0.6199 LAYER flagpole_tdcad
+QUAD ld_blue -0.1061 2.6625 0.6686   -0.0574 2.6625 0.7011   -0.0574 2.7375 0.7011   -0.1061 2.7375 0.6686 LAYER flagpole_tdcad
+QUAD ld_blue -0.0574 2.6625 0.7011   0 2.6625 0.7125   0 2.7375 0.7125   -0.0574 2.7375 0.7011 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.6625 0.7125   0.0574 2.6625 0.7011   0.0574 2.7375 0.7011   0 2.7375 0.7125 LAYER flagpole_tdcad
+QUAD ld_blue 0.0574 2.6625 0.7011   0.1061 2.6625 0.6686   0.1061 2.7375 0.6686   0.0574 2.7375 0.7011 LAYER flagpole_tdcad
+QUAD ld_blue 0.1061 2.6625 0.6686   0.1386 2.6625 0.6199   0.1386 2.7375 0.6199   0.1061 2.7375 0.6686 LAYER flagpole_tdcad
+QUAD ld_blue 0.1386 2.6625 0.6199   0.15 2.6625 0.5625   0.15 2.7375 0.5625   0.1386 2.7375 0.6199 LAYER flagpole_tdcad
+QUAD ld_blue -0.0574 2.7375 0.4239   -0.0431 2.7375 0.4586   0 2.7375 0.45   0 2.7375 0.4125 LAYER flagpole_tdcad
+QUAD ld_blue -0.1061 2.7375 0.4564   -0.0795 2.7375 0.483   -0.0431 2.7375 0.4586   -0.0574 2.7375 0.4239 LAYER flagpole_tdcad
+QUAD ld_blue -0.1386 2.7375 0.5051   -0.1039 2.7375 0.5194   -0.0795 2.7375 0.483   -0.1061 2.7375 0.4564 LAYER flagpole_tdcad
+QUAD ld_blue -0.15 2.7375 0.5625   -0.1125 2.7375 0.5625   -0.1039 2.7375 0.5194   -0.1386 2.7375 0.5051 LAYER flagpole_tdcad
+QUAD ld_blue -0.1386 2.7375 0.6199   -0.1039 2.7375 0.6056   -0.1125 2.7375 0.5625   -0.15 2.7375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue -0.1061 2.7375 0.6686   -0.0795 2.7375 0.642   -0.1039 2.7375 0.6056   -0.1386 2.7375 0.6199 LAYER flagpole_tdcad
+QUAD ld_blue -0.0574 2.7375 0.7011   -0.0431 2.7375 0.6664   -0.0795 2.7375 0.642   -0.1061 2.7375 0.6686 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.7375 0.7125   0 2.7375 0.675   -0.0431 2.7375 0.6664   -0.0574 2.7375 0.7011 LAYER flagpole_tdcad
+QUAD ld_blue 0.0574 2.7375 0.7011   0.0431 2.7375 0.6664   0 2.7375 0.675   0 2.7375 0.7125 LAYER flagpole_tdcad
+QUAD ld_blue 0.1061 2.7375 0.6686   0.0795 2.7375 0.642   0.0431 2.7375 0.6664   0.0574 2.7375 0.7011 LAYER flagpole_tdcad
+QUAD ld_blue 0.1386 2.7375 0.6199   0.1039 2.7375 0.6056   0.0795 2.7375 0.642   0.1061 2.7375 0.6686 LAYER flagpole_tdcad
+QUAD ld_blue 0.15 2.7375 0.5625   0.1125 2.7375 0.5625   0.1039 2.7375 0.6056   0.1386 2.7375 0.6199 LAYER flagpole_tdcad
+QUAD ld_blue 0.1386 2.7375 0.5051   0.1039 2.7375 0.5194   0.1125 2.7375 0.5625   0.15 2.7375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue 0.1061 2.7375 0.4564   0.0795 2.7375 0.483   0.1039 2.7375 0.5194   0.1386 2.7375 0.5051 LAYER flagpole_tdcad
+QUAD ld_blue 0.0574 2.7375 0.4239   0.0431 2.7375 0.4586   0.0795 2.7375 0.483   0.1061 2.7375 0.4564 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.7375 0.4125   0 2.7375 0.45   0.0431 2.7375 0.4586   0.0574 2.7375 0.4239 LAYER flagpole_tdcad
+QUAD ld_blue 0.1125 2.7375 0.5625   0.1039 2.7375 0.5194   0.1039 3.0375 0.5194   0.1125 3.0375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue 0.1039 2.7375 0.5194   0.0795 2.7375 0.483   0.0795 3.0375 0.483   0.1039 3.0375 0.5194 LAYER flagpole_tdcad
+QUAD ld_blue 0.0795 2.7375 0.483   0.0431 2.7375 0.4586   0.0431 3.0375 0.4586   0.0795 3.0375 0.483 LAYER flagpole_tdcad
+QUAD ld_blue 0.0431 2.7375 0.4586   0 2.7375 0.45   0 3.0375 0.45   0.0431 3.0375 0.4586 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.7375 0.45   -0.0431 2.7375 0.4586   -0.0431 3.0375 0.4586   0 3.0375 0.45 LAYER flagpole_tdcad
+QUAD ld_blue -0.0431 2.7375 0.4586   -0.0795 2.7375 0.483   -0.0795 3.0375 0.483   -0.0431 3.0375 0.4586 LAYER flagpole_tdcad
+QUAD ld_blue -0.0795 2.7375 0.483   -0.1039 2.7375 0.5194   -0.1039 3.0375 0.5194   -0.0795 3.0375 0.483 LAYER flagpole_tdcad
+QUAD ld_blue -0.1039 2.7375 0.5194   -0.1125 2.7375 0.5625   -0.1125 3.0375 0.5625   -0.1039 3.0375 0.5194 LAYER flagpole_tdcad
+QUAD ld_blue -0.1125 2.7375 0.5625   -0.1039 2.7375 0.6056   -0.1039 3.0375 0.6056   -0.1125 3.0375 0.5625 LAYER flagpole_tdcad
+QUAD ld_blue -0.1039 2.7375 0.6056   -0.0795 2.7375 0.642   -0.0795 3.0375 0.642   -0.1039 3.0375 0.6056 LAYER flagpole_tdcad
+QUAD ld_blue -0.0795 2.7375 0.642   -0.0431 2.7375 0.6664   -0.0431 3.0375 0.6664   -0.0795 3.0375 0.642 LAYER flagpole_tdcad
+QUAD ld_blue -0.0431 2.7375 0.6664   0 2.7375 0.675   0 3.0375 0.675   -0.0431 3.0375 0.6664 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.7375 0.675   0.0431 2.7375 0.6664   0.0431 3.0375 0.6664   0 3.0375 0.675 LAYER flagpole_tdcad
+QUAD ld_blue 0.0431 2.7375 0.6664   0.0795 2.7375 0.642   0.0795 3.0375 0.642   0.0431 3.0375 0.6664 LAYER flagpole_tdcad
+QUAD ld_blue 0.0795 2.7375 0.642   0.1039 2.7375 0.6056   0.1039 3.0375 0.6056   0.0795 3.0375 0.642 LAYER flagpole_tdcad
+QUAD ld_blue 0.1039 2.7375 0.6056   0.1125 2.7375 0.5625   0.1125 3.0375 0.5625   0.1039 3.0375 0.6056 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 3.0375 0.4538   0.0188 2.7375 0.4538   0.0188 2.7375 0.4163   0.0188 3.0375 0.375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.6625 0.375   0.0188 3.0375 0.375   0.0188 2.7375 0.4163   0.0188 2.6625 0.4163 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 3.0375 0.4538   -0.0188 3.0375 0.375   -0.0188 2.7375 0.4163   -0.0188 2.7375 0.4538 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 0.375   -0.0188 2.6625 0.4163   -0.0188 2.7375 0.4163   -0.0188 3.0375 0.375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0531 2.6625 -0.1165   0.0531 3.0375 -0.1165   0.075 3.0375 -0.1875   0.075 2.6625 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0094 2.6625 -0.0563   -0.0094 3.0375 -0.0563   0.0531 3.0375 -0.1165   0.0531 2.6625 -0.1165 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.6625 0.3141   -0.0187 2.6625 0.375   -0.0187 3.0375 0.375   -0.0285 3.0375 0.3141 LAYER flagpole_tdcad
+QUAD ld_blue -0.0562 2.6625 0.2625   -0.0285 2.6625 0.3141   -0.0285 3.0375 0.3141   -0.0562 3.0375 0.2625 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.6625 0.1937   -0.0979 3.0375 0.1937   -0.1125 3.0375 0.1125   -0.1125 2.6625 0.1125 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.6625 0.2625   -0.0563 3.0375 0.2625   -0.0979 3.0375 0.1937   -0.0979 2.6625 0.1937 LAYER flagpole_tdcad
+QUAD ld_blue -0.0857 2.6625 0.0212   -0.1125 2.6625 0.1125   -0.1125 3.0375 0.1125   -0.0857 3.0375 0.0212 LAYER flagpole_tdcad
+QUAD ld_blue -0.0094 2.6625 -0.0562   -0.0857 2.6625 0.0212   -0.0857 3.0375 0.0212   -0.0094 3.0375 -0.0562 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.9625 -0.6891   -0.0285 3.0375 -0.6891   -0.0187 3.0375 -0.75   -0.0187 2.9625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue -0.0562 2.9625 -0.6375   -0.0562 3.0375 -0.6375   -0.0285 3.0375 -0.6891   -0.0285 2.9625 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.8823 -0.2687   0.075 2.8688 -0.1875   0.075 2.9438 -0.1875   0.0506 2.9573 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.8937 -0.3375   0.0506 2.8823 -0.2687   0.0506 2.9573 -0.2687   -0.0188 2.9687 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.9052 -0.4063   -0.0881 2.9802 -0.4063   -0.1125 2.9938 -0.4875   -0.1125 2.9188 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.8938 -0.3375   -0.0187 2.9688 -0.3375   -0.0881 2.9802 -0.4063   -0.0881 2.9052 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.9323 -0.5687   -0.1125 2.9188 -0.4875   -0.1125 2.9938 -0.4875   -0.0979 3.0073 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.9437 -0.6375   -0.0979 2.9323 -0.5687   -0.0979 3.0073 -0.5687   -0.0563 3.0187 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.9524 -0.6891   -0.0285 3.0274 -0.6891   -0.0187 3.0375 -0.75   -0.0187 2.9625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue -0.0562 2.9438 -0.6375   -0.0562 3.0188 -0.6375   -0.0285 3.0274 -0.6891   -0.0285 2.9524 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.925 -0.2687   0.075 2.925 -0.1875   0.075 3.0375 -0.1875   0.0506 3.0375 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.925 -0.3375   0.0506 2.925 -0.2687   0.0506 3.0375 -0.2687   -0.0188 3.0375 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.9625 -0.4063   -0.0881 3.0375 -0.4063   -0.1125 3.0375 -0.4875   -0.1125 2.9625 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.9625 -0.3375   -0.0187 3.0375 -0.3375   -0.0881 3.0375 -0.4063   -0.0881 2.9625 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.9625 -0.5687   -0.1125 2.9625 -0.4875   -0.1125 3.0375 -0.4875   -0.0979 3.0375 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.9625 -0.6375   -0.0979 2.9625 -0.5687   -0.0979 3.0375 -0.5687   -0.0563 3.0375 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.6625 -0.6891   -0.0285 2.7375 -0.6891   -0.0187 2.7375 -0.75   -0.0187 2.6625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue -0.0562 2.6625 -0.6375   -0.0562 2.7375 -0.6375   -0.0285 2.7375 -0.6891   -0.0285 2.6625 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.7427 -0.2687   0.075 2.7563 -0.1875   0.075 2.8313 -0.1875   0.0506 2.8177 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.7313 -0.3375   0.0506 2.7427 -0.2687   0.0506 2.8177 -0.2687   -0.0188 2.8063 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.7198 -0.4063   -0.0881 2.7948 -0.4063   -0.1125 2.7812 -0.4875   -0.1125 2.7062 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.7312 -0.3375   -0.0187 2.8062 -0.3375   -0.0881 2.7948 -0.4063   -0.0881 2.7198 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.6927 -0.5687   -0.1125 2.7062 -0.4875   -0.1125 2.7812 -0.4875   -0.0979 2.7677 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.6813 -0.6375   -0.0979 2.6927 -0.5687   -0.0979 2.7677 -0.5687   -0.0563 2.7563 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.6726 -0.6891   -0.0285 2.7476 -0.6891   -0.0187 2.7375 -0.75   -0.0187 2.6625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue -0.0562 2.6812 -0.6375   -0.0562 2.7562 -0.6375   -0.0285 2.7476 -0.6891   -0.0285 2.6726 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.6625 -0.2687   0.075 2.6625 -0.1875   0.075 2.775 -0.1875   0.0506 2.775 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 -0.3375   0.0506 2.6625 -0.2687   0.0506 2.775 -0.2687   -0.0188 2.775 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.6625 -0.4063   -0.0881 2.7375 -0.4063   -0.1125 2.7375 -0.4875   -0.1125 2.6625 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.6625 -0.3375   -0.0187 2.7375 -0.3375   -0.0881 2.7375 -0.4063   -0.0881 2.6625 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.6625 -0.5687   -0.1125 2.6625 -0.4875   -0.1125 2.7375 -0.4875   -0.0979 2.7375 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.6625 -0.6375   -0.0979 2.6625 -0.5687   -0.0979 2.7375 -0.5687   -0.0563 2.7375 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.6625 0.3141   0.009 3.0375 0.3141   0.0188 3.0375 0.375   0.0188 2.6625 0.375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.6625 0.2625   -0.0187 3.0375 0.2625   0.009 3.0375 0.3141   0.009 2.6625 0.3141 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.6625 0.1937   -0.075 2.6625 0.1125   -0.075 3.0375 0.1125   -0.0604 3.0375 0.1937 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 0.2625   -0.0604 2.6625 0.1937   -0.0604 3.0375 0.1937   -0.0188 3.0375 0.2625 LAYER flagpole_tdcad
+QUAD ld_blue -0.0433 2.6625 0.0212   -0.0433 3.0375 0.0212   -0.075 3.0375 0.1125   -0.075 2.6625 0.1125 LAYER flagpole_tdcad
+QUAD ld_blue 0.0469 2.6625 -0.0562   0.0469 3.0375 -0.0562   -0.0433 3.0375 0.0212   -0.0433 2.6625 0.0212 LAYER flagpole_tdcad
+QUAD ld_blue 0.0955 2.6625 -0.1165   0.1125 2.6625 -0.1875   0.1125 3.0375 -0.1875   0.0955 3.0375 -0.1165 LAYER flagpole_tdcad
+QUAD ld_blue 0.0469 2.6625 -0.0563   0.0955 2.6625 -0.1165   0.0955 3.0375 -0.1165   0.0469 3.0375 -0.0563 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.9625 -0.6891   0.0188 2.9625 -0.75   0.0188 3.0375 -0.75   0.009 3.0375 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.9625 -0.6375   0.009 2.9625 -0.6891   0.009 3.0375 -0.6891   -0.0187 3.0375 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 2.8823 -0.2687   0.0881 2.9573 -0.2687   0.1125 2.9438 -0.1875   0.1125 2.8688 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0187 2.8937 -0.3375   0.0187 2.9687 -0.3375   0.0881 2.9573 -0.2687   0.0881 2.8823 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 2.9052 -0.4063   -0.075 2.9188 -0.4875   -0.075 2.9938 -0.4875   -0.0506 2.9802 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.8938 -0.3375   -0.0506 2.9052 -0.4063   -0.0506 2.9802 -0.4063   0.0188 2.9688 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.9323 -0.5687   -0.0604 3.0073 -0.5687   -0.075 2.9938 -0.4875   -0.075 2.9188 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.9437 -0.6375   -0.0188 3.0187 -0.6375   -0.0604 3.0073 -0.5687   -0.0604 2.9323 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.9524 -0.6891   0.0188 2.9625 -0.75   0.0188 3.0375 -0.75   0.009 3.0274 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.9438 -0.6375   0.009 2.9524 -0.6891   0.009 3.0274 -0.6891   -0.0187 3.0188 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 2.925 -0.2687   0.0881 3.0375 -0.2687   0.1125 3.0375 -0.1875   0.1125 2.925 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0187 2.925 -0.3375   0.0187 3.0375 -0.3375   0.0881 3.0375 -0.2687   0.0881 2.925 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 2.9625 -0.4063   -0.075 2.9625 -0.4875   -0.075 3.0375 -0.4875   -0.0506 3.0375 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.9625 -0.3375   -0.0506 2.9625 -0.4063   -0.0506 3.0375 -0.4063   0.0188 3.0375 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.9625 -0.5687   -0.0604 3.0375 -0.5687   -0.075 3.0375 -0.4875   -0.075 2.9625 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.9625 -0.6375   -0.0188 3.0375 -0.6375   -0.0604 3.0375 -0.5687   -0.0604 2.9625 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.6625 -0.6891   0.0188 2.6625 -0.75   0.0188 2.7375 -0.75   0.009 2.7375 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.6625 -0.6375   0.009 2.6625 -0.6891   0.009 2.7375 -0.6891   -0.0187 2.7375 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 2.7427 -0.2687   0.0881 2.8177 -0.2687   0.1125 2.8313 -0.1875   0.1125 2.7563 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0187 2.7313 -0.3375   0.0187 2.8063 -0.3375   0.0881 2.8177 -0.2687   0.0881 2.7427 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 2.7198 -0.4063   -0.075 2.7062 -0.4875   -0.075 2.7812 -0.4875   -0.0506 2.7948 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.7312 -0.3375   -0.0506 2.7198 -0.4063   -0.0506 2.7948 -0.4063   0.0188 2.8062 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.6927 -0.5687   -0.0604 2.7677 -0.5687   -0.075 2.7812 -0.4875   -0.075 2.7062 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6813 -0.6375   -0.0188 2.7563 -0.6375   -0.0604 2.7677 -0.5687   -0.0604 2.6927 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.6726 -0.6891   0.0188 2.6625 -0.75   0.0188 2.7375 -0.75   0.009 2.7476 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0187 2.6812 -0.6375   0.009 2.6726 -0.6891   0.009 2.7476 -0.6891   -0.0187 2.7562 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 2.6625 -0.2687   0.0881 2.775 -0.2687   0.1125 2.775 -0.1875   0.1125 2.6625 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0187 2.6625 -0.3375   0.0187 2.775 -0.3375   0.0881 2.775 -0.2687   0.0881 2.6625 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 2.6625 -0.4063   -0.075 2.6625 -0.4875   -0.075 2.7375 -0.4875   -0.0506 2.7375 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.6625 -0.3375   -0.0506 2.6625 -0.4063   -0.0506 2.7375 -0.4063   0.0188 2.7375 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.6625 -0.5687   -0.0604 2.7375 -0.5687   -0.075 2.7375 -0.4875   -0.075 2.6625 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 -0.6375   -0.0188 2.7375 -0.6375   -0.0604 2.7375 -0.5687   -0.0604 2.6625 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.6625 -0.6891   -0.0285 2.6625 -0.6891   -0.0188 2.6625 -0.75   0.0188 2.6625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 -0.6375   -0.0563 2.6625 -0.6375   -0.0285 2.6625 -0.6891   0.009 2.6625 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.6625 -0.5687   -0.0979 2.6625 -0.5687   -0.0563 2.6625 -0.6375   -0.0188 2.6625 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.075 2.6625 -0.4875   -0.1125 2.6625 -0.4875   -0.0979 2.6625 -0.5687   -0.0604 2.6625 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 2.6625 -0.4063   -0.0881 2.6625 -0.4063   -0.1125 2.6625 -0.4875   -0.075 2.6625 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.6625 -0.3375   -0.0188 2.6625 -0.3375   -0.0881 2.6625 -0.4063   -0.0506 2.6625 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 2.6625 -0.2687   0.0506 2.6625 -0.2687   -0.0188 2.6625 -0.3375   0.0188 2.6625 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue 0.1125 2.6625 -0.1875   0.075 2.6625 -0.1875   0.0506 2.6625 -0.2687   0.0881 2.6625 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue 0.0955 2.6625 -0.1165   0.0531 2.6625 -0.1165   0.075 2.6625 -0.1875   0.1125 2.6625 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0469 2.6625 -0.0563   -0.0094 2.6625 -0.0563   0.0531 2.6625 -0.1165   0.0955 2.6625 -0.1165 LAYER flagpole_tdcad
+QUAD ld_blue -0.0433 2.6625 0.0212   -0.0857 2.6625 0.0212   -0.0094 2.6625 -0.0563   0.0469 2.6625 -0.0563 LAYER flagpole_tdcad
+QUAD ld_blue -0.075 2.6625 0.1125   -0.1125 2.6625 0.1125   -0.0857 2.6625 0.0212   -0.0433 2.6625 0.0212 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 2.6625 0.1937   -0.0979 2.6625 0.1937   -0.1125 2.6625 0.1125   -0.075 2.6625 0.1125 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.6625 0.2625   -0.0563 2.6625 0.2625   -0.0979 2.6625 0.1937   -0.0604 2.6625 0.1937 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 2.6625 0.3141   -0.0285 2.6625 0.3141   -0.0563 2.6625 0.2625   -0.0188 2.6625 0.2625 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.6625 0.375   -0.0188 2.6625 0.375   -0.0285 2.6625 0.3141   0.009 2.6625 0.3141 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 2.6625 0.4163   -0.0188 2.6625 0.4163   -0.0188 2.6625 0.375   0.0188 2.6625 0.375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 3.0375 -0.75   -0.0188 3.0375 -0.75   -0.0285 3.0375 -0.6891   0.009 3.0375 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 3.0375 -0.6891   -0.0285 3.0375 -0.6891   -0.0563 3.0375 -0.6375   -0.0188 3.0375 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 3.0375 -0.6375   -0.0563 3.0375 -0.6375   -0.0979 3.0375 -0.5687   -0.0604 3.0375 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 3.0375 -0.5687   -0.0979 3.0375 -0.5687   -0.1125 3.0375 -0.4875   -0.075 3.0375 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.075 3.0375 -0.4875   -0.1125 3.0375 -0.4875   -0.0881 3.0375 -0.4063   -0.0506 3.0375 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0506 3.0375 -0.4063   -0.0881 3.0375 -0.4063   -0.0188 3.0375 -0.3375   0.0188 3.0375 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 3.0375 -0.3375   -0.0188 3.0375 -0.3375   0.0506 3.0375 -0.2687   0.0881 3.0375 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue 0.0881 3.0375 -0.2687   0.0506 3.0375 -0.2687   0.075 3.0375 -0.1875   0.1125 3.0375 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.1125 3.0375 -0.1875   0.075 3.0375 -0.1875   0.0531 3.0375 -0.1165   0.0955 3.0375 -0.1165 LAYER flagpole_tdcad
+QUAD ld_blue 0.0955 3.0375 -0.1165   0.0531 3.0375 -0.1165   -0.0094 3.0375 -0.0563   0.0469 3.0375 -0.0563 LAYER flagpole_tdcad
+QUAD ld_blue 0.0469 3.0375 -0.0563   -0.0094 3.0375 -0.0563   -0.0857 3.0375 0.0212   -0.0433 3.0375 0.0212 LAYER flagpole_tdcad
+QUAD ld_blue -0.0433 3.0375 0.0212   -0.0857 3.0375 0.0212   -0.1125 3.0375 0.1125   -0.075 3.0375 0.1125 LAYER flagpole_tdcad
+QUAD ld_blue -0.075 3.0375 0.1125   -0.1125 3.0375 0.1125   -0.0979 3.0375 0.1937   -0.0604 3.0375 0.1937 LAYER flagpole_tdcad
+QUAD ld_blue -0.0604 3.0375 0.1937   -0.0979 3.0375 0.1937   -0.0563 3.0375 0.2625   -0.0188 3.0375 0.2625 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 3.0375 0.2625   -0.0563 3.0375 0.2625   -0.0285 3.0375 0.3141   0.009 3.0375 0.3141 LAYER flagpole_tdcad
+QUAD ld_blue 0.009 3.0375 0.3141   -0.0285 3.0375 0.3141   -0.0188 3.0375 0.375   0.0188 3.0375 0.375 LAYER flagpole_tdcad
+QUAD ld_blue 0.0188 3.0375 0.375   -0.0188 3.0375 0.375   -0.0188 3.0375 0.4538   0.0188 3.0375 0.4538 LAYER flagpole_tdcad
+QUAD ld_blue 0.075 2.8313 -0.1875   0.075 2.8688 -0.1875   0.1125 2.8688 -0.1875   0.1125 2.8313 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue 0.0173 2.7375 -0.7572   0.0188 2.7375 -0.75   0.0188 2.6625 -0.75   0.0173 2.6625 -0.7572 LAYER flagpole_tdcad
+QUAD ld_blue 0.0133 2.7375 -0.7633   0.0173 2.7375 -0.7572   0.0173 2.6625 -0.7572   0.0133 2.6625 -0.7633 LAYER flagpole_tdcad
+QUAD ld_blue 0.0072 2.7375 -0.7673   0.0133 2.7375 -0.7633   0.0133 2.6625 -0.7633   0.0072 2.6625 -0.7673 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.7375 -0.7688   0.0072 2.7375 -0.7673   0.0072 2.6625 -0.7673   0 2.6625 -0.7688 LAYER flagpole_tdcad
+QUAD ld_blue -0.0072 2.7375 -0.7673   0 2.7375 -0.7688   0 2.6625 -0.7688   -0.0072 2.6625 -0.7673 LAYER flagpole_tdcad
+QUAD ld_blue -0.0133 2.7375 -0.7633   -0.0072 2.7375 -0.7673   -0.0072 2.6625 -0.7673   -0.0133 2.6625 -0.7633 LAYER flagpole_tdcad
+QUAD ld_blue -0.0173 2.7375 -0.7572   -0.0133 2.7375 -0.7633   -0.0133 2.6625 -0.7633   -0.0173 2.6625 -0.7572 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.7375 -0.75   -0.0173 2.7375 -0.7572   -0.0173 2.6625 -0.7572   -0.0188 2.6625 -0.75 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   0.0173 2.6625 -0.7572   0.0188 2.6625 -0.75 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   0.0133 2.6625 -0.7633   0.0173 2.6625 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   0.0072 2.6625 -0.7673   0.0133 2.6625 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   0 2.6625 -0.7688   0.0072 2.6625 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   -0.0072 2.6625 -0.7673   0 2.6625 -0.7688 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   -0.0133 2.6625 -0.7633   -0.0072 2.6625 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   -0.0173 2.6625 -0.7572   -0.0133 2.6625 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.6625 -0.75   -0.0188 2.6625 -0.75   -0.0173 2.6625 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   0.0188 2.7375 -0.75   0.0173 2.7375 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   0.0173 2.7375 -0.7572   0.0133 2.7375 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   0.0133 2.7375 -0.7633   0.0072 2.7375 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   0.0072 2.7375 -0.7673   0 2.7375 -0.7688 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   0 2.7375 -0.7688   -0.0072 2.7375 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   -0.0072 2.7375 -0.7673   -0.0133 2.7375 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   -0.0133 2.7375 -0.7633   -0.0173 2.7375 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.7375 -0.75   -0.0173 2.7375 -0.7572   -0.0188 2.7375 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue 0.0173 2.9625 -0.7572   0.0173 3.0375 -0.7572   0.0188 3.0375 -0.75   0.0188 2.9625 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue 0.0133 2.9625 -0.7633   0.0133 3.0375 -0.7633   0.0173 3.0375 -0.7572   0.0173 2.9625 -0.7572 LAYER flagpole_tdcad
+QUAD ld_blue 0.0072 2.9625 -0.7673   0.0072 3.0375 -0.7673   0.0133 3.0375 -0.7633   0.0133 2.9625 -0.7633 LAYER flagpole_tdcad
+QUAD ld_blue 0 2.9625 -0.7688   0 3.0375 -0.7688   0.0072 3.0375 -0.7673   0.0072 2.9625 -0.7673 LAYER flagpole_tdcad
+QUAD ld_blue -0.0072 2.9625 -0.7673   -0.0072 3.0375 -0.7673   0 3.0375 -0.7688   0 2.9625 -0.7688 LAYER flagpole_tdcad
+QUAD ld_blue -0.0133 2.9625 -0.7633   -0.0133 3.0375 -0.7633   -0.0072 3.0375 -0.7673   -0.0072 2.9625 -0.7673 LAYER flagpole_tdcad
+QUAD ld_blue -0.0173 2.9625 -0.7572   -0.0173 3.0375 -0.7572   -0.0133 3.0375 -0.7633   -0.0133 2.9625 -0.7633 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.9625 -0.75   -0.0188 3.0375 -0.75   -0.0173 3.0375 -0.7572   -0.0173 2.9625 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   -0.0188 2.9625 -0.75   -0.0173 2.9625 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   -0.0173 2.9625 -0.7572   -0.0133 2.9625 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   -0.0133 2.9625 -0.7633   -0.0072 2.9625 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   -0.0072 2.9625 -0.7673   0 2.9625 -0.7688 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   0 2.9625 -0.7688   0.0072 2.9625 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   0.0072 2.9625 -0.7673   0.0133 2.9625 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   0.0133 2.9625 -0.7633   0.0173 2.9625 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 2.9625 -0.75   0.0173 2.9625 -0.7572   0.0188 2.9625 -0.75 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   0.0188 3.0375 -0.75   0.0173 3.0375 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   0.0173 3.0375 -0.7572   0.0133 3.0375 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   0.0133 3.0375 -0.7633   0.0072 3.0375 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   0.0072 3.0375 -0.7673   0 3.0375 -0.7688 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   0 3.0375 -0.7688   -0.0072 3.0375 -0.7673 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   -0.0072 3.0375 -0.7673   -0.0133 3.0375 -0.7633 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   -0.0133 3.0375 -0.7633   -0.0173 3.0375 -0.7572 LAYER flagpole_tdcad
+TRI ld_blue 0 3.0375 -0.75   -0.0173 3.0375 -0.7572   -0.0188 3.0375 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue 0.075 2.8313 -0.1875   0.1125 2.8313 -0.1875   0.0881 2.8177 -0.2687   0.0506 2.8177 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.8177 -0.2687   0.0881 2.8177 -0.2687   0.0188 2.8062 -0.3375   -0.0188 2.8062 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.8062 -0.3375   0.0188 2.8062 -0.3375   -0.0506 2.7948 -0.4063   -0.0881 2.7948 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.7948 -0.4063   -0.0506 2.7948 -0.4063   -0.075 2.7812 -0.4875   -0.1125 2.7812 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.1125 2.7812 -0.4875   -0.075 2.7812 -0.4875   -0.0604 2.7677 -0.5687   -0.0979 2.7677 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.7677 -0.5687   -0.0604 2.7677 -0.5687   -0.0188 2.7563 -0.6375   -0.0563 2.7563 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.7563 -0.6375   -0.0188 2.7563 -0.6375   0.009 2.7476 -0.6891   -0.0285 2.7476 -0.6891 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.7476 -0.6891   0.009 2.7476 -0.6891   0.0188 2.7375 -0.75   -0.0188 2.7375 -0.75 LAYER flagpole_tdcad
+QUAD ld_blue 0.0506 2.8823 -0.2687   0.0881 2.8823 -0.2687   0.1125 2.8688 -0.1875   0.075 2.8688 -0.1875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.8938 -0.3375   0.0188 2.8938 -0.3375   0.0881 2.8823 -0.2687   0.0506 2.8823 -0.2687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0881 2.9052 -0.4063   -0.0506 2.9052 -0.4063   0.0188 2.8938 -0.3375   -0.0188 2.8938 -0.3375 LAYER flagpole_tdcad
+QUAD ld_blue -0.1125 2.9188 -0.4875   -0.075 2.9188 -0.4875   -0.0506 2.9052 -0.4063   -0.0881 2.9052 -0.4063 LAYER flagpole_tdcad
+QUAD ld_blue -0.0979 2.9323 -0.5687   -0.0604 2.9323 -0.5687   -0.075 2.9188 -0.4875   -0.1125 2.9188 -0.4875 LAYER flagpole_tdcad
+QUAD ld_blue -0.0563 2.9438 -0.6375   -0.0188 2.9438 -0.6375   -0.0604 2.9323 -0.5687   -0.0979 2.9323 -0.5687 LAYER flagpole_tdcad
+QUAD ld_blue -0.0285 2.9524 -0.6891   0.009 2.9524 -0.6891   -0.0188 2.9438 -0.6375   -0.0563 2.9438 -0.6375 LAYER flagpole_tdcad
+QUAD ld_blue -0.0188 2.9625 -0.75   0.0188 2.9625 -0.75   0.009 2.9524 -0.6891   -0.0285 2.9524 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0431 2.2219 0.6664   -0.0287 2.2219 0.6318   0 2.2219 0.6375   0 2.2219 0.675 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0795 2.2219 0.642   -0.053 2.2219 0.6155   -0.0287 2.2219 0.6318   -0.0431 2.2219 0.6664 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1039 2.2219 0.6056   -0.0693 2.2219 0.5912   -0.053 2.2219 0.6155   -0.0795 2.2219 0.642 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1125 2.2219 0.5625   -0.075 2.2219 0.5625   -0.0693 2.2219 0.5912   -0.1039 2.2219 0.6056 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1039 2.2219 0.5194   -0.0693 2.2219 0.5338   -0.075 2.2219 0.5625   -0.1125 2.2219 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0795 2.2219 0.483   -0.053 2.2219 0.5095   -0.0693 2.2219 0.5338   -0.1039 2.2219 0.5194 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0431 2.2219 0.4586   -0.0287 2.2219 0.4932   -0.053 2.2219 0.5095   -0.0795 2.2219 0.483 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.45   0 2.2219 0.4875   -0.0287 2.2219 0.4932   -0.0431 2.2219 0.4586 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0431 2.2219 0.4586   0.0287 2.2219 0.4932   0 2.2219 0.4875   0 2.2219 0.45 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0795 2.2219 0.483   0.053 2.2219 0.5095   0.0287 2.2219 0.4932   0.0431 2.2219 0.4586 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1039 2.2219 0.5194   0.0693 2.2219 0.5338   0.053 2.2219 0.5095   0.0795 2.2219 0.483 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1125 2.2219 0.5625   0.075 2.2219 0.5625   0.0693 2.2219 0.5338   0.1039 2.2219 0.5194 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1039 2.2219 0.6056   0.0693 2.2219 0.5912   0.075 2.2219 0.5625   0.1125 2.2219 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0795 2.2219 0.642   0.053 2.2219 0.6155   0.0693 2.2219 0.5912   0.1039 2.2219 0.6056 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0431 2.2219 0.6664   0.0287 2.2219 0.6318   0.053 2.2219 0.6155   0.0795 2.2219 0.642 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.675   0 2.2219 0.6375   0.0287 2.2219 0.6318   0.0431 2.2219 0.6664 LAYER flagpole_tdcad
+QUAD ld_yellow 0.075 2.2219 0.5625   0.075 2.5969 0.5625   0.0693 2.5969 0.5338   0.0693 2.2219 0.5338 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0693 2.2219 0.5338   0.0693 2.5969 0.5338   0.053 2.5969 0.5095   0.053 2.2219 0.5095 LAYER flagpole_tdcad
+QUAD ld_yellow 0.053 2.2219 0.5095   0.053 2.5969 0.5095   0.0287 2.5969 0.4932   0.0287 2.2219 0.4932 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0287 2.2219 0.4932   0.0287 2.5969 0.4932   0 2.5969 0.4875   0 2.2219 0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.4875   0 2.5969 0.4875   -0.0287 2.5969 0.4932   -0.0287 2.2219 0.4932 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0287 2.2219 0.4932   -0.0287 2.5969 0.4932   -0.053 2.5969 0.5095   -0.053 2.2219 0.5095 LAYER flagpole_tdcad
+QUAD ld_yellow -0.053 2.2219 0.5095   -0.053 2.5969 0.5095   -0.0693 2.5969 0.5338   -0.0693 2.2219 0.5338 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0693 2.2219 0.5338   -0.0693 2.5969 0.5338   -0.075 2.5969 0.5625   -0.075 2.2219 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.075 2.2219 0.5625   -0.075 2.5969 0.5625   -0.0693 2.5969 0.5912   -0.0693 2.2219 0.5912 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0693 2.2219 0.5912   -0.0693 2.5969 0.5912   -0.053 2.5969 0.6155   -0.053 2.2219 0.6155 LAYER flagpole_tdcad
+QUAD ld_yellow -0.053 2.2219 0.6155   -0.053 2.5969 0.6155   -0.0287 2.5969 0.6318   -0.0287 2.2219 0.6318 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0287 2.2219 0.6318   -0.0287 2.5969 0.6318   0 2.5969 0.6375   0 2.2219 0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.6375   0 2.5969 0.6375   0.0287 2.5969 0.6318   0.0287 2.2219 0.6318 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0287 2.2219 0.6318   0.0287 2.5969 0.6318   0.053 2.5969 0.6155   0.053 2.2219 0.6155 LAYER flagpole_tdcad
+QUAD ld_yellow 0.053 2.2219 0.6155   0.053 2.5969 0.6155   0.0693 2.5969 0.5912   0.0693 2.2219 0.5912 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0693 2.2219 0.5912   0.0693 2.5969 0.5912   0.075 2.5969 0.5625   0.075 2.2219 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.15 2.2219 0.5625   0.1386 2.2219 0.5051   0.1386 2.2969 0.5051   0.15 2.2969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1386 2.2219 0.5051   0.1061 2.2219 0.4564   0.1061 2.2969 0.4564   0.1386 2.2969 0.5051 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1061 2.2219 0.4564   0.0574 2.2219 0.4239   0.0574 2.2969 0.4239   0.1061 2.2969 0.4564 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0574 2.2219 0.4239   0 2.2219 0.4125   0 2.2969 0.4125   0.0574 2.2969 0.4239 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.4125   -0.0574 2.2219 0.4239   -0.0574 2.2969 0.4239   0 2.2969 0.4125 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0574 2.2219 0.4239   -0.1061 2.2219 0.4564   -0.1061 2.2969 0.4564   -0.0574 2.2969 0.4239 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1061 2.2219 0.4564   -0.1386 2.2219 0.5051   -0.1386 2.2969 0.5051   -0.1061 2.2969 0.4564 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1386 2.2219 0.5051   -0.15 2.2219 0.5625   -0.15 2.2969 0.5625   -0.1386 2.2969 0.5051 LAYER flagpole_tdcad
+QUAD ld_yellow -0.15 2.2219 0.5625   -0.1386 2.2219 0.6199   -0.1386 2.2969 0.6199   -0.15 2.2969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1386 2.2219 0.6199   -0.1061 2.2219 0.6686   -0.1061 2.2969 0.6686   -0.1386 2.2969 0.6199 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1061 2.2219 0.6686   -0.0574 2.2219 0.7011   -0.0574 2.2969 0.7011   -0.1061 2.2969 0.6686 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0574 2.2219 0.7011   0 2.2219 0.7125   0 2.2969 0.7125   -0.0574 2.2969 0.7011 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2219 0.7125   0.0574 2.2219 0.7011   0.0574 2.2969 0.7011   0 2.2969 0.7125 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0574 2.2219 0.7011   0.1061 2.2219 0.6686   0.1061 2.2969 0.6686   0.0574 2.2969 0.7011 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1061 2.2219 0.6686   0.1386 2.2219 0.6199   0.1386 2.2969 0.6199   0.1061 2.2969 0.6686 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1386 2.2219 0.6199   0.15 2.2219 0.5625   0.15 2.2969 0.5625   0.1386 2.2969 0.6199 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0574 2.2969 0.4239   -0.0431 2.2969 0.4586   0 2.2969 0.45   0 2.2969 0.4125 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1061 2.2969 0.4564   -0.0795 2.2969 0.483   -0.0431 2.2969 0.4586   -0.0574 2.2969 0.4239 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1386 2.2969 0.5051   -0.1039 2.2969 0.5194   -0.0795 2.2969 0.483   -0.1061 2.2969 0.4564 LAYER flagpole_tdcad
+QUAD ld_yellow -0.15 2.2969 0.5625   -0.1125 2.2969 0.5625   -0.1039 2.2969 0.5194   -0.1386 2.2969 0.5051 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1386 2.2969 0.6199   -0.1039 2.2969 0.6056   -0.1125 2.2969 0.5625   -0.15 2.2969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1061 2.2969 0.6686   -0.0795 2.2969 0.642   -0.1039 2.2969 0.6056   -0.1386 2.2969 0.6199 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0574 2.2969 0.7011   -0.0431 2.2969 0.6664   -0.0795 2.2969 0.642   -0.1061 2.2969 0.6686 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2969 0.7125   0 2.2969 0.675   -0.0431 2.2969 0.6664   -0.0574 2.2969 0.7011 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0574 2.2969 0.7011   0.0431 2.2969 0.6664   0 2.2969 0.675   0 2.2969 0.7125 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1061 2.2969 0.6686   0.0795 2.2969 0.642   0.0431 2.2969 0.6664   0.0574 2.2969 0.7011 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1386 2.2969 0.6199   0.1039 2.2969 0.6056   0.0795 2.2969 0.642   0.1061 2.2969 0.6686 LAYER flagpole_tdcad
+QUAD ld_yellow 0.15 2.2969 0.5625   0.1125 2.2969 0.5625   0.1039 2.2969 0.6056   0.1386 2.2969 0.6199 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1386 2.2969 0.5051   0.1039 2.2969 0.5194   0.1125 2.2969 0.5625   0.15 2.2969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1061 2.2969 0.4564   0.0795 2.2969 0.483   0.1039 2.2969 0.5194   0.1386 2.2969 0.5051 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0574 2.2969 0.4239   0.0431 2.2969 0.4586   0.0795 2.2969 0.483   0.1061 2.2969 0.4564 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2969 0.4125   0 2.2969 0.45   0.0431 2.2969 0.4586   0.0574 2.2969 0.4239 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1125 2.2969 0.5625   0.1039 2.2969 0.5194   0.1039 2.5969 0.5194   0.1125 2.5969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1039 2.2969 0.5194   0.0795 2.2969 0.483   0.0795 2.5969 0.483   0.1039 2.5969 0.5194 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0795 2.2969 0.483   0.0431 2.2969 0.4586   0.0431 2.5969 0.4586   0.0795 2.5969 0.483 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0431 2.2969 0.4586   0 2.2969 0.45   0 2.5969 0.45   0.0431 2.5969 0.4586 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2969 0.45   -0.0431 2.2969 0.4586   -0.0431 2.5969 0.4586   0 2.5969 0.45 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0431 2.2969 0.4586   -0.0795 2.2969 0.483   -0.0795 2.5969 0.483   -0.0431 2.5969 0.4586 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0795 2.2969 0.483   -0.1039 2.2969 0.5194   -0.1039 2.5969 0.5194   -0.0795 2.5969 0.483 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1039 2.2969 0.5194   -0.1125 2.2969 0.5625   -0.1125 2.5969 0.5625   -0.1039 2.5969 0.5194 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1125 2.2969 0.5625   -0.1039 2.2969 0.6056   -0.1039 2.5969 0.6056   -0.1125 2.5969 0.5625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1039 2.2969 0.6056   -0.0795 2.2969 0.642   -0.0795 2.5969 0.642   -0.1039 2.5969 0.6056 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0795 2.2969 0.642   -0.0431 2.2969 0.6664   -0.0431 2.5969 0.6664   -0.0795 2.5969 0.642 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0431 2.2969 0.6664   0 2.2969 0.675   0 2.5969 0.675   -0.0431 2.5969 0.6664 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2969 0.675   0.0431 2.2969 0.6664   0.0431 2.5969 0.6664   0 2.5969 0.675 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0431 2.2969 0.6664   0.0795 2.2969 0.642   0.0795 2.5969 0.642   0.0431 2.5969 0.6664 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0795 2.2969 0.642   0.1039 2.2969 0.6056   0.1039 2.5969 0.6056   0.0795 2.5969 0.642 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1039 2.2969 0.6056   0.1125 2.2969 0.5625   0.1125 2.5969 0.5625   0.1039 2.5969 0.6056 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.5969 0.4538   0.0188 2.2969 0.4538   0.0188 2.2969 0.4163   0.0188 2.5969 0.375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2219 0.375   0.0188 2.5969 0.375   0.0188 2.2969 0.4163   0.0188 2.2219 0.4163 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5969 0.4538   -0.0188 2.5969 0.375   -0.0188 2.2969 0.4163   -0.0188 2.2969 0.4538 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 0.375   -0.0188 2.2219 0.4163   -0.0188 2.2969 0.4163   -0.0188 2.5969 0.375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0531 2.2219 -0.1165   0.0531 2.5969 -0.1165   0.075 2.5969 -0.1875   0.075 2.2219 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0094 2.2219 -0.0563   -0.0094 2.5969 -0.0563   0.0531 2.5969 -0.1165   0.0531 2.2219 -0.1165 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.2219 0.3141   -0.0187 2.2219 0.375   -0.0187 2.5969 0.375   -0.0285 2.5969 0.3141 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0562 2.2219 0.2625   -0.0285 2.2219 0.3141   -0.0285 2.5969 0.3141   -0.0562 2.5969 0.2625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.2219 0.1937   -0.0979 2.5969 0.1937   -0.1125 2.5969 0.1125   -0.1125 2.2219 0.1125 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.2219 0.2625   -0.0563 2.5969 0.2625   -0.0979 2.5969 0.1937   -0.0979 2.2219 0.1937 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0857 2.2219 0.0212   -0.1125 2.2219 0.1125   -0.1125 2.5969 0.1125   -0.0857 2.5969 0.0212 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0094 2.2219 -0.0562   -0.0857 2.2219 0.0212   -0.0857 2.5969 0.0212   -0.0094 2.5969 -0.0562 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.5219 -0.6891   -0.0285 2.5969 -0.6891   -0.0187 2.5969 -0.75   -0.0187 2.5219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0562 2.5219 -0.6375   -0.0562 2.5969 -0.6375   -0.0285 2.5969 -0.6891   -0.0285 2.5219 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.4417 -0.2687   0.075 2.4281 -0.1875   0.075 2.5031 -0.1875   0.0506 2.5167 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.4531 -0.3375   0.0506 2.4417 -0.2687   0.0506 2.5167 -0.2687   -0.0188 2.5281 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.4646 -0.4063   -0.0881 2.5396 -0.4063   -0.1125 2.5531 -0.4875   -0.1125 2.4781 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.4531 -0.3375   -0.0187 2.5281 -0.3375   -0.0881 2.5396 -0.4063   -0.0881 2.4646 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.4917 -0.5687   -0.1125 2.4781 -0.4875   -0.1125 2.5531 -0.4875   -0.0979 2.5667 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.5031 -0.6375   -0.0979 2.4917 -0.5687   -0.0979 2.5667 -0.5687   -0.0563 2.5781 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.5117 -0.6891   -0.0285 2.5867 -0.6891   -0.0187 2.5969 -0.75   -0.0187 2.5219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0562 2.5031 -0.6375   -0.0562 2.5781 -0.6375   -0.0285 2.5867 -0.6891   -0.0285 2.5117 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.4844 -0.2687   0.075 2.4844 -0.1875   0.075 2.5969 -0.1875   0.0506 2.5969 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.4844 -0.3375   0.0506 2.4844 -0.2687   0.0506 2.5969 -0.2687   -0.0188 2.5969 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.5219 -0.4063   -0.0881 2.5969 -0.4063   -0.1125 2.5969 -0.4875   -0.1125 2.5219 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.5219 -0.3375   -0.0187 2.5969 -0.3375   -0.0881 2.5969 -0.4063   -0.0881 2.5219 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.5219 -0.5687   -0.1125 2.5219 -0.4875   -0.1125 2.5969 -0.4875   -0.0979 2.5969 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.5219 -0.6375   -0.0979 2.5219 -0.5687   -0.0979 2.5969 -0.5687   -0.0563 2.5969 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.2219 -0.6891   -0.0285 2.2969 -0.6891   -0.0187 2.2969 -0.75   -0.0187 2.2219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0562 2.2219 -0.6375   -0.0562 2.2969 -0.6375   -0.0285 2.2969 -0.6891   -0.0285 2.2219 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.3021 -0.2687   0.075 2.3156 -0.1875   0.075 2.3906 -0.1875   0.0506 2.3771 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2906 -0.3375   0.0506 2.3021 -0.2687   0.0506 2.3771 -0.2687   -0.0188 2.3656 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.2791 -0.4063   -0.0881 2.3541 -0.4063   -0.1125 2.3406 -0.4875   -0.1125 2.2656 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.2906 -0.3375   -0.0187 2.3656 -0.3375   -0.0881 2.3541 -0.4063   -0.0881 2.2791 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.2521 -0.5687   -0.1125 2.2656 -0.4875   -0.1125 2.3406 -0.4875   -0.0979 2.3271 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.2406 -0.6375   -0.0979 2.2521 -0.5687   -0.0979 2.3271 -0.5687   -0.0563 2.3156 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.232 -0.6891   -0.0285 2.307 -0.6891   -0.0187 2.2969 -0.75   -0.0187 2.2219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0562 2.2406 -0.6375   -0.0562 2.3156 -0.6375   -0.0285 2.307 -0.6891   -0.0285 2.232 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.2219 -0.2687   0.075 2.2219 -0.1875   0.075 2.3344 -0.1875   0.0506 2.3344 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 -0.3375   0.0506 2.2219 -0.2687   0.0506 2.3344 -0.2687   -0.0188 2.3344 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.2219 -0.4063   -0.0881 2.2969 -0.4063   -0.1125 2.2969 -0.4875   -0.1125 2.2219 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.2219 -0.3375   -0.0187 2.2969 -0.3375   -0.0881 2.2969 -0.4063   -0.0881 2.2219 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.2219 -0.5687   -0.1125 2.2219 -0.4875   -0.1125 2.2969 -0.4875   -0.0979 2.2969 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.2219 -0.6375   -0.0979 2.2219 -0.5687   -0.0979 2.2969 -0.5687   -0.0563 2.2969 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.2219 0.3141   0.009 2.5969 0.3141   0.0188 2.5969 0.375   0.0188 2.2219 0.375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.2219 0.2625   -0.0187 2.5969 0.2625   0.009 2.5969 0.3141   0.009 2.2219 0.3141 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.2219 0.1937   -0.075 2.2219 0.1125   -0.075 2.5969 0.1125   -0.0604 2.5969 0.1937 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 0.2625   -0.0604 2.2219 0.1937   -0.0604 2.5969 0.1937   -0.0188 2.5969 0.2625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0433 2.2219 0.0212   -0.0433 2.5969 0.0212   -0.075 2.5969 0.1125   -0.075 2.2219 0.1125 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0469 2.2219 -0.0562   0.0469 2.5969 -0.0562   -0.0433 2.5969 0.0212   -0.0433 2.2219 0.0212 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0955 2.2219 -0.1165   0.1125 2.2219 -0.1875   0.1125 2.5969 -0.1875   0.0955 2.5969 -0.1165 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0469 2.2219 -0.0563   0.0955 2.2219 -0.1165   0.0955 2.5969 -0.1165   0.0469 2.5969 -0.0563 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.5219 -0.6891   0.0188 2.5219 -0.75   0.0188 2.5969 -0.75   0.009 2.5969 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.5219 -0.6375   0.009 2.5219 -0.6891   0.009 2.5969 -0.6891   -0.0187 2.5969 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.4417 -0.2687   0.0881 2.5167 -0.2687   0.1125 2.5031 -0.1875   0.1125 2.4281 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0187 2.4531 -0.3375   0.0187 2.5281 -0.3375   0.0881 2.5167 -0.2687   0.0881 2.4417 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.4646 -0.4063   -0.075 2.4781 -0.4875   -0.075 2.5531 -0.4875   -0.0506 2.5396 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.4531 -0.3375   -0.0506 2.4646 -0.4063   -0.0506 2.5396 -0.4063   0.0188 2.5281 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.4917 -0.5687   -0.0604 2.5667 -0.5687   -0.075 2.5531 -0.4875   -0.075 2.4781 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5031 -0.6375   -0.0188 2.5781 -0.6375   -0.0604 2.5667 -0.5687   -0.0604 2.4917 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.5117 -0.6891   0.0188 2.5219 -0.75   0.0188 2.5969 -0.75   0.009 2.5867 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.5031 -0.6375   0.009 2.5117 -0.6891   0.009 2.5867 -0.6891   -0.0187 2.5781 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.4844 -0.2687   0.0881 2.5969 -0.2687   0.1125 2.5969 -0.1875   0.1125 2.4844 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0187 2.4844 -0.3375   0.0187 2.5969 -0.3375   0.0881 2.5969 -0.2687   0.0881 2.4844 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.5219 -0.4063   -0.075 2.5219 -0.4875   -0.075 2.5969 -0.4875   -0.0506 2.5969 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.5219 -0.3375   -0.0506 2.5219 -0.4063   -0.0506 2.5969 -0.4063   0.0188 2.5969 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.5219 -0.5687   -0.0604 2.5969 -0.5687   -0.075 2.5969 -0.4875   -0.075 2.5219 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5219 -0.6375   -0.0188 2.5969 -0.6375   -0.0604 2.5969 -0.5687   -0.0604 2.5219 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.2219 -0.6891   0.0188 2.2219 -0.75   0.0188 2.2969 -0.75   0.009 2.2969 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.2219 -0.6375   0.009 2.2219 -0.6891   0.009 2.2969 -0.6891   -0.0187 2.2969 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.3021 -0.2687   0.0881 2.3771 -0.2687   0.1125 2.3906 -0.1875   0.1125 2.3156 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0187 2.2906 -0.3375   0.0187 2.3656 -0.3375   0.0881 2.3771 -0.2687   0.0881 2.3021 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.2791 -0.4063   -0.075 2.2656 -0.4875   -0.075 2.3406 -0.4875   -0.0506 2.3541 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2906 -0.3375   -0.0506 2.2791 -0.4063   -0.0506 2.3541 -0.4063   0.0188 2.3656 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.2521 -0.5687   -0.0604 2.3271 -0.5687   -0.075 2.3406 -0.4875   -0.075 2.2656 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2406 -0.6375   -0.0188 2.3156 -0.6375   -0.0604 2.3271 -0.5687   -0.0604 2.2521 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.232 -0.6891   0.0188 2.2219 -0.75   0.0188 2.2969 -0.75   0.009 2.307 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0187 2.2406 -0.6375   0.009 2.232 -0.6891   0.009 2.307 -0.6891   -0.0187 2.3156 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.2219 -0.2687   0.0881 2.3344 -0.2687   0.1125 2.3344 -0.1875   0.1125 2.2219 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0187 2.2219 -0.3375   0.0187 2.3344 -0.3375   0.0881 2.3344 -0.2687   0.0881 2.2219 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.2219 -0.4063   -0.075 2.2219 -0.4875   -0.075 2.2969 -0.4875   -0.0506 2.2969 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2219 -0.3375   -0.0506 2.2219 -0.4063   -0.0506 2.2969 -0.4063   0.0188 2.2969 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.2219 -0.5687   -0.0604 2.2969 -0.5687   -0.075 2.2969 -0.4875   -0.075 2.2219 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 -0.6375   -0.0188 2.2969 -0.6375   -0.0604 2.2969 -0.5687   -0.0604 2.2219 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.2219 -0.6891   -0.0285 2.2219 -0.6891   -0.0188 2.2219 -0.75   0.0188 2.2219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 -0.6375   -0.0563 2.2219 -0.6375   -0.0285 2.2219 -0.6891   0.009 2.2219 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.2219 -0.5687   -0.0979 2.2219 -0.5687   -0.0563 2.2219 -0.6375   -0.0188 2.2219 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.075 2.2219 -0.4875   -0.1125 2.2219 -0.4875   -0.0979 2.2219 -0.5687   -0.0604 2.2219 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.2219 -0.4063   -0.0881 2.2219 -0.4063   -0.1125 2.2219 -0.4875   -0.075 2.2219 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2219 -0.3375   -0.0188 2.2219 -0.3375   -0.0881 2.2219 -0.4063   -0.0506 2.2219 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.2219 -0.2687   0.0506 2.2219 -0.2687   -0.0188 2.2219 -0.3375   0.0188 2.2219 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1125 2.2219 -0.1875   0.075 2.2219 -0.1875   0.0506 2.2219 -0.2687   0.0881 2.2219 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0955 2.2219 -0.1165   0.0531 2.2219 -0.1165   0.075 2.2219 -0.1875   0.1125 2.2219 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0469 2.2219 -0.0563   -0.0094 2.2219 -0.0563   0.0531 2.2219 -0.1165   0.0955 2.2219 -0.1165 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0433 2.2219 0.0212   -0.0857 2.2219 0.0212   -0.0094 2.2219 -0.0563   0.0469 2.2219 -0.0563 LAYER flagpole_tdcad
+QUAD ld_yellow -0.075 2.2219 0.1125   -0.1125 2.2219 0.1125   -0.0857 2.2219 0.0212   -0.0433 2.2219 0.0212 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.2219 0.1937   -0.0979 2.2219 0.1937   -0.1125 2.2219 0.1125   -0.075 2.2219 0.1125 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2219 0.2625   -0.0563 2.2219 0.2625   -0.0979 2.2219 0.1937   -0.0604 2.2219 0.1937 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.2219 0.3141   -0.0285 2.2219 0.3141   -0.0563 2.2219 0.2625   -0.0188 2.2219 0.2625 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2219 0.375   -0.0188 2.2219 0.375   -0.0285 2.2219 0.3141   0.009 2.2219 0.3141 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.2219 0.4163   -0.0188 2.2219 0.4163   -0.0188 2.2219 0.375   0.0188 2.2219 0.375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.5969 -0.75   -0.0188 2.5969 -0.75   -0.0285 2.5969 -0.6891   0.009 2.5969 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.5969 -0.6891   -0.0285 2.5969 -0.6891   -0.0563 2.5969 -0.6375   -0.0188 2.5969 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5969 -0.6375   -0.0563 2.5969 -0.6375   -0.0979 2.5969 -0.5687   -0.0604 2.5969 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.5969 -0.5687   -0.0979 2.5969 -0.5687   -0.1125 2.5969 -0.4875   -0.075 2.5969 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.075 2.5969 -0.4875   -0.1125 2.5969 -0.4875   -0.0881 2.5969 -0.4063   -0.0506 2.5969 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0506 2.5969 -0.4063   -0.0881 2.5969 -0.4063   -0.0188 2.5969 -0.3375   0.0188 2.5969 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.5969 -0.3375   -0.0188 2.5969 -0.3375   0.0506 2.5969 -0.2687   0.0881 2.5969 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0881 2.5969 -0.2687   0.0506 2.5969 -0.2687   0.075 2.5969 -0.1875   0.1125 2.5969 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.1125 2.5969 -0.1875   0.075 2.5969 -0.1875   0.0531 2.5969 -0.1165   0.0955 2.5969 -0.1165 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0955 2.5969 -0.1165   0.0531 2.5969 -0.1165   -0.0094 2.5969 -0.0563   0.0469 2.5969 -0.0563 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0469 2.5969 -0.0563   -0.0094 2.5969 -0.0563   -0.0857 2.5969 0.0212   -0.0433 2.5969 0.0212 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0433 2.5969 0.0212   -0.0857 2.5969 0.0212   -0.1125 2.5969 0.1125   -0.075 2.5969 0.1125 LAYER flagpole_tdcad
+QUAD ld_yellow -0.075 2.5969 0.1125   -0.1125 2.5969 0.1125   -0.0979 2.5969 0.1937   -0.0604 2.5969 0.1937 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0604 2.5969 0.1937   -0.0979 2.5969 0.1937   -0.0563 2.5969 0.2625   -0.0188 2.5969 0.2625 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5969 0.2625   -0.0563 2.5969 0.2625   -0.0285 2.5969 0.3141   0.009 2.5969 0.3141 LAYER flagpole_tdcad
+QUAD ld_yellow 0.009 2.5969 0.3141   -0.0285 2.5969 0.3141   -0.0188 2.5969 0.375   0.0188 2.5969 0.375 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0188 2.5969 0.375   -0.0188 2.5969 0.375   -0.0188 2.5969 0.4538   0.0188 2.5969 0.4538 LAYER flagpole_tdcad
+QUAD ld_yellow 0.075 2.3906 -0.1875   0.075 2.4281 -0.1875   0.1125 2.4281 -0.1875   0.1125 2.3906 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0173 2.2969 -0.7572   0.0188 2.2969 -0.75   0.0188 2.2219 -0.75   0.0173 2.2219 -0.7572 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0133 2.2969 -0.7633   0.0173 2.2969 -0.7572   0.0173 2.2219 -0.7572   0.0133 2.2219 -0.7633 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0072 2.2969 -0.7673   0.0133 2.2969 -0.7633   0.0133 2.2219 -0.7633   0.0072 2.2219 -0.7673 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.2969 -0.7688   0.0072 2.2969 -0.7673   0.0072 2.2219 -0.7673   0 2.2219 -0.7688 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0072 2.2969 -0.7673   0 2.2969 -0.7688   0 2.2219 -0.7688   -0.0072 2.2219 -0.7673 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0133 2.2969 -0.7633   -0.0072 2.2969 -0.7673   -0.0072 2.2219 -0.7673   -0.0133 2.2219 -0.7633 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0173 2.2969 -0.7572   -0.0133 2.2969 -0.7633   -0.0133 2.2219 -0.7633   -0.0173 2.2219 -0.7572 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.2969 -0.75   -0.0173 2.2969 -0.7572   -0.0173 2.2219 -0.7572   -0.0188 2.2219 -0.75 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   0.0173 2.2219 -0.7572   0.0188 2.2219 -0.75 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   0.0133 2.2219 -0.7633   0.0173 2.2219 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   0.0072 2.2219 -0.7673   0.0133 2.2219 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   0 2.2219 -0.7688   0.0072 2.2219 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   -0.0072 2.2219 -0.7673   0 2.2219 -0.7688 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   -0.0133 2.2219 -0.7633   -0.0072 2.2219 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   -0.0173 2.2219 -0.7572   -0.0133 2.2219 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2219 -0.75   -0.0188 2.2219 -0.75   -0.0173 2.2219 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   0.0188 2.2969 -0.75   0.0173 2.2969 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   0.0173 2.2969 -0.7572   0.0133 2.2969 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   0.0133 2.2969 -0.7633   0.0072 2.2969 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   0.0072 2.2969 -0.7673   0 2.2969 -0.7688 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   0 2.2969 -0.7688   -0.0072 2.2969 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   -0.0072 2.2969 -0.7673   -0.0133 2.2969 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   -0.0133 2.2969 -0.7633   -0.0173 2.2969 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.2969 -0.75   -0.0173 2.2969 -0.7572   -0.0188 2.2969 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0173 2.5219 -0.7572   0.0173 2.5969 -0.7572   0.0188 2.5969 -0.75   0.0188 2.5219 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0133 2.5219 -0.7633   0.0133 2.5969 -0.7633   0.0173 2.5969 -0.7572   0.0173 2.5219 -0.7572 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0072 2.5219 -0.7673   0.0072 2.5969 -0.7673   0.0133 2.5969 -0.7633   0.0133 2.5219 -0.7633 LAYER flagpole_tdcad
+QUAD ld_yellow 0 2.5219 -0.7688   0 2.5969 -0.7688   0.0072 2.5969 -0.7673   0.0072 2.5219 -0.7673 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0072 2.5219 -0.7673   -0.0072 2.5969 -0.7673   0 2.5969 -0.7688   0 2.5219 -0.7688 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0133 2.5219 -0.7633   -0.0133 2.5969 -0.7633   -0.0072 2.5969 -0.7673   -0.0072 2.5219 -0.7673 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0173 2.5219 -0.7572   -0.0173 2.5969 -0.7572   -0.0133 2.5969 -0.7633   -0.0133 2.5219 -0.7633 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5219 -0.75   -0.0188 2.5969 -0.75   -0.0173 2.5969 -0.7572   -0.0173 2.5219 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   -0.0188 2.5219 -0.75   -0.0173 2.5219 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   -0.0173 2.5219 -0.7572   -0.0133 2.5219 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   -0.0133 2.5219 -0.7633   -0.0072 2.5219 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   -0.0072 2.5219 -0.7673   0 2.5219 -0.7688 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   0 2.5219 -0.7688   0.0072 2.5219 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   0.0072 2.5219 -0.7673   0.0133 2.5219 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   0.0133 2.5219 -0.7633   0.0173 2.5219 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5219 -0.75   0.0173 2.5219 -0.7572   0.0188 2.5219 -0.75 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   0.0188 2.5969 -0.75   0.0173 2.5969 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   0.0173 2.5969 -0.7572   0.0133 2.5969 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   0.0133 2.5969 -0.7633   0.0072 2.5969 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   0.0072 2.5969 -0.7673   0 2.5969 -0.7688 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   0 2.5969 -0.7688   -0.0072 2.5969 -0.7673 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   -0.0072 2.5969 -0.7673   -0.0133 2.5969 -0.7633 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   -0.0133 2.5969 -0.7633   -0.0173 2.5969 -0.7572 LAYER flagpole_tdcad
+TRI ld_yellow 0 2.5969 -0.75   -0.0173 2.5969 -0.7572   -0.0188 2.5969 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow 0.075 2.3906 -0.1875   0.1125 2.3906 -0.1875   0.0881 2.3771 -0.2687   0.0506 2.3771 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.3771 -0.2687   0.0881 2.3771 -0.2687   0.0188 2.3656 -0.3375   -0.0188 2.3656 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.3656 -0.3375   0.0188 2.3656 -0.3375   -0.0506 2.3541 -0.4063   -0.0881 2.3541 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.3541 -0.4063   -0.0506 2.3541 -0.4063   -0.075 2.3406 -0.4875   -0.1125 2.3406 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1125 2.3406 -0.4875   -0.075 2.3406 -0.4875   -0.0604 2.3271 -0.5687   -0.0979 2.3271 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.3271 -0.5687   -0.0604 2.3271 -0.5687   -0.0188 2.3156 -0.6375   -0.0563 2.3156 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.3156 -0.6375   -0.0188 2.3156 -0.6375   0.009 2.307 -0.6891   -0.0285 2.307 -0.6891 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.307 -0.6891   0.009 2.307 -0.6891   0.0188 2.2969 -0.75   -0.0188 2.2969 -0.75 LAYER flagpole_tdcad
+QUAD ld_yellow 0.0506 2.4416 -0.2687   0.0881 2.4416 -0.2687   0.1125 2.4281 -0.1875   0.075 2.4281 -0.1875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.4531 -0.3375   0.0188 2.4531 -0.3375   0.0881 2.4416 -0.2687   0.0506 2.4416 -0.2687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0881 2.4646 -0.4063   -0.0506 2.4646 -0.4063   0.0188 2.4531 -0.3375   -0.0188 2.4531 -0.3375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.1125 2.4781 -0.4875   -0.075 2.4781 -0.4875   -0.0506 2.4646 -0.4063   -0.0881 2.4646 -0.4063 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0979 2.4917 -0.5687   -0.0604 2.4917 -0.5687   -0.075 2.4781 -0.4875   -0.1125 2.4781 -0.4875 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0563 2.5031 -0.6375   -0.0188 2.5031 -0.6375   -0.0604 2.4917 -0.5687   -0.0979 2.4917 -0.5687 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0285 2.5117 -0.6891   0.009 2.5117 -0.6891   -0.0188 2.5031 -0.6375   -0.0563 2.5031 -0.6375 LAYER flagpole_tdcad
+QUAD ld_yellow -0.0188 2.5219 -0.75   0.0188 2.5219 -0.75   0.009 2.5117 -0.6891   -0.0285 2.5117 -0.6891 LAYER flagpole_tdcad
+

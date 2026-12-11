@@ -340,7 +340,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -476,7 +476,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -652,7 +652,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -773,7 +773,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         string[] swHoverIds =
         [
@@ -782,7 +782,11 @@ public class ModelRegistryTests
             "landspeeder",
             "landspeeder_diorama",
             "speeder_bike",
-            "speeder_bikes_diorama"
+            "speeder_bikes_diorama",
+            "mtt_transport",
+            "sebulba_podracer",
+            "anakin_podracer",
+            "anakin_podracer_diorama"
         ];
 
         foreach (string id in swHoverIds)
@@ -822,6 +826,12 @@ public class ModelRegistryTests
 
         var aat1 = reg.GetById("aat1_assault_tank")!;
         Assert.Equal(9.75, aat1.CanonicalLengthMeters, 1);
+
+        var mtt = reg.GetById("mtt_transport")!;
+        Assert.Equal(31.0, mtt.CanonicalLengthMeters, 1);
+
+        var sebulba = reg.GetById("sebulba_podracer")!;
+        Assert.Equal(9.47, sebulba.CanonicalLengthMeters, 1);
     }
 
     [Fact]
@@ -834,7 +844,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         string[] wheeledIds =
         [
@@ -887,7 +897,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         string[] buildingIds =
         [
@@ -943,7 +953,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         var entry = reg.GetById("christmas_train");
         Assert.NotNull(entry);
@@ -973,7 +983,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(463, reg.Models.Count);
+        Assert.Equal(467, reg.Models.Count);
 
         var groups = new (string Prefix, string[] Ids)[]
         {
@@ -1030,6 +1040,44 @@ public class ModelRegistryTests
                 {
                     string refPath = Path.Combine(folderDir, r.Target);
                     Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} for {id}");
+                    var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
+                    Assert.Empty(subDoc.Diagnostics);
+                }
+            }
+        }
+    }
+
+    [Fact]
+    public void WorkspaceWeaponsSubmodels_ParseCleanlyAndResolveRefs()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string weaponsDir = Path.Combine(root, "Models", "Weapons");
+        var expectedCounts = new (string Folder, int Count)[]
+        {
+            ("Capitalship", 12),
+            ("Missiles", 22),
+            ("Special", 2)
+        };
+
+        foreach (var (folder, expectedCount) in expectedCounts)
+        {
+            string dir = Path.Combine(weaponsDir, folder);
+            Assert.True(Directory.Exists(dir), $"Missing weapons subfolder: {dir}");
+
+            string[] files = Directory.GetFiles(dir, "*.tdcad");
+            Assert.Equal(expectedCount, files.Length);
+
+            foreach (string file in files)
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(file), file);
+                Assert.Empty(doc.Diagnostics);
+
+                foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+                {
+                    string refPath = Path.Combine(dir, r.Target);
+                    Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} in {file}");
                     var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
                     Assert.Empty(subDoc.Diagnostics);
                 }
