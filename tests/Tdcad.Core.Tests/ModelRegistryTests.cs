@@ -340,7 +340,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -476,7 +476,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -652,7 +652,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -773,7 +773,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         string[] swHoverIds =
         [
@@ -844,7 +844,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         string[] wheeledIds =
         [
@@ -897,7 +897,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         string[] buildingIds =
         [
@@ -953,7 +953,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         var entry = reg.GetById("christmas_train");
         Assert.NotNull(entry);
@@ -983,7 +983,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(467, reg.Models.Count);
+        Assert.Equal(470, reg.Models.Count);
 
         var groups = new (string Prefix, string[] Ids)[]
         {
@@ -1083,6 +1083,43 @@ public class ModelRegistryTests
                 }
             }
         }
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesStarWarsMechs()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(2, reg.SchemaVersion);
+        Assert.Equal(470, reg.Models.Count);
+
+        string[] walkerIds = ["sw_at_at", "sw_at_st", "sw_at_te"];
+        foreach (string id in walkerIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Mechs/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "atlas_mw4_mech"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing Star Wars walker model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+        }
+
+        Assert.Equal(22.5, reg.GetById("sw_at_at")!.CadDimensions.HeightY, 1);
+        Assert.Equal(8.6, reg.GetById("sw_at_st")!.CadDimensions.HeightY, 1);
+        Assert.Equal(22.02, reg.GetById("sw_at_te")!.CanonicalLengthMeters, 1);
     }
 
     private static string? FindWorkspaceRoot()

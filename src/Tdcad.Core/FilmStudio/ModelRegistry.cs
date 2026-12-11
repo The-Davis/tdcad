@@ -12234,6 +12234,60 @@ public sealed class ModelRegistry
                     "Flagpole.tdcad",
                     "Anakin_Podracer.tdcad"
                 ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sw_at_at",
+                DisplayName = "AT-AT Walker",
+                Role = "All Terrain Armored Transport",
+                RelativeModelPath = "Mechs/AT-AT/AT-AT.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 28.172,
+                HullLengthMeters = 28.172,
+                RawLduLength = 278,
+                CadImportScale = 0.10133918,
+                CadDimensions = new ModelDimensions3D(12.161, 22.497, 28.172),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Galactic Empire AT-AT Walker (LEGO 4489 MINI) imported with inlined submodels at 0.10133918 m/LDU to match canonical ~22.5 m AT-AT height (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 28.172 m L x 12.161 m W x 22.497 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sw_at_st",
+                DisplayName = "AT-ST Walker",
+                Role = "All Terrain Scout Transport",
+                RelativeModelPath = "Mechs/AT-ST/AT-ST.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 5.233,
+                HullLengthMeters = 5.233,
+                RawLduLength = 116.99,
+                CadImportScale = 0.04472954,
+                CadDimensions = new ModelDimensions3D(5.368, 8.601, 5.233),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Galactic Empire AT-ST Walker (LEGO 30054 MINI) imported with inlined submodels at 0.04472954 m/LDU to match canonical ~8.6 m AT-ST height (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 5.233 m L x 5.368 m W x 8.601 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sw_at_te",
+                DisplayName = "AT-TE Walker",
+                Role = "All Terrain Tactical Enforcer",
+                RelativeModelPath = "Mechs/AT-TE/AT-TE.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 22.019,
+                HullLengthMeters = 22.019,
+                RawLduLength = 311.29,
+                CadImportScale = 0.07073411,
+                CadDimensions = new ModelDimensions3D(13.581, 13.335, 22.019),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Galactic Republic AT-TE Walker (LEGO 20009 BrickMaster MINI; 4495 duplicate discarded) imported with inlined submodels at 0.07073411 m/LDU to match canonical ~22.02 m AT-TE length (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 22.019 m L x 13.581 m W x 13.335 m H.",
+                Submodels = []
             }
         ]
     };
