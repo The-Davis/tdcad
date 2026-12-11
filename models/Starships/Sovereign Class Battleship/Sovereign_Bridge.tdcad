@@ -1,0 +1,830 @@
+﻿# Imported from LDraw: Sovereign_Bridge.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_47 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dith_556644 COLOR #556644 ROUGH 0.44 METAL 0.58
+
+LAYER sovereign_bridge
+LAYER sovereign_neutroncannon
+
+# --- Preserved External Sub-Model References (1) ---
+REF Sovereign_NeutronCannon.tdcad POS 4 3.2 -2 ROT 180 0 -180 LAYER sovereign_neutroncannon
+
+# --- Sub-model / Layer: sovereign_bridge (8 joined blocks, 806 detail faces) ---
+BOX ld_dith_556644 POS 4 -0.4 0 SIZE 4 0.8 14 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 4 0.4 1 SIZE 4 0.8 4 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 3.8106 2.1272 -2 SIZE 0.2211 0.4544 0.2 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 4 1.2 1 SIZE 2 0.8 4 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 2.6 1.4 -2 SIZE 0.8 2 2 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 5.4 1.4 -2 SIZE 0.8 2 2 LAYER sovereign_bridge
+BOX ld_color_47 POS 4 2 1 SIZE 2 0.8 4 LAYER sovereign_bridge
+BOX ld_dith_556644 POS 4 2.8 1 SIZE 2 0.8 4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 -5   2.4 0 -5.4   5.6 0 -5.4   6 0 -5 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 -5   5.6 0 -5.4   5.6 0 -6.6   6 0 -7 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 -7   5.6 0 -6.6   2.4 0 -6.6   2 0 -7 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 -7   2.4 0 -6.6   2.4 0 -5.4   2 0 -5 LAYER sovereign_bridge
+TRI ld_dith_556644 2 0.4 -7   4 2.4 -5   6 0.4 -7 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 -6.6   5.6 0.4 -6.6   4.4 1.6 -5.4   3.6 1.6 -5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 -5.4   3.6 1.6 -5.4   4.4 1.6 -5.4   5.6 0.4 -5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 -7   6 0.4 -5   6 0 -5   6 0 -7 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 -7   6 0.4 -7   6 0 -7   2 0 -7 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 -5   2 0.4 -7   2 0 -7   2 0 -5 LAYER sovereign_bridge
+TRI ld_dith_556644 2 0.4 -5   4 2.4 -5   2 0.4 -7 LAYER sovereign_bridge
+TRI ld_dith_556644 6 0.4 -5   6 0.4 -7   4 2.4 -5 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 -5.4   5.6 0 -5.4   2.4 0 -5.4   2.4 0.4 -5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 -6.6   5.6 0 -6.6   5.6 0 -5.4   5.6 0.4 -5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 -6.6   2.4 0 -6.6   5.6 0 -6.6   5.6 0.4 -6.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 -5.4   2.4 0 -5.4   2.4 0 -6.6   2.4 0.4 -6.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 -5.4   2.4 0.4 -6.6   3.6 1.6 -5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 5.6 0.4 -5.4   4.4 1.6 -5.4   5.6 0.4 -6.6 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6926 0.8614 -6.1386   3.75 0.85 -6.15   3.6926 0.85 -6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.8614 -6.1386   3.6926 0.85 -6.1386   3.6439 0.85 -6.1061   3.6439 0.8939 -6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.8939 -6.1061   3.6439 0.85 -6.1061   3.6114 0.85 -6.0574   3.6114 0.9426 -6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.9426 -6.0574   3.6114 0.85 -6.0574   3.6 0.85 -6   3.6 1 -6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 1 -6   3.6 0.85 -6   3.6114 0.85 -5.9426   3.6114 1.0574 -5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.0574 -5.9426   3.6114 0.85 -5.9426   3.6439 0.85 -5.8939   3.6439 1.1061 -5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.1061 -5.8939   3.6439 0.85 -5.8939   3.6926 0.85 -5.8614   3.6926 1.1386 -5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.1386 -5.8614   3.6926 0.85 -5.8614   3.75 0.85 -5.85   3.75 1.15 -5.85 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3074 0.8614 -6.1386   4.3074 0.85 -6.1386   4.25 0.85 -6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.8614 -6.1386   4.3561 0.8939 -6.1061   4.3561 0.85 -6.1061   4.3074 0.85 -6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.8939 -6.1061   4.3886 0.9426 -6.0574   4.3886 0.85 -6.0574   4.3561 0.85 -6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.9426 -6.0574   4.4 1 -6   4.4 0.85 -6   4.3886 0.85 -6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 1 -6   4.3886 1.0574 -5.9426   4.3886 0.85 -5.9426   4.4 0.85 -6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.0574 -5.9426   4.3561 1.1061 -5.8939   4.3561 0.85 -5.8939   4.3886 0.85 -5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.1061 -5.8939   4.3074 1.1386 -5.8614   4.3074 0.85 -5.8614   4.3561 0.85 -5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.1386 -5.8614   4.25 1.15 -5.85   4.25 0.85 -5.85   4.3074 0.85 -5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.85 -6.1386   4.3074 0 -6.1386   4.25 0 -6.15   4.25 0.85 -6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.85 -6.1061   4.3561 0 -6.1061   4.3074 0 -6.1386   4.3074 0.85 -6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.85 -6.0574   4.3886 0 -6.0574   4.3561 0 -6.1061   4.3561 0.85 -6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 0.85 -6   4.4 0 -6   4.3886 0 -6.0574   4.3886 0.85 -6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.85 -5.9426   4.3886 0 -5.9426   4.4 0 -6   4.4 0.85 -6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.85 -5.8939   4.3561 0 -5.8939   4.3886 0 -5.9426   4.3886 0.85 -5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.85 -5.8614   4.3074 0 -5.8614   4.3561 0 -5.8939   4.3561 0.85 -5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0.85 -5.85   4.25 0 -5.85   4.3074 0 -5.8614   4.3074 0.85 -5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0 -6.1386   4.3074 0 -5.8614   4.25 0 -5.85   4.25 0 -6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0 -6.1061   4.3561 0 -5.8939   4.3074 0 -5.8614   4.3074 0 -6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0 -6.0574   4.3886 0 -5.9426   4.3561 0 -5.8939   4.3561 0 -6.1061 LAYER sovereign_bridge
+TRI ld_dith_556644 4.4 0 -6   4.3886 0 -5.9426   4.3886 0 -6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.85 -5.8614   3.6926 0 -5.8614   3.75 0 -5.85   3.75 0.85 -5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.85 -5.8939   3.6439 0 -5.8939   3.6926 0 -5.8614   3.6926 0.85 -5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.85 -5.9426   3.6114 0 -5.9426   3.6439 0 -5.8939   3.6439 0.85 -5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 0.85 -6   3.6 0 -6   3.6114 0 -5.9426   3.6114 0.85 -5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.85 -6.0574   3.6114 0 -6.0574   3.6 0 -6   3.6 0.85 -6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.85 -6.1061   3.6439 0 -6.1061   3.6114 0 -6.0574   3.6114 0.85 -6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.85 -6.1386   3.6926 0 -6.1386   3.6439 0 -6.1061   3.6439 0.85 -6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0.85 -6.15   3.75 0 -6.15   3.6926 0 -6.1386   3.6926 0.85 -6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0 -5.8614   3.6926 0 -6.1386   3.75 0 -6.15   3.75 0 -5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0 -5.8939   3.6439 0 -6.1061   3.6926 0 -6.1386   3.6926 0 -5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0 -5.9426   3.6114 0 -6.0574   3.6439 0 -6.1061   3.6439 0 -5.8939 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6 0 -6   3.6114 0 -6.0574   3.6114 0 -5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 -6.5   4.1 0.5 -6.5   4.1 0.5 -5.4   3.9 0.5 -5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 3.9 1.6 -5.4   3.9 0.5 -6.5   3.9 0.5 -5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 4.1 0.5 -6.5   4.1 1.6 -5.4   4.1 0.5 -5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0 -5.85   3.75 0 -5.85   3.75 0 -6.15   4.25 0 -6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 1.15 -5.85   3.75 0 -5.85   4.25 0 -5.85   4.25 1.15 -5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0 -6.15   3.75 0 -6.15   3.75 0.85 -6.15   4.25 0.85 -6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 -5   2.4 0 -4.6   2.4 0 -3.4   2 0 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 -3   2.4 0 -3.4   5.6 0 -3.4   6 0 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 -3   5.6 0 -3.4   5.6 0 -4.6   6 0 -5 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 -5   5.6 0 -4.6   2.4 0 -4.6   2 0 -5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 -5   2 0 -5   2 0 -3   2 0.4 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0 -3.4   2.4 0 -4.6   2.4 0.4 -4.6   2.4 0.4 -3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 -4.6   5.6 0 -4.6   5.6 0 -3.4   5.6 0.4 -3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 -3   6 0 -5   6 0.4 -5   6 0.4 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 -4.6   2.4 0.4 -4.6   2.4 0 -4.6   5.6 0 -4.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 -4.6   5.6 0.4 -4.6   4 2 -4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 -3.4   5.6 0.4 -3.4   5.6 0 -3.4   2.4 0 -3.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 -3.4   4 2 -3.4   5.6 0.4 -3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 -3   2 0.4 -3   2 0 -3   6 0 -3 LAYER sovereign_bridge
+TRI ld_dith_556644 2 0.4 -3   6 0.4 -3   4 2.4 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 4 2 -3.4   2.4 0.4 -3.4   2.4 0.4 -4.6   4 2 -4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 -4.6   5.6 0.4 -3.4   4 2 -3.4   4 2 -4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0 -3.8614   3.6926 0 -4.1386   3.75 0 -4.15   3.75 0 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0 -3.8939   3.6439 0 -4.1061   3.6926 0 -4.1386   3.6926 0 -3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0 -3.9426   3.6114 0 -4.0574   3.6439 0 -4.1061   3.6439 0 -3.8939 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6 0 -4   3.6114 0 -4.0574   3.6114 0 -3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0 -4.1386   4.3074 0 -3.8614   4.25 0 -3.85   4.25 0 -4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0 -4.1061   4.3561 0 -3.8939   4.3074 0 -3.8614   4.3074 0 -4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0 -4.0574   4.3886 0 -3.9426   4.3561 0 -3.8939   4.3561 0 -4.1061 LAYER sovereign_bridge
+TRI ld_dith_556644 4.4 0 -4   4.3886 0 -3.9426   4.3886 0 -4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0 -3.85   3.75 0 -3.85   3.75 0 -4.15   4.25 0 -4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 1.75 -3.85   3.75 1.75 -3.85   3.75 0 -3.85   4.25 0 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6 -3.8614   3.6926 0 -3.8614   3.75 0 -3.85   3.75 1.6 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6 -3.8939   3.6439 0 -3.8939   3.6926 0 -3.8614   3.6926 1.6 -3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6 -3.9426   3.6114 0 -3.9426   3.6439 0 -3.8939   3.6439 1.6 -3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 1.6 -4   3.6 0 -4   3.6114 0 -3.9426   3.6114 1.6 -3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6 -4.0574   3.6114 0 -4.0574   3.6 0 -4   3.6 1.6 -4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6 -4.1061   3.6439 0 -4.1061   3.6114 0 -4.0574   3.6114 1.6 -4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6 -4.1386   3.6926 0 -4.1386   3.6439 0 -4.1061   3.6439 1.6 -4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 1.6 -4.15   3.75 0 -4.15   3.6926 0 -4.1386   3.6926 1.6 -4.1386 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6114 1.6114 -4.0574   3.6114 1.6 -4.0574   3.6 1.6 -4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6114 -4.0574   3.6439 1.6439 -4.1061   3.6439 1.6 -4.1061   3.6114 1.6 -4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6439 -4.1061   3.6926 1.6926 -4.1386   3.6926 1.6 -4.1386   3.6439 1.6 -4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6926 -4.1386   3.75 1.75 -4.15   3.75 1.6 -4.15   3.6926 1.6 -4.1386 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6114 1.6114 -3.9426   3.6 1.6 -4   3.6114 1.6 -3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6114 -3.9426   3.6114 1.6 -3.9426   3.6439 1.6 -3.8939   3.6439 1.6439 -3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6439 -3.8939   3.6439 1.6 -3.8939   3.6926 1.6 -3.8614   3.6926 1.6926 -3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6926 -3.8614   3.6926 1.6 -3.8614   3.75 1.6 -3.85   3.75 1.75 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6 -3.8614   4.25 1.6 -3.85   4.25 0 -3.85   4.3074 0 -3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6 -3.8939   4.3074 1.6 -3.8614   4.3074 0 -3.8614   4.3561 0 -3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6 -3.9426   4.3561 1.6 -3.8939   4.3561 0 -3.8939   4.3886 0 -3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 1.6 -4   4.3886 1.6 -3.9426   4.3886 0 -3.9426   4.4 0 -4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6 -4.0574   4.4 1.6 -4   4.4 0 -4   4.3886 0 -4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6 -4.1061   4.3886 1.6 -4.0574   4.3886 0 -4.0574   4.3561 0 -4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6 -4.1386   4.3561 1.6 -4.1061   4.3561 0 -4.1061   4.3074 0 -4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 1.6 -4.15   4.3074 1.6 -4.1386   4.3074 0 -4.1386   4.25 0 -4.15 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3886 1.6114 -4.0574   4.4 1.6 -4   4.3886 1.6 -4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6114 -4.0574   4.3886 1.6 -4.0574   4.3561 1.6 -4.1061   4.3561 1.6439 -4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6439 -4.1061   4.3561 1.6 -4.1061   4.3074 1.6 -4.1386   4.3074 1.6926 -4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6926 -4.1386   4.3074 1.6 -4.1386   4.25 1.6 -4.15   4.25 1.75 -4.15 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3886 1.6114 -3.9426   4.3886 1.6 -3.9426   4.4 1.6 -4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6114 -3.9426   4.3561 1.6439 -3.8939   4.3561 1.6 -3.8939   4.3886 1.6 -3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6439 -3.8939   4.3074 1.6926 -3.8614   4.3074 1.6 -3.8614   4.3561 1.6 -3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6926 -3.8614   4.25 1.75 -3.85   4.25 1.6 -3.85   4.3074 1.6 -3.8614 LAYER sovereign_bridge
+TRI ld_dith_556644 4 2 -3.85   3.75 1.75 -3.85   4.25 1.75 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 -3.4   3.9 0.5 -3.85   4.1 0.5 -3.85   4.1 0.5 -3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.1 0.5 -3.4   4.1 0.5 -3.85   4.1 1.9 -3.85   4.1 1.9 -3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 -3.85   3.9 0.5 -3.4   3.9 1.9 -3.4   3.9 1.9 -3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0 -4.15   3.75 1.75 -4.15   4.25 1.75 -4.15   4.25 0 -4.15 LAYER sovereign_bridge
+TRI ld_dith_556644 3.75 1.75 -4.15   4 2 -4.15   4.25 1.75 -4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 -4.6   4.1 0.5 -4.6   4.1 0.5 -4.15   3.9 0.5 -4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.1 0.5 -4.6   4.1 1.9 -4.6   4.1 1.9 -4.15   4.1 0.5 -4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 -4.15   3.9 1.9 -4.15   3.9 1.9 -4.6   3.9 0.5 -4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 -5   2 0.4 -3   4 2.4 -3   4 2.4 -5 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 -5   4 2.4 -5   4 2.4 -3   6 0.4 -3 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 3   2.4 0 3.4   2.4 0 4.6   2 0 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 5   2.4 0 4.6   5.6 0 4.6   6 0 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 5   5.6 0 4.6   5.6 0 3.4   6 0 3 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 3   5.6 0 3.4   2.4 0 3.4   2 0 3 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 3   2 0 3   2 0 5   2 0.4 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0 4.6   2.4 0 3.4   2.4 0.4 3.4   2.4 0.4 4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 3.4   5.6 0 3.4   5.6 0 4.6   5.6 0.4 4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 5   6 0 3   6 0.4 3   6 0.4 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 3   6 0.4 3   6 0 3   2 0 3 LAYER sovereign_bridge
+TRI ld_dith_556644 2 0.4 3   4 2.4 3   6 0.4 3 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 3.4   2.4 0.4 3.4   2.4 0 3.4   5.6 0 3.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 3.4   5.6 0.4 3.4   4 2 3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 4.6   5.6 0.4 4.6   5.6 0 4.6   2.4 0 4.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 4.6   4 2 4.6   5.6 0.4 4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4 2 4.6   2.4 0.4 4.6   2.4 0.4 3.4   4 2 3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 3.4   5.6 0.4 4.6   4 2 4.6   4 2 3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0 4.1386   3.6926 0 3.8614   3.75 0 3.85   3.75 0 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0 4.1061   3.6439 0 3.8939   3.6926 0 3.8614   3.6926 0 4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0 4.0574   3.6114 0 3.9426   3.6439 0 3.8939   3.6439 0 4.1061 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6 0 4   3.6114 0 3.9426   3.6114 0 4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0 3.8614   4.3074 0 4.1386   4.25 0 4.15   4.25 0 3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0 3.8939   4.3561 0 4.1061   4.3074 0 4.1386   4.3074 0 3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0 3.9426   4.3886 0 4.0574   4.3561 0 4.1061   4.3561 0 3.8939 LAYER sovereign_bridge
+TRI ld_dith_556644 4.4 0 4   4.3886 0 4.0574   4.3886 0 3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0 4.15   3.75 0 4.15   3.75 0 3.85   4.25 0 3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 1.75 4.15   3.75 1.75 4.15   3.75 0 4.15   4.25 0 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6 4.1386   3.6926 0 4.1386   3.75 0 4.15   3.75 1.6 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6 4.1061   3.6439 0 4.1061   3.6926 0 4.1386   3.6926 1.6 4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6 4.0574   3.6114 0 4.0574   3.6439 0 4.1061   3.6439 1.6 4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 1.6 4   3.6 0 4   3.6114 0 4.0574   3.6114 1.6 4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6 3.9426   3.6114 0 3.9426   3.6 0 4   3.6 1.6 4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6 3.8939   3.6439 0 3.8939   3.6114 0 3.9426   3.6114 1.6 3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6 3.8614   3.6926 0 3.8614   3.6439 0 3.8939   3.6439 1.6 3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 1.6 3.85   3.75 0 3.85   3.6926 0 3.8614   3.6926 1.6 3.8614 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6114 1.6114 3.9426   3.6114 1.6 3.9426   3.6 1.6 4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6114 3.9426   3.6439 1.6439 3.8939   3.6439 1.6 3.8939   3.6114 1.6 3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6439 3.8939   3.6926 1.6926 3.8614   3.6926 1.6 3.8614   3.6439 1.6 3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6926 3.8614   3.75 1.75 3.85   3.75 1.6 3.85   3.6926 1.6 3.8614 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6114 1.6114 4.0574   3.6 1.6 4   3.6114 1.6 4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.6114 4.0574   3.6114 1.6 4.0574   3.6439 1.6 4.1061   3.6439 1.6439 4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.6439 4.1061   3.6439 1.6 4.1061   3.6926 1.6 4.1386   3.6926 1.6926 4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.6926 4.1386   3.6926 1.6 4.1386   3.75 1.6 4.15   3.75 1.75 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6 4.1386   4.25 1.6 4.15   4.25 0 4.15   4.3074 0 4.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6 4.1061   4.3074 1.6 4.1386   4.3074 0 4.1386   4.3561 0 4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6 4.0574   4.3561 1.6 4.1061   4.3561 0 4.1061   4.3886 0 4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 1.6 4   4.3886 1.6 4.0574   4.3886 0 4.0574   4.4 0 4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6 3.9426   4.4 1.6 4   4.4 0 4   4.3886 0 3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6 3.8939   4.3886 1.6 3.9426   4.3886 0 3.9426   4.3561 0 3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6 3.8614   4.3561 1.6 3.8939   4.3561 0 3.8939   4.3074 0 3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 1.6 3.85   4.3074 1.6 3.8614   4.3074 0 3.8614   4.25 0 3.85 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3886 1.6114 3.9426   4.4 1.6 4   4.3886 1.6 3.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6114 3.9426   4.3886 1.6 3.9426   4.3561 1.6 3.8939   4.3561 1.6439 3.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6439 3.8939   4.3561 1.6 3.8939   4.3074 1.6 3.8614   4.3074 1.6926 3.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6926 3.8614   4.3074 1.6 3.8614   4.25 1.6 3.85   4.25 1.75 3.85 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3886 1.6114 4.0574   4.3886 1.6 4.0574   4.4 1.6 4 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.6114 4.0574   4.3561 1.6439 4.1061   4.3561 1.6 4.1061   4.3886 1.6 4.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.6439 4.1061   4.3074 1.6926 4.1386   4.3074 1.6 4.1386   4.3561 1.6 4.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.6926 4.1386   4.25 1.75 4.15   4.25 1.6 4.15   4.3074 1.6 4.1386 LAYER sovereign_bridge
+TRI ld_dith_556644 4 2 4.15   3.75 1.75 4.15   4.25 1.75 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 4.6   3.9 0.5 4.15   4.1 0.5 4.15   4.1 0.5 4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.1 0.5 4.6   4.1 0.5 4.15   4.1 1.9 4.15   4.1 1.9 4.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 4.15   3.9 0.5 4.6   3.9 1.9 4.6   3.9 1.9 4.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0 3.85   3.75 1.75 3.85   4.25 1.75 3.85   4.25 0 3.85 LAYER sovereign_bridge
+TRI ld_dith_556644 3.75 1.75 3.85   4 2 3.85   4.25 1.75 3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 3.4   4.1 0.5 3.4   4.1 0.5 3.85   3.9 0.5 3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.1 0.5 3.4   4.1 1.9 3.4   4.1 1.9 3.85   4.1 0.5 3.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.9 0.5 3.85   3.9 1.9 3.85   3.9 1.9 3.4   3.9 0.5 3.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 3   2 0.4 5   4 2.4 5   4 2.4 3 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 3   4 2.4 3   4 2.4 5   6 0.4 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 5   5.6 0 5.4   2.4 0 5.4   2 0 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 5   2.4 0 5.4   2.4 0 6.6   2 0 7 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0 7   2.4 0 6.6   5.6 0 6.6   6 0 7 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0 7   5.6 0 6.6   5.6 0 5.4   6 0 5 LAYER sovereign_bridge
+TRI ld_dith_556644 6 0.4 7   4 2.4 5   2 0.4 7 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 6.6   2.4 0.4 6.6   3.6 1.6 5.4   4.4 1.6 5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 5.4   4.4 1.6 5.4   3.6 1.6 5.4   2.4 0.4 5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 0.4 7   2 0.4 5   2 0 5   2 0 7 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 7   2 0.4 7   2 0 7   6 0 7 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 0.4 5   6 0.4 7   6 0 7   6 0 5 LAYER sovereign_bridge
+TRI ld_dith_556644 6 0.4 5   4 2.4 5   6 0.4 7 LAYER sovereign_bridge
+TRI ld_dith_556644 2 0.4 5   2 0.4 7   4 2.4 5 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 5.4   2.4 0 5.4   5.6 0 5.4   5.6 0.4 5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.4 0.4 6.6   2.4 0 6.6   2.4 0 5.4   2.4 0.4 5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 6.6   5.6 0 6.6   2.4 0 6.6   2.4 0.4 6.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.6 0.4 5.4   5.6 0 5.4   5.6 0 6.6   5.6 0.4 6.6 LAYER sovereign_bridge
+TRI ld_dith_556644 5.6 0.4 5.4   5.6 0.4 6.6   4.4 1.6 5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2.4 0.4 5.4   3.6 1.6 5.4   2.4 0.4 6.6 LAYER sovereign_bridge
+TRI ld_dith_556644 4.3074 0.8614 6.1386   4.25 0.85 6.15   4.3074 0.85 6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.8614 6.1386   4.3074 0.85 6.1386   4.3561 0.85 6.1061   4.3561 0.8939 6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.8939 6.1061   4.3561 0.85 6.1061   4.3886 0.85 6.0574   4.3886 0.9426 6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.9426 6.0574   4.3886 0.85 6.0574   4.4 0.85 6   4.4 1 6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 1 6   4.4 0.85 6   4.3886 0.85 5.9426   4.3886 1.0574 5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 1.0574 5.9426   4.3886 0.85 5.9426   4.3561 0.85 5.8939   4.3561 1.1061 5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 1.1061 5.8939   4.3561 0.85 5.8939   4.3074 0.85 5.8614   4.3074 1.1386 5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 1.1386 5.8614   4.3074 0.85 5.8614   4.25 0.85 5.85   4.25 1.15 5.85 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6926 0.8614 6.1386   3.6926 0.85 6.1386   3.75 0.85 6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.8614 6.1386   3.6439 0.8939 6.1061   3.6439 0.85 6.1061   3.6926 0.85 6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.8939 6.1061   3.6114 0.9426 6.0574   3.6114 0.85 6.0574   3.6439 0.85 6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.9426 6.0574   3.6 1 6   3.6 0.85 6   3.6114 0.85 6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 1 6   3.6114 1.0574 5.9426   3.6114 0.85 5.9426   3.6 0.85 6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 1.0574 5.9426   3.6439 1.1061 5.8939   3.6439 0.85 5.8939   3.6114 0.85 5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 1.1061 5.8939   3.6926 1.1386 5.8614   3.6926 0.85 5.8614   3.6439 0.85 5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 1.1386 5.8614   3.75 1.15 5.85   3.75 0.85 5.85   3.6926 0.85 5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.85 6.1386   3.6926 0 6.1386   3.75 0 6.15   3.75 0.85 6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.85 6.1061   3.6439 0 6.1061   3.6926 0 6.1386   3.6926 0.85 6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.85 6.0574   3.6114 0 6.0574   3.6439 0 6.1061   3.6439 0.85 6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6 0.85 6   3.6 0 6   3.6114 0 6.0574   3.6114 0.85 6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0.85 5.9426   3.6114 0 5.9426   3.6 0 6   3.6 0.85 6 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0.85 5.8939   3.6439 0 5.8939   3.6114 0 5.9426   3.6114 0.85 5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0.85 5.8614   3.6926 0 5.8614   3.6439 0 5.8939   3.6439 0.85 5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0.85 5.85   3.75 0 5.85   3.6926 0 5.8614   3.6926 0.85 5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6926 0 6.1386   3.6926 0 5.8614   3.75 0 5.85   3.75 0 6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6439 0 6.1061   3.6439 0 5.8939   3.6926 0 5.8614   3.6926 0 6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.6114 0 6.0574   3.6114 0 5.9426   3.6439 0 5.8939   3.6439 0 6.1061 LAYER sovereign_bridge
+TRI ld_dith_556644 3.6 0 6   3.6114 0 5.9426   3.6114 0 6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.85 5.8614   4.3074 0 5.8614   4.25 0 5.85   4.25 0.85 5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.85 5.8939   4.3561 0 5.8939   4.3074 0 5.8614   4.3074 0.85 5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.85 5.9426   4.3886 0 5.9426   4.3561 0 5.8939   4.3561 0.85 5.8939 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.4 0.85 6   4.4 0 6   4.3886 0 5.9426   4.3886 0.85 5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0.85 6.0574   4.3886 0 6.0574   4.4 0 6   4.4 0.85 6 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0.85 6.1061   4.3561 0 6.1061   4.3886 0 6.0574   4.3886 0.85 6.0574 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0.85 6.1386   4.3074 0 6.1386   4.3561 0 6.1061   4.3561 0.85 6.1061 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 0.85 6.15   4.25 0 6.15   4.3074 0 6.1386   4.3074 0.85 6.1386 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3074 0 5.8614   4.3074 0 6.1386   4.25 0 6.15   4.25 0 5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3561 0 5.8939   4.3561 0 6.1061   4.3074 0 6.1386   4.3074 0 5.8614 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.3886 0 5.9426   4.3886 0 6.0574   4.3561 0 6.1061   4.3561 0 5.8939 LAYER sovereign_bridge
+TRI ld_dith_556644 4.4 0 6   4.3886 0 6.0574   4.3886 0 5.9426 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.1 0.5 6.5   3.9 0.5 6.5   3.9 0.5 5.4   4.1 0.5 5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 4.1 1.6 5.4   4.1 0.5 6.5   4.1 0.5 5.4 LAYER sovereign_bridge
+TRI ld_dith_556644 3.9 0.5 6.5   3.9 1.6 5.4   3.9 0.5 5.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0 5.85   4.25 0 5.85   4.25 0 6.15   3.75 0 6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 4.25 1.15 5.85   4.25 0 5.85   3.75 0 5.85   3.75 1.15 5.85 LAYER sovereign_bridge
+QUAD ld_dith_556644 3.75 0 6.15   4.25 0 6.15   4.25 0.85 6.15   3.75 0.85 6.15 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.2 2.4 -1.6   2 1.8 -1.6   2 1 -1.6   2.2 0.4 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.2 0.4 -2.4   2 1 -2.4   2 1.8 -2.4   2.2 2.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -2.4   1.9696 1.2469 -2.4   2 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -2.4   1.8828 1.1172 -2.4   1.9696 1.2469 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -2.4   1.7531 1.0304 -2.4   1.8828 1.1172 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -2.4   1.6 1 -2.4   1.7531 1.0304 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1 -2.4   1.4469 1.0304 -2.4   1.6 1 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -2.4   2 1.4 -2.4   1.9696 1.5531 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -2.4   1.9696 1.5531 -2.4   1.8828 1.6828 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -2.4   1.8828 1.6828 -2.4   1.7531 1.7696 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -2.4   1.7531 1.7696 -2.4   1.6 1.8 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1.8 -2.4   1.6 1.8 -2.4   1.4469 1.7696 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -1.6   2 1.4 -1.6   1.9696 1.2469 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -1.6   1.9696 1.2469 -1.6   1.8828 1.1172 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -1.6   1.8828 1.1172 -1.6   1.7531 1.0304 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1 -1.6   1.7531 1.0304 -1.6   1.6 1 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1 -1.6   1.6 1 -1.6   1.4469 1.0304 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -1.6   1.9696 1.5531 -1.6   2 1.4 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -1.6   1.8828 1.6828 -1.6   1.9696 1.5531 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -1.6   1.7531 1.7696 -1.6   1.8828 1.6828 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 2 1.8 -1.6   1.6 1.8 -1.6   1.7531 1.7696 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1.8 -1.6   1.4469 1.7696 -1.6   1.6 1.8 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.9696 1.2469 -2.4   1.9696 1.2469 -1.6   2 1.4 -1.6   2 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.8828 1.1172 -2.4   1.8828 1.1172 -1.6   1.9696 1.2469 -1.6   1.9696 1.2469 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.7531 1.0304 -2.4   1.7531 1.0304 -1.6   1.8828 1.1172 -1.6   1.8828 1.1172 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.6 1 -2.4   1.6 1 -1.6   1.7531 1.0304 -1.6   1.7531 1.0304 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.4469 1.0304 -2.4   1.4469 1.0304 -1.6   1.6 1 -1.6   1.6 1 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.9696 1.5531 -2.4   2 1.4 -2.4   2 1.4 -1.6   1.9696 1.5531 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.8828 1.6828 -2.4   1.9696 1.5531 -2.4   1.9696 1.5531 -1.6   1.8828 1.6828 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.7531 1.7696 -2.4   1.8828 1.6828 -2.4   1.8828 1.6828 -1.6   1.7531 1.7696 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.6 1.8 -2.4   1.7531 1.7696 -2.4   1.7531 1.7696 -1.6   1.6 1.8 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.4469 1.7696 -2.4   1.6 1.8 -2.4   1.6 1.8 -1.6   1.4469 1.7696 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 1 -2.4   1.2 1 -1.6   1.4469 1.0304 -1.6   1.4469 1.0304 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 1.8 -1.6   1.2 1.8 -2.4   1.4469 1.7696 -2.4   1.4469 1.7696 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 2.2 -2.4   1.2 2.2 -1.6   2.2 2.4 -1.6   2.2 2.4 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 1.8 -1.6   1.2 2.2 -1.6   1.2 2.2 -2.4   1.2 1.8 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 0.6 -1.6   1.2 0.6 -2.4   2.2 0.4 -2.4   2.2 0.4 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 1.2 1 -2.4   1.2 0.6 -2.4   1.2 0.6 -1.6   1.2 1 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.2 2.4 -1.6   1.2 2.2 -1.6   1.6 1.8 -1.6   2 1.8 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1.8 -1.6   1.6 1.8 -1.6   1.2 2.2 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 1 -1.6   1.6 1 -1.6   1.2 0.6 -1.6   2.2 0.4 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 0.6 -1.6   1.6 1 -1.6   1.2 1 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 2 1.8 -2.4   1.6 1.8 -2.4   1.2 2.2 -2.4   2.2 2.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 2.2 -2.4   1.6 1.8 -2.4   1.2 1.8 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 2.2 0.4 -2.4   1.2 0.6 -2.4   1.6 1 -2.4   2 1 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 1.2 1 -2.4   1.6 1 -2.4   1.2 0.6 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.8 0.4 -1.6   6 1 -1.6   6 1.8 -1.6   5.8 2.4 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.8 2.4 -2.4   6 1.8 -2.4   6 1 -2.4   5.8 0.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -2.4   6.0304 1.5531 -2.4   6 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -2.4   6.1172 1.6828 -2.4   6.0304 1.5531 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -2.4   6.2469 1.7696 -2.4   6.1172 1.6828 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -2.4   6.4 1.8 -2.4   6.2469 1.7696 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1.8 -2.4   6.5531 1.7696 -2.4   6.4 1.8 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -2.4   6 1.4 -2.4   6.0304 1.2469 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -2.4   6.0304 1.2469 -2.4   6.1172 1.1172 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -2.4   6.1172 1.1172 -2.4   6.2469 1.0304 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -2.4   6.2469 1.0304 -2.4   6.4 1 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1 -2.4   6.4 1 -2.4   6.5531 1.0304 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -1.6   6 1.4 -1.6   6.0304 1.5531 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -1.6   6.0304 1.5531 -1.6   6.1172 1.6828 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -1.6   6.1172 1.6828 -1.6   6.2469 1.7696 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1.8 -1.6   6.2469 1.7696 -1.6   6.4 1.8 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1.8 -1.6   6.4 1.8 -1.6   6.5531 1.7696 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -1.6   6.0304 1.2469 -1.6   6 1.4 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -1.6   6.1172 1.1172 -1.6   6.0304 1.2469 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -1.6   6.2469 1.0304 -1.6   6.1172 1.1172 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6 1 -1.6   6.4 1 -1.6   6.2469 1.0304 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1 -1.6   6.5531 1.0304 -1.6   6.4 1 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.0304 1.5531 -2.4   6.0304 1.5531 -1.6   6 1.4 -1.6   6 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.1172 1.6828 -2.4   6.1172 1.6828 -1.6   6.0304 1.5531 -1.6   6.0304 1.5531 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.2469 1.7696 -2.4   6.2469 1.7696 -1.6   6.1172 1.6828 -1.6   6.1172 1.6828 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.4 1.8 -2.4   6.4 1.8 -1.6   6.2469 1.7696 -1.6   6.2469 1.7696 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.5531 1.7696 -2.4   6.5531 1.7696 -1.6   6.4 1.8 -1.6   6.4 1.8 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.0304 1.2469 -2.4   6 1.4 -2.4   6 1.4 -1.6   6.0304 1.2469 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.1172 1.1172 -2.4   6.0304 1.2469 -2.4   6.0304 1.2469 -1.6   6.1172 1.1172 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.2469 1.0304 -2.4   6.1172 1.1172 -2.4   6.1172 1.1172 -1.6   6.2469 1.0304 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.4 1 -2.4   6.2469 1.0304 -2.4   6.2469 1.0304 -1.6   6.4 1 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.5531 1.0304 -2.4   6.4 1 -2.4   6.4 1 -1.6   6.5531 1.0304 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 1.8 -2.4   6.8 1.8 -1.6   6.5531 1.7696 -1.6   6.5531 1.7696 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 1 -1.6   6.8 1 -2.4   6.5531 1.0304 -2.4   6.5531 1.0304 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 0.6 -2.4   6.8 0.6 -1.6   5.8 0.4 -1.6   5.8 0.4 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 1 -1.6   6.8 0.6 -1.6   6.8 0.6 -2.4   6.8 1 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 2.2 -1.6   6.8 2.2 -2.4   5.8 2.4 -2.4   5.8 2.4 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6.8 1.8 -2.4   6.8 2.2 -2.4   6.8 2.2 -1.6   6.8 1.8 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.8 0.4 -1.6   6.8 0.6 -1.6   6.4 1 -1.6   6 1 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1 -1.6   6.4 1 -1.6   6.8 0.6 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 1.8 -1.6   6.4 1.8 -1.6   6.8 2.2 -1.6   5.8 2.4 -1.6 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 2.2 -1.6   6.4 1.8 -1.6   6.8 1.8 -1.6 LAYER sovereign_bridge
+QUAD ld_dith_556644 6 1 -2.4   6.4 1 -2.4   6.8 0.6 -2.4   5.8 0.4 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 0.6 -2.4   6.4 1 -2.4   6.8 1 -2.4 LAYER sovereign_bridge
+QUAD ld_dith_556644 5.8 2.4 -2.4   6.8 2.2 -2.4   6.4 1.8 -2.4   6 1.8 -2.4 LAYER sovereign_bridge
+TRI ld_dith_556644 6.8 1.8 -2.4   6.4 1.8 -2.4   6.8 2.2 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.6 0.9 -2.7   1.4087 0.9381 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.4087 0.9381 -2.7   1.2465 1.0465 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.2465 1.0465 -2.7   1.1381 1.2087 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.1381 1.2087 -2.7   1.1 1.4 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.1 1.4 -2.7   1.1381 1.5914 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.1381 1.5914 -2.7   1.2465 1.7536 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.2465 1.7536 -2.7   1.4087 1.862 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.4087 1.862 -2.7   1.6 1.9 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.6 1.9 -2.7   1.7914 1.862 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.7914 1.862 -2.7   1.9536 1.7536 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.9536 1.7536 -2.7   2.062 1.5914 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   2.062 1.5914 -2.7   2.1 1.4 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   2.1 1.4 -2.7   2.062 1.2087 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   2.062 1.2087 -2.7   1.9536 1.0465 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.9536 1.0465 -2.7   1.7914 0.9381 -2.7 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.7   1.7914 0.9381 -2.7   1.6 0.9 -2.7 LAYER sovereign_bridge
+QUAD ld_black 1.6 1.9 -2.7   1.4087 1.862 -2.7   1.4087 1.862 -2.4   1.6 1.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.4087 1.862 -2.7   1.2465 1.7536 -2.7   1.2465 1.7536 -2.4   1.4087 1.862 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.2465 1.7536 -2.7   1.1381 1.5914 -2.7   1.1381 1.5914 -2.4   1.2465 1.7536 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.1381 1.5914 -2.7   1.1 1.4 -2.7   1.1 1.4 -2.4   1.1381 1.5914 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.1 1.4 -2.7   1.1381 1.2087 -2.7   1.1381 1.2087 -2.4   1.1 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.1381 1.2087 -2.7   1.2465 1.0465 -2.7   1.2465 1.0465 -2.4   1.1381 1.2087 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.2465 1.0465 -2.7   1.4087 0.9381 -2.7   1.4087 0.9381 -2.4   1.2465 1.0465 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.4087 0.9381 -2.7   1.6 0.9 -2.7   1.6 0.9 -2.4   1.4087 0.9381 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.6 0.9 -2.7   1.7914 0.9381 -2.7   1.7914 0.9381 -2.4   1.6 0.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.7914 0.9381 -2.7   1.9536 1.0465 -2.7   1.9536 1.0465 -2.4   1.7914 0.9381 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.9536 1.0465 -2.7   2.062 1.2087 -2.7   2.062 1.2087 -2.4   1.9536 1.0465 -2.4 LAYER sovereign_bridge
+QUAD ld_black 2.062 1.2087 -2.7   2.1 1.4 -2.7   2.1 1.4 -2.4   2.062 1.2087 -2.4 LAYER sovereign_bridge
+QUAD ld_black 2.1 1.4 -2.7   2.062 1.5914 -2.7   2.062 1.5914 -2.4   2.1 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_black 2.062 1.5914 -2.7   1.9536 1.7536 -2.7   1.9536 1.7536 -2.4   2.062 1.5914 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.9536 1.7536 -2.7   1.7914 1.862 -2.7   1.7914 1.862 -2.4   1.9536 1.7536 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.7914 1.862 -2.7   1.6 1.9 -2.7   1.6 1.9 -2.4   1.7914 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.6 1.9 -2.4   1.4087 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.4087 1.862 -2.4   1.2465 1.7536 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.2465 1.7536 -2.4   1.1381 1.5914 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.1381 1.5914 -2.4   1.1 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.1 1.4 -2.4   1.1381 1.2087 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.1381 1.2087 -2.4   1.2465 1.0465 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.2465 1.0465 -2.4   1.4087 0.9381 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.4087 0.9381 -2.4   1.6 0.9 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.6 0.9 -2.4   1.7914 0.9381 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.7914 0.9381 -2.4   1.9536 1.0465 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.9536 1.0465 -2.4   2.062 1.2087 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   2.062 1.2087 -2.4   2.1 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   2.1 1.4 -2.4   2.062 1.5914 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   2.062 1.5914 -2.4   1.9536 1.7536 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.9536 1.7536 -2.4   1.7914 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.4 -2.4   1.7914 1.862 -2.4   1.6 1.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 1.6 1.8 -2.4   1.4469 1.7696 -2.4   1.4469 1.7696 0.5   1.6 1.8 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.4469 1.7696 -2.4   1.3172 1.6828 -2.4   1.3172 1.6828 0.5   1.4469 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.3172 1.6828 -2.4   1.2304 1.5531 -2.4   1.2304 1.5531 0.5   1.3172 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2304 1.5531 -2.4   1.2 1.4 -2.4   1.2 1.4 0.5   1.2304 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2 1.4 -2.4   1.2304 1.2469 -2.4   1.2304 1.2469 0.5   1.2 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2304 1.2469 -2.4   1.3172 1.1172 -2.4   1.3172 1.1172 0.5   1.2304 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.3172 1.1172 -2.4   1.4469 1.0304 -2.4   1.4469 1.0304 0.5   1.3172 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.4469 1.0304 -2.4   1.6 1 -2.4   1.6 1 0.5   1.4469 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.6 1 -2.4   1.7531 1.0304 -2.4   1.7531 1.0304 0.5   1.6 1 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.7531 1.0304 -2.4   1.8828 1.1172 -2.4   1.8828 1.1172 0.5   1.7531 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.8828 1.1172 -2.4   1.9696 1.2469 -2.4   1.9696 1.2469 0.5   1.8828 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.9696 1.2469 -2.4   2 1.4 -2.4   2 1.4 0.5   1.9696 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 2 1.4 -2.4   1.9696 1.5531 -2.4   1.9696 1.5531 0.5   2 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.9696 1.5531 -2.4   1.8828 1.6828 -2.4   1.8828 1.6828 0.5   1.9696 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.8828 1.6828 -2.4   1.7531 1.7696 -2.4   1.7531 1.7696 0.5   1.8828 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.7531 1.7696 -2.4   1.6 1.8 -2.4   1.6 1.8 0.5   1.7531 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.6 1 0.5   1.6 1.2 0.7   1.5235 1.2152 0.7   1.4469 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.4469 1.0304 0.5   1.5235 1.2152 0.7   1.4586 1.2586 0.7   1.3172 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.3172 1.1172 0.5   1.4586 1.2586 0.7   1.4152 1.3235 0.7   1.2304 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2304 1.2469 0.5   1.4152 1.3235 0.7   1.4 1.4 0.7   1.2 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2 1.4 0.5   1.4 1.4 0.7   1.4152 1.4765 0.7   1.2304 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.2304 1.5531 0.5   1.4152 1.4765 0.7   1.4586 1.5414 0.7   1.3172 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.3172 1.6828 0.5   1.4586 1.5414 0.7   1.5235 1.5848 0.7   1.4469 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.4469 1.7696 0.5   1.5235 1.5848 0.7   1.6 1.6 0.7   1.6 1.8 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.6 1.8 0.5   1.6 1.6 0.7   1.6765 1.5848 0.7   1.7531 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.7531 1.7696 0.5   1.6765 1.5848 0.7   1.7414 1.5414 0.7   1.8828 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.8828 1.6828 0.5   1.7414 1.5414 0.7   1.7848 1.4765 0.7   1.9696 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.9696 1.5531 0.5   1.7848 1.4765 0.7   1.8 1.4 0.7   2 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 2 1.4 0.5   1.8 1.4 0.7   1.7848 1.3235 0.7   1.9696 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.9696 1.2469 0.5   1.7848 1.3235 0.7   1.7414 1.2586 0.7   1.8828 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.8828 1.1172 0.5   1.7414 1.2586 0.7   1.6765 1.2152 0.7   1.7531 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.7531 1.0304 0.5   1.6765 1.2152 0.7   1.6 1.2 0.7   1.6 1 0.5 LAYER sovereign_bridge
+QUAD ld_black 1.6 1.6 0.7   1.5235 1.5848 0.7   1.5235 1.5848 11.4   1.6 1.6 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.5235 1.5848 0.7   1.4586 1.5414 0.7   1.4586 1.5414 11.4   1.5235 1.5848 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.4586 1.5414 0.7   1.4152 1.4765 0.7   1.4152 1.4765 11.4   1.4586 1.5414 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.4152 1.4765 0.7   1.4 1.4 0.7   1.4 1.4 11.4   1.4152 1.4765 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.4 1.4 0.7   1.4152 1.3235 0.7   1.4152 1.3235 11.4   1.4 1.4 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.4152 1.3235 0.7   1.4586 1.2586 0.7   1.4586 1.2586 11.4   1.4152 1.3235 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.4586 1.2586 0.7   1.5235 1.2152 0.7   1.5235 1.2152 11.4   1.4586 1.2586 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.5235 1.2152 0.7   1.6 1.2 0.7   1.6 1.2 11.4   1.5235 1.2152 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.6 1.2 0.7   1.6765 1.2152 0.7   1.6765 1.2152 11.4   1.6 1.2 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.6765 1.2152 0.7   1.7414 1.2586 0.7   1.7414 1.2586 11.4   1.6765 1.2152 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.7414 1.2586 0.7   1.7848 1.3235 0.7   1.7848 1.3235 11.4   1.7414 1.2586 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.7848 1.3235 0.7   1.8 1.4 0.7   1.8 1.4 11.4   1.7848 1.3235 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.8 1.4 0.7   1.7848 1.4765 0.7   1.7848 1.4765 11.4   1.8 1.4 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.7848 1.4765 0.7   1.7414 1.5414 0.7   1.7414 1.5414 11.4   1.7848 1.4765 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.7414 1.5414 0.7   1.6765 1.5848 0.7   1.6765 1.5848 11.4   1.7414 1.5414 11.4 LAYER sovereign_bridge
+QUAD ld_black 1.6765 1.5848 0.7   1.6 1.6 0.7   1.6 1.6 11.4   1.6765 1.5848 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.8 11.4   1.6 1.7696 11.2469   1.4469 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.2469   1.4243 1.7134 11.2243   1.4469 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 1.4469 1.7696 11.4   1.4243 1.7134 11.2243   1.3172 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.7134 11.2243   1.2866 1.5757 11.2243   1.3172 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 1.3172 1.6828 11.4   1.2866 1.5757 11.2243   1.2304 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.5757 11.2243   1.2304 1.4 11.2469   1.2304 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 1.2304 1.5531 11.4   1.2304 1.4 11.2469   1.2 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.2469   1.6 1.6828 11.1172   1.4243 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.1172   1.4243 1.5757 11.0866   1.4243 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.7134 11.2243   1.4243 1.5757 11.0866   1.2866 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.5757 11.0866   1.3172 1.4 11.1172   1.2866 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.5757 11.2243   1.3172 1.4 11.1172   1.2304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.1172   1.6 1.5531 11.0304   1.4243 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.0304   1.4469 1.4 11.0304   1.4243 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.5757 11.0866   1.4469 1.4 11.0304   1.3172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.0304   1.6 1.4 11   1.4469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1.8 11.4   1.7531 1.7696 11.4   1.6 1.7696 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.2469   1.7531 1.7696 11.4   1.7757 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.7531 1.7696 11.4   1.8828 1.6828 11.4   1.7757 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.7134 11.2243   1.8828 1.6828 11.4   1.9134 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.8828 1.6828 11.4   1.9696 1.5531 11.4   1.9134 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.5757 11.2243   1.9696 1.5531 11.4   1.9696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.9696 1.5531 11.4   2 1.4 11.4   1.9696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.2469   1.7757 1.7134 11.2243   1.6 1.6828 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.1172   1.7757 1.7134 11.2243   1.7757 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.7134 11.2243   1.9134 1.5757 11.2243   1.7757 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.5757 11.0866   1.9134 1.5757 11.2243   1.8828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.5757 11.2243   1.9696 1.4 11.2469   1.8828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.1172   1.7757 1.5757 11.0866   1.6 1.5531 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.0304   1.7757 1.5757 11.0866   1.7531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.5757 11.0866   1.8828 1.4 11.1172   1.7531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.0304   1.7531 1.4 11.0304   1.6 1.4 11 LAYER sovereign_bridge
+TRI ld_black 1.6 1.8 11.4   1.4469 1.7696 11.4   1.6 1.7696 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.5531   1.4469 1.7696 11.4   1.4243 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.4469 1.7696 11.4   1.3172 1.6828 11.4   1.4243 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.7134 11.5757   1.3172 1.6828 11.4   1.2866 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.3172 1.6828 11.4   1.2304 1.5531 11.4   1.2866 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.5757 11.5757   1.2304 1.5531 11.4   1.2304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.2304 1.5531 11.4   1.2 1.4 11.4   1.2304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.5531   1.4243 1.7134 11.5757   1.6 1.6828 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.6828   1.4243 1.7134 11.5757   1.4243 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.7134 11.5757   1.2866 1.5757 11.5757   1.4243 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.5757 11.7134   1.2866 1.5757 11.5757   1.3172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.5757 11.5757   1.2304 1.4 11.5531   1.3172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.6828   1.4243 1.5757 11.7134   1.6 1.5531 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.7696   1.4243 1.5757 11.7134   1.4469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.5757 11.7134   1.3172 1.4 11.6828   1.4469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.7696   1.4469 1.4 11.7696   1.6 1.4 11.8 LAYER sovereign_bridge
+TRI ld_black 1.6 1.8 11.4   1.6 1.7696 11.5531   1.7531 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.5531   1.7757 1.7134 11.5757   1.7531 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 1.7531 1.7696 11.4   1.7757 1.7134 11.5757   1.8828 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.7134 11.5757   1.9134 1.5757 11.5757   1.8828 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 1.8828 1.6828 11.4   1.9134 1.5757 11.5757   1.9696 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.5757 11.5757   1.9696 1.4 11.5531   1.9696 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 1.9696 1.5531 11.4   1.9696 1.4 11.5531   2 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.7696 11.5531   1.6 1.6828 11.6828   1.7757 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.6828   1.7757 1.5757 11.7134   1.7757 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.7134 11.5757   1.7757 1.5757 11.7134   1.9134 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.5757 11.7134   1.8828 1.4 11.6828   1.9134 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.5757 11.5757   1.8828 1.4 11.6828   1.9696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.6828 11.6828   1.6 1.5531 11.7696   1.7757 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.7696   1.7531 1.4 11.7696   1.7757 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.5757 11.7134   1.7531 1.4 11.7696   1.8828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.5531 11.7696   1.6 1.4 11.8   1.7531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1 11.4   1.4469 1.0304 11.4   1.6 1.0304 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.2469   1.4469 1.0304 11.4   1.4243 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.4469 1.0304 11.4   1.3172 1.1172 11.4   1.4243 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.0866 11.2243   1.3172 1.1172 11.4   1.2866 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.3172 1.1172 11.4   1.2304 1.2469 11.4   1.2866 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.2243 11.2243   1.2304 1.2469 11.4   1.2304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.2304 1.2469 11.4   1.2 1.4 11.4   1.2304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.2469   1.4243 1.0866 11.2243   1.6 1.1172 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.1172   1.4243 1.0866 11.2243   1.4243 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.0866 11.2243   1.2866 1.2243 11.2243   1.4243 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.2243 11.0866   1.2866 1.2243 11.2243   1.3172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.2243 11.2243   1.2304 1.4 11.2469   1.3172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.1172   1.4243 1.2243 11.0866   1.6 1.2469 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.0304   1.4243 1.2243 11.0866   1.4469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.2243 11.0866   1.3172 1.4 11.1172   1.4469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.0304   1.4469 1.4 11.0304   1.6 1.4 11 LAYER sovereign_bridge
+TRI ld_black 1.6 1 11.4   1.6 1.0304 11.2469   1.7531 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.2469   1.7757 1.0866 11.2243   1.7531 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 1.7531 1.0304 11.4   1.7757 1.0866 11.2243   1.8828 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.0866 11.2243   1.9134 1.2243 11.2243   1.8828 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 1.8828 1.1172 11.4   1.9134 1.2243 11.2243   1.9696 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.2243 11.2243   1.9696 1.4 11.2469   1.9696 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 1.9696 1.2469 11.4   1.9696 1.4 11.2469   2 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.2469   1.6 1.1172 11.1172   1.7757 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.1172   1.7757 1.2243 11.0866   1.7757 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.0866 11.2243   1.7757 1.2243 11.0866   1.9134 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.2243 11.0866   1.8828 1.4 11.1172   1.9134 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.2243 11.2243   1.8828 1.4 11.1172   1.9696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.1172   1.6 1.2469 11.0304   1.7757 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.0304   1.7531 1.4 11.0304   1.7757 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.2243 11.0866   1.7531 1.4 11.0304   1.8828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.0304   1.6 1.4 11   1.7531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 1.6 1 11.4   1.6 1.0304 11.5531   1.4469 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.5531   1.4243 1.0866 11.5757   1.4469 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 1.4469 1.0304 11.4   1.4243 1.0866 11.5757   1.3172 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.0866 11.5757   1.2866 1.2243 11.5757   1.3172 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 1.3172 1.1172 11.4   1.2866 1.2243 11.5757   1.2304 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.2243 11.5757   1.2304 1.4 11.5531   1.2304 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 1.2304 1.2469 11.4   1.2304 1.4 11.5531   1.2 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.5531   1.6 1.1172 11.6828   1.4243 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.6828   1.4243 1.2243 11.7134   1.4243 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.0866 11.5757   1.4243 1.2243 11.7134   1.2866 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.2243 11.7134   1.3172 1.4 11.6828   1.2866 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.2866 1.2243 11.5757   1.3172 1.4 11.6828   1.2304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.6828   1.6 1.2469 11.7696   1.4243 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.7696   1.4469 1.4 11.7696   1.4243 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.4243 1.2243 11.7134   1.4469 1.4 11.7696   1.3172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.7696   1.6 1.4 11.8   1.4469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1 11.4   1.7531 1.0304 11.4   1.6 1.0304 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.5531   1.7531 1.0304 11.4   1.7757 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.7531 1.0304 11.4   1.8828 1.1172 11.4   1.7757 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.0866 11.5757   1.8828 1.1172 11.4   1.9134 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.8828 1.1172 11.4   1.9696 1.2469 11.4   1.9134 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.2243 11.5757   1.9696 1.2469 11.4   1.9696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.9696 1.2469 11.4   2 1.4 11.4   1.9696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 1.6 1.0304 11.5531   1.7757 1.0866 11.5757   1.6 1.1172 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.6828   1.7757 1.0866 11.5757   1.7757 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.0866 11.5757   1.9134 1.2243 11.5757   1.7757 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.2243 11.7134   1.9134 1.2243 11.5757   1.8828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.9134 1.2243 11.5757   1.9696 1.4 11.5531   1.8828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 1.6 1.1172 11.6828   1.7757 1.2243 11.7134   1.6 1.2469 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.7696   1.7757 1.2243 11.7134   1.7531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.7757 1.2243 11.7134   1.8828 1.4 11.6828   1.7531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 1.6 1.2469 11.7696   1.7531 1.4 11.7696   1.6 1.4 11.8 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.4 0.9 -2.7   6.2087 0.9381 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.2087 0.9381 -2.7   6.0465 1.0465 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.0465 1.0465 -2.7   5.9381 1.2087 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   5.9381 1.2087 -2.7   5.9 1.4 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   5.9 1.4 -2.7   5.9381 1.5914 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   5.9381 1.5914 -2.7   6.0465 1.7536 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.0465 1.7536 -2.7   6.2087 1.862 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.2087 1.862 -2.7   6.4 1.9 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.4 1.9 -2.7   6.5914 1.862 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.5914 1.862 -2.7   6.7536 1.7536 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.7536 1.7536 -2.7   6.862 1.5914 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.862 1.5914 -2.7   6.9 1.4 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.9 1.4 -2.7   6.862 1.2087 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.862 1.2087 -2.7   6.7536 1.0465 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.7536 1.0465 -2.7   6.5914 0.9381 -2.7 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.7   6.5914 0.9381 -2.7   6.4 0.9 -2.7 LAYER sovereign_bridge
+QUAD ld_black 6.4 1.9 -2.7   6.2087 1.862 -2.7   6.2087 1.862 -2.4   6.4 1.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.2087 1.862 -2.7   6.0465 1.7536 -2.7   6.0465 1.7536 -2.4   6.2087 1.862 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.0465 1.7536 -2.7   5.9381 1.5914 -2.7   5.9381 1.5914 -2.4   6.0465 1.7536 -2.4 LAYER sovereign_bridge
+QUAD ld_black 5.9381 1.5914 -2.7   5.9 1.4 -2.7   5.9 1.4 -2.4   5.9381 1.5914 -2.4 LAYER sovereign_bridge
+QUAD ld_black 5.9 1.4 -2.7   5.9381 1.2087 -2.7   5.9381 1.2087 -2.4   5.9 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_black 5.9381 1.2087 -2.7   6.0465 1.0465 -2.7   6.0465 1.0465 -2.4   5.9381 1.2087 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.0465 1.0465 -2.7   6.2087 0.9381 -2.7   6.2087 0.9381 -2.4   6.0465 1.0465 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.2087 0.9381 -2.7   6.4 0.9 -2.7   6.4 0.9 -2.4   6.2087 0.9381 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.4 0.9 -2.7   6.5914 0.9381 -2.7   6.5914 0.9381 -2.4   6.4 0.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.5914 0.9381 -2.7   6.7536 1.0465 -2.7   6.7536 1.0465 -2.4   6.5914 0.9381 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.7536 1.0465 -2.7   6.862 1.2087 -2.7   6.862 1.2087 -2.4   6.7536 1.0465 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.862 1.2087 -2.7   6.9 1.4 -2.7   6.9 1.4 -2.4   6.862 1.2087 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.9 1.4 -2.7   6.862 1.5914 -2.7   6.862 1.5914 -2.4   6.9 1.4 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.862 1.5914 -2.7   6.7536 1.7536 -2.7   6.7536 1.7536 -2.4   6.862 1.5914 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.7536 1.7536 -2.7   6.5914 1.862 -2.7   6.5914 1.862 -2.4   6.7536 1.7536 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.5914 1.862 -2.7   6.4 1.9 -2.7   6.4 1.9 -2.4   6.5914 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.4 1.9 -2.4   6.2087 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.2087 1.862 -2.4   6.0465 1.7536 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.0465 1.7536 -2.4   5.9381 1.5914 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   5.9381 1.5914 -2.4   5.9 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   5.9 1.4 -2.4   5.9381 1.2087 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   5.9381 1.2087 -2.4   6.0465 1.0465 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.0465 1.0465 -2.4   6.2087 0.9381 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.2087 0.9381 -2.4   6.4 0.9 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.4 0.9 -2.4   6.5914 0.9381 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.5914 0.9381 -2.4   6.7536 1.0465 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.7536 1.0465 -2.4   6.862 1.2087 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.862 1.2087 -2.4   6.9 1.4 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.9 1.4 -2.4   6.862 1.5914 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.862 1.5914 -2.4   6.7536 1.7536 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.7536 1.7536 -2.4   6.5914 1.862 -2.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.4 -2.4   6.5914 1.862 -2.4   6.4 1.9 -2.4 LAYER sovereign_bridge
+QUAD ld_black 6.4 1.8 -2.4   6.2469 1.7696 -2.4   6.2469 1.7696 0.5   6.4 1.8 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.2469 1.7696 -2.4   6.1172 1.6828 -2.4   6.1172 1.6828 0.5   6.2469 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.1172 1.6828 -2.4   6.0304 1.5531 -2.4   6.0304 1.5531 0.5   6.1172 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.0304 1.5531 -2.4   6 1.4 -2.4   6 1.4 0.5   6.0304 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 6 1.4 -2.4   6.0304 1.2469 -2.4   6.0304 1.2469 0.5   6 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.0304 1.2469 -2.4   6.1172 1.1172 -2.4   6.1172 1.1172 0.5   6.0304 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.1172 1.1172 -2.4   6.2469 1.0304 -2.4   6.2469 1.0304 0.5   6.1172 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.2469 1.0304 -2.4   6.4 1 -2.4   6.4 1 0.5   6.2469 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.4 1 -2.4   6.5531 1.0304 -2.4   6.5531 1.0304 0.5   6.4 1 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.5531 1.0304 -2.4   6.6828 1.1172 -2.4   6.6828 1.1172 0.5   6.5531 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.6828 1.1172 -2.4   6.7696 1.2469 -2.4   6.7696 1.2469 0.5   6.6828 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.7696 1.2469 -2.4   6.8 1.4 -2.4   6.8 1.4 0.5   6.7696 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.8 1.4 -2.4   6.7696 1.5531 -2.4   6.7696 1.5531 0.5   6.8 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.7696 1.5531 -2.4   6.6828 1.6828 -2.4   6.6828 1.6828 0.5   6.7696 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.6828 1.6828 -2.4   6.5531 1.7696 -2.4   6.5531 1.7696 0.5   6.6828 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.5531 1.7696 -2.4   6.4 1.8 -2.4   6.4 1.8 0.5   6.5531 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.4 1 0.5   6.4 1.2 0.7   6.3235 1.2152 0.7   6.2469 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.2469 1.0304 0.5   6.3235 1.2152 0.7   6.2586 1.2586 0.7   6.1172 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.1172 1.1172 0.5   6.2586 1.2586 0.7   6.2152 1.3235 0.7   6.0304 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.0304 1.2469 0.5   6.2152 1.3235 0.7   6.2 1.4 0.7   6 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 6 1.4 0.5   6.2 1.4 0.7   6.2152 1.4765 0.7   6.0304 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.0304 1.5531 0.5   6.2152 1.4765 0.7   6.2586 1.5414 0.7   6.1172 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.1172 1.6828 0.5   6.2586 1.5414 0.7   6.3235 1.5848 0.7   6.2469 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.2469 1.7696 0.5   6.3235 1.5848 0.7   6.4 1.6 0.7   6.4 1.8 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.4 1.8 0.5   6.4 1.6 0.7   6.4765 1.5848 0.7   6.5531 1.7696 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.5531 1.7696 0.5   6.4765 1.5848 0.7   6.5414 1.5414 0.7   6.6828 1.6828 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.6828 1.6828 0.5   6.5414 1.5414 0.7   6.5848 1.4765 0.7   6.7696 1.5531 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.7696 1.5531 0.5   6.5848 1.4765 0.7   6.6 1.4 0.7   6.8 1.4 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.8 1.4 0.5   6.6 1.4 0.7   6.5848 1.3235 0.7   6.7696 1.2469 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.7696 1.2469 0.5   6.5848 1.3235 0.7   6.5414 1.2586 0.7   6.6828 1.1172 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.6828 1.1172 0.5   6.5414 1.2586 0.7   6.4765 1.2152 0.7   6.5531 1.0304 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.5531 1.0304 0.5   6.4765 1.2152 0.7   6.4 1.2 0.7   6.4 1 0.5 LAYER sovereign_bridge
+QUAD ld_black 6.4 1.6 0.7   6.3235 1.5848 0.7   6.3235 1.5848 11.4   6.4 1.6 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.3235 1.5848 0.7   6.2586 1.5414 0.7   6.2586 1.5414 11.4   6.3235 1.5848 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.2586 1.5414 0.7   6.2152 1.4765 0.7   6.2152 1.4765 11.4   6.2586 1.5414 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.2152 1.4765 0.7   6.2 1.4 0.7   6.2 1.4 11.4   6.2152 1.4765 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.2 1.4 0.7   6.2152 1.3235 0.7   6.2152 1.3235 11.4   6.2 1.4 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.2152 1.3235 0.7   6.2586 1.2586 0.7   6.2586 1.2586 11.4   6.2152 1.3235 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.2586 1.2586 0.7   6.3235 1.2152 0.7   6.3235 1.2152 11.4   6.2586 1.2586 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.3235 1.2152 0.7   6.4 1.2 0.7   6.4 1.2 11.4   6.3235 1.2152 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.4 1.2 0.7   6.4765 1.2152 0.7   6.4765 1.2152 11.4   6.4 1.2 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.4765 1.2152 0.7   6.5414 1.2586 0.7   6.5414 1.2586 11.4   6.4765 1.2152 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.5414 1.2586 0.7   6.5848 1.3235 0.7   6.5848 1.3235 11.4   6.5414 1.2586 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.5848 1.3235 0.7   6.6 1.4 0.7   6.6 1.4 11.4   6.5848 1.3235 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.6 1.4 0.7   6.5848 1.4765 0.7   6.5848 1.4765 11.4   6.6 1.4 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.5848 1.4765 0.7   6.5414 1.5414 0.7   6.5414 1.5414 11.4   6.5848 1.4765 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.5414 1.5414 0.7   6.4765 1.5848 0.7   6.4765 1.5848 11.4   6.5414 1.5414 11.4 LAYER sovereign_bridge
+QUAD ld_black 6.4765 1.5848 0.7   6.4 1.6 0.7   6.4 1.6 11.4   6.4765 1.5848 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.8 11.4   6.4 1.7696 11.2469   6.2469 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.2469   6.2243 1.7134 11.2243   6.2469 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 6.2469 1.7696 11.4   6.2243 1.7134 11.2243   6.1172 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.7134 11.2243   6.0866 1.5757 11.2243   6.1172 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 6.1172 1.6828 11.4   6.0866 1.5757 11.2243   6.0304 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.5757 11.2243   6.0304 1.4 11.2469   6.0304 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 6.0304 1.5531 11.4   6.0304 1.4 11.2469   6 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.2469   6.4 1.6828 11.1172   6.2243 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.1172   6.2243 1.5757 11.0866   6.2243 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.7134 11.2243   6.2243 1.5757 11.0866   6.0866 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.5757 11.0866   6.1172 1.4 11.1172   6.0866 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.5757 11.2243   6.1172 1.4 11.1172   6.0304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.1172   6.4 1.5531 11.0304   6.2243 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.0304   6.2469 1.4 11.0304   6.2243 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.5757 11.0866   6.2469 1.4 11.0304   6.1172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.0304   6.4 1.4 11   6.2469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1.8 11.4   6.5531 1.7696 11.4   6.4 1.7696 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.2469   6.5531 1.7696 11.4   6.5757 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.5531 1.7696 11.4   6.6828 1.6828 11.4   6.5757 1.7134 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.7134 11.2243   6.6828 1.6828 11.4   6.7134 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.6828 1.6828 11.4   6.7696 1.5531 11.4   6.7134 1.5757 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.5757 11.2243   6.7696 1.5531 11.4   6.7696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.7696 1.5531 11.4   6.8 1.4 11.4   6.7696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.2469   6.5757 1.7134 11.2243   6.4 1.6828 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.1172   6.5757 1.7134 11.2243   6.5757 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.7134 11.2243   6.7134 1.5757 11.2243   6.5757 1.5757 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.5757 11.0866   6.7134 1.5757 11.2243   6.6828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.5757 11.2243   6.7696 1.4 11.2469   6.6828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.1172   6.5757 1.5757 11.0866   6.4 1.5531 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.0304   6.5757 1.5757 11.0866   6.5531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.5757 11.0866   6.6828 1.4 11.1172   6.5531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.0304   6.5531 1.4 11.0304   6.4 1.4 11 LAYER sovereign_bridge
+TRI ld_black 6.4 1.8 11.4   6.2469 1.7696 11.4   6.4 1.7696 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.5531   6.2469 1.7696 11.4   6.2243 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.2469 1.7696 11.4   6.1172 1.6828 11.4   6.2243 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.7134 11.5757   6.1172 1.6828 11.4   6.0866 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.1172 1.6828 11.4   6.0304 1.5531 11.4   6.0866 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.5757 11.5757   6.0304 1.5531 11.4   6.0304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.0304 1.5531 11.4   6 1.4 11.4   6.0304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.5531   6.2243 1.7134 11.5757   6.4 1.6828 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.6828   6.2243 1.7134 11.5757   6.2243 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.7134 11.5757   6.0866 1.5757 11.5757   6.2243 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.5757 11.7134   6.0866 1.5757 11.5757   6.1172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.5757 11.5757   6.0304 1.4 11.5531   6.1172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.6828   6.2243 1.5757 11.7134   6.4 1.5531 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.7696   6.2243 1.5757 11.7134   6.2469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.5757 11.7134   6.1172 1.4 11.6828   6.2469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.7696   6.2469 1.4 11.7696   6.4 1.4 11.8 LAYER sovereign_bridge
+TRI ld_black 6.4 1.8 11.4   6.4 1.7696 11.5531   6.5531 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.5531   6.5757 1.7134 11.5757   6.5531 1.7696 11.4 LAYER sovereign_bridge
+TRI ld_black 6.5531 1.7696 11.4   6.5757 1.7134 11.5757   6.6828 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.7134 11.5757   6.7134 1.5757 11.5757   6.6828 1.6828 11.4 LAYER sovereign_bridge
+TRI ld_black 6.6828 1.6828 11.4   6.7134 1.5757 11.5757   6.7696 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.5757 11.5757   6.7696 1.4 11.5531   6.7696 1.5531 11.4 LAYER sovereign_bridge
+TRI ld_black 6.7696 1.5531 11.4   6.7696 1.4 11.5531   6.8 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.7696 11.5531   6.4 1.6828 11.6828   6.5757 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.6828   6.5757 1.5757 11.7134   6.5757 1.7134 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.7134 11.5757   6.5757 1.5757 11.7134   6.7134 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.5757 11.7134   6.6828 1.4 11.6828   6.7134 1.5757 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.5757 11.5757   6.6828 1.4 11.6828   6.7696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.6828 11.6828   6.4 1.5531 11.7696   6.5757 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.7696   6.5531 1.4 11.7696   6.5757 1.5757 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.5757 11.7134   6.5531 1.4 11.7696   6.6828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.5531 11.7696   6.4 1.4 11.8   6.5531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1 11.4   6.2469 1.0304 11.4   6.4 1.0304 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.2469   6.2469 1.0304 11.4   6.2243 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.2469 1.0304 11.4   6.1172 1.1172 11.4   6.2243 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.0866 11.2243   6.1172 1.1172 11.4   6.0866 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.1172 1.1172 11.4   6.0304 1.2469 11.4   6.0866 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.2243 11.2243   6.0304 1.2469 11.4   6.0304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.0304 1.2469 11.4   6 1.4 11.4   6.0304 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.2469   6.2243 1.0866 11.2243   6.4 1.1172 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.1172   6.2243 1.0866 11.2243   6.2243 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.0866 11.2243   6.0866 1.2243 11.2243   6.2243 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.2243 11.0866   6.0866 1.2243 11.2243   6.1172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.2243 11.2243   6.0304 1.4 11.2469   6.1172 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.1172   6.2243 1.2243 11.0866   6.4 1.2469 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.0304   6.2243 1.2243 11.0866   6.2469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.2243 11.0866   6.1172 1.4 11.1172   6.2469 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.0304   6.2469 1.4 11.0304   6.4 1.4 11 LAYER sovereign_bridge
+TRI ld_black 6.4 1 11.4   6.4 1.0304 11.2469   6.5531 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.2469   6.5757 1.0866 11.2243   6.5531 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 6.5531 1.0304 11.4   6.5757 1.0866 11.2243   6.6828 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.0866 11.2243   6.7134 1.2243 11.2243   6.6828 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 6.6828 1.1172 11.4   6.7134 1.2243 11.2243   6.7696 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.2243 11.2243   6.7696 1.4 11.2469   6.7696 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 6.7696 1.2469 11.4   6.7696 1.4 11.2469   6.8 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.2469   6.4 1.1172 11.1172   6.5757 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.1172   6.5757 1.2243 11.0866   6.5757 1.0866 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.0866 11.2243   6.5757 1.2243 11.0866   6.7134 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.2243 11.0866   6.6828 1.4 11.1172   6.7134 1.2243 11.2243 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.2243 11.2243   6.6828 1.4 11.1172   6.7696 1.4 11.2469 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.1172   6.4 1.2469 11.0304   6.5757 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.0304   6.5531 1.4 11.0304   6.5757 1.2243 11.0866 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.2243 11.0866   6.5531 1.4 11.0304   6.6828 1.4 11.1172 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.0304   6.4 1.4 11   6.5531 1.4 11.0304 LAYER sovereign_bridge
+TRI ld_black 6.4 1 11.4   6.4 1.0304 11.5531   6.2469 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.5531   6.2243 1.0866 11.5757   6.2469 1.0304 11.4 LAYER sovereign_bridge
+TRI ld_black 6.2469 1.0304 11.4   6.2243 1.0866 11.5757   6.1172 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.0866 11.5757   6.0866 1.2243 11.5757   6.1172 1.1172 11.4 LAYER sovereign_bridge
+TRI ld_black 6.1172 1.1172 11.4   6.0866 1.2243 11.5757   6.0304 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.2243 11.5757   6.0304 1.4 11.5531   6.0304 1.2469 11.4 LAYER sovereign_bridge
+TRI ld_black 6.0304 1.2469 11.4   6.0304 1.4 11.5531   6 1.4 11.4 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.5531   6.4 1.1172 11.6828   6.2243 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.6828   6.2243 1.2243 11.7134   6.2243 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.0866 11.5757   6.2243 1.2243 11.7134   6.0866 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.2243 11.7134   6.1172 1.4 11.6828   6.0866 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.0866 1.2243 11.5757   6.1172 1.4 11.6828   6.0304 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.6828   6.4 1.2469 11.7696   6.2243 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.7696   6.2469 1.4 11.7696   6.2243 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.2243 1.2243 11.7134   6.2469 1.4 11.7696   6.1172 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.7696   6.4 1.4 11.8   6.2469 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1 11.4   6.5531 1.0304 11.4   6.4 1.0304 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.5531   6.5531 1.0304 11.4   6.5757 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.5531 1.0304 11.4   6.6828 1.1172 11.4   6.5757 1.0866 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.0866 11.5757   6.6828 1.1172 11.4   6.7134 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.6828 1.1172 11.4   6.7696 1.2469 11.4   6.7134 1.2243 11.5757 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.2243 11.5757   6.7696 1.2469 11.4   6.7696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.7696 1.2469 11.4   6.8 1.4 11.4   6.7696 1.4 11.5531 LAYER sovereign_bridge
+TRI ld_black 6.4 1.0304 11.5531   6.5757 1.0866 11.5757   6.4 1.1172 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.6828   6.5757 1.0866 11.5757   6.5757 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.0866 11.5757   6.7134 1.2243 11.5757   6.5757 1.2243 11.7134 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.2243 11.7134   6.7134 1.2243 11.5757   6.6828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.7134 1.2243 11.5757   6.7696 1.4 11.5531   6.6828 1.4 11.6828 LAYER sovereign_bridge
+TRI ld_black 6.4 1.1172 11.6828   6.5757 1.2243 11.7134   6.4 1.2469 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.7696   6.5757 1.2243 11.7134   6.5531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.5757 1.2243 11.7134   6.6828 1.4 11.6828   6.5531 1.4 11.7696 LAYER sovereign_bridge
+TRI ld_black 6.4 1.2469 11.7696   6.5531 1.4 11.7696   6.4 1.4 11.8 LAYER sovereign_bridge
+

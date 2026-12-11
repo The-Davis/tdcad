@@ -1,0 +1,25 @@
+﻿# Imported from LDraw: Badger.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER badger
+LAYER badger_axil
+LAYER badger_chassis
+LAYER badger_front
+LAYER badger_tire
+LAYER badger_turret
+
+# --- Preserved External Sub-Model References (11) ---
+REF Badger_Tire.tdcad POS 1.125 -0.4875 -2.25 ROT 0 90 0 LAYER badger_tire
+REF Badger_Tire.tdcad POS -0.75 -0.4875 -1.5 ROT 0 -90 0 LAYER badger_tire
+REF Badger_Tire.tdcad POS 1.125 -0.4875 2.25 ROT 0 90 0 LAYER badger_tire
+REF Badger_Tire.tdcad POS -0.75 -0.4875 3 ROT 0 -90 0 LAYER badger_tire
+REF Badger_Axil.tdcad POS -1.5 -0.1125 -2.7 ROT 180 0 -180 LAYER badger_axil
+REF Badger_Axil.tdcad POS 1.875 -0.1125 -1.05 LAYER badger_axil
+REF Badger_Axil.tdcad POS -1.5 -0.1125 1.8 ROT 180 0 -180 LAYER badger_axil
+REF Badger_Axil.tdcad POS 1.875 -0.1125 3.45 LAYER badger_axil
+REF Badger_Front.tdcad POS -0.5625 0 4.5188 ROT 30 0 0 LAYER badger_front
+REF Badger_Chassis.tdcad POS 0 0 0 LAYER badger_chassis
+REF Badger_Turret.tdcad POS -1.3125 0.9 -1.3125 LAYER badger_turret
+

@@ -1,0 +1,1302 @@
+﻿# Imported from LDraw: Bastion_Bridge.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_47 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+
+LAYER bastion_bridge
+LAYER bastion_neutroncannon
+
+# --- Preserved External Sub-Model References (4) ---
+REF Bastion_NeutronCannon.tdcad POS -6 7.2 -56 ROT 0 90 0 LAYER bastion_neutroncannon
+REF Bastion_NeutronCannon.tdcad POS 4 7.2 -56 ROT 0 -90 0 LAYER bastion_neutroncannon
+REF Bastion_NeutronCannon.tdcad POS -2 7.2 -53 ROT 180 0 -180 LAYER bastion_neutroncannon
+REF Bastion_NeutronCannon.tdcad POS 0 7.2 -53 ROT 180 0 -180 LAYER bastion_neutroncannon
+
+# --- Sub-model / Layer: bastion_bridge (10 joined blocks, 1274 detail faces) ---
+BOX ld_black POS -1 4.4 -57 SIZE 4 2.4 2 LAYER bastion_bridge
+BOX ld_black POS -1 4.4 -55 SIZE 8 2.4 2 LAYER bastion_bridge
+BOX ld_black POS -1 4.8 -53 SIZE 4 3.2 2 LAYER bastion_bridge
+BOX ld_black POS -4 6 -55 SIZE 2 0.8 6 LAYER bastion_bridge
+BOX ld_black POS 2 6 -55 SIZE 2 0.8 6 LAYER bastion_bridge
+BOX ld_black POS -1 6 -51 SIZE 4 0.8 2 LAYER bastion_bridge
+BOX ld_black POS -6 6 -56 SIZE 2 0.8 4 LAYER bastion_bridge
+BOX ld_black POS 4 6 -56 SIZE 2 0.8 4 LAYER bastion_bridge
+BOX ld_black POS -1 8.4 -61 SIZE 4 0.8 6 LAYER bastion_bridge
+BOX ld_color_47 POS -1 8.4 -57 SIZE 4 0.8 2 LAYER bastion_bridge
+TRI ld_black -1.3062 4.8304 -60.7391   -1 4.8 -60.8   -1.3062 4.8 -60.7391 LAYER bastion_bridge
+QUAD ld_black -1.3062 4.8304 -60.7391   -1.3062 4.8 -60.7391   -1.5657 4.8 -60.5657   -1.5657 4.9172 -60.5657 LAYER bastion_bridge
+QUAD ld_black -1.5657 4.9172 -60.5657   -1.5657 4.8 -60.5657   -1.7391 4.8 -60.3062   -1.7391 5.0469 -60.3062 LAYER bastion_bridge
+QUAD ld_black -1.7391 5.0469 -60.3062   -1.7391 4.8 -60.3062   -1.8 4.8 -60   -1.8 5.2 -60 LAYER bastion_bridge
+TRI ld_black -0.6938 4.8304 -60.7391   -0.6938 4.8 -60.7391   -1 4.8 -60.8 LAYER bastion_bridge
+QUAD ld_black -0.6938 4.8304 -60.7391   -0.4343 4.9172 -60.5657   -0.4343 4.8 -60.5657   -0.6938 4.8 -60.7391 LAYER bastion_bridge
+QUAD ld_black -0.4343 4.9172 -60.5657   -0.2609 5.0469 -60.3062   -0.2609 4.8 -60.3062   -0.4343 4.8 -60.5657 LAYER bastion_bridge
+QUAD ld_black -0.2609 5.0469 -60.3062   -0.2 5.2 -60   -0.2 4.8 -60   -0.2609 4.8 -60.3062 LAYER bastion_bridge
+QUAD ld_black -1.7391 4.8 -59.6938   -1.7391 5.2 -59.6938   -1.8 5.2 -60   -1.8 4.8 -60 LAYER bastion_bridge
+QUAD ld_black -1.5657 4.8 -59.4343   -1.5657 5.2 -59.4343   -1.7391 5.2 -59.6938   -1.7391 4.8 -59.6938 LAYER bastion_bridge
+QUAD ld_black -1.3062 4.8 -59.2609   -1.3062 5.2 -59.2609   -1.5657 5.2 -59.4343   -1.5657 4.8 -59.4343 LAYER bastion_bridge
+QUAD ld_black -1 4.8 -59.2   -1 5.2 -59.2   -1.3062 5.2 -59.2609   -1.3062 4.8 -59.2609 LAYER bastion_bridge
+QUAD ld_black -0.6938 4.8 -59.2609   -0.6938 5.2 -59.2609   -1 5.2 -59.2   -1 4.8 -59.2 LAYER bastion_bridge
+QUAD ld_black -0.4343 4.8 -59.4343   -0.4343 5.2 -59.4343   -0.6938 5.2 -59.2609   -0.6938 4.8 -59.2609 LAYER bastion_bridge
+QUAD ld_black -0.2609 4.8 -59.6938   -0.2609 5.2 -59.6938   -0.4343 5.2 -59.4343   -0.4343 4.8 -59.4343 LAYER bastion_bridge
+QUAD ld_black -0.2 4.8 -60   -0.2 5.2 -60   -0.2609 5.2 -59.6938   -0.2609 4.8 -59.6938 LAYER bastion_bridge
+TRI ld_black -1.2296 4.9228 -60.5543   -1.2296 4.9 -60.5543   -1 4.9 -60.6 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.9228 -60.5543   -1.4243 4.9879 -60.4243   -1.4243 4.9 -60.4243   -1.2296 4.9 -60.5543 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.9879 -60.4243   -1.5543 5.0852 -60.2296   -1.5543 4.9 -60.2296   -1.4243 4.9 -60.4243 LAYER bastion_bridge
+QUAD ld_black -1.5543 5.0852 -60.2296   -1.6 5.2 -60   -1.6 4.9 -60   -1.5543 4.9 -60.2296 LAYER bastion_bridge
+TRI ld_black -0.7704 4.9228 -60.5543   -1 4.9 -60.6   -0.7704 4.9 -60.5543 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.9228 -60.5543   -0.7704 4.9 -60.5543   -0.5757 4.9 -60.4243   -0.5757 4.9879 -60.4243 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.9879 -60.4243   -0.5757 4.9 -60.4243   -0.4457 4.9 -60.2296   -0.4457 5.0852 -60.2296 LAYER bastion_bridge
+QUAD ld_black -0.4457 5.0852 -60.2296   -0.4457 4.9 -60.2296   -0.4 4.9 -60   -0.4 5.2 -60 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.9 -59.7704   -1.6 4.9 -60   -1.6 5.2 -60   -1.5543 5.2 -59.7704 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.9 -59.5757   -1.5543 4.9 -59.7704   -1.5543 5.2 -59.7704   -1.4243 5.2 -59.5757 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.9 -59.4457   -1.4243 4.9 -59.5757   -1.4243 5.2 -59.5757   -1.2296 5.2 -59.4457 LAYER bastion_bridge
+QUAD ld_black -1 4.9 -59.4   -1.2296 4.9 -59.4457   -1.2296 5.2 -59.4457   -1 5.2 -59.4 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.9 -59.4457   -1 4.9 -59.4   -1 5.2 -59.4   -0.7704 5.2 -59.4457 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.9 -59.5757   -0.7704 4.9 -59.4457   -0.7704 5.2 -59.4457   -0.5757 5.2 -59.5757 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.9 -59.7704   -0.5757 4.9 -59.5757   -0.5757 5.2 -59.5757   -0.4457 5.2 -59.7704 LAYER bastion_bridge
+QUAD ld_black -0.4 4.9 -60   -0.4457 4.9 -59.7704   -0.4457 5.2 -59.7704   -0.4 5.2 -60 LAYER bastion_bridge
+QUAD ld_black -1.6 4.8 -60   -1.6 4.9 -60   -1.5543 4.9 -59.7704   -1.5543 4.8 -59.7704 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.8 -59.7704   -1.5543 4.9 -59.7704   -1.4243 4.9 -59.5757   -1.4243 4.8 -59.5757 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.8 -59.5757   -1.4243 4.9 -59.5757   -1.2296 4.9 -59.4457   -1.2296 4.8 -59.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.8 -59.4457   -1.2296 4.9 -59.4457   -1 4.9 -59.4   -1 4.8 -59.4 LAYER bastion_bridge
+QUAD ld_black -1 4.8 -59.4   -1 4.9 -59.4   -0.7704 4.9 -59.4457   -0.7704 4.8 -59.4457 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.8 -59.4457   -0.7704 4.9 -59.4457   -0.5757 4.9 -59.5757   -0.5757 4.8 -59.5757 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.8 -59.5757   -0.5757 4.9 -59.5757   -0.4457 4.9 -59.7704   -0.4457 4.8 -59.7704 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.8 -59.7704   -0.4457 4.9 -59.7704   -0.4 4.9 -60   -0.4 4.8 -60 LAYER bastion_bridge
+QUAD ld_black -0.4 4.8 -60   -0.4 4.9 -60   -0.4457 4.9 -60.2296   -0.4457 4.8 -60.2296 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.8 -60.2296   -0.4457 4.9 -60.2296   -0.5757 4.9 -60.4243   -0.5757 4.8 -60.4243 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.8 -60.4243   -0.5757 4.9 -60.4243   -0.7704 4.9 -60.5543   -0.7704 4.8 -60.5543 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.8 -60.5543   -0.7704 4.9 -60.5543   -1 4.9 -60.6   -1 4.8 -60.6 LAYER bastion_bridge
+QUAD ld_black -1 4.8 -60.6   -1 4.9 -60.6   -1.2296 4.9 -60.5543   -1.2296 4.8 -60.5543 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.8 -60.5543   -1.2296 4.9 -60.5543   -1.4243 4.9 -60.4243   -1.4243 4.8 -60.4243 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.8 -60.4243   -1.4243 4.9 -60.4243   -1.5543 4.9 -60.2296   -1.5543 4.8 -60.2296 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.8 -60.2296   -1.5543 4.9 -60.2296   -1.6 4.9 -60   -1.6 4.8 -60 LAYER bastion_bridge
+QUAD ld_black -2.6 5.2 -58.4   -2.6 5.2 -60   0.6 5.2 -60   0.6 5.2 -58.4 LAYER bastion_bridge
+QUAD ld_black -2.6 5.2 -58.4   0.6 5.2 -58.4   0.6 3.2 -58.4   -2.6 3.2 -58.4 LAYER bastion_bridge
+QUAD ld_black 0.6 3.6 -63.2   -2.6 3.6 -63.2   -2.6 3.6 -63.6   0.6 3.6 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.6 5.2 -60   -2.6 3.6 -63.2   0.6 3.6 -63.2   0.6 5.2 -60 LAYER bastion_bridge
+QUAD ld_black 0.6 3.2 -63.6   0.6 3.6 -63.6   -2.6 3.6 -63.6   -2.6 3.2 -63.6 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -58   1 5.6 -58   1 5.6 -60   -3 5.6 -60 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -58   -3 3.2 -58   1 3.2 -58   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -64   -3 3.2 -64   -3 3.6 -64   1 3.6 -64 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -58   -2.6 3.2 -58.4   0.6 3.2 -58.4   1 3.2 -58 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -58   0.6 3.2 -58.4   0.6 3.2 -63.6   1 3.2 -64 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -64   0.6 3.2 -63.6   -2.6 3.2 -63.6   -3 3.2 -64 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -64   -2.6 3.2 -63.6   -2.6 3.2 -58.4   -3 3.2 -58 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -58   -3 5.6 -58   -3 3.6 -64   -3 3.2 -64 LAYER bastion_bridge
+TRI ld_black -3 5.6 -58   -3 5.6 -60   -3 3.6 -64 LAYER bastion_bridge
+QUAD ld_black -2.6 3.2 -63.6   -2.6 3.6 -63.6   -2.6 3.6 -63.2   -2.6 3.2 -58.4 LAYER bastion_bridge
+QUAD ld_black -2.6 3.2 -58.4   -2.6 3.6 -63.2   -2.6 5.2 -60   -2.6 5.2 -58.4 LAYER bastion_bridge
+QUAD ld_black 0.6 3.2 -58.4   0.6 3.6 -63.2   0.6 3.6 -63.6   0.6 3.2 -63.6 LAYER bastion_bridge
+QUAD ld_black 0.6 3.6 -63.2   0.6 3.2 -58.4   0.6 5.2 -58.4   0.6 5.2 -60 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -64   1 3.6 -64   1 5.6 -58   1 3.2 -58 LAYER bastion_bridge
+TRI ld_black 1 3.6 -64   1 5.6 -60   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black -3 3.6 -64   -3 5.6 -60   1 5.6 -60   1 3.6 -64 LAYER bastion_bridge
+QUAD ld_black -5.5543 4.4 -57.7704   -5.6 4.4 -58   -5.6 5.2 -58   -5.5543 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black -5.4243 4.4 -57.5757   -5.5543 4.4 -57.7704   -5.5543 5.2 -57.7704   -5.4243 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black -5.2296 4.4 -57.4457   -5.4243 4.4 -57.5757   -5.4243 5.2 -57.5757   -5.2296 5.2 -57.4457 LAYER bastion_bridge
+QUAD ld_black -5 4.4 -57.4   -5.2296 4.4 -57.4457   -5.2296 5.2 -57.4457   -5 5.2 -57.4 LAYER bastion_bridge
+QUAD ld_black -4.7704 4.4 -57.4457   -5 4.4 -57.4   -5 5.2 -57.4   -4.7704 5.2 -57.4457 LAYER bastion_bridge
+QUAD ld_black -4.5757 4.4 -57.5757   -4.7704 4.4 -57.4457   -4.7704 5.2 -57.4457   -4.5757 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black -4.4457 4.4 -57.7704   -4.5757 4.4 -57.5757   -4.5757 5.2 -57.5757   -4.4457 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black -4.4 4.4 -58   -4.4457 4.4 -57.7704   -4.4457 5.2 -57.7704   -4.4 5.2 -58 LAYER bastion_bridge
+QUAD ld_black -5.5543 4.4 -58.2296   -5.5543 4.6 -58.2296   -5.6 4.6 -58   -5.6 4.4 -58 LAYER bastion_bridge
+QUAD ld_black -5.4243 4.4 -58.4243   -5.4243 4.6 -58.4243   -5.5543 4.6 -58.2296   -5.5543 4.4 -58.2296 LAYER bastion_bridge
+QUAD ld_black -5.2296 4.4 -58.5543   -5.2296 4.6 -58.5543   -5.4243 4.6 -58.4243   -5.4243 4.4 -58.4243 LAYER bastion_bridge
+QUAD ld_black -5 4.4 -58.6   -5 4.6 -58.6   -5.2296 4.6 -58.5543   -5.2296 4.4 -58.5543 LAYER bastion_bridge
+QUAD ld_black -4.7704 4.4 -58.5543   -4.7704 4.6 -58.5543   -5 4.6 -58.6   -5 4.4 -58.6 LAYER bastion_bridge
+QUAD ld_black -4.5757 4.4 -58.4243   -4.5757 4.6 -58.4243   -4.7704 4.6 -58.5543   -4.7704 4.4 -58.5543 LAYER bastion_bridge
+QUAD ld_black -4.4457 4.4 -58.2296   -4.4457 4.6 -58.2296   -4.5757 4.6 -58.4243   -4.5757 4.4 -58.4243 LAYER bastion_bridge
+QUAD ld_black -4.4 4.4 -58   -4.4 4.6 -58   -4.4457 4.6 -58.2296   -4.4457 4.4 -58.2296 LAYER bastion_bridge
+TRI ld_black -5.2296 4.6457 -58.5543   -5.2296 4.6 -58.5543   -5 4.6 -58.6 LAYER bastion_bridge
+QUAD ld_black -5.2296 4.6457 -58.5543   -5.4243 4.7757 -58.4243   -5.4243 4.6 -58.4243   -5.2296 4.6 -58.5543 LAYER bastion_bridge
+QUAD ld_black -5.4243 4.7757 -58.4243   -5.5543 4.9704 -58.2296   -5.5543 4.6 -58.2296   -5.4243 4.6 -58.4243 LAYER bastion_bridge
+QUAD ld_black -5.5543 4.9704 -58.2296   -5.6 5.2 -58   -5.6 4.6 -58   -5.5543 4.6 -58.2296 LAYER bastion_bridge
+TRI ld_black -4.7704 4.6457 -58.5543   -5 4.6 -58.6   -4.7704 4.6 -58.5543 LAYER bastion_bridge
+QUAD ld_black -4.7704 4.6457 -58.5543   -4.7704 4.6 -58.5543   -4.5757 4.6 -58.4243   -4.5757 4.7757 -58.4243 LAYER bastion_bridge
+QUAD ld_black -4.5757 4.7757 -58.4243   -4.5757 4.6 -58.4243   -4.4457 4.6 -58.2296   -4.4457 4.9704 -58.2296 LAYER bastion_bridge
+QUAD ld_black -4.4457 4.9704 -58.2296   -4.4457 4.6 -58.2296   -4.4 4.6 -58   -4.4 5.2 -58 LAYER bastion_bridge
+QUAD ld_black -5.7391 4.4 -57.6938   -5.7391 5.2 -57.6938   -5.8 5.2 -58   -5.8 4.4 -58 LAYER bastion_bridge
+QUAD ld_black -5.5657 4.4 -57.4343   -5.5657 5.2 -57.4343   -5.7391 5.2 -57.6938   -5.7391 4.4 -57.6938 LAYER bastion_bridge
+QUAD ld_black -5.3062 4.4 -57.2609   -5.3062 5.2 -57.2609   -5.5657 5.2 -57.4343   -5.5657 4.4 -57.4343 LAYER bastion_bridge
+QUAD ld_black -5 4.4 -57.2   -5 5.2 -57.2   -5.3062 5.2 -57.2609   -5.3062 4.4 -57.2609 LAYER bastion_bridge
+QUAD ld_black -4.6938 4.4 -57.2609   -4.6938 5.2 -57.2609   -5 5.2 -57.2   -5 4.4 -57.2 LAYER bastion_bridge
+QUAD ld_black -4.4343 4.4 -57.4343   -4.4343 5.2 -57.4343   -4.6938 5.2 -57.2609   -4.6938 4.4 -57.2609 LAYER bastion_bridge
+QUAD ld_black -4.2609 4.4 -57.6938   -4.2609 5.2 -57.6938   -4.4343 5.2 -57.4343   -4.4343 4.4 -57.4343 LAYER bastion_bridge
+QUAD ld_black -4.2 4.4 -58   -4.2 5.2 -58   -4.2609 5.2 -57.6938   -4.2609 4.4 -57.6938 LAYER bastion_bridge
+TRI ld_black -5.3062 4.4609 -58.7391   -5 4.4 -58.8   -5.3062 4.4 -58.7391 LAYER bastion_bridge
+QUAD ld_black -5.3062 4.4609 -58.7391   -5.3062 4.4 -58.7391   -5.5657 4.4 -58.5657   -5.5657 4.6343 -58.5657 LAYER bastion_bridge
+QUAD ld_black -5.5657 4.6343 -58.5657   -5.5657 4.4 -58.5657   -5.7391 4.4 -58.3062   -5.7391 4.8938 -58.3062 LAYER bastion_bridge
+QUAD ld_black -5.7391 4.8938 -58.3062   -5.7391 4.4 -58.3062   -5.8 4.4 -58   -5.8 5.2 -58 LAYER bastion_bridge
+TRI ld_black -4.6938 4.4609 -58.7391   -4.6938 4.4 -58.7391   -5 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black -4.6938 4.4609 -58.7391   -4.4343 4.6343 -58.5657   -4.4343 4.4 -58.5657   -4.6938 4.4 -58.7391 LAYER bastion_bridge
+QUAD ld_black -4.4343 4.6343 -58.5657   -4.2609 4.8938 -58.3062   -4.2609 4.4 -58.3062   -4.4343 4.4 -58.5657 LAYER bastion_bridge
+QUAD ld_black -4.2609 4.8938 -58.3062   -4.2 5.2 -58   -4.2 4.4 -58   -4.2609 4.4 -58.3062 LAYER bastion_bridge
+QUAD ld_black -5.5543 5.2 -57.7704   -5.6 5.2 -58   -4.4 5.2 -58   -4.4457 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black -5.4243 5.2 -57.5757   -5.5543 5.2 -57.7704   -4.4457 5.2 -57.7704   -4.5757 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black -5.2296 5.2 -57.4457   -5.4243 5.2 -57.5757   -4.5757 5.2 -57.5757   -4.7704 5.2 -57.4457 LAYER bastion_bridge
+TRI ld_black -5 5.2 -57.4   -5.2296 5.2 -57.4457   -4.7704 5.2 -57.4457 LAYER bastion_bridge
+TRI ld_black -5.7391 5.2 -57.6938   -5.8 5.2 -57.2   -5.8 5.2 -58 LAYER bastion_bridge
+TRI ld_black -5.5657 5.2 -57.4343   -5.8 5.2 -57.2   -5.7391 5.2 -57.6938 LAYER bastion_bridge
+TRI ld_black -5.3062 5.2 -57.2609   -5.8 5.2 -57.2   -5.5657 5.2 -57.4343 LAYER bastion_bridge
+TRI ld_black -5 5.2 -57.2   -5.8 5.2 -57.2   -5.3062 5.2 -57.2609 LAYER bastion_bridge
+TRI ld_black -4.6938 5.2 -57.2609   -4.2 5.2 -57.2   -5 5.2 -57.2 LAYER bastion_bridge
+TRI ld_black -4.4343 5.2 -57.4343   -4.2 5.2 -57.2   -4.6938 5.2 -57.2609 LAYER bastion_bridge
+TRI ld_black -4.2609 5.2 -57.6938   -4.2 5.2 -57.2   -4.4343 5.2 -57.4343 LAYER bastion_bridge
+TRI ld_black -4.2 5.2 -58   -4.2 5.2 -57.2   -4.2609 5.2 -57.6938 LAYER bastion_bridge
+QUAD ld_black -5.5543 4.9704 -58.2296   -4.4457 4.9704 -58.2296   -4.4 5.2 -58   -5.6 5.2 -58 LAYER bastion_bridge
+QUAD ld_black -5.4243 4.7757 -58.4243   -4.5757 4.7757 -58.4243   -4.4457 4.9704 -58.2296   -5.5543 4.9704 -58.2296 LAYER bastion_bridge
+QUAD ld_black -5.2296 4.6457 -58.5543   -4.7704 4.6457 -58.5543   -4.5757 4.7757 -58.4243   -5.4243 4.7757 -58.4243 LAYER bastion_bridge
+TRI ld_black -5 4.6 -58.6   -4.7704 4.6457 -58.5543   -5.2296 4.6457 -58.5543 LAYER bastion_bridge
+TRI ld_black -5.7391 4.8938 -58.3062   -5.8 5.2 -58   -5.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -5.5657 4.6343 -58.5657   -5.7391 4.8938 -58.3062   -5.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -5.3062 4.4609 -58.7391   -5.5657 4.6343 -58.5657   -5.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -5 4.4 -58.8   -5.3062 4.4609 -58.7391   -5.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -4.6938 4.4609 -58.7391   -5 4.4 -58.8   -4.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -4.4343 4.6343 -58.5657   -4.6938 4.4609 -58.7391   -4.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -4.2609 4.8938 -58.3062   -4.4343 4.6343 -58.5657   -4.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black -4.2 5.2 -58   -4.2609 4.8938 -58.3062   -4.2 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black -3.4 5.2 -56.4   -3.4 3.2 -56.4   -6.6 3.2 -56.4   -6.6 5.2 -56.4 LAYER bastion_bridge
+QUAD ld_black -6.6 5.2 -56.4   -6.6 3.2 -56.4   -6.6 3.2 -58   -6.6 5.2 -58 LAYER bastion_bridge
+QUAD ld_black -3.4 3.2 -56.4   -3.4 5.2 -56.4   -3.4 5.2 -58   -3.4 3.2 -58 LAYER bastion_bridge
+QUAD ld_black -4.2 5.2 -57.2   -4.2 5.2 -58   -3.4 5.2 -58   -3.4 5.2 -56.4 LAYER bastion_bridge
+QUAD ld_black -5.8 5.2 -58   -5.8 5.2 -57.2   -6.6 5.2 -56.4   -6.6 5.2 -58 LAYER bastion_bridge
+QUAD ld_black -6.6 5.2 -56.4   -5.8 5.2 -57.2   -5 5.2 -57.2   -3.4 5.2 -56.4 LAYER bastion_bridge
+TRI ld_black -4.2 5.2 -57.2   -3.4 5.2 -56.4   -5 5.2 -57.2 LAYER bastion_bridge
+QUAD ld_black -6.6 3.2 -59.6   -3.4 3.2 -59.6   -3.4 3.6 -59.6   -6.6 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -5.8 4.4 -58.8   -5.8 5.2 -58   -6.6 5.2 -58   -6.6 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -5 4.4 -58.8   -5.8 4.4 -58.8   -6.6 3.6 -59.6   -3.4 3.6 -59.6 LAYER bastion_bridge
+TRI ld_black -5 4.4 -58.8   -3.4 3.6 -59.6   -4.2 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black -3.4 3.6 -59.6   -3.4 5.2 -58   -4.2 5.2 -58   -4.2 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black -6.6 5.2 -58   -6.6 3.2 -58   -6.6 3.2 -59.6   -6.6 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -3.4 3.2 -59.6   -3.4 3.2 -58   -3.4 5.2 -58   -3.4 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -7 5.6 -56   -3 5.6 -56   -3 5.6 -58   -7 5.6 -58 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -56   -3 3.2 -56   -3 3.2 -58   -3 5.6 -58 LAYER bastion_bridge
+QUAD ld_black -7 5.6 -58   -7 3.2 -58   -7 3.2 -56   -7 5.6 -56 LAYER bastion_bridge
+QUAD ld_black -7 5.6 -56   -7 3.2 -56   -3 3.2 -56   -3 5.6 -56 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -60   -7 3.2 -60   -7 3.6 -60   -3 3.6 -60 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -58   -7 5.6 -58   -7 3.6 -60   -7 3.2 -60 LAYER bastion_bridge
+QUAD ld_black -3 3.6 -60   -3 5.6 -58   -3 3.2 -58   -3 3.2 -60 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -60   -3.4 3.2 -59.6   -6.6 3.2 -59.6   -7 3.2 -60 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -60   -6.6 3.2 -59.6   -6.6 3.2 -58   -7 3.2 -58 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -58   -6.6 3.2 -58   -6.6 3.2 -56.4   -7 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -58   -3.4 3.2 -58   -3.4 3.2 -59.6   -3 3.2 -60 LAYER bastion_bridge
+QUAD ld_black -3.4 3.2 -56.4   -3.4 3.2 -58   -3 3.2 -58   -3 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -6.6 3.2 -56.4   -3.4 3.2 -56.4   -3 3.2 -56   -7 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -7 3.6 -60   -7 5.6 -58   -3 5.6 -58   -3 3.6 -60 LAYER bastion_bridge
+QUAD ld_black 2.4457 4.4 -57.7704   2.4 4.4 -58   2.4 5.2 -58   2.4457 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black 2.5757 4.4 -57.5757   2.4457 4.4 -57.7704   2.4457 5.2 -57.7704   2.5757 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black 2.7704 4.4 -57.4457   2.5757 4.4 -57.5757   2.5757 5.2 -57.5757   2.7704 5.2 -57.4457 LAYER bastion_bridge
+QUAD ld_black 3 4.4 -57.4   2.7704 4.4 -57.4457   2.7704 5.2 -57.4457   3 5.2 -57.4 LAYER bastion_bridge
+QUAD ld_black 3.2296 4.4 -57.4457   3 4.4 -57.4   3 5.2 -57.4   3.2296 5.2 -57.4457 LAYER bastion_bridge
+QUAD ld_black 3.4243 4.4 -57.5757   3.2296 4.4 -57.4457   3.2296 5.2 -57.4457   3.4243 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black 3.5543 4.4 -57.7704   3.4243 4.4 -57.5757   3.4243 5.2 -57.5757   3.5543 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black 3.6 4.4 -58   3.5543 4.4 -57.7704   3.5543 5.2 -57.7704   3.6 5.2 -58 LAYER bastion_bridge
+QUAD ld_black 2.4457 4.4 -58.2296   2.4457 4.6 -58.2296   2.4 4.6 -58   2.4 4.4 -58 LAYER bastion_bridge
+QUAD ld_black 2.5757 4.4 -58.4243   2.5757 4.6 -58.4243   2.4457 4.6 -58.2296   2.4457 4.4 -58.2296 LAYER bastion_bridge
+QUAD ld_black 2.7704 4.4 -58.5543   2.7704 4.6 -58.5543   2.5757 4.6 -58.4243   2.5757 4.4 -58.4243 LAYER bastion_bridge
+QUAD ld_black 3 4.4 -58.6   3 4.6 -58.6   2.7704 4.6 -58.5543   2.7704 4.4 -58.5543 LAYER bastion_bridge
+QUAD ld_black 3.2296 4.4 -58.5543   3.2296 4.6 -58.5543   3 4.6 -58.6   3 4.4 -58.6 LAYER bastion_bridge
+QUAD ld_black 3.4243 4.4 -58.4243   3.4243 4.6 -58.4243   3.2296 4.6 -58.5543   3.2296 4.4 -58.5543 LAYER bastion_bridge
+QUAD ld_black 3.5543 4.4 -58.2296   3.5543 4.6 -58.2296   3.4243 4.6 -58.4243   3.4243 4.4 -58.4243 LAYER bastion_bridge
+QUAD ld_black 3.6 4.4 -58   3.6 4.6 -58   3.5543 4.6 -58.2296   3.5543 4.4 -58.2296 LAYER bastion_bridge
+TRI ld_black 2.7704 4.6457 -58.5543   2.7704 4.6 -58.5543   3 4.6 -58.6 LAYER bastion_bridge
+QUAD ld_black 2.7704 4.6457 -58.5543   2.5757 4.7757 -58.4243   2.5757 4.6 -58.4243   2.7704 4.6 -58.5543 LAYER bastion_bridge
+QUAD ld_black 2.5757 4.7757 -58.4243   2.4457 4.9704 -58.2296   2.4457 4.6 -58.2296   2.5757 4.6 -58.4243 LAYER bastion_bridge
+QUAD ld_black 2.4457 4.9704 -58.2296   2.4 5.2 -58   2.4 4.6 -58   2.4457 4.6 -58.2296 LAYER bastion_bridge
+TRI ld_black 3.2296 4.6457 -58.5543   3 4.6 -58.6   3.2296 4.6 -58.5543 LAYER bastion_bridge
+QUAD ld_black 3.2296 4.6457 -58.5543   3.2296 4.6 -58.5543   3.4243 4.6 -58.4243   3.4243 4.7757 -58.4243 LAYER bastion_bridge
+QUAD ld_black 3.4243 4.7757 -58.4243   3.4243 4.6 -58.4243   3.5543 4.6 -58.2296   3.5543 4.9704 -58.2296 LAYER bastion_bridge
+QUAD ld_black 3.5543 4.9704 -58.2296   3.5543 4.6 -58.2296   3.6 4.6 -58   3.6 5.2 -58 LAYER bastion_bridge
+QUAD ld_black 2.2609 4.4 -57.6938   2.2609 5.2 -57.6938   2.2 5.2 -58   2.2 4.4 -58 LAYER bastion_bridge
+QUAD ld_black 2.4343 4.4 -57.4343   2.4343 5.2 -57.4343   2.2609 5.2 -57.6938   2.2609 4.4 -57.6938 LAYER bastion_bridge
+QUAD ld_black 2.6938 4.4 -57.2609   2.6938 5.2 -57.2609   2.4343 5.2 -57.4343   2.4343 4.4 -57.4343 LAYER bastion_bridge
+QUAD ld_black 3 4.4 -57.2   3 5.2 -57.2   2.6938 5.2 -57.2609   2.6938 4.4 -57.2609 LAYER bastion_bridge
+QUAD ld_black 3.3062 4.4 -57.2609   3.3062 5.2 -57.2609   3 5.2 -57.2   3 4.4 -57.2 LAYER bastion_bridge
+QUAD ld_black 3.5657 4.4 -57.4343   3.5657 5.2 -57.4343   3.3062 5.2 -57.2609   3.3062 4.4 -57.2609 LAYER bastion_bridge
+QUAD ld_black 3.7391 4.4 -57.6938   3.7391 5.2 -57.6938   3.5657 5.2 -57.4343   3.5657 4.4 -57.4343 LAYER bastion_bridge
+QUAD ld_black 3.8 4.4 -58   3.8 5.2 -58   3.7391 5.2 -57.6938   3.7391 4.4 -57.6938 LAYER bastion_bridge
+TRI ld_black 2.6938 4.4609 -58.7391   3 4.4 -58.8   2.6938 4.4 -58.7391 LAYER bastion_bridge
+QUAD ld_black 2.6938 4.4609 -58.7391   2.6938 4.4 -58.7391   2.4343 4.4 -58.5657   2.4343 4.6343 -58.5657 LAYER bastion_bridge
+QUAD ld_black 2.4343 4.6343 -58.5657   2.4343 4.4 -58.5657   2.2609 4.4 -58.3062   2.2609 4.8938 -58.3062 LAYER bastion_bridge
+QUAD ld_black 2.2609 4.8938 -58.3062   2.2609 4.4 -58.3062   2.2 4.4 -58   2.2 5.2 -58 LAYER bastion_bridge
+TRI ld_black 3.3062 4.4609 -58.7391   3.3062 4.4 -58.7391   3 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black 3.3062 4.4609 -58.7391   3.5657 4.6343 -58.5657   3.5657 4.4 -58.5657   3.3062 4.4 -58.7391 LAYER bastion_bridge
+QUAD ld_black 3.5657 4.6343 -58.5657   3.7391 4.8938 -58.3062   3.7391 4.4 -58.3062   3.5657 4.4 -58.5657 LAYER bastion_bridge
+QUAD ld_black 3.7391 4.8938 -58.3062   3.8 5.2 -58   3.8 4.4 -58   3.7391 4.4 -58.3062 LAYER bastion_bridge
+QUAD ld_black 2.4457 5.2 -57.7704   2.4 5.2 -58   3.6 5.2 -58   3.5543 5.2 -57.7704 LAYER bastion_bridge
+QUAD ld_black 2.5757 5.2 -57.5757   2.4457 5.2 -57.7704   3.5543 5.2 -57.7704   3.4243 5.2 -57.5757 LAYER bastion_bridge
+QUAD ld_black 2.7704 5.2 -57.4457   2.5757 5.2 -57.5757   3.4243 5.2 -57.5757   3.2296 5.2 -57.4457 LAYER bastion_bridge
+TRI ld_black 3 5.2 -57.4   2.7704 5.2 -57.4457   3.2296 5.2 -57.4457 LAYER bastion_bridge
+TRI ld_black 2.2609 5.2 -57.6938   2.2 5.2 -57.2   2.2 5.2 -58 LAYER bastion_bridge
+TRI ld_black 2.4343 5.2 -57.4343   2.2 5.2 -57.2   2.2609 5.2 -57.6938 LAYER bastion_bridge
+TRI ld_black 2.6938 5.2 -57.2609   2.2 5.2 -57.2   2.4343 5.2 -57.4343 LAYER bastion_bridge
+TRI ld_black 3 5.2 -57.2   2.2 5.2 -57.2   2.6938 5.2 -57.2609 LAYER bastion_bridge
+TRI ld_black 3.3062 5.2 -57.2609   3.8 5.2 -57.2   3 5.2 -57.2 LAYER bastion_bridge
+TRI ld_black 3.5657 5.2 -57.4343   3.8 5.2 -57.2   3.3062 5.2 -57.2609 LAYER bastion_bridge
+TRI ld_black 3.7391 5.2 -57.6938   3.8 5.2 -57.2   3.5657 5.2 -57.4343 LAYER bastion_bridge
+TRI ld_black 3.8 5.2 -58   3.8 5.2 -57.2   3.7391 5.2 -57.6938 LAYER bastion_bridge
+QUAD ld_black 2.4457 4.9704 -58.2296   3.5543 4.9704 -58.2296   3.6 5.2 -58   2.4 5.2 -58 LAYER bastion_bridge
+QUAD ld_black 2.5757 4.7757 -58.4243   3.4243 4.7757 -58.4243   3.5543 4.9704 -58.2296   2.4457 4.9704 -58.2296 LAYER bastion_bridge
+QUAD ld_black 2.7704 4.6457 -58.5543   3.2296 4.6457 -58.5543   3.4243 4.7757 -58.4243   2.5757 4.7757 -58.4243 LAYER bastion_bridge
+TRI ld_black 3 4.6 -58.6   3.2296 4.6457 -58.5543   2.7704 4.6457 -58.5543 LAYER bastion_bridge
+TRI ld_black 2.2609 4.8938 -58.3062   2.2 5.2 -58   2.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 2.4343 4.6343 -58.5657   2.2609 4.8938 -58.3062   2.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 2.6938 4.4609 -58.7391   2.4343 4.6343 -58.5657   2.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 3 4.4 -58.8   2.6938 4.4609 -58.7391   2.2 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 3.3062 4.4609 -58.7391   3 4.4 -58.8   3.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 3.5657 4.6343 -58.5657   3.3062 4.4609 -58.7391   3.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 3.7391 4.8938 -58.3062   3.5657 4.6343 -58.5657   3.8 4.4 -58.8 LAYER bastion_bridge
+TRI ld_black 3.8 5.2 -58   3.7391 4.8938 -58.3062   3.8 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black 4.6 5.2 -56.4   4.6 3.2 -56.4   1.4 3.2 -56.4   1.4 5.2 -56.4 LAYER bastion_bridge
+QUAD ld_black 1.4 5.2 -56.4   1.4 3.2 -56.4   1.4 3.2 -58   1.4 5.2 -58 LAYER bastion_bridge
+QUAD ld_black 4.6 3.2 -56.4   4.6 5.2 -56.4   4.6 5.2 -58   4.6 3.2 -58 LAYER bastion_bridge
+QUAD ld_black 3.8 5.2 -57.2   3.8 5.2 -58   4.6 5.2 -58   4.6 5.2 -56.4 LAYER bastion_bridge
+QUAD ld_black 2.2 5.2 -58   2.2 5.2 -57.2   1.4 5.2 -56.4   1.4 5.2 -58 LAYER bastion_bridge
+QUAD ld_black 1.4 5.2 -56.4   2.2 5.2 -57.2   3 5.2 -57.2   4.6 5.2 -56.4 LAYER bastion_bridge
+TRI ld_black 3.8 5.2 -57.2   4.6 5.2 -56.4   3 5.2 -57.2 LAYER bastion_bridge
+QUAD ld_black 1.4 3.2 -59.6   4.6 3.2 -59.6   4.6 3.6 -59.6   1.4 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black 2.2 4.4 -58.8   2.2 5.2 -58   1.4 5.2 -58   1.4 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black 3 4.4 -58.8   2.2 4.4 -58.8   1.4 3.6 -59.6   4.6 3.6 -59.6 LAYER bastion_bridge
+TRI ld_black 3 4.4 -58.8   4.6 3.6 -59.6   3.8 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black 4.6 3.6 -59.6   4.6 5.2 -58   3.8 5.2 -58   3.8 4.4 -58.8 LAYER bastion_bridge
+QUAD ld_black 1.4 5.2 -58   1.4 3.2 -58   1.4 3.2 -59.6   1.4 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black 4.6 3.2 -59.6   4.6 3.2 -58   4.6 5.2 -58   4.6 3.6 -59.6 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -56   5 5.6 -56   5 5.6 -58   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 5 5.6 -56   5 3.2 -56   5 3.2 -58   5 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -58   1 3.2 -58   1 3.2 -56   1 5.6 -56 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -56   1 3.2 -56   5 3.2 -56   5 5.6 -56 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -60   1 3.2 -60   1 3.6 -60   5 3.6 -60 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -58   1 5.6 -58   1 3.6 -60   1 3.2 -60 LAYER bastion_bridge
+QUAD ld_black 5 3.6 -60   5 5.6 -58   5 3.2 -58   5 3.2 -60 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -60   4.6 3.2 -59.6   1.4 3.2 -59.6   1 3.2 -60 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -60   1.4 3.2 -59.6   1.4 3.2 -58   1 3.2 -58 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -58   1.4 3.2 -58   1.4 3.2 -56.4   1 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -58   4.6 3.2 -58   4.6 3.2 -59.6   5 3.2 -60 LAYER bastion_bridge
+QUAD ld_black 4.6 3.2 -56.4   4.6 3.2 -58   5 3.2 -58   5 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 1.4 3.2 -56.4   4.6 3.2 -56.4   5 3.2 -56   1 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 1 3.6 -60   1 5.6 -58   5 5.6 -58   5 3.6 -60 LAYER bastion_bridge
+TRI ld_black -5.8469 4.8304 -53.6304   -6 4.8 -53.6   -5.8469 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black -5.8469 4.8304 -53.6304   -5.8469 4.8 -53.6304   -5.7172 4.8 -53.7172   -5.7172 4.9172 -53.7172 LAYER bastion_bridge
+QUAD ld_black -5.7172 4.9172 -53.7172   -5.7172 4.8 -53.7172   -5.6304 4.8 -53.8469   -5.6304 5.0469 -53.8469 LAYER bastion_bridge
+QUAD ld_black -5.6304 5.0469 -53.8469   -5.6304 4.8 -53.8469   -5.6 4.8 -54   -5.6 5.2 -54 LAYER bastion_bridge
+TRI ld_black -6.1531 4.8304 -53.6304   -6.1531 4.8 -53.6304   -6 4.8 -53.6 LAYER bastion_bridge
+QUAD ld_black -6.1531 4.8304 -53.6304   -6.2828 4.9172 -53.7172   -6.2828 4.8 -53.7172   -6.1531 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black -6.2828 4.9172 -53.7172   -6.3696 5.0469 -53.8469   -6.3696 4.8 -53.8469   -6.2828 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black -6.3696 5.0469 -53.8469   -6.4 5.2 -54   -6.4 4.8 -54   -6.3696 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black -5.6304 3.6 -54.1531   -5.6304 5.2 -54.1531   -5.6 5.2 -54   -5.6 3.6 -54 LAYER bastion_bridge
+QUAD ld_black -5.7172 3.6 -54.2828   -5.7172 5.2 -54.2828   -5.6304 5.2 -54.1531   -5.6304 3.6 -54.1531 LAYER bastion_bridge
+QUAD ld_black -5.8469 3.6 -54.3696   -5.8469 5.2 -54.3696   -5.7172 5.2 -54.2828   -5.7172 3.6 -54.2828 LAYER bastion_bridge
+QUAD ld_black -6 3.6 -54.4   -6 5.2 -54.4   -5.8469 5.2 -54.3696   -5.8469 3.6 -54.3696 LAYER bastion_bridge
+QUAD ld_black -6.1531 3.6 -54.3696   -6.1531 5.2 -54.3696   -6 5.2 -54.4   -6 3.6 -54.4 LAYER bastion_bridge
+QUAD ld_black -6.2828 3.6 -54.2828   -6.2828 5.2 -54.2828   -6.1531 5.2 -54.3696   -6.1531 3.6 -54.3696 LAYER bastion_bridge
+QUAD ld_black -6.3696 3.6 -54.1531   -6.3696 5.2 -54.1531   -6.2828 5.2 -54.2828   -6.2828 3.6 -54.2828 LAYER bastion_bridge
+QUAD ld_black -6.4 3.6 -54   -6.4 5.2 -54   -6.3696 5.2 -54.1531   -6.3696 3.6 -54.1531 LAYER bastion_bridge
+QUAD ld_black -5.6304 3.6 -53.8469   -5.6 3.6 -54   -5.6 4.8 -54   -5.6304 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black -5.7172 3.6 -53.7172   -5.6304 3.6 -53.8469   -5.6304 4.8 -53.8469   -5.7172 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black -5.8469 3.6 -53.6304   -5.7172 3.6 -53.7172   -5.7172 4.8 -53.7172   -5.8469 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black -6 3.6 -53.6   -5.8469 3.6 -53.6304   -5.8469 4.8 -53.6304   -6 4.8 -53.6 LAYER bastion_bridge
+QUAD ld_black -6.1531 3.6 -53.6304   -6 3.6 -53.6   -6 4.8 -53.6   -6.1531 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black -6.2828 3.6 -53.7172   -6.1531 3.6 -53.6304   -6.1531 4.8 -53.6304   -6.2828 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black -6.3696 3.6 -53.8469   -6.2828 3.6 -53.7172   -6.2828 4.8 -53.7172   -6.3696 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black -6.4 3.6 -54   -6.3696 3.6 -53.8469   -6.3696 4.8 -53.8469   -6.4 4.8 -54 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -56   -5.4 3.2 -55.6   -6.6 3.2 -55.6   -7 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -56   -6.6 3.2 -55.6   -6.6 3.2 -52.4   -7 3.2 -52 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -52   -6.6 3.2 -52.4   -5.4 3.2 -52.4   -5 3.2 -52 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -52   -5.4 3.2 -52.4   -5.4 3.2 -55.6   -5 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -5.4 5.2 -55.6   -5.4 5.2 -54   -6.6 5.2 -54   -6.6 5.2 -55.6 LAYER bastion_bridge
+QUAD ld_black -5 5.6 -54   -5 5.6 -56   -7 5.6 -56   -7 5.6 -54 LAYER bastion_bridge
+QUAD ld_black -7 3.2 -56   -7 5.6 -56   -5 5.6 -56   -5 3.2 -56 LAYER bastion_bridge
+QUAD ld_black -5.4 3.2 -55.6   -5.4 5.2 -55.6   -6.6 5.2 -55.6   -6.6 3.2 -55.6 LAYER bastion_bridge
+QUAD ld_black -5.4 3.6 -52.4   -5.4 3.2 -52.4   -6.6 3.2 -52.4   -6.6 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -52   -5 3.6 -52   -7 3.6 -52   -7 3.2 -52 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -56   -5 5.6 -56   -5 3.6 -52   -5 3.2 -52 LAYER bastion_bridge
+TRI ld_black -5 5.6 -56   -5 5.6 -54   -5 3.6 -52 LAYER bastion_bridge
+QUAD ld_black -5.4 3.6 -52.4   -5.4 5.2 -55.6   -5.4 3.2 -55.6   -5.4 3.2 -52.4 LAYER bastion_bridge
+TRI ld_black -5.4 3.6 -52.4   -5.4 5.2 -54   -5.4 5.2 -55.6 LAYER bastion_bridge
+QUAD ld_black -6.6 3.2 -55.6   -6.6 5.2 -55.6   -6.6 3.6 -52.4   -6.6 3.2 -52.4 LAYER bastion_bridge
+TRI ld_black -6.6 5.2 -55.6   -6.6 5.2 -54   -6.6 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black -7 3.6 -52   -7 5.6 -56   -7 3.2 -56   -7 3.2 -52 LAYER bastion_bridge
+TRI ld_black -7 3.6 -52   -7 5.6 -54   -7 5.6 -56 LAYER bastion_bridge
+QUAD ld_black -6.6 5.2 -54   -5.4 5.2 -54   -5.4 3.6 -52.4   -6.6 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black -5 3.6 -52   -5 5.6 -54   -7 5.6 -54   -7 3.6 -52 LAYER bastion_bridge
+TRI ld_black 4.1531 4.8304 -53.6304   4 4.8 -53.6   4.1531 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black 4.1531 4.8304 -53.6304   4.1531 4.8 -53.6304   4.2828 4.8 -53.7172   4.2828 4.9172 -53.7172 LAYER bastion_bridge
+QUAD ld_black 4.2828 4.9172 -53.7172   4.2828 4.8 -53.7172   4.3696 4.8 -53.8469   4.3696 5.0469 -53.8469 LAYER bastion_bridge
+QUAD ld_black 4.3696 5.0469 -53.8469   4.3696 4.8 -53.8469   4.4 4.8 -54   4.4 5.2 -54 LAYER bastion_bridge
+TRI ld_black 3.8469 4.8304 -53.6304   3.8469 4.8 -53.6304   4 4.8 -53.6 LAYER bastion_bridge
+QUAD ld_black 3.8469 4.8304 -53.6304   3.7172 4.9172 -53.7172   3.7172 4.8 -53.7172   3.8469 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black 3.7172 4.9172 -53.7172   3.6304 5.0469 -53.8469   3.6304 4.8 -53.8469   3.7172 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black 3.6304 5.0469 -53.8469   3.6 5.2 -54   3.6 4.8 -54   3.6304 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black 4.3696 3.6 -54.1531   4.3696 5.2 -54.1531   4.4 5.2 -54   4.4 3.6 -54 LAYER bastion_bridge
+QUAD ld_black 4.2828 3.6 -54.2828   4.2828 5.2 -54.2828   4.3696 5.2 -54.1531   4.3696 3.6 -54.1531 LAYER bastion_bridge
+QUAD ld_black 4.1531 3.6 -54.3696   4.1531 5.2 -54.3696   4.2828 5.2 -54.2828   4.2828 3.6 -54.2828 LAYER bastion_bridge
+QUAD ld_black 4 3.6 -54.4   4 5.2 -54.4   4.1531 5.2 -54.3696   4.1531 3.6 -54.3696 LAYER bastion_bridge
+QUAD ld_black 3.8469 3.6 -54.3696   3.8469 5.2 -54.3696   4 5.2 -54.4   4 3.6 -54.4 LAYER bastion_bridge
+QUAD ld_black 3.7172 3.6 -54.2828   3.7172 5.2 -54.2828   3.8469 5.2 -54.3696   3.8469 3.6 -54.3696 LAYER bastion_bridge
+QUAD ld_black 3.6304 3.6 -54.1531   3.6304 5.2 -54.1531   3.7172 5.2 -54.2828   3.7172 3.6 -54.2828 LAYER bastion_bridge
+QUAD ld_black 3.6 3.6 -54   3.6 5.2 -54   3.6304 5.2 -54.1531   3.6304 3.6 -54.1531 LAYER bastion_bridge
+QUAD ld_black 4.3696 3.6 -53.8469   4.4 3.6 -54   4.4 4.8 -54   4.3696 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black 4.2828 3.6 -53.7172   4.3696 3.6 -53.8469   4.3696 4.8 -53.8469   4.2828 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black 4.1531 3.6 -53.6304   4.2828 3.6 -53.7172   4.2828 4.8 -53.7172   4.1531 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black 4 3.6 -53.6   4.1531 3.6 -53.6304   4.1531 4.8 -53.6304   4 4.8 -53.6 LAYER bastion_bridge
+QUAD ld_black 3.8469 3.6 -53.6304   4 3.6 -53.6   4 4.8 -53.6   3.8469 4.8 -53.6304 LAYER bastion_bridge
+QUAD ld_black 3.7172 3.6 -53.7172   3.8469 3.6 -53.6304   3.8469 4.8 -53.6304   3.7172 4.8 -53.7172 LAYER bastion_bridge
+QUAD ld_black 3.6304 3.6 -53.8469   3.7172 3.6 -53.7172   3.7172 4.8 -53.7172   3.6304 4.8 -53.8469 LAYER bastion_bridge
+QUAD ld_black 3.6 3.6 -54   3.6304 3.6 -53.8469   3.6304 4.8 -53.8469   3.6 4.8 -54 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -56   4.6 3.2 -55.6   3.4 3.2 -55.6   3 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -56   3.4 3.2 -55.6   3.4 3.2 -52.4   3 3.2 -52 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -52   3.4 3.2 -52.4   4.6 3.2 -52.4   5 3.2 -52 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -52   4.6 3.2 -52.4   4.6 3.2 -55.6   5 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 4.6 5.2 -55.6   4.6 5.2 -54   3.4 5.2 -54   3.4 5.2 -55.6 LAYER bastion_bridge
+QUAD ld_black 5 5.6 -54   5 5.6 -56   3 5.6 -56   3 5.6 -54 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -56   3 5.6 -56   5 5.6 -56   5 3.2 -56 LAYER bastion_bridge
+QUAD ld_black 4.6 3.2 -55.6   4.6 5.2 -55.6   3.4 5.2 -55.6   3.4 3.2 -55.6 LAYER bastion_bridge
+QUAD ld_black 4.6 3.6 -52.4   4.6 3.2 -52.4   3.4 3.2 -52.4   3.4 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -52   5 3.6 -52   3 3.6 -52   3 3.2 -52 LAYER bastion_bridge
+QUAD ld_black 5 3.2 -56   5 5.6 -56   5 3.6 -52   5 3.2 -52 LAYER bastion_bridge
+TRI ld_black 5 5.6 -56   5 5.6 -54   5 3.6 -52 LAYER bastion_bridge
+QUAD ld_black 4.6 3.6 -52.4   4.6 5.2 -55.6   4.6 3.2 -55.6   4.6 3.2 -52.4 LAYER bastion_bridge
+TRI ld_black 4.6 3.6 -52.4   4.6 5.2 -54   4.6 5.2 -55.6 LAYER bastion_bridge
+QUAD ld_black 3.4 3.2 -55.6   3.4 5.2 -55.6   3.4 3.6 -52.4   3.4 3.2 -52.4 LAYER bastion_bridge
+TRI ld_black 3.4 5.2 -55.6   3.4 5.2 -54   3.4 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black 3 3.6 -52   3 5.6 -56   3 3.2 -56   3 3.2 -52 LAYER bastion_bridge
+TRI ld_black 3 3.6 -52   3 5.6 -54   3 5.6 -56 LAYER bastion_bridge
+QUAD ld_black 3.4 5.2 -54   4.6 5.2 -54   4.6 3.6 -52.4   3.4 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black 5 3.6 -52   5 5.6 -54   3 5.6 -54   3 3.6 -52 LAYER bastion_bridge
+TRI ld_black -3.8469 4.8304 -51.6304   -4 4.8 -51.6   -3.8469 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black -3.8469 4.8304 -51.6304   -3.8469 4.8 -51.6304   -3.7172 4.8 -51.7172   -3.7172 4.9172 -51.7172 LAYER bastion_bridge
+QUAD ld_black -3.7172 4.9172 -51.7172   -3.7172 4.8 -51.7172   -3.6304 4.8 -51.8469   -3.6304 5.0469 -51.8469 LAYER bastion_bridge
+QUAD ld_black -3.6304 5.0469 -51.8469   -3.6304 4.8 -51.8469   -3.6 4.8 -52   -3.6 5.2 -52 LAYER bastion_bridge
+TRI ld_black -4.1531 4.8304 -51.6304   -4.1531 4.8 -51.6304   -4 4.8 -51.6 LAYER bastion_bridge
+QUAD ld_black -4.1531 4.8304 -51.6304   -4.2828 4.9172 -51.7172   -4.2828 4.8 -51.7172   -4.1531 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black -4.2828 4.9172 -51.7172   -4.3696 5.0469 -51.8469   -4.3696 4.8 -51.8469   -4.2828 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black -4.3696 5.0469 -51.8469   -4.4 5.2 -52   -4.4 4.8 -52   -4.3696 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black -3.6304 3.6 -52.1531   -3.6304 5.2 -52.1531   -3.6 5.2 -52   -3.6 3.6 -52 LAYER bastion_bridge
+QUAD ld_black -3.7172 3.6 -52.2828   -3.7172 5.2 -52.2828   -3.6304 5.2 -52.1531   -3.6304 3.6 -52.1531 LAYER bastion_bridge
+QUAD ld_black -3.8469 3.6 -52.3696   -3.8469 5.2 -52.3696   -3.7172 5.2 -52.2828   -3.7172 3.6 -52.2828 LAYER bastion_bridge
+QUAD ld_black -4 3.6 -52.4   -4 5.2 -52.4   -3.8469 5.2 -52.3696   -3.8469 3.6 -52.3696 LAYER bastion_bridge
+QUAD ld_black -4.1531 3.6 -52.3696   -4.1531 5.2 -52.3696   -4 5.2 -52.4   -4 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black -4.2828 3.6 -52.2828   -4.2828 5.2 -52.2828   -4.1531 5.2 -52.3696   -4.1531 3.6 -52.3696 LAYER bastion_bridge
+QUAD ld_black -4.3696 3.6 -52.1531   -4.3696 5.2 -52.1531   -4.2828 5.2 -52.2828   -4.2828 3.6 -52.2828 LAYER bastion_bridge
+QUAD ld_black -4.4 3.6 -52   -4.4 5.2 -52   -4.3696 5.2 -52.1531   -4.3696 3.6 -52.1531 LAYER bastion_bridge
+QUAD ld_black -3.6304 3.6 -51.8469   -3.6 3.6 -52   -3.6 4.8 -52   -3.6304 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black -3.7172 3.6 -51.7172   -3.6304 3.6 -51.8469   -3.6304 4.8 -51.8469   -3.7172 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black -3.8469 3.6 -51.6304   -3.7172 3.6 -51.7172   -3.7172 4.8 -51.7172   -3.8469 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black -4 3.6 -51.6   -3.8469 3.6 -51.6304   -3.8469 4.8 -51.6304   -4 4.8 -51.6 LAYER bastion_bridge
+QUAD ld_black -4.1531 3.6 -51.6304   -4 3.6 -51.6   -4 4.8 -51.6   -4.1531 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black -4.2828 3.6 -51.7172   -4.1531 3.6 -51.6304   -4.1531 4.8 -51.6304   -4.2828 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black -4.3696 3.6 -51.8469   -4.2828 3.6 -51.7172   -4.2828 4.8 -51.7172   -4.3696 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black -4.4 3.6 -52   -4.3696 3.6 -51.8469   -4.3696 4.8 -51.8469   -4.4 4.8 -52 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -54   -3.4 3.2 -53.6   -4.6 3.2 -53.6   -5 3.2 -54 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -54   -4.6 3.2 -53.6   -4.6 3.2 -50.4   -5 3.2 -50 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -50   -4.6 3.2 -50.4   -3.4 3.2 -50.4   -3 3.2 -50 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -50   -3.4 3.2 -50.4   -3.4 3.2 -53.6   -3 3.2 -54 LAYER bastion_bridge
+QUAD ld_black -3.4 5.2 -53.6   -3.4 5.2 -52   -4.6 5.2 -52   -4.6 5.2 -53.6 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -52   -3 5.6 -54   -5 5.6 -54   -5 5.6 -52 LAYER bastion_bridge
+QUAD ld_black -5 3.2 -54   -5 5.6 -54   -3 5.6 -54   -3 3.2 -54 LAYER bastion_bridge
+QUAD ld_black -3.4 3.2 -53.6   -3.4 5.2 -53.6   -4.6 5.2 -53.6   -4.6 3.2 -53.6 LAYER bastion_bridge
+QUAD ld_black -3.4 3.6 -50.4   -3.4 3.2 -50.4   -4.6 3.2 -50.4   -4.6 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -50   -3 3.6 -50   -5 3.6 -50   -5 3.2 -50 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -54   -3 5.6 -54   -3 3.6 -50   -3 3.2 -50 LAYER bastion_bridge
+TRI ld_black -3 5.6 -54   -3 5.6 -52   -3 3.6 -50 LAYER bastion_bridge
+QUAD ld_black -3.4 3.6 -50.4   -3.4 5.2 -53.6   -3.4 3.2 -53.6   -3.4 3.2 -50.4 LAYER bastion_bridge
+TRI ld_black -3.4 3.6 -50.4   -3.4 5.2 -52   -3.4 5.2 -53.6 LAYER bastion_bridge
+QUAD ld_black -4.6 3.2 -53.6   -4.6 5.2 -53.6   -4.6 3.6 -50.4   -4.6 3.2 -50.4 LAYER bastion_bridge
+TRI ld_black -4.6 5.2 -53.6   -4.6 5.2 -52   -4.6 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black -5 3.6 -50   -5 5.6 -54   -5 3.2 -54   -5 3.2 -50 LAYER bastion_bridge
+TRI ld_black -5 3.6 -50   -5 5.6 -52   -5 5.6 -54 LAYER bastion_bridge
+QUAD ld_black -4.6 5.2 -52   -3.4 5.2 -52   -3.4 3.6 -50.4   -4.6 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black -3 3.6 -50   -3 5.6 -52   -5 5.6 -52   -5 3.6 -50 LAYER bastion_bridge
+TRI ld_black 2.1531 4.8304 -51.6304   2 4.8 -51.6   2.1531 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black 2.1531 4.8304 -51.6304   2.1531 4.8 -51.6304   2.2828 4.8 -51.7172   2.2828 4.9172 -51.7172 LAYER bastion_bridge
+QUAD ld_black 2.2828 4.9172 -51.7172   2.2828 4.8 -51.7172   2.3696 4.8 -51.8469   2.3696 5.0469 -51.8469 LAYER bastion_bridge
+QUAD ld_black 2.3696 5.0469 -51.8469   2.3696 4.8 -51.8469   2.4 4.8 -52   2.4 5.2 -52 LAYER bastion_bridge
+TRI ld_black 1.8469 4.8304 -51.6304   1.8469 4.8 -51.6304   2 4.8 -51.6 LAYER bastion_bridge
+QUAD ld_black 1.8469 4.8304 -51.6304   1.7172 4.9172 -51.7172   1.7172 4.8 -51.7172   1.8469 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black 1.7172 4.9172 -51.7172   1.6304 5.0469 -51.8469   1.6304 4.8 -51.8469   1.7172 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black 1.6304 5.0469 -51.8469   1.6 5.2 -52   1.6 4.8 -52   1.6304 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black 2.3696 3.6 -52.1531   2.3696 5.2 -52.1531   2.4 5.2 -52   2.4 3.6 -52 LAYER bastion_bridge
+QUAD ld_black 2.2828 3.6 -52.2828   2.2828 5.2 -52.2828   2.3696 5.2 -52.1531   2.3696 3.6 -52.1531 LAYER bastion_bridge
+QUAD ld_black 2.1531 3.6 -52.3696   2.1531 5.2 -52.3696   2.2828 5.2 -52.2828   2.2828 3.6 -52.2828 LAYER bastion_bridge
+QUAD ld_black 2 3.6 -52.4   2 5.2 -52.4   2.1531 5.2 -52.3696   2.1531 3.6 -52.3696 LAYER bastion_bridge
+QUAD ld_black 1.8469 3.6 -52.3696   1.8469 5.2 -52.3696   2 5.2 -52.4   2 3.6 -52.4 LAYER bastion_bridge
+QUAD ld_black 1.7172 3.6 -52.2828   1.7172 5.2 -52.2828   1.8469 5.2 -52.3696   1.8469 3.6 -52.3696 LAYER bastion_bridge
+QUAD ld_black 1.6304 3.6 -52.1531   1.6304 5.2 -52.1531   1.7172 5.2 -52.2828   1.7172 3.6 -52.2828 LAYER bastion_bridge
+QUAD ld_black 1.6 3.6 -52   1.6 5.2 -52   1.6304 5.2 -52.1531   1.6304 3.6 -52.1531 LAYER bastion_bridge
+QUAD ld_black 2.3696 3.6 -51.8469   2.4 3.6 -52   2.4 4.8 -52   2.3696 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black 2.2828 3.6 -51.7172   2.3696 3.6 -51.8469   2.3696 4.8 -51.8469   2.2828 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black 2.1531 3.6 -51.6304   2.2828 3.6 -51.7172   2.2828 4.8 -51.7172   2.1531 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black 2 3.6 -51.6   2.1531 3.6 -51.6304   2.1531 4.8 -51.6304   2 4.8 -51.6 LAYER bastion_bridge
+QUAD ld_black 1.8469 3.6 -51.6304   2 3.6 -51.6   2 4.8 -51.6   1.8469 4.8 -51.6304 LAYER bastion_bridge
+QUAD ld_black 1.7172 3.6 -51.7172   1.8469 3.6 -51.6304   1.8469 4.8 -51.6304   1.7172 4.8 -51.7172 LAYER bastion_bridge
+QUAD ld_black 1.6304 3.6 -51.8469   1.7172 3.6 -51.7172   1.7172 4.8 -51.7172   1.6304 4.8 -51.8469 LAYER bastion_bridge
+QUAD ld_black 1.6 3.6 -52   1.6304 3.6 -51.8469   1.6304 4.8 -51.8469   1.6 4.8 -52 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -54   2.6 3.2 -53.6   1.4 3.2 -53.6   1 3.2 -54 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -54   1.4 3.2 -53.6   1.4 3.2 -50.4   1 3.2 -50 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -50   1.4 3.2 -50.4   2.6 3.2 -50.4   3 3.2 -50 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -50   2.6 3.2 -50.4   2.6 3.2 -53.6   3 3.2 -54 LAYER bastion_bridge
+QUAD ld_black 2.6 5.2 -53.6   2.6 5.2 -52   1.4 5.2 -52   1.4 5.2 -53.6 LAYER bastion_bridge
+QUAD ld_black 3 5.6 -52   3 5.6 -54   1 5.6 -54   1 5.6 -52 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -54   1 5.6 -54   3 5.6 -54   3 3.2 -54 LAYER bastion_bridge
+QUAD ld_black 2.6 3.2 -53.6   2.6 5.2 -53.6   1.4 5.2 -53.6   1.4 3.2 -53.6 LAYER bastion_bridge
+QUAD ld_black 2.6 3.6 -50.4   2.6 3.2 -50.4   1.4 3.2 -50.4   1.4 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -50   3 3.6 -50   1 3.6 -50   1 3.2 -50 LAYER bastion_bridge
+QUAD ld_black 3 3.2 -54   3 5.6 -54   3 3.6 -50   3 3.2 -50 LAYER bastion_bridge
+TRI ld_black 3 5.6 -54   3 5.6 -52   3 3.6 -50 LAYER bastion_bridge
+QUAD ld_black 2.6 3.6 -50.4   2.6 5.2 -53.6   2.6 3.2 -53.6   2.6 3.2 -50.4 LAYER bastion_bridge
+TRI ld_black 2.6 3.6 -50.4   2.6 5.2 -52   2.6 5.2 -53.6 LAYER bastion_bridge
+QUAD ld_black 1.4 3.2 -53.6   1.4 5.2 -53.6   1.4 3.6 -50.4   1.4 3.2 -50.4 LAYER bastion_bridge
+TRI ld_black 1.4 5.2 -53.6   1.4 5.2 -52   1.4 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black 1 3.6 -50   1 5.6 -54   1 3.2 -54   1 3.2 -50 LAYER bastion_bridge
+TRI ld_black 1 3.6 -50   1 5.6 -52   1 5.6 -54 LAYER bastion_bridge
+QUAD ld_black 1.4 5.2 -52   2.6 5.2 -52   2.6 3.6 -50.4   1.4 3.6 -50.4 LAYER bastion_bridge
+QUAD ld_black 3 3.6 -50   3 5.6 -52   1 5.6 -52   1 3.6 -50 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.4 -50.2296   -0.4 4.4 -50   -0.4 5.2 -50   -0.4457 5.2 -50.2296 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.4 -50.4243   -0.4457 4.4 -50.2296   -0.4457 5.2 -50.2296   -0.5757 5.2 -50.4243 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.4 -50.5543   -0.5757 4.4 -50.4243   -0.5757 5.2 -50.4243   -0.7704 5.2 -50.5543 LAYER bastion_bridge
+QUAD ld_black -1 4.4 -50.6   -0.7704 4.4 -50.5543   -0.7704 5.2 -50.5543   -1 5.2 -50.6 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.4 -50.5543   -1 4.4 -50.6   -1 5.2 -50.6   -1.2296 5.2 -50.5543 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.4 -50.4243   -1.2296 4.4 -50.5543   -1.2296 5.2 -50.5543   -1.4243 5.2 -50.4243 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.4 -50.2296   -1.4243 4.4 -50.4243   -1.4243 5.2 -50.4243   -1.5543 5.2 -50.2296 LAYER bastion_bridge
+QUAD ld_black -1.6 4.4 -50   -1.5543 4.4 -50.2296   -1.5543 5.2 -50.2296   -1.6 5.2 -50 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.4 -49.7704   -0.4457 4.6 -49.7704   -0.4 4.6 -50   -0.4 4.4 -50 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.4 -49.5757   -0.5757 4.6 -49.5757   -0.4457 4.6 -49.7704   -0.4457 4.4 -49.7704 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.4 -49.4457   -0.7704 4.6 -49.4457   -0.5757 4.6 -49.5757   -0.5757 4.4 -49.5757 LAYER bastion_bridge
+QUAD ld_black -1 4.4 -49.4   -1 4.6 -49.4   -0.7704 4.6 -49.4457   -0.7704 4.4 -49.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.4 -49.4457   -1.2296 4.6 -49.4457   -1 4.6 -49.4   -1 4.4 -49.4 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.4 -49.5757   -1.4243 4.6 -49.5757   -1.2296 4.6 -49.4457   -1.2296 4.4 -49.4457 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.4 -49.7704   -1.5543 4.6 -49.7704   -1.4243 4.6 -49.5757   -1.4243 4.4 -49.5757 LAYER bastion_bridge
+QUAD ld_black -1.6 4.4 -50   -1.6 4.6 -50   -1.5543 4.6 -49.7704   -1.5543 4.4 -49.7704 LAYER bastion_bridge
+TRI ld_black -0.7704 4.6457 -49.4457   -0.7704 4.6 -49.4457   -1 4.6 -49.4 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.6457 -49.4457   -0.5757 4.7757 -49.5757   -0.5757 4.6 -49.5757   -0.7704 4.6 -49.4457 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.7757 -49.5757   -0.4457 4.9704 -49.7704   -0.4457 4.6 -49.7704   -0.5757 4.6 -49.5757 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.9704 -49.7704   -0.4 5.2 -50   -0.4 4.6 -50   -0.4457 4.6 -49.7704 LAYER bastion_bridge
+TRI ld_black -1.2296 4.6457 -49.4457   -1 4.6 -49.4   -1.2296 4.6 -49.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 4.6457 -49.4457   -1.2296 4.6 -49.4457   -1.4243 4.6 -49.5757   -1.4243 4.7757 -49.5757 LAYER bastion_bridge
+QUAD ld_black -1.4243 4.7757 -49.5757   -1.4243 4.6 -49.5757   -1.5543 4.6 -49.7704   -1.5543 4.9704 -49.7704 LAYER bastion_bridge
+QUAD ld_black -1.5543 4.9704 -49.7704   -1.5543 4.6 -49.7704   -1.6 4.6 -50   -1.6 5.2 -50 LAYER bastion_bridge
+QUAD ld_black -0.2609 4.4 -50.3062   -0.2609 5.2 -50.3062   -0.2 5.2 -50   -0.2 4.4 -50 LAYER bastion_bridge
+QUAD ld_black -0.4343 4.4 -50.5657   -0.4343 5.2 -50.5657   -0.2609 5.2 -50.3062   -0.2609 4.4 -50.3062 LAYER bastion_bridge
+QUAD ld_black -0.6938 4.4 -50.7391   -0.6938 5.2 -50.7391   -0.4343 5.2 -50.5657   -0.4343 4.4 -50.5657 LAYER bastion_bridge
+QUAD ld_black -1 4.4 -50.8   -1 5.2 -50.8   -0.6938 5.2 -50.7391   -0.6938 4.4 -50.7391 LAYER bastion_bridge
+QUAD ld_black -1.3062 4.4 -50.7391   -1.3062 5.2 -50.7391   -1 5.2 -50.8   -1 4.4 -50.8 LAYER bastion_bridge
+QUAD ld_black -1.5657 4.4 -50.5657   -1.5657 5.2 -50.5657   -1.3062 5.2 -50.7391   -1.3062 4.4 -50.7391 LAYER bastion_bridge
+QUAD ld_black -1.7391 4.4 -50.3062   -1.7391 5.2 -50.3062   -1.5657 5.2 -50.5657   -1.5657 4.4 -50.5657 LAYER bastion_bridge
+QUAD ld_black -1.8 4.4 -50   -1.8 5.2 -50   -1.7391 5.2 -50.3062   -1.7391 4.4 -50.3062 LAYER bastion_bridge
+TRI ld_black -0.6938 4.4609 -49.2609   -1 4.4 -49.2   -0.6938 4.4 -49.2609 LAYER bastion_bridge
+QUAD ld_black -0.6938 4.4609 -49.2609   -0.6938 4.4 -49.2609   -0.4343 4.4 -49.4343   -0.4343 4.6343 -49.4343 LAYER bastion_bridge
+QUAD ld_black -0.4343 4.6343 -49.4343   -0.4343 4.4 -49.4343   -0.2609 4.4 -49.6938   -0.2609 4.8938 -49.6938 LAYER bastion_bridge
+QUAD ld_black -0.2609 4.8938 -49.6938   -0.2609 4.4 -49.6938   -0.2 4.4 -50   -0.2 5.2 -50 LAYER bastion_bridge
+TRI ld_black -1.3062 4.4609 -49.2609   -1.3062 4.4 -49.2609   -1 4.4 -49.2 LAYER bastion_bridge
+QUAD ld_black -1.3062 4.4609 -49.2609   -1.5657 4.6343 -49.4343   -1.5657 4.4 -49.4343   -1.3062 4.4 -49.2609 LAYER bastion_bridge
+QUAD ld_black -1.5657 4.6343 -49.4343   -1.7391 4.8938 -49.6938   -1.7391 4.4 -49.6938   -1.5657 4.4 -49.4343 LAYER bastion_bridge
+QUAD ld_black -1.7391 4.8938 -49.6938   -1.8 5.2 -50   -1.8 4.4 -50   -1.7391 4.4 -49.6938 LAYER bastion_bridge
+QUAD ld_black -0.4457 5.2 -50.2296   -0.4 5.2 -50   -1.6 5.2 -50   -1.5543 5.2 -50.2296 LAYER bastion_bridge
+QUAD ld_black -0.5757 5.2 -50.4243   -0.4457 5.2 -50.2296   -1.5543 5.2 -50.2296   -1.4243 5.2 -50.4243 LAYER bastion_bridge
+QUAD ld_black -0.7704 5.2 -50.5543   -0.5757 5.2 -50.4243   -1.4243 5.2 -50.4243   -1.2296 5.2 -50.5543 LAYER bastion_bridge
+TRI ld_black -1 5.2 -50.6   -0.7704 5.2 -50.5543   -1.2296 5.2 -50.5543 LAYER bastion_bridge
+TRI ld_black -0.2609 5.2 -50.3062   -0.2 5.2 -50.8   -0.2 5.2 -50 LAYER bastion_bridge
+TRI ld_black -0.4343 5.2 -50.5657   -0.2 5.2 -50.8   -0.2609 5.2 -50.3062 LAYER bastion_bridge
+TRI ld_black -0.6938 5.2 -50.7391   -0.2 5.2 -50.8   -0.4343 5.2 -50.5657 LAYER bastion_bridge
+TRI ld_black -1 5.2 -50.8   -0.2 5.2 -50.8   -0.6938 5.2 -50.7391 LAYER bastion_bridge
+TRI ld_black -1.3062 5.2 -50.7391   -1.8 5.2 -50.8   -1 5.2 -50.8 LAYER bastion_bridge
+TRI ld_black -1.5657 5.2 -50.5657   -1.8 5.2 -50.8   -1.3062 5.2 -50.7391 LAYER bastion_bridge
+TRI ld_black -1.7391 5.2 -50.3062   -1.8 5.2 -50.8   -1.5657 5.2 -50.5657 LAYER bastion_bridge
+TRI ld_black -1.8 5.2 -50   -1.8 5.2 -50.8   -1.7391 5.2 -50.3062 LAYER bastion_bridge
+QUAD ld_black -0.4457 4.9704 -49.7704   -1.5543 4.9704 -49.7704   -1.6 5.2 -50   -0.4 5.2 -50 LAYER bastion_bridge
+QUAD ld_black -0.5757 4.7757 -49.5757   -1.4243 4.7757 -49.5757   -1.5543 4.9704 -49.7704   -0.4457 4.9704 -49.7704 LAYER bastion_bridge
+QUAD ld_black -0.7704 4.6457 -49.4457   -1.2296 4.6457 -49.4457   -1.4243 4.7757 -49.5757   -0.5757 4.7757 -49.5757 LAYER bastion_bridge
+TRI ld_black -1 4.6 -49.4   -1.2296 4.6457 -49.4457   -0.7704 4.6457 -49.4457 LAYER bastion_bridge
+TRI ld_black -0.2609 4.8938 -49.6938   -0.2 5.2 -50   -0.2 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -0.4343 4.6343 -49.4343   -0.2609 4.8938 -49.6938   -0.2 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -0.6938 4.4609 -49.2609   -0.4343 4.6343 -49.4343   -0.2 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -1 4.4 -49.2   -0.6938 4.4609 -49.2609   -0.2 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -1.3062 4.4609 -49.2609   -1 4.4 -49.2   -1.8 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -1.5657 4.6343 -49.4343   -1.3062 4.4609 -49.2609   -1.8 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -1.7391 4.8938 -49.6938   -1.5657 4.6343 -49.4343   -1.8 4.4 -49.2 LAYER bastion_bridge
+TRI ld_black -1.8 5.2 -50   -1.7391 4.8938 -49.6938   -1.8 4.4 -49.2 LAYER bastion_bridge
+QUAD ld_black -2.6 5.2 -51.6   -2.6 3.2 -51.6   0.6 3.2 -51.6   0.6 5.2 -51.6 LAYER bastion_bridge
+QUAD ld_black 0.6 5.2 -51.6   0.6 3.2 -51.6   0.6 3.2 -50   0.6 5.2 -50 LAYER bastion_bridge
+QUAD ld_black -2.6 3.2 -51.6   -2.6 5.2 -51.6   -2.6 5.2 -50   -2.6 3.2 -50 LAYER bastion_bridge
+QUAD ld_black -1.8 5.2 -50.8   -1.8 5.2 -50   -2.6 5.2 -50   -2.6 5.2 -51.6 LAYER bastion_bridge
+QUAD ld_black -0.2 5.2 -50   -0.2 5.2 -50.8   0.6 5.2 -51.6   0.6 5.2 -50 LAYER bastion_bridge
+QUAD ld_black 0.6 5.2 -51.6   -0.2 5.2 -50.8   -1 5.2 -50.8   -2.6 5.2 -51.6 LAYER bastion_bridge
+TRI ld_black -1.8 5.2 -50.8   -2.6 5.2 -51.6   -1 5.2 -50.8 LAYER bastion_bridge
+QUAD ld_black 0.6 3.2 -48.4   -2.6 3.2 -48.4   -2.6 3.6 -48.4   0.6 3.6 -48.4 LAYER bastion_bridge
+QUAD ld_black -0.2 4.4 -49.2   -0.2 5.2 -50   0.6 5.2 -50   0.6 3.6 -48.4 LAYER bastion_bridge
+QUAD ld_black -1 4.4 -49.2   -0.2 4.4 -49.2   0.6 3.6 -48.4   -2.6 3.6 -48.4 LAYER bastion_bridge
+TRI ld_black -1 4.4 -49.2   -2.6 3.6 -48.4   -1.8 4.4 -49.2 LAYER bastion_bridge
+QUAD ld_black -2.6 3.6 -48.4   -2.6 5.2 -50   -1.8 5.2 -50   -1.8 4.4 -49.2 LAYER bastion_bridge
+QUAD ld_black 0.6 5.2 -50   0.6 3.2 -50   0.6 3.2 -48.4   0.6 3.6 -48.4 LAYER bastion_bridge
+QUAD ld_black -2.6 3.2 -48.4   -2.6 3.2 -50   -2.6 5.2 -50   -2.6 3.6 -48.4 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -52   -3 5.6 -52   -3 5.6 -50   1 5.6 -50 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -52   -3 3.2 -52   -3 3.2 -50   -3 5.6 -50 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -50   1 3.2 -50   1 3.2 -52   1 5.6 -52 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -52   1 3.2 -52   -3 3.2 -52   -3 5.6 -52 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -48   1 3.2 -48   1 3.6 -48   -3 3.6 -48 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -50   1 5.6 -50   1 3.6 -48   1 3.2 -48 LAYER bastion_bridge
+QUAD ld_black -3 3.6 -48   -3 5.6 -50   -3 3.2 -50   -3 3.2 -48 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -48   -2.6 3.2 -48.4   0.6 3.2 -48.4   1 3.2 -48 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -48   0.6 3.2 -48.4   0.6 3.2 -50   1 3.2 -50 LAYER bastion_bridge
+QUAD ld_black 1 3.2 -50   0.6 3.2 -50   0.6 3.2 -51.6   1 3.2 -52 LAYER bastion_bridge
+QUAD ld_black -3 3.2 -50   -2.6 3.2 -50   -2.6 3.2 -48.4   -3 3.2 -48 LAYER bastion_bridge
+QUAD ld_black -2.6 3.2 -51.6   -2.6 3.2 -50   -3 3.2 -50   -3 3.2 -52 LAYER bastion_bridge
+QUAD ld_black 0.6 3.2 -51.6   -2.6 3.2 -51.6   -3 3.2 -52   1 3.2 -52 LAYER bastion_bridge
+QUAD ld_black 1 3.6 -48   1 5.6 -50   -3 5.6 -50   -3 3.6 -48 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -58.4   -2.6 7.6 -58.4   -2.6 7.6 -59.6   0.6 7.6 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -58.4   0.6 5.6 -58.4   -2.6 5.6 -58.4   -2.6 7.6 -58.4 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -59.6   0.6 5.6 -59.6   0.6 5.6 -58.4   0.6 7.6 -58.4 LAYER bastion_bridge
+QUAD ld_black -2.6 7.6 -59.6   -2.6 5.6 -59.6   0.6 5.6 -59.6   0.6 7.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -2.6 7.6 -58.4   -2.6 5.6 -58.4   -2.6 5.6 -59.6   -2.6 7.6 -59.6 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -58   -2.6 5.6 -58.4   0.6 5.6 -58.4   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -58   0.6 5.6 -58.4   0.6 5.6 -59.6   1 5.6 -60 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -60   0.6 5.6 -59.6   -2.6 5.6 -59.6   -3 5.6 -60 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -60   -2.6 5.6 -59.6   -2.6 5.6 -58.4   -3 5.6 -58 LAYER bastion_bridge
+TRI ld_black -2.1531 6.6848 -61.3696   -2 6.7 -61.4   -2.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -2.1531 6.6848 -61.3696   -2.1531 6.7 -61.3696   -2.2828 6.7 -61.2828   -2.2828 6.6414 -61.2828 LAYER bastion_bridge
+QUAD ld_black -2.2828 6.6414 -61.2828   -2.2828 6.7 -61.2828   -2.3696 6.7 -61.1531   -2.3696 6.5765 -61.1531 LAYER bastion_bridge
+QUAD ld_black -2.3696 6.5765 -61.1531   -2.3696 6.7 -61.1531   -2.4 6.7 -61   -2.4 6.5 -61 LAYER bastion_bridge
+QUAD ld_black -2.4 6.5 -61   -2.4 6.7 -61   -2.3696 6.7 -60.8469   -2.3696 6.4235 -60.8469 LAYER bastion_bridge
+QUAD ld_black -2.3696 6.4235 -60.8469   -2.3696 6.7 -60.8469   -2.2828 6.7 -60.7172   -2.2828 6.3586 -60.7172 LAYER bastion_bridge
+QUAD ld_black -2.2828 6.3586 -60.7172   -2.2828 6.7 -60.7172   -2.1531 6.7 -60.6304   -2.1531 6.3152 -60.6304 LAYER bastion_bridge
+QUAD ld_black -2.1531 6.3152 -60.6304   -2.1531 6.7 -60.6304   -2 6.7 -60.6   -2 6.3 -60.6 LAYER bastion_bridge
+TRI ld_black -1.8469 6.6848 -61.3696   -1.8469 6.7 -61.3696   -2 6.7 -61.4 LAYER bastion_bridge
+QUAD ld_black -1.8469 6.6848 -61.3696   -1.7172 6.6414 -61.2828   -1.7172 6.7 -61.2828   -1.8469 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -1.7172 6.6414 -61.2828   -1.6304 6.5765 -61.1531   -1.6304 6.7 -61.1531   -1.7172 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black -1.6304 6.5765 -61.1531   -1.6 6.5 -61   -1.6 6.7 -61   -1.6304 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black -1.6 6.5 -61   -1.6304 6.4235 -60.8469   -1.6304 6.7 -60.8469   -1.6 6.7 -61 LAYER bastion_bridge
+QUAD ld_black -1.6304 6.4235 -60.8469   -1.7172 6.3586 -60.7172   -1.7172 6.7 -60.7172   -1.6304 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black -1.7172 6.3586 -60.7172   -1.8469 6.3152 -60.6304   -1.8469 6.7 -60.6304   -1.7172 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black -1.8469 6.3152 -60.6304   -2 6.3 -60.6   -2 6.7 -60.6   -1.8469 6.7 -60.6304 LAYER bastion_bridge
+TRI ld_black -0.1531 6.6848 -61.3696   0 6.7 -61.4   -0.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -0.1531 6.6848 -61.3696   -0.1531 6.7 -61.3696   -0.2828 6.7 -61.2828   -0.2828 6.6414 -61.2828 LAYER bastion_bridge
+QUAD ld_black -0.2828 6.6414 -61.2828   -0.2828 6.7 -61.2828   -0.3696 6.7 -61.1531   -0.3696 6.5765 -61.1531 LAYER bastion_bridge
+QUAD ld_black -0.3696 6.5765 -61.1531   -0.3696 6.7 -61.1531   -0.4 6.7 -61   -0.4 6.5 -61 LAYER bastion_bridge
+QUAD ld_black -0.4 6.5 -61   -0.4 6.7 -61   -0.3696 6.7 -60.8469   -0.3696 6.4235 -60.8469 LAYER bastion_bridge
+QUAD ld_black -0.3696 6.4235 -60.8469   -0.3696 6.7 -60.8469   -0.2828 6.7 -60.7172   -0.2828 6.3586 -60.7172 LAYER bastion_bridge
+QUAD ld_black -0.2828 6.3586 -60.7172   -0.2828 6.7 -60.7172   -0.1531 6.7 -60.6304   -0.1531 6.3152 -60.6304 LAYER bastion_bridge
+QUAD ld_black -0.1531 6.3152 -60.6304   -0.1531 6.7 -60.6304   0 6.7 -60.6   0 6.3 -60.6 LAYER bastion_bridge
+TRI ld_black 0.1531 6.6848 -61.3696   0.1531 6.7 -61.3696   0 6.7 -61.4 LAYER bastion_bridge
+QUAD ld_black 0.1531 6.6848 -61.3696   0.2828 6.6414 -61.2828   0.2828 6.7 -61.2828   0.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black 0.2828 6.6414 -61.2828   0.3696 6.5765 -61.1531   0.3696 6.7 -61.1531   0.2828 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black 0.3696 6.5765 -61.1531   0.4 6.5 -61   0.4 6.7 -61   0.3696 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black 0.4 6.5 -61   0.3696 6.4235 -60.8469   0.3696 6.7 -60.8469   0.4 6.7 -61 LAYER bastion_bridge
+QUAD ld_black 0.3696 6.4235 -60.8469   0.2828 6.3586 -60.7172   0.2828 6.7 -60.7172   0.3696 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black 0.2828 6.3586 -60.7172   0.1531 6.3152 -60.6304   0.1531 6.7 -60.6304   0.2828 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black 0.1531 6.3152 -60.6304   0 6.3 -60.6   0 6.7 -60.6   0.1531 6.7 -60.6304 LAYER bastion_bridge
+TRI ld_black -2.2296 6.7772 -61.5543   -2.2296 6.8 -61.5543   -2 6.8 -61.6 LAYER bastion_bridge
+QUAD ld_black -2.2296 6.7772 -61.5543   -2.4243 6.7121 -61.4243   -2.4243 6.8 -61.4243   -2.2296 6.8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -2.4243 6.7121 -61.4243   -2.5543 6.6148 -61.2296   -2.5543 6.8 -61.2296   -2.4243 6.8 -61.4243 LAYER bastion_bridge
+QUAD ld_black -2.5543 6.6148 -61.2296   -2.6 6.5 -61   -2.6 6.8 -61   -2.5543 6.8 -61.2296 LAYER bastion_bridge
+QUAD ld_black -2.6 6.5 -61   -2.5543 6.3852 -60.7704   -2.5543 6.8 -60.7704   -2.6 6.8 -61 LAYER bastion_bridge
+QUAD ld_black -2.5543 6.3852 -60.7704   -2.4243 6.2879 -60.5757   -2.4243 6.8 -60.5757   -2.5543 6.8 -60.7704 LAYER bastion_bridge
+QUAD ld_black -2.4243 6.2879 -60.5757   -2.2296 6.2228 -60.4457   -2.2296 6.8 -60.4457   -2.4243 6.8 -60.5757 LAYER bastion_bridge
+QUAD ld_black -2.2296 6.2228 -60.4457   -2 6.2 -60.4   -2 6.8 -60.4   -2.2296 6.8 -60.4457 LAYER bastion_bridge
+TRI ld_black -1.7704 6.7772 -61.5543   -2 6.8 -61.6   -1.7704 6.8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -1.7704 6.7772 -61.5543   -1.7704 6.8 -61.5543   -1.5757 6.8 -61.4243   -1.5757 6.7121 -61.4243 LAYER bastion_bridge
+QUAD ld_black -1.5757 6.7121 -61.4243   -1.5757 6.8 -61.4243   -1.4457 6.8 -61.2296   -1.4457 6.6148 -61.2296 LAYER bastion_bridge
+QUAD ld_black -1.4457 6.6148 -61.2296   -1.4457 6.8 -61.2296   -1.4 6.8 -61   -1.4 6.5 -61 LAYER bastion_bridge
+QUAD ld_black -1.4 6.5 -61   -1.4 6.8 -61   -1.4457 6.8 -60.7704   -1.4457 6.3852 -60.7704 LAYER bastion_bridge
+QUAD ld_black -1.4457 6.3852 -60.7704   -1.4457 6.8 -60.7704   -1.5757 6.8 -60.5757   -1.5757 6.2879 -60.5757 LAYER bastion_bridge
+QUAD ld_black -1.5757 6.2879 -60.5757   -1.5757 6.8 -60.5757   -1.7704 6.8 -60.4457   -1.7704 6.2228 -60.4457 LAYER bastion_bridge
+QUAD ld_black -1.7704 6.2228 -60.4457   -1.7704 6.8 -60.4457   -2 6.8 -60.4   -2 6.2 -60.4 LAYER bastion_bridge
+TRI ld_black -0.2296 6.7772 -61.5543   -0.2296 6.8 -61.5543   0 6.8 -61.6 LAYER bastion_bridge
+QUAD ld_black -0.2296 6.7772 -61.5543   -0.4243 6.7121 -61.4243   -0.4243 6.8 -61.4243   -0.2296 6.8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -0.4243 6.7121 -61.4243   -0.5543 6.6148 -61.2296   -0.5543 6.8 -61.2296   -0.4243 6.8 -61.4243 LAYER bastion_bridge
+QUAD ld_black -0.5543 6.6148 -61.2296   -0.6 6.5 -61   -0.6 6.8 -61   -0.5543 6.8 -61.2296 LAYER bastion_bridge
+QUAD ld_black -0.6 6.5 -61   -0.5543 6.3852 -60.7704   -0.5543 6.8 -60.7704   -0.6 6.8 -61 LAYER bastion_bridge
+QUAD ld_black -0.5543 6.3852 -60.7704   -0.4243 6.2879 -60.5757   -0.4243 6.8 -60.5757   -0.5543 6.8 -60.7704 LAYER bastion_bridge
+QUAD ld_black -0.4243 6.2879 -60.5757   -0.2296 6.2228 -60.4457   -0.2296 6.8 -60.4457   -0.4243 6.8 -60.5757 LAYER bastion_bridge
+QUAD ld_black -0.2296 6.2228 -60.4457   0 6.2 -60.4   0 6.8 -60.4   -0.2296 6.8 -60.4457 LAYER bastion_bridge
+TRI ld_black 0.2296 6.7772 -61.5543   0 6.8 -61.6   0.2296 6.8 -61.5543 LAYER bastion_bridge
+QUAD ld_black 0.2296 6.7772 -61.5543   0.2296 6.8 -61.5543   0.4243 6.8 -61.4243   0.4243 6.7121 -61.4243 LAYER bastion_bridge
+QUAD ld_black 0.4243 6.7121 -61.4243   0.4243 6.8 -61.4243   0.5543 6.8 -61.2296   0.5543 6.6148 -61.2296 LAYER bastion_bridge
+QUAD ld_black 0.5543 6.6148 -61.2296   0.5543 6.8 -61.2296   0.6 6.8 -61   0.6 6.5 -61 LAYER bastion_bridge
+QUAD ld_black 0.6 6.5 -61   0.6 6.8 -61   0.5543 6.8 -60.7704   0.5543 6.3852 -60.7704 LAYER bastion_bridge
+QUAD ld_black 0.5543 6.3852 -60.7704   0.5543 6.8 -60.7704   0.4243 6.8 -60.5757   0.4243 6.2879 -60.5757 LAYER bastion_bridge
+QUAD ld_black 0.4243 6.2879 -60.5757   0.4243 6.8 -60.5757   0.2296 6.8 -60.4457   0.2296 6.2228 -60.4457 LAYER bastion_bridge
+QUAD ld_black 0.2296 6.2228 -60.4457   0.2296 6.8 -60.4457   0 6.8 -60.4   0 6.2 -60.4 LAYER bastion_bridge
+TRI ld_black -2.1531 7.6848 -63.3696   -2 7.7 -63.4   -2.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -2.1531 7.6848 -63.3696   -2.1531 7.7 -63.3696   -2.2828 7.7 -63.2828   -2.2828 7.6414 -63.2828 LAYER bastion_bridge
+QUAD ld_black -2.2828 7.6414 -63.2828   -2.2828 7.7 -63.2828   -2.3696 7.7 -63.1531   -2.3696 7.5765 -63.1531 LAYER bastion_bridge
+QUAD ld_black -2.3696 7.5765 -63.1531   -2.3696 7.7 -63.1531   -2.4 7.7 -63   -2.4 7.5 -63 LAYER bastion_bridge
+QUAD ld_black -2.4 7.5 -63   -2.4 7.7 -63   -2.3696 7.7 -62.8469   -2.3696 7.4235 -62.8469 LAYER bastion_bridge
+QUAD ld_black -2.3696 7.4235 -62.8469   -2.3696 7.7 -62.8469   -2.2828 7.7 -62.7172   -2.2828 7.3586 -62.7172 LAYER bastion_bridge
+QUAD ld_black -2.2828 7.3586 -62.7172   -2.2828 7.7 -62.7172   -2.1531 7.7 -62.6304   -2.1531 7.3152 -62.6304 LAYER bastion_bridge
+QUAD ld_black -2.1531 7.3152 -62.6304   -2.1531 7.7 -62.6304   -2 7.7 -62.6   -2 7.3 -62.6 LAYER bastion_bridge
+TRI ld_black -1.8469 7.6848 -63.3696   -1.8469 7.7 -63.3696   -2 7.7 -63.4 LAYER bastion_bridge
+QUAD ld_black -1.8469 7.6848 -63.3696   -1.7172 7.6414 -63.2828   -1.7172 7.7 -63.2828   -1.8469 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -1.7172 7.6414 -63.2828   -1.6304 7.5765 -63.1531   -1.6304 7.7 -63.1531   -1.7172 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black -1.6304 7.5765 -63.1531   -1.6 7.5 -63   -1.6 7.7 -63   -1.6304 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black -1.6 7.5 -63   -1.6304 7.4235 -62.8469   -1.6304 7.7 -62.8469   -1.6 7.7 -63 LAYER bastion_bridge
+QUAD ld_black -1.6304 7.4235 -62.8469   -1.7172 7.3586 -62.7172   -1.7172 7.7 -62.7172   -1.6304 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black -1.7172 7.3586 -62.7172   -1.8469 7.3152 -62.6304   -1.8469 7.7 -62.6304   -1.7172 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black -1.8469 7.3152 -62.6304   -2 7.3 -62.6   -2 7.7 -62.6   -1.8469 7.7 -62.6304 LAYER bastion_bridge
+TRI ld_black -0.1531 7.6848 -63.3696   0 7.7 -63.4   -0.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -0.1531 7.6848 -63.3696   -0.1531 7.7 -63.3696   -0.2828 7.7 -63.2828   -0.2828 7.6414 -63.2828 LAYER bastion_bridge
+QUAD ld_black -0.2828 7.6414 -63.2828   -0.2828 7.7 -63.2828   -0.3696 7.7 -63.1531   -0.3696 7.5765 -63.1531 LAYER bastion_bridge
+QUAD ld_black -0.3696 7.5765 -63.1531   -0.3696 7.7 -63.1531   -0.4 7.7 -63   -0.4 7.5 -63 LAYER bastion_bridge
+QUAD ld_black -0.4 7.5 -63   -0.4 7.7 -63   -0.3696 7.7 -62.8469   -0.3696 7.4235 -62.8469 LAYER bastion_bridge
+QUAD ld_black -0.3696 7.4235 -62.8469   -0.3696 7.7 -62.8469   -0.2828 7.7 -62.7172   -0.2828 7.3586 -62.7172 LAYER bastion_bridge
+QUAD ld_black -0.2828 7.3586 -62.7172   -0.2828 7.7 -62.7172   -0.1531 7.7 -62.6304   -0.1531 7.3152 -62.6304 LAYER bastion_bridge
+QUAD ld_black -0.1531 7.3152 -62.6304   -0.1531 7.7 -62.6304   0 7.7 -62.6   0 7.3 -62.6 LAYER bastion_bridge
+TRI ld_black 0.1531 7.6848 -63.3696   0.1531 7.7 -63.3696   0 7.7 -63.4 LAYER bastion_bridge
+QUAD ld_black 0.1531 7.6848 -63.3696   0.2828 7.6414 -63.2828   0.2828 7.7 -63.2828   0.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black 0.2828 7.6414 -63.2828   0.3696 7.5765 -63.1531   0.3696 7.7 -63.1531   0.2828 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black 0.3696 7.5765 -63.1531   0.4 7.5 -63   0.4 7.7 -63   0.3696 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black 0.4 7.5 -63   0.3696 7.4235 -62.8469   0.3696 7.7 -62.8469   0.4 7.7 -63 LAYER bastion_bridge
+QUAD ld_black 0.3696 7.4235 -62.8469   0.2828 7.3586 -62.7172   0.2828 7.7 -62.7172   0.3696 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black 0.2828 7.3586 -62.7172   0.1531 7.3152 -62.6304   0.1531 7.7 -62.6304   0.2828 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black 0.1531 7.3152 -62.6304   0 7.3 -62.6   0 7.7 -62.6   0.1531 7.7 -62.6304 LAYER bastion_bridge
+TRI ld_black -2.2296 7.7772 -63.5543   -2.2296 7.8 -63.5543   -2 7.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.2296 7.7772 -63.5543   -2.4243 7.7121 -63.4243   -2.4243 7.8 -63.4243   -2.2296 7.8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -2.4243 7.7121 -63.4243   -2.5543 7.6148 -63.2296   -2.5543 7.8 -63.2296   -2.4243 7.8 -63.4243 LAYER bastion_bridge
+QUAD ld_black -2.5543 7.6148 -63.2296   -2.6 7.5 -63   -2.6 7.8 -63   -2.5543 7.8 -63.2296 LAYER bastion_bridge
+QUAD ld_black -2.6 7.5 -63   -2.5543 7.3852 -62.7704   -2.5543 7.8 -62.7704   -2.6 7.8 -63 LAYER bastion_bridge
+QUAD ld_black -2.5543 7.3852 -62.7704   -2.4243 7.2879 -62.5757   -2.4243 7.8 -62.5757   -2.5543 7.8 -62.7704 LAYER bastion_bridge
+QUAD ld_black -2.4243 7.2879 -62.5757   -2.2296 7.2228 -62.4457   -2.2296 7.8 -62.4457   -2.4243 7.8 -62.5757 LAYER bastion_bridge
+QUAD ld_black -2.2296 7.2228 -62.4457   -2 7.2 -62.4   -2 7.8 -62.4   -2.2296 7.8 -62.4457 LAYER bastion_bridge
+TRI ld_black -1.7704 7.7772 -63.5543   -2 7.8 -63.6   -1.7704 7.8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -1.7704 7.7772 -63.5543   -1.7704 7.8 -63.5543   -1.5757 7.8 -63.4243   -1.5757 7.7121 -63.4243 LAYER bastion_bridge
+QUAD ld_black -1.5757 7.7121 -63.4243   -1.5757 7.8 -63.4243   -1.4457 7.8 -63.2296   -1.4457 7.6148 -63.2296 LAYER bastion_bridge
+QUAD ld_black -1.4457 7.6148 -63.2296   -1.4457 7.8 -63.2296   -1.4 7.8 -63   -1.4 7.5 -63 LAYER bastion_bridge
+QUAD ld_black -1.4 7.5 -63   -1.4 7.8 -63   -1.4457 7.8 -62.7704   -1.4457 7.3852 -62.7704 LAYER bastion_bridge
+QUAD ld_black -1.4457 7.3852 -62.7704   -1.4457 7.8 -62.7704   -1.5757 7.8 -62.5757   -1.5757 7.2879 -62.5757 LAYER bastion_bridge
+QUAD ld_black -1.5757 7.2879 -62.5757   -1.5757 7.8 -62.5757   -1.7704 7.8 -62.4457   -1.7704 7.2228 -62.4457 LAYER bastion_bridge
+QUAD ld_black -1.7704 7.2228 -62.4457   -1.7704 7.8 -62.4457   -2 7.8 -62.4   -2 7.2 -62.4 LAYER bastion_bridge
+TRI ld_black -0.2296 7.7772 -63.5543   -0.2296 7.8 -63.5543   0 7.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -0.2296 7.7772 -63.5543   -0.4243 7.7121 -63.4243   -0.4243 7.8 -63.4243   -0.2296 7.8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -0.4243 7.7121 -63.4243   -0.5543 7.6148 -63.2296   -0.5543 7.8 -63.2296   -0.4243 7.8 -63.4243 LAYER bastion_bridge
+QUAD ld_black -0.5543 7.6148 -63.2296   -0.6 7.5 -63   -0.6 7.8 -63   -0.5543 7.8 -63.2296 LAYER bastion_bridge
+QUAD ld_black -0.6 7.5 -63   -0.5543 7.3852 -62.7704   -0.5543 7.8 -62.7704   -0.6 7.8 -63 LAYER bastion_bridge
+QUAD ld_black -0.5543 7.3852 -62.7704   -0.4243 7.2879 -62.5757   -0.4243 7.8 -62.5757   -0.5543 7.8 -62.7704 LAYER bastion_bridge
+QUAD ld_black -0.4243 7.2879 -62.5757   -0.2296 7.2228 -62.4457   -0.2296 7.8 -62.4457   -0.4243 7.8 -62.5757 LAYER bastion_bridge
+QUAD ld_black -0.2296 7.2228 -62.4457   0 7.2 -62.4   0 7.8 -62.4   -0.2296 7.8 -62.4457 LAYER bastion_bridge
+TRI ld_black 0.2296 7.7772 -63.5543   0 7.8 -63.6   0.2296 7.8 -63.5543 LAYER bastion_bridge
+QUAD ld_black 0.2296 7.7772 -63.5543   0.2296 7.8 -63.5543   0.4243 7.8 -63.4243   0.4243 7.7121 -63.4243 LAYER bastion_bridge
+QUAD ld_black 0.4243 7.7121 -63.4243   0.4243 7.8 -63.4243   0.5543 7.8 -63.2296   0.5543 7.6148 -63.2296 LAYER bastion_bridge
+QUAD ld_black 0.5543 7.6148 -63.2296   0.5543 7.8 -63.2296   0.6 7.8 -63   0.6 7.5 -63 LAYER bastion_bridge
+QUAD ld_black 0.6 7.5 -63   0.6 7.8 -63   0.5543 7.8 -62.7704   0.5543 7.3852 -62.7704 LAYER bastion_bridge
+QUAD ld_black 0.5543 7.3852 -62.7704   0.5543 7.8 -62.7704   0.4243 7.8 -62.5757   0.4243 7.2879 -62.5757 LAYER bastion_bridge
+QUAD ld_black 0.4243 7.2879 -62.5757   0.4243 7.8 -62.5757   0.2296 7.8 -62.4457   0.2296 7.2228 -62.4457 LAYER bastion_bridge
+QUAD ld_black 0.2296 7.2228 -62.4457   0.2296 7.8 -62.4457   0 7.8 -62.4   0 7.2 -62.4 LAYER bastion_bridge
+QUAD ld_black -2.4 6.7 -61   -2.4 8 -61   -2.3696 8 -60.8469   -2.3696 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black -2.3696 6.7 -60.8469   -2.3696 8 -60.8469   -2.2828 8 -60.7172   -2.2828 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black -2.2828 6.7 -60.7172   -2.2828 8 -60.7172   -2.1531 8 -60.6304   -2.1531 6.7 -60.6304 LAYER bastion_bridge
+QUAD ld_black -2.1531 6.7 -60.6304   -2.1531 8 -60.6304   -2 8 -60.6   -2 6.7 -60.6 LAYER bastion_bridge
+QUAD ld_black -2 6.7 -60.6   -2 8 -60.6   -1.8469 8 -60.6304   -1.8469 6.7 -60.6304 LAYER bastion_bridge
+QUAD ld_black -1.8469 6.7 -60.6304   -1.8469 8 -60.6304   -1.7172 8 -60.7172   -1.7172 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black -1.7172 6.7 -60.7172   -1.7172 8 -60.7172   -1.6304 8 -60.8469   -1.6304 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black -1.6304 6.7 -60.8469   -1.6304 8 -60.8469   -1.6 8 -61   -1.6 6.7 -61 LAYER bastion_bridge
+QUAD ld_black -1.6 6.7 -61   -1.6 8 -61   -1.6304 8 -61.1531   -1.6304 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black -1.6304 6.7 -61.1531   -1.6304 8 -61.1531   -1.7172 8 -61.2828   -1.7172 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black -1.7172 6.7 -61.2828   -1.7172 8 -61.2828   -1.8469 8 -61.3696   -1.8469 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -1.8469 6.7 -61.3696   -1.8469 8 -61.3696   -2 8 -61.4   -2 6.7 -61.4 LAYER bastion_bridge
+QUAD ld_black -2 6.7 -61.4   -2 8 -61.4   -2.1531 8 -61.3696   -2.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -2.1531 6.7 -61.3696   -2.1531 8 -61.3696   -2.2828 8 -61.2828   -2.2828 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black -2.2828 6.7 -61.2828   -2.2828 8 -61.2828   -2.3696 8 -61.1531   -2.3696 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black -2.3696 6.7 -61.1531   -2.3696 8 -61.1531   -2.4 8 -61   -2.4 6.7 -61 LAYER bastion_bridge
+QUAD ld_black -0.4 6.7 -61   -0.4 8 -61   -0.3696 8 -60.8469   -0.3696 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black -0.3696 6.7 -60.8469   -0.3696 8 -60.8469   -0.2828 8 -60.7172   -0.2828 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black -0.2828 6.7 -60.7172   -0.2828 8 -60.7172   -0.1531 8 -60.6304   -0.1531 6.7 -60.6304 LAYER bastion_bridge
+QUAD ld_black -0.1531 6.7 -60.6304   -0.1531 8 -60.6304   0 8 -60.6   0 6.7 -60.6 LAYER bastion_bridge
+QUAD ld_black 0 6.7 -60.6   0 8 -60.6   0.1531 8 -60.6304   0.1531 6.7 -60.6304 LAYER bastion_bridge
+QUAD ld_black 0.1531 6.7 -60.6304   0.1531 8 -60.6304   0.2828 8 -60.7172   0.2828 6.7 -60.7172 LAYER bastion_bridge
+QUAD ld_black 0.2828 6.7 -60.7172   0.2828 8 -60.7172   0.3696 8 -60.8469   0.3696 6.7 -60.8469 LAYER bastion_bridge
+QUAD ld_black 0.3696 6.7 -60.8469   0.3696 8 -60.8469   0.4 8 -61   0.4 6.7 -61 LAYER bastion_bridge
+QUAD ld_black 0.4 6.7 -61   0.4 8 -61   0.3696 8 -61.1531   0.3696 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black 0.3696 6.7 -61.1531   0.3696 8 -61.1531   0.2828 8 -61.2828   0.2828 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black 0.2828 6.7 -61.2828   0.2828 8 -61.2828   0.1531 8 -61.3696   0.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black 0.1531 6.7 -61.3696   0.1531 8 -61.3696   0 8 -61.4   0 6.7 -61.4 LAYER bastion_bridge
+QUAD ld_black 0 6.7 -61.4   0 8 -61.4   -0.1531 8 -61.3696   -0.1531 6.7 -61.3696 LAYER bastion_bridge
+QUAD ld_black -0.1531 6.7 -61.3696   -0.1531 8 -61.3696   -0.2828 8 -61.2828   -0.2828 6.7 -61.2828 LAYER bastion_bridge
+QUAD ld_black -0.2828 6.7 -61.2828   -0.2828 8 -61.2828   -0.3696 8 -61.1531   -0.3696 6.7 -61.1531 LAYER bastion_bridge
+QUAD ld_black -0.3696 6.7 -61.1531   -0.3696 8 -61.1531   -0.4 8 -61   -0.4 6.7 -61 LAYER bastion_bridge
+QUAD ld_black -2.6 6.8 -61   -2.5543 6.8 -60.7704   -2.5543 8 -60.7704   -2.6 8 -61 LAYER bastion_bridge
+QUAD ld_black -2.5543 6.8 -60.7704   -2.4243 6.8 -60.5757   -2.4243 8 -60.5757   -2.5543 8 -60.7704 LAYER bastion_bridge
+QUAD ld_black -2.4243 6.8 -60.5757   -2.2296 6.8 -60.4457   -2.2296 8 -60.4457   -2.4243 8 -60.5757 LAYER bastion_bridge
+QUAD ld_black -2.2296 6.8 -60.4457   -2 6.8 -60.4   -2 8 -60.4   -2.2296 8 -60.4457 LAYER bastion_bridge
+QUAD ld_black -2 6.8 -60.4   -1.7704 6.8 -60.4457   -1.7704 8 -60.4457   -2 8 -60.4 LAYER bastion_bridge
+QUAD ld_black -1.7704 6.8 -60.4457   -1.5757 6.8 -60.5757   -1.5757 8 -60.5757   -1.7704 8 -60.4457 LAYER bastion_bridge
+QUAD ld_black -1.5757 6.8 -60.5757   -1.4457 6.8 -60.7704   -1.4457 8 -60.7704   -1.5757 8 -60.5757 LAYER bastion_bridge
+QUAD ld_black -1.4457 6.8 -60.7704   -1.4 6.8 -61   -1.4 8 -61   -1.4457 8 -60.7704 LAYER bastion_bridge
+QUAD ld_black -1.4 6.8 -61   -1.4457 6.8 -61.2296   -1.4457 8 -61.2296   -1.4 8 -61 LAYER bastion_bridge
+QUAD ld_black -1.4457 6.8 -61.2296   -1.5757 6.8 -61.4243   -1.5757 8 -61.4243   -1.4457 8 -61.2296 LAYER bastion_bridge
+QUAD ld_black -1.5757 6.8 -61.4243   -1.7704 6.8 -61.5543   -1.7704 8 -61.5543   -1.5757 8 -61.4243 LAYER bastion_bridge
+QUAD ld_black -1.7704 6.8 -61.5543   -2 6.8 -61.6   -2 8 -61.6   -1.7704 8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -2 6.8 -61.6   -2.2296 6.8 -61.5543   -2.2296 8 -61.5543   -2 8 -61.6 LAYER bastion_bridge
+QUAD ld_black -2.2296 6.8 -61.5543   -2.4243 6.8 -61.4243   -2.4243 8 -61.4243   -2.2296 8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -2.4243 6.8 -61.4243   -2.5543 6.8 -61.2296   -2.5543 8 -61.2296   -2.4243 8 -61.4243 LAYER bastion_bridge
+QUAD ld_black -2.5543 6.8 -61.2296   -2.6 6.8 -61   -2.6 8 -61   -2.5543 8 -61.2296 LAYER bastion_bridge
+QUAD ld_black -0.6 6.8 -61   -0.5543 6.8 -60.7704   -0.5543 8 -60.7704   -0.6 8 -61 LAYER bastion_bridge
+QUAD ld_black -0.5543 6.8 -60.7704   -0.4243 6.8 -60.5757   -0.4243 8 -60.5757   -0.5543 8 -60.7704 LAYER bastion_bridge
+QUAD ld_black -0.4243 6.8 -60.5757   -0.2296 6.8 -60.4457   -0.2296 8 -60.4457   -0.4243 8 -60.5757 LAYER bastion_bridge
+QUAD ld_black -0.2296 6.8 -60.4457   0 6.8 -60.4   0 8 -60.4   -0.2296 8 -60.4457 LAYER bastion_bridge
+QUAD ld_black 0 6.8 -60.4   0.2296 6.8 -60.4457   0.2296 8 -60.4457   0 8 -60.4 LAYER bastion_bridge
+QUAD ld_black 0.2296 6.8 -60.4457   0.4243 6.8 -60.5757   0.4243 8 -60.5757   0.2296 8 -60.4457 LAYER bastion_bridge
+QUAD ld_black 0.4243 6.8 -60.5757   0.5543 6.8 -60.7704   0.5543 8 -60.7704   0.4243 8 -60.5757 LAYER bastion_bridge
+QUAD ld_black 0.5543 6.8 -60.7704   0.6 6.8 -61   0.6 8 -61   0.5543 8 -60.7704 LAYER bastion_bridge
+QUAD ld_black 0.6 6.8 -61   0.5543 6.8 -61.2296   0.5543 8 -61.2296   0.6 8 -61 LAYER bastion_bridge
+QUAD ld_black 0.5543 6.8 -61.2296   0.4243 6.8 -61.4243   0.4243 8 -61.4243   0.5543 8 -61.2296 LAYER bastion_bridge
+QUAD ld_black 0.4243 6.8 -61.4243   0.2296 6.8 -61.5543   0.2296 8 -61.5543   0.4243 8 -61.4243 LAYER bastion_bridge
+QUAD ld_black 0.2296 6.8 -61.5543   0 6.8 -61.6   0 8 -61.6   0.2296 8 -61.5543 LAYER bastion_bridge
+QUAD ld_black 0 6.8 -61.6   -0.2296 6.8 -61.5543   -0.2296 8 -61.5543   0 8 -61.6 LAYER bastion_bridge
+QUAD ld_black -0.2296 6.8 -61.5543   -0.4243 6.8 -61.4243   -0.4243 8 -61.4243   -0.2296 8 -61.5543 LAYER bastion_bridge
+QUAD ld_black -0.4243 6.8 -61.4243   -0.5543 6.8 -61.2296   -0.5543 8 -61.2296   -0.4243 8 -61.4243 LAYER bastion_bridge
+QUAD ld_black -0.5543 6.8 -61.2296   -0.6 6.8 -61   -0.6 8 -61   -0.5543 8 -61.2296 LAYER bastion_bridge
+QUAD ld_black -2.4 7.7 -63   -2.4 8 -63   -2.3696 8 -62.8469   -2.3696 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black -2.3696 7.7 -62.8469   -2.3696 8 -62.8469   -2.2828 8 -62.7172   -2.2828 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black -2.2828 7.7 -62.7172   -2.2828 8 -62.7172   -2.1531 8 -62.6304   -2.1531 7.7 -62.6304 LAYER bastion_bridge
+QUAD ld_black -2.1531 7.7 -62.6304   -2.1531 8 -62.6304   -2 8 -62.6   -2 7.7 -62.6 LAYER bastion_bridge
+QUAD ld_black -2 7.7 -62.6   -2 8 -62.6   -1.8469 8 -62.6304   -1.8469 7.7 -62.6304 LAYER bastion_bridge
+QUAD ld_black -1.8469 7.7 -62.6304   -1.8469 8 -62.6304   -1.7172 8 -62.7172   -1.7172 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black -1.7172 7.7 -62.7172   -1.7172 8 -62.7172   -1.6304 8 -62.8469   -1.6304 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black -1.6304 7.7 -62.8469   -1.6304 8 -62.8469   -1.6 8 -63   -1.6 7.7 -63 LAYER bastion_bridge
+QUAD ld_black -1.6 7.7 -63   -1.6 8 -63   -1.6304 8 -63.1531   -1.6304 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black -1.6304 7.7 -63.1531   -1.6304 8 -63.1531   -1.7172 8 -63.2828   -1.7172 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black -1.7172 7.7 -63.2828   -1.7172 8 -63.2828   -1.8469 8 -63.3696   -1.8469 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -1.8469 7.7 -63.3696   -1.8469 8 -63.3696   -2 8 -63.4   -2 7.7 -63.4 LAYER bastion_bridge
+QUAD ld_black -2 7.7 -63.4   -2 8 -63.4   -2.1531 8 -63.3696   -2.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -2.1531 7.7 -63.3696   -2.1531 8 -63.3696   -2.2828 8 -63.2828   -2.2828 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black -2.2828 7.7 -63.2828   -2.2828 8 -63.2828   -2.3696 8 -63.1531   -2.3696 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black -2.3696 7.7 -63.1531   -2.3696 8 -63.1531   -2.4 8 -63   -2.4 7.7 -63 LAYER bastion_bridge
+QUAD ld_black -0.4 7.7 -63   -0.4 8 -63   -0.3696 8 -62.8469   -0.3696 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black -0.3696 7.7 -62.8469   -0.3696 8 -62.8469   -0.2828 8 -62.7172   -0.2828 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black -0.2828 7.7 -62.7172   -0.2828 8 -62.7172   -0.1531 8 -62.6304   -0.1531 7.7 -62.6304 LAYER bastion_bridge
+QUAD ld_black -0.1531 7.7 -62.6304   -0.1531 8 -62.6304   0 8 -62.6   0 7.7 -62.6 LAYER bastion_bridge
+QUAD ld_black 0 7.7 -62.6   0 8 -62.6   0.1531 8 -62.6304   0.1531 7.7 -62.6304 LAYER bastion_bridge
+QUAD ld_black 0.1531 7.7 -62.6304   0.1531 8 -62.6304   0.2828 8 -62.7172   0.2828 7.7 -62.7172 LAYER bastion_bridge
+QUAD ld_black 0.2828 7.7 -62.7172   0.2828 8 -62.7172   0.3696 8 -62.8469   0.3696 7.7 -62.8469 LAYER bastion_bridge
+QUAD ld_black 0.3696 7.7 -62.8469   0.3696 8 -62.8469   0.4 8 -63   0.4 7.7 -63 LAYER bastion_bridge
+QUAD ld_black 0.4 7.7 -63   0.4 8 -63   0.3696 8 -63.1531   0.3696 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black 0.3696 7.7 -63.1531   0.3696 8 -63.1531   0.2828 8 -63.2828   0.2828 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black 0.2828 7.7 -63.2828   0.2828 8 -63.2828   0.1531 8 -63.3696   0.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black 0.1531 7.7 -63.3696   0.1531 8 -63.3696   0 8 -63.4   0 7.7 -63.4 LAYER bastion_bridge
+QUAD ld_black 0 7.7 -63.4   0 8 -63.4   -0.1531 8 -63.3696   -0.1531 7.7 -63.3696 LAYER bastion_bridge
+QUAD ld_black -0.1531 7.7 -63.3696   -0.1531 8 -63.3696   -0.2828 8 -63.2828   -0.2828 7.7 -63.2828 LAYER bastion_bridge
+QUAD ld_black -0.2828 7.7 -63.2828   -0.2828 8 -63.2828   -0.3696 8 -63.1531   -0.3696 7.7 -63.1531 LAYER bastion_bridge
+QUAD ld_black -0.3696 7.7 -63.1531   -0.3696 8 -63.1531   -0.4 8 -63   -0.4 7.7 -63 LAYER bastion_bridge
+QUAD ld_black -2.6 7.8 -63   -2.5543 7.8 -62.7704   -2.5543 8 -62.7704   -2.6 8 -63 LAYER bastion_bridge
+QUAD ld_black -2.5543 7.8 -62.7704   -2.4243 7.8 -62.5757   -2.4243 8 -62.5757   -2.5543 8 -62.7704 LAYER bastion_bridge
+QUAD ld_black -2.4243 7.8 -62.5757   -2.2296 7.8 -62.4457   -2.2296 8 -62.4457   -2.4243 8 -62.5757 LAYER bastion_bridge
+QUAD ld_black -2.2296 7.8 -62.4457   -2 7.8 -62.4   -2 8 -62.4   -2.2296 8 -62.4457 LAYER bastion_bridge
+QUAD ld_black -2 7.8 -62.4   -1.7704 7.8 -62.4457   -1.7704 8 -62.4457   -2 8 -62.4 LAYER bastion_bridge
+QUAD ld_black -1.7704 7.8 -62.4457   -1.5757 7.8 -62.5757   -1.5757 8 -62.5757   -1.7704 8 -62.4457 LAYER bastion_bridge
+QUAD ld_black -1.5757 7.8 -62.5757   -1.4457 7.8 -62.7704   -1.4457 8 -62.7704   -1.5757 8 -62.5757 LAYER bastion_bridge
+QUAD ld_black -1.4457 7.8 -62.7704   -1.4 7.8 -63   -1.4 8 -63   -1.4457 8 -62.7704 LAYER bastion_bridge
+QUAD ld_black -1.4 7.8 -63   -1.4457 7.8 -63.2296   -1.4457 8 -63.2296   -1.4 8 -63 LAYER bastion_bridge
+QUAD ld_black -1.4457 7.8 -63.2296   -1.5757 7.8 -63.4243   -1.5757 8 -63.4243   -1.4457 8 -63.2296 LAYER bastion_bridge
+QUAD ld_black -1.5757 7.8 -63.4243   -1.7704 7.8 -63.5543   -1.7704 8 -63.5543   -1.5757 8 -63.4243 LAYER bastion_bridge
+QUAD ld_black -1.7704 7.8 -63.5543   -2 7.8 -63.6   -2 8 -63.6   -1.7704 8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -2 7.8 -63.6   -2.2296 7.8 -63.5543   -2.2296 8 -63.5543   -2 8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.2296 7.8 -63.5543   -2.4243 7.8 -63.4243   -2.4243 8 -63.4243   -2.2296 8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -2.4243 7.8 -63.4243   -2.5543 7.8 -63.2296   -2.5543 8 -63.2296   -2.4243 8 -63.4243 LAYER bastion_bridge
+QUAD ld_black -2.5543 7.8 -63.2296   -2.6 7.8 -63   -2.6 8 -63   -2.5543 8 -63.2296 LAYER bastion_bridge
+QUAD ld_black -0.6 7.8 -63   -0.5543 7.8 -62.7704   -0.5543 8 -62.7704   -0.6 8 -63 LAYER bastion_bridge
+QUAD ld_black -0.5543 7.8 -62.7704   -0.4243 7.8 -62.5757   -0.4243 8 -62.5757   -0.5543 8 -62.7704 LAYER bastion_bridge
+QUAD ld_black -0.4243 7.8 -62.5757   -0.2296 7.8 -62.4457   -0.2296 8 -62.4457   -0.4243 8 -62.5757 LAYER bastion_bridge
+QUAD ld_black -0.2296 7.8 -62.4457   0 7.8 -62.4   0 8 -62.4   -0.2296 8 -62.4457 LAYER bastion_bridge
+QUAD ld_black 0 7.8 -62.4   0.2296 7.8 -62.4457   0.2296 8 -62.4457   0 8 -62.4 LAYER bastion_bridge
+QUAD ld_black 0.2296 7.8 -62.4457   0.4243 7.8 -62.5757   0.4243 8 -62.5757   0.2296 8 -62.4457 LAYER bastion_bridge
+QUAD ld_black 0.4243 7.8 -62.5757   0.5543 7.8 -62.7704   0.5543 8 -62.7704   0.4243 8 -62.5757 LAYER bastion_bridge
+QUAD ld_black 0.5543 7.8 -62.7704   0.6 7.8 -63   0.6 8 -63   0.5543 8 -62.7704 LAYER bastion_bridge
+QUAD ld_black 0.6 7.8 -63   0.5543 7.8 -63.2296   0.5543 8 -63.2296   0.6 8 -63 LAYER bastion_bridge
+QUAD ld_black 0.5543 7.8 -63.2296   0.4243 7.8 -63.4243   0.4243 8 -63.4243   0.5543 8 -63.2296 LAYER bastion_bridge
+QUAD ld_black 0.4243 7.8 -63.4243   0.2296 7.8 -63.5543   0.2296 8 -63.5543   0.4243 8 -63.4243 LAYER bastion_bridge
+QUAD ld_black 0.2296 7.8 -63.5543   0 7.8 -63.6   0 8 -63.6   0.2296 8 -63.5543 LAYER bastion_bridge
+QUAD ld_black 0 7.8 -63.6   -0.2296 7.8 -63.5543   -0.2296 8 -63.5543   0 8 -63.6 LAYER bastion_bridge
+QUAD ld_black -0.2296 7.8 -63.5543   -0.4243 7.8 -63.4243   -0.4243 8 -63.4243   -0.2296 8 -63.5543 LAYER bastion_bridge
+QUAD ld_black -0.4243 7.8 -63.4243   -0.5543 7.8 -63.2296   -0.5543 8 -63.2296   -0.4243 8 -63.4243 LAYER bastion_bridge
+QUAD ld_black -0.5543 7.8 -63.2296   -0.6 7.8 -63   -0.6 8 -63   -0.5543 8 -63.2296 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -60   -3 5.6 -58   -3 8 -58   -3 7.6 -64 LAYER bastion_bridge
+TRI ld_black -3 5.6 -60   -3 7.6 -64   -2.5602 6 -60.8 LAYER bastion_bridge
+TRI ld_black 1 5.6 -60   0.5602 6 -60.8   1 7.6 -64 LAYER bastion_bridge
+QUAD ld_black -0.5602 6 -60.8   -1 5.6 -60   -1.4398 6 -60.8   -1 7.6 -64 LAYER bastion_bridge
+QUAD ld_black -2.5602 6 -60.8   -3 7.6 -64   -1 7.6 -64   -1.4398 6 -60.8 LAYER bastion_bridge
+QUAD ld_black 0.5602 6 -60.8   -0.5602 6 -60.8   -1 7.6 -64   1 7.6 -64 LAYER bastion_bridge
+TRI ld_black 1 5.6 -60   0.5543 5.9852 -60.7704   0.5602 6 -60.8 LAYER bastion_bridge
+TRI ld_black 1 5.6 -60   0.4243 5.8879 -60.5757   0.5543 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black 1 5.6 -60   0.2296 5.8228 -60.4457   0.4243 5.8879 -60.5757 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -60   -1 5.6 -60   0 5.8 -60.4   0.2296 5.8228 -60.4457 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -0.2296 5.8228 -60.4457   0 5.8 -60.4 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -0.4243 5.8879 -60.5757   -0.2296 5.8228 -60.4457 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -0.5543 5.9852 -60.7704   -0.4243 5.8879 -60.5757 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -0.5602 6 -60.8   -0.5543 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black -3 5.6 -60   -2.5602 6 -60.8   -2.5543 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black -3 5.6 -60   -2.5543 5.9852 -60.7704   -2.4243 5.8879 -60.5757 LAYER bastion_bridge
+TRI ld_black -3 5.6 -60   -2.4243 5.8879 -60.5757   -2.2296 5.8228 -60.4457 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -60   -2.2296 5.8228 -60.4457   -2 5.8 -60.4   -1 5.6 -60 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -2 5.8 -60.4   -1.7704 5.8228 -60.4457 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -1.7704 5.8228 -60.4457   -1.5757 5.8879 -60.5757 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -1.5757 5.8879 -60.5757   -1.4457 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black -1 5.6 -60   -1.4457 5.9852 -60.7704   -1.4398 6 -60.8 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -60   1 7.6 -64   1 8 -58   1 5.6 -58 LAYER bastion_bridge
+TRI ld_black -3 8 -64   -3 7.6 -64   -3 8 -58 LAYER bastion_bridge
+QUAD ld_black -3 8 -64   1 8 -64   1 7.6 -64   -3 7.6 -64 LAYER bastion_bridge
+TRI ld_black 1 8 -64   1 8 -58   1 7.6 -64 LAYER bastion_bridge
+QUAD ld_black -2.8 6 -60   0.8 6 -60   0.8 7.8 -63.6   -2.8 7.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.8 6 -60   -2.8 7.8 -63.6   -2.8 8 -63.6   -2.8 8 -60 LAYER bastion_bridge
+QUAD ld_black 0.8 6 -60   0.8 8 -60   0.8 8 -63.6   0.8 7.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.8 6 -60   -2.8 8 -60   0.8 8 -60   0.8 6 -60 LAYER bastion_bridge
+QUAD ld_black -2.8 7.8 -63.6   0.8 7.8 -63.6   0.8 8 -63.6   -2.8 8 -63.6 LAYER bastion_bridge
+QUAD ld_black -3 8 -58   1 8 -58   0.8 8 -60   -2.8 8 -60 LAYER bastion_bridge
+QUAD ld_black 1 8 -58   1 8 -64   0.8 8 -63.6   0.8 8 -60 LAYER bastion_bridge
+QUAD ld_black 1 8 -64   -3 8 -64   -2.8 8 -63.6   0.8 8 -63.6 LAYER bastion_bridge
+QUAD ld_black -3 8 -64   -3 8 -58   -2.8 8 -60   -2.8 8 -63.6 LAYER bastion_bridge
+TRI ld_black -2.5602 6 -60.8   -2.5543 6 -60.7704   -2.5543 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black -1.4457 5.9852 -60.7704   -1.4457 6 -60.7704   -1.4398 6 -60.8 LAYER bastion_bridge
+QUAD ld_black -2.5543 5.9852 -60.7704   -2.5543 6 -60.7704   -2.4243 6 -60.5757   -2.4243 5.8879 -60.5757 LAYER bastion_bridge
+QUAD ld_black -2.4243 5.8879 -60.5757   -2.4243 6 -60.5757   -2.2296 6 -60.4457   -2.2296 5.8228 -60.4457 LAYER bastion_bridge
+QUAD ld_black -2.2296 5.8228 -60.4457   -2.2296 6 -60.4457   -2 6 -60.4   -2 5.8 -60.4 LAYER bastion_bridge
+QUAD ld_black -2 5.8 -60.4   -2 6 -60.4   -1.7704 6 -60.4457   -1.7704 5.8228 -60.4457 LAYER bastion_bridge
+QUAD ld_black -1.7704 5.8228 -60.4457   -1.7704 6 -60.4457   -1.5757 6 -60.5757   -1.5757 5.8879 -60.5757 LAYER bastion_bridge
+QUAD ld_black -1.5757 5.8879 -60.5757   -1.5757 6 -60.5757   -1.4457 6 -60.7704   -1.4457 5.9852 -60.7704 LAYER bastion_bridge
+QUAD ld_black -2.5602 6 -60.8   -1.4398 6 -60.8   -1.4457 6 -60.7704   -2.5543 6 -60.7704 LAYER bastion_bridge
+QUAD ld_black -2.5543 6 -60.7704   -1.4457 6 -60.7704   -1.5757 6 -60.5757   -2.4243 6 -60.5757 LAYER bastion_bridge
+QUAD ld_black -1.5757 6 -60.5757   -1.7704 6 -60.4457   -2.2296 6 -60.4457   -2.4243 6 -60.5757 LAYER bastion_bridge
+TRI ld_black -2 6 -60.4   -2.2296 6 -60.4457   -1.7704 6 -60.4457 LAYER bastion_bridge
+TRI ld_black -0.5602 6 -60.8   -0.5543 6 -60.7704   -0.5543 5.9852 -60.7704 LAYER bastion_bridge
+TRI ld_black 0.5543 5.9852 -60.7704   0.5543 6 -60.7704   0.5602 6 -60.8 LAYER bastion_bridge
+QUAD ld_black -0.5543 5.9852 -60.7704   -0.5543 6 -60.7704   -0.4243 6 -60.5757   -0.4243 5.8879 -60.5757 LAYER bastion_bridge
+QUAD ld_black -0.4243 5.8879 -60.5757   -0.4243 6 -60.5757   -0.2296 6 -60.4457   -0.2296 5.8228 -60.4457 LAYER bastion_bridge
+QUAD ld_black -0.2296 5.8228 -60.4457   -0.2296 6 -60.4457   0 6 -60.4   0 5.8 -60.4 LAYER bastion_bridge
+QUAD ld_black 0 5.8 -60.4   0 6 -60.4   0.2296 6 -60.4457   0.2296 5.8228 -60.4457 LAYER bastion_bridge
+QUAD ld_black 0.2296 5.8228 -60.4457   0.2296 6 -60.4457   0.4243 6 -60.5757   0.4243 5.8879 -60.5757 LAYER bastion_bridge
+QUAD ld_black 0.4243 5.8879 -60.5757   0.4243 6 -60.5757   0.5543 6 -60.7704   0.5543 5.9852 -60.7704 LAYER bastion_bridge
+QUAD ld_black -0.5602 6 -60.8   0.5602 6 -60.8   0.5543 6 -60.7704   -0.5543 6 -60.7704 LAYER bastion_bridge
+QUAD ld_black -0.5543 6 -60.7704   0.5543 6 -60.7704   0.4243 6 -60.5757   -0.4243 6 -60.5757 LAYER bastion_bridge
+QUAD ld_black 0.4243 6 -60.5757   0.2296 6 -60.4457   -0.2296 6 -60.4457   -0.4243 6 -60.5757 LAYER bastion_bridge
+TRI ld_black 0 6 -60.4   -0.2296 6 -60.4457   0.2296 6 -60.4457 LAYER bastion_bridge
+QUAD ld_black -0.4457 6.8 -56.2296   -0.4 6.8 -56   -0.4 7.6 -56   -0.4457 7.6 -56.2296 LAYER bastion_bridge
+QUAD ld_black -0.5757 6.8 -56.4243   -0.4457 6.8 -56.2296   -0.4457 7.6 -56.2296   -0.5757 7.6 -56.4243 LAYER bastion_bridge
+QUAD ld_black -0.7704 6.8 -56.5543   -0.5757 6.8 -56.4243   -0.5757 7.6 -56.4243   -0.7704 7.6 -56.5543 LAYER bastion_bridge
+QUAD ld_black -1 6.8 -56.6   -0.7704 6.8 -56.5543   -0.7704 7.6 -56.5543   -1 7.6 -56.6 LAYER bastion_bridge
+QUAD ld_black -1.2296 6.8 -56.5543   -1 6.8 -56.6   -1 7.6 -56.6   -1.2296 7.6 -56.5543 LAYER bastion_bridge
+QUAD ld_black -1.4243 6.8 -56.4243   -1.2296 6.8 -56.5543   -1.2296 7.6 -56.5543   -1.4243 7.6 -56.4243 LAYER bastion_bridge
+QUAD ld_black -1.5543 6.8 -56.2296   -1.4243 6.8 -56.4243   -1.4243 7.6 -56.4243   -1.5543 7.6 -56.2296 LAYER bastion_bridge
+QUAD ld_black -1.6 6.8 -56   -1.5543 6.8 -56.2296   -1.5543 7.6 -56.2296   -1.6 7.6 -56 LAYER bastion_bridge
+QUAD ld_black -0.4457 6.8 -55.7704   -0.4457 7 -55.7704   -0.4 7 -56   -0.4 6.8 -56 LAYER bastion_bridge
+QUAD ld_black -0.5757 6.8 -55.5757   -0.5757 7 -55.5757   -0.4457 7 -55.7704   -0.4457 6.8 -55.7704 LAYER bastion_bridge
+QUAD ld_black -0.7704 6.8 -55.4457   -0.7704 7 -55.4457   -0.5757 7 -55.5757   -0.5757 6.8 -55.5757 LAYER bastion_bridge
+QUAD ld_black -1 6.8 -55.4   -1 7 -55.4   -0.7704 7 -55.4457   -0.7704 6.8 -55.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 6.8 -55.4457   -1.2296 7 -55.4457   -1 7 -55.4   -1 6.8 -55.4 LAYER bastion_bridge
+QUAD ld_black -1.4243 6.8 -55.5757   -1.4243 7 -55.5757   -1.2296 7 -55.4457   -1.2296 6.8 -55.4457 LAYER bastion_bridge
+QUAD ld_black -1.5543 6.8 -55.7704   -1.5543 7 -55.7704   -1.4243 7 -55.5757   -1.4243 6.8 -55.5757 LAYER bastion_bridge
+QUAD ld_black -1.6 6.8 -56   -1.6 7 -56   -1.5543 7 -55.7704   -1.5543 6.8 -55.7704 LAYER bastion_bridge
+TRI ld_black -0.7704 7.0457 -55.4457   -0.7704 7 -55.4457   -1 7 -55.4 LAYER bastion_bridge
+QUAD ld_black -0.7704 7.0457 -55.4457   -0.5757 7.1757 -55.5757   -0.5757 7 -55.5757   -0.7704 7 -55.4457 LAYER bastion_bridge
+QUAD ld_black -0.5757 7.1757 -55.5757   -0.4457 7.3704 -55.7704   -0.4457 7 -55.7704   -0.5757 7 -55.5757 LAYER bastion_bridge
+QUAD ld_black -0.4457 7.3704 -55.7704   -0.4 7.6 -56   -0.4 7 -56   -0.4457 7 -55.7704 LAYER bastion_bridge
+TRI ld_black -1.2296 7.0457 -55.4457   -1 7 -55.4   -1.2296 7 -55.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 7.0457 -55.4457   -1.2296 7 -55.4457   -1.4243 7 -55.5757   -1.4243 7.1757 -55.5757 LAYER bastion_bridge
+QUAD ld_black -1.4243 7.1757 -55.5757   -1.4243 7 -55.5757   -1.5543 7 -55.7704   -1.5543 7.3704 -55.7704 LAYER bastion_bridge
+QUAD ld_black -1.5543 7.3704 -55.7704   -1.5543 7 -55.7704   -1.6 7 -56   -1.6 7.6 -56 LAYER bastion_bridge
+QUAD ld_black -0.2609 6.8 -56.3062   -0.2609 7.6 -56.3062   -0.2 7.6 -56   -0.2 6.8 -56 LAYER bastion_bridge
+QUAD ld_black -0.4343 6.8 -56.5657   -0.4343 7.6 -56.5657   -0.2609 7.6 -56.3062   -0.2609 6.8 -56.3062 LAYER bastion_bridge
+QUAD ld_black -0.6938 6.8 -56.7391   -0.6938 7.6 -56.7391   -0.4343 7.6 -56.5657   -0.4343 6.8 -56.5657 LAYER bastion_bridge
+QUAD ld_black -1 6.8 -56.8   -1 7.6 -56.8   -0.6938 7.6 -56.7391   -0.6938 6.8 -56.7391 LAYER bastion_bridge
+QUAD ld_black -1.3062 6.8 -56.7391   -1.3062 7.6 -56.7391   -1 7.6 -56.8   -1 6.8 -56.8 LAYER bastion_bridge
+QUAD ld_black -1.5657 6.8 -56.5657   -1.5657 7.6 -56.5657   -1.3062 7.6 -56.7391   -1.3062 6.8 -56.7391 LAYER bastion_bridge
+QUAD ld_black -1.7391 6.8 -56.3062   -1.7391 7.6 -56.3062   -1.5657 7.6 -56.5657   -1.5657 6.8 -56.5657 LAYER bastion_bridge
+QUAD ld_black -1.8 6.8 -56   -1.8 7.6 -56   -1.7391 7.6 -56.3062   -1.7391 6.8 -56.3062 LAYER bastion_bridge
+TRI ld_black -0.6938 6.8609 -55.2609   -1 6.8 -55.2   -0.6938 6.8 -55.2609 LAYER bastion_bridge
+QUAD ld_black -0.6938 6.8609 -55.2609   -0.6938 6.8 -55.2609   -0.4343 6.8 -55.4343   -0.4343 7.0343 -55.4343 LAYER bastion_bridge
+QUAD ld_black -0.4343 7.0343 -55.4343   -0.4343 6.8 -55.4343   -0.2609 6.8 -55.6938   -0.2609 7.2938 -55.6938 LAYER bastion_bridge
+QUAD ld_black -0.2609 7.2938 -55.6938   -0.2609 6.8 -55.6938   -0.2 6.8 -56   -0.2 7.6 -56 LAYER bastion_bridge
+TRI ld_black -1.3062 6.8609 -55.2609   -1.3062 6.8 -55.2609   -1 6.8 -55.2 LAYER bastion_bridge
+QUAD ld_black -1.3062 6.8609 -55.2609   -1.5657 7.0343 -55.4343   -1.5657 6.8 -55.4343   -1.3062 6.8 -55.2609 LAYER bastion_bridge
+QUAD ld_black -1.5657 7.0343 -55.4343   -1.7391 7.2938 -55.6938   -1.7391 6.8 -55.6938   -1.5657 6.8 -55.4343 LAYER bastion_bridge
+QUAD ld_black -1.7391 7.2938 -55.6938   -1.8 7.6 -56   -1.8 6.8 -56   -1.7391 6.8 -55.6938 LAYER bastion_bridge
+QUAD ld_black -0.4457 7.6 -56.2296   -0.4 7.6 -56   -1.6 7.6 -56   -1.5543 7.6 -56.2296 LAYER bastion_bridge
+QUAD ld_black -0.5757 7.6 -56.4243   -0.4457 7.6 -56.2296   -1.5543 7.6 -56.2296   -1.4243 7.6 -56.4243 LAYER bastion_bridge
+QUAD ld_black -0.7704 7.6 -56.5543   -0.5757 7.6 -56.4243   -1.4243 7.6 -56.4243   -1.2296 7.6 -56.5543 LAYER bastion_bridge
+TRI ld_black -1 7.6 -56.6   -0.7704 7.6 -56.5543   -1.2296 7.6 -56.5543 LAYER bastion_bridge
+TRI ld_black -0.2609 7.6 -56.3062   -0.2 7.6 -56.8   -0.2 7.6 -56 LAYER bastion_bridge
+TRI ld_black -0.4343 7.6 -56.5657   -0.2 7.6 -56.8   -0.2609 7.6 -56.3062 LAYER bastion_bridge
+TRI ld_black -0.6938 7.6 -56.7391   -0.2 7.6 -56.8   -0.4343 7.6 -56.5657 LAYER bastion_bridge
+TRI ld_black -1 7.6 -56.8   -0.2 7.6 -56.8   -0.6938 7.6 -56.7391 LAYER bastion_bridge
+TRI ld_black -1.3062 7.6 -56.7391   -1.8 7.6 -56.8   -1 7.6 -56.8 LAYER bastion_bridge
+TRI ld_black -1.5657 7.6 -56.5657   -1.8 7.6 -56.8   -1.3062 7.6 -56.7391 LAYER bastion_bridge
+TRI ld_black -1.7391 7.6 -56.3062   -1.8 7.6 -56.8   -1.5657 7.6 -56.5657 LAYER bastion_bridge
+TRI ld_black -1.8 7.6 -56   -1.8 7.6 -56.8   -1.7391 7.6 -56.3062 LAYER bastion_bridge
+QUAD ld_black -0.4457 7.3704 -55.7704   -1.5543 7.3704 -55.7704   -1.6 7.6 -56   -0.4 7.6 -56 LAYER bastion_bridge
+QUAD ld_black -0.5757 7.1757 -55.5757   -1.4243 7.1757 -55.5757   -1.5543 7.3704 -55.7704   -0.4457 7.3704 -55.7704 LAYER bastion_bridge
+QUAD ld_black -0.7704 7.0457 -55.4457   -1.2296 7.0457 -55.4457   -1.4243 7.1757 -55.5757   -0.5757 7.1757 -55.5757 LAYER bastion_bridge
+TRI ld_black -1 7 -55.4   -1.2296 7.0457 -55.4457   -0.7704 7.0457 -55.4457 LAYER bastion_bridge
+TRI ld_black -0.2609 7.2938 -55.6938   -0.2 7.6 -56   -0.2 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -0.4343 7.0343 -55.4343   -0.2609 7.2938 -55.6938   -0.2 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -0.6938 6.8609 -55.2609   -0.4343 7.0343 -55.4343   -0.2 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -1 6.8 -55.2   -0.6938 6.8609 -55.2609   -0.2 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -1.3062 6.8609 -55.2609   -1 6.8 -55.2   -1.8 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -1.5657 7.0343 -55.4343   -1.3062 6.8609 -55.2609   -1.8 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -1.7391 7.2938 -55.6938   -1.5657 7.0343 -55.4343   -1.8 6.8 -55.2 LAYER bastion_bridge
+TRI ld_black -1.8 7.6 -56   -1.7391 7.2938 -55.6938   -1.8 6.8 -55.2 LAYER bastion_bridge
+QUAD ld_black -2.6 7.6 -57.6   -2.6 5.6 -57.6   0.6 5.6 -57.6   0.6 7.6 -57.6 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -57.6   0.6 5.6 -57.6   0.6 5.6 -56   0.6 7.6 -56 LAYER bastion_bridge
+QUAD ld_black -2.6 5.6 -57.6   -2.6 7.6 -57.6   -2.6 7.6 -56   -2.6 5.6 -56 LAYER bastion_bridge
+QUAD ld_black -1.8 7.6 -56.8   -1.8 7.6 -56   -2.6 7.6 -56   -2.6 7.6 -57.6 LAYER bastion_bridge
+QUAD ld_black -0.2 7.6 -56   -0.2 7.6 -56.8   0.6 7.6 -57.6   0.6 7.6 -56 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -57.6   -0.2 7.6 -56.8   -1 7.6 -56.8   -2.6 7.6 -57.6 LAYER bastion_bridge
+TRI ld_black -1.8 7.6 -56.8   -2.6 7.6 -57.6   -1 7.6 -56.8 LAYER bastion_bridge
+QUAD ld_black 0.6 5.6 -54.4   -2.6 5.6 -54.4   -2.6 6 -54.4   0.6 6 -54.4 LAYER bastion_bridge
+QUAD ld_black -0.2 6.8 -55.2   -0.2 7.6 -56   0.6 7.6 -56   0.6 6 -54.4 LAYER bastion_bridge
+QUAD ld_black -1 6.8 -55.2   -0.2 6.8 -55.2   0.6 6 -54.4   -2.6 6 -54.4 LAYER bastion_bridge
+TRI ld_black -1 6.8 -55.2   -2.6 6 -54.4   -1.8 6.8 -55.2 LAYER bastion_bridge
+QUAD ld_black -2.6 6 -54.4   -2.6 7.6 -56   -1.8 7.6 -56   -1.8 6.8 -55.2 LAYER bastion_bridge
+QUAD ld_black 0.6 7.6 -56   0.6 5.6 -56   0.6 5.6 -54.4   0.6 6 -54.4 LAYER bastion_bridge
+QUAD ld_black -2.6 5.6 -54.4   -2.6 5.6 -56   -2.6 7.6 -56   -2.6 6 -54.4 LAYER bastion_bridge
+QUAD ld_black 1 8 -58   -3 8 -58   -3 8 -56   1 8 -56 LAYER bastion_bridge
+QUAD ld_black -3 8 -58   -3 5.6 -58   -3 5.6 -56   -3 8 -56 LAYER bastion_bridge
+QUAD ld_black 1 8 -56   1 5.6 -56   1 5.6 -58   1 8 -58 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -54   1 5.6 -54   1 6 -54   -3 6 -54 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -56   1 8 -56   1 6 -54   1 5.6 -54 LAYER bastion_bridge
+QUAD ld_black -3 6 -54   -3 8 -56   -3 5.6 -56   -3 5.6 -54 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -54   -2.6 5.6 -54.4   0.6 5.6 -54.4   1 5.6 -54 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -54   0.6 5.6 -54.4   0.6 5.6 -56   1 5.6 -56 LAYER bastion_bridge
+QUAD ld_black 1 5.6 -56   0.6 5.6 -56   0.6 5.6 -57.6   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black -3 5.6 -56   -2.6 5.6 -56   -2.6 5.6 -54.4   -3 5.6 -54 LAYER bastion_bridge
+QUAD ld_black -2.6 5.6 -57.6   -2.6 5.6 -56   -3 5.6 -56   -3 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 0.6 5.6 -57.6   -2.6 5.6 -57.6   -3 5.6 -58   1 5.6 -58 LAYER bastion_bridge
+QUAD ld_black 1 6 -54   1 8 -56   -3 8 -56   -3 6 -54 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -60.9396   -2.6 10.3381 -60.9396   -2.6 10.3736 -60.4   -2.6 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -62   -2.6 10.1082 -62   -2.6 10.3381 -60.9396   -2.6 8.8 -60.9396 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -62.8   -2.6 9.8301 -62.8   -2.6 10.1082 -62   -2.6 8.8 -62 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -63.6   -2.6 9.4352 -63.6   -2.6 9.8301 -62.8   -2.6 8.8 -62.8 LAYER bastion_bridge
+QUAD ld_black -2.6 10.3736 -60.4   -2.6 10.3381 -60.9396   -2.4 10.5381 -60.9396   -2.4 10.5736 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.6 10.3381 -60.9396   -2.6 10.1082 -62   -2.4 10.3082 -62   -2.4 10.5381 -60.9396 LAYER bastion_bridge
+QUAD ld_black -2.6 10.1082 -62   -2.6 9.8301 -62.8   -2.4 10.0301 -62.8   -2.4 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black -2.6 9.8301 -62.8   -2.6 9.4352 -63.6   -2.4 9.6352 -63.6   -2.4 10.0301 -62.8 LAYER bastion_bridge
+QUAD ld_black 0.6 10.3736 -60.4   0.6 10.3381 -60.9396   0.6 8.8 -60.9396   0.6 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black 0.6 10.3381 -60.9396   0.6 10.1082 -62   0.6 8.8 -62   0.6 8.8 -60.9396 LAYER bastion_bridge
+QUAD ld_black 0.6 10.1082 -62   0.6 9.8301 -62.8   0.6 8.8 -62.8   0.6 8.8 -62 LAYER bastion_bridge
+QUAD ld_black 0.6 9.8301 -62.8   0.6 9.4352 -63.6   0.6 8.8 -63.6   0.6 8.8 -62.8 LAYER bastion_bridge
+QUAD ld_black 0.4 10.5381 -60.9396   0.6 10.3381 -60.9396   0.6 10.3736 -60.4   0.4 10.5736 -60.4 LAYER bastion_bridge
+QUAD ld_black 0.4 10.3082 -62   0.6 10.1082 -62   0.6 10.3381 -60.9396   0.4 10.5381 -60.9396 LAYER bastion_bridge
+QUAD ld_black 0.4 10.0301 -62.8   0.6 9.8301 -62.8   0.6 10.1082 -62   0.4 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black 0.4 9.6352 -63.6   0.6 9.4352 -63.6   0.6 9.8301 -62.8   0.4 10.0301 -62.8 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -60.4   -2.6 10.3736 -60.4   0.6 10.3736 -60.4   0.6 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.6 9.4352 -63.6   -2.6 8.8 -63.6   0.6 8.8 -63.6   0.6 9.4352 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.6 10.3736 -60.4   -2.4 10.5736 -60.4   0.4 10.5736 -60.4   0.6 10.3736 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.4 9.6352 -63.6   -2.6 9.4352 -63.6   0.6 9.4352 -63.6   0.4 9.6352 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.4 10.5736 -60.4   -2.4 10.5381 -60.9396   0.4 10.5381 -60.9396   0.4 10.5736 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.4 10.5381 -60.9396   -2.4 10.3082 -62   0.4 10.3082 -62   0.4 10.5381 -60.9396 LAYER bastion_bridge
+QUAD ld_black -2.4 10.3082 -62   -2.4 10.0301 -62.8   0.4 10.0301 -62.8   0.4 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black -2.4 10.0301 -62.8   -2.4 9.6352 -63.6   0.4 9.6352 -63.6   0.4 10.0301 -62.8 LAYER bastion_bridge
+TRI ld_black -1.3062 10.0513 -62.7391   -1 10.0301 -62.8   -1.3062 10.0301 -62.7391 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.0513 -62.7391   -1.3062 10.0301 -62.7391   -1.5657 10.0301 -62.5657   -1.5657 10.1116 -62.5657 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.1116 -62.5657   -1.5657 10.0301 -62.5657   -1.7391 10.0301 -62.3062   -1.7391 10.2018 -62.3062 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.2018 -62.3062   -1.7391 10.0301 -62.3062   -1.8 10.0301 -62   -1.8 10.3082 -62 LAYER bastion_bridge
+TRI ld_black -0.6938 10.0513 -62.7391   -0.6938 10.0301 -62.7391   -1 10.0301 -62.8 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.0513 -62.7391   -0.4343 10.1116 -62.5657   -0.4343 10.0301 -62.5657   -0.6938 10.0301 -62.7391 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.1116 -62.5657   -0.2609 10.2018 -62.3062   -0.2609 10.0301 -62.3062   -0.4343 10.0301 -62.5657 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.2018 -62.3062   -0.2 10.3082 -62   -0.2 10.0301 -62   -0.2609 10.0301 -62.3062 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.1048 -62.2296   -0.4457 10.0301 -62.2296   -0.4 10.0301 -62   -0.4 10.1048 -62 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.1048 -62.4243   -0.5757 10.0301 -62.4243   -0.4457 10.0301 -62.2296   -0.4457 10.1048 -62.2296 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.1048 -62.5543   -0.7704 10.0301 -62.5543   -0.5757 10.0301 -62.4243   -0.5757 10.1048 -62.4243 LAYER bastion_bridge
+QUAD ld_black -1 10.1048 -62.6   -1 10.0301 -62.6   -0.7704 10.0301 -62.5543   -0.7704 10.1048 -62.5543 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.1048 -62.5543   -1.2296 10.0301 -62.5543   -1 10.0301 -62.6   -1 10.1048 -62.6 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.1048 -62.4243   -1.4243 10.0301 -62.4243   -1.2296 10.0301 -62.5543   -1.2296 10.1048 -62.5543 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.1048 -62.2296   -1.5543 10.0301 -62.2296   -1.4243 10.0301 -62.4243   -1.4243 10.1048 -62.4243 LAYER bastion_bridge
+QUAD ld_black -1.6 10.1048 -62   -1.6 10.0301 -62   -1.5543 10.0301 -62.2296   -1.5543 10.1048 -62.2296 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.3082 -61.7704   -1.5543 10.0301 -61.7704   -1.6 10.0301 -62   -1.6 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.3082 -61.5757   -1.4243 10.0301 -61.5757   -1.5543 10.0301 -61.7704   -1.5543 10.3082 -61.7704 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.3082 -61.4457   -1.2296 10.0301 -61.4457   -1.4243 10.0301 -61.5757   -1.4243 10.3082 -61.5757 LAYER bastion_bridge
+QUAD ld_black -1 10.3082 -61.4   -1 10.0301 -61.4   -1.2296 10.0301 -61.4457   -1.2296 10.3082 -61.4457 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.3082 -61.4457   -0.7704 10.0301 -61.4457   -1 10.0301 -61.4   -1 10.3082 -61.4 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.3082 -61.5757   -0.5757 10.0301 -61.5757   -0.7704 10.0301 -61.4457   -0.7704 10.3082 -61.4457 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.3082 -61.7704   -0.4457 10.0301 -61.7704   -0.5757 10.0301 -61.5757   -0.5757 10.3082 -61.5757 LAYER bastion_bridge
+QUAD ld_black -0.4 10.3082 -62   -0.4 10.0301 -62   -0.4457 10.0301 -61.7704   -0.4457 10.3082 -61.7704 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.3082 -61.6938   -1.8 10.3082 -62   -1.8 10.0301 -62   -1.7391 10.0301 -61.6938 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.3082 -61.4343   -1.7391 10.3082 -61.6938   -1.7391 10.0301 -61.6938   -1.5657 10.0301 -61.4343 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.3082 -61.2609   -1.5657 10.3082 -61.4343   -1.5657 10.0301 -61.4343   -1.3062 10.0301 -61.2609 LAYER bastion_bridge
+QUAD ld_black -1 10.3082 -61.2   -1.3062 10.3082 -61.2609   -1.3062 10.0301 -61.2609   -1 10.0301 -61.2 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.3082 -61.2609   -1 10.3082 -61.2   -1 10.0301 -61.2   -0.6938 10.0301 -61.2609 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.3082 -61.4343   -0.6938 10.3082 -61.2609   -0.6938 10.0301 -61.2609   -0.4343 10.0301 -61.4343 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.3082 -61.6938   -0.4343 10.3082 -61.4343   -0.4343 10.0301 -61.4343   -0.2609 10.0301 -61.6938 LAYER bastion_bridge
+QUAD ld_black -0.2 10.3082 -62   -0.2609 10.3082 -61.6938   -0.2609 10.0301 -61.6938   -0.2 10.0301 -62 LAYER bastion_bridge
+TRI ld_black -1.2296 10.1203 -62.5543   -1.2296 10.1048 -62.5543   -1 10.1048 -62.6 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.1203 -62.5543   -1.4243 10.1644 -62.4243   -1.4243 10.1048 -62.4243   -1.2296 10.1048 -62.5543 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.1644 -62.4243   -1.5543 10.2304 -62.2296   -1.5543 10.1048 -62.2296   -1.4243 10.1048 -62.4243 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.2304 -62.2296   -1.6 10.3082 -62   -1.6 10.1048 -62   -1.5543 10.1048 -62.2296 LAYER bastion_bridge
+TRI ld_black -0.7704 10.1203 -62.5543   -1 10.1048 -62.6   -0.7704 10.1048 -62.5543 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.1203 -62.5543   -0.7704 10.1048 -62.5543   -0.5757 10.1048 -62.4243   -0.5757 10.1644 -62.4243 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.1644 -62.4243   -0.5757 10.1048 -62.4243   -0.4457 10.1048 -62.2296   -0.4457 10.2304 -62.2296 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.2304 -62.2296   -0.4457 10.1048 -62.2296   -0.4 10.1048 -62   -0.4 10.3082 -62 LAYER bastion_bridge
+TRI ld_black -1.7391 10.3764 -61.6938   -1.8 10.3082 -62   -1.7391 10.3082 -61.6938 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.3764 -61.6938   -1.7391 10.3082 -61.6938   -1.5657 10.3082 -61.4343   -1.5657 10.4341 -61.4343 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.4341 -61.4343   -1.5657 10.3082 -61.4343   -1.3062 10.3082 -61.2609   -1.3062 10.4727 -61.2609 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.4727 -61.2609   -1.3062 10.3082 -61.2609   -1 10.3082 -61.2   -1 10.4863 -61.2 LAYER bastion_bridge
+TRI ld_black -0.2609 10.3764 -61.6938   -0.2609 10.3082 -61.6938   -0.2 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.3764 -61.6938   -0.4343 10.4341 -61.4343   -0.4343 10.3082 -61.4343   -0.2609 10.3082 -61.6938 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.4341 -61.4343   -0.6938 10.4727 -61.2609   -0.6938 10.3082 -61.2609   -0.4343 10.3082 -61.4343 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.4727 -61.2609   -1 10.4863 -61.2   -1 10.3082 -61.2   -0.6938 10.3082 -61.2609 LAYER bastion_bridge
+TRI ld_black -1.5543 10.3612 -61.7704   -1.5543 10.3082 -61.7704   -1.6 10.3082 -62 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.3612 -61.7704   -1.4243 10.4061 -61.5757   -1.4243 10.3082 -61.5757   -1.5543 10.3082 -61.7704 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.4061 -61.5757   -1.2296 10.4361 -61.4457   -1.2296 10.3082 -61.4457   -1.4243 10.3082 -61.5757 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.4361 -61.4457   -1 10.4466 -61.4   -1 10.3082 -61.4   -1.2296 10.3082 -61.4457 LAYER bastion_bridge
+TRI ld_black -0.4457 10.3612 -61.7704   -0.4 10.3082 -62   -0.4457 10.3082 -61.7704 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.3612 -61.7704   -0.4457 10.3082 -61.7704   -0.5757 10.3082 -61.5757   -0.5757 10.4061 -61.5757 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.4061 -61.5757   -0.5757 10.3082 -61.5757   -0.7704 10.3082 -61.4457   -0.7704 10.4361 -61.4457 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.4361 -61.4457   -0.7704 10.3082 -61.4457   -1 10.3082 -61.4   -1 10.4466 -61.4 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -60.4   -3 8.8 -60   -3 8.8 -64   -2.6 8.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -63.6   -3 8.8 -64   1 8.8 -64   0.6 8.8 -63.6 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -63.6   1 8.8 -64   1 8.8 -60   0.6 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -60.4   1 8.8 -60   0.2 8.8 -60   0.2 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black 0.2 8.8 -60.4   0.2 8.8 -60.1   -2.2 8.8 -60.1   -2.2 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black -2.2 8.8 -60.4   -2.2 8.8 -60   -3 8.8 -60   -2.6 8.8 -60.4 LAYER bastion_bridge
+QUAD ld_black -3 10.4 -60   -3 10.3381 -60.9396   -3 8.8 -60.9396   -3 8.8 -60 LAYER bastion_bridge
+QUAD ld_black -3 10.3381 -60.9396   -3 10.1545 -61.8634   -3 8.8 -61.8634   -3 8.8 -60.9396 LAYER bastion_bridge
+QUAD ld_black -3 10.1545 -61.8634   -3 9.8521 -62.7554   -3 8.8 -62.7554   -3 8.8 -61.8634 LAYER bastion_bridge
+QUAD ld_black -3 9.8521 -62.7554   -3 9.4352 -63.6   -3 8.8 -63.6   -3 8.8 -62.7554 LAYER bastion_bridge
+QUAD ld_black -3 9.4352 -63.6   -3 9 -64.2   -3 8.8 -64   -3 8.8 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.2 11.1312 -61.044   -3 10.3381 -60.9396   -3 10.4 -60   -2.2 11.2 -60 LAYER bastion_bridge
+QUAD ld_black -2.2 10.9272 -62.0704   -3 10.1545 -61.8634   -3 10.3381 -60.9396   -2.2 11.1312 -61.044 LAYER bastion_bridge
+QUAD ld_black -2.2 10.5912 -63.0616   -3 9.8521 -62.7554   -3 10.1545 -61.8634   -2.2 10.9272 -62.0704 LAYER bastion_bridge
+QUAD ld_black -2.2 10.128 -64   -3 9.4352 -63.6   -3 9.8521 -62.7554   -2.2 10.5912 -63.0616 LAYER bastion_bridge
+TRI ld_black -2.2 9.5965 -64.7965   -3 9.4352 -63.6   -2.2 10.128 -64 LAYER bastion_bridge
+TRI ld_black -2.2 9.5965 -64.7965   -3 9 -64.2   -3 9.4352 -63.6 LAYER bastion_bridge
+QUAD ld_black -2.0435 10.9747 -61.044   -2.2 11.1312 -61.044   -2.2 11.2 -60   -2 11 -60 LAYER bastion_bridge
+QUAD ld_black -2.0863 10.8135 -62.0704   -2.2 10.9272 -62.0704   -2.2 11.1312 -61.044   -2.0435 10.9747 -61.044 LAYER bastion_bridge
+QUAD ld_black -2.1277 10.5189 -63.0616   -2.2 10.5912 -63.0616   -2.2 10.9272 -62.0704   -2.0863 10.8135 -62.0704 LAYER bastion_bridge
+QUAD ld_black -2.1668 10.0948 -64   -2.2 10.128 -64   -2.2 10.5912 -63.0616   -2.1277 10.5189 -63.0616 LAYER bastion_bridge
+TRI ld_black -2.1668 10.0948 -64   -2.2 9.5965 -64.7965   -2.2 10.128 -64 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -60.9396   1 10.3381 -60.9396   1 10.4 -60   1 8.8 -60 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -61.8634   1 10.1545 -61.8634   1 10.3381 -60.9396   1 8.8 -60.9396 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -62.7554   1 9.8521 -62.7554   1 10.1545 -61.8634   1 8.8 -61.8634 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -63.6   1 9.4352 -63.6   1 9.8521 -62.7554   1 8.8 -62.7554 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -64   1 9 -64.2   1 9.4352 -63.6   1 8.8 -63.6 LAYER bastion_bridge
+QUAD ld_black 1 10.4 -60   1 10.3381 -60.9396   0.2 11.1312 -61.044   0.2 11.2 -60 LAYER bastion_bridge
+QUAD ld_black 1 10.3381 -60.9396   1 10.1545 -61.8634   0.2 10.9272 -62.0704   0.2 11.1312 -61.044 LAYER bastion_bridge
+QUAD ld_black 1 10.1545 -61.8634   1 9.8521 -62.7554   0.2 10.5912 -63.0616   0.2 10.9272 -62.0704 LAYER bastion_bridge
+QUAD ld_black 1 9.8521 -62.7554   1 9.4352 -63.6   0.2 10.128 -64   0.2 10.5912 -63.0616 LAYER bastion_bridge
+TRI ld_black 0.2 10.128 -64   1 9.4352 -63.6   0.2 9.5965 -64.7965 LAYER bastion_bridge
+TRI ld_black 1 9.4352 -63.6   1 9 -64.2   0.2 9.5965 -64.7965 LAYER bastion_bridge
+QUAD ld_black 0.2 11.2 -60   0.2 11.1312 -61.044   0.0435 10.9747 -61.044   0 11 -60 LAYER bastion_bridge
+QUAD ld_black 0.2 11.1312 -61.044   0.2 10.9272 -62.0704   0.0863 10.8135 -62.0704   0.0435 10.9747 -61.044 LAYER bastion_bridge
+QUAD ld_black 0.2 10.9272 -62.0704   0.2 10.5912 -63.0616   0.1277 10.5189 -63.0616   0.0863 10.8135 -62.0704 LAYER bastion_bridge
+QUAD ld_black 0.2 10.5912 -63.0616   0.2 10.128 -64   0.1668 10.0948 -64   0.1277 10.5189 -63.0616 LAYER bastion_bridge
+TRI ld_black 0.2 10.128 -64   0.2 9.5965 -64.7965   0.1668 10.0948 -64 LAYER bastion_bridge
+QUAD ld_black 0 11 -60   0.0435 10.9747 -61.044   -2.0435 10.9747 -61.044   -2 11 -60 LAYER bastion_bridge
+QUAD ld_black 0.0435 10.9747 -61.044   0.0863 10.8135 -62.0704   -2.0863 10.8135 -62.0704   -2.0435 10.9747 -61.044 LAYER bastion_bridge
+QUAD ld_black 0.0863 10.8135 -62.0704   0.1277 10.5189 -63.0616   -2.1277 10.5189 -63.0616   -2.0863 10.8135 -62.0704 LAYER bastion_bridge
+QUAD ld_black 0.1277 10.5189 -63.0616   0.1668 10.0948 -64   -2.1668 10.0948 -64   -2.1277 10.5189 -63.0616 LAYER bastion_bridge
+QUAD ld_black 0.1668 10.0948 -64   0.2 9.5965 -64.7965   -2.2 9.5965 -64.7965   -2.1668 10.0948 -64 LAYER bastion_bridge
+QUAD ld_black -2 10.4 -60.1   -2 10.4 -60   -2.2 8.8 -60   -2.2 8.8 -60.1 LAYER bastion_bridge
+QUAD ld_black 0 10.4 -60.1   0 10.4 -60   -2 10.4 -60   -2 10.4 -60.1 LAYER bastion_bridge
+QUAD ld_black 0.2 8.8 -60.1   0.2 8.8 -60   0 10.4 -60   0 10.4 -60.1 LAYER bastion_bridge
+QUAD ld_black 0 10.4 -60.1   -2 10.4 -60.1   -2.2 8.8 -60.1   0.2 8.8 -60.1 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -64   -3 9 -64.2   -2.2 9.5965 -64.7965   -2.2 8.8 -64 LAYER bastion_bridge
+QUAD ld_black -2.2 8.8 -64   -2.2 9.5965 -64.7965   -2.1 9.5965 -64.7965   -2.1 8.8 -64 LAYER bastion_bridge
+TRI ld_black -2.1 9.2 -64.4   -2.1 9.2 -64   -2.1 8.8 -64 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -64   -2.1 9.2 -64   -2.0848 9.2765 -64 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -64   -2.0848 9.2765 -64   -2.0414 9.3414 -64 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -64   -2.0414 9.3414 -64   -1.9765 9.3848 -64 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -64   -1.9765 9.3848 -64   -1.9 9.4 -64 LAYER bastion_bridge
+QUAD ld_black -1.9 9.4 -64.4   -1.9 9.4 -64   -1.9765 9.3848 -64   -1.9765 9.3848 -64.4 LAYER bastion_bridge
+QUAD ld_black -1.9765 9.3848 -64.4   -1.9765 9.3848 -64   -2.0414 9.3414 -64   -2.0414 9.3414 -64.4 LAYER bastion_bridge
+QUAD ld_black -2.0414 9.3414 -64.4   -2.0414 9.3414 -64   -2.0848 9.2765 -64   -2.0848 9.2765 -64.4 LAYER bastion_bridge
+QUAD ld_black -2.0848 9.2765 -64.4   -2.0848 9.2765 -64   -2.1 9.2 -64   -2.1 9.2 -64.4 LAYER bastion_bridge
+TRI ld_black -2.0848 9.2765 -64.4765   -2.0848 9.2765 -64.4   -2.1 9.2 -64.4 LAYER bastion_bridge
+QUAD ld_black -2.0848 9.2765 -64.4765   -2.0414 9.3414 -64.5414   -2.0414 9.3414 -64.4   -2.0848 9.2765 -64.4 LAYER bastion_bridge
+QUAD ld_black -2.0414 9.3414 -64.5414   -1.9765 9.3848 -64.5848   -1.9765 9.3848 -64.4   -2.0414 9.3414 -64.4 LAYER bastion_bridge
+QUAD ld_black -1.9765 9.3848 -64.5848   -1.9 9.4 -64.6   -1.9 9.4 -64.4   -1.9765 9.3848 -64.4 LAYER bastion_bridge
+TRI ld_black -0.0235 9.3848 -64.5848   -0.1 9.4 -64.6   0.1 9.4 -64.6 LAYER bastion_bridge
+TRI ld_black 0.0414 9.3414 -64.5414   -0.0235 9.3848 -64.5848   0.1 9.4 -64.6 LAYER bastion_bridge
+TRI ld_black 0.0848 9.2765 -64.4765   0.0414 9.3414 -64.5414   0.1 9.4 -64.6 LAYER bastion_bridge
+TRI ld_black 0.1 9.2 -64.4   0.0848 9.2765 -64.4765   0.1 9.4 -64.6 LAYER bastion_bridge
+QUAD ld_black 0.2 9.5965 -64.7965   1 9 -64.2   1 8.8 -64   0.2 8.8 -64 LAYER bastion_bridge
+QUAD ld_black 0.1 9.5965 -64.7965   0.2 9.5965 -64.7965   0.2 8.8 -64   0.1 8.8 -64 LAYER bastion_bridge
+TRI ld_black 0.1 8.8 -64   0.1 9.2 -64   0.1 9.2 -64.4 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -64   -0.1 9.4 -64   -0.0235 9.3848 -64 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -64   -0.0235 9.3848 -64   0.0414 9.3414 -64 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -64   0.0414 9.3414 -64   0.0848 9.2765 -64 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -64   0.0848 9.2765 -64   0.1 9.2 -64 LAYER bastion_bridge
+QUAD ld_black -0.1 9.4 -64.4   -0.0235 9.3848 -64.4   -0.0235 9.3848 -64   -0.1 9.4 -64 LAYER bastion_bridge
+QUAD ld_black -0.0235 9.3848 -64.4   0.0414 9.3414 -64.4   0.0414 9.3414 -64   -0.0235 9.3848 -64 LAYER bastion_bridge
+QUAD ld_black 0.0414 9.3414 -64.4   0.0848 9.2765 -64.4   0.0848 9.2765 -64   0.0414 9.3414 -64 LAYER bastion_bridge
+QUAD ld_black 0.0848 9.2765 -64.4   0.1 9.2 -64.4   0.1 9.2 -64   0.0848 9.2765 -64 LAYER bastion_bridge
+TRI ld_black 0.0848 9.2765 -64.4765   0.1 9.2 -64.4   0.0848 9.2765 -64.4 LAYER bastion_bridge
+QUAD ld_black 0.0848 9.2765 -64.4765   0.0848 9.2765 -64.4   0.0414 9.3414 -64.4   0.0414 9.3414 -64.5414 LAYER bastion_bridge
+QUAD ld_black 0.0414 9.3414 -64.5414   0.0414 9.3414 -64.4   -0.0235 9.3848 -64.4   -0.0235 9.3848 -64.5848 LAYER bastion_bridge
+QUAD ld_black -0.0235 9.3848 -64.5848   -0.0235 9.3848 -64.4   -0.1 9.4 -64.4   -0.1 9.4 -64.6 LAYER bastion_bridge
+TRI ld_black -1.9765 9.3848 -64.5848   -2.1 9.4 -64.6   -1.9 9.4 -64.6 LAYER bastion_bridge
+TRI ld_black -2.0414 9.3414 -64.5414   -2.1 9.4 -64.6   -1.9765 9.3848 -64.5848 LAYER bastion_bridge
+TRI ld_black -2.0848 9.2765 -64.4765   -2.1 9.4 -64.6   -2.0414 9.3414 -64.5414 LAYER bastion_bridge
+TRI ld_black -2.1 9.2 -64.4   -2.1 9.4 -64.6   -2.0848 9.2765 -64.4765 LAYER bastion_bridge
+QUAD ld_black -2.1 8.8 -64   -2.1 9.2 -64   0.1 9.2 -64   0.1 8.8 -64 LAYER bastion_bridge
+QUAD ld_black -1.9 9.2 -64   -1.9 9.4 -64   -0.1 9.4 -64   -0.1 9.2 -64 LAYER bastion_bridge
+QUAD ld_black 0.1 9.4 -64.6   -2.1 9.4 -64.6   -2.1 9.5965 -64.7965   0.1 9.5965 -64.7965 LAYER bastion_bridge
+QUAD ld_black -1.9 9.4 -64.6   -0.1 9.4 -64.6   -0.1 9.4 -64   -1.9 9.4 -64 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -59.0604   0.6 10.3381 -59.0604   0.6 10.3736 -59.6   0.6 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -58   0.6 10.1082 -58   0.6 10.3381 -59.0604   0.6 8.8 -59.0604 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -57.2   0.6 9.8301 -57.2   0.6 10.1082 -58   0.6 8.8 -58 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -56.4   0.6 9.4352 -56.4   0.6 9.8301 -57.2   0.6 8.8 -57.2 LAYER bastion_bridge
+QUAD ld_black 0.6 10.3736 -59.6   0.6 10.3381 -59.0604   0.4 10.5381 -59.0604   0.4 10.5736 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.6 10.3381 -59.0604   0.6 10.1082 -58   0.4 10.3082 -58   0.4 10.5381 -59.0604 LAYER bastion_bridge
+QUAD ld_black 0.6 10.1082 -58   0.6 9.8301 -57.2   0.4 10.0301 -57.2   0.4 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black 0.6 9.8301 -57.2   0.6 9.4352 -56.4   0.4 9.6352 -56.4   0.4 10.0301 -57.2 LAYER bastion_bridge
+QUAD ld_black -2.6 10.3736 -59.6   -2.6 10.3381 -59.0604   -2.6 8.8 -59.0604   -2.6 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black -2.6 10.3381 -59.0604   -2.6 10.1082 -58   -2.6 8.8 -58   -2.6 8.8 -59.0604 LAYER bastion_bridge
+QUAD ld_black -2.6 10.1082 -58   -2.6 9.8301 -57.2   -2.6 8.8 -57.2   -2.6 8.8 -58 LAYER bastion_bridge
+QUAD ld_black -2.6 9.8301 -57.2   -2.6 9.4352 -56.4   -2.6 8.8 -56.4   -2.6 8.8 -57.2 LAYER bastion_bridge
+QUAD ld_black -2.4 10.5381 -59.0604   -2.6 10.3381 -59.0604   -2.6 10.3736 -59.6   -2.4 10.5736 -59.6 LAYER bastion_bridge
+QUAD ld_black -2.4 10.3082 -58   -2.6 10.1082 -58   -2.6 10.3381 -59.0604   -2.4 10.5381 -59.0604 LAYER bastion_bridge
+QUAD ld_black -2.4 10.0301 -57.2   -2.6 9.8301 -57.2   -2.6 10.1082 -58   -2.4 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black -2.4 9.6352 -56.4   -2.6 9.4352 -56.4   -2.6 9.8301 -57.2   -2.4 10.0301 -57.2 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -59.6   0.6 10.3736 -59.6   -2.6 10.3736 -59.6   -2.6 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.6 9.4352 -56.4   0.6 8.8 -56.4   -2.6 8.8 -56.4   -2.6 9.4352 -56.4 LAYER bastion_bridge
+QUAD ld_black 0.6 10.3736 -59.6   0.4 10.5736 -59.6   -2.4 10.5736 -59.6   -2.6 10.3736 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.4 9.6352 -56.4   0.6 9.4352 -56.4   -2.6 9.4352 -56.4   -2.4 9.6352 -56.4 LAYER bastion_bridge
+QUAD ld_black 0.4 10.5736 -59.6   0.4 10.5381 -59.0604   -2.4 10.5381 -59.0604   -2.4 10.5736 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.4 10.5381 -59.0604   0.4 10.3082 -58   -2.4 10.3082 -58   -2.4 10.5381 -59.0604 LAYER bastion_bridge
+QUAD ld_black 0.4 10.3082 -58   0.4 10.0301 -57.2   -2.4 10.0301 -57.2   -2.4 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black 0.4 10.0301 -57.2   0.4 9.6352 -56.4   -2.4 9.6352 -56.4   -2.4 10.0301 -57.2 LAYER bastion_bridge
+TRI ld_black -0.6938 10.0513 -57.2609   -1 10.0301 -57.2   -0.6938 10.0301 -57.2609 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.0513 -57.2609   -0.6938 10.0301 -57.2609   -0.4343 10.0301 -57.4343   -0.4343 10.1116 -57.4343 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.1116 -57.4343   -0.4343 10.0301 -57.4343   -0.2609 10.0301 -57.6938   -0.2609 10.2018 -57.6938 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.2018 -57.6938   -0.2609 10.0301 -57.6938   -0.2 10.0301 -58   -0.2 10.3082 -58 LAYER bastion_bridge
+TRI ld_black -1.3062 10.0513 -57.2609   -1.3062 10.0301 -57.2609   -1 10.0301 -57.2 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.0513 -57.2609   -1.5657 10.1116 -57.4343   -1.5657 10.0301 -57.4343   -1.3062 10.0301 -57.2609 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.1116 -57.4343   -1.7391 10.2018 -57.6938   -1.7391 10.0301 -57.6938   -1.5657 10.0301 -57.4343 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.2018 -57.6938   -1.8 10.3082 -58   -1.8 10.0301 -58   -1.7391 10.0301 -57.6938 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.1048 -57.7704   -1.5543 10.0301 -57.7704   -1.6 10.0301 -58   -1.6 10.1048 -58 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.1048 -57.5757   -1.4243 10.0301 -57.5757   -1.5543 10.0301 -57.7704   -1.5543 10.1048 -57.7704 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.1048 -57.4457   -1.2296 10.0301 -57.4457   -1.4243 10.0301 -57.5757   -1.4243 10.1048 -57.5757 LAYER bastion_bridge
+QUAD ld_black -1 10.1048 -57.4   -1 10.0301 -57.4   -1.2296 10.0301 -57.4457   -1.2296 10.1048 -57.4457 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.1048 -57.4457   -0.7704 10.0301 -57.4457   -1 10.0301 -57.4   -1 10.1048 -57.4 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.1048 -57.5757   -0.5757 10.0301 -57.5757   -0.7704 10.0301 -57.4457   -0.7704 10.1048 -57.4457 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.1048 -57.7704   -0.4457 10.0301 -57.7704   -0.5757 10.0301 -57.5757   -0.5757 10.1048 -57.5757 LAYER bastion_bridge
+QUAD ld_black -0.4 10.1048 -58   -0.4 10.0301 -58   -0.4457 10.0301 -57.7704   -0.4457 10.1048 -57.7704 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.3082 -58.2296   -0.4457 10.0301 -58.2296   -0.4 10.0301 -58   -0.4 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.3082 -58.4243   -0.5757 10.0301 -58.4243   -0.4457 10.0301 -58.2296   -0.4457 10.3082 -58.2296 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.3082 -58.5543   -0.7704 10.0301 -58.5543   -0.5757 10.0301 -58.4243   -0.5757 10.3082 -58.4243 LAYER bastion_bridge
+QUAD ld_black -1 10.3082 -58.6   -1 10.0301 -58.6   -0.7704 10.0301 -58.5543   -0.7704 10.3082 -58.5543 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.3082 -58.5543   -1.2296 10.0301 -58.5543   -1 10.0301 -58.6   -1 10.3082 -58.6 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.3082 -58.4243   -1.4243 10.0301 -58.4243   -1.2296 10.0301 -58.5543   -1.2296 10.3082 -58.5543 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.3082 -58.2296   -1.5543 10.0301 -58.2296   -1.4243 10.0301 -58.4243   -1.4243 10.3082 -58.4243 LAYER bastion_bridge
+QUAD ld_black -1.6 10.3082 -58   -1.6 10.0301 -58   -1.5543 10.0301 -58.2296   -1.5543 10.3082 -58.2296 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.3082 -58.3062   -0.2 10.3082 -58   -0.2 10.0301 -58   -0.2609 10.0301 -58.3062 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.3082 -58.5657   -0.2609 10.3082 -58.3062   -0.2609 10.0301 -58.3062   -0.4343 10.0301 -58.5657 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.3082 -58.7391   -0.4343 10.3082 -58.5657   -0.4343 10.0301 -58.5657   -0.6938 10.0301 -58.7391 LAYER bastion_bridge
+QUAD ld_black -1 10.3082 -58.8   -0.6938 10.3082 -58.7391   -0.6938 10.0301 -58.7391   -1 10.0301 -58.8 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.3082 -58.7391   -1 10.3082 -58.8   -1 10.0301 -58.8   -1.3062 10.0301 -58.7391 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.3082 -58.5657   -1.3062 10.3082 -58.7391   -1.3062 10.0301 -58.7391   -1.5657 10.0301 -58.5657 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.3082 -58.3062   -1.5657 10.3082 -58.5657   -1.5657 10.0301 -58.5657   -1.7391 10.0301 -58.3062 LAYER bastion_bridge
+QUAD ld_black -1.8 10.3082 -58   -1.7391 10.3082 -58.3062   -1.7391 10.0301 -58.3062   -1.8 10.0301 -58 LAYER bastion_bridge
+TRI ld_black -0.7704 10.1203 -57.4457   -0.7704 10.1048 -57.4457   -1 10.1048 -57.4 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.1203 -57.4457   -0.5757 10.1644 -57.5757   -0.5757 10.1048 -57.5757   -0.7704 10.1048 -57.4457 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.1644 -57.5757   -0.4457 10.2304 -57.7704   -0.4457 10.1048 -57.7704   -0.5757 10.1048 -57.5757 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.2304 -57.7704   -0.4 10.3082 -58   -0.4 10.1048 -58   -0.4457 10.1048 -57.7704 LAYER bastion_bridge
+TRI ld_black -1.2296 10.1203 -57.4457   -1 10.1048 -57.4   -1.2296 10.1048 -57.4457 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.1203 -57.4457   -1.2296 10.1048 -57.4457   -1.4243 10.1048 -57.5757   -1.4243 10.1644 -57.5757 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.1644 -57.5757   -1.4243 10.1048 -57.5757   -1.5543 10.1048 -57.7704   -1.5543 10.2304 -57.7704 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.2304 -57.7704   -1.5543 10.1048 -57.7704   -1.6 10.1048 -58   -1.6 10.3082 -58 LAYER bastion_bridge
+TRI ld_black -0.2609 10.3764 -58.3062   -0.2 10.3082 -58   -0.2609 10.3082 -58.3062 LAYER bastion_bridge
+QUAD ld_black -0.2609 10.3764 -58.3062   -0.2609 10.3082 -58.3062   -0.4343 10.3082 -58.5657   -0.4343 10.4341 -58.5657 LAYER bastion_bridge
+QUAD ld_black -0.4343 10.4341 -58.5657   -0.4343 10.3082 -58.5657   -0.6938 10.3082 -58.7391   -0.6938 10.4727 -58.7391 LAYER bastion_bridge
+QUAD ld_black -0.6938 10.4727 -58.7391   -0.6938 10.3082 -58.7391   -1 10.3082 -58.8   -1 10.4863 -58.8 LAYER bastion_bridge
+TRI ld_black -1.7391 10.3764 -58.3062   -1.7391 10.3082 -58.3062   -1.8 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black -1.7391 10.3764 -58.3062   -1.5657 10.4341 -58.5657   -1.5657 10.3082 -58.5657   -1.7391 10.3082 -58.3062 LAYER bastion_bridge
+QUAD ld_black -1.5657 10.4341 -58.5657   -1.3062 10.4727 -58.7391   -1.3062 10.3082 -58.7391   -1.5657 10.3082 -58.5657 LAYER bastion_bridge
+QUAD ld_black -1.3062 10.4727 -58.7391   -1 10.4863 -58.8   -1 10.3082 -58.8   -1.3062 10.3082 -58.7391 LAYER bastion_bridge
+TRI ld_black -0.4457 10.3612 -58.2296   -0.4457 10.3082 -58.2296   -0.4 10.3082 -58 LAYER bastion_bridge
+QUAD ld_black -0.4457 10.3612 -58.2296   -0.5757 10.4061 -58.4243   -0.5757 10.3082 -58.4243   -0.4457 10.3082 -58.2296 LAYER bastion_bridge
+QUAD ld_black -0.5757 10.4061 -58.4243   -0.7704 10.4361 -58.5543   -0.7704 10.3082 -58.5543   -0.5757 10.3082 -58.4243 LAYER bastion_bridge
+QUAD ld_black -0.7704 10.4361 -58.5543   -1 10.4466 -58.6   -1 10.3082 -58.6   -0.7704 10.3082 -58.5543 LAYER bastion_bridge
+TRI ld_black -1.5543 10.3612 -58.2296   -1.6 10.3082 -58   -1.5543 10.3082 -58.2296 LAYER bastion_bridge
+QUAD ld_black -1.5543 10.3612 -58.2296   -1.5543 10.3082 -58.2296   -1.4243 10.3082 -58.4243   -1.4243 10.4061 -58.4243 LAYER bastion_bridge
+QUAD ld_black -1.4243 10.4061 -58.4243   -1.4243 10.3082 -58.4243   -1.2296 10.3082 -58.5543   -1.2296 10.4361 -58.5543 LAYER bastion_bridge
+QUAD ld_black -1.2296 10.4361 -58.5543   -1.2296 10.3082 -58.5543   -1 10.3082 -58.6   -1 10.4466 -58.6 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -59.6   1 8.8 -60   1 8.8 -56   0.6 8.8 -56.4 LAYER bastion_bridge
+QUAD ld_black 0.6 8.8 -56.4   1 8.8 -56   -3 8.8 -56   -2.6 8.8 -56.4 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -56.4   -3 8.8 -56   -3 8.8 -60   -2.6 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black -2.6 8.8 -59.6   -3 8.8 -60   -2.2 8.8 -60   -2.2 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black -2.2 8.8 -59.6   -2.2 8.8 -59.9   0.2 8.8 -59.9   0.2 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black 0.2 8.8 -59.6   0.2 8.8 -60   1 8.8 -60   0.6 8.8 -59.6 LAYER bastion_bridge
+QUAD ld_black 1 10.4 -60   1 10.3381 -59.0604   1 8.8 -59.0604   1 8.8 -60 LAYER bastion_bridge
+QUAD ld_black 1 10.3381 -59.0604   1 10.1545 -58.1366   1 8.8 -58.1366   1 8.8 -59.0604 LAYER bastion_bridge
+QUAD ld_black 1 10.1545 -58.1366   1 9.8521 -57.2446   1 8.8 -57.2446   1 8.8 -58.1366 LAYER bastion_bridge
+QUAD ld_black 1 9.8521 -57.2446   1 9.4352 -56.4   1 8.8 -56.4   1 8.8 -57.2446 LAYER bastion_bridge
+QUAD ld_black 1 9.4352 -56.4   1 9 -55.8   1 8.8 -56   1 8.8 -56.4 LAYER bastion_bridge
+QUAD ld_black 0.2 11.1312 -58.956   1 10.3381 -59.0604   1 10.4 -60   0.2 11.2 -60 LAYER bastion_bridge
+QUAD ld_black 0.2 10.9272 -57.9296   1 10.1545 -58.1366   1 10.3381 -59.0604   0.2 11.1312 -58.956 LAYER bastion_bridge
+QUAD ld_black 0.2 10.5912 -56.9384   1 9.8521 -57.2446   1 10.1545 -58.1366   0.2 10.9272 -57.9296 LAYER bastion_bridge
+QUAD ld_black 0.2 10.128 -56   1 9.4352 -56.4   1 9.8521 -57.2446   0.2 10.5912 -56.9384 LAYER bastion_bridge
+TRI ld_black 0.2 9.5965 -55.2035   1 9.4352 -56.4   0.2 10.128 -56 LAYER bastion_bridge
+TRI ld_black 0.2 9.5965 -55.2035   1 9 -55.8   1 9.4352 -56.4 LAYER bastion_bridge
+QUAD ld_black 0.0435 10.9747 -58.956   0.2 11.1312 -58.956   0.2 11.2 -60   0 11 -60 LAYER bastion_bridge
+QUAD ld_black 0.0863 10.8135 -57.9296   0.2 10.9272 -57.9296   0.2 11.1312 -58.956   0.0435 10.9747 -58.956 LAYER bastion_bridge
+QUAD ld_black 0.1277 10.5189 -56.9384   0.2 10.5912 -56.9384   0.2 10.9272 -57.9296   0.0863 10.8135 -57.9296 LAYER bastion_bridge
+QUAD ld_black 0.1668 10.0948 -56   0.2 10.128 -56   0.2 10.5912 -56.9384   0.1277 10.5189 -56.9384 LAYER bastion_bridge
+TRI ld_black 0.1668 10.0948 -56   0.2 9.5965 -55.2035   0.2 10.128 -56 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -59.0604   -3 10.3381 -59.0604   -3 10.4 -60   -3 8.8 -60 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -58.1366   -3 10.1545 -58.1366   -3 10.3381 -59.0604   -3 8.8 -59.0604 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -57.2446   -3 9.8521 -57.2446   -3 10.1545 -58.1366   -3 8.8 -58.1366 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -56.4   -3 9.4352 -56.4   -3 9.8521 -57.2446   -3 8.8 -57.2446 LAYER bastion_bridge
+QUAD ld_black -3 8.8 -56   -3 9 -55.8   -3 9.4352 -56.4   -3 8.8 -56.4 LAYER bastion_bridge
+QUAD ld_black -3 10.4 -60   -3 10.3381 -59.0604   -2.2 11.1312 -58.956   -2.2 11.2 -60 LAYER bastion_bridge
+QUAD ld_black -3 10.3381 -59.0604   -3 10.1545 -58.1366   -2.2 10.9272 -57.9296   -2.2 11.1312 -58.956 LAYER bastion_bridge
+QUAD ld_black -3 10.1545 -58.1366   -3 9.8521 -57.2446   -2.2 10.5912 -56.9384   -2.2 10.9272 -57.9296 LAYER bastion_bridge
+QUAD ld_black -3 9.8521 -57.2446   -3 9.4352 -56.4   -2.2 10.128 -56   -2.2 10.5912 -56.9384 LAYER bastion_bridge
+TRI ld_black -2.2 10.128 -56   -3 9.4352 -56.4   -2.2 9.5965 -55.2035 LAYER bastion_bridge
+TRI ld_black -3 9.4352 -56.4   -3 9 -55.8   -2.2 9.5965 -55.2035 LAYER bastion_bridge
+QUAD ld_black -2.2 11.2 -60   -2.2 11.1312 -58.956   -2.0435 10.9747 -58.956   -2 11 -60 LAYER bastion_bridge
+QUAD ld_black -2.2 11.1312 -58.956   -2.2 10.9272 -57.9296   -2.0863 10.8135 -57.9296   -2.0435 10.9747 -58.956 LAYER bastion_bridge
+QUAD ld_black -2.2 10.9272 -57.9296   -2.2 10.5912 -56.9384   -2.1277 10.5189 -56.9384   -2.0863 10.8135 -57.9296 LAYER bastion_bridge
+QUAD ld_black -2.2 10.5912 -56.9384   -2.2 10.128 -56   -2.1668 10.0948 -56   -2.1277 10.5189 -56.9384 LAYER bastion_bridge
+TRI ld_black -2.2 10.128 -56   -2.2 9.5965 -55.2035   -2.1668 10.0948 -56 LAYER bastion_bridge
+QUAD ld_black -2 11 -60   -2.0435 10.9747 -58.956   0.0435 10.9747 -58.956   0 11 -60 LAYER bastion_bridge
+QUAD ld_black -2.0435 10.9747 -58.956   -2.0863 10.8135 -57.9296   0.0863 10.8135 -57.9296   0.0435 10.9747 -58.956 LAYER bastion_bridge
+QUAD ld_black -2.0863 10.8135 -57.9296   -2.1277 10.5189 -56.9384   0.1277 10.5189 -56.9384   0.0863 10.8135 -57.9296 LAYER bastion_bridge
+QUAD ld_black -2.1277 10.5189 -56.9384   -2.1668 10.0948 -56   0.1668 10.0948 -56   0.1277 10.5189 -56.9384 LAYER bastion_bridge
+QUAD ld_black -2.1668 10.0948 -56   -2.2 9.5965 -55.2035   0.2 9.5965 -55.2035   0.1668 10.0948 -56 LAYER bastion_bridge
+QUAD ld_black 0 10.4 -59.9   0 10.4 -60   0.2 8.8 -60   0.2 8.8 -59.9 LAYER bastion_bridge
+QUAD ld_black -2 10.4 -59.9   -2 10.4 -60   0 10.4 -60   0 10.4 -59.9 LAYER bastion_bridge
+QUAD ld_black -2.2 8.8 -59.9   -2.2 8.8 -60   -2 10.4 -60   -2 10.4 -59.9 LAYER bastion_bridge
+QUAD ld_black -2 10.4 -59.9   0 10.4 -59.9   0.2 8.8 -59.9   -2.2 8.8 -59.9 LAYER bastion_bridge
+QUAD ld_black 1 8.8 -56   1 9 -55.8   0.2 9.5965 -55.2035   0.2 8.8 -56 LAYER bastion_bridge
+QUAD ld_black 0.2 8.8 -56   0.2 9.5965 -55.2035   0.1 9.5965 -55.2035   0.1 8.8 -56 LAYER bastion_bridge
+TRI ld_black 0.1 9.2 -55.6   0.1 9.2 -56   0.1 8.8 -56 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -56   0.1 9.2 -56   0.0848 9.2765 -56 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -56   0.0848 9.2765 -56   0.0414 9.3414 -56 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -56   0.0414 9.3414 -56   -0.0235 9.3848 -56 LAYER bastion_bridge
+TRI ld_black -0.1 9.2 -56   -0.0235 9.3848 -56   -0.1 9.4 -56 LAYER bastion_bridge
+QUAD ld_black -0.1 9.4 -55.6   -0.1 9.4 -56   -0.0235 9.3848 -56   -0.0235 9.3848 -55.6 LAYER bastion_bridge
+QUAD ld_black -0.0235 9.3848 -55.6   -0.0235 9.3848 -56   0.0414 9.3414 -56   0.0414 9.3414 -55.6 LAYER bastion_bridge
+QUAD ld_black 0.0414 9.3414 -55.6   0.0414 9.3414 -56   0.0848 9.2765 -56   0.0848 9.2765 -55.6 LAYER bastion_bridge
+QUAD ld_black 0.0848 9.2765 -55.6   0.0848 9.2765 -56   0.1 9.2 -56   0.1 9.2 -55.6 LAYER bastion_bridge
+TRI ld_black 0.0848 9.2765 -55.5235   0.0848 9.2765 -55.6   0.1 9.2 -55.6 LAYER bastion_bridge
+QUAD ld_black 0.0848 9.2765 -55.5235   0.0414 9.3414 -55.4586   0.0414 9.3414 -55.6   0.0848 9.2765 -55.6 LAYER bastion_bridge
+QUAD ld_black 0.0414 9.3414 -55.4586   -0.0235 9.3848 -55.4152   -0.0235 9.3848 -55.6   0.0414 9.3414 -55.6 LAYER bastion_bridge
+QUAD ld_black -0.0235 9.3848 -55.4152   -0.1 9.4 -55.4   -0.1 9.4 -55.6   -0.0235 9.3848 -55.6 LAYER bastion_bridge
+TRI ld_black -1.9765 9.3848 -55.4152   -1.9 9.4 -55.4   -2.1 9.4 -55.4 LAYER bastion_bridge
+TRI ld_black -2.0414 9.3414 -55.4586   -1.9765 9.3848 -55.4152   -2.1 9.4 -55.4 LAYER bastion_bridge
+TRI ld_black -2.0848 9.2765 -55.5235   -2.0414 9.3414 -55.4586   -2.1 9.4 -55.4 LAYER bastion_bridge
+TRI ld_black -2.1 9.2 -55.6   -2.0848 9.2765 -55.5235   -2.1 9.4 -55.4 LAYER bastion_bridge
+QUAD ld_black -2.2 9.5965 -55.2035   -3 9 -55.8   -3 8.8 -56   -2.2 8.8 -56 LAYER bastion_bridge
+QUAD ld_black -2.1 9.5965 -55.2035   -2.2 9.5965 -55.2035   -2.2 8.8 -56   -2.1 8.8 -56 LAYER bastion_bridge
+TRI ld_black -2.1 8.8 -56   -2.1 9.2 -56   -2.1 9.2 -55.6 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -56   -1.9 9.4 -56   -1.9765 9.3848 -56 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -56   -1.9765 9.3848 -56   -2.0414 9.3414 -56 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -56   -2.0414 9.3414 -56   -2.0848 9.2765 -56 LAYER bastion_bridge
+TRI ld_black -1.9 9.2 -56   -2.0848 9.2765 -56   -2.1 9.2 -56 LAYER bastion_bridge
+QUAD ld_black -1.9 9.4 -55.6   -1.9765 9.3848 -55.6   -1.9765 9.3848 -56   -1.9 9.4 -56 LAYER bastion_bridge
+QUAD ld_black -1.9765 9.3848 -55.6   -2.0414 9.3414 -55.6   -2.0414 9.3414 -56   -1.9765 9.3848 -56 LAYER bastion_bridge
+QUAD ld_black -2.0414 9.3414 -55.6   -2.0848 9.2765 -55.6   -2.0848 9.2765 -56   -2.0414 9.3414 -56 LAYER bastion_bridge
+QUAD ld_black -2.0848 9.2765 -55.6   -2.1 9.2 -55.6   -2.1 9.2 -56   -2.0848 9.2765 -56 LAYER bastion_bridge
+TRI ld_black -2.0848 9.2765 -55.5235   -2.1 9.2 -55.6   -2.0848 9.2765 -55.6 LAYER bastion_bridge
+QUAD ld_black -2.0848 9.2765 -55.5235   -2.0848 9.2765 -55.6   -2.0414 9.3414 -55.6   -2.0414 9.3414 -55.4586 LAYER bastion_bridge
+QUAD ld_black -2.0414 9.3414 -55.4586   -2.0414 9.3414 -55.6   -1.9765 9.3848 -55.6   -1.9765 9.3848 -55.4152 LAYER bastion_bridge
+QUAD ld_black -1.9765 9.3848 -55.4152   -1.9765 9.3848 -55.6   -1.9 9.4 -55.6   -1.9 9.4 -55.4 LAYER bastion_bridge
+TRI ld_black -0.0235 9.3848 -55.4152   0.1 9.4 -55.4   -0.1 9.4 -55.4 LAYER bastion_bridge
+TRI ld_black 0.0414 9.3414 -55.4586   0.1 9.4 -55.4   -0.0235 9.3848 -55.4152 LAYER bastion_bridge
+TRI ld_black 0.0848 9.2765 -55.5235   0.1 9.4 -55.4   0.0414 9.3414 -55.4586 LAYER bastion_bridge
+TRI ld_black 0.1 9.2 -55.6   0.1 9.4 -55.4   0.0848 9.2765 -55.5235 LAYER bastion_bridge
+QUAD ld_black 0.1 8.8 -56   0.1 9.2 -56   -2.1 9.2 -56   -2.1 8.8 -56 LAYER bastion_bridge
+QUAD ld_black -0.1 9.2 -56   -0.1 9.4 -56   -1.9 9.4 -56   -1.9 9.2 -56 LAYER bastion_bridge
+QUAD ld_black -2.1 9.4 -55.4   0.1 9.4 -55.4   0.1 9.5965 -55.2035   -2.1 9.5965 -55.2035 LAYER bastion_bridge
+QUAD ld_black -0.1 9.4 -55.4   -1.9 9.4 -55.4   -1.9 9.4 -56   -0.1 9.4 -56 LAYER bastion_bridge
+

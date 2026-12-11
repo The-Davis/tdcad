@@ -51,6 +51,17 @@ if (!string.IsNullOrWhiteSpace(inlinePartsArg))
     foreach (string p in inlinePartsArg.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
         opts.InlineParts.Add(p);
 }
+foreach (string sub in GetAllArgs("--part-sub"))
+{
+    int eq = sub.IndexOf('=');
+    if (eq > 0 && eq < sub.Length - 1)
+        opts.PartSubstitutions[sub[..eq].Trim()] = sub[(eq + 1)..].Trim();
+}
+foreach (string ex in GetAllArgs("--exclude-submodel"))
+{
+    if (!string.IsNullOrWhiteSpace(ex))
+        opts.ExcludedSubmodels.Add(ex.Trim());
+}
 
 switch (command)
 {
@@ -279,7 +290,7 @@ switch (command)
 
     case "piranha-hound":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaHoundBuilder.BuildStandaloneHound(modelDir);
         Console.WriteLine($"Built High-Res Aerospace F-16 Piranha Hound Missile -> {rep.MissileSubmodelPath}");
         Console.WriteLine($"  Textures Generated: {rep.TextureFilesGenerated} PNGs in {rep.TexturesDirectory}");
@@ -289,7 +300,7 @@ switch (command)
 
     case "piranha-wings":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaWingBuilder.BuildStandaloneWingsAndGear(modelDir);
         Console.WriteLine($"Built Avenger-Faction Forward-Swept F-16 Piranha Wings & Wing-Mounted Landing Gear ->");
         Console.WriteLine($"  Left/Right Flight (Retracted): {Path.GetFileName(rep.LeftWingRetractedPath)} / {Path.GetFileName(rep.RightWingRetractedPath)} ({rep.LeftWingElements:N0} elements each)");
@@ -301,7 +312,7 @@ switch (command)
 
     case "piranha-body":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "F-16 Piranha Superiority Fighter"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter"))!;
         var rep = PiranhaBodyBuilder.BuildStandaloneBodyAndNoseGear(modelDir);
         Console.WriteLine($"Built Avenger-Faction Aerodynamic F-16 Piranha Fuselage & Retractable Nose Gear ->");
         Console.WriteLine($"  Flight Body (Closed Canopy/Gear): {Path.GetFileName(rep.BodyFlightPath)} ({rep.BodyFlightElements:N0} elements)");
@@ -499,7 +510,7 @@ switch (command)
 
     case "sabutai-modernize":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "Sabutai"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aerospace", "Fighters", "Sabutai"))!;
         string weaponsDir = GetArg("--weapons-dir", Path.Combine("Models", "Weapons"))!;
         var rep = SabutaiBuilder.BuildModernizedSabutai(modelDir, weaponsDir);
         Console.WriteLine($"Built Modernized Aerodynamic Sabutai Heavy OmniFighter -> {rep.FlightPath}");
@@ -523,7 +534,7 @@ switch (command)
 
     case "sparrowhawk-modernize":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Aircraft", "Sparrowhawk"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Aerospace", "Fighters", "Sparrowhawk"))!;
         string weaponsDir = GetArg("--weapons-dir", Path.Combine("Models", "Weapons"))!;
         var rep = SparrowhawkBuilder.BuildModernizedSparrowhawk(modelDir, weaponsDir);
         Console.WriteLine($"Built Modernized SPR-H5 Sparrowhawk Interceptor -> {rep.FlightPath}");
@@ -538,6 +549,14 @@ switch (command)
         string sub = args.Length > 1 ? args[1].ToLowerInvariant() : "list";
         string modelsDir = GetArg("--models-dir", ModelRegistry.ResolveModelsDirectory(Environment.CurrentDirectory))!;
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+
+        if (sub == "sync")
+        {
+            var reg = ModelRegistry.CreateBuiltInDefault();
+            reg.SaveToFile(regPath);
+            Console.WriteLine($"Synced TDCAD Model Registry -> {regPath} ({reg.Models.Count} models, schema v{reg.SchemaVersion})");
+            sub = "list";
+        }
 
         if (sub == "init")
         {
@@ -565,16 +584,21 @@ switch (command)
         if (sub == "list")
         {
             var reg = File.Exists(regPath) ? ModelRegistry.LoadFromFile(regPath) : ModelRegistry.CreateBuiltInDefault();
-            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models) — Anchor: {reg.CanonicalAnchorId}");
-            Console.WriteLine($"{"ID",-24} {"Display Name",-30} {"Class",-16} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
-            Console.WriteLine(new string('-', 128));
+            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models, schema v{reg.SchemaVersion}) — Anchor: {reg.CanonicalAnchorId}");
+            Console.WriteLine($"{"ID",-26} {"Display Name",-32} {"Class",-16} {"Flags",-6} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
+            Console.WriteLine(new string('-', 138));
             foreach (var m in reg.Models)
             {
                 string cad = $"{m.CadDimensions.WidthX:0.##} x {m.CadDimensions.HeightY:0.##} x {m.CadDimensions.LengthZ:0.##}";
+                string flags = string.Concat(
+                    m.Metadata.IsModernized ? 'M' : '-',
+                    m.Metadata.RiggedForAnimation ? 'A' : '-',
+                    m.Metadata.RiggedWithWeapons ? 'W' : '-',
+                    m.Metadata.RiggedForDestruction ? 'D' : '-');
                 double rel = reg.TryGetById(reg.CanonicalAnchorId, out _)
                     ? reg.GetRelativeScaleFactor(m.Id, reg.CanonicalAnchorId)
                     : 1.0;
-                Console.WriteLine($"{m.Id,-24} {m.DisplayName,-30} {m.ScaleClass,-16} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
+                Console.WriteLine($"{m.Id,-26} {m.DisplayName,-32} {m.ScaleClass,-16} {flags,-6} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
             }
             return 0;
         }
@@ -707,9 +731,9 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- kirov-top-bottomdeck [--dir "Models\Starships\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-side-decks [--dir "Models\Starships\Kirov Class Destroyer"]
           dotnet run --project src/Tdcad.LDrawCli -- kirov-rear [--dir "Models\Starships\Kirov Class Destroyer"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\Aircraft\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
+          dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Vehicles\Partisan AA Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Vehicles\Partisan AA Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Vehicles\Partisan AA Vehicle"]
@@ -721,8 +745,8 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- atlas-carrier [--dir "Models\Starships\Atlas Class Carrier"] [--bow-open 1.0] [--wing-open 1.0]
           dotnet run --project src/Tdcad.LDrawCli -- weapons-clan [--dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- weapons-is [--dir "Models\Weapons"]
-          dotnet run --project src/Tdcad.LDrawCli -- sabutai-modernize [--dir "Models\Aircraft\Sabutai"] [--weapons-dir "Models\Weapons"]
-          dotnet run --project src/Tdcad.LDrawCli -- sparrowhawk-modernize [--dir "Models\Aircraft\Sparrowhawk"] [--weapons-dir "Models\Weapons"]
+          dotnet run --project src/Tdcad.LDrawCli -- sabutai-modernize [--dir "Models\Aerospace\Fighters\Sabutai"] [--weapons-dir "Models\Weapons"]
+          dotnet run --project src/Tdcad.LDrawCli -- sparrowhawk-modernize [--dir "Models\Aerospace\Fighters\Sparrowhawk"] [--weapons-dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- registry <init|list|measure> [--models-dir Models] [--in <model.tdcad>]
           dotnet run --project src/Tdcad.LDrawCli -- source-scan [--gmod <dir>] [--workshop <dir>] [--filter <text>] [--max N]
           dotnet run --project src/Tdcad.LDrawCli -- source-import --model <models/...mdl> [--archive <gma/bin/vpk/dir>] [--mount <extra>] [--gmod <dir>] [--out <dir>] [--name <Name>] [--skin 0] [--bodygroups "bp=1,..."] [--yaw 0] [--scale 0.0254]

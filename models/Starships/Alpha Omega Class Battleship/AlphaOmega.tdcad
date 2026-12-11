@@ -1,0 +1,27 @@
+﻿# Imported from LDraw: AlphaOmega.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER alphaomega
+LAYER alphaomega_bridge
+LAYER alphaomega_engine_left
+LAYER alphaomega_engine_right
+LAYER alphaomega_hull_back_bottom
+LAYER alphaomega_hull_back_top
+LAYER alphaomega_hull_front_bottom
+LAYER alphaomega_hull_front_top
+LAYER alphaomega_hull_middle_bottom
+LAYER alphaomega_hull_middle_top
+
+# --- Preserved External Sub-Model References (9) ---
+REF AlphaOmega_Engine_Right.tdcad POS -28 0 -81 LAYER alphaomega_engine_right
+REF AlphaOmega_Engine_Left.tdcad POS 18 0 -81 LAYER alphaomega_engine_left
+REF AlphaOmega_Hull_Middle_Bottom.tdcad POS -9 -1.6 -30 ROT 0 0 -180 LAYER alphaomega_hull_middle_bottom
+REF AlphaOmega_Hull_Front_Bottom.tdcad POS -18 -1.6 0 ROT 0 0 -180 LAYER alphaomega_hull_front_bottom
+REF AlphaOmega_Hull_Back_Bottom.tdcad POS -9 -1.6 -75 ROT 0 0 -180 LAYER alphaomega_hull_back_bottom
+REF AlphaOmega_Hull_Front_Top.tdcad POS 0 0 0 LAYER alphaomega_hull_front_top
+REF AlphaOmega_Hull_Middle_Top.tdcad POS -9 0 -30 LAYER alphaomega_hull_middle_top
+REF AlphaOmega_Hull_Back_Top.tdcad POS -9 0 -75 LAYER alphaomega_hull_back_top
+REF AlphaOmega_Bridge.tdcad POS -2 13.6 -56 LAYER alphaomega_bridge
+

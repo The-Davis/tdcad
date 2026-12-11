@@ -1,0 +1,14 @@
+﻿# Imported from LDraw: Tupolev.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER tupolev
+LAYER tupolev_hull_middle
+LAYER tupolev_hull_side
+
+# --- Preserved External Sub-Model References (3) ---
+REF Tupolev_Hull_Middle.tdcad POS 0 0 0 ROT 90 0 0 LAYER tupolev_hull_middle
+REF Tupolev_Hull_Side.tdcad POS 2.8 5 13 ROT 0 0 -90 LAYER tupolev_hull_side
+REF Tupolev_Hull_Side.tdcad POS -0.8 -5 13 ROT 0 0 90 LAYER tupolev_hull_side
+

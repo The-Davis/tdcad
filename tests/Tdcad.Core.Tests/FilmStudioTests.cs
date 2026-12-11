@@ -218,7 +218,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
+            string candidate = Path.Combine(cur.FullName, "Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;

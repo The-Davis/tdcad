@@ -1,0 +1,658 @@
+﻿# Imported from LDraw: Falco_Chassis_Side.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_260 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER falco_chassis_side
+
+# --- Sub-model / Layer: falco_chassis_side (4 joined blocks, 642 detail faces) ---
+BOX ld_dark_gray POS 0.75 -0.075 -2.0625 SIZE 6.75 0.15 0.75 LAYER falco_chassis_side
+BOX ld_black POS -2.625 0.075 -2.25 SIZE 3 0.15 0.375 LAYER falco_chassis_side
+BOX ld_black POS 0.75 0.075 -2.0625 SIZE 3 0.15 0.75 LAYER falco_chassis_side
+BOX ld_black POS 4.125 0.075 -2.25 SIZE 3 0.15 0.375 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6461 -0.075 -2.0194   -3.6375 -0.075 -2.0625   -3.6375 -0.15 -2.0625   -3.6461 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6114 -0.075 -2.0051   -3.6114 -0.15 -2.0051   -3.6 -0.15 -2.0625   -3.6 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6439 -0.075 -1.9564   -3.6439 -0.15 -1.9564   -3.6114 -0.15 -2.0051   -3.6114 -0.075 -2.0051 LAYER falco_chassis_side
+TRI ld_dark_gray -3.6 -0.15 -2.0625   -3.6114 -0.15 -2.0051   -3.6439 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6375 -0.075 -2.0625   -3.6461 -0.075 -2.1056   -3.6461 -0.15 -2.1056   -3.6375 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6461 -0.075 -2.1056   -3.6705 -0.075 -2.142   -3.6705 -0.15 -2.142   -3.6461 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6705 -0.075 -2.142   -3.7069 -0.075 -2.1664   -3.7069 -0.15 -2.1664   -3.6705 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.7069 -0.075 -2.1664   -3.75 -0.075 -2.175   -3.75 -0.15 -2.175   -3.7069 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6 -0.075 -2.0625   -3.6 -0.15 -2.0625   -3.6114 -0.15 -2.1199   -3.6114 -0.075 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6114 -0.075 -2.1199   -3.6114 -0.15 -2.1199   -3.6439 -0.15 -2.1686   -3.6439 -0.075 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6439 -0.075 -2.1686   -3.6439 -0.15 -2.1686   -3.6926 -0.15 -2.2011   -3.6926 -0.075 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6926 -0.075 -2.2011   -3.6926 -0.15 -2.2011   -3.75 -0.15 -2.2125   -3.75 -0.075 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6 -0.15 -2.0625   -3.6375 -0.15 -2.0625   -3.6461 -0.15 -2.1056   -3.6114 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6114 -0.15 -2.1199   -3.6461 -0.15 -2.1056   -3.6705 -0.15 -2.142   -3.6439 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6439 -0.15 -2.1686   -3.6705 -0.15 -2.142   -3.7069 -0.15 -2.1664   -3.6926 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6926 -0.15 -2.2011   -3.7069 -0.15 -2.1664   -3.75 -0.15 -2.175   -3.75 -0.15 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.7931 -0.075 -2.1664   -3.7931 -0.15 -2.1664   -3.75 -0.15 -2.175   -3.75 -0.075 -2.175 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8295 -0.075 -2.142   -3.8295 -0.15 -2.142   -3.7931 -0.15 -2.1664   -3.7931 -0.075 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8539 -0.075 -2.1056   -3.8539 -0.15 -2.1056   -3.8295 -0.15 -2.142   -3.8295 -0.075 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8074 -0.075 -2.2011   -3.75 -0.075 -2.2125   -3.75 -0.15 -2.2125   -3.8074 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8561 -0.075 -2.1686   -3.8074 -0.075 -2.2011   -3.8074 -0.15 -2.2011   -3.8561 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8886 -0.075 -2.1199   -3.8561 -0.075 -2.1686   -3.8561 -0.15 -2.1686   -3.8886 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.75 -0.15 -2.175   -3.7931 -0.15 -2.1664   -3.8074 -0.15 -2.2011   -3.75 -0.15 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.7931 -0.15 -2.1664   -3.8295 -0.15 -2.142   -3.8561 -0.15 -2.1686   -3.8074 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8295 -0.15 -2.142   -3.8539 -0.15 -2.1056   -3.8886 -0.15 -2.1199   -3.8561 -0.15 -2.1686 LAYER falco_chassis_side
+TRI ld_dark_gray -3.6375 -0.15 -2.0194   -3.6461 -0.15 -2.0194   -3.6375 -0.15 -2.0625 LAYER falco_chassis_side
+TRI ld_dark_gray -3.644 -0.15 -1.9565   -3.6461 -0.15 -2.0194   -3.6375 -0.15 -2.0194 LAYER falco_chassis_side
+TRI ld_dark_gray -3.644 -0.15 -1.9565   -3.6375 -0.15 -2.0194   -3.6 -0.15 -2.0625 LAYER falco_chassis_side
+TRI ld_dark_gray -3.6 -0.15 -2.0625   -3.6375 -0.15 -2.0194   -3.6375 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8886 -0.075 -2.12   -3.8886 -0.15 -2.12   -3.8985 -0.15 -2.0832   -3.8985 -0.075 -2.0832 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.8985 -0.15 -2.0832   -3.8886 -0.15 -2.12   -3.854 -0.15 -2.1056   -3.8603 -0.15 -2.0736 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.854 -0.15 -2.1056   -3.854 -0.075 -2.1056   -3.8603 -0.075 -2.0736   -3.8603 -0.15 -2.0736 LAYER falco_chassis_side
+TRI ld_dark_gray -3.4545 -0.15 -1.95   -3.4181 -0.15 -1.9586   -3.375 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray -3.4545 -0.15 -1.95   -3.4545 -0.15 -1.983   -3.4181 -0.15 -1.9586 LAYER falco_chassis_side
+TRI ld_dark_gray -3.2955 -0.15 -1.95   -3.375 -0.15 -1.95   -3.3319 -0.15 -1.9586 LAYER falco_chassis_side
+TRI ld_dark_gray -3.2955 -0.15 -1.95   -3.3319 -0.15 -1.9586   -3.2955 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.225 -0.15 -2.0625   -3.2625 -0.15 -2.0625   -3.2711 -0.15 -2.1056   -3.2364 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2364 -0.15 -2.1199   -3.2711 -0.15 -2.1056   -3.2955 -0.15 -2.142   -3.2689 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2689 -0.15 -2.1686   -3.2955 -0.15 -2.142   -3.3319 -0.15 -2.1664   -3.3176 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.3176 -0.15 -2.2011   -3.3319 -0.15 -2.1664   -3.375 -0.15 -2.175   -3.375 -0.15 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.375 -0.15 -2.2125   -3.375 -0.15 -2.175   -3.4181 -0.15 -2.1664   -3.4324 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4324 -0.15 -2.2011   -3.4181 -0.15 -2.1664   -3.4545 -0.15 -2.142   -3.4811 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4811 -0.15 -2.1686   -3.4545 -0.15 -2.142   -3.4789 -0.15 -2.1056   -3.5136 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.5136 -0.15 -2.1199   -3.4789 -0.15 -2.1056   -3.4875 -0.15 -2.0625   -3.525 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2711 -0.075 -2.1056   -3.2711 -0.15 -2.1056   -3.2625 -0.15 -2.0625   -3.2625 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2955 -0.075 -2.142   -3.2955 -0.15 -2.142   -3.2711 -0.15 -2.1056   -3.2711 -0.075 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.3319 -0.075 -2.1664   -3.3319 -0.15 -2.1664   -3.2955 -0.15 -2.142   -3.2955 -0.075 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.375 -0.075 -2.175   -3.375 -0.15 -2.175   -3.3319 -0.15 -2.1664   -3.3319 -0.075 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4181 -0.075 -2.1664   -3.4181 -0.15 -2.1664   -3.375 -0.15 -2.175   -3.375 -0.075 -2.175 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4545 -0.075 -2.142   -3.4545 -0.15 -2.142   -3.4181 -0.15 -2.1664   -3.4181 -0.075 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4789 -0.075 -2.1056   -3.4789 -0.15 -2.1056   -3.4545 -0.15 -2.142   -3.4545 -0.075 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4875 -0.075 -2.0625   -3.4875 -0.15 -2.0625   -3.4789 -0.15 -2.1056   -3.4789 -0.075 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2364 -0.075 -2.1199   -3.225 -0.075 -2.0625   -3.225 -0.15 -2.0625   -3.2364 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2689 -0.075 -2.1686   -3.2364 -0.075 -2.1199   -3.2364 -0.15 -2.1199   -3.2689 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.3176 -0.075 -2.2011   -3.2689 -0.075 -2.1686   -3.2689 -0.15 -2.1686   -3.3176 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.375 -0.075 -2.2125   -3.3176 -0.075 -2.2011   -3.3176 -0.15 -2.2011   -3.375 -0.15 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4324 -0.075 -2.2011   -3.375 -0.075 -2.2125   -3.375 -0.15 -2.2125   -3.4324 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4811 -0.075 -2.1686   -3.4324 -0.075 -2.2011   -3.4324 -0.15 -2.2011   -3.4811 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.5136 -0.075 -2.1199   -3.4811 -0.075 -2.1686   -3.4811 -0.15 -2.1686   -3.5136 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.525 -0.075 -2.0625   -3.5136 -0.075 -2.1199   -3.5136 -0.15 -2.1199   -3.525 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2711 -0.075 -2.0194   -3.2625 -0.075 -2.0625   -3.2625 -0.15 -2.0625   -3.2711 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2955 -0.075 -1.983   -3.2711 -0.075 -2.0194   -3.2711 -0.15 -2.0194   -3.2955 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2364 -0.075 -2.0051   -3.2364 -0.15 -2.0051   -3.225 -0.15 -2.0625   -3.225 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2689 -0.075 -1.9564   -3.2689 -0.15 -1.9564   -3.2364 -0.15 -2.0051   -3.2364 -0.075 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.225 -0.15 -2.0625   -3.2364 -0.15 -2.0051   -3.2711 -0.15 -2.0194   -3.2625 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2364 -0.15 -2.0051   -3.2689 -0.15 -1.9564   -3.2955 -0.15 -1.983   -3.2711 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4789 -0.075 -2.0194   -3.4789 -0.15 -2.0194   -3.4875 -0.15 -2.0625   -3.4875 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4545 -0.075 -1.983   -3.4545 -0.15 -1.983   -3.4789 -0.15 -2.0194   -3.4789 -0.075 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.5136 -0.075 -2.0051   -3.525 -0.075 -2.0625   -3.525 -0.15 -2.0625   -3.5136 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4811 -0.075 -1.9564   -3.5136 -0.075 -2.0051   -3.5136 -0.15 -2.0051   -3.4811 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.525 -0.15 -2.0625   -3.4875 -0.15 -2.0625   -3.4789 -0.15 -2.0194   -3.5136 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.5136 -0.15 -2.0051   -3.4789 -0.15 -2.0194   -3.4545 -0.15 -1.983   -3.4811 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4181 -0.075 -1.9586   -3.375 -0.075 -1.95   -3.375 -0.15 -1.95   -3.4181 -0.15 -1.9586 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4545 -0.075 -1.983   -3.4181 -0.075 -1.9586   -3.4181 -0.15 -1.9586   -3.4545 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.3319 -0.075 -1.9586   -3.3319 -0.15 -1.9586   -3.375 -0.15 -1.95   -3.375 -0.075 -1.95 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2955 -0.075 -1.983   -3.2955 -0.15 -1.983   -3.3319 -0.15 -1.9586   -3.3319 -0.075 -1.9586 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4446 -0.15 -1.9321   -3.4446 -0.075 -1.9321   -3.4811 -0.075 -1.9565   -3.4811 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2852 -0.15 -1.9456   -3.2689 -0.15 -1.9564   -3.269 -0.075 -1.9565   -3.2852 -0.075 -1.9456 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.2852 -0.15 -1.9456   -3.2955 -0.15 -1.95   -3.2955 -0.15 -1.983   -3.2689 -0.15 -1.9564 LAYER falco_chassis_side
+TRI ld_dark_gray -3.375 -0.15 -1.95   -3.4446 -0.15 -1.9321   -3.4545 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray -3.4545 -0.15 -1.95   -3.4446 -0.15 -1.9321   -3.4811 -0.15 -1.9564 LAYER falco_chassis_side
+TRI ld_dark_gray -3.4545 -0.15 -1.95   -3.4811 -0.15 -1.9564   -3.4545 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.125 0 -2.0625   -4.125 0 -2.4375   -4.125 -0.15 -2.4375   -4.125 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 -0.15 -1.6875   -2.625 -0.15 -2.4375   -2.625 0 -2.4375   -2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 -0.15 -2.4375   -4.125 -0.15 -2.4375   -4.125 0 -2.4375   -2.625 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7 -0.075 -2.3625   -4.05 -0.075 -2.3625   -4.05 -0.15 -2.3625   -2.7 -0.15 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 -0.15 -1.6875   -2.625 0 -1.6875   -2.7551 -0.075 -1.7199   -2.7551 -0.15 -1.7199 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.0891 -0.15 -1.8036   -2.9358 -0.15 -1.7651   -2.9358 -0.075 -1.7651   -3.0891 -0.075 -1.8036 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4539 -0.15 -1.8947   -3.3071 -0.15 -1.8579   -3.3071 -0.075 -1.8579   -3.4539 -0.075 -1.8947 LAYER falco_chassis_side
+TRI ld_dark_gray -2.9358 -0.075 -1.7651   -2.7551 -0.075 -1.7199   -2.625 0 -1.6875 LAYER falco_chassis_side
+TRI ld_dark_gray -3.0891 -0.075 -1.8036   -2.9358 -0.075 -1.7651   -2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.125 0 -2.0625   -3.3071 -0.075 -1.8579   -3.0891 -0.075 -1.8036   -2.625 0 -1.6875 LAYER falco_chassis_side
+TRI ld_dark_gray -4.125 0 -2.0625   -3.6561 -0.075 -1.9453   -3.4539 -0.075 -1.8947 LAYER falco_chassis_side
+TRI ld_dark_gray -4.125 0 -2.0625   -3.4539 -0.075 -1.8947   -3.3071 -0.075 -1.8579 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.125 -0.15 -2.0625   -3.6561 -0.15 -1.9453   -3.6561 -0.075 -1.9453   -4.125 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4539 -0.075 -1.8947   -3.4446 -0.075 -1.9321   -3.4446 -0.15 -1.9321   -3.4539 -0.15 -1.8947 LAYER falco_chassis_side
+TRI ld_dark_gray -3.4539 -0.15 -1.8947   -3.4446 -0.15 -1.9321   -3.375 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray -3.3071 -0.15 -1.8579   -3.4539 -0.15 -1.8947   -3.375 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray -3.3071 -0.15 -1.8579   -3.375 -0.15 -1.95   -3.2955 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray -3.3071 -0.15 -1.8579   -3.2955 -0.15 -1.95   -3.2852 -0.15 -1.9456 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.3071 -0.15 -1.8579   -3.2852 -0.15 -1.9456   -3.2852 -0.075 -1.9456   -3.3071 -0.075 -1.8579 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7551 -0.075 -1.7199   -2.7369 -0.075 -1.7929   -2.7369 -0.15 -1.7929   -2.7551 -0.15 -1.7199 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7 -0.075 -1.7835   -2.7 -0.15 -1.7835   -2.7369 -0.15 -1.7929   -2.7369 -0.075 -1.7929 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7 -0.15 -1.7835   -2.7 -0.075 -1.7835   -2.7 -0.075 -2.3625   -2.7 -0.15 -2.3625 LAYER falco_chassis_side
+TRI ld_dark_gray -2.7 -0.075 -2.3625   -2.7 -0.075 -1.7835   -2.7369 -0.075 -1.7929 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.05 -0.15 -2.1211   -4.05 -0.15 -2.3625   -4.05 -0.075 -2.3625   -4.05 -0.075 -2.1211 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.05 -0.075 -2.1211   -3.8985 -0.075 -2.0832   -3.8985 -0.15 -2.0832   -4.05 -0.15 -2.1211 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.644 -0.075 -1.9565   -3.6561 -0.075 -1.9453   -3.6561 -0.15 -1.9453   -3.6439 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.0891 -0.075 -1.8036   -3.3071 -0.075 -1.8579   -3.2852 -0.075 -1.9456   -3.0709 -0.075 -1.8763 LAYER falco_chassis_side
+TRI ld_dark_gray -2.7 -0.075 -2.3625   -2.7369 -0.075 -1.7929   -2.9176 -0.075 -1.8379 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.9358 -0.075 -1.7651   -2.9176 -0.075 -1.8379   -2.7369 -0.075 -1.7929   -2.7551 -0.075 -1.7199 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.9358 -0.15 -1.7651   -3.0891 -0.15 -1.8036   -3.0709 -0.15 -1.8763   -2.9176 -0.15 -1.8379 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.9176 -0.075 -1.8379   -2.9358 -0.075 -1.7651   -2.9358 -0.15 -1.7651   -2.9176 -0.15 -1.8379 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.0891 -0.15 -1.8036   -3.0891 -0.075 -1.8036   -3.0709 -0.075 -1.8763   -3.0709 -0.15 -1.8763 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.0709 -0.075 -1.8763   -2.9176 -0.075 -1.8379   -2.9176 -0.15 -1.8379   -3.0709 -0.15 -1.8763 LAYER falco_chassis_side
+TRI ld_dark_gray -4.125 -0.15 -2.0625   -4.05 -0.15 -2.1211   -3.8985 -0.15 -2.0832 LAYER falco_chassis_side
+QUAD ld_dark_gray -4.125 -0.15 -2.0625   -4.125 -0.15 -2.4375   -4.05 -0.15 -2.3625   -4.05 -0.15 -2.1211 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6561 -0.15 -1.9453   -4.125 -0.15 -2.0625   -3.8985 -0.15 -2.0832   -3.8603 -0.15 -2.0736 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 -0.15 -2.4375   -2.7 -0.15 -2.3625   -4.05 -0.15 -2.3625   -4.125 -0.15 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 -0.15 -2.4375   -2.625 -0.15 -1.6875   -2.7 -0.15 -1.7835   -2.7 -0.15 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7551 -0.15 -1.7199   -2.7369 -0.15 -1.7929   -2.7 -0.15 -1.7835   -2.625 -0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6461 -0.15 -2.0194   -3.8603 -0.15 -2.0736   -3.8603 -0.075 -2.0736   -3.6461 -0.075 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.6561 -0.15 -1.9453   -3.8603 -0.15 -2.0736   -3.6461 -0.15 -2.0194   -3.6439 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.9176 -0.075 -1.8379   -3.0709 -0.075 -1.8763   -3.2852 -0.075 -1.9456   -2.7 -0.075 -2.3625 LAYER falco_chassis_side
+TRI ld_dark_gray -4.05 -0.075 -2.1211   -4.05 -0.075 -2.3625   -3.6461 -0.075 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.7 -0.075 -2.3625   -3.2852 -0.075 -1.9456   -3.6461 -0.075 -2.0194   -4.05 -0.075 -2.3625 LAYER falco_chassis_side
+TRI ld_dark_gray -3.2852 -0.075 -1.9456   -3.4446 -0.075 -1.9321   -3.6461 -0.075 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray -3.4539 -0.075 -1.8947   -3.6561 -0.075 -1.9453   -3.6461 -0.075 -2.0194   -3.4446 -0.075 -1.9321 LAYER falco_chassis_side
+QUAD ld_dark_gray -2.625 0 -2.4375   -4.125 0 -2.4375   -4.125 0 -2.0625   -2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1461 -0.075 -2.0194   5.1461 -0.15 -2.0194   5.1375 -0.15 -2.0625   5.1375 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1114 -0.075 -2.0051   5.1 -0.075 -2.0625   5.1 -0.15 -2.0625   5.1114 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1439 -0.075 -1.9564   5.1114 -0.075 -2.0051   5.1114 -0.15 -2.0051   5.1439 -0.15 -1.9564 LAYER falco_chassis_side
+TRI ld_dark_gray 5.1 -0.15 -2.0625   5.1439 -0.15 -1.9564   5.1114 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1375 -0.075 -2.0625   5.1375 -0.15 -2.0625   5.1461 -0.15 -2.1056   5.1461 -0.075 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1461 -0.075 -2.1056   5.1461 -0.15 -2.1056   5.1705 -0.15 -2.142   5.1705 -0.075 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1705 -0.075 -2.142   5.1705 -0.15 -2.142   5.2069 -0.15 -2.1664   5.2069 -0.075 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.2069 -0.075 -2.1664   5.2069 -0.15 -2.1664   5.25 -0.15 -2.175   5.25 -0.075 -2.175 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1 -0.075 -2.0625   5.1114 -0.075 -2.1199   5.1114 -0.15 -2.1199   5.1 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1114 -0.075 -2.1199   5.1439 -0.075 -2.1686   5.1439 -0.15 -2.1686   5.1114 -0.15 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1439 -0.075 -2.1686   5.1926 -0.075 -2.2011   5.1926 -0.15 -2.2011   5.1439 -0.15 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1926 -0.075 -2.2011   5.25 -0.075 -2.2125   5.25 -0.15 -2.2125   5.1926 -0.15 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1 -0.15 -2.0625   5.1114 -0.15 -2.1199   5.1461 -0.15 -2.1056   5.1375 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1114 -0.15 -2.1199   5.1439 -0.15 -2.1686   5.1705 -0.15 -2.142   5.1461 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1439 -0.15 -2.1686   5.1926 -0.15 -2.2011   5.2069 -0.15 -2.1664   5.1705 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1926 -0.15 -2.2011   5.25 -0.15 -2.2125   5.25 -0.15 -2.175   5.2069 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.2931 -0.075 -2.1664   5.25 -0.075 -2.175   5.25 -0.15 -2.175   5.2931 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3295 -0.075 -2.142   5.2931 -0.075 -2.1664   5.2931 -0.15 -2.1664   5.3295 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3539 -0.075 -2.1056   5.3295 -0.075 -2.142   5.3295 -0.15 -2.142   5.3539 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3074 -0.075 -2.2011   5.3074 -0.15 -2.2011   5.25 -0.15 -2.2125   5.25 -0.075 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3561 -0.075 -2.1686   5.3561 -0.15 -2.1686   5.3074 -0.15 -2.2011   5.3074 -0.075 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3886 -0.075 -2.1199   5.3886 -0.15 -2.1199   5.3561 -0.15 -2.1686   5.3561 -0.075 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.25 -0.15 -2.175   5.25 -0.15 -2.2125   5.3074 -0.15 -2.2011   5.2931 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.2931 -0.15 -2.1664   5.3074 -0.15 -2.2011   5.3561 -0.15 -2.1686   5.3295 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3295 -0.15 -2.142   5.3561 -0.15 -2.1686   5.3886 -0.15 -2.1199   5.3539 -0.15 -2.1056 LAYER falco_chassis_side
+TRI ld_dark_gray 5.1375 -0.15 -2.0194   5.1375 -0.15 -2.0625   5.1461 -0.15 -2.0194 LAYER falco_chassis_side
+TRI ld_dark_gray 5.144 -0.15 -1.9565   5.1375 -0.15 -2.0194   5.1461 -0.15 -2.0194 LAYER falco_chassis_side
+TRI ld_dark_gray 5.144 -0.15 -1.9565   5.1 -0.15 -2.0625   5.1375 -0.15 -2.0194 LAYER falco_chassis_side
+TRI ld_dark_gray 5.1 -0.15 -2.0625   5.1375 -0.15 -2.0625   5.1375 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3886 -0.075 -2.12   5.3985 -0.075 -2.0832   5.3985 -0.15 -2.0832   5.3886 -0.15 -2.12 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.3985 -0.15 -2.0832   5.3603 -0.15 -2.0736   5.354 -0.15 -2.1056   5.3886 -0.15 -2.12 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.354 -0.15 -2.1056   5.3603 -0.15 -2.0736   5.3603 -0.075 -2.0736   5.354 -0.075 -2.1056 LAYER falco_chassis_side
+TRI ld_dark_gray 4.9545 -0.15 -1.95   4.875 -0.15 -1.95   4.9181 -0.15 -1.9586 LAYER falco_chassis_side
+TRI ld_dark_gray 4.9545 -0.15 -1.95   4.9181 -0.15 -1.9586   4.9545 -0.15 -1.983 LAYER falco_chassis_side
+TRI ld_dark_gray 4.7955 -0.15 -1.95   4.8319 -0.15 -1.9586   4.875 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray 4.7955 -0.15 -1.95   4.7955 -0.15 -1.983   4.8319 -0.15 -1.9586 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.725 -0.15 -2.0625   4.7364 -0.15 -2.1199   4.7711 -0.15 -2.1056   4.7625 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7364 -0.15 -2.1199   4.7689 -0.15 -2.1686   4.7955 -0.15 -2.142   4.7711 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7689 -0.15 -2.1686   4.8176 -0.15 -2.2011   4.8319 -0.15 -2.1664   4.7955 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.8176 -0.15 -2.2011   4.875 -0.15 -2.2125   4.875 -0.15 -2.175   4.8319 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.875 -0.15 -2.2125   4.9324 -0.15 -2.2011   4.9181 -0.15 -2.1664   4.875 -0.15 -2.175 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9324 -0.15 -2.2011   4.9811 -0.15 -2.1686   4.9545 -0.15 -2.142   4.9181 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9811 -0.15 -2.1686   5.0136 -0.15 -2.1199   4.9789 -0.15 -2.1056   4.9545 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.0136 -0.15 -2.1199   5.025 -0.15 -2.0625   4.9875 -0.15 -2.0625   4.9789 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7711 -0.075 -2.1056   4.7625 -0.075 -2.0625   4.7625 -0.15 -2.0625   4.7711 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7955 -0.075 -2.142   4.7711 -0.075 -2.1056   4.7711 -0.15 -2.1056   4.7955 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.8319 -0.075 -2.1664   4.7955 -0.075 -2.142   4.7955 -0.15 -2.142   4.8319 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.875 -0.075 -2.175   4.8319 -0.075 -2.1664   4.8319 -0.15 -2.1664   4.875 -0.15 -2.175 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9181 -0.075 -2.1664   4.875 -0.075 -2.175   4.875 -0.15 -2.175   4.9181 -0.15 -2.1664 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9545 -0.075 -2.142   4.9181 -0.075 -2.1664   4.9181 -0.15 -2.1664   4.9545 -0.15 -2.142 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9789 -0.075 -2.1056   4.9545 -0.075 -2.142   4.9545 -0.15 -2.142   4.9789 -0.15 -2.1056 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9875 -0.075 -2.0625   4.9789 -0.075 -2.1056   4.9789 -0.15 -2.1056   4.9875 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7364 -0.075 -2.1199   4.7364 -0.15 -2.1199   4.725 -0.15 -2.0625   4.725 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7689 -0.075 -2.1686   4.7689 -0.15 -2.1686   4.7364 -0.15 -2.1199   4.7364 -0.075 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.8176 -0.075 -2.2011   4.8176 -0.15 -2.2011   4.7689 -0.15 -2.1686   4.7689 -0.075 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.875 -0.075 -2.2125   4.875 -0.15 -2.2125   4.8176 -0.15 -2.2011   4.8176 -0.075 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9324 -0.075 -2.2011   4.9324 -0.15 -2.2011   4.875 -0.15 -2.2125   4.875 -0.075 -2.2125 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9811 -0.075 -2.1686   4.9811 -0.15 -2.1686   4.9324 -0.15 -2.2011   4.9324 -0.075 -2.2011 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.0136 -0.075 -2.1199   5.0136 -0.15 -2.1199   4.9811 -0.15 -2.1686   4.9811 -0.075 -2.1686 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.025 -0.075 -2.0625   5.025 -0.15 -2.0625   5.0136 -0.15 -2.1199   5.0136 -0.075 -2.1199 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7711 -0.075 -2.0194   4.7711 -0.15 -2.0194   4.7625 -0.15 -2.0625   4.7625 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7955 -0.075 -1.983   4.7955 -0.15 -1.983   4.7711 -0.15 -2.0194   4.7711 -0.075 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7364 -0.075 -2.0051   4.725 -0.075 -2.0625   4.725 -0.15 -2.0625   4.7364 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7689 -0.075 -1.9564   4.7364 -0.075 -2.0051   4.7364 -0.15 -2.0051   4.7689 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.725 -0.15 -2.0625   4.7625 -0.15 -2.0625   4.7711 -0.15 -2.0194   4.7364 -0.15 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7364 -0.15 -2.0051   4.7711 -0.15 -2.0194   4.7955 -0.15 -1.983   4.7689 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9789 -0.075 -2.0194   4.9875 -0.075 -2.0625   4.9875 -0.15 -2.0625   4.9789 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9545 -0.075 -1.983   4.9789 -0.075 -2.0194   4.9789 -0.15 -2.0194   4.9545 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.0136 -0.075 -2.0051   5.0136 -0.15 -2.0051   5.025 -0.15 -2.0625   5.025 -0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9811 -0.075 -1.9564   4.9811 -0.15 -1.9564   5.0136 -0.15 -2.0051   5.0136 -0.075 -2.0051 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.025 -0.15 -2.0625   5.0136 -0.15 -2.0051   4.9789 -0.15 -2.0194   4.9875 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.0136 -0.15 -2.0051   4.9811 -0.15 -1.9564   4.9545 -0.15 -1.983   4.9789 -0.15 -2.0194 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9181 -0.075 -1.9586   4.9181 -0.15 -1.9586   4.875 -0.15 -1.95   4.875 -0.075 -1.95 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9545 -0.075 -1.983   4.9545 -0.15 -1.983   4.9181 -0.15 -1.9586   4.9181 -0.075 -1.9586 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.8319 -0.075 -1.9586   4.875 -0.075 -1.95   4.875 -0.15 -1.95   4.8319 -0.15 -1.9586 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7955 -0.075 -1.983   4.8319 -0.075 -1.9586   4.8319 -0.15 -1.9586   4.7955 -0.15 -1.983 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9446 -0.15 -1.9321   4.9811 -0.15 -1.9564   4.9811 -0.075 -1.9565   4.9446 -0.075 -1.9321 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7852 -0.15 -1.9456   4.7852 -0.075 -1.9456   4.769 -0.075 -1.9565   4.7689 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.7852 -0.15 -1.9456   4.7689 -0.15 -1.9564   4.7955 -0.15 -1.983   4.7955 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray 4.875 -0.15 -1.95   4.9545 -0.15 -1.95   4.9446 -0.15 -1.9321 LAYER falco_chassis_side
+TRI ld_dark_gray 4.9545 -0.15 -1.95   4.9811 -0.15 -1.9564   4.9446 -0.15 -1.9321 LAYER falco_chassis_side
+TRI ld_dark_gray 4.9545 -0.15 -1.95   4.9545 -0.15 -1.983   4.9811 -0.15 -1.9564 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.625 0 -2.0625   5.625 -0.15 -2.0625   5.625 -0.15 -2.4375   5.625 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 -0.15 -1.6875   4.125 0 -1.6875   4.125 0 -2.4375   4.125 -0.15 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 -0.15 -2.4375   4.125 0 -2.4375   5.625 0 -2.4375   5.625 -0.15 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2 -0.075 -2.3625   4.2 -0.15 -2.3625   5.55 -0.15 -2.3625   5.55 -0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 -0.15 -1.6875   4.2551 -0.15 -1.7199   4.2551 -0.075 -1.7199   4.125 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.5891 -0.15 -1.8036   4.5891 -0.075 -1.8036   4.4358 -0.075 -1.7651   4.4358 -0.15 -1.7651 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9539 -0.15 -1.8947   4.9539 -0.075 -1.8947   4.8071 -0.075 -1.8579   4.8071 -0.15 -1.8579 LAYER falco_chassis_side
+TRI ld_dark_gray 4.4358 -0.075 -1.7651   4.125 0 -1.6875   4.2551 -0.075 -1.7199 LAYER falco_chassis_side
+TRI ld_dark_gray 4.5891 -0.075 -1.8036   4.125 0 -1.6875   4.4358 -0.075 -1.7651 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.625 0 -2.0625   4.125 0 -1.6875   4.5891 -0.075 -1.8036   4.8071 -0.075 -1.8579 LAYER falco_chassis_side
+TRI ld_dark_gray 5.625 0 -2.0625   4.9539 -0.075 -1.8947   5.1561 -0.075 -1.9453 LAYER falco_chassis_side
+TRI ld_dark_gray 5.625 0 -2.0625   4.8071 -0.075 -1.8579   4.9539 -0.075 -1.8947 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.625 -0.15 -2.0625   5.625 0 -2.0625   5.1561 -0.075 -1.9453   5.1561 -0.15 -1.9453 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9539 -0.075 -1.8947   4.9539 -0.15 -1.8947   4.9446 -0.15 -1.9321   4.9446 -0.075 -1.9321 LAYER falco_chassis_side
+TRI ld_dark_gray 4.9539 -0.15 -1.8947   4.875 -0.15 -1.95   4.9446 -0.15 -1.9321 LAYER falco_chassis_side
+TRI ld_dark_gray 4.8071 -0.15 -1.8579   4.875 -0.15 -1.95   4.9539 -0.15 -1.8947 LAYER falco_chassis_side
+TRI ld_dark_gray 4.8071 -0.15 -1.8579   4.7955 -0.15 -1.95   4.875 -0.15 -1.95 LAYER falco_chassis_side
+TRI ld_dark_gray 4.8071 -0.15 -1.8579   4.7852 -0.15 -1.9456   4.7955 -0.15 -1.95 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.8071 -0.15 -1.8579   4.8071 -0.075 -1.8579   4.7852 -0.075 -1.9456   4.7852 -0.15 -1.9456 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2551 -0.075 -1.7199   4.2551 -0.15 -1.7199   4.2369 -0.15 -1.7929   4.2369 -0.075 -1.7929 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2 -0.075 -1.7835   4.2369 -0.075 -1.7929   4.2369 -0.15 -1.7929   4.2 -0.15 -1.7835 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2 -0.15 -1.7835   4.2 -0.15 -2.3625   4.2 -0.075 -2.3625   4.2 -0.075 -1.7835 LAYER falco_chassis_side
+TRI ld_dark_gray 4.2 -0.075 -2.3625   4.2369 -0.075 -1.7929   4.2 -0.075 -1.7835 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.55 -0.15 -2.1211   5.55 -0.075 -2.1211   5.55 -0.075 -2.3625   5.55 -0.15 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.55 -0.075 -2.1211   5.55 -0.15 -2.1211   5.3985 -0.15 -2.0832   5.3985 -0.075 -2.0832 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.144 -0.075 -1.9565   5.1439 -0.15 -1.9564   5.1561 -0.15 -1.9453   5.1561 -0.075 -1.9453 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.5891 -0.075 -1.8036   4.5709 -0.075 -1.8763   4.7852 -0.075 -1.9456   4.8071 -0.075 -1.8579 LAYER falco_chassis_side
+TRI ld_dark_gray 4.2 -0.075 -2.3625   4.4176 -0.075 -1.8379   4.2369 -0.075 -1.7929 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.4358 -0.075 -1.7651   4.2551 -0.075 -1.7199   4.2369 -0.075 -1.7929   4.4176 -0.075 -1.8379 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.4358 -0.15 -1.7651   4.4176 -0.15 -1.8379   4.5709 -0.15 -1.8763   4.5891 -0.15 -1.8036 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.4176 -0.075 -1.8379   4.4176 -0.15 -1.8379   4.4358 -0.15 -1.7651   4.4358 -0.075 -1.7651 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.5891 -0.15 -1.8036   4.5709 -0.15 -1.8763   4.5709 -0.075 -1.8763   4.5891 -0.075 -1.8036 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.5709 -0.075 -1.8763   4.5709 -0.15 -1.8763   4.4176 -0.15 -1.8379   4.4176 -0.075 -1.8379 LAYER falco_chassis_side
+TRI ld_dark_gray 5.625 -0.15 -2.0625   5.3985 -0.15 -2.0832   5.55 -0.15 -2.1211 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.625 -0.15 -2.0625   5.55 -0.15 -2.1211   5.55 -0.15 -2.3625   5.625 -0.15 -2.4375 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1561 -0.15 -1.9453   5.3603 -0.15 -2.0736   5.3985 -0.15 -2.0832   5.625 -0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 -0.15 -2.4375   5.625 -0.15 -2.4375   5.55 -0.15 -2.3625   4.2 -0.15 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 -0.15 -2.4375   4.2 -0.15 -2.3625   4.2 -0.15 -1.7835   4.125 -0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2551 -0.15 -1.7199   4.125 -0.15 -1.6875   4.2 -0.15 -1.7835   4.2369 -0.15 -1.7929 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1461 -0.15 -2.0194   5.1461 -0.075 -2.0194   5.3603 -0.075 -2.0736   5.3603 -0.15 -2.0736 LAYER falco_chassis_side
+QUAD ld_dark_gray 5.1561 -0.15 -1.9453   5.1439 -0.15 -1.9564   5.1461 -0.15 -2.0194   5.3603 -0.15 -2.0736 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.4176 -0.075 -1.8379   4.2 -0.075 -2.3625   4.7852 -0.075 -1.9456   4.5709 -0.075 -1.8763 LAYER falco_chassis_side
+TRI ld_dark_gray 5.55 -0.075 -2.1211   5.1461 -0.075 -2.0194   5.55 -0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.2 -0.075 -2.3625   5.55 -0.075 -2.3625   5.1461 -0.075 -2.0194   4.7852 -0.075 -1.9456 LAYER falco_chassis_side
+TRI ld_dark_gray 4.7852 -0.075 -1.9456   5.1461 -0.075 -2.0194   4.9446 -0.075 -1.9321 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.9539 -0.075 -1.8947   4.9446 -0.075 -1.9321   5.1461 -0.075 -2.0194   5.1561 -0.075 -1.9453 LAYER falco_chassis_side
+QUAD ld_dark_gray 4.125 0 -2.4375   4.125 0 -1.6875   5.625 0 -2.0625   5.625 0 -2.4375 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3063 0 -1.8563   -2.3134 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3134 0 -1.8577   -2.3195 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3195 0 -1.8617   -2.3236 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3236 0 -1.8678   -2.325 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.325 0 -1.875   -2.3236 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3236 0 -1.8822   -2.3195 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3195 0 -1.8883   -2.3134 0 -1.8923 LAYER falco_chassis_side
+TRI ld_color_260 -2.3063 0 -1.875   -2.3134 0 -1.8923   -2.3063 0 -1.8938 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1866 0 -1.8577   -2.1938 0 -1.8563 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1805 0 -1.8617   -2.1866 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1764 0 -1.8678   -2.1805 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.175 0 -1.875   -2.1764 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1764 0 -1.8822   -2.175 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1805 0 -1.8883   -2.1764 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1866 0 -1.8923   -2.1805 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 -2.1938 0 -1.875   -2.1938 0 -1.8938   -2.1866 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3134 0 -1.8577   -2.3063 0 -1.8563   -2.3063 0.075 -1.8563   -2.3134 0.075 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3195 0 -1.8617   -2.3134 0 -1.8577   -2.3134 0.075 -1.8577   -2.3195 0.075 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3236 0 -1.8678   -2.3195 0 -1.8617   -2.3195 0.075 -1.8617   -2.3236 0.075 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 -2.325 0 -1.875   -2.3236 0 -1.8678   -2.3236 0.075 -1.8678   -2.325 0.075 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3236 0 -1.8822   -2.325 0 -1.875   -2.325 0.075 -1.875   -2.3236 0.075 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3195 0 -1.8883   -2.3236 0 -1.8822   -2.3236 0.075 -1.8822   -2.3195 0.075 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3134 0 -1.8923   -2.3195 0 -1.8883   -2.3195 0.075 -1.8883   -2.3134 0.075 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3063 0 -1.8938   -2.3134 0 -1.8923   -2.3134 0.075 -1.8923   -2.3063 0.075 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1866 0 -1.8577   -2.1866 0.075 -1.8577   -2.1938 0.075 -1.8563   -2.1938 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1805 0 -1.8617   -2.1805 0.075 -1.8617   -2.1866 0.075 -1.8577   -2.1866 0 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1764 0 -1.8678   -2.1764 0.075 -1.8678   -2.1805 0.075 -1.8617   -2.1805 0 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 -2.175 0 -1.875   -2.175 0.075 -1.875   -2.1764 0.075 -1.8678   -2.1764 0 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1764 0 -1.8822   -2.1764 0.075 -1.8822   -2.175 0.075 -1.875   -2.175 0 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1805 0 -1.8883   -2.1805 0.075 -1.8883   -2.1764 0.075 -1.8822   -2.1764 0 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1866 0 -1.8923   -2.1866 0.075 -1.8923   -2.1805 0.075 -1.8883   -2.1805 0 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1938 0 -1.8938   -2.1938 0.075 -1.8938   -2.1866 0.075 -1.8923   -2.1866 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3063 0 -1.8563   -2.3063 0 -1.8938   -2.1938 0 -1.8938   -2.1938 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -2.1938 0 -1.8563   -2.1938 0.075 -1.8563   -2.3063 0.075 -1.8563   -2.3063 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -2.3063 0 -1.8938   -2.3063 0.075 -1.8938   -2.1938 0.075 -1.8938   -2.1938 0 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.6875   -2.625 0 -1.6875   -2.625 0 -1.7625   -1.875 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0 -2.0625   -1.875 0 -2.0625   -1.875 0 -1.9875   -2.625 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0 -1.9875   -2.55 0 -1.9875   -2.55 0 -1.7625   -2.625 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.7625   -1.95 0 -1.7625   -1.95 0 -1.9875   -1.875 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0 -1.6875   -2.625 0.075 -1.6875   -2.625 0.075 -2.0625   -2.625 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.55 0 -1.9875   -2.55 0.075 -1.9875   -2.55 0.075 -1.7625   -2.55 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.95 0 -1.7625   -1.95 0.075 -1.7625   -1.95 0.075 -1.9875   -1.95 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.075 -1.6875   -2.625 0.15 -1.6875   -2.625 0.15 -1.7625   -2.625 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.075 -1.8375   -2.625 0.15 -1.8375   -2.625 0.15 -1.9125   -2.625 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.075 -1.9875   -2.625 0.15 -1.9875   -2.625 0.15 -2.0625   -2.625 0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.075 -1.7625   -2.55 0.075 -1.7625   -2.55 0.075 -1.9875   -2.625 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.075 -1.9875   -1.95 0.075 -1.9875   -1.95 0.075 -1.7625   -1.875 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.95 0.075 -1.8375   -2.55 0.075 -1.8375   -2.55 0.075 -1.9125   -1.95 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.6875   -1.875 0.15 -1.6875   -2.625 0.15 -1.6875   -2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0 -1.7625   -2.625 0.15 -1.7625   -1.875 0.15 -1.7625   -1.875 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.075 -1.8375   -1.875 0.15 -1.8375   -2.625 0.15 -1.8375   -2.625 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.075 -1.9125   -2.625 0.15 -1.9125   -1.875 0.15 -1.9125   -1.875 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.9875   -1.875 0.15 -1.9875   -2.625 0.15 -1.9875   -2.625 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0 -2.0625   -2.625 0.15 -2.0625   -1.875 0.15 -2.0625   -1.875 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.15 -1.6875   -1.875 0.15 -1.6875   -1.875 0.15 -1.7625   -2.625 0.15 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.15 -1.8375   -1.875 0.15 -1.8375   -1.875 0.15 -1.9125   -2.625 0.15 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -2.625 0.15 -1.9875   -1.875 0.15 -1.9875   -1.875 0.15 -2.0625   -2.625 0.15 -2.0625 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5563 0 -1.8563   -1.5634 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5634 0 -1.8577   -1.5695 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5695 0 -1.8617   -1.5736 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5736 0 -1.8678   -1.575 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.575 0 -1.875   -1.5736 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5736 0 -1.8822   -1.5695 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5695 0 -1.8883   -1.5634 0 -1.8923 LAYER falco_chassis_side
+TRI ld_color_260 -1.5563 0 -1.875   -1.5634 0 -1.8923   -1.5563 0 -1.8938 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4366 0 -1.8577   -1.4438 0 -1.8563 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4305 0 -1.8617   -1.4366 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4264 0 -1.8678   -1.4305 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.425 0 -1.875   -1.4264 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4264 0 -1.8822   -1.425 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4305 0 -1.8883   -1.4264 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4366 0 -1.8923   -1.4305 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 -1.4438 0 -1.875   -1.4438 0 -1.8938   -1.4366 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5634 0 -1.8577   -1.5563 0 -1.8563   -1.5563 0.075 -1.8563   -1.5634 0.075 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5695 0 -1.8617   -1.5634 0 -1.8577   -1.5634 0.075 -1.8577   -1.5695 0.075 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5736 0 -1.8678   -1.5695 0 -1.8617   -1.5695 0.075 -1.8617   -1.5736 0.075 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 -1.575 0 -1.875   -1.5736 0 -1.8678   -1.5736 0.075 -1.8678   -1.575 0.075 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5736 0 -1.8822   -1.575 0 -1.875   -1.575 0.075 -1.875   -1.5736 0.075 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5695 0 -1.8883   -1.5736 0 -1.8822   -1.5736 0.075 -1.8822   -1.5695 0.075 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5634 0 -1.8923   -1.5695 0 -1.8883   -1.5695 0.075 -1.8883   -1.5634 0.075 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5563 0 -1.8938   -1.5634 0 -1.8923   -1.5634 0.075 -1.8923   -1.5563 0.075 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4366 0 -1.8577   -1.4366 0.075 -1.8577   -1.4438 0.075 -1.8563   -1.4438 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4305 0 -1.8617   -1.4305 0.075 -1.8617   -1.4366 0.075 -1.8577   -1.4366 0 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4264 0 -1.8678   -1.4264 0.075 -1.8678   -1.4305 0.075 -1.8617   -1.4305 0 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 -1.425 0 -1.875   -1.425 0.075 -1.875   -1.4264 0.075 -1.8678   -1.4264 0 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4264 0 -1.8822   -1.4264 0.075 -1.8822   -1.425 0.075 -1.875   -1.425 0 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4305 0 -1.8883   -1.4305 0.075 -1.8883   -1.4264 0.075 -1.8822   -1.4264 0 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4366 0 -1.8923   -1.4366 0.075 -1.8923   -1.4305 0.075 -1.8883   -1.4305 0 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4438 0 -1.8938   -1.4438 0.075 -1.8938   -1.4366 0.075 -1.8923   -1.4366 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5563 0 -1.8563   -1.5563 0 -1.8938   -1.4438 0 -1.8938   -1.4438 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -1.4438 0 -1.8563   -1.4438 0.075 -1.8563   -1.5563 0.075 -1.8563   -1.5563 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 -1.5563 0 -1.8938   -1.5563 0.075 -1.8938   -1.4438 0.075 -1.8938   -1.4438 0 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0 -1.6875   -1.875 0 -1.6875   -1.875 0 -1.7625   -1.125 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -2.0625   -1.125 0 -2.0625   -1.125 0 -1.9875   -1.875 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.9875   -1.8 0 -1.9875   -1.8 0 -1.7625   -1.875 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0 -1.7625   -1.2 0 -1.7625   -1.2 0 -1.9875   -1.125 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0 -2.0625   -1.125 0.075 -2.0625   -1.125 0.075 -1.6875   -1.125 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.8 0 -1.9875   -1.8 0.075 -1.9875   -1.8 0.075 -1.7625   -1.8 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.2 0 -1.7625   -1.2 0.075 -1.7625   -1.2 0.075 -1.9875   -1.2 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0.075 -1.7625   -1.125 0.15 -1.7625   -1.125 0.15 -1.6875   -1.125 0.075 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0.075 -1.9125   -1.125 0.15 -1.9125   -1.125 0.15 -1.8375   -1.125 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0.075 -2.0625   -1.125 0.15 -2.0625   -1.125 0.15 -1.9875   -1.125 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.075 -1.7625   -1.8 0.075 -1.7625   -1.8 0.075 -1.9875   -1.875 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0.075 -1.9875   -1.2 0.075 -1.9875   -1.2 0.075 -1.7625   -1.125 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.2 0.075 -1.8375   -1.8 0.075 -1.8375   -1.8 0.075 -1.9125   -1.2 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0 -1.6875   -1.125 0.15 -1.6875   -1.875 0.15 -1.6875   -1.875 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -1.7625   -1.875 0.15 -1.7625   -1.125 0.15 -1.7625   -1.125 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0.075 -1.8375   -1.125 0.15 -1.8375   -1.875 0.15 -1.8375   -1.875 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.075 -1.9125   -1.875 0.15 -1.9125   -1.125 0.15 -1.9125   -1.125 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -1.125 0 -1.9875   -1.125 0.15 -1.9875   -1.875 0.15 -1.9875   -1.875 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0 -2.0625   -1.875 0.15 -2.0625   -1.125 0.15 -2.0625   -1.125 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.15 -1.6875   -1.125 0.15 -1.6875   -1.125 0.15 -1.7625   -1.875 0.15 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.15 -1.8375   -1.125 0.15 -1.8375   -1.125 0.15 -1.9125   -1.875 0.15 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 -1.875 0.15 -1.9875   -1.125 0.15 -1.9875   -1.125 0.15 -2.0625   -1.875 0.15 -2.0625 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9438 0 -1.8563   2.9366 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9366 0 -1.8577   2.9305 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9305 0 -1.8617   2.9264 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9264 0 -1.8678   2.925 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.925 0 -1.875   2.9264 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9264 0 -1.8822   2.9305 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9305 0 -1.8883   2.9366 0 -1.8923 LAYER falco_chassis_side
+TRI ld_color_260 2.9438 0 -1.875   2.9366 0 -1.8923   2.9438 0 -1.8938 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0634 0 -1.8577   3.0563 0 -1.8563 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0695 0 -1.8617   3.0634 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0736 0 -1.8678   3.0695 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.075 0 -1.875   3.0736 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0736 0 -1.8822   3.075 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0695 0 -1.8883   3.0736 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0634 0 -1.8923   3.0695 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 3.0563 0 -1.875   3.0563 0 -1.8938   3.0634 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 2.9366 0 -1.8577   2.9438 0 -1.8563   2.9438 0.075 -1.8563   2.9366 0.075 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 2.9305 0 -1.8617   2.9366 0 -1.8577   2.9366 0.075 -1.8577   2.9305 0.075 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 2.9264 0 -1.8678   2.9305 0 -1.8617   2.9305 0.075 -1.8617   2.9264 0.075 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 2.925 0 -1.875   2.9264 0 -1.8678   2.9264 0.075 -1.8678   2.925 0.075 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 2.9264 0 -1.8822   2.925 0 -1.875   2.925 0.075 -1.875   2.9264 0.075 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 2.9305 0 -1.8883   2.9264 0 -1.8822   2.9264 0.075 -1.8822   2.9305 0.075 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 2.9366 0 -1.8923   2.9305 0 -1.8883   2.9305 0.075 -1.8883   2.9366 0.075 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 2.9438 0 -1.8938   2.9366 0 -1.8923   2.9366 0.075 -1.8923   2.9438 0.075 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 3.0634 0 -1.8577   3.0634 0.075 -1.8577   3.0563 0.075 -1.8563   3.0563 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 3.0695 0 -1.8617   3.0695 0.075 -1.8617   3.0634 0.075 -1.8577   3.0634 0 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 3.0736 0 -1.8678   3.0736 0.075 -1.8678   3.0695 0.075 -1.8617   3.0695 0 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 3.075 0 -1.875   3.075 0.075 -1.875   3.0736 0.075 -1.8678   3.0736 0 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 3.0736 0 -1.8822   3.0736 0.075 -1.8822   3.075 0.075 -1.875   3.075 0 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 3.0695 0 -1.8883   3.0695 0.075 -1.8883   3.0736 0.075 -1.8822   3.0736 0 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 3.0634 0 -1.8923   3.0634 0.075 -1.8923   3.0695 0.075 -1.8883   3.0695 0 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 3.0563 0 -1.8938   3.0563 0.075 -1.8938   3.0634 0.075 -1.8923   3.0634 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 2.9438 0 -1.8563   2.9438 0 -1.8938   3.0563 0 -1.8938   3.0563 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 3.0563 0 -1.8563   3.0563 0.075 -1.8563   2.9438 0.075 -1.8563   2.9438 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 2.9438 0 -1.8938   2.9438 0.075 -1.8938   3.0563 0.075 -1.8938   3.0563 0 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.6875   2.625 0 -1.6875   2.625 0 -1.7625   3.375 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0 -2.0625   3.375 0 -2.0625   3.375 0 -1.9875   2.625 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0 -1.9875   2.7 0 -1.9875   2.7 0 -1.7625   2.625 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.7625   3.3 0 -1.7625   3.3 0 -1.9875   3.375 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0 -1.6875   2.625 0.075 -1.6875   2.625 0.075 -2.0625   2.625 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 2.7 0 -1.9875   2.7 0.075 -1.9875   2.7 0.075 -1.7625   2.7 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.3 0 -1.7625   3.3 0.075 -1.7625   3.3 0.075 -1.9875   3.3 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.075 -1.6875   2.625 0.15 -1.6875   2.625 0.15 -1.7625   2.625 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.075 -1.8375   2.625 0.15 -1.8375   2.625 0.15 -1.9125   2.625 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.075 -1.9875   2.625 0.15 -1.9875   2.625 0.15 -2.0625   2.625 0.075 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.075 -1.7625   2.7 0.075 -1.7625   2.7 0.075 -1.9875   2.625 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.075 -1.9875   3.3 0.075 -1.9875   3.3 0.075 -1.7625   3.375 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.3 0.075 -1.8375   2.7 0.075 -1.8375   2.7 0.075 -1.9125   3.3 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.6875   3.375 0.15 -1.6875   2.625 0.15 -1.6875   2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0 -1.7625   2.625 0.15 -1.7625   3.375 0.15 -1.7625   3.375 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.075 -1.8375   3.375 0.15 -1.8375   2.625 0.15 -1.8375   2.625 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.075 -1.9125   2.625 0.15 -1.9125   3.375 0.15 -1.9125   3.375 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.9875   3.375 0.15 -1.9875   2.625 0.15 -1.9875   2.625 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0 -2.0625   2.625 0.15 -2.0625   3.375 0.15 -2.0625   3.375 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.15 -1.6875   3.375 0.15 -1.6875   3.375 0.15 -1.7625   2.625 0.15 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.15 -1.8375   3.375 0.15 -1.8375   3.375 0.15 -1.9125   2.625 0.15 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 2.625 0.15 -1.9875   3.375 0.15 -1.9875   3.375 0.15 -2.0625   2.625 0.15 -2.0625 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6938 0 -1.8563   3.6866 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6866 0 -1.8577   3.6805 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6805 0 -1.8617   3.6764 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6764 0 -1.8678   3.675 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.675 0 -1.875   3.6764 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6764 0 -1.8822   3.6805 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6805 0 -1.8883   3.6866 0 -1.8923 LAYER falco_chassis_side
+TRI ld_color_260 3.6938 0 -1.875   3.6866 0 -1.8923   3.6938 0 -1.8938 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8134 0 -1.8577   3.8063 0 -1.8563 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8195 0 -1.8617   3.8134 0 -1.8577 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8236 0 -1.8678   3.8195 0 -1.8617 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.825 0 -1.875   3.8236 0 -1.8678 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8236 0 -1.8822   3.825 0 -1.875 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8195 0 -1.8883   3.8236 0 -1.8822 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8134 0 -1.8923   3.8195 0 -1.8883 LAYER falco_chassis_side
+TRI ld_color_260 3.8063 0 -1.875   3.8063 0 -1.8938   3.8134 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 3.6866 0 -1.8577   3.6938 0 -1.8563   3.6938 0.075 -1.8563   3.6866 0.075 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 3.6805 0 -1.8617   3.6866 0 -1.8577   3.6866 0.075 -1.8577   3.6805 0.075 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 3.6764 0 -1.8678   3.6805 0 -1.8617   3.6805 0.075 -1.8617   3.6764 0.075 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 3.675 0 -1.875   3.6764 0 -1.8678   3.6764 0.075 -1.8678   3.675 0.075 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 3.6764 0 -1.8822   3.675 0 -1.875   3.675 0.075 -1.875   3.6764 0.075 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 3.6805 0 -1.8883   3.6764 0 -1.8822   3.6764 0.075 -1.8822   3.6805 0.075 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 3.6866 0 -1.8923   3.6805 0 -1.8883   3.6805 0.075 -1.8883   3.6866 0.075 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 3.6938 0 -1.8938   3.6866 0 -1.8923   3.6866 0.075 -1.8923   3.6938 0.075 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 3.8134 0 -1.8577   3.8134 0.075 -1.8577   3.8063 0.075 -1.8563   3.8063 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 3.8195 0 -1.8617   3.8195 0.075 -1.8617   3.8134 0.075 -1.8577   3.8134 0 -1.8577 LAYER falco_chassis_side
+QUAD ld_color_260 3.8236 0 -1.8678   3.8236 0.075 -1.8678   3.8195 0.075 -1.8617   3.8195 0 -1.8617 LAYER falco_chassis_side
+QUAD ld_color_260 3.825 0 -1.875   3.825 0.075 -1.875   3.8236 0.075 -1.8678   3.8236 0 -1.8678 LAYER falco_chassis_side
+QUAD ld_color_260 3.8236 0 -1.8822   3.8236 0.075 -1.8822   3.825 0.075 -1.875   3.825 0 -1.875 LAYER falco_chassis_side
+QUAD ld_color_260 3.8195 0 -1.8883   3.8195 0.075 -1.8883   3.8236 0.075 -1.8822   3.8236 0 -1.8822 LAYER falco_chassis_side
+QUAD ld_color_260 3.8134 0 -1.8923   3.8134 0.075 -1.8923   3.8195 0.075 -1.8883   3.8195 0 -1.8883 LAYER falco_chassis_side
+QUAD ld_color_260 3.8063 0 -1.8938   3.8063 0.075 -1.8938   3.8134 0.075 -1.8923   3.8134 0 -1.8923 LAYER falco_chassis_side
+QUAD ld_color_260 3.6938 0 -1.8563   3.6938 0 -1.8938   3.8063 0 -1.8938   3.8063 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 3.8063 0 -1.8563   3.8063 0.075 -1.8563   3.6938 0.075 -1.8563   3.6938 0 -1.8563 LAYER falco_chassis_side
+QUAD ld_color_260 3.6938 0 -1.8938   3.6938 0.075 -1.8938   3.8063 0.075 -1.8938   3.8063 0 -1.8938 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0 -1.6875   3.375 0 -1.6875   3.375 0 -1.7625   4.125 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -2.0625   4.125 0 -2.0625   4.125 0 -1.9875   3.375 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.9875   3.45 0 -1.9875   3.45 0 -1.7625   3.375 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0 -1.7625   4.05 0 -1.7625   4.05 0 -1.9875   4.125 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0 -2.0625   4.125 0.075 -2.0625   4.125 0.075 -1.6875   4.125 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 3.45 0 -1.9875   3.45 0.075 -1.9875   3.45 0.075 -1.7625   3.45 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 4.05 0 -1.7625   4.05 0.075 -1.7625   4.05 0.075 -1.9875   4.05 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0.075 -1.7625   4.125 0.15 -1.7625   4.125 0.15 -1.6875   4.125 0.075 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0.075 -1.9125   4.125 0.15 -1.9125   4.125 0.15 -1.8375   4.125 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0.075 -2.0625   4.125 0.15 -2.0625   4.125 0.15 -1.9875   4.125 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.075 -1.7625   3.45 0.075 -1.7625   3.45 0.075 -1.9875   3.375 0.075 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0.075 -1.9875   4.05 0.075 -1.9875   4.05 0.075 -1.7625   4.125 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 4.05 0.075 -1.8375   3.45 0.075 -1.8375   3.45 0.075 -1.9125   4.05 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0 -1.6875   4.125 0.15 -1.6875   3.375 0.15 -1.6875   3.375 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -1.7625   3.375 0.15 -1.7625   4.125 0.15 -1.7625   4.125 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0.075 -1.8375   4.125 0.15 -1.8375   3.375 0.15 -1.8375   3.375 0.075 -1.8375 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.075 -1.9125   3.375 0.15 -1.9125   4.125 0.15 -1.9125   4.125 0.075 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 4.125 0 -1.9875   4.125 0.15 -1.9875   3.375 0.15 -1.9875   3.375 0 -1.9875 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0 -2.0625   3.375 0.15 -2.0625   4.125 0.15 -2.0625   4.125 0 -2.0625 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.15 -1.6875   4.125 0.15 -1.6875   4.125 0.15 -1.7625   3.375 0.15 -1.7625 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.15 -1.8375   4.125 0.15 -1.8375   4.125 0.15 -1.9125   3.375 0.15 -1.9125 LAYER falco_chassis_side
+QUAD ld_color_260 3.375 0.15 -1.9875   4.125 0.15 -1.9875   4.125 0.15 -2.0625   3.375 0.15 -2.0625 LAYER falco_chassis_side
+QUAD ld_black -0.825 0 -1.7625   -0.825 0 -2.3625   -0.75 0 -2.4375   -0.75 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black -0.75 0 -1.6875   -1.125 0 -1.6875   -1.05 0 -1.7625   -0.825 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_black -1.125 0 -1.6875   -1.125 0 -2.4375   -1.05 0 -2.3625   -1.05 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_black -0.825 0 -2.3625   -1.05 0 -2.3625   -1.125 0 -2.4375   -0.75 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black -1.05 0.075 -1.7625   -1.05 0 -1.7625   -1.05 0 -2.3625   -1.05 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black -0.825 0.075 -1.7625   -0.825 0 -1.7625   -1.05 0 -1.7625   -1.05 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black -0.825 0.075 -2.3625   -0.825 0 -2.3625   -0.825 0 -1.7625   -0.825 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black -1.05 0.075 -2.3625   -1.05 0 -2.3625   -0.825 0 -2.3625   -0.825 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black -0.8625 0.1125 -1.8   -0.8625 0.1125 -2.325   -0.825 0.075 -2.3625   -0.825 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black -0.825 0.075 -1.7625   -1.05 0.075 -1.7625   -1.0125 0.1125 -1.8   -0.8625 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black -1.05 0.075 -1.7625   -1.05 0.075 -2.3625   -1.0125 0.1125 -2.325   -1.0125 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black -0.8625 0.1125 -2.325   -1.0125 0.1125 -2.325   -1.05 0.075 -2.3625   -0.825 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black -0.8625 0.1125 -2.325   -0.8625 0.1125 -1.8   -0.9 0.1125 -1.9875   -0.9 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black -0.975 0.1125 -1.9875   -0.9 0.1125 -1.9875   -0.8625 0.1125 -1.8   -1.0125 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black -0.975 0.1125 -2.1375   -0.975 0.1125 -1.9875   -1.0125 0.1125 -1.8   -1.0125 0.1125 -2.325 LAYER falco_chassis_side
+QUAD ld_black -1.0125 0.1125 -2.325   -0.8625 0.1125 -2.325   -0.9 0.1125 -2.1375   -0.975 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9721 0.1125 -2.0106   -0.975 0.1125 -1.9875   -0.975 0.1125 -2.025 LAYER falco_chassis_side
+TRI ld_black -0.964 0.1125 -1.9985   -0.975 0.1125 -1.9875   -0.9721 0.1125 -2.0106 LAYER falco_chassis_side
+TRI ld_black -0.9519 0.1125 -1.9904   -0.975 0.1125 -1.9875   -0.964 0.1125 -1.9985 LAYER falco_chassis_side
+TRI ld_black -0.9375 0.1125 -1.9875   -0.975 0.1125 -1.9875   -0.9519 0.1125 -1.9904 LAYER falco_chassis_side
+TRI ld_black -0.9231 0.1125 -1.9904   -0.9 0.1125 -1.9875   -0.9375 0.1125 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.911 0.1125 -1.9985   -0.9 0.1125 -1.9875   -0.9231 0.1125 -1.9904 LAYER falco_chassis_side
+TRI ld_black -0.9029 0.1125 -2.0106   -0.9 0.1125 -1.9875   -0.911 0.1125 -1.9985 LAYER falco_chassis_side
+TRI ld_black -0.9 0.1125 -2.025   -0.9 0.1125 -1.9875   -0.9029 0.1125 -2.0106 LAYER falco_chassis_side
+TRI ld_black -0.9721 0.1125 -2.1144   -0.975 0.1125 -2.1   -0.975 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.964 0.1125 -2.1265   -0.9721 0.1125 -2.1144   -0.975 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9519 0.1125 -2.1346   -0.964 0.1125 -2.1265   -0.975 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9375 0.1125 -2.1375   -0.9519 0.1125 -2.1346   -0.975 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9231 0.1125 -2.1346   -0.9375 0.1125 -2.1375   -0.9 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.911 0.1125 -2.1265   -0.9231 0.1125 -2.1346   -0.9 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9029 0.1125 -2.1144   -0.911 0.1125 -2.1265   -0.9 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.9 0.1125 -2.1   -0.9029 0.1125 -2.1144   -0.9 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black -0.9 0.1125 -2.025   -0.9 0.225 -2.025   -0.9 0.225 -2.1   -0.9 0.1125 -2.1 LAYER falco_chassis_side
+QUAD ld_black -0.9721 0.225 -2.0106   -0.9721 0.1125 -2.0106   -0.975 0.1125 -2.025   -0.975 0.225 -2.025 LAYER falco_chassis_side
+QUAD ld_black -0.964 0.225 -1.9985   -0.964 0.1125 -1.9985   -0.9721 0.1125 -2.0106   -0.9721 0.225 -2.0106 LAYER falco_chassis_side
+QUAD ld_black -0.9519 0.225 -1.9904   -0.9519 0.1125 -1.9904   -0.964 0.1125 -1.9985   -0.964 0.225 -1.9985 LAYER falco_chassis_side
+QUAD ld_black -0.9375 0.225 -1.9875   -0.9375 0.1125 -1.9875   -0.9519 0.1125 -1.9904   -0.9519 0.225 -1.9904 LAYER falco_chassis_side
+QUAD ld_black -0.9231 0.225 -1.9904   -0.9231 0.1125 -1.9904   -0.9375 0.1125 -1.9875   -0.9375 0.225 -1.9875 LAYER falco_chassis_side
+QUAD ld_black -0.911 0.225 -1.9985   -0.911 0.1125 -1.9985   -0.9231 0.1125 -1.9904   -0.9231 0.225 -1.9904 LAYER falco_chassis_side
+QUAD ld_black -0.9029 0.225 -2.0106   -0.9029 0.1125 -2.0106   -0.911 0.1125 -1.9985   -0.911 0.225 -1.9985 LAYER falco_chassis_side
+QUAD ld_black -0.9 0.225 -2.025   -0.9 0.1125 -2.025   -0.9029 0.1125 -2.0106   -0.9029 0.225 -2.0106 LAYER falco_chassis_side
+QUAD ld_black -0.975 0.1125 -2.025   -0.975 0.1125 -2.1   -0.975 0.225 -2.1   -0.975 0.225 -2.025 LAYER falco_chassis_side
+QUAD ld_black -0.9721 0.225 -2.1144   -0.975 0.225 -2.1   -0.975 0.1125 -2.1   -0.9721 0.1125 -2.1144 LAYER falco_chassis_side
+QUAD ld_black -0.964 0.225 -2.1265   -0.9721 0.225 -2.1144   -0.9721 0.1125 -2.1144   -0.964 0.1125 -2.1265 LAYER falco_chassis_side
+QUAD ld_black -0.9519 0.225 -2.1346   -0.964 0.225 -2.1265   -0.964 0.1125 -2.1265   -0.9519 0.1125 -2.1346 LAYER falco_chassis_side
+QUAD ld_black -0.9375 0.225 -2.1375   -0.9519 0.225 -2.1346   -0.9519 0.1125 -2.1346   -0.9375 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black -0.9231 0.225 -2.1346   -0.9375 0.225 -2.1375   -0.9375 0.1125 -2.1375   -0.9231 0.1125 -2.1346 LAYER falco_chassis_side
+QUAD ld_black -0.911 0.225 -2.1265   -0.9231 0.225 -2.1346   -0.9231 0.1125 -2.1346   -0.911 0.1125 -2.1265 LAYER falco_chassis_side
+QUAD ld_black -0.9029 0.225 -2.1144   -0.911 0.225 -2.1265   -0.911 0.1125 -2.1265   -0.9029 0.1125 -2.1144 LAYER falco_chassis_side
+QUAD ld_black -0.9 0.225 -2.1   -0.9029 0.225 -2.1144   -0.9029 0.1125 -2.1144   -0.9 0.1125 -2.1 LAYER falco_chassis_side
+QUAD ld_black -1.125 0.15 -1.6875   -1.125 0.15 -2.4375   -1.125 0 -2.4375   -1.125 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black -0.75 0.15 -1.6875   -1.125 0.15 -1.6875   -1.125 0 -1.6875   -0.75 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black -0.75 0.15 -2.4375   -0.75 0.15 -1.6875   -0.75 0 -1.6875   -0.75 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black -1.125 0.15 -2.4375   -0.75 0.15 -2.4375   -0.75 0 -2.4375   -1.125 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black -0.75 0.15 -1.6875   -0.75 0.15 -2.4375   -0.8438 0.225 -2.3438   -0.8438 0.225 -1.7813 LAYER falco_chassis_side
+QUAD ld_black -0.8438 0.225 -1.7813   -1.0313 0.225 -1.7813   -1.125 0.15 -1.6875   -0.75 0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_black -1.0313 0.225 -1.7813   -1.0313 0.225 -2.3438   -1.125 0.15 -2.4375   -1.125 0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_black -0.75 0.15 -2.4375   -1.125 0.15 -2.4375   -1.0313 0.225 -2.3438   -0.8438 0.225 -2.3438 LAYER falco_chassis_side
+QUAD ld_black -0.9 0.225 -2.1375   -0.9 0.225 -1.9875   -0.8438 0.225 -1.7813   -0.8438 0.225 -2.3438 LAYER falco_chassis_side
+QUAD ld_black -1.0313 0.225 -1.7813   -0.8438 0.225 -1.7813   -0.9 0.225 -1.9875   -0.975 0.225 -1.9875 LAYER falco_chassis_side
+QUAD ld_black -1.0313 0.225 -2.3438   -1.0313 0.225 -1.7813   -0.975 0.225 -1.9875   -0.975 0.225 -2.1375 LAYER falco_chassis_side
+QUAD ld_black -0.975 0.225 -2.1375   -0.9 0.225 -2.1375   -0.8438 0.225 -2.3438   -1.0313 0.225 -2.3438 LAYER falco_chassis_side
+TRI ld_black -0.9721 0.225 -2.0106   -0.975 0.225 -2.025   -0.975 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.964 0.225 -1.9985   -0.9721 0.225 -2.0106   -0.975 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9519 0.225 -1.9904   -0.964 0.225 -1.9985   -0.975 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9375 0.225 -1.9875   -0.9519 0.225 -1.9904   -0.975 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9231 0.225 -1.9904   -0.9375 0.225 -1.9875   -0.9 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.911 0.225 -1.9985   -0.9231 0.225 -1.9904   -0.9 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9029 0.225 -2.0106   -0.911 0.225 -1.9985   -0.9 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9 0.225 -2.025   -0.9029 0.225 -2.0106   -0.9 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black -0.9721 0.225 -2.1144   -0.975 0.225 -2.1375   -0.975 0.225 -2.1 LAYER falco_chassis_side
+TRI ld_black -0.964 0.225 -2.1265   -0.975 0.225 -2.1375   -0.9721 0.225 -2.1144 LAYER falco_chassis_side
+TRI ld_black -0.9519 0.225 -2.1346   -0.975 0.225 -2.1375   -0.964 0.225 -2.1265 LAYER falco_chassis_side
+TRI ld_black -0.9375 0.225 -2.1375   -0.975 0.225 -2.1375   -0.9519 0.225 -2.1346 LAYER falco_chassis_side
+TRI ld_black -0.9231 0.225 -2.1346   -0.9 0.225 -2.1375   -0.9375 0.225 -2.1375 LAYER falco_chassis_side
+TRI ld_black -0.911 0.225 -2.1265   -0.9 0.225 -2.1375   -0.9231 0.225 -2.1346 LAYER falco_chassis_side
+TRI ld_black -0.9029 0.225 -2.1144   -0.9 0.225 -2.1375   -0.911 0.225 -2.1265 LAYER falco_chassis_side
+TRI ld_black -0.9 0.225 -2.1   -0.9 0.225 -2.1375   -0.9029 0.225 -2.1144 LAYER falco_chassis_side
+QUAD ld_black 2.55 0 -1.7625   2.55 0 -2.3625   2.625 0 -2.4375   2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black 2.625 0 -1.6875   2.25 0 -1.6875   2.325 0 -1.7625   2.55 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_black 2.25 0 -1.6875   2.25 0 -2.4375   2.325 0 -2.3625   2.325 0 -1.7625 LAYER falco_chassis_side
+QUAD ld_black 2.55 0 -2.3625   2.325 0 -2.3625   2.25 0 -2.4375   2.625 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black 2.325 0.075 -1.7625   2.325 0 -1.7625   2.325 0 -2.3625   2.325 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black 2.55 0.075 -1.7625   2.55 0 -1.7625   2.325 0 -1.7625   2.325 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black 2.55 0.075 -2.3625   2.55 0 -2.3625   2.55 0 -1.7625   2.55 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black 2.325 0.075 -2.3625   2.325 0 -2.3625   2.55 0 -2.3625   2.55 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black 2.5125 0.1125 -1.8   2.5125 0.1125 -2.325   2.55 0.075 -2.3625   2.55 0.075 -1.7625 LAYER falco_chassis_side
+QUAD ld_black 2.55 0.075 -1.7625   2.325 0.075 -1.7625   2.3625 0.1125 -1.8   2.5125 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black 2.325 0.075 -1.7625   2.325 0.075 -2.3625   2.3625 0.1125 -2.325   2.3625 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black 2.5125 0.1125 -2.325   2.3625 0.1125 -2.325   2.325 0.075 -2.3625   2.55 0.075 -2.3625 LAYER falco_chassis_side
+QUAD ld_black 2.5125 0.1125 -2.325   2.5125 0.1125 -1.8   2.475 0.1125 -1.9875   2.475 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black 2.4 0.1125 -1.9875   2.475 0.1125 -1.9875   2.5125 0.1125 -1.8   2.3625 0.1125 -1.8 LAYER falco_chassis_side
+QUAD ld_black 2.4 0.1125 -2.1375   2.4 0.1125 -1.9875   2.3625 0.1125 -1.8   2.3625 0.1125 -2.325 LAYER falco_chassis_side
+QUAD ld_black 2.3625 0.1125 -2.325   2.5125 0.1125 -2.325   2.475 0.1125 -2.1375   2.4 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.4029 0.1125 -2.0106   2.4 0.1125 -1.9875   2.4 0.1125 -2.025 LAYER falco_chassis_side
+TRI ld_black 2.411 0.1125 -1.9985   2.4 0.1125 -1.9875   2.4029 0.1125 -2.0106 LAYER falco_chassis_side
+TRI ld_black 2.4231 0.1125 -1.9904   2.4 0.1125 -1.9875   2.411 0.1125 -1.9985 LAYER falco_chassis_side
+TRI ld_black 2.4375 0.1125 -1.9875   2.4 0.1125 -1.9875   2.4231 0.1125 -1.9904 LAYER falco_chassis_side
+TRI ld_black 2.4519 0.1125 -1.9904   2.475 0.1125 -1.9875   2.4375 0.1125 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.464 0.1125 -1.9985   2.475 0.1125 -1.9875   2.4519 0.1125 -1.9904 LAYER falco_chassis_side
+TRI ld_black 2.4721 0.1125 -2.0106   2.475 0.1125 -1.9875   2.464 0.1125 -1.9985 LAYER falco_chassis_side
+TRI ld_black 2.475 0.1125 -2.025   2.475 0.1125 -1.9875   2.4721 0.1125 -2.0106 LAYER falco_chassis_side
+TRI ld_black 2.4029 0.1125 -2.1144   2.4 0.1125 -2.1   2.4 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.411 0.1125 -2.1265   2.4029 0.1125 -2.1144   2.4 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.4231 0.1125 -2.1346   2.411 0.1125 -2.1265   2.4 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.4375 0.1125 -2.1375   2.4231 0.1125 -2.1346   2.4 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.4519 0.1125 -2.1346   2.4375 0.1125 -2.1375   2.475 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.464 0.1125 -2.1265   2.4519 0.1125 -2.1346   2.475 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.4721 0.1125 -2.1144   2.464 0.1125 -2.1265   2.475 0.1125 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.475 0.1125 -2.1   2.4721 0.1125 -2.1144   2.475 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black 2.475 0.1125 -2.025   2.475 0.225 -2.025   2.475 0.225 -2.1   2.475 0.1125 -2.1 LAYER falco_chassis_side
+QUAD ld_black 2.4029 0.225 -2.0106   2.4029 0.1125 -2.0106   2.4 0.1125 -2.025   2.4 0.225 -2.025 LAYER falco_chassis_side
+QUAD ld_black 2.411 0.225 -1.9985   2.411 0.1125 -1.9985   2.4029 0.1125 -2.0106   2.4029 0.225 -2.0106 LAYER falco_chassis_side
+QUAD ld_black 2.4231 0.225 -1.9904   2.4231 0.1125 -1.9904   2.411 0.1125 -1.9985   2.411 0.225 -1.9985 LAYER falco_chassis_side
+QUAD ld_black 2.4375 0.225 -1.9875   2.4375 0.1125 -1.9875   2.4231 0.1125 -1.9904   2.4231 0.225 -1.9904 LAYER falco_chassis_side
+QUAD ld_black 2.4519 0.225 -1.9904   2.4519 0.1125 -1.9904   2.4375 0.1125 -1.9875   2.4375 0.225 -1.9875 LAYER falco_chassis_side
+QUAD ld_black 2.464 0.225 -1.9985   2.464 0.1125 -1.9985   2.4519 0.1125 -1.9904   2.4519 0.225 -1.9904 LAYER falco_chassis_side
+QUAD ld_black 2.4721 0.225 -2.0106   2.4721 0.1125 -2.0106   2.464 0.1125 -1.9985   2.464 0.225 -1.9985 LAYER falco_chassis_side
+QUAD ld_black 2.475 0.225 -2.025   2.475 0.1125 -2.025   2.4721 0.1125 -2.0106   2.4721 0.225 -2.0106 LAYER falco_chassis_side
+QUAD ld_black 2.4 0.1125 -2.025   2.4 0.1125 -2.1   2.4 0.225 -2.1   2.4 0.225 -2.025 LAYER falco_chassis_side
+QUAD ld_black 2.4029 0.225 -2.1144   2.4 0.225 -2.1   2.4 0.1125 -2.1   2.4029 0.1125 -2.1144 LAYER falco_chassis_side
+QUAD ld_black 2.411 0.225 -2.1265   2.4029 0.225 -2.1144   2.4029 0.1125 -2.1144   2.411 0.1125 -2.1265 LAYER falco_chassis_side
+QUAD ld_black 2.4231 0.225 -2.1346   2.411 0.225 -2.1265   2.411 0.1125 -2.1265   2.4231 0.1125 -2.1346 LAYER falco_chassis_side
+QUAD ld_black 2.4375 0.225 -2.1375   2.4231 0.225 -2.1346   2.4231 0.1125 -2.1346   2.4375 0.1125 -2.1375 LAYER falco_chassis_side
+QUAD ld_black 2.4519 0.225 -2.1346   2.4375 0.225 -2.1375   2.4375 0.1125 -2.1375   2.4519 0.1125 -2.1346 LAYER falco_chassis_side
+QUAD ld_black 2.464 0.225 -2.1265   2.4519 0.225 -2.1346   2.4519 0.1125 -2.1346   2.464 0.1125 -2.1265 LAYER falco_chassis_side
+QUAD ld_black 2.4721 0.225 -2.1144   2.464 0.225 -2.1265   2.464 0.1125 -2.1265   2.4721 0.1125 -2.1144 LAYER falco_chassis_side
+QUAD ld_black 2.475 0.225 -2.1   2.4721 0.225 -2.1144   2.4721 0.1125 -2.1144   2.475 0.1125 -2.1 LAYER falco_chassis_side
+QUAD ld_black 2.25 0.15 -1.6875   2.25 0.15 -2.4375   2.25 0 -2.4375   2.25 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black 2.625 0.15 -1.6875   2.25 0.15 -1.6875   2.25 0 -1.6875   2.625 0 -1.6875 LAYER falco_chassis_side
+QUAD ld_black 2.625 0.15 -2.4375   2.625 0.15 -1.6875   2.625 0 -1.6875   2.625 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black 2.25 0.15 -2.4375   2.625 0.15 -2.4375   2.625 0 -2.4375   2.25 0 -2.4375 LAYER falco_chassis_side
+QUAD ld_black 2.625 0.15 -1.6875   2.625 0.15 -2.4375   2.5313 0.225 -2.3438   2.5313 0.225 -1.7813 LAYER falco_chassis_side
+QUAD ld_black 2.5313 0.225 -1.7813   2.3438 0.225 -1.7813   2.25 0.15 -1.6875   2.625 0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_black 2.3438 0.225 -1.7813   2.3438 0.225 -2.3438   2.25 0.15 -2.4375   2.25 0.15 -1.6875 LAYER falco_chassis_side
+QUAD ld_black 2.625 0.15 -2.4375   2.25 0.15 -2.4375   2.3438 0.225 -2.3438   2.5313 0.225 -2.3438 LAYER falco_chassis_side
+QUAD ld_black 2.475 0.225 -2.1375   2.475 0.225 -1.9875   2.5313 0.225 -1.7813   2.5313 0.225 -2.3438 LAYER falco_chassis_side
+QUAD ld_black 2.3438 0.225 -1.7813   2.5313 0.225 -1.7813   2.475 0.225 -1.9875   2.4 0.225 -1.9875 LAYER falco_chassis_side
+QUAD ld_black 2.3438 0.225 -2.3438   2.3438 0.225 -1.7813   2.4 0.225 -1.9875   2.4 0.225 -2.1375 LAYER falco_chassis_side
+QUAD ld_black 2.4 0.225 -2.1375   2.475 0.225 -2.1375   2.5313 0.225 -2.3438   2.3438 0.225 -2.3438 LAYER falco_chassis_side
+TRI ld_black 2.4029 0.225 -2.0106   2.4 0.225 -2.025   2.4 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.411 0.225 -1.9985   2.4029 0.225 -2.0106   2.4 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.4231 0.225 -1.9904   2.411 0.225 -1.9985   2.4 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.4375 0.225 -1.9875   2.4231 0.225 -1.9904   2.4 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.4519 0.225 -1.9904   2.4375 0.225 -1.9875   2.475 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.464 0.225 -1.9985   2.4519 0.225 -1.9904   2.475 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.4721 0.225 -2.0106   2.464 0.225 -1.9985   2.475 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.475 0.225 -2.025   2.4721 0.225 -2.0106   2.475 0.225 -1.9875 LAYER falco_chassis_side
+TRI ld_black 2.4029 0.225 -2.1144   2.4 0.225 -2.1375   2.4 0.225 -2.1 LAYER falco_chassis_side
+TRI ld_black 2.411 0.225 -2.1265   2.4 0.225 -2.1375   2.4029 0.225 -2.1144 LAYER falco_chassis_side
+TRI ld_black 2.4231 0.225 -2.1346   2.4 0.225 -2.1375   2.411 0.225 -2.1265 LAYER falco_chassis_side
+TRI ld_black 2.4375 0.225 -2.1375   2.4 0.225 -2.1375   2.4231 0.225 -2.1346 LAYER falco_chassis_side
+TRI ld_black 2.4519 0.225 -2.1346   2.475 0.225 -2.1375   2.4375 0.225 -2.1375 LAYER falco_chassis_side
+TRI ld_black 2.464 0.225 -2.1265   2.475 0.225 -2.1375   2.4519 0.225 -2.1346 LAYER falco_chassis_side
+TRI ld_black 2.4721 0.225 -2.1144   2.475 0.225 -2.1375   2.464 0.225 -2.1265 LAYER falco_chassis_side
+TRI ld_black 2.475 0.225 -2.1   2.475 0.225 -2.1375   2.4721 0.225 -2.1144 LAYER falco_chassis_side
+

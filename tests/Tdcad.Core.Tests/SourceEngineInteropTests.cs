@@ -332,8 +332,8 @@ public class SourceEngineInteropTests
             ("bt_patton_tank", "Vehicles/"),
             ("bt_jedgar_hover_tank", "Vehicles/"),
 
-            ("bt_jagatai_fighter", "Aircraft/"),
-            ("bt_kirghiz_fighter", "Aircraft/"),
+            ("bt_jagatai_fighter", "Aerospace/Fighters/"),
+            ("bt_kirghiz_fighter", "Aerospace/Fighters/"),
 
             ("rda_marine_female", "Characters/"),
             ("rda_scientist", "Characters/"),
@@ -535,7 +535,7 @@ public class SourceEngineInteropTests
         string? root = FindWorkspaceRoot();
         if (root is null) return;
 
-        string piranhaDir = Path.Combine(root, "models", "Aircraft", "F-16 Piranha Superiority Fighter");
+        string piranhaDir = Path.Combine(root, "models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter");
         string pilotPath = Path.Combine(piranhaDir, "Piranha_Pilot.tdcad");
         string attackPath = Path.Combine(piranhaDir, "Piranha.tdcad");
         string landedPath = Path.Combine(piranhaDir, "Piranha_A.tdcad");

@@ -1,0 +1,23 @@
+﻿# Imported from LDraw: Bastion.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER bastion
+LAYER bastion_bridge
+LAYER bastion_engine_left
+LAYER bastion_engine_right
+LAYER bastion_hull_front
+LAYER bastion_hull_rear
+LAYER bastion_weaponhull_left
+LAYER bastion_weaponhull_right
+
+# --- Preserved External Sub-Model References (7) ---
+REF Bastion_WeaponHull_Left.tdcad POS 26 -4.8 -29 LAYER bastion_weaponhull_left
+REF Bastion_WeaponHull_Right.tdcad POS 3 -4.8 -19 LAYER bastion_weaponhull_right
+REF Bastion_Hull_Front.tdcad POS 0 0 0 LAYER bastion_hull_front
+REF Bastion_Hull_Rear.tdcad POS 4 2.4 -50 LAYER bastion_hull_rear
+REF Bastion_Engine_Right.tdcad POS -8 -2.4 -98 LAYER bastion_engine_right
+REF Bastion_Engine_Left.tdcad POS 12 4 -98 LAYER bastion_engine_left
+REF Bastion_Bridge.tdcad POS 4 2.4 -50 LAYER bastion_bridge
+

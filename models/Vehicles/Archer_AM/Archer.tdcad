@@ -1,0 +1,31 @@
+﻿# Imported from LDraw: Archer.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER archer
+LAYER archer_cannon_barrel
+LAYER archer_cannon_platform
+LAYER archer_chassis
+LAYER archer_chassis_side_back
+LAYER archer_chassis_side_front_left
+LAYER archer_chassis_side_front_right
+LAYER archer_tire
+
+# --- Preserved External Sub-Model References (15) ---
+REF Archer_Cannon_Barrel.tdcad POS -0.9375 2.4375 -7.1625 ROT -90 0 0 LAYER archer_cannon_barrel
+REF Archer_Tire.tdcad POS 1.875 -0.1875 -8.25 LAYER archer_tire
+REF Archer_Tire.tdcad POS -0.375 -0.1875 -7.875 ROT 180 0 -180 LAYER archer_tire
+REF Archer_Tire.tdcad POS 1.875 -0.1875 -6.75 LAYER archer_tire
+REF Archer_Tire.tdcad POS -0.375 -0.1875 -6.375 ROT 180 0 -180 LAYER archer_tire
+REF Archer_Tire.tdcad POS 1.875 -0.1875 -1.5 LAYER archer_tire
+REF Archer_Tire.tdcad POS -0.375 -0.1875 -1.125 ROT 180 0 -180 LAYER archer_tire
+REF Archer_Tire.tdcad POS 1.875 -0.1875 0 LAYER archer_tire
+REF Archer_Tire.tdcad POS -0.375 -0.1875 0.375 ROT 180 0 -180 LAYER archer_tire
+REF Archer_Chassis_Side_Back.tdcad POS -2.025 0.075 -7.6875 ROT 90 -90 0 LAYER archer_chassis_side_back
+REF Archer_Chassis_Side_Back.tdcad POS 3.525 0.075 -6.9375 ROT 90 90 0 LAYER archer_chassis_side_back
+REF Archer_Chassis_Side_Front_Right.tdcad POS -2.025 0.075 -0.9375 ROT 90 -90 0 LAYER archer_chassis_side_front_right
+REF Archer_Chassis_Side_Front_Left.tdcad POS 3.525 0.075 -0.1875 ROT 90 90 0 LAYER archer_chassis_side_front_left
+REF Archer_Chassis.tdcad POS 0 0 0 LAYER archer_chassis
+REF Archer_Cannon_Platform.tdcad POS 0.375 1.95 -7.6875 LAYER archer_cannon_platform
+

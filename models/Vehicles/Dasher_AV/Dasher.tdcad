@@ -1,0 +1,16 @@
+﻿# Imported from LDraw: Dasher.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER dasher
+LAYER dasher_cannon
+LAYER dasher_chassis
+LAYER dasher_engine
+
+# --- Preserved External Sub-Model References (4) ---
+REF Dasher_Chassis.tdcad POS 0 0 0 LAYER dasher_chassis
+REF Dasher_Engine.tdcad POS -2.4375 0.225 -4.9125 ROT 90 0 -180 LAYER dasher_engine
+REF Dasher_Engine.tdcad POS 1.3125 0.6 -4.9125 ROT 90 0 0 LAYER dasher_engine
+REF Dasher_Cannon.tdcad POS -0.75 1.8 -5.8125 LAYER dasher_cannon
+

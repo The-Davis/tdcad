@@ -1,0 +1,1283 @@
+﻿# Imported from LDraw: Dasher_Cannon.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_2 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER dasher_cannon
+
+# --- Sub-model / Layer: dasher_cannon (11 joined blocks, 1260 detail faces) ---
+BOX ld_black POS 0.1875 0.075 -0.75 SIZE 0.375 0.15 0.75 LAYER dasher_cannon
+BOX ld_color_2 POS 0.1875 0.075 0 SIZE 0.75 0.15 0.75 LAYER dasher_cannon
+BOX ld_black POS 0.1875 0.075 0.75 SIZE 0.375 0.15 0.75 LAYER dasher_cannon
+BOX ld_black POS -0.075 0.4125 -0.375 SIZE 0.15 0.375 1.5 LAYER dasher_cannon
+BOX ld_black POS 0.45 0.4125 -0.375 SIZE 0.15 0.375 1.5 LAYER dasher_cannon
+BOX ld_dark_gray POS 0.223 0.5489 -0.9375 SIZE 0.0415 0.0852 0.0375 LAYER dasher_cannon
+BOX ld_dark_gray POS 0.223 0.5489 -0.5625 SIZE 0.0415 0.0852 0.0375 LAYER dasher_cannon
+BOX ld_dark_gray POS 0.223 0.5489 -0.1875 SIZE 0.0415 0.0852 0.0375 LAYER dasher_cannon
+BOX ld_dark_gray POS 0.223 0.5489 0.1875 SIZE 0.0415 0.0852 0.0375 LAYER dasher_cannon
+BOX ld_dark_gray POS 0.223 0.5489 0.5625 SIZE 0.0415 0.0852 0.0375 LAYER dasher_cannon
+BOX ld_black POS 0.1875 0.675 -0.375 SIZE 0.375 0.15 1.5 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.225 -0.3319   0.075 -0.225 -0.375   0.075 -0.075 -0.375   0.0836 -0.075 -0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.225 -0.2955   0.0836 -0.225 -0.3319   0.0836 -0.075 -0.3319   0.108 -0.075 -0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.225 -0.2711   0.108 -0.225 -0.2955   0.108 -0.075 -0.2955   0.1444 -0.075 -0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.225 -0.2625   0.1444 -0.225 -0.2711   0.1444 -0.075 -0.2711   0.1875 -0.075 -0.2625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.225 -0.2711   0.1875 -0.225 -0.2625   0.1875 -0.075 -0.2625   0.2306 -0.075 -0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.225 -0.2955   0.2306 -0.225 -0.2711   0.2306 -0.075 -0.2711   0.267 -0.075 -0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.225 -0.3319   0.267 -0.225 -0.2955   0.267 -0.075 -0.2955   0.2914 -0.075 -0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 -0.225 -0.375   0.2914 -0.225 -0.3319   0.2914 -0.075 -0.3319   0.3 -0.075 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.225 -0.4181   0.0836 -0.1875 -0.4181   0.075 -0.1875 -0.375   0.075 -0.225 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.225 -0.4545   0.108 -0.1875 -0.4545   0.0836 -0.1875 -0.4181   0.0836 -0.225 -0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.225 -0.4789   0.1444 -0.1875 -0.4789   0.108 -0.1875 -0.4545   0.108 -0.225 -0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.225 -0.4875   0.1875 -0.1875 -0.4875   0.1444 -0.1875 -0.4789   0.1444 -0.225 -0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.225 -0.4789   0.2306 -0.1875 -0.4789   0.1875 -0.1875 -0.4875   0.1875 -0.225 -0.4875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.225 -0.4545   0.267 -0.1875 -0.4545   0.2306 -0.1875 -0.4789   0.2306 -0.225 -0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.225 -0.4181   0.2914 -0.1875 -0.4181   0.267 -0.1875 -0.4545   0.267 -0.225 -0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 -0.225 -0.375   0.3 -0.1875 -0.375   0.2914 -0.1875 -0.4181   0.2914 -0.225 -0.4181 LAYER dasher_cannon
+TRI ld_dark_gray 0.1444 -0.1789 -0.4789   0.1444 -0.1875 -0.4789   0.1875 -0.1875 -0.4875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.1789 -0.4789   0.108 -0.1545 -0.4545   0.108 -0.1875 -0.4545   0.1444 -0.1875 -0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.1545 -0.4545   0.0836 -0.1181 -0.4181   0.0836 -0.1875 -0.4181   0.108 -0.1875 -0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.1181 -0.4181   0.075 -0.075 -0.375   0.075 -0.1875 -0.375   0.0836 -0.1875 -0.4181 LAYER dasher_cannon
+TRI ld_dark_gray 0.2306 -0.1789 -0.4789   0.1875 -0.1875 -0.4875   0.2306 -0.1875 -0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.1789 -0.4789   0.2306 -0.1875 -0.4789   0.267 -0.1875 -0.4545   0.267 -0.1545 -0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.1545 -0.4545   0.267 -0.1875 -0.4545   0.2914 -0.1875 -0.4181   0.2914 -0.1181 -0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.1181 -0.4181   0.2914 -0.1875 -0.4181   0.3 -0.1875 -0.375   0.3 -0.075 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0489 -0.225 -0.3176   0.0489 -0.075 -0.3176   0.0375 -0.075 -0.375   0.0375 -0.225 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0814 -0.225 -0.2689   0.0814 -0.075 -0.2689   0.0489 -0.075 -0.3176   0.0489 -0.225 -0.3176 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1301 -0.225 -0.2364   0.1301 -0.075 -0.2364   0.0814 -0.075 -0.2689   0.0814 -0.225 -0.2689 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.225 -0.225   0.1875 -0.075 -0.225   0.1301 -0.075 -0.2364   0.1301 -0.225 -0.2364 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2449 -0.225 -0.2364   0.2449 -0.075 -0.2364   0.1875 -0.075 -0.225   0.1875 -0.225 -0.225 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2936 -0.225 -0.2689   0.2936 -0.075 -0.2689   0.2449 -0.075 -0.2364   0.2449 -0.225 -0.2364 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3261 -0.225 -0.3176   0.3261 -0.075 -0.3176   0.2936 -0.075 -0.2689   0.2936 -0.225 -0.2689 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3375 -0.225 -0.375   0.3375 -0.075 -0.375   0.3261 -0.075 -0.3176   0.3261 -0.225 -0.3176 LAYER dasher_cannon
+TRI ld_dark_gray 0.1301 -0.2136 -0.5136   0.1875 -0.225 -0.525   0.1301 -0.225 -0.5136 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1301 -0.2136 -0.5136   0.1301 -0.225 -0.5136   0.0814 -0.225 -0.4811   0.0814 -0.1811 -0.4811 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0814 -0.1811 -0.4811   0.0814 -0.225 -0.4811   0.0489 -0.225 -0.4324   0.0489 -0.1324 -0.4324 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0489 -0.1324 -0.4324   0.0489 -0.225 -0.4324   0.0375 -0.225 -0.375   0.0375 -0.075 -0.375 LAYER dasher_cannon
+TRI ld_dark_gray 0.2449 -0.2136 -0.5136   0.2449 -0.225 -0.5136   0.1875 -0.225 -0.525 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2449 -0.2136 -0.5136   0.2936 -0.1811 -0.4811   0.2936 -0.225 -0.4811   0.2449 -0.225 -0.5136 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2936 -0.1811 -0.4811   0.3261 -0.1324 -0.4324   0.3261 -0.225 -0.4324   0.2936 -0.225 -0.4811 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3261 -0.1324 -0.4324   0.3375 -0.075 -0.375   0.3375 -0.225 -0.375   0.3261 -0.225 -0.4324 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.075 -0.3319   0.075 -0.075 -0.375   0.3 -0.075 -0.375   0.2914 -0.075 -0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.075 -0.2955   0.0836 -0.075 -0.3319   0.2914 -0.075 -0.3319   0.267 -0.075 -0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.075 -0.2711   0.108 -0.075 -0.2955   0.267 -0.075 -0.2955   0.2306 -0.075 -0.2711 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 -0.075 -0.2625   0.1444 -0.075 -0.2711   0.2306 -0.075 -0.2711 LAYER dasher_cannon
+TRI ld_dark_gray 0.0489 -0.075 -0.3176   0.0375 -0.075 -0.225   0.0375 -0.075 -0.375 LAYER dasher_cannon
+TRI ld_dark_gray 0.0814 -0.075 -0.2689   0.0375 -0.075 -0.225   0.0489 -0.075 -0.3176 LAYER dasher_cannon
+TRI ld_dark_gray 0.1301 -0.075 -0.2364   0.0375 -0.075 -0.225   0.0814 -0.075 -0.2689 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 -0.075 -0.225   0.0375 -0.075 -0.225   0.1301 -0.075 -0.2364 LAYER dasher_cannon
+TRI ld_dark_gray 0.2449 -0.075 -0.2364   0.3375 -0.075 -0.225   0.1875 -0.075 -0.225 LAYER dasher_cannon
+TRI ld_dark_gray 0.2936 -0.075 -0.2689   0.3375 -0.075 -0.225   0.2449 -0.075 -0.2364 LAYER dasher_cannon
+TRI ld_dark_gray 0.3261 -0.075 -0.3176   0.3375 -0.075 -0.225   0.2936 -0.075 -0.2689 LAYER dasher_cannon
+TRI ld_dark_gray 0.3375 -0.075 -0.375   0.3375 -0.075 -0.225   0.3261 -0.075 -0.3176 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.1181 -0.4181   0.2914 -0.1181 -0.4181   0.3 -0.075 -0.375   0.075 -0.075 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.1545 -0.4545   0.267 -0.1545 -0.4545   0.2914 -0.1181 -0.4181   0.0836 -0.1181 -0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.1789 -0.4789   0.2306 -0.1789 -0.4789   0.267 -0.1545 -0.4545   0.108 -0.1545 -0.4545 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 -0.1875 -0.4875   0.2306 -0.1789 -0.4789   0.1444 -0.1789 -0.4789 LAYER dasher_cannon
+TRI ld_dark_gray 0.0489 -0.1324 -0.4324   0.0375 -0.075 -0.375   0.0375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.0814 -0.1811 -0.4811   0.0489 -0.1324 -0.4324   0.0375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.1301 -0.2136 -0.5136   0.0814 -0.1811 -0.4811   0.0375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 -0.225 -0.525   0.1301 -0.2136 -0.5136   0.0375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.2449 -0.2136 -0.5136   0.1875 -0.225 -0.525   0.3375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.2936 -0.1811 -0.4811   0.2449 -0.2136 -0.5136   0.3375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.3261 -0.1324 -0.4324   0.2936 -0.1811 -0.4811   0.3375 -0.225 -0.525 LAYER dasher_cannon
+TRI ld_dark_gray 0.3375 -0.075 -0.375   0.3261 -0.1324 -0.4324   0.3375 -0.225 -0.525 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.075 -0.075   0.4875 -0.45 -0.075   -0.1125 -0.45 -0.075   -0.1125 -0.075 -0.075 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.075 -0.075   -0.1125 -0.45 -0.075   -0.1125 -0.45 -0.375   -0.1125 -0.075 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.45 -0.075   0.4875 -0.075 -0.075   0.4875 -0.075 -0.375   0.4875 -0.45 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3375 -0.075 -0.225   0.3375 -0.075 -0.375   0.4875 -0.075 -0.375   0.4875 -0.075 -0.075 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0375 -0.075 -0.375   0.0375 -0.075 -0.225   -0.1125 -0.075 -0.075   -0.1125 -0.075 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.075 -0.075   0.0375 -0.075 -0.225   0.1875 -0.075 -0.225   0.4875 -0.075 -0.075 LAYER dasher_cannon
+TRI ld_dark_gray 0.3375 -0.075 -0.225   0.4875 -0.075 -0.075   0.1875 -0.075 -0.225 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.45 -0.675   0.4875 -0.45 -0.675   0.4875 -0.375 -0.675   -0.1125 -0.375 -0.675 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0375 -0.225 -0.525   0.0375 -0.075 -0.375   -0.1125 -0.075 -0.375   -0.1125 -0.375 -0.675 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.225 -0.525   0.0375 -0.225 -0.525   -0.1125 -0.375 -0.675   0.4875 -0.375 -0.675 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 -0.225 -0.525   0.4875 -0.375 -0.675   0.3375 -0.225 -0.525 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.375 -0.675   0.4875 -0.075 -0.375   0.3375 -0.075 -0.375   0.3375 -0.225 -0.525 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.075 -0.375   -0.1125 -0.45 -0.375   -0.1125 -0.45 -0.675   -0.1125 -0.375 -0.675 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.45 -0.675   0.4875 -0.45 -0.375   0.4875 -0.075 -0.375   0.4875 -0.375 -0.675 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 0 0   0.5625 0 0   0.5625 0 -0.375   -0.1875 0 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 0 0   0.5625 -0.45 0   0.5625 -0.45 -0.375   0.5625 0 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 0 -0.375   -0.1875 -0.45 -0.375   -0.1875 -0.45 0   -0.1875 0 0 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 -0.75   -0.1875 -0.45 -0.75   -0.1875 -0.375 -0.75   0.5625 -0.375 -0.75 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 -0.375   -0.1875 0 -0.375   -0.1875 -0.375 -0.75   -0.1875 -0.45 -0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.375 -0.75   0.5625 0 -0.375   0.5625 -0.45 -0.375   0.5625 -0.45 -0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 -0.75   0.4875 -0.45 -0.675   -0.1125 -0.45 -0.675   -0.1875 -0.45 -0.75 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 -0.75   -0.1125 -0.45 -0.675   -0.1125 -0.45 -0.375   -0.1875 -0.45 -0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 -0.375   -0.1125 -0.45 -0.375   -0.1125 -0.45 -0.075   -0.1875 -0.45 0 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 -0.375   0.4875 -0.45 -0.375   0.4875 -0.45 -0.675   0.5625 -0.45 -0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.45 -0.075   0.4875 -0.45 -0.375   0.5625 -0.45 -0.375   0.5625 -0.45 0 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.45 -0.075   0.4875 -0.45 -0.075   0.5625 -0.45 0   -0.1875 -0.45 0 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.375 -0.75   -0.1875 0 -0.375   0.5625 0 -0.375   0.5625 -0.375 -0.75 LAYER dasher_cannon
+TRI ld_dark_gray 0.2449 -0.1443 0.5136   0.1875 -0.15 0.525   0.2449 -0.15 0.5136 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2449 -0.1443 0.5136   0.2449 -0.15 0.5136   0.2936 -0.15 0.4811   0.2936 -0.128 0.4811 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2936 -0.128 0.4811   0.2936 -0.15 0.4811   0.3261 -0.15 0.4324   0.3261 -0.1037 0.4324 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3261 -0.1037 0.4324   0.3261 -0.15 0.4324   0.3375 -0.15 0.375   0.3375 -0.075 0.375 LAYER dasher_cannon
+TRI ld_dark_gray 0.1301 -0.1443 0.5136   0.1301 -0.15 0.5136   0.1875 -0.15 0.525 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1301 -0.1443 0.5136   0.0814 -0.128 0.4811   0.0814 -0.15 0.4811   0.1301 -0.15 0.5136 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0814 -0.128 0.4811   0.0489 -0.1037 0.4324   0.0489 -0.15 0.4324   0.0814 -0.15 0.4811 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0489 -0.1037 0.4324   0.0375 -0.075 0.375   0.0375 -0.15 0.375   0.0489 -0.15 0.4324 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3261 -0.15 0.3176   0.3261 -0.075 0.3176   0.3375 -0.075 0.375   0.3375 -0.15 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2936 -0.15 0.2689   0.2936 -0.075 0.2689   0.3261 -0.075 0.3176   0.3261 -0.15 0.3176 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2449 -0.15 0.2364   0.2449 -0.075 0.2364   0.2936 -0.075 0.2689   0.2936 -0.15 0.2689 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.15 0.225   0.1875 -0.075 0.225   0.2449 -0.075 0.2364   0.2449 -0.15 0.2364 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1301 -0.15 0.2364   0.1301 -0.075 0.2364   0.1875 -0.075 0.225   0.1875 -0.15 0.225 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0814 -0.15 0.2689   0.0814 -0.075 0.2689   0.1301 -0.075 0.2364   0.1301 -0.15 0.2364 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0489 -0.15 0.3176   0.0489 -0.075 0.3176   0.0814 -0.075 0.2689   0.0814 -0.15 0.2689 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0375 -0.15 0.375   0.0375 -0.075 0.375   0.0489 -0.075 0.3176   0.0489 -0.15 0.3176 LAYER dasher_cannon
+TRI ld_dark_gray 0.2306 -0.127 0.4789   0.2306 -0.1313 0.4789   0.1875 -0.1313 0.4875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.127 0.4789   0.267 -0.1148 0.4545   0.267 -0.1313 0.4545   0.2306 -0.1313 0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.1148 0.4545   0.2914 -0.0965 0.4181   0.2914 -0.1313 0.4181   0.267 -0.1313 0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.0965 0.4181   0.3 -0.075 0.375   0.3 -0.1313 0.375   0.2914 -0.1313 0.4181 LAYER dasher_cannon
+TRI ld_dark_gray 0.1444 -0.127 0.4789   0.1875 -0.1313 0.4875   0.1444 -0.1313 0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.127 0.4789   0.1444 -0.1313 0.4789   0.108 -0.1313 0.4545   0.108 -0.1148 0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.1148 0.4545   0.108 -0.1313 0.4545   0.0836 -0.1313 0.4181   0.0836 -0.0965 0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.0965 0.4181   0.0836 -0.1313 0.4181   0.075 -0.1313 0.375   0.075 -0.075 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.1313 0.3319   0.3 -0.1313 0.375   0.3 -0.075 0.375   0.2914 -0.075 0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.1313 0.2955   0.2914 -0.1313 0.3319   0.2914 -0.075 0.3319   0.267 -0.075 0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.1313 0.2711   0.267 -0.1313 0.2955   0.267 -0.075 0.2955   0.2306 -0.075 0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.1313 0.2625   0.2306 -0.1313 0.2711   0.2306 -0.075 0.2711   0.1875 -0.075 0.2625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.1313 0.2711   0.1875 -0.1313 0.2625   0.1875 -0.075 0.2625   0.1444 -0.075 0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.1313 0.2955   0.1444 -0.1313 0.2711   0.1444 -0.075 0.2711   0.108 -0.075 0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.1313 0.3319   0.108 -0.1313 0.2955   0.108 -0.075 0.2955   0.0836 -0.075 0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 -0.1313 0.375   0.0836 -0.1313 0.3319   0.0836 -0.075 0.3319   0.075 -0.075 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 -0.15 0.375   0.3 -0.1313 0.375   0.2914 -0.1313 0.3319   0.2914 -0.15 0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.15 0.3319   0.2914 -0.1313 0.3319   0.267 -0.1313 0.2955   0.267 -0.15 0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.15 0.2955   0.267 -0.1313 0.2955   0.2306 -0.1313 0.2711   0.2306 -0.15 0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.15 0.2711   0.2306 -0.1313 0.2711   0.1875 -0.1313 0.2625   0.1875 -0.15 0.2625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.15 0.2625   0.1875 -0.1313 0.2625   0.1444 -0.1313 0.2711   0.1444 -0.15 0.2711 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.15 0.2711   0.1444 -0.1313 0.2711   0.108 -0.1313 0.2955   0.108 -0.15 0.2955 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.15 0.2955   0.108 -0.1313 0.2955   0.0836 -0.1313 0.3319   0.0836 -0.15 0.3319 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.15 0.3319   0.0836 -0.1313 0.3319   0.075 -0.1313 0.375   0.075 -0.15 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 -0.15 0.375   0.075 -0.1313 0.375   0.0836 -0.1313 0.4181   0.0836 -0.15 0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 -0.15 0.4181   0.0836 -0.1313 0.4181   0.108 -0.1313 0.4545   0.108 -0.15 0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 -0.15 0.4545   0.108 -0.1313 0.4545   0.1444 -0.1313 0.4789   0.1444 -0.15 0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 -0.15 0.4789   0.1444 -0.1313 0.4789   0.1875 -0.1313 0.4875   0.1875 -0.15 0.4875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 -0.15 0.4875   0.1875 -0.1313 0.4875   0.2306 -0.1313 0.4789   0.2306 -0.15 0.4789 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 -0.15 0.4789   0.2306 -0.1313 0.4789   0.267 -0.1313 0.4545   0.267 -0.15 0.4545 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 -0.15 0.4545   0.267 -0.1313 0.4545   0.2914 -0.1313 0.4181   0.2914 -0.15 0.4181 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 -0.15 0.4181   0.2914 -0.1313 0.4181   0.3 -0.1313 0.375   0.3 -0.15 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.075 0.075   0.4875 -0.075 0.375   -0.1125 -0.075 0.375   -0.1125 -0.075 0.075 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.075 0.075   -0.1125 -0.075 0.075   -0.1125 -0.45 0.075   0.4875 -0.45 0.075 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.375 0.975   0.4875 -0.375 0.975   0.4875 -0.375 1.05   -0.1125 -0.375 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.075 0.375   0.4875 -0.375 0.975   -0.1125 -0.375 0.975   -0.1125 -0.075 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.45 1.05   -0.1125 -0.375 1.05   0.4875 -0.375 1.05   0.4875 -0.45 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 0 0   -0.1875 0 0   -0.1875 0 0.375   0.5625 0 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 1.125   0.5625 -0.45 1.125   0.5625 -0.375 1.125   -0.1875 -0.375 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 0   0.4875 -0.45 0.075   -0.1125 -0.45 0.075   -0.1875 -0.45 0 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 0   -0.1125 -0.45 0.075   -0.1125 -0.45 1.05   -0.1875 -0.45 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 1.125   -0.1125 -0.45 1.05   0.4875 -0.45 1.05   0.5625 -0.45 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 1.125   0.4875 -0.45 1.05   0.4875 -0.45 0.075   0.5625 -0.45 0 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.45 0   0.5625 0 0   0.5625 -0.375 1.125   0.5625 -0.45 1.125 LAYER dasher_cannon
+TRI ld_dark_gray 0.5625 0 0   0.5625 0 0.375   0.5625 -0.375 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.45 1.05   0.4875 -0.375 1.05   0.4875 -0.375 0.975   0.4875 -0.45 0.075 LAYER dasher_cannon
+QUAD ld_dark_gray 0.4875 -0.45 0.075   0.4875 -0.375 0.975   0.4875 -0.075 0.375   0.4875 -0.075 0.075 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.45 0.075   -0.1125 -0.375 0.975   -0.1125 -0.375 1.05   -0.1125 -0.45 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1125 -0.375 0.975   -0.1125 -0.45 0.075   -0.1125 -0.075 0.075   -0.1125 -0.075 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray -0.1875 -0.45 1.125   -0.1875 -0.375 1.125   -0.1875 0 0   -0.1875 -0.45 0 LAYER dasher_cannon
+TRI ld_dark_gray -0.1875 -0.375 1.125   -0.1875 0 0.375   -0.1875 0 0 LAYER dasher_cannon
+QUAD ld_dark_gray 0.5625 -0.375 1.125   0.5625 0 0.375   -0.1875 0 0.375   -0.1875 -0.375 1.125 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4313 0.8063   0 0.4298 0.8134 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4298 0.8134   0 0.4258 0.8195 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4258 0.8195   0 0.4197 0.8236 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4197 0.8236   0 0.4125 0.825 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4125 0.825   0 0.4053 0.8236 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.4053 0.8236   0 0.3992 0.8195 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.3992 0.8195   0 0.3952 0.8134 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.8063   0 0.3952 0.8134   0 0.3938 0.8063 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.4298 0.6866   0 0.4313 0.6938 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.4258 0.6805   0 0.4298 0.6866 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.4197 0.6764   0 0.4258 0.6805 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.4125 0.675   0 0.4197 0.6764 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.4053 0.6764   0 0.4125 0.675 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.3992 0.6805   0 0.4053 0.6764 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.3952 0.6866   0 0.3992 0.6805 LAYER dasher_cannon
+TRI ld_black 0 0.4125 0.6938   0 0.3938 0.6938   0 0.3952 0.6866 LAYER dasher_cannon
+QUAD ld_black 0 0.4298 0.8134   0 0.4313 0.8063   -0.075 0.4313 0.8063   -0.075 0.4298 0.8134 LAYER dasher_cannon
+QUAD ld_black 0 0.4258 0.8195   0 0.4298 0.8134   -0.075 0.4298 0.8134   -0.075 0.4258 0.8195 LAYER dasher_cannon
+QUAD ld_black 0 0.4197 0.8236   0 0.4258 0.8195   -0.075 0.4258 0.8195   -0.075 0.4197 0.8236 LAYER dasher_cannon
+QUAD ld_black 0 0.4125 0.825   0 0.4197 0.8236   -0.075 0.4197 0.8236   -0.075 0.4125 0.825 LAYER dasher_cannon
+QUAD ld_black 0 0.4053 0.8236   0 0.4125 0.825   -0.075 0.4125 0.825   -0.075 0.4053 0.8236 LAYER dasher_cannon
+QUAD ld_black 0 0.3992 0.8195   0 0.4053 0.8236   -0.075 0.4053 0.8236   -0.075 0.3992 0.8195 LAYER dasher_cannon
+QUAD ld_black 0 0.3952 0.8134   0 0.3992 0.8195   -0.075 0.3992 0.8195   -0.075 0.3952 0.8134 LAYER dasher_cannon
+QUAD ld_black 0 0.3938 0.8063   0 0.3952 0.8134   -0.075 0.3952 0.8134   -0.075 0.3938 0.8063 LAYER dasher_cannon
+QUAD ld_black 0 0.4298 0.6866   -0.075 0.4298 0.6866   -0.075 0.4313 0.6938   0 0.4313 0.6938 LAYER dasher_cannon
+QUAD ld_black 0 0.4258 0.6805   -0.075 0.4258 0.6805   -0.075 0.4298 0.6866   0 0.4298 0.6866 LAYER dasher_cannon
+QUAD ld_black 0 0.4197 0.6764   -0.075 0.4197 0.6764   -0.075 0.4258 0.6805   0 0.4258 0.6805 LAYER dasher_cannon
+QUAD ld_black 0 0.4125 0.675   -0.075 0.4125 0.675   -0.075 0.4197 0.6764   0 0.4197 0.6764 LAYER dasher_cannon
+QUAD ld_black 0 0.4053 0.6764   -0.075 0.4053 0.6764   -0.075 0.4125 0.675   0 0.4125 0.675 LAYER dasher_cannon
+QUAD ld_black 0 0.3992 0.6805   -0.075 0.3992 0.6805   -0.075 0.4053 0.6764   0 0.4053 0.6764 LAYER dasher_cannon
+QUAD ld_black 0 0.3952 0.6866   -0.075 0.3952 0.6866   -0.075 0.3992 0.6805   0 0.3992 0.6805 LAYER dasher_cannon
+QUAD ld_black 0 0.3938 0.6938   -0.075 0.3938 0.6938   -0.075 0.3952 0.6866   0 0.3952 0.6866 LAYER dasher_cannon
+QUAD ld_black 0 0.4313 0.8063   0 0.3938 0.8063   0 0.3938 0.6938   0 0.4313 0.6938 LAYER dasher_cannon
+QUAD ld_black 0 0.4313 0.6938   -0.075 0.4313 0.6938   -0.075 0.4313 0.8063   0 0.4313 0.8063 LAYER dasher_cannon
+QUAD ld_black 0 0.3938 0.8063   -0.075 0.3938 0.8063   -0.075 0.3938 0.6938   0 0.3938 0.6938 LAYER dasher_cannon
+QUAD ld_black 0 0.6 0.375   0 0.6 1.125   0 0.525 1.125   0 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black 0 0.225 1.125   0 0.225 0.375   0 0.3 0.375   0 0.3 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.3 1.125   0 0.3 1.05   0 0.525 1.05   0 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.525 0.375   0 0.525 0.45   0 0.3 0.45   0 0.3 0.375 LAYER dasher_cannon
+QUAD ld_black 0 0.6 1.125   -0.075 0.6 1.125   -0.075 0.225 1.125   0 0.225 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.225 0.375   -0.075 0.225 0.375   -0.075 0.6 0.375   0 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0 0.3 1.05   -0.075 0.3 1.05   -0.075 0.525 1.05   0 0.525 1.05 LAYER dasher_cannon
+QUAD ld_black 0 0.525 0.45   -0.075 0.525 0.45   -0.075 0.3 0.45   0 0.3 0.45 LAYER dasher_cannon
+QUAD ld_black -0.075 0.6 1.125   -0.15 0.6 1.125   -0.15 0.525 1.125   -0.075 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black -0.075 0.525 0.375   -0.15 0.525 0.375   -0.15 0.6 0.375   -0.075 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black -0.075 0.45 1.125   -0.15 0.45 1.125   -0.15 0.375 1.125   -0.075 0.375 1.125 LAYER dasher_cannon
+QUAD ld_black -0.075 0.375 0.375   -0.15 0.375 0.375   -0.15 0.45 0.375   -0.075 0.45 0.375 LAYER dasher_cannon
+QUAD ld_black -0.075 0.3 1.125   -0.15 0.3 1.125   -0.15 0.225 1.125   -0.075 0.225 1.125 LAYER dasher_cannon
+QUAD ld_black -0.075 0.225 0.375   -0.15 0.225 0.375   -0.15 0.3 0.375   -0.075 0.3 0.375 LAYER dasher_cannon
+QUAD ld_black -0.075 0.525 1.125   -0.075 0.525 1.05   -0.075 0.3 1.05   -0.075 0.3 1.125 LAYER dasher_cannon
+QUAD ld_black -0.075 0.3 0.375   -0.075 0.3 0.45   -0.075 0.525 0.45   -0.075 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black -0.075 0.45 0.45   -0.075 0.45 1.05   -0.075 0.375 1.05   -0.075 0.375 0.45 LAYER dasher_cannon
+QUAD ld_black 0 0.6 0.375   -0.15 0.6 0.375   -0.15 0.6 1.125   0 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.525 1.125   -0.15 0.525 1.125   -0.15 0.525 0.375   0 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black -0.075 0.45 0.375   -0.15 0.45 0.375   -0.15 0.45 1.125   -0.075 0.45 1.125 LAYER dasher_cannon
+QUAD ld_black -0.075 0.375 1.125   -0.15 0.375 1.125   -0.15 0.375 0.375   -0.075 0.375 0.375 LAYER dasher_cannon
+QUAD ld_black 0 0.3 0.375   -0.15 0.3 0.375   -0.15 0.3 1.125   0 0.3 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.225 1.125   -0.15 0.225 1.125   -0.15 0.225 0.375   0 0.225 0.375 LAYER dasher_cannon
+QUAD ld_black -0.15 0.6 1.125   -0.15 0.6 0.375   -0.15 0.525 0.375   -0.15 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black -0.15 0.45 1.125   -0.15 0.45 0.375   -0.15 0.375 0.375   -0.15 0.375 1.125 LAYER dasher_cannon
+QUAD ld_black -0.15 0.3 1.125   -0.15 0.3 0.375   -0.15 0.225 0.375   -0.15 0.225 1.125 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4313 0.6938   0.375 0.4298 0.6866 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4298 0.6866   0.375 0.4258 0.6805 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4258 0.6805   0.375 0.4197 0.6764 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4197 0.6764   0.375 0.4125 0.675 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4125 0.675   0.375 0.4053 0.6764 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.4053 0.6764   0.375 0.3992 0.6805 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.3992 0.6805   0.375 0.3952 0.6866 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.6938   0.375 0.3952 0.6866   0.375 0.3938 0.6938 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.4298 0.8134   0.375 0.4313 0.8063 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.4258 0.8195   0.375 0.4298 0.8134 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.4197 0.8236   0.375 0.4258 0.8195 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.4125 0.825   0.375 0.4197 0.8236 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.4053 0.8236   0.375 0.4125 0.825 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.3992 0.8195   0.375 0.4053 0.8236 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.3952 0.8134   0.375 0.3992 0.8195 LAYER dasher_cannon
+TRI ld_black 0.375 0.4125 0.8063   0.375 0.3938 0.8063   0.375 0.3952 0.8134 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4298 0.6866   0.375 0.4313 0.6938   0.45 0.4313 0.6938   0.45 0.4298 0.6866 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4258 0.6805   0.375 0.4298 0.6866   0.45 0.4298 0.6866   0.45 0.4258 0.6805 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4197 0.6764   0.375 0.4258 0.6805   0.45 0.4258 0.6805   0.45 0.4197 0.6764 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4125 0.675   0.375 0.4197 0.6764   0.45 0.4197 0.6764   0.45 0.4125 0.675 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4053 0.6764   0.375 0.4125 0.675   0.45 0.4125 0.675   0.45 0.4053 0.6764 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3992 0.6805   0.375 0.4053 0.6764   0.45 0.4053 0.6764   0.45 0.3992 0.6805 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3952 0.6866   0.375 0.3992 0.6805   0.45 0.3992 0.6805   0.45 0.3952 0.6866 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3938 0.6938   0.375 0.3952 0.6866   0.45 0.3952 0.6866   0.45 0.3938 0.6938 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4298 0.8134   0.45 0.4298 0.8134   0.45 0.4313 0.8063   0.375 0.4313 0.8063 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4258 0.8195   0.45 0.4258 0.8195   0.45 0.4298 0.8134   0.375 0.4298 0.8134 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4197 0.8236   0.45 0.4197 0.8236   0.45 0.4258 0.8195   0.375 0.4258 0.8195 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4125 0.825   0.45 0.4125 0.825   0.45 0.4197 0.8236   0.375 0.4197 0.8236 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4053 0.8236   0.45 0.4053 0.8236   0.45 0.4125 0.825   0.375 0.4125 0.825 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3992 0.8195   0.45 0.3992 0.8195   0.45 0.4053 0.8236   0.375 0.4053 0.8236 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3952 0.8134   0.45 0.3952 0.8134   0.45 0.3992 0.8195   0.375 0.3992 0.8195 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3938 0.8063   0.45 0.3938 0.8063   0.45 0.3952 0.8134   0.375 0.3952 0.8134 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4313 0.6938   0.375 0.3938 0.6938   0.375 0.3938 0.8063   0.375 0.4313 0.8063 LAYER dasher_cannon
+QUAD ld_black 0.375 0.4313 0.8063   0.45 0.4313 0.8063   0.45 0.4313 0.6938   0.375 0.4313 0.6938 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3938 0.6938   0.45 0.3938 0.6938   0.45 0.3938 0.8063   0.375 0.3938 0.8063 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 1.125   0.375 0.6 0.375   0.375 0.525 0.375   0.375 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black 0.375 0.225 0.375   0.375 0.225 1.125   0.375 0.3 1.125   0.375 0.3 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3 0.375   0.375 0.3 0.45   0.375 0.525 0.45   0.375 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.525 1.125   0.375 0.525 1.05   0.375 0.3 1.05   0.375 0.3 1.125 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 0.375   0.45 0.6 0.375   0.45 0.225 0.375   0.375 0.225 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.225 1.125   0.45 0.225 1.125   0.45 0.6 1.125   0.375 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3 0.45   0.45 0.3 0.45   0.45 0.525 0.45   0.375 0.525 0.45 LAYER dasher_cannon
+QUAD ld_black 0.375 0.525 1.05   0.45 0.525 1.05   0.45 0.3 1.05   0.375 0.3 1.05 LAYER dasher_cannon
+QUAD ld_black 0.45 0.6 0.375   0.525 0.6 0.375   0.525 0.525 0.375   0.45 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black 0.45 0.525 1.125   0.525 0.525 1.125   0.525 0.6 1.125   0.45 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0.45 0.45 0.375   0.525 0.45 0.375   0.525 0.375 0.375   0.45 0.375 0.375 LAYER dasher_cannon
+QUAD ld_black 0.45 0.375 1.125   0.525 0.375 1.125   0.525 0.45 1.125   0.45 0.45 1.125 LAYER dasher_cannon
+QUAD ld_black 0.45 0.3 0.375   0.525 0.3 0.375   0.525 0.225 0.375   0.45 0.225 0.375 LAYER dasher_cannon
+QUAD ld_black 0.45 0.225 1.125   0.525 0.225 1.125   0.525 0.3 1.125   0.45 0.3 1.125 LAYER dasher_cannon
+QUAD ld_black 0.45 0.525 0.375   0.45 0.525 0.45   0.45 0.3 0.45   0.45 0.3 0.375 LAYER dasher_cannon
+QUAD ld_black 0.45 0.3 1.125   0.45 0.3 1.05   0.45 0.525 1.05   0.45 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black 0.45 0.45 1.05   0.45 0.45 0.45   0.45 0.375 0.45   0.45 0.375 1.05 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 1.125   0.525 0.6 1.125   0.525 0.6 0.375   0.375 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.525 0.375   0.525 0.525 0.375   0.525 0.525 1.125   0.375 0.525 1.125 LAYER dasher_cannon
+QUAD ld_black 0.45 0.45 1.125   0.525 0.45 1.125   0.525 0.45 0.375   0.45 0.45 0.375 LAYER dasher_cannon
+QUAD ld_black 0.45 0.375 0.375   0.525 0.375 0.375   0.525 0.375 1.125   0.45 0.375 1.125 LAYER dasher_cannon
+QUAD ld_black 0.375 0.3 1.125   0.525 0.3 1.125   0.525 0.3 0.375   0.375 0.3 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.225 0.375   0.525 0.225 0.375   0.525 0.225 1.125   0.375 0.225 1.125 LAYER dasher_cannon
+QUAD ld_black 0.525 0.6 0.375   0.525 0.6 1.125   0.525 0.525 1.125   0.525 0.525 0.375 LAYER dasher_cannon
+QUAD ld_black 0.525 0.45 0.375   0.525 0.45 1.125   0.525 0.375 1.125   0.525 0.375 0.375 LAYER dasher_cannon
+QUAD ld_black 0.525 0.3 0.375   0.525 0.3 1.125   0.525 0.225 1.125   0.525 0.225 0.375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.15 0.75   0.3 0.15 0.825   0.075 0.15 0.825   0 0.15 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.15 0.75   0.075 0.15 0.825   0.075 0.15 1.05   0 0.15 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.15 1.125   0.075 0.15 1.05   0.3 0.15 1.05   0.375 0.15 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.15 1.125   0.3 0.15 1.05   0.3 0.15 0.825   0.375 0.15 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.225 1.05   0 0.225 1.125   0.375 0.225 1.125   0.375 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.225 0.975   0.3 0.225 1.05   0.075 0.225 1.05   0.075 0.225 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.3 0.75   0.075 0.3 0.825   0.3 0.3 0.825   0.3 0.3 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.525 0.75   0.3 0.525 0.975   0.075 0.525 0.975   0.075 0.525 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.6 0.75   0 0.6 1.05   0.375 0.6 1.05   0.375 0.6 0.75 LAYER dasher_cannon
+TRI ld_dark_gray 0.2568 0.4412 0.975   0.2625 0.4875 0.975   0.2625 0.4125 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2405 0.4655 0.975   0.2625 0.4875 0.975   0.2568 0.4412 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2162 0.4818 0.975   0.2625 0.4875 0.975   0.2405 0.4655 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 0.4875 0.975   0.2625 0.4875 0.975   0.2162 0.4818 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1588 0.4818 0.975   0.1125 0.4875 0.975   0.1875 0.4875 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1345 0.4655 0.975   0.1125 0.4875 0.975   0.1588 0.4818 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1182 0.4412 0.975   0.1125 0.4875 0.975   0.1345 0.4655 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1125 0.4125 0.975   0.1125 0.4875 0.975   0.1182 0.4412 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1182 0.3838 0.975   0.1125 0.3375 0.975   0.1125 0.4125 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1345 0.3595 0.975   0.1125 0.3375 0.975   0.1182 0.3838 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1588 0.3432 0.975   0.1125 0.3375 0.975   0.1345 0.3595 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 0.3375 0.975   0.1125 0.3375 0.975   0.1588 0.3432 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2162 0.3432 0.975   0.2625 0.3375 0.975   0.1875 0.3375 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2405 0.3595 0.975   0.2625 0.3375 0.975   0.2162 0.3432 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2568 0.3838 0.975   0.2625 0.3375 0.975   0.2405 0.3595 0.975 LAYER dasher_cannon
+TRI ld_dark_gray 0.2625 0.4125 0.975   0.2625 0.3375 0.975   0.2568 0.3838 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2625 0.4125 1.05   0.2625 0.4125 0.975   0.2568 0.3838 0.975   0.2568 0.3838 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2568 0.3838 1.05   0.2568 0.3838 0.975   0.2405 0.3595 0.975   0.2405 0.3595 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2405 0.3595 1.05   0.2405 0.3595 0.975   0.2162 0.3432 0.975   0.2162 0.3432 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2162 0.3432 1.05   0.2162 0.3432 0.975   0.1875 0.3375 0.975   0.1875 0.3375 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.3375 1.05   0.1875 0.3375 0.975   0.1588 0.3432 0.975   0.1588 0.3432 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1588 0.3432 1.05   0.1588 0.3432 0.975   0.1345 0.3595 0.975   0.1345 0.3595 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1345 0.3595 1.05   0.1345 0.3595 0.975   0.1182 0.3838 0.975   0.1182 0.3838 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1182 0.3838 1.05   0.1182 0.3838 0.975   0.1125 0.4125 0.975   0.1125 0.4125 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1125 0.4125 1.05   0.1125 0.4125 0.975   0.1182 0.4412 0.975   0.1182 0.4412 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1182 0.4412 1.05   0.1182 0.4412 0.975   0.1345 0.4655 0.975   0.1345 0.4655 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1345 0.4655 1.05   0.1345 0.4655 0.975   0.1588 0.4818 0.975   0.1588 0.4818 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1588 0.4818 1.05   0.1588 0.4818 0.975   0.1875 0.4875 0.975   0.1875 0.4875 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.4875 1.05   0.1875 0.4875 0.975   0.2162 0.4818 0.975   0.2162 0.4818 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2162 0.4818 1.05   0.2162 0.4818 0.975   0.2405 0.4655 0.975   0.2405 0.4655 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2405 0.4655 1.05   0.2405 0.4655 0.975   0.2568 0.4412 0.975   0.2568 0.4412 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2568 0.4412 1.05   0.2568 0.4412 0.975   0.2625 0.4125 0.975   0.2625 0.4125 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.2914 0.3694 1.05   0.3 0.3 1.05   0.3 0.4125 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.267 0.333 1.05   0.3 0.3 1.05   0.2914 0.3694 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.2306 0.3086 1.05   0.3 0.3 1.05   0.267 0.333 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 0.3 1.05   0.3 0.3 1.05   0.2306 0.3086 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.1444 0.3086 1.05   0.075 0.3 1.05   0.1875 0.3 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.108 0.333 1.05   0.075 0.3 1.05   0.1444 0.3086 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.0836 0.3694 1.05   0.075 0.3 1.05   0.108 0.333 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.075 0.4125 1.05   0.075 0.3 1.05   0.0836 0.3694 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.0836 0.4556 1.05   0.075 0.525 1.05   0.075 0.4125 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.108 0.492 1.05   0.075 0.525 1.05   0.0836 0.4556 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.1444 0.5164 1.05   0.075 0.525 1.05   0.108 0.492 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.1875 0.525 1.05   0.075 0.525 1.05   0.1444 0.5164 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.2306 0.5164 1.05   0.3 0.525 1.05   0.1875 0.525 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.267 0.492 1.05   0.3 0.525 1.05   0.2306 0.5164 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.2914 0.4556 1.05   0.3 0.525 1.05   0.267 0.492 1.05 LAYER dasher_cannon
+TRI ld_dark_gray 0.3 0.4125 1.05   0.3 0.525 1.05   0.2914 0.4556 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.3 0.75   0.3 0.3 0.75   0.375 0.15 0.75   0 0.15 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.525 0.75   0.075 0.3 0.75   0 0.15 0.75   0 0.6 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.525 0.75   0.075 0.525 0.75   0 0.6 0.75   0.375 0.6 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.3 0.75   0.3 0.525 0.75   0.375 0.6 0.75   0.375 0.15 0.75 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.15 0.825   0.3 0.3 0.825   0.075 0.3 0.825   0.075 0.15 0.825 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1125 0.3375 0.975   0.2625 0.3375 0.975   0.3 0.225 0.975   0.075 0.225 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1125 0.4875 0.975   0.1125 0.3375 0.975   0.075 0.225 0.975   0.075 0.525 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2625 0.4875 0.975   0.1125 0.4875 0.975   0.075 0.525 0.975   0.3 0.525 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2625 0.3375 0.975   0.2625 0.4875 0.975   0.3 0.525 0.975   0.3 0.225 0.975 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.225 1.05   0.3 0.3 1.05   0.075 0.3 1.05   0 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.225 1.05   0.075 0.3 1.05   0.075 0.525 1.05   0 0.6 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.6 1.05   0.075 0.525 1.05   0.3 0.525 1.05   0.375 0.6 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.6 1.05   0.3 0.525 1.05   0.3 0.3 1.05   0.375 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.225 1.05   0.3 0.225 1.05   0.3 0.15 1.05   0.075 0.15 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.15 1.125   0.375 0.225 1.125   0 0.225 1.125   0 0.15 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.15 0.75   0.375 0.225 1.05   0.375 0.225 1.125   0.375 0.15 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.15 0.75   0.375 0.6 0.75   0.375 0.6 1.05   0.375 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.225 1.05   0.3 0.225 0.975   0.3 0.15 0.825   0.3 0.15 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.15 0.825   0.3 0.225 0.975   0.3 0.525 0.975   0.3 0.3 0.825 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.525 0.975   0.3 0.525 0.75   0.3 0.3 0.75   0.3 0.3 0.825 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.15 0.825   0.075 0.225 0.975   0.075 0.225 1.05   0.075 0.15 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.525 0.975   0.075 0.225 0.975   0.075 0.15 0.825   0.075 0.3 0.825 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.3 0.75   0.075 0.525 0.75   0.075 0.525 0.975   0.075 0.3 0.825 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.225 1.125   0 0.225 1.05   0 0.15 0.75   0 0.15 1.125 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.6 1.05   0 0.6 0.75   0 0.15 0.75   0 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.3 1.3875   0.1875 0.3 1.0875   0.1444 0.3086 1.0875   0.1444 0.3086 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.3086 1.3875   0.1444 0.3086 1.0875   0.108 0.333 1.0875   0.108 0.333 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.333 1.3875   0.108 0.333 1.0875   0.0836 0.3694 1.0875   0.0836 0.3694 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.3694 1.3875   0.0836 0.3694 1.0875   0.075 0.4125 1.0875   0.075 0.4125 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.4125 1.3875   0.075 0.4125 1.0875   0.0836 0.4556 1.0875   0.0836 0.4556 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.4556 1.3875   0.0836 0.4556 1.0875   0.108 0.492 1.0875   0.108 0.492 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.492 1.3875   0.108 0.492 1.0875   0.1444 0.5164 1.0875   0.1444 0.5164 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.5164 1.3875   0.1444 0.5164 1.0875   0.1875 0.525 1.0875   0.1875 0.525 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.525 1.3875   0.1875 0.525 1.0875   0.2306 0.5164 1.0875   0.2306 0.5164 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.5164 1.3875   0.2306 0.5164 1.0875   0.267 0.492 1.0875   0.267 0.492 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.492 1.3875   0.267 0.492 1.0875   0.2914 0.4556 1.0875   0.2914 0.4556 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.4556 1.3875   0.2914 0.4556 1.0875   0.3 0.4125 1.0875   0.3 0.4125 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.4125 1.3875   0.3 0.4125 1.0875   0.2914 0.3694 1.0875   0.2914 0.3694 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.3694 1.3875   0.2914 0.3694 1.0875   0.267 0.333 1.0875   0.267 0.333 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.333 1.3875   0.267 0.333 1.0875   0.2306 0.3086 1.0875   0.2306 0.3086 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.3086 1.3875   0.2306 0.3086 1.0875   0.1875 0.3 1.0875   0.1875 0.3 1.3875 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.3 1.4625   0.1444 0.3086 1.4625   0.1444 0.3086 1.7625   0.1875 0.3 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.3086 1.4625   0.108 0.333 1.4625   0.108 0.333 1.7625   0.1444 0.3086 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.333 1.4625   0.0836 0.3694 1.4625   0.0836 0.3694 1.7625   0.108 0.333 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.3694 1.4625   0.075 0.4125 1.4625   0.075 0.4125 1.7625   0.0836 0.3694 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.4125 1.4625   0.0836 0.4556 1.4625   0.0836 0.4556 1.7625   0.075 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.4556 1.4625   0.108 0.492 1.4625   0.108 0.492 1.7625   0.0836 0.4556 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.492 1.4625   0.1444 0.5164 1.4625   0.1444 0.5164 1.7625   0.108 0.492 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.5164 1.4625   0.1875 0.525 1.4625   0.1875 0.525 1.7625   0.1444 0.5164 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.525 1.4625   0.2306 0.5164 1.4625   0.2306 0.5164 1.7625   0.1875 0.525 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.5164 1.4625   0.267 0.492 1.4625   0.267 0.492 1.7625   0.2306 0.5164 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.492 1.4625   0.2914 0.4556 1.4625   0.2914 0.4556 1.7625   0.267 0.492 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.4556 1.4625   0.3 0.4125 1.4625   0.3 0.4125 1.7625   0.2914 0.4556 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.4125 1.4625   0.2914 0.3694 1.4625   0.2914 0.3694 1.7625   0.3 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.3694 1.4625   0.267 0.333 1.4625   0.267 0.333 1.7625   0.2914 0.3694 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.333 1.4625   0.2306 0.3086 1.4625   0.2306 0.3086 1.7625   0.267 0.333 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.3086 1.4625   0.1875 0.3 1.4625   0.1875 0.3 1.7625   0.2306 0.3086 1.7625 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 1.8   0.1157 0.2393 1.8   0.1157 0.2393 1.1297   0.1875 0.225 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 1.8   0.0549 0.2799 1.8   0.0549 0.2799 1.1297   0.1157 0.2393 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 1.8   0.0143 0.3407 1.8   0.0143 0.3407 1.1297   0.0549 0.2799 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 1.8   0 0.4125 1.8   0 0.4125 1.1297   0.0143 0.3407 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 1.8   0.0143 0.4843 1.8   0.0143 0.4843 1.1297   0 0.4125 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 1.8   0.0549 0.5451 1.8   0.0549 0.5451 1.1297   0.0143 0.4843 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 1.8   0.1157 0.5857 1.8   0.1157 0.5857 1.1297   0.0549 0.5451 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 1.8   0.1875 0.6 1.8   0.1875 0.6 1.1297   0.1157 0.5857 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 1.8   0.2593 0.5857 1.8   0.2593 0.5857 1.1297   0.1875 0.6 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 1.8   0.3201 0.5451 1.8   0.3201 0.5451 1.1297   0.2593 0.5857 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 1.8   0.3607 0.4843 1.8   0.3607 0.4843 1.1297   0.3201 0.5451 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 1.8   0.375 0.4125 1.8   0.375 0.4125 1.1297   0.3607 0.4843 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 1.8   0.3607 0.3407 1.8   0.3607 0.3407 1.1297   0.375 0.4125 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 1.8   0.3201 0.2799 1.8   0.3201 0.2799 1.1297   0.3607 0.3407 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 1.8   0.2593 0.2393 1.8   0.2593 0.2393 1.1297   0.3201 0.2799 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 1.8   0.1875 0.225 1.8   0.1875 0.225 1.1297   0.2593 0.2393 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 1.1203   0.1157 0.2393 1.1203   0.1157 0.2393 1.05   0.1875 0.225 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 1.1203   0.0549 0.2799 1.1203   0.0549 0.2799 1.05   0.1157 0.2393 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 1.1203   0.0143 0.3407 1.1203   0.0143 0.3407 1.05   0.0549 0.2799 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 1.1203   0 0.4125 1.1203   0 0.4125 1.05   0.0143 0.3407 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 1.1203   0.0143 0.4843 1.1203   0.0143 0.4843 1.05   0 0.4125 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 1.1203   0.0549 0.5451 1.1203   0.0549 0.5451 1.05   0.0143 0.4843 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 1.1203   0.1157 0.5857 1.1203   0.1157 0.5857 1.05   0.0549 0.5451 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 1.1203   0.1875 0.6 1.1203   0.1875 0.6 1.05   0.1157 0.5857 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 1.1203   0.2593 0.5857 1.1203   0.2593 0.5857 1.05   0.1875 0.6 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 1.1203   0.3201 0.5451 1.1203   0.3201 0.5451 1.05   0.2593 0.5857 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 1.1203   0.3607 0.4843 1.1203   0.3607 0.4843 1.05   0.3201 0.5451 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 1.1203   0.375 0.4125 1.1203   0.375 0.4125 1.05   0.3607 0.4843 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 1.1203   0.3607 0.3407 1.1203   0.3607 0.3407 1.05   0.375 0.4125 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 1.1203   0.3201 0.2799 1.1203   0.3201 0.2799 1.05   0.3607 0.3407 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 1.1203   0.2593 0.2393 1.1203   0.2593 0.2393 1.05   0.3201 0.2799 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 1.1203   0.1875 0.225 1.1203   0.1875 0.225 1.05   0.2593 0.2393 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.2344 1.125   0.1193 0.2479 1.125   0.1157 0.2393 1.1203   0.1875 0.225 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.2479 1.125   0.0615 0.2865 1.125   0.0549 0.2799 1.1203   0.1157 0.2393 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.2865 1.125   0.0229 0.3443 1.125   0.0143 0.3407 1.1203   0.0549 0.2799 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.3443 1.125   0.0094 0.4125 1.125   0 0.4125 1.1203   0.0143 0.3407 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0094 0.4125 1.125   0.0229 0.4807 1.125   0.0143 0.4843 1.1203   0 0.4125 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.4807 1.125   0.0615 0.5385 1.125   0.0549 0.5451 1.1203   0.0143 0.4843 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.5385 1.125   0.1193 0.5771 1.125   0.1157 0.5857 1.1203   0.0549 0.5451 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.5771 1.125   0.1875 0.5906 1.125   0.1875 0.6 1.1203   0.1157 0.5857 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.5906 1.125   0.2557 0.5771 1.125   0.2593 0.5857 1.1203   0.1875 0.6 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.5771 1.125   0.3135 0.5385 1.125   0.3201 0.5451 1.1203   0.2593 0.5857 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.5385 1.125   0.3521 0.4807 1.125   0.3607 0.4843 1.1203   0.3201 0.5451 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.4807 1.125   0.3656 0.4125 1.125   0.375 0.4125 1.1203   0.3607 0.4843 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3656 0.4125 1.125   0.3521 0.3443 1.125   0.3607 0.3407 1.1203   0.375 0.4125 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.3443 1.125   0.3135 0.2865 1.125   0.3201 0.2799 1.1203   0.3607 0.3407 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.2865 1.125   0.2557 0.2479 1.125   0.2593 0.2393 1.1203   0.3201 0.2799 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.2479 1.125   0.1875 0.2344 1.125   0.1875 0.225 1.1203   0.2593 0.2393 1.1203 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.2344 1.125   0.2557 0.2479 1.125   0.2593 0.2393 1.1297   0.1875 0.225 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.2479 1.125   0.3135 0.2865 1.125   0.3201 0.2799 1.1297   0.2593 0.2393 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.2865 1.125   0.3521 0.3443 1.125   0.3607 0.3407 1.1297   0.3201 0.2799 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.3443 1.125   0.3656 0.4125 1.125   0.375 0.4125 1.1297   0.3607 0.3407 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3656 0.4125 1.125   0.3521 0.4807 1.125   0.3607 0.4843 1.1297   0.375 0.4125 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.4807 1.125   0.3135 0.5385 1.125   0.3201 0.5451 1.1297   0.3607 0.4843 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.5385 1.125   0.2557 0.5771 1.125   0.2593 0.5857 1.1297   0.3201 0.5451 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.5771 1.125   0.1875 0.5906 1.125   0.1875 0.6 1.1297   0.2593 0.5857 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.5906 1.125   0.1193 0.5771 1.125   0.1157 0.5857 1.1297   0.1875 0.6 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.5771 1.125   0.0615 0.5385 1.125   0.0549 0.5451 1.1297   0.1157 0.5857 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.5385 1.125   0.0229 0.4807 1.125   0.0143 0.4843 1.1297   0.0549 0.5451 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.4807 1.125   0.0094 0.4125 1.125   0 0.4125 1.1297   0.0143 0.4843 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0094 0.4125 1.125   0.0229 0.3443 1.125   0.0143 0.3407 1.1297   0 0.4125 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.3443 1.125   0.0615 0.2865 1.125   0.0549 0.2799 1.1297   0.0143 0.3407 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.2865 1.125   0.1193 0.2479 1.125   0.1157 0.2393 1.1297   0.0549 0.2799 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.2479 1.125   0.1875 0.2344 1.125   0.1875 0.225 1.1297   0.1157 0.2393 1.1297 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 1.05   0.375 0.4125 1.05   0.3375 0.4125 1.05   0.3261 0.4699 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 1.05   0.3607 0.4843 1.05   0.3261 0.4699 1.05   0.2936 0.5186 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 1.05   0.3201 0.5451 1.05   0.2936 0.5186 1.05   0.2449 0.5511 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 1.05   0.2593 0.5857 1.05   0.2449 0.5511 1.05   0.1875 0.5625 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 1.05   0.1875 0.6 1.05   0.1875 0.5625 1.05   0.1301 0.5511 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 1.05   0.1157 0.5857 1.05   0.1301 0.5511 1.05   0.0814 0.5186 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 1.05   0.0549 0.5451 1.05   0.0814 0.5186 1.05   0.0489 0.4699 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 1.05   0.0143 0.4843 1.05   0.0489 0.4699 1.05   0.0375 0.4125 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 1.05   0 0.4125 1.05   0.0375 0.4125 1.05   0.0489 0.3551 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 1.05   0.0143 0.3407 1.05   0.0489 0.3551 1.05   0.0814 0.3064 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 1.05   0.0549 0.2799 1.05   0.0814 0.3064 1.05   0.1301 0.2739 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 1.05   0.1157 0.2393 1.05   0.1301 0.2739 1.05   0.1875 0.2625 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 1.05   0.1875 0.225 1.05   0.1875 0.2625 1.05   0.2449 0.2739 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 1.05   0.2593 0.2393 1.05   0.2449 0.2739 1.05   0.2936 0.3064 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 1.05   0.3201 0.2799 1.05   0.2936 0.3064 1.05   0.3261 0.3551 1.05 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 1.05   0.3607 0.3407 1.05   0.3261 0.3551 1.05   0.3375 0.4125 1.05 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.4313 2.0156   0.2914 0.4556 2.0156   0.2914 0.4556 2.1375   0.2963 0.4313 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 2.0156   0.0787 0.4313 2.0156   0.0787 0.4313 2.1375   0.0836 0.4556 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.3938 2.0156   0.0836 0.3695 2.0156   0.0836 0.3695 2.1375   0.0787 0.3938 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3695 2.0156   0.2963 0.3938 2.0156   0.2963 0.3938 2.1375   0.2914 0.3695 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.4313 2.1375   0.2914 0.4556 2.1375   0.3001 0.4592 2.1375   0.3056 0.4313 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 2.1375   0.0787 0.4313 2.1375   0.0694 0.4313 2.1375   0.0749 0.4592 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.3938 2.1375   0.0836 0.3695 2.1375   0.0749 0.3659 2.1375   0.0694 0.3938 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3695 2.1375   0.2963 0.3938 2.1375   0.3056 0.3938 2.1375   0.3001 0.3659 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.4313 2.1375   0.3001 0.4592 2.1375   0.3001 0.4592 2.175   0.3056 0.4313 2.175 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.4592 2.1375   0.0694 0.4313 2.1375   0.0694 0.4313 2.175   0.0749 0.4592 2.175 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.3938 2.1375   0.0749 0.3659 2.1375   0.0749 0.3659 2.175   0.0694 0.3938 2.175 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.3659 2.1375   0.3056 0.3938 2.1375   0.3056 0.3938 2.175   0.3001 0.3659 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.4313 2.0344   0.2963 0.4313 2.1375   0.2588 0.4313 2.1375   0.2588 0.4313 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.4313 2.1375   0.3056 0.4313 2.1375   0.3056 0.4313 2.175   0.2588 0.4313 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.4313 2.175   0.0694 0.4313 2.175   0.0694 0.4313 2.1375   0.1162 0.4313 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.4313 2.1375   0.0787 0.4313 2.1375   0.0787 0.4313 2.0344   0.1162 0.4313 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.3938 2.0344   0.0787 0.3938 2.1375   0.1162 0.3938 2.1375   0.1162 0.3938 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.3938 2.1375   0.0694 0.3938 2.175   0.1162 0.3938 2.175   0.1162 0.3938 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.3938 2.175   0.3056 0.3938 2.1375   0.2588 0.3938 2.1375   0.2588 0.3938 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.3938 2.1375   0.2963 0.3938 2.1375   0.2963 0.3938 2.0344   0.2588 0.3938 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.4313 2.175   0.2568 0.4412 2.175   0.2568 0.4412 2.0156   0.2588 0.4313 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.4412 2.175   0.1162 0.4313 2.175   0.1162 0.4313 2.0156   0.1182 0.4412 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.3938 2.175   0.1182 0.3838 2.175   0.1182 0.3838 2.0156   0.1162 0.3938 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.3838 2.175   0.2588 0.3938 2.175   0.2588 0.3938 2.0156   0.2568 0.3838 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.3 0.4125 1.8375   0.2914 0.4556 1.8375   0.2914 0.4556 2.0156   0.3 0.4125 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 1.8375   0.267 0.492 1.8375   0.267 0.492 2.0156   0.2914 0.4556 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.267 0.492 1.8375   0.2306 0.5164 1.8375   0.2306 0.5164 2.0156   0.267 0.492 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 1.8375   0.1875 0.525 1.8375   0.1875 0.525 2.0156   0.2306 0.5164 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 1.8375   0.1444 0.5164 1.8375   0.1444 0.5164 2.0156   0.1875 0.525 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 1.8375   0.108 0.492 1.8375   0.108 0.492 2.0156   0.1444 0.5164 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.108 0.492 1.8375   0.0836 0.4556 1.8375   0.0836 0.4556 2.0156   0.108 0.492 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 1.8375   0.075 0.4125 1.8375   0.075 0.4125 2.0156   0.0836 0.4556 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.075 0.4125 1.8375   0.0836 0.3694 1.8375   0.0836 0.3694 2.0156   0.075 0.4125 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3694 1.8375   0.108 0.333 1.8375   0.108 0.333 2.0156   0.0836 0.3694 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.108 0.333 1.8375   0.1444 0.3086 1.8375   0.1444 0.3086 2.0156   0.108 0.333 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 1.8375   0.1875 0.3 1.8375   0.1875 0.3 2.0156   0.1444 0.3086 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 1.8375   0.2306 0.3086 1.8375   0.2306 0.3086 2.0156   0.1875 0.3 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 1.8375   0.267 0.333 1.8375   0.267 0.333 2.0156   0.2306 0.3086 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.267 0.333 1.8375   0.2914 0.3694 1.8375   0.2914 0.3694 2.0156   0.267 0.333 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3694 1.8375   0.3 0.4125 1.8375   0.3 0.4125 2.0156   0.2914 0.3694 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.3329 2.0156   0.1079 0.3329 2.1375   0.0836 0.3694 2.1375   0.0836 0.3694 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 2.0156   0.1444 0.3086 2.1375   0.1079 0.3329 2.1375   0.1079 0.3329 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 2.0156   0.1875 0.3 2.1375   0.1444 0.3086 2.1375   0.1444 0.3086 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 2.0156   0.2306 0.3086 2.1375   0.1875 0.3 2.1375   0.1875 0.3 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.3329 2.0156   0.2671 0.3329 2.1375   0.2306 0.3086 2.1375   0.2306 0.3086 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3694 2.0156   0.2914 0.3694 2.1375   0.2671 0.3329 2.1375   0.2671 0.3329 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.4921 2.0156   0.2671 0.4921 2.1375   0.2914 0.4556 2.1375   0.2914 0.4556 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 2.0156   0.2306 0.5164 2.1375   0.2671 0.4921 2.1375   0.2671 0.4921 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 2.0156   0.1875 0.525 2.1375   0.2306 0.5164 2.1375   0.2306 0.5164 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 2.0156   0.1444 0.5164 2.1375   0.1875 0.525 2.1375   0.1875 0.525 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.4921 2.0156   0.1079 0.4921 2.1375   0.1444 0.5164 2.1375   0.1444 0.5164 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 2.0156   0.0836 0.4556 2.1375   0.1079 0.4921 2.1375   0.1079 0.4921 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 2.1375   0.2737 0.4987 2.175   0.3001 0.4591 2.175   0.3001 0.4591 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 2.1375   0.2341 0.5251 2.175   0.2737 0.4987 2.175   0.2737 0.4987 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.1375   0.1875 0.5344 2.175   0.2341 0.5251 2.175   0.2341 0.5251 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 2.1375   0.1409 0.5251 2.175   0.1875 0.5344 2.175   0.1875 0.5344 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 2.1375   0.1013 0.4987 2.175   0.1409 0.5251 2.175   0.1409 0.5251 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.4591 2.1375   0.0749 0.4591 2.175   0.1013 0.4987 2.175   0.1013 0.4987 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 2.1375   0.1013 0.3263 2.175   0.0749 0.3659 2.175   0.0749 0.3659 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 2.1375   0.1409 0.2999 2.175   0.1013 0.3263 2.175   0.1013 0.3263 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.1375   0.1875 0.2906 2.175   0.1409 0.2999 2.175   0.1409 0.2999 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 2.1375   0.2341 0.2999 2.175   0.1875 0.2906 2.175   0.1875 0.2906 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 2.1375   0.2737 0.3263 2.175   0.2341 0.2999 2.175   0.2341 0.2999 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.3659 2.1375   0.3001 0.3659 2.175   0.2737 0.3263 2.175   0.2737 0.3263 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 1.8   0.3261 0.4699 1.8   0.3261 0.4699 1.8375   0.3375 0.4125 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 1.8   0.2936 0.5186 1.8   0.2936 0.5186 1.8375   0.3261 0.4699 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 1.8   0.2449 0.5511 1.8   0.2449 0.5511 1.8375   0.2936 0.5186 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 1.8   0.1875 0.5625 1.8   0.1875 0.5625 1.8375   0.2449 0.5511 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 1.8   0.1301 0.5511 1.8   0.1301 0.5511 1.8375   0.1875 0.5625 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 1.8   0.0814 0.5186 1.8   0.0814 0.5186 1.8375   0.1301 0.5511 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 1.8   0.0489 0.4699 1.8   0.0489 0.4699 1.8375   0.0814 0.5186 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 1.8   0.0375 0.4125 1.8   0.0375 0.4125 1.8375   0.0489 0.4699 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 1.8   0.0489 0.3551 1.8   0.0489 0.3551 1.8375   0.0375 0.4125 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 1.8   0.0814 0.3064 1.8   0.0814 0.3064 1.8375   0.0489 0.3551 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 1.8   0.1301 0.2739 1.8   0.1301 0.2739 1.8375   0.0814 0.3064 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 1.8   0.1875 0.2625 1.8   0.1875 0.2625 1.8375   0.1301 0.2739 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 1.8   0.2449 0.2739 1.8   0.2449 0.2739 1.8375   0.1875 0.2625 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 1.8   0.2936 0.3064 1.8   0.2936 0.3064 1.8375   0.2449 0.2739 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 1.8   0.3261 0.3551 1.8   0.3261 0.3551 1.8375   0.2936 0.3064 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 1.8   0.3375 0.4125 1.8   0.3375 0.4125 1.8375   0.3261 0.3551 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 1.8   0.2625 0.4125 2.0156   0.2568 0.4412 2.0156   0.2568 0.4412 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 1.8   0.2568 0.4412 2.0156   0.2405 0.4655 2.0156   0.2405 0.4655 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 1.8   0.2405 0.4655 2.0156   0.2162 0.4818 2.0156   0.2162 0.4818 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 1.8   0.2162 0.4818 2.0156   0.1875 0.4875 2.0156   0.1875 0.4875 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 1.8   0.1875 0.4875 2.0156   0.1588 0.4818 2.0156   0.1588 0.4818 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 1.8   0.1588 0.4818 2.0156   0.1345 0.4655 2.0156   0.1345 0.4655 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 1.8   0.1345 0.4655 2.0156   0.1182 0.4412 2.0156   0.1182 0.4412 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.4412 1.8   0.1182 0.4412 2.0156   0.1125 0.4125 2.0156   0.1125 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 1.8   0.1125 0.4125 2.0156   0.1182 0.3838 2.0156   0.1182 0.3838 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 1.8   0.1182 0.3838 2.0156   0.1345 0.3595 2.0156   0.1345 0.3595 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 1.8   0.1345 0.3595 2.0156   0.1588 0.3432 2.0156   0.1588 0.3432 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 1.8   0.1588 0.3432 2.0156   0.1875 0.3375 2.0156   0.1875 0.3375 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 1.8   0.1875 0.3375 2.0156   0.2162 0.3432 2.0156   0.2162 0.3432 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 1.8   0.2162 0.3432 2.0156   0.2405 0.3595 2.0156   0.2405 0.3595 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 1.8   0.2405 0.3595 2.0156   0.2568 0.3838 2.0156   0.2568 0.3838 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.3838 1.8   0.2568 0.3838 2.0156   0.2625 0.4125 2.0156   0.2625 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 2.0156   0.2568 0.4412 2.0156   0.2568 0.4412 2.175   0.2405 0.4655 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 2.0156   0.2405 0.4655 2.0156   0.2405 0.4655 2.175   0.2162 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 2.0156   0.2162 0.4818 2.0156   0.2162 0.4818 2.175   0.1875 0.4875 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 2.0156   0.1875 0.4875 2.0156   0.1875 0.4875 2.175   0.1588 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 2.0156   0.1588 0.4818 2.0156   0.1588 0.4818 2.175   0.1345 0.4655 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.4412 2.0156   0.1345 0.4655 2.0156   0.1345 0.4655 2.175   0.1182 0.4412 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 2.0156   0.1182 0.3838 2.0156   0.1182 0.3838 2.175   0.1345 0.3595 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 2.0156   0.1345 0.3595 2.0156   0.1345 0.3595 2.175   0.1588 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 2.0156   0.1588 0.3432 2.0156   0.1588 0.3432 2.175   0.1875 0.3375 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 2.0156   0.1875 0.3375 2.0156   0.1875 0.3375 2.175   0.2162 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 2.0156   0.2162 0.3432 2.0156   0.2162 0.3432 2.175   0.2405 0.3595 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.3838 2.0156   0.2405 0.3595 2.0156   0.2405 0.3595 2.175   0.2568 0.3838 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 1.8375   0.1444 0.5164 1.8375   0.1875 0.525 1.8375   0.1875 0.5625 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 1.8375   0.108 0.492 1.8375   0.1444 0.5164 1.8375   0.1301 0.5511 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 1.8375   0.0836 0.4556 1.8375   0.108 0.492 1.8375   0.0814 0.5186 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 1.8375   0.075 0.4125 1.8375   0.0836 0.4556 1.8375   0.0489 0.4699 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 1.8375   0.0836 0.3694 1.8375   0.075 0.4125 1.8375   0.0375 0.4125 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 1.8375   0.108 0.333 1.8375   0.0836 0.3694 1.8375   0.0489 0.3551 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 1.8375   0.1444 0.3086 1.8375   0.108 0.333 1.8375   0.0814 0.3064 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 1.8375   0.1875 0.3 1.8375   0.1444 0.3086 1.8375   0.1301 0.2739 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 1.8375   0.2306 0.3086 1.8375   0.1875 0.3 1.8375   0.1875 0.2625 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 1.8375   0.267 0.333 1.8375   0.2306 0.3086 1.8375   0.2449 0.2739 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 1.8375   0.2914 0.3694 1.8375   0.267 0.333 1.8375   0.2936 0.3064 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 1.8375   0.3 0.4125 1.8375   0.2914 0.3694 1.8375   0.3261 0.3551 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 1.8375   0.2914 0.4556 1.8375   0.3 0.4125 1.8375   0.3375 0.4125 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 1.8375   0.267 0.492 1.8375   0.2914 0.4556 1.8375   0.3261 0.4699 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 1.8375   0.2306 0.5164 1.8375   0.267 0.492 1.8375   0.2936 0.5186 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 1.8375   0.1875 0.525 1.8375   0.2306 0.5164 1.8375   0.2449 0.5511 1.8375 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 2.175   0.1875 0.525 2.175   0.1875 0.4875 2.175   0.2162 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 2.175   0.1444 0.5164 2.175   0.1588 0.4818 2.175   0.1875 0.4875 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 2.175   0.1875 0.3 2.175   0.1875 0.3375 2.175   0.1588 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 2.175   0.2306 0.3086 2.175   0.2162 0.3432 2.175   0.1875 0.3375 2.175 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4591 2.1375   0.2914 0.4556 2.1375   0.2671 0.4921 2.1375   0.2737 0.4987 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 2.1375   0.2671 0.4921 2.1375   0.2306 0.5164 2.1375   0.2341 0.5251 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 2.1375   0.2306 0.5164 2.1375   0.1875 0.525 2.1375   0.1875 0.5344 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.1375   0.1875 0.525 2.1375   0.1444 0.5164 2.1375   0.1409 0.5251 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 2.1375   0.1444 0.5164 2.1375   0.1079 0.4921 2.1375   0.1013 0.4987 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 2.1375   0.1079 0.4921 2.1375   0.0836 0.4556 2.1375   0.0749 0.4591 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 2.1375   0.0836 0.3694 2.1375   0.1079 0.3329 2.1375   0.1013 0.3263 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 2.1375   0.1079 0.3329 2.1375   0.1444 0.3086 2.1375   0.1409 0.2999 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 2.1375   0.1444 0.3086 2.1375   0.1875 0.3 2.1375   0.1875 0.2906 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.1375   0.1875 0.3 2.1375   0.2306 0.3086 2.1375   0.2341 0.2999 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 2.1375   0.2306 0.3086 2.1375   0.2671 0.3329 2.1375   0.2737 0.3263 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 2.1375   0.2671 0.3329 2.1375   0.2914 0.3694 2.1375   0.3001 0.3659 2.1375 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 2.175   0.1875 0.5344 2.175   0.1875 0.525 2.175   0.2306 0.5164 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.175   0.1409 0.5251 2.175   0.1444 0.5164 2.175   0.1875 0.525 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 2.175   0.1875 0.2906 2.175   0.1875 0.3 2.175   0.1444 0.3086 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.175   0.2341 0.2999 2.175   0.2306 0.3086 2.175   0.1875 0.3 2.175 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4197 2.0171   0.0787 0.4313 2.0156   0.075 0.4125 2.0156 LAYER dasher_cannon
+TRI ld_black 0.0776 0.4258 2.0211   0.0787 0.4313 2.0156   0.0764 0.4197 2.0171 LAYER dasher_cannon
+TRI ld_black 0.0784 0.4298 2.0272   0.0787 0.4313 2.0156   0.0776 0.4258 2.0211 LAYER dasher_cannon
+TRI ld_black 0.0787 0.4313 2.0344   0.0787 0.4313 2.0156   0.0784 0.4298 2.0272 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4053 2.0171   0.075 0.4125 2.0156   0.0787 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.0776 0.3992 2.0211   0.0764 0.4053 2.0171   0.0787 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.0784 0.3952 2.0272   0.0776 0.3992 2.0211   0.0787 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.0787 0.3938 2.0344   0.0784 0.3952 2.0272   0.0787 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4053 2.0171   0.2963 0.3938 2.0156   0.3 0.4125 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2974 0.3992 2.0211   0.2963 0.3938 2.0156   0.2986 0.4053 2.0171 LAYER dasher_cannon
+TRI ld_black 0.2966 0.3952 2.0272   0.2963 0.3938 2.0156   0.2974 0.3992 2.0211 LAYER dasher_cannon
+TRI ld_black 0.2963 0.3938 2.0344   0.2963 0.3938 2.0156   0.2966 0.3952 2.0272 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4197 2.0171   0.3 0.4125 2.0156   0.2963 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2974 0.4258 2.0211   0.2986 0.4197 2.0171   0.2963 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2966 0.4298 2.0272   0.2974 0.4258 2.0211   0.2963 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2963 0.4313 2.0344   0.2966 0.4298 2.0272   0.2963 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4197 2.0171   0.1125 0.4125 2.0156   0.1162 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1151 0.4258 2.0211   0.1139 0.4197 2.0171   0.1162 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1159 0.4298 2.0272   0.1151 0.4258 2.0211   0.1162 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1162 0.4313 2.0344   0.1159 0.4298 2.0272   0.1162 0.4313 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4053 2.0171   0.1162 0.3938 2.0156   0.1125 0.4125 2.0156 LAYER dasher_cannon
+TRI ld_black 0.1151 0.3992 2.0211   0.1162 0.3938 2.0156   0.1139 0.4053 2.0171 LAYER dasher_cannon
+TRI ld_black 0.1159 0.3952 2.0272   0.1162 0.3938 2.0156   0.1151 0.3992 2.0211 LAYER dasher_cannon
+TRI ld_black 0.1162 0.3938 2.0344   0.1162 0.3938 2.0156   0.1159 0.3952 2.0272 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4053 2.0171   0.2625 0.4125 2.0156   0.2588 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2599 0.3992 2.0211   0.2611 0.4053 2.0171   0.2588 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2591 0.3952 2.0272   0.2599 0.3992 2.0211   0.2588 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2588 0.3938 2.0344   0.2591 0.3952 2.0272   0.2588 0.3938 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4197 2.0171   0.2588 0.4313 2.0156   0.2625 0.4125 2.0156 LAYER dasher_cannon
+TRI ld_black 0.2599 0.4258 2.0211   0.2588 0.4313 2.0156   0.2611 0.4197 2.0171 LAYER dasher_cannon
+TRI ld_black 0.2591 0.4298 2.0272   0.2588 0.4313 2.0156   0.2599 0.4258 2.0211 LAYER dasher_cannon
+TRI ld_black 0.2588 0.4313 2.0344   0.2588 0.4313 2.0156   0.2591 0.4298 2.0272 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 2.0156   0.1139 0.4197 2.0171   0.0764 0.4197 2.0171   0.075 0.4125 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4197 2.0171   0.1151 0.4258 2.0211   0.0776 0.4258 2.0211   0.0764 0.4197 2.0171 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.4258 2.0211   0.1159 0.4298 2.0272   0.0784 0.4298 2.0272   0.0776 0.4258 2.0211 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.4298 2.0272   0.1162 0.4313 2.0344   0.0787 0.4313 2.0344   0.0784 0.4298 2.0272 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 2.0156   0.075 0.4125 2.0156   0.0764 0.4053 2.0171   0.1139 0.4053 2.0171 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4053 2.0171   0.0764 0.4053 2.0171   0.0776 0.3992 2.0211   0.1151 0.3992 2.0211 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.3992 2.0211   0.0776 0.3992 2.0211   0.0784 0.3952 2.0272   0.1159 0.3952 2.0272 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.3952 2.0272   0.0784 0.3952 2.0272   0.0787 0.3938 2.0344   0.1162 0.3938 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 2.0156   0.2611 0.4053 2.0171   0.2986 0.4053 2.0171   0.3 0.4125 2.0156 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4053 2.0171   0.2599 0.3992 2.0211   0.2974 0.3992 2.0211   0.2986 0.4053 2.0171 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.3992 2.0211   0.2591 0.3952 2.0272   0.2966 0.3952 2.0272   0.2974 0.3992 2.0211 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.3952 2.0272   0.2588 0.3938 2.0344   0.2963 0.3938 2.0344   0.2966 0.3952 2.0272 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 2.0156   0.3 0.4125 2.0156   0.2986 0.4197 2.0171   0.2611 0.4197 2.0171 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4197 2.0171   0.2986 0.4197 2.0171   0.2974 0.4258 2.0211   0.2599 0.4258 2.0211 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.4258 2.0211   0.2974 0.4258 2.0211   0.2966 0.4298 2.0272   0.2591 0.4298 2.0272 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.4298 2.0272   0.2966 0.4298 2.0272   0.2963 0.4313 2.0344   0.2588 0.4313 2.0344 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 1.5844   0.0836 0.4556 1.5844   0.0836 0.4556 1.4625   0.0787 0.4313 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 1.5844   0.2963 0.4313 1.5844   0.2963 0.4313 1.4625   0.2914 0.4556 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 1.5844   0.2914 0.3695 1.5844   0.2914 0.3695 1.4625   0.2963 0.3938 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3695 1.5844   0.0787 0.3938 1.5844   0.0787 0.3938 1.4625   0.0836 0.3695 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 1.4625   0.0836 0.4556 1.4625   0.0749 0.4592 1.4625   0.0694 0.4313 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 1.4625   0.2963 0.4313 1.4625   0.3056 0.4313 1.4625   0.3001 0.4592 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 1.4625   0.2914 0.3695 1.4625   0.3001 0.3659 1.4625   0.3056 0.3938 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3695 1.4625   0.0787 0.3938 1.4625   0.0694 0.3938 1.4625   0.0749 0.3659 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.4313 1.4625   0.0749 0.4592 1.4625   0.0749 0.4592 1.425   0.0694 0.4313 1.425 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4592 1.4625   0.3056 0.4313 1.4625   0.3056 0.4313 1.425   0.3001 0.4592 1.425 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.3938 1.4625   0.3001 0.3659 1.4625   0.3001 0.3659 1.425   0.3056 0.3938 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 1.4625   0.0694 0.3938 1.4625   0.0694 0.3938 1.425   0.0749 0.3659 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 1.5656   0.0787 0.4313 1.4625   0.1162 0.4313 1.4625   0.1162 0.4313 1.5656 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.4313 1.4625   0.0694 0.4313 1.4625   0.0694 0.4313 1.425   0.1162 0.4313 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.4313 1.425   0.0749 0.4592 1.425   0.1182 0.4412 1.425   0.1162 0.4313 1.425 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4592 1.425   0.3056 0.4313 1.425   0.2588 0.4313 1.425   0.2568 0.4412 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.4313 1.425   0.3056 0.4313 1.425   0.3056 0.4313 1.4625   0.2588 0.4313 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.4313 1.4625   0.2963 0.4313 1.4625   0.2963 0.4313 1.5656   0.2588 0.4313 1.5656 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 1.5656   0.2963 0.3938 1.4625   0.2588 0.3938 1.4625   0.2588 0.3938 1.5656 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.3938 1.4625   0.3056 0.3938 1.425   0.2588 0.3938 1.425   0.2588 0.3938 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.3938 1.425   0.3001 0.3659 1.425   0.2568 0.3838 1.425   0.2588 0.3938 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 1.425   0.0694 0.3938 1.425   0.1162 0.3938 1.425   0.1182 0.3838 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.3938 1.425   0.0694 0.3938 1.4625   0.1162 0.3938 1.4625   0.1162 0.3938 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.3938 1.4625   0.0787 0.3938 1.4625   0.0787 0.3938 1.5656   0.1162 0.3938 1.5656 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.4313 1.425   0.1182 0.4412 1.425   0.1182 0.4412 1.5844   0.1162 0.4313 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 1.425   0.2588 0.4313 1.425   0.2588 0.4313 1.5844   0.2568 0.4412 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.3938 1.425   0.2568 0.3838 1.425   0.2568 0.3838 1.5844   0.2588 0.3938 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 1.425   0.1162 0.3938 1.425   0.1162 0.3938 1.5844   0.1182 0.3838 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.075 0.4125 1.7625   0.0836 0.4556 1.7625   0.0836 0.4556 1.5844   0.075 0.4125 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 1.7625   0.108 0.492 1.7625   0.108 0.492 1.5844   0.0836 0.4556 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.108 0.492 1.7625   0.1444 0.5164 1.7625   0.1444 0.5164 1.5844   0.108 0.492 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 1.7625   0.1875 0.525 1.7625   0.1875 0.525 1.5844   0.1444 0.5164 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 1.7625   0.2306 0.5164 1.7625   0.2306 0.5164 1.5844   0.1875 0.525 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 1.7625   0.267 0.492 1.7625   0.267 0.492 1.5844   0.2306 0.5164 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.267 0.492 1.7625   0.2914 0.4556 1.7625   0.2914 0.4556 1.5844   0.267 0.492 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 1.7625   0.3 0.4125 1.7625   0.3 0.4125 1.5844   0.2914 0.4556 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.3 0.4125 1.7625   0.2914 0.3694 1.7625   0.2914 0.3694 1.5844   0.3 0.4125 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3694 1.7625   0.267 0.333 1.7625   0.267 0.333 1.5844   0.2914 0.3694 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.267 0.333 1.7625   0.2306 0.3086 1.7625   0.2306 0.3086 1.5844   0.267 0.333 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 1.7625   0.1875 0.3 1.7625   0.1875 0.3 1.5844   0.2306 0.3086 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 1.7625   0.1444 0.3086 1.7625   0.1444 0.3086 1.5844   0.1875 0.3 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 1.7625   0.108 0.333 1.7625   0.108 0.333 1.5844   0.1444 0.3086 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.108 0.333 1.7625   0.0836 0.3694 1.7625   0.0836 0.3694 1.5844   0.108 0.333 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3694 1.7625   0.075 0.4125 1.7625   0.075 0.4125 1.5844   0.0836 0.3694 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.3329 1.5844   0.2671 0.3329 1.4625   0.2914 0.3694 1.4625   0.2914 0.3694 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 1.5844   0.2306 0.3086 1.4625   0.2671 0.3329 1.4625   0.2671 0.3329 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 1.5844   0.1875 0.3 1.4625   0.2306 0.3086 1.4625   0.2306 0.3086 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 1.5844   0.1444 0.3086 1.4625   0.1875 0.3 1.4625   0.1875 0.3 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.3329 1.5844   0.1079 0.3329 1.4625   0.1444 0.3086 1.4625   0.1444 0.3086 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3694 1.5844   0.0836 0.3694 1.4625   0.1079 0.3329 1.4625   0.1079 0.3329 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.4921 1.5844   0.1079 0.4921 1.4625   0.0836 0.4556 1.4625   0.0836 0.4556 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 1.5844   0.1444 0.5164 1.4625   0.1079 0.4921 1.4625   0.1079 0.4921 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 1.5844   0.1875 0.525 1.4625   0.1444 0.5164 1.4625   0.1444 0.5164 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 1.5844   0.2306 0.5164 1.4625   0.1875 0.525 1.4625   0.1875 0.525 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.4921 1.5844   0.2671 0.4921 1.4625   0.2306 0.5164 1.4625   0.2306 0.5164 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 1.5844   0.2914 0.4556 1.4625   0.2671 0.4921 1.4625   0.2671 0.4921 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 1.4625   0.1013 0.4987 1.425   0.0749 0.4591 1.425   0.0749 0.4591 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 1.4625   0.1409 0.5251 1.425   0.1013 0.4987 1.425   0.1013 0.4987 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 1.4625   0.1875 0.5344 1.425   0.1409 0.5251 1.425   0.1409 0.5251 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 1.4625   0.2341 0.5251 1.425   0.1875 0.5344 1.425   0.1875 0.5344 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 1.4625   0.2737 0.4987 1.425   0.2341 0.5251 1.425   0.2341 0.5251 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4591 1.4625   0.3001 0.4591 1.425   0.2737 0.4987 1.425   0.2737 0.4987 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 1.4625   0.2737 0.3263 1.425   0.3001 0.3659 1.425   0.3001 0.3659 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 1.4625   0.2341 0.2999 1.425   0.2737 0.3263 1.425   0.2737 0.3263 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 1.4625   0.1875 0.2906 1.425   0.2341 0.2999 1.425   0.2341 0.2999 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 1.4625   0.1409 0.2999 1.425   0.1875 0.2906 1.425   0.1875 0.2906 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 1.4625   0.1013 0.3263 1.425   0.1409 0.2999 1.425   0.1409 0.2999 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 1.4625   0.0749 0.3659 1.425   0.1013 0.3263 1.425   0.1013 0.3263 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 1.8   0.0489 0.4699 1.8   0.0489 0.4699 1.7625   0.0375 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 1.8   0.0814 0.5186 1.8   0.0814 0.5186 1.7625   0.0489 0.4699 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 1.8   0.1301 0.5511 1.8   0.1301 0.5511 1.7625   0.0814 0.5186 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 1.8   0.1875 0.5625 1.8   0.1875 0.5625 1.7625   0.1301 0.5511 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 1.8   0.2449 0.5511 1.8   0.2449 0.5511 1.7625   0.1875 0.5625 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 1.8   0.2936 0.5186 1.8   0.2936 0.5186 1.7625   0.2449 0.5511 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 1.8   0.3261 0.4699 1.8   0.3261 0.4699 1.7625   0.2936 0.5186 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 1.8   0.3375 0.4125 1.8   0.3375 0.4125 1.7625   0.3261 0.4699 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 1.8   0.3261 0.3551 1.8   0.3261 0.3551 1.7625   0.3375 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 1.8   0.2936 0.3064 1.8   0.2936 0.3064 1.7625   0.3261 0.3551 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 1.8   0.2449 0.2739 1.8   0.2449 0.2739 1.7625   0.2936 0.3064 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 1.8   0.1875 0.2625 1.8   0.1875 0.2625 1.7625   0.2449 0.2739 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 1.8   0.1301 0.2739 1.8   0.1301 0.2739 1.7625   0.1875 0.2625 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 1.8   0.0814 0.3064 1.8   0.0814 0.3064 1.7625   0.1301 0.2739 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 1.8   0.0489 0.3551 1.8   0.0489 0.3551 1.7625   0.0814 0.3064 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 1.8   0.0375 0.4125 1.8   0.0375 0.4125 1.7625   0.0489 0.3551 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 1.8   0.1125 0.4125 1.5844   0.1182 0.4412 1.5844   0.1182 0.4412 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.4412 1.8   0.1182 0.4412 1.5844   0.1345 0.4655 1.5844   0.1345 0.4655 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 1.8   0.1345 0.4655 1.5844   0.1588 0.4818 1.5844   0.1588 0.4818 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 1.8   0.1588 0.4818 1.5844   0.1875 0.4875 1.5844   0.1875 0.4875 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 1.8   0.1875 0.4875 1.5844   0.2162 0.4818 1.5844   0.2162 0.4818 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 1.8   0.2162 0.4818 1.5844   0.2405 0.4655 1.5844   0.2405 0.4655 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 1.8   0.2405 0.4655 1.5844   0.2568 0.4412 1.5844   0.2568 0.4412 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 1.8   0.2568 0.4412 1.5844   0.2625 0.4125 1.5844   0.2625 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 1.8   0.2625 0.4125 1.5844   0.2568 0.3838 1.5844   0.2568 0.3838 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.3838 1.8   0.2568 0.3838 1.5844   0.2405 0.3595 1.5844   0.2405 0.3595 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 1.8   0.2405 0.3595 1.5844   0.2162 0.3432 1.5844   0.2162 0.3432 1.8 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 1.8   0.2162 0.3432 1.5844   0.1875 0.3375 1.5844   0.1875 0.3375 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 1.8   0.1875 0.3375 1.5844   0.1588 0.3432 1.5844   0.1588 0.3432 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 1.8   0.1588 0.3432 1.5844   0.1345 0.3595 1.5844   0.1345 0.3595 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 1.8   0.1345 0.3595 1.5844   0.1182 0.3838 1.5844   0.1182 0.3838 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 1.8   0.1182 0.3838 1.5844   0.1125 0.4125 1.5844   0.1125 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 1.5844   0.1182 0.4412 1.5844   0.1182 0.4412 1.425   0.1345 0.4655 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 1.5844   0.1345 0.4655 1.5844   0.1345 0.4655 1.425   0.1588 0.4818 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 1.5844   0.1588 0.4818 1.5844   0.1588 0.4818 1.425   0.1875 0.4875 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 1.5844   0.1875 0.4875 1.5844   0.1875 0.4875 1.425   0.2162 0.4818 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 1.5844   0.2162 0.4818 1.5844   0.2162 0.4818 1.425   0.2405 0.4655 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 1.5844   0.2405 0.4655 1.5844   0.2405 0.4655 1.425   0.2568 0.4412 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 1.5844   0.2568 0.3838 1.5844   0.2568 0.3838 1.425   0.2405 0.3595 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 1.5844   0.2405 0.3595 1.5844   0.2405 0.3595 1.425   0.2162 0.3432 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 1.5844   0.2162 0.3432 1.5844   0.2162 0.3432 1.425   0.1875 0.3375 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 1.5844   0.1875 0.3375 1.5844   0.1875 0.3375 1.425   0.1588 0.3432 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 1.5844   0.1588 0.3432 1.5844   0.1588 0.3432 1.425   0.1345 0.3595 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 1.5844   0.1345 0.3595 1.5844   0.1345 0.3595 1.425   0.1182 0.3838 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 1.7625   0.2306 0.5164 1.7625   0.1875 0.525 1.7625   0.1875 0.5625 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 1.7625   0.267 0.492 1.7625   0.2306 0.5164 1.7625   0.2449 0.5511 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 1.7625   0.2914 0.4556 1.7625   0.267 0.492 1.7625   0.2936 0.5186 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 1.7625   0.3 0.4125 1.7625   0.2914 0.4556 1.7625   0.3261 0.4699 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 1.7625   0.2914 0.3694 1.7625   0.3 0.4125 1.7625   0.3375 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 1.7625   0.267 0.333 1.7625   0.2914 0.3694 1.7625   0.3261 0.3551 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 1.7625   0.2306 0.3086 1.7625   0.267 0.333 1.7625   0.2936 0.3064 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 1.7625   0.1875 0.3 1.7625   0.2306 0.3086 1.7625   0.2449 0.2739 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 1.7625   0.1444 0.3086 1.7625   0.1875 0.3 1.7625   0.1875 0.2625 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 1.7625   0.108 0.333 1.7625   0.1444 0.3086 1.7625   0.1301 0.2739 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 1.7625   0.0836 0.3694 1.7625   0.108 0.333 1.7625   0.0814 0.3064 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 1.7625   0.075 0.4125 1.7625   0.0836 0.3694 1.7625   0.0489 0.3551 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 1.7625   0.0836 0.4556 1.7625   0.075 0.4125 1.7625   0.0375 0.4125 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 1.7625   0.108 0.492 1.7625   0.0836 0.4556 1.7625   0.0489 0.4699 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 1.7625   0.1444 0.5164 1.7625   0.108 0.492 1.7625   0.0814 0.5186 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 1.7625   0.1875 0.525 1.7625   0.1444 0.5164 1.7625   0.1301 0.5511 1.7625 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 1.425   0.1079 0.4921 1.425   0.1345 0.4655 1.425   0.1182 0.4412 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.4921 1.425   0.1444 0.5164 1.425   0.1588 0.4818 1.425   0.1345 0.4655 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 1.425   0.1875 0.525 1.425   0.1875 0.4875 1.425   0.1588 0.4818 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 1.425   0.2306 0.5164 1.425   0.2162 0.4818 1.425   0.1875 0.4875 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 1.425   0.2671 0.4921 1.425   0.2405 0.4655 1.425   0.2162 0.4818 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.4921 1.425   0.2914 0.4556 1.425   0.2568 0.4412 1.425   0.2405 0.4655 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3694 1.425   0.2671 0.3329 1.425   0.2405 0.3595 1.425   0.2568 0.3838 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.3329 1.425   0.2306 0.3086 1.425   0.2162 0.3432 1.425   0.2405 0.3595 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 1.425   0.1875 0.3 1.425   0.1875 0.3375 1.425   0.2162 0.3432 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 1.425   0.1444 0.3086 1.425   0.1588 0.3432 1.425   0.1875 0.3375 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 1.425   0.1079 0.3329 1.425   0.1345 0.3595 1.425   0.1588 0.3432 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.3329 1.425   0.0836 0.3694 1.425   0.1182 0.3838 1.425   0.1345 0.3595 1.425 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.4591 1.4625   0.0836 0.4556 1.4625   0.1079 0.4921 1.4625   0.1013 0.4987 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 1.4625   0.1079 0.4921 1.4625   0.1444 0.5164 1.4625   0.1409 0.5251 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 1.4625   0.1444 0.5164 1.4625   0.1875 0.525 1.4625   0.1875 0.5344 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 1.4625   0.1875 0.525 1.4625   0.2306 0.5164 1.4625   0.2341 0.5251 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 1.4625   0.2306 0.5164 1.4625   0.2671 0.4921 1.4625   0.2737 0.4987 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 1.4625   0.2671 0.4921 1.4625   0.2914 0.4556 1.4625   0.3001 0.4591 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.3659 1.4625   0.2914 0.3694 1.4625   0.2671 0.3329 1.4625   0.2737 0.3263 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 1.4625   0.2671 0.3329 1.4625   0.2306 0.3086 1.4625   0.2341 0.2999 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 1.4625   0.2306 0.3086 1.4625   0.1875 0.3 1.4625   0.1875 0.2906 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 1.4625   0.1875 0.3 1.4625   0.1444 0.3086 1.4625   0.1409 0.2999 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 1.4625   0.1444 0.3086 1.4625   0.1079 0.3329 1.4625   0.1013 0.3263 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 1.4625   0.1079 0.3329 1.4625   0.0836 0.3694 1.4625   0.0749 0.3659 1.4625 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.4591 1.425   0.1013 0.4987 1.425   0.1079 0.4921 1.425   0.0836 0.4556 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 1.425   0.1409 0.5251 1.425   0.1444 0.5164 1.425   0.1079 0.4921 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 1.425   0.1875 0.5344 1.425   0.1875 0.525 1.425   0.1444 0.5164 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 1.425   0.2341 0.5251 1.425   0.2306 0.5164 1.425   0.1875 0.525 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 1.425   0.2737 0.4987 1.425   0.2671 0.4921 1.425   0.2306 0.5164 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 1.425   0.3001 0.4591 1.425   0.2914 0.4556 1.425   0.2671 0.4921 1.425 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.3659 1.425   0.2737 0.3263 1.425   0.2671 0.3329 1.425   0.2914 0.3694 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 1.425   0.2341 0.2999 1.425   0.2306 0.3086 1.425   0.2671 0.3329 1.425 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 1.425   0.1875 0.2906 1.425   0.1875 0.3 1.425   0.2306 0.3086 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 1.425   0.1409 0.2999 1.425   0.1444 0.3086 1.425   0.1875 0.3 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 1.425   0.1013 0.3263 1.425   0.1079 0.3329 1.425   0.1444 0.3086 1.425 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 1.425   0.0749 0.3659 1.425   0.0836 0.3694 1.425   0.1079 0.3329 1.425 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4197 1.5829   0.2963 0.4313 1.5844   0.3 0.4125 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2974 0.4258 1.5789   0.2963 0.4313 1.5844   0.2986 0.4197 1.5829 LAYER dasher_cannon
+TRI ld_black 0.2966 0.4298 1.5728   0.2963 0.4313 1.5844   0.2974 0.4258 1.5789 LAYER dasher_cannon
+TRI ld_black 0.2963 0.4313 1.5656   0.2963 0.4313 1.5844   0.2966 0.4298 1.5728 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4053 1.5829   0.3 0.4125 1.5844   0.2963 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2974 0.3992 1.5789   0.2986 0.4053 1.5829   0.2963 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2966 0.3952 1.5728   0.2974 0.3992 1.5789   0.2963 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2963 0.3938 1.5656   0.2966 0.3952 1.5728   0.2963 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4053 1.5829   0.0787 0.3938 1.5844   0.075 0.4125 1.5844 LAYER dasher_cannon
+TRI ld_black 0.0776 0.3992 1.5789   0.0787 0.3938 1.5844   0.0764 0.4053 1.5829 LAYER dasher_cannon
+TRI ld_black 0.0784 0.3952 1.5728   0.0787 0.3938 1.5844   0.0776 0.3992 1.5789 LAYER dasher_cannon
+TRI ld_black 0.0787 0.3938 1.5656   0.0787 0.3938 1.5844   0.0784 0.3952 1.5728 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4197 1.5829   0.075 0.4125 1.5844   0.0787 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.0776 0.4258 1.5789   0.0764 0.4197 1.5829   0.0787 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.0784 0.4298 1.5728   0.0776 0.4258 1.5789   0.0787 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.0787 0.4313 1.5656   0.0784 0.4298 1.5728   0.0787 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4197 1.5829   0.2625 0.4125 1.5844   0.2588 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2599 0.4258 1.5789   0.2611 0.4197 1.5829   0.2588 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2591 0.4298 1.5728   0.2599 0.4258 1.5789   0.2588 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2588 0.4313 1.5656   0.2591 0.4298 1.5728   0.2588 0.4313 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4053 1.5829   0.2588 0.3938 1.5844   0.2625 0.4125 1.5844 LAYER dasher_cannon
+TRI ld_black 0.2599 0.3992 1.5789   0.2588 0.3938 1.5844   0.2611 0.4053 1.5829 LAYER dasher_cannon
+TRI ld_black 0.2591 0.3952 1.5728   0.2588 0.3938 1.5844   0.2599 0.3992 1.5789 LAYER dasher_cannon
+TRI ld_black 0.2588 0.3938 1.5656   0.2588 0.3938 1.5844   0.2591 0.3952 1.5728 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4053 1.5829   0.1125 0.4125 1.5844   0.1162 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.1151 0.3992 1.5789   0.1139 0.4053 1.5829   0.1162 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.1159 0.3952 1.5728   0.1151 0.3992 1.5789   0.1162 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.1162 0.3938 1.5656   0.1159 0.3952 1.5728   0.1162 0.3938 1.5844 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4197 1.5829   0.1162 0.4313 1.5844   0.1125 0.4125 1.5844 LAYER dasher_cannon
+TRI ld_black 0.1151 0.4258 1.5789   0.1162 0.4313 1.5844   0.1139 0.4197 1.5829 LAYER dasher_cannon
+TRI ld_black 0.1159 0.4298 1.5728   0.1162 0.4313 1.5844   0.1151 0.4258 1.5789 LAYER dasher_cannon
+TRI ld_black 0.1162 0.4313 1.5656   0.1162 0.4313 1.5844   0.1159 0.4298 1.5728 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 1.5844   0.2611 0.4197 1.5829   0.2986 0.4197 1.5829   0.3 0.4125 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4197 1.5829   0.2599 0.4258 1.5789   0.2974 0.4258 1.5789   0.2986 0.4197 1.5829 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.4258 1.5789   0.2591 0.4298 1.5728   0.2966 0.4298 1.5728   0.2974 0.4258 1.5789 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.4298 1.5728   0.2588 0.4313 1.5656   0.2963 0.4313 1.5656   0.2966 0.4298 1.5728 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 1.5844   0.3 0.4125 1.5844   0.2986 0.4053 1.5829   0.2611 0.4053 1.5829 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4053 1.5829   0.2986 0.4053 1.5829   0.2974 0.3992 1.5789   0.2599 0.3992 1.5789 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.3992 1.5789   0.2974 0.3992 1.5789   0.2966 0.3952 1.5728   0.2591 0.3952 1.5728 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.3952 1.5728   0.2966 0.3952 1.5728   0.2963 0.3938 1.5656   0.2588 0.3938 1.5656 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 1.5844   0.1139 0.4053 1.5829   0.0764 0.4053 1.5829   0.075 0.4125 1.5844 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4053 1.5829   0.1151 0.3992 1.5789   0.0776 0.3992 1.5789   0.0764 0.4053 1.5829 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.3992 1.5789   0.1159 0.3952 1.5728   0.0784 0.3952 1.5728   0.0776 0.3992 1.5789 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.3952 1.5728   0.1162 0.3938 1.5656   0.0787 0.3938 1.5656   0.0784 0.3952 1.5728 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 1.5844   0.075 0.4125 1.5844   0.0764 0.4197 1.5829   0.1139 0.4197 1.5829 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4197 1.5829   0.0764 0.4197 1.5829   0.0776 0.4258 1.5789   0.1151 0.4258 1.5789 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.4258 1.5789   0.0776 0.4258 1.5789   0.0784 0.4298 1.5728   0.1159 0.4298 1.5728 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.4298 1.5728   0.0784 0.4298 1.5728   0.0787 0.4313 1.5656   0.1162 0.4313 1.5656 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.3 2.1375   0.1875 0.3 1.8375   0.1444 0.3086 1.8375   0.1444 0.3086 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.3086 2.1375   0.1444 0.3086 1.8375   0.108 0.333 1.8375   0.108 0.333 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.333 2.1375   0.108 0.333 1.8375   0.0836 0.3694 1.8375   0.0836 0.3694 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.3694 2.1375   0.0836 0.3694 1.8375   0.075 0.4125 1.8375   0.075 0.4125 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.4125 2.1375   0.075 0.4125 1.8375   0.0836 0.4556 1.8375   0.0836 0.4556 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.4556 2.1375   0.0836 0.4556 1.8375   0.108 0.492 1.8375   0.108 0.492 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.492 2.1375   0.108 0.492 1.8375   0.1444 0.5164 1.8375   0.1444 0.5164 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.5164 2.1375   0.1444 0.5164 1.8375   0.1875 0.525 1.8375   0.1875 0.525 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.525 2.1375   0.1875 0.525 1.8375   0.2306 0.5164 1.8375   0.2306 0.5164 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.5164 2.1375   0.2306 0.5164 1.8375   0.267 0.492 1.8375   0.267 0.492 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.492 2.1375   0.267 0.492 1.8375   0.2914 0.4556 1.8375   0.2914 0.4556 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.4556 2.1375   0.2914 0.4556 1.8375   0.3 0.4125 1.8375   0.3 0.4125 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.4125 2.1375   0.3 0.4125 1.8375   0.2914 0.3694 1.8375   0.2914 0.3694 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.3694 2.1375   0.2914 0.3694 1.8375   0.267 0.333 1.8375   0.267 0.333 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.333 2.1375   0.267 0.333 1.8375   0.2306 0.3086 1.8375   0.2306 0.3086 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.3086 2.1375   0.2306 0.3086 1.8375   0.1875 0.3 1.8375   0.1875 0.3 2.1375 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.3 2.2125   0.1444 0.3086 2.2125   0.1444 0.3086 2.5125   0.1875 0.3 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.3086 2.2125   0.108 0.333 2.2125   0.108 0.333 2.5125   0.1444 0.3086 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.333 2.2125   0.0836 0.3694 2.2125   0.0836 0.3694 2.5125   0.108 0.333 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.3694 2.2125   0.075 0.4125 2.2125   0.075 0.4125 2.5125   0.0836 0.3694 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.075 0.4125 2.2125   0.0836 0.4556 2.2125   0.0836 0.4556 2.5125   0.075 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0836 0.4556 2.2125   0.108 0.492 2.2125   0.108 0.492 2.5125   0.0836 0.4556 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.108 0.492 2.2125   0.1444 0.5164 2.2125   0.1444 0.5164 2.5125   0.108 0.492 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1444 0.5164 2.2125   0.1875 0.525 2.2125   0.1875 0.525 2.5125   0.1444 0.5164 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.525 2.2125   0.2306 0.5164 2.2125   0.2306 0.5164 2.5125   0.1875 0.525 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.5164 2.2125   0.267 0.492 2.2125   0.267 0.492 2.5125   0.2306 0.5164 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.492 2.2125   0.2914 0.4556 2.2125   0.2914 0.4556 2.5125   0.267 0.492 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.4556 2.2125   0.3 0.4125 2.2125   0.3 0.4125 2.5125   0.2914 0.4556 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3 0.4125 2.2125   0.2914 0.3694 2.2125   0.2914 0.3694 2.5125   0.3 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2914 0.3694 2.2125   0.267 0.333 2.2125   0.267 0.333 2.5125   0.2914 0.3694 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.267 0.333 2.2125   0.2306 0.3086 2.2125   0.2306 0.3086 2.5125   0.267 0.333 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2306 0.3086 2.2125   0.1875 0.3 2.2125   0.1875 0.3 2.5125   0.2306 0.3086 2.5125 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 2.55   0.1157 0.2393 2.55   0.1157 0.2393 1.8797   0.1875 0.225 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 2.55   0.0549 0.2799 2.55   0.0549 0.2799 1.8797   0.1157 0.2393 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 2.55   0.0143 0.3407 2.55   0.0143 0.3407 1.8797   0.0549 0.2799 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 2.55   0 0.4125 2.55   0 0.4125 1.8797   0.0143 0.3407 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 2.55   0.0143 0.4843 2.55   0.0143 0.4843 1.8797   0 0.4125 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 2.55   0.0549 0.5451 2.55   0.0549 0.5451 1.8797   0.0143 0.4843 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 2.55   0.1157 0.5857 2.55   0.1157 0.5857 1.8797   0.0549 0.5451 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 2.55   0.1875 0.6 2.55   0.1875 0.6 1.8797   0.1157 0.5857 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 2.55   0.2593 0.5857 2.55   0.2593 0.5857 1.8797   0.1875 0.6 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 2.55   0.3201 0.5451 2.55   0.3201 0.5451 1.8797   0.2593 0.5857 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 2.55   0.3607 0.4843 2.55   0.3607 0.4843 1.8797   0.3201 0.5451 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 2.55   0.375 0.4125 2.55   0.375 0.4125 1.8797   0.3607 0.4843 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 2.55   0.3607 0.3407 2.55   0.3607 0.3407 1.8797   0.375 0.4125 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 2.55   0.3201 0.2799 2.55   0.3201 0.2799 1.8797   0.3607 0.3407 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 2.55   0.2593 0.2393 2.55   0.2593 0.2393 1.8797   0.3201 0.2799 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 2.55   0.1875 0.225 2.55   0.1875 0.225 1.8797   0.2593 0.2393 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 1.8703   0.1157 0.2393 1.8703   0.1157 0.2393 1.8   0.1875 0.225 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 1.8703   0.0549 0.2799 1.8703   0.0549 0.2799 1.8   0.1157 0.2393 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 1.8703   0.0143 0.3407 1.8703   0.0143 0.3407 1.8   0.0549 0.2799 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 1.8703   0 0.4125 1.8703   0 0.4125 1.8   0.0143 0.3407 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 1.8703   0.0143 0.4843 1.8703   0.0143 0.4843 1.8   0 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 1.8703   0.0549 0.5451 1.8703   0.0549 0.5451 1.8   0.0143 0.4843 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 1.8703   0.1157 0.5857 1.8703   0.1157 0.5857 1.8   0.0549 0.5451 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 1.8703   0.1875 0.6 1.8703   0.1875 0.6 1.8   0.1157 0.5857 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 1.8703   0.2593 0.5857 1.8703   0.2593 0.5857 1.8   0.1875 0.6 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 1.8703   0.3201 0.5451 1.8703   0.3201 0.5451 1.8   0.2593 0.5857 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 1.8703   0.3607 0.4843 1.8703   0.3607 0.4843 1.8   0.3201 0.5451 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 1.8703   0.375 0.4125 1.8703   0.375 0.4125 1.8   0.3607 0.4843 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 1.8703   0.3607 0.3407 1.8703   0.3607 0.3407 1.8   0.375 0.4125 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 1.8703   0.3201 0.2799 1.8703   0.3201 0.2799 1.8   0.3607 0.3407 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 1.8703   0.2593 0.2393 1.8703   0.2593 0.2393 1.8   0.3201 0.2799 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 1.8703   0.1875 0.225 1.8703   0.1875 0.225 1.8   0.2593 0.2393 1.8 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.2344 1.875   0.1193 0.2479 1.875   0.1157 0.2393 1.8703   0.1875 0.225 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.2479 1.875   0.0615 0.2865 1.875   0.0549 0.2799 1.8703   0.1157 0.2393 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.2865 1.875   0.0229 0.3443 1.875   0.0143 0.3407 1.8703   0.0549 0.2799 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.3443 1.875   0.0094 0.4125 1.875   0 0.4125 1.8703   0.0143 0.3407 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0094 0.4125 1.875   0.0229 0.4807 1.875   0.0143 0.4843 1.8703   0 0.4125 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.4807 1.875   0.0615 0.5385 1.875   0.0549 0.5451 1.8703   0.0143 0.4843 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.5385 1.875   0.1193 0.5771 1.875   0.1157 0.5857 1.8703   0.0549 0.5451 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.5771 1.875   0.1875 0.5906 1.875   0.1875 0.6 1.8703   0.1157 0.5857 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.5906 1.875   0.2557 0.5771 1.875   0.2593 0.5857 1.8703   0.1875 0.6 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.5771 1.875   0.3135 0.5385 1.875   0.3201 0.5451 1.8703   0.2593 0.5857 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.5385 1.875   0.3521 0.4807 1.875   0.3607 0.4843 1.8703   0.3201 0.5451 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.4807 1.875   0.3656 0.4125 1.875   0.375 0.4125 1.8703   0.3607 0.4843 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3656 0.4125 1.875   0.3521 0.3443 1.875   0.3607 0.3407 1.8703   0.375 0.4125 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.3443 1.875   0.3135 0.2865 1.875   0.3201 0.2799 1.8703   0.3607 0.3407 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.2865 1.875   0.2557 0.2479 1.875   0.2593 0.2393 1.8703   0.3201 0.2799 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.2479 1.875   0.1875 0.2344 1.875   0.1875 0.225 1.8703   0.2593 0.2393 1.8703 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.2344 1.875   0.2557 0.2479 1.875   0.2593 0.2393 1.8797   0.1875 0.225 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.2479 1.875   0.3135 0.2865 1.875   0.3201 0.2799 1.8797   0.2593 0.2393 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.2865 1.875   0.3521 0.3443 1.875   0.3607 0.3407 1.8797   0.3201 0.2799 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.3443 1.875   0.3656 0.4125 1.875   0.375 0.4125 1.8797   0.3607 0.3407 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3656 0.4125 1.875   0.3521 0.4807 1.875   0.3607 0.4843 1.8797   0.375 0.4125 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3521 0.4807 1.875   0.3135 0.5385 1.875   0.3201 0.5451 1.8797   0.3607 0.4843 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3135 0.5385 1.875   0.2557 0.5771 1.875   0.2593 0.5857 1.8797   0.3201 0.5451 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2557 0.5771 1.875   0.1875 0.5906 1.875   0.1875 0.6 1.8797   0.2593 0.5857 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.5906 1.875   0.1193 0.5771 1.875   0.1157 0.5857 1.8797   0.1875 0.6 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.5771 1.875   0.0615 0.5385 1.875   0.0549 0.5451 1.8797   0.1157 0.5857 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.5385 1.875   0.0229 0.4807 1.875   0.0143 0.4843 1.8797   0.0549 0.5451 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.4807 1.875   0.0094 0.4125 1.875   0 0.4125 1.8797   0.0143 0.4843 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0094 0.4125 1.875   0.0229 0.3443 1.875   0.0143 0.3407 1.8797   0 0.4125 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0229 0.3443 1.875   0.0615 0.2865 1.875   0.0549 0.2799 1.8797   0.0143 0.3407 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0615 0.2865 1.875   0.1193 0.2479 1.875   0.1157 0.2393 1.8797   0.0549 0.2799 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1193 0.2479 1.875   0.1875 0.2344 1.875   0.1875 0.225 1.8797   0.1157 0.2393 1.8797 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.4843 2.55   0 0.4125 2.55   0.0375 0.4125 2.55   0.0489 0.4699 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.5451 2.55   0.0143 0.4843 2.55   0.0489 0.4699 2.55   0.0814 0.5186 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.5857 2.55   0.0549 0.5451 2.55   0.0814 0.5186 2.55   0.1301 0.5511 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.6 2.55   0.1157 0.5857 2.55   0.1301 0.5511 2.55   0.1875 0.5625 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.5857 2.55   0.1875 0.6 2.55   0.1875 0.5625 2.55   0.2449 0.5511 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.5451 2.55   0.2593 0.5857 2.55   0.2449 0.5511 2.55   0.2936 0.5186 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.4843 2.55   0.3201 0.5451 2.55   0.2936 0.5186 2.55   0.3261 0.4699 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.375 0.4125 2.55   0.3607 0.4843 2.55   0.3261 0.4699 2.55   0.3375 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3607 0.3407 2.55   0.375 0.4125 2.55   0.3375 0.4125 2.55   0.3261 0.3551 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.3201 0.2799 2.55   0.3607 0.3407 2.55   0.3261 0.3551 2.55   0.2936 0.3064 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.2593 0.2393 2.55   0.3201 0.2799 2.55   0.2936 0.3064 2.55   0.2449 0.2739 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1875 0.225 2.55   0.2593 0.2393 2.55   0.2449 0.2739 2.55   0.1875 0.2625 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.1157 0.2393 2.55   0.1875 0.225 2.55   0.1875 0.2625 2.55   0.1301 0.2739 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0549 0.2799 2.55   0.1157 0.2393 2.55   0.1301 0.2739 2.55   0.0814 0.3064 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0.0143 0.3407 2.55   0.0549 0.2799 2.55   0.0814 0.3064 2.55   0.0489 0.3551 2.55 LAYER dasher_cannon
+QUAD ld_dark_gray 0 0.4125 2.55   0.0143 0.3407 2.55   0.0489 0.3551 2.55   0.0375 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 2.3344   0.2914 0.3695 2.3344   0.2914 0.3695 2.2125   0.2963 0.3938 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3695 2.3344   0.0787 0.3938 2.3344   0.0787 0.3938 2.2125   0.0836 0.3695 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 2.3344   0.0836 0.4556 2.3344   0.0836 0.4556 2.2125   0.0787 0.4313 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 2.3344   0.2963 0.4313 2.3344   0.2963 0.4313 2.2125   0.2914 0.4556 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 2.2125   0.2914 0.3695 2.2125   0.3001 0.3659 2.2125   0.3056 0.3938 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3695 2.2125   0.0787 0.3938 2.2125   0.0694 0.3938 2.2125   0.0749 0.3659 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 2.2125   0.0836 0.4556 2.2125   0.0749 0.4592 2.2125   0.0694 0.4313 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 2.2125   0.2963 0.4313 2.2125   0.3056 0.4313 2.2125   0.3001 0.4592 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.3938 2.2125   0.3001 0.3659 2.2125   0.3001 0.3659 2.175   0.3056 0.3938 2.175 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 2.2125   0.0694 0.3938 2.2125   0.0694 0.3938 2.175   0.0749 0.3659 2.175 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.4313 2.2125   0.0749 0.4592 2.2125   0.0749 0.4592 2.175   0.0694 0.4313 2.175 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4592 2.2125   0.3056 0.4313 2.2125   0.3056 0.4313 2.175   0.3001 0.4592 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2963 0.3938 2.3156   0.2963 0.3938 2.2125   0.2588 0.3938 2.2125   0.2588 0.3938 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.3938 2.2125   0.3056 0.3938 2.2125   0.3056 0.3938 2.175   0.2588 0.3938 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.3938 2.175   0.0694 0.3938 2.175   0.0694 0.3938 2.2125   0.1162 0.3938 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.3938 2.2125   0.0787 0.3938 2.2125   0.0787 0.3938 2.3156   0.1162 0.3938 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.0787 0.4313 2.3156   0.0787 0.4313 2.2125   0.1162 0.4313 2.2125   0.1162 0.4313 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.0694 0.4313 2.2125   0.0694 0.4313 2.175   0.1162 0.4313 2.175   0.1162 0.4313 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.3056 0.4313 2.175   0.3056 0.4313 2.2125   0.2588 0.4313 2.2125   0.2588 0.4313 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.4313 2.2125   0.2963 0.4313 2.2125   0.2963 0.4313 2.3156   0.2588 0.4313 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.2588 0.3938 2.175   0.2568 0.3838 2.175   0.2568 0.3838 2.3344   0.2588 0.3938 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 2.175   0.1162 0.3938 2.175   0.1162 0.3938 2.3344   0.1182 0.3838 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1162 0.4313 2.175   0.1182 0.4412 2.175   0.1182 0.4412 2.3344   0.1162 0.4313 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 2.175   0.2588 0.4313 2.175   0.2588 0.4313 2.3344   0.2568 0.4412 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.3 0.4125 2.5125   0.2914 0.3694 2.5125   0.2914 0.3694 2.3344   0.3 0.4125 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.3694 2.5125   0.267 0.333 2.5125   0.267 0.333 2.3344   0.2914 0.3694 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.267 0.333 2.5125   0.2306 0.3086 2.5125   0.2306 0.3086 2.3344   0.267 0.333 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 2.5125   0.1875 0.3 2.5125   0.1875 0.3 2.3344   0.2306 0.3086 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 2.5125   0.1444 0.3086 2.5125   0.1444 0.3086 2.3344   0.1875 0.3 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 2.5125   0.108 0.333 2.5125   0.108 0.333 2.3344   0.1444 0.3086 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.108 0.333 2.5125   0.0836 0.3694 2.5125   0.0836 0.3694 2.3344   0.108 0.333 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3694 2.5125   0.075 0.4125 2.5125   0.075 0.4125 2.3344   0.0836 0.3694 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.075 0.4125 2.5125   0.0836 0.4556 2.5125   0.0836 0.4556 2.3344   0.075 0.4125 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.4556 2.5125   0.108 0.492 2.5125   0.108 0.492 2.3344   0.0836 0.4556 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.108 0.492 2.5125   0.1444 0.5164 2.5125   0.1444 0.5164 2.3344   0.108 0.492 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 2.5125   0.1875 0.525 2.5125   0.1875 0.525 2.3344   0.1444 0.5164 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 2.5125   0.2306 0.5164 2.5125   0.2306 0.5164 2.3344   0.1875 0.525 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 2.5125   0.267 0.492 2.5125   0.267 0.492 2.3344   0.2306 0.5164 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.267 0.492 2.5125   0.2914 0.4556 2.5125   0.2914 0.4556 2.3344   0.267 0.492 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 2.5125   0.3 0.4125 2.5125   0.3 0.4125 2.3344   0.2914 0.4556 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.4921 2.3344   0.1079 0.4921 2.2125   0.0836 0.4556 2.2125   0.0836 0.4556 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 2.3344   0.1444 0.5164 2.2125   0.1079 0.4921 2.2125   0.1079 0.4921 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 2.3344   0.1875 0.525 2.2125   0.1444 0.5164 2.2125   0.1444 0.5164 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.5164 2.3344   0.2306 0.5164 2.2125   0.1875 0.525 2.2125   0.1875 0.525 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.4921 2.3344   0.2671 0.4921 2.2125   0.2306 0.5164 2.2125   0.2306 0.5164 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2914 0.4556 2.3344   0.2914 0.4556 2.2125   0.2671 0.4921 2.2125   0.2671 0.4921 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2671 0.3329 2.3344   0.2671 0.3329 2.2125   0.2914 0.3694 2.2125   0.2914 0.3694 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 2.3344   0.2306 0.3086 2.2125   0.2671 0.3329 2.2125   0.2671 0.3329 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 2.3344   0.1875 0.3 2.2125   0.2306 0.3086 2.2125   0.2306 0.3086 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.3086 2.3344   0.1444 0.3086 2.2125   0.1875 0.3 2.2125   0.1875 0.3 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1079 0.3329 2.3344   0.1079 0.3329 2.2125   0.1444 0.3086 2.2125   0.1444 0.3086 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.0836 0.3694 2.3344   0.0836 0.3694 2.2125   0.1079 0.3329 2.2125   0.1079 0.3329 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 2.2125   0.2737 0.3263 2.175   0.3001 0.3659 2.175   0.3001 0.3659 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 2.2125   0.2341 0.2999 2.175   0.2737 0.3263 2.175   0.2737 0.3263 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.2125   0.1875 0.2906 2.175   0.2341 0.2999 2.175   0.2341 0.2999 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 2.2125   0.1409 0.2999 2.175   0.1875 0.2906 2.175   0.1875 0.2906 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 2.2125   0.1013 0.3263 2.175   0.1409 0.2999 2.175   0.1409 0.2999 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.3659 2.2125   0.0749 0.3659 2.175   0.1013 0.3263 2.175   0.1013 0.3263 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 2.2125   0.1013 0.4987 2.175   0.0749 0.4591 2.175   0.0749 0.4591 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 2.2125   0.1409 0.5251 2.175   0.1013 0.4987 2.175   0.1013 0.4987 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.2125   0.1875 0.5344 2.175   0.1409 0.5251 2.175   0.1409 0.5251 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 2.2125   0.2341 0.5251 2.175   0.1875 0.5344 2.175   0.1875 0.5344 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 2.2125   0.2737 0.4987 2.175   0.2341 0.5251 2.175   0.2341 0.5251 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.4591 2.2125   0.3001 0.4591 2.175   0.2737 0.4987 2.175   0.2737 0.4987 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 2.55   0.3261 0.3551 2.55   0.3261 0.3551 2.5125   0.3375 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 2.55   0.2936 0.3064 2.55   0.2936 0.3064 2.5125   0.3261 0.3551 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 2.55   0.2449 0.2739 2.55   0.2449 0.2739 2.5125   0.2936 0.3064 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 2.55   0.1875 0.2625 2.55   0.1875 0.2625 2.5125   0.2449 0.2739 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 2.55   0.1301 0.2739 2.55   0.1301 0.2739 2.5125   0.1875 0.2625 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 2.55   0.0814 0.3064 2.55   0.0814 0.3064 2.5125   0.1301 0.2739 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 2.55   0.0489 0.3551 2.55   0.0489 0.3551 2.5125   0.0814 0.3064 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 2.55   0.0375 0.4125 2.55   0.0375 0.4125 2.5125   0.0489 0.3551 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 2.55   0.0489 0.4699 2.55   0.0489 0.4699 2.5125   0.0375 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 2.55   0.0814 0.5186 2.55   0.0814 0.5186 2.5125   0.0489 0.4699 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 2.55   0.1301 0.5511 2.55   0.1301 0.5511 2.5125   0.0814 0.5186 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 2.55   0.1875 0.5625 2.55   0.1875 0.5625 2.5125   0.1301 0.5511 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 2.55   0.2449 0.5511 2.55   0.2449 0.5511 2.5125   0.1875 0.5625 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 2.55   0.2936 0.5186 2.55   0.2936 0.5186 2.5125   0.2449 0.5511 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 2.55   0.3261 0.4699 2.55   0.3261 0.4699 2.5125   0.2936 0.5186 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 2.55   0.3375 0.4125 2.55   0.3375 0.4125 2.5125   0.3261 0.4699 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 2.55   0.2625 0.4125 2.3344   0.2568 0.3838 2.3344   0.2568 0.3838 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.3838 2.55   0.2568 0.3838 2.3344   0.2405 0.3595 2.3344   0.2405 0.3595 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 2.55   0.2405 0.3595 2.3344   0.2162 0.3432 2.3344   0.2162 0.3432 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 2.55   0.2162 0.3432 2.3344   0.1875 0.3375 2.3344   0.1875 0.3375 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 2.55   0.1875 0.3375 2.3344   0.1588 0.3432 2.3344   0.1588 0.3432 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 2.55   0.1588 0.3432 2.3344   0.1345 0.3595 2.3344   0.1345 0.3595 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 2.55   0.1345 0.3595 2.3344   0.1182 0.3838 2.3344   0.1182 0.3838 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 2.55   0.1182 0.3838 2.3344   0.1125 0.4125 2.3344   0.1125 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 2.55   0.1125 0.4125 2.3344   0.1182 0.4412 2.3344   0.1182 0.4412 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.4412 2.55   0.1182 0.4412 2.3344   0.1345 0.4655 2.3344   0.1345 0.4655 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 2.55   0.1345 0.4655 2.3344   0.1588 0.4818 2.3344   0.1588 0.4818 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 2.55   0.1588 0.4818 2.3344   0.1875 0.4875 2.3344   0.1875 0.4875 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 2.55   0.1875 0.4875 2.3344   0.2162 0.4818 2.3344   0.2162 0.4818 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 2.55   0.2162 0.4818 2.3344   0.2405 0.4655 2.3344   0.2405 0.4655 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 2.55   0.2405 0.4655 2.3344   0.2568 0.4412 2.3344   0.2568 0.4412 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 2.55   0.2568 0.4412 2.3344   0.2625 0.4125 2.3344   0.2625 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.3595 2.3344   0.2568 0.3838 2.3344   0.2568 0.3838 2.175   0.2405 0.3595 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.3432 2.3344   0.2405 0.3595 2.3344   0.2405 0.3595 2.175   0.2162 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3375 2.3344   0.2162 0.3432 2.3344   0.2162 0.3432 2.175   0.1875 0.3375 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.3432 2.3344   0.1875 0.3375 2.3344   0.1875 0.3375 2.175   0.1588 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.3595 2.3344   0.1588 0.3432 2.3344   0.1588 0.3432 2.175   0.1345 0.3595 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1182 0.3838 2.3344   0.1345 0.3595 2.3344   0.1345 0.3595 2.175   0.1182 0.3838 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1345 0.4655 2.3344   0.1182 0.4412 2.3344   0.1182 0.4412 2.175   0.1345 0.4655 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1588 0.4818 2.3344   0.1345 0.4655 2.3344   0.1345 0.4655 2.175   0.1588 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.4875 2.3344   0.1588 0.4818 2.3344   0.1588 0.4818 2.175   0.1875 0.4875 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2162 0.4818 2.3344   0.1875 0.4875 2.3344   0.1875 0.4875 2.175   0.2162 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2405 0.4655 2.3344   0.2162 0.4818 2.3344   0.2162 0.4818 2.175   0.2405 0.4655 2.175 LAYER dasher_cannon
+QUAD ld_black 0.2568 0.4412 2.3344   0.2405 0.4655 2.3344   0.2405 0.4655 2.175   0.2568 0.4412 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 2.5125   0.1444 0.3086 2.5125   0.1875 0.3 2.5125   0.1875 0.2625 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 2.5125   0.108 0.333 2.5125   0.1444 0.3086 2.5125   0.1301 0.2739 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 2.5125   0.0836 0.3694 2.5125   0.108 0.333 2.5125   0.0814 0.3064 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 2.5125   0.075 0.4125 2.5125   0.0836 0.3694 2.5125   0.0489 0.3551 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 2.5125   0.0836 0.4556 2.5125   0.075 0.4125 2.5125   0.0375 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 2.5125   0.108 0.492 2.5125   0.0836 0.4556 2.5125   0.0489 0.4699 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 2.5125   0.1444 0.5164 2.5125   0.108 0.492 2.5125   0.0814 0.5186 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 2.5125   0.1875 0.525 2.5125   0.1444 0.5164 2.5125   0.1301 0.5511 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 2.5125   0.2306 0.5164 2.5125   0.1875 0.525 2.5125   0.1875 0.5625 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 2.5125   0.267 0.492 2.5125   0.2306 0.5164 2.5125   0.2449 0.5511 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 2.5125   0.2914 0.4556 2.5125   0.267 0.492 2.5125   0.2936 0.5186 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 2.5125   0.3 0.4125 2.5125   0.2914 0.4556 2.5125   0.3261 0.4699 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 2.5125   0.2914 0.3694 2.5125   0.3 0.4125 2.5125   0.3375 0.4125 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 2.5125   0.267 0.333 2.5125   0.2914 0.3694 2.5125   0.3261 0.3551 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 2.5125   0.2306 0.3086 2.5125   0.267 0.333 2.5125   0.2936 0.3064 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 2.5125   0.1875 0.3 2.5125   0.2306 0.3086 2.5125   0.2449 0.2739 2.5125 LAYER dasher_cannon
+QUAD ld_black 0.2306 0.3086 2.175   0.1875 0.3 2.175   0.1875 0.3375 2.175   0.2162 0.3432 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.3 2.175   0.1444 0.3086 2.175   0.1588 0.3432 2.175   0.1875 0.3375 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1444 0.5164 2.175   0.1875 0.525 2.175   0.1875 0.4875 2.175   0.1588 0.4818 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.525 2.175   0.2306 0.5164 2.175   0.2162 0.4818 2.175   0.1875 0.4875 2.175 LAYER dasher_cannon
+QUAD ld_black 0.3001 0.3659 2.2125   0.2914 0.3694 2.2125   0.2671 0.3329 2.2125   0.2737 0.3263 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.3263 2.2125   0.2671 0.3329 2.2125   0.2306 0.3086 2.2125   0.2341 0.2999 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 2.2125   0.2306 0.3086 2.2125   0.1875 0.3 2.2125   0.1875 0.2906 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.2125   0.1875 0.3 2.2125   0.1444 0.3086 2.2125   0.1409 0.2999 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.2999 2.2125   0.1444 0.3086 2.2125   0.1079 0.3329 2.2125   0.1013 0.3263 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.3263 2.2125   0.1079 0.3329 2.2125   0.0836 0.3694 2.2125   0.0749 0.3659 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.0749 0.4591 2.2125   0.0836 0.4556 2.2125   0.1079 0.4921 2.2125   0.1013 0.4987 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1013 0.4987 2.2125   0.1079 0.4921 2.2125   0.1444 0.5164 2.2125   0.1409 0.5251 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 2.2125   0.1444 0.5164 2.2125   0.1875 0.525 2.2125   0.1875 0.5344 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.2125   0.1875 0.525 2.2125   0.2306 0.5164 2.2125   0.2341 0.5251 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.5251 2.2125   0.2306 0.5164 2.2125   0.2671 0.4921 2.2125   0.2737 0.4987 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2737 0.4987 2.2125   0.2671 0.4921 2.2125   0.2914 0.4556 2.2125   0.3001 0.4591 2.2125 LAYER dasher_cannon
+QUAD ld_black 0.2341 0.2999 2.175   0.1875 0.2906 2.175   0.1875 0.3 2.175   0.2306 0.3086 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2906 2.175   0.1409 0.2999 2.175   0.1444 0.3086 2.175   0.1875 0.3 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1409 0.5251 2.175   0.1875 0.5344 2.175   0.1875 0.525 2.175   0.1444 0.5164 2.175 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5344 2.175   0.2341 0.5251 2.175   0.2306 0.5164 2.175   0.1875 0.525 2.175 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4053 2.3329   0.0787 0.3938 2.3344   0.075 0.4125 2.3344 LAYER dasher_cannon
+TRI ld_black 0.0776 0.3992 2.3289   0.0787 0.3938 2.3344   0.0764 0.4053 2.3329 LAYER dasher_cannon
+TRI ld_black 0.0784 0.3952 2.3228   0.0787 0.3938 2.3344   0.0776 0.3992 2.3289 LAYER dasher_cannon
+TRI ld_black 0.0787 0.3938 2.3156   0.0787 0.3938 2.3344   0.0784 0.3952 2.3228 LAYER dasher_cannon
+TRI ld_black 0.0764 0.4197 2.3329   0.075 0.4125 2.3344   0.0787 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.0776 0.4258 2.3289   0.0764 0.4197 2.3329   0.0787 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.0784 0.4298 2.3228   0.0776 0.4258 2.3289   0.0787 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.0787 0.4313 2.3156   0.0784 0.4298 2.3228   0.0787 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4197 2.3329   0.2963 0.4313 2.3344   0.3 0.4125 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2974 0.4258 2.3289   0.2963 0.4313 2.3344   0.2986 0.4197 2.3329 LAYER dasher_cannon
+TRI ld_black 0.2966 0.4298 2.3228   0.2963 0.4313 2.3344   0.2974 0.4258 2.3289 LAYER dasher_cannon
+TRI ld_black 0.2963 0.4313 2.3156   0.2963 0.4313 2.3344   0.2966 0.4298 2.3228 LAYER dasher_cannon
+TRI ld_black 0.2986 0.4053 2.3329   0.3 0.4125 2.3344   0.2963 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2974 0.3992 2.3289   0.2986 0.4053 2.3329   0.2963 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2966 0.3952 2.3228   0.2974 0.3992 2.3289   0.2963 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2963 0.3938 2.3156   0.2966 0.3952 2.3228   0.2963 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4053 2.3329   0.1125 0.4125 2.3344   0.1162 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1151 0.3992 2.3289   0.1139 0.4053 2.3329   0.1162 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1159 0.3952 2.3228   0.1151 0.3992 2.3289   0.1162 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1162 0.3938 2.3156   0.1159 0.3952 2.3228   0.1162 0.3938 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1139 0.4197 2.3329   0.1162 0.4313 2.3344   0.1125 0.4125 2.3344 LAYER dasher_cannon
+TRI ld_black 0.1151 0.4258 2.3289   0.1162 0.4313 2.3344   0.1139 0.4197 2.3329 LAYER dasher_cannon
+TRI ld_black 0.1159 0.4298 2.3228   0.1162 0.4313 2.3344   0.1151 0.4258 2.3289 LAYER dasher_cannon
+TRI ld_black 0.1162 0.4313 2.3156   0.1162 0.4313 2.3344   0.1159 0.4298 2.3228 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4197 2.3329   0.2625 0.4125 2.3344   0.2588 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2599 0.4258 2.3289   0.2611 0.4197 2.3329   0.2588 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2591 0.4298 2.3228   0.2599 0.4258 2.3289   0.2588 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2588 0.4313 2.3156   0.2591 0.4298 2.3228   0.2588 0.4313 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2611 0.4053 2.3329   0.2588 0.3938 2.3344   0.2625 0.4125 2.3344 LAYER dasher_cannon
+TRI ld_black 0.2599 0.3992 2.3289   0.2588 0.3938 2.3344   0.2611 0.4053 2.3329 LAYER dasher_cannon
+TRI ld_black 0.2591 0.3952 2.3228   0.2588 0.3938 2.3344   0.2599 0.3992 2.3289 LAYER dasher_cannon
+TRI ld_black 0.2588 0.3938 2.3156   0.2588 0.3938 2.3344   0.2591 0.3952 2.3228 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 2.3344   0.1139 0.4053 2.3329   0.0764 0.4053 2.3329   0.075 0.4125 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4053 2.3329   0.1151 0.3992 2.3289   0.0776 0.3992 2.3289   0.0764 0.4053 2.3329 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.3992 2.3289   0.1159 0.3952 2.3228   0.0784 0.3952 2.3228   0.0776 0.3992 2.3289 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.3952 2.3228   0.1162 0.3938 2.3156   0.0787 0.3938 2.3156   0.0784 0.3952 2.3228 LAYER dasher_cannon
+QUAD ld_black 0.1125 0.4125 2.3344   0.075 0.4125 2.3344   0.0764 0.4197 2.3329   0.1139 0.4197 2.3329 LAYER dasher_cannon
+QUAD ld_black 0.1139 0.4197 2.3329   0.0764 0.4197 2.3329   0.0776 0.4258 2.3289   0.1151 0.4258 2.3289 LAYER dasher_cannon
+QUAD ld_black 0.1151 0.4258 2.3289   0.0776 0.4258 2.3289   0.0784 0.4298 2.3228   0.1159 0.4298 2.3228 LAYER dasher_cannon
+QUAD ld_black 0.1159 0.4298 2.3228   0.0784 0.4298 2.3228   0.0787 0.4313 2.3156   0.1162 0.4313 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 2.3344   0.2611 0.4197 2.3329   0.2986 0.4197 2.3329   0.3 0.4125 2.3344 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4197 2.3329   0.2599 0.4258 2.3289   0.2974 0.4258 2.3289   0.2986 0.4197 2.3329 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.4258 2.3289   0.2591 0.4298 2.3228   0.2966 0.4298 2.3228   0.2974 0.4258 2.3289 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.4298 2.3228   0.2588 0.4313 2.3156   0.2963 0.4313 2.3156   0.2966 0.4298 2.3228 LAYER dasher_cannon
+QUAD ld_black 0.2625 0.4125 2.3344   0.3 0.4125 2.3344   0.2986 0.4053 2.3329   0.2611 0.4053 2.3329 LAYER dasher_cannon
+QUAD ld_black 0.2611 0.4053 2.3329   0.2986 0.4053 2.3329   0.2974 0.3992 2.3289   0.2599 0.3992 2.3289 LAYER dasher_cannon
+QUAD ld_black 0.2599 0.3992 2.3289   0.2974 0.3992 2.3289   0.2966 0.3952 2.3228   0.2591 0.3952 2.3228 LAYER dasher_cannon
+QUAD ld_black 0.2591 0.3952 2.3228   0.2966 0.3952 2.3228   0.2963 0.3938 2.3156   0.2588 0.3938 2.3156 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.2739 2.55   0.1875 0.2625 2.55   0.1875 0.3 2.55   0.1444 0.3086 2.55 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.3064 2.55   0.1301 0.2739 2.55   0.1444 0.3086 2.55   0.108 0.333 2.55 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.3551 2.55   0.0814 0.3064 2.55   0.108 0.333 2.55   0.0836 0.3694 2.55 LAYER dasher_cannon
+QUAD ld_black 0.0375 0.4125 2.55   0.0489 0.3551 2.55   0.0836 0.3694 2.55   0.075 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_black 0.0489 0.4699 2.55   0.0375 0.4125 2.55   0.075 0.4125 2.55   0.0836 0.4556 2.55 LAYER dasher_cannon
+QUAD ld_black 0.0814 0.5186 2.55   0.0489 0.4699 2.55   0.0836 0.4556 2.55   0.108 0.492 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1301 0.5511 2.55   0.0814 0.5186 2.55   0.108 0.492 2.55   0.1444 0.5164 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.5625 2.55   0.1301 0.5511 2.55   0.1444 0.5164 2.55   0.1875 0.525 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.5511 2.55   0.1875 0.5625 2.55   0.1875 0.525 2.55   0.2306 0.5164 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.5186 2.55   0.2449 0.5511 2.55   0.2306 0.5164 2.55   0.267 0.492 2.55 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.4699 2.55   0.2936 0.5186 2.55   0.267 0.492 2.55   0.2914 0.4556 2.55 LAYER dasher_cannon
+QUAD ld_black 0.3375 0.4125 2.55   0.3261 0.4699 2.55   0.2914 0.4556 2.55   0.3 0.4125 2.55 LAYER dasher_cannon
+QUAD ld_black 0.3261 0.3551 2.55   0.3375 0.4125 2.55   0.3 0.4125 2.55   0.2914 0.3694 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2936 0.3064 2.55   0.3261 0.3551 2.55   0.2914 0.3694 2.55   0.267 0.333 2.55 LAYER dasher_cannon
+QUAD ld_black 0.2449 0.2739 2.55   0.2936 0.3064 2.55   0.267 0.333 2.55   0.2306 0.3086 2.55 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.2625 2.55   0.2449 0.2739 2.55   0.2306 0.3086 2.55   0.1875 0.3 2.55 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.2063 0.6 0.8063   0.2048 0.6 0.8134 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.2048 0.6 0.8134   0.2008 0.6 0.8195 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.2008 0.6 0.8195   0.1947 0.6 0.8236 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.1947 0.6 0.8236   0.1875 0.6 0.825 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.1875 0.6 0.825   0.1803 0.6 0.8236 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.1803 0.6 0.8236   0.1742 0.6 0.8195 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.1742 0.6 0.8195   0.1702 0.6 0.8134 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.8063   0.1702 0.6 0.8134   0.1688 0.6 0.8063 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.2048 0.6 0.6866   0.2063 0.6 0.6938 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.2008 0.6 0.6805   0.2048 0.6 0.6866 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1947 0.6 0.6764   0.2008 0.6 0.6805 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1875 0.6 0.675   0.1947 0.6 0.6764 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1803 0.6 0.6764   0.1875 0.6 0.675 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1742 0.6 0.6805   0.1803 0.6 0.6764 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1702 0.6 0.6866   0.1742 0.6 0.6805 LAYER dasher_cannon
+TRI ld_black 0.1875 0.6 0.6938   0.1688 0.6 0.6938   0.1702 0.6 0.6866 LAYER dasher_cannon
+QUAD ld_black 0.2048 0.6 0.8134   0.2063 0.6 0.8063   0.2063 0.675 0.8063   0.2048 0.675 0.8134 LAYER dasher_cannon
+QUAD ld_black 0.2008 0.6 0.8195   0.2048 0.6 0.8134   0.2048 0.675 0.8134   0.2008 0.675 0.8195 LAYER dasher_cannon
+QUAD ld_black 0.1947 0.6 0.8236   0.2008 0.6 0.8195   0.2008 0.675 0.8195   0.1947 0.675 0.8236 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.6 0.825   0.1947 0.6 0.8236   0.1947 0.675 0.8236   0.1875 0.675 0.825 LAYER dasher_cannon
+QUAD ld_black 0.1803 0.6 0.8236   0.1875 0.6 0.825   0.1875 0.675 0.825   0.1803 0.675 0.8236 LAYER dasher_cannon
+QUAD ld_black 0.1742 0.6 0.8195   0.1803 0.6 0.8236   0.1803 0.675 0.8236   0.1742 0.675 0.8195 LAYER dasher_cannon
+QUAD ld_black 0.1702 0.6 0.8134   0.1742 0.6 0.8195   0.1742 0.675 0.8195   0.1702 0.675 0.8134 LAYER dasher_cannon
+QUAD ld_black 0.1688 0.6 0.8063   0.1702 0.6 0.8134   0.1702 0.675 0.8134   0.1688 0.675 0.8063 LAYER dasher_cannon
+QUAD ld_black 0.2048 0.6 0.6866   0.2048 0.675 0.6866   0.2063 0.675 0.6938   0.2063 0.6 0.6938 LAYER dasher_cannon
+QUAD ld_black 0.2008 0.6 0.6805   0.2008 0.675 0.6805   0.2048 0.675 0.6866   0.2048 0.6 0.6866 LAYER dasher_cannon
+QUAD ld_black 0.1947 0.6 0.6764   0.1947 0.675 0.6764   0.2008 0.675 0.6805   0.2008 0.6 0.6805 LAYER dasher_cannon
+QUAD ld_black 0.1875 0.6 0.675   0.1875 0.675 0.675   0.1947 0.675 0.6764   0.1947 0.6 0.6764 LAYER dasher_cannon
+QUAD ld_black 0.1803 0.6 0.6764   0.1803 0.675 0.6764   0.1875 0.675 0.675   0.1875 0.6 0.675 LAYER dasher_cannon
+QUAD ld_black 0.1742 0.6 0.6805   0.1742 0.675 0.6805   0.1803 0.675 0.6764   0.1803 0.6 0.6764 LAYER dasher_cannon
+QUAD ld_black 0.1702 0.6 0.6866   0.1702 0.675 0.6866   0.1742 0.675 0.6805   0.1742 0.6 0.6805 LAYER dasher_cannon
+QUAD ld_black 0.1688 0.6 0.6938   0.1688 0.675 0.6938   0.1702 0.675 0.6866   0.1702 0.6 0.6866 LAYER dasher_cannon
+QUAD ld_black 0.2063 0.6 0.8063   0.1688 0.6 0.8063   0.1688 0.6 0.6938   0.2063 0.6 0.6938 LAYER dasher_cannon
+QUAD ld_black 0.2063 0.6 0.6938   0.2063 0.675 0.6938   0.2063 0.675 0.8063   0.2063 0.6 0.8063 LAYER dasher_cannon
+QUAD ld_black 0.1688 0.6 0.8063   0.1688 0.675 0.8063   0.1688 0.675 0.6938   0.1688 0.6 0.6938 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 0.375   0.375 0.6 1.125   0.3 0.6 1.125   0.3 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0 0.6 1.125   0 0.6 0.375   0.075 0.6 0.375   0.075 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0.075 0.6 1.125   0.075 0.6 1.05   0.3 0.6 1.05   0.3 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0.3 0.6 0.375   0.3 0.6 0.45   0.075 0.6 0.45   0.075 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 1.125   0.375 0.675 1.125   0 0.675 1.125   0 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.6 0.375   0 0.675 0.375   0.375 0.675 0.375   0.375 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0.075 0.6 1.05   0.075 0.675 1.05   0.3 0.675 1.05   0.3 0.6 1.05 LAYER dasher_cannon
+QUAD ld_black 0.3 0.6 0.45   0.3 0.675 0.45   0.075 0.675 0.45   0.075 0.6 0.45 LAYER dasher_cannon
+QUAD ld_black 0.375 0.675 1.125   0.375 0.75 1.125   0.3 0.75 1.125   0.3 0.675 1.125 LAYER dasher_cannon
+QUAD ld_black 0.3 0.675 0.375   0.3 0.75 0.375   0.375 0.75 0.375   0.375 0.675 0.375 LAYER dasher_cannon
+QUAD ld_black 0.225 0.675 1.125   0.225 0.75 1.125   0.15 0.75 1.125   0.15 0.675 1.125 LAYER dasher_cannon
+QUAD ld_black 0.15 0.675 0.375   0.15 0.75 0.375   0.225 0.75 0.375   0.225 0.675 0.375 LAYER dasher_cannon
+QUAD ld_black 0.075 0.675 1.125   0.075 0.75 1.125   0 0.75 1.125   0 0.675 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.675 0.375   0 0.75 0.375   0.075 0.75 0.375   0.075 0.675 0.375 LAYER dasher_cannon
+QUAD ld_black 0.3 0.675 1.125   0.3 0.675 1.05   0.075 0.675 1.05   0.075 0.675 1.125 LAYER dasher_cannon
+QUAD ld_black 0.075 0.675 0.375   0.075 0.675 0.45   0.3 0.675 0.45   0.3 0.675 0.375 LAYER dasher_cannon
+QUAD ld_black 0.225 0.675 0.45   0.225 0.675 1.05   0.15 0.675 1.05   0.15 0.675 0.45 LAYER dasher_cannon
+QUAD ld_black 0.375 0.6 0.375   0.375 0.75 0.375   0.375 0.75 1.125   0.375 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0.3 0.6 1.125   0.3 0.75 1.125   0.3 0.75 0.375   0.3 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0.225 0.675 0.375   0.225 0.75 0.375   0.225 0.75 1.125   0.225 0.675 1.125 LAYER dasher_cannon
+QUAD ld_black 0.15 0.675 1.125   0.15 0.75 1.125   0.15 0.75 0.375   0.15 0.675 0.375 LAYER dasher_cannon
+QUAD ld_black 0.075 0.6 0.375   0.075 0.75 0.375   0.075 0.75 1.125   0.075 0.6 1.125 LAYER dasher_cannon
+QUAD ld_black 0 0.6 1.125   0 0.75 1.125   0 0.75 0.375   0 0.6 0.375 LAYER dasher_cannon
+QUAD ld_black 0.375 0.75 1.125   0.375 0.75 0.375   0.3 0.75 0.375   0.3 0.75 1.125 LAYER dasher_cannon
+QUAD ld_black 0.225 0.75 1.125   0.225 0.75 0.375   0.15 0.75 0.375   0.15 0.75 1.125 LAYER dasher_cannon
+QUAD ld_black 0.075 0.75 1.125   0.075 0.75 0.375   0 0.75 0.375   0 0.75 1.125 LAYER dasher_cannon
+

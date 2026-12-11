@@ -1,0 +1,17 @@
+﻿# Imported from LDraw: Crawfish.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER crawfish
+LAYER crawfish_hull_center
+LAYER crawfish_hull_side
+LAYER crawfish_hull_topbottom
+
+# --- Preserved External Sub-Model References (5) ---
+REF Crawfish_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER crawfish_hull_center
+REF Crawfish_Hull_Side.tdcad POS -1.8 -2 -14.4 ROT 0 0 90 LAYER crawfish_hull_side
+REF Crawfish_Hull_TopBottom.tdcad POS 5 -1.8 -10.4 ROT 0 0 -180 LAYER crawfish_hull_topbottom
+REF Crawfish_Hull_Side.tdcad POS 7.8 2 -14.4 ROT 0 0 -90 LAYER crawfish_hull_side
+REF Crawfish_Hull_TopBottom.tdcad POS 1 1.8 -10.4 LAYER crawfish_hull_topbottom
+

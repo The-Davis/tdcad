@@ -1,0 +1,23 @@
+﻿# Imported from LDraw: Squid.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER squid
+LAYER squid_hull_back_side
+LAYER squid_hull_back_topbottom
+LAYER squid_hull_center
+LAYER squid_hull_front_side
+LAYER squid_hull_front_topbottom
+
+# --- Preserved External Sub-Model References (9) ---
+REF Squid_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER squid_hull_center
+REF Squid_Hull_Back_TopBottom.tdcad POS 1 -4.8 -153.2 ROT 180 0 0 LAYER squid_hull_back_topbottom
+REF Squid_Hull_Back_Side.tdcad POS -11.8 -2 -159.2 ROT 0 0 90 LAYER squid_hull_back_side
+REF Squid_Hull_Back_Side.tdcad POS 13.8 -2 -159.2 ROT 0 0 -90 LAYER squid_hull_back_side
+REF Squid_Hull_Back_TopBottom.tdcad POS 1 0.8 -153.2 ROT 180 0 -180 LAYER squid_hull_back_topbottom
+REF Squid_Hull_Front_TopBottom.tdcad POS 0 -7.2 -67.6 ROT 0 0 -180 LAYER squid_hull_front_topbottom
+REF Squid_Hull_Front_Side.tdcad POS 17.8 -5 -46.6 ROT 0 0 -90 LAYER squid_hull_front_side
+REF Squid_Hull_Front_Side.tdcad POS -15.8 1 -46.6 ROT 0 0 90 LAYER squid_hull_front_side
+REF Squid_Hull_Front_TopBottom.tdcad POS 2 2.8 -67.6 LAYER squid_hull_front_topbottom
+

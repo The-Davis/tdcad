@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: Crab.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER crab
+LAYER crab_hull_center
+LAYER crab_hull_side_back
+LAYER crab_hull_side_front
+LAYER crab_hull_topbottom
+
+# --- Preserved External Sub-Model References (7) ---
+REF Crab_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER crab_hull_center
+REF Crab_Hull_Side_Front.tdcad POS -22.8 0 -21.4 ROT 0 0 90 LAYER crab_hull_side_front
+REF Crab_Hull_Side_Back.tdcad POS -10.8 2 -90.4 ROT 180 0 -90 LAYER crab_hull_side_back
+REF Crab_Hull_Side_Back.tdcad POS 10.8 2 -76.6 ROT 0 0 -90 LAYER crab_hull_side_back
+REF Crab_Hull_Side_Front.tdcad POS 22.8 2 -21.4 ROT 0 0 -90 LAYER crab_hull_side_front
+REF Crab_Hull_TopBottom.tdcad POS 0 -0.8 -9.4 ROT 0 0 -180 LAYER crab_hull_topbottom
+REF Crab_Hull_TopBottom.tdcad POS 0 2.8 -9.4 LAYER crab_hull_topbottom
+

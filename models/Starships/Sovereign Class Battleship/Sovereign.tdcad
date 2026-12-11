@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: Sovereign.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER sovereign
+LAYER sovereign_bridge
+LAYER sovereign_hull_bottom
+LAYER sovereign_hull_center
+LAYER sovereign_hull_side
+LAYER sovereign_hull_top
+
+# --- Preserved External Sub-Model References (6) ---
+REF Sovereign_Hull_Center.tdcad POS 1 -5.6 16 ROT 90 0 0 LAYER sovereign_hull_center
+REF Sovereign_Hull_Bottom.tdcad POS -8 -7.2 0 ROT 0 0 -180 LAYER sovereign_hull_bottom
+REF Sovereign_Hull_Side.tdcad POS -6.8 -3.6 15 ROT 0 0 90 LAYER sovereign_hull_side
+REF Sovereign_Hull_Side.tdcad POS -1.2 -3.6 15 ROT 0 0 -90 LAYER sovereign_hull_side
+REF Sovereign_Hull_Top.tdcad POS 0 0 0 LAYER sovereign_hull_top
+REF Sovereign_Bridge.tdcad POS -8 3.2 -27 LAYER sovereign_bridge
+

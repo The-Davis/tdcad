@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: Paladin.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER paladin
+LAYER paladin_axle
+LAYER paladin_cannon_left
+LAYER paladin_cannon_right
+LAYER paladin_chassis
+LAYER paladin_door_side
+LAYER paladin_tire
+LAYER paladin_turret_back
+
+# --- Preserved External Sub-Model References (14) ---
+REF Paladin_Tire.tdcad POS -1.1813 -0.4875 -3.5625 ROT 0 -90 0 LAYER paladin_tire
+REF Paladin_Tire.tdcad POS 1.1813 -0.4875 -2.8125 ROT 0 90 0 LAYER paladin_tire
+REF Paladin_Tire.tdcad POS -1.1813 -0.4875 3.1875 ROT 0 -90 0 LAYER paladin_tire
+REF Paladin_Tire.tdcad POS 1.1813 -0.4875 3.9375 ROT 0 90 0 LAYER paladin_tire
+REF Paladin_Axle.tdcad POS -1.6875 -0.1125 -4.0125 ROT 180 0 -180 LAYER paladin_axle
+REF Paladin_Axle.tdcad POS 1.6875 -0.1125 -2.3625 LAYER paladin_axle
+REF Paladin_Axle.tdcad POS -1.6875 -0.1125 2.7375 ROT 180 0 -180 LAYER paladin_axle
+REF Paladin_Axle.tdcad POS 1.6875 -0.1125 4.3875 LAYER paladin_axle
+REF Paladin_Cannon_Left.tdcad POS 2.25 0.975 4.0125 ROT 90 0 90 LAYER paladin_cannon_left
+REF Paladin_Chassis.tdcad POS 0 0 0 LAYER paladin_chassis
+REF Paladin_Door_Side.tdcad POS -1.7063 1.2938 0.1875 ROT 75 -90 0 LAYER paladin_door_side
+REF Paladin_Door_Side.tdcad POS 1.7063 1.2938 0.1875 ROT 75 90 0 LAYER paladin_door_side
+REF Paladin_Cannon_Right.tdcad POS -2.25 2.475 4.0125 ROT 90 0 -90 LAYER paladin_cannon_right
+REF Paladin_Turret_Back.tdcad POS -0.1875 1.65 -3.5625 LAYER paladin_turret_back
+

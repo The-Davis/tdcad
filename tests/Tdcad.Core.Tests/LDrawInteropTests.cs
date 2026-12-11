@@ -1168,7 +1168,7 @@ public class LDrawInteropTests
 
             // Verify both repository Valkyrie root models replaced the 4 legacy LEGO tail REFs with the 2 modernized gull-wing tails.
             string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
-            string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+            string valkDir = Path.Combine(repoRoot, "models", "Aerospace", "Fighters", "F-9 Carrier Fighter - Valkyrie");
             foreach (string rootName in new[] { "Valkyrie.tdcad", "Valkyrie with Landing Gear down.tdcad" })
             {
                 string rootPath = Path.Combine(valkDir, rootName);
@@ -1247,16 +1247,16 @@ public class LDrawInteropTests
 
             // Verify repository root models reference modernized body variants + IS nose lasers instead of legacy Body/Wing_Tip
             string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
-            string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+            string valkDir = Path.Combine(repoRoot, "models", "Aerospace", "Fighters", "F-9 Carrier Fighter - Valkyrie");
 
             var rootFlight = TdcadParser.Parse(File.ReadAllText(Path.Combine(valkDir, "Valkyrie.tdcad")), Path.Combine(valkDir, "Valkyrie.tdcad"));
             Assert.Empty(rootFlight.Diagnostics);
             var flightRefs = rootFlight.Lines.Select(l => l.Element).OfType<RefElement>().Select(r => r.Target).ToList();
             Assert.Contains(ValkyrieBodyBuilder.BodyFlightFileName, flightRefs);
-            Assert.Equal(2, flightRefs.Count(t => t == "../../Weapons/IS_WingMediumLaser.tdcad"));
+            Assert.Equal(2, flightRefs.Count(t => t == "../../../Weapons/IS_WingMediumLaser.tdcad"));
             Assert.Equal(4, flightRefs.Count(t => t == "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad"));
             Assert.Equal(2, flightRefs.Count(t => t == ValkyrieApocalypseBuilder.ApocalypseFileName));
-            Assert.Single(flightRefs, t => t == "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
+            Assert.Single(flightRefs, t => t == "../../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
             Assert.DoesNotContain("Valkyrie_Body.tdcad", flightRefs);
             Assert.DoesNotContain("Valkyrie_Wing_Tip_Left.tdcad", flightRefs);
             Assert.DoesNotContain("Valkyrie_Wing_Tip_Right.tdcad", flightRefs);
@@ -1268,8 +1268,8 @@ public class LDrawInteropTests
             Assert.Empty(rootParked.Diagnostics);
             var parkedRefs = rootParked.Lines.Select(l => l.Element).OfType<RefElement>().Select(r => r.Target).ToList();
             Assert.Contains(ValkyrieBodyBuilder.BodyParkedFileName, parkedRefs);
-            Assert.Equal(2, parkedRefs.Count(t => t == "../../Weapons/IS_WingMediumLaser.tdcad"));
-            Assert.Single(parkedRefs, t => t == "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
+            Assert.Equal(2, parkedRefs.Count(t => t == "../../../Weapons/IS_WingMediumLaser.tdcad"));
+            Assert.Single(parkedRefs, t => t == "../../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
             Assert.DoesNotContain("Valkyrie_Body.tdcad", parkedRefs);
             Assert.DoesNotContain("Valkyrie_Wing_Tip_Left.tdcad", parkedRefs);
             Assert.DoesNotContain("Valkyrie_Wing_Tip_Right.tdcad", parkedRefs);
@@ -1379,7 +1379,7 @@ public class LDrawInteropTests
 
             // Verify both repository Valkyrie root assemblies use modernized intake & landing gear REFs
             string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
-            string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+            string valkDir = Path.Combine(repoRoot, "models", "Aerospace", "Fighters", "F-9 Carrier Fighter - Valkyrie");
 
             var flightDoc = TdcadParser.Parse(File.ReadAllText(Path.Combine(valkDir, "Valkyrie.tdcad")), Path.Combine(valkDir, "Valkyrie.tdcad"));
             Assert.Empty(flightDoc.Diagnostics);
@@ -1411,7 +1411,7 @@ public class LDrawInteropTests
     public void ValkyrieFighterRig_SpinsIntakeTurbineAtHighSpeedAndArticulatesGearAndCanopy()
     {
         string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
-        string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+        string valkDir = Path.Combine(repoRoot, "models", "Aerospace", "Fighters", "F-9 Carrier Fighter - Valkyrie");
         if (!Directory.Exists(valkDir)) return;
 
         var rig = new ValkyrieFighterRig(valkDir);
@@ -2552,7 +2552,7 @@ public class LDrawInteropTests
         if (root is null) return;
 
         string ldrawDir = Path.Combine(root, "ldraw");
-        string aircraftDir = Path.Combine(root, "models", "Aircraft");
+        string aircraftDir = Path.Combine(root, "models", "Aerospace", "Fighters");
         Assert.True(File.Exists(Path.Combine(ldrawDir, "parts", "10034.dat")));
 
         // Verify Stingray.dat converts cleanly at 0.01875 minifig scale using extrapolated 10034.dat with zero missing parts
@@ -2605,7 +2605,7 @@ public class LDrawInteropTests
     {
         string tempRoot = Path.Combine(Path.GetTempPath(), $"tdcad_sabutai_mod_{Guid.NewGuid():N}");
         string weaponsDir = Path.Combine(tempRoot, "Weapons");
-        string sabutaiDir = Path.Combine(tempRoot, "Aircraft", "Sabutai");
+        string sabutaiDir = Path.Combine(tempRoot, "Aerospace", "Fighters", "Sabutai");
         try
         {
             var wRep = ClanWeaponBuilder.BuildAllWeapons(weaponsDir);
@@ -2684,8 +2684,8 @@ public class LDrawInteropTests
     {
         string tempRoot = Path.Combine(Path.GetTempPath(), $"tdcad_sparrowhawk_mod_{Guid.NewGuid():N}");
         string weaponsDir = Path.Combine(tempRoot, "Weapons");
-        string piranhaDir = Path.Combine(tempRoot, "Aircraft", "F-16 Piranha Superiority Fighter");
-        string sparrowhawkDir = Path.Combine(tempRoot, "Aircraft", "Sparrowhawk");
+        string piranhaDir = Path.Combine(tempRoot, "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter");
+        string sparrowhawkDir = Path.Combine(tempRoot, "Aerospace", "Fighters", "Sparrowhawk");
         try
         {
             // Seed a local Piranha Hound missile + texture in the isolated temp tree so sibling REF resolution is 100% self-contained

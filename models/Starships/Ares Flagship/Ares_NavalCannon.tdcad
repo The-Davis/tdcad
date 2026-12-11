@@ -1,0 +1,805 @@
+﻿# Imported from LDraw: Ares_NavalCannon.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_blue COLOR #1E5AA8 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER ares_navalcannon
+
+# --- Sub-model / Layer: ares_navalcannon (2 joined blocks, 791 detail faces) ---
+BOX ld_light_gray POS 1 -0.4 1 SIZE 4 0.8 4 LAYER ares_navalcannon
+BOX ld_light_gray POS 1 -0.2728 0.8106 SIZE 0.2 0.4544 0.2211 LAYER ares_navalcannon
+QUAD ld_light_gray 0.4 1.4 5.8   0.4 1.4 6.2   0.3696 1.5531 6.2   0.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3696 1.5531 5.8   0.3696 1.5531 6.2   0.2828 1.6828 6.2   0.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.2828 1.6828 5.8   0.2828 1.6828 6.2   0.1531 1.7696 6.2   0.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.1531 1.7696 5.8   0.1531 1.7696 6.2   0 1.8 6.2   0 1.8 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0 1.8 5.8   0 1.8 6.2   -0.1531 1.7696 6.2   -0.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.1531 1.7696 5.8   -0.1531 1.7696 6.2   -0.2828 1.6828 6.2   -0.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.2828 1.6828 5.8   -0.2828 1.6828 6.2   -0.3696 1.5531 6.2   -0.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3696 1.5531 5.8   -0.3696 1.5531 6.2   -0.4 1.4 6.2   -0.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.4 1.4 5.8   -0.4 1.4 6.2   -0.3696 1.2469 6.2   -0.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3696 1.2469 5.8   -0.3696 1.2469 6.2   -0.2828 1.1172 6.2   -0.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.2828 1.1172 5.8   -0.2828 1.1172 6.2   -0.1531 1.0304 6.2   -0.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.1531 1.0304 5.8   -0.1531 1.0304 6.2   0 1 6.2   0 1 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0 1 5.8   0 1 6.2   0.1531 1.0304 6.2   0.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.1531 1.0304 5.8   0.1531 1.0304 6.2   0.2828 1.1172 6.2   0.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.2828 1.1172 5.8   0.2828 1.1172 6.2   0.3696 1.2469 6.2   0.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3696 1.2469 5.8   0.3696 1.2469 6.2   0.4 1.4 6.2   0.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3062 2.1391 6.2   -0.2296 1.9543 6.2   0 2 6.2   0 2.2 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5657 1.9657 6.2   -0.4243 1.8243 6.2   -0.2296 1.9543 6.2   -0.3062 2.1391 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7391 1.7062 6.2   -0.5543 1.6296 6.2   -0.4243 1.8243 6.2   -0.5657 1.9657 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.8 1.4 6.2   -0.6 1.4 6.2   -0.5543 1.6296 6.2   -0.7391 1.7062 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7391 1.0938 6.2   -0.5543 1.1704 6.2   -0.6 1.4 6.2   -0.8 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5657 0.8343 6.2   -0.4243 0.9757 6.2   -0.5543 1.1704 6.2   -0.7391 1.0938 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3062 0.6609 6.2   -0.2296 0.8457 6.2   -0.4243 0.9757 6.2   -0.5657 0.8343 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.6 6.2   0 0.8 6.2   -0.2296 0.8457 6.2   -0.3062 0.6609 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3062 0.6609 6.2   0.2296 0.8457 6.2   0 0.8 6.2   0 0.6 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5657 0.8343 6.2   0.4243 0.9757 6.2   0.2296 0.8457 6.2   0.3062 0.6609 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7391 1.0938 6.2   0.5543 1.1704 6.2   0.4243 0.9757 6.2   0.5657 0.8343 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.4 6.2   0.6 1.4 6.2   0.5543 1.1704 6.2   0.7391 1.0938 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7391 1.7062 6.2   0.5543 1.6296 6.2   0.6 1.4 6.2   0.8 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5657 1.9657 6.2   0.4243 1.8243 6.2   0.5543 1.6296 6.2   0.7391 1.7062 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3062 2.1391 6.2   0.2296 1.9543 6.2   0.4243 1.8243 6.2   0.5657 1.9657 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2.2 6.2   0 2 6.2   0.2296 1.9543 6.2   0.3062 2.1391 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.2296 1.9543 5.8   0 2 5.8   0 1.8 5.8   -0.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.4243 1.8243 5.8   -0.2296 1.9543 5.8   -0.1531 1.7696 5.8   -0.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5543 1.6296 5.8   -0.4243 1.8243 5.8   -0.2828 1.6828 5.8   -0.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.4 5.8   -0.5543 1.6296 5.8   -0.3696 1.5531 5.8   -0.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5543 1.1704 5.8   -0.6 1.4 5.8   -0.4 1.4 5.8   -0.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.4243 0.9757 5.8   -0.5543 1.1704 5.8   -0.3696 1.2469 5.8   -0.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.2296 0.8457 5.8   -0.4243 0.9757 5.8   -0.2828 1.1172 5.8   -0.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.8 5.8   -0.2296 0.8457 5.8   -0.1531 1.0304 5.8   0 1 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.2296 0.8457 5.8   0 0.8 5.8   0 1 5.8   0.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.4243 0.9757 5.8   0.2296 0.8457 5.8   0.1531 1.0304 5.8   0.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5543 1.1704 5.8   0.4243 0.9757 5.8   0.2828 1.1172 5.8   0.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 1.4 5.8   0.5543 1.1704 5.8   0.3696 1.2469 5.8   0.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5543 1.6296 5.8   0.6 1.4 5.8   0.4 1.4 5.8   0.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.4243 1.8243 5.8   0.5543 1.6296 5.8   0.3696 1.5531 5.8   0.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.2296 1.9543 5.8   0.4243 1.8243 5.8   0.2828 1.6828 5.8   0.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2 5.8   0.2296 1.9543 5.8   0.1531 1.7696 5.8   0 1.8 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 2.3239 6.2   -0.3062 2.1391 6.2   0 2.2 6.2   0 2.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 2.1071 6.2   -0.5657 1.9657 6.2   -0.3062 2.1391 6.2   -0.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.7827 6.2   -0.7391 1.7062 6.2   -0.5657 1.9657 6.2   -0.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.4 6.2   -0.8 1.4 6.2   -0.7391 1.7062 6.2   -0.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.0173 6.2   -0.7391 1.0938 6.2   -0.8 1.4 6.2   -1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 0.6929 6.2   -0.5657 0.8343 6.2   -0.7391 1.0938 6.2   -0.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 0.4761 6.2   -0.3062 0.6609 6.2   -0.5657 0.8343 6.2   -0.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.4 6.2   0 0.6 6.2   -0.3062 0.6609 6.2   -0.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 0.4761 6.2   0.3062 0.6609 6.2   0 0.6 6.2   0 0.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 0.6929 6.2   0.5657 0.8343 6.2   0.3062 0.6609 6.2   0.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.0173 6.2   0.7391 1.0938 6.2   0.5657 0.8343 6.2   0.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 6.2   0.8 1.4 6.2   0.7391 1.0938 6.2   0.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.7827 6.2   0.7391 1.7062 6.2   0.8 1.4 6.2   1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 2.1071 6.2   0.5657 1.9657 6.2   0.7391 1.7062 6.2   0.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 2.3239 6.2   0.3062 2.1391 6.2   0.5657 1.9657 6.2   0.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2.4 6.2   0 2.2 6.2   0.3062 2.1391 6.2   0.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 2.3239 4.3   0 2.4 4.3   0 2.2 4.3   -0.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 2.1071 4.3   -0.3827 2.3239 4.3   -0.3062 2.1391 4.3   -0.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.7827 4.3   -0.7071 2.1071 4.3   -0.5657 1.9657 4.3   -0.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.4 4.3   -0.9239 1.7827 4.3   -0.7391 1.7062 4.3   -0.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.0173 4.3   -1 1.4 4.3   -0.8 1.4 4.3   -0.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 0.6929 4.3   -0.9239 1.0173 4.3   -0.7391 1.0938 4.3   -0.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 0.4761 4.3   -0.7071 0.6929 4.3   -0.5657 0.8343 4.3   -0.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.4 4.3   -0.3827 0.4761 4.3   -0.3062 0.6609 4.3   0 0.6 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 0.4761 4.3   0 0.4 4.3   0 0.6 4.3   0.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 0.6929 4.3   0.3827 0.4761 4.3   0.3062 0.6609 4.3   0.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.0173 4.3   0.7071 0.6929 4.3   0.5657 0.8343 4.3   0.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 4.3   0.9239 1.0173 4.3   0.7391 1.0938 4.3   0.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.7827 4.3   1 1.4 4.3   0.8 1.4 4.3   0.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 2.1071 4.3   0.9239 1.7827 4.3   0.7391 1.7062 4.3   0.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 2.3239 4.3   0.7071 2.1071 4.3   0.5657 1.9657 4.3   0.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2.4 4.3   0.3827 2.3239 4.3   0.3062 2.1391 4.3   0 2.2 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.4 3.8   0.7391 1.7062 3.8   0.7391 1.7062 4.3   0.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7391 1.7062 3.8   0.5657 1.9657 3.8   0.5657 1.9657 4.3   0.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5657 1.9657 3.8   0.3062 2.1391 3.8   0.3062 2.1391 4.3   0.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3062 2.1391 3.8   0 2.2 3.8   0 2.2 4.3   0.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2.2 3.8   -0.3062 2.1391 3.8   -0.3062 2.1391 4.3   0 2.2 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3062 2.1391 3.8   -0.5657 1.9657 3.8   -0.5657 1.9657 4.3   -0.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5657 1.9657 3.8   -0.7391 1.7062 3.8   -0.7391 1.7062 4.3   -0.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7391 1.7062 3.8   -0.8 1.4 3.8   -0.8 1.4 4.3   -0.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.8 1.4 3.8   -0.7391 1.0938 3.8   -0.7391 1.0938 4.3   -0.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7391 1.0938 3.8   -0.5657 0.8343 3.8   -0.5657 0.8343 4.3   -0.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.5657 0.8343 3.8   -0.3062 0.6609 3.8   -0.3062 0.6609 4.3   -0.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3062 0.6609 3.8   0 0.6 3.8   0 0.6 4.3   -0.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.6 3.8   0.3062 0.6609 3.8   0.3062 0.6609 4.3   0 0.6 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3062 0.6609 3.8   0.5657 0.8343 3.8   0.5657 0.8343 4.3   0.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.5657 0.8343 3.8   0.7391 1.0938 3.8   0.7391 1.0938 4.3   0.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7391 1.0938 3.8   0.8 1.4 3.8   0.8 1.4 4.3   0.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 4.3   0.9239 1.7827 4.3   0.9239 1.7827 6.2   1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.7827 4.3   0.7071 2.1071 4.3   0.7071 2.1071 6.2   0.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 2.1071 4.3   0.3827 2.3239 4.3   0.3827 2.3239 6.2   0.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 2.3239 4.3   0 2.4 4.3   0 2.4 6.2   0.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 2.4 4.3   -0.3827 2.3239 4.3   -0.3827 2.3239 6.2   0 2.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 2.3239 4.3   -0.7071 2.1071 4.3   -0.7071 2.1071 6.2   -0.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 2.1071 4.3   -0.9239 1.7827 4.3   -0.9239 1.7827 6.2   -0.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.7827 4.3   -1 1.4 4.3   -1 1.4 6.2   -0.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.4 4.3   -0.9239 1.0173 4.3   -0.9239 1.0173 6.2   -1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.9239 1.0173 4.3   -0.7071 0.6929 4.3   -0.7071 0.6929 6.2   -0.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.7071 0.6929 4.3   -0.3827 0.4761 4.3   -0.3827 0.4761 6.2   -0.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray -0.3827 0.4761 4.3   0 0.4 4.3   0 0.4 6.2   -0.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0 0.4 4.3   0.3827 0.4761 4.3   0.3827 0.4761 6.2   0 0.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.3827 0.4761 4.3   0.7071 0.6929 4.3   0.7071 0.6929 6.2   0.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.7071 0.6929 4.3   0.9239 1.0173 4.3   0.9239 1.0173 6.2   0.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9239 1.0173 4.3   1 1.4 4.3   1 1.4 6.2   0.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.4 1.4 5.8   2.4 1.4 6.2   2.3696 1.5531 6.2   2.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3696 1.5531 5.8   2.3696 1.5531 6.2   2.2828 1.6828 6.2   2.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.2828 1.6828 5.8   2.2828 1.6828 6.2   2.1531 1.7696 6.2   2.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.1531 1.7696 5.8   2.1531 1.7696 6.2   2 1.8 6.2   2 1.8 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2 1.8 5.8   2 1.8 6.2   1.8469 1.7696 6.2   1.8469 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.8469 1.7696 5.8   1.8469 1.7696 6.2   1.7172 1.6828 6.2   1.7172 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.7172 1.6828 5.8   1.7172 1.6828 6.2   1.6304 1.5531 6.2   1.6304 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6304 1.5531 5.8   1.6304 1.5531 6.2   1.6 1.4 6.2   1.6 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6 1.4 5.8   1.6 1.4 6.2   1.6304 1.2469 6.2   1.6304 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6304 1.2469 5.8   1.6304 1.2469 6.2   1.7172 1.1172 6.2   1.7172 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.7172 1.1172 5.8   1.7172 1.1172 6.2   1.8469 1.0304 6.2   1.8469 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.8469 1.0304 5.8   1.8469 1.0304 6.2   2 1 6.2   2 1 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2 1 5.8   2 1 6.2   2.1531 1.0304 6.2   2.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.1531 1.0304 5.8   2.1531 1.0304 6.2   2.2828 1.1172 6.2   2.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.2828 1.1172 5.8   2.2828 1.1172 6.2   2.3696 1.2469 6.2   2.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3696 1.2469 5.8   2.3696 1.2469 6.2   2.4 1.4 6.2   2.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6938 2.1391 6.2   1.7704 1.9543 6.2   2 2 6.2   2 2.2 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4343 1.9657 6.2   1.5757 1.8243 6.2   1.7704 1.9543 6.2   1.6938 2.1391 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2609 1.7062 6.2   1.4457 1.6296 6.2   1.5757 1.8243 6.2   1.4343 1.9657 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4 6.2   1.4 1.4 6.2   1.4457 1.6296 6.2   1.2609 1.7062 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2609 1.0938 6.2   1.4457 1.1704 6.2   1.4 1.4 6.2   1.2 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4343 0.8343 6.2   1.5757 0.9757 6.2   1.4457 1.1704 6.2   1.2609 1.0938 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6938 0.6609 6.2   1.7704 0.8457 6.2   1.5757 0.9757 6.2   1.4343 0.8343 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.6 6.2   2 0.8 6.2   1.7704 0.8457 6.2   1.6938 0.6609 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3062 0.6609 6.2   2.2296 0.8457 6.2   2 0.8 6.2   2 0.6 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5657 0.8343 6.2   2.4243 0.9757 6.2   2.2296 0.8457 6.2   2.3062 0.6609 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7391 1.0938 6.2   2.5543 1.1704 6.2   2.4243 0.9757 6.2   2.5657 0.8343 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.8 1.4 6.2   2.6 1.4 6.2   2.5543 1.1704 6.2   2.7391 1.0938 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7391 1.7062 6.2   2.5543 1.6296 6.2   2.6 1.4 6.2   2.8 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5657 1.9657 6.2   2.4243 1.8243 6.2   2.5543 1.6296 6.2   2.7391 1.7062 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3062 2.1391 6.2   2.2296 1.9543 6.2   2.4243 1.8243 6.2   2.5657 1.9657 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2.2 6.2   2 2 6.2   2.2296 1.9543 6.2   2.3062 2.1391 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.7704 1.9543 5.8   2 2 5.8   2 1.8 5.8   1.8469 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.5757 1.8243 5.8   1.7704 1.9543 5.8   1.8469 1.7696 5.8   1.7172 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4457 1.6296 5.8   1.5757 1.8243 5.8   1.7172 1.6828 5.8   1.6304 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 1.4 5.8   1.4457 1.6296 5.8   1.6304 1.5531 5.8   1.6 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4457 1.1704 5.8   1.4 1.4 5.8   1.6 1.4 5.8   1.6304 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.5757 0.9757 5.8   1.4457 1.1704 5.8   1.6304 1.2469 5.8   1.7172 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.7704 0.8457 5.8   1.5757 0.9757 5.8   1.7172 1.1172 5.8   1.8469 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.8 5.8   1.7704 0.8457 5.8   1.8469 1.0304 5.8   2 1 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.2296 0.8457 5.8   2 0.8 5.8   2 1 5.8   2.1531 1.0304 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.4243 0.9757 5.8   2.2296 0.8457 5.8   2.1531 1.0304 5.8   2.2828 1.1172 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5543 1.1704 5.8   2.4243 0.9757 5.8   2.2828 1.1172 5.8   2.3696 1.2469 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.4 5.8   2.5543 1.1704 5.8   2.3696 1.2469 5.8   2.4 1.4 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5543 1.6296 5.8   2.6 1.4 5.8   2.4 1.4 5.8   2.3696 1.5531 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.4243 1.8243 5.8   2.5543 1.6296 5.8   2.3696 1.5531 5.8   2.2828 1.6828 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.2296 1.9543 5.8   2.4243 1.8243 5.8   2.2828 1.6828 5.8   2.1531 1.7696 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2 5.8   2.2296 1.9543 5.8   2.1531 1.7696 5.8   2 1.8 5.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 2.3239 6.2   1.6938 2.1391 6.2   2 2.2 6.2   2 2.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 2.1071 6.2   1.4343 1.9657 6.2   1.6938 2.1391 6.2   1.6173 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.7827 6.2   1.2609 1.7062 6.2   1.4343 1.9657 6.2   1.2929 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 6.2   1.2 1.4 6.2   1.2609 1.7062 6.2   1.0761 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.0173 6.2   1.2609 1.0938 6.2   1.2 1.4 6.2   1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 0.6929 6.2   1.4343 0.8343 6.2   1.2609 1.0938 6.2   1.0761 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 0.4761 6.2   1.6938 0.6609 6.2   1.4343 0.8343 6.2   1.2929 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.4 6.2   2 0.6 6.2   1.6938 0.6609 6.2   1.6173 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 0.4761 6.2   2.3062 0.6609 6.2   2 0.6 6.2   2 0.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 0.6929 6.2   2.5657 0.8343 6.2   2.3062 0.6609 6.2   2.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.0173 6.2   2.7391 1.0938 6.2   2.5657 0.8343 6.2   2.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.4 6.2   2.8 1.4 6.2   2.7391 1.0938 6.2   2.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.7827 6.2   2.7391 1.7062 6.2   2.8 1.4 6.2   3 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 2.1071 6.2   2.5657 1.9657 6.2   2.7391 1.7062 6.2   2.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 2.3239 6.2   2.3062 2.1391 6.2   2.5657 1.9657 6.2   2.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2.4 6.2   2 2.2 6.2   2.3062 2.1391 6.2   2.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 2.3239 4.3   2 2.4 4.3   2 2.2 4.3   1.6938 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 2.1071 4.3   1.6173 2.3239 4.3   1.6938 2.1391 4.3   1.4343 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.7827 4.3   1.2929 2.1071 4.3   1.4343 1.9657 4.3   1.2609 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 4.3   1.0761 1.7827 4.3   1.2609 1.7062 4.3   1.2 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.0173 4.3   1 1.4 4.3   1.2 1.4 4.3   1.2609 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 0.6929 4.3   1.0761 1.0173 4.3   1.2609 1.0938 4.3   1.4343 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 0.4761 4.3   1.2929 0.6929 4.3   1.4343 0.8343 4.3   1.6938 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.4 4.3   1.6173 0.4761 4.3   1.6938 0.6609 4.3   2 0.6 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 0.4761 4.3   2 0.4 4.3   2 0.6 4.3   2.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 0.6929 4.3   2.3827 0.4761 4.3   2.3062 0.6609 4.3   2.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.0173 4.3   2.7071 0.6929 4.3   2.5657 0.8343 4.3   2.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.4 4.3   2.9239 1.0173 4.3   2.7391 1.0938 4.3   2.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.7827 4.3   3 1.4 4.3   2.8 1.4 4.3   2.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 2.1071 4.3   2.9239 1.7827 4.3   2.7391 1.7062 4.3   2.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 2.3239 4.3   2.7071 2.1071 4.3   2.5657 1.9657 4.3   2.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2.4 4.3   2.3827 2.3239 4.3   2.3062 2.1391 4.3   2 2.2 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.8 1.4 3.8   2.7391 1.7062 3.8   2.7391 1.7062 4.3   2.8 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7391 1.7062 3.8   2.5657 1.9657 3.8   2.5657 1.9657 4.3   2.7391 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5657 1.9657 3.8   2.3062 2.1391 3.8   2.3062 2.1391 4.3   2.5657 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3062 2.1391 3.8   2 2.2 3.8   2 2.2 4.3   2.3062 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2.2 3.8   1.6938 2.1391 3.8   1.6938 2.1391 4.3   2 2.2 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6938 2.1391 3.8   1.4343 1.9657 3.8   1.4343 1.9657 4.3   1.6938 2.1391 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4343 1.9657 3.8   1.2609 1.7062 3.8   1.2609 1.7062 4.3   1.4343 1.9657 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2609 1.7062 3.8   1.2 1.4 3.8   1.2 1.4 4.3   1.2609 1.7062 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4 3.8   1.2609 1.0938 3.8   1.2609 1.0938 4.3   1.2 1.4 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2609 1.0938 3.8   1.4343 0.8343 3.8   1.4343 0.8343 4.3   1.2609 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4343 0.8343 3.8   1.6938 0.6609 3.8   1.6938 0.6609 4.3   1.4343 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6938 0.6609 3.8   2 0.6 3.8   2 0.6 4.3   1.6938 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.6 3.8   2.3062 0.6609 3.8   2.3062 0.6609 4.3   2 0.6 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3062 0.6609 3.8   2.5657 0.8343 3.8   2.5657 0.8343 4.3   2.3062 0.6609 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.5657 0.8343 3.8   2.7391 1.0938 3.8   2.7391 1.0938 4.3   2.5657 0.8343 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7391 1.0938 3.8   2.8 1.4 3.8   2.8 1.4 4.3   2.7391 1.0938 4.3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.4 4.3   2.9239 1.7827 4.3   2.9239 1.7827 6.2   3 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.7827 4.3   2.7071 2.1071 4.3   2.7071 2.1071 6.2   2.9239 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 2.1071 4.3   2.3827 2.3239 4.3   2.3827 2.3239 6.2   2.7071 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 2.3239 4.3   2 2.4 4.3   2 2.4 6.2   2.3827 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 2.4 4.3   1.6173 2.3239 4.3   1.6173 2.3239 6.2   2 2.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 2.3239 4.3   1.2929 2.1071 4.3   1.2929 2.1071 6.2   1.6173 2.3239 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 2.1071 4.3   1.0761 1.7827 4.3   1.0761 1.7827 6.2   1.2929 2.1071 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.7827 4.3   1 1.4 4.3   1 1.4 6.2   1.0761 1.7827 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1 1.4 4.3   1.0761 1.0173 4.3   1.0761 1.0173 6.2   1 1.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.0761 1.0173 4.3   1.2929 0.6929 4.3   1.2929 0.6929 6.2   1.0761 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2929 0.6929 4.3   1.6173 0.4761 4.3   1.6173 0.4761 6.2   1.2929 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.6173 0.4761 4.3   2 0.4 4.3   2 0.4 6.2   1.6173 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2 0.4 4.3   2.3827 0.4761 4.3   2.3827 0.4761 6.2   2 0.4 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.3827 0.4761 4.3   2.7071 0.6929 4.3   2.7071 0.6929 6.2   2.3827 0.4761 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.7071 0.6929 4.3   2.9239 1.0173 4.3   2.9239 1.0173 6.2   2.7071 0.6929 6.2 LAYER ares_navalcannon
+QUAD ld_light_gray 2.9239 1.0173 4.3   3 1.4 4.3   3 1.4 6.2   2.9239 1.0173 6.2 LAYER ares_navalcannon
+QUAD ld_blue 3 2.4 2.8   3 0.4 2.8   -1 0.4 2.8   -1 2.4 2.8 LAYER ares_navalcannon
+QUAD ld_blue -1 0.4 3   3 0.4 3   3 2.4 3   -1 2.4 3 LAYER ares_navalcannon
+QUAD ld_blue -1 2.4 3   3 2.4 3   3 2.4 2.8   -1 2.4 2.8 LAYER ares_navalcannon
+QUAD ld_blue -1 0.4 3   -1 2.4 3   -1 2.4 2.8   -1 0.4 2.8 LAYER ares_navalcannon
+QUAD ld_blue 3 2.4 3   3 0.4 3   3 0.4 2.8   3 2.4 2.8 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.7696 1.8469   2.6 1.8 1.6   2.6 1.8 2 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.6828 1.7172   2.6 1.8 1.6   2.6 1.7696 1.8469 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.5531 1.6304   2.6 1.8 1.6   2.6 1.6828 1.7172 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 1.6   2.6 1.8 1.6   2.6 1.5531 1.6304 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.5531 2.3696   2.6 1.8 2.4   2.6 1.4 2.4 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.6828 2.2828   2.6 1.8 2.4   2.6 1.5531 2.3696 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.7696 2.1531   2.6 1.8 2.4   2.6 1.6828 2.2828 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.8 2   2.6 1.8 2.4   2.6 1.7696 2.1531 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.5848 1.9235   2.6 1.6 2 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.5414 1.8586   2.6 1.5848 1.9235 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.4765 1.8152   2.6 1.5414 1.8586 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.4 1.8   2.6 1.4765 1.8152 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.3235 1.8152   2.6 1.4 1.8 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.2586 1.8586   2.6 1.3235 1.8152 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.2152 1.9235   2.6 1.2586 1.8586 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.2 2   2.6 1.2152 1.9235 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.2152 2.0765   2.6 1.2 2 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.2586 2.1414   2.6 1.2152 2.0765 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.3235 2.1848   2.6 1.2586 2.1414 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.4 2.2   2.6 1.3235 2.1848 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.4765 2.1848   2.6 1.4 2.2 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.5414 2.1414   2.6 1.4765 2.1848 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.5848 2.0765   2.6 1.5414 2.1414 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 2   2.6 1.6 2   2.6 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.5531 1.6304   2.6 1.6828 1.7172   3 1.6828 1.7172   3 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.6828 1.7172   2.6 1.7696 1.8469   3 1.7696 1.8469   3 1.6828 1.7172 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.7696 1.8469   2.6 1.8 2   3 1.8 2   3 1.7696 1.8469 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.8 2   2.6 1.7696 2.1531   3 1.7696 2.1531   3 1.8 2 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.7696 2.1531   2.6 1.6828 2.2828   3 1.6828 2.2828   3 1.7696 2.1531 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.6828 2.2828   2.6 1.5531 2.3696   3 1.5531 2.3696   3 1.6828 2.2828 LAYER ares_navalcannon
+QUAD ld_blue 3 1.7696 2.1531   3 1.5848 2.0765   3 1.6 2   3 1.8 2 LAYER ares_navalcannon
+QUAD ld_blue 3 1.6828 2.2828   3 1.5414 2.1414   3 1.5848 2.0765   3 1.7696 2.1531 LAYER ares_navalcannon
+QUAD ld_blue 3 1.5531 2.3696   3 1.4765 2.1848   3 1.5414 2.1414   3 1.6828 2.2828 LAYER ares_navalcannon
+QUAD ld_blue 3 1.4 2.4   3 1.4 2.2   3 1.4765 2.1848   3 1.5531 2.3696 LAYER ares_navalcannon
+QUAD ld_blue 3 1.2469 2.3696   3 1.3235 2.1848   3 1.4 2.2   3 1.4 2.4 LAYER ares_navalcannon
+QUAD ld_blue 3 1.1172 2.2828   3 1.2586 2.1414   3 1.3235 2.1848   3 1.2469 2.3696 LAYER ares_navalcannon
+QUAD ld_blue 3 1.0304 2.1531   3 1.2152 2.0765   3 1.2586 2.1414   3 1.1172 2.2828 LAYER ares_navalcannon
+QUAD ld_blue 3 1 2   3 1.2 2   3 1.2152 2.0765   3 1.0304 2.1531 LAYER ares_navalcannon
+QUAD ld_blue 3 1.0304 1.8469   3 1.2152 1.9235   3 1.2 2   3 1 2 LAYER ares_navalcannon
+QUAD ld_blue 3 1.1172 1.7172   3 1.2586 1.8586   3 1.2152 1.9235   3 1.0304 1.8469 LAYER ares_navalcannon
+QUAD ld_blue 3 1.2469 1.6304   3 1.3235 1.8152   3 1.2586 1.8586   3 1.1172 1.7172 LAYER ares_navalcannon
+QUAD ld_blue 3 1.4 1.6   3 1.4 1.8   3 1.3235 1.8152   3 1.2469 1.6304 LAYER ares_navalcannon
+QUAD ld_blue 3 1.5531 1.6304   3 1.4765 1.8152   3 1.4 1.8   3 1.4 1.6 LAYER ares_navalcannon
+QUAD ld_blue 3 1.6828 1.7172   3 1.5414 1.8586   3 1.4765 1.8152   3 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_blue 3 1.7696 1.8469   3 1.5848 1.9235   3 1.5414 1.8586   3 1.6828 1.7172 LAYER ares_navalcannon
+QUAD ld_blue 3 1.8 2   3 1.6 2   3 1.5848 1.9235   3 1.7696 1.8469 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.4 1.8   3 1.4 1.8   3 1.4765 1.8152   2.6 1.4765 1.8152 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.4765 1.8152   3 1.4765 1.8152   3 1.5414 1.8586   2.6 1.5414 1.8586 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.5414 1.8586   3 1.5414 1.8586   3 1.5848 1.9235   2.6 1.5848 1.9235 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.5848 1.9235   3 1.5848 1.9235   3 1.6 2   2.6 1.6 2 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.6 2   3 1.6 2   3 1.5848 2.0765   2.6 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.5848 2.0765   3 1.5848 2.0765   3 1.5414 2.1414   2.6 1.5414 2.1414 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.5414 2.1414   3 1.5414 2.1414   3 1.4765 2.1848   2.6 1.4765 2.1848 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.4765 2.1848   3 1.4765 2.1848   3 1.4 2.2   2.6 1.4 2.2 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.4 2.2   3 1.4 2.2   3 1.3235 2.1848   2.6 1.3235 2.1848 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.3235 2.1848   3 1.3235 2.1848   3 1.2586 2.1414   2.6 1.2586 2.1414 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.2586 2.1414   3 1.2586 2.1414   3 1.2152 2.0765   2.6 1.2152 2.0765 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.2152 2.0765   3 1.2152 2.0765   3 1.2 2   2.6 1.2 2 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.2 2   3 1.2 2   3 1.2152 1.9235   2.6 1.2152 1.9235 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.2152 1.9235   3 1.2152 1.9235   3 1.2586 1.8586   2.6 1.2586 1.8586 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.2586 1.8586   3 1.2586 1.8586   3 1.3235 1.8152   2.6 1.3235 1.8152 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.3235 1.8152   3 1.3235 1.8152   3 1.4 1.8   2.6 1.4 1.8 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.8 2.4   2.6 2 2.8   2.6 0.8 2.8   2.6 1.4 2.4 LAYER ares_navalcannon
+TRI ld_blue 2.6 2 2   2.6 1.8243 1.5757   2.6 1.9543 1.7704 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 1.4   2.6 1.6296 1.4457   2.6 1.8243 1.5757 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.8 2   2.6 2 2   2.6 2 2.8   2.6 1.8 2.4 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.8243 1.5757   2.6 2 2   2.6 1.8 2   2.6 1.8 1.6 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.8243 1.5757   2.6 1.8 1.6   2.6 1.4 1.6   2.6 1.4 1.4 LAYER ares_navalcannon
+TRI ld_blue 2.6 0.8 2   2.6 0.8457 1.7704   2.6 0.9757 1.5757 LAYER ares_navalcannon
+TRI ld_blue 2.6 1.4 1.4   2.6 0.9757 1.5757   2.6 1.1704 1.4457 LAYER ares_navalcannon
+QUAD ld_blue 2.6 0.8 2.8   2.6 0.8 2   2.6 1 2   2.6 1 2.4 LAYER ares_navalcannon
+TRI ld_blue 2.6 1 2.4   2.6 1.4 2.4   2.6 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1 2   2.6 0.8 2   2.6 0.9757 1.5757   2.6 1 1.6 LAYER ares_navalcannon
+QUAD ld_blue 2.6 1.4 1.6   2.6 1 1.6   2.6 0.9757 1.5757   2.6 1.4 1.4 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.9543 1.7704   2.4 2 2   2.6 2 2   2.6 1.9543 1.7704 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.8243 1.5757   2.4 1.9543 1.7704   2.6 1.9543 1.7704   2.6 1.8243 1.5757 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.6296 1.4457   2.4 1.8243 1.5757   2.6 1.8243 1.5757   2.6 1.6296 1.4457 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.4 1.4   2.4 1.6296 1.4457   2.6 1.6296 1.4457   2.6 1.4 1.4 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.1704 1.4457   2.4 1.4 1.4   2.6 1.4 1.4   2.6 1.1704 1.4457 LAYER ares_navalcannon
+QUAD ld_blue 2.4 0.9757 1.5757   2.4 1.1704 1.4457   2.6 1.1704 1.4457   2.6 0.9757 1.5757 LAYER ares_navalcannon
+QUAD ld_blue 2.4 0.8457 1.7704   2.4 0.9757 1.5757   2.6 0.9757 1.5757   2.6 0.8457 1.7704 LAYER ares_navalcannon
+QUAD ld_blue 2.4 0.8 2   2.4 0.8457 1.7704   2.6 0.8457 1.7704   2.6 0.8 2 LAYER ares_navalcannon
+QUAD ld_blue 2.6 2 2.8   2.6 2 2   2.4 2 2   2.4 2 2.8 LAYER ares_navalcannon
+QUAD ld_blue 2.6 0.8 2.8   2.4 0.8 2.8   2.4 0.8 2   2.6 0.8 2 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.6296 1.4457   2.4 1.4 1.4   2.4 1.2 1.45   2.4 1.6 1.45 LAYER ares_navalcannon
+QUAD ld_blue 2.4 2 2   2.4 1.9543 1.7704   2.4 1.8243 1.5757   2.4 1.6296 1.4457 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.6 2.8   2.4 2 2   2.4 1.6296 1.4457   2.4 1.6 1.45 LAYER ares_navalcannon
+TRI ld_blue 2.4 2 2   2.4 1.6 2.8   2.4 2 2.8 LAYER ares_navalcannon
+QUAD ld_blue 2.4 0.8 2   2.4 1.1704 1.4457   2.4 0.9757 1.5757   2.4 0.8457 1.7704 LAYER ares_navalcannon
+TRI ld_blue 2.4 1.2 1.45   2.4 1.4 1.4   2.4 1.1704 1.4457 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.1704 1.4457   2.4 0.8 2   2.4 1.2 2.8   2.4 1.2 1.45 LAYER ares_navalcannon
+TRI ld_blue 2.4 1.2 2.8   2.4 0.8 2   2.4 0.8 2.8 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.7696 1.8469   -0.6 1.8 2   -0.6 1.8 1.6 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.6828 1.7172   -0.6 1.7696 1.8469   -0.6 1.8 1.6 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.5531 1.6304   -0.6 1.6828 1.7172   -0.6 1.8 1.6 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 1.6   -0.6 1.5531 1.6304   -0.6 1.8 1.6 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.5531 2.3696   -0.6 1.4 2.4   -0.6 1.8 2.4 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.6828 2.2828   -0.6 1.5531 2.3696   -0.6 1.8 2.4 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.7696 2.1531   -0.6 1.6828 2.2828   -0.6 1.8 2.4 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.8 2   -0.6 1.7696 2.1531   -0.6 1.8 2.4 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.6 2   -0.6 1.5848 1.9235 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.5848 1.9235   -0.6 1.5414 1.8586 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.5414 1.8586   -0.6 1.4765 1.8152 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.4765 1.8152   -0.6 1.4 1.8 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.4 1.8   -0.6 1.3235 1.8152 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.3235 1.8152   -0.6 1.2586 1.8586 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.2586 1.8586   -0.6 1.2152 1.9235 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.2152 1.9235   -0.6 1.2 2 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.2 2   -0.6 1.2152 2.0765 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.2152 2.0765   -0.6 1.2586 2.1414 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.2586 2.1414   -0.6 1.3235 2.1848 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.3235 2.1848   -0.6 1.4 2.2 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.4 2.2   -0.6 1.4765 2.1848 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.4765 2.1848   -0.6 1.5414 2.1414 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.5414 2.1414   -0.6 1.5848 2.0765 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 2   -0.6 1.5848 2.0765   -0.6 1.6 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.5531 1.6304   -1 1.5531 1.6304   -1 1.6828 1.7172   -0.6 1.6828 1.7172 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.6828 1.7172   -1 1.6828 1.7172   -1 1.7696 1.8469   -0.6 1.7696 1.8469 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.7696 1.8469   -1 1.7696 1.8469   -1 1.8 2   -0.6 1.8 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.8 2   -1 1.8 2   -1 1.7696 2.1531   -0.6 1.7696 2.1531 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.7696 2.1531   -1 1.7696 2.1531   -1 1.6828 2.2828   -0.6 1.6828 2.2828 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.6828 2.2828   -1 1.6828 2.2828   -1 1.5531 2.3696   -0.6 1.5531 2.3696 LAYER ares_navalcannon
+QUAD ld_blue -1 1.7696 2.1531   -1 1.8 2   -1 1.6 2   -1 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_blue -1 1.6828 2.2828   -1 1.7696 2.1531   -1 1.5848 2.0765   -1 1.5414 2.1414 LAYER ares_navalcannon
+QUAD ld_blue -1 1.5531 2.3696   -1 1.6828 2.2828   -1 1.5414 2.1414   -1 1.4765 2.1848 LAYER ares_navalcannon
+QUAD ld_blue -1 1.4 2.4   -1 1.5531 2.3696   -1 1.4765 2.1848   -1 1.4 2.2 LAYER ares_navalcannon
+QUAD ld_blue -1 1.2469 2.3696   -1 1.4 2.4   -1 1.4 2.2   -1 1.3235 2.1848 LAYER ares_navalcannon
+QUAD ld_blue -1 1.1172 2.2828   -1 1.2469 2.3696   -1 1.3235 2.1848   -1 1.2586 2.1414 LAYER ares_navalcannon
+QUAD ld_blue -1 1.0304 2.1531   -1 1.1172 2.2828   -1 1.2586 2.1414   -1 1.2152 2.0765 LAYER ares_navalcannon
+QUAD ld_blue -1 1 2   -1 1.0304 2.1531   -1 1.2152 2.0765   -1 1.2 2 LAYER ares_navalcannon
+QUAD ld_blue -1 1.0304 1.8469   -1 1 2   -1 1.2 2   -1 1.2152 1.9235 LAYER ares_navalcannon
+QUAD ld_blue -1 1.1172 1.7172   -1 1.0304 1.8469   -1 1.2152 1.9235   -1 1.2586 1.8586 LAYER ares_navalcannon
+QUAD ld_blue -1 1.2469 1.6304   -1 1.1172 1.7172   -1 1.2586 1.8586   -1 1.3235 1.8152 LAYER ares_navalcannon
+QUAD ld_blue -1 1.4 1.6   -1 1.2469 1.6304   -1 1.3235 1.8152   -1 1.4 1.8 LAYER ares_navalcannon
+QUAD ld_blue -1 1.5531 1.6304   -1 1.4 1.6   -1 1.4 1.8   -1 1.4765 1.8152 LAYER ares_navalcannon
+QUAD ld_blue -1 1.6828 1.7172   -1 1.5531 1.6304   -1 1.4765 1.8152   -1 1.5414 1.8586 LAYER ares_navalcannon
+QUAD ld_blue -1 1.7696 1.8469   -1 1.6828 1.7172   -1 1.5414 1.8586   -1 1.5848 1.9235 LAYER ares_navalcannon
+QUAD ld_blue -1 1.8 2   -1 1.7696 1.8469   -1 1.5848 1.9235   -1 1.6 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.4 1.8   -0.6 1.4765 1.8152   -1 1.4765 1.8152   -1 1.4 1.8 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.4765 1.8152   -0.6 1.5414 1.8586   -1 1.5414 1.8586   -1 1.4765 1.8152 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.5414 1.8586   -0.6 1.5848 1.9235   -1 1.5848 1.9235   -1 1.5414 1.8586 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.5848 1.9235   -0.6 1.6 2   -1 1.6 2   -1 1.5848 1.9235 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.6 2   -0.6 1.5848 2.0765   -1 1.5848 2.0765   -1 1.6 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.5848 2.0765   -0.6 1.5414 2.1414   -1 1.5414 2.1414   -1 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.5414 2.1414   -0.6 1.4765 2.1848   -1 1.4765 2.1848   -1 1.5414 2.1414 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.4765 2.1848   -0.6 1.4 2.2   -1 1.4 2.2   -1 1.4765 2.1848 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.4 2.2   -0.6 1.3235 2.1848   -1 1.3235 2.1848   -1 1.4 2.2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.3235 2.1848   -0.6 1.2586 2.1414   -1 1.2586 2.1414   -1 1.3235 2.1848 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.2586 2.1414   -0.6 1.2152 2.0765   -1 1.2152 2.0765   -1 1.2586 2.1414 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.2152 2.0765   -0.6 1.2 2   -1 1.2 2   -1 1.2152 2.0765 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.2 2   -0.6 1.2152 1.9235   -1 1.2152 1.9235   -1 1.2 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.2152 1.9235   -0.6 1.2586 1.8586   -1 1.2586 1.8586   -1 1.2152 1.9235 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.2586 1.8586   -0.6 1.3235 1.8152   -1 1.3235 1.8152   -1 1.2586 1.8586 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.3235 1.8152   -0.6 1.4 1.8   -1 1.4 1.8   -1 1.3235 1.8152 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.8 2.4   -0.6 1.4 2.4   -0.6 0.8 2.8   -0.6 2 2.8 LAYER ares_navalcannon
+TRI ld_blue -0.6 2 2   -0.6 1.9543 1.7704   -0.6 1.8243 1.5757 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 1.4   -0.6 1.8243 1.5757   -0.6 1.6296 1.4457 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.8 2   -0.6 1.8 2.4   -0.6 2 2.8   -0.6 2 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.8243 1.5757   -0.6 1.8 1.6   -0.6 1.8 2   -0.6 2 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.8243 1.5757   -0.6 1.4 1.4   -0.6 1.4 1.6   -0.6 1.8 1.6 LAYER ares_navalcannon
+TRI ld_blue -0.6 0.8 2   -0.6 0.9757 1.5757   -0.6 0.8457 1.7704 LAYER ares_navalcannon
+TRI ld_blue -0.6 1.4 1.4   -0.6 1.1704 1.4457   -0.6 0.9757 1.5757 LAYER ares_navalcannon
+QUAD ld_blue -0.6 0.8 2.8   -0.6 1 2.4   -0.6 1 2   -0.6 0.8 2 LAYER ares_navalcannon
+TRI ld_blue -0.6 1 2.4   -0.6 0.8 2.8   -0.6 1.4 2.4 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1 2   -0.6 1 1.6   -0.6 0.9757 1.5757   -0.6 0.8 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 1.4 1.6   -0.6 1.4 1.4   -0.6 0.9757 1.5757   -0.6 1 1.6 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.9543 1.7704   -0.6 1.9543 1.7704   -0.6 2 2   -0.4 2 2 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.8243 1.5757   -0.6 1.8243 1.5757   -0.6 1.9543 1.7704   -0.4 1.9543 1.7704 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.6296 1.4457   -0.6 1.6296 1.4457   -0.6 1.8243 1.5757   -0.4 1.8243 1.5757 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.4 1.4   -0.6 1.4 1.4   -0.6 1.6296 1.4457   -0.4 1.6296 1.4457 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.1704 1.4457   -0.6 1.1704 1.4457   -0.6 1.4 1.4   -0.4 1.4 1.4 LAYER ares_navalcannon
+QUAD ld_blue -0.4 0.9757 1.5757   -0.6 0.9757 1.5757   -0.6 1.1704 1.4457   -0.4 1.1704 1.4457 LAYER ares_navalcannon
+QUAD ld_blue -0.4 0.8457 1.7704   -0.6 0.8457 1.7704   -0.6 0.9757 1.5757   -0.4 0.9757 1.5757 LAYER ares_navalcannon
+QUAD ld_blue -0.4 0.8 2   -0.6 0.8 2   -0.6 0.8457 1.7704   -0.4 0.8457 1.7704 LAYER ares_navalcannon
+QUAD ld_blue -0.6 2 2.8   -0.4 2 2.8   -0.4 2 2   -0.6 2 2 LAYER ares_navalcannon
+QUAD ld_blue -0.6 0.8 2.8   -0.6 0.8 2   -0.4 0.8 2   -0.4 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.6296 1.4457   -0.4 1.6 1.45   -0.4 1.2 1.45   -0.4 1.4 1.4 LAYER ares_navalcannon
+QUAD ld_blue -0.4 2 2   -0.4 1.6296 1.4457   -0.4 1.8243 1.5757   -0.4 1.9543 1.7704 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.6 2.8   -0.4 1.6 1.45   -0.4 1.6296 1.4457   -0.4 2 2 LAYER ares_navalcannon
+TRI ld_blue -0.4 2 2   -0.4 2 2.8   -0.4 1.6 2.8 LAYER ares_navalcannon
+QUAD ld_blue -0.4 0.8 2   -0.4 0.8457 1.7704   -0.4 0.9757 1.5757   -0.4 1.1704 1.4457 LAYER ares_navalcannon
+TRI ld_blue -0.4 1.2 1.45   -0.4 1.1704 1.4457   -0.4 1.4 1.4 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.1704 1.4457   -0.4 1.2 1.45   -0.4 1.2 2.8   -0.4 0.8 2 LAYER ares_navalcannon
+TRI ld_blue -0.4 1.2 2.8   -0.4 0.8 2.8   -0.4 0.8 2 LAYER ares_navalcannon
+QUAD ld_blue 1.2 1.6 2.2   1.2 1.2 2.2   0.8 1.2 2.2   0.8 1.6 2.2 LAYER ares_navalcannon
+QUAD ld_blue 1.2 1.6 1.45   2.4 1.6 1.45   2.4 1.2 1.45   1.2 1.2 1.45 LAYER ares_navalcannon
+QUAD ld_blue 1.2 1.6 1.45   1.2 1.2 1.45   1.2 1.2 2.2   1.2 1.6 2.2 LAYER ares_navalcannon
+QUAD ld_blue 0.8 1.6 1.45   0.8 1.2 1.45   -0.4 1.2 1.45   -0.4 1.6 1.45 LAYER ares_navalcannon
+QUAD ld_blue 0.8 1.6 1.45   0.8 1.6 2.2   0.8 1.2 2.2   0.8 1.2 1.45 LAYER ares_navalcannon
+QUAD ld_blue 0.8 1.2 2.2   1.2 1.2 2.2   2.4 1.2 2.8   -0.4 1.2 2.8 LAYER ares_navalcannon
+QUAD ld_blue -0.4 1.2 1.45   0.8 1.2 1.45   0.8 1.2 2.2   -0.4 1.2 2.8 LAYER ares_navalcannon
+QUAD ld_blue 1.2 1.2 2.2   1.2 1.2 1.45   2.4 1.2 1.45   2.4 1.2 2.8 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.6 2.8   1.2 1.6 2.2   0.8 1.6 2.2   -0.4 1.6 2.8 LAYER ares_navalcannon
+QUAD ld_blue 0.8 1.6 2.2   0.8 1.6 1.45   -0.4 1.6 1.45   -0.4 1.6 2.8 LAYER ares_navalcannon
+QUAD ld_blue 2.4 1.6 1.45   1.2 1.6 1.45   1.2 1.6 2.2   2.4 1.6 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.4 1.4   2.6 0 1.4   2.6 0 2.6   2.6 0.4 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.4 2.6   2.6 0 2.6   1.2 0 2.6   1.2 0.4 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0 1.4   2.6 0.4 1.4   1.2 0.4 1.4   1.2 0 1.4 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.4 1.4   2.6 0.4 2.6   1.2 0.4 2.6   1.2 0.4 1.4 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 2.6   -0.6 0 2.6   -0.6 0 1.4   -0.6 0.4 1.4 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 1.4   -0.6 0 1.4   0.8 0 1.4   0.8 0.4 1.4 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0 2.6   -0.6 0.4 2.6   0.8 0.4 2.6   0.8 0 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 2.6   -0.6 0.4 1.4   0.8 0.4 1.4   0.8 0.4 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 0 1.8   1.4 0.4 1.8   1.4 0.4 2.2   1.4 0 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 0 2.2   1.4 0.4 2.2   1.2 0.4 2.2   1.2 0 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 0.4 1.8   1.4 0 1.8   1.2 0 1.8   1.2 0.4 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 0 1.8   1.4 0 2.2   1.2 0 2.2   1.2 0 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 0 1.8   0.6 0 2.2   0.6 0.4 2.2   0.6 0.4 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 0 2.2   0.8 0 2.2   0.8 0.4 2.2   0.6 0.4 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 0.4 1.8   0.8 0.4 1.8   0.8 0 1.8   0.6 0 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 0 1.8   0.8 0 1.8   0.8 0 2.2   0.6 0 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 0 2.6   0.8 0 2.2   1.2 0 2.2   1.2 0 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 0 2.2   1.2 0.4 2.2   1.2 0.4 2.6   1.2 0 2.6 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 0 2.6   0.8 0.4 2.6   0.8 0.4 2.2   0.8 0 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 0 1.8   0.8 0 1.4   1.2 0 1.4   1.2 0 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 0 1.4   1.2 0.4 1.4   1.2 0.4 1.8   1.2 0 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 0 1.8   0.8 0.4 1.8   0.8 0.4 1.4   0.8 0 1.4 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 0 1.8   1.2 0 2.2   0.8 0 2.2   0.8 0 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0 1.4   -0.6 0 1.4   -1 0 1   3 0 1 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0 1.4   -0.6 0 2.6   -1 0 3   -1 0 1 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0 2.6   2.6 0 2.6   3 0 3   -1 0 3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0 2.6   2.6 0 1.4   3 0 1   3 0 3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0.4 3   -1 0.4 3   -1 0 3   3 0 3 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.8 2.8   -0.6 0.8 2.8   -1 0.4 2.8   3 0.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.4 2.8   2.6 1.4 2.8   2.6 0.8 2.8   3 0.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.4 2.8   -1 1.4 2.8   -1 0.4 2.8   -0.6 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0 1   -1 2.2 1   3 2.2 1   3 0 1 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.8 1.3   -0.6 0.8 1.3   -0.6 0.8 2.8   2.6 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.8 1.3   2.6 2.2 1.3   -0.6 2.2 1.3   -0.6 0.8 1.3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 2.2 1   -1 2.2 1   -0.6 2.2 1.3   2.6 2.2 1.3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 2.2 1   2.6 2.2 1.3   2.6 2.2 1.55   3 2.2 1.55 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4765 1.8152   1.2 1.4 1.8   0.8 1.4 1.8   0.8 1.4765 1.8152 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5414 1.8586   1.2 1.4765 1.8152   0.8 1.4765 1.8152   0.8 1.5414 1.8586 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5848 1.9235   1.2 1.5414 1.8586   0.8 1.5414 1.8586   0.8 1.5848 1.9235 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.6 2   1.2 1.5848 1.9235   0.8 1.5848 1.9235   0.8 1.6 2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5848 2.0765   1.2 1.6 2   0.8 1.6 2   0.8 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5414 2.1414   1.2 1.5848 2.0765   0.8 1.5848 2.0765   0.8 1.5414 2.1414 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4765 2.1848   1.2 1.5414 2.1414   0.8 1.5414 2.1414   0.8 1.4765 2.1848 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4 2.2   1.2 1.4765 2.1848   0.8 1.4765 2.1848   0.8 1.4 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.4765 1.8152   0.8 1.4 1.8   0.8 1.4 2.2   0.8 1.4765 2.1848 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.5414 1.8586   0.8 1.4765 1.8152   0.8 1.4765 2.1848   0.8 1.5414 2.1414 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.5848 1.9235   0.8 1.5414 1.8586   0.8 1.5414 2.1414   0.8 1.5848 2.0765 LAYER ares_navalcannon
+TRI ld_light_gray 0.8 1.6 2   0.8 1.5848 1.9235   0.8 1.5848 2.0765 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4765 1.8152   1.2 1.4765 2.1848   1.2 1.4 2.2   1.2 1.4 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5414 1.8586   1.2 1.5414 2.1414   1.2 1.4765 2.1848   1.2 1.4765 1.8152 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.5848 1.9235   1.2 1.5848 2.0765   1.2 1.5414 2.1414   1.2 1.5414 1.8586 LAYER ares_navalcannon
+TRI ld_light_gray 1.2 1.6 2   1.2 1.5848 2.0765   1.2 1.5848 1.9235 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.4 1.8   1.2 1.4 1.8   1.2 0.8 1.8   0.8 0.8 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 0.8 1.4 2.2   0.8 1.4 1.8   0.8 0.8 1.8   0.8 0.8 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4 2.2   0.8 1.4 2.2   0.8 0.8 2.2   1.2 0.8 2.2 LAYER ares_navalcannon
+QUAD ld_light_gray 1.2 1.4 1.8   1.2 1.4 2.2   1.2 0.8 2.2   1.2 0.8 1.8 LAYER ares_navalcannon
+QUAD ld_light_gray 3 2.2 1.55   2.6 2.2 1.55   2.6 1.6435 1.6826   3 1.6435 1.6826 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.6435 1.6826   2.6 1.6435 1.6826   2.6 1.5531 1.6304   3 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.9657 2.4101   3 1.9657 2.4101   3 1.895 2.3779   2.6 1.895 2.3779 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.995 2.4879   3 1.995 2.4879   3 1.9657 2.4101   2.6 1.9657 2.4101 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.9657 2.5657   3 1.9657 2.5657   3 1.995 2.4879   2.6 1.995 2.4879 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.9657 2.4101   2.6 1.895 2.3779   2.6 1.9657 2.5657   2.6 1.995 2.4879 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.9657 2.4101   3 1.995 2.4879   3 1.9657 2.5657   3 1.895 2.3779 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.6435 2.3174   2.6 1.895 2.3779   3 1.895 2.3779   3 1.6435 2.3174 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.6435 2.3174   3 1.6435 2.3174   3 1.5531 2.3696   2.6 1.5531 2.3696 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.5531 2.3696   3 1.6435 2.3174   3 1.895 2.3779   3 1.5531 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.5531 2.3696   2.6 1.5531 2.4   2.6 1.895 2.3779   2.6 1.6435 2.3174 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.7062 2.7391   2.6 1.4 2.8   3 1.4 2.8   3 1.7062 2.7391 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.9657 2.5657   2.6 1.7062 2.7391   3 1.7062 2.7391   3 1.9657 2.5657 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.7062 2.7391   -1 1.7062 2.7391   -1 1.4 2.8   -0.6 1.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.9657 2.5657   -1 1.9657 2.5657   -1 1.7062 2.7391   -0.6 1.7062 2.7391 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.4 2.8   3 1.9657 2.5657   3 1.7062 2.7391 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.4 2.8   -1 1.7062 2.7391   -1 1.9657 2.5657 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 1.4 2.8   2.6 1.7062 2.7391   2.6 1.9657 2.5657 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 1.4 2.8   -0.6 1.9657 2.5657   -0.6 1.7062 2.7391 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.2469 1.6304   3 1 1.6   3 1.4 1.6 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.1172 1.7172   3 1 1.6   3 1.2469 1.6304 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.0304 1.8469   3 1 1.6   3 1.1172 1.7172 LAYER ares_navalcannon
+TRI ld_light_gray 3 1 2   3 1 1.6   3 1.0304 1.8469 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.0304 2.1531   3 1 2.4   3 1 2 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.1172 2.2828   3 1 2.4   3 1.0304 2.1531 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.2469 2.3696   3 1 2.4   3 1.1172 2.2828 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.4 2.4   3 1 2.4   3 1.2469 2.3696 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.5531 1.6   3 1.5531 1.6304   3 1.4 1.6 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 1.5531 1.6   2.6 1.4 1.6   2.6 1.5531 1.6304 LAYER ares_navalcannon
+TRI ld_light_gray 3 1.5531 2.4   3 1.4 2.4   3 1.5531 2.3696 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 1.5531 2.4   2.6 1.5531 2.3696   2.6 1.4 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.5531 2.4   3 1.895 2.3779   3 1.9657 2.5657   3 1.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1 2.4   3 1.5531 2.4   3 1.4 2.8   3 0.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0 3   3 0 1   3 0.4 2.8   3 0.4 3 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0.4 2.8   3 0 1   3 1 1.6   3 1 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.4 1.6   3 1 1.6   3 0 1   3 2.2 1 LAYER ares_navalcannon
+TRI ld_light_gray 3 2.2 1   3 1.5531 1.6   3 1.4 1.6 LAYER ares_navalcannon
+QUAD ld_light_gray 3 1.5531 1.6   3 2.2 1   3 2.2 1.55   3 1.5531 1.6304 LAYER ares_navalcannon
+TRI ld_light_gray 3 2.2 1.55   3 1.6435 1.6826   3 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.4 2.8   2.6 1.5531 2.4   2.6 1 2.4   2.6 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1.966 2.566   2.6 1.895 2.3779   2.6 1.5531 2.4   2.6 1.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 1 1.6   2.6 0.8 1.3   2.6 0.8 2.8   2.6 1 2.4 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 1.5531 1.6304   2.6 1.6435 1.6826   2.6 2.2 1.55 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 2.2 1.55   2.6 2.2 1.3   2.6 1.5531 1.6   2.6 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.8 1.3   2.6 1.4 1.6   2.6 1.5531 1.6   2.6 2.2 1.3 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 0.8 1.3   2.6 1 1.6   2.6 1.4 1.6 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.8 2.8   -0.6 0.8 1.3   -0.6 1 1.6   -0.6 1 2.4 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.2469 1.6304   -1 1.4 1.6   -1 1 1.6 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.1172 1.7172   -1 1.2469 1.6304   -1 1 1.6 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.0304 1.8469   -1 1.1172 1.7172   -1 1 1.6 LAYER ares_navalcannon
+TRI ld_light_gray -1 1 2   -1 1.0304 1.8469   -1 1 1.6 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.0304 2.1531   -1 1 2   -1 1 2.4 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.1172 2.2828   -1 1.0304 2.1531   -1 1 2.4 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.2469 2.3696   -1 1.1172 2.2828   -1 1 2.4 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.4 2.4   -1 1.2469 2.3696   -1 1 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0.4 2.8   -1 0 1   -1 0 3   -1 0.4 3 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1 1.6   -1 0 1   -1 0.4 2.8   -1 1 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 2.2 1.55   -0.6 2.2 1.3   -1 2.2 1   -1 2.2 1.55 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.6435 1.6826   -0.6 2.2 1.55   -1 2.2 1.55   -1 1.6435 1.6826 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.5531 1.6304   -0.6 1.5531 1.6304   -0.6 1.6435 1.6826   -1 1.6435 1.6826 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.9657 2.4101   -0.6 1.895 2.3779   -1 1.895 2.3779   -1 1.9657 2.4101 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.995 2.4879   -0.6 1.9657 2.4101   -1 1.9657 2.4101   -1 1.995 2.4879 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.9657 2.5657   -0.6 1.995 2.4879   -1 1.995 2.4879   -1 1.9657 2.5657 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.9657 2.4101   -0.6 1.995 2.4879   -0.6 1.9657 2.5657   -0.6 1.895 2.3779 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.9657 2.4101   -1 1.895 2.3779   -1 1.9657 2.5657   -1 1.995 2.4879 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.6435 2.3174   -1 1.895 2.3779   -0.6 1.895 2.3779   -0.6 1.6435 2.3174 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.5531 2.3696   -1 1.5531 2.3696   -1 1.6435 2.3174   -0.6 1.6435 2.3174 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.895 2.3779   -1 1.6435 2.3174   -1 1.5531 2.3696   -1 1.5531 2.4 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.895 2.3779   -0.6 1.5531 2.4   -0.6 1.5531 2.3696   -0.6 1.6435 2.3174 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.5531 1.6   -1 1.4 1.6   -1 1.5531 1.6304 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 1.5531 1.6   -0.6 1.5531 1.6304   -0.6 1.4 1.6 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.5531 2.4   -1 1.5531 2.3696   -1 1.4 2.4 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 1.5531 2.4   -0.6 1.4 2.4   -0.6 1.5531 2.3696 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.5531 2.4   -1 1.4 2.8   -1 1.9657 2.5657   -1 1.895 2.3779 LAYER ares_navalcannon
+QUAD ld_light_gray -1 1.4 2.8   -1 1.5531 2.4   -1 1 2.4   -1 0.4 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0 1   -1 1 1.6   -1 1.4 1.6   -1 2.2 1 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.5531 1.6   -1 2.2 1   -1 1.4 1.6 LAYER ares_navalcannon
+QUAD ld_light_gray -1 2.2 1.55   -1 2.2 1   -1 1.5531 1.6   -1 1.5531 1.6304 LAYER ares_navalcannon
+TRI ld_light_gray -1 1.6435 1.6826   -1 2.2 1.55   -1 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1 2.4   -0.6 1.5531 2.4   -0.6 1.4 2.8   -0.6 0.8 2.8 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.966 2.566   -0.6 1.4 2.8   -0.6 1.5531 2.4   -0.6 1.895 2.3779 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 1.6435 1.6826   -0.6 1.5531 1.6304   -0.6 2.2 1.55 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.5531 1.6   -0.6 2.2 1.3   -0.6 2.2 1.55   -0.6 1.5531 1.6304 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 1.5531 1.6   -0.6 1.4 1.6   -0.6 0.8 1.3   -0.6 2.2 1.3 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 1 1.6   -0.6 0.8 1.3   -0.6 1.4 1.6 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0 1   -0.6 0 0.6   2.6 0 0.6   3 0 1 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0 1   2.6 0 0.6   2.6 0 -0.6   3 0 -1 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0 -1   2.6 0 -0.6   -0.6 0 -0.6   -1 0 -1 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0 -1   -0.6 0 -0.6   -0.6 0 0.6   -1 0 1 LAYER ares_navalcannon
+TRI ld_light_gray -1 0.4 1   3 0.4 1   1 2.4 1 LAYER ares_navalcannon
+TRI ld_light_gray -1 0.4 -1   1 2.4 1   3 0.4 -1 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 -0.6   2.6 0.4 -0.6   1.4 1.6 0.6   0.6 1.6 0.6 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 0.6   0.6 1.6 0.6   1.4 1.6 0.6   2.6 0.4 0.6 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0.4 1   -1 0.4 1   -1 0 1   3 0 1 LAYER ares_navalcannon
+QUAD ld_light_gray 3 0.4 -1   3 0.4 1   3 0 1   3 0 -1 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0.4 -1   3 0.4 -1   3 0 -1   -1 0 -1 LAYER ares_navalcannon
+QUAD ld_light_gray -1 0.4 1   -1 0.4 -1   -1 0 -1   -1 0 1 LAYER ares_navalcannon
+TRI ld_light_gray -1 0.4 1   1 2.4 1   -1 0.4 -1 LAYER ares_navalcannon
+TRI ld_light_gray 3 0.4 1   3 0.4 -1   1 2.4 1 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.4 0.6   2.6 0 0.6   -0.6 0 0.6   -0.6 0.4 0.6 LAYER ares_navalcannon
+QUAD ld_light_gray 2.6 0.4 -0.6   2.6 0 -0.6   2.6 0 0.6   2.6 0.4 0.6 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 -0.6   -0.6 0 -0.6   2.6 0 -0.6   2.6 0.4 -0.6 LAYER ares_navalcannon
+QUAD ld_light_gray -0.6 0.4 0.6   -0.6 0 0.6   -0.6 0 -0.6   -0.6 0.4 -0.6 LAYER ares_navalcannon
+TRI ld_light_gray -0.6 0.4 0.6   -0.6 0.4 -0.6   0.6 1.6 0.6 LAYER ares_navalcannon
+TRI ld_light_gray 2.6 0.4 0.6   1.4 1.6 0.6   2.6 0.4 -0.6 LAYER ares_navalcannon
+TRI ld_light_gray 0.6926 0.8614 -0.1386   0.75 0.85 -0.15   0.6926 0.85 -0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6926 0.8614 -0.1386   0.6926 0.85 -0.1386   0.6439 0.85 -0.1061   0.6439 0.8939 -0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6439 0.8939 -0.1061   0.6439 0.85 -0.1061   0.6114 0.85 -0.0574   0.6114 0.9426 -0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6114 0.9426 -0.0574   0.6114 0.85 -0.0574   0.6 0.85 0   0.6 1 0 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 1 0   0.6 0.85 0   0.6114 0.85 0.0574   0.6114 1.0574 0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6114 1.0574 0.0574   0.6114 0.85 0.0574   0.6439 0.85 0.1061   0.6439 1.1061 0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6439 1.1061 0.1061   0.6439 0.85 0.1061   0.6926 0.85 0.1386   0.6926 1.1386 0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6926 1.1386 0.1386   0.6926 0.85 0.1386   0.75 0.85 0.15   0.75 1.15 0.15 LAYER ares_navalcannon
+TRI ld_light_gray 1.3074 0.8614 -0.1386   1.3074 0.85 -0.1386   1.25 0.85 -0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3074 0.8614 -0.1386   1.3561 0.8939 -0.1061   1.3561 0.85 -0.1061   1.3074 0.85 -0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3561 0.8939 -0.1061   1.3886 0.9426 -0.0574   1.3886 0.85 -0.0574   1.3561 0.85 -0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3886 0.9426 -0.0574   1.4 1 0   1.4 0.85 0   1.3886 0.85 -0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 1 0   1.3886 1.0574 0.0574   1.3886 0.85 0.0574   1.4 0.85 0 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3886 1.0574 0.0574   1.3561 1.1061 0.1061   1.3561 0.85 0.1061   1.3886 0.85 0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3561 1.1061 0.1061   1.3074 1.1386 0.1386   1.3074 0.85 0.1386   1.3561 0.85 0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3074 1.1386 0.1386   1.25 1.15 0.15   1.25 0.85 0.15   1.3074 0.85 0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3074 0.85 -0.1386   1.3074 0 -0.1386   1.25 0 -0.15   1.25 0.85 -0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3561 0.85 -0.1061   1.3561 0 -0.1061   1.3074 0 -0.1386   1.3074 0.85 -0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3886 0.85 -0.0574   1.3886 0 -0.0574   1.3561 0 -0.1061   1.3561 0.85 -0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 1.4 0.85 0   1.4 0 0   1.3886 0 -0.0574   1.3886 0.85 -0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3886 0.85 0.0574   1.3886 0 0.0574   1.4 0 0   1.4 0.85 0 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3561 0.85 0.1061   1.3561 0 0.1061   1.3886 0 0.0574   1.3886 0.85 0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3074 0.85 0.1386   1.3074 0 0.1386   1.3561 0 0.1061   1.3561 0.85 0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 1.25 0.85 0.15   1.25 0 0.15   1.3074 0 0.1386   1.3074 0.85 0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3074 0 -0.1386   1.3074 0 0.1386   1.25 0 0.15   1.25 0 -0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3561 0 -0.1061   1.3561 0 0.1061   1.3074 0 0.1386   1.3074 0 -0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 1.3886 0 -0.0574   1.3886 0 0.0574   1.3561 0 0.1061   1.3561 0 -0.1061 LAYER ares_navalcannon
+TRI ld_light_gray 1.4 0 0   1.3886 0 0.0574   1.3886 0 -0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6926 0.85 0.1386   0.6926 0 0.1386   0.75 0 0.15   0.75 0.85 0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6439 0.85 0.1061   0.6439 0 0.1061   0.6926 0 0.1386   0.6926 0.85 0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6114 0.85 0.0574   0.6114 0 0.0574   0.6439 0 0.1061   0.6439 0.85 0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6 0.85 0   0.6 0 0   0.6114 0 0.0574   0.6114 0.85 0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6114 0.85 -0.0574   0.6114 0 -0.0574   0.6 0 0   0.6 0.85 0 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6439 0.85 -0.1061   0.6439 0 -0.1061   0.6114 0 -0.0574   0.6114 0.85 -0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6926 0.85 -0.1386   0.6926 0 -0.1386   0.6439 0 -0.1061   0.6439 0.85 -0.1061 LAYER ares_navalcannon
+QUAD ld_light_gray 0.75 0.85 -0.15   0.75 0 -0.15   0.6926 0 -0.1386   0.6926 0.85 -0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6926 0 0.1386   0.6926 0 -0.1386   0.75 0 -0.15   0.75 0 0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6439 0 0.1061   0.6439 0 -0.1061   0.6926 0 -0.1386   0.6926 0 0.1386 LAYER ares_navalcannon
+QUAD ld_light_gray 0.6114 0 0.0574   0.6114 0 -0.0574   0.6439 0 -0.1061   0.6439 0 0.1061 LAYER ares_navalcannon
+TRI ld_light_gray 0.6 0 0   0.6114 0 -0.0574   0.6114 0 0.0574 LAYER ares_navalcannon
+QUAD ld_light_gray 0.9 0.5 -0.5   1.1 0.5 -0.5   1.1 0.5 0.6   0.9 0.5 0.6 LAYER ares_navalcannon
+TRI ld_light_gray 0.9 1.6 0.6   0.9 0.5 -0.5   0.9 0.5 0.6 LAYER ares_navalcannon
+TRI ld_light_gray 1.1 0.5 -0.5   1.1 1.6 0.6   1.1 0.5 0.6 LAYER ares_navalcannon
+QUAD ld_light_gray 1.25 0 0.15   0.75 0 0.15   0.75 0 -0.15   1.25 0 -0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 0.75 1.15 0.15   0.75 0 0.15   1.25 0 0.15   1.25 1.15 0.15 LAYER ares_navalcannon
+QUAD ld_light_gray 1.25 0 -0.15   0.75 0 -0.15   0.75 0.85 -0.15   1.25 0.85 -0.15 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.6 1.4 3.5   -0.5543 1.6296 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.5543 1.6296 3.5   -0.4243 1.8243 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.4243 1.8243 3.5   -0.2296 1.9543 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.2296 1.9543 3.5   0 2 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0 2 3.5   0.2296 1.9543 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.2296 1.9543 3.5   0.4243 1.8243 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.4243 1.8243 3.5   0.5543 1.6296 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.5543 1.6296 3.5   0.6 1.4 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.6 1.4 3.5   0.5543 1.1704 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.5543 1.1704 3.5   0.4243 0.9757 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.4243 0.9757 3.5   0.2296 0.8457 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0.2296 0.8457 3.5   0 0.8 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   0 0.8 3.5   -0.2296 0.8457 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.2296 0.8457 3.5   -0.4243 0.9757 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.4243 0.9757 3.5   -0.5543 1.1704 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 0 1.4 3.5   -0.5543 1.1704 3.5   -0.6 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 3.5   0.3062 2.1391 3.5   0 2.2 3.5   0 2.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 3.5   0.5657 1.9657 3.5   0.3062 2.1391 3.5   0.3827 2.3239 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 3.5   0.7391 1.7062 3.5   0.5657 1.9657 3.5   0.7071 2.1071 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.5   0.8 1.4 3.5   0.7391 1.7062 3.5   0.9239 1.7827 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 3.5   0.7391 1.0938 3.5   0.8 1.4 3.5   1 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 3.5   0.5657 0.8343 3.5   0.7391 1.0938 3.5   0.9239 1.0173 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 3.5   0.3062 0.6609 3.5   0.5657 0.8343 3.5   0.7071 0.6929 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 0.4 3.5   0 0.6 3.5   0.3062 0.6609 3.5   0.3827 0.4761 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 3.5   -0.3062 0.6609 3.5   0 0.6 3.5   0 0.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 3.5   -0.5657 0.8343 3.5   -0.3062 0.6609 3.5   -0.3827 0.4761 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 3.5   -0.7391 1.0938 3.5   -0.5657 0.8343 3.5   -0.7071 0.6929 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -1 1.4 3.5   -0.8 1.4 3.5   -0.7391 1.0938 3.5   -0.9239 1.0173 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 3.5   -0.7391 1.7062 3.5   -0.8 1.4 3.5   -1 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 3.5   -0.5657 1.9657 3.5   -0.7391 1.7062 3.5   -0.9239 1.7827 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 3.5   -0.3062 2.1391 3.5   -0.5657 1.9657 3.5   -0.7071 2.1071 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 2.4 3.5   0 2.2 3.5   -0.3062 2.1391 3.5   -0.3827 2.3239 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.5   0.9239 1.7827 3.5   0.9239 1.7827 3.8   1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 3.5   0.7071 2.1071 3.5   0.7071 2.1071 3.8   0.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 3.5   0.3827 2.3239 3.5   0.3827 2.3239 3.8   0.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 3.5   0 2.4 3.5   0 2.4 3.8   0.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 2.4 3.5   -0.3827 2.3239 3.5   -0.3827 2.3239 3.8   0 2.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 3.5   -0.7071 2.1071 3.5   -0.7071 2.1071 3.8   -0.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 3.5   -0.9239 1.7827 3.5   -0.9239 1.7827 3.8   -0.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 3.5   -1 1.4 3.5   -1 1.4 3.8   -0.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -1 1.4 3.5   -0.9239 1.0173 3.5   -0.9239 1.0173 3.8   -1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 3.5   -0.7071 0.6929 3.5   -0.7071 0.6929 3.8   -0.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 3.5   -0.3827 0.4761 3.5   -0.3827 0.4761 3.8   -0.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 3.5   0 0.4 3.5   0 0.4 3.8   -0.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 0.4 3.5   0.3827 0.4761 3.5   0.3827 0.4761 3.8   0 0.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 3.5   0.7071 0.6929 3.5   0.7071 0.6929 3.8   0.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 3.5   0.9239 1.0173 3.5   0.9239 1.0173 3.8   0.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 3.5   1 1.4 3.5   1 1.4 3.8   0.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 3.8   -0.3062 2.1391 3.8   0 2.2 3.8   0 2.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 3.8   -0.5657 1.9657 3.8   -0.3062 2.1391 3.8   -0.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 3.8   -0.7391 1.7062 3.8   -0.5657 1.9657 3.8   -0.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -1 1.4 3.8   -0.8 1.4 3.8   -0.7391 1.7062 3.8   -0.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 3.8   -0.7391 1.0938 3.8   -0.8 1.4 3.8   -1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 3.8   -0.5657 0.8343 3.8   -0.7391 1.0938 3.8   -0.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 3.8   -0.3062 0.6609 3.8   -0.5657 0.8343 3.8   -0.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 0.4 3.8   0 0.6 3.8   -0.3062 0.6609 3.8   -0.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 3.8   0.3062 0.6609 3.8   0 0.6 3.8   0 0.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 3.8   0.5657 0.8343 3.8   0.3062 0.6609 3.8   0.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 3.8   0.7391 1.0938 3.8   0.5657 0.8343 3.8   0.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.8   0.8 1.4 3.8   0.7391 1.0938 3.8   0.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 3.8   0.7391 1.7062 3.8   0.8 1.4 3.8   1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 3.8   0.5657 1.9657 3.8   0.7391 1.7062 3.8   0.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 3.8   0.3062 2.1391 3.8   0.5657 1.9657 3.8   0.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 2.4 3.8   0 2.2 3.8   0.3062 2.1391 3.8   0.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3062 2.1391 3.8   -0.2296 1.9543 3.8   0 2 3.8   0 2.2 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.5657 1.9657 3.8   -0.4243 1.8243 3.8   -0.2296 1.9543 3.8   -0.3062 2.1391 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7391 1.7062 3.8   -0.5543 1.6296 3.8   -0.4243 1.8243 3.8   -0.5657 1.9657 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.8 1.4 3.8   -0.6 1.4 3.8   -0.5543 1.6296 3.8   -0.7391 1.7062 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.7391 1.0938 3.8   -0.5543 1.1704 3.8   -0.6 1.4 3.8   -0.8 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.5657 0.8343 3.8   -0.4243 0.9757 3.8   -0.5543 1.1704 3.8   -0.7391 1.0938 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray -0.3062 0.6609 3.8   -0.2296 0.8457 3.8   -0.4243 0.9757 3.8   -0.5657 0.8343 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 0.6 3.8   0 0.8 3.8   -0.2296 0.8457 3.8   -0.3062 0.6609 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3062 0.6609 3.8   0.2296 0.8457 3.8   0 0.8 3.8   0 0.6 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.5657 0.8343 3.8   0.4243 0.9757 3.8   0.2296 0.8457 3.8   0.3062 0.6609 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7391 1.0938 3.8   0.5543 1.1704 3.8   0.4243 0.9757 3.8   0.5657 0.8343 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.8 1.4 3.8   0.6 1.4 3.8   0.5543 1.1704 3.8   0.7391 1.0938 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.7391 1.7062 3.8   0.5543 1.6296 3.8   0.6 1.4 3.8   0.8 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.5657 1.9657 3.8   0.4243 1.8243 3.8   0.5543 1.6296 3.8   0.7391 1.7062 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0.3062 2.1391 3.8   0.2296 1.9543 3.8   0.4243 1.8243 3.8   0.5657 1.9657 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 0 2.2 3.8   0 2 3.8   0.2296 1.9543 3.8   0.3062 2.1391 3.8 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.4 1.4 3.5   1.4457 1.6296 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.4457 1.6296 3.5   1.5757 1.8243 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.5757 1.8243 3.5   1.7704 1.9543 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.7704 1.9543 3.5   2 2 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2 2 3.5   2.2296 1.9543 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.2296 1.9543 3.5   2.4243 1.8243 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.4243 1.8243 3.5   2.5543 1.6296 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.5543 1.6296 3.5   2.6 1.4 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.6 1.4 3.5   2.5543 1.1704 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.5543 1.1704 3.5   2.4243 0.9757 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.4243 0.9757 3.5   2.2296 0.8457 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2.2296 0.8457 3.5   2 0.8 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   2 0.8 3.5   1.7704 0.8457 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.7704 0.8457 3.5   1.5757 0.9757 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.5757 0.9757 3.5   1.4457 1.1704 3.5 LAYER ares_navalcannon
+TRI ld_dark_gray 2 1.4 3.5   1.4457 1.1704 3.5   1.4 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 3.5   2.3062 2.1391 3.5   2 2.2 3.5   2 2.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 3.5   2.5657 1.9657 3.5   2.3062 2.1391 3.5   2.3827 2.3239 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 3.5   2.7391 1.7062 3.5   2.5657 1.9657 3.5   2.7071 2.1071 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 3 1.4 3.5   2.8 1.4 3.5   2.7391 1.7062 3.5   2.9239 1.7827 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 3.5   2.7391 1.0938 3.5   2.8 1.4 3.5   3 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 3.5   2.5657 0.8343 3.5   2.7391 1.0938 3.5   2.9239 1.0173 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 3.5   2.3062 0.6609 3.5   2.5657 0.8343 3.5   2.7071 0.6929 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 0.4 3.5   2 0.6 3.5   2.3062 0.6609 3.5   2.3827 0.4761 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 3.5   1.6938 0.6609 3.5   2 0.6 3.5   2 0.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 3.5   1.4343 0.8343 3.5   1.6938 0.6609 3.5   1.6173 0.4761 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 3.5   1.2609 1.0938 3.5   1.4343 0.8343 3.5   1.2929 0.6929 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.5   1.2 1.4 3.5   1.2609 1.0938 3.5   1.0761 1.0173 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 3.5   1.2609 1.7062 3.5   1.2 1.4 3.5   1 1.4 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 3.5   1.4343 1.9657 3.5   1.2609 1.7062 3.5   1.0761 1.7827 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 3.5   1.6938 2.1391 3.5   1.4343 1.9657 3.5   1.2929 2.1071 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 2.4 3.5   2 2.2 3.5   1.6938 2.1391 3.5   1.6173 2.3239 3.5 LAYER ares_navalcannon
+QUAD ld_dark_gray 3 1.4 3.5   2.9239 1.7827 3.5   2.9239 1.7827 3.8   3 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 3.5   2.7071 2.1071 3.5   2.7071 2.1071 3.8   2.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 3.5   2.3827 2.3239 3.5   2.3827 2.3239 3.8   2.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 3.5   2 2.4 3.5   2 2.4 3.8   2.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 2.4 3.5   1.6173 2.3239 3.5   1.6173 2.3239 3.8   2 2.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 3.5   1.2929 2.1071 3.5   1.2929 2.1071 3.8   1.6173 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 3.5   1.0761 1.7827 3.5   1.0761 1.7827 3.8   1.2929 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 3.5   1 1.4 3.5   1 1.4 3.8   1.0761 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.5   1.0761 1.0173 3.5   1.0761 1.0173 3.8   1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 3.5   1.2929 0.6929 3.5   1.2929 0.6929 3.8   1.0761 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 3.5   1.6173 0.4761 3.5   1.6173 0.4761 3.8   1.2929 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 3.5   2 0.4 3.5   2 0.4 3.8   1.6173 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 0.4 3.5   2.3827 0.4761 3.5   2.3827 0.4761 3.8   2 0.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 3.5   2.7071 0.6929 3.5   2.7071 0.6929 3.8   2.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 3.5   2.9239 1.0173 3.5   2.9239 1.0173 3.8   2.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 3.5   3 1.4 3.5   3 1.4 3.8   2.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 3.8   1.6938 2.1391 3.8   2 2.2 3.8   2 2.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 3.8   1.4343 1.9657 3.8   1.6938 2.1391 3.8   1.6173 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 3.8   1.2609 1.7062 3.8   1.4343 1.9657 3.8   1.2929 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1 1.4 3.8   1.2 1.4 3.8   1.2609 1.7062 3.8   1.0761 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 3.8   1.2609 1.0938 3.8   1.2 1.4 3.8   1 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 3.8   1.4343 0.8343 3.8   1.2609 1.0938 3.8   1.0761 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 3.8   1.6938 0.6609 3.8   1.4343 0.8343 3.8   1.2929 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 0.4 3.8   2 0.6 3.8   1.6938 0.6609 3.8   1.6173 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 3.8   2.3062 0.6609 3.8   2 0.6 3.8   2 0.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 3.8   2.5657 0.8343 3.8   2.3062 0.6609 3.8   2.3827 0.4761 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 3.8   2.7391 1.0938 3.8   2.5657 0.8343 3.8   2.7071 0.6929 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 3 1.4 3.8   2.8 1.4 3.8   2.7391 1.0938 3.8   2.9239 1.0173 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 3.8   2.7391 1.7062 3.8   2.8 1.4 3.8   3 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 3.8   2.5657 1.9657 3.8   2.7391 1.7062 3.8   2.9239 1.7827 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 3.8   2.3062 2.1391 3.8   2.5657 1.9657 3.8   2.7071 2.1071 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 2.4 3.8   2 2.2 3.8   2.3062 2.1391 3.8   2.3827 2.3239 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6938 2.1391 3.8   1.7704 1.9543 3.8   2 2 3.8   2 2.2 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.4343 1.9657 3.8   1.5757 1.8243 3.8   1.7704 1.9543 3.8   1.6938 2.1391 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2609 1.7062 3.8   1.4457 1.6296 3.8   1.5757 1.8243 3.8   1.4343 1.9657 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2 1.4 3.8   1.4 1.4 3.8   1.4457 1.6296 3.8   1.2609 1.7062 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.2609 1.0938 3.8   1.4457 1.1704 3.8   1.4 1.4 3.8   1.2 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.4343 0.8343 3.8   1.5757 0.9757 3.8   1.4457 1.1704 3.8   1.2609 1.0938 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 1.6938 0.6609 3.8   1.7704 0.8457 3.8   1.5757 0.9757 3.8   1.4343 0.8343 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 0.6 3.8   2 0.8 3.8   1.7704 0.8457 3.8   1.6938 0.6609 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3062 0.6609 3.8   2.2296 0.8457 3.8   2 0.8 3.8   2 0.6 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.5657 0.8343 3.8   2.4243 0.9757 3.8   2.2296 0.8457 3.8   2.3062 0.6609 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7391 1.0938 3.8   2.5543 1.1704 3.8   2.4243 0.9757 3.8   2.5657 0.8343 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.8 1.4 3.8   2.6 1.4 3.8   2.5543 1.1704 3.8   2.7391 1.0938 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.7391 1.7062 3.8   2.5543 1.6296 3.8   2.6 1.4 3.8   2.8 1.4 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.5657 1.9657 3.8   2.4243 1.8243 3.8   2.5543 1.6296 3.8   2.7391 1.7062 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2.3062 2.1391 3.8   2.2296 1.9543 3.8   2.4243 1.8243 3.8   2.5657 1.9657 3.8 LAYER ares_navalcannon
+QUAD ld_dark_gray 2 2.2 3.8   2 2 3.8   2.2296 1.9543 3.8   2.3062 2.1391 3.8 LAYER ares_navalcannon
+

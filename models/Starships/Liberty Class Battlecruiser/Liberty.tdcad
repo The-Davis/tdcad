@@ -1,0 +1,23 @@
+﻿# Imported from LDraw: Liberty.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER liberty
+LAYER liberty_hull_bottom
+LAYER liberty_hull_center
+LAYER liberty_hull_side_a
+LAYER liberty_hull_side_b
+LAYER liberty_hull_top
+
+# --- Preserved External Sub-Model References (9) ---
+REF Liberty_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER liberty_hull_center
+REF Liberty_Hull_Side_A.tdcad POS 5.8 -2 -46.4 ROT 180 0 90 LAYER liberty_hull_side_a
+REF Liberty_Hull_Side_A.tdcad POS -3.8 -2 -6.4 ROT 0 0 90 LAYER liberty_hull_side_a
+REF Liberty_Hull_Bottom.tdcad POS 1 -2.8 -24.4 ROT 0 0 -180 LAYER liberty_hull_bottom
+REF Liberty_Hull_Side_B.tdcad POS -5.8 -1 -26.4 ROT 0 0 90 LAYER liberty_hull_side_b
+REF Liberty_Hull_Side_B.tdcad POS 7.8 1 -26.4 ROT 0 0 -90 LAYER liberty_hull_side_b
+REF Liberty_Hull_Side_A.tdcad POS -3.8 2 -46.4 ROT 180 0 -90 LAYER liberty_hull_side_a
+REF Liberty_Hull_Side_A.tdcad POS 5.8 2 -6.4 ROT 0 0 -90 LAYER liberty_hull_side_a
+REF Liberty_Hull_Top.tdcad POS 1 2.8 -24.4 LAYER liberty_hull_top
+

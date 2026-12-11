@@ -137,11 +137,11 @@ public sealed class ValkyrieFighterRig
         Assets = existingLibrary ?? new FilmAssetLibrary(valkyrieModelDir);
 
         string resolvedWeaponsDir = weaponsDir
-            ?? Path.GetFullPath(Path.Combine(valkyrieModelDir, "..", "..", "Weapons"));
+            ?? Path.GetFullPath(Path.Combine(valkyrieModelDir, "..", "..", "..", "Weapons"));
         string resolvedPiranhaDir = piranhaDir
             ?? Path.GetFullPath(Path.Combine(valkyrieModelDir, "..", "F-16 Piranha Superiority Fighter"));
         string resolvedPilotDir = charactersDir
-            ?? Path.GetFullPath(Path.Combine(valkyrieModelDir, "..", "..", "Characters", "HRE Fighter Pilot"));
+            ?? Path.GetFullPath(Path.Combine(valkyrieModelDir, "..", "..", "..", "Characters", "HRE Fighter Pilot"));
 
         EnsureModelsExist(valkyrieModelDir, resolvedPiranhaDir);
         LoadRigAssets(valkyrieModelDir, resolvedWeaponsDir, resolvedPiranhaDir, resolvedPilotDir);

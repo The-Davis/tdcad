@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: FireEngine.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER fireengine
+LAYER fireengine_chassis
+LAYER fireengine_chassis_front
+LAYER fireengine_nozzle
+LAYER fireengine_tire
+
+# --- Preserved External Sub-Model References (7) ---
+REF FireEngine_Chassis_Front.tdcad POS -1.125 0.8625 3.45 ROT 90 0 -180 LAYER fireengine_chassis_front
+REF FireEngine_Tire.tdcad POS -1.125 0.5625 -6 ROT 0 -90 0 LAYER fireengine_tire
+REF FireEngine_Tire.tdcad POS 1.125 0.5625 -3.75 ROT 0 90 0 LAYER fireengine_tire
+REF FireEngine_Tire.tdcad POS -1.125 0.5625 -1.5 ROT 0 -90 0 LAYER fireengine_tire
+REF FireEngine_Tire.tdcad POS 1.125 0.5625 0.75 ROT 0 90 0 LAYER fireengine_tire
+REF FireEngine_Chassis.tdcad POS -0.1875 0.6 0 LAYER fireengine_chassis
+REF FireEngine_Nozzle.tdcad POS 0.1875 3.45 -2.25 LAYER fireengine_nozzle
+

@@ -1,0 +1,1373 @@
+﻿# Imported from LDraw: Nechushtan.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+
+LAYER nechushtan
+LAYER nechushtan_bridge
+LAYER nechushtan_hull_bottom_back
+LAYER nechushtan_hull_bottom_front
+LAYER nechushtan_hull_center
+LAYER nechushtan_hull_side
+LAYER nechushtan_hull_top_front
+
+# --- Preserved External Sub-Model References (7) ---
+REF Nechushtan_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER nechushtan_hull_center
+REF Nechushtan_Hull_Top_Front.tdcad POS 1 2.8 -53 LAYER nechushtan_hull_top_front
+REF Nechushtan_Hull_Side.tdcad POS 0.2 0 -15 ROT 0 0 90 LAYER nechushtan_hull_side
+REF Nechushtan_Hull_Side.tdcad POS 5.8 -8 -15 ROT 0 0 -90 LAYER nechushtan_hull_side
+REF Nechushtan_Bridge.tdcad POS 5 8.8 -139 LAYER nechushtan_bridge
+REF Nechushtan_Hull_Bottom_Front.tdcad POS 1 -10.8 -43 ROT 180 0 0 LAYER nechushtan_hull_bottom_front
+REF Nechushtan_Hull_Bottom_Back.tdcad POS 5 -16.8 -141 ROT 180 0 0 LAYER nechushtan_hull_bottom_back
+
+# --- Sub-model / Layer: nechushtan (0 joined blocks, 1348 detail faces) ---
+QUAD ld_black -5.4 -4 -8.2   -1.1 -4 0   -1.1 4 0   -5.4 4 -8.2 LAYER nechushtan
+QUAD ld_black -5.4 -4 -11.2   -5.4 -4 -8.2   -5.4 4 -8.2   -5.4 4 -11.2 LAYER nechushtan
+QUAD ld_black -0.6 -4 0   -0.6 4 0   -1.1 4 0   -1.1 -4 0 LAYER nechushtan
+QUAD ld_black -0.6 4 0   -0.6 4 -11.75   -0.85 4 -11.75   -1.1 4 0 LAYER nechushtan
+QUAD ld_black -4.6 4 -11.2   -5.4 4 -8.2   -1.1 4 0   -0.85 4 -11.75 LAYER nechushtan
+QUAD ld_black -4.6 4 -11.2   -0.85 4 -11.75   -0.85 4 -12   -4.6 4 -12 LAYER nechushtan
+TRI ld_black -5.4 4 -11.2   -5.4 4 -8.2   -4.6 4 -11.2 LAYER nechushtan
+TRI ld_black -0.85 4 -11.75   -0.6 4 -11.75   -0.619 4 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 4 -11.75   -0.619 4 -11.8457   -0.6732 4 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 4 -11.75   -0.6732 4 -11.9268   -0.7543 4 -11.981 LAYER nechushtan
+TRI ld_black -0.85 4 -11.75   -0.7543 4 -11.981   -0.85 4 -12 LAYER nechushtan
+QUAD ld_black -4.6 2.6 -11.6   -5 2.6 -11.6   -5 2.6 -10.8   -4.6 2.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 2.6 -11.6   -4.6 3.2 -11.6   -5 3.2 -11.6   -5 2.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 2.6 -11.6   -5 3.2 -11.6   -5 3.2 -10.8   -5 2.6 -10.8 LAYER nechushtan
+TRI ld_black -4.6 3.2 -11.2   -5 3.2 -11.6   -4.6 3.2 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 3.2 -10.8   -5 3.2 -10.8   -5 3.2 -11.6   -4.6 3.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 3.6 -11.6   -4.6 3.6 -11.2   -4.6 3.2 -11.2   -4.6 3.2 -11.6 LAYER nechushtan
+TRI ld_black -4.6 3.6 -11.2   -4.2 3.6 -11.2   -4.6 3.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.2 3.6 -10.8   -4.6 3.2 -10.8   -4.6 3.2 -11.2   -4.2 3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 3.2 -10.8   -4.2 3.6 -10.8   -5 3.6 -10.8   -5 3.2 -10.8 LAYER nechushtan
+QUAD ld_black -5 1.4 -11.6   -5 0.6 -11.6   -4.6 0.6 -11.6   -4.6 1.4 -11.6 LAYER nechushtan
+QUAD ld_black -5 0.6 -11.6   -5 0.6 -10.8   -4.6 0.6 -10.8   -4.6 0.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 1.4 -11.6   -4.6 1.4 -10.8   -5 1.4 -10.8   -5 1.4 -11.6 LAYER nechushtan
+QUAD ld_black -5 1.4 -11.6   -5 1.4 -10.8   -5 0.6 -10.8   -5 0.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -0.6 -11.6   -5 -1.4 -11.6   -4.6 -1.4 -11.6   -4.6 -0.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -1.4 -11.6   -5 -1.4 -10.8   -4.6 -1.4 -10.8   -4.6 -1.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -0.6 -11.6   -4.6 -0.6 -10.8   -5 -0.6 -10.8   -5 -0.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -0.6 -11.6   -5 -0.6 -10.8   -5 -1.4 -10.8   -5 -1.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -2.6 -11.6   -4.6 -2.6 -10.8   -5 -2.6 -10.8   -5 -2.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -2.6 -11.6   -5 -2.6 -11.6   -5 -3.2 -11.6   -4.6 -3.2 -11.6 LAYER nechushtan
+QUAD ld_black -5 -2.6 -11.6   -5 -2.6 -10.8   -5 -3.2 -10.8   -5 -3.2 -11.6 LAYER nechushtan
+TRI ld_black -4.6 -3.2 -11.6   -5 -3.2 -11.6   -4.6 -3.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -3.2 -11.2   -5 -3.2 -11.6   -5 -3.2 -10.8   -4.6 -3.2 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -3.6 -11.6   -4.6 -3.2 -11.6   -4.6 -3.2 -11.2   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -4.6 -3.6 -11.2   -4.6 -3.2 -11.2   -4.2 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -3.2 -10.8   -4.2 -3.6 -10.8   -4.2 -3.6 -11.2   -4.6 -3.2 -11.2 LAYER nechushtan
+QUAD ld_black -5 -3.2 -10.8   -5 -3.6 -10.8   -4.2 -3.6 -10.8   -4.6 -3.2 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 2.2 -11.2   -4.6 2.2 -11.6   -4.6 2.6 -11.6   -4.6 2.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 1.4 -10.8   -4.6 1.4 -11.6   -4.6 1.8 -11.6   -4.6 1.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 0.2 -11.2   -4.6 0.2 -11.6   -4.6 0.6 -11.6   -4.6 0.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -2.6 -10.8   -4.6 -2.6 -11.6   -4.6 -2.2 -11.6   -4.6 -2.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -1.8 -11.2   -4.6 -1.8 -11.6   -4.6 -1.4 -11.6   -4.6 -1.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -0.6 -10.8   -4.6 -0.6 -11.6   -4.6 -0.2 -11.6   -4.6 -0.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 1.4 -10.8   -4.6 1.8 -11.2   -4.6 2.2 -11.2   -4.6 2.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -0.6 -10.8   -4.6 -0.2 -11.2   -4.6 0.2 -11.2   -4.6 0.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -2.6 -10.8   -4.6 -2.2 -11.2   -4.6 -1.8 -11.2   -4.6 -1.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 1.4 -10.8   -4.6 2.6 -10.8   -5 2.6 -10.8   -5 1.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -0.6 -10.8   -4.6 0.6 -10.8   -5 0.6 -10.8   -5 -0.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -2.6 -10.8   -4.6 -1.4 -10.8   -5 -1.4 -10.8   -5 -2.6 -10.8 LAYER nechushtan
+QUAD ld_black -5.4 0.2 -11.6   -5.4 0.2 -11.2   -5.4 1.8 -11.2   -5.4 1.8 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 -1.8 -11.6   -5.4 -1.8 -11.2   -5.4 -0.2 -11.2   -5.4 -0.2 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 2.2 -11.6   -5.4 2.2 -11.2   -5.4 3.6 -11.2   -5.4 3.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 -2.2 -11.6   -5.4 -3.6 -11.6   -5.4 -3.6 -11.2   -5.4 -2.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 1.8 -11.2   -5.4 2.2 -11.2   -4.6 2.2 -11.2   -4.6 1.8 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 2.2 -11.2   -5.4 2.2 -11.6   -4.6 2.2 -11.6   -4.6 2.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 1.8 -11.2   -4.6 1.8 -11.6   -5.4 1.8 -11.6   -5.4 1.8 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -0.2 -11.2   -5.4 0.2 -11.2   -4.6 0.2 -11.2   -4.6 -0.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 0.2 -11.2   -5.4 0.2 -11.6   -4.6 0.2 -11.6   -4.6 0.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -0.2 -11.2   -4.6 -0.2 -11.6   -5.4 -0.2 -11.6   -5.4 -0.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -2.2 -11.2   -5.4 -1.8 -11.2   -4.6 -1.8 -11.2   -4.6 -2.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -1.8 -11.2   -5.4 -1.8 -11.6   -4.6 -1.8 -11.6   -4.6 -1.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -2.2 -11.2   -4.6 -2.2 -11.6   -5.4 -2.2 -11.6   -5.4 -2.2 -11.2 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -4.6304 2.2 -11.7531   -4.6 2.2 -11.6 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -4.7172 2.2 -11.8828   -4.6304 2.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -4.8469 2.2 -11.9696   -4.7172 2.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -5 2.2 -12   -4.8469 2.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -5.1531 2.2 -11.9696   -5 2.2 -12 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -5.2828 2.2 -11.8828   -5.1531 2.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -5.3696 2.2 -11.7531   -5.2828 2.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 2.2 -11.6   -5.4 2.2 -11.6   -5.3696 2.2 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 3.6 -11.7531   -4.6 3.6 -11.6   -4.6 2.2 -11.6   -4.6304 2.2 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 3.6 -11.8828   -4.6304 3.6 -11.7531   -4.6304 2.2 -11.7531   -4.7172 2.2 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 3.6 -11.9696   -4.7172 3.6 -11.8828   -4.7172 2.2 -11.8828   -4.8469 2.2 -11.9696 LAYER nechushtan
+QUAD ld_black -5 3.6 -12   -4.8469 3.6 -11.9696   -4.8469 2.2 -11.9696   -5 2.2 -12 LAYER nechushtan
+QUAD ld_black -5.1531 3.6 -11.9696   -5 3.6 -12   -5 2.2 -12   -5.1531 2.2 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 3.6 -11.8828   -5.1531 3.6 -11.9696   -5.1531 2.2 -11.9696   -5.2828 2.2 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 3.6 -11.7531   -5.2828 3.6 -11.8828   -5.2828 2.2 -11.8828   -5.3696 2.2 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 3.6 -11.6   -5.3696 3.6 -11.7531   -5.3696 2.2 -11.7531   -5.4 2.2 -11.6 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -4.6304 0.2 -11.7531   -4.6 0.2 -11.6 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -4.7172 0.2 -11.8828   -4.6304 0.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -4.8469 0.2 -11.9696   -4.7172 0.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -5 0.2 -12   -4.8469 0.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -5.1531 0.2 -11.9696   -5 0.2 -12 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -5.2828 0.2 -11.8828   -5.1531 0.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -5.3696 0.2 -11.7531   -5.2828 0.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 0.2 -11.6   -5.4 0.2 -11.6   -5.3696 0.2 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 1.8 -11.7531   -4.6 1.8 -11.6   -4.6 0.2 -11.6   -4.6304 0.2 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 1.8 -11.8828   -4.6304 1.8 -11.7531   -4.6304 0.2 -11.7531   -4.7172 0.2 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 1.8 -11.9696   -4.7172 1.8 -11.8828   -4.7172 0.2 -11.8828   -4.8469 0.2 -11.9696 LAYER nechushtan
+QUAD ld_black -5 1.8 -12   -4.8469 1.8 -11.9696   -4.8469 0.2 -11.9696   -5 0.2 -12 LAYER nechushtan
+QUAD ld_black -5.1531 1.8 -11.9696   -5 1.8 -12   -5 0.2 -12   -5.1531 0.2 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 1.8 -11.8828   -5.1531 1.8 -11.9696   -5.1531 0.2 -11.9696   -5.2828 0.2 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 1.8 -11.7531   -5.2828 1.8 -11.8828   -5.2828 0.2 -11.8828   -5.3696 0.2 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 1.8 -11.6   -5.3696 1.8 -11.7531   -5.3696 0.2 -11.7531   -5.4 0.2 -11.6 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -4.6304 -1.8 -11.7531   -4.6 -1.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -4.7172 -1.8 -11.8828   -4.6304 -1.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -4.8469 -1.8 -11.9696   -4.7172 -1.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -5 -1.8 -12   -4.8469 -1.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -5.1531 -1.8 -11.9696   -5 -1.8 -12 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -5.2828 -1.8 -11.8828   -5.1531 -1.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -5.3696 -1.8 -11.7531   -5.2828 -1.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -1.8 -11.6   -5.4 -1.8 -11.6   -5.3696 -1.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 -0.2 -11.7531   -4.6 -0.2 -11.6   -4.6 -1.8 -11.6   -4.6304 -1.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 -0.2 -11.8828   -4.6304 -0.2 -11.7531   -4.6304 -1.8 -11.7531   -4.7172 -1.8 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 -0.2 -11.9696   -4.7172 -0.2 -11.8828   -4.7172 -1.8 -11.8828   -4.8469 -1.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5 -0.2 -12   -4.8469 -0.2 -11.9696   -4.8469 -1.8 -11.9696   -5 -1.8 -12 LAYER nechushtan
+QUAD ld_black -5.1531 -0.2 -11.9696   -5 -0.2 -12   -5 -1.8 -12   -5.1531 -1.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 -0.2 -11.8828   -5.1531 -0.2 -11.9696   -5.1531 -1.8 -11.9696   -5.2828 -1.8 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 -0.2 -11.7531   -5.2828 -0.2 -11.8828   -5.2828 -1.8 -11.8828   -5.3696 -1.8 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 -0.2 -11.6   -5.3696 -0.2 -11.7531   -5.3696 -1.8 -11.7531   -5.4 -1.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -4.6 -2.2 -11.6   -4.6304 -2.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -4.6304 -2.2 -11.7531   -4.7172 -2.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -4.7172 -2.2 -11.8828   -4.8469 -2.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -4.8469 -2.2 -11.9696   -5 -2.2 -12 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -5 -2.2 -12   -5.1531 -2.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -5.1531 -2.2 -11.9696   -5.2828 -2.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -5.2828 -2.2 -11.8828   -5.3696 -2.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -2.2 -11.6   -5.3696 -2.2 -11.7531   -5.4 -2.2 -11.6 LAYER nechushtan
+QUAD ld_black -4.6304 -3.6 -11.7531   -4.6304 -2.2 -11.7531   -4.6 -2.2 -11.6   -4.6 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.7172 -3.6 -11.8828   -4.7172 -2.2 -11.8828   -4.6304 -2.2 -11.7531   -4.6304 -3.6 -11.7531 LAYER nechushtan
+QUAD ld_black -4.8469 -3.6 -11.9696   -4.8469 -2.2 -11.9696   -4.7172 -2.2 -11.8828   -4.7172 -3.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5 -3.6 -12   -5 -2.2 -12   -4.8469 -2.2 -11.9696   -4.8469 -3.6 -11.9696 LAYER nechushtan
+QUAD ld_black -5.1531 -3.6 -11.9696   -5.1531 -2.2 -11.9696   -5 -2.2 -12   -5 -3.6 -12 LAYER nechushtan
+QUAD ld_black -5.2828 -3.6 -11.8828   -5.2828 -2.2 -11.8828   -5.1531 -2.2 -11.9696   -5.1531 -3.6 -11.9696 LAYER nechushtan
+QUAD ld_black -5.3696 -3.6 -11.7531   -5.3696 -2.2 -11.7531   -5.2828 -2.2 -11.8828   -5.2828 -3.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5.4 -3.6 -11.6   -5.4 -2.2 -11.6   -5.3696 -2.2 -11.7531   -5.3696 -3.6 -11.7531 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -4.6 1.8 -11.6   -4.6304 1.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -4.6304 1.8 -11.7531   -4.7172 1.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -4.7172 1.8 -11.8828   -4.8469 1.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -4.8469 1.8 -11.9696   -5 1.8 -12 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -5 1.8 -12   -5.1531 1.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -5.1531 1.8 -11.9696   -5.2828 1.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -5.2828 1.8 -11.8828   -5.3696 1.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 1.8 -11.6   -5.3696 1.8 -11.7531   -5.4 1.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -4.6 -0.2 -11.6   -4.6304 -0.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -4.6304 -0.2 -11.7531   -4.7172 -0.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -4.7172 -0.2 -11.8828   -4.8469 -0.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -4.8469 -0.2 -11.9696   -5 -0.2 -12 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -5 -0.2 -12   -5.1531 -0.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -5.1531 -0.2 -11.9696   -5.2828 -0.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -5.2828 -0.2 -11.8828   -5.3696 -0.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -0.2 -11.6   -5.3696 -0.2 -11.7531   -5.4 -0.2 -11.6 LAYER nechushtan
+QUAD ld_black -5 3.5663 -11.8625   -5 3.6 -11.95   -5.1339 3.6 -11.9234   -5.1005 3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -5.1005 3.5663 -11.8425   -5.1339 3.6 -11.9234   -5.2475 3.6 -11.8475   -5.1856 3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -5.1856 3.5663 -11.7856   -5.2475 3.6 -11.8475   -5.3234 3.6 -11.7339   -5.2425 3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -5.2425 3.5663 -11.7005   -5.3234 3.6 -11.7339   -5.35 3.6 -11.6   -5.2625 3.5663 -11.6 LAYER nechushtan
+QUAD ld_black -5.2625 3.5663 -11.6   -5.35 3.6 -11.6   -5.3234 3.6 -11.4661   -5.2425 3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -5.2425 3.5663 -11.4995   -5.3234 3.6 -11.4661   -5.2475 3.6 -11.3525   -5.1856 3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -5.1856 3.5663 -11.4144   -5.2475 3.6 -11.3525   -5.1339 3.6 -11.2766   -5.1005 3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -5.1005 3.5663 -11.3575   -5.1339 3.6 -11.2766   -5 3.6 -11.25   -5 3.5663 -11.3375 LAYER nechushtan
+QUAD ld_black -5 3.5663 -11.3375   -5 3.6 -11.25   -4.8661 3.6 -11.2766   -4.8995 3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -4.8995 3.5663 -11.3575   -4.8661 3.6 -11.2766   -4.7525 3.6 -11.3525   -4.8144 3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -4.8144 3.5663 -11.4144   -4.7525 3.6 -11.3525   -4.6766 3.6 -11.4661   -4.7575 3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -4.7575 3.5663 -11.4995   -4.6766 3.6 -11.4661   -4.65 3.6 -11.6   -4.7375 3.5663 -11.6 LAYER nechushtan
+QUAD ld_black -4.7375 3.5663 -11.6   -4.65 3.6 -11.6   -4.6766 3.6 -11.7339   -4.7575 3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -4.7575 3.5663 -11.7005   -4.6766 3.6 -11.7339   -4.7525 3.6 -11.8475   -4.8144 3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -4.8144 3.5663 -11.7856   -4.7525 3.6 -11.8475   -4.8661 3.6 -11.9234   -4.8995 3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -4.8995 3.5663 -11.8425   -4.8661 3.6 -11.9234   -5 3.6 -11.95   -5 3.5663 -11.8625 LAYER nechushtan
+QUAD ld_black -5 3.5663 -11.8625   -5.1005 3.5663 -11.8425   -5.0502 3.5325 -11.7213   -5 3.5325 -11.7313 LAYER nechushtan
+QUAD ld_black -5.1005 3.5663 -11.8425   -5.1856 3.5663 -11.7856   -5.0928 3.5325 -11.6928   -5.0502 3.5325 -11.7213 LAYER nechushtan
+QUAD ld_black -5.1856 3.5663 -11.7856   -5.2425 3.5663 -11.7005   -5.1213 3.5325 -11.6502   -5.0928 3.5325 -11.6928 LAYER nechushtan
+QUAD ld_black -5.2425 3.5663 -11.7005   -5.2625 3.5663 -11.6   -5.1313 3.5325 -11.6   -5.1213 3.5325 -11.6502 LAYER nechushtan
+QUAD ld_black -5.2625 3.5663 -11.6   -5.2425 3.5663 -11.4995   -5.1213 3.5325 -11.5498   -5.1313 3.5325 -11.6 LAYER nechushtan
+QUAD ld_black -5.2425 3.5663 -11.4995   -5.1856 3.5663 -11.4144   -5.0928 3.5325 -11.5072   -5.1213 3.5325 -11.5498 LAYER nechushtan
+QUAD ld_black -5.1856 3.5663 -11.4144   -5.1005 3.5663 -11.3575   -5.0502 3.5325 -11.4787   -5.0928 3.5325 -11.5072 LAYER nechushtan
+QUAD ld_black -5.1005 3.5663 -11.3575   -5 3.5663 -11.3375   -5 3.5325 -11.4688   -5.0502 3.5325 -11.4787 LAYER nechushtan
+QUAD ld_black -5 3.5663 -11.3375   -4.8995 3.5663 -11.3575   -4.9498 3.5325 -11.4787   -5 3.5325 -11.4688 LAYER nechushtan
+QUAD ld_black -4.8995 3.5663 -11.3575   -4.8144 3.5663 -11.4144   -4.9072 3.5325 -11.5072   -4.9498 3.5325 -11.4787 LAYER nechushtan
+QUAD ld_black -4.8144 3.5663 -11.4144   -4.7575 3.5663 -11.4995   -4.8787 3.5325 -11.5498   -4.9072 3.5325 -11.5072 LAYER nechushtan
+QUAD ld_black -4.7575 3.5663 -11.4995   -4.7375 3.5663 -11.6   -4.8688 3.5325 -11.6   -4.8787 3.5325 -11.5498 LAYER nechushtan
+QUAD ld_black -4.7375 3.5663 -11.6   -4.7575 3.5663 -11.7005   -4.8787 3.5325 -11.6502   -4.8688 3.5325 -11.6 LAYER nechushtan
+QUAD ld_black -4.7575 3.5663 -11.7005   -4.8144 3.5663 -11.7856   -4.9072 3.5325 -11.6928   -4.8787 3.5325 -11.6502 LAYER nechushtan
+QUAD ld_black -4.8144 3.5663 -11.7856   -4.8995 3.5663 -11.8425   -4.9498 3.5325 -11.7213   -4.9072 3.5325 -11.6928 LAYER nechushtan
+QUAD ld_black -4.8995 3.5663 -11.8425   -5 3.5663 -11.8625   -5 3.5325 -11.7313   -4.9498 3.5325 -11.7213 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5 3.5325 -11.7313   -5.0502 3.5325 -11.7213 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.0502 3.5325 -11.7213   -5.0928 3.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.0928 3.5325 -11.6928   -5.1213 3.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.1213 3.5325 -11.6502   -5.1313 3.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.1313 3.5325 -11.6   -5.1213 3.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.1213 3.5325 -11.5498   -5.0928 3.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.0928 3.5325 -11.5072   -5.0502 3.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5.0502 3.5325 -11.4787   -5 3.5325 -11.4688 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -5 3.5325 -11.4688   -4.9498 3.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.9498 3.5325 -11.4787   -4.9072 3.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.9072 3.5325 -11.5072   -4.8787 3.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.8787 3.5325 -11.5498   -4.8688 3.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.8688 3.5325 -11.6   -4.8787 3.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.8787 3.5325 -11.6502   -4.9072 3.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.9072 3.5325 -11.6928   -4.9498 3.5325 -11.7213 LAYER nechushtan
+TRI ld_black -5 3.525 -11.6   -4.9498 3.5325 -11.7213   -5 3.5325 -11.7313 LAYER nechushtan
+QUAD ld_black -5.1531 3.6 -11.9696   -5.1339 3.6 -11.9234   -5 3.6 -11.95   -5 3.6 -12 LAYER nechushtan
+QUAD ld_black -5.2828 3.6 -11.8828   -5.2475 3.6 -11.8475   -5.1339 3.6 -11.9234   -5.1531 3.6 -11.9696 LAYER nechushtan
+QUAD ld_black -5.3696 3.6 -11.7531   -5.3234 3.6 -11.7339   -5.2475 3.6 -11.8475   -5.2828 3.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5.4 3.6 -11.6   -5.35 3.6 -11.6   -5.3234 3.6 -11.7339   -5.3696 3.6 -11.7531 LAYER nechushtan
+QUAD ld_black -5.3696 3.6 -11.4469   -5.3234 3.6 -11.4661   -5.35 3.6 -11.6   -5.4 3.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.2828 3.6 -11.3172   -5.2475 3.6 -11.3525   -5.3234 3.6 -11.4661   -5.3696 3.6 -11.4469 LAYER nechushtan
+QUAD ld_black -5.1531 3.6 -11.2304   -5.1339 3.6 -11.2766   -5.2475 3.6 -11.3525   -5.2828 3.6 -11.3172 LAYER nechushtan
+QUAD ld_black -5 3.6 -11.2   -5 3.6 -11.25   -5.1339 3.6 -11.2766   -5.1531 3.6 -11.2304 LAYER nechushtan
+QUAD ld_black -4.8469 3.6 -11.2304   -4.8661 3.6 -11.2766   -5 3.6 -11.25   -5 3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.7172 3.6 -11.3172   -4.7525 3.6 -11.3525   -4.8661 3.6 -11.2766   -4.8469 3.6 -11.2304 LAYER nechushtan
+QUAD ld_black -4.6304 3.6 -11.4469   -4.6766 3.6 -11.4661   -4.7525 3.6 -11.3525   -4.7172 3.6 -11.3172 LAYER nechushtan
+QUAD ld_black -4.6 3.6 -11.6   -4.65 3.6 -11.6   -4.6766 3.6 -11.4661   -4.6304 3.6 -11.4469 LAYER nechushtan
+QUAD ld_black -4.6304 3.6 -11.7531   -4.6766 3.6 -11.7339   -4.65 3.6 -11.6   -4.6 3.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.7172 3.6 -11.8828   -4.7525 3.6 -11.8475   -4.6766 3.6 -11.7339   -4.6304 3.6 -11.7531 LAYER nechushtan
+QUAD ld_black -4.8469 3.6 -11.9696   -4.8661 3.6 -11.9234   -4.7525 3.6 -11.8475   -4.7172 3.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5 3.6 -12   -5 3.6 -11.95   -4.8661 3.6 -11.9234   -4.8469 3.6 -11.9696 LAYER nechushtan
+TRI ld_black -4.6304 3.6 -11.4469   -4.6 3.6 -11.2   -4.6 3.6 -11.6 LAYER nechushtan
+TRI ld_black -4.7172 3.6 -11.3172   -4.6 3.6 -11.2   -4.6304 3.6 -11.4469 LAYER nechushtan
+TRI ld_black -4.8469 3.6 -11.2304   -4.6 3.6 -11.2   -4.7172 3.6 -11.3172 LAYER nechushtan
+TRI ld_black -5 3.6 -11.2   -4.6 3.6 -11.2   -4.8469 3.6 -11.2304 LAYER nechushtan
+TRI ld_black -5.1531 3.6 -11.2304   -5.4 3.6 -11.2   -5 3.6 -11.2 LAYER nechushtan
+TRI ld_black -5.2828 3.6 -11.3172   -5.4 3.6 -11.2   -5.1531 3.6 -11.2304 LAYER nechushtan
+TRI ld_black -5.3696 3.6 -11.4469   -5.4 3.6 -11.2   -5.2828 3.6 -11.3172 LAYER nechushtan
+TRI ld_black -5.4 3.6 -11.6   -5.4 3.6 -11.2   -5.3696 3.6 -11.4469 LAYER nechushtan
+QUAD ld_black -5 -3.5663 -11.8625   -5.1005 -3.5663 -11.8425   -5.1339 -3.6 -11.9234   -5 -3.6 -11.95 LAYER nechushtan
+QUAD ld_black -5.1005 -3.5663 -11.8425   -5.1856 -3.5663 -11.7856   -5.2475 -3.6 -11.8475   -5.1339 -3.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5.1856 -3.5663 -11.7856   -5.2425 -3.5663 -11.7005   -5.3234 -3.6 -11.7339   -5.2475 -3.6 -11.8475 LAYER nechushtan
+QUAD ld_black -5.2425 -3.5663 -11.7005   -5.2625 -3.5663 -11.6   -5.35 -3.6 -11.6   -5.3234 -3.6 -11.7339 LAYER nechushtan
+QUAD ld_black -5.2625 -3.5663 -11.6   -5.2425 -3.5663 -11.4995   -5.3234 -3.6 -11.4661   -5.35 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.2425 -3.5663 -11.4995   -5.1856 -3.5663 -11.4144   -5.2475 -3.6 -11.3525   -5.3234 -3.6 -11.4661 LAYER nechushtan
+QUAD ld_black -5.1856 -3.5663 -11.4144   -5.1005 -3.5663 -11.3575   -5.1339 -3.6 -11.2766   -5.2475 -3.6 -11.3525 LAYER nechushtan
+QUAD ld_black -5.1005 -3.5663 -11.3575   -5 -3.5663 -11.3375   -5 -3.6 -11.25   -5.1339 -3.6 -11.2766 LAYER nechushtan
+QUAD ld_black -5 -3.5663 -11.3375   -4.8995 -3.5663 -11.3575   -4.8661 -3.6 -11.2766   -5 -3.6 -11.25 LAYER nechushtan
+QUAD ld_black -4.8995 -3.5663 -11.3575   -4.8144 -3.5663 -11.4144   -4.7525 -3.6 -11.3525   -4.8661 -3.6 -11.2766 LAYER nechushtan
+QUAD ld_black -4.8144 -3.5663 -11.4144   -4.7575 -3.5663 -11.4995   -4.6766 -3.6 -11.4661   -4.7525 -3.6 -11.3525 LAYER nechushtan
+QUAD ld_black -4.7575 -3.5663 -11.4995   -4.7375 -3.5663 -11.6   -4.65 -3.6 -11.6   -4.6766 -3.6 -11.4661 LAYER nechushtan
+QUAD ld_black -4.7375 -3.5663 -11.6   -4.7575 -3.5663 -11.7005   -4.6766 -3.6 -11.7339   -4.65 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.7575 -3.5663 -11.7005   -4.8144 -3.5663 -11.7856   -4.7525 -3.6 -11.8475   -4.6766 -3.6 -11.7339 LAYER nechushtan
+QUAD ld_black -4.8144 -3.5663 -11.7856   -4.8995 -3.5663 -11.8425   -4.8661 -3.6 -11.9234   -4.7525 -3.6 -11.8475 LAYER nechushtan
+QUAD ld_black -4.8995 -3.5663 -11.8425   -5 -3.5663 -11.8625   -5 -3.6 -11.95   -4.8661 -3.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5 -3.5663 -11.8625   -5 -3.5325 -11.7313   -5.0502 -3.5325 -11.7213   -5.1005 -3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -5.1005 -3.5663 -11.8425   -5.0502 -3.5325 -11.7213   -5.0928 -3.5325 -11.6928   -5.1856 -3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -5.1856 -3.5663 -11.7856   -5.0928 -3.5325 -11.6928   -5.1213 -3.5325 -11.6502   -5.2425 -3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -5.2425 -3.5663 -11.7005   -5.1213 -3.5325 -11.6502   -5.1313 -3.5325 -11.6   -5.2625 -3.5663 -11.6 LAYER nechushtan
+QUAD ld_black -5.2625 -3.5663 -11.6   -5.1313 -3.5325 -11.6   -5.1213 -3.5325 -11.5498   -5.2425 -3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -5.2425 -3.5663 -11.4995   -5.1213 -3.5325 -11.5498   -5.0928 -3.5325 -11.5072   -5.1856 -3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -5.1856 -3.5663 -11.4144   -5.0928 -3.5325 -11.5072   -5.0502 -3.5325 -11.4787   -5.1005 -3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -5.1005 -3.5663 -11.3575   -5.0502 -3.5325 -11.4787   -5 -3.5325 -11.4688   -5 -3.5663 -11.3375 LAYER nechushtan
+QUAD ld_black -5 -3.5663 -11.3375   -5 -3.5325 -11.4688   -4.9498 -3.5325 -11.4787   -4.8995 -3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -4.8995 -3.5663 -11.3575   -4.9498 -3.5325 -11.4787   -4.9072 -3.5325 -11.5072   -4.8144 -3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -4.8144 -3.5663 -11.4144   -4.9072 -3.5325 -11.5072   -4.8787 -3.5325 -11.5498   -4.7575 -3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -4.7575 -3.5663 -11.4995   -4.8787 -3.5325 -11.5498   -4.8688 -3.5325 -11.6   -4.7375 -3.5663 -11.6 LAYER nechushtan
+QUAD ld_black -4.7375 -3.5663 -11.6   -4.8688 -3.5325 -11.6   -4.8787 -3.5325 -11.6502   -4.7575 -3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -4.7575 -3.5663 -11.7005   -4.8787 -3.5325 -11.6502   -4.9072 -3.5325 -11.6928   -4.8144 -3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -4.8144 -3.5663 -11.7856   -4.9072 -3.5325 -11.6928   -4.9498 -3.5325 -11.7213   -4.8995 -3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -4.8995 -3.5663 -11.8425   -4.9498 -3.5325 -11.7213   -5 -3.5325 -11.7313   -5 -3.5663 -11.8625 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.0502 -3.5325 -11.7213   -5 -3.5325 -11.7313 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.0928 -3.5325 -11.6928   -5.0502 -3.5325 -11.7213 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.1213 -3.5325 -11.6502   -5.0928 -3.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.1313 -3.5325 -11.6   -5.1213 -3.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.1213 -3.5325 -11.5498   -5.1313 -3.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.0928 -3.5325 -11.5072   -5.1213 -3.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5.0502 -3.5325 -11.4787   -5.0928 -3.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5 -3.5325 -11.4688   -5.0502 -3.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.9498 -3.5325 -11.4787   -5 -3.5325 -11.4688 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.9072 -3.5325 -11.5072   -4.9498 -3.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.8787 -3.5325 -11.5498   -4.9072 -3.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.8688 -3.5325 -11.6   -4.8787 -3.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.8787 -3.5325 -11.6502   -4.8688 -3.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.9072 -3.5325 -11.6928   -4.8787 -3.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -4.9498 -3.5325 -11.7213   -4.9072 -3.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 -3.525 -11.6   -5 -3.5325 -11.7313   -4.9498 -3.5325 -11.7213 LAYER nechushtan
+QUAD ld_black -5.1531 -3.6 -11.9696   -5 -3.6 -12   -5 -3.6 -11.95   -5.1339 -3.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5.2828 -3.6 -11.8828   -5.1531 -3.6 -11.9696   -5.1339 -3.6 -11.9234   -5.2475 -3.6 -11.8475 LAYER nechushtan
+QUAD ld_black -5.3696 -3.6 -11.7531   -5.2828 -3.6 -11.8828   -5.2475 -3.6 -11.8475   -5.3234 -3.6 -11.7339 LAYER nechushtan
+QUAD ld_black -5.4 -3.6 -11.6   -5.3696 -3.6 -11.7531   -5.3234 -3.6 -11.7339   -5.35 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.3696 -3.6 -11.4469   -5.4 -3.6 -11.6   -5.35 -3.6 -11.6   -5.3234 -3.6 -11.4661 LAYER nechushtan
+QUAD ld_black -5.2828 -3.6 -11.3172   -5.3696 -3.6 -11.4469   -5.3234 -3.6 -11.4661   -5.2475 -3.6 -11.3525 LAYER nechushtan
+QUAD ld_black -5.1531 -3.6 -11.2304   -5.2828 -3.6 -11.3172   -5.2475 -3.6 -11.3525   -5.1339 -3.6 -11.2766 LAYER nechushtan
+QUAD ld_black -5 -3.6 -11.2   -5.1531 -3.6 -11.2304   -5.1339 -3.6 -11.2766   -5 -3.6 -11.25 LAYER nechushtan
+QUAD ld_black -4.8469 -3.6 -11.2304   -5 -3.6 -11.2   -5 -3.6 -11.25   -4.8661 -3.6 -11.2766 LAYER nechushtan
+QUAD ld_black -4.7172 -3.6 -11.3172   -4.8469 -3.6 -11.2304   -4.8661 -3.6 -11.2766   -4.7525 -3.6 -11.3525 LAYER nechushtan
+QUAD ld_black -4.6304 -3.6 -11.4469   -4.7172 -3.6 -11.3172   -4.7525 -3.6 -11.3525   -4.6766 -3.6 -11.4661 LAYER nechushtan
+QUAD ld_black -4.6 -3.6 -11.6   -4.6304 -3.6 -11.4469   -4.6766 -3.6 -11.4661   -4.65 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.6304 -3.6 -11.7531   -4.6 -3.6 -11.6   -4.65 -3.6 -11.6   -4.6766 -3.6 -11.7339 LAYER nechushtan
+QUAD ld_black -4.7172 -3.6 -11.8828   -4.6304 -3.6 -11.7531   -4.6766 -3.6 -11.7339   -4.7525 -3.6 -11.8475 LAYER nechushtan
+QUAD ld_black -4.8469 -3.6 -11.9696   -4.7172 -3.6 -11.8828   -4.7525 -3.6 -11.8475   -4.8661 -3.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5 -3.6 -12   -4.8469 -3.6 -11.9696   -4.8661 -3.6 -11.9234   -5 -3.6 -11.95 LAYER nechushtan
+TRI ld_black -4.6304 -3.6 -11.4469   -4.6 -3.6 -11.6   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -4.7172 -3.6 -11.3172   -4.6304 -3.6 -11.4469   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -4.8469 -3.6 -11.2304   -4.7172 -3.6 -11.3172   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5 -3.6 -11.2   -4.8469 -3.6 -11.2304   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5.1531 -3.6 -11.2304   -5 -3.6 -11.2   -5.4 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5.2828 -3.6 -11.3172   -5.1531 -3.6 -11.2304   -5.4 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5.3696 -3.6 -11.4469   -5.2828 -3.6 -11.3172   -5.4 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5.4 -3.6 -11.6   -5.3696 -3.6 -11.4469   -5.4 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -3.6 -11.2   -4.6 -3.6 -12   -4.6 -4 -12   -4.6 -4 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -3.6 -11.2   -4.6 -4 -11.2   -5.4 -4 -11.2   -5.4 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 4 -11.2   -4.6 4 -12   -4.6 3.6 -12   -4.6 3.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 4 -11.2   -4.6 3.6 -11.2   -5.4 3.6 -11.2   -5.4 4 -11.2 LAYER nechushtan
+TRI ld_black -0.85 -3.6 -11.75   -0.6 -3.6 -11.75   -0.619 -3.6 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 -3.6 -11.75   -0.619 -3.6 -11.8457   -0.6732 -3.6 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 -3.6 -11.75   -0.6732 -3.6 -11.9268   -0.7543 -3.6 -11.981 LAYER nechushtan
+TRI ld_black -0.85 -3.6 -11.75   -0.7543 -3.6 -11.981   -0.85 -3.6 -12 LAYER nechushtan
+QUAD ld_black -0.6 -4 -11.75   -0.619 -4 -11.8457   -0.619 -3.6 -11.8457   -0.6 -3.6 -11.75 LAYER nechushtan
+QUAD ld_black -0.619 -4 -11.8457   -0.6732 -4 -11.9268   -0.6732 -3.6 -11.9268   -0.619 -3.6 -11.8457 LAYER nechushtan
+QUAD ld_black -0.6732 -4 -11.9268   -0.7543 -4 -11.981   -0.7543 -3.6 -11.981   -0.6732 -3.6 -11.9268 LAYER nechushtan
+QUAD ld_black -0.7543 -4 -11.981   -0.85 -4 -12   -0.85 -3.6 -12   -0.7543 -3.6 -11.981 LAYER nechushtan
+TRI ld_black -0.85 3.6 -11.75   -0.619 3.6 -11.8457   -0.6 3.6 -11.75 LAYER nechushtan
+TRI ld_black -0.85 3.6 -11.75   -0.6732 3.6 -11.9268   -0.619 3.6 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 3.6 -11.75   -0.7543 3.6 -11.981   -0.6732 3.6 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 3.6 -11.75   -0.85 3.6 -12   -0.7543 3.6 -11.981 LAYER nechushtan
+QUAD ld_black -0.6 4 -11.75   -0.6 3.6 -11.75   -0.619 3.6 -11.8457   -0.619 4 -11.8457 LAYER nechushtan
+QUAD ld_black -0.619 4 -11.8457   -0.619 3.6 -11.8457   -0.6732 3.6 -11.9268   -0.6732 4 -11.9268 LAYER nechushtan
+QUAD ld_black -0.6732 4 -11.9268   -0.6732 3.6 -11.9268   -0.7543 3.6 -11.981   -0.7543 4 -11.981 LAYER nechushtan
+QUAD ld_black -0.7543 4 -11.981   -0.7543 3.6 -11.981   -0.85 3.6 -12   -0.85 4 -12 LAYER nechushtan
+QUAD ld_black -4.6 4 -12   -0.85 4 -12   -0.85 3.6 -12   -4.6 3.6 -12 LAYER nechushtan
+QUAD ld_black -4.6 -3.6 -12   -0.85 -3.6 -12   -0.85 -4 -12   -4.6 -4 -12 LAYER nechushtan
+QUAD ld_black -0.6 4 0   -0.6 -4 0   -0.6 -3.6 -0.35   -0.6 3.6 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 -4 -11.75   -0.6 -3.6 -11.75   -0.6 -3.6 -0.35   -0.6 -4 0 LAYER nechushtan
+QUAD ld_black -0.6 4 -11.75   -0.6 4 0   -0.6 3.6 -0.35   -0.6 3.6 -11.75 LAYER nechushtan
+QUAD ld_black -1.1 -3.6 -0.35   -1.1 -3.6 -0.7   -1.1 3.6 -0.7   -1.1 3.6 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 3.6 -0.35   -0.6 -3.6 -0.35   -1.1 -3.6 -0.35   -1.1 3.6 -0.35 LAYER nechushtan
+QUAD ld_black -1.1 -3.6 -0.7   -5 -3.6 -8.25   -5 3.6 -8.25   -1.1 3.6 -0.7 LAYER nechushtan
+TRI ld_black -5 -3.6 -8.25   -5 -3.6 -10.8   -5 -3.2 -10.8 LAYER nechushtan
+TRI ld_black -5 -3.6 -8.25   -5 -3.2 -10.8   -5 -2.6 -10.8 LAYER nechushtan
+TRI ld_black -5 -3.6 -8.25   -5 -2.6 -10.8   -5 -1.4 -10.8 LAYER nechushtan
+TRI ld_black -5 -3.6 -8.25   -5 -1.4 -10.8   -5 -0.6 -10.8 LAYER nechushtan
+QUAD ld_black -5 -3.6 -8.25   -5 -0.6 -10.8   -5 0.6 -10.8   -5 3.6 -8.25 LAYER nechushtan
+TRI ld_black -5 0.6 -10.8   -5 1.4 -10.8   -5 3.6 -8.25 LAYER nechushtan
+TRI ld_black -5 1.4 -10.8   -5 2.6 -10.8   -5 3.6 -8.25 LAYER nechushtan
+TRI ld_black -5 2.6 -10.8   -5 3.2 -10.8   -5 3.6 -8.25 LAYER nechushtan
+TRI ld_black -5 3.2 -10.8   -5 3.6 -10.8   -5 3.6 -8.25 LAYER nechushtan
+TRI ld_black -4.2 -3.6 -10.8   -0.85 -3.6 -11.75   -4.2 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -4.2 -3.6 -11.2   -4.6 -3.6 -12   -4.6 -3.6 -11.2 LAYER nechushtan
+TRI ld_black -5 -3.6 -10.8   -5 -3.6 -8.25   -4.2 -3.6 -10.8 LAYER nechushtan
+TRI ld_black -4.2 3.6 -11.2   -0.85 3.6 -11.75   -4.2 3.6 -10.8 LAYER nechushtan
+TRI ld_black -4.2 3.6 -11.2   -4.6 3.6 -11.2   -4.6 3.6 -12 LAYER nechushtan
+TRI ld_black -4.2 3.6 -10.8   -5 3.6 -8.25   -5 3.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.2 -3.6 -11.2   -0.85 -3.6 -11.75   -0.85 -3.6 -12   -4.6 -3.6 -12 LAYER nechushtan
+QUAD ld_black -5 -3.6 -8.25   -1.1 -3.6 -0.7   -0.85 -3.6 -11.75   -4.2 -3.6 -10.8 LAYER nechushtan
+QUAD ld_black -1.1 -3.6 -0.35   -0.6 -3.6 -0.35   -0.6 -3.6 -0.7   -1.1 -3.6 -0.7 LAYER nechushtan
+QUAD ld_black -0.6 -3.6 -0.7   -0.6 -3.6 -11.75   -0.85 -3.6 -11.75   -1.1 -3.6 -0.7 LAYER nechushtan
+QUAD ld_black -4.2 3.6 -11.2   -4.6 3.6 -12   -0.85 3.6 -12   -0.85 3.6 -11.75 LAYER nechushtan
+QUAD ld_black -5 3.6 -8.25   -4.2 3.6 -10.8   -0.85 3.6 -11.75   -1.1 3.6 -0.7 LAYER nechushtan
+QUAD ld_black -1.1 3.6 -0.35   -1.1 3.6 -0.7   -0.6 3.6 -0.7   -0.6 3.6 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 3.6 -0.7   -1.1 3.6 -0.7   -0.85 3.6 -11.75   -0.6 3.6 -11.75 LAYER nechushtan
+QUAD ld_black -5.4 -12 -8.2   -1.1 -12 0   -1.1 -4 0   -5.4 -4 -8.2 LAYER nechushtan
+QUAD ld_black -5.4 -12 -11.2   -5.4 -12 -8.2   -5.4 -4 -8.2   -5.4 -4 -11.2 LAYER nechushtan
+QUAD ld_black -0.6 -12 0   -0.6 -4 0   -1.1 -4 0   -1.1 -12 0 LAYER nechushtan
+QUAD ld_black -0.6 -12 0   -1.1 -12 0   -0.85 -12 -11.75   -0.6 -12 -11.75 LAYER nechushtan
+QUAD ld_black -4.6 -12 -11.2   -0.85 -12 -11.75   -1.1 -12 0   -5.4 -12 -8.2 LAYER nechushtan
+QUAD ld_black -4.6 -12 -11.2   -4.6 -12 -12   -0.85 -12 -12   -0.85 -12 -11.75 LAYER nechushtan
+TRI ld_black -5.4 -12 -8.2   -5.4 -12 -11.2   -4.6 -12 -11.2 LAYER nechushtan
+TRI ld_black -0.85 -12 -11.75   -0.619 -12 -11.8457   -0.6 -12 -11.75 LAYER nechushtan
+TRI ld_black -0.85 -12 -11.75   -0.6732 -12 -11.9268   -0.619 -12 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 -12 -11.75   -0.7543 -12 -11.981   -0.6732 -12 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 -12 -11.75   -0.85 -12 -12   -0.7543 -12 -11.981 LAYER nechushtan
+QUAD ld_black -4.6 -5.4 -11.6   -5 -5.4 -11.6   -5 -5.4 -10.8   -4.6 -5.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -5.4 -11.6   -4.6 -4.8 -11.6   -5 -4.8 -11.6   -5 -5.4 -11.6 LAYER nechushtan
+QUAD ld_black -5 -5.4 -11.6   -5 -4.8 -11.6   -5 -4.8 -10.8   -5 -5.4 -10.8 LAYER nechushtan
+TRI ld_black -4.6 -4.8 -11.2   -5 -4.8 -11.6   -4.6 -4.8 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -4.8 -10.8   -5 -4.8 -10.8   -5 -4.8 -11.6   -4.6 -4.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -4.4 -11.6   -4.6 -4.4 -11.2   -4.6 -4.8 -11.2   -4.6 -4.8 -11.6 LAYER nechushtan
+TRI ld_black -4.6 -4.4 -11.2   -4.2 -4.4 -11.2   -4.6 -4.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.2 -4.4 -10.8   -4.6 -4.8 -10.8   -4.6 -4.8 -11.2   -4.2 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -4.8 -10.8   -4.2 -4.4 -10.8   -5 -4.4 -10.8   -5 -4.8 -10.8 LAYER nechushtan
+QUAD ld_black -5 -6.6 -11.6   -5 -7.4 -11.6   -4.6 -7.4 -11.6   -4.6 -6.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -7.4 -11.6   -5 -7.4 -10.8   -4.6 -7.4 -10.8   -4.6 -7.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -6.6 -11.6   -4.6 -6.6 -10.8   -5 -6.6 -10.8   -5 -6.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -6.6 -11.6   -5 -6.6 -10.8   -5 -7.4 -10.8   -5 -7.4 -11.6 LAYER nechushtan
+QUAD ld_black -5 -8.6 -11.6   -5 -9.4 -11.6   -4.6 -9.4 -11.6   -4.6 -8.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -9.4 -11.6   -5 -9.4 -10.8   -4.6 -9.4 -10.8   -4.6 -9.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -8.6 -11.6   -4.6 -8.6 -10.8   -5 -8.6 -10.8   -5 -8.6 -11.6 LAYER nechushtan
+QUAD ld_black -5 -8.6 -11.6   -5 -8.6 -10.8   -5 -9.4 -10.8   -5 -9.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -10.6 -11.6   -4.6 -10.6 -10.8   -5 -10.6 -10.8   -5 -10.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.6 -10.6 -11.6   -5 -10.6 -11.6   -5 -11.2 -11.6   -4.6 -11.2 -11.6 LAYER nechushtan
+QUAD ld_black -5 -10.6 -11.6   -5 -10.6 -10.8   -5 -11.2 -10.8   -5 -11.2 -11.6 LAYER nechushtan
+TRI ld_black -4.6 -11.2 -11.6   -5 -11.2 -11.6   -4.6 -11.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -11.2 -11.2   -5 -11.2 -11.6   -5 -11.2 -10.8   -4.6 -11.2 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -11.6 -11.6   -4.6 -11.2 -11.6   -4.6 -11.2 -11.2   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -4.6 -11.6 -11.2   -4.6 -11.2 -11.2   -4.2 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -11.2 -10.8   -4.2 -11.6 -10.8   -4.2 -11.6 -11.2   -4.6 -11.2 -11.2 LAYER nechushtan
+QUAD ld_black -5 -11.2 -10.8   -5 -11.6 -10.8   -4.2 -11.6 -10.8   -4.6 -11.2 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -5.8 -11.2   -4.6 -5.8 -11.6   -4.6 -5.4 -11.6   -4.6 -5.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -6.6 -10.8   -4.6 -6.6 -11.6   -4.6 -6.2 -11.6   -4.6 -6.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -7.8 -11.2   -4.6 -7.8 -11.6   -4.6 -7.4 -11.6   -4.6 -7.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -10.6 -10.8   -4.6 -10.6 -11.6   -4.6 -10.2 -11.6   -4.6 -10.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -9.8 -11.2   -4.6 -9.8 -11.6   -4.6 -9.4 -11.6   -4.6 -9.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -8.6 -10.8   -4.6 -8.6 -11.6   -4.6 -8.2 -11.6   -4.6 -8.2 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -6.6 -10.8   -4.6 -6.2 -11.2   -4.6 -5.8 -11.2   -4.6 -5.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -8.6 -10.8   -4.6 -8.2 -11.2   -4.6 -7.8 -11.2   -4.6 -7.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -10.6 -10.8   -4.6 -10.2 -11.2   -4.6 -9.8 -11.2   -4.6 -9.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -6.6 -10.8   -4.6 -5.4 -10.8   -5 -5.4 -10.8   -5 -6.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -8.6 -10.8   -4.6 -7.4 -10.8   -5 -7.4 -10.8   -5 -8.6 -10.8 LAYER nechushtan
+QUAD ld_black -4.6 -10.6 -10.8   -4.6 -9.4 -10.8   -5 -9.4 -10.8   -5 -10.6 -10.8 LAYER nechushtan
+QUAD ld_black -5.4 -7.8 -11.6   -5.4 -7.8 -11.2   -5.4 -6.2 -11.2   -5.4 -6.2 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 -9.8 -11.6   -5.4 -9.8 -11.2   -5.4 -8.2 -11.2   -5.4 -8.2 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 -5.8 -11.6   -5.4 -5.8 -11.2   -5.4 -4.4 -11.2   -5.4 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black -5.4 -10.2 -11.6   -5.4 -11.6 -11.6   -5.4 -11.6 -11.2   -5.4 -10.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -6.2 -11.2   -5.4 -5.8 -11.2   -4.6 -5.8 -11.2   -4.6 -6.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -5.8 -11.2   -5.4 -5.8 -11.6   -4.6 -5.8 -11.6   -4.6 -5.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -6.2 -11.2   -4.6 -6.2 -11.6   -5.4 -6.2 -11.6   -5.4 -6.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -8.2 -11.2   -5.4 -7.8 -11.2   -4.6 -7.8 -11.2   -4.6 -8.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -7.8 -11.2   -5.4 -7.8 -11.6   -4.6 -7.8 -11.6   -4.6 -7.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -8.2 -11.2   -4.6 -8.2 -11.6   -5.4 -8.2 -11.6   -5.4 -8.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -10.2 -11.2   -5.4 -9.8 -11.2   -4.6 -9.8 -11.2   -4.6 -10.2 -11.2 LAYER nechushtan
+QUAD ld_black -5.4 -9.8 -11.2   -5.4 -9.8 -11.6   -4.6 -9.8 -11.6   -4.6 -9.8 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -10.2 -11.2   -4.6 -10.2 -11.6   -5.4 -10.2 -11.6   -5.4 -10.2 -11.2 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -4.6304 -5.8 -11.7531   -4.6 -5.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -4.7172 -5.8 -11.8828   -4.6304 -5.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -4.8469 -5.8 -11.9696   -4.7172 -5.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -5 -5.8 -12   -4.8469 -5.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -5.1531 -5.8 -11.9696   -5 -5.8 -12 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -5.2828 -5.8 -11.8828   -5.1531 -5.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -5.3696 -5.8 -11.7531   -5.2828 -5.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -5.8 -11.6   -5.4 -5.8 -11.6   -5.3696 -5.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 -4.4 -11.7531   -4.6 -4.4 -11.6   -4.6 -5.8 -11.6   -4.6304 -5.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 -4.4 -11.8828   -4.6304 -4.4 -11.7531   -4.6304 -5.8 -11.7531   -4.7172 -5.8 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 -4.4 -11.9696   -4.7172 -4.4 -11.8828   -4.7172 -5.8 -11.8828   -4.8469 -5.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5 -4.4 -12   -4.8469 -4.4 -11.9696   -4.8469 -5.8 -11.9696   -5 -5.8 -12 LAYER nechushtan
+QUAD ld_black -5.1531 -4.4 -11.9696   -5 -4.4 -12   -5 -5.8 -12   -5.1531 -5.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 -4.4 -11.8828   -5.1531 -4.4 -11.9696   -5.1531 -5.8 -11.9696   -5.2828 -5.8 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 -4.4 -11.7531   -5.2828 -4.4 -11.8828   -5.2828 -5.8 -11.8828   -5.3696 -5.8 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 -4.4 -11.6   -5.3696 -4.4 -11.7531   -5.3696 -5.8 -11.7531   -5.4 -5.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -4.6304 -7.8 -11.7531   -4.6 -7.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -4.7172 -7.8 -11.8828   -4.6304 -7.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -4.8469 -7.8 -11.9696   -4.7172 -7.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -5 -7.8 -12   -4.8469 -7.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -5.1531 -7.8 -11.9696   -5 -7.8 -12 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -5.2828 -7.8 -11.8828   -5.1531 -7.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -5.3696 -7.8 -11.7531   -5.2828 -7.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -7.8 -11.6   -5.4 -7.8 -11.6   -5.3696 -7.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 -6.2 -11.7531   -4.6 -6.2 -11.6   -4.6 -7.8 -11.6   -4.6304 -7.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 -6.2 -11.8828   -4.6304 -6.2 -11.7531   -4.6304 -7.8 -11.7531   -4.7172 -7.8 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 -6.2 -11.9696   -4.7172 -6.2 -11.8828   -4.7172 -7.8 -11.8828   -4.8469 -7.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5 -6.2 -12   -4.8469 -6.2 -11.9696   -4.8469 -7.8 -11.9696   -5 -7.8 -12 LAYER nechushtan
+QUAD ld_black -5.1531 -6.2 -11.9696   -5 -6.2 -12   -5 -7.8 -12   -5.1531 -7.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 -6.2 -11.8828   -5.1531 -6.2 -11.9696   -5.1531 -7.8 -11.9696   -5.2828 -7.8 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 -6.2 -11.7531   -5.2828 -6.2 -11.8828   -5.2828 -7.8 -11.8828   -5.3696 -7.8 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 -6.2 -11.6   -5.3696 -6.2 -11.7531   -5.3696 -7.8 -11.7531   -5.4 -7.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -4.6304 -9.8 -11.7531   -4.6 -9.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -4.7172 -9.8 -11.8828   -4.6304 -9.8 -11.7531 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -4.8469 -9.8 -11.9696   -4.7172 -9.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -5 -9.8 -12   -4.8469 -9.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -5.1531 -9.8 -11.9696   -5 -9.8 -12 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -5.2828 -9.8 -11.8828   -5.1531 -9.8 -11.9696 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -5.3696 -9.8 -11.7531   -5.2828 -9.8 -11.8828 LAYER nechushtan
+TRI ld_black -5 -9.8 -11.6   -5.4 -9.8 -11.6   -5.3696 -9.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.6304 -8.2 -11.7531   -4.6 -8.2 -11.6   -4.6 -9.8 -11.6   -4.6304 -9.8 -11.7531 LAYER nechushtan
+QUAD ld_black -4.7172 -8.2 -11.8828   -4.6304 -8.2 -11.7531   -4.6304 -9.8 -11.7531   -4.7172 -9.8 -11.8828 LAYER nechushtan
+QUAD ld_black -4.8469 -8.2 -11.9696   -4.7172 -8.2 -11.8828   -4.7172 -9.8 -11.8828   -4.8469 -9.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5 -8.2 -12   -4.8469 -8.2 -11.9696   -4.8469 -9.8 -11.9696   -5 -9.8 -12 LAYER nechushtan
+QUAD ld_black -5.1531 -8.2 -11.9696   -5 -8.2 -12   -5 -9.8 -12   -5.1531 -9.8 -11.9696 LAYER nechushtan
+QUAD ld_black -5.2828 -8.2 -11.8828   -5.1531 -8.2 -11.9696   -5.1531 -9.8 -11.9696   -5.2828 -9.8 -11.8828 LAYER nechushtan
+QUAD ld_black -5.3696 -8.2 -11.7531   -5.2828 -8.2 -11.8828   -5.2828 -9.8 -11.8828   -5.3696 -9.8 -11.7531 LAYER nechushtan
+QUAD ld_black -5.4 -8.2 -11.6   -5.3696 -8.2 -11.7531   -5.3696 -9.8 -11.7531   -5.4 -9.8 -11.6 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -4.6 -10.2 -11.6   -4.6304 -10.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -4.6304 -10.2 -11.7531   -4.7172 -10.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -4.7172 -10.2 -11.8828   -4.8469 -10.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -4.8469 -10.2 -11.9696   -5 -10.2 -12 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -5 -10.2 -12   -5.1531 -10.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -5.1531 -10.2 -11.9696   -5.2828 -10.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -5.2828 -10.2 -11.8828   -5.3696 -10.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -10.2 -11.6   -5.3696 -10.2 -11.7531   -5.4 -10.2 -11.6 LAYER nechushtan
+QUAD ld_black -4.6304 -11.6 -11.7531   -4.6304 -10.2 -11.7531   -4.6 -10.2 -11.6   -4.6 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.7172 -11.6 -11.8828   -4.7172 -10.2 -11.8828   -4.6304 -10.2 -11.7531   -4.6304 -11.6 -11.7531 LAYER nechushtan
+QUAD ld_black -4.8469 -11.6 -11.9696   -4.8469 -10.2 -11.9696   -4.7172 -10.2 -11.8828   -4.7172 -11.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5 -11.6 -12   -5 -10.2 -12   -4.8469 -10.2 -11.9696   -4.8469 -11.6 -11.9696 LAYER nechushtan
+QUAD ld_black -5.1531 -11.6 -11.9696   -5.1531 -10.2 -11.9696   -5 -10.2 -12   -5 -11.6 -12 LAYER nechushtan
+QUAD ld_black -5.2828 -11.6 -11.8828   -5.2828 -10.2 -11.8828   -5.1531 -10.2 -11.9696   -5.1531 -11.6 -11.9696 LAYER nechushtan
+QUAD ld_black -5.3696 -11.6 -11.7531   -5.3696 -10.2 -11.7531   -5.2828 -10.2 -11.8828   -5.2828 -11.6 -11.8828 LAYER nechushtan
+QUAD ld_black -5.4 -11.6 -11.6   -5.4 -10.2 -11.6   -5.3696 -10.2 -11.7531   -5.3696 -11.6 -11.7531 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -4.6 -6.2 -11.6   -4.6304 -6.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -4.6304 -6.2 -11.7531   -4.7172 -6.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -4.7172 -6.2 -11.8828   -4.8469 -6.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -4.8469 -6.2 -11.9696   -5 -6.2 -12 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -5 -6.2 -12   -5.1531 -6.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -5.1531 -6.2 -11.9696   -5.2828 -6.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -5.2828 -6.2 -11.8828   -5.3696 -6.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -6.2 -11.6   -5.3696 -6.2 -11.7531   -5.4 -6.2 -11.6 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -4.6 -8.2 -11.6   -4.6304 -8.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -4.6304 -8.2 -11.7531   -4.7172 -8.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -4.7172 -8.2 -11.8828   -4.8469 -8.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -4.8469 -8.2 -11.9696   -5 -8.2 -12 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -5 -8.2 -12   -5.1531 -8.2 -11.9696 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -5.1531 -8.2 -11.9696   -5.2828 -8.2 -11.8828 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -5.2828 -8.2 -11.8828   -5.3696 -8.2 -11.7531 LAYER nechushtan
+TRI ld_black -5 -8.2 -11.6   -5.3696 -8.2 -11.7531   -5.4 -8.2 -11.6 LAYER nechushtan
+QUAD ld_black -5 -4.4338 -11.8625   -5 -4.4 -11.95   -5.1339 -4.4 -11.9234   -5.1005 -4.4338 -11.8425 LAYER nechushtan
+QUAD ld_black -5.1005 -4.4338 -11.8425   -5.1339 -4.4 -11.9234   -5.2475 -4.4 -11.8475   -5.1856 -4.4338 -11.7856 LAYER nechushtan
+QUAD ld_black -5.1856 -4.4338 -11.7856   -5.2475 -4.4 -11.8475   -5.3234 -4.4 -11.7339   -5.2425 -4.4338 -11.7005 LAYER nechushtan
+QUAD ld_black -5.2425 -4.4338 -11.7005   -5.3234 -4.4 -11.7339   -5.35 -4.4 -11.6   -5.2625 -4.4338 -11.6 LAYER nechushtan
+QUAD ld_black -5.2625 -4.4338 -11.6   -5.35 -4.4 -11.6   -5.3234 -4.4 -11.4661   -5.2425 -4.4338 -11.4995 LAYER nechushtan
+QUAD ld_black -5.2425 -4.4338 -11.4995   -5.3234 -4.4 -11.4661   -5.2475 -4.4 -11.3525   -5.1856 -4.4338 -11.4144 LAYER nechushtan
+QUAD ld_black -5.1856 -4.4338 -11.4144   -5.2475 -4.4 -11.3525   -5.1339 -4.4 -11.2766   -5.1005 -4.4338 -11.3575 LAYER nechushtan
+QUAD ld_black -5.1005 -4.4338 -11.3575   -5.1339 -4.4 -11.2766   -5 -4.4 -11.25   -5 -4.4338 -11.3375 LAYER nechushtan
+QUAD ld_black -5 -4.4338 -11.3375   -5 -4.4 -11.25   -4.8661 -4.4 -11.2766   -4.8995 -4.4338 -11.3575 LAYER nechushtan
+QUAD ld_black -4.8995 -4.4338 -11.3575   -4.8661 -4.4 -11.2766   -4.7525 -4.4 -11.3525   -4.8144 -4.4338 -11.4144 LAYER nechushtan
+QUAD ld_black -4.8144 -4.4338 -11.4144   -4.7525 -4.4 -11.3525   -4.6766 -4.4 -11.4661   -4.7575 -4.4338 -11.4995 LAYER nechushtan
+QUAD ld_black -4.7575 -4.4338 -11.4995   -4.6766 -4.4 -11.4661   -4.65 -4.4 -11.6   -4.7375 -4.4338 -11.6 LAYER nechushtan
+QUAD ld_black -4.7375 -4.4338 -11.6   -4.65 -4.4 -11.6   -4.6766 -4.4 -11.7339   -4.7575 -4.4338 -11.7005 LAYER nechushtan
+QUAD ld_black -4.7575 -4.4338 -11.7005   -4.6766 -4.4 -11.7339   -4.7525 -4.4 -11.8475   -4.8144 -4.4338 -11.7856 LAYER nechushtan
+QUAD ld_black -4.8144 -4.4338 -11.7856   -4.7525 -4.4 -11.8475   -4.8661 -4.4 -11.9234   -4.8995 -4.4338 -11.8425 LAYER nechushtan
+QUAD ld_black -4.8995 -4.4338 -11.8425   -4.8661 -4.4 -11.9234   -5 -4.4 -11.95   -5 -4.4338 -11.8625 LAYER nechushtan
+QUAD ld_black -5 -4.4338 -11.8625   -5.1005 -4.4338 -11.8425   -5.0502 -4.4675 -11.7213   -5 -4.4675 -11.7313 LAYER nechushtan
+QUAD ld_black -5.1005 -4.4338 -11.8425   -5.1856 -4.4338 -11.7856   -5.0928 -4.4675 -11.6928   -5.0502 -4.4675 -11.7213 LAYER nechushtan
+QUAD ld_black -5.1856 -4.4338 -11.7856   -5.2425 -4.4338 -11.7005   -5.1213 -4.4675 -11.6502   -5.0928 -4.4675 -11.6928 LAYER nechushtan
+QUAD ld_black -5.2425 -4.4338 -11.7005   -5.2625 -4.4338 -11.6   -5.1313 -4.4675 -11.6   -5.1213 -4.4675 -11.6502 LAYER nechushtan
+QUAD ld_black -5.2625 -4.4338 -11.6   -5.2425 -4.4338 -11.4995   -5.1213 -4.4675 -11.5498   -5.1313 -4.4675 -11.6 LAYER nechushtan
+QUAD ld_black -5.2425 -4.4338 -11.4995   -5.1856 -4.4338 -11.4144   -5.0928 -4.4675 -11.5072   -5.1213 -4.4675 -11.5498 LAYER nechushtan
+QUAD ld_black -5.1856 -4.4338 -11.4144   -5.1005 -4.4338 -11.3575   -5.0502 -4.4675 -11.4787   -5.0928 -4.4675 -11.5072 LAYER nechushtan
+QUAD ld_black -5.1005 -4.4338 -11.3575   -5 -4.4338 -11.3375   -5 -4.4675 -11.4688   -5.0502 -4.4675 -11.4787 LAYER nechushtan
+QUAD ld_black -5 -4.4338 -11.3375   -4.8995 -4.4338 -11.3575   -4.9498 -4.4675 -11.4787   -5 -4.4675 -11.4688 LAYER nechushtan
+QUAD ld_black -4.8995 -4.4338 -11.3575   -4.8144 -4.4338 -11.4144   -4.9072 -4.4675 -11.5072   -4.9498 -4.4675 -11.4787 LAYER nechushtan
+QUAD ld_black -4.8144 -4.4338 -11.4144   -4.7575 -4.4338 -11.4995   -4.8787 -4.4675 -11.5498   -4.9072 -4.4675 -11.5072 LAYER nechushtan
+QUAD ld_black -4.7575 -4.4338 -11.4995   -4.7375 -4.4338 -11.6   -4.8688 -4.4675 -11.6   -4.8787 -4.4675 -11.5498 LAYER nechushtan
+QUAD ld_black -4.7375 -4.4338 -11.6   -4.7575 -4.4338 -11.7005   -4.8787 -4.4675 -11.6502   -4.8688 -4.4675 -11.6 LAYER nechushtan
+QUAD ld_black -4.7575 -4.4338 -11.7005   -4.8144 -4.4338 -11.7856   -4.9072 -4.4675 -11.6928   -4.8787 -4.4675 -11.6502 LAYER nechushtan
+QUAD ld_black -4.8144 -4.4338 -11.7856   -4.8995 -4.4338 -11.8425   -4.9498 -4.4675 -11.7213   -4.9072 -4.4675 -11.6928 LAYER nechushtan
+QUAD ld_black -4.8995 -4.4338 -11.8425   -5 -4.4338 -11.8625   -5 -4.4675 -11.7313   -4.9498 -4.4675 -11.7213 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5 -4.4675 -11.7313   -5.0502 -4.4675 -11.7213 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.0502 -4.4675 -11.7213   -5.0928 -4.4675 -11.6928 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.0928 -4.4675 -11.6928   -5.1213 -4.4675 -11.6502 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.1213 -4.4675 -11.6502   -5.1313 -4.4675 -11.6 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.1313 -4.4675 -11.6   -5.1213 -4.4675 -11.5498 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.1213 -4.4675 -11.5498   -5.0928 -4.4675 -11.5072 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.0928 -4.4675 -11.5072   -5.0502 -4.4675 -11.4787 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5.0502 -4.4675 -11.4787   -5 -4.4675 -11.4688 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -5 -4.4675 -11.4688   -4.9498 -4.4675 -11.4787 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.9498 -4.4675 -11.4787   -4.9072 -4.4675 -11.5072 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.9072 -4.4675 -11.5072   -4.8787 -4.4675 -11.5498 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.8787 -4.4675 -11.5498   -4.8688 -4.4675 -11.6 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.8688 -4.4675 -11.6   -4.8787 -4.4675 -11.6502 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.8787 -4.4675 -11.6502   -4.9072 -4.4675 -11.6928 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.9072 -4.4675 -11.6928   -4.9498 -4.4675 -11.7213 LAYER nechushtan
+TRI ld_black -5 -4.475 -11.6   -4.9498 -4.4675 -11.7213   -5 -4.4675 -11.7313 LAYER nechushtan
+QUAD ld_black -5.1531 -4.4 -11.9696   -5.1339 -4.4 -11.9234   -5 -4.4 -11.95   -5 -4.4 -12 LAYER nechushtan
+QUAD ld_black -5.2828 -4.4 -11.8828   -5.2475 -4.4 -11.8475   -5.1339 -4.4 -11.9234   -5.1531 -4.4 -11.9696 LAYER nechushtan
+QUAD ld_black -5.3696 -4.4 -11.7531   -5.3234 -4.4 -11.7339   -5.2475 -4.4 -11.8475   -5.2828 -4.4 -11.8828 LAYER nechushtan
+QUAD ld_black -5.4 -4.4 -11.6   -5.35 -4.4 -11.6   -5.3234 -4.4 -11.7339   -5.3696 -4.4 -11.7531 LAYER nechushtan
+QUAD ld_black -5.3696 -4.4 -11.4469   -5.3234 -4.4 -11.4661   -5.35 -4.4 -11.6   -5.4 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black -5.2828 -4.4 -11.3172   -5.2475 -4.4 -11.3525   -5.3234 -4.4 -11.4661   -5.3696 -4.4 -11.4469 LAYER nechushtan
+QUAD ld_black -5.1531 -4.4 -11.2304   -5.1339 -4.4 -11.2766   -5.2475 -4.4 -11.3525   -5.2828 -4.4 -11.3172 LAYER nechushtan
+QUAD ld_black -5 -4.4 -11.2   -5 -4.4 -11.25   -5.1339 -4.4 -11.2766   -5.1531 -4.4 -11.2304 LAYER nechushtan
+QUAD ld_black -4.8469 -4.4 -11.2304   -4.8661 -4.4 -11.2766   -5 -4.4 -11.25   -5 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black -4.7172 -4.4 -11.3172   -4.7525 -4.4 -11.3525   -4.8661 -4.4 -11.2766   -4.8469 -4.4 -11.2304 LAYER nechushtan
+QUAD ld_black -4.6304 -4.4 -11.4469   -4.6766 -4.4 -11.4661   -4.7525 -4.4 -11.3525   -4.7172 -4.4 -11.3172 LAYER nechushtan
+QUAD ld_black -4.6 -4.4 -11.6   -4.65 -4.4 -11.6   -4.6766 -4.4 -11.4661   -4.6304 -4.4 -11.4469 LAYER nechushtan
+QUAD ld_black -4.6304 -4.4 -11.7531   -4.6766 -4.4 -11.7339   -4.65 -4.4 -11.6   -4.6 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black -4.7172 -4.4 -11.8828   -4.7525 -4.4 -11.8475   -4.6766 -4.4 -11.7339   -4.6304 -4.4 -11.7531 LAYER nechushtan
+QUAD ld_black -4.8469 -4.4 -11.9696   -4.8661 -4.4 -11.9234   -4.7525 -4.4 -11.8475   -4.7172 -4.4 -11.8828 LAYER nechushtan
+QUAD ld_black -5 -4.4 -12   -5 -4.4 -11.95   -4.8661 -4.4 -11.9234   -4.8469 -4.4 -11.9696 LAYER nechushtan
+TRI ld_black -4.6304 -4.4 -11.4469   -4.6 -4.4 -11.2   -4.6 -4.4 -11.6 LAYER nechushtan
+TRI ld_black -4.7172 -4.4 -11.3172   -4.6 -4.4 -11.2   -4.6304 -4.4 -11.4469 LAYER nechushtan
+TRI ld_black -4.8469 -4.4 -11.2304   -4.6 -4.4 -11.2   -4.7172 -4.4 -11.3172 LAYER nechushtan
+TRI ld_black -5 -4.4 -11.2   -4.6 -4.4 -11.2   -4.8469 -4.4 -11.2304 LAYER nechushtan
+TRI ld_black -5.1531 -4.4 -11.2304   -5.4 -4.4 -11.2   -5 -4.4 -11.2 LAYER nechushtan
+TRI ld_black -5.2828 -4.4 -11.3172   -5.4 -4.4 -11.2   -5.1531 -4.4 -11.2304 LAYER nechushtan
+TRI ld_black -5.3696 -4.4 -11.4469   -5.4 -4.4 -11.2   -5.2828 -4.4 -11.3172 LAYER nechushtan
+TRI ld_black -5.4 -4.4 -11.6   -5.4 -4.4 -11.2   -5.3696 -4.4 -11.4469 LAYER nechushtan
+QUAD ld_black -5 -11.5663 -11.8625   -5.1005 -11.5663 -11.8425   -5.1339 -11.6 -11.9234   -5 -11.6 -11.95 LAYER nechushtan
+QUAD ld_black -5.1005 -11.5663 -11.8425   -5.1856 -11.5663 -11.7856   -5.2475 -11.6 -11.8475   -5.1339 -11.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5.1856 -11.5663 -11.7856   -5.2425 -11.5663 -11.7005   -5.3234 -11.6 -11.7339   -5.2475 -11.6 -11.8475 LAYER nechushtan
+QUAD ld_black -5.2425 -11.5663 -11.7005   -5.2625 -11.5663 -11.6   -5.35 -11.6 -11.6   -5.3234 -11.6 -11.7339 LAYER nechushtan
+QUAD ld_black -5.2625 -11.5663 -11.6   -5.2425 -11.5663 -11.4995   -5.3234 -11.6 -11.4661   -5.35 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.2425 -11.5663 -11.4995   -5.1856 -11.5663 -11.4144   -5.2475 -11.6 -11.3525   -5.3234 -11.6 -11.4661 LAYER nechushtan
+QUAD ld_black -5.1856 -11.5663 -11.4144   -5.1005 -11.5663 -11.3575   -5.1339 -11.6 -11.2766   -5.2475 -11.6 -11.3525 LAYER nechushtan
+QUAD ld_black -5.1005 -11.5663 -11.3575   -5 -11.5663 -11.3375   -5 -11.6 -11.25   -5.1339 -11.6 -11.2766 LAYER nechushtan
+QUAD ld_black -5 -11.5663 -11.3375   -4.8995 -11.5663 -11.3575   -4.8661 -11.6 -11.2766   -5 -11.6 -11.25 LAYER nechushtan
+QUAD ld_black -4.8995 -11.5663 -11.3575   -4.8144 -11.5663 -11.4144   -4.7525 -11.6 -11.3525   -4.8661 -11.6 -11.2766 LAYER nechushtan
+QUAD ld_black -4.8144 -11.5663 -11.4144   -4.7575 -11.5663 -11.4995   -4.6766 -11.6 -11.4661   -4.7525 -11.6 -11.3525 LAYER nechushtan
+QUAD ld_black -4.7575 -11.5663 -11.4995   -4.7375 -11.5663 -11.6   -4.65 -11.6 -11.6   -4.6766 -11.6 -11.4661 LAYER nechushtan
+QUAD ld_black -4.7375 -11.5663 -11.6   -4.7575 -11.5663 -11.7005   -4.6766 -11.6 -11.7339   -4.65 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.7575 -11.5663 -11.7005   -4.8144 -11.5663 -11.7856   -4.7525 -11.6 -11.8475   -4.6766 -11.6 -11.7339 LAYER nechushtan
+QUAD ld_black -4.8144 -11.5663 -11.7856   -4.8995 -11.5663 -11.8425   -4.8661 -11.6 -11.9234   -4.7525 -11.6 -11.8475 LAYER nechushtan
+QUAD ld_black -4.8995 -11.5663 -11.8425   -5 -11.5663 -11.8625   -5 -11.6 -11.95   -4.8661 -11.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5 -11.5663 -11.8625   -5 -11.5325 -11.7313   -5.0502 -11.5325 -11.7213   -5.1005 -11.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -5.1005 -11.5663 -11.8425   -5.0502 -11.5325 -11.7213   -5.0928 -11.5325 -11.6928   -5.1856 -11.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -5.1856 -11.5663 -11.7856   -5.0928 -11.5325 -11.6928   -5.1213 -11.5325 -11.6502   -5.2425 -11.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -5.2425 -11.5663 -11.7005   -5.1213 -11.5325 -11.6502   -5.1313 -11.5325 -11.6   -5.2625 -11.5663 -11.6 LAYER nechushtan
+QUAD ld_black -5.2625 -11.5663 -11.6   -5.1313 -11.5325 -11.6   -5.1213 -11.5325 -11.5498   -5.2425 -11.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -5.2425 -11.5663 -11.4995   -5.1213 -11.5325 -11.5498   -5.0928 -11.5325 -11.5072   -5.1856 -11.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -5.1856 -11.5663 -11.4144   -5.0928 -11.5325 -11.5072   -5.0502 -11.5325 -11.4787   -5.1005 -11.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -5.1005 -11.5663 -11.3575   -5.0502 -11.5325 -11.4787   -5 -11.5325 -11.4688   -5 -11.5663 -11.3375 LAYER nechushtan
+QUAD ld_black -5 -11.5663 -11.3375   -5 -11.5325 -11.4688   -4.9498 -11.5325 -11.4787   -4.8995 -11.5663 -11.3575 LAYER nechushtan
+QUAD ld_black -4.8995 -11.5663 -11.3575   -4.9498 -11.5325 -11.4787   -4.9072 -11.5325 -11.5072   -4.8144 -11.5663 -11.4144 LAYER nechushtan
+QUAD ld_black -4.8144 -11.5663 -11.4144   -4.9072 -11.5325 -11.5072   -4.8787 -11.5325 -11.5498   -4.7575 -11.5663 -11.4995 LAYER nechushtan
+QUAD ld_black -4.7575 -11.5663 -11.4995   -4.8787 -11.5325 -11.5498   -4.8688 -11.5325 -11.6   -4.7375 -11.5663 -11.6 LAYER nechushtan
+QUAD ld_black -4.7375 -11.5663 -11.6   -4.8688 -11.5325 -11.6   -4.8787 -11.5325 -11.6502   -4.7575 -11.5663 -11.7005 LAYER nechushtan
+QUAD ld_black -4.7575 -11.5663 -11.7005   -4.8787 -11.5325 -11.6502   -4.9072 -11.5325 -11.6928   -4.8144 -11.5663 -11.7856 LAYER nechushtan
+QUAD ld_black -4.8144 -11.5663 -11.7856   -4.9072 -11.5325 -11.6928   -4.9498 -11.5325 -11.7213   -4.8995 -11.5663 -11.8425 LAYER nechushtan
+QUAD ld_black -4.8995 -11.5663 -11.8425   -4.9498 -11.5325 -11.7213   -5 -11.5325 -11.7313   -5 -11.5663 -11.8625 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.0502 -11.5325 -11.7213   -5 -11.5325 -11.7313 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.0928 -11.5325 -11.6928   -5.0502 -11.5325 -11.7213 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.1213 -11.5325 -11.6502   -5.0928 -11.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.1313 -11.5325 -11.6   -5.1213 -11.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.1213 -11.5325 -11.5498   -5.1313 -11.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.0928 -11.5325 -11.5072   -5.1213 -11.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5.0502 -11.5325 -11.4787   -5.0928 -11.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5 -11.5325 -11.4688   -5.0502 -11.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.9498 -11.5325 -11.4787   -5 -11.5325 -11.4688 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.9072 -11.5325 -11.5072   -4.9498 -11.5325 -11.4787 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.8787 -11.5325 -11.5498   -4.9072 -11.5325 -11.5072 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.8688 -11.5325 -11.6   -4.8787 -11.5325 -11.5498 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.8787 -11.5325 -11.6502   -4.8688 -11.5325 -11.6 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.9072 -11.5325 -11.6928   -4.8787 -11.5325 -11.6502 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -4.9498 -11.5325 -11.7213   -4.9072 -11.5325 -11.6928 LAYER nechushtan
+TRI ld_black -5 -11.525 -11.6   -5 -11.5325 -11.7313   -4.9498 -11.5325 -11.7213 LAYER nechushtan
+QUAD ld_black -5.1531 -11.6 -11.9696   -5 -11.6 -12   -5 -11.6 -11.95   -5.1339 -11.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5.2828 -11.6 -11.8828   -5.1531 -11.6 -11.9696   -5.1339 -11.6 -11.9234   -5.2475 -11.6 -11.8475 LAYER nechushtan
+QUAD ld_black -5.3696 -11.6 -11.7531   -5.2828 -11.6 -11.8828   -5.2475 -11.6 -11.8475   -5.3234 -11.6 -11.7339 LAYER nechushtan
+QUAD ld_black -5.4 -11.6 -11.6   -5.3696 -11.6 -11.7531   -5.3234 -11.6 -11.7339   -5.35 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black -5.3696 -11.6 -11.4469   -5.4 -11.6 -11.6   -5.35 -11.6 -11.6   -5.3234 -11.6 -11.4661 LAYER nechushtan
+QUAD ld_black -5.2828 -11.6 -11.3172   -5.3696 -11.6 -11.4469   -5.3234 -11.6 -11.4661   -5.2475 -11.6 -11.3525 LAYER nechushtan
+QUAD ld_black -5.1531 -11.6 -11.2304   -5.2828 -11.6 -11.3172   -5.2475 -11.6 -11.3525   -5.1339 -11.6 -11.2766 LAYER nechushtan
+QUAD ld_black -5 -11.6 -11.2   -5.1531 -11.6 -11.2304   -5.1339 -11.6 -11.2766   -5 -11.6 -11.25 LAYER nechushtan
+QUAD ld_black -4.8469 -11.6 -11.2304   -5 -11.6 -11.2   -5 -11.6 -11.25   -4.8661 -11.6 -11.2766 LAYER nechushtan
+QUAD ld_black -4.7172 -11.6 -11.3172   -4.8469 -11.6 -11.2304   -4.8661 -11.6 -11.2766   -4.7525 -11.6 -11.3525 LAYER nechushtan
+QUAD ld_black -4.6304 -11.6 -11.4469   -4.7172 -11.6 -11.3172   -4.7525 -11.6 -11.3525   -4.6766 -11.6 -11.4661 LAYER nechushtan
+QUAD ld_black -4.6 -11.6 -11.6   -4.6304 -11.6 -11.4469   -4.6766 -11.6 -11.4661   -4.65 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black -4.6304 -11.6 -11.7531   -4.6 -11.6 -11.6   -4.65 -11.6 -11.6   -4.6766 -11.6 -11.7339 LAYER nechushtan
+QUAD ld_black -4.7172 -11.6 -11.8828   -4.6304 -11.6 -11.7531   -4.6766 -11.6 -11.7339   -4.7525 -11.6 -11.8475 LAYER nechushtan
+QUAD ld_black -4.8469 -11.6 -11.9696   -4.7172 -11.6 -11.8828   -4.7525 -11.6 -11.8475   -4.8661 -11.6 -11.9234 LAYER nechushtan
+QUAD ld_black -5 -11.6 -12   -4.8469 -11.6 -11.9696   -4.8661 -11.6 -11.9234   -5 -11.6 -11.95 LAYER nechushtan
+TRI ld_black -4.6304 -11.6 -11.4469   -4.6 -11.6 -11.6   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -4.7172 -11.6 -11.3172   -4.6304 -11.6 -11.4469   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -4.8469 -11.6 -11.2304   -4.7172 -11.6 -11.3172   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5 -11.6 -11.2   -4.8469 -11.6 -11.2304   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5.1531 -11.6 -11.2304   -5 -11.6 -11.2   -5.4 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5.2828 -11.6 -11.3172   -5.1531 -11.6 -11.2304   -5.4 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5.3696 -11.6 -11.4469   -5.2828 -11.6 -11.3172   -5.4 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5.4 -11.6 -11.6   -5.3696 -11.6 -11.4469   -5.4 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -11.6 -11.2   -4.6 -11.6 -12   -4.6 -12 -12   -4.6 -12 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -11.6 -11.2   -4.6 -12 -11.2   -5.4 -12 -11.2   -5.4 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -4 -11.2   -4.6 -4 -12   -4.6 -4.4 -12   -4.6 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black -4.6 -4 -11.2   -4.6 -4.4 -11.2   -5.4 -4.4 -11.2   -5.4 -4 -11.2 LAYER nechushtan
+TRI ld_black -0.85 -11.6 -11.75   -0.6 -11.6 -11.75   -0.619 -11.6 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 -11.6 -11.75   -0.619 -11.6 -11.8457   -0.6732 -11.6 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 -11.6 -11.75   -0.6732 -11.6 -11.9268   -0.7543 -11.6 -11.981 LAYER nechushtan
+TRI ld_black -0.85 -11.6 -11.75   -0.7543 -11.6 -11.981   -0.85 -11.6 -12 LAYER nechushtan
+QUAD ld_black -0.6 -12 -11.75   -0.619 -12 -11.8457   -0.619 -11.6 -11.8457   -0.6 -11.6 -11.75 LAYER nechushtan
+QUAD ld_black -0.619 -12 -11.8457   -0.6732 -12 -11.9268   -0.6732 -11.6 -11.9268   -0.619 -11.6 -11.8457 LAYER nechushtan
+QUAD ld_black -0.6732 -12 -11.9268   -0.7543 -12 -11.981   -0.7543 -11.6 -11.981   -0.6732 -11.6 -11.9268 LAYER nechushtan
+QUAD ld_black -0.7543 -12 -11.981   -0.85 -12 -12   -0.85 -11.6 -12   -0.7543 -11.6 -11.981 LAYER nechushtan
+TRI ld_black -0.85 -4.4 -11.75   -0.619 -4.4 -11.8457   -0.6 -4.4 -11.75 LAYER nechushtan
+TRI ld_black -0.85 -4.4 -11.75   -0.6732 -4.4 -11.9268   -0.619 -4.4 -11.8457 LAYER nechushtan
+TRI ld_black -0.85 -4.4 -11.75   -0.7543 -4.4 -11.981   -0.6732 -4.4 -11.9268 LAYER nechushtan
+TRI ld_black -0.85 -4.4 -11.75   -0.85 -4.4 -12   -0.7543 -4.4 -11.981 LAYER nechushtan
+QUAD ld_black -0.6 -4 -11.75   -0.6 -4.4 -11.75   -0.619 -4.4 -11.8457   -0.619 -4 -11.8457 LAYER nechushtan
+QUAD ld_black -0.619 -4 -11.8457   -0.619 -4.4 -11.8457   -0.6732 -4.4 -11.9268   -0.6732 -4 -11.9268 LAYER nechushtan
+QUAD ld_black -0.6732 -4 -11.9268   -0.6732 -4.4 -11.9268   -0.7543 -4.4 -11.981   -0.7543 -4 -11.981 LAYER nechushtan
+QUAD ld_black -0.7543 -4 -11.981   -0.7543 -4.4 -11.981   -0.85 -4.4 -12   -0.85 -4 -12 LAYER nechushtan
+QUAD ld_black -4.6 -4 -12   -0.85 -4 -12   -0.85 -4.4 -12   -4.6 -4.4 -12 LAYER nechushtan
+QUAD ld_black -4.6 -11.6 -12   -0.85 -11.6 -12   -0.85 -12 -12   -4.6 -12 -12 LAYER nechushtan
+QUAD ld_black -0.6 -4 0   -0.6 -12 0   -0.6 -11.6 -0.35   -0.6 -4.4 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 -12 -11.75   -0.6 -11.6 -11.75   -0.6 -11.6 -0.35   -0.6 -12 0 LAYER nechushtan
+QUAD ld_black -0.6 -4 -11.75   -0.6 -4 0   -0.6 -4.4 -0.35   -0.6 -4.4 -11.75 LAYER nechushtan
+QUAD ld_black -1.1 -11.6 -0.35   -1.1 -11.6 -0.7   -1.1 -4.4 -0.7   -1.1 -4.4 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 -4.4 -0.35   -0.6 -11.6 -0.35   -1.1 -11.6 -0.35   -1.1 -4.4 -0.35 LAYER nechushtan
+QUAD ld_black -1.1 -11.6 -0.7   -5 -11.6 -8.25   -5 -4.4 -8.25   -1.1 -4.4 -0.7 LAYER nechushtan
+TRI ld_black -5 -11.6 -8.25   -5 -11.6 -10.8   -5 -11.2 -10.8 LAYER nechushtan
+TRI ld_black -5 -11.6 -8.25   -5 -11.2 -10.8   -5 -10.6 -10.8 LAYER nechushtan
+TRI ld_black -5 -11.6 -8.25   -5 -10.6 -10.8   -5 -9.4 -10.8 LAYER nechushtan
+TRI ld_black -5 -11.6 -8.25   -5 -9.4 -10.8   -5 -8.6 -10.8 LAYER nechushtan
+QUAD ld_black -5 -11.6 -8.25   -5 -8.6 -10.8   -5 -7.4 -10.8   -5 -4.4 -8.25 LAYER nechushtan
+TRI ld_black -5 -7.4 -10.8   -5 -6.6 -10.8   -5 -4.4 -8.25 LAYER nechushtan
+TRI ld_black -5 -6.6 -10.8   -5 -5.4 -10.8   -5 -4.4 -8.25 LAYER nechushtan
+TRI ld_black -5 -5.4 -10.8   -5 -4.8 -10.8   -5 -4.4 -8.25 LAYER nechushtan
+TRI ld_black -5 -4.8 -10.8   -5 -4.4 -10.8   -5 -4.4 -8.25 LAYER nechushtan
+TRI ld_black -4.2 -11.6 -10.8   -0.85 -11.6 -11.75   -4.2 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -4.2 -11.6 -11.2   -4.6 -11.6 -12   -4.6 -11.6 -11.2 LAYER nechushtan
+TRI ld_black -5 -11.6 -10.8   -5 -11.6 -8.25   -4.2 -11.6 -10.8 LAYER nechushtan
+TRI ld_black -4.2 -4.4 -11.2   -0.85 -4.4 -11.75   -4.2 -4.4 -10.8 LAYER nechushtan
+TRI ld_black -4.2 -4.4 -11.2   -4.6 -4.4 -11.2   -4.6 -4.4 -12 LAYER nechushtan
+TRI ld_black -4.2 -4.4 -10.8   -5 -4.4 -8.25   -5 -4.4 -10.8 LAYER nechushtan
+QUAD ld_black -4.2 -11.6 -11.2   -0.85 -11.6 -11.75   -0.85 -11.6 -12   -4.6 -11.6 -12 LAYER nechushtan
+QUAD ld_black -5 -11.6 -8.25   -1.1 -11.6 -0.7   -0.85 -11.6 -11.75   -4.2 -11.6 -10.8 LAYER nechushtan
+QUAD ld_black -1.1 -11.6 -0.35   -0.6 -11.6 -0.35   -0.6 -11.6 -0.7   -1.1 -11.6 -0.7 LAYER nechushtan
+QUAD ld_black -0.6 -11.6 -0.7   -0.6 -11.6 -11.75   -0.85 -11.6 -11.75   -1.1 -11.6 -0.7 LAYER nechushtan
+QUAD ld_black -4.2 -4.4 -11.2   -4.6 -4.4 -12   -0.85 -4.4 -12   -0.85 -4.4 -11.75 LAYER nechushtan
+QUAD ld_black -5 -4.4 -8.25   -4.2 -4.4 -10.8   -0.85 -4.4 -11.75   -1.1 -4.4 -0.7 LAYER nechushtan
+QUAD ld_black -1.1 -4.4 -0.35   -1.1 -4.4 -0.7   -0.6 -4.4 -0.7   -0.6 -4.4 -0.35 LAYER nechushtan
+QUAD ld_black -0.6 -4.4 -0.7   -1.1 -4.4 -0.7   -0.85 -4.4 -11.75   -0.6 -4.4 -11.75 LAYER nechushtan
+QUAD ld_black 11.4 -4 -8.2   7.1 -4 0   7.1 -12 0   11.4 -12 -8.2 LAYER nechushtan
+QUAD ld_black 11.4 -4 -11.2   11.4 -4 -8.2   11.4 -12 -8.2   11.4 -12 -11.2 LAYER nechushtan
+QUAD ld_black 6.6 -4 0   6.6 -12 0   7.1 -12 0   7.1 -4 0 LAYER nechushtan
+QUAD ld_black 6.6 -12 0   6.6 -12 -11.75   6.85 -12 -11.75   7.1 -12 0 LAYER nechushtan
+QUAD ld_black 10.6 -12 -11.2   11.4 -12 -8.2   7.1 -12 0   6.85 -12 -11.75 LAYER nechushtan
+QUAD ld_black 10.6 -12 -11.2   6.85 -12 -11.75   6.85 -12 -12   10.6 -12 -12 LAYER nechushtan
+TRI ld_black 11.4 -12 -11.2   11.4 -12 -8.2   10.6 -12 -11.2 LAYER nechushtan
+TRI ld_black 6.85 -12 -11.75   6.6 -12 -11.75   6.619 -12 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 -12 -11.75   6.619 -12 -11.8457   6.6732 -12 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 -12 -11.75   6.6732 -12 -11.9268   6.7543 -12 -11.981 LAYER nechushtan
+TRI ld_black 6.85 -12 -11.75   6.7543 -12 -11.981   6.85 -12 -12 LAYER nechushtan
+QUAD ld_black 10.6 -10.6 -11.6   11 -10.6 -11.6   11 -10.6 -10.8   10.6 -10.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -10.6 -11.6   10.6 -11.2 -11.6   11 -11.2 -11.6   11 -10.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 -10.6 -11.6   11 -11.2 -11.6   11 -11.2 -10.8   11 -10.6 -10.8 LAYER nechushtan
+TRI ld_black 10.6 -11.2 -11.2   11 -11.2 -11.6   10.6 -11.2 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -11.2 -10.8   11 -11.2 -10.8   11 -11.2 -11.6   10.6 -11.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -11.6 -11.6   10.6 -11.6 -11.2   10.6 -11.2 -11.2   10.6 -11.2 -11.6 LAYER nechushtan
+TRI ld_black 10.6 -11.6 -11.2   10.2 -11.6 -11.2   10.6 -11.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.2 -11.6 -10.8   10.6 -11.2 -10.8   10.6 -11.2 -11.2   10.2 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -11.2 -10.8   10.2 -11.6 -10.8   11 -11.6 -10.8   11 -11.2 -10.8 LAYER nechushtan
+QUAD ld_black 11 -9.4 -11.6   11 -8.6 -11.6   10.6 -8.6 -11.6   10.6 -9.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -8.6 -11.6   11 -8.6 -10.8   10.6 -8.6 -10.8   10.6 -8.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -9.4 -11.6   10.6 -9.4 -10.8   11 -9.4 -10.8   11 -9.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -9.4 -11.6   11 -9.4 -10.8   11 -8.6 -10.8   11 -8.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 -7.4 -11.6   11 -6.6 -11.6   10.6 -6.6 -11.6   10.6 -7.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -6.6 -11.6   11 -6.6 -10.8   10.6 -6.6 -10.8   10.6 -6.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -7.4 -11.6   10.6 -7.4 -10.8   11 -7.4 -10.8   11 -7.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -7.4 -11.6   11 -7.4 -10.8   11 -6.6 -10.8   11 -6.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -5.4 -11.6   10.6 -5.4 -10.8   11 -5.4 -10.8   11 -5.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -5.4 -11.6   11 -5.4 -11.6   11 -4.8 -11.6   10.6 -4.8 -11.6 LAYER nechushtan
+QUAD ld_black 11 -5.4 -11.6   11 -5.4 -10.8   11 -4.8 -10.8   11 -4.8 -11.6 LAYER nechushtan
+TRI ld_black 10.6 -4.8 -11.6   11 -4.8 -11.6   10.6 -4.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4.8 -11.2   11 -4.8 -11.6   11 -4.8 -10.8   10.6 -4.8 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -4.4 -11.6   10.6 -4.8 -11.6   10.6 -4.8 -11.2   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 10.6 -4.4 -11.2   10.6 -4.8 -11.2   10.2 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4.8 -10.8   10.2 -4.4 -10.8   10.2 -4.4 -11.2   10.6 -4.8 -11.2 LAYER nechushtan
+QUAD ld_black 11 -4.8 -10.8   11 -4.4 -10.8   10.2 -4.4 -10.8   10.6 -4.8 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -10.2 -11.2   10.6 -10.2 -11.6   10.6 -10.6 -11.6   10.6 -10.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -9.4 -10.8   10.6 -9.4 -11.6   10.6 -9.8 -11.6   10.6 -9.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -8.2 -11.2   10.6 -8.2 -11.6   10.6 -8.6 -11.6   10.6 -8.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -5.4 -10.8   10.6 -5.4 -11.6   10.6 -5.8 -11.6   10.6 -5.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -6.2 -11.2   10.6 -6.2 -11.6   10.6 -6.6 -11.6   10.6 -6.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -7.4 -10.8   10.6 -7.4 -11.6   10.6 -7.8 -11.6   10.6 -7.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -9.4 -10.8   10.6 -9.8 -11.2   10.6 -10.2 -11.2   10.6 -10.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -7.4 -10.8   10.6 -7.8 -11.2   10.6 -8.2 -11.2   10.6 -8.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -5.4 -10.8   10.6 -5.8 -11.2   10.6 -6.2 -11.2   10.6 -6.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -9.4 -10.8   10.6 -10.6 -10.8   11 -10.6 -10.8   11 -9.4 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -7.4 -10.8   10.6 -8.6 -10.8   11 -8.6 -10.8   11 -7.4 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -5.4 -10.8   10.6 -6.6 -10.8   11 -6.6 -10.8   11 -5.4 -10.8 LAYER nechushtan
+QUAD ld_black 11.4 -8.2 -11.6   11.4 -8.2 -11.2   11.4 -9.8 -11.2   11.4 -9.8 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 -6.2 -11.6   11.4 -6.2 -11.2   11.4 -7.8 -11.2   11.4 -7.8 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 -10.2 -11.6   11.4 -10.2 -11.2   11.4 -11.6 -11.2   11.4 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 -5.8 -11.6   11.4 -4.4 -11.6   11.4 -4.4 -11.2   11.4 -5.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -9.8 -11.2   11.4 -10.2 -11.2   10.6 -10.2 -11.2   10.6 -9.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -10.2 -11.2   11.4 -10.2 -11.6   10.6 -10.2 -11.6   10.6 -10.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -9.8 -11.2   10.6 -9.8 -11.6   11.4 -9.8 -11.6   11.4 -9.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -7.8 -11.2   11.4 -8.2 -11.2   10.6 -8.2 -11.2   10.6 -7.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -8.2 -11.2   11.4 -8.2 -11.6   10.6 -8.2 -11.6   10.6 -8.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -7.8 -11.2   10.6 -7.8 -11.6   11.4 -7.8 -11.6   11.4 -7.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -5.8 -11.2   11.4 -6.2 -11.2   10.6 -6.2 -11.2   10.6 -5.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -6.2 -11.2   11.4 -6.2 -11.6   10.6 -6.2 -11.6   10.6 -6.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -5.8 -11.2   10.6 -5.8 -11.6   11.4 -5.8 -11.6   11.4 -5.8 -11.2 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   10.6304 -10.2 -11.7531   10.6 -10.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   10.7172 -10.2 -11.8828   10.6304 -10.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   10.8469 -10.2 -11.9696   10.7172 -10.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   11 -10.2 -12   10.8469 -10.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   11.1531 -10.2 -11.9696   11 -10.2 -12 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   11.2828 -10.2 -11.8828   11.1531 -10.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   11.3696 -10.2 -11.7531   11.2828 -10.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -10.2 -11.6   11.4 -10.2 -11.6   11.3696 -10.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 -11.6 -11.7531   10.6 -11.6 -11.6   10.6 -10.2 -11.6   10.6304 -10.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 -11.6 -11.8828   10.6304 -11.6 -11.7531   10.6304 -10.2 -11.7531   10.7172 -10.2 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 -11.6 -11.9696   10.7172 -11.6 -11.8828   10.7172 -10.2 -11.8828   10.8469 -10.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11 -11.6 -12   10.8469 -11.6 -11.9696   10.8469 -10.2 -11.9696   11 -10.2 -12 LAYER nechushtan
+QUAD ld_black 11.1531 -11.6 -11.9696   11 -11.6 -12   11 -10.2 -12   11.1531 -10.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 -11.6 -11.8828   11.1531 -11.6 -11.9696   11.1531 -10.2 -11.9696   11.2828 -10.2 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 -11.6 -11.7531   11.2828 -11.6 -11.8828   11.2828 -10.2 -11.8828   11.3696 -10.2 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 -11.6 -11.6   11.3696 -11.6 -11.7531   11.3696 -10.2 -11.7531   11.4 -10.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   10.6304 -8.2 -11.7531   10.6 -8.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   10.7172 -8.2 -11.8828   10.6304 -8.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   10.8469 -8.2 -11.9696   10.7172 -8.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   11 -8.2 -12   10.8469 -8.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   11.1531 -8.2 -11.9696   11 -8.2 -12 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   11.2828 -8.2 -11.8828   11.1531 -8.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   11.3696 -8.2 -11.7531   11.2828 -8.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -8.2 -11.6   11.4 -8.2 -11.6   11.3696 -8.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 -9.8 -11.7531   10.6 -9.8 -11.6   10.6 -8.2 -11.6   10.6304 -8.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 -9.8 -11.8828   10.6304 -9.8 -11.7531   10.6304 -8.2 -11.7531   10.7172 -8.2 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 -9.8 -11.9696   10.7172 -9.8 -11.8828   10.7172 -8.2 -11.8828   10.8469 -8.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11 -9.8 -12   10.8469 -9.8 -11.9696   10.8469 -8.2 -11.9696   11 -8.2 -12 LAYER nechushtan
+QUAD ld_black 11.1531 -9.8 -11.9696   11 -9.8 -12   11 -8.2 -12   11.1531 -8.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 -9.8 -11.8828   11.1531 -9.8 -11.9696   11.1531 -8.2 -11.9696   11.2828 -8.2 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 -9.8 -11.7531   11.2828 -9.8 -11.8828   11.2828 -8.2 -11.8828   11.3696 -8.2 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 -9.8 -11.6   11.3696 -9.8 -11.7531   11.3696 -8.2 -11.7531   11.4 -8.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   10.6304 -6.2 -11.7531   10.6 -6.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   10.7172 -6.2 -11.8828   10.6304 -6.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   10.8469 -6.2 -11.9696   10.7172 -6.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   11 -6.2 -12   10.8469 -6.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   11.1531 -6.2 -11.9696   11 -6.2 -12 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   11.2828 -6.2 -11.8828   11.1531 -6.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   11.3696 -6.2 -11.7531   11.2828 -6.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -6.2 -11.6   11.4 -6.2 -11.6   11.3696 -6.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 -7.8 -11.7531   10.6 -7.8 -11.6   10.6 -6.2 -11.6   10.6304 -6.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 -7.8 -11.8828   10.6304 -7.8 -11.7531   10.6304 -6.2 -11.7531   10.7172 -6.2 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 -7.8 -11.9696   10.7172 -7.8 -11.8828   10.7172 -6.2 -11.8828   10.8469 -6.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11 -7.8 -12   10.8469 -7.8 -11.9696   10.8469 -6.2 -11.9696   11 -6.2 -12 LAYER nechushtan
+QUAD ld_black 11.1531 -7.8 -11.9696   11 -7.8 -12   11 -6.2 -12   11.1531 -6.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 -7.8 -11.8828   11.1531 -7.8 -11.9696   11.1531 -6.2 -11.9696   11.2828 -6.2 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 -7.8 -11.7531   11.2828 -7.8 -11.8828   11.2828 -6.2 -11.8828   11.3696 -6.2 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 -7.8 -11.6   11.3696 -7.8 -11.7531   11.3696 -6.2 -11.7531   11.4 -6.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   10.6 -5.8 -11.6   10.6304 -5.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   10.6304 -5.8 -11.7531   10.7172 -5.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   10.7172 -5.8 -11.8828   10.8469 -5.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   10.8469 -5.8 -11.9696   11 -5.8 -12 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   11 -5.8 -12   11.1531 -5.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   11.1531 -5.8 -11.9696   11.2828 -5.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   11.2828 -5.8 -11.8828   11.3696 -5.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -5.8 -11.6   11.3696 -5.8 -11.7531   11.4 -5.8 -11.6 LAYER nechushtan
+QUAD ld_black 10.6304 -4.4 -11.7531   10.6304 -5.8 -11.7531   10.6 -5.8 -11.6   10.6 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.7172 -4.4 -11.8828   10.7172 -5.8 -11.8828   10.6304 -5.8 -11.7531   10.6304 -4.4 -11.7531 LAYER nechushtan
+QUAD ld_black 10.8469 -4.4 -11.9696   10.8469 -5.8 -11.9696   10.7172 -5.8 -11.8828   10.7172 -4.4 -11.8828 LAYER nechushtan
+QUAD ld_black 11 -4.4 -12   11 -5.8 -12   10.8469 -5.8 -11.9696   10.8469 -4.4 -11.9696 LAYER nechushtan
+QUAD ld_black 11.1531 -4.4 -11.9696   11.1531 -5.8 -11.9696   11 -5.8 -12   11 -4.4 -12 LAYER nechushtan
+QUAD ld_black 11.2828 -4.4 -11.8828   11.2828 -5.8 -11.8828   11.1531 -5.8 -11.9696   11.1531 -4.4 -11.9696 LAYER nechushtan
+QUAD ld_black 11.3696 -4.4 -11.7531   11.3696 -5.8 -11.7531   11.2828 -5.8 -11.8828   11.2828 -4.4 -11.8828 LAYER nechushtan
+QUAD ld_black 11.4 -4.4 -11.6   11.4 -5.8 -11.6   11.3696 -5.8 -11.7531   11.3696 -4.4 -11.7531 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   10.6 -9.8 -11.6   10.6304 -9.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   10.6304 -9.8 -11.7531   10.7172 -9.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   10.7172 -9.8 -11.8828   10.8469 -9.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   10.8469 -9.8 -11.9696   11 -9.8 -12 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   11 -9.8 -12   11.1531 -9.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   11.1531 -9.8 -11.9696   11.2828 -9.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   11.2828 -9.8 -11.8828   11.3696 -9.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -9.8 -11.6   11.3696 -9.8 -11.7531   11.4 -9.8 -11.6 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   10.6 -7.8 -11.6   10.6304 -7.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   10.6304 -7.8 -11.7531   10.7172 -7.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   10.7172 -7.8 -11.8828   10.8469 -7.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   10.8469 -7.8 -11.9696   11 -7.8 -12 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   11 -7.8 -12   11.1531 -7.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   11.1531 -7.8 -11.9696   11.2828 -7.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   11.2828 -7.8 -11.8828   11.3696 -7.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -7.8 -11.6   11.3696 -7.8 -11.7531   11.4 -7.8 -11.6 LAYER nechushtan
+QUAD ld_black 11 -11.5663 -11.8625   11 -11.6 -11.95   11.1339 -11.6 -11.9234   11.1005 -11.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 11.1005 -11.5663 -11.8425   11.1339 -11.6 -11.9234   11.2475 -11.6 -11.8475   11.1856 -11.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 11.1856 -11.5663 -11.7856   11.2475 -11.6 -11.8475   11.3234 -11.6 -11.7339   11.2425 -11.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 11.2425 -11.5663 -11.7005   11.3234 -11.6 -11.7339   11.35 -11.6 -11.6   11.2625 -11.5663 -11.6 LAYER nechushtan
+QUAD ld_black 11.2625 -11.5663 -11.6   11.35 -11.6 -11.6   11.3234 -11.6 -11.4661   11.2425 -11.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 11.2425 -11.5663 -11.4995   11.3234 -11.6 -11.4661   11.2475 -11.6 -11.3525   11.1856 -11.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 11.1856 -11.5663 -11.4144   11.2475 -11.6 -11.3525   11.1339 -11.6 -11.2766   11.1005 -11.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 11.1005 -11.5663 -11.3575   11.1339 -11.6 -11.2766   11 -11.6 -11.25   11 -11.5663 -11.3375 LAYER nechushtan
+QUAD ld_black 11 -11.5663 -11.3375   11 -11.6 -11.25   10.8661 -11.6 -11.2766   10.8995 -11.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 10.8995 -11.5663 -11.3575   10.8661 -11.6 -11.2766   10.7525 -11.6 -11.3525   10.8144 -11.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 10.8144 -11.5663 -11.4144   10.7525 -11.6 -11.3525   10.6766 -11.6 -11.4661   10.7575 -11.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 10.7575 -11.5663 -11.4995   10.6766 -11.6 -11.4661   10.65 -11.6 -11.6   10.7375 -11.5663 -11.6 LAYER nechushtan
+QUAD ld_black 10.7375 -11.5663 -11.6   10.65 -11.6 -11.6   10.6766 -11.6 -11.7339   10.7575 -11.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 10.7575 -11.5663 -11.7005   10.6766 -11.6 -11.7339   10.7525 -11.6 -11.8475   10.8144 -11.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 10.8144 -11.5663 -11.7856   10.7525 -11.6 -11.8475   10.8661 -11.6 -11.9234   10.8995 -11.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 10.8995 -11.5663 -11.8425   10.8661 -11.6 -11.9234   11 -11.6 -11.95   11 -11.5663 -11.8625 LAYER nechushtan
+QUAD ld_black 11 -11.5663 -11.8625   11.1005 -11.5663 -11.8425   11.0502 -11.5325 -11.7213   11 -11.5325 -11.7313 LAYER nechushtan
+QUAD ld_black 11.1005 -11.5663 -11.8425   11.1856 -11.5663 -11.7856   11.0928 -11.5325 -11.6928   11.0502 -11.5325 -11.7213 LAYER nechushtan
+QUAD ld_black 11.1856 -11.5663 -11.7856   11.2425 -11.5663 -11.7005   11.1213 -11.5325 -11.6502   11.0928 -11.5325 -11.6928 LAYER nechushtan
+QUAD ld_black 11.2425 -11.5663 -11.7005   11.2625 -11.5663 -11.6   11.1313 -11.5325 -11.6   11.1213 -11.5325 -11.6502 LAYER nechushtan
+QUAD ld_black 11.2625 -11.5663 -11.6   11.2425 -11.5663 -11.4995   11.1213 -11.5325 -11.5498   11.1313 -11.5325 -11.6 LAYER nechushtan
+QUAD ld_black 11.2425 -11.5663 -11.4995   11.1856 -11.5663 -11.4144   11.0928 -11.5325 -11.5072   11.1213 -11.5325 -11.5498 LAYER nechushtan
+QUAD ld_black 11.1856 -11.5663 -11.4144   11.1005 -11.5663 -11.3575   11.0502 -11.5325 -11.4787   11.0928 -11.5325 -11.5072 LAYER nechushtan
+QUAD ld_black 11.1005 -11.5663 -11.3575   11 -11.5663 -11.3375   11 -11.5325 -11.4688   11.0502 -11.5325 -11.4787 LAYER nechushtan
+QUAD ld_black 11 -11.5663 -11.3375   10.8995 -11.5663 -11.3575   10.9498 -11.5325 -11.4787   11 -11.5325 -11.4688 LAYER nechushtan
+QUAD ld_black 10.8995 -11.5663 -11.3575   10.8144 -11.5663 -11.4144   10.9072 -11.5325 -11.5072   10.9498 -11.5325 -11.4787 LAYER nechushtan
+QUAD ld_black 10.8144 -11.5663 -11.4144   10.7575 -11.5663 -11.4995   10.8787 -11.5325 -11.5498   10.9072 -11.5325 -11.5072 LAYER nechushtan
+QUAD ld_black 10.7575 -11.5663 -11.4995   10.7375 -11.5663 -11.6   10.8688 -11.5325 -11.6   10.8787 -11.5325 -11.5498 LAYER nechushtan
+QUAD ld_black 10.7375 -11.5663 -11.6   10.7575 -11.5663 -11.7005   10.8787 -11.5325 -11.6502   10.8688 -11.5325 -11.6 LAYER nechushtan
+QUAD ld_black 10.7575 -11.5663 -11.7005   10.8144 -11.5663 -11.7856   10.9072 -11.5325 -11.6928   10.8787 -11.5325 -11.6502 LAYER nechushtan
+QUAD ld_black 10.8144 -11.5663 -11.7856   10.8995 -11.5663 -11.8425   10.9498 -11.5325 -11.7213   10.9072 -11.5325 -11.6928 LAYER nechushtan
+QUAD ld_black 10.8995 -11.5663 -11.8425   11 -11.5663 -11.8625   11 -11.5325 -11.7313   10.9498 -11.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11 -11.5325 -11.7313   11.0502 -11.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.0502 -11.5325 -11.7213   11.0928 -11.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.0928 -11.5325 -11.6928   11.1213 -11.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.1213 -11.5325 -11.6502   11.1313 -11.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.1313 -11.5325 -11.6   11.1213 -11.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.1213 -11.5325 -11.5498   11.0928 -11.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.0928 -11.5325 -11.5072   11.0502 -11.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11.0502 -11.5325 -11.4787   11 -11.5325 -11.4688 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   11 -11.5325 -11.4688   10.9498 -11.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.9498 -11.5325 -11.4787   10.9072 -11.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.9072 -11.5325 -11.5072   10.8787 -11.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.8787 -11.5325 -11.5498   10.8688 -11.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.8688 -11.5325 -11.6   10.8787 -11.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.8787 -11.5325 -11.6502   10.9072 -11.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.9072 -11.5325 -11.6928   10.9498 -11.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -11.525 -11.6   10.9498 -11.5325 -11.7213   11 -11.5325 -11.7313 LAYER nechushtan
+QUAD ld_black 11.1531 -11.6 -11.9696   11.1339 -11.6 -11.9234   11 -11.6 -11.95   11 -11.6 -12 LAYER nechushtan
+QUAD ld_black 11.2828 -11.6 -11.8828   11.2475 -11.6 -11.8475   11.1339 -11.6 -11.9234   11.1531 -11.6 -11.9696 LAYER nechushtan
+QUAD ld_black 11.3696 -11.6 -11.7531   11.3234 -11.6 -11.7339   11.2475 -11.6 -11.8475   11.2828 -11.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11.4 -11.6 -11.6   11.35 -11.6 -11.6   11.3234 -11.6 -11.7339   11.3696 -11.6 -11.7531 LAYER nechushtan
+QUAD ld_black 11.3696 -11.6 -11.4469   11.3234 -11.6 -11.4661   11.35 -11.6 -11.6   11.4 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.2828 -11.6 -11.3172   11.2475 -11.6 -11.3525   11.3234 -11.6 -11.4661   11.3696 -11.6 -11.4469 LAYER nechushtan
+QUAD ld_black 11.1531 -11.6 -11.2304   11.1339 -11.6 -11.2766   11.2475 -11.6 -11.3525   11.2828 -11.6 -11.3172 LAYER nechushtan
+QUAD ld_black 11 -11.6 -11.2   11 -11.6 -11.25   11.1339 -11.6 -11.2766   11.1531 -11.6 -11.2304 LAYER nechushtan
+QUAD ld_black 10.8469 -11.6 -11.2304   10.8661 -11.6 -11.2766   11 -11.6 -11.25   11 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.7172 -11.6 -11.3172   10.7525 -11.6 -11.3525   10.8661 -11.6 -11.2766   10.8469 -11.6 -11.2304 LAYER nechushtan
+QUAD ld_black 10.6304 -11.6 -11.4469   10.6766 -11.6 -11.4661   10.7525 -11.6 -11.3525   10.7172 -11.6 -11.3172 LAYER nechushtan
+QUAD ld_black 10.6 -11.6 -11.6   10.65 -11.6 -11.6   10.6766 -11.6 -11.4661   10.6304 -11.6 -11.4469 LAYER nechushtan
+QUAD ld_black 10.6304 -11.6 -11.7531   10.6766 -11.6 -11.7339   10.65 -11.6 -11.6   10.6 -11.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.7172 -11.6 -11.8828   10.7525 -11.6 -11.8475   10.6766 -11.6 -11.7339   10.6304 -11.6 -11.7531 LAYER nechushtan
+QUAD ld_black 10.8469 -11.6 -11.9696   10.8661 -11.6 -11.9234   10.7525 -11.6 -11.8475   10.7172 -11.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11 -11.6 -12   11 -11.6 -11.95   10.8661 -11.6 -11.9234   10.8469 -11.6 -11.9696 LAYER nechushtan
+TRI ld_black 10.6304 -11.6 -11.4469   10.6 -11.6 -11.2   10.6 -11.6 -11.6 LAYER nechushtan
+TRI ld_black 10.7172 -11.6 -11.3172   10.6 -11.6 -11.2   10.6304 -11.6 -11.4469 LAYER nechushtan
+TRI ld_black 10.8469 -11.6 -11.2304   10.6 -11.6 -11.2   10.7172 -11.6 -11.3172 LAYER nechushtan
+TRI ld_black 11 -11.6 -11.2   10.6 -11.6 -11.2   10.8469 -11.6 -11.2304 LAYER nechushtan
+TRI ld_black 11.1531 -11.6 -11.2304   11.4 -11.6 -11.2   11 -11.6 -11.2 LAYER nechushtan
+TRI ld_black 11.2828 -11.6 -11.3172   11.4 -11.6 -11.2   11.1531 -11.6 -11.2304 LAYER nechushtan
+TRI ld_black 11.3696 -11.6 -11.4469   11.4 -11.6 -11.2   11.2828 -11.6 -11.3172 LAYER nechushtan
+TRI ld_black 11.4 -11.6 -11.6   11.4 -11.6 -11.2   11.3696 -11.6 -11.4469 LAYER nechushtan
+QUAD ld_black 11 -4.4338 -11.8625   11.1005 -4.4338 -11.8425   11.1339 -4.4 -11.9234   11 -4.4 -11.95 LAYER nechushtan
+QUAD ld_black 11.1005 -4.4338 -11.8425   11.1856 -4.4338 -11.7856   11.2475 -4.4 -11.8475   11.1339 -4.4 -11.9234 LAYER nechushtan
+QUAD ld_black 11.1856 -4.4338 -11.7856   11.2425 -4.4338 -11.7005   11.3234 -4.4 -11.7339   11.2475 -4.4 -11.8475 LAYER nechushtan
+QUAD ld_black 11.2425 -4.4338 -11.7005   11.2625 -4.4338 -11.6   11.35 -4.4 -11.6   11.3234 -4.4 -11.7339 LAYER nechushtan
+QUAD ld_black 11.2625 -4.4338 -11.6   11.2425 -4.4338 -11.4995   11.3234 -4.4 -11.4661   11.35 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black 11.2425 -4.4338 -11.4995   11.1856 -4.4338 -11.4144   11.2475 -4.4 -11.3525   11.3234 -4.4 -11.4661 LAYER nechushtan
+QUAD ld_black 11.1856 -4.4338 -11.4144   11.1005 -4.4338 -11.3575   11.1339 -4.4 -11.2766   11.2475 -4.4 -11.3525 LAYER nechushtan
+QUAD ld_black 11.1005 -4.4338 -11.3575   11 -4.4338 -11.3375   11 -4.4 -11.25   11.1339 -4.4 -11.2766 LAYER nechushtan
+QUAD ld_black 11 -4.4338 -11.3375   10.8995 -4.4338 -11.3575   10.8661 -4.4 -11.2766   11 -4.4 -11.25 LAYER nechushtan
+QUAD ld_black 10.8995 -4.4338 -11.3575   10.8144 -4.4338 -11.4144   10.7525 -4.4 -11.3525   10.8661 -4.4 -11.2766 LAYER nechushtan
+QUAD ld_black 10.8144 -4.4338 -11.4144   10.7575 -4.4338 -11.4995   10.6766 -4.4 -11.4661   10.7525 -4.4 -11.3525 LAYER nechushtan
+QUAD ld_black 10.7575 -4.4338 -11.4995   10.7375 -4.4338 -11.6   10.65 -4.4 -11.6   10.6766 -4.4 -11.4661 LAYER nechushtan
+QUAD ld_black 10.7375 -4.4338 -11.6   10.7575 -4.4338 -11.7005   10.6766 -4.4 -11.7339   10.65 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.7575 -4.4338 -11.7005   10.8144 -4.4338 -11.7856   10.7525 -4.4 -11.8475   10.6766 -4.4 -11.7339 LAYER nechushtan
+QUAD ld_black 10.8144 -4.4338 -11.7856   10.8995 -4.4338 -11.8425   10.8661 -4.4 -11.9234   10.7525 -4.4 -11.8475 LAYER nechushtan
+QUAD ld_black 10.8995 -4.4338 -11.8425   11 -4.4338 -11.8625   11 -4.4 -11.95   10.8661 -4.4 -11.9234 LAYER nechushtan
+QUAD ld_black 11 -4.4338 -11.8625   11 -4.4675 -11.7313   11.0502 -4.4675 -11.7213   11.1005 -4.4338 -11.8425 LAYER nechushtan
+QUAD ld_black 11.1005 -4.4338 -11.8425   11.0502 -4.4675 -11.7213   11.0928 -4.4675 -11.6928   11.1856 -4.4338 -11.7856 LAYER nechushtan
+QUAD ld_black 11.1856 -4.4338 -11.7856   11.0928 -4.4675 -11.6928   11.1213 -4.4675 -11.6502   11.2425 -4.4338 -11.7005 LAYER nechushtan
+QUAD ld_black 11.2425 -4.4338 -11.7005   11.1213 -4.4675 -11.6502   11.1313 -4.4675 -11.6   11.2625 -4.4338 -11.6 LAYER nechushtan
+QUAD ld_black 11.2625 -4.4338 -11.6   11.1313 -4.4675 -11.6   11.1213 -4.4675 -11.5498   11.2425 -4.4338 -11.4995 LAYER nechushtan
+QUAD ld_black 11.2425 -4.4338 -11.4995   11.1213 -4.4675 -11.5498   11.0928 -4.4675 -11.5072   11.1856 -4.4338 -11.4144 LAYER nechushtan
+QUAD ld_black 11.1856 -4.4338 -11.4144   11.0928 -4.4675 -11.5072   11.0502 -4.4675 -11.4787   11.1005 -4.4338 -11.3575 LAYER nechushtan
+QUAD ld_black 11.1005 -4.4338 -11.3575   11.0502 -4.4675 -11.4787   11 -4.4675 -11.4688   11 -4.4338 -11.3375 LAYER nechushtan
+QUAD ld_black 11 -4.4338 -11.3375   11 -4.4675 -11.4688   10.9498 -4.4675 -11.4787   10.8995 -4.4338 -11.3575 LAYER nechushtan
+QUAD ld_black 10.8995 -4.4338 -11.3575   10.9498 -4.4675 -11.4787   10.9072 -4.4675 -11.5072   10.8144 -4.4338 -11.4144 LAYER nechushtan
+QUAD ld_black 10.8144 -4.4338 -11.4144   10.9072 -4.4675 -11.5072   10.8787 -4.4675 -11.5498   10.7575 -4.4338 -11.4995 LAYER nechushtan
+QUAD ld_black 10.7575 -4.4338 -11.4995   10.8787 -4.4675 -11.5498   10.8688 -4.4675 -11.6   10.7375 -4.4338 -11.6 LAYER nechushtan
+QUAD ld_black 10.7375 -4.4338 -11.6   10.8688 -4.4675 -11.6   10.8787 -4.4675 -11.6502   10.7575 -4.4338 -11.7005 LAYER nechushtan
+QUAD ld_black 10.7575 -4.4338 -11.7005   10.8787 -4.4675 -11.6502   10.9072 -4.4675 -11.6928   10.8144 -4.4338 -11.7856 LAYER nechushtan
+QUAD ld_black 10.8144 -4.4338 -11.7856   10.9072 -4.4675 -11.6928   10.9498 -4.4675 -11.7213   10.8995 -4.4338 -11.8425 LAYER nechushtan
+QUAD ld_black 10.8995 -4.4338 -11.8425   10.9498 -4.4675 -11.7213   11 -4.4675 -11.7313   11 -4.4338 -11.8625 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.0502 -4.4675 -11.7213   11 -4.4675 -11.7313 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.0928 -4.4675 -11.6928   11.0502 -4.4675 -11.7213 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.1213 -4.4675 -11.6502   11.0928 -4.4675 -11.6928 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.1313 -4.4675 -11.6   11.1213 -4.4675 -11.6502 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.1213 -4.4675 -11.5498   11.1313 -4.4675 -11.6 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.0928 -4.4675 -11.5072   11.1213 -4.4675 -11.5498 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11.0502 -4.4675 -11.4787   11.0928 -4.4675 -11.5072 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11 -4.4675 -11.4688   11.0502 -4.4675 -11.4787 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.9498 -4.4675 -11.4787   11 -4.4675 -11.4688 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.9072 -4.4675 -11.5072   10.9498 -4.4675 -11.4787 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.8787 -4.4675 -11.5498   10.9072 -4.4675 -11.5072 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.8688 -4.4675 -11.6   10.8787 -4.4675 -11.5498 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.8787 -4.4675 -11.6502   10.8688 -4.4675 -11.6 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.9072 -4.4675 -11.6928   10.8787 -4.4675 -11.6502 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   10.9498 -4.4675 -11.7213   10.9072 -4.4675 -11.6928 LAYER nechushtan
+TRI ld_black 11 -4.475 -11.6   11 -4.4675 -11.7313   10.9498 -4.4675 -11.7213 LAYER nechushtan
+QUAD ld_black 11.1531 -4.4 -11.9696   11 -4.4 -12   11 -4.4 -11.95   11.1339 -4.4 -11.9234 LAYER nechushtan
+QUAD ld_black 11.2828 -4.4 -11.8828   11.1531 -4.4 -11.9696   11.1339 -4.4 -11.9234   11.2475 -4.4 -11.8475 LAYER nechushtan
+QUAD ld_black 11.3696 -4.4 -11.7531   11.2828 -4.4 -11.8828   11.2475 -4.4 -11.8475   11.3234 -4.4 -11.7339 LAYER nechushtan
+QUAD ld_black 11.4 -4.4 -11.6   11.3696 -4.4 -11.7531   11.3234 -4.4 -11.7339   11.35 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black 11.3696 -4.4 -11.4469   11.4 -4.4 -11.6   11.35 -4.4 -11.6   11.3234 -4.4 -11.4661 LAYER nechushtan
+QUAD ld_black 11.2828 -4.4 -11.3172   11.3696 -4.4 -11.4469   11.3234 -4.4 -11.4661   11.2475 -4.4 -11.3525 LAYER nechushtan
+QUAD ld_black 11.1531 -4.4 -11.2304   11.2828 -4.4 -11.3172   11.2475 -4.4 -11.3525   11.1339 -4.4 -11.2766 LAYER nechushtan
+QUAD ld_black 11 -4.4 -11.2   11.1531 -4.4 -11.2304   11.1339 -4.4 -11.2766   11 -4.4 -11.25 LAYER nechushtan
+QUAD ld_black 10.8469 -4.4 -11.2304   11 -4.4 -11.2   11 -4.4 -11.25   10.8661 -4.4 -11.2766 LAYER nechushtan
+QUAD ld_black 10.7172 -4.4 -11.3172   10.8469 -4.4 -11.2304   10.8661 -4.4 -11.2766   10.7525 -4.4 -11.3525 LAYER nechushtan
+QUAD ld_black 10.6304 -4.4 -11.4469   10.7172 -4.4 -11.3172   10.7525 -4.4 -11.3525   10.6766 -4.4 -11.4661 LAYER nechushtan
+QUAD ld_black 10.6 -4.4 -11.6   10.6304 -4.4 -11.4469   10.6766 -4.4 -11.4661   10.65 -4.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.6304 -4.4 -11.7531   10.6 -4.4 -11.6   10.65 -4.4 -11.6   10.6766 -4.4 -11.7339 LAYER nechushtan
+QUAD ld_black 10.7172 -4.4 -11.8828   10.6304 -4.4 -11.7531   10.6766 -4.4 -11.7339   10.7525 -4.4 -11.8475 LAYER nechushtan
+QUAD ld_black 10.8469 -4.4 -11.9696   10.7172 -4.4 -11.8828   10.7525 -4.4 -11.8475   10.8661 -4.4 -11.9234 LAYER nechushtan
+QUAD ld_black 11 -4.4 -12   10.8469 -4.4 -11.9696   10.8661 -4.4 -11.9234   11 -4.4 -11.95 LAYER nechushtan
+TRI ld_black 10.6304 -4.4 -11.4469   10.6 -4.4 -11.6   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 10.7172 -4.4 -11.3172   10.6304 -4.4 -11.4469   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 10.8469 -4.4 -11.2304   10.7172 -4.4 -11.3172   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11 -4.4 -11.2   10.8469 -4.4 -11.2304   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11.1531 -4.4 -11.2304   11 -4.4 -11.2   11.4 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11.2828 -4.4 -11.3172   11.1531 -4.4 -11.2304   11.4 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11.3696 -4.4 -11.4469   11.2828 -4.4 -11.3172   11.4 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11.4 -4.4 -11.6   11.3696 -4.4 -11.4469   11.4 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4.4 -11.2   10.6 -4.4 -12   10.6 -4 -12   10.6 -4 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4.4 -11.2   10.6 -4 -11.2   11.4 -4 -11.2   11.4 -4.4 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -12 -11.2   10.6 -12 -12   10.6 -11.6 -12   10.6 -11.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -12 -11.2   10.6 -11.6 -11.2   11.4 -11.6 -11.2   11.4 -12 -11.2 LAYER nechushtan
+TRI ld_black 6.85 -4.4 -11.75   6.6 -4.4 -11.75   6.619 -4.4 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 -4.4 -11.75   6.619 -4.4 -11.8457   6.6732 -4.4 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 -4.4 -11.75   6.6732 -4.4 -11.9268   6.7543 -4.4 -11.981 LAYER nechushtan
+TRI ld_black 6.85 -4.4 -11.75   6.7543 -4.4 -11.981   6.85 -4.4 -12 LAYER nechushtan
+QUAD ld_black 6.6 -4 -11.75   6.619 -4 -11.8457   6.619 -4.4 -11.8457   6.6 -4.4 -11.75 LAYER nechushtan
+QUAD ld_black 6.619 -4 -11.8457   6.6732 -4 -11.9268   6.6732 -4.4 -11.9268   6.619 -4.4 -11.8457 LAYER nechushtan
+QUAD ld_black 6.6732 -4 -11.9268   6.7543 -4 -11.981   6.7543 -4.4 -11.981   6.6732 -4.4 -11.9268 LAYER nechushtan
+QUAD ld_black 6.7543 -4 -11.981   6.85 -4 -12   6.85 -4.4 -12   6.7543 -4.4 -11.981 LAYER nechushtan
+TRI ld_black 6.85 -11.6 -11.75   6.619 -11.6 -11.8457   6.6 -11.6 -11.75 LAYER nechushtan
+TRI ld_black 6.85 -11.6 -11.75   6.6732 -11.6 -11.9268   6.619 -11.6 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 -11.6 -11.75   6.7543 -11.6 -11.981   6.6732 -11.6 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 -11.6 -11.75   6.85 -11.6 -12   6.7543 -11.6 -11.981 LAYER nechushtan
+QUAD ld_black 6.6 -12 -11.75   6.6 -11.6 -11.75   6.619 -11.6 -11.8457   6.619 -12 -11.8457 LAYER nechushtan
+QUAD ld_black 6.619 -12 -11.8457   6.619 -11.6 -11.8457   6.6732 -11.6 -11.9268   6.6732 -12 -11.9268 LAYER nechushtan
+QUAD ld_black 6.6732 -12 -11.9268   6.6732 -11.6 -11.9268   6.7543 -11.6 -11.981   6.7543 -12 -11.981 LAYER nechushtan
+QUAD ld_black 6.7543 -12 -11.981   6.7543 -11.6 -11.981   6.85 -11.6 -12   6.85 -12 -12 LAYER nechushtan
+QUAD ld_black 10.6 -12 -12   6.85 -12 -12   6.85 -11.6 -12   10.6 -11.6 -12 LAYER nechushtan
+QUAD ld_black 10.6 -4.4 -12   6.85 -4.4 -12   6.85 -4 -12   10.6 -4 -12 LAYER nechushtan
+QUAD ld_black 6.6 -12 0   6.6 -4 0   6.6 -4.4 -0.35   6.6 -11.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 -4 -11.75   6.6 -4.4 -11.75   6.6 -4.4 -0.35   6.6 -4 0 LAYER nechushtan
+QUAD ld_black 6.6 -12 -11.75   6.6 -12 0   6.6 -11.6 -0.35   6.6 -11.6 -11.75 LAYER nechushtan
+QUAD ld_black 7.1 -4.4 -0.35   7.1 -4.4 -0.7   7.1 -11.6 -0.7   7.1 -11.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 -11.6 -0.35   6.6 -4.4 -0.35   7.1 -4.4 -0.35   7.1 -11.6 -0.35 LAYER nechushtan
+QUAD ld_black 7.1 -4.4 -0.7   11 -4.4 -8.25   11 -11.6 -8.25   7.1 -11.6 -0.7 LAYER nechushtan
+TRI ld_black 11 -4.4 -8.25   11 -4.4 -10.8   11 -4.8 -10.8 LAYER nechushtan
+TRI ld_black 11 -4.4 -8.25   11 -4.8 -10.8   11 -5.4 -10.8 LAYER nechushtan
+TRI ld_black 11 -4.4 -8.25   11 -5.4 -10.8   11 -6.6 -10.8 LAYER nechushtan
+TRI ld_black 11 -4.4 -8.25   11 -6.6 -10.8   11 -7.4 -10.8 LAYER nechushtan
+QUAD ld_black 11 -4.4 -8.25   11 -7.4 -10.8   11 -8.6 -10.8   11 -11.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -8.6 -10.8   11 -9.4 -10.8   11 -11.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -9.4 -10.8   11 -10.6 -10.8   11 -11.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -10.6 -10.8   11 -11.2 -10.8   11 -11.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -11.2 -10.8   11 -11.6 -10.8   11 -11.6 -8.25 LAYER nechushtan
+TRI ld_black 10.2 -4.4 -10.8   6.85 -4.4 -11.75   10.2 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 10.2 -4.4 -11.2   10.6 -4.4 -12   10.6 -4.4 -11.2 LAYER nechushtan
+TRI ld_black 11 -4.4 -10.8   11 -4.4 -8.25   10.2 -4.4 -10.8 LAYER nechushtan
+TRI ld_black 10.2 -11.6 -11.2   6.85 -11.6 -11.75   10.2 -11.6 -10.8 LAYER nechushtan
+TRI ld_black 10.2 -11.6 -11.2   10.6 -11.6 -11.2   10.6 -11.6 -12 LAYER nechushtan
+TRI ld_black 10.2 -11.6 -10.8   11 -11.6 -8.25   11 -11.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.2 -4.4 -11.2   6.85 -4.4 -11.75   6.85 -4.4 -12   10.6 -4.4 -12 LAYER nechushtan
+QUAD ld_black 11 -4.4 -8.25   7.1 -4.4 -0.7   6.85 -4.4 -11.75   10.2 -4.4 -10.8 LAYER nechushtan
+QUAD ld_black 7.1 -4.4 -0.35   6.6 -4.4 -0.35   6.6 -4.4 -0.7   7.1 -4.4 -0.7 LAYER nechushtan
+QUAD ld_black 6.6 -4.4 -0.7   6.6 -4.4 -11.75   6.85 -4.4 -11.75   7.1 -4.4 -0.7 LAYER nechushtan
+QUAD ld_black 10.2 -11.6 -11.2   10.6 -11.6 -12   6.85 -11.6 -12   6.85 -11.6 -11.75 LAYER nechushtan
+QUAD ld_black 11 -11.6 -8.25   10.2 -11.6 -10.8   6.85 -11.6 -11.75   7.1 -11.6 -0.7 LAYER nechushtan
+QUAD ld_black 7.1 -11.6 -0.35   7.1 -11.6 -0.7   6.6 -11.6 -0.7   6.6 -11.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 -11.6 -0.7   7.1 -11.6 -0.7   6.85 -11.6 -11.75   6.6 -11.6 -11.75 LAYER nechushtan
+QUAD ld_black 11.4 4 -8.2   7.1 4 0   7.1 -4 0   11.4 -4 -8.2 LAYER nechushtan
+QUAD ld_black 11.4 4 -11.2   11.4 4 -8.2   11.4 -4 -8.2   11.4 -4 -11.2 LAYER nechushtan
+QUAD ld_black 6.6 4 0   6.6 -4 0   7.1 -4 0   7.1 4 0 LAYER nechushtan
+QUAD ld_black 6.6 4 0   7.1 4 0   6.85 4 -11.75   6.6 4 -11.75 LAYER nechushtan
+QUAD ld_black 10.6 4 -11.2   6.85 4 -11.75   7.1 4 0   11.4 4 -8.2 LAYER nechushtan
+QUAD ld_black 10.6 4 -11.2   10.6 4 -12   6.85 4 -12   6.85 4 -11.75 LAYER nechushtan
+TRI ld_black 11.4 4 -8.2   11.4 4 -11.2   10.6 4 -11.2 LAYER nechushtan
+TRI ld_black 6.85 4 -11.75   6.619 4 -11.8457   6.6 4 -11.75 LAYER nechushtan
+TRI ld_black 6.85 4 -11.75   6.6732 4 -11.9268   6.619 4 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 4 -11.75   6.7543 4 -11.981   6.6732 4 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 4 -11.75   6.85 4 -12   6.7543 4 -11.981 LAYER nechushtan
+QUAD ld_black 10.6 -2.6 -11.6   11 -2.6 -11.6   11 -2.6 -10.8   10.6 -2.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -2.6 -11.6   10.6 -3.2 -11.6   11 -3.2 -11.6   11 -2.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 -2.6 -11.6   11 -3.2 -11.6   11 -3.2 -10.8   11 -2.6 -10.8 LAYER nechushtan
+TRI ld_black 10.6 -3.2 -11.2   11 -3.2 -11.6   10.6 -3.2 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -3.2 -10.8   11 -3.2 -10.8   11 -3.2 -11.6   10.6 -3.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -3.6 -11.6   10.6 -3.6 -11.2   10.6 -3.2 -11.2   10.6 -3.2 -11.6 LAYER nechushtan
+TRI ld_black 10.6 -3.6 -11.2   10.2 -3.6 -11.2   10.6 -3.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.2 -3.6 -10.8   10.6 -3.2 -10.8   10.6 -3.2 -11.2   10.2 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -3.2 -10.8   10.2 -3.6 -10.8   11 -3.6 -10.8   11 -3.2 -10.8 LAYER nechushtan
+QUAD ld_black 11 -1.4 -11.6   11 -0.6 -11.6   10.6 -0.6 -11.6   10.6 -1.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -0.6 -11.6   11 -0.6 -10.8   10.6 -0.6 -10.8   10.6 -0.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 -1.4 -11.6   10.6 -1.4 -10.8   11 -1.4 -10.8   11 -1.4 -11.6 LAYER nechushtan
+QUAD ld_black 11 -1.4 -11.6   11 -1.4 -10.8   11 -0.6 -10.8   11 -0.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 0.6 -11.6   11 1.4 -11.6   10.6 1.4 -11.6   10.6 0.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 1.4 -11.6   11 1.4 -10.8   10.6 1.4 -10.8   10.6 1.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 0.6 -11.6   10.6 0.6 -10.8   11 0.6 -10.8   11 0.6 -11.6 LAYER nechushtan
+QUAD ld_black 11 0.6 -11.6   11 0.6 -10.8   11 1.4 -10.8   11 1.4 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 2.6 -11.6   10.6 2.6 -10.8   11 2.6 -10.8   11 2.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6 2.6 -11.6   11 2.6 -11.6   11 3.2 -11.6   10.6 3.2 -11.6 LAYER nechushtan
+QUAD ld_black 11 2.6 -11.6   11 2.6 -10.8   11 3.2 -10.8   11 3.2 -11.6 LAYER nechushtan
+TRI ld_black 10.6 3.2 -11.6   11 3.2 -11.6   10.6 3.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 3.2 -11.2   11 3.2 -11.6   11 3.2 -10.8   10.6 3.2 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 3.6 -11.6   10.6 3.2 -11.6   10.6 3.2 -11.2   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 10.6 3.6 -11.2   10.6 3.2 -11.2   10.2 3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 3.2 -10.8   10.2 3.6 -10.8   10.2 3.6 -11.2   10.6 3.2 -11.2 LAYER nechushtan
+QUAD ld_black 11 3.2 -10.8   11 3.6 -10.8   10.2 3.6 -10.8   10.6 3.2 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -2.2 -11.2   10.6 -2.2 -11.6   10.6 -2.6 -11.6   10.6 -2.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -1.4 -10.8   10.6 -1.4 -11.6   10.6 -1.8 -11.6   10.6 -1.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -0.2 -11.2   10.6 -0.2 -11.6   10.6 -0.6 -11.6   10.6 -0.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 2.6 -10.8   10.6 2.6 -11.6   10.6 2.2 -11.6   10.6 2.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 1.8 -11.2   10.6 1.8 -11.6   10.6 1.4 -11.6   10.6 1.4 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 0.6 -10.8   10.6 0.6 -11.6   10.6 0.2 -11.6   10.6 0.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -1.4 -10.8   10.6 -1.8 -11.2   10.6 -2.2 -11.2   10.6 -2.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 0.6 -10.8   10.6 0.2 -11.2   10.6 -0.2 -11.2   10.6 -0.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 2.6 -10.8   10.6 2.2 -11.2   10.6 1.8 -11.2   10.6 1.4 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 -1.4 -10.8   10.6 -2.6 -10.8   11 -2.6 -10.8   11 -1.4 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 0.6 -10.8   10.6 -0.6 -10.8   11 -0.6 -10.8   11 0.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.6 2.6 -10.8   10.6 1.4 -10.8   11 1.4 -10.8   11 2.6 -10.8 LAYER nechushtan
+QUAD ld_black 11.4 -0.2 -11.6   11.4 -0.2 -11.2   11.4 -1.8 -11.2   11.4 -1.8 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 1.8 -11.6   11.4 1.8 -11.2   11.4 0.2 -11.2   11.4 0.2 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 -2.2 -11.6   11.4 -2.2 -11.2   11.4 -3.6 -11.2   11.4 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.4 2.2 -11.6   11.4 3.6 -11.6   11.4 3.6 -11.2   11.4 2.2 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -1.8 -11.2   11.4 -2.2 -11.2   10.6 -2.2 -11.2   10.6 -1.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -2.2 -11.2   11.4 -2.2 -11.6   10.6 -2.2 -11.6   10.6 -2.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -1.8 -11.2   10.6 -1.8 -11.6   11.4 -1.8 -11.6   11.4 -1.8 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 0.2 -11.2   11.4 -0.2 -11.2   10.6 -0.2 -11.2   10.6 0.2 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 -0.2 -11.2   11.4 -0.2 -11.6   10.6 -0.2 -11.6   10.6 -0.2 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 0.2 -11.2   10.6 0.2 -11.6   11.4 0.2 -11.6   11.4 0.2 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 2.2 -11.2   11.4 1.8 -11.2   10.6 1.8 -11.2   10.6 2.2 -11.2 LAYER nechushtan
+QUAD ld_black 11.4 1.8 -11.2   11.4 1.8 -11.6   10.6 1.8 -11.6   10.6 1.8 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 2.2 -11.2   10.6 2.2 -11.6   11.4 2.2 -11.6   11.4 2.2 -11.2 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   10.6304 -2.2 -11.7531   10.6 -2.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   10.7172 -2.2 -11.8828   10.6304 -2.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   10.8469 -2.2 -11.9696   10.7172 -2.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   11 -2.2 -12   10.8469 -2.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   11.1531 -2.2 -11.9696   11 -2.2 -12 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   11.2828 -2.2 -11.8828   11.1531 -2.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   11.3696 -2.2 -11.7531   11.2828 -2.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -2.2 -11.6   11.4 -2.2 -11.6   11.3696 -2.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 -3.6 -11.7531   10.6 -3.6 -11.6   10.6 -2.2 -11.6   10.6304 -2.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 -3.6 -11.8828   10.6304 -3.6 -11.7531   10.6304 -2.2 -11.7531   10.7172 -2.2 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 -3.6 -11.9696   10.7172 -3.6 -11.8828   10.7172 -2.2 -11.8828   10.8469 -2.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11 -3.6 -12   10.8469 -3.6 -11.9696   10.8469 -2.2 -11.9696   11 -2.2 -12 LAYER nechushtan
+QUAD ld_black 11.1531 -3.6 -11.9696   11 -3.6 -12   11 -2.2 -12   11.1531 -2.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 -3.6 -11.8828   11.1531 -3.6 -11.9696   11.1531 -2.2 -11.9696   11.2828 -2.2 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 -3.6 -11.7531   11.2828 -3.6 -11.8828   11.2828 -2.2 -11.8828   11.3696 -2.2 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 -3.6 -11.6   11.3696 -3.6 -11.7531   11.3696 -2.2 -11.7531   11.4 -2.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   10.6304 -0.2 -11.7531   10.6 -0.2 -11.6 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   10.7172 -0.2 -11.8828   10.6304 -0.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   10.8469 -0.2 -11.9696   10.7172 -0.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   11 -0.2 -12   10.8469 -0.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   11.1531 -0.2 -11.9696   11 -0.2 -12 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   11.2828 -0.2 -11.8828   11.1531 -0.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   11.3696 -0.2 -11.7531   11.2828 -0.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 -0.2 -11.6   11.4 -0.2 -11.6   11.3696 -0.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 -1.8 -11.7531   10.6 -1.8 -11.6   10.6 -0.2 -11.6   10.6304 -0.2 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 -1.8 -11.8828   10.6304 -1.8 -11.7531   10.6304 -0.2 -11.7531   10.7172 -0.2 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 -1.8 -11.9696   10.7172 -1.8 -11.8828   10.7172 -0.2 -11.8828   10.8469 -0.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11 -1.8 -12   10.8469 -1.8 -11.9696   10.8469 -0.2 -11.9696   11 -0.2 -12 LAYER nechushtan
+QUAD ld_black 11.1531 -1.8 -11.9696   11 -1.8 -12   11 -0.2 -12   11.1531 -0.2 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 -1.8 -11.8828   11.1531 -1.8 -11.9696   11.1531 -0.2 -11.9696   11.2828 -0.2 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 -1.8 -11.7531   11.2828 -1.8 -11.8828   11.2828 -0.2 -11.8828   11.3696 -0.2 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 -1.8 -11.6   11.3696 -1.8 -11.7531   11.3696 -0.2 -11.7531   11.4 -0.2 -11.6 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   10.6304 1.8 -11.7531   10.6 1.8 -11.6 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   10.7172 1.8 -11.8828   10.6304 1.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   10.8469 1.8 -11.9696   10.7172 1.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   11 1.8 -12   10.8469 1.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   11.1531 1.8 -11.9696   11 1.8 -12 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   11.2828 1.8 -11.8828   11.1531 1.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   11.3696 1.8 -11.7531   11.2828 1.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 1.8 -11.6   11.4 1.8 -11.6   11.3696 1.8 -11.7531 LAYER nechushtan
+QUAD ld_black 10.6304 0.2 -11.7531   10.6 0.2 -11.6   10.6 1.8 -11.6   10.6304 1.8 -11.7531 LAYER nechushtan
+QUAD ld_black 10.7172 0.2 -11.8828   10.6304 0.2 -11.7531   10.6304 1.8 -11.7531   10.7172 1.8 -11.8828 LAYER nechushtan
+QUAD ld_black 10.8469 0.2 -11.9696   10.7172 0.2 -11.8828   10.7172 1.8 -11.8828   10.8469 1.8 -11.9696 LAYER nechushtan
+QUAD ld_black 11 0.2 -12   10.8469 0.2 -11.9696   10.8469 1.8 -11.9696   11 1.8 -12 LAYER nechushtan
+QUAD ld_black 11.1531 0.2 -11.9696   11 0.2 -12   11 1.8 -12   11.1531 1.8 -11.9696 LAYER nechushtan
+QUAD ld_black 11.2828 0.2 -11.8828   11.1531 0.2 -11.9696   11.1531 1.8 -11.9696   11.2828 1.8 -11.8828 LAYER nechushtan
+QUAD ld_black 11.3696 0.2 -11.7531   11.2828 0.2 -11.8828   11.2828 1.8 -11.8828   11.3696 1.8 -11.7531 LAYER nechushtan
+QUAD ld_black 11.4 0.2 -11.6   11.3696 0.2 -11.7531   11.3696 1.8 -11.7531   11.4 1.8 -11.6 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   10.6 2.2 -11.6   10.6304 2.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   10.6304 2.2 -11.7531   10.7172 2.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   10.7172 2.2 -11.8828   10.8469 2.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   10.8469 2.2 -11.9696   11 2.2 -12 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   11 2.2 -12   11.1531 2.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   11.1531 2.2 -11.9696   11.2828 2.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   11.2828 2.2 -11.8828   11.3696 2.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 2.2 -11.6   11.3696 2.2 -11.7531   11.4 2.2 -11.6 LAYER nechushtan
+QUAD ld_black 10.6304 3.6 -11.7531   10.6304 2.2 -11.7531   10.6 2.2 -11.6   10.6 3.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.7172 3.6 -11.8828   10.7172 2.2 -11.8828   10.6304 2.2 -11.7531   10.6304 3.6 -11.7531 LAYER nechushtan
+QUAD ld_black 10.8469 3.6 -11.9696   10.8469 2.2 -11.9696   10.7172 2.2 -11.8828   10.7172 3.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11 3.6 -12   11 2.2 -12   10.8469 2.2 -11.9696   10.8469 3.6 -11.9696 LAYER nechushtan
+QUAD ld_black 11.1531 3.6 -11.9696   11.1531 2.2 -11.9696   11 2.2 -12   11 3.6 -12 LAYER nechushtan
+QUAD ld_black 11.2828 3.6 -11.8828   11.2828 2.2 -11.8828   11.1531 2.2 -11.9696   11.1531 3.6 -11.9696 LAYER nechushtan
+QUAD ld_black 11.3696 3.6 -11.7531   11.3696 2.2 -11.7531   11.2828 2.2 -11.8828   11.2828 3.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11.4 3.6 -11.6   11.4 2.2 -11.6   11.3696 2.2 -11.7531   11.3696 3.6 -11.7531 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   10.6 -1.8 -11.6   10.6304 -1.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   10.6304 -1.8 -11.7531   10.7172 -1.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   10.7172 -1.8 -11.8828   10.8469 -1.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   10.8469 -1.8 -11.9696   11 -1.8 -12 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   11 -1.8 -12   11.1531 -1.8 -11.9696 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   11.1531 -1.8 -11.9696   11.2828 -1.8 -11.8828 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   11.2828 -1.8 -11.8828   11.3696 -1.8 -11.7531 LAYER nechushtan
+TRI ld_black 11 -1.8 -11.6   11.3696 -1.8 -11.7531   11.4 -1.8 -11.6 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   10.6 0.2 -11.6   10.6304 0.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   10.6304 0.2 -11.7531   10.7172 0.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   10.7172 0.2 -11.8828   10.8469 0.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   10.8469 0.2 -11.9696   11 0.2 -12 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   11 0.2 -12   11.1531 0.2 -11.9696 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   11.1531 0.2 -11.9696   11.2828 0.2 -11.8828 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   11.2828 0.2 -11.8828   11.3696 0.2 -11.7531 LAYER nechushtan
+TRI ld_black 11 0.2 -11.6   11.3696 0.2 -11.7531   11.4 0.2 -11.6 LAYER nechushtan
+QUAD ld_black 11 -3.5663 -11.8625   11 -3.6 -11.95   11.1339 -3.6 -11.9234   11.1005 -3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 11.1005 -3.5663 -11.8425   11.1339 -3.6 -11.9234   11.2475 -3.6 -11.8475   11.1856 -3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 11.1856 -3.5663 -11.7856   11.2475 -3.6 -11.8475   11.3234 -3.6 -11.7339   11.2425 -3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 11.2425 -3.5663 -11.7005   11.3234 -3.6 -11.7339   11.35 -3.6 -11.6   11.2625 -3.5663 -11.6 LAYER nechushtan
+QUAD ld_black 11.2625 -3.5663 -11.6   11.35 -3.6 -11.6   11.3234 -3.6 -11.4661   11.2425 -3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 11.2425 -3.5663 -11.4995   11.3234 -3.6 -11.4661   11.2475 -3.6 -11.3525   11.1856 -3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 11.1856 -3.5663 -11.4144   11.2475 -3.6 -11.3525   11.1339 -3.6 -11.2766   11.1005 -3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 11.1005 -3.5663 -11.3575   11.1339 -3.6 -11.2766   11 -3.6 -11.25   11 -3.5663 -11.3375 LAYER nechushtan
+QUAD ld_black 11 -3.5663 -11.3375   11 -3.6 -11.25   10.8661 -3.6 -11.2766   10.8995 -3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 10.8995 -3.5663 -11.3575   10.8661 -3.6 -11.2766   10.7525 -3.6 -11.3525   10.8144 -3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 10.8144 -3.5663 -11.4144   10.7525 -3.6 -11.3525   10.6766 -3.6 -11.4661   10.7575 -3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 10.7575 -3.5663 -11.4995   10.6766 -3.6 -11.4661   10.65 -3.6 -11.6   10.7375 -3.5663 -11.6 LAYER nechushtan
+QUAD ld_black 10.7375 -3.5663 -11.6   10.65 -3.6 -11.6   10.6766 -3.6 -11.7339   10.7575 -3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 10.7575 -3.5663 -11.7005   10.6766 -3.6 -11.7339   10.7525 -3.6 -11.8475   10.8144 -3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 10.8144 -3.5663 -11.7856   10.7525 -3.6 -11.8475   10.8661 -3.6 -11.9234   10.8995 -3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 10.8995 -3.5663 -11.8425   10.8661 -3.6 -11.9234   11 -3.6 -11.95   11 -3.5663 -11.8625 LAYER nechushtan
+QUAD ld_black 11 -3.5663 -11.8625   11.1005 -3.5663 -11.8425   11.0502 -3.5325 -11.7213   11 -3.5325 -11.7313 LAYER nechushtan
+QUAD ld_black 11.1005 -3.5663 -11.8425   11.1856 -3.5663 -11.7856   11.0928 -3.5325 -11.6928   11.0502 -3.5325 -11.7213 LAYER nechushtan
+QUAD ld_black 11.1856 -3.5663 -11.7856   11.2425 -3.5663 -11.7005   11.1213 -3.5325 -11.6502   11.0928 -3.5325 -11.6928 LAYER nechushtan
+QUAD ld_black 11.2425 -3.5663 -11.7005   11.2625 -3.5663 -11.6   11.1313 -3.5325 -11.6   11.1213 -3.5325 -11.6502 LAYER nechushtan
+QUAD ld_black 11.2625 -3.5663 -11.6   11.2425 -3.5663 -11.4995   11.1213 -3.5325 -11.5498   11.1313 -3.5325 -11.6 LAYER nechushtan
+QUAD ld_black 11.2425 -3.5663 -11.4995   11.1856 -3.5663 -11.4144   11.0928 -3.5325 -11.5072   11.1213 -3.5325 -11.5498 LAYER nechushtan
+QUAD ld_black 11.1856 -3.5663 -11.4144   11.1005 -3.5663 -11.3575   11.0502 -3.5325 -11.4787   11.0928 -3.5325 -11.5072 LAYER nechushtan
+QUAD ld_black 11.1005 -3.5663 -11.3575   11 -3.5663 -11.3375   11 -3.5325 -11.4688   11.0502 -3.5325 -11.4787 LAYER nechushtan
+QUAD ld_black 11 -3.5663 -11.3375   10.8995 -3.5663 -11.3575   10.9498 -3.5325 -11.4787   11 -3.5325 -11.4688 LAYER nechushtan
+QUAD ld_black 10.8995 -3.5663 -11.3575   10.8144 -3.5663 -11.4144   10.9072 -3.5325 -11.5072   10.9498 -3.5325 -11.4787 LAYER nechushtan
+QUAD ld_black 10.8144 -3.5663 -11.4144   10.7575 -3.5663 -11.4995   10.8787 -3.5325 -11.5498   10.9072 -3.5325 -11.5072 LAYER nechushtan
+QUAD ld_black 10.7575 -3.5663 -11.4995   10.7375 -3.5663 -11.6   10.8688 -3.5325 -11.6   10.8787 -3.5325 -11.5498 LAYER nechushtan
+QUAD ld_black 10.7375 -3.5663 -11.6   10.7575 -3.5663 -11.7005   10.8787 -3.5325 -11.6502   10.8688 -3.5325 -11.6 LAYER nechushtan
+QUAD ld_black 10.7575 -3.5663 -11.7005   10.8144 -3.5663 -11.7856   10.9072 -3.5325 -11.6928   10.8787 -3.5325 -11.6502 LAYER nechushtan
+QUAD ld_black 10.8144 -3.5663 -11.7856   10.8995 -3.5663 -11.8425   10.9498 -3.5325 -11.7213   10.9072 -3.5325 -11.6928 LAYER nechushtan
+QUAD ld_black 10.8995 -3.5663 -11.8425   11 -3.5663 -11.8625   11 -3.5325 -11.7313   10.9498 -3.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11 -3.5325 -11.7313   11.0502 -3.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.0502 -3.5325 -11.7213   11.0928 -3.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.0928 -3.5325 -11.6928   11.1213 -3.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.1213 -3.5325 -11.6502   11.1313 -3.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.1313 -3.5325 -11.6   11.1213 -3.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.1213 -3.5325 -11.5498   11.0928 -3.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.0928 -3.5325 -11.5072   11.0502 -3.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11.0502 -3.5325 -11.4787   11 -3.5325 -11.4688 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   11 -3.5325 -11.4688   10.9498 -3.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.9498 -3.5325 -11.4787   10.9072 -3.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.9072 -3.5325 -11.5072   10.8787 -3.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.8787 -3.5325 -11.5498   10.8688 -3.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.8688 -3.5325 -11.6   10.8787 -3.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.8787 -3.5325 -11.6502   10.9072 -3.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.9072 -3.5325 -11.6928   10.9498 -3.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 -3.525 -11.6   10.9498 -3.5325 -11.7213   11 -3.5325 -11.7313 LAYER nechushtan
+QUAD ld_black 11.1531 -3.6 -11.9696   11.1339 -3.6 -11.9234   11 -3.6 -11.95   11 -3.6 -12 LAYER nechushtan
+QUAD ld_black 11.2828 -3.6 -11.8828   11.2475 -3.6 -11.8475   11.1339 -3.6 -11.9234   11.1531 -3.6 -11.9696 LAYER nechushtan
+QUAD ld_black 11.3696 -3.6 -11.7531   11.3234 -3.6 -11.7339   11.2475 -3.6 -11.8475   11.2828 -3.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11.4 -3.6 -11.6   11.35 -3.6 -11.6   11.3234 -3.6 -11.7339   11.3696 -3.6 -11.7531 LAYER nechushtan
+QUAD ld_black 11.3696 -3.6 -11.4469   11.3234 -3.6 -11.4661   11.35 -3.6 -11.6   11.4 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.2828 -3.6 -11.3172   11.2475 -3.6 -11.3525   11.3234 -3.6 -11.4661   11.3696 -3.6 -11.4469 LAYER nechushtan
+QUAD ld_black 11.1531 -3.6 -11.2304   11.1339 -3.6 -11.2766   11.2475 -3.6 -11.3525   11.2828 -3.6 -11.3172 LAYER nechushtan
+QUAD ld_black 11 -3.6 -11.2   11 -3.6 -11.25   11.1339 -3.6 -11.2766   11.1531 -3.6 -11.2304 LAYER nechushtan
+QUAD ld_black 10.8469 -3.6 -11.2304   10.8661 -3.6 -11.2766   11 -3.6 -11.25   11 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.7172 -3.6 -11.3172   10.7525 -3.6 -11.3525   10.8661 -3.6 -11.2766   10.8469 -3.6 -11.2304 LAYER nechushtan
+QUAD ld_black 10.6304 -3.6 -11.4469   10.6766 -3.6 -11.4661   10.7525 -3.6 -11.3525   10.7172 -3.6 -11.3172 LAYER nechushtan
+QUAD ld_black 10.6 -3.6 -11.6   10.65 -3.6 -11.6   10.6766 -3.6 -11.4661   10.6304 -3.6 -11.4469 LAYER nechushtan
+QUAD ld_black 10.6304 -3.6 -11.7531   10.6766 -3.6 -11.7339   10.65 -3.6 -11.6   10.6 -3.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.7172 -3.6 -11.8828   10.7525 -3.6 -11.8475   10.6766 -3.6 -11.7339   10.6304 -3.6 -11.7531 LAYER nechushtan
+QUAD ld_black 10.8469 -3.6 -11.9696   10.8661 -3.6 -11.9234   10.7525 -3.6 -11.8475   10.7172 -3.6 -11.8828 LAYER nechushtan
+QUAD ld_black 11 -3.6 -12   11 -3.6 -11.95   10.8661 -3.6 -11.9234   10.8469 -3.6 -11.9696 LAYER nechushtan
+TRI ld_black 10.6304 -3.6 -11.4469   10.6 -3.6 -11.2   10.6 -3.6 -11.6 LAYER nechushtan
+TRI ld_black 10.7172 -3.6 -11.3172   10.6 -3.6 -11.2   10.6304 -3.6 -11.4469 LAYER nechushtan
+TRI ld_black 10.8469 -3.6 -11.2304   10.6 -3.6 -11.2   10.7172 -3.6 -11.3172 LAYER nechushtan
+TRI ld_black 11 -3.6 -11.2   10.6 -3.6 -11.2   10.8469 -3.6 -11.2304 LAYER nechushtan
+TRI ld_black 11.1531 -3.6 -11.2304   11.4 -3.6 -11.2   11 -3.6 -11.2 LAYER nechushtan
+TRI ld_black 11.2828 -3.6 -11.3172   11.4 -3.6 -11.2   11.1531 -3.6 -11.2304 LAYER nechushtan
+TRI ld_black 11.3696 -3.6 -11.4469   11.4 -3.6 -11.2   11.2828 -3.6 -11.3172 LAYER nechushtan
+TRI ld_black 11.4 -3.6 -11.6   11.4 -3.6 -11.2   11.3696 -3.6 -11.4469 LAYER nechushtan
+QUAD ld_black 11 3.5663 -11.8625   11.1005 3.5663 -11.8425   11.1339 3.6 -11.9234   11 3.6 -11.95 LAYER nechushtan
+QUAD ld_black 11.1005 3.5663 -11.8425   11.1856 3.5663 -11.7856   11.2475 3.6 -11.8475   11.1339 3.6 -11.9234 LAYER nechushtan
+QUAD ld_black 11.1856 3.5663 -11.7856   11.2425 3.5663 -11.7005   11.3234 3.6 -11.7339   11.2475 3.6 -11.8475 LAYER nechushtan
+QUAD ld_black 11.2425 3.5663 -11.7005   11.2625 3.5663 -11.6   11.35 3.6 -11.6   11.3234 3.6 -11.7339 LAYER nechushtan
+QUAD ld_black 11.2625 3.5663 -11.6   11.2425 3.5663 -11.4995   11.3234 3.6 -11.4661   11.35 3.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.2425 3.5663 -11.4995   11.1856 3.5663 -11.4144   11.2475 3.6 -11.3525   11.3234 3.6 -11.4661 LAYER nechushtan
+QUAD ld_black 11.1856 3.5663 -11.4144   11.1005 3.5663 -11.3575   11.1339 3.6 -11.2766   11.2475 3.6 -11.3525 LAYER nechushtan
+QUAD ld_black 11.1005 3.5663 -11.3575   11 3.5663 -11.3375   11 3.6 -11.25   11.1339 3.6 -11.2766 LAYER nechushtan
+QUAD ld_black 11 3.5663 -11.3375   10.8995 3.5663 -11.3575   10.8661 3.6 -11.2766   11 3.6 -11.25 LAYER nechushtan
+QUAD ld_black 10.8995 3.5663 -11.3575   10.8144 3.5663 -11.4144   10.7525 3.6 -11.3525   10.8661 3.6 -11.2766 LAYER nechushtan
+QUAD ld_black 10.8144 3.5663 -11.4144   10.7575 3.5663 -11.4995   10.6766 3.6 -11.4661   10.7525 3.6 -11.3525 LAYER nechushtan
+QUAD ld_black 10.7575 3.5663 -11.4995   10.7375 3.5663 -11.6   10.65 3.6 -11.6   10.6766 3.6 -11.4661 LAYER nechushtan
+QUAD ld_black 10.7375 3.5663 -11.6   10.7575 3.5663 -11.7005   10.6766 3.6 -11.7339   10.65 3.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.7575 3.5663 -11.7005   10.8144 3.5663 -11.7856   10.7525 3.6 -11.8475   10.6766 3.6 -11.7339 LAYER nechushtan
+QUAD ld_black 10.8144 3.5663 -11.7856   10.8995 3.5663 -11.8425   10.8661 3.6 -11.9234   10.7525 3.6 -11.8475 LAYER nechushtan
+QUAD ld_black 10.8995 3.5663 -11.8425   11 3.5663 -11.8625   11 3.6 -11.95   10.8661 3.6 -11.9234 LAYER nechushtan
+QUAD ld_black 11 3.5663 -11.8625   11 3.5325 -11.7313   11.0502 3.5325 -11.7213   11.1005 3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 11.1005 3.5663 -11.8425   11.0502 3.5325 -11.7213   11.0928 3.5325 -11.6928   11.1856 3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 11.1856 3.5663 -11.7856   11.0928 3.5325 -11.6928   11.1213 3.5325 -11.6502   11.2425 3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 11.2425 3.5663 -11.7005   11.1213 3.5325 -11.6502   11.1313 3.5325 -11.6   11.2625 3.5663 -11.6 LAYER nechushtan
+QUAD ld_black 11.2625 3.5663 -11.6   11.1313 3.5325 -11.6   11.1213 3.5325 -11.5498   11.2425 3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 11.2425 3.5663 -11.4995   11.1213 3.5325 -11.5498   11.0928 3.5325 -11.5072   11.1856 3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 11.1856 3.5663 -11.4144   11.0928 3.5325 -11.5072   11.0502 3.5325 -11.4787   11.1005 3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 11.1005 3.5663 -11.3575   11.0502 3.5325 -11.4787   11 3.5325 -11.4688   11 3.5663 -11.3375 LAYER nechushtan
+QUAD ld_black 11 3.5663 -11.3375   11 3.5325 -11.4688   10.9498 3.5325 -11.4787   10.8995 3.5663 -11.3575 LAYER nechushtan
+QUAD ld_black 10.8995 3.5663 -11.3575   10.9498 3.5325 -11.4787   10.9072 3.5325 -11.5072   10.8144 3.5663 -11.4144 LAYER nechushtan
+QUAD ld_black 10.8144 3.5663 -11.4144   10.9072 3.5325 -11.5072   10.8787 3.5325 -11.5498   10.7575 3.5663 -11.4995 LAYER nechushtan
+QUAD ld_black 10.7575 3.5663 -11.4995   10.8787 3.5325 -11.5498   10.8688 3.5325 -11.6   10.7375 3.5663 -11.6 LAYER nechushtan
+QUAD ld_black 10.7375 3.5663 -11.6   10.8688 3.5325 -11.6   10.8787 3.5325 -11.6502   10.7575 3.5663 -11.7005 LAYER nechushtan
+QUAD ld_black 10.7575 3.5663 -11.7005   10.8787 3.5325 -11.6502   10.9072 3.5325 -11.6928   10.8144 3.5663 -11.7856 LAYER nechushtan
+QUAD ld_black 10.8144 3.5663 -11.7856   10.9072 3.5325 -11.6928   10.9498 3.5325 -11.7213   10.8995 3.5663 -11.8425 LAYER nechushtan
+QUAD ld_black 10.8995 3.5663 -11.8425   10.9498 3.5325 -11.7213   11 3.5325 -11.7313   11 3.5663 -11.8625 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.0502 3.5325 -11.7213   11 3.5325 -11.7313 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.0928 3.5325 -11.6928   11.0502 3.5325 -11.7213 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.1213 3.5325 -11.6502   11.0928 3.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.1313 3.5325 -11.6   11.1213 3.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.1213 3.5325 -11.5498   11.1313 3.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.0928 3.5325 -11.5072   11.1213 3.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11.0502 3.5325 -11.4787   11.0928 3.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11 3.5325 -11.4688   11.0502 3.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.9498 3.5325 -11.4787   11 3.5325 -11.4688 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.9072 3.5325 -11.5072   10.9498 3.5325 -11.4787 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.8787 3.5325 -11.5498   10.9072 3.5325 -11.5072 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.8688 3.5325 -11.6   10.8787 3.5325 -11.5498 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.8787 3.5325 -11.6502   10.8688 3.5325 -11.6 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.9072 3.5325 -11.6928   10.8787 3.5325 -11.6502 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   10.9498 3.5325 -11.7213   10.9072 3.5325 -11.6928 LAYER nechushtan
+TRI ld_black 11 3.525 -11.6   11 3.5325 -11.7313   10.9498 3.5325 -11.7213 LAYER nechushtan
+QUAD ld_black 11.1531 3.6 -11.9696   11 3.6 -12   11 3.6 -11.95   11.1339 3.6 -11.9234 LAYER nechushtan
+QUAD ld_black 11.2828 3.6 -11.8828   11.1531 3.6 -11.9696   11.1339 3.6 -11.9234   11.2475 3.6 -11.8475 LAYER nechushtan
+QUAD ld_black 11.3696 3.6 -11.7531   11.2828 3.6 -11.8828   11.2475 3.6 -11.8475   11.3234 3.6 -11.7339 LAYER nechushtan
+QUAD ld_black 11.4 3.6 -11.6   11.3696 3.6 -11.7531   11.3234 3.6 -11.7339   11.35 3.6 -11.6 LAYER nechushtan
+QUAD ld_black 11.3696 3.6 -11.4469   11.4 3.6 -11.6   11.35 3.6 -11.6   11.3234 3.6 -11.4661 LAYER nechushtan
+QUAD ld_black 11.2828 3.6 -11.3172   11.3696 3.6 -11.4469   11.3234 3.6 -11.4661   11.2475 3.6 -11.3525 LAYER nechushtan
+QUAD ld_black 11.1531 3.6 -11.2304   11.2828 3.6 -11.3172   11.2475 3.6 -11.3525   11.1339 3.6 -11.2766 LAYER nechushtan
+QUAD ld_black 11 3.6 -11.2   11.1531 3.6 -11.2304   11.1339 3.6 -11.2766   11 3.6 -11.25 LAYER nechushtan
+QUAD ld_black 10.8469 3.6 -11.2304   11 3.6 -11.2   11 3.6 -11.25   10.8661 3.6 -11.2766 LAYER nechushtan
+QUAD ld_black 10.7172 3.6 -11.3172   10.8469 3.6 -11.2304   10.8661 3.6 -11.2766   10.7525 3.6 -11.3525 LAYER nechushtan
+QUAD ld_black 10.6304 3.6 -11.4469   10.7172 3.6 -11.3172   10.7525 3.6 -11.3525   10.6766 3.6 -11.4661 LAYER nechushtan
+QUAD ld_black 10.6 3.6 -11.6   10.6304 3.6 -11.4469   10.6766 3.6 -11.4661   10.65 3.6 -11.6 LAYER nechushtan
+QUAD ld_black 10.6304 3.6 -11.7531   10.6 3.6 -11.6   10.65 3.6 -11.6   10.6766 3.6 -11.7339 LAYER nechushtan
+QUAD ld_black 10.7172 3.6 -11.8828   10.6304 3.6 -11.7531   10.6766 3.6 -11.7339   10.7525 3.6 -11.8475 LAYER nechushtan
+QUAD ld_black 10.8469 3.6 -11.9696   10.7172 3.6 -11.8828   10.7525 3.6 -11.8475   10.8661 3.6 -11.9234 LAYER nechushtan
+QUAD ld_black 11 3.6 -12   10.8469 3.6 -11.9696   10.8661 3.6 -11.9234   11 3.6 -11.95 LAYER nechushtan
+TRI ld_black 10.6304 3.6 -11.4469   10.6 3.6 -11.6   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 10.7172 3.6 -11.3172   10.6304 3.6 -11.4469   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 10.8469 3.6 -11.2304   10.7172 3.6 -11.3172   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11 3.6 -11.2   10.8469 3.6 -11.2304   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11.1531 3.6 -11.2304   11 3.6 -11.2   11.4 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11.2828 3.6 -11.3172   11.1531 3.6 -11.2304   11.4 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11.3696 3.6 -11.4469   11.2828 3.6 -11.3172   11.4 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11.4 3.6 -11.6   11.3696 3.6 -11.4469   11.4 3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 3.6 -11.2   10.6 3.6 -12   10.6 4 -12   10.6 4 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 3.6 -11.2   10.6 4 -11.2   11.4 4 -11.2   11.4 3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4 -11.2   10.6 -4 -12   10.6 -3.6 -12   10.6 -3.6 -11.2 LAYER nechushtan
+QUAD ld_black 10.6 -4 -11.2   10.6 -3.6 -11.2   11.4 -3.6 -11.2   11.4 -4 -11.2 LAYER nechushtan
+TRI ld_black 6.85 3.6 -11.75   6.6 3.6 -11.75   6.619 3.6 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 3.6 -11.75   6.619 3.6 -11.8457   6.6732 3.6 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 3.6 -11.75   6.6732 3.6 -11.9268   6.7543 3.6 -11.981 LAYER nechushtan
+TRI ld_black 6.85 3.6 -11.75   6.7543 3.6 -11.981   6.85 3.6 -12 LAYER nechushtan
+QUAD ld_black 6.6 4 -11.75   6.619 4 -11.8457   6.619 3.6 -11.8457   6.6 3.6 -11.75 LAYER nechushtan
+QUAD ld_black 6.619 4 -11.8457   6.6732 4 -11.9268   6.6732 3.6 -11.9268   6.619 3.6 -11.8457 LAYER nechushtan
+QUAD ld_black 6.6732 4 -11.9268   6.7543 4 -11.981   6.7543 3.6 -11.981   6.6732 3.6 -11.9268 LAYER nechushtan
+QUAD ld_black 6.7543 4 -11.981   6.85 4 -12   6.85 3.6 -12   6.7543 3.6 -11.981 LAYER nechushtan
+TRI ld_black 6.85 -3.6 -11.75   6.619 -3.6 -11.8457   6.6 -3.6 -11.75 LAYER nechushtan
+TRI ld_black 6.85 -3.6 -11.75   6.6732 -3.6 -11.9268   6.619 -3.6 -11.8457 LAYER nechushtan
+TRI ld_black 6.85 -3.6 -11.75   6.7543 -3.6 -11.981   6.6732 -3.6 -11.9268 LAYER nechushtan
+TRI ld_black 6.85 -3.6 -11.75   6.85 -3.6 -12   6.7543 -3.6 -11.981 LAYER nechushtan
+QUAD ld_black 6.6 -4 -11.75   6.6 -3.6 -11.75   6.619 -3.6 -11.8457   6.619 -4 -11.8457 LAYER nechushtan
+QUAD ld_black 6.619 -4 -11.8457   6.619 -3.6 -11.8457   6.6732 -3.6 -11.9268   6.6732 -4 -11.9268 LAYER nechushtan
+QUAD ld_black 6.6732 -4 -11.9268   6.6732 -3.6 -11.9268   6.7543 -3.6 -11.981   6.7543 -4 -11.981 LAYER nechushtan
+QUAD ld_black 6.7543 -4 -11.981   6.7543 -3.6 -11.981   6.85 -3.6 -12   6.85 -4 -12 LAYER nechushtan
+QUAD ld_black 10.6 -4 -12   6.85 -4 -12   6.85 -3.6 -12   10.6 -3.6 -12 LAYER nechushtan
+QUAD ld_black 10.6 3.6 -12   6.85 3.6 -12   6.85 4 -12   10.6 4 -12 LAYER nechushtan
+QUAD ld_black 6.6 -4 0   6.6 4 0   6.6 3.6 -0.35   6.6 -3.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 4 -11.75   6.6 3.6 -11.75   6.6 3.6 -0.35   6.6 4 0 LAYER nechushtan
+QUAD ld_black 6.6 -4 -11.75   6.6 -4 0   6.6 -3.6 -0.35   6.6 -3.6 -11.75 LAYER nechushtan
+QUAD ld_black 7.1 3.6 -0.35   7.1 3.6 -0.7   7.1 -3.6 -0.7   7.1 -3.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 -3.6 -0.35   6.6 3.6 -0.35   7.1 3.6 -0.35   7.1 -3.6 -0.35 LAYER nechushtan
+QUAD ld_black 7.1 3.6 -0.7   11 3.6 -8.25   11 -3.6 -8.25   7.1 -3.6 -0.7 LAYER nechushtan
+TRI ld_black 11 3.6 -8.25   11 3.6 -10.8   11 3.2 -10.8 LAYER nechushtan
+TRI ld_black 11 3.6 -8.25   11 3.2 -10.8   11 2.6 -10.8 LAYER nechushtan
+TRI ld_black 11 3.6 -8.25   11 2.6 -10.8   11 1.4 -10.8 LAYER nechushtan
+TRI ld_black 11 3.6 -8.25   11 1.4 -10.8   11 0.6 -10.8 LAYER nechushtan
+QUAD ld_black 11 3.6 -8.25   11 0.6 -10.8   11 -0.6 -10.8   11 -3.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -0.6 -10.8   11 -1.4 -10.8   11 -3.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -1.4 -10.8   11 -2.6 -10.8   11 -3.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -2.6 -10.8   11 -3.2 -10.8   11 -3.6 -8.25 LAYER nechushtan
+TRI ld_black 11 -3.2 -10.8   11 -3.6 -10.8   11 -3.6 -8.25 LAYER nechushtan
+TRI ld_black 10.2 3.6 -10.8   6.85 3.6 -11.75   10.2 3.6 -11.2 LAYER nechushtan
+TRI ld_black 10.2 3.6 -11.2   10.6 3.6 -12   10.6 3.6 -11.2 LAYER nechushtan
+TRI ld_black 11 3.6 -10.8   11 3.6 -8.25   10.2 3.6 -10.8 LAYER nechushtan
+TRI ld_black 10.2 -3.6 -11.2   6.85 -3.6 -11.75   10.2 -3.6 -10.8 LAYER nechushtan
+TRI ld_black 10.2 -3.6 -11.2   10.6 -3.6 -11.2   10.6 -3.6 -12 LAYER nechushtan
+TRI ld_black 10.2 -3.6 -10.8   11 -3.6 -8.25   11 -3.6 -10.8 LAYER nechushtan
+QUAD ld_black 10.2 3.6 -11.2   6.85 3.6 -11.75   6.85 3.6 -12   10.6 3.6 -12 LAYER nechushtan
+QUAD ld_black 11 3.6 -8.25   7.1 3.6 -0.7   6.85 3.6 -11.75   10.2 3.6 -10.8 LAYER nechushtan
+QUAD ld_black 7.1 3.6 -0.35   6.6 3.6 -0.35   6.6 3.6 -0.7   7.1 3.6 -0.7 LAYER nechushtan
+QUAD ld_black 6.6 3.6 -0.7   6.6 3.6 -11.75   6.85 3.6 -11.75   7.1 3.6 -0.7 LAYER nechushtan
+QUAD ld_black 10.2 -3.6 -11.2   10.6 -3.6 -12   6.85 -3.6 -12   6.85 -3.6 -11.75 LAYER nechushtan
+QUAD ld_black 11 -3.6 -8.25   10.2 -3.6 -10.8   6.85 -3.6 -11.75   7.1 -3.6 -0.7 LAYER nechushtan
+QUAD ld_black 7.1 -3.6 -0.35   7.1 -3.6 -0.7   6.6 -3.6 -0.7   6.6 -3.6 -0.35 LAYER nechushtan
+QUAD ld_black 6.6 -3.6 -0.7   7.1 -3.6 -0.7   6.85 -3.6 -11.75   6.6 -3.6 -11.75 LAYER nechushtan
+

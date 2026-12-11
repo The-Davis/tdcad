@@ -1,0 +1,27 @@
+﻿# Imported from LDraw: AV401.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER av401
+LAYER av401_chassis
+LAYER av401_door
+LAYER av401_tire
+LAYER av401_turret
+
+# --- Preserved External Sub-Model References (14) ---
+REF AV401_Tire.tdcad POS -0.9375 0.1125 -1.3125 ROT 0 -90 0 LAYER av401_tire
+REF AV401_Tire.tdcad POS 0.9375 0.1125 -1.3125 ROT 0 90 0 LAYER av401_tire
+REF AV401_Tire.tdcad POS -0.9375 0.1125 3.1875 ROT 0 -90 0 LAYER av401_tire
+REF AV401_Tire.tdcad POS 0.9375 0.1125 3.1875 ROT 0 90 0 LAYER av401_tire
+REF AV401_Turret.tdcad POS 2.025 0.0375 -0.1875 ROT 180 0 90 LAYER av401_turret
+REF AV401_Turret.tdcad POS -2.025 0.0375 2.4375 ROT 0 0 90 LAYER av401_turret
+REF AV401_Door.tdcad POS -0.9375 0.5625 -2.5125 ROT -105 0 -180 LAYER av401_door
+REF AV401_Chassis.tdcad POS 0 0 0 LAYER av401_chassis
+REF AV401_Turret.tdcad POS -2.025 1.9125 -0.1875 ROT 180 0 -90 LAYER av401_turret
+REF AV401_Turret.tdcad POS 2.025 1.9125 2.4375 ROT 0 0 -90 LAYER av401_turret
+REF AV401_Turret.tdcad POS -0.1875 2.1 -2.0625 ROT 180 0 -180 LAYER av401_turret
+REF AV401_Turret.tdcad POS 2.0625 2.1 -2.0625 ROT 180 0 -180 LAYER av401_turret
+REF AV401_Turret.tdcad POS -2.0625 2.1 2.0625 LAYER av401_turret
+REF AV401_Turret.tdcad POS 0.1875 2.1 2.0625 LAYER av401_turret
+

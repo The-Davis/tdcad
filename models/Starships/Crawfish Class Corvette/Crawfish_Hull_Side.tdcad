@@ -1,0 +1,575 @@
+﻿# Imported from LDraw: Crawfish_Hull_Side.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dith_554433 COLOR #554433 ROUGH 0.44 METAL 0.58
+MAT ld_dith_888800 COLOR #888800 ROUGH 0.44 METAL 0.58
+
+LAYER crawfish_gobori_dogo
+LAYER crawfish_hull_side
+
+# --- Preserved External Sub-Model References (2) ---
+REF Crawfish_Gobori'dogo.tdcad POS 2 2.4 -10 ROT 180 0 -180 LAYER crawfish_gobori_dogo
+REF Crawfish_Gobori'dogo.tdcad POS 2 2.4 10 LAYER crawfish_gobori_dogo
+
+# --- Sub-model / Layer: crawfish_hull_side (6 joined blocks, 552 detail faces) ---
+BOX ld_dith_888800 POS 2 -0.4 0 SIZE 2 0.8 24 LAYER crawfish_hull_side
+BOX ld_dith_554433 POS 2 0.4 0 SIZE 2 0.8 24 LAYER crawfish_hull_side
+BOX ld_dith_554433 POS 2 1.2 -9 SIZE 2 0.8 6 LAYER crawfish_hull_side
+BOX ld_dith_554433 POS 2 1.2 9 SIZE 2 0.8 6 LAYER crawfish_hull_side
+BOX ld_dith_554433 POS 2 1.2 0 SIZE 2 0.8 4 LAYER crawfish_hull_side
+BOX ld_dith_554433 POS 2 2 0 SIZE 2 0.8 2 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   2.1 0.8 -3.7   2.0924 0.8 -3.6617 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   2.0924 0.8 -3.6617   2.0707 0.8 -3.6293 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   2.0707 0.8 -3.6293   2.0383 0.8 -3.6076 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   2.0383 0.8 -3.6076   2 0.8 -3.6 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   2 0.8 -3.6   1.9617 0.8 -3.6076 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   1.9617 0.8 -3.6076   1.9293 0.8 -3.6293 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   1.9293 0.8 -3.6293   1.9076 0.8 -3.6617 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -3.7   1.9076 0.8 -3.6617   1.9 0.8 -3.7 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   2.0924 0.8 -4.3383   2.1 0.8 -4.3 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   2.0707 0.8 -4.3707   2.0924 0.8 -4.3383 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   2.0383 0.8 -4.3924   2.0707 0.8 -4.3707 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   2 0.8 -4.4   2.0383 0.8 -4.3924 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   1.9617 0.8 -4.3924   2 0.8 -4.4 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   1.9293 0.8 -4.3707   1.9617 0.8 -4.3924 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   1.9076 0.8 -4.3383   1.9293 0.8 -4.3707 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 -4.3   1.9 0.8 -4.3   1.9076 0.8 -4.3383 LAYER crawfish_hull_side
+QUAD ld_black 2.0924 0.8 -3.6617   2.1 0.8 -3.7   2.1 1.2 -3.7   2.0924 1.2 -3.6617 LAYER crawfish_hull_side
+QUAD ld_black 2.0707 0.8 -3.6293   2.0924 0.8 -3.6617   2.0924 1.2 -3.6617   2.0707 1.2 -3.6293 LAYER crawfish_hull_side
+QUAD ld_black 2.0383 0.8 -3.6076   2.0707 0.8 -3.6293   2.0707 1.2 -3.6293   2.0383 1.2 -3.6076 LAYER crawfish_hull_side
+QUAD ld_black 2 0.8 -3.6   2.0383 0.8 -3.6076   2.0383 1.2 -3.6076   2 1.2 -3.6 LAYER crawfish_hull_side
+QUAD ld_black 1.9617 0.8 -3.6076   2 0.8 -3.6   2 1.2 -3.6   1.9617 1.2 -3.6076 LAYER crawfish_hull_side
+QUAD ld_black 1.9293 0.8 -3.6293   1.9617 0.8 -3.6076   1.9617 1.2 -3.6076   1.9293 1.2 -3.6293 LAYER crawfish_hull_side
+QUAD ld_black 1.9076 0.8 -3.6617   1.9293 0.8 -3.6293   1.9293 1.2 -3.6293   1.9076 1.2 -3.6617 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 -3.7   1.9076 0.8 -3.6617   1.9076 1.2 -3.6617   1.9 1.2 -3.7 LAYER crawfish_hull_side
+QUAD ld_black 2.0924 0.8 -4.3383   2.0924 1.2 -4.3383   2.1 1.2 -4.3   2.1 0.8 -4.3 LAYER crawfish_hull_side
+QUAD ld_black 2.0707 0.8 -4.3707   2.0707 1.2 -4.3707   2.0924 1.2 -4.3383   2.0924 0.8 -4.3383 LAYER crawfish_hull_side
+QUAD ld_black 2.0383 0.8 -4.3924   2.0383 1.2 -4.3924   2.0707 1.2 -4.3707   2.0707 0.8 -4.3707 LAYER crawfish_hull_side
+QUAD ld_black 2 0.8 -4.4   2 1.2 -4.4   2.0383 1.2 -4.3924   2.0383 0.8 -4.3924 LAYER crawfish_hull_side
+QUAD ld_black 1.9617 0.8 -4.3924   1.9617 1.2 -4.3924   2 1.2 -4.4   2 0.8 -4.4 LAYER crawfish_hull_side
+QUAD ld_black 1.9293 0.8 -4.3707   1.9293 1.2 -4.3707   1.9617 1.2 -4.3924   1.9617 0.8 -4.3924 LAYER crawfish_hull_side
+QUAD ld_black 1.9076 0.8 -4.3383   1.9076 1.2 -4.3383   1.9293 1.2 -4.3707   1.9293 0.8 -4.3707 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 -4.3   1.9 1.2 -4.3   1.9076 1.2 -4.3383   1.9076 0.8 -4.3383 LAYER crawfish_hull_side
+QUAD ld_black 2.1 0.8 -3.7   1.9 0.8 -3.7   1.9 0.8 -4.3   2.1 0.8 -4.3 LAYER crawfish_hull_side
+QUAD ld_black 2.1 0.8 -4.3   2.1 1.2 -4.3   2.1 1.2 -3.7   2.1 0.8 -3.7 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 -3.7   1.9 1.2 -3.7   1.9 1.2 -4.3   1.9 0.8 -4.3 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 -6   3 0.8 -2   2.6 0.8 -2   2.6 0.8 -6 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 -2   1 0.8 -6   1.4 0.8 -6   1.4 0.8 -2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 -2   1.4 0.8 -2.4   2.6 0.8 -2.4   2.6 0.8 -2 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 -6   2.6 0.8 -5.6   1.4 0.8 -5.6   1.4 0.8 -6 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 -2   3 1.2 -2   1 1.2 -2   1 0.8 -2 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 -6   1 1.2 -6   3 1.2 -6   3 0.8 -6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 -2.4   1.4 1.2 -2.4   2.6 1.2 -2.4   2.6 0.8 -2.4 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 -5.6   2.6 1.2 -5.6   1.4 1.2 -5.6   1.4 0.8 -5.6 LAYER crawfish_hull_side
+QUAD ld_black 3 1.2 -2   3 1.6 -2   2.6 1.6 -2   2.6 1.2 -2 LAYER crawfish_hull_side
+QUAD ld_black 2.6 1.2 -6   2.6 1.6 -6   3 1.6 -6   3 1.2 -6 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 -2   2.2 1.6 -2   1.8 1.6 -2   1.8 1.2 -2 LAYER crawfish_hull_side
+QUAD ld_black 1.8 1.2 -6   1.8 1.6 -6   2.2 1.6 -6   2.2 1.2 -6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.2 -2   1.4 1.6 -2   1 1.6 -2   1 1.2 -2 LAYER crawfish_hull_side
+QUAD ld_black 1 1.2 -6   1 1.6 -6   1.4 1.6 -6   1.4 1.2 -6 LAYER crawfish_hull_side
+QUAD ld_black 2.6 1.2 -2   2.6 1.2 -2.4   1.4 1.2 -2.4   1.4 1.2 -2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.2 -6   1.4 1.2 -5.6   2.6 1.2 -5.6   2.6 1.2 -6 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 -5.6   2.2 1.2 -2.4   1.8 1.2 -2.4   1.8 1.2 -5.6 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 -6   3 1.6 -6   3 1.6 -2   3 0.8 -2 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 -2   2.6 1.6 -2   2.6 1.6 -6   2.6 0.8 -6 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 -6   2.2 1.6 -6   2.2 1.6 -2   2.2 1.2 -2 LAYER crawfish_hull_side
+QUAD ld_black 1.8 1.2 -2   1.8 1.6 -2   1.8 1.6 -6   1.8 1.2 -6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 -6   1.4 1.6 -6   1.4 1.6 -2   1.4 0.8 -2 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 -2   1 1.6 -2   1 1.6 -6   1 0.8 -6 LAYER crawfish_hull_side
+QUAD ld_black 3 1.6 -2   3 1.6 -6   2.6 1.6 -6   2.6 1.6 -2 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.6 -2   2.2 1.6 -6   1.8 1.6 -6   1.8 1.6 -2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.6 -2   1.4 1.6 -6   1 1.6 -6   1 1.6 -2 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   2.1 0.8 4.3   2.0924 0.8 4.3383 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   2.0924 0.8 4.3383   2.0707 0.8 4.3707 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   2.0707 0.8 4.3707   2.0383 0.8 4.3924 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   2.0383 0.8 4.3924   2 0.8 4.4 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   2 0.8 4.4   1.9617 0.8 4.3924 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   1.9617 0.8 4.3924   1.9293 0.8 4.3707 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   1.9293 0.8 4.3707   1.9076 0.8 4.3383 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 4.3   1.9076 0.8 4.3383   1.9 0.8 4.3 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   2.0924 0.8 3.6617   2.1 0.8 3.7 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   2.0707 0.8 3.6293   2.0924 0.8 3.6617 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   2.0383 0.8 3.6076   2.0707 0.8 3.6293 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   2 0.8 3.6   2.0383 0.8 3.6076 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   1.9617 0.8 3.6076   2 0.8 3.6 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   1.9293 0.8 3.6293   1.9617 0.8 3.6076 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   1.9076 0.8 3.6617   1.9293 0.8 3.6293 LAYER crawfish_hull_side
+TRI ld_black 2 0.8 3.7   1.9 0.8 3.7   1.9076 0.8 3.6617 LAYER crawfish_hull_side
+QUAD ld_black 2.0924 0.8 4.3383   2.1 0.8 4.3   2.1 1.2 4.3   2.0924 1.2 4.3383 LAYER crawfish_hull_side
+QUAD ld_black 2.0707 0.8 4.3707   2.0924 0.8 4.3383   2.0924 1.2 4.3383   2.0707 1.2 4.3707 LAYER crawfish_hull_side
+QUAD ld_black 2.0383 0.8 4.3924   2.0707 0.8 4.3707   2.0707 1.2 4.3707   2.0383 1.2 4.3924 LAYER crawfish_hull_side
+QUAD ld_black 2 0.8 4.4   2.0383 0.8 4.3924   2.0383 1.2 4.3924   2 1.2 4.4 LAYER crawfish_hull_side
+QUAD ld_black 1.9617 0.8 4.3924   2 0.8 4.4   2 1.2 4.4   1.9617 1.2 4.3924 LAYER crawfish_hull_side
+QUAD ld_black 1.9293 0.8 4.3707   1.9617 0.8 4.3924   1.9617 1.2 4.3924   1.9293 1.2 4.3707 LAYER crawfish_hull_side
+QUAD ld_black 1.9076 0.8 4.3383   1.9293 0.8 4.3707   1.9293 1.2 4.3707   1.9076 1.2 4.3383 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 4.3   1.9076 0.8 4.3383   1.9076 1.2 4.3383   1.9 1.2 4.3 LAYER crawfish_hull_side
+QUAD ld_black 2.0924 0.8 3.6617   2.0924 1.2 3.6617   2.1 1.2 3.7   2.1 0.8 3.7 LAYER crawfish_hull_side
+QUAD ld_black 2.0707 0.8 3.6293   2.0707 1.2 3.6293   2.0924 1.2 3.6617   2.0924 0.8 3.6617 LAYER crawfish_hull_side
+QUAD ld_black 2.0383 0.8 3.6076   2.0383 1.2 3.6076   2.0707 1.2 3.6293   2.0707 0.8 3.6293 LAYER crawfish_hull_side
+QUAD ld_black 2 0.8 3.6   2 1.2 3.6   2.0383 1.2 3.6076   2.0383 0.8 3.6076 LAYER crawfish_hull_side
+QUAD ld_black 1.9617 0.8 3.6076   1.9617 1.2 3.6076   2 1.2 3.6   2 0.8 3.6 LAYER crawfish_hull_side
+QUAD ld_black 1.9293 0.8 3.6293   1.9293 1.2 3.6293   1.9617 1.2 3.6076   1.9617 0.8 3.6076 LAYER crawfish_hull_side
+QUAD ld_black 1.9076 0.8 3.6617   1.9076 1.2 3.6617   1.9293 1.2 3.6293   1.9293 0.8 3.6293 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 3.7   1.9 1.2 3.7   1.9076 1.2 3.6617   1.9076 0.8 3.6617 LAYER crawfish_hull_side
+QUAD ld_black 2.1 0.8 4.3   1.9 0.8 4.3   1.9 0.8 3.7   2.1 0.8 3.7 LAYER crawfish_hull_side
+QUAD ld_black 2.1 0.8 3.7   2.1 1.2 3.7   2.1 1.2 4.3   2.1 0.8 4.3 LAYER crawfish_hull_side
+QUAD ld_black 1.9 0.8 4.3   1.9 1.2 4.3   1.9 1.2 3.7   1.9 0.8 3.7 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 2   3 0.8 6   2.6 0.8 6   2.6 0.8 2 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 6   1 0.8 2   1.4 0.8 2   1.4 0.8 6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 6   1.4 0.8 5.6   2.6 0.8 5.6   2.6 0.8 6 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 2   2.6 0.8 2.4   1.4 0.8 2.4   1.4 0.8 2 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 6   3 1.2 6   1 1.2 6   1 0.8 6 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 2   1 1.2 2   3 1.2 2   3 0.8 2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 5.6   1.4 1.2 5.6   2.6 1.2 5.6   2.6 0.8 5.6 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 2.4   2.6 1.2 2.4   1.4 1.2 2.4   1.4 0.8 2.4 LAYER crawfish_hull_side
+QUAD ld_black 3 1.2 6   3 1.6 6   2.6 1.6 6   2.6 1.2 6 LAYER crawfish_hull_side
+QUAD ld_black 2.6 1.2 2   2.6 1.6 2   3 1.6 2   3 1.2 2 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 6   2.2 1.6 6   1.8 1.6 6   1.8 1.2 6 LAYER crawfish_hull_side
+QUAD ld_black 1.8 1.2 2   1.8 1.6 2   2.2 1.6 2   2.2 1.2 2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.2 6   1.4 1.6 6   1 1.6 6   1 1.2 6 LAYER crawfish_hull_side
+QUAD ld_black 1 1.2 2   1 1.6 2   1.4 1.6 2   1.4 1.2 2 LAYER crawfish_hull_side
+QUAD ld_black 2.6 1.2 6   2.6 1.2 5.6   1.4 1.2 5.6   1.4 1.2 6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.2 2   1.4 1.2 2.4   2.6 1.2 2.4   2.6 1.2 2 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 2.4   2.2 1.2 5.6   1.8 1.2 5.6   1.8 1.2 2.4 LAYER crawfish_hull_side
+QUAD ld_black 3 0.8 2   3 1.6 2   3 1.6 6   3 0.8 6 LAYER crawfish_hull_side
+QUAD ld_black 2.6 0.8 6   2.6 1.6 6   2.6 1.6 2   2.6 0.8 2 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.2 2   2.2 1.6 2   2.2 1.6 6   2.2 1.2 6 LAYER crawfish_hull_side
+QUAD ld_black 1.8 1.2 6   1.8 1.6 6   1.8 1.6 2   1.8 1.2 2 LAYER crawfish_hull_side
+QUAD ld_black 1.4 0.8 2   1.4 1.6 2   1.4 1.6 6   1.4 0.8 6 LAYER crawfish_hull_side
+QUAD ld_black 1 0.8 6   1 1.6 6   1 1.6 2   1 0.8 2 LAYER crawfish_hull_side
+QUAD ld_black 3 1.6 6   3 1.6 2   2.6 1.6 2   2.6 1.6 6 LAYER crawfish_hull_side
+QUAD ld_black 2.2 1.6 6   2.2 1.6 2   1.8 1.6 2   1.8 1.6 6 LAYER crawfish_hull_side
+QUAD ld_black 1.4 1.6 6   1.4 1.6 2   1 1.6 2   1 1.6 6 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1 2.4 -0.4   1.6 2.6 -0.4   2.4 2.6 -0.4   3 2.4 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 3 2.4 0.4   2.4 2.6 0.4   1.6 2.6 0.4   1 2.4 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 0.4   2.1531 2.6304 0.4   2 2.6 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 0.4   2.2828 2.7172 0.4   2.1531 2.6304 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 0.4   2.3696 2.8469 0.4   2.2828 2.7172 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 0.4   2.4 3 0.4   2.3696 2.8469 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 3.4 0.4   2.3696 3.1531 0.4   2.4 3 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 0.4   2 2.6 0.4   1.8469 2.6304 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 0.4   1.8469 2.6304 0.4   1.7172 2.7172 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 0.4   1.7172 2.7172 0.4   1.6304 2.8469 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 0.4   1.6304 2.8469 0.4   1.6 3 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 3.4 0.4   1.6 3 0.4   1.6304 3.1531 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 -0.4   2 2.6 -0.4   2.1531 2.6304 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 -0.4   2.1531 2.6304 -0.4   2.2828 2.7172 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 -0.4   2.2828 2.7172 -0.4   2.3696 2.8469 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 2.6 -0.4   2.3696 2.8469 -0.4   2.4 3 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 3.4 -0.4   2.4 3 -0.4   2.3696 3.1531 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 -0.4   1.8469 2.6304 -0.4   2 2.6 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 -0.4   1.7172 2.7172 -0.4   1.8469 2.6304 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 -0.4   1.6304 2.8469 -0.4   1.7172 2.7172 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 2.6 -0.4   1.6 3 -0.4   1.6304 2.8469 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 3.4 -0.4   1.6304 3.1531 -0.4   1.6 3 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.1531 2.6304 0.4   2.1531 2.6304 -0.4   2 2.6 -0.4   2 2.6 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.2828 2.7172 0.4   2.2828 2.7172 -0.4   2.1531 2.6304 -0.4   2.1531 2.6304 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.3696 2.8469 0.4   2.3696 2.8469 -0.4   2.2828 2.7172 -0.4   2.2828 2.7172 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.4 3 0.4   2.4 3 -0.4   2.3696 2.8469 -0.4   2.3696 2.8469 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.3696 3.1531 0.4   2.3696 3.1531 -0.4   2.4 3 -0.4   2.4 3 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.8469 2.6304 0.4   2 2.6 0.4   2 2.6 -0.4   1.8469 2.6304 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.7172 2.7172 0.4   1.8469 2.6304 0.4   1.8469 2.6304 -0.4   1.7172 2.7172 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6304 2.8469 0.4   1.7172 2.7172 0.4   1.7172 2.7172 -0.4   1.6304 2.8469 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6 3 0.4   1.6304 2.8469 0.4   1.6304 2.8469 -0.4   1.6 3 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6304 3.1531 0.4   1.6 3 0.4   1.6 3 -0.4   1.6304 3.1531 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.4 3.4 0.4   2.4 3.4 -0.4   2.3696 3.1531 -0.4   2.3696 3.1531 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6 3.4 -0.4   1.6 3.4 0.4   1.6304 3.1531 0.4   1.6304 3.1531 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.2 3.4 0.4   1.2 3.4 -0.4   1 2.4 -0.4   1 2.4 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6 3.4 -0.4   1.2 3.4 -0.4   1.2 3.4 0.4   1.6 3.4 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.8 3.4 -0.4   2.8 3.4 0.4   3 2.4 0.4   3 2.4 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.4 3.4 0.4   2.8 3.4 0.4   2.8 3.4 -0.4   2.4 3.4 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1 2.4 -0.4   1.2 3.4 -0.4   1.6 3 -0.4   1.6 2.6 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.6 3.4 -0.4   1.6 3 -0.4   1.2 3.4 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 2.4 2.6 -0.4   2.4 3 -0.4   2.8 3.4 -0.4   3 2.4 -0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.8 3.4 -0.4   2.4 3 -0.4   2.4 3.4 -0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 1.6 2.6 0.4   1.6 3 0.4   1.2 3.4 0.4   1 2.4 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 1.2 3.4 0.4   1.6 3 0.4   1.6 3.4 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_554433 3 2.4 0.4   2.8 3.4 0.4   2.4 3 0.4   2.4 2.6 0.4 LAYER crawfish_hull_side
+TRI ld_dith_554433 2.4 3.4 0.4   2.4 3 0.4   2.8 3.4 0.4 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.6 0.7   1.8469 2.6304 0.7   1.8469 2.6304 -0.7   2 2.6 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 2.6304 0.7   1.7172 2.7172 0.7   1.7172 2.7172 -0.7   1.8469 2.6304 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 2.7172 0.7   1.6304 2.8469 0.7   1.6304 2.8469 -0.7   1.7172 2.7172 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 2.8469 0.7   1.6 3 0.7   1.6 3 -0.7   1.6304 2.8469 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6 3 0.7   1.6304 3.1531 0.7   1.6304 3.1531 -0.7   1.6 3 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 3.1531 0.7   1.7172 3.2828 0.7   1.7172 3.2828 -0.7   1.6304 3.1531 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 3.2828 0.7   1.8469 3.3696 0.7   1.8469 3.3696 -0.7   1.7172 3.2828 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 3.3696 0.7   2 3.4 0.7   2 3.4 -0.7   1.8469 3.3696 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.4 0.7   2.1531 3.3696 0.7   2.1531 3.3696 -0.7   2 3.4 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 3.3696 0.7   2.2828 3.2828 0.7   2.2828 3.2828 -0.7   2.1531 3.3696 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 3.2828 0.7   2.3696 3.1531 0.7   2.3696 3.1531 -0.7   2.2828 3.2828 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 3.1531 0.7   2.4 3 0.7   2.4 3 -0.7   2.3696 3.1531 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.4 3 0.7   2.3696 2.8469 0.7   2.3696 2.8469 -0.7   2.4 3 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 2.8469 0.7   2.2828 2.7172 0.7   2.2828 2.7172 -0.7   2.3696 2.8469 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 2.7172 0.7   2.1531 2.6304 0.7   2.1531 2.6304 -0.7   2.2828 2.7172 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 2.6304 0.7   2 2.6 0.7   2 2.6 -0.7   2.1531 2.6304 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.6 -0.7   2 2.62 -0.7   2.1454 2.6489 -0.7   2.1531 2.6304 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 2.6304 -0.7   2.1454 2.6489 -0.7   2.2687 2.7313 -0.7   2.2828 2.7172 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 2.7172 -0.7   2.2687 2.7313 -0.7   2.3511 2.8546 -0.7   2.3696 2.8469 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 2.8469 -0.7   2.3511 2.8546 -0.7   2.38 3 -0.7   2.4 3 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.4 3 -0.7   2.38 3 -0.7   2.3511 3.1454 -0.7   2.3696 3.1531 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 3.1531 -0.7   2.3511 3.1454 -0.7   2.2687 3.2687 -0.7   2.2828 3.2828 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 3.2828 -0.7   2.2687 3.2687 -0.7   2.1454 3.3511 -0.7   2.1531 3.3696 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 3.3696 -0.7   2.1454 3.3511 -0.7   2 3.38 -0.7   2 3.4 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.4 -0.7   2 3.38 -0.7   1.8546 3.3511 -0.7   1.8469 3.3696 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 3.3696 -0.7   1.8546 3.3511 -0.7   1.7313 3.2687 -0.7   1.7172 3.2828 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 3.2828 -0.7   1.7313 3.2687 -0.7   1.6489 3.1454 -0.7   1.6304 3.1531 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 3.1531 -0.7   1.6489 3.1454 -0.7   1.62 3 -0.7   1.6 3 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6 3 -0.7   1.62 3 -0.7   1.6489 2.8546 -0.7   1.6304 2.8469 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 2.8469 -0.7   1.6489 2.8546 -0.7   1.7313 2.7313 -0.7   1.7172 2.7172 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 2.7172 -0.7   1.7313 2.7313 -0.7   1.8546 2.6489 -0.7   1.8469 2.6304 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 2.6304 -0.7   1.8546 2.6489 -0.7   2 2.62 -0.7   2 2.6 -0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.6 0.7   2 2.62 0.7   1.8546 2.6489 0.7   1.8469 2.6304 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 2.6304 0.7   1.8546 2.6489 0.7   1.7313 2.7313 0.7   1.7172 2.7172 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 2.7172 0.7   1.7313 2.7313 0.7   1.6489 2.8546 0.7   1.6304 2.8469 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 2.8469 0.7   1.6489 2.8546 0.7   1.62 3 0.7   1.6 3 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6 3 0.7   1.62 3 0.7   1.6489 3.1454 0.7   1.6304 3.1531 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.6304 3.1531 0.7   1.6489 3.1454 0.7   1.7313 3.2687 0.7   1.7172 3.2828 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.7172 3.2828 0.7   1.7313 3.2687 0.7   1.8546 3.3511 0.7   1.8469 3.3696 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.8469 3.3696 0.7   1.8546 3.3511 0.7   2 3.38 0.7   2 3.4 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.4 0.7   2 3.38 0.7   2.1454 3.3511 0.7   2.1531 3.3696 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 3.3696 0.7   2.1454 3.3511 0.7   2.2687 3.2687 0.7   2.2828 3.2828 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 3.2828 0.7   2.2687 3.2687 0.7   2.3511 3.1454 0.7   2.3696 3.1531 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 3.1531 0.7   2.3511 3.1454 0.7   2.38 3 0.7   2.4 3 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.4 3 0.7   2.38 3 0.7   2.3511 2.8546 0.7   2.3696 2.8469 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.3696 2.8469 0.7   2.3511 2.8546 0.7   2.2687 2.7313 0.7   2.2828 2.7172 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.2828 2.7172 0.7   2.2687 2.7313 0.7   2.1454 2.6489 0.7   2.1531 2.6304 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.1531 2.6304 0.7   2.1454 2.6489 0.7   2 2.62 0.7   2 2.6 0.7 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.095 -2.764   2 5.09 -2.81   1.932 5.08 -2.785 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.952 5.108 -2.746   2 5.09 -2.81   1.937 5.095 -2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.117 -2.734   2 5.09 -2.81   1.952 5.108 -2.746 LAYER crawfish_hull_side
+TRI ld_dith_888800 2 5.12 -2.73   2 5.09 -2.81   1.974 5.117 -2.734 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.026 5.117 -2.734   2 5.09 -2.81   2 5.12 -2.73 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.108 -2.746   2 5.09 -2.81   2.026 5.117 -2.734 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.095 -2.764   2 5.09 -2.81   2.048 5.108 -2.746 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.068 5.08 -2.785   2 5.09 -2.81   2.063 5.095 -2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.065 -2.806   2 5.09 -2.81   2.068 5.08 -2.785 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.052 -2.824   2 5.09 -2.81   2.063 5.065 -2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.026 5.043 -2.836   2 5.09 -2.81   2.048 5.052 -2.824 LAYER crawfish_hull_side
+TRI ld_dith_888800 2 5.04 -2.84   2 5.09 -2.81   2.026 5.043 -2.836 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.043 -2.836   2 5.09 -2.81   2 5.04 -2.84 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.952 5.052 -2.824   2 5.09 -2.81   1.974 5.043 -2.836 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.065 -2.806   2 5.09 -2.81   1.952 5.052 -2.824 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.932 5.08 -2.785   2 5.09 -2.81   1.937 5.065 -2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.85 5.044 -2.653   1.932 5.08 -2.785   1.838 5.01 -2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.095 -2.764   1.932 5.08 -2.785   1.85 5.044 -2.653 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.937 5.095 -2.764   1.85 5.044 -2.653   1.885 5.074 -2.61   1.952 5.108 -2.746 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.938 5.093 -2.58   1.952 5.108 -2.746   1.885 5.074 -2.61 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.117 -2.734   1.952 5.108 -2.746   1.938 5.093 -2.58 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.938 5.093 -2.58   2 5.1 -2.57   2 5.12 -2.73   1.974 5.117 -2.734 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 5.1 -2.57   2.062 5.093 -2.58   2.026 5.117 -2.734   2 5.12 -2.73 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.115 5.074 -2.61   2.026 5.117 -2.734   2.062 5.093 -2.58 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.108 -2.746   2.026 5.117 -2.734   2.115 5.074 -2.61 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.048 5.108 -2.746   2.115 5.074 -2.61   2.15 5.044 -2.653   2.063 5.095 -2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.162 5.01 -2.705   2.063 5.095 -2.764   2.15 5.044 -2.653 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.068 5.08 -2.785   2.063 5.095 -2.764   2.162 5.01 -2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.15 4.976 -2.757   2.068 5.08 -2.785   2.162 5.01 -2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.065 -2.806   2.068 5.08 -2.785   2.15 4.976 -2.757 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.063 5.065 -2.806   2.15 4.976 -2.757   2.115 4.946 -2.8   2.048 5.052 -2.824 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.115 4.946 -2.8   2.062 4.927 -2.83   2.026 5.043 -2.836   2.048 5.052 -2.824 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.062 4.927 -2.83   2 4.92 -2.84   2 5.04 -2.84   2.026 5.043 -2.836 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.92 -2.84   1.938 4.927 -2.83   1.974 5.043 -2.836   2 5.04 -2.84 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.938 4.927 -2.83   1.885 4.946 -2.8   1.952 5.052 -2.824   1.974 5.043 -2.836 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.952 5.052 -2.824   1.885 4.946 -2.8   1.85 4.976 -2.757   1.937 5.065 -2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.838 5.01 -2.705   1.937 5.065 -2.806   1.85 4.976 -2.757 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.932 5.08 -2.785   1.937 5.065 -2.806   1.838 5.01 -2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.785 4.916 -2.473   1.838 5.01 -2.705   1.767 4.87 -2.55 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.85 5.044 -2.653   1.838 5.01 -2.705   1.785 4.916 -2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.835 4.955 -2.409   1.85 5.044 -2.653   1.785 4.916 -2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.885 5.074 -2.61   1.85 5.044 -2.653   1.835 4.955 -2.409 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.835 4.955 -2.409   1.911 4.981 -2.365   1.938 5.093 -2.58   1.885 5.074 -2.61 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.911 4.981 -2.365   2 4.99 -2.35   2 5.1 -2.57   1.938 5.093 -2.58 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.99 -2.35   2.089 4.981 -2.365   2.062 5.093 -2.58   2 5.1 -2.57 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.089 4.981 -2.365   2.165 4.955 -2.409   2.115 5.074 -2.61   2.062 5.093 -2.58 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.916 -2.473   2.115 5.074 -2.61   2.165 4.955 -2.409 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.15 5.044 -2.653   2.115 5.074 -2.61   2.215 4.916 -2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.233 4.87 -2.55   2.15 5.044 -2.653   2.215 4.916 -2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.162 5.01 -2.705   2.15 5.044 -2.653   2.233 4.87 -2.55 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.233 4.87 -2.55   2.215 4.824 -2.627   2.15 4.976 -2.757   2.162 5.01 -2.705 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.215 4.824 -2.627   2.165 4.785 -2.691   2.115 4.946 -2.8   2.15 4.976 -2.757 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.165 4.785 -2.691   2.089 4.759 -2.735   2.062 4.927 -2.83   2.115 4.946 -2.8 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.089 4.759 -2.735   2 4.75 -2.75   2 4.92 -2.84   2.062 4.927 -2.83 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.75 -2.75   1.911 4.759 -2.735   1.938 4.927 -2.83   2 4.92 -2.84 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.911 4.759 -2.735   1.835 4.785 -2.691   1.885 4.946 -2.8   1.938 4.927 -2.83 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.835 4.785 -2.691   1.785 4.824 -2.627   1.85 4.976 -2.757   1.885 4.946 -2.8 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.785 4.824 -2.627   1.767 4.87 -2.55   1.838 5.01 -2.705   1.85 4.976 -2.757 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.698 4.52 -2.155   1.767 4.87 -2.55   1.673 4.47 -2.27 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.785 4.916 -2.473   1.767 4.87 -2.55   1.698 4.52 -2.155 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.769 4.562 -2.058   1.785 4.916 -2.473   1.698 4.52 -2.155 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.835 4.955 -2.409   1.785 4.916 -2.473   1.769 4.562 -2.058 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.875 4.59 -1.993   1.835 4.955 -2.409   1.769 4.562 -2.058 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.911 4.981 -2.365   1.835 4.955 -2.409   1.875 4.59 -1.993 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.875 4.59 -1.993   2 4.6 -1.97   2 4.99 -2.35   1.911 4.981 -2.365 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.6 -1.97   2.125 4.59 -1.993   2.089 4.981 -2.365   2 4.99 -2.35 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.231 4.562 -2.058   2.089 4.981 -2.365   2.125 4.59 -1.993 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.165 4.955 -2.409   2.089 4.981 -2.365   2.231 4.562 -2.058 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.302 4.52 -2.155   2.165 4.955 -2.409   2.231 4.562 -2.058 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.916 -2.473   2.165 4.955 -2.409   2.302 4.52 -2.155 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.327 4.47 -2.27   2.215 4.916 -2.473   2.302 4.52 -2.155 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.233 4.87 -2.55   2.215 4.916 -2.473   2.327 4.47 -2.27 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.302 4.42 -2.385   2.233 4.87 -2.55   2.327 4.47 -2.27 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.824 -2.627   2.233 4.87 -2.55   2.302 4.42 -2.385 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.302 4.42 -2.385   2.231 4.378 -2.482   2.165 4.785 -2.691   2.215 4.824 -2.627 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.231 4.378 -2.482   2.125 4.35 -2.547   2.089 4.759 -2.735   2.165 4.785 -2.691 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.125 4.35 -2.547   2 4.34 -2.57   2 4.75 -2.75   2.089 4.759 -2.735 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.34 -2.57   1.875 4.35 -2.547   1.911 4.759 -2.735   2 4.75 -2.75 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.875 4.35 -2.547   1.769 4.378 -2.482   1.835 4.785 -2.691   1.911 4.759 -2.735 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.769 4.378 -2.482   1.698 4.42 -2.385   1.785 4.824 -2.627   1.835 4.785 -2.691 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.673 4.47 -2.27   1.785 4.824 -2.627   1.698 4.42 -2.385 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.767 4.87 -2.55   1.785 4.824 -2.627   1.673 4.47 -2.27 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.65 4.03 -2.115   1.677 4.068 -1.987   1.698 4.52 -2.155   1.673 4.47 -2.27 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.677 4.068 -1.987   1.753 4.101 -1.878   1.769 4.562 -2.058   1.698 4.52 -2.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.753 4.101 -1.878   1.866 4.122 -1.805   1.875 4.59 -1.993   1.769 4.562 -2.058 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.866 4.122 -1.805   2 4.13 -1.78   2 4.6 -1.97   1.875 4.59 -1.993 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.13 -1.78   2.134 4.122 -1.805   2.125 4.59 -1.993   2 4.6 -1.97 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.134 4.122 -1.805   2.247 4.101 -1.878   2.231 4.562 -2.058   2.125 4.59 -1.993 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.247 4.101 -1.878   2.323 4.068 -1.987   2.302 4.52 -2.155   2.231 4.562 -2.058 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.323 4.068 -1.987   2.35 4.03 -2.115   2.327 4.47 -2.27   2.302 4.52 -2.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.35 4.03 -2.115   2.323 3.992 -2.243   2.302 4.42 -2.385   2.327 4.47 -2.27 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.323 3.992 -2.243   2.247 3.959 -2.352   2.231 4.378 -2.482   2.302 4.42 -2.385 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.247 3.959 -2.352   2.134 3.938 -2.425   2.125 4.35 -2.547   2.231 4.378 -2.482 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.134 3.938 -2.425   2 3.93 -2.45   2 4.34 -2.57   2.125 4.35 -2.547 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.93 -2.45   1.866 3.938 -2.425   1.875 4.35 -2.547   2 4.34 -2.57 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.866 3.938 -2.425   1.753 3.959 -2.352   1.769 4.378 -2.482   1.875 4.35 -2.547 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.753 3.959 -2.352   1.677 3.992 -2.243   1.698 4.42 -2.385   1.769 4.378 -2.482 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.677 3.992 -2.243   1.65 4.03 -2.115   1.673 4.47 -2.27   1.698 4.42 -2.385 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.631 3.605 -1.93   1.659 3.668 -1.804   1.677 4.068 -1.987   1.65 4.03 -2.115 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.659 3.668 -1.804   1.739 3.722 -1.697   1.753 4.101 -1.878   1.677 4.068 -1.987 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.739 3.722 -1.697   1.859 3.757 -1.625   1.866 4.122 -1.805   1.753 4.101 -1.878 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.859 3.757 -1.625   2 3.77 -1.6   2 4.13 -1.78   1.866 4.122 -1.805 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.77 -1.6   2.141 3.757 -1.625   2.134 4.122 -1.805   2 4.13 -1.78 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.141 3.757 -1.625   2.261 3.722 -1.697   2.247 4.101 -1.878   2.134 4.122 -1.805 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.261 3.722 -1.697   2.341 3.668 -1.804   2.323 4.068 -1.987   2.247 4.101 -1.878 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.341 3.668 -1.804   2.369 3.605 -1.93   2.35 4.03 -2.115   2.323 4.068 -1.987 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.369 3.605 -1.93   2.341 3.542 -2.056   2.323 3.992 -2.243   2.35 4.03 -2.115 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.341 3.542 -2.056   2.261 3.488 -2.163   2.247 3.959 -2.352   2.323 3.992 -2.243 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.261 3.488 -2.163   2.141 3.453 -2.235   2.134 3.938 -2.425   2.247 3.959 -2.352 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.141 3.453 -2.235   2 3.44 -2.26   2 3.93 -2.45   2.134 3.938 -2.425 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.44 -2.26   1.859 3.453 -2.235   1.866 3.938 -2.425   2 3.93 -2.45 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.859 3.453 -2.235   1.739 3.488 -2.163   1.753 3.959 -2.352   1.866 3.938 -2.425 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.739 3.488 -2.163   1.659 3.542 -2.056   1.677 3.992 -2.243   1.753 3.959 -2.352 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.659 3.542 -2.056   1.631 3.605 -1.93   1.65 4.03 -2.115   1.677 3.992 -2.243 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.65 3.352 -1.469   1.631 3.605 -1.93   1.621 3.235 -1.555 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.659 3.668 -1.804   1.631 3.605 -1.93   1.65 3.352 -1.469 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.732 3.451 -1.396   1.659 3.668 -1.804   1.65 3.352 -1.469 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.739 3.722 -1.697   1.659 3.668 -1.804   1.732 3.451 -1.396 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.855 3.517 -1.347   1.739 3.722 -1.697   1.732 3.451 -1.396 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.859 3.757 -1.625   1.739 3.722 -1.697   1.855 3.517 -1.347 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 3.517 -1.347   2 3.54 -1.33   2 3.77 -1.6   1.859 3.757 -1.625 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.54 -1.33   2.145 3.517 -1.347   2.141 3.757 -1.625   2 3.77 -1.6 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.268 3.451 -1.396   2.141 3.757 -1.625   2.145 3.517 -1.347 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.261 3.722 -1.697   2.141 3.757 -1.625   2.268 3.451 -1.396 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.35 3.352 -1.469   2.261 3.722 -1.697   2.268 3.451 -1.396 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.341 3.668 -1.804   2.261 3.722 -1.697   2.35 3.352 -1.469 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.379 3.235 -1.555   2.341 3.668 -1.804   2.35 3.352 -1.469 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.369 3.605 -1.93   2.341 3.668 -1.804   2.379 3.235 -1.555 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.379 3.235 -1.555   2.35 3.118 -1.641   2.341 3.542 -2.056   2.369 3.605 -1.93 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.35 3.118 -1.641   2.268 3.019 -1.714   2.261 3.488 -2.163   2.341 3.542 -2.056 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.268 3.019 -1.714   2.145 2.953 -1.763   2.141 3.453 -2.235   2.261 3.488 -2.163 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.145 2.953 -1.763   2 2.93 -1.78   2 3.44 -2.26   2.141 3.453 -2.235 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.93 -1.78   1.855 2.953 -1.763   1.859 3.453 -2.235   2 3.44 -2.26 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 2.953 -1.763   1.732 3.019 -1.714   1.739 3.488 -2.163   1.859 3.453 -2.235 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.732 3.019 -1.714   1.65 3.118 -1.641   1.659 3.542 -2.056   1.739 3.488 -2.163 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.65 3.118 -1.641   1.621 3.235 -1.555   1.631 3.605 -1.93   1.659 3.542 -2.056 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.617 3.04 -1.12   1.646 3.185 -1.101   1.65 3.352 -1.469   1.621 3.235 -1.555 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.646 3.185 -1.101   1.729 3.309 -1.085   1.732 3.451 -1.396   1.65 3.352 -1.469 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.729 3.309 -1.085   1.853 3.391 -1.074   1.855 3.517 -1.347   1.732 3.451 -1.396 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.853 3.391 -1.074   2 3.42 -1.07   2 3.54 -1.33   1.855 3.517 -1.347 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.42 -1.07   2.147 3.391 -1.074   2.145 3.517 -1.347   2 3.54 -1.33 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.147 3.391 -1.074   2.271 3.309 -1.085   2.268 3.451 -1.396   2.145 3.517 -1.347 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.271 3.309 -1.085   2.354 3.185 -1.101   2.35 3.352 -1.469   2.268 3.451 -1.396 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.354 3.185 -1.101   2.383 3.04 -1.12   2.379 3.235 -1.555   2.35 3.352 -1.469 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.383 3.04 -1.12   2.354 2.895 -1.139   2.35 3.118 -1.641   2.379 3.235 -1.555 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.354 2.895 -1.139   2.271 2.771 -1.155   2.268 3.019 -1.714   2.35 3.118 -1.641 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.271 2.771 -1.155   2.147 2.689 -1.166   2.145 2.953 -1.763   2.268 3.019 -1.714 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.147 2.689 -1.166   2 2.66 -1.17   2 2.93 -1.78   2.145 2.953 -1.763 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.66 -1.17   1.853 2.689 -1.166   1.855 2.953 -1.763   2 2.93 -1.78 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.853 2.689 -1.166   1.729 2.771 -1.155   1.732 3.019 -1.714   1.855 2.953 -1.763 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.729 2.771 -1.155   1.646 2.895 -1.139   1.65 3.118 -1.641   1.732 3.019 -1.714 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.646 2.895 -1.139   1.617 3.04 -1.12   1.621 3.235 -1.555   1.65 3.118 -1.641 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.62 3 -0.7   1.649 3.145 -0.7   1.646 3.185 -1.101   1.617 3.04 -1.12 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.649 3.145 -0.7   1.731 3.269 -0.7   1.729 3.309 -1.085   1.646 3.185 -1.101 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.731 3.269 -0.7   1.855 3.351 -0.7   1.853 3.391 -1.074   1.729 3.309 -1.085 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 3.351 -0.7   2 3.38 -0.7   2 3.42 -1.07   1.853 3.391 -1.074 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.38 -0.7   2.145 3.351 -0.7   2.147 3.391 -1.074   2 3.42 -1.07 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.145 3.351 -0.7   2.269 3.269 -0.7   2.271 3.309 -1.085   2.147 3.391 -1.074 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.269 3.269 -0.7   2.351 3.145 -0.7   2.354 3.185 -1.101   2.271 3.309 -1.085 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.351 3.145 -0.7   2.38 3 -0.7   2.383 3.04 -1.12   2.354 3.185 -1.101 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.38 3 -0.7   2.351 2.855 -0.7   2.354 2.895 -1.139   2.383 3.04 -1.12 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.351 2.855 -0.7   2.269 2.731 -0.7   2.271 2.771 -1.155   2.354 2.895 -1.139 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.269 2.731 -0.7   2.145 2.649 -0.7   2.147 2.689 -1.166   2.271 2.771 -1.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.145 2.649 -0.7   2 2.62 -0.7   2 2.66 -1.17   2.147 2.689 -1.166 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.62 -0.7   1.855 2.649 -0.7   1.853 2.689 -1.166   2 2.66 -1.17 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 2.649 -0.7   1.731 2.731 -0.7   1.729 2.771 -1.155   1.853 2.689 -1.166 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.731 2.731 -0.7   1.649 2.855 -0.7   1.646 2.895 -1.139   1.729 2.771 -1.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.649 2.855 -0.7   1.62 3 -0.7   1.617 3.04 -1.12   1.646 2.895 -1.139 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.095 2.764   1.932 5.08 2.785   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.952 5.108 2.746   1.937 5.095 2.764   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.117 2.734   1.952 5.108 2.746   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2 5.12 2.73   1.974 5.117 2.734   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.026 5.117 2.734   2 5.12 2.73   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.108 2.746   2.026 5.117 2.734   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.095 2.764   2.048 5.108 2.746   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.068 5.08 2.785   2.063 5.095 2.764   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.065 2.806   2.068 5.08 2.785   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.052 2.824   2.063 5.065 2.806   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.026 5.043 2.836   2.048 5.052 2.824   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 2 5.04 2.84   2.026 5.043 2.836   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.043 2.836   2 5.04 2.84   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.952 5.052 2.824   1.974 5.043 2.836   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.065 2.806   1.952 5.052 2.824   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.932 5.08 2.785   1.937 5.065 2.806   2 5.09 2.81 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.85 5.044 2.653   1.838 5.01 2.705   1.932 5.08 2.785 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.937 5.095 2.764   1.85 5.044 2.653   1.932 5.08 2.785 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.885 5.074 2.61   1.85 5.044 2.653   1.937 5.095 2.764   1.952 5.108 2.746 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.938 5.093 2.58   1.885 5.074 2.61   1.952 5.108 2.746 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.974 5.117 2.734   1.938 5.093 2.58   1.952 5.108 2.746 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.974 5.117 2.734   2 5.12 2.73   2 5.1 2.57   1.938 5.093 2.58 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 5.12 2.73   2.026 5.117 2.734   2.062 5.093 2.58   2 5.1 2.57 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.115 5.074 2.61   2.062 5.093 2.58   2.026 5.117 2.734 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.048 5.108 2.746   2.115 5.074 2.61   2.026 5.117 2.734 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.15 5.044 2.653   2.115 5.074 2.61   2.048 5.108 2.746   2.063 5.095 2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.162 5.01 2.705   2.15 5.044 2.653   2.063 5.095 2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.068 5.08 2.785   2.162 5.01 2.705   2.063 5.095 2.764 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.15 4.976 2.757   2.162 5.01 2.705   2.068 5.08 2.785 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.063 5.065 2.806   2.15 4.976 2.757   2.068 5.08 2.785 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.115 4.946 2.8   2.15 4.976 2.757   2.063 5.065 2.806   2.048 5.052 2.824 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.048 5.052 2.824   2.026 5.043 2.836   2.062 4.927 2.83   2.115 4.946 2.8 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.026 5.043 2.836   2 5.04 2.84   2 4.92 2.84   2.062 4.927 2.83 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 5.04 2.84   1.974 5.043 2.836   1.938 4.927 2.83   2 4.92 2.84 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.974 5.043 2.836   1.952 5.052 2.824   1.885 4.946 2.8   1.938 4.927 2.83 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.85 4.976 2.757   1.885 4.946 2.8   1.952 5.052 2.824   1.937 5.065 2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.838 5.01 2.705   1.85 4.976 2.757   1.937 5.065 2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.932 5.08 2.785   1.838 5.01 2.705   1.937 5.065 2.806 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.785 4.916 2.473   1.767 4.87 2.55   1.838 5.01 2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.85 5.044 2.653   1.785 4.916 2.473   1.838 5.01 2.705 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.835 4.955 2.409   1.785 4.916 2.473   1.85 5.044 2.653 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.885 5.074 2.61   1.835 4.955 2.409   1.85 5.044 2.653 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.885 5.074 2.61   1.938 5.093 2.58   1.911 4.981 2.365   1.835 4.955 2.409 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.938 5.093 2.58   2 5.1 2.57   2 4.99 2.35   1.911 4.981 2.365 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 5.1 2.57   2.062 5.093 2.58   2.089 4.981 2.365   2 4.99 2.35 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.062 5.093 2.58   2.115 5.074 2.61   2.165 4.955 2.409   2.089 4.981 2.365 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.916 2.473   2.165 4.955 2.409   2.115 5.074 2.61 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.15 5.044 2.653   2.215 4.916 2.473   2.115 5.074 2.61 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.233 4.87 2.55   2.215 4.916 2.473   2.15 5.044 2.653 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.162 5.01 2.705   2.233 4.87 2.55   2.15 5.044 2.653 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.162 5.01 2.705   2.15 4.976 2.757   2.215 4.824 2.627   2.233 4.87 2.55 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.15 4.976 2.757   2.115 4.946 2.8   2.165 4.785 2.691   2.215 4.824 2.627 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.115 4.946 2.8   2.062 4.927 2.83   2.089 4.759 2.735   2.165 4.785 2.691 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.062 4.927 2.83   2 4.92 2.84   2 4.75 2.75   2.089 4.759 2.735 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.92 2.84   1.938 4.927 2.83   1.911 4.759 2.735   2 4.75 2.75 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.938 4.927 2.83   1.885 4.946 2.8   1.835 4.785 2.691   1.911 4.759 2.735 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.885 4.946 2.8   1.85 4.976 2.757   1.785 4.824 2.627   1.835 4.785 2.691 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.85 4.976 2.757   1.838 5.01 2.705   1.767 4.87 2.55   1.785 4.824 2.627 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.698 4.52 2.155   1.673 4.47 2.27   1.767 4.87 2.55 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.785 4.916 2.473   1.698 4.52 2.155   1.767 4.87 2.55 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.769 4.562 2.058   1.698 4.52 2.155   1.785 4.916 2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.835 4.955 2.409   1.769 4.562 2.058   1.785 4.916 2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.875 4.59 1.993   1.769 4.562 2.058   1.835 4.955 2.409 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.911 4.981 2.365   1.875 4.59 1.993   1.835 4.955 2.409 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.911 4.981 2.365   2 4.99 2.35   2 4.6 1.97   1.875 4.59 1.993 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.99 2.35   2.089 4.981 2.365   2.125 4.59 1.993   2 4.6 1.97 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.231 4.562 2.058   2.125 4.59 1.993   2.089 4.981 2.365 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.165 4.955 2.409   2.231 4.562 2.058   2.089 4.981 2.365 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.302 4.52 2.155   2.231 4.562 2.058   2.165 4.955 2.409 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.916 2.473   2.302 4.52 2.155   2.165 4.955 2.409 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.327 4.47 2.27   2.302 4.52 2.155   2.215 4.916 2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.233 4.87 2.55   2.327 4.47 2.27   2.215 4.916 2.473 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.302 4.42 2.385   2.327 4.47 2.27   2.233 4.87 2.55 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.215 4.824 2.627   2.302 4.42 2.385   2.233 4.87 2.55 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.215 4.824 2.627   2.165 4.785 2.691   2.231 4.378 2.482   2.302 4.42 2.385 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.165 4.785 2.691   2.089 4.759 2.735   2.125 4.35 2.547   2.231 4.378 2.482 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.089 4.759 2.735   2 4.75 2.75   2 4.34 2.57   2.125 4.35 2.547 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.75 2.75   1.911 4.759 2.735   1.875 4.35 2.547   2 4.34 2.57 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.911 4.759 2.735   1.835 4.785 2.691   1.769 4.378 2.482   1.875 4.35 2.547 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.835 4.785 2.691   1.785 4.824 2.627   1.698 4.42 2.385   1.769 4.378 2.482 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.673 4.47 2.27   1.698 4.42 2.385   1.785 4.824 2.627 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.767 4.87 2.55   1.673 4.47 2.27   1.785 4.824 2.627 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.673 4.47 2.27   1.698 4.52 2.155   1.677 4.068 1.987   1.65 4.03 2.115 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.698 4.52 2.155   1.769 4.562 2.058   1.753 4.101 1.878   1.677 4.068 1.987 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.769 4.562 2.058   1.875 4.59 1.993   1.866 4.122 1.805   1.753 4.101 1.878 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.875 4.59 1.993   2 4.6 1.97   2 4.13 1.78   1.866 4.122 1.805 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.6 1.97   2.125 4.59 1.993   2.134 4.122 1.805   2 4.13 1.78 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.125 4.59 1.993   2.231 4.562 2.058   2.247 4.101 1.878   2.134 4.122 1.805 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.231 4.562 2.058   2.302 4.52 2.155   2.323 4.068 1.987   2.247 4.101 1.878 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.302 4.52 2.155   2.327 4.47 2.27   2.35 4.03 2.115   2.323 4.068 1.987 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.327 4.47 2.27   2.302 4.42 2.385   2.323 3.992 2.243   2.35 4.03 2.115 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.302 4.42 2.385   2.231 4.378 2.482   2.247 3.959 2.352   2.323 3.992 2.243 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.231 4.378 2.482   2.125 4.35 2.547   2.134 3.938 2.425   2.247 3.959 2.352 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.125 4.35 2.547   2 4.34 2.57   2 3.93 2.45   2.134 3.938 2.425 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.34 2.57   1.875 4.35 2.547   1.866 3.938 2.425   2 3.93 2.45 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.875 4.35 2.547   1.769 4.378 2.482   1.753 3.959 2.352   1.866 3.938 2.425 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.769 4.378 2.482   1.698 4.42 2.385   1.677 3.992 2.243   1.753 3.959 2.352 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.698 4.42 2.385   1.673 4.47 2.27   1.65 4.03 2.115   1.677 3.992 2.243 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.65 4.03 2.115   1.677 4.068 1.987   1.659 3.668 1.804   1.631 3.605 1.93 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.677 4.068 1.987   1.753 4.101 1.878   1.739 3.722 1.697   1.659 3.668 1.804 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.753 4.101 1.878   1.866 4.122 1.805   1.859 3.757 1.625   1.739 3.722 1.697 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.866 4.122 1.805   2 4.13 1.78   2 3.77 1.6   1.859 3.757 1.625 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 4.13 1.78   2.134 4.122 1.805   2.141 3.757 1.625   2 3.77 1.6 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.134 4.122 1.805   2.247 4.101 1.878   2.261 3.722 1.697   2.141 3.757 1.625 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.247 4.101 1.878   2.323 4.068 1.987   2.341 3.668 1.804   2.261 3.722 1.697 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.323 4.068 1.987   2.35 4.03 2.115   2.369 3.605 1.93   2.341 3.668 1.804 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.35 4.03 2.115   2.323 3.992 2.243   2.341 3.542 2.056   2.369 3.605 1.93 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.323 3.992 2.243   2.247 3.959 2.352   2.261 3.488 2.163   2.341 3.542 2.056 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.247 3.959 2.352   2.134 3.938 2.425   2.141 3.453 2.235   2.261 3.488 2.163 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.134 3.938 2.425   2 3.93 2.45   2 3.44 2.26   2.141 3.453 2.235 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.93 2.45   1.866 3.938 2.425   1.859 3.453 2.235   2 3.44 2.26 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.866 3.938 2.425   1.753 3.959 2.352   1.739 3.488 2.163   1.859 3.453 2.235 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.753 3.959 2.352   1.677 3.992 2.243   1.659 3.542 2.056   1.739 3.488 2.163 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.677 3.992 2.243   1.65 4.03 2.115   1.631 3.605 1.93   1.659 3.542 2.056 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.65 3.352 1.469   1.621 3.235 1.555   1.631 3.605 1.93 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.659 3.668 1.804   1.65 3.352 1.469   1.631 3.605 1.93 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.732 3.451 1.396   1.65 3.352 1.469   1.659 3.668 1.804 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.739 3.722 1.697   1.732 3.451 1.396   1.659 3.668 1.804 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.855 3.517 1.347   1.732 3.451 1.396   1.739 3.722 1.697 LAYER crawfish_hull_side
+TRI ld_dith_888800 1.859 3.757 1.625   1.855 3.517 1.347   1.739 3.722 1.697 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.859 3.757 1.625   2 3.77 1.6   2 3.54 1.33   1.855 3.517 1.347 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.77 1.6   2.141 3.757 1.625   2.145 3.517 1.347   2 3.54 1.33 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.268 3.451 1.396   2.145 3.517 1.347   2.141 3.757 1.625 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.261 3.722 1.697   2.268 3.451 1.396   2.141 3.757 1.625 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.35 3.352 1.469   2.268 3.451 1.396   2.261 3.722 1.697 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.341 3.668 1.804   2.35 3.352 1.469   2.261 3.722 1.697 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.379 3.235 1.555   2.35 3.352 1.469   2.341 3.668 1.804 LAYER crawfish_hull_side
+TRI ld_dith_888800 2.369 3.605 1.93   2.379 3.235 1.555   2.341 3.668 1.804 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.369 3.605 1.93   2.341 3.542 2.056   2.35 3.118 1.641   2.379 3.235 1.555 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.341 3.542 2.056   2.261 3.488 2.163   2.268 3.019 1.714   2.35 3.118 1.641 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.261 3.488 2.163   2.141 3.453 2.235   2.145 2.953 1.763   2.268 3.019 1.714 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.141 3.453 2.235   2 3.44 2.26   2 2.93 1.78   2.145 2.953 1.763 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.44 2.26   1.859 3.453 2.235   1.855 2.953 1.763   2 2.93 1.78 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.859 3.453 2.235   1.739 3.488 2.163   1.732 3.019 1.714   1.855 2.953 1.763 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.739 3.488 2.163   1.659 3.542 2.056   1.65 3.118 1.641   1.732 3.019 1.714 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.659 3.542 2.056   1.631 3.605 1.93   1.621 3.235 1.555   1.65 3.118 1.641 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.621 3.235 1.555   1.65 3.352 1.469   1.646 3.185 1.101   1.617 3.04 1.12 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.65 3.352 1.469   1.732 3.451 1.396   1.729 3.309 1.085   1.646 3.185 1.101 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.732 3.451 1.396   1.855 3.517 1.347   1.853 3.391 1.074   1.729 3.309 1.085 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 3.517 1.347   2 3.54 1.33   2 3.42 1.07   1.853 3.391 1.074 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.54 1.33   2.145 3.517 1.347   2.147 3.391 1.074   2 3.42 1.07 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.145 3.517 1.347   2.268 3.451 1.396   2.271 3.309 1.085   2.147 3.391 1.074 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.268 3.451 1.396   2.35 3.352 1.469   2.354 3.185 1.101   2.271 3.309 1.085 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.35 3.352 1.469   2.379 3.235 1.555   2.383 3.04 1.12   2.354 3.185 1.101 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.379 3.235 1.555   2.35 3.118 1.641   2.354 2.895 1.139   2.383 3.04 1.12 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.35 3.118 1.641   2.268 3.019 1.714   2.271 2.771 1.155   2.354 2.895 1.139 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.268 3.019 1.714   2.145 2.953 1.763   2.147 2.689 1.166   2.271 2.771 1.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.145 2.953 1.763   2 2.93 1.78   2 2.66 1.17   2.147 2.689 1.166 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.93 1.78   1.855 2.953 1.763   1.853 2.689 1.166   2 2.66 1.17 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.855 2.953 1.763   1.732 3.019 1.714   1.729 2.771 1.155   1.853 2.689 1.166 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.732 3.019 1.714   1.65 3.118 1.641   1.646 2.895 1.139   1.729 2.771 1.155 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.65 3.118 1.641   1.621 3.235 1.555   1.617 3.04 1.12   1.646 2.895 1.139 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.617 3.04 1.12   1.646 3.185 1.101   1.649 3.145 0.7   1.62 3 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.646 3.185 1.101   1.729 3.309 1.085   1.731 3.269 0.7   1.649 3.145 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.729 3.309 1.085   1.853 3.391 1.074   1.855 3.351 0.7   1.731 3.269 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.853 3.391 1.074   2 3.42 1.07   2 3.38 0.7   1.855 3.351 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 3.42 1.07   2.147 3.391 1.074   2.145 3.351 0.7   2 3.38 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.147 3.391 1.074   2.271 3.309 1.085   2.269 3.269 0.7   2.145 3.351 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.271 3.309 1.085   2.354 3.185 1.101   2.351 3.145 0.7   2.269 3.269 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.354 3.185 1.101   2.383 3.04 1.12   2.38 3 0.7   2.351 3.145 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.383 3.04 1.12   2.354 2.895 1.139   2.351 2.855 0.7   2.38 3 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.354 2.895 1.139   2.271 2.771 1.155   2.269 2.731 0.7   2.351 2.855 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.271 2.771 1.155   2.147 2.689 1.166   2.145 2.649 0.7   2.269 2.731 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2.147 2.689 1.166   2 2.66 1.17   2 2.62 0.7   2.145 2.649 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 2 2.66 1.17   1.853 2.689 1.166   1.855 2.649 0.7   2 2.62 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.853 2.689 1.166   1.729 2.771 1.155   1.731 2.731 0.7   1.855 2.649 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.729 2.771 1.155   1.646 2.895 1.139   1.649 2.855 0.7   1.731 2.731 0.7 LAYER crawfish_hull_side
+QUAD ld_dith_888800 1.646 2.895 1.139   1.617 3.04 1.12   1.62 3 0.7   1.649 2.855 0.7 LAYER crawfish_hull_side
+

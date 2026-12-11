@@ -1,0 +1,1118 @@
+﻿# Imported from LDraw: Avalon_Hull_Back_Side_Top.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_326 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER avalon_hull_back_side_top
+LAYER avalon_neutroncannon
+
+# --- Preserved External Sub-Model References (4) ---
+REF Avalon_NeutronCannon.tdcad POS -12 2.4 0 LAYER avalon_neutroncannon
+REF Avalon_NeutronCannon.tdcad POS -2 2.4 0 LAYER avalon_neutroncannon
+REF Avalon_NeutronCannon.tdcad POS -12 2.4 18 ROT 180 0 -180 LAYER avalon_neutroncannon
+REF Avalon_NeutronCannon.tdcad POS -2 2.4 18 ROT 180 0 -180 LAYER avalon_neutroncannon
+
+# --- Sub-model / Layer: avalon_hull_back_side_top (9 joined blocks, 1090 detail faces) ---
+BOX ld_black POS -7 0.4 9 SIZE 16 0.8 24 LAYER avalon_hull_back_side_top
+BOX ld_black POS -7 1.2 -2 SIZE 16 0.8 2 LAYER avalon_hull_back_side_top
+BOX ld_color_326 POS -14 1.2 9 SIZE 2 0.8 20 LAYER avalon_hull_back_side_top
+BOX ld_black POS -11 1.2 9 SIZE 4 0.8 20 LAYER avalon_hull_back_side_top
+BOX ld_black POS -2 1.2 9 SIZE 6 0.8 20 LAYER avalon_hull_back_side_top
+BOX ld_black POS -7 1.2 3 SIZE 4 0.8 4 LAYER avalon_hull_back_side_top
+BOX ld_black POS -7 1.2 9 SIZE 4 0.8 4 LAYER avalon_hull_back_side_top
+BOX ld_black POS -7 1.2 15 SIZE 4 0.8 4 LAYER avalon_hull_back_side_top
+BOX ld_black POS -7 1.2 20 SIZE 16 0.8 2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11 -0.2 -3   -11 -0.2 -1   -15 -0.2 -1   -15 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 0 -1   -11 0 -1   -11 0 -3   -15 0 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 0 -3   -11 0 -3   -11 -0.2 -3   -15 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 0 -1   -15 0 -3   -15 -0.2 -3   -15 -0.2 -1 LAYER avalon_hull_back_side_top
+QUAD ld_black -11 0 -1   -15 0 -1   -15 -0.2 -1   -11 -0.2 -1 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.1531 -2.3696   -11.4 -1.4 -2.4   -11.4 -1 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.2828 -2.2828   -11.4 -1.4 -2.4   -11.4 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.3696 -2.1531   -11.4 -1.4 -2.4   -11.4 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.4 -2   -11.4 -1.4 -2.4   -11.4 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.3696 -1.8469   -11.4 -1.4 -1.6   -11.4 -1.4 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.2828 -1.7172   -11.4 -1.4 -1.6   -11.4 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.1531 -1.6304   -11.4 -1.4 -1.6   -11.4 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -1.6   -11.4 -1.4 -1.6   -11.4 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.8469 -1.6304   -11.4 -0.6 -1.6   -11.4 -1 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.7172 -1.7172   -11.4 -0.6 -1.6   -11.4 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.6304 -1.8469   -11.4 -0.6 -1.6   -11.4 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.6 -2   -11.4 -0.6 -1.6   -11.4 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.6304 -2.1531   -11.4 -0.6 -2.4   -11.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.7172 -2.2828   -11.4 -0.6 -2.4   -11.4 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.8469 -2.3696   -11.4 -0.6 -2.4   -11.4 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2.4   -11.4 -0.6 -2.4   -11.4 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.0765 -2.1848   -11.4 -1 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.1414 -2.1414   -11.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.1848 -2.0765   -11.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.2 -2   -11.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.1848 -1.9235   -11.4 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.1414 -1.8586   -11.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1.0765 -1.8152   -11.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1 -1.8   -11.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.9235 -1.8152   -11.4 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.8586 -1.8586   -11.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.8152 -1.9235   -11.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.8 -2   -11.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.8152 -2.0765   -11.4 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.8586 -2.1414   -11.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -0.9235 -2.1848   -11.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2   -11.4 -1 -2.2   -11.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.4 -2   -11.4 -1.3696 -2.1531   -11 -1.3696 -2.1531   -11 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.3696 -2.1531   -11.4 -1.2828 -2.2828   -11 -1.2828 -2.2828   -11 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.2828 -2.2828   -11.4 -1.1531 -2.3696   -11 -1.1531 -2.3696   -11 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1531 -2.3696   -11.4 -1 -2.4   -11 -1 -2.4   -11 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -2.4   -11.4 -0.8469 -2.3696   -11 -0.8469 -2.3696   -11 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8469 -2.3696   -11.4 -0.7172 -2.2828   -11 -0.7172 -2.2828   -11 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.7172 -2.2828   -11.4 -0.6304 -2.1531   -11 -0.6304 -2.1531   -11 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.6304 -2.1531   -11.4 -0.6 -2   -11 -0.6 -2   -11 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.6 -2   -11.4 -0.6304 -1.8469   -11 -0.6304 -1.8469   -11 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.6304 -1.8469   -11.4 -0.7172 -1.7172   -11 -0.7172 -1.7172   -11 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.7172 -1.7172   -11.4 -0.8469 -1.6304   -11 -0.8469 -1.6304   -11 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8469 -1.6304   -11.4 -1 -1.6   -11 -1 -1.6   -11 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -1.6   -11.4 -1.1531 -1.6304   -11 -1.1531 -1.6304   -11 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1531 -1.6304   -11.4 -1.2828 -1.7172   -11 -1.2828 -1.7172   -11 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.2828 -1.7172   -11.4 -1.3696 -1.8469   -11 -1.3696 -1.8469   -11 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.3696 -1.8469   -11.4 -1.4 -2   -11 -1.4 -2   -11 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.2 -2   -11 -1.2 -2   -11 -1.1848 -2.0765   -11.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1848 -2.0765   -11 -1.1848 -2.0765   -11 -1.1414 -2.1414   -11.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1414 -2.1414   -11 -1.1414 -2.1414   -11 -1.0765 -2.1848   -11.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.0765 -2.1848   -11 -1.0765 -2.1848   -11 -1 -2.2   -11.4 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -2.2   -11 -1 -2.2   -11 -0.9235 -2.1848   -11.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.9235 -2.1848   -11 -0.9235 -2.1848   -11 -0.8586 -2.1414   -11.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8586 -2.1414   -11 -0.8586 -2.1414   -11 -0.8152 -2.0765   -11.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8152 -2.0765   -11 -0.8152 -2.0765   -11 -0.8 -2   -11.4 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8 -2   -11 -0.8 -2   -11 -0.8152 -1.9235   -11.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8152 -1.9235   -11 -0.8152 -1.9235   -11 -0.8586 -1.8586   -11.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.8586 -1.8586   -11 -0.8586 -1.8586   -11 -0.9235 -1.8152   -11.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.9235 -1.8152   -11 -0.9235 -1.8152   -11 -1 -1.8   -11.4 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -1.8   -11 -1 -1.8   -11 -1.0765 -1.8152   -11.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.0765 -1.8152   -11 -1.0765 -1.8152   -11 -1.1414 -1.8586   -11.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1414 -1.8586   -11 -1.1414 -1.8586   -11 -1.1848 -1.9235   -11.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.1848 -1.9235   -11 -1.1848 -1.9235   -11 -1.2 -2   -11.4 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.6 -2.4   -11.4 -0.2 -2.6   -11.4 -0.2 -1.4   -11.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -2.6   -11.4 -1.4243 -2.4243   -11.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.6 -2   -11.4 -1.5543 -2.2296   -11.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -2.4   -11.4 -1 -2.6   -11.4 -0.2 -2.6   -11.4 -0.6 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.4243 -2.4243   -11.4 -1 -2.6   -11.4 -1 -2.4   -11.4 -1.4 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.4243 -2.4243   -11.4 -1.4 -2.4   -11.4 -1.4 -2   -11.4 -1.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1 -1.4   -11.4 -1.2296 -1.4457   -11.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -1.6 -2   -11.4 -1.4243 -1.5757   -11.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.2 -1.4   -11.4 -1 -1.4   -11.4 -1 -1.6   -11.4 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -11.4 -0.6 -1.6   -11.4 -0.6 -2   -11.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1 -1.6   -11.4 -1 -1.4   -11.4 -1.4243 -1.5757   -11.4 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -1.4 -2   -11.4 -1.4 -1.6   -11.4 -1.4243 -1.5757   -11.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.2296 -2.5543   -11.6 -1 -2.6   -11.4 -1 -2.6   -11.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.4243 -2.4243   -11.6 -1.2296 -2.5543   -11.4 -1.2296 -2.5543   -11.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.5543 -2.2296   -11.6 -1.4243 -2.4243   -11.4 -1.4243 -2.4243   -11.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.6 -2   -11.6 -1.5543 -2.2296   -11.4 -1.5543 -2.2296   -11.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.5543 -1.7704   -11.6 -1.6 -2   -11.4 -1.6 -2   -11.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.4243 -1.5757   -11.6 -1.5543 -1.7704   -11.4 -1.5543 -1.7704   -11.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.2296 -1.4457   -11.6 -1.4243 -1.5757   -11.4 -1.4243 -1.5757   -11.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1 -1.4   -11.6 -1.2296 -1.4457   -11.4 -1.2296 -1.4457   -11.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.2 -2.6   -11.4 -1 -2.6   -11.6 -1 -2.6   -11.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.4 -0.2 -1.4   -11.6 -0.2 -1.4   -11.6 -1 -1.4   -11.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.5543 -2.2296   -11.6 -1.6 -2   -11.6 -1.55 -1.8   -11.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1 -2.6   -11.6 -1.2296 -2.5543   -11.6 -1.4243 -2.4243   -11.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -0.2 -2.2   -11.6 -1 -2.6   -11.6 -1.5543 -2.2296   -11.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -11.6 -1 -2.6   -11.6 -0.2 -2.2   -11.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1 -1.4   -11.6 -1.5543 -1.7704   -11.6 -1.4243 -1.5757   -11.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -11.6 -1.55 -1.8   -11.6 -1.6 -2   -11.6 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.5543 -1.7704   -11.6 -1 -1.4   -11.6 -0.2 -1.8   -11.6 -1.55 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -11.6 -0.2 -1.8   -11.6 -1 -1.4   -11.6 -0.2 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.1531 -2.3696   -14.6 -1 -2.4   -14.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.2828 -2.2828   -14.6 -1.1531 -2.3696   -14.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.3696 -2.1531   -14.6 -1.2828 -2.2828   -14.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.4 -2   -14.6 -1.3696 -2.1531   -14.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.3696 -1.8469   -14.6 -1.4 -2   -14.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.2828 -1.7172   -14.6 -1.3696 -1.8469   -14.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.1531 -1.6304   -14.6 -1.2828 -1.7172   -14.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -1.6   -14.6 -1.1531 -1.6304   -14.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.8469 -1.6304   -14.6 -1 -1.6   -14.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.7172 -1.7172   -14.6 -0.8469 -1.6304   -14.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.6304 -1.8469   -14.6 -0.7172 -1.7172   -14.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.6 -2   -14.6 -0.6304 -1.8469   -14.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.6304 -2.1531   -14.6 -0.6 -2   -14.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.7172 -2.2828   -14.6 -0.6304 -2.1531   -14.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.8469 -2.3696   -14.6 -0.7172 -2.2828   -14.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2.4   -14.6 -0.8469 -2.3696   -14.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1 -2.2   -14.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.0765 -2.1848   -14.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.1414 -2.1414   -14.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.1848 -2.0765   -14.6 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.2 -2   -14.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.1848 -1.9235   -14.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.1414 -1.8586   -14.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1.0765 -1.8152   -14.6 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -1 -1.8   -14.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.9235 -1.8152   -14.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.8586 -1.8586   -14.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.8152 -1.9235   -14.6 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.8 -2   -14.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.8152 -2.0765   -14.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.8586 -2.1414   -14.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2   -14.6 -0.9235 -2.1848   -14.6 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.4 -2   -15 -1.4 -2   -15 -1.3696 -2.1531   -14.6 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.3696 -2.1531   -15 -1.3696 -2.1531   -15 -1.2828 -2.2828   -14.6 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.2828 -2.2828   -15 -1.2828 -2.2828   -15 -1.1531 -2.3696   -14.6 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1531 -2.3696   -15 -1.1531 -2.3696   -15 -1 -2.4   -14.6 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -2.4   -15 -1 -2.4   -15 -0.8469 -2.3696   -14.6 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8469 -2.3696   -15 -0.8469 -2.3696   -15 -0.7172 -2.2828   -14.6 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.7172 -2.2828   -15 -0.7172 -2.2828   -15 -0.6304 -2.1531   -14.6 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.6304 -2.1531   -15 -0.6304 -2.1531   -15 -0.6 -2   -14.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.6 -2   -15 -0.6 -2   -15 -0.6304 -1.8469   -14.6 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.6304 -1.8469   -15 -0.6304 -1.8469   -15 -0.7172 -1.7172   -14.6 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.7172 -1.7172   -15 -0.7172 -1.7172   -15 -0.8469 -1.6304   -14.6 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8469 -1.6304   -15 -0.8469 -1.6304   -15 -1 -1.6   -14.6 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -1.6   -15 -1 -1.6   -15 -1.1531 -1.6304   -14.6 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1531 -1.6304   -15 -1.1531 -1.6304   -15 -1.2828 -1.7172   -14.6 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.2828 -1.7172   -15 -1.2828 -1.7172   -15 -1.3696 -1.8469   -14.6 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.3696 -1.8469   -15 -1.3696 -1.8469   -15 -1.4 -2   -14.6 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.8469 -2.3696   -15 -1 -2.4   -15 -1 -2.2   -15 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.7172 -2.2828   -15 -0.8469 -2.3696   -15 -0.9235 -2.1848   -15 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.6304 -2.1531   -15 -0.7172 -2.2828   -15 -0.8586 -2.1414   -15 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.6 -2   -15 -0.6304 -2.1531   -15 -0.8152 -2.0765   -15 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.6304 -1.8469   -15 -0.6 -2   -15 -0.8 -2   -15 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.7172 -1.7172   -15 -0.6304 -1.8469   -15 -0.8152 -1.9235   -15 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -0.8469 -1.6304   -15 -0.7172 -1.7172   -15 -0.8586 -1.8586   -15 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1 -1.6   -15 -0.8469 -1.6304   -15 -0.9235 -1.8152   -15 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.1531 -1.6304   -15 -1 -1.6   -15 -1 -1.8   -15 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.2828 -1.7172   -15 -1.1531 -1.6304   -15 -1.0765 -1.8152   -15 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.3696 -1.8469   -15 -1.2828 -1.7172   -15 -1.1414 -1.8586   -15 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.4 -2   -15 -1.3696 -1.8469   -15 -1.1848 -1.9235   -15 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.3696 -2.1531   -15 -1.4 -2   -15 -1.2 -2   -15 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.2828 -2.2828   -15 -1.3696 -2.1531   -15 -1.1848 -2.0765   -15 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1.1531 -2.3696   -15 -1.2828 -2.2828   -15 -1.1414 -2.1414   -15 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -15 -1 -2.4   -15 -1.1531 -2.3696   -15 -1.0765 -2.1848   -15 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.2 -2   -14.6 -1.1848 -2.0765   -15 -1.1848 -2.0765   -15 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1848 -2.0765   -14.6 -1.1414 -2.1414   -15 -1.1414 -2.1414   -15 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1414 -2.1414   -14.6 -1.0765 -2.1848   -15 -1.0765 -2.1848   -15 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.0765 -2.1848   -14.6 -1 -2.2   -15 -1 -2.2   -15 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -2.2   -14.6 -0.9235 -2.1848   -15 -0.9235 -2.1848   -15 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.9235 -2.1848   -14.6 -0.8586 -2.1414   -15 -0.8586 -2.1414   -15 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8586 -2.1414   -14.6 -0.8152 -2.0765   -15 -0.8152 -2.0765   -15 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8152 -2.0765   -14.6 -0.8 -2   -15 -0.8 -2   -15 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8 -2   -14.6 -0.8152 -1.9235   -15 -0.8152 -1.9235   -15 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8152 -1.9235   -14.6 -0.8586 -1.8586   -15 -0.8586 -1.8586   -15 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.8586 -1.8586   -14.6 -0.9235 -1.8152   -15 -0.9235 -1.8152   -15 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.9235 -1.8152   -14.6 -1 -1.8   -15 -1 -1.8   -15 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -1.8   -14.6 -1.0765 -1.8152   -15 -1.0765 -1.8152   -15 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.0765 -1.8152   -14.6 -1.1414 -1.8586   -15 -1.1414 -1.8586   -15 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1414 -1.8586   -14.6 -1.1848 -1.9235   -15 -1.1848 -1.9235   -15 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.1848 -1.9235   -14.6 -1.2 -2   -15 -1.2 -2   -15 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.6 -2.4   -14.6 -0.6 -2   -14.6 -0.2 -1.4   -14.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -2.6   -14.6 -1.2296 -2.5543   -14.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.6 -2   -14.6 -1.4243 -2.4243   -14.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -2.4   -14.6 -0.6 -2.4   -14.6 -0.2 -2.6   -14.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.4243 -2.4243   -14.6 -1.4 -2.4   -14.6 -1 -2.4   -14.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.4243 -2.4243   -14.6 -1.6 -2   -14.6 -1.4 -2   -14.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1 -1.4   -14.6 -1.4243 -1.5757   -14.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -1.6 -2   -14.6 -1.5543 -1.7704   -14.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.2 -1.4   -14.6 -0.6 -1.6   -14.6 -1 -1.6   -14.6 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.6 -0.6 -1.6   -14.6 -0.2 -1.4   -14.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1 -1.6   -14.6 -1.4 -1.6   -14.6 -1.4243 -1.5757   -14.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -1.4 -2   -14.6 -1.6 -2   -14.6 -1.4243 -1.5757   -14.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.2296 -2.5543   -14.6 -1.2296 -2.5543   -14.6 -1 -2.6   -14.4 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.4243 -2.4243   -14.6 -1.4243 -2.4243   -14.6 -1.2296 -2.5543   -14.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.5543 -2.2296   -14.6 -1.5543 -2.2296   -14.6 -1.4243 -2.4243   -14.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.6 -2   -14.6 -1.6 -2   -14.6 -1.5543 -2.2296   -14.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.5543 -1.7704   -14.6 -1.5543 -1.7704   -14.6 -1.6 -2   -14.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.4243 -1.5757   -14.6 -1.4243 -1.5757   -14.6 -1.5543 -1.7704   -14.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.2296 -1.4457   -14.6 -1.2296 -1.4457   -14.6 -1.4243 -1.5757   -14.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1 -1.4   -14.6 -1 -1.4   -14.6 -1.2296 -1.4457   -14.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.2 -2.6   -14.4 -0.2 -2.6   -14.4 -1 -2.6   -14.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.6 -0.2 -1.4   -14.6 -1 -1.4   -14.4 -1 -1.4   -14.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.5543 -2.2296   -14.4 -1.55 -2.2   -14.4 -1.55 -1.8   -14.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1 -2.6   -14.4 -1.5543 -2.2296   -14.4 -1.4243 -2.4243   -14.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -0.2 -2.2   -14.4 -1.55 -2.2   -14.4 -1.5543 -2.2296   -14.4 -1 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -14.4 -1 -2.6   -14.4 -0.2 -2.6   -14.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1 -1.4   -14.4 -1.2296 -1.4457   -14.4 -1.4243 -1.5757   -14.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+TRI ld_black -14.4 -1.55 -1.8   -14.4 -1.5543 -1.7704   -14.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.5543 -1.7704   -14.4 -1.55 -1.8   -14.4 -0.2 -1.8   -14.4 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -14.4 -0.2 -1.8   -14.4 -0.2 -1.4   -14.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -12.8 -0.8 -2.2   -12.8 -0.8 -1.8   -13.2 -0.8 -1.8   -13.2 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -12.8 -1.55 -2.2   -11.6 -1.55 -2.2   -11.6 -1.55 -1.8   -12.8 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -12.8 -1.55 -2.2   -12.8 -1.55 -1.8   -12.8 -0.8 -1.8   -12.8 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -13.2 -1.55 -2.2   -13.2 -1.55 -1.8   -14.4 -1.55 -1.8   -14.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -13.2 -1.55 -2.2   -13.2 -0.8 -2.2   -13.2 -0.8 -1.8   -13.2 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -13.2 -0.8 -1.8   -12.8 -0.8 -1.8   -11.6 -0.2 -1.8   -14.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -14.4 -1.55 -1.8   -13.2 -1.55 -1.8   -13.2 -0.8 -1.8   -14.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -12.8 -0.8 -1.8   -12.8 -1.55 -1.8   -11.6 -1.55 -1.8   -11.6 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -0.2 -2.2   -12.8 -0.8 -2.2   -13.2 -0.8 -2.2   -14.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -13.2 -0.8 -2.2   -13.2 -1.55 -2.2   -14.4 -1.55 -2.2   -14.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -11.6 -1.55 -2.2   -12.8 -1.55 -2.2   -12.8 -0.8 -2.2   -11.6 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7 -0.2 -3   -7 -0.2 -1   -11 -0.2 -1   -11 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -11 0 -1   -7 0 -1   -7 0 -3   -11 0 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -11 0 -3   -7 0 -3   -7 -0.2 -3   -11 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -7 0 -1   -11 0 -1   -11 -0.2 -1   -7 -0.2 -1 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.1531 -2.3696   -7.4 -1.4 -2.4   -7.4 -1 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.2828 -2.2828   -7.4 -1.4 -2.4   -7.4 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.3696 -2.1531   -7.4 -1.4 -2.4   -7.4 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.4 -2   -7.4 -1.4 -2.4   -7.4 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.3696 -1.8469   -7.4 -1.4 -1.6   -7.4 -1.4 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.2828 -1.7172   -7.4 -1.4 -1.6   -7.4 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.1531 -1.6304   -7.4 -1.4 -1.6   -7.4 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -1.6   -7.4 -1.4 -1.6   -7.4 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.8469 -1.6304   -7.4 -0.6 -1.6   -7.4 -1 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.7172 -1.7172   -7.4 -0.6 -1.6   -7.4 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.6304 -1.8469   -7.4 -0.6 -1.6   -7.4 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.6 -2   -7.4 -0.6 -1.6   -7.4 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.6304 -2.1531   -7.4 -0.6 -2.4   -7.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.7172 -2.2828   -7.4 -0.6 -2.4   -7.4 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.8469 -2.3696   -7.4 -0.6 -2.4   -7.4 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2.4   -7.4 -0.6 -2.4   -7.4 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.0765 -2.1848   -7.4 -1 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.1414 -2.1414   -7.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.1848 -2.0765   -7.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.2 -2   -7.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.1848 -1.9235   -7.4 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.1414 -1.8586   -7.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1.0765 -1.8152   -7.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1 -1.8   -7.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.9235 -1.8152   -7.4 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.8586 -1.8586   -7.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.8152 -1.9235   -7.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.8 -2   -7.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.8152 -2.0765   -7.4 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.8586 -2.1414   -7.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -0.9235 -2.1848   -7.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2   -7.4 -1 -2.2   -7.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.4 -2   -7.4 -1.3696 -2.1531   -7 -1.3696 -2.1531   -7 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.3696 -2.1531   -7.4 -1.2828 -2.2828   -7 -1.2828 -2.2828   -7 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.2828 -2.2828   -7.4 -1.1531 -2.3696   -7 -1.1531 -2.3696   -7 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1531 -2.3696   -7.4 -1 -2.4   -7 -1 -2.4   -7 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -2.4   -7.4 -0.8469 -2.3696   -7 -0.8469 -2.3696   -7 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8469 -2.3696   -7.4 -0.7172 -2.2828   -7 -0.7172 -2.2828   -7 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.7172 -2.2828   -7.4 -0.6304 -2.1531   -7 -0.6304 -2.1531   -7 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.6304 -2.1531   -7.4 -0.6 -2   -7 -0.6 -2   -7 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.6 -2   -7.4 -0.6304 -1.8469   -7 -0.6304 -1.8469   -7 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.6304 -1.8469   -7.4 -0.7172 -1.7172   -7 -0.7172 -1.7172   -7 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.7172 -1.7172   -7.4 -0.8469 -1.6304   -7 -0.8469 -1.6304   -7 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8469 -1.6304   -7.4 -1 -1.6   -7 -1 -1.6   -7 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -1.6   -7.4 -1.1531 -1.6304   -7 -1.1531 -1.6304   -7 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1531 -1.6304   -7.4 -1.2828 -1.7172   -7 -1.2828 -1.7172   -7 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.2828 -1.7172   -7.4 -1.3696 -1.8469   -7 -1.3696 -1.8469   -7 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.3696 -1.8469   -7.4 -1.4 -2   -7 -1.4 -2   -7 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.2 -2   -7 -1.2 -2   -7 -1.1848 -2.0765   -7.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1848 -2.0765   -7 -1.1848 -2.0765   -7 -1.1414 -2.1414   -7.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1414 -2.1414   -7 -1.1414 -2.1414   -7 -1.0765 -2.1848   -7.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.0765 -2.1848   -7 -1.0765 -2.1848   -7 -1 -2.2   -7.4 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -2.2   -7 -1 -2.2   -7 -0.9235 -2.1848   -7.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.9235 -2.1848   -7 -0.9235 -2.1848   -7 -0.8586 -2.1414   -7.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8586 -2.1414   -7 -0.8586 -2.1414   -7 -0.8152 -2.0765   -7.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8152 -2.0765   -7 -0.8152 -2.0765   -7 -0.8 -2   -7.4 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8 -2   -7 -0.8 -2   -7 -0.8152 -1.9235   -7.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8152 -1.9235   -7 -0.8152 -1.9235   -7 -0.8586 -1.8586   -7.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.8586 -1.8586   -7 -0.8586 -1.8586   -7 -0.9235 -1.8152   -7.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.9235 -1.8152   -7 -0.9235 -1.8152   -7 -1 -1.8   -7.4 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -1.8   -7 -1 -1.8   -7 -1.0765 -1.8152   -7.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.0765 -1.8152   -7 -1.0765 -1.8152   -7 -1.1414 -1.8586   -7.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1414 -1.8586   -7 -1.1414 -1.8586   -7 -1.1848 -1.9235   -7.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.1848 -1.9235   -7 -1.1848 -1.9235   -7 -1.2 -2   -7.4 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.6 -2.4   -7.4 -0.2 -2.6   -7.4 -0.2 -1.4   -7.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -2.6   -7.4 -1.4243 -2.4243   -7.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.6 -2   -7.4 -1.5543 -2.2296   -7.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -2.4   -7.4 -1 -2.6   -7.4 -0.2 -2.6   -7.4 -0.6 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.4243 -2.4243   -7.4 -1 -2.6   -7.4 -1 -2.4   -7.4 -1.4 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.4243 -2.4243   -7.4 -1.4 -2.4   -7.4 -1.4 -2   -7.4 -1.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1 -1.4   -7.4 -1.2296 -1.4457   -7.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -1.6 -2   -7.4 -1.4243 -1.5757   -7.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.2 -1.4   -7.4 -1 -1.4   -7.4 -1 -1.6   -7.4 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -7.4 -0.6 -1.6   -7.4 -0.6 -2   -7.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1 -1.6   -7.4 -1 -1.4   -7.4 -1.4243 -1.5757   -7.4 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -1.4 -2   -7.4 -1.4 -1.6   -7.4 -1.4243 -1.5757   -7.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.2296 -2.5543   -7.6 -1 -2.6   -7.4 -1 -2.6   -7.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.4243 -2.4243   -7.6 -1.2296 -2.5543   -7.4 -1.2296 -2.5543   -7.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.5543 -2.2296   -7.6 -1.4243 -2.4243   -7.4 -1.4243 -2.4243   -7.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.6 -2   -7.6 -1.5543 -2.2296   -7.4 -1.5543 -2.2296   -7.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.5543 -1.7704   -7.6 -1.6 -2   -7.4 -1.6 -2   -7.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.4243 -1.5757   -7.6 -1.5543 -1.7704   -7.4 -1.5543 -1.7704   -7.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.2296 -1.4457   -7.6 -1.4243 -1.5757   -7.4 -1.4243 -1.5757   -7.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1 -1.4   -7.6 -1.2296 -1.4457   -7.4 -1.2296 -1.4457   -7.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.2 -2.6   -7.4 -1 -2.6   -7.6 -1 -2.6   -7.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.4 -0.2 -1.4   -7.6 -0.2 -1.4   -7.6 -1 -1.4   -7.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.5543 -2.2296   -7.6 -1.6 -2   -7.6 -1.55 -1.8   -7.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1 -2.6   -7.6 -1.2296 -2.5543   -7.6 -1.4243 -2.4243   -7.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -0.2 -2.2   -7.6 -1 -2.6   -7.6 -1.5543 -2.2296   -7.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -7.6 -1 -2.6   -7.6 -0.2 -2.2   -7.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1 -1.4   -7.6 -1.5543 -1.7704   -7.6 -1.4243 -1.5757   -7.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -7.6 -1.55 -1.8   -7.6 -1.6 -2   -7.6 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.5543 -1.7704   -7.6 -1 -1.4   -7.6 -0.2 -1.8   -7.6 -1.55 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -7.6 -0.2 -1.8   -7.6 -1 -1.4   -7.6 -0.2 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.1531 -2.3696   -10.6 -1 -2.4   -10.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.2828 -2.2828   -10.6 -1.1531 -2.3696   -10.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.3696 -2.1531   -10.6 -1.2828 -2.2828   -10.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.4 -2   -10.6 -1.3696 -2.1531   -10.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.3696 -1.8469   -10.6 -1.4 -2   -10.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.2828 -1.7172   -10.6 -1.3696 -1.8469   -10.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.1531 -1.6304   -10.6 -1.2828 -1.7172   -10.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -1.6   -10.6 -1.1531 -1.6304   -10.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.8469 -1.6304   -10.6 -1 -1.6   -10.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.7172 -1.7172   -10.6 -0.8469 -1.6304   -10.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.6304 -1.8469   -10.6 -0.7172 -1.7172   -10.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.6 -2   -10.6 -0.6304 -1.8469   -10.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.6304 -2.1531   -10.6 -0.6 -2   -10.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.7172 -2.2828   -10.6 -0.6304 -2.1531   -10.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.8469 -2.3696   -10.6 -0.7172 -2.2828   -10.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2.4   -10.6 -0.8469 -2.3696   -10.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1 -2.2   -10.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.0765 -2.1848   -10.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.1414 -2.1414   -10.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.1848 -2.0765   -10.6 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.2 -2   -10.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.1848 -1.9235   -10.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.1414 -1.8586   -10.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1.0765 -1.8152   -10.6 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -1 -1.8   -10.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.9235 -1.8152   -10.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.8586 -1.8586   -10.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.8152 -1.9235   -10.6 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.8 -2   -10.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.8152 -2.0765   -10.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.8586 -2.1414   -10.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2   -10.6 -0.9235 -2.1848   -10.6 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.4 -2   -11 -1.4 -2   -11 -1.3696 -2.1531   -10.6 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.3696 -2.1531   -11 -1.3696 -2.1531   -11 -1.2828 -2.2828   -10.6 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.2828 -2.2828   -11 -1.2828 -2.2828   -11 -1.1531 -2.3696   -10.6 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1531 -2.3696   -11 -1.1531 -2.3696   -11 -1 -2.4   -10.6 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -2.4   -11 -1 -2.4   -11 -0.8469 -2.3696   -10.6 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8469 -2.3696   -11 -0.8469 -2.3696   -11 -0.7172 -2.2828   -10.6 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.7172 -2.2828   -11 -0.7172 -2.2828   -11 -0.6304 -2.1531   -10.6 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.6304 -2.1531   -11 -0.6304 -2.1531   -11 -0.6 -2   -10.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.6 -2   -11 -0.6 -2   -11 -0.6304 -1.8469   -10.6 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.6304 -1.8469   -11 -0.6304 -1.8469   -11 -0.7172 -1.7172   -10.6 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.7172 -1.7172   -11 -0.7172 -1.7172   -11 -0.8469 -1.6304   -10.6 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8469 -1.6304   -11 -0.8469 -1.6304   -11 -1 -1.6   -10.6 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -1.6   -11 -1 -1.6   -11 -1.1531 -1.6304   -10.6 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1531 -1.6304   -11 -1.1531 -1.6304   -11 -1.2828 -1.7172   -10.6 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.2828 -1.7172   -11 -1.2828 -1.7172   -11 -1.3696 -1.8469   -10.6 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.3696 -1.8469   -11 -1.3696 -1.8469   -11 -1.4 -2   -10.6 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.2 -2   -10.6 -1.1848 -2.0765   -11 -1.1848 -2.0765   -11 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1848 -2.0765   -10.6 -1.1414 -2.1414   -11 -1.1414 -2.1414   -11 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1414 -2.1414   -10.6 -1.0765 -2.1848   -11 -1.0765 -2.1848   -11 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.0765 -2.1848   -10.6 -1 -2.2   -11 -1 -2.2   -11 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -2.2   -10.6 -0.9235 -2.1848   -11 -0.9235 -2.1848   -11 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.9235 -2.1848   -10.6 -0.8586 -2.1414   -11 -0.8586 -2.1414   -11 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8586 -2.1414   -10.6 -0.8152 -2.0765   -11 -0.8152 -2.0765   -11 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8152 -2.0765   -10.6 -0.8 -2   -11 -0.8 -2   -11 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8 -2   -10.6 -0.8152 -1.9235   -11 -0.8152 -1.9235   -11 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8152 -1.9235   -10.6 -0.8586 -1.8586   -11 -0.8586 -1.8586   -11 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.8586 -1.8586   -10.6 -0.9235 -1.8152   -11 -0.9235 -1.8152   -11 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.9235 -1.8152   -10.6 -1 -1.8   -11 -1 -1.8   -11 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -1.8   -10.6 -1.0765 -1.8152   -11 -1.0765 -1.8152   -11 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.0765 -1.8152   -10.6 -1.1414 -1.8586   -11 -1.1414 -1.8586   -11 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1414 -1.8586   -10.6 -1.1848 -1.9235   -11 -1.1848 -1.9235   -11 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.1848 -1.9235   -10.6 -1.2 -2   -11 -1.2 -2   -11 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.6 -2.4   -10.6 -0.6 -2   -10.6 -0.2 -1.4   -10.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -2.6   -10.6 -1.2296 -2.5543   -10.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.6 -2   -10.6 -1.4243 -2.4243   -10.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -2.4   -10.6 -0.6 -2.4   -10.6 -0.2 -2.6   -10.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.4243 -2.4243   -10.6 -1.4 -2.4   -10.6 -1 -2.4   -10.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.4243 -2.4243   -10.6 -1.6 -2   -10.6 -1.4 -2   -10.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1 -1.4   -10.6 -1.4243 -1.5757   -10.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -1.6 -2   -10.6 -1.5543 -1.7704   -10.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.2 -1.4   -10.6 -0.6 -1.6   -10.6 -1 -1.6   -10.6 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.6 -0.6 -1.6   -10.6 -0.2 -1.4   -10.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1 -1.6   -10.6 -1.4 -1.6   -10.6 -1.4243 -1.5757   -10.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -1.4 -2   -10.6 -1.6 -2   -10.6 -1.4243 -1.5757   -10.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.2296 -2.5543   -10.6 -1.2296 -2.5543   -10.6 -1 -2.6   -10.4 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.4243 -2.4243   -10.6 -1.4243 -2.4243   -10.6 -1.2296 -2.5543   -10.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.5543 -2.2296   -10.6 -1.5543 -2.2296   -10.6 -1.4243 -2.4243   -10.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.6 -2   -10.6 -1.6 -2   -10.6 -1.5543 -2.2296   -10.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.5543 -1.7704   -10.6 -1.5543 -1.7704   -10.6 -1.6 -2   -10.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.4243 -1.5757   -10.6 -1.4243 -1.5757   -10.6 -1.5543 -1.7704   -10.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.2296 -1.4457   -10.6 -1.2296 -1.4457   -10.6 -1.4243 -1.5757   -10.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1 -1.4   -10.6 -1 -1.4   -10.6 -1.2296 -1.4457   -10.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.2 -2.6   -10.4 -0.2 -2.6   -10.4 -1 -2.6   -10.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.6 -0.2 -1.4   -10.6 -1 -1.4   -10.4 -1 -1.4   -10.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.5543 -2.2296   -10.4 -1.55 -2.2   -10.4 -1.55 -1.8   -10.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1 -2.6   -10.4 -1.5543 -2.2296   -10.4 -1.4243 -2.4243   -10.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -0.2 -2.2   -10.4 -1.55 -2.2   -10.4 -1.5543 -2.2296   -10.4 -1 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -10.4 -1 -2.6   -10.4 -0.2 -2.6   -10.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1 -1.4   -10.4 -1.2296 -1.4457   -10.4 -1.4243 -1.5757   -10.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+TRI ld_black -10.4 -1.55 -1.8   -10.4 -1.5543 -1.7704   -10.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.5543 -1.7704   -10.4 -1.55 -1.8   -10.4 -0.2 -1.8   -10.4 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -10.4 -0.2 -1.8   -10.4 -0.2 -1.4   -10.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -8.8 -0.8 -2.2   -8.8 -0.8 -1.8   -9.2 -0.8 -1.8   -9.2 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -8.8 -1.55 -2.2   -7.6 -1.55 -2.2   -7.6 -1.55 -1.8   -8.8 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -8.8 -1.55 -2.2   -8.8 -1.55 -1.8   -8.8 -0.8 -1.8   -8.8 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -9.2 -1.55 -2.2   -9.2 -1.55 -1.8   -10.4 -1.55 -1.8   -10.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -9.2 -1.55 -2.2   -9.2 -0.8 -2.2   -9.2 -0.8 -1.8   -9.2 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -9.2 -0.8 -1.8   -8.8 -0.8 -1.8   -7.6 -0.2 -1.8   -10.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -10.4 -1.55 -1.8   -9.2 -1.55 -1.8   -9.2 -0.8 -1.8   -10.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -8.8 -0.8 -1.8   -8.8 -1.55 -1.8   -7.6 -1.55 -1.8   -7.6 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -0.2 -2.2   -8.8 -0.8 -2.2   -9.2 -0.8 -2.2   -10.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -9.2 -0.8 -2.2   -9.2 -1.55 -2.2   -10.4 -1.55 -2.2   -10.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -7.6 -1.55 -2.2   -8.8 -1.55 -2.2   -8.8 -0.8 -2.2   -7.6 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3 -0.2 -3   -3 -0.2 -1   -7 -0.2 -1   -7 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -7 0 -1   -3 0 -1   -3 0 -3   -7 0 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -7 0 -3   -3 0 -3   -3 -0.2 -3   -7 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -3 0 -1   -7 0 -1   -7 -0.2 -1   -3 -0.2 -1 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.1531 -2.3696   -3.4 -1.4 -2.4   -3.4 -1 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.2828 -2.2828   -3.4 -1.4 -2.4   -3.4 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.3696 -2.1531   -3.4 -1.4 -2.4   -3.4 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.4 -2   -3.4 -1.4 -2.4   -3.4 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.3696 -1.8469   -3.4 -1.4 -1.6   -3.4 -1.4 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.2828 -1.7172   -3.4 -1.4 -1.6   -3.4 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.1531 -1.6304   -3.4 -1.4 -1.6   -3.4 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -1.6   -3.4 -1.4 -1.6   -3.4 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.8469 -1.6304   -3.4 -0.6 -1.6   -3.4 -1 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.7172 -1.7172   -3.4 -0.6 -1.6   -3.4 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.6304 -1.8469   -3.4 -0.6 -1.6   -3.4 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.6 -2   -3.4 -0.6 -1.6   -3.4 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.6304 -2.1531   -3.4 -0.6 -2.4   -3.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.7172 -2.2828   -3.4 -0.6 -2.4   -3.4 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.8469 -2.3696   -3.4 -0.6 -2.4   -3.4 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2.4   -3.4 -0.6 -2.4   -3.4 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.0765 -2.1848   -3.4 -1 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.1414 -2.1414   -3.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.1848 -2.0765   -3.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.2 -2   -3.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.1848 -1.9235   -3.4 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.1414 -1.8586   -3.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1.0765 -1.8152   -3.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1 -1.8   -3.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.9235 -1.8152   -3.4 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.8586 -1.8586   -3.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.8152 -1.9235   -3.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.8 -2   -3.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.8152 -2.0765   -3.4 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.8586 -2.1414   -3.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -0.9235 -2.1848   -3.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2   -3.4 -1 -2.2   -3.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.4 -2   -3.4 -1.3696 -2.1531   -3 -1.3696 -2.1531   -3 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.3696 -2.1531   -3.4 -1.2828 -2.2828   -3 -1.2828 -2.2828   -3 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.2828 -2.2828   -3.4 -1.1531 -2.3696   -3 -1.1531 -2.3696   -3 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1531 -2.3696   -3.4 -1 -2.4   -3 -1 -2.4   -3 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -2.4   -3.4 -0.8469 -2.3696   -3 -0.8469 -2.3696   -3 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8469 -2.3696   -3.4 -0.7172 -2.2828   -3 -0.7172 -2.2828   -3 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.7172 -2.2828   -3.4 -0.6304 -2.1531   -3 -0.6304 -2.1531   -3 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.6304 -2.1531   -3.4 -0.6 -2   -3 -0.6 -2   -3 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.6 -2   -3.4 -0.6304 -1.8469   -3 -0.6304 -1.8469   -3 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.6304 -1.8469   -3.4 -0.7172 -1.7172   -3 -0.7172 -1.7172   -3 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.7172 -1.7172   -3.4 -0.8469 -1.6304   -3 -0.8469 -1.6304   -3 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8469 -1.6304   -3.4 -1 -1.6   -3 -1 -1.6   -3 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -1.6   -3.4 -1.1531 -1.6304   -3 -1.1531 -1.6304   -3 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1531 -1.6304   -3.4 -1.2828 -1.7172   -3 -1.2828 -1.7172   -3 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.2828 -1.7172   -3.4 -1.3696 -1.8469   -3 -1.3696 -1.8469   -3 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.3696 -1.8469   -3.4 -1.4 -2   -3 -1.4 -2   -3 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.2 -2   -3 -1.2 -2   -3 -1.1848 -2.0765   -3.4 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1848 -2.0765   -3 -1.1848 -2.0765   -3 -1.1414 -2.1414   -3.4 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1414 -2.1414   -3 -1.1414 -2.1414   -3 -1.0765 -2.1848   -3.4 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.0765 -2.1848   -3 -1.0765 -2.1848   -3 -1 -2.2   -3.4 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -2.2   -3 -1 -2.2   -3 -0.9235 -2.1848   -3.4 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.9235 -2.1848   -3 -0.9235 -2.1848   -3 -0.8586 -2.1414   -3.4 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8586 -2.1414   -3 -0.8586 -2.1414   -3 -0.8152 -2.0765   -3.4 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8152 -2.0765   -3 -0.8152 -2.0765   -3 -0.8 -2   -3.4 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8 -2   -3 -0.8 -2   -3 -0.8152 -1.9235   -3.4 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8152 -1.9235   -3 -0.8152 -1.9235   -3 -0.8586 -1.8586   -3.4 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.8586 -1.8586   -3 -0.8586 -1.8586   -3 -0.9235 -1.8152   -3.4 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.9235 -1.8152   -3 -0.9235 -1.8152   -3 -1 -1.8   -3.4 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -1.8   -3 -1 -1.8   -3 -1.0765 -1.8152   -3.4 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.0765 -1.8152   -3 -1.0765 -1.8152   -3 -1.1414 -1.8586   -3.4 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1414 -1.8586   -3 -1.1414 -1.8586   -3 -1.1848 -1.9235   -3.4 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.1848 -1.9235   -3 -1.1848 -1.9235   -3 -1.2 -2   -3.4 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.6 -2.4   -3.4 -0.2 -2.6   -3.4 -0.2 -1.4   -3.4 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -2.6   -3.4 -1.4243 -2.4243   -3.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.6 -2   -3.4 -1.5543 -2.2296   -3.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -2.4   -3.4 -1 -2.6   -3.4 -0.2 -2.6   -3.4 -0.6 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.4243 -2.4243   -3.4 -1 -2.6   -3.4 -1 -2.4   -3.4 -1.4 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.4243 -2.4243   -3.4 -1.4 -2.4   -3.4 -1.4 -2   -3.4 -1.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1 -1.4   -3.4 -1.2296 -1.4457   -3.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -1.6 -2   -3.4 -1.4243 -1.5757   -3.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.2 -1.4   -3.4 -1 -1.4   -3.4 -1 -1.6   -3.4 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -3.4 -0.6 -1.6   -3.4 -0.6 -2   -3.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1 -1.6   -3.4 -1 -1.4   -3.4 -1.4243 -1.5757   -3.4 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -1.4 -2   -3.4 -1.4 -1.6   -3.4 -1.4243 -1.5757   -3.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.2296 -2.5543   -3.6 -1 -2.6   -3.4 -1 -2.6   -3.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.4243 -2.4243   -3.6 -1.2296 -2.5543   -3.4 -1.2296 -2.5543   -3.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.5543 -2.2296   -3.6 -1.4243 -2.4243   -3.4 -1.4243 -2.4243   -3.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.6 -2   -3.6 -1.5543 -2.2296   -3.4 -1.5543 -2.2296   -3.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.5543 -1.7704   -3.6 -1.6 -2   -3.4 -1.6 -2   -3.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.4243 -1.5757   -3.6 -1.5543 -1.7704   -3.4 -1.5543 -1.7704   -3.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.2296 -1.4457   -3.6 -1.4243 -1.5757   -3.4 -1.4243 -1.5757   -3.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1 -1.4   -3.6 -1.2296 -1.4457   -3.4 -1.2296 -1.4457   -3.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.2 -2.6   -3.4 -1 -2.6   -3.6 -1 -2.6   -3.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.4 -0.2 -1.4   -3.6 -0.2 -1.4   -3.6 -1 -1.4   -3.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.5543 -2.2296   -3.6 -1.6 -2   -3.6 -1.55 -1.8   -3.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1 -2.6   -3.6 -1.2296 -2.5543   -3.6 -1.4243 -2.4243   -3.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -0.2 -2.2   -3.6 -1 -2.6   -3.6 -1.5543 -2.2296   -3.6 -1.55 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black -3.6 -1 -2.6   -3.6 -0.2 -2.2   -3.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1 -1.4   -3.6 -1.5543 -1.7704   -3.6 -1.4243 -1.5757   -3.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -3.6 -1.55 -1.8   -3.6 -1.6 -2   -3.6 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.5543 -1.7704   -3.6 -1 -1.4   -3.6 -0.2 -1.8   -3.6 -1.55 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -3.6 -0.2 -1.8   -3.6 -1 -1.4   -3.6 -0.2 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.1531 -2.3696   -6.6 -1 -2.4   -6.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.2828 -2.2828   -6.6 -1.1531 -2.3696   -6.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.3696 -2.1531   -6.6 -1.2828 -2.2828   -6.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.4 -2   -6.6 -1.3696 -2.1531   -6.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.3696 -1.8469   -6.6 -1.4 -2   -6.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.2828 -1.7172   -6.6 -1.3696 -1.8469   -6.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.1531 -1.6304   -6.6 -1.2828 -1.7172   -6.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -1.6   -6.6 -1.1531 -1.6304   -6.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.8469 -1.6304   -6.6 -1 -1.6   -6.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.7172 -1.7172   -6.6 -0.8469 -1.6304   -6.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.6304 -1.8469   -6.6 -0.7172 -1.7172   -6.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.6 -2   -6.6 -0.6304 -1.8469   -6.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.6304 -2.1531   -6.6 -0.6 -2   -6.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.7172 -2.2828   -6.6 -0.6304 -2.1531   -6.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.8469 -2.3696   -6.6 -0.7172 -2.2828   -6.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2.4   -6.6 -0.8469 -2.3696   -6.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1 -2.2   -6.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.0765 -2.1848   -6.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.1414 -2.1414   -6.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.1848 -2.0765   -6.6 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.2 -2   -6.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.1848 -1.9235   -6.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.1414 -1.8586   -6.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1.0765 -1.8152   -6.6 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -1 -1.8   -6.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.9235 -1.8152   -6.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.8586 -1.8586   -6.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.8152 -1.9235   -6.6 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.8 -2   -6.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.8152 -2.0765   -6.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.8586 -2.1414   -6.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2   -6.6 -0.9235 -2.1848   -6.6 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.4 -2   -7 -1.4 -2   -7 -1.3696 -2.1531   -6.6 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.3696 -2.1531   -7 -1.3696 -2.1531   -7 -1.2828 -2.2828   -6.6 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.2828 -2.2828   -7 -1.2828 -2.2828   -7 -1.1531 -2.3696   -6.6 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1531 -2.3696   -7 -1.1531 -2.3696   -7 -1 -2.4   -6.6 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -2.4   -7 -1 -2.4   -7 -0.8469 -2.3696   -6.6 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8469 -2.3696   -7 -0.8469 -2.3696   -7 -0.7172 -2.2828   -6.6 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.7172 -2.2828   -7 -0.7172 -2.2828   -7 -0.6304 -2.1531   -6.6 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.6304 -2.1531   -7 -0.6304 -2.1531   -7 -0.6 -2   -6.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.6 -2   -7 -0.6 -2   -7 -0.6304 -1.8469   -6.6 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.6304 -1.8469   -7 -0.6304 -1.8469   -7 -0.7172 -1.7172   -6.6 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.7172 -1.7172   -7 -0.7172 -1.7172   -7 -0.8469 -1.6304   -6.6 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8469 -1.6304   -7 -0.8469 -1.6304   -7 -1 -1.6   -6.6 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -1.6   -7 -1 -1.6   -7 -1.1531 -1.6304   -6.6 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1531 -1.6304   -7 -1.1531 -1.6304   -7 -1.2828 -1.7172   -6.6 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.2828 -1.7172   -7 -1.2828 -1.7172   -7 -1.3696 -1.8469   -6.6 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.3696 -1.8469   -7 -1.3696 -1.8469   -7 -1.4 -2   -6.6 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.2 -2   -6.6 -1.1848 -2.0765   -7 -1.1848 -2.0765   -7 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1848 -2.0765   -6.6 -1.1414 -2.1414   -7 -1.1414 -2.1414   -7 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1414 -2.1414   -6.6 -1.0765 -2.1848   -7 -1.0765 -2.1848   -7 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.0765 -2.1848   -6.6 -1 -2.2   -7 -1 -2.2   -7 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -2.2   -6.6 -0.9235 -2.1848   -7 -0.9235 -2.1848   -7 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.9235 -2.1848   -6.6 -0.8586 -2.1414   -7 -0.8586 -2.1414   -7 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8586 -2.1414   -6.6 -0.8152 -2.0765   -7 -0.8152 -2.0765   -7 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8152 -2.0765   -6.6 -0.8 -2   -7 -0.8 -2   -7 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8 -2   -6.6 -0.8152 -1.9235   -7 -0.8152 -1.9235   -7 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8152 -1.9235   -6.6 -0.8586 -1.8586   -7 -0.8586 -1.8586   -7 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.8586 -1.8586   -6.6 -0.9235 -1.8152   -7 -0.9235 -1.8152   -7 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.9235 -1.8152   -6.6 -1 -1.8   -7 -1 -1.8   -7 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -1.8   -6.6 -1.0765 -1.8152   -7 -1.0765 -1.8152   -7 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.0765 -1.8152   -6.6 -1.1414 -1.8586   -7 -1.1414 -1.8586   -7 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1414 -1.8586   -6.6 -1.1848 -1.9235   -7 -1.1848 -1.9235   -7 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.1848 -1.9235   -6.6 -1.2 -2   -7 -1.2 -2   -7 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.6 -2.4   -6.6 -0.6 -2   -6.6 -0.2 -1.4   -6.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -2.6   -6.6 -1.2296 -2.5543   -6.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.6 -2   -6.6 -1.4243 -2.4243   -6.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -2.4   -6.6 -0.6 -2.4   -6.6 -0.2 -2.6   -6.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.4243 -2.4243   -6.6 -1.4 -2.4   -6.6 -1 -2.4   -6.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.4243 -2.4243   -6.6 -1.6 -2   -6.6 -1.4 -2   -6.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1 -1.4   -6.6 -1.4243 -1.5757   -6.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -1.6 -2   -6.6 -1.5543 -1.7704   -6.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.2 -1.4   -6.6 -0.6 -1.6   -6.6 -1 -1.6   -6.6 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.6 -0.6 -1.6   -6.6 -0.2 -1.4   -6.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1 -1.6   -6.6 -1.4 -1.6   -6.6 -1.4243 -1.5757   -6.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -1.4 -2   -6.6 -1.6 -2   -6.6 -1.4243 -1.5757   -6.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.2296 -2.5543   -6.6 -1.2296 -2.5543   -6.6 -1 -2.6   -6.4 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.4243 -2.4243   -6.6 -1.4243 -2.4243   -6.6 -1.2296 -2.5543   -6.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.5543 -2.2296   -6.6 -1.5543 -2.2296   -6.6 -1.4243 -2.4243   -6.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.6 -2   -6.6 -1.6 -2   -6.6 -1.5543 -2.2296   -6.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.5543 -1.7704   -6.6 -1.5543 -1.7704   -6.6 -1.6 -2   -6.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.4243 -1.5757   -6.6 -1.4243 -1.5757   -6.6 -1.5543 -1.7704   -6.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.2296 -1.4457   -6.6 -1.2296 -1.4457   -6.6 -1.4243 -1.5757   -6.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1 -1.4   -6.6 -1 -1.4   -6.6 -1.2296 -1.4457   -6.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.2 -2.6   -6.4 -0.2 -2.6   -6.4 -1 -2.6   -6.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.6 -0.2 -1.4   -6.6 -1 -1.4   -6.4 -1 -1.4   -6.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.5543 -2.2296   -6.4 -1.55 -2.2   -6.4 -1.55 -1.8   -6.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1 -2.6   -6.4 -1.5543 -2.2296   -6.4 -1.4243 -2.4243   -6.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -0.2 -2.2   -6.4 -1.55 -2.2   -6.4 -1.5543 -2.2296   -6.4 -1 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -6.4 -1 -2.6   -6.4 -0.2 -2.6   -6.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1 -1.4   -6.4 -1.2296 -1.4457   -6.4 -1.4243 -1.5757   -6.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+TRI ld_black -6.4 -1.55 -1.8   -6.4 -1.5543 -1.7704   -6.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.5543 -1.7704   -6.4 -1.55 -1.8   -6.4 -0.2 -1.8   -6.4 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -6.4 -0.2 -1.8   -6.4 -0.2 -1.4   -6.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -4.8 -0.8 -2.2   -4.8 -0.8 -1.8   -5.2 -0.8 -1.8   -5.2 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -4.8 -1.55 -2.2   -3.6 -1.55 -2.2   -3.6 -1.55 -1.8   -4.8 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -4.8 -1.55 -2.2   -4.8 -1.55 -1.8   -4.8 -0.8 -1.8   -4.8 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -5.2 -1.55 -2.2   -5.2 -1.55 -1.8   -6.4 -1.55 -1.8   -6.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -5.2 -1.55 -2.2   -5.2 -0.8 -2.2   -5.2 -0.8 -1.8   -5.2 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -5.2 -0.8 -1.8   -4.8 -0.8 -1.8   -3.6 -0.2 -1.8   -6.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -6.4 -1.55 -1.8   -5.2 -1.55 -1.8   -5.2 -0.8 -1.8   -6.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -4.8 -0.8 -1.8   -4.8 -1.55 -1.8   -3.6 -1.55 -1.8   -3.6 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -0.2 -2.2   -4.8 -0.8 -2.2   -5.2 -0.8 -2.2   -6.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -5.2 -0.8 -2.2   -5.2 -1.55 -2.2   -6.4 -1.55 -2.2   -6.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -3.6 -1.55 -2.2   -4.8 -1.55 -2.2   -4.8 -0.8 -2.2   -3.6 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.2 -3   1 -0.2 -1   -3 -0.2 -1   -3 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -3 0 -1   1 0 -1   1 0 -3   -3 0 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black -3 0 -3   1 0 -3   1 -0.2 -3   -3 -0.2 -3 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 0 -1   -3 0 -1   -3 -0.2 -1   1 -0.2 -1 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 0 -3   1 0 -1   1 -0.2 -1   1 -0.2 -3 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.1531 -2.3696   0.6 -1.4 -2.4   0.6 -1 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.2828 -2.2828   0.6 -1.4 -2.4   0.6 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.3696 -2.1531   0.6 -1.4 -2.4   0.6 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.4 -2   0.6 -1.4 -2.4   0.6 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.3696 -1.8469   0.6 -1.4 -1.6   0.6 -1.4 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.2828 -1.7172   0.6 -1.4 -1.6   0.6 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.1531 -1.6304   0.6 -1.4 -1.6   0.6 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -1.6   0.6 -1.4 -1.6   0.6 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.8469 -1.6304   0.6 -0.6 -1.6   0.6 -1 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.7172 -1.7172   0.6 -0.6 -1.6   0.6 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.6304 -1.8469   0.6 -0.6 -1.6   0.6 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.6 -2   0.6 -0.6 -1.6   0.6 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.6304 -2.1531   0.6 -0.6 -2.4   0.6 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.7172 -2.2828   0.6 -0.6 -2.4   0.6 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.8469 -2.3696   0.6 -0.6 -2.4   0.6 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2.4   0.6 -0.6 -2.4   0.6 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.0765 -2.1848   0.6 -1 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.1414 -2.1414   0.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.1848 -2.0765   0.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.2 -2   0.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.1848 -1.9235   0.6 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.1414 -1.8586   0.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1.0765 -1.8152   0.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1 -1.8   0.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.9235 -1.8152   0.6 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.8586 -1.8586   0.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.8152 -1.9235   0.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.8 -2   0.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.8152 -2.0765   0.6 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.8586 -2.1414   0.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -0.9235 -2.1848   0.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2   0.6 -1 -2.2   0.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.4 -2   0.6 -1.3696 -2.1531   1 -1.3696 -2.1531   1 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.3696 -2.1531   0.6 -1.2828 -2.2828   1 -1.2828 -2.2828   1 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.2828 -2.2828   0.6 -1.1531 -2.3696   1 -1.1531 -2.3696   1 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1531 -2.3696   0.6 -1 -2.4   1 -1 -2.4   1 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -2.4   0.6 -0.8469 -2.3696   1 -0.8469 -2.3696   1 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8469 -2.3696   0.6 -0.7172 -2.2828   1 -0.7172 -2.2828   1 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.7172 -2.2828   0.6 -0.6304 -2.1531   1 -0.6304 -2.1531   1 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.6304 -2.1531   0.6 -0.6 -2   1 -0.6 -2   1 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.6 -2   0.6 -0.6304 -1.8469   1 -0.6304 -1.8469   1 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.6304 -1.8469   0.6 -0.7172 -1.7172   1 -0.7172 -1.7172   1 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.7172 -1.7172   0.6 -0.8469 -1.6304   1 -0.8469 -1.6304   1 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8469 -1.6304   0.6 -1 -1.6   1 -1 -1.6   1 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -1.6   0.6 -1.1531 -1.6304   1 -1.1531 -1.6304   1 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1531 -1.6304   0.6 -1.2828 -1.7172   1 -1.2828 -1.7172   1 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.2828 -1.7172   0.6 -1.3696 -1.8469   1 -1.3696 -1.8469   1 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.3696 -1.8469   0.6 -1.4 -2   1 -1.4 -2   1 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.8469 -2.3696   1 -0.9235 -2.1848   1 -1 -2.2   1 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.7172 -2.2828   1 -0.8586 -2.1414   1 -0.9235 -2.1848   1 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.6304 -2.1531   1 -0.8152 -2.0765   1 -0.8586 -2.1414   1 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.6 -2   1 -0.8 -2   1 -0.8152 -2.0765   1 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.6304 -1.8469   1 -0.8152 -1.9235   1 -0.8 -2   1 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.7172 -1.7172   1 -0.8586 -1.8586   1 -0.8152 -1.9235   1 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -0.8469 -1.6304   1 -0.9235 -1.8152   1 -0.8586 -1.8586   1 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1 -1.6   1 -1 -1.8   1 -0.9235 -1.8152   1 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.1531 -1.6304   1 -1.0765 -1.8152   1 -1 -1.8   1 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.2828 -1.7172   1 -1.1414 -1.8586   1 -1.0765 -1.8152   1 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.3696 -1.8469   1 -1.1848 -1.9235   1 -1.1414 -1.8586   1 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.4 -2   1 -1.2 -2   1 -1.1848 -1.9235   1 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.3696 -2.1531   1 -1.1848 -2.0765   1 -1.2 -2   1 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.2828 -2.2828   1 -1.1414 -2.1414   1 -1.1848 -2.0765   1 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1.1531 -2.3696   1 -1.0765 -2.1848   1 -1.1414 -2.1414   1 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black 1 -1 -2.4   1 -1 -2.2   1 -1.0765 -2.1848   1 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.2 -2   1 -1.2 -2   1 -1.1848 -2.0765   0.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1848 -2.0765   1 -1.1848 -2.0765   1 -1.1414 -2.1414   0.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1414 -2.1414   1 -1.1414 -2.1414   1 -1.0765 -2.1848   0.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.0765 -2.1848   1 -1.0765 -2.1848   1 -1 -2.2   0.6 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -2.2   1 -1 -2.2   1 -0.9235 -2.1848   0.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.9235 -2.1848   1 -0.9235 -2.1848   1 -0.8586 -2.1414   0.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8586 -2.1414   1 -0.8586 -2.1414   1 -0.8152 -2.0765   0.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8152 -2.0765   1 -0.8152 -2.0765   1 -0.8 -2   0.6 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8 -2   1 -0.8 -2   1 -0.8152 -1.9235   0.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8152 -1.9235   1 -0.8152 -1.9235   1 -0.8586 -1.8586   0.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.8586 -1.8586   1 -0.8586 -1.8586   1 -0.9235 -1.8152   0.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.9235 -1.8152   1 -0.9235 -1.8152   1 -1 -1.8   0.6 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -1.8   1 -1 -1.8   1 -1.0765 -1.8152   0.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.0765 -1.8152   1 -1.0765 -1.8152   1 -1.1414 -1.8586   0.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1414 -1.8586   1 -1.1414 -1.8586   1 -1.1848 -1.9235   0.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.1848 -1.9235   1 -1.1848 -1.9235   1 -1.2 -2   0.6 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.6 -2.4   0.6 -0.2 -2.6   0.6 -0.2 -1.4   0.6 -0.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -2.6   0.6 -1.4243 -2.4243   0.6 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.6 -2   0.6 -1.5543 -2.2296   0.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -2.4   0.6 -1 -2.6   0.6 -0.2 -2.6   0.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.4243 -2.4243   0.6 -1 -2.6   0.6 -1 -2.4   0.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.4243 -2.4243   0.6 -1.4 -2.4   0.6 -1.4 -2   0.6 -1.6 -2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1 -1.4   0.6 -1.2296 -1.4457   0.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -1.6 -2   0.6 -1.4243 -1.5757   0.6 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.2 -1.4   0.6 -1 -1.4   0.6 -1 -1.6   0.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black 0.6 -0.6 -1.6   0.6 -0.6 -2   0.6 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1 -1.6   0.6 -1 -1.4   0.6 -1.4243 -1.5757   0.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -1.4 -2   0.6 -1.4 -1.6   0.6 -1.4243 -1.5757   0.6 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.2296 -2.5543   0.4 -1 -2.6   0.6 -1 -2.6   0.6 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.4243 -2.4243   0.4 -1.2296 -2.5543   0.6 -1.2296 -2.5543   0.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.5543 -2.2296   0.4 -1.4243 -2.4243   0.6 -1.4243 -2.4243   0.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.6 -2   0.4 -1.5543 -2.2296   0.6 -1.5543 -2.2296   0.6 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.5543 -1.7704   0.4 -1.6 -2   0.6 -1.6 -2   0.6 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.4243 -1.5757   0.4 -1.5543 -1.7704   0.6 -1.5543 -1.7704   0.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.2296 -1.4457   0.4 -1.4243 -1.5757   0.6 -1.4243 -1.5757   0.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1 -1.4   0.4 -1.2296 -1.4457   0.6 -1.2296 -1.4457   0.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.2 -2.6   0.6 -1 -2.6   0.4 -1 -2.6   0.4 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.6 -0.2 -1.4   0.4 -0.2 -1.4   0.4 -1 -1.4   0.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.5543 -2.2296   0.4 -1.6 -2   0.4 -1.55 -1.8   0.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1 -2.6   0.4 -1.2296 -2.5543   0.4 -1.4243 -2.4243   0.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -0.2 -2.2   0.4 -1 -2.6   0.4 -1.5543 -2.2296   0.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_black 0.4 -1 -2.6   0.4 -0.2 -2.2   0.4 -0.2 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1 -1.4   0.4 -1.5543 -1.7704   0.4 -1.4243 -1.5757   0.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black 0.4 -1.55 -1.8   0.4 -1.6 -2   0.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.5543 -1.7704   0.4 -1 -1.4   0.4 -0.2 -1.8   0.4 -1.55 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black 0.4 -0.2 -1.8   0.4 -1 -1.4   0.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.1531 -2.3696   -2.6 -1 -2.4   -2.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.2828 -2.2828   -2.6 -1.1531 -2.3696   -2.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.3696 -2.1531   -2.6 -1.2828 -2.2828   -2.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.4 -2   -2.6 -1.3696 -2.1531   -2.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.3696 -1.8469   -2.6 -1.4 -2   -2.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.2828 -1.7172   -2.6 -1.3696 -1.8469   -2.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.1531 -1.6304   -2.6 -1.2828 -1.7172   -2.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -1.6   -2.6 -1.1531 -1.6304   -2.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.8469 -1.6304   -2.6 -1 -1.6   -2.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.7172 -1.7172   -2.6 -0.8469 -1.6304   -2.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.6304 -1.8469   -2.6 -0.7172 -1.7172   -2.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.6 -2   -2.6 -0.6304 -1.8469   -2.6 -0.6 -1.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.6304 -2.1531   -2.6 -0.6 -2   -2.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.7172 -2.2828   -2.6 -0.6304 -2.1531   -2.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.8469 -2.3696   -2.6 -0.7172 -2.2828   -2.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2.4   -2.6 -0.8469 -2.3696   -2.6 -0.6 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1 -2.2   -2.6 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.0765 -2.1848   -2.6 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.1414 -2.1414   -2.6 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.1848 -2.0765   -2.6 -1.2 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.2 -2   -2.6 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.1848 -1.9235   -2.6 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.1414 -1.8586   -2.6 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1.0765 -1.8152   -2.6 -1 -1.8 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -1 -1.8   -2.6 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.9235 -1.8152   -2.6 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.8586 -1.8586   -2.6 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.8152 -1.9235   -2.6 -0.8 -2 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.8 -2   -2.6 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.8152 -2.0765   -2.6 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.8586 -2.1414   -2.6 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2   -2.6 -0.9235 -2.1848   -2.6 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.4 -2   -3 -1.4 -2   -3 -1.3696 -2.1531   -2.6 -1.3696 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.3696 -2.1531   -3 -1.3696 -2.1531   -3 -1.2828 -2.2828   -2.6 -1.2828 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.2828 -2.2828   -3 -1.2828 -2.2828   -3 -1.1531 -2.3696   -2.6 -1.1531 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1531 -2.3696   -3 -1.1531 -2.3696   -3 -1 -2.4   -2.6 -1 -2.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -2.4   -3 -1 -2.4   -3 -0.8469 -2.3696   -2.6 -0.8469 -2.3696 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8469 -2.3696   -3 -0.8469 -2.3696   -3 -0.7172 -2.2828   -2.6 -0.7172 -2.2828 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.7172 -2.2828   -3 -0.7172 -2.2828   -3 -0.6304 -2.1531   -2.6 -0.6304 -2.1531 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.6304 -2.1531   -3 -0.6304 -2.1531   -3 -0.6 -2   -2.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.6 -2   -3 -0.6 -2   -3 -0.6304 -1.8469   -2.6 -0.6304 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.6304 -1.8469   -3 -0.6304 -1.8469   -3 -0.7172 -1.7172   -2.6 -0.7172 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.7172 -1.7172   -3 -0.7172 -1.7172   -3 -0.8469 -1.6304   -2.6 -0.8469 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8469 -1.6304   -3 -0.8469 -1.6304   -3 -1 -1.6   -2.6 -1 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -1.6   -3 -1 -1.6   -3 -1.1531 -1.6304   -2.6 -1.1531 -1.6304 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1531 -1.6304   -3 -1.1531 -1.6304   -3 -1.2828 -1.7172   -2.6 -1.2828 -1.7172 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.2828 -1.7172   -3 -1.2828 -1.7172   -3 -1.3696 -1.8469   -2.6 -1.3696 -1.8469 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.3696 -1.8469   -3 -1.3696 -1.8469   -3 -1.4 -2   -2.6 -1.4 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.2 -2   -2.6 -1.1848 -2.0765   -3 -1.1848 -2.0765   -3 -1.2 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1848 -2.0765   -2.6 -1.1414 -2.1414   -3 -1.1414 -2.1414   -3 -1.1848 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1414 -2.1414   -2.6 -1.0765 -2.1848   -3 -1.0765 -2.1848   -3 -1.1414 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.0765 -2.1848   -2.6 -1 -2.2   -3 -1 -2.2   -3 -1.0765 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -2.2   -2.6 -0.9235 -2.1848   -3 -0.9235 -2.1848   -3 -1 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.9235 -2.1848   -2.6 -0.8586 -2.1414   -3 -0.8586 -2.1414   -3 -0.9235 -2.1848 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8586 -2.1414   -2.6 -0.8152 -2.0765   -3 -0.8152 -2.0765   -3 -0.8586 -2.1414 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8152 -2.0765   -2.6 -0.8 -2   -3 -0.8 -2   -3 -0.8152 -2.0765 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8 -2   -2.6 -0.8152 -1.9235   -3 -0.8152 -1.9235   -3 -0.8 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8152 -1.9235   -2.6 -0.8586 -1.8586   -3 -0.8586 -1.8586   -3 -0.8152 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.8586 -1.8586   -2.6 -0.9235 -1.8152   -3 -0.9235 -1.8152   -3 -0.8586 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.9235 -1.8152   -2.6 -1 -1.8   -3 -1 -1.8   -3 -0.9235 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -1.8   -2.6 -1.0765 -1.8152   -3 -1.0765 -1.8152   -3 -1 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.0765 -1.8152   -2.6 -1.1414 -1.8586   -3 -1.1414 -1.8586   -3 -1.0765 -1.8152 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1414 -1.8586   -2.6 -1.1848 -1.9235   -3 -1.1848 -1.9235   -3 -1.1414 -1.8586 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.1848 -1.9235   -2.6 -1.2 -2   -3 -1.2 -2   -3 -1.1848 -1.9235 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.6 -2.4   -2.6 -0.6 -2   -2.6 -0.2 -1.4   -2.6 -0.2 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -2.6   -2.6 -1.2296 -2.5543   -2.6 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.6 -2   -2.6 -1.4243 -2.4243   -2.6 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -2.4   -2.6 -0.6 -2.4   -2.6 -0.2 -2.6   -2.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.4243 -2.4243   -2.6 -1.4 -2.4   -2.6 -1 -2.4   -2.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.4243 -2.4243   -2.6 -1.6 -2   -2.6 -1.4 -2   -2.6 -1.4 -2.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1 -1.4   -2.6 -1.4243 -1.5757   -2.6 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -1.6 -2   -2.6 -1.5543 -1.7704   -2.6 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.2 -1.4   -2.6 -0.6 -1.6   -2.6 -1 -1.6   -2.6 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.6 -0.6 -1.6   -2.6 -0.2 -1.4   -2.6 -0.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1 -1.6   -2.6 -1.4 -1.6   -2.6 -1.4243 -1.5757   -2.6 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -1.4 -2   -2.6 -1.6 -2   -2.6 -1.4243 -1.5757   -2.6 -1.4 -1.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.2296 -2.5543   -2.6 -1.2296 -2.5543   -2.6 -1 -2.6   -2.4 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.4243 -2.4243   -2.6 -1.4243 -2.4243   -2.6 -1.2296 -2.5543   -2.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.5543 -2.2296   -2.6 -1.5543 -2.2296   -2.6 -1.4243 -2.4243   -2.4 -1.4243 -2.4243 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.6 -2   -2.6 -1.6 -2   -2.6 -1.5543 -2.2296   -2.4 -1.5543 -2.2296 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.5543 -1.7704   -2.6 -1.5543 -1.7704   -2.6 -1.6 -2   -2.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.4243 -1.5757   -2.6 -1.4243 -1.5757   -2.6 -1.5543 -1.7704   -2.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.2296 -1.4457   -2.6 -1.2296 -1.4457   -2.6 -1.4243 -1.5757   -2.4 -1.4243 -1.5757 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1 -1.4   -2.6 -1 -1.4   -2.6 -1.2296 -1.4457   -2.4 -1.2296 -1.4457 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.2 -2.6   -2.4 -0.2 -2.6   -2.4 -1 -2.6   -2.6 -1 -2.6 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.6 -0.2 -1.4   -2.6 -1 -1.4   -2.4 -1 -1.4   -2.4 -0.2 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.5543 -2.2296   -2.4 -1.55 -2.2   -2.4 -1.55 -1.8   -2.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1 -2.6   -2.4 -1.5543 -2.2296   -2.4 -1.4243 -2.4243   -2.4 -1.2296 -2.5543 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -0.2 -2.2   -2.4 -1.55 -2.2   -2.4 -1.5543 -2.2296   -2.4 -1 -2.6 LAYER avalon_hull_back_side_top
+TRI ld_black -2.4 -1 -2.6   -2.4 -0.2 -2.6   -2.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1 -1.4   -2.4 -1.2296 -1.4457   -2.4 -1.4243 -1.5757   -2.4 -1.5543 -1.7704 LAYER avalon_hull_back_side_top
+TRI ld_black -2.4 -1.55 -1.8   -2.4 -1.5543 -1.7704   -2.4 -1.6 -2 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.5543 -1.7704   -2.4 -1.55 -1.8   -2.4 -0.2 -1.8   -2.4 -1 -1.4 LAYER avalon_hull_back_side_top
+TRI ld_black -2.4 -0.2 -1.8   -2.4 -0.2 -1.4   -2.4 -1 -1.4 LAYER avalon_hull_back_side_top
+QUAD ld_black -0.8 -0.8 -2.2   -0.8 -0.8 -1.8   -1.2 -0.8 -1.8   -1.2 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -0.8 -1.55 -2.2   0.4 -1.55 -2.2   0.4 -1.55 -1.8   -0.8 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -0.8 -1.55 -2.2   -0.8 -1.55 -1.8   -0.8 -0.8 -1.8   -0.8 -0.8 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -1.2 -1.55 -2.2   -1.2 -1.55 -1.8   -2.4 -1.55 -1.8   -2.4 -1.55 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -1.2 -1.55 -2.2   -1.2 -0.8 -2.2   -1.2 -0.8 -1.8   -1.2 -1.55 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -1.2 -0.8 -1.8   -0.8 -0.8 -1.8   0.4 -0.2 -1.8   -2.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -2.4 -1.55 -1.8   -1.2 -1.55 -1.8   -1.2 -0.8 -1.8   -2.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black -0.8 -0.8 -1.8   -0.8 -1.55 -1.8   0.4 -1.55 -1.8   0.4 -0.2 -1.8 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -0.2 -2.2   -0.8 -0.8 -2.2   -1.2 -0.8 -2.2   -2.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black -1.2 -0.8 -2.2   -1.2 -1.55 -2.2   -2.4 -1.55 -2.2   -2.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+QUAD ld_black 0.4 -1.55 -2.2   -0.8 -1.55 -2.2   -0.8 -0.8 -2.2   0.4 -0.2 -2.2 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.7 0.8 -0.1   -6.6617 0.8 -0.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6617 0.8 -0.0924   -6.6293 0.8 -0.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6293 0.8 -0.0707   -6.6076 0.8 -0.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6076 0.8 -0.0383   -6.6 0.8 0 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6 0.8 0   -6.6076 0.8 0.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6076 0.8 0.0383   -6.6293 0.8 0.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6293 0.8 0.0707   -6.6617 0.8 0.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 0   -6.6617 0.8 0.0924   -6.7 0.8 0.1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3383 0.8 -0.0924   -7.3 0.8 -0.1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3707 0.8 -0.0707   -7.3383 0.8 -0.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3924 0.8 -0.0383   -7.3707 0.8 -0.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.4 0.8 0   -7.3924 0.8 -0.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3924 0.8 0.0383   -7.4 0.8 0 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3707 0.8 0.0707   -7.3924 0.8 0.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3383 0.8 0.0924   -7.3707 0.8 0.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 0   -7.3 0.8 0.1   -7.3383 0.8 0.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 -0.0924   -6.7 0.8 -0.1   -6.7 1.2 -0.1   -6.6617 1.2 -0.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 -0.0707   -6.6617 0.8 -0.0924   -6.6617 1.2 -0.0924   -6.6293 1.2 -0.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 -0.0383   -6.6293 0.8 -0.0707   -6.6293 1.2 -0.0707   -6.6076 1.2 -0.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6 0.8 0   -6.6076 0.8 -0.0383   -6.6076 1.2 -0.0383   -6.6 1.2 0 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 0.0383   -6.6 0.8 0   -6.6 1.2 0   -6.6076 1.2 0.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 0.0707   -6.6076 0.8 0.0383   -6.6076 1.2 0.0383   -6.6293 1.2 0.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 0.0924   -6.6293 0.8 0.0707   -6.6293 1.2 0.0707   -6.6617 1.2 0.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 0.1   -6.6617 0.8 0.0924   -6.6617 1.2 0.0924   -6.7 1.2 0.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 -0.0924   -7.3383 1.2 -0.0924   -7.3 1.2 -0.1   -7.3 0.8 -0.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 -0.0707   -7.3707 1.2 -0.0707   -7.3383 1.2 -0.0924   -7.3383 0.8 -0.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 -0.0383   -7.3924 1.2 -0.0383   -7.3707 1.2 -0.0707   -7.3707 0.8 -0.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.4 0.8 0   -7.4 1.2 0   -7.3924 1.2 -0.0383   -7.3924 0.8 -0.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 0.0383   -7.3924 1.2 0.0383   -7.4 1.2 0   -7.4 0.8 0 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 0.0707   -7.3707 1.2 0.0707   -7.3924 1.2 0.0383   -7.3924 0.8 0.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 0.0924   -7.3383 1.2 0.0924   -7.3707 1.2 0.0707   -7.3707 0.8 0.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 0.1   -7.3 1.2 0.1   -7.3383 1.2 0.0924   -7.3383 0.8 0.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 -0.1   -6.7 0.8 0.1   -7.3 0.8 0.1   -7.3 0.8 -0.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 -0.1   -7.3 1.2 -0.1   -6.7 1.2 -0.1   -6.7 0.8 -0.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 0.1   -6.7 1.2 0.1   -7.3 1.2 0.1   -7.3 0.8 0.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 -1   -5 0.8 -1   -5 0.8 -0.6   -9 0.8 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 1   -9 0.8 1   -9 0.8 0.6   -5 0.8 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 0.6   -5.4 0.8 0.6   -5.4 0.8 -0.6   -5 0.8 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 -0.6   -8.6 0.8 -0.6   -8.6 0.8 0.6   -9 0.8 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 -1   -5 1.2 -1   -5 1.2 1   -5 0.8 1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 1   -9 1.2 1   -9 1.2 -1   -9 0.8 -1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5.4 0.8 0.6   -5.4 1.2 0.6   -5.4 1.2 -0.6   -5.4 0.8 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 0.8 -0.6   -8.6 1.2 -0.6   -8.6 1.2 0.6   -8.6 0.8 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 -1   -5 1.6 -1   -5 1.6 -0.6   -5 1.2 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 -0.6   -9 1.6 -0.6   -9 1.6 -1   -9 1.2 -1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 -0.2   -5 1.6 -0.2   -5 1.6 0.2   -5 1.2 0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 0.2   -9 1.6 0.2   -9 1.6 -0.2   -9 1.2 -0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 0.6   -5 1.6 0.6   -5 1.6 1   -5 1.2 1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 1   -9 1.6 1   -9 1.6 0.6   -9 1.2 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 -0.6   -5.4 1.2 -0.6   -5.4 1.2 0.6   -5 1.2 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 0.6   -8.6 1.2 0.6   -8.6 1.2 -0.6   -9 1.2 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 1.2 -0.2   -5.4 1.2 -0.2   -5.4 1.2 0.2   -8.6 1.2 0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 -1   -9 1.6 -1   -5 1.6 -1   -5 0.8 -1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 -0.6   -5 1.6 -0.6   -9 1.6 -0.6   -9 0.8 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 -0.2   -9 1.6 -0.2   -5 1.6 -0.2   -5 1.2 -0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 0.2   -5 1.6 0.2   -9 1.6 0.2   -9 1.2 0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 0.6   -9 1.6 0.6   -5 1.6 0.6   -5 0.8 0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 1   -5 1.6 1   -9 1.6 1   -9 0.8 1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 -1   -9 1.6 -1   -9 1.6 -0.6   -5 1.6 -0.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 -0.2   -9 1.6 -0.2   -9 1.6 0.2   -5 1.6 0.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 0.6   -9 1.6 0.6   -9 1.6 1   -5 1.6 1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.7 0.8 5.9   -6.6617 0.8 5.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6617 0.8 5.9076   -6.6293 0.8 5.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6293 0.8 5.9293   -6.6076 0.8 5.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6076 0.8 5.9617   -6.6 0.8 6 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6 0.8 6   -6.6076 0.8 6.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6076 0.8 6.0383   -6.6293 0.8 6.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6293 0.8 6.0707   -6.6617 0.8 6.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 6   -6.6617 0.8 6.0924   -6.7 0.8 6.1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3383 0.8 5.9076   -7.3 0.8 5.9 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3707 0.8 5.9293   -7.3383 0.8 5.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3924 0.8 5.9617   -7.3707 0.8 5.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.4 0.8 6   -7.3924 0.8 5.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3924 0.8 6.0383   -7.4 0.8 6 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3707 0.8 6.0707   -7.3924 0.8 6.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3383 0.8 6.0924   -7.3707 0.8 6.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 6   -7.3 0.8 6.1   -7.3383 0.8 6.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 5.9076   -6.7 0.8 5.9   -6.7 1.2 5.9   -6.6617 1.2 5.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 5.9293   -6.6617 0.8 5.9076   -6.6617 1.2 5.9076   -6.6293 1.2 5.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 5.9617   -6.6293 0.8 5.9293   -6.6293 1.2 5.9293   -6.6076 1.2 5.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6 0.8 6   -6.6076 0.8 5.9617   -6.6076 1.2 5.9617   -6.6 1.2 6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 6.0383   -6.6 0.8 6   -6.6 1.2 6   -6.6076 1.2 6.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 6.0707   -6.6076 0.8 6.0383   -6.6076 1.2 6.0383   -6.6293 1.2 6.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 6.0924   -6.6293 0.8 6.0707   -6.6293 1.2 6.0707   -6.6617 1.2 6.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 6.1   -6.6617 0.8 6.0924   -6.6617 1.2 6.0924   -6.7 1.2 6.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 5.9076   -7.3383 1.2 5.9076   -7.3 1.2 5.9   -7.3 0.8 5.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 5.9293   -7.3707 1.2 5.9293   -7.3383 1.2 5.9076   -7.3383 0.8 5.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 5.9617   -7.3924 1.2 5.9617   -7.3707 1.2 5.9293   -7.3707 0.8 5.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.4 0.8 6   -7.4 1.2 6   -7.3924 1.2 5.9617   -7.3924 0.8 5.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 6.0383   -7.3924 1.2 6.0383   -7.4 1.2 6   -7.4 0.8 6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 6.0707   -7.3707 1.2 6.0707   -7.3924 1.2 6.0383   -7.3924 0.8 6.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 6.0924   -7.3383 1.2 6.0924   -7.3707 1.2 6.0707   -7.3707 0.8 6.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 6.1   -7.3 1.2 6.1   -7.3383 1.2 6.0924   -7.3383 0.8 6.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 5.9   -6.7 0.8 6.1   -7.3 0.8 6.1   -7.3 0.8 5.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 5.9   -7.3 1.2 5.9   -6.7 1.2 5.9   -6.7 0.8 5.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 6.1   -6.7 1.2 6.1   -7.3 1.2 6.1   -7.3 0.8 6.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 5   -5 0.8 5   -5 0.8 5.4   -9 0.8 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 7   -9 0.8 7   -9 0.8 6.6   -5 0.8 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 6.6   -5.4 0.8 6.6   -5.4 0.8 5.4   -5 0.8 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 5.4   -8.6 0.8 5.4   -8.6 0.8 6.6   -9 0.8 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 5   -5 1.2 5   -5 1.2 7   -5 0.8 7 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 7   -9 1.2 7   -9 1.2 5   -9 0.8 5 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5.4 0.8 6.6   -5.4 1.2 6.6   -5.4 1.2 5.4   -5.4 0.8 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 0.8 5.4   -8.6 1.2 5.4   -8.6 1.2 6.6   -8.6 0.8 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 5   -5 1.6 5   -5 1.6 5.4   -5 1.2 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 5.4   -9 1.6 5.4   -9 1.6 5   -9 1.2 5 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 5.8   -5 1.6 5.8   -5 1.6 6.2   -5 1.2 6.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 6.2   -9 1.6 6.2   -9 1.6 5.8   -9 1.2 5.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 6.6   -5 1.6 6.6   -5 1.6 7   -5 1.2 7 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 7   -9 1.6 7   -9 1.6 6.6   -9 1.2 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 5.4   -5.4 1.2 5.4   -5.4 1.2 6.6   -5 1.2 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 6.6   -8.6 1.2 6.6   -8.6 1.2 5.4   -9 1.2 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 1.2 5.8   -5.4 1.2 5.8   -5.4 1.2 6.2   -8.6 1.2 6.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 5   -9 1.6 5   -5 1.6 5   -5 0.8 5 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 5.4   -5 1.6 5.4   -9 1.6 5.4   -9 0.8 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 5.8   -9 1.6 5.8   -5 1.6 5.8   -5 1.2 5.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 6.2   -5 1.6 6.2   -9 1.6 6.2   -9 1.2 6.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 6.6   -9 1.6 6.6   -5 1.6 6.6   -5 0.8 6.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 7   -5 1.6 7   -9 1.6 7   -9 0.8 7 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 5   -9 1.6 5   -9 1.6 5.4   -5 1.6 5.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 5.8   -9 1.6 5.8   -9 1.6 6.2   -5 1.6 6.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 6.6   -9 1.6 6.6   -9 1.6 7   -5 1.6 7 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.7 0.8 11.9   -6.6617 0.8 11.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6617 0.8 11.9076   -6.6293 0.8 11.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6293 0.8 11.9293   -6.6076 0.8 11.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6076 0.8 11.9617   -6.6 0.8 12 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6 0.8 12   -6.6076 0.8 12.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6076 0.8 12.0383   -6.6293 0.8 12.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6293 0.8 12.0707   -6.6617 0.8 12.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 12   -6.6617 0.8 12.0924   -6.7 0.8 12.1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3383 0.8 11.9076   -7.3 0.8 11.9 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3707 0.8 11.9293   -7.3383 0.8 11.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3924 0.8 11.9617   -7.3707 0.8 11.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.4 0.8 12   -7.3924 0.8 11.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3924 0.8 12.0383   -7.4 0.8 12 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3707 0.8 12.0707   -7.3924 0.8 12.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3383 0.8 12.0924   -7.3707 0.8 12.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 12   -7.3 0.8 12.1   -7.3383 0.8 12.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 11.9076   -6.7 0.8 11.9   -6.7 1.2 11.9   -6.6617 1.2 11.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 11.9293   -6.6617 0.8 11.9076   -6.6617 1.2 11.9076   -6.6293 1.2 11.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 11.9617   -6.6293 0.8 11.9293   -6.6293 1.2 11.9293   -6.6076 1.2 11.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6 0.8 12   -6.6076 0.8 11.9617   -6.6076 1.2 11.9617   -6.6 1.2 12 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 12.0383   -6.6 0.8 12   -6.6 1.2 12   -6.6076 1.2 12.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 12.0707   -6.6076 0.8 12.0383   -6.6076 1.2 12.0383   -6.6293 1.2 12.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 12.0924   -6.6293 0.8 12.0707   -6.6293 1.2 12.0707   -6.6617 1.2 12.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 12.1   -6.6617 0.8 12.0924   -6.6617 1.2 12.0924   -6.7 1.2 12.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 11.9076   -7.3383 1.2 11.9076   -7.3 1.2 11.9   -7.3 0.8 11.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 11.9293   -7.3707 1.2 11.9293   -7.3383 1.2 11.9076   -7.3383 0.8 11.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 11.9617   -7.3924 1.2 11.9617   -7.3707 1.2 11.9293   -7.3707 0.8 11.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.4 0.8 12   -7.4 1.2 12   -7.3924 1.2 11.9617   -7.3924 0.8 11.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 12.0383   -7.3924 1.2 12.0383   -7.4 1.2 12   -7.4 0.8 12 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 12.0707   -7.3707 1.2 12.0707   -7.3924 1.2 12.0383   -7.3924 0.8 12.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 12.0924   -7.3383 1.2 12.0924   -7.3707 1.2 12.0707   -7.3707 0.8 12.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 12.1   -7.3 1.2 12.1   -7.3383 1.2 12.0924   -7.3383 0.8 12.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 11.9   -6.7 0.8 12.1   -7.3 0.8 12.1   -7.3 0.8 11.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 11.9   -7.3 1.2 11.9   -6.7 1.2 11.9   -6.7 0.8 11.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 12.1   -6.7 1.2 12.1   -7.3 1.2 12.1   -7.3 0.8 12.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 11   -5 0.8 11   -5 0.8 11.4   -9 0.8 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 13   -9 0.8 13   -9 0.8 12.6   -5 0.8 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 12.6   -5.4 0.8 12.6   -5.4 0.8 11.4   -5 0.8 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 11.4   -8.6 0.8 11.4   -8.6 0.8 12.6   -9 0.8 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 11   -5 1.2 11   -5 1.2 13   -5 0.8 13 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 13   -9 1.2 13   -9 1.2 11   -9 0.8 11 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5.4 0.8 12.6   -5.4 1.2 12.6   -5.4 1.2 11.4   -5.4 0.8 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 0.8 11.4   -8.6 1.2 11.4   -8.6 1.2 12.6   -8.6 0.8 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 11   -5 1.6 11   -5 1.6 11.4   -5 1.2 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 11.4   -9 1.6 11.4   -9 1.6 11   -9 1.2 11 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 11.8   -5 1.6 11.8   -5 1.6 12.2   -5 1.2 12.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 12.2   -9 1.6 12.2   -9 1.6 11.8   -9 1.2 11.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 12.6   -5 1.6 12.6   -5 1.6 13   -5 1.2 13 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 13   -9 1.6 13   -9 1.6 12.6   -9 1.2 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 11.4   -5.4 1.2 11.4   -5.4 1.2 12.6   -5 1.2 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 12.6   -8.6 1.2 12.6   -8.6 1.2 11.4   -9 1.2 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 1.2 11.8   -5.4 1.2 11.8   -5.4 1.2 12.2   -8.6 1.2 12.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 11   -9 1.6 11   -5 1.6 11   -5 0.8 11 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 11.4   -5 1.6 11.4   -9 1.6 11.4   -9 0.8 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 11.8   -9 1.6 11.8   -5 1.6 11.8   -5 1.2 11.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 12.2   -5 1.6 12.2   -9 1.6 12.2   -9 1.2 12.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 12.6   -9 1.6 12.6   -5 1.6 12.6   -5 0.8 12.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 13   -5 1.6 13   -9 1.6 13   -9 0.8 13 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 11   -9 1.6 11   -9 1.6 11.4   -5 1.6 11.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 11.8   -9 1.6 11.8   -9 1.6 12.2   -5 1.6 12.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 12.6   -9 1.6 12.6   -9 1.6 13   -5 1.6 13 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.7 0.8 17.9   -6.6617 0.8 17.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6617 0.8 17.9076   -6.6293 0.8 17.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6293 0.8 17.9293   -6.6076 0.8 17.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6076 0.8 17.9617   -6.6 0.8 18 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6 0.8 18   -6.6076 0.8 18.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6076 0.8 18.0383   -6.6293 0.8 18.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6293 0.8 18.0707   -6.6617 0.8 18.0924 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -6.7 0.8 18   -6.6617 0.8 18.0924   -6.7 0.8 18.1 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3383 0.8 17.9076   -7.3 0.8 17.9 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3707 0.8 17.9293   -7.3383 0.8 17.9076 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3924 0.8 17.9617   -7.3707 0.8 17.9293 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.4 0.8 18   -7.3924 0.8 17.9617 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3924 0.8 18.0383   -7.4 0.8 18 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3707 0.8 18.0707   -7.3924 0.8 18.0383 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3383 0.8 18.0924   -7.3707 0.8 18.0707 LAYER avalon_hull_back_side_top
+TRI ld_dark_gray -7.3 0.8 18   -7.3 0.8 18.1   -7.3383 0.8 18.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 17.9076   -6.7 0.8 17.9   -6.7 1.2 17.9   -6.6617 1.2 17.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 17.9293   -6.6617 0.8 17.9076   -6.6617 1.2 17.9076   -6.6293 1.2 17.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 17.9617   -6.6293 0.8 17.9293   -6.6293 1.2 17.9293   -6.6076 1.2 17.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6 0.8 18   -6.6076 0.8 17.9617   -6.6076 1.2 17.9617   -6.6 1.2 18 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6076 0.8 18.0383   -6.6 0.8 18   -6.6 1.2 18   -6.6076 1.2 18.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6293 0.8 18.0707   -6.6076 0.8 18.0383   -6.6076 1.2 18.0383   -6.6293 1.2 18.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.6617 0.8 18.0924   -6.6293 0.8 18.0707   -6.6293 1.2 18.0707   -6.6617 1.2 18.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 18.1   -6.6617 0.8 18.0924   -6.6617 1.2 18.0924   -6.7 1.2 18.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 17.9076   -7.3383 1.2 17.9076   -7.3 1.2 17.9   -7.3 0.8 17.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 17.9293   -7.3707 1.2 17.9293   -7.3383 1.2 17.9076   -7.3383 0.8 17.9076 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 17.9617   -7.3924 1.2 17.9617   -7.3707 1.2 17.9293   -7.3707 0.8 17.9293 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.4 0.8 18   -7.4 1.2 18   -7.3924 1.2 17.9617   -7.3924 0.8 17.9617 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3924 0.8 18.0383   -7.3924 1.2 18.0383   -7.4 1.2 18   -7.4 0.8 18 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3707 0.8 18.0707   -7.3707 1.2 18.0707   -7.3924 1.2 18.0383   -7.3924 0.8 18.0383 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3383 0.8 18.0924   -7.3383 1.2 18.0924   -7.3707 1.2 18.0707   -7.3707 0.8 18.0707 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 18.1   -7.3 1.2 18.1   -7.3383 1.2 18.0924   -7.3383 0.8 18.0924 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 17.9   -6.7 0.8 18.1   -7.3 0.8 18.1   -7.3 0.8 17.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -7.3 0.8 17.9   -7.3 1.2 17.9   -6.7 1.2 17.9   -6.7 0.8 17.9 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -6.7 0.8 18.1   -6.7 1.2 18.1   -7.3 1.2 18.1   -7.3 0.8 18.1 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 17   -5 0.8 17   -5 0.8 17.4   -9 0.8 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 19   -9 0.8 19   -9 0.8 18.6   -5 0.8 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 18.6   -5.4 0.8 18.6   -5.4 0.8 17.4   -5 0.8 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 17.4   -8.6 0.8 17.4   -8.6 0.8 18.6   -9 0.8 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 17   -5 1.2 17   -5 1.2 19   -5 0.8 19 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 19   -9 1.2 19   -9 1.2 17   -9 0.8 17 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5.4 0.8 18.6   -5.4 1.2 18.6   -5.4 1.2 17.4   -5.4 0.8 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 0.8 17.4   -8.6 1.2 17.4   -8.6 1.2 18.6   -8.6 0.8 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 17   -5 1.6 17   -5 1.6 17.4   -5 1.2 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 17.4   -9 1.6 17.4   -9 1.6 17   -9 1.2 17 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 17.8   -5 1.6 17.8   -5 1.6 18.2   -5 1.2 18.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 18.2   -9 1.6 18.2   -9 1.6 17.8   -9 1.2 17.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 18.6   -5 1.6 18.6   -5 1.6 19   -5 1.2 19 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 19   -9 1.6 19   -9 1.6 18.6   -9 1.2 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 17.4   -5.4 1.2 17.4   -5.4 1.2 18.6   -5 1.2 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 18.6   -8.6 1.2 18.6   -8.6 1.2 17.4   -9 1.2 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -8.6 1.2 17.8   -5.4 1.2 17.8   -5.4 1.2 18.2   -8.6 1.2 18.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 17   -9 1.6 17   -5 1.6 17   -5 0.8 17 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 17.4   -5 1.6 17.4   -9 1.6 17.4   -9 0.8 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 1.2 17.8   -9 1.6 17.8   -5 1.6 17.8   -5 1.2 17.8 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.2 18.2   -5 1.6 18.2   -9 1.6 18.2   -9 1.2 18.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -9 0.8 18.6   -9 1.6 18.6   -5 1.6 18.6   -5 0.8 18.6 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 0.8 19   -5 1.6 19   -9 1.6 19   -9 0.8 19 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 17   -9 1.6 17   -9 1.6 17.4   -5 1.6 17.4 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 17.8   -9 1.6 17.8   -9 1.6 18.2   -5 1.6 18.2 LAYER avalon_hull_back_side_top
+QUAD ld_dark_gray -5 1.6 18.6   -9 1.6 18.6   -9 1.6 19   -5 1.6 19 LAYER avalon_hull_back_side_top
+

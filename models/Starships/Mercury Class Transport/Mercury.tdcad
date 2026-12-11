@@ -1,0 +1,18 @@
+﻿# Imported from LDraw: Mercury.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER mercury
+LAYER mercury_bridge
+LAYER mercury_engine
+LAYER mercury_hull_bottom
+LAYER mercury_hull_top
+
+# --- Preserved External Sub-Model References (5) ---
+REF Mercury_Hull_Bottom.tdcad POS 6 -4 0 ROT 0 0 -180 LAYER mercury_hull_bottom
+REF Mercury_Engine.tdcad POS -3 -3.8 -22 ROT 0 0 90 LAYER mercury_engine
+REF Mercury_Hull_Top.tdcad POS 0 0 0 LAYER mercury_hull_top
+REF Mercury_Engine.tdcad POS 9 0.2 -22 ROT 0 0 -90 LAYER mercury_engine
+REF Mercury_Bridge.tdcad POS -2 8 -26 LAYER mercury_bridge
+

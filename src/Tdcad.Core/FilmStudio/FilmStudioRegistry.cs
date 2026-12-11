@@ -139,13 +139,13 @@ public static class FilmStudioRegistry
     }
 
     public static string ResolveDefaultSabutaiModelDirectory(string? startDirectory = null) =>
-        ResolveModelsSubpath(startDirectory, "Aircraft", "Sabutai");
+        ResolveModelsSubpath(startDirectory, "Aerospace", "Fighters", "Sabutai");
 
     public static string ResolveDefaultSparrowhawkModelDirectory(string? startDirectory = null) =>
-        ResolveModelsSubpath(startDirectory, "Aircraft", "Sparrowhawk");
+        ResolveModelsSubpath(startDirectory, "Aerospace", "Fighters", "Sparrowhawk");
 
     public static string ResolveDefaultValkyrieModelDirectory(string? startDirectory = null) =>
-        ResolveModelsSubpath(startDirectory, "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+        ResolveModelsSubpath(startDirectory, "Aerospace", "Fighters", "F-9 Carrier Fighter - Valkyrie");
 
     public static string ResolveDefaultAtlasCarrierModelDirectory(string? startDirectory = null) =>
         ResolveModelsSubpath(startDirectory, "Starships", "Atlas Class Carrier");
@@ -188,12 +188,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
+            string candidate = Path.Combine(cur.FullName, "Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Aircraft", "F-16 Piranha Superiority Fighter");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Aerospace", "Fighters", "F-16 Piranha Superiority Fighter");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 
