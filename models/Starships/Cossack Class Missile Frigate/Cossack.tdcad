@@ -1,0 +1,17 @@
+﻿# Imported from LDraw: Cossack.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER cossack
+LAYER cossack_hull_middle
+LAYER cossack_hull_side
+LAYER cossack_hull_topbottom
+
+# --- Preserved External Sub-Model References (5) ---
+REF Cossack_Hull_TopBottom.tdcad POS 0 -1.8 -6.8 ROT 180 0 0 LAYER cossack_hull_topbottom
+REF Cossack_Hull_TopBottom.tdcad POS 0 1.8 29.2 LAYER cossack_hull_topbottom
+REF Cossack_Hull_Side.tdcad POS -1.8 3 0.2 ROT 90 -90 0 LAYER cossack_hull_side
+REF Cossack_Hull_Side.tdcad POS 1.8 3 22.2 ROT 90 90 0 LAYER cossack_hull_side
+REF Cossack_Hull_Middle.tdcad POS 0 0 0 ROT 90 0 0 LAYER cossack_hull_middle
+

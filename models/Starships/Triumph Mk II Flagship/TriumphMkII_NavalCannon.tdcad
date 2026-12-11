@@ -1,0 +1,803 @@
+﻿# Imported from LDraw: TriumphMkII_NavalCannon.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER triumphmkii_navalcannon
+
+# --- Sub-model / Layer: triumphmkii_navalcannon (2 joined blocks, 789 detail faces) ---
+BOX ld_black POS 1 -0.4 1 SIZE 4 0.8 4 LAYER triumphmkii_navalcannon
+BOX ld_yellow POS 1 -0.2728 0.8106 SIZE 0.2 0.4544 0.2211 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.4 1.4 3   0.4 1.4 3.4   0.3696 1.5531 3.4   0.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3696 1.5531 3   0.3696 1.5531 3.4   0.2828 1.6828 3.4   0.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.2828 1.6828 3   0.2828 1.6828 3.4   0.1531 1.7696 3.4   0.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.1531 1.7696 3   0.1531 1.7696 3.4   0 1.8 3.4   0 1.8 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 1.8 3   0 1.8 3.4   -0.1531 1.7696 3.4   -0.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.1531 1.7696 3   -0.1531 1.7696 3.4   -0.2828 1.6828 3.4   -0.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.2828 1.6828 3   -0.2828 1.6828 3.4   -0.3696 1.5531 3.4   -0.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3696 1.5531 3   -0.3696 1.5531 3.4   -0.4 1.4 3.4   -0.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.4 1.4 3   -0.4 1.4 3.4   -0.3696 1.2469 3.4   -0.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3696 1.2469 3   -0.3696 1.2469 3.4   -0.2828 1.1172 3.4   -0.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.2828 1.1172 3   -0.2828 1.1172 3.4   -0.1531 1.0304 3.4   -0.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.1531 1.0304 3   -0.1531 1.0304 3.4   0 1 3.4   0 1 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 1 3   0 1 3.4   0.1531 1.0304 3.4   0.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.1531 1.0304 3   0.1531 1.0304 3.4   0.2828 1.1172 3.4   0.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.2828 1.1172 3   0.2828 1.1172 3.4   0.3696 1.2469 3.4   0.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3696 1.2469 3   0.3696 1.2469 3.4   0.4 1.4 3.4   0.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3062 2.1391 3.4   -0.2296 1.9543 3.4   0 2 3.4   0 2.2 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5657 1.9657 3.4   -0.4243 1.8243 3.4   -0.2296 1.9543 3.4   -0.3062 2.1391 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7391 1.7062 3.4   -0.5543 1.6296 3.4   -0.4243 1.8243 3.4   -0.5657 1.9657 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.8 1.4 3.4   -0.6 1.4 3.4   -0.5543 1.6296 3.4   -0.7391 1.7062 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7391 1.0938 3.4   -0.5543 1.1704 3.4   -0.6 1.4 3.4   -0.8 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5657 0.8343 3.4   -0.4243 0.9757 3.4   -0.5543 1.1704 3.4   -0.7391 1.0938 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3062 0.6609 3.4   -0.2296 0.8457 3.4   -0.4243 0.9757 3.4   -0.5657 0.8343 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.6 3.4   0 0.8 3.4   -0.2296 0.8457 3.4   -0.3062 0.6609 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3062 0.6609 3.4   0.2296 0.8457 3.4   0 0.8 3.4   0 0.6 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5657 0.8343 3.4   0.4243 0.9757 3.4   0.2296 0.8457 3.4   0.3062 0.6609 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7391 1.0938 3.4   0.5543 1.1704 3.4   0.4243 0.9757 3.4   0.5657 0.8343 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.8 1.4 3.4   0.6 1.4 3.4   0.5543 1.1704 3.4   0.7391 1.0938 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7391 1.7062 3.4   0.5543 1.6296 3.4   0.6 1.4 3.4   0.8 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5657 1.9657 3.4   0.4243 1.8243 3.4   0.5543 1.6296 3.4   0.7391 1.7062 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3062 2.1391 3.4   0.2296 1.9543 3.4   0.4243 1.8243 3.4   0.5657 1.9657 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2.2 3.4   0 2 3.4   0.2296 1.9543 3.4   0.3062 2.1391 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.2296 1.9543 3   0 2 3   0 1.8 3   -0.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.4243 1.8243 3   -0.2296 1.9543 3   -0.1531 1.7696 3   -0.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5543 1.6296 3   -0.4243 1.8243 3   -0.2828 1.6828 3   -0.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.6 1.4 3   -0.5543 1.6296 3   -0.3696 1.5531 3   -0.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5543 1.1704 3   -0.6 1.4 3   -0.4 1.4 3   -0.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.4243 0.9757 3   -0.5543 1.1704 3   -0.3696 1.2469 3   -0.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.2296 0.8457 3   -0.4243 0.9757 3   -0.2828 1.1172 3   -0.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.8 3   -0.2296 0.8457 3   -0.1531 1.0304 3   0 1 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.2296 0.8457 3   0 0.8 3   0 1 3   0.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.4243 0.9757 3   0.2296 0.8457 3   0.1531 1.0304 3   0.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5543 1.1704 3   0.4243 0.9757 3   0.2828 1.1172 3   0.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.6 1.4 3   0.5543 1.1704 3   0.3696 1.2469 3   0.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5543 1.6296 3   0.6 1.4 3   0.4 1.4 3   0.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.4243 1.8243 3   0.5543 1.6296 3   0.3696 1.5531 3   0.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.2296 1.9543 3   0.4243 1.8243 3   0.2828 1.6828 3   0.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2 3   0.2296 1.9543 3   0.1531 1.7696 3   0 1.8 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 3.4   -0.3062 2.1391 3.4   0 2.2 3.4   0 2.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 3.4   -0.5657 1.9657 3.4   -0.3062 2.1391 3.4   -0.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 3.4   -0.7391 1.7062 3.4   -0.5657 1.9657 3.4   -0.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -1 1.4 3.4   -0.8 1.4 3.4   -0.7391 1.7062 3.4   -0.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 3.4   -0.7391 1.0938 3.4   -0.8 1.4 3.4   -1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 3.4   -0.5657 0.8343 3.4   -0.7391 1.0938 3.4   -0.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 3.4   -0.3062 0.6609 3.4   -0.5657 0.8343 3.4   -0.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.4 3.4   0 0.6 3.4   -0.3062 0.6609 3.4   -0.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 3.4   0.3062 0.6609 3.4   0 0.6 3.4   0 0.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 3.4   0.5657 0.8343 3.4   0.3062 0.6609 3.4   0.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 3.4   0.7391 1.0938 3.4   0.5657 0.8343 3.4   0.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 3.4   0.8 1.4 3.4   0.7391 1.0938 3.4   0.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 3.4   0.7391 1.7062 3.4   0.8 1.4 3.4   1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 3.4   0.5657 1.9657 3.4   0.7391 1.7062 3.4   0.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 3.4   0.3062 2.1391 3.4   0.5657 1.9657 3.4   0.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2.4 3.4   0 2.2 3.4   0.3062 2.1391 3.4   0.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 1.5   0 2.4 1.5   0 2.2 1.5   -0.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 1.5   -0.3827 2.3239 1.5   -0.3062 2.1391 1.5   -0.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 1.5   -0.7071 2.1071 1.5   -0.5657 1.9657 1.5   -0.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -1 1.4 1.5   -0.9239 1.7827 1.5   -0.7391 1.7062 1.5   -0.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 1.5   -1 1.4 1.5   -0.8 1.4 1.5   -0.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 1.5   -0.9239 1.0173 1.5   -0.7391 1.0938 1.5   -0.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 1.5   -0.7071 0.6929 1.5   -0.5657 0.8343 1.5   -0.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.4 1.5   -0.3827 0.4761 1.5   -0.3062 0.6609 1.5   0 0.6 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 1.5   0 0.4 1.5   0 0.6 1.5   0.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 1.5   0.3827 0.4761 1.5   0.3062 0.6609 1.5   0.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 1.5   0.7071 0.6929 1.5   0.5657 0.8343 1.5   0.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 1.5   0.9239 1.0173 1.5   0.7391 1.0938 1.5   0.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 1.5   1 1.4 1.5   0.8 1.4 1.5   0.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 1.5   0.9239 1.7827 1.5   0.7391 1.7062 1.5   0.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 1.5   0.7071 2.1071 1.5   0.5657 1.9657 1.5   0.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2.4 1.5   0.3827 2.3239 1.5   0.3062 2.1391 1.5   0 2.2 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.8 1.4 1   0.7391 1.7062 1   0.7391 1.7062 1.5   0.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7391 1.7062 1   0.5657 1.9657 1   0.5657 1.9657 1.5   0.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5657 1.9657 1   0.3062 2.1391 1   0.3062 2.1391 1.5   0.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3062 2.1391 1   0 2.2 1   0 2.2 1.5   0.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2.2 1   -0.3062 2.1391 1   -0.3062 2.1391 1.5   0 2.2 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3062 2.1391 1   -0.5657 1.9657 1   -0.5657 1.9657 1.5   -0.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5657 1.9657 1   -0.7391 1.7062 1   -0.7391 1.7062 1.5   -0.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7391 1.7062 1   -0.8 1.4 1   -0.8 1.4 1.5   -0.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.8 1.4 1   -0.7391 1.0938 1   -0.7391 1.0938 1.5   -0.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7391 1.0938 1   -0.5657 0.8343 1   -0.5657 0.8343 1.5   -0.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.5657 0.8343 1   -0.3062 0.6609 1   -0.3062 0.6609 1.5   -0.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3062 0.6609 1   0 0.6 1   0 0.6 1.5   -0.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.6 1   0.3062 0.6609 1   0.3062 0.6609 1.5   0 0.6 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3062 0.6609 1   0.5657 0.8343 1   0.5657 0.8343 1.5   0.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.5657 0.8343 1   0.7391 1.0938 1   0.7391 1.0938 1.5   0.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7391 1.0938 1   0.8 1.4 1   0.8 1.4 1.5   0.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 1.5   0.9239 1.7827 1.5   0.9239 1.7827 3.4   1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.7827 1.5   0.7071 2.1071 1.5   0.7071 2.1071 3.4   0.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 2.1071 1.5   0.3827 2.3239 1.5   0.3827 2.3239 3.4   0.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 2.3239 1.5   0 2.4 1.5   0 2.4 3.4   0.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 2.4 1.5   -0.3827 2.3239 1.5   -0.3827 2.3239 3.4   0 2.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 2.3239 1.5   -0.7071 2.1071 1.5   -0.7071 2.1071 3.4   -0.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 2.1071 1.5   -0.9239 1.7827 1.5   -0.9239 1.7827 3.4   -0.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.7827 1.5   -1 1.4 1.5   -1 1.4 3.4   -0.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -1 1.4 1.5   -0.9239 1.0173 1.5   -0.9239 1.0173 3.4   -1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.9239 1.0173 1.5   -0.7071 0.6929 1.5   -0.7071 0.6929 3.4   -0.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.7071 0.6929 1.5   -0.3827 0.4761 1.5   -0.3827 0.4761 3.4   -0.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray -0.3827 0.4761 1.5   0 0.4 1.5   0 0.4 3.4   -0.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0 0.4 1.5   0.3827 0.4761 1.5   0.3827 0.4761 3.4   0 0.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.3827 0.4761 1.5   0.7071 0.6929 1.5   0.7071 0.6929 3.4   0.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.7071 0.6929 1.5   0.9239 1.0173 1.5   0.9239 1.0173 3.4   0.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 0.9239 1.0173 1.5   1 1.4 1.5   1 1.4 3.4   0.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.4 1.4 3   2.4 1.4 3.4   2.3696 1.5531 3.4   2.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3696 1.5531 3   2.3696 1.5531 3.4   2.2828 1.6828 3.4   2.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.2828 1.6828 3   2.2828 1.6828 3.4   2.1531 1.7696 3.4   2.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.1531 1.7696 3   2.1531 1.7696 3.4   2 1.8 3.4   2 1.8 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 1.8 3   2 1.8 3.4   1.8469 1.7696 3.4   1.8469 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.8469 1.7696 3   1.8469 1.7696 3.4   1.7172 1.6828 3.4   1.7172 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.7172 1.6828 3   1.7172 1.6828 3.4   1.6304 1.5531 3.4   1.6304 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6304 1.5531 3   1.6304 1.5531 3.4   1.6 1.4 3.4   1.6 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6 1.4 3   1.6 1.4 3.4   1.6304 1.2469 3.4   1.6304 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6304 1.2469 3   1.6304 1.2469 3.4   1.7172 1.1172 3.4   1.7172 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.7172 1.1172 3   1.7172 1.1172 3.4   1.8469 1.0304 3.4   1.8469 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.8469 1.0304 3   1.8469 1.0304 3.4   2 1 3.4   2 1 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 1 3   2 1 3.4   2.1531 1.0304 3.4   2.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.1531 1.0304 3   2.1531 1.0304 3.4   2.2828 1.1172 3.4   2.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.2828 1.1172 3   2.2828 1.1172 3.4   2.3696 1.2469 3.4   2.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3696 1.2469 3   2.3696 1.2469 3.4   2.4 1.4 3.4   2.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6938 2.1391 3.4   1.7704 1.9543 3.4   2 2 3.4   2 2.2 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4343 1.9657 3.4   1.5757 1.8243 3.4   1.7704 1.9543 3.4   1.6938 2.1391 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2609 1.7062 3.4   1.4457 1.6296 3.4   1.5757 1.8243 3.4   1.4343 1.9657 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2 1.4 3.4   1.4 1.4 3.4   1.4457 1.6296 3.4   1.2609 1.7062 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2609 1.0938 3.4   1.4457 1.1704 3.4   1.4 1.4 3.4   1.2 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4343 0.8343 3.4   1.5757 0.9757 3.4   1.4457 1.1704 3.4   1.2609 1.0938 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6938 0.6609 3.4   1.7704 0.8457 3.4   1.5757 0.9757 3.4   1.4343 0.8343 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.6 3.4   2 0.8 3.4   1.7704 0.8457 3.4   1.6938 0.6609 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3062 0.6609 3.4   2.2296 0.8457 3.4   2 0.8 3.4   2 0.6 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5657 0.8343 3.4   2.4243 0.9757 3.4   2.2296 0.8457 3.4   2.3062 0.6609 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7391 1.0938 3.4   2.5543 1.1704 3.4   2.4243 0.9757 3.4   2.5657 0.8343 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.8 1.4 3.4   2.6 1.4 3.4   2.5543 1.1704 3.4   2.7391 1.0938 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7391 1.7062 3.4   2.5543 1.6296 3.4   2.6 1.4 3.4   2.8 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5657 1.9657 3.4   2.4243 1.8243 3.4   2.5543 1.6296 3.4   2.7391 1.7062 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3062 2.1391 3.4   2.2296 1.9543 3.4   2.4243 1.8243 3.4   2.5657 1.9657 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2.2 3.4   2 2 3.4   2.2296 1.9543 3.4   2.3062 2.1391 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.7704 1.9543 3   2 2 3   2 1.8 3   1.8469 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.5757 1.8243 3   1.7704 1.9543 3   1.8469 1.7696 3   1.7172 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4457 1.6296 3   1.5757 1.8243 3   1.7172 1.6828 3   1.6304 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4 1.4 3   1.4457 1.6296 3   1.6304 1.5531 3   1.6 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4457 1.1704 3   1.4 1.4 3   1.6 1.4 3   1.6304 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.5757 0.9757 3   1.4457 1.1704 3   1.6304 1.2469 3   1.7172 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.7704 0.8457 3   1.5757 0.9757 3   1.7172 1.1172 3   1.8469 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.8 3   1.7704 0.8457 3   1.8469 1.0304 3   2 1 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.2296 0.8457 3   2 0.8 3   2 1 3   2.1531 1.0304 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.4243 0.9757 3   2.2296 0.8457 3   2.1531 1.0304 3   2.2828 1.1172 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5543 1.1704 3   2.4243 0.9757 3   2.2828 1.1172 3   2.3696 1.2469 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.6 1.4 3   2.5543 1.1704 3   2.3696 1.2469 3   2.4 1.4 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5543 1.6296 3   2.6 1.4 3   2.4 1.4 3   2.3696 1.5531 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.4243 1.8243 3   2.5543 1.6296 3   2.3696 1.5531 3   2.2828 1.6828 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.2296 1.9543 3   2.4243 1.8243 3   2.2828 1.6828 3   2.1531 1.7696 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2 3   2.2296 1.9543 3   2.1531 1.7696 3   2 1.8 3 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 3.4   1.6938 2.1391 3.4   2 2.2 3.4   2 2.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 3.4   1.4343 1.9657 3.4   1.6938 2.1391 3.4   1.6173 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 3.4   1.2609 1.7062 3.4   1.4343 1.9657 3.4   1.2929 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 3.4   1.2 1.4 3.4   1.2609 1.7062 3.4   1.0761 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 3.4   1.2609 1.0938 3.4   1.2 1.4 3.4   1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 3.4   1.4343 0.8343 3.4   1.2609 1.0938 3.4   1.0761 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 3.4   1.6938 0.6609 3.4   1.4343 0.8343 3.4   1.2929 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.4 3.4   2 0.6 3.4   1.6938 0.6609 3.4   1.6173 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 3.4   2.3062 0.6609 3.4   2 0.6 3.4   2 0.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 3.4   2.5657 0.8343 3.4   2.3062 0.6609 3.4   2.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 3.4   2.7391 1.0938 3.4   2.5657 0.8343 3.4   2.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 3 1.4 3.4   2.8 1.4 3.4   2.7391 1.0938 3.4   2.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 3.4   2.7391 1.7062 3.4   2.8 1.4 3.4   3 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 3.4   2.5657 1.9657 3.4   2.7391 1.7062 3.4   2.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 3.4   2.3062 2.1391 3.4   2.5657 1.9657 3.4   2.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2.4 3.4   2 2.2 3.4   2.3062 2.1391 3.4   2.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 1.5   2 2.4 1.5   2 2.2 1.5   1.6938 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 1.5   1.6173 2.3239 1.5   1.6938 2.1391 1.5   1.4343 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 1.5   1.2929 2.1071 1.5   1.4343 1.9657 1.5   1.2609 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 1.5   1.0761 1.7827 1.5   1.2609 1.7062 1.5   1.2 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 1.5   1 1.4 1.5   1.2 1.4 1.5   1.2609 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 1.5   1.0761 1.0173 1.5   1.2609 1.0938 1.5   1.4343 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 1.5   1.2929 0.6929 1.5   1.4343 0.8343 1.5   1.6938 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.4 1.5   1.6173 0.4761 1.5   1.6938 0.6609 1.5   2 0.6 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 1.5   2 0.4 1.5   2 0.6 1.5   2.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 1.5   2.3827 0.4761 1.5   2.3062 0.6609 1.5   2.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 1.5   2.7071 0.6929 1.5   2.5657 0.8343 1.5   2.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 3 1.4 1.5   2.9239 1.0173 1.5   2.7391 1.0938 1.5   2.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 1.5   3 1.4 1.5   2.8 1.4 1.5   2.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 1.5   2.9239 1.7827 1.5   2.7391 1.7062 1.5   2.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 1.5   2.7071 2.1071 1.5   2.5657 1.9657 1.5   2.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2.4 1.5   2.3827 2.3239 1.5   2.3062 2.1391 1.5   2 2.2 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.8 1.4 1   2.7391 1.7062 1   2.7391 1.7062 1.5   2.8 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7391 1.7062 1   2.5657 1.9657 1   2.5657 1.9657 1.5   2.7391 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5657 1.9657 1   2.3062 2.1391 1   2.3062 2.1391 1.5   2.5657 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3062 2.1391 1   2 2.2 1   2 2.2 1.5   2.3062 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2.2 1   1.6938 2.1391 1   1.6938 2.1391 1.5   2 2.2 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6938 2.1391 1   1.4343 1.9657 1   1.4343 1.9657 1.5   1.6938 2.1391 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4343 1.9657 1   1.2609 1.7062 1   1.2609 1.7062 1.5   1.4343 1.9657 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2609 1.7062 1   1.2 1.4 1   1.2 1.4 1.5   1.2609 1.7062 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2 1.4 1   1.2609 1.0938 1   1.2609 1.0938 1.5   1.2 1.4 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2609 1.0938 1   1.4343 0.8343 1   1.4343 0.8343 1.5   1.2609 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.4343 0.8343 1   1.6938 0.6609 1   1.6938 0.6609 1.5   1.4343 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6938 0.6609 1   2 0.6 1   2 0.6 1.5   1.6938 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.6 1   2.3062 0.6609 1   2.3062 0.6609 1.5   2 0.6 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3062 0.6609 1   2.5657 0.8343 1   2.5657 0.8343 1.5   2.3062 0.6609 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.5657 0.8343 1   2.7391 1.0938 1   2.7391 1.0938 1.5   2.5657 0.8343 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7391 1.0938 1   2.8 1.4 1   2.8 1.4 1.5   2.7391 1.0938 1.5 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 3 1.4 1.5   2.9239 1.7827 1.5   2.9239 1.7827 3.4   3 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.7827 1.5   2.7071 2.1071 1.5   2.7071 2.1071 3.4   2.9239 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 2.1071 1.5   2.3827 2.3239 1.5   2.3827 2.3239 3.4   2.7071 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 2.3239 1.5   2 2.4 1.5   2 2.4 3.4   2.3827 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 2.4 1.5   1.6173 2.3239 1.5   1.6173 2.3239 3.4   2 2.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 2.3239 1.5   1.2929 2.1071 1.5   1.2929 2.1071 3.4   1.6173 2.3239 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 2.1071 1.5   1.0761 1.7827 1.5   1.0761 1.7827 3.4   1.2929 2.1071 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.7827 1.5   1 1.4 1.5   1 1.4 3.4   1.0761 1.7827 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1 1.4 1.5   1.0761 1.0173 1.5   1.0761 1.0173 3.4   1 1.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.0761 1.0173 1.5   1.2929 0.6929 1.5   1.2929 0.6929 3.4   1.0761 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.2929 0.6929 1.5   1.6173 0.4761 1.5   1.6173 0.4761 3.4   1.2929 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 1.6173 0.4761 1.5   2 0.4 1.5   2 0.4 3.4   1.6173 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2 0.4 1.5   2.3827 0.4761 1.5   2.3827 0.4761 3.4   2 0.4 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.3827 0.4761 1.5   2.7071 0.6929 1.5   2.7071 0.6929 3.4   2.3827 0.4761 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.7071 0.6929 1.5   2.9239 1.0173 1.5   2.9239 1.0173 3.4   2.7071 0.6929 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_dark_gray 2.9239 1.0173 1.5   3 1.4 1.5   3 1.4 3.4   2.9239 1.0173 3.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.4 1.4 5.4   0.4 1.4 5.8   0.3696 1.5531 5.8   0.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3696 1.5531 5.4   0.3696 1.5531 5.8   0.2828 1.6828 5.8   0.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.2828 1.6828 5.4   0.2828 1.6828 5.8   0.1531 1.7696 5.8   0.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.1531 1.7696 5.4   0.1531 1.7696 5.8   0 1.8 5.8   0 1.8 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 1.8 5.4   0 1.8 5.8   -0.1531 1.7696 5.8   -0.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.1531 1.7696 5.4   -0.1531 1.7696 5.8   -0.2828 1.6828 5.8   -0.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.2828 1.6828 5.4   -0.2828 1.6828 5.8   -0.3696 1.5531 5.8   -0.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3696 1.5531 5.4   -0.3696 1.5531 5.8   -0.4 1.4 5.8   -0.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.4 1.4 5.4   -0.4 1.4 5.8   -0.3696 1.2469 5.8   -0.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3696 1.2469 5.4   -0.3696 1.2469 5.8   -0.2828 1.1172 5.8   -0.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.2828 1.1172 5.4   -0.2828 1.1172 5.8   -0.1531 1.0304 5.8   -0.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.1531 1.0304 5.4   -0.1531 1.0304 5.8   0 1 5.8   0 1 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 1 5.4   0 1 5.8   0.1531 1.0304 5.8   0.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.1531 1.0304 5.4   0.1531 1.0304 5.8   0.2828 1.1172 5.8   0.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.2828 1.1172 5.4   0.2828 1.1172 5.8   0.3696 1.2469 5.8   0.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3696 1.2469 5.4   0.3696 1.2469 5.8   0.4 1.4 5.8   0.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3062 2.1391 5.8   -0.2296 1.9543 5.8   0 2 5.8   0 2.2 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5657 1.9657 5.8   -0.4243 1.8243 5.8   -0.2296 1.9543 5.8   -0.3062 2.1391 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7391 1.7062 5.8   -0.5543 1.6296 5.8   -0.4243 1.8243 5.8   -0.5657 1.9657 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.8 1.4 5.8   -0.6 1.4 5.8   -0.5543 1.6296 5.8   -0.7391 1.7062 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7391 1.0938 5.8   -0.5543 1.1704 5.8   -0.6 1.4 5.8   -0.8 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5657 0.8343 5.8   -0.4243 0.9757 5.8   -0.5543 1.1704 5.8   -0.7391 1.0938 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3062 0.6609 5.8   -0.2296 0.8457 5.8   -0.4243 0.9757 5.8   -0.5657 0.8343 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.6 5.8   0 0.8 5.8   -0.2296 0.8457 5.8   -0.3062 0.6609 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3062 0.6609 5.8   0.2296 0.8457 5.8   0 0.8 5.8   0 0.6 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5657 0.8343 5.8   0.4243 0.9757 5.8   0.2296 0.8457 5.8   0.3062 0.6609 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7391 1.0938 5.8   0.5543 1.1704 5.8   0.4243 0.9757 5.8   0.5657 0.8343 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.4 5.8   0.6 1.4 5.8   0.5543 1.1704 5.8   0.7391 1.0938 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7391 1.7062 5.8   0.5543 1.6296 5.8   0.6 1.4 5.8   0.8 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5657 1.9657 5.8   0.4243 1.8243 5.8   0.5543 1.6296 5.8   0.7391 1.7062 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3062 2.1391 5.8   0.2296 1.9543 5.8   0.4243 1.8243 5.8   0.5657 1.9657 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2.2 5.8   0 2 5.8   0.2296 1.9543 5.8   0.3062 2.1391 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.2296 1.9543 5.4   0 2 5.4   0 1.8 5.4   -0.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.4243 1.8243 5.4   -0.2296 1.9543 5.4   -0.1531 1.7696 5.4   -0.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5543 1.6296 5.4   -0.4243 1.8243 5.4   -0.2828 1.6828 5.4   -0.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.4 5.4   -0.5543 1.6296 5.4   -0.3696 1.5531 5.4   -0.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5543 1.1704 5.4   -0.6 1.4 5.4   -0.4 1.4 5.4   -0.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.4243 0.9757 5.4   -0.5543 1.1704 5.4   -0.3696 1.2469 5.4   -0.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.2296 0.8457 5.4   -0.4243 0.9757 5.4   -0.2828 1.1172 5.4   -0.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.8 5.4   -0.2296 0.8457 5.4   -0.1531 1.0304 5.4   0 1 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.2296 0.8457 5.4   0 0.8 5.4   0 1 5.4   0.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.4243 0.9757 5.4   0.2296 0.8457 5.4   0.1531 1.0304 5.4   0.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5543 1.1704 5.4   0.4243 0.9757 5.4   0.2828 1.1172 5.4   0.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.6 1.4 5.4   0.5543 1.1704 5.4   0.3696 1.2469 5.4   0.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5543 1.6296 5.4   0.6 1.4 5.4   0.4 1.4 5.4   0.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.4243 1.8243 5.4   0.5543 1.6296 5.4   0.3696 1.5531 5.4   0.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.2296 1.9543 5.4   0.4243 1.8243 5.4   0.2828 1.6828 5.4   0.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2 5.4   0.2296 1.9543 5.4   0.1531 1.7696 5.4   0 1.8 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 2.3239 5.8   -0.3062 2.1391 5.8   0 2.2 5.8   0 2.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 2.1071 5.8   -0.5657 1.9657 5.8   -0.3062 2.1391 5.8   -0.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.7827 5.8   -0.7391 1.7062 5.8   -0.5657 1.9657 5.8   -0.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.4 5.8   -0.8 1.4 5.8   -0.7391 1.7062 5.8   -0.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.0173 5.8   -0.7391 1.0938 5.8   -0.8 1.4 5.8   -1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 0.6929 5.8   -0.5657 0.8343 5.8   -0.7391 1.0938 5.8   -0.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 0.4761 5.8   -0.3062 0.6609 5.8   -0.5657 0.8343 5.8   -0.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.4 5.8   0 0.6 5.8   -0.3062 0.6609 5.8   -0.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 0.4761 5.8   0.3062 0.6609 5.8   0 0.6 5.8   0 0.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 0.6929 5.8   0.5657 0.8343 5.8   0.3062 0.6609 5.8   0.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.0173 5.8   0.7391 1.0938 5.8   0.5657 0.8343 5.8   0.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 5.8   0.8 1.4 5.8   0.7391 1.0938 5.8   0.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.7827 5.8   0.7391 1.7062 5.8   0.8 1.4 5.8   1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 2.1071 5.8   0.5657 1.9657 5.8   0.7391 1.7062 5.8   0.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 2.3239 5.8   0.3062 2.1391 5.8   0.5657 1.9657 5.8   0.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2.4 5.8   0 2.2 5.8   0.3062 2.1391 5.8   0.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 2.3239 3.9   0 2.4 3.9   0 2.2 3.9   -0.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 2.1071 3.9   -0.3827 2.3239 3.9   -0.3062 2.1391 3.9   -0.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.7827 3.9   -0.7071 2.1071 3.9   -0.5657 1.9657 3.9   -0.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.4 3.9   -0.9239 1.7827 3.9   -0.7391 1.7062 3.9   -0.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.0173 3.9   -1 1.4 3.9   -0.8 1.4 3.9   -0.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 0.6929 3.9   -0.9239 1.0173 3.9   -0.7391 1.0938 3.9   -0.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 0.4761 3.9   -0.7071 0.6929 3.9   -0.5657 0.8343 3.9   -0.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.4 3.9   -0.3827 0.4761 3.9   -0.3062 0.6609 3.9   0 0.6 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 0.4761 3.9   0 0.4 3.9   0 0.6 3.9   0.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 0.6929 3.9   0.3827 0.4761 3.9   0.3062 0.6609 3.9   0.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.0173 3.9   0.7071 0.6929 3.9   0.5657 0.8343 3.9   0.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 3.9   0.9239 1.0173 3.9   0.7391 1.0938 3.9   0.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.7827 3.9   1 1.4 3.9   0.8 1.4 3.9   0.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 2.1071 3.9   0.9239 1.7827 3.9   0.7391 1.7062 3.9   0.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 2.3239 3.9   0.7071 2.1071 3.9   0.5657 1.9657 3.9   0.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2.4 3.9   0.3827 2.3239 3.9   0.3062 2.1391 3.9   0 2.2 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.4 3.4   0.7391 1.7062 3.4   0.7391 1.7062 3.9   0.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7391 1.7062 3.4   0.5657 1.9657 3.4   0.5657 1.9657 3.9   0.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5657 1.9657 3.4   0.3062 2.1391 3.4   0.3062 2.1391 3.9   0.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3062 2.1391 3.4   0 2.2 3.4   0 2.2 3.9   0.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2.2 3.4   -0.3062 2.1391 3.4   -0.3062 2.1391 3.9   0 2.2 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3062 2.1391 3.4   -0.5657 1.9657 3.4   -0.5657 1.9657 3.9   -0.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5657 1.9657 3.4   -0.7391 1.7062 3.4   -0.7391 1.7062 3.9   -0.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7391 1.7062 3.4   -0.8 1.4 3.4   -0.8 1.4 3.9   -0.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.8 1.4 3.4   -0.7391 1.0938 3.4   -0.7391 1.0938 3.9   -0.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7391 1.0938 3.4   -0.5657 0.8343 3.4   -0.5657 0.8343 3.9   -0.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.5657 0.8343 3.4   -0.3062 0.6609 3.4   -0.3062 0.6609 3.9   -0.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3062 0.6609 3.4   0 0.6 3.4   0 0.6 3.9   -0.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.6 3.4   0.3062 0.6609 3.4   0.3062 0.6609 3.9   0 0.6 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3062 0.6609 3.4   0.5657 0.8343 3.4   0.5657 0.8343 3.9   0.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.5657 0.8343 3.4   0.7391 1.0938 3.4   0.7391 1.0938 3.9   0.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7391 1.0938 3.4   0.8 1.4 3.4   0.8 1.4 3.9   0.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 3.9   0.9239 1.7827 3.9   0.9239 1.7827 5.8   1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.7827 3.9   0.7071 2.1071 3.9   0.7071 2.1071 5.8   0.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 2.1071 3.9   0.3827 2.3239 3.9   0.3827 2.3239 5.8   0.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 2.3239 3.9   0 2.4 3.9   0 2.4 5.8   0.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 2.4 3.9   -0.3827 2.3239 3.9   -0.3827 2.3239 5.8   0 2.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 2.3239 3.9   -0.7071 2.1071 3.9   -0.7071 2.1071 5.8   -0.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 2.1071 3.9   -0.9239 1.7827 3.9   -0.9239 1.7827 5.8   -0.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.7827 3.9   -1 1.4 3.9   -1 1.4 5.8   -0.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.4 3.9   -0.9239 1.0173 3.9   -0.9239 1.0173 5.8   -1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.9239 1.0173 3.9   -0.7071 0.6929 3.9   -0.7071 0.6929 5.8   -0.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.7071 0.6929 3.9   -0.3827 0.4761 3.9   -0.3827 0.4761 5.8   -0.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.3827 0.4761 3.9   0 0.4 3.9   0 0.4 5.8   -0.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0 0.4 3.9   0.3827 0.4761 3.9   0.3827 0.4761 5.8   0 0.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.3827 0.4761 3.9   0.7071 0.6929 3.9   0.7071 0.6929 5.8   0.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.7071 0.6929 3.9   0.9239 1.0173 3.9   0.9239 1.0173 5.8   0.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.9239 1.0173 3.9   1 1.4 3.9   1 1.4 5.8   0.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.4 1.4 5.4   2.4 1.4 5.8   2.3696 1.5531 5.8   2.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3696 1.5531 5.4   2.3696 1.5531 5.8   2.2828 1.6828 5.8   2.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.2828 1.6828 5.4   2.2828 1.6828 5.8   2.1531 1.7696 5.8   2.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.1531 1.7696 5.4   2.1531 1.7696 5.8   2 1.8 5.8   2 1.8 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 1.8 5.4   2 1.8 5.8   1.8469 1.7696 5.8   1.8469 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.8469 1.7696 5.4   1.8469 1.7696 5.8   1.7172 1.6828 5.8   1.7172 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.7172 1.6828 5.4   1.7172 1.6828 5.8   1.6304 1.5531 5.8   1.6304 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6304 1.5531 5.4   1.6304 1.5531 5.8   1.6 1.4 5.8   1.6 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6 1.4 5.4   1.6 1.4 5.8   1.6304 1.2469 5.8   1.6304 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6304 1.2469 5.4   1.6304 1.2469 5.8   1.7172 1.1172 5.8   1.7172 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.7172 1.1172 5.4   1.7172 1.1172 5.8   1.8469 1.0304 5.8   1.8469 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.8469 1.0304 5.4   1.8469 1.0304 5.8   2 1 5.8   2 1 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 1 5.4   2 1 5.8   2.1531 1.0304 5.8   2.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.1531 1.0304 5.4   2.1531 1.0304 5.8   2.2828 1.1172 5.8   2.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.2828 1.1172 5.4   2.2828 1.1172 5.8   2.3696 1.2469 5.8   2.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3696 1.2469 5.4   2.3696 1.2469 5.8   2.4 1.4 5.8   2.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6938 2.1391 5.8   1.7704 1.9543 5.8   2 2 5.8   2 2.2 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4343 1.9657 5.8   1.5757 1.8243 5.8   1.7704 1.9543 5.8   1.6938 2.1391 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2609 1.7062 5.8   1.4457 1.6296 5.8   1.5757 1.8243 5.8   1.4343 1.9657 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4 5.8   1.4 1.4 5.8   1.4457 1.6296 5.8   1.2609 1.7062 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2609 1.0938 5.8   1.4457 1.1704 5.8   1.4 1.4 5.8   1.2 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4343 0.8343 5.8   1.5757 0.9757 5.8   1.4457 1.1704 5.8   1.2609 1.0938 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6938 0.6609 5.8   1.7704 0.8457 5.8   1.5757 0.9757 5.8   1.4343 0.8343 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.6 5.8   2 0.8 5.8   1.7704 0.8457 5.8   1.6938 0.6609 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3062 0.6609 5.8   2.2296 0.8457 5.8   2 0.8 5.8   2 0.6 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5657 0.8343 5.8   2.4243 0.9757 5.8   2.2296 0.8457 5.8   2.3062 0.6609 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7391 1.0938 5.8   2.5543 1.1704 5.8   2.4243 0.9757 5.8   2.5657 0.8343 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.8 1.4 5.8   2.6 1.4 5.8   2.5543 1.1704 5.8   2.7391 1.0938 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7391 1.7062 5.8   2.5543 1.6296 5.8   2.6 1.4 5.8   2.8 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5657 1.9657 5.8   2.4243 1.8243 5.8   2.5543 1.6296 5.8   2.7391 1.7062 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3062 2.1391 5.8   2.2296 1.9543 5.8   2.4243 1.8243 5.8   2.5657 1.9657 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2.2 5.8   2 2 5.8   2.2296 1.9543 5.8   2.3062 2.1391 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.7704 1.9543 5.4   2 2 5.4   2 1.8 5.4   1.8469 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.5757 1.8243 5.4   1.7704 1.9543 5.4   1.8469 1.7696 5.4   1.7172 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4457 1.6296 5.4   1.5757 1.8243 5.4   1.7172 1.6828 5.4   1.6304 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4 1.4 5.4   1.4457 1.6296 5.4   1.6304 1.5531 5.4   1.6 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4457 1.1704 5.4   1.4 1.4 5.4   1.6 1.4 5.4   1.6304 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.5757 0.9757 5.4   1.4457 1.1704 5.4   1.6304 1.2469 5.4   1.7172 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.7704 0.8457 5.4   1.5757 0.9757 5.4   1.7172 1.1172 5.4   1.8469 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.8 5.4   1.7704 0.8457 5.4   1.8469 1.0304 5.4   2 1 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.2296 0.8457 5.4   2 0.8 5.4   2 1 5.4   2.1531 1.0304 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.4243 0.9757 5.4   2.2296 0.8457 5.4   2.1531 1.0304 5.4   2.2828 1.1172 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5543 1.1704 5.4   2.4243 0.9757 5.4   2.2828 1.1172 5.4   2.3696 1.2469 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.4 5.4   2.5543 1.1704 5.4   2.3696 1.2469 5.4   2.4 1.4 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5543 1.6296 5.4   2.6 1.4 5.4   2.4 1.4 5.4   2.3696 1.5531 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.4243 1.8243 5.4   2.5543 1.6296 5.4   2.3696 1.5531 5.4   2.2828 1.6828 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.2296 1.9543 5.4   2.4243 1.8243 5.4   2.2828 1.6828 5.4   2.1531 1.7696 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2 5.4   2.2296 1.9543 5.4   2.1531 1.7696 5.4   2 1.8 5.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 2.3239 5.8   1.6938 2.1391 5.8   2 2.2 5.8   2 2.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 2.1071 5.8   1.4343 1.9657 5.8   1.6938 2.1391 5.8   1.6173 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.7827 5.8   1.2609 1.7062 5.8   1.4343 1.9657 5.8   1.2929 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 5.8   1.2 1.4 5.8   1.2609 1.7062 5.8   1.0761 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.0173 5.8   1.2609 1.0938 5.8   1.2 1.4 5.8   1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 0.6929 5.8   1.4343 0.8343 5.8   1.2609 1.0938 5.8   1.0761 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 0.4761 5.8   1.6938 0.6609 5.8   1.4343 0.8343 5.8   1.2929 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.4 5.8   2 0.6 5.8   1.6938 0.6609 5.8   1.6173 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 0.4761 5.8   2.3062 0.6609 5.8   2 0.6 5.8   2 0.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 0.6929 5.8   2.5657 0.8343 5.8   2.3062 0.6609 5.8   2.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.0173 5.8   2.7391 1.0938 5.8   2.5657 0.8343 5.8   2.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.4 5.8   2.8 1.4 5.8   2.7391 1.0938 5.8   2.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.7827 5.8   2.7391 1.7062 5.8   2.8 1.4 5.8   3 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 2.1071 5.8   2.5657 1.9657 5.8   2.7391 1.7062 5.8   2.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 2.3239 5.8   2.3062 2.1391 5.8   2.5657 1.9657 5.8   2.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2.4 5.8   2 2.2 5.8   2.3062 2.1391 5.8   2.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 2.3239 3.9   2 2.4 3.9   2 2.2 3.9   1.6938 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 2.1071 3.9   1.6173 2.3239 3.9   1.6938 2.1391 3.9   1.4343 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.7827 3.9   1.2929 2.1071 3.9   1.4343 1.9657 3.9   1.2609 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 3.9   1.0761 1.7827 3.9   1.2609 1.7062 3.9   1.2 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.0173 3.9   1 1.4 3.9   1.2 1.4 3.9   1.2609 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 0.6929 3.9   1.0761 1.0173 3.9   1.2609 1.0938 3.9   1.4343 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 0.4761 3.9   1.2929 0.6929 3.9   1.4343 0.8343 3.9   1.6938 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.4 3.9   1.6173 0.4761 3.9   1.6938 0.6609 3.9   2 0.6 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 0.4761 3.9   2 0.4 3.9   2 0.6 3.9   2.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 0.6929 3.9   2.3827 0.4761 3.9   2.3062 0.6609 3.9   2.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.0173 3.9   2.7071 0.6929 3.9   2.5657 0.8343 3.9   2.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.4 3.9   2.9239 1.0173 3.9   2.7391 1.0938 3.9   2.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.7827 3.9   3 1.4 3.9   2.8 1.4 3.9   2.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 2.1071 3.9   2.9239 1.7827 3.9   2.7391 1.7062 3.9   2.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 2.3239 3.9   2.7071 2.1071 3.9   2.5657 1.9657 3.9   2.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2.4 3.9   2.3827 2.3239 3.9   2.3062 2.1391 3.9   2 2.2 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.8 1.4 3.4   2.7391 1.7062 3.4   2.7391 1.7062 3.9   2.8 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7391 1.7062 3.4   2.5657 1.9657 3.4   2.5657 1.9657 3.9   2.7391 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5657 1.9657 3.4   2.3062 2.1391 3.4   2.3062 2.1391 3.9   2.5657 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3062 2.1391 3.4   2 2.2 3.4   2 2.2 3.9   2.3062 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2.2 3.4   1.6938 2.1391 3.4   1.6938 2.1391 3.9   2 2.2 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6938 2.1391 3.4   1.4343 1.9657 3.4   1.4343 1.9657 3.9   1.6938 2.1391 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4343 1.9657 3.4   1.2609 1.7062 3.4   1.2609 1.7062 3.9   1.4343 1.9657 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2609 1.7062 3.4   1.2 1.4 3.4   1.2 1.4 3.9   1.2609 1.7062 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4 3.4   1.2609 1.0938 3.4   1.2609 1.0938 3.9   1.2 1.4 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2609 1.0938 3.4   1.4343 0.8343 3.4   1.4343 0.8343 3.9   1.2609 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4343 0.8343 3.4   1.6938 0.6609 3.4   1.6938 0.6609 3.9   1.4343 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6938 0.6609 3.4   2 0.6 3.4   2 0.6 3.9   1.6938 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.6 3.4   2.3062 0.6609 3.4   2.3062 0.6609 3.9   2 0.6 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3062 0.6609 3.4   2.5657 0.8343 3.4   2.5657 0.8343 3.9   2.3062 0.6609 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.5657 0.8343 3.4   2.7391 1.0938 3.4   2.7391 1.0938 3.9   2.5657 0.8343 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7391 1.0938 3.4   2.8 1.4 3.4   2.8 1.4 3.9   2.7391 1.0938 3.9 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.4 3.9   2.9239 1.7827 3.9   2.9239 1.7827 5.8   3 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.7827 3.9   2.7071 2.1071 3.9   2.7071 2.1071 5.8   2.9239 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 2.1071 3.9   2.3827 2.3239 3.9   2.3827 2.3239 5.8   2.7071 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 2.3239 3.9   2 2.4 3.9   2 2.4 5.8   2.3827 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 2.4 3.9   1.6173 2.3239 3.9   1.6173 2.3239 5.8   2 2.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 2.3239 3.9   1.2929 2.1071 3.9   1.2929 2.1071 5.8   1.6173 2.3239 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 2.1071 3.9   1.0761 1.7827 3.9   1.0761 1.7827 5.8   1.2929 2.1071 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.7827 3.9   1 1.4 3.9   1 1.4 5.8   1.0761 1.7827 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1 1.4 3.9   1.0761 1.0173 3.9   1.0761 1.0173 5.8   1 1.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.0761 1.0173 3.9   1.2929 0.6929 3.9   1.2929 0.6929 5.8   1.0761 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2929 0.6929 3.9   1.6173 0.4761 3.9   1.6173 0.4761 5.8   1.2929 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.6173 0.4761 3.9   2 0.4 3.9   2 0.4 5.8   1.6173 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2 0.4 3.9   2.3827 0.4761 3.9   2.3827 0.4761 5.8   2 0.4 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.3827 0.4761 3.9   2.7071 0.6929 3.9   2.7071 0.6929 5.8   2.3827 0.4761 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.7071 0.6929 3.9   2.9239 1.0173 3.9   2.9239 1.0173 5.8   2.7071 0.6929 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.9239 1.0173 3.9   3 1.4 3.9   3 1.4 5.8   2.9239 1.0173 5.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 2.4 0.8   3 0.4 0.8   -1 0.4 0.8   -1 2.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 0.4 1   3 0.4 1   3 2.4 1   -1 2.4 1 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 2.4 1   3 2.4 1   3 2.4 0.8   -1 2.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 0.4 1   -1 2.4 1   -1 2.4 0.8   -1 0.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 2.4 1   3 0.4 1   3 0.4 0.8   3 2.4 0.8 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.7696 -0.1531   2.6 1.8 -0.4   2.6 1.8 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.6828 -0.2828   2.6 1.8 -0.4   2.6 1.7696 -0.1531 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.5531 -0.3696   2.6 1.8 -0.4   2.6 1.6828 -0.2828 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 -0.4   2.6 1.8 -0.4   2.6 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.5531 0.3696   2.6 1.8 0.4   2.6 1.4 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.6828 0.2828   2.6 1.8 0.4   2.6 1.5531 0.3696 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.7696 0.1531   2.6 1.8 0.4   2.6 1.6828 0.2828 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.8 0   2.6 1.8 0.4   2.6 1.7696 0.1531 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.5848 -0.0765   2.6 1.6 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.5414 -0.1414   2.6 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.4765 -0.1848   2.6 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.4 -0.2   2.6 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.3235 -0.1848   2.6 1.4 -0.2 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.2586 -0.1414   2.6 1.3235 -0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.2152 -0.0765   2.6 1.2586 -0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.2 0   2.6 1.2152 -0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.2152 0.0765   2.6 1.2 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.2586 0.1414   2.6 1.2152 0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.3235 0.1848   2.6 1.2586 0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.4 0.2   2.6 1.3235 0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.4765 0.1848   2.6 1.4 0.2 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.5414 0.1414   2.6 1.4765 0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.5848 0.0765   2.6 1.5414 0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 0   2.6 1.6 0   2.6 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.5531 -0.3696   2.6 1.6828 -0.2828   3 1.6828 -0.2828   3 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.6828 -0.2828   2.6 1.7696 -0.1531   3 1.7696 -0.1531   3 1.6828 -0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.7696 -0.1531   2.6 1.8 0   3 1.8 0   3 1.7696 -0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.8 0   2.6 1.7696 0.1531   3 1.7696 0.1531   3 1.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.7696 0.1531   2.6 1.6828 0.2828   3 1.6828 0.2828   3 1.7696 0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.6828 0.2828   2.6 1.5531 0.3696   3 1.5531 0.3696   3 1.6828 0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.7696 0.1531   3 1.5848 0.0765   3 1.6 0   3 1.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.6828 0.2828   3 1.5414 0.1414   3 1.5848 0.0765   3 1.7696 0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.5531 0.3696   3 1.4765 0.1848   3 1.5414 0.1414   3 1.6828 0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.4 0.4   3 1.4 0.2   3 1.4765 0.1848   3 1.5531 0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.2469 0.3696   3 1.3235 0.1848   3 1.4 0.2   3 1.4 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.1172 0.2828   3 1.2586 0.1414   3 1.3235 0.1848   3 1.2469 0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.0304 0.1531   3 1.2152 0.0765   3 1.2586 0.1414   3 1.1172 0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1 0   3 1.2 0   3 1.2152 0.0765   3 1.0304 0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.0304 -0.1531   3 1.2152 -0.0765   3 1.2 0   3 1 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.1172 -0.2828   3 1.2586 -0.1414   3 1.2152 -0.0765   3 1.0304 -0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.2469 -0.3696   3 1.3235 -0.1848   3 1.2586 -0.1414   3 1.1172 -0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.4 -0.4   3 1.4 -0.2   3 1.3235 -0.1848   3 1.2469 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.5531 -0.3696   3 1.4765 -0.1848   3 1.4 -0.2   3 1.4 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.6828 -0.2828   3 1.5414 -0.1414   3 1.4765 -0.1848   3 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.7696 -0.1531   3 1.5848 -0.0765   3 1.5414 -0.1414   3 1.6828 -0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 3 1.8 0   3 1.6 0   3 1.5848 -0.0765   3 1.7696 -0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.4 -0.2   3 1.4 -0.2   3 1.4765 -0.1848   2.6 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.4765 -0.1848   3 1.4765 -0.1848   3 1.5414 -0.1414   2.6 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.5414 -0.1414   3 1.5414 -0.1414   3 1.5848 -0.0765   2.6 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.5848 -0.0765   3 1.5848 -0.0765   3 1.6 0   2.6 1.6 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.6 0   3 1.6 0   3 1.5848 0.0765   2.6 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.5848 0.0765   3 1.5848 0.0765   3 1.5414 0.1414   2.6 1.5414 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.5414 0.1414   3 1.5414 0.1414   3 1.4765 0.1848   2.6 1.4765 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.4765 0.1848   3 1.4765 0.1848   3 1.4 0.2   2.6 1.4 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.4 0.2   3 1.4 0.2   3 1.3235 0.1848   2.6 1.3235 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.3235 0.1848   3 1.3235 0.1848   3 1.2586 0.1414   2.6 1.2586 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.2586 0.1414   3 1.2586 0.1414   3 1.2152 0.0765   2.6 1.2152 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.2152 0.0765   3 1.2152 0.0765   3 1.2 0   2.6 1.2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.2 0   3 1.2 0   3 1.2152 -0.0765   2.6 1.2152 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.2152 -0.0765   3 1.2152 -0.0765   3 1.2586 -0.1414   2.6 1.2586 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.2586 -0.1414   3 1.2586 -0.1414   3 1.3235 -0.1848   2.6 1.3235 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.3235 -0.1848   3 1.3235 -0.1848   3 1.4 -0.2   2.6 1.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.8 0.4   2.6 2 0.8   2.6 0.8 0.8   2.6 1.4 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 2 0   2.6 1.8243 -0.4243   2.6 1.9543 -0.2296 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 -0.6   2.6 1.6296 -0.5543   2.6 1.8243 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.8 0   2.6 2 0   2.6 2 0.8   2.6 1.8 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.8243 -0.4243   2.6 2 0   2.6 1.8 0   2.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.8243 -0.4243   2.6 1.8 -0.4   2.6 1.4 -0.4   2.6 1.4 -0.6 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 0.8 0   2.6 0.8457 -0.2296   2.6 0.9757 -0.4243 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1.4 -0.6   2.6 0.9757 -0.4243   2.6 1.1704 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 0.8 0.8   2.6 0.8 0   2.6 1 0   2.6 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.6 1 0.4   2.6 1.4 0.4   2.6 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1 0   2.6 0.8 0   2.6 0.9757 -0.4243   2.6 1 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 1.4 -0.4   2.6 1 -0.4   2.6 0.9757 -0.4243   2.6 1.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.9543 -0.2296   2.4 2 0   2.6 2 0   2.6 1.9543 -0.2296 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.8243 -0.4243   2.4 1.9543 -0.2296   2.6 1.9543 -0.2296   2.6 1.8243 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.6296 -0.5543   2.4 1.8243 -0.4243   2.6 1.8243 -0.4243   2.6 1.6296 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.4 -0.6   2.4 1.6296 -0.5543   2.6 1.6296 -0.5543   2.6 1.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.1704 -0.5543   2.4 1.4 -0.6   2.6 1.4 -0.6   2.6 1.1704 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 0.9757 -0.4243   2.4 1.1704 -0.5543   2.6 1.1704 -0.5543   2.6 0.9757 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 0.8457 -0.2296   2.4 0.9757 -0.4243   2.6 0.9757 -0.4243   2.6 0.8457 -0.2296 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 0.8 0   2.4 0.8457 -0.2296   2.6 0.8457 -0.2296   2.6 0.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 2 0.8   2.6 2 0   2.4 2 0   2.4 2 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.6 0.8 0.8   2.4 0.8 0.8   2.4 0.8 0   2.6 0.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.6296 -0.5543   2.4 1.4 -0.6   2.4 1.2 -0.55   2.4 1.6 -0.55 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 2 0   2.4 1.9543 -0.2296   2.4 1.8243 -0.4243   2.4 1.6296 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.6 0.8   2.4 2 0   2.4 1.6296 -0.5543   2.4 1.6 -0.55 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.4 2 0   2.4 1.6 0.8   2.4 2 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 0.8 0   2.4 1.1704 -0.5543   2.4 0.9757 -0.4243   2.4 0.8457 -0.2296 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.4 1.2 -0.55   2.4 1.4 -0.6   2.4 1.1704 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.1704 -0.5543   2.4 0.8 0   2.4 1.2 0.8   2.4 1.2 -0.55 LAYER triumphmkii_navalcannon
+TRI ld_yellow 2.4 1.2 0.8   2.4 0.8 0   2.4 0.8 0.8 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.7696 -0.1531   -0.6 1.8 0   -0.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.6828 -0.2828   -0.6 1.7696 -0.1531   -0.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.5531 -0.3696   -0.6 1.6828 -0.2828   -0.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 -0.4   -0.6 1.5531 -0.3696   -0.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.5531 0.3696   -0.6 1.4 0.4   -0.6 1.8 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.6828 0.2828   -0.6 1.5531 0.3696   -0.6 1.8 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.7696 0.1531   -0.6 1.6828 0.2828   -0.6 1.8 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.8 0   -0.6 1.7696 0.1531   -0.6 1.8 0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.6 0   -0.6 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.5848 -0.0765   -0.6 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.5414 -0.1414   -0.6 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.4765 -0.1848   -0.6 1.4 -0.2 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.4 -0.2   -0.6 1.3235 -0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.3235 -0.1848   -0.6 1.2586 -0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.2586 -0.1414   -0.6 1.2152 -0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.2152 -0.0765   -0.6 1.2 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.2 0   -0.6 1.2152 0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.2152 0.0765   -0.6 1.2586 0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.2586 0.1414   -0.6 1.3235 0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.3235 0.1848   -0.6 1.4 0.2 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.4 0.2   -0.6 1.4765 0.1848 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.4765 0.1848   -0.6 1.5414 0.1414 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.5414 0.1414   -0.6 1.5848 0.0765 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 0   -0.6 1.5848 0.0765   -0.6 1.6 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.5531 -0.3696   -1 1.5531 -0.3696   -1 1.6828 -0.2828   -0.6 1.6828 -0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.6828 -0.2828   -1 1.6828 -0.2828   -1 1.7696 -0.1531   -0.6 1.7696 -0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.7696 -0.1531   -1 1.7696 -0.1531   -1 1.8 0   -0.6 1.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.8 0   -1 1.8 0   -1 1.7696 0.1531   -0.6 1.7696 0.1531 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.7696 0.1531   -1 1.7696 0.1531   -1 1.6828 0.2828   -0.6 1.6828 0.2828 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.6828 0.2828   -1 1.6828 0.2828   -1 1.5531 0.3696   -0.6 1.5531 0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.7696 0.1531   -1 1.8 0   -1 1.6 0   -1 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.6828 0.2828   -1 1.7696 0.1531   -1 1.5848 0.0765   -1 1.5414 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.5531 0.3696   -1 1.6828 0.2828   -1 1.5414 0.1414   -1 1.4765 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.4 0.4   -1 1.5531 0.3696   -1 1.4765 0.1848   -1 1.4 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.2469 0.3696   -1 1.4 0.4   -1 1.4 0.2   -1 1.3235 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.1172 0.2828   -1 1.2469 0.3696   -1 1.3235 0.1848   -1 1.2586 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.0304 0.1531   -1 1.1172 0.2828   -1 1.2586 0.1414   -1 1.2152 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1 0   -1 1.0304 0.1531   -1 1.2152 0.0765   -1 1.2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.0304 -0.1531   -1 1 0   -1 1.2 0   -1 1.2152 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.1172 -0.2828   -1 1.0304 -0.1531   -1 1.2152 -0.0765   -1 1.2586 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.2469 -0.3696   -1 1.1172 -0.2828   -1 1.2586 -0.1414   -1 1.3235 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.4 -0.4   -1 1.2469 -0.3696   -1 1.3235 -0.1848   -1 1.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.5531 -0.3696   -1 1.4 -0.4   -1 1.4 -0.2   -1 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.6828 -0.2828   -1 1.5531 -0.3696   -1 1.4765 -0.1848   -1 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.7696 -0.1531   -1 1.6828 -0.2828   -1 1.5414 -0.1414   -1 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -1 1.8 0   -1 1.7696 -0.1531   -1 1.5848 -0.0765   -1 1.6 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.4 -0.2   -0.6 1.4765 -0.1848   -1 1.4765 -0.1848   -1 1.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.4765 -0.1848   -0.6 1.5414 -0.1414   -1 1.5414 -0.1414   -1 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.5414 -0.1414   -0.6 1.5848 -0.0765   -1 1.5848 -0.0765   -1 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.5848 -0.0765   -0.6 1.6 0   -1 1.6 0   -1 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.6 0   -0.6 1.5848 0.0765   -1 1.5848 0.0765   -1 1.6 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.5848 0.0765   -0.6 1.5414 0.1414   -1 1.5414 0.1414   -1 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.5414 0.1414   -0.6 1.4765 0.1848   -1 1.4765 0.1848   -1 1.5414 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.4765 0.1848   -0.6 1.4 0.2   -1 1.4 0.2   -1 1.4765 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.4 0.2   -0.6 1.3235 0.1848   -1 1.3235 0.1848   -1 1.4 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.3235 0.1848   -0.6 1.2586 0.1414   -1 1.2586 0.1414   -1 1.3235 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.2586 0.1414   -0.6 1.2152 0.0765   -1 1.2152 0.0765   -1 1.2586 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.2152 0.0765   -0.6 1.2 0   -1 1.2 0   -1 1.2152 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.2 0   -0.6 1.2152 -0.0765   -1 1.2152 -0.0765   -1 1.2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.2152 -0.0765   -0.6 1.2586 -0.1414   -1 1.2586 -0.1414   -1 1.2152 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.2586 -0.1414   -0.6 1.3235 -0.1848   -1 1.3235 -0.1848   -1 1.2586 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.3235 -0.1848   -0.6 1.4 -0.2   -1 1.4 -0.2   -1 1.3235 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.8 0.4   -0.6 1.4 0.4   -0.6 0.8 0.8   -0.6 2 0.8 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 2 0   -0.6 1.9543 -0.2296   -0.6 1.8243 -0.4243 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 -0.6   -0.6 1.8243 -0.4243   -0.6 1.6296 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.8 0   -0.6 1.8 0.4   -0.6 2 0.8   -0.6 2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.8243 -0.4243   -0.6 1.8 -0.4   -0.6 1.8 0   -0.6 2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.8243 -0.4243   -0.6 1.4 -0.6   -0.6 1.4 -0.4   -0.6 1.8 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 0.8 0   -0.6 0.9757 -0.4243   -0.6 0.8457 -0.2296 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1.4 -0.6   -0.6 1.1704 -0.5543   -0.6 0.9757 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 0.8 0.8   -0.6 1 0.4   -0.6 1 0   -0.6 0.8 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.6 1 0.4   -0.6 0.8 0.8   -0.6 1.4 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1 0   -0.6 1 -0.4   -0.6 0.9757 -0.4243   -0.6 0.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 1.4 -0.4   -0.6 1.4 -0.6   -0.6 0.9757 -0.4243   -0.6 1 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.9543 -0.2296   -0.6 1.9543 -0.2296   -0.6 2 0   -0.4 2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.8243 -0.4243   -0.6 1.8243 -0.4243   -0.6 1.9543 -0.2296   -0.4 1.9543 -0.2296 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.6296 -0.5543   -0.6 1.6296 -0.5543   -0.6 1.8243 -0.4243   -0.4 1.8243 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.4 -0.6   -0.6 1.4 -0.6   -0.6 1.6296 -0.5543   -0.4 1.6296 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.1704 -0.5543   -0.6 1.1704 -0.5543   -0.6 1.4 -0.6   -0.4 1.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 0.9757 -0.4243   -0.6 0.9757 -0.4243   -0.6 1.1704 -0.5543   -0.4 1.1704 -0.5543 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 0.8457 -0.2296   -0.6 0.8457 -0.2296   -0.6 0.9757 -0.4243   -0.4 0.9757 -0.4243 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 0.8 0   -0.6 0.8 0   -0.6 0.8457 -0.2296   -0.4 0.8457 -0.2296 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 2 0.8   -0.4 2 0.8   -0.4 2 0   -0.6 2 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.6 0.8 0.8   -0.6 0.8 0   -0.4 0.8 0   -0.4 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.6296 -0.5543   -0.4 1.6 -0.55   -0.4 1.2 -0.55   -0.4 1.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 2 0   -0.4 1.6296 -0.5543   -0.4 1.8243 -0.4243   -0.4 1.9543 -0.2296 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.6 0.8   -0.4 1.6 -0.55   -0.4 1.6296 -0.5543   -0.4 2 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.4 2 0   -0.4 2 0.8   -0.4 1.6 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 0.8 0   -0.4 0.8457 -0.2296   -0.4 0.9757 -0.4243   -0.4 1.1704 -0.5543 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.4 1.2 -0.55   -0.4 1.1704 -0.5543   -0.4 1.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.1704 -0.5543   -0.4 1.2 -0.55   -0.4 1.2 0.8   -0.4 0.8 0 LAYER triumphmkii_navalcannon
+TRI ld_yellow -0.4 1.2 0.8   -0.4 0.8 0.8   -0.4 0.8 0 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 1.2 1.6 0.2   1.2 1.2 0.2   0.8 1.2 0.2   0.8 1.6 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 1.2 1.6 -0.55   2.4 1.6 -0.55   2.4 1.2 -0.55   1.2 1.2 -0.55 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 1.2 1.6 -0.55   1.2 1.2 -0.55   1.2 1.2 0.2   1.2 1.6 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 0.8 1.6 -0.55   0.8 1.2 -0.55   -0.4 1.2 -0.55   -0.4 1.6 -0.55 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 0.8 1.6 -0.55   0.8 1.6 0.2   0.8 1.2 0.2   0.8 1.2 -0.55 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 0.8 1.2 0.2   1.2 1.2 0.2   2.4 1.2 0.8   -0.4 1.2 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow -0.4 1.2 -0.55   0.8 1.2 -0.55   0.8 1.2 0.2   -0.4 1.2 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 1.2 1.2 0.2   1.2 1.2 -0.55   2.4 1.2 -0.55   2.4 1.2 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.6 0.8   1.2 1.6 0.2   0.8 1.6 0.2   -0.4 1.6 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 0.8 1.6 0.2   0.8 1.6 -0.55   -0.4 1.6 -0.55   -0.4 1.6 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_yellow 2.4 1.6 -0.55   1.2 1.6 -0.55   1.2 1.6 0.2   2.4 1.6 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.4 -0.6   2.6 0 -0.6   2.6 0 0.6   2.6 0.4 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.4 0.6   2.6 0 0.6   1.2 0 0.6   1.2 0.4 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0 -0.6   2.6 0.4 -0.6   1.2 0.4 -0.6   1.2 0 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.4 -0.6   2.6 0.4 0.6   1.2 0.4 0.6   1.2 0.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0.4 0.6   -0.6 0 0.6   -0.6 0 -0.6   -0.6 0.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0.4 -0.6   -0.6 0 -0.6   0.8 0 -0.6   0.8 0.4 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0 0.6   -0.6 0.4 0.6   0.8 0.4 0.6   0.8 0 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0.4 0.6   -0.6 0.4 -0.6   0.8 0.4 -0.6   0.8 0.4 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4 0 -0.2   1.4 0.4 -0.2   1.4 0.4 0.2   1.4 0 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4 0 0.2   1.4 0.4 0.2   1.2 0.4 0.2   1.2 0 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4 0.4 -0.2   1.4 0 -0.2   1.2 0 -0.2   1.2 0.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.4 0 -0.2   1.4 0 0.2   1.2 0 0.2   1.2 0 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.6 0 -0.2   0.6 0 0.2   0.6 0.4 0.2   0.6 0.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.6 0 0.2   0.8 0 0.2   0.8 0.4 0.2   0.6 0.4 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.6 0.4 -0.2   0.8 0.4 -0.2   0.8 0 -0.2   0.6 0 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.6 0 -0.2   0.8 0 -0.2   0.8 0 0.2   0.6 0 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 0 0.6   0.8 0 0.2   1.2 0 0.2   1.2 0 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 0 0.2   1.2 0.4 0.2   1.2 0.4 0.6   1.2 0 0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 0 0.6   0.8 0.4 0.6   0.8 0.4 0.2   0.8 0 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 0 -0.2   0.8 0 -0.6   1.2 0 -0.6   1.2 0 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 0 -0.6   1.2 0.4 -0.6   1.2 0.4 -0.2   1.2 0 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 0 -0.2   0.8 0.4 -0.2   0.8 0.4 -0.6   0.8 0 -0.6 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 0 -0.2   1.2 0 0.2   0.8 0 0.2   0.8 0 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0 -0.6   -0.6 0 -0.6   -1 0 -1   3 0 -1 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0 -0.6   -0.6 0 0.6   -1 0 1   -1 0 -1 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0 0.6   2.6 0 0.6   3 0 1   -1 0 1 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0 0.6   2.6 0 -0.6   3 0 -1   3 0 1 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 0.4 1   -1 0.4 1   -1 0 1   3 0 1 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.8 0.8   -0.6 0.8 0.8   -1 0.4 0.8   3 0.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.4 0.8   2.6 1.4 0.8   2.6 0.8 0.8   3 0.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.4 0.8   -1 1.4 0.8   -1 0.4 0.8   -0.6 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 0 -1   -1 2.2 -1   3 2.2 -1   3 0 -1 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.8 -0.7   -0.6 0.8 -0.7   -0.6 0.8 0.8   2.6 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.8 -0.7   2.6 2.2 -0.7   -0.6 2.2 -0.7   -0.6 0.8 -0.7 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 2.2 -1   -1 2.2 -1   -0.6 2.2 -0.7   2.6 2.2 -0.7 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 2.2 -1   2.6 2.2 -0.7   2.6 2.2 -0.45   3 2.2 -0.45 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4765 -0.1848   1.2 1.4 -0.2   0.8 1.4 -0.2   0.8 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5414 -0.1414   1.2 1.4765 -0.1848   0.8 1.4765 -0.1848   0.8 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5848 -0.0765   1.2 1.5414 -0.1414   0.8 1.5414 -0.1414   0.8 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.6 0   1.2 1.5848 -0.0765   0.8 1.5848 -0.0765   0.8 1.6 0 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5848 0.0765   1.2 1.6 0   0.8 1.6 0   0.8 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5414 0.1414   1.2 1.5848 0.0765   0.8 1.5848 0.0765   0.8 1.5414 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4765 0.1848   1.2 1.5414 0.1414   0.8 1.5414 0.1414   0.8 1.4765 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4 0.2   1.2 1.4765 0.1848   0.8 1.4765 0.1848   0.8 1.4 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.4765 -0.1848   0.8 1.4 -0.2   0.8 1.4 0.2   0.8 1.4765 0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.5414 -0.1414   0.8 1.4765 -0.1848   0.8 1.4765 0.1848   0.8 1.5414 0.1414 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.5848 -0.0765   0.8 1.5414 -0.1414   0.8 1.5414 0.1414   0.8 1.5848 0.0765 LAYER triumphmkii_navalcannon
+TRI ld_black 0.8 1.6 0   0.8 1.5848 -0.0765   0.8 1.5848 0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4765 -0.1848   1.2 1.4765 0.1848   1.2 1.4 0.2   1.2 1.4 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5414 -0.1414   1.2 1.5414 0.1414   1.2 1.4765 0.1848   1.2 1.4765 -0.1848 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.5848 -0.0765   1.2 1.5848 0.0765   1.2 1.5414 0.1414   1.2 1.5414 -0.1414 LAYER triumphmkii_navalcannon
+TRI ld_black 1.2 1.6 0   1.2 1.5848 0.0765   1.2 1.5848 -0.0765 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.4 -0.2   1.2 1.4 -0.2   1.2 0.8 -0.2   0.8 0.8 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 0.8 1.4 0.2   0.8 1.4 -0.2   0.8 0.8 -0.2   0.8 0.8 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4 0.2   0.8 1.4 0.2   0.8 0.8 0.2   1.2 0.8 0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 1.2 1.4 -0.2   1.2 1.4 0.2   1.2 0.8 0.2   1.2 0.8 -0.2 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 2.2 -0.45   2.6 2.2 -0.45   2.6 1.6435 -0.3174   3 1.6435 -0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.6435 -0.3174   2.6 1.6435 -0.3174   2.6 1.5531 -0.3696   3 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.9657 0.4101   3 1.9657 0.4101   3 1.895 0.3779   2.6 1.895 0.3779 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.995 0.4879   3 1.995 0.4879   3 1.9657 0.4101   2.6 1.9657 0.4101 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.9657 0.5657   3 1.9657 0.5657   3 1.995 0.4879   2.6 1.995 0.4879 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.9657 0.4101   2.6 1.895 0.3779   2.6 1.9657 0.5657   2.6 1.995 0.4879 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.9657 0.4101   3 1.995 0.4879   3 1.9657 0.5657   3 1.895 0.3779 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.6435 0.3174   2.6 1.895 0.3779   3 1.895 0.3779   3 1.6435 0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.6435 0.3174   3 1.6435 0.3174   3 1.5531 0.3696   2.6 1.5531 0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.5531 0.3696   3 1.6435 0.3174   3 1.895 0.3779   3 1.5531 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.5531 0.3696   2.6 1.5531 0.4   2.6 1.895 0.3779   2.6 1.6435 0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.7062 0.7391   2.6 1.4 0.8   3 1.4 0.8   3 1.7062 0.7391 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.9657 0.5657   2.6 1.7062 0.7391   3 1.7062 0.7391   3 1.9657 0.5657 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.7062 0.7391   -1 1.7062 0.7391   -1 1.4 0.8   -0.6 1.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.9657 0.5657   -1 1.9657 0.5657   -1 1.7062 0.7391   -0.6 1.7062 0.7391 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.4 0.8   3 1.9657 0.5657   3 1.7062 0.7391 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.4 0.8   -1 1.7062 0.7391   -1 1.9657 0.5657 LAYER triumphmkii_navalcannon
+TRI ld_black 2.6 1.4 0.8   2.6 1.7062 0.7391   2.6 1.9657 0.5657 LAYER triumphmkii_navalcannon
+TRI ld_black -0.6 1.4 0.8   -0.6 1.9657 0.5657   -0.6 1.7062 0.7391 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.2469 -0.3696   3 1 -0.4   3 1.4 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.1172 -0.2828   3 1 -0.4   3 1.2469 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.0304 -0.1531   3 1 -0.4   3 1.1172 -0.2828 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1 0   3 1 -0.4   3 1.0304 -0.1531 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.0304 0.1531   3 1 0.4   3 1 0 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.1172 0.2828   3 1 0.4   3 1.0304 0.1531 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.2469 0.3696   3 1 0.4   3 1.1172 0.2828 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.4 0.4   3 1 0.4   3 1.2469 0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.5531 -0.4   3 1.5531 -0.3696   3 1.4 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black 2.6 1.5531 -0.4   2.6 1.4 -0.4   2.6 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black 3 1.5531 0.4   3 1.4 0.4   3 1.5531 0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black 2.6 1.5531 0.4   2.6 1.5531 0.3696   2.6 1.4 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.5531 0.4   3 1.895 0.3779   3 1.9657 0.5657   3 1.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1 0.4   3 1.5531 0.4   3 1.4 0.8   3 0.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 0 1   3 0 -1   3 0.4 0.8   3 0.4 1 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 0.4 0.8   3 0 -1   3 1 -0.4   3 1 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.4 -0.4   3 1 -0.4   3 0 -1   3 2.2 -1 LAYER triumphmkii_navalcannon
+TRI ld_black 3 2.2 -1   3 1.5531 -0.4   3 1.4 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black 3 1.5531 -0.4   3 2.2 -1   3 2.2 -0.45   3 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black 3 2.2 -0.45   3 1.6435 -0.3174   3 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.4 0.8   2.6 1.5531 0.4   2.6 1 0.4   2.6 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1.966 0.566   2.6 1.895 0.3779   2.6 1.5531 0.4   2.6 1.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 1 -0.4   2.6 0.8 -0.7   2.6 0.8 0.8   2.6 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black 2.6 1.5531 -0.3696   2.6 1.6435 -0.3174   2.6 2.2 -0.45 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 2.2 -0.45   2.6 2.2 -0.7   2.6 1.5531 -0.4   2.6 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black 2.6 0.8 -0.7   2.6 1.4 -0.4   2.6 1.5531 -0.4   2.6 2.2 -0.7 LAYER triumphmkii_navalcannon
+TRI ld_black 2.6 0.8 -0.7   2.6 1 -0.4   2.6 1.4 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 0.8 0.8   -0.6 0.8 -0.7   -0.6 1 -0.4   -0.6 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.2469 -0.3696   -1 1.4 -0.4   -1 1 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.1172 -0.2828   -1 1.2469 -0.3696   -1 1 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.0304 -0.1531   -1 1.1172 -0.2828   -1 1 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1 0   -1 1.0304 -0.1531   -1 1 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.0304 0.1531   -1 1 0   -1 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.1172 0.2828   -1 1.0304 0.1531   -1 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.2469 0.3696   -1 1.1172 0.2828   -1 1 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.4 0.4   -1 1.2469 0.3696   -1 1 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 0.4 0.8   -1 0 -1   -1 0 1   -1 0.4 1 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1 -0.4   -1 0 -1   -1 0.4 0.8   -1 1 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 2.2 -0.45   -0.6 2.2 -0.7   -1 2.2 -1   -1 2.2 -0.45 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.6435 -0.3174   -0.6 2.2 -0.45   -1 2.2 -0.45   -1 1.6435 -0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.5531 -0.3696   -0.6 1.5531 -0.3696   -0.6 1.6435 -0.3174   -1 1.6435 -0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.9657 0.4101   -0.6 1.895 0.3779   -1 1.895 0.3779   -1 1.9657 0.4101 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.995 0.4879   -0.6 1.9657 0.4101   -1 1.9657 0.4101   -1 1.995 0.4879 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.9657 0.5657   -0.6 1.995 0.4879   -1 1.995 0.4879   -1 1.9657 0.5657 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.9657 0.4101   -0.6 1.995 0.4879   -0.6 1.9657 0.5657   -0.6 1.895 0.3779 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.9657 0.4101   -1 1.895 0.3779   -1 1.9657 0.5657   -1 1.995 0.4879 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.6435 0.3174   -1 1.895 0.3779   -0.6 1.895 0.3779   -0.6 1.6435 0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.5531 0.3696   -1 1.5531 0.3696   -1 1.6435 0.3174   -0.6 1.6435 0.3174 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.895 0.3779   -1 1.6435 0.3174   -1 1.5531 0.3696   -1 1.5531 0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.895 0.3779   -0.6 1.5531 0.4   -0.6 1.5531 0.3696   -0.6 1.6435 0.3174 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.5531 -0.4   -1 1.4 -0.4   -1 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black -0.6 1.5531 -0.4   -0.6 1.5531 -0.3696   -0.6 1.4 -0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.5531 0.4   -1 1.5531 0.3696   -1 1.4 0.4 LAYER triumphmkii_navalcannon
+TRI ld_black -0.6 1.5531 0.4   -0.6 1.4 0.4   -0.6 1.5531 0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.5531 0.4   -1 1.4 0.8   -1 1.9657 0.5657   -1 1.895 0.3779 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 1.4 0.8   -1 1.5531 0.4   -1 1 0.4   -1 0.4 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 0 -1   -1 1 -0.4   -1 1.4 -0.4   -1 2.2 -1 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.5531 -0.4   -1 2.2 -1   -1 1.4 -0.4 LAYER triumphmkii_navalcannon
+QUAD ld_black -1 2.2 -0.45   -1 2.2 -1   -1 1.5531 -0.4   -1 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+TRI ld_black -1 1.6435 -0.3174   -1 2.2 -0.45   -1 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1 0.4   -0.6 1.5531 0.4   -0.6 1.4 0.8   -0.6 0.8 0.8 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.966 0.566   -0.6 1.4 0.8   -0.6 1.5531 0.4   -0.6 1.895 0.3779 LAYER triumphmkii_navalcannon
+TRI ld_black -0.6 1.6435 -0.3174   -0.6 1.5531 -0.3696   -0.6 2.2 -0.45 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.5531 -0.4   -0.6 2.2 -0.7   -0.6 2.2 -0.45   -0.6 1.5531 -0.3696 LAYER triumphmkii_navalcannon
+QUAD ld_black -0.6 1.5531 -0.4   -0.6 1.4 -0.4   -0.6 0.8 -0.7   -0.6 2.2 -0.7 LAYER triumphmkii_navalcannon
+TRI ld_black -0.6 1 -0.4   -0.6 0.8 -0.7   -0.6 1.4 -0.4 LAYER triumphmkii_navalcannon
+

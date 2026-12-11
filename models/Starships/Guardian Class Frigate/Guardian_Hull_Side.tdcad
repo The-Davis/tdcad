@@ -1,0 +1,1714 @@
+﻿# Imported from LDraw: Guardian_Hull_Side.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dith_556644 COLOR #556644 ROUGH 0.44 METAL 0.58
+MAT ld_dith_99aa88 COLOR #99AA88 ROUGH 0.44 METAL 0.58
+
+LAYER guardian_hull_side
+LAYER guardian_neutroncannon
+
+# --- Preserved External Sub-Model References (2) ---
+REF Guardian_NeutronCannon.tdcad POS 0 0.8 -29 ROT 180 0 -180 LAYER guardian_neutroncannon
+REF Guardian_NeutronCannon.tdcad POS 0 0.8 5 LAYER guardian_neutroncannon
+
+# --- Sub-model / Layer: guardian_hull_side (13 joined blocks, 1684 detail faces) ---
+BOX ld_dith_556644 POS 0 -2 -31 SIZE 4 0.8 6 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -2 -18 SIZE 4 0.8 4 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -2 -6 SIZE 4 0.8 4 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -2 7 SIZE 4 0.8 6 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -1.2 -31 SIZE 4 0.8 2 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -1.2 7 SIZE 4 0.8 2 LAYER guardian_hull_side
+BOX ld_dith_99aa88 POS 0 -0.4 -23 SIZE 4 0.8 10 LAYER guardian_hull_side
+BOX ld_dith_99aa88 POS 0 -0.4 -12 SIZE 4 0.8 8 LAYER guardian_hull_side
+BOX ld_dith_99aa88 POS 0 -0.4 -1 SIZE 4 0.8 10 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -0.4 -29 SIZE 4 0.8 2 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -0.4 -17 SIZE 4 0.8 2 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -0.4 -7 SIZE 4 0.8 2 LAYER guardian_hull_side
+BOX ld_dith_556644 POS 0 -0.4 5 SIZE 4 0.8 2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -18   -4 -2.4 -30   -3.6 -2.4 -29.6   -3.6 -2.4 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -18.4   -2.4 -2.4 -18.4   -2 -2.4 -18   -4 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -18.4   -2.4 -2.4 -20   -2 -2.4 -20   -2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -20.4   -0.4 -2.4 -20.4   0 -2.4 -20   -3.6 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -30   -2 -2.4 -30   -2.4 -2.4 -29.6   -3.6 -2.4 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -30   -2 -2.4 -28   -2.4 -2.4 -28   -2.4 -2.4 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -28   0 -2.4 -28   -0.4 -2.4 -27.6   -3.6 -2.4 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 -20.4   -0.4 -2.4 -27.6   0 -2.4 -28   0 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -19.6   -3.2 -2.4 -20   -2.8 -2.4 -20   -2.8 -2.4 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -28.4   -2.8 -2.4 -28   -3.2 -2.4 -28   -3.2 -2.4 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -18.4   -2.4 -0.8 -18.4   -2.4 -2.4 -18.4   -3.6 -2.4 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -18.4   -3.6 -2.4 -20   -3.6 -2 -20   -3.6 -2 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -20   -3.2 -1.6 -20   -3.6 -2 -20   -3.6 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 -20   -3.2 -2.4 -20   -3.2 -2.4 -19.6   -3.2 -1.6 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -19.6   -2.8 -1.2 -19.6   -3.2 -1.6 -19.6   -3.2 -2.4 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 -19.6   -2.8 -2.4 -19.6   -2.8 -2.4 -20   -2.8 -1.2 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -20   -2.4 -0.8 -20   -2.8 -1.2 -20   -2.8 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -20   -2.4 -2.4 -18.4   -2.4 -0.8 -18.4   -2.4 -0.8 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -20   -2.4 -0.8 -20   -2.4 -0.8 -18.4   -3.6 -2 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -29.6   -2.4 -2.4 -29.6   -2.4 -0.8 -29.6   -3.6 -2 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -28   -3.6 -2.4 -29.6   -3.6 -2 -29.6   -3.6 -2 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -28   -3.6 -2 -28   -3.2 -1.6 -28   -3.2 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 -28.4   -3.2 -2.4 -28.4   -3.2 -2.4 -28   -3.2 -1.6 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -28.4   -3.2 -1.6 -28.4   -2.8 -1.2 -28.4   -2.8 -2.4 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 -28   -2.8 -2.4 -28   -2.8 -2.4 -28.4   -2.8 -1.2 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -28   -2.8 -1.2 -28   -2.4 -0.8 -28   -2.4 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -29.6   -2.4 -2.4 -28   -2.4 -0.8 -28   -2.4 -0.8 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -0.8 -28   -3.6 -2 -28   -3.6 -2 -29.6   -2.4 -0.8 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -20.4   -3.6 -2.4 -20.4   -3.6 -2.4 -27.6   -3.6 -2 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 -20.4   -0.4 -1.1 -20.4   -0.4 -1.1 -27.6   -0.4 -2.4 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -20.4   -0.4 -2 -20.4   -0.4 -2.4 -20.4   -3.6 -2.4 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 -20.4   -3.6 -2 -20.4   -2.7 -1.1 -20.4   -0.4 -1.1 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 -27.6   -3.6 -2 -27.6   -3.6 -2.4 -27.6   -0.4 -2.4 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -27.6   -2.7 -1.1 -27.6   -3.6 -2 -27.6   -0.4 -2 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 -20.4   -3.6 -2 -20.4   -3.6 -2 -27.6   -2.7 -1.1 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 -20.4   -2.7 -1.1 -27.6   -0.4 -1.1 -27.6   -0.4 -1.1 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -20   -2 -1.6 -20   -2 -1.6 -18   -2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -20   -2 -1.6 -20   -2 -2.4 -20   0 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -18   -2 -1.6 -18   -2 -1.6 -18.4   -0.4 -1.6 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -20   0 -1.6 -20   0 -1.6 -18   -0.4 -1.6 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -18.4   -2 -1.6 -18.4   -2 -1.1 -18.4   -0.4 -1.1 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -20   -0.4 -1.6 -18.4   -0.4 -1.1 -18.4   -0.4 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.8 -1.6 -20   -0.4 -1.6 -20   -0.4 -1.1 -20   -0.8 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -20   -1.2 -1.6 -20   -1.2 -1.1 -20   -2 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -19.2   -2 -1.6 -20   -2 -1.1 -20   -2 -1.1 -19.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -18.4   -2 -1.6 -18.8   -2 -1.1 -18.8   -2 -1.1 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 -20   -0.4 -1.1 -20   -0.4 -1.1 -18.4   -2 -1.1 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -30   -2 -1.6 -28   -2 -2.4 -28   -2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -28   -2 -1.6 -28   0 -1.6 -28   0 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -29.6   -2 -1.6 -29.6   -2 -1.6 -30   0 -1.6 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -29.6   0 -1.6 -30   0 -1.6 -28   -0.4 -1.6 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -29.6   -0.4 -1.6 -29.6   -0.4 -1.1 -29.6   -2 -1.1 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -28   -0.4 -1.1 -29.6   -0.4 -1.6 -29.6   -0.4 -1.6 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -28   -0.8 -1.6 -28   -0.8 -1.1 -28   -0.4 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.2 -1.6 -28   -2 -1.6 -28   -2 -1.1 -28   -1.2 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -28   -2 -1.6 -28.8   -2 -1.1 -28.8   -2 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -29.2   -2 -1.6 -29.6   -2 -1.1 -29.6   -2 -1.1 -29.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 -29.6   -0.4 -1.1 -29.6   -0.4 -1.1 -28   -2 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 -30   0 -0.8 -30   0 -1.6 -30   -2 -1.6 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -18   -4 -2 -18   -4 -2 -30   -4 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 -30   -4 -2 -30   -4 -2 -18   -2 0 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 -30   -2 0 -30   -2 0 -18   -2 -0.8 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -30   -2 -0.8 -30   -2 -0.8 -18   0 -0.8 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -30   4 -2.4 -18   3.6 -2.4 -18.4   3.6 -2.4 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -29.6   2.4 -2.4 -29.6   2 -2.4 -30   4 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -29.6   2.4 -2.4 -28   2 -2.4 -28   2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -27.6   0.4 -2.4 -27.6   0 -2.4 -28   3.6 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -18   2 -2.4 -18   2.4 -2.4 -18.4   3.6 -2.4 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -18   2 -2.4 -20   2.4 -2.4 -20   2.4 -2.4 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -20   0 -2.4 -20   0.4 -2.4 -20.4   3.6 -2.4 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -27.6   0.4 -2.4 -20.4   0 -2.4 -20   0 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -28.4   3.2 -2.4 -28   2.8 -2.4 -28   2.8 -2.4 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -19.6   2.8 -2.4 -20   3.2 -2.4 -20   3.2 -2.4 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -29.6   2.4 -0.8 -29.6   2.4 -2.4 -29.6   3.6 -2.4 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -29.6   3.6 -2.4 -28   3.6 -2 -28   3.6 -2 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -28   3.2 -1.6 -28   3.6 -2 -28   3.6 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 -28   3.2 -2.4 -28   3.2 -2.4 -28.4   3.2 -1.6 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -28.4   2.8 -1.2 -28.4   3.2 -1.6 -28.4   3.2 -2.4 -28.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 -28.4   2.8 -2.4 -28.4   2.8 -2.4 -28   2.8 -1.2 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -28   2.4 -0.8 -28   2.8 -1.2 -28   2.8 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -28   2.4 -2.4 -29.6   2.4 -0.8 -29.6   2.4 -0.8 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -28   2.4 -0.8 -28   2.4 -0.8 -29.6   3.6 -2 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -18.4   2.4 -2.4 -18.4   2.4 -0.8 -18.4   3.6 -2 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -20   3.6 -2.4 -18.4   3.6 -2 -18.4   3.6 -2 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -20   3.6 -2 -20   3.2 -1.6 -20   3.2 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 -19.6   3.2 -2.4 -19.6   3.2 -2.4 -20   3.2 -1.6 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -19.6   3.2 -1.6 -19.6   2.8 -1.2 -19.6   2.8 -2.4 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 -20   2.8 -2.4 -20   2.8 -2.4 -19.6   2.8 -1.2 -19.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -20   2.8 -1.2 -20   2.4 -0.8 -20   2.4 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -18.4   2.4 -2.4 -20   2.4 -0.8 -20   2.4 -0.8 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -0.8 -20   3.6 -2 -20   3.6 -2 -18.4   2.4 -0.8 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -27.6   3.6 -2.4 -27.6   3.6 -2.4 -20.4   3.6 -2 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -27.6   0.4 -1.1 -27.6   0.4 -1.1 -20.4   0.4 -2.4 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -27.6   0.4 -2 -27.6   0.4 -2.4 -27.6   3.6 -2.4 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 -27.6   3.6 -2 -27.6   2.7 -1.1 -27.6   0.4 -1.1 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 -20.4   3.6 -2 -20.4   3.6 -2.4 -20.4   0.4 -2.4 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 -20.4   2.7 -1.1 -20.4   3.6 -2 -20.4   0.4 -2 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -27.6   3.6 -2 -27.6   3.6 -2 -20.4   2.7 -1.1 -20.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -27.6   2.7 -1.1 -20.4   0.4 -1.1 -20.4   0.4 -1.1 -27.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -28   2 -1.6 -28   2 -1.6 -30   2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -28   2 -1.6 -28   2 -2.4 -28   0 -2.4 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -30   2 -1.6 -30   2 -1.6 -29.6   0.4 -1.6 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -28   0 -1.6 -28   0 -1.6 -30   0.4 -1.6 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -29.6   2 -1.6 -29.6   2 -1.1 -29.6   0.4 -1.1 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -28   0.4 -1.6 -29.6   0.4 -1.1 -29.6   0.4 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.8 -1.6 -28   0.4 -1.6 -28   0.4 -1.1 -28   0.8 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -28   1.2 -1.6 -28   1.2 -1.1 -28   2 -1.1 -28 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -28.8   2 -1.6 -28   2 -1.1 -28   2 -1.1 -28.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -29.6   2 -1.6 -29.2   2 -1.1 -29.2   2 -1.1 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 -28   0.4 -1.1 -28   0.4 -1.1 -29.6   2 -1.1 -29.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -18   2 -1.6 -20   2 -2.4 -20   2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -20   2 -1.6 -20   0 -1.6 -20   0 -2.4 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -18.4   2 -1.6 -18.4   2 -1.6 -18   0 -1.6 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -18.4   0 -1.6 -18   0 -1.6 -20   0.4 -1.6 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -18.4   0.4 -1.6 -18.4   0.4 -1.1 -18.4   2 -1.1 -18.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 -20   0.4 -1.1 -18.4   0.4 -1.6 -18.4   0.4 -1.6 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -20   0.8 -1.6 -20   0.8 -1.1 -20   0.4 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.2 -1.6 -20   2 -1.6 -20   2 -1.1 -20   1.2 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -20   2 -1.6 -19.2   2 -1.1 -19.2   2 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -18.8   2 -1.6 -18.4   2 -1.1 -18.4   2 -1.1 -18.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 -18.4   0.4 -1.1 -18.4   0.4 -1.1 -20   2 -1.1 -20 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -30   2 -0.8 -30   2 -1.6 -30   0 -1.6 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -30   4 -2 -30   4 -2 -18   4 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 -18   4 -2 -18   4 -2 -30   2 0 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 -18   2 0 -18   2 0 -30   2 -0.8 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -18   2 -0.8 -18   2 -0.8 -30   0 -0.8 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -6   -4 -2.4 -18   -3.6 -2.4 -17.6   -3.6 -2.4 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -6.4   -2.4 -2.4 -6.4   -2 -2.4 -6   -4 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -6.4   -2.4 -2.4 -8   -2 -2.4 -8   -2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -8.4   -0.4 -2.4 -8.4   0 -2.4 -8   -3.6 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -18   -2 -2.4 -18   -2.4 -2.4 -17.6   -3.6 -2.4 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -18   -2 -2.4 -16   -2.4 -2.4 -16   -2.4 -2.4 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -16   0 -2.4 -16   -0.4 -2.4 -15.6   -3.6 -2.4 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 -8.4   -0.4 -2.4 -15.6   0 -2.4 -16   0 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -7.6   -3.2 -2.4 -8   -2.8 -2.4 -8   -2.8 -2.4 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -16.4   -2.8 -2.4 -16   -3.2 -2.4 -16   -3.2 -2.4 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -6.4   -2.4 -0.8 -6.4   -2.4 -2.4 -6.4   -3.6 -2.4 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -6.4   -3.6 -2.4 -8   -3.6 -2 -8   -3.6 -2 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -8   -3.2 -1.6 -8   -3.6 -2 -8   -3.6 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 -8   -3.2 -2.4 -8   -3.2 -2.4 -7.6   -3.2 -1.6 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -7.6   -2.8 -1.2 -7.6   -3.2 -1.6 -7.6   -3.2 -2.4 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 -7.6   -2.8 -2.4 -7.6   -2.8 -2.4 -8   -2.8 -1.2 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -8   -2.4 -0.8 -8   -2.8 -1.2 -8   -2.8 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -8   -2.4 -2.4 -6.4   -2.4 -0.8 -6.4   -2.4 -0.8 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -8   -2.4 -0.8 -8   -2.4 -0.8 -6.4   -3.6 -2 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -17.6   -2.4 -2.4 -17.6   -2.4 -0.8 -17.6   -3.6 -2 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -16   -3.6 -2.4 -17.6   -3.6 -2 -17.6   -3.6 -2 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -16   -3.6 -2 -16   -3.2 -1.6 -16   -3.2 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 -16.4   -3.2 -2.4 -16.4   -3.2 -2.4 -16   -3.2 -1.6 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -16.4   -3.2 -1.6 -16.4   -2.8 -1.2 -16.4   -2.8 -2.4 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 -16   -2.8 -2.4 -16   -2.8 -2.4 -16.4   -2.8 -1.2 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -16   -2.8 -1.2 -16   -2.4 -0.8 -16   -2.4 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -17.6   -2.4 -2.4 -16   -2.4 -0.8 -16   -2.4 -0.8 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -0.8 -16   -3.6 -2 -16   -3.6 -2 -17.6   -2.4 -0.8 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -8.4   -3.6 -2.4 -8.4   -3.6 -2.4 -15.6   -3.6 -2 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 -8.4   -0.4 -1.1 -8.4   -0.4 -1.1 -15.6   -0.4 -2.4 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -8.4   -0.4 -2 -8.4   -0.4 -2.4 -8.4   -3.6 -2.4 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 -8.4   -3.6 -2 -8.4   -2.7 -1.1 -8.4   -0.4 -1.1 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 -15.6   -3.6 -2 -15.6   -3.6 -2.4 -15.6   -0.4 -2.4 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -15.6   -2.7 -1.1 -15.6   -3.6 -2 -15.6   -0.4 -2 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 -8.4   -3.6 -2 -8.4   -3.6 -2 -15.6   -2.7 -1.1 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 -8.4   -2.7 -1.1 -15.6   -0.4 -1.1 -15.6   -0.4 -1.1 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -8   -2 -1.6 -8   -2 -1.6 -6   -2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -8   -2 -1.6 -8   -2 -2.4 -8   0 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -6   -2 -1.6 -6   -2 -1.6 -6.4   -0.4 -1.6 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -8   0 -1.6 -8   0 -1.6 -6   -0.4 -1.6 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -6.4   -2 -1.6 -6.4   -2 -1.1 -6.4   -0.4 -1.1 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -8   -0.4 -1.6 -6.4   -0.4 -1.1 -6.4   -0.4 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.8 -1.6 -8   -0.4 -1.6 -8   -0.4 -1.1 -8   -0.8 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -8   -1.2 -1.6 -8   -1.2 -1.1 -8   -2 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -7.2   -2 -1.6 -8   -2 -1.1 -8   -2 -1.1 -7.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -6.4   -2 -1.6 -6.8   -2 -1.1 -6.8   -2 -1.1 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 -8   -0.4 -1.1 -8   -0.4 -1.1 -6.4   -2 -1.1 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -18   -2 -1.6 -16   -2 -2.4 -16   -2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -16   -2 -1.6 -16   0 -1.6 -16   0 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -17.6   -2 -1.6 -17.6   -2 -1.6 -18   0 -1.6 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -17.6   0 -1.6 -18   0 -1.6 -16   -0.4 -1.6 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -17.6   -0.4 -1.6 -17.6   -0.4 -1.1 -17.6   -2 -1.1 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -16   -0.4 -1.1 -17.6   -0.4 -1.6 -17.6   -0.4 -1.6 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -16   -0.8 -1.6 -16   -0.8 -1.1 -16   -0.4 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.2 -1.6 -16   -2 -1.6 -16   -2 -1.1 -16   -1.2 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -16   -2 -1.6 -16.8   -2 -1.1 -16.8   -2 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -17.2   -2 -1.6 -17.6   -2 -1.1 -17.6   -2 -1.1 -17.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 -17.6   -0.4 -1.1 -17.6   -0.4 -1.1 -16   -2 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -6   -4 -2 -6   -4 -2 -18   -4 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 -18   -4 -2 -18   -4 -2 -6   -2 0 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 -18   -2 0 -18   -2 0 -6   -2 -0.8 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -18   -2 -0.8 -18   -2 -0.8 -6   0 -0.8 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -18   4 -2.4 -6   3.6 -2.4 -6.4   3.6 -2.4 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -17.6   2.4 -2.4 -17.6   2 -2.4 -18   4 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -17.6   2.4 -2.4 -16   2 -2.4 -16   2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -15.6   0.4 -2.4 -15.6   0 -2.4 -16   3.6 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -6   2 -2.4 -6   2.4 -2.4 -6.4   3.6 -2.4 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -6   2 -2.4 -8   2.4 -2.4 -8   2.4 -2.4 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -8   0 -2.4 -8   0.4 -2.4 -8.4   3.6 -2.4 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -15.6   0.4 -2.4 -8.4   0 -2.4 -8   0 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -16.4   3.2 -2.4 -16   2.8 -2.4 -16   2.8 -2.4 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -7.6   2.8 -2.4 -8   3.2 -2.4 -8   3.2 -2.4 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -17.6   2.4 -0.8 -17.6   2.4 -2.4 -17.6   3.6 -2.4 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -17.6   3.6 -2.4 -16   3.6 -2 -16   3.6 -2 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -16   3.2 -1.6 -16   3.6 -2 -16   3.6 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 -16   3.2 -2.4 -16   3.2 -2.4 -16.4   3.2 -1.6 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -16.4   2.8 -1.2 -16.4   3.2 -1.6 -16.4   3.2 -2.4 -16.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 -16.4   2.8 -2.4 -16.4   2.8 -2.4 -16   2.8 -1.2 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -16   2.4 -0.8 -16   2.8 -1.2 -16   2.8 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -16   2.4 -2.4 -17.6   2.4 -0.8 -17.6   2.4 -0.8 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -16   2.4 -0.8 -16   2.4 -0.8 -17.6   3.6 -2 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -6.4   2.4 -2.4 -6.4   2.4 -0.8 -6.4   3.6 -2 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -8   3.6 -2.4 -6.4   3.6 -2 -6.4   3.6 -2 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -8   3.6 -2 -8   3.2 -1.6 -8   3.2 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 -7.6   3.2 -2.4 -7.6   3.2 -2.4 -8   3.2 -1.6 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -7.6   3.2 -1.6 -7.6   2.8 -1.2 -7.6   2.8 -2.4 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 -8   2.8 -2.4 -8   2.8 -2.4 -7.6   2.8 -1.2 -7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -8   2.8 -1.2 -8   2.4 -0.8 -8   2.4 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -6.4   2.4 -2.4 -8   2.4 -0.8 -8   2.4 -0.8 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -0.8 -8   3.6 -2 -8   3.6 -2 -6.4   2.4 -0.8 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -15.6   3.6 -2.4 -15.6   3.6 -2.4 -8.4   3.6 -2 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -15.6   0.4 -1.1 -15.6   0.4 -1.1 -8.4   0.4 -2.4 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -15.6   0.4 -2 -15.6   0.4 -2.4 -15.6   3.6 -2.4 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 -15.6   3.6 -2 -15.6   2.7 -1.1 -15.6   0.4 -1.1 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 -8.4   3.6 -2 -8.4   3.6 -2.4 -8.4   0.4 -2.4 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 -8.4   2.7 -1.1 -8.4   3.6 -2 -8.4   0.4 -2 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -15.6   3.6 -2 -15.6   3.6 -2 -8.4   2.7 -1.1 -8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -15.6   2.7 -1.1 -8.4   0.4 -1.1 -8.4   0.4 -1.1 -15.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -16   2 -1.6 -16   2 -1.6 -18   2 -2.4 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -16   2 -1.6 -16   2 -2.4 -16   0 -2.4 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -18   2 -1.6 -18   2 -1.6 -17.6   0.4 -1.6 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -16   0 -1.6 -16   0 -1.6 -18   0.4 -1.6 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -17.6   2 -1.6 -17.6   2 -1.1 -17.6   0.4 -1.1 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -16   0.4 -1.6 -17.6   0.4 -1.1 -17.6   0.4 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.8 -1.6 -16   0.4 -1.6 -16   0.4 -1.1 -16   0.8 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -16   1.2 -1.6 -16   1.2 -1.1 -16   2 -1.1 -16 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -16.8   2 -1.6 -16   2 -1.1 -16   2 -1.1 -16.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -17.6   2 -1.6 -17.2   2 -1.1 -17.2   2 -1.1 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 -16   0.4 -1.1 -16   0.4 -1.1 -17.6   2 -1.1 -17.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -6   2 -1.6 -8   2 -2.4 -8   2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -8   2 -1.6 -8   0 -1.6 -8   0 -2.4 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -6.4   2 -1.6 -6.4   2 -1.6 -6   0 -1.6 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -6.4   0 -1.6 -6   0 -1.6 -8   0.4 -1.6 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -6.4   0.4 -1.6 -6.4   0.4 -1.1 -6.4   2 -1.1 -6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 -8   0.4 -1.1 -6.4   0.4 -1.6 -6.4   0.4 -1.6 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -8   0.8 -1.6 -8   0.8 -1.1 -8   0.4 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.2 -1.6 -8   2 -1.6 -8   2 -1.1 -8   1.2 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -8   2 -1.6 -7.2   2 -1.1 -7.2   2 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -6.8   2 -1.6 -6.4   2 -1.1 -6.4   2 -1.1 -6.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 -6.4   0.4 -1.1 -6.4   0.4 -1.1 -8   2 -1.1 -8 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -18   4 -2 -18   4 -2 -6   4 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 -6   4 -2 -6   4 -2 -18   2 0 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 -6   2 0 -6   2 0 -18   2 -0.8 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -6   2 -0.8 -6   2 -0.8 -18   0 -0.8 -18 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 6   -4 -2.4 -6   -3.6 -2.4 -5.6   -3.6 -2.4 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 5.6   -2.4 -2.4 5.6   -2 -2.4 6   -4 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 5.6   -2.4 -2.4 4   -2 -2.4 4   -2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 3.6   -0.4 -2.4 3.6   0 -2.4 4   -3.6 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -6   -2 -2.4 -6   -2.4 -2.4 -5.6   -3.6 -2.4 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -6   -2 -2.4 -4   -2.4 -2.4 -4   -2.4 -2.4 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -4   0 -2.4 -4   -0.4 -2.4 -3.6   -3.6 -2.4 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 3.6   -0.4 -2.4 -3.6   0 -2.4 -4   0 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 4.4   -3.2 -2.4 4   -2.8 -2.4 4   -2.8 -2.4 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -4.4   -2.8 -2.4 -4   -3.2 -2.4 -4   -3.2 -2.4 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 5.6   -2.4 -0.8 5.6   -2.4 -2.4 5.6   -3.6 -2.4 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 5.6   -3.6 -2.4 4   -3.6 -2 4   -3.6 -2 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 4   -3.2 -1.6 4   -3.6 -2 4   -3.6 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 4   -3.2 -2.4 4   -3.2 -2.4 4.4   -3.2 -1.6 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 4.4   -2.8 -1.2 4.4   -3.2 -1.6 4.4   -3.2 -2.4 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 4.4   -2.8 -2.4 4.4   -2.8 -2.4 4   -2.8 -1.2 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 4   -2.4 -0.8 4   -2.8 -1.2 4   -2.8 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 4   -2.4 -2.4 5.6   -2.4 -0.8 5.6   -2.4 -0.8 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 4   -2.4 -0.8 4   -2.4 -0.8 5.6   -3.6 -2 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -5.6   -2.4 -2.4 -5.6   -2.4 -0.8 -5.6   -3.6 -2 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -4   -3.6 -2.4 -5.6   -3.6 -2 -5.6   -3.6 -2 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -4   -3.6 -2 -4   -3.2 -1.6 -4   -3.2 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -1.6 -4.4   -3.2 -2.4 -4.4   -3.2 -2.4 -4   -3.2 -1.6 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.2 -2.4 -4.4   -3.2 -1.6 -4.4   -2.8 -1.2 -4.4   -2.8 -2.4 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -1.2 -4   -2.8 -2.4 -4   -2.8 -2.4 -4.4   -2.8 -1.2 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.8 -2.4 -4   -2.8 -1.2 -4   -2.4 -0.8 -4   -2.4 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -5.6   -2.4 -2.4 -4   -2.4 -0.8 -4   -2.4 -0.8 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -0.8 -4   -3.6 -2 -4   -3.6 -2 -5.6   -2.4 -0.8 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 3.6   -3.6 -2.4 3.6   -3.6 -2.4 -3.6   -3.6 -2 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2.4 3.6   -0.4 -1.1 3.6   -0.4 -1.1 -3.6   -0.4 -2.4 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 3.6   -0.4 -2 3.6   -0.4 -2.4 3.6   -3.6 -2.4 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 3.6   -3.6 -2 3.6   -2.7 -1.1 3.6   -0.4 -1.1 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -2 -3.6   -3.6 -2 -3.6   -3.6 -2.4 -3.6   -0.4 -2.4 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -3.6   -2.7 -1.1 -3.6   -3.6 -2 -3.6   -0.4 -2 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 3.6   -3.6 -2 3.6   -3.6 -2 -3.6   -2.7 -1.1 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.7 -1.1 3.6   -2.7 -1.1 -3.6   -0.4 -1.1 -3.6   -0.4 -1.1 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 4   -2 -1.6 4   -2 -1.6 6   -2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 4   -2 -1.6 4   -2 -2.4 4   0 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 6   -2 -1.6 6   -2 -1.6 5.6   -0.4 -1.6 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 4   0 -1.6 4   0 -1.6 6   -0.4 -1.6 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 5.6   -2 -1.6 5.6   -2 -1.1 5.6   -0.4 -1.1 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 4   -0.4 -1.6 5.6   -0.4 -1.1 5.6   -0.4 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.8 -1.6 4   -0.4 -1.6 4   -0.4 -1.1 4   -0.8 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 4   -1.2 -1.6 4   -1.2 -1.1 4   -2 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 4.8   -2 -1.6 4   -2 -1.1 4   -2 -1.1 4.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 5.6   -2 -1.6 5.2   -2 -1.1 5.2   -2 -1.1 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 4   -0.4 -1.1 4   -0.4 -1.1 5.6   -2 -1.1 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -6   -2 -1.6 -4   -2 -2.4 -4   -2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -4   -2 -1.6 -4   0 -1.6 -4   0 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -5.6   -2 -1.6 -5.6   -2 -1.6 -6   0 -1.6 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -5.6   0 -1.6 -6   0 -1.6 -4   -0.4 -1.6 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -5.6   -0.4 -1.6 -5.6   -0.4 -1.1 -5.6   -2 -1.1 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.1 -4   -0.4 -1.1 -5.6   -0.4 -1.6 -5.6   -0.4 -1.6 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -1.6 -4   -0.8 -1.6 -4   -0.8 -1.1 -4   -0.4 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.2 -1.6 -4   -2 -1.6 -4   -2 -1.1 -4   -1.2 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -4   -2 -1.6 -4.8   -2 -1.1 -4.8   -2 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -5.2   -2 -1.6 -5.6   -2 -1.1 -5.6   -2 -1.1 -5.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.1 -5.6   -0.4 -1.1 -5.6   -0.4 -1.1 -4   -2 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 6   -2 -0.8 6   -2 -1.6 6   0 -1.6 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 6   -4 -2 6   -4 -2 -6   -4 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 -6   -4 -2 -6   -4 -2 6   -2 0 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 -6   -2 0 -6   -2 0 6   -2 -0.8 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 -6   -2 -0.8 -6   -2 -0.8 6   0 -0.8 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -6   4 -2.4 6   3.6 -2.4 5.6   3.6 -2.4 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -5.6   2.4 -2.4 -5.6   2 -2.4 -6   4 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -5.6   2.4 -2.4 -4   2 -2.4 -4   2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -3.6   0.4 -2.4 -3.6   0 -2.4 -4   3.6 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 6   2 -2.4 6   2.4 -2.4 5.6   3.6 -2.4 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 6   2 -2.4 4   2.4 -2.4 4   2.4 -2.4 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 4   0 -2.4 4   0.4 -2.4 3.6   3.6 -2.4 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -3.6   0.4 -2.4 3.6   0 -2.4 4   0 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -4.4   3.2 -2.4 -4   2.8 -2.4 -4   2.8 -2.4 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 4.4   2.8 -2.4 4   3.2 -2.4 4   3.2 -2.4 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -5.6   2.4 -0.8 -5.6   2.4 -2.4 -5.6   3.6 -2.4 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -5.6   3.6 -2.4 -4   3.6 -2 -4   3.6 -2 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 -4   3.2 -1.6 -4   3.6 -2 -4   3.6 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 -4   3.2 -2.4 -4   3.2 -2.4 -4.4   3.2 -1.6 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 -4.4   2.8 -1.2 -4.4   3.2 -1.6 -4.4   3.2 -2.4 -4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 -4.4   2.8 -2.4 -4.4   2.8 -2.4 -4   2.8 -1.2 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -4   2.4 -0.8 -4   2.8 -1.2 -4   2.8 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -4   2.4 -2.4 -5.6   2.4 -0.8 -5.6   2.4 -0.8 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -4   2.4 -0.8 -4   2.4 -0.8 -5.6   3.6 -2 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 5.6   2.4 -2.4 5.6   2.4 -0.8 5.6   3.6 -2 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 4   3.6 -2.4 5.6   3.6 -2 5.6   3.6 -2 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 4   3.6 -2 4   3.2 -1.6 4   3.2 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -1.6 4.4   3.2 -2.4 4.4   3.2 -2.4 4   3.2 -1.6 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.2 -2.4 4.4   3.2 -1.6 4.4   2.8 -1.2 4.4   2.8 -2.4 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -1.2 4   2.8 -2.4 4   2.8 -2.4 4.4   2.8 -1.2 4.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.8 -2.4 4   2.8 -1.2 4   2.4 -0.8 4   2.4 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 5.6   2.4 -2.4 4   2.4 -0.8 4   2.4 -0.8 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -0.8 4   3.6 -2 4   3.6 -2 5.6   2.4 -0.8 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -3.6   3.6 -2.4 -3.6   3.6 -2.4 3.6   3.6 -2 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2.4 -3.6   0.4 -1.1 -3.6   0.4 -1.1 3.6   0.4 -2.4 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -3.6   0.4 -2 -3.6   0.4 -2.4 -3.6   3.6 -2.4 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 -3.6   3.6 -2 -3.6   2.7 -1.1 -3.6   0.4 -1.1 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -2 3.6   3.6 -2 3.6   3.6 -2.4 3.6   0.4 -2.4 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 3.6   2.7 -1.1 3.6   3.6 -2 3.6   0.4 -2 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -3.6   3.6 -2 -3.6   3.6 -2 3.6   2.7 -1.1 3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.7 -1.1 -3.6   2.7 -1.1 3.6   0.4 -1.1 3.6   0.4 -1.1 -3.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -4   2 -1.6 -4   2 -1.6 -6   2 -2.4 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -4   2 -1.6 -4   2 -2.4 -4   0 -2.4 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.6 -6   2 -1.6 -6   2 -1.6 -5.6   0.4 -1.6 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -4   0 -1.6 -4   0 -1.6 -6   0.4 -1.6 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -5.6   2 -1.6 -5.6   2 -1.1 -5.6   0.4 -1.1 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 -4   0.4 -1.6 -5.6   0.4 -1.1 -5.6   0.4 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.8 -1.6 -4   0.4 -1.6 -4   0.4 -1.1 -4   0.8 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -4   1.2 -1.6 -4   1.2 -1.1 -4   2 -1.1 -4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -4.8   2 -1.6 -4   2 -1.1 -4   2 -1.1 -4.8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -5.6   2 -1.6 -5.2   2 -1.1 -5.2   2 -1.1 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 -4   0.4 -1.1 -4   0.4 -1.1 -5.6   2 -1.1 -5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 6   2 -1.6 4   2 -2.4 4   2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 4   2 -1.6 4   0 -1.6 4   0 -2.4 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 5.6   2 -1.6 5.6   2 -1.6 6   0 -1.6 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 5.6   0 -1.6 6   0 -1.6 4   0.4 -1.6 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 5.6   0.4 -1.6 5.6   0.4 -1.1 5.6   2 -1.1 5.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.1 4   0.4 -1.1 5.6   0.4 -1.6 5.6   0.4 -1.6 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -1.6 4   0.8 -1.6 4   0.8 -1.1 4   0.4 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.2 -1.6 4   2 -1.6 4   2 -1.1 4   1.2 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 4   2 -1.6 4.8   2 -1.1 4.8   2 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 5.2   2 -1.6 5.6   2 -1.1 5.6   2 -1.1 5.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.1 5.6   0.4 -1.1 5.6   0.4 -1.1 4   2 -1.1 4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 6   0 -0.8 6   0 -1.6 6   2 -1.6 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -6   4 -2 -6   4 -2 6   4 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 6   4 -2 6   4 -2 -6   2 0 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 6   2 0 6   2 0 -6   2 -0.8 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.8 6   2 -0.8 6   2 -0.8 -6   0 -0.8 -6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.6 -33.1   -2 -1.6 -33.1   -2 -0.7002 -33.1   -1.6 -0.7002 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.6 -32.9   -1.6 -0.6336 -32.9   -2 -0.6336 -32.9   -2 -1.6 -32.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -0.7002 -33.1   -1.6 -0.6336 -32.9   -1.6 -1.6 -32.9   -1.6 -1.6 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.6 -33.1   -1.6 -1.6 -32.9   -2 -1.6 -32.9   -2 -1.6 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -33.1   2 -1.6 -32.9   1.6 -1.6 -32.9   1.6 -1.6 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -33.1   1.6 -1.6 -33.1   1.6 -0.7002 -33.1   2 -0.7002 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -32.9   2 -0.6336 -32.9   1.6 -0.6336 -32.9   1.6 -1.6 -32.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.6 -33.1   1.6 -1.6 -32.9   1.6 -0.6336 -32.9   1.6 -0.7002 -33.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.9 -1.6 -33.6   -1.1 -1.6 -33.6   -1.1 -1.6 -34   -0.9 -1.6 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.1 -1.6 -33.6   0.9 -1.6 -33.6   0.9 -1.6 -34   1.1 -1.6 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.1 -1 -34   -1.1 -1.6 -34   -1.1 -1.6 -33.6   -1.1 -0.8668 -33.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.9 -0.8668 -33.6   -0.9 -1.6 -33.6   -0.9 -1.6 -34   -0.9 -1 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.9 -1 -34   0.9 -1.6 -34   0.9 -1.6 -33.6   0.9 -0.8668 -33.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.1 -0.8668 -33.6   1.1 -1.6 -33.6   1.1 -1.6 -34   1.1 -1 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.9 -0.8668 -33.6   -1.1 -0.8668 -33.6   -1.1 -1.6 -33.6   -0.9 -1.6 -33.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.1 -0.8668 -33.6   0.9 -0.8668 -33.6   0.9 -1.6 -33.6   1.1 -1.6 -33.6 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.1531 -0.79 -33.3696   0 -0.8001 -33.4   -0.1531 -0.8001 -33.3696 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.1531 -0.79 -33.3696   -0.1531 -0.8001 -33.3696   -0.2828 -0.8001 -33.2828   -0.2828 -0.7611 -33.2828 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2828 -0.7611 -33.2828   -0.2828 -0.8001 -33.2828   -0.3696 -0.8001 -33.1531   -0.3696 -0.7179 -33.1531 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3696 -0.7179 -33.1531   -0.3696 -0.8001 -33.1531   -0.4 -0.8001 -33   -0.4 -0.6669 -33 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -0.6669 -33   -0.4 -0.8001 -33   -0.3696 -0.8001 -32.8469   -0.3696 -0.6159 -32.8469 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3696 -0.6159 -32.8469   -0.3696 -0.8001 -32.8469   -0.2828 -0.8001 -32.7172   -0.2828 -0.5727 -32.7172 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2828 -0.5727 -32.7172   -0.2828 -0.8001 -32.7172   -0.1531 -0.8001 -32.6304   -0.1531 -0.5438 -32.6304 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.1531 -0.5438 -32.6304   -0.1531 -0.8001 -32.6304   0 -0.8001 -32.6   0 -0.5337 -32.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.5337 -32.6   0 -0.8001 -32.6   0.1531 -0.8001 -32.6304   0.1531 -0.5438 -32.6304 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.1531 -0.5438 -32.6304   0.1531 -0.8001 -32.6304   0.2828 -0.8001 -32.7172   0.2828 -0.5727 -32.7172 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2828 -0.5727 -32.7172   0.2828 -0.8001 -32.7172   0.3696 -0.8001 -32.8469   0.3696 -0.6159 -32.8469 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3696 -0.6159 -32.8469   0.3696 -0.8001 -32.8469   0.4 -0.8001 -33   0.4 -0.6669 -33 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -0.6669 -33   0.4 -0.8001 -33   0.3696 -0.8001 -33.1531   0.3696 -0.7179 -33.1531 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3696 -0.7179 -33.1531   0.3696 -0.8001 -33.1531   0.2828 -0.8001 -33.2828   0.2828 -0.7611 -33.2828 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2828 -0.7611 -33.2828   0.2828 -0.8001 -33.2828   0.1531 -0.8001 -33.3696   0.1531 -0.79 -33.3696 LAYER guardian_hull_side
+TRI ld_dith_556644 0.1531 -0.8001 -33.3696   0 -0.8001 -33.4   0.1531 -0.79 -33.3696 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.2296 -1.8395 -36.5543   -0.2296 -1.8548 -36.5543   0 -1.8548 -36.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.8395 -36.5543   -0.4243 -1.796 -36.4243   -0.4243 -1.8548 -36.4243   -0.2296 -1.8548 -36.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.796 -36.4243   -0.5543 -1.731 -36.2296   -0.5543 -1.8548 -36.2296   -0.4243 -1.8548 -36.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.731 -36.2296   -0.6 -1.6542 -36   -0.6 -1.8548 -36   -0.5543 -1.8548 -36.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.6 -1.6542 -36   -0.5543 -1.5774 -35.7704   -0.5543 -1.8548 -35.7704   -0.6 -1.8548 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.5774 -35.7704   -0.4243 -1.5124 -35.5757   -0.4243 -1.8548 -35.5757   -0.5543 -1.8548 -35.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.5124 -35.5757   -0.2296 -1.4689 -35.4457   -0.2296 -1.8548 -35.4457   -0.4243 -1.8548 -35.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.4689 -35.4457   0 -1.4536 -35.4   0 -1.8548 -35.4   -0.2296 -1.8548 -35.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.4536 -35.4   0.2296 -1.4689 -35.4457   0.2296 -1.8548 -35.4457   0 -1.8548 -35.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.4689 -35.4457   0.4243 -1.5124 -35.5757   0.4243 -1.8548 -35.5757   0.2296 -1.8548 -35.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.5124 -35.5757   0.5543 -1.5774 -35.7704   0.5543 -1.8548 -35.7704   0.4243 -1.8548 -35.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.5774 -35.7704   0.6 -1.6542 -36   0.6 -1.8548 -36   0.5543 -1.8548 -35.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.6 -1.6542 -36   0.5543 -1.731 -36.2296   0.5543 -1.8548 -36.2296   0.6 -1.8548 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.731 -36.2296   0.4243 -1.796 -36.4243   0.4243 -1.8548 -36.4243   0.5543 -1.8548 -36.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.796 -36.4243   0.2296 -1.8395 -36.5543   0.2296 -1.8548 -36.5543   0.4243 -1.8548 -36.4243 LAYER guardian_hull_side
+TRI ld_dith_556644 0.2296 -1.8548 -36.5543   0.2296 -1.8395 -36.5543   0 -1.8548 -36.6 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.3062 -1.884 -36.7391   0 -1.9036 -36.8   -0.3062 -1.9036 -36.7391 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3062 -1.884 -36.7391   -0.3062 -1.9036 -36.7391   -0.5657 -1.9036 -36.5657   -0.5657 -1.8283 -36.5657 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5657 -1.8283 -36.5657   -0.5657 -1.9036 -36.5657   -0.7391 -1.9036 -36.3062   -0.7391 -1.7448 -36.3062 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.7391 -1.7448 -36.3062   -0.7391 -1.9036 -36.3062   -0.8 -1.9036 -36   -0.8 -1.6464 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.8 -1.6464 -36   -0.8 -1.9036 -36   -0.7391 -1.9036 -35.6938   -0.7391 -1.548 -35.6938 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.7391 -1.548 -35.6938   -0.7391 -1.9036 -35.6938   -0.5657 -1.9036 -35.4343   -0.5657 -1.4645 -35.4343 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5657 -1.4645 -35.4343   -0.5657 -1.9036 -35.4343   -0.3062 -1.9036 -35.2609   -0.3062 -1.4088 -35.2609 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3062 -1.4088 -35.2609   -0.3062 -1.9036 -35.2609   0 -1.9036 -35.2   0 -1.3892 -35.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.3892 -35.2   0 -1.9036 -35.2   0.3062 -1.9036 -35.2609   0.3062 -1.4088 -35.2609 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3062 -1.4088 -35.2609   0.3062 -1.9036 -35.2609   0.5657 -1.9036 -35.4343   0.5657 -1.4645 -35.4343 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5657 -1.4645 -35.4343   0.5657 -1.9036 -35.4343   0.7391 -1.9036 -35.6938   0.7391 -1.548 -35.6938 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.7391 -1.548 -35.6938   0.7391 -1.9036 -35.6938   0.8 -1.9036 -36   0.8 -1.6464 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.8 -1.6464 -36   0.8 -1.9036 -36   0.7391 -1.9036 -36.3062   0.7391 -1.7448 -36.3062 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.7391 -1.7448 -36.3062   0.7391 -1.9036 -36.3062   0.5657 -1.9036 -36.5657   0.5657 -1.8283 -36.5657 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5657 -1.8283 -36.5657   0.5657 -1.9036 -36.5657   0.3062 -1.9036 -36.7391   0.3062 -1.884 -36.7391 LAYER guardian_hull_side
+TRI ld_dith_556644 0.3062 -1.9036 -36.7391   0 -1.9036 -36.8   0.3062 -1.884 -36.7391 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.6 -1.9036 -36   -0.6 -1.8548 -36   -0.5543 -1.8548 -35.7704   -0.5543 -1.9036 -35.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.9036 -35.7704   -0.5543 -1.8548 -35.7704   -0.4243 -1.8548 -35.5757   -0.4243 -1.9036 -35.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.9036 -35.5757   -0.4243 -1.8548 -35.5757   -0.2296 -1.8548 -35.4457   -0.2296 -1.9036 -35.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.9036 -35.4457   -0.2296 -1.8548 -35.4457   0 -1.8548 -35.4   0 -1.9036 -35.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.9036 -35.4   0 -1.8548 -35.4   0.2296 -1.8548 -35.4457   0.2296 -1.9036 -35.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.9036 -35.4457   0.2296 -1.8548 -35.4457   0.4243 -1.8548 -35.5757   0.4243 -1.9036 -35.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.9036 -35.5757   0.4243 -1.8548 -35.5757   0.5543 -1.8548 -35.7704   0.5543 -1.9036 -35.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.9036 -35.7704   0.5543 -1.8548 -35.7704   0.6 -1.8548 -36   0.6 -1.9036 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.6 -1.9036 -36   0.6 -1.8548 -36   0.5543 -1.8548 -36.2296   0.5543 -1.9036 -36.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.9036 -36.2296   0.5543 -1.8548 -36.2296   0.4243 -1.8548 -36.4243   0.4243 -1.9036 -36.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.9036 -36.4243   0.4243 -1.8548 -36.4243   0.2296 -1.8548 -36.5543   0.2296 -1.9036 -36.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.9036 -36.5543   0.2296 -1.8548 -36.5543   0 -1.8548 -36.6   0 -1.9036 -36.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.9036 -36.6   0 -1.8548 -36.6   -0.2296 -1.8548 -36.5543   -0.2296 -1.9036 -36.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.9036 -36.5543   -0.2296 -1.8548 -36.5543   -0.4243 -1.8548 -36.4243   -0.4243 -1.9036 -36.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.9036 -36.4243   -0.4243 -1.8548 -36.4243   -0.5543 -1.8548 -36.2296   -0.5543 -1.9036 -36.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.9036 -36.2296   -0.5543 -1.8548 -36.2296   -0.6 -1.8548 -36   -0.6 -1.9036 -36 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -32   -2 -1.6 -32   -2 -1.6 -32.4   2 -1.6 -32.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -1.0667 -34.3   -2 -1.0667 -34.3   -2 -1.9333 -36.9   -1.8 -1.9333 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.0667 -34.3   1.8 -1.0667 -34.3   1.8 -1.9333 -36.9   2 -1.9333 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 -30   -2 -0.8 -30   -2 -0.8 -30.4   2 -0.8 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.4 -30.4   -2 -0.4 -30.4   -2 -0.4 -32   2 -0.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 -34.3   2 -2.4 -34   -2 -2.4 -34   -2.2 -2.4 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 -34.3   -2 -2.4 -34   -2 -2.4 -30   -2.2 -2.4 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 -32.3   2 -2.4 -30   2 -2.4 -34   2.2 -2.4 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 -32.3   -2.4 -2.4 -32   -3.6 -2.4 -32   -3.6 -2.4 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -32.3   3.6 -2.4 -32   2.4 -2.4 -32   2.2 -2.4 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -30   -2.4 -2.4 -30.4   -2.4 -2.4 -32   -2.2 -2.4 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 -32.3   2.4 -2.4 -32   2.4 -2.4 -30.4   2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -30   -3.6 -2.4 -30.4   -2.4 -2.4 -30.4   -2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -30   2.4 -2.4 -30.4   3.6 -2.4 -30.4   4 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -32   -3.6 -2.4 -32.3   -3.6 -2.4 -30.4   -4 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -30   3.6 -2.4 -30.4   3.6 -2.4 -32.3   4 -2.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -38   -1.833 -2.4 -37.6   -3.6 -2.4 -32.3   -4 -2.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -32   3.6 -2.4 -32.3   1.833 -2.4 -37.6   2 -2.4 -38 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -38   1.833 -2.4 -37.6   -1.833 -2.4 -37.6   -2 -2.4 -38 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.067 -2.4 -36.9   -2 -2.4 -37.1   -1.6 -2.4 -37.1   -1.8 -2.4 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -2.4 -36.9   1.6 -2.4 -37.1   2 -2.4 -37.1   2.067 -2.4 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -2.4 -36.9   -1.6 -2.4 -37.1   -1.6 -2.4 -34.3   -1.8 -2.4 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -2.4 -34.3   1.6 -2.4 -34.3   1.6 -2.4 -37.1   1.8 -2.4 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2 -37.1   -1.833 -2 -37.6   1.833 -2 -37.6   2 -2 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -2.4 -34.3   -1.6 -2.4 -34.3   -1.6 -1.1 -34.3   1.6 -1.1 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.1 -34.3   1.6 -2 -37.1   1.6 -2.4 -37.1   1.6 -2.4 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.833 -2.4 -37.6   1.833 -2 -37.6   -1.833 -2 -37.6   -1.833 -2.4 -37.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.833 -2.4 -37.6   -1.833 -2 -37.6   -2 -2 -37.1   -2 -2.4 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.833 -2.4 -37.6   2 -2.4 -37.1   2 -2 -37.1   1.833 -2 -37.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -2.4 -37.1   -2 -2.4 -37.1   -2 -2 -37.1   -1.6 -2 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -37.1   1.6 -2.4 -37.1   1.6 -2 -37.1   2 -2 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -2 -37.1   -1.6 -1.1 -34.3   -1.6 -2.4 -34.3   -1.6 -2.4 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 -32.3   -2.2 -0.6 -32.3   -2.2 -2.4 -32.3   -3.6 -2.4 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -0.6 -32.3   -2.2 -1.2667 -34.3   -2.2 -2.4 -34.3   -2.2 -2.4 -32.3 LAYER guardian_hull_side
+TRI ld_dith_556644 -2.2 -1.2667 -34.3   -2 -1.0667 -34.3   -1.8 -1.0667 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -1.2667 -34.3   -1.8 -1.0667 -34.3   -1.8 -2.4 -34.3   -2.2 -2.4 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -1.0667 -34.3   -1.8 -1.9333 -36.9   -1.8 -2.4 -36.9   -1.8 -2.4 -34.3 LAYER guardian_hull_side
+TRI ld_dith_556644 -1.8 -1.9333 -36.9   -2 -1.9333 -36.9   -2.067 -2.0003 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -1.9333 -36.9   -2.067 -2.0003 -36.9   -2.067 -2.4 -36.9   -1.8 -2.4 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.067 -2.0003 -36.9   -3.6 -2 -32.3   -3.6 -2.4 -32.3   -2.067 -2.4 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -32.3   2.2 -2.4 -32.3   2.2 -0.6 -32.3   3.6 -2 -32.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 -32.3   2.2 -2.4 -34.3   2.2 -1.2667 -34.3   2.2 -0.6 -32.3 LAYER guardian_hull_side
+TRI ld_dith_556644 1.8 -1.0667 -34.3   2 -1.0667 -34.3   2.2 -1.2667 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 -34.3   1.8 -2.4 -34.3   1.8 -1.0667 -34.3   2.2 -1.2667 -34.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -2.4 -34.3   1.8 -2.4 -36.9   1.8 -1.9333 -36.9   1.8 -1.0667 -34.3 LAYER guardian_hull_side
+TRI ld_dith_556644 2.067 -2.0003 -36.9   2 -1.9333 -36.9   1.8 -1.9333 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -2.4 -36.9   2.067 -2.4 -36.9   2.067 -2.0003 -36.9   1.8 -1.9333 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.067 -2.4 -36.9   3.6 -2.4 -32.3   3.6 -2 -32.3   2.067 -2.0003 -36.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -32.4   -2 -0.467 -32.4   2 -0.467 -32.4   2 -1.6 -32.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.467 -32.4   2 -1 -34   2 -2.4 -34   2 -1.6 -32.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -34   2 -1 -34   -2 -1 -34   -2 -2.4 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1 -34   -2 -0.467 -32.4   -2 -1.6 -32.4   -2 -2.4 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -32   -2.4 -2.4 -32   -2.4 -0.8 -32   -3.6 -2 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -32   -2.4 -2.4 -30.4   -2.4 -0.8 -30.4   -2.4 -0.8 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 -32   2.4 -0.8 -32   2.4 -0.8 -30.4   2.4 -2.4 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 -30.4   -3.6 -2.4 -30.4   -3.6 -2 -30.4   -2.4 -0.8 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -32   2.4 -0.8 -32   2.4 -2.4 -32   3.6 -2.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -0.8 -30.4   3.6 -2 -30.4   3.6 -2.4 -30.4   2.4 -2.4 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 -34   -2 -1.6 -32.4   -2 -1.6 -32   -2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -30   2 -1.6 -32   2 -1.6 -32.4   2 -2.4 -34 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.4 -32   -2 -1.6 -32   2 -1.6 -32   2 -0.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 -32   2 -0.8 -30.4   2 -0.4 -30.4   2 -0.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 -30.4   -2 -0.8 -30.4   -2 -0.4 -30.4   2 -0.4 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 -30.4   -2 -1.6 -32   -2 -0.4 -32   -2 -0.4 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 -32   -2 -0.8 -30.4   -2 -0.8 -30   -2 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -30   2 -0.8 -30   2 -0.8 -30.4   2 -1.6 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.1 -34.3   -1.6 -1.1 -34.3   -1.6 -2 -37.1   1.6 -2 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.467 -32.4   -2 -0.467 -32.4   -2 -1 -34   2 -1 -34 LAYER guardian_hull_side
+TRI ld_dith_556644 -2 -2 -37.1   -2 -0.4 -32.3   -3.6 -2 -32.3 LAYER guardian_hull_side
+TRI ld_dith_556644 3.6 -2 -32.3   2 -0.4 -32.3   2 -2 -37.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -0.8 -32   -2.4 -0.8 -30.4   -3.6 -2 -30.4   -3.6 -2 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 -32   3.6 -2 -30.4   2.4 -0.8 -30.4   2.4 -0.8 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 -30   -2 -0.8 -30   2 -0.8 -30   2 0 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 -32   -4 -2.4 -30   -4 -2 -30   -4 -2 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 -32   -3.6 -2 -32   -3.6 -2 -30.4   -3.6 -2.4 -30.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 -32   3.6 -2.4 -30.4   3.6 -2 -30.4   3.6 -2 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 -32   4 -2 -32   4 -2 -30   4 -2.4 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2 -38   -2 -2.4 -38   -4 -2.4 -32   -4 -2 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2 -32   4 -2.4 -32   2 -2.4 -38   2 -2 -38 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 -38   -2 -2.4 -38   -2 -2 -38   2 -2 -38 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 -30   2 0 -32   -2 0 -32   -2 0 -30 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.1 -2.4 -31.6   2.9 -2.4 -31.6   2.9 -2.4 -32   3.1 -2.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.9 -2.4 -31.6   -3.1 -2.4 -31.6   -3.1 -2.4 -32   -2.9 -2.4 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.9 -1.3 -31.6   -2.9 -2.4 -31.6   -2.9 -2.4 -32   -2.9 -1.3 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.9 -1.3 -31.6   2.9 -1.3 -32   2.9 -2.4 -32   2.9 -2.4 -31.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.1 -1.5 -31.6   -3.1 -1.5 -32   -3.1 -2.4 -32   -3.1 -2.4 -31.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.1 -1.5 -31.6   3.1 -2.4 -31.6   3.1 -2.4 -32   3.1 -1.5 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.1 -2.4 -31.6   -2.9 -2.4 -31.6   -2.9 -1.3 -31.6   -3.1 -1.5 -31.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.1 -1.5 -31.6   2.9 -1.3 -31.6   2.9 -2.4 -31.6   3.1 -2.4 -31.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 -32   2 -2 -38   -2 -2 -38   -2 0 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 -30   4 -2 -30   4 -2 -32   2 0 -32 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 -32   -4 -2 -32   -4 -2 -30   -2 0 -30 LAYER guardian_hull_side
+TRI ld_dith_556644 -2 -2 -38   -4 -2 -32   -2 0 -32 LAYER guardian_hull_side
+TRI ld_dith_556644 2 0 -32   4 -2 -32   2 -2 -38 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.6 9.1   2 -1.6 9.1   2 -0.7002 9.1   1.6 -0.7002 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.6 8.9   1.6 -0.6336 8.9   2 -0.6336 8.9   2 -1.6 8.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -0.7002 9.1   1.6 -0.6336 8.9   1.6 -1.6 8.9   1.6 -1.6 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -1.6 9.1   1.6 -1.6 8.9   2 -1.6 8.9   2 -1.6 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 9.1   -2 -1.6 8.9   -1.6 -1.6 8.9   -1.6 -1.6 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 9.1   -1.6 -1.6 9.1   -1.6 -0.7002 9.1   -2 -0.7002 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 8.9   -2 -0.6336 8.9   -1.6 -0.6336 8.9   -1.6 -1.6 8.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.6 9.1   -1.6 -1.6 8.9   -1.6 -0.6336 8.9   -1.6 -0.7002 9.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.9 -1.6 9.6   1.1 -1.6 9.6   1.1 -1.6 10   0.9 -1.6 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.1 -1.6 9.6   -0.9 -1.6 9.6   -0.9 -1.6 10   -1.1 -1.6 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.1 -1 10   1.1 -1.6 10   1.1 -1.6 9.6   1.1 -0.8668 9.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.9 -0.8668 9.6   0.9 -1.6 9.6   0.9 -1.6 10   0.9 -1 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.9 -1 10   -0.9 -1.6 10   -0.9 -1.6 9.6   -0.9 -0.8668 9.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.1 -0.8668 9.6   -1.1 -1.6 9.6   -1.1 -1.6 10   -1.1 -1 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.9 -0.8668 9.6   1.1 -0.8668 9.6   1.1 -1.6 9.6   0.9 -1.6 9.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.1 -0.8668 9.6   -0.9 -0.8668 9.6   -0.9 -1.6 9.6   -1.1 -1.6 9.6 LAYER guardian_hull_side
+TRI ld_dith_556644 0.1531 -0.79 9.3696   0 -0.8001 9.4   0.1531 -0.8001 9.3696 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.1531 -0.79 9.3696   0.1531 -0.8001 9.3696   0.2828 -0.8001 9.2828   0.2828 -0.7611 9.2828 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2828 -0.7611 9.2828   0.2828 -0.8001 9.2828   0.3696 -0.8001 9.1531   0.3696 -0.7179 9.1531 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3696 -0.7179 9.1531   0.3696 -0.8001 9.1531   0.4 -0.8001 9   0.4 -0.6669 9 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4 -0.6669 9   0.4 -0.8001 9   0.3696 -0.8001 8.8469   0.3696 -0.6159 8.8469 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3696 -0.6159 8.8469   0.3696 -0.8001 8.8469   0.2828 -0.8001 8.7172   0.2828 -0.5727 8.7172 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2828 -0.5727 8.7172   0.2828 -0.8001 8.7172   0.1531 -0.8001 8.6304   0.1531 -0.5438 8.6304 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.1531 -0.5438 8.6304   0.1531 -0.8001 8.6304   0 -0.8001 8.6   0 -0.5337 8.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -0.5337 8.6   0 -0.8001 8.6   -0.1531 -0.8001 8.6304   -0.1531 -0.5438 8.6304 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.1531 -0.5438 8.6304   -0.1531 -0.8001 8.6304   -0.2828 -0.8001 8.7172   -0.2828 -0.5727 8.7172 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2828 -0.5727 8.7172   -0.2828 -0.8001 8.7172   -0.3696 -0.8001 8.8469   -0.3696 -0.6159 8.8469 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3696 -0.6159 8.8469   -0.3696 -0.8001 8.8469   -0.4 -0.8001 9   -0.4 -0.6669 9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4 -0.6669 9   -0.4 -0.8001 9   -0.3696 -0.8001 9.1531   -0.3696 -0.7179 9.1531 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3696 -0.7179 9.1531   -0.3696 -0.8001 9.1531   -0.2828 -0.8001 9.2828   -0.2828 -0.7611 9.2828 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2828 -0.7611 9.2828   -0.2828 -0.8001 9.2828   -0.1531 -0.8001 9.3696   -0.1531 -0.79 9.3696 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.1531 -0.8001 9.3696   0 -0.8001 9.4   -0.1531 -0.79 9.3696 LAYER guardian_hull_side
+TRI ld_dith_556644 0.2296 -1.8395 12.5543   0.2296 -1.8548 12.5543   0 -1.8548 12.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.8395 12.5543   0.4243 -1.796 12.4243   0.4243 -1.8548 12.4243   0.2296 -1.8548 12.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.796 12.4243   0.5543 -1.731 12.2296   0.5543 -1.8548 12.2296   0.4243 -1.8548 12.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.731 12.2296   0.6 -1.6542 12   0.6 -1.8548 12   0.5543 -1.8548 12.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.6 -1.6542 12   0.5543 -1.5774 11.7704   0.5543 -1.8548 11.7704   0.6 -1.8548 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.5774 11.7704   0.4243 -1.5124 11.5757   0.4243 -1.8548 11.5757   0.5543 -1.8548 11.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.5124 11.5757   0.2296 -1.4689 11.4457   0.2296 -1.8548 11.4457   0.4243 -1.8548 11.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.4689 11.4457   0 -1.4536 11.4   0 -1.8548 11.4   0.2296 -1.8548 11.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.4536 11.4   -0.2296 -1.4689 11.4457   -0.2296 -1.8548 11.4457   0 -1.8548 11.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.4689 11.4457   -0.4243 -1.5124 11.5757   -0.4243 -1.8548 11.5757   -0.2296 -1.8548 11.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.5124 11.5757   -0.5543 -1.5774 11.7704   -0.5543 -1.8548 11.7704   -0.4243 -1.8548 11.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.5774 11.7704   -0.6 -1.6542 12   -0.6 -1.8548 12   -0.5543 -1.8548 11.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.6 -1.6542 12   -0.5543 -1.731 12.2296   -0.5543 -1.8548 12.2296   -0.6 -1.8548 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.731 12.2296   -0.4243 -1.796 12.4243   -0.4243 -1.8548 12.4243   -0.5543 -1.8548 12.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.796 12.4243   -0.2296 -1.8395 12.5543   -0.2296 -1.8548 12.5543   -0.4243 -1.8548 12.4243 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.2296 -1.8548 12.5543   -0.2296 -1.8395 12.5543   0 -1.8548 12.6 LAYER guardian_hull_side
+TRI ld_dith_556644 0.3062 -1.884 12.7391   0 -1.9036 12.8   0.3062 -1.9036 12.7391 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3062 -1.884 12.7391   0.3062 -1.9036 12.7391   0.5657 -1.9036 12.5657   0.5657 -1.8283 12.5657 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5657 -1.8283 12.5657   0.5657 -1.9036 12.5657   0.7391 -1.9036 12.3062   0.7391 -1.7448 12.3062 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.7391 -1.7448 12.3062   0.7391 -1.9036 12.3062   0.8 -1.9036 12   0.8 -1.6464 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.8 -1.6464 12   0.8 -1.9036 12   0.7391 -1.9036 11.6938   0.7391 -1.548 11.6938 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.7391 -1.548 11.6938   0.7391 -1.9036 11.6938   0.5657 -1.9036 11.4343   0.5657 -1.4645 11.4343 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5657 -1.4645 11.4343   0.5657 -1.9036 11.4343   0.3062 -1.9036 11.2609   0.3062 -1.4088 11.2609 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.3062 -1.4088 11.2609   0.3062 -1.9036 11.2609   0 -1.9036 11.2   0 -1.3892 11.2 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.3892 11.2   0 -1.9036 11.2   -0.3062 -1.9036 11.2609   -0.3062 -1.4088 11.2609 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.3062 -1.4088 11.2609   -0.3062 -1.9036 11.2609   -0.5657 -1.9036 11.4343   -0.5657 -1.4645 11.4343 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5657 -1.4645 11.4343   -0.5657 -1.9036 11.4343   -0.7391 -1.9036 11.6938   -0.7391 -1.548 11.6938 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.7391 -1.548 11.6938   -0.7391 -1.9036 11.6938   -0.8 -1.9036 12   -0.8 -1.6464 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.8 -1.6464 12   -0.8 -1.9036 12   -0.7391 -1.9036 12.3062   -0.7391 -1.7448 12.3062 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.7391 -1.7448 12.3062   -0.7391 -1.9036 12.3062   -0.5657 -1.9036 12.5657   -0.5657 -1.8283 12.5657 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5657 -1.8283 12.5657   -0.5657 -1.9036 12.5657   -0.3062 -1.9036 12.7391   -0.3062 -1.884 12.7391 LAYER guardian_hull_side
+TRI ld_dith_556644 -0.3062 -1.9036 12.7391   0 -1.9036 12.8   -0.3062 -1.884 12.7391 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.6 -1.9036 12   0.6 -1.8548 12   0.5543 -1.8548 11.7704   0.5543 -1.9036 11.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.9036 11.7704   0.5543 -1.8548 11.7704   0.4243 -1.8548 11.5757   0.4243 -1.9036 11.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.9036 11.5757   0.4243 -1.8548 11.5757   0.2296 -1.8548 11.4457   0.2296 -1.9036 11.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.9036 11.4457   0.2296 -1.8548 11.4457   0 -1.8548 11.4   0 -1.9036 11.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.9036 11.4   0 -1.8548 11.4   -0.2296 -1.8548 11.4457   -0.2296 -1.9036 11.4457 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.9036 11.4457   -0.2296 -1.8548 11.4457   -0.4243 -1.8548 11.5757   -0.4243 -1.9036 11.5757 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.9036 11.5757   -0.4243 -1.8548 11.5757   -0.5543 -1.8548 11.7704   -0.5543 -1.9036 11.7704 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.9036 11.7704   -0.5543 -1.8548 11.7704   -0.6 -1.8548 12   -0.6 -1.9036 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.6 -1.9036 12   -0.6 -1.8548 12   -0.5543 -1.8548 12.2296   -0.5543 -1.9036 12.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.5543 -1.9036 12.2296   -0.5543 -1.8548 12.2296   -0.4243 -1.8548 12.4243   -0.4243 -1.9036 12.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.4243 -1.9036 12.4243   -0.4243 -1.8548 12.4243   -0.2296 -1.8548 12.5543   -0.2296 -1.9036 12.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 -0.2296 -1.9036 12.5543   -0.2296 -1.8548 12.5543   0 -1.8548 12.6   0 -1.9036 12.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 0 -1.9036 12.6   0 -1.8548 12.6   0.2296 -1.8548 12.5543   0.2296 -1.9036 12.5543 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.2296 -1.9036 12.5543   0.2296 -1.8548 12.5543   0.4243 -1.8548 12.4243   0.4243 -1.9036 12.4243 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.4243 -1.9036 12.4243   0.4243 -1.8548 12.4243   0.5543 -1.8548 12.2296   0.5543 -1.9036 12.2296 LAYER guardian_hull_side
+QUAD ld_dith_556644 0.5543 -1.9036 12.2296   0.5543 -1.8548 12.2296   0.6 -1.8548 12   0.6 -1.9036 12 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 8   2 -1.6 8   2 -1.6 8.4   -2 -1.6 8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -1.0667 10.3   2 -1.0667 10.3   2 -1.9333 12.9   1.8 -1.9333 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.0667 10.3   -1.8 -1.0667 10.3   -1.8 -1.9333 12.9   -2 -1.9333 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 6   2 -0.8 6   2 -0.8 6.4   -2 -0.8 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.4 6.4   2 -0.4 6.4   2 -0.4 8   -2 -0.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 10.3   -2 -2.4 10   2 -2.4 10   2.2 -2.4 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 10.3   2 -2.4 10   2 -2.4 6   2.2 -2.4 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 8.3   -2 -2.4 6   -2 -2.4 10   -2.2 -2.4 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -2.4 8.3   2.4 -2.4 8   3.6 -2.4 8   3.6 -2.4 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 8.3   -3.6 -2.4 8   -2.4 -2.4 8   -2.2 -2.4 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 6   2.4 -2.4 6.4   2.4 -2.4 8   2.2 -2.4 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 8.3   -2.4 -2.4 8   -2.4 -2.4 6.4   -2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 6   3.6 -2.4 6.4   2.4 -2.4 6.4   2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 6   -2.4 -2.4 6.4   -3.6 -2.4 6.4   -4 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 8   3.6 -2.4 8.3   3.6 -2.4 6.4   4 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 6   -3.6 -2.4 6.4   -3.6 -2.4 8.3   -4 -2.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 14   1.833 -2.4 13.6   3.6 -2.4 8.3   4 -2.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 8   -3.6 -2.4 8.3   -1.833 -2.4 13.6   -2 -2.4 14 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 14   -1.833 -2.4 13.6   1.833 -2.4 13.6   2 -2.4 14 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.067 -2.4 12.9   2 -2.4 13.1   1.6 -2.4 13.1   1.8 -2.4 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -2.4 12.9   -1.6 -2.4 13.1   -2 -2.4 13.1   -2.067 -2.4 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -2.4 12.9   1.6 -2.4 13.1   1.6 -2.4 10.3   1.8 -2.4 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -2.4 10.3   -1.6 -2.4 10.3   -1.6 -2.4 13.1   -1.8 -2.4 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2 13.1   1.833 -2 13.6   -1.833 -2 13.6   -2 -2 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -2.4 10.3   1.6 -2.4 10.3   1.6 -1.1 10.3   -1.6 -1.1 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.1 10.3   -1.6 -2 13.1   -1.6 -2.4 13.1   -1.6 -2.4 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.833 -2.4 13.6   -1.833 -2 13.6   1.833 -2 13.6   1.833 -2.4 13.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.833 -2.4 13.6   1.833 -2 13.6   2 -2 13.1   2 -2.4 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.833 -2.4 13.6   -2 -2.4 13.1   -2 -2 13.1   -1.833 -2 13.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -2.4 13.1   2 -2.4 13.1   2 -2 13.1   1.6 -2 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 13.1   -1.6 -2.4 13.1   -1.6 -2 13.1   -2 -2 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.6 -2 13.1   1.6 -1.1 10.3   1.6 -2.4 10.3   1.6 -2.4 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2 8.3   2.2 -0.6 8.3   2.2 -2.4 8.3   3.6 -2.4 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -0.6 8.3   2.2 -1.2667 10.3   2.2 -2.4 10.3   2.2 -2.4 8.3 LAYER guardian_hull_side
+TRI ld_dith_556644 2.2 -1.2667 10.3   2 -1.0667 10.3   1.8 -1.0667 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.2 -1.2667 10.3   1.8 -1.0667 10.3   1.8 -2.4 10.3   2.2 -2.4 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -1.0667 10.3   1.8 -1.9333 12.9   1.8 -2.4 12.9   1.8 -2.4 10.3 LAYER guardian_hull_side
+TRI ld_dith_556644 1.8 -1.9333 12.9   2 -1.9333 12.9   2.067 -2.0003 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 1.8 -1.9333 12.9   2.067 -2.0003 12.9   2.067 -2.4 12.9   1.8 -2.4 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.067 -2.0003 12.9   3.6 -2 8.3   3.6 -2.4 8.3   2.067 -2.4 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 8.3   -2.2 -2.4 8.3   -2.2 -0.6 8.3   -3.6 -2 8.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 8.3   -2.2 -2.4 10.3   -2.2 -1.2667 10.3   -2.2 -0.6 8.3 LAYER guardian_hull_side
+TRI ld_dith_556644 -1.8 -1.0667 10.3   -2 -1.0667 10.3   -2.2 -1.2667 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.2 -2.4 10.3   -1.8 -2.4 10.3   -1.8 -1.0667 10.3   -2.2 -1.2667 10.3 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -2.4 10.3   -1.8 -2.4 12.9   -1.8 -1.9333 12.9   -1.8 -1.0667 10.3 LAYER guardian_hull_side
+TRI ld_dith_556644 -2.067 -2.0003 12.9   -2 -1.9333 12.9   -1.8 -1.9333 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.8 -2.4 12.9   -2.067 -2.4 12.9   -2.067 -2.0003 12.9   -1.8 -1.9333 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.067 -2.4 12.9   -3.6 -2.4 8.3   -3.6 -2 8.3   -2.067 -2.0003 12.9 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 8.4   2 -0.467 8.4   -2 -0.467 8.4   -2 -1.6 8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.467 8.4   -2 -1 10   -2 -2.4 10   -2 -1.6 8.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 10   -2 -1 10   2 -1 10   2 -2.4 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1 10   2 -0.467 8.4   2 -1.6 8.4   2 -2.4 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 8   2.4 -2.4 8   2.4 -0.8 8   3.6 -2 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 8   2.4 -2.4 6.4   2.4 -0.8 6.4   2.4 -0.8 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -2.4 8   -2.4 -0.8 8   -2.4 -0.8 6.4   -2.4 -2.4 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -2.4 6.4   3.6 -2.4 6.4   3.6 -2 6.4   2.4 -0.8 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 8   -2.4 -0.8 8   -2.4 -2.4 8   -3.6 -2.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.4 -0.8 6.4   -3.6 -2 6.4   -3.6 -2.4 6.4   -2.4 -2.4 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2.4 10   2 -1.6 8.4   2 -1.6 8   2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 6   -2 -1.6 8   -2 -1.6 8.4   -2 -2.4 10 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.4 8   2 -1.6 8   -2 -1.6 8   -2 -0.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -1.6 8   -2 -0.8 6.4   -2 -0.4 6.4   -2 -0.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.8 6.4   2 -0.8 6.4   2 -0.4 6.4   -2 -0.4 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -0.8 6.4   2 -1.6 8   2 -0.4 8   2 -0.4 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -1.6 8   2 -0.8 6.4   2 -0.8 6   2 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 6   -2 -0.8 6   -2 -0.8 6.4   -2 -1.6 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -1.6 -1.1 10.3   1.6 -1.1 10.3   1.6 -2 13.1   -1.6 -2 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -0.467 8.4   2 -0.467 8.4   2 -1 10   -2 -1 10 LAYER guardian_hull_side
+TRI ld_dith_556644 2 -2 13.1   2 -0.4 8.3   3.6 -2 8.3 LAYER guardian_hull_side
+TRI ld_dith_556644 -3.6 -2 8.3   -2 -0.4 8.3   -2 -2 13.1 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.4 -0.8 8   2.4 -0.8 6.4   3.6 -2 6.4   3.6 -2 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2 8   -3.6 -2 6.4   -2.4 -0.8 6.4   -2.4 -0.8 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 6   2 -0.8 6   -2 -0.8 6   -2 0 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 4 -2.4 8   4 -2.4 6   4 -2 6   4 -2 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.6 -2.4 8   3.6 -2 8   3.6 -2 6.4   3.6 -2.4 6.4 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.6 -2.4 8   -3.6 -2.4 6.4   -3.6 -2 6.4   -3.6 -2 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2.4 8   -4 -2 8   -4 -2 6   -4 -2.4 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 -2 14   2 -2.4 14   4 -2.4 8   4 -2 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -4 -2 8   -4 -2.4 8   -2 -2.4 14   -2 -2 14 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 -2.4 14   2 -2.4 14   2 -2 14   -2 -2 14 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 6   -2 0 8   2 0 8   2 0 6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.1 -2.4 7.6   -2.9 -2.4 7.6   -2.9 -2.4 8   -3.1 -2.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.9 -2.4 7.6   3.1 -2.4 7.6   3.1 -2.4 8   2.9 -2.4 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2.9 -1.3 7.6   2.9 -2.4 7.6   2.9 -2.4 8   2.9 -1.3 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2.9 -1.3 7.6   -2.9 -1.3 8   -2.9 -2.4 8   -2.9 -2.4 7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.1 -1.5 7.6   3.1 -1.5 8   3.1 -2.4 8   3.1 -2.4 7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.1 -1.5 7.6   -3.1 -2.4 7.6   -3.1 -2.4 8   -3.1 -1.5 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 3.1 -2.4 7.6   2.9 -2.4 7.6   2.9 -1.3 7.6   3.1 -1.5 7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -3.1 -1.5 7.6   -2.9 -1.3 7.6   -2.9 -2.4 7.6   -3.1 -2.4 7.6 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 8   -2 -2 14   2 -2 14   2 0 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 -2 0 6   -4 -2 6   -4 -2 8   -2 0 8 LAYER guardian_hull_side
+QUAD ld_dith_556644 2 0 8   4 -2 8   4 -2 6   2 0 6 LAYER guardian_hull_side
+TRI ld_dith_556644 2 -2 14   4 -2 8   2 0 8 LAYER guardian_hull_side
+TRI ld_dith_556644 -2 0 8   -4 -2 8   -2 -2 14 LAYER guardian_hull_side
+QUAD ld_black 0.425 0.675 -17.736   0.22 0.675 -17.821   0.161 0.514 -17.6   0.309 0.513 -17.535 LAYER guardian_hull_side
+QUAD ld_black 0.309 0.513 -17.535   0.436 0.512 -17.436   0.601 0.675 -17.601   0.425 0.675 -17.736 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -18.29   0.913 1.625 -18.58   0.844 1.625 -18.461   1.193 1.625 -18.193 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.625 -18.58   0.472 1.625 -18.763   0.437 1.625 -18.63   0.844 1.625 -18.461 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.625 -18.763   0 1.625 -18.825   0 1.625 -18.688   0.437 1.625 -18.63 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -18.255   0.888 1.3 -18.537   0.913 1.3 -18.58   1.29 1.3 -18.29 LAYER guardian_hull_side
+QUAD ld_black 0.888 1.3 -18.537   0.459 1.3 -18.715   0.472 1.3 -18.763   0.913 1.3 -18.58 LAYER guardian_hull_side
+QUAD ld_black 0.459 1.3 -18.715   0 1.3 -18.775   0 1.3 -18.825   0.472 1.3 -18.763 LAYER guardian_hull_side
+QUAD ld_black 0.46 0.464 -18.273   0.368 0.517 -18.373   0.711 0.517 -18.231   0.682 0.464 -18.181 LAYER guardian_hull_side
+TRI ld_black 0.316 0.333 -18.178   0.418 0.378 -18.189   0.409 0.333 -18.139 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -18.178   0.368 0.517 -18.373   0.46 0.464 -18.273   0.418 0.378 -18.189 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -18.005   0.965 0.464 -17.965   0.682 0.464 -18.181   0.711 0.517 -18.231 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -17.906   0.418 0 -17.811   0.161 0 -17.6   0.259 0 -17.966 LAYER guardian_hull_side
+QUAD ld_black 0 0 -17.625   0 0 -18   0.259 0 -17.966   0.161 0 -17.6 LAYER guardian_hull_side
+QUAD ld_black 0.682 0.464 -18.181   0.965 0.464 -17.965   0.418 0.464 -18.189   0.46 0.464 -18.273 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   0.388 0.464 -18   0.418 0.464 -18.189 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   0.418 0.464 -17.811   0.388 0.464 -18 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   0.505 0.464 -17.64   0.418 0.464 -17.811 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -17.811   0.505 0.464 -17.64   0.505 0 -17.64   0.418 0 -17.811 LAYER guardian_hull_side
+QUAD ld_black 0.402 0.166 -17.909   0.418 0.464 -17.811   0.418 0 -17.811   0.402 0 -17.906 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -17.811   0.402 0.166 -17.909   0.388 0.227 -18   0.388 0.464 -18 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -17.436   0.436 0.512 -17.436   0.309 0.513 -17.535   0.309 0 -17.535 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -17.6   0.161 0 -17.6   0.309 0 -17.535   0.309 0.513 -17.535 LAYER guardian_hull_side
+QUAD ld_black 0.161 0 -17.6   0.161 0.514 -17.6   0 0.518 -17.625   0 0 -17.625 LAYER guardian_hull_side
+TRI ld_black 0.418 0.378 -18.189   0.46 0.464 -18.273   0.418 0.464 -18.189 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -17.906   0.259 0 -17.966   0.259 0.166 -17.968   0.402 0.166 -17.909 LAYER guardian_hull_side
+QUAD ld_black 0.259 0 -17.966   0 0 -18   0 0.166 -18.002   0.259 0.166 -17.968 LAYER guardian_hull_side
+QUAD ld_black 0.259 0.166 -17.968   0 0.166 -18.002   0 0.333 -18.22   0.316 0.333 -18.178 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -18.178   0 0.333 -18.22   0 0.517 -18.422   0.368 0.517 -18.373 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -18.005   0.711 0.517 -18.231   0.803 0.718 -18.392   1.136 0.718 -18.136 LAYER guardian_hull_side
+QUAD ld_black 0.711 0.517 -18.231   0.368 0.517 -18.373   0.416 0.718 -18.552   0.803 0.718 -18.392 LAYER guardian_hull_side
+QUAD ld_black 0.368 0.517 -18.373   0 0.517 -18.422   0 0.718 -18.607   0.416 0.718 -18.552 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -18.136   0.803 0.718 -18.392   0.887 0.934 -18.536   1.254 0.934 -18.254 LAYER guardian_hull_side
+QUAD ld_black 0.803 0.718 -18.392   0.416 0.718 -18.552   0.459 0.934 -18.714   0.887 0.934 -18.536 LAYER guardian_hull_side
+QUAD ld_black 0.416 0.718 -18.552   0 0.718 -18.607   0 0.934 -18.774   0.459 0.934 -18.714 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -18.254   0.887 0.934 -18.536   0.888 1.3 -18.537   1.255 1.3 -18.255 LAYER guardian_hull_side
+QUAD ld_black 0.887 0.934 -18.536   0.459 0.934 -18.714   0.459 1.3 -18.715   0.888 1.3 -18.537 LAYER guardian_hull_side
+QUAD ld_black 0.459 0.934 -18.714   0 0.934 -18.774   0 1.3 -18.775   0.459 1.3 -18.715 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -18.29   0.913 1.3 -18.58   0.913 1.625 -18.58   1.29 1.625 -18.29 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.3 -18.58   0.472 1.3 -18.763   0.472 1.625 -18.763   0.913 1.625 -18.58 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.3 -18.763   0 1.3 -18.825   0 1.625 -18.825   0.472 1.625 -18.763 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -18.193   0.844 1.625 -18.461   0.675 1.175 -18.169   0.955 1.175 -17.955 LAYER guardian_hull_side
+QUAD ld_black 0.844 1.625 -18.461   0.437 1.625 -18.63   0.349 1.175 -18.304   0.675 1.175 -18.169 LAYER guardian_hull_side
+QUAD ld_black 0.437 1.625 -18.63   0 1.625 -18.688   0 1.175 -18.35   0.349 1.175 -18.304 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -17.955   0.675 1.175 -18.169   0.55 0.9 -17.953   0.778 0.9 -17.778 LAYER guardian_hull_side
+QUAD ld_black 0.675 1.175 -18.169   0.349 1.175 -18.304   0.285 0.9 -18.063   0.55 0.9 -17.953 LAYER guardian_hull_side
+QUAD ld_black 0.349 1.175 -18.304   0 1.175 -18.35   0 0.9 -18.1   0.285 0.9 -18.063 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -17.778   0.55 0.9 -17.953   0.425 0.675 -17.736   0.601 0.675 -17.601 LAYER guardian_hull_side
+QUAD ld_black 0.22 0.675 -17.821   0.425 0.675 -17.736   0.55 0.9 -17.953   0.285 0.9 -18.063 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -17.85   0.22 0.675 -17.821   0.285 0.9 -18.063   0 0.9 -18.1 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -17.6   0.22 0.675 -17.821   0 0.675 -17.85   0 0.518 -17.625 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -17.572   0.505 0.464 -17.64   0.965 0.464 -17.965 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -17.572   0.505 0 -17.64   0.505 0.464 -17.64   0.572 0.464 -17.572 LAYER guardian_hull_side
+TRI ld_black 0.409 0.333 -18.139   0.418 0.378 -18.189   0.418 0.464 -18.189 LAYER guardian_hull_side
+TRI ld_black 0.418 0 -17.811   0.309 0 -17.535   0.161 0 -17.6 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -17.436   0.505 0 -17.64   0.572 0 -17.572 LAYER guardian_hull_side
+QUAD ld_black 0.418 0 -17.811   0.505 0 -17.64   0.436 0 -17.436   0.309 0 -17.535 LAYER guardian_hull_side
+TRI ld_black 0.388 0.227 -18   0.402 0.166 -17.909   0.259 0.166 -17.968 LAYER guardian_hull_side
+QUAD ld_black 0.409 0.333 -18.139   0.388 0.227 -18   0.259 0.166 -17.968   0.316 0.333 -18.178 LAYER guardian_hull_side
+QUAD ld_black 0.388 0.464 -18   0.388 0.227 -18   0.409 0.333 -18.139   0.418 0.464 -18.189 LAYER guardian_hull_side
+QUAD ld_black -0.425 0.675 -17.736   -0.309 0.513 -17.535   -0.161 0.514 -17.6   -0.22 0.675 -17.821 LAYER guardian_hull_side
+QUAD ld_black -0.309 0.513 -17.535   -0.425 0.675 -17.736   -0.601 0.675 -17.601   -0.436 0.512 -17.436 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -18.29   -1.193 1.625 -18.193   -0.844 1.625 -18.461   -0.913 1.625 -18.58 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.625 -18.58   -0.844 1.625 -18.461   -0.437 1.625 -18.63   -0.472 1.625 -18.763 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.625 -18.763   -0.437 1.625 -18.63   0 1.625 -18.688   0 1.625 -18.825 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -18.255   -1.29 1.3 -18.29   -0.913 1.3 -18.58   -0.888 1.3 -18.537 LAYER guardian_hull_side
+QUAD ld_black -0.888 1.3 -18.537   -0.913 1.3 -18.58   -0.472 1.3 -18.763   -0.459 1.3 -18.715 LAYER guardian_hull_side
+QUAD ld_black -0.459 1.3 -18.715   -0.472 1.3 -18.763   0 1.3 -18.825   0 1.3 -18.775 LAYER guardian_hull_side
+QUAD ld_black -0.46 0.464 -18.273   -0.682 0.464 -18.181   -0.711 0.517 -18.231   -0.368 0.517 -18.373 LAYER guardian_hull_side
+TRI ld_black -0.316 0.333 -18.178   -0.409 0.333 -18.139   -0.418 0.378 -18.189 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -18.178   -0.418 0.378 -18.189   -0.46 0.464 -18.273   -0.368 0.517 -18.373 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -18.005   -0.711 0.517 -18.231   -0.682 0.464 -18.181   -0.965 0.464 -17.965 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -17.906   -0.259 0 -17.966   -0.161 0 -17.6   -0.418 0 -17.811 LAYER guardian_hull_side
+QUAD ld_black 0 0 -17.625   -0.161 0 -17.6   -0.259 0 -17.966   0 0 -18 LAYER guardian_hull_side
+QUAD ld_black -0.682 0.464 -18.181   -0.46 0.464 -18.273   -0.418 0.464 -18.189   -0.965 0.464 -17.965 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -0.418 0.464 -18.189   -0.388 0.464 -18 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -0.388 0.464 -18   -0.418 0.464 -17.811 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -0.418 0.464 -17.811   -0.505 0.464 -17.64 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -17.811   -0.418 0 -17.811   -0.505 0 -17.64   -0.505 0.464 -17.64 LAYER guardian_hull_side
+QUAD ld_black -0.402 0.166 -17.909   -0.402 0 -17.906   -0.418 0 -17.811   -0.418 0.464 -17.811 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -17.811   -0.388 0.464 -18   -0.388 0.227 -18   -0.402 0.166 -17.909 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -17.436   -0.309 0 -17.535   -0.309 0.513 -17.535   -0.436 0.512 -17.436 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -17.6   -0.309 0.513 -17.535   -0.309 0 -17.535   -0.161 0 -17.6 LAYER guardian_hull_side
+QUAD ld_black -0.161 0 -17.6   0 0 -17.625   0 0.518 -17.625   -0.161 0.514 -17.6 LAYER guardian_hull_side
+TRI ld_black -0.418 0.378 -18.189   -0.418 0.464 -18.189   -0.46 0.464 -18.273 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -17.906   -0.402 0.166 -17.909   -0.259 0.166 -17.968   -0.259 0 -17.966 LAYER guardian_hull_side
+QUAD ld_black -0.259 0 -17.966   -0.259 0.166 -17.968   0 0.166 -18.002   0 0 -18 LAYER guardian_hull_side
+QUAD ld_black -0.259 0.166 -17.968   -0.316 0.333 -18.178   0 0.333 -18.22   0 0.166 -18.002 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -18.178   -0.368 0.517 -18.373   0 0.517 -18.422   0 0.333 -18.22 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -18.005   -1.136 0.718 -18.136   -0.803 0.718 -18.392   -0.711 0.517 -18.231 LAYER guardian_hull_side
+QUAD ld_black -0.711 0.517 -18.231   -0.803 0.718 -18.392   -0.416 0.718 -18.552   -0.368 0.517 -18.373 LAYER guardian_hull_side
+QUAD ld_black -0.368 0.517 -18.373   -0.416 0.718 -18.552   0 0.718 -18.607   0 0.517 -18.422 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -18.136   -1.254 0.934 -18.254   -0.887 0.934 -18.536   -0.803 0.718 -18.392 LAYER guardian_hull_side
+QUAD ld_black -0.803 0.718 -18.392   -0.887 0.934 -18.536   -0.459 0.934 -18.714   -0.416 0.718 -18.552 LAYER guardian_hull_side
+QUAD ld_black -0.416 0.718 -18.552   -0.459 0.934 -18.714   0 0.934 -18.774   0 0.718 -18.607 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -18.254   -1.255 1.3 -18.255   -0.888 1.3 -18.537   -0.887 0.934 -18.536 LAYER guardian_hull_side
+QUAD ld_black -0.887 0.934 -18.536   -0.888 1.3 -18.537   -0.459 1.3 -18.715   -0.459 0.934 -18.714 LAYER guardian_hull_side
+QUAD ld_black -0.459 0.934 -18.714   -0.459 1.3 -18.715   0 1.3 -18.775   0 0.934 -18.774 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -18.29   -1.29 1.625 -18.29   -0.913 1.625 -18.58   -0.913 1.3 -18.58 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.3 -18.58   -0.913 1.625 -18.58   -0.472 1.625 -18.763   -0.472 1.3 -18.763 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.3 -18.763   -0.472 1.625 -18.763   0 1.625 -18.825   0 1.3 -18.825 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -18.193   -0.955 1.175 -17.955   -0.675 1.175 -18.169   -0.844 1.625 -18.461 LAYER guardian_hull_side
+QUAD ld_black -0.844 1.625 -18.461   -0.675 1.175 -18.169   -0.349 1.175 -18.304   -0.437 1.625 -18.63 LAYER guardian_hull_side
+QUAD ld_black -0.437 1.625 -18.63   -0.349 1.175 -18.304   0 1.175 -18.35   0 1.625 -18.688 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -17.955   -0.778 0.9 -17.778   -0.55 0.9 -17.953   -0.675 1.175 -18.169 LAYER guardian_hull_side
+QUAD ld_black -0.675 1.175 -18.169   -0.55 0.9 -17.953   -0.285 0.9 -18.063   -0.349 1.175 -18.304 LAYER guardian_hull_side
+QUAD ld_black -0.349 1.175 -18.304   -0.285 0.9 -18.063   0 0.9 -18.1   0 1.175 -18.35 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -17.778   -0.601 0.675 -17.601   -0.425 0.675 -17.736   -0.55 0.9 -17.953 LAYER guardian_hull_side
+QUAD ld_black -0.22 0.675 -17.821   -0.285 0.9 -18.063   -0.55 0.9 -17.953   -0.425 0.675 -17.736 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -17.85   0 0.9 -18.1   -0.285 0.9 -18.063   -0.22 0.675 -17.821 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -17.6   0 0.518 -17.625   0 0.675 -17.85   -0.22 0.675 -17.821 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -17.572   -0.965 0.464 -17.965   -0.505 0.464 -17.64 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -17.572   -0.572 0.464 -17.572   -0.505 0.464 -17.64   -0.505 0 -17.64 LAYER guardian_hull_side
+TRI ld_black -0.409 0.333 -18.139   -0.418 0.464 -18.189   -0.418 0.378 -18.189 LAYER guardian_hull_side
+TRI ld_black -0.418 0 -17.811   -0.161 0 -17.6   -0.309 0 -17.535 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -17.436   -0.572 0 -17.572   -0.505 0 -17.64 LAYER guardian_hull_side
+QUAD ld_black -0.418 0 -17.811   -0.309 0 -17.535   -0.436 0 -17.436   -0.505 0 -17.64 LAYER guardian_hull_side
+TRI ld_black -0.388 0.227 -18   -0.259 0.166 -17.968   -0.402 0.166 -17.909 LAYER guardian_hull_side
+QUAD ld_black -0.409 0.333 -18.139   -0.316 0.333 -18.178   -0.259 0.166 -17.968   -0.388 0.227 -18 LAYER guardian_hull_side
+QUAD ld_black -0.388 0.464 -18   -0.418 0.464 -18.189   -0.409 0.333 -18.139   -0.388 0.227 -18 LAYER guardian_hull_side
+QUAD ld_black -0.736 0.675 -17.425   -0.821 0.675 -17.22   -0.6 0.514 -17.161   -0.535 0.513 -17.309 LAYER guardian_hull_side
+QUAD ld_black -0.535 0.513 -17.309   -0.436 0.512 -17.436   -0.601 0.675 -17.601   -0.736 0.675 -17.425 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -18.29   -1.58 1.625 -17.913   -1.461 1.625 -17.844   -1.193 1.625 -18.193 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.625 -17.913   -1.763 1.625 -17.472   -1.63 1.625 -17.437   -1.461 1.625 -17.844 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.625 -17.472   -1.825 1.625 -17   -1.688 1.625 -17   -1.63 1.625 -17.437 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -18.255   -1.537 1.3 -17.888   -1.58 1.3 -17.913   -1.29 1.3 -18.29 LAYER guardian_hull_side
+QUAD ld_black -1.537 1.3 -17.888   -1.715 1.3 -17.459   -1.763 1.3 -17.472   -1.58 1.3 -17.913 LAYER guardian_hull_side
+QUAD ld_black -1.715 1.3 -17.459   -1.775 1.3 -17   -1.825 1.3 -17   -1.763 1.3 -17.472 LAYER guardian_hull_side
+QUAD ld_black -1.273 0.464 -17.46   -1.373 0.517 -17.368   -1.231 0.517 -17.711   -1.181 0.464 -17.682 LAYER guardian_hull_side
+TRI ld_black -1.178 0.333 -17.316   -1.189 0.378 -17.418   -1.139 0.333 -17.409 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -17.316   -1.373 0.517 -17.368   -1.273 0.464 -17.46   -1.189 0.378 -17.418 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -18.005   -0.965 0.464 -17.965   -1.181 0.464 -17.682   -1.231 0.517 -17.711 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -17.402   -0.811 0 -17.418   -0.6 0 -17.161   -0.966 0 -17.259 LAYER guardian_hull_side
+QUAD ld_black -0.625 0 -17   -1 0 -17   -0.966 0 -17.259   -0.6 0 -17.161 LAYER guardian_hull_side
+QUAD ld_black -1.181 0.464 -17.682   -0.965 0.464 -17.965   -1.189 0.464 -17.418   -1.273 0.464 -17.46 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -1 0.464 -17.388   -1.189 0.464 -17.418 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -0.811 0.464 -17.418   -1 0.464 -17.388 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -17.965   -0.64 0.464 -17.505   -0.811 0.464 -17.418 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -17.418   -0.64 0.464 -17.505   -0.64 0 -17.505   -0.811 0 -17.418 LAYER guardian_hull_side
+QUAD ld_black -0.909 0.166 -17.402   -0.811 0.464 -17.418   -0.811 0 -17.418   -0.906 0 -17.402 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -17.418   -0.909 0.166 -17.402   -1 0.227 -17.388   -1 0.464 -17.388 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -17.436   -0.436 0.512 -17.436   -0.535 0.513 -17.309   -0.535 0 -17.309 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -17.161   -0.6 0 -17.161   -0.535 0 -17.309   -0.535 0.513 -17.309 LAYER guardian_hull_side
+QUAD ld_black -0.6 0 -17.161   -0.6 0.514 -17.161   -0.625 0.518 -17   -0.625 0 -17 LAYER guardian_hull_side
+TRI ld_black -1.189 0.378 -17.418   -1.273 0.464 -17.46   -1.189 0.464 -17.418 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -17.402   -0.966 0 -17.259   -0.968 0.166 -17.259   -0.909 0.166 -17.402 LAYER guardian_hull_side
+QUAD ld_black -0.966 0 -17.259   -1 0 -17   -1.002 0.166 -17   -0.968 0.166 -17.259 LAYER guardian_hull_side
+QUAD ld_black -0.968 0.166 -17.259   -1.002 0.166 -17   -1.22 0.333 -17   -1.178 0.333 -17.316 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -17.316   -1.22 0.333 -17   -1.422 0.517 -17   -1.373 0.517 -17.368 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -18.005   -1.231 0.517 -17.711   -1.392 0.718 -17.803   -1.136 0.718 -18.136 LAYER guardian_hull_side
+QUAD ld_black -1.231 0.517 -17.711   -1.373 0.517 -17.368   -1.552 0.718 -17.416   -1.392 0.718 -17.803 LAYER guardian_hull_side
+QUAD ld_black -1.373 0.517 -17.368   -1.422 0.517 -17   -1.607 0.718 -17   -1.552 0.718 -17.416 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -18.136   -1.392 0.718 -17.803   -1.536 0.934 -17.887   -1.254 0.934 -18.254 LAYER guardian_hull_side
+QUAD ld_black -1.392 0.718 -17.803   -1.552 0.718 -17.416   -1.714 0.934 -17.459   -1.536 0.934 -17.887 LAYER guardian_hull_side
+QUAD ld_black -1.552 0.718 -17.416   -1.607 0.718 -17   -1.774 0.934 -17   -1.714 0.934 -17.459 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -18.254   -1.536 0.934 -17.887   -1.537 1.3 -17.888   -1.255 1.3 -18.255 LAYER guardian_hull_side
+QUAD ld_black -1.536 0.934 -17.887   -1.714 0.934 -17.459   -1.715 1.3 -17.459   -1.537 1.3 -17.888 LAYER guardian_hull_side
+QUAD ld_black -1.714 0.934 -17.459   -1.774 0.934 -17   -1.775 1.3 -17   -1.715 1.3 -17.459 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -18.29   -1.58 1.3 -17.913   -1.58 1.625 -17.913   -1.29 1.625 -18.29 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.3 -17.913   -1.763 1.3 -17.472   -1.763 1.625 -17.472   -1.58 1.625 -17.913 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.3 -17.472   -1.825 1.3 -17   -1.825 1.625 -17   -1.763 1.625 -17.472 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -18.193   -1.461 1.625 -17.844   -1.169 1.175 -17.675   -0.955 1.175 -17.955 LAYER guardian_hull_side
+QUAD ld_black -1.461 1.625 -17.844   -1.63 1.625 -17.437   -1.304 1.175 -17.349   -1.169 1.175 -17.675 LAYER guardian_hull_side
+QUAD ld_black -1.63 1.625 -17.437   -1.688 1.625 -17   -1.35 1.175 -17   -1.304 1.175 -17.349 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -17.955   -1.169 1.175 -17.675   -0.953 0.9 -17.55   -0.778 0.9 -17.778 LAYER guardian_hull_side
+QUAD ld_black -1.169 1.175 -17.675   -1.304 1.175 -17.349   -1.063 0.9 -17.285   -0.953 0.9 -17.55 LAYER guardian_hull_side
+QUAD ld_black -1.304 1.175 -17.349   -1.35 1.175 -17   -1.1 0.9 -17   -1.063 0.9 -17.285 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -17.778   -0.953 0.9 -17.55   -0.736 0.675 -17.425   -0.601 0.675 -17.601 LAYER guardian_hull_side
+QUAD ld_black -0.821 0.675 -17.22   -0.736 0.675 -17.425   -0.953 0.9 -17.55   -1.063 0.9 -17.285 LAYER guardian_hull_side
+QUAD ld_black -0.85 0.675 -17   -0.821 0.675 -17.22   -1.063 0.9 -17.285   -1.1 0.9 -17 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -17.161   -0.821 0.675 -17.22   -0.85 0.675 -17   -0.625 0.518 -17 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -17.572   -0.64 0.464 -17.505   -0.965 0.464 -17.965 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -17.572   -0.64 0 -17.505   -0.64 0.464 -17.505   -0.572 0.464 -17.572 LAYER guardian_hull_side
+TRI ld_black -1.139 0.333 -17.409   -1.189 0.378 -17.418   -1.189 0.464 -17.418 LAYER guardian_hull_side
+TRI ld_black -0.811 0 -17.418   -0.535 0 -17.309   -0.6 0 -17.161 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -17.436   -0.64 0 -17.505   -0.572 0 -17.572 LAYER guardian_hull_side
+QUAD ld_black -0.811 0 -17.418   -0.64 0 -17.505   -0.436 0 -17.436   -0.535 0 -17.309 LAYER guardian_hull_side
+TRI ld_black -1 0.227 -17.388   -0.909 0.166 -17.402   -0.968 0.166 -17.259 LAYER guardian_hull_side
+QUAD ld_black -1.139 0.333 -17.409   -1 0.227 -17.388   -0.968 0.166 -17.259   -1.178 0.333 -17.316 LAYER guardian_hull_side
+QUAD ld_black -1 0.464 -17.388   -1 0.227 -17.388   -1.139 0.333 -17.409   -1.189 0.464 -17.418 LAYER guardian_hull_side
+QUAD ld_black -0.736 0.675 -16.575   -0.535 0.513 -16.691   -0.6 0.514 -16.839   -0.821 0.675 -16.78 LAYER guardian_hull_side
+QUAD ld_black -0.535 0.513 -16.691   -0.736 0.675 -16.575   -0.601 0.675 -16.399   -0.436 0.512 -16.564 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -15.71   -1.193 1.625 -15.807   -1.461 1.625 -16.156   -1.58 1.625 -16.087 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.625 -16.087   -1.461 1.625 -16.156   -1.63 1.625 -16.563   -1.763 1.625 -16.528 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.625 -16.528   -1.63 1.625 -16.563   -1.688 1.625 -17   -1.825 1.625 -17 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -15.745   -1.29 1.3 -15.71   -1.58 1.3 -16.087   -1.537 1.3 -16.112 LAYER guardian_hull_side
+QUAD ld_black -1.537 1.3 -16.112   -1.58 1.3 -16.087   -1.763 1.3 -16.528   -1.715 1.3 -16.541 LAYER guardian_hull_side
+QUAD ld_black -1.715 1.3 -16.541   -1.763 1.3 -16.528   -1.825 1.3 -17   -1.775 1.3 -17 LAYER guardian_hull_side
+QUAD ld_black -1.273 0.464 -16.54   -1.181 0.464 -16.318   -1.231 0.517 -16.289   -1.373 0.517 -16.632 LAYER guardian_hull_side
+TRI ld_black -1.178 0.333 -16.684   -1.139 0.333 -16.591   -1.189 0.378 -16.582 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -16.684   -1.189 0.378 -16.582   -1.273 0.464 -16.54   -1.373 0.517 -16.632 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -15.995   -1.231 0.517 -16.289   -1.181 0.464 -16.318   -0.965 0.464 -16.035 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -16.598   -0.966 0 -16.741   -0.6 0 -16.839   -0.811 0 -16.582 LAYER guardian_hull_side
+QUAD ld_black -0.625 0 -17   -0.6 0 -16.839   -0.966 0 -16.741   -1 0 -17 LAYER guardian_hull_side
+QUAD ld_black -1.181 0.464 -16.318   -1.273 0.464 -16.54   -1.189 0.464 -16.582   -0.965 0.464 -16.035 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -1.189 0.464 -16.582   -1 0.464 -16.612 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -1 0.464 -16.612   -0.811 0.464 -16.582 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -0.811 0.464 -16.582   -0.64 0.464 -16.495 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -16.582   -0.811 0 -16.582   -0.64 0 -16.495   -0.64 0.464 -16.495 LAYER guardian_hull_side
+QUAD ld_black -0.909 0.166 -16.598   -0.906 0 -16.598   -0.811 0 -16.582   -0.811 0.464 -16.582 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -16.582   -1 0.464 -16.612   -1 0.227 -16.612   -0.909 0.166 -16.598 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -16.564   -0.535 0 -16.691   -0.535 0.513 -16.691   -0.436 0.512 -16.564 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -16.839   -0.535 0.513 -16.691   -0.535 0 -16.691   -0.6 0 -16.839 LAYER guardian_hull_side
+QUAD ld_black -0.6 0 -16.839   -0.625 0 -17   -0.625 0.518 -17   -0.6 0.514 -16.839 LAYER guardian_hull_side
+TRI ld_black -1.189 0.378 -16.582   -1.189 0.464 -16.582   -1.273 0.464 -16.54 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -16.598   -0.909 0.166 -16.598   -0.968 0.166 -16.741   -0.966 0 -16.741 LAYER guardian_hull_side
+QUAD ld_black -0.966 0 -16.741   -0.968 0.166 -16.741   -1.002 0.166 -17   -1 0 -17 LAYER guardian_hull_side
+QUAD ld_black -0.968 0.166 -16.741   -1.178 0.333 -16.684   -1.22 0.333 -17   -1.002 0.166 -17 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -16.684   -1.373 0.517 -16.632   -1.422 0.517 -17   -1.22 0.333 -17 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -15.995   -1.136 0.718 -15.864   -1.392 0.718 -16.197   -1.231 0.517 -16.289 LAYER guardian_hull_side
+QUAD ld_black -1.231 0.517 -16.289   -1.392 0.718 -16.197   -1.552 0.718 -16.584   -1.373 0.517 -16.632 LAYER guardian_hull_side
+QUAD ld_black -1.373 0.517 -16.632   -1.552 0.718 -16.584   -1.607 0.718 -17   -1.422 0.517 -17 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -15.864   -1.254 0.934 -15.746   -1.536 0.934 -16.113   -1.392 0.718 -16.197 LAYER guardian_hull_side
+QUAD ld_black -1.392 0.718 -16.197   -1.536 0.934 -16.113   -1.714 0.934 -16.541   -1.552 0.718 -16.584 LAYER guardian_hull_side
+QUAD ld_black -1.552 0.718 -16.584   -1.714 0.934 -16.541   -1.774 0.934 -17   -1.607 0.718 -17 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -15.746   -1.255 1.3 -15.745   -1.537 1.3 -16.112   -1.536 0.934 -16.113 LAYER guardian_hull_side
+QUAD ld_black -1.536 0.934 -16.113   -1.537 1.3 -16.112   -1.715 1.3 -16.541   -1.714 0.934 -16.541 LAYER guardian_hull_side
+QUAD ld_black -1.714 0.934 -16.541   -1.715 1.3 -16.541   -1.775 1.3 -17   -1.774 0.934 -17 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -15.71   -1.29 1.625 -15.71   -1.58 1.625 -16.087   -1.58 1.3 -16.087 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.3 -16.087   -1.58 1.625 -16.087   -1.763 1.625 -16.528   -1.763 1.3 -16.528 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.3 -16.528   -1.763 1.625 -16.528   -1.825 1.625 -17   -1.825 1.3 -17 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -15.807   -0.955 1.175 -16.045   -1.169 1.175 -16.325   -1.461 1.625 -16.156 LAYER guardian_hull_side
+QUAD ld_black -1.461 1.625 -16.156   -1.169 1.175 -16.325   -1.304 1.175 -16.651   -1.63 1.625 -16.563 LAYER guardian_hull_side
+QUAD ld_black -1.63 1.625 -16.563   -1.304 1.175 -16.651   -1.35 1.175 -17   -1.688 1.625 -17 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -16.045   -0.778 0.9 -16.222   -0.953 0.9 -16.45   -1.169 1.175 -16.325 LAYER guardian_hull_side
+QUAD ld_black -1.169 1.175 -16.325   -0.953 0.9 -16.45   -1.063 0.9 -16.715   -1.304 1.175 -16.651 LAYER guardian_hull_side
+QUAD ld_black -1.304 1.175 -16.651   -1.063 0.9 -16.715   -1.1 0.9 -17   -1.35 1.175 -17 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -16.222   -0.601 0.675 -16.399   -0.736 0.675 -16.575   -0.953 0.9 -16.45 LAYER guardian_hull_side
+QUAD ld_black -0.821 0.675 -16.78   -1.063 0.9 -16.715   -0.953 0.9 -16.45   -0.736 0.675 -16.575 LAYER guardian_hull_side
+QUAD ld_black -0.85 0.675 -17   -1.1 0.9 -17   -1.063 0.9 -16.715   -0.821 0.675 -16.78 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -16.839   -0.625 0.518 -17   -0.85 0.675 -17   -0.821 0.675 -16.78 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -16.428   -0.965 0.464 -16.035   -0.64 0.464 -16.495 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -16.428   -0.572 0.464 -16.428   -0.64 0.464 -16.495   -0.64 0 -16.495 LAYER guardian_hull_side
+TRI ld_black -1.139 0.333 -16.591   -1.189 0.464 -16.582   -1.189 0.378 -16.582 LAYER guardian_hull_side
+TRI ld_black -0.811 0 -16.582   -0.6 0 -16.839   -0.535 0 -16.691 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -16.564   -0.572 0 -16.428   -0.64 0 -16.495 LAYER guardian_hull_side
+QUAD ld_black -0.811 0 -16.582   -0.535 0 -16.691   -0.436 0 -16.564   -0.64 0 -16.495 LAYER guardian_hull_side
+TRI ld_black -1 0.227 -16.612   -0.968 0.166 -16.741   -0.909 0.166 -16.598 LAYER guardian_hull_side
+QUAD ld_black -1.139 0.333 -16.591   -1.178 0.333 -16.684   -0.968 0.166 -16.741   -1 0.227 -16.612 LAYER guardian_hull_side
+QUAD ld_black -1 0.464 -16.612   -1.189 0.464 -16.582   -1.139 0.333 -16.591   -1 0.227 -16.612 LAYER guardian_hull_side
+QUAD ld_black -0.425 0.675 -16.264   -0.22 0.675 -16.179   -0.161 0.514 -16.4   -0.309 0.513 -16.465 LAYER guardian_hull_side
+QUAD ld_black -0.309 0.513 -16.465   -0.436 0.512 -16.564   -0.601 0.675 -16.399   -0.425 0.675 -16.264 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -15.71   -0.913 1.625 -15.42   -0.844 1.625 -15.539   -1.193 1.625 -15.807 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.625 -15.42   -0.472 1.625 -15.237   -0.437 1.625 -15.37   -0.844 1.625 -15.539 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.625 -15.237   0 1.625 -15.175   0 1.625 -15.312   -0.437 1.625 -15.37 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -15.745   -0.888 1.3 -15.463   -0.913 1.3 -15.42   -1.29 1.3 -15.71 LAYER guardian_hull_side
+QUAD ld_black -0.888 1.3 -15.463   -0.459 1.3 -15.285   -0.472 1.3 -15.237   -0.913 1.3 -15.42 LAYER guardian_hull_side
+QUAD ld_black -0.459 1.3 -15.285   0 1.3 -15.225   0 1.3 -15.175   -0.472 1.3 -15.237 LAYER guardian_hull_side
+QUAD ld_black -0.46 0.464 -15.727   -0.368 0.517 -15.627   -0.711 0.517 -15.769   -0.682 0.464 -15.819 LAYER guardian_hull_side
+TRI ld_black -0.316 0.333 -15.822   -0.418 0.378 -15.811   -0.409 0.333 -15.861 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -15.822   -0.368 0.517 -15.627   -0.46 0.464 -15.727   -0.418 0.378 -15.811 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -15.995   -0.965 0.464 -16.035   -0.682 0.464 -15.819   -0.711 0.517 -15.769 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -16.094   -0.418 0 -16.189   -0.161 0 -16.4   -0.259 0 -16.034 LAYER guardian_hull_side
+QUAD ld_black 0 0 -16.375   0 0 -16   -0.259 0 -16.034   -0.161 0 -16.4 LAYER guardian_hull_side
+QUAD ld_black -0.682 0.464 -15.819   -0.965 0.464 -16.035   -0.418 0.464 -15.811   -0.46 0.464 -15.727 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -0.388 0.464 -16   -0.418 0.464 -15.811 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -0.418 0.464 -16.189   -0.388 0.464 -16 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -16.035   -0.505 0.464 -16.36   -0.418 0.464 -16.189 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -16.189   -0.505 0.464 -16.36   -0.505 0 -16.36   -0.418 0 -16.189 LAYER guardian_hull_side
+QUAD ld_black -0.402 0.166 -16.091   -0.418 0.464 -16.189   -0.418 0 -16.189   -0.402 0 -16.094 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -16.189   -0.402 0.166 -16.091   -0.388 0.227 -16   -0.388 0.464 -16 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -16.564   -0.436 0.512 -16.564   -0.309 0.513 -16.465   -0.309 0 -16.465 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -16.4   -0.161 0 -16.4   -0.309 0 -16.465   -0.309 0.513 -16.465 LAYER guardian_hull_side
+QUAD ld_black -0.161 0 -16.4   -0.161 0.514 -16.4   0 0.518 -16.375   0 0 -16.375 LAYER guardian_hull_side
+TRI ld_black -0.418 0.378 -15.811   -0.46 0.464 -15.727   -0.418 0.464 -15.811 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -16.094   -0.259 0 -16.034   -0.259 0.166 -16.032   -0.402 0.166 -16.091 LAYER guardian_hull_side
+QUAD ld_black -0.259 0 -16.034   0 0 -16   0 0.166 -15.998   -0.259 0.166 -16.032 LAYER guardian_hull_side
+QUAD ld_black -0.259 0.166 -16.032   0 0.166 -15.998   0 0.333 -15.78   -0.316 0.333 -15.822 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -15.822   0 0.333 -15.78   0 0.517 -15.578   -0.368 0.517 -15.627 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -15.995   -0.711 0.517 -15.769   -0.803 0.718 -15.608   -1.136 0.718 -15.864 LAYER guardian_hull_side
+QUAD ld_black -0.711 0.517 -15.769   -0.368 0.517 -15.627   -0.416 0.718 -15.448   -0.803 0.718 -15.608 LAYER guardian_hull_side
+QUAD ld_black -0.368 0.517 -15.627   0 0.517 -15.578   0 0.718 -15.393   -0.416 0.718 -15.448 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -15.864   -0.803 0.718 -15.608   -0.887 0.934 -15.464   -1.254 0.934 -15.746 LAYER guardian_hull_side
+QUAD ld_black -0.803 0.718 -15.608   -0.416 0.718 -15.448   -0.459 0.934 -15.286   -0.887 0.934 -15.464 LAYER guardian_hull_side
+QUAD ld_black -0.416 0.718 -15.448   0 0.718 -15.393   0 0.934 -15.226   -0.459 0.934 -15.286 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -15.746   -0.887 0.934 -15.464   -0.888 1.3 -15.463   -1.255 1.3 -15.745 LAYER guardian_hull_side
+QUAD ld_black -0.887 0.934 -15.464   -0.459 0.934 -15.286   -0.459 1.3 -15.285   -0.888 1.3 -15.463 LAYER guardian_hull_side
+QUAD ld_black -0.459 0.934 -15.286   0 0.934 -15.226   0 1.3 -15.225   -0.459 1.3 -15.285 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -15.71   -0.913 1.3 -15.42   -0.913 1.625 -15.42   -1.29 1.625 -15.71 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.3 -15.42   -0.472 1.3 -15.237   -0.472 1.625 -15.237   -0.913 1.625 -15.42 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.3 -15.237   0 1.3 -15.175   0 1.625 -15.175   -0.472 1.625 -15.237 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -15.807   -0.844 1.625 -15.539   -0.675 1.175 -15.831   -0.955 1.175 -16.045 LAYER guardian_hull_side
+QUAD ld_black -0.844 1.625 -15.539   -0.437 1.625 -15.37   -0.349 1.175 -15.696   -0.675 1.175 -15.831 LAYER guardian_hull_side
+QUAD ld_black -0.437 1.625 -15.37   0 1.625 -15.312   0 1.175 -15.65   -0.349 1.175 -15.696 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -16.045   -0.675 1.175 -15.831   -0.55 0.9 -16.047   -0.778 0.9 -16.222 LAYER guardian_hull_side
+QUAD ld_black -0.675 1.175 -15.831   -0.349 1.175 -15.696   -0.285 0.9 -15.937   -0.55 0.9 -16.047 LAYER guardian_hull_side
+QUAD ld_black -0.349 1.175 -15.696   0 1.175 -15.65   0 0.9 -15.9   -0.285 0.9 -15.937 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -16.222   -0.55 0.9 -16.047   -0.425 0.675 -16.264   -0.601 0.675 -16.399 LAYER guardian_hull_side
+QUAD ld_black -0.22 0.675 -16.179   -0.425 0.675 -16.264   -0.55 0.9 -16.047   -0.285 0.9 -15.937 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -16.15   -0.22 0.675 -16.179   -0.285 0.9 -15.937   0 0.9 -15.9 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -16.4   -0.22 0.675 -16.179   0 0.675 -16.15   0 0.518 -16.375 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -16.428   -0.505 0.464 -16.36   -0.965 0.464 -16.035 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -16.428   -0.505 0 -16.36   -0.505 0.464 -16.36   -0.572 0.464 -16.428 LAYER guardian_hull_side
+TRI ld_black -0.409 0.333 -15.861   -0.418 0.378 -15.811   -0.418 0.464 -15.811 LAYER guardian_hull_side
+TRI ld_black -0.418 0 -16.189   -0.309 0 -16.465   -0.161 0 -16.4 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -16.564   -0.505 0 -16.36   -0.572 0 -16.428 LAYER guardian_hull_side
+QUAD ld_black -0.418 0 -16.189   -0.505 0 -16.36   -0.436 0 -16.564   -0.309 0 -16.465 LAYER guardian_hull_side
+TRI ld_black -0.388 0.227 -16   -0.402 0.166 -16.091   -0.259 0.166 -16.032 LAYER guardian_hull_side
+QUAD ld_black -0.409 0.333 -15.861   -0.388 0.227 -16   -0.259 0.166 -16.032   -0.316 0.333 -15.822 LAYER guardian_hull_side
+QUAD ld_black -0.388 0.464 -16   -0.388 0.227 -16   -0.409 0.333 -15.861   -0.418 0.464 -15.811 LAYER guardian_hull_side
+QUAD ld_black 0.425 0.675 -16.264   0.309 0.513 -16.465   0.161 0.514 -16.4   0.22 0.675 -16.179 LAYER guardian_hull_side
+QUAD ld_black 0.309 0.513 -16.465   0.425 0.675 -16.264   0.601 0.675 -16.399   0.436 0.512 -16.564 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -15.71   1.193 1.625 -15.807   0.844 1.625 -15.539   0.913 1.625 -15.42 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.625 -15.42   0.844 1.625 -15.539   0.437 1.625 -15.37   0.472 1.625 -15.237 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.625 -15.237   0.437 1.625 -15.37   0 1.625 -15.312   0 1.625 -15.175 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -15.745   1.29 1.3 -15.71   0.913 1.3 -15.42   0.888 1.3 -15.463 LAYER guardian_hull_side
+QUAD ld_black 0.888 1.3 -15.463   0.913 1.3 -15.42   0.472 1.3 -15.237   0.459 1.3 -15.285 LAYER guardian_hull_side
+QUAD ld_black 0.459 1.3 -15.285   0.472 1.3 -15.237   0 1.3 -15.175   0 1.3 -15.225 LAYER guardian_hull_side
+QUAD ld_black 0.46 0.464 -15.727   0.682 0.464 -15.819   0.711 0.517 -15.769   0.368 0.517 -15.627 LAYER guardian_hull_side
+TRI ld_black 0.316 0.333 -15.822   0.409 0.333 -15.861   0.418 0.378 -15.811 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -15.822   0.418 0.378 -15.811   0.46 0.464 -15.727   0.368 0.517 -15.627 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -15.995   0.711 0.517 -15.769   0.682 0.464 -15.819   0.965 0.464 -16.035 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -16.094   0.259 0 -16.034   0.161 0 -16.4   0.418 0 -16.189 LAYER guardian_hull_side
+QUAD ld_black 0 0 -16.375   0.161 0 -16.4   0.259 0 -16.034   0 0 -16 LAYER guardian_hull_side
+QUAD ld_black 0.682 0.464 -15.819   0.46 0.464 -15.727   0.418 0.464 -15.811   0.965 0.464 -16.035 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   0.418 0.464 -15.811   0.388 0.464 -16 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   0.388 0.464 -16   0.418 0.464 -16.189 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   0.418 0.464 -16.189   0.505 0.464 -16.36 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -16.189   0.418 0 -16.189   0.505 0 -16.36   0.505 0.464 -16.36 LAYER guardian_hull_side
+QUAD ld_black 0.402 0.166 -16.091   0.402 0 -16.094   0.418 0 -16.189   0.418 0.464 -16.189 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -16.189   0.388 0.464 -16   0.388 0.227 -16   0.402 0.166 -16.091 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -16.564   0.309 0 -16.465   0.309 0.513 -16.465   0.436 0.512 -16.564 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -16.4   0.309 0.513 -16.465   0.309 0 -16.465   0.161 0 -16.4 LAYER guardian_hull_side
+QUAD ld_black 0.161 0 -16.4   0 0 -16.375   0 0.518 -16.375   0.161 0.514 -16.4 LAYER guardian_hull_side
+TRI ld_black 0.418 0.378 -15.811   0.418 0.464 -15.811   0.46 0.464 -15.727 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -16.094   0.402 0.166 -16.091   0.259 0.166 -16.032   0.259 0 -16.034 LAYER guardian_hull_side
+QUAD ld_black 0.259 0 -16.034   0.259 0.166 -16.032   0 0.166 -15.998   0 0 -16 LAYER guardian_hull_side
+QUAD ld_black 0.259 0.166 -16.032   0.316 0.333 -15.822   0 0.333 -15.78   0 0.166 -15.998 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -15.822   0.368 0.517 -15.627   0 0.517 -15.578   0 0.333 -15.78 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -15.995   1.136 0.718 -15.864   0.803 0.718 -15.608   0.711 0.517 -15.769 LAYER guardian_hull_side
+QUAD ld_black 0.711 0.517 -15.769   0.803 0.718 -15.608   0.416 0.718 -15.448   0.368 0.517 -15.627 LAYER guardian_hull_side
+QUAD ld_black 0.368 0.517 -15.627   0.416 0.718 -15.448   0 0.718 -15.393   0 0.517 -15.578 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -15.864   1.254 0.934 -15.746   0.887 0.934 -15.464   0.803 0.718 -15.608 LAYER guardian_hull_side
+QUAD ld_black 0.803 0.718 -15.608   0.887 0.934 -15.464   0.459 0.934 -15.286   0.416 0.718 -15.448 LAYER guardian_hull_side
+QUAD ld_black 0.416 0.718 -15.448   0.459 0.934 -15.286   0 0.934 -15.226   0 0.718 -15.393 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -15.746   1.255 1.3 -15.745   0.888 1.3 -15.463   0.887 0.934 -15.464 LAYER guardian_hull_side
+QUAD ld_black 0.887 0.934 -15.464   0.888 1.3 -15.463   0.459 1.3 -15.285   0.459 0.934 -15.286 LAYER guardian_hull_side
+QUAD ld_black 0.459 0.934 -15.286   0.459 1.3 -15.285   0 1.3 -15.225   0 0.934 -15.226 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -15.71   1.29 1.625 -15.71   0.913 1.625 -15.42   0.913 1.3 -15.42 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.3 -15.42   0.913 1.625 -15.42   0.472 1.625 -15.237   0.472 1.3 -15.237 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.3 -15.237   0.472 1.625 -15.237   0 1.625 -15.175   0 1.3 -15.175 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -15.807   0.955 1.175 -16.045   0.675 1.175 -15.831   0.844 1.625 -15.539 LAYER guardian_hull_side
+QUAD ld_black 0.844 1.625 -15.539   0.675 1.175 -15.831   0.349 1.175 -15.696   0.437 1.625 -15.37 LAYER guardian_hull_side
+QUAD ld_black 0.437 1.625 -15.37   0.349 1.175 -15.696   0 1.175 -15.65   0 1.625 -15.312 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -16.045   0.778 0.9 -16.222   0.55 0.9 -16.047   0.675 1.175 -15.831 LAYER guardian_hull_side
+QUAD ld_black 0.675 1.175 -15.831   0.55 0.9 -16.047   0.285 0.9 -15.937   0.349 1.175 -15.696 LAYER guardian_hull_side
+QUAD ld_black 0.349 1.175 -15.696   0.285 0.9 -15.937   0 0.9 -15.9   0 1.175 -15.65 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -16.222   0.601 0.675 -16.399   0.425 0.675 -16.264   0.55 0.9 -16.047 LAYER guardian_hull_side
+QUAD ld_black 0.22 0.675 -16.179   0.285 0.9 -15.937   0.55 0.9 -16.047   0.425 0.675 -16.264 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -16.15   0 0.9 -15.9   0.285 0.9 -15.937   0.22 0.675 -16.179 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -16.4   0 0.518 -16.375   0 0.675 -16.15   0.22 0.675 -16.179 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -16.428   0.965 0.464 -16.035   0.505 0.464 -16.36 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -16.428   0.572 0.464 -16.428   0.505 0.464 -16.36   0.505 0 -16.36 LAYER guardian_hull_side
+TRI ld_black 0.409 0.333 -15.861   0.418 0.464 -15.811   0.418 0.378 -15.811 LAYER guardian_hull_side
+TRI ld_black 0.418 0 -16.189   0.161 0 -16.4   0.309 0 -16.465 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -16.564   0.572 0 -16.428   0.505 0 -16.36 LAYER guardian_hull_side
+QUAD ld_black 0.418 0 -16.189   0.309 0 -16.465   0.436 0 -16.564   0.505 0 -16.36 LAYER guardian_hull_side
+TRI ld_black 0.388 0.227 -16   0.259 0.166 -16.032   0.402 0.166 -16.091 LAYER guardian_hull_side
+QUAD ld_black 0.409 0.333 -15.861   0.316 0.333 -15.822   0.259 0.166 -16.032   0.388 0.227 -16 LAYER guardian_hull_side
+QUAD ld_black 0.388 0.464 -16   0.418 0.464 -15.811   0.409 0.333 -15.861   0.388 0.227 -16 LAYER guardian_hull_side
+QUAD ld_black 0.736 0.675 -16.575   0.821 0.675 -16.78   0.6 0.514 -16.839   0.535 0.513 -16.691 LAYER guardian_hull_side
+QUAD ld_black 0.535 0.513 -16.691   0.436 0.512 -16.564   0.601 0.675 -16.399   0.736 0.675 -16.575 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -15.71   1.58 1.625 -16.087   1.461 1.625 -16.156   1.193 1.625 -15.807 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.625 -16.087   1.763 1.625 -16.528   1.63 1.625 -16.563   1.461 1.625 -16.156 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.625 -16.528   1.825 1.625 -17   1.688 1.625 -17   1.63 1.625 -16.563 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -15.745   1.537 1.3 -16.112   1.58 1.3 -16.087   1.29 1.3 -15.71 LAYER guardian_hull_side
+QUAD ld_black 1.537 1.3 -16.112   1.715 1.3 -16.541   1.763 1.3 -16.528   1.58 1.3 -16.087 LAYER guardian_hull_side
+QUAD ld_black 1.715 1.3 -16.541   1.775 1.3 -17   1.825 1.3 -17   1.763 1.3 -16.528 LAYER guardian_hull_side
+QUAD ld_black 1.273 0.464 -16.54   1.373 0.517 -16.632   1.231 0.517 -16.289   1.181 0.464 -16.318 LAYER guardian_hull_side
+TRI ld_black 1.178 0.333 -16.684   1.189 0.378 -16.582   1.139 0.333 -16.591 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -16.684   1.373 0.517 -16.632   1.273 0.464 -16.54   1.189 0.378 -16.582 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -15.995   0.965 0.464 -16.035   1.181 0.464 -16.318   1.231 0.517 -16.289 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -16.598   0.811 0 -16.582   0.6 0 -16.839   0.966 0 -16.741 LAYER guardian_hull_side
+QUAD ld_black 0.625 0 -17   1 0 -17   0.966 0 -16.741   0.6 0 -16.839 LAYER guardian_hull_side
+QUAD ld_black 1.181 0.464 -16.318   0.965 0.464 -16.035   1.189 0.464 -16.582   1.273 0.464 -16.54 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   1 0.464 -16.612   1.189 0.464 -16.582 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   0.811 0.464 -16.582   1 0.464 -16.612 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -16.035   0.64 0.464 -16.495   0.811 0.464 -16.582 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -16.582   0.64 0.464 -16.495   0.64 0 -16.495   0.811 0 -16.582 LAYER guardian_hull_side
+QUAD ld_black 0.909 0.166 -16.598   0.811 0.464 -16.582   0.811 0 -16.582   0.906 0 -16.598 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -16.582   0.909 0.166 -16.598   1 0.227 -16.612   1 0.464 -16.612 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -16.564   0.436 0.512 -16.564   0.535 0.513 -16.691   0.535 0 -16.691 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -16.839   0.6 0 -16.839   0.535 0 -16.691   0.535 0.513 -16.691 LAYER guardian_hull_side
+QUAD ld_black 0.6 0 -16.839   0.6 0.514 -16.839   0.625 0.518 -17   0.625 0 -17 LAYER guardian_hull_side
+TRI ld_black 1.189 0.378 -16.582   1.273 0.464 -16.54   1.189 0.464 -16.582 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -16.598   0.966 0 -16.741   0.968 0.166 -16.741   0.909 0.166 -16.598 LAYER guardian_hull_side
+QUAD ld_black 0.966 0 -16.741   1 0 -17   1.002 0.166 -17   0.968 0.166 -16.741 LAYER guardian_hull_side
+QUAD ld_black 0.968 0.166 -16.741   1.002 0.166 -17   1.22 0.333 -17   1.178 0.333 -16.684 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -16.684   1.22 0.333 -17   1.422 0.517 -17   1.373 0.517 -16.632 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -15.995   1.231 0.517 -16.289   1.392 0.718 -16.197   1.136 0.718 -15.864 LAYER guardian_hull_side
+QUAD ld_black 1.231 0.517 -16.289   1.373 0.517 -16.632   1.552 0.718 -16.584   1.392 0.718 -16.197 LAYER guardian_hull_side
+QUAD ld_black 1.373 0.517 -16.632   1.422 0.517 -17   1.607 0.718 -17   1.552 0.718 -16.584 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -15.864   1.392 0.718 -16.197   1.536 0.934 -16.113   1.254 0.934 -15.746 LAYER guardian_hull_side
+QUAD ld_black 1.392 0.718 -16.197   1.552 0.718 -16.584   1.714 0.934 -16.541   1.536 0.934 -16.113 LAYER guardian_hull_side
+QUAD ld_black 1.552 0.718 -16.584   1.607 0.718 -17   1.774 0.934 -17   1.714 0.934 -16.541 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -15.746   1.536 0.934 -16.113   1.537 1.3 -16.112   1.255 1.3 -15.745 LAYER guardian_hull_side
+QUAD ld_black 1.536 0.934 -16.113   1.714 0.934 -16.541   1.715 1.3 -16.541   1.537 1.3 -16.112 LAYER guardian_hull_side
+QUAD ld_black 1.714 0.934 -16.541   1.774 0.934 -17   1.775 1.3 -17   1.715 1.3 -16.541 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -15.71   1.58 1.3 -16.087   1.58 1.625 -16.087   1.29 1.625 -15.71 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.3 -16.087   1.763 1.3 -16.528   1.763 1.625 -16.528   1.58 1.625 -16.087 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.3 -16.528   1.825 1.3 -17   1.825 1.625 -17   1.763 1.625 -16.528 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -15.807   1.461 1.625 -16.156   1.169 1.175 -16.325   0.955 1.175 -16.045 LAYER guardian_hull_side
+QUAD ld_black 1.461 1.625 -16.156   1.63 1.625 -16.563   1.304 1.175 -16.651   1.169 1.175 -16.325 LAYER guardian_hull_side
+QUAD ld_black 1.63 1.625 -16.563   1.688 1.625 -17   1.35 1.175 -17   1.304 1.175 -16.651 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -16.045   1.169 1.175 -16.325   0.953 0.9 -16.45   0.778 0.9 -16.222 LAYER guardian_hull_side
+QUAD ld_black 1.169 1.175 -16.325   1.304 1.175 -16.651   1.063 0.9 -16.715   0.953 0.9 -16.45 LAYER guardian_hull_side
+QUAD ld_black 1.304 1.175 -16.651   1.35 1.175 -17   1.1 0.9 -17   1.063 0.9 -16.715 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -16.222   0.953 0.9 -16.45   0.736 0.675 -16.575   0.601 0.675 -16.399 LAYER guardian_hull_side
+QUAD ld_black 0.821 0.675 -16.78   0.736 0.675 -16.575   0.953 0.9 -16.45   1.063 0.9 -16.715 LAYER guardian_hull_side
+QUAD ld_black 0.85 0.675 -17   0.821 0.675 -16.78   1.063 0.9 -16.715   1.1 0.9 -17 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -16.839   0.821 0.675 -16.78   0.85 0.675 -17   0.625 0.518 -17 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -16.428   0.64 0.464 -16.495   0.965 0.464 -16.035 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -16.428   0.64 0 -16.495   0.64 0.464 -16.495   0.572 0.464 -16.428 LAYER guardian_hull_side
+TRI ld_black 1.139 0.333 -16.591   1.189 0.378 -16.582   1.189 0.464 -16.582 LAYER guardian_hull_side
+TRI ld_black 0.811 0 -16.582   0.535 0 -16.691   0.6 0 -16.839 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -16.564   0.64 0 -16.495   0.572 0 -16.428 LAYER guardian_hull_side
+QUAD ld_black 0.811 0 -16.582   0.64 0 -16.495   0.436 0 -16.564   0.535 0 -16.691 LAYER guardian_hull_side
+TRI ld_black 1 0.227 -16.612   0.909 0.166 -16.598   0.968 0.166 -16.741 LAYER guardian_hull_side
+QUAD ld_black 1.139 0.333 -16.591   1 0.227 -16.612   0.968 0.166 -16.741   1.178 0.333 -16.684 LAYER guardian_hull_side
+QUAD ld_black 1 0.464 -16.612   1 0.227 -16.612   1.139 0.333 -16.591   1.189 0.464 -16.582 LAYER guardian_hull_side
+QUAD ld_black 0.736 0.675 -17.425   0.535 0.513 -17.309   0.6 0.514 -17.161   0.821 0.675 -17.22 LAYER guardian_hull_side
+QUAD ld_black 0.535 0.513 -17.309   0.736 0.675 -17.425   0.601 0.675 -17.601   0.436 0.512 -17.436 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -18.29   1.193 1.625 -18.193   1.461 1.625 -17.844   1.58 1.625 -17.913 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.625 -17.913   1.461 1.625 -17.844   1.63 1.625 -17.437   1.763 1.625 -17.472 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.625 -17.472   1.63 1.625 -17.437   1.688 1.625 -17   1.825 1.625 -17 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -18.255   1.29 1.3 -18.29   1.58 1.3 -17.913   1.537 1.3 -17.888 LAYER guardian_hull_side
+QUAD ld_black 1.537 1.3 -17.888   1.58 1.3 -17.913   1.763 1.3 -17.472   1.715 1.3 -17.459 LAYER guardian_hull_side
+QUAD ld_black 1.715 1.3 -17.459   1.763 1.3 -17.472   1.825 1.3 -17   1.775 1.3 -17 LAYER guardian_hull_side
+QUAD ld_black 1.273 0.464 -17.46   1.181 0.464 -17.682   1.231 0.517 -17.711   1.373 0.517 -17.368 LAYER guardian_hull_side
+TRI ld_black 1.178 0.333 -17.316   1.139 0.333 -17.409   1.189 0.378 -17.418 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -17.316   1.189 0.378 -17.418   1.273 0.464 -17.46   1.373 0.517 -17.368 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -18.005   1.231 0.517 -17.711   1.181 0.464 -17.682   0.965 0.464 -17.965 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -17.402   0.966 0 -17.259   0.6 0 -17.161   0.811 0 -17.418 LAYER guardian_hull_side
+QUAD ld_black 0.625 0 -17   0.6 0 -17.161   0.966 0 -17.259   1 0 -17 LAYER guardian_hull_side
+QUAD ld_black 1.181 0.464 -17.682   1.273 0.464 -17.46   1.189 0.464 -17.418   0.965 0.464 -17.965 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   1.189 0.464 -17.418   1 0.464 -17.388 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   1 0.464 -17.388   0.811 0.464 -17.418 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -17.965   0.811 0.464 -17.418   0.64 0.464 -17.505 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -17.418   0.811 0 -17.418   0.64 0 -17.505   0.64 0.464 -17.505 LAYER guardian_hull_side
+QUAD ld_black 0.909 0.166 -17.402   0.906 0 -17.402   0.811 0 -17.418   0.811 0.464 -17.418 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -17.418   1 0.464 -17.388   1 0.227 -17.388   0.909 0.166 -17.402 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -17.436   0.535 0 -17.309   0.535 0.513 -17.309   0.436 0.512 -17.436 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -17.161   0.535 0.513 -17.309   0.535 0 -17.309   0.6 0 -17.161 LAYER guardian_hull_side
+QUAD ld_black 0.6 0 -17.161   0.625 0 -17   0.625 0.518 -17   0.6 0.514 -17.161 LAYER guardian_hull_side
+TRI ld_black 1.189 0.378 -17.418   1.189 0.464 -17.418   1.273 0.464 -17.46 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -17.402   0.909 0.166 -17.402   0.968 0.166 -17.259   0.966 0 -17.259 LAYER guardian_hull_side
+QUAD ld_black 0.966 0 -17.259   0.968 0.166 -17.259   1.002 0.166 -17   1 0 -17 LAYER guardian_hull_side
+QUAD ld_black 0.968 0.166 -17.259   1.178 0.333 -17.316   1.22 0.333 -17   1.002 0.166 -17 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -17.316   1.373 0.517 -17.368   1.422 0.517 -17   1.22 0.333 -17 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -18.005   1.136 0.718 -18.136   1.392 0.718 -17.803   1.231 0.517 -17.711 LAYER guardian_hull_side
+QUAD ld_black 1.231 0.517 -17.711   1.392 0.718 -17.803   1.552 0.718 -17.416   1.373 0.517 -17.368 LAYER guardian_hull_side
+QUAD ld_black 1.373 0.517 -17.368   1.552 0.718 -17.416   1.607 0.718 -17   1.422 0.517 -17 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -18.136   1.254 0.934 -18.254   1.536 0.934 -17.887   1.392 0.718 -17.803 LAYER guardian_hull_side
+QUAD ld_black 1.392 0.718 -17.803   1.536 0.934 -17.887   1.714 0.934 -17.459   1.552 0.718 -17.416 LAYER guardian_hull_side
+QUAD ld_black 1.552 0.718 -17.416   1.714 0.934 -17.459   1.774 0.934 -17   1.607 0.718 -17 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -18.254   1.255 1.3 -18.255   1.537 1.3 -17.888   1.536 0.934 -17.887 LAYER guardian_hull_side
+QUAD ld_black 1.536 0.934 -17.887   1.537 1.3 -17.888   1.715 1.3 -17.459   1.714 0.934 -17.459 LAYER guardian_hull_side
+QUAD ld_black 1.714 0.934 -17.459   1.715 1.3 -17.459   1.775 1.3 -17   1.774 0.934 -17 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -18.29   1.29 1.625 -18.29   1.58 1.625 -17.913   1.58 1.3 -17.913 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.3 -17.913   1.58 1.625 -17.913   1.763 1.625 -17.472   1.763 1.3 -17.472 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.3 -17.472   1.763 1.625 -17.472   1.825 1.625 -17   1.825 1.3 -17 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -18.193   0.955 1.175 -17.955   1.169 1.175 -17.675   1.461 1.625 -17.844 LAYER guardian_hull_side
+QUAD ld_black 1.461 1.625 -17.844   1.169 1.175 -17.675   1.304 1.175 -17.349   1.63 1.625 -17.437 LAYER guardian_hull_side
+QUAD ld_black 1.63 1.625 -17.437   1.304 1.175 -17.349   1.35 1.175 -17   1.688 1.625 -17 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -17.955   0.778 0.9 -17.778   0.953 0.9 -17.55   1.169 1.175 -17.675 LAYER guardian_hull_side
+QUAD ld_black 1.169 1.175 -17.675   0.953 0.9 -17.55   1.063 0.9 -17.285   1.304 1.175 -17.349 LAYER guardian_hull_side
+QUAD ld_black 1.304 1.175 -17.349   1.063 0.9 -17.285   1.1 0.9 -17   1.35 1.175 -17 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -17.778   0.601 0.675 -17.601   0.736 0.675 -17.425   0.953 0.9 -17.55 LAYER guardian_hull_side
+QUAD ld_black 0.821 0.675 -17.22   1.063 0.9 -17.285   0.953 0.9 -17.55   0.736 0.675 -17.425 LAYER guardian_hull_side
+QUAD ld_black 0.85 0.675 -17   1.1 0.9 -17   1.063 0.9 -17.285   0.821 0.675 -17.22 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -17.161   0.625 0.518 -17   0.85 0.675 -17   0.821 0.675 -17.22 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -17.572   0.965 0.464 -17.965   0.64 0.464 -17.505 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -17.572   0.572 0.464 -17.572   0.64 0.464 -17.505   0.64 0 -17.505 LAYER guardian_hull_side
+TRI ld_black 1.139 0.333 -17.409   1.189 0.464 -17.418   1.189 0.378 -17.418 LAYER guardian_hull_side
+TRI ld_black 0.811 0 -17.418   0.6 0 -17.161   0.535 0 -17.309 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -17.436   0.572 0 -17.572   0.64 0 -17.505 LAYER guardian_hull_side
+QUAD ld_black 0.811 0 -17.418   0.535 0 -17.309   0.436 0 -17.436   0.64 0 -17.505 LAYER guardian_hull_side
+TRI ld_black 1 0.227 -17.388   0.968 0.166 -17.259   0.909 0.166 -17.402 LAYER guardian_hull_side
+QUAD ld_black 1.139 0.333 -17.409   1.178 0.333 -17.316   0.968 0.166 -17.259   1 0.227 -17.388 LAYER guardian_hull_side
+QUAD ld_black 1 0.464 -17.388   1.189 0.464 -17.418   1.139 0.333 -17.409   1 0.227 -17.388 LAYER guardian_hull_side
+QUAD ld_black 0.425 0.675 -7.736   0.22 0.675 -7.821   0.161 0.514 -7.6   0.309 0.513 -7.535 LAYER guardian_hull_side
+QUAD ld_black 0.309 0.513 -7.535   0.436 0.512 -7.436   0.601 0.675 -7.601   0.425 0.675 -7.736 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -8.29   0.913 1.625 -8.58   0.844 1.625 -8.461   1.193 1.625 -8.193 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.625 -8.58   0.472 1.625 -8.763   0.437 1.625 -8.63   0.844 1.625 -8.461 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.625 -8.763   0 1.625 -8.825   0 1.625 -8.688   0.437 1.625 -8.63 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -8.255   0.888 1.3 -8.537   0.913 1.3 -8.58   1.29 1.3 -8.29 LAYER guardian_hull_side
+QUAD ld_black 0.888 1.3 -8.537   0.459 1.3 -8.715   0.472 1.3 -8.763   0.913 1.3 -8.58 LAYER guardian_hull_side
+QUAD ld_black 0.459 1.3 -8.715   0 1.3 -8.775   0 1.3 -8.825   0.472 1.3 -8.763 LAYER guardian_hull_side
+QUAD ld_black 0.46 0.464 -8.273   0.368 0.517 -8.373   0.711 0.517 -8.231   0.682 0.464 -8.181 LAYER guardian_hull_side
+TRI ld_black 0.316 0.333 -8.178   0.418 0.378 -8.189   0.409 0.333 -8.139 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -8.178   0.368 0.517 -8.373   0.46 0.464 -8.273   0.418 0.378 -8.189 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -8.005   0.965 0.464 -7.965   0.682 0.464 -8.181   0.711 0.517 -8.231 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -7.906   0.418 0 -7.811   0.161 0 -7.6   0.259 0 -7.966 LAYER guardian_hull_side
+QUAD ld_black 0 0 -7.625   0 0 -8   0.259 0 -7.966   0.161 0 -7.6 LAYER guardian_hull_side
+QUAD ld_black 0.682 0.464 -8.181   0.965 0.464 -7.965   0.418 0.464 -8.189   0.46 0.464 -8.273 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   0.388 0.464 -8   0.418 0.464 -8.189 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   0.418 0.464 -7.811   0.388 0.464 -8 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   0.505 0.464 -7.64   0.418 0.464 -7.811 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -7.811   0.505 0.464 -7.64   0.505 0 -7.64   0.418 0 -7.811 LAYER guardian_hull_side
+QUAD ld_black 0.402 0.166 -7.909   0.418 0.464 -7.811   0.418 0 -7.811   0.402 0 -7.906 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -7.811   0.402 0.166 -7.909   0.388 0.227 -8   0.388 0.464 -8 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -7.436   0.436 0.512 -7.436   0.309 0.513 -7.535   0.309 0 -7.535 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -7.6   0.161 0 -7.6   0.309 0 -7.535   0.309 0.513 -7.535 LAYER guardian_hull_side
+QUAD ld_black 0.161 0 -7.6   0.161 0.514 -7.6   0 0.518 -7.625   0 0 -7.625 LAYER guardian_hull_side
+TRI ld_black 0.418 0.378 -8.189   0.46 0.464 -8.273   0.418 0.464 -8.189 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -7.906   0.259 0 -7.966   0.259 0.166 -7.968   0.402 0.166 -7.909 LAYER guardian_hull_side
+QUAD ld_black 0.259 0 -7.966   0 0 -8   0 0.166 -8.002   0.259 0.166 -7.968 LAYER guardian_hull_side
+QUAD ld_black 0.259 0.166 -7.968   0 0.166 -8.002   0 0.333 -8.22   0.316 0.333 -8.178 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -8.178   0 0.333 -8.22   0 0.517 -8.422   0.368 0.517 -8.373 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -8.005   0.711 0.517 -8.231   0.803 0.718 -8.392   1.136 0.718 -8.136 LAYER guardian_hull_side
+QUAD ld_black 0.711 0.517 -8.231   0.368 0.517 -8.373   0.416 0.718 -8.552   0.803 0.718 -8.392 LAYER guardian_hull_side
+QUAD ld_black 0.368 0.517 -8.373   0 0.517 -8.422   0 0.718 -8.607   0.416 0.718 -8.552 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -8.136   0.803 0.718 -8.392   0.887 0.934 -8.536   1.254 0.934 -8.254 LAYER guardian_hull_side
+QUAD ld_black 0.803 0.718 -8.392   0.416 0.718 -8.552   0.459 0.934 -8.714   0.887 0.934 -8.536 LAYER guardian_hull_side
+QUAD ld_black 0.416 0.718 -8.552   0 0.718 -8.607   0 0.934 -8.774   0.459 0.934 -8.714 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -8.254   0.887 0.934 -8.536   0.888 1.3 -8.537   1.255 1.3 -8.255 LAYER guardian_hull_side
+QUAD ld_black 0.887 0.934 -8.536   0.459 0.934 -8.714   0.459 1.3 -8.715   0.888 1.3 -8.537 LAYER guardian_hull_side
+QUAD ld_black 0.459 0.934 -8.714   0 0.934 -8.774   0 1.3 -8.775   0.459 1.3 -8.715 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -8.29   0.913 1.3 -8.58   0.913 1.625 -8.58   1.29 1.625 -8.29 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.3 -8.58   0.472 1.3 -8.763   0.472 1.625 -8.763   0.913 1.625 -8.58 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.3 -8.763   0 1.3 -8.825   0 1.625 -8.825   0.472 1.625 -8.763 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -8.193   0.844 1.625 -8.461   0.675 1.175 -8.169   0.955 1.175 -7.955 LAYER guardian_hull_side
+QUAD ld_black 0.844 1.625 -8.461   0.437 1.625 -8.63   0.349 1.175 -8.304   0.675 1.175 -8.169 LAYER guardian_hull_side
+QUAD ld_black 0.437 1.625 -8.63   0 1.625 -8.688   0 1.175 -8.35   0.349 1.175 -8.304 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -7.955   0.675 1.175 -8.169   0.55 0.9 -7.953   0.778 0.9 -7.778 LAYER guardian_hull_side
+QUAD ld_black 0.675 1.175 -8.169   0.349 1.175 -8.304   0.285 0.9 -8.063   0.55 0.9 -7.953 LAYER guardian_hull_side
+QUAD ld_black 0.349 1.175 -8.304   0 1.175 -8.35   0 0.9 -8.1   0.285 0.9 -8.063 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -7.778   0.55 0.9 -7.953   0.425 0.675 -7.736   0.601 0.675 -7.601 LAYER guardian_hull_side
+QUAD ld_black 0.22 0.675 -7.821   0.425 0.675 -7.736   0.55 0.9 -7.953   0.285 0.9 -8.063 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -7.85   0.22 0.675 -7.821   0.285 0.9 -8.063   0 0.9 -8.1 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -7.6   0.22 0.675 -7.821   0 0.675 -7.85   0 0.518 -7.625 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -7.572   0.505 0.464 -7.64   0.965 0.464 -7.965 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -7.572   0.505 0 -7.64   0.505 0.464 -7.64   0.572 0.464 -7.572 LAYER guardian_hull_side
+TRI ld_black 0.409 0.333 -8.139   0.418 0.378 -8.189   0.418 0.464 -8.189 LAYER guardian_hull_side
+TRI ld_black 0.418 0 -7.811   0.309 0 -7.535   0.161 0 -7.6 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -7.436   0.505 0 -7.64   0.572 0 -7.572 LAYER guardian_hull_side
+QUAD ld_black 0.418 0 -7.811   0.505 0 -7.64   0.436 0 -7.436   0.309 0 -7.535 LAYER guardian_hull_side
+TRI ld_black 0.388 0.227 -8   0.402 0.166 -7.909   0.259 0.166 -7.968 LAYER guardian_hull_side
+QUAD ld_black 0.409 0.333 -8.139   0.388 0.227 -8   0.259 0.166 -7.968   0.316 0.333 -8.178 LAYER guardian_hull_side
+QUAD ld_black 0.388 0.464 -8   0.388 0.227 -8   0.409 0.333 -8.139   0.418 0.464 -8.189 LAYER guardian_hull_side
+QUAD ld_black -0.425 0.675 -7.736   -0.309 0.513 -7.535   -0.161 0.514 -7.6   -0.22 0.675 -7.821 LAYER guardian_hull_side
+QUAD ld_black -0.309 0.513 -7.535   -0.425 0.675 -7.736   -0.601 0.675 -7.601   -0.436 0.512 -7.436 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -8.29   -1.193 1.625 -8.193   -0.844 1.625 -8.461   -0.913 1.625 -8.58 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.625 -8.58   -0.844 1.625 -8.461   -0.437 1.625 -8.63   -0.472 1.625 -8.763 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.625 -8.763   -0.437 1.625 -8.63   0 1.625 -8.688   0 1.625 -8.825 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -8.255   -1.29 1.3 -8.29   -0.913 1.3 -8.58   -0.888 1.3 -8.537 LAYER guardian_hull_side
+QUAD ld_black -0.888 1.3 -8.537   -0.913 1.3 -8.58   -0.472 1.3 -8.763   -0.459 1.3 -8.715 LAYER guardian_hull_side
+QUAD ld_black -0.459 1.3 -8.715   -0.472 1.3 -8.763   0 1.3 -8.825   0 1.3 -8.775 LAYER guardian_hull_side
+QUAD ld_black -0.46 0.464 -8.273   -0.682 0.464 -8.181   -0.711 0.517 -8.231   -0.368 0.517 -8.373 LAYER guardian_hull_side
+TRI ld_black -0.316 0.333 -8.178   -0.409 0.333 -8.139   -0.418 0.378 -8.189 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -8.178   -0.418 0.378 -8.189   -0.46 0.464 -8.273   -0.368 0.517 -8.373 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -8.005   -0.711 0.517 -8.231   -0.682 0.464 -8.181   -0.965 0.464 -7.965 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -7.906   -0.259 0 -7.966   -0.161 0 -7.6   -0.418 0 -7.811 LAYER guardian_hull_side
+QUAD ld_black 0 0 -7.625   -0.161 0 -7.6   -0.259 0 -7.966   0 0 -8 LAYER guardian_hull_side
+QUAD ld_black -0.682 0.464 -8.181   -0.46 0.464 -8.273   -0.418 0.464 -8.189   -0.965 0.464 -7.965 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -0.418 0.464 -8.189   -0.388 0.464 -8 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -0.388 0.464 -8   -0.418 0.464 -7.811 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -0.418 0.464 -7.811   -0.505 0.464 -7.64 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -7.811   -0.418 0 -7.811   -0.505 0 -7.64   -0.505 0.464 -7.64 LAYER guardian_hull_side
+QUAD ld_black -0.402 0.166 -7.909   -0.402 0 -7.906   -0.418 0 -7.811   -0.418 0.464 -7.811 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -7.811   -0.388 0.464 -8   -0.388 0.227 -8   -0.402 0.166 -7.909 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -7.436   -0.309 0 -7.535   -0.309 0.513 -7.535   -0.436 0.512 -7.436 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -7.6   -0.309 0.513 -7.535   -0.309 0 -7.535   -0.161 0 -7.6 LAYER guardian_hull_side
+QUAD ld_black -0.161 0 -7.6   0 0 -7.625   0 0.518 -7.625   -0.161 0.514 -7.6 LAYER guardian_hull_side
+TRI ld_black -0.418 0.378 -8.189   -0.418 0.464 -8.189   -0.46 0.464 -8.273 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -7.906   -0.402 0.166 -7.909   -0.259 0.166 -7.968   -0.259 0 -7.966 LAYER guardian_hull_side
+QUAD ld_black -0.259 0 -7.966   -0.259 0.166 -7.968   0 0.166 -8.002   0 0 -8 LAYER guardian_hull_side
+QUAD ld_black -0.259 0.166 -7.968   -0.316 0.333 -8.178   0 0.333 -8.22   0 0.166 -8.002 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -8.178   -0.368 0.517 -8.373   0 0.517 -8.422   0 0.333 -8.22 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -8.005   -1.136 0.718 -8.136   -0.803 0.718 -8.392   -0.711 0.517 -8.231 LAYER guardian_hull_side
+QUAD ld_black -0.711 0.517 -8.231   -0.803 0.718 -8.392   -0.416 0.718 -8.552   -0.368 0.517 -8.373 LAYER guardian_hull_side
+QUAD ld_black -0.368 0.517 -8.373   -0.416 0.718 -8.552   0 0.718 -8.607   0 0.517 -8.422 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -8.136   -1.254 0.934 -8.254   -0.887 0.934 -8.536   -0.803 0.718 -8.392 LAYER guardian_hull_side
+QUAD ld_black -0.803 0.718 -8.392   -0.887 0.934 -8.536   -0.459 0.934 -8.714   -0.416 0.718 -8.552 LAYER guardian_hull_side
+QUAD ld_black -0.416 0.718 -8.552   -0.459 0.934 -8.714   0 0.934 -8.774   0 0.718 -8.607 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -8.254   -1.255 1.3 -8.255   -0.888 1.3 -8.537   -0.887 0.934 -8.536 LAYER guardian_hull_side
+QUAD ld_black -0.887 0.934 -8.536   -0.888 1.3 -8.537   -0.459 1.3 -8.715   -0.459 0.934 -8.714 LAYER guardian_hull_side
+QUAD ld_black -0.459 0.934 -8.714   -0.459 1.3 -8.715   0 1.3 -8.775   0 0.934 -8.774 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -8.29   -1.29 1.625 -8.29   -0.913 1.625 -8.58   -0.913 1.3 -8.58 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.3 -8.58   -0.913 1.625 -8.58   -0.472 1.625 -8.763   -0.472 1.3 -8.763 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.3 -8.763   -0.472 1.625 -8.763   0 1.625 -8.825   0 1.3 -8.825 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -8.193   -0.955 1.175 -7.955   -0.675 1.175 -8.169   -0.844 1.625 -8.461 LAYER guardian_hull_side
+QUAD ld_black -0.844 1.625 -8.461   -0.675 1.175 -8.169   -0.349 1.175 -8.304   -0.437 1.625 -8.63 LAYER guardian_hull_side
+QUAD ld_black -0.437 1.625 -8.63   -0.349 1.175 -8.304   0 1.175 -8.35   0 1.625 -8.688 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -7.955   -0.778 0.9 -7.778   -0.55 0.9 -7.953   -0.675 1.175 -8.169 LAYER guardian_hull_side
+QUAD ld_black -0.675 1.175 -8.169   -0.55 0.9 -7.953   -0.285 0.9 -8.063   -0.349 1.175 -8.304 LAYER guardian_hull_side
+QUAD ld_black -0.349 1.175 -8.304   -0.285 0.9 -8.063   0 0.9 -8.1   0 1.175 -8.35 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -7.778   -0.601 0.675 -7.601   -0.425 0.675 -7.736   -0.55 0.9 -7.953 LAYER guardian_hull_side
+QUAD ld_black -0.22 0.675 -7.821   -0.285 0.9 -8.063   -0.55 0.9 -7.953   -0.425 0.675 -7.736 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -7.85   0 0.9 -8.1   -0.285 0.9 -8.063   -0.22 0.675 -7.821 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -7.6   0 0.518 -7.625   0 0.675 -7.85   -0.22 0.675 -7.821 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -7.572   -0.965 0.464 -7.965   -0.505 0.464 -7.64 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -7.572   -0.572 0.464 -7.572   -0.505 0.464 -7.64   -0.505 0 -7.64 LAYER guardian_hull_side
+TRI ld_black -0.409 0.333 -8.139   -0.418 0.464 -8.189   -0.418 0.378 -8.189 LAYER guardian_hull_side
+TRI ld_black -0.418 0 -7.811   -0.161 0 -7.6   -0.309 0 -7.535 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -7.436   -0.572 0 -7.572   -0.505 0 -7.64 LAYER guardian_hull_side
+QUAD ld_black -0.418 0 -7.811   -0.309 0 -7.535   -0.436 0 -7.436   -0.505 0 -7.64 LAYER guardian_hull_side
+TRI ld_black -0.388 0.227 -8   -0.259 0.166 -7.968   -0.402 0.166 -7.909 LAYER guardian_hull_side
+QUAD ld_black -0.409 0.333 -8.139   -0.316 0.333 -8.178   -0.259 0.166 -7.968   -0.388 0.227 -8 LAYER guardian_hull_side
+QUAD ld_black -0.388 0.464 -8   -0.418 0.464 -8.189   -0.409 0.333 -8.139   -0.388 0.227 -8 LAYER guardian_hull_side
+QUAD ld_black -0.736 0.675 -7.425   -0.821 0.675 -7.22   -0.6 0.514 -7.161   -0.535 0.513 -7.309 LAYER guardian_hull_side
+QUAD ld_black -0.535 0.513 -7.309   -0.436 0.512 -7.436   -0.601 0.675 -7.601   -0.736 0.675 -7.425 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -8.29   -1.58 1.625 -7.913   -1.461 1.625 -7.844   -1.193 1.625 -8.193 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.625 -7.913   -1.763 1.625 -7.472   -1.63 1.625 -7.437   -1.461 1.625 -7.844 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.625 -7.472   -1.825 1.625 -7   -1.688 1.625 -7   -1.63 1.625 -7.437 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -8.255   -1.537 1.3 -7.888   -1.58 1.3 -7.913   -1.29 1.3 -8.29 LAYER guardian_hull_side
+QUAD ld_black -1.537 1.3 -7.888   -1.715 1.3 -7.459   -1.763 1.3 -7.472   -1.58 1.3 -7.913 LAYER guardian_hull_side
+QUAD ld_black -1.715 1.3 -7.459   -1.775 1.3 -7   -1.825 1.3 -7   -1.763 1.3 -7.472 LAYER guardian_hull_side
+QUAD ld_black -1.273 0.464 -7.46   -1.373 0.517 -7.368   -1.231 0.517 -7.711   -1.181 0.464 -7.682 LAYER guardian_hull_side
+TRI ld_black -1.178 0.333 -7.316   -1.189 0.378 -7.418   -1.139 0.333 -7.409 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -7.316   -1.373 0.517 -7.368   -1.273 0.464 -7.46   -1.189 0.378 -7.418 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -8.005   -0.965 0.464 -7.965   -1.181 0.464 -7.682   -1.231 0.517 -7.711 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -7.402   -0.811 0 -7.418   -0.6 0 -7.161   -0.966 0 -7.259 LAYER guardian_hull_side
+QUAD ld_black -0.625 0 -7   -1 0 -7   -0.966 0 -7.259   -0.6 0 -7.161 LAYER guardian_hull_side
+QUAD ld_black -1.181 0.464 -7.682   -0.965 0.464 -7.965   -1.189 0.464 -7.418   -1.273 0.464 -7.46 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -1 0.464 -7.388   -1.189 0.464 -7.418 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -0.811 0.464 -7.418   -1 0.464 -7.388 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -7.965   -0.64 0.464 -7.505   -0.811 0.464 -7.418 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -7.418   -0.64 0.464 -7.505   -0.64 0 -7.505   -0.811 0 -7.418 LAYER guardian_hull_side
+QUAD ld_black -0.909 0.166 -7.402   -0.811 0.464 -7.418   -0.811 0 -7.418   -0.906 0 -7.402 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -7.418   -0.909 0.166 -7.402   -1 0.227 -7.388   -1 0.464 -7.388 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -7.436   -0.436 0.512 -7.436   -0.535 0.513 -7.309   -0.535 0 -7.309 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -7.161   -0.6 0 -7.161   -0.535 0 -7.309   -0.535 0.513 -7.309 LAYER guardian_hull_side
+QUAD ld_black -0.6 0 -7.161   -0.6 0.514 -7.161   -0.625 0.518 -7   -0.625 0 -7 LAYER guardian_hull_side
+TRI ld_black -1.189 0.378 -7.418   -1.273 0.464 -7.46   -1.189 0.464 -7.418 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -7.402   -0.966 0 -7.259   -0.968 0.166 -7.259   -0.909 0.166 -7.402 LAYER guardian_hull_side
+QUAD ld_black -0.966 0 -7.259   -1 0 -7   -1.002 0.166 -7   -0.968 0.166 -7.259 LAYER guardian_hull_side
+QUAD ld_black -0.968 0.166 -7.259   -1.002 0.166 -7   -1.22 0.333 -7   -1.178 0.333 -7.316 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -7.316   -1.22 0.333 -7   -1.422 0.517 -7   -1.373 0.517 -7.368 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -8.005   -1.231 0.517 -7.711   -1.392 0.718 -7.803   -1.136 0.718 -8.136 LAYER guardian_hull_side
+QUAD ld_black -1.231 0.517 -7.711   -1.373 0.517 -7.368   -1.552 0.718 -7.416   -1.392 0.718 -7.803 LAYER guardian_hull_side
+QUAD ld_black -1.373 0.517 -7.368   -1.422 0.517 -7   -1.607 0.718 -7   -1.552 0.718 -7.416 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -8.136   -1.392 0.718 -7.803   -1.536 0.934 -7.887   -1.254 0.934 -8.254 LAYER guardian_hull_side
+QUAD ld_black -1.392 0.718 -7.803   -1.552 0.718 -7.416   -1.714 0.934 -7.459   -1.536 0.934 -7.887 LAYER guardian_hull_side
+QUAD ld_black -1.552 0.718 -7.416   -1.607 0.718 -7   -1.774 0.934 -7   -1.714 0.934 -7.459 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -8.254   -1.536 0.934 -7.887   -1.537 1.3 -7.888   -1.255 1.3 -8.255 LAYER guardian_hull_side
+QUAD ld_black -1.536 0.934 -7.887   -1.714 0.934 -7.459   -1.715 1.3 -7.459   -1.537 1.3 -7.888 LAYER guardian_hull_side
+QUAD ld_black -1.714 0.934 -7.459   -1.774 0.934 -7   -1.775 1.3 -7   -1.715 1.3 -7.459 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -8.29   -1.58 1.3 -7.913   -1.58 1.625 -7.913   -1.29 1.625 -8.29 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.3 -7.913   -1.763 1.3 -7.472   -1.763 1.625 -7.472   -1.58 1.625 -7.913 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.3 -7.472   -1.825 1.3 -7   -1.825 1.625 -7   -1.763 1.625 -7.472 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -8.193   -1.461 1.625 -7.844   -1.169 1.175 -7.675   -0.955 1.175 -7.955 LAYER guardian_hull_side
+QUAD ld_black -1.461 1.625 -7.844   -1.63 1.625 -7.437   -1.304 1.175 -7.349   -1.169 1.175 -7.675 LAYER guardian_hull_side
+QUAD ld_black -1.63 1.625 -7.437   -1.688 1.625 -7   -1.35 1.175 -7   -1.304 1.175 -7.349 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -7.955   -1.169 1.175 -7.675   -0.953 0.9 -7.55   -0.778 0.9 -7.778 LAYER guardian_hull_side
+QUAD ld_black -1.169 1.175 -7.675   -1.304 1.175 -7.349   -1.063 0.9 -7.285   -0.953 0.9 -7.55 LAYER guardian_hull_side
+QUAD ld_black -1.304 1.175 -7.349   -1.35 1.175 -7   -1.1 0.9 -7   -1.063 0.9 -7.285 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -7.778   -0.953 0.9 -7.55   -0.736 0.675 -7.425   -0.601 0.675 -7.601 LAYER guardian_hull_side
+QUAD ld_black -0.821 0.675 -7.22   -0.736 0.675 -7.425   -0.953 0.9 -7.55   -1.063 0.9 -7.285 LAYER guardian_hull_side
+QUAD ld_black -0.85 0.675 -7   -0.821 0.675 -7.22   -1.063 0.9 -7.285   -1.1 0.9 -7 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -7.161   -0.821 0.675 -7.22   -0.85 0.675 -7   -0.625 0.518 -7 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -7.572   -0.64 0.464 -7.505   -0.965 0.464 -7.965 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -7.572   -0.64 0 -7.505   -0.64 0.464 -7.505   -0.572 0.464 -7.572 LAYER guardian_hull_side
+TRI ld_black -1.139 0.333 -7.409   -1.189 0.378 -7.418   -1.189 0.464 -7.418 LAYER guardian_hull_side
+TRI ld_black -0.811 0 -7.418   -0.535 0 -7.309   -0.6 0 -7.161 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -7.436   -0.64 0 -7.505   -0.572 0 -7.572 LAYER guardian_hull_side
+QUAD ld_black -0.811 0 -7.418   -0.64 0 -7.505   -0.436 0 -7.436   -0.535 0 -7.309 LAYER guardian_hull_side
+TRI ld_black -1 0.227 -7.388   -0.909 0.166 -7.402   -0.968 0.166 -7.259 LAYER guardian_hull_side
+QUAD ld_black -1.139 0.333 -7.409   -1 0.227 -7.388   -0.968 0.166 -7.259   -1.178 0.333 -7.316 LAYER guardian_hull_side
+QUAD ld_black -1 0.464 -7.388   -1 0.227 -7.388   -1.139 0.333 -7.409   -1.189 0.464 -7.418 LAYER guardian_hull_side
+QUAD ld_black -0.736 0.675 -6.575   -0.535 0.513 -6.691   -0.6 0.514 -6.839   -0.821 0.675 -6.78 LAYER guardian_hull_side
+QUAD ld_black -0.535 0.513 -6.691   -0.736 0.675 -6.575   -0.601 0.675 -6.399   -0.436 0.512 -6.564 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -5.71   -1.193 1.625 -5.807   -1.461 1.625 -6.156   -1.58 1.625 -6.087 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.625 -6.087   -1.461 1.625 -6.156   -1.63 1.625 -6.563   -1.763 1.625 -6.528 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.625 -6.528   -1.63 1.625 -6.563   -1.688 1.625 -7   -1.825 1.625 -7 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -5.745   -1.29 1.3 -5.71   -1.58 1.3 -6.087   -1.537 1.3 -6.112 LAYER guardian_hull_side
+QUAD ld_black -1.537 1.3 -6.112   -1.58 1.3 -6.087   -1.763 1.3 -6.528   -1.715 1.3 -6.541 LAYER guardian_hull_side
+QUAD ld_black -1.715 1.3 -6.541   -1.763 1.3 -6.528   -1.825 1.3 -7   -1.775 1.3 -7 LAYER guardian_hull_side
+QUAD ld_black -1.273 0.464 -6.54   -1.181 0.464 -6.318   -1.231 0.517 -6.289   -1.373 0.517 -6.632 LAYER guardian_hull_side
+TRI ld_black -1.178 0.333 -6.684   -1.139 0.333 -6.591   -1.189 0.378 -6.582 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -6.684   -1.189 0.378 -6.582   -1.273 0.464 -6.54   -1.373 0.517 -6.632 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -5.995   -1.231 0.517 -6.289   -1.181 0.464 -6.318   -0.965 0.464 -6.035 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -6.598   -0.966 0 -6.741   -0.6 0 -6.839   -0.811 0 -6.582 LAYER guardian_hull_side
+QUAD ld_black -0.625 0 -7   -0.6 0 -6.839   -0.966 0 -6.741   -1 0 -7 LAYER guardian_hull_side
+QUAD ld_black -1.181 0.464 -6.318   -1.273 0.464 -6.54   -1.189 0.464 -6.582   -0.965 0.464 -6.035 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -1.189 0.464 -6.582   -1 0.464 -6.612 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -1 0.464 -6.612   -0.811 0.464 -6.582 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -0.811 0.464 -6.582   -0.64 0.464 -6.495 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -6.582   -0.811 0 -6.582   -0.64 0 -6.495   -0.64 0.464 -6.495 LAYER guardian_hull_side
+QUAD ld_black -0.909 0.166 -6.598   -0.906 0 -6.598   -0.811 0 -6.582   -0.811 0.464 -6.582 LAYER guardian_hull_side
+QUAD ld_black -0.811 0.464 -6.582   -1 0.464 -6.612   -1 0.227 -6.612   -0.909 0.166 -6.598 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -6.564   -0.535 0 -6.691   -0.535 0.513 -6.691   -0.436 0.512 -6.564 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -6.839   -0.535 0.513 -6.691   -0.535 0 -6.691   -0.6 0 -6.839 LAYER guardian_hull_side
+QUAD ld_black -0.6 0 -6.839   -0.625 0 -7   -0.625 0.518 -7   -0.6 0.514 -6.839 LAYER guardian_hull_side
+TRI ld_black -1.189 0.378 -6.582   -1.189 0.464 -6.582   -1.273 0.464 -6.54 LAYER guardian_hull_side
+QUAD ld_black -0.906 0 -6.598   -0.909 0.166 -6.598   -0.968 0.166 -6.741   -0.966 0 -6.741 LAYER guardian_hull_side
+QUAD ld_black -0.966 0 -6.741   -0.968 0.166 -6.741   -1.002 0.166 -7   -1 0 -7 LAYER guardian_hull_side
+QUAD ld_black -0.968 0.166 -6.741   -1.178 0.333 -6.684   -1.22 0.333 -7   -1.002 0.166 -7 LAYER guardian_hull_side
+QUAD ld_black -1.178 0.333 -6.684   -1.373 0.517 -6.632   -1.422 0.517 -7   -1.22 0.333 -7 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -5.995   -1.136 0.718 -5.864   -1.392 0.718 -6.197   -1.231 0.517 -6.289 LAYER guardian_hull_side
+QUAD ld_black -1.231 0.517 -6.289   -1.392 0.718 -6.197   -1.552 0.718 -6.584   -1.373 0.517 -6.632 LAYER guardian_hull_side
+QUAD ld_black -1.373 0.517 -6.632   -1.552 0.718 -6.584   -1.607 0.718 -7   -1.422 0.517 -7 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -5.864   -1.254 0.934 -5.746   -1.536 0.934 -6.113   -1.392 0.718 -6.197 LAYER guardian_hull_side
+QUAD ld_black -1.392 0.718 -6.197   -1.536 0.934 -6.113   -1.714 0.934 -6.541   -1.552 0.718 -6.584 LAYER guardian_hull_side
+QUAD ld_black -1.552 0.718 -6.584   -1.714 0.934 -6.541   -1.774 0.934 -7   -1.607 0.718 -7 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -5.746   -1.255 1.3 -5.745   -1.537 1.3 -6.112   -1.536 0.934 -6.113 LAYER guardian_hull_side
+QUAD ld_black -1.536 0.934 -6.113   -1.537 1.3 -6.112   -1.715 1.3 -6.541   -1.714 0.934 -6.541 LAYER guardian_hull_side
+QUAD ld_black -1.714 0.934 -6.541   -1.715 1.3 -6.541   -1.775 1.3 -7   -1.774 0.934 -7 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -5.71   -1.29 1.625 -5.71   -1.58 1.625 -6.087   -1.58 1.3 -6.087 LAYER guardian_hull_side
+QUAD ld_black -1.58 1.3 -6.087   -1.58 1.625 -6.087   -1.763 1.625 -6.528   -1.763 1.3 -6.528 LAYER guardian_hull_side
+QUAD ld_black -1.763 1.3 -6.528   -1.763 1.625 -6.528   -1.825 1.625 -7   -1.825 1.3 -7 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -5.807   -0.955 1.175 -6.045   -1.169 1.175 -6.325   -1.461 1.625 -6.156 LAYER guardian_hull_side
+QUAD ld_black -1.461 1.625 -6.156   -1.169 1.175 -6.325   -1.304 1.175 -6.651   -1.63 1.625 -6.563 LAYER guardian_hull_side
+QUAD ld_black -1.63 1.625 -6.563   -1.304 1.175 -6.651   -1.35 1.175 -7   -1.688 1.625 -7 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -6.045   -0.778 0.9 -6.222   -0.953 0.9 -6.45   -1.169 1.175 -6.325 LAYER guardian_hull_side
+QUAD ld_black -1.169 1.175 -6.325   -0.953 0.9 -6.45   -1.063 0.9 -6.715   -1.304 1.175 -6.651 LAYER guardian_hull_side
+QUAD ld_black -1.304 1.175 -6.651   -1.063 0.9 -6.715   -1.1 0.9 -7   -1.35 1.175 -7 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -6.222   -0.601 0.675 -6.399   -0.736 0.675 -6.575   -0.953 0.9 -6.45 LAYER guardian_hull_side
+QUAD ld_black -0.821 0.675 -6.78   -1.063 0.9 -6.715   -0.953 0.9 -6.45   -0.736 0.675 -6.575 LAYER guardian_hull_side
+QUAD ld_black -0.85 0.675 -7   -1.1 0.9 -7   -1.063 0.9 -6.715   -0.821 0.675 -6.78 LAYER guardian_hull_side
+QUAD ld_black -0.6 0.514 -6.839   -0.625 0.518 -7   -0.85 0.675 -7   -0.821 0.675 -6.78 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -6.428   -0.965 0.464 -6.035   -0.64 0.464 -6.495 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -6.428   -0.572 0.464 -6.428   -0.64 0.464 -6.495   -0.64 0 -6.495 LAYER guardian_hull_side
+TRI ld_black -1.139 0.333 -6.591   -1.189 0.464 -6.582   -1.189 0.378 -6.582 LAYER guardian_hull_side
+TRI ld_black -0.811 0 -6.582   -0.6 0 -6.839   -0.535 0 -6.691 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -6.564   -0.572 0 -6.428   -0.64 0 -6.495 LAYER guardian_hull_side
+QUAD ld_black -0.811 0 -6.582   -0.535 0 -6.691   -0.436 0 -6.564   -0.64 0 -6.495 LAYER guardian_hull_side
+TRI ld_black -1 0.227 -6.612   -0.968 0.166 -6.741   -0.909 0.166 -6.598 LAYER guardian_hull_side
+QUAD ld_black -1.139 0.333 -6.591   -1.178 0.333 -6.684   -0.968 0.166 -6.741   -1 0.227 -6.612 LAYER guardian_hull_side
+QUAD ld_black -1 0.464 -6.612   -1.189 0.464 -6.582   -1.139 0.333 -6.591   -1 0.227 -6.612 LAYER guardian_hull_side
+QUAD ld_black -0.425 0.675 -6.264   -0.22 0.675 -6.179   -0.161 0.514 -6.4   -0.309 0.513 -6.465 LAYER guardian_hull_side
+QUAD ld_black -0.309 0.513 -6.465   -0.436 0.512 -6.564   -0.601 0.675 -6.399   -0.425 0.675 -6.264 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.625 -5.71   -0.913 1.625 -5.42   -0.844 1.625 -5.539   -1.193 1.625 -5.807 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.625 -5.42   -0.472 1.625 -5.237   -0.437 1.625 -5.37   -0.844 1.625 -5.539 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.625 -5.237   0 1.625 -5.175   0 1.625 -5.312   -0.437 1.625 -5.37 LAYER guardian_hull_side
+QUAD ld_black -1.255 1.3 -5.745   -0.888 1.3 -5.463   -0.913 1.3 -5.42   -1.29 1.3 -5.71 LAYER guardian_hull_side
+QUAD ld_black -0.888 1.3 -5.463   -0.459 1.3 -5.285   -0.472 1.3 -5.237   -0.913 1.3 -5.42 LAYER guardian_hull_side
+QUAD ld_black -0.459 1.3 -5.285   0 1.3 -5.225   0 1.3 -5.175   -0.472 1.3 -5.237 LAYER guardian_hull_side
+QUAD ld_black -0.46 0.464 -5.727   -0.368 0.517 -5.627   -0.711 0.517 -5.769   -0.682 0.464 -5.819 LAYER guardian_hull_side
+TRI ld_black -0.316 0.333 -5.822   -0.418 0.378 -5.811   -0.409 0.333 -5.861 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -5.822   -0.368 0.517 -5.627   -0.46 0.464 -5.727   -0.418 0.378 -5.811 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -5.995   -0.965 0.464 -6.035   -0.682 0.464 -5.819   -0.711 0.517 -5.769 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -6.094   -0.418 0 -6.189   -0.161 0 -6.4   -0.259 0 -6.034 LAYER guardian_hull_side
+QUAD ld_black 0 0 -6.375   0 0 -6   -0.259 0 -6.034   -0.161 0 -6.4 LAYER guardian_hull_side
+QUAD ld_black -0.682 0.464 -5.819   -0.965 0.464 -6.035   -0.418 0.464 -5.811   -0.46 0.464 -5.727 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -0.388 0.464 -6   -0.418 0.464 -5.811 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -0.418 0.464 -6.189   -0.388 0.464 -6 LAYER guardian_hull_side
+TRI ld_black -0.965 0.464 -6.035   -0.505 0.464 -6.36   -0.418 0.464 -6.189 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -6.189   -0.505 0.464 -6.36   -0.505 0 -6.36   -0.418 0 -6.189 LAYER guardian_hull_side
+QUAD ld_black -0.402 0.166 -6.091   -0.418 0.464 -6.189   -0.418 0 -6.189   -0.402 0 -6.094 LAYER guardian_hull_side
+QUAD ld_black -0.418 0.464 -6.189   -0.402 0.166 -6.091   -0.388 0.227 -6   -0.388 0.464 -6 LAYER guardian_hull_side
+QUAD ld_black -0.436 0 -6.564   -0.436 0.512 -6.564   -0.309 0.513 -6.465   -0.309 0 -6.465 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -6.4   -0.161 0 -6.4   -0.309 0 -6.465   -0.309 0.513 -6.465 LAYER guardian_hull_side
+QUAD ld_black -0.161 0 -6.4   -0.161 0.514 -6.4   0 0.518 -6.375   0 0 -6.375 LAYER guardian_hull_side
+TRI ld_black -0.418 0.378 -5.811   -0.46 0.464 -5.727   -0.418 0.464 -5.811 LAYER guardian_hull_side
+QUAD ld_black -0.402 0 -6.094   -0.259 0 -6.034   -0.259 0.166 -6.032   -0.402 0.166 -6.091 LAYER guardian_hull_side
+QUAD ld_black -0.259 0 -6.034   0 0 -6   0 0.166 -5.998   -0.259 0.166 -6.032 LAYER guardian_hull_side
+QUAD ld_black -0.259 0.166 -6.032   0 0.166 -5.998   0 0.333 -5.78   -0.316 0.333 -5.822 LAYER guardian_hull_side
+QUAD ld_black -0.316 0.333 -5.822   0 0.333 -5.78   0 0.517 -5.578   -0.368 0.517 -5.627 LAYER guardian_hull_side
+QUAD ld_black -1.005 0.517 -5.995   -0.711 0.517 -5.769   -0.803 0.718 -5.608   -1.136 0.718 -5.864 LAYER guardian_hull_side
+QUAD ld_black -0.711 0.517 -5.769   -0.368 0.517 -5.627   -0.416 0.718 -5.448   -0.803 0.718 -5.608 LAYER guardian_hull_side
+QUAD ld_black -0.368 0.517 -5.627   0 0.517 -5.578   0 0.718 -5.393   -0.416 0.718 -5.448 LAYER guardian_hull_side
+QUAD ld_black -1.136 0.718 -5.864   -0.803 0.718 -5.608   -0.887 0.934 -5.464   -1.254 0.934 -5.746 LAYER guardian_hull_side
+QUAD ld_black -0.803 0.718 -5.608   -0.416 0.718 -5.448   -0.459 0.934 -5.286   -0.887 0.934 -5.464 LAYER guardian_hull_side
+QUAD ld_black -0.416 0.718 -5.448   0 0.718 -5.393   0 0.934 -5.226   -0.459 0.934 -5.286 LAYER guardian_hull_side
+QUAD ld_black -1.254 0.934 -5.746   -0.887 0.934 -5.464   -0.888 1.3 -5.463   -1.255 1.3 -5.745 LAYER guardian_hull_side
+QUAD ld_black -0.887 0.934 -5.464   -0.459 0.934 -5.286   -0.459 1.3 -5.285   -0.888 1.3 -5.463 LAYER guardian_hull_side
+QUAD ld_black -0.459 0.934 -5.286   0 0.934 -5.226   0 1.3 -5.225   -0.459 1.3 -5.285 LAYER guardian_hull_side
+QUAD ld_black -1.29 1.3 -5.71   -0.913 1.3 -5.42   -0.913 1.625 -5.42   -1.29 1.625 -5.71 LAYER guardian_hull_side
+QUAD ld_black -0.913 1.3 -5.42   -0.472 1.3 -5.237   -0.472 1.625 -5.237   -0.913 1.625 -5.42 LAYER guardian_hull_side
+QUAD ld_black -0.472 1.3 -5.237   0 1.3 -5.175   0 1.625 -5.175   -0.472 1.625 -5.237 LAYER guardian_hull_side
+QUAD ld_black -1.193 1.625 -5.807   -0.844 1.625 -5.539   -0.675 1.175 -5.831   -0.955 1.175 -6.045 LAYER guardian_hull_side
+QUAD ld_black -0.844 1.625 -5.539   -0.437 1.625 -5.37   -0.349 1.175 -5.696   -0.675 1.175 -5.831 LAYER guardian_hull_side
+QUAD ld_black -0.437 1.625 -5.37   0 1.625 -5.312   0 1.175 -5.65   -0.349 1.175 -5.696 LAYER guardian_hull_side
+QUAD ld_black -0.955 1.175 -6.045   -0.675 1.175 -5.831   -0.55 0.9 -6.047   -0.778 0.9 -6.222 LAYER guardian_hull_side
+QUAD ld_black -0.675 1.175 -5.831   -0.349 1.175 -5.696   -0.285 0.9 -5.937   -0.55 0.9 -6.047 LAYER guardian_hull_side
+QUAD ld_black -0.349 1.175 -5.696   0 1.175 -5.65   0 0.9 -5.9   -0.285 0.9 -5.937 LAYER guardian_hull_side
+QUAD ld_black -0.778 0.9 -6.222   -0.55 0.9 -6.047   -0.425 0.675 -6.264   -0.601 0.675 -6.399 LAYER guardian_hull_side
+QUAD ld_black -0.22 0.675 -6.179   -0.425 0.675 -6.264   -0.55 0.9 -6.047   -0.285 0.9 -5.937 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -6.15   -0.22 0.675 -6.179   -0.285 0.9 -5.937   0 0.9 -5.9 LAYER guardian_hull_side
+QUAD ld_black -0.161 0.514 -6.4   -0.22 0.675 -6.179   0 0.675 -6.15   0 0.518 -6.375 LAYER guardian_hull_side
+TRI ld_black -0.572 0.464 -6.428   -0.505 0.464 -6.36   -0.965 0.464 -6.035 LAYER guardian_hull_side
+QUAD ld_black -0.572 0 -6.428   -0.505 0 -6.36   -0.505 0.464 -6.36   -0.572 0.464 -6.428 LAYER guardian_hull_side
+TRI ld_black -0.409 0.333 -5.861   -0.418 0.378 -5.811   -0.418 0.464 -5.811 LAYER guardian_hull_side
+TRI ld_black -0.418 0 -6.189   -0.309 0 -6.465   -0.161 0 -6.4 LAYER guardian_hull_side
+TRI ld_black -0.436 0 -6.564   -0.505 0 -6.36   -0.572 0 -6.428 LAYER guardian_hull_side
+QUAD ld_black -0.418 0 -6.189   -0.505 0 -6.36   -0.436 0 -6.564   -0.309 0 -6.465 LAYER guardian_hull_side
+TRI ld_black -0.388 0.227 -6   -0.402 0.166 -6.091   -0.259 0.166 -6.032 LAYER guardian_hull_side
+QUAD ld_black -0.409 0.333 -5.861   -0.388 0.227 -6   -0.259 0.166 -6.032   -0.316 0.333 -5.822 LAYER guardian_hull_side
+QUAD ld_black -0.388 0.464 -6   -0.388 0.227 -6   -0.409 0.333 -5.861   -0.418 0.464 -5.811 LAYER guardian_hull_side
+QUAD ld_black 0.425 0.675 -6.264   0.309 0.513 -6.465   0.161 0.514 -6.4   0.22 0.675 -6.179 LAYER guardian_hull_side
+QUAD ld_black 0.309 0.513 -6.465   0.425 0.675 -6.264   0.601 0.675 -6.399   0.436 0.512 -6.564 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -5.71   1.193 1.625 -5.807   0.844 1.625 -5.539   0.913 1.625 -5.42 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.625 -5.42   0.844 1.625 -5.539   0.437 1.625 -5.37   0.472 1.625 -5.237 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.625 -5.237   0.437 1.625 -5.37   0 1.625 -5.312   0 1.625 -5.175 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -5.745   1.29 1.3 -5.71   0.913 1.3 -5.42   0.888 1.3 -5.463 LAYER guardian_hull_side
+QUAD ld_black 0.888 1.3 -5.463   0.913 1.3 -5.42   0.472 1.3 -5.237   0.459 1.3 -5.285 LAYER guardian_hull_side
+QUAD ld_black 0.459 1.3 -5.285   0.472 1.3 -5.237   0 1.3 -5.175   0 1.3 -5.225 LAYER guardian_hull_side
+QUAD ld_black 0.46 0.464 -5.727   0.682 0.464 -5.819   0.711 0.517 -5.769   0.368 0.517 -5.627 LAYER guardian_hull_side
+TRI ld_black 0.316 0.333 -5.822   0.409 0.333 -5.861   0.418 0.378 -5.811 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -5.822   0.418 0.378 -5.811   0.46 0.464 -5.727   0.368 0.517 -5.627 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -5.995   0.711 0.517 -5.769   0.682 0.464 -5.819   0.965 0.464 -6.035 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -6.094   0.259 0 -6.034   0.161 0 -6.4   0.418 0 -6.189 LAYER guardian_hull_side
+QUAD ld_black 0 0 -6.375   0.161 0 -6.4   0.259 0 -6.034   0 0 -6 LAYER guardian_hull_side
+QUAD ld_black 0.682 0.464 -5.819   0.46 0.464 -5.727   0.418 0.464 -5.811   0.965 0.464 -6.035 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   0.418 0.464 -5.811   0.388 0.464 -6 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   0.388 0.464 -6   0.418 0.464 -6.189 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   0.418 0.464 -6.189   0.505 0.464 -6.36 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -6.189   0.418 0 -6.189   0.505 0 -6.36   0.505 0.464 -6.36 LAYER guardian_hull_side
+QUAD ld_black 0.402 0.166 -6.091   0.402 0 -6.094   0.418 0 -6.189   0.418 0.464 -6.189 LAYER guardian_hull_side
+QUAD ld_black 0.418 0.464 -6.189   0.388 0.464 -6   0.388 0.227 -6   0.402 0.166 -6.091 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -6.564   0.309 0 -6.465   0.309 0.513 -6.465   0.436 0.512 -6.564 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -6.4   0.309 0.513 -6.465   0.309 0 -6.465   0.161 0 -6.4 LAYER guardian_hull_side
+QUAD ld_black 0.161 0 -6.4   0 0 -6.375   0 0.518 -6.375   0.161 0.514 -6.4 LAYER guardian_hull_side
+TRI ld_black 0.418 0.378 -5.811   0.418 0.464 -5.811   0.46 0.464 -5.727 LAYER guardian_hull_side
+QUAD ld_black 0.402 0 -6.094   0.402 0.166 -6.091   0.259 0.166 -6.032   0.259 0 -6.034 LAYER guardian_hull_side
+QUAD ld_black 0.259 0 -6.034   0.259 0.166 -6.032   0 0.166 -5.998   0 0 -6 LAYER guardian_hull_side
+QUAD ld_black 0.259 0.166 -6.032   0.316 0.333 -5.822   0 0.333 -5.78   0 0.166 -5.998 LAYER guardian_hull_side
+QUAD ld_black 0.316 0.333 -5.822   0.368 0.517 -5.627   0 0.517 -5.578   0 0.333 -5.78 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -5.995   1.136 0.718 -5.864   0.803 0.718 -5.608   0.711 0.517 -5.769 LAYER guardian_hull_side
+QUAD ld_black 0.711 0.517 -5.769   0.803 0.718 -5.608   0.416 0.718 -5.448   0.368 0.517 -5.627 LAYER guardian_hull_side
+QUAD ld_black 0.368 0.517 -5.627   0.416 0.718 -5.448   0 0.718 -5.393   0 0.517 -5.578 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -5.864   1.254 0.934 -5.746   0.887 0.934 -5.464   0.803 0.718 -5.608 LAYER guardian_hull_side
+QUAD ld_black 0.803 0.718 -5.608   0.887 0.934 -5.464   0.459 0.934 -5.286   0.416 0.718 -5.448 LAYER guardian_hull_side
+QUAD ld_black 0.416 0.718 -5.448   0.459 0.934 -5.286   0 0.934 -5.226   0 0.718 -5.393 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -5.746   1.255 1.3 -5.745   0.888 1.3 -5.463   0.887 0.934 -5.464 LAYER guardian_hull_side
+QUAD ld_black 0.887 0.934 -5.464   0.888 1.3 -5.463   0.459 1.3 -5.285   0.459 0.934 -5.286 LAYER guardian_hull_side
+QUAD ld_black 0.459 0.934 -5.286   0.459 1.3 -5.285   0 1.3 -5.225   0 0.934 -5.226 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -5.71   1.29 1.625 -5.71   0.913 1.625 -5.42   0.913 1.3 -5.42 LAYER guardian_hull_side
+QUAD ld_black 0.913 1.3 -5.42   0.913 1.625 -5.42   0.472 1.625 -5.237   0.472 1.3 -5.237 LAYER guardian_hull_side
+QUAD ld_black 0.472 1.3 -5.237   0.472 1.625 -5.237   0 1.625 -5.175   0 1.3 -5.175 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -5.807   0.955 1.175 -6.045   0.675 1.175 -5.831   0.844 1.625 -5.539 LAYER guardian_hull_side
+QUAD ld_black 0.844 1.625 -5.539   0.675 1.175 -5.831   0.349 1.175 -5.696   0.437 1.625 -5.37 LAYER guardian_hull_side
+QUAD ld_black 0.437 1.625 -5.37   0.349 1.175 -5.696   0 1.175 -5.65   0 1.625 -5.312 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -6.045   0.778 0.9 -6.222   0.55 0.9 -6.047   0.675 1.175 -5.831 LAYER guardian_hull_side
+QUAD ld_black 0.675 1.175 -5.831   0.55 0.9 -6.047   0.285 0.9 -5.937   0.349 1.175 -5.696 LAYER guardian_hull_side
+QUAD ld_black 0.349 1.175 -5.696   0.285 0.9 -5.937   0 0.9 -5.9   0 1.175 -5.65 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -6.222   0.601 0.675 -6.399   0.425 0.675 -6.264   0.55 0.9 -6.047 LAYER guardian_hull_side
+QUAD ld_black 0.22 0.675 -6.179   0.285 0.9 -5.937   0.55 0.9 -6.047   0.425 0.675 -6.264 LAYER guardian_hull_side
+QUAD ld_black 0 0.675 -6.15   0 0.9 -5.9   0.285 0.9 -5.937   0.22 0.675 -6.179 LAYER guardian_hull_side
+QUAD ld_black 0.161 0.514 -6.4   0 0.518 -6.375   0 0.675 -6.15   0.22 0.675 -6.179 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -6.428   0.965 0.464 -6.035   0.505 0.464 -6.36 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -6.428   0.572 0.464 -6.428   0.505 0.464 -6.36   0.505 0 -6.36 LAYER guardian_hull_side
+TRI ld_black 0.409 0.333 -5.861   0.418 0.464 -5.811   0.418 0.378 -5.811 LAYER guardian_hull_side
+TRI ld_black 0.418 0 -6.189   0.161 0 -6.4   0.309 0 -6.465 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -6.564   0.572 0 -6.428   0.505 0 -6.36 LAYER guardian_hull_side
+QUAD ld_black 0.418 0 -6.189   0.309 0 -6.465   0.436 0 -6.564   0.505 0 -6.36 LAYER guardian_hull_side
+TRI ld_black 0.388 0.227 -6   0.259 0.166 -6.032   0.402 0.166 -6.091 LAYER guardian_hull_side
+QUAD ld_black 0.409 0.333 -5.861   0.316 0.333 -5.822   0.259 0.166 -6.032   0.388 0.227 -6 LAYER guardian_hull_side
+QUAD ld_black 0.388 0.464 -6   0.418 0.464 -5.811   0.409 0.333 -5.861   0.388 0.227 -6 LAYER guardian_hull_side
+QUAD ld_black 0.736 0.675 -6.575   0.821 0.675 -6.78   0.6 0.514 -6.839   0.535 0.513 -6.691 LAYER guardian_hull_side
+QUAD ld_black 0.535 0.513 -6.691   0.436 0.512 -6.564   0.601 0.675 -6.399   0.736 0.675 -6.575 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -5.71   1.58 1.625 -6.087   1.461 1.625 -6.156   1.193 1.625 -5.807 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.625 -6.087   1.763 1.625 -6.528   1.63 1.625 -6.563   1.461 1.625 -6.156 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.625 -6.528   1.825 1.625 -7   1.688 1.625 -7   1.63 1.625 -6.563 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -5.745   1.537 1.3 -6.112   1.58 1.3 -6.087   1.29 1.3 -5.71 LAYER guardian_hull_side
+QUAD ld_black 1.537 1.3 -6.112   1.715 1.3 -6.541   1.763 1.3 -6.528   1.58 1.3 -6.087 LAYER guardian_hull_side
+QUAD ld_black 1.715 1.3 -6.541   1.775 1.3 -7   1.825 1.3 -7   1.763 1.3 -6.528 LAYER guardian_hull_side
+QUAD ld_black 1.273 0.464 -6.54   1.373 0.517 -6.632   1.231 0.517 -6.289   1.181 0.464 -6.318 LAYER guardian_hull_side
+TRI ld_black 1.178 0.333 -6.684   1.189 0.378 -6.582   1.139 0.333 -6.591 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -6.684   1.373 0.517 -6.632   1.273 0.464 -6.54   1.189 0.378 -6.582 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -5.995   0.965 0.464 -6.035   1.181 0.464 -6.318   1.231 0.517 -6.289 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -6.598   0.811 0 -6.582   0.6 0 -6.839   0.966 0 -6.741 LAYER guardian_hull_side
+QUAD ld_black 0.625 0 -7   1 0 -7   0.966 0 -6.741   0.6 0 -6.839 LAYER guardian_hull_side
+QUAD ld_black 1.181 0.464 -6.318   0.965 0.464 -6.035   1.189 0.464 -6.582   1.273 0.464 -6.54 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   1 0.464 -6.612   1.189 0.464 -6.582 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   0.811 0.464 -6.582   1 0.464 -6.612 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -6.035   0.64 0.464 -6.495   0.811 0.464 -6.582 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -6.582   0.64 0.464 -6.495   0.64 0 -6.495   0.811 0 -6.582 LAYER guardian_hull_side
+QUAD ld_black 0.909 0.166 -6.598   0.811 0.464 -6.582   0.811 0 -6.582   0.906 0 -6.598 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -6.582   0.909 0.166 -6.598   1 0.227 -6.612   1 0.464 -6.612 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -6.564   0.436 0.512 -6.564   0.535 0.513 -6.691   0.535 0 -6.691 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -6.839   0.6 0 -6.839   0.535 0 -6.691   0.535 0.513 -6.691 LAYER guardian_hull_side
+QUAD ld_black 0.6 0 -6.839   0.6 0.514 -6.839   0.625 0.518 -7   0.625 0 -7 LAYER guardian_hull_side
+TRI ld_black 1.189 0.378 -6.582   1.273 0.464 -6.54   1.189 0.464 -6.582 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -6.598   0.966 0 -6.741   0.968 0.166 -6.741   0.909 0.166 -6.598 LAYER guardian_hull_side
+QUAD ld_black 0.966 0 -6.741   1 0 -7   1.002 0.166 -7   0.968 0.166 -6.741 LAYER guardian_hull_side
+QUAD ld_black 0.968 0.166 -6.741   1.002 0.166 -7   1.22 0.333 -7   1.178 0.333 -6.684 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -6.684   1.22 0.333 -7   1.422 0.517 -7   1.373 0.517 -6.632 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -5.995   1.231 0.517 -6.289   1.392 0.718 -6.197   1.136 0.718 -5.864 LAYER guardian_hull_side
+QUAD ld_black 1.231 0.517 -6.289   1.373 0.517 -6.632   1.552 0.718 -6.584   1.392 0.718 -6.197 LAYER guardian_hull_side
+QUAD ld_black 1.373 0.517 -6.632   1.422 0.517 -7   1.607 0.718 -7   1.552 0.718 -6.584 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -5.864   1.392 0.718 -6.197   1.536 0.934 -6.113   1.254 0.934 -5.746 LAYER guardian_hull_side
+QUAD ld_black 1.392 0.718 -6.197   1.552 0.718 -6.584   1.714 0.934 -6.541   1.536 0.934 -6.113 LAYER guardian_hull_side
+QUAD ld_black 1.552 0.718 -6.584   1.607 0.718 -7   1.774 0.934 -7   1.714 0.934 -6.541 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -5.746   1.536 0.934 -6.113   1.537 1.3 -6.112   1.255 1.3 -5.745 LAYER guardian_hull_side
+QUAD ld_black 1.536 0.934 -6.113   1.714 0.934 -6.541   1.715 1.3 -6.541   1.537 1.3 -6.112 LAYER guardian_hull_side
+QUAD ld_black 1.714 0.934 -6.541   1.774 0.934 -7   1.775 1.3 -7   1.715 1.3 -6.541 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -5.71   1.58 1.3 -6.087   1.58 1.625 -6.087   1.29 1.625 -5.71 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.3 -6.087   1.763 1.3 -6.528   1.763 1.625 -6.528   1.58 1.625 -6.087 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.3 -6.528   1.825 1.3 -7   1.825 1.625 -7   1.763 1.625 -6.528 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -5.807   1.461 1.625 -6.156   1.169 1.175 -6.325   0.955 1.175 -6.045 LAYER guardian_hull_side
+QUAD ld_black 1.461 1.625 -6.156   1.63 1.625 -6.563   1.304 1.175 -6.651   1.169 1.175 -6.325 LAYER guardian_hull_side
+QUAD ld_black 1.63 1.625 -6.563   1.688 1.625 -7   1.35 1.175 -7   1.304 1.175 -6.651 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -6.045   1.169 1.175 -6.325   0.953 0.9 -6.45   0.778 0.9 -6.222 LAYER guardian_hull_side
+QUAD ld_black 1.169 1.175 -6.325   1.304 1.175 -6.651   1.063 0.9 -6.715   0.953 0.9 -6.45 LAYER guardian_hull_side
+QUAD ld_black 1.304 1.175 -6.651   1.35 1.175 -7   1.1 0.9 -7   1.063 0.9 -6.715 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -6.222   0.953 0.9 -6.45   0.736 0.675 -6.575   0.601 0.675 -6.399 LAYER guardian_hull_side
+QUAD ld_black 0.821 0.675 -6.78   0.736 0.675 -6.575   0.953 0.9 -6.45   1.063 0.9 -6.715 LAYER guardian_hull_side
+QUAD ld_black 0.85 0.675 -7   0.821 0.675 -6.78   1.063 0.9 -6.715   1.1 0.9 -7 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -6.839   0.821 0.675 -6.78   0.85 0.675 -7   0.625 0.518 -7 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -6.428   0.64 0.464 -6.495   0.965 0.464 -6.035 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -6.428   0.64 0 -6.495   0.64 0.464 -6.495   0.572 0.464 -6.428 LAYER guardian_hull_side
+TRI ld_black 1.139 0.333 -6.591   1.189 0.378 -6.582   1.189 0.464 -6.582 LAYER guardian_hull_side
+TRI ld_black 0.811 0 -6.582   0.535 0 -6.691   0.6 0 -6.839 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -6.564   0.64 0 -6.495   0.572 0 -6.428 LAYER guardian_hull_side
+QUAD ld_black 0.811 0 -6.582   0.64 0 -6.495   0.436 0 -6.564   0.535 0 -6.691 LAYER guardian_hull_side
+TRI ld_black 1 0.227 -6.612   0.909 0.166 -6.598   0.968 0.166 -6.741 LAYER guardian_hull_side
+QUAD ld_black 1.139 0.333 -6.591   1 0.227 -6.612   0.968 0.166 -6.741   1.178 0.333 -6.684 LAYER guardian_hull_side
+QUAD ld_black 1 0.464 -6.612   1 0.227 -6.612   1.139 0.333 -6.591   1.189 0.464 -6.582 LAYER guardian_hull_side
+QUAD ld_black 0.736 0.675 -7.425   0.535 0.513 -7.309   0.6 0.514 -7.161   0.821 0.675 -7.22 LAYER guardian_hull_side
+QUAD ld_black 0.535 0.513 -7.309   0.736 0.675 -7.425   0.601 0.675 -7.601   0.436 0.512 -7.436 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.625 -8.29   1.193 1.625 -8.193   1.461 1.625 -7.844   1.58 1.625 -7.913 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.625 -7.913   1.461 1.625 -7.844   1.63 1.625 -7.437   1.763 1.625 -7.472 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.625 -7.472   1.63 1.625 -7.437   1.688 1.625 -7   1.825 1.625 -7 LAYER guardian_hull_side
+QUAD ld_black 1.255 1.3 -8.255   1.29 1.3 -8.29   1.58 1.3 -7.913   1.537 1.3 -7.888 LAYER guardian_hull_side
+QUAD ld_black 1.537 1.3 -7.888   1.58 1.3 -7.913   1.763 1.3 -7.472   1.715 1.3 -7.459 LAYER guardian_hull_side
+QUAD ld_black 1.715 1.3 -7.459   1.763 1.3 -7.472   1.825 1.3 -7   1.775 1.3 -7 LAYER guardian_hull_side
+QUAD ld_black 1.273 0.464 -7.46   1.181 0.464 -7.682   1.231 0.517 -7.711   1.373 0.517 -7.368 LAYER guardian_hull_side
+TRI ld_black 1.178 0.333 -7.316   1.139 0.333 -7.409   1.189 0.378 -7.418 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -7.316   1.189 0.378 -7.418   1.273 0.464 -7.46   1.373 0.517 -7.368 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -8.005   1.231 0.517 -7.711   1.181 0.464 -7.682   0.965 0.464 -7.965 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -7.402   0.966 0 -7.259   0.6 0 -7.161   0.811 0 -7.418 LAYER guardian_hull_side
+QUAD ld_black 0.625 0 -7   0.6 0 -7.161   0.966 0 -7.259   1 0 -7 LAYER guardian_hull_side
+QUAD ld_black 1.181 0.464 -7.682   1.273 0.464 -7.46   1.189 0.464 -7.418   0.965 0.464 -7.965 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   1.189 0.464 -7.418   1 0.464 -7.388 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   1 0.464 -7.388   0.811 0.464 -7.418 LAYER guardian_hull_side
+TRI ld_black 0.965 0.464 -7.965   0.811 0.464 -7.418   0.64 0.464 -7.505 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -7.418   0.811 0 -7.418   0.64 0 -7.505   0.64 0.464 -7.505 LAYER guardian_hull_side
+QUAD ld_black 0.909 0.166 -7.402   0.906 0 -7.402   0.811 0 -7.418   0.811 0.464 -7.418 LAYER guardian_hull_side
+QUAD ld_black 0.811 0.464 -7.418   1 0.464 -7.388   1 0.227 -7.388   0.909 0.166 -7.402 LAYER guardian_hull_side
+QUAD ld_black 0.436 0 -7.436   0.535 0 -7.309   0.535 0.513 -7.309   0.436 0.512 -7.436 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -7.161   0.535 0.513 -7.309   0.535 0 -7.309   0.6 0 -7.161 LAYER guardian_hull_side
+QUAD ld_black 0.6 0 -7.161   0.625 0 -7   0.625 0.518 -7   0.6 0.514 -7.161 LAYER guardian_hull_side
+TRI ld_black 1.189 0.378 -7.418   1.189 0.464 -7.418   1.273 0.464 -7.46 LAYER guardian_hull_side
+QUAD ld_black 0.906 0 -7.402   0.909 0.166 -7.402   0.968 0.166 -7.259   0.966 0 -7.259 LAYER guardian_hull_side
+QUAD ld_black 0.966 0 -7.259   0.968 0.166 -7.259   1.002 0.166 -7   1 0 -7 LAYER guardian_hull_side
+QUAD ld_black 0.968 0.166 -7.259   1.178 0.333 -7.316   1.22 0.333 -7   1.002 0.166 -7 LAYER guardian_hull_side
+QUAD ld_black 1.178 0.333 -7.316   1.373 0.517 -7.368   1.422 0.517 -7   1.22 0.333 -7 LAYER guardian_hull_side
+QUAD ld_black 1.005 0.517 -8.005   1.136 0.718 -8.136   1.392 0.718 -7.803   1.231 0.517 -7.711 LAYER guardian_hull_side
+QUAD ld_black 1.231 0.517 -7.711   1.392 0.718 -7.803   1.552 0.718 -7.416   1.373 0.517 -7.368 LAYER guardian_hull_side
+QUAD ld_black 1.373 0.517 -7.368   1.552 0.718 -7.416   1.607 0.718 -7   1.422 0.517 -7 LAYER guardian_hull_side
+QUAD ld_black 1.136 0.718 -8.136   1.254 0.934 -8.254   1.536 0.934 -7.887   1.392 0.718 -7.803 LAYER guardian_hull_side
+QUAD ld_black 1.392 0.718 -7.803   1.536 0.934 -7.887   1.714 0.934 -7.459   1.552 0.718 -7.416 LAYER guardian_hull_side
+QUAD ld_black 1.552 0.718 -7.416   1.714 0.934 -7.459   1.774 0.934 -7   1.607 0.718 -7 LAYER guardian_hull_side
+QUAD ld_black 1.254 0.934 -8.254   1.255 1.3 -8.255   1.537 1.3 -7.888   1.536 0.934 -7.887 LAYER guardian_hull_side
+QUAD ld_black 1.536 0.934 -7.887   1.537 1.3 -7.888   1.715 1.3 -7.459   1.714 0.934 -7.459 LAYER guardian_hull_side
+QUAD ld_black 1.714 0.934 -7.459   1.715 1.3 -7.459   1.775 1.3 -7   1.774 0.934 -7 LAYER guardian_hull_side
+QUAD ld_black 1.29 1.3 -8.29   1.29 1.625 -8.29   1.58 1.625 -7.913   1.58 1.3 -7.913 LAYER guardian_hull_side
+QUAD ld_black 1.58 1.3 -7.913   1.58 1.625 -7.913   1.763 1.625 -7.472   1.763 1.3 -7.472 LAYER guardian_hull_side
+QUAD ld_black 1.763 1.3 -7.472   1.763 1.625 -7.472   1.825 1.625 -7   1.825 1.3 -7 LAYER guardian_hull_side
+QUAD ld_black 1.193 1.625 -8.193   0.955 1.175 -7.955   1.169 1.175 -7.675   1.461 1.625 -7.844 LAYER guardian_hull_side
+QUAD ld_black 1.461 1.625 -7.844   1.169 1.175 -7.675   1.304 1.175 -7.349   1.63 1.625 -7.437 LAYER guardian_hull_side
+QUAD ld_black 1.63 1.625 -7.437   1.304 1.175 -7.349   1.35 1.175 -7   1.688 1.625 -7 LAYER guardian_hull_side
+QUAD ld_black 0.955 1.175 -7.955   0.778 0.9 -7.778   0.953 0.9 -7.55   1.169 1.175 -7.675 LAYER guardian_hull_side
+QUAD ld_black 1.169 1.175 -7.675   0.953 0.9 -7.55   1.063 0.9 -7.285   1.304 1.175 -7.349 LAYER guardian_hull_side
+QUAD ld_black 1.304 1.175 -7.349   1.063 0.9 -7.285   1.1 0.9 -7   1.35 1.175 -7 LAYER guardian_hull_side
+QUAD ld_black 0.778 0.9 -7.778   0.601 0.675 -7.601   0.736 0.675 -7.425   0.953 0.9 -7.55 LAYER guardian_hull_side
+QUAD ld_black 0.821 0.675 -7.22   1.063 0.9 -7.285   0.953 0.9 -7.55   0.736 0.675 -7.425 LAYER guardian_hull_side
+QUAD ld_black 0.85 0.675 -7   1.1 0.9 -7   1.063 0.9 -7.285   0.821 0.675 -7.22 LAYER guardian_hull_side
+QUAD ld_black 0.6 0.514 -7.161   0.625 0.518 -7   0.85 0.675 -7   0.821 0.675 -7.22 LAYER guardian_hull_side
+TRI ld_black 0.572 0.464 -7.572   0.965 0.464 -7.965   0.64 0.464 -7.505 LAYER guardian_hull_side
+QUAD ld_black 0.572 0 -7.572   0.572 0.464 -7.572   0.64 0.464 -7.505   0.64 0 -7.505 LAYER guardian_hull_side
+TRI ld_black 1.139 0.333 -7.409   1.189 0.464 -7.418   1.189 0.378 -7.418 LAYER guardian_hull_side
+TRI ld_black 0.811 0 -7.418   0.6 0 -7.161   0.535 0 -7.309 LAYER guardian_hull_side
+TRI ld_black 0.436 0 -7.436   0.572 0 -7.572   0.64 0 -7.505 LAYER guardian_hull_side
+QUAD ld_black 0.811 0 -7.418   0.535 0 -7.309   0.436 0 -7.436   0.64 0 -7.505 LAYER guardian_hull_side
+TRI ld_black 1 0.227 -7.388   0.968 0.166 -7.259   0.909 0.166 -7.402 LAYER guardian_hull_side
+QUAD ld_black 1.139 0.333 -7.409   1.178 0.333 -7.316   0.968 0.166 -7.259   1 0.227 -7.388 LAYER guardian_hull_side
+QUAD ld_black 1 0.464 -7.388   1.189 0.464 -7.418   1.139 0.333 -7.409   1 0.227 -7.388 LAYER guardian_hull_side
+

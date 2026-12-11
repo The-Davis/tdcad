@@ -879,7 +879,7 @@ public sealed class ModelRegistry
                 },
                 LengthNotes =
                     "Aerodynamically modernized TRO 3055 Clan Sabutai Heavy OmniFighter (Combat Flight configuration: " +
-                    "ventral stabilizer fins deployed Ãƒâ€šÃ‚Â±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, " +
+                    "ventral stabilizer fins deployed ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, " +
                     "embedded wing air intakes & radiator louvers). Shares 5 reusable weapon/ordnance submodels in Weapons/ " +
                     "(Nose ER Large Laser, 2x ER PPC, 2x Medium Pulse Laser, 4x Aero Heavy Bombs, 2x AA Missiles) and " +
                     "ships in 4 color variants (ClanRed, ClanTeal, JadeFalcon, Stealth). Authored 1:1 in meters (12.35 m x 12.66 m span x 3.89 m).",
@@ -930,7 +930,7 @@ public sealed class ModelRegistry
                 },
                 LengthNotes =
                     "Aerodynamically modernized Sabutai Heavy OmniFighter (Landed / Parked configuration: " +
-                    "tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up Ãƒâ€šÃ‚Â±96 deg flush against lower-aft fuselage flanks, " +
+                    "tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â±96 deg flush against lower-aft fuselage flanks, " +
                     "semi-transparent bubble canopy hinged open -46 deg exposing backlit MFD/HUD cockpit & pilot). Measures 12.35 m x 12.66 m x 4.35 m parked height.",
                 Submodels =
                 [
@@ -1045,7 +1045,7 @@ public sealed class ModelRegistry
                 },
                 LengthNotes =
                     "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), " +
-                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (Ãƒâ€šÃ‚Â±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
+                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
                     "Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
                 Submodels =
                 [
@@ -3469,7 +3469,7 @@ public sealed class ModelRegistry
                 LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/GigginsAPC at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 1 modular submodel(s). Measures 8.925 m L x 4.425 m W x 4.159 m H.",
                 Submodels =
                 [
-                    "D"
+                    "Driver.tdcad"
                 ]
             },
             new ModelRegistryEntry
@@ -5175,6 +5175,1240 @@ public sealed class ModelRegistry
                     "Wolverine_Chassis.tdcad",
                     "Wolverine_Fin.tdcad",
                     "Wolverine_Cannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "swat_van",
+                DisplayName = "SWAT Hover Van",
+                Role = "Hover Tactical Police Van",
+                RelativeModelPath = "Vehicles/CivVeh_SWAT_Van/SWAT_Van.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.225,
+                HullLengthMeters = 15.225,
+                RawLduLength = 812,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 4.14, 15.225),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover van (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_SWAT_Van/SWAT_Van.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 15.225 m L x 5.25 m W x 4.14 m H.",
+                Submodels =
+                [
+                    "SWATVan_EquipmentCompartment.tdcad",
+                    "SWATVan_TroopCompartment.tdcad",
+                    "SWATVan_DriverCompartment.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "kiyoweafrit_has",
+                DisplayName = "Kiyowe'afrit Hover Assault Skiff",
+                Role = "Hover Assault Skiff",
+                RelativeModelPath = "Vehicles/Kiyowe'afrit_HAS/Kiyowe'afrit.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 18.309,
+                HullLengthMeters = 18.309,
+                RawLduLength = 976.48,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.215, 4.415, 18.309),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover assault skiff (Justin Rahn Systems_Ground) imported from Vehicles/Kiyowe'afrit_HAS/Kiyowe'afrit.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 18.309 m L x 7.215 m W x 4.415 m H.",
+                Submodels =
+                [
+                    "Kiyowe'afrit_Chassis_Side.tdcad",
+                    "Kiyowe'afrit_Gun_Secondary.tdcad",
+                    "Kiyowe'afrit_Chassis.tdcad",
+                    "Kiyowe'afrit_Gun_Primary.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "little_joe_at",
+                DisplayName = "Little Joe Towed Anti-Tank Artillery",
+                Role = "Towed Anti-Tank Artillery Trailer",
+                RelativeModelPath = "Vehicles/Little_Joe_AT/LittleJoe.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.081,
+                HullLengthMeters = 8.081,
+                RawLduLength = 430.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(2.25, 4.958, 8.081),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Towed wheeled anti-tank artillery trailer (Justin Rahn Systems_Ground) imported from Vehicles/Little_Joe_AT/LittleJoe.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Substitutes 4150.dat for 4150P104.DAT. Measures 8.081 m L x 2.25 m W x 4.958 m H.",
+                Submodels =
+                [
+                    "LittleJoe_Tire.tdcad",
+                    "LittleJoe_Chassis.tdcad",
+                    "LittleJoe_Barrel.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "risf_crimson_guard",
+                DisplayName = "RISF Crimson Guard",
+                Role = "RISF Elite Guard Infantry",
+                RelativeModelPath = "Characters/RISF_Crimson_Guard/CrimsonGuard.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 1.159,
+                HullLengthMeters = 1.159,
+                RawLduLength = 61.81,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(1.16, 3.613, 1.159),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw character (Justin Rahn Systems_Ground) imported from Characters/RISF_Crimson_Guard/CrimsonGuard.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 1.159 m L x 1.16 m W x 3.613 m H.",
+                Submodels =
+                [
+                    "CrimsonGuard_Torso.tdcad",
+                    "CrimsonGuard_Staff.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "risf_infantry",
+                DisplayName = "RISF Infantry",
+                Role = "RISF Ground Infantry",
+                RelativeModelPath = "Characters/RISF_Infantry/Infantry.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 1.164,
+                HullLengthMeters = 1.164,
+                RawLduLength = 62.08,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(1.101, 2.25, 1.164),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw character (Justin Rahn Systems_Ground) imported from Characters/RISF_Infantry/Infantry.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 1 modular submodel(s). Measures 1.164 m L x 1.101 m W x 2.25 m H.",
+                Submodels =
+                [
+                    "Infantry_Torso.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "risf_infantry_a",
+                DisplayName = "RISF Infantry (Action Pose)",
+                Role = "RISF Ground Infantry",
+                RelativeModelPath = "Characters/RISF_Infantry/Infantry_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 2.198,
+                HullLengthMeters = 2.198,
+                RawLduLength = 117.23,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(1.246, 2.25, 2.198),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw character in action pose with rifle (Justin Rahn Systems_Ground) imported from Characters/RISF_Infantry/Infantry_A.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 2.198 m L x 1.246 m W x 2.25 m H.",
+                Submodels =
+                [
+                    "Infantry_Torso.tdcad",
+                    "Infantry_Rifle.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "risf_marine",
+                DisplayName = "RISF Marine",
+                Role = "RISF Space Marine",
+                RelativeModelPath = "Characters/RISF_Marine/Marine.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 1.051,
+                HullLengthMeters = 1.051,
+                RawLduLength = 56.05,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(1.102, 2.081, 1.051),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw character (Justin Rahn Systems_Ground) imported from Characters/RISF_Marine/Marine.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 1 modular submodel(s). Measures 1.051 m L x 1.102 m W x 2.081 m H.",
+                Submodels =
+                [
+                    "Marine_Torso.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "risf_marine_a",
+                DisplayName = "RISF Marine (Action Pose)",
+                Role = "RISF Space Marine",
+                RelativeModelPath = "Characters/RISF_Marine/Marine_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 1.969,
+                HullLengthMeters = 1.969,
+                RawLduLength = 105.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(1.192, 2.081, 1.969),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw character in action pose with rifle (Justin Rahn Systems_Ground) imported from Characters/RISF_Marine/Marine_A.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 1.969 m L x 1.192 m W x 2.081 m H.",
+                Submodels =
+                [
+                    "Marine_Torso.tdcad",
+                    "Marine_Rifle.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "rec_construction_yard",
+                DisplayName = "REC Construction Yard",
+                Role = "Orbital / Industrial Construction Yard",
+                RelativeModelPath = "Buildings/REC Construction Yard/ConstructionYard.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 66,
+                HullLengthMeters = 66,
+                RawLduLength = 3520,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(75, 9.525, 66),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale REC Construction Yard (Justin Rahn Systems_Buildings) imported from Buildings/REC Construction Yard/ConstructionYard.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Preserves 5 modular submodels. Measures 66 m L x 75 m W x 9.525 m H.",
+                Submodels =
+                [
+                    "CY_Hull_Connector.tdcad",
+                    "CY_Dock_Middle.tdcad",
+                    "CY_Dock_End.tdcad",
+                    "CY_Dock_Hold.tdcad",
+                    "CY_Hull_Tower.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "rec_corporate_factory",
+                DisplayName = "REC Corporate Factory",
+                Role = "Industrial Manufacturing Facility",
+                RelativeModelPath = "Buildings/REC Corporate Factory/Factory.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 54,
+                HullLengthMeters = 54,
+                RawLduLength = 2880,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.5, 4.238, 54),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale REC Corporate Factory (Justin Rahn Systems_Buildings) imported from Buildings/REC Corporate Factory/Factory.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Preserves 5 modular submodels. Measures 54 m L x 13.5 m W x 4.238 m H.",
+                Submodels =
+                [
+                    "Factory_Factory.tdcad",
+                    "Factory_Platform_Landing.tdcad",
+                    "Factory_Top_Piping.tdcad",
+                    "Factory_Dish.tdcad",
+                    "Factory_Top_AirConditioner.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "rec_corporate_headquarters",
+                DisplayName = "REC Corporate Headquarters",
+                Role = "Corporate Command Headquarters",
+                RelativeModelPath = "Buildings/REC Corporate Headquarters/HQ.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 33,
+                HullLengthMeters = 33,
+                RawLduLength = 1760,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(33, 24.863, 33),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale REC Corporate Headquarters (Justin Rahn Systems_Buildings) imported from Buildings/REC Corporate Headquarters/HQ.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Preserves 8 modular submodels. Measures 33 m L x 33 m W x 24.863 m H.",
+                Submodels =
+                [
+                    "HQ_Body_Bottom.tdcad",
+                    "HQ_Body_Arm_A.tdcad",
+                    "HQ_Body_Top.tdcad",
+                    "HQ_Platform_A.tdcad",
+                    "HQ_Body_Dome.tdcad",
+                    "HQ_Platform_B.tdcad",
+                    "HQ_Platform_B_Dish.tdcad",
+                    "HQ_Platform_B_Tower.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "rec_warship_development_center",
+                DisplayName = "REC Warship Development Center",
+                Role = "Warship Design & Assembly Facility",
+                RelativeModelPath = "Buildings/REC Warship Development Center/WDC.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 36,
+                HullLengthMeters = 36,
+                RawLduLength = 1920,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.5, 9.15, 36),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale REC Warship Development Center (Justin Rahn Systems_Buildings) imported from Buildings/REC Warship Development Center/WDC.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Preserves 2 modular submodels. Measures 36 m L x 13.5 m W x 9.15 m H.",
+                Submodels =
+                [
+                    "WDC_Hull_Side.tdcad",
+                    "WDC_Hull_Top.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "spire_of_truth",
+                DisplayName = "Spire of Truth",
+                Role = "Multi-Story Monumental Citadel Tower",
+                RelativeModelPath = "Buildings/Spire of Truth/SpireofTruth.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 30.375,
+                HullLengthMeters = 30.375,
+                RawLduLength = 1620,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(24.75, 49.875, 30.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Spire of Truth (Justin Rahn Systems_Buildings) imported from Buildings/Spire of Truth/SpireofTruth.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Preserves 16 modular submodels. Measures 30.375 m L x 24.75 m W x 49.875 m H.",
+                Submodels =
+                [
+                    "SpireofTruth_FirstFloor.tdcad",
+                    "SpireofTruth_SecondFloor.tdcad",
+                    "SpireofTruth_ThirdFloor.tdcad",
+                    "SpireofTruth_FourthFloor.tdcad",
+                    "SpireofTruth_FifthFloor.tdcad",
+                    "SpireofTruth_SixthFloor.tdcad",
+                    "SpireofTruth_SeventhFloor.tdcad",
+                    "SpireofTruth_TopFloor.tdcad",
+                    "SpireofTruth_FirstFloor_Roof.tdcad",
+                    "SpireofTruth_Pedestal.tdcad",
+                    "SpireofTruth_FirstFloor_WindowFrame.tdcad",
+                    "SpireofTruth_SpiralStairs.tdcad",
+                    "SpireofTruth_Statue.tdcad",
+                    "SpireofTruth_StraightStairs.tdcad",
+                    "SpireofTruth_Flag_A.tdcad",
+                    "SpireofTruth_Flag_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "modular_cafe_corner",
+                DisplayName = "Cafe Corner (Modular Building)",
+                Role = "Commercial Corner Cafe & Hotel",
+                RelativeModelPath = "Buildings/Modular Buildings/Cafe Corner.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.375,
+                HullLengthMeters = 12.375,
+                RawLduLength = 660,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12, 17.025, 12.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LEGO Modular Building imported from Cafe Corner.mpd at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Measures 12.375 m L x 12 m W x 17.025 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "modular_green_grocer",
+                DisplayName = "Green Grocer (Modular Building)",
+                Role = "Urban Grocery & Townhouse",
+                RelativeModelPath = "Buildings/Modular Buildings/Green Grocer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.375,
+                HullLengthMeters = 12.375,
+                RawLduLength = 660,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12, 15.675, 12.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LEGO Modular Building imported from Green Grocer.mpd at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Measures 12.375 m L x 12 m W x 15.675 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "modular_market_street",
+                DisplayName = "Market Street (Modular Building)",
+                Role = "Urban Market & Townhouse",
+                RelativeModelPath = "Buildings/Modular Buildings/Market Street.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.487,
+                HullLengthMeters = 12.487,
+                RawLduLength = 665.97,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.375, 15.375, 12.487),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LEGO Modular Building imported from Market Street.mpd at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Measures 12.487 m L x 12.375 m W x 15.375 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "modular_fire_brigade",
+                DisplayName = "Fire Brigade (Modular Building)",
+                Role = "Urban Fire Station",
+                RelativeModelPath = "Buildings/Modular Buildings/Fire Brigade.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.713,
+                HullLengthMeters = 12.713,
+                RawLduLength = 678.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(16.352, 18.225, 12.713),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LEGO Modular Building imported from Fire Brigade.mpd at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha & existing Buildings). Measures 12.713 m L x 16.352 m W x 18.225 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "neoframe_fighter",
+                DisplayName = "Neoframe Aerospace Fighter",
+                Role = "Aerospace Fighter",
+                RelativeModelPath = "Aircraft/Neoframe/Neoframe.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.95,
+                HullLengthMeters = 13.95,
+                RawLduLength = 744,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(12.033, 3.517, 13.95),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Neoframe aerospace fighter (Andrew Sears) imported from Aircraft/Neoframe/Neoframe.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to F-16 Piranha). Substitutes 3245a.dat for 3245.DAT and preserves 5 modular submodels (Nose, Body, Pilot, MissilePodL, MissilePod). Measures 13.95 m L x 12.033 m W x 3.517 m H.",
+                Submodels =
+                [
+                    "Nose.tdcad",
+                    "Body.tdcad",
+                    "Pilot.tdcad",
+                    "MissilePodL.tdcad",
+                    "MissilePod.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alaska_mk2_carrier",
+                DisplayName = "Alaska Mk II Class Carrier",
+                Role = "Carrier",
+                RelativeModelPath = "Starships/Alaska Mk II Class Carrier/AlaskaMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 660.6,
+                HullLengthMeters = 660.6,
+                RawLduLength = 1330,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(50, 23.2, 133),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 133 CAD units -> 660.6 m overall length x 248.36 m beam x 115.24 m height. Preserves 12 modular submodel(s).",
+                Submodels =
+                [
+                    "AlaskaMkII_Hull_Fighterbay_Bottom_Right.tdcad",
+                    "AlaskaMkII_Hull_Fighterbay_Bottom_Left.tdcad",
+                    "AlaskaMkII_Hull_Center_Bottom.tdcad",
+                    "AlaskaMkII_Hull_Center_Top.tdcad",
+                    "AlaskaMkII_Engine.tdcad",
+                    "AlaskaMkII_Hull_Fighterbay_Top_Right.tdcad",
+                    "AlaskaMkII_Hull_Fighterbay_Top_Left.tdcad",
+                    "AlaskaMkII_Bridge.tdcad",
+                    "AlaskaMkII_NeutronCannon_L.tdcad",
+                    "AlaskaMkII_NeutronCannon_R.tdcad",
+                    "AlaskaMkII_NavalCannon.tdcad",
+                    "AlaskaMkII_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alpha_omega_battleship",
+                DisplayName = "Alpha Omega Class Battleship",
+                Role = "Battleship",
+                RelativeModelPath = "Starships/Alpha Omega Class Battleship/AlphaOmega.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 922.9,
+                HullLengthMeters = 922.9,
+                RawLduLength = 1858.04,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(52, 30.4, 185.804),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 185.804 CAD units -> 922.9 m overall length x 258.29 m beam x 151 m height. Preserves 14 modular submodel(s).",
+                Submodels =
+                [
+                    "AlphaOmega_Engine_Right.tdcad",
+                    "AlphaOmega_Engine_Left.tdcad",
+                    "AlphaOmega_Hull_Middle_Bottom.tdcad",
+                    "AlphaOmega_Hull_Front_Bottom.tdcad",
+                    "AlphaOmega_Hull_Back_Bottom.tdcad",
+                    "AlphaOmega_Hull_Front_Top.tdcad",
+                    "AlphaOmega_Hull_Middle_Top.tdcad",
+                    "AlphaOmega_Hull_Back_Top.tdcad",
+                    "AlphaOmega_Bridge.tdcad",
+                    "AlphaOmega_NeutronCannon.tdcad",
+                    "AlphaOmega_NeutronCannon_L.tdcad",
+                    "AlphaOmega_NeutronCannon_R.tdcad",
+                    "AlphaOmega_Hellgun.tdcad",
+                    "AlphaOmega_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "asclepius_hospital_ship",
+                DisplayName = "Asclepius Class Hospital Ship",
+                Role = "Hospital Ship",
+                RelativeModelPath = "Starships/Asclepius Class Hospital Ship/Asclepius.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 466.9,
+                HullLengthMeters = 466.9,
+                RawLduLength = 940,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(23.2, 20.8, 94),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 94 CAD units -> 466.9 m overall length x 115.24 m beam x 103.32 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "Asclepius_Engine_Left.tdcad",
+                    "Asclepius_Iaso_Dropship.tdcad",
+                    "Asclepius_Hull_Bottom.tdcad",
+                    "Asclepius_Engine_Right.tdcad",
+                    "Asclepius_Hull_Top.tdcad",
+                    "Asclepius_Bridge.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "aztec_mk2_cruiser",
+                DisplayName = "Aztec Mk II Class Cruiser",
+                Role = "Cruiser",
+                RelativeModelPath = "Starships/Aztec Mk II Class Cruiser/AztecMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 573.7,
+                HullLengthMeters = 573.7,
+                RawLduLength = 1154.96,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(20, 26.4, 115.496),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 115.496 CAD units -> 573.7 m overall length x 99.34 m beam x 131.13 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "AztecMkII_Hull_Front_Bottom.tdcad",
+                    "AztecMkII_Hull_Back_Bottom.tdcad",
+                    "AztecMkII_Hull_Back_Top.tdcad",
+                    "AztecMkII_Hull_Front_Top.tdcad",
+                    "AztecMkII_Bridge.tdcad",
+                    "AztecMkII_NeutronCannon_R.tdcad",
+                    "AztecMkII_NeutronCannon_L.tdcad",
+                    "AztecMkII_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bastion_mk2_flagship",
+                DisplayName = "Bastion Mk II Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Bastion Mk II Flagship/BastionMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 887.1,
+                HullLengthMeters = 887.1,
+                RawLduLength = 1786,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(51.6, 39.2, 178.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 178.6 CAD units -> 887.1 m overall length x 256.31 m beam x 194.71 m height. Preserves 14 modular submodel(s).",
+                Submodels =
+                [
+                    "BastionMkII_Hull_Front_Bottom.tdcad",
+                    "BastionMkII_Hull_Side_Right.tdcad",
+                    "BastionMkII_Hull_Side_Left.tdcad",
+                    "BastionMkII_Hull_Front_Top.tdcad",
+                    "BastionMkII_Hull_Rear_Bottom.tdcad",
+                    "BastionMkII_Engine_Right.tdcad",
+                    "BastionMkII_Engine_Left.tdcad",
+                    "BastionMkII_Hull_Rear_Top.tdcad",
+                    "BastionMkII_Bridge.tdcad",
+                    "BastionMkII_NeutronCannon.tdcad",
+                    "BastionMkII_HellGun.tdcad",
+                    "BastionMkII_MassDriver.tdcad",
+                    "BastionMkII_NeutronCannon_A.tdcad",
+                    "BastionMkII_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "broktai_cruiser_destroyer",
+                DisplayName = "Broktai Class Cruiser Destroyer",
+                Role = "Cruiser Destroyer",
+                RelativeModelPath = "Starships/Broktai Class Cruiser Destroyer/Broktai.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 729.7,
+                HullLengthMeters = 729.7,
+                RawLduLength = 1468.98,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(35.2, 33.29, 146.898),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 146.898 CAD units -> 729.7 m overall length x 174.85 m beam x 165.36 m height. Preserves 4 modular submodel(s). Skips missing legacy unofficial part X346.DAT.",
+                Submodels =
+                [
+                    "Broktai_Hull_Side.tdcad",
+                    "Broktai_Hull_Front.tdcad",
+                    "Broktai_Blaster.tdcad",
+                    "Broktai_Blaster_Large.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "caspia_frigate",
+                DisplayName = "Caspia Class Light Attack Frigate",
+                Role = "Light Attack Frigate",
+                RelativeModelPath = "Starships/Caspia Class Light Attack Frigate/Caspia.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 382.5,
+                HullLengthMeters = 382.5,
+                RawLduLength = 770.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(16.462, 12.1, 77.012),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 77.012 CAD units -> 382.5 m overall length x 81.77 m beam x 60.1 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Caspia_Hull_Middle.tdcad",
+                    "Caspia_Hull_Side.tdcad",
+                    "Caspia_Hull_Bottom.tdcad",
+                    "Caspia_Hull_Top.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "cossack_frigate",
+                DisplayName = "Cossack Class Missile Frigate",
+                Role = "Missile Frigate",
+                RelativeModelPath = "Starships/Cossack Class Missile Frigate/Cossack.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 214.6,
+                HullLengthMeters = 214.6,
+                RawLduLength = 432,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10, 10, 43.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 43.2 CAD units -> 214.6 m overall length x 49.67 m beam x 49.67 m height. Preserves 3 modular submodel(s).",
+                Submodels =
+                [
+                    "Cossack_Hull_TopBottom.tdcad",
+                    "Cossack_Hull_Side.tdcad",
+                    "Cossack_Hull_Middle.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "crab_heavy_cruiser",
+                DisplayName = "Crab Class Heavy Cruiser",
+                Role = "Heavy Cruiser",
+                RelativeModelPath = "Starships/Crab Class Heavy Cruiser/Crab.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 708.3,
+                HullLengthMeters = 708.3,
+                RawLduLength = 1426,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(63.68, 59.799, 142.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 142.6 CAD units -> 708.3 m overall length x 316.31 m beam x 297.03 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Crab_Hull_Center.tdcad",
+                    "Crab_Hull_Side_Front.tdcad",
+                    "Crab_Hull_Side_Back.tdcad",
+                    "Crab_Hull_TopBottom.tdcad",
+                    "Crab_Gobori'dogo.tdcad",
+                    "Crab_Bunduki'kubwa.tdcad",
+                    "Crab_Gobori'dogo_R.tdcad",
+                    "Crab_Gobori'dogo_L.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "crawfish_corvette",
+                DisplayName = "Crawfish Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Crawfish Class Corvette/Crawfish.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 205.2,
+                HullLengthMeters = 205.2,
+                RawLduLength = 413.2,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(19.84, 23.2, 41.32),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 41.32 CAD units -> 205.2 m overall length x 98.55 m beam x 115.24 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Crawfish_Hull_Center.tdcad",
+                    "Crawfish_Hull_Side.tdcad",
+                    "Crawfish_Hull_TopBottom.tdcad",
+                    "Crawfish_Gobori'dogo.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "eclipse_flagship",
+                DisplayName = "Eclipse Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Eclipse Flagship/Eclipse.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 657.7,
+                HullLengthMeters = 657.7,
+                RawLduLength = 1324,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(37.6, 24.2, 132.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 132.4 CAD units -> 657.7 m overall length x 186.77 m beam x 120.21 m height. Preserves 9 modular submodel(s).",
+                Submodels =
+                [
+                    "Eclipse_Engine_Right.tdcad",
+                    "Eclipse_Engine_Left.tdcad",
+                    "Eclipse_Hull_Top.tdcad",
+                    "Eclipse_Hull_Bottom.tdcad",
+                    "Eclipse_Bridge.tdcad",
+                    "Eclipse_NeutronCannon.tdcad",
+                    "Eclipse_NeutronCannon_A.tdcad",
+                    "Eclipse_Hellgun.tdcad",
+                    "Eclipse_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "gardien_frigate",
+                DisplayName = "Gardien Class Light Frigate",
+                Role = "Light Frigate",
+                RelativeModelPath = "Starships/Gardien Class Light Frigate/Gardien.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 166.9,
+                HullLengthMeters = 166.9,
+                RawLduLength = 336,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(11.6, 10.8, 33.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 33.6 CAD units -> 166.9 m overall length x 57.62 m beam x 53.65 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Gardien_Hull_Center.tdcad",
+                    "Gardien_Hull_Bottom.tdcad",
+                    "Gardien_Hull_Top.tdcad",
+                    "Gardien_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "grappler_tug",
+                DisplayName = "Grappler Class Tug",
+                Role = "Space Tug",
+                RelativeModelPath = "Starships/Grappler Class Tug/Grappler.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 99.34,
+                HullLengthMeters = 99.34,
+                RawLduLength = 200,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10.4, 18.6, 20),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 20 CAD units -> 99.34 m overall length x 51.66 m beam x 92.39 m height. Preserves 2 modular submodel(s).",
+                Submodels =
+                [
+                    "Grappler_Hull.tdcad",
+                    "Grappler_Arm.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "grappler_tug_open",
+                DisplayName = "Grappler Class Tug (Deployed Arms)",
+                Role = "Space Tug",
+                RelativeModelPath = "Starships/Grappler Class Tug/Grappler_B.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 131.1,
+                HullLengthMeters = 131.1,
+                RawLduLength = 264,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10.4, 17.2, 26.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 26.4 CAD units -> 131.1 m overall length x 51.66 m beam x 85.44 m height. Preserves 2 modular submodel(s).",
+                Submodels =
+                [
+                    "Grappler_Hull.tdcad",
+                    "Grappler_Arm.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "guardian_frigate",
+                DisplayName = "Guardian Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Guardian Class Frigate/Guardian.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 441.1,
+                HullLengthMeters = 441.1,
+                RawLduLength = 888,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(30.8, 15, 88.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 88.8 CAD units -> 441.1 m overall length x 152.99 m beam x 74.51 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "Guardian_Engine_Right.tdcad",
+                    "Guardian_Engine_Left.tdcad",
+                    "Guardian_Hull_Side.tdcad",
+                    "Guardian_Hull_TopBottom.tdcad",
+                    "Guardian_Bridge.tdcad",
+                    "Guardian_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hammerhead_cruiser",
+                DisplayName = "Hammerhead Class Cruiser",
+                Role = "Cruiser",
+                RelativeModelPath = "Starships/Hammerhead Class Cruiser/Hammerhead.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 382.6,
+                HullLengthMeters = 382.6,
+                RawLduLength = 770.25,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(32.8, 20, 77.025),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 77.025 CAD units -> 382.6 m overall length x 162.92 m beam x 99.34 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Hammerhead_Hull_Center.tdcad",
+                    "Hammerhead_Hull_Bottom.tdcad",
+                    "Hammerhead_Hull_Side.tdcad",
+                    "Hammerhead_Hull_Top.tdcad",
+                    "Hammerhead_NavalCannon.tdcad",
+                    "Hammerhead_NeutronCannon_L.tdcad",
+                    "Hammerhead_NeutronCannon_R.tdcad",
+                    "Hammerhead_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "indomitable_mk2_cruiser",
+                DisplayName = "Indomitable Mk II Class Light Cruiser",
+                Role = "Light Cruiser",
+                RelativeModelPath = "Starships/Indomitable Mk II Class Light Cruiser/IndomitableMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 430.2,
+                HullLengthMeters = 430.2,
+                RawLduLength = 866,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(24, 18.4, 86.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 86.6 CAD units -> 430.2 m overall length x 119.21 m beam x 91.4 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "IndomitableMkII_Hull_Top.tdcad",
+                    "IndomitableMkII_Bridge.tdcad",
+                    "IndomitableMkII_Engine.tdcad",
+                    "IndomitableMkII_Hull_Bottom.tdcad",
+                    "IndomitableMkII_NeutronCannon_L.tdcad",
+                    "IndomitableMkII_NeutronCannon_R.tdcad",
+                    "IndomitableMkII_NeutronCannon.tdcad",
+                    "IndomitableMkII_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alien_mothership",
+                DisplayName = "Mothership",
+                Role = "Alien Mothership",
+                RelativeModelPath = "Starships/Mothership/Mothership.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1701.8,
+                HullLengthMeters = 1701.8,
+                RawLduLength = 3426,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(103.415, 79.2, 342.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 342.6 CAD units -> 1701.8 m overall length x 513.68 m beam x 393.4 m height. Preserves 13 modular submodel(s). Skips missing legacy unofficial part X377.DAT.",
+                Submodels =
+                [
+                    "Mothership_Hull_Center.tdcad",
+                    "Mothership_Shrimp.tdcad",
+                    "Mothership_Hull_Side_Mid.tdcad",
+                    "Mothership_Hull_Side_Front.tdcad",
+                    "Mothership_Hull_Side_Back.tdcad",
+                    "Mothership_Hull_Mid_B.tdcad",
+                    "Mothership_Hull_Mid_A.tdcad",
+                    "Mothership_Hull_TopBottom.tdcad",
+                    "Mothership_Gobori'dogo.tdcad",
+                    "Mothership_Gobori'dogo_L.tdcad",
+                    "Mothership_Gobori'dogo_R.tdcad",
+                    "Mothership_Hull_Mid_Side.tdcad",
+                    "Mothership_Bunduki'kubwa.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "provider_mk2_logistics",
+                DisplayName = "Provider Mk II Class Logistics Ship",
+                Role = "Logistics Ship",
+                RelativeModelPath = "Starships/Provider Mk II Class Logistics Ship/ProviderMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 331.8,
+                HullLengthMeters = 331.8,
+                RawLduLength = 667.97,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(20, 20, 66.797),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 66.797 CAD units -> 331.8 m overall length x 99.34 m beam x 99.34 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "ProviderMkII_Hull_Bottom.tdcad",
+                    "ProviderMkII_Hull_Top.tdcad",
+                    "ProviderMkII_Bridge.tdcad",
+                    "ProviderMkII_NeutronCannon.tdcad",
+                    "ProviderMkII_NeutronCannon_R.tdcad",
+                    "ProviderMkII_NeutronCannon_L.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "repulse_corvette",
+                DisplayName = "Repulse Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Repulse Class Corvette/Repulse.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 282.1,
+                HullLengthMeters = 282.1,
+                RawLduLength = 568,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(21.6, 12, 56.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 56.8 CAD units -> 282.1 m overall length x 107.29 m beam x 59.61 m height. Preserves 2 modular submodel(s).",
+                Submodels =
+                [
+                    "Repulse_Hull_Top.tdcad",
+                    "Repulse_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "saucer_destroyer",
+                DisplayName = "Saucer Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Starships/Saucer Class Destroyer/Saucer.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 262.3,
+                HullLengthMeters = 262.3,
+                RawLduLength = 528,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(52.8, 22.552, 52.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 52.8 CAD units -> 262.3 m overall length x 262.27 m beam x 112.02 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Saucer_Hull_Bottom.tdcad",
+                    "Saucer_Hull_Top.tdcad",
+                    "Saucer_Hull_Bottom_Side.tdcad",
+                    "Saucer_Gobori'dogo.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "shrimp_destroyer",
+                DisplayName = "Shrimp Class Medium Destroyer",
+                Role = "Medium Destroyer",
+                RelativeModelPath = "Starships/Shrimp Class Medium Destroyer/Shrimp.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 144.6,
+                HullLengthMeters = 144.6,
+                RawLduLength = 291.2,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(25.6, 12.8, 29.12),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 29.12 CAD units -> 144.6 m overall length x 127.16 m beam x 63.58 m height. Preserves 1 modular submodel(s).",
+                Submodels =
+                [
+                    "Shrimp_Gobori'dogo.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sovereign_battleship",
+                DisplayName = "Sovereign Class Battleship",
+                Role = "Battleship",
+                RelativeModelPath = "Starships/Sovereign Class Battleship/Sovereign.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 345.7,
+                HullLengthMeters = 345.7,
+                RawLduLength = 696,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(13.2, 19.8, 69.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 69.6 CAD units -> 345.7 m overall length x 65.57 m beam x 98.35 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Sovereign_Hull_Center.tdcad",
+                    "Sovereign_Hull_Bottom.tdcad",
+                    "Sovereign_Hull_Side.tdcad",
+                    "Sovereign_Hull_Top.tdcad",
+                    "Sovereign_Bridge.tdcad",
+                    "Sovereign_NeutronCannon_L.tdcad",
+                    "Sovereign_NeutronCannon_R.tdcad",
+                    "Sovereign_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "squid_battleship",
+                DisplayName = "Squid Class Battleship",
+                Role = "Battleship",
+                RelativeModelPath = "Starships/Squid Class Battleship/Squid.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1129.5,
+                HullLengthMeters = 1129.5,
+                RawLduLength = 2274,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78, 61.31, 227.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 227.4 CAD units -> 1129.5 m overall length x 387.44 m beam x 304.54 m height. Preserves 9 modular submodel(s).",
+                Submodels =
+                [
+                    "Squid_Hull_Center.tdcad",
+                    "Squid_Hull_Back_TopBottom.tdcad",
+                    "Squid_Hull_Back_Side.tdcad",
+                    "Squid_Hull_Front_TopBottom.tdcad",
+                    "Squid_Hull_Front_Side.tdcad",
+                    "Squid_Gobori'dogo.tdcad",
+                    "Squid_Bunduki'kubwa.tdcad",
+                    "Squid_Gobori'dogo_R.tdcad",
+                    "Squid_Gobori'dogo_L.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "trenchant_corvette",
+                DisplayName = "Trenchant Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Trenchant Class Corvette/Trenchant.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 298,
+                HullLengthMeters = 298,
+                RawLduLength = 600,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(13.6, 14.4, 60),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 60 CAD units -> 298 m overall length x 67.55 m beam x 71.53 m height. Preserves 3 modular submodel(s).",
+                Submodels =
+                [
+                    "Trenchant_Hull_Back.tdcad",
+                    "Trenchant_Hull_Front.tdcad",
+                    "Trenchant_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "triumph_mk2_flagship",
+                DisplayName = "Triumph Mk II Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Triumph Mk II Flagship/TriumphMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 843.4,
+                HullLengthMeters = 843.4,
+                RawLduLength = 1698,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(62, 32.2, 169.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 169.8 CAD units -> 843.4 m overall length x 307.97 m beam x 159.94 m height. Preserves 9 modular submodel(s).",
+                Submodels =
+                [
+                    "TriumphMkII_Cannon.tdcad",
+                    "TriumphMkII_Hull_Bottom.tdcad",
+                    "TriumphMkII_Hull_Top.tdcad",
+                    "TriumphMkII_Bridge.tdcad",
+                    "TriumphMkII_NeutronCannon_R.tdcad",
+                    "TriumphMkII_NeutronCannon_L.tdcad",
+                    "TriumphMkII_NeutronCannon.tdcad",
+                    "TriumphMkII_NavalCannon.tdcad",
+                    "TriumphMkII_HellGun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tunguska_flagship",
+                DisplayName = "Tunguska Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Tunguska Flagship/Tunguska.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 859.5,
+                HullLengthMeters = 859.5,
+                RawLduLength = 1730.25,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(42.2, 30.412, 173.025),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 173.025 CAD units -> 859.5 m overall length x 209.62 m beam x 151.06 m height. Preserves 10 modular submodel(s).",
+                Submodels =
+                [
+                    "Tunguska_Array.tdcad",
+                    "Tunguska_Engine_Right.tdcad",
+                    "Tunguska_Engine_Left.tdcad",
+                    "Tunguska_Hull_Bottom.tdcad",
+                    "Tunguska_Hull_Top.tdcad",
+                    "Tunguska_Bridge.tdcad",
+                    "Tunguska_NeutronCannon.tdcad",
+                    "Tunguska_NavalCannon.tdcad",
+                    "Tunguska_NeutronCannon_L.tdcad",
+                    "Tunguska_NeutronCannon_R.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tupolev_gunboat",
+                DisplayName = "Tupolev Class Gunboat",
+                Role = "Gunboat",
+                RelativeModelPath = "Starships/Tupolev Class Gunboat/Tupolev.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 240.9,
+                HullLengthMeters = 240.9,
+                RawLduLength = 485,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10, 8.2, 48.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 48.5 CAD units -> 240.9 m overall length x 49.67 m beam x 40.73 m height. Preserves 2 modular submodel(s). Skips missing legacy unofficial part X596.DAT.",
+                Submodels =
+                [
+                    "Tupolev_Hull_Middle.tdcad",
+                    "Tupolev_Hull_Side.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "typhoon_mk2_frigate",
+                DisplayName = "Typhoon Mk II Class Heavy Frigate",
+                Role = "Heavy Frigate",
+                RelativeModelPath = "Starships/Typhoon Mk II Class Heavy Frigate/TyphoonMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 347.7,
+                HullLengthMeters = 347.7,
+                RawLduLength = 700,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(21.2, 16.8, 70),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 70 CAD units -> 347.7 m overall length x 105.3 m beam x 83.45 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "TyphoonMkII_Engine_Left.tdcad",
+                    "TyphoonMkII_Hull_Top.tdcad",
+                    "TyphoonMkII_Engine_Right.tdcad",
+                    "TyphoonMkII_Hull_Bottom.tdcad",
+                    "TyphoonMkII_NeutronCannon.tdcad",
+                    "TyphoonMkII_NeutronCannon_R.tdcad",
+                    "TyphoonMkII_NeutronCannon_L.tdcad",
+                    "TyphoonMkII_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "ueda_frigate",
+                DisplayName = "Ueda Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Ueda Class Frigate/Ueda.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 603,
+                HullLengthMeters = 603,
+                RawLduLength = 1214,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(29.6, 28, 121.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Ships). Measures 121.4 CAD units -> 603 m overall length x 147.03 m beam x 139.08 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "Ueda_Hull_Bottom.tdcad",
+                    "Ueda_Hull_Top.tdcad",
+                    "Ueda_NeutronCannon_L.tdcad",
+                    "Ueda_NeutronCannon_R.tdcad",
+                    "Ueda_NeutronCannon.tdcad",
+                    "Ueda_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mercury_transport",
+                DisplayName = "Mercury Class Transport",
+                Role = "Transport",
+                RelativeModelPath = "Starships/Mercury Class Transport/Mercury.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 493.7,
+                HullLengthMeters = 493.7,
+                RawLduLength = 994,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(28.2, 24, 99.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 99.4 CAD units -> 493.7 m overall length x 140.08 m beam x 119.21 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "Mercury_Bridge.tdcad",
+                    "Mercury_Engine.tdcad",
+                    "Mercury_Hull_Bottom.tdcad",
+                    "Mercury_Hull_Side_Left.tdcad",
+                    "Mercury_Hull_Side_Right.tdcad",
+                    "Mercury_Hull_Top.tdcad"
                 ]
             }
         ]

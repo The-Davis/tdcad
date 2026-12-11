@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: Guardian.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER guardian
+LAYER guardian_bridge
+LAYER guardian_engine_left
+LAYER guardian_engine_right
+LAYER guardian_hull_side
+LAYER guardian_hull_topbottom
+
+# --- Preserved External Sub-Model References (6) ---
+REF Guardian_Engine_Right.tdcad POS -12 -4.2 -55 ROT 180 0 -90 LAYER guardian_engine_right
+REF Guardian_Engine_Left.tdcad POS 16 -4 -55 ROT 180 0 90 LAYER guardian_engine_left
+REF Guardian_Hull_Side.tdcad POS -2.4 -4 -5 ROT 0 0 90 LAYER guardian_hull_side
+REF Guardian_Hull_Side.tdcad POS 6.4 -4 -5 ROT 0 0 -90 LAYER guardian_hull_side
+REF Guardian_Hull_TopBottom.tdcad POS 0 0 0 LAYER guardian_hull_topbottom
+REF Guardian_Bridge.tdcad POS 1 2.4 -52 LAYER guardian_bridge
+
