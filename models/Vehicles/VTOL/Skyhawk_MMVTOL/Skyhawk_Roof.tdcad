@@ -1,0 +1,1592 @@
+﻿# Imported from LDraw: Skyhawk_Roof.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER skyhawk_roof
+LAYER skyhawk_rotor
+
+# --- Preserved External Sub-Model References (1) ---
+REF Skyhawk_Rotor.tdcad POS -0.375 4.8 -1.875 LAYER skyhawk_rotor
+
+# --- Sub-model / Layer: skyhawk_roof (12 joined blocks, 1565 detail faces) ---
+BOX ld_black POS -1.0986 2.7375 -5.0361 SIZE 0.2681 0.075 0.2681 LAYER skyhawk_roof
+BOX ld_black POS 0 2.775 -4.875 SIZE 0.75 0.15 1.125 LAYER skyhawk_roof
+BOX ld_black POS 1.0986 2.7375 -5.0361 SIZE 0.2681 0.075 0.2681 LAYER skyhawk_roof
+BOX ld_black POS 0 2.775 -1.3125 SIZE 3 0.15 6 LAYER skyhawk_roof
+BOX ld_black POS 0 3 -2.25 SIZE 0.75 0.3 0.375 LAYER skyhawk_roof
+BOX ld_black POS 0 3 -1.125 SIZE 0.75 0.3 0.375 LAYER skyhawk_roof
+BOX ld_black POS 0 3.075 -3 SIZE 0.75 0.45 1.125 LAYER skyhawk_roof
+BOX ld_black POS -0.9375 3.075 -1.6875 SIZE 0.375 0.45 3 LAYER skyhawk_roof
+BOX ld_black POS 0.9375 3.075 -1.6875 SIZE 0.375 0.45 3 LAYER skyhawk_roof
+BOX ld_black POS -0.5625 3.075 -1.6875 SIZE 0.375 0.45 3.75 LAYER skyhawk_roof
+BOX ld_black POS 0.5625 3.075 -1.6875 SIZE 0.375 0.45 3.75 LAYER skyhawk_roof
+BOX ld_black POS 0 3.075 -0.375 SIZE 0.75 0.45 1.125 LAYER skyhawk_roof
+QUAD ld_black -0.375 2.7 -4.3125   -0.375 2.85 -4.3125   -1.5 2.85 -4.3125   -1.5 2.7 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -0.375 2.7 -4.3125   -0.375 2.7 -5.4375   -0.375 2.85 -5.4375   -0.375 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -0.375 2.7 -5.4375   -0.75 2.7 -5.4375   -0.75 2.85 -5.4375   -0.375 2.85 -5.4375 LAYER skyhawk_roof
+QUAD ld_black -1.5 2.7 -4.6875   -1.5 2.7 -4.3125   -1.5 2.85 -4.3125   -1.5 2.85 -4.6875 LAYER skyhawk_roof
+QUAD ld_black -0.9641 2.775 -5.1173   -1.017 2.775 -5.1701   -0.8576 2.775 -5.3295   -0.8048 2.775 -5.2766 LAYER skyhawk_roof
+QUAD ld_black -1.3391 2.775 -4.7423   -1.392 2.775 -4.7951   -1.2326 2.775 -4.9545   -1.1798 2.775 -4.9016 LAYER skyhawk_roof
+QUAD ld_black -0.45 2.7 -4.3875   -0.45 2.775 -4.3875   -0.45 2.775 -5.3625   -0.45 2.7 -5.3625 LAYER skyhawk_roof
+QUAD ld_black -0.45 2.7 -4.3875   -1.425 2.7 -4.3875   -1.425 2.775 -4.3875   -0.45 2.775 -4.3875 LAYER skyhawk_roof
+QUAD ld_black -0.7193 2.7 -5.3625   -0.45 2.7 -5.3625   -0.45 2.775 -5.3625   -0.7193 2.775 -5.3625 LAYER skyhawk_roof
+QUAD ld_black -0.8576 2.7 -5.3299   -0.8576 2.775 -5.3299   -0.75 2.775 -5.4375   -0.75 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black -1.3395 2.7 -4.7423   -1.3395 2.775 -4.7423   -1.425 2.775 -4.6568   -1.425 2.7 -4.6568 LAYER skyhawk_roof
+QUAD ld_black -1.3395 2.7 -4.7423   -1.3924 2.7 -4.7951   -1.3924 2.775 -4.7951   -1.3395 2.775 -4.7423 LAYER skyhawk_roof
+QUAD ld_black -1.425 2.7 -4.6568   -1.425 2.775 -4.6568   -1.425 2.775 -4.3875   -1.425 2.7 -4.3875 LAYER skyhawk_roof
+QUAD ld_black -1.3924 2.7 -4.7951   -1.5 2.7 -4.6875   -1.5 2.775 -4.6875   -1.3924 2.775 -4.7951 LAYER skyhawk_roof
+QUAD ld_black -0.8048 2.7 -5.277   -0.7193 2.7 -5.3625   -0.7193 2.775 -5.3625   -0.8048 2.775 -5.277 LAYER skyhawk_roof
+QUAD ld_black -0.8048 2.7 -5.277   -0.8048 2.775 -5.277   -0.8576 2.775 -5.3299   -0.8576 2.7 -5.3299 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -5.4375   -0.75 2.775 -5.4375   -1.5 2.775 -4.6875   -1.5 2.85 -4.6875 LAYER skyhawk_roof
+QUAD ld_black -1.425 2.7 -4.3875   -0.45 2.7 -4.3875   -0.375 2.7 -4.3125   -1.5 2.7 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -0.45 2.7 -4.3875   -0.45 2.7 -5.3625   -0.375 2.7 -5.4375   -0.375 2.7 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -0.45 2.7 -5.3625   -0.7191 2.7 -5.3625   -0.75 2.7 -5.4375   -0.375 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black -0.7191 2.7 -5.3625   -0.8049 2.7 -5.2764   -0.858 2.7 -5.3295   -0.75 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black -1.3389 2.7 -4.7424   -1.425 2.7 -4.6566   -1.5 2.7 -4.6875   -1.392 2.7 -4.7955 LAYER skyhawk_roof
+QUAD ld_black -1.425 2.7 -4.6566   -1.425 2.7 -4.3875   -1.5 2.7 -4.3125   -1.5 2.7 -4.6875 LAYER skyhawk_roof
+QUAD ld_black -1.425 2.775 -4.6566   -0.7191 2.775 -5.3625   -0.45 2.775 -5.3625   -1.425 2.775 -4.3875 LAYER skyhawk_roof
+TRI ld_black -1.425 2.775 -4.3875   -0.45 2.775 -5.3625   -0.45 2.775 -4.3875 LAYER skyhawk_roof
+QUAD ld_black -0.375 2.85 -5.4375   -0.75 2.85 -5.4375   -1.5 2.85 -4.6875   -1.5 2.85 -4.3125 LAYER skyhawk_roof
+TRI ld_black -1.5 2.85 -4.3125   -0.375 2.85 -4.3125   -0.375 2.85 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 0.375 2.7 -4.3125   0.375 2.85 -4.3125   0.375 2.85 -5.4375   0.375 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 0.375 2.7 -4.3125   1.5 2.7 -4.3125   1.5 2.85 -4.3125   0.375 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 1.5 2.7 -4.3125   1.5 2.7 -4.6875   1.5 2.85 -4.6875   1.5 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.7 -5.4375   0.375 2.7 -5.4375   0.375 2.85 -5.4375   0.75 2.85 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 1.1798 2.775 -4.9016   1.2326 2.775 -4.9545   1.392 2.775 -4.7951   1.3391 2.775 -4.7423 LAYER skyhawk_roof
+QUAD ld_black 0.8048 2.775 -5.2766   0.8576 2.775 -5.3295   1.017 2.775 -5.1701   0.9641 2.775 -5.1173 LAYER skyhawk_roof
+QUAD ld_black 0.45 2.7 -4.3875   0.45 2.775 -4.3875   1.425 2.775 -4.3875   1.425 2.7 -4.3875 LAYER skyhawk_roof
+QUAD ld_black 0.45 2.7 -4.3875   0.45 2.7 -5.3625   0.45 2.775 -5.3625   0.45 2.775 -4.3875 LAYER skyhawk_roof
+QUAD ld_black 1.425 2.7 -4.6568   1.425 2.7 -4.3875   1.425 2.775 -4.3875   1.425 2.775 -4.6568 LAYER skyhawk_roof
+QUAD ld_black 1.3924 2.7 -4.7951   1.3924 2.775 -4.7951   1.5 2.775 -4.6875   1.5 2.7 -4.6875 LAYER skyhawk_roof
+QUAD ld_black 0.8048 2.7 -5.277   0.8048 2.775 -5.277   0.7193 2.775 -5.3625   0.7193 2.7 -5.3625 LAYER skyhawk_roof
+QUAD ld_black 0.8048 2.7 -5.277   0.8576 2.7 -5.3299   0.8576 2.775 -5.3299   0.8048 2.775 -5.277 LAYER skyhawk_roof
+QUAD ld_black 0.7193 2.7 -5.3625   0.7193 2.775 -5.3625   0.45 2.775 -5.3625   0.45 2.7 -5.3625 LAYER skyhawk_roof
+QUAD ld_black 0.8576 2.7 -5.3299   0.75 2.7 -5.4375   0.75 2.775 -5.4375   0.8576 2.775 -5.3299 LAYER skyhawk_roof
+QUAD ld_black 1.3395 2.7 -4.7423   1.425 2.7 -4.6568   1.425 2.775 -4.6568   1.3395 2.775 -4.7423 LAYER skyhawk_roof
+QUAD ld_black 1.3395 2.7 -4.7423   1.3395 2.775 -4.7423   1.3924 2.775 -4.7951   1.3924 2.7 -4.7951 LAYER skyhawk_roof
+QUAD ld_black 1.5 2.85 -4.6875   1.5 2.775 -4.6875   0.75 2.775 -5.4375   0.75 2.85 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 0.45 2.7 -5.3625   0.45 2.7 -4.3875   0.375 2.7 -4.3125   0.375 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 0.45 2.7 -4.3875   1.425 2.7 -4.3875   1.5 2.7 -4.3125   0.375 2.7 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 1.425 2.7 -4.3875   1.425 2.7 -4.6566   1.5 2.7 -4.6875   1.5 2.7 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 1.425 2.7 -4.6566   1.3389 2.7 -4.7424   1.392 2.7 -4.7955   1.5 2.7 -4.6875 LAYER skyhawk_roof
+QUAD ld_black 0.8049 2.7 -5.2764   0.7191 2.7 -5.3625   0.75 2.7 -5.4375   0.858 2.7 -5.3295 LAYER skyhawk_roof
+QUAD ld_black 0.7191 2.7 -5.3625   0.45 2.7 -5.3625   0.375 2.7 -5.4375   0.75 2.7 -5.4375 LAYER skyhawk_roof
+QUAD ld_black 0.7191 2.775 -5.3625   1.425 2.775 -4.6566   1.425 2.775 -4.3875   0.45 2.775 -5.3625 LAYER skyhawk_roof
+TRI ld_black 0.45 2.775 -5.3625   1.425 2.775 -4.3875   0.45 2.775 -4.3875 LAYER skyhawk_roof
+QUAD ld_black 1.5 2.85 -4.3125   1.5 2.85 -4.6875   0.75 2.85 -5.4375   0.375 2.85 -5.4375 LAYER skyhawk_roof
+TRI ld_black 0.375 2.85 -5.4375   0.375 2.85 -4.3125   1.5 2.85 -4.3125 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1313 -2.7563   -1.125 3.1298 -2.7491 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1298 -2.7491   -1.125 3.1258 -2.743 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1258 -2.743   -1.125 3.1197 -2.7389 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1197 -2.7389   -1.125 3.1125 -2.7375 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1125 -2.7375   -1.125 3.1053 -2.7389 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.1053 -2.7389   -1.125 3.0992 -2.743 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.0992 -2.743   -1.125 3.0952 -2.7491 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.7563   -1.125 3.0952 -2.7491   -1.125 3.0938 -2.7563 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.1298 -2.8759   -1.125 3.1313 -2.8688 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.1258 -2.882   -1.125 3.1298 -2.8759 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.1197 -2.8861   -1.125 3.1258 -2.882 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.1125 -2.8875   -1.125 3.1197 -2.8861 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.1053 -2.8861   -1.125 3.1125 -2.8875 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.0992 -2.882   -1.125 3.1053 -2.8861 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.0952 -2.8759   -1.125 3.0992 -2.882 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -2.8688   -1.125 3.0938 -2.8688   -1.125 3.0952 -2.8759 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -2.7491   -1.125 3.1313 -2.7563   -1.2 3.1313 -2.7563   -1.2 3.1298 -2.7491 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -2.743   -1.125 3.1298 -2.7491   -1.2 3.1298 -2.7491   -1.2 3.1258 -2.743 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -2.7389   -1.125 3.1258 -2.743   -1.2 3.1258 -2.743   -1.2 3.1197 -2.7389 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -2.7375   -1.125 3.1197 -2.7389   -1.2 3.1197 -2.7389   -1.2 3.1125 -2.7375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -2.7389   -1.125 3.1125 -2.7375   -1.2 3.1125 -2.7375   -1.2 3.1053 -2.7389 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -2.743   -1.125 3.1053 -2.7389   -1.2 3.1053 -2.7389   -1.2 3.0992 -2.743 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -2.7491   -1.125 3.0992 -2.743   -1.2 3.0992 -2.743   -1.2 3.0952 -2.7491 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -2.7563   -1.125 3.0952 -2.7491   -1.2 3.0952 -2.7491   -1.2 3.0938 -2.7563 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -2.8759   -1.2 3.1298 -2.8759   -1.2 3.1313 -2.8688   -1.125 3.1313 -2.8688 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -2.882   -1.2 3.1258 -2.882   -1.2 3.1298 -2.8759   -1.125 3.1298 -2.8759 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -2.8861   -1.2 3.1197 -2.8861   -1.2 3.1258 -2.882   -1.125 3.1258 -2.882 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -2.8875   -1.2 3.1125 -2.8875   -1.2 3.1197 -2.8861   -1.125 3.1197 -2.8861 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -2.8861   -1.2 3.1053 -2.8861   -1.2 3.1125 -2.8875   -1.125 3.1125 -2.8875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -2.882   -1.2 3.0992 -2.882   -1.2 3.1053 -2.8861   -1.125 3.1053 -2.8861 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -2.8759   -1.2 3.0952 -2.8759   -1.2 3.0992 -2.882   -1.125 3.0992 -2.882 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -2.8688   -1.2 3.0938 -2.8688   -1.2 3.0952 -2.8759   -1.125 3.0952 -2.8759 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -2.7563   -1.125 3.0938 -2.7563   -1.125 3.0938 -2.8688   -1.125 3.1313 -2.8688 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -2.8688   -1.2 3.1313 -2.8688   -1.2 3.1313 -2.7563   -1.125 3.1313 -2.7563 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -2.7563   -1.2 3.0938 -2.7563   -1.2 3.0938 -2.8688   -1.125 3.0938 -2.8688 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -3.1875   -1.125 3.3 -2.4375   -1.125 3.225 -2.4375   -1.125 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -2.4375   -1.125 2.925 -3.1875   -1.125 3 -3.1875   -1.125 3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -2.4375   -1.125 3 -2.5125   -1.125 3.225 -2.5125   -1.125 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -3.1875   -1.125 3.225 -3.1125   -1.125 3 -3.1125   -1.125 3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -2.4375   -1.2 3.3 -2.4375   -1.2 2.925 -2.4375   -1.125 2.925 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -3.1875   -1.2 2.925 -3.1875   -1.2 3.3 -3.1875   -1.125 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -2.5125   -1.2 3 -2.5125   -1.2 3.225 -2.5125   -1.125 3.225 -2.5125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -3.1125   -1.2 3.225 -3.1125   -1.2 3 -3.1125   -1.125 3 -3.1125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.3 -2.4375   -1.275 3.3 -2.4375   -1.275 3.225 -2.4375   -1.2 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -3.1875   -1.275 3.225 -3.1875   -1.275 3.3 -3.1875   -1.2 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -2.4375   -1.275 3.15 -2.4375   -1.275 3.075 -2.4375   -1.2 3.075 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -3.1875   -1.275 3.075 -3.1875   -1.275 3.15 -3.1875   -1.2 3.15 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -2.4375   -1.275 3 -2.4375   -1.275 2.925 -2.4375   -1.2 2.925 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 2.925 -3.1875   -1.275 2.925 -3.1875   -1.275 3 -3.1875   -1.2 3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -2.4375   -1.2 3.225 -2.5125   -1.2 3 -2.5125   -1.2 3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -3.1875   -1.2 3 -3.1125   -1.2 3.225 -3.1125   -1.2 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -3.1125   -1.2 3.15 -2.5125   -1.2 3.075 -2.5125   -1.2 3.075 -3.1125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -3.1875   -1.275 3.3 -3.1875   -1.275 3.3 -2.4375   -1.125 3.3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -2.4375   -1.275 3.225 -2.4375   -1.275 3.225 -3.1875   -1.125 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -3.1875   -1.275 3.15 -3.1875   -1.275 3.15 -2.4375   -1.2 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -2.4375   -1.275 3.075 -2.4375   -1.275 3.075 -3.1875   -1.2 3.075 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -3.1875   -1.275 3 -3.1875   -1.275 3 -2.4375   -1.125 3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -2.4375   -1.275 2.925 -2.4375   -1.275 2.925 -3.1875   -1.125 2.925 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.3 -2.4375   -1.275 3.3 -3.1875   -1.275 3.225 -3.1875   -1.275 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.15 -2.4375   -1.275 3.15 -3.1875   -1.275 3.075 -3.1875   -1.275 3.075 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3 -2.4375   -1.275 3 -3.1875   -1.275 2.925 -3.1875   -1.275 2.925 -2.4375 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1313 -2.8688   1.125 3.1298 -2.8759 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1298 -2.8759   1.125 3.1258 -2.882 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1258 -2.882   1.125 3.1197 -2.8861 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1197 -2.8861   1.125 3.1125 -2.8875 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1125 -2.8875   1.125 3.1053 -2.8861 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.1053 -2.8861   1.125 3.0992 -2.882 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.0992 -2.882   1.125 3.0952 -2.8759 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.8688   1.125 3.0952 -2.8759   1.125 3.0938 -2.8688 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.1298 -2.7491   1.125 3.1313 -2.7563 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.1258 -2.743   1.125 3.1298 -2.7491 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.1197 -2.7389   1.125 3.1258 -2.743 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.1125 -2.7375   1.125 3.1197 -2.7389 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.1053 -2.7389   1.125 3.1125 -2.7375 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.0992 -2.743   1.125 3.1053 -2.7389 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.0952 -2.7491   1.125 3.0992 -2.743 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -2.7563   1.125 3.0938 -2.7563   1.125 3.0952 -2.7491 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -2.8759   1.125 3.1313 -2.8688   1.2 3.1313 -2.8688   1.2 3.1298 -2.8759 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -2.882   1.125 3.1298 -2.8759   1.2 3.1298 -2.8759   1.2 3.1258 -2.882 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -2.8861   1.125 3.1258 -2.882   1.2 3.1258 -2.882   1.2 3.1197 -2.8861 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -2.8875   1.125 3.1197 -2.8861   1.2 3.1197 -2.8861   1.2 3.1125 -2.8875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -2.8861   1.125 3.1125 -2.8875   1.2 3.1125 -2.8875   1.2 3.1053 -2.8861 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -2.882   1.125 3.1053 -2.8861   1.2 3.1053 -2.8861   1.2 3.0992 -2.882 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -2.8759   1.125 3.0992 -2.882   1.2 3.0992 -2.882   1.2 3.0952 -2.8759 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -2.8688   1.125 3.0952 -2.8759   1.2 3.0952 -2.8759   1.2 3.0938 -2.8688 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -2.7491   1.2 3.1298 -2.7491   1.2 3.1313 -2.7563   1.125 3.1313 -2.7563 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -2.743   1.2 3.1258 -2.743   1.2 3.1298 -2.7491   1.125 3.1298 -2.7491 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -2.7389   1.2 3.1197 -2.7389   1.2 3.1258 -2.743   1.125 3.1258 -2.743 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -2.7375   1.2 3.1125 -2.7375   1.2 3.1197 -2.7389   1.125 3.1197 -2.7389 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -2.7389   1.2 3.1053 -2.7389   1.2 3.1125 -2.7375   1.125 3.1125 -2.7375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -2.743   1.2 3.0992 -2.743   1.2 3.1053 -2.7389   1.125 3.1053 -2.7389 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -2.7491   1.2 3.0952 -2.7491   1.2 3.0992 -2.743   1.125 3.0992 -2.743 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -2.7563   1.2 3.0938 -2.7563   1.2 3.0952 -2.7491   1.125 3.0952 -2.7491 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -2.8688   1.125 3.0938 -2.8688   1.125 3.0938 -2.7563   1.125 3.1313 -2.7563 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -2.7563   1.2 3.1313 -2.7563   1.2 3.1313 -2.8688   1.125 3.1313 -2.8688 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -2.8688   1.2 3.0938 -2.8688   1.2 3.0938 -2.7563   1.125 3.0938 -2.7563 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -2.4375   1.125 3.3 -3.1875   1.125 3.225 -3.1875   1.125 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -3.1875   1.125 2.925 -2.4375   1.125 3 -2.4375   1.125 3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -3.1875   1.125 3 -3.1125   1.125 3.225 -3.1125   1.125 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -2.4375   1.125 3.225 -2.5125   1.125 3 -2.5125   1.125 3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -3.1875   1.2 3.3 -3.1875   1.2 2.925 -3.1875   1.125 2.925 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -2.4375   1.2 2.925 -2.4375   1.2 3.3 -2.4375   1.125 3.3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -3.1125   1.2 3 -3.1125   1.2 3.225 -3.1125   1.125 3.225 -3.1125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -2.5125   1.2 3.225 -2.5125   1.2 3 -2.5125   1.125 3 -2.5125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.3 -3.1875   1.275 3.3 -3.1875   1.275 3.225 -3.1875   1.2 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -2.4375   1.275 3.225 -2.4375   1.275 3.3 -2.4375   1.2 3.3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -3.1875   1.275 3.15 -3.1875   1.275 3.075 -3.1875   1.2 3.075 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -2.4375   1.275 3.075 -2.4375   1.275 3.15 -2.4375   1.2 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -3.1875   1.275 3 -3.1875   1.275 2.925 -3.1875   1.2 2.925 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 2.925 -2.4375   1.275 2.925 -2.4375   1.275 3 -2.4375   1.2 3 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -3.1875   1.2 3.225 -3.1125   1.2 3 -3.1125   1.2 3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -2.4375   1.2 3 -2.5125   1.2 3.225 -2.5125   1.2 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -2.5125   1.2 3.15 -3.1125   1.2 3.075 -3.1125   1.2 3.075 -2.5125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -2.4375   1.275 3.3 -2.4375   1.275 3.3 -3.1875   1.125 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -3.1875   1.275 3.225 -3.1875   1.275 3.225 -2.4375   1.125 3.225 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -2.4375   1.275 3.15 -2.4375   1.275 3.15 -3.1875   1.2 3.15 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -3.1875   1.275 3.075 -3.1875   1.275 3.075 -2.4375   1.2 3.075 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -2.4375   1.275 3 -2.4375   1.275 3 -3.1875   1.125 3 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -3.1875   1.275 2.925 -3.1875   1.275 2.925 -2.4375   1.125 2.925 -2.4375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.3 -3.1875   1.275 3.3 -2.4375   1.275 3.225 -2.4375   1.275 3.225 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.15 -3.1875   1.275 3.15 -2.4375   1.275 3.075 -2.4375   1.275 3.075 -3.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3 -3.1875   1.275 3 -2.4375   1.275 2.925 -2.4375   1.275 2.925 -3.1875 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1313 -1.6313   -1.125 3.1298 -1.6241 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1298 -1.6241   -1.125 3.1258 -1.618 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1258 -1.618   -1.125 3.1197 -1.6139 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1197 -1.6139   -1.125 3.1125 -1.6125 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1125 -1.6125   -1.125 3.1053 -1.6139 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.1053 -1.6139   -1.125 3.0992 -1.618 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.0992 -1.618   -1.125 3.0952 -1.6241 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.6313   -1.125 3.0952 -1.6241   -1.125 3.0938 -1.6313 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.1298 -1.7509   -1.125 3.1313 -1.7438 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.1258 -1.757   -1.125 3.1298 -1.7509 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.1197 -1.7611   -1.125 3.1258 -1.757 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.1125 -1.7625   -1.125 3.1197 -1.7611 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.1053 -1.7611   -1.125 3.1125 -1.7625 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.0992 -1.757   -1.125 3.1053 -1.7611 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.0952 -1.7509   -1.125 3.0992 -1.757 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -1.7438   -1.125 3.0938 -1.7438   -1.125 3.0952 -1.7509 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -1.6241   -1.125 3.1313 -1.6313   -1.2 3.1313 -1.6313   -1.2 3.1298 -1.6241 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -1.618   -1.125 3.1298 -1.6241   -1.2 3.1298 -1.6241   -1.2 3.1258 -1.618 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -1.6139   -1.125 3.1258 -1.618   -1.2 3.1258 -1.618   -1.2 3.1197 -1.6139 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -1.6125   -1.125 3.1197 -1.6139   -1.2 3.1197 -1.6139   -1.2 3.1125 -1.6125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -1.6139   -1.125 3.1125 -1.6125   -1.2 3.1125 -1.6125   -1.2 3.1053 -1.6139 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -1.618   -1.125 3.1053 -1.6139   -1.2 3.1053 -1.6139   -1.2 3.0992 -1.618 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -1.6241   -1.125 3.0992 -1.618   -1.2 3.0992 -1.618   -1.2 3.0952 -1.6241 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -1.6313   -1.125 3.0952 -1.6241   -1.2 3.0952 -1.6241   -1.2 3.0938 -1.6313 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -1.7509   -1.2 3.1298 -1.7509   -1.2 3.1313 -1.7438   -1.125 3.1313 -1.7438 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -1.757   -1.2 3.1258 -1.757   -1.2 3.1298 -1.7509   -1.125 3.1298 -1.7509 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -1.7611   -1.2 3.1197 -1.7611   -1.2 3.1258 -1.757   -1.125 3.1258 -1.757 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -1.7625   -1.2 3.1125 -1.7625   -1.2 3.1197 -1.7611   -1.125 3.1197 -1.7611 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -1.7611   -1.2 3.1053 -1.7611   -1.2 3.1125 -1.7625   -1.125 3.1125 -1.7625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -1.757   -1.2 3.0992 -1.757   -1.2 3.1053 -1.7611   -1.125 3.1053 -1.7611 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -1.7509   -1.2 3.0952 -1.7509   -1.2 3.0992 -1.757   -1.125 3.0992 -1.757 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -1.7438   -1.2 3.0938 -1.7438   -1.2 3.0952 -1.7509   -1.125 3.0952 -1.7509 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -1.6313   -1.125 3.0938 -1.6313   -1.125 3.0938 -1.7438   -1.125 3.1313 -1.7438 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -1.7438   -1.2 3.1313 -1.7438   -1.2 3.1313 -1.6313   -1.125 3.1313 -1.6313 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -1.6313   -1.2 3.0938 -1.6313   -1.2 3.0938 -1.7438   -1.125 3.0938 -1.7438 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -2.0625   -1.125 3.3 -1.3125   -1.125 3.225 -1.3125   -1.125 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -1.3125   -1.125 2.925 -2.0625   -1.125 3 -2.0625   -1.125 3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -1.3125   -1.125 3 -1.3875   -1.125 3.225 -1.3875   -1.125 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -2.0625   -1.125 3.225 -1.9875   -1.125 3 -1.9875   -1.125 3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -1.3125   -1.2 3.3 -1.3125   -1.2 2.925 -1.3125   -1.125 2.925 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -2.0625   -1.2 2.925 -2.0625   -1.2 3.3 -2.0625   -1.125 3.3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -1.3875   -1.2 3 -1.3875   -1.2 3.225 -1.3875   -1.125 3.225 -1.3875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -1.9875   -1.2 3.225 -1.9875   -1.2 3 -1.9875   -1.125 3 -1.9875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.3 -1.3125   -1.275 3.3 -1.3125   -1.275 3.225 -1.3125   -1.2 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -2.0625   -1.275 3.225 -2.0625   -1.275 3.3 -2.0625   -1.2 3.3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -1.3125   -1.275 3.15 -1.3125   -1.275 3.075 -1.3125   -1.2 3.075 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -2.0625   -1.275 3.075 -2.0625   -1.275 3.15 -2.0625   -1.2 3.15 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -1.3125   -1.275 3 -1.3125   -1.275 2.925 -1.3125   -1.2 2.925 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 2.925 -2.0625   -1.275 2.925 -2.0625   -1.275 3 -2.0625   -1.2 3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -1.3125   -1.2 3.225 -1.3875   -1.2 3 -1.3875   -1.2 3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -2.0625   -1.2 3 -1.9875   -1.2 3.225 -1.9875   -1.2 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -1.9875   -1.2 3.15 -1.3875   -1.2 3.075 -1.3875   -1.2 3.075 -1.9875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -2.0625   -1.275 3.3 -2.0625   -1.275 3.3 -1.3125   -1.125 3.3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -1.3125   -1.275 3.225 -1.3125   -1.275 3.225 -2.0625   -1.125 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -2.0625   -1.275 3.15 -2.0625   -1.275 3.15 -1.3125   -1.2 3.15 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -1.3125   -1.275 3.075 -1.3125   -1.275 3.075 -2.0625   -1.2 3.075 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -2.0625   -1.275 3 -2.0625   -1.275 3 -1.3125   -1.125 3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -1.3125   -1.275 2.925 -1.3125   -1.275 2.925 -2.0625   -1.125 2.925 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.3 -1.3125   -1.275 3.3 -2.0625   -1.275 3.225 -2.0625   -1.275 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.15 -1.3125   -1.275 3.15 -2.0625   -1.275 3.075 -2.0625   -1.275 3.075 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3 -1.3125   -1.275 3 -2.0625   -1.275 2.925 -2.0625   -1.275 2.925 -1.3125 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1313 -1.7438   1.125 3.1298 -1.7509 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1298 -1.7509   1.125 3.1258 -1.757 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1258 -1.757   1.125 3.1197 -1.7611 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1197 -1.7611   1.125 3.1125 -1.7625 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1125 -1.7625   1.125 3.1053 -1.7611 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.1053 -1.7611   1.125 3.0992 -1.757 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.0992 -1.757   1.125 3.0952 -1.7509 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.7438   1.125 3.0952 -1.7509   1.125 3.0938 -1.7438 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.1298 -1.6241   1.125 3.1313 -1.6313 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.1258 -1.618   1.125 3.1298 -1.6241 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.1197 -1.6139   1.125 3.1258 -1.618 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.1125 -1.6125   1.125 3.1197 -1.6139 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.1053 -1.6139   1.125 3.1125 -1.6125 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.0992 -1.618   1.125 3.1053 -1.6139 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.0952 -1.6241   1.125 3.0992 -1.618 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -1.6313   1.125 3.0938 -1.6313   1.125 3.0952 -1.6241 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -1.7509   1.125 3.1313 -1.7438   1.2 3.1313 -1.7438   1.2 3.1298 -1.7509 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -1.757   1.125 3.1298 -1.7509   1.2 3.1298 -1.7509   1.2 3.1258 -1.757 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -1.7611   1.125 3.1258 -1.757   1.2 3.1258 -1.757   1.2 3.1197 -1.7611 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -1.7625   1.125 3.1197 -1.7611   1.2 3.1197 -1.7611   1.2 3.1125 -1.7625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -1.7611   1.125 3.1125 -1.7625   1.2 3.1125 -1.7625   1.2 3.1053 -1.7611 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -1.757   1.125 3.1053 -1.7611   1.2 3.1053 -1.7611   1.2 3.0992 -1.757 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -1.7509   1.125 3.0992 -1.757   1.2 3.0992 -1.757   1.2 3.0952 -1.7509 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -1.7438   1.125 3.0952 -1.7509   1.2 3.0952 -1.7509   1.2 3.0938 -1.7438 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -1.6241   1.2 3.1298 -1.6241   1.2 3.1313 -1.6313   1.125 3.1313 -1.6313 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -1.618   1.2 3.1258 -1.618   1.2 3.1298 -1.6241   1.125 3.1298 -1.6241 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -1.6139   1.2 3.1197 -1.6139   1.2 3.1258 -1.618   1.125 3.1258 -1.618 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -1.6125   1.2 3.1125 -1.6125   1.2 3.1197 -1.6139   1.125 3.1197 -1.6139 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -1.6139   1.2 3.1053 -1.6139   1.2 3.1125 -1.6125   1.125 3.1125 -1.6125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -1.618   1.2 3.0992 -1.618   1.2 3.1053 -1.6139   1.125 3.1053 -1.6139 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -1.6241   1.2 3.0952 -1.6241   1.2 3.0992 -1.618   1.125 3.0992 -1.618 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -1.6313   1.2 3.0938 -1.6313   1.2 3.0952 -1.6241   1.125 3.0952 -1.6241 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -1.7438   1.125 3.0938 -1.7438   1.125 3.0938 -1.6313   1.125 3.1313 -1.6313 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -1.6313   1.2 3.1313 -1.6313   1.2 3.1313 -1.7438   1.125 3.1313 -1.7438 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -1.7438   1.2 3.0938 -1.7438   1.2 3.0938 -1.6313   1.125 3.0938 -1.6313 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -1.3125   1.125 3.3 -2.0625   1.125 3.225 -2.0625   1.125 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -2.0625   1.125 2.925 -1.3125   1.125 3 -1.3125   1.125 3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -2.0625   1.125 3 -1.9875   1.125 3.225 -1.9875   1.125 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -1.3125   1.125 3.225 -1.3875   1.125 3 -1.3875   1.125 3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -2.0625   1.2 3.3 -2.0625   1.2 2.925 -2.0625   1.125 2.925 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -1.3125   1.2 2.925 -1.3125   1.2 3.3 -1.3125   1.125 3.3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -1.9875   1.2 3 -1.9875   1.2 3.225 -1.9875   1.125 3.225 -1.9875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -1.3875   1.2 3.225 -1.3875   1.2 3 -1.3875   1.125 3 -1.3875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.3 -2.0625   1.275 3.3 -2.0625   1.275 3.225 -2.0625   1.2 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -1.3125   1.275 3.225 -1.3125   1.275 3.3 -1.3125   1.2 3.3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -2.0625   1.275 3.15 -2.0625   1.275 3.075 -2.0625   1.2 3.075 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -1.3125   1.275 3.075 -1.3125   1.275 3.15 -1.3125   1.2 3.15 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -2.0625   1.275 3 -2.0625   1.275 2.925 -2.0625   1.2 2.925 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 2.925 -1.3125   1.275 2.925 -1.3125   1.275 3 -1.3125   1.2 3 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -2.0625   1.2 3.225 -1.9875   1.2 3 -1.9875   1.2 3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -1.3125   1.2 3 -1.3875   1.2 3.225 -1.3875   1.2 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -1.3875   1.2 3.15 -1.9875   1.2 3.075 -1.9875   1.2 3.075 -1.3875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -1.3125   1.275 3.3 -1.3125   1.275 3.3 -2.0625   1.125 3.3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -2.0625   1.275 3.225 -2.0625   1.275 3.225 -1.3125   1.125 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -1.3125   1.275 3.15 -1.3125   1.275 3.15 -2.0625   1.2 3.15 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -2.0625   1.275 3.075 -2.0625   1.275 3.075 -1.3125   1.2 3.075 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -1.3125   1.275 3 -1.3125   1.275 3 -2.0625   1.125 3 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -2.0625   1.275 2.925 -2.0625   1.275 2.925 -1.3125   1.125 2.925 -1.3125 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.3 -2.0625   1.275 3.3 -1.3125   1.275 3.225 -1.3125   1.275 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.15 -2.0625   1.275 3.15 -1.3125   1.275 3.075 -1.3125   1.275 3.075 -2.0625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3 -2.0625   1.275 3 -1.3125   1.275 2.925 -1.3125   1.275 2.925 -2.0625 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1313 -0.5063   -1.125 3.1298 -0.4991 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1298 -0.4991   -1.125 3.1258 -0.493 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1258 -0.493   -1.125 3.1197 -0.4889 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1197 -0.4889   -1.125 3.1125 -0.4875 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1125 -0.4875   -1.125 3.1053 -0.4889 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.1053 -0.4889   -1.125 3.0992 -0.493 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.0992 -0.493   -1.125 3.0952 -0.4991 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.5063   -1.125 3.0952 -0.4991   -1.125 3.0938 -0.5063 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.1298 -0.6259   -1.125 3.1313 -0.6188 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.1258 -0.632   -1.125 3.1298 -0.6259 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.1197 -0.6361   -1.125 3.1258 -0.632 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.1125 -0.6375   -1.125 3.1197 -0.6361 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.1053 -0.6361   -1.125 3.1125 -0.6375 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.0992 -0.632   -1.125 3.1053 -0.6361 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.0952 -0.6259   -1.125 3.0992 -0.632 LAYER skyhawk_roof
+TRI ld_dark_gray -1.125 3.1125 -0.6188   -1.125 3.0938 -0.6188   -1.125 3.0952 -0.6259 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -0.4991   -1.125 3.1313 -0.5063   -1.2 3.1313 -0.5063   -1.2 3.1298 -0.4991 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -0.493   -1.125 3.1298 -0.4991   -1.2 3.1298 -0.4991   -1.2 3.1258 -0.493 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -0.4889   -1.125 3.1258 -0.493   -1.2 3.1258 -0.493   -1.2 3.1197 -0.4889 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -0.4875   -1.125 3.1197 -0.4889   -1.2 3.1197 -0.4889   -1.2 3.1125 -0.4875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -0.4889   -1.125 3.1125 -0.4875   -1.2 3.1125 -0.4875   -1.2 3.1053 -0.4889 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -0.493   -1.125 3.1053 -0.4889   -1.2 3.1053 -0.4889   -1.2 3.0992 -0.493 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -0.4991   -1.125 3.0992 -0.493   -1.2 3.0992 -0.493   -1.2 3.0952 -0.4991 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -0.5063   -1.125 3.0952 -0.4991   -1.2 3.0952 -0.4991   -1.2 3.0938 -0.5063 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1298 -0.6259   -1.2 3.1298 -0.6259   -1.2 3.1313 -0.6188   -1.125 3.1313 -0.6188 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1258 -0.632   -1.2 3.1258 -0.632   -1.2 3.1298 -0.6259   -1.125 3.1298 -0.6259 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1197 -0.6361   -1.2 3.1197 -0.6361   -1.2 3.1258 -0.632   -1.125 3.1258 -0.632 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1125 -0.6375   -1.2 3.1125 -0.6375   -1.2 3.1197 -0.6361   -1.125 3.1197 -0.6361 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1053 -0.6361   -1.2 3.1053 -0.6361   -1.2 3.1125 -0.6375   -1.125 3.1125 -0.6375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0992 -0.632   -1.2 3.0992 -0.632   -1.2 3.1053 -0.6361   -1.125 3.1053 -0.6361 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0952 -0.6259   -1.2 3.0952 -0.6259   -1.2 3.0992 -0.632   -1.125 3.0992 -0.632 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -0.6188   -1.2 3.0938 -0.6188   -1.2 3.0952 -0.6259   -1.125 3.0952 -0.6259 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -0.5063   -1.125 3.0938 -0.5063   -1.125 3.0938 -0.6188   -1.125 3.1313 -0.6188 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.1313 -0.6188   -1.2 3.1313 -0.6188   -1.2 3.1313 -0.5063   -1.125 3.1313 -0.5063 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.0938 -0.5063   -1.2 3.0938 -0.5063   -1.2 3.0938 -0.6188   -1.125 3.0938 -0.6188 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -0.9375   -1.125 3.3 -0.1875   -1.125 3.225 -0.1875   -1.125 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -0.1875   -1.125 2.925 -0.9375   -1.125 3 -0.9375   -1.125 3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -0.1875   -1.125 3 -0.2625   -1.125 3.225 -0.2625   -1.125 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -0.9375   -1.125 3.225 -0.8625   -1.125 3 -0.8625   -1.125 3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -0.1875   -1.2 3.3 -0.1875   -1.2 2.925 -0.1875   -1.125 2.925 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -0.9375   -1.2 2.925 -0.9375   -1.2 3.3 -0.9375   -1.125 3.3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -0.2625   -1.2 3 -0.2625   -1.2 3.225 -0.2625   -1.125 3.225 -0.2625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -0.8625   -1.2 3.225 -0.8625   -1.2 3 -0.8625   -1.125 3 -0.8625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.3 -0.1875   -1.275 3.3 -0.1875   -1.275 3.225 -0.1875   -1.2 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -0.9375   -1.275 3.225 -0.9375   -1.275 3.3 -0.9375   -1.2 3.3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -0.1875   -1.275 3.15 -0.1875   -1.275 3.075 -0.1875   -1.2 3.075 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -0.9375   -1.275 3.075 -0.9375   -1.275 3.15 -0.9375   -1.2 3.15 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -0.1875   -1.275 3 -0.1875   -1.275 2.925 -0.1875   -1.2 2.925 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 2.925 -0.9375   -1.275 2.925 -0.9375   -1.275 3 -0.9375   -1.2 3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.225 -0.1875   -1.2 3.225 -0.2625   -1.2 3 -0.2625   -1.2 3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3 -0.9375   -1.2 3 -0.8625   -1.2 3.225 -0.8625   -1.2 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -0.8625   -1.2 3.15 -0.2625   -1.2 3.075 -0.2625   -1.2 3.075 -0.8625 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.3 -0.9375   -1.275 3.3 -0.9375   -1.275 3.3 -0.1875   -1.125 3.3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3.225 -0.1875   -1.275 3.225 -0.1875   -1.275 3.225 -0.9375   -1.125 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.15 -0.9375   -1.275 3.15 -0.9375   -1.275 3.15 -0.1875   -1.2 3.15 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.2 3.075 -0.1875   -1.275 3.075 -0.1875   -1.275 3.075 -0.9375   -1.2 3.075 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 3 -0.9375   -1.275 3 -0.9375   -1.275 3 -0.1875   -1.125 3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.125 2.925 -0.1875   -1.275 2.925 -0.1875   -1.275 2.925 -0.9375   -1.125 2.925 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.3 -0.1875   -1.275 3.3 -0.9375   -1.275 3.225 -0.9375   -1.275 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3.15 -0.1875   -1.275 3.15 -0.9375   -1.275 3.075 -0.9375   -1.275 3.075 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray -1.275 3 -0.1875   -1.275 3 -0.9375   -1.275 2.925 -0.9375   -1.275 2.925 -0.1875 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1313 -0.6188   1.125 3.1298 -0.6259 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1298 -0.6259   1.125 3.1258 -0.632 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1258 -0.632   1.125 3.1197 -0.6361 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1197 -0.6361   1.125 3.1125 -0.6375 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1125 -0.6375   1.125 3.1053 -0.6361 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.1053 -0.6361   1.125 3.0992 -0.632 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.0992 -0.632   1.125 3.0952 -0.6259 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.6188   1.125 3.0952 -0.6259   1.125 3.0938 -0.6188 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.1298 -0.4991   1.125 3.1313 -0.5063 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.1258 -0.493   1.125 3.1298 -0.4991 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.1197 -0.4889   1.125 3.1258 -0.493 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.1125 -0.4875   1.125 3.1197 -0.4889 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.1053 -0.4889   1.125 3.1125 -0.4875 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.0992 -0.493   1.125 3.1053 -0.4889 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.0952 -0.4991   1.125 3.0992 -0.493 LAYER skyhawk_roof
+TRI ld_dark_gray 1.125 3.1125 -0.5063   1.125 3.0938 -0.5063   1.125 3.0952 -0.4991 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -0.6259   1.125 3.1313 -0.6188   1.2 3.1313 -0.6188   1.2 3.1298 -0.6259 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -0.632   1.125 3.1298 -0.6259   1.2 3.1298 -0.6259   1.2 3.1258 -0.632 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -0.6361   1.125 3.1258 -0.632   1.2 3.1258 -0.632   1.2 3.1197 -0.6361 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -0.6375   1.125 3.1197 -0.6361   1.2 3.1197 -0.6361   1.2 3.1125 -0.6375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -0.6361   1.125 3.1125 -0.6375   1.2 3.1125 -0.6375   1.2 3.1053 -0.6361 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -0.632   1.125 3.1053 -0.6361   1.2 3.1053 -0.6361   1.2 3.0992 -0.632 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -0.6259   1.125 3.0992 -0.632   1.2 3.0992 -0.632   1.2 3.0952 -0.6259 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -0.6188   1.125 3.0952 -0.6259   1.2 3.0952 -0.6259   1.2 3.0938 -0.6188 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1298 -0.4991   1.2 3.1298 -0.4991   1.2 3.1313 -0.5063   1.125 3.1313 -0.5063 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1258 -0.493   1.2 3.1258 -0.493   1.2 3.1298 -0.4991   1.125 3.1298 -0.4991 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1197 -0.4889   1.2 3.1197 -0.4889   1.2 3.1258 -0.493   1.125 3.1258 -0.493 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1125 -0.4875   1.2 3.1125 -0.4875   1.2 3.1197 -0.4889   1.125 3.1197 -0.4889 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1053 -0.4889   1.2 3.1053 -0.4889   1.2 3.1125 -0.4875   1.125 3.1125 -0.4875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0992 -0.493   1.2 3.0992 -0.493   1.2 3.1053 -0.4889   1.125 3.1053 -0.4889 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0952 -0.4991   1.2 3.0952 -0.4991   1.2 3.0992 -0.493   1.125 3.0992 -0.493 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -0.5063   1.2 3.0938 -0.5063   1.2 3.0952 -0.4991   1.125 3.0952 -0.4991 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -0.6188   1.125 3.0938 -0.6188   1.125 3.0938 -0.5063   1.125 3.1313 -0.5063 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.1313 -0.5063   1.2 3.1313 -0.5063   1.2 3.1313 -0.6188   1.125 3.1313 -0.6188 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.0938 -0.6188   1.2 3.0938 -0.6188   1.2 3.0938 -0.5063   1.125 3.0938 -0.5063 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -0.1875   1.125 3.3 -0.9375   1.125 3.225 -0.9375   1.125 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -0.9375   1.125 2.925 -0.1875   1.125 3 -0.1875   1.125 3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -0.9375   1.125 3 -0.8625   1.125 3.225 -0.8625   1.125 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -0.1875   1.125 3.225 -0.2625   1.125 3 -0.2625   1.125 3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -0.9375   1.2 3.3 -0.9375   1.2 2.925 -0.9375   1.125 2.925 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -0.1875   1.2 2.925 -0.1875   1.2 3.3 -0.1875   1.125 3.3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -0.8625   1.2 3 -0.8625   1.2 3.225 -0.8625   1.125 3.225 -0.8625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -0.2625   1.2 3.225 -0.2625   1.2 3 -0.2625   1.125 3 -0.2625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.3 -0.9375   1.275 3.3 -0.9375   1.275 3.225 -0.9375   1.2 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -0.1875   1.275 3.225 -0.1875   1.275 3.3 -0.1875   1.2 3.3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -0.9375   1.275 3.15 -0.9375   1.275 3.075 -0.9375   1.2 3.075 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -0.1875   1.275 3.075 -0.1875   1.275 3.15 -0.1875   1.2 3.15 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -0.9375   1.275 3 -0.9375   1.275 2.925 -0.9375   1.2 2.925 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 2.925 -0.1875   1.275 2.925 -0.1875   1.275 3 -0.1875   1.2 3 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.225 -0.9375   1.2 3.225 -0.8625   1.2 3 -0.8625   1.2 3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3 -0.1875   1.2 3 -0.2625   1.2 3.225 -0.2625   1.2 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -0.2625   1.2 3.15 -0.8625   1.2 3.075 -0.8625   1.2 3.075 -0.2625 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.3 -0.1875   1.275 3.3 -0.1875   1.275 3.3 -0.9375   1.125 3.3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3.225 -0.9375   1.275 3.225 -0.9375   1.275 3.225 -0.1875   1.125 3.225 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.15 -0.1875   1.275 3.15 -0.1875   1.275 3.15 -0.9375   1.2 3.15 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.2 3.075 -0.9375   1.275 3.075 -0.9375   1.275 3.075 -0.1875   1.2 3.075 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 3 -0.1875   1.275 3 -0.1875   1.275 3 -0.9375   1.125 3 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.125 2.925 -0.9375   1.275 2.925 -0.9375   1.275 2.925 -0.1875   1.125 2.925 -0.1875 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.3 -0.9375   1.275 3.3 -0.1875   1.275 3.225 -0.1875   1.275 3.225 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3.15 -0.9375   1.275 3.15 -0.1875   1.275 3.075 -0.1875   1.275 3.075 -0.9375 LAYER skyhawk_roof
+QUAD ld_dark_gray 1.275 3 -0.9375   1.275 3 -0.1875   1.275 2.925 -0.1875   1.275 2.925 -0.9375 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.1125 -2.3625   -1.2188 3.1556 -2.3539 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.1556 -2.3539   -1.2188 3.192 -2.3295 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.192 -2.3295   -1.2188 3.2164 -2.2931 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.2164 -2.2931   -1.2188 3.225 -2.25 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.225 -2.25   -1.2188 3.2164 -2.2069 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.2164 -2.2069   -1.2188 3.192 -2.1705 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.192 -2.1705   -1.2188 3.1556 -2.1461 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.1556 -2.1461   -1.2188 3.1125 -2.1375 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.1125 -2.1375   -1.2188 3.0694 -2.1461 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.0694 -2.1461   -1.2188 3.033 -2.1705 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.033 -2.1705   -1.2188 3.0086 -2.2069 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.0086 -2.2069   -1.2188 3 -2.25 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3 -2.25   -1.2188 3.0086 -2.2931 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.0086 -2.2931   -1.2188 3.033 -2.3295 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.033 -2.3295   -1.2188 3.0694 -2.3539 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -2.25   -1.2188 3.0694 -2.3539   -1.2188 3.1125 -2.3625 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -2.1782   -1.2188 3.2511 -2.1926   -1.2188 3.2625 -2.25   -1.2188 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -2.1174   -1.2188 3.2186 -2.1439   -1.2188 3.2511 -2.1926   -1.2188 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -2.0768   -1.2188 3.1699 -2.1114   -1.2188 3.2186 -2.1439   -1.2188 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -2.0625   -1.2188 3.1125 -2.1   -1.2188 3.1699 -2.1114   -1.2188 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -2.0768   -1.2188 3.0551 -2.1114   -1.2188 3.1125 -2.1   -1.2188 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -2.1174   -1.2188 3.0064 -2.1439   -1.2188 3.0551 -2.1114   -1.2188 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -2.1782   -1.2188 2.9739 -2.1926   -1.2188 3.0064 -2.1439   -1.2188 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.925 -2.25   -1.2188 2.9625 -2.25   -1.2188 2.9739 -2.1926   -1.2188 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -2.3218   -1.2188 2.9739 -2.3074   -1.2188 2.9625 -2.25   -1.2188 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -2.3826   -1.2188 3.0064 -2.3561   -1.2188 2.9739 -2.3074   -1.2188 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -2.4232   -1.2188 3.0551 -2.3886   -1.2188 3.0064 -2.3561   -1.2188 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -2.4375   -1.2188 3.1125 -2.4   -1.2188 3.0551 -2.3886   -1.2188 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -2.4232   -1.2188 3.1699 -2.3886   -1.2188 3.1125 -2.4   -1.2188 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -2.3826   -1.2188 3.2186 -2.3561   -1.2188 3.1699 -2.3886   -1.2188 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -2.3218   -1.2188 3.2511 -2.3074   -1.2188 3.2186 -2.3561   -1.2188 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.3 -2.25   -1.2188 3.2625 -2.25   -1.2188 3.2511 -2.3074   -1.2188 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -2.0625   -1.2188 3.1843 -2.0768   -1.275 3.1843 -2.0768   -1.275 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -2.0768   -1.2188 3.2451 -2.1174   -1.275 3.2451 -2.1174   -1.275 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -2.1174   -1.2188 3.2857 -2.1782   -1.275 3.2857 -2.1782   -1.275 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -2.1782   -1.2188 3.3 -2.25   -1.275 3.3 -2.25   -1.275 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.3 -2.25   -1.2188 3.2857 -2.3218   -1.275 3.2857 -2.3218   -1.275 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -2.3218   -1.2188 3.2451 -2.3826   -1.275 3.2451 -2.3826   -1.275 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -2.3826   -1.2188 3.1843 -2.4232   -1.275 3.1843 -2.4232   -1.275 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -2.4232   -1.2188 3.1125 -2.4375   -1.275 3.1125 -2.4375   -1.275 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -2.4375   -1.2188 3.0407 -2.4232   -1.275 3.0407 -2.4232   -1.275 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -2.4232   -1.2188 2.9799 -2.3826   -1.275 2.9799 -2.3826   -1.275 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -2.3826   -1.2188 2.9393 -2.3218   -1.275 2.9393 -2.3218   -1.275 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -2.3218   -1.2188 2.925 -2.25   -1.275 2.925 -2.25   -1.275 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.925 -2.25   -1.2188 2.9393 -2.1782   -1.275 2.9393 -2.1782   -1.275 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -2.1782   -1.2188 2.9799 -2.1174   -1.275 2.9799 -2.1174   -1.275 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -2.1174   -1.2188 3.0407 -2.0768   -1.275 3.0407 -2.0768   -1.275 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -2.0768   -1.2188 3.1125 -2.0625   -1.275 3.1125 -2.0625   -1.275 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2857 -2.3218   -1.275 3.2511 -2.3074   -1.275 3.2625 -2.25   -1.275 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2451 -2.3826   -1.275 3.2186 -2.3561   -1.275 3.2511 -2.3074   -1.275 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1843 -2.4232   -1.275 3.1699 -2.3886   -1.275 3.2186 -2.3561   -1.275 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -2.4375   -1.275 3.1125 -2.4   -1.275 3.1699 -2.3886   -1.275 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0407 -2.4232   -1.275 3.0551 -2.3886   -1.275 3.1125 -2.4   -1.275 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9799 -2.3826   -1.275 3.0064 -2.3561   -1.275 3.0551 -2.3886   -1.275 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9393 -2.3218   -1.275 2.9739 -2.3074   -1.275 3.0064 -2.3561   -1.275 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.925 -2.25   -1.275 2.9625 -2.25   -1.275 2.9739 -2.3074   -1.275 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9393 -2.1782   -1.275 2.9739 -2.1926   -1.275 2.9625 -2.25   -1.275 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9799 -2.1174   -1.275 3.0064 -2.1439   -1.275 2.9739 -2.1926   -1.275 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0407 -2.0768   -1.275 3.0551 -2.1114   -1.275 3.0064 -2.1439   -1.275 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -2.0625   -1.275 3.1125 -2.1   -1.275 3.0551 -2.1114   -1.275 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1843 -2.0768   -1.275 3.1699 -2.1114   -1.275 3.1125 -2.1   -1.275 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2451 -2.1174   -1.275 3.2186 -2.1439   -1.275 3.1699 -2.1114   -1.275 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2857 -2.1782   -1.275 3.2511 -2.1926   -1.275 3.2186 -2.1439   -1.275 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.3 -2.25   -1.275 3.2625 -2.25   -1.275 3.2511 -2.1926   -1.275 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2511 -2.3074   -1.275 3.2164 -2.2931   -1.275 3.225 -2.25   -1.275 3.2625 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2186 -2.3561   -1.275 3.192 -2.3295   -1.275 3.2164 -2.2931   -1.275 3.2511 -2.3074 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1699 -2.3886   -1.275 3.1556 -2.3539   -1.275 3.192 -2.3295   -1.275 3.2186 -2.3561 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -2.4   -1.275 3.1125 -2.3625   -1.275 3.1556 -2.3539   -1.275 3.1699 -2.3886 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0551 -2.3886   -1.275 3.0694 -2.3539   -1.275 3.1125 -2.3625   -1.275 3.1125 -2.4 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0064 -2.3561   -1.275 3.033 -2.3295   -1.275 3.0694 -2.3539   -1.275 3.0551 -2.3886 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9739 -2.3074   -1.275 3.0086 -2.2931   -1.275 3.033 -2.3295   -1.275 3.0064 -2.3561 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9625 -2.25   -1.275 3 -2.25   -1.275 3.0086 -2.2931   -1.275 2.9739 -2.3074 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9739 -2.1926   -1.275 3.0086 -2.2069   -1.275 3 -2.25   -1.275 2.9625 -2.25 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0064 -2.1439   -1.275 3.033 -2.1705   -1.275 3.0086 -2.2069   -1.275 2.9739 -2.1926 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0551 -2.1114   -1.275 3.0694 -2.1461   -1.275 3.033 -2.1705   -1.275 3.0064 -2.1439 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -2.1   -1.275 3.1125 -2.1375   -1.275 3.0694 -2.1461   -1.275 3.0551 -2.1114 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1699 -2.1114   -1.275 3.1556 -2.1461   -1.275 3.1125 -2.1375   -1.275 3.1125 -2.1 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2186 -2.1439   -1.275 3.192 -2.1705   -1.275 3.1556 -2.1461   -1.275 3.1699 -2.1114 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2511 -2.1926   -1.275 3.2164 -2.2069   -1.275 3.192 -2.1705   -1.275 3.2186 -2.1439 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2625 -2.25   -1.275 3.225 -2.25   -1.275 3.2164 -2.2069   -1.275 3.2511 -2.1926 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.1125 -2.1375   1.2188 3.1556 -2.1461 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.1556 -2.1461   1.2188 3.192 -2.1705 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.192 -2.1705   1.2188 3.2164 -2.2069 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.2164 -2.2069   1.2188 3.225 -2.25 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.225 -2.25   1.2188 3.2164 -2.2931 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.2164 -2.2931   1.2188 3.192 -2.3295 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.192 -2.3295   1.2188 3.1556 -2.3539 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.1556 -2.3539   1.2188 3.1125 -2.3625 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.1125 -2.3625   1.2188 3.0694 -2.3539 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.0694 -2.3539   1.2188 3.033 -2.3295 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.033 -2.3295   1.2188 3.0086 -2.2931 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.0086 -2.2931   1.2188 3 -2.25 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3 -2.25   1.2188 3.0086 -2.2069 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.0086 -2.2069   1.2188 3.033 -2.1705 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.033 -2.1705   1.2188 3.0694 -2.1461 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -2.25   1.2188 3.0694 -2.1461   1.2188 3.1125 -2.1375 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -2.3218   1.2188 3.2511 -2.3074   1.2188 3.2625 -2.25   1.2188 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -2.3826   1.2188 3.2186 -2.3561   1.2188 3.2511 -2.3074   1.2188 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -2.4232   1.2188 3.1699 -2.3886   1.2188 3.2186 -2.3561   1.2188 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -2.4375   1.2188 3.1125 -2.4   1.2188 3.1699 -2.3886   1.2188 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -2.4232   1.2188 3.0551 -2.3886   1.2188 3.1125 -2.4   1.2188 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -2.3826   1.2188 3.0064 -2.3561   1.2188 3.0551 -2.3886   1.2188 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -2.3218   1.2188 2.9739 -2.3074   1.2188 3.0064 -2.3561   1.2188 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.925 -2.25   1.2188 2.9625 -2.25   1.2188 2.9739 -2.3074   1.2188 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -2.1782   1.2188 2.9739 -2.1926   1.2188 2.9625 -2.25   1.2188 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -2.1174   1.2188 3.0064 -2.1439   1.2188 2.9739 -2.1926   1.2188 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -2.0768   1.2188 3.0551 -2.1114   1.2188 3.0064 -2.1439   1.2188 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -2.0625   1.2188 3.1125 -2.1   1.2188 3.0551 -2.1114   1.2188 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -2.0768   1.2188 3.1699 -2.1114   1.2188 3.1125 -2.1   1.2188 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -2.1174   1.2188 3.2186 -2.1439   1.2188 3.1699 -2.1114   1.2188 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -2.1782   1.2188 3.2511 -2.1926   1.2188 3.2186 -2.1439   1.2188 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.3 -2.25   1.2188 3.2625 -2.25   1.2188 3.2511 -2.1926   1.2188 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -2.4375   1.2188 3.1843 -2.4232   1.275 3.1843 -2.4232   1.275 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -2.4232   1.2188 3.2451 -2.3826   1.275 3.2451 -2.3826   1.275 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -2.3826   1.2188 3.2857 -2.3218   1.275 3.2857 -2.3218   1.275 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -2.3218   1.2188 3.3 -2.25   1.275 3.3 -2.25   1.275 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.3 -2.25   1.2188 3.2857 -2.1782   1.275 3.2857 -2.1782   1.275 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -2.1782   1.2188 3.2451 -2.1174   1.275 3.2451 -2.1174   1.275 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -2.1174   1.2188 3.1843 -2.0768   1.275 3.1843 -2.0768   1.275 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -2.0768   1.2188 3.1125 -2.0625   1.275 3.1125 -2.0625   1.275 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -2.0625   1.2188 3.0407 -2.0768   1.275 3.0407 -2.0768   1.275 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -2.0768   1.2188 2.9799 -2.1174   1.275 2.9799 -2.1174   1.275 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -2.1174   1.2188 2.9393 -2.1782   1.275 2.9393 -2.1782   1.275 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -2.1782   1.2188 2.925 -2.25   1.275 2.925 -2.25   1.275 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.925 -2.25   1.2188 2.9393 -2.3218   1.275 2.9393 -2.3218   1.275 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -2.3218   1.2188 2.9799 -2.3826   1.275 2.9799 -2.3826   1.275 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -2.3826   1.2188 3.0407 -2.4232   1.275 3.0407 -2.4232   1.275 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -2.4232   1.2188 3.1125 -2.4375   1.275 3.1125 -2.4375   1.275 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2857 -2.1782   1.275 3.2511 -2.1926   1.275 3.2625 -2.25   1.275 3.3 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2451 -2.1174   1.275 3.2186 -2.1439   1.275 3.2511 -2.1926   1.275 3.2857 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1843 -2.0768   1.275 3.1699 -2.1114   1.275 3.2186 -2.1439   1.275 3.2451 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -2.0625   1.275 3.1125 -2.1   1.275 3.1699 -2.1114   1.275 3.1843 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0407 -2.0768   1.275 3.0551 -2.1114   1.275 3.1125 -2.1   1.275 3.1125 -2.0625 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9799 -2.1174   1.275 3.0064 -2.1439   1.275 3.0551 -2.1114   1.275 3.0407 -2.0768 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9393 -2.1782   1.275 2.9739 -2.1926   1.275 3.0064 -2.1439   1.275 2.9799 -2.1174 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.925 -2.25   1.275 2.9625 -2.25   1.275 2.9739 -2.1926   1.275 2.9393 -2.1782 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9393 -2.3218   1.275 2.9739 -2.3074   1.275 2.9625 -2.25   1.275 2.925 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9799 -2.3826   1.275 3.0064 -2.3561   1.275 2.9739 -2.3074   1.275 2.9393 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0407 -2.4232   1.275 3.0551 -2.3886   1.275 3.0064 -2.3561   1.275 2.9799 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -2.4375   1.275 3.1125 -2.4   1.275 3.0551 -2.3886   1.275 3.0407 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1843 -2.4232   1.275 3.1699 -2.3886   1.275 3.1125 -2.4   1.275 3.1125 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2451 -2.3826   1.275 3.2186 -2.3561   1.275 3.1699 -2.3886   1.275 3.1843 -2.4232 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2857 -2.3218   1.275 3.2511 -2.3074   1.275 3.2186 -2.3561   1.275 3.2451 -2.3826 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.3 -2.25   1.275 3.2625 -2.25   1.275 3.2511 -2.3074   1.275 3.2857 -2.3218 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2511 -2.1926   1.275 3.2164 -2.2069   1.275 3.225 -2.25   1.275 3.2625 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2186 -2.1439   1.275 3.192 -2.1705   1.275 3.2164 -2.2069   1.275 3.2511 -2.1926 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1699 -2.1114   1.275 3.1556 -2.1461   1.275 3.192 -2.1705   1.275 3.2186 -2.1439 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -2.1   1.275 3.1125 -2.1375   1.275 3.1556 -2.1461   1.275 3.1699 -2.1114 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0551 -2.1114   1.275 3.0694 -2.1461   1.275 3.1125 -2.1375   1.275 3.1125 -2.1 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0064 -2.1439   1.275 3.033 -2.1705   1.275 3.0694 -2.1461   1.275 3.0551 -2.1114 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9739 -2.1926   1.275 3.0086 -2.2069   1.275 3.033 -2.1705   1.275 3.0064 -2.1439 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9625 -2.25   1.275 3 -2.25   1.275 3.0086 -2.2069   1.275 2.9739 -2.1926 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9739 -2.3074   1.275 3.0086 -2.2931   1.275 3 -2.25   1.275 2.9625 -2.25 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0064 -2.3561   1.275 3.033 -2.3295   1.275 3.0086 -2.2931   1.275 2.9739 -2.3074 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0551 -2.3886   1.275 3.0694 -2.3539   1.275 3.033 -2.3295   1.275 3.0064 -2.3561 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -2.4   1.275 3.1125 -2.3625   1.275 3.0694 -2.3539   1.275 3.0551 -2.3886 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1699 -2.3886   1.275 3.1556 -2.3539   1.275 3.1125 -2.3625   1.275 3.1125 -2.4 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2186 -2.3561   1.275 3.192 -2.3295   1.275 3.1556 -2.3539   1.275 3.1699 -2.3886 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2511 -2.3074   1.275 3.2164 -2.2931   1.275 3.192 -2.3295   1.275 3.2186 -2.3561 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2625 -2.25   1.275 3.225 -2.25   1.275 3.2164 -2.2931   1.275 3.2511 -2.3074 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.1125 -1.2375   -1.2188 3.1556 -1.2289 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.1556 -1.2289   -1.2188 3.192 -1.2045 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.192 -1.2045   -1.2188 3.2164 -1.1681 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.2164 -1.1681   -1.2188 3.225 -1.125 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.225 -1.125   -1.2188 3.2164 -1.0819 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.2164 -1.0819   -1.2188 3.192 -1.0455 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.192 -1.0455   -1.2188 3.1556 -1.0211 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.1556 -1.0211   -1.2188 3.1125 -1.0125 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.1125 -1.0125   -1.2188 3.0694 -1.0211 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.0694 -1.0211   -1.2188 3.033 -1.0455 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.033 -1.0455   -1.2188 3.0086 -1.0819 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.0086 -1.0819   -1.2188 3 -1.125 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3 -1.125   -1.2188 3.0086 -1.1681 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.0086 -1.1681   -1.2188 3.033 -1.2045 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.033 -1.2045   -1.2188 3.0694 -1.2289 LAYER skyhawk_roof
+TRI ld_black -1.2188 3.1125 -1.125   -1.2188 3.0694 -1.2289   -1.2188 3.1125 -1.2375 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -1.0532   -1.2188 3.2511 -1.0676   -1.2188 3.2625 -1.125   -1.2188 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -0.9924   -1.2188 3.2186 -1.0189   -1.2188 3.2511 -1.0676   -1.2188 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -0.9518   -1.2188 3.1699 -0.9864   -1.2188 3.2186 -1.0189   -1.2188 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -0.9375   -1.2188 3.1125 -0.975   -1.2188 3.1699 -0.9864   -1.2188 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -0.9518   -1.2188 3.0551 -0.9864   -1.2188 3.1125 -0.975   -1.2188 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -0.9924   -1.2188 3.0064 -1.0189   -1.2188 3.0551 -0.9864   -1.2188 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -1.0532   -1.2188 2.9739 -1.0676   -1.2188 3.0064 -1.0189   -1.2188 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.925 -1.125   -1.2188 2.9625 -1.125   -1.2188 2.9739 -1.0676   -1.2188 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -1.1968   -1.2188 2.9739 -1.1824   -1.2188 2.9625 -1.125   -1.2188 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -1.2576   -1.2188 3.0064 -1.2311   -1.2188 2.9739 -1.1824   -1.2188 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -1.2982   -1.2188 3.0551 -1.2636   -1.2188 3.0064 -1.2311   -1.2188 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -1.3125   -1.2188 3.1125 -1.275   -1.2188 3.0551 -1.2636   -1.2188 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -1.2982   -1.2188 3.1699 -1.2636   -1.2188 3.1125 -1.275   -1.2188 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -1.2576   -1.2188 3.2186 -1.2311   -1.2188 3.1699 -1.2636   -1.2188 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -1.1968   -1.2188 3.2511 -1.1824   -1.2188 3.2186 -1.2311   -1.2188 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.3 -1.125   -1.2188 3.2625 -1.125   -1.2188 3.2511 -1.1824   -1.2188 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -0.9375   -1.2188 3.1843 -0.9518   -1.275 3.1843 -0.9518   -1.275 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -0.9518   -1.2188 3.2451 -0.9924   -1.275 3.2451 -0.9924   -1.275 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -0.9924   -1.2188 3.2857 -1.0532   -1.275 3.2857 -1.0532   -1.275 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -1.0532   -1.2188 3.3 -1.125   -1.275 3.3 -1.125   -1.275 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.3 -1.125   -1.2188 3.2857 -1.1968   -1.275 3.2857 -1.1968   -1.275 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2857 -1.1968   -1.2188 3.2451 -1.2576   -1.275 3.2451 -1.2576   -1.275 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.2451 -1.2576   -1.2188 3.1843 -1.2982   -1.275 3.1843 -1.2982   -1.275 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1843 -1.2982   -1.2188 3.1125 -1.3125   -1.275 3.1125 -1.3125   -1.275 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.1125 -1.3125   -1.2188 3.0407 -1.2982   -1.275 3.0407 -1.2982   -1.275 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -1.2982   -1.2188 2.9799 -1.2576   -1.275 2.9799 -1.2576   -1.275 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -1.2576   -1.2188 2.9393 -1.1968   -1.275 2.9393 -1.1968   -1.275 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -1.1968   -1.2188 2.925 -1.125   -1.275 2.925 -1.125   -1.275 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.925 -1.125   -1.2188 2.9393 -1.0532   -1.275 2.9393 -1.0532   -1.275 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9393 -1.0532   -1.2188 2.9799 -0.9924   -1.275 2.9799 -0.9924   -1.275 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.2188 2.9799 -0.9924   -1.2188 3.0407 -0.9518   -1.275 3.0407 -0.9518   -1.275 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.2188 3.0407 -0.9518   -1.2188 3.1125 -0.9375   -1.275 3.1125 -0.9375   -1.275 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2857 -1.1968   -1.275 3.2511 -1.1824   -1.275 3.2625 -1.125   -1.275 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2451 -1.2576   -1.275 3.2186 -1.2311   -1.275 3.2511 -1.1824   -1.275 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1843 -1.2982   -1.275 3.1699 -1.2636   -1.275 3.2186 -1.2311   -1.275 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -1.3125   -1.275 3.1125 -1.275   -1.275 3.1699 -1.2636   -1.275 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0407 -1.2982   -1.275 3.0551 -1.2636   -1.275 3.1125 -1.275   -1.275 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9799 -1.2576   -1.275 3.0064 -1.2311   -1.275 3.0551 -1.2636   -1.275 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9393 -1.1968   -1.275 2.9739 -1.1824   -1.275 3.0064 -1.2311   -1.275 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.925 -1.125   -1.275 2.9625 -1.125   -1.275 2.9739 -1.1824   -1.275 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9393 -1.0532   -1.275 2.9739 -1.0676   -1.275 2.9625 -1.125   -1.275 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9799 -0.9924   -1.275 3.0064 -1.0189   -1.275 2.9739 -1.0676   -1.275 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0407 -0.9518   -1.275 3.0551 -0.9864   -1.275 3.0064 -1.0189   -1.275 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -0.9375   -1.275 3.1125 -0.975   -1.275 3.0551 -0.9864   -1.275 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1843 -0.9518   -1.275 3.1699 -0.9864   -1.275 3.1125 -0.975   -1.275 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2451 -0.9924   -1.275 3.2186 -1.0189   -1.275 3.1699 -0.9864   -1.275 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2857 -1.0532   -1.275 3.2511 -1.0676   -1.275 3.2186 -1.0189   -1.275 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.3 -1.125   -1.275 3.2625 -1.125   -1.275 3.2511 -1.0676   -1.275 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2511 -1.1824   -1.275 3.2164 -1.1681   -1.275 3.225 -1.125   -1.275 3.2625 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2186 -1.2311   -1.275 3.192 -1.2045   -1.275 3.2164 -1.1681   -1.275 3.2511 -1.1824 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1699 -1.2636   -1.275 3.1556 -1.2289   -1.275 3.192 -1.2045   -1.275 3.2186 -1.2311 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -1.275   -1.275 3.1125 -1.2375   -1.275 3.1556 -1.2289   -1.275 3.1699 -1.2636 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0551 -1.2636   -1.275 3.0694 -1.2289   -1.275 3.1125 -1.2375   -1.275 3.1125 -1.275 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0064 -1.2311   -1.275 3.033 -1.2045   -1.275 3.0694 -1.2289   -1.275 3.0551 -1.2636 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9739 -1.1824   -1.275 3.0086 -1.1681   -1.275 3.033 -1.2045   -1.275 3.0064 -1.2311 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9625 -1.125   -1.275 3 -1.125   -1.275 3.0086 -1.1681   -1.275 2.9739 -1.1824 LAYER skyhawk_roof
+QUAD ld_black -1.275 2.9739 -1.0676   -1.275 3.0086 -1.0819   -1.275 3 -1.125   -1.275 2.9625 -1.125 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0064 -1.0189   -1.275 3.033 -1.0455   -1.275 3.0086 -1.0819   -1.275 2.9739 -1.0676 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.0551 -0.9864   -1.275 3.0694 -1.0211   -1.275 3.033 -1.0455   -1.275 3.0064 -1.0189 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1125 -0.975   -1.275 3.1125 -1.0125   -1.275 3.0694 -1.0211   -1.275 3.0551 -0.9864 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.1699 -0.9864   -1.275 3.1556 -1.0211   -1.275 3.1125 -1.0125   -1.275 3.1125 -0.975 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2186 -1.0189   -1.275 3.192 -1.0455   -1.275 3.1556 -1.0211   -1.275 3.1699 -0.9864 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2511 -1.0676   -1.275 3.2164 -1.0819   -1.275 3.192 -1.0455   -1.275 3.2186 -1.0189 LAYER skyhawk_roof
+QUAD ld_black -1.275 3.2625 -1.125   -1.275 3.225 -1.125   -1.275 3.2164 -1.0819   -1.275 3.2511 -1.0676 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.1125 -1.0125   1.2188 3.1556 -1.0211 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.1556 -1.0211   1.2188 3.192 -1.0455 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.192 -1.0455   1.2188 3.2164 -1.0819 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.2164 -1.0819   1.2188 3.225 -1.125 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.225 -1.125   1.2188 3.2164 -1.1681 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.2164 -1.1681   1.2188 3.192 -1.2045 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.192 -1.2045   1.2188 3.1556 -1.2289 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.1556 -1.2289   1.2188 3.1125 -1.2375 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.1125 -1.2375   1.2188 3.0694 -1.2289 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.0694 -1.2289   1.2188 3.033 -1.2045 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.033 -1.2045   1.2188 3.0086 -1.1681 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.0086 -1.1681   1.2188 3 -1.125 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3 -1.125   1.2188 3.0086 -1.0819 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.0086 -1.0819   1.2188 3.033 -1.0455 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.033 -1.0455   1.2188 3.0694 -1.0211 LAYER skyhawk_roof
+TRI ld_black 1.2188 3.1125 -1.125   1.2188 3.0694 -1.0211   1.2188 3.1125 -1.0125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -1.1968   1.2188 3.2511 -1.1824   1.2188 3.2625 -1.125   1.2188 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -1.2576   1.2188 3.2186 -1.2311   1.2188 3.2511 -1.1824   1.2188 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -1.2982   1.2188 3.1699 -1.2636   1.2188 3.2186 -1.2311   1.2188 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -1.3125   1.2188 3.1125 -1.275   1.2188 3.1699 -1.2636   1.2188 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -1.2982   1.2188 3.0551 -1.2636   1.2188 3.1125 -1.275   1.2188 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -1.2576   1.2188 3.0064 -1.2311   1.2188 3.0551 -1.2636   1.2188 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -1.1968   1.2188 2.9739 -1.1824   1.2188 3.0064 -1.2311   1.2188 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.925 -1.125   1.2188 2.9625 -1.125   1.2188 2.9739 -1.1824   1.2188 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -1.0532   1.2188 2.9739 -1.0676   1.2188 2.9625 -1.125   1.2188 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -0.9924   1.2188 3.0064 -1.0189   1.2188 2.9739 -1.0676   1.2188 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -0.9518   1.2188 3.0551 -0.9864   1.2188 3.0064 -1.0189   1.2188 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -0.9375   1.2188 3.1125 -0.975   1.2188 3.0551 -0.9864   1.2188 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -0.9518   1.2188 3.1699 -0.9864   1.2188 3.1125 -0.975   1.2188 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -0.9924   1.2188 3.2186 -1.0189   1.2188 3.1699 -0.9864   1.2188 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -1.0532   1.2188 3.2511 -1.0676   1.2188 3.2186 -1.0189   1.2188 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.3 -1.125   1.2188 3.2625 -1.125   1.2188 3.2511 -1.0676   1.2188 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -1.3125   1.2188 3.1843 -1.2982   1.275 3.1843 -1.2982   1.275 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -1.2982   1.2188 3.2451 -1.2576   1.275 3.2451 -1.2576   1.275 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -1.2576   1.2188 3.2857 -1.1968   1.275 3.2857 -1.1968   1.275 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -1.1968   1.2188 3.3 -1.125   1.275 3.3 -1.125   1.275 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.3 -1.125   1.2188 3.2857 -1.0532   1.275 3.2857 -1.0532   1.275 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2857 -1.0532   1.2188 3.2451 -0.9924   1.275 3.2451 -0.9924   1.275 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.2451 -0.9924   1.2188 3.1843 -0.9518   1.275 3.1843 -0.9518   1.275 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1843 -0.9518   1.2188 3.1125 -0.9375   1.275 3.1125 -0.9375   1.275 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.1125 -0.9375   1.2188 3.0407 -0.9518   1.275 3.0407 -0.9518   1.275 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -0.9518   1.2188 2.9799 -0.9924   1.275 2.9799 -0.9924   1.275 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -0.9924   1.2188 2.9393 -1.0532   1.275 2.9393 -1.0532   1.275 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -1.0532   1.2188 2.925 -1.125   1.275 2.925 -1.125   1.275 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.925 -1.125   1.2188 2.9393 -1.1968   1.275 2.9393 -1.1968   1.275 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9393 -1.1968   1.2188 2.9799 -1.2576   1.275 2.9799 -1.2576   1.275 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.2188 2.9799 -1.2576   1.2188 3.0407 -1.2982   1.275 3.0407 -1.2982   1.275 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.2188 3.0407 -1.2982   1.2188 3.1125 -1.3125   1.275 3.1125 -1.3125   1.275 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2857 -1.0532   1.275 3.2511 -1.0676   1.275 3.2625 -1.125   1.275 3.3 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2451 -0.9924   1.275 3.2186 -1.0189   1.275 3.2511 -1.0676   1.275 3.2857 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1843 -0.9518   1.275 3.1699 -0.9864   1.275 3.2186 -1.0189   1.275 3.2451 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -0.9375   1.275 3.1125 -0.975   1.275 3.1699 -0.9864   1.275 3.1843 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0407 -0.9518   1.275 3.0551 -0.9864   1.275 3.1125 -0.975   1.275 3.1125 -0.9375 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9799 -0.9924   1.275 3.0064 -1.0189   1.275 3.0551 -0.9864   1.275 3.0407 -0.9518 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9393 -1.0532   1.275 2.9739 -1.0676   1.275 3.0064 -1.0189   1.275 2.9799 -0.9924 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.925 -1.125   1.275 2.9625 -1.125   1.275 2.9739 -1.0676   1.275 2.9393 -1.0532 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9393 -1.1968   1.275 2.9739 -1.1824   1.275 2.9625 -1.125   1.275 2.925 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9799 -1.2576   1.275 3.0064 -1.2311   1.275 2.9739 -1.1824   1.275 2.9393 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0407 -1.2982   1.275 3.0551 -1.2636   1.275 3.0064 -1.2311   1.275 2.9799 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -1.3125   1.275 3.1125 -1.275   1.275 3.0551 -1.2636   1.275 3.0407 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1843 -1.2982   1.275 3.1699 -1.2636   1.275 3.1125 -1.275   1.275 3.1125 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2451 -1.2576   1.275 3.2186 -1.2311   1.275 3.1699 -1.2636   1.275 3.1843 -1.2982 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2857 -1.1968   1.275 3.2511 -1.1824   1.275 3.2186 -1.2311   1.275 3.2451 -1.2576 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.3 -1.125   1.275 3.2625 -1.125   1.275 3.2511 -1.1824   1.275 3.2857 -1.1968 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2511 -1.0676   1.275 3.2164 -1.0819   1.275 3.225 -1.125   1.275 3.2625 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2186 -1.0189   1.275 3.192 -1.0455   1.275 3.2164 -1.0819   1.275 3.2511 -1.0676 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1699 -0.9864   1.275 3.1556 -1.0211   1.275 3.192 -1.0455   1.275 3.2186 -1.0189 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -0.975   1.275 3.1125 -1.0125   1.275 3.1556 -1.0211   1.275 3.1699 -0.9864 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0551 -0.9864   1.275 3.0694 -1.0211   1.275 3.1125 -1.0125   1.275 3.1125 -0.975 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0064 -1.0189   1.275 3.033 -1.0455   1.275 3.0694 -1.0211   1.275 3.0551 -0.9864 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9739 -1.0676   1.275 3.0086 -1.0819   1.275 3.033 -1.0455   1.275 3.0064 -1.0189 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9625 -1.125   1.275 3 -1.125   1.275 3.0086 -1.0819   1.275 2.9739 -1.0676 LAYER skyhawk_roof
+QUAD ld_black 1.275 2.9739 -1.1824   1.275 3.0086 -1.1681   1.275 3 -1.125   1.275 2.9625 -1.125 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0064 -1.2311   1.275 3.033 -1.2045   1.275 3.0086 -1.1681   1.275 2.9739 -1.1824 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.0551 -1.2636   1.275 3.0694 -1.2289   1.275 3.033 -1.2045   1.275 3.0064 -1.2311 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1125 -1.275   1.275 3.1125 -1.2375   1.275 3.0694 -1.2289   1.275 3.0551 -1.2636 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.1699 -1.2636   1.275 3.1556 -1.2289   1.275 3.1125 -1.2375   1.275 3.1125 -1.275 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2186 -1.2311   1.275 3.192 -1.2045   1.275 3.1556 -1.2289   1.275 3.1699 -1.2636 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2511 -1.1824   1.275 3.2164 -1.1681   1.275 3.192 -1.2045   1.275 3.2186 -1.2311 LAYER skyhawk_roof
+QUAD ld_black 1.275 3.2625 -1.125   1.275 3.225 -1.125   1.275 3.2164 -1.1681   1.275 3.2511 -1.1824 LAYER skyhawk_roof
+TRI ld_black -0.4181 3.1904 -4.0414   -0.4181 3.1875 -4.0414   -0.375 3.1875 -4.05 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.1904 -4.0414   -0.4545 3.1985 -4.017   -0.4545 3.1875 -4.017   -0.4181 3.1875 -4.0414 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.1985 -4.017   -0.4789 3.2106 -3.9806   -0.4789 3.1875 -3.9806   -0.4545 3.1875 -4.017 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.2106 -3.9806   -0.4875 3.225 -3.9375   -0.4875 3.1875 -3.9375   -0.4789 3.1875 -3.9806 LAYER skyhawk_roof
+TRI ld_black -0.3319 3.1904 -4.0414   -0.375 3.1875 -4.05   -0.3319 3.1875 -4.0414 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.1904 -4.0414   -0.3319 3.1875 -4.0414   -0.2955 3.1875 -4.017   -0.2955 3.1985 -4.017 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.1985 -4.017   -0.2955 3.1875 -4.017   -0.2711 3.1875 -3.9806   -0.2711 3.2106 -3.9806 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.2106 -3.9806   -0.2711 3.1875 -3.9806   -0.2625 3.1875 -3.9375   -0.2625 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.1875 -3.8944   -0.4875 3.1875 -3.9375   -0.4875 3.225 -3.9375   -0.4789 3.225 -3.8944 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.1875 -3.858   -0.4789 3.1875 -3.8944   -0.4789 3.225 -3.8944   -0.4545 3.225 -3.858 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.1875 -3.8336   -0.4545 3.1875 -3.858   -0.4545 3.225 -3.858   -0.4181 3.225 -3.8336 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.1875 -3.825   -0.4181 3.1875 -3.8336   -0.4181 3.225 -3.8336   -0.375 3.225 -3.825 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.1875 -3.8336   -0.375 3.1875 -3.825   -0.375 3.225 -3.825   -0.3319 3.225 -3.8336 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.1875 -3.858   -0.3319 3.1875 -3.8336   -0.3319 3.225 -3.8336   -0.2955 3.225 -3.858 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.1875 -3.8944   -0.2955 3.1875 -3.858   -0.2955 3.225 -3.858   -0.2711 3.225 -3.8944 LAYER skyhawk_roof
+QUAD ld_black -0.2625 3.1875 -3.9375   -0.2711 3.1875 -3.8944   -0.2711 3.225 -3.8944   -0.2625 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.4875 3.175 -3.9375   -0.4875 3.1875 -3.9375   -0.4789 3.1875 -3.8944   -0.4789 3.175 -3.8944 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.175 -3.8944   -0.4789 3.1875 -3.8944   -0.4545 3.1875 -3.858   -0.4545 3.175 -3.858 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.175 -3.858   -0.4545 3.1875 -3.858   -0.4181 3.1875 -3.8336   -0.4181 3.175 -3.8336 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.175 -3.8336   -0.4181 3.1875 -3.8336   -0.375 3.1875 -3.825   -0.375 3.175 -3.825 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.175 -3.825   -0.375 3.1875 -3.825   -0.3319 3.1875 -3.8336   -0.3319 3.175 -3.8336 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.175 -3.8336   -0.3319 3.1875 -3.8336   -0.2955 3.1875 -3.858   -0.2955 3.175 -3.858 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.175 -3.858   -0.2955 3.1875 -3.858   -0.2711 3.1875 -3.8944   -0.2711 3.175 -3.8944 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.175 -3.8944   -0.2711 3.1875 -3.8944   -0.2625 3.1875 -3.9375   -0.2625 3.175 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.2625 3.175 -3.9375   -0.2625 3.1875 -3.9375   -0.2711 3.1875 -3.9806   -0.2711 3.175 -3.9806 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.175 -3.9806   -0.2711 3.1875 -3.9806   -0.2955 3.1875 -4.017   -0.2955 3.175 -4.017 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.175 -4.017   -0.2955 3.1875 -4.017   -0.3319 3.1875 -4.0414   -0.3319 3.175 -4.0414 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.175 -4.0414   -0.3319 3.1875 -4.0414   -0.375 3.1875 -4.05   -0.375 3.175 -4.05 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.175 -4.05   -0.375 3.1875 -4.05   -0.4181 3.1875 -4.0414   -0.4181 3.175 -4.0414 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.175 -4.0414   -0.4181 3.1875 -4.0414   -0.4545 3.1875 -4.017   -0.4545 3.175 -4.017 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.175 -4.017   -0.4545 3.1875 -4.017   -0.4789 3.1875 -3.9806   -0.4789 3.175 -3.9806 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.175 -3.9806   -0.4789 3.1875 -3.9806   -0.4875 3.1875 -3.9375   -0.4875 3.175 -3.9375 LAYER skyhawk_roof
+TRI ld_black -0.4324 3.1788 -4.0761   -0.375 3.175 -4.0875   -0.4324 3.175 -4.0761 LAYER skyhawk_roof
+QUAD ld_black -0.4324 3.1788 -4.0761   -0.4324 3.175 -4.0761   -0.4811 3.175 -4.0436   -0.4811 3.1896 -4.0436 LAYER skyhawk_roof
+QUAD ld_black -0.4811 3.1896 -4.0436   -0.4811 3.175 -4.0436   -0.5136 3.175 -3.9949   -0.5136 3.2059 -3.9949 LAYER skyhawk_roof
+QUAD ld_black -0.5136 3.2059 -3.9949   -0.5136 3.175 -3.9949   -0.525 3.175 -3.9375   -0.525 3.225 -3.9375 LAYER skyhawk_roof
+TRI ld_black -0.3176 3.1788 -4.0761   -0.3176 3.175 -4.0761   -0.375 3.175 -4.0875 LAYER skyhawk_roof
+QUAD ld_black -0.3176 3.1788 -4.0761   -0.2689 3.1896 -4.0436   -0.2689 3.175 -4.0436   -0.3176 3.175 -4.0761 LAYER skyhawk_roof
+QUAD ld_black -0.2689 3.1896 -4.0436   -0.2364 3.2059 -3.9949   -0.2364 3.175 -3.9949   -0.2689 3.175 -4.0436 LAYER skyhawk_roof
+QUAD ld_black -0.2364 3.2059 -3.9949   -0.225 3.225 -3.9375   -0.225 3.175 -3.9375   -0.2364 3.175 -3.9949 LAYER skyhawk_roof
+QUAD ld_black -0.5136 3.175 -3.8801   -0.5136 3.225 -3.8801   -0.525 3.225 -3.9375   -0.525 3.175 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.4811 3.175 -3.8314   -0.4811 3.225 -3.8314   -0.5136 3.225 -3.8801   -0.5136 3.175 -3.8801 LAYER skyhawk_roof
+QUAD ld_black -0.4324 3.175 -3.7989   -0.4324 3.225 -3.7989   -0.4811 3.225 -3.8314   -0.4811 3.175 -3.8314 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.175 -3.7875   -0.375 3.225 -3.7875   -0.4324 3.225 -3.7989   -0.4324 3.175 -3.7989 LAYER skyhawk_roof
+QUAD ld_black -0.3176 3.175 -3.7989   -0.3176 3.225 -3.7989   -0.375 3.225 -3.7875   -0.375 3.175 -3.7875 LAYER skyhawk_roof
+QUAD ld_black -0.2689 3.175 -3.8314   -0.2689 3.225 -3.8314   -0.3176 3.225 -3.7989   -0.3176 3.175 -3.7989 LAYER skyhawk_roof
+QUAD ld_black -0.2364 3.175 -3.8801   -0.2364 3.225 -3.8801   -0.2689 3.225 -3.8314   -0.2689 3.175 -3.8314 LAYER skyhawk_roof
+QUAD ld_black -0.225 3.175 -3.9375   -0.225 3.225 -3.9375   -0.2364 3.225 -3.8801   -0.2364 3.175 -3.8801 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -3.5625   -0.675 2.85 -3.6375   -0.075 2.85 -3.6375   0 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0 2.85 -3.5625   -0.075 2.85 -3.6375   -0.075 2.85 -4.9875   0 2.85 -5.0625 LAYER skyhawk_roof
+QUAD ld_black 0 2.85 -5.0625   -0.075 2.85 -4.9875   -0.675 2.85 -4.9875   -0.75 2.85 -5.0625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -5.0625   -0.675 2.85 -4.9875   -0.675 2.85 -3.6375   -0.75 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.75 3.3 -3.5625   0 3.3 -3.5625   0 3.3 -3.9375   -0.75 3.3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.75 3.3 -3.5625   -0.75 2.85 -3.5625   0 2.85 -3.5625   0 3.3 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.675 3.225 -3.6375   -0.675 3.225 -3.9375   -0.075 3.225 -3.9375   -0.075 3.225 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.675 3.225 -3.6375   -0.075 3.225 -3.6375   -0.075 2.85 -3.6375   -0.675 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0 2.85 -5.0625   -0.75 2.85 -5.0625   -0.75 2.925 -5.0625   0 2.925 -5.0625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -3.5625   -0.75 3.3 -3.5625   -0.75 2.925 -5.0625   -0.75 2.85 -5.0625 LAYER skyhawk_roof
+TRI ld_black -0.75 3.3 -3.5625   -0.75 3.3 -3.9375   -0.75 2.925 -5.0625 LAYER skyhawk_roof
+QUAD ld_black -0.675 2.85 -3.6375   -0.675 2.925 -4.8375   -0.675 3.225 -3.9375   -0.675 3.225 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.675 2.925 -4.8375   -0.675 2.85 -3.6375   -0.675 2.85 -4.9875   -0.675 2.925 -4.9875 LAYER skyhawk_roof
+QUAD ld_black -0.075 3.225 -3.6375   -0.075 3.225 -3.9375   -0.075 2.925 -4.8375   -0.075 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.075 2.925 -4.9875   -0.075 2.85 -4.9875   -0.075 2.85 -3.6375   -0.075 2.925 -4.8375 LAYER skyhawk_roof
+QUAD ld_black -0.075 2.85 -4.9875   -0.075 2.925 -4.9875   -0.675 2.925 -4.9875   -0.675 2.85 -4.9875 LAYER skyhawk_roof
+QUAD ld_black -0.075 2.925 -4.8375   -0.675 2.925 -4.8375   -0.675 2.925 -4.9875   -0.075 2.925 -4.9875 LAYER skyhawk_roof
+QUAD ld_black -0.675 3.225 -3.9375   -0.675 2.925 -4.8375   -0.075 2.925 -4.8375   -0.075 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.75 3.3 -3.9375   0 3.3 -3.9375   0 2.925 -5.0625   -0.75 2.925 -5.0625 LAYER skyhawk_roof
+TRI ld_black 0.3319 3.1904 -4.0414   0.3319 3.1875 -4.0414   0.375 3.1875 -4.05 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.1904 -4.0414   0.2955 3.1985 -4.017   0.2955 3.1875 -4.017   0.3319 3.1875 -4.0414 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.1985 -4.017   0.2711 3.2106 -3.9806   0.2711 3.1875 -3.9806   0.2955 3.1875 -4.017 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.2106 -3.9806   0.2625 3.225 -3.9375   0.2625 3.1875 -3.9375   0.2711 3.1875 -3.9806 LAYER skyhawk_roof
+TRI ld_black 0.4181 3.1904 -4.0414   0.375 3.1875 -4.05   0.4181 3.1875 -4.0414 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.1904 -4.0414   0.4181 3.1875 -4.0414   0.4545 3.1875 -4.017   0.4545 3.1985 -4.017 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.1985 -4.017   0.4545 3.1875 -4.017   0.4789 3.1875 -3.9806   0.4789 3.2106 -3.9806 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.2106 -3.9806   0.4789 3.1875 -3.9806   0.4875 3.1875 -3.9375   0.4875 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.1875 -3.8944   0.2625 3.1875 -3.9375   0.2625 3.225 -3.9375   0.2711 3.225 -3.8944 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.1875 -3.858   0.2711 3.1875 -3.8944   0.2711 3.225 -3.8944   0.2955 3.225 -3.858 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.1875 -3.8336   0.2955 3.1875 -3.858   0.2955 3.225 -3.858   0.3319 3.225 -3.8336 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.1875 -3.825   0.3319 3.1875 -3.8336   0.3319 3.225 -3.8336   0.375 3.225 -3.825 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.1875 -3.8336   0.375 3.1875 -3.825   0.375 3.225 -3.825   0.4181 3.225 -3.8336 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.1875 -3.858   0.4181 3.1875 -3.8336   0.4181 3.225 -3.8336   0.4545 3.225 -3.858 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.1875 -3.8944   0.4545 3.1875 -3.858   0.4545 3.225 -3.858   0.4789 3.225 -3.8944 LAYER skyhawk_roof
+QUAD ld_black 0.4875 3.1875 -3.9375   0.4789 3.1875 -3.8944   0.4789 3.225 -3.8944   0.4875 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.2625 3.175 -3.9375   0.2625 3.1875 -3.9375   0.2711 3.1875 -3.8944   0.2711 3.175 -3.8944 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.175 -3.8944   0.2711 3.1875 -3.8944   0.2955 3.1875 -3.858   0.2955 3.175 -3.858 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.175 -3.858   0.2955 3.1875 -3.858   0.3319 3.1875 -3.8336   0.3319 3.175 -3.8336 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.175 -3.8336   0.3319 3.1875 -3.8336   0.375 3.1875 -3.825   0.375 3.175 -3.825 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.175 -3.825   0.375 3.1875 -3.825   0.4181 3.1875 -3.8336   0.4181 3.175 -3.8336 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.175 -3.8336   0.4181 3.1875 -3.8336   0.4545 3.1875 -3.858   0.4545 3.175 -3.858 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.175 -3.858   0.4545 3.1875 -3.858   0.4789 3.1875 -3.8944   0.4789 3.175 -3.8944 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.175 -3.8944   0.4789 3.1875 -3.8944   0.4875 3.1875 -3.9375   0.4875 3.175 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.4875 3.175 -3.9375   0.4875 3.1875 -3.9375   0.4789 3.1875 -3.9806   0.4789 3.175 -3.9806 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.175 -3.9806   0.4789 3.1875 -3.9806   0.4545 3.1875 -4.017   0.4545 3.175 -4.017 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.175 -4.017   0.4545 3.1875 -4.017   0.4181 3.1875 -4.0414   0.4181 3.175 -4.0414 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.175 -4.0414   0.4181 3.1875 -4.0414   0.375 3.1875 -4.05   0.375 3.175 -4.05 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.175 -4.05   0.375 3.1875 -4.05   0.3319 3.1875 -4.0414   0.3319 3.175 -4.0414 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.175 -4.0414   0.3319 3.1875 -4.0414   0.2955 3.1875 -4.017   0.2955 3.175 -4.017 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.175 -4.017   0.2955 3.1875 -4.017   0.2711 3.1875 -3.9806   0.2711 3.175 -3.9806 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.175 -3.9806   0.2711 3.1875 -3.9806   0.2625 3.1875 -3.9375   0.2625 3.175 -3.9375 LAYER skyhawk_roof
+TRI ld_black 0.3176 3.1788 -4.0761   0.375 3.175 -4.0875   0.3176 3.175 -4.0761 LAYER skyhawk_roof
+QUAD ld_black 0.3176 3.1788 -4.0761   0.3176 3.175 -4.0761   0.2689 3.175 -4.0436   0.2689 3.1896 -4.0436 LAYER skyhawk_roof
+QUAD ld_black 0.2689 3.1896 -4.0436   0.2689 3.175 -4.0436   0.2364 3.175 -3.9949   0.2364 3.2059 -3.9949 LAYER skyhawk_roof
+QUAD ld_black 0.2364 3.2059 -3.9949   0.2364 3.175 -3.9949   0.225 3.175 -3.9375   0.225 3.225 -3.9375 LAYER skyhawk_roof
+TRI ld_black 0.4324 3.1788 -4.0761   0.4324 3.175 -4.0761   0.375 3.175 -4.0875 LAYER skyhawk_roof
+QUAD ld_black 0.4324 3.1788 -4.0761   0.4811 3.1896 -4.0436   0.4811 3.175 -4.0436   0.4324 3.175 -4.0761 LAYER skyhawk_roof
+QUAD ld_black 0.4811 3.1896 -4.0436   0.5136 3.2059 -3.9949   0.5136 3.175 -3.9949   0.4811 3.175 -4.0436 LAYER skyhawk_roof
+QUAD ld_black 0.5136 3.2059 -3.9949   0.525 3.225 -3.9375   0.525 3.175 -3.9375   0.5136 3.175 -3.9949 LAYER skyhawk_roof
+QUAD ld_black 0.2364 3.175 -3.8801   0.2364 3.225 -3.8801   0.225 3.225 -3.9375   0.225 3.175 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.2689 3.175 -3.8314   0.2689 3.225 -3.8314   0.2364 3.225 -3.8801   0.2364 3.175 -3.8801 LAYER skyhawk_roof
+QUAD ld_black 0.3176 3.175 -3.7989   0.3176 3.225 -3.7989   0.2689 3.225 -3.8314   0.2689 3.175 -3.8314 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.175 -3.7875   0.375 3.225 -3.7875   0.3176 3.225 -3.7989   0.3176 3.175 -3.7989 LAYER skyhawk_roof
+QUAD ld_black 0.4324 3.175 -3.7989   0.4324 3.225 -3.7989   0.375 3.225 -3.7875   0.375 3.175 -3.7875 LAYER skyhawk_roof
+QUAD ld_black 0.4811 3.175 -3.8314   0.4811 3.225 -3.8314   0.4324 3.225 -3.7989   0.4324 3.175 -3.7989 LAYER skyhawk_roof
+QUAD ld_black 0.5136 3.175 -3.8801   0.5136 3.225 -3.8801   0.4811 3.225 -3.8314   0.4811 3.175 -3.8314 LAYER skyhawk_roof
+QUAD ld_black 0.525 3.175 -3.9375   0.525 3.225 -3.9375   0.5136 3.225 -3.8801   0.5136 3.175 -3.8801 LAYER skyhawk_roof
+QUAD ld_black 0 2.85 -3.5625   0.075 2.85 -3.6375   0.675 2.85 -3.6375   0.75 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -3.5625   0.675 2.85 -3.6375   0.675 2.85 -4.9875   0.75 2.85 -5.0625 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -5.0625   0.675 2.85 -4.9875   0.075 2.85 -4.9875   0 2.85 -5.0625 LAYER skyhawk_roof
+QUAD ld_black 0 2.85 -5.0625   0.075 2.85 -4.9875   0.075 2.85 -3.6375   0 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0 3.3 -3.5625   0.75 3.3 -3.5625   0.75 3.3 -3.9375   0 3.3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0 3.3 -3.5625   0 2.85 -3.5625   0.75 2.85 -3.5625   0.75 3.3 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.225 -3.6375   0.075 3.225 -3.9375   0.675 3.225 -3.9375   0.675 3.225 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.225 -3.6375   0.675 3.225 -3.6375   0.675 2.85 -3.6375   0.075 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -5.0625   0 2.85 -5.0625   0 2.925 -5.0625   0.75 2.925 -5.0625 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -3.5625   0.75 2.85 -5.0625   0.75 2.925 -5.0625   0.75 3.3 -3.5625 LAYER skyhawk_roof
+TRI ld_black 0.75 3.3 -3.5625   0.75 2.925 -5.0625   0.75 3.3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.075 2.85 -3.6375   0.075 2.925 -4.8375   0.075 3.225 -3.9375   0.075 3.225 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.075 2.925 -4.8375   0.075 2.85 -3.6375   0.075 2.85 -4.9875   0.075 2.925 -4.9875 LAYER skyhawk_roof
+QUAD ld_black 0.675 3.225 -3.6375   0.675 3.225 -3.9375   0.675 2.925 -4.8375   0.675 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.675 2.925 -4.9875   0.675 2.85 -4.9875   0.675 2.85 -3.6375   0.675 2.925 -4.8375 LAYER skyhawk_roof
+QUAD ld_black 0.675 2.85 -4.9875   0.675 2.925 -4.9875   0.075 2.925 -4.9875   0.075 2.85 -4.9875 LAYER skyhawk_roof
+QUAD ld_black 0.675 2.925 -4.8375   0.075 2.925 -4.8375   0.075 2.925 -4.9875   0.675 2.925 -4.9875 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.225 -3.9375   0.075 2.925 -4.8375   0.675 2.925 -4.8375   0.675 3.225 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0 3.3 -3.9375   0.75 3.3 -3.9375   0.75 2.925 -5.0625   0 2.925 -5.0625 LAYER skyhawk_roof
+QUAD ld_black -1.125 3.3 -3.1875   -0.75 3.3 -3.1875   -0.75 3.3 -3.5625   -1.125 3.3 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -1.125 3.3 -3.1875   -1.125 2.85 -3.1875   -0.75 2.85 -3.1875   -0.75 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -4.3125   -1.125 2.85 -4.3125   -1.125 2.925 -4.3125   -0.75 2.925 -4.3125 LAYER skyhawk_roof
+TRI ld_black -0.825 2.85 -3.2625   -0.825 2.85 -3.4875   -0.75 2.85 -3.1875 LAYER skyhawk_roof
+TRI ld_black -0.75 2.85 -3.1875   -0.825 2.85 -3.4875   -0.825 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black -1.05 2.85 -3.4875   -1.05 2.85 -3.2625   -1.125 2.85 -3.1875 LAYER skyhawk_roof
+TRI ld_black -1.05 2.85 -3.4875   -1.125 2.85 -3.1875   -1.05 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black -0.825 2.85 -3.5625   -0.825 2.85 -3.4875   -0.9 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black -0.975 2.85 -3.5625   -1.05 2.85 -3.4875   -1.05 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -3.1875   -0.825 2.85 -3.5625   -0.825 2.85 -4.2375   -0.75 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.85 -4.2375   -1.05 2.85 -3.5625   -1.125 2.85 -3.1875   -1.125 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.85 -3.4875   -0.975 2.85 -3.5625   -0.9 2.85 -3.5625   -0.825 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.85 -3.1875   -1.05 2.85 -3.2625   -0.825 2.85 -3.2625   -0.75 2.85 -3.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -4.3125   -0.825 2.85 -4.2375   -1.05 2.85 -4.2375   -1.125 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -1.05 3.225 -3.2625   -1.05 3.225 -3.4875   -0.825 3.225 -3.4875   -0.825 3.225 -3.2625 LAYER skyhawk_roof
+QUAD ld_black -1.05 3.225 -3.2625   -0.825 3.225 -3.2625   -0.825 2.85 -3.2625   -1.05 2.85 -3.2625 LAYER skyhawk_roof
+QUAD ld_black -1.05 3.225 -3.4875   -1.05 3.225 -3.2625   -1.05 2.85 -3.2625   -1.05 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black -0.825 3.225 -3.4875   -1.05 3.225 -3.4875   -1.05 2.85 -3.4875   -0.825 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black -0.825 3.225 -3.2625   -0.825 3.225 -3.4875   -0.825 2.85 -3.4875   -0.825 2.85 -3.2625 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.925 -4.2375   -0.825 2.925 -4.1625   -1.05 2.925 -4.1625   -1.05 2.925 -4.2375 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.925 -4.2375   -1.05 2.925 -4.2375   -1.05 2.85 -4.2375   -0.825 2.85 -4.2375 LAYER skyhawk_roof
+QUAD ld_black -0.975 2.85 -3.5625   -1.05 2.85 -3.5625   -1.05 3.225 -3.5625   -0.975 3.225 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.9 2.85 -3.5625   -0.9 3.225 -3.5625   -0.825 3.225 -3.5625   -0.825 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.9 2.85 -3.6375   -0.975 2.85 -3.6375   -0.975 3.1875 -3.6375   -0.9 3.1875 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.975 2.85 -3.5625   -0.975 2.85 -3.6375   -0.9 2.85 -3.6375   -0.9 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black -1.05 2.925 -4.1625   -1.05 2.85 -4.2375   -1.05 2.925 -4.2375 LAYER skyhawk_roof
+TRI ld_black -0.825 2.85 -4.2375   -0.825 2.925 -4.1625   -0.825 2.925 -4.2375 LAYER skyhawk_roof
+QUAD ld_black -0.975 2.85 -3.5625   -0.975 3.225 -3.5625   -0.975 3.1875 -3.6375   -0.975 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.9 3.1875 -3.6375   -0.9 3.225 -3.5625   -0.9 2.85 -3.5625   -0.9 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.85 -4.2375   -1.05 2.925 -4.1625   -1.05 3.225 -3.5625   -1.05 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.85 -4.2375   -0.825 2.85 -3.5625   -0.825 3.225 -3.5625   -0.825 2.925 -4.1625 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.925 -4.1625   -0.975 3.1875 -3.6375   -0.975 3.225 -3.5625   -1.05 3.225 -3.5625 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.925 -4.1625   -0.825 2.925 -4.1625   -0.9 3.1875 -3.6375   -0.975 3.1875 -3.6375 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.925 -4.1625   -0.825 3.225 -3.5625   -0.9 3.225 -3.5625   -0.9 3.1875 -3.6375 LAYER skyhawk_roof
+TRI ld_black -0.9088 3.0029 -4.0068   -0.9088 3 -4.0068   -0.9375 3 -4.0125 LAYER skyhawk_roof
+QUAD ld_black -0.9088 3.0029 -4.0068   -0.8845 3.011 -3.9905   -0.8845 3 -3.9905   -0.9088 3 -4.0068 LAYER skyhawk_roof
+QUAD ld_black -0.8845 3.011 -3.9905   -0.8682 3.0231 -3.9662   -0.8682 3 -3.9662   -0.8845 3 -3.9905 LAYER skyhawk_roof
+QUAD ld_black -0.8682 3.0231 -3.9662   -0.8625 3.0375 -3.9375   -0.8625 3 -3.9375   -0.8682 3 -3.9662 LAYER skyhawk_roof
+QUAD ld_black -0.8625 3.0375 -3.9375   -0.8682 3.0519 -3.9088   -0.8682 3 -3.9088   -0.8625 3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.8682 3.0519 -3.9088   -0.8845 3.064 -3.8845   -0.8845 3 -3.8845   -0.8682 3 -3.9088 LAYER skyhawk_roof
+QUAD ld_black -0.8845 3.064 -3.8845   -0.9088 3.0721 -3.8682   -0.9088 3 -3.8682   -0.8845 3 -3.8845 LAYER skyhawk_roof
+QUAD ld_black -0.9088 3.0721 -3.8682   -0.9375 3.075 -3.8625   -0.9375 3 -3.8625   -0.9088 3 -3.8682 LAYER skyhawk_roof
+QUAD ld_black -0.9375 3.075 -3.8625   -0.9662 3.0721 -3.8682   -0.9662 3 -3.8682   -0.9375 3 -3.8625 LAYER skyhawk_roof
+QUAD ld_black -0.9662 3.0721 -3.8682   -0.9905 3.064 -3.8845   -0.9905 3 -3.8845   -0.9662 3 -3.8682 LAYER skyhawk_roof
+QUAD ld_black -0.9905 3.064 -3.8845   -1.0068 3.0519 -3.9088   -1.0068 3 -3.9088   -0.9905 3 -3.8845 LAYER skyhawk_roof
+QUAD ld_black -1.0068 3.0519 -3.9088   -1.0125 3.0375 -3.9375   -1.0125 3 -3.9375   -1.0068 3 -3.9088 LAYER skyhawk_roof
+QUAD ld_black -1.0125 3.0375 -3.9375   -1.0068 3.0231 -3.9662   -1.0068 3 -3.9662   -1.0125 3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -1.0068 3.0231 -3.9662   -0.9905 3.011 -3.9905   -0.9905 3 -3.9905   -1.0068 3 -3.9662 LAYER skyhawk_roof
+QUAD ld_black -0.9905 3.011 -3.9905   -0.9662 3.0029 -4.0068   -0.9662 3 -4.0068   -0.9905 3 -3.9905 LAYER skyhawk_roof
+TRI ld_black -0.9662 3 -4.0068   -0.9662 3.0029 -4.0068   -0.9375 3 -4.0125 LAYER skyhawk_roof
+QUAD ld_black -0.9375 2.925 -4.0125   -0.9375 3 -4.0125   -0.9088 3 -4.0068   -0.9088 2.925 -4.0068 LAYER skyhawk_roof
+QUAD ld_black -0.9088 2.925 -4.0068   -0.9088 3 -4.0068   -0.8845 3 -3.9905   -0.8845 2.925 -3.9905 LAYER skyhawk_roof
+QUAD ld_black -0.8845 2.925 -3.9905   -0.8845 3 -3.9905   -0.8682 3 -3.9662   -0.8682 2.925 -3.9662 LAYER skyhawk_roof
+QUAD ld_black -0.8682 2.925 -3.9662   -0.8682 3 -3.9662   -0.8625 3 -3.9375   -0.8625 2.925 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -0.8625 2.925 -3.9375   -0.8625 3 -3.9375   -0.8682 3 -3.9088   -0.8682 2.925 -3.9088 LAYER skyhawk_roof
+QUAD ld_black -0.8682 2.925 -3.9088   -0.8682 3 -3.9088   -0.8845 3 -3.8845   -0.8845 2.925 -3.8845 LAYER skyhawk_roof
+QUAD ld_black -0.8845 2.925 -3.8845   -0.8845 3 -3.8845   -0.9088 3 -3.8682   -0.9088 2.925 -3.8682 LAYER skyhawk_roof
+QUAD ld_black -0.9088 2.925 -3.8682   -0.9088 3 -3.8682   -0.9375 3 -3.8625   -0.9375 2.925 -3.8625 LAYER skyhawk_roof
+QUAD ld_black -0.9375 2.925 -3.8625   -0.9375 3 -3.8625   -0.9662 3 -3.8682   -0.9662 2.925 -3.8682 LAYER skyhawk_roof
+QUAD ld_black -0.9662 2.925 -3.8682   -0.9662 3 -3.8682   -0.9905 3 -3.8845   -0.9905 2.925 -3.8845 LAYER skyhawk_roof
+QUAD ld_black -0.9905 2.925 -3.8845   -0.9905 3 -3.8845   -1.0068 3 -3.9088   -1.0068 2.925 -3.9088 LAYER skyhawk_roof
+QUAD ld_black -1.0068 2.925 -3.9088   -1.0068 3 -3.9088   -1.0125 3 -3.9375   -1.0125 2.925 -3.9375 LAYER skyhawk_roof
+QUAD ld_black -1.0125 2.925 -3.9375   -1.0125 3 -3.9375   -1.0068 3 -3.9662   -1.0068 2.925 -3.9662 LAYER skyhawk_roof
+QUAD ld_black -1.0068 2.925 -3.9662   -1.0068 3 -3.9662   -0.9905 3 -3.9905   -0.9905 2.925 -3.9905 LAYER skyhawk_roof
+QUAD ld_black -0.9905 2.925 -3.9905   -0.9905 3 -3.9905   -0.9662 3 -4.0068   -0.9662 2.925 -4.0068 LAYER skyhawk_roof
+QUAD ld_black -0.9662 2.925 -4.0068   -0.9662 3 -4.0068   -0.9375 3 -4.0125   -0.9375 2.925 -4.0125 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.925 -4.3125   -1.125 3.3 -3.5625   -0.75 3.3 -3.5625   -0.75 2.925 -4.3125 LAYER skyhawk_roof
+TRI ld_black -1.125 3.3 -3.1875   -1.125 3.3 -3.5625   -1.125 2.925 -4.3125 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.85 -3.1875   -1.125 3.3 -3.1875   -1.125 2.925 -4.3125   -1.125 2.85 -4.3125 LAYER skyhawk_roof
+TRI ld_black -0.75 2.925 -4.3125   -0.75 3.3 -3.5625   -0.75 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.925 -4.3125   -0.75 3.3 -3.1875   -0.75 2.85 -3.1875   -0.75 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.75 3.3 -3.1875   1.125 3.3 -3.1875   1.125 3.3 -3.5625   0.75 3.3 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.75 3.3 -3.1875   0.75 2.85 -3.1875   1.125 2.85 -3.1875   1.125 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 -4.3125   0.75 2.85 -4.3125   0.75 2.925 -4.3125   1.125 2.925 -4.3125 LAYER skyhawk_roof
+TRI ld_black 1.05 2.85 -3.2625   1.05 2.85 -3.4875   1.125 2.85 -3.1875 LAYER skyhawk_roof
+TRI ld_black 1.125 2.85 -3.1875   1.05 2.85 -3.4875   1.05 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black 0.825 2.85 -3.4875   0.825 2.85 -3.2625   0.75 2.85 -3.1875 LAYER skyhawk_roof
+TRI ld_black 0.825 2.85 -3.4875   0.75 2.85 -3.1875   0.825 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black 1.05 2.85 -3.5625   1.05 2.85 -3.4875   0.975 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black 0.9 2.85 -3.5625   0.825 2.85 -3.4875   0.825 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 -3.1875   1.05 2.85 -3.5625   1.05 2.85 -4.2375   1.125 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.85 -4.2375   0.825 2.85 -3.5625   0.75 2.85 -3.1875   0.75 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.85 -3.4875   0.9 2.85 -3.5625   0.975 2.85 -3.5625   1.05 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -3.1875   0.825 2.85 -3.2625   1.05 2.85 -3.2625   1.125 2.85 -3.1875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 -4.3125   1.05 2.85 -4.2375   0.825 2.85 -4.2375   0.75 2.85 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.825 3.225 -3.2625   0.825 3.225 -3.4875   1.05 3.225 -3.4875   1.05 3.225 -3.2625 LAYER skyhawk_roof
+QUAD ld_black 0.825 3.225 -3.2625   1.05 3.225 -3.2625   1.05 2.85 -3.2625   0.825 2.85 -3.2625 LAYER skyhawk_roof
+QUAD ld_black 0.825 3.225 -3.4875   0.825 3.225 -3.2625   0.825 2.85 -3.2625   0.825 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black 1.05 3.225 -3.4875   0.825 3.225 -3.4875   0.825 2.85 -3.4875   1.05 2.85 -3.4875 LAYER skyhawk_roof
+QUAD ld_black 1.05 3.225 -3.2625   1.05 3.225 -3.4875   1.05 2.85 -3.4875   1.05 2.85 -3.2625 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.925 -4.2375   1.05 2.925 -4.1625   0.825 2.925 -4.1625   0.825 2.925 -4.2375 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.925 -4.2375   0.825 2.925 -4.2375   0.825 2.85 -4.2375   1.05 2.85 -4.2375 LAYER skyhawk_roof
+QUAD ld_black 0.9 2.85 -3.5625   0.825 2.85 -3.5625   0.825 3.225 -3.5625   0.9 3.225 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.975 2.85 -3.5625   0.975 3.225 -3.5625   1.05 3.225 -3.5625   1.05 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.975 2.85 -3.6375   0.9 2.85 -3.6375   0.9 3.1875 -3.6375   0.975 3.1875 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.9 2.85 -3.5625   0.9 2.85 -3.6375   0.975 2.85 -3.6375   0.975 2.85 -3.5625 LAYER skyhawk_roof
+TRI ld_black 0.825 2.925 -4.1625   0.825 2.85 -4.2375   0.825 2.925 -4.2375 LAYER skyhawk_roof
+TRI ld_black 1.05 2.85 -4.2375   1.05 2.925 -4.1625   1.05 2.925 -4.2375 LAYER skyhawk_roof
+QUAD ld_black 0.9 2.85 -3.5625   0.9 3.225 -3.5625   0.9 3.1875 -3.6375   0.9 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.975 3.1875 -3.6375   0.975 3.225 -3.5625   0.975 2.85 -3.5625   0.975 2.85 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.85 -4.2375   0.825 2.925 -4.1625   0.825 3.225 -3.5625   0.825 2.85 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.85 -4.2375   1.05 2.85 -3.5625   1.05 3.225 -3.5625   1.05 2.925 -4.1625 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.925 -4.1625   0.9 3.1875 -3.6375   0.9 3.225 -3.5625   0.825 3.225 -3.5625 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.925 -4.1625   1.05 2.925 -4.1625   0.975 3.1875 -3.6375   0.9 3.1875 -3.6375 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.925 -4.1625   1.05 3.225 -3.5625   0.975 3.225 -3.5625   0.975 3.1875 -3.6375 LAYER skyhawk_roof
+TRI ld_black 0.9662 3.0029 -4.0068   0.9662 3 -4.0068   0.9375 3 -4.0125 LAYER skyhawk_roof
+QUAD ld_black 0.9662 3.0029 -4.0068   0.9905 3.011 -3.9905   0.9905 3 -3.9905   0.9662 3 -4.0068 LAYER skyhawk_roof
+QUAD ld_black 0.9905 3.011 -3.9905   1.0068 3.0231 -3.9662   1.0068 3 -3.9662   0.9905 3 -3.9905 LAYER skyhawk_roof
+QUAD ld_black 1.0068 3.0231 -3.9662   1.0125 3.0375 -3.9375   1.0125 3 -3.9375   1.0068 3 -3.9662 LAYER skyhawk_roof
+QUAD ld_black 1.0125 3.0375 -3.9375   1.0068 3.0519 -3.9088   1.0068 3 -3.9088   1.0125 3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 1.0068 3.0519 -3.9088   0.9905 3.064 -3.8845   0.9905 3 -3.8845   1.0068 3 -3.9088 LAYER skyhawk_roof
+QUAD ld_black 0.9905 3.064 -3.8845   0.9662 3.0721 -3.8682   0.9662 3 -3.8682   0.9905 3 -3.8845 LAYER skyhawk_roof
+QUAD ld_black 0.9662 3.0721 -3.8682   0.9375 3.075 -3.8625   0.9375 3 -3.8625   0.9662 3 -3.8682 LAYER skyhawk_roof
+QUAD ld_black 0.9375 3.075 -3.8625   0.9088 3.0721 -3.8682   0.9088 3 -3.8682   0.9375 3 -3.8625 LAYER skyhawk_roof
+QUAD ld_black 0.9088 3.0721 -3.8682   0.8845 3.064 -3.8845   0.8845 3 -3.8845   0.9088 3 -3.8682 LAYER skyhawk_roof
+QUAD ld_black 0.8845 3.064 -3.8845   0.8682 3.0519 -3.9088   0.8682 3 -3.9088   0.8845 3 -3.8845 LAYER skyhawk_roof
+QUAD ld_black 0.8682 3.0519 -3.9088   0.8625 3.0375 -3.9375   0.8625 3 -3.9375   0.8682 3 -3.9088 LAYER skyhawk_roof
+QUAD ld_black 0.8625 3.0375 -3.9375   0.8682 3.0231 -3.9662   0.8682 3 -3.9662   0.8625 3 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.8682 3.0231 -3.9662   0.8845 3.011 -3.9905   0.8845 3 -3.9905   0.8682 3 -3.9662 LAYER skyhawk_roof
+QUAD ld_black 0.8845 3.011 -3.9905   0.9088 3.0029 -4.0068   0.9088 3 -4.0068   0.8845 3 -3.9905 LAYER skyhawk_roof
+TRI ld_black 0.9088 3 -4.0068   0.9088 3.0029 -4.0068   0.9375 3 -4.0125 LAYER skyhawk_roof
+QUAD ld_black 0.9375 2.925 -4.0125   0.9375 3 -4.0125   0.9662 3 -4.0068   0.9662 2.925 -4.0068 LAYER skyhawk_roof
+QUAD ld_black 0.9662 2.925 -4.0068   0.9662 3 -4.0068   0.9905 3 -3.9905   0.9905 2.925 -3.9905 LAYER skyhawk_roof
+QUAD ld_black 0.9905 2.925 -3.9905   0.9905 3 -3.9905   1.0068 3 -3.9662   1.0068 2.925 -3.9662 LAYER skyhawk_roof
+QUAD ld_black 1.0068 2.925 -3.9662   1.0068 3 -3.9662   1.0125 3 -3.9375   1.0125 2.925 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 1.0125 2.925 -3.9375   1.0125 3 -3.9375   1.0068 3 -3.9088   1.0068 2.925 -3.9088 LAYER skyhawk_roof
+QUAD ld_black 1.0068 2.925 -3.9088   1.0068 3 -3.9088   0.9905 3 -3.8845   0.9905 2.925 -3.8845 LAYER skyhawk_roof
+QUAD ld_black 0.9905 2.925 -3.8845   0.9905 3 -3.8845   0.9662 3 -3.8682   0.9662 2.925 -3.8682 LAYER skyhawk_roof
+QUAD ld_black 0.9662 2.925 -3.8682   0.9662 3 -3.8682   0.9375 3 -3.8625   0.9375 2.925 -3.8625 LAYER skyhawk_roof
+QUAD ld_black 0.9375 2.925 -3.8625   0.9375 3 -3.8625   0.9088 3 -3.8682   0.9088 2.925 -3.8682 LAYER skyhawk_roof
+QUAD ld_black 0.9088 2.925 -3.8682   0.9088 3 -3.8682   0.8845 3 -3.8845   0.8845 2.925 -3.8845 LAYER skyhawk_roof
+QUAD ld_black 0.8845 2.925 -3.8845   0.8845 3 -3.8845   0.8682 3 -3.9088   0.8682 2.925 -3.9088 LAYER skyhawk_roof
+QUAD ld_black 0.8682 2.925 -3.9088   0.8682 3 -3.9088   0.8625 3 -3.9375   0.8625 2.925 -3.9375 LAYER skyhawk_roof
+QUAD ld_black 0.8625 2.925 -3.9375   0.8625 3 -3.9375   0.8682 3 -3.9662   0.8682 2.925 -3.9662 LAYER skyhawk_roof
+QUAD ld_black 0.8682 2.925 -3.9662   0.8682 3 -3.9662   0.8845 3 -3.9905   0.8845 2.925 -3.9905 LAYER skyhawk_roof
+QUAD ld_black 0.8845 2.925 -3.9905   0.8845 3 -3.9905   0.9088 3 -4.0068   0.9088 2.925 -4.0068 LAYER skyhawk_roof
+QUAD ld_black 0.9088 2.925 -4.0068   0.9088 3 -4.0068   0.9375 3 -4.0125   0.9375 2.925 -4.0125 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.925 -4.3125   0.75 3.3 -3.5625   1.125 3.3 -3.5625   1.125 2.925 -4.3125 LAYER skyhawk_roof
+TRI ld_black 0.75 3.3 -3.1875   0.75 3.3 -3.5625   0.75 2.925 -4.3125 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -3.1875   0.75 3.3 -3.1875   0.75 2.925 -4.3125   0.75 2.85 -4.3125 LAYER skyhawk_roof
+TRI ld_black 1.125 2.925 -4.3125   1.125 3.3 -3.5625   1.125 3.3 -3.1875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.925 -4.3125   1.125 3.3 -3.1875   1.125 2.85 -3.1875   1.125 2.85 -4.3125 LAYER skyhawk_roof
+TRI ld_black -0.9088 3.1557 0.2568   -0.9375 3.15 0.2625   -0.9088 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black -0.9088 3.1557 0.2568   -0.9088 3.15 0.2568   -0.8845 3.15 0.2405   -0.8845 3.172 0.2405 LAYER skyhawk_roof
+QUAD ld_black -0.8845 3.172 0.2405   -0.8845 3.15 0.2405   -0.8682 3.15 0.2162   -0.8682 3.1963 0.2162 LAYER skyhawk_roof
+QUAD ld_black -0.8682 3.1963 0.2162   -0.8682 3.15 0.2162   -0.8625 3.15 0.1875   -0.8625 3.225 0.1875 LAYER skyhawk_roof
+TRI ld_black -0.9662 3.1557 0.2568   -0.9662 3.15 0.2568   -0.9375 3.15 0.2625 LAYER skyhawk_roof
+QUAD ld_black -0.9662 3.1557 0.2568   -0.9905 3.172 0.2405   -0.9905 3.15 0.2405   -0.9662 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black -0.9905 3.172 0.2405   -1.0068 3.1963 0.2162   -1.0068 3.15 0.2162   -0.9905 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black -1.0068 3.1963 0.2162   -1.0125 3.225 0.1875   -1.0125 3.15 0.1875   -1.0068 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black -0.8682 2.925 0.1588   -0.8682 3.225 0.1588   -0.8625 3.225 0.1875   -0.8625 2.925 0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.8845 2.925 0.1345   -0.8845 3.225 0.1345   -0.8682 3.225 0.1588   -0.8682 2.925 0.1588 LAYER skyhawk_roof
+QUAD ld_black -0.9088 2.925 0.1182   -0.9088 3.225 0.1182   -0.8845 3.225 0.1345   -0.8845 2.925 0.1345 LAYER skyhawk_roof
+QUAD ld_black -0.9375 2.925 0.1125   -0.9375 3.225 0.1125   -0.9088 3.225 0.1182   -0.9088 2.925 0.1182 LAYER skyhawk_roof
+QUAD ld_black -0.9662 2.925 0.1182   -0.9662 3.225 0.1182   -0.9375 3.225 0.1125   -0.9375 2.925 0.1125 LAYER skyhawk_roof
+QUAD ld_black -0.9905 2.925 0.1345   -0.9905 3.225 0.1345   -0.9662 3.225 0.1182   -0.9662 2.925 0.1182 LAYER skyhawk_roof
+QUAD ld_black -1.0068 2.925 0.1588   -1.0068 3.225 0.1588   -0.9905 3.225 0.1345   -0.9905 2.925 0.1345 LAYER skyhawk_roof
+QUAD ld_black -1.0125 2.925 0.1875   -1.0125 3.225 0.1875   -1.0068 3.225 0.1588   -1.0068 2.925 0.1588 LAYER skyhawk_roof
+QUAD ld_black -0.8682 2.925 0.2162   -0.8625 2.925 0.1875   -0.8625 3.15 0.1875   -0.8682 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black -0.8845 2.925 0.2405   -0.8682 2.925 0.2162   -0.8682 3.15 0.2162   -0.8845 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black -0.9088 2.925 0.2568   -0.8845 2.925 0.2405   -0.8845 3.15 0.2405   -0.9088 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black -0.9375 2.925 0.2625   -0.9088 2.925 0.2568   -0.9088 3.15 0.2568   -0.9375 3.15 0.2625 LAYER skyhawk_roof
+QUAD ld_black -0.9662 2.925 0.2568   -0.9375 2.925 0.2625   -0.9375 3.15 0.2625   -0.9662 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black -0.9905 2.925 0.2405   -0.9662 2.925 0.2568   -0.9662 3.15 0.2568   -0.9905 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black -1.0068 2.925 0.2162   -0.9905 2.925 0.2405   -0.9905 3.15 0.2405   -1.0068 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black -1.0125 2.925 0.1875   -1.0068 2.925 0.2162   -1.0068 3.15 0.2162   -1.0125 3.15 0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -0.1875   -0.825 2.85 -0.1125   -1.05 2.85 -0.1125   -1.125 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.85 -0.1875   -1.05 2.85 -0.1125   -1.05 2.85 0.4875   -1.125 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.85 0.5625   -1.05 2.85 0.4875   -0.825 2.85 0.4875   -0.75 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 0.5625   -0.825 2.85 0.4875   -0.825 2.85 -0.1125   -0.75 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.825 3.225 -0.1125   -0.825 3.225 0.1875   -1.05 3.225 0.1875   -1.05 3.225 -0.1125 LAYER skyhawk_roof
+QUAD ld_black -0.75 3.3 0.1875   -0.75 3.3 -0.1875   -1.125 3.3 -0.1875   -1.125 3.3 0.1875 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.85 -0.1875   -1.125 3.3 -0.1875   -0.75 3.3 -0.1875   -0.75 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.85 -0.1125   -0.825 3.225 -0.1125   -1.05 3.225 -0.1125   -1.05 2.85 -0.1125 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.925 0.4875   -0.825 2.85 0.4875   -1.05 2.85 0.4875   -1.05 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 0.5625   -0.75 2.925 0.5625   -1.125 2.925 0.5625   -1.125 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 -0.1875   -0.75 3.3 -0.1875   -0.75 2.925 0.5625   -0.75 2.85 0.5625 LAYER skyhawk_roof
+TRI ld_black -0.75 3.3 -0.1875   -0.75 3.3 0.1875   -0.75 2.925 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.825 2.925 0.4875   -0.825 3.225 -0.1125   -0.825 2.85 -0.1125   -0.825 2.85 0.4875 LAYER skyhawk_roof
+TRI ld_black -0.825 2.925 0.4875   -0.825 3.225 0.1875   -0.825 3.225 -0.1125 LAYER skyhawk_roof
+QUAD ld_black -1.05 2.85 -0.1125   -1.05 3.225 -0.1125   -1.05 2.925 0.4875   -1.05 2.85 0.4875 LAYER skyhawk_roof
+TRI ld_black -1.05 3.225 -0.1125   -1.05 3.225 0.1875   -1.05 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black -1.125 2.925 0.5625   -1.125 3.3 -0.1875   -1.125 2.85 -0.1875   -1.125 2.85 0.5625 LAYER skyhawk_roof
+TRI ld_black -1.125 2.925 0.5625   -1.125 3.3 0.1875   -1.125 3.3 -0.1875 LAYER skyhawk_roof
+QUAD ld_black -1.05 3.225 0.1875   -0.825 3.225 0.1875   -0.825 2.925 0.4875   -1.05 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.925 0.5625   -0.75 3.3 0.1875   -1.125 3.3 0.1875   -1.125 2.925 0.5625 LAYER skyhawk_roof
+TRI ld_black 0.9662 3.1557 0.2568   0.9375 3.15 0.2625   0.9662 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black 0.9662 3.1557 0.2568   0.9662 3.15 0.2568   0.9905 3.15 0.2405   0.9905 3.172 0.2405 LAYER skyhawk_roof
+QUAD ld_black 0.9905 3.172 0.2405   0.9905 3.15 0.2405   1.0068 3.15 0.2162   1.0068 3.1963 0.2162 LAYER skyhawk_roof
+QUAD ld_black 1.0068 3.1963 0.2162   1.0068 3.15 0.2162   1.0125 3.15 0.1875   1.0125 3.225 0.1875 LAYER skyhawk_roof
+TRI ld_black 0.9088 3.1557 0.2568   0.9088 3.15 0.2568   0.9375 3.15 0.2625 LAYER skyhawk_roof
+QUAD ld_black 0.9088 3.1557 0.2568   0.8845 3.172 0.2405   0.8845 3.15 0.2405   0.9088 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black 0.8845 3.172 0.2405   0.8682 3.1963 0.2162   0.8682 3.15 0.2162   0.8845 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black 0.8682 3.1963 0.2162   0.8625 3.225 0.1875   0.8625 3.15 0.1875   0.8682 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black 1.0068 2.925 0.1588   1.0068 3.225 0.1588   1.0125 3.225 0.1875   1.0125 2.925 0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.9905 2.925 0.1345   0.9905 3.225 0.1345   1.0068 3.225 0.1588   1.0068 2.925 0.1588 LAYER skyhawk_roof
+QUAD ld_black 0.9662 2.925 0.1182   0.9662 3.225 0.1182   0.9905 3.225 0.1345   0.9905 2.925 0.1345 LAYER skyhawk_roof
+QUAD ld_black 0.9375 2.925 0.1125   0.9375 3.225 0.1125   0.9662 3.225 0.1182   0.9662 2.925 0.1182 LAYER skyhawk_roof
+QUAD ld_black 0.9088 2.925 0.1182   0.9088 3.225 0.1182   0.9375 3.225 0.1125   0.9375 2.925 0.1125 LAYER skyhawk_roof
+QUAD ld_black 0.8845 2.925 0.1345   0.8845 3.225 0.1345   0.9088 3.225 0.1182   0.9088 2.925 0.1182 LAYER skyhawk_roof
+QUAD ld_black 0.8682 2.925 0.1588   0.8682 3.225 0.1588   0.8845 3.225 0.1345   0.8845 2.925 0.1345 LAYER skyhawk_roof
+QUAD ld_black 0.8625 2.925 0.1875   0.8625 3.225 0.1875   0.8682 3.225 0.1588   0.8682 2.925 0.1588 LAYER skyhawk_roof
+QUAD ld_black 1.0068 2.925 0.2162   1.0125 2.925 0.1875   1.0125 3.15 0.1875   1.0068 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black 0.9905 2.925 0.2405   1.0068 2.925 0.2162   1.0068 3.15 0.2162   0.9905 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black 0.9662 2.925 0.2568   0.9905 2.925 0.2405   0.9905 3.15 0.2405   0.9662 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black 0.9375 2.925 0.2625   0.9662 2.925 0.2568   0.9662 3.15 0.2568   0.9375 3.15 0.2625 LAYER skyhawk_roof
+QUAD ld_black 0.9088 2.925 0.2568   0.9375 2.925 0.2625   0.9375 3.15 0.2625   0.9088 3.15 0.2568 LAYER skyhawk_roof
+QUAD ld_black 0.8845 2.925 0.2405   0.9088 2.925 0.2568   0.9088 3.15 0.2568   0.8845 3.15 0.2405 LAYER skyhawk_roof
+QUAD ld_black 0.8682 2.925 0.2162   0.8845 2.925 0.2405   0.8845 3.15 0.2405   0.8682 3.15 0.2162 LAYER skyhawk_roof
+QUAD ld_black 0.8625 2.925 0.1875   0.8682 2.925 0.2162   0.8682 3.15 0.2162   0.8625 3.15 0.1875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 -0.1875   1.05 2.85 -0.1125   0.825 2.85 -0.1125   0.75 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -0.1875   0.825 2.85 -0.1125   0.825 2.85 0.4875   0.75 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 0.5625   0.825 2.85 0.4875   1.05 2.85 0.4875   1.125 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 0.5625   1.05 2.85 0.4875   1.05 2.85 -0.1125   1.125 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black 1.05 3.225 -0.1125   1.05 3.225 0.1875   0.825 3.225 0.1875   0.825 3.225 -0.1125 LAYER skyhawk_roof
+QUAD ld_black 1.125 3.3 0.1875   1.125 3.3 -0.1875   0.75 3.3 -0.1875   0.75 3.3 0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 -0.1875   0.75 3.3 -0.1875   1.125 3.3 -0.1875   1.125 2.85 -0.1875 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.85 -0.1125   1.05 3.225 -0.1125   0.825 3.225 -0.1125   0.825 2.85 -0.1125 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.925 0.4875   1.05 2.85 0.4875   0.825 2.85 0.4875   0.825 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 0.5625   1.125 2.925 0.5625   0.75 2.925 0.5625   0.75 2.85 0.5625 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.85 -0.1875   1.125 3.3 -0.1875   1.125 2.925 0.5625   1.125 2.85 0.5625 LAYER skyhawk_roof
+TRI ld_black 1.125 3.3 -0.1875   1.125 3.3 0.1875   1.125 2.925 0.5625 LAYER skyhawk_roof
+QUAD ld_black 1.05 2.925 0.4875   1.05 3.225 -0.1125   1.05 2.85 -0.1125   1.05 2.85 0.4875 LAYER skyhawk_roof
+TRI ld_black 1.05 2.925 0.4875   1.05 3.225 0.1875   1.05 3.225 -0.1125 LAYER skyhawk_roof
+QUAD ld_black 0.825 2.85 -0.1125   0.825 3.225 -0.1125   0.825 2.925 0.4875   0.825 2.85 0.4875 LAYER skyhawk_roof
+TRI ld_black 0.825 3.225 -0.1125   0.825 3.225 0.1875   0.825 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.925 0.5625   0.75 3.3 -0.1875   0.75 2.85 -0.1875   0.75 2.85 0.5625 LAYER skyhawk_roof
+TRI ld_black 0.75 2.925 0.5625   0.75 3.3 0.1875   0.75 3.3 -0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.825 3.225 0.1875   1.05 3.225 0.1875   1.05 2.925 0.4875   0.825 2.925 0.4875 LAYER skyhawk_roof
+QUAD ld_black 1.125 2.925 0.5625   1.125 3.3 0.1875   0.75 3.3 0.1875   0.75 2.925 0.5625 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.173 0.6664   0.0431 3.1688 0.6664   0 3.1688 0.675 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.173 0.6664   0.0795 3.1852 0.642   0.0795 3.1688 0.642   0.0431 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.1852 0.642   0.1039 3.2035 0.6056   0.1039 3.1688 0.6056   0.0795 3.1688 0.642 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.2035 0.6056   0.1125 3.225 0.5625   0.1125 3.1688 0.5625   0.1039 3.1688 0.6056 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.173 0.6664   0 3.1688 0.675   -0.0431 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.173 0.6664   -0.0431 3.1688 0.6664   -0.0795 3.1688 0.642   -0.0795 3.1852 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.1852 0.642   -0.0795 3.1688 0.642   -0.1039 3.1688 0.6056   -0.1039 3.2035 0.6056 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.2035 0.6056   -0.1039 3.1688 0.6056   -0.1125 3.1688 0.5625   -0.1125 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.15 0.5194   0.1125 3.15 0.5625   0.1125 3.225 0.5625   0.1039 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.15 0.483   0.1039 3.15 0.5194   0.1039 3.225 0.5194   0.0795 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.15 0.4586   0.0795 3.15 0.483   0.0795 3.225 0.483   0.0431 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black 0 3.15 0.45   0.0431 3.15 0.4586   0.0431 3.225 0.4586   0 3.225 0.45 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.15 0.4586   0 3.15 0.45   0 3.225 0.45   -0.0431 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.15 0.483   -0.0431 3.15 0.4586   -0.0431 3.225 0.4586   -0.0795 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.15 0.5194   -0.0795 3.15 0.483   -0.0795 3.225 0.483   -0.1039 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.15 0.5625   -0.1039 3.15 0.5194   -0.1039 3.225 0.5194   -0.1125 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.15 0.6056   0.1039 3.1688 0.6056   0.1125 3.1688 0.5625   0.1125 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.15 0.642   0.0795 3.1688 0.642   0.1039 3.1688 0.6056   0.1039 3.15 0.6056 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.15 0.6664   0.0431 3.1688 0.6664   0.0795 3.1688 0.642   0.0795 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black 0 3.15 0.675   0 3.1688 0.675   0.0431 3.1688 0.6664   0.0431 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.15 0.6664   -0.0431 3.1688 0.6664   0 3.1688 0.675   0 3.15 0.675 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.15 0.642   -0.0795 3.1688 0.642   -0.0431 3.1688 0.6664   -0.0431 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.15 0.6056   -0.1039 3.1688 0.6056   -0.0795 3.1688 0.642   -0.0795 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.15 0.5625   -0.1125 3.1688 0.5625   -0.1039 3.1688 0.6056   -0.1039 3.15 0.6056 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.1557 0.7011   0 3.15 0.7125   0.0574 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black 0.0574 3.1557 0.7011   0.0574 3.15 0.7011   0.1061 3.15 0.6686   0.1061 3.172 0.6686 LAYER skyhawk_roof
+QUAD ld_black 0.1061 3.172 0.6686   0.1061 3.15 0.6686   0.1386 3.15 0.6199   0.1386 3.1963 0.6199 LAYER skyhawk_roof
+QUAD ld_black 0.1386 3.1963 0.6199   0.1386 3.15 0.6199   0.15 3.15 0.5625   0.15 3.225 0.5625 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.1557 0.7011   -0.0574 3.15 0.7011   0 3.15 0.7125 LAYER skyhawk_roof
+QUAD ld_black -0.0574 3.1557 0.7011   -0.1061 3.172 0.6686   -0.1061 3.15 0.6686   -0.0574 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black -0.1061 3.172 0.6686   -0.1386 3.1963 0.6199   -0.1386 3.15 0.6199   -0.1061 3.15 0.6686 LAYER skyhawk_roof
+QUAD ld_black -0.1386 3.1963 0.6199   -0.15 3.225 0.5625   -0.15 3.15 0.5625   -0.1386 3.15 0.6199 LAYER skyhawk_roof
+QUAD ld_black 0.1386 3.15 0.5051   0.1386 3.225 0.5051   0.15 3.225 0.5625   0.15 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.1061 3.15 0.4564   0.1061 3.225 0.4564   0.1386 3.225 0.5051   0.1386 3.15 0.5051 LAYER skyhawk_roof
+QUAD ld_black 0.0574 3.15 0.4239   0.0574 3.225 0.4239   0.1061 3.225 0.4564   0.1061 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black 0 3.15 0.4125   0 3.225 0.4125   0.0574 3.225 0.4239   0.0574 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black -0.0574 3.15 0.4239   -0.0574 3.225 0.4239   0 3.225 0.4125   0 3.15 0.4125 LAYER skyhawk_roof
+QUAD ld_black -0.1061 3.15 0.4564   -0.1061 3.225 0.4564   -0.0574 3.225 0.4239   -0.0574 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black -0.1386 3.15 0.5051   -0.1386 3.225 0.5051   -0.1061 3.225 0.4564   -0.1061 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black -0.15 3.15 0.5625   -0.15 3.225 0.5625   -0.1386 3.225 0.5051   -0.1386 3.15 0.5051 LAYER skyhawk_roof
+TRI ld_black 0.4181 3.173 0.6664   0.4181 3.1688 0.6664   0.375 3.1688 0.675 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.173 0.6664   0.4545 3.1852 0.642   0.4545 3.1688 0.642   0.4181 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.1852 0.642   0.4789 3.2035 0.6056   0.4789 3.1688 0.6056   0.4545 3.1688 0.642 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.2035 0.6056   0.4875 3.225 0.5625   0.4875 3.1688 0.5625   0.4789 3.1688 0.6056 LAYER skyhawk_roof
+TRI ld_black 0.3319 3.173 0.6664   0.375 3.1688 0.675   0.3319 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.173 0.6664   0.3319 3.1688 0.6664   0.2955 3.1688 0.642   0.2955 3.1852 0.642 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.1852 0.642   0.2955 3.1688 0.642   0.2711 3.1688 0.6056   0.2711 3.2035 0.6056 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.2035 0.6056   0.2711 3.1688 0.6056   0.2625 3.1688 0.5625   0.2625 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.15 0.5194   0.4875 3.15 0.5625   0.4875 3.225 0.5625   0.4789 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.15 0.483   0.4789 3.15 0.5194   0.4789 3.225 0.5194   0.4545 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.15 0.4586   0.4545 3.15 0.483   0.4545 3.225 0.483   0.4181 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 0.45   0.4181 3.15 0.4586   0.4181 3.225 0.4586   0.375 3.225 0.45 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.15 0.4586   0.375 3.15 0.45   0.375 3.225 0.45   0.3319 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.15 0.483   0.3319 3.15 0.4586   0.3319 3.225 0.4586   0.2955 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.15 0.5194   0.2955 3.15 0.483   0.2955 3.225 0.483   0.2711 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black 0.2625 3.15 0.5625   0.2711 3.15 0.5194   0.2711 3.225 0.5194   0.2625 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.4789 3.15 0.6056   0.4789 3.1688 0.6056   0.4875 3.1688 0.5625   0.4875 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.4545 3.15 0.642   0.4545 3.1688 0.642   0.4789 3.1688 0.6056   0.4789 3.15 0.6056 LAYER skyhawk_roof
+QUAD ld_black 0.4181 3.15 0.6664   0.4181 3.1688 0.6664   0.4545 3.1688 0.642   0.4545 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 0.675   0.375 3.1688 0.675   0.4181 3.1688 0.6664   0.4181 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black 0.3319 3.15 0.6664   0.3319 3.1688 0.6664   0.375 3.1688 0.675   0.375 3.15 0.675 LAYER skyhawk_roof
+QUAD ld_black 0.2955 3.15 0.642   0.2955 3.1688 0.642   0.3319 3.1688 0.6664   0.3319 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black 0.2711 3.15 0.6056   0.2711 3.1688 0.6056   0.2955 3.1688 0.642   0.2955 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black 0.2625 3.15 0.5625   0.2625 3.1688 0.5625   0.2711 3.1688 0.6056   0.2711 3.15 0.6056 LAYER skyhawk_roof
+TRI ld_black 0.4324 3.1557 0.7011   0.375 3.15 0.7125   0.4324 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black 0.4324 3.1557 0.7011   0.4324 3.15 0.7011   0.4811 3.15 0.6686   0.4811 3.172 0.6686 LAYER skyhawk_roof
+QUAD ld_black 0.4811 3.172 0.6686   0.4811 3.15 0.6686   0.5136 3.15 0.6199   0.5136 3.1963 0.6199 LAYER skyhawk_roof
+QUAD ld_black 0.5136 3.1963 0.6199   0.5136 3.15 0.6199   0.525 3.15 0.5625   0.525 3.225 0.5625 LAYER skyhawk_roof
+TRI ld_black 0.3176 3.1557 0.7011   0.3176 3.15 0.7011   0.375 3.15 0.7125 LAYER skyhawk_roof
+QUAD ld_black 0.3176 3.1557 0.7011   0.2689 3.172 0.6686   0.2689 3.15 0.6686   0.3176 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black 0.2689 3.172 0.6686   0.2364 3.1963 0.6199   0.2364 3.15 0.6199   0.2689 3.15 0.6686 LAYER skyhawk_roof
+QUAD ld_black 0.2364 3.1963 0.6199   0.225 3.225 0.5625   0.225 3.15 0.5625   0.2364 3.15 0.6199 LAYER skyhawk_roof
+QUAD ld_black 0.5136 3.15 0.5051   0.5136 3.225 0.5051   0.525 3.225 0.5625   0.525 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.4811 3.15 0.4564   0.4811 3.225 0.4564   0.5136 3.225 0.5051   0.5136 3.15 0.5051 LAYER skyhawk_roof
+QUAD ld_black 0.4324 3.15 0.4239   0.4324 3.225 0.4239   0.4811 3.225 0.4564   0.4811 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 0.4125   0.375 3.225 0.4125   0.4324 3.225 0.4239   0.4324 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black 0.3176 3.15 0.4239   0.3176 3.225 0.4239   0.375 3.225 0.4125   0.375 3.15 0.4125 LAYER skyhawk_roof
+QUAD ld_black 0.2689 3.15 0.4564   0.2689 3.225 0.4564   0.3176 3.225 0.4239   0.3176 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black 0.2364 3.15 0.5051   0.2364 3.225 0.5051   0.2689 3.225 0.4564   0.2689 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black 0.225 3.15 0.5625   0.225 3.225 0.5625   0.2364 3.225 0.5051   0.2364 3.15 0.5051 LAYER skyhawk_roof
+TRI ld_black -0.3319 3.173 0.6664   -0.3319 3.1688 0.6664   -0.375 3.1688 0.675 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.173 0.6664   -0.2955 3.1852 0.642   -0.2955 3.1688 0.642   -0.3319 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.1852 0.642   -0.2711 3.2035 0.6056   -0.2711 3.1688 0.6056   -0.2955 3.1688 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.2035 0.6056   -0.2625 3.225 0.5625   -0.2625 3.1688 0.5625   -0.2711 3.1688 0.6056 LAYER skyhawk_roof
+TRI ld_black -0.4181 3.173 0.6664   -0.375 3.1688 0.675   -0.4181 3.1688 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.173 0.6664   -0.4181 3.1688 0.6664   -0.4545 3.1688 0.642   -0.4545 3.1852 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.1852 0.642   -0.4545 3.1688 0.642   -0.4789 3.1688 0.6056   -0.4789 3.2035 0.6056 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.2035 0.6056   -0.4789 3.1688 0.6056   -0.4875 3.1688 0.5625   -0.4875 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.15 0.5194   -0.2625 3.15 0.5625   -0.2625 3.225 0.5625   -0.2711 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.15 0.483   -0.2711 3.15 0.5194   -0.2711 3.225 0.5194   -0.2955 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.15 0.4586   -0.2955 3.15 0.483   -0.2955 3.225 0.483   -0.3319 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 0.45   -0.3319 3.15 0.4586   -0.3319 3.225 0.4586   -0.375 3.225 0.45 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.15 0.4586   -0.375 3.15 0.45   -0.375 3.225 0.45   -0.4181 3.225 0.4586 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.15 0.483   -0.4181 3.15 0.4586   -0.4181 3.225 0.4586   -0.4545 3.225 0.483 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.15 0.5194   -0.4545 3.15 0.483   -0.4545 3.225 0.483   -0.4789 3.225 0.5194 LAYER skyhawk_roof
+QUAD ld_black -0.4875 3.15 0.5625   -0.4789 3.15 0.5194   -0.4789 3.225 0.5194   -0.4875 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.2711 3.15 0.6056   -0.2711 3.1688 0.6056   -0.2625 3.1688 0.5625   -0.2625 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.2955 3.15 0.642   -0.2955 3.1688 0.642   -0.2711 3.1688 0.6056   -0.2711 3.15 0.6056 LAYER skyhawk_roof
+QUAD ld_black -0.3319 3.15 0.6664   -0.3319 3.1688 0.6664   -0.2955 3.1688 0.642   -0.2955 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 0.675   -0.375 3.1688 0.675   -0.3319 3.1688 0.6664   -0.3319 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.4181 3.15 0.6664   -0.4181 3.1688 0.6664   -0.375 3.1688 0.675   -0.375 3.15 0.675 LAYER skyhawk_roof
+QUAD ld_black -0.4545 3.15 0.642   -0.4545 3.1688 0.642   -0.4181 3.1688 0.6664   -0.4181 3.15 0.6664 LAYER skyhawk_roof
+QUAD ld_black -0.4789 3.15 0.6056   -0.4789 3.1688 0.6056   -0.4545 3.1688 0.642   -0.4545 3.15 0.642 LAYER skyhawk_roof
+QUAD ld_black -0.4875 3.15 0.5625   -0.4875 3.1688 0.5625   -0.4789 3.1688 0.6056   -0.4789 3.15 0.6056 LAYER skyhawk_roof
+TRI ld_black -0.3176 3.1557 0.7011   -0.375 3.15 0.7125   -0.3176 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black -0.3176 3.1557 0.7011   -0.3176 3.15 0.7011   -0.2689 3.15 0.6686   -0.2689 3.172 0.6686 LAYER skyhawk_roof
+QUAD ld_black -0.2689 3.172 0.6686   -0.2689 3.15 0.6686   -0.2364 3.15 0.6199   -0.2364 3.1963 0.6199 LAYER skyhawk_roof
+QUAD ld_black -0.2364 3.1963 0.6199   -0.2364 3.15 0.6199   -0.225 3.15 0.5625   -0.225 3.225 0.5625 LAYER skyhawk_roof
+TRI ld_black -0.4324 3.1557 0.7011   -0.4324 3.15 0.7011   -0.375 3.15 0.7125 LAYER skyhawk_roof
+QUAD ld_black -0.4324 3.1557 0.7011   -0.4811 3.172 0.6686   -0.4811 3.15 0.6686   -0.4324 3.15 0.7011 LAYER skyhawk_roof
+QUAD ld_black -0.4811 3.172 0.6686   -0.5136 3.1963 0.6199   -0.5136 3.15 0.6199   -0.4811 3.15 0.6686 LAYER skyhawk_roof
+QUAD ld_black -0.5136 3.1963 0.6199   -0.525 3.225 0.5625   -0.525 3.15 0.5625   -0.5136 3.15 0.6199 LAYER skyhawk_roof
+QUAD ld_black -0.2364 3.15 0.5051   -0.2364 3.225 0.5051   -0.225 3.225 0.5625   -0.225 3.15 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.2689 3.15 0.4564   -0.2689 3.225 0.4564   -0.2364 3.225 0.5051   -0.2364 3.15 0.5051 LAYER skyhawk_roof
+QUAD ld_black -0.3176 3.15 0.4239   -0.3176 3.225 0.4239   -0.2689 3.225 0.4564   -0.2689 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 0.4125   -0.375 3.225 0.4125   -0.3176 3.225 0.4239   -0.3176 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black -0.4324 3.15 0.4239   -0.4324 3.225 0.4239   -0.375 3.225 0.4125   -0.375 3.15 0.4125 LAYER skyhawk_roof
+QUAD ld_black -0.4811 3.15 0.4564   -0.4811 3.225 0.4564   -0.4324 3.225 0.4239   -0.4324 3.15 0.4239 LAYER skyhawk_roof
+QUAD ld_black -0.5136 3.15 0.5051   -0.5136 3.225 0.5051   -0.4811 3.225 0.4564   -0.4811 3.15 0.4564 LAYER skyhawk_roof
+QUAD ld_black -0.525 3.15 0.5625   -0.525 3.225 0.5625   -0.5136 3.225 0.5051   -0.5136 3.15 0.5051 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 0.1875   0.675 2.85 0.2625   -0.675 2.85 0.2625   -0.75 2.85 0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 0.1875   -0.675 2.85 0.2625   -0.675 2.85 1.2375   -0.75 2.85 1.3125 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 1.3125   -0.675 2.85 1.2375   0.675 2.85 1.2375   0.75 2.85 1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 1.3125   0.675 2.85 1.2375   0.675 2.85 0.2625   0.75 2.85 0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.85 0.1875   0.75 3.3 0.1875   0.75 2.925 1.3125   0.75 2.85 1.3125 LAYER skyhawk_roof
+TRI ld_black 0.75 3.3 0.1875   0.75 3.3 0.5625   0.75 2.925 1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.675 2.925 1.2375   0.675 2.925 1.1625   0.675 2.85 0.2625   0.675 2.85 1.2375 LAYER skyhawk_roof
+QUAD ld_black 0.675 2.925 1.1625   0.675 3.225 0.5625   0.675 3.225 0.2625   0.675 2.85 0.2625 LAYER skyhawk_roof
+QUAD ld_black -0.675 2.85 0.2625   -0.675 2.925 1.1625   -0.675 2.925 1.2375   -0.675 2.85 1.2375 LAYER skyhawk_roof
+QUAD ld_black -0.675 3.225 0.2625   -0.675 3.225 0.5625   -0.675 2.925 1.1625   -0.675 2.85 0.2625 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.925 1.3125   -0.75 3.3 0.1875   -0.75 2.85 0.1875   -0.75 2.85 1.3125 LAYER skyhawk_roof
+TRI ld_black -0.75 2.925 1.3125   -0.75 3.3 0.5625   -0.75 3.3 0.1875 LAYER skyhawk_roof
+QUAD ld_black 0.675 3.225 0.2625   0.675 3.225 0.5625   -0.675 3.225 0.5625   -0.675 3.225 0.2625 LAYER skyhawk_roof
+QUAD ld_black 0.675 3.225 0.2625   -0.675 3.225 0.2625   -0.675 2.85 0.2625   0.675 2.85 0.2625 LAYER skyhawk_roof
+QUAD ld_black -0.675 2.925 1.1625   0.675 2.925 1.1625   0.675 2.925 1.2375   -0.675 2.925 1.2375 LAYER skyhawk_roof
+QUAD ld_black 0.675 3.225 0.5625   0.675 2.925 1.1625   -0.675 2.925 1.1625   -0.675 3.225 0.5625 LAYER skyhawk_roof
+QUAD ld_black -0.675 2.85 1.2375   -0.675 2.925 1.2375   0.675 2.925 1.2375   0.675 2.85 1.2375 LAYER skyhawk_roof
+QUAD ld_black 0.75 3.3 0.1875   -0.75 3.3 0.1875   -0.75 3.3 0.5625   0.75 3.3 0.5625 LAYER skyhawk_roof
+QUAD ld_black 0.75 3.3 0.1875   0.75 2.85 0.1875   -0.75 2.85 0.1875   -0.75 3.3 0.1875 LAYER skyhawk_roof
+QUAD ld_black -0.75 2.85 1.3125   0.75 2.85 1.3125   0.75 2.925 1.3125   -0.75 2.925 1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.75 2.925 1.3125   0.75 3.3 0.5625   -0.75 3.3 0.5625   -0.75 2.925 1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 -2.4375   0.375 3.3 -2.4375   0.375 3.3 -0.9375   0.375 3.15 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 -2.4375   -0.375 3.3 -2.4375   0.375 3.3 -2.4375   0.375 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 -0.9375   -0.375 3.3 -0.9375   -0.375 3.3 -2.4375   -0.375 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 -0.9375   0.375 3.3 -0.9375   -0.375 3.3 -0.9375   -0.375 3.15 -0.9375 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.15 -2.3625   0.3 3.15 -1.0125   0.3 3.225 -1.0125   0.3 3.225 -2.3625 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.15 -2.3625   0.3 3.15 -2.3625   0.3 3.225 -2.3625   -0.3 3.225 -2.3625 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.15 -1.0125   -0.3 3.15 -2.3625   -0.3 3.225 -2.3625   -0.3 3.225 -1.0125 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.15 -1.0125   -0.3 3.15 -1.0125   -0.3 3.225 -1.0125   0.3 3.225 -1.0125 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -1.2   0 3.3 -1.2   0.0431 3.3 -1.2086   0.0431 3.225 -1.2086 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -1.2086   0.0431 3.3 -1.2086   0.0795 3.3 -1.233   0.0795 3.225 -1.233 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -1.233   0.0795 3.3 -1.233   0.1039 3.3 -1.2694   0.1039 3.225 -1.2694 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -1.2694   0.1039 3.3 -1.2694   0.1125 3.3 -1.3125   0.1125 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.1125 3.225 -1.3125   0.1125 3.3 -1.3125   0.1039 3.3 -1.3556   0.1039 3.225 -1.3556 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -1.3556   0.1039 3.3 -1.3556   0.0795 3.3 -1.392   0.0795 3.225 -1.392 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -1.392   0.0795 3.3 -1.392   0.0431 3.3 -1.4164   0.0431 3.225 -1.4164 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -1.4164   0.0431 3.3 -1.4164   0 3.3 -1.425   0 3.225 -1.425 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -1.425   0 3.3 -1.425   -0.0431 3.3 -1.4164   -0.0431 3.225 -1.4164 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -1.4164   -0.0431 3.3 -1.4164   -0.0795 3.3 -1.392   -0.0795 3.225 -1.392 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -1.392   -0.0795 3.3 -1.392   -0.1039 3.3 -1.3556   -0.1039 3.225 -1.3556 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -1.3556   -0.1039 3.3 -1.3556   -0.1125 3.3 -1.3125   -0.1125 3.225 -1.3125 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.225 -1.3125   -0.1125 3.3 -1.3125   -0.1039 3.3 -1.2694   -0.1039 3.225 -1.2694 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -1.2694   -0.1039 3.3 -1.2694   -0.0795 3.3 -1.233   -0.0795 3.225 -1.233 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -1.233   -0.0795 3.3 -1.233   -0.0431 3.3 -1.2086   -0.0431 3.225 -1.2086 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -1.2086   -0.0431 3.3 -1.2086   0 3.3 -1.2   0 3.225 -1.2 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -1.575   0 3.3 -1.575   0.0431 3.3 -1.5836   0.0431 3.225 -1.5836 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -1.5836   0.0431 3.3 -1.5836   0.0795 3.3 -1.608   0.0795 3.225 -1.608 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -1.608   0.0795 3.3 -1.608   0.1039 3.3 -1.6444   0.1039 3.225 -1.6444 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -1.6444   0.1039 3.3 -1.6444   0.1125 3.3 -1.6875   0.1125 3.225 -1.6875 LAYER skyhawk_roof
+QUAD ld_black 0.1125 3.225 -1.6875   0.1125 3.3 -1.6875   0.1039 3.3 -1.7306   0.1039 3.225 -1.7306 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -1.7306   0.1039 3.3 -1.7306   0.0795 3.3 -1.767   0.0795 3.225 -1.767 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -1.767   0.0795 3.3 -1.767   0.0431 3.3 -1.7914   0.0431 3.225 -1.7914 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -1.7914   0.0431 3.3 -1.7914   0 3.3 -1.8   0 3.225 -1.8 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -1.8   0 3.3 -1.8   -0.0431 3.3 -1.7914   -0.0431 3.225 -1.7914 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -1.7914   -0.0431 3.3 -1.7914   -0.0795 3.3 -1.767   -0.0795 3.225 -1.767 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -1.767   -0.0795 3.3 -1.767   -0.1039 3.3 -1.7306   -0.1039 3.225 -1.7306 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -1.7306   -0.1039 3.3 -1.7306   -0.1125 3.3 -1.6875   -0.1125 3.225 -1.6875 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.225 -1.6875   -0.1125 3.3 -1.6875   -0.1039 3.3 -1.6444   -0.1039 3.225 -1.6444 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -1.6444   -0.1039 3.3 -1.6444   -0.0795 3.3 -1.608   -0.0795 3.225 -1.608 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -1.608   -0.0795 3.3 -1.608   -0.0431 3.3 -1.5836   -0.0431 3.225 -1.5836 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -1.5836   -0.0431 3.3 -1.5836   0 3.3 -1.575   0 3.225 -1.575 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -1.95   0 3.3 -1.95   0.0431 3.3 -1.9586   0.0431 3.225 -1.9586 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -1.9586   0.0431 3.3 -1.9586   0.0795 3.3 -1.983   0.0795 3.225 -1.983 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -1.983   0.0795 3.3 -1.983   0.1039 3.3 -2.0194   0.1039 3.225 -2.0194 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -2.0194   0.1039 3.3 -2.0194   0.1125 3.3 -2.0625   0.1125 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_black 0.1125 3.225 -2.0625   0.1125 3.3 -2.0625   0.1039 3.3 -2.1056   0.1039 3.225 -2.1056 LAYER skyhawk_roof
+QUAD ld_black 0.1039 3.225 -2.1056   0.1039 3.3 -2.1056   0.0795 3.3 -2.142   0.0795 3.225 -2.142 LAYER skyhawk_roof
+QUAD ld_black 0.0795 3.225 -2.142   0.0795 3.3 -2.142   0.0431 3.3 -2.1664   0.0431 3.225 -2.1664 LAYER skyhawk_roof
+QUAD ld_black 0.0431 3.225 -2.1664   0.0431 3.3 -2.1664   0 3.3 -2.175   0 3.225 -2.175 LAYER skyhawk_roof
+QUAD ld_black 0 3.225 -2.175   0 3.3 -2.175   -0.0431 3.3 -2.1664   -0.0431 3.225 -2.1664 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -2.1664   -0.0431 3.3 -2.1664   -0.0795 3.3 -2.142   -0.0795 3.225 -2.142 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -2.142   -0.0795 3.3 -2.142   -0.1039 3.3 -2.1056   -0.1039 3.225 -2.1056 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -2.1056   -0.1039 3.3 -2.1056   -0.1125 3.3 -2.0625   -0.1125 3.225 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.225 -2.0625   -0.1125 3.3 -2.0625   -0.1039 3.3 -2.0194   -0.1039 3.225 -2.0194 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.225 -2.0194   -0.1039 3.3 -2.0194   -0.0795 3.3 -1.983   -0.0795 3.225 -1.983 LAYER skyhawk_roof
+QUAD ld_black -0.0795 3.225 -1.983   -0.0795 3.3 -1.983   -0.0431 3.3 -1.9586   -0.0431 3.225 -1.9586 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.225 -1.9586   -0.0431 3.3 -1.9586   0 3.3 -1.95   0 3.225 -1.95 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 -0.9375   0.3 3.15 -1.0125   0.3 3.15 -2.3625   0.375 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.15 -2.4375   0.3 3.15 -2.3625   -0.3 3.15 -2.3625   -0.375 3.15 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 -2.4375   -0.3 3.15 -2.3625   -0.3 3.15 -1.0125   -0.375 3.15 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.15 -0.9375   -0.3 3.15 -1.0125   0.3 3.15 -1.0125   0.375 3.15 -0.9375 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -1.1739   0.15 3.225 -1.1625   0 3.225 -1.1625 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -1.2064   0.15 3.225 -1.1625   0.0574 3.225 -1.1739 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -1.2551   0.15 3.225 -1.1625   0.1061 3.225 -1.2064 LAYER skyhawk_roof
+TRI ld_black 0.15 3.225 -1.3125   0.15 3.225 -1.1625   0.1386 3.225 -1.2551 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -1.3699   0.15 3.225 -1.4625   0.15 3.225 -1.3125 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -1.4186   0.15 3.225 -1.4625   0.1386 3.225 -1.3699 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -1.4511   0.15 3.225 -1.4625   0.1061 3.225 -1.4186 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -1.4625   0.15 3.225 -1.4625   0.0574 3.225 -1.4511 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -1.4511   -0.15 3.225 -1.4625   0 3.225 -1.4625 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -1.4186   -0.15 3.225 -1.4625   -0.0574 3.225 -1.4511 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -1.3699   -0.15 3.225 -1.4625   -0.1061 3.225 -1.4186 LAYER skyhawk_roof
+TRI ld_black -0.15 3.225 -1.3125   -0.15 3.225 -1.4625   -0.1386 3.225 -1.3699 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -1.2551   -0.15 3.225 -1.1625   -0.15 3.225 -1.3125 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -1.2064   -0.15 3.225 -1.1625   -0.1386 3.225 -1.2551 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -1.1739   -0.15 3.225 -1.1625   -0.1061 3.225 -1.2064 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -1.1625   -0.15 3.225 -1.1625   -0.0574 3.225 -1.1739 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -1.5489   0.15 3.225 -1.5375   0 3.225 -1.5375 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -1.5814   0.15 3.225 -1.5375   0.0574 3.225 -1.5489 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -1.6301   0.15 3.225 -1.5375   0.1061 3.225 -1.5814 LAYER skyhawk_roof
+TRI ld_black 0.15 3.225 -1.6875   0.15 3.225 -1.5375   0.1386 3.225 -1.6301 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -1.7449   0.15 3.225 -1.8375   0.15 3.225 -1.6875 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -1.7936   0.15 3.225 -1.8375   0.1386 3.225 -1.7449 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -1.8261   0.15 3.225 -1.8375   0.1061 3.225 -1.7936 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -1.8375   0.15 3.225 -1.8375   0.0574 3.225 -1.8261 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -1.8261   -0.15 3.225 -1.8375   0 3.225 -1.8375 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -1.7936   -0.15 3.225 -1.8375   -0.0574 3.225 -1.8261 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -1.7449   -0.15 3.225 -1.8375   -0.1061 3.225 -1.7936 LAYER skyhawk_roof
+TRI ld_black -0.15 3.225 -1.6875   -0.15 3.225 -1.8375   -0.1386 3.225 -1.7449 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -1.6301   -0.15 3.225 -1.5375   -0.15 3.225 -1.6875 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -1.5814   -0.15 3.225 -1.5375   -0.1386 3.225 -1.6301 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -1.5489   -0.15 3.225 -1.5375   -0.1061 3.225 -1.5814 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -1.5375   -0.15 3.225 -1.5375   -0.0574 3.225 -1.5489 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -1.9239   0.15 3.225 -1.9125   0 3.225 -1.9125 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -1.9564   0.15 3.225 -1.9125   0.0574 3.225 -1.9239 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -2.0051   0.15 3.225 -1.9125   0.1061 3.225 -1.9564 LAYER skyhawk_roof
+TRI ld_black 0.15 3.225 -2.0625   0.15 3.225 -1.9125   0.1386 3.225 -2.0051 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.225 -2.1199   0.15 3.225 -2.2125   0.15 3.225 -2.0625 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.225 -2.1686   0.15 3.225 -2.2125   0.1386 3.225 -2.1199 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.225 -2.2011   0.15 3.225 -2.2125   0.1061 3.225 -2.1686 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -2.2125   0.15 3.225 -2.2125   0.0574 3.225 -2.2011 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -2.2011   -0.15 3.225 -2.2125   0 3.225 -2.2125 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -2.1686   -0.15 3.225 -2.2125   -0.0574 3.225 -2.2011 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -2.1199   -0.15 3.225 -2.2125   -0.1061 3.225 -2.1686 LAYER skyhawk_roof
+TRI ld_black -0.15 3.225 -2.0625   -0.15 3.225 -2.2125   -0.1386 3.225 -2.1199 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.225 -2.0051   -0.15 3.225 -1.9125   -0.15 3.225 -2.0625 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.225 -1.9564   -0.15 3.225 -1.9125   -0.1386 3.225 -2.0051 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.225 -1.9239   -0.15 3.225 -1.9125   -0.1061 3.225 -1.9564 LAYER skyhawk_roof
+TRI ld_black 0 3.225 -1.9125   -0.15 3.225 -1.9125   -0.0574 3.225 -1.9239 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.225 -1.0125   0.15 3.225 -1.1625   0.15 3.225 -2.2125   0.3 3.225 -2.3625 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.225 -2.3625   0.15 3.225 -2.2125   -0.15 3.225 -2.2125   -0.3 3.225 -2.3625 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.225 -2.3625   -0.15 3.225 -2.2125   -0.15 3.225 -1.1625   -0.3 3.225 -1.0125 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.225 -1.0125   -0.15 3.225 -1.1625   0.15 3.225 -1.1625   0.3 3.225 -1.0125 LAYER skyhawk_roof
+QUAD ld_black 0.15 3.225 -1.4625   -0.15 3.225 -1.4625   -0.15 3.225 -1.5375   0.15 3.225 -1.5375 LAYER skyhawk_roof
+QUAD ld_black 0.15 3.225 -1.8375   -0.15 3.225 -1.8375   -0.15 3.225 -1.9125   0.15 3.225 -1.9125 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -1.2086   0 3.3 -1.2   0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -1.233   0.0431 3.3 -1.2086   0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -1.2694   0.0795 3.3 -1.233   0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0.1125 3.3 -1.3125   0.1039 3.3 -1.2694   0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -1.3556   0.1125 3.3 -1.3125   0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -1.392   0.1039 3.3 -1.3556   0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -1.4164   0.0795 3.3 -1.392   0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -1.425   0.0431 3.3 -1.4164   0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -1.4164   0 3.3 -1.425   -0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -1.392   -0.0431 3.3 -1.4164   -0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -1.3556   -0.0795 3.3 -1.392   -0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black -0.1125 3.3 -1.3125   -0.1039 3.3 -1.3556   -0.1125 3.3 -1.425 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -1.2694   -0.1125 3.3 -1.3125   -0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -1.233   -0.1039 3.3 -1.2694   -0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -1.2086   -0.0795 3.3 -1.233   -0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -1.2   -0.0431 3.3 -1.2086   -0.1125 3.3 -1.2 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -1.5836   0 3.3 -1.575   0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -1.608   0.0431 3.3 -1.5836   0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -1.6444   0.0795 3.3 -1.608   0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1125 3.3 -1.6875   0.1039 3.3 -1.6444   0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -1.7306   0.1125 3.3 -1.6875   0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -1.767   0.1039 3.3 -1.7306   0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -1.7914   0.0795 3.3 -1.767   0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -1.8   0.0431 3.3 -1.7914   0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -1.7914   0 3.3 -1.8   -0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -1.767   -0.0431 3.3 -1.7914   -0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -1.7306   -0.0795 3.3 -1.767   -0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1125 3.3 -1.6875   -0.1039 3.3 -1.7306   -0.1125 3.3 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -1.6444   -0.1125 3.3 -1.6875   -0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -1.608   -0.1039 3.3 -1.6444   -0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -1.5836   -0.0795 3.3 -1.608   -0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -1.575   -0.0431 3.3 -1.5836   -0.1125 3.3 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -1.9586   0 3.3 -1.95   0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -1.983   0.0431 3.3 -1.9586   0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -2.0194   0.0795 3.3 -1.983   0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black 0.1125 3.3 -2.0625   0.1039 3.3 -2.0194   0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.3 -2.1056   0.1125 3.3 -2.0625   0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.3 -2.142   0.1039 3.3 -2.1056   0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.3 -2.1664   0.0795 3.3 -2.142   0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -2.175   0.0431 3.3 -2.1664   0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -2.1664   0 3.3 -2.175   -0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -2.142   -0.0431 3.3 -2.1664   -0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -2.1056   -0.0795 3.3 -2.142   -0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black -0.1125 3.3 -2.0625   -0.1039 3.3 -2.1056   -0.1125 3.3 -2.175 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.3 -2.0194   -0.1125 3.3 -2.0625   -0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.3 -1.983   -0.1039 3.3 -2.0194   -0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.3 -1.9586   -0.0795 3.3 -1.983   -0.1125 3.3 -1.95 LAYER skyhawk_roof
+TRI ld_black 0 3.3 -1.95   -0.0431 3.3 -1.9586   -0.1125 3.3 -1.95 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.3 -0.9375   -0.1125 3.3 -1.2   -0.1125 3.3 -2.175   -0.375 3.3 -2.4375 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.3 -2.4375   -0.1125 3.3 -2.175   0.1125 3.3 -2.175   0.375 3.3 -2.4375 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.3 -2.4375   0.1125 3.3 -2.175   0.1125 3.3 -1.2   0.375 3.3 -0.9375 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.3 -0.9375   0.1125 3.3 -1.2   -0.1125 3.3 -1.2   -0.375 3.3 -0.9375 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.3 -1.425   0.1125 3.3 -1.425   0.1125 3.3 -1.575   -0.1125 3.3 -1.575 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.3 -1.8   0.1125 3.3 -1.8   0.1125 3.3 -1.95   -0.1125 3.3 -1.95 LAYER skyhawk_roof
+QUAD ld_black 0.15 3.375 -1.5375   0.213 3.375 -1.3875   -0.213 3.375 -1.3875   -0.15 3.375 -1.5375 LAYER skyhawk_roof
+QUAD ld_black -0.213 3.375 -1.3875   -0.2652 3.375 -1.4223   -0.3 3.375 -1.4745   -0.15 3.375 -1.5375 LAYER skyhawk_roof
+QUAD ld_black -0.213 3.375 -1.3875   0.213 3.375 -1.3875   0.213 3.3 -1.3875   -0.213 3.3 -1.3875 LAYER skyhawk_roof
+QUAD ld_black 0.1435 3.3 -1.341   -0.1435 3.3 -1.341   -0.213 3.3 -1.3875   0.213 3.3 -1.3875 LAYER skyhawk_roof
+TRI ld_black -0.1435 3.3 -1.341   0.1435 3.3 -1.341   0 3.3 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 0 3.45 -1.3125   -0.1435 3.45 -1.341   -0.1435 3.3 -1.341   0 3.3 -1.3125 LAYER skyhawk_roof
+QUAD ld_black 0.1435 3.45 -1.341   0 3.45 -1.3125   0 3.3 -1.3125   0.1435 3.3 -1.341 LAYER skyhawk_roof
+TRI ld_black -0.1435 3.45 -1.341   0 3.45 -1.3125   0.1435 3.45 -1.341 LAYER skyhawk_roof
+QUAD ld_black 0.1435 3.45 -1.341   0.1435 3.3 -1.341   0.213 3.3 -1.3875   0.213 3.375 -1.3875 LAYER skyhawk_roof
+QUAD ld_black -0.1435 3.3 -1.341   -0.1435 3.45 -1.341   -0.213 3.375 -1.3875   -0.213 3.3 -1.3875 LAYER skyhawk_roof
+QUAD ld_black -0.2239 3.45 -1.3947   0.2239 3.45 -1.3947   0.1125 3.45 -1.575   -0.1125 3.45 -1.575 LAYER skyhawk_roof
+QUAD ld_black -0.2239 3.45 -1.3947   -0.1435 3.45 -1.341   0.1435 3.45 -1.341   0.2239 3.45 -1.3947 LAYER skyhawk_roof
+QUAD ld_black -0.2239 3.45 -1.3947   -0.2652 3.45 -1.4223   -0.2652 3.375 -1.4223   -0.213 3.375 -1.3875 LAYER skyhawk_roof
+TRI ld_black -0.2239 3.45 -1.3947   -0.213 3.375 -1.3875   -0.1435 3.45 -1.341 LAYER skyhawk_roof
+TRI ld_black 0.1435 3.45 -1.341   0.213 3.375 -1.3875   0.2239 3.45 -1.3947 LAYER skyhawk_roof
+QUAD ld_black 0.213 3.375 -1.3875   0.2652 3.375 -1.4223   0.2652 3.45 -1.4223   0.2239 3.45 -1.3947 LAYER skyhawk_roof
+QUAD ld_black -0.15 3.375 -1.5375   -0.3 3.375 -1.4745   -0.3 3.375 -1.9005   -0.15 3.375 -1.8375 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.375 -1.9005   -0.2652 3.375 -1.9527   -0.213 3.375 -1.9875   -0.15 3.375 -1.8375 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.375 -1.9005   -0.3 3.375 -1.4745   -0.3 3.3 -1.4745   -0.3 3.3 -1.9005 LAYER skyhawk_roof
+QUAD ld_black -0.3465 3.3 -1.544   -0.3465 3.3 -1.831   -0.3 3.3 -1.9005   -0.3 3.3 -1.4745 LAYER skyhawk_roof
+TRI ld_black -0.3465 3.3 -1.831   -0.3465 3.3 -1.544   -0.375 3.3 -1.6875 LAYER skyhawk_roof
+QUAD ld_black -0.375 3.45 -1.6875   -0.3465 3.45 -1.831   -0.3465 3.3 -1.831   -0.375 3.3 -1.6875 LAYER skyhawk_roof
+QUAD ld_black -0.3465 3.45 -1.544   -0.375 3.45 -1.6875   -0.375 3.3 -1.6875   -0.3465 3.3 -1.544 LAYER skyhawk_roof
+TRI ld_black -0.3465 3.45 -1.831   -0.375 3.45 -1.6875   -0.3465 3.45 -1.544 LAYER skyhawk_roof
+QUAD ld_black -0.3465 3.45 -1.544   -0.3465 3.3 -1.544   -0.3 3.3 -1.4745   -0.3 3.375 -1.4745 LAYER skyhawk_roof
+QUAD ld_black -0.3465 3.3 -1.831   -0.3465 3.45 -1.831   -0.3 3.375 -1.9005   -0.3 3.3 -1.9005 LAYER skyhawk_roof
+QUAD ld_black -0.2928 3.45 -1.9114   -0.2928 3.45 -1.4636   -0.1125 3.45 -1.575   -0.1125 3.45 -1.8 LAYER skyhawk_roof
+QUAD ld_black -0.2928 3.45 -1.9114   -0.3465 3.45 -1.831   -0.3465 3.45 -1.544   -0.2928 3.45 -1.4636 LAYER skyhawk_roof
+QUAD ld_black -0.2928 3.45 -1.9114   -0.2652 3.45 -1.9527   -0.2652 3.375 -1.9527   -0.3 3.375 -1.9005 LAYER skyhawk_roof
+TRI ld_black -0.2928 3.45 -1.9114   -0.3 3.375 -1.9005   -0.3465 3.45 -1.831 LAYER skyhawk_roof
+TRI ld_black -0.3465 3.45 -1.544   -0.3 3.375 -1.4745   -0.2928 3.45 -1.4636 LAYER skyhawk_roof
+QUAD ld_black -0.3 3.375 -1.4745   -0.2652 3.375 -1.4223   -0.2652 3.45 -1.4223   -0.2928 3.45 -1.4636 LAYER skyhawk_roof
+QUAD ld_black -0.15 3.375 -1.8375   -0.213 3.375 -1.9875   0.213 3.375 -1.9875   0.15 3.375 -1.8375 LAYER skyhawk_roof
+QUAD ld_black 0.213 3.375 -1.9875   0.2652 3.375 -1.9527   0.3 3.375 -1.9005   0.15 3.375 -1.8375 LAYER skyhawk_roof
+QUAD ld_black 0.213 3.375 -1.9875   -0.213 3.375 -1.9875   -0.213 3.3 -1.9875   0.213 3.3 -1.9875 LAYER skyhawk_roof
+QUAD ld_black -0.1435 3.3 -2.034   0.1435 3.3 -2.034   0.213 3.3 -1.9875   -0.213 3.3 -1.9875 LAYER skyhawk_roof
+TRI ld_black 0.1435 3.3 -2.034   -0.1435 3.3 -2.034   -0 3.3 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -0 3.45 -2.0625   0.1435 3.45 -2.034   0.1435 3.3 -2.034   -0 3.3 -2.0625 LAYER skyhawk_roof
+QUAD ld_black -0.1435 3.45 -2.034   -0 3.45 -2.0625   -0 3.3 -2.0625   -0.1435 3.3 -2.034 LAYER skyhawk_roof
+TRI ld_black 0.1435 3.45 -2.034   -0 3.45 -2.0625   -0.1435 3.45 -2.034 LAYER skyhawk_roof
+QUAD ld_black -0.1435 3.45 -2.034   -0.1435 3.3 -2.034   -0.213 3.3 -1.9875   -0.213 3.375 -1.9875 LAYER skyhawk_roof
+QUAD ld_black 0.1435 3.3 -2.034   0.1435 3.45 -2.034   0.213 3.375 -1.9875   0.213 3.3 -1.9875 LAYER skyhawk_roof
+QUAD ld_black 0.2239 3.45 -1.9803   -0.2239 3.45 -1.9803   -0.1125 3.45 -1.8   0.1125 3.45 -1.8 LAYER skyhawk_roof
+QUAD ld_black 0.2239 3.45 -1.9803   0.1435 3.45 -2.034   -0.1435 3.45 -2.034   -0.2239 3.45 -1.9803 LAYER skyhawk_roof
+QUAD ld_black 0.2239 3.45 -1.9803   0.2652 3.45 -1.9527   0.2652 3.375 -1.9527   0.213 3.375 -1.9875 LAYER skyhawk_roof
+TRI ld_black 0.2239 3.45 -1.9803   0.213 3.375 -1.9875   0.1435 3.45 -2.034 LAYER skyhawk_roof
+TRI ld_black -0.1435 3.45 -2.034   -0.213 3.375 -1.9875   -0.2239 3.45 -1.9803 LAYER skyhawk_roof
+QUAD ld_black -0.213 3.375 -1.9875   -0.2652 3.375 -1.9527   -0.2652 3.45 -1.9527   -0.2239 3.45 -1.9803 LAYER skyhawk_roof
+QUAD ld_black 0.15 3.375 -1.8375   0.3 3.375 -1.9005   0.3 3.375 -1.4745   0.15 3.375 -1.5375 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.375 -1.4745   0.2652 3.375 -1.4223   0.213 3.375 -1.3875   0.15 3.375 -1.5375 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.375 -1.4745   0.3 3.375 -1.9005   0.3 3.3 -1.9005   0.3 3.3 -1.4745 LAYER skyhawk_roof
+QUAD ld_black 0.3465 3.3 -1.831   0.3465 3.3 -1.544   0.3 3.3 -1.4745   0.3 3.3 -1.9005 LAYER skyhawk_roof
+TRI ld_black 0.3465 3.3 -1.544   0.3465 3.3 -1.831   0.375 3.3 -1.6875 LAYER skyhawk_roof
+QUAD ld_black 0.375 3.45 -1.6875   0.3465 3.45 -1.544   0.3465 3.3 -1.544   0.375 3.3 -1.6875 LAYER skyhawk_roof
+QUAD ld_black 0.3465 3.45 -1.831   0.375 3.45 -1.6875   0.375 3.3 -1.6875   0.3465 3.3 -1.831 LAYER skyhawk_roof
+TRI ld_black 0.3465 3.45 -1.544   0.375 3.45 -1.6875   0.3465 3.45 -1.831 LAYER skyhawk_roof
+QUAD ld_black 0.3465 3.45 -1.831   0.3465 3.3 -1.831   0.3 3.3 -1.9005   0.3 3.375 -1.9005 LAYER skyhawk_roof
+QUAD ld_black 0.3465 3.3 -1.544   0.3465 3.45 -1.544   0.3 3.375 -1.4745   0.3 3.3 -1.4745 LAYER skyhawk_roof
+QUAD ld_black 0.2928 3.45 -1.4636   0.2928 3.45 -1.9114   0.1125 3.45 -1.8   0.1125 3.45 -1.575 LAYER skyhawk_roof
+QUAD ld_black 0.2928 3.45 -1.4636   0.3465 3.45 -1.544   0.3465 3.45 -1.831   0.2928 3.45 -1.9114 LAYER skyhawk_roof
+QUAD ld_black 0.2928 3.45 -1.4636   0.2652 3.45 -1.4223   0.2652 3.375 -1.4223   0.3 3.375 -1.4745 LAYER skyhawk_roof
+TRI ld_black 0.2928 3.45 -1.4636   0.3 3.375 -1.4745   0.3465 3.45 -1.544 LAYER skyhawk_roof
+TRI ld_black 0.3465 3.45 -1.831   0.3 3.375 -1.9005   0.2928 3.45 -1.9114 LAYER skyhawk_roof
+QUAD ld_black 0.3 3.375 -1.9005   0.2652 3.375 -1.9527   0.2652 3.45 -1.9527   0.2928 3.45 -1.9114 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.375 -1.5489   0.15 3.375 -1.5375   0 3.375 -1.5375 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.375 -1.5814   0.15 3.375 -1.5375   0.0574 3.375 -1.5489 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.375 -1.6301   0.15 3.375 -1.5375   0.1061 3.375 -1.5814 LAYER skyhawk_roof
+TRI ld_black 0.15 3.375 -1.6875   0.15 3.375 -1.5375   0.1386 3.375 -1.6301 LAYER skyhawk_roof
+TRI ld_black 0.1386 3.375 -1.7449   0.15 3.375 -1.8375   0.15 3.375 -1.6875 LAYER skyhawk_roof
+TRI ld_black 0.1061 3.375 -1.7936   0.15 3.375 -1.8375   0.1386 3.375 -1.7449 LAYER skyhawk_roof
+TRI ld_black 0.0574 3.375 -1.8261   0.15 3.375 -1.8375   0.1061 3.375 -1.7936 LAYER skyhawk_roof
+TRI ld_black 0 3.375 -1.8375   0.15 3.375 -1.8375   0.0574 3.375 -1.8261 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.375 -1.8261   -0.15 3.375 -1.8375   0 3.375 -1.8375 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.375 -1.7936   -0.15 3.375 -1.8375   -0.0574 3.375 -1.8261 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.375 -1.7449   -0.15 3.375 -1.8375   -0.1061 3.375 -1.7936 LAYER skyhawk_roof
+TRI ld_black -0.15 3.375 -1.6875   -0.15 3.375 -1.8375   -0.1386 3.375 -1.7449 LAYER skyhawk_roof
+TRI ld_black -0.1386 3.375 -1.6301   -0.15 3.375 -1.5375   -0.15 3.375 -1.6875 LAYER skyhawk_roof
+TRI ld_black -0.1061 3.375 -1.5814   -0.15 3.375 -1.5375   -0.1386 3.375 -1.6301 LAYER skyhawk_roof
+TRI ld_black -0.0574 3.375 -1.5489   -0.15 3.375 -1.5375   -0.1061 3.375 -1.5814 LAYER skyhawk_roof
+TRI ld_black 0 3.375 -1.5375   -0.15 3.375 -1.5375   -0.0574 3.375 -1.5489 LAYER skyhawk_roof
+QUAD ld_black 0 3.375 -1.575   0 3.45 -1.575   0.0375 3.45 -1.5825   0.0375 3.375 -1.5825 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.6125   0.0375 3.375 -1.5825   0.0375 3.45 -1.5825   0.0375 3.45 -1.6125 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.6125   0.0375 3.45 -1.6125   0.0469 3.45 -1.6406   0.0469 3.375 -1.6406 LAYER skyhawk_roof
+QUAD ld_black 0.0469 3.375 -1.6406   0.0469 3.45 -1.6406   0.075 3.45 -1.65   0.075 3.375 -1.65 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.375 -1.65   0.075 3.45 -1.65   0.105 3.45 -1.65   0.105 3.375 -1.65 LAYER skyhawk_roof
+QUAD ld_black 0.105 3.45 -1.65   0.1125 3.45 -1.6875   0.1125 3.375 -1.6875   0.105 3.375 -1.65 LAYER skyhawk_roof
+QUAD ld_black 0.1125 3.375 -1.6875   0.1125 3.45 -1.6875   0.105 3.45 -1.725   0.105 3.375 -1.725 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.375 -1.725   0.105 3.375 -1.725   0.105 3.45 -1.725   0.075 3.45 -1.725 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.375 -1.725   0.075 3.45 -1.725   0.0469 3.45 -1.7344   0.0469 3.375 -1.7344 LAYER skyhawk_roof
+QUAD ld_black 0.0469 3.375 -1.7344   0.0469 3.45 -1.7344   0.0375 3.45 -1.7625   0.0375 3.375 -1.7625 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.7625   0.0375 3.45 -1.7625   0.0375 3.45 -1.7925   0.0375 3.375 -1.7925 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.7925   0.0375 3.45 -1.7925   0 3.45 -1.8   0 3.375 -1.8 LAYER skyhawk_roof
+QUAD ld_black 0 3.375 -1.8   0 3.45 -1.8   -0.0375 3.45 -1.7925   -0.0375 3.375 -1.7925 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.375 -1.7925   -0.0375 3.45 -1.7925   -0.0375 3.45 -1.7625   -0.0375 3.375 -1.7625 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.375 -1.7625   -0.0375 3.45 -1.7625   -0.0469 3.45 -1.7344   -0.0469 3.375 -1.7344 LAYER skyhawk_roof
+QUAD ld_black -0.0469 3.375 -1.7344   -0.0469 3.45 -1.7344   -0.075 3.45 -1.725   -0.075 3.375 -1.725 LAYER skyhawk_roof
+QUAD ld_black -0.075 3.375 -1.725   -0.075 3.45 -1.725   -0.105 3.45 -1.725   -0.105 3.375 -1.725 LAYER skyhawk_roof
+QUAD ld_black -0.105 3.45 -1.725   -0.1125 3.45 -1.6875   -0.1125 3.375 -1.6875   -0.105 3.375 -1.725 LAYER skyhawk_roof
+QUAD ld_black -0.1125 3.375 -1.6875   -0.1125 3.45 -1.6875   -0.105 3.45 -1.65   -0.105 3.375 -1.65 LAYER skyhawk_roof
+QUAD ld_black -0.105 3.375 -1.65   -0.105 3.45 -1.65   -0.075 3.45 -1.65   -0.075 3.375 -1.65 LAYER skyhawk_roof
+QUAD ld_black -0.075 3.375 -1.65   -0.075 3.45 -1.65   -0.0469 3.45 -1.6406   -0.0469 3.375 -1.6406 LAYER skyhawk_roof
+QUAD ld_black -0.0469 3.375 -1.6406   -0.0469 3.45 -1.6406   -0.0375 3.45 -1.6125   -0.0375 3.375 -1.6125 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.375 -1.6125   -0.0375 3.45 -1.6125   -0.0375 3.45 -1.5825   -0.0375 3.375 -1.5825 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.375 -1.5825   -0.0375 3.45 -1.5825   0 3.45 -1.575   0 3.375 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.45 -1.5836   0.0796 3.45 -1.6079   0.1039 3.45 -1.6444 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.45 -1.7306   0.0796 3.45 -1.7671   0.0431 3.45 -1.7914 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.45 -1.7914   -0.0796 3.45 -1.7671   -0.1039 3.45 -1.7306 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.45 -1.6444   -0.0796 3.45 -1.6079   -0.0431 3.45 -1.5836 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.45 -1.5836   0.1039 3.45 -1.6444   0.0469 3.45 -1.6406 LAYER skyhawk_roof
+QUAD ld_black 0.0469 3.45 -1.6406   0.0375 3.45 -1.6125   0.0375 3.45 -1.5825   0.0431 3.45 -1.5836 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.45 -1.65   0.0469 3.45 -1.6406   0.1039 3.45 -1.6444   0.105 3.45 -1.65 LAYER skyhawk_roof
+TRI ld_black 0.0469 3.45 -1.7344   0.1039 3.45 -1.7306   0.0431 3.45 -1.7914 LAYER skyhawk_roof
+QUAD ld_black 0.0469 3.45 -1.7344   0.075 3.45 -1.725   0.105 3.45 -1.725   0.1039 3.45 -1.7306 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.45 -1.7925   0.0375 3.45 -1.7625   0.0469 3.45 -1.7344   0.0431 3.45 -1.7914 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.45 -1.7625   -0.0375 3.45 -1.7925   -0.0431 3.45 -1.7914   -0.0469 3.45 -1.7344 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.45 -1.7914   -0.1039 3.45 -1.7306   -0.0469 3.45 -1.7344 LAYER skyhawk_roof
+QUAD ld_black -0.1039 3.45 -1.7306   -0.105 3.45 -1.725   -0.075 3.45 -1.725   -0.0469 3.45 -1.7344 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.45 -1.6444   -0.0431 3.45 -1.5836   -0.0469 3.45 -1.6406 LAYER skyhawk_roof
+QUAD ld_black -0.105 3.45 -1.65   -0.1039 3.45 -1.6444   -0.0469 3.45 -1.6406   -0.075 3.45 -1.65 LAYER skyhawk_roof
+QUAD ld_black -0.0375 3.45 -1.6125   -0.0469 3.45 -1.6406   -0.0431 3.45 -1.5836   -0.0375 3.45 -1.5825 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.375 -1.6444   0.0796 3.375 -1.6079   0.0431 3.375 -1.5836 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.375 -1.5836   -0.0796 3.375 -1.6079   -0.1039 3.375 -1.6444 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.375 -1.7306   -0.0796 3.375 -1.7671   -0.0431 3.375 -1.7914 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.375 -1.7914   0.0796 3.375 -1.7671   0.1039 3.375 -1.7306 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.375 -1.6444   0.0431 3.375 -1.5836   0.0469 3.375 -1.6406 LAYER skyhawk_roof
+QUAD ld_black 0.0469 3.375 -1.6406   0.075 3.375 -1.65   0.105 3.375 -1.65   0.1039 3.375 -1.6444 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.6125   0.0469 3.375 -1.6406   0.0431 3.375 -1.5836   0.0375 3.375 -1.5825 LAYER skyhawk_roof
+TRI ld_black -0.0469 3.375 -1.6406   -0.0431 3.375 -1.5836   -0.1039 3.375 -1.6444 LAYER skyhawk_roof
+QUAD ld_black -0.0469 3.375 -1.6406   -0.0375 3.375 -1.6125   -0.0375 3.375 -1.5825   -0.0431 3.375 -1.5836 LAYER skyhawk_roof
+QUAD ld_black -0.105 3.375 -1.65   -0.075 3.375 -1.65   -0.0469 3.375 -1.6406   -0.1039 3.375 -1.6444 LAYER skyhawk_roof
+QUAD ld_black -0.075 3.375 -1.725   -0.105 3.375 -1.725   -0.1039 3.375 -1.7306   -0.0469 3.375 -1.7344 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.375 -1.7306   -0.0431 3.375 -1.7914   -0.0469 3.375 -1.7344 LAYER skyhawk_roof
+QUAD ld_black -0.0431 3.375 -1.7914   -0.0375 3.375 -1.7925   -0.0375 3.375 -1.7625   -0.0469 3.375 -1.7344 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.375 -1.7914   0.1039 3.375 -1.7306   0.0469 3.375 -1.7344 LAYER skyhawk_roof
+QUAD ld_black 0.0375 3.375 -1.7925   0.0431 3.375 -1.7914   0.0469 3.375 -1.7344   0.0375 3.375 -1.7625 LAYER skyhawk_roof
+QUAD ld_black 0.075 3.375 -1.725   0.0469 3.375 -1.7344   0.1039 3.375 -1.7306   0.105 3.375 -1.725 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.45 -1.5836   0 3.45 -1.575   0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.45 -1.608   0.0431 3.45 -1.5836   0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.45 -1.6444   0.0795 3.45 -1.608   0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1125 3.45 -1.6875   0.1039 3.45 -1.6444   0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black 0.1039 3.45 -1.7306   0.1125 3.45 -1.6875   0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black 0.0795 3.45 -1.767   0.1039 3.45 -1.7306   0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black 0.0431 3.45 -1.7914   0.0795 3.45 -1.767   0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black 0 3.45 -1.8   0.0431 3.45 -1.7914   0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.45 -1.7914   0 3.45 -1.8   -0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.45 -1.767   -0.0431 3.45 -1.7914   -0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.45 -1.7306   -0.0795 3.45 -1.767   -0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1125 3.45 -1.6875   -0.1039 3.45 -1.7306   -0.1125 3.45 -1.8 LAYER skyhawk_roof
+TRI ld_black -0.1039 3.45 -1.6444   -0.1125 3.45 -1.6875   -0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black -0.0795 3.45 -1.608   -0.1039 3.45 -1.6444   -0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black -0.0431 3.45 -1.5836   -0.0795 3.45 -1.608   -0.1125 3.45 -1.575 LAYER skyhawk_roof
+TRI ld_black 0 3.45 -1.575   -0.0431 3.45 -1.5836   -0.1125 3.45 -1.575 LAYER skyhawk_roof
+

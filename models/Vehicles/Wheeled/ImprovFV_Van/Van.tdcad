@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: Van.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER van
+LAYER van_body
+LAYER van_door
+LAYER van_tire
+
+# --- Preserved External Sub-Model References (7) ---
+REF Van_Body.tdcad POS 0 0 0 LAYER van_body
+REF Van_Door.tdcad POS 2.025 0.4125 -1.875 ROT 90 90 0 LAYER van_door
+REF Van_Door.tdcad POS -1.275 0.4125 -1.875 ROT 90 -90 0 LAYER van_door
+REF Van_Tire.tdcad POS 1.3125 -0.3375 1.3125 ROT 0 -90 0 LAYER van_tire
+REF Van_Tire.tdcad POS -1.3125 -0.3375 1.3125 ROT 0 -90 0 LAYER van_tire
+REF Van_Tire.tdcad POS 1.3125 -0.3375 -3.9375 ROT 0 -90 0 LAYER van_tire
+REF Van_Tire.tdcad POS -1.3125 -0.3375 -3.9375 ROT 0 -90 0 LAYER van_tire
+

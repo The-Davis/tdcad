@@ -1,0 +1,336 @@
+﻿# Imported from LDraw: Lightning_Rotor.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_383 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER lightning_rotor
+
+# --- Sub-model / Layer: lightning_rotor (8 joined blocks, 316 detail faces) ---
+BOX ld_color_383 POS -0.75 -0.075 -2.25 SIZE 0.375 0.15 3.75 LAYER lightning_rotor
+BOX ld_color_383 POS -3.5625 -0.075 0.5625 SIZE 3.75 0.15 0.375 LAYER lightning_rotor
+BOX ld_color_383 POS 2.0625 -0.075 0.5625 SIZE 3.75 0.15 0.375 LAYER lightning_rotor
+BOX ld_color_383 POS -0.75 -0.075 3.375 SIZE 0.375 0.15 3.75 LAYER lightning_rotor
+BOX ld_black POS -0.75 0.075 -1.875 SIZE 0.375 0.15 4.5 LAYER lightning_rotor
+BOX ld_black POS -3.1875 0.075 0.5625 SIZE 4.5 0.15 0.375 LAYER lightning_rotor
+BOX ld_black POS 1.6875 0.075 0.5625 SIZE 4.5 0.15 0.375 LAYER lightning_rotor
+BOX ld_black POS -0.75 0.075 3 SIZE 0.375 0.15 4.5 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.4875 -0.45 0.525   -0.4731 -0.45 0.5279 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.4731 -0.45 0.5279   -0.461 -0.45 0.536 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.461 -0.45 0.536   -0.4529 -0.45 0.5481 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.4529 -0.45 0.5481   -0.45 -0.45 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.45 -0.45 0.5625   -0.4529 -0.45 0.5769 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.4529 -0.45 0.5769   -0.461 -0.45 0.589 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.461 -0.45 0.589   -0.4731 -0.45 0.5971 LAYER lightning_rotor
+TRI ld_dark_gray -0.4875 -0.45 0.5625   -0.4731 -0.45 0.5971   -0.4875 -0.45 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4731 -0.075 0.5279   -0.4731 -0.45 0.5279   -0.4875 -0.45 0.525   -0.4875 -0.075 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.461 -0.075 0.536   -0.461 -0.45 0.536   -0.4731 -0.45 0.5279   -0.4731 -0.075 0.5279 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4529 -0.075 0.5481   -0.4529 -0.45 0.5481   -0.461 -0.45 0.536   -0.461 -0.075 0.536 LAYER lightning_rotor
+QUAD ld_dark_gray -0.45 -0.075 0.5625   -0.45 -0.45 0.5625   -0.4529 -0.45 0.5481   -0.4529 -0.075 0.5481 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4529 -0.075 0.5769   -0.4529 -0.45 0.5769   -0.45 -0.45 0.5625   -0.45 -0.075 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.461 -0.075 0.589   -0.461 -0.45 0.589   -0.4529 -0.45 0.5769   -0.4529 -0.075 0.5769 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4731 -0.075 0.5971   -0.4731 -0.45 0.5971   -0.461 -0.45 0.589   -0.461 -0.075 0.589 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4875 -0.075 0.6   -0.4875 -0.45 0.6   -0.4731 -0.45 0.5971   -0.4731 -0.075 0.5971 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.0269 -0.45 0.5279   -1.0125 -0.45 0.525 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.039 -0.45 0.536   -1.0269 -0.45 0.5279 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.0471 -0.45 0.5481   -1.039 -0.45 0.536 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.05 -0.45 0.5625   -1.0471 -0.45 0.5481 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.0471 -0.45 0.5769   -1.05 -0.45 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.039 -0.45 0.589   -1.0471 -0.45 0.5769 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.0269 -0.45 0.5971   -1.039 -0.45 0.589 LAYER lightning_rotor
+TRI ld_dark_gray -1.0125 -0.45 0.5625   -1.0125 -0.45 0.6   -1.0269 -0.45 0.5971 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0269 -0.075 0.5279   -1.0125 -0.075 0.525   -1.0125 -0.45 0.525   -1.0269 -0.45 0.5279 LAYER lightning_rotor
+QUAD ld_dark_gray -1.039 -0.075 0.536   -1.0269 -0.075 0.5279   -1.0269 -0.45 0.5279   -1.039 -0.45 0.536 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0471 -0.075 0.5481   -1.039 -0.075 0.536   -1.039 -0.45 0.536   -1.0471 -0.45 0.5481 LAYER lightning_rotor
+QUAD ld_dark_gray -1.05 -0.075 0.5625   -1.0471 -0.075 0.5481   -1.0471 -0.45 0.5481   -1.05 -0.45 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0471 -0.075 0.5769   -1.05 -0.075 0.5625   -1.05 -0.45 0.5625   -1.0471 -0.45 0.5769 LAYER lightning_rotor
+QUAD ld_dark_gray -1.039 -0.075 0.589   -1.0471 -0.075 0.5769   -1.0471 -0.45 0.5769   -1.039 -0.45 0.589 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0269 -0.075 0.5971   -1.039 -0.075 0.589   -1.039 -0.45 0.589   -1.0269 -0.45 0.5971 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0125 -0.075 0.6   -1.0269 -0.075 0.5971   -1.0269 -0.45 0.5971   -1.0125 -0.45 0.6 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7154 -0.45 0.2856   -0.7125 -0.45 0.3 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7235 -0.45 0.2735   -0.7154 -0.45 0.2856 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7356 -0.45 0.2654   -0.7235 -0.45 0.2735 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.75 -0.45 0.2625   -0.7356 -0.45 0.2654 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7644 -0.45 0.2654   -0.75 -0.45 0.2625 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7765 -0.45 0.2735   -0.7644 -0.45 0.2654 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7846 -0.45 0.2856   -0.7765 -0.45 0.2735 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.3   -0.7875 -0.45 0.3   -0.7846 -0.45 0.2856 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7154 -0.075 0.2856   -0.7125 -0.075 0.3   -0.7125 -0.45 0.3   -0.7154 -0.45 0.2856 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7235 -0.075 0.2735   -0.7154 -0.075 0.2856   -0.7154 -0.45 0.2856   -0.7235 -0.45 0.2735 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7356 -0.075 0.2654   -0.7235 -0.075 0.2735   -0.7235 -0.45 0.2735   -0.7356 -0.45 0.2654 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.075 0.2625   -0.7356 -0.075 0.2654   -0.7356 -0.45 0.2654   -0.75 -0.45 0.2625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7644 -0.075 0.2654   -0.75 -0.075 0.2625   -0.75 -0.45 0.2625   -0.7644 -0.45 0.2654 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7765 -0.075 0.2735   -0.7644 -0.075 0.2654   -0.7644 -0.45 0.2654   -0.7765 -0.45 0.2735 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7846 -0.075 0.2856   -0.7765 -0.075 0.2735   -0.7765 -0.45 0.2735   -0.7846 -0.45 0.2856 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.075 0.3   -0.7846 -0.075 0.2856   -0.7846 -0.45 0.2856   -0.7875 -0.45 0.3 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7125 -0.45 0.825   -0.7154 -0.45 0.8394 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7154 -0.45 0.8394   -0.7235 -0.45 0.8515 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7235 -0.45 0.8515   -0.7356 -0.45 0.8596 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7356 -0.45 0.8596   -0.75 -0.45 0.8625 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.75 -0.45 0.8625   -0.7644 -0.45 0.8596 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7644 -0.45 0.8596   -0.7765 -0.45 0.8515 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7765 -0.45 0.8515   -0.7846 -0.45 0.8394 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.45 0.825   -0.7846 -0.45 0.8394   -0.7875 -0.45 0.825 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7154 -0.075 0.8394   -0.7154 -0.45 0.8394   -0.7125 -0.45 0.825   -0.7125 -0.075 0.825 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7235 -0.075 0.8515   -0.7235 -0.45 0.8515   -0.7154 -0.45 0.8394   -0.7154 -0.075 0.8394 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7356 -0.075 0.8596   -0.7356 -0.45 0.8596   -0.7235 -0.45 0.8515   -0.7235 -0.075 0.8515 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.075 0.8625   -0.75 -0.45 0.8625   -0.7356 -0.45 0.8596   -0.7356 -0.075 0.8596 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7644 -0.075 0.8596   -0.7644 -0.45 0.8596   -0.75 -0.45 0.8625   -0.75 -0.075 0.8625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7765 -0.075 0.8515   -0.7765 -0.45 0.8515   -0.7644 -0.45 0.8596   -0.7644 -0.075 0.8596 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7846 -0.075 0.8394   -0.7846 -0.45 0.8394   -0.7765 -0.45 0.8515   -0.7765 -0.075 0.8515 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.075 0.825   -0.7875 -0.45 0.825   -0.7846 -0.45 0.8394   -0.7846 -0.075 0.8394 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6375 -0.15 0.5625   -0.6375 -0.1125 0.5625   -0.6461 -0.1125 0.5194   -0.6461 -0.15 0.5194 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6461 -0.15 0.5194   -0.6461 -0.1125 0.5194   -0.6705 -0.1125 0.483   -0.6705 -0.15 0.483 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6705 -0.15 0.483   -0.6705 -0.1125 0.483   -0.7069 -0.1125 0.4586   -0.7069 -0.15 0.4586 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7069 -0.15 0.4586   -0.7069 -0.1125 0.4586   -0.75 -0.1125 0.45   -0.75 -0.15 0.45 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.45   -0.75 -0.1125 0.45   -0.7931 -0.1125 0.4586   -0.7931 -0.15 0.4586 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7931 -0.15 0.4586   -0.7931 -0.1125 0.4586   -0.8295 -0.1125 0.483   -0.8295 -0.15 0.483 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8295 -0.15 0.483   -0.8295 -0.1125 0.483   -0.8539 -0.1125 0.5194   -0.8539 -0.15 0.5194 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8539 -0.15 0.5194   -0.8539 -0.1125 0.5194   -0.8625 -0.1125 0.5625   -0.8625 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8625 -0.15 0.5625   -0.8625 -0.1125 0.5625   -0.8539 -0.1125 0.6056   -0.8539 -0.15 0.6056 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8539 -0.15 0.6056   -0.8539 -0.1125 0.6056   -0.8295 -0.1125 0.642   -0.8295 -0.15 0.642 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8295 -0.15 0.642   -0.8295 -0.1125 0.642   -0.7931 -0.1125 0.6664   -0.7931 -0.15 0.6664 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7931 -0.15 0.6664   -0.7931 -0.1125 0.6664   -0.75 -0.1125 0.675   -0.75 -0.15 0.675 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.675   -0.75 -0.1125 0.675   -0.7069 -0.1125 0.6664   -0.7069 -0.15 0.6664 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7069 -0.15 0.6664   -0.7069 -0.1125 0.6664   -0.6705 -0.1125 0.642   -0.6705 -0.15 0.642 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6705 -0.15 0.642   -0.6705 -0.1125 0.642   -0.6461 -0.1125 0.6056   -0.6461 -0.15 0.6056 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6461 -0.15 0.6056   -0.6461 -0.1125 0.6056   -0.6375 -0.1125 0.5625   -0.6375 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.15 0.5625   -0.5768 -0.15 0.4907   -0.5768 -0.075 0.4907   -0.5625 -0.075 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.15 0.4907   -0.6174 -0.15 0.4299   -0.6174 -0.075 0.4299   -0.5768 -0.075 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.15 0.4299   -0.6782 -0.15 0.3893   -0.6782 -0.075 0.3893   -0.6174 -0.075 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.15 0.3893   -0.75 -0.15 0.375   -0.75 -0.075 0.375   -0.6782 -0.075 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.375   -0.8218 -0.15 0.3893   -0.8218 -0.075 0.3893   -0.75 -0.075 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.15 0.3893   -0.8826 -0.15 0.4299   -0.8826 -0.075 0.4299   -0.8218 -0.075 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.15 0.4299   -0.9232 -0.15 0.4907   -0.9232 -0.075 0.4907   -0.8826 -0.075 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.15 0.4907   -0.9375 -0.15 0.5625   -0.9375 -0.075 0.5625   -0.9232 -0.075 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.15 0.5625   -0.9232 -0.15 0.6343   -0.9232 -0.075 0.6343   -0.9375 -0.075 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.15 0.6343   -0.8826 -0.15 0.6951   -0.8826 -0.075 0.6951   -0.9232 -0.075 0.6343 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.15 0.6951   -0.8218 -0.15 0.7357   -0.8218 -0.075 0.7357   -0.8826 -0.075 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.15 0.7357   -0.75 -0.15 0.75   -0.75 -0.075 0.75   -0.8218 -0.075 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.75   -0.6782 -0.15 0.7357   -0.6782 -0.075 0.7357   -0.75 -0.075 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.15 0.7357   -0.6174 -0.15 0.6951   -0.6174 -0.075 0.6951   -0.6782 -0.075 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.15 0.6951   -0.5768 -0.15 0.6343   -0.5768 -0.075 0.6343   -0.6174 -0.075 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.15 0.6343   -0.5625 -0.15 0.5625   -0.5625 -0.075 0.5625   -0.5768 -0.075 0.6343 LAYER lightning_rotor
+TRI ld_dark_gray -0.9232 -0.075 0.4907   -0.9375 -0.075 0.5625   -0.9375 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.8826 -0.075 0.4299   -0.9232 -0.075 0.4907   -0.9375 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.8218 -0.075 0.3893   -0.8826 -0.075 0.4299   -0.9375 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 0.375   -0.8218 -0.075 0.3893   -0.9375 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.6782 -0.075 0.3893   -0.75 -0.075 0.375   -0.5625 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.6174 -0.075 0.4299   -0.6782 -0.075 0.3893   -0.5625 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.5768 -0.075 0.4907   -0.6174 -0.075 0.4299   -0.5625 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.5625 -0.075 0.5625   -0.5768 -0.075 0.4907   -0.5625 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.5768 -0.075 0.6343   -0.5625 -0.075 0.5625   -0.5625 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.6174 -0.075 0.6951   -0.5768 -0.075 0.6343   -0.5625 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.6782 -0.075 0.7357   -0.6174 -0.075 0.6951   -0.5625 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 0.75   -0.6782 -0.075 0.7357   -0.5625 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.8218 -0.075 0.7357   -0.75 -0.075 0.75   -0.9375 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.8826 -0.075 0.6951   -0.8218 -0.075 0.7357   -0.9375 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.9232 -0.075 0.6343   -0.8826 -0.075 0.6951   -0.9375 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.9375 -0.075 0.5625   -0.9232 -0.075 0.6343   -0.9375 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.6114 0 0.5051   -0.6 0 0.5625   -0.6 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6439 0 0.4564   -0.6114 0 0.5051   -0.6 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6926 0 0.4239   -0.6439 0 0.4564   -0.6 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 0.4125   -0.6926 0 0.4239   -0.6 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8074 0 0.4239   -0.75 0 0.4125   -0.9 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8561 0 0.4564   -0.8074 0 0.4239   -0.9 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8886 0 0.5051   -0.8561 0 0.4564   -0.9 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.9 0 0.5625   -0.8886 0 0.5051   -0.9 0 0.4125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8886 0 0.6199   -0.9 0 0.5625   -0.9 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8561 0 0.6686   -0.8886 0 0.6199   -0.9 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.8074 0 0.7011   -0.8561 0 0.6686   -0.9 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 0.7125   -0.8074 0 0.7011   -0.9 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6926 0 0.7011   -0.75 0 0.7125   -0.6 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6439 0 0.6686   -0.6926 0 0.7011   -0.6 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6114 0 0.6199   -0.6439 0 0.6686   -0.6 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -0.6 0 0.5625   -0.6114 0 0.6199   -0.6 0 0.7125 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.5718 -0.075 0.3893   -1.5 -0.075 0.375 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.6326 -0.075 0.4299   -1.5718 -0.075 0.3893 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.6732 -0.075 0.4907   -1.6326 -0.075 0.4299 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.6875 -0.075 0.5625   -1.6732 -0.075 0.4907 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.6732 -0.075 0.6343   -1.6875 -0.075 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.6326 -0.075 0.6951   -1.6732 -0.075 0.6343 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.5718 -0.075 0.7357   -1.6326 -0.075 0.6951 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 -0.075 0.5625   -1.5 -0.075 0.75   -1.5718 -0.075 0.7357 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0 -0.075 0.375   0.0718 -0.075 0.3893 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.0718 -0.075 0.3893   0.1326 -0.075 0.4299 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.1326 -0.075 0.4299   0.1732 -0.075 0.4907 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.1732 -0.075 0.4907   0.1875 -0.075 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.1875 -0.075 0.5625   0.1732 -0.075 0.6343 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.1732 -0.075 0.6343   0.1326 -0.075 0.6951 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.1326 -0.075 0.6951   0.0718 -0.075 0.7357 LAYER lightning_rotor
+TRI ld_dark_gray 0 -0.075 0.5625   0.0718 -0.075 0.7357   0 -0.075 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.9375 -0.075 -0.1875   -0.9232 -0.075 -0.2593 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.9232 -0.075 -0.2593   -0.8826 -0.075 -0.3201 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.8826 -0.075 -0.3201   -0.8218 -0.075 -0.3607 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.8218 -0.075 -0.3607   -0.75 -0.075 -0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.75 -0.075 -0.375   -0.6782 -0.075 -0.3607 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.6782 -0.075 -0.3607   -0.6174 -0.075 -0.3201 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.6174 -0.075 -0.3201   -0.5768 -0.075 -0.2593 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 -0.1875   -0.5768 -0.075 -0.2593   -0.5625 -0.075 -0.1875 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.9232 -0.075 1.3843   -0.9375 -0.075 1.3125 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.8826 -0.075 1.4451   -0.9232 -0.075 1.3843 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.8218 -0.075 1.4857   -0.8826 -0.075 1.4451 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.75 -0.075 1.5   -0.8218 -0.075 1.4857 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.6782 -0.075 1.4857   -0.75 -0.075 1.5 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.6174 -0.075 1.4451   -0.6782 -0.075 1.4857 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.5768 -0.075 1.3843   -0.6174 -0.075 1.4451 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 -0.075 1.3125   -0.5625 -0.075 1.3125   -0.5768 -0.075 1.3843 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.0718 0 0.3893   0 0 0.375 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.1326 0 0.4299   0.0718 0 0.3893 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.1732 0 0.4907   0.1326 0 0.4299 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.1875 0 0.5625   0.1732 0 0.4907 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.1732 0 0.6343   0.1875 0 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.1326 0 0.6951   0.1732 0 0.6343 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0.0718 0 0.7357   0.1326 0 0.6951 LAYER lightning_rotor
+TRI ld_dark_gray 0 0 0.5625   0 0 0.75   0.0718 0 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray 0.0718 -0.075 0.3893   0 -0.075 0.375   0 0 0.375   0.0718 0 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray 0.1326 -0.075 0.4299   0.0718 -0.075 0.3893   0.0718 0 0.3893   0.1326 0 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray 0.1732 -0.075 0.4907   0.1326 -0.075 0.4299   0.1326 0 0.4299   0.1732 0 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray 0.1875 -0.075 0.5625   0.1732 -0.075 0.4907   0.1732 0 0.4907   0.1875 0 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray 0.1732 -0.075 0.6343   0.1875 -0.075 0.5625   0.1875 0 0.5625   0.1732 0 0.6343 LAYER lightning_rotor
+QUAD ld_dark_gray 0.1326 -0.075 0.6951   0.1732 -0.075 0.6343   0.1732 0 0.6343   0.1326 0 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray 0.0718 -0.075 0.7357   0.1326 -0.075 0.6951   0.1326 0 0.6951   0.0718 0 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray 0 -0.075 0.75   0.0718 -0.075 0.7357   0.0718 0 0.7357   0 0 0.75 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.5 0 0.375   -1.5718 0 0.3893 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.5718 0 0.3893   -1.6326 0 0.4299 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.6326 0 0.4299   -1.6732 0 0.4907 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.6732 0 0.4907   -1.6875 0 0.5625 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.6875 0 0.5625   -1.6732 0 0.6343 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.6732 0 0.6343   -1.6326 0 0.6951 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.6326 0 0.6951   -1.5718 0 0.7357 LAYER lightning_rotor
+TRI ld_dark_gray -1.5 0 0.5625   -1.5718 0 0.7357   -1.5 0 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -1.5718 -0.075 0.3893   -1.5718 0 0.3893   -1.5 0 0.375   -1.5 -0.075 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -1.6326 -0.075 0.4299   -1.6326 0 0.4299   -1.5718 0 0.3893   -1.5718 -0.075 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray -1.6732 -0.075 0.4907   -1.6732 0 0.4907   -1.6326 0 0.4299   -1.6326 -0.075 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray -1.6875 -0.075 0.5625   -1.6875 0 0.5625   -1.6732 0 0.4907   -1.6732 -0.075 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray -1.6732 -0.075 0.6343   -1.6732 0 0.6343   -1.6875 0 0.5625   -1.6875 -0.075 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -1.6326 -0.075 0.6951   -1.6326 0 0.6951   -1.6732 0 0.6343   -1.6732 -0.075 0.6343 LAYER lightning_rotor
+QUAD ld_dark_gray -1.5718 -0.075 0.7357   -1.5718 0 0.7357   -1.6326 0 0.6951   -1.6326 -0.075 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray -1.5 -0.075 0.75   -1.5 0 0.75   -1.5718 0 0.7357   -1.5718 -0.075 0.7357 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.5625 0 -0.1875   -0.5768 0 -0.2593 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.5768 0 -0.2593   -0.6174 0 -0.3201 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.6174 0 -0.3201   -0.6782 0 -0.3607 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.6782 0 -0.3607   -0.75 0 -0.375 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.75 0 -0.375   -0.8218 0 -0.3607 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.8218 0 -0.3607   -0.8826 0 -0.3201 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.8826 0 -0.3201   -0.9232 0 -0.2593 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 -0.1875   -0.9232 0 -0.2593   -0.9375 0 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.075 -0.2593   -0.5768 0 -0.2593   -0.5625 0 -0.1875   -0.5625 -0.075 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.075 -0.3201   -0.6174 0 -0.3201   -0.5768 0 -0.2593   -0.5768 -0.075 -0.2593 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.075 -0.3607   -0.6782 0 -0.3607   -0.6174 0 -0.3201   -0.6174 -0.075 -0.3201 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.075 -0.375   -0.75 0 -0.375   -0.6782 0 -0.3607   -0.6782 -0.075 -0.3607 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.075 -0.3607   -0.8218 0 -0.3607   -0.75 0 -0.375   -0.75 -0.075 -0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.075 -0.3201   -0.8826 0 -0.3201   -0.8218 0 -0.3607   -0.8218 -0.075 -0.3607 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.075 -0.2593   -0.9232 0 -0.2593   -0.8826 0 -0.3201   -0.8826 -0.075 -0.3201 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 -0.1875   -0.9375 0 -0.1875   -0.9232 0 -0.2593   -0.9232 -0.075 -0.2593 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.5768 0 1.3843   -0.5625 0 1.3125 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.6174 0 1.4451   -0.5768 0 1.3843 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.6782 0 1.4857   -0.6174 0 1.4451 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.75 0 1.5   -0.6782 0 1.4857 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.8218 0 1.4857   -0.75 0 1.5 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.8826 0 1.4451   -0.8218 0 1.4857 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.9232 0 1.3843   -0.8826 0 1.4451 LAYER lightning_rotor
+TRI ld_dark_gray -0.75 0 1.3125   -0.9375 0 1.3125   -0.9232 0 1.3843 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.075 1.3843   -0.5625 -0.075 1.3125   -0.5625 0 1.3125   -0.5768 0 1.3843 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.075 1.4451   -0.5768 -0.075 1.3843   -0.5768 0 1.3843   -0.6174 0 1.4451 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.075 1.4857   -0.6174 -0.075 1.4451   -0.6174 0 1.4451   -0.6782 0 1.4857 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.075 1.5   -0.6782 -0.075 1.4857   -0.6782 0 1.4857   -0.75 0 1.5 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.075 1.4857   -0.75 -0.075 1.5   -0.75 0 1.5   -0.8218 0 1.4857 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.075 1.4451   -0.8218 -0.075 1.4857   -0.8218 0 1.4857   -0.8826 0 1.4451 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.075 1.3843   -0.8826 -0.075 1.4451   -0.8826 0 1.4451   -0.9232 0 1.3843 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 1.3125   -0.9232 -0.075 1.3843   -0.9232 0 1.3843   -0.9375 0 1.3125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 0 0.375   -0.9375 -0.075 0.375   -1.5 -0.075 0.375   -1.5 0 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 0 0.75   -0.9375 0 0.375   -1.5 0 0.375   -1.5 0 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 0.75   -0.9375 0 0.75   -1.5 0 0.75   -1.5 -0.075 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 0.375   -0.9375 -0.075 0.75   -1.5 -0.075 0.75   -1.5 -0.075 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 0 0.375   0 0 0.375   0 -0.075 0.375   -0.5625 -0.075 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 0 0.75   0 0 0.75   0 0 0.375   -0.5625 0 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.075 0.75   0 -0.075 0.75   0 0 0.75   -0.5625 0 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.075 0.375   0 -0.075 0.375   0 -0.075 0.75   -0.5625 -0.075 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 0 0.375   -0.5625 -0.075 0.375   -0.5625 -0.075 -0.1875   -0.5625 0 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 0 0.375   -0.5625 0 0.375   -0.5625 0 -0.1875   -0.9375 0 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 0.375   -0.9375 0 0.375   -0.9375 0 -0.1875   -0.9375 -0.075 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.075 0.375   -0.9375 -0.075 0.375   -0.9375 -0.075 -0.1875   -0.5625 -0.075 -0.1875 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 0 0.75   -0.5625 0 1.3125   -0.5625 -0.075 1.3125   -0.5625 -0.075 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 0 0.75   -0.9375 0 1.3125   -0.5625 0 1.3125   -0.5625 0 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.075 0.75   -0.9375 -0.075 1.3125   -0.9375 0 1.3125   -0.9375 0 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.075 0.75   -0.5625 -0.075 1.3125   -0.9375 -0.075 1.3125   -0.9375 -0.075 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6926 -0.15 0.4239   -0.7069 -0.15 0.4586   -0.75 -0.15 0.45   -0.75 -0.15 0.4125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6439 -0.15 0.4564   -0.6705 -0.15 0.483   -0.7069 -0.15 0.4586   -0.6926 -0.15 0.4239 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6114 -0.15 0.5051   -0.6461 -0.15 0.5194   -0.6705 -0.15 0.483   -0.6439 -0.15 0.4564 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 -0.15 0.5625   -0.6375 -0.15 0.5625   -0.6461 -0.15 0.5194   -0.6114 -0.15 0.5051 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6114 -0.15 0.6199   -0.6461 -0.15 0.6056   -0.6375 -0.15 0.5625   -0.6 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6439 -0.15 0.6686   -0.6705 -0.15 0.642   -0.6461 -0.15 0.6056   -0.6114 -0.15 0.6199 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6926 -0.15 0.7011   -0.7069 -0.15 0.6664   -0.6705 -0.15 0.642   -0.6439 -0.15 0.6686 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.7125   -0.75 -0.15 0.675   -0.7069 -0.15 0.6664   -0.6926 -0.15 0.7011 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8074 -0.15 0.7011   -0.7931 -0.15 0.6664   -0.75 -0.15 0.675   -0.75 -0.15 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8561 -0.15 0.6686   -0.8295 -0.15 0.642   -0.7931 -0.15 0.6664   -0.8074 -0.15 0.7011 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8886 -0.15 0.6199   -0.8539 -0.15 0.6056   -0.8295 -0.15 0.642   -0.8561 -0.15 0.6686 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 -0.15 0.5625   -0.8625 -0.15 0.5625   -0.8539 -0.15 0.6056   -0.8886 -0.15 0.6199 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8886 -0.15 0.5051   -0.8539 -0.15 0.5194   -0.8625 -0.15 0.5625   -0.9 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8561 -0.15 0.4564   -0.8295 -0.15 0.483   -0.8539 -0.15 0.5194   -0.8886 -0.15 0.5051 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8074 -0.15 0.4239   -0.7931 -0.15 0.4586   -0.8295 -0.15 0.483   -0.8561 -0.15 0.4564 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.4125   -0.75 -0.15 0.45   -0.7931 -0.15 0.4586   -0.8074 -0.15 0.4239 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.15 0.3893   -0.6926 -0.15 0.4239   -0.75 -0.15 0.4125   -0.75 -0.15 0.375 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.15 0.4299   -0.6439 -0.15 0.4564   -0.6926 -0.15 0.4239   -0.6782 -0.15 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.15 0.4907   -0.6114 -0.15 0.5051   -0.6439 -0.15 0.4564   -0.6174 -0.15 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 -0.15 0.5625   -0.6 -0.15 0.5625   -0.6114 -0.15 0.5051   -0.5768 -0.15 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5768 -0.15 0.6343   -0.6114 -0.15 0.6199   -0.6 -0.15 0.5625   -0.5625 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6174 -0.15 0.6951   -0.6439 -0.15 0.6686   -0.6114 -0.15 0.6199   -0.5768 -0.15 0.6343 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6782 -0.15 0.7357   -0.6926 -0.15 0.7011   -0.6439 -0.15 0.6686   -0.6174 -0.15 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.75   -0.75 -0.15 0.7125   -0.6926 -0.15 0.7011   -0.6782 -0.15 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.15 0.7357   -0.8074 -0.15 0.7011   -0.75 -0.15 0.7125   -0.75 -0.15 0.75 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.15 0.6951   -0.8561 -0.15 0.6686   -0.8074 -0.15 0.7011   -0.8218 -0.15 0.7357 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.15 0.6343   -0.8886 -0.15 0.6199   -0.8561 -0.15 0.6686   -0.8826 -0.15 0.6951 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 -0.15 0.5625   -0.9 -0.15 0.5625   -0.8886 -0.15 0.6199   -0.9232 -0.15 0.6343 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9232 -0.15 0.4907   -0.8886 -0.15 0.5051   -0.9 -0.15 0.5625   -0.9375 -0.15 0.5625 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8826 -0.15 0.4299   -0.8561 -0.15 0.4564   -0.8886 -0.15 0.5051   -0.9232 -0.15 0.4907 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8218 -0.15 0.3893   -0.8074 -0.15 0.4239   -0.8561 -0.15 0.4564   -0.8826 -0.15 0.4299 LAYER lightning_rotor
+QUAD ld_dark_gray -0.75 -0.15 0.375   -0.75 -0.15 0.4125   -0.8074 -0.15 0.4239   -0.8218 -0.15 0.3893 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.4125 0.45   -0.7875 -0.4125 0.4125   -0.7125 -0.4125 0.4125   -0.7125 -0.4125 0.45 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.4125 0.45   -0.7125 -0.4125 0.45   -0.7125 -0.15 0.45   -0.7875 -0.15 0.45 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8625 -0.4125 0.6   -0.9 -0.4125 0.6   -0.9 -0.4125 0.525   -0.8625 -0.4125 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8625 -0.4125 0.6   -0.8625 -0.4125 0.525   -0.8625 -0.15 0.525   -0.8625 -0.15 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6375 -0.4125 0.525   -0.6 -0.4125 0.525   -0.6 -0.4125 0.6   -0.6375 -0.4125 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6375 -0.4125 0.525   -0.6375 -0.4125 0.6   -0.6375 -0.15 0.6   -0.6375 -0.15 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.4125 0.675   -0.7125 -0.4125 0.7125   -0.7875 -0.4125 0.7125   -0.7875 -0.4125 0.675 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.4125 0.675   -0.7875 -0.4125 0.675   -0.7875 -0.15 0.675   -0.7125 -0.15 0.675 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.45 0.4125   -0.7875 -0.45 0.4125   -0.7875 -0.45 0.3   -0.7125 -0.45 0.3 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.4125 0.4125   -0.7875 -0.45 0.4125   -0.7125 -0.45 0.4125   -0.7125 -0.4125 0.4125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 -0.45 0.525   -0.9 -0.45 0.6   -1.0125 -0.45 0.6   -1.0125 -0.45 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 -0.4125 0.6   -0.9 -0.45 0.6   -0.9 -0.45 0.525   -0.9 -0.4125 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 -0.45 0.6   -0.6 -0.45 0.525   -0.4875 -0.45 0.525   -0.4875 -0.45 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 -0.4125 0.525   -0.6 -0.45 0.525   -0.6 -0.45 0.6   -0.6 -0.4125 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.45 0.7125   -0.7125 -0.45 0.7125   -0.7125 -0.45 0.825   -0.7875 -0.45 0.825 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.4125 0.7125   -0.7125 -0.45 0.7125   -0.7875 -0.45 0.7125   -0.7875 -0.4125 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6375 -0.15 0.525   -0.57 -0.15 0.525   -0.6 -0.4125 0.525   -0.6375 -0.4125 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 -0.4125 0.525   -0.93 -0.15 0.525   -0.8625 -0.15 0.525   -0.8625 -0.4125 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 -0.4125 0.6   -0.57 -0.15 0.6   -0.6375 -0.15 0.6   -0.6375 -0.4125 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.8625 -0.15 0.6   -0.93 -0.15 0.6   -0.9 -0.4125 0.6   -0.8625 -0.4125 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.4125 0.4125   -0.7125 -0.15 0.3825   -0.7125 -0.15 0.45   -0.7125 -0.4125 0.45 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.15 0.45   -0.7875 -0.15 0.3825   -0.7875 -0.4125 0.4125   -0.7875 -0.4125 0.45 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.15 0.675   -0.7125 -0.15 0.7425   -0.7125 -0.4125 0.7125   -0.7125 -0.4125 0.675 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.4125 0.7125   -0.7875 -0.15 0.7425   -0.7875 -0.15 0.675   -0.7875 -0.4125 0.675 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 -0.4125 0.525   -0.57 -0.15 0.525   -0.4875 -0.45 0.525   -0.6 -0.45 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0125 -0.45 0.525   -0.93 -0.15 0.525   -0.9 -0.4125 0.525   -0.9 -0.45 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4875 -0.45 0.6   -0.57 -0.15 0.6   -0.6 -0.4125 0.6   -0.6 -0.45 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 -0.4125 0.6   -0.93 -0.15 0.6   -1.0125 -0.45 0.6   -0.9 -0.45 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.45 0.3   -0.7125 -0.15 0.3825   -0.7125 -0.4125 0.4125   -0.7125 -0.45 0.4125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.4125 0.4125   -0.7875 -0.15 0.3825   -0.7875 -0.45 0.3   -0.7875 -0.45 0.4125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.4125 0.7125   -0.7125 -0.15 0.7425   -0.7125 -0.45 0.825   -0.7125 -0.45 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.45 0.825   -0.7875 -0.15 0.7425   -0.7875 -0.4125 0.7125   -0.7875 -0.45 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.57 -0.075 0.525   -0.4875 -0.075 0.525   -0.4875 -0.45 0.525   -0.57 -0.15 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -1.0125 -0.45 0.525   -1.0125 -0.075 0.525   -0.93 -0.075 0.525   -0.93 -0.15 0.525 LAYER lightning_rotor
+QUAD ld_dark_gray -0.4875 -0.45 0.6   -0.4875 -0.075 0.6   -0.57 -0.075 0.6   -0.57 -0.15 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.93 -0.075 0.6   -1.0125 -0.075 0.6   -1.0125 -0.45 0.6   -0.93 -0.15 0.6 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.45 0.3   -0.7125 -0.075 0.3   -0.7125 -0.075 0.3825   -0.7125 -0.15 0.3825 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.075 0.3825   -0.7875 -0.075 0.3   -0.7875 -0.45 0.3   -0.7875 -0.15 0.3825 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7125 -0.075 0.7425   -0.7125 -0.075 0.825   -0.7125 -0.45 0.825   -0.7125 -0.15 0.7425 LAYER lightning_rotor
+QUAD ld_dark_gray -0.7875 -0.45 0.825   -0.7875 -0.075 0.825   -0.7875 -0.075 0.7425   -0.7875 -0.15 0.7425 LAYER lightning_rotor
+QUAD ld_dark_gray -0.5625 0 0.75   -0.5625 0 0.375   -0.6 0 0.4125   -0.6 0 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9 0 0.4125   -0.9375 0 0.375   -0.9375 0 0.75   -0.9 0 0.7125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.6 0 0.4125   -0.5625 0 0.375   -0.9375 0 0.375   -0.9 0 0.4125 LAYER lightning_rotor
+QUAD ld_dark_gray -0.9375 0 0.75   -0.5625 0 0.75   -0.6 0 0.7125   -0.9 0 0.7125 LAYER lightning_rotor
+

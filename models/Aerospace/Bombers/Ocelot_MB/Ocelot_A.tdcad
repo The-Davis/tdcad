@@ -1,0 +1,22 @@
+﻿# Imported from LDraw: Ocelot_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER ocelot_a
+LAYER ocelot_body
+LAYER ocelot_landinggear_front
+LAYER ocelot_landinggear_rear
+LAYER ocelot_pilot
+LAYER ocelot_wing_left
+LAYER ocelot_wing_right
+
+# --- Preserved External Sub-Model References (7) ---
+REF Ocelot_LandingGear_Front.tdcad POS 0.5625 -0.2813 -0.4125 ROT 30 0 0 LAYER ocelot_landinggear_front
+REF Ocelot_LandingGear_Rear.tdcad POS -0.5625 -0.15 -7.3875 ROT 135 0 -180 LAYER ocelot_landinggear_rear
+REF Ocelot_LandingGear_Rear.tdcad POS 1.3125 -0.15 -7.3875 ROT 45 0 0 LAYER ocelot_landinggear_rear
+REF Ocelot_Pilot.tdcad POS 0.375 0.15 -3.1875 LAYER ocelot_pilot
+REF Ocelot_Body.tdcad POS 0 0 0 LAYER ocelot_body
+REF Ocelot_Wing_Left.tdcad POS 1.575 0.375 -7.875 ROT 90 90 0 LAYER ocelot_wing_left
+REF Ocelot_Wing_Right.tdcad POS -0.825 0.75 -7.6875 ROT -90 90 0 LAYER ocelot_wing_right
+

@@ -1,0 +1,15 @@
+﻿# Imported from LDraw: MediumTurret.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER mediumturret
+LAYER mediumturret_base
+LAYER mediumturret_gun
+LAYER mediumturret_top
+
+# --- Preserved External Sub-Model References (3) ---
+REF MediumTurret_Base.tdcad POS 0.1875 0.15 0.1875 ROT 180 0 -180 LAYER mediumturret_base
+REF MediumTurret_Top.tdcad POS 0.375 3.75 -0.1875 LAYER mediumturret_top
+REF MediumTurret_Gun.tdcad POS -0.375 4.2 0.75 ROT 90 0 0 LAYER mediumturret_gun
+

@@ -1,0 +1,26 @@
+﻿# Imported from LDraw: Lightning_B.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER lightning_alarm
+LAYER lightning_b
+LAYER lightning_body
+LAYER lightning_chingun
+LAYER lightning_landinggear
+LAYER lightning_rotor
+LAYER lightning_wing_left
+LAYER lightning_wing_right
+
+# --- Preserved External Sub-Model References (10) ---
+REF Lightning_LandingGear.tdcad POS -0.375 0.75 -1.125 ROT 180 0 -180 LAYER lightning_landinggear
+REF Lightning_LandingGear.tdcad POS 2.625 0.75 -1.125 ROT 180 0 -180 LAYER lightning_landinggear
+REF Lightning_LandingGear.tdcad POS 1.125 0.75 2.625 ROT 180 0 -180 LAYER lightning_landinggear
+REF Lightning_ChinGun.tdcad POS -0.9375 0.75 3.375 LAYER lightning_chingun
+REF Lightning_ALARM.tdcad POS -3.323 0.5642 -3.3188 ROT 90 0 45 LAYER lightning_alarm
+REF Lightning_ALARM.tdcad POS 3.0578 0.8293 -3.3188 ROT 90 0 -45 LAYER lightning_alarm
+REF Lightning_Wing_Right.tdcad POS -2.1563 1.5188 -2.25 ROT 0 0 45 LAYER lightning_wing_right
+REF Lightning_Wing_Left.tdcad POS 2.1563 1.5188 -2.25 ROT 0 0 -45 LAYER lightning_wing_left
+REF Lightning_Body.tdcad POS 0 1.2 2.25 LAYER lightning_body
+REF Lightning_Rotor.tdcad POS 0.9375 3 -1.5 ROT 0 -45 0 LAYER lightning_rotor
+

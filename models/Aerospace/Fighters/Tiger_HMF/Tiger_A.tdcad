@@ -1,0 +1,26 @@
+﻿# Imported from LDraw: Tiger_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER tiger_a
+LAYER tiger_body
+LAYER tiger_landinggear
+LAYER tiger_pilot
+LAYER tiger_tail_left
+LAYER tiger_tail_right
+LAYER tiger_wing_tip_left
+LAYER tiger_wing_tip_right
+
+# --- Preserved External Sub-Model References (10) ---
+REF Tiger_LandingGear.tdcad POS -0.9375 -1.5188 -3.0188 ROT -45 0 0 LAYER tiger_landinggear
+REF Tiger_LandingGear.tdcad POS -2.0625 -1.3688 -12.1688 ROT 135 0 -180 LAYER tiger_landinggear
+REF Tiger_LandingGear.tdcad POS 0.5625 -1.3688 -12.1688 ROT 45 0 0 LAYER tiger_landinggear
+REF Tiger_Wing_Tip_Left.tdcad POS 4.95 -0.5063 -10.6875 ROT 0 0 45 LAYER tiger_wing_tip_left
+REF Tiger_Wing_Tip_Right.tdcad POS -6.8625 -0.1125 -12 ROT 0 0 -45 LAYER tiger_wing_tip_right
+REF Tiger_Body.tdcad POS 0 0 0 LAYER tiger_body
+REF Tiger_Pilot.tdcad POS -0.75 -0.3 -4.125 LAYER tiger_pilot
+REF Tiger_Pilot.tdcad POS -0.75 -0.3 -2.625 LAYER tiger_pilot
+REF Tiger_Tail_Right.tdcad POS -2.5313 1.2563 -13.125 ROT 0 0 -45 LAYER tiger_tail_right
+REF Tiger_Tail_Left.tdcad POS 1.0313 1.2563 -14.25 ROT 0 0 45 LAYER tiger_tail_left
+

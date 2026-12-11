@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Rapier2_B.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER rapier2_b
+LAYER rapier2_body
+LAYER rapier2_cannon
+LAYER rapier2_hardpoint
+LAYER rapier2_landingdear_front
+LAYER rapier2_landingdear_rear
+
+# --- Preserved External Sub-Model References (7) ---
+REF Rapier2_Landingdear_Rear.tdcad POS -0.1875 -0.45 -5.0625 LAYER rapier2_landingdear_rear
+REF Rapier2_Landingdear_Front.tdcad POS 0 -0.6 1.5 LAYER rapier2_landingdear_front
+REF Rapier2_Hardpoint.tdcad POS -2.25 0 -4.6875 LAYER rapier2_hardpoint
+REF Rapier2_Hardpoint.tdcad POS 0.375 0 -4.6875 LAYER rapier2_hardpoint
+REF Rapier2_Cannon.tdcad POS -1.2 0.4125 -1.6875 ROT 0 0 90 LAYER rapier2_cannon
+REF Rapier2_Cannon.tdcad POS 1.2 0.4125 -1.6875 ROT 0 0 -90 LAYER rapier2_cannon
+REF Rapier2_Body.tdcad POS 0 0 0 LAYER rapier2_body
+

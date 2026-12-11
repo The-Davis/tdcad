@@ -1,0 +1,25 @@
+﻿# Imported from LDraw: Dragon.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER dragon
+LAYER dragon_cannon_left
+LAYER dragon_cannon_primary
+LAYER dragon_cannon_right
+LAYER dragon_chassis
+LAYER dragon_chassis_door
+LAYER dragon_treads
+
+# --- Preserved External Sub-Model References (10) ---
+REF Dragon_Cannon_Primary.tdcad POS -1.5 0.0375 -1.3125 ROT -90 0 0 LAYER dragon_cannon_primary
+REF Dragon_Cannon_Primary.tdcad POS -0.75 0.0375 -1.3125 ROT -90 0 0 LAYER dragon_cannon_primary
+REF Dragon_Treads.tdcad POS -1.5938 -1.5 -18.9375 LAYER dragon_treads
+REF Dragon_Treads.tdcad POS 3.8438 -1.5 -18.9375 LAYER dragon_treads
+REF Dragon_Treads.tdcad POS -1.2188 -1.5 -12.1875 LAYER dragon_treads
+REF Dragon_Treads.tdcad POS 3.4688 -1.5 -12.1875 LAYER dragon_treads
+REF Dragon_Chassis.tdcad POS 0 0 0 LAYER dragon_chassis
+REF Dragon_Chassis_Door.tdcad POS -1.125 -0.161 -8.1426 ROT -135 0 -180 LAYER dragon_chassis_door
+REF Dragon_Cannon_Right.tdcad POS -2.25 0.9938 0.7875 LAYER dragon_cannon_right
+REF Dragon_Cannon_Left.tdcad POS 1.5 0.9938 0.7875 LAYER dragon_cannon_left
+

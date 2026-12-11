@@ -1,0 +1,533 @@
+﻿# Imported from LDraw: Corsair_CargoDoor_B.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+
+LAYER corsair_cargodoor_b
+
+# --- Sub-model / Layer: corsair_cargodoor_b (6 joined blocks, 515 detail faces) ---
+BOX ld_black POS 0.1875 -0.225 -0.9375 SIZE 2.25 0.15 2.625 LAYER corsair_cargodoor_b
+BOX ld_black POS 0.1875 -0.075 -1.875 SIZE 2.25 0.15 0.75 LAYER corsair_cargodoor_b
+BOX ld_red POS 0.1875 -0.075 -1.3125 SIZE 2.25 0.15 0.375 LAYER corsair_cargodoor_b
+BOX ld_black POS 0.1875 -0.075 -0.9375 SIZE 2.25 0.15 0.375 LAYER corsair_cargodoor_b
+BOX ld_black POS -0.75 -0.075 0.1875 SIZE 0.375 0.15 0.375 LAYER corsair_cargodoor_b
+BOX ld_black POS 1.125 -0.075 0.1875 SIZE 0.375 0.15 0.375 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7313 -0.15 -0.3188   -0.7327 -0.15 -0.3116 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7327 -0.15 -0.3116   -0.7367 -0.15 -0.3055 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7367 -0.15 -0.3055   -0.7428 -0.15 -0.3014 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7428 -0.15 -0.3014   -0.75 -0.15 -0.3 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.75 -0.15 -0.3   -0.7572 -0.15 -0.3014 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7572 -0.15 -0.3014   -0.7633 -0.15 -0.3055 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7633 -0.15 -0.3055   -0.7673 -0.15 -0.3116 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.3188   -0.7673 -0.15 -0.3116   -0.7688 -0.15 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7327 -0.15 -0.4384   -0.7313 -0.15 -0.4313 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7367 -0.15 -0.4445   -0.7327 -0.15 -0.4384 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7428 -0.15 -0.4486   -0.7367 -0.15 -0.4445 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.75 -0.15 -0.45   -0.7428 -0.15 -0.4486 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7572 -0.15 -0.4486   -0.75 -0.15 -0.45 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7633 -0.15 -0.4445   -0.7572 -0.15 -0.4486 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7673 -0.15 -0.4384   -0.7633 -0.15 -0.4445 LAYER corsair_cargodoor_b
+TRI ld_dark_gray -0.75 -0.15 -0.4313   -0.7688 -0.15 -0.4313   -0.7673 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7327 -0.15 -0.3116   -0.7313 -0.15 -0.3188   -0.7313 -0.075 -0.3188   -0.7327 -0.075 -0.3116 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7367 -0.15 -0.3055   -0.7327 -0.15 -0.3116   -0.7327 -0.075 -0.3116   -0.7367 -0.075 -0.3055 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7428 -0.15 -0.3014   -0.7367 -0.15 -0.3055   -0.7367 -0.075 -0.3055   -0.7428 -0.075 -0.3014 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.75 -0.15 -0.3   -0.7428 -0.15 -0.3014   -0.7428 -0.075 -0.3014   -0.75 -0.075 -0.3 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7572 -0.15 -0.3014   -0.75 -0.15 -0.3   -0.75 -0.075 -0.3   -0.7572 -0.075 -0.3014 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7633 -0.15 -0.3055   -0.7572 -0.15 -0.3014   -0.7572 -0.075 -0.3014   -0.7633 -0.075 -0.3055 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7673 -0.15 -0.3116   -0.7633 -0.15 -0.3055   -0.7633 -0.075 -0.3055   -0.7673 -0.075 -0.3116 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7688 -0.15 -0.3188   -0.7673 -0.15 -0.3116   -0.7673 -0.075 -0.3116   -0.7688 -0.075 -0.3188 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7327 -0.15 -0.4384   -0.7327 -0.075 -0.4384   -0.7313 -0.075 -0.4313   -0.7313 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7367 -0.15 -0.4445   -0.7367 -0.075 -0.4445   -0.7327 -0.075 -0.4384   -0.7327 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7428 -0.15 -0.4486   -0.7428 -0.075 -0.4486   -0.7367 -0.075 -0.4445   -0.7367 -0.15 -0.4445 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.75 -0.15 -0.45   -0.75 -0.075 -0.45   -0.7428 -0.075 -0.4486   -0.7428 -0.15 -0.4486 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7572 -0.15 -0.4486   -0.7572 -0.075 -0.4486   -0.75 -0.075 -0.45   -0.75 -0.15 -0.45 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7633 -0.15 -0.4445   -0.7633 -0.075 -0.4445   -0.7572 -0.075 -0.4486   -0.7572 -0.15 -0.4486 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7673 -0.15 -0.4384   -0.7673 -0.075 -0.4384   -0.7633 -0.075 -0.4445   -0.7633 -0.15 -0.4445 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7688 -0.15 -0.4313   -0.7688 -0.075 -0.4313   -0.7673 -0.075 -0.4384   -0.7673 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7313 -0.15 -0.3188   -0.7688 -0.15 -0.3188   -0.7688 -0.15 -0.4313   -0.7313 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7313 -0.15 -0.4313   -0.7313 -0.075 -0.4313   -0.7313 -0.075 -0.3188   -0.7313 -0.15 -0.3188 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7688 -0.15 -0.3188   -0.7688 -0.075 -0.3188   -0.7688 -0.075 -0.4313   -0.7688 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.5625 -0.15 -0.75   -0.5625 -0.15 0   -0.6375 -0.15 0   -0.6375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.9375 -0.15 0   -0.9375 -0.15 -0.75   -0.8625 -0.15 -0.75   -0.8625 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 -0.15 0   -0.8625 -0.15 -0.075   -0.6375 -0.15 -0.075   -0.6375 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.6375 -0.15 -0.75   -0.6375 -0.15 -0.675   -0.8625 -0.15 -0.675   -0.8625 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.5625 -0.15 0   -0.5625 -0.075 0   -0.9375 -0.075 0   -0.9375 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.9375 -0.15 -0.75   -0.9375 -0.075 -0.75   -0.5625 -0.075 -0.75   -0.5625 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 -0.15 -0.075   -0.8625 -0.075 -0.075   -0.6375 -0.075 -0.075   -0.6375 -0.15 -0.075 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.6375 -0.15 -0.675   -0.6375 -0.075 -0.675   -0.8625 -0.075 -0.675   -0.8625 -0.15 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.5625 -0.075 0   -0.5625 0 0   -0.6375 0 0   -0.6375 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.6375 -0.075 -0.75   -0.6375 0 -0.75   -0.5625 0 -0.75   -0.5625 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7125 -0.075 0   -0.7125 0 0   -0.7875 0 0   -0.7875 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7875 -0.075 -0.75   -0.7875 0 -0.75   -0.7125 0 -0.75   -0.7125 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 -0.075 0   -0.8625 0 0   -0.9375 0 0   -0.9375 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.9375 -0.075 -0.75   -0.9375 0 -0.75   -0.8625 0 -0.75   -0.8625 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.6375 -0.075 0   -0.6375 -0.075 -0.075   -0.8625 -0.075 -0.075   -0.8625 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 -0.075 -0.75   -0.8625 -0.075 -0.675   -0.6375 -0.075 -0.675   -0.6375 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7125 -0.075 -0.675   -0.7125 -0.075 -0.075   -0.7875 -0.075 -0.075   -0.7875 -0.075 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.5625 -0.15 -0.75   -0.5625 0 -0.75   -0.5625 0 0   -0.5625 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.6375 -0.15 0   -0.6375 0 0   -0.6375 0 -0.75   -0.6375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7125 -0.075 -0.75   -0.7125 0 -0.75   -0.7125 0 0   -0.7125 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7875 -0.075 0   -0.7875 0 0   -0.7875 0 -0.75   -0.7875 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 -0.15 -0.75   -0.8625 0 -0.75   -0.8625 0 0   -0.8625 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.9375 -0.15 0   -0.9375 0 0   -0.9375 0 -0.75   -0.9375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.5625 0 0   -0.5625 0 -0.75   -0.6375 0 -0.75   -0.6375 0 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.7125 0 0   -0.7125 0 -0.75   -0.7875 0 -0.75   -0.7875 0 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray -0.8625 0 0   -0.8625 0 -0.75   -0.9375 0 -0.75   -0.9375 0 0 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1438 -0.15 -0.3188   1.1423 -0.15 -0.3116 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1423 -0.15 -0.3116   1.1383 -0.15 -0.3055 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1383 -0.15 -0.3055   1.1322 -0.15 -0.3014 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1322 -0.15 -0.3014   1.125 -0.15 -0.3 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.125 -0.15 -0.3   1.1178 -0.15 -0.3014 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1178 -0.15 -0.3014   1.1117 -0.15 -0.3055 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1117 -0.15 -0.3055   1.1077 -0.15 -0.3116 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.3188   1.1077 -0.15 -0.3116   1.1063 -0.15 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1423 -0.15 -0.4384   1.1438 -0.15 -0.4313 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1383 -0.15 -0.4445   1.1423 -0.15 -0.4384 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1322 -0.15 -0.4486   1.1383 -0.15 -0.4445 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.125 -0.15 -0.45   1.1322 -0.15 -0.4486 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1178 -0.15 -0.4486   1.125 -0.15 -0.45 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1117 -0.15 -0.4445   1.1178 -0.15 -0.4486 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1077 -0.15 -0.4384   1.1117 -0.15 -0.4445 LAYER corsair_cargodoor_b
+TRI ld_dark_gray 1.125 -0.15 -0.4313   1.1063 -0.15 -0.4313   1.1077 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1423 -0.15 -0.3116   1.1438 -0.15 -0.3188   1.1438 -0.075 -0.3188   1.1423 -0.075 -0.3116 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1383 -0.15 -0.3055   1.1423 -0.15 -0.3116   1.1423 -0.075 -0.3116   1.1383 -0.075 -0.3055 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1322 -0.15 -0.3014   1.1383 -0.15 -0.3055   1.1383 -0.075 -0.3055   1.1322 -0.075 -0.3014 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.125 -0.15 -0.3   1.1322 -0.15 -0.3014   1.1322 -0.075 -0.3014   1.125 -0.075 -0.3 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1178 -0.15 -0.3014   1.125 -0.15 -0.3   1.125 -0.075 -0.3   1.1178 -0.075 -0.3014 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1117 -0.15 -0.3055   1.1178 -0.15 -0.3014   1.1178 -0.075 -0.3014   1.1117 -0.075 -0.3055 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1077 -0.15 -0.3116   1.1117 -0.15 -0.3055   1.1117 -0.075 -0.3055   1.1077 -0.075 -0.3116 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1063 -0.15 -0.3188   1.1077 -0.15 -0.3116   1.1077 -0.075 -0.3116   1.1063 -0.075 -0.3188 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1423 -0.15 -0.4384   1.1423 -0.075 -0.4384   1.1438 -0.075 -0.4313   1.1438 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1383 -0.15 -0.4445   1.1383 -0.075 -0.4445   1.1423 -0.075 -0.4384   1.1423 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1322 -0.15 -0.4486   1.1322 -0.075 -0.4486   1.1383 -0.075 -0.4445   1.1383 -0.15 -0.4445 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.125 -0.15 -0.45   1.125 -0.075 -0.45   1.1322 -0.075 -0.4486   1.1322 -0.15 -0.4486 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1178 -0.15 -0.4486   1.1178 -0.075 -0.4486   1.125 -0.075 -0.45   1.125 -0.15 -0.45 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1117 -0.15 -0.4445   1.1117 -0.075 -0.4445   1.1178 -0.075 -0.4486   1.1178 -0.15 -0.4486 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1077 -0.15 -0.4384   1.1077 -0.075 -0.4384   1.1117 -0.075 -0.4445   1.1117 -0.15 -0.4445 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1063 -0.15 -0.4313   1.1063 -0.075 -0.4313   1.1077 -0.075 -0.4384   1.1077 -0.15 -0.4384 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1438 -0.15 -0.3188   1.1063 -0.15 -0.3188   1.1063 -0.15 -0.4313   1.1438 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1438 -0.15 -0.4313   1.1438 -0.075 -0.4313   1.1438 -0.075 -0.3188   1.1438 -0.15 -0.3188 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1063 -0.15 -0.3188   1.1063 -0.075 -0.3188   1.1063 -0.075 -0.4313   1.1063 -0.15 -0.4313 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.3125 -0.15 -0.75   1.3125 -0.15 0   1.2375 -0.15 0   1.2375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 0.9375 -0.15 0   0.9375 -0.15 -0.75   1.0125 -0.15 -0.75   1.0125 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 -0.15 0   1.0125 -0.15 -0.075   1.2375 -0.15 -0.075   1.2375 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.2375 -0.15 -0.75   1.2375 -0.15 -0.675   1.0125 -0.15 -0.675   1.0125 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.3125 -0.15 0   1.3125 -0.075 0   0.9375 -0.075 0   0.9375 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 0.9375 -0.15 -0.75   0.9375 -0.075 -0.75   1.3125 -0.075 -0.75   1.3125 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 -0.15 -0.075   1.0125 -0.075 -0.075   1.2375 -0.075 -0.075   1.2375 -0.15 -0.075 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.2375 -0.15 -0.675   1.2375 -0.075 -0.675   1.0125 -0.075 -0.675   1.0125 -0.15 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.3125 -0.075 0   1.3125 0 0   1.2375 0 0   1.2375 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.2375 -0.075 -0.75   1.2375 0 -0.75   1.3125 0 -0.75   1.3125 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1625 -0.075 0   1.1625 0 0   1.0875 0 0   1.0875 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0875 -0.075 -0.75   1.0875 0 -0.75   1.1625 0 -0.75   1.1625 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 -0.075 0   1.0125 0 0   0.9375 0 0   0.9375 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 0.9375 -0.075 -0.75   0.9375 0 -0.75   1.0125 0 -0.75   1.0125 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.2375 -0.075 0   1.2375 -0.075 -0.075   1.0125 -0.075 -0.075   1.0125 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 -0.075 -0.75   1.0125 -0.075 -0.675   1.2375 -0.075 -0.675   1.2375 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1625 -0.075 -0.675   1.1625 -0.075 -0.075   1.0875 -0.075 -0.075   1.0875 -0.075 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.3125 -0.15 -0.75   1.3125 0 -0.75   1.3125 0 0   1.3125 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.2375 -0.15 0   1.2375 0 0   1.2375 0 -0.75   1.2375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1625 -0.075 -0.75   1.1625 0 -0.75   1.1625 0 0   1.1625 -0.075 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0875 -0.075 0   1.0875 0 0   1.0875 0 -0.75   1.0875 -0.075 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 -0.15 -0.75   1.0125 0 -0.75   1.0125 0 0   1.0125 -0.15 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 0.9375 -0.15 0   0.9375 0 0   0.9375 0 -0.75   0.9375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.3125 0 0   1.3125 0 -0.75   1.2375 0 -0.75   1.2375 0 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.1625 0 0   1.1625 0 -0.75   1.0875 0 -0.75   1.0875 0 0 LAYER corsair_cargodoor_b
+QUAD ld_dark_gray 1.0125 0 0   1.0125 0 -0.75   0.9375 0 -0.75   0.9375 0 0 LAYER corsair_cargodoor_b
+QUAD ld_black 0.9375 0 -0.75   0.9375 -0.15 -0.75   -0.5625 -0.15 -0.75   -0.5625 0 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.5625 0 -0.75   -0.5625 -0.15 -0.75   -0.5625 -0.15 0.6   -0.5625 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.9375 -0.15 -0.75   0.9375 0 -0.75   0.9375 0 0.6   0.9375 -0.15 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.9375 0 0.6   0.9375 0 -0.75   0.8625 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 0 0.6   0.8625 0 0.6   0.9375 0 -0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 0 0.6   0.6 0 0.6   0.9375 0 -0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 0 0.6   0.525 0 0.6   0.9375 0 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.5625 0 -0.75   0.15 0 0.6   0.225 0 0.6   0.9375 0 -0.75 LAYER corsair_cargodoor_b
+TRI ld_black -0.5625 0 -0.75   -0.15 0 0.6   0.15 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black -0.5625 0 -0.75   -0.225 0 0.6   -0.15 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black -0.5625 0 -0.75   -0.4875 0 0.6   -0.225 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 0 0.6   -0.5625 0 -0.75   -0.5625 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.15 0 0.675   0.15 0 0.6   -0.15 0 0.6   -0.15 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.525 0 0.675   0.525 0 0.6   0.225 0 0.6   0.225 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.225 0 0.675   -0.225 0 0.6   -0.4875 0 0.6   -0.4875 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.6 0 0.675   0.8625 0 0.675   0.8625 0 0.6   0.6 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 0 0.6   -0.5625 0 0.6   -0.5625 -0.15 0.6   -0.4875 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 0 0.6   -0.225 0 0.6   -0.225 -0.15 0.6   -0.15 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.225 0 0.6   -0.225 0 0.675   -0.225 -0.15 0.675   -0.225 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.15 0.6   -0.15 -0.15 0.675   -0.15 0 0.675   -0.15 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 0 0.6   0.15 0 0.6   0.15 -0.15 0.6   0.225 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.15 0 0.6   0.15 0 0.675   0.15 -0.15 0.675   0.15 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.15 0.6   0.225 -0.15 0.675   0.225 0 0.675   0.225 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.6 0 0.6   0.525 0 0.6   0.525 -0.15 0.6   0.6 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.525 0 0.6   0.525 0 0.675   0.525 -0.15 0.675   0.525 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.6 -0.15 0.6   0.6 -0.15 0.675   0.6 0 0.675   0.6 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 0 0.6   0.8625 -0.15 0.6   0.9375 -0.15 0.6   0.9375 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.1443 0.7037   -0.225 -0.15 0.675 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.128 0.728   -0.225 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.1037 0.7443   -0.225 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.075 0.75   -0.225 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.0463 0.7443   -0.225 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.022 0.728   -0.225 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 -0.0057 0.7037   -0.225 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black -0.225 -0.075 0.675   -0.225 0 0.675   -0.225 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1443 0.7037   -0.4875 -0.15 0.675   -0.225 -0.15 0.675   -0.225 -0.1443 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.128 0.728   -0.4875 -0.1443 0.7037   -0.225 -0.1443 0.7037   -0.225 -0.128 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1037 0.7443   -0.4875 -0.128 0.728   -0.225 -0.128 0.728   -0.225 -0.1037 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.075 0.75   -0.4875 -0.1037 0.7443   -0.225 -0.1037 0.7443   -0.225 -0.075 0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0463 0.7443   -0.4875 -0.075 0.75   -0.225 -0.075 0.75   -0.225 -0.0463 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.022 0.728   -0.4875 -0.0463 0.7443   -0.225 -0.0463 0.7443   -0.225 -0.022 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0057 0.7037   -0.4875 -0.022 0.728   -0.225 -0.022 0.728   -0.225 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 0 0.675   -0.4875 -0.0057 0.7037   -0.225 -0.0057 0.7037   -0.225 0 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.1443 0.7037   0.15 -0.15 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.128 0.728   0.15 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.1037 0.7443   0.15 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.075 0.75   0.15 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.0463 0.7443   0.15 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.022 0.728   0.15 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 -0.0057 0.7037   0.15 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.15 -0.075 0.675   0.15 0 0.675   0.15 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.1443 0.7037   -0.15 -0.15 0.675   0.15 -0.15 0.675   0.15 -0.1443 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.128 0.728   -0.15 -0.1443 0.7037   0.15 -0.1443 0.7037   0.15 -0.128 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.1037 0.7443   -0.15 -0.128 0.728   0.15 -0.128 0.728   0.15 -0.1037 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.075 0.75   -0.15 -0.1037 0.7443   0.15 -0.1037 0.7443   0.15 -0.075 0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.0463 0.7443   -0.15 -0.075 0.75   0.15 -0.075 0.75   0.15 -0.0463 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.022 0.728   -0.15 -0.0463 0.7443   0.15 -0.0463 0.7443   0.15 -0.022 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 -0.0057 0.7037   -0.15 -0.022 0.728   0.15 -0.022 0.728   0.15 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.15 0 0.675   -0.15 -0.0057 0.7037   0.15 -0.0057 0.7037   0.15 0 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.1443 0.7037   0.525 -0.15 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.128 0.728   0.525 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.1037 0.7443   0.525 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.075 0.75   0.525 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.0463 0.7443   0.525 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.022 0.728   0.525 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 -0.0057 0.7037   0.525 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.525 -0.075 0.675   0.525 0 0.675   0.525 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.1443 0.7037   0.225 -0.15 0.675   0.525 -0.15 0.675   0.525 -0.1443 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.128 0.728   0.225 -0.1443 0.7037   0.525 -0.1443 0.7037   0.525 -0.128 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.1037 0.7443   0.225 -0.128 0.728   0.525 -0.128 0.728   0.525 -0.1037 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.075 0.75   0.225 -0.1037 0.7443   0.525 -0.1037 0.7443   0.525 -0.075 0.75 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.0463 0.7443   0.225 -0.075 0.75   0.525 -0.075 0.75   0.525 -0.0463 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.022 0.728   0.225 -0.0463 0.7443   0.525 -0.0463 0.7443   0.525 -0.022 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 -0.0057 0.7037   0.225 -0.022 0.728   0.525 -0.022 0.728   0.525 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black 0.225 0 0.675   0.225 -0.0057 0.7037   0.525 -0.0057 0.7037   0.525 0 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.15 0.675   0.6 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.1443 0.7037   0.6 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.128 0.728   0.6 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.1037 0.7443   0.6 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.075 0.75   0.6 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.0463 0.7443   0.6 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.022 0.728   0.6 -0.0057 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.6 -0.075 0.675   0.6 -0.0057 0.7037   0.6 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1443 0.7037   0.6 -0.1443 0.7037   0.6 -0.15 0.675   0.8625 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.128 0.728   0.6 -0.128 0.728   0.6 -0.1443 0.7037   0.8625 -0.1443 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1037 0.7443   0.6 -0.1037 0.7443   0.6 -0.128 0.728   0.8625 -0.128 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.075 0.75   0.6 -0.075 0.75   0.6 -0.1037 0.7443   0.8625 -0.1037 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0463 0.7443   0.6 -0.0463 0.7443   0.6 -0.075 0.75   0.8625 -0.075 0.75 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.022 0.728   0.6 -0.022 0.728   0.6 -0.0463 0.7443   0.8625 -0.0463 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0057 0.7037   0.6 -0.0057 0.7037   0.6 -0.022 0.728   0.8625 -0.022 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 0 0.675   0.6 0 0.675   0.6 -0.0057 0.7037   0.8625 -0.0057 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.15 0.675   -0.15 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.1443 0.7037   -0.15 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.128 0.728   -0.15 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.1037 0.7443   -0.15 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.075 0.75   -0.15 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.0463 0.7443   -0.15 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.022 0.728   -0.15 -0.0057 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black -0.15 -0.075 0.675   -0.15 -0.0057 0.7037   -0.15 0 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.15 0.675   0.225 -0.1443 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.1443 0.7037   0.225 -0.128 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.128 0.728   0.225 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.1037 0.7443   0.225 -0.075 0.75 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.075 0.75   0.225 -0.0463 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.0463 0.7443   0.225 -0.022 0.728 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.022 0.728   0.225 -0.0057 0.7037 LAYER corsair_cargodoor_b
+TRI ld_black 0.225 -0.075 0.675   0.225 -0.0057 0.7037   0.225 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.075 0.7242   -0.4875 -0.075 0.7406   -0.4875 -0.0499 0.7356   -0.4812 -0.0562 0.7205 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0562 0.7205   -0.4875 -0.0499 0.7356   -0.4875 -0.0286 0.7214   -0.4812 -0.0402 0.7098 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0402 0.7098   -0.4875 -0.0286 0.7214   -0.4875 -0.0144 0.7001   -0.4812 -0.0295 0.6938 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0295 0.6938   -0.4875 -0.0144 0.7001   -0.4875 -0.0094 0.675   -0.4812 -0.0258 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0258 0.675   -0.4875 -0.0094 0.675   -0.4875 -0.0144 0.6499   -0.4812 -0.0295 0.6562 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0295 0.6562   -0.4875 -0.0144 0.6499   -0.4875 -0.0286 0.6286   -0.4812 -0.0402 0.6402 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0402 0.6402   -0.4875 -0.0286 0.6286   -0.4875 -0.0499 0.6144   -0.4812 -0.0562 0.6295 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0562 0.6295   -0.4875 -0.0499 0.6144   -0.4875 -0.075 0.6094   -0.4812 -0.075 0.6258 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.075 0.6258   -0.4875 -0.075 0.6094   -0.4875 -0.1001 0.6144   -0.4812 -0.0938 0.6295 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0938 0.6295   -0.4875 -0.1001 0.6144   -0.4875 -0.1214 0.6286   -0.4812 -0.1098 0.6402 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1098 0.6402   -0.4875 -0.1214 0.6286   -0.4875 -0.1356 0.6499   -0.4812 -0.1205 0.6562 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1205 0.6562   -0.4875 -0.1356 0.6499   -0.4875 -0.1406 0.675   -0.4812 -0.1242 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1242 0.675   -0.4875 -0.1406 0.675   -0.4875 -0.1356 0.7001   -0.4812 -0.1205 0.6938 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1205 0.6938   -0.4875 -0.1356 0.7001   -0.4875 -0.1214 0.7214   -0.4812 -0.1098 0.7098 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1098 0.7098   -0.4875 -0.1214 0.7214   -0.4875 -0.1001 0.7356   -0.4812 -0.0938 0.7205 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0938 0.7205   -0.4875 -0.1001 0.7356   -0.4875 -0.075 0.7406   -0.4812 -0.075 0.7242 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.075 0.7242   -0.4812 -0.0562 0.7205   -0.4748 -0.0656 0.6977   -0.4748 -0.075 0.6996 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0562 0.7205   -0.4812 -0.0402 0.7098   -0.4748 -0.0576 0.6924   -0.4748 -0.0656 0.6977 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0402 0.7098   -0.4812 -0.0295 0.6938   -0.4748 -0.0523 0.6844   -0.4748 -0.0576 0.6924 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0295 0.6938   -0.4812 -0.0258 0.675   -0.4748 -0.0504 0.675   -0.4748 -0.0523 0.6844 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0258 0.675   -0.4812 -0.0295 0.6562   -0.4748 -0.0523 0.6656   -0.4748 -0.0504 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0295 0.6562   -0.4812 -0.0402 0.6402   -0.4748 -0.0576 0.6576   -0.4748 -0.0523 0.6656 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0402 0.6402   -0.4812 -0.0562 0.6295   -0.4748 -0.0656 0.6523   -0.4748 -0.0576 0.6576 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0562 0.6295   -0.4812 -0.075 0.6258   -0.4748 -0.075 0.6504   -0.4748 -0.0656 0.6523 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.075 0.6258   -0.4812 -0.0938 0.6295   -0.4748 -0.0844 0.6523   -0.4748 -0.075 0.6504 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0938 0.6295   -0.4812 -0.1098 0.6402   -0.4748 -0.0924 0.6576   -0.4748 -0.0844 0.6523 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1098 0.6402   -0.4812 -0.1205 0.6562   -0.4748 -0.0977 0.6656   -0.4748 -0.0924 0.6576 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1205 0.6562   -0.4812 -0.1242 0.675   -0.4748 -0.0996 0.675   -0.4748 -0.0977 0.6656 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1242 0.675   -0.4812 -0.1205 0.6938   -0.4748 -0.0977 0.6844   -0.4748 -0.0996 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1205 0.6938   -0.4812 -0.1098 0.7098   -0.4748 -0.0924 0.6924   -0.4748 -0.0977 0.6844 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.1098 0.7098   -0.4812 -0.0938 0.7205   -0.4748 -0.0844 0.6977   -0.4748 -0.0924 0.6924 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4812 -0.0938 0.7205   -0.4812 -0.075 0.7242   -0.4748 -0.075 0.6996   -0.4748 -0.0844 0.6977 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.075 0.6996   -0.4748 -0.0656 0.6977 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0656 0.6977   -0.4748 -0.0576 0.6924 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0576 0.6924   -0.4748 -0.0523 0.6844 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0523 0.6844   -0.4748 -0.0504 0.675 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0504 0.675   -0.4748 -0.0523 0.6656 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0523 0.6656   -0.4748 -0.0576 0.6576 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0576 0.6576   -0.4748 -0.0656 0.6523 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0656 0.6523   -0.4748 -0.075 0.6504 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.075 0.6504   -0.4748 -0.0844 0.6523 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0844 0.6523   -0.4748 -0.0924 0.6576 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0924 0.6576   -0.4748 -0.0977 0.6656 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0977 0.6656   -0.4748 -0.0996 0.675 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0996 0.675   -0.4748 -0.0977 0.6844 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0977 0.6844   -0.4748 -0.0924 0.6924 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0924 0.6924   -0.4748 -0.0844 0.6977 LAYER corsair_cargodoor_b
+TRI ld_black -0.4734 -0.075 0.675   -0.4748 -0.0844 0.6977   -0.4748 -0.075 0.6996 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0463 0.7443   -0.4875 -0.0499 0.7356   -0.4875 -0.075 0.7406   -0.4875 -0.075 0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.022 0.728   -0.4875 -0.0286 0.7214   -0.4875 -0.0499 0.7356   -0.4875 -0.0463 0.7443 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0057 0.7037   -0.4875 -0.0144 0.7001   -0.4875 -0.0286 0.7214   -0.4875 -0.022 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 0 0.675   -0.4875 -0.0094 0.675   -0.4875 -0.0144 0.7001   -0.4875 -0.0057 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0057 0.6463   -0.4875 -0.0144 0.6499   -0.4875 -0.0094 0.675   -0.4875 0 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.022 0.622   -0.4875 -0.0286 0.6286   -0.4875 -0.0144 0.6499   -0.4875 -0.0057 0.6463 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0463 0.6057   -0.4875 -0.0499 0.6144   -0.4875 -0.0286 0.6286   -0.4875 -0.022 0.622 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.075 0.6   -0.4875 -0.075 0.6094   -0.4875 -0.0499 0.6144   -0.4875 -0.0463 0.6057 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1037 0.6057   -0.4875 -0.1001 0.6144   -0.4875 -0.075 0.6094   -0.4875 -0.075 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.128 0.622   -0.4875 -0.1214 0.6286   -0.4875 -0.1001 0.6144   -0.4875 -0.1037 0.6057 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1443 0.6463   -0.4875 -0.1356 0.6499   -0.4875 -0.1214 0.6286   -0.4875 -0.128 0.622 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.15 0.675   -0.4875 -0.1406 0.675   -0.4875 -0.1356 0.6499   -0.4875 -0.1443 0.6463 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1443 0.7037   -0.4875 -0.1356 0.7001   -0.4875 -0.1406 0.675   -0.4875 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.128 0.728   -0.4875 -0.1214 0.7214   -0.4875 -0.1356 0.7001   -0.4875 -0.1443 0.7037 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.1037 0.7443   -0.4875 -0.1001 0.7356   -0.4875 -0.1214 0.7214   -0.4875 -0.128 0.728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.075 0.75   -0.4875 -0.075 0.7406   -0.4875 -0.1001 0.7356   -0.4875 -0.1037 0.7443 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.1443 0.6463   -0.4875 -0.15 0.6   -0.4875 -0.15 0.675 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.128 0.622   -0.4875 -0.15 0.6   -0.4875 -0.1443 0.6463 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.1037 0.6057   -0.4875 -0.15 0.6   -0.4875 -0.128 0.622 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.075 0.6   -0.4875 -0.15 0.6   -0.4875 -0.1037 0.6057 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0463 0.6057   -0.4875 0 0.6   -0.4875 -0.075 0.6 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.022 0.622   -0.4875 0 0.6   -0.4875 -0.0463 0.6057 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0057 0.6463   -0.4875 0 0.6   -0.4875 -0.022 0.622 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 0 0.675   -0.4875 0 0.6   -0.4875 -0.0057 0.6463 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.075 0.7242   0.8562 -0.0562 0.7205   0.8625 -0.0499 0.7356   0.8625 -0.075 0.7406 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0562 0.7205   0.8562 -0.0402 0.7098   0.8625 -0.0286 0.7214   0.8625 -0.0499 0.7356 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0402 0.7098   0.8562 -0.0295 0.6938   0.8625 -0.0144 0.7001   0.8625 -0.0286 0.7214 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0295 0.6938   0.8562 -0.0258 0.675   0.8625 -0.0094 0.675   0.8625 -0.0144 0.7001 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0258 0.675   0.8562 -0.0295 0.6562   0.8625 -0.0144 0.6499   0.8625 -0.0094 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0295 0.6562   0.8562 -0.0402 0.6402   0.8625 -0.0286 0.6286   0.8625 -0.0144 0.6499 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0402 0.6402   0.8562 -0.0562 0.6295   0.8625 -0.0499 0.6144   0.8625 -0.0286 0.6286 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0562 0.6295   0.8562 -0.075 0.6258   0.8625 -0.075 0.6094   0.8625 -0.0499 0.6144 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.075 0.6258   0.8562 -0.0938 0.6295   0.8625 -0.1001 0.6144   0.8625 -0.075 0.6094 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0938 0.6295   0.8562 -0.1098 0.6402   0.8625 -0.1214 0.6286   0.8625 -0.1001 0.6144 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1098 0.6402   0.8562 -0.1205 0.6562   0.8625 -0.1356 0.6499   0.8625 -0.1214 0.6286 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1205 0.6562   0.8562 -0.1242 0.675   0.8625 -0.1406 0.675   0.8625 -0.1356 0.6499 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1242 0.675   0.8562 -0.1205 0.6938   0.8625 -0.1356 0.7001   0.8625 -0.1406 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1205 0.6938   0.8562 -0.1098 0.7098   0.8625 -0.1214 0.7214   0.8625 -0.1356 0.7001 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1098 0.7098   0.8562 -0.0938 0.7205   0.8625 -0.1001 0.7356   0.8625 -0.1214 0.7214 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0938 0.7205   0.8562 -0.075 0.7242   0.8625 -0.075 0.7406   0.8625 -0.1001 0.7356 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.075 0.7242   0.8498 -0.075 0.6996   0.8498 -0.0656 0.6977   0.8562 -0.0562 0.7205 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0562 0.7205   0.8498 -0.0656 0.6977   0.8498 -0.0576 0.6924   0.8562 -0.0402 0.7098 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0402 0.7098   0.8498 -0.0576 0.6924   0.8498 -0.0523 0.6844   0.8562 -0.0295 0.6938 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0295 0.6938   0.8498 -0.0523 0.6844   0.8498 -0.0504 0.675   0.8562 -0.0258 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0258 0.675   0.8498 -0.0504 0.675   0.8498 -0.0523 0.6656   0.8562 -0.0295 0.6562 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0295 0.6562   0.8498 -0.0523 0.6656   0.8498 -0.0576 0.6576   0.8562 -0.0402 0.6402 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0402 0.6402   0.8498 -0.0576 0.6576   0.8498 -0.0656 0.6523   0.8562 -0.0562 0.6295 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0562 0.6295   0.8498 -0.0656 0.6523   0.8498 -0.075 0.6504   0.8562 -0.075 0.6258 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.075 0.6258   0.8498 -0.075 0.6504   0.8498 -0.0844 0.6523   0.8562 -0.0938 0.6295 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0938 0.6295   0.8498 -0.0844 0.6523   0.8498 -0.0924 0.6576   0.8562 -0.1098 0.6402 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1098 0.6402   0.8498 -0.0924 0.6576   0.8498 -0.0977 0.6656   0.8562 -0.1205 0.6562 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1205 0.6562   0.8498 -0.0977 0.6656   0.8498 -0.0996 0.675   0.8562 -0.1242 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1242 0.675   0.8498 -0.0996 0.675   0.8498 -0.0977 0.6844   0.8562 -0.1205 0.6938 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1205 0.6938   0.8498 -0.0977 0.6844   0.8498 -0.0924 0.6924   0.8562 -0.1098 0.7098 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.1098 0.7098   0.8498 -0.0924 0.6924   0.8498 -0.0844 0.6977   0.8562 -0.0938 0.7205 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8562 -0.0938 0.7205   0.8498 -0.0844 0.6977   0.8498 -0.075 0.6996   0.8562 -0.075 0.7242 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0656 0.6977   0.8498 -0.075 0.6996 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0576 0.6924   0.8498 -0.0656 0.6977 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0523 0.6844   0.8498 -0.0576 0.6924 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0504 0.675   0.8498 -0.0523 0.6844 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0523 0.6656   0.8498 -0.0504 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0576 0.6576   0.8498 -0.0523 0.6656 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0656 0.6523   0.8498 -0.0576 0.6576 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.075 0.6504   0.8498 -0.0656 0.6523 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0844 0.6523   0.8498 -0.075 0.6504 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0924 0.6576   0.8498 -0.0844 0.6523 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0977 0.6656   0.8498 -0.0924 0.6576 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0996 0.675   0.8498 -0.0977 0.6656 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0977 0.6844   0.8498 -0.0996 0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0924 0.6924   0.8498 -0.0977 0.6844 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.0844 0.6977   0.8498 -0.0924 0.6924 LAYER corsair_cargodoor_b
+TRI ld_black 0.8484 -0.075 0.675   0.8498 -0.075 0.6996   0.8498 -0.0844 0.6977 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0463 0.7443   0.8625 -0.075 0.75   0.8625 -0.075 0.7406   0.8625 -0.0499 0.7356 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.022 0.728   0.8625 -0.0463 0.7443   0.8625 -0.0499 0.7356   0.8625 -0.0286 0.7214 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0057 0.7037   0.8625 -0.022 0.728   0.8625 -0.0286 0.7214   0.8625 -0.0144 0.7001 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 0 0.675   0.8625 -0.0057 0.7037   0.8625 -0.0144 0.7001   0.8625 -0.0094 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0057 0.6463   0.8625 0 0.675   0.8625 -0.0094 0.675   0.8625 -0.0144 0.6499 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.022 0.622   0.8625 -0.0057 0.6463   0.8625 -0.0144 0.6499   0.8625 -0.0286 0.6286 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0463 0.6057   0.8625 -0.022 0.622   0.8625 -0.0286 0.6286   0.8625 -0.0499 0.6144 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.075 0.6   0.8625 -0.0463 0.6057   0.8625 -0.0499 0.6144   0.8625 -0.075 0.6094 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1037 0.6057   0.8625 -0.075 0.6   0.8625 -0.075 0.6094   0.8625 -0.1001 0.6144 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.128 0.622   0.8625 -0.1037 0.6057   0.8625 -0.1001 0.6144   0.8625 -0.1214 0.6286 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1443 0.6463   0.8625 -0.128 0.622   0.8625 -0.1214 0.6286   0.8625 -0.1356 0.6499 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.15 0.675   0.8625 -0.1443 0.6463   0.8625 -0.1356 0.6499   0.8625 -0.1406 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1443 0.7037   0.8625 -0.15 0.675   0.8625 -0.1406 0.675   0.8625 -0.1356 0.7001 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.128 0.728   0.8625 -0.1443 0.7037   0.8625 -0.1356 0.7001   0.8625 -0.1214 0.7214 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.1037 0.7443   0.8625 -0.128 0.728   0.8625 -0.1214 0.7214   0.8625 -0.1001 0.7356 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.075 0.75   0.8625 -0.1037 0.7443   0.8625 -0.1001 0.7356   0.8625 -0.075 0.7406 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.1443 0.6463   0.8625 -0.15 0.675   0.8625 -0.15 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.128 0.622   0.8625 -0.1443 0.6463   0.8625 -0.15 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.1037 0.6057   0.8625 -0.128 0.622   0.8625 -0.15 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.075 0.6   0.8625 -0.1037 0.6057   0.8625 -0.15 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.0463 0.6057   0.8625 -0.075 0.6   0.8625 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.022 0.622   0.8625 -0.0463 0.6057   0.8625 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.0057 0.6463   0.8625 -0.022 0.622   0.8625 0 0.6 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 0 0.675   0.8625 -0.0057 0.6463   0.8625 0 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.225 -0.15 0.6   -0.225 -0.15 0.675   -0.3 -0.15 0.675   -0.3 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.075 -0.15 0.525   -0.075 -0.15 0.675   -0.15 -0.15 0.675   -0.15 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.15 -0.15 0.6   0.15 -0.15 0.675   0.075 -0.15 0.675   0.075 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.15 0.525   0.675 -0.15 0.675   0.6 -0.15 0.675   0.6 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.525 -0.15 0.6   0.525 -0.15 0.675   0.45 -0.15 0.675   0.45 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.3 -0.15 0.525   0.3 -0.15 0.675   0.225 -0.15 0.675   0.225 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.075 -0.15 0.525   -0.15 -0.15 0.6   -0.225 -0.15 0.6   -0.3 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.3 -0.15 0.525   0.225 -0.15 0.6   0.15 -0.15 0.6   0.075 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.15 0.525   0.6 -0.15 0.6   0.525 -0.15 0.6   0.45 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.5625 -0.15 -0.75   -0.4875 -0.15 -0.675   -0.4875 -0.15 0.525   -0.5625 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.9375 -0.15 0.6   0.8625 -0.15 0.525   0.8625 -0.15 -0.675   0.9375 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_black 0.9375 -0.15 -0.75   0.8625 -0.15 -0.675   -0.4875 -0.15 -0.675   -0.5625 -0.15 -0.75 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4125 -0.15 0.525   -0.4125 -0.15 0.675   -0.4875 -0.15 0.675   -0.4875 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black -0.5625 -0.15 0.6   -0.4875 -0.15 0.525   -0.4125 -0.15 0.525   -0.4875 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.15 0.6   0.8625 -0.15 0.675   0.7875 -0.15 0.675   0.7875 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.15 0.6   0.7875 -0.15 0.525   0.8625 -0.15 0.525   0.9375 -0.15 0.6 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0563 -0.675   -0.4875 -0.0563 -0.675   -0.4875 -0.15 -0.675   0.8625 -0.15 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0563 -0.675   -0.4875 -0.0563 0.525   -0.4875 -0.15 0.525   -0.4875 -0.15 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.15 -0.675   0.8625 -0.15 0.525   0.8625 -0.0563 0.525   0.8625 -0.0563 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0563 0.525   -0.4125 -0.0563 0.525   -0.4125 -0.15 0.525   -0.4875 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.8625 -0.0563 0.525   0.8625 -0.15 0.525   0.7875 -0.15 0.525   0.7875 -0.0563 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.3 -0.0563 0.525   -0.2109 -0.0563 0.525   -0.075 -0.15 0.525   -0.3 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.2109 -0.0563 0.525   -0.2109 -0.0375 0.525   -0.075 -0.0563 0.525   -0.075 -0.15 0.525 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0375 0.525   0.075 -0.0563 0.525   -0.075 -0.0563 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.2109 -0.0375 0.525   0.5859 -0.0375 0.525   0.3 -0.0563 0.525   0.075 -0.0563 0.525 LAYER corsair_cargodoor_b
+TRI ld_black 0.45 -0.0563 0.525   0.3 -0.0563 0.525   0.5859 -0.0375 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.45 -0.15 0.525   0.45 -0.0563 0.525   0.5859 -0.0375 0.525   0.5859 -0.0563 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.15 0.525   0.45 -0.15 0.525   0.5859 -0.0563 0.525   0.675 -0.0563 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.075 -0.0563 0.525   0.3 -0.0563 0.525   0.3 -0.15 0.525   0.075 -0.15 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4125 -0.0563 0.675   -0.3 -0.0563 0.675   -0.3 -0.15 0.675   -0.4125 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.3 -0.0563 0.675   -0.3 -0.0563 0.525   -0.3 -0.15 0.525   -0.3 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4125 -0.15 0.675   -0.4125 -0.15 0.525   -0.4125 -0.0563 0.525   -0.4125 -0.0563 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4125 -0.0563 0.675   -0.4125 -0.0563 0.525   -0.3 -0.0563 0.525   -0.3 -0.0563 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.0563 0.675   0.7875 -0.0563 0.675   0.7875 -0.15 0.675   0.675 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.7875 -0.0563 0.675   0.7875 -0.0563 0.525   0.7875 -0.15 0.525   0.7875 -0.15 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.15 0.675   0.675 -0.15 0.525   0.675 -0.0563 0.525   0.675 -0.0563 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.0563 0.675   0.675 -0.0563 0.525   0.7875 -0.0563 0.525   0.7875 -0.0563 0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5859 -0.0563 0.525   0.5859 -0.0375 0.525   0.5859 -0.0375 0.0797   0.5859 -0.0563 0.0797 LAYER corsair_cargodoor_b
+QUAD ld_black -0.2109 -0.0563 0.0797   -0.2109 -0.0375 0.0797   -0.2109 -0.0375 0.525   -0.2109 -0.0563 0.525 LAYER corsair_cargodoor_b
+QUAD ld_black -0.2109 -0.0375 0.0797   0.5859 -0.0375 0.0797   0.5859 -0.0375 0.525   -0.2109 -0.0375 0.525 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.2109 -0.0375 0.0797   -0.2075 -0.0375 0.0277 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.2075 -0.0375 0.0277   -0.1974 -0.0375 -0.0234 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.1974 -0.0375 -0.0234   -0.1806 -0.0375 -0.0728 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.1806 -0.0375 -0.0728   -0.1575 -0.0375 -0.1195 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.1575 -0.0375 -0.1195   -0.1286 -0.0375 -0.1629 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.1286 -0.0375 -0.1629   -0.0942 -0.0375 -0.202 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.0942 -0.0375 -0.202   -0.0551 -0.0375 -0.2364 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.0551 -0.0375 -0.2364   -0.0117 -0.0375 -0.2654 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   -0.0117 -0.0375 -0.2654   0.035 -0.0375 -0.2884 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.035 -0.0375 -0.2884   0.0844 -0.0375 -0.3052 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.0844 -0.0375 -0.3052   0.1355 -0.0375 -0.3153 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.1355 -0.0375 -0.3153   0.1875 -0.0375 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.1875 -0.0375 -0.3188   0.2395 -0.0375 -0.3153 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.2395 -0.0375 -0.3153   0.2906 -0.0375 -0.3052 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.2906 -0.0375 -0.3052   0.34 -0.0375 -0.2884 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.34 -0.0375 -0.2884   0.3867 -0.0375 -0.2654 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.3867 -0.0375 -0.2654   0.4301 -0.0375 -0.2364 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.4301 -0.0375 -0.2364   0.4692 -0.0375 -0.202 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.4692 -0.0375 -0.202   0.5036 -0.0375 -0.1629 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.5036 -0.0375 -0.1629   0.5325 -0.0375 -0.1195 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.5325 -0.0375 -0.1195   0.5556 -0.0375 -0.0728 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.5556 -0.0375 -0.0728   0.5724 -0.0375 -0.0234 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.5724 -0.0375 -0.0234   0.5825 -0.0375 0.0277 LAYER corsair_cargodoor_b
+TRI ld_black 0.1875 -0.0375 0.0797   0.5825 -0.0375 0.0277   0.5859 -0.0375 0.0797 LAYER corsair_cargodoor_b
+QUAD ld_black -0.2075 -0.0375 0.0277   -0.2109 -0.0375 0.0797   -0.2109 -0.0563 0.0797   -0.2075 -0.0563 0.0277 LAYER corsair_cargodoor_b
+QUAD ld_black -0.1974 -0.0375 -0.0234   -0.2075 -0.0375 0.0277   -0.2075 -0.0563 0.0277   -0.1974 -0.0563 -0.0234 LAYER corsair_cargodoor_b
+QUAD ld_black -0.1806 -0.0375 -0.0728   -0.1974 -0.0375 -0.0234   -0.1974 -0.0563 -0.0234   -0.1806 -0.0563 -0.0728 LAYER corsair_cargodoor_b
+QUAD ld_black -0.1575 -0.0375 -0.1195   -0.1806 -0.0375 -0.0728   -0.1806 -0.0563 -0.0728   -0.1575 -0.0563 -0.1195 LAYER corsair_cargodoor_b
+QUAD ld_black -0.1286 -0.0375 -0.1629   -0.1575 -0.0375 -0.1195   -0.1575 -0.0563 -0.1195   -0.1286 -0.0563 -0.1629 LAYER corsair_cargodoor_b
+QUAD ld_black -0.0942 -0.0375 -0.202   -0.1286 -0.0375 -0.1629   -0.1286 -0.0563 -0.1629   -0.0942 -0.0563 -0.202 LAYER corsair_cargodoor_b
+QUAD ld_black -0.0551 -0.0375 -0.2364   -0.0942 -0.0375 -0.202   -0.0942 -0.0563 -0.202   -0.0551 -0.0563 -0.2364 LAYER corsair_cargodoor_b
+QUAD ld_black -0.0117 -0.0375 -0.2654   -0.0551 -0.0375 -0.2364   -0.0551 -0.0563 -0.2364   -0.0117 -0.0563 -0.2654 LAYER corsair_cargodoor_b
+QUAD ld_black 0.035 -0.0375 -0.2884   -0.0117 -0.0375 -0.2654   -0.0117 -0.0563 -0.2654   0.035 -0.0563 -0.2884 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0844 -0.0375 -0.3052   0.035 -0.0375 -0.2884   0.035 -0.0563 -0.2884   0.0844 -0.0563 -0.3052 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1355 -0.0375 -0.3153   0.0844 -0.0375 -0.3052   0.0844 -0.0563 -0.3052   0.1355 -0.0563 -0.3153 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1875 -0.0375 -0.3188   0.1355 -0.0375 -0.3153   0.1355 -0.0563 -0.3153   0.1875 -0.0563 -0.3188 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2395 -0.0375 -0.3153   0.1875 -0.0375 -0.3188   0.1875 -0.0563 -0.3188   0.2395 -0.0563 -0.3153 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2906 -0.0375 -0.3052   0.2395 -0.0375 -0.3153   0.2395 -0.0563 -0.3153   0.2906 -0.0563 -0.3052 LAYER corsair_cargodoor_b
+QUAD ld_black 0.34 -0.0375 -0.2884   0.2906 -0.0375 -0.3052   0.2906 -0.0563 -0.3052   0.34 -0.0563 -0.2884 LAYER corsair_cargodoor_b
+QUAD ld_black 0.3867 -0.0375 -0.2654   0.34 -0.0375 -0.2884   0.34 -0.0563 -0.2884   0.3867 -0.0563 -0.2654 LAYER corsair_cargodoor_b
+QUAD ld_black 0.4301 -0.0375 -0.2364   0.3867 -0.0375 -0.2654   0.3867 -0.0563 -0.2654   0.4301 -0.0563 -0.2364 LAYER corsair_cargodoor_b
+QUAD ld_black 0.4692 -0.0375 -0.202   0.4301 -0.0375 -0.2364   0.4301 -0.0563 -0.2364   0.4692 -0.0563 -0.202 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5036 -0.0375 -0.1629   0.4692 -0.0375 -0.202   0.4692 -0.0563 -0.202   0.5036 -0.0563 -0.1629 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5325 -0.0375 -0.1195   0.5036 -0.0375 -0.1629   0.5036 -0.0563 -0.1629   0.5325 -0.0563 -0.1195 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5556 -0.0375 -0.0728   0.5325 -0.0375 -0.1195   0.5325 -0.0563 -0.1195   0.5556 -0.0563 -0.0728 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5724 -0.0375 -0.0234   0.5556 -0.0375 -0.0728   0.5556 -0.0563 -0.0728   0.5724 -0.0563 -0.0234 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5825 -0.0375 0.0277   0.5724 -0.0375 -0.0234   0.5724 -0.0563 -0.0234   0.5825 -0.0563 0.0277 LAYER corsair_cargodoor_b
+QUAD ld_black 0.5859 -0.0375 0.0797   0.5825 -0.0375 0.0277   0.5825 -0.0563 0.0277   0.5859 -0.0563 0.0797 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.2075 -0.0563 0.0277   -0.2109 -0.0563 0.0797 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.1974 -0.0563 -0.0234   -0.2075 -0.0563 0.0277 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.1806 -0.0563 -0.0728   -0.1974 -0.0563 -0.0234 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.1575 -0.0563 -0.1195   -0.1806 -0.0563 -0.0728 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.1286 -0.0563 -0.1629   -0.1575 -0.0563 -0.1195 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.0942 -0.0563 -0.202   -0.1286 -0.0563 -0.1629 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.0551 -0.0563 -0.2364   -0.0942 -0.0563 -0.202 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   -0.0117 -0.0563 -0.2654   -0.0551 -0.0563 -0.2364 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   0.035 -0.0563 -0.2884   -0.0117 -0.0563 -0.2654 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   0.0844 -0.0563 -0.3052   0.035 -0.0563 -0.2884 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   0.1355 -0.0563 -0.3153   0.0844 -0.0563 -0.3052 LAYER corsair_cargodoor_b
+TRI ld_black -0.2109 -0.0563 -0.3188   0.1875 -0.0563 -0.3188   0.1355 -0.0563 -0.3153 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.2395 -0.0563 -0.3153   0.1875 -0.0563 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.2906 -0.0563 -0.3052   0.2395 -0.0563 -0.3153 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.34 -0.0563 -0.2884   0.2906 -0.0563 -0.3052 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.3867 -0.0563 -0.2654   0.34 -0.0563 -0.2884 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.4301 -0.0563 -0.2364   0.3867 -0.0563 -0.2654 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.4692 -0.0563 -0.202   0.4301 -0.0563 -0.2364 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5036 -0.0563 -0.1629   0.4692 -0.0563 -0.202 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5325 -0.0563 -0.1195   0.5036 -0.0563 -0.1629 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5556 -0.0563 -0.0728   0.5325 -0.0563 -0.1195 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5724 -0.0563 -0.0234   0.5556 -0.0563 -0.0728 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5825 -0.0563 0.0277   0.5724 -0.0563 -0.0234 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 -0.3188   0.5859 -0.0563 0.0797   0.5825 -0.0563 0.0277 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0563 -0.675   0.8625 -0.0563 -0.675   0.5859 -0.0563 -0.3188   0.1875 -0.0563 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0563 -0.675   0.1875 -0.0563 -0.3188   -0.2109 -0.0563 -0.3188 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0563 -0.675   -0.2109 -0.0563 -0.3188   -0.2109 -0.0563 0.0797 LAYER corsair_cargodoor_b
+QUAD ld_black -0.4875 -0.0563 -0.675   -0.2109 -0.0563 0.0797   -0.2109 -0.0563 0.525   -0.3 -0.0563 0.525 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0563 -0.675   -0.3 -0.0563 0.525   -0.4125 -0.0563 0.525 LAYER corsair_cargodoor_b
+TRI ld_black -0.4875 -0.0563 -0.675   -0.4125 -0.0563 0.525   -0.4875 -0.0563 0.525 LAYER corsair_cargodoor_b
+TRI ld_black 0.8625 -0.0563 0.525   0.7875 -0.0563 0.525   0.8625 -0.0563 -0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.7875 -0.0563 0.525   0.675 -0.0563 0.525   0.8625 -0.0563 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.675 -0.0563 0.525   0.5859 -0.0563 0.525   0.5859 -0.0563 0.0797   0.8625 -0.0563 -0.675 LAYER corsair_cargodoor_b
+TRI ld_black 0.5859 -0.0563 0.0797   0.5859 -0.0563 -0.3188   0.8625 -0.0563 -0.675 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2936 -0.15 -0.4811   0.2936 -0.0563 -0.4811   0.3261 -0.0563 -0.4324   0.3261 -0.15 -0.4324 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2449 -0.15 -0.5136   0.2449 -0.0563 -0.5136   0.2936 -0.0563 -0.4811   0.2936 -0.15 -0.4811 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1875 -0.15 -0.525   0.1875 -0.0563 -0.525   0.2449 -0.0563 -0.5136   0.2449 -0.15 -0.5136 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1301 -0.15 -0.5136   0.1301 -0.0563 -0.5136   0.1875 -0.0563 -0.525   0.1875 -0.15 -0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0814 -0.15 -0.4811   0.0814 -0.0563 -0.4811   0.1301 -0.0563 -0.5136   0.1301 -0.15 -0.5136 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0489 -0.15 -0.4324   0.0489 -0.0563 -0.4324   0.0814 -0.0563 -0.4811   0.0814 -0.15 -0.4811 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2671 -0.15 -0.4546   0.2914 -0.15 -0.4181   0.2914 -0.0563 -0.4181   0.2671 -0.0563 -0.4546 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2306 -0.15 -0.4789   0.2671 -0.15 -0.4546   0.2671 -0.0563 -0.4546   0.2306 -0.0563 -0.4789 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1875 -0.15 -0.4875   0.2306 -0.15 -0.4789   0.2306 -0.0563 -0.4789   0.1875 -0.0563 -0.4875 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1444 -0.15 -0.4789   0.1875 -0.15 -0.4875   0.1875 -0.0563 -0.4875   0.1444 -0.0563 -0.4789 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1079 -0.15 -0.4546   0.1444 -0.15 -0.4789   0.1444 -0.0563 -0.4789   0.1079 -0.0563 -0.4546 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0836 -0.15 -0.4181   0.1079 -0.15 -0.4546   0.1079 -0.0563 -0.4546   0.0836 -0.0563 -0.4181 LAYER corsair_cargodoor_b
+QUAD ld_black 0.3261 -0.15 -0.4324   0.2914 -0.15 -0.4181   0.2671 -0.15 -0.4546   0.2936 -0.15 -0.4811 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2936 -0.15 -0.4811   0.2671 -0.15 -0.4546   0.2306 -0.15 -0.4789   0.2449 -0.15 -0.5136 LAYER corsair_cargodoor_b
+QUAD ld_black 0.2449 -0.15 -0.5136   0.2306 -0.15 -0.4789   0.1875 -0.15 -0.4875   0.1875 -0.15 -0.525 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1875 -0.15 -0.525   0.1875 -0.15 -0.4875   0.1444 -0.15 -0.4789   0.1301 -0.15 -0.5136 LAYER corsair_cargodoor_b
+QUAD ld_black 0.1301 -0.15 -0.5136   0.1444 -0.15 -0.4789   0.1079 -0.15 -0.4546   0.0814 -0.15 -0.4811 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0814 -0.15 -0.4811   0.1079 -0.15 -0.4546   0.0836 -0.15 -0.4181   0.0489 -0.15 -0.4324 LAYER corsair_cargodoor_b
+QUAD ld_black 0.3261 -0.0563 -0.4324   0.2914 -0.0563 -0.4181   0.2914 -0.15 -0.4181   0.3261 -0.15 -0.4324 LAYER corsair_cargodoor_b
+QUAD ld_black 0.0836 -0.0563 -0.4181   0.0489 -0.0563 -0.4324   0.0489 -0.15 -0.4324   0.0836 -0.15 -0.4181 LAYER corsair_cargodoor_b
+

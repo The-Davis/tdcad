@@ -1,0 +1,693 @@
+﻿# Imported from LDraw: PeacemakerJoeMkII_Cannon_Support.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+
+LAYER peacemakerjoemkii_cannon_support
+
+# --- Sub-model / Layer: peacemakerjoemkii_cannon_support (6 joined blocks, 676 detail faces) ---
+BOX ld_black POS 0.5625 -0.225 -7.3125 SIZE 3 0.15 0.75 LAYER peacemakerjoemkii_cannon_support
+BOX ld_black POS 0.5625 -0.225 -3.5625 SIZE 3 0.15 0.75 LAYER peacemakerjoemkii_cannon_support
+BOX ld_red POS -0.75 -0.075 -6.5625 SIZE 0.375 0.15 13.5 LAYER peacemakerjoemkii_cannon_support
+BOX ld_red POS 1.875 -0.075 -6.5625 SIZE 0.375 0.15 13.5 LAYER peacemakerjoemkii_cannon_support
+BOX ld_black POS -0.75 0.075 -6.1875 SIZE 0.375 0.15 15 LAYER peacemakerjoemkii_cannon_support
+BOX ld_black POS 1.875 0.075 -6.1875 SIZE 0.375 0.15 15 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.1069 -13.9037   -0.675 -0.1069 -13.9037   -0.675 -0.1125 -13.95   -0.825 -0.1125 -13.95 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0.0319 -13.9037   -0.825 0.0375 -13.95   -0.675 0.0375 -13.95   -0.675 0.0319 -13.9037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.1126 -13.875   -0.675 -0.1069 -13.9037   -0.825 -0.1069 -13.9037   -0.825 -0.1126 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.1068 -13.8462   -0.675 -0.1126 -13.875   -0.825 -0.1126 -13.875   -0.825 -0.1068 -13.8462 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0906 -13.8219   -0.675 -0.1068 -13.8462   -0.825 -0.1068 -13.8462   -0.825 -0.0906 -13.8219 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0662 -13.8056   -0.675 -0.0906 -13.8219   -0.825 -0.0906 -13.8219   -0.825 -0.0662 -13.8056 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0375 -13.7999   -0.675 -0.0662 -13.8056   -0.825 -0.0662 -13.8056   -0.825 -0.0375 -13.7999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0087 -13.8057   -0.675 -0.0375 -13.7999   -0.825 -0.0375 -13.7999   -0.825 -0.0087 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0156 -13.8219   -0.675 -0.0087 -13.8057   -0.825 -0.0087 -13.8057   -0.825 0.0156 -13.8219 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0319 -13.8463   -0.675 0.0156 -13.8219   -0.825 0.0156 -13.8219   -0.825 0.0319 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0376 -13.875   -0.675 0.0319 -13.8463   -0.825 0.0319 -13.8463   -0.825 0.0376 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0318 -13.9038   -0.675 0.0376 -13.875   -0.825 0.0376 -13.875   -0.825 0.0318 -13.9038 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.825 -0.1125 -13.875   -0.825 -0.1068 -13.9037   -0.825 -0.1125 -13.95 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.675 -0.1125 -13.875   -0.675 -0.1125 -13.95   -0.675 -0.1068 -13.9037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.675 0.0375 -13.875   -0.675 0.0318 -13.9037   -0.675 0.0375 -13.95 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.825 0.0375 -13.875   -0.825 0.0375 -13.95   -0.825 0.0318 -13.9037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.1875 -13.875   -0.675 -0.1875 -13.875   -0.675 -0.1761 -13.8176   -0.825 -0.1761 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.15 -13.7786   -0.825 -0.1761 -13.8176   -0.675 -0.1761 -13.8176   -0.675 -0.15 -13.7786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.15 -13.6875   -0.825 -0.15 -13.6875   -0.825 -0.15 -13.7786   -0.675 -0.15 -13.7786 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.675 -0.0375 -13.725   -0.675 0 -13.7325   -0.675 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.15 -13.6875   -0.675 -0.0949 -13.7364   -0.675 -0.0375 -13.725   -0.675 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.675 -0.15 -13.6875   -0.675 -0.1436 -13.7689   -0.675 -0.0949 -13.7364 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.675 -0.15 -13.6875   -0.675 -0.15 -13.7786   -0.675 -0.1436 -13.7689 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.825 0 -13.6875   -0.825 0 -13.7325   -0.825 -0.0375 -13.725 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0 -13.6875   -0.825 -0.0375 -13.725   -0.825 -0.0949 -13.7364   -0.825 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.825 -0.0949 -13.7364   -0.825 -0.1436 -13.7689   -0.825 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.825 -0.1436 -13.7689   -0.825 -0.15 -13.7786   -0.825 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0 -13.7325   -0.675 0 -13.7325   -0.675 0.0199 -13.7364   -0.825 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0 -13.6875   -0.675 0 -13.7325   -0.825 0 -13.7325   -0.825 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.1011 -13.8176   -0.675 0.1125 -13.875   -0.825 0.1125 -13.875   -0.825 0.1011 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0686 -13.7689   -0.675 0.1011 -13.8176   -0.825 0.1011 -13.8176   -0.825 0.0686 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0199 -13.7364   -0.675 0.0686 -13.7689   -0.825 0.0686 -13.7689   -0.825 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.1875 -13.875   -0.675 -0.1125 -13.875   -0.675 -0.1068 -13.8463   -0.675 -0.1761 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.1761 -13.8176   -0.675 -0.1068 -13.8463   -0.675 -0.0905 -13.822   -0.675 -0.1436 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.1436 -13.7689   -0.675 -0.0905 -13.822   -0.675 -0.0662 -13.8057   -0.675 -0.0949 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0949 -13.7364   -0.675 -0.0662 -13.8057   -0.675 -0.0375 -13.8   -0.675 -0.0375 -13.725 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.0375 -13.725   -0.675 -0.0375 -13.8   -0.675 -0.0088 -13.8057   -0.675 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0199 -13.7364   -0.675 -0.0088 -13.8057   -0.675 0.0155 -13.822   -0.675 0.0686 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.0686 -13.7689   -0.675 0.0155 -13.822   -0.675 0.0318 -13.8463   -0.675 0.1011 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 0.1011 -13.8176   -0.675 0.0318 -13.8463   -0.675 0.0375 -13.875   -0.675 0.1125 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.1875 -13.875   -0.825 -0.1761 -13.8176   -0.825 -0.1068 -13.8463   -0.825 -0.1125 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.1761 -13.8176   -0.825 -0.1436 -13.7689   -0.825 -0.0905 -13.822   -0.825 -0.1068 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.1436 -13.7689   -0.825 -0.0949 -13.7364   -0.825 -0.0662 -13.8057   -0.825 -0.0905 -13.822 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.0949 -13.7364   -0.825 -0.0375 -13.725   -0.825 -0.0375 -13.8   -0.825 -0.0662 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.0375 -13.725   -0.825 0.0199 -13.7364   -0.825 -0.0088 -13.8057   -0.825 -0.0375 -13.8 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0.0199 -13.7364   -0.825 0.0686 -13.7689   -0.825 0.0155 -13.822   -0.825 -0.0088 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0.0686 -13.7689   -0.825 0.1011 -13.8176   -0.825 0.0318 -13.8463   -0.825 0.0155 -13.822 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 0.1011 -13.8176   -0.825 0.1125 -13.875   -0.825 0.0375 -13.875   -0.825 0.0318 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 -13.3125   -0.9375 0 -13.3125   -0.9375 -0.15 -13.3125   -0.5625 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 0 -13.3125   -0.9375 0 -13.6875   -0.9375 -0.15 -13.6875   -0.9375 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 -13.3125   -0.5625 -0.15 -13.6875   -0.5625 0 -13.6875   -0.5625 0 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 -13.3125   -0.5625 0 -13.6875   -0.9375 0 -13.6875   -0.9375 0 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 -13.3875   -0.8625 -0.075 -13.3875   -0.8625 -0.075 -13.6125   -0.6375 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 -13.3875   -0.6375 -0.15 -13.3875   -0.8625 -0.15 -13.3875   -0.8625 -0.075 -13.3875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 -13.6125   -0.6375 -0.15 -13.6125   -0.6375 -0.15 -13.3875   -0.6375 -0.075 -13.3875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 -13.6125   -0.8625 -0.15 -13.6125   -0.6375 -0.15 -13.6125   -0.6375 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 -13.3875   -0.8625 -0.15 -13.3875   -0.8625 -0.15 -13.6125   -0.8625 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.675 -0.15 -13.6875   -0.675 0 -13.6875   -0.5625 0 -13.6875   -0.5625 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.825 -0.15 -13.6875   -0.9375 -0.15 -13.6875   -0.9375 0 -13.6875   -0.825 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 -13.6875   -0.6375 -0.15 -13.6125   -0.8625 -0.15 -13.6125   -0.9375 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 -13.3125   -0.6375 -0.15 -13.3875   -0.6375 -0.15 -13.6125   -0.5625 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 -13.3125   -0.8625 -0.15 -13.3875   -0.6375 -0.15 -13.3875   -0.5625 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 -13.6875   -0.8625 -0.15 -13.6125   -0.8625 -0.15 -13.3875   -0.9375 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.1069 -13.9037   1.95 -0.1069 -13.9037   1.95 -0.1125 -13.95   1.8 -0.1125 -13.95 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0.0319 -13.9037   1.8 0.0375 -13.95   1.95 0.0375 -13.95   1.95 0.0319 -13.9037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.1126 -13.875   1.95 -0.1069 -13.9037   1.8 -0.1069 -13.9037   1.8 -0.1126 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.1068 -13.8462   1.95 -0.1126 -13.875   1.8 -0.1126 -13.875   1.8 -0.1068 -13.8462 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0906 -13.8219   1.95 -0.1068 -13.8462   1.8 -0.1068 -13.8462   1.8 -0.0906 -13.8219 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0662 -13.8056   1.95 -0.0906 -13.8219   1.8 -0.0906 -13.8219   1.8 -0.0662 -13.8056 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0375 -13.7999   1.95 -0.0662 -13.8056   1.8 -0.0662 -13.8056   1.8 -0.0375 -13.7999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0087 -13.8057   1.95 -0.0375 -13.7999   1.8 -0.0375 -13.7999   1.8 -0.0087 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0156 -13.8219   1.95 -0.0087 -13.8057   1.8 -0.0087 -13.8057   1.8 0.0156 -13.8219 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0319 -13.8463   1.95 0.0156 -13.8219   1.8 0.0156 -13.8219   1.8 0.0319 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0376 -13.875   1.95 0.0319 -13.8463   1.8 0.0319 -13.8463   1.8 0.0376 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0318 -13.9038   1.95 0.0376 -13.875   1.8 0.0376 -13.875   1.8 0.0318 -13.9038 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8 -0.1125 -13.875   1.8 -0.1068 -13.9037   1.8 -0.1125 -13.95 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.95 -0.1125 -13.875   1.95 -0.1125 -13.95   1.95 -0.1068 -13.9037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.95 0.0375 -13.875   1.95 0.0318 -13.9037   1.95 0.0375 -13.95 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8 0.0375 -13.875   1.8 0.0375 -13.95   1.8 0.0318 -13.9037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.1875 -13.875   1.95 -0.1875 -13.875   1.95 -0.1761 -13.8176   1.8 -0.1761 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.15 -13.7786   1.8 -0.1761 -13.8176   1.95 -0.1761 -13.8176   1.95 -0.15 -13.7786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.15 -13.6875   1.8 -0.15 -13.6875   1.8 -0.15 -13.7786   1.95 -0.15 -13.7786 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.95 -0.0375 -13.725   1.95 0 -13.7325   1.95 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.15 -13.6875   1.95 -0.0949 -13.7364   1.95 -0.0375 -13.725   1.95 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.95 -0.15 -13.6875   1.95 -0.1436 -13.7689   1.95 -0.0949 -13.7364 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.95 -0.15 -13.6875   1.95 -0.15 -13.7786   1.95 -0.1436 -13.7689 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8 0 -13.6875   1.8 0 -13.7325   1.8 -0.0375 -13.725 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0 -13.6875   1.8 -0.0375 -13.725   1.8 -0.0949 -13.7364   1.8 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8 -0.0949 -13.7364   1.8 -0.1436 -13.7689   1.8 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8 -0.1436 -13.7689   1.8 -0.15 -13.7786   1.8 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0 -13.7325   1.95 0 -13.7325   1.95 0.0199 -13.7364   1.8 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0 -13.6875   1.95 0 -13.7325   1.8 0 -13.7325   1.8 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.1011 -13.8176   1.95 0.1125 -13.875   1.8 0.1125 -13.875   1.8 0.1011 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0686 -13.7689   1.95 0.1011 -13.8176   1.8 0.1011 -13.8176   1.8 0.0686 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0199 -13.7364   1.95 0.0686 -13.7689   1.8 0.0686 -13.7689   1.8 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.1875 -13.875   1.95 -0.1125 -13.875   1.95 -0.1068 -13.8463   1.95 -0.1761 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.1761 -13.8176   1.95 -0.1068 -13.8463   1.95 -0.0905 -13.822   1.95 -0.1436 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.1436 -13.7689   1.95 -0.0905 -13.822   1.95 -0.0662 -13.8057   1.95 -0.0949 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0949 -13.7364   1.95 -0.0662 -13.8057   1.95 -0.0375 -13.8   1.95 -0.0375 -13.725 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.0375 -13.725   1.95 -0.0375 -13.8   1.95 -0.0088 -13.8057   1.95 0.0199 -13.7364 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0199 -13.7364   1.95 -0.0088 -13.8057   1.95 0.0155 -13.822   1.95 0.0686 -13.7689 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.0686 -13.7689   1.95 0.0155 -13.822   1.95 0.0318 -13.8463   1.95 0.1011 -13.8176 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 0.1011 -13.8176   1.95 0.0318 -13.8463   1.95 0.0375 -13.875   1.95 0.1125 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.1875 -13.875   1.8 -0.1761 -13.8176   1.8 -0.1068 -13.8463   1.8 -0.1125 -13.875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.1761 -13.8176   1.8 -0.1436 -13.7689   1.8 -0.0905 -13.822   1.8 -0.1068 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.1436 -13.7689   1.8 -0.0949 -13.7364   1.8 -0.0662 -13.8057   1.8 -0.0905 -13.822 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.0949 -13.7364   1.8 -0.0375 -13.725   1.8 -0.0375 -13.8   1.8 -0.0662 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.0375 -13.725   1.8 0.0199 -13.7364   1.8 -0.0088 -13.8057   1.8 -0.0375 -13.8 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0.0199 -13.7364   1.8 0.0686 -13.7689   1.8 0.0155 -13.822   1.8 -0.0088 -13.8057 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0.0686 -13.7689   1.8 0.1011 -13.8176   1.8 0.0318 -13.8463   1.8 0.0155 -13.822 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 0.1011 -13.8176   1.8 0.1125 -13.875   1.8 0.0375 -13.875   1.8 0.0318 -13.8463 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 -13.3125   1.6875 0 -13.3125   1.6875 -0.15 -13.3125   2.0625 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 0 -13.3125   1.6875 0 -13.6875   1.6875 -0.15 -13.6875   1.6875 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 -13.3125   2.0625 -0.15 -13.6875   2.0625 0 -13.6875   2.0625 0 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 -13.3125   2.0625 0 -13.6875   1.6875 0 -13.6875   1.6875 0 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 -13.3875   1.7625 -0.075 -13.3875   1.7625 -0.075 -13.6125   1.9875 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 -13.3875   1.9875 -0.15 -13.3875   1.7625 -0.15 -13.3875   1.7625 -0.075 -13.3875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 -13.6125   1.9875 -0.15 -13.6125   1.9875 -0.15 -13.3875   1.9875 -0.075 -13.3875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 -13.6125   1.7625 -0.15 -13.6125   1.9875 -0.15 -13.6125   1.9875 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 -13.3875   1.7625 -0.15 -13.3875   1.7625 -0.15 -13.6125   1.7625 -0.075 -13.6125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.95 -0.15 -13.6875   1.95 0 -13.6875   2.0625 0 -13.6875   2.0625 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8 -0.15 -13.6875   1.6875 -0.15 -13.6875   1.6875 0 -13.6875   1.8 0 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 -13.6875   1.9875 -0.15 -13.6125   1.7625 -0.15 -13.6125   1.6875 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 -13.3125   1.9875 -0.15 -13.3875   1.9875 -0.15 -13.6125   2.0625 -0.15 -13.6875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 -13.3125   1.7625 -0.15 -13.3875   1.9875 -0.15 -13.3875   2.0625 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 -13.6875   1.7625 -0.15 -13.6125   1.7625 -0.15 -13.3875   1.6875 -0.15 -13.3125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.1875   -0.9375 0 0.1875   -0.5625 0 0.1875   -0.5625 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.9375   -0.9375 0 0.9375   -0.9375 0 0.1875   -0.9375 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 0.1875   -0.5625 0 0.1875   -0.5625 0 0.9375   -0.5625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 0.2625   -0.6375 -0.075 0.8625   -0.8625 -0.075 0.8625   -0.8625 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 0.2625   -0.6375 -0.15 0.2625   -0.6375 -0.15 0.8625   -0.6375 -0.075 0.8625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 0.2625   -0.8625 -0.15 0.2625   -0.6375 -0.15 0.2625   -0.6375 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 0.8625   -0.8625 -0.15 0.8625   -0.8625 -0.15 0.2625   -0.8625 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 0.8625   -0.6375 -0.15 0.8625   -0.8625 -0.15 0.8625   -0.8625 -0.075 0.8625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 0.9375   -0.6375 -0.15 0.8625   -0.6375 -0.15 0.2625   -0.5625 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 0.1875   -0.6375 -0.15 0.2625   -0.8625 -0.15 0.2625   -0.9375 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.1875   -0.8625 -0.15 0.2625   -0.8625 -0.15 0.8625   -0.9375 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.9375   -0.8625 -0.15 0.8625   -0.6375 -0.15 0.8625   -0.5625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 0.1875   -0.9375 0 0.1875   -0.9375 0 0.9375   -0.5625 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.15 1.125   -0.9375 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.1443 1.1537   -0.9375 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.128 1.178   -0.9375 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.1037 1.1943   -0.9375 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.075 1.2   -0.9375 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.0463 1.1943   -0.9375 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.022 1.178   -0.9375 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.9375 -0.075 1.125   -0.9375 -0.0057 1.1537   -0.9375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1443 1.1537   -0.9375 -0.1443 1.1537   -0.9375 -0.15 1.125   -0.8625 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.128 1.178   -0.9375 -0.128 1.178   -0.9375 -0.1443 1.1537   -0.8625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1037 1.1943   -0.9375 -0.1037 1.1943   -0.9375 -0.128 1.178   -0.8625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 1.2   -0.9375 -0.075 1.2   -0.9375 -0.1037 1.1943   -0.8625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0463 1.1943   -0.9375 -0.0463 1.1943   -0.9375 -0.075 1.2   -0.8625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.022 1.178   -0.9375 -0.022 1.178   -0.9375 -0.0463 1.1943   -0.8625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0057 1.1537   -0.9375 -0.0057 1.1537   -0.9375 -0.022 1.178   -0.8625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 0 1.125   -0.9375 0 1.125   -0.9375 -0.0057 1.1537   -0.8625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.1443 1.0037   -0.8625 -0.1443 1.0037   -0.8625 -0.15 0.975   -0.7875 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.128 1.028   -0.8625 -0.128 1.028   -0.8625 -0.1443 1.0037   -0.7875 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.1037 1.0443   -0.8625 -0.1037 1.0443   -0.8625 -0.128 1.028   -0.7875 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.075 1.05   -0.8625 -0.075 1.05   -0.8625 -0.1037 1.0443   -0.7875 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.0463 1.0443   -0.8625 -0.0463 1.0443   -0.8625 -0.075 1.05   -0.7875 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.022 1.028   -0.8625 -0.022 1.028   -0.8625 -0.0463 1.0443   -0.7875 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.0057 1.0037   -0.8625 -0.0057 1.0037   -0.8625 -0.022 1.028   -0.7875 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 0 0.975   -0.8625 0 0.975   -0.8625 -0.0057 1.0037   -0.7875 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.1443 1.1537   -0.7125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.128 1.178   -0.7125 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.1037 1.1943   -0.7125 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.075 1.2   -0.7125 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.0463 1.1943   -0.7125 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.022 1.178   -0.7125 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 -0.0057 1.1537   -0.7125 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.125   -0.7125 0 1.125   -0.7125 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.15 1.125   -0.7875 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.1443 1.1537   -0.7875 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.128 1.178   -0.7875 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.1037 1.1943   -0.7875 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.075 1.2   -0.7875 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.0463 1.1943   -0.7875 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.022 1.178   -0.7875 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.125   -0.7875 -0.0057 1.1537   -0.7875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.1443 1.1537   -0.7875 -0.1443 1.1537   -0.7875 -0.15 1.125   -0.7125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.128 1.178   -0.7875 -0.128 1.178   -0.7875 -0.1443 1.1537   -0.7125 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.1037 1.1943   -0.7875 -0.1037 1.1943   -0.7875 -0.128 1.178   -0.7125 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.075 1.2   -0.7875 -0.075 1.2   -0.7875 -0.1037 1.1943   -0.7125 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.0463 1.1943   -0.7875 -0.0463 1.1943   -0.7875 -0.075 1.2   -0.7125 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.022 1.178   -0.7875 -0.022 1.178   -0.7875 -0.0463 1.1943   -0.7125 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.0057 1.1537   -0.7875 -0.0057 1.1537   -0.7875 -0.022 1.178   -0.7125 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 0 1.125   -0.7875 0 1.125   -0.7875 -0.0057 1.1537   -0.7125 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1443 1.0037   -0.7125 -0.1443 1.0037   -0.7125 -0.15 0.975   -0.6375 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.128 1.028   -0.7125 -0.128 1.028   -0.7125 -0.1443 1.0037   -0.6375 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1037 1.0443   -0.7125 -0.1037 1.0443   -0.7125 -0.128 1.028   -0.6375 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 1.05   -0.7125 -0.075 1.05   -0.7125 -0.1037 1.0443   -0.6375 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0463 1.0443   -0.7125 -0.0463 1.0443   -0.7125 -0.075 1.05   -0.6375 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.022 1.028   -0.7125 -0.022 1.028   -0.7125 -0.0463 1.0443   -0.6375 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0057 1.0037   -0.7125 -0.0057 1.0037   -0.7125 -0.022 1.028   -0.6375 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 0 0.975   -0.7125 0 0.975   -0.7125 -0.0057 1.0037   -0.6375 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.1443 1.1537   -0.5625 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.128 1.178   -0.5625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.1037 1.1943   -0.5625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.075 1.2   -0.5625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.0463 1.1943   -0.5625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.022 1.178   -0.5625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 -0.0057 1.1537   -0.5625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.5625 -0.075 1.125   -0.5625 0 1.125   -0.5625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1443 1.1537   -0.6375 -0.15 1.125   -0.5625 -0.15 1.125   -0.5625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.128 1.178   -0.6375 -0.1443 1.1537   -0.5625 -0.1443 1.1537   -0.5625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1037 1.1943   -0.6375 -0.128 1.178   -0.5625 -0.128 1.178   -0.5625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 1.2   -0.6375 -0.1037 1.1943   -0.5625 -0.1037 1.1943   -0.5625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0463 1.1943   -0.6375 -0.075 1.2   -0.5625 -0.075 1.2   -0.5625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.022 1.178   -0.6375 -0.0463 1.1943   -0.5625 -0.0463 1.1943   -0.5625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0057 1.1537   -0.6375 -0.022 1.178   -0.5625 -0.022 1.178   -0.5625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 0 1.125   -0.6375 -0.0057 1.1537   -0.5625 -0.0057 1.1537   -0.5625 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 -0.15 1.125   -0.7875 -0.15 0.975   -0.7125 -0.15 0.975   -0.7125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 0 1.125   -0.7125 0 0.975   -0.7875 0 0.975   -0.7875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 1.125   -0.5625 -0.15 1.125   -0.5625 -0.15 0.975   -0.5625 0 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 0.975   -0.5625 -0.15 1.125   -0.6375 -0.15 1.125   -0.6375 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 1.125   -0.5625 0 0.975   -0.6375 0 0.975   -0.6375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 0 1.125   -0.9375 0 0.975   -0.9375 -0.15 0.975   -0.9375 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.975   -0.8625 -0.15 0.975   -0.8625 -0.15 1.125   -0.9375 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 0 1.125   -0.8625 0 1.125   -0.8625 0 0.975   -0.9375 0 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 0 0.9752   -0.5625 -0.15 0.9752   -0.5625 -0.15 0.9375   -0.5625 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 0 0.9752   -0.5625 0 0.9752   -0.5625 0 0.9375   -0.9375 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.9375 -0.15 0.9752   -0.9375 0 0.9752   -0.9375 0 0.9375   -0.9375 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.5625 -0.15 0.9752   -0.9375 -0.15 0.9752   -0.9375 -0.15 0.9375   -0.5625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.075 1.1742   -0.8625 -0.075 1.1906   -0.8625 -0.1001 1.1856   -0.8562 -0.0938 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0938 1.1705   -0.8625 -0.1001 1.1856   -0.8625 -0.1214 1.1714   -0.8562 -0.1098 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1098 1.1598   -0.8625 -0.1214 1.1714   -0.8625 -0.1356 1.1501   -0.8562 -0.1205 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1205 1.1438   -0.8625 -0.1356 1.1501   -0.8625 -0.1406 1.125   -0.8562 -0.1242 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1242 1.125   -0.8625 -0.1406 1.125   -0.8625 -0.1356 1.0999   -0.8562 -0.1205 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1205 1.1062   -0.8625 -0.1356 1.0999   -0.8625 -0.1214 1.0786   -0.8562 -0.1098 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1098 1.0902   -0.8625 -0.1214 1.0786   -0.8625 -0.1001 1.0644   -0.8562 -0.0938 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0938 1.0795   -0.8625 -0.1001 1.0644   -0.8625 -0.075 1.0594   -0.8562 -0.075 1.0758 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.075 1.0758   -0.8625 -0.075 1.0594   -0.8625 -0.0499 1.0644   -0.8562 -0.0562 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0562 1.0795   -0.8625 -0.0499 1.0644   -0.8625 -0.0286 1.0786   -0.8562 -0.0402 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0402 1.0902   -0.8625 -0.0286 1.0786   -0.8625 -0.0144 1.0999   -0.8562 -0.0295 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0295 1.1062   -0.8625 -0.0144 1.0999   -0.8625 -0.0094 1.125   -0.8562 -0.0258 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0258 1.125   -0.8625 -0.0094 1.125   -0.8625 -0.0144 1.1501   -0.8562 -0.0295 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0295 1.1438   -0.8625 -0.0144 1.1501   -0.8625 -0.0286 1.1714   -0.8562 -0.0402 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0402 1.1598   -0.8625 -0.0286 1.1714   -0.8625 -0.0499 1.1856   -0.8562 -0.0562 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0562 1.1705   -0.8625 -0.0499 1.1856   -0.8625 -0.075 1.1906   -0.8562 -0.075 1.1742 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.075 1.1742   -0.8562 -0.0938 1.1705   -0.8498 -0.0844 1.1477   -0.8498 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0938 1.1705   -0.8562 -0.1098 1.1598   -0.8498 -0.0924 1.1424   -0.8498 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1098 1.1598   -0.8562 -0.1205 1.1438   -0.8498 -0.0977 1.1344   -0.8498 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1205 1.1438   -0.8562 -0.1242 1.125   -0.8498 -0.0996 1.125   -0.8498 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1242 1.125   -0.8562 -0.1205 1.1062   -0.8498 -0.0977 1.1156   -0.8498 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1205 1.1062   -0.8562 -0.1098 1.0902   -0.8498 -0.0924 1.1076   -0.8498 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.1098 1.0902   -0.8562 -0.0938 1.0795   -0.8498 -0.0844 1.1023   -0.8498 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0938 1.0795   -0.8562 -0.075 1.0758   -0.8498 -0.075 1.1004   -0.8498 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.075 1.0758   -0.8562 -0.0562 1.0795   -0.8498 -0.0656 1.1023   -0.8498 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0562 1.0795   -0.8562 -0.0402 1.0902   -0.8498 -0.0576 1.1076   -0.8498 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0402 1.0902   -0.8562 -0.0295 1.1062   -0.8498 -0.0523 1.1156   -0.8498 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0295 1.1062   -0.8562 -0.0258 1.125   -0.8498 -0.0504 1.125   -0.8498 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0258 1.125   -0.8562 -0.0295 1.1438   -0.8498 -0.0523 1.1344   -0.8498 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0295 1.1438   -0.8562 -0.0402 1.1598   -0.8498 -0.0576 1.1424   -0.8498 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0402 1.1598   -0.8562 -0.0562 1.1705   -0.8498 -0.0656 1.1477   -0.8498 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8562 -0.0562 1.1705   -0.8562 -0.075 1.1742   -0.8498 -0.075 1.1496   -0.8498 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.075 1.1496   -0.8498 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0844 1.1477   -0.8498 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0924 1.1424   -0.8498 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0977 1.1344   -0.8498 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0996 1.125   -0.8498 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0977 1.1156   -0.8498 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0924 1.1076   -0.8498 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0844 1.1023   -0.8498 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.075 1.1004   -0.8498 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0656 1.1023   -0.8498 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0576 1.1076   -0.8498 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0523 1.1156   -0.8498 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0504 1.125   -0.8498 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0523 1.1344   -0.8498 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0576 1.1424   -0.8498 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8484 -0.075 1.125   -0.8498 -0.0656 1.1477   -0.8498 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0463 1.1943   -0.8625 -0.075 1.2   -0.8625 -0.075 1.1906   -0.8625 -0.0499 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.022 1.178   -0.8625 -0.0463 1.1943   -0.8625 -0.0499 1.1856   -0.8625 -0.0286 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0057 1.1537   -0.8625 -0.022 1.178   -0.8625 -0.0286 1.1714   -0.8625 -0.0144 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 0 1.125   -0.8625 -0.0057 1.1537   -0.8625 -0.0144 1.1501   -0.8625 -0.0094 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0057 1.0963   -0.8625 0 1.125   -0.8625 -0.0094 1.125   -0.8625 -0.0144 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.022 1.072   -0.8625 -0.0057 1.0963   -0.8625 -0.0144 1.0999   -0.8625 -0.0286 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.0463 1.0557   -0.8625 -0.022 1.072   -0.8625 -0.0286 1.0786   -0.8625 -0.0499 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 1.05   -0.8625 -0.0463 1.0557   -0.8625 -0.0499 1.0644   -0.8625 -0.075 1.0594 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1037 1.0557   -0.8625 -0.075 1.05   -0.8625 -0.075 1.0594   -0.8625 -0.1001 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.128 1.072   -0.8625 -0.1037 1.0557   -0.8625 -0.1001 1.0644   -0.8625 -0.1214 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1443 1.0963   -0.8625 -0.128 1.072   -0.8625 -0.1214 1.0786   -0.8625 -0.1356 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.15 1.125   -0.8625 -0.1443 1.0963   -0.8625 -0.1356 1.0999   -0.8625 -0.1406 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1443 1.1537   -0.8625 -0.15 1.125   -0.8625 -0.1406 1.125   -0.8625 -0.1356 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.128 1.178   -0.8625 -0.1443 1.1537   -0.8625 -0.1356 1.1501   -0.8625 -0.1214 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.1037 1.1943   -0.8625 -0.128 1.178   -0.8625 -0.1214 1.1714   -0.8625 -0.1001 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.8625 -0.075 1.2   -0.8625 -0.1037 1.1943   -0.8625 -0.1001 1.1856   -0.8625 -0.075 1.1906 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.0057 1.0963   -0.8625 0 1.05   -0.8625 0 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.022 1.072   -0.8625 0 1.05   -0.8625 -0.0057 1.0963 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.0463 1.0557   -0.8625 0 1.05   -0.8625 -0.022 1.072 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.075 1.05   -0.8625 0 1.05   -0.8625 -0.0463 1.0557 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.1037 1.0557   -0.8625 -0.15 1.05   -0.8625 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.128 1.072   -0.8625 -0.15 1.05   -0.8625 -0.1037 1.0557 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.1443 1.0963   -0.8625 -0.15 1.05   -0.8625 -0.128 1.072 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.15 1.125   -0.8625 -0.15 1.05   -0.8625 -0.1443 1.0963 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.1443 1.0037   -0.8625 -0.15 1.05   -0.8625 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.128 1.028   -0.8625 -0.15 1.05   -0.8625 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.1037 1.0443   -0.8625 -0.15 1.05   -0.8625 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.075 1.05   -0.8625 -0.15 1.05   -0.8625 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.0463 1.0443   -0.8625 0 1.05   -0.8625 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.022 1.028   -0.8625 0 1.05   -0.8625 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 -0.0057 1.0037   -0.8625 0 1.05   -0.8625 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.8625 0 0.975   -0.8625 0 1.05   -0.8625 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.075 1.1742   -0.6438 -0.0938 1.1705   -0.6375 -0.1001 1.1856   -0.6375 -0.075 1.1906 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0938 1.1705   -0.6438 -0.1098 1.1598   -0.6375 -0.1214 1.1714   -0.6375 -0.1001 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1098 1.1598   -0.6438 -0.1205 1.1438   -0.6375 -0.1356 1.1501   -0.6375 -0.1214 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1205 1.1438   -0.6438 -0.1242 1.125   -0.6375 -0.1406 1.125   -0.6375 -0.1356 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1242 1.125   -0.6438 -0.1205 1.1062   -0.6375 -0.1356 1.0999   -0.6375 -0.1406 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1205 1.1062   -0.6438 -0.1098 1.0902   -0.6375 -0.1214 1.0786   -0.6375 -0.1356 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1098 1.0902   -0.6438 -0.0938 1.0795   -0.6375 -0.1001 1.0644   -0.6375 -0.1214 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0938 1.0795   -0.6438 -0.075 1.0758   -0.6375 -0.075 1.0594   -0.6375 -0.1001 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.075 1.0758   -0.6438 -0.0562 1.0795   -0.6375 -0.0499 1.0644   -0.6375 -0.075 1.0594 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0562 1.0795   -0.6438 -0.0402 1.0902   -0.6375 -0.0286 1.0786   -0.6375 -0.0499 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0402 1.0902   -0.6438 -0.0295 1.1062   -0.6375 -0.0144 1.0999   -0.6375 -0.0286 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0295 1.1062   -0.6438 -0.0258 1.125   -0.6375 -0.0094 1.125   -0.6375 -0.0144 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0258 1.125   -0.6438 -0.0295 1.1438   -0.6375 -0.0144 1.1501   -0.6375 -0.0094 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0295 1.1438   -0.6438 -0.0402 1.1598   -0.6375 -0.0286 1.1714   -0.6375 -0.0144 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0402 1.1598   -0.6438 -0.0562 1.1705   -0.6375 -0.0499 1.1856   -0.6375 -0.0286 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0562 1.1705   -0.6438 -0.075 1.1742   -0.6375 -0.075 1.1906   -0.6375 -0.0499 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.075 1.1742   -0.6502 -0.075 1.1496   -0.6502 -0.0844 1.1477   -0.6438 -0.0938 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0938 1.1705   -0.6502 -0.0844 1.1477   -0.6502 -0.0924 1.1424   -0.6438 -0.1098 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1098 1.1598   -0.6502 -0.0924 1.1424   -0.6502 -0.0977 1.1344   -0.6438 -0.1205 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1205 1.1438   -0.6502 -0.0977 1.1344   -0.6502 -0.0996 1.125   -0.6438 -0.1242 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1242 1.125   -0.6502 -0.0996 1.125   -0.6502 -0.0977 1.1156   -0.6438 -0.1205 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1205 1.1062   -0.6502 -0.0977 1.1156   -0.6502 -0.0924 1.1076   -0.6438 -0.1098 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.1098 1.0902   -0.6502 -0.0924 1.1076   -0.6502 -0.0844 1.1023   -0.6438 -0.0938 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0938 1.0795   -0.6502 -0.0844 1.1023   -0.6502 -0.075 1.1004   -0.6438 -0.075 1.0758 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.075 1.0758   -0.6502 -0.075 1.1004   -0.6502 -0.0656 1.1023   -0.6438 -0.0562 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0562 1.0795   -0.6502 -0.0656 1.1023   -0.6502 -0.0576 1.1076   -0.6438 -0.0402 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0402 1.0902   -0.6502 -0.0576 1.1076   -0.6502 -0.0523 1.1156   -0.6438 -0.0295 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0295 1.1062   -0.6502 -0.0523 1.1156   -0.6502 -0.0504 1.125   -0.6438 -0.0258 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0258 1.125   -0.6502 -0.0504 1.125   -0.6502 -0.0523 1.1344   -0.6438 -0.0295 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0295 1.1438   -0.6502 -0.0523 1.1344   -0.6502 -0.0576 1.1424   -0.6438 -0.0402 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0402 1.1598   -0.6502 -0.0576 1.1424   -0.6502 -0.0656 1.1477   -0.6438 -0.0562 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6438 -0.0562 1.1705   -0.6502 -0.0656 1.1477   -0.6502 -0.075 1.1496   -0.6438 -0.075 1.1742 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0844 1.1477   -0.6502 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0924 1.1424   -0.6502 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0977 1.1344   -0.6502 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0996 1.125   -0.6502 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0977 1.1156   -0.6502 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0924 1.1076   -0.6502 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0844 1.1023   -0.6502 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.075 1.1004   -0.6502 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0656 1.1023   -0.6502 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0576 1.1076   -0.6502 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0523 1.1156   -0.6502 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0504 1.125   -0.6502 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0523 1.1344   -0.6502 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0576 1.1424   -0.6502 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.0656 1.1477   -0.6502 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6516 -0.075 1.125   -0.6502 -0.075 1.1496   -0.6502 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0463 1.1943   -0.6375 -0.0499 1.1856   -0.6375 -0.075 1.1906   -0.6375 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.022 1.178   -0.6375 -0.0286 1.1714   -0.6375 -0.0499 1.1856   -0.6375 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0057 1.1537   -0.6375 -0.0144 1.1501   -0.6375 -0.0286 1.1714   -0.6375 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 0 1.125   -0.6375 -0.0094 1.125   -0.6375 -0.0144 1.1501   -0.6375 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0057 1.0963   -0.6375 -0.0144 1.0999   -0.6375 -0.0094 1.125   -0.6375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.022 1.072   -0.6375 -0.0286 1.0786   -0.6375 -0.0144 1.0999   -0.6375 -0.0057 1.0963 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.0463 1.0557   -0.6375 -0.0499 1.0644   -0.6375 -0.0286 1.0786   -0.6375 -0.022 1.072 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 1.05   -0.6375 -0.075 1.0594   -0.6375 -0.0499 1.0644   -0.6375 -0.0463 1.0557 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1037 1.0557   -0.6375 -0.1001 1.0644   -0.6375 -0.075 1.0594   -0.6375 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.128 1.072   -0.6375 -0.1214 1.0786   -0.6375 -0.1001 1.0644   -0.6375 -0.1037 1.0557 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1443 1.0963   -0.6375 -0.1356 1.0999   -0.6375 -0.1214 1.0786   -0.6375 -0.128 1.072 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.15 1.125   -0.6375 -0.1406 1.125   -0.6375 -0.1356 1.0999   -0.6375 -0.1443 1.0963 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1443 1.1537   -0.6375 -0.1356 1.1501   -0.6375 -0.1406 1.125   -0.6375 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.128 1.178   -0.6375 -0.1214 1.1714   -0.6375 -0.1356 1.1501   -0.6375 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.1037 1.1943   -0.6375 -0.1001 1.1856   -0.6375 -0.1214 1.1714   -0.6375 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.6375 -0.075 1.2   -0.6375 -0.075 1.1906   -0.6375 -0.1001 1.1856   -0.6375 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.0057 1.0963   -0.6375 0 1.125   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.022 1.072   -0.6375 -0.0057 1.0963   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.0463 1.0557   -0.6375 -0.022 1.072   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.075 1.05   -0.6375 -0.0463 1.0557   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.1037 1.0557   -0.6375 -0.075 1.05   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.128 1.072   -0.6375 -0.1037 1.0557   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.1443 1.0963   -0.6375 -0.128 1.072   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.15 1.125   -0.6375 -0.1443 1.0963   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.1443 1.0037   -0.6375 -0.15 0.975   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.128 1.028   -0.6375 -0.1443 1.0037   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.1037 1.0443   -0.6375 -0.128 1.028   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.075 1.05   -0.6375 -0.1037 1.0443   -0.6375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.0463 1.0443   -0.6375 -0.075 1.05   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.022 1.028   -0.6375 -0.0463 1.0443   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 -0.0057 1.0037   -0.6375 -0.022 1.028   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.6375 0 0.975   -0.6375 -0.0057 1.0037   -0.6375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.1443 1.0037   -0.7125 -0.15 1.05   -0.7125 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.128 1.028   -0.7125 -0.15 1.05   -0.7125 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.1037 1.0443   -0.7125 -0.15 1.05   -0.7125 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.075 1.05   -0.7125 -0.15 1.05   -0.7125 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.0463 1.0443   -0.7125 0 1.05   -0.7125 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.022 1.028   -0.7125 0 1.05   -0.7125 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 -0.0057 1.0037   -0.7125 0 1.05   -0.7125 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7125 0 0.975   -0.7125 0 1.05   -0.7125 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7125 -0.15 1.05   -0.7125 0 1.05   -0.7125 0 1.125   -0.7125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.1443 1.0037   -0.7875 -0.15 0.975   -0.7875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.128 1.028   -0.7875 -0.1443 1.0037   -0.7875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.1037 1.0443   -0.7875 -0.128 1.028   -0.7875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.075 1.05   -0.7875 -0.1037 1.0443   -0.7875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.0463 1.0443   -0.7875 -0.075 1.05   -0.7875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.022 1.028   -0.7875 -0.0463 1.0443   -0.7875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 -0.0057 1.0037   -0.7875 -0.022 1.028   -0.7875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red -0.7875 0 0.975   -0.7875 -0.0057 1.0037   -0.7875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red -0.7875 0 1.05   -0.7875 -0.15 1.05   -0.7875 -0.15 1.125   -0.7875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.1875   1.6875 0 0.1875   2.0625 0 0.1875   2.0625 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.9375   1.6875 0 0.9375   1.6875 0 0.1875   1.6875 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 0.1875   2.0625 0 0.1875   2.0625 0 0.9375   2.0625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 0.2625   1.9875 -0.075 0.8625   1.7625 -0.075 0.8625   1.7625 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 0.2625   1.9875 -0.15 0.2625   1.9875 -0.15 0.8625   1.9875 -0.075 0.8625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 0.2625   1.7625 -0.15 0.2625   1.9875 -0.15 0.2625   1.9875 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 0.8625   1.7625 -0.15 0.8625   1.7625 -0.15 0.2625   1.7625 -0.075 0.2625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 0.8625   1.9875 -0.15 0.8625   1.7625 -0.15 0.8625   1.7625 -0.075 0.8625 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 0.9375   1.9875 -0.15 0.8625   1.9875 -0.15 0.2625   2.0625 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 0.1875   1.9875 -0.15 0.2625   1.7625 -0.15 0.2625   1.6875 -0.15 0.1875 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.1875   1.7625 -0.15 0.2625   1.7625 -0.15 0.8625   1.6875 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.9375   1.7625 -0.15 0.8625   1.9875 -0.15 0.8625   2.0625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 0.1875   1.6875 0 0.1875   1.6875 0 0.9375   2.0625 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.15 1.125   1.6875 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.1443 1.1537   1.6875 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.128 1.178   1.6875 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.1037 1.1943   1.6875 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.075 1.2   1.6875 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.0463 1.1943   1.6875 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.022 1.178   1.6875 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.6875 -0.075 1.125   1.6875 -0.0057 1.1537   1.6875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1443 1.1537   1.6875 -0.1443 1.1537   1.6875 -0.15 1.125   1.7625 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.128 1.178   1.6875 -0.128 1.178   1.6875 -0.1443 1.1537   1.7625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1037 1.1943   1.6875 -0.1037 1.1943   1.6875 -0.128 1.178   1.7625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 1.2   1.6875 -0.075 1.2   1.6875 -0.1037 1.1943   1.7625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0463 1.1943   1.6875 -0.0463 1.1943   1.6875 -0.075 1.2   1.7625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.022 1.178   1.6875 -0.022 1.178   1.6875 -0.0463 1.1943   1.7625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0057 1.1537   1.6875 -0.0057 1.1537   1.6875 -0.022 1.178   1.7625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 0 1.125   1.6875 0 1.125   1.6875 -0.0057 1.1537   1.7625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.1443 1.0037   1.7625 -0.1443 1.0037   1.7625 -0.15 0.975   1.8375 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.128 1.028   1.7625 -0.128 1.028   1.7625 -0.1443 1.0037   1.8375 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.1037 1.0443   1.7625 -0.1037 1.0443   1.7625 -0.128 1.028   1.8375 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.075 1.05   1.7625 -0.075 1.05   1.7625 -0.1037 1.0443   1.8375 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.0463 1.0443   1.7625 -0.0463 1.0443   1.7625 -0.075 1.05   1.8375 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.022 1.028   1.7625 -0.022 1.028   1.7625 -0.0463 1.0443   1.8375 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.0057 1.0037   1.7625 -0.0057 1.0037   1.7625 -0.022 1.028   1.8375 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 0 0.975   1.7625 0 0.975   1.7625 -0.0057 1.0037   1.8375 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.1443 1.1537   1.9125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.128 1.178   1.9125 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.1037 1.1943   1.9125 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.075 1.2   1.9125 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.0463 1.1943   1.9125 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.022 1.178   1.9125 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 -0.0057 1.1537   1.9125 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.125   1.9125 0 1.125   1.9125 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.15 1.125   1.8375 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.1443 1.1537   1.8375 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.128 1.178   1.8375 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.1037 1.1943   1.8375 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.075 1.2   1.8375 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.0463 1.1943   1.8375 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.022 1.178   1.8375 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.125   1.8375 -0.0057 1.1537   1.8375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.1443 1.1537   1.8375 -0.1443 1.1537   1.8375 -0.15 1.125   1.9125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.128 1.178   1.8375 -0.128 1.178   1.8375 -0.1443 1.1537   1.9125 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.1037 1.1943   1.8375 -0.1037 1.1943   1.8375 -0.128 1.178   1.9125 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.075 1.2   1.8375 -0.075 1.2   1.8375 -0.1037 1.1943   1.9125 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.0463 1.1943   1.8375 -0.0463 1.1943   1.8375 -0.075 1.2   1.9125 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.022 1.178   1.8375 -0.022 1.178   1.8375 -0.0463 1.1943   1.9125 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.0057 1.1537   1.8375 -0.0057 1.1537   1.8375 -0.022 1.178   1.9125 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 0 1.125   1.8375 0 1.125   1.8375 -0.0057 1.1537   1.9125 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1443 1.0037   1.9125 -0.1443 1.0037   1.9125 -0.15 0.975   1.9875 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.128 1.028   1.9125 -0.128 1.028   1.9125 -0.1443 1.0037   1.9875 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1037 1.0443   1.9125 -0.1037 1.0443   1.9125 -0.128 1.028   1.9875 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 1.05   1.9125 -0.075 1.05   1.9125 -0.1037 1.0443   1.9875 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0463 1.0443   1.9125 -0.0463 1.0443   1.9125 -0.075 1.05   1.9875 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.022 1.028   1.9125 -0.022 1.028   1.9125 -0.0463 1.0443   1.9875 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0057 1.0037   1.9125 -0.0057 1.0037   1.9125 -0.022 1.028   1.9875 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 0 0.975   1.9125 0 0.975   1.9125 -0.0057 1.0037   1.9875 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.1443 1.1537   2.0625 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.128 1.178   2.0625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.1037 1.1943   2.0625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.075 1.2   2.0625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.0463 1.1943   2.0625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.022 1.178   2.0625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 -0.0057 1.1537   2.0625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 2.0625 -0.075 1.125   2.0625 0 1.125   2.0625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1443 1.1537   1.9875 -0.15 1.125   2.0625 -0.15 1.125   2.0625 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.128 1.178   1.9875 -0.1443 1.1537   2.0625 -0.1443 1.1537   2.0625 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1037 1.1943   1.9875 -0.128 1.178   2.0625 -0.128 1.178   2.0625 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 1.2   1.9875 -0.1037 1.1943   2.0625 -0.1037 1.1943   2.0625 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0463 1.1943   1.9875 -0.075 1.2   2.0625 -0.075 1.2   2.0625 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.022 1.178   1.9875 -0.0463 1.1943   2.0625 -0.0463 1.1943   2.0625 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0057 1.1537   1.9875 -0.022 1.178   2.0625 -0.022 1.178   2.0625 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 0 1.125   1.9875 -0.0057 1.1537   2.0625 -0.0057 1.1537   2.0625 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 -0.15 1.125   1.8375 -0.15 0.975   1.9125 -0.15 0.975   1.9125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 0 1.125   1.9125 0 0.975   1.8375 0 0.975   1.8375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 1.125   2.0625 -0.15 1.125   2.0625 -0.15 0.975   2.0625 0 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 0.975   2.0625 -0.15 1.125   1.9875 -0.15 1.125   1.9875 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 1.125   2.0625 0 0.975   1.9875 0 0.975   1.9875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 0 1.125   1.6875 0 0.975   1.6875 -0.15 0.975   1.6875 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.975   1.7625 -0.15 0.975   1.7625 -0.15 1.125   1.6875 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 0 1.125   1.7625 0 1.125   1.7625 0 0.975   1.6875 0 0.975 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 0 0.9752   2.0625 -0.15 0.9752   2.0625 -0.15 0.9375   2.0625 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 0 0.9752   2.0625 0 0.9752   2.0625 0 0.9375   1.6875 0 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.6875 -0.15 0.9752   1.6875 0 0.9752   1.6875 0 0.9375   1.6875 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 2.0625 -0.15 0.9752   1.6875 -0.15 0.9752   1.6875 -0.15 0.9375   2.0625 -0.15 0.9375 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.075 1.1742   1.7625 -0.075 1.1906   1.7625 -0.1001 1.1856   1.7688 -0.0938 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0938 1.1705   1.7625 -0.1001 1.1856   1.7625 -0.1214 1.1714   1.7688 -0.1098 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1098 1.1598   1.7625 -0.1214 1.1714   1.7625 -0.1356 1.1501   1.7688 -0.1205 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1205 1.1438   1.7625 -0.1356 1.1501   1.7625 -0.1406 1.125   1.7688 -0.1242 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1242 1.125   1.7625 -0.1406 1.125   1.7625 -0.1356 1.0999   1.7688 -0.1205 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1205 1.1062   1.7625 -0.1356 1.0999   1.7625 -0.1214 1.0786   1.7688 -0.1098 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1098 1.0902   1.7625 -0.1214 1.0786   1.7625 -0.1001 1.0644   1.7688 -0.0938 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0938 1.0795   1.7625 -0.1001 1.0644   1.7625 -0.075 1.0594   1.7688 -0.075 1.0758 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.075 1.0758   1.7625 -0.075 1.0594   1.7625 -0.0499 1.0644   1.7688 -0.0562 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0562 1.0795   1.7625 -0.0499 1.0644   1.7625 -0.0286 1.0786   1.7688 -0.0402 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0402 1.0902   1.7625 -0.0286 1.0786   1.7625 -0.0144 1.0999   1.7688 -0.0295 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0295 1.1062   1.7625 -0.0144 1.0999   1.7625 -0.0094 1.125   1.7688 -0.0258 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0258 1.125   1.7625 -0.0094 1.125   1.7625 -0.0144 1.1501   1.7688 -0.0295 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0295 1.1438   1.7625 -0.0144 1.1501   1.7625 -0.0286 1.1714   1.7688 -0.0402 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0402 1.1598   1.7625 -0.0286 1.1714   1.7625 -0.0499 1.1856   1.7688 -0.0562 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0562 1.1705   1.7625 -0.0499 1.1856   1.7625 -0.075 1.1906   1.7688 -0.075 1.1742 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.075 1.1742   1.7688 -0.0938 1.1705   1.7752 -0.0844 1.1477   1.7752 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0938 1.1705   1.7688 -0.1098 1.1598   1.7752 -0.0924 1.1424   1.7752 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1098 1.1598   1.7688 -0.1205 1.1438   1.7752 -0.0977 1.1344   1.7752 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1205 1.1438   1.7688 -0.1242 1.125   1.7752 -0.0996 1.125   1.7752 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1242 1.125   1.7688 -0.1205 1.1062   1.7752 -0.0977 1.1156   1.7752 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1205 1.1062   1.7688 -0.1098 1.0902   1.7752 -0.0924 1.1076   1.7752 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.1098 1.0902   1.7688 -0.0938 1.0795   1.7752 -0.0844 1.1023   1.7752 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0938 1.0795   1.7688 -0.075 1.0758   1.7752 -0.075 1.1004   1.7752 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.075 1.0758   1.7688 -0.0562 1.0795   1.7752 -0.0656 1.1023   1.7752 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0562 1.0795   1.7688 -0.0402 1.0902   1.7752 -0.0576 1.1076   1.7752 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0402 1.0902   1.7688 -0.0295 1.1062   1.7752 -0.0523 1.1156   1.7752 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0295 1.1062   1.7688 -0.0258 1.125   1.7752 -0.0504 1.125   1.7752 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0258 1.125   1.7688 -0.0295 1.1438   1.7752 -0.0523 1.1344   1.7752 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0295 1.1438   1.7688 -0.0402 1.1598   1.7752 -0.0576 1.1424   1.7752 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0402 1.1598   1.7688 -0.0562 1.1705   1.7752 -0.0656 1.1477   1.7752 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7688 -0.0562 1.1705   1.7688 -0.075 1.1742   1.7752 -0.075 1.1496   1.7752 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.075 1.1496   1.7752 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0844 1.1477   1.7752 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0924 1.1424   1.7752 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0977 1.1344   1.7752 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0996 1.125   1.7752 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0977 1.1156   1.7752 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0924 1.1076   1.7752 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0844 1.1023   1.7752 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.075 1.1004   1.7752 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0656 1.1023   1.7752 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0576 1.1076   1.7752 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0523 1.1156   1.7752 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0504 1.125   1.7752 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0523 1.1344   1.7752 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0576 1.1424   1.7752 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7766 -0.075 1.125   1.7752 -0.0656 1.1477   1.7752 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0463 1.1943   1.7625 -0.075 1.2   1.7625 -0.075 1.1906   1.7625 -0.0499 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.022 1.178   1.7625 -0.0463 1.1943   1.7625 -0.0499 1.1856   1.7625 -0.0286 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0057 1.1537   1.7625 -0.022 1.178   1.7625 -0.0286 1.1714   1.7625 -0.0144 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 0 1.125   1.7625 -0.0057 1.1537   1.7625 -0.0144 1.1501   1.7625 -0.0094 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0057 1.0963   1.7625 0 1.125   1.7625 -0.0094 1.125   1.7625 -0.0144 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.022 1.072   1.7625 -0.0057 1.0963   1.7625 -0.0144 1.0999   1.7625 -0.0286 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.0463 1.0557   1.7625 -0.022 1.072   1.7625 -0.0286 1.0786   1.7625 -0.0499 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 1.05   1.7625 -0.0463 1.0557   1.7625 -0.0499 1.0644   1.7625 -0.075 1.0594 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1037 1.0557   1.7625 -0.075 1.05   1.7625 -0.075 1.0594   1.7625 -0.1001 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.128 1.072   1.7625 -0.1037 1.0557   1.7625 -0.1001 1.0644   1.7625 -0.1214 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1443 1.0963   1.7625 -0.128 1.072   1.7625 -0.1214 1.0786   1.7625 -0.1356 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.15 1.125   1.7625 -0.1443 1.0963   1.7625 -0.1356 1.0999   1.7625 -0.1406 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1443 1.1537   1.7625 -0.15 1.125   1.7625 -0.1406 1.125   1.7625 -0.1356 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.128 1.178   1.7625 -0.1443 1.1537   1.7625 -0.1356 1.1501   1.7625 -0.1214 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.1037 1.1943   1.7625 -0.128 1.178   1.7625 -0.1214 1.1714   1.7625 -0.1001 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.7625 -0.075 1.2   1.7625 -0.1037 1.1943   1.7625 -0.1001 1.1856   1.7625 -0.075 1.1906 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.0057 1.0963   1.7625 0 1.05   1.7625 0 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.022 1.072   1.7625 0 1.05   1.7625 -0.0057 1.0963 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.0463 1.0557   1.7625 0 1.05   1.7625 -0.022 1.072 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.075 1.05   1.7625 0 1.05   1.7625 -0.0463 1.0557 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.1037 1.0557   1.7625 -0.15 1.05   1.7625 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.128 1.072   1.7625 -0.15 1.05   1.7625 -0.1037 1.0557 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.1443 1.0963   1.7625 -0.15 1.05   1.7625 -0.128 1.072 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.15 1.125   1.7625 -0.15 1.05   1.7625 -0.1443 1.0963 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.1443 1.0037   1.7625 -0.15 1.05   1.7625 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.128 1.028   1.7625 -0.15 1.05   1.7625 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.1037 1.0443   1.7625 -0.15 1.05   1.7625 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.075 1.05   1.7625 -0.15 1.05   1.7625 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.0463 1.0443   1.7625 0 1.05   1.7625 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.022 1.028   1.7625 0 1.05   1.7625 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 -0.0057 1.0037   1.7625 0 1.05   1.7625 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.7625 0 0.975   1.7625 0 1.05   1.7625 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.075 1.1742   1.9812 -0.0938 1.1705   1.9875 -0.1001 1.1856   1.9875 -0.075 1.1906 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0938 1.1705   1.9812 -0.1098 1.1598   1.9875 -0.1214 1.1714   1.9875 -0.1001 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1098 1.1598   1.9812 -0.1205 1.1438   1.9875 -0.1356 1.1501   1.9875 -0.1214 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1205 1.1438   1.9812 -0.1242 1.125   1.9875 -0.1406 1.125   1.9875 -0.1356 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1242 1.125   1.9812 -0.1205 1.1062   1.9875 -0.1356 1.0999   1.9875 -0.1406 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1205 1.1062   1.9812 -0.1098 1.0902   1.9875 -0.1214 1.0786   1.9875 -0.1356 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1098 1.0902   1.9812 -0.0938 1.0795   1.9875 -0.1001 1.0644   1.9875 -0.1214 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0938 1.0795   1.9812 -0.075 1.0758   1.9875 -0.075 1.0594   1.9875 -0.1001 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.075 1.0758   1.9812 -0.0562 1.0795   1.9875 -0.0499 1.0644   1.9875 -0.075 1.0594 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0562 1.0795   1.9812 -0.0402 1.0902   1.9875 -0.0286 1.0786   1.9875 -0.0499 1.0644 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0402 1.0902   1.9812 -0.0295 1.1062   1.9875 -0.0144 1.0999   1.9875 -0.0286 1.0786 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0295 1.1062   1.9812 -0.0258 1.125   1.9875 -0.0094 1.125   1.9875 -0.0144 1.0999 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0258 1.125   1.9812 -0.0295 1.1438   1.9875 -0.0144 1.1501   1.9875 -0.0094 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0295 1.1438   1.9812 -0.0402 1.1598   1.9875 -0.0286 1.1714   1.9875 -0.0144 1.1501 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0402 1.1598   1.9812 -0.0562 1.1705   1.9875 -0.0499 1.1856   1.9875 -0.0286 1.1714 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0562 1.1705   1.9812 -0.075 1.1742   1.9875 -0.075 1.1906   1.9875 -0.0499 1.1856 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.075 1.1742   1.9748 -0.075 1.1496   1.9748 -0.0844 1.1477   1.9812 -0.0938 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0938 1.1705   1.9748 -0.0844 1.1477   1.9748 -0.0924 1.1424   1.9812 -0.1098 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1098 1.1598   1.9748 -0.0924 1.1424   1.9748 -0.0977 1.1344   1.9812 -0.1205 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1205 1.1438   1.9748 -0.0977 1.1344   1.9748 -0.0996 1.125   1.9812 -0.1242 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1242 1.125   1.9748 -0.0996 1.125   1.9748 -0.0977 1.1156   1.9812 -0.1205 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1205 1.1062   1.9748 -0.0977 1.1156   1.9748 -0.0924 1.1076   1.9812 -0.1098 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.1098 1.0902   1.9748 -0.0924 1.1076   1.9748 -0.0844 1.1023   1.9812 -0.0938 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0938 1.0795   1.9748 -0.0844 1.1023   1.9748 -0.075 1.1004   1.9812 -0.075 1.0758 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.075 1.0758   1.9748 -0.075 1.1004   1.9748 -0.0656 1.1023   1.9812 -0.0562 1.0795 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0562 1.0795   1.9748 -0.0656 1.1023   1.9748 -0.0576 1.1076   1.9812 -0.0402 1.0902 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0402 1.0902   1.9748 -0.0576 1.1076   1.9748 -0.0523 1.1156   1.9812 -0.0295 1.1062 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0295 1.1062   1.9748 -0.0523 1.1156   1.9748 -0.0504 1.125   1.9812 -0.0258 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0258 1.125   1.9748 -0.0504 1.125   1.9748 -0.0523 1.1344   1.9812 -0.0295 1.1438 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0295 1.1438   1.9748 -0.0523 1.1344   1.9748 -0.0576 1.1424   1.9812 -0.0402 1.1598 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0402 1.1598   1.9748 -0.0576 1.1424   1.9748 -0.0656 1.1477   1.9812 -0.0562 1.1705 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9812 -0.0562 1.1705   1.9748 -0.0656 1.1477   1.9748 -0.075 1.1496   1.9812 -0.075 1.1742 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0844 1.1477   1.9748 -0.075 1.1496 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0924 1.1424   1.9748 -0.0844 1.1477 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0977 1.1344   1.9748 -0.0924 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0996 1.125   1.9748 -0.0977 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0977 1.1156   1.9748 -0.0996 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0924 1.1076   1.9748 -0.0977 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0844 1.1023   1.9748 -0.0924 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.075 1.1004   1.9748 -0.0844 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0656 1.1023   1.9748 -0.075 1.1004 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0576 1.1076   1.9748 -0.0656 1.1023 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0523 1.1156   1.9748 -0.0576 1.1076 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0504 1.125   1.9748 -0.0523 1.1156 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0523 1.1344   1.9748 -0.0504 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0576 1.1424   1.9748 -0.0523 1.1344 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.0656 1.1477   1.9748 -0.0576 1.1424 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9734 -0.075 1.125   1.9748 -0.075 1.1496   1.9748 -0.0656 1.1477 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0463 1.1943   1.9875 -0.0499 1.1856   1.9875 -0.075 1.1906   1.9875 -0.075 1.2 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.022 1.178   1.9875 -0.0286 1.1714   1.9875 -0.0499 1.1856   1.9875 -0.0463 1.1943 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0057 1.1537   1.9875 -0.0144 1.1501   1.9875 -0.0286 1.1714   1.9875 -0.022 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 0 1.125   1.9875 -0.0094 1.125   1.9875 -0.0144 1.1501   1.9875 -0.0057 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0057 1.0963   1.9875 -0.0144 1.0999   1.9875 -0.0094 1.125   1.9875 0 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.022 1.072   1.9875 -0.0286 1.0786   1.9875 -0.0144 1.0999   1.9875 -0.0057 1.0963 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.0463 1.0557   1.9875 -0.0499 1.0644   1.9875 -0.0286 1.0786   1.9875 -0.022 1.072 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 1.05   1.9875 -0.075 1.0594   1.9875 -0.0499 1.0644   1.9875 -0.0463 1.0557 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1037 1.0557   1.9875 -0.1001 1.0644   1.9875 -0.075 1.0594   1.9875 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.128 1.072   1.9875 -0.1214 1.0786   1.9875 -0.1001 1.0644   1.9875 -0.1037 1.0557 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1443 1.0963   1.9875 -0.1356 1.0999   1.9875 -0.1214 1.0786   1.9875 -0.128 1.072 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.15 1.125   1.9875 -0.1406 1.125   1.9875 -0.1356 1.0999   1.9875 -0.1443 1.0963 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1443 1.1537   1.9875 -0.1356 1.1501   1.9875 -0.1406 1.125   1.9875 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.128 1.178   1.9875 -0.1214 1.1714   1.9875 -0.1356 1.1501   1.9875 -0.1443 1.1537 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.1037 1.1943   1.9875 -0.1001 1.1856   1.9875 -0.1214 1.1714   1.9875 -0.128 1.178 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9875 -0.075 1.2   1.9875 -0.075 1.1906   1.9875 -0.1001 1.1856   1.9875 -0.1037 1.1943 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.0057 1.0963   1.9875 0 1.125   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.022 1.072   1.9875 -0.0057 1.0963   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.0463 1.0557   1.9875 -0.022 1.072   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.075 1.05   1.9875 -0.0463 1.0557   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.1037 1.0557   1.9875 -0.075 1.05   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.128 1.072   1.9875 -0.1037 1.0557   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.1443 1.0963   1.9875 -0.128 1.072   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.15 1.125   1.9875 -0.1443 1.0963   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.1443 1.0037   1.9875 -0.15 0.975   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.128 1.028   1.9875 -0.1443 1.0037   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.1037 1.0443   1.9875 -0.128 1.028   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.075 1.05   1.9875 -0.1037 1.0443   1.9875 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.0463 1.0443   1.9875 -0.075 1.05   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.022 1.028   1.9875 -0.0463 1.0443   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 -0.0057 1.0037   1.9875 -0.022 1.028   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9875 0 0.975   1.9875 -0.0057 1.0037   1.9875 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.1443 1.0037   1.9125 -0.15 1.05   1.9125 -0.15 0.975 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.128 1.028   1.9125 -0.15 1.05   1.9125 -0.1443 1.0037 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.1037 1.0443   1.9125 -0.15 1.05   1.9125 -0.128 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.075 1.05   1.9125 -0.15 1.05   1.9125 -0.1037 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.0463 1.0443   1.9125 0 1.05   1.9125 -0.075 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.022 1.028   1.9125 0 1.05   1.9125 -0.0463 1.0443 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 -0.0057 1.0037   1.9125 0 1.05   1.9125 -0.022 1.028 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.9125 0 0.975   1.9125 0 1.05   1.9125 -0.0057 1.0037 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.9125 -0.15 1.05   1.9125 0 1.05   1.9125 0 1.125   1.9125 -0.15 1.125 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.1443 1.0037   1.8375 -0.15 0.975   1.8375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.128 1.028   1.8375 -0.1443 1.0037   1.8375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.1037 1.0443   1.8375 -0.128 1.028   1.8375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.075 1.05   1.8375 -0.1037 1.0443   1.8375 -0.15 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.0463 1.0443   1.8375 -0.075 1.05   1.8375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.022 1.028   1.8375 -0.0463 1.0443   1.8375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 -0.0057 1.0037   1.8375 -0.022 1.028   1.8375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+TRI ld_red 1.8375 0 0.975   1.8375 -0.0057 1.0037   1.8375 0 1.05 LAYER peacemakerjoemkii_cannon_support
+QUAD ld_red 1.8375 0 1.05   1.8375 -0.15 1.05   1.8375 -0.15 1.125   1.8375 0 1.125 LAYER peacemakerjoemkii_cannon_support
+

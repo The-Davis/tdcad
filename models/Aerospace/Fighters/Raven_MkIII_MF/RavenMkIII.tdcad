@@ -1,0 +1,29 @@
+﻿# Imported from LDraw: RavenMkIII.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER ravenmkiii
+LAYER ravenmkiii_body
+LAYER ravenmkiii_engine_left
+LAYER ravenmkiii_engine_right
+LAYER ravenmkiii_minigun
+LAYER ravenmkiii_tail_left
+LAYER ravenmkiii_tail_right
+LAYER ravenmkiii_wing_left
+LAYER ravenmkiii_wing_right
+LAYER ravenmkiii_wingtip_left
+LAYER ravenmkiii_wingtip_right
+
+# --- Preserved External Sub-Model References (10) ---
+REF RavenMkIII_Minigun.tdcad POS 0.1875 -3.15 -3.1875 LAYER ravenmkiii_minigun
+REF RavenMkIII_Tail_Left.tdcad POS 1.9769 -3.2729 -2.4375 ROT 105 90 0 LAYER ravenmkiii_tail_left
+REF RavenMkIII_Tail_Right.tdcad POS 0.6594 -3.2673 -2.4375 ROT 105 -90 0 LAYER ravenmkiii_tail_right
+REF RavenMkIII_Wingtip_Right.tdcad POS -2.6598 -0.6669 -2.625 ROT 0 0 60 LAYER ravenmkiii_wingtip_right
+REF RavenMkIII_Engine_Right.tdcad POS -0.7125 -0.1875 -0.9375 ROT 0 0 90 LAYER ravenmkiii_engine_right
+REF RavenMkIII_Engine_Left.tdcad POS 3.3375 -0.1875 -0.9375 ROT 0 0 -90 LAYER ravenmkiii_engine_left
+REF RavenMkIII_Wingtip_Left.tdcad POS 4.7813 -0.0938 -2.0625 ROT 0 0 -60 LAYER ravenmkiii_wingtip_left
+REF RavenMkIII_Body.tdcad POS 0 0 0 LAYER ravenmkiii_body
+REF RavenMkIII_Wing_Right.tdcad POS -1.5 0.6563 0.1875 ROT 0 0 15 LAYER ravenmkiii_wing_right
+REF RavenMkIII_Wing_Left.tdcad POS 3.0375 0.9563 -2.0625 ROT 0 0 -15 LAYER ravenmkiii_wing_left
+

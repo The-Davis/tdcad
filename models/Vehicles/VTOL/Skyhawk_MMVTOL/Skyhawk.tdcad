@@ -1,0 +1,16 @@
+﻿# Imported from LDraw: Skyhawk.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER skyhawk
+LAYER skyhawk_body
+LAYER skyhawk_gunmount
+LAYER skyhawk_roof
+
+# --- Preserved External Sub-Model References (4) ---
+REF Skyhawk_Body.tdcad POS 0 0 0 LAYER skyhawk_body
+REF Skyhawk_GunMount.tdcad POS 0.5625 0.75 -3.9375 ROT 0 90 0 LAYER skyhawk_gunmount
+REF Skyhawk_GunMount.tdcad POS -0.5625 0.75 -3.1875 ROT 0 -90 0 LAYER skyhawk_gunmount
+REF Skyhawk_Roof.tdcad POS 0 0 0 LAYER skyhawk_roof
+

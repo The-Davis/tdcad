@@ -1,0 +1,22 @@
+﻿# Imported from LDraw: Spacehawk.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER spacehawk
+LAYER spacehawk_body
+LAYER spacehawk_hound
+LAYER spacehawk_pilot
+LAYER spacehawk_wing_left
+LAYER spacehawk_wing_right
+
+# --- Preserved External Sub-Model References (8) ---
+REF Spacehawk_Hound.tdcad POS -2.55 -0.225 -3.3 LAYER spacehawk_hound
+REF Spacehawk_Hound.tdcad POS 2.925 -0.225 -3.3 LAYER spacehawk_hound
+REF Spacehawk_Hound.tdcad POS -1.2 -0.225 -2.55 LAYER spacehawk_hound
+REF Spacehawk_Hound.tdcad POS 1.575 -0.225 -2.55 LAYER spacehawk_hound
+REF Spacehawk_Pilot.tdcad POS -0.5625 0.5625 -3.15 LAYER spacehawk_pilot
+REF Spacehawk_Wing_Left.tdcad POS 1.7625 0.1875 -3.5625 ROT 0 0 -90 LAYER spacehawk_wing_left
+REF Spacehawk_Body.tdcad POS 0 0 0 LAYER spacehawk_body
+REF Spacehawk_Wing_Right.tdcad POS -1.3875 0.5625 -3.5625 ROT 0 0 90 LAYER spacehawk_wing_right
+

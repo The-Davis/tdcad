@@ -1,0 +1,506 @@
+﻿# Imported from LDraw: LightTurret_Top.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+
+LAYER lightturret_top
+
+# --- Sub-model / Layer: lightturret_top (3 joined blocks, 491 detail faces) ---
+BOX ld_red POS 0 -0.075 0 SIZE 1.5 0.15 1.5 LAYER lightturret_top
+BOX ld_black POS -0.5625 0.525 0 SIZE 0.375 0.15 0.75 LAYER lightturret_top
+BOX ld_black POS 0.5625 0.525 0 SIZE 0.375 0.15 0.75 LAYER lightturret_top
+QUAD ld_black 0.3 0.075 0.075   0.3 0 0.075   0.3 0 0.3   0.3 0.075 0.3 LAYER lightturret_top
+QUAD ld_black 0.3 0.075 0.3   0.3 0 0.3   0.0375 0 0.3   0.0375 0.075 0.3 LAYER lightturret_top
+QUAD ld_black 0.3 0 0.075   0.3 0.075 0.075   0.0375 0.075 0.075   0.0375 0 0.075 LAYER lightturret_top
+QUAD ld_black 0.3 0.075 0.075   0.3 0.075 0.3   0.0375 0.075 0.3   0.0375 0.075 0.075 LAYER lightturret_top
+QUAD ld_black -0.3 0.075 0.3   -0.3 0 0.3   -0.3 0 0.075   -0.3 0.075 0.075 LAYER lightturret_top
+QUAD ld_black -0.3 0.075 0.075   -0.3 0 0.075   -0.0375 0 0.075   -0.0375 0.075 0.075 LAYER lightturret_top
+QUAD ld_black -0.3 0 0.3   -0.3 0.075 0.3   -0.0375 0.075 0.3   -0.0375 0 0.3 LAYER lightturret_top
+QUAD ld_black -0.3 0.075 0.3   -0.3 0.075 0.075   -0.0375 0.075 0.075   -0.0375 0.075 0.3 LAYER lightturret_top
+QUAD ld_black 0.075 0 0.15   0.075 0.075 0.15   0.075 0.075 0.225   0.075 0 0.225 LAYER lightturret_top
+QUAD ld_black 0.075 0 0.225   0.075 0.075 0.225   0.0375 0.075 0.225   0.0375 0 0.225 LAYER lightturret_top
+QUAD ld_black 0.075 0.075 0.15   0.075 0 0.15   0.0375 0 0.15   0.0375 0.075 0.15 LAYER lightturret_top
+QUAD ld_black 0.075 0 0.15   0.075 0 0.225   0.0375 0 0.225   0.0375 0 0.15 LAYER lightturret_top
+QUAD ld_black -0.075 0 0.15   -0.075 0 0.225   -0.075 0.075 0.225   -0.075 0.075 0.15 LAYER lightturret_top
+QUAD ld_black -0.075 0 0.225   -0.0375 0 0.225   -0.0375 0.075 0.225   -0.075 0.075 0.225 LAYER lightturret_top
+QUAD ld_black -0.075 0.075 0.15   -0.0375 0.075 0.15   -0.0375 0 0.15   -0.075 0 0.15 LAYER lightturret_top
+QUAD ld_black -0.075 0 0.15   -0.0375 0 0.15   -0.0375 0 0.225   -0.075 0 0.225 LAYER lightturret_top
+QUAD ld_black -0.0375 0 0.3   -0.0375 0 0.225   0.0375 0 0.225   0.0375 0 0.3 LAYER lightturret_top
+QUAD ld_black 0.0375 0 0.225   0.0375 0.075 0.225   0.0375 0.075 0.3   0.0375 0 0.3 LAYER lightturret_top
+QUAD ld_black -0.0375 0 0.3   -0.0375 0.075 0.3   -0.0375 0.075 0.225   -0.0375 0 0.225 LAYER lightturret_top
+QUAD ld_black -0.0375 0 0.15   -0.0375 0 0.075   0.0375 0 0.075   0.0375 0 0.15 LAYER lightturret_top
+QUAD ld_black 0.0375 0 0.075   0.0375 0.075 0.075   0.0375 0.075 0.15   0.0375 0 0.15 LAYER lightturret_top
+QUAD ld_black -0.0375 0 0.15   -0.0375 0.075 0.15   -0.0375 0.075 0.075   -0.0375 0 0.075 LAYER lightturret_top
+QUAD ld_black 0.0375 0 0.15   0.0375 0 0.225   -0.0375 0 0.225   -0.0375 0 0.15 LAYER lightturret_top
+QUAD ld_black 0.3 0 0.075   -0.3 0 0.075   -0.375 0 0   0.375 0 0 LAYER lightturret_top
+QUAD ld_black -0.3 0 0.075   -0.3 0 0.3   -0.375 0 0.375   -0.375 0 0 LAYER lightturret_top
+QUAD ld_black -0.3 0 0.3   0.3 0 0.3   0.375 0 0.375   -0.375 0 0.375 LAYER lightturret_top
+QUAD ld_black 0.3 0 0.3   0.3 0 0.075   0.375 0 0   0.375 0 0.375 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 0.375   -0.375 0.075 0.375   -0.375 0 0.375   0.375 0 0.375 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 0.375   0.375 0.075 0.3375   -0.375 0.075 0.3375   -0.375 0.075 0.375 LAYER lightturret_top
+QUAD ld_black 0.3 0.15 0.3375   -0.3 0.15 0.3375   -0.375 0.075 0.3375   0.375 0.075 0.3375 LAYER lightturret_top
+QUAD ld_black 0.375 0.2625 0.3375   0.3 0.2625 0.3375   0.3 0.15 0.3375   0.375 0.075 0.3375 LAYER lightturret_top
+QUAD ld_black -0.3 0.2625 0.3375   -0.375 0.2625 0.3375   -0.375 0.075 0.3375   -0.3 0.15 0.3375 LAYER lightturret_top
+QUAD ld_black -0.375 0 0   -0.375 0.4125 0   0.375 0.4125 0   0.375 0 0 LAYER lightturret_top
+QUAD ld_black 0.3 0.15 0.0563   -0.3 0.15 0.0563   -0.3 0.15 0.3375   0.3 0.15 0.3375 LAYER lightturret_top
+QUAD ld_black 0.3 0.15 0.0563   0.3 0.4125 0.0563   -0.3 0.4125 0.0563   -0.3 0.15 0.0563 LAYER lightturret_top
+QUAD ld_black 0.375 0.4125 0   -0.375 0.4125 0   -0.3 0.4125 0.0563   0.3 0.4125 0.0563 LAYER lightturret_top
+QUAD ld_black 0.375 0.4125 0   0.3 0.4125 0.0563   0.3 0.4125 0.1031   0.375 0.4125 0.1031 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2769 0.1529   0.0375 0.2625 0.15   -0.0375 0.2625 0.15   -0.0375 0.2769 0.1529 LAYER lightturret_top
+QUAD ld_black 0.0375 0.289 0.161   0.0375 0.2769 0.1529   -0.0375 0.2769 0.1529   -0.0375 0.289 0.161 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2971 0.1731   0.0375 0.289 0.161   -0.0375 0.289 0.161   -0.0375 0.2971 0.1731 LAYER lightturret_top
+QUAD ld_black 0.0375 0.3 0.1875   0.0375 0.2971 0.1731   -0.0375 0.2971 0.1731   -0.0375 0.3 0.1875 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2971 0.2019   0.0375 0.3 0.1875   -0.0375 0.3 0.1875   -0.0375 0.2971 0.2019 LAYER lightturret_top
+QUAD ld_black 0.0375 0.289 0.214   0.0375 0.2971 0.2019   -0.0375 0.2971 0.2019   -0.0375 0.289 0.214 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2769 0.2221   0.0375 0.289 0.214   -0.0375 0.289 0.214   -0.0375 0.2769 0.2221 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2625 0.225   0.0375 0.2769 0.2221   -0.0375 0.2769 0.2221   -0.0375 0.2625 0.225 LAYER lightturret_top
+QUAD ld_black -0.0375 0.2769 0.1529   -0.0375 0.2625 0.15   -0.0375 0.2625 0.225   -0.0375 0.2769 0.2221 LAYER lightturret_top
+QUAD ld_black -0.0375 0.289 0.161   -0.0375 0.2769 0.1529   -0.0375 0.2769 0.2221   -0.0375 0.289 0.214 LAYER lightturret_top
+QUAD ld_black -0.0375 0.2971 0.1731   -0.0375 0.289 0.161   -0.0375 0.289 0.214   -0.0375 0.2971 0.2019 LAYER lightturret_top
+TRI ld_black -0.0375 0.3 0.1875   -0.0375 0.2971 0.1731   -0.0375 0.2971 0.2019 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2769 0.1529   0.0375 0.2769 0.2221   0.0375 0.2625 0.225   0.0375 0.2625 0.15 LAYER lightturret_top
+QUAD ld_black 0.0375 0.289 0.161   0.0375 0.289 0.214   0.0375 0.2769 0.2221   0.0375 0.2769 0.1529 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2971 0.1731   0.0375 0.2971 0.2019   0.0375 0.289 0.214   0.0375 0.289 0.161 LAYER lightturret_top
+TRI ld_black 0.0375 0.3 0.1875   0.0375 0.2971 0.2019   0.0375 0.2971 0.1731 LAYER lightturret_top
+QUAD ld_black -0.0375 0.2625 0.15   0.0375 0.2625 0.15   0.0375 0.15 0.15   -0.0375 0.15 0.15 LAYER lightturret_top
+QUAD ld_black -0.0375 0.2625 0.225   -0.0375 0.2625 0.15   -0.0375 0.15 0.15   -0.0375 0.15 0.225 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2625 0.225   -0.0375 0.2625 0.225   -0.0375 0.15 0.225   0.0375 0.15 0.225 LAYER lightturret_top
+QUAD ld_black 0.0375 0.2625 0.15   0.0375 0.2625 0.225   0.0375 0.15 0.225   0.0375 0.15 0.15 LAYER lightturret_top
+QUAD ld_black 0.3 0.1932 0.2162   0.375 0.1932 0.2162   0.375 0.1875 0.1875   0.3 0.1875 0.1875 LAYER lightturret_top
+QUAD ld_black 0.3 0.2095 0.2405   0.375 0.2095 0.2405   0.375 0.1932 0.2162   0.3 0.1932 0.2162 LAYER lightturret_top
+QUAD ld_black 0.3 0.2338 0.2568   0.375 0.2338 0.2568   0.375 0.2095 0.2405   0.3 0.2095 0.2405 LAYER lightturret_top
+QUAD ld_black 0.3 0.2625 0.2625   0.375 0.2625 0.2625   0.375 0.2338 0.2568   0.3 0.2338 0.2568 LAYER lightturret_top
+QUAD ld_black 0.3 0.2912 0.2568   0.375 0.2912 0.2568   0.375 0.2625 0.2625   0.3 0.2625 0.2625 LAYER lightturret_top
+QUAD ld_black 0.3 0.1932 0.1588   0.3 0.1875 0.1875   0.375 0.1875 0.1875   0.375 0.1932 0.1588 LAYER lightturret_top
+QUAD ld_black 0.3 0.2095 0.1345   0.3 0.1932 0.1588   0.375 0.1932 0.1588   0.375 0.2095 0.1345 LAYER lightturret_top
+QUAD ld_black 0.3 0.2338 0.1182   0.3 0.2095 0.1345   0.375 0.2095 0.1345   0.375 0.2338 0.1182 LAYER lightturret_top
+QUAD ld_black 0.3 0.2625 0.1125   0.3 0.2338 0.1182   0.375 0.2338 0.1182   0.375 0.2625 0.1125 LAYER lightturret_top
+QUAD ld_black 0.3 0.2912 0.1182   0.3 0.2625 0.1125   0.375 0.2625 0.1125   0.375 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black 0.375 0.4125 0.1031   0.3 0.4125 0.1031   0.3 0.3082 0.128   0.375 0.3082 0.128 LAYER lightturret_top
+QUAD ld_black 0.375 0.3082 0.128   0.3 0.3082 0.128   0.3 0.2912 0.1182   0.375 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black 0.3 0.3686 0.2644   0.375 0.3686 0.2644   0.375 0.3553 0.2584   0.3 0.3553 0.2584 LAYER lightturret_top
+QUAD ld_black 0.3 0.3741 0.279   0.375 0.3741 0.279   0.375 0.3686 0.2644   0.3 0.3686 0.2644 LAYER lightturret_top
+QUAD ld_black 0.3 0.3686 0.2936   0.375 0.3686 0.2936   0.375 0.3741 0.279   0.3 0.3741 0.279 LAYER lightturret_top
+QUAD ld_black 0.3 0.3686 0.2644   0.3 0.3553 0.2584   0.3 0.3686 0.2936   0.3 0.3741 0.279 LAYER lightturret_top
+QUAD ld_black 0.375 0.3686 0.2644   0.375 0.3741 0.279   0.375 0.3686 0.2936   0.375 0.3553 0.2584 LAYER lightturret_top
+QUAD ld_black 0.3 0.3082 0.247   0.3 0.3553 0.2584   0.375 0.3553 0.2584   0.375 0.3082 0.247 LAYER lightturret_top
+QUAD ld_black 0.3 0.3082 0.247   0.375 0.3082 0.247   0.375 0.2912 0.2568   0.3 0.2912 0.2568 LAYER lightturret_top
+QUAD ld_black 0.375 0.2912 0.2568   0.375 0.3082 0.247   0.375 0.3553 0.2584   0.375 0.2912 0.2625 LAYER lightturret_top
+QUAD ld_black 0.3 0.2912 0.2568   0.3 0.2912 0.2625   0.3 0.3553 0.2584   0.3 0.3082 0.247 LAYER lightturret_top
+QUAD ld_black 0.3 0.3199 0.3261   0.3 0.2625 0.3375   0.375 0.2625 0.3375   0.375 0.3199 0.3261 LAYER lightturret_top
+QUAD ld_black 0.3 0.3686 0.2936   0.3 0.3199 0.3261   0.375 0.3199 0.3261   0.375 0.3686 0.2936 LAYER lightturret_top
+QUAD ld_black -0.3 0.3199 0.3261   -0.375 0.3199 0.3261   -0.375 0.2625 0.3375   -0.3 0.2625 0.3375 LAYER lightturret_top
+QUAD ld_black -0.3 0.3686 0.2936   -0.375 0.3686 0.2936   -0.375 0.3199 0.3261   -0.3 0.3199 0.3261 LAYER lightturret_top
+TRI ld_black 0.375 0.2625 0.3375   0.375 0.3686 0.2936   0.375 0.3199 0.3261 LAYER lightturret_top
+TRI ld_black -0.375 0.2625 0.3375   -0.375 0.3199 0.3261   -0.375 0.3686 0.2936 LAYER lightturret_top
+TRI ld_black 0.3 0.2625 0.3375   0.3 0.3199 0.3261   0.3 0.3686 0.2936 LAYER lightturret_top
+TRI ld_black -0.3 0.2625 0.3375   -0.3 0.3686 0.2936   -0.3 0.3199 0.3261 LAYER lightturret_top
+TRI ld_black 0.375 0.2338 0.1182   0.375 0.1875 0.1125   0.375 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black 0.375 0.2095 0.1345   0.375 0.1875 0.1125   0.375 0.2338 0.1182 LAYER lightturret_top
+TRI ld_black 0.375 0.1932 0.1588   0.375 0.1875 0.1125   0.375 0.2095 0.1345 LAYER lightturret_top
+TRI ld_black 0.375 0.1875 0.1875   0.375 0.1875 0.1125   0.375 0.1932 0.1588 LAYER lightturret_top
+TRI ld_black 0.375 0.1932 0.2162   0.375 0.1875 0.2625   0.375 0.1875 0.1875 LAYER lightturret_top
+TRI ld_black 0.375 0.2095 0.2405   0.375 0.1875 0.2625   0.375 0.1932 0.2162 LAYER lightturret_top
+TRI ld_black 0.375 0.2338 0.2568   0.375 0.1875 0.2625   0.375 0.2095 0.2405 LAYER lightturret_top
+TRI ld_black 0.375 0.2625 0.2625   0.375 0.1875 0.2625   0.375 0.2338 0.2568 LAYER lightturret_top
+TRI ld_black 0.375 0.2912 0.1125   0.375 0.2912 0.1182   0.375 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black 0.3 0.2912 0.1125   0.3 0.2625 0.1125   0.3 0.2912 0.1182 LAYER lightturret_top
+TRI ld_black 0.375 0.2912 0.2625   0.375 0.2625 0.2625   0.375 0.2912 0.2568 LAYER lightturret_top
+TRI ld_black 0.3 0.2912 0.2625   0.3 0.2912 0.2568   0.3 0.2625 0.2625 LAYER lightturret_top
+TRI ld_black 0.3 0.2338 0.1182   0.3 0.2625 0.1125   0.3 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black 0.3 0.2095 0.1345   0.3 0.2338 0.1182   0.3 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black 0.3 0.1932 0.1588   0.3 0.2095 0.1345   0.3 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black 0.3 0.1875 0.1875   0.3 0.1932 0.1588   0.3 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black 0.3 0.1932 0.2162   0.3 0.1875 0.1875   0.3 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black 0.3 0.2095 0.2405   0.3 0.1932 0.2162   0.3 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black 0.3 0.2338 0.2568   0.3 0.2095 0.2405   0.3 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black 0.3 0.2625 0.2625   0.3 0.2338 0.2568   0.3 0.1875 0.2625 LAYER lightturret_top
+QUAD ld_black 0.375 0.2912 0.2625   0.375 0.3553 0.2584   0.375 0.3686 0.2936   0.375 0.2625 0.3375 LAYER lightturret_top
+QUAD ld_black 0.375 0.1875 0.2625   0.375 0.2912 0.2625   0.375 0.2625 0.3375   0.375 0.075 0.3375 LAYER lightturret_top
+QUAD ld_black 0.375 0 0.375   0.375 0 0   0.375 0.075 0.3375   0.375 0.075 0.375 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 0.3375   0.375 0 0   0.375 0.1875 0.1125   0.375 0.1875 0.2625 LAYER lightturret_top
+QUAD ld_black 0.375 0.2625 0.1125   0.375 0.1875 0.1125   0.375 0 0   0.375 0.4125 0 LAYER lightturret_top
+TRI ld_black 0.375 0.4125 0   0.375 0.2912 0.1125   0.375 0.2625 0.1125 LAYER lightturret_top
+QUAD ld_black 0.375 0.2912 0.1125   0.375 0.4125 0   0.375 0.4125 0.1031   0.375 0.2912 0.1182 LAYER lightturret_top
+TRI ld_black 0.375 0.4125 0.1031   0.375 0.3082 0.128   0.375 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black 0.3 0.2625 0.3375   0.3 0.2912 0.2625   0.3 0.1875 0.2625   0.3 0.15 0.3375 LAYER lightturret_top
+QUAD ld_black 0.3 0.3686 0.2936   0.3 0.3553 0.2584   0.3 0.2912 0.2625   0.3 0.2625 0.3375 LAYER lightturret_top
+QUAD ld_black 0.3 0.1875 0.1125   0.3 0.15 0.0563   0.3 0.15 0.3375   0.3 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black 0.3 0.2912 0.1182   0.3 0.3082 0.128   0.3 0.4125 0.1031 LAYER lightturret_top
+QUAD ld_black 0.3 0.4125 0.1031   0.3 0.4125 0.0563   0.3 0.2912 0.1125   0.3 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black 0.3 0.15 0.0563   0.3 0.2625 0.1125   0.3 0.2912 0.1125   0.3 0.4125 0.0563 LAYER lightturret_top
+TRI ld_black 0.3 0.15 0.0563   0.3 0.1875 0.1125   0.3 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black -0.3 0.2338 0.1182   -0.3 0.1875 0.1125   -0.3 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black -0.3 0.2095 0.1345   -0.3 0.1875 0.1125   -0.3 0.2338 0.1182 LAYER lightturret_top
+TRI ld_black -0.3 0.1932 0.1588   -0.3 0.1875 0.1125   -0.3 0.2095 0.1345 LAYER lightturret_top
+TRI ld_black -0.3 0.1875 0.1875   -0.3 0.1875 0.1125   -0.3 0.1932 0.1588 LAYER lightturret_top
+TRI ld_black -0.3 0.1932 0.2162   -0.3 0.1875 0.2625   -0.3 0.1875 0.1875 LAYER lightturret_top
+TRI ld_black -0.3 0.2095 0.2405   -0.3 0.1875 0.2625   -0.3 0.1932 0.2162 LAYER lightturret_top
+TRI ld_black -0.3 0.2338 0.2568   -0.3 0.1875 0.2625   -0.3 0.2095 0.2405 LAYER lightturret_top
+TRI ld_black -0.3 0.2625 0.2625   -0.3 0.1875 0.2625   -0.3 0.2338 0.2568 LAYER lightturret_top
+QUAD ld_black -0.3 0.15 0.3375   -0.3 0.15 0.0563   -0.3 0.1875 0.1125   -0.3 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black -0.375 0.2338 0.1182   -0.375 0.2625 0.1125   -0.375 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black -0.375 0.2095 0.1345   -0.375 0.2338 0.1182   -0.375 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black -0.375 0.1932 0.1588   -0.375 0.2095 0.1345   -0.375 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black -0.375 0.1875 0.1875   -0.375 0.1932 0.1588   -0.375 0.1875 0.1125 LAYER lightturret_top
+TRI ld_black -0.375 0.1932 0.2162   -0.375 0.1875 0.1875   -0.375 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black -0.375 0.2095 0.2405   -0.375 0.1932 0.2162   -0.375 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black -0.375 0.2338 0.2568   -0.375 0.2095 0.2405   -0.375 0.1875 0.2625 LAYER lightturret_top
+TRI ld_black -0.375 0.2625 0.2625   -0.375 0.2338 0.2568   -0.375 0.1875 0.2625 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 0.3375   -0.375 0 0   -0.375 0 0.375   -0.375 0.075 0.375 LAYER lightturret_top
+QUAD ld_black -0.375 0.1875 0.1125   -0.375 0 0   -0.375 0.075 0.3375   -0.375 0.1875 0.2625 LAYER lightturret_top
+QUAD ld_black -0.3 0.4125 0.1031   -0.3 0.4125 0.0563   -0.375 0.4125 0   -0.375 0.4125 0.1031 LAYER lightturret_top
+QUAD ld_black -0.3 0.1932 0.2162   -0.3 0.1875 0.1875   -0.375 0.1875 0.1875   -0.375 0.1932 0.2162 LAYER lightturret_top
+QUAD ld_black -0.3 0.2095 0.2405   -0.3 0.1932 0.2162   -0.375 0.1932 0.2162   -0.375 0.2095 0.2405 LAYER lightturret_top
+QUAD ld_black -0.3 0.2338 0.2568   -0.3 0.2095 0.2405   -0.375 0.2095 0.2405   -0.375 0.2338 0.2568 LAYER lightturret_top
+QUAD ld_black -0.3 0.2625 0.2625   -0.3 0.2338 0.2568   -0.375 0.2338 0.2568   -0.375 0.2625 0.2625 LAYER lightturret_top
+QUAD ld_black -0.3 0.2912 0.2568   -0.3 0.2625 0.2625   -0.375 0.2625 0.2625   -0.375 0.2912 0.2568 LAYER lightturret_top
+QUAD ld_black -0.3 0.1932 0.1588   -0.375 0.1932 0.1588   -0.375 0.1875 0.1875   -0.3 0.1875 0.1875 LAYER lightturret_top
+QUAD ld_black -0.3 0.2095 0.1345   -0.375 0.2095 0.1345   -0.375 0.1932 0.1588   -0.3 0.1932 0.1588 LAYER lightturret_top
+QUAD ld_black -0.3 0.2338 0.1182   -0.375 0.2338 0.1182   -0.375 0.2095 0.1345   -0.3 0.2095 0.1345 LAYER lightturret_top
+QUAD ld_black -0.3 0.2625 0.1125   -0.375 0.2625 0.1125   -0.375 0.2338 0.1182   -0.3 0.2338 0.1182 LAYER lightturret_top
+QUAD ld_black -0.3 0.2912 0.1182   -0.375 0.2912 0.1182   -0.375 0.2625 0.1125   -0.3 0.2625 0.1125 LAYER lightturret_top
+QUAD ld_black -0.3 0.3082 0.128   -0.3 0.4125 0.1031   -0.375 0.4125 0.1031   -0.375 0.3082 0.128 LAYER lightturret_top
+QUAD ld_black -0.375 0.2912 0.1182   -0.3 0.2912 0.1182   -0.3 0.3082 0.128   -0.375 0.3082 0.128 LAYER lightturret_top
+QUAD ld_black -0.3 0.3686 0.2644   -0.3 0.3553 0.2584   -0.375 0.3553 0.2584   -0.375 0.3686 0.2644 LAYER lightturret_top
+QUAD ld_black -0.3 0.3741 0.279   -0.3 0.3686 0.2644   -0.375 0.3686 0.2644   -0.375 0.3741 0.279 LAYER lightturret_top
+QUAD ld_black -0.3 0.3686 0.2936   -0.3 0.3741 0.279   -0.375 0.3741 0.279   -0.375 0.3686 0.2936 LAYER lightturret_top
+QUAD ld_black -0.3 0.3686 0.2644   -0.3 0.3741 0.279   -0.3 0.3686 0.2936   -0.3 0.3553 0.2584 LAYER lightturret_top
+QUAD ld_black -0.375 0.3686 0.2644   -0.375 0.3553 0.2584   -0.375 0.3686 0.2936   -0.375 0.3741 0.279 LAYER lightturret_top
+QUAD ld_black -0.375 0.3082 0.247   -0.375 0.3553 0.2584   -0.3 0.3553 0.2584   -0.3 0.3082 0.247 LAYER lightturret_top
+QUAD ld_black -0.3 0.2912 0.2568   -0.375 0.2912 0.2568   -0.375 0.3082 0.247   -0.3 0.3082 0.247 LAYER lightturret_top
+QUAD ld_black -0.375 0.3553 0.2584   -0.375 0.3082 0.247   -0.375 0.2912 0.2568   -0.375 0.2912 0.2625 LAYER lightturret_top
+QUAD ld_black -0.3 0.3553 0.2584   -0.3 0.2912 0.2625   -0.3 0.2912 0.2568   -0.3 0.3082 0.247 LAYER lightturret_top
+TRI ld_black -0.375 0.2912 0.1125   -0.375 0.2625 0.1125   -0.375 0.2912 0.1182 LAYER lightturret_top
+TRI ld_black -0.3 0.2912 0.1125   -0.3 0.2912 0.1182   -0.3 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black -0.375 0.2912 0.2625   -0.375 0.2912 0.2568   -0.375 0.2625 0.2625 LAYER lightturret_top
+TRI ld_black -0.3 0.2912 0.2625   -0.3 0.2625 0.2625   -0.3 0.2912 0.2568 LAYER lightturret_top
+QUAD ld_black -0.375 0.2912 0.2625   -0.375 0.2625 0.3375   -0.375 0.3686 0.2936   -0.375 0.3553 0.2584 LAYER lightturret_top
+QUAD ld_black -0.375 0.2625 0.3375   -0.375 0.2912 0.2625   -0.375 0.1875 0.2625   -0.375 0.075 0.3375 LAYER lightturret_top
+QUAD ld_black -0.375 0 0   -0.375 0.1875 0.1125   -0.375 0.2625 0.1125   -0.375 0.4125 0 LAYER lightturret_top
+TRI ld_black -0.375 0.2912 0.1125   -0.375 0.4125 0   -0.375 0.2625 0.1125 LAYER lightturret_top
+QUAD ld_black -0.375 0.4125 0.1031   -0.375 0.4125 0   -0.375 0.2912 0.1125   -0.375 0.2912 0.1182 LAYER lightturret_top
+TRI ld_black -0.375 0.3082 0.128   -0.375 0.4125 0.1031   -0.375 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black -0.3 0.1875 0.2625   -0.3 0.2912 0.2625   -0.3 0.2625 0.3375   -0.3 0.15 0.3375 LAYER lightturret_top
+QUAD ld_black -0.3 0.3686 0.2936   -0.3 0.2625 0.3375   -0.3 0.2912 0.2625   -0.3 0.3553 0.2584 LAYER lightturret_top
+TRI ld_black -0.3 0.3082 0.128   -0.3 0.2912 0.1182   -0.3 0.4125 0.1031 LAYER lightturret_top
+QUAD ld_black -0.3 0.2912 0.1125   -0.3 0.4125 0.0563   -0.3 0.4125 0.1031   -0.3 0.2912 0.1182 LAYER lightturret_top
+QUAD ld_black -0.3 0.2912 0.1125   -0.3 0.2625 0.1125   -0.3 0.15 0.0563   -0.3 0.4125 0.0563 LAYER lightturret_top
+TRI ld_black -0.3 0.1875 0.1125   -0.3 0.15 0.0563   -0.3 0.2625 0.1125 LAYER lightturret_top
+TRI ld_black -0.4181 0.2711 -0.4789   -0.4181 0.2625 -0.4789   -0.375 0.2625 -0.4875 LAYER lightturret_top
+QUAD ld_black -0.4181 0.2711 -0.4789   -0.4545 0.2955 -0.4545   -0.4545 0.2625 -0.4545   -0.4181 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black -0.4545 0.2955 -0.4545   -0.4789 0.3319 -0.4181   -0.4789 0.2625 -0.4181   -0.4545 0.2625 -0.4545 LAYER lightturret_top
+QUAD ld_black -0.4789 0.3319 -0.4181   -0.4875 0.375 -0.375   -0.4875 0.2625 -0.375   -0.4789 0.2625 -0.4181 LAYER lightturret_top
+TRI ld_black -0.3319 0.2711 -0.4789   -0.375 0.2625 -0.4875   -0.3319 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black -0.3319 0.2711 -0.4789   -0.3319 0.2625 -0.4789   -0.2955 0.2625 -0.4545   -0.2955 0.2955 -0.4545 LAYER lightturret_top
+QUAD ld_black -0.2955 0.2955 -0.4545   -0.2955 0.2625 -0.4545   -0.2711 0.2625 -0.4181   -0.2711 0.3319 -0.4181 LAYER lightturret_top
+QUAD ld_black -0.2711 0.3319 -0.4181   -0.2711 0.2625 -0.4181   -0.2625 0.2625 -0.375   -0.2625 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black -0.4789 0.075 -0.3319   -0.4875 0.075 -0.375   -0.4875 0.375 -0.375   -0.4789 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black -0.4545 0.075 -0.2955   -0.4789 0.075 -0.3319   -0.4789 0.375 -0.3319   -0.4545 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black -0.4181 0.075 -0.2711   -0.4545 0.075 -0.2955   -0.4545 0.375 -0.2955   -0.4181 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 -0.2625   -0.4181 0.075 -0.2711   -0.4181 0.375 -0.2711   -0.375 0.375 -0.2625 LAYER lightturret_top
+QUAD ld_black -0.3319 0.075 -0.2711   -0.375 0.075 -0.2625   -0.375 0.375 -0.2625   -0.3319 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black -0.2955 0.075 -0.2955   -0.3319 0.075 -0.2711   -0.3319 0.375 -0.2711   -0.2955 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black -0.2711 0.075 -0.3319   -0.2955 0.075 -0.2955   -0.2955 0.375 -0.2955   -0.2711 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black -0.2625 0.075 -0.375   -0.2711 0.075 -0.3319   -0.2711 0.375 -0.3319   -0.2625 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black -0.4789 0.075 -0.4181   -0.4789 0.2625 -0.4181   -0.4875 0.2625 -0.375   -0.4875 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black -0.4545 0.075 -0.4545   -0.4545 0.2625 -0.4545   -0.4789 0.2625 -0.4181   -0.4789 0.075 -0.4181 LAYER lightturret_top
+QUAD ld_black -0.4181 0.075 -0.4789   -0.4181 0.2625 -0.4789   -0.4545 0.2625 -0.4545   -0.4545 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 -0.4875   -0.375 0.2625 -0.4875   -0.4181 0.2625 -0.4789   -0.4181 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black -0.3319 0.075 -0.4789   -0.3319 0.2625 -0.4789   -0.375 0.2625 -0.4875   -0.375 0.075 -0.4875 LAYER lightturret_top
+QUAD ld_black -0.2955 0.075 -0.4545   -0.2955 0.2625 -0.4545   -0.3319 0.2625 -0.4789   -0.3319 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black -0.2711 0.075 -0.4181   -0.2711 0.2625 -0.4181   -0.2955 0.2625 -0.4545   -0.2955 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black -0.2625 0.075 -0.375   -0.2625 0.2625 -0.375   -0.2711 0.2625 -0.4181   -0.2711 0.075 -0.4181 LAYER lightturret_top
+TRI ld_black -0.4324 0.2364 -0.5136   -0.375 0.225 -0.525   -0.4324 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black -0.4324 0.2364 -0.5136   -0.4324 0.225 -0.5136   -0.4811 0.225 -0.4811   -0.4811 0.2689 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.4811 0.2689 -0.4811   -0.4811 0.225 -0.4811   -0.5136 0.225 -0.4324   -0.5136 0.3176 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.5136 0.3176 -0.4324   -0.5136 0.225 -0.4324   -0.525 0.225 -0.375   -0.525 0.375 -0.375 LAYER lightturret_top
+TRI ld_black -0.3176 0.2364 -0.5136   -0.3176 0.225 -0.5136   -0.375 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black -0.3176 0.2364 -0.5136   -0.2689 0.2689 -0.4811   -0.2689 0.225 -0.4811   -0.3176 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black -0.2689 0.2689 -0.4811   -0.2364 0.3176 -0.4324   -0.2364 0.225 -0.4324   -0.2689 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.2364 0.3176 -0.4324   -0.225 0.375 -0.375   -0.225 0.225 -0.375   -0.2364 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.5136 0.075 -0.3176   -0.5136 0.375 -0.3176   -0.525 0.375 -0.375   -0.525 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black -0.4811 0.075 -0.2689   -0.4811 0.375 -0.2689   -0.5136 0.375 -0.3176   -0.5136 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black -0.4324 0.075 -0.2364   -0.4324 0.375 -0.2364   -0.4811 0.375 -0.2689   -0.4811 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 -0.225   -0.375 0.375 -0.225   -0.4324 0.375 -0.2364   -0.4324 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black -0.3176 0.075 -0.2364   -0.3176 0.375 -0.2364   -0.375 0.375 -0.225   -0.375 0.075 -0.225 LAYER lightturret_top
+QUAD ld_black -0.2689 0.075 -0.2689   -0.2689 0.375 -0.2689   -0.3176 0.375 -0.2364   -0.3176 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black -0.2364 0.075 -0.3176   -0.2364 0.375 -0.3176   -0.2689 0.375 -0.2689   -0.2689 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black -0.225 0.075 -0.375   -0.225 0.375 -0.375   -0.2364 0.375 -0.3176   -0.2364 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black -0.5136 0.075 -0.4324   -0.525 0.075 -0.375   -0.525 0.225 -0.375   -0.5136 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.4811 0.075 -0.4811   -0.5136 0.075 -0.4324   -0.5136 0.225 -0.4324   -0.4811 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.4324 0.075 -0.5136   -0.4811 0.075 -0.4811   -0.4811 0.225 -0.4811   -0.4324 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 -0.525   -0.4324 0.075 -0.5136   -0.4324 0.225 -0.5136   -0.375 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black -0.3176 0.075 -0.5136   -0.375 0.075 -0.525   -0.375 0.225 -0.525   -0.3176 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black -0.2689 0.075 -0.4811   -0.3176 0.075 -0.5136   -0.3176 0.225 -0.5136   -0.2689 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.2364 0.075 -0.4324   -0.2689 0.075 -0.4811   -0.2689 0.225 -0.4811   -0.2364 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.225 0.075 -0.375   -0.2364 0.075 -0.4324   -0.2364 0.225 -0.4324   -0.225 0.225 -0.375 LAYER lightturret_top
+TRI ld_black 0.3319 0.2711 -0.4789   0.3319 0.2625 -0.4789   0.375 0.2625 -0.4875 LAYER lightturret_top
+QUAD ld_black 0.3319 0.2711 -0.4789   0.2955 0.2955 -0.4545   0.2955 0.2625 -0.4545   0.3319 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.2955 0.2955 -0.4545   0.2711 0.3319 -0.4181   0.2711 0.2625 -0.4181   0.2955 0.2625 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.2711 0.3319 -0.4181   0.2625 0.375 -0.375   0.2625 0.2625 -0.375   0.2711 0.2625 -0.4181 LAYER lightturret_top
+TRI ld_black 0.4181 0.2711 -0.4789   0.375 0.2625 -0.4875   0.4181 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.4181 0.2711 -0.4789   0.4181 0.2625 -0.4789   0.4545 0.2625 -0.4545   0.4545 0.2955 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.4545 0.2955 -0.4545   0.4545 0.2625 -0.4545   0.4789 0.2625 -0.4181   0.4789 0.3319 -0.4181 LAYER lightturret_top
+QUAD ld_black 0.4789 0.3319 -0.4181   0.4789 0.2625 -0.4181   0.4875 0.2625 -0.375   0.4875 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black 0.2711 0.075 -0.3319   0.2625 0.075 -0.375   0.2625 0.375 -0.375   0.2711 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black 0.2955 0.075 -0.2955   0.2711 0.075 -0.3319   0.2711 0.375 -0.3319   0.2955 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black 0.3319 0.075 -0.2711   0.2955 0.075 -0.2955   0.2955 0.375 -0.2955   0.3319 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 -0.2625   0.3319 0.075 -0.2711   0.3319 0.375 -0.2711   0.375 0.375 -0.2625 LAYER lightturret_top
+QUAD ld_black 0.4181 0.075 -0.2711   0.375 0.075 -0.2625   0.375 0.375 -0.2625   0.4181 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black 0.4545 0.075 -0.2955   0.4181 0.075 -0.2711   0.4181 0.375 -0.2711   0.4545 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black 0.4789 0.075 -0.3319   0.4545 0.075 -0.2955   0.4545 0.375 -0.2955   0.4789 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black 0.4875 0.075 -0.375   0.4789 0.075 -0.3319   0.4789 0.375 -0.3319   0.4875 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black 0.2711 0.075 -0.4181   0.2711 0.2625 -0.4181   0.2625 0.2625 -0.375   0.2625 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black 0.2955 0.075 -0.4545   0.2955 0.2625 -0.4545   0.2711 0.2625 -0.4181   0.2711 0.075 -0.4181 LAYER lightturret_top
+QUAD ld_black 0.3319 0.075 -0.4789   0.3319 0.2625 -0.4789   0.2955 0.2625 -0.4545   0.2955 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 -0.4875   0.375 0.2625 -0.4875   0.3319 0.2625 -0.4789   0.3319 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.4181 0.075 -0.4789   0.4181 0.2625 -0.4789   0.375 0.2625 -0.4875   0.375 0.075 -0.4875 LAYER lightturret_top
+QUAD ld_black 0.4545 0.075 -0.4545   0.4545 0.2625 -0.4545   0.4181 0.2625 -0.4789   0.4181 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.4789 0.075 -0.4181   0.4789 0.2625 -0.4181   0.4545 0.2625 -0.4545   0.4545 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.4875 0.075 -0.375   0.4875 0.2625 -0.375   0.4789 0.2625 -0.4181   0.4789 0.075 -0.4181 LAYER lightturret_top
+TRI ld_black 0.3176 0.2364 -0.5136   0.375 0.225 -0.525   0.3176 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.3176 0.2364 -0.5136   0.3176 0.225 -0.5136   0.2689 0.225 -0.4811   0.2689 0.2689 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.2689 0.2689 -0.4811   0.2689 0.225 -0.4811   0.2364 0.225 -0.4324   0.2364 0.3176 -0.4324 LAYER lightturret_top
+QUAD ld_black 0.2364 0.3176 -0.4324   0.2364 0.225 -0.4324   0.225 0.225 -0.375   0.225 0.375 -0.375 LAYER lightturret_top
+TRI ld_black 0.4324 0.2364 -0.5136   0.4324 0.225 -0.5136   0.375 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black 0.4324 0.2364 -0.5136   0.4811 0.2689 -0.4811   0.4811 0.225 -0.4811   0.4324 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.4811 0.2689 -0.4811   0.5136 0.3176 -0.4324   0.5136 0.225 -0.4324   0.4811 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.5136 0.3176 -0.4324   0.525 0.375 -0.375   0.525 0.225 -0.375   0.5136 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black 0.2364 0.075 -0.3176   0.2364 0.375 -0.3176   0.225 0.375 -0.375   0.225 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black 0.2689 0.075 -0.2689   0.2689 0.375 -0.2689   0.2364 0.375 -0.3176   0.2364 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black 0.3176 0.075 -0.2364   0.3176 0.375 -0.2364   0.2689 0.375 -0.2689   0.2689 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 -0.225   0.375 0.375 -0.225   0.3176 0.375 -0.2364   0.3176 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black 0.4324 0.075 -0.2364   0.4324 0.375 -0.2364   0.375 0.375 -0.225   0.375 0.075 -0.225 LAYER lightturret_top
+QUAD ld_black 0.4811 0.075 -0.2689   0.4811 0.375 -0.2689   0.4324 0.375 -0.2364   0.4324 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black 0.5136 0.075 -0.3176   0.5136 0.375 -0.3176   0.4811 0.375 -0.2689   0.4811 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black 0.525 0.075 -0.375   0.525 0.375 -0.375   0.5136 0.375 -0.3176   0.5136 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black 0.2364 0.075 -0.4324   0.225 0.075 -0.375   0.225 0.225 -0.375   0.2364 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black 0.2689 0.075 -0.4811   0.2364 0.075 -0.4324   0.2364 0.225 -0.4324   0.2689 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.3176 0.075 -0.5136   0.2689 0.075 -0.4811   0.2689 0.225 -0.4811   0.3176 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 -0.525   0.3176 0.075 -0.5136   0.3176 0.225 -0.5136   0.375 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black 0.4324 0.075 -0.5136   0.375 0.075 -0.525   0.375 0.225 -0.525   0.4324 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.4811 0.075 -0.4811   0.4324 0.075 -0.5136   0.4324 0.225 -0.5136   0.4811 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.5136 0.075 -0.4324   0.4811 0.075 -0.4811   0.4811 0.225 -0.4811   0.5136 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black 0.525 0.075 -0.375   0.5136 0.075 -0.4324   0.5136 0.225 -0.4324   0.525 0.225 -0.375 LAYER lightturret_top
+TRI ld_black -0.0431 0.2711 -0.4789   -0.0431 0.2625 -0.4789   0 0.2625 -0.4875 LAYER lightturret_top
+QUAD ld_black -0.0431 0.2711 -0.4789   -0.0795 0.2955 -0.4545   -0.0795 0.2625 -0.4545   -0.0431 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black -0.0795 0.2955 -0.4545   -0.1039 0.3319 -0.4181   -0.1039 0.2625 -0.4181   -0.0795 0.2625 -0.4545 LAYER lightturret_top
+QUAD ld_black -0.1039 0.3319 -0.4181   -0.1125 0.375 -0.375   -0.1125 0.2625 -0.375   -0.1039 0.2625 -0.4181 LAYER lightturret_top
+TRI ld_black 0.0431 0.2711 -0.4789   0 0.2625 -0.4875   0.0431 0.2625 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.0431 0.2711 -0.4789   0.0431 0.2625 -0.4789   0.0795 0.2625 -0.4545   0.0795 0.2955 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.0795 0.2955 -0.4545   0.0795 0.2625 -0.4545   0.1039 0.2625 -0.4181   0.1039 0.3319 -0.4181 LAYER lightturret_top
+QUAD ld_black 0.1039 0.3319 -0.4181   0.1039 0.2625 -0.4181   0.1125 0.2625 -0.375   0.1125 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black -0.1039 0.075 -0.3319   -0.1125 0.075 -0.375   -0.1125 0.375 -0.375   -0.1039 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black -0.0795 0.075 -0.2955   -0.1039 0.075 -0.3319   -0.1039 0.375 -0.3319   -0.0795 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black -0.0431 0.075 -0.2711   -0.0795 0.075 -0.2955   -0.0795 0.375 -0.2955   -0.0431 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black 0 0.075 -0.2625   -0.0431 0.075 -0.2711   -0.0431 0.375 -0.2711   0 0.375 -0.2625 LAYER lightturret_top
+QUAD ld_black 0.0431 0.075 -0.2711   0 0.075 -0.2625   0 0.375 -0.2625   0.0431 0.375 -0.2711 LAYER lightturret_top
+QUAD ld_black 0.0795 0.075 -0.2955   0.0431 0.075 -0.2711   0.0431 0.375 -0.2711   0.0795 0.375 -0.2955 LAYER lightturret_top
+QUAD ld_black 0.1039 0.075 -0.3319   0.0795 0.075 -0.2955   0.0795 0.375 -0.2955   0.1039 0.375 -0.3319 LAYER lightturret_top
+QUAD ld_black 0.1125 0.075 -0.375   0.1039 0.075 -0.3319   0.1039 0.375 -0.3319   0.1125 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black -0.1039 0.075 -0.4181   -0.1039 0.2625 -0.4181   -0.1125 0.2625 -0.375   -0.1125 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black -0.0795 0.075 -0.4545   -0.0795 0.2625 -0.4545   -0.1039 0.2625 -0.4181   -0.1039 0.075 -0.4181 LAYER lightturret_top
+QUAD ld_black -0.0431 0.075 -0.4789   -0.0431 0.2625 -0.4789   -0.0795 0.2625 -0.4545   -0.0795 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black 0 0.075 -0.4875   0 0.2625 -0.4875   -0.0431 0.2625 -0.4789   -0.0431 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.0431 0.075 -0.4789   0.0431 0.2625 -0.4789   0 0.2625 -0.4875   0 0.075 -0.4875 LAYER lightturret_top
+QUAD ld_black 0.0795 0.075 -0.4545   0.0795 0.2625 -0.4545   0.0431 0.2625 -0.4789   0.0431 0.075 -0.4789 LAYER lightturret_top
+QUAD ld_black 0.1039 0.075 -0.4181   0.1039 0.2625 -0.4181   0.0795 0.2625 -0.4545   0.0795 0.075 -0.4545 LAYER lightturret_top
+QUAD ld_black 0.1125 0.075 -0.375   0.1125 0.2625 -0.375   0.1039 0.2625 -0.4181   0.1039 0.075 -0.4181 LAYER lightturret_top
+TRI ld_black -0.0574 0.2364 -0.5136   0 0.225 -0.525   -0.0574 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black -0.0574 0.2364 -0.5136   -0.0574 0.225 -0.5136   -0.1061 0.225 -0.4811   -0.1061 0.2689 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.1061 0.2689 -0.4811   -0.1061 0.225 -0.4811   -0.1386 0.225 -0.4324   -0.1386 0.3176 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.1386 0.3176 -0.4324   -0.1386 0.225 -0.4324   -0.15 0.225 -0.375   -0.15 0.375 -0.375 LAYER lightturret_top
+TRI ld_black 0.0574 0.2364 -0.5136   0.0574 0.225 -0.5136   0 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black 0.0574 0.2364 -0.5136   0.1061 0.2689 -0.4811   0.1061 0.225 -0.4811   0.0574 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.1061 0.2689 -0.4811   0.1386 0.3176 -0.4324   0.1386 0.225 -0.4324   0.1061 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.1386 0.3176 -0.4324   0.15 0.375 -0.375   0.15 0.225 -0.375   0.1386 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.1386 0.075 -0.3176   -0.1386 0.375 -0.3176   -0.15 0.375 -0.375   -0.15 0.075 -0.375 LAYER lightturret_top
+QUAD ld_black -0.1061 0.075 -0.2689   -0.1061 0.375 -0.2689   -0.1386 0.375 -0.3176   -0.1386 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black -0.0574 0.075 -0.2364   -0.0574 0.375 -0.2364   -0.1061 0.375 -0.2689   -0.1061 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black 0 0.075 -0.225   0 0.375 -0.225   -0.0574 0.375 -0.2364   -0.0574 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black 0.0574 0.075 -0.2364   0.0574 0.375 -0.2364   0 0.375 -0.225   0 0.075 -0.225 LAYER lightturret_top
+QUAD ld_black 0.1061 0.075 -0.2689   0.1061 0.375 -0.2689   0.0574 0.375 -0.2364   0.0574 0.075 -0.2364 LAYER lightturret_top
+QUAD ld_black 0.1386 0.075 -0.3176   0.1386 0.375 -0.3176   0.1061 0.375 -0.2689   0.1061 0.075 -0.2689 LAYER lightturret_top
+QUAD ld_black 0.15 0.075 -0.375   0.15 0.375 -0.375   0.1386 0.375 -0.3176   0.1386 0.075 -0.3176 LAYER lightturret_top
+QUAD ld_black -0.1386 0.075 -0.4324   -0.15 0.075 -0.375   -0.15 0.225 -0.375   -0.1386 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black -0.1061 0.075 -0.4811   -0.1386 0.075 -0.4324   -0.1386 0.225 -0.4324   -0.1061 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black -0.0574 0.075 -0.5136   -0.1061 0.075 -0.4811   -0.1061 0.225 -0.4811   -0.0574 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0 0.075 -0.525   -0.0574 0.075 -0.5136   -0.0574 0.225 -0.5136   0 0.225 -0.525 LAYER lightturret_top
+QUAD ld_black 0.0574 0.075 -0.5136   0 0.075 -0.525   0 0.225 -0.525   0.0574 0.225 -0.5136 LAYER lightturret_top
+QUAD ld_black 0.1061 0.075 -0.4811   0.0574 0.075 -0.5136   0.0574 0.225 -0.5136   0.1061 0.225 -0.4811 LAYER lightturret_top
+QUAD ld_black 0.1386 0.075 -0.4324   0.1061 0.075 -0.4811   0.1061 0.225 -0.4811   0.1386 0.225 -0.4324 LAYER lightturret_top
+QUAD ld_black 0.15 0.075 -0.375   0.1386 0.075 -0.4324   0.1386 0.225 -0.4324   0.15 0.225 -0.375 LAYER lightturret_top
+QUAD ld_black -0.75 0 0   -0.675 0 -0.075   0.675 0 -0.075   0.75 0 0 LAYER lightturret_top
+QUAD ld_black 0.75 0 0   0.675 0 -0.075   0.675 0 -0.675   0.75 0 -0.75 LAYER lightturret_top
+QUAD ld_black 0.75 0 -0.75   0.675 0 -0.675   -0.675 0 -0.675   -0.75 0 -0.75 LAYER lightturret_top
+QUAD ld_black -0.75 0 -0.75   -0.675 0 -0.675   -0.675 0 -0.075   -0.75 0 0 LAYER lightturret_top
+QUAD ld_black -0.675 0.375 -0.075   -0.675 0.375 -0.375   0.675 0.375 -0.375   0.675 0.375 -0.075 LAYER lightturret_top
+QUAD ld_black -0.75 0.45 0   0.75 0.45 0   0.75 0.45 -0.375   -0.75 0.45 -0.375 LAYER lightturret_top
+QUAD ld_black -0.75 0 0   0.75 0 0   0.75 0.45 0   -0.75 0.45 0 LAYER lightturret_top
+QUAD ld_black -0.675 0 -0.075   -0.675 0.375 -0.075   0.675 0.375 -0.075   0.675 0 -0.075 LAYER lightturret_top
+QUAD ld_black -0.675 0 -0.675   0.675 0 -0.675   0.675 0.075 -0.675   -0.675 0.075 -0.675 LAYER lightturret_top
+QUAD ld_black -0.75 0 -0.75   -0.75 0.075 -0.75   0.75 0.075 -0.75   0.75 0 -0.75 LAYER lightturret_top
+QUAD ld_black -0.75 0 0   -0.75 0.45 0   -0.75 0.075 -0.75   -0.75 0 -0.75 LAYER lightturret_top
+TRI ld_black -0.75 0.45 0   -0.75 0.45 -0.375   -0.75 0.075 -0.75 LAYER lightturret_top
+QUAD ld_black -0.675 0 -0.075   -0.675 0 -0.675   -0.675 0.075 -0.675   -0.675 0.375 -0.075 LAYER lightturret_top
+TRI ld_black -0.675 0.375 -0.075   -0.675 0.075 -0.675   -0.675 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black 0.675 0 -0.075   0.675 0.375 -0.075   0.675 0.075 -0.675   0.675 0 -0.675 LAYER lightturret_top
+TRI ld_black 0.675 0.375 -0.075   0.675 0.375 -0.375   0.675 0.075 -0.675 LAYER lightturret_top
+QUAD ld_black 0.75 0 0   0.75 0 -0.75   0.75 0.075 -0.75   0.75 0.45 0 LAYER lightturret_top
+TRI ld_black 0.75 0.45 0   0.75 0.075 -0.75   0.75 0.45 -0.375 LAYER lightturret_top
+QUAD ld_black -0.675 0.075 -0.675   0.675 0.075 -0.675   0.675 0.375 -0.375   -0.675 0.375 -0.375 LAYER lightturret_top
+QUAD ld_black -0.75 0.075 -0.75   -0.75 0.45 -0.375   0.75 0.45 -0.375   0.75 0.075 -0.75 LAYER lightturret_top
+TRI ld_black -0.5338 0.3057 0.4443   -0.5625 0.3 0.45   -0.5338 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black -0.5338 0.3057 0.4443   -0.5338 0.3 0.4443   -0.5095 0.3 0.428   -0.5095 0.322 0.428 LAYER lightturret_top
+QUAD ld_black -0.5095 0.322 0.428   -0.5095 0.3 0.428   -0.4932 0.3 0.4037   -0.4932 0.3463 0.4037 LAYER lightturret_top
+QUAD ld_black -0.4932 0.3463 0.4037   -0.4932 0.3 0.4037   -0.4875 0.3 0.375   -0.4875 0.375 0.375 LAYER lightturret_top
+TRI ld_black -0.5912 0.3057 0.4443   -0.5912 0.3 0.4443   -0.5625 0.3 0.45 LAYER lightturret_top
+QUAD ld_black -0.5912 0.3057 0.4443   -0.6155 0.322 0.428   -0.6155 0.3 0.428   -0.5912 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black -0.6155 0.322 0.428   -0.6318 0.3463 0.4037   -0.6318 0.3 0.4037   -0.6155 0.3 0.428 LAYER lightturret_top
+QUAD ld_black -0.6318 0.3463 0.4037   -0.6375 0.375 0.375   -0.6375 0.3 0.375   -0.6318 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black -0.4932 0.075 0.3463   -0.4932 0.375 0.3463   -0.4875 0.375 0.375   -0.4875 0.075 0.375 LAYER lightturret_top
+QUAD ld_black -0.5095 0.075 0.322   -0.5095 0.375 0.322   -0.4932 0.375 0.3463   -0.4932 0.075 0.3463 LAYER lightturret_top
+QUAD ld_black -0.5338 0.075 0.3057   -0.5338 0.375 0.3057   -0.5095 0.375 0.322   -0.5095 0.075 0.322 LAYER lightturret_top
+QUAD ld_black -0.5625 0.075 0.3   -0.5625 0.375 0.3   -0.5338 0.375 0.3057   -0.5338 0.075 0.3057 LAYER lightturret_top
+QUAD ld_black -0.5912 0.075 0.3057   -0.5912 0.375 0.3057   -0.5625 0.375 0.3   -0.5625 0.075 0.3 LAYER lightturret_top
+QUAD ld_black -0.6155 0.075 0.322   -0.6155 0.375 0.322   -0.5912 0.375 0.3057   -0.5912 0.075 0.3057 LAYER lightturret_top
+QUAD ld_black -0.6318 0.075 0.3463   -0.6318 0.375 0.3463   -0.6155 0.375 0.322   -0.6155 0.075 0.322 LAYER lightturret_top
+QUAD ld_black -0.6375 0.075 0.375   -0.6375 0.375 0.375   -0.6318 0.375 0.3463   -0.6318 0.075 0.3463 LAYER lightturret_top
+QUAD ld_black -0.4932 0.075 0.4037   -0.4875 0.075 0.375   -0.4875 0.3 0.375   -0.4932 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black -0.5095 0.075 0.428   -0.4932 0.075 0.4037   -0.4932 0.3 0.4037   -0.5095 0.3 0.428 LAYER lightturret_top
+QUAD ld_black -0.5338 0.075 0.4443   -0.5095 0.075 0.428   -0.5095 0.3 0.428   -0.5338 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black -0.5625 0.075 0.45   -0.5338 0.075 0.4443   -0.5338 0.3 0.4443   -0.5625 0.3 0.45 LAYER lightturret_top
+QUAD ld_black -0.5912 0.075 0.4443   -0.5625 0.075 0.45   -0.5625 0.3 0.45   -0.5912 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black -0.6155 0.075 0.428   -0.5912 0.075 0.4443   -0.5912 0.3 0.4443   -0.6155 0.3 0.428 LAYER lightturret_top
+QUAD ld_black -0.6318 0.075 0.4037   -0.6155 0.075 0.428   -0.6155 0.3 0.428   -0.6318 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black -0.6375 0.075 0.375   -0.6318 0.075 0.4037   -0.6318 0.3 0.4037   -0.6375 0.3 0.375 LAYER lightturret_top
+QUAD ld_black -0.375 0 0   -0.45 0 0.075   -0.675 0 0.075   -0.75 0 0 LAYER lightturret_top
+QUAD ld_black -0.75 0 0   -0.675 0 0.075   -0.675 0 0.675   -0.75 0 0.75 LAYER lightturret_top
+QUAD ld_black -0.75 0 0.75   -0.675 0 0.675   -0.45 0 0.675   -0.375 0 0.75 LAYER lightturret_top
+QUAD ld_black -0.375 0 0.75   -0.45 0 0.675   -0.45 0 0.075   -0.375 0 0 LAYER lightturret_top
+QUAD ld_black -0.45 0.375 0.075   -0.45 0.375 0.375   -0.675 0.375 0.375   -0.675 0.375 0.075 LAYER lightturret_top
+QUAD ld_black -0.375 0.45 0.375   -0.375 0.45 0   -0.75 0.45 0   -0.75 0.45 0.375 LAYER lightturret_top
+QUAD ld_black -0.75 0 0   -0.75 0.45 0   -0.375 0.45 0   -0.375 0 0 LAYER lightturret_top
+QUAD ld_black -0.45 0 0.075   -0.45 0.375 0.075   -0.675 0.375 0.075   -0.675 0 0.075 LAYER lightturret_top
+QUAD ld_black -0.45 0.075 0.675   -0.45 0 0.675   -0.675 0 0.675   -0.675 0.075 0.675 LAYER lightturret_top
+QUAD ld_black -0.375 0 0.75   -0.375 0.075 0.75   -0.75 0.075 0.75   -0.75 0 0.75 LAYER lightturret_top
+QUAD ld_black -0.375 0 0   -0.375 0.45 0   -0.375 0.075 0.75   -0.375 0 0.75 LAYER lightturret_top
+TRI ld_black -0.375 0.45 0   -0.375 0.45 0.375   -0.375 0.075 0.75 LAYER lightturret_top
+QUAD ld_black -0.45 0.075 0.675   -0.45 0.375 0.075   -0.45 0 0.075   -0.45 0 0.675 LAYER lightturret_top
+TRI ld_black -0.45 0.075 0.675   -0.45 0.375 0.375   -0.45 0.375 0.075 LAYER lightturret_top
+QUAD ld_black -0.675 0 0.075   -0.675 0.375 0.075   -0.675 0.075 0.675   -0.675 0 0.675 LAYER lightturret_top
+TRI ld_black -0.675 0.375 0.075   -0.675 0.375 0.375   -0.675 0.075 0.675 LAYER lightturret_top
+QUAD ld_black -0.75 0.075 0.75   -0.75 0.45 0   -0.75 0 0   -0.75 0 0.75 LAYER lightturret_top
+TRI ld_black -0.75 0.075 0.75   -0.75 0.45 0.375   -0.75 0.45 0 LAYER lightturret_top
+QUAD ld_black -0.675 0.375 0.375   -0.45 0.375 0.375   -0.45 0.075 0.675   -0.675 0.075 0.675 LAYER lightturret_top
+QUAD ld_black -0.375 0.075 0.75   -0.375 0.45 0.375   -0.75 0.45 0.375   -0.75 0.075 0.75 LAYER lightturret_top
+TRI ld_black 0.5912 0.3057 0.4443   0.5625 0.3 0.45   0.5912 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black 0.5912 0.3057 0.4443   0.5912 0.3 0.4443   0.6155 0.3 0.428   0.6155 0.322 0.428 LAYER lightturret_top
+QUAD ld_black 0.6155 0.322 0.428   0.6155 0.3 0.428   0.6318 0.3 0.4037   0.6318 0.3463 0.4037 LAYER lightturret_top
+QUAD ld_black 0.6318 0.3463 0.4037   0.6318 0.3 0.4037   0.6375 0.3 0.375   0.6375 0.375 0.375 LAYER lightturret_top
+TRI ld_black 0.5338 0.3057 0.4443   0.5338 0.3 0.4443   0.5625 0.3 0.45 LAYER lightturret_top
+QUAD ld_black 0.5338 0.3057 0.4443   0.5095 0.322 0.428   0.5095 0.3 0.428   0.5338 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black 0.5095 0.322 0.428   0.4932 0.3463 0.4037   0.4932 0.3 0.4037   0.5095 0.3 0.428 LAYER lightturret_top
+QUAD ld_black 0.4932 0.3463 0.4037   0.4875 0.375 0.375   0.4875 0.3 0.375   0.4932 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black 0.6318 0.075 0.3463   0.6318 0.375 0.3463   0.6375 0.375 0.375   0.6375 0.075 0.375 LAYER lightturret_top
+QUAD ld_black 0.6155 0.075 0.322   0.6155 0.375 0.322   0.6318 0.375 0.3463   0.6318 0.075 0.3463 LAYER lightturret_top
+QUAD ld_black 0.5912 0.075 0.3057   0.5912 0.375 0.3057   0.6155 0.375 0.322   0.6155 0.075 0.322 LAYER lightturret_top
+QUAD ld_black 0.5625 0.075 0.3   0.5625 0.375 0.3   0.5912 0.375 0.3057   0.5912 0.075 0.3057 LAYER lightturret_top
+QUAD ld_black 0.5338 0.075 0.3057   0.5338 0.375 0.3057   0.5625 0.375 0.3   0.5625 0.075 0.3 LAYER lightturret_top
+QUAD ld_black 0.5095 0.075 0.322   0.5095 0.375 0.322   0.5338 0.375 0.3057   0.5338 0.075 0.3057 LAYER lightturret_top
+QUAD ld_black 0.4932 0.075 0.3463   0.4932 0.375 0.3463   0.5095 0.375 0.322   0.5095 0.075 0.322 LAYER lightturret_top
+QUAD ld_black 0.4875 0.075 0.375   0.4875 0.375 0.375   0.4932 0.375 0.3463   0.4932 0.075 0.3463 LAYER lightturret_top
+QUAD ld_black 0.6318 0.075 0.4037   0.6375 0.075 0.375   0.6375 0.3 0.375   0.6318 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black 0.6155 0.075 0.428   0.6318 0.075 0.4037   0.6318 0.3 0.4037   0.6155 0.3 0.428 LAYER lightturret_top
+QUAD ld_black 0.5912 0.075 0.4443   0.6155 0.075 0.428   0.6155 0.3 0.428   0.5912 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black 0.5625 0.075 0.45   0.5912 0.075 0.4443   0.5912 0.3 0.4443   0.5625 0.3 0.45 LAYER lightturret_top
+QUAD ld_black 0.5338 0.075 0.4443   0.5625 0.075 0.45   0.5625 0.3 0.45   0.5338 0.3 0.4443 LAYER lightturret_top
+QUAD ld_black 0.5095 0.075 0.428   0.5338 0.075 0.4443   0.5338 0.3 0.4443   0.5095 0.3 0.428 LAYER lightturret_top
+QUAD ld_black 0.4932 0.075 0.4037   0.5095 0.075 0.428   0.5095 0.3 0.428   0.4932 0.3 0.4037 LAYER lightturret_top
+QUAD ld_black 0.4875 0.075 0.375   0.4932 0.075 0.4037   0.4932 0.3 0.4037   0.4875 0.3 0.375 LAYER lightturret_top
+QUAD ld_black 0.75 0 0   0.675 0 0.075   0.45 0 0.075   0.375 0 0 LAYER lightturret_top
+QUAD ld_black 0.375 0 0   0.45 0 0.075   0.45 0 0.675   0.375 0 0.75 LAYER lightturret_top
+QUAD ld_black 0.375 0 0.75   0.45 0 0.675   0.675 0 0.675   0.75 0 0.75 LAYER lightturret_top
+QUAD ld_black 0.75 0 0.75   0.675 0 0.675   0.675 0 0.075   0.75 0 0 LAYER lightturret_top
+QUAD ld_black 0.675 0.375 0.075   0.675 0.375 0.375   0.45 0.375 0.375   0.45 0.375 0.075 LAYER lightturret_top
+QUAD ld_black 0.75 0.45 0.375   0.75 0.45 0   0.375 0.45 0   0.375 0.45 0.375 LAYER lightturret_top
+QUAD ld_black 0.375 0 0   0.375 0.45 0   0.75 0.45 0   0.75 0 0 LAYER lightturret_top
+QUAD ld_black 0.675 0 0.075   0.675 0.375 0.075   0.45 0.375 0.075   0.45 0 0.075 LAYER lightturret_top
+QUAD ld_black 0.675 0.075 0.675   0.675 0 0.675   0.45 0 0.675   0.45 0.075 0.675 LAYER lightturret_top
+QUAD ld_black 0.75 0 0.75   0.75 0.075 0.75   0.375 0.075 0.75   0.375 0 0.75 LAYER lightturret_top
+QUAD ld_black 0.75 0 0   0.75 0.45 0   0.75 0.075 0.75   0.75 0 0.75 LAYER lightturret_top
+TRI ld_black 0.75 0.45 0   0.75 0.45 0.375   0.75 0.075 0.75 LAYER lightturret_top
+QUAD ld_black 0.675 0.075 0.675   0.675 0.375 0.075   0.675 0 0.075   0.675 0 0.675 LAYER lightturret_top
+TRI ld_black 0.675 0.075 0.675   0.675 0.375 0.375   0.675 0.375 0.075 LAYER lightturret_top
+QUAD ld_black 0.45 0 0.075   0.45 0.375 0.075   0.45 0.075 0.675   0.45 0 0.675 LAYER lightturret_top
+TRI ld_black 0.45 0.375 0.075   0.45 0.375 0.375   0.45 0.075 0.675 LAYER lightturret_top
+QUAD ld_black 0.375 0.075 0.75   0.375 0.45 0   0.375 0 0   0.375 0 0.75 LAYER lightturret_top
+TRI ld_black 0.375 0.075 0.75   0.375 0.45 0.375   0.375 0.45 0 LAYER lightturret_top
+QUAD ld_black 0.45 0.375 0.375   0.675 0.375 0.375   0.675 0.075 0.675   0.45 0.075 0.675 LAYER lightturret_top
+QUAD ld_black 0.75 0.075 0.75   0.75 0.45 0.375   0.375 0.45 0.375   0.375 0.075 0.75 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0563 0.45 -0.1688   -0.0634 0.45 -0.1702 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0634 0.45 -0.1702   -0.0695 0.45 -0.1742 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0695 0.45 -0.1742   -0.0736 0.45 -0.1803 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0736 0.45 -0.1803   -0.075 0.45 -0.1875 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.075 0.45 -0.1875   -0.0736 0.45 -0.1947 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0736 0.45 -0.1947   -0.0695 0.45 -0.2008 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0695 0.45 -0.2008   -0.0634 0.45 -0.2048 LAYER lightturret_top
+TRI ld_dark_gray -0.0563 0.45 -0.1875   -0.0634 0.45 -0.2048   -0.0563 0.45 -0.2063 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0634 0.45 -0.1702   0.0563 0.45 -0.1688 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0695 0.45 -0.1742   0.0634 0.45 -0.1702 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0736 0.45 -0.1803   0.0695 0.45 -0.1742 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.075 0.45 -0.1875   0.0736 0.45 -0.1803 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0736 0.45 -0.1947   0.075 0.45 -0.1875 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0695 0.45 -0.2008   0.0736 0.45 -0.1947 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0634 0.45 -0.2048   0.0695 0.45 -0.2008 LAYER lightturret_top
+TRI ld_dark_gray 0.0563 0.45 -0.1875   0.0563 0.45 -0.2063   0.0634 0.45 -0.2048 LAYER lightturret_top
+QUAD ld_dark_gray -0.0634 0.45 -0.1702   -0.0563 0.45 -0.1688   -0.0563 0.525 -0.1688   -0.0634 0.525 -0.1702 LAYER lightturret_top
+QUAD ld_dark_gray -0.0695 0.45 -0.1742   -0.0634 0.45 -0.1702   -0.0634 0.525 -0.1702   -0.0695 0.525 -0.1742 LAYER lightturret_top
+QUAD ld_dark_gray -0.0736 0.45 -0.1803   -0.0695 0.45 -0.1742   -0.0695 0.525 -0.1742   -0.0736 0.525 -0.1803 LAYER lightturret_top
+QUAD ld_dark_gray -0.075 0.45 -0.1875   -0.0736 0.45 -0.1803   -0.0736 0.525 -0.1803   -0.075 0.525 -0.1875 LAYER lightturret_top
+QUAD ld_dark_gray -0.0736 0.45 -0.1947   -0.075 0.45 -0.1875   -0.075 0.525 -0.1875   -0.0736 0.525 -0.1947 LAYER lightturret_top
+QUAD ld_dark_gray -0.0695 0.45 -0.2008   -0.0736 0.45 -0.1947   -0.0736 0.525 -0.1947   -0.0695 0.525 -0.2008 LAYER lightturret_top
+QUAD ld_dark_gray -0.0634 0.45 -0.2048   -0.0695 0.45 -0.2008   -0.0695 0.525 -0.2008   -0.0634 0.525 -0.2048 LAYER lightturret_top
+QUAD ld_dark_gray -0.0563 0.45 -0.2063   -0.0634 0.45 -0.2048   -0.0634 0.525 -0.2048   -0.0563 0.525 -0.2063 LAYER lightturret_top
+QUAD ld_dark_gray 0.0634 0.45 -0.1702   0.0634 0.525 -0.1702   0.0563 0.525 -0.1688   0.0563 0.45 -0.1688 LAYER lightturret_top
+QUAD ld_dark_gray 0.0695 0.45 -0.1742   0.0695 0.525 -0.1742   0.0634 0.525 -0.1702   0.0634 0.45 -0.1702 LAYER lightturret_top
+QUAD ld_dark_gray 0.0736 0.45 -0.1803   0.0736 0.525 -0.1803   0.0695 0.525 -0.1742   0.0695 0.45 -0.1742 LAYER lightturret_top
+QUAD ld_dark_gray 0.075 0.45 -0.1875   0.075 0.525 -0.1875   0.0736 0.525 -0.1803   0.0736 0.45 -0.1803 LAYER lightturret_top
+QUAD ld_dark_gray 0.0736 0.45 -0.1947   0.0736 0.525 -0.1947   0.075 0.525 -0.1875   0.075 0.45 -0.1875 LAYER lightturret_top
+QUAD ld_dark_gray 0.0695 0.45 -0.2008   0.0695 0.525 -0.2008   0.0736 0.525 -0.1947   0.0736 0.45 -0.1947 LAYER lightturret_top
+QUAD ld_dark_gray 0.0634 0.45 -0.2048   0.0634 0.525 -0.2048   0.0695 0.525 -0.2008   0.0695 0.45 -0.2008 LAYER lightturret_top
+QUAD ld_dark_gray 0.0563 0.45 -0.2063   0.0563 0.525 -0.2063   0.0634 0.525 -0.2048   0.0634 0.45 -0.2048 LAYER lightturret_top
+QUAD ld_dark_gray -0.0563 0.45 -0.1688   -0.0563 0.45 -0.2063   0.0563 0.45 -0.2063   0.0563 0.45 -0.1688 LAYER lightturret_top
+QUAD ld_dark_gray 0.0563 0.45 -0.1688   0.0563 0.525 -0.1688   -0.0563 0.525 -0.1688   -0.0563 0.45 -0.1688 LAYER lightturret_top
+QUAD ld_dark_gray -0.0563 0.45 -0.2063   -0.0563 0.525 -0.2063   0.0563 0.525 -0.2063   0.0563 0.45 -0.2063 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.45 0   -0.375 0.45 0   -0.375 0.45 -0.075   0.375 0.45 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.45 -0.375   0.375 0.45 -0.375   0.375 0.45 -0.3   -0.375 0.45 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.45 -0.3   -0.3 0.45 -0.3   -0.3 0.45 -0.075   -0.375 0.45 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.45 -0.075   0.3 0.45 -0.075   0.3 0.45 -0.3   0.375 0.45 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.45 0   -0.375 0.525 0   -0.375 0.525 -0.375   -0.375 0.45 -0.375 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.45 -0.375   0.375 0.525 -0.375   0.375 0.525 0   0.375 0.45 0 LAYER lightturret_top
+QUAD ld_dark_gray -0.3 0.45 -0.3   -0.3 0.525 -0.3   -0.3 0.525 -0.075   -0.3 0.45 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray 0.3 0.45 -0.075   0.3 0.525 -0.075   0.3 0.525 -0.3   0.3 0.45 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.525 0   -0.375 0.6 0   -0.375 0.6 -0.075   -0.375 0.525 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.525 -0.075   0.375 0.6 -0.075   0.375 0.6 0   0.375 0.525 0 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.525 -0.15   -0.375 0.6 -0.15   -0.375 0.6 -0.225   -0.375 0.525 -0.225 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.525 -0.225   0.375 0.6 -0.225   0.375 0.6 -0.15   0.375 0.525 -0.15 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.525 -0.3   -0.375 0.6 -0.3   -0.375 0.6 -0.375   -0.375 0.525 -0.375 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.525 -0.375   0.375 0.6 -0.375   0.375 0.6 -0.3   0.375 0.525 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.525 -0.075   -0.3 0.525 -0.075   -0.3 0.525 -0.3   -0.375 0.525 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.525 -0.3   0.3 0.525 -0.3   0.3 0.525 -0.075   0.375 0.525 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray 0.3 0.525 -0.15   -0.3 0.525 -0.15   -0.3 0.525 -0.225   0.3 0.525 -0.225 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.45 0   0.375 0.6 0   -0.375 0.6 0   -0.375 0.45 0 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.45 -0.075   -0.375 0.6 -0.075   0.375 0.6 -0.075   0.375 0.45 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.525 -0.15   0.375 0.6 -0.15   -0.375 0.6 -0.15   -0.375 0.525 -0.15 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.525 -0.225   -0.375 0.6 -0.225   0.375 0.6 -0.225   0.375 0.525 -0.225 LAYER lightturret_top
+QUAD ld_dark_gray 0.375 0.45 -0.3   0.375 0.6 -0.3   -0.375 0.6 -0.3   -0.375 0.45 -0.3 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.45 -0.375   -0.375 0.6 -0.375   0.375 0.6 -0.375   0.375 0.45 -0.375 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.6 0   0.375 0.6 0   0.375 0.6 -0.075   -0.375 0.6 -0.075 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.6 -0.15   0.375 0.6 -0.15   0.375 0.6 -0.225   -0.375 0.6 -0.225 LAYER lightturret_top
+QUAD ld_dark_gray -0.375 0.6 -0.3   0.375 0.6 -0.3   0.375 0.6 -0.375   -0.375 0.6 -0.375 LAYER lightturret_top
+

@@ -324,7 +324,7 @@ switch (command)
 
     case "partisan-guns":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Wheeled", "Partisan AA Vehicle"))!;
         var rep = PartisanGunBuilder.BuildStandaloneGunPods(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan Quad-Autocannon Gun Pods ->");
         Console.WriteLine($"  Left/Right Pods:   {Path.GetFileName(rep.LeftGunPath)} & {Path.GetFileName(rep.RightGunPath)} ({rep.ElementsPerPod:N0} elements each; {rep.BarrelClusterElements} rotating barrel-cluster elements)");
@@ -335,7 +335,7 @@ switch (command)
 
     case "partisan-turret":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Wheeled", "Partisan AA Vehicle"))!;
         var rep = PartisanTurretBuilder.BuildStandaloneTurret(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan AA Turret & 2-Axis Radar -> {Path.GetFileName(rep.TurretPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Radar Pedestal: {rep.RadarPedestalElements}, Radar Dish: {rep.RadarDishElements})");
@@ -345,7 +345,7 @@ switch (command)
 
     case "partisan-chassis":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Partisan AA Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Wheeled", "Partisan AA Vehicle"))!;
         var rep = PartisanChassisBuilder.BuildStandaloneChassis(modelDir);
         Console.WriteLine($"Built High-Res Urban-Camo Partisan 6x6 Armored Chassis & Heavy Off-Road Tires -> {Path.GetFileName(rep.ChassisPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Articulated Wheel Submodel: {rep.WheelSubmodelElements}, Tire Radius: {rep.WheelRadiusMeters:0.000} m)");
@@ -355,7 +355,7 @@ switch (command)
 
     case "arrow4-missile":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Tracked", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4MissileBuilder.BuildStandaloneMissiles(modelDir);
         Console.WriteLine($"Built High-Res Arrow IV Heavy Artillery Homing Missiles ->");
         Console.WriteLine($"  Deployed / Stowed:  {Path.GetFileName(rep.DeployedMissilePath)} & {Path.GetFileName(rep.StowedMissilePath)}");
@@ -367,7 +367,7 @@ switch (command)
 
     case "arrow4-racks":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Tracked", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4RackBuilder.BuildStandaloneRacks(modelDir);
         Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Missile Launcher Racks ->");
         Console.WriteLine($"  Closed Upper/Lower: {Path.GetFileName(rep.UpperRackPath)} & {Path.GetFileName(rep.LowerRackPath)} ({rep.ElementsPerTube:N0} elements/tube)");
@@ -378,7 +378,7 @@ switch (command)
 
     case "arrow4-chassis":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Arrow IV Assault Vehicle"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Vehicles", "Tracked", "Arrow IV Assault Vehicle"))!;
         var rep = Arrow4ChassisBuilder.BuildStandaloneChassis(modelDir);
         Console.WriteLine($"Built High-Res Muddy-Camo Arrow IV Heavy Tracked Chassis -> {Path.GetFileName(rep.ChassisPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.RoadwheelCount} roadwheels, {rep.SprocketCount} sprockets, {rep.TrackLinkCount} articulated track links, perimeter {rep.TrackLoopPerimeterMeters:0.00} m)");
@@ -734,12 +734,12 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- piranha-hound [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- piranha-wings [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
           dotnet run --project src/Tdcad.LDrawCli -- piranha-body [--dir "Models\Aerospace\Fighters\F-16 Piranha Superiority Fighter"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Vehicles\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Vehicles\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Vehicles\Partisan AA Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-guns [--dir "Models\Vehicles\Wheeled\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-turret [--dir "Models\Vehicles\Wheeled\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- partisan-chassis [--dir "Models\Vehicles\Wheeled\Partisan AA Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
+          dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-carrier [--dir "Models\Starships\Atlas Class Carrier"] [--bow-open 1.0] [--wing-open 1.0]

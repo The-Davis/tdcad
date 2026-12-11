@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: Leopard.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER leopard
+LAYER leopard_body
+LAYER leopard_hound
+LAYER leopard_landinggear_back
+LAYER leopard_landinggear_front
+LAYER leopard_pilot
+LAYER leopard_tail_left
+LAYER leopard_tail_right
+LAYER leopard_wren
+
+# --- Preserved External Sub-Model References (13) ---
+REF Leopard_Hound.tdcad POS -6.375 -0.75 -8.175 LAYER leopard_hound
+REF Leopard_Hound.tdcad POS 3.75 -0.75 -8.175 LAYER leopard_hound
+REF Leopard_Hound.tdcad POS -4.5 -0.75 -6.3 LAYER leopard_hound
+REF Leopard_Hound.tdcad POS 1.875 -0.75 -6.3 LAYER leopard_hound
+REF Leopard_Wren.tdcad POS -2.8125 0.6 -5.2875 LAYER leopard_wren
+REF Leopard_Wren.tdcad POS 1.3125 0.6 -5.2875 LAYER leopard_wren
+REF Leopard_LandingGear_Front.tdcad POS -1.125 0.075 -0.6 ROT -45 0 0 LAYER leopard_landinggear_front
+REF Leopard_LandingGear_Back.tdcad POS -3 -0.3273 -9.0971 ROT 90 0 -180 LAYER leopard_landinggear_back
+REF Leopard_LandingGear_Back.tdcad POS 0.375 -0.3273 -9.0971 ROT 90 0 0 LAYER leopard_landinggear_back
+REF Leopard_Tail_Right.tdcad POS -3.1313 0.6563 -12.375 ROT 0 0 15 LAYER leopard_tail_right
+REF Leopard_Tail_Left.tdcad POS -0.7688 0.9938 -12.1875 ROT 0 0 -15 LAYER leopard_tail_left
+REF Leopard_Pilot.tdcad POS -1.3125 0.3 -2.0625 LAYER leopard_pilot
+REF Leopard_Body.tdcad POS 0 0 0 LAYER leopard_body
+
