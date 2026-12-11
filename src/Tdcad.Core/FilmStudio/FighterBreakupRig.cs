@@ -68,7 +68,8 @@ public sealed class FighterBreakupState
         double timeNow,
         bool emitFire = true,
         bool emitSmoke = true,
-        float charred01 = 0.55f)
+        float charred01 = 0.55f,
+        Vec3? scale = null)
     {
         if (DetachedParts.ContainsKey(key))
             return;
@@ -83,6 +84,7 @@ public sealed class FighterBreakupState
             Velocity = craftVelocity + impulseVelocity,
             RotDeg = rot,
             AngularVelDeg = angularVelDeg,
+            Scale = scale ?? Vec3.One,
             DetachedAt = timeNow,
             EmitFire = emitFire,
             EmitSmoke = emitSmoke,

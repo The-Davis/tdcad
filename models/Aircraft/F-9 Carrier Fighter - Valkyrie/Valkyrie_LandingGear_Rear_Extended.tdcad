@@ -1,0 +1,50 @@
+﻿# ============================================================================
+# F-9 CARRIER FIGHTER - VALKYRIE — CARRIER MAIN LANDING GEAR (EXTENDED: LEVEL AT Y=-1.68 m)
+# Local Origin (0,0,0) = Retraction Trunnion Pivot (+Z Forward, +Y Up)
+# ============================================================================
+UNIT meters
+
+MAT vk_tire_rubber COLOR #EBEBF2 ROUGH 0.84 METAL 0.06 TEXTURE "textures/valkyrie_tire_tread.png"
+MAT vk_olive_solid COLOR #57694F ROUGH 0.5 METAL 0.46
+MAT vk_sage_solid COLOR #8CA18C ROUGH 0.48 METAL 0.46
+MAT vk_titanium COLOR #858F9C ROUGH 0.28 METAL 0.9
+MAT vk_gunmetal COLOR #384047 ROUGH 0.4 METAL 0.82
+MAT vk_chrome COLOR #DBE6F0 ROUGH 0.12 METAL 0.96
+MAT vk_ochre_trim COLOR #C79429 ROUGH 0.38 METAL 0.34
+MAT vk_copper COLOR #B27040 ROUGH 0.28 METAL 0.88
+MAT vk_hydro_red COLOR #C23329 ROUGH 0.36 METAL 0.45
+MAT vk_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+
+LAYER valkyrie_landinggear_rear
+
+CYL vk_titanium POS 0 0 0 RAD 0.095 LEN 0.64 SEG 18 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+BOX vk_gunmetal POS -0.24 0.03 0 SIZE 0.11 0.22 0.22 LAYER valkyrie_landinggear_rear
+BOX vk_gunmetal POS 0.24 0.03 0 SIZE 0.11 0.22 0.22 LAYER valkyrie_landinggear_rear
+CYL vk_gunmetal POS 0.13 -0.36 -0.02 RAD 0.034 LEN 0.78 SEG 12 ROT 0 0 -18.5 LAYER valkyrie_landinggear_rear
+CYL vk_gunmetal POS -0.13 -0.36 -0.02 RAD 0.034 LEN 0.78 SEG 12 ROT 0 0 18.5 LAYER valkyrie_landinggear_rear
+BOX vk_olive_solid POS 0 -0.12 0 SIZE 0.28 0.22 0.26 LAYER valkyrie_landinggear_rear
+CYL vk_olive_solid POS 0 -0.57 0 RAD 0.105 LEN 0.94 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_titanium POS 0 -0.26 0 RAD 0.118 LEN 0.055 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_ochre_trim POS 0 -0.46 0 RAD 0.11 LEN 0.09 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_titanium POS 0 -0.74 0 RAD 0.118 LEN 0.055 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_titanium POS 0 -1.02 0 RAD 0.118 LEN 0.06 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_titanium POS 0 -1.14 0 RAD 0.088 LEN 0.22 SEG 18 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -1.42 0 RAD 0.068 LEN 0.42 SEG 18 LAYER valkyrie_landinggear_rear
+BOX vk_titanium POS 0 -1.2 -0.13 SIZE 0.076 0.052 0.26 ROT -34 0 0 LAYER valkyrie_landinggear_rear
+BOX vk_titanium POS 0 -1.42 -0.13 SIZE 0.076 0.052 0.26 ROT 34 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -1.31 -0.24 RAD 0.028 LEN 0.11 SEG 12 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_titanium POS 0 -0.38 -0.4 RAD 0.042 LEN 1.12 SEG 12 ROT -45 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -0.18 -0.6 RAD 0.028 LEN 0.44 SEG 10 ROT -45 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_hydro_red POS 0.095 -0.68 -0.02 RAD 0.012 LEN 1.04 SEG 8 LAYER valkyrie_landinggear_rear
+CYL vk_copper POS -0.095 -0.68 -0.02 RAD 0.012 LEN 1.04 SEG 8 LAYER valkyrie_landinggear_rear
+CYL vk_gunmetal POS 0 -0.88 0.15 RAD 0.072 LEN 0.095 SEG 16 ROT 90 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_taxi_light POS 0 -0.88 0.2 RAD 0.056 LEN 0.022 SEG 16 ROT 90 0 0 LAYER valkyrie_landinggear_rear
+BOX vk_gunmetal POS 0 -1.48 0 SIZE 0.4 0.11 0.18 LAYER valkyrie_landinggear_rear
+BOX vk_titanium POS -0.19 -1.55 0 SIZE 0.065 0.22 0.15 LAYER valkyrie_landinggear_rear
+BOX vk_titanium POS 0.19 -1.55 0 SIZE 0.065 0.22 0.15 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -1.6 0 RAD 0.058 LEN 0.46 SEG 16 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_tire_rubber POS 0 -1.6 0 RAD 0.34 LEN 0.26 SEG 28 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_sage_solid POS 0 -1.6 0 RAD 0.18 LEN 0.28 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_gunmetal POS 0 -1.6 0 RAD 0.11 LEN 0.3 SEG 16 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+BOX vk_olive_solid POS 0 -1.3 -0.26 SIZE 0.32 0.032 0.25 ROT -28 0 0 LAYER valkyrie_landinggear_rear
+PT valkyrie_rear_gear_contact 0 -1.94 0 LAYER valkyrie_landinggear_rear

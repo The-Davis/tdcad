@@ -1,0 +1,537 @@
+﻿# ============================================================================
+# F-9 CARRIER FIGHTER - VALKYRIE — MODERNIZED F-16 BELLY INTAKE & TURBINE
+# Boundary-Layer Splitter/Diverter + Hollow Acoustic S-Duct + 18-Blade Fan
+# Rigged Spin Axis: #valkyrie_intake_turbine around +Z at PT valkyrie_turbine_pivot
+# ============================================================================
+UNIT meters
+
+MAT vi_cowl_olive COLOR #F2F7F0 ROUGH 0.52 METAL 0.42 TEXTURE "textures/valkyrie_intake_cowl.png"
+MAT vi_duct_liner COLOR #F5F7FA ROUGH 0.4 METAL 0.72 TEXTURE "textures/valkyrie_intake_liner.png"
+MAT vi_lip_titanium COLOR #94A1B2 ROUGH 0.24 METAL 0.92
+MAT vi_fan_blade COLOR #B2BFD1 ROUGH 0.2 METAL 0.94
+MAT vi_chrome COLOR #DBE6F2 ROUGH 0.12 METAL 0.96
+MAT vi_gunmetal COLOR #38404A ROUGH 0.4 METAL 0.84
+MAT vi_dark_throat COLOR #1A1F26 ROUGH 0.62 METAL 0.5
+MAT vi_ochre_trim COLOR #D69E29 ROUGH 0.36 METAL 0.34
+MAT vi_warning_red COLOR #D12E26 ROUGH 0.38 METAL 0.25
+
+LAYER valkyrie_intake
+LAYER valkyrie_intake_turbine
+
+BEGIN SUBMODEL valkyrie_intake_turbine
+CYL vi_gunmetal POS 0 0 -0.02 RAD 0.105 LEN 0.16 SEG 18 ROT 90 0 0 LAYER valkyrie_intake_turbine
+CYL vi_dark_throat POS 0 0 -0.09 RAD 0.324 LEN 0.024 SEG 24 ROT 90 0 0 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim 0.104 0 0.04   0.0961 0.0398 0.04   0.0813 0.0337 0.095   0.088 0 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim 0.0961 0.0398 0.04   0.0735 0.0735 0.04   0.0622 0.0622 0.095   0.0813 0.0337 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0735 0.0735 0.04   0.0398 0.0961 0.04   0.0337 0.0813 0.095   0.0622 0.0622 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0398 0.0961 0.04   0 0.104 0.04   0 0.088 0.095   0.0337 0.0813 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 0.104 0.04   -0.0398 0.0961 0.04   -0.0337 0.0813 0.095   0 0.088 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0398 0.0961 0.04   -0.0735 0.0735 0.04   -0.0622 0.0622 0.095   -0.0337 0.0813 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0735 0.0735 0.04   -0.0961 0.0398 0.04   -0.0813 0.0337 0.095   -0.0622 0.0622 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0961 0.0398 0.04   -0.104 0 0.04   -0.088 0 0.095   -0.0813 0.0337 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.104 0 0.04   -0.0961 -0.0398 0.04   -0.0813 -0.0337 0.095   -0.088 0 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0961 -0.0398 0.04   -0.0735 -0.0735 0.04   -0.0622 -0.0622 0.095   -0.0813 -0.0337 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0735 -0.0735 0.04   -0.0398 -0.0961 0.04   -0.0337 -0.0813 0.095   -0.0622 -0.0622 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0398 -0.0961 0.04   0 -0.104 0.04   0 -0.088 0.095   -0.0337 -0.0813 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 -0.104 0.04   0.0398 -0.0961 0.04   0.0337 -0.0813 0.095   0 -0.088 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0398 -0.0961 0.04   0.0735 -0.0735 0.04   0.0622 -0.0622 0.095   0.0337 -0.0813 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0735 -0.0735 0.04   0.0961 -0.0398 0.04   0.0813 -0.0337 0.095   0.0622 -0.0622 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0961 -0.0398 0.04   0.104 0 0.04   0.088 0 0.095   0.0813 -0.0337 0.095 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.088 0 0.095   0.0813 0.0337 0.095   0.0573 0.0237 0.15   0.062 0 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0813 0.0337 0.095   0.0622 0.0622 0.095   0.0438 0.0438 0.15   0.0573 0.0237 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim 0.0622 0.0622 0.095   0.0337 0.0813 0.095   0.0237 0.0573 0.15   0.0438 0.0438 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim 0.0337 0.0813 0.095   0 0.088 0.095   0 0.062 0.15   0.0237 0.0573 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 0.088 0.095   -0.0337 0.0813 0.095   -0.0237 0.0573 0.15   0 0.062 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0337 0.0813 0.095   -0.0622 0.0622 0.095   -0.0438 0.0438 0.15   -0.0237 0.0573 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0622 0.0622 0.095   -0.0813 0.0337 0.095   -0.0573 0.0237 0.15   -0.0438 0.0438 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0813 0.0337 0.095   -0.088 0 0.095   -0.062 0 0.15   -0.0573 0.0237 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.088 0 0.095   -0.0813 -0.0337 0.095   -0.0573 -0.0237 0.15   -0.062 0 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0813 -0.0337 0.095   -0.0622 -0.0622 0.095   -0.0438 -0.0438 0.15   -0.0573 -0.0237 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0622 -0.0622 0.095   -0.0337 -0.0813 0.095   -0.0237 -0.0573 0.15   -0.0438 -0.0438 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0337 -0.0813 0.095   0 -0.088 0.095   0 -0.062 0.15   -0.0237 -0.0573 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 -0.088 0.095   0.0337 -0.0813 0.095   0.0237 -0.0573 0.15   0 -0.062 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0337 -0.0813 0.095   0.0622 -0.0622 0.095   0.0438 -0.0438 0.15   0.0237 -0.0573 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0622 -0.0622 0.095   0.0813 -0.0337 0.095   0.0573 -0.0237 0.15   0.0438 -0.0438 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0813 -0.0337 0.095   0.088 0 0.095   0.062 0 0.15   0.0573 -0.0237 0.15 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.062 0 0.15   0.0573 0.0237 0.15   0.0296 0.0122 0.202   0.032 0 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0573 0.0237 0.15   0.0438 0.0438 0.15   0.0226 0.0226 0.202   0.0296 0.0122 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0438 0.0438 0.15   0.0237 0.0573 0.15   0.0122 0.0296 0.202   0.0226 0.0226 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0237 0.0573 0.15   0 0.062 0.15   0 0.032 0.202   0.0122 0.0296 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim 0 0.062 0.15   -0.0237 0.0573 0.15   -0.0122 0.0296 0.202   0 0.032 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim -0.0237 0.0573 0.15   -0.0438 0.0438 0.15   -0.0226 0.0226 0.202   -0.0122 0.0296 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0438 0.0438 0.15   -0.0573 0.0237 0.15   -0.0296 0.0122 0.202   -0.0226 0.0226 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0573 0.0237 0.15   -0.062 0 0.15   -0.032 0 0.202   -0.0296 0.0122 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.062 0 0.15   -0.0573 -0.0237 0.15   -0.0296 -0.0122 0.202   -0.032 0 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0573 -0.0237 0.15   -0.0438 -0.0438 0.15   -0.0226 -0.0226 0.202   -0.0296 -0.0122 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0438 -0.0438 0.15   -0.0237 -0.0573 0.15   -0.0122 -0.0296 0.202   -0.0226 -0.0226 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0237 -0.0573 0.15   0 -0.062 0.15   0 -0.032 0.202   -0.0122 -0.0296 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 -0.062 0.15   0.0237 -0.0573 0.15   0.0122 -0.0296 0.202   0 -0.032 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0237 -0.0573 0.15   0.0438 -0.0438 0.15   0.0226 -0.0226 0.202   0.0122 -0.0296 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0438 -0.0438 0.15   0.0573 -0.0237 0.15   0.0296 -0.0122 0.202   0.0226 -0.0226 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0573 -0.0237 0.15   0.062 0 0.15   0.032 0 0.202   0.0296 -0.0122 0.202 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.032 0 0.202   0.0296 0.0122 0.202   0.0111 0.0046 0.24   0.012 0 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0296 0.0122 0.202   0.0226 0.0226 0.202   0.0085 0.0085 0.24   0.0111 0.0046 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0226 0.0226 0.202   0.0122 0.0296 0.202   0.0046 0.0111 0.24   0.0085 0.0085 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0122 0.0296 0.202   0 0.032 0.202   0 0.012 0.24   0.0046 0.0111 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 0.032 0.202   -0.0122 0.0296 0.202   -0.0046 0.0111 0.24   0 0.012 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0122 0.0296 0.202   -0.0226 0.0226 0.202   -0.0085 0.0085 0.24   -0.0046 0.0111 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim -0.0226 0.0226 0.202   -0.0296 0.0122 0.202   -0.0111 0.0046 0.24   -0.0085 0.0085 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_ochre_trim -0.0296 0.0122 0.202   -0.032 0 0.202   -0.012 0 0.24   -0.0111 0.0046 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.032 0 0.202   -0.0296 -0.0122 0.202   -0.0111 -0.0046 0.24   -0.012 0 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0296 -0.0122 0.202   -0.0226 -0.0226 0.202   -0.0085 -0.0085 0.24   -0.0111 -0.0046 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0226 -0.0226 0.202   -0.0122 -0.0296 0.202   -0.0046 -0.0111 0.24   -0.0085 -0.0085 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat -0.0122 -0.0296 0.202   0 -0.032 0.202   0 -0.012 0.24   -0.0046 -0.0111 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0 -0.032 0.202   0.0122 -0.0296 0.202   0.0046 -0.0111 0.24   0 -0.012 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0122 -0.0296 0.202   0.0226 -0.0226 0.202   0.0085 -0.0085 0.24   0.0046 -0.0111 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0226 -0.0226 0.202   0.0296 -0.0122 0.202   0.0111 -0.0046 0.24   0.0085 -0.0085 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+QUAD vi_dark_throat 0.0296 -0.0122 0.202   0.032 0 0.202   0.012 0 0.24   0.0111 -0.0046 0.24 UV 0 0 1 0 1 1 0 1 LAYER valkyrie_intake_turbine
+CYL vi_chrome POS 0 0 0.242 RAD 0.013 LEN 0.018 SEG 12 ROT 90 0 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.095 0.0303 0.0353   0.32 0.038 0.0269   0.32 -0.0296 -0.0356   0.095 -0.0201 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.095 -0.0287 -0.0363   0.32 -0.0366 -0.0283   0.32 0.0282 0.037   0.095 0.0184 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.095 0.0184 0.0427   0.32 0.0282 0.037   0.32 0.038 0.0269   0.095 0.0303 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.095 -0.0201 -0.0417   0.32 -0.0296 -0.0356   0.32 -0.0366 -0.0283   0.095 -0.0287 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.32 0.0282 0.037   0.32 -0.0366 -0.0283   0.32 -0.0296 -0.0356   0.32 0.038 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0789 0.061 0.0353   0.2877 0.1451 0.0269   0.3108 0.0816 -0.0356   0.0961 0.0136 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0991 0.0056 -0.0363   0.3132 0.0751 -0.0283   0.291 0.136 0.037   0.083 0.0498 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.083 0.0498 0.0427   0.291 0.136 0.037   0.2877 0.1451 0.0269   0.0789 0.061 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0961 0.0136 -0.0417   0.3108 0.0816 -0.0356   0.3132 0.0751 -0.0283   0.0991 0.0056 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.291 0.136 0.037   0.3132 0.0751 -0.0283   0.3108 0.0816 -0.0356   0.2877 0.1451 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0533 0.0843 0.0353   0.2207 0.2348 0.0269   0.2642 0.183 -0.0356   0.0857 0.0457 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0912 0.0391 -0.0363   0.2687 0.1777 -0.0283   0.227 0.2273 0.037   0.0609 0.0752 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0609 0.0752 0.0427   0.227 0.2273 0.037   0.2207 0.2348 0.0269   0.0533 0.0843 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0857 0.0457 -0.0417   0.2642 0.183 -0.0356   0.2687 0.1777 -0.0283   0.0912 0.0391 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.227 0.2273 0.037   0.2687 0.1777 -0.0283   0.2642 0.183 -0.0356   0.2207 0.2348 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0212 0.0974 0.0353   0.1271 0.2961 0.0269   0.1856 0.2623 -0.0356   0.0649 0.0722 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0723 0.0679 -0.0363   0.1917 0.2588 -0.0283   0.1356 0.2912 0.037   0.0315 0.0915 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0315 0.0915 0.0427   0.1356 0.2912 0.037   0.1271 0.2961 0.0269   0.0212 0.0974 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0649 0.0722 -0.0417   0.1856 0.2623 -0.0356   0.1917 0.2588 -0.0283   0.0723 0.0679 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.1356 0.2912 0.037   0.1917 0.2588 -0.0283   0.1856 0.2623 -0.0356   0.1271 0.2961 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0134 0.0988 0.0353   0.0182 0.3217 0.0269   0.0847 0.31 -0.0356   0.0363 0.0901 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0447 0.0886 -0.0363   0.0916 0.3088 -0.0283   0.0278 0.32 0.037   -0.0017 0.0968 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0017 0.0968 0.0427   0.0278 0.32 0.037   0.0182 0.3217 0.0269   -0.0134 0.0988 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0363 0.0901 -0.0417   0.0847 0.31 -0.0356   0.0916 0.3088 -0.0283   0.0447 0.0886 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.0278 0.32 0.037   0.0916 0.3088 -0.0283   0.0847 0.31 -0.0356   0.0182 0.3217 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0463 0.0883 0.0353   -0.0929 0.3085 0.0269   -0.0264 0.3203 -0.0356   0.0033 0.097 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0117 0.0985 -0.0363   -0.0195 0.3215 -0.0283   -0.0834 0.3102 0.037   -0.0347 0.0904 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0347 0.0904 0.0427   -0.0834 0.3102 0.037   -0.0929 0.3085 0.0269   -0.0463 0.0883 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0033 0.097 -0.0417   -0.0264 0.3203 -0.0356   -0.0195 0.3215 -0.0283   0.0117 0.0985 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.0834 0.3102 0.037   -0.0195 0.3215 -0.0283   -0.0264 0.3203 -0.0356   -0.0929 0.3085 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0738 0.0671 0.0353   -0.1929 0.2582 0.0269   -0.1344 0.2919 -0.0356   -0.0301 0.0923 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0227 0.0966 -0.0363   -0.1283 0.2954 -0.0283   -0.1844 0.263 0.037   -0.0635 0.0731 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0635 0.0731 0.0427   -0.1844 0.263 0.037   -0.1929 0.2582 0.0269   -0.0738 0.0671 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0301 0.0923 -0.0417   -0.1344 0.2919 -0.0356   -0.1283 0.2954 -0.0283   -0.0227 0.0966 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.1844 0.263 0.037   -0.1283 0.2954 -0.0283   -0.1344 0.2919 -0.0356   -0.1929 0.2582 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0923 0.0378 0.0353   -0.2695 0.1766 0.0269   -0.2261 0.2284 -0.0356   -0.0599 0.0765 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0544 0.083 -0.0363   -0.2216 0.2337 -0.0283   -0.2633 0.1841 0.037   -0.0846 0.0469 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0846 0.0469 0.0427   -0.2633 0.1841 0.037   -0.2695 0.1766 0.0269   -0.0923 0.0378 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0599 0.0765 -0.0417   -0.2261 0.2284 -0.0356   -0.2216 0.2337 -0.0283   -0.0544 0.083 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.2633 0.1841 0.037   -0.2216 0.2337 -0.0283   -0.2261 0.2284 -0.0356   -0.2695 0.1766 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0996 0.004 0.0353   -0.3137 0.0738 0.0269   -0.2906 0.1373 -0.0356   -0.0824 0.0514 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0795 0.0594 -0.0363   -0.2882 0.1438 -0.0283   -0.3104 0.0829 0.037   -0.0956 0.0152 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0956 0.0152 0.0427   -0.3104 0.0829 0.037   -0.3137 0.0738 0.0269   -0.0996 0.004 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0824 0.0514 -0.0417   -0.2906 0.1373 -0.0356   -0.2882 0.1438 -0.0283   -0.0795 0.0594 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.3104 0.0829 0.037   -0.2882 0.1438 -0.0283   -0.2906 0.1373 -0.0356   -0.3137 0.0738 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.095 -0.0303 0.0353   -0.32 -0.038 0.0269   -0.32 0.0296 -0.0356   -0.095 0.0201 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.095 0.0287 -0.0363   -0.32 0.0366 -0.0283   -0.32 -0.0282 0.037   -0.095 -0.0184 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.095 -0.0184 0.0427   -0.32 -0.0282 0.037   -0.32 -0.038 0.0269   -0.095 -0.0303 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.095 0.0201 -0.0417   -0.32 0.0296 -0.0356   -0.32 0.0366 -0.0283   -0.095 0.0287 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.32 -0.0282 0.037   -0.32 0.0366 -0.0283   -0.32 0.0296 -0.0356   -0.32 -0.038 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0789 -0.061 0.0353   -0.2877 -0.1451 0.0269   -0.3108 -0.0816 -0.0356   -0.0961 -0.0136 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0991 -0.0056 -0.0363   -0.3132 -0.0751 -0.0283   -0.291 -0.136 0.037   -0.083 -0.0498 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.083 -0.0498 0.0427   -0.291 -0.136 0.037   -0.2877 -0.1451 0.0269   -0.0789 -0.061 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0961 -0.0136 -0.0417   -0.3108 -0.0816 -0.0356   -0.3132 -0.0751 -0.0283   -0.0991 -0.0056 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.291 -0.136 0.037   -0.3132 -0.0751 -0.0283   -0.3108 -0.0816 -0.0356   -0.2877 -0.1451 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0533 -0.0843 0.0353   -0.2207 -0.2348 0.0269   -0.2642 -0.183 -0.0356   -0.0857 -0.0457 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0912 -0.0391 -0.0363   -0.2687 -0.1777 -0.0283   -0.227 -0.2273 0.037   -0.0609 -0.0752 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0609 -0.0752 0.0427   -0.227 -0.2273 0.037   -0.2207 -0.2348 0.0269   -0.0533 -0.0843 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0857 -0.0457 -0.0417   -0.2642 -0.183 -0.0356   -0.2687 -0.1777 -0.0283   -0.0912 -0.0391 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.227 -0.2273 0.037   -0.2687 -0.1777 -0.0283   -0.2642 -0.183 -0.0356   -0.2207 -0.2348 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0212 -0.0974 0.0353   -0.1271 -0.2961 0.0269   -0.1856 -0.2623 -0.0356   -0.0649 -0.0722 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0723 -0.0679 -0.0363   -0.1917 -0.2588 -0.0283   -0.1356 -0.2912 0.037   -0.0315 -0.0915 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome -0.0315 -0.0915 0.0427   -0.1356 -0.2912 0.037   -0.1271 -0.2961 0.0269   -0.0212 -0.0974 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0649 -0.0722 -0.0417   -0.1856 -0.2623 -0.0356   -0.1917 -0.2588 -0.0283   -0.0723 -0.0679 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.1356 -0.2912 0.037   -0.1917 -0.2588 -0.0283   -0.1856 -0.2623 -0.0356   -0.1271 -0.2961 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0134 -0.0988 0.0353   -0.0182 -0.3217 0.0269   -0.0847 -0.31 -0.0356   -0.0363 -0.0901 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0447 -0.0886 -0.0363   -0.0916 -0.3088 -0.0283   -0.0278 -0.32 0.037   0.0017 -0.0968 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0017 -0.0968 0.0427   -0.0278 -0.32 0.037   -0.0182 -0.3217 0.0269   0.0134 -0.0988 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0363 -0.0901 -0.0417   -0.0847 -0.31 -0.0356   -0.0916 -0.3088 -0.0283   -0.0447 -0.0886 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium -0.0278 -0.32 0.037   -0.0916 -0.3088 -0.0283   -0.0847 -0.31 -0.0356   -0.0182 -0.3217 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0463 -0.0883 0.0353   0.0929 -0.3085 0.0269   0.0264 -0.3203 -0.0356   -0.0033 -0.097 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade -0.0117 -0.0985 -0.0363   0.0195 -0.3215 -0.0283   0.0834 -0.3102 0.037   0.0347 -0.0904 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0347 -0.0904 0.0427   0.0834 -0.3102 0.037   0.0929 -0.3085 0.0269   0.0463 -0.0883 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal -0.0033 -0.097 -0.0417   0.0264 -0.3203 -0.0356   0.0195 -0.3215 -0.0283   -0.0117 -0.0985 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.0834 -0.3102 0.037   0.0195 -0.3215 -0.0283   0.0264 -0.3203 -0.0356   0.0929 -0.3085 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0738 -0.0671 0.0353   0.1929 -0.2582 0.0269   0.1344 -0.2919 -0.0356   0.0301 -0.0923 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0227 -0.0966 -0.0363   0.1283 -0.2954 -0.0283   0.1844 -0.263 0.037   0.0635 -0.0731 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0635 -0.0731 0.0427   0.1844 -0.263 0.037   0.1929 -0.2582 0.0269   0.0738 -0.0671 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0301 -0.0923 -0.0417   0.1344 -0.2919 -0.0356   0.1283 -0.2954 -0.0283   0.0227 -0.0966 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.1844 -0.263 0.037   0.1283 -0.2954 -0.0283   0.1344 -0.2919 -0.0356   0.1929 -0.2582 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0923 -0.0378 0.0353   0.2695 -0.1766 0.0269   0.2261 -0.2284 -0.0356   0.0599 -0.0765 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0544 -0.083 -0.0363   0.2216 -0.2337 -0.0283   0.2633 -0.1841 0.037   0.0846 -0.0469 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0846 -0.0469 0.0427   0.2633 -0.1841 0.037   0.2695 -0.1766 0.0269   0.0923 -0.0378 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0599 -0.0765 -0.0417   0.2261 -0.2284 -0.0356   0.2216 -0.2337 -0.0283   0.0544 -0.083 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.2633 -0.1841 0.037   0.2216 -0.2337 -0.0283   0.2261 -0.2284 -0.0356   0.2695 -0.1766 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0996 -0.004 0.0353   0.3137 -0.0738 0.0269   0.2906 -0.1373 -0.0356   0.0824 -0.0514 -0.0417 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_fan_blade 0.0795 -0.0594 -0.0363   0.2882 -0.1438 -0.0283   0.3104 -0.0829 0.037   0.0956 -0.0152 0.0427 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_chrome 0.0956 -0.0152 0.0427   0.3104 -0.0829 0.037   0.3137 -0.0738 0.0269   0.0996 -0.004 0.0353 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_gunmetal 0.0824 -0.0514 -0.0417   0.2906 -0.1373 -0.0356   0.2882 -0.1438 -0.0283   0.0795 -0.0594 -0.0363 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+QUAD vi_lip_titanium 0.3104 -0.0829 0.037   0.2882 -0.1438 -0.0283   0.2906 -0.1373 -0.0356   0.3137 -0.0738 0.0269 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake_turbine
+END SUBMODEL
+
+BOX vi_gunmetal POS 0 -0.185 -1.62 SIZE 0.84 0.036 0.44 LAYER valkyrie_intake
+WEDGE vi_lip_titanium POS 0 -0.195 -1.33 SIZE 0.76 0.036 0.16 ROT 0 0 180 LAYER valkyrie_intake
+BOX vi_lip_titanium POS 0.28 -0.22 -1.66 SIZE 0.044 0.088 0.34 ROT 0 0 -12 LAYER valkyrie_intake
+BOX vi_lip_titanium POS -0.28 -0.22 -1.66 SIZE 0.044 0.088 0.34 ROT 0 0 12 LAYER valkyrie_intake
+BOX vi_dark_throat POS 0 -0.22 -1.78 SIZE 0.24 0.08 0.28 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.24 -1.62   0.2101 -0.2627 -1.6244   0.241 -0.1594 -2.021   0 -0.14 -2.02 UV 0 1 0.05 1 0.05 0.9 0 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2101 -0.2627 -1.6244   0.3997 -0.3014 -1.6372   0.4585 -0.1927 -2.0238   0.241 -0.1594 -2.021 UV 0.05 1 0.1 1 0.1 0.9 0.05 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3997 -0.3014 -1.6372   0.5501 -0.3408 -1.6571   0.631 -0.2264 -2.0282   0.4585 -0.1927 -2.0238 UV 0.1 1 0.15 1 0.15 0.9 0.1 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.5501 -0.3408 -1.6571   0.6467 -0.3695 -1.6822   0.7418 -0.251 -2.0338   0.631 -0.2264 -2.0282 UV 0.15 1 0.2 1 0.2 0.9 0.15 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6467 -0.3695 -1.6822   0.68 -0.38 -1.71   0.78 -0.26 -2.04   0.7418 -0.251 -2.0338 UV 0.2 1 0.25 1 0.25 0.9 0.2 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.68 -0.38 -1.71   0.6467 -0.5792 -1.7378   0.7418 -0.4984 -2.0462   0.78 -0.26 -2.04 UV 0.25 1 0.3 1 0.3 0.9 0.25 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6467 -0.5792 -1.7378   0.5501 -0.7308 -1.7629   0.631 -0.6797 -2.0518   0.7418 -0.4984 -2.0462 UV 0.3 1 0.35 1 0.35 0.9 0.3 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.5501 -0.7308 -1.7629   0.3997 -0.8447 -1.7828   0.4585 -0.816 -2.0562   0.631 -0.6797 -2.0518 UV 0.35 1 0.4 1 0.4 0.9 0.35 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3997 -0.8447 -1.7828   0.2101 -0.9158 -1.7956   0.241 -0.9011 -2.059   0.4585 -0.816 -2.0562 UV 0.4 1 0.45 1 0.45 0.9 0.4 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2101 -0.9158 -1.7956   0 -0.94 -1.8   0 -0.93 -2.06   0.241 -0.9011 -2.059 UV 0.45 1 0.5 1 0.5 0.9 0.45 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.94 -1.8   -0.2101 -0.9158 -1.7956   -0.241 -0.9011 -2.059   0 -0.93 -2.06 UV 0.5 1 0.55 1 0.55 0.9 0.5 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2101 -0.9158 -1.7956   -0.3997 -0.8447 -1.7828   -0.4585 -0.816 -2.0562   -0.241 -0.9011 -2.059 UV 0.55 1 0.6 1 0.6 0.9 0.55 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3997 -0.8447 -1.7828   -0.5501 -0.7308 -1.7629   -0.631 -0.6797 -2.0518   -0.4585 -0.816 -2.0562 UV 0.6 1 0.65 1 0.65 0.9 0.6 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.5501 -0.7308 -1.7629   -0.6467 -0.5792 -1.7378   -0.7418 -0.4984 -2.0462   -0.631 -0.6797 -2.0518 UV 0.65 1 0.7 1 0.7 0.9 0.65 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6467 -0.5792 -1.7378   -0.68 -0.38 -1.71   -0.78 -0.26 -2.04   -0.7418 -0.4984 -2.0462 UV 0.7 1 0.75 1 0.75 0.9 0.7 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.68 -0.38 -1.71   -0.6467 -0.3695 -1.6822   -0.7418 -0.251 -2.0338   -0.78 -0.26 -2.04 UV 0.75 1 0.8 1 0.8 0.9 0.75 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6467 -0.3695 -1.6822   -0.5501 -0.3408 -1.6571   -0.631 -0.2264 -2.0282   -0.7418 -0.251 -2.0338 UV 0.8 1 0.85 1 0.85 0.9 0.8 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.5501 -0.3408 -1.6571   -0.3997 -0.3014 -1.6372   -0.4585 -0.1927 -2.0238   -0.631 -0.2264 -2.0282 UV 0.85 1 0.9 1 0.9 0.9 0.85 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3997 -0.3014 -1.6372   -0.2101 -0.2627 -1.6244   -0.241 -0.1594 -2.021   -0.4585 -0.1927 -2.0238 UV 0.9 1 0.95 1 0.95 0.9 0.9 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2101 -0.2627 -1.6244   0 -0.24 -1.62   0 -0.14 -2.02   -0.241 -0.1594 -2.021 UV 0.95 1 1 1 1 0.9 0.95 0.9 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.14 -2.02   0.241 -0.1594 -2.021   0.2565 -0.1578 -2.65   0 -0.14 -2.65 UV 0 0.9 0.05 0.9 0.05 0.76 0 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.241 -0.1594 -2.021   0.4585 -0.1927 -2.0238   0.4879 -0.1883 -2.65   0.2565 -0.1578 -2.65 UV 0.05 0.9 0.1 0.9 0.1 0.76 0.05 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4585 -0.1927 -2.0238   0.631 -0.2264 -2.0282   0.6715 -0.2192 -2.65   0.4879 -0.1883 -2.65 UV 0.1 0.9 0.15 0.9 0.15 0.76 0.1 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.631 -0.2264 -2.0282   0.7418 -0.251 -2.0338   0.7894 -0.2418 -2.65   0.6715 -0.2192 -2.65 UV 0.15 0.9 0.2 0.9 0.2 0.76 0.15 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7418 -0.251 -2.0338   0.78 -0.26 -2.04   0.83 -0.25 -2.65   0.7894 -0.2418 -2.65 UV 0.2 0.9 0.25 0.9 0.25 0.76 0.2 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.78 -0.26 -2.04   0.7418 -0.4984 -2.0462   0.7894 -0.4848 -2.65   0.83 -0.25 -2.65 UV 0.25 0.9 0.3 0.9 0.3 0.76 0.25 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7418 -0.4984 -2.0462   0.631 -0.6797 -2.0518   0.6715 -0.6635 -2.65   0.7894 -0.4848 -2.65 UV 0.3 0.9 0.35 0.9 0.35 0.76 0.3 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.631 -0.6797 -2.0518   0.4585 -0.816 -2.0562   0.4879 -0.7977 -2.65   0.6715 -0.6635 -2.65 UV 0.35 0.9 0.4 0.9 0.4 0.76 0.35 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4585 -0.816 -2.0562   0.241 -0.9011 -2.059   0.2565 -0.8815 -2.65   0.4879 -0.7977 -2.65 UV 0.4 0.9 0.45 0.9 0.45 0.76 0.4 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.241 -0.9011 -2.059   0 -0.93 -2.06   0 -0.91 -2.65   0.2565 -0.8815 -2.65 UV 0.45 0.9 0.5 0.9 0.5 0.76 0.45 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.93 -2.06   -0.241 -0.9011 -2.059   -0.2565 -0.8815 -2.65   0 -0.91 -2.65 UV 0.5 0.9 0.55 0.9 0.55 0.76 0.5 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.241 -0.9011 -2.059   -0.4585 -0.816 -2.0562   -0.4879 -0.7977 -2.65   -0.2565 -0.8815 -2.65 UV 0.55 0.9 0.6 0.9 0.6 0.76 0.55 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4585 -0.816 -2.0562   -0.631 -0.6797 -2.0518   -0.6715 -0.6635 -2.65   -0.4879 -0.7977 -2.65 UV 0.6 0.9 0.65 0.9 0.65 0.76 0.6 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.631 -0.6797 -2.0518   -0.7418 -0.4984 -2.0462   -0.7894 -0.4848 -2.65   -0.6715 -0.6635 -2.65 UV 0.65 0.9 0.7 0.9 0.7 0.76 0.65 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7418 -0.4984 -2.0462   -0.78 -0.26 -2.04   -0.83 -0.25 -2.65   -0.7894 -0.4848 -2.65 UV 0.7 0.9 0.75 0.9 0.75 0.76 0.7 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.78 -0.26 -2.04   -0.7418 -0.251 -2.0338   -0.7894 -0.2418 -2.65   -0.83 -0.25 -2.65 UV 0.75 0.9 0.8 0.9 0.8 0.76 0.75 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7418 -0.251 -2.0338   -0.631 -0.2264 -2.0282   -0.6715 -0.2192 -2.65   -0.7894 -0.2418 -2.65 UV 0.8 0.9 0.85 0.9 0.85 0.76 0.8 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.631 -0.2264 -2.0282   -0.4585 -0.1927 -2.0238   -0.4879 -0.1883 -2.65   -0.6715 -0.2192 -2.65 UV 0.85 0.9 0.9 0.9 0.9 0.76 0.85 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4585 -0.1927 -2.0238   -0.241 -0.1594 -2.021   -0.2565 -0.1578 -2.65   -0.4879 -0.1883 -2.65 UV 0.9 0.9 0.95 0.9 0.95 0.76 0.9 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.241 -0.1594 -2.021   0 -0.14 -2.02   0 -0.14 -2.65   -0.2565 -0.1578 -2.65 UV 0.95 0.9 1 0.9 1 0.76 0.95 0.76 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.14 -2.65   0.2565 -0.1578 -2.65   0.2596 -0.1578 -3.55   0 -0.14 -3.55 UV 0 0.76 0.05 0.76 0.05 0.58 0 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2565 -0.1578 -2.65   0.4879 -0.1883 -2.65   0.4937 -0.1883 -3.55   0.2596 -0.1578 -3.55 UV 0.05 0.76 0.1 0.76 0.1 0.58 0.05 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4879 -0.1883 -2.65   0.6715 -0.2192 -2.65   0.6796 -0.2192 -3.55   0.4937 -0.1883 -3.55 UV 0.1 0.76 0.15 0.76 0.15 0.58 0.1 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6715 -0.2192 -2.65   0.7894 -0.2418 -2.65   0.7989 -0.2418 -3.55   0.6796 -0.2192 -3.55 UV 0.15 0.76 0.2 0.76 0.2 0.58 0.15 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7894 -0.2418 -2.65   0.83 -0.25 -2.65   0.84 -0.25 -3.55   0.7989 -0.2418 -3.55 UV 0.2 0.76 0.25 0.76 0.25 0.58 0.2 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.83 -0.25 -2.65   0.7894 -0.4848 -2.65   0.7989 -0.4706 -3.55   0.84 -0.25 -3.55 UV 0.25 0.76 0.3 0.76 0.3 0.58 0.25 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7894 -0.4848 -2.65   0.6715 -0.6635 -2.65   0.6796 -0.6384 -3.55   0.7989 -0.4706 -3.55 UV 0.3 0.76 0.35 0.76 0.35 0.58 0.3 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6715 -0.6635 -2.65   0.4879 -0.7977 -2.65   0.4937 -0.7645 -3.55   0.6796 -0.6384 -3.55 UV 0.35 0.76 0.4 0.76 0.4 0.58 0.35 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4879 -0.7977 -2.65   0.2565 -0.8815 -2.65   0.2596 -0.8432 -3.55   0.4937 -0.7645 -3.55 UV 0.4 0.76 0.45 0.76 0.45 0.58 0.4 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2565 -0.8815 -2.65   0 -0.91 -2.65   0 -0.87 -3.55   0.2596 -0.8432 -3.55 UV 0.45 0.76 0.5 0.76 0.5 0.58 0.45 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.91 -2.65   -0.2565 -0.8815 -2.65   -0.2596 -0.8432 -3.55   0 -0.87 -3.55 UV 0.5 0.76 0.55 0.76 0.55 0.58 0.5 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2565 -0.8815 -2.65   -0.4879 -0.7977 -2.65   -0.4937 -0.7645 -3.55   -0.2596 -0.8432 -3.55 UV 0.55 0.76 0.6 0.76 0.6 0.58 0.55 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4879 -0.7977 -2.65   -0.6715 -0.6635 -2.65   -0.6796 -0.6384 -3.55   -0.4937 -0.7645 -3.55 UV 0.6 0.76 0.65 0.76 0.65 0.58 0.6 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6715 -0.6635 -2.65   -0.7894 -0.4848 -2.65   -0.7989 -0.4706 -3.55   -0.6796 -0.6384 -3.55 UV 0.65 0.76 0.7 0.76 0.7 0.58 0.65 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7894 -0.4848 -2.65   -0.83 -0.25 -2.65   -0.84 -0.25 -3.55   -0.7989 -0.4706 -3.55 UV 0.7 0.76 0.75 0.76 0.75 0.58 0.7 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.83 -0.25 -2.65   -0.7894 -0.2418 -2.65   -0.7989 -0.2418 -3.55   -0.84 -0.25 -3.55 UV 0.75 0.76 0.8 0.76 0.8 0.58 0.75 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7894 -0.2418 -2.65   -0.6715 -0.2192 -2.65   -0.6796 -0.2192 -3.55   -0.7989 -0.2418 -3.55 UV 0.8 0.76 0.85 0.76 0.85 0.58 0.8 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6715 -0.2192 -2.65   -0.4879 -0.1883 -2.65   -0.4937 -0.1883 -3.55   -0.6796 -0.2192 -3.55 UV 0.85 0.76 0.9 0.76 0.9 0.58 0.85 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4879 -0.1883 -2.65   -0.2565 -0.1578 -2.65   -0.2596 -0.1578 -3.55   -0.4937 -0.1883 -3.55 UV 0.9 0.76 0.95 0.76 0.95 0.58 0.9 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2565 -0.1578 -2.65   0 -0.14 -2.65   0 -0.14 -3.55   -0.2596 -0.1578 -3.55 UV 0.95 0.76 1 0.76 1 0.58 0.95 0.58 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.14 -3.55   0.2596 -0.1578 -3.55   0.2534 -0.1578 -4.45   0 -0.14 -4.45 UV 0 0.58 0.05 0.58 0.05 0.41 0 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2596 -0.1578 -3.55   0.4937 -0.1883 -3.55   0.482 -0.1883 -4.45   0.2534 -0.1578 -4.45 UV 0.05 0.58 0.1 0.58 0.1 0.41 0.05 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4937 -0.1883 -3.55   0.6796 -0.2192 -3.55   0.6634 -0.2192 -4.45   0.482 -0.1883 -4.45 UV 0.1 0.58 0.15 0.58 0.15 0.41 0.1 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6796 -0.2192 -3.55   0.7989 -0.2418 -3.55   0.7799 -0.2418 -4.45   0.6634 -0.2192 -4.45 UV 0.15 0.58 0.2 0.58 0.2 0.41 0.15 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7989 -0.2418 -3.55   0.84 -0.25 -3.55   0.82 -0.25 -4.45   0.7799 -0.2418 -4.45 UV 0.2 0.58 0.25 0.58 0.25 0.41 0.2 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.84 -0.25 -3.55   0.7989 -0.4706 -3.55   0.7799 -0.4528 -4.45   0.82 -0.25 -4.45 UV 0.25 0.58 0.3 0.58 0.3 0.41 0.25 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7989 -0.4706 -3.55   0.6796 -0.6384 -3.55   0.6634 -0.6071 -4.45   0.7799 -0.4528 -4.45 UV 0.3 0.58 0.35 0.58 0.35 0.41 0.3 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6796 -0.6384 -3.55   0.4937 -0.7645 -3.55   0.482 -0.723 -4.45   0.6634 -0.6071 -4.45 UV 0.35 0.58 0.4 0.58 0.4 0.41 0.35 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4937 -0.7645 -3.55   0.2596 -0.8432 -3.55   0.2534 -0.7954 -4.45   0.482 -0.723 -4.45 UV 0.4 0.58 0.45 0.58 0.45 0.41 0.4 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2596 -0.8432 -3.55   0 -0.87 -3.55   0 -0.82 -4.45   0.2534 -0.7954 -4.45 UV 0.45 0.58 0.5 0.58 0.5 0.41 0.45 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.87 -3.55   -0.2596 -0.8432 -3.55   -0.2534 -0.7954 -4.45   0 -0.82 -4.45 UV 0.5 0.58 0.55 0.58 0.55 0.41 0.5 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2596 -0.8432 -3.55   -0.4937 -0.7645 -3.55   -0.482 -0.723 -4.45   -0.2534 -0.7954 -4.45 UV 0.55 0.58 0.6 0.58 0.6 0.41 0.55 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4937 -0.7645 -3.55   -0.6796 -0.6384 -3.55   -0.6634 -0.6071 -4.45   -0.482 -0.723 -4.45 UV 0.6 0.58 0.65 0.58 0.65 0.41 0.6 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6796 -0.6384 -3.55   -0.7989 -0.4706 -3.55   -0.7799 -0.4528 -4.45   -0.6634 -0.6071 -4.45 UV 0.65 0.58 0.7 0.58 0.7 0.41 0.65 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7989 -0.4706 -3.55   -0.84 -0.25 -3.55   -0.82 -0.25 -4.45   -0.7799 -0.4528 -4.45 UV 0.7 0.58 0.75 0.58 0.75 0.41 0.7 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.84 -0.25 -3.55   -0.7989 -0.2418 -3.55   -0.7799 -0.2418 -4.45   -0.82 -0.25 -4.45 UV 0.75 0.58 0.8 0.58 0.8 0.41 0.75 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7989 -0.2418 -3.55   -0.6796 -0.2192 -3.55   -0.6634 -0.2192 -4.45   -0.7799 -0.2418 -4.45 UV 0.8 0.58 0.85 0.58 0.85 0.41 0.8 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6796 -0.2192 -3.55   -0.4937 -0.1883 -3.55   -0.482 -0.1883 -4.45   -0.6634 -0.2192 -4.45 UV 0.85 0.58 0.9 0.58 0.9 0.41 0.85 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4937 -0.1883 -3.55   -0.2596 -0.1578 -3.55   -0.2534 -0.1578 -4.45   -0.482 -0.1883 -4.45 UV 0.9 0.58 0.95 0.58 0.95 0.41 0.9 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2596 -0.1578 -3.55   0 -0.14 -3.55   0 -0.14 -4.45   -0.2534 -0.1578 -4.45 UV 0.95 0.58 1 0.58 1 0.41 0.95 0.41 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.14 -4.45   0.2534 -0.1578 -4.45   0.241 -0.1462 -5.05   0 -0.13 -5.05 UV 0 0.41 0.05 0.41 0.05 0.3 0 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2534 -0.1578 -4.45   0.482 -0.1883 -4.45   0.4585 -0.1739 -5.05   0.241 -0.1462 -5.05 UV 0.05 0.41 0.1 0.41 0.1 0.3 0.05 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.482 -0.1883 -4.45   0.6634 -0.2192 -4.45   0.631 -0.202 -5.05   0.4585 -0.1739 -5.05 UV 0.1 0.41 0.15 0.41 0.15 0.3 0.1 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6634 -0.2192 -4.45   0.7799 -0.2418 -4.45   0.7418 -0.2225 -5.05   0.631 -0.202 -5.05 UV 0.15 0.41 0.2 0.41 0.2 0.3 0.15 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7799 -0.2418 -4.45   0.82 -0.25 -4.45   0.78 -0.23 -5.05   0.7418 -0.2225 -5.05 UV 0.2 0.41 0.25 0.41 0.25 0.3 0.2 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.82 -0.25 -4.45   0.7799 -0.4528 -4.45   0.7418 -0.4114 -5.05   0.78 -0.23 -5.05 UV 0.25 0.41 0.3 0.41 0.3 0.3 0.25 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7799 -0.4528 -4.45   0.6634 -0.6071 -4.45   0.631 -0.5495 -5.05   0.7418 -0.4114 -5.05 UV 0.3 0.41 0.35 0.41 0.35 0.3 0.3 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6634 -0.6071 -4.45   0.482 -0.723 -4.45   0.4585 -0.6532 -5.05   0.631 -0.5495 -5.05 UV 0.35 0.41 0.4 0.41 0.4 0.3 0.35 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.482 -0.723 -4.45   0.2534 -0.7954 -4.45   0.241 -0.718 -5.05   0.4585 -0.6532 -5.05 UV 0.4 0.41 0.45 0.41 0.45 0.3 0.4 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2534 -0.7954 -4.45   0 -0.82 -4.45   0 -0.74 -5.05   0.241 -0.718 -5.05 UV 0.45 0.41 0.5 0.41 0.5 0.3 0.45 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.82 -4.45   -0.2534 -0.7954 -4.45   -0.241 -0.718 -5.05   0 -0.74 -5.05 UV 0.5 0.41 0.55 0.41 0.55 0.3 0.5 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2534 -0.7954 -4.45   -0.482 -0.723 -4.45   -0.4585 -0.6532 -5.05   -0.241 -0.718 -5.05 UV 0.55 0.41 0.6 0.41 0.6 0.3 0.55 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.482 -0.723 -4.45   -0.6634 -0.6071 -4.45   -0.631 -0.5495 -5.05   -0.4585 -0.6532 -5.05 UV 0.6 0.41 0.65 0.41 0.65 0.3 0.6 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6634 -0.6071 -4.45   -0.7799 -0.4528 -4.45   -0.7418 -0.4114 -5.05   -0.631 -0.5495 -5.05 UV 0.65 0.41 0.7 0.41 0.7 0.3 0.65 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7799 -0.4528 -4.45   -0.82 -0.25 -4.45   -0.78 -0.23 -5.05   -0.7418 -0.4114 -5.05 UV 0.7 0.41 0.75 0.41 0.75 0.3 0.7 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.82 -0.25 -4.45   -0.7799 -0.2418 -4.45   -0.7418 -0.2225 -5.05   -0.78 -0.23 -5.05 UV 0.75 0.41 0.8 0.41 0.8 0.3 0.75 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7799 -0.2418 -4.45   -0.6634 -0.2192 -4.45   -0.631 -0.202 -5.05   -0.7418 -0.2225 -5.05 UV 0.8 0.41 0.85 0.41 0.85 0.3 0.8 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6634 -0.2192 -4.45   -0.482 -0.1883 -4.45   -0.4585 -0.1739 -5.05   -0.631 -0.202 -5.05 UV 0.85 0.41 0.9 0.41 0.9 0.3 0.85 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.482 -0.1883 -4.45   -0.2534 -0.1578 -4.45   -0.241 -0.1462 -5.05   -0.4585 -0.1739 -5.05 UV 0.9 0.41 0.95 0.41 0.95 0.3 0.9 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2534 -0.1578 -4.45   0 -0.14 -4.45   0 -0.13 -5.05   -0.241 -0.1462 -5.05 UV 0.95 0.41 1 0.41 1 0.3 0.95 0.3 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.13 -5.05   0.241 -0.1462 -5.05   0.1978 -0.143 -5.85   0 -0.13 -5.85 UV 0 0.3 0.05 0.3 0.05 0.17 0 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.241 -0.1462 -5.05   0.4585 -0.1739 -5.05   0.3762 -0.1651 -5.85   0.1978 -0.143 -5.85 UV 0.05 0.3 0.1 0.3 0.1 0.17 0.05 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4585 -0.1739 -5.05   0.631 -0.202 -5.05   0.5178 -0.1876 -5.85   0.3762 -0.1651 -5.85 UV 0.1 0.3 0.15 0.3 0.15 0.17 0.1 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.631 -0.202 -5.05   0.7418 -0.2225 -5.05   0.6087 -0.204 -5.85   0.5178 -0.1876 -5.85 UV 0.15 0.3 0.2 0.3 0.2 0.17 0.15 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7418 -0.2225 -5.05   0.78 -0.23 -5.05   0.64 -0.21 -5.85   0.6087 -0.204 -5.85 UV 0.2 0.3 0.25 0.3 0.25 0.17 0.2 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.78 -0.23 -5.05   0.7418 -0.4114 -5.05   0.6087 -0.3274 -5.85   0.64 -0.21 -5.85 UV 0.25 0.3 0.3 0.3 0.3 0.17 0.25 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.7418 -0.4114 -5.05   0.631 -0.5495 -5.05   0.5178 -0.4167 -5.85   0.6087 -0.3274 -5.85 UV 0.3 0.3 0.35 0.3 0.35 0.17 0.3 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.631 -0.5495 -5.05   0.4585 -0.6532 -5.05   0.3762 -0.4839 -5.85   0.5178 -0.4167 -5.85 UV 0.35 0.3 0.4 0.3 0.4 0.17 0.35 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.4585 -0.6532 -5.05   0.241 -0.718 -5.05   0.1978 -0.5257 -5.85   0.3762 -0.4839 -5.85 UV 0.4 0.3 0.45 0.3 0.45 0.17 0.4 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.241 -0.718 -5.05   0 -0.74 -5.05   0 -0.54 -5.85   0.1978 -0.5257 -5.85 UV 0.45 0.3 0.5 0.3 0.5 0.17 0.45 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.74 -5.05   -0.241 -0.718 -5.05   -0.1978 -0.5257 -5.85   0 -0.54 -5.85 UV 0.5 0.3 0.55 0.3 0.55 0.17 0.5 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.241 -0.718 -5.05   -0.4585 -0.6532 -5.05   -0.3762 -0.4839 -5.85   -0.1978 -0.5257 -5.85 UV 0.55 0.3 0.6 0.3 0.6 0.17 0.55 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4585 -0.6532 -5.05   -0.631 -0.5495 -5.05   -0.5178 -0.4167 -5.85   -0.3762 -0.4839 -5.85 UV 0.6 0.3 0.65 0.3 0.65 0.17 0.6 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.631 -0.5495 -5.05   -0.7418 -0.4114 -5.05   -0.6087 -0.3274 -5.85   -0.5178 -0.4167 -5.85 UV 0.65 0.3 0.7 0.3 0.7 0.17 0.65 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7418 -0.4114 -5.05   -0.78 -0.23 -5.05   -0.64 -0.21 -5.85   -0.6087 -0.3274 -5.85 UV 0.7 0.3 0.75 0.3 0.75 0.17 0.7 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.78 -0.23 -5.05   -0.7418 -0.2225 -5.05   -0.6087 -0.204 -5.85   -0.64 -0.21 -5.85 UV 0.75 0.3 0.8 0.3 0.8 0.17 0.75 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.7418 -0.2225 -5.05   -0.631 -0.202 -5.05   -0.5178 -0.1876 -5.85   -0.6087 -0.204 -5.85 UV 0.8 0.3 0.85 0.3 0.85 0.17 0.8 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.631 -0.202 -5.05   -0.4585 -0.1739 -5.05   -0.3762 -0.1651 -5.85   -0.5178 -0.1876 -5.85 UV 0.85 0.3 0.9 0.3 0.9 0.17 0.85 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.4585 -0.1739 -5.05   -0.241 -0.1462 -5.05   -0.1978 -0.143 -5.85   -0.3762 -0.1651 -5.85 UV 0.9 0.3 0.95 0.3 0.95 0.17 0.9 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.241 -0.1462 -5.05   0 -0.13 -5.05   0 -0.13 -5.85   -0.1978 -0.143 -5.85 UV 0.95 0.3 1 0.3 1 0.17 0.95 0.17 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.13 -5.85   0.1978 -0.143 -5.85   0.1298 -0.1381 -6.5   0 -0.13 -6.5 UV 0 0.17 0.05 0.17 0.05 0.07 0 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.1978 -0.143 -5.85   0.3762 -0.1651 -5.85   0.2469 -0.1519 -6.5   0.1298 -0.1381 -6.5 UV 0.05 0.17 0.1 0.17 0.1 0.07 0.05 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3762 -0.1651 -5.85   0.5178 -0.1876 -5.85   0.3398 -0.166 -6.5   0.2469 -0.1519 -6.5 UV 0.1 0.17 0.15 0.17 0.15 0.07 0.1 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.5178 -0.1876 -5.85   0.6087 -0.204 -5.85   0.3994 -0.1763 -6.5   0.3398 -0.166 -6.5 UV 0.15 0.17 0.2 0.17 0.2 0.07 0.15 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6087 -0.204 -5.85   0.64 -0.21 -5.85   0.42 -0.18 -6.5   0.3994 -0.1763 -6.5 UV 0.2 0.17 0.25 0.17 0.25 0.07 0.2 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.64 -0.21 -5.85   0.6087 -0.3274 -5.85   0.3994 -0.2369 -6.5   0.42 -0.18 -6.5 UV 0.25 0.17 0.3 0.17 0.3 0.07 0.25 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.6087 -0.3274 -5.85   0.5178 -0.4167 -5.85   0.3398 -0.2802 -6.5   0.3994 -0.2369 -6.5 UV 0.3 0.17 0.35 0.17 0.35 0.07 0.3 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.5178 -0.4167 -5.85   0.3762 -0.4839 -5.85   0.2469 -0.3128 -6.5   0.3398 -0.2802 -6.5 UV 0.35 0.17 0.4 0.17 0.4 0.07 0.35 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3762 -0.4839 -5.85   0.1978 -0.5257 -5.85   0.1298 -0.3331 -6.5   0.2469 -0.3128 -6.5 UV 0.4 0.17 0.45 0.17 0.45 0.07 0.4 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.1978 -0.5257 -5.85   0 -0.54 -5.85   0 -0.34 -6.5   0.1298 -0.3331 -6.5 UV 0.45 0.17 0.5 0.17 0.5 0.07 0.45 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.54 -5.85   -0.1978 -0.5257 -5.85   -0.1298 -0.3331 -6.5   0 -0.34 -6.5 UV 0.5 0.17 0.55 0.17 0.55 0.07 0.5 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.1978 -0.5257 -5.85   -0.3762 -0.4839 -5.85   -0.2469 -0.3128 -6.5   -0.1298 -0.3331 -6.5 UV 0.55 0.17 0.6 0.17 0.6 0.07 0.55 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3762 -0.4839 -5.85   -0.5178 -0.4167 -5.85   -0.3398 -0.2802 -6.5   -0.2469 -0.3128 -6.5 UV 0.6 0.17 0.65 0.17 0.65 0.07 0.6 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.5178 -0.4167 -5.85   -0.6087 -0.3274 -5.85   -0.3994 -0.2369 -6.5   -0.3398 -0.2802 -6.5 UV 0.65 0.17 0.7 0.17 0.7 0.07 0.65 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6087 -0.3274 -5.85   -0.64 -0.21 -5.85   -0.42 -0.18 -6.5   -0.3994 -0.2369 -6.5 UV 0.7 0.17 0.75 0.17 0.75 0.07 0.7 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.64 -0.21 -5.85   -0.6087 -0.204 -5.85   -0.3994 -0.1763 -6.5   -0.42 -0.18 -6.5 UV 0.75 0.17 0.8 0.17 0.8 0.07 0.75 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.6087 -0.204 -5.85   -0.5178 -0.1876 -5.85   -0.3398 -0.166 -6.5   -0.3994 -0.1763 -6.5 UV 0.8 0.17 0.85 0.17 0.85 0.07 0.8 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.5178 -0.1876 -5.85   -0.3762 -0.1651 -5.85   -0.2469 -0.1519 -6.5   -0.3398 -0.166 -6.5 UV 0.85 0.17 0.9 0.17 0.9 0.07 0.85 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3762 -0.1651 -5.85   -0.1978 -0.143 -5.85   -0.1298 -0.1381 -6.5   -0.2469 -0.1519 -6.5 UV 0.9 0.17 0.95 0.17 0.95 0.07 0.9 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.1978 -0.143 -5.85   0 -0.13 -5.85   0 -0.13 -6.5   -0.1298 -0.1381 -6.5 UV 0.95 0.17 1 0.17 1 0.07 0.95 0.07 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.13 -6.5   0.1298 -0.1381 -6.5   0.0556 -0.1316 -7.05   0 -0.13 -7.05 UV 0 0.07 0.05 0.07 0.05 0 0 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.1298 -0.1381 -6.5   0.2469 -0.1519 -6.5   0.1058 -0.1344 -7.05   0.0556 -0.1316 -7.05 UV 0.05 0.07 0.1 0.07 0.1 0 0.05 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2469 -0.1519 -6.5   0.3398 -0.166 -6.5   0.1456 -0.1372 -7.05   0.1058 -0.1344 -7.05 UV 0.1 0.07 0.15 0.07 0.15 0 0.1 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3398 -0.166 -6.5   0.3994 -0.1763 -6.5   0.1712 -0.1393 -7.05   0.1456 -0.1372 -7.05 UV 0.15 0.07 0.2 0.07 0.2 0 0.15 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3994 -0.1763 -6.5   0.42 -0.18 -6.5   0.18 -0.14 -7.05   0.1712 -0.1393 -7.05 UV 0.2 0.07 0.25 0.07 0.25 0 0.2 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.42 -0.18 -6.5   0.3994 -0.2369 -6.5   0.1712 -0.1542 -7.05   0.18 -0.14 -7.05 UV 0.25 0.07 0.3 0.07 0.3 0 0.25 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3994 -0.2369 -6.5   0.3398 -0.2802 -6.5   0.1456 -0.1651 -7.05   0.1712 -0.1542 -7.05 UV 0.3 0.07 0.35 0.07 0.35 0 0.3 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.3398 -0.2802 -6.5   0.2469 -0.3128 -6.5   0.1058 -0.1732 -7.05   0.1456 -0.1651 -7.05 UV 0.35 0.07 0.4 0.07 0.4 0 0.35 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.2469 -0.3128 -6.5   0.1298 -0.3331 -6.5   0.0556 -0.1783 -7.05   0.1058 -0.1732 -7.05 UV 0.4 0.07 0.45 0.07 0.45 0 0.4 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0.1298 -0.3331 -6.5   0 -0.34 -6.5   0 -0.18 -7.05   0.0556 -0.1783 -7.05 UV 0.45 0.07 0.5 0.07 0.5 0 0.45 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive 0 -0.34 -6.5   -0.1298 -0.3331 -6.5   -0.0556 -0.1783 -7.05   0 -0.18 -7.05 UV 0.5 0.07 0.55 0.07 0.55 0 0.5 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.1298 -0.3331 -6.5   -0.2469 -0.3128 -6.5   -0.1058 -0.1732 -7.05   -0.0556 -0.1783 -7.05 UV 0.55 0.07 0.6 0.07 0.6 0 0.55 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2469 -0.3128 -6.5   -0.3398 -0.2802 -6.5   -0.1456 -0.1651 -7.05   -0.1058 -0.1732 -7.05 UV 0.6 0.07 0.65 0.07 0.65 0 0.6 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3398 -0.2802 -6.5   -0.3994 -0.2369 -6.5   -0.1712 -0.1542 -7.05   -0.1456 -0.1651 -7.05 UV 0.65 0.07 0.7 0.07 0.7 0 0.65 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3994 -0.2369 -6.5   -0.42 -0.18 -6.5   -0.18 -0.14 -7.05   -0.1712 -0.1542 -7.05 UV 0.7 0.07 0.75 0.07 0.75 0 0.7 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.42 -0.18 -6.5   -0.3994 -0.1763 -6.5   -0.1712 -0.1393 -7.05   -0.18 -0.14 -7.05 UV 0.75 0.07 0.8 0.07 0.8 0 0.75 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3994 -0.1763 -6.5   -0.3398 -0.166 -6.5   -0.1456 -0.1372 -7.05   -0.1712 -0.1393 -7.05 UV 0.8 0.07 0.85 0.07 0.85 0 0.8 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.3398 -0.166 -6.5   -0.2469 -0.1519 -6.5   -0.1058 -0.1344 -7.05   -0.1456 -0.1372 -7.05 UV 0.85 0.07 0.9 0.07 0.9 0 0.85 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.2469 -0.1519 -6.5   -0.1298 -0.1381 -6.5   -0.0556 -0.1316 -7.05   -0.1058 -0.1344 -7.05 UV 0.9 0.07 0.95 0.07 0.95 0 0.9 0 LAYER valkyrie_intake
+QUAD vi_cowl_olive -0.1298 -0.1381 -6.5   0 -0.13 -6.5   0 -0.13 -7.05   -0.0556 -0.1316 -7.05 UV 0.95 0.07 1 0.07 1 0 0.95 0 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0 -0.13 -7.05   0.0556 -0.1316 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.0556 -0.1316 -7.05   0.1058 -0.1344 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1058 -0.1344 -7.05   0.1456 -0.1372 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1456 -0.1372 -7.05   0.1712 -0.1393 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1712 -0.1393 -7.05   0.18 -0.14 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.18 -0.14 -7.05   0.1712 -0.1542 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1712 -0.1542 -7.05   0.1456 -0.1651 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1456 -0.1651 -7.05   0.1058 -0.1732 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.1058 -0.1732 -7.05   0.0556 -0.1783 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0.0556 -0.1783 -7.05   0 -0.18 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   0 -0.18 -7.05   -0.0556 -0.1783 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.0556 -0.1783 -7.05   -0.1058 -0.1732 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1058 -0.1732 -7.05   -0.1456 -0.1651 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1456 -0.1651 -7.05   -0.1712 -0.1542 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1712 -0.1542 -7.05   -0.18 -0.14 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.18 -0.14 -7.05   -0.1712 -0.1393 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1712 -0.1393 -7.05   -0.1456 -0.1372 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1456 -0.1372 -7.05   -0.1058 -0.1344 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.1058 -0.1344 -7.05   -0.0556 -0.1316 -7.05 LAYER valkyrie_intake
+TRI vi_cowl_olive 0 -0.155 -7.12   -0.0556 -0.1316 -7.05   0 -0.13 -7.05 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0 -0.24 -1.62   0 -0.265 -1.575   0.1931 -0.2861 -1.5794   0.2101 -0.2627 -1.6244 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0 -0.265 -1.575   0 -0.305 -1.625   0.1746 -0.3244 -1.6294   0.1931 -0.2861 -1.5794 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.2101 -0.2627 -1.6244   0.1931 -0.2861 -1.5794   0.3674 -0.322 -1.5922   0.3997 -0.3014 -1.6372 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.1931 -0.2861 -1.5794   0.1746 -0.3244 -1.6294   0.3321 -0.3577 -1.6422   0.3674 -0.322 -1.5922 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.3997 -0.3014 -1.6372   0.3674 -0.322 -1.5922   0.5056 -0.3586 -1.6121   0.5501 -0.3408 -1.6571 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.3674 -0.322 -1.5922   0.3321 -0.3577 -1.6422   0.4571 -0.3914 -1.6621   0.5056 -0.3586 -1.6121 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5501 -0.3408 -1.6571   0.5056 -0.3586 -1.6121   0.5944 -0.3853 -1.6372   0.6467 -0.3695 -1.6822 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5056 -0.3586 -1.6121   0.4571 -0.3914 -1.6621   0.5373 -0.416 -1.6872   0.5944 -0.3853 -1.6372 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.6467 -0.3695 -1.6822   0.5944 -0.3853 -1.6372   0.625 -0.395 -1.665   0.68 -0.38 -1.71 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5944 -0.3853 -1.6372   0.5373 -0.416 -1.6872   0.565 -0.425 -1.715   0.625 -0.395 -1.665 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.68 -0.38 -1.71   0.625 -0.395 -1.665   0.5944 -0.5764 -1.6928   0.6467 -0.5792 -1.7378 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.625 -0.395 -1.665   0.565 -0.425 -1.715   0.5373 -0.5798 -1.7428   0.5944 -0.5764 -1.6928 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.6467 -0.5792 -1.7378   0.5944 -0.5764 -1.6928   0.5056 -0.7145 -1.7179   0.5501 -0.7308 -1.7629 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5944 -0.5764 -1.6928   0.5373 -0.5798 -1.7428   0.4571 -0.6975 -1.7679   0.5056 -0.7145 -1.7179 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5501 -0.7308 -1.7629   0.5056 -0.7145 -1.7179   0.3674 -0.8182 -1.7378   0.3997 -0.8447 -1.7828 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.5056 -0.7145 -1.7179   0.4571 -0.6975 -1.7679   0.3321 -0.786 -1.7878   0.3674 -0.8182 -1.7378 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.3997 -0.8447 -1.7828   0.3674 -0.8182 -1.7378   0.1931 -0.883 -1.7506   0.2101 -0.9158 -1.7956 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.3674 -0.8182 -1.7378   0.3321 -0.786 -1.7878   0.1746 -0.8412 -1.8006   0.1931 -0.883 -1.7506 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.2101 -0.9158 -1.7956   0.1931 -0.883 -1.7506   0 -0.905 -1.755   0 -0.94 -1.8 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0.1931 -0.883 -1.7506   0.1746 -0.8412 -1.8006   0 -0.86 -1.805   0 -0.905 -1.755 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0 -0.94 -1.8   0 -0.905 -1.755   -0.1931 -0.883 -1.7506   -0.2101 -0.9158 -1.7956 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium 0 -0.905 -1.755   0 -0.86 -1.805   -0.1746 -0.8412 -1.8006   -0.1931 -0.883 -1.7506 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.2101 -0.9158 -1.7956   -0.1931 -0.883 -1.7506   -0.3674 -0.8182 -1.7378   -0.3997 -0.8447 -1.7828 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.1931 -0.883 -1.7506   -0.1746 -0.8412 -1.8006   -0.3321 -0.786 -1.7878   -0.3674 -0.8182 -1.7378 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.3997 -0.8447 -1.7828   -0.3674 -0.8182 -1.7378   -0.5056 -0.7145 -1.7179   -0.5501 -0.7308 -1.7629 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.3674 -0.8182 -1.7378   -0.3321 -0.786 -1.7878   -0.4571 -0.6975 -1.7679   -0.5056 -0.7145 -1.7179 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5501 -0.7308 -1.7629   -0.5056 -0.7145 -1.7179   -0.5944 -0.5764 -1.6928   -0.6467 -0.5792 -1.7378 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5056 -0.7145 -1.7179   -0.4571 -0.6975 -1.7679   -0.5373 -0.5798 -1.7428   -0.5944 -0.5764 -1.6928 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.6467 -0.5792 -1.7378   -0.5944 -0.5764 -1.6928   -0.625 -0.395 -1.665   -0.68 -0.38 -1.71 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5944 -0.5764 -1.6928   -0.5373 -0.5798 -1.7428   -0.565 -0.425 -1.715   -0.625 -0.395 -1.665 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.68 -0.38 -1.71   -0.625 -0.395 -1.665   -0.5944 -0.3853 -1.6372   -0.6467 -0.3695 -1.6822 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.625 -0.395 -1.665   -0.565 -0.425 -1.715   -0.5373 -0.416 -1.6872   -0.5944 -0.3853 -1.6372 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.6467 -0.3695 -1.6822   -0.5944 -0.3853 -1.6372   -0.5056 -0.3586 -1.6121   -0.5501 -0.3408 -1.6571 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5944 -0.3853 -1.6372   -0.5373 -0.416 -1.6872   -0.4571 -0.3914 -1.6621   -0.5056 -0.3586 -1.6121 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5501 -0.3408 -1.6571   -0.5056 -0.3586 -1.6121   -0.3674 -0.322 -1.5922   -0.3997 -0.3014 -1.6372 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.5056 -0.3586 -1.6121   -0.4571 -0.3914 -1.6621   -0.3321 -0.3577 -1.6422   -0.3674 -0.322 -1.5922 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.3997 -0.3014 -1.6372   -0.3674 -0.322 -1.5922   -0.1931 -0.2861 -1.5794   -0.2101 -0.2627 -1.6244 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.3674 -0.322 -1.5922   -0.3321 -0.3577 -1.6422   -0.1746 -0.3244 -1.6294   -0.1931 -0.2861 -1.5794 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.2101 -0.2627 -1.6244   -0.1931 -0.2861 -1.5794   0 -0.265 -1.575   0 -0.24 -1.62 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_lip_titanium -0.1931 -0.2861 -1.5794   -0.1746 -0.3244 -1.6294   0 -0.305 -1.625   0 -0.265 -1.575 UV 0 0 0 1 1 1 1 0 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.305 -1.625   0 -0.2764 -1.86   0.1361 -0.2927 -1.8613   0.1746 -0.3244 -1.6294 UV 0 1 0 0.72 0.05 0.72 0.05 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1746 -0.3244 -1.6294   0.1361 -0.2927 -1.8613   0.2589 -0.3267 -1.8652   0.3321 -0.3577 -1.6422 UV 0.05 1 0.05 0.72 0.1 0.72 0.1 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3321 -0.3577 -1.6422   0.2589 -0.3267 -1.8652   0.3563 -0.3695 -1.8712   0.4571 -0.3914 -1.6621 UV 0.1 1 0.1 0.72 0.15 0.72 0.15 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.4571 -0.3914 -1.6621   0.3563 -0.3695 -1.8712   0.4188 -0.4134 -1.8788   0.5373 -0.416 -1.6872 UV 0.15 1 0.15 0.72 0.2 0.72 0.2 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.5373 -0.416 -1.6872   0.4188 -0.4134 -1.8788   0.4404 -0.4516 -1.8872   0.565 -0.425 -1.715 UV 0.2 1 0.2 0.72 0.25 0.72 0.25 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.565 -0.425 -1.715   0.4404 -0.4516 -1.8872   0.4188 -0.5839 -1.8956   0.5373 -0.5798 -1.7428 UV 0.25 1 0.25 0.72 0.3 0.72 0.3 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.5373 -0.5798 -1.7428   0.4188 -0.5839 -1.8956   0.3563 -0.6893 -1.9032   0.4571 -0.6975 -1.7679 UV 0.3 1 0.3 0.72 0.35 0.72 0.35 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.4571 -0.6975 -1.7679   0.3563 -0.6893 -1.9032   0.2589 -0.7697 -1.9092   0.3321 -0.786 -1.7878 UV 0.35 1 0.35 0.72 0.4 0.72 0.4 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3321 -0.786 -1.7878   0.2589 -0.7697 -1.9092   0.1361 -0.8203 -1.9131   0.1746 -0.8412 -1.8006 UV 0.4 1 0.4 0.72 0.45 0.72 0.45 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1746 -0.8412 -1.8006   0.1361 -0.8203 -1.9131   0 -0.8376 -1.9144   0 -0.86 -1.805 UV 0.45 1 0.45 0.72 0.5 0.72 0.5 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.86 -1.805   0 -0.8376 -1.9144   -0.1361 -0.8203 -1.9131   -0.1746 -0.8412 -1.8006 UV 0.5 1 0.5 0.72 0.55 0.72 0.55 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1746 -0.8412 -1.8006   -0.1361 -0.8203 -1.9131   -0.2589 -0.7697 -1.9092   -0.3321 -0.786 -1.7878 UV 0.55 1 0.55 0.72 0.6 0.72 0.6 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3321 -0.786 -1.7878   -0.2589 -0.7697 -1.9092   -0.3563 -0.6893 -1.9032   -0.4571 -0.6975 -1.7679 UV 0.6 1 0.6 0.72 0.65 0.72 0.65 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.4571 -0.6975 -1.7679   -0.3563 -0.6893 -1.9032   -0.4188 -0.5839 -1.8956   -0.5373 -0.5798 -1.7428 UV 0.65 1 0.65 0.72 0.7 0.72 0.7 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.5373 -0.5798 -1.7428   -0.4188 -0.5839 -1.8956   -0.4404 -0.4516 -1.8872   -0.565 -0.425 -1.715 UV 0.7 1 0.7 0.72 0.75 0.72 0.75 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.565 -0.425 -1.715   -0.4404 -0.4516 -1.8872   -0.4188 -0.4134 -1.8788   -0.5373 -0.416 -1.6872 UV 0.75 1 0.75 0.72 0.8 0.72 0.8 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.5373 -0.416 -1.6872   -0.4188 -0.4134 -1.8788   -0.3563 -0.3695 -1.8712   -0.4571 -0.3914 -1.6621 UV 0.8 1 0.8 0.72 0.85 0.72 0.85 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.4571 -0.3914 -1.6621   -0.3563 -0.3695 -1.8712   -0.2589 -0.3267 -1.8652   -0.3321 -0.3577 -1.6422 UV 0.85 1 0.85 0.72 0.9 0.72 0.9 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3321 -0.3577 -1.6422   -0.2589 -0.3267 -1.8652   -0.1361 -0.2927 -1.8613   -0.1746 -0.3244 -1.6294 UV 0.9 1 0.9 0.72 0.95 0.72 0.95 1 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1746 -0.3244 -1.6294   -0.1361 -0.2927 -1.8613   0 -0.2764 -1.86   0 -0.305 -1.625 UV 0.95 1 0.95 0.72 1 0.72 1 1 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.2764 -1.86   0 -0.2163 -2.08   0.1085 -0.2306 -2.0801   0.1361 -0.2927 -1.8613 UV 0 0.72 0 0.44 0.05 0.44 0.05 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1361 -0.2927 -1.8613   0.1085 -0.2306 -2.0801   0.2065 -0.2697 -2.0805   0.2589 -0.3267 -1.8652 UV 0.05 0.72 0.05 0.44 0.1 0.44 0.1 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2589 -0.3267 -1.8652   0.2065 -0.2697 -2.0805   0.2842 -0.3288 -2.081   0.3563 -0.3695 -1.8712 UV 0.1 0.72 0.1 0.44 0.15 0.44 0.15 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3563 -0.3695 -1.8712   0.2842 -0.3288 -2.081   0.3341 -0.4014 -2.0817   0.4188 -0.4134 -1.8788 UV 0.15 0.72 0.15 0.44 0.2 0.44 0.2 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.4188 -0.4134 -1.8788   0.3341 -0.4014 -2.0817   0.3513 -0.48 -2.0825   0.4404 -0.4516 -1.8872 UV 0.2 0.72 0.2 0.44 0.25 0.44 0.25 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.4404 -0.4516 -1.8872   0.3513 -0.48 -2.0825   0.3341 -0.6057 -2.0833   0.4188 -0.5839 -1.8956 UV 0.25 0.72 0.25 0.44 0.3 0.44 0.3 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.4188 -0.5839 -1.8956   0.3341 -0.6057 -2.0833   0.2842 -0.7123 -2.084   0.3563 -0.6893 -1.9032 UV 0.3 0.72 0.3 0.44 0.35 0.44 0.35 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3563 -0.6893 -1.9032   0.2842 -0.7123 -2.084   0.2065 -0.7953 -2.0845   0.2589 -0.7697 -1.9092 UV 0.35 0.72 0.35 0.44 0.4 0.44 0.4 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2589 -0.7697 -1.9092   0.2065 -0.7953 -2.0845   0.1085 -0.8481 -2.0849   0.1361 -0.8203 -1.9131 UV 0.4 0.72 0.4 0.44 0.45 0.44 0.45 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1361 -0.8203 -1.9131   0.1085 -0.8481 -2.0849   0 -0.8663 -2.085   0 -0.8376 -1.9144 UV 0.45 0.72 0.45 0.44 0.5 0.44 0.5 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.8376 -1.9144   0 -0.8663 -2.085   -0.1085 -0.8481 -2.0849   -0.1361 -0.8203 -1.9131 UV 0.5 0.72 0.5 0.44 0.55 0.44 0.55 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1361 -0.8203 -1.9131   -0.1085 -0.8481 -2.0849   -0.2065 -0.7953 -2.0845   -0.2589 -0.7697 -1.9092 UV 0.55 0.72 0.55 0.44 0.6 0.44 0.6 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2589 -0.7697 -1.9092   -0.2065 -0.7953 -2.0845   -0.2842 -0.7123 -2.084   -0.3563 -0.6893 -1.9032 UV 0.6 0.72 0.6 0.44 0.65 0.44 0.65 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3563 -0.6893 -1.9032   -0.2842 -0.7123 -2.084   -0.3341 -0.6057 -2.0833   -0.4188 -0.5839 -1.8956 UV 0.65 0.72 0.65 0.44 0.7 0.44 0.7 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.4188 -0.5839 -1.8956   -0.3341 -0.6057 -2.0833   -0.3513 -0.48 -2.0825   -0.4404 -0.4516 -1.8872 UV 0.7 0.72 0.7 0.44 0.75 0.44 0.75 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.4404 -0.4516 -1.8872   -0.3513 -0.48 -2.0825   -0.3341 -0.4014 -2.0817   -0.4188 -0.4134 -1.8788 UV 0.75 0.72 0.75 0.44 0.8 0.44 0.8 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.4188 -0.4134 -1.8788   -0.3341 -0.4014 -2.0817   -0.2842 -0.3288 -2.081   -0.3563 -0.3695 -1.8712 UV 0.8 0.72 0.8 0.44 0.85 0.44 0.85 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3563 -0.3695 -1.8712   -0.2842 -0.3288 -2.081   -0.2065 -0.2697 -2.0805   -0.2589 -0.3267 -1.8652 UV 0.85 0.72 0.85 0.44 0.9 0.44 0.9 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2589 -0.3267 -1.8652   -0.2065 -0.2697 -2.0805   -0.1085 -0.2306 -2.0801   -0.1361 -0.2927 -1.8613 UV 0.9 0.72 0.9 0.44 0.95 0.44 0.95 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1361 -0.2927 -1.8613   -0.1085 -0.2306 -2.0801   0 -0.2163 -2.08   0 -0.2764 -1.86 UV 0.95 0.72 0.95 0.44 1 0.44 1 0.72 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.2163 -2.08   0 -0.205 -2.28   0.1035 -0.2214 -2.28   0.1085 -0.2306 -2.0801 UV 0 0.44 0 0.22 0.05 0.22 0.05 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1085 -0.2306 -2.0801   0.1035 -0.2214 -2.28   0.1969 -0.269 -2.28   0.2065 -0.2697 -2.0805 UV 0.05 0.44 0.05 0.22 0.1 0.22 0.1 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2065 -0.2697 -2.0805   0.1969 -0.269 -2.28   0.271 -0.3431 -2.28   0.2842 -0.3288 -2.081 UV 0.1 0.44 0.1 0.22 0.15 0.22 0.15 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2842 -0.3288 -2.081   0.271 -0.3431 -2.28   0.3186 -0.4365 -2.28   0.3341 -0.4014 -2.0817 UV 0.15 0.44 0.15 0.22 0.2 0.22 0.2 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3341 -0.4014 -2.0817   0.3186 -0.4365 -2.28   0.335 -0.54 -2.28   0.3513 -0.48 -2.0825 UV 0.2 0.44 0.2 0.22 0.25 0.22 0.25 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3513 -0.48 -2.0825   0.335 -0.54 -2.28   0.3186 -0.6435 -2.28   0.3341 -0.6057 -2.0833 UV 0.25 0.44 0.25 0.22 0.3 0.22 0.3 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3341 -0.6057 -2.0833   0.3186 -0.6435 -2.28   0.271 -0.7369 -2.28   0.2842 -0.7123 -2.084 UV 0.3 0.44 0.3 0.22 0.35 0.22 0.35 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2842 -0.7123 -2.084   0.271 -0.7369 -2.28   0.1969 -0.811 -2.28   0.2065 -0.7953 -2.0845 UV 0.35 0.44 0.35 0.22 0.4 0.22 0.4 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.2065 -0.7953 -2.0845   0.1969 -0.811 -2.28   0.1035 -0.8586 -2.28   0.1085 -0.8481 -2.0849 UV 0.4 0.44 0.4 0.22 0.45 0.22 0.45 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1085 -0.8481 -2.0849   0.1035 -0.8586 -2.28   0 -0.875 -2.28   0 -0.8663 -2.085 UV 0.45 0.44 0.45 0.22 0.5 0.22 0.5 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.8663 -2.085   0 -0.875 -2.28   -0.1035 -0.8586 -2.28   -0.1085 -0.8481 -2.0849 UV 0.5 0.44 0.5 0.22 0.55 0.22 0.55 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1085 -0.8481 -2.0849   -0.1035 -0.8586 -2.28   -0.1969 -0.811 -2.28   -0.2065 -0.7953 -2.0845 UV 0.55 0.44 0.55 0.22 0.6 0.22 0.6 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2065 -0.7953 -2.0845   -0.1969 -0.811 -2.28   -0.271 -0.7369 -2.28   -0.2842 -0.7123 -2.084 UV 0.6 0.44 0.6 0.22 0.65 0.22 0.65 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2842 -0.7123 -2.084   -0.271 -0.7369 -2.28   -0.3186 -0.6435 -2.28   -0.3341 -0.6057 -2.0833 UV 0.65 0.44 0.65 0.22 0.7 0.22 0.7 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3341 -0.6057 -2.0833   -0.3186 -0.6435 -2.28   -0.335 -0.54 -2.28   -0.3513 -0.48 -2.0825 UV 0.7 0.44 0.7 0.22 0.75 0.22 0.75 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3513 -0.48 -2.0825   -0.335 -0.54 -2.28   -0.3186 -0.4365 -2.28   -0.3341 -0.4014 -2.0817 UV 0.75 0.44 0.75 0.22 0.8 0.22 0.8 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3341 -0.4014 -2.0817   -0.3186 -0.4365 -2.28   -0.271 -0.3431 -2.28   -0.2842 -0.3288 -2.081 UV 0.8 0.44 0.8 0.22 0.85 0.22 0.85 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2842 -0.3288 -2.081   -0.271 -0.3431 -2.28   -0.1969 -0.269 -2.28   -0.2065 -0.2697 -2.0805 UV 0.85 0.44 0.85 0.22 0.9 0.22 0.9 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.2065 -0.2697 -2.0805   -0.1969 -0.269 -2.28   -0.1035 -0.2214 -2.28   -0.1085 -0.2306 -2.0801 UV 0.9 0.44 0.9 0.22 0.95 0.22 0.95 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1085 -0.2306 -2.0801   -0.1035 -0.2214 -2.28   0 -0.205 -2.28   0 -0.2163 -2.08 UV 0.95 0.44 0.95 0.22 1 0.22 1 0.44 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.205 -2.28   0 -0.205 -2.65   0.1035 -0.2214 -2.65   0.1035 -0.2214 -2.28 UV 0 0.22 0 0 0.05 0 0.05 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1035 -0.2214 -2.28   0.1035 -0.2214 -2.65   0.1969 -0.269 -2.65   0.1969 -0.269 -2.28 UV 0.05 0.22 0.05 0 0.1 0 0.1 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1969 -0.269 -2.28   0.1969 -0.269 -2.65   0.271 -0.3431 -2.65   0.271 -0.3431 -2.28 UV 0.1 0.22 0.1 0 0.15 0 0.15 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.271 -0.3431 -2.28   0.271 -0.3431 -2.65   0.3186 -0.4365 -2.65   0.3186 -0.4365 -2.28 UV 0.15 0.22 0.15 0 0.2 0 0.2 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3186 -0.4365 -2.28   0.3186 -0.4365 -2.65   0.335 -0.54 -2.65   0.335 -0.54 -2.28 UV 0.2 0.22 0.2 0 0.25 0 0.25 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.335 -0.54 -2.28   0.335 -0.54 -2.65   0.3186 -0.6435 -2.65   0.3186 -0.6435 -2.28 UV 0.25 0.22 0.25 0 0.3 0 0.3 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.3186 -0.6435 -2.28   0.3186 -0.6435 -2.65   0.271 -0.7369 -2.65   0.271 -0.7369 -2.28 UV 0.3 0.22 0.3 0 0.35 0 0.35 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.271 -0.7369 -2.28   0.271 -0.7369 -2.65   0.1969 -0.811 -2.65   0.1969 -0.811 -2.28 UV 0.35 0.22 0.35 0 0.4 0 0.4 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1969 -0.811 -2.28   0.1969 -0.811 -2.65   0.1035 -0.8586 -2.65   0.1035 -0.8586 -2.28 UV 0.4 0.22 0.4 0 0.45 0 0.45 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0.1035 -0.8586 -2.28   0.1035 -0.8586 -2.65   0 -0.875 -2.65   0 -0.875 -2.28 UV 0.45 0.22 0.45 0 0.5 0 0.5 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner 0 -0.875 -2.28   0 -0.875 -2.65   -0.1035 -0.8586 -2.65   -0.1035 -0.8586 -2.28 UV 0.5 0.22 0.5 0 0.55 0 0.55 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1035 -0.8586 -2.28   -0.1035 -0.8586 -2.65   -0.1969 -0.811 -2.65   -0.1969 -0.811 -2.28 UV 0.55 0.22 0.55 0 0.6 0 0.6 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1969 -0.811 -2.28   -0.1969 -0.811 -2.65   -0.271 -0.7369 -2.65   -0.271 -0.7369 -2.28 UV 0.6 0.22 0.6 0 0.65 0 0.65 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.271 -0.7369 -2.28   -0.271 -0.7369 -2.65   -0.3186 -0.6435 -2.65   -0.3186 -0.6435 -2.28 UV 0.65 0.22 0.65 0 0.7 0 0.7 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3186 -0.6435 -2.28   -0.3186 -0.6435 -2.65   -0.335 -0.54 -2.65   -0.335 -0.54 -2.28 UV 0.7 0.22 0.7 0 0.75 0 0.75 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.335 -0.54 -2.28   -0.335 -0.54 -2.65   -0.3186 -0.4365 -2.65   -0.3186 -0.4365 -2.28 UV 0.75 0.22 0.75 0 0.8 0 0.8 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.3186 -0.4365 -2.28   -0.3186 -0.4365 -2.65   -0.271 -0.3431 -2.65   -0.271 -0.3431 -2.28 UV 0.8 0.22 0.8 0 0.85 0 0.85 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.271 -0.3431 -2.28   -0.271 -0.3431 -2.65   -0.1969 -0.269 -2.65   -0.1969 -0.269 -2.28 UV 0.85 0.22 0.85 0 0.9 0 0.9 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1969 -0.269 -2.28   -0.1969 -0.269 -2.65   -0.1035 -0.2214 -2.65   -0.1035 -0.2214 -2.28 UV 0.9 0.22 0.9 0 0.95 0 0.95 0.22 LAYER valkyrie_intake
+QUAD vi_duct_liner -0.1035 -0.2214 -2.28   -0.1035 -0.2214 -2.65   0 -0.205 -2.65   0 -0.205 -2.28 UV 0.95 0.22 0.95 0 1 0 1 0.22 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.215 -0.54 -2.52 SIZE 0.22 0.016 0.12 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.1862 -0.4325 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 30 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.1075 -0.3538 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 60 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0 -0.325 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 90 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.1075 -0.3538 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 120 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.1862 -0.4325 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 150 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.215 -0.54 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 180 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.1862 -0.6475 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 210 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.1075 -0.7262 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 240 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0 -0.755 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 270 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.1075 -0.7262 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 300 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.1862 -0.6475 -2.52 SIZE 0.22 0.016 0.12 ROT 0 0 330 LAYER valkyrie_intake
+CYL vi_gunmetal POS 0 -0.54 -2.54 RAD 0.11 LEN 0.2 SEG 16 ROT 90 0 0 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.1035 -0.2214 -2.65   0 -0.205 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.1969 -0.269 -2.65   0.1035 -0.2214 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.271 -0.3431 -2.65   0.1969 -0.269 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.3186 -0.4365 -2.65   0.271 -0.3431 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.335 -0.54 -2.65   0.3186 -0.4365 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.3186 -0.6435 -2.65   0.335 -0.54 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.271 -0.7369 -2.65   0.3186 -0.6435 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.1969 -0.811 -2.65   0.271 -0.7369 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0.1035 -0.8586 -2.65   0.1969 -0.811 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0 -0.875 -2.65   0.1035 -0.8586 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.1035 -0.8586 -2.65   0 -0.875 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.1969 -0.811 -2.65   -0.1035 -0.8586 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.271 -0.7369 -2.65   -0.1969 -0.811 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.3186 -0.6435 -2.65   -0.271 -0.7369 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.335 -0.54 -2.65   -0.3186 -0.6435 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.3186 -0.4365 -2.65   -0.335 -0.54 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.271 -0.3431 -2.65   -0.3186 -0.4365 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.1969 -0.269 -2.65   -0.271 -0.3431 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   -0.1035 -0.2214 -2.65   -0.1969 -0.269 -2.65 LAYER valkyrie_intake
+TRI vi_dark_throat 0 -0.54 -2.65   0 -0.205 -2.65   -0.1035 -0.2214 -2.65 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.32 -0.82 -3.35 SIZE 0.048 0.044 2.1 ROT 2.8 0 0 LAYER valkyrie_intake
+BOX vi_lip_titanium POS 0.32 -0.82 -2.21 SIZE 0.046 0.038 0.18 ROT 22 0 0 LAYER valkyrie_intake
+BOX vi_warning_red POS 0.77 -0.44 -2.15 SIZE 0.014 0.11 0.24 LAYER valkyrie_intake
+CYL vi_chrome POS 0.8 -0.54 -2.02 RAD 0.012 LEN 0.16 SEG 8 ROT 90 0 0 LAYER valkyrie_intake
+BOX vi_dark_throat POS 0.81 -0.25 -2.92 SIZE 0.028 0.065 0.14 ROT 0 0 -12 LAYER valkyrie_intake
+BOX vi_dark_throat POS 0.81 -0.25 -3.18 SIZE 0.028 0.065 0.14 ROT 0 0 -12 LAYER valkyrie_intake
+BOX vi_dark_throat POS 0.81 -0.25 -3.44 SIZE 0.028 0.065 0.14 ROT 0 0 -12 LAYER valkyrie_intake
+BOX vi_gunmetal POS 0.6 -0.34 -5.55 SIZE 0.09 0.1 0.42 ROT 0 -8 0 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.32 -0.82 -3.35 SIZE 0.048 0.044 2.1 ROT 2.8 0 0 LAYER valkyrie_intake
+BOX vi_lip_titanium POS -0.32 -0.82 -2.21 SIZE 0.046 0.038 0.18 ROT 22 0 0 LAYER valkyrie_intake
+BOX vi_warning_red POS -0.77 -0.44 -2.15 SIZE 0.014 0.11 0.24 LAYER valkyrie_intake
+CYL vi_chrome POS -0.8 -0.54 -2.02 RAD 0.012 LEN 0.16 SEG 8 ROT 90 0 0 LAYER valkyrie_intake
+BOX vi_dark_throat POS -0.81 -0.25 -2.92 SIZE 0.028 0.065 0.14 ROT 0 0 12 LAYER valkyrie_intake
+BOX vi_dark_throat POS -0.81 -0.25 -3.18 SIZE 0.028 0.065 0.14 ROT 0 0 12 LAYER valkyrie_intake
+BOX vi_dark_throat POS -0.81 -0.25 -3.44 SIZE 0.028 0.065 0.14 ROT 0 0 12 LAYER valkyrie_intake
+BOX vi_gunmetal POS -0.6 -0.34 -5.55 SIZE 0.09 0.1 0.42 ROT 0 8 0 LAYER valkyrie_intake
+PT valkyrie_turbine_pivot 0 -0.54 -2.35 LAYER valkyrie_intake_turbine
+PT valkyrie_intake_mouth 0 -0.56 -1.7 LAYER valkyrie_intake
+REF #valkyrie_intake_turbine POS 0 -0.54 -2.35 LAYER valkyrie_intake_turbine

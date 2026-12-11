@@ -10,7 +10,8 @@ public enum FighterDestructionCraft
 {
     Sabutai,
     Sparrowhawk,
-    Piranha
+    Piranha,
+    Valkyrie
 }
 
 /// <summary>
@@ -18,6 +19,7 @@ public enum FighterDestructionCraft
 ///  - **Sabutai Heavy OmniFighter** (`sabutai_explosion`)
 ///  - **SPR-H5 Sparrowhawk Interceptor** (`sparrowhawk_explosion`)
 ///  - **F-16 Piranha Superiority Fighter** (`piranha_explosion`)
+///  - **F-09 Valkyrie Carrier Fighter** (`valkyrie_explosion`)
 /// Chains overlapping WAV explosion samples from `Models/Audio/Explosions/` across the entire
 /// breakup sequence while progressively shearing off wings, twin booms, canopies, ventral fins,
 /// weapons/missiles, and snapping the fuselage into spinning molten halves + 3D debris chunks.
@@ -40,6 +42,12 @@ public sealed class FighterDestructionDirector : IFilmDirector
         "piranha_explosion",
         "F-16 Piranha [Destroy] — Wing Separation & Core Breakup",
         "Anti-air intercept tears away the Piranha's forward-swept wings, Hound missiles and bubble canopy before detonating the aft thruster section with chained WAV audio.",
+        12.0);
+
+    public static readonly FilmScenarioInfo ValkyrieExplosionMetadata = new(
+        "valkyrie_explosion",
+        "F-09 Valkyrie [Destroy] — Gull-Wing Shear & Core Breakup",
+        "Enemy intercept tears away the Valkyrie's gull wings, Apocalypse torpedoes, spinning F-16 intake turbine and canopy before snapping the core in two with chained WAV explosions.",
         12.0);
 
     private sealed class SimParticle
@@ -78,6 +86,7 @@ public sealed class FighterDestructionDirector : IFilmDirector
     private readonly SabutaiFighterRig? _sabutaiRig;
     private readonly SparrowhawkFighterRig? _sparrowhawkRig;
     private readonly PiranhaFighterRig? _piranhaRig;
+    private readonly ValkyrieFighterRig? _valkyrieRig;
 
     private readonly List<FilmFrameState> _frames = [];
     private readonly List<FilmAudioEvent> _audioEvents = [];
@@ -94,6 +103,7 @@ public sealed class FighterDestructionDirector : IFilmDirector
         {
             FighterDestructionCraft.Sabutai     => SabutaiExplosionMetadata,
             FighterDestructionCraft.Sparrowhawk => SparrowhawkExplosionMetadata,
+            FighterDestructionCraft.Valkyrie    => ValkyrieExplosionMetadata,
             _                                   => PiranhaExplosionMetadata
         };
 
@@ -115,6 +125,15 @@ public sealed class FighterDestructionDirector : IFilmDirector
                 string piranhaDir = FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(config.ModelBaseDirectory);
                 _sparrowhawkRig = new SparrowhawkFighterRig(spDir, weaponsDir, piranhaDir, cachedAssets);
                 Assets = _sparrowhawkRig.Assets;
+                break;
+            }
+            case FighterDestructionCraft.Valkyrie:
+            {
+                string valkDir = ResolveDir(config.ModelBaseDirectory, ValkyrieBodyBuilder.BodyFlightFileName,
+                    FilmStudioRegistry.ResolveDefaultValkyrieModelDirectory);
+                string piranhaDir = FilmStudioRegistry.ResolveDefaultPiranhaModelDirectory(config.ModelBaseDirectory);
+                _valkyrieRig = new ValkyrieFighterRig(valkDir, weaponsDir, piranhaDir, null, cachedAssets);
+                Assets = _valkyrieRig.Assets;
                 break;
             }
             default:
@@ -141,6 +160,7 @@ public sealed class FighterDestructionDirector : IFilmDirector
     {
         FighterDestructionCraft.Sabutai     => new Vec3(0.0, 0.2,  0.3),
         FighterDestructionCraft.Sparrowhawk => new Vec3(0.0, 0.3,  0.4),
+        FighterDestructionCraft.Valkyrie    => new Vec3(0.0, 0.45, -3.10),
         _                                   => new Vec3(0.0, 0.0, -4.4)
     };
 
@@ -182,6 +202,8 @@ public sealed class FighterDestructionDirector : IFilmDirector
         {
             FighterDestructionCraft.Sabutai     => EngineSoundProfile.SmallHeavyAssaultAG,
             FighterDestructionCraft.Sparrowhawk => EngineSoundProfile.SmallInterceptorAW,
+            FighterDestructionCraft.Valkyrie    => EngineSoundProfile.SmallSuperiorityXW,
+            FighterDestructionCraft.Piranha     => EngineSoundProfile.SmallSuperiorityXW,
             _                                   => EngineSoundProfile.SmallSuperiorityXW
         };
         _audioEvents.Add(new FilmAudioEvent(
@@ -337,6 +359,14 @@ public sealed class FighterDestructionDirector : IFilmDirector
                 ExhaustMode = EngineExhaustMode.SpaceParticles,
                 Throttle01 = breakup.PowerLevel01 * 0.92f
             };
+            var valkPose = new ValkyrieRigPose
+            {
+                Position = shipPos, Velocity = shipVel,
+                YawDeg = yaw, PitchDeg = pitch, RollDeg = roll,
+                CanopyOpen01 = 0, GearDeploy01 = 0, GearDoorsOpen01 = 0,
+                ExhaustMode = EngineExhaustMode.SpaceParticles,
+                Throttle01 = breakup.PowerLevel01 * 0.92f
+            };
 
             // Stage 1b: Incoming enemy laser bolts converging onto port wing!
             if (!firedBolts && t >= tBoltStart)
@@ -417,6 +447,24 @@ public sealed class FighterDestructionDirector : IFilmDirector
                             shipVel, shipPoseBase.TransformDirection(new Vec3(9.5 + hIdx * 2.4, -4.8, 2.2)), new Vec3(150, -90, 95), t);
                     }
                 }
+                else if (_craft == FighterDestructionCraft.Valkyrie)
+                {
+                    breakup.DetachPart(ValkyrieFighterRig.PartWingLeft, ValkyrieFighterRig.AssetWingLeft,
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(12.2, 3.6, -3.2)), new Vec3(58, -82, 118), t);
+                    breakup.DetachPart(ValkyrieFighterRig.PartTailLeft, ValkyrieFighterRig.AssetTailLeft,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartTailLeft),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(9.0, 8.2, -5.0)), new Vec3(-95, 110, 140), t);
+                    breakup.DetachPart("apocalypse_0", ValkyrieFighterRig.AssetApocalypse,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, "apocalypse_0"),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(8.5, -5.2, 4.0)), new Vec3(125, -75, -90), t);
+                    foreach (int hIdx in new[] { 0, 2 })
+                    {
+                        string key = $"hound_{hIdx}";
+                        breakup.DetachPart(key, ValkyrieFighterRig.AssetHound,
+                            ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, key),
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(11.0 + hIdx * 1.4, -4.4, 2.8)), new Vec3(145, 70, -105), t);
+                    }
+                }
                 else
                 {
                     breakup.DetachPart(PiranhaFighterRig.PartWingLeft, "piranha_wing_L",
@@ -463,6 +511,15 @@ public sealed class FighterDestructionDirector : IFilmDirector
                     breakup.DetachPart(SparrowhawkFighterRig.PartCanopy, SparrowhawkFighterRig.AssetCanopy,
                         SparrowhawkFighterRig.ComputePartWorldMatrix(spPose, SparrowhawkFighterRig.PartCanopy),
                         shipVel, shipPoseBase.TransformDirection(new Vec3(2.2, 11.8, -1.8)), new Vec3(-210, -55, 75), t, emitFire: false);
+                }
+                else if (_craft == FighterDestructionCraft.Valkyrie)
+                {
+                    breakup.DetachPart(ValkyrieFighterRig.PartCanopy, ValkyrieFighterRig.AssetCanopy,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartCanopy),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(-1.8, 11.4, 2.8)), new Vec3(-185, 60, -75), t, emitFire: false);
+                    breakup.DetachPart(ValkyrieFighterRig.PartIntakeTurbine, ValkyrieFighterRig.AssetIntakeTurbine,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartIntakeTurbine, t),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(2.4, -6.8, 9.2)), new Vec3(120, -90, 960), t, emitFire: true);
                 }
                 else
                 {
@@ -543,6 +600,27 @@ public sealed class FighterDestructionDirector : IFilmDirector
                         SparrowhawkFighterRig.ComputePartWorldMatrix(spPose, SparrowhawkFighterRig.PartNoseLaserLeft),
                         shipVel, shipPoseBase.TransformDirection(new Vec3(10.5, 5.5, 8.5)), new Vec3(120, -70, 95), t);
                 }
+                else if (_craft == FighterDestructionCraft.Valkyrie)
+                {
+                    breakup.DetachPart(ValkyrieFighterRig.PartWingRight, ValkyrieFighterRig.AssetWingRight,
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-12.5, -2.6, -3.8)), new Vec3(-65, 95, -135), t);
+                    breakup.DetachPart(ValkyrieFighterRig.PartTailRight, ValkyrieFighterRig.AssetTailRight,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartTailRight),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(-9.2, 7.8, -5.2)), new Vec3(105, -105, -130), t);
+                    breakup.DetachPart("apocalypse_1", ValkyrieFighterRig.AssetApocalypse,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, "apocalypse_1"),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(-9.0, -5.6, 3.6)), new Vec3(-130, 80, 95), t);
+                    foreach (int hIdx in new[] { 1, 3 })
+                    {
+                        string key = $"hound_{hIdx}";
+                        breakup.DetachPart(key, ValkyrieFighterRig.AssetHound,
+                            ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, key),
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(-11.0 - (hIdx - 1) * 1.4, -4.8, 2.4)), new Vec3(-140, -75, 110), t);
+                    }
+                    breakup.DetachPart(ValkyrieFighterRig.PartIntake, ValkyrieFighterRig.AssetIntakeShell,
+                        ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartIntake),
+                        shipVel, shipPoseBase.TransformDirection(new Vec3(-1.5, -9.8, -4.2)), new Vec3(135, 55, -80), t);
+                }
                 else
                 {
                     breakup.DetachPart(PiranhaFighterRig.PartWingRight, "piranha_wing_R",
@@ -620,6 +698,29 @@ public sealed class FighterDestructionDirector : IFilmDirector
                         shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.2, 2.5, 4.0)), new Vec3(-52, 28, 46), t);
                     breakup.DetachPart(SparrowhawkFighterRig.PartCoreAft, SparrowhawkFighterRig.AssetCoreAft,
                         shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-1.3, -1.5, -3.8)), new Vec3(44, -36, -54), t);
+                }
+                else if (_craft == FighterDestructionCraft.Valkyrie)
+                {
+                    breakup.DetachPart(ValkyrieFighterRig.PartBodyFwd, ValkyrieFighterRig.AssetBodyFwd,
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(1.5, 2.4, 4.0)), new Vec3(-46, 36, 54), t);
+                    breakup.DetachPart(ValkyrieFighterRig.PartBodyAft, ValkyrieFighterRig.AssetBodyAft,
+                        shipPoseBase, shipVel, shipPoseBase.TransformDirection(new Vec3(-1.6, -1.5, -3.8)), new Vec3(48, -34, -58), t);
+                    var laserScale = new Vec3(0.54, 0.54, 0.54);
+                    if (Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetNoseLaser))
+                    {
+                        breakup.DetachPart(ValkyrieFighterRig.PartNoseLaserLeft, ValkyrieFighterRig.AssetNoseLaser,
+                            ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartNoseLaserLeft),
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(6.5, 3.2, 8.2)), new Vec3(140, -80, 95), t, scale: laserScale);
+                        breakup.DetachPart(ValkyrieFighterRig.PartNoseLaserRight, ValkyrieFighterRig.AssetNoseLaser,
+                            ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartNoseLaserRight),
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(-6.8, -2.8, 7.8)), new Vec3(-135, 75, -90), t, scale: laserScale);
+                    }
+                    if (Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetPilot))
+                    {
+                        breakup.DetachPart(ValkyrieFighterRig.PartPilot, ValkyrieFighterRig.AssetPilot,
+                            ValkyrieFighterRig.ComputePartWorldMatrix(valkPose, ValkyrieFighterRig.PartPilot),
+                            shipVel, shipPoseBase.TransformDirection(new Vec3(1.4, 6.2, 2.0)), new Vec3(-95, 55, 35), t, emitFire: false, emitSmoke: false, scale: new Vec3(1.15, 1.15, 1.15));
+                    }
                 }
                 else
                 {
@@ -763,6 +864,10 @@ public sealed class FighterDestructionDirector : IFilmDirector
                         EmitTwinEngineParticles(frame, shipPoseBase, nozs, breakup.PowerLevel01, t, rng);
                 }
             }
+            else if (_craft == FighterDestructionCraft.Valkyrie)
+            {
+                _valkyrieRig!.EmitBreakupIntoFrame(frame, valkPose, breakup, t, rng);
+            }
             else
             {
                 _piranhaRig!.EmitBreakupIntoFrame(frame, pirPose, breakup, t, rng);
@@ -833,6 +938,7 @@ public sealed class FighterDestructionDirector : IFilmDirector
         {
             FighterDestructionCraft.Sabutai     => "CLAN SABUTAI",
             FighterDestructionCraft.Sparrowhawk => "SPR-H5 SPARROWHAWK",
+            FighterDestructionCraft.Valkyrie    => "F-09 VALKYRIE",
             _                                   => "F-16 PIRANHA"
         };
         if (t < tPortHit)    return $"{name} // COMBAT PATROL — INCOMING FIRE!";

@@ -656,31 +656,28 @@ public sealed class ModelRegistry
                 Role = "Carrier Superiority Fighter",
                 RelativeModelPath = "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
-                CanonicalLengthMeters = 10.988,
-                HullLengthMeters = 10.988,
+                CanonicalLengthMeters = 11.050,
+                HullLengthMeters = 11.050,
                 RawLduLength = 586.0,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(12.152, 3.701, 10.988),
+                CadDimensions = new ModelDimensions3D(12.244, 3.544, 11.050),
                 ForwardAxis = "+Z",
                 Status = "Imported",
                 LengthNotes =
-                    "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Hound + 2x Apocalypse missiles, gear retracted) imported from Valkyrie.ldr at 0.01875 m/LDU (1:1 meters). " +
-                    "Measures 10.99 m length x 12.15 m wingspan x 3.70 m height.",
+                    "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Piranha Hound + 2x hero Apocalypse nuclear space torpedoes, 2x IS nose medium lasers, cel-shaded HRE fighter pilot, gear retracted inside internal bays; modernized blended body, integrated gull wings, swept aerodynamic wing pylons, 2-bar sliding canopy flush to rear armor hump, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
+                    "Measures 11.05 m length x 12.24 m wingspan x 3.54 m height.",
                 Submodels =
                 [
-                    "Valkyrie_Body.tdcad",
+                    "Valkyrie_Body_Modernized.tdcad",
                     "Valkyrie_Intake.tdcad",
-                    "Valkyrie_Hound.tdcad",
-                    "Valkyrie_Apocalypse.tdcad",
+                    "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad",
+                    "Valkyrie_Apocalypse_Modernized.tdcad",
                     "Valkyrie_LandingGear_Front.tdcad",
                     "Valkyrie_LandingGear_Rear.tdcad",
-                    "Valkyrie_Pilot.tdcad",
-                    "Valkyrie_Tail_Bottom_Left.tdcad",
-                    "Valkyrie_Tail_Bottom_Right.tdcad",
-                    "Valkyrie_Tail_Top_Left.tdcad",
-                    "Valkyrie_Tail_Top_Right.tdcad",
-                    "Valkyrie_Wing_Tip_Left.tdcad",
-                    "Valkyrie_Wing_Tip_Right.tdcad"
+                    "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad",
+                    "Valkyrie_Tail_Left_Modernized.tdcad",
+                    "Valkyrie_Tail_Right_Modernized.tdcad",
+                    "../../Weapons/IS_WingMediumLaser.tdcad"
                 ]
             },
             new ModelRegistryEntry
@@ -690,29 +687,26 @@ public sealed class ModelRegistry
                 Role = "Carrier Superiority Fighter",
                 RelativeModelPath = "Aircraft/F-9 Carrier Fighter - Valkyrie/Valkyrie with Landing Gear down.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
-                CanonicalLengthMeters = 10.988,
-                HullLengthMeters = 10.988,
+                CanonicalLengthMeters = 11.050,
+                HullLengthMeters = 11.050,
                 RawLduLength = 586.0,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(11.774, 3.847, 10.988),
+                CadDimensions = new ModelDimensions3D(11.806, 3.691, 11.050),
                 ForwardAxis = "+Z",
                 Status = "Imported",
                 LengthNotes =
-                    "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended nose/main gear) imported at 0.01875 m/LDU (1:1 meters). " +
-                    "Measures 10.99 m length x 11.77 m wingspan x 3.85 m parked height.",
+                    "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended nose/main gear emerging from open internal bays, 2-bar canopy slid +0.95 m forward on flush deck rails, cel-shaded HRE fighter pilot, 2x IS nose medium lasers; modernized blended body, integrated gull wings, swept wing pylons, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
+                    "Measures 11.05 m length x 11.81 m wingspan x 3.69 m parked height.",
                 Submodels =
                 [
-                    "Valkyrie_Body.tdcad",
+                    "Valkyrie_Body_Parked.tdcad",
                     "Valkyrie_Intake.tdcad",
                     "Valkyrie_LandingGear_Front.tdcad",
                     "Valkyrie_LandingGear_Rear.tdcad",
-                    "Valkyrie_Pilot.tdcad",
-                    "Valkyrie_Tail_Bottom_Left.tdcad",
-                    "Valkyrie_Tail_Bottom_Right.tdcad",
-                    "Valkyrie_Tail_Top_Left.tdcad",
-                    "Valkyrie_Tail_Top_Right.tdcad",
-                    "Valkyrie_Wing_Tip_Left.tdcad",
-                    "Valkyrie_Wing_Tip_Right.tdcad"
+                    "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad",
+                    "Valkyrie_Tail_Left_Modernized.tdcad",
+                    "Valkyrie_Tail_Right_Modernized.tdcad",
+                    "../../Weapons/IS_WingMediumLaser.tdcad"
                 ]
             },
             new ModelRegistryEntry

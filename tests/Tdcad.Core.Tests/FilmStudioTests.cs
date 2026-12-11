@@ -814,7 +814,8 @@ public sealed class FilmStudioTests
         {
             ("sabutai_explosion",     FighterDestructionCraft.Sabutai,     [SabutaiFighterRig.AssetFuselageFwd, SabutaiFighterRig.AssetFuselageAft]),
             ("sparrowhawk_explosion", FighterDestructionCraft.Sparrowhawk, [SparrowhawkFighterRig.AssetBoomLeft, SparrowhawkFighterRig.AssetBoomRight, SparrowhawkFighterRig.AssetCoreFwd, SparrowhawkFighterRig.AssetCoreAft]),
-            ("piranha_explosion",     FighterDestructionCraft.Piranha,     [PiranhaFighterRig.AssetBodyFwd, PiranhaFighterRig.AssetBodyAft])
+            ("piranha_explosion",     FighterDestructionCraft.Piranha,     [PiranhaFighterRig.AssetBodyFwd, PiranhaFighterRig.AssetBodyAft]),
+            ("valkyrie_explosion",    FighterDestructionCraft.Valkyrie,    [ValkyrieFighterRig.AssetBodyFwd, ValkyrieFighterRig.AssetBodyAft, ValkyrieFighterRig.AssetWingLeft, ValkyrieFighterRig.AssetWingRight])
         };
 
         foreach (var (scenarioId, craft, splitAssets) in cases)
@@ -853,6 +854,117 @@ public sealed class FilmStudioTests
             short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(12.0, dir.AudioTelemetry, dir.AudioEvents, cfg.Seed);
             Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 12_000, $"{scenarioId} WAV audio too quiet");
         }
+    }
+
+    [Fact]
+    public void KirovShipRig_LoadsAllModularSectionsAndTriggersCataclysmicBreakup()
+    {
+        string kirovDir = FilmStudioRegistry.ResolveDefaultKirovModelDirectory(AppContext.BaseDirectory);
+        if (!File.Exists(Path.Combine(kirovDir, "Kirov.tdcad"))) return;
+
+        var lib = new FilmAssetLibrary(kirovDir);
+        KirovShipRig.LoadAssets(lib, kirovDir);
+
+        string[] expectedAssets =
+        [
+            KirovShipRig.AssetHead, KirovShipRig.AssetSpine1, KirovShipRig.AssetSpine2,
+            KirovShipRig.AssetRearCitadel, KirovShipRig.AssetRearSkeleton,
+            KirovShipRig.AssetTopBottomDeck, KirovShipRig.AssetSideDeckL, KirovShipRig.AssetSideDeckR,
+            KirovShipRig.AssetDebrisArmorSlab, KirovShipRig.AssetDebrisGirder
+        ];
+        foreach (string id in expectedAssets)
+        {
+            Assert.True(lib.Assets.ContainsKey(id), $"Missing Kirov asset {id}");
+            Assert.True(lib.Assets[id].Triangles.Count > 10, $"Empty Kirov asset {id}");
+        }
+
+        var actor = new KirovActorState
+        {
+            WorldPosition = new Vec3(0, 0, 500),
+            WorldTransform = Mat4.Translation(new Vec3(0, 0, 500)) * Mat4.RotationY(180.0) * Mat4.Scale(new Vec3(4.9672, 4.9672, 4.9672))
+        };
+        var dmg = new KirovDestructionState { PowerLevel01 = 1.0f };
+        var frameIntact = new FilmFrameState { TimeSeconds = 0.0, FrameIndex = 0 };
+        KirovShipRig.EmitIntoFrame(frameIntact, actor, dmg, 0.0, new Random(1));
+        Assert.Equal(11, frameIntact.Meshes.Count);
+
+        KirovShipRig.TriggerCataclysmicBreakup(dmg, actor.WorldTransform, 4.9672, new Vec3(0, 0, 500), new Vec3(0, 0, -12), new Random(7));
+        Assert.True(dmg.IsBrokenUp);
+        Assert.Equal(0.0f, dmg.PowerLevel01);
+        Assert.Equal(11, dmg.BrokenSections.Count);
+        Assert.Equal(64, dmg.DebrisChunks.Count);
+
+        KirovShipRig.StepBreakup(dmg, 1.5);
+        var frameBroken = new FilmFrameState { TimeSeconds = 1.5, FrameIndex = 1 };
+        KirovShipRig.EmitIntoFrame(frameBroken, actor, dmg, 1.5, new Random(2));
+        Assert.Equal(11 + 64, frameBroken.Meshes.Count);
+    }
+
+    [Fact]
+    public void ValkyrieCarrierSortie_StagesPreflightLaunchKirovDefenseNuclearDetonationAndWavAudio()
+    {
+        string valkDir = FilmStudioRegistry.ResolveDefaultValkyrieModelDirectory(AppContext.BaseDirectory);
+        string atlasDir = FilmStudioRegistry.ResolveDefaultAtlasCarrierModelDirectory(AppContext.BaseDirectory);
+        string kirovDir = FilmStudioRegistry.ResolveDefaultKirovModelDirectory(AppContext.BaseDirectory);
+        if (!File.Exists(Path.Combine(valkDir, "Valkyrie.tdcad")) ||
+            !Directory.Exists(atlasDir) ||
+            !File.Exists(Path.Combine(kirovDir, "Kirov.tdcad")))
+            return;
+
+        Assert.Contains(FilmStudioRegistry.Scenarios, s => s.Id == "valkyrie_carrier_sortie");
+        var cfg = new FilmProjectConfig { ScenarioId = "valkyrie_carrier_sortie", DurationSeconds = 38.0, Fps = 10, Seed = 909, ModelBaseDirectory = valkDir };
+        var dir = Assert.IsType<ValkyrieCarrierSortieDirector>(FilmStudioRegistry.CreateDirector(cfg));
+
+        Assert.Equal(380, dir.Frames.Count);
+        Assert.True(dir.Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetNozzleGimbal));
+        Assert.True(dir.Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetPilotHead));
+        Assert.True(dir.Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetPilotArmLeft));
+        Assert.True(dir.Assets.Assets.ContainsKey(ValkyrieFighterRig.AssetPilotArmRight));
+
+        // 1. Act 1A (0..5s): pilot head & hands animate in open cockpit; bay doors sealed
+        var f1 = dir.Frames[10]; // 1.0s
+        var f2 = dir.Frames[30]; // 3.0s
+        var head1 = f1.Meshes.Single(m => m.AssetId == ValkyrieFighterRig.AssetPilotHead);
+        var head2 = f2.Meshes.Single(m => m.AssetId == ValkyrieFighterRig.AssetPilotHead);
+        Assert.NotEqual(head1.ModelMatrix, head2.ModelMatrix);
+
+        // 2. Act 1B (5.2..8.2s): turbine spins up continuously
+        var turbA = dir.Frames[60].Meshes.Single(m => m.AssetId == ValkyrieFighterRig.AssetIntakeTurbine);
+        var turbB = dir.Frames[65].Meshes.Single(m => m.AssetId == ValkyrieFighterRig.AssetIntakeTurbine);
+        Assert.NotEqual(turbA.ModelMatrix, turbB.ModelMatrix);
+
+        // 3. Act 1C (8.2..11.4s): gen-5 nozzles gimbal visibly
+        var noz0 = dir.Frames[10].Meshes.Where(m => m.AssetId == ValkyrieFighterRig.AssetNozzleGimbal).First();
+        var nozG = dir.Frames[92].Meshes.Where(m => m.AssetId == ValkyrieFighterRig.AssetNozzleGimbal).First();
+        Assert.NotEqual(noz0.ModelMatrix, nozG.ModelMatrix);
+
+        // 4. Act 2A (14.2..18.0s): Atlas hangar door slats slide open into J-track magazine
+        var doorLeadClosed = dir.Frames[20].Meshes.First(m => m.AssetId == AtlasCarrierRig.AssetBowLeadSlat);
+        var doorLeadOpen   = dir.Frames[178].Meshes.First(m => m.AssetId == AtlasCarrierRig.AssetBowLeadSlat);
+        Assert.True(doorLeadOpen.ModelMatrix.M13 > doorLeadClosed.ModelMatrix.M13 + 5.0);
+
+        // 5. Act 4A (29.0..32.0s): Kirov fires defensive pulse-laser beams & Apocalypse torpedoes fly nose-first
+        var fDef = dir.Frames[302]; // 30.2s
+        Assert.Contains(fDef.Meshes, m => m.AssetId == ValkyrieFighterRig.AssetApocalypse);
+        Assert.Contains(dir.Frames.Skip(290).Take(25), fr => fr.Beams.Count >= 2);
+
+        // 6. Act 4B (32.5..38.0s): Kirov shattered into 11 broken sections + 64 debris chunks + nuclear shock rings
+        var fBoom = dir.Frames[340]; // 34.0s
+        Assert.Contains(dir.Frames.Skip(320).Take(30), fr => fr.ShockRings.Count >= 2);
+        Assert.Equal(11, KirovShipRig.SectionMounts.Length);
+        Assert.True(fBoom.Meshes.Count(m => m.AssetId == KirovShipRig.AssetDebrisArmorSlab || m.AssetId == KirovShipRig.AssetDebrisGirder) == 64);
+
+        // 7. WAV library audio cues + non-silent synthesis
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.HangarAmbienceBed);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.HangarBlastDoorOpen);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.TurbineSpoolUp);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.NozzleGimbalServo);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.TorpedoProtonLaunch);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.KirovPulseLaserFire);
+        Assert.Contains(dir.AudioEvents, e => e.Kind == FilmAudioEventKind.NuclearSuperDetonation);
+
+        short[] pcm = FilmAudioSynthesizer.SynthesizeStereoPcm16(38.0, dir.AudioTelemetry, dir.AudioEvents, cfg.Seed);
+        Assert.True(pcm.Max(s => System.Math.Abs((int)s)) > 18_000, "Sortie audio peak too quiet");
     }
 
     [Fact]
@@ -976,7 +1088,8 @@ public sealed class FilmStudioTests
             {
                 ("sabutai_explosion",     EngineSoundProfile.SmallHeavyAssaultAG),
                 ("sparrowhawk_explosion", EngineSoundProfile.SmallInterceptorAW),
-                ("piranha_explosion",     EngineSoundProfile.SmallSuperiorityXW)
+                ("piranha_explosion",     EngineSoundProfile.SmallSuperiorityXW),
+                ("valkyrie_explosion",    EngineSoundProfile.SmallSuperiorityXW)
             })
             {
                 string craftDir = FilmStudioRegistry.ResolveModelDirectoryForScenario(id, AppContext.BaseDirectory);

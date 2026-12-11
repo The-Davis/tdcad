@@ -1,0 +1,26 @@
+﻿# ============================================================================
+# F-9 CARRIER FIGHTER - VALKYRIE — CARRIER MAIN LANDING GEAR (RETRACTED INSIDE MAIN BAY)
+# Local Origin (0,0,0) = Retraction Trunnion Pivot (+Z Forward, +Y Up)
+# ============================================================================
+UNIT meters
+
+MAT vk_tire_rubber COLOR #EBEBF2 ROUGH 0.84 METAL 0.06 TEXTURE "textures/valkyrie_tire_tread.png"
+MAT vk_olive_solid COLOR #57694F ROUGH 0.5 METAL 0.46
+MAT vk_sage_solid COLOR #8CA18C ROUGH 0.48 METAL 0.46
+MAT vk_titanium COLOR #858F9C ROUGH 0.28 METAL 0.9
+MAT vk_gunmetal COLOR #384047 ROUGH 0.4 METAL 0.82
+MAT vk_chrome COLOR #DBE6F0 ROUGH 0.12 METAL 0.96
+MAT vk_ochre_trim COLOR #C79429 ROUGH 0.38 METAL 0.34
+MAT vk_copper COLOR #B27040 ROUGH 0.28 METAL 0.88
+MAT vk_hydro_red COLOR #C23329 ROUGH 0.36 METAL 0.45
+MAT vk_taxi_light COLOR #FFF5D6 ROUGH 0.12 METAL 0.1 EMISSIVE 3.8
+
+LAYER valkyrie_landinggear_rear
+
+CYL vk_titanium POS 0 0 0 RAD 0.085 LEN 0.54 SEG 16 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_olive_solid POS 0 -0.02 -0.46 RAD 0.095 LEN 0.88 SEG 16 ROT 90 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -0.02 -0.96 RAD 0.064 LEN 0.34 SEG 14 ROT 90 0 0 LAYER valkyrie_landinggear_rear
+CYL vk_chrome POS 0 -0.02 -1.22 RAD 0.052 LEN 0.34 SEG 14 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_tire_rubber POS 0 -0.02 -1.22 RAD 0.335 LEN 0.25 SEG 24 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+CYL vk_sage_solid POS 0 -0.02 -1.22 RAD 0.175 LEN 0.27 SEG 18 ROT 0 0 90 LAYER valkyrie_landinggear_rear
+PT valkyrie_rear_gear_stowed 0 -0.02 -1.22 LAYER valkyrie_landinggear_rear
