@@ -14,6 +14,26 @@ namespace Tdcad.Core.FilmStudio;
 public sealed record ModelDimensions3D(double WidthX, double HeightY, double LengthZ);
 
 /// <summary>
+/// Structured capability, modernization, rigging, and provenance metadata for a registered model.
+/// </summary>
+public sealed class ModelMetadata
+{
+    public bool IsModernized { get; set; }
+    public bool RiggedWithWeapons { get; set; }
+    public bool RiggedForDestruction { get; set; }
+    public bool RiggedForAnimation { get; set; }
+    public bool HasFilmStudioRig { get; set; }
+    public bool HasSkeletalRig { get; set; }
+    public bool HasCustomTextures { get; set; }
+    public string SourceFormat { get; set; } = "LDraw";
+    public int? BoneCount { get; set; }
+    public string? RigClass { get; set; }
+    public List<string>? AnimationFeatures { get; set; }
+    public List<string>? WeaponSystems { get; set; }
+    public List<string>? DestructionModes { get; set; }
+}
+
+/// <summary>
 /// Canonical metadata and scale calibration record for a TDCAD model registered in
 /// <c>Models/model_registry.json</c>, enabling accurate multi-scale scene composition,
 /// renders, and Film Studio animations across ships, aircraft, and vehicles.
@@ -50,6 +70,9 @@ public sealed class ModelRegistryEntry
 
     /// <summary>Current conversion status (e.g., "Modernized", "Imported", "Planned").</summary>
     public string Status { get; set; } = "Modernized";
+
+    /// <summary>Structured metadata describing modernization, weapons, destruction, animation, and rig capabilities.</summary>
+    public ModelMetadata Metadata { get; set; } = new();
 
     /// <summary>Human-readable provenance, scale calibration, and length notes.</summary>
     public string LengthNotes { get; set; } = string.Empty;
@@ -101,7 +124,7 @@ public sealed class ModelRegistry
         DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
     };
 
-    public int SchemaVersion { get; set; } = 1;
+    public int SchemaVersion { get; set; } = 2;
     public string CanonicalAnchorId { get; set; } = "avenger_battlecruiser";
     public string Notes { get; set; } =
         "Canonical TDCAD model scale registry. Capital starships are calibrated to the Avenger Class Battlecruiser = 665.0 m (0.51075269 m/LDU, ~1:1277 physical LEGO scale; 5.10752688 m per 0.10-scale CAD unit).";
@@ -122,6 +145,18 @@ public sealed class ModelRegistry
             m.Id.Contains(query, StringComparison.OrdinalIgnoreCase) ||
             m.DisplayName.Contains(query, StringComparison.OrdinalIgnoreCase) ||
             m.Role.Contains(query, StringComparison.OrdinalIgnoreCase))
+            .ToList();
+
+    public IReadOnlyList<ModelRegistryEntry> FilterByMetadata(
+        bool? isModernized = null,
+        bool? riggedWithWeapons = null,
+        bool? riggedForDestruction = null,
+        bool? riggedForAnimation = null) =>
+        Models.Where(m =>
+            (!isModernized.HasValue || m.Metadata.IsModernized == isModernized.Value) &&
+            (!riggedWithWeapons.HasValue || m.Metadata.RiggedWithWeapons == riggedWithWeapons.Value) &&
+            (!riggedForDestruction.HasValue || m.Metadata.RiggedForDestruction == riggedForDestruction.Value) &&
+            (!riggedForAnimation.HasValue || m.Metadata.RiggedForAnimation == riggedForAnimation.Value))
             .ToList();
 
     public void AddOrUpdate(ModelRegistryEntry entry)
@@ -271,7 +306,7 @@ public sealed class ModelRegistry
 
     public static ModelRegistry CreateBuiltInDefault() => new()
     {
-        SchemaVersion = 1,
+        SchemaVersion = 2,
         CanonicalAnchorId = "avenger_battlecruiser",
         Models =
         [
@@ -289,6 +324,20 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(28.88, 42.25, 133.878),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "AvengerShipRig",
+                    AnimationFeatures = ["engines", "hellgun_turrets", "pd_turrets", "vls_doors", "lateral_salvo_doors", "spinal_mac_recoil"],
+                    WeaponSystems = ["spinal_mac", "hellgun_turrets", "pd_turrets", "dorsal_vls_missiles", "lateral_salvo_missiles"],
+                    DestructionModes = ["power_loss", "battle_damage", "hull_breach", "engines_sheared", "bridge_decapitation", "magazine_cookoff", "keel_snap", "reactor_breach"]
+                },
                 LengthNotes =
                     "Canonical capital-starship scale anchor (665.0 m overall length, including spinal Mass Accelerator Cannon prow). " +
                     "Original LDraw Avenger.ldr = 1302.0 LDU (65.1 LEGO studs) -> 0.51075269 m/LDU (~1:1277 physical LEGO scale). " +
@@ -319,6 +368,20 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(34.86, 24.16, 96.21),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "KirovShipRig",
+                    AnimationFeatures = ["engines", "modular_sections"],
+                    WeaponSystems = ["pulse_laser_turrets"],
+                    DestructionModes = ["power_loss", "hull_charring", "overload", "cataclysmic_11_section_breakup"]
+                },
                 LengthNotes =
                     "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~1:1277 physical LEGO scale). " +
                     "Modernized Kirov.tdcad measures 96.21 CAD units -> 477.9 m overall length including starboard bow targeting lance (~439.0 m main hull prow-to-stern; original raw LDraw Kirov.ldr = 980.0 LDU / 500.5 m with longer LEGO antenna).",
@@ -349,6 +412,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.6, 18.9, 82.6),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
                     "Measures 82.60 CAD units -> 410.3 m overall length x 107.29 m beam x 93.88 m height (raw LDraw Vigilant.ldr = 826.0 LDU / 421.9 m at 0.51075 m/LDU).",
@@ -372,6 +436,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(52.2, 21.9, 91.0),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
                     "Measures 91.00 CAD units -> 452.0 m overall length x 259.28 m beam x 108.78 m height (raw LDraw Dauntless.ldr = 910.0 LDU / 464.8 m at 0.51075 m/LDU).",
@@ -395,6 +460,18 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(78.861, 40.5, 156.4),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = false,
+                    RiggedForDestruction = false,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "AtlasCarrierRig",
+                    AnimationFeatures = ["bow_hangar_door", "port_wing_hangar_door", "starboard_wing_hangar_door", "engines"]
+                },
                 LengthNotes =
                     "Reimagined Avenger-faction modernized Atlas Class Carrier calibrated to Avenger Class Battlecruiser scale (1.0000x relative scale in 0.10 CAD space; ~4.9674 m/CAD). " +
                     "Measures 78.861 W x 40.50 H x 156.40 CAD units -> 391.73 m beam x 201.18 m height x 776.9 m overall length (~693.9 m main prow-to-stern excluding bow approach lances). " +
@@ -427,6 +504,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(10.0, 12.2, 46.312),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
                     "Measures 46.312 CAD units -> 230.0 m overall length x 49.66 m beam x 60.59 m height (raw LDraw Alexandrovna.ldr = 463.12 LDU / 236.5 m at 0.51075 m/LDU).",
@@ -451,6 +529,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(16.0, 16.0, 98.412),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). " +
                     "Measures 98.412 CAD units -> 488.8 m overall length x 79.47 m beam x 79.47 m height (raw LDraw Petrov.ldr = 984.12 LDU / 502.6 m at 0.51075 m/LDU).",
@@ -477,6 +556,20 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(14.157, 5.818, 14.3),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "PiranhaFighterRig",
+                    AnimationFeatures = ["canopy", "forward_swept_wings", "landing_gear", "gear_doors", "afterburner"],
+                    WeaponSystems = ["gau20_autocannon", "hound_aam"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Attack Flight configuration: forward-swept wings folded -30 deg, " +
                     "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles, seated cel-shaded HRE Fighter Pilot). " +
@@ -508,6 +601,20 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(14.836, 5.334, 14.3),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "PiranhaFighterRig",
+                    AnimationFeatures = ["canopy", "forward_swept_wings", "landing_gear", "gear_doors", "afterburner"],
+                    WeaponSystems = ["gau20_autocannon", "hound_aam"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Landed Parasol configuration: forward-swept wings raised to +2 deg parasol, " +
                     "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg, seated cel-shaded HRE Fighter Pilot). " +
@@ -536,6 +643,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.75, 2.756, 8.625),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale light aerospace fighter imported from LDraw Cheetah.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
                     "Inlines custom canopies 4284xx.ldr and 4594xx.ldr. Measures 8.63 m length x 6.75 m wingspan x 2.76 m height.",
@@ -555,6 +663,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.938, 6.9, 13.275),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale BattleTech/FASA Corsair aerospace fighter imported from Corsair.dat (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
                     "Preserves external left/right engine pod submodels. Measures 13.28 m length x 12.94 m wingspan x 6.90 m height.",
@@ -578,6 +687,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(15.074, 3.831, 16.05),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Exodus Wars minifig-scale F-11 Heavy Strike Fighter imported from Stuka.ldr (0.01875 m/LDU = 1:1 meters; 1.0000x relative to F-16 Piranha). " +
                     "Preserves modular fuselage, gull wingtips, vertical tails, landing gear, pilot, and Hound missiles. Measures 16.05 m length x 15.07 m wingspan x 3.83 m height.",
@@ -607,6 +717,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.5, 3.914, 13.5),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale F-12 Vampire armed configuration (2x Wren + 2x Hound missiles, gear retracted) imported from Vampire.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 13.50 m length x 7.50 m wingspan x 3.91 m height.",
@@ -636,6 +747,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.5, 4.046, 13.5),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale F-12 Vampire landed configuration (extended nose/main gear) imported from Vampire_A.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 13.50 m length x 7.50 m wingspan x 4.05 m parked height.",
@@ -660,20 +772,34 @@ public sealed class ModelRegistry
                 HullLengthMeters = 11.050,
                 RawLduLength = 586.0,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(12.244, 3.544, 11.050),
+                CadDimensions = new ModelDimensions3D(12.244, 3.546, 11.050),
                 ForwardAxis = "+Z",
-                Status = "Imported",
+                Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "ValkyrieFighterRig",
+                    AnimationFeatures = ["sliding_canopy", "landing_gear", "gear_doors", "intake_turbine", "vectoring_nozzles", "seated_pilot_head_and_hands", "afterburner"],
+                    WeaponSystems = ["nose_medium_lasers", "hound_aam", "apocalypse_space_torpedoes"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
-                    "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Piranha Hound + 2x hero Apocalypse nuclear space torpedoes, 2x IS nose medium lasers, cel-shaded HRE fighter pilot, gear retracted inside internal bays; modernized blended body, integrated gull wings, swept aerodynamic wing pylons, 2-bar sliding canopy flush to rear armor hump, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
-                    "Measures 11.05 m length x 12.24 m wingspan x 3.54 m height.",
+                    "Exodus Wars minifig-scale F-09 Valkyrie armed carrier configuration (4x Piranha Hound + 2x hero Apocalypse nuclear space torpedoes, 2x IS nose medium lasers, cel-shaded HRE fighter pilot, F-16 style smiling-D belly intake with boundary-layer diverter & rigged 18-blade spinning turbine, retracted carrier gear stowed cleanly inside internal bays, modernized blended body, integrated gull wings, swept aerodynamic wing pylons, 2-bar sliding canopy flush to rear armor hump, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
+                    "Measures 11.05 m length x 12.24 m wingspan x 3.55 m height.",
                 Submodels =
                 [
                     "Valkyrie_Body_Modernized.tdcad",
-                    "Valkyrie_Intake.tdcad",
+                    "Valkyrie_Intake_Modernized.tdcad",
                     "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad",
                     "Valkyrie_Apocalypse_Modernized.tdcad",
-                    "Valkyrie_LandingGear_Front.tdcad",
-                    "Valkyrie_LandingGear_Rear.tdcad",
+                    "Valkyrie_LandingGear_Front_Retracted.tdcad",
+                    "Valkyrie_LandingGear_Rear_Retracted.tdcad",
                     "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad",
                     "Valkyrie_Tail_Left_Modernized.tdcad",
                     "Valkyrie_Tail_Right_Modernized.tdcad",
@@ -691,18 +817,32 @@ public sealed class ModelRegistry
                 HullLengthMeters = 11.050,
                 RawLduLength = 586.0,
                 CadImportScale = 0.01875,
-                CadDimensions = new ModelDimensions3D(11.806, 3.691, 11.050),
+                CadDimensions = new ModelDimensions3D(11.806, 4.286, 11.050),
                 ForwardAxis = "+Z",
-                Status = "Imported",
+                Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "ValkyrieFighterRig",
+                    AnimationFeatures = ["sliding_canopy", "landing_gear", "gear_doors", "intake_turbine", "vectoring_nozzles", "seated_pilot_head_and_hands", "afterburner"],
+                    WeaponSystems = ["nose_medium_lasers", "hound_aam", "apocalypse_space_torpedoes"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
-                    "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended nose/main gear emerging from open internal bays, 2-bar canopy slid +0.95 m forward on flush deck rails, cel-shaded HRE fighter pilot, 2x IS nose medium lasers; modernized blended body, integrated gull wings, swept wing pylons, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
-                    "Measures 11.05 m length x 11.81 m wingspan x 3.69 m parked height.",
+                    "Exodus Wars minifig-scale F-09 Valkyrie landed deck configuration (extended carrier-grade nose/main oleo gear resting dead-level at Y=-1.68 m beneath open internal bays, F-16 style belly intake with 18-blade compressor turbine, 2-bar canopy slid +0.95 m forward on flush deck rails, cel-shaded HRE fighter pilot, 2x IS nose medium lasers, modernized blended body, integrated gull wings, swept wing pylons, gull tails, and gen-5 closed nozzles in Avenger-faction palette). " +
+                    "Measures 11.05 m length x 11.81 m wingspan x 4.29 m parked height.",
                 Submodels =
                 [
                     "Valkyrie_Body_Parked.tdcad",
-                    "Valkyrie_Intake.tdcad",
-                    "Valkyrie_LandingGear_Front.tdcad",
-                    "Valkyrie_LandingGear_Rear.tdcad",
+                    "Valkyrie_Intake_Modernized.tdcad",
+                    "Valkyrie_LandingGear_Front_Extended.tdcad",
+                    "Valkyrie_LandingGear_Rear_Extended.tdcad",
                     "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad",
                     "Valkyrie_Tail_Left_Modernized.tdcad",
                     "Valkyrie_Tail_Right_Modernized.tdcad",
@@ -723,9 +863,23 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.655, 3.888, 12.35),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "SabutaiFighterRig",
+                    AnimationFeatures = ["canopy", "folding_ventral_fins", "landing_gear", "afterburner"],
+                    WeaponSystems = ["clan_er_large_laser", "clan_er_ppc", "clan_medium_pulse_laser", "aero_heavy_bombs", "aero_aa_missiles"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Aerodynamically modernized TRO 3055 Clan Sabutai Heavy OmniFighter (Combat Flight configuration: " +
-                    "ventral stabilizer fins deployed ±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, " +
+                    "ventral stabilizer fins deployed Ãƒâ€šÃ‚Â±22 deg on lower-aft fuselage hinge fairings, tricycle gear retracted, semi-transparent canopy closed, " +
                     "embedded wing air intakes & radiator louvers). Shares 5 reusable weapon/ordnance submodels in Weapons/ " +
                     "(Nose ER Large Laser, 2x ER PPC, 2x Medium Pulse Laser, 4x Aero Heavy Bombs, 2x AA Missiles) and " +
                     "ships in 4 color variants (ClanRed, ClanTeal, JadeFalcon, Stealth). Authored 1:1 in meters (12.35 m x 12.66 m span x 3.89 m).",
@@ -760,9 +914,23 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.655, 4.366, 12.35),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "SabutaiFighterRig",
+                    AnimationFeatures = ["canopy", "folding_ventral_fins", "landing_gear", "afterburner"],
+                    WeaponSystems = ["clan_er_large_laser", "clan_er_ppc", "clan_medium_pulse_laser", "aero_heavy_bombs", "aero_aa_missiles"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Aerodynamically modernized Sabutai Heavy OmniFighter (Landed / Parked configuration: " +
-                    "tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up ±96 deg flush against lower-aft fuselage flanks, " +
+                    "tricycle landing gear extended level at Y=-1.90m, folding ventral stabilizer fins stowed up Ãƒâ€šÃ‚Â±96 deg flush against lower-aft fuselage flanks, " +
                     "semi-transparent bubble canopy hinged open -46 deg exposing backlit MFD/HUD cockpit & pilot). Measures 12.35 m x 12.66 m x 4.35 m parked height.",
                 Submodels =
                 [
@@ -795,6 +963,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.5, 3.6, 13.05),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Sholagar saucer-wing light aerospace fighter imported from Sholagar.dat at 0.01875 m/LDU (1:1 meters). " +
                     "Inlines unofficial 41883.dat 4x6x2 windscreen canopy and preserves AerospacePilot submodel. Measures 13.05 m length x 7.50 m beam x 3.60 m height.",
@@ -817,6 +986,20 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(13.023, 4.647, 12.11),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "SparrowhawkFighterRig",
+                    AnimationFeatures = ["canopy", "sled_landing_gear", "ventral_bay_doors", "afterburner"],
+                    WeaponSystems = ["is_heavy_nose_lasers", "is_wing_medium_lasers", "hound_aam"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Aerodynamic bare-metal brushed-titanium modernization of the SPR-H5 Sparrowhawk Interceptor (BattleTech TRO lineart). " +
                     "Twin cylindrical booms with 'AS 404' stencils & red/white checkerboard markings, elongated dorsal circular intake nacelles, " +
@@ -846,9 +1029,23 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(13.023, 5.281, 12.11),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = true,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "SparrowhawkFighterRig",
+                    AnimationFeatures = ["canopy", "sled_landing_gear", "ventral_bay_doors", "afterburner"],
+                    WeaponSystems = ["is_heavy_nose_lasers", "is_wing_medium_lasers", "hound_aam"],
+                    DestructionModes = ["power_loss", "airframe_breakup", "core_explosion"]
+                },
                 LengthNotes =
                     "Parked aerodynamic SPR-H5 Sparrowhawk Interceptor with middle framed semi-transparent canopy section hinged open (-46 deg), " +
-                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
+                    "single central vertical tailfin & elongated dorsal intakes, hinged ventral boom bay doors open (Ãƒâ€šÃ‚Â±84 deg), and twin 5-wheel inline tandem bogie 'sled' landing gear extended level to " +
                     "Y = -2.02 m (0.62 m tarmac clearance beneath downward wingtip winglets). Measures 12.11 m length x 13.02 m span x 5.28 m height.",
                 Submodels =
                 [
@@ -874,6 +1071,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(13.5, 2.888, 13.65),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale F-90 Stingray heavy aerospace fighter imported from Stingray.dat at 0.01875 m/LDU (1:1 meters). " +
                     "Extrapolated missing yellow tapered nose wedge core 10034.dat seamlessly joining upper curved slopes and lower inverted wedges. Measures 13.65 m length x 13.50 m wingspan x 2.89 m height.",
@@ -893,6 +1091,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(11.25, 3.55, 14.85),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Yak-163 Supercobra armed attack configuration (4x Alkali missile hardpoints, gear retracted) imported from Yak163.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 14.85 m length x 11.25 m wingspan x 3.55 m height.",
@@ -922,6 +1121,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(11.25, 4.243, 14.85),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Yak-163 Supercobra landed configuration (extended wing & tail landing gear, empty hardpoints) imported from Yak163_A.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 14.85 m length x 11.25 m wingspan x 4.24 m parked height.",
@@ -950,6 +1150,19 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(5.250, 5.152, 9.075),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = false,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "PartisanVehicleRig",
+                    AnimationFeatures = ["suspension", "front_steering", "6x6_wheels", "turret_yaw", "2axis_radar", "gun_elevation", "rotating_barrels"],
+                    WeaponSystems = ["twin_quad_autocannons"]
+                },
                 LengthNotes =
                     "6x6 heavy wheeled anti-aircraft vehicle with twin urban-camo quad-autocannon pods, independent 2-axis phased-array radar turret, and sculpted 6x6 chassis with 3D chevron-lugged tires. " +
                     "Authored at 1:1 real-world meters (0.01875 m/LDU; 1.0000x relative to F-16 Piranha). " +
@@ -976,6 +1189,19 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.450, 6.061, 10.083),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = false,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "Arrow4VehicleRig",
+                    AnimationFeatures = ["suspension", "articulated_tracks", "roadwheels_and_sprockets", "turntable_yaw", "launcher_elevation", "blast_doors", "side_laser_turrets", "headlights_taillights"],
+                    WeaponSystems = ["arrow_iv_8tube_missile_launcher", "side_small_laser_turrets", "forward_twin_medium_lasers"]
+                },
                 LengthNotes =
                     "Heavy tracked Arrow IV artillery tank with 8-tube muddy-camo missile launcher (4x lower Arrow-IVLRack_Modernized + 4x upper Arrow-IVRack_Modernized with articulated X-braced blast doors & 8 loaded ArrowIV_Missile_Stowed rockets), modernized tracked chassis (12 roadwheels, 4 toothed sprockets, 112 articulated 3D track links, 2 rotating side small-laser turrets, fixed forward twin medium-laser battery, and exposed-gear artillery turntable). " +
                     "Authored at 1:1 real-world meters (0.01875 m/LDU; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha).",
@@ -1002,6 +1228,19 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(11.250, 17.812, 6.963),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedWithWeapons = true,
+                    RiggedForDestruction = false,
+                    RiggedForAnimation = true,
+                    HasFilmStudioRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "LDraw",
+                    RigClass = "AtlasMechRig",
+                    AnimationFeatures = ["16bone_biped_fk_ik", "locomotion_walk_cycle", "torso_twist", "articulated_arms_and_hands", "ams_turret_and_radar"],
+                    WeaponSystems = ["ac20_autocannon", "twin_lrm10", "srm6", "twin_arm_medium_lasers", "ams_ciws"]
+                },
                 LengthNotes =
                     "100-ton MW4 AS7-D Atlas Assault BattleMech fully modernized across all 14 modular articulated sub-models " +
                     "(Foot, LowerLeg, wide-stance ball-socket ULLeg/URLeg, widened lowered-keel Hips, Torso with sculpted bone-titanium " +
@@ -1042,6 +1281,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(16.661, 17.100, 10.849),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Air Control Tower imported from AirControlTower.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 3144x.dat. " +
                     "Measures 10.85 m length x 16.66 m width x 17.10 m height.",
@@ -1061,6 +1301,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.227, 2.838, 6.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale BT Gun Turret imported from BTGunTurret.dat at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 6.00 m length x 6.23 m width x 2.84 m height.",
@@ -1080,6 +1321,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.000, 3.141, 6.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale BT Missile Turret imported from BTMissileTurret.dat at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 6.00 m length x 6.00 m width x 3.14 m height.",
@@ -1099,6 +1341,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.128, 12.375, 14.736),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Clan Admin Building imported from ClanAdminBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining custom 7930x.dat and preserving 5 modular submodels. " +
                     "Measures 14.74 m length x 21.13 m width x 12.38 m height.",
@@ -1125,6 +1368,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(34.500, 26.588, 34.500),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Command Center imported from CommandCenter.dat at 0.01875 m/LDU (1:1 meters), inlining custom 3939x.dat, 43708.dat, and 73435x.dat, substituting 4740.dat for missing 214.dat, and preserving 4 modular submodels. " +
                     "Measures 34.50 m length x 34.50 m width x 26.59 m height.",
@@ -1150,6 +1394,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(25.500, 5.700, 16.500),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Component Warehouse imported from ComponentWarehouse.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 16.50 m length x 25.50 m width x 5.70 m height.",
@@ -1169,6 +1414,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.750, 7.800, 15.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Container Stack imported from ArtyCrate.mpd at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 15.00 m length x 6.75 m width x 7.80 m height.",
@@ -1188,6 +1434,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(15.000, 8.576, 22.957),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Elemental Barracks imported from ElementalBarracks.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat and preserving ClanElementalArmor.tdcad submodel. " +
                     "Measures 22.96 m length x 15.00 m width x 8.58 m height.",
@@ -1210,6 +1457,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(17.006, 6.525, 15.375),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Farmhouse imported from Farmhouse.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 15.38 m length x 17.01 m width x 6.53 m height.",
@@ -1229,6 +1477,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.000, 9.825, 29.625),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Fighter Hangar imported from FighterHanger.ldr at 0.01875 m/LDU (1:1 meters), inlining 41883.dat and preserving Sholagar.tdcad & AerospacePilot.tdcad submodels. " +
                     "Measures 29.63 m length x 21.00 m width x 9.83 m height.",
@@ -1252,6 +1501,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(4.500, 7.350, 7.875),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Gas Tank imported from GasTank.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 7.88 m length x 4.50 m width x 7.35 m height.",
@@ -1271,6 +1521,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(10.125, 15.938, 5.250),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Gate Control tower imported from GateControl.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 5.25 m length x 10.13 m width x 15.94 m height.",
@@ -1290,6 +1541,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(15.248, 10.500, 14.711),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale HazMat Tank & Sphere assembly imported from TankAndSphere.ldr at 0.01875 m/LDU (1:1 meters), substituting 4070.dat for 4070p01.dat and preserving FuelTank.tdcad & HazMat-Sphere.tdcad submodels. " +
                     "Measures 14.71 m length x 15.25 m width x 10.50 m height.",
@@ -1313,6 +1565,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(25.500, 12.300, 10.500),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Heavy Gate imported from HeavyGate.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 10.50 m length x 25.50 m width x 12.30 m height.",
@@ -1332,6 +1585,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(25.500, 12.300, 10.500),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Heavy Wall segment imported from HeavyWallSegment.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 10.50 m length x 25.50 m width x 12.30 m height.",
@@ -1351,6 +1605,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(19.125, 12.300, 19.125),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Heavy Wall cornerpiece imported from HeavyWallCornerpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 19.13 m length x 19.13 m width x 12.30 m height.",
@@ -1370,6 +1625,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.000, 12.300, 10.500),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Heavy Wall endpiece imported from HeavyWallEndpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 10.50 m length x 12.00 m width x 12.30 m height.",
@@ -1389,6 +1645,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(27.750, 12.300, 19.125),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Heavy Wall T-piece junction imported from HeavyWallTpiece.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 19.13 m length x 27.75 m width x 12.30 m height.",
@@ -1408,6 +1665,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(22.790, 8.550, 23.625),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale House with Pool imported from House-with-pool.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 23.63 m length x 22.79 m width x 8.55 m height.",
@@ -1427,6 +1685,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(20.760, 18.863, 19.741),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale HPG Station imported from HPG.dat at 0.01875 m/LDU (1:1 meters), inlining custom 42060/42061/50304/50304s01/50305 parts, resolving official 45729.dat dish, and preserving 8 modular submodels. " +
                     "Measures 19.74 m length x 20.76 m width x 18.86 m height.",
@@ -1456,6 +1715,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(16.650, 15.820, 13.588),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale HQ Building imported from HQ.ldr at 0.01875 m/LDU (1:1 meters), inlining 2454dg/2875dg/3660dg/3660s01dg/3754dg/4216dg/4460red/30249dg parts and preserving 5 modular submodels. " +
                     "Measures 13.59 m length x 16.65 m width x 15.82 m height.",
@@ -1482,6 +1742,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(10.875, 15.047, 5.250),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Large Gate Control tower imported from LargeGateControl.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 5.25 m length x 10.88 m width x 15.05 m height.",
@@ -1501,6 +1762,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.000, 10.575, 20.250),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Main Power Generator imported from PowerGenerator.ldr at 0.01875 m/LDU (1:1 meters), inlining 50746.dat. " +
                     "Measures 20.25 m length x 21.00 m width x 10.58 m height.",
@@ -1520,6 +1782,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.135, 14.400, 18.443),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Mechbay imported from Mechbay.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 18.44 m length x 21.14 m width x 14.40 m height.",
@@ -1539,6 +1802,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(18.188, 11.719, 18.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Mechwarrior Barracks imported from MechwarriorBarracks.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 18.00 m length x 18.19 m width x 11.72 m height.",
@@ -1558,6 +1822,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(27.375, 6.225, 24.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Mission Control building imported from MissionControl.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 24.00 m length x 27.38 m width x 6.23 m height.",
@@ -1577,6 +1842,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(21.614, 19.791, 17.040),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Orbital Power Uplink imported from HPGBuilding.dat at 0.01875 m/LDU (1:1 meters), inlining 3185x/4476x/7930x parts and preserving PowerGenerator.tdcad & HPGDish.tdcad submodels. " +
                     "Measures 17.04 m length x 21.61 m width x 19.79 m height.",
@@ -1600,6 +1866,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(5.250, 9.244, 3.750),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Perimeter Alarm tower imported from PerimeterAlarm.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 3.75 m length x 5.25 m width x 9.24 m height.",
@@ -1619,6 +1886,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(33.750, 35.962, 33.750),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Primus Palace imported from PrimusPalace.dat at 0.01875 m/LDU (1:1 meters), preserving PrimusPalacePillar.tdcad & ComStarPrimus2.tdcad submodels. " +
                     "Measures 33.75 m length x 33.75 m width x 35.96 m height.",
@@ -1642,6 +1910,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.578, 4.275, 15.000),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Resource Bunker imported from ResourceBunker.ldr at 0.01875 m/LDU (1:1 meters), substituting 3004p01.dat for m3004p01.dat and preserving FuelTruck.tdcad submodel. " +
                     "Measures 15.00 m length x 12.58 m width x 4.28 m height.",
@@ -1664,6 +1933,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(2.250, 2.231, 4.012),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Service Vehicle imported from ServiceVehicle.ldr at 0.01875 m/LDU (1:1 meters), inlining s8.dat. " +
                     "Measures 4.01 m length x 2.25 m width x 2.23 m height.",
@@ -1683,6 +1953,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(11.625, 5.100, 12.844),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Support Building imported from SupportBuilding.ldr at 0.01875 m/LDU (1:1 meters). " +
                     "Measures 12.84 m length x 11.63 m width x 5.10 m height.",
@@ -1702,6 +1973,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.875, 14.835, 7.594),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Turret Control tower imported from TurretControl.ldr at 0.01875 m/LDU (1:1 meters), stripping 2 invalid MLCad Unknown placeholders. " +
                     "Measures 7.59 m length x 7.88 m width x 14.84 m height.",
@@ -1721,6 +1993,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(18.000, 5.550, 20.250),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Underground Bunker imported from UndergroundBunker.ldr at 0.01875 m/LDU (1:1 meters), inlining custom 6187x.dat. " +
                     "Measures 20.25 m length x 18.00 m width x 5.55 m height.",
@@ -1740,6 +2013,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.000, 5.175, 13.762),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes =
                     "Minifig-scale Vehicle Hangar imported from Vehiclehangar.ldr at 0.01875 m/LDU (1:1 meters), preserving FuelTruck.tdcad submodel. " +
                     "Measures 13.76 m length x 12.00 m width x 5.18 m height.",
@@ -1762,6 +2036,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.322, 1.836, 0.489),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 68,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "High-detail Source Engine human mesh (5,039 tris, 68 ValveBiped bones, 7 PNG textures) imported from Garry's Mod HL2 VPK (models/humans/group03/male_07.mdl) at 0.0254 m/unit (1:1 meters). " +
                     "Stands 1.836 m tall x 1.322 m arm span x 0.489 m depth; rig & skin weights stored in CitizenRebelMale.rig.json.",
@@ -1781,6 +2064,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.301, 1.880, 0.440),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 76,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "High-detail Source Engine human pilot mesh (34,637 tris, 76 bones, including helmet visor & EyeRefract eyes) imported from Workshop 3843070079 .gma (models/player/rda/rda_flight_pilot.mdl) at 0.0254 m/unit (1:1 meters). " +
                     "Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; shared mesh/rig/visor/normal maps live in Characters/Basic Fighter Pilot/ (FighterPilot.obj, FighterPilot.rig.json).",
@@ -1800,6 +2092,16 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.301, 1.880, 0.440),
                 ForwardAxis = "+Z",
                 Status = "Modernized",
+                Metadata = new ModelMetadata
+                {
+                    IsModernized = true,
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 76,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "Cel-shaded HRE fighter pilot variant sharing FighterPilot.obj & FighterPilot.rig.json from Characters/Basic Fighter Pilot/ (34,637 tris, 76 bones, 1:1 meters). " +
                     "Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; all letter/company markings erased and RDA emblems replaced by HRE emblem across helmet, chest collar, back, and shoulders.",
@@ -1819,6 +2121,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.076, 1.836, 0.392),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 50,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "High-detail Source Engine colonial marine mesh (20,115 tris, 50 bones, 19 PNG textures) imported from Workshop 3843070079 .gma (models/player/rda/rda_soldier_marine.mdl) at 0.0254 m/unit (1:1 meters). " +
                     "Stands 1.836 m tall x 1.076 m arm span x 0.392 m depth; rig & skin weights stored in RDAMarine.rig.json.",
@@ -1838,6 +2149,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.335, 1.849, 0.376),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 62,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "High-detail MDL v49 Source Engine naval officer mesh (12,732 tris, 62 bones, 17 PNG textures) imported from Workshop 3017276625 + shared head pack 2956202041 (models/valk/halo4/unsc/characters/fleetofficer/fleet_male_01.mdl) at 0.0254 m/unit (1:1 meters). " +
                     "Stands 1.849 m tall x 1.335 m arm span x 0.376 m depth; rig & skin weights stored in UNSCFleetOfficer.rig.json.",
@@ -1857,6 +2177,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.362, 1.851, 0.371),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 27,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes =
                     "High-detail Source Engine combat marine mesh (2,210 tris, 27 bones, 6 PNG textures) imported from LZMA-compressed Workshop 1104005219 _legacy.bin (models/npc/marine.mdl) at 0.0254 m/unit (1:1 meters). " +
                     "Stands 1.851 m tall x 1.362 m arm span x 0.371 m depth; rig & skin weights stored in LambdaMarine.rig.json.",
@@ -1875,6 +2204,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.268, 1.963, 3.446),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 32,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Zergling bio-form (3,937 tris, 32 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 1.27m W x 1.96m H x 3.45m L.",
                 Submodels = []
             },
@@ -1891,6 +2229,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(3.384, 2.407, 3.765),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 52,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Baneling bio-form (16,490 tris, 52 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 3.38m W x 2.41m H x 3.77m L.",
                 Submodels = []
             },
@@ -1907,6 +2254,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(3.386, 2.143, 3.615),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 28,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Roach bio-form (18,100 tris, 28 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 3.39m W x 2.14m H x 3.62m L.",
                 Submodels = []
             },
@@ -1923,6 +2279,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(4.733, 3.695, 6.968),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 46,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Hydralisk bio-form (15,084 tris, 46 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 4.73m W x 3.70m H x 6.97m L.",
                 Submodels = []
             },
@@ -1939,6 +2304,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(14.057, 5.629, 3.451),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 28,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Mutalisk flyer (10,456 tris, 28 bones, 3 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 14.06m span x 5.63m H x 3.45m L.",
                 Submodels = []
             },
@@ -1955,6 +2329,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(20.739, 22.672, 28.535),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 45,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Ultralisk siege bio-titan (14,732 tris, 45 bones, 2 PNGs) from Workshop 1639765950 at 0.0254 m/unit (1:1 meters). Measures 20.74m W x 22.67m H x 28.54m L.",
                 Submodels = []
             },
@@ -1971,6 +2354,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.726, 1.394, 3.873),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 55,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Hormagaunt (42,146 tris, 55 bones, 8 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.73m W x 1.39m H x 3.87m L.",
                 Submodels = []
             },
@@ -1987,6 +2379,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.115, 1.395, 3.601),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 87,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Termagant (41,508 tris, 87 bones, 10 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.12m W x 1.40m H x 3.60m L.",
                 Submodels = []
             },
@@ -2003,6 +2404,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.873, 2.754, 4.244),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 107,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Warrior (54,312 tris, 107 bones, 9 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 1.87m W x 2.75m H x 4.24m L.",
                 Submodels = []
             },
@@ -2019,6 +2429,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(3.060, 3.889, 4.939),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 76,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Lictor (120,067 tris, 76 bones, 16 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 3.06m W x 3.89m H x 4.94m L.",
                 Submodels = []
             },
@@ -2035,6 +2454,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(4.845, 4.024, 8.307),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 121,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Carnifex (295,757 tris, 121 bones, 18 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 4.85m W x 4.02m H x 8.31m L.",
                 Submodels = []
             },
@@ -2051,6 +2479,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.566, 6.603, 10.581),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 126,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Hive Tyrant (264,228 tris, 126 bones, 20 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 7.57m W x 6.60m H x 10.58m L.",
                 Submodels = []
             },
@@ -2067,6 +2504,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(2.099, 5.375, 2.533),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 74,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Space Marine 2 Tyranid Zoanthrope (50,356 tris, 74 bones, 12 PNGs) from Workshop 3365717694 at 0.0254 m/unit (1:1 meters). Measures 2.10m W x 5.38m H x 2.53m L.",
                 Submodels = []
             },
@@ -2083,6 +2529,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(2.097, 1.825, 1.869),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 55,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Tyranid Genestealer (3,916 tris, 55 bones, 6 PNGs) from Workshop 3827745736 at 0.0254 m/unit (1:1 meters). Measures 2.10m W x 1.83m H x 1.87m L.",
                 Submodels = []
             },
@@ -2099,6 +2554,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(9.429, 16.674, 12.411),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 56,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 100-ton Dire Wolf (Daishi) OmniMech (36,051 tris, 56 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 16.67m H x 9.43m W x 12.41m L.",
                 Submodels = []
             },
@@ -2115,6 +2579,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(8.815, 14.824, 13.245),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 58,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 65-ton Ebon Jaguar OmniMech (42,090 tris, 58 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 14.82m H x 8.82m W x 13.25m L.",
                 Submodels = []
             },
@@ -2131,6 +2604,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.639, 15.966, 11.505),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 62,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 60-ton Mad Dog (Vulture) OmniMech (29,526 tris, 62 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.97m H x 7.64m W x 11.51m L.",
                 Submodels = []
             },
@@ -2147,6 +2629,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(8.364, 15.881, 11.915),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 53,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 70-ton Summoner (Thor) OmniMech (30,408 tris, 53 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.88m H x 8.36m W x 11.92m L.",
                 Submodels = []
             },
@@ -2163,6 +2654,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.661, 13.800, 10.148),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 61,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 55-ton Stormcrow (Ryoken) OmniMech (35,405 tris, 61 bones, 8 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 13.80m H x 6.66m W x 10.15m L.",
                 Submodels = []
             },
@@ -2179,6 +2679,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.032, 16.663, 8.210),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 30,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 75-ton Timber Wolf (Mad Cat) OmniMech (16,990 tris, 30 bones, 6 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.66m H x 12.03m W x 8.21m L.",
                 Submodels = []
             },
@@ -2195,6 +2704,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(14.037, 19.577, 7.072),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 52,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 100-ton AS7-D Atlas mesh (47,920 tris, 52 bones, 2 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 19.58m H x 14.04m W x 7.07m L.",
                 Submodels = []
             },
@@ -2211,6 +2729,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.906, 18.123, 6.099),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 18,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 80-ton AWS-8Q Awesome (16,544 tris, 18 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.12m H x 12.91m W x 6.10m L.",
                 Submodels = []
             },
@@ -2227,6 +2754,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.570, 18.429, 10.432),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 12,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 65-ton CPLT-C1 Catapult (21,866 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.43m H x 12.57m W x 10.43m L.",
                 Submodels = []
             },
@@ -2243,6 +2779,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(15.824, 16.517, 9.993),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 12,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 60-ton DRG-1N Dragon (17,555 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.52m H x 15.82m W x 9.99m L.",
                 Submodels = []
             },
@@ -2259,6 +2804,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.771, 12.132, 8.737),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 10,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MWO 35-ton RVN-3L Raven (15,954 tris, 10 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 12.13m H x 6.77m W x 8.74m L.",
                 Submodels = []
             },
@@ -2275,6 +2829,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(6.789, 3.875, 3.985),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 10,
+                    AnimationFeatures = ["skeletal_rig", "gun_mount", "wheels_and_treads"]
+                },
                 LengthNotes = "MW5 Hetzer Wheeled Assault Gun (41,985 tris, 10 bones, 4 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 6.79m x 3.88m H x 3.99m.",
                 Submodels = []
             },
@@ -2291,6 +2854,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(7.846, 4.267, 4.180),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 3,
+                    AnimationFeatures = ["skeletal_rig", "turret"]
+                },
                 LengthNotes = "MW5 60-ton LRM Carrier (26,969 tris, 3 bones, 9 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 7.85m x 4.27m H x 4.18m.",
                 Submodels = []
             },
@@ -2307,6 +2879,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(8.329, 3.129, 4.649),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 4,
+                    AnimationFeatures = ["skeletal_rig", "turret", "gun"]
+                },
                 LengthNotes = "MW5 65-ton Rommel Heavy Tank (21,045 tris, 4 bones, 7 PNGs) from Workshop 3848487589 at 0.0254 m/unit (1:1 meters). Measures 8.33m x 3.13m H x 4.65m.",
                 Submodels = []
             },
@@ -2323,6 +2904,12 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(5.579, 4.135, 9.818),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 1
+                },
                 LengthNotes = "MW5 80-ton Demolisher Heavy Tank (20,609 tris, 1 bone, 4 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 5.58m W x 4.14m H x 9.82m L.",
                 Submodels = []
             },
@@ -2339,6 +2926,12 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(4.184, 2.817, 7.459),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 1
+                },
                 LengthNotes = "MW5 65-ton Patton Heavy Tank (20,447 tris, 1 bone, 4 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 4.18m W x 2.82m H x 7.46m L.",
                 Submodels = []
             },
@@ -2355,6 +2948,12 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(2.787, 2.382, 5.311),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 1
+                },
                 LengthNotes = "MW5 25-ton J. Edgar Hover Tank (11,321 tris, 1 bone, 2 PNGs) from Workshop 3849801172 at 0.0254 m/unit (1:1 meters). Measures 2.79m W x 2.38m H x 5.31m L.",
                 Submodels = []
             },
@@ -2371,6 +2970,12 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(54.382, 14.919, 50.340),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 1
+                },
                 LengthNotes = "BattleTech 3073 Jagatai Heavy OmniFighter (30,099 tris, 1 bone, 3 PNGs) from Workshop 3849451940 at 0.0254 m/unit (1:1 meters). Measures 54.38m span x 14.92m H x 50.34m L.",
                 Submodels = []
             },
@@ -2387,6 +2992,12 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(58.685, 18.110, 67.755),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 1
+                },
                 LengthNotes = "BattleTech 3073 Kirghiz Assault OmniFighter (27,780 tris, 1 bone, 5 PNGs) from Workshop 3849451940 at 0.0254 m/unit (1:1 meters). Measures 58.69m span x 18.11m H x 67.76m L.",
                 Submodels = []
             },
@@ -2403,6 +3014,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.058, 1.806, 0.365),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 50,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "RDA Female Colonial Marine (20,543 tris, 50 bones, 20 PNGs) from Workshop 3843070079 at 0.0254 m/unit (1:1 meters). Stands 1.806m tall.",
                 Submodels = []
             },
@@ -2419,6 +3039,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.007, 1.843, 0.386),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 59,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "RDA Research Scientist in labcoat (17,892 tris, 59 bones, 16 PNGs) from Workshop 3843070079 at 0.0254 m/unit (1:1 meters). Stands 1.843m tall.",
                 Submodels = []
             },
@@ -2435,6 +3064,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.326, 1.883, 0.346),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 60,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "Halo 4 UNSC Female Fleet Officer (13,524 tris, 60 bones, 21 PNGs) from Workshop 3017276625 + 2956202041 at 0.0254 m/unit (1:1 meters). Stands 1.883m tall.",
                 Submodels = []
             },
@@ -2451,6 +3089,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.331, 1.857, 0.474),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 68,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "Halo CEV UNSC Army Trooper (74,298 tris, 68 bones, 11 PNGs) from Workshop 3809889530 + 2956202041 at 0.0254 m/unit (1:1 meters). Stands 1.857m tall.",
                 Submodels = []
             },
@@ -2467,6 +3114,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.332, 1.864, 0.415),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 60,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "Starship Troopers Extermination Mobile Infantry Trooper (64,881 tris, 60 bones, 10 PNGs) from Workshop 2979500443 at 0.0254 m/unit (1:1 meters). Stands 1.864m tall.",
                 Submodels = []
             },
@@ -2483,6 +3139,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.330, 1.855, 0.427),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 58,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "WH40K Imperial Guardsman (4,515 tris, 58 bones, 8 PNGs) from Workshop 863363960 at 0.0254 m/unit (1:1 meters). Stands 1.855m tall.",
                 Submodels = []
             },
@@ -2499,6 +3164,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.350, 1.711, 0.825),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 53,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "StarCraft II Terran Marine (11,152 tris, 53 bones, 8 PNGs) from Workshop 1853303786 _legacy.bin at 0.0254 m/unit (1:1 meters). Stands 1.711m tall.",
                 Submodels = []
             },
@@ -2515,6 +3189,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.093, 1.769, 0.323),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 72,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "XCOM Female Civilian (4,188 tris, 72 bones, 10 PNGs) from Workshop 527846582 _legacy.bin at 0.0254 m/unit (1:1 meters). Stands 1.769m tall.",
                 Submodels = []
             },
@@ -2531,6 +3214,15 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.664, 2.037, 1.096),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 19,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 Clan Elemental Battle Armor (139,437 tris, 19 bones, 10 PNGs) from Workshop 3849011126 at 0.0254 m/unit (1:1 meters). Stands 2.037m tall.",
                 Submodels = []
             },
@@ -2547,8 +3239,1943 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(1.881, 2.288, 0.777),
                 ForwardAxis = "+Z",
                 Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    RiggedForAnimation = true,
+                    HasSkeletalRig = true,
+                    HasCustomTextures = true,
+                    SourceFormat = "SourceEngine",
+                    BoneCount = 37,
+                    AnimationFeatures = ["skeletal_rig"]
+                },
                 LengthNotes = "MW5 Inner Sphere Battle Armor (40,949 tris, 37 bones, 6 PNGs) from Workshop 3849011126 at 0.0254 m/unit (1:1 meters). Stands 2.288m tall.",
                 Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alacorn_tank",
+                DisplayName = "Alacorn Heavy Tank",
+                Role = "95-Ton Heavy Tank",
+                RelativeModelPath = "Vehicles/Alacorn/Alacorn.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9,
+                HullLengthMeters = 9,
+                RawLduLength = 480,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.823, 3.45, 9),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Alacorn at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 9 m L x 5.823 m W x 3.45 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "ammo_truck_mc",
+                DisplayName = "Ammo Truck (MC)",
+                Role = "Logistics Ammunition Truck",
+                RelativeModelPath = "Vehicles/AmmoTruck_MC/AmmoTruck.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.215,
+                HullLengthMeters = 13.215,
+                RawLduLength = 704.8,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.788, 4.148, 13.215),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/AmmoTruck_MC at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 13.215 m L x 3.788 m W x 4.148 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "aod_bishop_transport",
+                DisplayName = "Bishop Transport (AoD)",
+                Role = "Armored Dropship / Heavy Transport",
+                RelativeModelPath = "Vehicles/AoD_BishopTransport/AoD-Bishop.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.555,
+                HullLengthMeters = 15.555,
+                RawLduLength = 829.6,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(9.938, 12.388, 15.555),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/AoD_BishopTransport at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 13 modular submodel(s). Measures 15.555 m L x 9.938 m W x 12.388 m H.",
+                Submodels =
+                [
+                    "AoD-Bishop-chassis.tdcad",
+                    "AoD-Bishop-container.tdcad",
+                    "AoD-Bishop-engine1.tdcad",
+                    "AoD-Bishop-engine2.tdcad",
+                    "AoD-Bishop-engine3.tdcad",
+                    "AoD-Bishop-engine4.tdcad",
+                    "AoD-Bishop-grabber.tdcad",
+                    "AoD-Bishop-LeftWing.tdcad",
+                    "AoD-Bishop-midsection.tdcad",
+                    "AoD-Bishop-RightWing.tdcad",
+                    "AoD-Bishop-tail.tdcad",
+                    "FreeLegionSoldier.tdcad",
+                    "MechwarriorZ.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "aod_cizin",
+                DisplayName = "Cizin Hover Tank (AoD)",
+                Role = "Heavy Hover Combat Vehicle",
+                RelativeModelPath = "Vehicles/AoD_Cizin/AoD-Cizin.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.025,
+                HullLengthMeters = 11.025,
+                RawLduLength = 588,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.3, 5.601, 11.025),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/AoD_Cizin at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 11.025 m L x 6.3 m W x 5.601 m H.",
+                Submodels =
+                [
+                    "AoD-CizinChassis.tdcad",
+                    "AoD-Cizin-LGuns.tdcad",
+                    "AoD-Cizin-RGuns.tdcad",
+                    "MechwarriorZ.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bulldog_tank",
+                DisplayName = "Bulldog Medium Tank",
+                Role = "60-Ton Medium Tank",
+                RelativeModelPath = "Vehicles/Bulldog/Bulldog.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.166,
+                HullLengthMeters = 9.166,
+                RawLduLength = 488.85,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.85, 4.931, 9.166),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Bulldog at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 9.166 m L x 5.85 m W x 4.931 m H.",
+                Submodels =
+                [
+                    "BulldogChassis.tdcad",
+                    "BulldogTurret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "cardinal_transport",
+                DisplayName = "Cardinal Transport (MWDA)",
+                Role = "Heavy VTOL Transport",
+                RelativeModelPath = "Vehicles/Cardinal_Transport/Cardinal.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.214,
+                HullLengthMeters = 13.214,
+                RawLduLength = 704.75,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.238, 5.237, 13.214),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Cardinal_Transport at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 6 modular submodel(s). Measures 13.214 m L x 13.238 m W x 5.237 m H.",
+                Submodels =
+                [
+                    "CardinalChassis.tdcad",
+                    "CardinalLRotor.tdcad",
+                    "CardinalLWing.tdcad",
+                    "CardinalRRotor.tdcad",
+                    "CardinalRWing.tdcad",
+                    "Mechwarrior.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "centipede_scout",
+                DisplayName = "Centipede Scout Car",
+                Role = "20-Ton Recon Hovercraft",
+                RelativeModelPath = "Vehicles/Centipede/Centipede.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.3,
+                HullLengthMeters = 6.3,
+                RawLduLength = 336,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.75, 2.55, 6.3),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Centipede at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.3 m L x 3.75 m W x 2.55 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "chevalier_tank",
+                DisplayName = "Chevalier Light Tank",
+                Role = "35-Ton Wheeled Light Tank",
+                RelativeModelPath = "Vehicles/Chevalier/Chevalier.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.15,
+                HullLengthMeters = 9.15,
+                RawLduLength = 488,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.5, 4.102, 9.15),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Chevalier at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 9.15 m L x 4.5 m W x 4.102 m H.",
+                Submodels =
+                [
+                    "ChevalierTankChassis.tdcad",
+                    "ChevalierTurret.tdcad",
+                    "ComGuardDriver.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "condor_hover_tank",
+                DisplayName = "Condor Heavy Hover Tank",
+                Role = "50-Ton Heavy Hover Tank",
+                RelativeModelPath = "Vehicles/Condor/Condor.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.594,
+                HullLengthMeters = 7.594,
+                RawLduLength = 405.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.5, 3.15, 7.594),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Condor at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 7.594 m L x 4.5 m W x 3.15 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "giggins_apc",
+                DisplayName = "Giggins APC (MWDA)",
+                Role = "Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/GigginsAPC/MWDA_GigginsAPC.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.925,
+                HullLengthMeters = 8.925,
+                RawLduLength = 476,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.425, 4.159, 8.925),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/GigginsAPC at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 1 modular submodel(s). Measures 8.925 m L x 4.425 m W x 4.159 m H.",
+                Submodels =
+                [
+                    "D"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "glory_heavy_tank",
+                DisplayName = "Glory Heavy Tank (MWDA)",
+                Role = "Heavy Assault Tank",
+                RelativeModelPath = "Vehicles/Glory/Glory.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 14.906,
+                HullLengthMeters = 14.906,
+                RawLduLength = 794.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.43, 5.688, 14.906),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Glory at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 14.906 m L x 6.43 m W x 5.688 m H.",
+                Submodels =
+                [
+                    "GloryChassis.tdcad",
+                    "GloryTurret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hadur_support_vehicle",
+                DisplayName = "Hadur Fast Support Vehicle (MWDA)",
+                Role = "Missile Support Hovercraft",
+                RelativeModelPath = "Vehicles/Hadur/Hadur.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.424,
+                HullLengthMeters = 10.424,
+                RawLduLength = 555.95,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.5, 4.695, 10.424),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Hadur at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 10.424 m L x 7.5 m W x 4.695 m H.",
+                Submodels =
+                [
+                    "HadurChassis.tdcad",
+                    "HadurLauncher.tdcad",
+                    "MechwarriorZ.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "harasser_hover_platform",
+                DisplayName = "Harasser Missile Platform",
+                Role = "25-Ton Missile Hovercraft",
+                RelativeModelPath = "Vehicles/Harasser/Harasser.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.375,
+                HullLengthMeters = 6.375,
+                RawLduLength = 340,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.088, 2.85, 6.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Harasser at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.375 m L x 4.088 m W x 2.85 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "jedgar_hover_tank_lego",
+                DisplayName = "J. Edgar Light Hover Tank (LEGO)",
+                Role = "25-Ton Fast Hover Tank",
+                RelativeModelPath = "Vehicles/JEdgar/JEdgar.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.272,
+                HullLengthMeters = 12.272,
+                RawLduLength = 654.51,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(9.123, 3.094, 12.272),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/JEdgar at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 12.272 m L x 9.123 m W x 3.094 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "jes_iii_missile_carrier",
+                DisplayName = "JES III Missile Carrier (MWDA)",
+                Role = "Wheeled LRM Support Carrier",
+                RelativeModelPath = "Vehicles/JESIII/JESIII_MissileCarrier.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.347,
+                HullLengthMeters = 12.347,
+                RawLduLength = 658.51,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.05, 6.152, 12.347),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/JESIII at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 12.347 m L x 7.05 m W x 6.152 m H.",
+                Submodels =
+                [
+                    "JES3_chassis.tdcad",
+                    "JES3_Crew.tdcad",
+                    "JES3_launcher.tdcad",
+                    "JES3_Ldoor.tdcad",
+                    "JES3_MG.tdcad",
+                    "JES3_Rdoor.tdcad",
+                    "JES3_wheel.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "long_tom_artillery",
+                DisplayName = "Long Tom Mobile Artillery (MWDA)",
+                Role = "Heavy Tracked Self-Propelled Artillery",
+                RelativeModelPath = "Vehicles/LongTomArty/MWDA-LongTomArty.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 19.676,
+                HullLengthMeters = 19.676,
+                RawLduLength = 1049.39,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.625, 7.413, 19.676),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/LongTomArty at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 19.676 m L x 5.625 m W x 7.413 m H.",
+                Submodels =
+                [
+                    "MWDA-LongTomArty-Chassis1.tdcad",
+                    "MWDA-LongTomArty-Chassis2.tdcad",
+                    "MWDA-LongTomArty-GunTurret.tdcad",
+                    "MWDA-LongTomArty-MainGun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "lrm_carrier_lego",
+                DisplayName = "LRM Carrier (LEGO)",
+                Role = "60-Ton Tracked Missile Support Vehicle",
+                RelativeModelPath = "Vehicles/LRM-Carrier/LRMCarrier.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.071,
+                HullLengthMeters = 9.071,
+                RawLduLength = 483.79,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.9, 5.671, 9.071),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/LRM-Carrier at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 9.071 m L x 3.9 m W x 5.671 m H.",
+                Submodels =
+                [
+                    "LRMCarrierTruck.tdcad",
+                    "LRMRack.tdcad",
+                    "Soldier.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "lrm_carrier_mw4",
+                DisplayName = "LRM Carrier (MW4)",
+                Role = "60-Ton Missile Support Vehicle",
+                RelativeModelPath = "Vehicles/LRM_CarrierMw4/Mw4lrm.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.964,
+                HullLengthMeters = 8.964,
+                RawLduLength = 478.08,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 5.657, 8.964),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/LRM_CarrierMw4 at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 8.964 m L x 5.25 m W x 5.657 m H.",
+                Submodels =
+                [
+                    "LRM4.tdcad",
+                    "Mechwarrior.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mars_assault_vehicle",
+                DisplayName = "Mars Assault Vehicle (MWDA)",
+                Role = "100-Ton Assault Tank",
+                RelativeModelPath = "Vehicles/Mars/MWDA-Mars.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.375,
+                HullLengthMeters = 12.375,
+                RawLduLength = 660,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.404, 3.919, 12.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Mars at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 12.375 m L x 7.404 m W x 3.919 m H.",
+                Submodels =
+                [
+                    "MarsAssaultTankChassis.tdcad",
+                    "MarsAssaultTankLauncher1.tdcad",
+                    "MarsAssaultTankLauncher2.tdcad",
+                    "MarsAssaultTankLeftSRM.tdcad",
+                    "MarsAssaultTankRightSRM.tdcad",
+                    "MarsAssaultTankTreads.tdcad",
+                    "MarsAssaultTankTurret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mobile_hq",
+                DisplayName = "Mobile HQ",
+                Role = "25-Ton Command Support Vehicle",
+                RelativeModelPath = "Vehicles/MobileHQ/MobileHQ.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.238,
+                HullLengthMeters = 10.238,
+                RawLduLength = 546.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.273, 7.58, 10.238),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/MobileHQ at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 10.238 m L x 4.273 m W x 7.58 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "nacon_scout",
+                DisplayName = "Nacon Scout Hovertank (MWDA)",
+                Role = "Light Recon Hovertank",
+                RelativeModelPath = "Vehicles/Nacon_Scout/MWDA-Nacon.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.306,
+                HullLengthMeters = 7.306,
+                RawLduLength = 389.65,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.515, 4.078, 7.306),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Nacon_Scout at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 7.306 m L x 4.515 m W x 4.078 m H.",
+                Submodels =
+                [
+                    "Mechwarrior.tdcad",
+                    "MWDA-NaconChassis.tdcad",
+                    "MWDA-NaconLeftSide.tdcad",
+                    "MWDA-NaconRightSide.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "pegasus_scout_tank",
+                DisplayName = "Pegasus Scout Hover Tank",
+                Role = "35-Ton Scout Hover Tank",
+                RelativeModelPath = "Vehicles/Pegasus/Pegasus.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.75,
+                HullLengthMeters = 6.75,
+                RawLduLength = 360,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.75, 2.55, 6.75),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Pegasus at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.75 m L x 3.75 m W x 2.55 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "pegasus_mwda_hover_tank",
+                DisplayName = "Pegasus Hover Tank (MWDA)",
+                Role = "Light Hover Tank",
+                RelativeModelPath = "Vehicles/Pegasus_MWDA/MWDA-Pegasus.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.125,
+                HullLengthMeters = 10.125,
+                RawLduLength = 540,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 3.825, 10.125),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Pegasus_MWDA at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 10.125 m L x 5.25 m W x 3.825 m H.",
+                Submodels =
+                [
+                    "PegasusChassis.tdcad",
+                    "PegasusLauncher.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "peregrine_vtol",
+                DisplayName = "Peregrine Attack VTOL",
+                Role = "Attack Helicopter / VTOL",
+                RelativeModelPath = "Vehicles/Peregrine/copter_xd.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.194,
+                HullLengthMeters = 15.194,
+                RawLduLength = 810.35,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(13.729, 5.8, 15.194),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Peregrine at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 15.194 m L x 13.729 m W x 5.8 m H.",
+                Submodels =
+                [
+                    "copter_fuselage.tdcad",
+                    "copter_gun.tdcad",
+                    "copter_lmis.tdcad",
+                    "copter_rotor.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "pilum_heavy_tank",
+                DisplayName = "Pilum Heavy Tank",
+                Role = "70-Ton Missile Assault Tank",
+                RelativeModelPath = "Vehicles/Pilum/Pilum.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.278,
+                HullLengthMeters = 11.278,
+                RawLduLength = 601.49,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.45, 4.793, 11.278),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Pilum at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 11.278 m L x 6.45 m W x 4.793 m H.",
+                Submodels =
+                [
+                    "PilumChassis.tdcad",
+                    "PilumLauncher.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "saracen_hover_tank",
+                DisplayName = "Saracen Medium Hover Tank",
+                Role = "35-Ton Medium Hover Tank",
+                RelativeModelPath = "Vehicles/Saracen/Saracen.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.413,
+                HullLengthMeters = 6.413,
+                RawLduLength = 342.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.55, 3.15, 6.413),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Saracen at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.413 m L x 5.55 m W x 3.15 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "savannah_master",
+                DisplayName = "Savannah Master Hovercraft",
+                Role = "5-Ton Ultra-Light Scout Hovercraft",
+                RelativeModelPath = "Vehicles/SavannahMaster/SavannahMaster.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.366,
+                HullLengthMeters = 6.366,
+                RawLduLength = 339.52,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.158, 2.55, 6.366),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/SavannahMaster at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.366 m L x 3.158 m W x 2.55 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "saxon_apc",
+                DisplayName = "Saxon APC (MWDA)",
+                Role = "Wheeled Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/SaxonAPC/SaxonAPC.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.9,
+                HullLengthMeters = 6.9,
+                RawLduLength = 368,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 2.7, 6.9),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/SaxonAPC at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.9 m L x 5.25 m W x 2.7 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "vehicle_service_vehicle",
+                DisplayName = "Service Vehicle (Vehicles)",
+                Role = "Airfield Support Vehicle",
+                RelativeModelPath = "Vehicles/ServiceVehicle/ServiceVehicle.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 4.013,
+                HullLengthMeters = 4.013,
+                RawLduLength = 214.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(2.25, 2.231, 4.013),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/ServiceVehicle at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 4.013 m L x 2.25 m W x 2.231 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "shandra_acv",
+                DisplayName = "Shandra Armored Command Vehicle (MWDA)",
+                Role = "Command Hovercraft",
+                RelativeModelPath = "Vehicles/Shandra/Shandra.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.831,
+                HullLengthMeters = 7.831,
+                RawLduLength = 417.65,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.75, 3.394, 7.831),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Shandra at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 7.831 m L x 3.75 m W x 3.394 m H.",
+                Submodels =
+                [
+                    "Officer.tdcad",
+                    "Soldier.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "skanda_vtol",
+                DisplayName = "Skanda Attack VTOL (MWDA)",
+                Role = "Heavy Combat VTOL",
+                RelativeModelPath = "Vehicles/Skanda/MWDA-Skanda.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.838,
+                HullLengthMeters = 7.838,
+                RawLduLength = 418.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.553, 3.579, 7.838),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Skanda at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 7.838 m L x 5.553 m W x 3.579 m H.",
+                Submodels =
+                [
+                    "MWDA-SkandaChassis.tdcad",
+                    "MWDA-SkandaLGun.tdcad",
+                    "MWDA-SkandaRGun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sm1_tank_destroyer",
+                DisplayName = "SM1 Tank Destroyer (MWDA)",
+                Role = "Heavy Tank Destroyer",
+                RelativeModelPath = "Vehicles/SM1TankDestroyer/SM1TankDestroyer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.044,
+                HullLengthMeters = 11.044,
+                RawLduLength = 589.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.185, 3.646, 11.044),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/SM1TankDestroyer at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 11.044 m L x 7.185 m W x 3.646 m H.",
+                Submodels =
+                [
+                    "Calamity.tdcad",
+                    "SM1TankDestroyerChassis.tdcad",
+                    "SM1TankDestroyerFins.tdcad",
+                    "SM1TankDestroyerLCabin.tdcad",
+                    "SM1TankDestroyerMainGun.tdcad",
+                    "SM1TankDestroyerMGs.tdcad",
+                    "SM1TankDestroyerRCabin.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sortek_assault_craft",
+                DisplayName = "Sortek Assault Craft (MWDA)",
+                Role = "Wheeled Assault Vehicle",
+                RelativeModelPath = "Vehicles/Sortek/Sortek.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.5,
+                HullLengthMeters = 10.5,
+                RawLduLength = 560,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6, 3.941, 10.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Sortek at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 10.5 m L x 6 m W x 3.941 m H.",
+                Submodels =
+                [
+                    "Mechwarrior.tdcad",
+                    "SortekChassis.tdcad",
+                    "SortekLGun.tdcad",
+                    "SortekRGun.tdcad",
+                    "SortekTurret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "striker_light_tank",
+                DisplayName = "Striker Light Tank",
+                Role = "35-Ton Wheeled Light Tank",
+                RelativeModelPath = "Vehicles/Striker/LEGO_Striker.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.112,
+                HullLengthMeters = 9.112,
+                RawLduLength = 485.97,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.35, 4.796, 9.112),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Striker at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 9.112 m L x 4.35 m W x 4.796 m H.",
+                Submodels =
+                [
+                    "Strikerchassis.tdcad",
+                    "strikermissilepod.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "swiftwind_scout_car",
+                DisplayName = "Swiftwind Scout Car",
+                Role = "15-Ton Armored Recon Car",
+                RelativeModelPath = "Vehicles/Swiftwind/Swiftwind.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 5.224,
+                HullLengthMeters = 5.224,
+                RawLduLength = 278.61,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(2.983, 2.88, 5.224),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Swiftwind at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 5.224 m L x 2.983 m W x 2.88 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tamerlane_tank",
+                DisplayName = "Tamerlane Strike Tank (MWDA)",
+                Role = "Medium Strike Tank",
+                RelativeModelPath = "Vehicles/Tamerlane/MWDA-Tamerlane.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.375,
+                HullLengthMeters = 6.375,
+                RawLduLength = 340,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.675, 3.612, 6.375),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Tamerlane at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 6.375 m L x 3.675 m W x 3.612 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tokugawa_heavy_tank",
+                DisplayName = "Tokugawa Heavy Tank (MWDA)",
+                Role = "60-Ton Heavy Tank",
+                RelativeModelPath = "Vehicles/Tokugawa/TokugawaTank.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.14,
+                HullLengthMeters = 11.14,
+                RawLduLength = 594.13,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.5, 4.502, 11.14),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Tokugawa at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 11.14 m L x 7.5 m W x 4.502 m H.",
+                Submodels =
+                [
+                    "TokugawaChassis.tdcad",
+                    "TokugawaGun.tdcad",
+                    "TokugawaTurret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "towed_arrow_iv",
+                DisplayName = "Towed Arrow IV Artillery (MWDA)",
+                Role = "Towed Artillery Launcher",
+                RelativeModelPath = "Vehicles/TowedArrowIV/TowedArrow-IV.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.231,
+                HullLengthMeters = 10.231,
+                RawLduLength = 545.65,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.783, 7.444, 10.231),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/TowedArrowIV at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 10.231 m L x 5.783 m W x 7.444 m H.",
+                Submodels =
+                [
+                    "DI-towed-Arrow-IVRack.tdcad",
+                    "DI-towed-Arrow-IVTrailer.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "von_luckner_tank",
+                DisplayName = "Von Luckner Heavy Tank",
+                Role = "75-Ton Heavy Assault Tank",
+                RelativeModelPath = "Vehicles/Von_Luckner/Von-Luckner.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.738,
+                HullLengthMeters = 11.738,
+                RawLduLength = 626.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 7.312, 11.738),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Von_Luckner at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 11.738 m L x 5.25 m W x 7.312 m H.",
+                Submodels =
+                [
+                    "tank_gun.tdcad",
+                    "tank_ht.tdcad",
+                    "tank_tur.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "warrior_vtol",
+                DisplayName = "Warrior Attack Helicopter",
+                Role = "21-Ton Combat VTOL",
+                RelativeModelPath = "Vehicles/Warrior/Warrior.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.75,
+                HullLengthMeters = 9.75,
+                RawLduLength = 520,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.381, 4.284, 9.75),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Warrior at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Measures 9.75 m L x 6.381 m W x 4.284 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "zibler_fast_strike",
+                DisplayName = "Zibler Fast Strike Tank (MWDA)",
+                Role = "Fast Strike Tank",
+                RelativeModelPath = "Vehicles/Zibler/Zibler.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.975,
+                HullLengthMeters = 9.975,
+                RawLduLength = 532,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.65, 4.462, 9.975),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale LDraw vehicle imported from Vehicles/Zibler at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 9.975 m L x 4.65 m W x 4.462 m H.",
+                Submodels =
+                [
+                    "MechwarriorZ.tdcad",
+                    "Ziblerchassis.tdcad",
+                    "Ziblerturret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "archer_am",
+                DisplayName = "Archer Artillery Mortar (AM)",
+                Role = "Wheeled Self-Propelled Mortar",
+                RelativeModelPath = "Vehicles/Archer_AM/Archer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.006,
+                HullLengthMeters = 11.006,
+                RawLduLength = 586.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.95, 6, 11.006),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Archer_AM/Archer.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 11.006 m L x 7.95 m W x 6 m H.",
+                Submodels =
+                [
+                    "Archer_Cannon_Barrel.tdcad",
+                    "Archer_Tire.tdcad",
+                    "Archer_Chassis_Side_Back.tdcad",
+                    "Archer_Chassis_Side_Front_Right.tdcad",
+                    "Archer_Chassis_Side_Front_Left.tdcad",
+                    "Archer_Chassis.tdcad",
+                    "Archer_Cannon_Platform.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av200_ac",
+                DisplayName = "AV-200 Armored Car",
+                Role = "Wheeled Armored Scout Car",
+                RelativeModelPath = "Vehicles/AV-200_AC/AV200.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.806,
+                HullLengthMeters = 6.806,
+                RawLduLength = 362.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.375, 3.394, 6.806),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-200_AC/AV200.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 6.806 m L x 3.375 m W x 3.394 m H.",
+                Submodels =
+                [
+                    "AV200_Tire.tdcad",
+                    "AV200_Chassis.tdcad",
+                    "AV200_Door_Back.tdcad",
+                    "AV200_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av400_ac",
+                DisplayName = "AV-400 Armored Car",
+                Role = "Wheeled Armored Car",
+                RelativeModelPath = "Vehicles/AV-400_AC/AV400.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.627,
+                HullLengthMeters = 7.627,
+                RawLduLength = 406.77,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.9, 3.094, 7.627),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-400_AC/AV400.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 7.627 m L x 3.9 m W x 3.094 m H.",
+                Submodels =
+                [
+                    "AV400_Tire.tdcad",
+                    "AV400_Door.tdcad",
+                    "AV400_Chassis.tdcad",
+                    "AV400_Turret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av401_ac",
+                DisplayName = "AV-401 Armored Car",
+                Role = "Wheeled Armored Car",
+                RelativeModelPath = "Vehicles/AV-401_AC/AV401.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.622,
+                HullLengthMeters = 7.622,
+                RawLduLength = 406.51,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.317, 3.861, 7.622),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-401_AC/AV401.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 7.622 m L x 5.317 m W x 3.861 m H.",
+                Submodels =
+                [
+                    "AV401_Tire.tdcad",
+                    "AV401_Turret.tdcad",
+                    "AV401_Door.tdcad",
+                    "AV401_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av412_ac",
+                DisplayName = "AV-412 Armored Car",
+                Role = "Wheeled Gun Armored Car",
+                RelativeModelPath = "Vehicles/AV-412_AC/AV412.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.641,
+                HullLengthMeters = 7.641,
+                RawLduLength = 407.52,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.9, 4.031, 7.641),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-412_AC/AV412.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 7.641 m L x 3.9 m W x 4.031 m H.",
+                Submodels =
+                [
+                    "AV412_Tire.tdcad",
+                    "AV412_Door.tdcad",
+                    "AV412_Chassis.tdcad",
+                    "AV412_Turret.tdcad",
+                    "AV412_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av423_ac",
+                DisplayName = "AV-423 Armored Car",
+                Role = "Wheeled Heavy Armored Car",
+                RelativeModelPath = "Vehicles/AV-423_AC/AV423.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.541,
+                HullLengthMeters = 8.541,
+                RawLduLength = 455.52,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.9, 4.311, 8.541),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-423_AC/AV423.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 8.541 m L x 3.9 m W x 4.311 m H.",
+                Submodels =
+                [
+                    "AV423_Tire.tdcad",
+                    "AV423_Door.tdcad",
+                    "AV423_Chassis.tdcad",
+                    "AV423_Gun_Primary.tdcad",
+                    "AV423_Turret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "av500_ac",
+                DisplayName = "AV-500 Heavy Armored Car",
+                Role = "8x8 Heavy Wheeled Assault Car",
+                RelativeModelPath = "Vehicles/AV-500_AC/AV500.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.297,
+                HullLengthMeters = 11.297,
+                RawLduLength = 602.51,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(8.1, 4.667, 11.297),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/AV-500_AC/AV500.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 8 modular submodel(s). Substitutes 4150.dat for 4150P104.DAT. Measures 11.297 m L x 8.1 m W x 4.667 m H.",
+                Submodels =
+                [
+                    "AV500_Tire.tdcad",
+                    "AV500_Door_Bottom.tdcad",
+                    "AV500_Chassis.tdcad",
+                    "AV500_Gun_Secondary.tdcad",
+                    "AV500_Side.tdcad",
+                    "AV500_Door_Top.tdcad",
+                    "AV500_Gun_Primary.tdcad",
+                    "AV500_Turret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "badger_av",
+                DisplayName = "Badger Armored Vehicle",
+                Role = "Wheeled Armored Fighting Vehicle",
+                RelativeModelPath = "Vehicles/Badger_AV/Badger.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 7.632,
+                HullLengthMeters = 7.632,
+                RawLduLength = 407.04,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.24, 3.787, 7.632),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Badger_AV/Badger.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 6 modular submodel(s). Measures 7.632 m L x 4.24 m W x 3.787 m H.",
+                Submodels =
+                [
+                    "Badger_Tire.tdcad",
+                    "Badger_Axil.tdcad",
+                    "Badger_Front.tdcad",
+                    "Badger_Chassis.tdcad",
+                    "Badger_Turret.tdcad",
+                    "Badger_Turret_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "buccaneer_av",
+                DisplayName = "Buccaneer Armored Vehicle",
+                Role = "Wheeled Turreted Combat Vehicle",
+                RelativeModelPath = "Vehicles/Buccaneer_AV/Buccaneer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.006,
+                HullLengthMeters = 8.006,
+                RawLduLength = 426.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.656, 3.75, 8.006),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Buccaneer_AV/Buccaneer.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 8.006 m L x 3.656 m W x 3.75 m H.",
+                Submodels =
+                [
+                    "Buccaneer_Tire.tdcad",
+                    "Buccaneer_Chassis.tdcad",
+                    "Buccaneer_Chassis_Back.tdcad",
+                    "Buccaneer_Turret.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "civveh_fire_engine",
+                DisplayName = "Spaceport Fire Engine",
+                Role = "Wheeled Emergency Fire Engine",
+                RelativeModelPath = "Vehicles/CivVeh_Fire_Engine/FireEngine.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.025,
+                HullLengthMeters = 11.025,
+                RawLduLength = 588,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.525, 4.3, 11.025),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_Fire_Engine/FireEngine.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 11.025 m L x 3.525 m W x 4.3 m H.",
+                Submodels =
+                [
+                    "FireEngine_Chassis_Front.tdcad",
+                    "FireEngine_Tire.tdcad",
+                    "FireEngine_Chassis.tdcad",
+                    "FireEngine_Nozzle.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mash_ambulance",
+                DisplayName = "MASH Ambulance",
+                Role = "Wheeled Medical Evacuation Truck",
+                RelativeModelPath = "Vehicles/CivVeh_MASH_Ambulance/MASH_Ambulance.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 22.312,
+                HullLengthMeters = 22.312,
+                RawLduLength = 1189.97,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.25, 6.076, 22.312),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_MASH_Ambulance/MASH_Ambulance.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 22.312 m L x 5.25 m W x 6.076 m H.",
+                Submodels =
+                [
+                    "MASH_Ambulance_Tire.tdcad",
+                    "MASH_Ambulance_Door.tdcad",
+                    "MASH_Ambulance_Base.tdcad",
+                    "MASH_Ambulance_Container.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mash_ambulance_b",
+                DisplayName = "MASH Ambulance (Variant B)",
+                Role = "Wheeled Medical Evacuation Truck",
+                RelativeModelPath = "Vehicles/CivVeh_MASH_Ambulance/MASH_Ambulance_B.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 22.238,
+                HullLengthMeters = 22.238,
+                RawLduLength = 1186.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.5, 5.1, 22.238),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_MASH_Ambulance/MASH_Ambulance_B.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 22.238 m L x 4.5 m W x 5.1 m H.",
+                Submodels =
+                [
+                    "MASH_Ambulance_Tire.tdcad",
+                    "MASH_Ambulance_Door.tdcad",
+                    "MASH_Ambulance_Base_B.tdcad",
+                    "MASH_Ambulance_Container.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mash_surgery_truck",
+                DisplayName = "MASH Surgery Truck (Travel)",
+                Role = "Wheeled Mobile Field Hospital Rig",
+                RelativeModelPath = "Vehicles/CivVeh_MASH_Surgery_Truck/MASH_SurgeryTruck.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 31.744,
+                HullLengthMeters = 31.744,
+                RawLduLength = 1693.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.45, 5.963, 31.744),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_MASH_Surgery_Truck/MASH_SurgeryTruck.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 31.744 m L x 6.45 m W x 5.963 m H.",
+                Submodels =
+                [
+                    "MASH_SurgeryTruck_Base.tdcad",
+                    "MASH_SurgeryTruck_Trailer_A.tdcad",
+                    "MASH_SurgeryTruck_Airtank.tdcad",
+                    "MASH_SurgeryTruck_Table.tdcad",
+                    "MASH_SurgeryTruck_TrailerDoor.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "mash_surgery_truck_deployed",
+                DisplayName = "MASH Surgery Truck (Deployed)",
+                Role = "Wheeled Mobile Field Hospital Rig",
+                RelativeModelPath = "Vehicles/CivVeh_MASH_Surgery_Truck/MASH_SurgeryTruck_B.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 32.854,
+                HullLengthMeters = 32.854,
+                RawLduLength = 1752.21,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(15.667, 6.075, 32.854),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_MASH_Surgery_Truck/MASH_SurgeryTruck_B.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 32.854 m L x 15.667 m W x 6.075 m H.",
+                Submodels =
+                [
+                    "MASH_SurgeryTruck_Base.tdcad",
+                    "MASH_SurgeryTruck_Trailer_B.tdcad",
+                    "MASH_SurgeryTruck_TrailerDoor.tdcad",
+                    "MASH_SurgeryTruck_Airtank.tdcad",
+                    "MASH_SurgeryTruck_Table.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "spaceport_patrol_car",
+                DisplayName = "Spaceport Patrol Car",
+                Role = "Wheeled Security Patrol Car",
+                RelativeModelPath = "Vehicles/CivVeh_Spaceport_Patrol_Car/SpaceportCar.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.65,
+                HullLengthMeters = 10.65,
+                RawLduLength = 568,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.6, 3.934, 10.65),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_Spaceport_Patrol_Car/SpaceportCar.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 10.65 m L x 3.6 m W x 3.934 m H.",
+                Submodels =
+                [
+                    "SpaceportCar_Tire.tdcad",
+                    "SpaceportCar_Body.tdcad",
+                    "SpaceportCar_Turret.tdcad",
+                    "SpaceportCar_Door_A.tdcad",
+                    "SpaceportCar_Roof.tdcad",
+                    "SpaceportCar_Door_B.tdcad",
+                    "SpaceportCar_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "spaceport_patrol_car_open",
+                DisplayName = "Spaceport Patrol Car (Open Doors)",
+                Role = "Wheeled Security Patrol Car",
+                RelativeModelPath = "Vehicles/CivVeh_Spaceport_Patrol_Car/SpaceportCar_B.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.65,
+                HullLengthMeters = 10.65,
+                RawLduLength = 568,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6, 3.934, 10.65),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_Spaceport_Patrol_Car/SpaceportCar_B.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 10.65 m L x 6 m W x 3.934 m H.",
+                Submodels =
+                [
+                    "SpaceportCar_Tire.tdcad",
+                    "SpaceportCar_Door_B.tdcad",
+                    "SpaceportCar_Body.tdcad",
+                    "SpaceportCar_Door_A.tdcad",
+                    "SpaceportCar_Turret.tdcad",
+                    "SpaceportCar_Roof.tdcad",
+                    "SpaceportCar_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "dagger_av",
+                DisplayName = "Dagger Armored Vehicle",
+                Role = "Wheeled Reconnaissance Vehicle",
+                RelativeModelPath = "Vehicles/Dagger_AV/Dagger.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.756,
+                HullLengthMeters = 8.756,
+                RawLduLength = 466.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.656, 3.638, 8.756),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Dagger_AV/Dagger.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 8.756 m L x 3.656 m W x 3.638 m H.",
+                Submodels =
+                [
+                    "Dagger_Tire.tdcad",
+                    "Dagger_Chassis.tdcad",
+                    "Dagger_Turret.tdcad",
+                    "Dagger_Bar.tdcad",
+                    "Dagger_Turret_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "enforcer_ac",
+                DisplayName = "Enforcer Armored Car",
+                Role = "Wheeled Missile & Cannon Car",
+                RelativeModelPath = "Vehicles/Enforcer_AC/Enforcer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.756,
+                HullLengthMeters = 8.756,
+                RawLduLength = 466.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(3.9, 3.75, 8.756),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Enforcer_AC/Enforcer.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Substitutes 3069b.dat for 3069BP30.DAT and 3020.dat for 3020A.DAT. Measures 8.756 m L x 3.9 m W x 3.75 m H.",
+                Submodels =
+                [
+                    "Enforcer_Tire.tdcad",
+                    "Enforcer_Chassis.tdcad",
+                    "Enforcer_Turret.tdcad",
+                    "Enforcer_Cannon.tdcad",
+                    "Enforcer_Missile.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "guppy_av",
+                DisplayName = "Guppy Armored Vehicle",
+                Role = "Wheeled Light Support Vehicle",
+                RelativeModelPath = "Vehicles/Guppy_AV/Guppy.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 6.694,
+                HullLengthMeters = 6.694,
+                RawLduLength = 357.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.34, 3.034, 6.694),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Guppy_AV/Guppy.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 6.694 m L x 5.34 m W x 3.034 m H.",
+                Submodels =
+                [
+                    "Guppy_Tire.tdcad",
+                    "Guppy_Chassis.tdcad",
+                    "Guppy_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "paladin_ifv",
+                DisplayName = "Paladin Infantry Fighting Vehicle",
+                Role = "Wheeled Infantry Fighting Vehicle",
+                RelativeModelPath = "Vehicles/Paladin_IFV/Paladin.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.475,
+                HullLengthMeters = 11.475,
+                RawLduLength = 612,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.1, 5.081, 11.475),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Paladin_IFV/Paladin.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 8 modular submodel(s). Measures 11.475 m L x 5.1 m W x 5.081 m H.",
+                Submodels =
+                [
+                    "Paladin_Tire.tdcad",
+                    "Paladin_Axle.tdcad",
+                    "Paladin_Cannon_Left.tdcad",
+                    "Paladin_Chassis.tdcad",
+                    "Paladin_Door_Side.tdcad",
+                    "Paladin_Cannon_Right.tdcad",
+                    "Paladin_Turret_Back.tdcad",
+                    "Paladin_Turret_Back_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "repair_rig_acv",
+                DisplayName = "Repair Rig Armored Command Vehicle",
+                Role = "Heavy Wheeled Field Repair & Laser Rig",
+                RelativeModelPath = "Vehicles/Repair_Rig_ACV/RepairRig_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 31.575,
+                HullLengthMeters = 31.575,
+                RawLduLength = 1684,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(11.1, 6.281, 31.575),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Repair_Rig_ACV/RepairRig_A.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 12 modular submodel(s). Measures 31.575 m L x 11.1 m W x 6.281 m H.",
+                Submodels =
+                [
+                    "RepairRig_Body_Rear.tdcad",
+                    "RepairRig_Body_Front.tdcad",
+                    "RepairRig_Body_Wheels_Rear.tdcad",
+                    "RepairRig_Body_Wheels_Front.tdcad",
+                    "RepairRig_Body_Middle.tdcad",
+                    "RepairRig_Rack.tdcad",
+                    "RepairRig_Tank_Big.tdcad",
+                    "RepairRig_Turret_SRM.tdcad",
+                    "RepairRig_Tire.tdcad",
+                    "RepairRig_Tank_Small.tdcad",
+                    "RepairRig_Laser.tdcad",
+                    "RepairRig_Laser_Head.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tatar_av",
+                DisplayName = "Tatar Armored Vehicle",
+                Role = "Wheeled Armored Troop Carrier",
+                RelativeModelPath = "Vehicles/Tatar_AV/Tatar.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.423,
+                HullLengthMeters = 11.423,
+                RawLduLength = 609.23,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.525, 4.35, 11.423),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Tatar_AV/Tatar.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 11.423 m L x 4.525 m W x 4.35 m H.",
+                Submodels =
+                [
+                    "Tatar_Tire.tdcad",
+                    "Tatar_Cover.tdcad",
+                    "Tatar_Door.tdcad",
+                    "Tatar_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "uv10_uv",
+                DisplayName = "UV-10 Utility Vehicle",
+                Role = "Wheeled Light Utility Vehicle",
+                RelativeModelPath = "Vehicles/UV-10_UV/UV10.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.281,
+                HullLengthMeters = 9.281,
+                RawLduLength = 494.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.434, 2.944, 9.281),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Wheeled ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/UV-10_UV/UV10.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Substitutes 3069b.dat for 3069BP30.DAT. Measures 9.281 m L x 4.434 m W x 2.944 m H.",
+                Submodels =
+                [
+                    "UV10_Tire.tdcad",
+                    "UV10_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bear_mav",
+                DisplayName = "Bear Modular Armored Vehicle (Chassis)",
+                Role = "Half-Track Modular Tractor Chassis",
+                RelativeModelPath = "Vehicles/Bear_MAV/Bear.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.135,
+                HullLengthMeters = 12.135,
+                RawLduLength = 647.2,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.488, 5.1, 12.135),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Half-Track ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Bear_MAV/Bear.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 12.135 m L x 4.488 m W x 5.1 m H.",
+                Submodels =
+                [
+                    "Bear_Treads.tdcad",
+                    "Bear_Tire.tdcad",
+                    "Bear_Chassis.tdcad",
+                    "Bear_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bear_mav_cargo",
+                DisplayName = "Bear Modular Armored Vehicle (Cargo Sled)",
+                Role = "Half-Track Cargo Hauler",
+                RelativeModelPath = "Vehicles/Bear_MAV/Bear_A.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 13.541,
+                HullLengthMeters = 13.541,
+                RawLduLength = 722.19,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.488, 5.1, 13.541),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Half-Track ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Bear_MAV/Bear_A.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Measures 13.541 m L x 4.488 m W x 5.1 m H.",
+                Submodels =
+                [
+                    "Bear_Treads.tdcad",
+                    "Bear_Tire.tdcad",
+                    "Bear_Chassis.tdcad",
+                    "Bear_Sled_Open.tdcad",
+                    "Bear_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bear_mav_apc",
+                DisplayName = "Bear Modular Armored Vehicle (APC Sled)",
+                Role = "Half-Track Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/Bear_MAV/Bear_B.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.473,
+                HullLengthMeters = 12.473,
+                RawLduLength = 665.23,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.488, 5.1, 12.473),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Half-Track ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Bear_MAV/Bear_B.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 12.473 m L x 4.488 m W x 5.1 m H.",
+                Submodels =
+                [
+                    "Bear_Treads.tdcad",
+                    "Bear_Tire.tdcad",
+                    "Bear_Sled_APC_Door.tdcad",
+                    "Bear_Chassis.tdcad",
+                    "Bear_Sled_APC.tdcad",
+                    "Bear_Sled_APC_Back.tdcad",
+                    "Bear_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "chevalier_apc",
+                DisplayName = "Chevalier APC (Systems Ground)",
+                Role = "Tracked Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/Chevalier_APC/Chevalier.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.931,
+                HullLengthMeters = 10.931,
+                RawLduLength = 582.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.75, 3.863, 10.931),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Tracked ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Chevalier_APC/Chevalier.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 6 modular submodel(s). Measures 10.931 m L x 6.75 m W x 3.863 m H.",
+                Submodels =
+                [
+                    "Chevalier_Treads_Complete.tdcad",
+                    "Chevalier_Chassis.tdcad",
+                    "Chevalier_Door.tdcad",
+                    "Chevalier_Turret.tdcad",
+                    "Chevalier_Cannon.tdcad",
+                    "Chevalier_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "swat_rammer",
+                DisplayName = "SWAT Rammer (Bob)",
+                Role = "Tracked Armored Breaching Vehicle",
+                RelativeModelPath = "Vehicles/CivVeh_SWAT_Rammer/Bob.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.25,
+                HullLengthMeters = 8.25,
+                RawLduLength = 440,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.5, 4.122, 8.25),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Tracked ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/CivVeh_SWAT_Rammer/Bob.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 8.25 m L x 4.5 m W x 4.122 m H.",
+                Submodels =
+                [
+                    "Bob_Ram.tdcad",
+                    "Bob_Armor_Left.tdcad",
+                    "Bob_Armor_Right.tdcad",
+                    "Bob_Base.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "ferret_acv",
+                DisplayName = "Ferret Armored Combat Vehicle",
+                Role = "Tracked Mine-Clearing & Engineering Vehicle",
+                RelativeModelPath = "Vehicles/Ferret_ACV/Ferret.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.675,
+                HullLengthMeters = 15.675,
+                RawLduLength = 836,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(8.038, 7.014, 15.675),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Tracked ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Ferret_ACV/Ferret.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 8 modular submodel(s). Measures 15.675 m L x 8.038 m W x 7.014 m H.",
+                Submodels =
+                [
+                    "Ferret_Tread_A.tdcad",
+                    "Ferret_MineClearer.tdcad",
+                    "Ferret_Armor_Side.tdcad",
+                    "Ferret_Chassis.tdcad",
+                    "Ferret_Gun.tdcad",
+                    "Ferret_Turntable.tdcad",
+                    "Ferret_Digger.tdcad",
+                    "Ferret_Tread.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hammer_htt",
+                DisplayName = "Hammer Heavy Tactical Transport",
+                Role = "Half-Track Heavy Artillery Hauler",
+                RelativeModelPath = "Vehicles/Hammer_HTT/Hammer.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 15.199,
+                HullLengthMeters = 15.199,
+                RawLduLength = 810.61,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.526, 5.55, 15.199),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Half-Track ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Hammer_HTT/Hammer.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 15.199 m L x 7.526 m W x 5.55 m H.",
+                Submodels =
+                [
+                    "Hammer_Shell_Standard.tdcad",
+                    "Hammer_Treads.tdcad",
+                    "Hammer_Tire.tdcad",
+                    "Hammer_Chassis.tdcad",
+                    "Hammer_Shell_HighExplosive.tdcad",
+                    "Hammer_Cannon.tdcad",
+                    "Hammer_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "schwert_htt",
+                DisplayName = "Schwert Heavy Tracked Tank",
+                Role = "Tracked Heavy Main Battle Tank",
+                RelativeModelPath = "Vehicles/Schwert_HTT/Schwert.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 16.836,
+                HullLengthMeters = 16.836,
+                RawLduLength = 897.92,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.45, 7.797, 16.836),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Tracked ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Schwert_HTT/Schwert.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 10 modular submodel(s). Substitutes 4150.dat for 4150P104.DAT. Measures 16.836 m L x 6.45 m W x 7.797 m H.",
+                Submodels =
+                [
+                    "Schwert_Treads_Complete.tdcad",
+                    "Schwert_Armor_Side.tdcad",
+                    "Schwert_Armor_Front.tdcad",
+                    "Schwert_Armor_Back_Left.tdcad",
+                    "Schwert_Armor_Back_Right.tdcad",
+                    "Schwert_Chassis.tdcad",
+                    "Schwert_Gun_Main.tdcad",
+                    "Schwert_Gun_Secondary.tdcad",
+                    "Schwert_Turret.tdcad",
+                    "Schwert_Treads_Front.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "spartan_apc",
+                DisplayName = "Spartan APC",
+                Role = "Tracked Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/Spartan_APC/Spartan.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 18.539,
+                HullLengthMeters = 18.539,
+                RawLduLength = 988.75,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(7.048, 5.438, 18.539),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Tracked ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Spartan_APC/Spartan.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 7 modular submodel(s). Measures 18.539 m L x 7.048 m W x 5.438 m H.",
+                Submodels =
+                [
+                    "Spartan_Door_Bottom.tdcad",
+                    "Spartan_EquipRack.tdcad",
+                    "Spartan_Chassis.tdcad",
+                    "Spartan_Door_Top.tdcad",
+                    "Spartan_Turret.tdcad",
+                    "Spartan_Rattler.tdcad",
+                    "Spartan_Turret_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "dasher_av",
+                DisplayName = "Dasher Hover Armored Vehicle",
+                Role = "Light Hover Combat Vehicle",
+                RelativeModelPath = "Vehicles/Dasher_AV/Dasher.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.263,
+                HullLengthMeters = 9.263,
+                RawLduLength = 494.03,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(6.3, 3.15, 9.263),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Dasher_AV/Dasher.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 9.263 m L x 6.3 m W x 3.15 m H.",
+                Submodels =
+                [
+                    "Dasher_Chassis.tdcad",
+                    "Dasher_Engine.tdcad",
+                    "Dasher_Cannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "falco_ac",
+                DisplayName = "Falco Hover Armored Car",
+                Role = "Hover Armored Scout Car",
+                RelativeModelPath = "Vehicles/Falco_AC/Falco.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.831,
+                HullLengthMeters = 9.831,
+                RawLduLength = 524.32,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.525, 2.597, 9.831),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Falco_AC/Falco.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 5 modular submodel(s). Skips missing legacy unofficial part X596.DAT. Measures 9.831 m L x 4.525 m W x 2.597 m H.",
+                Submodels =
+                [
+                    "Falco_Chassis_Side.tdcad",
+                    "Falco_Chassis_Front.tdcad",
+                    "Falco_Engine.tdcad",
+                    "Falco_Chassis.tdcad",
+                    "Falco_Chassis_Back.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sentinel_ac",
+                DisplayName = "Sentinel Hover Armored Car",
+                Role = "Hover Armored Reconnaissance Car",
+                RelativeModelPath = "Vehicles/Sentinel_AC/Sentinel.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.744,
+                HullLengthMeters = 10.744,
+                RawLduLength = 573.01,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.44, 3.347, 10.744),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Sentinel_AC/Sentinel.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 6 modular submodel(s). Skips missing legacy unofficial part X596.DAT. Measures 10.744 m L x 4.44 m W x 3.347 m H.",
+                Submodels =
+                [
+                    "Sentinel_Chassis_Front.tdcad",
+                    "Sentinel_Side_Right.tdcad",
+                    "Sentinel_Side_Left.tdcad",
+                    "Sentinel_Engine.tdcad",
+                    "Sentinel_Chassis_Trunk.tdcad",
+                    "Sentinel_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "siglio_ac",
+                DisplayName = "Siglio Hover Armored Car",
+                Role = "Heavy Hover Armored Car",
+                RelativeModelPath = "Vehicles/Siglio_AC/Siglio.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.625,
+                HullLengthMeters = 11.625,
+                RawLduLength = 620,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.184, 3.499, 11.625),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Siglio_AC/Siglio.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 6 modular submodel(s). Skips missing legacy unofficial part X596.DAT. Measures 11.625 m L x 5.184 m W x 3.499 m H.",
+                Submodels =
+                [
+                    "Siglio_Engine.tdcad",
+                    "Siglio_Chassis_Front.tdcad",
+                    "Siglio_Side_Right.tdcad",
+                    "Siglio_Side_Left.tdcad",
+                    "Siglio_Chassis_Door.tdcad",
+                    "Siglio_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "skywatcher_aas",
+                DisplayName = "Skywatcher Anti-Air System",
+                Role = "Hover Air-Defense Missile Launcher",
+                RelativeModelPath = "Vehicles/Skywatcher_AAS/Skywatcher.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 10.575,
+                HullLengthMeters = 10.575,
+                RawLduLength = 564,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.8, 5.303, 10.575),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Skywatcher_AAS/Skywatcher.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Skips missing legacy unofficial part X902.DAT. Measures 10.575 m L x 4.8 m W x 5.303 m H.",
+                Submodels =
+                [
+                    "Skywatcher_Chassis.tdcad",
+                    "Skywatcher_Launcher_Base.tdcad",
+                    "Skywatcher_Launcher_Arm.tdcad",
+                    "Skywatcher_Bullshark.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "stinger_hht",
+                DisplayName = "Stinger Heavy Hover Tank",
+                Role = "Heavy Hover Tank",
+                RelativeModelPath = "Vehicles/Stinger_HHT/Stinger.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11.175,
+                HullLengthMeters = 11.175,
+                RawLduLength = 596,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(5.1, 5.699, 11.175),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Stinger_HHT/Stinger.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 11.175 m L x 5.1 m W x 5.699 m H.",
+                Submodels =
+                [
+                    "Stinger_Body_Back.tdcad",
+                    "Stinger_Chassis.tdcad",
+                    "Stinger_Turret.tdcad",
+                    "Stinger_Cannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "targe_apc",
+                DisplayName = "Targe Hover APC",
+                Role = "Hover Armored Personnel Carrier",
+                RelativeModelPath = "Vehicles/Targe_APC/Targe.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.487,
+                HullLengthMeters = 12.487,
+                RawLduLength = 665.97,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(8.063, 2.85, 12.487),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Targe_APC/Targe.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 3 modular submodel(s). Measures 12.487 m L x 8.063 m W x 2.85 m H.",
+                Submodels =
+                [
+                    "Targe_Chassis.tdcad",
+                    "Targe_Door_Back.tdcad",
+                    "Targe_Gun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "uv20_uv",
+                DisplayName = "UV-20 Hover Utility Vehicle",
+                Role = "Light Hover Utility Craft",
+                RelativeModelPath = "Vehicles/UV-20_UV/UV20.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.006,
+                HullLengthMeters = 8.006,
+                RawLduLength = 426.99,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.544, 2.799, 8.006),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/UV-20_UV/UV20.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 2 modular submodel(s). Measures 8.006 m L x 4.544 m W x 2.799 m H.",
+                Submodels =
+                [
+                    "UV20_Engine.tdcad",
+                    "UV20_Chassis.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "wolverine_lht",
+                DisplayName = "Wolverine Light Hover Tank",
+                Role = "Light Hover Tank",
+                RelativeModelPath = "Vehicles/Wolverine_LHT/Wolverine.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 8.355,
+                HullLengthMeters = 8.355,
+                RawLduLength = 445.6,
+                CadImportScale = 0.01875,
+                CadDimensions = new ModelDimensions3D(4.624, 3.468, 8.355),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Minifig-scale Hover ground vehicle (Justin Rahn Systems_Ground) imported from Vehicles/Wolverine_LHT/Wolverine.tdcad at 0.01875 m/LDU (1:1 meters; 1.0000x relative to Partisan AA Vehicle & F-16 Piranha). Preserves 4 modular submodel(s). Measures 8.355 m L x 4.624 m W x 3.468 m H.",
+                Submodels =
+                [
+                    "Wolverine_SRM.tdcad",
+                    "Wolverine_Chassis.tdcad",
+                    "Wolverine_Fin.tdcad",
+                    "Wolverine_Cannon.tdcad"
+                ]
             }
         ]
     };

@@ -311,9 +311,11 @@ public static class LDrawConverter
                 Path.Combine(libRoot, "parts", "s", norm),
                 Path.Combine(libRoot, "p", "48", norm),
                 Path.Combine(libRoot, "models", norm),
-                // Fallback for flat custom subparts (e.g. s\30363bs1.dat placed directly in the model folder)
+                // Fallback for flat custom subparts (e.g. s\30363bs1.dat placed directly in the model folder or Subparts/)
                 Path.Combine(currentDir, baseFile),
-                Path.Combine(modelDir, baseFile)
+                Path.Combine(modelDir, baseFile),
+                Path.Combine(currentDir, "Subparts", baseFile),
+                Path.Combine(modelDir, "Subparts", baseFile)
             ];
             foreach (string c in candidates)
             {

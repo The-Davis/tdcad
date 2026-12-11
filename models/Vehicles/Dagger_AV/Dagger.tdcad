@@ -1,0 +1,18 @@
+﻿# Imported from LDraw: Dagger.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER dagger
+LAYER dagger_chassis
+LAYER dagger_tire
+LAYER dagger_turret
+
+# --- Preserved External Sub-Model References (6) ---
+REF Dagger_Tire.tdcad POS 1.5 0.2625 -6 ROT 0 90 0 LAYER dagger_tire
+REF Dagger_Tire.tdcad POS -0.375 0.2625 -5.25 ROT 0 -90 0 LAYER dagger_tire
+REF Dagger_Tire.tdcad POS 1.5 0.2625 -1.125 ROT 0 90 0 LAYER dagger_tire
+REF Dagger_Tire.tdcad POS -0.375 0.2625 -0.375 ROT 0 -90 0 LAYER dagger_tire
+REF Dagger_Chassis.tdcad POS -0.375 1.05 0 LAYER dagger_chassis
+REF Dagger_Turret.tdcad POS -0.9375 1.35 -5.25 LAYER dagger_turret
+

@@ -1,0 +1,634 @@
+﻿# Imported from LDraw: Siglio_Chassis_Door.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_260 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+
+LAYER siglio_chassis_door
+
+# --- Sub-model / Layer: siglio_chassis_door (6 joined blocks, 617 detail faces) ---
+BOX ld_black POS 1.125 -0.075 -1.5 SIZE 2.25 0.15 0.75 LAYER siglio_chassis_door
+BOX ld_black POS 0.1875 -0.075 -0.5625 SIZE 0.375 0.15 1.125 LAYER siglio_chassis_door
+BOX ld_black POS 2.0625 -0.075 -0.5625 SIZE 0.375 0.15 1.125 LAYER siglio_chassis_door
+BOX ld_black POS 1.125 0.075 -1.6875 SIZE 2.25 0.15 0.375 LAYER siglio_chassis_door
+BOX ld_black POS 0.375 0.075 -0.75 SIZE 0.75 0.15 1.5 LAYER siglio_chassis_door
+BOX ld_black POS 1.875 0.075 -0.75 SIZE 0.75 0.15 1.5 LAYER siglio_chassis_door
+QUAD ld_black 1.875 0 -1.125   1.875 -0.15 -1.125   0.375 -0.15 -1.125   0.375 0 -1.125 LAYER siglio_chassis_door
+QUAD ld_black 0.375 0 -1.125   0.375 -0.15 -1.125   0.375 -0.15 0.225   0.375 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.875 -0.15 -1.125   1.875 0 -1.125   1.875 0 0.225   1.875 -0.15 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.875 0 0.225   1.875 0 -1.125   1.8 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.5375 0 0.225   1.8 0 0.225   1.875 0 -1.125 LAYER siglio_chassis_door
+TRI ld_black 1.4625 0 0.225   1.5375 0 0.225   1.875 0 -1.125 LAYER siglio_chassis_door
+TRI ld_black 1.1625 0 0.225   1.4625 0 0.225   1.875 0 -1.125 LAYER siglio_chassis_door
+QUAD ld_black 0.375 0 -1.125   1.0875 0 0.225   1.1625 0 0.225   1.875 0 -1.125 LAYER siglio_chassis_door
+TRI ld_black 0.375 0 -1.125   0.7875 0 0.225   1.0875 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 0.375 0 -1.125   0.7125 0 0.225   0.7875 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 0.375 0 -1.125   0.45 0 0.225   0.7125 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 0.45 0 0.225   0.375 0 -1.125   0.375 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.0875 0 0.3   1.0875 0 0.225   0.7875 0 0.225   0.7875 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.4625 0 0.3   1.4625 0 0.225   1.1625 0 0.225   1.1625 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.7125 0 0.3   0.7125 0 0.225   0.45 0 0.225   0.45 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.5375 0 0.3   1.8 0 0.3   1.8 0 0.225   1.5375 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.45 0 0.225   0.375 0 0.225   0.375 -0.15 0.225   0.45 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 0 0.225   0.7125 0 0.225   0.7125 -0.15 0.225   0.7875 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.7125 0 0.225   0.7125 0 0.3   0.7125 -0.15 0.3   0.7125 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.15 0.225   0.7875 -0.15 0.3   0.7875 0 0.3   0.7875 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 0 0.225   1.0875 0 0.225   1.0875 -0.15 0.225   1.1625 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.0875 0 0.225   1.0875 0 0.3   1.0875 -0.15 0.3   1.0875 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.15 0.225   1.1625 -0.15 0.3   1.1625 0 0.3   1.1625 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.5375 0 0.225   1.4625 0 0.225   1.4625 -0.15 0.225   1.5375 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.4625 0 0.225   1.4625 0 0.3   1.4625 -0.15 0.3   1.4625 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.5375 -0.15 0.225   1.5375 -0.15 0.3   1.5375 0 0.3   1.5375 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.8 0 0.225   1.8 -0.15 0.225   1.875 -0.15 0.225   1.875 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.1443 0.3287   0.7125 -0.15 0.3 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.128 0.353   0.7125 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.1037 0.3693   0.7125 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.075 0.375   0.7125 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.0463 0.3693   0.7125 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.022 0.353   0.7125 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 -0.0057 0.3287   0.7125 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 0.7125 -0.075 0.3   0.7125 0 0.3   0.7125 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1443 0.3287   0.45 -0.15 0.3   0.7125 -0.15 0.3   0.7125 -0.1443 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.128 0.353   0.45 -0.1443 0.3287   0.7125 -0.1443 0.3287   0.7125 -0.128 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1037 0.3693   0.45 -0.128 0.353   0.7125 -0.128 0.353   0.7125 -0.1037 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.075 0.375   0.45 -0.1037 0.3693   0.7125 -0.1037 0.3693   0.7125 -0.075 0.375 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0463 0.3693   0.45 -0.075 0.375   0.7125 -0.075 0.375   0.7125 -0.0463 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.022 0.353   0.45 -0.0463 0.3693   0.7125 -0.0463 0.3693   0.7125 -0.022 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0057 0.3287   0.45 -0.022 0.353   0.7125 -0.022 0.353   0.7125 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.45 0 0.3   0.45 -0.0057 0.3287   0.7125 -0.0057 0.3287   0.7125 0 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.1443 0.3287   1.0875 -0.15 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.128 0.353   1.0875 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.1037 0.3693   1.0875 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.075 0.375   1.0875 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.0463 0.3693   1.0875 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.022 0.353   1.0875 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 -0.0057 0.3287   1.0875 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.0875 -0.075 0.3   1.0875 0 0.3   1.0875 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.1443 0.3287   0.7875 -0.15 0.3   1.0875 -0.15 0.3   1.0875 -0.1443 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.128 0.353   0.7875 -0.1443 0.3287   1.0875 -0.1443 0.3287   1.0875 -0.128 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.1037 0.3693   0.7875 -0.128 0.353   1.0875 -0.128 0.353   1.0875 -0.1037 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.075 0.375   0.7875 -0.1037 0.3693   1.0875 -0.1037 0.3693   1.0875 -0.075 0.375 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.0463 0.3693   0.7875 -0.075 0.375   1.0875 -0.075 0.375   1.0875 -0.0463 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.022 0.353   0.7875 -0.0463 0.3693   1.0875 -0.0463 0.3693   1.0875 -0.022 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 -0.0057 0.3287   0.7875 -0.022 0.353   1.0875 -0.022 0.353   1.0875 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.7875 0 0.3   0.7875 -0.0057 0.3287   1.0875 -0.0057 0.3287   1.0875 0 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.1443 0.3287   1.4625 -0.15 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.128 0.353   1.4625 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.1037 0.3693   1.4625 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.075 0.375   1.4625 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.0463 0.3693   1.4625 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.022 0.353   1.4625 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 -0.0057 0.3287   1.4625 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.4625 -0.075 0.3   1.4625 0 0.3   1.4625 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.1443 0.3287   1.1625 -0.15 0.3   1.4625 -0.15 0.3   1.4625 -0.1443 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.128 0.353   1.1625 -0.1443 0.3287   1.4625 -0.1443 0.3287   1.4625 -0.128 0.353 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.1037 0.3693   1.1625 -0.128 0.353   1.4625 -0.128 0.353   1.4625 -0.1037 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.075 0.375   1.1625 -0.1037 0.3693   1.4625 -0.1037 0.3693   1.4625 -0.075 0.375 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.0463 0.3693   1.1625 -0.075 0.375   1.4625 -0.075 0.375   1.4625 -0.0463 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.022 0.353   1.1625 -0.0463 0.3693   1.4625 -0.0463 0.3693   1.4625 -0.022 0.353 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 -0.0057 0.3287   1.1625 -0.022 0.353   1.4625 -0.022 0.353   1.4625 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 1.1625 0 0.3   1.1625 -0.0057 0.3287   1.4625 -0.0057 0.3287   1.4625 0 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.15 0.3   1.5375 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.1443 0.3287   1.5375 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.128 0.353   1.5375 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.1037 0.3693   1.5375 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.075 0.375   1.5375 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.0463 0.3693   1.5375 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.022 0.353   1.5375 -0.0057 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.5375 -0.075 0.3   1.5375 -0.0057 0.3287   1.5375 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1443 0.3287   1.5375 -0.1443 0.3287   1.5375 -0.15 0.3   1.8 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.128 0.353   1.5375 -0.128 0.353   1.5375 -0.1443 0.3287   1.8 -0.1443 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1037 0.3693   1.5375 -0.1037 0.3693   1.5375 -0.128 0.353   1.8 -0.128 0.353 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.075 0.375   1.5375 -0.075 0.375   1.5375 -0.1037 0.3693   1.8 -0.1037 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0463 0.3693   1.5375 -0.0463 0.3693   1.5375 -0.075 0.375   1.8 -0.075 0.375 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.022 0.353   1.5375 -0.022 0.353   1.5375 -0.0463 0.3693   1.8 -0.0463 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0057 0.3287   1.5375 -0.0057 0.3287   1.5375 -0.022 0.353   1.8 -0.022 0.353 LAYER siglio_chassis_door
+QUAD ld_black 1.8 0 0.3   1.5375 0 0.3   1.5375 -0.0057 0.3287   1.8 -0.0057 0.3287 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.15 0.3   0.7875 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.1443 0.3287   0.7875 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.128 0.353   0.7875 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.1037 0.3693   0.7875 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.075 0.375   0.7875 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.0463 0.3693   0.7875 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.022 0.353   0.7875 -0.0057 0.3287 LAYER siglio_chassis_door
+TRI ld_black 0.7875 -0.075 0.3   0.7875 -0.0057 0.3287   0.7875 0 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.15 0.3   1.1625 -0.1443 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.1443 0.3287   1.1625 -0.128 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.128 0.353   1.1625 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.1037 0.3693   1.1625 -0.075 0.375 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.075 0.375   1.1625 -0.0463 0.3693 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.0463 0.3693   1.1625 -0.022 0.353 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.022 0.353   1.1625 -0.0057 0.3287 LAYER siglio_chassis_door
+TRI ld_black 1.1625 -0.075 0.3   1.1625 -0.0057 0.3287   1.1625 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.075 0.3492   0.45 -0.075 0.3656   0.45 -0.0499 0.3606   0.4563 -0.0562 0.3455 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0562 0.3455   0.45 -0.0499 0.3606   0.45 -0.0286 0.3464   0.4563 -0.0402 0.3348 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0402 0.3348   0.45 -0.0286 0.3464   0.45 -0.0144 0.3251   0.4563 -0.0295 0.3188 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0295 0.3188   0.45 -0.0144 0.3251   0.45 -0.0094 0.3   0.4563 -0.0258 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0258 0.3   0.45 -0.0094 0.3   0.45 -0.0144 0.2749   0.4563 -0.0295 0.2812 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0295 0.2812   0.45 -0.0144 0.2749   0.45 -0.0286 0.2536   0.4563 -0.0402 0.2652 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0402 0.2652   0.45 -0.0286 0.2536   0.45 -0.0499 0.2394   0.4563 -0.0562 0.2545 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0562 0.2545   0.45 -0.0499 0.2394   0.45 -0.075 0.2344   0.4563 -0.075 0.2508 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.075 0.2508   0.45 -0.075 0.2344   0.45 -0.1001 0.2394   0.4563 -0.0938 0.2545 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0938 0.2545   0.45 -0.1001 0.2394   0.45 -0.1214 0.2536   0.4563 -0.1098 0.2652 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1098 0.2652   0.45 -0.1214 0.2536   0.45 -0.1356 0.2749   0.4563 -0.1205 0.2812 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1205 0.2812   0.45 -0.1356 0.2749   0.45 -0.1406 0.3   0.4563 -0.1242 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1242 0.3   0.45 -0.1406 0.3   0.45 -0.1356 0.3251   0.4563 -0.1205 0.3188 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1205 0.3188   0.45 -0.1356 0.3251   0.45 -0.1214 0.3464   0.4563 -0.1098 0.3348 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1098 0.3348   0.45 -0.1214 0.3464   0.45 -0.1001 0.3606   0.4563 -0.0938 0.3455 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0938 0.3455   0.45 -0.1001 0.3606   0.45 -0.075 0.3656   0.4563 -0.075 0.3492 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.075 0.3492   0.4563 -0.0562 0.3455   0.4627 -0.0656 0.3227   0.4627 -0.075 0.3246 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0562 0.3455   0.4563 -0.0402 0.3348   0.4627 -0.0576 0.3174   0.4627 -0.0656 0.3227 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0402 0.3348   0.4563 -0.0295 0.3188   0.4627 -0.0523 0.3094   0.4627 -0.0576 0.3174 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0295 0.3188   0.4563 -0.0258 0.3   0.4627 -0.0504 0.3   0.4627 -0.0523 0.3094 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0258 0.3   0.4563 -0.0295 0.2812   0.4627 -0.0523 0.2906   0.4627 -0.0504 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0295 0.2812   0.4563 -0.0402 0.2652   0.4627 -0.0576 0.2826   0.4627 -0.0523 0.2906 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0402 0.2652   0.4563 -0.0562 0.2545   0.4627 -0.0656 0.2773   0.4627 -0.0576 0.2826 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0562 0.2545   0.4563 -0.075 0.2508   0.4627 -0.075 0.2754   0.4627 -0.0656 0.2773 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.075 0.2508   0.4563 -0.0938 0.2545   0.4627 -0.0844 0.2773   0.4627 -0.075 0.2754 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0938 0.2545   0.4563 -0.1098 0.2652   0.4627 -0.0924 0.2826   0.4627 -0.0844 0.2773 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1098 0.2652   0.4563 -0.1205 0.2812   0.4627 -0.0977 0.2906   0.4627 -0.0924 0.2826 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1205 0.2812   0.4563 -0.1242 0.3   0.4627 -0.0996 0.3   0.4627 -0.0977 0.2906 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1242 0.3   0.4563 -0.1205 0.3188   0.4627 -0.0977 0.3094   0.4627 -0.0996 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1205 0.3188   0.4563 -0.1098 0.3348   0.4627 -0.0924 0.3174   0.4627 -0.0977 0.3094 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.1098 0.3348   0.4563 -0.0938 0.3455   0.4627 -0.0844 0.3227   0.4627 -0.0924 0.3174 LAYER siglio_chassis_door
+QUAD ld_black 0.4563 -0.0938 0.3455   0.4563 -0.075 0.3492   0.4627 -0.075 0.3246   0.4627 -0.0844 0.3227 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.075 0.3246   0.4627 -0.0656 0.3227 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0656 0.3227   0.4627 -0.0576 0.3174 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0576 0.3174   0.4627 -0.0523 0.3094 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0523 0.3094   0.4627 -0.0504 0.3 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0504 0.3   0.4627 -0.0523 0.2906 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0523 0.2906   0.4627 -0.0576 0.2826 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0576 0.2826   0.4627 -0.0656 0.2773 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0656 0.2773   0.4627 -0.075 0.2754 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.075 0.2754   0.4627 -0.0844 0.2773 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0844 0.2773   0.4627 -0.0924 0.2826 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0924 0.2826   0.4627 -0.0977 0.2906 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0977 0.2906   0.4627 -0.0996 0.3 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0996 0.3   0.4627 -0.0977 0.3094 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0977 0.3094   0.4627 -0.0924 0.3174 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0924 0.3174   0.4627 -0.0844 0.3227 LAYER siglio_chassis_door
+TRI ld_black 0.4641 -0.075 0.3   0.4627 -0.0844 0.3227   0.4627 -0.075 0.3246 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0463 0.3693   0.45 -0.0499 0.3606   0.45 -0.075 0.3656   0.45 -0.075 0.375 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.022 0.353   0.45 -0.0286 0.3464   0.45 -0.0499 0.3606   0.45 -0.0463 0.3693 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0057 0.3287   0.45 -0.0144 0.3251   0.45 -0.0286 0.3464   0.45 -0.022 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.45 0 0.3   0.45 -0.0094 0.3   0.45 -0.0144 0.3251   0.45 -0.0057 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0057 0.2713   0.45 -0.0144 0.2749   0.45 -0.0094 0.3   0.45 0 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.022 0.247   0.45 -0.0286 0.2536   0.45 -0.0144 0.2749   0.45 -0.0057 0.2713 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0463 0.2307   0.45 -0.0499 0.2394   0.45 -0.0286 0.2536   0.45 -0.022 0.247 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.075 0.225   0.45 -0.075 0.2344   0.45 -0.0499 0.2394   0.45 -0.0463 0.2307 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1037 0.2307   0.45 -0.1001 0.2394   0.45 -0.075 0.2344   0.45 -0.075 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.128 0.247   0.45 -0.1214 0.2536   0.45 -0.1001 0.2394   0.45 -0.1037 0.2307 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1443 0.2713   0.45 -0.1356 0.2749   0.45 -0.1214 0.2536   0.45 -0.128 0.247 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.15 0.3   0.45 -0.1406 0.3   0.45 -0.1356 0.2749   0.45 -0.1443 0.2713 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1443 0.3287   0.45 -0.1356 0.3251   0.45 -0.1406 0.3   0.45 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.128 0.353   0.45 -0.1214 0.3464   0.45 -0.1356 0.3251   0.45 -0.1443 0.3287 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.1037 0.3693   0.45 -0.1001 0.3606   0.45 -0.1214 0.3464   0.45 -0.128 0.353 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.075 0.375   0.45 -0.075 0.3656   0.45 -0.1001 0.3606   0.45 -0.1037 0.3693 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.1443 0.2713   0.45 -0.15 0.225   0.45 -0.15 0.3 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.128 0.247   0.45 -0.15 0.225   0.45 -0.1443 0.2713 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.1037 0.2307   0.45 -0.15 0.225   0.45 -0.128 0.247 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.075 0.225   0.45 -0.15 0.225   0.45 -0.1037 0.2307 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0463 0.2307   0.45 0 0.225   0.45 -0.075 0.225 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.022 0.247   0.45 0 0.225   0.45 -0.0463 0.2307 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0057 0.2713   0.45 0 0.225   0.45 -0.022 0.247 LAYER siglio_chassis_door
+TRI ld_black 0.45 0 0.3   0.45 0 0.225   0.45 -0.0057 0.2713 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.075 0.3492   1.7937 -0.0562 0.3455   1.8 -0.0499 0.3606   1.8 -0.075 0.3656 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0562 0.3455   1.7937 -0.0402 0.3348   1.8 -0.0286 0.3464   1.8 -0.0499 0.3606 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0402 0.3348   1.7937 -0.0295 0.3188   1.8 -0.0144 0.3251   1.8 -0.0286 0.3464 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0295 0.3188   1.7937 -0.0258 0.3   1.8 -0.0094 0.3   1.8 -0.0144 0.3251 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0258 0.3   1.7937 -0.0295 0.2812   1.8 -0.0144 0.2749   1.8 -0.0094 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0295 0.2812   1.7937 -0.0402 0.2652   1.8 -0.0286 0.2536   1.8 -0.0144 0.2749 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0402 0.2652   1.7937 -0.0562 0.2545   1.8 -0.0499 0.2394   1.8 -0.0286 0.2536 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0562 0.2545   1.7937 -0.075 0.2508   1.8 -0.075 0.2344   1.8 -0.0499 0.2394 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.075 0.2508   1.7937 -0.0938 0.2545   1.8 -0.1001 0.2394   1.8 -0.075 0.2344 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0938 0.2545   1.7937 -0.1098 0.2652   1.8 -0.1214 0.2536   1.8 -0.1001 0.2394 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1098 0.2652   1.7937 -0.1205 0.2812   1.8 -0.1356 0.2749   1.8 -0.1214 0.2536 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1205 0.2812   1.7937 -0.1242 0.3   1.8 -0.1406 0.3   1.8 -0.1356 0.2749 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1242 0.3   1.7937 -0.1205 0.3188   1.8 -0.1356 0.3251   1.8 -0.1406 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1205 0.3188   1.7937 -0.1098 0.3348   1.8 -0.1214 0.3464   1.8 -0.1356 0.3251 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1098 0.3348   1.7937 -0.0938 0.3455   1.8 -0.1001 0.3606   1.8 -0.1214 0.3464 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0938 0.3455   1.7937 -0.075 0.3492   1.8 -0.075 0.3656   1.8 -0.1001 0.3606 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.075 0.3492   1.7873 -0.075 0.3246   1.7873 -0.0656 0.3227   1.7937 -0.0562 0.3455 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0562 0.3455   1.7873 -0.0656 0.3227   1.7873 -0.0576 0.3174   1.7937 -0.0402 0.3348 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0402 0.3348   1.7873 -0.0576 0.3174   1.7873 -0.0523 0.3094   1.7937 -0.0295 0.3188 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0295 0.3188   1.7873 -0.0523 0.3094   1.7873 -0.0504 0.3   1.7937 -0.0258 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0258 0.3   1.7873 -0.0504 0.3   1.7873 -0.0523 0.2906   1.7937 -0.0295 0.2812 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0295 0.2812   1.7873 -0.0523 0.2906   1.7873 -0.0576 0.2826   1.7937 -0.0402 0.2652 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0402 0.2652   1.7873 -0.0576 0.2826   1.7873 -0.0656 0.2773   1.7937 -0.0562 0.2545 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0562 0.2545   1.7873 -0.0656 0.2773   1.7873 -0.075 0.2754   1.7937 -0.075 0.2508 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.075 0.2508   1.7873 -0.075 0.2754   1.7873 -0.0844 0.2773   1.7937 -0.0938 0.2545 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0938 0.2545   1.7873 -0.0844 0.2773   1.7873 -0.0924 0.2826   1.7937 -0.1098 0.2652 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1098 0.2652   1.7873 -0.0924 0.2826   1.7873 -0.0977 0.2906   1.7937 -0.1205 0.2812 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1205 0.2812   1.7873 -0.0977 0.2906   1.7873 -0.0996 0.3   1.7937 -0.1242 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1242 0.3   1.7873 -0.0996 0.3   1.7873 -0.0977 0.3094   1.7937 -0.1205 0.3188 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1205 0.3188   1.7873 -0.0977 0.3094   1.7873 -0.0924 0.3174   1.7937 -0.1098 0.3348 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.1098 0.3348   1.7873 -0.0924 0.3174   1.7873 -0.0844 0.3227   1.7937 -0.0938 0.3455 LAYER siglio_chassis_door
+QUAD ld_black 1.7937 -0.0938 0.3455   1.7873 -0.0844 0.3227   1.7873 -0.075 0.3246   1.7937 -0.075 0.3492 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0656 0.3227   1.7873 -0.075 0.3246 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0576 0.3174   1.7873 -0.0656 0.3227 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0523 0.3094   1.7873 -0.0576 0.3174 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0504 0.3   1.7873 -0.0523 0.3094 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0523 0.2906   1.7873 -0.0504 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0576 0.2826   1.7873 -0.0523 0.2906 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0656 0.2773   1.7873 -0.0576 0.2826 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.075 0.2754   1.7873 -0.0656 0.2773 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0844 0.2773   1.7873 -0.075 0.2754 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0924 0.2826   1.7873 -0.0844 0.2773 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0977 0.2906   1.7873 -0.0924 0.2826 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0996 0.3   1.7873 -0.0977 0.2906 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0977 0.3094   1.7873 -0.0996 0.3 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0924 0.3174   1.7873 -0.0977 0.3094 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.0844 0.3227   1.7873 -0.0924 0.3174 LAYER siglio_chassis_door
+TRI ld_black 1.7859 -0.075 0.3   1.7873 -0.075 0.3246   1.7873 -0.0844 0.3227 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0463 0.3693   1.8 -0.075 0.375   1.8 -0.075 0.3656   1.8 -0.0499 0.3606 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.022 0.353   1.8 -0.0463 0.3693   1.8 -0.0499 0.3606   1.8 -0.0286 0.3464 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0057 0.3287   1.8 -0.022 0.353   1.8 -0.0286 0.3464   1.8 -0.0144 0.3251 LAYER siglio_chassis_door
+QUAD ld_black 1.8 0 0.3   1.8 -0.0057 0.3287   1.8 -0.0144 0.3251   1.8 -0.0094 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0057 0.2713   1.8 0 0.3   1.8 -0.0094 0.3   1.8 -0.0144 0.2749 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.022 0.247   1.8 -0.0057 0.2713   1.8 -0.0144 0.2749   1.8 -0.0286 0.2536 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0463 0.2307   1.8 -0.022 0.247   1.8 -0.0286 0.2536   1.8 -0.0499 0.2394 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.075 0.225   1.8 -0.0463 0.2307   1.8 -0.0499 0.2394   1.8 -0.075 0.2344 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1037 0.2307   1.8 -0.075 0.225   1.8 -0.075 0.2344   1.8 -0.1001 0.2394 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.128 0.247   1.8 -0.1037 0.2307   1.8 -0.1001 0.2394   1.8 -0.1214 0.2536 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1443 0.2713   1.8 -0.128 0.247   1.8 -0.1214 0.2536   1.8 -0.1356 0.2749 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.15 0.3   1.8 -0.1443 0.2713   1.8 -0.1356 0.2749   1.8 -0.1406 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1443 0.3287   1.8 -0.15 0.3   1.8 -0.1406 0.3   1.8 -0.1356 0.3251 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.128 0.353   1.8 -0.1443 0.3287   1.8 -0.1356 0.3251   1.8 -0.1214 0.3464 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.1037 0.3693   1.8 -0.128 0.353   1.8 -0.1214 0.3464   1.8 -0.1001 0.3606 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.075 0.375   1.8 -0.1037 0.3693   1.8 -0.1001 0.3606   1.8 -0.075 0.3656 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.1443 0.2713   1.8 -0.15 0.3   1.8 -0.15 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.128 0.247   1.8 -0.1443 0.2713   1.8 -0.15 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.1037 0.2307   1.8 -0.128 0.247   1.8 -0.15 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.075 0.225   1.8 -0.1037 0.2307   1.8 -0.15 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.0463 0.2307   1.8 -0.075 0.225   1.8 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.022 0.247   1.8 -0.0463 0.2307   1.8 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.0057 0.2713   1.8 -0.022 0.247   1.8 0 0.225 LAYER siglio_chassis_door
+TRI ld_black 1.8 0 0.3   1.8 -0.0057 0.2713   1.8 0 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.7125 -0.15 0.225   0.7125 -0.15 0.3   0.6375 -0.15 0.3   0.6375 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.8625 -0.15 0.15   0.8625 -0.15 0.3   0.7875 -0.15 0.3   0.7875 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.0875 -0.15 0.225   1.0875 -0.15 0.3   1.0125 -0.15 0.3   1.0125 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.15 0.15   1.6125 -0.15 0.3   1.5375 -0.15 0.3   1.5375 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.4625 -0.15 0.225   1.4625 -0.15 0.3   1.3875 -0.15 0.3   1.3875 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.2375 -0.15 0.15   1.2375 -0.15 0.3   1.1625 -0.15 0.3   1.1625 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.8625 -0.15 0.15   0.7875 -0.15 0.225   0.7125 -0.15 0.225   0.6375 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.2375 -0.15 0.15   1.1625 -0.15 0.225   1.0875 -0.15 0.225   1.0125 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.15 0.15   1.5375 -0.15 0.225   1.4625 -0.15 0.225   1.3875 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.375 -0.15 -1.125   0.45 -0.15 -1.05   0.45 -0.15 0.15   0.375 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.875 -0.15 0.225   1.8 -0.15 0.15   1.8 -0.15 -1.05   1.875 -0.15 -1.125 LAYER siglio_chassis_door
+QUAD ld_black 1.875 -0.15 -1.125   1.8 -0.15 -1.05   0.45 -0.15 -1.05   0.375 -0.15 -1.125 LAYER siglio_chassis_door
+QUAD ld_black 0.525 -0.15 0.15   0.525 -0.15 0.3   0.45 -0.15 0.3   0.45 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 0.375 -0.15 0.225   0.45 -0.15 0.15   0.525 -0.15 0.15   0.45 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.15 0.225   1.8 -0.15 0.3   1.725 -0.15 0.3   1.725 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.15 0.225   1.725 -0.15 0.15   1.8 -0.15 0.15   1.875 -0.15 0.225 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0563 -1.05   0.45 -0.0563 -1.05   0.45 -0.15 -1.05   1.8 -0.15 -1.05 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0563 -1.05   0.45 -0.0563 0.15   0.45 -0.15 0.15   0.45 -0.15 -1.05 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.15 -1.05   1.8 -0.15 0.15   1.8 -0.0563 0.15   1.8 -0.0563 -1.05 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0563 0.15   0.525 -0.0563 0.15   0.525 -0.15 0.15   0.45 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.8 -0.0563 0.15   1.8 -0.15 0.15   1.725 -0.15 0.15   1.725 -0.0563 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.6375 -0.0563 0.15   0.7266 -0.0563 0.15   0.8625 -0.15 0.15   0.6375 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.7266 -0.0563 0.15   0.7266 -0.0375 0.15   0.8625 -0.0563 0.15   0.8625 -0.15 0.15 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0375 0.15   1.0125 -0.0563 0.15   0.8625 -0.0563 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.7266 -0.0375 0.15   1.5234 -0.0375 0.15   1.2375 -0.0563 0.15   1.0125 -0.0563 0.15 LAYER siglio_chassis_door
+TRI ld_black 1.3875 -0.0563 0.15   1.2375 -0.0563 0.15   1.5234 -0.0375 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.3875 -0.15 0.15   1.3875 -0.0563 0.15   1.5234 -0.0375 0.15   1.5234 -0.0563 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.15 0.15   1.3875 -0.15 0.15   1.5234 -0.0563 0.15   1.6125 -0.0563 0.15 LAYER siglio_chassis_door
+QUAD ld_black 1.0125 -0.0563 0.15   1.2375 -0.0563 0.15   1.2375 -0.15 0.15   1.0125 -0.15 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.525 -0.0563 0.3   0.6375 -0.0563 0.3   0.6375 -0.15 0.3   0.525 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.6375 -0.0563 0.3   0.6375 -0.0563 0.15   0.6375 -0.15 0.15   0.6375 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.525 -0.15 0.3   0.525 -0.15 0.15   0.525 -0.0563 0.15   0.525 -0.0563 0.3 LAYER siglio_chassis_door
+QUAD ld_black 0.525 -0.0563 0.3   0.525 -0.0563 0.15   0.6375 -0.0563 0.15   0.6375 -0.0563 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.0563 0.3   1.725 -0.0563 0.3   1.725 -0.15 0.3   1.6125 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.725 -0.0563 0.3   1.725 -0.0563 0.15   1.725 -0.15 0.15   1.725 -0.15 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.15 0.3   1.6125 -0.15 0.15   1.6125 -0.0563 0.15   1.6125 -0.0563 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.0563 0.3   1.6125 -0.0563 0.15   1.725 -0.0563 0.15   1.725 -0.0563 0.3 LAYER siglio_chassis_door
+QUAD ld_black 1.5234 -0.0563 0.15   1.5234 -0.0375 0.15   1.5234 -0.0375 -0.2953   1.5234 -0.0563 -0.2953 LAYER siglio_chassis_door
+QUAD ld_black 0.7266 -0.0563 -0.2953   0.7266 -0.0375 -0.2953   0.7266 -0.0375 0.15   0.7266 -0.0563 0.15 LAYER siglio_chassis_door
+QUAD ld_black 0.7266 -0.0375 -0.2953   1.5234 -0.0375 -0.2953   1.5234 -0.0375 0.15   0.7266 -0.0375 0.15 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.7266 -0.0375 -0.2953   0.73 -0.0375 -0.3473 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.73 -0.0375 -0.3473   0.7401 -0.0375 -0.3984 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.7401 -0.0375 -0.3984   0.7569 -0.0375 -0.4478 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.7569 -0.0375 -0.4478   0.78 -0.0375 -0.4945 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.78 -0.0375 -0.4945   0.8089 -0.0375 -0.5379 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.8089 -0.0375 -0.5379   0.8433 -0.0375 -0.577 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.8433 -0.0375 -0.577   0.8824 -0.0375 -0.6114 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.8824 -0.0375 -0.6114   0.9258 -0.0375 -0.6404 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.9258 -0.0375 -0.6404   0.9725 -0.0375 -0.6634 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   0.9725 -0.0375 -0.6634   1.0219 -0.0375 -0.6802 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.0219 -0.0375 -0.6802   1.073 -0.0375 -0.6903 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.073 -0.0375 -0.6903   1.125 -0.0375 -0.6938 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.125 -0.0375 -0.6938   1.177 -0.0375 -0.6903 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.177 -0.0375 -0.6903   1.2281 -0.0375 -0.6802 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.2281 -0.0375 -0.6802   1.2775 -0.0375 -0.6634 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.2775 -0.0375 -0.6634   1.3242 -0.0375 -0.6404 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.3242 -0.0375 -0.6404   1.3676 -0.0375 -0.6114 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.3676 -0.0375 -0.6114   1.4067 -0.0375 -0.577 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.4067 -0.0375 -0.577   1.4411 -0.0375 -0.5379 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.4411 -0.0375 -0.5379   1.47 -0.0375 -0.4945 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.47 -0.0375 -0.4945   1.4931 -0.0375 -0.4478 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.4931 -0.0375 -0.4478   1.5099 -0.0375 -0.3984 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.5099 -0.0375 -0.3984   1.52 -0.0375 -0.3473 LAYER siglio_chassis_door
+TRI ld_black 1.125 -0.0375 -0.2953   1.52 -0.0375 -0.3473   1.5234 -0.0375 -0.2953 LAYER siglio_chassis_door
+QUAD ld_black 0.73 -0.0375 -0.3473   0.7266 -0.0375 -0.2953   0.7266 -0.0563 -0.2953   0.73 -0.0563 -0.3473 LAYER siglio_chassis_door
+QUAD ld_black 0.7401 -0.0375 -0.3984   0.73 -0.0375 -0.3473   0.73 -0.0563 -0.3473   0.7401 -0.0563 -0.3984 LAYER siglio_chassis_door
+QUAD ld_black 0.7569 -0.0375 -0.4478   0.7401 -0.0375 -0.3984   0.7401 -0.0563 -0.3984   0.7569 -0.0563 -0.4478 LAYER siglio_chassis_door
+QUAD ld_black 0.78 -0.0375 -0.4945   0.7569 -0.0375 -0.4478   0.7569 -0.0563 -0.4478   0.78 -0.0563 -0.4945 LAYER siglio_chassis_door
+QUAD ld_black 0.8089 -0.0375 -0.5379   0.78 -0.0375 -0.4945   0.78 -0.0563 -0.4945   0.8089 -0.0563 -0.5379 LAYER siglio_chassis_door
+QUAD ld_black 0.8433 -0.0375 -0.577   0.8089 -0.0375 -0.5379   0.8089 -0.0563 -0.5379   0.8433 -0.0563 -0.577 LAYER siglio_chassis_door
+QUAD ld_black 0.8824 -0.0375 -0.6114   0.8433 -0.0375 -0.577   0.8433 -0.0563 -0.577   0.8824 -0.0563 -0.6114 LAYER siglio_chassis_door
+QUAD ld_black 0.9258 -0.0375 -0.6404   0.8824 -0.0375 -0.6114   0.8824 -0.0563 -0.6114   0.9258 -0.0563 -0.6404 LAYER siglio_chassis_door
+QUAD ld_black 0.9725 -0.0375 -0.6634   0.9258 -0.0375 -0.6404   0.9258 -0.0563 -0.6404   0.9725 -0.0563 -0.6634 LAYER siglio_chassis_door
+QUAD ld_black 1.0219 -0.0375 -0.6802   0.9725 -0.0375 -0.6634   0.9725 -0.0563 -0.6634   1.0219 -0.0563 -0.6802 LAYER siglio_chassis_door
+QUAD ld_black 1.073 -0.0375 -0.6903   1.0219 -0.0375 -0.6802   1.0219 -0.0563 -0.6802   1.073 -0.0563 -0.6903 LAYER siglio_chassis_door
+QUAD ld_black 1.125 -0.0375 -0.6938   1.073 -0.0375 -0.6903   1.073 -0.0563 -0.6903   1.125 -0.0563 -0.6938 LAYER siglio_chassis_door
+QUAD ld_black 1.177 -0.0375 -0.6903   1.125 -0.0375 -0.6938   1.125 -0.0563 -0.6938   1.177 -0.0563 -0.6903 LAYER siglio_chassis_door
+QUAD ld_black 1.2281 -0.0375 -0.6802   1.177 -0.0375 -0.6903   1.177 -0.0563 -0.6903   1.2281 -0.0563 -0.6802 LAYER siglio_chassis_door
+QUAD ld_black 1.2775 -0.0375 -0.6634   1.2281 -0.0375 -0.6802   1.2281 -0.0563 -0.6802   1.2775 -0.0563 -0.6634 LAYER siglio_chassis_door
+QUAD ld_black 1.3242 -0.0375 -0.6404   1.2775 -0.0375 -0.6634   1.2775 -0.0563 -0.6634   1.3242 -0.0563 -0.6404 LAYER siglio_chassis_door
+QUAD ld_black 1.3676 -0.0375 -0.6114   1.3242 -0.0375 -0.6404   1.3242 -0.0563 -0.6404   1.3676 -0.0563 -0.6114 LAYER siglio_chassis_door
+QUAD ld_black 1.4067 -0.0375 -0.577   1.3676 -0.0375 -0.6114   1.3676 -0.0563 -0.6114   1.4067 -0.0563 -0.577 LAYER siglio_chassis_door
+QUAD ld_black 1.4411 -0.0375 -0.5379   1.4067 -0.0375 -0.577   1.4067 -0.0563 -0.577   1.4411 -0.0563 -0.5379 LAYER siglio_chassis_door
+QUAD ld_black 1.47 -0.0375 -0.4945   1.4411 -0.0375 -0.5379   1.4411 -0.0563 -0.5379   1.47 -0.0563 -0.4945 LAYER siglio_chassis_door
+QUAD ld_black 1.4931 -0.0375 -0.4478   1.47 -0.0375 -0.4945   1.47 -0.0563 -0.4945   1.4931 -0.0563 -0.4478 LAYER siglio_chassis_door
+QUAD ld_black 1.5099 -0.0375 -0.3984   1.4931 -0.0375 -0.4478   1.4931 -0.0563 -0.4478   1.5099 -0.0563 -0.3984 LAYER siglio_chassis_door
+QUAD ld_black 1.52 -0.0375 -0.3473   1.5099 -0.0375 -0.3984   1.5099 -0.0563 -0.3984   1.52 -0.0563 -0.3473 LAYER siglio_chassis_door
+QUAD ld_black 1.5234 -0.0375 -0.2953   1.52 -0.0375 -0.3473   1.52 -0.0563 -0.3473   1.5234 -0.0563 -0.2953 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.73 -0.0563 -0.3473   0.7266 -0.0563 -0.2953 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.7401 -0.0563 -0.3984   0.73 -0.0563 -0.3473 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.7569 -0.0563 -0.4478   0.7401 -0.0563 -0.3984 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.78 -0.0563 -0.4945   0.7569 -0.0563 -0.4478 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.8089 -0.0563 -0.5379   0.78 -0.0563 -0.4945 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.8433 -0.0563 -0.577   0.8089 -0.0563 -0.5379 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.8824 -0.0563 -0.6114   0.8433 -0.0563 -0.577 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.9258 -0.0563 -0.6404   0.8824 -0.0563 -0.6114 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   0.9725 -0.0563 -0.6634   0.9258 -0.0563 -0.6404 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   1.0219 -0.0563 -0.6802   0.9725 -0.0563 -0.6634 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   1.073 -0.0563 -0.6903   1.0219 -0.0563 -0.6802 LAYER siglio_chassis_door
+TRI ld_black 0.7266 -0.0563 -0.6938   1.125 -0.0563 -0.6938   1.073 -0.0563 -0.6903 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.177 -0.0563 -0.6903   1.125 -0.0563 -0.6938 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.2281 -0.0563 -0.6802   1.177 -0.0563 -0.6903 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.2775 -0.0563 -0.6634   1.2281 -0.0563 -0.6802 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.3242 -0.0563 -0.6404   1.2775 -0.0563 -0.6634 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.3676 -0.0563 -0.6114   1.3242 -0.0563 -0.6404 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.4067 -0.0563 -0.577   1.3676 -0.0563 -0.6114 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.4411 -0.0563 -0.5379   1.4067 -0.0563 -0.577 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.47 -0.0563 -0.4945   1.4411 -0.0563 -0.5379 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.4931 -0.0563 -0.4478   1.47 -0.0563 -0.4945 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.5099 -0.0563 -0.3984   1.4931 -0.0563 -0.4478 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.52 -0.0563 -0.3473   1.5099 -0.0563 -0.3984 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.6938   1.5234 -0.0563 -0.2953   1.52 -0.0563 -0.3473 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0563 -1.05   1.8 -0.0563 -1.05   1.5234 -0.0563 -0.6938   1.125 -0.0563 -0.6938 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0563 -1.05   1.125 -0.0563 -0.6938   0.7266 -0.0563 -0.6938 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0563 -1.05   0.7266 -0.0563 -0.6938   0.7266 -0.0563 -0.2953 LAYER siglio_chassis_door
+QUAD ld_black 0.45 -0.0563 -1.05   0.7266 -0.0563 -0.2953   0.7266 -0.0563 0.15   0.6375 -0.0563 0.15 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0563 -1.05   0.6375 -0.0563 0.15   0.525 -0.0563 0.15 LAYER siglio_chassis_door
+TRI ld_black 0.45 -0.0563 -1.05   0.525 -0.0563 0.15   0.45 -0.0563 0.15 LAYER siglio_chassis_door
+TRI ld_black 1.8 -0.0563 0.15   1.725 -0.0563 0.15   1.8 -0.0563 -1.05 LAYER siglio_chassis_door
+TRI ld_black 1.725 -0.0563 0.15   1.6125 -0.0563 0.15   1.8 -0.0563 -1.05 LAYER siglio_chassis_door
+QUAD ld_black 1.6125 -0.0563 0.15   1.5234 -0.0563 0.15   1.5234 -0.0563 -0.2953   1.8 -0.0563 -1.05 LAYER siglio_chassis_door
+TRI ld_black 1.5234 -0.0563 -0.2953   1.5234 -0.0563 -0.6938   1.8 -0.0563 -1.05 LAYER siglio_chassis_door
+QUAD ld_black 1.2311 -0.15 -0.8561   1.2311 -0.0563 -0.8561   1.2636 -0.0563 -0.8074   1.2636 -0.15 -0.8074 LAYER siglio_chassis_door
+QUAD ld_black 1.1824 -0.15 -0.8886   1.1824 -0.0563 -0.8886   1.2311 -0.0563 -0.8561   1.2311 -0.15 -0.8561 LAYER siglio_chassis_door
+QUAD ld_black 1.125 -0.15 -0.9   1.125 -0.0563 -0.9   1.1824 -0.0563 -0.8886   1.1824 -0.15 -0.8886 LAYER siglio_chassis_door
+QUAD ld_black 1.0676 -0.15 -0.8886   1.0676 -0.0563 -0.8886   1.125 -0.0563 -0.9   1.125 -0.15 -0.9 LAYER siglio_chassis_door
+QUAD ld_black 1.0189 -0.15 -0.8561   1.0189 -0.0563 -0.8561   1.0676 -0.0563 -0.8886   1.0676 -0.15 -0.8886 LAYER siglio_chassis_door
+QUAD ld_black 0.9864 -0.15 -0.8074   0.9864 -0.0563 -0.8074   1.0189 -0.0563 -0.8561   1.0189 -0.15 -0.8561 LAYER siglio_chassis_door
+QUAD ld_black 1.2046 -0.15 -0.8296   1.2289 -0.15 -0.7931   1.2289 -0.0563 -0.7931   1.2046 -0.0563 -0.8296 LAYER siglio_chassis_door
+QUAD ld_black 1.1681 -0.15 -0.8539   1.2046 -0.15 -0.8296   1.2046 -0.0563 -0.8296   1.1681 -0.0563 -0.8539 LAYER siglio_chassis_door
+QUAD ld_black 1.125 -0.15 -0.8625   1.1681 -0.15 -0.8539   1.1681 -0.0563 -0.8539   1.125 -0.0563 -0.8625 LAYER siglio_chassis_door
+QUAD ld_black 1.0819 -0.15 -0.8539   1.125 -0.15 -0.8625   1.125 -0.0563 -0.8625   1.0819 -0.0563 -0.8539 LAYER siglio_chassis_door
+QUAD ld_black 1.0454 -0.15 -0.8296   1.0819 -0.15 -0.8539   1.0819 -0.0563 -0.8539   1.0454 -0.0563 -0.8296 LAYER siglio_chassis_door
+QUAD ld_black 1.0211 -0.15 -0.7931   1.0454 -0.15 -0.8296   1.0454 -0.0563 -0.8296   1.0211 -0.0563 -0.7931 LAYER siglio_chassis_door
+QUAD ld_black 1.2636 -0.15 -0.8074   1.2289 -0.15 -0.7931   1.2046 -0.15 -0.8296   1.2311 -0.15 -0.8561 LAYER siglio_chassis_door
+QUAD ld_black 1.2311 -0.15 -0.8561   1.2046 -0.15 -0.8296   1.1681 -0.15 -0.8539   1.1824 -0.15 -0.8886 LAYER siglio_chassis_door
+QUAD ld_black 1.1824 -0.15 -0.8886   1.1681 -0.15 -0.8539   1.125 -0.15 -0.8625   1.125 -0.15 -0.9 LAYER siglio_chassis_door
+QUAD ld_black 1.125 -0.15 -0.9   1.125 -0.15 -0.8625   1.0819 -0.15 -0.8539   1.0676 -0.15 -0.8886 LAYER siglio_chassis_door
+QUAD ld_black 1.0676 -0.15 -0.8886   1.0819 -0.15 -0.8539   1.0454 -0.15 -0.8296   1.0189 -0.15 -0.8561 LAYER siglio_chassis_door
+QUAD ld_black 1.0189 -0.15 -0.8561   1.0454 -0.15 -0.8296   1.0211 -0.15 -0.7931   0.9864 -0.15 -0.8074 LAYER siglio_chassis_door
+QUAD ld_black 1.2636 -0.0563 -0.8074   1.2289 -0.0563 -0.7931   1.2289 -0.15 -0.7931   1.2636 -0.15 -0.8074 LAYER siglio_chassis_door
+QUAD ld_black 1.0211 -0.0563 -0.7931   0.9864 -0.0563 -0.8074   0.9864 -0.15 -0.8074   1.0211 -0.15 -0.7931 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9188 0 -1.1813   0.9202 0 -1.1884 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9202 0 -1.1884   0.9242 0 -1.1945 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9242 0 -1.1945   0.9303 0 -1.1986 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9303 0 -1.1986   0.9375 0 -1.2 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9375 0 -1.2   0.9447 0 -1.1986 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9447 0 -1.1986   0.9508 0 -1.1945 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9508 0 -1.1945   0.9548 0 -1.1884 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.1813   0.9548 0 -1.1884   0.9563 0 -1.1813 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9202 0 -1.0616   0.9188 0 -1.0688 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9242 0 -1.0555   0.9202 0 -1.0616 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9303 0 -1.0514   0.9242 0 -1.0555 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9375 0 -1.05   0.9303 0 -1.0514 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9447 0 -1.0514   0.9375 0 -1.05 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9508 0 -1.0555   0.9447 0 -1.0514 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9548 0 -1.0616   0.9508 0 -1.0555 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -1.0688   0.9563 0 -1.0688   0.9548 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9202 0 -1.1884   0.9188 0 -1.1813   0.9188 0.075 -1.1813   0.9202 0.075 -1.1884 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9242 0 -1.1945   0.9202 0 -1.1884   0.9202 0.075 -1.1884   0.9242 0.075 -1.1945 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9303 0 -1.1986   0.9242 0 -1.1945   0.9242 0.075 -1.1945   0.9303 0.075 -1.1986 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9375 0 -1.2   0.9303 0 -1.1986   0.9303 0.075 -1.1986   0.9375 0.075 -1.2 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9447 0 -1.1986   0.9375 0 -1.2   0.9375 0.075 -1.2   0.9447 0.075 -1.1986 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9508 0 -1.1945   0.9447 0 -1.1986   0.9447 0.075 -1.1986   0.9508 0.075 -1.1945 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9548 0 -1.1884   0.9508 0 -1.1945   0.9508 0.075 -1.1945   0.9548 0.075 -1.1884 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9563 0 -1.1813   0.9548 0 -1.1884   0.9548 0.075 -1.1884   0.9563 0.075 -1.1813 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9202 0 -1.0616   0.9202 0.075 -1.0616   0.9188 0.075 -1.0688   0.9188 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9242 0 -1.0555   0.9242 0.075 -1.0555   0.9202 0.075 -1.0616   0.9202 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9303 0 -1.0514   0.9303 0.075 -1.0514   0.9242 0.075 -1.0555   0.9242 0 -1.0555 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9375 0 -1.05   0.9375 0.075 -1.05   0.9303 0.075 -1.0514   0.9303 0 -1.0514 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9447 0 -1.0514   0.9447 0.075 -1.0514   0.9375 0.075 -1.05   0.9375 0 -1.05 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9508 0 -1.0555   0.9508 0.075 -1.0555   0.9447 0.075 -1.0514   0.9447 0 -1.0514 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9548 0 -1.0616   0.9548 0.075 -1.0616   0.9508 0.075 -1.0555   0.9508 0 -1.0555 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9563 0 -1.0688   0.9563 0.075 -1.0688   0.9548 0.075 -1.0616   0.9548 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9188 0 -1.1813   0.9563 0 -1.1813   0.9563 0 -1.0688   0.9188 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9188 0 -1.0688   0.9188 0.075 -1.0688   0.9188 0.075 -1.1813   0.9188 0 -1.1813 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9563 0 -1.1813   0.9563 0.075 -1.1813   0.9563 0.075 -1.0688   0.9563 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0 -0.75   0.75 0 -1.5   0.825 0 -1.5   0.825 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 -1.5   1.125 0 -0.75   1.05 0 -0.75   1.05 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 -1.5   1.05 0 -1.425   0.825 0 -1.425   0.825 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 -0.75   0.825 0 -0.825   1.05 0 -0.825   1.05 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0 -1.5   0.75 0.075 -1.5   1.125 0.075 -1.5   1.125 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 -1.425   1.05 0.075 -1.425   0.825 0.075 -1.425   0.825 0 -1.425 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 -0.825   0.825 0.075 -0.825   1.05 0.075 -0.825   1.05 0 -0.825 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0.075 -1.5   0.75 0.15 -1.5   0.825 0.15 -1.5   0.825 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9 0.075 -1.5   0.9 0.15 -1.5   0.975 0.15 -1.5   0.975 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0.075 -1.5   1.05 0.15 -1.5   1.125 0.15 -1.5   1.125 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0.075 -1.5   0.825 0.075 -1.425   1.05 0.075 -1.425   1.05 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0.075 -0.75   1.05 0.075 -0.825   0.825 0.075 -0.825   0.825 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9 0.075 -0.825   0.9 0.075 -1.425   0.975 0.075 -1.425   0.975 0.075 -0.825 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0 -0.75   0.75 0.15 -0.75   0.75 0.15 -1.5   0.75 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 -1.5   0.825 0.15 -1.5   0.825 0.15 -0.75   0.825 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9 0.075 -0.75   0.9 0.15 -0.75   0.9 0.15 -1.5   0.9 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.975 0.075 -1.5   0.975 0.15 -1.5   0.975 0.15 -0.75   0.975 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 -0.75   1.05 0.15 -0.75   1.05 0.15 -1.5   1.05 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0.15 -1.5   0.75 0.15 -0.75   0.825 0.15 -0.75   0.825 0.15 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9 0.15 -1.5   0.9 0.15 -0.75   0.975 0.15 -0.75   0.975 0.15 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0.15 -1.5   1.05 0.15 -0.75   1.125 0.15 -0.75   1.125 0.15 -1.5 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.2938 0 -1.1813   1.2952 0 -1.1884 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.2952 0 -1.1884   1.2992 0 -1.1945 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.2992 0 -1.1945   1.3053 0 -1.1986 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.3053 0 -1.1986   1.3125 0 -1.2 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.3125 0 -1.2   1.3197 0 -1.1986 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.3197 0 -1.1986   1.3258 0 -1.1945 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.3258 0 -1.1945   1.3298 0 -1.1884 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.1813   1.3298 0 -1.1884   1.3313 0 -1.1813 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.2952 0 -1.0616   1.2938 0 -1.0688 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.2992 0 -1.0555   1.2952 0 -1.0616 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3053 0 -1.0514   1.2992 0 -1.0555 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3125 0 -1.05   1.3053 0 -1.0514 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3197 0 -1.0514   1.3125 0 -1.05 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3258 0 -1.0555   1.3197 0 -1.0514 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3298 0 -1.0616   1.3258 0 -1.0555 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -1.0688   1.3313 0 -1.0688   1.3298 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2952 0 -1.1884   1.2938 0 -1.1813   1.2938 0.075 -1.1813   1.2952 0.075 -1.1884 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2992 0 -1.1945   1.2952 0 -1.1884   1.2952 0.075 -1.1884   1.2992 0.075 -1.1945 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3053 0 -1.1986   1.2992 0 -1.1945   1.2992 0.075 -1.1945   1.3053 0.075 -1.1986 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3125 0 -1.2   1.3053 0 -1.1986   1.3053 0.075 -1.1986   1.3125 0.075 -1.2 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3197 0 -1.1986   1.3125 0 -1.2   1.3125 0.075 -1.2   1.3197 0.075 -1.1986 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3258 0 -1.1945   1.3197 0 -1.1986   1.3197 0.075 -1.1986   1.3258 0.075 -1.1945 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3298 0 -1.1884   1.3258 0 -1.1945   1.3258 0.075 -1.1945   1.3298 0.075 -1.1884 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3313 0 -1.1813   1.3298 0 -1.1884   1.3298 0.075 -1.1884   1.3313 0.075 -1.1813 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2952 0 -1.0616   1.2952 0.075 -1.0616   1.2938 0.075 -1.0688   1.2938 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2992 0 -1.0555   1.2992 0.075 -1.0555   1.2952 0.075 -1.0616   1.2952 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3053 0 -1.0514   1.3053 0.075 -1.0514   1.2992 0.075 -1.0555   1.2992 0 -1.0555 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3125 0 -1.05   1.3125 0.075 -1.05   1.3053 0.075 -1.0514   1.3053 0 -1.0514 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3197 0 -1.0514   1.3197 0.075 -1.0514   1.3125 0.075 -1.05   1.3125 0 -1.05 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3258 0 -1.0555   1.3258 0.075 -1.0555   1.3197 0.075 -1.0514   1.3197 0 -1.0514 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3298 0 -1.0616   1.3298 0.075 -1.0616   1.3258 0.075 -1.0555   1.3258 0 -1.0555 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3313 0 -1.0688   1.3313 0.075 -1.0688   1.3298 0.075 -1.0616   1.3298 0 -1.0616 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2938 0 -1.1813   1.3313 0 -1.1813   1.3313 0 -1.0688   1.2938 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2938 0 -1.0688   1.2938 0.075 -1.0688   1.2938 0.075 -1.1813   1.2938 0 -1.1813 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3313 0 -1.1813   1.3313 0.075 -1.1813   1.3313 0.075 -1.0688   1.3313 0 -1.0688 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 -0.75   1.125 0 -1.5   1.2 0 -1.5   1.2 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0 -1.5   1.5 0 -0.75   1.425 0 -0.75   1.425 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 -1.5   1.425 0 -1.425   1.2 0 -1.425   1.2 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 -0.75   1.2 0 -0.825   1.425 0 -0.825   1.425 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 -1.5   1.125 0.075 -1.5   1.5 0.075 -1.5   1.5 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 -1.425   1.425 0.075 -1.425   1.2 0.075 -1.425   1.2 0 -1.425 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 -0.825   1.2 0.075 -0.825   1.425 0.075 -0.825   1.425 0 -0.825 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0.075 -1.5   1.125 0.15 -1.5   1.2 0.15 -1.5   1.2 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.275 0.075 -1.5   1.275 0.15 -1.5   1.35 0.15 -1.5   1.35 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0.075 -1.5   1.425 0.15 -1.5   1.5 0.15 -1.5   1.5 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0.075 -1.5   1.2 0.075 -1.425   1.425 0.075 -1.425   1.425 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0.075 -0.75   1.425 0.075 -0.825   1.2 0.075 -0.825   1.2 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.275 0.075 -0.825   1.275 0.075 -1.425   1.35 0.075 -1.425   1.35 0.075 -0.825 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 -1.5   1.2 0.15 -1.5   1.2 0.15 -0.75   1.2 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.275 0.075 -0.75   1.275 0.15 -0.75   1.275 0.15 -1.5   1.275 0.075 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.35 0.075 -1.5   1.35 0.15 -1.5   1.35 0.15 -0.75   1.35 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 -0.75   1.425 0.15 -0.75   1.425 0.15 -1.5   1.425 0 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0 -1.5   1.5 0.15 -1.5   1.5 0.15 -0.75   1.5 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0.15 -1.5   1.125 0.15 -0.75   1.2 0.15 -0.75   1.2 0.15 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.275 0.15 -1.5   1.275 0.15 -0.75   1.35 0.15 -0.75   1.35 0.15 -1.5 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0.15 -1.5   1.425 0.15 -0.75   1.5 0.15 -0.75   1.5 0.15 -1.5 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9563 0 -0.3188   0.9548 0 -0.3116 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9548 0 -0.3116   0.9508 0 -0.3055 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9508 0 -0.3055   0.9447 0 -0.3014 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9447 0 -0.3014   0.9375 0 -0.3 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9375 0 -0.3   0.9303 0 -0.3014 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9303 0 -0.3014   0.9242 0 -0.3055 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9242 0 -0.3055   0.9202 0 -0.3116 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.3188   0.9202 0 -0.3116   0.9188 0 -0.3188 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9548 0 -0.4384   0.9563 0 -0.4313 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9508 0 -0.4445   0.9548 0 -0.4384 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9447 0 -0.4486   0.9508 0 -0.4445 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9375 0 -0.45   0.9447 0 -0.4486 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9303 0 -0.4486   0.9375 0 -0.45 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9242 0 -0.4445   0.9303 0 -0.4486 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9202 0 -0.4384   0.9242 0 -0.4445 LAYER siglio_chassis_door
+TRI ld_color_260 0.9375 0 -0.4313   0.9188 0 -0.4313   0.9202 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9548 0 -0.3116   0.9563 0 -0.3188   0.9563 0.075 -0.3188   0.9548 0.075 -0.3116 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9508 0 -0.3055   0.9548 0 -0.3116   0.9548 0.075 -0.3116   0.9508 0.075 -0.3055 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9447 0 -0.3014   0.9508 0 -0.3055   0.9508 0.075 -0.3055   0.9447 0.075 -0.3014 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9375 0 -0.3   0.9447 0 -0.3014   0.9447 0.075 -0.3014   0.9375 0.075 -0.3 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9303 0 -0.3014   0.9375 0 -0.3   0.9375 0.075 -0.3   0.9303 0.075 -0.3014 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9242 0 -0.3055   0.9303 0 -0.3014   0.9303 0.075 -0.3014   0.9242 0.075 -0.3055 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9202 0 -0.3116   0.9242 0 -0.3055   0.9242 0.075 -0.3055   0.9202 0.075 -0.3116 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9188 0 -0.3188   0.9202 0 -0.3116   0.9202 0.075 -0.3116   0.9188 0.075 -0.3188 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9548 0 -0.4384   0.9548 0.075 -0.4384   0.9563 0.075 -0.4313   0.9563 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9508 0 -0.4445   0.9508 0.075 -0.4445   0.9548 0.075 -0.4384   0.9548 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9447 0 -0.4486   0.9447 0.075 -0.4486   0.9508 0.075 -0.4445   0.9508 0 -0.4445 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9375 0 -0.45   0.9375 0.075 -0.45   0.9447 0.075 -0.4486   0.9447 0 -0.4486 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9303 0 -0.4486   0.9303 0.075 -0.4486   0.9375 0.075 -0.45   0.9375 0 -0.45 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9242 0 -0.4445   0.9242 0.075 -0.4445   0.9303 0.075 -0.4486   0.9303 0 -0.4486 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9202 0 -0.4384   0.9202 0.075 -0.4384   0.9242 0.075 -0.4445   0.9242 0 -0.4445 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9188 0 -0.4313   0.9188 0.075 -0.4313   0.9202 0.075 -0.4384   0.9202 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9563 0 -0.3188   0.9188 0 -0.3188   0.9188 0 -0.4313   0.9563 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9563 0 -0.4313   0.9563 0.075 -0.4313   0.9563 0.075 -0.3188   0.9563 0 -0.3188 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9188 0 -0.3188   0.9188 0.075 -0.3188   0.9188 0.075 -0.4313   0.9188 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 -0.75   1.125 0 0   1.05 0 0   1.05 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0 0   0.75 0 -0.75   0.825 0 -0.75   0.825 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 0   0.825 0 -0.075   1.05 0 -0.075   1.05 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 -0.75   1.05 0 -0.675   0.825 0 -0.675   0.825 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 0   1.125 0.075 0   0.75 0.075 0   0.75 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 -0.075   0.825 0.075 -0.075   1.05 0.075 -0.075   1.05 0 -0.075 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 -0.675   1.05 0.075 -0.675   0.825 0.075 -0.675   0.825 0 -0.675 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0.075 0   1.125 0.15 0   1.05 0.15 0   1.05 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.975 0.075 0   0.975 0.15 0   0.9 0.15 0   0.9 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0.075 0   0.825 0.15 0   0.75 0.15 0   0.75 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0.075 0   1.05 0.075 -0.075   0.825 0.075 -0.075   0.825 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0.075 -0.75   0.825 0.075 -0.675   1.05 0.075 -0.675   1.05 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.975 0.075 -0.675   0.975 0.075 -0.075   0.9 0.075 -0.075   0.9 0.075 -0.675 LAYER siglio_chassis_door
+QUAD ld_color_260 1.05 0 0   1.05 0.15 0   1.05 0.15 -0.75   1.05 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.975 0.075 -0.75   0.975 0.15 -0.75   0.975 0.15 0   0.975 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.9 0.075 0   0.9 0.15 0   0.9 0.15 -0.75   0.9 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0 -0.75   0.825 0.15 -0.75   0.825 0.15 0   0.825 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.75 0 0   0.75 0.15 0   0.75 0.15 -0.75   0.75 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0.15 0   1.125 0.15 -0.75   1.05 0.15 -0.75   1.05 0.15 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.975 0.15 0   0.975 0.15 -0.75   0.9 0.15 -0.75   0.9 0.15 0 LAYER siglio_chassis_door
+QUAD ld_color_260 0.825 0.15 0   0.825 0.15 -0.75   0.75 0.15 -0.75   0.75 0.15 0 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3313 0 -0.3188   1.3298 0 -0.3116 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3298 0 -0.3116   1.3258 0 -0.3055 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3258 0 -0.3055   1.3197 0 -0.3014 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3197 0 -0.3014   1.3125 0 -0.3 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3125 0 -0.3   1.3053 0 -0.3014 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.3053 0 -0.3014   1.2992 0 -0.3055 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.2992 0 -0.3055   1.2952 0 -0.3116 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.3188   1.2952 0 -0.3116   1.2938 0 -0.3188 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.3298 0 -0.4384   1.3313 0 -0.4313 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.3258 0 -0.4445   1.3298 0 -0.4384 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.3197 0 -0.4486   1.3258 0 -0.4445 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.3125 0 -0.45   1.3197 0 -0.4486 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.3053 0 -0.4486   1.3125 0 -0.45 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.2992 0 -0.4445   1.3053 0 -0.4486 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.2952 0 -0.4384   1.2992 0 -0.4445 LAYER siglio_chassis_door
+TRI ld_color_260 1.3125 0 -0.4313   1.2938 0 -0.4313   1.2952 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3298 0 -0.3116   1.3313 0 -0.3188   1.3313 0.075 -0.3188   1.3298 0.075 -0.3116 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3258 0 -0.3055   1.3298 0 -0.3116   1.3298 0.075 -0.3116   1.3258 0.075 -0.3055 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3197 0 -0.3014   1.3258 0 -0.3055   1.3258 0.075 -0.3055   1.3197 0.075 -0.3014 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3125 0 -0.3   1.3197 0 -0.3014   1.3197 0.075 -0.3014   1.3125 0.075 -0.3 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3053 0 -0.3014   1.3125 0 -0.3   1.3125 0.075 -0.3   1.3053 0.075 -0.3014 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2992 0 -0.3055   1.3053 0 -0.3014   1.3053 0.075 -0.3014   1.2992 0.075 -0.3055 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2952 0 -0.3116   1.2992 0 -0.3055   1.2992 0.075 -0.3055   1.2952 0.075 -0.3116 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2938 0 -0.3188   1.2952 0 -0.3116   1.2952 0.075 -0.3116   1.2938 0.075 -0.3188 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3298 0 -0.4384   1.3298 0.075 -0.4384   1.3313 0.075 -0.4313   1.3313 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3258 0 -0.4445   1.3258 0.075 -0.4445   1.3298 0.075 -0.4384   1.3298 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3197 0 -0.4486   1.3197 0.075 -0.4486   1.3258 0.075 -0.4445   1.3258 0 -0.4445 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3125 0 -0.45   1.3125 0.075 -0.45   1.3197 0.075 -0.4486   1.3197 0 -0.4486 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3053 0 -0.4486   1.3053 0.075 -0.4486   1.3125 0.075 -0.45   1.3125 0 -0.45 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2992 0 -0.4445   1.2992 0.075 -0.4445   1.3053 0.075 -0.4486   1.3053 0 -0.4486 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2952 0 -0.4384   1.2952 0.075 -0.4384   1.2992 0.075 -0.4445   1.2992 0 -0.4445 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2938 0 -0.4313   1.2938 0.075 -0.4313   1.2952 0.075 -0.4384   1.2952 0 -0.4384 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3313 0 -0.3188   1.2938 0 -0.3188   1.2938 0 -0.4313   1.3313 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 1.3313 0 -0.4313   1.3313 0.075 -0.4313   1.3313 0.075 -0.3188   1.3313 0 -0.3188 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2938 0 -0.3188   1.2938 0.075 -0.3188   1.2938 0.075 -0.4313   1.2938 0 -0.4313 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0 -0.75   1.5 0 0   1.425 0 0   1.425 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.125 0 0   1.125 0 -0.75   1.2 0 -0.75   1.2 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 0   1.2 0 -0.075   1.425 0 -0.075   1.425 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 -0.75   1.425 0 -0.675   1.2 0 -0.675   1.2 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0 0   1.5 0.075 0   1.125 0.075 0   1.125 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 -0.075   1.2 0.075 -0.075   1.425 0.075 -0.075   1.425 0 -0.075 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 -0.675   1.425 0.075 -0.675   1.2 0.075 -0.675   1.2 0 -0.675 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0.075 0   1.5 0.15 0   1.425 0.15 0   1.425 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.35 0.075 0   1.35 0.15 0   1.275 0.15 0   1.275 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0.075 0   1.2 0.15 0   1.125 0.15 0   1.125 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0.075 0   1.425 0.075 -0.075   1.2 0.075 -0.075   1.2 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0.075 -0.75   1.2 0.075 -0.675   1.425 0.075 -0.675   1.425 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.35 0.075 -0.675   1.35 0.075 -0.075   1.275 0.075 -0.075   1.275 0.075 -0.675 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0 -0.75   1.5 0.15 -0.75   1.5 0.15 0   1.5 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.425 0 0   1.425 0.15 0   1.425 0.15 -0.75   1.425 0 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.35 0.075 -0.75   1.35 0.15 -0.75   1.35 0.15 0   1.35 0.075 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.275 0.075 0   1.275 0.15 0   1.275 0.15 -0.75   1.275 0.075 -0.75 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0 -0.75   1.2 0.15 -0.75   1.2 0.15 0   1.2 0 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.5 0.15 0   1.5 0.15 -0.75   1.425 0.15 -0.75   1.425 0.15 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.35 0.15 0   1.35 0.15 -0.75   1.275 0.15 -0.75   1.275 0.15 0 LAYER siglio_chassis_door
+QUAD ld_color_260 1.2 0.15 0   1.2 0.15 -0.75   1.125 0.15 -0.75   1.125 0.15 0 LAYER siglio_chassis_door
+

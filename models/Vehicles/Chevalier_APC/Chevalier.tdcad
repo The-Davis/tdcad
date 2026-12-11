@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: Chevalier.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER chevalier
+LAYER chevalier_cannon
+LAYER chevalier_chassis
+LAYER chevalier_door
+LAYER chevalier_treads_complete
+LAYER chevalier_turret
+
+# --- Preserved External Sub-Model References (6) ---
+REF Chevalier_Treads_Complete.tdcad POS -3.9375 -1.725 -0.375 LAYER chevalier_treads_complete
+REF Chevalier_Treads_Complete.tdcad POS 0.75 -1.725 -0.375 LAYER chevalier_treads_complete
+REF Chevalier_Chassis.tdcad POS 0 0 0 LAYER chevalier_chassis
+REF Chevalier_Door.tdcad POS 0.1875 1.3125 -6.525 ROT -90 0 -180 LAYER chevalier_door
+REF Chevalier_Turret.tdcad POS -0.75 3 0 LAYER chevalier_turret
+REF Chevalier_Cannon.tdcad POS 1.5 2.625 0.375 ROT 90 0 0 LAYER chevalier_cannon
+

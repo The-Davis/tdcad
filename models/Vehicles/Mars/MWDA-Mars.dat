@@ -1,0 +1,19 @@
+0 MWDA Mars Assault Tank
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -70.2201 -24 109.754 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 -10 40 0 1 0 0 0 1 0 0 0 1 MarsAssaultTankChassis.dat
+0 STEP
+1 7 -80 -24 160 1 0 0 0 1 0 0 0 1 MarsAssaultTankTurret.dat
+0 STEP
+1 7 150 18 450 1 0 0 0 1 0 0 0 1 MarsAssaultTankLeftSRM.dat
+1 7 -190 16 450 1 0 0 0 1 0 0 0 1 MarsAssaultTankRightSRM.dat
+0 STEP
+0 ROTSTEP 0 0 180 REL
+1 7 -100 56 70 1 0 0 0 1 0 0 0 1 MarsAssaultTankTreads.dat
+1 7 80 56 70 1 0 0 0 1 0 0 0 1 MarsAssaultTankTreads.dat
+1 7 80 56 390 1 0 0 0 1 0 0 0 1 MarsAssaultTankTreads.dat
+1 7 -100 56 390 1 0 0 0 1 0 0 0 1 MarsAssaultTankTreads.dat
+0 STEP
+0 ROTSTEP END
+0

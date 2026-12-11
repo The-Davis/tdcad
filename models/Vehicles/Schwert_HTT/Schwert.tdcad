@@ -1,0 +1,33 @@
+﻿# Imported from LDraw: Schwert.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER schwert
+LAYER schwert_armor_back_left
+LAYER schwert_armor_back_right
+LAYER schwert_armor_front
+LAYER schwert_armor_side
+LAYER schwert_chassis
+LAYER schwert_gun_main
+LAYER schwert_gun_secondary
+LAYER schwert_treads_complete
+LAYER schwert_turret
+
+# --- Preserved External Sub-Model References (15) ---
+REF Schwert_Treads_Complete.tdcad POS -1.6875 0 -6.9375 LAYER schwert_treads_complete
+REF Schwert_Treads_Complete.tdcad POS 3 0 -6.9375 LAYER schwert_treads_complete
+REF Schwert_Treads_Complete.tdcad POS -1.6875 0 -0.1875 LAYER schwert_treads_complete
+REF Schwert_Treads_Complete.tdcad POS 3 0 -0.1875 LAYER schwert_treads_complete
+REF Schwert_Armor_Side.tdcad POS -2.7 0.075 -3.9375 ROT 180 0 -90 LAYER schwert_armor_side
+REF Schwert_Armor_Side.tdcad POS 3.45 0.075 -1.3125 ROT 0 0 -90 LAYER schwert_armor_side
+REF Schwert_Armor_Front.tdcad POS -0.9375 0.2438 4.2563 ROT 75 0 0 LAYER schwert_armor_front
+REF Schwert_Armor_Front.tdcad POS 3.5625 0.2438 4.2563 ROT 75 0 0 LAYER schwert_armor_front
+REF Schwert_Armor_Back_Left.tdcad POS -1.3125 0.1875 -9.3563 ROT -105 0 -180 LAYER schwert_armor_back_left
+REF Schwert_Armor_Back_Right.tdcad POS 1.6875 0.1875 -9.3563 ROT -105 0 -180 LAYER schwert_armor_back_right
+REF Schwert_Chassis.tdcad POS 0 0 0 LAYER schwert_chassis
+REF Schwert_Gun_Main.tdcad POS 0.375 1.95 -3.5625 LAYER schwert_gun_main
+REF Schwert_Gun_Secondary.tdcad POS 0.4875 3.825 -2.2313 ROT 0 -30 0 LAYER schwert_gun_secondary
+REF Schwert_Gun_Secondary.tdcad POS 2.4375 3.825 -1.3125 LAYER schwert_gun_secondary
+REF Schwert_Turret.tdcad POS 0.1875 2.4 -4.875 LAYER schwert_turret
+

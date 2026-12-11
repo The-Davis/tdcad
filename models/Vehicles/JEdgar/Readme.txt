@@ -1,0 +1,1 @@
+Put the subpart "x464s01.dat" (required by the 1x6 rounded slope) into the "S" subdirectory of "parts" (path: LDraw/Parts/S). 

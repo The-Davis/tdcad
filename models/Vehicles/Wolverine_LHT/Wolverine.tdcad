@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: Wolverine.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER wolverine
+LAYER wolverine_cannon
+LAYER wolverine_chassis
+LAYER wolverine_fin
+LAYER wolverine_srm
+
+# --- Preserved External Sub-Model References (6) ---
+REF Wolverine_SRM.tdcad POS -1.95 1.4625 -1.6875 ROT 0 0 90 LAYER wolverine_srm
+REF Wolverine_SRM.tdcad POS 1.95 1.4625 -1.6875 ROT 0 0 -90 LAYER wolverine_srm
+REF Wolverine_Chassis.tdcad POS -1.3125 0.6 2.0625 LAYER wolverine_chassis
+REF Wolverine_Fin.tdcad POS -2.0676 3.3804 -3.375 ROT 0 0 30 LAYER wolverine_fin
+REF Wolverine_Fin.tdcad POS 2.0814 3.3942 -3.375 ROT 0 0 -30 LAYER wolverine_fin
+REF Wolverine_Cannon.tdcad POS 0 3.15 -1.3125 LAYER wolverine_cannon
+

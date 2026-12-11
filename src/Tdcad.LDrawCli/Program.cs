@@ -51,6 +51,17 @@ if (!string.IsNullOrWhiteSpace(inlinePartsArg))
     foreach (string p in inlinePartsArg.Split([',', ';'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
         opts.InlineParts.Add(p);
 }
+foreach (string sub in GetAllArgs("--part-sub"))
+{
+    int eq = sub.IndexOf('=');
+    if (eq > 0 && eq < sub.Length - 1)
+        opts.PartSubstitutions[sub[..eq].Trim()] = sub[(eq + 1)..].Trim();
+}
+foreach (string ex in GetAllArgs("--exclude-submodel"))
+{
+    if (!string.IsNullOrWhiteSpace(ex))
+        opts.ExcludedSubmodels.Add(ex.Trim());
+}
 
 switch (command)
 {
@@ -539,6 +550,14 @@ switch (command)
         string modelsDir = GetArg("--models-dir", ModelRegistry.ResolveModelsDirectory(Environment.CurrentDirectory))!;
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
 
+        if (sub == "sync")
+        {
+            var reg = ModelRegistry.CreateBuiltInDefault();
+            reg.SaveToFile(regPath);
+            Console.WriteLine($"Synced TDCAD Model Registry -> {regPath} ({reg.Models.Count} models, schema v{reg.SchemaVersion})");
+            sub = "list";
+        }
+
         if (sub == "init")
         {
             var reg = ModelRegistry.CreateBuiltInDefault();
@@ -565,16 +584,21 @@ switch (command)
         if (sub == "list")
         {
             var reg = File.Exists(regPath) ? ModelRegistry.LoadFromFile(regPath) : ModelRegistry.CreateBuiltInDefault();
-            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models) — Anchor: {reg.CanonicalAnchorId}");
-            Console.WriteLine($"{"ID",-24} {"Display Name",-30} {"Class",-16} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
-            Console.WriteLine(new string('-', 128));
+            Console.WriteLine($"TDCAD Model Registry ({reg.Models.Count} models, schema v{reg.SchemaVersion}) — Anchor: {reg.CanonicalAnchorId}");
+            Console.WriteLine($"{"ID",-26} {"Display Name",-32} {"Class",-16} {"Flags",-6} {"CAD (W x H x L)",-22} {"Real Length",11} {"m/CAD",8} {"vs Avenger",11}");
+            Console.WriteLine(new string('-', 138));
             foreach (var m in reg.Models)
             {
                 string cad = $"{m.CadDimensions.WidthX:0.##} x {m.CadDimensions.HeightY:0.##} x {m.CadDimensions.LengthZ:0.##}";
+                string flags = string.Concat(
+                    m.Metadata.IsModernized ? 'M' : '-',
+                    m.Metadata.RiggedForAnimation ? 'A' : '-',
+                    m.Metadata.RiggedWithWeapons ? 'W' : '-',
+                    m.Metadata.RiggedForDestruction ? 'D' : '-');
                 double rel = reg.TryGetById(reg.CanonicalAnchorId, out _)
                     ? reg.GetRelativeScaleFactor(m.Id, reg.CanonicalAnchorId)
                     : 1.0;
-                Console.WriteLine($"{m.Id,-24} {m.DisplayName,-30} {m.ScaleClass,-16} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
+                Console.WriteLine($"{m.Id,-26} {m.DisplayName,-32} {m.ScaleClass,-16} {flags,-6} {cad,-22} {m.CanonicalLengthMeters,9:0.0} m {m.RealMetersPerCadUnit,8:0.0000} {rel,10:0.0000}x");
             }
             return 0;
         }

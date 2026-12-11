@@ -1,0 +1,195 @@
+﻿# Imported from LDraw: Dagger_Turret.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER dagger_turret
+LAYER dagger_turret_gun
+
+# --- Preserved External Sub-Model References (1) ---
+REF Dagger_Turret_Gun.tdcad POS 0.5625 1.05 -0.75 LAYER dagger_turret_gun
+
+# --- Sub-model / Layer: dagger_turret (3 joined blocks, 178 detail faces) ---
+BOX ld_light_gray POS 1.5 -0.075 -0.5625 SIZE 0.75 0.15 1.5 LAYER dagger_turret
+BOX ld_light_gray POS 1.5 0.075 -0.5625 SIZE 0.75 0.15 0.75 LAYER dagger_turret
+BOX ld_light_gray POS 1.5 0.225 0 SIZE 0.75 0.45 0.375 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.525 0.1125   1.2 0.45 0.1125   1.2 0.45 -0.1125   1.2 0.525 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.525 -0.1125   1.2 0.45 -0.1125   1.4625 0.45 -0.1125   1.4625 0.525 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.45 0.1125   1.2 0.525 0.1125   1.4625 0.525 0.1125   1.4625 0.45 0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.525 0.1125   1.2 0.525 -0.1125   1.4625 0.525 -0.1125   1.4625 0.525 0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.525 -0.1125   1.8 0.45 -0.1125   1.8 0.45 0.1125   1.8 0.525 0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.525 0.1125   1.8 0.45 0.1125   1.5375 0.45 0.1125   1.5375 0.525 0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.45 -0.1125   1.8 0.525 -0.1125   1.5375 0.525 -0.1125   1.5375 0.45 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.525 -0.1125   1.8 0.525 0.1125   1.5375 0.525 0.1125   1.5375 0.525 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.425 0.45 0.0375   1.425 0.525 0.0375   1.425 0.525 -0.0375   1.425 0.45 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.425 0.45 -0.0375   1.425 0.525 -0.0375   1.4625 0.525 -0.0375   1.4625 0.45 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.425 0.525 0.0375   1.425 0.45 0.0375   1.4625 0.45 0.0375   1.4625 0.525 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.425 0.45 0.0375   1.425 0.45 -0.0375   1.4625 0.45 -0.0375   1.4625 0.45 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.575 0.45 0.0375   1.575 0.45 -0.0375   1.575 0.525 -0.0375   1.575 0.525 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.575 0.45 -0.0375   1.5375 0.45 -0.0375   1.5375 0.525 -0.0375   1.575 0.525 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.575 0.525 0.0375   1.5375 0.525 0.0375   1.5375 0.45 0.0375   1.575 0.45 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.575 0.45 0.0375   1.5375 0.45 0.0375   1.5375 0.45 -0.0375   1.575 0.45 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.45 -0.1125   1.5375 0.45 -0.0375   1.4625 0.45 -0.0375   1.4625 0.45 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.45 -0.0375   1.4625 0.525 -0.0375   1.4625 0.525 -0.1125   1.4625 0.45 -0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.45 -0.1125   1.5375 0.525 -0.1125   1.5375 0.525 -0.0375   1.5375 0.45 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.45 0.0375   1.5375 0.45 0.1125   1.4625 0.45 0.1125   1.4625 0.45 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.45 0.1125   1.4625 0.525 0.1125   1.4625 0.525 0.0375   1.4625 0.45 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.45 0.0375   1.5375 0.525 0.0375   1.5375 0.525 0.1125   1.5375 0.45 0.1125 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.45 0.0375   1.4625 0.45 -0.0375   1.5375 0.45 -0.0375   1.5375 0.45 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.45 0.1125   1.8 0.45 0.1125   1.875 0.45 0.1875   1.125 0.45 0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.45 0.1125   1.8 0.45 -0.1125   1.875 0.45 -0.1875   1.875 0.45 0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.45 -0.1125   1.2 0.45 -0.1125   1.125 0.45 -0.1875   1.875 0.45 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.45 -0.1125   1.2 0.45 0.1125   1.125 0.45 0.1875   1.125 0.45 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.525 -0.1875   1.875 0.525 -0.1875   1.875 0.45 -0.1875   1.125 0.45 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.525 -0.1875   1.125 0.525 -0.15   1.875 0.525 -0.15   1.875 0.525 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6 -0.15   1.8 0.6 -0.15   1.875 0.525 -0.15   1.125 0.525 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7125 -0.15   1.2 0.7125 -0.15   1.2 0.6 -0.15   1.125 0.525 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7125 -0.15   1.875 0.7125 -0.15   1.875 0.525 -0.15   1.8 0.6 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.45 0.1875   1.875 0.8625 0.1875   1.125 0.8625 0.1875   1.125 0.45 0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6 0.1313   1.8 0.6 0.1313   1.8 0.6 -0.15   1.2 0.6 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6 0.1313   1.2 0.8625 0.1313   1.8 0.8625 0.1313   1.8 0.6 0.1313 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.8625 0.1875   1.875 0.8625 0.1875   1.8 0.8625 0.1313   1.2 0.8625 0.1313 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.8625 0.1875   1.2 0.8625 0.1313   1.2 0.8625 0.0844   1.125 0.8625 0.0844 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7269 0.0346   1.4625 0.7125 0.0375   1.5375 0.7125 0.0375   1.5375 0.7269 0.0346 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.739 0.0265   1.4625 0.7269 0.0346   1.5375 0.7269 0.0346   1.5375 0.739 0.0265 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7471 0.0144   1.4625 0.739 0.0265   1.5375 0.739 0.0265   1.5375 0.7471 0.0144 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.75 0   1.4625 0.7471 0.0144   1.5375 0.7471 0.0144   1.5375 0.75 0 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7471 -0.0144   1.4625 0.75 0   1.5375 0.75 0   1.5375 0.7471 -0.0144 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.739 -0.0265   1.4625 0.7471 -0.0144   1.5375 0.7471 -0.0144   1.5375 0.739 -0.0265 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7269 -0.0346   1.4625 0.739 -0.0265   1.5375 0.739 -0.0265   1.5375 0.7269 -0.0346 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7125 -0.0375   1.4625 0.7269 -0.0346   1.5375 0.7269 -0.0346   1.5375 0.7125 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.7269 0.0346   1.5375 0.7125 0.0375   1.5375 0.7125 -0.0375   1.5375 0.7269 -0.0346 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.739 0.0265   1.5375 0.7269 0.0346   1.5375 0.7269 -0.0346   1.5375 0.739 -0.0265 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.7471 0.0144   1.5375 0.739 0.0265   1.5375 0.739 -0.0265   1.5375 0.7471 -0.0144 LAYER dagger_turret
+TRI ld_light_gray 1.5375 0.75 0   1.5375 0.7471 0.0144   1.5375 0.7471 -0.0144 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7269 0.0346   1.4625 0.7269 -0.0346   1.4625 0.7125 -0.0375   1.4625 0.7125 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.739 0.0265   1.4625 0.739 -0.0265   1.4625 0.7269 -0.0346   1.4625 0.7269 0.0346 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7471 0.0144   1.4625 0.7471 -0.0144   1.4625 0.739 -0.0265   1.4625 0.739 0.0265 LAYER dagger_turret
+TRI ld_light_gray 1.4625 0.75 0   1.4625 0.7471 -0.0144   1.4625 0.7471 0.0144 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.7125 0.0375   1.4625 0.7125 0.0375   1.4625 0.6 0.0375   1.5375 0.6 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.5375 0.7125 -0.0375   1.5375 0.7125 0.0375   1.5375 0.6 0.0375   1.5375 0.6 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7125 -0.0375   1.5375 0.7125 -0.0375   1.5375 0.6 -0.0375   1.4625 0.6 -0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.4625 0.7125 0.0375   1.4625 0.7125 -0.0375   1.4625 0.6 -0.0375   1.4625 0.6 0.0375 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6432 -0.0287   1.125 0.6432 -0.0287   1.125 0.6375 0   1.2 0.6375 0 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6595 -0.053   1.125 0.6595 -0.053   1.125 0.6432 -0.0287   1.2 0.6432 -0.0287 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6838 -0.0693   1.125 0.6838 -0.0693   1.125 0.6595 -0.053   1.2 0.6595 -0.053 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7125 -0.075   1.125 0.7125 -0.075   1.125 0.6838 -0.0693   1.2 0.6838 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7412 -0.0693   1.125 0.7412 -0.0693   1.125 0.7125 -0.075   1.2 0.7125 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6432 0.0287   1.2 0.6375 0   1.125 0.6375 0   1.125 0.6432 0.0287 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6595 0.053   1.2 0.6432 0.0287   1.125 0.6432 0.0287   1.125 0.6595 0.053 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6838 0.0693   1.2 0.6595 0.053   1.125 0.6595 0.053   1.125 0.6838 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7125 0.075   1.2 0.6838 0.0693   1.125 0.6838 0.0693   1.125 0.7125 0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7412 0.0693   1.2 0.7125 0.075   1.125 0.7125 0.075   1.125 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.8625 0.0844   1.2 0.8625 0.0844   1.2 0.7582 0.0595   1.125 0.7582 0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7582 0.0595   1.2 0.7582 0.0595   1.2 0.7412 0.0693   1.125 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8186 -0.0769   1.125 0.8186 -0.0769   1.125 0.8053 -0.0709   1.2 0.8053 -0.0709 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8241 -0.0915   1.125 0.8241 -0.0915   1.125 0.8186 -0.0769   1.2 0.8186 -0.0769 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8186 -0.1061   1.125 0.8186 -0.1061   1.125 0.8241 -0.0915   1.2 0.8241 -0.0915 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8186 -0.0769   1.2 0.8053 -0.0709   1.2 0.8186 -0.1061   1.2 0.8241 -0.0915 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.8186 -0.0769   1.125 0.8241 -0.0915   1.125 0.8186 -0.1061   1.125 0.8053 -0.0709 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7582 -0.0595   1.2 0.8053 -0.0709   1.125 0.8053 -0.0709   1.125 0.7582 -0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7582 -0.0595   1.125 0.7582 -0.0595   1.125 0.7412 -0.0693   1.2 0.7412 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7412 -0.0693   1.125 0.7582 -0.0595   1.125 0.8053 -0.0709   1.125 0.7412 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7412 -0.0693   1.2 0.7412 -0.075   1.2 0.8053 -0.0709   1.2 0.7582 -0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7699 -0.1386   1.2 0.7125 -0.15   1.125 0.7125 -0.15   1.125 0.7699 -0.1386 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8186 -0.1061   1.2 0.7699 -0.1386   1.125 0.7699 -0.1386   1.125 0.8186 -0.1061 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7699 -0.1386   1.875 0.7699 -0.1386   1.875 0.7125 -0.15   1.8 0.7125 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8186 -0.1061   1.875 0.8186 -0.1061   1.875 0.7699 -0.1386   1.8 0.7699 -0.1386 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.7125 -0.15   1.125 0.8186 -0.1061   1.125 0.7699 -0.1386 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7125 -0.15   1.875 0.7699 -0.1386   1.875 0.8186 -0.1061 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.7125 -0.15   1.2 0.7699 -0.1386   1.2 0.8186 -0.1061 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.7125 -0.15   1.8 0.8186 -0.1061   1.8 0.7699 -0.1386 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6838 0.0693   1.125 0.6375 0.075   1.125 0.7125 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6595 0.053   1.125 0.6375 0.075   1.125 0.6838 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6432 0.0287   1.125 0.6375 0.075   1.125 0.6595 0.053 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6375 0   1.125 0.6375 0.075   1.125 0.6432 0.0287 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6432 -0.0287   1.125 0.6375 -0.075   1.125 0.6375 0 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6595 -0.053   1.125 0.6375 -0.075   1.125 0.6432 -0.0287 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.6838 -0.0693   1.125 0.6375 -0.075   1.125 0.6595 -0.053 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.7125 -0.075   1.125 0.6375 -0.075   1.125 0.6838 -0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.7412 0.075   1.125 0.7412 0.0693   1.125 0.7125 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.7412 0.075   1.2 0.7125 0.075   1.2 0.7412 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.7412 -0.075   1.125 0.7125 -0.075   1.125 0.7412 -0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.7412 -0.075   1.2 0.7412 -0.0693   1.2 0.7125 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6838 0.0693   1.2 0.7125 0.075   1.2 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6595 0.053   1.2 0.6838 0.0693   1.2 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6432 0.0287   1.2 0.6595 0.053   1.2 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6375 0   1.2 0.6432 0.0287   1.2 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6432 -0.0287   1.2 0.6375 0   1.2 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6595 -0.053   1.2 0.6432 -0.0287   1.2 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6838 -0.0693   1.2 0.6595 -0.053   1.2 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.7125 -0.075   1.2 0.6838 -0.0693   1.2 0.6375 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7412 -0.075   1.125 0.8053 -0.0709   1.125 0.8186 -0.1061   1.125 0.7125 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.6375 -0.075   1.125 0.7412 -0.075   1.125 0.7125 -0.15   1.125 0.525 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.45 -0.1875   1.125 0.45 0.1875   1.125 0.525 -0.15   1.125 0.525 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.525 -0.15   1.125 0.45 0.1875   1.125 0.6375 0.075   1.125 0.6375 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7125 0.075   1.125 0.6375 0.075   1.125 0.45 0.1875   1.125 0.8625 0.1875 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.8625 0.1875   1.125 0.7412 0.075   1.125 0.7125 0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.125 0.7412 0.075   1.125 0.8625 0.1875   1.125 0.8625 0.0844   1.125 0.7412 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.125 0.8625 0.0844   1.125 0.7582 0.0595   1.125 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.7125 -0.15   1.2 0.7412 -0.075   1.2 0.6375 -0.075   1.2 0.6 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8186 -0.1061   1.2 0.8053 -0.0709   1.2 0.7412 -0.075   1.2 0.7125 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6375 0.075   1.2 0.6 0.1313   1.2 0.6 -0.15   1.2 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.7412 0.0693   1.2 0.7582 0.0595   1.2 0.8625 0.0844 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.8625 0.0844   1.2 0.8625 0.1313   1.2 0.7412 0.075   1.2 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.2 0.6 0.1313   1.2 0.7125 0.075   1.2 0.7412 0.075   1.2 0.8625 0.1313 LAYER dagger_turret
+TRI ld_light_gray 1.2 0.6 0.1313   1.2 0.6375 0.075   1.2 0.7125 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6838 0.0693   1.8 0.6375 0.075   1.8 0.7125 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6595 0.053   1.8 0.6375 0.075   1.8 0.6838 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6432 0.0287   1.8 0.6375 0.075   1.8 0.6595 0.053 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6375 0   1.8 0.6375 0.075   1.8 0.6432 0.0287 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6432 -0.0287   1.8 0.6375 -0.075   1.8 0.6375 0 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6595 -0.053   1.8 0.6375 -0.075   1.8 0.6432 -0.0287 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6838 -0.0693   1.8 0.6375 -0.075   1.8 0.6595 -0.053 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.7125 -0.075   1.8 0.6375 -0.075   1.8 0.6838 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6 -0.15   1.8 0.6 0.1313   1.8 0.6375 0.075   1.8 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6838 0.0693   1.875 0.7125 0.075   1.875 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6595 0.053   1.875 0.6838 0.0693   1.875 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6432 0.0287   1.875 0.6595 0.053   1.875 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6375 0   1.875 0.6432 0.0287   1.875 0.6375 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6432 -0.0287   1.875 0.6375 0   1.875 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6595 -0.053   1.875 0.6432 -0.0287   1.875 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.6838 -0.0693   1.875 0.6595 -0.053   1.875 0.6375 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7125 -0.075   1.875 0.6838 -0.0693   1.875 0.6375 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.525 -0.15   1.875 0.45 0.1875   1.875 0.45 -0.1875   1.875 0.525 -0.1875 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.6375 0.075   1.875 0.45 0.1875   1.875 0.525 -0.15   1.875 0.6375 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8625 0.0844   1.8 0.8625 0.1313   1.875 0.8625 0.1875   1.875 0.8625 0.0844 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6432 -0.0287   1.8 0.6375 0   1.875 0.6375 0   1.875 0.6432 -0.0287 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6595 -0.053   1.8 0.6432 -0.0287   1.875 0.6432 -0.0287   1.875 0.6595 -0.053 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6838 -0.0693   1.8 0.6595 -0.053   1.875 0.6595 -0.053   1.875 0.6838 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7125 -0.075   1.8 0.6838 -0.0693   1.875 0.6838 -0.0693   1.875 0.7125 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7412 -0.0693   1.8 0.7125 -0.075   1.875 0.7125 -0.075   1.875 0.7412 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6432 0.0287   1.875 0.6432 0.0287   1.875 0.6375 0   1.8 0.6375 0 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6595 0.053   1.875 0.6595 0.053   1.875 0.6432 0.0287   1.8 0.6432 0.0287 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6838 0.0693   1.875 0.6838 0.0693   1.875 0.6595 0.053   1.8 0.6595 0.053 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7125 0.075   1.875 0.7125 0.075   1.875 0.6838 0.0693   1.8 0.6838 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7412 0.0693   1.875 0.7412 0.0693   1.875 0.7125 0.075   1.8 0.7125 0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7582 0.0595   1.8 0.8625 0.0844   1.875 0.8625 0.0844   1.875 0.7582 0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.7412 0.0693   1.8 0.7412 0.0693   1.8 0.7582 0.0595   1.875 0.7582 0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8186 -0.0769   1.8 0.8053 -0.0709   1.875 0.8053 -0.0709   1.875 0.8186 -0.0769 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8241 -0.0915   1.8 0.8186 -0.0769   1.875 0.8186 -0.0769   1.875 0.8241 -0.0915 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8186 -0.1061   1.8 0.8241 -0.0915   1.875 0.8241 -0.0915   1.875 0.8186 -0.1061 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8186 -0.0769   1.8 0.8241 -0.0915   1.8 0.8186 -0.1061   1.8 0.8053 -0.0709 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.8186 -0.0769   1.875 0.8053 -0.0709   1.875 0.8186 -0.1061   1.875 0.8241 -0.0915 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.7582 -0.0595   1.875 0.8053 -0.0709   1.8 0.8053 -0.0709   1.8 0.7582 -0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7412 -0.0693   1.875 0.7412 -0.0693   1.875 0.7582 -0.0595   1.8 0.7582 -0.0595 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.8053 -0.0709   1.875 0.7582 -0.0595   1.875 0.7412 -0.0693   1.875 0.7412 -0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8053 -0.0709   1.8 0.7412 -0.075   1.8 0.7412 -0.0693   1.8 0.7582 -0.0595 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7412 0.075   1.875 0.7125 0.075   1.875 0.7412 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.7412 0.075   1.8 0.7412 0.0693   1.8 0.7125 0.075 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7412 -0.075   1.875 0.7412 -0.0693   1.875 0.7125 -0.075 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.7412 -0.075   1.8 0.7125 -0.075   1.8 0.7412 -0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.7412 -0.075   1.875 0.7125 -0.15   1.875 0.8186 -0.1061   1.875 0.8053 -0.0709 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.7125 -0.15   1.875 0.7412 -0.075   1.875 0.6375 -0.075   1.875 0.525 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.45 0.1875   1.875 0.6375 0.075   1.875 0.7125 0.075   1.875 0.8625 0.1875 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7412 0.075   1.875 0.8625 0.1875   1.875 0.7125 0.075 LAYER dagger_turret
+QUAD ld_light_gray 1.875 0.8625 0.0844   1.875 0.8625 0.1875   1.875 0.7412 0.075   1.875 0.7412 0.0693 LAYER dagger_turret
+TRI ld_light_gray 1.875 0.7582 0.0595   1.875 0.8625 0.0844   1.875 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.6375 -0.075   1.8 0.7412 -0.075   1.8 0.7125 -0.15   1.8 0.6 -0.15 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.8186 -0.1061   1.8 0.7125 -0.15   1.8 0.7412 -0.075   1.8 0.8053 -0.0709 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.7582 0.0595   1.8 0.7412 0.0693   1.8 0.8625 0.0844 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7412 0.075   1.8 0.8625 0.1313   1.8 0.8625 0.0844   1.8 0.7412 0.0693 LAYER dagger_turret
+QUAD ld_light_gray 1.8 0.7412 0.075   1.8 0.7125 0.075   1.8 0.6 0.1313   1.8 0.8625 0.1313 LAYER dagger_turret
+TRI ld_light_gray 1.8 0.6375 0.075   1.8 0.6 0.1313   1.8 0.7125 0.075 LAYER dagger_turret
+

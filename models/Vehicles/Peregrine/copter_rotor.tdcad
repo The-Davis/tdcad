@@ -1,0 +1,583 @@
+﻿# Imported from LDraw: copter_rotor.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER copter_rotor
+
+# --- Sub-model / Layer: copter_rotor (15 joined blocks, 556 detail faces) ---
+BOX ld_black POS 3.9375 0.075 0 SIZE 6 0.15 0.375 LAYER copter_rotor
+BOX ld_black POS -3.9375 0.075 0 SIZE 6 0.15 0.375 LAYER copter_rotor
+BOX ld_black POS 0 0.075 -3.9375 SIZE 0.375 0.15 6 LAYER copter_rotor
+BOX ld_black POS 0 0.075 3.9375 SIZE 0.375 0.15 6 LAYER copter_rotor
+BOX ld_black POS 0 0.225 3.1875 SIZE 0.375 0.15 6 LAYER copter_rotor
+BOX ld_black POS 0 0.225 -3.1875 SIZE 0.375 0.15 6 LAYER copter_rotor
+BOX ld_black POS -3.1875 0.225 0 SIZE 6 0.15 0.375 LAYER copter_rotor
+BOX ld_black POS 3.1875 0.225 0 SIZE 6 0.15 0.375 LAYER copter_rotor
+BOX ld_yellow POS 0.1875 0.225 -6.5625 SIZE 0.75 0.15 0.75 LAYER copter_rotor
+BOX ld_yellow POS 6.5625 0.225 0.1875 SIZE 0.75 0.15 0.75 LAYER copter_rotor
+BOX ld_yellow POS -6.5625 0.225 -0.1875 SIZE 0.75 0.15 0.75 LAYER copter_rotor
+BOX ld_yellow POS -0.1875 0.225 6.5625 SIZE 0.75 0.15 0.75 LAYER copter_rotor
+BOX ld_dark_gray POS 0 0.375 0 SIZE 0.375 0.15 1.125 LAYER copter_rotor
+BOX ld_dark_gray POS 0.375 0.375 0 SIZE 0.375 0.15 0.375 LAYER copter_rotor
+BOX ld_dark_gray POS -0.375 0.375 0 SIZE 0.375 0.15 0.375 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.2625 -0.3 -0.0375   0.2769 -0.3 -0.0346 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.2769 -0.3 -0.0346   0.289 -0.3 -0.0265 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.289 -0.3 -0.0265   0.2971 -0.3 -0.0144 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.2971 -0.3 -0.0144   0.3 -0.3 0 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.3 -0.3 0   0.2971 -0.3 0.0144 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.2971 -0.3 0.0144   0.289 -0.3 0.0265 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.289 -0.3 0.0265   0.2769 -0.3 0.0346 LAYER copter_rotor
+TRI ld_black 0.2625 -0.3 0   0.2769 -0.3 0.0346   0.2625 -0.3 0.0375 LAYER copter_rotor
+QUAD ld_black 0.2769 0.075 -0.0346   0.2769 -0.3 -0.0346   0.2625 -0.3 -0.0375   0.2625 0.075 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.289 0.075 -0.0265   0.289 -0.3 -0.0265   0.2769 -0.3 -0.0346   0.2769 0.075 -0.0346 LAYER copter_rotor
+QUAD ld_black 0.2971 0.075 -0.0144   0.2971 -0.3 -0.0144   0.289 -0.3 -0.0265   0.289 0.075 -0.0265 LAYER copter_rotor
+QUAD ld_black 0.3 0.075 0   0.3 -0.3 0   0.2971 -0.3 -0.0144   0.2971 0.075 -0.0144 LAYER copter_rotor
+QUAD ld_black 0.2971 0.075 0.0144   0.2971 -0.3 0.0144   0.3 -0.3 0   0.3 0.075 0 LAYER copter_rotor
+QUAD ld_black 0.289 0.075 0.0265   0.289 -0.3 0.0265   0.2971 -0.3 0.0144   0.2971 0.075 0.0144 LAYER copter_rotor
+QUAD ld_black 0.2769 0.075 0.0346   0.2769 -0.3 0.0346   0.289 -0.3 0.0265   0.289 0.075 0.0265 LAYER copter_rotor
+QUAD ld_black 0.2625 0.075 0.0375   0.2625 -0.3 0.0375   0.2769 -0.3 0.0346   0.2769 0.075 0.0346 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.2769 -0.3 -0.0346   -0.2625 -0.3 -0.0375 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.289 -0.3 -0.0265   -0.2769 -0.3 -0.0346 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.2971 -0.3 -0.0144   -0.289 -0.3 -0.0265 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.3 -0.3 0   -0.2971 -0.3 -0.0144 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.2971 -0.3 0.0144   -0.3 -0.3 0 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.289 -0.3 0.0265   -0.2971 -0.3 0.0144 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.2769 -0.3 0.0346   -0.289 -0.3 0.0265 LAYER copter_rotor
+TRI ld_black -0.2625 -0.3 0   -0.2625 -0.3 0.0375   -0.2769 -0.3 0.0346 LAYER copter_rotor
+QUAD ld_black -0.2769 0.075 -0.0346   -0.2625 0.075 -0.0375   -0.2625 -0.3 -0.0375   -0.2769 -0.3 -0.0346 LAYER copter_rotor
+QUAD ld_black -0.289 0.075 -0.0265   -0.2769 0.075 -0.0346   -0.2769 -0.3 -0.0346   -0.289 -0.3 -0.0265 LAYER copter_rotor
+QUAD ld_black -0.2971 0.075 -0.0144   -0.289 0.075 -0.0265   -0.289 -0.3 -0.0265   -0.2971 -0.3 -0.0144 LAYER copter_rotor
+QUAD ld_black -0.3 0.075 0   -0.2971 0.075 -0.0144   -0.2971 -0.3 -0.0144   -0.3 -0.3 0 LAYER copter_rotor
+QUAD ld_black -0.2971 0.075 0.0144   -0.3 0.075 0   -0.3 -0.3 0   -0.2971 -0.3 0.0144 LAYER copter_rotor
+QUAD ld_black -0.289 0.075 0.0265   -0.2971 0.075 0.0144   -0.2971 -0.3 0.0144   -0.289 -0.3 0.0265 LAYER copter_rotor
+QUAD ld_black -0.2769 0.075 0.0346   -0.289 0.075 0.0265   -0.289 -0.3 0.0265   -0.2769 -0.3 0.0346 LAYER copter_rotor
+QUAD ld_black -0.2625 0.075 0.0375   -0.2769 0.075 0.0346   -0.2769 -0.3 0.0346   -0.2625 -0.3 0.0375 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   0.0346 -0.3 -0.2769   0.0375 -0.3 -0.2625 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   0.0265 -0.3 -0.289   0.0346 -0.3 -0.2769 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   0.0144 -0.3 -0.2971   0.0265 -0.3 -0.289 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   0 -0.3 -0.3   0.0144 -0.3 -0.2971 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   -0.0144 -0.3 -0.2971   0 -0.3 -0.3 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   -0.0265 -0.3 -0.289   -0.0144 -0.3 -0.2971 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   -0.0346 -0.3 -0.2769   -0.0265 -0.3 -0.289 LAYER copter_rotor
+TRI ld_black 0 -0.3 -0.2625   -0.0375 -0.3 -0.2625   -0.0346 -0.3 -0.2769 LAYER copter_rotor
+QUAD ld_black 0.0346 0.075 -0.2769   0.0375 0.075 -0.2625   0.0375 -0.3 -0.2625   0.0346 -0.3 -0.2769 LAYER copter_rotor
+QUAD ld_black 0.0265 0.075 -0.289   0.0346 0.075 -0.2769   0.0346 -0.3 -0.2769   0.0265 -0.3 -0.289 LAYER copter_rotor
+QUAD ld_black 0.0144 0.075 -0.2971   0.0265 0.075 -0.289   0.0265 -0.3 -0.289   0.0144 -0.3 -0.2971 LAYER copter_rotor
+QUAD ld_black 0 0.075 -0.3   0.0144 0.075 -0.2971   0.0144 -0.3 -0.2971   0 -0.3 -0.3 LAYER copter_rotor
+QUAD ld_black -0.0144 0.075 -0.2971   0 0.075 -0.3   0 -0.3 -0.3   -0.0144 -0.3 -0.2971 LAYER copter_rotor
+QUAD ld_black -0.0265 0.075 -0.289   -0.0144 0.075 -0.2971   -0.0144 -0.3 -0.2971   -0.0265 -0.3 -0.289 LAYER copter_rotor
+QUAD ld_black -0.0346 0.075 -0.2769   -0.0265 0.075 -0.289   -0.0265 -0.3 -0.289   -0.0346 -0.3 -0.2769 LAYER copter_rotor
+QUAD ld_black -0.0375 0.075 -0.2625   -0.0346 0.075 -0.2769   -0.0346 -0.3 -0.2769   -0.0375 -0.3 -0.2625 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   0.0375 -0.3 0.2625   0.0346 -0.3 0.2769 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   0.0346 -0.3 0.2769   0.0265 -0.3 0.289 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   0.0265 -0.3 0.289   0.0144 -0.3 0.2971 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   0.0144 -0.3 0.2971   0 -0.3 0.3 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   0 -0.3 0.3   -0.0144 -0.3 0.2971 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   -0.0144 -0.3 0.2971   -0.0265 -0.3 0.289 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   -0.0265 -0.3 0.289   -0.0346 -0.3 0.2769 LAYER copter_rotor
+TRI ld_black 0 -0.3 0.2625   -0.0346 -0.3 0.2769   -0.0375 -0.3 0.2625 LAYER copter_rotor
+QUAD ld_black 0.0346 0.075 0.2769   0.0346 -0.3 0.2769   0.0375 -0.3 0.2625   0.0375 0.075 0.2625 LAYER copter_rotor
+QUAD ld_black 0.0265 0.075 0.289   0.0265 -0.3 0.289   0.0346 -0.3 0.2769   0.0346 0.075 0.2769 LAYER copter_rotor
+QUAD ld_black 0.0144 0.075 0.2971   0.0144 -0.3 0.2971   0.0265 -0.3 0.289   0.0265 0.075 0.289 LAYER copter_rotor
+QUAD ld_black 0 0.075 0.3   0 -0.3 0.3   0.0144 -0.3 0.2971   0.0144 0.075 0.2971 LAYER copter_rotor
+QUAD ld_black -0.0144 0.075 0.2971   -0.0144 -0.3 0.2971   0 -0.3 0.3   0 0.075 0.3 LAYER copter_rotor
+QUAD ld_black -0.0265 0.075 0.289   -0.0265 -0.3 0.289   -0.0144 -0.3 0.2971   -0.0144 0.075 0.2971 LAYER copter_rotor
+QUAD ld_black -0.0346 0.075 0.2769   -0.0346 -0.3 0.2769   -0.0265 -0.3 0.289   -0.0265 0.075 0.289 LAYER copter_rotor
+QUAD ld_black -0.0375 0.075 0.2625   -0.0375 -0.3 0.2625   -0.0346 -0.3 0.2769   -0.0346 0.075 0.2769 LAYER copter_rotor
+QUAD ld_black 0.1125 0 0   0.1125 0.0375 0   0.1039 0.0375 -0.0431   0.1039 0 -0.0431 LAYER copter_rotor
+QUAD ld_black 0.1039 0 -0.0431   0.1039 0.0375 -0.0431   0.0795 0.0375 -0.0795   0.0795 0 -0.0795 LAYER copter_rotor
+QUAD ld_black 0.0795 0 -0.0795   0.0795 0.0375 -0.0795   0.0431 0.0375 -0.1039   0.0431 0 -0.1039 LAYER copter_rotor
+QUAD ld_black 0.0431 0 -0.1039   0.0431 0.0375 -0.1039   0 0.0375 -0.1125   0 0 -0.1125 LAYER copter_rotor
+QUAD ld_black 0 0 -0.1125   0 0.0375 -0.1125   -0.0431 0.0375 -0.1039   -0.0431 0 -0.1039 LAYER copter_rotor
+QUAD ld_black -0.0431 0 -0.1039   -0.0431 0.0375 -0.1039   -0.0795 0.0375 -0.0795   -0.0795 0 -0.0795 LAYER copter_rotor
+QUAD ld_black -0.0795 0 -0.0795   -0.0795 0.0375 -0.0795   -0.1039 0.0375 -0.0431   -0.1039 0 -0.0431 LAYER copter_rotor
+QUAD ld_black -0.1039 0 -0.0431   -0.1039 0.0375 -0.0431   -0.1125 0.0375 0   -0.1125 0 0 LAYER copter_rotor
+QUAD ld_black -0.1125 0 0   -0.1125 0.0375 0   -0.1039 0.0375 0.0431   -0.1039 0 0.0431 LAYER copter_rotor
+QUAD ld_black -0.1039 0 0.0431   -0.1039 0.0375 0.0431   -0.0795 0.0375 0.0795   -0.0795 0 0.0795 LAYER copter_rotor
+QUAD ld_black -0.0795 0 0.0795   -0.0795 0.0375 0.0795   -0.0431 0.0375 0.1039   -0.0431 0 0.1039 LAYER copter_rotor
+QUAD ld_black -0.0431 0 0.1039   -0.0431 0.0375 0.1039   0 0.0375 0.1125   0 0 0.1125 LAYER copter_rotor
+QUAD ld_black 0 0 0.1125   0 0.0375 0.1125   0.0431 0.0375 0.1039   0.0431 0 0.1039 LAYER copter_rotor
+QUAD ld_black 0.0431 0 0.1039   0.0431 0.0375 0.1039   0.0795 0.0375 0.0795   0.0795 0 0.0795 LAYER copter_rotor
+QUAD ld_black 0.0795 0 0.0795   0.0795 0.0375 0.0795   0.1039 0.0375 0.0431   0.1039 0 0.0431 LAYER copter_rotor
+QUAD ld_black 0.1039 0 0.0431   0.1039 0.0375 0.0431   0.1125 0.0375 0   0.1125 0 0 LAYER copter_rotor
+QUAD ld_black 0.1875 0 0   0.1732 0 -0.0718   0.1732 0.075 -0.0718   0.1875 0.075 0 LAYER copter_rotor
+QUAD ld_black 0.1732 0 -0.0718   0.1326 0 -0.1326   0.1326 0.075 -0.1326   0.1732 0.075 -0.0718 LAYER copter_rotor
+QUAD ld_black 0.1326 0 -0.1326   0.0718 0 -0.1732   0.0718 0.075 -0.1732   0.1326 0.075 -0.1326 LAYER copter_rotor
+QUAD ld_black 0.0718 0 -0.1732   0 0 -0.1875   0 0.075 -0.1875   0.0718 0.075 -0.1732 LAYER copter_rotor
+QUAD ld_black 0 0 -0.1875   -0.0718 0 -0.1732   -0.0718 0.075 -0.1732   0 0.075 -0.1875 LAYER copter_rotor
+QUAD ld_black -0.0718 0 -0.1732   -0.1326 0 -0.1326   -0.1326 0.075 -0.1326   -0.0718 0.075 -0.1732 LAYER copter_rotor
+QUAD ld_black -0.1326 0 -0.1326   -0.1732 0 -0.0718   -0.1732 0.075 -0.0718   -0.1326 0.075 -0.1326 LAYER copter_rotor
+QUAD ld_black -0.1732 0 -0.0718   -0.1875 0 0   -0.1875 0.075 0   -0.1732 0.075 -0.0718 LAYER copter_rotor
+QUAD ld_black -0.1875 0 0   -0.1732 0 0.0718   -0.1732 0.075 0.0718   -0.1875 0.075 0 LAYER copter_rotor
+QUAD ld_black -0.1732 0 0.0718   -0.1326 0 0.1326   -0.1326 0.075 0.1326   -0.1732 0.075 0.0718 LAYER copter_rotor
+QUAD ld_black -0.1326 0 0.1326   -0.0718 0 0.1732   -0.0718 0.075 0.1732   -0.1326 0.075 0.1326 LAYER copter_rotor
+QUAD ld_black -0.0718 0 0.1732   0 0 0.1875   0 0.075 0.1875   -0.0718 0.075 0.1732 LAYER copter_rotor
+QUAD ld_black 0 0 0.1875   0.0718 0 0.1732   0.0718 0.075 0.1732   0 0.075 0.1875 LAYER copter_rotor
+QUAD ld_black 0.0718 0 0.1732   0.1326 0 0.1326   0.1326 0.075 0.1326   0.0718 0.075 0.1732 LAYER copter_rotor
+QUAD ld_black 0.1326 0 0.1326   0.1732 0 0.0718   0.1732 0.075 0.0718   0.1326 0.075 0.1326 LAYER copter_rotor
+QUAD ld_black 0.1732 0 0.0718   0.1875 0 0   0.1875 0.075 0   0.1732 0.075 0.0718 LAYER copter_rotor
+TRI ld_black -0.1732 0.075 -0.0718   -0.1875 0.075 0   -0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black -0.1326 0.075 -0.1326   -0.1732 0.075 -0.0718   -0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black -0.0718 0.075 -0.1732   -0.1326 0.075 -0.1326   -0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.1875   -0.0718 0.075 -0.1732   -0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0.0718 0.075 -0.1732   0 0.075 -0.1875   0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0.1326 0.075 -0.1326   0.0718 0.075 -0.1732   0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0.1732 0.075 -0.0718   0.1326 0.075 -0.1326   0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0.1875 0.075 0   0.1732 0.075 -0.0718   0.1875 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black 0.1732 0.075 0.0718   0.1875 0.075 0   0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black 0.1326 0.075 0.1326   0.1732 0.075 0.0718   0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black 0.0718 0.075 0.1732   0.1326 0.075 0.1326   0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black 0 0.075 0.1875   0.0718 0.075 0.1732   0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black -0.0718 0.075 0.1732   0 0.075 0.1875   -0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black -0.1326 0.075 0.1326   -0.0718 0.075 0.1732   -0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black -0.1732 0.075 0.0718   -0.1326 0.075 0.1326   -0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black -0.1875 0.075 0   -0.1732 0.075 0.0718   -0.1875 0.075 0.1875 LAYER copter_rotor
+TRI ld_black 0.1386 0.15 -0.0574   0.15 0.15 0   0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black 0.1061 0.15 -0.1061   0.1386 0.15 -0.0574   0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black 0.0574 0.15 -0.1386   0.1061 0.15 -0.1061   0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.15   0.0574 0.15 -0.1386   0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black -0.0574 0.15 -0.1386   0 0.15 -0.15   -0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black -0.1061 0.15 -0.1061   -0.0574 0.15 -0.1386   -0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black -0.1386 0.15 -0.0574   -0.1061 0.15 -0.1061   -0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black -0.15 0.15 0   -0.1386 0.15 -0.0574   -0.15 0.15 -0.15 LAYER copter_rotor
+TRI ld_black -0.1386 0.15 0.0574   -0.15 0.15 0   -0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black -0.1061 0.15 0.1061   -0.1386 0.15 0.0574   -0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black -0.0574 0.15 0.1386   -0.1061 0.15 0.1061   -0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black 0 0.15 0.15   -0.0574 0.15 0.1386   -0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black 0.0574 0.15 0.1386   0 0.15 0.15   0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black 0.1061 0.15 0.1061   0.0574 0.15 0.1386   0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black 0.1386 0.15 0.0574   0.1061 0.15 0.1061   0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black 0.15 0.15 0   0.1386 0.15 0.0574   0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.8218 0.075 -0.1732   -0.75 0.075 -0.1875 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.8826 0.075 -0.1326   -0.8218 0.075 -0.1732 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.9232 0.075 -0.0718   -0.8826 0.075 -0.1326 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.9375 0.075 0   -0.9232 0.075 -0.0718 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.9232 0.075 0.0718   -0.9375 0.075 0 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.8826 0.075 0.1326   -0.9232 0.075 0.0718 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.8218 0.075 0.1732   -0.8826 0.075 0.1326 LAYER copter_rotor
+TRI ld_black -0.75 0.075 0   -0.75 0.075 0.1875   -0.8218 0.075 0.1732 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.75 0.075 -0.1875   0.8218 0.075 -0.1732 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.8218 0.075 -0.1732   0.8826 0.075 -0.1326 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.8826 0.075 -0.1326   0.9232 0.075 -0.0718 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.9232 0.075 -0.0718   0.9375 0.075 0 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.9375 0.075 0   0.9232 0.075 0.0718 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.9232 0.075 0.0718   0.8826 0.075 0.1326 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.8826 0.075 0.1326   0.8218 0.075 0.1732 LAYER copter_rotor
+TRI ld_black 0.75 0.075 0   0.8218 0.075 0.1732   0.75 0.075 0.1875 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   -0.1875 0.075 -0.75   -0.1732 0.075 -0.8218 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   -0.1732 0.075 -0.8218   -0.1326 0.075 -0.8826 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   -0.1326 0.075 -0.8826   -0.0718 0.075 -0.9232 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   -0.0718 0.075 -0.9232   0 0.075 -0.9375 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   0 0.075 -0.9375   0.0718 0.075 -0.9232 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   0.0718 0.075 -0.9232   0.1326 0.075 -0.8826 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   0.1326 0.075 -0.8826   0.1732 0.075 -0.8218 LAYER copter_rotor
+TRI ld_black 0 0.075 -0.75   0.1732 0.075 -0.8218   0.1875 0.075 -0.75 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   -0.1732 0.075 0.8218   -0.1875 0.075 0.75 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   -0.1326 0.075 0.8826   -0.1732 0.075 0.8218 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   -0.0718 0.075 0.9232   -0.1326 0.075 0.8826 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   0 0.075 0.9375   -0.0718 0.075 0.9232 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   0.0718 0.075 0.9232   0 0.075 0.9375 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   0.1326 0.075 0.8826   0.0718 0.075 0.9232 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   0.1732 0.075 0.8218   0.1326 0.075 0.8826 LAYER copter_rotor
+TRI ld_black 0 0.075 0.75   0.1875 0.075 0.75   0.1732 0.075 0.8218 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.8218 0.15 -0.1732   0.75 0.15 -0.1875 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.8826 0.15 -0.1326   0.8218 0.15 -0.1732 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.9232 0.15 -0.0718   0.8826 0.15 -0.1326 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.9375 0.15 0   0.9232 0.15 -0.0718 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.9232 0.15 0.0718   0.9375 0.15 0 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.8826 0.15 0.1326   0.9232 0.15 0.0718 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.8218 0.15 0.1732   0.8826 0.15 0.1326 LAYER copter_rotor
+TRI ld_black 0.75 0.15 0   0.75 0.15 0.1875   0.8218 0.15 0.1732 LAYER copter_rotor
+QUAD ld_black 0.8218 0.075 -0.1732   0.75 0.075 -0.1875   0.75 0.15 -0.1875   0.8218 0.15 -0.1732 LAYER copter_rotor
+QUAD ld_black 0.8826 0.075 -0.1326   0.8218 0.075 -0.1732   0.8218 0.15 -0.1732   0.8826 0.15 -0.1326 LAYER copter_rotor
+QUAD ld_black 0.9232 0.075 -0.0718   0.8826 0.075 -0.1326   0.8826 0.15 -0.1326   0.9232 0.15 -0.0718 LAYER copter_rotor
+QUAD ld_black 0.9375 0.075 0   0.9232 0.075 -0.0718   0.9232 0.15 -0.0718   0.9375 0.15 0 LAYER copter_rotor
+QUAD ld_black 0.9232 0.075 0.0718   0.9375 0.075 0   0.9375 0.15 0   0.9232 0.15 0.0718 LAYER copter_rotor
+QUAD ld_black 0.8826 0.075 0.1326   0.9232 0.075 0.0718   0.9232 0.15 0.0718   0.8826 0.15 0.1326 LAYER copter_rotor
+QUAD ld_black 0.8218 0.075 0.1732   0.8826 0.075 0.1326   0.8826 0.15 0.1326   0.8218 0.15 0.1732 LAYER copter_rotor
+QUAD ld_black 0.75 0.075 0.1875   0.8218 0.075 0.1732   0.8218 0.15 0.1732   0.75 0.15 0.1875 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.75 0.15 -0.1875   -0.8218 0.15 -0.1732 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.8218 0.15 -0.1732   -0.8826 0.15 -0.1326 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.8826 0.15 -0.1326   -0.9232 0.15 -0.0718 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.9232 0.15 -0.0718   -0.9375 0.15 0 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.9375 0.15 0   -0.9232 0.15 0.0718 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.9232 0.15 0.0718   -0.8826 0.15 0.1326 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.8826 0.15 0.1326   -0.8218 0.15 0.1732 LAYER copter_rotor
+TRI ld_black -0.75 0.15 0   -0.8218 0.15 0.1732   -0.75 0.15 0.1875 LAYER copter_rotor
+QUAD ld_black -0.8218 0.075 -0.1732   -0.8218 0.15 -0.1732   -0.75 0.15 -0.1875   -0.75 0.075 -0.1875 LAYER copter_rotor
+QUAD ld_black -0.8826 0.075 -0.1326   -0.8826 0.15 -0.1326   -0.8218 0.15 -0.1732   -0.8218 0.075 -0.1732 LAYER copter_rotor
+QUAD ld_black -0.9232 0.075 -0.0718   -0.9232 0.15 -0.0718   -0.8826 0.15 -0.1326   -0.8826 0.075 -0.1326 LAYER copter_rotor
+QUAD ld_black -0.9375 0.075 0   -0.9375 0.15 0   -0.9232 0.15 -0.0718   -0.9232 0.075 -0.0718 LAYER copter_rotor
+QUAD ld_black -0.9232 0.075 0.0718   -0.9232 0.15 0.0718   -0.9375 0.15 0   -0.9375 0.075 0 LAYER copter_rotor
+QUAD ld_black -0.8826 0.075 0.1326   -0.8826 0.15 0.1326   -0.9232 0.15 0.0718   -0.9232 0.075 0.0718 LAYER copter_rotor
+QUAD ld_black -0.8218 0.075 0.1732   -0.8218 0.15 0.1732   -0.8826 0.15 0.1326   -0.8826 0.075 0.1326 LAYER copter_rotor
+QUAD ld_black -0.75 0.075 0.1875   -0.75 0.15 0.1875   -0.8218 0.15 0.1732   -0.8218 0.075 0.1732 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   0.1875 0.15 -0.75   0.1732 0.15 -0.8218 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   0.1732 0.15 -0.8218   0.1326 0.15 -0.8826 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   0.1326 0.15 -0.8826   0.0718 0.15 -0.9232 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   0.0718 0.15 -0.9232   0 0.15 -0.9375 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   0 0.15 -0.9375   -0.0718 0.15 -0.9232 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   -0.0718 0.15 -0.9232   -0.1326 0.15 -0.8826 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   -0.1326 0.15 -0.8826   -0.1732 0.15 -0.8218 LAYER copter_rotor
+TRI ld_black 0 0.15 -0.75   -0.1732 0.15 -0.8218   -0.1875 0.15 -0.75 LAYER copter_rotor
+QUAD ld_black 0.1732 0.075 -0.8218   0.1732 0.15 -0.8218   0.1875 0.15 -0.75   0.1875 0.075 -0.75 LAYER copter_rotor
+QUAD ld_black 0.1326 0.075 -0.8826   0.1326 0.15 -0.8826   0.1732 0.15 -0.8218   0.1732 0.075 -0.8218 LAYER copter_rotor
+QUAD ld_black 0.0718 0.075 -0.9232   0.0718 0.15 -0.9232   0.1326 0.15 -0.8826   0.1326 0.075 -0.8826 LAYER copter_rotor
+QUAD ld_black 0 0.075 -0.9375   0 0.15 -0.9375   0.0718 0.15 -0.9232   0.0718 0.075 -0.9232 LAYER copter_rotor
+QUAD ld_black -0.0718 0.075 -0.9232   -0.0718 0.15 -0.9232   0 0.15 -0.9375   0 0.075 -0.9375 LAYER copter_rotor
+QUAD ld_black -0.1326 0.075 -0.8826   -0.1326 0.15 -0.8826   -0.0718 0.15 -0.9232   -0.0718 0.075 -0.9232 LAYER copter_rotor
+QUAD ld_black -0.1732 0.075 -0.8218   -0.1732 0.15 -0.8218   -0.1326 0.15 -0.8826   -0.1326 0.075 -0.8826 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 -0.75   -0.1875 0.15 -0.75   -0.1732 0.15 -0.8218   -0.1732 0.075 -0.8218 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   0.1732 0.15 0.8218   0.1875 0.15 0.75 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   0.1326 0.15 0.8826   0.1732 0.15 0.8218 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   0.0718 0.15 0.9232   0.1326 0.15 0.8826 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   0 0.15 0.9375   0.0718 0.15 0.9232 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   -0.0718 0.15 0.9232   0 0.15 0.9375 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   -0.1326 0.15 0.8826   -0.0718 0.15 0.9232 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   -0.1732 0.15 0.8218   -0.1326 0.15 0.8826 LAYER copter_rotor
+TRI ld_black 0 0.15 0.75   -0.1875 0.15 0.75   -0.1732 0.15 0.8218 LAYER copter_rotor
+QUAD ld_black 0.1732 0.075 0.8218   0.1875 0.075 0.75   0.1875 0.15 0.75   0.1732 0.15 0.8218 LAYER copter_rotor
+QUAD ld_black 0.1326 0.075 0.8826   0.1732 0.075 0.8218   0.1732 0.15 0.8218   0.1326 0.15 0.8826 LAYER copter_rotor
+QUAD ld_black 0.0718 0.075 0.9232   0.1326 0.075 0.8826   0.1326 0.15 0.8826   0.0718 0.15 0.9232 LAYER copter_rotor
+QUAD ld_black 0 0.075 0.9375   0.0718 0.075 0.9232   0.0718 0.15 0.9232   0 0.15 0.9375 LAYER copter_rotor
+QUAD ld_black -0.0718 0.075 0.9232   0 0.075 0.9375   0 0.15 0.9375   -0.0718 0.15 0.9232 LAYER copter_rotor
+QUAD ld_black -0.1326 0.075 0.8826   -0.0718 0.075 0.9232   -0.0718 0.15 0.9232   -0.1326 0.15 0.8826 LAYER copter_rotor
+QUAD ld_black -0.1732 0.075 0.8218   -0.1326 0.075 0.8826   -0.1326 0.15 0.8826   -0.1732 0.15 0.8218 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 0.75   -0.1732 0.075 0.8218   -0.1732 0.15 0.8218   -0.1875 0.15 0.75 LAYER copter_rotor
+QUAD ld_black -0.1875 0.15 -0.1875   -0.1875 0.075 -0.1875   -0.75 0.075 -0.1875   -0.75 0.15 -0.1875 LAYER copter_rotor
+QUAD ld_black -0.1875 0.15 0.1875   -0.1875 0.15 -0.1875   -0.75 0.15 -0.1875   -0.75 0.15 0.1875 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 0.1875   -0.1875 0.15 0.1875   -0.75 0.15 0.1875   -0.75 0.075 0.1875 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 -0.1875   -0.1875 0.075 0.1875   -0.75 0.075 0.1875   -0.75 0.075 -0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.15 -0.1875   0.75 0.15 -0.1875   0.75 0.075 -0.1875   0.1875 0.075 -0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.15 0.1875   0.75 0.15 0.1875   0.75 0.15 -0.1875   0.1875 0.15 -0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.075 0.1875   0.75 0.075 0.1875   0.75 0.15 0.1875   0.1875 0.15 0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.075 -0.1875   0.75 0.075 -0.1875   0.75 0.075 0.1875   0.1875 0.075 0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.15 -0.1875   0.1875 0.075 -0.1875   0.1875 0.075 -0.75   0.1875 0.15 -0.75 LAYER copter_rotor
+QUAD ld_black -0.1875 0.15 -0.1875   0.1875 0.15 -0.1875   0.1875 0.15 -0.75   -0.1875 0.15 -0.75 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 -0.1875   -0.1875 0.15 -0.1875   -0.1875 0.15 -0.75   -0.1875 0.075 -0.75 LAYER copter_rotor
+QUAD ld_black 0.1875 0.075 -0.1875   -0.1875 0.075 -0.1875   -0.1875 0.075 -0.75   0.1875 0.075 -0.75 LAYER copter_rotor
+QUAD ld_black 0.1875 0.15 0.1875   0.1875 0.15 0.75   0.1875 0.075 0.75   0.1875 0.075 0.1875 LAYER copter_rotor
+QUAD ld_black -0.1875 0.15 0.1875   -0.1875 0.15 0.75   0.1875 0.15 0.75   0.1875 0.15 0.1875 LAYER copter_rotor
+QUAD ld_black -0.1875 0.075 0.1875   -0.1875 0.075 0.75   -0.1875 0.15 0.75   -0.1875 0.15 0.1875 LAYER copter_rotor
+QUAD ld_black 0.1875 0.075 0.1875   0.1875 0.075 0.75   -0.1875 0.075 0.75   -0.1875 0.075 0.1875 LAYER copter_rotor
+QUAD ld_black 0.0574 0 -0.1386   0.0431 0 -0.1039   0 0 -0.1125   0 0 -0.15 LAYER copter_rotor
+QUAD ld_black 0.1061 0 -0.1061   0.0795 0 -0.0795   0.0431 0 -0.1039   0.0574 0 -0.1386 LAYER copter_rotor
+QUAD ld_black 0.1386 0 -0.0574   0.1039 0 -0.0431   0.0795 0 -0.0795   0.1061 0 -0.1061 LAYER copter_rotor
+QUAD ld_black 0.15 0 0   0.1125 0 0   0.1039 0 -0.0431   0.1386 0 -0.0574 LAYER copter_rotor
+QUAD ld_black 0.1386 0 0.0574   0.1039 0 0.0431   0.1125 0 0   0.15 0 0 LAYER copter_rotor
+QUAD ld_black 0.1061 0 0.1061   0.0795 0 0.0795   0.1039 0 0.0431   0.1386 0 0.0574 LAYER copter_rotor
+QUAD ld_black 0.0574 0 0.1386   0.0431 0 0.1039   0.0795 0 0.0795   0.1061 0 0.1061 LAYER copter_rotor
+QUAD ld_black 0 0 0.15   0 0 0.1125   0.0431 0 0.1039   0.0574 0 0.1386 LAYER copter_rotor
+QUAD ld_black -0.0574 0 0.1386   -0.0431 0 0.1039   0 0 0.1125   0 0 0.15 LAYER copter_rotor
+QUAD ld_black -0.1061 0 0.1061   -0.0795 0 0.0795   -0.0431 0 0.1039   -0.0574 0 0.1386 LAYER copter_rotor
+QUAD ld_black -0.1386 0 0.0574   -0.1039 0 0.0431   -0.0795 0 0.0795   -0.1061 0 0.1061 LAYER copter_rotor
+QUAD ld_black -0.15 0 0   -0.1125 0 0   -0.1039 0 0.0431   -0.1386 0 0.0574 LAYER copter_rotor
+QUAD ld_black -0.1386 0 -0.0574   -0.1039 0 -0.0431   -0.1125 0 0   -0.15 0 0 LAYER copter_rotor
+QUAD ld_black -0.1061 0 -0.1061   -0.0795 0 -0.0795   -0.1039 0 -0.0431   -0.1386 0 -0.0574 LAYER copter_rotor
+QUAD ld_black -0.0574 0 -0.1386   -0.0431 0 -0.1039   -0.0795 0 -0.0795   -0.1061 0 -0.1061 LAYER copter_rotor
+QUAD ld_black 0 0 -0.15   0 0 -0.1125   -0.0431 0 -0.1039   -0.0574 0 -0.1386 LAYER copter_rotor
+QUAD ld_black 0.0718 0 -0.1732   0.0574 0 -0.1386   0 0 -0.15   0 0 -0.1875 LAYER copter_rotor
+QUAD ld_black 0.1326 0 -0.1326   0.1061 0 -0.1061   0.0574 0 -0.1386   0.0718 0 -0.1732 LAYER copter_rotor
+QUAD ld_black 0.1732 0 -0.0718   0.1386 0 -0.0574   0.1061 0 -0.1061   0.1326 0 -0.1326 LAYER copter_rotor
+QUAD ld_black 0.1875 0 0   0.15 0 0   0.1386 0 -0.0574   0.1732 0 -0.0718 LAYER copter_rotor
+QUAD ld_black 0.1732 0 0.0718   0.1386 0 0.0574   0.15 0 0   0.1875 0 0 LAYER copter_rotor
+QUAD ld_black 0.1326 0 0.1326   0.1061 0 0.1061   0.1386 0 0.0574   0.1732 0 0.0718 LAYER copter_rotor
+QUAD ld_black 0.0718 0 0.1732   0.0574 0 0.1386   0.1061 0 0.1061   0.1326 0 0.1326 LAYER copter_rotor
+QUAD ld_black 0 0 0.1875   0 0 0.15   0.0574 0 0.1386   0.0718 0 0.1732 LAYER copter_rotor
+QUAD ld_black -0.0718 0 0.1732   -0.0574 0 0.1386   0 0 0.15   0 0 0.1875 LAYER copter_rotor
+QUAD ld_black -0.1326 0 0.1326   -0.1061 0 0.1061   -0.0574 0 0.1386   -0.0718 0 0.1732 LAYER copter_rotor
+QUAD ld_black -0.1732 0 0.0718   -0.1386 0 0.0574   -0.1061 0 0.1061   -0.1326 0 0.1326 LAYER copter_rotor
+QUAD ld_black -0.1875 0 0   -0.15 0 0   -0.1386 0 0.0574   -0.1732 0 0.0718 LAYER copter_rotor
+QUAD ld_black -0.1732 0 -0.0718   -0.1386 0 -0.0574   -0.15 0 0   -0.1875 0 0 LAYER copter_rotor
+QUAD ld_black -0.1326 0 -0.1326   -0.1061 0 -0.1061   -0.1386 0 -0.0574   -0.1732 0 -0.0718 LAYER copter_rotor
+QUAD ld_black -0.0718 0 -0.1732   -0.0574 0 -0.1386   -0.1061 0 -0.1061   -0.1326 0 -0.1326 LAYER copter_rotor
+QUAD ld_black 0 0 -0.1875   0 0 -0.15   -0.0574 0 -0.1386   -0.0718 0 -0.1732 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.2625 -0.1125   -0.0375 -0.2625 -0.15   0.0375 -0.2625 -0.15   0.0375 -0.2625 -0.1125 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.2625 -0.1125   0.0375 -0.2625 -0.1125   0.0375 0 -0.1125   -0.0375 0 -0.1125 LAYER copter_rotor
+QUAD ld_black -0.1125 -0.2625 0.0375   -0.15 -0.2625 0.0375   -0.15 -0.2625 -0.0375   -0.1125 -0.2625 -0.0375 LAYER copter_rotor
+QUAD ld_black -0.1125 -0.2625 0.0375   -0.1125 -0.2625 -0.0375   -0.1125 0 -0.0375   -0.1125 0 0.0375 LAYER copter_rotor
+QUAD ld_black 0.1125 -0.2625 -0.0375   0.15 -0.2625 -0.0375   0.15 -0.2625 0.0375   0.1125 -0.2625 0.0375 LAYER copter_rotor
+QUAD ld_black 0.1125 -0.2625 -0.0375   0.1125 -0.2625 0.0375   0.1125 0 0.0375   0.1125 0 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.2625 0.1125   0.0375 -0.2625 0.15   -0.0375 -0.2625 0.15   -0.0375 -0.2625 0.1125 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.2625 0.1125   -0.0375 -0.2625 0.1125   -0.0375 0 0.1125   0.0375 0 0.1125 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.3 -0.15   -0.0375 -0.3 -0.15   -0.0375 -0.3 -0.2625   0.0375 -0.3 -0.2625 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.2625 -0.15   -0.0375 -0.3 -0.15   0.0375 -0.3 -0.15   0.0375 -0.2625 -0.15 LAYER copter_rotor
+QUAD ld_black -0.15 -0.3 -0.0375   -0.15 -0.3 0.0375   -0.2625 -0.3 0.0375   -0.2625 -0.3 -0.0375 LAYER copter_rotor
+QUAD ld_black -0.15 -0.2625 0.0375   -0.15 -0.3 0.0375   -0.15 -0.3 -0.0375   -0.15 -0.2625 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.15 -0.3 0.0375   0.15 -0.3 -0.0375   0.2625 -0.3 -0.0375   0.2625 -0.3 0.0375 LAYER copter_rotor
+QUAD ld_black 0.15 -0.2625 -0.0375   0.15 -0.3 -0.0375   0.15 -0.3 0.0375   0.15 -0.2625 0.0375 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.3 0.15   0.0375 -0.3 0.15   0.0375 -0.3 0.2625   -0.0375 -0.3 0.2625 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.2625 0.15   0.0375 -0.3 0.15   -0.0375 -0.3 0.15   -0.0375 -0.2625 0.15 LAYER copter_rotor
+QUAD ld_black 0.1125 0 -0.0375   0.18 0 -0.0375   0.15 -0.2625 -0.0375   0.1125 -0.2625 -0.0375 LAYER copter_rotor
+QUAD ld_black -0.15 -0.2625 -0.0375   -0.18 0 -0.0375   -0.1125 0 -0.0375   -0.1125 -0.2625 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.15 -0.2625 0.0375   0.18 0 0.0375   0.1125 0 0.0375   0.1125 -0.2625 0.0375 LAYER copter_rotor
+QUAD ld_black -0.1125 0 0.0375   -0.18 0 0.0375   -0.15 -0.2625 0.0375   -0.1125 -0.2625 0.0375 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.2625 -0.15   0.0375 0 -0.18   0.0375 0 -0.1125   0.0375 -0.2625 -0.1125 LAYER copter_rotor
+QUAD ld_black -0.0375 0 -0.1125   -0.0375 0 -0.18   -0.0375 -0.2625 -0.15   -0.0375 -0.2625 -0.1125 LAYER copter_rotor
+QUAD ld_black 0.0375 0 0.1125   0.0375 0 0.18   0.0375 -0.2625 0.15   0.0375 -0.2625 0.1125 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.2625 0.15   -0.0375 0 0.18   -0.0375 0 0.1125   -0.0375 -0.2625 0.1125 LAYER copter_rotor
+QUAD ld_black 0.15 -0.2625 -0.0375   0.18 0 -0.0375   0.2625 -0.3 -0.0375   0.15 -0.3 -0.0375 LAYER copter_rotor
+QUAD ld_black -0.2625 -0.3 -0.0375   -0.18 0 -0.0375   -0.15 -0.2625 -0.0375   -0.15 -0.3 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.2625 -0.3 0.0375   0.18 0 0.0375   0.15 -0.2625 0.0375   0.15 -0.3 0.0375 LAYER copter_rotor
+QUAD ld_black -0.15 -0.2625 0.0375   -0.18 0 0.0375   -0.2625 -0.3 0.0375   -0.15 -0.3 0.0375 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.3 -0.2625   0.0375 0 -0.18   0.0375 -0.2625 -0.15   0.0375 -0.3 -0.15 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.2625 -0.15   -0.0375 0 -0.18   -0.0375 -0.3 -0.2625   -0.0375 -0.3 -0.15 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.2625 0.15   0.0375 0 0.18   0.0375 -0.3 0.2625   0.0375 -0.3 0.15 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.3 0.2625   -0.0375 0 0.18   -0.0375 -0.2625 0.15   -0.0375 -0.3 0.15 LAYER copter_rotor
+QUAD ld_black 0.18 0.075 -0.0375   0.2625 0.075 -0.0375   0.2625 -0.3 -0.0375   0.18 0 -0.0375 LAYER copter_rotor
+QUAD ld_black -0.2625 -0.3 -0.0375   -0.2625 0.075 -0.0375   -0.18 0.075 -0.0375   -0.18 0 -0.0375 LAYER copter_rotor
+QUAD ld_black 0.2625 -0.3 0.0375   0.2625 0.075 0.0375   0.18 0.075 0.0375   0.18 0 0.0375 LAYER copter_rotor
+QUAD ld_black -0.18 0.075 0.0375   -0.2625 0.075 0.0375   -0.2625 -0.3 0.0375   -0.18 0 0.0375 LAYER copter_rotor
+QUAD ld_black 0.0375 -0.3 -0.2625   0.0375 0.075 -0.2625   0.0375 0.075 -0.18   0.0375 0 -0.18 LAYER copter_rotor
+QUAD ld_black -0.0375 0.075 -0.18   -0.0375 0.075 -0.2625   -0.0375 -0.3 -0.2625   -0.0375 0 -0.18 LAYER copter_rotor
+QUAD ld_black 0.0375 0.075 0.18   0.0375 0.075 0.2625   0.0375 -0.3 0.2625   0.0375 0 0.18 LAYER copter_rotor
+QUAD ld_black -0.0375 -0.3 0.2625   -0.0375 0.075 0.2625   -0.0375 0.075 0.18   -0.0375 0 0.18 LAYER copter_rotor
+QUAD ld_black 0.1875 0.15 0.1875   0.1875 0.15 -0.1875   0.15 0.15 -0.15   0.15 0.15 0.15 LAYER copter_rotor
+QUAD ld_black -0.15 0.15 -0.15   -0.1875 0.15 -0.1875   -0.1875 0.15 0.1875   -0.15 0.15 0.15 LAYER copter_rotor
+QUAD ld_black 0.15 0.15 -0.15   0.1875 0.15 -0.1875   -0.1875 0.15 -0.1875   -0.15 0.15 -0.15 LAYER copter_rotor
+QUAD ld_black -0.1875 0.15 0.1875   0.1875 0.15 0.1875   0.15 0.15 0.15   -0.15 0.15 0.15 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0 0.5438 -0.1125   0.0431 0.5438 -0.1039 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.0431 0.5438 -0.1039   0.0795 0.5438 -0.0795 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.0795 0.5438 -0.0795   0.1039 0.5438 -0.0431 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.1039 0.5438 -0.0431   0.1125 0.5438 0 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.1125 0.5438 0   0.1039 0.5438 0.0431 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.1039 0.5438 0.0431   0.0795 0.5438 0.0795 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.0795 0.5438 0.0795   0.0431 0.5438 0.1039 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0.0431 0.5438 0.1039   0 0.5438 0.1125 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   0 0.5438 0.1125   -0.0431 0.5438 0.1039 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.0431 0.5438 0.1039   -0.0795 0.5438 0.0795 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.0795 0.5438 0.0795   -0.1039 0.5438 0.0431 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.1039 0.5438 0.0431   -0.1125 0.5438 0 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.1125 0.5438 0   -0.1039 0.5438 -0.0431 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.1039 0.5438 -0.0431   -0.0795 0.5438 -0.0795 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.0795 0.5438 -0.0795   -0.0431 0.5438 -0.1039 LAYER copter_rotor
+TRI ld_dark_gray 0 0.5438 0   -0.0431 0.5438 -0.1039   0 0.5438 -0.1125 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.5438 0.0718   0.1386 0.5438 0.0574   0.15 0.5438 0   0.1875 0.5438 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.5438 0.1326   0.1061 0.5438 0.1061   0.1386 0.5438 0.0574   0.1732 0.5438 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.5438 0.1732   0.0574 0.5438 0.1386   0.1061 0.5438 0.1061   0.1326 0.5438 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.5438 0.1875   0 0.5438 0.15   0.0574 0.5438 0.1386   0.0718 0.5438 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.5438 0.1732   -0.0574 0.5438 0.1386   0 0.5438 0.15   0 0.5438 0.1875 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.5438 0.1326   -0.1061 0.5438 0.1061   -0.0574 0.5438 0.1386   -0.0718 0.5438 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.5438 0.0718   -0.1386 0.5438 0.0574   -0.1061 0.5438 0.1061   -0.1326 0.5438 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray -0.1875 0.5438 0   -0.15 0.5438 0   -0.1386 0.5438 0.0574   -0.1732 0.5438 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.5438 -0.0718   -0.1386 0.5438 -0.0574   -0.15 0.5438 0   -0.1875 0.5438 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.5438 -0.1326   -0.1061 0.5438 -0.1061   -0.1386 0.5438 -0.0574   -0.1732 0.5438 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.5438 -0.1732   -0.0574 0.5438 -0.1386   -0.1061 0.5438 -0.1061   -0.1326 0.5438 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.5438 -0.1875   0 0.5438 -0.15   -0.0574 0.5438 -0.1386   -0.0718 0.5438 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.5438 -0.1732   0.0574 0.5438 -0.1386   0 0.5438 -0.15   0 0.5438 -0.1875 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.5438 -0.1326   0.1061 0.5438 -0.1061   0.0574 0.5438 -0.1386   0.0718 0.5438 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.5438 -0.0718   0.1386 0.5438 -0.0574   0.1061 0.5438 -0.1061   0.1326 0.5438 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0.1875 0.5438 0   0.15 0.5438 0   0.1386 0.5438 -0.0574   0.1732 0.5438 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.5438 0.1875   0.0718 0.5438 0.1732   0.0718 0.6 0.1732   0 0.6 0.1875 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.5438 0.1732   0.1326 0.5438 0.1326   0.1326 0.6 0.1326   0.0718 0.6 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.5438 0.1326   0.1732 0.5438 0.0718   0.1732 0.6 0.0718   0.1326 0.6 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.5438 0.0718   0.1875 0.5438 0   0.1875 0.6 0   0.1732 0.6 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0.1875 0.5438 0   0.1732 0.5438 -0.0718   0.1732 0.6 -0.0718   0.1875 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.5438 -0.0718   0.1326 0.5438 -0.1326   0.1326 0.6 -0.1326   0.1732 0.6 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.5438 -0.1326   0.0718 0.5438 -0.1732   0.0718 0.6 -0.1732   0.1326 0.6 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.5438 -0.1732   0 0.5438 -0.1875   0 0.6 -0.1875   0.0718 0.6 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.5438 -0.1875   -0.0718 0.5438 -0.1732   -0.0718 0.6 -0.1732   0 0.6 -0.1875 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.5438 -0.1732   -0.1326 0.5438 -0.1326   -0.1326 0.6 -0.1326   -0.0718 0.6 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.5438 -0.1326   -0.1732 0.5438 -0.0718   -0.1732 0.6 -0.0718   -0.1326 0.6 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.5438 -0.0718   -0.1875 0.5438 0   -0.1875 0.6 0   -0.1732 0.6 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.1875 0.5438 0   -0.1732 0.5438 0.0718   -0.1732 0.6 0.0718   -0.1875 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.5438 0.0718   -0.1326 0.5438 0.1326   -0.1326 0.6 0.1326   -0.1732 0.6 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.5438 0.1326   -0.0718 0.5438 0.1732   -0.0718 0.6 0.1732   -0.1326 0.6 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.5438 0.1732   0 0.5438 0.1875   0 0.6 0.1875   -0.0718 0.6 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.6 -0.0718   0.1386 0.6 -0.0574   0.15 0.6 0   0.1875 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.6 -0.1326   0.1061 0.6 -0.1061   0.1386 0.6 -0.0574   0.1732 0.6 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.6 -0.1732   0.0574 0.6 -0.1386   0.1061 0.6 -0.1061   0.1326 0.6 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 -0.1875   0 0.6 -0.15   0.0574 0.6 -0.1386   0.0718 0.6 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.6 -0.1732   -0.0574 0.6 -0.1386   0 0.6 -0.15   0 0.6 -0.1875 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.6 -0.1326   -0.1061 0.6 -0.1061   -0.0574 0.6 -0.1386   -0.0718 0.6 -0.1732 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.6 -0.0718   -0.1386 0.6 -0.0574   -0.1061 0.6 -0.1061   -0.1326 0.6 -0.1326 LAYER copter_rotor
+QUAD ld_dark_gray -0.1875 0.6 0   -0.15 0.6 0   -0.1386 0.6 -0.0574   -0.1732 0.6 -0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.1732 0.6 0.0718   -0.1386 0.6 0.0574   -0.15 0.6 0   -0.1875 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1326 0.6 0.1326   -0.1061 0.6 0.1061   -0.1386 0.6 0.0574   -0.1732 0.6 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray -0.0718 0.6 0.1732   -0.0574 0.6 0.1386   -0.1061 0.6 0.1061   -0.1326 0.6 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 0.1875   0 0.6 0.15   -0.0574 0.6 0.1386   -0.0718 0.6 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.0718 0.6 0.1732   0.0574 0.6 0.1386   0 0.6 0.15   0 0.6 0.1875 LAYER copter_rotor
+QUAD ld_dark_gray 0.1326 0.6 0.1326   0.1061 0.6 0.1061   0.0574 0.6 0.1386   0.0718 0.6 0.1732 LAYER copter_rotor
+QUAD ld_dark_gray 0.1732 0.6 0.0718   0.1386 0.6 0.0574   0.1061 0.6 0.1061   0.1326 0.6 0.1326 LAYER copter_rotor
+QUAD ld_dark_gray 0.1875 0.6 0   0.15 0.6 0   0.1386 0.6 0.0574   0.1732 0.6 0.0718 LAYER copter_rotor
+QUAD ld_dark_gray 0.1386 0.6 -0.0574   0.1039 0.6 -0.0431   0.1125 0.6 0   0.15 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.1061 0.6 -0.1061   0.0795 0.6 -0.0795   0.1039 0.6 -0.0431   0.1386 0.6 -0.0574 LAYER copter_rotor
+QUAD ld_dark_gray 0.0574 0.6 -0.1386   0.0431 0.6 -0.1039   0.0795 0.6 -0.0795   0.1061 0.6 -0.1061 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 -0.15   0 0.6 -0.1125   0.0431 0.6 -0.1039   0.0574 0.6 -0.1386 LAYER copter_rotor
+QUAD ld_dark_gray -0.0574 0.6 -0.1386   -0.0431 0.6 -0.1039   0 0.6 -0.1125   0 0.6 -0.15 LAYER copter_rotor
+QUAD ld_dark_gray -0.1061 0.6 -0.1061   -0.0795 0.6 -0.0795   -0.0431 0.6 -0.1039   -0.0574 0.6 -0.1386 LAYER copter_rotor
+QUAD ld_dark_gray -0.1386 0.6 -0.0574   -0.1039 0.6 -0.0431   -0.0795 0.6 -0.0795   -0.1061 0.6 -0.1061 LAYER copter_rotor
+QUAD ld_dark_gray -0.15 0.6 0   -0.1125 0.6 0   -0.1039 0.6 -0.0431   -0.1386 0.6 -0.0574 LAYER copter_rotor
+QUAD ld_dark_gray -0.1386 0.6 0.0574   -0.1039 0.6 0.0431   -0.1125 0.6 0   -0.15 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1061 0.6 0.1061   -0.0795 0.6 0.0795   -0.1039 0.6 0.0431   -0.1386 0.6 0.0574 LAYER copter_rotor
+QUAD ld_dark_gray -0.0574 0.6 0.1386   -0.0431 0.6 0.1039   -0.0795 0.6 0.0795   -0.1061 0.6 0.1061 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 0.15   0 0.6 0.1125   -0.0431 0.6 0.1039   -0.0574 0.6 0.1386 LAYER copter_rotor
+QUAD ld_dark_gray 0.0574 0.6 0.1386   0.0431 0.6 0.1039   0 0.6 0.1125   0 0.6 0.15 LAYER copter_rotor
+QUAD ld_dark_gray 0.1061 0.6 0.1061   0.0795 0.6 0.0795   0.0431 0.6 0.1039   0.0574 0.6 0.1386 LAYER copter_rotor
+QUAD ld_dark_gray 0.1386 0.6 0.0574   0.1039 0.6 0.0431   0.0795 0.6 0.0795   0.1061 0.6 0.1061 LAYER copter_rotor
+QUAD ld_dark_gray 0.15 0.6 0   0.1125 0.6 0   0.1039 0.6 0.0431   0.1386 0.6 0.0574 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 0.375   0.1435 0.6 0.3465   0.1435 0.645 0.3465   0 0.645 0.375 LAYER copter_rotor
+QUAD ld_dark_gray 0.1435 0.6 0.3465   0.2652 0.6 0.2652   0.2652 0.645 0.2652   0.1435 0.645 0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0.2652 0.6 0.2652   0.3465 0.6 0.1435   0.3465 0.645 0.1435   0.2652 0.645 0.2652 LAYER copter_rotor
+QUAD ld_dark_gray 0.3465 0.6 0.1435   0.375 0.6 0   0.375 0.645 0   0.3465 0.645 0.1435 LAYER copter_rotor
+QUAD ld_dark_gray 0.375 0.6 0   0.3465 0.6 -0.1435   0.3465 0.645 -0.1435   0.375 0.645 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.3465 0.6 -0.1435   0.2652 0.6 -0.2652   0.2652 0.645 -0.2652   0.3465 0.645 -0.1435 LAYER copter_rotor
+QUAD ld_dark_gray 0.2652 0.6 -0.2652   0.1435 0.6 -0.3465   0.1435 0.645 -0.3465   0.2652 0.645 -0.2652 LAYER copter_rotor
+QUAD ld_dark_gray 0.1435 0.6 -0.3465   0 0.6 -0.375   0 0.645 -0.375   0.1435 0.645 -0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6 -0.375   -0.1435 0.6 -0.3465   -0.1435 0.645 -0.3465   0 0.645 -0.375 LAYER copter_rotor
+QUAD ld_dark_gray -0.1435 0.6 -0.3465   -0.2652 0.6 -0.2652   -0.2652 0.645 -0.2652   -0.1435 0.645 -0.3465 LAYER copter_rotor
+QUAD ld_dark_gray -0.2652 0.6 -0.2652   -0.3465 0.6 -0.1435   -0.3465 0.645 -0.1435   -0.2652 0.645 -0.2652 LAYER copter_rotor
+QUAD ld_dark_gray -0.3465 0.6 -0.1435   -0.375 0.6 0   -0.375 0.645 0   -0.3465 0.645 -0.1435 LAYER copter_rotor
+QUAD ld_dark_gray -0.375 0.6 0   -0.3465 0.6 0.1435   -0.3465 0.645 0.1435   -0.375 0.645 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.3465 0.6 0.1435   -0.2652 0.6 0.2652   -0.2652 0.645 0.2652   -0.3465 0.645 0.1435 LAYER copter_rotor
+QUAD ld_dark_gray -0.2652 0.6 0.2652   -0.1435 0.6 0.3465   -0.1435 0.645 0.3465   -0.2652 0.645 0.2652 LAYER copter_rotor
+QUAD ld_dark_gray -0.1435 0.6 0.3465   0 0.6 0.375   0 0.645 0.375   -0.1435 0.645 0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 0.075   0 0.75 0.075   0.0287 0.75 0.0693   0.0287 0.6994 0.0693 LAYER copter_rotor
+QUAD ld_dark_gray 0.0287 0.6994 0.0693   0.0287 0.75 0.0693   0.053 0.75 0.053   0.053 0.6994 0.053 LAYER copter_rotor
+QUAD ld_dark_gray 0.053 0.6994 0.053   0.053 0.75 0.053   0.0693 0.75 0.0287   0.0693 0.6994 0.0287 LAYER copter_rotor
+QUAD ld_dark_gray 0.0693 0.6994 0.0287   0.0693 0.75 0.0287   0.075 0.75 0   0.075 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.075 0.6994 0   0.075 0.75 0   0.0693 0.75 -0.0287   0.0693 0.6994 -0.0287 LAYER copter_rotor
+QUAD ld_dark_gray 0.0693 0.6994 -0.0287   0.0693 0.75 -0.0287   0.053 0.75 -0.053   0.053 0.6994 -0.053 LAYER copter_rotor
+QUAD ld_dark_gray 0.053 0.6994 -0.053   0.053 0.75 -0.053   0.0287 0.75 -0.0693   0.0287 0.6994 -0.0693 LAYER copter_rotor
+QUAD ld_dark_gray 0.0287 0.6994 -0.0693   0.0287 0.75 -0.0693   0 0.75 -0.075   0 0.6994 -0.075 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 -0.075   0 0.75 -0.075   -0.0287 0.75 -0.0693   -0.0287 0.6994 -0.0693 LAYER copter_rotor
+QUAD ld_dark_gray -0.0287 0.6994 -0.0693   -0.0287 0.75 -0.0693   -0.053 0.75 -0.053   -0.053 0.6994 -0.053 LAYER copter_rotor
+QUAD ld_dark_gray -0.053 0.6994 -0.053   -0.053 0.75 -0.053   -0.0693 0.75 -0.0287   -0.0693 0.6994 -0.0287 LAYER copter_rotor
+QUAD ld_dark_gray -0.0693 0.6994 -0.0287   -0.0693 0.75 -0.0287   -0.075 0.75 0   -0.075 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.075 0.6994 0   -0.075 0.75 0   -0.0693 0.75 0.0287   -0.0693 0.6994 0.0287 LAYER copter_rotor
+QUAD ld_dark_gray -0.0693 0.6994 0.0287   -0.0693 0.75 0.0287   -0.053 0.75 0.053   -0.053 0.6994 0.053 LAYER copter_rotor
+QUAD ld_dark_gray -0.053 0.6994 0.053   -0.053 0.75 0.053   -0.0287 0.75 0.0693   -0.0287 0.6994 0.0693 LAYER copter_rotor
+QUAD ld_dark_gray -0.0287 0.6994 0.0693   -0.0287 0.75 0.0693   0 0.75 0.075   0 0.6994 0.075 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 0.1125   0.0431 0.6994 0.1039   0.0431 0.675 0.1039   0 0.675 0.1125 LAYER copter_rotor
+QUAD ld_dark_gray 0.0431 0.6994 0.1039   0.0795 0.6994 0.0795   0.0795 0.675 0.0795   0.0431 0.675 0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0.0795 0.6994 0.0795   0.1039 0.6994 0.0431   0.1039 0.675 0.0431   0.0795 0.675 0.0795 LAYER copter_rotor
+QUAD ld_dark_gray 0.1039 0.6994 0.0431   0.1125 0.6994 0   0.1125 0.675 0   0.1039 0.675 0.0431 LAYER copter_rotor
+QUAD ld_dark_gray 0.1125 0.6994 0   0.1039 0.6994 -0.0431   0.1039 0.675 -0.0431   0.1125 0.675 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.1039 0.6994 -0.0431   0.0795 0.6994 -0.0795   0.0795 0.675 -0.0795   0.1039 0.675 -0.0431 LAYER copter_rotor
+QUAD ld_dark_gray 0.0795 0.6994 -0.0795   0.0431 0.6994 -0.1039   0.0431 0.675 -0.1039   0.0795 0.675 -0.0795 LAYER copter_rotor
+QUAD ld_dark_gray 0.0431 0.6994 -0.1039   0 0.6994 -0.1125   0 0.675 -0.1125   0.0431 0.675 -0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 -0.1125   -0.0431 0.6994 -0.1039   -0.0431 0.675 -0.1039   0 0.675 -0.1125 LAYER copter_rotor
+QUAD ld_dark_gray -0.0431 0.6994 -0.1039   -0.0795 0.6994 -0.0795   -0.0795 0.675 -0.0795   -0.0431 0.675 -0.1039 LAYER copter_rotor
+QUAD ld_dark_gray -0.0795 0.6994 -0.0795   -0.1039 0.6994 -0.0431   -0.1039 0.675 -0.0431   -0.0795 0.675 -0.0795 LAYER copter_rotor
+QUAD ld_dark_gray -0.1039 0.6994 -0.0431   -0.1125 0.6994 0   -0.1125 0.675 0   -0.1039 0.675 -0.0431 LAYER copter_rotor
+QUAD ld_dark_gray -0.1125 0.6994 0   -0.1039 0.6994 0.0431   -0.1039 0.675 0.0431   -0.1125 0.675 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1039 0.6994 0.0431   -0.0795 0.6994 0.0795   -0.0795 0.675 0.0795   -0.1039 0.675 0.0431 LAYER copter_rotor
+QUAD ld_dark_gray -0.0795 0.6994 0.0795   -0.0431 0.6994 0.1039   -0.0431 0.675 0.1039   -0.0795 0.675 0.0795 LAYER copter_rotor
+QUAD ld_dark_gray -0.0431 0.6994 0.1039   0 0.6994 0.1125   0 0.675 0.1125   -0.0431 0.675 0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 0.15   0 0.675 0.15   0.0574 0.675 0.1386   0.0574 0.6994 0.1386 LAYER copter_rotor
+QUAD ld_dark_gray 0.0574 0.6994 0.1386   0.0574 0.675 0.1386   0.1061 0.675 0.1061   0.1061 0.6994 0.1061 LAYER copter_rotor
+QUAD ld_dark_gray 0.1061 0.6994 0.1061   0.1061 0.675 0.1061   0.1386 0.675 0.0574   0.1386 0.6994 0.0574 LAYER copter_rotor
+QUAD ld_dark_gray 0.1386 0.6994 0.0574   0.1386 0.675 0.0574   0.15 0.675 0   0.15 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.15 0.6994 0   0.15 0.675 0   0.1386 0.675 -0.0574   0.1386 0.6994 -0.0574 LAYER copter_rotor
+QUAD ld_dark_gray 0.1386 0.6994 -0.0574   0.1386 0.675 -0.0574   0.1061 0.675 -0.1061   0.1061 0.6994 -0.1061 LAYER copter_rotor
+QUAD ld_dark_gray 0.1061 0.6994 -0.1061   0.1061 0.675 -0.1061   0.0574 0.675 -0.1386   0.0574 0.6994 -0.1386 LAYER copter_rotor
+QUAD ld_dark_gray 0.0574 0.6994 -0.1386   0.0574 0.675 -0.1386   0 0.675 -0.15   0 0.6994 -0.15 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 -0.15   0 0.675 -0.15   -0.0574 0.675 -0.1386   -0.0574 0.6994 -0.1386 LAYER copter_rotor
+QUAD ld_dark_gray -0.0574 0.6994 -0.1386   -0.0574 0.675 -0.1386   -0.1061 0.675 -0.1061   -0.1061 0.6994 -0.1061 LAYER copter_rotor
+QUAD ld_dark_gray -0.1061 0.6994 -0.1061   -0.1061 0.675 -0.1061   -0.1386 0.675 -0.0574   -0.1386 0.6994 -0.0574 LAYER copter_rotor
+QUAD ld_dark_gray -0.1386 0.6994 -0.0574   -0.1386 0.675 -0.0574   -0.15 0.675 0   -0.15 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.15 0.6994 0   -0.15 0.675 0   -0.1386 0.675 0.0574   -0.1386 0.6994 0.0574 LAYER copter_rotor
+QUAD ld_dark_gray -0.1386 0.6994 0.0574   -0.1386 0.675 0.0574   -0.1061 0.675 0.1061   -0.1061 0.6994 0.1061 LAYER copter_rotor
+QUAD ld_dark_gray -0.1061 0.6994 0.1061   -0.1061 0.675 0.1061   -0.0574 0.675 0.1386   -0.0574 0.6994 0.1386 LAYER copter_rotor
+QUAD ld_dark_gray -0.0574 0.6994 0.1386   -0.0574 0.675 0.1386   0 0.675 0.15   0 0.6994 0.15 LAYER copter_rotor
+QUAD ld_dark_gray 0.1039 0.6994 -0.0431   0.1125 0.6994 0   0.075 0.6994 0   0.0693 0.6994 -0.0287 LAYER copter_rotor
+QUAD ld_dark_gray 0.0795 0.6994 -0.0795   0.1039 0.6994 -0.0431   0.0693 0.6994 -0.0287   0.053 0.6994 -0.053 LAYER copter_rotor
+QUAD ld_dark_gray 0.0431 0.6994 -0.1039   0.0795 0.6994 -0.0795   0.053 0.6994 -0.053   0.0287 0.6994 -0.0693 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 -0.1125   0.0431 0.6994 -0.1039   0.0287 0.6994 -0.0693   0 0.6994 -0.075 LAYER copter_rotor
+QUAD ld_dark_gray -0.0431 0.6994 -0.1039   0 0.6994 -0.1125   0 0.6994 -0.075   -0.0287 0.6994 -0.0693 LAYER copter_rotor
+QUAD ld_dark_gray -0.0795 0.6994 -0.0795   -0.0431 0.6994 -0.1039   -0.0287 0.6994 -0.0693   -0.053 0.6994 -0.053 LAYER copter_rotor
+QUAD ld_dark_gray -0.1039 0.6994 -0.0431   -0.0795 0.6994 -0.0795   -0.053 0.6994 -0.053   -0.0693 0.6994 -0.0287 LAYER copter_rotor
+QUAD ld_dark_gray -0.1125 0.6994 0   -0.1039 0.6994 -0.0431   -0.0693 0.6994 -0.0287   -0.075 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.1039 0.6994 0.0431   -0.1125 0.6994 0   -0.075 0.6994 0   -0.0693 0.6994 0.0287 LAYER copter_rotor
+QUAD ld_dark_gray -0.0795 0.6994 0.0795   -0.1039 0.6994 0.0431   -0.0693 0.6994 0.0287   -0.053 0.6994 0.053 LAYER copter_rotor
+QUAD ld_dark_gray -0.0431 0.6994 0.1039   -0.0795 0.6994 0.0795   -0.053 0.6994 0.053   -0.0287 0.6994 0.0693 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6994 0.1125   -0.0431 0.6994 0.1039   -0.0287 0.6994 0.0693   0 0.6994 0.075 LAYER copter_rotor
+QUAD ld_dark_gray 0.0431 0.6994 0.1039   0 0.6994 0.1125   0 0.6994 0.075   0.0287 0.6994 0.0693 LAYER copter_rotor
+QUAD ld_dark_gray 0.0795 0.6994 0.0795   0.0431 0.6994 0.1039   0.0287 0.6994 0.0693   0.053 0.6994 0.053 LAYER copter_rotor
+QUAD ld_dark_gray 0.1039 0.6994 0.0431   0.0795 0.6994 0.0795   0.053 0.6994 0.053   0.0693 0.6994 0.0287 LAYER copter_rotor
+QUAD ld_dark_gray 0.1125 0.6994 0   0.1039 0.6994 0.0431   0.0693 0.6994 0.0287   0.075 0.6994 0 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6413 0.3   0 0.6994 0.15   0.0574 0.6994 0.1386   0.1148 0.6413 0.2772 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6413 0.2772   0.0574 0.6994 0.1386   0.1061 0.6994 0.1061   0.2121 0.6413 0.2121 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6413 0.2121   0.1061 0.6994 0.1061   0.1386 0.6994 0.0574   0.2772 0.6413 0.1148 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6413 0.1148   0.1386 0.6994 0.0574   0.15 0.6994 0   0.3 0.6413 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.3 0.6413 0   0.15 0.6994 0   0.1386 0.6994 -0.0574   0.2772 0.6413 -0.1148 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6413 -0.1148   0.1386 0.6994 -0.0574   0.1061 0.6994 -0.1061   0.2121 0.6413 -0.2121 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6413 -0.2121   0.1061 0.6994 -0.1061   0.0574 0.6994 -0.1386   0.1148 0.6413 -0.2772 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6413 -0.2772   0.0574 0.6994 -0.1386   0 0.6994 -0.15   0 0.6413 -0.3 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6413 -0.3   0 0.6994 -0.15   -0.0574 0.6994 -0.1386   -0.1148 0.6413 -0.2772 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6413 -0.2772   -0.0574 0.6994 -0.1386   -0.1061 0.6994 -0.1061   -0.2121 0.6413 -0.2121 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6413 -0.2121   -0.1061 0.6994 -0.1061   -0.1386 0.6994 -0.0574   -0.2772 0.6413 -0.1148 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6413 -0.1148   -0.1386 0.6994 -0.0574   -0.15 0.6994 0   -0.3 0.6413 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.3 0.6413 0   -0.15 0.6994 0   -0.1386 0.6994 0.0574   -0.2772 0.6413 0.1148 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6413 0.1148   -0.1386 0.6994 0.0574   -0.1061 0.6994 0.1061   -0.2121 0.6413 0.2121 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6413 0.2121   -0.1061 0.6994 0.1061   -0.0574 0.6994 0.1386   -0.1148 0.6413 0.2772 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6413 0.2772   -0.0574 0.6994 0.1386   0 0.6994 0.15   0 0.6413 0.3 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6413 0.3   0.1148 0.6413 0.2772   0.1435 0.6 0.3465   0 0.6 0.375 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6413 0.2772   0.2121 0.6413 0.2121   0.2652 0.6 0.2652   0.1435 0.6 0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6413 0.2121   0.2772 0.6413 0.1148   0.3465 0.6 0.1435   0.2652 0.6 0.2652 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6413 0.1148   0.3 0.6413 0   0.375 0.6 0   0.3465 0.6 0.1435 LAYER copter_rotor
+QUAD ld_dark_gray 0.3 0.6413 0   0.2772 0.6413 -0.1148   0.3465 0.6 -0.1435   0.375 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6413 -0.1148   0.2121 0.6413 -0.2121   0.2652 0.6 -0.2652   0.3465 0.6 -0.1435 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6413 -0.2121   0.1148 0.6413 -0.2772   0.1435 0.6 -0.3465   0.2652 0.6 -0.2652 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6413 -0.2772   0 0.6413 -0.3   0 0.6 -0.375   0.1435 0.6 -0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6413 -0.3   -0.1148 0.6413 -0.2772   -0.1435 0.6 -0.3465   0 0.6 -0.375 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6413 -0.2772   -0.2121 0.6413 -0.2121   -0.2652 0.6 -0.2652   -0.1435 0.6 -0.3465 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6413 -0.2121   -0.2772 0.6413 -0.1148   -0.3465 0.6 -0.1435   -0.2652 0.6 -0.2652 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6413 -0.1148   -0.3 0.6413 0   -0.375 0.6 0   -0.3465 0.6 -0.1435 LAYER copter_rotor
+QUAD ld_dark_gray -0.3 0.6413 0   -0.2772 0.6413 0.1148   -0.3465 0.6 0.1435   -0.375 0.6 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6413 0.1148   -0.2121 0.6413 0.2121   -0.2652 0.6 0.2652   -0.3465 0.6 0.1435 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6413 0.2121   -0.1148 0.6413 0.2772   -0.1435 0.6 0.3465   -0.2652 0.6 0.2652 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6413 0.2772   0 0.6413 0.3   0 0.6 0.375   -0.1435 0.6 0.3465 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.7181 0.225   0.0861 0.7181 0.2079   0.0431 0.75 0.1039   0 0.75 0.1125 LAYER copter_rotor
+QUAD ld_dark_gray 0.0861 0.7181 0.2079   0.1591 0.7181 0.1591   0.0795 0.75 0.0795   0.0431 0.75 0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0.1591 0.7181 0.1591   0.2079 0.7181 0.0861   0.1039 0.75 0.0431   0.0795 0.75 0.0795 LAYER copter_rotor
+QUAD ld_dark_gray 0.2079 0.7181 0.0861   0.225 0.7181 0   0.1125 0.75 0   0.1039 0.75 0.0431 LAYER copter_rotor
+QUAD ld_dark_gray 0.225 0.7181 0   0.2079 0.7181 -0.0861   0.1039 0.75 -0.0431   0.1125 0.75 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.2079 0.7181 -0.0861   0.1591 0.7181 -0.1591   0.0795 0.75 -0.0795   0.1039 0.75 -0.0431 LAYER copter_rotor
+QUAD ld_dark_gray 0.1591 0.7181 -0.1591   0.0861 0.7181 -0.2079   0.0431 0.75 -0.1039   0.0795 0.75 -0.0795 LAYER copter_rotor
+QUAD ld_dark_gray 0.0861 0.7181 -0.2079   0 0.7181 -0.225   0 0.75 -0.1125   0.0431 0.75 -0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.7181 -0.225   -0.0861 0.7181 -0.2079   -0.0431 0.75 -0.1039   0 0.75 -0.1125 LAYER copter_rotor
+QUAD ld_dark_gray -0.0861 0.7181 -0.2079   -0.1591 0.7181 -0.1591   -0.0795 0.75 -0.0795   -0.0431 0.75 -0.1039 LAYER copter_rotor
+QUAD ld_dark_gray -0.1591 0.7181 -0.1591   -0.2079 0.7181 -0.0861   -0.1039 0.75 -0.0431   -0.0795 0.75 -0.0795 LAYER copter_rotor
+QUAD ld_dark_gray -0.2079 0.7181 -0.0861   -0.225 0.7181 0   -0.1125 0.75 0   -0.1039 0.75 -0.0431 LAYER copter_rotor
+QUAD ld_dark_gray -0.225 0.7181 0   -0.2079 0.7181 0.0861   -0.1039 0.75 0.0431   -0.1125 0.75 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.2079 0.7181 0.0861   -0.1591 0.7181 0.1591   -0.0795 0.75 0.0795   -0.1039 0.75 0.0431 LAYER copter_rotor
+QUAD ld_dark_gray -0.1591 0.7181 0.1591   -0.0861 0.7181 0.2079   -0.0431 0.75 0.1039   -0.0795 0.75 0.0795 LAYER copter_rotor
+QUAD ld_dark_gray -0.0861 0.7181 0.2079   0 0.7181 0.225   0 0.75 0.1125   -0.0431 0.75 0.1039 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.7181 0.225   0 0.6881 0.3   0.1148 0.6881 0.2772   0.0861 0.7181 0.2079 LAYER copter_rotor
+QUAD ld_dark_gray 0.0861 0.7181 0.2079   0.1148 0.6881 0.2772   0.2121 0.6881 0.2121   0.1591 0.7181 0.1591 LAYER copter_rotor
+QUAD ld_dark_gray 0.1591 0.7181 0.1591   0.2121 0.6881 0.2121   0.2772 0.6881 0.1148   0.2079 0.7181 0.0861 LAYER copter_rotor
+QUAD ld_dark_gray 0.2079 0.7181 0.0861   0.2772 0.6881 0.1148   0.3 0.6881 0   0.225 0.7181 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.225 0.7181 0   0.3 0.6881 0   0.2772 0.6881 -0.1148   0.2079 0.7181 -0.0861 LAYER copter_rotor
+QUAD ld_dark_gray 0.2079 0.7181 -0.0861   0.2772 0.6881 -0.1148   0.2121 0.6881 -0.2121   0.1591 0.7181 -0.1591 LAYER copter_rotor
+QUAD ld_dark_gray 0.1591 0.7181 -0.1591   0.2121 0.6881 -0.2121   0.1148 0.6881 -0.2772   0.0861 0.7181 -0.2079 LAYER copter_rotor
+QUAD ld_dark_gray 0.0861 0.7181 -0.2079   0.1148 0.6881 -0.2772   0 0.6881 -0.3   0 0.7181 -0.225 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.7181 -0.225   0 0.6881 -0.3   -0.1148 0.6881 -0.2772   -0.0861 0.7181 -0.2079 LAYER copter_rotor
+QUAD ld_dark_gray -0.0861 0.7181 -0.2079   -0.1148 0.6881 -0.2772   -0.2121 0.6881 -0.2121   -0.1591 0.7181 -0.1591 LAYER copter_rotor
+QUAD ld_dark_gray -0.1591 0.7181 -0.1591   -0.2121 0.6881 -0.2121   -0.2772 0.6881 -0.1148   -0.2079 0.7181 -0.0861 LAYER copter_rotor
+QUAD ld_dark_gray -0.2079 0.7181 -0.0861   -0.2772 0.6881 -0.1148   -0.3 0.6881 0   -0.225 0.7181 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.225 0.7181 0   -0.3 0.6881 0   -0.2772 0.6881 0.1148   -0.2079 0.7181 0.0861 LAYER copter_rotor
+QUAD ld_dark_gray -0.2079 0.7181 0.0861   -0.2772 0.6881 0.1148   -0.2121 0.6881 0.2121   -0.1591 0.7181 0.1591 LAYER copter_rotor
+QUAD ld_dark_gray -0.1591 0.7181 0.1591   -0.2121 0.6881 0.2121   -0.1148 0.6881 0.2772   -0.0861 0.7181 0.2079 LAYER copter_rotor
+QUAD ld_dark_gray -0.0861 0.7181 0.2079   -0.1148 0.6881 0.2772   0 0.6881 0.3   0 0.7181 0.225 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6881 0.3   0 0.645 0.375   0.1435 0.645 0.3465   0.1148 0.6881 0.2772 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6881 0.2772   0.1435 0.645 0.3465   0.2652 0.645 0.2652   0.2121 0.6881 0.2121 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6881 0.2121   0.2652 0.645 0.2652   0.3465 0.645 0.1435   0.2772 0.6881 0.1148 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6881 0.1148   0.3465 0.645 0.1435   0.375 0.645 0   0.3 0.6881 0 LAYER copter_rotor
+QUAD ld_dark_gray 0.3 0.6881 0   0.375 0.645 0   0.3465 0.645 -0.1435   0.2772 0.6881 -0.1148 LAYER copter_rotor
+QUAD ld_dark_gray 0.2772 0.6881 -0.1148   0.3465 0.645 -0.1435   0.2652 0.645 -0.2652   0.2121 0.6881 -0.2121 LAYER copter_rotor
+QUAD ld_dark_gray 0.2121 0.6881 -0.2121   0.2652 0.645 -0.2652   0.1435 0.645 -0.3465   0.1148 0.6881 -0.2772 LAYER copter_rotor
+QUAD ld_dark_gray 0.1148 0.6881 -0.2772   0.1435 0.645 -0.3465   0 0.645 -0.375   0 0.6881 -0.3 LAYER copter_rotor
+QUAD ld_dark_gray 0 0.6881 -0.3   0 0.645 -0.375   -0.1435 0.645 -0.3465   -0.1148 0.6881 -0.2772 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6881 -0.2772   -0.1435 0.645 -0.3465   -0.2652 0.645 -0.2652   -0.2121 0.6881 -0.2121 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6881 -0.2121   -0.2652 0.645 -0.2652   -0.3465 0.645 -0.1435   -0.2772 0.6881 -0.1148 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6881 -0.1148   -0.3465 0.645 -0.1435   -0.375 0.645 0   -0.3 0.6881 0 LAYER copter_rotor
+QUAD ld_dark_gray -0.3 0.6881 0   -0.375 0.645 0   -0.3465 0.645 0.1435   -0.2772 0.6881 0.1148 LAYER copter_rotor
+QUAD ld_dark_gray -0.2772 0.6881 0.1148   -0.3465 0.645 0.1435   -0.2652 0.645 0.2652   -0.2121 0.6881 0.2121 LAYER copter_rotor
+QUAD ld_dark_gray -0.2121 0.6881 0.2121   -0.2652 0.645 0.2652   -0.1435 0.645 0.3465   -0.1148 0.6881 0.2772 LAYER copter_rotor
+QUAD ld_dark_gray -0.1148 0.6881 0.2772   -0.1435 0.645 0.3465   0 0.645 0.375   0 0.6881 0.3 LAYER copter_rotor
+

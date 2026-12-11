@@ -1,0 +1,26 @@
+﻿# Imported from LDraw: RepairRig_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER repairrig_a
+LAYER repairrig_body_front
+LAYER repairrig_body_middle
+LAYER repairrig_body_rear
+LAYER repairrig_body_wheels_front
+LAYER repairrig_body_wheels_rear
+LAYER repairrig_rack
+LAYER repairrig_tank_big
+LAYER repairrig_turret_srm
+
+# --- Preserved External Sub-Model References (9) ---
+REF RepairRig_Body_Rear.tdcad POS 13.3125 0 -13.6875 LAYER repairrig_body_rear
+REF RepairRig_Body_Front.tdcad POS 8.0625 0 12.9375 LAYER repairrig_body_front
+REF RepairRig_Body_Wheels_Rear.tdcad POS 0 0 0 LAYER repairrig_body_wheels_rear
+REF RepairRig_Body_Wheels_Front.tdcad POS 0 0 18 LAYER repairrig_body_wheels_front
+REF RepairRig_body_middle.tdcad POS 2.25 0 4.125 LAYER repairrig_body_middle
+REF RepairRig_Rack.tdcad POS -1.875 1.65 -9.375 LAYER repairrig_rack
+REF RepairRig_Rack.tdcad POS 5.625 1.65 -9.375 LAYER repairrig_rack
+REF RepairRig_Tank_Big.tdcad POS 5.8125 4.35 3.9375 ROT 0 90 0 LAYER repairrig_tank_big
+REF RepairRig_Turret_SRM.tdcad POS 1.3125 3.3 7.875 LAYER repairrig_turret_srm
+

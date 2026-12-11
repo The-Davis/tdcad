@@ -1,0 +1,22 @@
+﻿# Imported from LDraw: Enforcer.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER enforcer
+LAYER enforcer_cannon
+LAYER enforcer_chassis
+LAYER enforcer_tire
+LAYER enforcer_turret
+
+# --- Preserved External Sub-Model References (9) ---
+REF Enforcer_Tire.tdcad POS 0.1875 -0.1875 -7.3125 ROT 0 -90 0 LAYER enforcer_tire
+REF Enforcer_Tire.tdcad POS 2.0625 -0.1875 -6.5625 ROT 0 90 0 LAYER enforcer_tire
+REF Enforcer_Tire.tdcad POS 0.1875 -0.1875 -5.8125 ROT 0 -90 0 LAYER enforcer_tire
+REF Enforcer_Tire.tdcad POS 2.0625 -0.1875 -5.0625 ROT 0 90 0 LAYER enforcer_tire
+REF Enforcer_Tire.tdcad POS 0.1875 -0.1875 -1.3125 ROT 0 -90 0 LAYER enforcer_tire
+REF Enforcer_Tire.tdcad POS 2.0625 -0.1875 -0.5625 ROT 0 90 0 LAYER enforcer_tire
+REF Enforcer_Chassis.tdcad POS 0 0 0 LAYER enforcer_chassis
+REF Enforcer_Turret.tdcad POS 0.5625 2.25 -5.0625 LAYER enforcer_turret
+REF Enforcer_Cannon.tdcad POS 0.375 2.6625 -4.7625 ROT 90 0 0 LAYER enforcer_cannon
+

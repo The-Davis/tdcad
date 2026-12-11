@@ -1,0 +1,16 @@
+﻿# Imported from LDraw: Targe.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER targe
+LAYER targe_chassis
+LAYER targe_door_back
+LAYER targe_gun
+
+# --- Preserved External Sub-Model References (4) ---
+REF Targe_Chassis.tdcad POS 0 0 0 LAYER targe_chassis
+REF Targe_Door_Back.tdcad POS 0.1875 0.825 -10.95 ROT -90 0 -180 LAYER targe_door_back
+REF Targe_Gun.tdcad POS -1.875 1.425 -3.9375 ROT 0 -90 0 LAYER targe_gun
+REF Targe_Gun.tdcad POS 1.875 1.425 -3.9375 ROT 0 90 0 LAYER targe_gun
+

@@ -324,6 +324,187 @@ public class ModelRegistryTests
         Assert.Empty(Directory.GetFiles(buildingsDir, "*.zip", SearchOption.AllDirectories));
     }
 
+    [Fact]
+    public void ModelRegistry_SchemaV2Metadata_AccurateForAllExistingModels()
+    {
+        var reg = ModelRegistry.CreateBuiltInDefault();
+        Assert.Equal(2, reg.SchemaVersion);
+        Assert.Equal(193, reg.Models.Count);
+
+        foreach (var entry in reg.Models)
+        {
+            Assert.NotNull(entry.Metadata);
+            Assert.Equal(entry.Status == "Modernized", entry.Metadata.IsModernized);
+        }
+
+        void Check(string id, bool mod, bool weap, bool destr, bool anim, bool skel, string sourceFmt)
+        {
+            var e = reg.GetById(id);
+            Assert.NotNull(e);
+            Assert.Equal(mod, e!.Metadata.IsModernized);
+            Assert.Equal(weap, e.Metadata.RiggedWithWeapons);
+            Assert.Equal(destr, e.Metadata.RiggedForDestruction);
+            Assert.Equal(anim, e.Metadata.RiggedForAnimation);
+            Assert.Equal(skel, e.Metadata.HasSkeletalRig);
+            Assert.Equal(sourceFmt, e.Metadata.SourceFormat);
+        }
+
+        Check("avenger_battlecruiser",   true,  true,  true,  true,  false, "LDraw");
+        Check("kirov_destroyer",         true,  true,  true,  true,  false, "LDraw");
+        Check("atlas_carrier",           true,  false, false, true,  false, "LDraw");
+        Check("f16_piranha",             true,  true,  true,  true,  false, "LDraw");
+        Check("f09_valkyrie",            true,  true,  true,  true,  false, "LDraw");
+        Check("sabutai_omnifighter",     true,  true,  true,  true,  false, "LDraw");
+        Check("sparrowhawk_interceptor", true,  true,  true,  true,  false, "LDraw");
+        Check("partisan_aa_vehicle",     true,  true,  false, true,  false, "LDraw");
+        Check("arrow_iv_assault_vehicle",true,  true,  false, true,  false, "LDraw");
+        Check("atlas_mw4_mech",          true,  true,  false, true,  false, "LDraw");
+        Check("hre_fighter_pilot",       true,  false, false, true,  true,  "SourceEngine");
+        Check("bt_hetzer",               false, false, false, true,  true,  "SourceEngine");
+        Check("bt_demolisher",           false, false, false, false, false, "SourceEngine");
+        Check("mw5_dire_wolf",           false, false, false, true,  true,  "SourceEngine");
+        Check("zerg_zergling",           false, false, false, true,  true,  "SourceEngine");
+        Check("air_control_tower",       false, false, false, false, false, "LDraw");
+
+        var destructible = reg.FilterByMetadata(riggedForDestruction: true);
+        Assert.Equal(10, destructible.Count);
+        var modernized = reg.FilterByMetadata(isModernized: true);
+        Assert.Equal(15, modernized.Count);
+        var armed = reg.FilterByMetadata(riggedWithWeapons: true);
+        Assert.Equal(13, armed.Count);
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesAllConvertedMinifigVehicles()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(2, reg.SchemaVersion);
+
+        string[] vehicleIds =
+        [
+            "alacorn_tank", "ammo_truck_mc", "aod_bishop_transport", "aod_cizin",
+            "bulldog_tank", "cardinal_transport", "centipede_scout", "chevalier_tank",
+            "condor_hover_tank", "giggins_apc", "glory_heavy_tank", "hadur_support_vehicle",
+            "harasser_hover_platform", "jedgar_hover_tank_lego", "jes_iii_missile_carrier",
+            "long_tom_artillery", "lrm_carrier_lego", "lrm_carrier_mw4",
+            "mars_assault_vehicle", "mobile_hq", "nacon_scout", "pegasus_scout_tank",
+            "pegasus_mwda_hover_tank", "peregrine_vtol", "pilum_heavy_tank",
+            "saracen_hover_tank", "savannah_master", "saxon_apc",
+            "vehicle_service_vehicle", "shandra_acv", "skanda_vtol",
+            "sm1_tank_destroyer", "sortek_assault_craft", "striker_light_tank",
+            "swiftwind_scout_car", "tamerlane_tank", "tokugawa_heavy_tank",
+            "towed_arrow_iv", "von_luckner_tank", "warrior_vtol", "zibler_fast_strike"
+        ];
+
+        foreach (string id in vehicleIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Vehicles/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.01875, entry.CadImportScale, 5);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "partisan_aa_vehicle"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing vehicle model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+
+            string folderDir = Path.GetDirectoryName(absPath)!;
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+            {
+                string refPath = Path.Combine(folderDir, r.Target);
+                Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} for {id}");
+                var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
+                Assert.Empty(subDoc.Diagnostics);
+            }
+        }
+
+        string vehiclesDir = Path.Combine(modelsDir, "Vehicles");
+        Assert.Empty(Directory.GetFiles(vehiclesDir, "LEGO_*.zip", SearchOption.AllDirectories));
+
+        // Verify numbered/custom parts were inlined cleanly and not emitted as standalone .tdcad files
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "AoD_BishopTransport", "41769.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "AoD_BishopTransport", "50746.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "AoD_BishopTransport", "s8.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "GigginsAPC", "43722.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "Hadur", "30536x.dat.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "JESIII", "Slope33.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "Mars", "wheel.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "Nacon_Scout", "npeghole.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "Pegasus_MWDA", "connect6.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "Pilum", "x464.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "LongTomArty", "45729.tdcad")));
+        Assert.False(File.Exists(Path.Combine(vehiclesDir, "ServiceVehicle", "s8.tdcad")));
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesAllJustinRahnGroundVehicles()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(2, reg.SchemaVersion);
+        Assert.Equal(193, reg.Models.Count);
+
+        string[] justinVehicleIds =
+        [
+            "archer_am", "av200_ac", "av400_ac", "av401_ac", "av412_ac", "av423_ac", "av500_ac",
+            "badger_av", "buccaneer_av", "civveh_fire_engine", "mash_ambulance", "mash_ambulance_b",
+            "mash_surgery_truck", "mash_surgery_truck_deployed", "spaceport_patrol_car", "spaceport_patrol_car_open",
+            "dagger_av", "enforcer_ac", "guppy_av", "paladin_ifv", "repair_rig_acv", "tatar_av", "uv10_uv",
+            "bear_mav", "bear_mav_cargo", "bear_mav_apc", "chevalier_apc", "swat_rammer",
+            "ferret_acv", "hammer_htt", "schwert_htt", "spartan_apc",
+            "dasher_av", "falco_ac", "sentinel_ac", "siglio_ac", "skywatcher_aas",
+            "stinger_hht", "targe_apc", "uv20_uv", "wolverine_lht"
+        ];
+
+        foreach (string id in justinVehicleIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Vehicles/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.01875, entry.CadImportScale, 5);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "partisan_aa_vehicle"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing vehicle model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+
+            string folderDir = Path.GetDirectoryName(absPath)!;
+            foreach (string subFile in entry.Submodels)
+                Assert.True(File.Exists(Path.Combine(folderDir, subFile)), $"Missing declared submodel {subFile} for {id}");
+
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+            {
+                string refPath = Path.Combine(folderDir, r.Target);
+                Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} for {id}");
+                var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
+                Assert.Empty(subDoc.Diagnostics);
+            }
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);
