@@ -219,6 +219,7 @@ public class SourceEngineInteropTests
         [
             "citizen_rebel_male",
             "rda_flight_pilot",
+            "hre_fighter_pilot",
             "rda_marine",
             "unsc_fleet_officer",
             "lambda_marine"
@@ -258,8 +259,17 @@ public class SourceEngineInteropTests
             Assert.InRange(scene.TotalBounds.Size.Y, 1.65, 2.05);
             Assert.InRange(scene.TotalBounds.Min.Y, -0.02, 0.02);
 
-            // Rig manifest parses and matches vertex skinning invariants
+            // Rig manifest parses and matches vertex skinning invariants (resolving shared mesh rigs via MESH target)
             string rigPath = Path.ChangeExtension(absTdcad, ".rig.json");
+            if (!File.Exists(rigPath))
+            {
+                var meshEl = doc.Lines.Select(l => l.Element).OfType<MeshElement>().FirstOrDefault();
+                if (meshEl is not null)
+                {
+                    string objPath = Path.GetFullPath(Path.Combine(charDir, meshEl.Target));
+                    rigPath = Path.ChangeExtension(objPath, ".rig.json");
+                }
+            }
             Assert.True(File.Exists(rigPath), $"Missing rig manifest: {rigPath}");
             var rig = JsonSerializer.Deserialize<SourceRigManifest>(File.ReadAllText(rigPath), new JsonSerializerOptions
             {
@@ -397,6 +407,194 @@ public class SourceEngineInteropTests
             Assert.True(scene.Triangles.Count > 5000, $"Expected > 5000 tris for {id}");
             Assert.InRange(scene.TotalBounds.Min.Y, -0.02, 0.02);
         }
+    }
+
+    [Fact]
+    public void FighterPilotVariants_ShareBasicFolderAndHreErasesLetters()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string charsDir = Path.Combine(root, "models", "Characters");
+        string basicDir = Path.Combine(charsDir, "Basic Fighter Pilot");
+        string rdaDir = Path.Combine(charsDir, "RDA Flight Pilot");
+        string hreDir = Path.Combine(charsDir, "HRE Fighter Pilot");
+
+        Assert.True(File.Exists(Path.Combine(basicDir, "FighterPilot.obj")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "FighterPilot.rig.json")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "textures", "mask_glass_mesh.png")));
+        Assert.True(File.Exists(Path.Combine(basicDir, "textures", "blank_transparent.png")));
+
+        // Exclusive variant folders do not duplicate the shared mesh or rig
+        Assert.Empty(Directory.GetFiles(rdaDir, "*.obj"));
+        Assert.Empty(Directory.GetFiles(rdaDir, "*.rig.json"));
+        Assert.Empty(Directory.GetFiles(hreDir, "*.obj"));
+        Assert.Empty(Directory.GetFiles(hreDir, "*.rig.json"));
+
+        var rdaPath = Path.Combine(rdaDir, "RDAFlightPilot.tdcad");
+        var hrePath = Path.Combine(hreDir, "HREFighterPilot.tdcad");
+        var rdaDoc = TdcadParser.Parse(File.ReadAllText(rdaPath), rdaPath);
+        var hreDoc = TdcadParser.Parse(File.ReadAllText(hrePath), hrePath);
+        Assert.Empty(rdaDoc.Diagnostics);
+        Assert.Empty(hreDoc.Diagnostics);
+
+        Assert.Equal("../Basic Fighter Pilot/FighterPilot.obj",
+            rdaDoc.Lines.Select(l => l.Element).OfType<MeshElement>().Single().Target);
+        Assert.Equal("../Basic Fighter Pilot/FighterPilot.obj",
+            hreDoc.Lines.Select(l => l.Element).OfType<MeshElement>().Single().Target);
+
+        var rdaScene = SceneBuilder.Build(rdaDoc);
+        var hreScene = SceneBuilder.Build(hreDoc);
+        Assert.Equal(rdaScene.Triangles.Count, hreScene.Triangles.Count);
+
+        // HRE variant erases all letter decals and replaces RDA emblems with HRE emblems
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_letters"].TexturePath);
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_company_name"].TexturePath);
+        Assert.EndsWith("blank_transparent.png", hreDoc.Materials["mark_rda_back_company_name"].TexturePath);
+        Assert.EndsWith("hre_emblem.png", hreDoc.Materials["mark_rda_emblem"].TexturePath);
+        Assert.EndsWith("hre_back_emblem.png", hreDoc.Materials["mark_rda_back_emblem"].TexturePath);
+        Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_left_patch"].TexturePath);
+        Assert.EndsWith("hre_shoulder_patch.png", hreDoc.Materials["r14_right_patch"].TexturePath);
+
+        // Standing and seated HRE pilot variants stay in sync across all material textures
+        var hreSeatedPath = Path.Combine(hreDir, "HREFighterPilot_Seated.tdcad");
+        var hreSeatedDoc = TdcadParser.Parse(File.ReadAllText(hreSeatedPath), hreSeatedPath);
+        Assert.Empty(hreSeatedDoc.Diagnostics);
+        Assert.Equal(hreDoc.Materials.Count, hreSeatedDoc.Materials.Count);
+        foreach (var (matName, standMat) in hreDoc.Materials)
+        {
+            Assert.True(hreSeatedDoc.Materials.TryGetValue(matName, out var seatMat),
+                $"Missing material '{matName}' in HREFighterPilot_Seated.tdcad");
+            Assert.Equal(standMat.TexturePath, seatMat!.TexturePath);
+            if (!string.IsNullOrWhiteSpace(seatMat.TexturePath))
+                Assert.True(File.Exists(Path.GetFullPath(Path.Combine(hreDir, seatMat.TexturePath))));
+        }
+    }
+
+    [Fact]
+    public void SourceRigPoser_BindPoseIsIdentityAndSeatedPoseValid()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string basicDir = Path.Combine(root, "models", "Characters", "Basic Fighter Pilot");
+        string hreDir = Path.Combine(root, "models", "Characters", "HRE Fighter Pilot");
+        string bindObj = Path.Combine(basicDir, "FighterPilot.obj");
+        string seatedObj = Path.Combine(basicDir, "FighterPilot_Seated.obj");
+        string rigJson = Path.Combine(basicDir, "FighterPilot.rig.json");
+        string seatedTdcad = Path.Combine(hreDir, "HREFighterPilot_Seated.tdcad");
+
+        Assert.True(File.Exists(seatedObj), "Missing FighterPilot_Seated.obj");
+        Assert.True(File.Exists(seatedTdcad), "Missing HREFighterPilot_Seated.tdcad");
+
+        var rig = SourceRigPoser.LoadRig(rigJson);
+        var bindVerts = new List<Vec3>(rig.VertexSkinning.VertexCount);
+        var bindNorms = new List<Vec3>(rig.VertexSkinning.VertexCount);
+        foreach (string line in File.ReadLines(bindObj))
+        {
+            if (line.StartsWith("v ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                bindVerts.Add(new Vec3(
+                    double.Parse(p[1], System.Globalization.CultureInfo.InvariantCulture),
+                    double.Parse(p[2], System.Globalization.CultureInfo.InvariantCulture),
+                    double.Parse(p[3], System.Globalization.CultureInfo.InvariantCulture)));
+            }
+            else if (line.StartsWith("vn ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, System.Globalization.CultureInfo.InvariantCulture is not null ? StringSplitOptions.RemoveEmptyEntries : StringSplitOptions.RemoveEmptyEntries);
+                bindNorms.Add(new Vec3(
+                    double.Parse(p[1], System.Globalization.CultureInfo.InvariantCulture),
+                    double.Parse(p[2], System.Globalization.CultureInfo.InvariantCulture),
+                    double.Parse(p[3], System.Globalization.CultureInfo.InvariantCulture)).Normalized());
+            }
+        }
+
+        Assert.Equal(rig.VertexSkinning.VertexCount, bindVerts.Count);
+
+        // Empty pose must reproduce bind-pose geometry accurately
+        var idResult = SourceRigPoser.EvaluatePose(rig, bindVerts, bindNorms, new SourcePoseSpec());
+        double maxErr = 0;
+        for (int i = 0; i < bindVerts.Count; i++)
+            maxErr = System.Math.Max(maxErr, (idResult.PosedVertices[i] - bindVerts[i]).Length);
+        Assert.True(maxErr < 1e-4, $"Identity pose drift exceeded tolerance: {maxErr}");
+
+        // Seated OBJ matches vertex count and HREFighterPilot_Seated.tdcad builds cleanly
+        int seatedVertCount = File.ReadLines(seatedObj).Count(l => l.StartsWith("v ", StringComparison.Ordinal));
+        Assert.Equal(rig.VertexSkinning.VertexCount, seatedVertCount);
+
+        var seatedDoc = TdcadParser.Parse(File.ReadAllText(seatedTdcad), seatedTdcad);
+        Assert.Empty(seatedDoc.Diagnostics);
+        var seatedScene = SceneBuilder.Build(seatedDoc);
+        Assert.True(seatedScene.Triangles.Count > 30_000);
+    }
+
+    [Fact]
+    public void PiranhaCockpit_UsesPosedHreFighterPilotInsideCanopyBounds()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string piranhaDir = Path.Combine(root, "models", "Aircraft", "F-16 Piranha Superiority Fighter");
+        string pilotPath = Path.Combine(piranhaDir, "Piranha_Pilot.tdcad");
+        string attackPath = Path.Combine(piranhaDir, "Piranha.tdcad");
+        string landedPath = Path.Combine(piranhaDir, "Piranha_A.tdcad");
+
+        var pilotDoc = TdcadParser.Parse(File.ReadAllText(pilotPath), pilotPath);
+        Assert.Empty(pilotDoc.Diagnostics);
+        Assert.False(pilotDoc.Materials.ContainsKey("ld_yellow"), "Legacy LEGO minifigure material should be replaced.");
+        Assert.Contains(
+            pilotDoc.Lines.Select(l => l.Element).OfType<RefElement>(),
+            r => r.Target.EndsWith("HREFighterPilot_Seated.tdcad", StringComparison.OrdinalIgnoreCase));
+
+        var pilotScene = SceneBuilder.Build(pilotDoc);
+        Assert.True(pilotScene.Triangles.Count > 30_000, $"Expected > 30k triangles for HRE pilot, got {pilotScene.Triangles.Count}");
+
+        // Pilot assembly spans cleanly between side consoles and under canopy crown in Piranha_Pilot local space
+        Assert.InRange(pilotScene.TotalBounds.Min.X, -0.46, -0.25);
+        Assert.InRange(pilotScene.TotalBounds.Max.X, 0.25, 0.46);
+        Assert.True(pilotScene.TotalBounds.Min.Y >= 0.0, $"Pilot base dips below cockpit floor: Min.Y={pilotScene.TotalBounds.Min.Y}");
+        Assert.True(pilotScene.TotalBounds.Max.Y < 1.75, $"Pilot helmet exceeds canopy clearance: Max.Y={pilotScene.TotalBounds.Max.Y}");
+
+        // Verify all rebased PNG textures resolved and exist on disk
+        var texturedMats = pilotScene.Materials.Values.Where(m => !string.IsNullOrWhiteSpace(m.TexturePath)).ToList();
+        Assert.NotEmpty(texturedMats);
+        foreach (var mat in texturedMats)
+            Assert.True(File.Exists(mat.TexturePath), $"Missing rebased HRE pilot texture: {mat.TexturePath}");
+
+        // Both Piranha configurations & Film Studio PiranhaFighterRig build cleanly with the HRE pilot
+        var attackDoc = TdcadParser.Parse(File.ReadAllText(attackPath), attackPath);
+        var landedDoc = TdcadParser.Parse(File.ReadAllText(landedPath), landedPath);
+        Assert.Empty(attackDoc.Diagnostics);
+        Assert.Empty(landedDoc.Diagnostics);
+        Assert.True(SceneBuilder.Build(attackDoc).Triangles.Count > 35_000);
+        Assert.True(SceneBuilder.Build(landedDoc).Triangles.Count > 35_000);
+
+        var rig = new PiranhaFighterRig(piranhaDir);
+        Assert.True(rig.Assets.Assets.TryGetValue("piranha_pilot", out var rigPilot));
+        Assert.True(rigPilot!.Triangles.Count > 30_000);
+        Assert.True(rig.Assets.Assets.ContainsKey("piranha_canopy_strut"));
+
+        // Verify sleek lowered bubble canopy geometry sits cleanly over helmet (peak 1.06..1.16m)
+        var canopyAsset = rig.Assets.Assets["piranha_canopy"];
+        double closedCanopyMinY = double.MaxValue, closedCanopyMaxY = double.MinValue;
+        double frontBowMaxY = double.MinValue;
+        foreach (var tri in canopyAsset.Triangles)
+        {
+            foreach (var pLocal in new[] { tri.P0, tri.P1, tri.P2 })
+            {
+                Vec3 pBody = Tdcad.Core.Interop.LDraw.PiranhaBodyBuilder.CanopyHingeLocal + pLocal;
+                closedCanopyMinY = System.Math.Min(closedCanopyMinY, pBody.Y);
+                closedCanopyMaxY = System.Math.Max(closedCanopyMaxY, pBody.Y);
+                if (pBody.Z > -1.05)
+                    frontBowMaxY = System.Math.Max(frontBowMaxY, pBody.Y);
+            }
+        }
+        Assert.InRange(closedCanopyMaxY, 1.06, 1.16);
+        Assert.InRange(frontBowMaxY, 0.85, 1.00);
+        double pilotHelmetTopBodyY = -0.64 + pilotScene.TotalBounds.Max.Y;
+        Assert.True(closedCanopyMaxY > pilotHelmetTopBodyY + 0.06,
+            $"Canopy crown ({closedCanopyMaxY:0.000}m) lacks clearance over helmet ({pilotHelmetTopBodyY:0.000}m)");
     }
 
     private static string? FindWorkspaceRoot()

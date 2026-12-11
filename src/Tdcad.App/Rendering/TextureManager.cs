@@ -83,8 +83,11 @@ public sealed class TextureManager : IDisposable
             GL.PixelStore(PixelStoreParameter.UnpackAlignment, 1);
             GL.TexImage2D(TextureTarget.Texture2D, 0, PixelInternalFormat.Rgba8, w, h, 0, GlPixelFormat.Bgra, PixelType.UnsignedByte, flipped);
             GL.GenerateMipmap(GenerateMipmapTarget.Texture2D);
-            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureWrapS, (int)TextureWrapMode.Repeat);
-            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureWrapT, (int)TextureWrapMode.Repeat);
+            int wrapMode = HasTransparentBorder(flipped, w, h)
+                ? (int)TextureWrapMode.ClampToEdge
+                : (int)TextureWrapMode.Repeat;
+            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureWrapS, wrapMode);
+            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureWrapT, wrapMode);
             GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMinFilter.LinearMipmapLinear);
             GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Linear);
 
@@ -95,6 +98,22 @@ public sealed class TextureManager : IDisposable
         {
             return WhiteTexture;
         }
+    }
+
+    private static bool HasTransparentBorder(byte[] bgraPixels, int w, int h)
+    {
+        if (w <= 0 || h <= 0) return false;
+        for (int x = 0; x < w; x++)
+        {
+            if (bgraPixels[(x * 4) + 3] >= 8) return false;
+            if (bgraPixels[(((h - 1) * w + x) * 4) + 3] >= 8) return false;
+        }
+        for (int y = 0; y < h; y++)
+        {
+            if (bgraPixels[((y * w) * 4) + 3] >= 8) return false;
+            if (bgraPixels[((y * w + (w - 1)) * 4) + 3] >= 8) return false;
+        }
+        return true;
     }
 
     public void ClearCache()

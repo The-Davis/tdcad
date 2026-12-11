@@ -18,11 +18,11 @@ MAT pilot_07 COLOR #FFFFFF ROUGH 0.778 METAL 0.04 TEXTURE "textures/pilot_07.png
 MAT pilot_08 COLOR #FFFFFF ROUGH 0.778 METAL 0.04 TEXTURE "textures/pilot_08.png"
 MAT pilot_09 COLOR #FFFFFF ROUGH 0.778 METAL 0.04 TEXTURE "textures/pilot_09.png"
 MAT pilot_10 COLOR #FFFFFF ROUGH 0.778 METAL 0.04 TEXTURE "textures/pilot_10.png"
-MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mask_glass_mesh.png"
+MAT mask_glass_mesh COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "../Basic Fighter Pilot/textures/mask_glass_mesh.png"
 MAT mask_rubber COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/mask_rubber.png"
 MAT mark_rda_company_name COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/mark_rda_back_company_name.png"
 MAT r14_left_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
 MAT r14_right_patch COLOR #FFFFFF ROUGH 0.72 METAL 0.04 TEXTURE "textures/r14_left_patch.png"
 
 LAYER character_mesh
-MESH "RDAFlightPilot.obj" POS 0 0 0 LAYER character_mesh
+MESH "../Basic Fighter Pilot/FighterPilot.obj" POS 0 0 0 LAYER character_mesh

@@ -48,8 +48,11 @@ public static class PiranhaBodyBuilder
     public static readonly Vec3 BodyWorldPos = new(0.375, 0.0, 0.0);
 
     // Local coordinates of internal pivots & mounts
-    public static readonly Vec3 NoseGearMountLocal = new(0.0, -0.28, 0.92);
-    public static readonly Vec3 CanopyHingeLocal   = new(0.0,  0.66, -3.05);
+    public static readonly Vec3 NoseGearMountLocal            = new(0.0, -0.28,  0.92);
+    public static readonly Vec3 CanopyHingeLocal              = new(0.0,  0.66, -3.05);
+    public const double CanopyOpenAngleDeg                    = -42.0;
+    public static readonly Vec3 CanopyActuatorBaseLocal       = new(0.0,  0.56, -2.74);
+    public static readonly Vec3 CanopyActuatorRoofCanopyLocal = new(0.0,  0.22,  0.56);
 
     private readonly record struct BodyStation(double Z, double HalfW, double TopY, double BotY, double ChineY, double V);
 
@@ -337,9 +340,6 @@ public static class PiranhaBodyBuilder
         // Faceted sapphire EOTS optical diamond prism + glowing cyan laser targeting aperture
         geom.Add(new BoxElement   { Material = "pb_eots_sapphire", Layer = L, Position = new Vec3(0, -0.85, 2.02), Size = new Vec3(0.28, 0.14, 0.34), RotationDeg = new Vec3(18, 0, 0) });
         geom.Add(new BoxElement   { Material = "pb_eots_glow",     Layer = L, Position = new Vec3(0, -0.88, 2.16), Size = new Vec3(0.14, 0.07, 0.08), RotationDeg = new Vec3(18, 0, 0) });
-        // Forward dorsal IRST optical dome right ahead of the windscreen!
-        geom.Add(new CylElement   { Material = "pb_gunmetal",      Layer = L, Position = new Vec3(0,  0.48, -0.05), Radius = 0.11, Length = 0.12, Segments = 14 });
-        geom.Add(new CylElement   { Material = "pb_eots_sapphire", Layer = L, Position = new Vec3(0,  0.54, -0.02), Radius = 0.075, Length = 0.08, Segments = 14 });
 
         // -------------------------------------------------------------------------
         // D. RECESSED HIGH-DETAIL GLASS COCKPIT TUB (MFDs, HUD, HOTAS & EJECTION SEAT!)
@@ -388,16 +388,22 @@ public static class PiranhaBodyBuilder
         geom.Add(new CylElement { Material = "pb_gunmetal", Layer = LCockpit, Position = new Vec3(-0.36, 0.06, -1.38), Radius = 0.024, Length = 0.22, Segments = 10, RotationDeg = new Vec3(-12, 0, 0) });
         geom.Add(new BoxElement { Material = "pb_gunmetal", Layer = LCockpit, Position = new Vec3( 0.36, 0.04, -1.42), Size = new Vec3(0.12, 0.07, 0.14) });
 
-        // Armored Zero-Zero Ejection Seat Frame, Headrest & Yellow/Black Ejection Handles (behind pilot Z = -2.42)
-        geom.Add(new BoxElement { Material = "pb_gunmetal",   Layer = LCockpit, Position = new Vec3(0,  0.14, -2.52), Size = new Vec3(0.56, 1.38, 0.18), RotationDeg = new Vec3(-14, 0, 0) });
-        geom.Add(new BoxElement { Material = "pb_olive_solid",Layer = LCockpit, Position = new Vec3(0,  0.76, -2.62), Size = new Vec3(0.40, 0.36, 0.20), RotationDeg = new Vec3(-10, 0, 0) });
-        geom.Add(new BoxElement { Material = "pb_ochre_trim", Layer = LCockpit, Position = new Vec3(0,  0.96, -2.62), Size = new Vec3(0.28, 0.06, 0.10) }); // Ejection chute header
-        geom.Add(new BoxElement { Material = "pb_titanium",   Layer = LCockpit, Position = new Vec3(-0.24, 0.24, -2.64), Size = new Vec3(0.06, 1.48, 0.06), RotationDeg = new Vec3(-14, 0, 0) });
-        geom.Add(new BoxElement { Material = "pb_titanium",   Layer = LCockpit, Position = new Vec3( 0.24, 0.24, -2.64), Size = new Vec3(0.06, 1.48, 0.06), RotationDeg = new Vec3(-14, 0, 0) });
+        // Armored Zero-Zero Ejection Seat Frame, Headrest & Yellow/Black Ejection Handles (tucked cleanly under sleeker canopy)
+        geom.Add(new BoxElement { Material = "pb_gunmetal",   Layer = LCockpit, Position = new Vec3(0,  0.08, -2.48), Size = new Vec3(0.52, 1.24, 0.16), RotationDeg = new Vec3(-14, 0, 0) });
+        geom.Add(new BoxElement { Material = "pb_olive_solid",Layer = LCockpit, Position = new Vec3(0,  0.66, -2.50), Size = new Vec3(0.36, 0.28, 0.18), RotationDeg = new Vec3(-12, 0, 0) });
+        geom.Add(new BoxElement { Material = "pb_ochre_trim", Layer = LCockpit, Position = new Vec3(0,  0.82, -2.50), Size = new Vec3(0.24, 0.045, 0.09) }); // Ejection chute header
+        geom.Add(new BoxElement { Material = "pb_titanium",   Layer = LCockpit, Position = new Vec3(-0.20, 0.08, -2.54), Size = new Vec3(0.055, 1.16, 0.055), RotationDeg = new Vec3(-14, 0, 0) });
+        geom.Add(new BoxElement { Material = "pb_titanium",   Layer = LCockpit, Position = new Vec3( 0.20, 0.08, -2.54), Size = new Vec3(0.055, 1.16, 0.055), RotationDeg = new Vec3(-14, 0, 0) });
 
-        // Hydraulic Canopy Lift Actuator Strut (visible when parked & rear/main canopy hinged open!)
+        // Hydraulic Canopy Lift Actuator Strut (connects fixed aft fuselage anchor cleanly to opened canopy arch!)
         if (parkedMode)
-            geom.Add(new CylElement { Material = "pb_chrome", Layer = LCockpit, Position = new Vec3(0, 0.88, -2.52), Radius = 0.026, Length = 0.78, Segments = 10, RotationDeg = new Vec3(36, 0, 0) });
+        {
+            Vec3 pBase = CanopyActuatorBaseLocal;
+            Vec3 pTop = CanopyHingeLocal + Mat4.RotationX(CanopyOpenAngleDeg).TransformDirection(CanopyActuatorRoofCanopyLocal);
+            Vec3 d = pTop - pBase;
+            double pitchDeg = System.Math.Atan2(d.Z, d.Y) * 180.0 / System.Math.PI;
+            geom.Add(new CylElement { Material = "pb_chrome", Layer = LCockpit, Position = (pBase + pTop) * 0.5, Radius = 0.024, Length = d.Length, Segments = 10, RotationDeg = new Vec3(pitchDeg, 0, 0) });
+        }
 
         // Fixed Front Windscreen Assembly (stays anchored to fuselage ahead of HUD while main canopy hinges open!)
         AddFixedFrontWindscreen(geom, LCockpit);
@@ -522,8 +528,8 @@ public static class PiranhaBodyBuilder
         // -------------------------------------------------------------------------
         // K. INSTANTIATE ARTICULATED CANOPY, NOSE BAY DOORS & NOSE GEAR SUB-MODEL!
         // -------------------------------------------------------------------------
-        // Canopy rotates around +X at aft hinge (0, +0.66, -3.05): 0 deg = closed, -42 deg = hinged UP open!
-        double canopyAngle = parkedMode ? -42.0 : 0.0;
+        // Canopy rotates around +X at aft hinge (0, +0.66, -3.05): 0 deg = closed, CanopyOpenAngleDeg = hinged UP open!
+        double canopyAngle = parkedMode ? CanopyOpenAngleDeg : 0.0;
         Emit(new RefElement { Target = "#piranha_canopy", Position = CanopyHingeLocal, RotationDeg = new Vec3(canopyAngle, 0, 0), Layer = LCockpit });
 
         // Twin longitudinal clamshell nose-gear bay doors hinged along X = ±0.39, Y = -0.80, Z = +0.08
@@ -571,12 +577,13 @@ public static class PiranhaBodyBuilder
         {
             double t = iz / (double)CanopySegZ; // 0 = front tip (+2.85), 1 = aft hinge (0.00)
             double z = 2.85 * (1.0 - t);
-            double wf = System.Math.Sin(System.Math.PI * System.Math.Pow(t, 0.76));
-            double hf = System.Math.Sin(System.Math.PI * System.Math.Pow(t, 0.70));
-            if (iz == 0 || iz == CanopySegZ) { wf = 0.14; hf = 0.05; }
+            double wf = System.Math.Sin(System.Math.PI * System.Math.Pow(t, 0.78));
+            double hf = System.Math.Sin(System.Math.PI * System.Math.Pow(t, 0.95));
+            if (iz == 0) { wf = 0.0; hf = 0.0; }
+            else if (iz == CanopySegZ) { wf = 0.14; hf = 0.05; }
 
-            double rw = 0.56 * wf;
-            double rh = 0.76 * hf;
+            double rw = 0.54 * wf;
+            double rh = 0.52 * hf;
             double sillDrop = -0.14 * (1.0 - t);
 
             rings[iz] = new Vec3[CanopyArcPts + 1];
@@ -593,16 +600,43 @@ public static class PiranhaBodyBuilder
     {
         for (int ia = 0; ia < CanopyArcPts; ia++)
         {
-            Vec3 mid = (ring[ia] + ring[ia + 1]) * 0.5 + new Vec3(0, 0.012, 0);
+            Vec3 mid = (ring[ia] + ring[ia + 1]) * 0.5 + new Vec3(0, 0.008, 0);
             double len = (ring[ia + 1] - ring[ia]).Length;
             double angZ = System.Math.Atan2(ring[ia + 1].Y - ring[ia].Y, ring[ia + 1].X - ring[ia].X) * 180.0 / System.Math.PI;
-            g.Add(new BoxElement { Material = "pb_gunmetal", Layer = layer, Position = mid, Size = new Vec3(len + 0.02, 0.045, 0.065), RotationDeg = new Vec3(0, 0, angZ) });
+            g.Add(new BoxElement { Material = "pb_gunmetal", Layer = layer, Position = mid, Size = new Vec3(len + 0.015, 0.036, 0.052), RotationDeg = new Vec3(0, 0, angZ) });
+        }
+    }
+
+    private static void EmitConformalSillRail(List<GeometryElement> g, Vec3[][] rings, int startIz, int endIz, string layer)
+    {
+        foreach (int ia in new[] { 0, CanopyArcPts })
+        {
+            for (int iz = startIz; iz < endIz; iz++)
+            {
+                Vec3 p0 = rings[iz][ia];
+                Vec3 p1 = rings[iz + 1][ia];
+                Vec3 mid = (p0 + p1) * 0.5;
+                Vec3 seg = p0 - p1; // +Z direction along sill
+                double len = seg.Length;
+                if (len < 1e-5) continue;
+                Vec3 dir = seg / len;
+                double pitchDeg = System.Math.Asin(-System.Math.Clamp(dir.Y, -1.0, 1.0)) * 180.0 / System.Math.PI;
+                double yawDeg = System.Math.Atan2(dir.X, dir.Z) * 180.0 / System.Math.PI;
+                g.Add(new BoxElement
+                {
+                    Material = "pb_gunmetal",
+                    Layer = layer,
+                    Position = mid,
+                    Size = new Vec3(0.046, 0.052, len + 0.02),
+                    RotationDeg = new Vec3(pitchDeg, yawDeg, 0)
+                });
+            }
         }
     }
 
     /// <summary>
     /// Fixed forward fighter windscreen (stations 0..2) permanently attached to the fuselage over the HUD,
-    /// complete with machined gunmetal windscreen bow arch so the main bubble canopy seals flush against it!
+    /// complete with conformal gunmetal sill rails and windscreen bow arch so the canopy seals flush against it!
     /// </summary>
     private static void AddFixedFrontWindscreen(List<GeometryElement> g, string layer)
     {
@@ -611,18 +645,35 @@ public static class PiranhaBodyBuilder
         {
             for (int ia = 0; ia < CanopyArcPts; ia++)
             {
-                g.Add(new QuadElement
+                if (iz == 0)
                 {
-                    Material = "pb_canopy_glass", Layer = layer,
-                    P1 = rings[iz][ia], P2 = rings[iz][ia + 1],
-                    P3 = rings[iz + 1][ia + 1], P4 = rings[iz + 1][ia]
-                });
+                    g.Add(new TriElement
+                    {
+                        Material = "pb_canopy_glass", Layer = layer,
+                        P1 = rings[0][0], P2 = rings[1][ia + 1], P3 = rings[1][ia]
+                    });
+                }
+                else
+                {
+                    g.Add(new QuadElement
+                    {
+                        Material = "pb_canopy_glass", Layer = layer,
+                        P1 = rings[iz][ia], P2 = rings[iz][ia + 1],
+                        P3 = rings[iz + 1][ia + 1], P4 = rings[iz + 1][ia]
+                    });
+                }
             }
         }
-        // Fixed front windscreen bow arch & lower windscreen coaming rails
+        // Fixed front windscreen bow arch, conformal windscreen coaming rails & joined nose-apex cap
         EmitCanopyArchFrame(g, rings[WindscreenSplitIdx], layer);
-        foreach (double sx in new[] { -0.44, 0.44 })
-            g.Add(new BoxElement { Material = "pb_gunmetal", Layer = layer, Position = CanopyHingeLocal + new Vec3(sx, -0.10, 2.48), Size = new Vec3(0.06, 0.06, 0.68), RotationDeg = new Vec3(3.0, 0, 0) });
+        EmitConformalSillRail(g, rings, 0, WindscreenSplitIdx, layer);
+        g.Add(new BoxElement
+        {
+            Material = "pb_gunmetal",
+            Layer = layer,
+            Position = rings[0][0] + new Vec3(0, 0.002, -0.015),
+            Size = new Vec3(0.068, 0.052, 0.09)
+        });
     }
 
     /// <summary>
@@ -650,10 +701,8 @@ public static class PiranhaBodyBuilder
             }
         }
 
-        // Sleek Gunmetal Canopy Sill Frame Rails (rear moving portion only: Z = 0.08 -> 2.12) & canopy bow arches
-        foreach (double sx in new[] { -0.50, 0.50 })
-            g.Add(new BoxElement { Material = "pb_gunmetal", Layer = layer, Position = new Vec3(sx, -0.04, 1.10), Size = new Vec3(0.055, 0.065, 1.98), RotationDeg = new Vec3(3.0, 0, 0) });
-
+        // Conformal Gunmetal Canopy Sill Frame Rails & canopy bow arches
+        EmitConformalSillRail(g, rings, WindscreenSplitIdx, CanopySegZ, layer);
         EmitCanopyArchFrame(g, rings[WindscreenSplitIdx], layer);
         EmitCanopyArchFrame(g, rings[6], layer);
 

@@ -479,7 +479,7 @@ public sealed class ModelRegistry
                 Status = "Modernized",
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Attack Flight configuration: forward-swept wings folded -30 deg, " +
-                    "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles). " +
+                    "retracted nose/wing landing gear, closed canopy, 4x Hound air-to-air missiles, seated cel-shaded HRE Fighter Pilot). " +
                     "Authored at minifig real-world scale (0.01875 m/LDU = 1:1 meters; 1.0000 m/CAD). " +
                     "Overall length 14.30 m including nose pitot probe (13.84 m fuselage nose-to-afterburner), " +
                     "14.16 m folded wingspan, 5.82 m height. Scale by ~0.2013x to place directly into Avenger/Kirov 0.10 CAD space.",
@@ -510,7 +510,7 @@ public sealed class ModelRegistry
                 Status = "Modernized",
                 LengthNotes =
                     "Avenger-faction carrier superiority fighter (Landed Parasol configuration: forward-swept wings raised to +2 deg parasol, " +
-                    "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg). " +
+                    "extended wing-mounted main gear & dual-wheel nose gear resting level on tarmac, rear canopy hinged open -42 deg, seated cel-shaded HRE Fighter Pilot). " +
                     "Authored 1:1 in real-world meters (14.30 m length, 14.84 m parasol wingspan, 5.33 m parked height).",
                 Submodels =
                 [
@@ -1788,8 +1788,27 @@ public sealed class ModelRegistry
                 ForwardAxis = "+Z",
                 Status = "Imported",
                 LengthNotes =
-                    "High-detail Source Engine human pilot mesh (34,637 tris, 76 bones, 26 PNG textures including helmet visor & EyeRefract eyes) imported from Workshop 3843070079 .gma (models/player/rda/rda_flight_pilot.mdl) at 0.0254 m/unit (1:1 meters). " +
-                    "Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; rig & skin weights stored in RDAFlightPilot.rig.json.",
+                    "High-detail Source Engine human pilot mesh (34,637 tris, 76 bones, including helmet visor & EyeRefract eyes) imported from Workshop 3843070079 .gma (models/player/rda/rda_flight_pilot.mdl) at 0.0254 m/unit (1:1 meters). " +
+                    "Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; shared mesh/rig/visor/normal maps live in Characters/Basic Fighter Pilot/ (FighterPilot.obj, FighterPilot.rig.json).",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hre_fighter_pilot",
+                DisplayName = "HRE Fighter Pilot",
+                Role = "Human Aerospace Pilot (HRE Cel-Shaded)",
+                RelativeModelPath = "Characters/HRE Fighter Pilot/HREFighterPilot.tdcad",
+                ScaleClass = ModelScaleClass.RealWorldMeters,
+                CanonicalLengthMeters = 0.440,
+                HullLengthMeters = 0.440,
+                RawLduLength = null,
+                CadImportScale = 1.0,
+                CadDimensions = new ModelDimensions3D(1.301, 1.880, 0.440),
+                ForwardAxis = "+Z",
+                Status = "Modernized",
+                LengthNotes =
+                    "Cel-shaded HRE fighter pilot variant sharing FighterPilot.obj & FighterPilot.rig.json from Characters/Basic Fighter Pilot/ (34,637 tris, 76 bones, 1:1 meters). " +
+                    "Stands 1.880 m tall x 1.301 m arm span x 0.440 m depth; all letter/company markings erased and RDA emblems replaced by HRE emblem across helmet, chest collar, back, and shoulders.",
                 Submodels = []
             },
             new ModelRegistryEntry
