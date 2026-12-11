@@ -2,7 +2,7 @@ namespace Tdcad.Core.Interop.LDraw;
 
 /// <summary>
 /// Procedural RGBA PNG texture generator for the modernized **SPR-H5 Sparrowhawk Interceptor**
-/// (`models/Aircraft/Sparrowhawk/textures`) and reusable Inner Sphere aerospace laser weapons
+/// (`models/Aerospace/Fighters/Sparrowhawk/textures`) and reusable Inner Sphere aerospace laser weapons
 /// (`models/Weapons/textures/weapon_is_laser_metal.png`).
 /// Features brushed bare-metal aluminum/titanium panels, red-and-white checkerboard squadron
 /// markings, `"AS 404"` forward boom stencils, intake compressor blades, avionics, and tire treads.

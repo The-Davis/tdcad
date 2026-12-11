@@ -22,7 +22,7 @@ public sealed record SabutaiBuildReport(
 ///  - Articulated semi-transparent teardrop bubble canopy over a glowing MFD/HUD cockpit &amp; seated pilot
 ///  - Folding ventral stabilizer fins (deployed `±20°` in flight, folded flush up `±102°` when parked/stowed)
 ///  - Retractable tricycle landing gear with recessed zinc-chromate bays &amp; hinged bay doors (`Y = -1.90 m` level tarmac)
-///  - Reuses 5 shared modular aerospace weapons/ordnance in `models/Weapons/` via relative `REF ../../Weapons/*.tdcad`
+///  - Reuses 5 shared modular aerospace weapons/ordnance in `models/Weapons/` via relative `REF ../../../Weapons/*.tdcad`
 ///  - Generates 4 distinct color variants (`clanred` default + Landed, `clanteal`, `jadefalcon`, `stealth`).
 /// </summary>
 public static class SabutaiBuilder

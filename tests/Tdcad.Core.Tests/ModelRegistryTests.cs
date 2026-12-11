@@ -69,8 +69,8 @@ public class ModelRegistryTests
 
         Assert.StartsWith("Starships/", avenger.RelativeModelPath);
         Assert.StartsWith("Starships/", kirov.RelativeModelPath);
-        Assert.StartsWith("Aircraft/", piranha.RelativeModelPath);
-        Assert.StartsWith("Aircraft/", piranhaLanded.RelativeModelPath);
+        Assert.StartsWith("Aerospace/Fighters/", piranha.RelativeModelPath);
+        Assert.StartsWith("Aerospace/Fighters/", piranhaLanded.RelativeModelPath);
         Assert.StartsWith("Vehicles/", partisan.RelativeModelPath);
         Assert.StartsWith("Vehicles/", arrow4.RelativeModelPath);
         Assert.StartsWith("Mechs/", atlas.RelativeModelPath);
@@ -121,7 +121,7 @@ public class ModelRegistryTests
             Assert.NotNull(entry);
             Assert.Equal(expectedStatus, entry!.Status);
             Assert.Equal(ModelScaleClass.MinifigAircraft, entry.ScaleClass);
-            Assert.StartsWith("Aircraft/", entry.RelativeModelPath);
+            Assert.StartsWith("Aerospace/Fighters/", entry.RelativeModelPath);
             Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
             Assert.Equal(1.0, reg.GetRelativeScaleFactor(acId, "f16_piranha"), 3);
 
@@ -134,9 +134,9 @@ public class ModelRegistryTests
         }
 
         // Verify inlined custom parts in Cheetah & Sholagar were inlined cleanly and not emitted as standalone .tdcad files
-        Assert.False(File.Exists(Path.Combine(modelsDir, "Aircraft", "Cheetah", "4284xx.tdcad")));
-        Assert.False(File.Exists(Path.Combine(modelsDir, "Aircraft", "Cheetah", "4594xx.tdcad")));
-        Assert.False(File.Exists(Path.Combine(modelsDir, "Aircraft", "Sholagar", "41883.tdcad")));
+        Assert.False(File.Exists(Path.Combine(modelsDir, "Aerospace", "Fighters", "Cheetah", "4284xx.tdcad")));
+        Assert.False(File.Exists(Path.Combine(modelsDir, "Aerospace", "Fighters", "Cheetah", "4594xx.tdcad")));
+        Assert.False(File.Exists(Path.Combine(modelsDir, "Aerospace", "Fighters", "Sholagar", "41883.tdcad")));
 
         // Verify all 5 starships match Avenger scale (~1.000x relative) and preserve external sub-model REFs
         var expectedSubmodelRefs = new (string Id, int ExpectedRootRefs, string ExpectedStatus)[]
@@ -574,6 +574,39 @@ public class ModelRegistryTests
             var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
             Assert.Empty(doc.Diagnostics);
         }
+
+        string[] bomberIds = ["blodkorv", "blodkorv_b", "blodkorv_c", "blodkorv_d"];
+        foreach (string id in bomberIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Aerospace/Bombers/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.01875, entry.CadImportScale, 5);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "f16_piranha"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing bomber model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+
+            string folderDir = Path.GetDirectoryName(absPath)!;
+            foreach (string subFile in entry.Submodels)
+                Assert.True(File.Exists(Path.Combine(folderDir, subFile)), $"Missing declared submodel {subFile} for {id}");
+
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+            {
+                string refPath = Path.Combine(folderDir, r.Target);
+                Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} for {id}");
+                var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
+                Assert.Empty(subDoc.Diagnostics);
+            }
+        }
     }
 
     [Fact]
@@ -607,7 +640,7 @@ public class ModelRegistryTests
             "aeneas_flagship", "allegiance_flagship", "eagle_mk2_heavy_destroyer", "judicator_mk2_flagship",
             "liberator_carrier", "minerva_destroyer", "monarch_flagship", "nechushtan_flagship",
             "phalanx_mk2_cruiser", "scipio_destroyer", "thyrsus_flagship", "victory_flagship",
-            "avalon_flagship", "blodkorv", "blodkorv_b", "blodkorv_c", "blodkorv_d",
+            "avalon_flagship",
             "hammerhead_frigate", "sphynx_destroyer",
             "iron_hand_flagship", "methuselah_colony_ship"
         ];
@@ -661,6 +694,39 @@ public class ModelRegistryTests
             Assert.True(File.Exists(absPath), $"Missing starship model {id}: {absPath}");
             var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
             Assert.Empty(doc.Diagnostics);
+        }
+
+        string[] bomberIds = ["blodkorv", "blodkorv_b", "blodkorv_c", "blodkorv_d"];
+        foreach (string id in bomberIds)
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+            Assert.StartsWith("Aerospace/Bombers/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.01875, entry.CadImportScale, 5);
+            Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "f16_piranha"), 3);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing bomber model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+
+            string folderDir = Path.GetDirectoryName(absPath)!;
+            foreach (string subFile in entry.Submodels)
+                Assert.True(File.Exists(Path.Combine(folderDir, subFile)), $"Missing declared submodel {subFile} for {id}");
+
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+            {
+                string refPath = Path.Combine(folderDir, r.Target);
+                Assert.True(File.Exists(refPath), $"Missing REF target {r.Target} for {id}");
+                var subDoc = TdcadParser.Parse(File.ReadAllText(refPath), refPath);
+                Assert.Empty(subDoc.Diagnostics);
+            }
         }
     }
 
