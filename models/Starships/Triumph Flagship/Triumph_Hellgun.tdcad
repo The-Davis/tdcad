@@ -1,0 +1,1088 @@
+﻿# Imported from LDraw: Triumph_Hellgun.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER triumph_hellgun
+
+# --- Sub-model / Layer: triumph_hellgun (8 joined blocks, 1068 detail faces) ---
+BOX ld_yellow POS 0 -5.2 0 SIZE 2 0.8 2 LAYER triumph_hellgun
+BOX ld_yellow POS 0 -3.4 -1.4 SIZE 2 2 0.8 LAYER triumph_hellgun
+BOX ld_yellow POS 0 -3.4 1.4 SIZE 2 2 0.8 LAYER triumph_hellgun
+BOX ld_black POS 0 -2.6728 -0.1895 SIZE 0.2 0.4544 0.2211 LAYER triumph_hellgun
+BOX ld_black POS -2.2 -3.4 0 SIZE 0.8 2 2 LAYER triumph_hellgun
+BOX ld_black POS 2.2 -3.4 0 SIZE 0.8 2 2 LAYER triumph_hellgun
+BOX ld_black POS 0 -0.4 0 SIZE 4 0.8 4 LAYER triumph_hellgun
+BOX ld_yellow POS 0 -0.2728 -0.1895 SIZE 0.2 0.4544 0.2211 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.2 -3 6.6   -3.3531 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.3531 -3.0304 6.6   -3.4828 -3.1172 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.4828 -3.1172 6.6   -3.5696 -3.2469 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.5696 -3.2469 6.6   -3.6 -3.4 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.6 -3.4 6.6   -3.5696 -3.5531 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.5696 -3.5531 6.6   -3.4828 -3.6828 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.4828 -3.6828 6.6   -3.3531 -3.7696 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.3531 -3.7696 6.6   -3.2 -3.8 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.2 -3.8 6.6   -3.0469 -3.7696 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.0469 -3.7696 6.6   -2.9172 -3.6828 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -2.9172 -3.6828 6.6   -2.8304 -3.5531 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -2.8304 -3.5531 6.6   -2.8 -3.4 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -2.8 -3.4 6.6   -2.8304 -3.2469 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -2.8304 -3.2469 6.6   -2.9172 -3.1172 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -2.9172 -3.1172 6.6   -3.0469 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 6.6   -3.0469 -3.0304 6.6   -3.2 -3 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.2 -3 -1.4   -3.3531 -3.0304 -1.4   -3.3531 -3.0304 6.6   -3.2 -3 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.3531 -3.0304 -1.4   -3.4828 -3.1172 -1.4   -3.4828 -3.1172 6.6   -3.3531 -3.0304 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.4828 -3.1172 -1.4   -3.5696 -3.2469 -1.4   -3.5696 -3.2469 6.6   -3.4828 -3.1172 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.5696 -3.2469 -1.4   -3.6 -3.4 -1.4   -3.6 -3.4 6.6   -3.5696 -3.2469 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.6 -3.4 -1.4   -3.5696 -3.5531 -1.4   -3.5696 -3.5531 6.6   -3.6 -3.4 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.5696 -3.5531 -1.4   -3.4828 -3.6828 -1.4   -3.4828 -3.6828 6.6   -3.5696 -3.5531 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.4828 -3.6828 -1.4   -3.3531 -3.7696 -1.4   -3.3531 -3.7696 6.6   -3.4828 -3.6828 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.3531 -3.7696 -1.4   -3.2 -3.8 -1.4   -3.2 -3.8 6.6   -3.3531 -3.7696 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.2 -3.8 -1.4   -3.0469 -3.7696 -1.4   -3.0469 -3.7696 6.6   -3.2 -3.8 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.0469 -3.7696 -1.4   -2.9172 -3.6828 -1.4   -2.9172 -3.6828 6.6   -3.0469 -3.7696 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -2.9172 -3.6828 -1.4   -2.8304 -3.5531 -1.4   -2.8304 -3.5531 6.6   -2.9172 -3.6828 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -2.8304 -3.5531 -1.4   -2.8 -3.4 -1.4   -2.8 -3.4 6.6   -2.8304 -3.5531 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -2.8 -3.4 -1.4   -2.8304 -3.2469 -1.4   -2.8304 -3.2469 6.6   -2.8 -3.4 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -2.8304 -3.2469 -1.4   -2.9172 -3.1172 -1.4   -2.9172 -3.1172 6.6   -2.8304 -3.2469 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -2.9172 -3.1172 -1.4   -3.0469 -3.0304 -1.4   -3.0469 -3.0304 6.6   -2.9172 -3.1172 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray -3.0469 -3.0304 -1.4   -3.2 -3 -1.4   -3.2 -3 6.6   -3.0469 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.2 -3.8 -1.4   -3.3531 -3.7696 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.3531 -3.7696 -1.4   -3.4828 -3.6828 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.4828 -3.6828 -1.4   -3.5696 -3.5531 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.5696 -3.5531 -1.4   -3.6 -3.4 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.6 -3.4 -1.4   -3.5696 -3.2469 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.5696 -3.2469 -1.4   -3.4828 -3.1172 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.4828 -3.1172 -1.4   -3.3531 -3.0304 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.3531 -3.0304 -1.4   -3.2 -3 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.2 -3 -1.4   -3.0469 -3.0304 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.0469 -3.0304 -1.4   -2.9172 -3.1172 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -2.9172 -3.1172 -1.4   -2.8304 -3.2469 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -2.8304 -3.2469 -1.4   -2.8 -3.4 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -2.8 -3.4 -1.4   -2.8304 -3.5531 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -2.8304 -3.5531 -1.4   -2.9172 -3.6828 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -2.9172 -3.6828 -1.4   -3.0469 -3.7696 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray -3.2 -3.4 -1.4   -3.0469 -3.7696 -1.4   -3.2 -3.8 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.2 -3 6.6   3.0469 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.0469 -3.0304 6.6   2.9172 -3.1172 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   2.9172 -3.1172 6.6   2.8304 -3.2469 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   2.8304 -3.2469 6.6   2.8 -3.4 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   2.8 -3.4 6.6   2.8304 -3.5531 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   2.8304 -3.5531 6.6   2.9172 -3.6828 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   2.9172 -3.6828 6.6   3.0469 -3.7696 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.0469 -3.7696 6.6   3.2 -3.8 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.2 -3.8 6.6   3.3531 -3.7696 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.3531 -3.7696 6.6   3.4828 -3.6828 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.4828 -3.6828 6.6   3.5696 -3.5531 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.5696 -3.5531 6.6   3.6 -3.4 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.6 -3.4 6.6   3.5696 -3.2469 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.5696 -3.2469 6.6   3.4828 -3.1172 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.4828 -3.1172 6.6   3.3531 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 6.6   3.3531 -3.0304 6.6   3.2 -3 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.2 -3 -1.4   3.0469 -3.0304 -1.4   3.0469 -3.0304 6.6   3.2 -3 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.0469 -3.0304 -1.4   2.9172 -3.1172 -1.4   2.9172 -3.1172 6.6   3.0469 -3.0304 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 2.9172 -3.1172 -1.4   2.8304 -3.2469 -1.4   2.8304 -3.2469 6.6   2.9172 -3.1172 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 2.8304 -3.2469 -1.4   2.8 -3.4 -1.4   2.8 -3.4 6.6   2.8304 -3.2469 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 2.8 -3.4 -1.4   2.8304 -3.5531 -1.4   2.8304 -3.5531 6.6   2.8 -3.4 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 2.8304 -3.5531 -1.4   2.9172 -3.6828 -1.4   2.9172 -3.6828 6.6   2.8304 -3.5531 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 2.9172 -3.6828 -1.4   3.0469 -3.7696 -1.4   3.0469 -3.7696 6.6   2.9172 -3.6828 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.0469 -3.7696 -1.4   3.2 -3.8 -1.4   3.2 -3.8 6.6   3.0469 -3.7696 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.2 -3.8 -1.4   3.3531 -3.7696 -1.4   3.3531 -3.7696 6.6   3.2 -3.8 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.3531 -3.7696 -1.4   3.4828 -3.6828 -1.4   3.4828 -3.6828 6.6   3.3531 -3.7696 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.4828 -3.6828 -1.4   3.5696 -3.5531 -1.4   3.5696 -3.5531 6.6   3.4828 -3.6828 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.5696 -3.5531 -1.4   3.6 -3.4 -1.4   3.6 -3.4 6.6   3.5696 -3.5531 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.6 -3.4 -1.4   3.5696 -3.2469 -1.4   3.5696 -3.2469 6.6   3.6 -3.4 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.5696 -3.2469 -1.4   3.4828 -3.1172 -1.4   3.4828 -3.1172 6.6   3.5696 -3.2469 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.4828 -3.1172 -1.4   3.3531 -3.0304 -1.4   3.3531 -3.0304 6.6   3.4828 -3.1172 6.6 LAYER triumph_hellgun
+QUAD ld_dark_gray 3.3531 -3.0304 -1.4   3.2 -3 -1.4   3.2 -3 6.6   3.3531 -3.0304 6.6 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.2 -3.8 -1.4   3.0469 -3.7696 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.0469 -3.7696 -1.4   2.9172 -3.6828 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   2.9172 -3.6828 -1.4   2.8304 -3.5531 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   2.8304 -3.5531 -1.4   2.8 -3.4 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   2.8 -3.4 -1.4   2.8304 -3.2469 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   2.8304 -3.2469 -1.4   2.9172 -3.1172 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   2.9172 -3.1172 -1.4   3.0469 -3.0304 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.0469 -3.0304 -1.4   3.2 -3 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.2 -3 -1.4   3.3531 -3.0304 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.3531 -3.0304 -1.4   3.4828 -3.1172 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.4828 -3.1172 -1.4   3.5696 -3.2469 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.5696 -3.2469 -1.4   3.6 -3.4 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.6 -3.4 -1.4   3.5696 -3.5531 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.5696 -3.5531 -1.4   3.4828 -3.6828 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.4828 -3.6828 -1.4   3.3531 -3.7696 -1.4 LAYER triumph_hellgun
+TRI ld_dark_gray 3.2 -3.4 -1.4   3.3531 -3.7696 -1.4   3.2 -3.8 -1.4 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.7062 4.6   -4 -3.4 4.6   -3.8 -3.4 4.6   -3.7543 -3.6296 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -3.9657 4.6   -3.9391 -3.7062 4.6   -3.7543 -3.6296 4.6   -3.6243 -3.8243 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -4.1391 4.6   -3.7657 -3.9657 4.6   -3.6243 -3.8243 4.6   -3.4296 -3.9543 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4.2 4.6   -3.5062 -4.1391 4.6   -3.4296 -3.9543 4.6   -3.2 -4 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -4.1391 4.6   -3.2 -4.2 4.6   -3.2 -4 4.6   -2.9704 -3.9543 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -3.9657 4.6   -2.8938 -4.1391 4.6   -2.9704 -3.9543 4.6   -2.7757 -3.8243 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.7062 4.6   -2.6343 -3.9657 4.6   -2.7757 -3.8243 4.6   -2.6457 -3.6296 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.4 -3.4 4.6   -2.4609 -3.7062 4.6   -2.6457 -3.6296 4.6   -2.6 -3.4 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.0938 4.6   -2.4 -3.4 4.6   -2.6 -3.4 4.6   -2.6457 -3.1704 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -2.8343 4.6   -2.4609 -3.0938 4.6   -2.6457 -3.1704 4.6   -2.7757 -2.9757 4.6 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -2.6609 4.6   -2.6343 -2.8343 4.6   -2.7757 -2.9757 4.6   -2.9704 -2.8457 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.6 4.6   -2.8938 -2.6609 4.6   -2.9704 -2.8457 4.6   -3.2 -2.8 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -2.6609 4.6   -3.2 -2.6 4.6   -3.2 -2.8 4.6   -3.4296 -2.8457 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -2.8343 4.6   -3.5062 -2.6609 4.6   -3.4296 -2.8457 4.6   -3.6243 -2.9757 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.0938 4.6   -3.7657 -2.8343 4.6   -3.6243 -2.9757 4.6   -3.7543 -3.1704 4.6 LAYER triumph_hellgun
+QUAD ld_black -4 -3.4 4.6   -3.9391 -3.0938 4.6   -3.7543 -3.1704 4.6   -3.8 -3.4 4.6 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.6 4.6   -3.5062 -2.6609 4.6   -3.5062 -2.6609 5.1   -3.2 -2.6 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -2.6609 4.6   -3.7657 -2.8343 4.6   -3.7657 -2.8343 5.1   -3.5062 -2.6609 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -2.8343 4.6   -3.9391 -3.0938 4.6   -3.9391 -3.0938 5.1   -3.7657 -2.8343 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.0938 4.6   -4 -3.4 4.6   -4 -3.4 5.1   -3.9391 -3.0938 5.1 LAYER triumph_hellgun
+QUAD ld_black -4 -3.4 4.6   -3.9391 -3.7062 4.6   -3.9391 -3.7062 5.1   -4 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.7062 4.6   -3.7657 -3.9657 4.6   -3.7657 -3.9657 5.1   -3.9391 -3.7062 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -3.9657 4.6   -3.5062 -4.1391 4.6   -3.5062 -4.1391 5.1   -3.7657 -3.9657 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -4.1391 4.6   -3.2 -4.2 4.6   -3.2 -4.2 5.1   -3.5062 -4.1391 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4.2 4.6   -2.8938 -4.1391 4.6   -2.8938 -4.1391 5.1   -3.2 -4.2 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -4.1391 4.6   -2.6343 -3.9657 4.6   -2.6343 -3.9657 5.1   -2.8938 -4.1391 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -3.9657 4.6   -2.4609 -3.7062 4.6   -2.4609 -3.7062 5.1   -2.6343 -3.9657 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.7062 4.6   -2.4 -3.4 4.6   -2.4 -3.4 5.1   -2.4609 -3.7062 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4 -3.4 4.6   -2.4609 -3.0938 4.6   -2.4609 -3.0938 5.1   -2.4 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.0938 4.6   -2.6343 -2.8343 4.6   -2.6343 -2.8343 5.1   -2.4609 -3.0938 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -2.8343 4.6   -2.8938 -2.6609 4.6   -2.8938 -2.6609 5.1   -2.6343 -2.8343 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -2.6609 4.6   -3.2 -2.6 4.6   -3.2 -2.6 5.1   -2.8938 -2.6609 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4 5.1   -3.2 -4 4.6   -3.4296 -3.9543 4.6   -3.4296 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -3.9543 5.1   -3.4296 -3.9543 4.6   -3.6243 -3.8243 4.6   -3.6243 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -3.8243 5.1   -3.6243 -3.8243 4.6   -3.7543 -3.6296 4.6   -3.7543 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.6296 5.1   -3.7543 -3.6296 4.6   -3.8 -3.4 4.6   -3.8 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.8 -3.4 5.1   -3.8 -3.4 4.6   -3.7543 -3.1704 4.6   -3.7543 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.1704 5.1   -3.7543 -3.1704 4.6   -3.6243 -2.9757 4.6   -3.6243 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -2.9757 5.1   -3.6243 -2.9757 4.6   -3.4296 -2.8457 4.6   -3.4296 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -2.8457 5.1   -3.4296 -2.8457 4.6   -3.2 -2.8 4.6   -3.2 -2.8 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.8 5.1   -3.2 -2.8 4.6   -2.9704 -2.8457 4.6   -2.9704 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -2.8457 5.1   -2.9704 -2.8457 4.6   -2.7757 -2.9757 4.6   -2.7757 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -2.9757 5.1   -2.7757 -2.9757 4.6   -2.6457 -3.1704 4.6   -2.6457 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.1704 5.1   -2.6457 -3.1704 4.6   -2.6 -3.4 4.6   -2.6 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6 -3.4 5.1   -2.6 -3.4 4.6   -2.6457 -3.6296 4.6   -2.6457 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.6296 5.1   -2.6457 -3.6296 4.6   -2.7757 -3.8243 4.6   -2.7757 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -3.8243 5.1   -2.7757 -3.8243 4.6   -2.9704 -3.9543 4.6   -2.9704 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -3.9543 5.1   -2.9704 -3.9543 4.6   -3.2 -4 4.6   -3.2 -4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.8 5.1   -3.2 -2.8 5.2   -3.4296 -2.8457 5.2   -3.4296 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -2.8457 5.1   -3.4296 -2.8457 5.2   -3.6243 -2.9757 5.2   -3.6243 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -2.9757 5.1   -3.6243 -2.9757 5.2   -3.7543 -3.1704 5.2   -3.7543 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.1704 5.1   -3.7543 -3.1704 5.2   -3.8 -3.4 5.2   -3.8 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.8 -3.4 5.1   -3.8 -3.4 5.2   -3.7543 -3.6296 5.2   -3.7543 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.6296 5.1   -3.7543 -3.6296 5.2   -3.6243 -3.8243 5.2   -3.6243 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -3.8243 5.1   -3.6243 -3.8243 5.2   -3.4296 -3.9543 5.2   -3.4296 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -3.9543 5.1   -3.4296 -3.9543 5.2   -3.2 -4 5.2   -3.2 -4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4 5.1   -3.2 -4 5.2   -2.9704 -3.9543 5.2   -2.9704 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -3.9543 5.1   -2.9704 -3.9543 5.2   -2.7757 -3.8243 5.2   -2.7757 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -3.8243 5.1   -2.7757 -3.8243 5.2   -2.6457 -3.6296 5.2   -2.6457 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.6296 5.1   -2.6457 -3.6296 5.2   -2.6 -3.4 5.2   -2.6 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6 -3.4 5.1   -2.6 -3.4 5.2   -2.6457 -3.1704 5.2   -2.6457 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.1704 5.1   -2.6457 -3.1704 5.2   -2.7757 -2.9757 5.2   -2.7757 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -2.9757 5.1   -2.7757 -2.9757 5.2   -2.9704 -2.8457 5.2   -2.9704 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -2.8457 5.1   -2.9704 -2.8457 5.2   -3.2 -2.8 5.2   -3.2 -2.8 5.1 LAYER triumph_hellgun
+TRI ld_black -3.4296 -2.8457 5.8   -3.6243 -2.9757 5.8   -3.7543 -3.1704 5.8 LAYER triumph_hellgun
+TRI ld_black -3.7543 -3.6296 5.8   -3.6243 -3.8243 5.8   -3.4296 -3.9543 5.8 LAYER triumph_hellgun
+TRI ld_black -2.9704 -3.9543 5.8   -2.7757 -3.8243 5.8   -2.6457 -3.6296 5.8 LAYER triumph_hellgun
+TRI ld_black -2.6457 -3.1704 5.8   -2.7757 -2.9757 5.8   -2.9704 -2.8457 5.8 LAYER triumph_hellgun
+TRI ld_black -3.4296 -2.8457 5.8   -3.7543 -3.1704 5.8   -3.45 -3.15 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.45 -3.15 5.8   -3.4 -3 5.8   -3.4 -2.8398 5.8   -3.4296 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.2 5.8   -3.45 -3.15 5.8   -3.7543 -3.1704 5.8   -3.7602 -3.2 5.8 LAYER triumph_hellgun
+TRI ld_black -3.45 -3.65 5.8   -3.7543 -3.6296 5.8   -3.4296 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.45 -3.65 5.8   -3.6 -3.6 5.8   -3.7602 -3.6 5.8   -3.7543 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3.9602 5.8   -3.4 -3.8 5.8   -3.45 -3.65 5.8   -3.4296 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black -3 -3.8 5.8   -3 -3.9602 5.8   -2.9704 -3.9543 5.8   -2.95 -3.65 5.8 LAYER triumph_hellgun
+TRI ld_black -2.9704 -3.9543 5.8   -2.6457 -3.6296 5.8   -2.95 -3.65 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.6296 5.8   -2.6398 -3.6 5.8   -2.8 -3.6 5.8   -2.95 -3.65 5.8 LAYER triumph_hellgun
+TRI ld_black -2.6457 -3.1704 5.8   -2.9704 -2.8457 5.8   -2.95 -3.15 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.6398 -3.2 5.8   -2.6457 -3.1704 5.8   -2.95 -3.15 5.8   -2.8 -3.2 5.8 LAYER triumph_hellgun
+QUAD ld_black -3 -3 5.8   -2.95 -3.15 5.8   -2.9704 -2.8457 5.8   -3 -2.8398 5.8 LAYER triumph_hellgun
+TRI ld_black -2.9704 -2.8457 5.2   -2.7757 -2.9757 5.2   -2.6457 -3.1704 5.2 LAYER triumph_hellgun
+TRI ld_black -2.6457 -3.6296 5.2   -2.7757 -3.8243 5.2   -2.9704 -3.9543 5.2 LAYER triumph_hellgun
+TRI ld_black -3.4296 -3.9543 5.2   -3.6243 -3.8243 5.2   -3.7543 -3.6296 5.2 LAYER triumph_hellgun
+TRI ld_black -3.7543 -3.1704 5.2   -3.6243 -2.9757 5.2   -3.4296 -2.8457 5.2 LAYER triumph_hellgun
+TRI ld_black -2.9704 -2.8457 5.2   -2.6457 -3.1704 5.2   -2.95 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.95 -3.15 5.2   -3 -3 5.2   -3 -2.8398 5.2   -2.9704 -2.8457 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3.2 5.2   -2.95 -3.15 5.2   -2.6457 -3.1704 5.2   -2.6398 -3.2 5.2 LAYER triumph_hellgun
+TRI ld_black -2.95 -3.65 5.2   -2.6457 -3.6296 5.2   -2.9704 -3.9543 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.95 -3.65 5.2   -2.8 -3.6 5.2   -2.6398 -3.6 5.2   -2.6457 -3.6296 5.2 LAYER triumph_hellgun
+QUAD ld_black -3 -3.9602 5.2   -3 -3.8 5.2   -2.95 -3.65 5.2   -2.9704 -3.9543 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3.8 5.2   -3.4 -3.9602 5.2   -3.4296 -3.9543 5.2   -3.45 -3.65 5.2 LAYER triumph_hellgun
+TRI ld_black -3.4296 -3.9543 5.2   -3.7543 -3.6296 5.2   -3.45 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.6296 5.2   -3.7602 -3.6 5.2   -3.6 -3.6 5.2   -3.45 -3.65 5.2 LAYER triumph_hellgun
+TRI ld_black -3.7543 -3.1704 5.2   -3.4296 -2.8457 5.2   -3.45 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.7602 -3.2 5.2   -3.7543 -3.1704 5.2   -3.45 -3.15 5.2   -3.6 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3 5.2   -3.45 -3.15 5.2   -3.4296 -2.8457 5.2   -3.4 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.8 5.2   -3.2 -2.8 5.8   -3.4 -2.8398 5.8   -3.4 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3 5.2   -3.4 -2.8398 5.2   -3.4 -2.8398 5.8   -3.4 -3 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3 5.2   -3.4 -3 5.8   -3.45 -3.15 5.8   -3.45 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.45 -3.15 5.2   -3.45 -3.15 5.8   -3.6 -3.2 5.8   -3.6 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.2 5.2   -3.6 -3.2 5.8   -3.7602 -3.2 5.8   -3.7602 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.7602 -3.2 5.8   -3.8 -3.4 5.8   -3.8 -3.4 5.2   -3.7602 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.8 -3.4 5.2   -3.8 -3.4 5.8   -3.7602 -3.6 5.8   -3.7602 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.6 5.2   -3.7602 -3.6 5.2   -3.7602 -3.6 5.8   -3.6 -3.6 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.6 5.2   -3.6 -3.6 5.8   -3.45 -3.65 5.8   -3.45 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.45 -3.65 5.2   -3.45 -3.65 5.8   -3.4 -3.8 5.8   -3.4 -3.8 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3.8 5.2   -3.4 -3.8 5.8   -3.4 -3.9602 5.8   -3.4 -3.9602 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.4 -3.9602 5.2   -3.4 -3.9602 5.8   -3.2 -4 5.8   -3.2 -4 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4 5.2   -3.2 -4 5.8   -3 -3.9602 5.8   -3 -3.9602 5.2 LAYER triumph_hellgun
+QUAD ld_black -3 -3.9602 5.2   -3 -3.9602 5.8   -3 -3.8 5.8   -3 -3.8 5.2 LAYER triumph_hellgun
+QUAD ld_black -3 -3.8 5.2   -3 -3.8 5.8   -2.95 -3.65 5.8   -2.95 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.95 -3.65 5.2   -2.95 -3.65 5.8   -2.8 -3.6 5.8   -2.8 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3.6 5.2   -2.8 -3.6 5.8   -2.6398 -3.6 5.8   -2.6398 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.6398 -3.6 5.8   -2.6 -3.4 5.8   -2.6 -3.4 5.2   -2.6398 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.6 -3.4 5.2   -2.6 -3.4 5.8   -2.6398 -3.2 5.8   -2.6398 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.6398 -3.2 5.2   -2.6398 -3.2 5.8   -2.8 -3.2 5.8   -2.8 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3.2 5.2   -2.8 -3.2 5.8   -2.95 -3.15 5.8   -2.95 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black -2.95 -3.15 5.2   -2.95 -3.15 5.8   -3 -3 5.8   -3 -3 5.2 LAYER triumph_hellgun
+QUAD ld_black -3 -3 5.2   -3 -3 5.8   -3 -2.8398 5.8   -3 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black -3 -2.8398 5.2   -3 -2.8398 5.8   -3.2 -2.8 5.8   -3.2 -2.8 5.2 LAYER triumph_hellgun
+QUAD ld_black -3.2 -3 5.8   -3.2 -3 7   -3.3531 -3.0304 7   -3.3531 -3.0304 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.3531 -3.0304 5.8   -3.3531 -3.0304 7   -3.4828 -3.1172 7   -3.4828 -3.1172 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4828 -3.1172 5.8   -3.4828 -3.1172 7   -3.5696 -3.2469 7   -3.5696 -3.2469 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.5696 -3.2469 5.8   -3.5696 -3.2469 7   -3.6 -3.4 7   -3.6 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.4 5.8   -3.6 -3.4 7   -3.5696 -3.5531 7   -3.5696 -3.5531 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.5696 -3.5531 5.8   -3.5696 -3.5531 7   -3.4828 -3.6828 7   -3.4828 -3.6828 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4828 -3.6828 5.8   -3.4828 -3.6828 7   -3.3531 -3.7696 7   -3.3531 -3.7696 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.3531 -3.7696 5.8   -3.3531 -3.7696 7   -3.2 -3.8 7   -3.2 -3.8 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.2 -3.8 5.8   -3.2 -3.8 7   -3.0469 -3.7696 7   -3.0469 -3.7696 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.0469 -3.7696 5.8   -3.0469 -3.7696 7   -2.9172 -3.6828 7   -2.9172 -3.6828 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.9172 -3.6828 5.8   -2.9172 -3.6828 7   -2.8304 -3.5531 7   -2.8304 -3.5531 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.8304 -3.5531 5.8   -2.8304 -3.5531 7   -2.8 -3.4 7   -2.8 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3.4 5.8   -2.8 -3.4 7   -2.8304 -3.2469 7   -2.8304 -3.2469 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.8304 -3.2469 5.8   -2.8304 -3.2469 7   -2.9172 -3.1172 7   -2.9172 -3.1172 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.9172 -3.1172 5.8   -2.9172 -3.1172 7   -3.0469 -3.0304 7   -3.0469 -3.0304 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.0469 -3.0304 5.8   -3.0469 -3.0304 7   -3.2 -3 7   -3.2 -3 5.8 LAYER triumph_hellgun
+QUAD ld_black -4.1239 -3.0173 5.1   -3.9391 -3.0938 5.1   -4 -3.4 5.1   -4.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9071 -2.6929 5.1   -3.7657 -2.8343 5.1   -3.9391 -3.0938 5.1   -4.1239 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5827 -2.4761 5.1   -3.5062 -2.6609 5.1   -3.7657 -2.8343 5.1   -3.9071 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.4 5.1   -3.2 -2.6 5.1   -3.5062 -2.6609 5.1   -3.5827 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8173 -2.4761 5.1   -2.8938 -2.6609 5.1   -3.2 -2.6 5.1   -3.2 -2.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4929 -2.6929 5.1   -2.6343 -2.8343 5.1   -2.8938 -2.6609 5.1   -2.8173 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.2761 -3.0173 5.1   -2.4609 -3.0938 5.1   -2.6343 -2.8343 5.1   -2.4929 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.2 -3.4 5.1   -2.4 -3.4 5.1   -2.4609 -3.0938 5.1   -2.2761 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.2761 -3.7827 5.1   -2.4609 -3.7062 5.1   -2.4 -3.4 5.1   -2.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4929 -4.1071 5.1   -2.6343 -3.9657 5.1   -2.4609 -3.7062 5.1   -2.2761 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8173 -4.3239 5.1   -2.8938 -4.1391 5.1   -2.6343 -3.9657 5.1   -2.4929 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4.4 5.1   -3.2 -4.2 5.1   -2.8938 -4.1391 5.1   -2.8173 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5827 -4.3239 5.1   -3.5062 -4.1391 5.1   -3.2 -4.2 5.1   -3.2 -4.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9071 -4.1071 5.1   -3.7657 -3.9657 5.1   -3.5062 -4.1391 5.1   -3.5827 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black -4.1239 -3.7827 5.1   -3.9391 -3.7062 5.1   -3.7657 -3.9657 5.1   -3.9071 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black -4.2 -3.4 5.1   -4 -3.4 5.1   -3.9391 -3.7062 5.1   -4.1239 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.1704 5.8   -3.5696 -3.2469 5.8   -3.6 -3.4 5.8   -3.8 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -2.9757 5.8   -3.4828 -3.1172 5.8   -3.5696 -3.2469 5.8   -3.7543 -3.1704 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -2.8457 5.8   -3.3531 -3.0304 5.8   -3.4828 -3.1172 5.8   -3.6243 -2.9757 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.8 5.8   -3.2 -3 5.8   -3.3531 -3.0304 5.8   -3.4296 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -2.8457 5.8   -3.0469 -3.0304 5.8   -3.2 -3 5.8   -3.2 -2.8 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -2.9757 5.8   -2.9172 -3.1172 5.8   -3.0469 -3.0304 5.8   -2.9704 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.1704 5.8   -2.8304 -3.2469 5.8   -2.9172 -3.1172 5.8   -2.7757 -2.9757 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.6 -3.4 5.8   -2.8 -3.4 5.8   -2.8304 -3.2469 5.8   -2.6457 -3.1704 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.6296 5.8   -2.8304 -3.5531 5.8   -2.8 -3.4 5.8   -2.6 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -3.8243 5.8   -2.9172 -3.6828 5.8   -2.8304 -3.5531 5.8   -2.6457 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -3.9543 5.8   -3.0469 -3.7696 5.8   -2.9172 -3.6828 5.8   -2.7757 -3.8243 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4 5.8   -3.2 -3.8 5.8   -3.0469 -3.7696 5.8   -2.9704 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -3.9543 5.8   -3.3531 -3.7696 5.8   -3.2 -3.8 5.8   -3.2 -4 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -3.8243 5.8   -3.4828 -3.6828 5.8   -3.3531 -3.7696 5.8   -3.4296 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.6296 5.8   -3.5696 -3.5531 5.8   -3.4828 -3.6828 5.8   -3.6243 -3.8243 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.8 -3.4 5.8   -3.6 -3.4 5.8   -3.5696 -3.5531 5.8   -3.7543 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4 7   -3.4296 -3.9543 7   -3.5062 -4.1391 6.05   -3.2 -4.2 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -3.9543 7   -3.6243 -3.8243 7   -3.7657 -3.9657 6.05   -3.5062 -4.1391 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -3.8243 7   -3.7543 -3.6296 7   -3.9391 -3.7062 6.05   -3.7657 -3.9657 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.6296 7   -3.8 -3.4 7   -4 -3.4 6.05   -3.9391 -3.7062 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.8 -3.4 7   -3.7543 -3.1704 7   -3.9391 -3.0938 6.05   -4 -3.4 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.7543 -3.1704 7   -3.6243 -2.9757 7   -3.7657 -2.8343 6.05   -3.9391 -3.0938 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.6243 -2.9757 7   -3.4296 -2.8457 7   -3.5062 -2.6609 6.05   -3.7657 -2.8343 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.4296 -2.8457 7   -3.2 -2.8 7   -3.2 -2.6 6.05   -3.5062 -2.6609 6.05 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.8 7   -2.9704 -2.8457 7   -2.8938 -2.6609 6.05   -3.2 -2.6 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -2.8457 7   -2.7757 -2.9757 7   -2.6343 -2.8343 6.05   -2.8938 -2.6609 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -2.9757 7   -2.6457 -3.1704 7   -2.4609 -3.0938 6.05   -2.6343 -2.8343 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.1704 7   -2.6 -3.4 7   -2.4 -3.4 6.05   -2.4609 -3.0938 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.6 -3.4 7   -2.6457 -3.6296 7   -2.4609 -3.7062 6.05   -2.4 -3.4 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.6457 -3.6296 7   -2.7757 -3.8243 7   -2.6343 -3.9657 6.05   -2.4609 -3.7062 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.7757 -3.8243 7   -2.9704 -3.9543 7   -2.8938 -4.1391 6.05   -2.6343 -3.9657 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.9704 -3.9543 7   -3.2 -4 7   -3.2 -4.2 6.05   -2.8938 -4.1391 6.05 LAYER triumph_hellgun
+QUAD ld_black -2.4 -3.4 6.05   -2.4609 -3.7062 6.05   -2.2761 -3.7827 5.1   -2.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.7062 6.05   -2.6343 -3.9657 6.05   -2.4929 -4.1071 5.1   -2.2761 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -3.9657 6.05   -2.8938 -4.1391 6.05   -2.8173 -4.3239 5.1   -2.4929 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -4.1391 6.05   -3.2 -4.2 6.05   -3.2 -4.4 5.1   -2.8173 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -4.2 6.05   -3.5062 -4.1391 6.05   -3.5827 -4.3239 5.1   -3.2 -4.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -4.1391 6.05   -3.7657 -3.9657 6.05   -3.9071 -4.1071 5.1   -3.5827 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -3.9657 6.05   -3.9391 -3.7062 6.05   -4.1239 -3.7827 5.1   -3.9071 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.7062 6.05   -4 -3.4 6.05   -4.2 -3.4 5.1   -4.1239 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black -4 -3.4 6.05   -3.9391 -3.0938 6.05   -4.1239 -3.0173 5.1   -4.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.9391 -3.0938 6.05   -3.7657 -2.8343 6.05   -3.9071 -2.6929 5.1   -4.1239 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.7657 -2.8343 6.05   -3.5062 -2.6609 6.05   -3.5827 -2.4761 5.1   -3.9071 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.5062 -2.6609 6.05   -3.2 -2.6 6.05   -3.2 -2.4 5.1   -3.5827 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black -3.2 -2.6 6.05   -2.8938 -2.6609 6.05   -2.8173 -2.4761 5.1   -3.2 -2.4 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.8938 -2.6609 6.05   -2.6343 -2.8343 6.05   -2.4929 -2.6929 5.1   -2.8173 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.6343 -2.8343 6.05   -2.4609 -3.0938 6.05   -2.2761 -3.0173 5.1   -2.4929 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black -2.4609 -3.0938 6.05   -2.4 -3.4 6.05   -2.2 -3.4 5.1   -2.2761 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.7062 4.6   2.4 -3.4 4.6   2.6 -3.4 4.6   2.6457 -3.6296 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -3.9657 4.6   2.4609 -3.7062 4.6   2.6457 -3.6296 4.6   2.7757 -3.8243 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -4.1391 4.6   2.6343 -3.9657 4.6   2.7757 -3.8243 4.6   2.9704 -3.9543 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4.2 4.6   2.8938 -4.1391 4.6   2.9704 -3.9543 4.6   3.2 -4 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -4.1391 4.6   3.2 -4.2 4.6   3.2 -4 4.6   3.4296 -3.9543 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -3.9657 4.6   3.5062 -4.1391 4.6   3.4296 -3.9543 4.6   3.6243 -3.8243 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.7062 4.6   3.7657 -3.9657 4.6   3.6243 -3.8243 4.6   3.7543 -3.6296 4.6 LAYER triumph_hellgun
+QUAD ld_black 4 -3.4 4.6   3.9391 -3.7062 4.6   3.7543 -3.6296 4.6   3.8 -3.4 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.0938 4.6   4 -3.4 4.6   3.8 -3.4 4.6   3.7543 -3.1704 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -2.8343 4.6   3.9391 -3.0938 4.6   3.7543 -3.1704 4.6   3.6243 -2.9757 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -2.6609 4.6   3.7657 -2.8343 4.6   3.6243 -2.9757 4.6   3.4296 -2.8457 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.6 4.6   3.5062 -2.6609 4.6   3.4296 -2.8457 4.6   3.2 -2.8 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -2.6609 4.6   3.2 -2.6 4.6   3.2 -2.8 4.6   2.9704 -2.8457 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -2.8343 4.6   2.8938 -2.6609 4.6   2.9704 -2.8457 4.6   2.7757 -2.9757 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.0938 4.6   2.6343 -2.8343 4.6   2.7757 -2.9757 4.6   2.6457 -3.1704 4.6 LAYER triumph_hellgun
+QUAD ld_black 2.4 -3.4 4.6   2.4609 -3.0938 4.6   2.6457 -3.1704 4.6   2.6 -3.4 4.6 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.6 4.6   2.8938 -2.6609 4.6   2.8938 -2.6609 5.1   3.2 -2.6 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -2.6609 4.6   2.6343 -2.8343 4.6   2.6343 -2.8343 5.1   2.8938 -2.6609 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -2.8343 4.6   2.4609 -3.0938 4.6   2.4609 -3.0938 5.1   2.6343 -2.8343 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.0938 4.6   2.4 -3.4 4.6   2.4 -3.4 5.1   2.4609 -3.0938 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4 -3.4 4.6   2.4609 -3.7062 4.6   2.4609 -3.7062 5.1   2.4 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.7062 4.6   2.6343 -3.9657 4.6   2.6343 -3.9657 5.1   2.4609 -3.7062 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -3.9657 4.6   2.8938 -4.1391 4.6   2.8938 -4.1391 5.1   2.6343 -3.9657 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -4.1391 4.6   3.2 -4.2 4.6   3.2 -4.2 5.1   2.8938 -4.1391 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4.2 4.6   3.5062 -4.1391 4.6   3.5062 -4.1391 5.1   3.2 -4.2 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -4.1391 4.6   3.7657 -3.9657 4.6   3.7657 -3.9657 5.1   3.5062 -4.1391 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -3.9657 4.6   3.9391 -3.7062 4.6   3.9391 -3.7062 5.1   3.7657 -3.9657 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.7062 4.6   4 -3.4 4.6   4 -3.4 5.1   3.9391 -3.7062 5.1 LAYER triumph_hellgun
+QUAD ld_black 4 -3.4 4.6   3.9391 -3.0938 4.6   3.9391 -3.0938 5.1   4 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.0938 4.6   3.7657 -2.8343 4.6   3.7657 -2.8343 5.1   3.9391 -3.0938 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -2.8343 4.6   3.5062 -2.6609 4.6   3.5062 -2.6609 5.1   3.7657 -2.8343 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -2.6609 4.6   3.2 -2.6 4.6   3.2 -2.6 5.1   3.5062 -2.6609 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4 5.1   3.2 -4 4.6   2.9704 -3.9543 4.6   2.9704 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -3.9543 5.1   2.9704 -3.9543 4.6   2.7757 -3.8243 4.6   2.7757 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -3.8243 5.1   2.7757 -3.8243 4.6   2.6457 -3.6296 4.6   2.6457 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.6296 5.1   2.6457 -3.6296 4.6   2.6 -3.4 4.6   2.6 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6 -3.4 5.1   2.6 -3.4 4.6   2.6457 -3.1704 4.6   2.6457 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.1704 5.1   2.6457 -3.1704 4.6   2.7757 -2.9757 4.6   2.7757 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -2.9757 5.1   2.7757 -2.9757 4.6   2.9704 -2.8457 4.6   2.9704 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -2.8457 5.1   2.9704 -2.8457 4.6   3.2 -2.8 4.6   3.2 -2.8 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.8 5.1   3.2 -2.8 4.6   3.4296 -2.8457 4.6   3.4296 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -2.8457 5.1   3.4296 -2.8457 4.6   3.6243 -2.9757 4.6   3.6243 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -2.9757 5.1   3.6243 -2.9757 4.6   3.7543 -3.1704 4.6   3.7543 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.1704 5.1   3.7543 -3.1704 4.6   3.8 -3.4 4.6   3.8 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.8 -3.4 5.1   3.8 -3.4 4.6   3.7543 -3.6296 4.6   3.7543 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.6296 5.1   3.7543 -3.6296 4.6   3.6243 -3.8243 4.6   3.6243 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -3.8243 5.1   3.6243 -3.8243 4.6   3.4296 -3.9543 4.6   3.4296 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -3.9543 5.1   3.4296 -3.9543 4.6   3.2 -4 4.6   3.2 -4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.8 5.1   3.2 -2.8 5.2   2.9704 -2.8457 5.2   2.9704 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -2.8457 5.1   2.9704 -2.8457 5.2   2.7757 -2.9757 5.2   2.7757 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -2.9757 5.1   2.7757 -2.9757 5.2   2.6457 -3.1704 5.2   2.6457 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.1704 5.1   2.6457 -3.1704 5.2   2.6 -3.4 5.2   2.6 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6 -3.4 5.1   2.6 -3.4 5.2   2.6457 -3.6296 5.2   2.6457 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.6296 5.1   2.6457 -3.6296 5.2   2.7757 -3.8243 5.2   2.7757 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -3.8243 5.1   2.7757 -3.8243 5.2   2.9704 -3.9543 5.2   2.9704 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -3.9543 5.1   2.9704 -3.9543 5.2   3.2 -4 5.2   3.2 -4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4 5.1   3.2 -4 5.2   3.4296 -3.9543 5.2   3.4296 -3.9543 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -3.9543 5.1   3.4296 -3.9543 5.2   3.6243 -3.8243 5.2   3.6243 -3.8243 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -3.8243 5.1   3.6243 -3.8243 5.2   3.7543 -3.6296 5.2   3.7543 -3.6296 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.6296 5.1   3.7543 -3.6296 5.2   3.8 -3.4 5.2   3.8 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.8 -3.4 5.1   3.8 -3.4 5.2   3.7543 -3.1704 5.2   3.7543 -3.1704 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.1704 5.1   3.7543 -3.1704 5.2   3.6243 -2.9757 5.2   3.6243 -2.9757 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -2.9757 5.1   3.6243 -2.9757 5.2   3.4296 -2.8457 5.2   3.4296 -2.8457 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -2.8457 5.1   3.4296 -2.8457 5.2   3.2 -2.8 5.2   3.2 -2.8 5.1 LAYER triumph_hellgun
+TRI ld_black 2.9704 -2.8457 5.8   2.7757 -2.9757 5.8   2.6457 -3.1704 5.8 LAYER triumph_hellgun
+TRI ld_black 2.6457 -3.6296 5.8   2.7757 -3.8243 5.8   2.9704 -3.9543 5.8 LAYER triumph_hellgun
+TRI ld_black 3.4296 -3.9543 5.8   3.6243 -3.8243 5.8   3.7543 -3.6296 5.8 LAYER triumph_hellgun
+TRI ld_black 3.7543 -3.1704 5.8   3.6243 -2.9757 5.8   3.4296 -2.8457 5.8 LAYER triumph_hellgun
+TRI ld_black 2.9704 -2.8457 5.8   2.6457 -3.1704 5.8   2.95 -3.15 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.95 -3.15 5.8   3 -3 5.8   3 -2.8398 5.8   2.9704 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.2 5.8   2.95 -3.15 5.8   2.6457 -3.1704 5.8   2.6398 -3.2 5.8 LAYER triumph_hellgun
+TRI ld_black 2.95 -3.65 5.8   2.6457 -3.6296 5.8   2.9704 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.95 -3.65 5.8   2.8 -3.6 5.8   2.6398 -3.6 5.8   2.6457 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black 3 -3.9602 5.8   3 -3.8 5.8   2.95 -3.65 5.8   2.9704 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3.8 5.8   3.4 -3.9602 5.8   3.4296 -3.9543 5.8   3.45 -3.65 5.8 LAYER triumph_hellgun
+TRI ld_black 3.4296 -3.9543 5.8   3.7543 -3.6296 5.8   3.45 -3.65 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.6296 5.8   3.7602 -3.6 5.8   3.6 -3.6 5.8   3.45 -3.65 5.8 LAYER triumph_hellgun
+TRI ld_black 3.7543 -3.1704 5.8   3.4296 -2.8457 5.8   3.45 -3.15 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.7602 -3.2 5.8   3.7543 -3.1704 5.8   3.45 -3.15 5.8   3.6 -3.2 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3 5.8   3.45 -3.15 5.8   3.4296 -2.8457 5.8   3.4 -2.8398 5.8 LAYER triumph_hellgun
+TRI ld_black 3.4296 -2.8457 5.2   3.6243 -2.9757 5.2   3.7543 -3.1704 5.2 LAYER triumph_hellgun
+TRI ld_black 3.7543 -3.6296 5.2   3.6243 -3.8243 5.2   3.4296 -3.9543 5.2 LAYER triumph_hellgun
+TRI ld_black 2.9704 -3.9543 5.2   2.7757 -3.8243 5.2   2.6457 -3.6296 5.2 LAYER triumph_hellgun
+TRI ld_black 2.6457 -3.1704 5.2   2.7757 -2.9757 5.2   2.9704 -2.8457 5.2 LAYER triumph_hellgun
+TRI ld_black 3.4296 -2.8457 5.2   3.7543 -3.1704 5.2   3.45 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.45 -3.15 5.2   3.4 -3 5.2   3.4 -2.8398 5.2   3.4296 -2.8457 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.2 5.2   3.45 -3.15 5.2   3.7543 -3.1704 5.2   3.7602 -3.2 5.2 LAYER triumph_hellgun
+TRI ld_black 3.45 -3.65 5.2   3.7543 -3.6296 5.2   3.4296 -3.9543 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.45 -3.65 5.2   3.6 -3.6 5.2   3.7602 -3.6 5.2   3.7543 -3.6296 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3.9602 5.2   3.4 -3.8 5.2   3.45 -3.65 5.2   3.4296 -3.9543 5.2 LAYER triumph_hellgun
+QUAD ld_black 3 -3.8 5.2   3 -3.9602 5.2   2.9704 -3.9543 5.2   2.95 -3.65 5.2 LAYER triumph_hellgun
+TRI ld_black 2.9704 -3.9543 5.2   2.6457 -3.6296 5.2   2.95 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.6296 5.2   2.6398 -3.6 5.2   2.8 -3.6 5.2   2.95 -3.65 5.2 LAYER triumph_hellgun
+TRI ld_black 2.6457 -3.1704 5.2   2.9704 -2.8457 5.2   2.95 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.6398 -3.2 5.2   2.6457 -3.1704 5.2   2.95 -3.15 5.2   2.8 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 3 -3 5.2   2.95 -3.15 5.2   2.9704 -2.8457 5.2   3 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.8 5.2   3.2 -2.8 5.8   3 -2.8398 5.8   3 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black 3 -3 5.2   3 -2.8398 5.2   3 -2.8398 5.8   3 -3 5.8 LAYER triumph_hellgun
+QUAD ld_black 3 -3 5.2   3 -3 5.8   2.95 -3.15 5.8   2.95 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.95 -3.15 5.2   2.95 -3.15 5.8   2.8 -3.2 5.8   2.8 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.2 5.2   2.8 -3.2 5.8   2.6398 -3.2 5.8   2.6398 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.6398 -3.2 5.8   2.6 -3.4 5.8   2.6 -3.4 5.2   2.6398 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.6 -3.4 5.2   2.6 -3.4 5.8   2.6398 -3.6 5.8   2.6398 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.6 5.2   2.6398 -3.6 5.2   2.6398 -3.6 5.8   2.8 -3.6 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.6 5.2   2.8 -3.6 5.8   2.95 -3.65 5.8   2.95 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black 2.95 -3.65 5.2   2.95 -3.65 5.8   3 -3.8 5.8   3 -3.8 5.2 LAYER triumph_hellgun
+QUAD ld_black 3 -3.8 5.2   3 -3.8 5.8   3 -3.9602 5.8   3 -3.9602 5.2 LAYER triumph_hellgun
+QUAD ld_black 3 -3.9602 5.2   3 -3.9602 5.8   3.2 -4 5.8   3.2 -4 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4 5.2   3.2 -4 5.8   3.4 -3.9602 5.8   3.4 -3.9602 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3.9602 5.2   3.4 -3.9602 5.8   3.4 -3.8 5.8   3.4 -3.8 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3.8 5.2   3.4 -3.8 5.8   3.45 -3.65 5.8   3.45 -3.65 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.45 -3.65 5.2   3.45 -3.65 5.8   3.6 -3.6 5.8   3.6 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.6 5.2   3.6 -3.6 5.8   3.7602 -3.6 5.8   3.7602 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.7602 -3.6 5.8   3.8 -3.4 5.8   3.8 -3.4 5.2   3.7602 -3.6 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.8 -3.4 5.2   3.8 -3.4 5.8   3.7602 -3.2 5.8   3.7602 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.7602 -3.2 5.2   3.7602 -3.2 5.8   3.6 -3.2 5.8   3.6 -3.2 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.2 5.2   3.6 -3.2 5.8   3.45 -3.15 5.8   3.45 -3.15 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.45 -3.15 5.2   3.45 -3.15 5.8   3.4 -3 5.8   3.4 -3 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.4 -3 5.2   3.4 -3 5.8   3.4 -2.8398 5.8   3.4 -2.8398 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.4 -2.8398 5.2   3.4 -2.8398 5.8   3.2 -2.8 5.8   3.2 -2.8 5.2 LAYER triumph_hellgun
+QUAD ld_black 3.2 -3 5.8   3.2 -3 7   3.0469 -3.0304 7   3.0469 -3.0304 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.0469 -3.0304 5.8   3.0469 -3.0304 7   2.9172 -3.1172 7   2.9172 -3.1172 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.9172 -3.1172 5.8   2.9172 -3.1172 7   2.8304 -3.2469 7   2.8304 -3.2469 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.8304 -3.2469 5.8   2.8304 -3.2469 7   2.8 -3.4 7   2.8 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.4 5.8   2.8 -3.4 7   2.8304 -3.5531 7   2.8304 -3.5531 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.8304 -3.5531 5.8   2.8304 -3.5531 7   2.9172 -3.6828 7   2.9172 -3.6828 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.9172 -3.6828 5.8   2.9172 -3.6828 7   3.0469 -3.7696 7   3.0469 -3.7696 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.0469 -3.7696 5.8   3.0469 -3.7696 7   3.2 -3.8 7   3.2 -3.8 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.2 -3.8 5.8   3.2 -3.8 7   3.3531 -3.7696 7   3.3531 -3.7696 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.3531 -3.7696 5.8   3.3531 -3.7696 7   3.4828 -3.6828 7   3.4828 -3.6828 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4828 -3.6828 5.8   3.4828 -3.6828 7   3.5696 -3.5531 7   3.5696 -3.5531 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.5696 -3.5531 5.8   3.5696 -3.5531 7   3.6 -3.4 7   3.6 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.4 5.8   3.6 -3.4 7   3.5696 -3.2469 7   3.5696 -3.2469 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.5696 -3.2469 5.8   3.5696 -3.2469 7   3.4828 -3.1172 7   3.4828 -3.1172 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4828 -3.1172 5.8   3.4828 -3.1172 7   3.3531 -3.0304 7   3.3531 -3.0304 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.3531 -3.0304 5.8   3.3531 -3.0304 7   3.2 -3 7   3.2 -3 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.2761 -3.0173 5.1   2.4609 -3.0938 5.1   2.4 -3.4 5.1   2.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4929 -2.6929 5.1   2.6343 -2.8343 5.1   2.4609 -3.0938 5.1   2.2761 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8173 -2.4761 5.1   2.8938 -2.6609 5.1   2.6343 -2.8343 5.1   2.4929 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.4 5.1   3.2 -2.6 5.1   2.8938 -2.6609 5.1   2.8173 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5827 -2.4761 5.1   3.5062 -2.6609 5.1   3.2 -2.6 5.1   3.2 -2.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9071 -2.6929 5.1   3.7657 -2.8343 5.1   3.5062 -2.6609 5.1   3.5827 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black 4.1239 -3.0173 5.1   3.9391 -3.0938 5.1   3.7657 -2.8343 5.1   3.9071 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black 4.2 -3.4 5.1   4 -3.4 5.1   3.9391 -3.0938 5.1   4.1239 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black 4.1239 -3.7827 5.1   3.9391 -3.7062 5.1   4 -3.4 5.1   4.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9071 -4.1071 5.1   3.7657 -3.9657 5.1   3.9391 -3.7062 5.1   4.1239 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5827 -4.3239 5.1   3.5062 -4.1391 5.1   3.7657 -3.9657 5.1   3.9071 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4.4 5.1   3.2 -4.2 5.1   3.5062 -4.1391 5.1   3.5827 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8173 -4.3239 5.1   2.8938 -4.1391 5.1   3.2 -4.2 5.1   3.2 -4.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4929 -4.1071 5.1   2.6343 -3.9657 5.1   2.8938 -4.1391 5.1   2.8173 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.2761 -3.7827 5.1   2.4609 -3.7062 5.1   2.6343 -3.9657 5.1   2.4929 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.2 -3.4 5.1   2.4 -3.4 5.1   2.4609 -3.7062 5.1   2.2761 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.1704 5.8   2.8304 -3.2469 5.8   2.8 -3.4 5.8   2.6 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -2.9757 5.8   2.9172 -3.1172 5.8   2.8304 -3.2469 5.8   2.6457 -3.1704 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -2.8457 5.8   3.0469 -3.0304 5.8   2.9172 -3.1172 5.8   2.7757 -2.9757 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.8 5.8   3.2 -3 5.8   3.0469 -3.0304 5.8   2.9704 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -2.8457 5.8   3.3531 -3.0304 5.8   3.2 -3 5.8   3.2 -2.8 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -2.9757 5.8   3.4828 -3.1172 5.8   3.3531 -3.0304 5.8   3.4296 -2.8457 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.1704 5.8   3.5696 -3.2469 5.8   3.4828 -3.1172 5.8   3.6243 -2.9757 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.8 -3.4 5.8   3.6 -3.4 5.8   3.5696 -3.2469 5.8   3.7543 -3.1704 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.6296 5.8   3.5696 -3.5531 5.8   3.6 -3.4 5.8   3.8 -3.4 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -3.8243 5.8   3.4828 -3.6828 5.8   3.5696 -3.5531 5.8   3.7543 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -3.9543 5.8   3.3531 -3.7696 5.8   3.4828 -3.6828 5.8   3.6243 -3.8243 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4 5.8   3.2 -3.8 5.8   3.3531 -3.7696 5.8   3.4296 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -3.9543 5.8   3.0469 -3.7696 5.8   3.2 -3.8 5.8   3.2 -4 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -3.8243 5.8   2.9172 -3.6828 5.8   3.0469 -3.7696 5.8   2.9704 -3.9543 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.6296 5.8   2.8304 -3.5531 5.8   2.9172 -3.6828 5.8   2.7757 -3.8243 5.8 LAYER triumph_hellgun
+QUAD ld_black 2.6 -3.4 5.8   2.8 -3.4 5.8   2.8304 -3.5531 5.8   2.6457 -3.6296 5.8 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4 7   2.9704 -3.9543 7   2.8938 -4.1391 6.05   3.2 -4.2 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -3.9543 7   2.7757 -3.8243 7   2.6343 -3.9657 6.05   2.8938 -4.1391 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -3.8243 7   2.6457 -3.6296 7   2.4609 -3.7062 6.05   2.6343 -3.9657 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.6296 7   2.6 -3.4 7   2.4 -3.4 6.05   2.4609 -3.7062 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.6 -3.4 7   2.6457 -3.1704 7   2.4609 -3.0938 6.05   2.4 -3.4 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.6457 -3.1704 7   2.7757 -2.9757 7   2.6343 -2.8343 6.05   2.4609 -3.0938 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.7757 -2.9757 7   2.9704 -2.8457 7   2.8938 -2.6609 6.05   2.6343 -2.8343 6.05 LAYER triumph_hellgun
+QUAD ld_black 2.9704 -2.8457 7   3.2 -2.8 7   3.2 -2.6 6.05   2.8938 -2.6609 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.8 7   3.4296 -2.8457 7   3.5062 -2.6609 6.05   3.2 -2.6 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -2.8457 7   3.6243 -2.9757 7   3.7657 -2.8343 6.05   3.5062 -2.6609 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -2.9757 7   3.7543 -3.1704 7   3.9391 -3.0938 6.05   3.7657 -2.8343 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.1704 7   3.8 -3.4 7   4 -3.4 6.05   3.9391 -3.0938 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.8 -3.4 7   3.7543 -3.6296 7   3.9391 -3.7062 6.05   4 -3.4 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.7543 -3.6296 7   3.6243 -3.8243 7   3.7657 -3.9657 6.05   3.9391 -3.7062 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.6243 -3.8243 7   3.4296 -3.9543 7   3.5062 -4.1391 6.05   3.7657 -3.9657 6.05 LAYER triumph_hellgun
+QUAD ld_black 3.4296 -3.9543 7   3.2 -4 7   3.2 -4.2 6.05   3.5062 -4.1391 6.05 LAYER triumph_hellgun
+QUAD ld_black 4 -3.4 6.05   3.9391 -3.7062 6.05   4.1239 -3.7827 5.1   4.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.7062 6.05   3.7657 -3.9657 6.05   3.9071 -4.1071 5.1   4.1239 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -3.9657 6.05   3.5062 -4.1391 6.05   3.5827 -4.3239 5.1   3.9071 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -4.1391 6.05   3.2 -4.2 6.05   3.2 -4.4 5.1   3.5827 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -4.2 6.05   2.8938 -4.1391 6.05   2.8173 -4.3239 5.1   3.2 -4.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -4.1391 6.05   2.6343 -3.9657 6.05   2.4929 -4.1071 5.1   2.8173 -4.3239 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -3.9657 6.05   2.4609 -3.7062 6.05   2.2761 -3.7827 5.1   2.4929 -4.1071 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.7062 6.05   2.4 -3.4 6.05   2.2 -3.4 5.1   2.2761 -3.7827 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4 -3.4 6.05   2.4609 -3.0938 6.05   2.2761 -3.0173 5.1   2.2 -3.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.4609 -3.0938 6.05   2.6343 -2.8343 6.05   2.4929 -2.6929 5.1   2.2761 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.6343 -2.8343 6.05   2.8938 -2.6609 6.05   2.8173 -2.4761 5.1   2.4929 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black 2.8938 -2.6609 6.05   3.2 -2.6 6.05   3.2 -2.4 5.1   2.8173 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.2 -2.6 6.05   3.5062 -2.6609 6.05   3.5827 -2.4761 5.1   3.2 -2.4 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.5062 -2.6609 6.05   3.7657 -2.8343 6.05   3.9071 -2.6929 5.1   3.5827 -2.4761 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.7657 -2.8343 6.05   3.9391 -3.0938 6.05   4.1239 -3.0173 5.1   3.9071 -2.6929 5.1 LAYER triumph_hellgun
+QUAD ld_black 3.9391 -3.0938 6.05   4 -3.4 6.05   4.2 -3.4 5.1   4.1239 -3.0173 5.1 LAYER triumph_hellgun
+QUAD ld_black -1 -1.4 0   -1 -1.5522 -0.7654   -1.24 -1.5522 -0.7654   -1.24 -1.4 0 LAYER triumph_hellgun
+QUAD ld_black -1 -1.5522 -0.7654   -1 -1.9858 -1.4142   -1.24 -1.9858 -1.4142   -1.24 -1.5522 -0.7654 LAYER triumph_hellgun
+QUAD ld_black -1 -1.9858 -1.4142   -1 -2.6346 -1.8478   -1.24 -2.6346 -1.8478   -1.24 -1.9858 -1.4142 LAYER triumph_hellgun
+QUAD ld_black -1 -2.6346 -1.8478   -1 -3.4 -2   -1.24 -3.4 -2   -1.24 -2.6346 -1.8478 LAYER triumph_hellgun
+QUAD ld_black -1 -3.4 -2   -1 -4.1654 -1.8478   -1.24 -4.1654 -1.8478   -1.24 -3.4 -2 LAYER triumph_hellgun
+QUAD ld_black -1 -4.1654 -1.8478   -1 -4.8142 -1.4142   -1.24 -4.8142 -1.4142   -1.24 -4.1654 -1.8478 LAYER triumph_hellgun
+QUAD ld_black -1 -4.8142 -1.4142   -1 -5.2478 -0.7654   -1.24 -5.2478 -0.7654   -1.24 -4.8142 -1.4142 LAYER triumph_hellgun
+QUAD ld_black -1 -5.2478 -0.7654   -1 -5.4 0   -1.24 -5.4 0   -1.24 -5.2478 -0.7654 LAYER triumph_hellgun
+QUAD ld_black -1 -5.4 0   -1 -5.2478 0.7654   -1.24 -5.2478 0.7654   -1.24 -5.4 0 LAYER triumph_hellgun
+QUAD ld_black -1 -5.2478 0.7654   -1 -4.8142 1.4142   -1.24 -4.8142 1.4142   -1.24 -5.2478 0.7654 LAYER triumph_hellgun
+QUAD ld_black -1 -4.8142 1.4142   -1 -4.1654 1.8478   -1.24 -4.1654 1.8478   -1.24 -4.8142 1.4142 LAYER triumph_hellgun
+QUAD ld_black -1 -4.1654 1.8478   -1 -3.4 2   -1.24 -3.4 2   -1.24 -4.1654 1.8478 LAYER triumph_hellgun
+QUAD ld_black -1 -3.4 2   -1 -2.6346 1.8478   -1.24 -2.6346 1.8478   -1.24 -3.4 2 LAYER triumph_hellgun
+QUAD ld_black -1 -2.6346 1.8478   -1 -1.9858 1.4142   -1.24 -1.9858 1.4142   -1.24 -2.6346 1.8478 LAYER triumph_hellgun
+QUAD ld_black -1 -1.9858 1.4142   -1 -1.5522 0.7654   -1.24 -1.5522 0.7654   -1.24 -1.9858 1.4142 LAYER triumph_hellgun
+QUAD ld_black -1 -1.5522 0.7654   -1 -1.4 0   -1.24 -1.4 0   -1.24 -1.5522 0.7654 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3 0   -1.8 -3 0   -1.8 -3.0304 -0.1531   -1.53 -3.0304 -0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.0304 -0.1531   -1.8 -3.0304 -0.1531   -1.8 -3.1172 -0.2828   -1.53 -3.1172 -0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1172 -0.2828   -1.8 -3.1172 -0.2828   -1.8 -3.2469 -0.3696   -1.53 -3.2469 -0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.2469 -0.3696   -1.8 -3.2469 -0.3696   -1.8 -3.4 -0.4   -1.53 -3.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 -0.4   -1.8 -3.4 -0.4   -1.8 -3.5531 -0.3696   -1.53 -3.5531 -0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.5531 -0.3696   -1.8 -3.5531 -0.3696   -1.8 -3.6828 -0.2828   -1.53 -3.6828 -0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6828 -0.2828   -1.8 -3.6828 -0.2828   -1.8 -3.7696 -0.1531   -1.53 -3.7696 -0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.7696 -0.1531   -1.8 -3.7696 -0.1531   -1.8 -3.8 0   -1.53 -3.8 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.8 0   -1.8 -3.8 0   -1.8 -3.7696 0.1531   -1.53 -3.7696 0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.7696 0.1531   -1.8 -3.7696 0.1531   -1.8 -3.6828 0.2828   -1.53 -3.6828 0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6828 0.2828   -1.8 -3.6828 0.2828   -1.8 -3.5531 0.3696   -1.53 -3.5531 0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.5531 0.3696   -1.8 -3.5531 0.3696   -1.8 -3.4 0.4   -1.53 -3.4 0.4 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 0.4   -1.8 -3.4 0.4   -1.8 -3.2469 0.3696   -1.53 -3.2469 0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.2469 0.3696   -1.8 -3.2469 0.3696   -1.8 -3.1172 0.2828   -1.53 -3.1172 0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1172 0.2828   -1.8 -3.1172 0.2828   -1.8 -3.0304 0.1531   -1.53 -3.0304 0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.0304 0.1531   -1.8 -3.0304 0.1531   -1.8 -3 0   -1.53 -3 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8 0   -1.53 -2.8457 -0.2296   -1.4 -2.8457 -0.2296   -1.4 -2.8 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8457 -0.2296   -1.53 -2.9757 -0.4243   -1.4 -2.9757 -0.4243   -1.4 -2.8457 -0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.9757 -0.4243   -1.53 -3.1704 -0.5543   -1.4 -3.1704 -0.5543   -1.4 -2.9757 -0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1704 -0.5543   -1.53 -3.4 -0.6   -1.4 -3.4 -0.6   -1.4 -3.1704 -0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 -0.6   -1.53 -3.6296 -0.5543   -1.4 -3.6296 -0.5543   -1.4 -3.4 -0.6 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6296 -0.5543   -1.53 -3.8243 -0.4243   -1.4 -3.8243 -0.4243   -1.4 -3.6296 -0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.8243 -0.4243   -1.53 -3.9543 -0.2296   -1.4 -3.9543 -0.2296   -1.4 -3.8243 -0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9543 -0.2296   -1.53 -4 0   -1.4 -4 0   -1.4 -3.9543 -0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.53 -4 0   -1.53 -3.9543 0.2296   -1.4 -3.9543 0.2296   -1.4 -4 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9543 0.2296   -1.53 -3.8243 0.4243   -1.4 -3.8243 0.4243   -1.4 -3.9543 0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.8243 0.4243   -1.53 -3.6296 0.5543   -1.4 -3.6296 0.5543   -1.4 -3.8243 0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6296 0.5543   -1.53 -3.4 0.6   -1.4 -3.4 0.6   -1.4 -3.6296 0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 0.6   -1.53 -3.1704 0.5543   -1.4 -3.1704 0.5543   -1.4 -3.4 0.6 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1704 0.5543   -1.53 -2.9757 0.4243   -1.4 -2.9757 0.4243   -1.4 -3.1704 0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.9757 0.4243   -1.53 -2.8457 0.2296   -1.4 -2.8457 0.2296   -1.4 -2.9757 0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8457 0.2296   -1.53 -2.8 0   -1.4 -2.8 0   -1.4 -2.8457 0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.6 0   -1.4 -2.6 0   -1.4 -2.6609 -0.3062   -1.53 -2.6609 -0.3062 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.6609 -0.3062   -1.4 -2.6609 -0.3062   -1.4 -2.8343 -0.5657   -1.53 -2.8343 -0.5657 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8343 -0.5657   -1.4 -2.8343 -0.5657   -1.4 -3.0938 -0.7391   -1.53 -3.0938 -0.7391 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.0938 -0.7391   -1.4 -3.0938 -0.7391   -1.4 -3.4 -0.8   -1.53 -3.4 -0.8 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 -0.8   -1.4 -3.4 -0.8   -1.4 -3.7062 -0.7391   -1.53 -3.7062 -0.7391 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.7062 -0.7391   -1.4 -3.7062 -0.7391   -1.4 -3.9657 -0.5657   -1.53 -3.9657 -0.5657 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9657 -0.5657   -1.4 -3.9657 -0.5657   -1.4 -4.1391 -0.3062   -1.53 -4.1391 -0.3062 LAYER triumph_hellgun
+QUAD ld_black -1.53 -4.1391 -0.3062   -1.4 -4.1391 -0.3062   -1.4 -4.2 0   -1.53 -4.2 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -4.2 0   -1.4 -4.2 0   -1.4 -4.1391 0.3062   -1.53 -4.1391 0.3062 LAYER triumph_hellgun
+QUAD ld_black -1.53 -4.1391 0.3062   -1.4 -4.1391 0.3062   -1.4 -3.9657 0.5657   -1.53 -3.9657 0.5657 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9657 0.5657   -1.4 -3.9657 0.5657   -1.4 -3.7062 0.7391   -1.53 -3.7062 0.7391 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.7062 0.7391   -1.4 -3.7062 0.7391   -1.4 -3.4 0.8   -1.53 -3.4 0.8 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 0.8   -1.4 -3.4 0.8   -1.4 -3.0938 0.7391   -1.53 -3.0938 0.7391 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.0938 0.7391   -1.4 -3.0938 0.7391   -1.4 -2.8343 0.5657   -1.53 -2.8343 0.5657 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8343 0.5657   -1.4 -2.8343 0.5657   -1.4 -2.6609 0.3062   -1.53 -2.6609 0.3062 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.6609 0.3062   -1.4 -2.6609 0.3062   -1.4 -2.6 0   -1.53 -2.6 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6296 -0.5543   -1.53 -3.4 -0.6   -1.53 -3.4 -0.4   -1.53 -3.5531 -0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.8243 -0.4243   -1.53 -3.6296 -0.5543   -1.53 -3.5531 -0.3696   -1.53 -3.6828 -0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9543 -0.2296   -1.53 -3.8243 -0.4243   -1.53 -3.6828 -0.2828   -1.53 -3.7696 -0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -4 0   -1.53 -3.9543 -0.2296   -1.53 -3.7696 -0.1531   -1.53 -3.8 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.9543 0.2296   -1.53 -4 0   -1.53 -3.8 0   -1.53 -3.7696 0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.8243 0.4243   -1.53 -3.9543 0.2296   -1.53 -3.7696 0.1531   -1.53 -3.6828 0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.6296 0.5543   -1.53 -3.8243 0.4243   -1.53 -3.6828 0.2828   -1.53 -3.5531 0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 0.6   -1.53 -3.6296 0.5543   -1.53 -3.5531 0.3696   -1.53 -3.4 0.4 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1704 0.5543   -1.53 -3.4 0.6   -1.53 -3.4 0.4   -1.53 -3.2469 0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.9757 0.4243   -1.53 -3.1704 0.5543   -1.53 -3.2469 0.3696   -1.53 -3.1172 0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8457 0.2296   -1.53 -2.9757 0.4243   -1.53 -3.1172 0.2828   -1.53 -3.0304 0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8 0   -1.53 -2.8457 0.2296   -1.53 -3.0304 0.1531   -1.53 -3 0 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.8457 -0.2296   -1.53 -2.8 0   -1.53 -3 0   -1.53 -3.0304 -0.1531 LAYER triumph_hellgun
+QUAD ld_black -1.53 -2.9757 -0.4243   -1.53 -2.8457 -0.2296   -1.53 -3.0304 -0.1531   -1.53 -3.1172 -0.2828 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.1704 -0.5543   -1.53 -2.9757 -0.4243   -1.53 -3.1172 -0.2828   -1.53 -3.2469 -0.3696 LAYER triumph_hellgun
+QUAD ld_black -1.53 -3.4 -0.6   -1.53 -3.1704 -0.5543   -1.53 -3.2469 -0.3696   -1.53 -3.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.8 0   -1.53 -2.6 0   -1.53 -2.6609 -0.3062   -1.22 -1.9218 -0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.9218 -0.6123   -1.53 -2.6609 -0.3062   -1.53 -2.8343 -0.5657   -1.22 -2.2686 -1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.2686 -1.1314   -1.53 -2.8343 -0.5657   -1.53 -3.0938 -0.7391   -1.22 -2.7877 -1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.7877 -1.4782   -1.53 -3.0938 -0.7391   -1.53 -3.4 -0.8   -1.22 -3.4 -1.6 LAYER triumph_hellgun
+QUAD ld_black -1.22 -3.4 -1.6   -1.53 -3.4 -0.8   -1.53 -3.7062 -0.7391   -1.22 -4.0123 -1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.0123 -1.4782   -1.53 -3.7062 -0.7391   -1.53 -3.9657 -0.5657   -1.22 -4.5314 -1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.5314 -1.1314   -1.53 -3.9657 -0.5657   -1.53 -4.1391 -0.3062   -1.22 -4.8782 -0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.8782 -0.6123   -1.53 -4.1391 -0.3062   -1.53 -4.2 0   -1.22 -5 0 LAYER triumph_hellgun
+QUAD ld_black -1.22 -5 0   -1.53 -4.2 0   -1.53 -4.1391 0.3062   -1.22 -4.8782 0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.8782 0.6123   -1.53 -4.1391 0.3062   -1.53 -3.9657 0.5657   -1.22 -4.5314 1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.5314 1.1314   -1.53 -3.9657 0.5657   -1.53 -3.7062 0.7391   -1.22 -4.0123 1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.0123 1.4782   -1.53 -3.7062 0.7391   -1.53 -3.4 0.8   -1.22 -3.4 1.6 LAYER triumph_hellgun
+QUAD ld_black -1.22 -3.4 1.6   -1.53 -3.4 0.8   -1.53 -3.0938 0.7391   -1.22 -2.7877 1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.7877 1.4782   -1.53 -3.0938 0.7391   -1.53 -2.8343 0.5657   -1.22 -2.2686 1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.2686 1.1314   -1.53 -2.8343 0.5657   -1.53 -2.6609 0.3062   -1.22 -1.9218 0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.9218 0.6123   -1.53 -2.6609 0.3062   -1.53 -2.6 0   -1.22 -1.8 0 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.8 0   -1.22 -1.9218 -0.6123   -1 -1.5522 -0.7654   -1 -1.4 0 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.9218 -0.6123   -1.22 -2.2686 -1.1314   -1 -1.9858 -1.4142   -1 -1.5522 -0.7654 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.2686 -1.1314   -1.22 -2.7877 -1.4782   -1 -2.6346 -1.8478   -1 -1.9858 -1.4142 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.7877 -1.4782   -1.22 -3.4 -1.6   -1 -3.4 -2   -1 -2.6346 -1.8478 LAYER triumph_hellgun
+QUAD ld_black -1.22 -3.4 -1.6   -1.22 -4.0123 -1.4782   -1 -4.1654 -1.8478   -1 -3.4 -2 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.0123 -1.4782   -1.22 -4.5314 -1.1314   -1 -4.8142 -1.4142   -1 -4.1654 -1.8478 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.5314 -1.1314   -1.22 -4.8782 -0.6123   -1 -5.2478 -0.7654   -1 -4.8142 -1.4142 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.8782 -0.6123   -1.22 -5 0   -1 -5.4 0   -1 -5.2478 -0.7654 LAYER triumph_hellgun
+QUAD ld_black -1.22 -5 0   -1.22 -4.8782 0.6123   -1 -5.2478 0.7654   -1 -5.4 0 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.8782 0.6123   -1.22 -4.5314 1.1314   -1 -4.8142 1.4142   -1 -5.2478 0.7654 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.5314 1.1314   -1.22 -4.0123 1.4782   -1 -4.1654 1.8478   -1 -4.8142 1.4142 LAYER triumph_hellgun
+QUAD ld_black -1.22 -4.0123 1.4782   -1.22 -3.4 1.6   -1 -3.4 2   -1 -4.1654 1.8478 LAYER triumph_hellgun
+QUAD ld_black -1.22 -3.4 1.6   -1.22 -2.7877 1.4782   -1 -2.6346 1.8478   -1 -3.4 2 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.7877 1.4782   -1.22 -2.2686 1.1314   -1 -1.9858 1.4142   -1 -2.6346 1.8478 LAYER triumph_hellgun
+QUAD ld_black -1.22 -2.2686 1.1314   -1.22 -1.9218 0.6123   -1 -1.5522 0.7654   -1 -1.9858 1.4142 LAYER triumph_hellgun
+QUAD ld_black -1.22 -1.9218 0.6123   -1.22 -1.8 0   -1 -1.4 0   -1 -1.5522 0.7654 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2 0   -1.63 -2.2913 -0.4592   -1.8 -2.8457 -0.2296   -1.8 -2.8 0 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2913 -0.4592   -1.63 -2.5515 -0.8485   -1.8 -2.9757 -0.4243   -1.8 -2.8457 -0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.5515 -0.8485   -1.63 -2.9408 -1.1087   -1.8 -3.1704 -0.5543   -1.8 -2.9757 -0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.9408 -1.1087   -1.63 -3.4 -1.2   -1.8 -3.4 -0.6   -1.8 -3.1704 -0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.4 -1.2   -1.63 -3.8592 -1.1087   -1.8 -3.6296 -0.5543   -1.8 -3.4 -0.6 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.8592 -1.1087   -1.63 -4.2485 -0.8485   -1.8 -3.8243 -0.4243   -1.8 -3.6296 -0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.2485 -0.8485   -1.63 -4.5087 -0.4592   -1.8 -3.9543 -0.2296   -1.8 -3.8243 -0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.5087 -0.4592   -1.63 -4.6 0   -1.8 -4 0   -1.8 -3.9543 -0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.6 0   -1.63 -4.5087 0.4592   -1.8 -3.9543 0.2296   -1.8 -4 0 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.5087 0.4592   -1.63 -4.2485 0.8485   -1.8 -3.8243 0.4243   -1.8 -3.9543 0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.2485 0.8485   -1.63 -3.8592 1.1087   -1.8 -3.6296 0.5543   -1.8 -3.8243 0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.8592 1.1087   -1.63 -3.4 1.2   -1.8 -3.4 0.6   -1.8 -3.6296 0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.4 1.2   -1.63 -2.9408 1.1087   -1.8 -3.1704 0.5543   -1.8 -3.4 0.6 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.9408 1.1087   -1.63 -2.5515 0.8485   -1.8 -2.9757 0.4243   -1.8 -3.1704 0.5543 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.5515 0.8485   -1.63 -2.2913 0.4592   -1.8 -2.8457 0.2296   -1.8 -2.9757 0.4243 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2913 0.4592   -1.63 -2.2 0   -1.8 -2.8 0   -1.8 -2.8457 0.2296 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2 0   -1.47 -1.8 0   -1.47 -1.9218 -0.6123   -1.63 -2.2913 -0.4592 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2913 -0.4592   -1.47 -1.9218 -0.6123   -1.47 -2.2686 -1.1314   -1.63 -2.5515 -0.8485 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.5515 -0.8485   -1.47 -2.2686 -1.1314   -1.47 -2.7877 -1.4782   -1.63 -2.9408 -1.1087 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.9408 -1.1087   -1.47 -2.7877 -1.4782   -1.47 -3.4 -1.6   -1.63 -3.4 -1.2 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.4 -1.2   -1.47 -3.4 -1.6   -1.47 -4.0123 -1.4782   -1.63 -3.8592 -1.1087 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.8592 -1.1087   -1.47 -4.0123 -1.4782   -1.47 -4.5314 -1.1314   -1.63 -4.2485 -0.8485 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.2485 -0.8485   -1.47 -4.5314 -1.1314   -1.47 -4.8782 -0.6123   -1.63 -4.5087 -0.4592 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.5087 -0.4592   -1.47 -4.8782 -0.6123   -1.47 -5 0   -1.63 -4.6 0 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.6 0   -1.47 -5 0   -1.47 -4.8782 0.6123   -1.63 -4.5087 0.4592 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.5087 0.4592   -1.47 -4.8782 0.6123   -1.47 -4.5314 1.1314   -1.63 -4.2485 0.8485 LAYER triumph_hellgun
+QUAD ld_black -1.63 -4.2485 0.8485   -1.47 -4.5314 1.1314   -1.47 -4.0123 1.4782   -1.63 -3.8592 1.1087 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.8592 1.1087   -1.47 -4.0123 1.4782   -1.47 -3.4 1.6   -1.63 -3.4 1.2 LAYER triumph_hellgun
+QUAD ld_black -1.63 -3.4 1.2   -1.47 -3.4 1.6   -1.47 -2.7877 1.4782   -1.63 -2.9408 1.1087 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.9408 1.1087   -1.47 -2.7877 1.4782   -1.47 -2.2686 1.1314   -1.63 -2.5515 0.8485 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.5515 0.8485   -1.47 -2.2686 1.1314   -1.47 -1.9218 0.6123   -1.63 -2.2913 0.4592 LAYER triumph_hellgun
+QUAD ld_black -1.63 -2.2913 0.4592   -1.47 -1.9218 0.6123   -1.47 -1.8 0   -1.63 -2.2 0 LAYER triumph_hellgun
+QUAD ld_black -1.47 -1.8 0   -1.24 -1.4 0   -1.24 -1.5522 -0.7654   -1.47 -1.9218 -0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.47 -1.9218 -0.6123   -1.24 -1.5522 -0.7654   -1.24 -1.9858 -1.4142   -1.47 -2.2686 -1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.47 -2.2686 -1.1314   -1.24 -1.9858 -1.4142   -1.24 -2.6346 -1.8478   -1.47 -2.7877 -1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.47 -2.7877 -1.4782   -1.24 -2.6346 -1.8478   -1.24 -3.4 -2   -1.47 -3.4 -1.6 LAYER triumph_hellgun
+QUAD ld_black -1.47 -3.4 -1.6   -1.24 -3.4 -2   -1.24 -4.1654 -1.8478   -1.47 -4.0123 -1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.0123 -1.4782   -1.24 -4.1654 -1.8478   -1.24 -4.8142 -1.4142   -1.47 -4.5314 -1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.5314 -1.1314   -1.24 -4.8142 -1.4142   -1.24 -5.2478 -0.7654   -1.47 -4.8782 -0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.8782 -0.6123   -1.24 -5.2478 -0.7654   -1.24 -5.4 0   -1.47 -5 0 LAYER triumph_hellgun
+QUAD ld_black -1.47 -5 0   -1.24 -5.4 0   -1.24 -5.2478 0.7654   -1.47 -4.8782 0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.8782 0.6123   -1.24 -5.2478 0.7654   -1.24 -4.8142 1.4142   -1.47 -4.5314 1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.5314 1.1314   -1.24 -4.8142 1.4142   -1.24 -4.1654 1.8478   -1.47 -4.0123 1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.47 -4.0123 1.4782   -1.24 -4.1654 1.8478   -1.24 -3.4 2   -1.47 -3.4 1.6 LAYER triumph_hellgun
+QUAD ld_black -1.47 -3.4 1.6   -1.24 -3.4 2   -1.24 -2.6346 1.8478   -1.47 -2.7877 1.4782 LAYER triumph_hellgun
+QUAD ld_black -1.47 -2.7877 1.4782   -1.24 -2.6346 1.8478   -1.24 -1.9858 1.4142   -1.47 -2.2686 1.1314 LAYER triumph_hellgun
+QUAD ld_black -1.47 -2.2686 1.1314   -1.24 -1.9858 1.4142   -1.24 -1.5522 0.7654   -1.47 -1.9218 0.6123 LAYER triumph_hellgun
+QUAD ld_black -1.47 -1.9218 0.6123   -1.24 -1.5522 0.7654   -1.24 -1.4 0   -1.47 -1.8 0 LAYER triumph_hellgun
+QUAD ld_black 1 -1.4 0   1 -1.5522 0.7654   1.24 -1.5522 0.7654   1.24 -1.4 0 LAYER triumph_hellgun
+QUAD ld_black 1 -1.5522 0.7654   1 -1.9858 1.4142   1.24 -1.9858 1.4142   1.24 -1.5522 0.7654 LAYER triumph_hellgun
+QUAD ld_black 1 -1.9858 1.4142   1 -2.6346 1.8478   1.24 -2.6346 1.8478   1.24 -1.9858 1.4142 LAYER triumph_hellgun
+QUAD ld_black 1 -2.6346 1.8478   1 -3.4 2   1.24 -3.4 2   1.24 -2.6346 1.8478 LAYER triumph_hellgun
+QUAD ld_black 1 -3.4 2   1 -4.1654 1.8478   1.24 -4.1654 1.8478   1.24 -3.4 2 LAYER triumph_hellgun
+QUAD ld_black 1 -4.1654 1.8478   1 -4.8142 1.4142   1.24 -4.8142 1.4142   1.24 -4.1654 1.8478 LAYER triumph_hellgun
+QUAD ld_black 1 -4.8142 1.4142   1 -5.2478 0.7654   1.24 -5.2478 0.7654   1.24 -4.8142 1.4142 LAYER triumph_hellgun
+QUAD ld_black 1 -5.2478 0.7654   1 -5.4 0   1.24 -5.4 0   1.24 -5.2478 0.7654 LAYER triumph_hellgun
+QUAD ld_black 1 -5.4 0   1 -5.2478 -0.7654   1.24 -5.2478 -0.7654   1.24 -5.4 0 LAYER triumph_hellgun
+QUAD ld_black 1 -5.2478 -0.7654   1 -4.8142 -1.4142   1.24 -4.8142 -1.4142   1.24 -5.2478 -0.7654 LAYER triumph_hellgun
+QUAD ld_black 1 -4.8142 -1.4142   1 -4.1654 -1.8478   1.24 -4.1654 -1.8478   1.24 -4.8142 -1.4142 LAYER triumph_hellgun
+QUAD ld_black 1 -4.1654 -1.8478   1 -3.4 -2   1.24 -3.4 -2   1.24 -4.1654 -1.8478 LAYER triumph_hellgun
+QUAD ld_black 1 -3.4 -2   1 -2.6346 -1.8478   1.24 -2.6346 -1.8478   1.24 -3.4 -2 LAYER triumph_hellgun
+QUAD ld_black 1 -2.6346 -1.8478   1 -1.9858 -1.4142   1.24 -1.9858 -1.4142   1.24 -2.6346 -1.8478 LAYER triumph_hellgun
+QUAD ld_black 1 -1.9858 -1.4142   1 -1.5522 -0.7654   1.24 -1.5522 -0.7654   1.24 -1.9858 -1.4142 LAYER triumph_hellgun
+QUAD ld_black 1 -1.5522 -0.7654   1 -1.4 0   1.24 -1.4 0   1.24 -1.5522 -0.7654 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3 0   1.8 -3 0   1.8 -3.0304 0.1531   1.53 -3.0304 0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.0304 0.1531   1.8 -3.0304 0.1531   1.8 -3.1172 0.2828   1.53 -3.1172 0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1172 0.2828   1.8 -3.1172 0.2828   1.8 -3.2469 0.3696   1.53 -3.2469 0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.2469 0.3696   1.8 -3.2469 0.3696   1.8 -3.4 0.4   1.53 -3.4 0.4 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 0.4   1.8 -3.4 0.4   1.8 -3.5531 0.3696   1.53 -3.5531 0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.5531 0.3696   1.8 -3.5531 0.3696   1.8 -3.6828 0.2828   1.53 -3.6828 0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6828 0.2828   1.8 -3.6828 0.2828   1.8 -3.7696 0.1531   1.53 -3.7696 0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.7696 0.1531   1.8 -3.7696 0.1531   1.8 -3.8 0   1.53 -3.8 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.8 0   1.8 -3.8 0   1.8 -3.7696 -0.1531   1.53 -3.7696 -0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.7696 -0.1531   1.8 -3.7696 -0.1531   1.8 -3.6828 -0.2828   1.53 -3.6828 -0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6828 -0.2828   1.8 -3.6828 -0.2828   1.8 -3.5531 -0.3696   1.53 -3.5531 -0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.5531 -0.3696   1.8 -3.5531 -0.3696   1.8 -3.4 -0.4   1.53 -3.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 -0.4   1.8 -3.4 -0.4   1.8 -3.2469 -0.3696   1.53 -3.2469 -0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.2469 -0.3696   1.8 -3.2469 -0.3696   1.8 -3.1172 -0.2828   1.53 -3.1172 -0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1172 -0.2828   1.8 -3.1172 -0.2828   1.8 -3.0304 -0.1531   1.53 -3.0304 -0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.0304 -0.1531   1.8 -3.0304 -0.1531   1.8 -3 0   1.53 -3 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8 0   1.53 -2.8457 0.2296   1.4 -2.8457 0.2296   1.4 -2.8 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8457 0.2296   1.53 -2.9757 0.4243   1.4 -2.9757 0.4243   1.4 -2.8457 0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.9757 0.4243   1.53 -3.1704 0.5543   1.4 -3.1704 0.5543   1.4 -2.9757 0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1704 0.5543   1.53 -3.4 0.6   1.4 -3.4 0.6   1.4 -3.1704 0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 0.6   1.53 -3.6296 0.5543   1.4 -3.6296 0.5543   1.4 -3.4 0.6 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6296 0.5543   1.53 -3.8243 0.4243   1.4 -3.8243 0.4243   1.4 -3.6296 0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.8243 0.4243   1.53 -3.9543 0.2296   1.4 -3.9543 0.2296   1.4 -3.8243 0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9543 0.2296   1.53 -4 0   1.4 -4 0   1.4 -3.9543 0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.53 -4 0   1.53 -3.9543 -0.2296   1.4 -3.9543 -0.2296   1.4 -4 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9543 -0.2296   1.53 -3.8243 -0.4243   1.4 -3.8243 -0.4243   1.4 -3.9543 -0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.8243 -0.4243   1.53 -3.6296 -0.5543   1.4 -3.6296 -0.5543   1.4 -3.8243 -0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6296 -0.5543   1.53 -3.4 -0.6   1.4 -3.4 -0.6   1.4 -3.6296 -0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 -0.6   1.53 -3.1704 -0.5543   1.4 -3.1704 -0.5543   1.4 -3.4 -0.6 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1704 -0.5543   1.53 -2.9757 -0.4243   1.4 -2.9757 -0.4243   1.4 -3.1704 -0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.9757 -0.4243   1.53 -2.8457 -0.2296   1.4 -2.8457 -0.2296   1.4 -2.9757 -0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8457 -0.2296   1.53 -2.8 0   1.4 -2.8 0   1.4 -2.8457 -0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.6 0   1.4 -2.6 0   1.4 -2.6609 0.3062   1.53 -2.6609 0.3062 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.6609 0.3062   1.4 -2.6609 0.3062   1.4 -2.8343 0.5657   1.53 -2.8343 0.5657 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8343 0.5657   1.4 -2.8343 0.5657   1.4 -3.0938 0.7391   1.53 -3.0938 0.7391 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.0938 0.7391   1.4 -3.0938 0.7391   1.4 -3.4 0.8   1.53 -3.4 0.8 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 0.8   1.4 -3.4 0.8   1.4 -3.7062 0.7391   1.53 -3.7062 0.7391 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.7062 0.7391   1.4 -3.7062 0.7391   1.4 -3.9657 0.5657   1.53 -3.9657 0.5657 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9657 0.5657   1.4 -3.9657 0.5657   1.4 -4.1391 0.3062   1.53 -4.1391 0.3062 LAYER triumph_hellgun
+QUAD ld_black 1.53 -4.1391 0.3062   1.4 -4.1391 0.3062   1.4 -4.2 0   1.53 -4.2 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -4.2 0   1.4 -4.2 0   1.4 -4.1391 -0.3062   1.53 -4.1391 -0.3062 LAYER triumph_hellgun
+QUAD ld_black 1.53 -4.1391 -0.3062   1.4 -4.1391 -0.3062   1.4 -3.9657 -0.5657   1.53 -3.9657 -0.5657 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9657 -0.5657   1.4 -3.9657 -0.5657   1.4 -3.7062 -0.7391   1.53 -3.7062 -0.7391 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.7062 -0.7391   1.4 -3.7062 -0.7391   1.4 -3.4 -0.8   1.53 -3.4 -0.8 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 -0.8   1.4 -3.4 -0.8   1.4 -3.0938 -0.7391   1.53 -3.0938 -0.7391 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.0938 -0.7391   1.4 -3.0938 -0.7391   1.4 -2.8343 -0.5657   1.53 -2.8343 -0.5657 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8343 -0.5657   1.4 -2.8343 -0.5657   1.4 -2.6609 -0.3062   1.53 -2.6609 -0.3062 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.6609 -0.3062   1.4 -2.6609 -0.3062   1.4 -2.6 0   1.53 -2.6 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6296 0.5543   1.53 -3.4 0.6   1.53 -3.4 0.4   1.53 -3.5531 0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.8243 0.4243   1.53 -3.6296 0.5543   1.53 -3.5531 0.3696   1.53 -3.6828 0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9543 0.2296   1.53 -3.8243 0.4243   1.53 -3.6828 0.2828   1.53 -3.7696 0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -4 0   1.53 -3.9543 0.2296   1.53 -3.7696 0.1531   1.53 -3.8 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.9543 -0.2296   1.53 -4 0   1.53 -3.8 0   1.53 -3.7696 -0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.8243 -0.4243   1.53 -3.9543 -0.2296   1.53 -3.7696 -0.1531   1.53 -3.6828 -0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.6296 -0.5543   1.53 -3.8243 -0.4243   1.53 -3.6828 -0.2828   1.53 -3.5531 -0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 -0.6   1.53 -3.6296 -0.5543   1.53 -3.5531 -0.3696   1.53 -3.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1704 -0.5543   1.53 -3.4 -0.6   1.53 -3.4 -0.4   1.53 -3.2469 -0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.9757 -0.4243   1.53 -3.1704 -0.5543   1.53 -3.2469 -0.3696   1.53 -3.1172 -0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8457 -0.2296   1.53 -2.9757 -0.4243   1.53 -3.1172 -0.2828   1.53 -3.0304 -0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8 0   1.53 -2.8457 -0.2296   1.53 -3.0304 -0.1531   1.53 -3 0 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.8457 0.2296   1.53 -2.8 0   1.53 -3 0   1.53 -3.0304 0.1531 LAYER triumph_hellgun
+QUAD ld_black 1.53 -2.9757 0.4243   1.53 -2.8457 0.2296   1.53 -3.0304 0.1531   1.53 -3.1172 0.2828 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.1704 0.5543   1.53 -2.9757 0.4243   1.53 -3.1172 0.2828   1.53 -3.2469 0.3696 LAYER triumph_hellgun
+QUAD ld_black 1.53 -3.4 0.6   1.53 -3.1704 0.5543   1.53 -3.2469 0.3696   1.53 -3.4 0.4 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.8 0   1.53 -2.6 0   1.53 -2.6609 0.3062   1.22 -1.9218 0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.9218 0.6123   1.53 -2.6609 0.3062   1.53 -2.8343 0.5657   1.22 -2.2686 1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.2686 1.1314   1.53 -2.8343 0.5657   1.53 -3.0938 0.7391   1.22 -2.7877 1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.7877 1.4782   1.53 -3.0938 0.7391   1.53 -3.4 0.8   1.22 -3.4 1.6 LAYER triumph_hellgun
+QUAD ld_black 1.22 -3.4 1.6   1.53 -3.4 0.8   1.53 -3.7062 0.7391   1.22 -4.0123 1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.0123 1.4782   1.53 -3.7062 0.7391   1.53 -3.9657 0.5657   1.22 -4.5314 1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.5314 1.1314   1.53 -3.9657 0.5657   1.53 -4.1391 0.3062   1.22 -4.8782 0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.8782 0.6123   1.53 -4.1391 0.3062   1.53 -4.2 0   1.22 -5 0 LAYER triumph_hellgun
+QUAD ld_black 1.22 -5 0   1.53 -4.2 0   1.53 -4.1391 -0.3062   1.22 -4.8782 -0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.8782 -0.6123   1.53 -4.1391 -0.3062   1.53 -3.9657 -0.5657   1.22 -4.5314 -1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.5314 -1.1314   1.53 -3.9657 -0.5657   1.53 -3.7062 -0.7391   1.22 -4.0123 -1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.0123 -1.4782   1.53 -3.7062 -0.7391   1.53 -3.4 -0.8   1.22 -3.4 -1.6 LAYER triumph_hellgun
+QUAD ld_black 1.22 -3.4 -1.6   1.53 -3.4 -0.8   1.53 -3.0938 -0.7391   1.22 -2.7877 -1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.7877 -1.4782   1.53 -3.0938 -0.7391   1.53 -2.8343 -0.5657   1.22 -2.2686 -1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.2686 -1.1314   1.53 -2.8343 -0.5657   1.53 -2.6609 -0.3062   1.22 -1.9218 -0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.9218 -0.6123   1.53 -2.6609 -0.3062   1.53 -2.6 0   1.22 -1.8 0 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.8 0   1.22 -1.9218 0.6123   1 -1.5522 0.7654   1 -1.4 0 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.9218 0.6123   1.22 -2.2686 1.1314   1 -1.9858 1.4142   1 -1.5522 0.7654 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.2686 1.1314   1.22 -2.7877 1.4782   1 -2.6346 1.8478   1 -1.9858 1.4142 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.7877 1.4782   1.22 -3.4 1.6   1 -3.4 2   1 -2.6346 1.8478 LAYER triumph_hellgun
+QUAD ld_black 1.22 -3.4 1.6   1.22 -4.0123 1.4782   1 -4.1654 1.8478   1 -3.4 2 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.0123 1.4782   1.22 -4.5314 1.1314   1 -4.8142 1.4142   1 -4.1654 1.8478 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.5314 1.1314   1.22 -4.8782 0.6123   1 -5.2478 0.7654   1 -4.8142 1.4142 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.8782 0.6123   1.22 -5 0   1 -5.4 0   1 -5.2478 0.7654 LAYER triumph_hellgun
+QUAD ld_black 1.22 -5 0   1.22 -4.8782 -0.6123   1 -5.2478 -0.7654   1 -5.4 0 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.8782 -0.6123   1.22 -4.5314 -1.1314   1 -4.8142 -1.4142   1 -5.2478 -0.7654 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.5314 -1.1314   1.22 -4.0123 -1.4782   1 -4.1654 -1.8478   1 -4.8142 -1.4142 LAYER triumph_hellgun
+QUAD ld_black 1.22 -4.0123 -1.4782   1.22 -3.4 -1.6   1 -3.4 -2   1 -4.1654 -1.8478 LAYER triumph_hellgun
+QUAD ld_black 1.22 -3.4 -1.6   1.22 -2.7877 -1.4782   1 -2.6346 -1.8478   1 -3.4 -2 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.7877 -1.4782   1.22 -2.2686 -1.1314   1 -1.9858 -1.4142   1 -2.6346 -1.8478 LAYER triumph_hellgun
+QUAD ld_black 1.22 -2.2686 -1.1314   1.22 -1.9218 -0.6123   1 -1.5522 -0.7654   1 -1.9858 -1.4142 LAYER triumph_hellgun
+QUAD ld_black 1.22 -1.9218 -0.6123   1.22 -1.8 0   1 -1.4 0   1 -1.5522 -0.7654 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2 0   1.63 -2.2913 0.4592   1.8 -2.8457 0.2296   1.8 -2.8 0 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2913 0.4592   1.63 -2.5515 0.8485   1.8 -2.9757 0.4243   1.8 -2.8457 0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.5515 0.8485   1.63 -2.9408 1.1087   1.8 -3.1704 0.5543   1.8 -2.9757 0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.9408 1.1087   1.63 -3.4 1.2   1.8 -3.4 0.6   1.8 -3.1704 0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.4 1.2   1.63 -3.8592 1.1087   1.8 -3.6296 0.5543   1.8 -3.4 0.6 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.8592 1.1087   1.63 -4.2485 0.8485   1.8 -3.8243 0.4243   1.8 -3.6296 0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.2485 0.8485   1.63 -4.5087 0.4592   1.8 -3.9543 0.2296   1.8 -3.8243 0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.5087 0.4592   1.63 -4.6 0   1.8 -4 0   1.8 -3.9543 0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.6 0   1.63 -4.5087 -0.4592   1.8 -3.9543 -0.2296   1.8 -4 0 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.5087 -0.4592   1.63 -4.2485 -0.8485   1.8 -3.8243 -0.4243   1.8 -3.9543 -0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.2485 -0.8485   1.63 -3.8592 -1.1087   1.8 -3.6296 -0.5543   1.8 -3.8243 -0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.8592 -1.1087   1.63 -3.4 -1.2   1.8 -3.4 -0.6   1.8 -3.6296 -0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.4 -1.2   1.63 -2.9408 -1.1087   1.8 -3.1704 -0.5543   1.8 -3.4 -0.6 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.9408 -1.1087   1.63 -2.5515 -0.8485   1.8 -2.9757 -0.4243   1.8 -3.1704 -0.5543 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.5515 -0.8485   1.63 -2.2913 -0.4592   1.8 -2.8457 -0.2296   1.8 -2.9757 -0.4243 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2913 -0.4592   1.63 -2.2 0   1.8 -2.8 0   1.8 -2.8457 -0.2296 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2 0   1.47 -1.8 0   1.47 -1.9218 0.6123   1.63 -2.2913 0.4592 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2913 0.4592   1.47 -1.9218 0.6123   1.47 -2.2686 1.1314   1.63 -2.5515 0.8485 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.5515 0.8485   1.47 -2.2686 1.1314   1.47 -2.7877 1.4782   1.63 -2.9408 1.1087 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.9408 1.1087   1.47 -2.7877 1.4782   1.47 -3.4 1.6   1.63 -3.4 1.2 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.4 1.2   1.47 -3.4 1.6   1.47 -4.0123 1.4782   1.63 -3.8592 1.1087 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.8592 1.1087   1.47 -4.0123 1.4782   1.47 -4.5314 1.1314   1.63 -4.2485 0.8485 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.2485 0.8485   1.47 -4.5314 1.1314   1.47 -4.8782 0.6123   1.63 -4.5087 0.4592 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.5087 0.4592   1.47 -4.8782 0.6123   1.47 -5 0   1.63 -4.6 0 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.6 0   1.47 -5 0   1.47 -4.8782 -0.6123   1.63 -4.5087 -0.4592 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.5087 -0.4592   1.47 -4.8782 -0.6123   1.47 -4.5314 -1.1314   1.63 -4.2485 -0.8485 LAYER triumph_hellgun
+QUAD ld_black 1.63 -4.2485 -0.8485   1.47 -4.5314 -1.1314   1.47 -4.0123 -1.4782   1.63 -3.8592 -1.1087 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.8592 -1.1087   1.47 -4.0123 -1.4782   1.47 -3.4 -1.6   1.63 -3.4 -1.2 LAYER triumph_hellgun
+QUAD ld_black 1.63 -3.4 -1.2   1.47 -3.4 -1.6   1.47 -2.7877 -1.4782   1.63 -2.9408 -1.1087 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.9408 -1.1087   1.47 -2.7877 -1.4782   1.47 -2.2686 -1.1314   1.63 -2.5515 -0.8485 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.5515 -0.8485   1.47 -2.2686 -1.1314   1.47 -1.9218 -0.6123   1.63 -2.2913 -0.4592 LAYER triumph_hellgun
+QUAD ld_black 1.63 -2.2913 -0.4592   1.47 -1.9218 -0.6123   1.47 -1.8 0   1.63 -2.2 0 LAYER triumph_hellgun
+QUAD ld_black 1.47 -1.8 0   1.24 -1.4 0   1.24 -1.5522 0.7654   1.47 -1.9218 0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.47 -1.9218 0.6123   1.24 -1.5522 0.7654   1.24 -1.9858 1.4142   1.47 -2.2686 1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.47 -2.2686 1.1314   1.24 -1.9858 1.4142   1.24 -2.6346 1.8478   1.47 -2.7877 1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.47 -2.7877 1.4782   1.24 -2.6346 1.8478   1.24 -3.4 2   1.47 -3.4 1.6 LAYER triumph_hellgun
+QUAD ld_black 1.47 -3.4 1.6   1.24 -3.4 2   1.24 -4.1654 1.8478   1.47 -4.0123 1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.0123 1.4782   1.24 -4.1654 1.8478   1.24 -4.8142 1.4142   1.47 -4.5314 1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.5314 1.1314   1.24 -4.8142 1.4142   1.24 -5.2478 0.7654   1.47 -4.8782 0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.8782 0.6123   1.24 -5.2478 0.7654   1.24 -5.4 0   1.47 -5 0 LAYER triumph_hellgun
+QUAD ld_black 1.47 -5 0   1.24 -5.4 0   1.24 -5.2478 -0.7654   1.47 -4.8782 -0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.8782 -0.6123   1.24 -5.2478 -0.7654   1.24 -4.8142 -1.4142   1.47 -4.5314 -1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.5314 -1.1314   1.24 -4.8142 -1.4142   1.24 -4.1654 -1.8478   1.47 -4.0123 -1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.47 -4.0123 -1.4782   1.24 -4.1654 -1.8478   1.24 -3.4 -2   1.47 -3.4 -1.6 LAYER triumph_hellgun
+QUAD ld_black 1.47 -3.4 -1.6   1.24 -3.4 -2   1.24 -2.6346 -1.8478   1.47 -2.7877 -1.4782 LAYER triumph_hellgun
+QUAD ld_black 1.47 -2.7877 -1.4782   1.24 -2.6346 -1.8478   1.24 -1.9858 -1.4142   1.47 -2.2686 -1.1314 LAYER triumph_hellgun
+QUAD ld_black 1.47 -2.2686 -1.1314   1.24 -1.9858 -1.4142   1.24 -1.5522 -0.7654   1.47 -1.9218 -0.6123 LAYER triumph_hellgun
+QUAD ld_black 1.47 -1.9218 -0.6123   1.24 -1.5522 -0.7654   1.24 -1.4 0   1.47 -1.8 0 LAYER triumph_hellgun
+QUAD ld_black -2.6 -2.4 0.4   -2.8 -3 0.4   -2.8 -3.8 0.4   -2.6 -4.4 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.6 -4.4 -0.4   -2.8 -3.8 -0.4   -2.8 -3 -0.4   -2.6 -2.4 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 -0.4   -2.8304 -3.5531 -0.4   -2.8 -3.4 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 -0.4   -2.9172 -3.6828 -0.4   -2.8304 -3.5531 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 -0.4   -3.0469 -3.7696 -0.4   -2.9172 -3.6828 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 -0.4   -3.2 -3.8 -0.4   -3.0469 -3.7696 -0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3.8 -0.4   -3.3531 -3.7696 -0.4   -3.2 -3.8 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 -0.4   -2.8 -3.4 -0.4   -2.8304 -3.2469 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 -0.4   -2.8304 -3.2469 -0.4   -2.9172 -3.1172 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 -0.4   -2.9172 -3.1172 -0.4   -3.0469 -3.0304 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 -0.4   -3.0469 -3.0304 -0.4   -3.2 -3 -0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3 -0.4   -3.2 -3 -0.4   -3.3531 -3.0304 -0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 0.4   -2.8 -3.4 0.4   -2.8304 -3.5531 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 0.4   -2.8304 -3.5531 0.4   -2.9172 -3.6828 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 0.4   -2.9172 -3.6828 0.4   -3.0469 -3.7696 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3.8 0.4   -3.0469 -3.7696 0.4   -3.2 -3.8 0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3.8 0.4   -3.2 -3.8 0.4   -3.3531 -3.7696 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 0.4   -2.8304 -3.2469 0.4   -2.8 -3.4 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 0.4   -2.9172 -3.1172 0.4   -2.8304 -3.2469 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 0.4   -3.0469 -3.0304 0.4   -2.9172 -3.1172 0.4 LAYER triumph_hellgun
+TRI ld_black -2.8 -3 0.4   -3.2 -3 0.4   -3.0469 -3.0304 0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3 0.4   -3.3531 -3.0304 0.4   -3.2 -3 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.8304 -3.5531 -0.4   -2.8304 -3.5531 0.4   -2.8 -3.4 0.4   -2.8 -3.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black -2.9172 -3.6828 -0.4   -2.9172 -3.6828 0.4   -2.8304 -3.5531 0.4   -2.8304 -3.5531 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.0469 -3.7696 -0.4   -3.0469 -3.7696 0.4   -2.9172 -3.6828 0.4   -2.9172 -3.6828 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.2 -3.8 -0.4   -3.2 -3.8 0.4   -3.0469 -3.7696 0.4   -3.0469 -3.7696 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.3531 -3.7696 -0.4   -3.3531 -3.7696 0.4   -3.2 -3.8 0.4   -3.2 -3.8 -0.4 LAYER triumph_hellgun
+QUAD ld_black -2.8304 -3.2469 -0.4   -2.8 -3.4 -0.4   -2.8 -3.4 0.4   -2.8304 -3.2469 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.9172 -3.1172 -0.4   -2.8304 -3.2469 -0.4   -2.8304 -3.2469 0.4   -2.9172 -3.1172 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.0469 -3.0304 -0.4   -2.9172 -3.1172 -0.4   -2.9172 -3.1172 0.4   -3.0469 -3.0304 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.2 -3 -0.4   -3.0469 -3.0304 -0.4   -3.0469 -3.0304 0.4   -3.2 -3 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.3531 -3.0304 -0.4   -3.2 -3 -0.4   -3.2 -3 0.4   -3.3531 -3.0304 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.8 -0.4   -3.6 -3.8 0.4   -3.3531 -3.7696 0.4   -3.3531 -3.7696 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3 0.4   -3.6 -3 -0.4   -3.3531 -3.0304 -0.4   -3.3531 -3.0304 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -2.6 -0.4   -3.6 -2.6 0.4   -2.6 -2.4 0.4   -2.6 -2.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3 0.4   -3.6 -2.6 0.4   -3.6 -2.6 -0.4   -3.6 -3 -0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -4.2 0.4   -3.6 -4.2 -0.4   -2.6 -4.4 -0.4   -2.6 -4.4 0.4 LAYER triumph_hellgun
+QUAD ld_black -3.6 -3.8 -0.4   -3.6 -4.2 -0.4   -3.6 -4.2 0.4   -3.6 -3.8 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.6 -2.4 0.4   -3.6 -2.6 0.4   -3.2 -3 0.4   -2.8 -3 0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3 0.4   -3.2 -3 0.4   -3.6 -2.6 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3.8 0.4   -3.2 -3.8 0.4   -3.6 -4.2 0.4   -2.6 -4.4 0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -4.2 0.4   -3.2 -3.8 0.4   -3.6 -3.8 0.4 LAYER triumph_hellgun
+QUAD ld_black -2.8 -3 -0.4   -3.2 -3 -0.4   -3.6 -2.6 -0.4   -2.6 -2.4 -0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -2.6 -0.4   -3.2 -3 -0.4   -3.6 -3 -0.4 LAYER triumph_hellgun
+QUAD ld_black -2.6 -4.4 -0.4   -3.6 -4.2 -0.4   -3.2 -3.8 -0.4   -2.8 -3.8 -0.4 LAYER triumph_hellgun
+TRI ld_black -3.6 -3.8 -0.4   -3.2 -3.8 -0.4   -3.6 -4.2 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.6 -2.4 -0.4   2.8 -3 -0.4   2.8 -3.8 -0.4   2.6 -4.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.6 -4.4 0.4   2.8 -3.8 0.4   2.8 -3 0.4   2.6 -2.4 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 0.4   2.8304 -3.5531 0.4   2.8 -3.4 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 0.4   2.9172 -3.6828 0.4   2.8304 -3.5531 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 0.4   3.0469 -3.7696 0.4   2.9172 -3.6828 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 0.4   3.2 -3.8 0.4   3.0469 -3.7696 0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3.8 0.4   3.3531 -3.7696 0.4   3.2 -3.8 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 0.4   2.8 -3.4 0.4   2.8304 -3.2469 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 0.4   2.8304 -3.2469 0.4   2.9172 -3.1172 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 0.4   2.9172 -3.1172 0.4   3.0469 -3.0304 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 0.4   3.0469 -3.0304 0.4   3.2 -3 0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3 0.4   3.2 -3 0.4   3.3531 -3.0304 0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 -0.4   2.8 -3.4 -0.4   2.8304 -3.5531 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 -0.4   2.8304 -3.5531 -0.4   2.9172 -3.6828 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 -0.4   2.9172 -3.6828 -0.4   3.0469 -3.7696 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3.8 -0.4   3.0469 -3.7696 -0.4   3.2 -3.8 -0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3.8 -0.4   3.2 -3.8 -0.4   3.3531 -3.7696 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 -0.4   2.8304 -3.2469 -0.4   2.8 -3.4 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 -0.4   2.9172 -3.1172 -0.4   2.8304 -3.2469 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 -0.4   3.0469 -3.0304 -0.4   2.9172 -3.1172 -0.4 LAYER triumph_hellgun
+TRI ld_black 2.8 -3 -0.4   3.2 -3 -0.4   3.0469 -3.0304 -0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3 -0.4   3.3531 -3.0304 -0.4   3.2 -3 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.8304 -3.5531 0.4   2.8304 -3.5531 -0.4   2.8 -3.4 -0.4   2.8 -3.4 0.4 LAYER triumph_hellgun
+QUAD ld_black 2.9172 -3.6828 0.4   2.9172 -3.6828 -0.4   2.8304 -3.5531 -0.4   2.8304 -3.5531 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.0469 -3.7696 0.4   3.0469 -3.7696 -0.4   2.9172 -3.6828 -0.4   2.9172 -3.6828 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.2 -3.8 0.4   3.2 -3.8 -0.4   3.0469 -3.7696 -0.4   3.0469 -3.7696 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.3531 -3.7696 0.4   3.3531 -3.7696 -0.4   3.2 -3.8 -0.4   3.2 -3.8 0.4 LAYER triumph_hellgun
+QUAD ld_black 2.8304 -3.2469 0.4   2.8 -3.4 0.4   2.8 -3.4 -0.4   2.8304 -3.2469 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.9172 -3.1172 0.4   2.8304 -3.2469 0.4   2.8304 -3.2469 -0.4   2.9172 -3.1172 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.0469 -3.0304 0.4   2.9172 -3.1172 0.4   2.9172 -3.1172 -0.4   3.0469 -3.0304 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.2 -3 0.4   3.0469 -3.0304 0.4   3.0469 -3.0304 -0.4   3.2 -3 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.3531 -3.0304 0.4   3.2 -3 0.4   3.2 -3 -0.4   3.3531 -3.0304 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.8 0.4   3.6 -3.8 -0.4   3.3531 -3.7696 -0.4   3.3531 -3.7696 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3 -0.4   3.6 -3 0.4   3.3531 -3.0304 0.4   3.3531 -3.0304 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -2.6 0.4   3.6 -2.6 -0.4   2.6 -2.4 -0.4   2.6 -2.4 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3 -0.4   3.6 -2.6 -0.4   3.6 -2.6 0.4   3.6 -3 0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -4.2 -0.4   3.6 -4.2 0.4   2.6 -4.4 0.4   2.6 -4.4 -0.4 LAYER triumph_hellgun
+QUAD ld_black 3.6 -3.8 0.4   3.6 -4.2 0.4   3.6 -4.2 -0.4   3.6 -3.8 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.6 -2.4 -0.4   3.6 -2.6 -0.4   3.2 -3 -0.4   2.8 -3 -0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3 -0.4   3.2 -3 -0.4   3.6 -2.6 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3.8 -0.4   3.2 -3.8 -0.4   3.6 -4.2 -0.4   2.6 -4.4 -0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -4.2 -0.4   3.2 -3.8 -0.4   3.6 -3.8 -0.4 LAYER triumph_hellgun
+QUAD ld_black 2.8 -3 0.4   3.2 -3 0.4   3.6 -2.6 0.4   2.6 -2.4 0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -2.6 0.4   3.2 -3 0.4   3.6 -3 0.4 LAYER triumph_hellgun
+QUAD ld_black 2.6 -4.4 0.4   3.6 -4.2 0.4   3.2 -3.8 0.4   2.8 -3.8 0.4 LAYER triumph_hellgun
+TRI ld_black 3.6 -3.8 0.4   3.2 -3.8 0.4   3.6 -4.2 0.4 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.6 -1.9 0   -0.5543 -1.9 -0.2296 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.5543 -1.9 -0.2296   -0.4243 -1.9 -0.4243 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.4243 -1.9 -0.4243   -0.2296 -1.9 -0.5543 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.2296 -1.9 -0.5543   0 -1.9 -0.6 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0 -1.9 -0.6   0.2296 -1.9 -0.5543 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.2296 -1.9 -0.5543   0.4243 -1.9 -0.4243 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.4243 -1.9 -0.4243   0.5543 -1.9 -0.2296 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.5543 -1.9 -0.2296   0.6 -1.9 0 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.6 -1.9 0   0.5543 -1.9 0.2296 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.5543 -1.9 0.2296   0.4243 -1.9 0.4243 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.4243 -1.9 0.4243   0.2296 -1.9 0.5543 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0.2296 -1.9 0.5543   0 -1.9 0.6 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   0 -1.9 0.6   -0.2296 -1.9 0.5543 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.2296 -1.9 0.5543   -0.4243 -1.9 0.4243 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.4243 -1.9 0.4243   -0.5543 -1.9 0.2296 LAYER triumph_hellgun
+TRI ld_black 0 -1.9 0   -0.5543 -1.9 0.2296   -0.6 -1.9 0 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.9 -0.9239   0.3062 -1.9 -0.7391   0 -1.9 -0.8   0 -1.9 -1 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.9 -0.7071   0.5657 -1.9 -0.5657   0.3062 -1.9 -0.7391   0.3827 -1.9 -0.9239 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.9 -0.3827   0.7391 -1.9 -0.3062   0.5657 -1.9 -0.5657   0.7071 -1.9 -0.7071 LAYER triumph_hellgun
+QUAD ld_black 1 -1.9 0   0.8 -1.9 0   0.7391 -1.9 -0.3062   0.9239 -1.9 -0.3827 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.9 0.3827   0.7391 -1.9 0.3062   0.8 -1.9 0   1 -1.9 0 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.9 0.7071   0.5657 -1.9 0.5657   0.7391 -1.9 0.3062   0.9239 -1.9 0.3827 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.9 0.9239   0.3062 -1.9 0.7391   0.5657 -1.9 0.5657   0.7071 -1.9 0.7071 LAYER triumph_hellgun
+QUAD ld_black 0 -1.9 1   0 -1.9 0.8   0.3062 -1.9 0.7391   0.3827 -1.9 0.9239 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.9 0.9239   -0.3062 -1.9 0.7391   0 -1.9 0.8   0 -1.9 1 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.9 0.7071   -0.5657 -1.9 0.5657   -0.3062 -1.9 0.7391   -0.3827 -1.9 0.9239 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.9 0.3827   -0.7391 -1.9 0.3062   -0.5657 -1.9 0.5657   -0.7071 -1.9 0.7071 LAYER triumph_hellgun
+QUAD ld_black -1 -1.9 0   -0.8 -1.9 0   -0.7391 -1.9 0.3062   -0.9239 -1.9 0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.9 -0.3827   -0.7391 -1.9 -0.3062   -0.8 -1.9 0   -1 -1.9 0 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.9 -0.7071   -0.5657 -1.9 -0.5657   -0.7391 -1.9 -0.3062   -0.9239 -1.9 -0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.9 -0.9239   -0.3062 -1.9 -0.7391   -0.5657 -1.9 -0.5657   -0.7071 -1.9 -0.7071 LAYER triumph_hellgun
+QUAD ld_black 0 -1.9 -1   0 -1.9 -0.8   -0.3062 -1.9 -0.7391   -0.3827 -1.9 -0.9239 LAYER triumph_hellgun
+QUAD ld_black 1 -1.9 0   0.9239 -1.9 -0.3827   0.9239 -1.6 -0.3827   1 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.9 -0.3827   0.7071 -1.9 -0.7071   0.7071 -1.6 -0.7071   0.9239 -1.6 -0.3827 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.9 -0.7071   0.3827 -1.9 -0.9239   0.3827 -1.6 -0.9239   0.7071 -1.6 -0.7071 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.9 -0.9239   0 -1.9 -1   0 -1.6 -1   0.3827 -1.6 -0.9239 LAYER triumph_hellgun
+QUAD ld_black 0 -1.9 -1   -0.3827 -1.9 -0.9239   -0.3827 -1.6 -0.9239   0 -1.6 -1 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.9 -0.9239   -0.7071 -1.9 -0.7071   -0.7071 -1.6 -0.7071   -0.3827 -1.6 -0.9239 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.9 -0.7071   -0.9239 -1.9 -0.3827   -0.9239 -1.6 -0.3827   -0.7071 -1.6 -0.7071 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.9 -0.3827   -1 -1.9 0   -1 -1.6 0   -0.9239 -1.6 -0.3827 LAYER triumph_hellgun
+QUAD ld_black -1 -1.9 0   -0.9239 -1.9 0.3827   -0.9239 -1.6 0.3827   -1 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.9 0.3827   -0.7071 -1.9 0.7071   -0.7071 -1.6 0.7071   -0.9239 -1.6 0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.9 0.7071   -0.3827 -1.9 0.9239   -0.3827 -1.6 0.9239   -0.7071 -1.6 0.7071 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.9 0.9239   0 -1.9 1   0 -1.6 1   -0.3827 -1.6 0.9239 LAYER triumph_hellgun
+QUAD ld_black 0 -1.9 1   0.3827 -1.9 0.9239   0.3827 -1.6 0.9239   0 -1.6 1 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.9 0.9239   0.7071 -1.9 0.7071   0.7071 -1.6 0.7071   0.3827 -1.6 0.9239 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.9 0.7071   0.9239 -1.9 0.3827   0.9239 -1.6 0.3827   0.7071 -1.6 0.7071 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.9 0.3827   1 -1.9 0   1 -1.6 0   0.9239 -1.6 0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.6 -0.9239   -0.3062 -1.6 -0.7391   0 -1.6 -0.8   0 -1.6 -1 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.6 -0.7071   -0.5657 -1.6 -0.5657   -0.3062 -1.6 -0.7391   -0.3827 -1.6 -0.9239 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.6 -0.3827   -0.7391 -1.6 -0.3062   -0.5657 -1.6 -0.5657   -0.7071 -1.6 -0.7071 LAYER triumph_hellgun
+QUAD ld_black -1 -1.6 0   -0.8 -1.6 0   -0.7391 -1.6 -0.3062   -0.9239 -1.6 -0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.9239 -1.6 0.3827   -0.7391 -1.6 0.3062   -0.8 -1.6 0   -1 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black -0.7071 -1.6 0.7071   -0.5657 -1.6 0.5657   -0.7391 -1.6 0.3062   -0.9239 -1.6 0.3827 LAYER triumph_hellgun
+QUAD ld_black -0.3827 -1.6 0.9239   -0.3062 -1.6 0.7391   -0.5657 -1.6 0.5657   -0.7071 -1.6 0.7071 LAYER triumph_hellgun
+QUAD ld_black 0 -1.6 1   0 -1.6 0.8   -0.3062 -1.6 0.7391   -0.3827 -1.6 0.9239 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.6 0.9239   0.3062 -1.6 0.7391   0 -1.6 0.8   0 -1.6 1 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.6 0.7071   0.5657 -1.6 0.5657   0.3062 -1.6 0.7391   0.3827 -1.6 0.9239 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.6 0.3827   0.7391 -1.6 0.3062   0.5657 -1.6 0.5657   0.7071 -1.6 0.7071 LAYER triumph_hellgun
+QUAD ld_black 1 -1.6 0   0.8 -1.6 0   0.7391 -1.6 0.3062   0.9239 -1.6 0.3827 LAYER triumph_hellgun
+QUAD ld_black 0.9239 -1.6 -0.3827   0.7391 -1.6 -0.3062   0.8 -1.6 0   1 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black 0.7071 -1.6 -0.7071   0.5657 -1.6 -0.5657   0.7391 -1.6 -0.3062   0.9239 -1.6 -0.3827 LAYER triumph_hellgun
+QUAD ld_black 0.3827 -1.6 -0.9239   0.3062 -1.6 -0.7391   0.5657 -1.6 -0.5657   0.7071 -1.6 -0.7071 LAYER triumph_hellgun
+QUAD ld_black 0 -1.6 -1   0 -1.6 -0.8   0.3062 -1.6 -0.7391   0.3827 -1.6 -0.9239 LAYER triumph_hellgun
+QUAD ld_black -0.3062 -1.6 -0.7391   -0.2296 -1.6 -0.5543   0 -1.6 -0.6   0 -1.6 -0.8 LAYER triumph_hellgun
+QUAD ld_black -0.5657 -1.6 -0.5657   -0.4243 -1.6 -0.4243   -0.2296 -1.6 -0.5543   -0.3062 -1.6 -0.7391 LAYER triumph_hellgun
+QUAD ld_black -0.7391 -1.6 -0.3062   -0.5543 -1.6 -0.2296   -0.4243 -1.6 -0.4243   -0.5657 -1.6 -0.5657 LAYER triumph_hellgun
+QUAD ld_black -0.8 -1.6 0   -0.6 -1.6 0   -0.5543 -1.6 -0.2296   -0.7391 -1.6 -0.3062 LAYER triumph_hellgun
+QUAD ld_black -0.7391 -1.6 0.3062   -0.5543 -1.6 0.2296   -0.6 -1.6 0   -0.8 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black -0.5657 -1.6 0.5657   -0.4243 -1.6 0.4243   -0.5543 -1.6 0.2296   -0.7391 -1.6 0.3062 LAYER triumph_hellgun
+QUAD ld_black -0.3062 -1.6 0.7391   -0.2296 -1.6 0.5543   -0.4243 -1.6 0.4243   -0.5657 -1.6 0.5657 LAYER triumph_hellgun
+QUAD ld_black 0 -1.6 0.8   0 -1.6 0.6   -0.2296 -1.6 0.5543   -0.3062 -1.6 0.7391 LAYER triumph_hellgun
+QUAD ld_black 0.3062 -1.6 0.7391   0.2296 -1.6 0.5543   0 -1.6 0.6   0 -1.6 0.8 LAYER triumph_hellgun
+QUAD ld_black 0.5657 -1.6 0.5657   0.4243 -1.6 0.4243   0.2296 -1.6 0.5543   0.3062 -1.6 0.7391 LAYER triumph_hellgun
+QUAD ld_black 0.7391 -1.6 0.3062   0.5543 -1.6 0.2296   0.4243 -1.6 0.4243   0.5657 -1.6 0.5657 LAYER triumph_hellgun
+QUAD ld_black 0.8 -1.6 0   0.6 -1.6 0   0.5543 -1.6 0.2296   0.7391 -1.6 0.3062 LAYER triumph_hellgun
+QUAD ld_black 0.7391 -1.6 -0.3062   0.5543 -1.6 -0.2296   0.6 -1.6 0   0.8 -1.6 0 LAYER triumph_hellgun
+QUAD ld_black 0.5657 -1.6 -0.5657   0.4243 -1.6 -0.4243   0.5543 -1.6 -0.2296   0.7391 -1.6 -0.3062 LAYER triumph_hellgun
+QUAD ld_black 0.3062 -1.6 -0.7391   0.2296 -1.6 -0.5543   0.4243 -1.6 -0.4243   0.5657 -1.6 -0.5657 LAYER triumph_hellgun
+QUAD ld_black 0 -1.6 -0.8   0 -1.6 -0.6   0.2296 -1.6 -0.5543   0.3062 -1.6 -0.7391 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.6 -1.1 0   -0.5543 -1.1 -0.2296 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.5543 -1.1 -0.2296   -0.4243 -1.1 -0.4243 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.4243 -1.1 -0.4243   -0.2296 -1.1 -0.5543 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.2296 -1.1 -0.5543   0 -1.1 -0.6 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0 -1.1 -0.6   0.2296 -1.1 -0.5543 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.2296 -1.1 -0.5543   0.4243 -1.1 -0.4243 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.4243 -1.1 -0.4243   0.5543 -1.1 -0.2296 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.5543 -1.1 -0.2296   0.6 -1.1 0 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.6 -1.1 0   0.5543 -1.1 0.2296 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.5543 -1.1 0.2296   0.4243 -1.1 0.4243 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.4243 -1.1 0.4243   0.2296 -1.1 0.5543 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0.2296 -1.1 0.5543   0 -1.1 0.6 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   0 -1.1 0.6   -0.2296 -1.1 0.5543 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.2296 -1.1 0.5543   -0.4243 -1.1 0.4243 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.4243 -1.1 0.4243   -0.5543 -1.1 0.2296 LAYER triumph_hellgun
+TRI ld_yellow 0 -1.1 0   -0.5543 -1.1 0.2296   -0.6 -1.1 0 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -1.1 -0.9239   0.3062 -1.1 -0.7391   0 -1.1 -0.8   0 -1.1 -1 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -1.1 -0.7071   0.5657 -1.1 -0.5657   0.3062 -1.1 -0.7391   0.3827 -1.1 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -1.1 -0.3827   0.7391 -1.1 -0.3062   0.5657 -1.1 -0.5657   0.7071 -1.1 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 1 -1.1 0   0.8 -1.1 0   0.7391 -1.1 -0.3062   0.9239 -1.1 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -1.1 0.3827   0.7391 -1.1 0.3062   0.8 -1.1 0   1 -1.1 0 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -1.1 0.7071   0.5657 -1.1 0.5657   0.7391 -1.1 0.3062   0.9239 -1.1 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -1.1 0.9239   0.3062 -1.1 0.7391   0.5657 -1.1 0.5657   0.7071 -1.1 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0 -1.1 1   0 -1.1 0.8   0.3062 -1.1 0.7391   0.3827 -1.1 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -1.1 0.9239   -0.3062 -1.1 0.7391   0 -1.1 0.8   0 -1.1 1 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -1.1 0.7071   -0.5657 -1.1 0.5657   -0.3062 -1.1 0.7391   -0.3827 -1.1 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -1.1 0.3827   -0.7391 -1.1 0.3062   -0.5657 -1.1 0.5657   -0.7071 -1.1 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow -1 -1.1 0   -0.8 -1.1 0   -0.7391 -1.1 0.3062   -0.9239 -1.1 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -1.1 -0.3827   -0.7391 -1.1 -0.3062   -0.8 -1.1 0   -1 -1.1 0 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -1.1 -0.7071   -0.5657 -1.1 -0.5657   -0.7391 -1.1 -0.3062   -0.9239 -1.1 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -1.1 -0.9239   -0.3062 -1.1 -0.7391   -0.5657 -1.1 -0.5657   -0.7071 -1.1 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0 -1.1 -1   0 -1.1 -0.8   -0.3062 -1.1 -0.7391   -0.3827 -1.1 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 1 -1.1 0   0.9239 -1.1 -0.3827   0.9239 -0.8 -0.3827   1 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -1.1 -0.3827   0.7071 -1.1 -0.7071   0.7071 -0.8 -0.7071   0.9239 -0.8 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -1.1 -0.7071   0.3827 -1.1 -0.9239   0.3827 -0.8 -0.9239   0.7071 -0.8 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -1.1 -0.9239   0 -1.1 -1   0 -0.8 -1   0.3827 -0.8 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0 -1.1 -1   -0.3827 -1.1 -0.9239   -0.3827 -0.8 -0.9239   0 -0.8 -1 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -1.1 -0.9239   -0.7071 -1.1 -0.7071   -0.7071 -0.8 -0.7071   -0.3827 -0.8 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -1.1 -0.7071   -0.9239 -1.1 -0.3827   -0.9239 -0.8 -0.3827   -0.7071 -0.8 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -1.1 -0.3827   -1 -1.1 0   -1 -0.8 0   -0.9239 -0.8 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -1 -1.1 0   -0.9239 -1.1 0.3827   -0.9239 -0.8 0.3827   -1 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -1.1 0.3827   -0.7071 -1.1 0.7071   -0.7071 -0.8 0.7071   -0.9239 -0.8 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -1.1 0.7071   -0.3827 -1.1 0.9239   -0.3827 -0.8 0.9239   -0.7071 -0.8 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -1.1 0.9239   0 -1.1 1   0 -0.8 1   -0.3827 -0.8 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0 -1.1 1   0.3827 -1.1 0.9239   0.3827 -0.8 0.9239   0 -0.8 1 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -1.1 0.9239   0.7071 -1.1 0.7071   0.7071 -0.8 0.7071   0.3827 -0.8 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -1.1 0.7071   0.9239 -1.1 0.3827   0.9239 -0.8 0.3827   0.7071 -0.8 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -1.1 0.3827   1 -1.1 0   1 -0.8 0   0.9239 -0.8 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -0.8 -0.9239   -0.3062 -0.8 -0.7391   0 -0.8 -0.8   0 -0.8 -1 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -0.8 -0.7071   -0.5657 -0.8 -0.5657   -0.3062 -0.8 -0.7391   -0.3827 -0.8 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -0.8 -0.3827   -0.7391 -0.8 -0.3062   -0.5657 -0.8 -0.5657   -0.7071 -0.8 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow -1 -0.8 0   -0.8 -0.8 0   -0.7391 -0.8 -0.3062   -0.9239 -0.8 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.9239 -0.8 0.3827   -0.7391 -0.8 0.3062   -0.8 -0.8 0   -1 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow -0.7071 -0.8 0.7071   -0.5657 -0.8 0.5657   -0.7391 -0.8 0.3062   -0.9239 -0.8 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow -0.3827 -0.8 0.9239   -0.3062 -0.8 0.7391   -0.5657 -0.8 0.5657   -0.7071 -0.8 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0 -0.8 1   0 -0.8 0.8   -0.3062 -0.8 0.7391   -0.3827 -0.8 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -0.8 0.9239   0.3062 -0.8 0.7391   0 -0.8 0.8   0 -0.8 1 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -0.8 0.7071   0.5657 -0.8 0.5657   0.3062 -0.8 0.7391   0.3827 -0.8 0.9239 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -0.8 0.3827   0.7391 -0.8 0.3062   0.5657 -0.8 0.5657   0.7071 -0.8 0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 1 -0.8 0   0.8 -0.8 0   0.7391 -0.8 0.3062   0.9239 -0.8 0.3827 LAYER triumph_hellgun
+QUAD ld_yellow 0.9239 -0.8 -0.3827   0.7391 -0.8 -0.3062   0.8 -0.8 0   1 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow 0.7071 -0.8 -0.7071   0.5657 -0.8 -0.5657   0.7391 -0.8 -0.3062   0.9239 -0.8 -0.3827 LAYER triumph_hellgun
+QUAD ld_yellow 0.3827 -0.8 -0.9239   0.3062 -0.8 -0.7391   0.5657 -0.8 -0.5657   0.7071 -0.8 -0.7071 LAYER triumph_hellgun
+QUAD ld_yellow 0 -0.8 -1   0 -0.8 -0.8   0.3062 -0.8 -0.7391   0.3827 -0.8 -0.9239 LAYER triumph_hellgun
+QUAD ld_yellow -0.3062 -0.8 -0.7391   -0.2296 -0.8 -0.5543   0 -0.8 -0.6   0 -0.8 -0.8 LAYER triumph_hellgun
+QUAD ld_yellow -0.5657 -0.8 -0.5657   -0.4243 -0.8 -0.4243   -0.2296 -0.8 -0.5543   -0.3062 -0.8 -0.7391 LAYER triumph_hellgun
+QUAD ld_yellow -0.7391 -0.8 -0.3062   -0.5543 -0.8 -0.2296   -0.4243 -0.8 -0.4243   -0.5657 -0.8 -0.5657 LAYER triumph_hellgun
+QUAD ld_yellow -0.8 -0.8 0   -0.6 -0.8 0   -0.5543 -0.8 -0.2296   -0.7391 -0.8 -0.3062 LAYER triumph_hellgun
+QUAD ld_yellow -0.7391 -0.8 0.3062   -0.5543 -0.8 0.2296   -0.6 -0.8 0   -0.8 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow -0.5657 -0.8 0.5657   -0.4243 -0.8 0.4243   -0.5543 -0.8 0.2296   -0.7391 -0.8 0.3062 LAYER triumph_hellgun
+QUAD ld_yellow -0.3062 -0.8 0.7391   -0.2296 -0.8 0.5543   -0.4243 -0.8 0.4243   -0.5657 -0.8 0.5657 LAYER triumph_hellgun
+QUAD ld_yellow 0 -0.8 0.8   0 -0.8 0.6   -0.2296 -0.8 0.5543   -0.3062 -0.8 0.7391 LAYER triumph_hellgun
+QUAD ld_yellow 0.3062 -0.8 0.7391   0.2296 -0.8 0.5543   0 -0.8 0.6   0 -0.8 0.8 LAYER triumph_hellgun
+QUAD ld_yellow 0.5657 -0.8 0.5657   0.4243 -0.8 0.4243   0.2296 -0.8 0.5543   0.3062 -0.8 0.7391 LAYER triumph_hellgun
+QUAD ld_yellow 0.7391 -0.8 0.3062   0.5543 -0.8 0.2296   0.4243 -0.8 0.4243   0.5657 -0.8 0.5657 LAYER triumph_hellgun
+QUAD ld_yellow 0.8 -0.8 0   0.6 -0.8 0   0.5543 -0.8 0.2296   0.7391 -0.8 0.3062 LAYER triumph_hellgun
+QUAD ld_yellow 0.7391 -0.8 -0.3062   0.5543 -0.8 -0.2296   0.6 -0.8 0   0.8 -0.8 0 LAYER triumph_hellgun
+QUAD ld_yellow 0.5657 -0.8 -0.5657   0.4243 -0.8 -0.4243   0.5543 -0.8 -0.2296   0.7391 -0.8 -0.3062 LAYER triumph_hellgun
+QUAD ld_yellow 0.3062 -0.8 -0.7391   0.2296 -0.8 -0.5543   0.4243 -0.8 -0.4243   0.5657 -0.8 -0.5657 LAYER triumph_hellgun
+QUAD ld_yellow 0 -0.8 -0.8   0 -0.8 -0.6   0.2296 -0.8 -0.5543   0.3062 -0.8 -0.7391 LAYER triumph_hellgun
+

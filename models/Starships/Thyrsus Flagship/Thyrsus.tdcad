@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Thyrsus.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER thyrsus
+LAYER thyrsus_engines
+LAYER thyrsus_hangar
+LAYER thyrsus_hull_bottom
+LAYER thyrsus_hull_side
+LAYER thyrsus_hull_top
+
+# --- Preserved External Sub-Model References (7) ---
+REF Thyrsus_Hull_Bottom.tdcad POS -2 -8.8 0 ROT 0 0 -180 LAYER thyrsus_hull_bottom
+REF Thyrsus_Hangar.tdcad POS -2 -5.6 0 LAYER thyrsus_hangar
+REF Thyrsus_Hull_Side.tdcad POS -11.8 -4.4 -10 ROT 0 0 90 LAYER thyrsus_hull_side
+REF Thyrsus_Hull_Side.tdcad POS 9.8 -4.4 -10 ROT 0 0 -90 LAYER thyrsus_hull_side
+REF Thyrsus_Engines.tdcad POS -7 -6.2 -91 ROT 0 0 90 LAYER thyrsus_engines
+REF Thyrsus_Hull_Top.tdcad POS 0 0 0 LAYER thyrsus_hull_top
+REF Thyrsus_Engines.tdcad POS 5 -2.2 -91 ROT 0 0 -90 LAYER thyrsus_engines
+

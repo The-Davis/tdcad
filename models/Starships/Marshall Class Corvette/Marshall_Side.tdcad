@@ -1,0 +1,143 @@
+﻿# Imported from LDraw: Marshall_Side.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dith_556644 COLOR #556644 ROUGH 0.44 METAL 0.58
+MAT ld_dith_99aa88 COLOR #99AA88 ROUGH 0.44 METAL 0.58
+
+LAYER marshall_neutroncannon
+LAYER marshall_side
+
+# --- Preserved External Sub-Model References (2) ---
+REF Marshall_NeutronCannon.tdcad POS 2 1.6 -12 LAYER marshall_neutroncannon
+REF Marshall_NeutronCannon.tdcad POS 2 1.6 2 LAYER marshall_neutroncannon
+
+# --- Sub-model / Layer: marshall_side (4 joined blocks, 122 detail faces) ---
+BOX ld_dith_556644 POS 2 -0.4 -5 SIZE 4 0.8 20 LAYER marshall_side
+BOX ld_dith_556644 POS 2 0.4 -13 SIZE 4 0.8 4 LAYER marshall_side
+BOX ld_dith_99aa88 POS 2 0.4 -5 SIZE 4 0.8 8 LAYER marshall_side
+BOX ld_dith_556644 POS 2 0.4 3 SIZE 4 0.8 4 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.7 0 -9.9   1.6617 0 -9.9076 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6617 0 -9.9076   1.6293 0 -9.9293 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6293 0 -9.9293   1.6076 0 -9.9617 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6076 0 -9.9617   1.6 0 -10 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6 0 -10   1.6076 0 -10.0383 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6076 0 -10.0383   1.6293 0 -10.0707 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6293 0 -10.0707   1.6617 0 -10.0924 LAYER marshall_side
+TRI ld_black 1.7 0 -10   1.6617 0 -10.0924   1.7 0 -10.1 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3383 0 -9.9076   2.3 0 -9.9 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3707 0 -9.9293   2.3383 0 -9.9076 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3924 0 -9.9617   2.3707 0 -9.9293 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.4 0 -10   2.3924 0 -9.9617 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3924 0 -10.0383   2.4 0 -10 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3707 0 -10.0707   2.3924 0 -10.0383 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3383 0 -10.0924   2.3707 0 -10.0707 LAYER marshall_side
+TRI ld_black 2.3 0 -10   2.3 0 -10.1   2.3383 0 -10.0924 LAYER marshall_side
+QUAD ld_black 1.6617 0 -9.9076   1.7 0 -9.9   1.7 0.4 -9.9   1.6617 0.4 -9.9076 LAYER marshall_side
+QUAD ld_black 1.6293 0 -9.9293   1.6617 0 -9.9076   1.6617 0.4 -9.9076   1.6293 0.4 -9.9293 LAYER marshall_side
+QUAD ld_black 1.6076 0 -9.9617   1.6293 0 -9.9293   1.6293 0.4 -9.9293   1.6076 0.4 -9.9617 LAYER marshall_side
+QUAD ld_black 1.6 0 -10   1.6076 0 -9.9617   1.6076 0.4 -9.9617   1.6 0.4 -10 LAYER marshall_side
+QUAD ld_black 1.6076 0 -10.0383   1.6 0 -10   1.6 0.4 -10   1.6076 0.4 -10.0383 LAYER marshall_side
+QUAD ld_black 1.6293 0 -10.0707   1.6076 0 -10.0383   1.6076 0.4 -10.0383   1.6293 0.4 -10.0707 LAYER marshall_side
+QUAD ld_black 1.6617 0 -10.0924   1.6293 0 -10.0707   1.6293 0.4 -10.0707   1.6617 0.4 -10.0924 LAYER marshall_side
+QUAD ld_black 1.7 0 -10.1   1.6617 0 -10.0924   1.6617 0.4 -10.0924   1.7 0.4 -10.1 LAYER marshall_side
+QUAD ld_black 2.3383 0 -9.9076   2.3383 0.4 -9.9076   2.3 0.4 -9.9   2.3 0 -9.9 LAYER marshall_side
+QUAD ld_black 2.3707 0 -9.9293   2.3707 0.4 -9.9293   2.3383 0.4 -9.9076   2.3383 0 -9.9076 LAYER marshall_side
+QUAD ld_black 2.3924 0 -9.9617   2.3924 0.4 -9.9617   2.3707 0.4 -9.9293   2.3707 0 -9.9293 LAYER marshall_side
+QUAD ld_black 2.4 0 -10   2.4 0.4 -10   2.3924 0.4 -9.9617   2.3924 0 -9.9617 LAYER marshall_side
+QUAD ld_black 2.3924 0 -10.0383   2.3924 0.4 -10.0383   2.4 0.4 -10   2.4 0 -10 LAYER marshall_side
+QUAD ld_black 2.3707 0 -10.0707   2.3707 0.4 -10.0707   2.3924 0.4 -10.0383   2.3924 0 -10.0383 LAYER marshall_side
+QUAD ld_black 2.3383 0 -10.0924   2.3383 0.4 -10.0924   2.3707 0.4 -10.0707   2.3707 0 -10.0707 LAYER marshall_side
+QUAD ld_black 2.3 0 -10.1   2.3 0.4 -10.1   2.3383 0.4 -10.0924   2.3383 0 -10.0924 LAYER marshall_side
+QUAD ld_black 1.7 0 -9.9   1.7 0 -10.1   2.3 0 -10.1   2.3 0 -9.9 LAYER marshall_side
+QUAD ld_black 2.3 0 -9.9   2.3 0.4 -9.9   1.7 0.4 -9.9   1.7 0 -9.9 LAYER marshall_side
+QUAD ld_black 1.7 0 -10.1   1.7 0.4 -10.1   2.3 0.4 -10.1   2.3 0 -10.1 LAYER marshall_side
+QUAD ld_black 4 0 -9   0 0 -9   0 0 -9.4   4 0 -9.4 LAYER marshall_side
+QUAD ld_black 0 0 -11   4 0 -11   4 0 -10.6   0 0 -10.6 LAYER marshall_side
+QUAD ld_black 0 0 -10.6   0.4 0 -10.6   0.4 0 -9.4   0 0 -9.4 LAYER marshall_side
+QUAD ld_black 4 0 -9.4   3.6 0 -9.4   3.6 0 -10.6   4 0 -10.6 LAYER marshall_side
+QUAD ld_black 0 0 -9   0 0.4 -9   0 0.4 -11   0 0 -11 LAYER marshall_side
+QUAD ld_black 4 0 -11   4 0.4 -11   4 0.4 -9   4 0 -9 LAYER marshall_side
+QUAD ld_black 0.4 0 -10.6   0.4 0.4 -10.6   0.4 0.4 -9.4   0.4 0 -9.4 LAYER marshall_side
+QUAD ld_black 3.6 0 -9.4   3.6 0.4 -9.4   3.6 0.4 -10.6   3.6 0 -10.6 LAYER marshall_side
+QUAD ld_black 0 0.4 -9   0 0.8 -9   0 0.8 -9.4   0 0.4 -9.4 LAYER marshall_side
+QUAD ld_black 4 0.4 -9.4   4 0.8 -9.4   4 0.8 -9   4 0.4 -9 LAYER marshall_side
+QUAD ld_black 0 0.4 -9.8   0 0.8 -9.8   0 0.8 -10.2   0 0.4 -10.2 LAYER marshall_side
+QUAD ld_black 4 0.4 -10.2   4 0.8 -10.2   4 0.8 -9.8   4 0.4 -9.8 LAYER marshall_side
+QUAD ld_black 0 0.4 -10.6   0 0.8 -10.6   0 0.8 -11   0 0.4 -11 LAYER marshall_side
+QUAD ld_black 4 0.4 -11   4 0.8 -11   4 0.8 -10.6   4 0.4 -10.6 LAYER marshall_side
+QUAD ld_black 0 0.4 -9.4   0.4 0.4 -9.4   0.4 0.4 -10.6   0 0.4 -10.6 LAYER marshall_side
+QUAD ld_black 4 0.4 -10.6   3.6 0.4 -10.6   3.6 0.4 -9.4   4 0.4 -9.4 LAYER marshall_side
+QUAD ld_black 3.6 0.4 -9.8   0.4 0.4 -9.8   0.4 0.4 -10.2   3.6 0.4 -10.2 LAYER marshall_side
+QUAD ld_black 4 0 -9   4 0.8 -9   0 0.8 -9   0 0 -9 LAYER marshall_side
+QUAD ld_black 0 0 -9.4   0 0.8 -9.4   4 0.8 -9.4   4 0 -9.4 LAYER marshall_side
+QUAD ld_black 4 0.4 -9.8   4 0.8 -9.8   0 0.8 -9.8   0 0.4 -9.8 LAYER marshall_side
+QUAD ld_black 0 0.4 -10.2   0 0.8 -10.2   4 0.8 -10.2   4 0.4 -10.2 LAYER marshall_side
+QUAD ld_black 4 0 -10.6   4 0.8 -10.6   0 0.8 -10.6   0 0 -10.6 LAYER marshall_side
+QUAD ld_black 0 0 -11   0 0.8 -11   4 0.8 -11   4 0 -11 LAYER marshall_side
+QUAD ld_black 0 0.8 -9   4 0.8 -9   4 0.8 -9.4   0 0.8 -9.4 LAYER marshall_side
+QUAD ld_black 0 0.8 -9.8   4 0.8 -9.8   4 0.8 -10.2   0 0.8 -10.2 LAYER marshall_side
+QUAD ld_black 0 0.8 -10.6   4 0.8 -10.6   4 0.8 -11   0 0.8 -11 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.7 0 0.1   1.6617 0 0.0924 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6617 0 0.0924   1.6293 0 0.0707 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6293 0 0.0707   1.6076 0 0.0383 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6076 0 0.0383   1.6 0 0 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6 0 0   1.6076 0 -0.0383 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6076 0 -0.0383   1.6293 0 -0.0707 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6293 0 -0.0707   1.6617 0 -0.0924 LAYER marshall_side
+TRI ld_black 1.7 0 0   1.6617 0 -0.0924   1.7 0 -0.1 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3383 0 0.0924   2.3 0 0.1 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3707 0 0.0707   2.3383 0 0.0924 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3924 0 0.0383   2.3707 0 0.0707 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.4 0 0   2.3924 0 0.0383 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3924 0 -0.0383   2.4 0 0 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3707 0 -0.0707   2.3924 0 -0.0383 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3383 0 -0.0924   2.3707 0 -0.0707 LAYER marshall_side
+TRI ld_black 2.3 0 0   2.3 0 -0.1   2.3383 0 -0.0924 LAYER marshall_side
+QUAD ld_black 1.6617 0 0.0924   1.7 0 0.1   1.7 0.4 0.1   1.6617 0.4 0.0924 LAYER marshall_side
+QUAD ld_black 1.6293 0 0.0707   1.6617 0 0.0924   1.6617 0.4 0.0924   1.6293 0.4 0.0707 LAYER marshall_side
+QUAD ld_black 1.6076 0 0.0383   1.6293 0 0.0707   1.6293 0.4 0.0707   1.6076 0.4 0.0383 LAYER marshall_side
+QUAD ld_black 1.6 0 0   1.6076 0 0.0383   1.6076 0.4 0.0383   1.6 0.4 0 LAYER marshall_side
+QUAD ld_black 1.6076 0 -0.0383   1.6 0 0   1.6 0.4 0   1.6076 0.4 -0.0383 LAYER marshall_side
+QUAD ld_black 1.6293 0 -0.0707   1.6076 0 -0.0383   1.6076 0.4 -0.0383   1.6293 0.4 -0.0707 LAYER marshall_side
+QUAD ld_black 1.6617 0 -0.0924   1.6293 0 -0.0707   1.6293 0.4 -0.0707   1.6617 0.4 -0.0924 LAYER marshall_side
+QUAD ld_black 1.7 0 -0.1   1.6617 0 -0.0924   1.6617 0.4 -0.0924   1.7 0.4 -0.1 LAYER marshall_side
+QUAD ld_black 2.3383 0 0.0924   2.3383 0.4 0.0924   2.3 0.4 0.1   2.3 0 0.1 LAYER marshall_side
+QUAD ld_black 2.3707 0 0.0707   2.3707 0.4 0.0707   2.3383 0.4 0.0924   2.3383 0 0.0924 LAYER marshall_side
+QUAD ld_black 2.3924 0 0.0383   2.3924 0.4 0.0383   2.3707 0.4 0.0707   2.3707 0 0.0707 LAYER marshall_side
+QUAD ld_black 2.4 0 0   2.4 0.4 0   2.3924 0.4 0.0383   2.3924 0 0.0383 LAYER marshall_side
+QUAD ld_black 2.3924 0 -0.0383   2.3924 0.4 -0.0383   2.4 0.4 0   2.4 0 0 LAYER marshall_side
+QUAD ld_black 2.3707 0 -0.0707   2.3707 0.4 -0.0707   2.3924 0.4 -0.0383   2.3924 0 -0.0383 LAYER marshall_side
+QUAD ld_black 2.3383 0 -0.0924   2.3383 0.4 -0.0924   2.3707 0.4 -0.0707   2.3707 0 -0.0707 LAYER marshall_side
+QUAD ld_black 2.3 0 -0.1   2.3 0.4 -0.1   2.3383 0.4 -0.0924   2.3383 0 -0.0924 LAYER marshall_side
+QUAD ld_black 1.7 0 0.1   1.7 0 -0.1   2.3 0 -0.1   2.3 0 0.1 LAYER marshall_side
+QUAD ld_black 2.3 0 0.1   2.3 0.4 0.1   1.7 0.4 0.1   1.7 0 0.1 LAYER marshall_side
+QUAD ld_black 1.7 0 -0.1   1.7 0.4 -0.1   2.3 0.4 -0.1   2.3 0 -0.1 LAYER marshall_side
+QUAD ld_black 4 0 1   0 0 1   0 0 0.6   4 0 0.6 LAYER marshall_side
+QUAD ld_black 0 0 -1   4 0 -1   4 0 -0.6   0 0 -0.6 LAYER marshall_side
+QUAD ld_black 0 0 -0.6   0.4 0 -0.6   0.4 0 0.6   0 0 0.6 LAYER marshall_side
+QUAD ld_black 4 0 0.6   3.6 0 0.6   3.6 0 -0.6   4 0 -0.6 LAYER marshall_side
+QUAD ld_black 0 0 1   0 0.4 1   0 0.4 -1   0 0 -1 LAYER marshall_side
+QUAD ld_black 4 0 -1   4 0.4 -1   4 0.4 1   4 0 1 LAYER marshall_side
+QUAD ld_black 0.4 0 -0.6   0.4 0.4 -0.6   0.4 0.4 0.6   0.4 0 0.6 LAYER marshall_side
+QUAD ld_black 3.6 0 0.6   3.6 0.4 0.6   3.6 0.4 -0.6   3.6 0 -0.6 LAYER marshall_side
+QUAD ld_black 0 0.4 1   0 0.8 1   0 0.8 0.6   0 0.4 0.6 LAYER marshall_side
+QUAD ld_black 4 0.4 0.6   4 0.8 0.6   4 0.8 1   4 0.4 1 LAYER marshall_side
+QUAD ld_black 0 0.4 0.2   0 0.8 0.2   0 0.8 -0.2   0 0.4 -0.2 LAYER marshall_side
+QUAD ld_black 4 0.4 -0.2   4 0.8 -0.2   4 0.8 0.2   4 0.4 0.2 LAYER marshall_side
+QUAD ld_black 0 0.4 -0.6   0 0.8 -0.6   0 0.8 -1   0 0.4 -1 LAYER marshall_side
+QUAD ld_black 4 0.4 -1   4 0.8 -1   4 0.8 -0.6   4 0.4 -0.6 LAYER marshall_side
+QUAD ld_black 0 0.4 0.6   0.4 0.4 0.6   0.4 0.4 -0.6   0 0.4 -0.6 LAYER marshall_side
+QUAD ld_black 4 0.4 -0.6   3.6 0.4 -0.6   3.6 0.4 0.6   4 0.4 0.6 LAYER marshall_side
+QUAD ld_black 3.6 0.4 0.2   0.4 0.4 0.2   0.4 0.4 -0.2   3.6 0.4 -0.2 LAYER marshall_side
+QUAD ld_black 4 0 1   4 0.8 1   0 0.8 1   0 0 1 LAYER marshall_side
+QUAD ld_black 0 0 0.6   0 0.8 0.6   4 0.8 0.6   4 0 0.6 LAYER marshall_side
+QUAD ld_black 4 0.4 0.2   4 0.8 0.2   0 0.8 0.2   0 0.4 0.2 LAYER marshall_side
+QUAD ld_black 0 0.4 -0.2   0 0.8 -0.2   4 0.8 -0.2   4 0.4 -0.2 LAYER marshall_side
+QUAD ld_black 4 0 -0.6   4 0.8 -0.6   0 0.8 -0.6   0 0 -0.6 LAYER marshall_side
+QUAD ld_black 0 0 -1   0 0.8 -1   4 0.8 -1   4 0 -1 LAYER marshall_side
+QUAD ld_black 0 0.8 1   4 0.8 1   4 0.8 0.6   0 0.8 0.6 LAYER marshall_side
+QUAD ld_black 0 0.8 0.2   4 0.8 0.2   4 0.8 -0.2   0 0.8 -0.2 LAYER marshall_side
+QUAD ld_black 0 0.8 -0.6   4 0.8 -0.6   4 0.8 -1   0 0.8 -1 LAYER marshall_side
+

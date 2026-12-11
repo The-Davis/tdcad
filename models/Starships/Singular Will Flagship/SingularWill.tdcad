@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: SingularWill.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER singularwill
+LAYER singularwill_bridge
+LAYER singularwill_engine_left
+LAYER singularwill_engine_right
+LAYER singularwill_hull_bottom
+LAYER singularwill_hull_top
+
+# --- Preserved External Sub-Model References (5) ---
+REF SingularWill_Engine_Right.tdcad POS -10 -10.4 -85 ROT 0 0 -180 LAYER singularwill_engine_right
+REF SingularWill_Engine_Left.tdcad POS 12 -4 -85 LAYER singularwill_engine_left
+REF SingularWill_Hull_Top.tdcad POS 0 0 0 LAYER singularwill_hull_top
+REF SingularWill_Hull_Bottom.tdcad POS 2 -0.8 0 ROT 0 0 -180 LAYER singularwill_hull_bottom
+REF SingularWill_Bridge.tdcad POS 1 12.8 -58 LAYER singularwill_bridge
+

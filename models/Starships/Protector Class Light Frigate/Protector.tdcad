@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: Protector.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER protector
+LAYER protector_bridge
+LAYER protector_engine_left
+LAYER protector_engine_right
+LAYER protector_hull
+LAYER protector_hull_b
+
+# --- Preserved External Sub-Model References (5) ---
+REF Protector_Engine_Left.tdcad POS -15 2.6 -42 ROT 0 0 90 LAYER protector_engine_left
+REF Protector_Engine_Right.tdcad POS 21 2.6 -42 ROT 0 0 -90 LAYER protector_engine_right
+REF Protector_Hull.tdcad POS 0 0 0 LAYER protector_hull
+REF Protector_Hull_B.tdcad POS 1 5.6 -38 LAYER protector_hull_b
+REF Protector_Bridge.tdcad POS 2 8.8 -51 LAYER protector_bridge
+

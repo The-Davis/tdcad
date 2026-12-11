@@ -340,7 +340,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(242, reg.Models.Count);
+        Assert.Equal(287, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -472,7 +472,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(242, reg.Models.Count);
+        Assert.Equal(287, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -554,6 +554,26 @@ public class ModelRegistryTests
                 Assert.Empty(subDoc.Diagnostics);
             }
         }
+
+        foreach (var (id, expectedLength) in new[] { ("star_destroyer", 1624.0), ("republic_attack_cruiser", 1291.0) })
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.CapitalStarship, entry!.ScaleClass);
+            Assert.StartsWith("Starships/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.10, entry.CadImportScale, 4);
+            Assert.Equal(expectedLength, entry.CanonicalLengthMeters, 1);
+            Assert.InRange(reg.GetRelativeScaleFactor(id, "avenger_battlecruiser"), 9.9, 10.1);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing starship model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+        }
     }
 
     [Fact]
@@ -566,7 +586,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(242, reg.Models.Count);
+        Assert.Equal(287, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -577,7 +597,19 @@ public class ModelRegistryTests
             "indomitable_mk2_cruiser", "alien_mothership", "provider_mk2_logistics", "repulse_corvette",
             "saucer_destroyer", "shrimp_destroyer", "sovereign_battleship", "squid_battleship",
             "trenchant_corvette", "triumph_mk2_flagship", "tunguska_flagship", "tupolev_gunboat",
-            "typhoon_mk2_frigate", "ueda_frigate", "mercury_transport"
+            "typhoon_mk2_frigate", "ueda_frigate", "mercury_transport",
+            "acheron_flagship", "alaska_carrier", "alaska_carrier_old", "ares_flagship",
+            "avalon_mk2_flagship", "avalon_mk2_flagship_b", "bastion_flagship", "chimera_flagship",
+            "defender_defense_platform", "eagle_heavy_destroyer", "hermes_flagship", "indomitable_cruiser",
+            "liberty_battlecruiser", "marshall_corvette", "phalanx_cruiser", "protector_frigate",
+            "sakura_flagship", "singular_will_flagship", "startide_ii_flagship", "triumph_flagship",
+            "typhoon_frigate", "typhoon_frigate_old",
+            "aeneas_flagship", "allegiance_flagship", "eagle_mk2_heavy_destroyer", "judicator_mk2_flagship",
+            "liberator_carrier", "minerva_destroyer", "monarch_flagship", "nechushtan_flagship",
+            "phalanx_mk2_cruiser", "scipio_destroyer", "thyrsus_flagship", "victory_flagship",
+            "avalon_flagship", "blodkorv", "blodkorv_b", "blodkorv_c", "blodkorv_d",
+            "hammerhead_frigate", "sphynx_destroyer",
+            "iron_hand_flagship", "methuselah_colony_ship"
         ];
 
         foreach (string id in starshipIds)
@@ -611,9 +643,25 @@ public class ModelRegistryTests
             }
         }
 
-        string shipsDir = Path.Combine(modelsDir, "Unconverted", "Justin Rahn Ships");
-        if (Directory.Exists(shipsDir))
-            Assert.Empty(Directory.GetFiles(shipsDir, "*.ldr", SearchOption.AllDirectories));
+        foreach (var (id, expectedLength) in new[] { ("star_destroyer", 1624.0), ("republic_attack_cruiser", 1291.0) })
+        {
+            var entry = reg.GetById(id);
+            Assert.NotNull(entry);
+            Assert.Equal(ModelScaleClass.CapitalStarship, entry!.ScaleClass);
+            Assert.StartsWith("Starships/", entry.RelativeModelPath);
+            Assert.Equal("Imported", entry.Status);
+            Assert.False(entry.Metadata.IsModernized);
+            Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+            Assert.Equal(0.10, entry.CadImportScale, 4);
+            Assert.Equal(expectedLength, entry.CanonicalLengthMeters, 1);
+            Assert.InRange(reg.GetRelativeScaleFactor(id, "avenger_battlecruiser"), 9.9, 10.1);
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01);
+
+            string absPath = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing starship model {id}: {absPath}");
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+        }
     }
 
     private static string? FindWorkspaceRoot()

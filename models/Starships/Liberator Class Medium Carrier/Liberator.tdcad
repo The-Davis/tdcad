@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: Liberator.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER liberator
+LAYER liberator_bridge
+LAYER liberator_engine_left
+LAYER liberator_engine_right
+LAYER liberator_hull_bottom
+LAYER liberator_hull_top
+
+# --- Preserved External Sub-Model References (5) ---
+REF Liberator_Engine_Right.tdcad POS -12.6 -4.8 -86 ROT 0 0 90 LAYER liberator_engine_right
+REF Liberator_Engine_Left.tdcad POS 14.6 1.2 -86 ROT 0 0 -90 LAYER liberator_engine_left
+REF Liberator_Hull_Top.tdcad POS 0 0 0 LAYER liberator_hull_top
+REF Liberator_Hull_Bottom.tdcad POS 2 -2.4 0 ROT 0 0 -180 LAYER liberator_hull_bottom
+REF Liberator_Bridge.tdcad POS -1 5.6 -92 LAYER liberator_bridge
+

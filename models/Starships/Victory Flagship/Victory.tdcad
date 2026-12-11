@@ -1,0 +1,16 @@
+﻿# Imported from LDraw: Victory.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER victory
+LAYER victory_hull_bottom
+LAYER victory_hull_side
+LAYER victory_hull_top
+
+# --- Preserved External Sub-Model References (4) ---
+REF Victory_Hull_Side.tdcad POS -27 -1.4 -138 ROT 0 0 90 LAYER victory_hull_side
+REF Victory_Hull_Side.tdcad POS 25 2.6 -138 ROT 0 0 -90 LAYER victory_hull_side
+REF Victory_Hull_Bottom.tdcad POS -2 -1.6 0 ROT 0 0 -180 LAYER victory_hull_bottom
+REF Victory_Hull_Top.tdcad POS 0 -0.8 0 LAYER victory_hull_top
+

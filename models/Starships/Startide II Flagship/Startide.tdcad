@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Startide.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER startide
+LAYER startide_bridge
+LAYER startide_hanger
+LAYER startide_hull_bottom
+LAYER startide_hull_left
+LAYER startide_hull_right
+LAYER startide_hull_top
+
+# --- Preserved External Sub-Model References (6) ---
+REF Startide_Hanger.tdcad POS -2 -3.2 99 LAYER startide_hanger
+REF Startide_Hull_Right.tdcad POS -13 2.4 96 LAYER startide_hull_right
+REF Startide_Hull_Left.tdcad POS 5 2.4 96 LAYER startide_hull_left
+REF Startide_Hull_Bottom.tdcad POS 0 -4 0 ROT 0 0 -180 LAYER startide_hull_bottom
+REF Startide_Hull_Top.tdcad POS 0 0 0 LAYER startide_hull_top
+REF Startide_Bridge.tdcad POS 0 8 -1 LAYER startide_bridge
+

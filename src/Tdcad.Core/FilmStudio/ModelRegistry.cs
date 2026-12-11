@@ -6410,6 +6410,1257 @@ public sealed class ModelRegistry
                     "Mercury_Hull_Side_Right.tdcad",
                     "Mercury_Hull_Top.tdcad"
                 ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "acheron_flagship",
+                DisplayName = "Acheron Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Acheron Flagship/Acheron.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1001.4,
+                HullLengthMeters = 1001.4,
+                RawLduLength = 2016,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(46.4, 40.2, 201.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 201.6 CAD units -> 1001.4 m overall length x 230.48 m beam x 199.68 m height. Preserves 12 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Acheron_Hull_Center.tdcad",
+                    "Acheron_Hull_Bottom.tdcad",
+                    "Acheron_Hull_Side_Right.tdcad",
+                    "Acheron_Hull_Side_Left.tdcad",
+                    "Acheron_Hull_Top.tdcad",
+                    "Acheron_Bridge.tdcad",
+                    "Acheron_NeutronCannon_L.tdcad",
+                    "Acheron_NeutronCannon_R.tdcad",
+                    "Acheron_NeutronCannon.tdcad",
+                    "Acheron_Turret.tdcad",
+                    "Acheron_HellGun.tdcad",
+                    "Acheron_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alaska_carrier",
+                DisplayName = "Alaska Class Heavy Carrier",
+                Role = "Heavy Carrier",
+                RelativeModelPath = "Starships/Alaska Class Heavy Carrier/Alaska.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 526.5,
+                HullLengthMeters = 526.5,
+                RawLduLength = 1060,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(49.6, 31.2, 106),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 106 CAD units -> 526.5 m overall length x 246.37 m beam x 154.98 m height. Preserves 7 modular submodel(s).",
+                Submodels =
+                [
+                    "Alaska_Hellgun.tdcad",
+                    "Alaska_FighterBay_Right.tdcad",
+                    "Alaska_FighterBay_Left.tdcad",
+                    "Alaska_ShuttleBay.tdcad",
+                    "Alaska_NeutronCannon.tdcad",
+                    "Alaska_Bridge.tdcad",
+                    "Alaska_Cannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "alaska_carrier_old",
+                DisplayName = "Alaska Class Heavy Carrier (Original)",
+                Role = "Heavy Carrier",
+                RelativeModelPath = "Starships/Alaska Class Heavy Carrier/Alaska_Old.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 526.5,
+                HullLengthMeters = 526.5,
+                RawLduLength = 1060,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(49.6, 25.8, 106),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 106 CAD units -> 526.5 m overall length x 246.37 m beam x 128.15 m height. Original monolithic prototype variant.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "ares_flagship",
+                DisplayName = "Ares Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Ares Flagship/Ares.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 935.8,
+                HullLengthMeters = 935.8,
+                RawLduLength = 1884,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(39.2, 38.4, 188.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 188.4 CAD units -> 935.8 m overall length x 194.71 m beam x 190.74 m height. Preserves 16 modular submodel(s). Substitutes 6558.dat for 6558A.DAT.",
+                Submodels =
+                [
+                    "Ares_Turret_Barrel.tdcad",
+                    "Ares_Hull_Bottom.tdcad",
+                    "Ares_Turret_Base.tdcad",
+                    "Ares_Hull_Side.tdcad",
+                    "Ares_Hull_Deck_Bottom.tdcad",
+                    "Ares_Engine.tdcad",
+                    "Ares_Hull_Top.tdcad",
+                    "Ares_Hull_SensorArray_Bottom.tdcad",
+                    "Ares_Hull_SensorArray_Top.tdcad",
+                    "Ares_Hull_Deck_Top.tdcad",
+                    "Ares_Bridge.tdcad",
+                    "Ares_NeutronCannon_L.tdcad",
+                    "Ares_NeutronCannon_R.tdcad",
+                    "Ares_NeutronCannon.tdcad",
+                    "Ares_NavalCannon.tdcad",
+                    "Ares_Hellgun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "avalon_mk2_flagship",
+                DisplayName = "Avalon Mk II Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Avalon Mk II Flagship/AvalonMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1986.9,
+                HullLengthMeters = 1986.9,
+                RawLduLength = 4000,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(85.2, 49, 400),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 400 CAD units -> 1986.9 m overall length x 423.21 m beam x 243.39 m height. Preserves 15 modular submodel(s). Skips missing legacy unofficial part x902.dat.",
+                Submodels =
+                [
+                    "AvalonMkII_Hull_Hanger_Bottom.tdcad",
+                    "AvalonMkII_Hull_Back_Side_Top.tdcad",
+                    "AvalonMkII_Hull_Back_Bottom.tdcad",
+                    "AvalonMkII_Engine.tdcad",
+                    "AvalonMkII_Hull_Back_Side.tdcad",
+                    "AvalonMkII_Hull_Front_Bottom.tdcad",
+                    "AvalonMkII_Hull_Hanger_Top.tdcad",
+                    "AvalonMkII_Hull_Front_Top.tdcad",
+                    "AvalonMkII_Hull_Back_Top.tdcad",
+                    "AvalonMkII_Bridge.tdcad",
+                    "AvalonMkII_NeutronCannon.tdcad",
+                    "AvalonMkII_NavalCannon.tdcad",
+                    "AvalonMkII_Hellgun.tdcad",
+                    "AvalonMkII_NeutronCannon_A.tdcad",
+                    "AvalonMkII_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "avalon_mk2_flagship_b",
+                DisplayName = "Avalon Mk II Flagship (Angled Wings)",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Avalon Mk II Flagship/AvalonMkII_B.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1986.9,
+                HullLengthMeters = 1986.9,
+                RawLduLength = 4000,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(122.059, 49, 400),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 400 CAD units -> 1986.9 m overall length x 606.29 m beam x 243.39 m height. Preserves 15 modular submodel(s). Angled wing variant. Skips missing legacy unofficial part x902.dat.",
+                Submodels =
+                [
+                    "AvalonMkII_Hull_Hanger_Bottom.tdcad",
+                    "AvalonMkII_Hull_Back_Side_Top.tdcad",
+                    "AvalonMkII_Hull_Back_Bottom.tdcad",
+                    "AvalonMkII_Engine.tdcad",
+                    "AvalonMkII_Hull_Back_Side.tdcad",
+                    "AvalonMkII_Hull_Front_Bottom.tdcad",
+                    "AvalonMkII_Hull_Hanger_Top.tdcad",
+                    "AvalonMkII_Hull_Front_Top.tdcad",
+                    "AvalonMkII_Hull_Back_Top.tdcad",
+                    "AvalonMkII_Bridge.tdcad",
+                    "AvalonMkII_NeutronCannon.tdcad",
+                    "AvalonMkII_NavalCannon.tdcad",
+                    "AvalonMkII_Hellgun.tdcad",
+                    "AvalonMkII_NeutronCannon_A.tdcad",
+                    "AvalonMkII_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "bastion_flagship",
+                DisplayName = "Bastion Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Bastion Flagship/Bastion.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 668.6,
+                HullLengthMeters = 668.6,
+                RawLduLength = 1346,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(39.6, 33, 134.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 134.6 CAD units -> 668.6 m overall length x 196.7 m beam x 163.92 m height. Preserves 16 modular submodel(s).",
+                Submodels =
+                [
+                    "Bastion_WeaponHull_Left.tdcad",
+                    "Bastion_WeaponHull_Right.tdcad",
+                    "Bastion_Hull_Front.tdcad",
+                    "Bastion_Hull_Rear.tdcad",
+                    "Bastion_Engine_Right.tdcad",
+                    "Bastion_Engine_Left.tdcad",
+                    "Bastion_Bridge.tdcad",
+                    "Bastion_Column_B.tdcad",
+                    "Bastion_MassDriver.tdcad",
+                    "Bastion_NeutronCannon.tdcad",
+                    "Bastion_Hellgun.tdcad",
+                    "Bastion_Column_A.tdcad",
+                    "Bastion_NeutronCannon_A.tdcad",
+                    "Bastion_NeutronCannon_B.tdcad",
+                    "Bastion_Column_C.tdcad",
+                    "Bastion_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "chimera_flagship",
+                DisplayName = "Chimera Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Chimera Flagship/Chimera.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 949.7,
+                HullLengthMeters = 949.7,
+                RawLduLength = 1912,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(52, 36.812, 191.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 191.2 CAD units -> 949.7 m overall length x 258.29 m beam x 182.85 m height. Preserves 13 modular submodel(s).",
+                Submodels =
+                [
+                    "Chimera_Engine.tdcad",
+                    "Chimera_Hull_Front_Bottom.tdcad",
+                    "Chimera_Hull_Hanger_Bottom.tdcad",
+                    "Chimera_Hull_Back_Top.tdcad",
+                    "Chimera_Hull_Hanger_Top.tdcad",
+                    "Chimera_Hull_Back_Bottom.tdcad",
+                    "Chimera_Hull_Front_Top.tdcad",
+                    "Chimera_Bridge.tdcad",
+                    "Chimera_NavalCannon.tdcad",
+                    "Chimera_NeutronCannon.tdcad",
+                    "Chimera_Hellgun.tdcad",
+                    "Chimera_NeutronCannon_L.tdcad",
+                    "Chimera_NeutronCannon_R.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "defender_defense_platform",
+                DisplayName = "Defender Class Defense Platform",
+                Role = "Defense Platform",
+                RelativeModelPath = "Starships/Defender Class Defense Platform/Defender.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 87.4,
+                HullLengthMeters = 87.4,
+                RawLduLength = 176,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(17.6, 22.4, 17.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 17.6 CAD units -> 87.4 m overall length x 87.42 m beam x 111.27 m height. Preserves 2 modular submodel(s).",
+                Submodels =
+                [
+                    "Defender_Hull.tdcad",
+                    "Defender_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "eagle_heavy_destroyer",
+                DisplayName = "Eagle Class Heavy Destroyer",
+                Role = "Heavy Destroyer",
+                RelativeModelPath = "Starships/Eagle Class Heavy Destroyer/Eagle.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 610,
+                HullLengthMeters = 610,
+                RawLduLength = 1227.96,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(29.6, 26.4, 122.796),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 122.796 CAD units -> 610 m overall length x 147.03 m beam x 131.13 m height. Preserves 10 modular submodel(s).",
+                Submodels =
+                [
+                    "Eagle_Engine_B.tdcad",
+                    "Eagle_Hull_A.tdcad",
+                    "Eagle_Hull_B.tdcad",
+                    "Eagle_Engine_A.tdcad",
+                    "Eagle_Hull_C.tdcad",
+                    "Eagle_Column.tdcad",
+                    "Eagle_NeutronCannon.tdcad",
+                    "Eagle_NavalCannon.tdcad",
+                    "Eagle_NeutronCannon_A.tdcad",
+                    "Eagle_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hermes_flagship",
+                DisplayName = "Hermes Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Hermes Flagship/Hermes.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 258.3,
+                HullLengthMeters = 258.3,
+                RawLduLength = 520,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(17.4, 9.8, 52),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 52 CAD units -> 258.3 m overall length x 86.43 m beam x 48.68 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Hermes_Side_Left.tdcad",
+                    "Hermes_Hull.tdcad",
+                    "Hermes_Side_Right.tdcad",
+                    "Hermes_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "indomitable_cruiser",
+                DisplayName = "Indomitable Class Light Cruiser",
+                Role = "Light Cruiser",
+                RelativeModelPath = "Starships/Indomitable Class Light Cruiser/Indomitable.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 402.3,
+                HullLengthMeters = 402.3,
+                RawLduLength = 810,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(24.1, 23.2, 81),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 81 CAD units -> 402.3 m overall length x 119.71 m beam x 115.24 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Indomitable_Hull_B.tdcad",
+                    "Indomitable_Engine.tdcad",
+                    "Indomitable_Hull_A.tdcad",
+                    "Indomitable_Bridge.tdcad",
+                    "Indomitable_NeutronCannon_A.tdcad",
+                    "Indomitable_NeutronCannon_B.tdcad",
+                    "Indomitable_NeutronCannon.tdcad",
+                    "Indomitable_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "liberty_battlecruiser",
+                DisplayName = "Liberty Class Battlecruiser",
+                Role = "Battlecruiser",
+                RelativeModelPath = "Starships/Liberty Class Battlecruiser/Liberty.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 302,
+                HullLengthMeters = 302,
+                RawLduLength = 608,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(19.6, 19.2, 60.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 60.8 CAD units -> 302 m overall length x 97.36 m beam x 95.37 m height. Preserves 7 modular submodel(s).",
+                Submodels =
+                [
+                    "Liberty_Hull_Center.tdcad",
+                    "Liberty_Hull_Side_A.tdcad",
+                    "Liberty_Hull_Bottom.tdcad",
+                    "Liberty_Hull_Side_B.tdcad",
+                    "Liberty_Hull_Top.tdcad",
+                    "Liberty_NeutronCannon.tdcad",
+                    "Liberty_MainCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "marshall_corvette",
+                DisplayName = "Marshall Class Corvette",
+                Role = "Corvette",
+                RelativeModelPath = "Starships/Marshall Class Corvette/Marshall.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 162.9,
+                HullLengthMeters = 162.9,
+                RawLduLength = 328,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(10, 11.2, 32.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 32.8 CAD units -> 162.9 m overall length x 49.67 m beam x 55.63 m height. Preserves 4 modular submodel(s).",
+                Submodels =
+                [
+                    "Marshall_Engine.tdcad",
+                    "Marshall_Side.tdcad",
+                    "Marshall_Body.tdcad",
+                    "Marshall_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "phalanx_cruiser",
+                DisplayName = "Phalanx Class Medium Cruiser",
+                Role = "Medium Cruiser",
+                RelativeModelPath = "Starships/Phalanx Class Medium Cruiser/Phalanx.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 490.8,
+                HullLengthMeters = 490.8,
+                RawLduLength = 988,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(28, 24, 98.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 98.8 CAD units -> 490.8 m overall length x 139.08 m beam x 119.21 m height. Preserves 12 modular submodel(s). Skips missing legacy unofficial part x464.dat.",
+                Submodels =
+                [
+                    "Phalanx_Hull_B.tdcad",
+                    "Phalanx_Hangar.tdcad",
+                    "Phalanx_Engine.tdcad",
+                    "Phalanx_Hull_A.tdcad",
+                    "Phalanx_Bridge.tdcad",
+                    "Phalanx_NeutronCannon.tdcad",
+                    "Phalanx_NavalCannon.tdcad",
+                    "Phalanx_NeutronCannon_A.tdcad",
+                    "Phalanx_NeutronCannon_B.tdcad",
+                    "Phalanx_Hull_C.tdcad",
+                    "Phalanx_Hull_D.tdcad",
+                    "Phalanx_Hellgun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "protector_frigate",
+                DisplayName = "Protector Class Light Frigate",
+                Role = "Light Frigate",
+                RelativeModelPath = "Starships/Protector Class Light Frigate/Protector.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 321.9,
+                HullLengthMeters = 321.9,
+                RawLduLength = 647.97,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(38.8, 14.4, 64.797),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 64.797 CAD units -> 321.9 m overall length x 192.73 m beam x 71.53 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Protector_Engine_Left.tdcad",
+                    "Protector_Engine_Right.tdcad",
+                    "Protector_Hull.tdcad",
+                    "Protector_Hull_B.tdcad",
+                    "Protector_Bridge.tdcad",
+                    "Protector_NeutronCannon.tdcad",
+                    "Protector_NeutronCannon_A.tdcad",
+                    "Protector_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sakura_flagship",
+                DisplayName = "Sakura Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Sakura Flagship/Sakura.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 753,
+                HullLengthMeters = 753,
+                RawLduLength = 1516,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(30, 27.2, 151.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 151.6 CAD units -> 753 m overall length x 149.02 m beam x 135.11 m height. Preserves 10 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Sakura_Engine.tdcad",
+                    "Sakura_Hull_Top.tdcad",
+                    "Sakura_Hull_Bottom.tdcad",
+                    "Sakura_Bridge.tdcad",
+                    "Sakura_Hull_Side_Right.tdcad",
+                    "Sakura_Hull_Side_Left.tdcad",
+                    "Sakura_NeutronCannon_L.tdcad",
+                    "Sakura_NeutronCannon_R.tdcad",
+                    "Sakura_NeutronCannon.tdcad",
+                    "Sakura_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "singular_will_flagship",
+                DisplayName = "Singular Will Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Singular Will Flagship/SingularWill.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1042.1,
+                HullLengthMeters = 1042.1,
+                RawLduLength = 2098,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(45.8, 37.6, 209.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 209.8 CAD units -> 1042.1 m overall length x 227.5 m beam x 186.77 m height. Preserves 13 modular submodel(s).",
+                Submodels =
+                [
+                    "SingularWill_Engine_Right.tdcad",
+                    "SingularWill_Engine_Left.tdcad",
+                    "SingularWill_Hull_Top.tdcad",
+                    "SingularWill_Hull_Bottom.tdcad",
+                    "SingularWill_Bridge.tdcad",
+                    "SingularWill_NeutronCannon.tdcad",
+                    "SingularWill_NavalCannon.tdcad",
+                    "SingularWill_NeutronCannon_R.tdcad",
+                    "SingularWill_NeutronCannon_L.tdcad",
+                    "SingularWill_Hellgun.tdcad",
+                    "SingularWill_Cannon.tdcad",
+                    "SingularWill_Cannon_Barrel_Right.tdcad",
+                    "SingularWill_Cannon_Barrel_Left.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "startide_ii_flagship",
+                DisplayName = "Startide II Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Startide II Flagship/Startide.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 635.8,
+                HullLengthMeters = 635.8,
+                RawLduLength = 1280,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(26, 25.8, 128),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 128 CAD units -> 635.8 m overall length x 129.15 m beam x 128.15 m height. Preserves 11 modular submodel(s).",
+                Submodels =
+                [
+                    "Startide_Hanger.tdcad",
+                    "Startide_Hull_Right.tdcad",
+                    "Startide_Hull_Left.tdcad",
+                    "Startide_Hull_Bottom.tdcad",
+                    "Startide_Hull_Top.tdcad",
+                    "Startide_Bridge.tdcad",
+                    "Startide_NeutronCannon.tdcad",
+                    "Startide_Hellgun.tdcad",
+                    "Startide_NeutronCannon_R.tdcad",
+                    "Startide_NeutronCannon_L.tdcad",
+                    "Startide_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "triumph_flagship",
+                DisplayName = "Triumph Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Triumph Flagship/Triumph.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 547.4,
+                HullLengthMeters = 547.4,
+                RawLduLength = 1102,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(45.6, 33.6, 110.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 110.2 CAD units -> 547.4 m overall length x 226.5 m beam x 166.9 m height. Preserves 6 modular submodel(s).",
+                Submodels =
+                [
+                    "Triumph_NavalCannon_B.tdcad",
+                    "Triumph_Hellgun.tdcad",
+                    "Triumph_NeutronCannon.tdcad",
+                    "Triumph_Earthquake.tdcad",
+                    "Triumph_NavalCannon.tdcad",
+                    "Triumph_Bridge.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "typhoon_frigate",
+                DisplayName = "Typhoon Class Heavy Frigate",
+                Role = "Heavy Frigate",
+                RelativeModelPath = "Starships/Typhoon Class Heavy Frigate/Typhoon.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 298,
+                HullLengthMeters = 298,
+                RawLduLength = 600,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(18.3, 15.2, 60),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 60 CAD units -> 298 m overall length x 90.9 m beam x 75.5 m height. Preserves 1 modular submodel(s).",
+                Submodels =
+                [
+                    "Typhoon_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "typhoon_frigate_old",
+                DisplayName = "Typhoon Class Heavy Frigate (Original)",
+                Role = "Heavy Frigate",
+                RelativeModelPath = "Starships/Typhoon Class Heavy Frigate/Typhoon_Old.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 377.5,
+                HullLengthMeters = 377.5,
+                RawLduLength = 760,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(18.4, 13.6, 76),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 76 CAD units -> 377.5 m overall length x 91.4 m beam x 67.55 m height. Original monolithic prototype variant.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "aeneas_flagship",
+                DisplayName = "Aeneas Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Aeneas Flagship/Aeneas.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1029.2,
+                HullLengthMeters = 1029.2,
+                RawLduLength = 2072,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(57.2, 36, 207.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 207.2 CAD units -> 1029.2 m overall length x 284.12 m beam x 178.82 m height. Preserves 10 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Aeneas_Hull_Center.tdcad",
+                    "Aeneas_Engine.tdcad",
+                    "Aeneas_Hull_Side.tdcad",
+                    "Aeneas_Hull_Bottom.tdcad",
+                    "Aeneas_Hull_Top.tdcad",
+                    "Aeneas_Bridge.tdcad",
+                    "Aeneas_NeutronCannon.tdcad",
+                    "Aeneas_NavalCannon.tdcad",
+                    "Aeneas_NeutronCannon_L.tdcad",
+                    "Aeneas_NeutronCannon_R.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "allegiance_flagship",
+                DisplayName = "Allegiance Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Allegiance Flagship/Allegiance.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 2737.9,
+                HullLengthMeters = 2737.9,
+                RawLduLength = 5512,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(74.4, 85, 551.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 551.2 CAD units -> 2737.9 m overall length x 369.56 m beam x 422.21 m height. Preserves 20 modular submodel(s). Substitutes 4150.dat for 4150P104.DAT; skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Allegiance_Bridge_Bottom.tdcad",
+                    "Allegiance_Engine_Bottom.tdcad",
+                    "Allegiance_Stern_Bottom.tdcad",
+                    "Allegiance_Engine_Nozzel.tdcad",
+                    "Allegiance_Hanger_Bottom.tdcad",
+                    "Allegiance_Stern_Hatch.tdcad",
+                    "Allegiance_Engine_Top.tdcad",
+                    "Allegiance_Hanger_Top.tdcad",
+                    "Allegiance_Stern_Top.tdcad",
+                    "Allegiance_Bow_Top.tdcad",
+                    "Allegiance_Bow_Bottom.tdcad",
+                    "Allegiance_Engine_Side.tdcad",
+                    "Allegiance_Deck_Bottom.tdcad",
+                    "Allegiance_Stern_Side.tdcad",
+                    "Allegiance_Deck_Top.tdcad",
+                    "Allegiance_Deck_Hanger.tdcad",
+                    "Allegiance_Bridge_Top.tdcad",
+                    "Allegiance_NeutronCannon.tdcad",
+                    "Allegiance_NavalCannon.tdcad",
+                    "Allegiance_HellGun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "eagle_mk2_heavy_destroyer",
+                DisplayName = "Eagle Mk II Class Heavy Destroyer",
+                Role = "Heavy Destroyer",
+                RelativeModelPath = "Starships/Eagle Mk II Class Heavy Destroyer/EagleMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 629.8,
+                HullLengthMeters = 629.8,
+                RawLduLength = 1268,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(29.6, 24.8, 126.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 126.8 CAD units -> 629.8 m overall length x 147.03 m beam x 123.19 m height. Preserves 7 modular submodel(s).",
+                Submodels =
+                [
+                    "EagleMkII_Hull_Side_Right.tdcad",
+                    "EagleMkII_Hull_Side_Left.tdcad",
+                    "EagleMkII_Hull_Bottom.tdcad",
+                    "EagleMkII_Hull_Top.tdcad",
+                    "EagleMkII_Bridge.tdcad",
+                    "EagleMkII_NeutronCannon.tdcad",
+                    "EagleMkII_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "judicator_mk2_flagship",
+                DisplayName = "Judicator Mk II Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Judicator Mk II Flagship/JudicatorMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 902,
+                HullLengthMeters = 902,
+                RawLduLength = 1816,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(49.6, 29.612, 181.6),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 181.6 CAD units -> 902 m overall length x 246.37 m beam x 147.09 m height. Preserves 14 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "JudicatorMkII_Hull_Back_Bottom.tdcad",
+                    "JudicatorMkII_Hull_Front_Bottom.tdcad",
+                    "JudicatorMkII_Hull_Hanger.tdcad",
+                    "JudicatorMkII_Hull_Back_Side.tdcad",
+                    "JudicatorMkII_Hull_Back_Top.tdcad",
+                    "JudicatorMkII_Hull_Front_Top.tdcad",
+                    "JudicatorMkII_Bridge.tdcad",
+                    "JudicatorMkII_NeutronCannon.tdcad",
+                    "JudicatorMkII_HellGun.tdcad",
+                    "JudicatorMkII_NeutronCannon_A.tdcad",
+                    "JudicatorMkII_NeutronCannon_B.tdcad",
+                    "JudicatorMkII_NavalCannon.tdcad",
+                    "JudicatorMkII_Hull_Front_Side_Right.tdcad",
+                    "JudicatorMkII_Hull_Front_Side_Left.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "liberator_carrier",
+                DisplayName = "Liberator Class Medium Carrier",
+                Role = "Medium Carrier",
+                RelativeModelPath = "Starships/Liberator Class Medium Carrier/Liberator.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 611.9,
+                HullLengthMeters = 611.9,
+                RawLduLength = 1231.96,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(27.2, 23, 123.196),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 123.196 CAD units -> 611.9 m overall length x 135.11 m beam x 114.25 m height. Preserves 8 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Liberator_Engine_Right.tdcad",
+                    "Liberator_Engine_Left.tdcad",
+                    "Liberator_Hull_Top.tdcad",
+                    "Liberator_Hull_Bottom.tdcad",
+                    "Liberator_Bridge.tdcad",
+                    "Liberator_NeutronCannon_R.tdcad",
+                    "Liberator_NeutronCannon_L.tdcad",
+                    "Liberator_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "minerva_destroyer",
+                DisplayName = "Minerva Class Medium Destroyer",
+                Role = "Medium Destroyer",
+                RelativeModelPath = "Starships/Minerva Class Medium Destroyer/Minerva.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 560.3,
+                HullLengthMeters = 560.3,
+                RawLduLength = 1128,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(24, 25.6, 112.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 112.8 CAD units -> 560.3 m overall length x 119.21 m beam x 127.16 m height. Preserves 5 modular submodel(s).",
+                Submodels =
+                [
+                    "Minerva_Hull_Bottom.tdcad",
+                    "Minerva_Hull_Top.tdcad",
+                    "Minerva_Bridge.tdcad",
+                    "Minerva_NeutronCannon.tdcad",
+                    "Minerva_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "monarch_flagship",
+                DisplayName = "Monarch Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Monarch Flagship/Monarch.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 774.9,
+                HullLengthMeters = 774.9,
+                RawLduLength = 1560,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(40.8, 27.2, 156),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 156 CAD units -> 774.9 m overall length x 202.66 m beam x 135.11 m height. Preserves 12 modular submodel(s).",
+                Submodels =
+                [
+                    "Monarch_Engine.tdcad",
+                    "Monarch_Front_Bottom.tdcad",
+                    "Monarch_Back.tdcad",
+                    "Monarch_Hanger.tdcad",
+                    "Monarch_Deck_Bottom.tdcad",
+                    "Monarch_Front_Top.tdcad",
+                    "Monarch_Side_Right.tdcad",
+                    "Monarch_Side_Left.tdcad",
+                    "Monarch_Deck_Top.tdcad",
+                    "Monarch_Bridge.tdcad",
+                    "Monarch_NeutronCannon.tdcad",
+                    "Monarch_NavalCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "nechushtan_flagship",
+                DisplayName = "Nechushtan Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Nechushtan Flagship/Nechushtan.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 949.7,
+                HullLengthMeters = 949.7,
+                RawLduLength = 1912,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(29.6, 39.2, 191.2),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 191.2 CAD units -> 949.7 m overall length x 147.03 m beam x 194.71 m height. Preserves 10 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Nechushtan_Hull_Center.tdcad",
+                    "Nechushtan_Hull_Top_Front.tdcad",
+                    "Nechushtan_Hull_Side.tdcad",
+                    "Nechushtan_Bridge.tdcad",
+                    "Nechushtan_Hull_Bottom_Front.tdcad",
+                    "Nechushtan_Hull_Bottom_Back.tdcad",
+                    "Nechushtan_NavalCannon.tdcad",
+                    "Nechushtan_NeutronCannon.tdcad",
+                    "Nechushtan_NeutronCannon_L.tdcad",
+                    "Nechushtan_NeutronCannon_R.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "phalanx_mk2_cruiser",
+                DisplayName = "Phalanx Mk II Class Medium Cruiser",
+                Role = "Medium Cruiser",
+                RelativeModelPath = "Starships/Phalanx Mk II Class Medium Cruiser/PhalanxMkII.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 549.9,
+                HullLengthMeters = 549.9,
+                RawLduLength = 1107,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(28, 24, 110.7),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 110.7 CAD units -> 549.9 m overall length x 139.08 m beam x 119.21 m height. Preserves 12 modular submodel(s).",
+                Submodels =
+                [
+                    "PhalanxMkII_Hull_Front.tdcad",
+                    "PhalanxMkII_Hull_Bottom.tdcad",
+                    "PhalanxMkII_Engine.tdcad",
+                    "PhalanxMkII_Hull_Top.tdcad",
+                    "PhalanxMkII_Bridge.tdcad",
+                    "PhalanxMkII_NeutronCannon.tdcad",
+                    "PhalanxMkII_NavalCannon.tdcad",
+                    "PhalanxMkII_Hull_Side_Right.tdcad",
+                    "PhalanxMkII_Hull_Side_Left.tdcad",
+                    "PhalanxMkII_NeutronCannon_R.tdcad",
+                    "PhalanxMkII_NeutronCannon_L.tdcad",
+                    "PhalanxMkII_HellGun.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "scipio_destroyer",
+                DisplayName = "Scipio Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Starships/Scipio Class Destroyer/Scipio.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 357.6,
+                HullLengthMeters = 357.6,
+                RawLduLength = 720,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(13.6, 13.4, 72),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 72 CAD units -> 357.6 m overall length x 67.55 m beam x 66.56 m height. Preserves 3 modular submodel(s). Skips missing legacy unofficial part X596.DAT.",
+                Submodels =
+                [
+                    "Scipio_Hull_Side.tdcad",
+                    "Scipio_Hull_Middle.tdcad",
+                    "Scipio_NeutronCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "thyrsus_flagship",
+                DisplayName = "Thyrsus Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Thyrsus Flagship/Thyrsus.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 615.9,
+                HullLengthMeters = 615.9,
+                RawLduLength = 1240,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(31.2, 22.4, 124),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 124 CAD units -> 615.9 m overall length x 154.98 m beam x 111.27 m height. Preserves 8 modular submodel(s).",
+                Submodels =
+                [
+                    "Thyrsus_Hull_Bottom.tdcad",
+                    "Thyrsus_Hangar.tdcad",
+                    "Thyrsus_Hull_Side.tdcad",
+                    "Thyrsus_Engines.tdcad",
+                    "Thyrsus_Hull_Top.tdcad",
+                    "Thyrsus_NeutronCannon.tdcad",
+                    "Thyrsus_HellGun.tdcad",
+                    "Thyrsus_NavalAutocannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "victory_flagship",
+                DisplayName = "Victory Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Victory Flagship/Victory.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 971.6,
+                HullLengthMeters = 971.6,
+                RawLduLength = 1956.12,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(58.4, 32.805, 195.612),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn Exodus Wars). Measures 195.612 CAD units -> 971.6 m overall length x 290.09 m beam x 162.95 m height. Preserves 7 modular submodel(s). Skips missing legacy unofficial part X902.DAT.",
+                Submodels =
+                [
+                    "Victory_Hull_Side.tdcad",
+                    "Victory_Hull_Bottom.tdcad",
+                    "Victory_Hull_Top.tdcad",
+                    "Victory_NeutronCannon.tdcad",
+                    "Victory_NavalCannon.tdcad",
+                    "Victory_NeutronCannon_R.tdcad",
+                    "Victory_NeutronCannon_L.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "avalon_flagship",
+                DisplayName = "Avalon Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Avalon Flagship/Avalon.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1980.9,
+                HullLengthMeters = 1980.9,
+                RawLduLength = 3988,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(93.2, 58.6, 398.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 398.8 CAD units -> 1980.9 m overall length x 462.94 m beam x 291.08 m height. Preserves 15 modular submodel(s). Skips missing legacy unofficial parts 214.dat and x902.dat.",
+                Submodels =
+                [
+                    "Avalon_Hull_Back_Side_Top.tdcad",
+                    "Avalon_Hull_Back_Bottom.tdcad",
+                    "Avalon_Engine.tdcad",
+                    "Avalon_Hull_Back_Side.tdcad",
+                    "Avalon_Hull_Hanger_Bottom.tdcad",
+                    "Avalon_Hull_Front_Bottom.tdcad",
+                    "Avalon_Hull_Hanger_Top.tdcad",
+                    "Avalon_Hull_Front_Top.tdcad",
+                    "Avalon_Hull_Back_Top.tdcad",
+                    "Avalon_Bridge.tdcad",
+                    "Avalon_NeutronCannon.tdcad",
+                    "Avalon_NavalCannon.tdcad",
+                    "Avalon_Hellgun.tdcad",
+                    "Avalon_NeutronCannon_A.tdcad",
+                    "Avalon_NeutronCannon_B.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "blodkorv",
+                DisplayName = "Blodkorv (Type A Loadout)",
+                Role = "Gunship / Escort",
+                RelativeModelPath = "Starships/Blodkorv/Blodkorv.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 447,
+                HullLengthMeters = 447,
+                RawLduLength = 900,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.182, 16.8, 90),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 90 CAD units -> 447 m overall length x 388.35 m beam x 83.45 m height. Preserves 7 modular submodel(s). Substitutes 3039.dat for printed slopes 3039pip1.dat and 3039prdr.dat.",
+                Submodels =
+                [
+                    "Blodkorv_Hardpoint_TypeA.tdcad",
+                    "Blodkorv_Wing_Right.tdcad",
+                    "Blodkorv_Wing_Left.tdcad",
+                    "Blodkorv_Body.tdcad",
+                    "Blodkorv_Archer.tdcad",
+                    "Blodkorv_Hardpoint_Basic.tdcad",
+                    "Blodkorv_RotaryCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "blodkorv_b",
+                DisplayName = "Blodkorv (Basic Hardpoints)",
+                Role = "Gunship / Escort",
+                RelativeModelPath = "Starships/Blodkorv/Blodkorv_B.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 447,
+                HullLengthMeters = 447,
+                RawLduLength = 900,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.182, 16.8, 90),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 90 CAD units -> 447 m overall length x 388.35 m beam x 83.45 m height. Preserves 5 modular submodel(s). Substitutes 3039.dat for printed slopes 3039pip1.dat and 3039prdr.dat.",
+                Submodels =
+                [
+                    "Blodkorv_Wing_Right.tdcad",
+                    "Blodkorv_Hardpoint_Basic.tdcad",
+                    "Blodkorv_Wing_Left.tdcad",
+                    "Blodkorv_Body.tdcad",
+                    "Blodkorv_RotaryCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "blodkorv_c",
+                DisplayName = "Blodkorv (Type B Loadout)",
+                Role = "Gunship / Escort",
+                RelativeModelPath = "Starships/Blodkorv/Blodkorv_C.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 447,
+                HullLengthMeters = 447,
+                RawLduLength = 900,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.182, 16.8, 90),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 90 CAD units -> 447 m overall length x 388.35 m beam x 83.45 m height. Preserves 7 modular submodel(s). Substitutes 3039.dat for printed slopes 3039pip1.dat and 3039prdr.dat.",
+                Submodels =
+                [
+                    "Blodkorv_Hardpoint_TypeB.tdcad",
+                    "Blodkorv_Wing_Right.tdcad",
+                    "Blodkorv_Wing_Left.tdcad",
+                    "Blodkorv_Body.tdcad",
+                    "Blodkorv_Cobra.tdcad",
+                    "Blodkorv_Hardpoint_Basic.tdcad",
+                    "Blodkorv_RotaryCannon.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "blodkorv_d",
+                DisplayName = "Blodkorv (Type C Loadout)",
+                Role = "Gunship / Escort",
+                RelativeModelPath = "Starships/Blodkorv/Blodkorv_D.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 447,
+                HullLengthMeters = 447,
+                RawLduLength = 900,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(78.182, 16.8, 90),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 90 CAD units -> 447 m overall length x 388.35 m beam x 83.45 m height. Preserves 7 modular submodel(s). Substitutes 3039.dat for printed slopes 3039pip1.dat and 3039prdr.dat.",
+                Submodels =
+                [
+                    "Blodkorv_Wing_Right.tdcad",
+                    "Blodkorv_Hardpoint_TypeC.tdcad",
+                    "Blodkorv_Wing_Left.tdcad",
+                    "Blodkorv_Body.tdcad",
+                    "Blodkorv_RotaryCannon.tdcad",
+                    "Blodkorv_Splatter.tdcad",
+                    "Blodkorv_Hardpoint_Basic.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "hammerhead_frigate",
+                DisplayName = "Hammerhead Class Frigate",
+                Role = "Frigate",
+                RelativeModelPath = "Starships/Hammerhead Class Frigate/Hammerhead Class Frigate.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 476.9,
+                HullLengthMeters = 476.9,
+                RawLduLength = 960,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(44.111, 25.009, 96),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 96 CAD units -> 476.9 m overall length x 219.11 m beam x 124.22 m height. Imported from MPD-formatted LDraw file with inlined submodels.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "sphynx_destroyer",
+                DisplayName = "Sphynx Class Destroyer",
+                Role = "Destroyer",
+                RelativeModelPath = "Starships/Sphynx Class Destroyer/Sphynx Class Destroyer.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 302,
+                HullLengthMeters = 302,
+                RawLduLength = 608,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(25.6, 16, 60.8),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD). Measures 60.8 CAD units -> 302 m overall length x 127.16 m beam x 79.48 m height. Imported from LDraw model by Ryan Hepler.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "star_destroyer",
+                DisplayName = "Imperial Star Destroyer",
+                Role = "Star Destroyer",
+                RelativeModelPath = "Starships/Star Destroyer/Star Destroyer.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1624,
+                HullLengthMeters = 1624,
+                RawLduLength = 327,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(20.628, 16.2, 32.7),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "1/10th Avenger capital-starship scale (10.0000x relative scale in 0.10 CAD space; ~49.6636 m/CAD). Measures 32.7 CAD units -> 1624 m overall length x 1024.46 m beam x 804.55 m height. Imported from LEGO Star Wars MPD (4492) with inlined submodels.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "republic_attack_cruiser",
+                DisplayName = "Republic Attack Cruiser",
+                Role = "Attack Cruiser",
+                RelativeModelPath = "Starships/Republic Attack Cruiser/Republic Attack Cruiser.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1291,
+                HullLengthMeters = 1291,
+                RawLduLength = 260,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(12, 8.2, 26),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "1/10th Avenger capital-starship scale (10.0000x relative scale in 0.10 CAD space; ~49.6538 m/CAD). Measures 26 CAD units -> 1291 m overall length x 595.85 m beam x 407.16 m height. Imported from LEGO Star Wars MPD (30053) with inlined submodels.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "iron_hand_flagship",
+                DisplayName = "Iron Hand Flagship",
+                Role = "Flagship",
+                RelativeModelPath = "Starships/Iron Hand Flagship/IronHand.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1069.9,
+                HullLengthMeters = 1069.9,
+                RawLduLength = 2154,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(38.4, 35.6, 215.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn WIP). Measures 215.4 CAD units -> 1069.9 m overall length x 190.74 m beam x 176.83 m height. WIP militarized flagship variant sharing the same base hull as Methuselah Class Colony Ship (methuselah_colony_ship), plus two unmounted WIP HydraCannon submodels (IronHand_HydraCannon_Base.tdcad, IronHand_HydraCannon_Barrel.tdcad). Substitutes 3037.dat for 3037(1).DAT.",
+                Submodels =
+                [
+                    "IronHand_Hull_Front_Bottom.tdcad",
+                    "IronHand_Hull_Back_Bottom.tdcad",
+                    "IronHand_Hull_Front_Side.tdcad",
+                    "IronHand_Hull_Center.tdcad",
+                    "IronHand_Hull_Back_Side.tdcad",
+                    "IronHand_Hull_Front_Top.tdcad",
+                    "IronHand_Hull_Back_Top.tdcad",
+                    "IronHand_HydraCannon_Base.tdcad",
+                    "IronHand_HydraCannon_Barrel.tdcad"
+                ]
+            },
+            new ModelRegistryEntry
+            {
+                Id = "methuselah_colony_ship",
+                DisplayName = "Methuselah Class Colony Ship",
+                Role = "Colony Ship",
+                RelativeModelPath = "Starships/Methuselah Class Colony Ship/Methuselah.tdcad",
+                ScaleClass = ModelScaleClass.CapitalStarship,
+                CanonicalLengthMeters = 1069.9,
+                HullLengthMeters = 1069.9,
+                RawLduLength = 2154,
+                CadImportScale = 0.10,
+                CadDimensions = new ModelDimensions3D(38.4, 35.6, 215.4),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Same capital-starship scale as Avenger Class Battlecruiser (1.0000x relative scale in 0.10 CAD space; ~4.9672 m/CAD; Justin Rahn WIP). Measures 215.4 CAD units -> 1069.9 m overall length x 190.74 m beam x 176.83 m height. Long-range generational colony ship sharing its base hull geometry with the WIP militarized Iron Hand Flagship (iron_hand_flagship). Preserves 7 modular submodel(s). Substitutes 3037.dat for 3037(1).DAT.",
+                Submodels =
+                [
+                    "Methuselah_Hull_Front_Bottom.tdcad",
+                    "Methuselah_Hull_Back_Bottom.tdcad",
+                    "Methuselah_Hull_Front_Side.tdcad",
+                    "Methuselah_Hull_Center.tdcad",
+                    "Methuselah_Hull_Back_Side.tdcad",
+                    "Methuselah_Hull_Front_Top.tdcad",
+                    "Methuselah_Hull_Back_Top.tdcad"
+                ]
             }
         ]
     };

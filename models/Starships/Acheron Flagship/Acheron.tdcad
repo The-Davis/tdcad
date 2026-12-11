@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Acheron.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER acheron
+LAYER acheron_bridge
+LAYER acheron_hull_bottom
+LAYER acheron_hull_center
+LAYER acheron_hull_side_left
+LAYER acheron_hull_side_right
+LAYER acheron_hull_top
+
+# --- Preserved External Sub-Model References (6) ---
+REF Acheron_Hull_Center.tdcad POS 0 0 0 ROT 90 0 0 LAYER acheron_hull_center
+REF Acheron_Hull_Bottom.tdcad POS -7 -5.8 -23 ROT 0 0 -180 LAYER acheron_hull_bottom
+REF Acheron_Hull_Side_Right.tdcad POS -5.8 3 -14 ROT 0 0 90 LAYER acheron_hull_side_right
+REF Acheron_Hull_Side_Left.tdcad POS 3.8 3 -14 ROT 0 0 -90 LAYER acheron_hull_side_left
+REF Acheron_Hull_Top.tdcad POS 5 11.8 -23 LAYER acheron_hull_top
+REF Acheron_Bridge.tdcad POS 4 19.8 -149 LAYER acheron_bridge
+

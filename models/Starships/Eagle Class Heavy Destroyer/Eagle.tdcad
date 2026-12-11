@@ -1,0 +1,20 @@
+﻿# Imported from LDraw: Eagle.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER eagle
+LAYER eagle_engine_a
+LAYER eagle_engine_b
+LAYER eagle_hull_a
+LAYER eagle_hull_b
+LAYER eagle_hull_c
+
+# --- Preserved External Sub-Model References (6) ---
+REF Eagle_Engine_B.tdcad POS 3 -4.8 -85 ROT 0 0 -180 LAYER eagle_engine_b
+REF Eagle_Hull_A.tdcad POS 0 0 0 LAYER eagle_hull_a
+REF Eagle_Hull_B.tdcad POS 2 0 0 ROT 0 0 -180 LAYER eagle_hull_b
+REF Eagle_Engine_A.tdcad POS -1 4.8 -85 LAYER eagle_engine_a
+REF Eagle_Hull_C.tdcad POS -15.8 -2.4 -79.8 ROT 90 0 90 LAYER eagle_hull_c
+REF Eagle_Hull_C.tdcad POS 17.8 1.6 -79.9 ROT 90 0 -90 LAYER eagle_hull_c
+

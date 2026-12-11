@@ -1,0 +1,26 @@
+﻿# Imported from LDraw: Chimera.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER chimera
+LAYER chimera_bridge
+LAYER chimera_engine
+LAYER chimera_hull_back_bottom
+LAYER chimera_hull_back_top
+LAYER chimera_hull_front_bottom
+LAYER chimera_hull_front_top
+LAYER chimera_hull_hanger_bottom
+LAYER chimera_hull_hanger_top
+
+# --- Preserved External Sub-Model References (9) ---
+REF Chimera_Engine.tdcad POS 0 -3.3 -177.8 ROT 90 0 0 LAYER chimera_engine
+REF Chimera_Hull_Front_Bottom.tdcad POS 4 -4.8 0 ROT 0 0 -180 LAYER chimera_hull_front_bottom
+REF Chimera_Engine.tdcad POS 0 2.4 -177.8 ROT 90 0 0 LAYER chimera_engine
+REF Chimera_Hull_Hanger_Bottom.tdcad POS 1 -4.8 -103 ROT 0 0 -180 LAYER chimera_hull_hanger_bottom
+REF Chimera_Hull_Back_Top.tdcad POS -2 -1.6 -135 LAYER chimera_hull_back_top
+REF Chimera_Hull_Hanger_Top.tdcad POS 3 0 -103 LAYER chimera_hull_hanger_top
+REF Chimera_Hull_Back_Bottom.tdcad POS 6 -3.2 -135 ROT 0 0 -180 LAYER chimera_hull_back_bottom
+REF Chimera_Hull_Front_Top.tdcad POS 0 0 0 LAYER chimera_hull_front_top
+REF Chimera_Bridge.tdcad POS 3 10.4 -156 LAYER chimera_bridge
+

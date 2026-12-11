@@ -1,0 +1,17 @@
+﻿# Imported from LDraw: Sakura.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER sakura
+LAYER sakura_bridge
+LAYER sakura_engine
+LAYER sakura_hull_bottom
+LAYER sakura_hull_top
+
+# --- Preserved External Sub-Model References (4) ---
+REF Sakura_Engine.tdcad POS -7 1.4 -75 ROT 90 0 -180 LAYER sakura_engine
+REF Sakura_Hull_Top.tdcad POS 0 0 0 LAYER sakura_hull_top
+REF Sakura_Hull_Bottom.tdcad POS -12 2.4 0 ROT 0 0 -180 LAYER sakura_hull_bottom
+REF Sakura_Bridge.tdcad POS -6 13.6 -60 LAYER sakura_bridge
+

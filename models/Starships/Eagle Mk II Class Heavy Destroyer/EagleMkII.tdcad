@@ -1,0 +1,19 @@
+﻿# Imported from LDraw: EagleMkII.ldr
+# Scale: 0.1 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER eaglemkii
+LAYER eaglemkii_bridge
+LAYER eaglemkii_hull_bottom
+LAYER eaglemkii_hull_side_left
+LAYER eaglemkii_hull_side_right
+LAYER eaglemkii_hull_top
+
+# --- Preserved External Sub-Model References (5) ---
+REF EagleMkII_Hull_Side_Right.tdcad POS -12.8 -8.2 10 ROT 90 0 90 LAYER eaglemkii_hull_side_right
+REF EagleMkII_Hull_Side_Left.tdcad POS 16.8 1.8 10 ROT 90 0 -90 LAYER eaglemkii_hull_side_left
+REF EagleMkII_Hull_Bottom.tdcad POS 4 -8.8 0 ROT 0 0 -180 LAYER eaglemkii_hull_bottom
+REF EagleMkII_Hull_Top.tdcad POS 0 0 0 LAYER eaglemkii_hull_top
+REF EagleMkII_Bridge.tdcad POS 0 7.2 -110 LAYER eaglemkii_bridge
+
