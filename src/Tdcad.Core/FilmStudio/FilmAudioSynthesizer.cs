@@ -175,6 +175,27 @@ public static class FilmAudioSynthesizer
                 case FilmAudioEventKind.FighterExplosionCataclysmChain:
                     AddFighterExplosionChain(left, right, ev, rng, ExplosionChainStyle.CataclysmChain);
                     break;
+                case FilmAudioEventKind.HangarAmbienceBed:
+                    AddHangarAmbienceBed(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.HangarBlastDoorOpen:
+                    AddHangarBlastDoorOpen(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.TurbineSpoolUp:
+                    AddTurbineSpoolUp(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.NozzleGimbalServo:
+                    AddNozzleGimbalServo(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.TorpedoProtonLaunch:
+                    AddTorpedoProtonLaunch(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.KirovPulseLaserFire:
+                    AddKirovPulseLaserFire(left, right, ev, rng);
+                    break;
+                case FilmAudioEventKind.NuclearSuperDetonation:
+                    AddNuclearSuperDetonation(left, right, ev, rng);
+                    break;
             }
         }
 
@@ -3202,6 +3223,306 @@ public static class FilmAudioSynthesizer
             else
                 AddSecondaryExplosion(left, right, ev, rng);
         }
+    }
+
+    private static void AddHangarAmbienceBed(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? ambDir = FilmAudioSampleBank.ResolveAmbienceAudioDirectory();
+        if (!string.IsNullOrWhiteSpace(ambDir))
+        {
+            double dur = System.Math.Max(1.0, ev.DurationSeconds);
+            bool m1 = FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "hangar_ambience_00",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Min(dur, 9.0),
+                gain: 0.42f * ev.Intensity,
+                pan: -0.18f + ev.Pan * 0.5f,
+                pitchScale: 1.0f,
+                fadeInSeconds: 0.35,
+                fadeOutSeconds: 0.65,
+                audioDirectory: ambDir);
+            if (dur > 6.5)
+            {
+                m1 |= FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate,
+                    "hangar_ambience_02",
+                    destStartSeconds: ev.TimeSeconds + 6.0,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: dur - 6.0,
+                    gain: 0.38f * ev.Intensity,
+                    pan: 0.18f + ev.Pan * 0.5f,
+                    pitchScale: 0.98f,
+                    fadeInSeconds: 0.45,
+                    fadeOutSeconds: 0.85,
+                    audioDirectory: ambDir);
+            }
+            if (m1) return;
+        }
+        AddPowerFlickerBuzz(left, right, ev, rng);
+    }
+
+    private static void AddHangarBlastDoorOpen(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? mechDir = FilmAudioSampleBank.ResolveMechanicalAudioDirectory();
+        if (!string.IsNullOrWhiteSpace(mechDir))
+        {
+            float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.55f, 1.55f);
+            bool m = FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "hangar_blast_doors_heavy_01",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(1.2, ev.DurationSeconds),
+                gain: 0.95f * ev.Intensity,
+                pan: -0.25f,
+                pitchScale: 0.92f * pitch,
+                fadeInSeconds: 0.02,
+                fadeOutSeconds: 0.25,
+                audioDirectory: mechDir);
+            m |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "hangar_blast_doors_heavy_02",
+                destStartSeconds: ev.TimeSeconds + 0.35,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(1.0, ev.DurationSeconds - 0.35),
+                gain: 0.85f * ev.Intensity,
+                pan: 0.25f,
+                pitchScale: 0.88f * pitch,
+                fadeInSeconds: 0.04,
+                fadeOutSeconds: 0.28,
+                audioDirectory: mechDir);
+            m |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "heavy_locking_arm_door",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: 1.4,
+                gain: 0.65f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 0.82f * pitch,
+                fadeInSeconds: 0.015,
+                fadeOutSeconds: 0.15,
+                audioDirectory: mechDir);
+            if (m) return;
+        }
+        AddDoorServo(left, right, ev, rng);
+    }
+
+    private static void AddTurbineSpoolUp(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? propDir = FilmAudioSampleBank.ResolvePropulsionAudioDirectory();
+        if (!string.IsNullOrWhiteSpace(propDir))
+        {
+            float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.55f, 1.65f);
+            bool m = FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "freighter_takeoff_spool",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(1.0, ev.DurationSeconds),
+                gain: 0.86f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 1.08f * pitch,
+                fadeInSeconds: 0.05,
+                fadeOutSeconds: 0.25,
+                audioDirectory: propDir);
+            m |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "reactor_drive_accel",
+                destStartSeconds: ev.TimeSeconds + 0.35,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(0.8, ev.DurationSeconds - 0.35),
+                gain: 0.68f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 1.15f * pitch,
+                fadeInSeconds: 0.06,
+                fadeOutSeconds: 0.22,
+                audioDirectory: propDir);
+            if (m) return;
+        }
+        AddJetAfterburnerIgnite(left, right, ev, rng);
+    }
+
+    private static void AddNozzleGimbalServo(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? mechDir = FilmAudioSampleBank.ResolveMechanicalAudioDirectory();
+        if (!string.IsNullOrWhiteSpace(mechDir))
+        {
+            float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.65f, 1.65f);
+            bool m = FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "armored_panel_actuate",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(0.45, ev.DurationSeconds),
+                gain: 0.82f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 1.05f * pitch,
+                fadeInSeconds: 0.015,
+                fadeOutSeconds: 0.12,
+                audioDirectory: mechDir);
+            m |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "pneumatic_arm_swish",
+                destStartSeconds: ev.TimeSeconds + 0.12,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(0.40, ev.DurationSeconds - 0.12),
+                gain: 0.66f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 0.96f * pitch,
+                fadeInSeconds: 0.02,
+                fadeOutSeconds: 0.12,
+                audioDirectory: mechDir);
+            if (m) return;
+        }
+        AddDoorServo(left, right, ev, rng);
+    }
+
+    private static void AddTorpedoProtonLaunch(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? spcDir = FilmAudioSampleBank.ResolveSpacecraftWeaponsDirectory();
+        if (!string.IsNullOrWhiteSpace(spcDir))
+        {
+            float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.60f, 1.60f);
+            bool m = FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "proton_torpedo_fire",
+                destStartSeconds: ev.TimeSeconds,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(0.65, ev.DurationSeconds),
+                gain: 1.05f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: pitch,
+                fadeInSeconds: 0.008,
+                fadeOutSeconds: 0.16,
+                audioDirectory: spcDir);
+            m |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate,
+                "heavy_rocket_fire",
+                destStartSeconds: ev.TimeSeconds + 0.04,
+                srcStartSeconds: 0.0,
+                srcDurationSeconds: System.Math.Max(0.60, ev.DurationSeconds),
+                gain: 0.68f * ev.Intensity,
+                pan: ev.Pan,
+                pitchScale: 0.94f * pitch,
+                fadeInSeconds: 0.012,
+                fadeOutSeconds: 0.18,
+                audioDirectory: spcDir);
+            if (m) return;
+        }
+        AddMissileLaunch(left, right, ev, rng);
+    }
+
+    private static void AddKirovPulseLaserFire(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        string? isDir = FilmAudioSampleBank.ResolveInnerSphereWeaponsDirectory();
+        string? clanDir = FilmAudioSampleBank.ResolveClanWeaponsDirectory();
+        float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.65f, 1.55f);
+        bool useClan = rng.NextDouble() < 0.5 && !string.IsNullOrWhiteSpace(clanDir);
+        if (useClan)
+        {
+            string[] clanStems = ["clan_large_pulse_laser_fire_01", "clan_large_pulse_laser_fire_02", "clan_large_pulse_laser_fire_03"];
+            if (FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate,
+                    clanStems[rng.Next(clanStems.Length)],
+                    destStartSeconds: ev.TimeSeconds,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 0.72,
+                    gain: 0.88f * ev.Intensity,
+                    pan: ev.Pan,
+                    pitchScale: pitch * (0.94f + (float)rng.NextDouble() * 0.12f),
+                    fadeInSeconds: 0.004,
+                    fadeOutSeconds: 0.09,
+                    audioDirectory: clanDir))
+                return;
+        }
+        if (!string.IsNullOrWhiteSpace(isDir))
+        {
+            string[] isStems = ["is_large_xpulse_laser_fire", "is_pulse_laser_fire"];
+            if (FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate,
+                    isStems[rng.Next(isStems.Length)],
+                    destStartSeconds: ev.TimeSeconds,
+                    srcStartSeconds: 0.0,
+                    srcDurationSeconds: 0.72,
+                    gain: 0.88f * ev.Intensity,
+                    pan: ev.Pan,
+                    pitchScale: pitch * (0.94f + (float)rng.NextDouble() * 0.12f),
+                    fadeInSeconds: 0.004,
+                    fadeOutSeconds: 0.09,
+                    audioDirectory: isDir))
+                return;
+        }
+        AddPointDefenseShot(left, right, ev, rng);
+    }
+
+    private static void AddNuclearSuperDetonation(float[] left, float[] right, FilmAudioEvent ev, Random rng)
+    {
+        double dur = System.Math.Max(2.5, ev.DurationSeconds);
+        float pitch = System.Math.Clamp(ev.PitchScale <= 0f ? 1f : ev.PitchScale, 0.55f, 1.35f);
+        bool wavMixed = FilmAudioSampleBank.TryMixChainedExplosions(
+            left, right, SampleRate,
+            ExplosionChainStyle.CataclysmChain,
+            ev.TimeSeconds,
+            dur,
+            1.20f * ev.Intensity,
+            ev.Pan,
+            0.84f * pitch,
+            rng);
+
+        string? expDir = FilmAudioSampleBank.ResolveExplosionsDirectory();
+        if (!string.IsNullOrWhiteSpace(expDir))
+        {
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "explosion_cinema_deep",
+                ev.TimeSeconds, 0.0, System.Math.Min(5.5, dur), 1.15f * ev.Intensity, 0f, 0.88f * pitch, 0.008, 0.45, expDir);
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "reactor_core_detonation_01",
+                ev.TimeSeconds + 0.02, 0.0, System.Math.Min(5.8, dur), 1.05f * ev.Intensity, -0.22f, 0.90f * pitch, 0.01, 0.40, expDir);
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "reactor_rolling_explosion",
+                ev.TimeSeconds + 0.15, 0.0, System.Math.Min(4.5, dur), 0.95f * ev.Intensity, 0.22f, 0.86f * pitch, 0.02, 0.40, expDir);
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "reactor_core_detonation_02",
+                ev.TimeSeconds + 0.25, 0.0, System.Math.Min(5.2, dur - 0.25), 0.92f * ev.Intensity, 0.15f, 0.88f * pitch, 0.02, 0.40, expDir);
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "explosion_heavy_blast_01",
+                ev.TimeSeconds + 0.40, 0.0, System.Math.Min(4.2, dur - 0.40), 0.90f * ev.Intensity, -0.35f, 0.85f * pitch, 0.02, 0.35, expDir);
+            if (dur > 1.2)
+            {
+                wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate, "reactor_core_detonation_03",
+                    ev.TimeSeconds + 0.65, 0.0, System.Math.Min(4.8, dur - 0.65), 0.88f * ev.Intensity, -0.15f, 0.84f * pitch, 0.02, 0.40, expDir);
+                wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate, "explosion_heavy_blast_02",
+                    ev.TimeSeconds + 1.10, 0.0, System.Math.Min(4.0, dur - 1.10), 0.82f * ev.Intensity, 0.35f, 0.82f * pitch, 0.02, 0.35, expDir);
+            }
+            if (dur > 2.2)
+            {
+                wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate, "explosion_heavy_blast_03",
+                    ev.TimeSeconds + 2.00, 0.0, System.Math.Min(3.8, dur - 2.00), 0.78f * ev.Intensity, 0f, 0.80f * pitch, 0.03, 0.45, expDir);
+            }
+        }
+
+        string? mechDir = FilmAudioSampleBank.ResolveMechanicalAudioDirectory();
+        if (!string.IsNullOrWhiteSpace(mechDir))
+        {
+            wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                left, right, SampleRate, "hull_metal_crunch_01",
+                ev.TimeSeconds + 0.18, 0.0, System.Math.Min(4.0, dur - 0.18), 0.82f * ev.Intensity, -0.25f, 0.78f * pitch, 0.02, 0.30, mechDir);
+            if (dur > 1.4)
+            {
+                wavMixed |= FilmAudioSampleBank.TryMixSlice(
+                    left, right, SampleRate, "hull_metal_crunch_03",
+                    ev.TimeSeconds + 1.05, 0.0, System.Math.Min(3.6, dur - 1.05), 0.76f * ev.Intensity, 0.25f, 0.76f * pitch, 0.02, 0.35, mechDir);
+            }
+        }
+
+        if (!wavMixed)
+            AddReactorBreachDetonation(left, right, ev, rng);
     }
 
     private static void GetPanGains(float pan, out float gainL, out float gainR)

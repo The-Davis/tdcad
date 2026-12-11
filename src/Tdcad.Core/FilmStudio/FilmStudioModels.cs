@@ -223,7 +223,15 @@ public enum FilmAudioEventKind
     // Fighter Break-Apart Explosion Audio Library Chains (models/Audio/Explosions/*.WAV)
     FighterExplosionSmallChain,
     FighterExplosionSparksChain,
-    FighterExplosionCataclysmChain
+    FighterExplosionCataclysmChain,
+    // Valkyrie Carrier Sortie & Kirov Strike WAV Library Audio Suite
+    HangarAmbienceBed,
+    HangarBlastDoorOpen,
+    TurbineSpoolUp,
+    NozzleGimbalServo,
+    TorpedoProtonLaunch,
+    KirovPulseLaserFire,
+    NuclearSuperDetonation
 }
 
 /// <summary>
