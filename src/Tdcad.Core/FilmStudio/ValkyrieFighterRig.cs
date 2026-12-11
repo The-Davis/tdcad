@@ -815,16 +815,6 @@ public sealed class ValkyrieFighterRig
         frame.Meshes.Add(new MeshDrawCall(AssetCanopy, bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.CanopyOpenOffset * canopyFrac)));
 
         // 4. Hinged Nose & Twin Main Gear Bay Doors + Telescoping Retractable Landing Gear
-        if (Assets.Assets.ContainsKey(AssetNozzleGimbal) && (!breakup.HullSplit || !breakup.IsDetached(PartBodyAft)))
-        {
-            Mat4 nozL = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotLeft)
-                * Mat4.RotationY(pose.NozzleLeftYawDeg) * Mat4.RotationX(pose.NozzleLeftPitchDeg);
-            Mat4 nozR = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotRight)
-                * Mat4.RotationY(pose.NozzleRightYawDeg) * Mat4.RotationX(pose.NozzleRightPitchDeg);
-            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozL, bodyOverrides, globalEm, albedo));
-            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozR, bodyOverrides, globalEm, albedo));
-        }
-
         double doorFrac = System.Math.Clamp(pose.GearDoorsOpen01, 0.0, 1.0);
         double gearFrac = System.Math.Clamp(pose.GearDeploy01, 0.0, 1.0);
 
