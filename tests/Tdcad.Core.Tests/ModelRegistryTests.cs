@@ -340,7 +340,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -476,7 +476,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -652,7 +652,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -773,7 +773,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] swHoverIds =
         [
@@ -844,7 +844,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] wheeledIds =
         [
@@ -897,7 +897,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] buildingIds =
         [
@@ -953,7 +953,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         var entry = reg.GetById("christmas_train");
         Assert.NotNull(entry);
@@ -983,7 +983,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         var groups = new (string Prefix, string[] Ids)[]
         {
@@ -1095,7 +1095,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(470, reg.Models.Count);
+        Assert.Equal(476, reg.Models.Count);
 
         string[] walkerIds = ["sw_at_at", "sw_at_st", "sw_at_te"];
         foreach (string id in walkerIds)
@@ -1120,6 +1120,91 @@ public class ModelRegistryTests
         Assert.Equal(22.5, reg.GetById("sw_at_at")!.CadDimensions.HeightY, 1);
         Assert.Equal(8.6, reg.GetById("sw_at_st")!.CadDimensions.HeightY, 1);
         Assert.Equal(22.02, reg.GetById("sw_at_te")!.CanonicalLengthMeters, 1);
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesStarWarsAerospace()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(2, reg.SchemaVersion);
+        Assert.Equal(476, reg.Models.Count);
+
+        var entry = reg.GetById("x_wing");
+        Assert.NotNull(entry);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, entry!.ScaleClass);
+        Assert.StartsWith("Aerospace/Fighters/", entry.RelativeModelPath);
+        Assert.Equal("Imported", entry.Status);
+        Assert.False(entry.Metadata.IsModernized);
+        Assert.Equal("LDraw", entry.Metadata.SourceFormat);
+        Assert.Equal(1.0, entry.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("x_wing", "f16_piranha"), 3);
+        Assert.Equal(12.5, entry.CanonicalLengthMeters, 1);
+
+        string absPath = reg.ResolveAbsoluteModelPath("x_wing", modelsDir);
+        Assert.True(File.Exists(absPath), $"Missing Star Wars fighter model: {absPath}");
+        var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+        Assert.Empty(doc.Diagnostics);
+
+        var ywing = reg.GetById("y_wing");
+        Assert.NotNull(ywing);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, ywing!.ScaleClass);
+        Assert.StartsWith("Aerospace/Bombers/", ywing.RelativeModelPath);
+        Assert.Equal("Imported", ywing.Status);
+        Assert.False(ywing.Metadata.IsModernized);
+        Assert.Equal("LDraw", ywing.Metadata.SourceFormat);
+        Assert.Equal(1.0, ywing.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("y_wing", "f16_piranha"), 3);
+        Assert.Equal(16.0, ywing.CanonicalLengthMeters, 1);
+
+        string ywingPath = reg.ResolveAbsoluteModelPath("y_wing", modelsDir);
+        Assert.True(File.Exists(ywingPath), $"Missing Star Wars bomber model: {ywingPath}");
+        var ywingDoc = TdcadParser.Parse(File.ReadAllText(ywingPath), ywingPath);
+        Assert.Empty(ywingDoc.Diagnostics);
+
+        var tie = reg.GetById("tie_advanced");
+        Assert.NotNull(tie);
+        Assert.Equal(ModelScaleClass.MinifigAircraft, tie!.ScaleClass);
+        Assert.StartsWith("Aerospace/Fighters/", tie.RelativeModelPath);
+        Assert.Equal("Imported", tie.Status);
+        Assert.False(tie.Metadata.IsModernized);
+        Assert.Equal("LDraw", tie.Metadata.SourceFormat);
+        Assert.Equal(1.0, tie.RealMetersPerCadUnit, 3);
+        Assert.Equal(1.0, reg.GetRelativeScaleFactor("tie_advanced", "f16_piranha"), 3);
+        Assert.Equal(9.2, tie.CanonicalLengthMeters, 1);
+
+        string tiePath = reg.ResolveAbsoluteModelPath("tie_advanced", modelsDir);
+        Assert.True(File.Exists(tiePath), $"Missing Star Wars TIE model: {tiePath}");
+        var tieDoc = TdcadParser.Parse(File.ReadAllText(tiePath), tiePath);
+        Assert.Empty(tieDoc.Diagnostics);
+
+        foreach (var (id, prefix, expectedLen) in new[]
+        {
+            ("droid_fighter", "Aerospace/Fighters/", 3.5),
+            ("n1_naboo_fighter", "Aerospace/Fighters/", 11.0),
+            ("millennium_falcon", "Aerospace/Transports/", 34.75)
+        })
+        {
+            var e = reg.GetById(id);
+            Assert.NotNull(e);
+            Assert.Equal(ModelScaleClass.MinifigAircraft, e!.ScaleClass);
+            Assert.StartsWith(prefix, e.RelativeModelPath);
+            Assert.Equal("Imported", e.Status);
+            Assert.False(e.Metadata.IsModernized);
+            Assert.Equal("LDraw", e.Metadata.SourceFormat);
+            Assert.Equal(1.0, e.RealMetersPerCadUnit, 3);
+            Assert.Equal(1.0, reg.GetRelativeScaleFactor(id, "f16_piranha"), 3);
+            Assert.Equal(expectedLen, e.CanonicalLengthMeters, 1);
+
+            string p = reg.ResolveAbsoluteModelPath(id, modelsDir);
+            Assert.True(File.Exists(p), $"Missing Star Wars aerospace model {id}: {p}");
+            var d = TdcadParser.Parse(File.ReadAllText(p), p);
+            Assert.Empty(d.Diagnostics);
+        }
     }
 
     private static string? FindWorkspaceRoot()

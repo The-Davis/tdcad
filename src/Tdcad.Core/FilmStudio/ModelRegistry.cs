@@ -12288,6 +12288,114 @@ public sealed class ModelRegistry
                 Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes = "Scaled Galactic Republic AT-TE Walker (LEGO 20009 BrickMaster MINI; 4495 duplicate discarded) imported with inlined submodels at 0.07073411 m/LDU to match canonical ~22.02 m AT-TE length (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 22.019 m L x 13.581 m W x 13.335 m H.",
                 Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "x_wing",
+                DisplayName = "T-65B X-Wing Starfighter",
+                Role = "Space Superiority Starfighter",
+                RelativeModelPath = "Aerospace/Fighters/X-Wing/X-Wing.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 12.5,
+                HullLengthMeters = 12.5,
+                RawLduLength = 1301.33,
+                CadImportScale = 0.00960553,
+                CadDimensions = new ModelDimensions3D(10.651, 4.799, 12.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled UCS Red Five T-65B X-Wing Starfighter (LEGO 10240, highest-detail X-Wing; S-foils in attack position) imported with inlined submodels at 0.00960553 m/LDU to match canonical 12.5 m T-65B length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 12.5 m L x 10.651 m W x 4.799 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "y_wing",
+                DisplayName = "BTL-A4 Y-Wing Starfighter",
+                Role = "Assault Starfighter / Bomber",
+                RelativeModelPath = "Aerospace/Bombers/Y-Wing/Y-Wing.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 16,
+                HullLengthMeters = 16,
+                RawLduLength = 1701.6,
+                CadImportScale = 0.00940291,
+                CadDimensions = new ModelDimensions3D(7.268, 2.408, 16),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled UCS BTL-A4 Y-Wing Attack Starfighter (LEGO 10134, highest-detail Y-Wing) imported with inlined submodels at 0.00940291 m/LDU to match canonical 16.0 m BTL-A4 length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 16 m L x 7.268 m W x 2.408 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tie_advanced",
+                DisplayName = "TIE Advanced x1",
+                Role = "Superiority Starfighter",
+                RelativeModelPath = "Aerospace/Fighters/TIE Advanced/TIE Advanced.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 9.199,
+                HullLengthMeters = 9.199,
+                RawLduLength = 393.98,
+                CadImportScale = 0.02334867,
+                CadDimensions = new ModelDimensions3D(10.46, 6.53, 9.199),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Darth Vader's TIE Advanced x1 Starfighter (extracted from LEGO 7150; 8028 MINI TIE Fighter discarded) imported with inlined submodels at 0.02334867 m/LDU to match canonical 9.2 m TIE Advanced x1 length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 9.199 m L x 10.46 m W x 6.53 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "droid_fighter",
+                DisplayName = "Vulture-Class Droid Starfighter",
+                Role = "Droid Starfighter",
+                RelativeModelPath = "Aerospace/Fighters/Droid Fighter/Droid Fighter.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 3.5,
+                HullLengthMeters = 3.5,
+                RawLduLength = 340,
+                CadImportScale = 0.01029412,
+                CadDimensions = new ModelDimensions3D(2.471, 0.906, 3.5),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Trade Federation Vulture-Class Droid Starfighter (LEGO 7111) imported with inlined submodels at 0.01029412 m/LDU to match canonical 3.5 m flight length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 3.5 m L x 2.471 m W x 0.906 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "n1_naboo_fighter",
+                DisplayName = "N-1 Naboo Starfighter",
+                Role = "Starfighter",
+                RelativeModelPath = "Aerospace/Fighters/N-1 Naboo Fighter/N-1 Naboo Fighter.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 11,
+                HullLengthMeters = 11,
+                RawLduLength = 744,
+                CadImportScale = 0.01478495,
+                CadDimensions = new ModelDimensions3D(8.871, 2.602, 11),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled Naboo Royal N-1 Starfighter (extracted from LEGO 7141 ship hull + tail spire, excluding minifigs and support vehicle) imported with inlined submodels at 0.01478495 m/LDU to match canonical 11.0 m N-1 length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 11 m L x 8.871 m W x 2.602 m H.",
+                Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "millennium_falcon",
+                DisplayName = "Millennium Falcon (YT-1300f)",
+                Role = "Corellian Light Freighter",
+                RelativeModelPath = "Aerospace/Transports/Millennium Falcon/Millennium Falcon.tdcad",
+                ScaleClass = ModelScaleClass.MinifigAircraft,
+                CanonicalLengthMeters = 34.75,
+                HullLengthMeters = 34.75,
+                RawLduLength = 2059,
+                CadImportScale = 0.01687723,
+                CadDimensions = new ModelDimensions3D(25.243, 9.902, 34.75),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                LengthNotes = "Scaled UCS Corellian YT-1300f Light Freighter Millennium Falcon (LEGO 10179) imported with inlined submodels at 0.01687723 m/LDU to match canonical 34.75 m overall length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 34.75 m L x 25.243 m W x 9.902 m H.",
+                Submodels = []
             }
         ]
     };
