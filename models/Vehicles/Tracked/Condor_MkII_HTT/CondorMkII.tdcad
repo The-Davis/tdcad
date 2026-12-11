@@ -1,0 +1,32 @@
+﻿# Imported from LDraw: CondorMkII.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER condormkii
+LAYER condormkii_armor_back_left
+LAYER condormkii_armor_back_right
+LAYER condormkii_armor_front_left
+LAYER condormkii_armor_front_right
+LAYER condormkii_armor_side
+LAYER condormkii_chassis
+LAYER condormkii_gun_main
+LAYER condormkii_srm
+LAYER condormkii_treads_complete
+LAYER condormkii_turret
+
+# --- Preserved External Sub-Model References (13) ---
+REF CondorMkII_Treads_Complete.tdcad POS 0 0 0 LAYER condormkii_treads_complete
+REF CondorMkII_Treads_Complete.tdcad POS 4.6875 0 0 LAYER condormkii_treads_complete
+REF CondorMkII_Armor_Side.tdcad POS -5.7 0.225 -3.75 ROT 180 0 -90 LAYER condormkii_armor_side
+REF CondorMkII_Armor_Side.tdcad POS 0.45 0.225 -1.125 ROT 0 0 -90 LAYER condormkii_armor_side
+REF CondorMkII_Armor_Back_Left.tdcad POS -4.3125 0.3434 -9.173 ROT -105 0 -180 LAYER condormkii_armor_back_left
+REF CondorMkII_Armor_Back_Right.tdcad POS -1.3125 0.3434 -9.173 ROT -105 0 -180 LAYER condormkii_armor_back_right
+REF CondorMkII_Armor_Front_Left.tdcad POS -6 0.7006 4.2001 ROT 75 0 0 LAYER condormkii_armor_front_left
+REF CondorMkII_Armor_Front_Right.tdcad POS -0.375 0.7006 4.2001 ROT 75 0 0 LAYER condormkii_armor_front_right
+REF CondorMkII_Chassis.tdcad POS 0 0 0 LAYER condormkii_chassis
+REF CondorMkII_SRM.tdcad POS -0.5625 3.5365 -4.9251 ROT 90 45 90 LAYER condormkii_srm
+REF CondorMkII_Gun_Main.tdcad POS -2.8125 3.15 0.75 LAYER condormkii_gun_main
+REF CondorMkII_SRM.tdcad POS -4.6875 4.0669 -5.4555 ROT 90 -45 -90 LAYER condormkii_srm
+REF CondorMkII_Turret.tdcad POS -2.625 2.7 -4.3125 LAYER condormkii_turret
+

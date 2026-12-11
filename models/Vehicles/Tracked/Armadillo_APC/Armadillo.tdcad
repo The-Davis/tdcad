@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: Armadillo.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER armadillo
+LAYER armadillo_door_main
+LAYER armadillo_door_rear
+LAYER armadillo_hull
+LAYER armadillo_treads
+LAYER armadillo_turret_main
+LAYER armadillo_turret_srm
+LAYER armadillo_vent_front
+LAYER armadillo_vent_rear
+
+# --- Preserved External Sub-Model References (13) ---
+REF Armadillo_Treads.tdcad POS -2.5313 0 0.075 LAYER armadillo_treads
+REF Armadillo_Treads.tdcad POS 2.9063 0 0.075 LAYER armadillo_treads
+REF Armadillo_Door_Rear.tdcad POS 1.4625 1.4625 0.75 ROT 0 0 -90 LAYER armadillo_door_rear
+REF Armadillo_Door_Rear.tdcad POS -5.5875 1.4625 1.5 ROT 180 0 -90 LAYER armadillo_door_rear
+REF Armadillo_Door_Main.tdcad POS -5.5875 1.4625 5.625 ROT 180 0 -90 LAYER armadillo_door_main
+REF Armadillo_Door_Main.tdcad POS 1.4625 1.4625 9.375 ROT 0 0 -90 LAYER armadillo_door_main
+REF Armadillo_Vent_Front.tdcad POS -5.5875 1.3688 13.125 ROT -90 90 0 LAYER armadillo_vent_front
+REF Armadillo_Vent_Front.tdcad POS 1.4625 1.3688 13.125 ROT -90 -90 0 LAYER armadillo_vent_front
+REF Armadillo_Vent_Rear.tdcad POS -5.5875 2.1188 2.8125 ROT 0 0 90 LAYER armadillo_vent_rear
+REF Armadillo_Vent_Rear.tdcad POS 1.4625 2.1188 3.1875 ROT 180 0 90 LAYER armadillo_vent_rear
+REF Armadillo_Hull.tdcad POS 0 0 0 LAYER armadillo_hull
+REF Armadillo_Turret_Main.tdcad POS -2.0625 4.2 6.9375 LAYER armadillo_turret_main
+REF Armadillo_Turret_SRM.tdcad POS -2.25 5.4 0.9375 LAYER armadillo_turret_srm
+

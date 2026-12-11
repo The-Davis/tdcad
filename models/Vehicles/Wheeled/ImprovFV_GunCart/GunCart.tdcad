@@ -1,0 +1,18 @@
+﻿# Imported from LDraw: GunCart.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER guncart
+LAYER guncart_body
+LAYER guncart_gun
+LAYER guncart_tire
+
+# --- Preserved External Sub-Model References (6) ---
+REF GunCart_Tire.tdcad POS -1.125 -0.3938 -1.875 ROT 0 -90 0 LAYER guncart_tire
+REF GunCart_Tire.tdcad POS 1.125 -0.3938 -0.75 ROT 0 90 0 LAYER guncart_tire
+REF GunCart_Tire.tdcad POS -1.125 -0.3938 0.75 ROT 0 -90 0 LAYER guncart_tire
+REF GunCart_Tire.tdcad POS 1.125 -0.3938 1.875 ROT 0 90 0 LAYER guncart_tire
+REF GunCart_Body.tdcad POS 0 0 0 LAYER guncart_body
+REF GunCart_Gun.tdcad POS 0.1875 2.4 -1.3125 LAYER guncart_gun
+

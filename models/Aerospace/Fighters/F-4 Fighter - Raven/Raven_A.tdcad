@@ -1,0 +1,22 @@
+﻿# Imported from LDraw: Raven_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER raven_a
+LAYER raven_body
+LAYER raven_landinggear_front
+LAYER raven_landinggear_rear
+LAYER raven_pilot
+LAYER raven_wing_left
+LAYER raven_wing_right
+
+# --- Preserved External Sub-Model References (7) ---
+REF Raven_LandingGear_Front.tdcad POS 0.5625 -0.2813 -0.4125 ROT 30 0 0 LAYER raven_landinggear_front
+REF Raven_LandingGear_Rear.tdcad POS -0.5625 -0.1688 -7.0125 ROT 135 0 -180 LAYER raven_landinggear_rear
+REF Raven_LandingGear_Rear.tdcad POS 1.3125 -0.1688 -7.0125 ROT 45 0 0 LAYER raven_landinggear_rear
+REF Raven_Pilot.tdcad POS 0.375 0.15 -3.1875 LAYER raven_pilot
+REF Raven_Wing_Right.tdcad POS -0.825 -0.375 -4.3125 ROT -90 90 0 LAYER raven_wing_right
+REF Raven_Body.tdcad POS 0 0 0 LAYER raven_body
+REF Raven_Wing_Left.tdcad POS 1.575 1.5 -4.3125 ROT 90 90 0 LAYER raven_wing_left
+

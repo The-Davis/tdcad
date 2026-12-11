@@ -1,0 +1,18 @@
+﻿# Imported from LDraw: Blinder.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER blinder
+LAYER blinder_body
+LAYER blinder_fin_left
+LAYER blinder_fin_right
+LAYER blinder_hardpoint_a
+
+# --- Preserved External Sub-Model References (5) ---
+REF Blinder_Fin_Left.tdcad POS -3.0682 1.2967 -0.75 ROT 0 0 45 LAYER blinder_fin_left
+REF Blinder_Fin_Right.tdcad POS -2.3446 1.8348 -0.75 ROT 0 0 -45 LAYER blinder_fin_right
+REF Blinder_Hardpoint_A.tdcad POS -3.5625 -0.15 -1.125 LAYER blinder_hardpoint_a
+REF Blinder_Hardpoint_A.tdcad POS -2.8125 -0.15 -1.125 LAYER blinder_hardpoint_a
+REF Blinder_Body.tdcad POS 0 0 0 LAYER blinder_body
+

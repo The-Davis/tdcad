@@ -1,0 +1,15 @@
+﻿# Imported from LDraw: LightTurret.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER lightturret
+LAYER lightturret_base
+LAYER lightturret_gun
+LAYER lightturret_top
+
+# --- Preserved External Sub-Model References (3) ---
+REF LightTurret_Base.tdcad POS 0 0.15 0 LAYER lightturret_base
+REF LightTurret_Top.tdcad POS -0.1875 3.3 0 LAYER lightturret_top
+REF LightTurret_Gun.tdcad POS -0.5625 3.75 0.375 ROT 90 0 0 LAYER lightturret_gun
+

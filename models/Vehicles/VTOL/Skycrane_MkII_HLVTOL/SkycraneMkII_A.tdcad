@@ -1,0 +1,29 @@
+﻿# Imported from LDraw: SkycraneMkII_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER skycranemkii_a
+LAYER skycranemkii_cockpit
+LAYER skycranemkii_engine
+LAYER skycranemkii_landinggear_b
+LAYER skycranemkii_mid_bottom
+LAYER skycranemkii_mid_top
+LAYER skycranemkii_rear
+LAYER skycranemkii_tail
+
+# --- Preserved External Sub-Model References (13) ---
+REF SkycraneMkII_Cockpit.tdcad POS 0 0 0 LAYER skycranemkii_cockpit
+REF SkycraneMkII_Landinggear_B.tdcad POS -0.75 -0.15 0.1875 LAYER skycranemkii_landinggear_b
+REF SkycraneMkII_Landinggear_B.tdcad POS 2.25 -0.15 0.1875 LAYER skycranemkii_landinggear_b
+REF SkycraneMkII_Landinggear_B.tdcad POS -0.75 -0.15 -20.0625 LAYER skycranemkii_landinggear_b
+REF SkycraneMkII_Landinggear_B.tdcad POS 2.25 -0.15 -20.0625 LAYER skycranemkii_landinggear_b
+REF SkycraneMkII_Rear.tdcad POS -0.375 0 -20.8125 LAYER skycranemkii_rear
+REF SkycraneMkII_Tail.tdcad POS -0.1875 2.55 -6 LAYER skycranemkii_tail
+REF SkycraneMkII_Mid_Top.tdcad POS -0.1875 2.55 -4.125 LAYER skycranemkii_mid_top
+REF SkycraneMkII_Mid_Bottom.tdcad POS -0.1875 2.55 -4.125 ROT 0 0 -180 LAYER skycranemkii_mid_bottom
+REF SkycraneMkII_Engine.tdcad POS -5.5875 1.8 0.5625 ROT -90 -90 0 LAYER skycranemkii_engine
+REF SkycraneMkII_Engine.tdcad POS 5.2125 1.8 -3.5625 ROT -90 90 0 LAYER skycranemkii_engine
+REF SkycraneMkII_Engine.tdcad POS -5.5875 -0.075 -22.6875 ROT 90 90 0 LAYER skycranemkii_engine
+REF SkycraneMkII_Engine.tdcad POS 5.2125 -0.075 -18.5625 ROT 90 -90 0 LAYER skycranemkii_engine
+

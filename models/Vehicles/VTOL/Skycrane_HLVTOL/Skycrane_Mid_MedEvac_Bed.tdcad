@@ -1,0 +1,964 @@
+﻿# Imported from LDraw: Skycrane_Mid_MedEvac_Bed.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_2 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER skycrane_mid_medevac_bed
+
+# --- Sub-model / Layer: skycrane_mid_medevac_bed (9 joined blocks, 941 detail faces) ---
+BOX ld_black POS 1.125 -0.825 0.1875 SIZE 2.25 0.15 3.75 LAYER skycrane_mid_medevac_bed
+BOX ld_black POS 0.1875 -0.525 -0.1875 SIZE 0.375 0.45 3 LAYER skycrane_mid_medevac_bed
+BOX ld_black POS 1.3125 -0.525 -0.1875 SIZE 0.375 0.45 3 LAYER skycrane_mid_medevac_bed
+BOX ld_black POS 1.875 -0.525 0.9375 SIZE 0.75 0.45 0.75 LAYER skycrane_mid_medevac_bed
+BOX ld_black POS 1.125 -0.525 1.6875 SIZE 2.25 0.45 0.75 LAYER skycrane_mid_medevac_bed
+BOX ld_white POS 1.875 -0.225 1.3125 SIZE 0.75 0.15 1.5 LAYER skycrane_mid_medevac_bed
+BOX ld_white POS 0.1875 -0.225 1.875 SIZE 0.375 0.15 0.375 LAYER skycrane_mid_medevac_bed
+BOX ld_white POS 1.3125 -0.225 1.875 SIZE 0.375 0.15 0.375 LAYER skycrane_mid_medevac_bed
+BOX ld_white POS 0.75 -0.225 1.3125 SIZE 0.75 0.15 0.75 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 0.8625   0.45 -0.15 -1.2375   1.05 -0.15 -1.2375   1.05 -0.15 0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 0.8625   0.45 -0.225 0.8625   0.45 -0.225 -1.2375   0.45 -0.15 -1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 0.8625   1.05 -0.225 0.8625   0.45 -0.225 0.8625   0.45 -0.15 0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 -1.2375   1.05 -0.225 -1.2375   1.05 -0.225 0.8625   1.05 -0.15 0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 -1.2375   0.45 -0.225 -1.2375   1.05 -0.225 -1.2375   1.05 -0.15 -1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.225 0.9375   0.45 -0.225 0.8625   1.05 -0.225 0.8625   1.125 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.225 -1.3125   0.45 -0.225 -1.2375   0.45 -0.225 0.8625   0.375 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.225 -1.3125   1.125 -0.225 -1.3125   1.05 -0.225 -1.2375   0.45 -0.225 -1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.225 -1.3125   1.125 -0.225 0.9375   1.05 -0.225 0.8625   1.05 -0.225 -1.2375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.15 -1.2375   0.375 -0.15 -1.3125   0.375 -0.225 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.15 -0.9375   0.375 -0.15 -1.2375   0.375 -0.225 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.15 -0.8625   0.375 -0.15 -0.9375   0.375 -0.225 -1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 0.4875   0.375 -0.15 -0.8625   0.375 -0.225 -1.3125   0.375 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.225 0.9375   0.375 -0.15 0.9375   0.375 -0.15 0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.225 0.9375   0.375 -0.15 0.8625   0.375 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.225 0.9375   0.375 -0.15 0.5625   0.375 -0.15 0.4875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.15 0.8625   1.125 -0.15 0.9375   1.125 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.15 0.5625   1.125 -0.15 0.8625   1.125 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.15 0.4875   1.125 -0.15 0.5625   1.125 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 -0.8625   1.125 -0.15 0.4875   1.125 -0.225 0.9375   1.125 -0.225 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.225 -1.3125   1.125 -0.15 -1.3125   1.125 -0.15 -1.2375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.225 -1.3125   1.125 -0.15 -1.2375   1.125 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.225 -1.3125   1.125 -0.15 -0.9375   1.125 -0.15 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 0.9375   0.375 -0.15 0.9375   0.375 -0.225 0.9375   1.125 -0.225 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -1.3125   1.125 -0.15 -1.3125   1.125 -0.225 -1.3125   0.375 -0.225 -1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.075 -0.8625   0.375 -0.15 -0.8625   0.375 -0.15 0.4875   0.375 -0.075 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.075 0.4875   1.125 -0.15 0.4875   1.125 -0.15 -0.8625   1.125 -0.075 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1741 -0.075 0.9375   0.3259 -0.075 0.9375   0.375 -0.15 0.9375   1.125 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3259 -0.075 -1.3125   1.1741 -0.075 -1.3125   1.125 -0.15 -1.3125   0.375 -0.15 -1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -1.2375   0.2625 -0.1125 -1.2375   0.2625 -0.1125 -1.3125   0.375 -0.15 -1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2625 -0.1125 -0.8625   0.2625 -0.1125 -0.9375   0.375 -0.15 -0.9375   0.375 -0.15 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 0.5625   0.2625 -0.1125 0.5625   0.2625 -0.1125 0.4875   0.375 -0.15 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2625 -0.1125 0.9375   0.2625 -0.1125 0.8625   0.375 -0.15 0.8625   0.375 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 0.8625   1.2375 -0.1125 0.8625   1.2375 -0.1125 0.9375   1.125 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2375 -0.1125 0.4875   1.2375 -0.1125 0.5625   1.125 -0.15 0.5625   1.125 -0.15 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 -0.9375   1.2375 -0.1125 -0.9375   1.2375 -0.1125 -0.8625   1.125 -0.15 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2375 -0.1125 -1.3125   1.2375 -0.1125 -1.2375   1.125 -0.15 -1.2375   1.125 -0.15 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.1125 -1.2375   0.2625 -0.1125 -1.2375   0.375 -0.15 -1.2375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.1125 -0.9375   0.375 -0.15 -0.9375   0.2625 -0.1125 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.1125 -1.2375   0.375 -0.1125 -0.9375   0.2625 -0.1125 -0.9375   0.2625 -0.1125 -1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.1125 -1.2375   0.375 -0.15 -1.2375   0.375 -0.15 -0.9375   0.375 -0.1125 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.1125 0.5625   0.2625 -0.1125 0.5625   0.375 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.1125 0.8625   0.375 -0.15 0.8625   0.2625 -0.1125 0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.1125 0.5625   0.375 -0.1125 0.8625   0.2625 -0.1125 0.8625   0.2625 -0.1125 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.1125 0.5625   0.375 -0.15 0.5625   0.375 -0.15 0.8625   0.375 -0.1125 0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.1125 0.8625   1.2375 -0.1125 0.8625   1.125 -0.15 0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.1125 0.5625   1.125 -0.15 0.5625   1.2375 -0.1125 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.1125 0.8625   1.125 -0.1125 0.5625   1.2375 -0.1125 0.5625   1.2375 -0.1125 0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.1125 0.8625   1.125 -0.15 0.8625   1.125 -0.15 0.5625   1.125 -0.1125 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.1125 -0.9375   1.2375 -0.1125 -0.9375   1.125 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.1125 -1.2375   1.125 -0.15 -1.2375   1.2375 -0.1125 -1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.1125 -0.9375   1.125 -0.1125 -1.2375   1.2375 -0.1125 -1.2375   1.2375 -0.1125 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.1125 -0.9375   1.125 -0.15 -0.9375   1.125 -0.15 -1.2375   1.125 -0.1125 -1.2375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.15 -1.3125   0.2625 -0.1125 -1.3125   0.3259 -0.075 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3259 -0.075 0.9375   0.2625 -0.1125 0.9375   0.375 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.15 0.9375   1.2375 -0.1125 0.9375   1.1741 -0.075 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1741 -0.075 -1.3125   1.2375 -0.1125 -1.3125   1.125 -0.15 -1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -0.8625   0.375 -0.075 -0.8625   0.3259 -0.075 -0.8625   0.2625 -0.1125 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 0.4875   0.2625 -0.1125 0.4875   0.3259 -0.075 0.4875   0.375 -0.075 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 0.4875   1.125 -0.075 0.4875   1.1741 -0.075 0.4875   1.2375 -0.1125 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 -0.8625   1.2375 -0.1125 -0.8625   1.1741 -0.075 -0.8625   1.125 -0.075 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.125 -0.075 -0.8625   1.1741 -0.075 -0.8625   1.1741 -0.075 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3259 -0.075 -1.3125   0.3259 -0.075 -0.8625   0.375 -0.075 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.075 -0.8625   1.125 -0.075 -0.8625   1.1741 -0.075 -1.3125   0.3259 -0.075 -1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.375 -0.075 0.4875   0.3259 -0.075 0.4875   0.3259 -0.075 0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1741 -0.075 0.9375   1.1741 -0.075 0.4875   1.125 -0.075 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.075 0.4875   0.375 -0.075 0.4875   0.3259 -0.075 0.9375   1.1741 -0.075 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.075 -0.8625   0.375 -0.075 0.4875   1.125 -0.075 0.4875   1.125 -0.075 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.3375 -0.0375 1.3125   0.3318 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.3318 -0.0088 1.3125   0.3155 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.3155 0.0155 1.3125   0.2912 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2912 0.0318 1.3125   0.2625 0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2625 0.0375 1.3125   0.2338 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2338 0.0318 1.3125   0.2095 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2095 0.0155 1.3125   0.1932 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.1932 -0.0088 1.3125   0.1875 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.1875 -0.0375 1.3125   0.1932 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.1932 -0.0662 1.3125   0.2095 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2095 -0.0905 1.3125   0.2338 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2338 -0.1068 1.3125   0.2625 -0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2625 -0.1125 1.3125   0.2912 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.2912 -0.1068 1.3125   0.3155 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.3155 -0.0905 1.3125   0.3318 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 1.3125   0.3318 -0.0662 1.3125   0.3375 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3375 -0.0375 -1.6875   0.3318 -0.0088 -1.6875   0.3318 -0.0088 1.3125   0.3375 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3318 -0.0088 -1.6875   0.3155 0.0155 -1.6875   0.3155 0.0155 1.3125   0.3318 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3155 0.0155 -1.6875   0.2912 0.0318 -1.6875   0.2912 0.0318 1.3125   0.3155 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2912 0.0318 -1.6875   0.2625 0.0375 -1.6875   0.2625 0.0375 1.3125   0.2912 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2625 0.0375 -1.6875   0.2338 0.0318 -1.6875   0.2338 0.0318 1.3125   0.2625 0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2338 0.0318 -1.6875   0.2095 0.0155 -1.6875   0.2095 0.0155 1.3125   0.2338 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2095 0.0155 -1.6875   0.1932 -0.0088 -1.6875   0.1932 -0.0088 1.3125   0.2095 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.1932 -0.0088 -1.6875   0.1875 -0.0375 -1.6875   0.1875 -0.0375 1.3125   0.1932 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.1875 -0.0375 -1.6875   0.1932 -0.0662 -1.6875   0.1932 -0.0662 1.3125   0.1875 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.1932 -0.0662 -1.6875   0.2095 -0.0905 -1.6875   0.2095 -0.0905 1.3125   0.1932 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2095 -0.0905 -1.6875   0.2338 -0.1068 -1.6875   0.2338 -0.1068 1.3125   0.2095 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2338 -0.1068 -1.6875   0.2625 -0.1125 -1.6875   0.2625 -0.1125 1.3125   0.2338 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2625 -0.1125 -1.6875   0.2912 -0.1068 -1.6875   0.2912 -0.1068 1.3125   0.2625 -0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.2912 -0.1068 -1.6875   0.3155 -0.0905 -1.6875   0.3155 -0.0905 1.3125   0.2912 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3155 -0.0905 -1.6875   0.3318 -0.0662 -1.6875   0.3318 -0.0662 1.3125   0.3155 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3318 -0.0662 -1.6875   0.3375 -0.0375 -1.6875   0.3375 -0.0375 1.3125   0.3318 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.3125 -0.0375 1.3125   1.3068 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.3068 -0.0088 1.3125   1.2905 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2905 0.0155 1.3125   1.2662 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2662 0.0318 1.3125   1.2375 0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2375 0.0375 1.3125   1.2088 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2088 0.0318 1.3125   1.1845 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.1845 0.0155 1.3125   1.1682 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.1682 -0.0088 1.3125   1.1625 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.1625 -0.0375 1.3125   1.1682 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.1682 -0.0662 1.3125   1.1845 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.1845 -0.0905 1.3125   1.2088 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2088 -0.1068 1.3125   1.2375 -0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2375 -0.1125 1.3125   1.2662 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2662 -0.1068 1.3125   1.2905 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.2905 -0.0905 1.3125   1.3068 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 1.3125   1.3068 -0.0662 1.3125   1.3125 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.3125 -0.0375 -1.6875   1.3068 -0.0088 -1.6875   1.3068 -0.0088 1.3125   1.3125 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.3068 -0.0088 -1.6875   1.2905 0.0155 -1.6875   1.2905 0.0155 1.3125   1.3068 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2905 0.0155 -1.6875   1.2662 0.0318 -1.6875   1.2662 0.0318 1.3125   1.2905 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2662 0.0318 -1.6875   1.2375 0.0375 -1.6875   1.2375 0.0375 1.3125   1.2662 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2375 0.0375 -1.6875   1.2088 0.0318 -1.6875   1.2088 0.0318 1.3125   1.2375 0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2088 0.0318 -1.6875   1.1845 0.0155 -1.6875   1.1845 0.0155 1.3125   1.2088 0.0318 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1845 0.0155 -1.6875   1.1682 -0.0088 -1.6875   1.1682 -0.0088 1.3125   1.1845 0.0155 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1682 -0.0088 -1.6875   1.1625 -0.0375 -1.6875   1.1625 -0.0375 1.3125   1.1682 -0.0088 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1625 -0.0375 -1.6875   1.1682 -0.0662 -1.6875   1.1682 -0.0662 1.3125   1.1625 -0.0375 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1682 -0.0662 -1.6875   1.1845 -0.0905 -1.6875   1.1845 -0.0905 1.3125   1.1682 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1845 -0.0905 -1.6875   1.2088 -0.1068 -1.6875   1.2088 -0.1068 1.3125   1.1845 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2088 -0.1068 -1.6875   1.2375 -0.1125 -1.6875   1.2375 -0.1125 1.3125   1.2088 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2375 -0.1125 -1.6875   1.2662 -0.1068 -1.6875   1.2662 -0.1068 1.3125   1.2375 -0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2662 -0.1068 -1.6875   1.2905 -0.0905 -1.6875   1.2905 -0.0905 1.3125   1.2662 -0.1068 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2905 -0.0905 -1.6875   1.3068 -0.0662 -1.6875   1.3068 -0.0662 1.3125   1.2905 -0.0905 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.3068 -0.0662 -1.6875   1.3125 -0.0375 -1.6875   1.3125 -0.0375 1.3125   1.3068 -0.0662 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2625 0.0375 -1.6875   0.2912 0.0318 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2912 0.0318 -1.6875   0.3155 0.0155 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.3155 0.0155 -1.6875   0.3318 -0.0088 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.3318 -0.0088 -1.6875   0.3375 -0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.3375 -0.0375 -1.6875   0.3318 -0.0662 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.3318 -0.0662 -1.6875   0.3155 -0.0905 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.3155 -0.0905 -1.6875   0.2912 -0.1068 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2912 -0.1068 -1.6875   0.2625 -0.1125 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2625 -0.1125 -1.6875   0.2338 -0.1068 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2338 -0.1068 -1.6875   0.2095 -0.0905 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2095 -0.0905 -1.6875   0.1932 -0.0662 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.1932 -0.0662 -1.6875   0.1875 -0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.1875 -0.0375 -1.6875   0.1932 -0.0088 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.1932 -0.0088 -1.6875   0.2095 0.0155 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2095 0.0155 -1.6875   0.2338 0.0318 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.2625 -0.0375 -1.6875   0.2338 0.0318 -1.6875   0.2625 0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2375 0.0375 -1.6875   1.2662 0.0318 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2662 0.0318 -1.6875   1.2905 0.0155 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2905 0.0155 -1.6875   1.3068 -0.0088 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.3068 -0.0088 -1.6875   1.3125 -0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.3125 -0.0375 -1.6875   1.3068 -0.0662 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.3068 -0.0662 -1.6875   1.2905 -0.0905 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2905 -0.0905 -1.6875   1.2662 -0.1068 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2662 -0.1068 -1.6875   1.2375 -0.1125 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2375 -0.1125 -1.6875   1.2088 -0.1068 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2088 -0.1068 -1.6875   1.1845 -0.0905 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.1845 -0.0905 -1.6875   1.1682 -0.0662 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.1682 -0.0662 -1.6875   1.1625 -0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.1625 -0.0375 -1.6875   1.1682 -0.0088 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.1682 -0.0088 -1.6875   1.1845 0.0155 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.1845 0.0155 -1.6875   1.2088 0.0318 -1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.2375 -0.0375 -1.6875   1.2088 0.0318 -1.6875   1.2375 0.0375 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 0.4875   0.525 -0.15 0.4875   0.525 -0.3 0.4875   0.45 -0.3 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 0.6375   0.525 -0.3 0.6375   0.525 -0.15 0.6375   0.45 -0.15 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.525 -0.3 0.6375   0.525 -0.3 0.4875   0.525 -0.15 0.4875   0.525 -0.15 0.6375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.3287 0.4932   0.525 -0.3 0.4875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.353 0.5095   0.525 -0.3287 0.4932 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.3693 0.5338   0.525 -0.353 0.5095 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.375 0.5625   0.525 -0.3693 0.5338 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.3693 0.5912   0.525 -0.375 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.353 0.6155   0.525 -0.3693 0.5912 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.3287 0.6318   0.525 -0.353 0.6155 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 0.5625   0.525 -0.3 0.6375   0.525 -0.3287 0.6318 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 0.4932   0.45 -0.3 0.4875   0.525 -0.3 0.4875   0.525 -0.3287 0.4932 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 0.5095   0.45 -0.3287 0.4932   0.525 -0.3287 0.4932   0.525 -0.353 0.5095 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 0.5338   0.45 -0.353 0.5095   0.525 -0.353 0.5095   0.525 -0.3693 0.5338 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.375 0.5625   0.45 -0.3693 0.5338   0.525 -0.3693 0.5338   0.525 -0.375 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 0.5912   0.45 -0.375 0.5625   0.525 -0.375 0.5625   0.525 -0.3693 0.5912 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 0.6155   0.45 -0.3693 0.5912   0.525 -0.3693 0.5912   0.525 -0.353 0.6155 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 0.6318   0.45 -0.353 0.6155   0.525 -0.353 0.6155   0.525 -0.3287 0.6318 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 0.6375   0.45 -0.3287 0.6318   0.525 -0.3287 0.6318   0.525 -0.3 0.6375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2713 0.4932   0.45 -0.225 0.4875   0.45 -0.3 0.4875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.247 0.5095   0.45 -0.225 0.4875   0.45 -0.2713 0.4932 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2307 0.5338   0.45 -0.225 0.4875   0.45 -0.247 0.5095 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.225 0.5625   0.45 -0.225 0.4875   0.45 -0.2307 0.5338 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2307 0.5912   0.45 -0.225 0.6375   0.45 -0.225 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.247 0.6155   0.45 -0.225 0.6375   0.45 -0.2307 0.5912 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2713 0.6318   0.45 -0.225 0.6375   0.45 -0.247 0.6155 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.3 0.6375   0.45 -0.225 0.6375   0.45 -0.2713 0.6318 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2307 0.5912   0.45 -0.225 0.5625   0.45 -0.2438 0.5625   0.45 -0.248 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.247 0.6155   0.45 -0.2307 0.5912   0.45 -0.248 0.584   0.45 -0.2602 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2713 0.6318   0.45 -0.247 0.6155   0.45 -0.2602 0.6023   0.45 -0.2785 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 0.6375   0.45 -0.2713 0.6318   0.45 -0.2785 0.6145   0.45 -0.3 0.6188 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 0.6318   0.45 -0.3 0.6375   0.45 -0.3 0.6188   0.45 -0.3215 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 0.6155   0.45 -0.3287 0.6318   0.45 -0.3215 0.6145   0.45 -0.3398 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 0.5912   0.45 -0.353 0.6155   0.45 -0.3398 0.6023   0.45 -0.352 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.375 0.5625   0.45 -0.3693 0.5912   0.45 -0.352 0.584   0.45 -0.3563 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 0.5338   0.45 -0.375 0.5625   0.45 -0.3563 0.5625   0.45 -0.352 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 0.5095   0.45 -0.3693 0.5338   0.45 -0.352 0.541   0.45 -0.3398 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 0.4932   0.45 -0.353 0.5095   0.45 -0.3398 0.5227   0.45 -0.3215 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 0.4875   0.45 -0.3287 0.4932   0.45 -0.3215 0.5105   0.45 -0.3 0.5063 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2713 0.4932   0.45 -0.3 0.4875   0.45 -0.3 0.5063   0.45 -0.2785 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.247 0.5095   0.45 -0.2713 0.4932   0.45 -0.2785 0.5105   0.45 -0.2602 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2307 0.5338   0.45 -0.247 0.5095   0.45 -0.2602 0.5227   0.45 -0.248 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.225 0.5625   0.45 -0.2307 0.5338   0.45 -0.248 0.541   0.45 -0.2438 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 0.5203   0.4542 -0.2839 0.5235   0.45 -0.2785 0.5105   0.45 -0.3 0.5063 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 0.5235   0.4542 -0.2702 0.5327   0.45 -0.2602 0.5227   0.45 -0.2785 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 0.5327   0.4542 -0.261 0.5464   0.45 -0.248 0.541   0.45 -0.2602 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 0.5464   0.4542 -0.2578 0.5625   0.45 -0.2438 0.5625   0.45 -0.248 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2578 0.5625   0.4542 -0.261 0.5786   0.45 -0.248 0.584   0.45 -0.2438 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 0.5786   0.4542 -0.2702 0.5923   0.45 -0.2602 0.6023   0.45 -0.248 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 0.5923   0.4542 -0.2839 0.6015   0.45 -0.2785 0.6145   0.45 -0.2602 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 0.6015   0.4542 -0.3 0.6047   0.45 -0.3 0.6188   0.45 -0.2785 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 0.6047   0.4542 -0.3161 0.6015   0.45 -0.3215 0.6145   0.45 -0.3 0.6188 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 0.6015   0.4542 -0.3298 0.5923   0.45 -0.3398 0.6023   0.45 -0.3215 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 0.5923   0.4542 -0.339 0.5786   0.45 -0.352 0.584   0.45 -0.3398 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 0.5786   0.4542 -0.3422 0.5625   0.45 -0.3563 0.5625   0.45 -0.352 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3422 0.5625   0.4542 -0.339 0.5464   0.45 -0.352 0.541   0.45 -0.3563 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 0.5464   0.4542 -0.3298 0.5327   0.45 -0.3398 0.5227   0.45 -0.352 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 0.5327   0.4542 -0.3161 0.5235   0.45 -0.3215 0.5105   0.45 -0.3398 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 0.5235   0.4542 -0.3 0.5203   0.45 -0.3 0.5063   0.45 -0.3215 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 0.5203   0.4584 -0.3 0.5414   0.4584 -0.2919 0.543   0.4542 -0.2839 0.5235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 0.5235   0.4584 -0.2919 0.543   0.4584 -0.2851 0.5476   0.4542 -0.2702 0.5327 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 0.5327   0.4584 -0.2851 0.5476   0.4584 -0.2805 0.5544   0.4542 -0.261 0.5464 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 0.5464   0.4584 -0.2805 0.5544   0.4584 -0.2789 0.5625   0.4542 -0.2578 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2578 0.5625   0.4584 -0.2789 0.5625   0.4584 -0.2805 0.5706   0.4542 -0.261 0.5786 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 0.5786   0.4584 -0.2805 0.5706   0.4584 -0.2851 0.5774   0.4542 -0.2702 0.5923 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 0.5923   0.4584 -0.2851 0.5774   0.4584 -0.2919 0.582   0.4542 -0.2839 0.6015 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 0.6015   0.4584 -0.2919 0.582   0.4584 -0.3 0.5836   0.4542 -0.3 0.6047 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 0.6047   0.4584 -0.3 0.5836   0.4584 -0.3081 0.582   0.4542 -0.3161 0.6015 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 0.6015   0.4584 -0.3081 0.582   0.4584 -0.3149 0.5774   0.4542 -0.3298 0.5923 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 0.5923   0.4584 -0.3149 0.5774   0.4584 -0.3195 0.5706   0.4542 -0.339 0.5786 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 0.5786   0.4584 -0.3195 0.5706   0.4584 -0.3211 0.5625   0.4542 -0.3422 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3422 0.5625   0.4584 -0.3211 0.5625   0.4584 -0.3195 0.5544   0.4542 -0.339 0.5464 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 0.5464   0.4584 -0.3195 0.5544   0.4584 -0.3149 0.5476   0.4542 -0.3298 0.5327 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 0.5327   0.4584 -0.3149 0.5476   0.4584 -0.3081 0.543   0.4542 -0.3161 0.5235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 0.5235   0.4584 -0.3081 0.543   0.4584 -0.3 0.5414   0.4542 -0.3 0.5203 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2919 0.543   0.4584 -0.3 0.5414 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2851 0.5476   0.4584 -0.2919 0.543 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2805 0.5544   0.4584 -0.2851 0.5476 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2789 0.5625   0.4584 -0.2805 0.5544 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2805 0.5706   0.4584 -0.2789 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2851 0.5774   0.4584 -0.2805 0.5706 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.2919 0.582   0.4584 -0.2851 0.5774 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3 0.5836   0.4584 -0.2919 0.582 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3081 0.582   0.4584 -0.3 0.5836 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3149 0.5774   0.4584 -0.3081 0.582 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3195 0.5706   0.4584 -0.3149 0.5774 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3211 0.5625   0.4584 -0.3195 0.5706 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3195 0.5544   0.4584 -0.3211 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3149 0.5476   0.4584 -0.3195 0.5544 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3081 0.543   0.4584 -0.3149 0.5476 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 0.5625   0.4584 -0.3 0.5414   0.4584 -0.3081 0.543 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 -1.0125   0.525 -0.15 -1.0125   0.525 -0.3 -1.0125   0.45 -0.3 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 -0.8625   0.525 -0.3 -0.8625   0.525 -0.15 -0.8625   0.45 -0.15 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.525 -0.3 -0.8625   0.525 -0.3 -1.0125   0.525 -0.15 -1.0125   0.525 -0.15 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.3287 -1.0068   0.525 -0.3 -1.0125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.353 -0.9905   0.525 -0.3287 -1.0068 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.3693 -0.9662   0.525 -0.353 -0.9905 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.375 -0.9375   0.525 -0.3693 -0.9662 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.3693 -0.9088   0.525 -0.375 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.353 -0.8845   0.525 -0.3693 -0.9088 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.3287 -0.8682   0.525 -0.353 -0.8845 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.525 -0.3 -0.9375   0.525 -0.3 -0.8625   0.525 -0.3287 -0.8682 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 -1.0068   0.45 -0.3 -1.0125   0.525 -0.3 -1.0125   0.525 -0.3287 -1.0068 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 -0.9905   0.45 -0.3287 -1.0068   0.525 -0.3287 -1.0068   0.525 -0.353 -0.9905 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 -0.9662   0.45 -0.353 -0.9905   0.525 -0.353 -0.9905   0.525 -0.3693 -0.9662 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.375 -0.9375   0.45 -0.3693 -0.9662   0.525 -0.3693 -0.9662   0.525 -0.375 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 -0.9088   0.45 -0.375 -0.9375   0.525 -0.375 -0.9375   0.525 -0.3693 -0.9088 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 -0.8845   0.45 -0.3693 -0.9088   0.525 -0.3693 -0.9088   0.525 -0.353 -0.8845 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 -0.8682   0.45 -0.353 -0.8845   0.525 -0.353 -0.8845   0.525 -0.3287 -0.8682 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 -0.8625   0.45 -0.3287 -0.8682   0.525 -0.3287 -0.8682   0.525 -0.3 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2713 -1.0068   0.45 -0.225 -1.0125   0.45 -0.3 -1.0125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.247 -0.9905   0.45 -0.225 -1.0125   0.45 -0.2713 -1.0068 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2307 -0.9662   0.45 -0.225 -1.0125   0.45 -0.247 -0.9905 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.225 -0.9375   0.45 -0.225 -1.0125   0.45 -0.2307 -0.9662 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2307 -0.9088   0.45 -0.225 -0.8625   0.45 -0.225 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.247 -0.8845   0.45 -0.225 -0.8625   0.45 -0.2307 -0.9088 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.2713 -0.8682   0.45 -0.225 -0.8625   0.45 -0.247 -0.8845 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.45 -0.3 -0.8625   0.45 -0.225 -0.8625   0.45 -0.2713 -0.8682 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2307 -0.9088   0.45 -0.225 -0.9375   0.45 -0.2438 -0.9375   0.45 -0.248 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.247 -0.8845   0.45 -0.2307 -0.9088   0.45 -0.248 -0.916   0.45 -0.2602 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2713 -0.8682   0.45 -0.247 -0.8845   0.45 -0.2602 -0.8977   0.45 -0.2785 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 -0.8625   0.45 -0.2713 -0.8682   0.45 -0.2785 -0.8855   0.45 -0.3 -0.8813 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 -0.8682   0.45 -0.3 -0.8625   0.45 -0.3 -0.8813   0.45 -0.3215 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 -0.8845   0.45 -0.3287 -0.8682   0.45 -0.3215 -0.8855   0.45 -0.3398 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 -0.9088   0.45 -0.353 -0.8845   0.45 -0.3398 -0.8977   0.45 -0.352 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.375 -0.9375   0.45 -0.3693 -0.9088   0.45 -0.352 -0.916   0.45 -0.3563 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3693 -0.9662   0.45 -0.375 -0.9375   0.45 -0.3563 -0.9375   0.45 -0.352 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.353 -0.9905   0.45 -0.3693 -0.9662   0.45 -0.352 -0.959   0.45 -0.3398 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3287 -1.0068   0.45 -0.353 -0.9905   0.45 -0.3398 -0.9773   0.45 -0.3215 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.3 -1.0125   0.45 -0.3287 -1.0068   0.45 -0.3215 -0.9895   0.45 -0.3 -0.9938 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2713 -1.0068   0.45 -0.3 -1.0125   0.45 -0.3 -0.9938   0.45 -0.2785 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.247 -0.9905   0.45 -0.2713 -1.0068   0.45 -0.2785 -0.9895   0.45 -0.2602 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.2307 -0.9662   0.45 -0.247 -0.9905   0.45 -0.2602 -0.9773   0.45 -0.248 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.225 -0.9375   0.45 -0.2307 -0.9662   0.45 -0.248 -0.959   0.45 -0.2438 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 -0.9797   0.4542 -0.2839 -0.9765   0.45 -0.2785 -0.9895   0.45 -0.3 -0.9938 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 -0.9765   0.4542 -0.2702 -0.9673   0.45 -0.2602 -0.9773   0.45 -0.2785 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 -0.9673   0.4542 -0.261 -0.9536   0.45 -0.248 -0.959   0.45 -0.2602 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 -0.9536   0.4542 -0.2578 -0.9375   0.45 -0.2438 -0.9375   0.45 -0.248 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2578 -0.9375   0.4542 -0.261 -0.9214   0.45 -0.248 -0.916   0.45 -0.2438 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 -0.9214   0.4542 -0.2702 -0.9077   0.45 -0.2602 -0.8977   0.45 -0.248 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 -0.9077   0.4542 -0.2839 -0.8985   0.45 -0.2785 -0.8855   0.45 -0.2602 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 -0.8985   0.4542 -0.3 -0.8953   0.45 -0.3 -0.8813   0.45 -0.2785 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 -0.8953   0.4542 -0.3161 -0.8985   0.45 -0.3215 -0.8855   0.45 -0.3 -0.8813 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 -0.8985   0.4542 -0.3298 -0.9077   0.45 -0.3398 -0.8977   0.45 -0.3215 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 -0.9077   0.4542 -0.339 -0.9214   0.45 -0.352 -0.916   0.45 -0.3398 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 -0.9214   0.4542 -0.3422 -0.9375   0.45 -0.3563 -0.9375   0.45 -0.352 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3422 -0.9375   0.4542 -0.339 -0.9536   0.45 -0.352 -0.959   0.45 -0.3563 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 -0.9536   0.4542 -0.3298 -0.9673   0.45 -0.3398 -0.9773   0.45 -0.352 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 -0.9673   0.4542 -0.3161 -0.9765   0.45 -0.3215 -0.9895   0.45 -0.3398 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 -0.9765   0.4542 -0.3 -0.9797   0.45 -0.3 -0.9938   0.45 -0.3215 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 -0.9797   0.4584 -0.3 -0.9586   0.4584 -0.2919 -0.957   0.4542 -0.2839 -0.9765 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 -0.9765   0.4584 -0.2919 -0.957   0.4584 -0.2851 -0.9524   0.4542 -0.2702 -0.9673 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 -0.9673   0.4584 -0.2851 -0.9524   0.4584 -0.2805 -0.9456   0.4542 -0.261 -0.9536 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 -0.9536   0.4584 -0.2805 -0.9456   0.4584 -0.2789 -0.9375   0.4542 -0.2578 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2578 -0.9375   0.4584 -0.2789 -0.9375   0.4584 -0.2805 -0.9294   0.4542 -0.261 -0.9214 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.261 -0.9214   0.4584 -0.2805 -0.9294   0.4584 -0.2851 -0.9226   0.4542 -0.2702 -0.9077 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2702 -0.9077   0.4584 -0.2851 -0.9226   0.4584 -0.2919 -0.918   0.4542 -0.2839 -0.8985 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.2839 -0.8985   0.4584 -0.2919 -0.918   0.4584 -0.3 -0.9164   0.4542 -0.3 -0.8953 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3 -0.8953   0.4584 -0.3 -0.9164   0.4584 -0.3081 -0.918   0.4542 -0.3161 -0.8985 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 -0.8985   0.4584 -0.3081 -0.918   0.4584 -0.3149 -0.9226   0.4542 -0.3298 -0.9077 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 -0.9077   0.4584 -0.3149 -0.9226   0.4584 -0.3195 -0.9294   0.4542 -0.339 -0.9214 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 -0.9214   0.4584 -0.3195 -0.9294   0.4584 -0.3211 -0.9375   0.4542 -0.3422 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3422 -0.9375   0.4584 -0.3211 -0.9375   0.4584 -0.3195 -0.9456   0.4542 -0.339 -0.9536 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.339 -0.9536   0.4584 -0.3195 -0.9456   0.4584 -0.3149 -0.9524   0.4542 -0.3298 -0.9673 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3298 -0.9673   0.4584 -0.3149 -0.9524   0.4584 -0.3081 -0.957   0.4542 -0.3161 -0.9765 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4542 -0.3161 -0.9765   0.4584 -0.3081 -0.957   0.4584 -0.3 -0.9586   0.4542 -0.3 -0.9797 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2919 -0.957   0.4584 -0.3 -0.9586 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2851 -0.9524   0.4584 -0.2919 -0.957 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2805 -0.9456   0.4584 -0.2851 -0.9524 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2789 -0.9375   0.4584 -0.2805 -0.9456 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2805 -0.9294   0.4584 -0.2789 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2851 -0.9226   0.4584 -0.2805 -0.9294 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.2919 -0.918   0.4584 -0.2851 -0.9226 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3 -0.9164   0.4584 -0.2919 -0.918 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3081 -0.918   0.4584 -0.3 -0.9164 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3149 -0.9226   0.4584 -0.3081 -0.918 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3195 -0.9294   0.4584 -0.3149 -0.9226 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3211 -0.9375   0.4584 -0.3195 -0.9294 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3195 -0.9456   0.4584 -0.3211 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3149 -0.9524   0.4584 -0.3195 -0.9456 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3081 -0.957   0.4584 -0.3149 -0.9524 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4594 -0.3 -0.9375   0.4584 -0.3 -0.9586   0.4584 -0.3081 -0.957 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 0.6375   0.975 -0.15 0.6375   0.975 -0.3 0.6375   1.05 -0.3 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 0.4875   0.975 -0.3 0.4875   0.975 -0.15 0.4875   1.05 -0.15 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.975 -0.3 0.4875   0.975 -0.3 0.6375   0.975 -0.15 0.6375   0.975 -0.15 0.4875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.3287 0.6318   0.975 -0.3 0.6375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.353 0.6155   0.975 -0.3287 0.6318 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.3693 0.5912   0.975 -0.353 0.6155 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.375 0.5625   0.975 -0.3693 0.5912 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.3693 0.5338   0.975 -0.375 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.353 0.5095   0.975 -0.3693 0.5338 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.3287 0.4932   0.975 -0.353 0.5095 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 0.5625   0.975 -0.3 0.4875   0.975 -0.3287 0.4932 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 0.6318   1.05 -0.3 0.6375   0.975 -0.3 0.6375   0.975 -0.3287 0.6318 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 0.6155   1.05 -0.3287 0.6318   0.975 -0.3287 0.6318   0.975 -0.353 0.6155 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 0.5912   1.05 -0.353 0.6155   0.975 -0.353 0.6155   0.975 -0.3693 0.5912 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.375 0.5625   1.05 -0.3693 0.5912   0.975 -0.3693 0.5912   0.975 -0.375 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 0.5338   1.05 -0.375 0.5625   0.975 -0.375 0.5625   0.975 -0.3693 0.5338 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 0.5095   1.05 -0.3693 0.5338   0.975 -0.3693 0.5338   0.975 -0.353 0.5095 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 0.4932   1.05 -0.353 0.5095   0.975 -0.353 0.5095   0.975 -0.3287 0.4932 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 0.4875   1.05 -0.3287 0.4932   0.975 -0.3287 0.4932   0.975 -0.3 0.4875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2713 0.6318   1.05 -0.225 0.6375   1.05 -0.3 0.6375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.247 0.6155   1.05 -0.225 0.6375   1.05 -0.2713 0.6318 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2307 0.5912   1.05 -0.225 0.6375   1.05 -0.247 0.6155 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.225 0.5625   1.05 -0.225 0.6375   1.05 -0.2307 0.5912 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2307 0.5338   1.05 -0.225 0.4875   1.05 -0.225 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.247 0.5095   1.05 -0.225 0.4875   1.05 -0.2307 0.5338 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2713 0.4932   1.05 -0.225 0.4875   1.05 -0.247 0.5095 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.3 0.4875   1.05 -0.225 0.4875   1.05 -0.2713 0.4932 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2307 0.5338   1.05 -0.225 0.5625   1.05 -0.2438 0.5625   1.05 -0.248 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.247 0.5095   1.05 -0.2307 0.5338   1.05 -0.248 0.541   1.05 -0.2602 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2713 0.4932   1.05 -0.247 0.5095   1.05 -0.2602 0.5227   1.05 -0.2785 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 0.4875   1.05 -0.2713 0.4932   1.05 -0.2785 0.5105   1.05 -0.3 0.5063 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 0.4932   1.05 -0.3 0.4875   1.05 -0.3 0.5063   1.05 -0.3215 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 0.5095   1.05 -0.3287 0.4932   1.05 -0.3215 0.5105   1.05 -0.3398 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 0.5338   1.05 -0.353 0.5095   1.05 -0.3398 0.5227   1.05 -0.352 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.375 0.5625   1.05 -0.3693 0.5338   1.05 -0.352 0.541   1.05 -0.3563 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 0.5912   1.05 -0.375 0.5625   1.05 -0.3563 0.5625   1.05 -0.352 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 0.6155   1.05 -0.3693 0.5912   1.05 -0.352 0.584   1.05 -0.3398 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 0.6318   1.05 -0.353 0.6155   1.05 -0.3398 0.6023   1.05 -0.3215 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 0.6375   1.05 -0.3287 0.6318   1.05 -0.3215 0.6145   1.05 -0.3 0.6188 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2713 0.6318   1.05 -0.3 0.6375   1.05 -0.3 0.6188   1.05 -0.2785 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.247 0.6155   1.05 -0.2713 0.6318   1.05 -0.2785 0.6145   1.05 -0.2602 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2307 0.5912   1.05 -0.247 0.6155   1.05 -0.2602 0.6023   1.05 -0.248 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.225 0.5625   1.05 -0.2307 0.5912   1.05 -0.248 0.584   1.05 -0.2438 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 0.6047   1.0458 -0.2839 0.6015   1.05 -0.2785 0.6145   1.05 -0.3 0.6188 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 0.6015   1.0458 -0.2702 0.5923   1.05 -0.2602 0.6023   1.05 -0.2785 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 0.5923   1.0458 -0.261 0.5786   1.05 -0.248 0.584   1.05 -0.2602 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 0.5786   1.0458 -0.2578 0.5625   1.05 -0.2438 0.5625   1.05 -0.248 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2578 0.5625   1.0458 -0.261 0.5464   1.05 -0.248 0.541   1.05 -0.2438 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 0.5464   1.0458 -0.2702 0.5327   1.05 -0.2602 0.5227   1.05 -0.248 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 0.5327   1.0458 -0.2839 0.5235   1.05 -0.2785 0.5105   1.05 -0.2602 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 0.5235   1.0458 -0.3 0.5203   1.05 -0.3 0.5063   1.05 -0.2785 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 0.5203   1.0458 -0.3161 0.5235   1.05 -0.3215 0.5105   1.05 -0.3 0.5063 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 0.5235   1.0458 -0.3298 0.5327   1.05 -0.3398 0.5227   1.05 -0.3215 0.5105 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 0.5327   1.0458 -0.339 0.5464   1.05 -0.352 0.541   1.05 -0.3398 0.5227 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 0.5464   1.0458 -0.3422 0.5625   1.05 -0.3563 0.5625   1.05 -0.352 0.541 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3422 0.5625   1.0458 -0.339 0.5786   1.05 -0.352 0.584   1.05 -0.3563 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 0.5786   1.0458 -0.3298 0.5923   1.05 -0.3398 0.6023   1.05 -0.352 0.584 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 0.5923   1.0458 -0.3161 0.6015   1.05 -0.3215 0.6145   1.05 -0.3398 0.6023 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 0.6015   1.0458 -0.3 0.6047   1.05 -0.3 0.6188   1.05 -0.3215 0.6145 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 0.6047   1.0416 -0.3 0.5836   1.0416 -0.2919 0.582   1.0458 -0.2839 0.6015 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 0.6015   1.0416 -0.2919 0.582   1.0416 -0.2851 0.5774   1.0458 -0.2702 0.5923 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 0.5923   1.0416 -0.2851 0.5774   1.0416 -0.2805 0.5706   1.0458 -0.261 0.5786 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 0.5786   1.0416 -0.2805 0.5706   1.0416 -0.2789 0.5625   1.0458 -0.2578 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2578 0.5625   1.0416 -0.2789 0.5625   1.0416 -0.2805 0.5544   1.0458 -0.261 0.5464 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 0.5464   1.0416 -0.2805 0.5544   1.0416 -0.2851 0.5476   1.0458 -0.2702 0.5327 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 0.5327   1.0416 -0.2851 0.5476   1.0416 -0.2919 0.543   1.0458 -0.2839 0.5235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 0.5235   1.0416 -0.2919 0.543   1.0416 -0.3 0.5414   1.0458 -0.3 0.5203 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 0.5203   1.0416 -0.3 0.5414   1.0416 -0.3081 0.543   1.0458 -0.3161 0.5235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 0.5235   1.0416 -0.3081 0.543   1.0416 -0.3149 0.5476   1.0458 -0.3298 0.5327 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 0.5327   1.0416 -0.3149 0.5476   1.0416 -0.3195 0.5544   1.0458 -0.339 0.5464 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 0.5464   1.0416 -0.3195 0.5544   1.0416 -0.3211 0.5625   1.0458 -0.3422 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3422 0.5625   1.0416 -0.3211 0.5625   1.0416 -0.3195 0.5706   1.0458 -0.339 0.5786 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 0.5786   1.0416 -0.3195 0.5706   1.0416 -0.3149 0.5774   1.0458 -0.3298 0.5923 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 0.5923   1.0416 -0.3149 0.5774   1.0416 -0.3081 0.582   1.0458 -0.3161 0.6015 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 0.6015   1.0416 -0.3081 0.582   1.0416 -0.3 0.5836   1.0458 -0.3 0.6047 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2919 0.582   1.0416 -0.3 0.5836 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2851 0.5774   1.0416 -0.2919 0.582 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2805 0.5706   1.0416 -0.2851 0.5774 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2789 0.5625   1.0416 -0.2805 0.5706 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2805 0.5544   1.0416 -0.2789 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2851 0.5476   1.0416 -0.2805 0.5544 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.2919 0.543   1.0416 -0.2851 0.5476 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3 0.5414   1.0416 -0.2919 0.543 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3081 0.543   1.0416 -0.3 0.5414 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3149 0.5476   1.0416 -0.3081 0.543 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3195 0.5544   1.0416 -0.3149 0.5476 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3211 0.5625   1.0416 -0.3195 0.5544 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3195 0.5706   1.0416 -0.3211 0.5625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3149 0.5774   1.0416 -0.3195 0.5706 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3081 0.582   1.0416 -0.3149 0.5774 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 0.5625   1.0416 -0.3 0.5836   1.0416 -0.3081 0.582 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 -0.8625   0.975 -0.15 -0.8625   0.975 -0.3 -0.8625   1.05 -0.3 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 -1.0125   0.975 -0.3 -1.0125   0.975 -0.15 -1.0125   1.05 -0.15 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.975 -0.3 -1.0125   0.975 -0.3 -0.8625   0.975 -0.15 -0.8625   0.975 -0.15 -1.0125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.3287 -0.8682   0.975 -0.3 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.353 -0.8845   0.975 -0.3287 -0.8682 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.3693 -0.9088   0.975 -0.353 -0.8845 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.375 -0.9375   0.975 -0.3693 -0.9088 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.3693 -0.9662   0.975 -0.375 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.353 -0.9905   0.975 -0.3693 -0.9662 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.3287 -1.0068   0.975 -0.353 -0.9905 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.975 -0.3 -0.9375   0.975 -0.3 -1.0125   0.975 -0.3287 -1.0068 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 -0.8682   1.05 -0.3 -0.8625   0.975 -0.3 -0.8625   0.975 -0.3287 -0.8682 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 -0.8845   1.05 -0.3287 -0.8682   0.975 -0.3287 -0.8682   0.975 -0.353 -0.8845 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 -0.9088   1.05 -0.353 -0.8845   0.975 -0.353 -0.8845   0.975 -0.3693 -0.9088 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.375 -0.9375   1.05 -0.3693 -0.9088   0.975 -0.3693 -0.9088   0.975 -0.375 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 -0.9662   1.05 -0.375 -0.9375   0.975 -0.375 -0.9375   0.975 -0.3693 -0.9662 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 -0.9905   1.05 -0.3693 -0.9662   0.975 -0.3693 -0.9662   0.975 -0.353 -0.9905 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 -1.0068   1.05 -0.353 -0.9905   0.975 -0.353 -0.9905   0.975 -0.3287 -1.0068 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 -1.0125   1.05 -0.3287 -1.0068   0.975 -0.3287 -1.0068   0.975 -0.3 -1.0125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2713 -0.8682   1.05 -0.225 -0.8625   1.05 -0.3 -0.8625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.247 -0.8845   1.05 -0.225 -0.8625   1.05 -0.2713 -0.8682 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2307 -0.9088   1.05 -0.225 -0.8625   1.05 -0.247 -0.8845 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.225 -0.9375   1.05 -0.225 -0.8625   1.05 -0.2307 -0.9088 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2307 -0.9662   1.05 -0.225 -1.0125   1.05 -0.225 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.247 -0.9905   1.05 -0.225 -1.0125   1.05 -0.2307 -0.9662 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.2713 -1.0068   1.05 -0.225 -1.0125   1.05 -0.247 -0.9905 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.05 -0.3 -1.0125   1.05 -0.225 -1.0125   1.05 -0.2713 -1.0068 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2307 -0.9662   1.05 -0.225 -0.9375   1.05 -0.2438 -0.9375   1.05 -0.248 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.247 -0.9905   1.05 -0.2307 -0.9662   1.05 -0.248 -0.959   1.05 -0.2602 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2713 -1.0068   1.05 -0.247 -0.9905   1.05 -0.2602 -0.9773   1.05 -0.2785 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 -1.0125   1.05 -0.2713 -1.0068   1.05 -0.2785 -0.9895   1.05 -0.3 -0.9938 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 -1.0068   1.05 -0.3 -1.0125   1.05 -0.3 -0.9938   1.05 -0.3215 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 -0.9905   1.05 -0.3287 -1.0068   1.05 -0.3215 -0.9895   1.05 -0.3398 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 -0.9662   1.05 -0.353 -0.9905   1.05 -0.3398 -0.9773   1.05 -0.352 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.375 -0.9375   1.05 -0.3693 -0.9662   1.05 -0.352 -0.959   1.05 -0.3563 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3693 -0.9088   1.05 -0.375 -0.9375   1.05 -0.3563 -0.9375   1.05 -0.352 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.353 -0.8845   1.05 -0.3693 -0.9088   1.05 -0.352 -0.916   1.05 -0.3398 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3287 -0.8682   1.05 -0.353 -0.8845   1.05 -0.3398 -0.8977   1.05 -0.3215 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.3 -0.8625   1.05 -0.3287 -0.8682   1.05 -0.3215 -0.8855   1.05 -0.3 -0.8813 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2713 -0.8682   1.05 -0.3 -0.8625   1.05 -0.3 -0.8813   1.05 -0.2785 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.247 -0.8845   1.05 -0.2713 -0.8682   1.05 -0.2785 -0.8855   1.05 -0.2602 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.2307 -0.9088   1.05 -0.247 -0.8845   1.05 -0.2602 -0.8977   1.05 -0.248 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.225 -0.9375   1.05 -0.2307 -0.9088   1.05 -0.248 -0.916   1.05 -0.2438 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 -0.8953   1.0458 -0.2839 -0.8985   1.05 -0.2785 -0.8855   1.05 -0.3 -0.8813 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 -0.8985   1.0458 -0.2702 -0.9077   1.05 -0.2602 -0.8977   1.05 -0.2785 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 -0.9077   1.0458 -0.261 -0.9214   1.05 -0.248 -0.916   1.05 -0.2602 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 -0.9214   1.0458 -0.2578 -0.9375   1.05 -0.2438 -0.9375   1.05 -0.248 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2578 -0.9375   1.0458 -0.261 -0.9536   1.05 -0.248 -0.959   1.05 -0.2438 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 -0.9536   1.0458 -0.2702 -0.9673   1.05 -0.2602 -0.9773   1.05 -0.248 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 -0.9673   1.0458 -0.2839 -0.9765   1.05 -0.2785 -0.9895   1.05 -0.2602 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 -0.9765   1.0458 -0.3 -0.9797   1.05 -0.3 -0.9938   1.05 -0.2785 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 -0.9797   1.0458 -0.3161 -0.9765   1.05 -0.3215 -0.9895   1.05 -0.3 -0.9938 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 -0.9765   1.0458 -0.3298 -0.9673   1.05 -0.3398 -0.9773   1.05 -0.3215 -0.9895 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 -0.9673   1.0458 -0.339 -0.9536   1.05 -0.352 -0.959   1.05 -0.3398 -0.9773 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 -0.9536   1.0458 -0.3422 -0.9375   1.05 -0.3563 -0.9375   1.05 -0.352 -0.959 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3422 -0.9375   1.0458 -0.339 -0.9214   1.05 -0.352 -0.916   1.05 -0.3563 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 -0.9214   1.0458 -0.3298 -0.9077   1.05 -0.3398 -0.8977   1.05 -0.352 -0.916 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 -0.9077   1.0458 -0.3161 -0.8985   1.05 -0.3215 -0.8855   1.05 -0.3398 -0.8977 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 -0.8985   1.0458 -0.3 -0.8953   1.05 -0.3 -0.8813   1.05 -0.3215 -0.8855 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 -0.8953   1.0416 -0.3 -0.9164   1.0416 -0.2919 -0.918   1.0458 -0.2839 -0.8985 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 -0.8985   1.0416 -0.2919 -0.918   1.0416 -0.2851 -0.9226   1.0458 -0.2702 -0.9077 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 -0.9077   1.0416 -0.2851 -0.9226   1.0416 -0.2805 -0.9294   1.0458 -0.261 -0.9214 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 -0.9214   1.0416 -0.2805 -0.9294   1.0416 -0.2789 -0.9375   1.0458 -0.2578 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2578 -0.9375   1.0416 -0.2789 -0.9375   1.0416 -0.2805 -0.9456   1.0458 -0.261 -0.9536 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.261 -0.9536   1.0416 -0.2805 -0.9456   1.0416 -0.2851 -0.9524   1.0458 -0.2702 -0.9673 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2702 -0.9673   1.0416 -0.2851 -0.9524   1.0416 -0.2919 -0.957   1.0458 -0.2839 -0.9765 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.2839 -0.9765   1.0416 -0.2919 -0.957   1.0416 -0.3 -0.9586   1.0458 -0.3 -0.9797 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3 -0.9797   1.0416 -0.3 -0.9586   1.0416 -0.3081 -0.957   1.0458 -0.3161 -0.9765 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 -0.9765   1.0416 -0.3081 -0.957   1.0416 -0.3149 -0.9524   1.0458 -0.3298 -0.9673 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 -0.9673   1.0416 -0.3149 -0.9524   1.0416 -0.3195 -0.9456   1.0458 -0.339 -0.9536 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 -0.9536   1.0416 -0.3195 -0.9456   1.0416 -0.3211 -0.9375   1.0458 -0.3422 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3422 -0.9375   1.0416 -0.3211 -0.9375   1.0416 -0.3195 -0.9294   1.0458 -0.339 -0.9214 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.339 -0.9214   1.0416 -0.3195 -0.9294   1.0416 -0.3149 -0.9226   1.0458 -0.3298 -0.9077 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3298 -0.9077   1.0416 -0.3149 -0.9226   1.0416 -0.3081 -0.918   1.0458 -0.3161 -0.8985 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0458 -0.3161 -0.8985   1.0416 -0.3081 -0.918   1.0416 -0.3 -0.9164   1.0458 -0.3 -0.8953 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2919 -0.918   1.0416 -0.3 -0.9164 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2851 -0.9226   1.0416 -0.2919 -0.918 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2805 -0.9294   1.0416 -0.2851 -0.9226 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2789 -0.9375   1.0416 -0.2805 -0.9294 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2805 -0.9456   1.0416 -0.2789 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2851 -0.9524   1.0416 -0.2805 -0.9456 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.2919 -0.957   1.0416 -0.2851 -0.9524 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3 -0.9586   1.0416 -0.2919 -0.957 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3081 -0.957   1.0416 -0.3 -0.9586 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3149 -0.9524   1.0416 -0.3081 -0.957 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3195 -0.9456   1.0416 -0.3149 -0.9524 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3211 -0.9375   1.0416 -0.3195 -0.9456 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3195 -0.9294   1.0416 -0.3211 -0.9375 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3149 -0.9226   1.0416 -0.3195 -0.9294 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3081 -0.918   1.0416 -0.3149 -0.9226 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 -0.3 -0.9375   1.0416 -0.3 -0.9164   1.0416 -0.3081 -0.918 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -1.0125   0.075 -0.225 -1.6125   0.3 -0.225 -1.6125   0.3 -0.225 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -1.0125   0.075 -0.3 -1.0125   0.075 -0.3 -1.6125   0.075 -0.225 -1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 -1.0125   0.3 -0.3 -1.0125   0.075 -0.3 -1.0125   0.075 -0.225 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 -1.6125   0.3 -0.3 -1.6125   0.3 -0.3 -1.0125   0.3 -0.225 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -1.6125   0.075 -0.3 -1.6125   0.3 -0.3 -1.6125   0.3 -0.225 -1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -1.6875   0.075 -0.3 -1.6125   0.075 -0.3 -1.0125   0 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.9375   0.075 -0.3 -1.0125   0.3 -0.3 -1.0125   0.375 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.9375   0.3 -0.3 -1.0125   0.3 -0.3 -1.6125   0.375 -0.3 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -1.6875   0.3 -0.3 -1.6125   0.075 -0.3 -1.6125   0 -0.3 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -1.6875   0.075 -0.15 -1.6875   0.075 -0.15 -0.9375   0.375 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.15 -1.6875   0 0.15 -1.6875   0 0.15 -0.9375   0.075 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.9375   0.375 -0.3 -1.6875   0.375 -0.15 -1.6875   0.375 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -1.6875   0 -0.3 -1.6875   0.075 -0.15 -1.6875   0.375 -0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 -0.9375   0.075 -0.15 -1.6875   0.075 0.15 -1.6875   0.075 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 -1.6875   0 -0.3 -1.6875   0 0.15 -1.6875   0.075 0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -1.6875   0 -0.3 -0.9375   0 0.15 -0.9375   0 0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -1.6125   1.425 -0.225 -1.0125   1.2 -0.225 -1.0125   1.2 -0.225 -1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -1.6125   1.425 -0.3 -1.6125   1.425 -0.3 -1.0125   1.425 -0.225 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 -1.6125   1.2 -0.3 -1.6125   1.425 -0.3 -1.6125   1.425 -0.225 -1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 -1.0125   1.2 -0.3 -1.0125   1.2 -0.3 -1.6125   1.2 -0.225 -1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -1.0125   1.425 -0.3 -1.0125   1.2 -0.3 -1.0125   1.2 -0.225 -1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.9375   1.425 -0.3 -1.0125   1.425 -0.3 -1.6125   1.5 -0.3 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -1.6875   1.425 -0.3 -1.6125   1.2 -0.3 -1.6125   1.125 -0.3 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -1.6875   1.2 -0.3 -1.6125   1.2 -0.3 -1.0125   1.125 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.9375   1.2 -0.3 -1.0125   1.425 -0.3 -1.0125   1.5 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 -0.9375   1.425 -0.15 -0.9375   1.425 -0.15 -1.6875   1.125 -0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.15 -0.9375   1.5 0.15 -0.9375   1.5 0.15 -1.6875   1.425 0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -1.6875   1.125 -0.3 -1.6875   1.125 -0.15 -1.6875   1.425 -0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -1.6875   1.125 -0.3 -0.9375   1.125 -0.15 -0.9375   1.125 -0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -1.6875   1.425 -0.15 -1.6875   1.425 0.15 -1.6875   1.5 0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 -1.6875   1.425 -0.15 -0.9375   1.425 0.15 -0.9375   1.425 0.15 -1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.9375   1.5 -0.3 -1.6875   1.5 0.15 -1.6875   1.5 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -0.2625   0.075 -0.225 -0.8625   0.3 -0.225 -0.8625   0.3 -0.225 -0.2625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -0.2625   0.075 -0.3 -0.2625   0.075 -0.3 -0.8625   0.075 -0.225 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 -0.2625   0.3 -0.3 -0.2625   0.075 -0.3 -0.2625   0.075 -0.225 -0.2625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 -0.8625   0.3 -0.3 -0.8625   0.3 -0.3 -0.2625   0.3 -0.225 -0.2625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -0.8625   0.075 -0.3 -0.8625   0.3 -0.3 -0.8625   0.3 -0.225 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.9375   0.075 -0.3 -0.8625   0.075 -0.3 -0.2625   0 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.1875   0.075 -0.3 -0.2625   0.3 -0.3 -0.2625   0.375 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.1875   0.3 -0.3 -0.2625   0.3 -0.3 -0.8625   0.375 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.9375   0.3 -0.3 -0.8625   0.075 -0.3 -0.8625   0 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -0.9375   0.075 -0.15 -0.9375   0.075 -0.15 -0.1875   0.375 -0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.15 -0.9375   0 0.15 -0.9375   0 0.15 -0.1875   0.075 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.1875   0.375 -0.3 -0.9375   0.375 -0.15 -0.9375   0.375 -0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 -0.1875   0.075 -0.15 -0.9375   0.075 0.15 -0.9375   0.075 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.9375   0 -0.3 -0.1875   0 0.15 -0.1875   0 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -0.8625   1.425 -0.225 -0.2625   1.2 -0.225 -0.2625   1.2 -0.225 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -0.8625   1.425 -0.3 -0.8625   1.425 -0.3 -0.2625   1.425 -0.225 -0.2625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 -0.8625   1.2 -0.3 -0.8625   1.425 -0.3 -0.8625   1.425 -0.225 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 -0.2625   1.2 -0.3 -0.2625   1.2 -0.3 -0.8625   1.2 -0.225 -0.8625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -0.2625   1.425 -0.3 -0.2625   1.2 -0.3 -0.2625   1.2 -0.225 -0.2625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.1875   1.425 -0.3 -0.2625   1.425 -0.3 -0.8625   1.5 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.9375   1.425 -0.3 -0.8625   1.2 -0.3 -0.8625   1.125 -0.3 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.9375   1.2 -0.3 -0.8625   1.2 -0.3 -0.2625   1.125 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.1875   1.2 -0.3 -0.2625   1.425 -0.3 -0.2625   1.5 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 -0.1875   1.425 -0.15 -0.1875   1.425 -0.15 -0.9375   1.125 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.15 -0.1875   1.5 0.15 -0.1875   1.5 0.15 -0.9375   1.425 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.9375   1.125 -0.3 -0.1875   1.125 -0.15 -0.1875   1.125 -0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 -0.9375   1.425 -0.15 -0.1875   1.425 0.15 -0.1875   1.425 0.15 -0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.1875   1.5 -0.3 -0.9375   1.5 0.15 -0.9375   1.5 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 0.4875   0.075 -0.225 -0.1125   0.3 -0.225 -0.1125   0.3 -0.225 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 0.4875   0.075 -0.3 0.4875   0.075 -0.3 -0.1125   0.075 -0.225 -0.1125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 0.4875   0.3 -0.3 0.4875   0.075 -0.3 0.4875   0.075 -0.225 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 -0.1125   0.3 -0.3 -0.1125   0.3 -0.3 0.4875   0.3 -0.225 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 -0.1125   0.075 -0.3 -0.1125   0.3 -0.3 -0.1125   0.3 -0.225 -0.1125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.1875   0.075 -0.3 -0.1125   0.075 -0.3 0.4875   0 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 0.5625   0.075 -0.3 0.4875   0.3 -0.3 0.4875   0.375 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 0.5625   0.3 -0.3 0.4875   0.3 -0.3 -0.1125   0.375 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 -0.1875   0.3 -0.3 -0.1125   0.075 -0.3 -0.1125   0 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 -0.1875   0.075 -0.15 -0.1875   0.075 -0.15 0.5625   0.375 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.15 -0.1875   0 0.15 -0.1875   0 0.15 0.5625   0.075 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 0.5625   0.375 -0.3 -0.1875   0.375 -0.15 -0.1875   0.375 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 0.5625   0.075 -0.15 -0.1875   0.075 0.15 -0.1875   0.075 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 -0.1875   0 -0.3 0.5625   0 0.15 0.5625   0 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -0.1125   1.425 -0.225 0.4875   1.2 -0.225 0.4875   1.2 -0.225 -0.1125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 -0.1125   1.425 -0.3 -0.1125   1.425 -0.3 0.4875   1.425 -0.225 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 -0.1125   1.2 -0.3 -0.1125   1.425 -0.3 -0.1125   1.425 -0.225 -0.1125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 0.4875   1.2 -0.3 0.4875   1.2 -0.3 -0.1125   1.2 -0.225 -0.1125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 0.4875   1.425 -0.3 0.4875   1.2 -0.3 0.4875   1.2 -0.225 0.4875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 0.5625   1.425 -0.3 0.4875   1.425 -0.3 -0.1125   1.5 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 -0.1875   1.425 -0.3 -0.1125   1.2 -0.3 -0.1125   1.125 -0.3 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.1875   1.2 -0.3 -0.1125   1.2 -0.3 0.4875   1.125 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 0.5625   1.2 -0.3 0.4875   1.425 -0.3 0.4875   1.5 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 0.5625   1.425 -0.15 0.5625   1.425 -0.15 -0.1875   1.125 -0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.15 0.5625   1.5 0.15 0.5625   1.5 0.15 -0.1875   1.425 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 -0.1875   1.125 -0.3 0.5625   1.125 -0.15 0.5625   1.125 -0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 -0.1875   1.425 -0.15 0.5625   1.425 0.15 0.5625   1.425 0.15 -0.1875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 0.5625   1.5 -0.3 -0.1875   1.5 0.15 -0.1875   1.5 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 1.2375   0.075 -0.225 0.6375   0.3 -0.225 0.6375   0.3 -0.225 1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 1.2375   0.075 -0.3 1.2375   0.075 -0.3 0.6375   0.075 -0.225 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 1.2375   0.3 -0.3 1.2375   0.075 -0.3 1.2375   0.075 -0.225 1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 0.6375   0.3 -0.3 0.6375   0.3 -0.3 1.2375   0.3 -0.225 1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 0.6375   0.075 -0.3 0.6375   0.3 -0.3 0.6375   0.3 -0.225 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 0.5625   0.075 -0.3 0.6375   0.075 -0.3 1.2375   0 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.3125   0.075 -0.3 1.2375   0.3 -0.3 1.2375   0.375 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.3125   0.3 -0.3 1.2375   0.3 -0.3 0.6375   0.375 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 0.5625   0.3 -0.3 0.6375   0.075 -0.3 0.6375   0 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 0.5625   0.075 -0.15 0.5625   0.075 -0.15 1.3125   0.375 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.15 0.5625   0 0.15 0.5625   0 0.15 1.3125   0.075 0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.3125   0.375 -0.3 0.5625   0.375 -0.15 0.5625   0.375 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.3125   0.075 -0.15 1.3125   0.075 0.15 1.3125   0 0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 1.3125   0.075 -0.15 0.5625   0.075 0.15 0.5625   0.075 0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 0.5625   0 -0.3 1.3125   0 0.15 1.3125   0 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 0.6375   1.425 -0.225 1.2375   1.2 -0.225 1.2375   1.2 -0.225 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 0.6375   1.425 -0.3 0.6375   1.425 -0.3 1.2375   1.425 -0.225 1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 0.6375   1.2 -0.3 0.6375   1.425 -0.3 0.6375   1.425 -0.225 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 1.2375   1.2 -0.3 1.2375   1.2 -0.3 0.6375   1.2 -0.225 0.6375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 1.2375   1.425 -0.3 1.2375   1.2 -0.3 1.2375   1.2 -0.225 1.2375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.3125   1.425 -0.3 1.2375   1.425 -0.3 0.6375   1.5 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 0.5625   1.425 -0.3 0.6375   1.2 -0.3 0.6375   1.125 -0.3 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 0.5625   1.2 -0.3 0.6375   1.2 -0.3 1.2375   1.125 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 1.3125   1.2 -0.3 1.2375   1.425 -0.3 1.2375   1.5 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 1.3125   1.425 -0.15 1.3125   1.425 -0.15 0.5625   1.125 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.15 1.3125   1.5 0.15 1.3125   1.5 0.15 0.5625   1.425 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 0.5625   1.125 -0.3 1.3125   1.125 -0.15 1.3125   1.125 -0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 0.5625   1.425 -0.15 1.3125   1.425 0.15 1.3125   1.425 0.15 0.5625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 1.3125   1.5 -0.3 1.3125   1.5 0.15 1.3125   1.425 0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.3125   1.5 -0.3 0.5625   1.5 0.15 0.5625   1.5 0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.3125   0.075 -0.3 1.3875   0.075 -0.3 1.6125   0 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.6875   0.075 -0.3 1.6125   0.3 -0.3 1.6125   0.375 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.6875   0.3 -0.3 1.6125   0.3 -0.3 1.3875   0.375 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.3125   0.3 -0.3 1.3875   0.075 -0.3 1.3875   0 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 1.6125   0.075 -0.225 1.3875   0.3 -0.225 1.3875   0.3 -0.225 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 1.6125   0.075 -0.3 1.6125   0.075 -0.3 1.3875   0.075 -0.225 1.3875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 1.6125   0.3 -0.3 1.6125   0.075 -0.3 1.6125   0.075 -0.225 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3 -0.225 1.3875   0.3 -0.3 1.3875   0.3 -0.3 1.6125   0.3 -0.225 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.225 1.3875   0.075 -0.3 1.3875   0.3 -0.3 1.3875   0.3 -0.225 1.3875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 1.6125   0.375 -0.15 1.6125   0.375 -0.15 1.3125   0.075 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.6875   0.375 -0.3 1.3125   0.375 -0.15 1.3125   0.375 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.1125 1.3125   0.075 -0.15 1.3125   0 -0.3 1.3125   0 0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.6875   0 0.1125 1.35   0 0.1125 1.3125   0 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 -0.3 1.6875   0 0.15 1.6875   0 0.15 1.35   0 0.1125 1.35 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3375 0.1125 1.6875   0.3375 0.15 1.6875   0 0.15 1.6875   0 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.3 1.6875   0.375 0.1125 1.6875   0.3375 0.1125 1.6875   0 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 1.6125   0.375 0.1125 1.6125   0.375 0.1125 1.6875   0.375 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 1.6125   0.3375 0.1125 1.6125   0.375 0.1125 1.6125   0.375 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 1.6125   0.075 0.15 1.6125   0.3375 0.15 1.6125   0.3375 0.1125 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 0.1125 1.35   0.075 0.15 1.35   0.075 0.15 1.6125   0.075 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.075 -0.15 1.3125   0.075 0.1125 1.3125   0.075 0.1125 1.35   0.075 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.15 1.6875   0.075 0.15 1.6125   0.075 0.15 1.35   0 0.15 1.35 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.15 1.6875   0.3375 0.15 1.6875   0.3375 0.15 1.6125   0.075 0.15 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.075 0.1125 1.35   0.075 0.1125 1.3125   0.075 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.075 0.1125 1.35   0.075 0.1269 1.3154   0.075 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.075 0.1125 1.35   0.075 0.139 1.3235   0.075 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.075 0.1125 1.35   0.075 0.1471 1.3356   0.075 0.15 1.35 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0 0.1125 1.35   0 0.1269 1.3154   0 0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0 0.1125 1.35   0 0.139 1.3235   0 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0 0.1125 1.35   0 0.1471 1.3356   0 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0 0.1125 1.35   0 0.15 1.35   0 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.1125 1.3125   0 0.1269 1.3154   0.075 0.1269 1.3154   0.075 0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.1269 1.3154   0 0.139 1.3235   0.075 0.139 1.3235   0.075 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.139 1.3235   0 0.1471 1.3356   0.075 0.1471 1.3356   0.075 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0 0.1471 1.3356   0 0.15 1.35   0.075 0.15 1.35   0.075 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6875   0.375 0.1125 1.6875   0.3721 0.1269 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6875   0.3721 0.1269 1.6875   0.364 0.139 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6875   0.364 0.139 1.6875   0.3519 0.1471 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6875   0.3519 0.1471 1.6875   0.3375 0.15 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6125   0.3375 0.15 1.6125   0.3519 0.1471 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6125   0.3519 0.1471 1.6125   0.364 0.139 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6125   0.364 0.139 1.6125   0.3721 0.1269 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.3375 0.1125 1.6125   0.3721 0.1269 1.6125   0.375 0.1125 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 0.1125 1.6125   0.3721 0.1269 1.6125   0.3721 0.1269 1.6875   0.375 0.1125 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3721 0.1269 1.6125   0.364 0.139 1.6125   0.364 0.139 1.6875   0.3721 0.1269 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.364 0.139 1.6125   0.3519 0.1471 1.6125   0.3519 0.1471 1.6875   0.364 0.139 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.3519 0.1471 1.6125   0.3375 0.15 1.6125   0.3375 0.15 1.6875   0.3519 0.1471 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 1.6875   1.2 -0.3 1.6125   1.425 -0.3 1.6125   1.5 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.6875   1.425 -0.3 1.6125   1.425 -0.3 1.3875   1.5 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.3125   1.425 -0.3 1.3875   1.2 -0.3 1.3875   1.125 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 1.3125   1.2 -0.3 1.3875   1.2 -0.3 1.6125   1.125 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 1.6125   1.2 -0.225 1.6125   1.2 -0.225 1.3875   1.425 -0.225 1.3875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 1.6125   1.425 -0.3 1.6125   1.2 -0.3 1.6125   1.2 -0.225 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.225 1.3875   1.425 -0.3 1.3875   1.425 -0.3 1.6125   1.425 -0.225 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 1.3875   1.2 -0.3 1.3875   1.425 -0.3 1.3875   1.425 -0.225 1.3875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.2 -0.225 1.6125   1.2 -0.3 1.6125   1.2 -0.3 1.3875   1.2 -0.225 1.3875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 1.6125   1.425 -0.15 1.3125   1.125 -0.15 1.3125   1.125 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.3 1.3125   1.125 -0.3 1.6875   1.125 -0.15 1.6125   1.125 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 0.1125 1.6125   1.125 -0.15 1.6125   1.125 -0.3 1.6875   1.125 0.1125 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.6875   1.1625 0.1125 1.6875   1.125 0.1125 1.6875   1.125 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.6875   1.5 0.15 1.6875   1.1625 0.15 1.6875   1.1625 0.1125 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 0.1125 1.35   1.5 0.15 1.35   1.5 0.15 1.6875   1.5 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 -0.3 1.3125   1.5 0.1125 1.3125   1.5 0.1125 1.35   1.5 -0.3 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 1.3125   1.425 0.1125 1.3125   1.5 0.1125 1.3125   1.5 -0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 1.6125   1.425 0.1125 1.35   1.425 0.1125 1.3125   1.425 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 -0.15 1.6125   1.425 0.15 1.6125   1.425 0.15 1.35   1.425 0.1125 1.35 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1625 0.1125 1.6125   1.1625 0.15 1.6125   1.425 0.15 1.6125   1.425 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 1.6125   1.125 0.1125 1.6125   1.1625 0.1125 1.6125   1.425 -0.15 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 0.15 1.6875   1.425 0.15 1.6125   1.1625 0.15 1.6125   1.1625 0.15 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.5 0.15 1.6875   1.5 0.15 1.35   1.425 0.15 1.35   1.425 0.15 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6125   1.125 0.1125 1.6125   1.1279 0.1269 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6125   1.1279 0.1269 1.6125   1.136 0.139 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6125   1.136 0.139 1.6125   1.1481 0.1471 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6125   1.1481 0.1471 1.6125   1.1625 0.15 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6875   1.1279 0.1269 1.6875   1.125 0.1125 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6875   1.136 0.139 1.6875   1.1279 0.1269 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6875   1.1481 0.1471 1.6875   1.136 0.139 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.1625 0.1125 1.6875   1.1625 0.15 1.6875   1.1481 0.1471 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 0.1125 1.6875   1.1279 0.1269 1.6875   1.1279 0.1269 1.6125   1.125 0.1125 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1279 0.1269 1.6875   1.136 0.139 1.6875   1.136 0.139 1.6125   1.1279 0.1269 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.136 0.139 1.6875   1.1481 0.1471 1.6875   1.1481 0.1471 1.6125   1.136 0.139 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.1481 0.1471 1.6875   1.1625 0.15 1.6875   1.1625 0.15 1.6125   1.1481 0.1471 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.5 0.1125 1.35   1.5 0.1125 1.3125   1.5 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.5 0.1125 1.35   1.5 0.1269 1.3154   1.5 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.5 0.1125 1.35   1.5 0.139 1.3235   1.5 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.5 0.1125 1.35   1.5 0.1471 1.3356   1.5 0.15 1.35 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.425 0.1125 1.35   1.425 0.15 1.35   1.425 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.425 0.1125 1.35   1.425 0.1471 1.3356   1.425 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.425 0.1125 1.35   1.425 0.139 1.3235   1.425 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.425 0.1125 1.35   1.425 0.1269 1.3154   1.425 0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.1125 1.3125   1.425 0.1269 1.3154   1.5 0.1269 1.3154   1.5 0.1125 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.1269 1.3154   1.425 0.139 1.3235   1.5 0.139 1.3235   1.5 0.1269 1.3154 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.139 1.3235   1.425 0.1471 1.3356   1.5 0.1471 1.3356   1.5 0.139 1.3235 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.425 0.1471 1.3356   1.425 0.15 1.35   1.5 0.15 1.35   1.5 0.1471 1.3356 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8539 0.075 1.2694   0.8625 0.075 1.3125   0.8625 0.225 1.3125   0.8539 0.225 1.2694 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8295 0.075 1.233   0.8539 0.075 1.2694   0.8539 0.225 1.2694   0.8295 0.225 1.233 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7931 0.075 1.2086   0.8295 0.075 1.233   0.8295 0.225 1.233   0.7931 0.225 1.2086 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.75 0.075 1.2   0.7931 0.075 1.2086   0.7931 0.225 1.2086   0.75 0.225 1.2 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7069 0.075 1.2086   0.75 0.075 1.2   0.75 0.225 1.2   0.7069 0.225 1.2086 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6705 0.075 1.233   0.7069 0.075 1.2086   0.7069 0.225 1.2086   0.6705 0.225 1.233 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6461 0.075 1.2694   0.6705 0.075 1.233   0.6705 0.225 1.233   0.6461 0.225 1.2694 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6375 0.075 1.3125   0.6461 0.075 1.2694   0.6461 0.225 1.2694   0.6375 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8539 0.075 1.3556   0.8539 0.1125 1.3556   0.8625 0.1125 1.3125   0.8625 0.075 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8295 0.075 1.392   0.8295 0.1125 1.392   0.8539 0.1125 1.3556   0.8539 0.075 1.3556 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7931 0.075 1.4164   0.7931 0.1125 1.4164   0.8295 0.1125 1.392   0.8295 0.075 1.392 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.75 0.075 1.425   0.75 0.1125 1.425   0.7931 0.1125 1.4164   0.7931 0.075 1.4164 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7069 0.075 1.4164   0.7069 0.1125 1.4164   0.75 0.1125 1.425   0.75 0.075 1.425 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6705 0.075 1.392   0.6705 0.1125 1.392   0.7069 0.1125 1.4164   0.7069 0.075 1.4164 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6461 0.075 1.3556   0.6461 0.1125 1.3556   0.6705 0.1125 1.392   0.6705 0.075 1.392 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6375 0.075 1.3125   0.6375 0.1125 1.3125   0.6461 0.1125 1.3556   0.6461 0.075 1.3556 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.7931 0.1211 1.4164   0.7931 0.1125 1.4164   0.75 0.1125 1.425 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7931 0.1211 1.4164   0.8295 0.1455 1.392   0.8295 0.1125 1.392   0.7931 0.1125 1.4164 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8295 0.1455 1.392   0.8539 0.1819 1.3556   0.8539 0.1125 1.3556   0.8295 0.1125 1.392 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8539 0.1819 1.3556   0.8625 0.225 1.3125   0.8625 0.1125 1.3125   0.8539 0.1125 1.3556 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.7069 0.1211 1.4164   0.75 0.1125 1.425   0.7069 0.1125 1.4164 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7069 0.1211 1.4164   0.7069 0.1125 1.4164   0.6705 0.1125 1.392   0.6705 0.1455 1.392 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6705 0.1455 1.392   0.6705 0.1125 1.392   0.6461 0.1125 1.3556   0.6461 0.1819 1.3556 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6461 0.1819 1.3556   0.6461 0.1125 1.3556   0.6375 0.1125 1.3125   0.6375 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8886 0.075 1.2551   0.8886 0.225 1.2551   0.9 0.225 1.3125   0.9 0.075 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8561 0.075 1.2064   0.8561 0.225 1.2064   0.8886 0.225 1.2551   0.8886 0.075 1.2551 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8074 0.075 1.1739   0.8074 0.225 1.1739   0.8561 0.225 1.2064   0.8561 0.075 1.2064 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.75 0.075 1.1625   0.75 0.225 1.1625   0.8074 0.225 1.1739   0.8074 0.075 1.1739 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6926 0.075 1.1739   0.6926 0.225 1.1739   0.75 0.225 1.1625   0.75 0.075 1.1625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6439 0.075 1.2064   0.6439 0.225 1.2064   0.6926 0.225 1.1739   0.6926 0.075 1.1739 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6114 0.075 1.2551   0.6114 0.225 1.2551   0.6439 0.225 1.2064   0.6439 0.075 1.2064 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6 0.075 1.3125   0.6 0.225 1.3125   0.6114 0.225 1.2551   0.6114 0.075 1.2551 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8074 0.0864 1.4511   0.75 0.075 1.4625   0.8074 0.075 1.4511 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8074 0.0864 1.4511   0.8074 0.075 1.4511   0.8561 0.075 1.4186   0.8561 0.1189 1.4186 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8561 0.1189 1.4186   0.8561 0.075 1.4186   0.8886 0.075 1.3699   0.8886 0.1676 1.3699 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8886 0.1676 1.3699   0.8886 0.075 1.3699   0.9 0.075 1.3125   0.9 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6926 0.0864 1.4511   0.6926 0.075 1.4511   0.75 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6926 0.0864 1.4511   0.6439 0.1189 1.4186   0.6439 0.075 1.4186   0.6926 0.075 1.4511 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6439 0.1189 1.4186   0.6114 0.1676 1.3699   0.6114 0.075 1.3699   0.6439 0.075 1.4186 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6114 0.1676 1.3699   0.6 0.225 1.3125   0.6 0.075 1.3125   0.6114 0.075 1.3699 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8539 0.225 1.2694   0.8625 0.225 1.3125   0.6375 0.225 1.3125   0.6461 0.225 1.2694 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8295 0.225 1.233   0.8539 0.225 1.2694   0.6461 0.225 1.2694   0.6705 0.225 1.233 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7931 0.225 1.2086   0.8295 0.225 1.233   0.6705 0.225 1.233   0.7069 0.225 1.2086 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.75 0.225 1.2   0.7931 0.225 1.2086   0.7069 0.225 1.2086 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8886 0.225 1.2551   0.9 0.225 1.1625   0.9 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8561 0.225 1.2064   0.9 0.225 1.1625   0.8886 0.225 1.2551 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8074 0.225 1.1739   0.9 0.225 1.1625   0.8561 0.225 1.2064 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.75 0.225 1.1625   0.9 0.225 1.1625   0.8074 0.225 1.1739 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6926 0.225 1.1739   0.6 0.225 1.1625   0.75 0.225 1.1625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6439 0.225 1.2064   0.6 0.225 1.1625   0.6926 0.225 1.1739 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6114 0.225 1.2551   0.6 0.225 1.1625   0.6439 0.225 1.2064 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6 0.225 1.3125   0.6 0.225 1.1625   0.6114 0.225 1.2551 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8539 0.1819 1.3556   0.6461 0.1819 1.3556   0.6375 0.225 1.3125   0.8625 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8295 0.1455 1.392   0.6705 0.1455 1.392   0.6461 0.1819 1.3556   0.8539 0.1819 1.3556 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7931 0.1211 1.4164   0.7069 0.1211 1.4164   0.6705 0.1455 1.392   0.8295 0.1455 1.392 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.75 0.1125 1.425   0.7069 0.1211 1.4164   0.7931 0.1211 1.4164 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8886 0.1676 1.3699   0.9 0.225 1.3125   0.9 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8561 0.1189 1.4186   0.8886 0.1676 1.3699   0.9 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8074 0.0864 1.4511   0.8561 0.1189 1.4186   0.9 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.75 0.075 1.4625   0.8074 0.0864 1.4511   0.9 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6926 0.0864 1.4511   0.75 0.075 1.4625   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6439 0.1189 1.4186   0.6926 0.0864 1.4511   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6114 0.1676 1.3699   0.6439 0.1189 1.4186   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6 0.225 1.3125   0.6114 0.1676 1.3699   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 0.225 1.0125   0.45 -0.15 1.0125   1.05 -0.15 1.0125   1.05 0.225 1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 0.225 1.0125   1.05 -0.15 1.0125   1.05 -0.15 1.3125   1.05 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 1.0125   0.45 0.225 1.0125   0.45 0.225 1.3125   0.45 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6 0.225 1.1625   0.6 0.225 1.3125   0.45 0.225 1.3125   0.45 0.225 1.0125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.9 0.225 1.3125   0.9 0.225 1.1625   1.05 0.225 1.0125   1.05 0.225 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 0.225 1.0125   0.9 0.225 1.1625   0.75 0.225 1.1625   0.45 0.225 1.0125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.6 0.225 1.1625   0.45 0.225 1.0125   0.75 0.225 1.1625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 1.6125   0.45 -0.15 1.6125   0.45 -0.075 1.6125   1.05 -0.075 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.9 0.075 1.4625   0.9 0.225 1.3125   1.05 0.225 1.3125   1.05 -0.075 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.75 0.075 1.4625   0.9 0.075 1.4625   1.05 -0.075 1.6125   0.45 -0.075 1.6125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.75 0.075 1.4625   0.45 -0.075 1.6125   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.075 1.6125   0.45 0.225 1.3125   0.6 0.225 1.3125   0.6 0.075 1.4625 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 0.225 1.3125   1.05 -0.15 1.3125   1.05 -0.15 1.6125   1.05 -0.075 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 1.6125   0.45 -0.15 1.3125   0.45 0.225 1.3125   0.45 -0.075 1.6125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 0.3 0.9375   0.375 0.3 0.9375   0.375 0.3 1.3125   1.125 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 0.3 0.9375   0.375 -0.15 0.9375   0.375 -0.15 1.3125   0.375 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 0.3 1.3125   1.125 -0.15 1.3125   1.125 -0.15 0.9375   1.125 0.3 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 0.3 0.9375   1.125 -0.15 0.9375   0.375 -0.15 0.9375   0.375 0.3 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 1.6875   1.125 -0.15 1.6875   1.125 -0.075 1.6875   0.375 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 1.3125   1.125 0.3 1.3125   1.125 -0.075 1.6875   1.125 -0.15 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.075 1.6875   0.375 0.3 1.3125   0.375 -0.15 1.3125   0.375 -0.15 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 1.6875   0.45 -0.15 1.6125   1.05 -0.15 1.6125   1.125 -0.15 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 1.6875   1.05 -0.15 1.6125   1.05 -0.15 1.3125   1.125 -0.15 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.15 1.3125   1.05 -0.15 1.3125   1.05 -0.15 1.0125   1.125 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 -0.15 1.3125   0.45 -0.15 1.3125   0.45 -0.15 1.6125   0.375 -0.15 1.6875 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.45 -0.15 1.0125   0.45 -0.15 1.3125   0.375 -0.15 1.3125   0.375 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.05 -0.15 1.0125   0.45 -0.15 1.0125   0.375 -0.15 0.9375   1.125 -0.15 0.9375 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.375 0.3 1.3125   0.4219 0.2697 1.3428   1.0781 0.2697 1.3428   1.125 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4031 0.2565 1.356   0.375 0.3 1.3125   0.375 -0.075 1.6875   0.4031 -0.0352 1.6477 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0969 -0.0352 1.6477   1.125 -0.075 1.6875   1.125 0.3 1.3125   1.0969 0.2565 1.356 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.125 -0.075 1.6875   1.0781 -0.0485 1.661   0.4219 -0.0485 1.661   0.375 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4219 -0.0485 1.661   0.41 -0.0434 1.6559   0.375 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.41 -0.0434 1.6559   0.4031 -0.0352 1.6477   0.375 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0969 -0.0352 1.6477   1.0918 -0.0434 1.6559   1.125 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0918 -0.0434 1.6559   1.0781 -0.0485 1.661   1.125 -0.075 1.6875 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0781 0.2697 1.3428   1.0918 0.2646 1.3479   1.125 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0918 0.2646 1.3479   1.0969 0.2565 1.356   1.125 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.4031 0.2565 1.356   0.41 0.2646 1.3479   0.375 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.41 0.2646 1.3479   0.4219 0.2697 1.3428   0.375 0.3 1.3125 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8734 -0.0157 1.6282   0.9656 -0.022 1.6345   0.9656 0.0311 1.5814   0.8813 -0.0021 1.6146 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4219 -0.0485 1.661   0.4688 -0.022 1.6345   0.4484 -0.0157 1.6282   0.41 -0.0434 1.6559 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.41 -0.0434 1.6559   0.4484 -0.0157 1.6282   0.4406 -0.0021 1.6146   0.4031 -0.0352 1.6477 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8813 -0.0021 1.6146   0.9656 0.0311 1.5814   0.9656 0.0841 1.5284 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8813 -0.0021 1.6146   0.9656 0.0841 1.5284   0.9656 0.1371 1.4754   0.8813 0.2233 1.3892 LAYER skycrane_mid_medevac_bed
+TRI ld_white 0.8813 0.2233 1.3892   0.9656 0.1371 1.4754   0.9656 0.1902 1.4223 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0781 0.2697 1.3428   0.8531 0.2432 1.3693   0.8734 0.237 1.3755   0.9656 0.2432 1.3693 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.9656 0.1902 1.4223   0.9656 0.2432 1.3693   0.8734 0.237 1.3755   0.8813 0.2233 1.3892 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.9656 0.1371 1.4754   1.0406 0.1371 1.4754   1.0406 0.1902 1.4223   0.9656 0.1902 1.4223 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.9656 0.0311 1.5814   1.0406 0.0311 1.5814   1.0406 0.0841 1.5284   0.9656 0.0841 1.5284 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4219 0.2697 1.3428   0.41 0.2646 1.3479   0.4484 0.237 1.3755   0.4688 0.2432 1.3693 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4406 0.2233 1.3892   0.4484 0.237 1.3755   0.41 0.2646 1.3479   0.4031 0.2565 1.356 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4219 0.2697 1.3428   0.4688 0.2432 1.3693   0.8531 0.2432 1.3693   1.0781 0.2697 1.3428 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0918 0.2646 1.3479   1.0781 0.2697 1.3428   0.9656 0.2432 1.3693   1.0406 0.2432 1.3693 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0918 -0.0434 1.6559   1.0406 -0.022 1.6345   0.9656 -0.022 1.6345   1.0781 -0.0485 1.661 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.8734 -0.0157 1.6282   0.8531 -0.022 1.6345   1.0781 -0.0485 1.661   0.9656 -0.022 1.6345 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0781 -0.0485 1.661   0.8531 -0.022 1.6345   0.4688 -0.022 1.6345   0.4219 -0.0485 1.661 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4406 -0.0021 1.6146   0.4406 0.2233 1.3892   0.4031 0.2565 1.356   0.4031 -0.0352 1.6477 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0918 0.2646 1.3479   1.0406 0.2432 1.3693   1.0406 0.1902 1.4223   1.0969 0.2565 1.356 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0406 0.1371 1.4754   1.0969 0.2565 1.356   1.0406 0.1902 1.4223 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0969 0.2565 1.356   1.0406 0.1371 1.4754   1.0406 0.0841 1.5284   1.0969 -0.0352 1.6477 LAYER skycrane_mid_medevac_bed
+TRI ld_white 1.0969 -0.0352 1.6477   1.0406 0.0841 1.5284   1.0406 0.0311 1.5814 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 1.0969 -0.0352 1.6477   1.0406 0.0311 1.5814   1.0406 -0.022 1.6345   1.0918 -0.0434 1.6559 LAYER skycrane_mid_medevac_bed
+QUAD ld_red 0.9656 -0.022 1.6345   1.0406 -0.022 1.6345   1.0406 0.0311 1.5814   0.9656 0.0311 1.5814 LAYER skycrane_mid_medevac_bed
+QUAD ld_yellow 0.9656 0.1902 1.4223   1.0406 0.1902 1.4223   1.0406 0.2432 1.3693   0.9656 0.2432 1.3693 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.9656 0.0841 1.5284   1.0406 0.0841 1.5284   1.0406 0.1371 1.4754   0.9656 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.825 0.2034 1.4091   0.825 0.1835 1.429   0.8813 0.2233 1.3892   0.8734 0.237 1.3755 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7594 0.0178 1.5947   0.8531 -0.022 1.6345   0.8734 -0.0157 1.6282   0.825 0.0178 1.5947 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.825 0.0178 1.5947   0.8734 -0.0157 1.6282   0.8813 -0.0021 1.6146   0.825 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.0178 1.5947   0.4484 -0.0157 1.6282   0.4688 -0.022 1.6345   0.7031 0.0178 1.5947 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4484 -0.0157 1.6282   0.4969 0.0178 1.5947   0.4969 0.0377 1.5748   0.4406 -0.0021 1.6146 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.1173 1.4952   0.4406 0.2233 1.3892   0.4406 -0.0021 1.6146   0.4969 0.104 1.5085 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4969 0.051 1.5615   0.4406 -0.0021 1.6146   0.4969 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4969 0.0709 1.5416   0.4406 -0.0021 1.6146   0.4969 0.051 1.5615 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4969 0.0841 1.5284   0.4406 -0.0021 1.6146   0.4969 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4969 0.104 1.5085   0.4406 -0.0021 1.6146   0.4969 0.0841 1.5284 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4406 0.2233 1.3892   0.4969 0.1173 1.4952   0.4969 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4406 0.2233 1.3892   0.4969 0.1371 1.4754   0.4969 0.1504 1.4621 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4406 0.2233 1.3892   0.4969 0.1504 1.4621   0.4969 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.1835 1.429   0.4969 0.2034 1.4091   0.4688 0.2432 1.3693   0.4484 0.237 1.3755 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.1703 1.4422   0.4969 0.1835 1.429   0.4484 0.237 1.3755   0.4406 0.2233 1.3892 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.825 0.1703 1.4422   0.8813 0.2233 1.3892   0.825 0.1835 1.429 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.825 0.1504 1.4621   0.8813 0.2233 1.3892   0.825 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.825 0.1371 1.4754   0.8813 0.2233 1.3892   0.825 0.1504 1.4621 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.825 0.1173 1.4952   0.8813 0.2233 1.3892   0.825 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.8813 0.2233 1.3892   0.825 0.1173 1.4952   0.825 0.0709 1.5416   0.8813 -0.0021 1.6146 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.8813 -0.0021 1.6146   0.825 0.0709 1.5416   0.825 0.051 1.5615 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.8813 -0.0021 1.6146   0.825 0.051 1.5615   0.825 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.5719 0.1703 1.4422   0.4969 0.1835 1.429   0.4969 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.6188 0.1835 1.429   0.4969 0.1835 1.429   0.5719 0.1703 1.4422   0.6 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7875 0.1703 1.4422   0.7594 0.1835 1.429   0.7313 0.1835 1.429   0.7031 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.6469 0.1835 1.429   0.7031 0.1703 1.4422   0.7313 0.1835 1.429 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7031 0.1703 1.4422   0.6469 0.1835 1.429   0.6188 0.1835 1.429   0.6 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7594 0.1835 1.429   0.7875 0.1703 1.4422   0.825 0.1703 1.4422   0.825 0.1835 1.429 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.1504 1.4621   0.4969 0.1371 1.4754   0.5719 0.1371 1.4754   0.5719 0.1504 1.4621 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.5719 0.1504 1.4621   0.5719 0.1371 1.4754   0.6 0.1371 1.4754   0.6 0.1504 1.4621 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.6 0.1504 1.4621   0.6 0.1371 1.4754   0.675 0.1371 1.4754   0.7031 0.1504 1.4621 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7594 0.1371 1.4754   0.7875 0.1504 1.4621   0.7031 0.1504 1.4621   0.675 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.825 0.1371 1.4754   0.825 0.1504 1.4621   0.7875 0.1504 1.4621   0.7594 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.825 0.0709 1.5416   0.825 0.1173 1.4952   0.7594 0.1173 1.4952   0.7875 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.7031 0.104 1.5085   0.7594 0.1173 1.4952   0.675 0.1173 1.4952 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.6 0.1173 1.4952   0.7031 0.104 1.5085   0.675 0.1173 1.4952 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.5719 0.1173 1.4952   0.4969 0.104 1.5085   0.7031 0.104 1.5085   0.6 0.1173 1.4952 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4969 0.104 1.5085   0.5719 0.1173 1.4952   0.4969 0.1173 1.4952 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4969 0.0841 1.5284   0.4969 0.0709 1.5416   0.675 0.0709 1.5416   0.7031 0.0841 1.5284 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.7875 0.0709 1.5416   0.7031 0.0841 1.5284   0.675 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.825 0.0377 1.5748   0.825 0.051 1.5615   0.7875 0.051 1.5615   0.7594 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7031 0.0377 1.5748   0.7594 0.0377 1.5748   0.7875 0.051 1.5615   0.675 0.051 1.5615 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7031 0.0377 1.5748   0.675 0.051 1.5615   0.4969 0.051 1.5615   0.4969 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.6188 0.2034 1.4091   0.4688 0.2432 1.3693   0.4969 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.4688 0.2432 1.3693   0.6188 0.2034 1.4091   0.6469 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.8531 0.2432 1.3693   0.4688 0.2432 1.3693   0.6469 0.2034 1.4091   0.7313 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+TRI ld_color_2 0.8531 0.2432 1.3693   0.7313 0.2034 1.4091   0.7594 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.8734 0.237 1.3755   0.8531 0.2432 1.3693   0.7594 0.2034 1.4091   0.825 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.4688 -0.022 1.6345   0.8531 -0.022 1.6345   0.7594 0.0178 1.5947   0.7031 0.0178 1.5947 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.6188 0.1835 1.429   0.6469 0.1835 1.429   0.6469 0.2034 1.4091   0.6188 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7313 0.1835 1.429   0.7594 0.1835 1.429   0.7594 0.2034 1.4091   0.7313 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.5719 0.1504 1.4621   0.6 0.1504 1.4621   0.6 0.1703 1.4422   0.5719 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.5719 0.1173 1.4952   0.6 0.1173 1.4952   0.6 0.1371 1.4754   0.5719 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7031 0.0178 1.5947   0.7594 0.0178 1.5947   0.7594 0.0377 1.5748   0.7031 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.675 0.1173 1.4952   0.7594 0.1173 1.4952   0.7594 0.1371 1.4754   0.675 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7031 0.1504 1.4621   0.7875 0.1504 1.4621   0.7875 0.1703 1.4422   0.7031 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.675 0.051 1.5615   0.7875 0.051 1.5615   0.7875 0.0709 1.5416   0.675 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+QUAD ld_color_2 0.7875 0.0709 1.5416   0.7594 0.1173 1.4952   0.7031 0.104 1.5085   0.7031 0.0841 1.5284 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.1835 1.429   0.6188 0.1835 1.429   0.6188 0.2034 1.4091   0.4969 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.1504 1.4621   0.5719 0.1504 1.4621   0.5719 0.1703 1.4422   0.4969 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.1173 1.4952   0.5719 0.1173 1.4952   0.5719 0.1371 1.4754   0.4969 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6 0.1173 1.4952   0.675 0.1173 1.4952   0.675 0.1371 1.4754   0.6 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6469 0.1835 1.429   0.7313 0.1835 1.429   0.7313 0.2034 1.4091   0.6469 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7594 0.1835 1.429   0.825 0.1835 1.429   0.825 0.2034 1.4091   0.7594 0.2034 1.4091 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7875 0.1504 1.4621   0.825 0.1504 1.4621   0.825 0.1703 1.4422   0.7875 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7875 0.051 1.5615   0.825 0.051 1.5615   0.825 0.0709 1.5416   0.7875 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7594 0.1173 1.4952   0.825 0.1173 1.4952   0.825 0.1371 1.4754   0.7594 0.1371 1.4754 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.7594 0.0178 1.5947   0.825 0.0178 1.5947   0.825 0.0377 1.5748   0.7594 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.6 0.1504 1.4621   0.7031 0.1504 1.4621   0.7031 0.1703 1.4422   0.6 0.1703 1.4422 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.0841 1.5284   0.7031 0.0841 1.5284   0.7031 0.104 1.5085   0.4969 0.104 1.5085 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.051 1.5615   0.675 0.051 1.5615   0.675 0.0709 1.5416   0.4969 0.0709 1.5416 LAYER skycrane_mid_medevac_bed
+QUAD ld_white 0.4969 0.0178 1.5947   0.7031 0.0178 1.5947   0.7031 0.0377 1.5748   0.4969 0.0377 1.5748 LAYER skycrane_mid_medevac_bed
+

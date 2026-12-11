@@ -1,0 +1,866 @@
+﻿# Imported from LDraw: LightTurret_Gun.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+
+LAYER lightturret_gun
+
+# --- Sub-model / Layer: lightturret_gun (1 joined blocks, 853 detail faces) ---
+BOX ld_black POS 0.375 0.075 0.1875 SIZE 0.75 0.15 0.375 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.0375 0   0.75 -0.0375 0.375   0 -0.0375 0.375   0 -0.0375 0 LAYER lightturret_gun
+QUAD ld_red 0 0 0.375   0.75 0 0.375   0.75 0 0   0 0 0 LAYER lightturret_gun
+QUAD ld_red 0 0 0   0.75 0 0   0.75 -0.0375 0   0 -0.0375 0 LAYER lightturret_gun
+QUAD ld_red 0 0 0.375   0 0 0   0 -0.0375 0   0 -0.0375 0.375 LAYER lightturret_gun
+QUAD ld_red 0.75 0 0.375   0 0 0.375   0 -0.0375 0.375   0.75 -0.0375 0.375 LAYER lightturret_gun
+QUAD ld_red 0.75 0 0   0.75 0 0.375   0.75 -0.0375 0.375   0.75 -0.0375 0 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2162 0.1182   0.675 -0.2625 0.1125   0.675 -0.1875 0.1125 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2405 0.1345   0.675 -0.2625 0.1125   0.675 -0.2162 0.1182 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2568 0.1588   0.675 -0.2625 0.1125   0.675 -0.2405 0.1345 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2625 0.1875   0.675 -0.2625 0.1125   0.675 -0.2568 0.1588 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2568 0.2162   0.675 -0.2625 0.2625   0.675 -0.2625 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2405 0.2405   0.675 -0.2625 0.2625   0.675 -0.2568 0.2162 LAYER lightturret_gun
+TRI ld_red 0.675 -0.2162 0.2568   0.675 -0.2625 0.2625   0.675 -0.2405 0.2405 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.2625   0.675 -0.2625 0.2625   0.675 -0.2162 0.2568 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1588 0.2568   0.675 -0.1125 0.2625   0.675 -0.1875 0.2625 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1345 0.2405   0.675 -0.1125 0.2625   0.675 -0.1588 0.2568 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1182 0.2162   0.675 -0.1125 0.2625   0.675 -0.1345 0.2405 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1125 0.1875   0.675 -0.1125 0.2625   0.675 -0.1182 0.2162 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1182 0.1588   0.675 -0.1125 0.1125   0.675 -0.1125 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1345 0.1345   0.675 -0.1125 0.1125   0.675 -0.1182 0.1588 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1588 0.1182   0.675 -0.1125 0.1125   0.675 -0.1345 0.1345 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1125   0.675 -0.1125 0.1125   0.675 -0.1588 0.1182 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.2019 0.1529   0.675 -0.1875 0.15 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.214 0.161   0.675 -0.2019 0.1529 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.2221 0.1731   0.675 -0.214 0.161 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.225 0.1875   0.675 -0.2221 0.1731 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.2221 0.2019   0.675 -0.225 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.214 0.214   0.675 -0.2221 0.2019 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.2019 0.2221   0.675 -0.214 0.214 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1875 0.225   0.675 -0.2019 0.2221 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1731 0.2221   0.675 -0.1875 0.225 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.161 0.214   0.675 -0.1731 0.2221 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1529 0.2019   0.675 -0.161 0.214 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.15 0.1875   0.675 -0.1529 0.2019 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1529 0.1731   0.675 -0.15 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.161 0.161   0.675 -0.1529 0.1731 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1731 0.1529   0.675 -0.161 0.161 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.1875   0.675 -0.1875 0.15   0.675 -0.1731 0.1529 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2625 0.1875   0.675 -0.2568 0.1588   0.75 -0.2568 0.1588   0.75 -0.2625 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2568 0.1588   0.675 -0.2405 0.1345   0.75 -0.2405 0.1345   0.75 -0.2568 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2405 0.1345   0.675 -0.2162 0.1182   0.75 -0.2162 0.1182   0.75 -0.2405 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2162 0.1182   0.675 -0.1875 0.1125   0.75 -0.1875 0.1125   0.75 -0.2162 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.1125   0.675 -0.1588 0.1182   0.75 -0.1588 0.1182   0.75 -0.1875 0.1125 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1588 0.1182   0.675 -0.1345 0.1345   0.75 -0.1345 0.1345   0.75 -0.1588 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1345 0.1345   0.675 -0.1182 0.1588   0.75 -0.1182 0.1588   0.75 -0.1345 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1182 0.1588   0.675 -0.1125 0.1875   0.75 -0.1125 0.1875   0.75 -0.1182 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1125 0.1875   0.675 -0.1182 0.2162   0.75 -0.1182 0.2162   0.75 -0.1125 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1182 0.2162   0.675 -0.1345 0.2405   0.75 -0.1345 0.2405   0.75 -0.1182 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1345 0.2405   0.675 -0.1588 0.2568   0.75 -0.1588 0.2568   0.75 -0.1345 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1588 0.2568   0.675 -0.1875 0.2625   0.75 -0.1875 0.2625   0.75 -0.1588 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.2625   0.675 -0.2162 0.2568   0.75 -0.2162 0.2568   0.75 -0.1875 0.2625 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2162 0.2568   0.675 -0.2405 0.2405   0.75 -0.2405 0.2405   0.75 -0.2162 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2405 0.2405   0.675 -0.2568 0.2162   0.75 -0.2568 0.2162   0.75 -0.2405 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2568 0.2162   0.675 -0.2625 0.1875   0.75 -0.2625 0.1875   0.75 -0.2568 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1588 0.1182   0.75 -0.1731 0.1529   0.75 -0.1875 0.15   0.75 -0.1875 0.1125 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1345 0.1345   0.75 -0.161 0.161   0.75 -0.1731 0.1529   0.75 -0.1588 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1182 0.1588   0.75 -0.1529 0.1731   0.75 -0.161 0.161   0.75 -0.1345 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1125 0.1875   0.75 -0.15 0.1875   0.75 -0.1529 0.1731   0.75 -0.1182 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1182 0.2162   0.75 -0.1529 0.2019   0.75 -0.15 0.1875   0.75 -0.1125 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1345 0.2405   0.75 -0.161 0.214   0.75 -0.1529 0.2019   0.75 -0.1182 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1588 0.2568   0.75 -0.1731 0.2221   0.75 -0.161 0.214   0.75 -0.1345 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1875 0.2625   0.75 -0.1875 0.225   0.75 -0.1731 0.2221   0.75 -0.1588 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2162 0.2568   0.75 -0.2019 0.2221   0.75 -0.1875 0.225   0.75 -0.1875 0.2625 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2405 0.2405   0.75 -0.214 0.214   0.75 -0.2019 0.2221   0.75 -0.2162 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2568 0.2162   0.75 -0.2221 0.2019   0.75 -0.214 0.214   0.75 -0.2405 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2625 0.1875   0.75 -0.225 0.1875   0.75 -0.2221 0.2019   0.75 -0.2568 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2568 0.1588   0.75 -0.2221 0.1731   0.75 -0.225 0.1875   0.75 -0.2625 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2405 0.1345   0.75 -0.214 0.161   0.75 -0.2221 0.1731   0.75 -0.2568 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.2162 0.1182   0.75 -0.2019 0.1529   0.75 -0.214 0.161   0.75 -0.2405 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.75 -0.1875 0.1125   0.75 -0.1875 0.15   0.75 -0.2019 0.1529   0.75 -0.2162 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.225 0.1875   0.75 -0.225 0.1875   0.75 -0.2221 0.1731   0.675 -0.2221 0.1731 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2221 0.1731   0.75 -0.2221 0.1731   0.75 -0.214 0.161   0.675 -0.214 0.161 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.214 0.161   0.75 -0.214 0.161   0.75 -0.2019 0.1529   0.675 -0.2019 0.1529 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2019 0.1529   0.75 -0.2019 0.1529   0.75 -0.1875 0.15   0.675 -0.1875 0.15 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.15   0.75 -0.1875 0.15   0.75 -0.1731 0.1529   0.675 -0.1731 0.1529 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1731 0.1529   0.75 -0.1731 0.1529   0.75 -0.161 0.161   0.675 -0.161 0.161 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.161 0.161   0.75 -0.161 0.161   0.75 -0.1529 0.1731   0.675 -0.1529 0.1731 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1529 0.1731   0.75 -0.1529 0.1731   0.75 -0.15 0.1875   0.675 -0.15 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.15 0.1875   0.75 -0.15 0.1875   0.75 -0.1529 0.2019   0.675 -0.1529 0.2019 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1529 0.2019   0.75 -0.1529 0.2019   0.75 -0.161 0.214   0.675 -0.161 0.214 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.161 0.214   0.75 -0.161 0.214   0.75 -0.1731 0.2221   0.675 -0.1731 0.2221 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1731 0.2221   0.75 -0.1731 0.2221   0.75 -0.1875 0.225   0.675 -0.1875 0.225 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.225   0.75 -0.1875 0.225   0.75 -0.2019 0.2221   0.675 -0.2019 0.2221 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2019 0.2221   0.75 -0.2019 0.2221   0.75 -0.214 0.214   0.675 -0.214 0.214 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.214 0.214   0.75 -0.214 0.214   0.75 -0.2221 0.2019   0.675 -0.2221 0.2019 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2221 0.2019   0.75 -0.2221 0.2019   0.75 -0.225 0.1875   0.675 -0.225 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1125 0.1125   0.675 -0.0375 0.075   0.675 -0.0375 0.3   0.675 -0.1125 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.075   0.675 -0.267 0.108   0.675 -0.2306 0.0836 LAYER lightturret_gun
+TRI ld_red 0.675 -0.3 0.1875   0.675 -0.2914 0.1444   0.675 -0.267 0.108 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.1125   0.675 -0.1875 0.075   0.675 -0.0375 0.075   0.675 -0.1125 0.1125 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.267 0.108   0.675 -0.1875 0.075   0.675 -0.1875 0.1125   0.675 -0.2625 0.1125 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.267 0.108   0.675 -0.2625 0.1125   0.675 -0.2625 0.1875   0.675 -0.3 0.1875 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1875 0.3   0.675 -0.2306 0.2914   0.675 -0.267 0.267 LAYER lightturret_gun
+TRI ld_red 0.675 -0.3 0.1875   0.675 -0.267 0.267   0.675 -0.2914 0.2306 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.0375 0.3   0.675 -0.1875 0.3   0.675 -0.1875 0.2625   0.675 -0.1125 0.2625 LAYER lightturret_gun
+TRI ld_red 0.675 -0.1125 0.2625   0.675 -0.1125 0.1875   0.675 -0.0375 0.3 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.1875 0.2625   0.675 -0.1875 0.3   0.675 -0.267 0.267   0.675 -0.2625 0.2625 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.2625 0.1875   0.675 -0.2625 0.2625   0.675 -0.267 0.267   0.675 -0.3 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2306 0.0836   0.6375 -0.1875 0.075   0.675 -0.1875 0.075   0.675 -0.2306 0.0836 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.267 0.108   0.6375 -0.2306 0.0836   0.675 -0.2306 0.0836   0.675 -0.267 0.108 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2914 0.1444   0.6375 -0.267 0.108   0.675 -0.267 0.108   0.675 -0.2914 0.1444 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.3 0.1875   0.6375 -0.2914 0.1444   0.675 -0.2914 0.1444   0.675 -0.3 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2914 0.2306   0.6375 -0.3 0.1875   0.675 -0.3 0.1875   0.675 -0.2914 0.2306 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.267 0.267   0.6375 -0.2914 0.2306   0.675 -0.2914 0.2306   0.675 -0.267 0.267 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2306 0.2914   0.6375 -0.267 0.267   0.675 -0.267 0.267   0.675 -0.2306 0.2914 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.1875 0.3   0.6375 -0.2306 0.2914   0.675 -0.2306 0.2914   0.675 -0.1875 0.3 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.0375 0.075   0.675 -0.1875 0.075   0.6375 -0.1875 0.075   0.6375 -0.0375 0.075 LAYER lightturret_gun
+QUAD ld_red 0.675 -0.0375 0.3   0.6375 -0.0375 0.3   0.6375 -0.1875 0.3   0.675 -0.1875 0.3 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2914 0.1444   0.6375 -0.3 0.1875   0.6375 -0.2906 0.225   0.6375 -0.2906 0.15 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.1875 0.075   0.6375 -0.2306 0.0836   0.6375 -0.267 0.108   0.6375 -0.2914 0.1444 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.0375 0.15   0.6375 -0.1875 0.075   0.6375 -0.2914 0.1444   0.6375 -0.2906 0.15 LAYER lightturret_gun
+TRI ld_red 0.6375 -0.1875 0.075   0.6375 -0.0375 0.15   0.6375 -0.0375 0.075 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.1875 0.3   0.6375 -0.2914 0.2306   0.6375 -0.267 0.267   0.6375 -0.2306 0.2914 LAYER lightturret_gun
+TRI ld_red 0.6375 -0.2906 0.225   0.6375 -0.3 0.1875   0.6375 -0.2914 0.2306 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2914 0.2306   0.6375 -0.1875 0.3   0.6375 -0.0375 0.225   0.6375 -0.2906 0.225 LAYER lightturret_gun
+TRI ld_red 0.6375 -0.0375 0.225   0.6375 -0.1875 0.3   0.6375 -0.0375 0.3 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2162 0.1182   0.075 -0.1875 0.1125   0.075 -0.2625 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2405 0.1345   0.075 -0.2162 0.1182   0.075 -0.2625 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2568 0.1588   0.075 -0.2405 0.1345   0.075 -0.2625 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2625 0.1875   0.075 -0.2568 0.1588   0.075 -0.2625 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2568 0.2162   0.075 -0.2625 0.1875   0.075 -0.2625 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2405 0.2405   0.075 -0.2568 0.2162   0.075 -0.2625 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.2162 0.2568   0.075 -0.2405 0.2405   0.075 -0.2625 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.2625   0.075 -0.2162 0.2568   0.075 -0.2625 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1588 0.2568   0.075 -0.1875 0.2625   0.075 -0.1125 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1345 0.2405   0.075 -0.1588 0.2568   0.075 -0.1125 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1182 0.2162   0.075 -0.1345 0.2405   0.075 -0.1125 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1125 0.1875   0.075 -0.1182 0.2162   0.075 -0.1125 0.2625 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1182 0.1588   0.075 -0.1125 0.1875   0.075 -0.1125 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1345 0.1345   0.075 -0.1182 0.1588   0.075 -0.1125 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1588 0.1182   0.075 -0.1345 0.1345   0.075 -0.1125 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1125   0.075 -0.1588 0.1182   0.075 -0.1125 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1875 0.15   0.075 -0.2019 0.1529 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.2019 0.1529   0.075 -0.214 0.161 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.214 0.161   0.075 -0.2221 0.1731 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.2221 0.1731   0.075 -0.225 0.1875 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.225 0.1875   0.075 -0.2221 0.2019 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.2221 0.2019   0.075 -0.214 0.214 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.214 0.214   0.075 -0.2019 0.2221 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.2019 0.2221   0.075 -0.1875 0.225 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1875 0.225   0.075 -0.1731 0.2221 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1731 0.2221   0.075 -0.161 0.214 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.161 0.214   0.075 -0.1529 0.2019 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1529 0.2019   0.075 -0.15 0.1875 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.15 0.1875   0.075 -0.1529 0.1731 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1529 0.1731   0.075 -0.161 0.161 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.161 0.161   0.075 -0.1731 0.1529 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.1875   0.075 -0.1731 0.1529   0.075 -0.1875 0.15 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2625 0.1875   0 -0.2625 0.1875   0 -0.2568 0.1588   0.075 -0.2568 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2568 0.1588   0 -0.2568 0.1588   0 -0.2405 0.1345   0.075 -0.2405 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2405 0.1345   0 -0.2405 0.1345   0 -0.2162 0.1182   0.075 -0.2162 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2162 0.1182   0 -0.2162 0.1182   0 -0.1875 0.1125   0.075 -0.1875 0.1125 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.1125   0 -0.1875 0.1125   0 -0.1588 0.1182   0.075 -0.1588 0.1182 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1588 0.1182   0 -0.1588 0.1182   0 -0.1345 0.1345   0.075 -0.1345 0.1345 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1345 0.1345   0 -0.1345 0.1345   0 -0.1182 0.1588   0.075 -0.1182 0.1588 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1182 0.1588   0 -0.1182 0.1588   0 -0.1125 0.1875   0.075 -0.1125 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1125 0.1875   0 -0.1125 0.1875   0 -0.1182 0.2162   0.075 -0.1182 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1182 0.2162   0 -0.1182 0.2162   0 -0.1345 0.2405   0.075 -0.1345 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1345 0.2405   0 -0.1345 0.2405   0 -0.1588 0.2568   0.075 -0.1588 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1588 0.2568   0 -0.1588 0.2568   0 -0.1875 0.2625   0.075 -0.1875 0.2625 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.2625   0 -0.1875 0.2625   0 -0.2162 0.2568   0.075 -0.2162 0.2568 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2162 0.2568   0 -0.2162 0.2568   0 -0.2405 0.2405   0.075 -0.2405 0.2405 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2405 0.2405   0 -0.2405 0.2405   0 -0.2568 0.2162   0.075 -0.2568 0.2162 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2568 0.2162   0 -0.2568 0.2162   0 -0.2625 0.1875   0.075 -0.2625 0.1875 LAYER lightturret_gun
+QUAD ld_red 0 -0.1588 0.1182   0 -0.1875 0.1125   0 -0.1875 0.15   0 -0.1731 0.1529 LAYER lightturret_gun
+QUAD ld_red 0 -0.1345 0.1345   0 -0.1588 0.1182   0 -0.1731 0.1529   0 -0.161 0.161 LAYER lightturret_gun
+QUAD ld_red 0 -0.1182 0.1588   0 -0.1345 0.1345   0 -0.161 0.161   0 -0.1529 0.1731 LAYER lightturret_gun
+QUAD ld_red 0 -0.1125 0.1875   0 -0.1182 0.1588   0 -0.1529 0.1731   0 -0.15 0.1875 LAYER lightturret_gun
+QUAD ld_red 0 -0.1182 0.2162   0 -0.1125 0.1875   0 -0.15 0.1875   0 -0.1529 0.2019 LAYER lightturret_gun
+QUAD ld_red 0 -0.1345 0.2405   0 -0.1182 0.2162   0 -0.1529 0.2019   0 -0.161 0.214 LAYER lightturret_gun
+QUAD ld_red 0 -0.1588 0.2568   0 -0.1345 0.2405   0 -0.161 0.214   0 -0.1731 0.2221 LAYER lightturret_gun
+QUAD ld_red 0 -0.1875 0.2625   0 -0.1588 0.2568   0 -0.1731 0.2221   0 -0.1875 0.225 LAYER lightturret_gun
+QUAD ld_red 0 -0.2162 0.2568   0 -0.1875 0.2625   0 -0.1875 0.225   0 -0.2019 0.2221 LAYER lightturret_gun
+QUAD ld_red 0 -0.2405 0.2405   0 -0.2162 0.2568   0 -0.2019 0.2221   0 -0.214 0.214 LAYER lightturret_gun
+QUAD ld_red 0 -0.2568 0.2162   0 -0.2405 0.2405   0 -0.214 0.214   0 -0.2221 0.2019 LAYER lightturret_gun
+QUAD ld_red 0 -0.2625 0.1875   0 -0.2568 0.2162   0 -0.2221 0.2019   0 -0.225 0.1875 LAYER lightturret_gun
+QUAD ld_red 0 -0.2568 0.1588   0 -0.2625 0.1875   0 -0.225 0.1875   0 -0.2221 0.1731 LAYER lightturret_gun
+QUAD ld_red 0 -0.2405 0.1345   0 -0.2568 0.1588   0 -0.2221 0.1731   0 -0.214 0.161 LAYER lightturret_gun
+QUAD ld_red 0 -0.2162 0.1182   0 -0.2405 0.1345   0 -0.214 0.161   0 -0.2019 0.1529 LAYER lightturret_gun
+QUAD ld_red 0 -0.1875 0.1125   0 -0.2162 0.1182   0 -0.2019 0.1529   0 -0.1875 0.15 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.225 0.1875   0.075 -0.2221 0.1731   0 -0.2221 0.1731   0 -0.225 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2221 0.1731   0.075 -0.214 0.161   0 -0.214 0.161   0 -0.2221 0.1731 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.214 0.161   0.075 -0.2019 0.1529   0 -0.2019 0.1529   0 -0.214 0.161 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2019 0.1529   0.075 -0.1875 0.15   0 -0.1875 0.15   0 -0.2019 0.1529 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.15   0.075 -0.1731 0.1529   0 -0.1731 0.1529   0 -0.1875 0.15 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1731 0.1529   0.075 -0.161 0.161   0 -0.161 0.161   0 -0.1731 0.1529 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.161 0.161   0.075 -0.1529 0.1731   0 -0.1529 0.1731   0 -0.161 0.161 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1529 0.1731   0.075 -0.15 0.1875   0 -0.15 0.1875   0 -0.1529 0.1731 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.15 0.1875   0.075 -0.1529 0.2019   0 -0.1529 0.2019   0 -0.15 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1529 0.2019   0.075 -0.161 0.214   0 -0.161 0.214   0 -0.1529 0.2019 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.161 0.214   0.075 -0.1731 0.2221   0 -0.1731 0.2221   0 -0.161 0.214 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1731 0.2221   0.075 -0.1875 0.225   0 -0.1875 0.225   0 -0.1731 0.2221 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.225   0.075 -0.2019 0.2221   0 -0.2019 0.2221   0 -0.1875 0.225 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2019 0.2221   0.075 -0.214 0.214   0 -0.214 0.214   0 -0.2019 0.2221 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.214 0.214   0.075 -0.2221 0.2019   0 -0.2221 0.2019   0 -0.214 0.214 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2221 0.2019   0.075 -0.225 0.1875   0 -0.225 0.1875   0 -0.2221 0.2019 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1125 0.1125   0.075 -0.1125 0.1875   0.075 -0.0375 0.3   0.075 -0.0375 0.075 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.075   0.075 -0.2306 0.0836   0.075 -0.267 0.108 LAYER lightturret_gun
+TRI ld_red 0.075 -0.3 0.1875   0.075 -0.267 0.108   0.075 -0.2914 0.1444 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.1125   0.075 -0.1125 0.1125   0.075 -0.0375 0.075   0.075 -0.1875 0.075 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.267 0.108   0.075 -0.2625 0.1125   0.075 -0.1875 0.1125   0.075 -0.1875 0.075 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.267 0.108   0.075 -0.3 0.1875   0.075 -0.2625 0.1875   0.075 -0.2625 0.1125 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1875 0.3   0.075 -0.267 0.267   0.075 -0.2306 0.2914 LAYER lightturret_gun
+TRI ld_red 0.075 -0.3 0.1875   0.075 -0.2914 0.2306   0.075 -0.267 0.267 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.0375 0.3   0.075 -0.1125 0.2625   0.075 -0.1875 0.2625   0.075 -0.1875 0.3 LAYER lightturret_gun
+TRI ld_red 0.075 -0.1125 0.2625   0.075 -0.0375 0.3   0.075 -0.1125 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.1875 0.2625   0.075 -0.2625 0.2625   0.075 -0.267 0.267   0.075 -0.1875 0.3 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.2625 0.1875   0.075 -0.3 0.1875   0.075 -0.267 0.267   0.075 -0.2625 0.2625 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2306 0.0836   0.075 -0.2306 0.0836   0.075 -0.1875 0.075   0.1125 -0.1875 0.075 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.267 0.108   0.075 -0.267 0.108   0.075 -0.2306 0.0836   0.1125 -0.2306 0.0836 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2914 0.1444   0.075 -0.2914 0.1444   0.075 -0.267 0.108   0.1125 -0.267 0.108 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.3 0.1875   0.075 -0.3 0.1875   0.075 -0.2914 0.1444   0.1125 -0.2914 0.1444 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2914 0.2306   0.075 -0.2914 0.2306   0.075 -0.3 0.1875   0.1125 -0.3 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.267 0.267   0.075 -0.267 0.267   0.075 -0.2914 0.2306   0.1125 -0.2914 0.2306 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2306 0.2914   0.075 -0.2306 0.2914   0.075 -0.267 0.267   0.1125 -0.267 0.267 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.1875 0.3   0.075 -0.1875 0.3   0.075 -0.2306 0.2914   0.1125 -0.2306 0.2914 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.0375 0.075   0.1125 -0.0375 0.075   0.1125 -0.1875 0.075   0.075 -0.1875 0.075 LAYER lightturret_gun
+QUAD ld_red 0.075 -0.0375 0.3   0.075 -0.1875 0.3   0.1125 -0.1875 0.3   0.1125 -0.0375 0.3 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2914 0.1444   0.1125 -0.2906 0.15   0.1125 -0.2906 0.225   0.1125 -0.3 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.1875 0.075   0.1125 -0.2914 0.1444   0.1125 -0.267 0.108   0.1125 -0.2306 0.0836 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.0375 0.15   0.1125 -0.2906 0.15   0.1125 -0.2914 0.1444   0.1125 -0.1875 0.075 LAYER lightturret_gun
+TRI ld_red 0.1125 -0.1875 0.075   0.1125 -0.0375 0.075   0.1125 -0.0375 0.15 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.1875 0.3   0.1125 -0.2306 0.2914   0.1125 -0.267 0.267   0.1125 -0.2914 0.2306 LAYER lightturret_gun
+TRI ld_red 0.1125 -0.2906 0.225   0.1125 -0.2914 0.2306   0.1125 -0.3 0.1875 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2914 0.2306   0.1125 -0.2906 0.225   0.1125 -0.0375 0.225   0.1125 -0.1875 0.3 LAYER lightturret_gun
+TRI ld_red 0.1125 -0.0375 0.225   0.1125 -0.0375 0.3   0.1125 -0.1875 0.3 LAYER lightturret_gun
+QUAD ld_red 0.4125 -0.15 0.15   0.4125 -0.15 0.225   0.3375 -0.15 0.225   0.3375 -0.15 0.15 LAYER lightturret_gun
+QUAD ld_red 0.4125 -0.2906 0.15   0.6375 -0.2906 0.15   0.6375 -0.2906 0.225   0.4125 -0.2906 0.225 LAYER lightturret_gun
+QUAD ld_red 0.4125 -0.2906 0.15   0.4125 -0.2906 0.225   0.4125 -0.15 0.225   0.4125 -0.15 0.15 LAYER lightturret_gun
+QUAD ld_red 0.3375 -0.2906 0.15   0.3375 -0.2906 0.225   0.1125 -0.2906 0.225   0.1125 -0.2906 0.15 LAYER lightturret_gun
+QUAD ld_red 0.3375 -0.2906 0.15   0.3375 -0.15 0.15   0.3375 -0.15 0.225   0.3375 -0.2906 0.225 LAYER lightturret_gun
+QUAD ld_red 0.3375 -0.15 0.225   0.4125 -0.15 0.225   0.6375 -0.0375 0.225   0.1125 -0.0375 0.225 LAYER lightturret_gun
+QUAD ld_red 0.1125 -0.2906 0.225   0.3375 -0.2906 0.225   0.3375 -0.15 0.225   0.1125 -0.0375 0.225 LAYER lightturret_gun
+QUAD ld_red 0.4125 -0.15 0.225   0.4125 -0.2906 0.225   0.6375 -0.2906 0.225   0.6375 -0.0375 0.225 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.0375 0.15   0.4125 -0.15 0.15   0.3375 -0.15 0.15   0.1125 -0.0375 0.15 LAYER lightturret_gun
+QUAD ld_red 0.3375 -0.15 0.15   0.3375 -0.2906 0.15   0.1125 -0.2906 0.15   0.1125 -0.0375 0.15 LAYER lightturret_gun
+QUAD ld_red 0.6375 -0.2906 0.15   0.4125 -0.2906 0.15   0.4125 -0.15 0.15   0.6375 -0.0375 0.15 LAYER lightturret_gun
+QUAD ld_dark_gray 0.45 0.525 0.1875   0.45 0.6 0.1875   0.4443 0.6 0.1588   0.4443 0.525 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 0.525 0.1588   0.4443 0.6 0.1588   0.428 0.6 0.1345   0.428 0.525 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 0.525 0.1345   0.428 0.6 0.1345   0.4037 0.6 0.1182   0.4037 0.525 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 0.525 0.1182   0.4037 0.6 0.1182   0.375 0.6 0.1125   0.375 0.525 0.1125 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.525 0.1125   0.375 0.6 0.1125   0.3463 0.6 0.1182   0.3463 0.525 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 0.525 0.1182   0.3463 0.6 0.1182   0.322 0.6 0.1345   0.322 0.525 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 0.525 0.1345   0.322 0.6 0.1345   0.3057 0.6 0.1588   0.3057 0.525 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 0.525 0.1588   0.3057 0.6 0.1588   0.3 0.6 0.1875   0.3 0.525 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3 0.525 0.1875   0.3 0.6 0.1875   0.3057 0.6 0.2162   0.3057 0.525 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 0.525 0.2162   0.3057 0.6 0.2162   0.322 0.6 0.2405   0.322 0.525 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 0.525 0.2405   0.322 0.6 0.2405   0.3463 0.6 0.2568   0.3463 0.525 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 0.525 0.2568   0.3463 0.6 0.2568   0.375 0.6 0.2625   0.375 0.525 0.2625 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.525 0.2625   0.375 0.6 0.2625   0.4037 0.6 0.2568   0.4037 0.525 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 0.525 0.2568   0.4037 0.6 0.2568   0.428 0.6 0.2405   0.428 0.525 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 0.525 0.2405   0.428 0.6 0.2405   0.4443 0.6 0.2162   0.4443 0.525 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 0.525 0.2162   0.4443 0.6 0.2162   0.45 0.6 0.1875   0.45 0.525 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.6 0.0489   0.3319 0.6 0.0836   0.375 0.6 0.075   0.375 0.6 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.6 0.0814   0.2955 0.6 0.108   0.3319 0.6 0.0836   0.3176 0.6 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.6 0.1301   0.2711 0.6 0.1444   0.2955 0.6 0.108   0.2689 0.6 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 0.6 0.1875   0.2625 0.6 0.1875   0.2711 0.6 0.1444   0.2364 0.6 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.6 0.2449   0.2711 0.6 0.2306   0.2625 0.6 0.1875   0.225 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.6 0.2936   0.2955 0.6 0.267   0.2711 0.6 0.2306   0.2364 0.6 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.6 0.3261   0.3319 0.6 0.2914   0.2955 0.6 0.267   0.2689 0.6 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0.3375   0.375 0.6 0.3   0.3319 0.6 0.2914   0.3176 0.6 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.6 0.3261   0.4181 0.6 0.2914   0.375 0.6 0.3   0.375 0.6 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.6 0.2936   0.4545 0.6 0.267   0.4181 0.6 0.2914   0.4324 0.6 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.6 0.2449   0.4789 0.6 0.2306   0.4545 0.6 0.267   0.4811 0.6 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 0.6 0.1875   0.4875 0.6 0.1875   0.4789 0.6 0.2306   0.5136 0.6 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.6 0.1301   0.4789 0.6 0.1444   0.4875 0.6 0.1875   0.525 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.6 0.0814   0.4545 0.6 0.108   0.4789 0.6 0.1444   0.5136 0.6 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.6 0.0489   0.4181 0.6 0.0836   0.4545 0.6 0.108   0.4811 0.6 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0.0375   0.375 0.6 0.075   0.4181 0.6 0.0836   0.4324 0.6 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 0.525 0.0836   0.375 0.525 0.075   0.375 0.525 0.1125   0.3463 0.525 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 0.525 0.108   0.3319 0.525 0.0836   0.3463 0.525 0.1182   0.322 0.525 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 0.525 0.1444   0.2955 0.525 0.108   0.322 0.525 0.1345   0.3057 0.525 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2625 0.525 0.1875   0.2711 0.525 0.1444   0.3057 0.525 0.1588   0.3 0.525 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 0.525 0.2306   0.2625 0.525 0.1875   0.3 0.525 0.1875   0.3057 0.525 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 0.525 0.267   0.2711 0.525 0.2306   0.3057 0.525 0.2162   0.322 0.525 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 0.525 0.2914   0.2955 0.525 0.267   0.322 0.525 0.2405   0.3463 0.525 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.525 0.3   0.3319 0.525 0.2914   0.3463 0.525 0.2568   0.375 0.525 0.2625 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 0.525 0.2914   0.375 0.525 0.3   0.375 0.525 0.2625   0.4037 0.525 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 0.525 0.267   0.4181 0.525 0.2914   0.4037 0.525 0.2568   0.428 0.525 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 0.525 0.2306   0.4545 0.525 0.267   0.428 0.525 0.2405   0.4443 0.525 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4875 0.525 0.1875   0.4789 0.525 0.2306   0.4443 0.525 0.2162   0.45 0.525 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 0.525 0.1444   0.4875 0.525 0.1875   0.45 0.525 0.1875   0.4443 0.525 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 0.525 0.108   0.4789 0.525 0.1444   0.4443 0.525 0.1588   0.428 0.525 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 0.525 0.0836   0.4545 0.525 0.108   0.428 0.525 0.1345   0.4037 0.525 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.525 0.075   0.4181 0.525 0.0836   0.4037 0.525 0.1182   0.375 0.525 0.1125 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6 0.0143   0.3176 0.6 0.0489   0.375 0.6 0.0375   0.375 0.6 0 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6 0.0549   0.2689 0.6 0.0814   0.3176 0.6 0.0489   0.3032 0.6 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6 0.1157   0.2364 0.6 0.1301   0.2689 0.6 0.0814   0.2424 0.6 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 0.6 0.1875   0.225 0.6 0.1875   0.2364 0.6 0.1301   0.2018 0.6 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6 0.2593   0.2364 0.6 0.2449   0.225 0.6 0.1875   0.1875 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6 0.3201   0.2689 0.6 0.2936   0.2364 0.6 0.2449   0.2018 0.6 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6 0.3607   0.3176 0.6 0.3261   0.2689 0.6 0.2936   0.2424 0.6 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0.375   0.375 0.6 0.3375   0.3176 0.6 0.3261   0.3032 0.6 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6 0.3607   0.4324 0.6 0.3261   0.375 0.6 0.3375   0.375 0.6 0.375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6 0.3201   0.4811 0.6 0.2936   0.4324 0.6 0.3261   0.4468 0.6 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6 0.2593   0.5136 0.6 0.2449   0.4811 0.6 0.2936   0.5076 0.6 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 0.6 0.1875   0.525 0.6 0.1875   0.5136 0.6 0.2449   0.5482 0.6 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6 0.1157   0.5136 0.6 0.1301   0.525 0.6 0.1875   0.5625 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6 0.0549   0.4811 0.6 0.0814   0.5136 0.6 0.1301   0.5482 0.6 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6 0.0143   0.4324 0.6 0.0489   0.4811 0.6 0.0814   0.5076 0.6 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0   0.375 0.6 0.0375   0.4324 0.6 0.0489   0.4468 0.6 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.2438 0.0143   0.375 0.2438 0   0.375 0.2438 0.0375   0.3176 0.2438 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.2438 0.0549   0.3032 0.2438 0.0143   0.3176 0.2438 0.0489   0.2689 0.2438 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.2438 0.1157   0.2424 0.2438 0.0549   0.2689 0.2438 0.0814   0.2364 0.2438 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 0.2438 0.1875   0.2018 0.2438 0.1157   0.2364 0.2438 0.1301   0.225 0.2438 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.2438 0.2593   0.1875 0.2438 0.1875   0.225 0.2438 0.1875   0.2364 0.2438 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.2438 0.3201   0.2018 0.2438 0.2593   0.2364 0.2438 0.2449   0.2689 0.2438 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.2438 0.3607   0.2424 0.2438 0.3201   0.2689 0.2438 0.2936   0.3176 0.2438 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.2438 0.375   0.3032 0.2438 0.3607   0.3176 0.2438 0.3261   0.375 0.2438 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.2438 0.3607   0.375 0.2438 0.375   0.375 0.2438 0.3375   0.4324 0.2438 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.2438 0.3201   0.4468 0.2438 0.3607   0.4324 0.2438 0.3261   0.4811 0.2438 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.2438 0.2593   0.5076 0.2438 0.3201   0.4811 0.2438 0.2936   0.5136 0.2438 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 0.2438 0.1875   0.5482 0.2438 0.2593   0.5136 0.2438 0.2449   0.525 0.2438 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.2438 0.1157   0.5625 0.2438 0.1875   0.525 0.2438 0.1875   0.5136 0.2438 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.2438 0.0549   0.5482 0.2438 0.1157   0.5136 0.2438 0.1301   0.4811 0.2438 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.2438 0.0143   0.5076 0.2438 0.0549   0.4811 0.2438 0.0814   0.4324 0.2438 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.2438 0   0.4468 0.2438 0.0143   0.4324 0.2438 0.0489   0.375 0.2438 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 0.15 0.1875   0.5136 0.15 0.1301   0.5136 0.2438 0.1301   0.525 0.2438 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.15 0.1301   0.4811 0.15 0.0814   0.4811 0.2438 0.0814   0.5136 0.2438 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.15 0.0814   0.4324 0.15 0.0489   0.4324 0.2438 0.0489   0.4811 0.2438 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.15 0.0489   0.375 0.15 0.0375   0.375 0.2438 0.0375   0.4324 0.2438 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.15 0.0375   0.3176 0.15 0.0489   0.3176 0.2438 0.0489   0.375 0.2438 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.15 0.0489   0.2689 0.15 0.0814   0.2689 0.2438 0.0814   0.3176 0.2438 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.15 0.0814   0.2364 0.15 0.1301   0.2364 0.2438 0.1301   0.2689 0.2438 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.15 0.1301   0.225 0.15 0.1875   0.225 0.2438 0.1875   0.2364 0.2438 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 0.15 0.1875   0.2364 0.15 0.2449   0.2364 0.2438 0.2449   0.225 0.2438 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.15 0.2449   0.2689 0.15 0.2936   0.2689 0.2438 0.2936   0.2364 0.2438 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.15 0.2936   0.3176 0.15 0.3261   0.3176 0.2438 0.3261   0.2689 0.2438 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.15 0.3261   0.375 0.15 0.3375   0.375 0.2438 0.3375   0.3176 0.2438 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.15 0.3375   0.4324 0.15 0.3261   0.4324 0.2438 0.3261   0.375 0.2438 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.15 0.3261   0.4811 0.15 0.2936   0.4811 0.2438 0.2936   0.4324 0.2438 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.15 0.2936   0.5136 0.15 0.2449   0.5136 0.2438 0.2449   0.4811 0.2438 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.15 0.2449   0.525 0.15 0.1875   0.525 0.2438 0.1875   0.5136 0.2438 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 0.2438 0.1875   0.5482 0.2438 0.1157   0.5482 0.6 0.1157   0.5625 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.2438 0.1157   0.5076 0.2438 0.0549   0.5076 0.6 0.0549   0.5482 0.6 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.2438 0.0549   0.4468 0.2438 0.0143   0.4468 0.6 0.0143   0.5076 0.6 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.2438 0.0143   0.375 0.2438 0   0.375 0.6 0   0.4468 0.6 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.2438 0   0.3032 0.2438 0.0143   0.3032 0.6 0.0143   0.375 0.6 0 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.2438 0.0143   0.2424 0.2438 0.0549   0.2424 0.6 0.0549   0.3032 0.6 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.2438 0.0549   0.2018 0.2438 0.1157   0.2018 0.6 0.1157   0.2424 0.6 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.2438 0.1157   0.1875 0.2438 0.1875   0.1875 0.6 0.1875   0.2018 0.6 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 0.2438 0.1875   0.2018 0.2438 0.2593   0.2018 0.6 0.2593   0.1875 0.6 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.2438 0.2593   0.2424 0.2438 0.3201   0.2424 0.6 0.3201   0.2018 0.6 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.2438 0.3201   0.3032 0.2438 0.3607   0.3032 0.6 0.3607   0.2424 0.6 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.2438 0.3607   0.375 0.2438 0.375   0.375 0.6 0.375   0.3032 0.6 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.2438 0.375   0.4468 0.2438 0.3607   0.4468 0.6 0.3607   0.375 0.6 0.375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.2438 0.3607   0.5076 0.2438 0.3201   0.5076 0.6 0.3201   0.4468 0.6 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.2438 0.3201   0.5482 0.2438 0.2593   0.5482 0.6 0.2593   0.5076 0.6 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.2438 0.2593   0.5625 0.2438 0.1875   0.5625 0.6 0.1875   0.5482 0.6 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.45 0.975 0.1875   0.45 1.05 0.1875   0.4443 1.05 0.1588   0.4443 0.975 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 0.975 0.1588   0.4443 1.05 0.1588   0.428 1.05 0.1345   0.428 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 0.975 0.1345   0.428 1.05 0.1345   0.4037 1.05 0.1182   0.4037 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 0.975 0.1182   0.4037 1.05 0.1182   0.375 1.05 0.1125   0.375 0.975 0.1125 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.975 0.1125   0.375 1.05 0.1125   0.3463 1.05 0.1182   0.3463 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 0.975 0.1182   0.3463 1.05 0.1182   0.322 1.05 0.1345   0.322 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 0.975 0.1345   0.322 1.05 0.1345   0.3057 1.05 0.1588   0.3057 0.975 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 0.975 0.1588   0.3057 1.05 0.1588   0.3 1.05 0.1875   0.3 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3 0.975 0.1875   0.3 1.05 0.1875   0.3057 1.05 0.2162   0.3057 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 0.975 0.2162   0.3057 1.05 0.2162   0.322 1.05 0.2405   0.322 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 0.975 0.2405   0.322 1.05 0.2405   0.3463 1.05 0.2568   0.3463 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 0.975 0.2568   0.3463 1.05 0.2568   0.375 1.05 0.2625   0.375 0.975 0.2625 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.975 0.2625   0.375 1.05 0.2625   0.4037 1.05 0.2568   0.4037 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 0.975 0.2568   0.4037 1.05 0.2568   0.428 1.05 0.2405   0.428 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 0.975 0.2405   0.428 1.05 0.2405   0.4443 1.05 0.2162   0.4443 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 0.975 0.2162   0.4443 1.05 0.2162   0.45 1.05 0.1875   0.45 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 1.05 0.0489   0.3319 1.05 0.0836   0.375 1.05 0.075   0.375 1.05 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 1.05 0.0814   0.2955 1.05 0.108   0.3319 1.05 0.0836   0.3176 1.05 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 1.05 0.1301   0.2711 1.05 0.1444   0.2955 1.05 0.108   0.2689 1.05 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 1.05 0.1875   0.2625 1.05 0.1875   0.2711 1.05 0.1444   0.2364 1.05 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 1.05 0.2449   0.2711 1.05 0.2306   0.2625 1.05 0.1875   0.225 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 1.05 0.2936   0.2955 1.05 0.267   0.2711 1.05 0.2306   0.2364 1.05 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 1.05 0.3261   0.3319 1.05 0.2914   0.2955 1.05 0.267   0.2689 1.05 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 1.05 0.3375   0.375 1.05 0.3   0.3319 1.05 0.2914   0.3176 1.05 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 1.05 0.3261   0.4181 1.05 0.2914   0.375 1.05 0.3   0.375 1.05 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 1.05 0.2936   0.4545 1.05 0.267   0.4181 1.05 0.2914   0.4324 1.05 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 1.05 0.2449   0.4789 1.05 0.2306   0.4545 1.05 0.267   0.4811 1.05 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 1.05 0.1875   0.4875 1.05 0.1875   0.4789 1.05 0.2306   0.5136 1.05 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 1.05 0.1301   0.4789 1.05 0.1444   0.4875 1.05 0.1875   0.525 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 1.05 0.0814   0.4545 1.05 0.108   0.4789 1.05 0.1444   0.5136 1.05 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 1.05 0.0489   0.4181 1.05 0.0836   0.4545 1.05 0.108   0.4811 1.05 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 1.05 0.0375   0.375 1.05 0.075   0.4181 1.05 0.0836   0.4324 1.05 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 0.975 0.0836   0.375 0.975 0.075   0.375 0.975 0.1125   0.3463 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 0.975 0.108   0.3319 0.975 0.0836   0.3463 0.975 0.1182   0.322 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 0.975 0.1444   0.2955 0.975 0.108   0.322 0.975 0.1345   0.3057 0.975 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2625 0.975 0.1875   0.2711 0.975 0.1444   0.3057 0.975 0.1588   0.3 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 0.975 0.2306   0.2625 0.975 0.1875   0.3 0.975 0.1875   0.3057 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 0.975 0.267   0.2711 0.975 0.2306   0.3057 0.975 0.2162   0.322 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 0.975 0.2914   0.2955 0.975 0.267   0.322 0.975 0.2405   0.3463 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.975 0.3   0.3319 0.975 0.2914   0.3463 0.975 0.2568   0.375 0.975 0.2625 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 0.975 0.2914   0.375 0.975 0.3   0.375 0.975 0.2625   0.4037 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 0.975 0.267   0.4181 0.975 0.2914   0.4037 0.975 0.2568   0.428 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 0.975 0.2306   0.4545 0.975 0.267   0.428 0.975 0.2405   0.4443 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4875 0.975 0.1875   0.4789 0.975 0.2306   0.4443 0.975 0.2162   0.45 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 0.975 0.1444   0.4875 0.975 0.1875   0.45 0.975 0.1875   0.4443 0.975 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 0.975 0.108   0.4789 0.975 0.1444   0.4443 0.975 0.1588   0.428 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 0.975 0.0836   0.4545 0.975 0.108   0.428 0.975 0.1345   0.4037 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.975 0.075   0.4181 0.975 0.0836   0.4037 0.975 0.1182   0.375 0.975 0.1125 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 1.05 0.0143   0.3176 1.05 0.0489   0.375 1.05 0.0375   0.375 1.05 0 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 1.05 0.0549   0.2689 1.05 0.0814   0.3176 1.05 0.0489   0.3032 1.05 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 1.05 0.1157   0.2364 1.05 0.1301   0.2689 1.05 0.0814   0.2424 1.05 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 1.05 0.1875   0.225 1.05 0.1875   0.2364 1.05 0.1301   0.2018 1.05 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 1.05 0.2593   0.2364 1.05 0.2449   0.225 1.05 0.1875   0.1875 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 1.05 0.3201   0.2689 1.05 0.2936   0.2364 1.05 0.2449   0.2018 1.05 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 1.05 0.3607   0.3176 1.05 0.3261   0.2689 1.05 0.2936   0.2424 1.05 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 1.05 0.375   0.375 1.05 0.3375   0.3176 1.05 0.3261   0.3032 1.05 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 1.05 0.3607   0.4324 1.05 0.3261   0.375 1.05 0.3375   0.375 1.05 0.375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 1.05 0.3201   0.4811 1.05 0.2936   0.4324 1.05 0.3261   0.4468 1.05 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 1.05 0.2593   0.5136 1.05 0.2449   0.4811 1.05 0.2936   0.5076 1.05 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 1.05 0.1875   0.525 1.05 0.1875   0.5136 1.05 0.2449   0.5482 1.05 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 1.05 0.1157   0.5136 1.05 0.1301   0.525 1.05 0.1875   0.5625 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 1.05 0.0549   0.4811 1.05 0.0814   0.5136 1.05 0.1301   0.5482 1.05 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 1.05 0.0143   0.4324 1.05 0.0489   0.4811 1.05 0.0814   0.5076 1.05 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 1.05 0   0.375 1.05 0.0375   0.4324 1.05 0.0489   0.4468 1.05 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6938 0.0143   0.375 0.6938 0   0.375 0.6938 0.0375   0.3176 0.6938 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6938 0.0549   0.3032 0.6938 0.0143   0.3176 0.6938 0.0489   0.2689 0.6938 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6938 0.1157   0.2424 0.6938 0.0549   0.2689 0.6938 0.0814   0.2364 0.6938 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 0.6938 0.1875   0.2018 0.6938 0.1157   0.2364 0.6938 0.1301   0.225 0.6938 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6938 0.2593   0.1875 0.6938 0.1875   0.225 0.6938 0.1875   0.2364 0.6938 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6938 0.3201   0.2018 0.6938 0.2593   0.2364 0.6938 0.2449   0.2689 0.6938 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6938 0.3607   0.2424 0.6938 0.3201   0.2689 0.6938 0.2936   0.3176 0.6938 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6938 0.375   0.3032 0.6938 0.3607   0.3176 0.6938 0.3261   0.375 0.6938 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6938 0.3607   0.375 0.6938 0.375   0.375 0.6938 0.3375   0.4324 0.6938 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6938 0.3201   0.4468 0.6938 0.3607   0.4324 0.6938 0.3261   0.4811 0.6938 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6938 0.2593   0.5076 0.6938 0.3201   0.4811 0.6938 0.2936   0.5136 0.6938 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 0.6938 0.1875   0.5482 0.6938 0.2593   0.5136 0.6938 0.2449   0.525 0.6938 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6938 0.1157   0.5625 0.6938 0.1875   0.525 0.6938 0.1875   0.5136 0.6938 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6938 0.0549   0.5482 0.6938 0.1157   0.5136 0.6938 0.1301   0.4811 0.6938 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6938 0.0143   0.5076 0.6938 0.0549   0.4811 0.6938 0.0814   0.4324 0.6938 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6938 0   0.4468 0.6938 0.0143   0.4324 0.6938 0.0489   0.375 0.6938 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 0.6 0.1875   0.5136 0.6 0.1301   0.5136 0.6938 0.1301   0.525 0.6938 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.6 0.1301   0.4811 0.6 0.0814   0.4811 0.6938 0.0814   0.5136 0.6938 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.6 0.0814   0.4324 0.6 0.0489   0.4324 0.6938 0.0489   0.4811 0.6938 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.6 0.0489   0.375 0.6 0.0375   0.375 0.6938 0.0375   0.4324 0.6938 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0.0375   0.3176 0.6 0.0489   0.3176 0.6938 0.0489   0.375 0.6938 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.6 0.0489   0.2689 0.6 0.0814   0.2689 0.6938 0.0814   0.3176 0.6938 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.6 0.0814   0.2364 0.6 0.1301   0.2364 0.6938 0.1301   0.2689 0.6938 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.6 0.1301   0.225 0.6 0.1875   0.225 0.6938 0.1875   0.2364 0.6938 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 0.6 0.1875   0.2364 0.6 0.2449   0.2364 0.6938 0.2449   0.225 0.6938 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 0.6 0.2449   0.2689 0.6 0.2936   0.2689 0.6938 0.2936   0.2364 0.6938 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 0.6 0.2936   0.3176 0.6 0.3261   0.3176 0.6938 0.3261   0.2689 0.6938 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 0.6 0.3261   0.375 0.6 0.3375   0.375 0.6938 0.3375   0.3176 0.6938 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6 0.3375   0.4324 0.6 0.3261   0.4324 0.6938 0.3261   0.375 0.6938 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 0.6 0.3261   0.4811 0.6 0.2936   0.4811 0.6938 0.2936   0.4324 0.6938 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 0.6 0.2936   0.5136 0.6 0.2449   0.5136 0.6938 0.2449   0.4811 0.6938 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 0.6 0.2449   0.525 0.6 0.1875   0.525 0.6938 0.1875   0.5136 0.6938 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5625 0.6938 0.1875   0.5482 0.6938 0.1157   0.5482 1.05 0.1157   0.5625 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6938 0.1157   0.5076 0.6938 0.0549   0.5076 1.05 0.0549   0.5482 1.05 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6938 0.0549   0.4468 0.6938 0.0143   0.4468 1.05 0.0143   0.5076 1.05 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6938 0.0143   0.375 0.6938 0   0.375 1.05 0   0.4468 1.05 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6938 0   0.3032 0.6938 0.0143   0.3032 1.05 0.0143   0.375 1.05 0 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6938 0.0143   0.2424 0.6938 0.0549   0.2424 1.05 0.0549   0.3032 1.05 0.0143 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6938 0.0549   0.2018 0.6938 0.1157   0.2018 1.05 0.1157   0.2424 1.05 0.0549 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6938 0.1157   0.1875 0.6938 0.1875   0.1875 1.05 0.1875   0.2018 1.05 0.1157 LAYER lightturret_gun
+QUAD ld_dark_gray 0.1875 0.6938 0.1875   0.2018 0.6938 0.2593   0.2018 1.05 0.2593   0.1875 1.05 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2018 0.6938 0.2593   0.2424 0.6938 0.3201   0.2424 1.05 0.3201   0.2018 1.05 0.2593 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2424 0.6938 0.3201   0.3032 0.6938 0.3607   0.3032 1.05 0.3607   0.2424 1.05 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3032 0.6938 0.3607   0.375 0.6938 0.375   0.375 1.05 0.375   0.3032 1.05 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 0.6938 0.375   0.4468 0.6938 0.3607   0.4468 1.05 0.3607   0.375 1.05 0.375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4468 0.6938 0.3607   0.5076 0.6938 0.3201   0.5076 1.05 0.3201   0.4468 1.05 0.3607 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5076 0.6938 0.3201   0.5482 0.6938 0.2593   0.5482 1.05 0.2593   0.5076 1.05 0.3201 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5482 0.6938 0.2593   0.5625 0.6938 0.1875   0.5625 1.05 0.1875   0.5482 1.05 0.2593 LAYER lightturret_gun
+QUAD ld_black 0.3176 3.15 0.3261   0.375 3.15 0.3375   0.375 3.15 0.3   0.3319 3.15 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.2689 3.15 0.2936   0.3176 3.15 0.3261   0.3319 3.15 0.2914   0.2955 3.15 0.267 LAYER lightturret_gun
+QUAD ld_black 0.2364 3.15 0.2449   0.2689 3.15 0.2936   0.2955 3.15 0.267   0.2711 3.15 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.225 3.15 0.1875   0.2364 3.15 0.2449   0.2711 3.15 0.2306   0.2625 3.15 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2364 3.15 0.1301   0.225 3.15 0.1875   0.2625 3.15 0.1875   0.2711 3.15 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.2689 3.15 0.0814   0.2364 3.15 0.1301   0.2711 3.15 0.1444   0.2955 3.15 0.108 LAYER lightturret_gun
+QUAD ld_black 0.3176 3.15 0.0489   0.2689 3.15 0.0814   0.2955 3.15 0.108   0.3319 3.15 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.375 3.15 0.0375   0.3176 3.15 0.0489   0.3319 3.15 0.0836   0.375 3.15 0.075 LAYER lightturret_gun
+QUAD ld_black 0.4324 3.15 0.0489   0.375 3.15 0.0375   0.375 3.15 0.075   0.4181 3.15 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.4811 3.15 0.0814   0.4324 3.15 0.0489   0.4181 3.15 0.0836   0.4545 3.15 0.108 LAYER lightturret_gun
+QUAD ld_black 0.5136 3.15 0.1301   0.4811 3.15 0.0814   0.4545 3.15 0.108   0.4789 3.15 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.525 3.15 0.1875   0.5136 3.15 0.1301   0.4789 3.15 0.1444   0.4875 3.15 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.5136 3.15 0.2449   0.525 3.15 0.1875   0.4875 3.15 0.1875   0.4789 3.15 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.4811 3.15 0.2936   0.5136 3.15 0.2449   0.4789 3.15 0.2306   0.4545 3.15 0.267 LAYER lightturret_gun
+QUAD ld_black 0.4324 3.15 0.3261   0.4811 3.15 0.2936   0.4545 3.15 0.267   0.4181 3.15 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.375 3.15 0.3375   0.4324 3.15 0.3261   0.4181 3.15 0.2914   0.375 3.15 0.3 LAYER lightturret_gun
+QUAD ld_black 0.525 3.15 0.1875   0.5136 3.15 0.2449   0.5136 3.0563 0.2449   0.525 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.5136 3.15 0.2449   0.4811 3.15 0.2936   0.4811 3.0563 0.2936   0.5136 3.0563 0.2449 LAYER lightturret_gun
+QUAD ld_black 0.4811 3.15 0.2936   0.4324 3.15 0.3261   0.4324 3.0563 0.3261   0.4811 3.0563 0.2936 LAYER lightturret_gun
+QUAD ld_black 0.4324 3.15 0.3261   0.375 3.15 0.3375   0.375 3.0563 0.3375   0.4324 3.0563 0.3261 LAYER lightturret_gun
+QUAD ld_black 0.375 3.15 0.3375   0.3176 3.15 0.3261   0.3176 3.0563 0.3261   0.375 3.0563 0.3375 LAYER lightturret_gun
+QUAD ld_black 0.3176 3.15 0.3261   0.2689 3.15 0.2936   0.2689 3.0563 0.2936   0.3176 3.0563 0.3261 LAYER lightturret_gun
+QUAD ld_black 0.2689 3.15 0.2936   0.2364 3.15 0.2449   0.2364 3.0563 0.2449   0.2689 3.0563 0.2936 LAYER lightturret_gun
+QUAD ld_black 0.2364 3.15 0.2449   0.225 3.15 0.1875   0.225 3.0563 0.1875   0.2364 3.0563 0.2449 LAYER lightturret_gun
+QUAD ld_black 0.225 3.15 0.1875   0.2364 3.15 0.1301   0.2364 3.0563 0.1301   0.225 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2364 3.15 0.1301   0.2689 3.15 0.0814   0.2689 3.0563 0.0814   0.2364 3.0563 0.1301 LAYER lightturret_gun
+QUAD ld_black 0.2689 3.15 0.0814   0.3176 3.15 0.0489   0.3176 3.0563 0.0489   0.2689 3.0563 0.0814 LAYER lightturret_gun
+QUAD ld_black 0.3176 3.15 0.0489   0.375 3.15 0.0375   0.375 3.0563 0.0375   0.3176 3.0563 0.0489 LAYER lightturret_gun
+QUAD ld_black 0.375 3.15 0.0375   0.4324 3.15 0.0489   0.4324 3.0563 0.0489   0.375 3.0563 0.0375 LAYER lightturret_gun
+QUAD ld_black 0.4324 3.15 0.0489   0.4811 3.15 0.0814   0.4811 3.0563 0.0814   0.4324 3.0563 0.0489 LAYER lightturret_gun
+QUAD ld_black 0.4811 3.15 0.0814   0.5136 3.15 0.1301   0.5136 3.0563 0.1301   0.4811 3.0563 0.0814 LAYER lightturret_gun
+QUAD ld_black 0.5136 3.15 0.1301   0.525 3.15 0.1875   0.525 3.0563 0.1875   0.5136 3.0563 0.1301 LAYER lightturret_gun
+QUAD ld_black 0.2625 3.0563 0.1875   0.2625 3.15 0.1875   0.2711 3.15 0.2306   0.2711 3.0563 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.2711 3.0563 0.2306   0.2711 3.15 0.2306   0.2955 3.15 0.267   0.2955 3.0563 0.267 LAYER lightturret_gun
+QUAD ld_black 0.2955 3.0563 0.267   0.2955 3.15 0.267   0.3319 3.15 0.2914   0.3319 3.0563 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.3319 3.0563 0.2914   0.3319 3.15 0.2914   0.375 3.15 0.3   0.375 3.0563 0.3 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0.3   0.375 3.15 0.3   0.4181 3.15 0.2914   0.4181 3.0563 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.4181 3.0563 0.2914   0.4181 3.15 0.2914   0.4545 3.15 0.267   0.4545 3.0563 0.267 LAYER lightturret_gun
+QUAD ld_black 0.4545 3.0563 0.267   0.4545 3.15 0.267   0.4789 3.15 0.2306   0.4789 3.0563 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.4789 3.0563 0.2306   0.4789 3.15 0.2306   0.4875 3.15 0.1875   0.4875 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.4875 3.0563 0.1875   0.4875 3.15 0.1875   0.4789 3.15 0.1444   0.4789 3.0563 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.4789 3.0563 0.1444   0.4789 3.15 0.1444   0.4545 3.15 0.108   0.4545 3.0563 0.108 LAYER lightturret_gun
+QUAD ld_black 0.4545 3.0563 0.108   0.4545 3.15 0.108   0.4181 3.15 0.0836   0.4181 3.0563 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.4181 3.0563 0.0836   0.4181 3.15 0.0836   0.375 3.15 0.075   0.375 3.0563 0.075 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0.075   0.375 3.15 0.075   0.3319 3.15 0.0836   0.3319 3.0563 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.3319 3.0563 0.0836   0.3319 3.15 0.0836   0.2955 3.15 0.108   0.2955 3.0563 0.108 LAYER lightturret_gun
+QUAD ld_black 0.2955 3.0563 0.108   0.2955 3.15 0.108   0.2711 3.15 0.1444   0.2711 3.0563 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.2711 3.0563 0.1444   0.2711 3.15 0.1444   0.2625 3.15 0.1875   0.2625 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.4875 3.0563 0.1875   0.4875 3.0375 0.1875   0.4789 3.0375 0.2306   0.4789 3.0563 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.4789 3.0563 0.2306   0.4789 3.0375 0.2306   0.4545 3.0375 0.267   0.4545 3.0563 0.267 LAYER lightturret_gun
+QUAD ld_black 0.4545 3.0563 0.267   0.4545 3.0375 0.267   0.4181 3.0375 0.2914   0.4181 3.0563 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.4181 3.0563 0.2914   0.4181 3.0375 0.2914   0.375 3.0375 0.3   0.375 3.0563 0.3 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0.3   0.375 3.0375 0.3   0.3319 3.0375 0.2914   0.3319 3.0563 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.3319 3.0563 0.2914   0.3319 3.0375 0.2914   0.2955 3.0375 0.267   0.2955 3.0563 0.267 LAYER lightturret_gun
+QUAD ld_black 0.2955 3.0563 0.267   0.2955 3.0375 0.267   0.2711 3.0375 0.2306   0.2711 3.0563 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.2711 3.0563 0.2306   0.2711 3.0375 0.2306   0.2625 3.0375 0.1875   0.2625 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2625 3.0563 0.1875   0.2625 3.0375 0.1875   0.2711 3.0375 0.1444   0.2711 3.0563 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.2711 3.0563 0.1444   0.2711 3.0375 0.1444   0.2955 3.0375 0.108   0.2955 3.0563 0.108 LAYER lightturret_gun
+QUAD ld_black 0.2955 3.0563 0.108   0.2955 3.0375 0.108   0.3319 3.0375 0.0836   0.3319 3.0563 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.3319 3.0563 0.0836   0.3319 3.0375 0.0836   0.375 3.0375 0.075   0.375 3.0563 0.075 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0.075   0.375 3.0375 0.075   0.4181 3.0375 0.0836   0.4181 3.0563 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.4181 3.0563 0.0836   0.4181 3.0375 0.0836   0.4545 3.0375 0.108   0.4545 3.0563 0.108 LAYER lightturret_gun
+QUAD ld_black 0.4545 3.0563 0.108   0.4545 3.0375 0.108   0.4789 3.0375 0.1444   0.4789 3.0563 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.4789 3.0563 0.1444   0.4789 3.0375 0.1444   0.4875 3.0375 0.1875   0.4875 3.0563 0.1875 LAYER lightturret_gun
+TRI ld_black 0.4789 2.925 0.2306   0.4546 2.925 0.2671   0.4181 2.925 0.2914 LAYER lightturret_gun
+TRI ld_black 0.3319 2.925 0.2914   0.2954 2.925 0.2671   0.2711 2.925 0.2306 LAYER lightturret_gun
+TRI ld_black 0.2711 2.925 0.1444   0.2954 2.925 0.1079   0.3319 2.925 0.0836 LAYER lightturret_gun
+TRI ld_black 0.4181 2.925 0.0836   0.4546 2.925 0.1079   0.4789 2.925 0.1444 LAYER lightturret_gun
+TRI ld_black 0.4789 2.925 0.2306   0.4181 2.925 0.2914   0.4219 2.925 0.2344 LAYER lightturret_gun
+QUAD ld_black 0.4219 2.925 0.2344   0.45 2.925 0.225   0.48 2.925 0.225   0.4789 2.925 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.4125 2.925 0.2625   0.4219 2.925 0.2344   0.4181 2.925 0.2914   0.4125 2.925 0.2925 LAYER lightturret_gun
+TRI ld_black 0.3281 2.925 0.2344   0.3319 2.925 0.2914   0.2711 2.925 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.3281 2.925 0.2344   0.3375 2.925 0.2625   0.3375 2.925 0.2925   0.3319 2.925 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.27 2.925 0.225   0.3 2.925 0.225   0.3281 2.925 0.2344   0.2711 2.925 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.3 2.925 0.15   0.27 2.925 0.15   0.2711 2.925 0.1444   0.3281 2.925 0.1406 LAYER lightturret_gun
+TRI ld_black 0.2711 2.925 0.1444   0.3319 2.925 0.0836   0.3281 2.925 0.1406 LAYER lightturret_gun
+QUAD ld_black 0.3319 2.925 0.0836   0.3375 2.925 0.0825   0.3375 2.925 0.1125   0.3281 2.925 0.1406 LAYER lightturret_gun
+TRI ld_black 0.4181 2.925 0.0836   0.4789 2.925 0.1444   0.4219 2.925 0.1406 LAYER lightturret_gun
+QUAD ld_black 0.4125 2.925 0.0825   0.4181 2.925 0.0836   0.4219 2.925 0.1406   0.4125 2.925 0.1125 LAYER lightturret_gun
+QUAD ld_black 0.45 2.925 0.15   0.4219 2.925 0.1406   0.4789 2.925 0.1444   0.48 2.925 0.15 LAYER lightturret_gun
+TRI ld_black 0.4789 3.0375 0.1444   0.4546 3.0375 0.1079   0.4181 3.0375 0.0836 LAYER lightturret_gun
+TRI ld_black 0.3319 3.0375 0.0836   0.2954 3.0375 0.1079   0.2711 3.0375 0.1444 LAYER lightturret_gun
+TRI ld_black 0.2711 3.0375 0.2306   0.2954 3.0375 0.2671   0.3319 3.0375 0.2914 LAYER lightturret_gun
+TRI ld_black 0.4181 3.0375 0.2914   0.4546 3.0375 0.2671   0.4789 3.0375 0.2306 LAYER lightturret_gun
+TRI ld_black 0.4789 3.0375 0.1444   0.4181 3.0375 0.0836   0.4219 3.0375 0.1406 LAYER lightturret_gun
+QUAD ld_black 0.4219 3.0375 0.1406   0.45 3.0375 0.15   0.48 3.0375 0.15   0.4789 3.0375 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.4125 3.0375 0.1125   0.4219 3.0375 0.1406   0.4181 3.0375 0.0836   0.4125 3.0375 0.0825 LAYER lightturret_gun
+TRI ld_black 0.3281 3.0375 0.1406   0.3319 3.0375 0.0836   0.2711 3.0375 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.3281 3.0375 0.1406   0.3375 3.0375 0.1125   0.3375 3.0375 0.0825   0.3319 3.0375 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.27 3.0375 0.15   0.3 3.0375 0.15   0.3281 3.0375 0.1406   0.2711 3.0375 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.3 3.0375 0.225   0.27 3.0375 0.225   0.2711 3.0375 0.2306   0.3281 3.0375 0.2344 LAYER lightturret_gun
+TRI ld_black 0.2711 3.0375 0.2306   0.3319 3.0375 0.2914   0.3281 3.0375 0.2344 LAYER lightturret_gun
+QUAD ld_black 0.3319 3.0375 0.2914   0.3375 3.0375 0.2925   0.3375 3.0375 0.2625   0.3281 3.0375 0.2344 LAYER lightturret_gun
+TRI ld_black 0.4181 3.0375 0.2914   0.4789 3.0375 0.2306   0.4219 3.0375 0.2344 LAYER lightturret_gun
+QUAD ld_black 0.4125 3.0375 0.2925   0.4181 3.0375 0.2914   0.4219 3.0375 0.2344   0.4125 3.0375 0.2625 LAYER lightturret_gun
+QUAD ld_black 0.45 3.0375 0.225   0.4219 3.0375 0.2344   0.4789 3.0375 0.2306   0.48 3.0375 0.225 LAYER lightturret_gun
+QUAD ld_black 0.4875 3.0375 0.1875   0.4875 2.925 0.1875   0.48 2.925 0.225   0.48 3.0375 0.225 LAYER lightturret_gun
+QUAD ld_black 0.45 3.0375 0.225   0.48 3.0375 0.225   0.48 2.925 0.225   0.45 2.925 0.225 LAYER lightturret_gun
+QUAD ld_black 0.45 3.0375 0.225   0.45 2.925 0.225   0.4219 2.925 0.2344   0.4219 3.0375 0.2344 LAYER lightturret_gun
+QUAD ld_black 0.4219 3.0375 0.2344   0.4219 2.925 0.2344   0.4125 2.925 0.2625   0.4125 3.0375 0.2625 LAYER lightturret_gun
+QUAD ld_black 0.4125 3.0375 0.2625   0.4125 2.925 0.2625   0.4125 2.925 0.2925   0.4125 3.0375 0.2925 LAYER lightturret_gun
+QUAD ld_black 0.4125 2.925 0.2925   0.375 2.925 0.3   0.375 3.0375 0.3   0.4125 3.0375 0.2925 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0375 0.3   0.375 2.925 0.3   0.3375 2.925 0.2925   0.3375 3.0375 0.2925 LAYER lightturret_gun
+QUAD ld_black 0.3375 3.0375 0.2625   0.3375 3.0375 0.2925   0.3375 2.925 0.2925   0.3375 2.925 0.2625 LAYER lightturret_gun
+QUAD ld_black 0.3375 3.0375 0.2625   0.3375 2.925 0.2625   0.3281 2.925 0.2344   0.3281 3.0375 0.2344 LAYER lightturret_gun
+QUAD ld_black 0.3281 3.0375 0.2344   0.3281 2.925 0.2344   0.3 2.925 0.225   0.3 3.0375 0.225 LAYER lightturret_gun
+QUAD ld_black 0.3 3.0375 0.225   0.3 2.925 0.225   0.27 2.925 0.225   0.27 3.0375 0.225 LAYER lightturret_gun
+QUAD ld_black 0.27 3.0375 0.225   0.27 2.925 0.225   0.2625 2.925 0.1875   0.2625 3.0375 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2625 3.0375 0.1875   0.2625 2.925 0.1875   0.27 2.925 0.15   0.27 3.0375 0.15 LAYER lightturret_gun
+QUAD ld_black 0.27 3.0375 0.15   0.27 2.925 0.15   0.3 2.925 0.15   0.3 3.0375 0.15 LAYER lightturret_gun
+QUAD ld_black 0.3 3.0375 0.15   0.3 2.925 0.15   0.3281 2.925 0.1406   0.3281 3.0375 0.1406 LAYER lightturret_gun
+QUAD ld_black 0.3281 3.0375 0.1406   0.3281 2.925 0.1406   0.3375 2.925 0.1125   0.3375 3.0375 0.1125 LAYER lightturret_gun
+QUAD ld_black 0.3375 3.0375 0.1125   0.3375 2.925 0.1125   0.3375 2.925 0.0825   0.3375 3.0375 0.0825 LAYER lightturret_gun
+QUAD ld_black 0.3375 2.925 0.0825   0.375 2.925 0.075   0.375 3.0375 0.075   0.3375 3.0375 0.0825 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0375 0.075   0.375 2.925 0.075   0.4125 2.925 0.0825   0.4125 3.0375 0.0825 LAYER lightturret_gun
+QUAD ld_black 0.4125 3.0375 0.0825   0.4125 2.925 0.0825   0.4125 2.925 0.1125   0.4125 3.0375 0.1125 LAYER lightturret_gun
+QUAD ld_black 0.4125 3.0375 0.1125   0.4125 2.925 0.1125   0.4219 2.925 0.1406   0.4219 3.0375 0.1406 LAYER lightturret_gun
+QUAD ld_black 0.4219 3.0375 0.1406   0.4219 2.925 0.1406   0.45 2.925 0.15   0.45 3.0375 0.15 LAYER lightturret_gun
+QUAD ld_black 0.45 3.0375 0.15   0.45 2.925 0.15   0.48 2.925 0.15   0.48 3.0375 0.15 LAYER lightturret_gun
+QUAD ld_black 0.48 3.0375 0.15   0.48 2.925 0.15   0.4875 2.925 0.1875   0.4875 3.0375 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.45 2.925 0.1875   0.45 2.7 0.1875   0.4443 2.7 0.2162   0.4443 2.925 0.2162 LAYER lightturret_gun
+QUAD ld_black 0.4443 2.925 0.2162   0.4443 2.7 0.2162   0.428 2.7 0.2405   0.428 2.925 0.2405 LAYER lightturret_gun
+QUAD ld_black 0.428 2.925 0.2405   0.428 2.7 0.2405   0.4037 2.7 0.2568   0.4037 2.925 0.2568 LAYER lightturret_gun
+QUAD ld_black 0.4037 2.925 0.2568   0.4037 2.7 0.2568   0.375 2.7 0.2625   0.375 2.925 0.2625 LAYER lightturret_gun
+QUAD ld_black 0.375 2.925 0.2625   0.375 2.7 0.2625   0.3463 2.7 0.2568   0.3463 2.925 0.2568 LAYER lightturret_gun
+QUAD ld_black 0.3463 2.925 0.2568   0.3463 2.7 0.2568   0.322 2.7 0.2405   0.322 2.925 0.2405 LAYER lightturret_gun
+QUAD ld_black 0.322 2.925 0.2405   0.322 2.7 0.2405   0.3057 2.7 0.2162   0.3057 2.925 0.2162 LAYER lightturret_gun
+QUAD ld_black 0.3057 2.925 0.2162   0.3057 2.7 0.2162   0.3 2.7 0.1875   0.3 2.925 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.3 2.925 0.1875   0.3 2.7 0.1875   0.3057 2.7 0.1588   0.3057 2.925 0.1588 LAYER lightturret_gun
+QUAD ld_black 0.3057 2.925 0.1588   0.3057 2.7 0.1588   0.322 2.7 0.1345   0.322 2.925 0.1345 LAYER lightturret_gun
+QUAD ld_black 0.322 2.925 0.1345   0.322 2.7 0.1345   0.3463 2.7 0.1182   0.3463 2.925 0.1182 LAYER lightturret_gun
+QUAD ld_black 0.3463 2.925 0.1182   0.3463 2.7 0.1182   0.375 2.7 0.1125   0.375 2.925 0.1125 LAYER lightturret_gun
+QUAD ld_black 0.375 2.925 0.1125   0.375 2.7 0.1125   0.4037 2.7 0.1182   0.4037 2.925 0.1182 LAYER lightturret_gun
+QUAD ld_black 0.4037 2.925 0.1182   0.4037 2.7 0.1182   0.428 2.7 0.1345   0.428 2.925 0.1345 LAYER lightturret_gun
+QUAD ld_black 0.428 2.925 0.1345   0.428 2.7 0.1345   0.4443 2.7 0.1588   0.4443 2.925 0.1588 LAYER lightturret_gun
+QUAD ld_black 0.4443 2.925 0.1588   0.4443 2.7 0.1588   0.45 2.7 0.1875   0.45 2.925 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.4468 3.0563 0.3607   0.4324 3.0563 0.3261   0.375 3.0563 0.3375   0.375 3.0563 0.375 LAYER lightturret_gun
+QUAD ld_black 0.5076 3.0563 0.3201   0.4811 3.0563 0.2936   0.4324 3.0563 0.3261   0.4468 3.0563 0.3607 LAYER lightturret_gun
+QUAD ld_black 0.5482 3.0563 0.2593   0.5136 3.0563 0.2449   0.4811 3.0563 0.2936   0.5076 3.0563 0.3201 LAYER lightturret_gun
+QUAD ld_black 0.5625 3.0563 0.1875   0.525 3.0563 0.1875   0.5136 3.0563 0.2449   0.5482 3.0563 0.2593 LAYER lightturret_gun
+QUAD ld_black 0.5482 3.0563 0.1157   0.5136 3.0563 0.1301   0.525 3.0563 0.1875   0.5625 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.5076 3.0563 0.0549   0.4811 3.0563 0.0814   0.5136 3.0563 0.1301   0.5482 3.0563 0.1157 LAYER lightturret_gun
+QUAD ld_black 0.4468 3.0563 0.0143   0.4324 3.0563 0.0489   0.4811 3.0563 0.0814   0.5076 3.0563 0.0549 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0   0.375 3.0563 0.0375   0.4324 3.0563 0.0489   0.4468 3.0563 0.0143 LAYER lightturret_gun
+QUAD ld_black 0.3032 3.0563 0.0143   0.3176 3.0563 0.0489   0.375 3.0563 0.0375   0.375 3.0563 0 LAYER lightturret_gun
+QUAD ld_black 0.2424 3.0563 0.0549   0.2689 3.0563 0.0814   0.3176 3.0563 0.0489   0.3032 3.0563 0.0143 LAYER lightturret_gun
+QUAD ld_black 0.2018 3.0563 0.1157   0.2364 3.0563 0.1301   0.2689 3.0563 0.0814   0.2424 3.0563 0.0549 LAYER lightturret_gun
+QUAD ld_black 0.1875 3.0563 0.1875   0.225 3.0563 0.1875   0.2364 3.0563 0.1301   0.2018 3.0563 0.1157 LAYER lightturret_gun
+QUAD ld_black 0.2018 3.0563 0.2593   0.2364 3.0563 0.2449   0.225 3.0563 0.1875   0.1875 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2424 3.0563 0.3201   0.2689 3.0563 0.2936   0.2364 3.0563 0.2449   0.2018 3.0563 0.2593 LAYER lightturret_gun
+QUAD ld_black 0.3032 3.0563 0.3607   0.3176 3.0563 0.3261   0.2689 3.0563 0.2936   0.2424 3.0563 0.3201 LAYER lightturret_gun
+QUAD ld_black 0.375 3.0563 0.375   0.375 3.0563 0.3375   0.3176 3.0563 0.3261   0.3032 3.0563 0.3607 LAYER lightturret_gun
+QUAD ld_black 0.4181 2.925 0.2914   0.4037 2.925 0.2568   0.375 2.925 0.2625   0.375 2.925 0.3 LAYER lightturret_gun
+QUAD ld_black 0.4545 2.925 0.267   0.428 2.925 0.2405   0.4037 2.925 0.2568   0.4181 2.925 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.4789 2.925 0.2306   0.4443 2.925 0.2162   0.428 2.925 0.2405   0.4545 2.925 0.267 LAYER lightturret_gun
+QUAD ld_black 0.4875 2.925 0.1875   0.45 2.925 0.1875   0.4443 2.925 0.2162   0.4789 2.925 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.4789 2.925 0.1444   0.4443 2.925 0.1588   0.45 2.925 0.1875   0.4875 2.925 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.4545 2.925 0.108   0.428 2.925 0.1345   0.4443 2.925 0.1588   0.4789 2.925 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.4181 2.925 0.0836   0.4037 2.925 0.1182   0.428 2.925 0.1345   0.4545 2.925 0.108 LAYER lightturret_gun
+QUAD ld_black 0.375 2.925 0.075   0.375 2.925 0.1125   0.4037 2.925 0.1182   0.4181 2.925 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.3319 2.925 0.0836   0.3463 2.925 0.1182   0.375 2.925 0.1125   0.375 2.925 0.075 LAYER lightturret_gun
+QUAD ld_black 0.2955 2.925 0.108   0.322 2.925 0.1345   0.3463 2.925 0.1182   0.3319 2.925 0.0836 LAYER lightturret_gun
+QUAD ld_black 0.2711 2.925 0.1444   0.3057 2.925 0.1588   0.322 2.925 0.1345   0.2955 2.925 0.108 LAYER lightturret_gun
+QUAD ld_black 0.2625 2.925 0.1875   0.3 2.925 0.1875   0.3057 2.925 0.1588   0.2711 2.925 0.1444 LAYER lightturret_gun
+QUAD ld_black 0.2711 2.925 0.2306   0.3057 2.925 0.2162   0.3 2.925 0.1875   0.2625 2.925 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2955 2.925 0.267   0.322 2.925 0.2405   0.3057 2.925 0.2162   0.2711 2.925 0.2306 LAYER lightturret_gun
+QUAD ld_black 0.3319 2.925 0.2914   0.3463 2.925 0.2568   0.322 2.925 0.2405   0.2955 2.925 0.267 LAYER lightturret_gun
+QUAD ld_black 0.375 2.925 0.3   0.375 2.925 0.2625   0.3463 2.925 0.2568   0.3319 2.925 0.2914 LAYER lightturret_gun
+QUAD ld_black 0.2625 2.7 0.1875   0.2711 2.7 0.2306   0.2364 2.8781 0.2449   0.225 2.8781 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2711 2.7 0.2306   0.2955 2.7 0.267   0.2689 2.8781 0.2936   0.2364 2.8781 0.2449 LAYER lightturret_gun
+QUAD ld_black 0.2955 2.7 0.267   0.3319 2.7 0.2914   0.3176 2.8781 0.3261   0.2689 2.8781 0.2936 LAYER lightturret_gun
+QUAD ld_black 0.3319 2.7 0.2914   0.375 2.7 0.3   0.375 2.8781 0.3375   0.3176 2.8781 0.3261 LAYER lightturret_gun
+QUAD ld_black 0.375 2.7 0.3   0.4181 2.7 0.2914   0.4324 2.8781 0.3261   0.375 2.8781 0.3375 LAYER lightturret_gun
+QUAD ld_black 0.4181 2.7 0.2914   0.4545 2.7 0.267   0.4811 2.8781 0.2936   0.4324 2.8781 0.3261 LAYER lightturret_gun
+QUAD ld_black 0.4545 2.7 0.267   0.4789 2.7 0.2306   0.5136 2.8781 0.2449   0.4811 2.8781 0.2936 LAYER lightturret_gun
+QUAD ld_black 0.4789 2.7 0.2306   0.4875 2.7 0.1875   0.525 2.8781 0.1875   0.5136 2.8781 0.2449 LAYER lightturret_gun
+QUAD ld_black 0.4875 2.7 0.1875   0.4789 2.7 0.1444   0.5136 2.8781 0.1301   0.525 2.8781 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.4789 2.7 0.1444   0.4545 2.7 0.108   0.4811 2.8781 0.0814   0.5136 2.8781 0.1301 LAYER lightturret_gun
+QUAD ld_black 0.4545 2.7 0.108   0.4181 2.7 0.0836   0.4324 2.8781 0.0489   0.4811 2.8781 0.0814 LAYER lightturret_gun
+QUAD ld_black 0.4181 2.7 0.0836   0.375 2.7 0.075   0.375 2.8781 0.0375   0.4324 2.8781 0.0489 LAYER lightturret_gun
+QUAD ld_black 0.375 2.7 0.075   0.3319 2.7 0.0836   0.3176 2.8781 0.0489   0.375 2.8781 0.0375 LAYER lightturret_gun
+QUAD ld_black 0.3319 2.7 0.0836   0.2955 2.7 0.108   0.2689 2.8781 0.0814   0.3176 2.8781 0.0489 LAYER lightturret_gun
+QUAD ld_black 0.2955 2.7 0.108   0.2711 2.7 0.1444   0.2364 2.8781 0.1301   0.2689 2.8781 0.0814 LAYER lightturret_gun
+QUAD ld_black 0.2711 2.7 0.1444   0.2625 2.7 0.1875   0.225 2.8781 0.1875   0.2364 2.8781 0.1301 LAYER lightturret_gun
+QUAD ld_black 0.375 2.8781 0.0375   0.3176 2.8781 0.0489   0.3032 3.0563 0.0143   0.375 3.0563 0 LAYER lightturret_gun
+QUAD ld_black 0.3176 2.8781 0.0489   0.2689 2.8781 0.0814   0.2424 3.0563 0.0549   0.3032 3.0563 0.0143 LAYER lightturret_gun
+QUAD ld_black 0.2689 2.8781 0.0814   0.2364 2.8781 0.1301   0.2018 3.0563 0.1157   0.2424 3.0563 0.0549 LAYER lightturret_gun
+QUAD ld_black 0.2364 2.8781 0.1301   0.225 2.8781 0.1875   0.1875 3.0563 0.1875   0.2018 3.0563 0.1157 LAYER lightturret_gun
+QUAD ld_black 0.225 2.8781 0.1875   0.2364 2.8781 0.2449   0.2018 3.0563 0.2593   0.1875 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.2364 2.8781 0.2449   0.2689 2.8781 0.2936   0.2424 3.0563 0.3201   0.2018 3.0563 0.2593 LAYER lightturret_gun
+QUAD ld_black 0.2689 2.8781 0.2936   0.3176 2.8781 0.3261   0.3032 3.0563 0.3607   0.2424 3.0563 0.3201 LAYER lightturret_gun
+QUAD ld_black 0.3176 2.8781 0.3261   0.375 2.8781 0.3375   0.375 3.0563 0.375   0.3032 3.0563 0.3607 LAYER lightturret_gun
+QUAD ld_black 0.375 2.8781 0.3375   0.4324 2.8781 0.3261   0.4468 3.0563 0.3607   0.375 3.0563 0.375 LAYER lightturret_gun
+QUAD ld_black 0.4324 2.8781 0.3261   0.4811 2.8781 0.2936   0.5076 3.0563 0.3201   0.4468 3.0563 0.3607 LAYER lightturret_gun
+QUAD ld_black 0.4811 2.8781 0.2936   0.5136 2.8781 0.2449   0.5482 3.0563 0.2593   0.5076 3.0563 0.3201 LAYER lightturret_gun
+QUAD ld_black 0.5136 2.8781 0.2449   0.525 2.8781 0.1875   0.5625 3.0563 0.1875   0.5482 3.0563 0.2593 LAYER lightturret_gun
+QUAD ld_black 0.525 2.8781 0.1875   0.5136 2.8781 0.1301   0.5482 3.0563 0.1157   0.5625 3.0563 0.1875 LAYER lightturret_gun
+QUAD ld_black 0.5136 2.8781 0.1301   0.4811 2.8781 0.0814   0.5076 3.0563 0.0549   0.5482 3.0563 0.1157 LAYER lightturret_gun
+QUAD ld_black 0.4811 2.8781 0.0814   0.4324 2.8781 0.0489   0.4468 3.0563 0.0143   0.5076 3.0563 0.0549 LAYER lightturret_gun
+QUAD ld_black 0.4324 2.8781 0.0489   0.375 2.8781 0.0375   0.375 3.0563 0   0.4468 3.0563 0.0143 LAYER lightturret_gun
+TRI ld_dark_gray 0.45 0.975 0.1875   0.4443 0.975 0.2162   0.4443 0.9463 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.9463 0.1875   0.4443 0.975 0.2162   0.4338 0.9421 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.975 0.2162   0.428 0.975 0.2405   0.4338 0.9421 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.4338 0.9421 0.2204   0.428 0.975 0.2405   0.4079 0.9421 0.2463 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.975 0.2405   0.4037 0.975 0.2568   0.4079 0.9421 0.2463 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9421 0.2463   0.4037 0.975 0.2568   0.375 0.9463 0.2568 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.975 0.2568   0.375 0.975 0.2625   0.375 0.9463 0.2568 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.9463 0.1875   0.4338 0.9421 0.2204   0.428 0.922 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.922 0.1875   0.4338 0.9421 0.2204   0.4079 0.9162 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.4338 0.9421 0.2204   0.4079 0.9421 0.2463   0.4079 0.9162 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9162 0.2204   0.4079 0.9421 0.2463   0.375 0.922 0.2405 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9421 0.2463   0.375 0.9463 0.2568   0.375 0.922 0.2405 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.922 0.1875   0.4079 0.9162 0.2204   0.4037 0.9057 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.9057 0.1875   0.4079 0.9162 0.2204   0.375 0.9057 0.2162 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9162 0.2204   0.375 0.922 0.2405   0.375 0.9057 0.2162 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.9057 0.1875   0.375 0.9057 0.2162   0.375 0.9 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.45 0.975 0.1875   0.4443 0.9463 0.1875   0.4443 0.975 0.1588 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.9463 0.1875   0.4338 0.9421 0.1546   0.4443 0.975 0.1588 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.975 0.1588   0.4338 0.9421 0.1546   0.428 0.975 0.1345 LAYER lightturret_gun
+TRI ld_dark_gray 0.4338 0.9421 0.1546   0.4079 0.9421 0.1287   0.428 0.975 0.1345 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.975 0.1345   0.4079 0.9421 0.1287   0.4037 0.975 0.1182 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9421 0.1287   0.375 0.9463 0.1182   0.4037 0.975 0.1182 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.975 0.1182   0.375 0.9463 0.1182   0.375 0.975 0.1125 LAYER lightturret_gun
+TRI ld_dark_gray 0.4443 0.9463 0.1875   0.428 0.922 0.1875   0.4338 0.9421 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.922 0.1875   0.4079 0.9162 0.1546   0.4338 0.9421 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.4338 0.9421 0.1546   0.4079 0.9162 0.1546   0.4079 0.9421 0.1287 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9162 0.1546   0.375 0.922 0.1345   0.4079 0.9421 0.1287 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9421 0.1287   0.375 0.922 0.1345   0.375 0.9463 0.1182 LAYER lightturret_gun
+TRI ld_dark_gray 0.428 0.922 0.1875   0.4037 0.9057 0.1875   0.4079 0.9162 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.9057 0.1875   0.375 0.9057 0.1588   0.4079 0.9162 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.4079 0.9162 0.1546   0.375 0.9057 0.1588   0.375 0.922 0.1345 LAYER lightturret_gun
+TRI ld_dark_gray 0.4037 0.9057 0.1875   0.375 0.9 0.1875   0.375 0.9057 0.1588 LAYER lightturret_gun
+TRI ld_dark_gray 0.3 0.975 0.1875   0.3057 0.9463 0.1875   0.3057 0.975 0.2162 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.9463 0.1875   0.3162 0.9421 0.2204   0.3057 0.975 0.2162 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.975 0.2162   0.3162 0.9421 0.2204   0.322 0.975 0.2405 LAYER lightturret_gun
+TRI ld_dark_gray 0.3162 0.9421 0.2204   0.3421 0.9421 0.2463   0.322 0.975 0.2405 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.975 0.2405   0.3421 0.9421 0.2463   0.3463 0.975 0.2568 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9421 0.2463   0.375 0.9463 0.2568   0.3463 0.975 0.2568 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.975 0.2568   0.375 0.9463 0.2568   0.375 0.975 0.2625 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.9463 0.1875   0.322 0.922 0.1875   0.3162 0.9421 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.922 0.1875   0.3421 0.9162 0.2204   0.3162 0.9421 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.3162 0.9421 0.2204   0.3421 0.9162 0.2204   0.3421 0.9421 0.2463 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9162 0.2204   0.375 0.922 0.2405   0.3421 0.9421 0.2463 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9421 0.2463   0.375 0.922 0.2405   0.375 0.9463 0.2568 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.922 0.1875   0.3463 0.9057 0.1875   0.3421 0.9162 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.9057 0.1875   0.375 0.9057 0.2162   0.3421 0.9162 0.2204 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9162 0.2204   0.375 0.9057 0.2162   0.375 0.922 0.2405 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.9057 0.1875   0.375 0.9 0.1875   0.375 0.9057 0.2162 LAYER lightturret_gun
+TRI ld_dark_gray 0.3 0.975 0.1875   0.3057 0.975 0.1588   0.3057 0.9463 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.9463 0.1875   0.3057 0.975 0.1588   0.3162 0.9421 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.975 0.1588   0.322 0.975 0.1345   0.3162 0.9421 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.3162 0.9421 0.1546   0.322 0.975 0.1345   0.3421 0.9421 0.1287 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.975 0.1345   0.3463 0.975 0.1182   0.3421 0.9421 0.1287 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9421 0.1287   0.3463 0.975 0.1182   0.375 0.9463 0.1182 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.975 0.1182   0.375 0.975 0.1125   0.375 0.9463 0.1182 LAYER lightturret_gun
+TRI ld_dark_gray 0.3057 0.9463 0.1875   0.3162 0.9421 0.1546   0.322 0.922 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.922 0.1875   0.3162 0.9421 0.1546   0.3421 0.9162 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.3162 0.9421 0.1546   0.3421 0.9421 0.1287   0.3421 0.9162 0.1546 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9162 0.1546   0.3421 0.9421 0.1287   0.375 0.922 0.1345 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9421 0.1287   0.375 0.9463 0.1182   0.375 0.922 0.1345 LAYER lightturret_gun
+TRI ld_dark_gray 0.322 0.922 0.1875   0.3421 0.9162 0.1546   0.3463 0.9057 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.9057 0.1875   0.3421 0.9162 0.1546   0.375 0.9057 0.1588 LAYER lightturret_gun
+TRI ld_dark_gray 0.3421 0.9162 0.1546   0.375 0.922 0.1345   0.375 0.9057 0.1588 LAYER lightturret_gun
+TRI ld_dark_gray 0.3463 0.9057 0.1875   0.375 0.9057 0.1588   0.375 0.9 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.625 0.2914   0.375 2.625 0.3   0.375 2.625 0.2438   0.3535 2.625 0.2395 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.625 0.267   0.3319 2.625 0.2914   0.3535 2.625 0.2395   0.3352 2.625 0.2273 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.625 0.2306   0.2955 2.625 0.267   0.3352 2.625 0.2273   0.323 2.625 0.209 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2625 2.625 0.1875   0.2711 2.625 0.2306   0.323 2.625 0.209   0.3188 2.625 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.625 0.1444   0.2625 2.625 0.1875   0.3188 2.625 0.1875   0.323 2.625 0.166 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.625 0.108   0.2711 2.625 0.1444   0.323 2.625 0.166   0.3352 2.625 0.1477 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.625 0.0836   0.2955 2.625 0.108   0.3352 2.625 0.1477   0.3535 2.625 0.1355 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.075   0.3319 2.625 0.0836   0.3535 2.625 0.1355   0.375 2.625 0.1313 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.625 0.0836   0.375 2.625 0.075   0.375 2.625 0.1313   0.3965 2.625 0.1355 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.625 0.108   0.4181 2.625 0.0836   0.3965 2.625 0.1355   0.4148 2.625 0.1477 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.625 0.1444   0.4545 2.625 0.108   0.4148 2.625 0.1477   0.427 2.625 0.166 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4875 2.625 0.1875   0.4789 2.625 0.1444   0.427 2.625 0.166   0.4313 2.625 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.625 0.2306   0.4875 2.625 0.1875   0.4313 2.625 0.1875   0.427 2.625 0.209 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.625 0.267   0.4789 2.625 0.2306   0.427 2.625 0.209   0.4148 2.625 0.2273 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.625 0.2914   0.4545 2.625 0.267   0.4148 2.625 0.2273   0.3965 2.625 0.2395 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.3   0.4181 2.625 0.2914   0.3965 2.625 0.2395   0.375 2.625 0.2438 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.427 2.55 0.209   0.4313 2.55 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.4148 2.55 0.2273   0.427 2.55 0.209 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3965 2.55 0.2395   0.4148 2.55 0.2273 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.375 2.55 0.2438   0.3965 2.55 0.2395 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3535 2.55 0.2395   0.375 2.55 0.2438 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3352 2.55 0.2273   0.3535 2.55 0.2395 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.323 2.55 0.209   0.3352 2.55 0.2273 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3188 2.55 0.1875   0.323 2.55 0.209 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.323 2.55 0.166   0.3188 2.55 0.1875 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3352 2.55 0.1477   0.323 2.55 0.166 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3535 2.55 0.1355   0.3352 2.55 0.1477 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.375 2.55 0.1313   0.3535 2.55 0.1355 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.3965 2.55 0.1355   0.375 2.55 0.1313 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.4148 2.55 0.1477   0.3965 2.55 0.1355 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.427 2.55 0.166   0.4148 2.55 0.1477 LAYER lightturret_gun
+TRI ld_dark_gray 0.375 2.55 0.1875   0.4313 2.55 0.1875   0.427 2.55 0.166 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4313 2.625 0.1875   0.4313 2.55 0.1875   0.427 2.55 0.209   0.427 2.625 0.209 LAYER lightturret_gun
+QUAD ld_dark_gray 0.427 2.625 0.209   0.427 2.55 0.209   0.4148 2.55 0.2273   0.4148 2.625 0.2273 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4148 2.625 0.2273   0.4148 2.55 0.2273   0.3965 2.55 0.2395   0.3965 2.625 0.2395 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3965 2.625 0.2395   0.3965 2.55 0.2395   0.375 2.55 0.2438   0.375 2.625 0.2438 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.2438   0.375 2.55 0.2438   0.3535 2.55 0.2395   0.3535 2.625 0.2395 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3535 2.625 0.2395   0.3535 2.55 0.2395   0.3352 2.55 0.2273   0.3352 2.625 0.2273 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3352 2.625 0.2273   0.3352 2.55 0.2273   0.323 2.55 0.209   0.323 2.625 0.209 LAYER lightturret_gun
+QUAD ld_dark_gray 0.323 2.625 0.209   0.323 2.55 0.209   0.3188 2.55 0.1875   0.3188 2.625 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3188 2.625 0.1875   0.3188 2.55 0.1875   0.323 2.55 0.166   0.323 2.625 0.166 LAYER lightturret_gun
+QUAD ld_dark_gray 0.323 2.625 0.166   0.323 2.55 0.166   0.3352 2.55 0.1477   0.3352 2.625 0.1477 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3352 2.625 0.1477   0.3352 2.55 0.1477   0.3535 2.55 0.1355   0.3535 2.625 0.1355 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3535 2.625 0.1355   0.3535 2.55 0.1355   0.375 2.55 0.1313   0.375 2.625 0.1313 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.1313   0.375 2.55 0.1313   0.3965 2.55 0.1355   0.3965 2.625 0.1355 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3965 2.625 0.1355   0.3965 2.55 0.1355   0.4148 2.55 0.1477   0.4148 2.625 0.1477 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4148 2.625 0.1477   0.4148 2.55 0.1477   0.427 2.55 0.166   0.427 2.625 0.166 LAYER lightturret_gun
+QUAD ld_dark_gray 0.427 2.625 0.166   0.427 2.55 0.166   0.4313 2.55 0.1875   0.4313 2.625 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 2.625 0.1875   0.5136 2.625 0.2449   0.5136 2.55 0.2449   0.525 2.55 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 2.625 0.2449   0.4811 2.625 0.2936   0.4811 2.55 0.2936   0.5136 2.55 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 2.625 0.2936   0.4324 2.625 0.3261   0.4324 2.55 0.3261   0.4811 2.55 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 2.625 0.3261   0.375 2.625 0.3375   0.375 2.55 0.3375   0.4324 2.55 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.3375   0.3176 2.625 0.3261   0.3176 2.55 0.3261   0.375 2.55 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 2.625 0.3261   0.2689 2.625 0.2936   0.2689 2.55 0.2936   0.3176 2.55 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 2.625 0.2936   0.2364 2.625 0.2449   0.2364 2.55 0.2449   0.2689 2.55 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 2.625 0.2449   0.225 2.625 0.1875   0.225 2.55 0.1875   0.2364 2.55 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 2.625 0.1875   0.2364 2.625 0.1301   0.2364 2.55 0.1301   0.225 2.55 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 2.625 0.1301   0.2689 2.625 0.0814   0.2689 2.55 0.0814   0.2364 2.55 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 2.625 0.0814   0.3176 2.625 0.0489   0.3176 2.55 0.0489   0.2689 2.55 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 2.625 0.0489   0.375 2.625 0.0375   0.375 2.55 0.0375   0.3176 2.55 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.625 0.0375   0.4324 2.625 0.0489   0.4324 2.55 0.0489   0.375 2.55 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 2.625 0.0489   0.4811 2.625 0.0814   0.4811 2.55 0.0814   0.4324 2.55 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 2.625 0.0814   0.5136 2.625 0.1301   0.5136 2.55 0.1301   0.4811 2.55 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 2.625 0.1301   0.525 2.625 0.1875   0.525 2.55 0.1875   0.5136 2.55 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 2.55 0.3261   0.3319 2.55 0.2914   0.375 2.55 0.3   0.375 2.55 0.3375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 2.55 0.2936   0.2955 2.55 0.267   0.3319 2.55 0.2914   0.3176 2.55 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 2.55 0.2449   0.2711 2.55 0.2306   0.2955 2.55 0.267   0.2689 2.55 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.225 2.55 0.1875   0.2625 2.55 0.1875   0.2711 2.55 0.2306   0.2364 2.55 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2364 2.55 0.1301   0.2711 2.55 0.1444   0.2625 2.55 0.1875   0.225 2.55 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2689 2.55 0.0814   0.2955 2.55 0.108   0.2711 2.55 0.1444   0.2364 2.55 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3176 2.55 0.0489   0.3319 2.55 0.0836   0.2955 2.55 0.108   0.2689 2.55 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.55 0.0375   0.375 2.55 0.075   0.3319 2.55 0.0836   0.3176 2.55 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 2.55 0.0489   0.4181 2.55 0.0836   0.375 2.55 0.075   0.375 2.55 0.0375 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 2.55 0.0814   0.4545 2.55 0.108   0.4181 2.55 0.0836   0.4324 2.55 0.0489 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 2.55 0.1301   0.4789 2.55 0.1444   0.4545 2.55 0.108   0.4811 2.55 0.0814 LAYER lightturret_gun
+QUAD ld_dark_gray 0.525 2.55 0.1875   0.4875 2.55 0.1875   0.4789 2.55 0.1444   0.5136 2.55 0.1301 LAYER lightturret_gun
+QUAD ld_dark_gray 0.5136 2.55 0.2449   0.4789 2.55 0.2306   0.4875 2.55 0.1875   0.525 2.55 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4811 2.55 0.2936   0.4545 2.55 0.267   0.4789 2.55 0.2306   0.5136 2.55 0.2449 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4324 2.55 0.3261   0.4181 2.55 0.2914   0.4545 2.55 0.267   0.4811 2.55 0.2936 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.55 0.3375   0.375 2.55 0.3   0.4181 2.55 0.2914   0.4324 2.55 0.3261 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4875 2.55 0.1875   0.4789 2.55 0.2306   0.4789 2.475 0.2306   0.4875 2.475 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.55 0.2306   0.4545 2.55 0.267   0.4545 2.475 0.267   0.4789 2.475 0.2306 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.55 0.267   0.4181 2.55 0.2914   0.4181 2.475 0.2914   0.4545 2.475 0.267 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.55 0.2914   0.375 2.55 0.3   0.375 2.475 0.3   0.4181 2.475 0.2914 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.55 0.3   0.3319 2.55 0.2914   0.3319 2.475 0.2914   0.375 2.475 0.3 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.55 0.2914   0.2955 2.55 0.267   0.2955 2.475 0.267   0.3319 2.475 0.2914 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.55 0.267   0.2711 2.55 0.2306   0.2711 2.475 0.2306   0.2955 2.475 0.267 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.55 0.2306   0.2625 2.55 0.1875   0.2625 2.475 0.1875   0.2711 2.475 0.2306 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2625 2.55 0.1875   0.2711 2.55 0.1444   0.2711 2.475 0.1444   0.2625 2.475 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.55 0.1444   0.2955 2.55 0.108   0.2955 2.475 0.108   0.2711 2.475 0.1444 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.55 0.108   0.3319 2.55 0.0836   0.3319 2.475 0.0836   0.2955 2.475 0.108 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.55 0.0836   0.375 2.55 0.075   0.375 2.475 0.075   0.3319 2.475 0.0836 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.55 0.075   0.4181 2.55 0.0836   0.4181 2.475 0.0836   0.375 2.475 0.075 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.55 0.0836   0.4545 2.55 0.108   0.4545 2.475 0.108   0.4181 2.475 0.0836 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.55 0.108   0.4789 2.55 0.1444   0.4789 2.475 0.1444   0.4545 2.475 0.108 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.55 0.1444   0.4875 2.55 0.1875   0.4875 2.475 0.1875   0.4789 2.475 0.1444 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.475 0.2914   0.3463 2.475 0.2568   0.375 2.475 0.2625   0.375 2.475 0.3 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.475 0.267   0.322 2.475 0.2405   0.3463 2.475 0.2568   0.3319 2.475 0.2914 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.475 0.2306   0.3057 2.475 0.2162   0.322 2.475 0.2405   0.2955 2.475 0.267 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2625 2.475 0.1875   0.3 2.475 0.1875   0.3057 2.475 0.2162   0.2711 2.475 0.2306 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2711 2.475 0.1444   0.3057 2.475 0.1588   0.3 2.475 0.1875   0.2625 2.475 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.2955 2.475 0.108   0.322 2.475 0.1345   0.3057 2.475 0.1588   0.2711 2.475 0.1444 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3319 2.475 0.0836   0.3463 2.475 0.1182   0.322 2.475 0.1345   0.2955 2.475 0.108 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.475 0.075   0.375 2.475 0.1125   0.3463 2.475 0.1182   0.3319 2.475 0.0836 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.475 0.0836   0.4037 2.475 0.1182   0.375 2.475 0.1125   0.375 2.475 0.075 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.475 0.108   0.428 2.475 0.1345   0.4037 2.475 0.1182   0.4181 2.475 0.0836 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.475 0.1444   0.4443 2.475 0.1588   0.428 2.475 0.1345   0.4545 2.475 0.108 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4875 2.475 0.1875   0.45 2.475 0.1875   0.4443 2.475 0.1588   0.4789 2.475 0.1444 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4789 2.475 0.2306   0.4443 2.475 0.2162   0.45 2.475 0.1875   0.4875 2.475 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4545 2.475 0.267   0.428 2.475 0.2405   0.4443 2.475 0.2162   0.4789 2.475 0.2306 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4181 2.475 0.2914   0.4037 2.475 0.2568   0.428 2.475 0.2405   0.4545 2.475 0.267 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.475 0.3   0.375 2.475 0.2625   0.4037 2.475 0.2568   0.4181 2.475 0.2914 LAYER lightturret_gun
+QUAD ld_dark_gray 0.45 2.475 0.1875   0.4443 2.475 0.2162   0.4443 0.975 0.2162   0.45 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 2.475 0.2162   0.428 2.475 0.2405   0.428 0.975 0.2405   0.4443 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 2.475 0.2405   0.4037 2.475 0.2568   0.4037 0.975 0.2568   0.428 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 2.475 0.2568   0.375 2.475 0.2625   0.375 0.975 0.2625   0.4037 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.475 0.2625   0.3463 2.475 0.2568   0.3463 0.975 0.2568   0.375 0.975 0.2625 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 2.475 0.2568   0.322 2.475 0.2405   0.322 0.975 0.2405   0.3463 0.975 0.2568 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 2.475 0.2405   0.3057 2.475 0.2162   0.3057 0.975 0.2162   0.322 0.975 0.2405 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 2.475 0.2162   0.3 2.475 0.1875   0.3 0.975 0.1875   0.3057 0.975 0.2162 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3 2.475 0.1875   0.3057 2.475 0.1588   0.3057 0.975 0.1588   0.3 0.975 0.1875 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3057 2.475 0.1588   0.322 2.475 0.1345   0.322 0.975 0.1345   0.3057 0.975 0.1588 LAYER lightturret_gun
+QUAD ld_dark_gray 0.322 2.475 0.1345   0.3463 2.475 0.1182   0.3463 0.975 0.1182   0.322 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.3463 2.475 0.1182   0.375 2.475 0.1125   0.375 0.975 0.1125   0.3463 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.375 2.475 0.1125   0.4037 2.475 0.1182   0.4037 0.975 0.1182   0.375 0.975 0.1125 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4037 2.475 0.1182   0.428 2.475 0.1345   0.428 0.975 0.1345   0.4037 0.975 0.1182 LAYER lightturret_gun
+QUAD ld_dark_gray 0.428 2.475 0.1345   0.4443 2.475 0.1588   0.4443 0.975 0.1588   0.428 0.975 0.1345 LAYER lightturret_gun
+QUAD ld_dark_gray 0.4443 2.475 0.1588   0.45 2.475 0.1875   0.45 0.975 0.1875   0.4443 0.975 0.1588 LAYER lightturret_gun
+

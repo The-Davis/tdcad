@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: PumaMkII.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER pumamkii
+LAYER pumamkii_armor_back_left
+LAYER pumamkii_armor_back_right
+LAYER pumamkii_armor_front
+LAYER pumamkii_armor_side
+LAYER pumamkii_cannon
+LAYER pumamkii_chassis
+LAYER pumamkii_srm
+LAYER pumamkii_tread_a
+LAYER pumamkii_turret
+
+# --- Preserved External Sub-Model References (12) ---
+REF PumaMkII_Tread_A.tdcad POS -3.9375 0 0 LAYER pumamkii_tread_a
+REF PumaMkII_Tread_A.tdcad POS 0 0 0 LAYER pumamkii_tread_a
+REF PumaMkII_Armor_Back_Right.tdcad POS -0.375 -0.0161 -7.5773 ROT -105 0 -180 LAYER pumamkii_armor_back_right
+REF PumaMkII_Armor_Back_Left.tdcad POS 2.25 -0.0161 -7.5773 ROT -105 0 -180 LAYER pumamkii_armor_back_left
+REF PumaMkII_Armor_Front.tdcad POS -2.25 -0.0161 4.5773 ROT 75 0 0 LAYER pumamkii_armor_front
+REF PumaMkII_Armor_Front.tdcad POS 1.125 -0.0161 4.5773 ROT 75 0 0 LAYER pumamkii_armor_front
+REF PumaMkII_Chassis.tdcad POS 0 0 0 LAYER pumamkii_chassis
+REF PumaMkII_Armor_Side.tdcad POS 3.225 1.1625 -3.1875 ROT 90 90 0 LAYER pumamkii_armor_side
+REF PumaMkII_Armor_Side.tdcad POS -2.475 1.1625 0.1875 ROT 90 -90 0 LAYER pumamkii_armor_side
+REF PumaMkII_SRM.tdcad POS 2.25 3.3 -3.9375 LAYER pumamkii_srm
+REF PumaMkII_Turret.tdcad POS -0.1875 2.7 -2.25 LAYER pumamkii_turret
+REF PumaMkII_Cannon.tdcad POS 0.9375 3.75 4.875 ROT -90 0 0 LAYER pumamkii_cannon
+

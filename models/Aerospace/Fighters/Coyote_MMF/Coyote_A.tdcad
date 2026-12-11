@@ -1,0 +1,32 @@
+﻿# Imported from LDraw: Coyote_A.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER coyote_a
+LAYER coyote_body
+LAYER coyote_intake
+LAYER coyote_landinggear_front
+LAYER coyote_landinggear_rear
+LAYER coyote_pilot
+LAYER coyote_tail_bottom_left
+LAYER coyote_tail_bottom_right
+LAYER coyote_tail_top_left
+LAYER coyote_tail_top_right
+LAYER coyote_wing_tip_left
+LAYER coyote_wing_tip_right
+
+# --- Preserved External Sub-Model References (12) ---
+REF Coyote_Intake.tdcad POS -0.75 -0.7875 -2.0625 ROT 0 0 -180 LAYER coyote_intake
+REF Coyote_LandingGear_Front.tdcad POS 0 -0.2625 -0.225 ROT 30 0 0 LAYER coyote_landinggear_front
+REF Coyote_Wing_Tip_Left.tdcad POS 5.7188 -0.375 -4.875 ROT 0 0 -45 LAYER coyote_wing_tip_left
+REF Coyote_LandingGear_Rear.tdcad POS -1.5 -0.0563 -5.4375 ROT 150 0 -180 LAYER coyote_landinggear_rear
+REF Coyote_LandingGear_Rear.tdcad POS 1.125 -0.0563 -5.4375 ROT 30 0 0 LAYER coyote_landinggear_rear
+REF Coyote_Body.tdcad POS 0 0 0 LAYER coyote_body
+REF Coyote_Wing_Tip_Right.tdcad POS -4.65 1.0875 -5.8125 ROT 0 0 45 LAYER coyote_wing_tip_right
+REF Coyote_Pilot.tdcad POS -0.1875 0.15 -2.25 LAYER coyote_pilot
+REF Coyote_Tail_Bottom_Right.tdcad POS -0.5625 1.3313 -6.5625 ROT 0 0 -45 LAYER coyote_tail_bottom_right
+REF Coyote_Tail_Top_Right.tdcad POS -1.9125 2.5875 -7.875 LAYER coyote_tail_top_right
+REF Coyote_Tail_Top_Left.tdcad POS 3.0563 2.5875 -7.875 LAYER coyote_tail_top_left
+REF Coyote_Tail_Bottom_Left.tdcad POS 2.325 3.45 -6.5625 ROT 0 0 45 LAYER coyote_tail_bottom_left
+

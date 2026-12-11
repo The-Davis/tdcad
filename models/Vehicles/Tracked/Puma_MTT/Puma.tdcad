@@ -1,0 +1,23 @@
+﻿# Imported from LDraw: Puma.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER puma
+LAYER puma_armor
+LAYER puma_body
+LAYER puma_cannon
+LAYER puma_srm
+LAYER puma_tread
+LAYER puma_turret
+
+# --- Preserved External Sub-Model References (8) ---
+REF Puma_Armor.tdcad POS -2.6625 0.9375 -4.125 ROT 90 -90 0 LAYER puma_armor
+REF Puma_Armor.tdcad POS 2.2875 0.9375 3.375 ROT 90 90 0 LAYER puma_armor
+REF Puma_Tread.tdcad POS -3.1875 0.9 0.1875 LAYER puma_tread
+REF Puma_Tread.tdcad POS 0 0.9 0.1875 LAYER puma_tread
+REF Puma_Body.tdcad POS 0 0.9 0.1875 LAYER puma_body
+REF Puma_SRM.tdcad POS 1.3125 4.2 -1.125 LAYER puma_srm
+REF Puma_Turret.tdcad POS -0.375 3.6 -1.3125 LAYER puma_turret
+REF Puma_Cannon.tdcad POS 0.375 4.65 5.25 ROT -90 0 0 LAYER puma_cannon
+

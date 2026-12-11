@@ -1,0 +1,127 @@
+﻿# Imported from LDraw: Devlek_Engine_B.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_color_28 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER devlek_engine_b
+
+# --- Sub-model / Layer: devlek_engine_b (2 joined blocks, 114 detail faces) ---
+BOX ld_color_28 POS 0 -0.525 0 SIZE 0.375 0.15 1.125 LAYER devlek_engine_b
+BOX ld_color_28 POS 0 0.075 0.375 SIZE 0.375 0.15 1.125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.075 -0.2625   -0.1125 -0.075 -0.2625   -0.1125 -0.075 -0.4875   0.1125 -0.075 -0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.075 -0.2625   0.1125 -0.45 -0.2625   -0.1125 -0.45 -0.2625   -0.1125 -0.075 -0.2625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.075 -0.4875   0.1125 -0.45 -0.4875   0.1125 -0.45 -0.2625   0.1125 -0.075 -0.2625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.075 -0.4875   -0.1125 -0.45 -0.4875   0.1125 -0.45 -0.4875   0.1125 -0.075 -0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.075 -0.2625   -0.1125 -0.45 -0.2625   -0.1125 -0.45 -0.4875   -0.1125 -0.075 -0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 -0.1875   -0.1125 -0.45 -0.2625   0.1125 -0.45 -0.2625   0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 -0.1875   0.1125 -0.45 -0.2625   0.1125 -0.45 -0.4875   0.1875 -0.45 -0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 -0.5625   0.1125 -0.45 -0.4875   -0.1125 -0.45 -0.4875   -0.1875 -0.45 -0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 -0.5625   -0.1125 -0.45 -0.4875   -0.1125 -0.45 -0.2625   -0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 -0.075 -0.8625   -0.15 -0.375 -0.5625   0.15 -0.375 -0.5625   0.15 -0.075 -0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 -0.075 -0.8625   0.15 -0.075 -0.8625   0.15 0 -0.8625   -0.15 0 -0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 0 -0.1875   -0.1875 -0.075 -0.9375   -0.1875 -0.45 -0.5625   -0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 0 -0.9375   -0.1875 -0.075 -0.9375   -0.1875 0 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 -0.5625   0.1875 -0.075 -0.9375   0.1875 0 -0.1875   0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1875 -0.075 -0.9375   0.1875 0 -0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.075 -0.9375   -0.1875 -0.075 -0.9375   -0.1875 0 -0.9375   0.1875 0 -0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 -0.8625   -0.15 0 -0.5625   -0.15 -0.375 -0.5625   -0.15 -0.075 -0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.375 -0.5625   0.15 0 -0.5625   0.15 0 -0.8625   0.15 -0.075 -0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 -0.5625   0.15 -0.375 -0.5625   -0.15 -0.375 -0.5625   -0.15 0 -0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 -0.5625   -0.15 0 -0.5625   -0.1875 0 -0.1875   0.1875 0 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 -0.8625   0.15 0 -0.5625   0.1875 0 -0.1875   0.1875 0 -0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 -0.8625   0.15 0 -0.8625   0.1875 0 -0.9375   -0.1875 0 -0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 -0.5625   -0.15 0 -0.8625   -0.1875 0 -0.9375   -0.1875 0 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 -0.5625   -0.1875 -0.075 -0.9375   0.1875 -0.075 -0.9375   0.1875 -0.45 -0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.375 -0.1125   0.1125 -0.375 0.1125   -0.1125 -0.375 0.1125   -0.1125 -0.375 -0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.375 -0.1125   0.1125 -0.45 -0.1125   0.1125 -0.45 0.1125   0.1125 -0.375 0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.375 -0.1125   -0.1125 -0.45 -0.1125   0.1125 -0.45 -0.1125   0.1125 -0.375 -0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.375 0.1125   -0.1125 -0.45 0.1125   -0.1125 -0.45 -0.1125   -0.1125 -0.375 -0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.375 0.1125   0.1125 -0.45 0.1125   -0.1125 -0.45 0.1125   -0.1125 -0.375 0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.1875   0.1125 -0.45 0.1125   0.1125 -0.45 -0.1125   0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 -0.1875   0.1125 -0.45 -0.1125   -0.1125 -0.45 -0.1125   -0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 -0.1875   -0.1125 -0.45 -0.1125   -0.1125 -0.45 0.1125   -0.1875 -0.45 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.1875   -0.1125 -0.45 0.1125   0.1125 -0.45 0.1125   0.1875 -0.45 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.1875 0.1125   0.15 -0.2306 0.1039   -0.15 -0.2306 0.1039   -0.15 -0.1875 0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.2306 0.1039   0.15 -0.267 0.0795   -0.15 -0.267 0.0795   -0.15 -0.2306 0.1039 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.267 0.0795   0.15 -0.2914 0.0431   -0.15 -0.2914 0.0431   -0.15 -0.267 0.0795 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.2914 0.0431   0.15 -0.3 0   -0.15 -0.3 0   -0.15 -0.2914 0.0431 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.3 0   0.15 -0.2914 -0.0431   -0.15 -0.2914 -0.0431   -0.15 -0.3 0 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.2914 -0.0431   0.15 -0.267 -0.0795   -0.15 -0.267 -0.0795   -0.15 -0.2914 -0.0431 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.267 -0.0795   0.15 -0.2306 -0.1039   -0.15 -0.2306 -0.1039   -0.15 -0.267 -0.0795 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.2306 -0.1039   0.15 -0.1875 -0.1125   -0.15 -0.1875 -0.1125   -0.15 -0.2306 -0.1039 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.1875 -0.1125   0.15 -0.1444 -0.1039   -0.15 -0.1444 -0.1039   -0.15 -0.1875 -0.1125 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.1444 -0.1039   0.15 -0.108 -0.0795   -0.15 -0.108 -0.0795   -0.15 -0.1444 -0.1039 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.108 -0.0795   0.15 -0.0836 -0.0431   -0.15 -0.0836 -0.0431   -0.15 -0.108 -0.0795 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.0836 -0.0431   0.15 -0.075 0   -0.15 -0.075 0   -0.15 -0.0836 -0.0431 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.075 0   0.15 -0.0836 0.0431   -0.15 -0.0836 0.0431   -0.15 -0.075 0 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.0836 0.0431   0.15 -0.108 0.0795   -0.15 -0.108 0.0795   -0.15 -0.0836 0.0431 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.108 0.0795   0.15 -0.1444 0.1039   -0.15 -0.1444 0.1039   -0.15 -0.108 0.0795 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.1444 0.1039   0.15 -0.1875 0.1125   -0.15 -0.1875 0.1125   -0.15 -0.1444 0.1039 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.2449 0.1386   0.1875 -0.1875 0.15   0.1875 -0.3375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.2936 0.1061   0.1875 -0.2449 0.1386   0.1875 -0.3375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.3261 0.0574   0.1875 -0.2936 0.1061   0.1875 -0.3375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.3375 0   0.1875 -0.3261 0.0574   0.1875 -0.3375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.3261 -0.0574   0.1875 -0.3375 0   0.1875 -0.3375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.2936 -0.1061   0.1875 -0.3261 -0.0574   0.1875 -0.3375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.2449 -0.1386   0.1875 -0.2936 -0.1061   0.1875 -0.3375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.1875 -0.15   0.1875 -0.2449 -0.1386   0.1875 -0.3375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.1301 -0.1386   0.1875 -0.1875 -0.15   0.1875 -0.0375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.0814 -0.1061   0.1875 -0.1301 -0.1386   0.1875 -0.0375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.0489 -0.0574   0.1875 -0.0814 -0.1061   0.1875 -0.0375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.0375 0   0.1875 -0.0489 -0.0574   0.1875 -0.0375 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.0489 0.0574   0.1875 -0.0375 0   0.1875 -0.0375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.0814 0.1061   0.1875 -0.0489 0.0574   0.1875 -0.0375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.1301 0.1386   0.1875 -0.0814 0.1061   0.1875 -0.0375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 -0.1875 0.15   0.1875 -0.1301 0.1386   0.1875 -0.0375 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.2449 0.1386   -0.1875 -0.3375 0.15   -0.1875 -0.1875 0.15 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.2936 0.1061   -0.1875 -0.3375 0.15   -0.1875 -0.2449 0.1386 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.3261 0.0574   -0.1875 -0.3375 0.15   -0.1875 -0.2936 0.1061 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.3375 0   -0.1875 -0.3375 0.15   -0.1875 -0.3261 0.0574 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.3261 -0.0574   -0.1875 -0.3375 -0.15   -0.1875 -0.3375 0 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.2936 -0.1061   -0.1875 -0.3375 -0.15   -0.1875 -0.3261 -0.0574 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.2449 -0.1386   -0.1875 -0.3375 -0.15   -0.1875 -0.2936 -0.1061 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.1875 -0.15   -0.1875 -0.3375 -0.15   -0.1875 -0.2449 -0.1386 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.1301 -0.1386   -0.1875 -0.0375 -0.15   -0.1875 -0.1875 -0.15 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.0814 -0.1061   -0.1875 -0.0375 -0.15   -0.1875 -0.1301 -0.1386 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.0489 -0.0574   -0.1875 -0.0375 -0.15   -0.1875 -0.0814 -0.1061 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.0375 0   -0.1875 -0.0375 -0.15   -0.1875 -0.0489 -0.0574 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.0489 0.0574   -0.1875 -0.0375 0.15   -0.1875 -0.0375 0 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.0814 0.1061   -0.1875 -0.0375 0.15   -0.1875 -0.0489 0.0574 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.1301 0.1386   -0.1875 -0.0375 0.15   -0.1875 -0.0814 0.1061 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 -0.1875 0.15   -0.1875 -0.0375 0.15   -0.1875 -0.1301 0.1386 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.1875   0.1875 -0.45 -0.1875   0.1875 -0.3375 -0.15   0.1875 -0.3375 0.15 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 0 0.1875   0.1875 -0.0375 0.15   0.1875 -0.0375 -0.15   0.1875 0 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.1875   0.1875 -0.3375 0.15   0.1875 -0.0375 0.15   0.1875 0 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 -0.1875   0.1875 0 -0.1875   0.1875 -0.0375 -0.15   0.1875 -0.3375 -0.15 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.1875   -0.1875 -0.3375 0.15   -0.1875 -0.3375 -0.15   -0.1875 -0.45 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 0 0.1875   -0.1875 0 -0.1875   -0.1875 -0.0375 -0.15   -0.1875 -0.0375 0.15 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.1875   -0.1875 0 0.1875   -0.1875 -0.0375 0.15   -0.1875 -0.3375 0.15 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 -0.1875   -0.1875 -0.3375 -0.15   -0.1875 -0.0375 -0.15   -0.1875 0 -0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 0 -0.1875   -0.1875 0 -0.1875   -0.1875 0 0.1875   0.1875 0 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.075 0.2625   0.1125 -0.075 0.2625   0.1125 -0.075 0.4875   -0.1125 -0.075 0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.075 0.2625   -0.1125 -0.45 0.2625   0.1125 -0.45 0.2625   0.1125 -0.075 0.2625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1125 -0.075 0.4875   -0.1125 -0.45 0.4875   -0.1125 -0.45 0.2625   -0.1125 -0.075 0.2625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.075 0.4875   0.1125 -0.45 0.4875   -0.1125 -0.45 0.4875   -0.1125 -0.075 0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1125 -0.075 0.2625   0.1125 -0.45 0.2625   0.1125 -0.45 0.4875   0.1125 -0.075 0.4875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.1875   0.1125 -0.45 0.2625   -0.1125 -0.45 0.2625   -0.1875 -0.45 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.1875   -0.1125 -0.45 0.2625   -0.1125 -0.45 0.4875   -0.1875 -0.45 0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.5625   -0.1125 -0.45 0.4875   0.1125 -0.45 0.4875   0.1875 -0.45 0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.5625   0.1125 -0.45 0.4875   0.1125 -0.45 0.2625   0.1875 -0.45 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.075 0.8625   0.15 -0.375 0.5625   -0.15 -0.375 0.5625   -0.15 -0.075 0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 -0.075 0.8625   -0.15 -0.075 0.8625   -0.15 0 0.8625   0.15 0 0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 0 0.1875   0.1875 -0.075 0.9375   0.1875 -0.45 0.5625   0.1875 -0.45 0.1875 LAYER devlek_engine_b
+TRI ld_dark_gray 0.1875 0 0.9375   0.1875 -0.075 0.9375   0.1875 0 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.45 0.5625   -0.1875 -0.075 0.9375   -0.1875 0 0.1875   -0.1875 -0.45 0.1875 LAYER devlek_engine_b
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1875 -0.075 0.9375   -0.1875 0 0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.1875 -0.075 0.9375   0.1875 -0.075 0.9375   0.1875 0 0.9375   -0.1875 0 0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 0.8625   0.15 0 0.5625   0.15 -0.375 0.5625   0.15 -0.075 0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 -0.375 0.5625   -0.15 0 0.5625   -0.15 0 0.8625   -0.15 -0.075 0.8625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 0.5625   -0.15 -0.375 0.5625   0.15 -0.375 0.5625   0.15 0 0.5625 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 0.5625   0.15 0 0.5625   0.1875 0 0.1875   -0.1875 0 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray -0.15 0 0.8625   -0.15 0 0.5625   -0.1875 0 0.1875   -0.1875 0 0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 0.8625   -0.15 0 0.8625   -0.1875 0 0.9375   0.1875 0 0.9375 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.15 0 0.5625   0.15 0 0.8625   0.1875 0 0.9375   0.1875 0 0.1875 LAYER devlek_engine_b
+QUAD ld_dark_gray 0.1875 -0.45 0.5625   0.1875 -0.075 0.9375   -0.1875 -0.075 0.9375   -0.1875 -0.45 0.5625 LAYER devlek_engine_b
+
