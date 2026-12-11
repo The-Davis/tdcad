@@ -11,30 +11,25 @@ LAYER valkyrie_intake
 LAYER valkyrie_landinggear_front
 LAYER valkyrie_landinggear_rear
 LAYER valkyrie_pilot
-LAYER valkyrie_tail_bottom_left
-LAYER valkyrie_tail_bottom_right
-LAYER valkyrie_tail_top_left
-LAYER valkyrie_tail_top_right
-LAYER valkyrie_wing_tip_left
-LAYER valkyrie_wing_tip_right
+LAYER valkyrie_tail_left
+LAYER valkyrie_tail_right
+LAYER valkyrie_weapons
 
 # --- Preserved External Sub-Model References (18) ---
 REF Valkyrie_Intake.tdcad POS -0.75 -0.7875 -2.0625 ROT 0 0 -180 LAYER valkyrie_intake
-REF Valkyrie_Hound.tdcad POS -5.9813 -0.525 -4.9688 LAYER valkyrie_hound
-REF Valkyrie_Hound.tdcad POS 5.5875 -0.5063 -4.9875 LAYER valkyrie_hound
-REF Valkyrie_Apocalypse.tdcad POS -3.375 1.35 -4.725 LAYER valkyrie_apocalypse
-REF Valkyrie_Apocalypse.tdcad POS 1.5 1.35 -4.725 LAYER valkyrie_apocalypse
-REF Valkyrie_Wing_Tip_Left.tdcad POS 5.7188 -0.375 -4.875 ROT 0 0 -45 LAYER valkyrie_wing_tip_left
-REF Valkyrie_Hound.tdcad POS -3.75 -0.15 -4.2375 LAYER valkyrie_hound
-REF Valkyrie_Hound.tdcad POS 3.375 -0.15 -4.2375 LAYER valkyrie_hound
+REF "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad" POS -6.0325 -0.39 -4.92 LAYER valkyrie_hound
+REF "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad" POS 5.6575 -0.39 -4.92 LAYER valkyrie_hound
+REF Valkyrie_Apocalypse_Modernized.tdcad POS -2.6275 -0.26 -4.25 LAYER valkyrie_apocalypse
+REF Valkyrie_Apocalypse_Modernized.tdcad POS 2.2525 -0.26 -4.25 LAYER valkyrie_apocalypse
+REF "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad" POS -3.75 0.08 -4.35 LAYER valkyrie_hound
+REF "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad" POS 3.375 0.08 -4.35 LAYER valkyrie_hound
 REF Valkyrie_LandingGear_Front.tdcad POS 0 0.375 -0.4125 ROT -45 0 0 LAYER valkyrie_landinggear_front
 REF Valkyrie_LandingGear_Rear.tdcad POS -1.5 0.2625 -5.625 ROT 90 0 -180 LAYER valkyrie_landinggear_rear
 REF Valkyrie_LandingGear_Rear.tdcad POS 1.125 0.2625 -5.625 ROT 90 0 0 LAYER valkyrie_landinggear_rear
-REF Valkyrie_Body.tdcad POS 0 0 0 LAYER valkyrie_body
-REF Valkyrie_Wing_Tip_Right.tdcad POS -4.6313 1.0875 -5.8125 ROT 0 0 45 LAYER valkyrie_wing_tip_right
-REF Valkyrie_Pilot.tdcad POS -0.1875 0.15 -2.25 LAYER valkyrie_pilot
-REF Valkyrie_Tail_Bottom_Right.tdcad POS -0.5625 1.3313 -6.5625 ROT 0 0 -45 LAYER valkyrie_tail_bottom_right
-REF Valkyrie_Tail_Top_Right.tdcad POS -1.9125 2.5875 -7.875 LAYER valkyrie_tail_top_right
-REF Valkyrie_Tail_Top_Left.tdcad POS 3.0563 2.5875 -7.875 LAYER valkyrie_tail_top_left
-REF Valkyrie_Tail_Bottom_Left.tdcad POS 2.325 3.45 -6.5625 ROT 0 0 45 LAYER valkyrie_tail_bottom_left
+REF Valkyrie_Body_Modernized.tdcad POS -0.1875 0 0 LAYER valkyrie_body
+REF "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad" POS -0.1875 0.62 -2.02 SCALE 1.15 1.15 1.15 LAYER valkyrie_pilot
+REF Valkyrie_Tail_Right_Modernized.tdcad POS -1.0675 1.56 -6.85 LAYER valkyrie_tail_right
+REF Valkyrie_Tail_Left_Modernized.tdcad POS 0.6925 1.56 -6.85 LAYER valkyrie_tail_left
+REF "../../Weapons/IS_WingMediumLaser.tdcad" POS 0.0225 0.16 1.48 SCALE 0.54 0.54 0.54 LAYER valkyrie_weapons
+REF "../../Weapons/IS_WingMediumLaser.tdcad" POS -0.3975 0.16 1.48 SCALE 0.54 0.54 0.54 LAYER valkyrie_weapons
 

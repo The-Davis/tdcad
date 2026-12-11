@@ -1134,6 +1134,195 @@ public class LDrawInteropTests
     }
 
     [Fact]
+    public void ValkyrieTailBuilder_ProducesTwoSleekGullWingTailsReplacingFourLegoSegments()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_valkyrie_tails_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = ValkyrieTailBuilder.BuildStandaloneTails(tempDir);
+            Assert.Equal(2, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.LeftTailPath));
+            Assert.True(File.Exists(rep.RightTailPath));
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[] { "valkyrie_tail_upper_sage.png", "valkyrie_tail_lower_olive.png" })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Valkyrie tail texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            foreach (string tailPath in new[] { rep.LeftTailPath, rep.RightTailPath })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(tailPath), tailPath);
+                Assert.Empty(doc.Diagnostics);
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 250, $"Expected streamlined gull-wing mesh (>250 tris), got {scene.Triangles.Count}");
+                Assert.True(scene.TotalBounds.Size.X > 2.1, $"Expected wide gull-wing span (>2.1 m), got {scene.TotalBounds.Size.X:F3}");
+                Assert.True(scene.TotalBounds.Size.Y > 0.9, $"Expected gull dihedral rise (>0.9 m), got {scene.TotalBounds.Size.Y:F3}");
+                Assert.Equal("textures/valkyrie_tail_upper_sage.png", scene.Materials["vt_upper_sage"].TexturePath);
+                Assert.Equal("textures/valkyrie_tail_lower_olive.png", scene.Materials["vt_lower_olive"].TexturePath);
+            }
+
+            // Verify both repository Valkyrie root models replaced the 4 legacy LEGO tail REFs with the 2 modernized gull-wing tails.
+            string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
+            string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+            foreach (string rootName in new[] { "Valkyrie.tdcad", "Valkyrie with Landing Gear down.tdcad" })
+            {
+                string rootPath = Path.Combine(valkDir, rootName);
+                var rootDoc = TdcadParser.Parse(File.ReadAllText(rootPath), rootPath);
+                Assert.Empty(rootDoc.Diagnostics);
+                var refTargets = rootDoc.Lines.Select(l => l.Element).OfType<RefElement>().Select(r => r.Target).ToList();
+                Assert.Contains(ValkyrieTailBuilder.LeftTailFileName, refTargets);
+                Assert.Contains(ValkyrieTailBuilder.RightTailFileName, refTargets);
+                Assert.DoesNotContain("Valkyrie_Tail_Bottom_Left.tdcad", refTargets);
+                Assert.DoesNotContain("Valkyrie_Tail_Bottom_Right.tdcad", refTargets);
+                Assert.DoesNotContain("Valkyrie_Tail_Top_Left.tdcad", refTargets);
+                Assert.DoesNotContain("Valkyrie_Tail_Top_Right.tdcad", refTargets);
+            }
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void ValkyrieBodyBuilder_ProducesAerodynamicGullWingBodySlidingCanopyAndGen5Nozzles()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_valkyrie_body_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = ValkyrieBodyBuilder.BuildStandaloneBody(tempDir);
+            Assert.Equal(8, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.BodyFlightPath));
+            Assert.True(File.Exists(rep.BodyParkedPath));
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "valkyrie_body_armor_sage.png",
+                "valkyrie_body_belly_olive.png",
+                "valkyrie_wing_upper_sage.png",
+                "valkyrie_wing_lower_olive.png",
+                "valkyrie_cockpit_avionics.png",
+                "valkyrie_gear_bay_interior.png",
+                "valkyrie_nozzle_metal.png",
+                "valkyrie_nozzle_core_glow.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Valkyrie body texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            foreach (string bodyPath in new[] { rep.BodyFlightPath, rep.BodyParkedPath })
+            {
+                var doc = TdcadParser.Parse(File.ReadAllText(bodyPath), bodyPath);
+                Assert.Empty(doc.Diagnostics);
+                Assert.True(doc.Submodels.ContainsKey("valkyrie_canopy"));
+                Assert.True(doc.Submodels.ContainsKey("valkyrie_nose_door_L"));
+                Assert.True(doc.Submodels.ContainsKey("valkyrie_nose_door_R"));
+                Assert.True(doc.Submodels.ContainsKey("valkyrie_main_door_L"));
+                Assert.True(doc.Submodels.ContainsKey("valkyrie_main_door_R"));
+
+                var scene = SceneBuilder.Build(doc);
+                Assert.True(scene.Triangles.Count > 1500, $"Expected streamlined body+wings mesh (>1500 tris), got {scene.Triangles.Count}");
+                Assert.True(scene.TotalBounds.Size.X > 11.4, $"Expected integrated gull-wing span (>11.4 m), got {scene.TotalBounds.Size.X:F3}");
+                Assert.Contains(scene.Points, p => p.Name == "valkyrie_exhaust_L");
+                Assert.Contains(scene.Points, p => p.Name == "valkyrie_exhaust_R");
+                Assert.Contains(scene.Points, p => p.Name == "valkyrie_canopy_closed");
+                Assert.Contains(scene.Points, p => p.Name == "valkyrie_canopy_open");
+            }
+
+            var flightDoc = TdcadParser.Parse(File.ReadAllText(rep.BodyFlightPath), rep.BodyFlightPath);
+            var parkedDoc = TdcadParser.Parse(File.ReadAllText(rep.BodyParkedPath), rep.BodyParkedPath);
+            var flightCanopyRef = flightDoc.Lines.Select(l => l.Element).OfType<RefElement>().Single(r => r.Target == "#valkyrie_canopy");
+            var parkedCanopyRef = parkedDoc.Lines.Select(l => l.Element).OfType<RefElement>().Single(r => r.Target == "#valkyrie_canopy");
+            Assert.True(parkedCanopyRef.Position.Z > flightCanopyRef.Position.Z + 0.8);
+
+            // Verify repository root models reference modernized body variants + IS nose lasers instead of legacy Body/Wing_Tip
+            string repoRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
+            string valkDir = Path.Combine(repoRoot, "models", "Aircraft", "F-9 Carrier Fighter - Valkyrie");
+
+            var rootFlight = TdcadParser.Parse(File.ReadAllText(Path.Combine(valkDir, "Valkyrie.tdcad")), Path.Combine(valkDir, "Valkyrie.tdcad"));
+            Assert.Empty(rootFlight.Diagnostics);
+            var flightRefs = rootFlight.Lines.Select(l => l.Element).OfType<RefElement>().Select(r => r.Target).ToList();
+            Assert.Contains(ValkyrieBodyBuilder.BodyFlightFileName, flightRefs);
+            Assert.Equal(2, flightRefs.Count(t => t == "../../Weapons/IS_WingMediumLaser.tdcad"));
+            Assert.Equal(4, flightRefs.Count(t => t == "../F-16 Piranha Superiority Fighter/Piranha_Hound_Modernized.tdcad"));
+            Assert.Equal(2, flightRefs.Count(t => t == ValkyrieApocalypseBuilder.ApocalypseFileName));
+            Assert.Single(flightRefs, t => t == "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
+            Assert.DoesNotContain("Valkyrie_Body.tdcad", flightRefs);
+            Assert.DoesNotContain("Valkyrie_Wing_Tip_Left.tdcad", flightRefs);
+            Assert.DoesNotContain("Valkyrie_Wing_Tip_Right.tdcad", flightRefs);
+            Assert.DoesNotContain("Valkyrie_Hound.tdcad", flightRefs);
+            Assert.DoesNotContain("Valkyrie_Apocalypse.tdcad", flightRefs);
+            Assert.DoesNotContain("Valkyrie_Pilot.tdcad", flightRefs);
+
+            var rootParked = TdcadParser.Parse(File.ReadAllText(Path.Combine(valkDir, "Valkyrie with Landing Gear down.tdcad")), Path.Combine(valkDir, "Valkyrie with Landing Gear down.tdcad"));
+            Assert.Empty(rootParked.Diagnostics);
+            var parkedRefs = rootParked.Lines.Select(l => l.Element).OfType<RefElement>().Select(r => r.Target).ToList();
+            Assert.Contains(ValkyrieBodyBuilder.BodyParkedFileName, parkedRefs);
+            Assert.Equal(2, parkedRefs.Count(t => t == "../../Weapons/IS_WingMediumLaser.tdcad"));
+            Assert.Single(parkedRefs, t => t == "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad");
+            Assert.DoesNotContain("Valkyrie_Body.tdcad", parkedRefs);
+            Assert.DoesNotContain("Valkyrie_Wing_Tip_Left.tdcad", parkedRefs);
+            Assert.DoesNotContain("Valkyrie_Wing_Tip_Right.tdcad", parkedRefs);
+            Assert.DoesNotContain("Valkyrie_Pilot.tdcad", parkedRefs);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
+    public void ValkyrieApocalypseBuilder_ProducesHeroNuclearSpaceTorpedoWithZeroDiagnostics()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_valkyrie_apocalypse_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            var rep = ValkyrieApocalypseBuilder.BuildStandaloneApocalypse(tempDir);
+            Assert.Equal(4, rep.TextureFilesGenerated);
+            Assert.True(File.Exists(rep.TorpedoPath));
+
+            byte[] pngSig = [137, 80, 78, 71, 13, 10, 26, 10];
+            foreach (string tex in new[]
+            {
+                "apocalypse_body_plating.png",
+                "apocalypse_warhead_nose.png",
+                "apocalypse_fin_titanium.png",
+                "apocalypse_nozzle_glow.png"
+            })
+            {
+                string p = Path.Combine(rep.TexturesDirectory, tex);
+                Assert.True(File.Exists(p), $"Expected Apocalypse texture {tex}");
+                byte[] bytes = File.ReadAllBytes(p);
+                Assert.True(bytes.Length > 4096);
+                Assert.Equal(pngSig, bytes.Take(8).ToArray());
+            }
+
+            var doc = TdcadParser.Parse(File.ReadAllText(rep.TorpedoPath), rep.TorpedoPath);
+            Assert.Empty(doc.Diagnostics);
+            var scene = SceneBuilder.Build(doc);
+            Assert.True(scene.Triangles.Count > 400, $"Expected high-detail space torpedo mesh (>400 tris), got {scene.Triangles.Count}");
+            Assert.InRange(scene.TotalBounds.Size.Z, 3.80, 3.98);
+            Assert.Contains(scene.Points, p => p.Name == "apocalypse_exhaust");
+            Assert.Contains(scene.Points, p => p.Name == "apocalypse_nose");
+            Assert.Contains(scene.Points, p => p.Name == "apocalypse_pylon_mount");
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir)) Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [Fact]
     public void PartisanGunBuilder_ProducesHighResUrbanCamoArticulatedPodsWithZeroDiagnostics()
     {
         string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_partisan_guns_" + Guid.NewGuid().ToString("N"));

@@ -8,25 +8,20 @@ LAYER valkyrie_intake
 LAYER valkyrie_landinggear_front
 LAYER valkyrie_landinggear_rear
 LAYER valkyrie_pilot
-LAYER valkyrie_tail_bottom_left
-LAYER valkyrie_tail_bottom_right
-LAYER valkyrie_tail_top_left
-LAYER valkyrie_tail_top_right
-LAYER valkyrie_wing_tip_left
-LAYER valkyrie_wing_tip_right
+LAYER valkyrie_tail_left
+LAYER valkyrie_tail_right
+LAYER valkyrie_weapons
 LAYER valkyrie_with_landing_gear_down
 
 # --- Preserved External Sub-Model References (12) ---
 REF Valkyrie_Intake.tdcad POS -0.75 -0.7875 -2.0625 ROT 0 0 -180 LAYER valkyrie_intake
 REF Valkyrie_LandingGear_Front.tdcad POS 0 -0.2625 -0.225 ROT 30 0 0 LAYER valkyrie_landinggear_front
-REF Valkyrie_Wing_Tip_Left.tdcad POS 5.7188 -0.375 -4.875 ROT 0 0 -45 LAYER valkyrie_wing_tip_left
 REF Valkyrie_LandingGear_Rear.tdcad POS -1.5 -0.0563 -5.4375 ROT 150 0 -180 LAYER valkyrie_landinggear_rear
 REF Valkyrie_LandingGear_Rear.tdcad POS 1.125 -0.0563 -5.4375 ROT 30 0 0 LAYER valkyrie_landinggear_rear
-REF Valkyrie_Body.tdcad POS 0 0 0 LAYER valkyrie_body
-REF Valkyrie_Wing_Tip_Right.tdcad POS -4.65 1.0875 -5.8125 ROT 0 0 45 LAYER valkyrie_wing_tip_right
-REF Valkyrie_Pilot.tdcad POS -0.1875 0.15 -2.25 LAYER valkyrie_pilot
-REF Valkyrie_Tail_Bottom_Right.tdcad POS -0.5625 1.3313 -6.5625 ROT 0 0 -45 LAYER valkyrie_tail_bottom_right
-REF Valkyrie_Tail_Top_Right.tdcad POS -1.9125 2.5875 -7.875 LAYER valkyrie_tail_top_right
-REF Valkyrie_Tail_Top_Left.tdcad POS 3.0563 2.5875 -7.875 LAYER valkyrie_tail_top_left
-REF Valkyrie_Tail_Bottom_Left.tdcad POS 2.325 3.45 -6.5625 ROT 0 0 45 LAYER valkyrie_tail_bottom_left
+REF Valkyrie_Body_Parked.tdcad POS -0.1875 0 0 LAYER valkyrie_body
+REF "../../Characters/HRE Fighter Pilot/HREFighterPilot_Seated.tdcad" POS -0.1875 0.62 -2.02 SCALE 1.15 1.15 1.15 LAYER valkyrie_pilot
+REF Valkyrie_Tail_Right_Modernized.tdcad POS -1.0675 1.56 -6.85 LAYER valkyrie_tail_right
+REF Valkyrie_Tail_Left_Modernized.tdcad POS 0.6925 1.56 -6.85 LAYER valkyrie_tail_left
+REF "../../Weapons/IS_WingMediumLaser.tdcad" POS 0.0225 0.16 1.48 SCALE 0.54 0.54 0.54 LAYER valkyrie_weapons
+REF "../../Weapons/IS_WingMediumLaser.tdcad" POS -0.3975 0.16 1.48 SCALE 0.54 0.54 0.54 LAYER valkyrie_weapons
 

@@ -2960,6 +2960,559 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    /// <summary>
+    /// Generates Avenger-faction aerospace textures matching the F-16 Piranha palette for the modernized
+    /// F-9 Valkyrie gull-wing tailfins (<c>valkyrie_tail_upper_sage.png</c> and <c>valkyrie_tail_lower_olive.png</c>).
+    /// </summary>
+    public static void GenerateValkyrieTailTextures(string texturesDirectory)
+    {
+        Directory.CreateDirectory(texturesDirectory);
+        GenerateValkyrieTailSkinPng(Path.Combine(texturesDirectory, "valkyrie_tail_upper_sage.png"), 512, 512, upperSurface: true);
+        GenerateValkyrieTailSkinPng(Path.Combine(texturesDirectory, "valkyrie_tail_lower_olive.png"), 512, 512, upperSurface: false);
+    }
+
+    private static void GenerateValkyrieTailSkinPng(string path, int w, int h, bool upperSurface)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = tip (OpenGL V=1), 1 = root (OpenGL V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // 0 = Leading Edge, 1 = Trailing Edge
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                double delta = (Hash2(px + (upperSurface ? 11 : 53), py + (upperSurface ? 23 : 67)) % 13) - 6;
+                double grain = (Hash2(x / 2, y / 4) % 7) - 3;
+
+                // Base Avenger composite armor: sage-green upper surface, darker olive-drab ventral underside
+                double r = (upperSurface ? 144 : 88) + delta + grain;
+                double g = (upperSurface ? 162 : 106) + delta + grain;
+                double b = (upperSurface ? 144 : 82) + delta + grain;
+
+                // Subtle airflow streak darkening aft of chord panel seams
+                double streak = ((Hash2(x / 3, py + (upperSurface ? 0 : 17)) % 100) < 16) ? -7.0 * (1.0 - lx / 128.0) : 0.0;
+                r += streak; g += streak; b += streak;
+
+                // Articulated rudder / elevon control surface zone (aft 28% chord, xNorm > 0.72)
+                if (xNorm > 0.72)
+                {
+                    r = (upperSurface ? 112 : 70) + delta * 0.6 + grain;
+                    g = (upperSurface ? 130 : 86) + delta * 0.6 + grain;
+                    b = (upperSurface ? 110 : 66) + delta * 0.6 + grain;
+                    if (xNorm < 0.736) { r -= 40; g -= 40; b -= 40; } // crisp actuator hinge gap
+                }
+
+                // Gull-bend structural rib seam around mid-span (yNorm ~ 0.56) where dihedral flattens into horizontal tip
+                if (yNorm >= 0.545 && yNorm <= 0.575 && xNorm > 0.11)
+                {
+                    r -= 22; g -= 22; b -= 22;
+                }
+
+                // Avenger ochre-gold tactical squadron tip flash band (upper strong, lower subtle pinstripe repeat)
+                double flashStart = upperSurface ? 0.11 : 0.12;
+                double flashEnd = upperSurface ? 0.23 : 0.19;
+                if (yNorm >= flashStart && yNorm <= flashEnd && xNorm > 0.11)
+                {
+                    if (yNorm < flashStart + 0.014 || yNorm > flashEnd - 0.014)
+                    {
+                        r = 52; g = 60; b = 48; // dark-olive pin-stripe border
+                    }
+                    else
+                    {
+                        r = (upperSurface ? 204 : 182) + grain;
+                        g = (upperSurface ? 154 : 138) + grain;
+                        b = (upperSurface ? 36 : 34) + grain;
+                    }
+                }
+                else if (upperSurface && yNorm >= 0.27 && yNorm <= 0.34 && xNorm > 0.16 && xNorm < 0.68)
+                {
+                    // Secondary olive carrier-wing ID bar below tip flash
+                    r = 78 + grain; g = 96 + grain; b = 72 + grain;
+                }
+                else if (!upperSurface && yNorm >= 0.38 && yNorm <= 0.45 && xNorm > 0.24 && xNorm < 0.64)
+                {
+                    // Underside hydraulic service hatch panel + subtle amber warning tick
+                    if (lx < 4 || ly < 4) { r = 46; g = 52; b = 46; }
+                    else if (yNorm <= 0.405 && xNorm < 0.34) { r = 186; g = 62; b = 38; }
+                }
+
+                // Supersonic dark gunmetal leading-edge erosion cuff (xNorm < 0.12)
+                if (xNorm < 0.12)
+                {
+                    r = 60 + grain; g = 66 + grain; b = 72 + grain;
+                    if (xNorm > 0.106) { r -= 26; g -= 26; b -= 26; }
+                }
+
+                // 128px composite panel seams & flush countersunk rivets
+                if (lx < 2 || ly < 2) { r -= 30; g -= 30; b -= 30; }
+                else if (lx == 2 || ly == 2) { r += 10; g += 10; b += 10; }
+                else if ((lx == 9 && ly % 16 == 8) || (ly == 9 && lx % 16 == 8)) { r -= 18; g -= 18; b -= 18; }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates all 8 textures for the modernized F-9 Valkyrie hull, gull-wing main wings, cockpit avionics,
+    /// internal wheel bays, and gen-5 variable-thrust closed-throat nozzles in the Avenger-faction Piranha palette.
+    /// </summary>
+    public static void GenerateValkyrieBodyTextures(string texturesDirectory)
+    {
+        Directory.CreateDirectory(texturesDirectory);
+        GeneratePiranhaBodyArmorSagePng(Path.Combine(texturesDirectory, "valkyrie_body_armor_sage.png"), 1024, 1024);
+        GeneratePiranhaBodyBellyOlivePng(Path.Combine(texturesDirectory, "valkyrie_body_belly_olive.png"), 1024, 1024);
+        GeneratePiranhaCockpitAvionicsPng(Path.Combine(texturesDirectory, "valkyrie_cockpit_avionics.png"), 512, 512);
+        GenerateValkyrieWingSkinPng(Path.Combine(texturesDirectory, "valkyrie_wing_upper_sage.png"), 512, 512, upperSurface: true);
+        GenerateValkyrieWingSkinPng(Path.Combine(texturesDirectory, "valkyrie_wing_lower_olive.png"), 512, 512, upperSurface: false);
+        GenerateValkyrieGearBayInteriorPng(Path.Combine(texturesDirectory, "valkyrie_gear_bay_interior.png"), 512, 512);
+        GenerateValkyrieNozzleMetalPng(Path.Combine(texturesDirectory, "valkyrie_nozzle_metal.png"), 512, 512);
+        GenerateValkyrieNozzleCoreGlowPng(Path.Combine(texturesDirectory, "valkyrie_nozzle_core_glow.png"), 512, 512);
+    }
+
+    private static void GenerateValkyrieWingSkinPng(string path, int w, int h, bool upperSurface)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = wingtip (OpenGL V=1), 1 = root (OpenGL V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // 0 = leading edge, 1 = trailing edge
+                int px = x / 128;
+                int py = y / 128;
+                int lx = x % 128;
+                int ly = y % 128;
+                double delta = (Hash2(px + (upperSurface ? 31 : 79), py + (upperSurface ? 13 : 47)) % 13) - 6;
+                double grain = (Hash2(x / 2, y / 4) % 7) - 3;
+
+                double r = (upperSurface ? 142 : 86) + delta + grain;
+                double g = (upperSurface ? 160 : 104) + delta + grain;
+                double b = (upperSurface ? 142 : 80) + delta + grain;
+
+                // Airflow grime streaks aft of chord seams
+                double streak = ((Hash2(x / 3, py + (upperSurface ? 5 : 29)) % 100) < 16) ? -7.0 * (1.0 - lx / 128.0) : 0.0;
+                r += streak; g += streak; b += streak;
+
+                // Articulated aileron / flaperon trailing zone (xNorm > 0.74)
+                if (xNorm > 0.74)
+                {
+                    r = (upperSurface ? 114 : 72) + delta * 0.6 + grain;
+                    g = (upperSurface ? 132 : 88) + delta * 0.6 + grain;
+                    b = (upperSurface ? 112 : 68) + delta * 0.6 + grain;
+                    if (xNorm < 0.756) { r -= 40; g -= 40; b -= 40; }
+                }
+
+                // Gull-crest structural rib seam around yNorm ~ 0.64 (OpenGL V ~ 0.36)
+                if (yNorm >= 0.625 && yNorm <= 0.652 && xNorm > 0.11)
+                {
+                    r -= 22; g -= 22; b -= 22;
+                }
+
+                // Avenger ochre-gold tactical wing flash stripe near outer gull elbow
+                double fStart = upperSurface ? 0.22 : 0.23;
+                double fEnd = upperSurface ? 0.34 : 0.30;
+                if (yNorm >= fStart && yNorm <= fEnd && xNorm > 0.11)
+                {
+                    if (yNorm < fStart + 0.015 || yNorm > fEnd - 0.015)
+                    {
+                        r = 52; g = 60; b = 48;
+                    }
+                    else
+                    {
+                        r = (upperSurface ? 204 : 180) + grain;
+                        g = (upperSurface ? 154 : 136) + grain;
+                        b = (upperSurface ? 36 : 34) + grain;
+                    }
+                }
+                else if (upperSurface && yNorm >= 0.42 && yNorm <= 0.50 && xNorm > 0.18 && xNorm < 0.66)
+                {
+                    // Dark olive tactical squadron wing bar
+                    r = 76 + grain; g = 94 + grain; b = 70 + grain;
+                }
+                else if (!upperSurface && px is 1 or 2 && py >= 1 && py <= 2 && lx >= 26 && lx <= 102 && ly >= 26 && ly <= 102)
+                {
+                    // Underside ordnance/pylon service access hatch outline
+                    if (lx is 26 or 27 or 101 or 102 || ly is 26 or 27 or 101 or 102) { r -= 26; g -= 26; b -= 26; }
+                }
+
+                // Dark gunmetal supersonic leading edge strip
+                if (xNorm < 0.115)
+                {
+                    r = 60 + grain; g = 66 + grain; b = 72 + grain;
+                    if (xNorm > 0.102) { r -= 26; g -= 26; b -= 26; }
+                }
+
+                // Panel joints & rivets
+                if (lx < 2 || ly < 2) { r -= 30; g -= 30; b -= 30; }
+                else if (lx == 2 || ly == 2) { r += 10; g += 10; b += 10; }
+                else if ((lx == 9 && ly % 16 == 8) || (ly == 9 && lx % 16 == 8)) { r -= 18; g -= 18; b -= 18; }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateValkyrieGearBayInteriorPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+                // Chromate off-white / pale zinc aircraft bay primer
+                double r = 216 + grain;
+                double g = 218 + grain;
+                double b = 198 + grain;
+
+                // Transverse structural bulkheads every 64 px
+                int rib = y % 64;
+                if (rib < 6) { r -= 42; g -= 42; b -= 38; }
+                else if (rib is >= 6 and < 10) { r -= 16; g -= 16; b -= 14; }
+
+                // Longitudinal hydraulic manifolds (red/amber + bare steel conduit lines)
+                if (x >= 112 && x <= 122) { r = 178 + grain; g = 52; b = 42; }
+                else if (x >= 134 && x <= 142) { r = 196 + grain; g = 148; b = 38; }
+                else if (x >= 364 && x <= 376) { r = 132 + grain; g = 138 + grain; b = 144 + grain; }
+
+                // Lightened bay recesses between stringers
+                int bayCell = x % 128;
+                if (bayCell < 3 || bayCell > 124) { r -= 34; g -= 34; b -= 30; }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateValkyrieNozzleMetalPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = exit rim, 1 = forward collar
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // circumferential petal phase
+                double grain = (Hash2(x, y / 2) % 7) - 3;
+                double streak = (Hash2(x / 2, y / 10) % 9) - 4;
+
+                // Stepped slate-gunmetal / tempered titanium exhaust plating
+                double r = 74 + grain + streak * 0.6;
+                double g = 78 + grain + streak * 0.5;
+                double b = 86 + grain + streak * 0.4;
+
+                // Subtle thermal heat tint toward nozzle exit rim
+                if (yNorm < 0.35)
+                {
+                    double heat = (0.35 - yNorm) / 0.35;
+                    r += 22 * heat; g += 8 * heat; b -= 10 * heat;
+                }
+
+                // 12 thrust-vectoring overlap petal seams around circumference + mechanical latch bands
+                double petalPos = (xNorm * 12.0) % 1.0;
+                if (petalPos < 0.06 || petalPos > 0.94)
+                {
+                    r -= 30; g -= 30; b -= 30;
+                }
+                else if (petalPos < 0.14)
+                {
+                    r += 14; g += 14; b += 16;
+                }
+
+                // Circumferential mechanical vector-ring joints
+                if (System.Math.Abs(yNorm - 0.34) < 0.014 || System.Math.Abs(yNorm - 0.68) < 0.014)
+                {
+                    r -= 32; g -= 32; b -= 32;
+                }
+                else if (yNorm > 0.46 && yNorm < 0.56 && petalPos > 0.35 && petalPos < 0.65)
+                {
+                    // Mechanical actuator latch block highlight
+                    r = 122 + grain; g = 128 + grain; b = 136 + grain;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateValkyrieNozzleCoreGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        double maxR = w * 0.49;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                double r, g, b;
+                if (rad >= 0.96)
+                {
+                    r = 34; g = 24; b = 26;
+                }
+                else if (rad < 0.46)
+                {
+                    // Incandescent cream-white / warm pale gold inner thrust core (matching reference center glow)
+                    double t = rad / 0.46;
+                    r = 255;
+                    g = 246 - 48 * t * t;
+                    b = 205 - 110 * t;
+                }
+                else
+                {
+                    // Smooth glowing crimson-red / orange-red variable-thrust chamber surround
+                    double t = (rad - 0.46) / 0.50;
+                    double petalFacet = 0.90 + 0.10 * System.Math.Cos(ang * 12.0);
+                    r = (242 - 115 * t * t) * petalFacet;
+                    g = (118 * (1.0 - t * 0.85)) * petalFacet;
+                    b = (48 * (1.0 - t * 0.90)) * petalFacet;
+
+                    // Crisp subtle radial petal ribs on the inner crimson shroud
+                    double segPhase = System.Math.Abs(System.Math.Sin(ang * 6.0));
+                    if (rad > 0.52 && rad < 0.92 && segPhase < 0.035)
+                    {
+                        r *= 0.65; g *= 0.52; b *= 0.48;
+                    }
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    /// <summary>
+    /// Generates 4 high-contrast textures for the modernized F-9 Valkyrie hero nuclear space torpedo
+    /// (<c>apocalypse_body_plating.png</c>, <c>apocalypse_warhead_nose.png</c>, <c>apocalypse_fin_titanium.png</c>,
+    /// and <c>apocalypse_nozzle_glow.png</c>).
+    /// </summary>
+    public static void GenerateValkyrieApocalypseTextures(string texturesDirectory)
+    {
+        Directory.CreateDirectory(texturesDirectory);
+        GenerateApocalypseBodyPlatingPng(Path.Combine(texturesDirectory, "apocalypse_body_plating.png"), 1024, 512);
+        GenerateApocalypseWarheadNosePng(Path.Combine(texturesDirectory, "apocalypse_warhead_nose.png"), 512, 512);
+        GenerateApocalypseFinTitaniumPng(Path.Combine(texturesDirectory, "apocalypse_fin_titanium.png"), 512, 512);
+        GenerateApocalypseNozzleGlowPng(Path.Combine(texturesDirectory, "apocalypse_nozzle_glow.png"), 512, 512);
+    }
+
+    private static void GenerateApocalypseBodyPlatingPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = forward warhead shoulder (V=1), 1 = aft booster flange (V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w;
+                int px = x / 128;
+                int py = y / 64;
+                int lx = x % 128;
+                int ly = y % 64;
+                double delta = (Hash2(px + 29, py + 53) % 11) - 5;
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+
+                // Matte charcoal-graphite stealth warhead hull
+                double r = 44 + delta + grain;
+                double g = 48 + delta + grain;
+                double b = 56 + delta + grain;
+
+                // Procedurally drawn nuclear radiation trefoil emblems around warhead collar (4 copies, yNorm 0.08..0.22)
+                if (yNorm >= 0.08 && yNorm <= 0.22)
+                {
+                    double cellX = ((xNorm * 4.0) % 1.0) - 0.5;
+                    double cellY = (yNorm - 0.15) / 0.07; // normalized [-1..+1] vertically
+                    double dist = System.Math.Sqrt(cellX * cellX * 3.2 + cellY * cellY);
+                    if (dist < 0.72)
+                    {
+                        double ang = System.Math.Atan2(cellY, cellX * 1.8);
+                        if (dist < 0.16)
+                        {
+                            r = 236; g = 182; b = 26; // center amber nucleus
+                        }
+                        else if (dist > 0.23 && dist < 0.62)
+                        {
+                            // 3 radial 60-deg trefoil blades
+                            double deg = ((ang * 180.0 / System.Math.PI) + 360.0) % 120.0;
+                            if (deg >= 28.0 && deg <= 88.0)
+                            {
+                                r = 236; g = 182; b = 26;
+                            }
+                        }
+                    }
+                }
+
+                // Bold amber-yellow & black diagonal nuclear hazard chevron band (yNorm 0.24..0.34)
+                if (yNorm >= 0.24 && yNorm <= 0.34)
+                {
+                    if (yNorm < 0.252 || yNorm > 0.328)
+                    {
+                        r = 24; g = 24; b = 26;
+                    }
+                    else
+                    {
+                        double chev = ((xNorm * 18.0 + (yNorm - 0.24) * 14.0) % 1.0);
+                        if (chev < 0.52)
+                        {
+                            r = 238 + grain; g = 184 + grain; b = 24;
+                        }
+                        else
+                        {
+                            r = 22 + grain; g = 24 + grain; b = 28;
+                        }
+                    }
+                }
+
+                // High-yield armed crimson tactical band (yNorm 0.36..0.41)
+                if (yNorm >= 0.36 && yNorm <= 0.41)
+                {
+                    r = 196 + grain; g = 40 + grain; b = 34;
+                    if (yNorm < 0.368 || yNorm > 0.402) { r = 28; g = 26; b = 28; }
+                }
+
+                // Burnt-copper fusion booster induction band near aft section (yNorm 0.72..0.85)
+                if (yNorm >= 0.72 && yNorm <= 0.85)
+                {
+                    r = 166 + grain; g = 96 + grain; b = 52;
+                    if (yNorm < 0.732 || yNorm > 0.838) { r = 36; g = 34; b = 36; }
+                }
+
+                // Crisp panel joints & flush fasteners
+                if (lx < 2 || ly < 2) { r -= 20; g -= 20; b -= 20; }
+                else if (lx == 2 || ly == 2) { r += 8; g += 8; b += 8; }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateApocalypseWarheadNosePng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = spike tip (V=1), 1 = collar base (V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x, y / 2) % 7) - 3;
+                // Satin pearl-titanium ballistic ceramic nose shroud
+                double r = 216 + grain;
+                double g = 222 + grain;
+                double b = 230 + grain;
+
+                if (yNorm < 0.16)
+                {
+                    // Dark hardened armor-piercing tungsten nose tip
+                    r = 56 + grain; g = 60 + grain; b = 68 + grain;
+                    if (yNorm > 0.145) { r = 224; g = 172; b = 28; } // crisp gold sensor collar trim
+                }
+                else if (yNorm > 0.86)
+                {
+                    // Aft Titanium Collar Ring band
+                    r = 110 + grain; g = 118 + grain; b = 128 + grain;
+                    if (yNorm < 0.875) { r -= 32; g -= 32; b -= 32; }
+                }
+                else if ((y % 64) < 2 || (x % 128) < 2)
+                {
+                    r -= 24; g -= 24; b -= 24;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateApocalypseFinTitaniumPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double yNorm = y / (double)h; // 0 = fin tip (V=1), 1 = root (V=0)
+            for (int x = 0; x < w; x++)
+            {
+                double xNorm = x / (double)w; // 0 = leading edge, 1 = trailing edge
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+
+                // Brushed dark titanium blade
+                double r = 96 + grain;
+                double g = 104 + grain;
+                double b = 116 + grain;
+
+                // Hazard-amber tactical fin tip stripe
+                if (yNorm < 0.15)
+                {
+                    r = 228 + grain; g = 172 + grain; b = 26;
+                    if (yNorm > 0.132) { r = 30; g = 32; b = 36; }
+                }
+
+                // Supersonic dark gunmetal leading edge cuff
+                if (xNorm < 0.15)
+                {
+                    r = 48 + grain; g = 52 + grain; b = 58 + grain;
+                    if (xNorm > 0.132) { r -= 18; g -= 18; b -= 18; }
+                }
+
+                if ((x % 128) < 2 || (y % 128) < 2) { r -= 24; g -= 24; b -= 24; }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateApocalypseNozzleGlowPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        double cx = w * 0.5, cy = h * 0.5;
+        double maxR = w * 0.49;
+        for (int y = 0; y < h; y++)
+        {
+            for (int x = 0; x < w; x++)
+            {
+                double dx = (x - cx) / maxR;
+                double dy = (y - cy) / maxR;
+                double rad = System.Math.Sqrt(dx * dx + dy * dy);
+                double ang = System.Math.Atan2(dy, dx);
+
+                double r, g, b;
+                if (rad >= 0.94)
+                {
+                    r = 26; g = 28; b = 34;
+                }
+                else if (rad < 0.42)
+                {
+                    // Incandescent blue-white fusion plasma core
+                    double t = rad / 0.42;
+                    r = 235 - 35 * t;
+                    g = 248 - 16 * t;
+                    b = 255;
+                }
+                else
+                {
+                    // Electric cyan-to-amber Cherenkov plasma ring with 12 vector-vane radial ribs
+                    double t = (rad - 0.42) / 0.52;
+                    double vane = 0.88 + 0.12 * System.Math.Cos(ang * 12.0);
+                    r = (210 + 40 * t * (1.0 - t)) * vane;
+                    g = (224 * (1.0 - 0.55 * t)) * vane;
+                    b = (255 * (1.0 - 0.82 * t * t)) * vane;
+                }
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static void GenerateAtlasFlightDeckPng(string path, int w, int h)
     {
         byte[] rgba = new byte[w * h * 4];
