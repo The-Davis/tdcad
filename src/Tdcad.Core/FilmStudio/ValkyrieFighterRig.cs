@@ -1,5 +1,7 @@
+using System.Globalization;
 using Tdcad.Core.Document;
 using Tdcad.Core.Interop.LDraw;
+using Tdcad.Core.Interop.SourceEngine;
 using Tdcad.Core.Math;
 using Tdcad.Core.Parser;
 using Tdcad.Core.Scene;
@@ -33,6 +35,23 @@ public sealed class ValkyrieRigPose
     public float Throttle01 { get; set; } = 0.45f;
     public float Afterburner01 { get; set; } = 0.0f;
 
+    /// <summary>Engine thermal warmup [0..1]: 0 = cold dark nozzles in bay, 1 = full luminous plasma throat.</summary>
+    public float EngineWarmup01 { get; set; } = 1.0f;
+
+    // Articulated gen-5 vectoring nozzle angles (degrees)
+    public double NozzleLeftPitchDeg { get; set; }
+    public double NozzleLeftYawDeg { get; set; }
+    public double NozzleRightPitchDeg { get; set; }
+    public double NozzleRightYawDeg { get; set; }
+
+    // Articulated seated pilot head & forearm/hand motion during preflight checks (degrees)
+    public double PilotHeadYawDeg { get; set; }
+    public double PilotHeadPitchDeg { get; set; }
+    public double PilotLeftHandPitchDeg { get; set; }
+    public double PilotLeftHandYawDeg { get; set; }
+    public double PilotRightHandPitchDeg { get; set; }
+    public double PilotRightHandYawDeg { get; set; }
+
     public bool NoseLasersFiring { get; set; }
 
     /// <summary>4 Piranha Hound AAM rails ([0]=InboardL, [1]=InboardR, [2]=TipL, [3]=TipR).</summary>
@@ -63,6 +82,7 @@ public sealed class ValkyrieFighterRig
     public const string AssetMainDoorRight = "valkyrie_main_door_R";
     public const string AssetIntakeShell   = "valkyrie_intake_shell";
     public const string AssetIntakeTurbine = "valkyrie_intake_turbine";
+    public const string AssetNozzleGimbal  = "valkyrie_nozzle_gimbal";
     public const string AssetNoseGear      = "valkyrie_nose_gear";
     public const string AssetRearGear      = "valkyrie_rear_gear";
     public const string AssetTailLeft      = "valkyrie_tail_L";
@@ -71,6 +91,10 @@ public sealed class ValkyrieFighterRig
     public const string AssetHound         = "valkyrie_hound";
     public const string AssetNoseLaser     = "valkyrie_nose_laser";
     public const string AssetPilot         = "valkyrie_pilot";
+    public const string AssetPilotTorso    = "valkyrie_pilot_torso";
+    public const string AssetPilotHead     = "valkyrie_pilot_head";
+    public const string AssetPilotArmLeft  = "valkyrie_pilot_arm_L";
+    public const string AssetPilotArmRight = "valkyrie_pilot_arm_R";
 
     public const string PartBodyFwd        = "body_fwd";
     public const string PartBodyAft        = "body_aft";
@@ -96,6 +120,10 @@ public sealed class ValkyrieFighterRig
     private static readonly Vec3 NoseDoorHingeR      = new(-0.44,   -0.42, -0.26);
     private static readonly Vec3 MainDoorHingeL      = new( 1.95,   -0.16, -5.89);
     private static readonly Vec3 MainDoorHingeR      = new(-1.95,   -0.16, -5.89);
+
+    private Vec3 _pilotNeckPivot      = new(0.0, 0.72, -0.05);
+    private Vec3 _pilotLeftElbowPivot = new(0.28, 0.38,  0.14);
+    private Vec3 _pilotRightElbowPivot= new(-0.28, 0.38, 0.14);
 
     public FilmAssetLibrary Assets { get; }
 
@@ -139,7 +167,7 @@ public sealed class ValkyrieFighterRig
     {
         if (!Assets.Assets.ContainsKey(AssetBodyShell))
         {
-            // 1. Fuselage shell + canopy + nose/main bay doors
+            // 1. Fuselage shell + canopy + nose/main bay doors + gimbaled gen-5 vectoring nozzles
             string bodyPath = Path.Combine(valkyrieDir, ValkyrieBodyBuilder.BodyFlightFileName);
             var bodyDoc = TdcadParser.Parse(File.ReadAllText(bodyPath), bodyPath);
             ExtractInlineSubmodelAsset(bodyDoc, "valkyrie_canopy", AssetCanopy);
@@ -147,8 +175,10 @@ public sealed class ValkyrieFighterRig
             ExtractInlineSubmodelAsset(bodyDoc, "valkyrie_nose_door_R", AssetNoseDoorRight);
             ExtractInlineSubmodelAsset(bodyDoc, "valkyrie_main_door_L", AssetMainDoorLeft);
             ExtractInlineSubmodelAsset(bodyDoc, "valkyrie_main_door_R", AssetMainDoorRight);
+            ExtractInlineSubmodelAsset(bodyDoc, ValkyrieBodyBuilder.NozzleGimbalSubmodelName, AssetNozzleGimbal);
             Assets.Assets[AssetBodyShell] = BuildFilteredRootScene(bodyDoc, r =>
                 !r.Target.Equals("#valkyrie_canopy", StringComparison.OrdinalIgnoreCase) &&
+                !r.Target.Equals($"#{ValkyrieBodyBuilder.NozzleGimbalSubmodelName}", StringComparison.OrdinalIgnoreCase) &&
                 !r.Target.StartsWith("#valkyrie_nose_door_", StringComparison.OrdinalIgnoreCase) &&
                 !r.Target.StartsWith("#valkyrie_main_door_", StringComparison.OrdinalIgnoreCase));
 
@@ -173,7 +203,14 @@ public sealed class ValkyrieFighterRig
 
             string pilotPath = Path.Combine(pilotDir, "HREFighterPilot_Seated.tdcad");
             if (File.Exists(pilotPath))
+            {
                 LoadSimpleAsset(pilotDir, "HREFighterPilot_Seated.tdcad", AssetPilot);
+                TryLoadArticulatedPilotPartsReadOnly(pilotDir, pilotPath);
+            }
+        }
+        else
+        {
+            TryResolvePilotBonePivotsReadOnly(pilotDir);
         }
 
         if (!Assets.Assets.ContainsKey(AssetWingLeft) || !Assets.Assets.ContainsKey(AssetBodyFwd))
@@ -248,6 +285,269 @@ public sealed class ValkyrieFighterRig
         }
     }
 
+    private void TryResolvePilotBonePivotsReadOnly(string pilotDir)
+    {
+        string basicDir = Path.GetFullPath(Path.Combine(pilotDir, "..", "Basic Fighter Pilot"));
+        string rigPath = Path.Combine(basicDir, "FighterPilot.rig.json");
+        string bindObjPath = Path.Combine(basicDir, "FighterPilot.obj");
+        if (!File.Exists(rigPath) || !File.Exists(bindObjPath)) return;
+
+        try
+        {
+            var rig = SourceRigPoser.LoadRig(rigPath);
+            ParseObjVerticesAndNormalsOnly(bindObjPath, out var bindV, out var bindN);
+            if (bindV.Count != rig.VertexSkinning.VertexCount) return;
+            var posed = SourceRigPoser.EvaluatePose(rig, bindV, bindN, SourceRigPoser.CreateFighterPilotSeatedPose());
+            AssignBonePivotsFromPosedRig(rig, posed);
+        }
+        catch
+        {
+            // Keep default pivots cleanly on fallback
+        }
+    }
+
+    private void TryLoadArticulatedPilotPartsReadOnly(string pilotDir, string pilotTdcadPath)
+    {
+        string basicDir = Path.GetFullPath(Path.Combine(pilotDir, "..", "Basic Fighter Pilot"));
+        string rigPath = Path.Combine(basicDir, "FighterPilot.rig.json");
+        string bindObjPath = Path.Combine(basicDir, "FighterPilot.obj");
+        string seatedObjPath = Path.Combine(basicDir, "FighterPilot_Seated.obj");
+        if (!File.Exists(rigPath) || !File.Exists(bindObjPath) || !File.Exists(seatedObjPath))
+            return;
+
+        try
+        {
+            var rig = SourceRigPoser.LoadRig(rigPath);
+            ParseObjVerticesAndNormalsOnly(bindObjPath, out var bindV, out var bindN);
+            if (bindV.Count != rig.VertexSkinning.VertexCount) return;
+
+            var posed = SourceRigPoser.EvaluatePose(rig, bindV, bindN, SourceRigPoser.CreateFighterPilotSeatedPose());
+            AssignBonePivotsFromPosedRig(rig, posed);
+
+            // Classify bones: 0 = Torso, 1 = Head (Neck1+), 2 = Left Forearm/Hand, 3 = Right Forearm/Hand
+            int boneCount = rig.Bones.Count;
+            var boneGroup = new int[boneCount];
+            int neckIdx = FindBoneIndex(rig, "ValveBiped.Bip01_Neck1");
+            int lForearmIdx = FindBoneIndex(rig, "ValveBiped.Bip01_L_Forearm");
+            int rForearmIdx = FindBoneIndex(rig, "ValveBiped.Bip01_R_Forearm");
+            for (int b = 0; b < boneCount; b++)
+            {
+                int cur = b;
+                while (cur >= 0 && cur < boneCount)
+                {
+                    if (cur == neckIdx) { boneGroup[b] = 1; break; }
+                    if (cur == lForearmIdx) { boneGroup[b] = 2; break; }
+                    if (cur == rForearmIdx) { boneGroup[b] = 3; break; }
+                    cur = rig.Bones[cur].ParentIndex;
+                }
+            }
+
+            // Classify each vertex by dominant skinning group weight
+            int vCount = rig.VertexSkinning.VertexCount;
+            int stride = System.Math.Max(1, rig.VertexSkinning.BonesPerVertex);
+            var vertGroup = new int[vCount];
+            var gw = new double[4];
+            for (int v = 0; v < vCount; v++)
+            {
+                gw[0] = gw[1] = gw[2] = gw[3] = 0.0;
+                for (int k = 0; k < stride; k++)
+                {
+                    int bIdx = rig.VertexSkinning.BoneIndices[v * stride + k];
+                    float w = rig.VertexSkinning.BoneWeights[v * stride + k];
+                    if (w > 1e-6f && (uint)bIdx < (uint)boneCount)
+                        gw[boneGroup[bIdx]] += w;
+                }
+                int bestG = 0;
+                if (gw[1] > gw[bestG]) bestG = 1;
+                if (gw[2] > gw[bestG]) bestG = 2;
+                if (gw[3] > gw[bestG]) bestG = 3;
+                vertGroup[v] = bestG;
+            }
+
+            var pilotDoc = TdcadParser.Parse(File.ReadAllText(pilotTdcadPath), pilotTdcadPath);
+            var groupScenes = new BuiltScene[4];
+            for (int i = 0; i < 4; i++)
+            {
+                var sc = new BuiltScene();
+                foreach (var kv in pilotDoc.Materials)
+                {
+                    var clonedMat = new MaterialDef
+                    {
+                        Name = kv.Value.Name,
+                        Color = kv.Value.Color,
+                        Roughness = kv.Value.Roughness,
+                        Metallic = kv.Value.Metallic,
+                        Emissive = kv.Value.Emissive,
+                        Alpha = kv.Value.Alpha,
+                        TexturePath = kv.Value.TexturePath,
+                        Tile = kv.Value.Tile
+                    };
+                    sc.Materials[kv.Key] = clonedMat;
+                }
+                ResolveMaterialTexturesAbsolute(sc, pilotDir);
+                groupScenes[i] = sc;
+            }
+
+            Vec3[] pivots = [Vec3.Zero, _pilotNeckPivot, _pilotLeftElbowPivot, _pilotRightElbowPivot];
+            PartitionSeatedObjIntoScenes(seatedObjPath, vertGroup, pivots, pilotDoc, groupScenes);
+
+            if (groupScenes[0].Triangles.Count > 100 && groupScenes[1].Triangles.Count > 20)
+            {
+                Assets.Assets[AssetPilotTorso]    = groupScenes[0];
+                Assets.Assets[AssetPilotHead]     = groupScenes[1];
+                Assets.Assets[AssetPilotArmLeft]  = groupScenes[2];
+                Assets.Assets[AssetPilotArmRight] = groupScenes[3];
+            }
+        }
+        catch
+        {
+            // Keep monolithic AssetPilot safely on any parse/rig mismatch
+        }
+    }
+
+    private void AssignBonePivotsFromPosedRig(SourceRigManifest rig, PosedRigResult posed)
+    {
+        int neckIdx = FindBoneIndex(rig, "ValveBiped.Bip01_Neck1");
+        int lForearmIdx = FindBoneIndex(rig, "ValveBiped.Bip01_L_Forearm");
+        int rForearmIdx = FindBoneIndex(rig, "ValveBiped.Bip01_R_Forearm");
+        if (neckIdx >= 0) _pilotNeckPivot = posed.BoneWorldPositions[neckIdx];
+        if (lForearmIdx >= 0) _pilotLeftElbowPivot = posed.BoneWorldPositions[lForearmIdx];
+        if (rForearmIdx >= 0) _pilotRightElbowPivot = posed.BoneWorldPositions[rForearmIdx];
+    }
+
+    private static int FindBoneIndex(SourceRigManifest rig, string name)
+    {
+        for (int i = 0; i < rig.Bones.Count; i++)
+        {
+            if (rig.Bones[i].Name.Equals(name, StringComparison.OrdinalIgnoreCase))
+                return i;
+        }
+        return -1;
+    }
+
+    private static void ParseObjVerticesAndNormalsOnly(string objPath, out List<Vec3> verts, out List<Vec3> normals)
+    {
+        verts = new List<Vec3>(26500);
+        normals = new List<Vec3>(26500);
+        foreach (string raw in File.ReadLines(objPath))
+        {
+            string line = raw.TrimStart();
+            if (line.StartsWith("v ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 4)
+                    verts.Add(new Vec3(ParseInv(p[1]), ParseInv(p[2]), ParseInv(p[3])));
+            }
+            else if (line.StartsWith("vn ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 4)
+                    normals.Add(new Vec3(ParseInv(p[1]), ParseInv(p[2]), ParseInv(p[3])).Normalized());
+            }
+        }
+    }
+
+    private static void PartitionSeatedObjIntoScenes(
+        string seatedObjPath, int[] vertGroup, Vec3[] pivots, TdcadDocument pilotDoc, BuiltScene[] groupScenes)
+    {
+        var verts = new List<Vec3>(26500);
+        var uvs = new List<Vec2>(26500);
+        var norms = new List<Vec3>(26500);
+        string activeMat = "pilot_00";
+        var bounds = new BBox[4];
+        for (int i = 0; i < 4; i++) bounds[i] = BBox.Empty;
+
+        static (int v, int vt, int vn) ParseFaceToken(string tok, int vCount, int vtCount, int vnCount)
+        {
+            var parts = tok.Split('/');
+            int vi = int.Parse(parts[0], CultureInfo.InvariantCulture);
+            if (vi < 0) vi = vCount + vi; else vi--;
+            int vti = parts.Length > 1 && parts[1].Length > 0 ? int.Parse(parts[1], CultureInfo.InvariantCulture) : 0;
+            if (vti < 0) vti = vtCount + vti; else if (vti > 0) vti--; else vti = -1;
+            int vni = parts.Length > 2 && parts[2].Length > 0 ? int.Parse(parts[2], CultureInfo.InvariantCulture) : 0;
+            if (vni < 0) vni = vnCount + vni; else if (vni > 0) vni--; else vni = -1;
+            return (vi, vti, vni);
+        }
+
+        foreach (string raw in File.ReadLines(seatedObjPath))
+        {
+            string line = raw.Trim();
+            if (line.Length == 0 || line[0] == '#') continue;
+
+            if (line.StartsWith("v ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 4) verts.Add(new Vec3(ParseInv(p[1]), ParseInv(p[2]), ParseInv(p[3])));
+            }
+            else if (line.StartsWith("vt ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 3) uvs.Add(new Vec2(ParseInv(p[1]), ParseInv(p[2])));
+            }
+            else if (line.StartsWith("vn ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 4) norms.Add(new Vec3(ParseInv(p[1]), ParseInv(p[2]), ParseInv(p[3])).Normalized());
+            }
+            else if (line.StartsWith("usemtl ", StringComparison.Ordinal))
+            {
+                activeMat = line.Substring(7).Trim();
+            }
+            else if (line.StartsWith("f ", StringComparison.Ordinal))
+            {
+                var p = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length < 4) continue;
+
+                var f0 = ParseFaceToken(p[1], verts.Count, uvs.Count, norms.Count);
+                for (int k = 2; k < p.Length - 1; k++)
+                {
+                    var f1 = ParseFaceToken(p[k], verts.Count, uvs.Count, norms.Count);
+                    var f2 = ParseFaceToken(p[k + 1], verts.Count, uvs.Count, norms.Count);
+
+                    if ((uint)f0.v >= (uint)verts.Count || (uint)f1.v >= (uint)verts.Count || (uint)f2.v >= (uint)verts.Count)
+                        continue;
+
+                    int g0 = (uint)f0.v < (uint)vertGroup.Length ? vertGroup[f0.v] : 0;
+                    int g1 = (uint)f1.v < (uint)vertGroup.Length ? vertGroup[f1.v] : 0;
+                    int g2 = (uint)f2.v < (uint)vertGroup.Length ? vertGroup[f2.v] : 0;
+                    int g = (g0 == g1 || g0 == g2) ? g0 : (g1 == g2 ? g1 : g0);
+
+                    Vec3 piv = pivots[g];
+                    Vec3 p0 = verts[f0.v] - piv;
+                    Vec3 p1 = verts[f1.v] - piv;
+                    Vec3 p2 = verts[f2.v] - piv;
+                    Vec3 fn = Vec3.Cross(p1 - p0, p2 - p0).Normalized();
+                    if (fn.LengthSquared < 1e-10) fn = Vec3.UnitY;
+
+                    Vec2 uv0 = (uint)f0.vt < (uint)uvs.Count ? uvs[f0.vt] : Vec2.Zero;
+                    Vec2 uv1 = (uint)f1.vt < (uint)uvs.Count ? uvs[f1.vt] : Vec2.Zero;
+                    Vec2 uv2 = (uint)f2.vt < (uint)uvs.Count ? uvs[f2.vt] : Vec2.Zero;
+                    Vec3? n0 = (uint)f0.vn < (uint)norms.Count ? norms[f0.vn] : null;
+                    Vec3? n1 = (uint)f1.vn < (uint)norms.Count ? norms[f1.vn] : null;
+                    Vec3? n2 = (uint)f2.vn < (uint)norms.Count ? norms[f2.vn] : null;
+
+                    var mat = pilotDoc.ResolveMaterial(activeMat);
+                    if (!groupScenes[g].Materials.ContainsKey(mat.Name))
+                        groupScenes[g].Materials[mat.Name] = mat;
+
+                    groupScenes[g].Triangles.Add(new RenderTriangle(
+                        p0, p1, p2, fn, uv0, uv1, uv2,
+                        mat.Name, "character_mesh", 27, mat.Alpha, mat.IsCutaway, n0, n1, n2));
+
+                    bounds[g].Expand(p0);
+                    bounds[g].Expand(p1);
+                    bounds[g].Expand(p2);
+                }
+            }
+        }
+
+        for (int i = 0; i < 4; i++)
+            groupScenes[i].TotalBounds = bounds[i];
+    }
+
+    private static double ParseInv(string s) =>
+        double.Parse(s, NumberStyles.Float, CultureInfo.InvariantCulture);
+
     public static Mat4 BuildFighterWorldMatrix(ValkyrieRigPose pose) =>
         Mat4.Translation(pose.Position) *
         Mat4.RotationY(pose.YawDeg) *
@@ -318,15 +618,18 @@ public sealed class ValkyrieFighterRig
         float albedo = 1.0f - breakup.HullCharred01 * 0.45f - (1.0f - pwr) * 0.18f;
         float ovl = System.Math.Clamp(breakup.CoreOverload01, 0f, 1f);
 
+        float warm = System.Math.Clamp(pose.EngineWarmup01, 0f, 1f);
         float burnerGlow = pose.ExhaustMode switch
         {
-            EngineExhaustMode.AtmosphereAfterburner => pwr * (0.65f + 2.55f * pose.Afterburner01),
-            EngineExhaustMode.SpaceParticles        => pwr * (0.85f + 1.80f * pose.Throttle01),
-            _                                       => pwr * (0.25f + 0.45f * pose.Throttle01)
+            EngineExhaustMode.AtmosphereAfterburner => pwr * warm * (0.65f + 2.55f * pose.Afterburner01),
+            EngineExhaustMode.SpaceParticles        => pwr * warm * (0.85f + 1.80f * pose.Throttle01),
+            _                                       => pwr * warm * (0.25f + 0.45f * pose.Throttle01)
         };
         var bodyOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
         {
-            ["vk_nozzle_core_glow"] = new(burnerGlow + ovl * 2.5f, pose.Afterburner01 * 1.4f * pwr, 1.0f, 0.42f, 0.22f, pose.Afterburner01 * 0.45f)
+            ["vk_nozzle_core_glow"] = warm < 0.02f && ovl < 0.02f
+                ? new(0.02f, 0f, 1f, 1f, 1f, 0f, 0.25f)
+                : new(burnerGlow + ovl * 2.5f, pose.Afterburner01 * 1.4f * pwr * warm, 1.0f, 0.42f, 0.22f, pose.Afterburner01 * 0.45f)
         };
         float globalEm = pwr + ovl * 2.4f;
 
@@ -352,6 +655,16 @@ public sealed class ValkyrieFighterRig
                 frame.Meshes.Add(new MeshDrawCall(AssetWingLeft, bodyWorld, null, globalEm, albedo));
             if (!breakup.IsDetached(PartWingRight))
                 frame.Meshes.Add(new MeshDrawCall(AssetWingRight, bodyWorld, null, globalEm, albedo));
+        }
+
+        if (Assets.Assets.ContainsKey(AssetNozzleGimbal) && (!breakup.HullSplit || !breakup.IsDetached(PartBodyAft)))
+        {
+            Mat4 nozL = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotLeft)
+                * Mat4.RotationY(pose.NozzleLeftYawDeg) * Mat4.RotationX(pose.NozzleLeftPitchDeg);
+            Mat4 nozR = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotRight)
+                * Mat4.RotationY(pose.NozzleRightYawDeg) * Mat4.RotationX(pose.NozzleRightPitchDeg);
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozL, bodyOverrides, globalEm, albedo));
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozR, bodyOverrides, globalEm, albedo));
         }
 
         double doorFrac = System.Math.Clamp(pose.GearDoorsOpen01, 0.0, 1.0);
@@ -432,24 +745,55 @@ public sealed class ValkyrieFighterRig
     {
         Mat4 bodyWorld = BuildFighterWorldMatrix(pose);
 
+        float warm = System.Math.Clamp(pose.EngineWarmup01, 0f, 1f);
         float burnerGlow = pose.ExhaustMode switch
         {
-            EngineExhaustMode.AtmosphereAfterburner => 0.65f + 2.55f * pose.Afterburner01,
-            EngineExhaustMode.SpaceParticles        => 0.85f + 1.80f * pose.Throttle01,
-            _                                       => 0.25f + 0.45f * pose.Throttle01
+            EngineExhaustMode.AtmosphereAfterburner => warm * (0.65f + 2.55f * pose.Afterburner01),
+            EngineExhaustMode.SpaceParticles        => warm * (0.85f + 1.80f * pose.Throttle01),
+            _                                       => warm * (0.25f + 0.45f * pose.Throttle01)
         };
         var bodyOverrides = new Dictionary<string, MaterialGlowOverride>(StringComparer.OrdinalIgnoreCase)
         {
-            ["vk_nozzle_core_glow"] = new(burnerGlow, pose.Afterburner01 * 1.4f, 1.0f, 0.42f, 0.22f, pose.Afterburner01 * 0.45f)
+            ["vk_nozzle_core_glow"] = warm < 0.02f
+                ? new(0.02f, 0f, 1f, 1f, 1f, 0f, 0.25f)
+                : new(burnerGlow, pose.Afterburner01 * 1.4f * warm, 1.0f, 0.42f, 0.22f, pose.Afterburner01 * 0.45f)
         };
 
-        // 1. Airframe fuselage shell, gull tails, nose lasers & seated HRE pilot
+        // 1. Airframe fuselage shell, gull tails, gimbaled gen-5 nozzles, nose lasers & seated HRE pilot
         frame.Meshes.Add(new MeshDrawCall(AssetBodyShell, bodyWorld, bodyOverrides));
+        if (Assets.Assets.ContainsKey(AssetNozzleGimbal))
+        {
+            Mat4 nozL = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotLeft)
+                * Mat4.RotationY(pose.NozzleLeftYawDeg) * Mat4.RotationX(pose.NozzleLeftPitchDeg);
+            Mat4 nozR = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotRight)
+                * Mat4.RotationY(pose.NozzleRightYawDeg) * Mat4.RotationX(pose.NozzleRightPitchDeg);
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozL, bodyOverrides));
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozR, bodyOverrides));
+        }
         frame.Meshes.Add(new MeshDrawCall(AssetTailLeft,  bodyWorld * Mat4.Translation(TailLeftBodyLocal)));
         frame.Meshes.Add(new MeshDrawCall(AssetTailRight, bodyWorld * Mat4.Translation(TailRightBodyLocal)));
 
-        if (Assets.Assets.ContainsKey(AssetPilot))
-            frame.Meshes.Add(new MeshDrawCall(AssetPilot, bodyWorld * Mat4.Translation(PilotBodyLocal) * Mat4.Scale(new Vec3(1.15, 1.15, 1.15))));
+        Mat4 pilotBase = bodyWorld * Mat4.Translation(PilotBodyLocal) * Mat4.Scale(new Vec3(1.15, 1.15, 1.15));
+        if (Assets.Assets.ContainsKey(AssetPilotTorso))
+        {
+            frame.Meshes.Add(new MeshDrawCall(AssetPilotTorso, pilotBase));
+            frame.Meshes.Add(new MeshDrawCall(AssetPilotHead, pilotBase
+                * Mat4.Translation(_pilotNeckPivot)
+                * Mat4.RotationY(pose.PilotHeadYawDeg)
+                * Mat4.RotationX(pose.PilotHeadPitchDeg)));
+            frame.Meshes.Add(new MeshDrawCall(AssetPilotArmLeft, pilotBase
+                * Mat4.Translation(_pilotLeftElbowPivot)
+                * Mat4.RotationY(pose.PilotLeftHandYawDeg)
+                * Mat4.RotationX(pose.PilotLeftHandPitchDeg)));
+            frame.Meshes.Add(new MeshDrawCall(AssetPilotArmRight, pilotBase
+                * Mat4.Translation(_pilotRightElbowPivot)
+                * Mat4.RotationY(pose.PilotRightHandYawDeg)
+                * Mat4.RotationX(pose.PilotRightHandPitchDeg)));
+        }
+        else if (Assets.Assets.ContainsKey(AssetPilot))
+        {
+            frame.Meshes.Add(new MeshDrawCall(AssetPilot, pilotBase));
+        }
 
         if (Assets.Assets.ContainsKey(AssetNoseLaser))
         {
@@ -471,6 +815,16 @@ public sealed class ValkyrieFighterRig
         frame.Meshes.Add(new MeshDrawCall(AssetCanopy, bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.CanopyOpenOffset * canopyFrac)));
 
         // 4. Hinged Nose & Twin Main Gear Bay Doors + Telescoping Retractable Landing Gear
+        if (Assets.Assets.ContainsKey(AssetNozzleGimbal) && (!breakup.HullSplit || !breakup.IsDetached(PartBodyAft)))
+        {
+            Mat4 nozL = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotLeft)
+                * Mat4.RotationY(pose.NozzleLeftYawDeg) * Mat4.RotationX(pose.NozzleLeftPitchDeg);
+            Mat4 nozR = bodyWorld * Mat4.Translation(ValkyrieBodyBuilder.NozzleGimbalPivotRight)
+                * Mat4.RotationY(pose.NozzleRightYawDeg) * Mat4.RotationX(pose.NozzleRightPitchDeg);
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozL, bodyOverrides, globalEm, albedo));
+            frame.Meshes.Add(new MeshDrawCall(AssetNozzleGimbal, nozR, bodyOverrides, globalEm, albedo));
+        }
+
         double doorFrac = System.Math.Clamp(pose.GearDoorsOpen01, 0.0, 1.0);
         double gearFrac = System.Math.Clamp(pose.GearDeploy01, 0.0, 1.0);
 
@@ -514,11 +868,14 @@ public sealed class ValkyrieFighterRig
         }
 
         // 6. Twin Gen-5 Engine Exhaust VFX & Nose Medium Laser Pulses
-        Vec3 exhaustDir = bodyWorld.TransformDirection(new Vec3(0, 0, -1)).Normalized();
-        foreach (double sideX in new[] { -0.94, 0.94 })
+        if (warm > 0.12f)
         {
-            Vec3 exhaustPos = bodyWorld.TransformPoint(new Vec3(sideX, 0.78, -8.625));
-            EmitNozzleExhaustVfx(frame, pose, exhaustPos, exhaustDir, timeSec, rng);
+            Vec3 exhaustDirL = bodyWorld.TransformDirection(
+                (Mat4.RotationY(pose.NozzleLeftYawDeg) * Mat4.RotationX(pose.NozzleLeftPitchDeg)).TransformDirection(new Vec3(0, 0, -1))).Normalized();
+            Vec3 exhaustDirR = bodyWorld.TransformDirection(
+                (Mat4.RotationY(pose.NozzleRightYawDeg) * Mat4.RotationX(pose.NozzleRightPitchDeg)).TransformDirection(new Vec3(0, 0, -1))).Normalized();
+            EmitNozzleExhaustVfx(frame, pose, bodyWorld.TransformPoint(new Vec3( 0.94, 0.78, -8.625)), exhaustDirL, timeSec, rng);
+            EmitNozzleExhaustVfx(frame, pose, bodyWorld.TransformPoint(new Vec3(-0.94, 0.78, -8.625)), exhaustDirR, timeSec, rng);
         }
 
         if (pose.NoseLasersFiring)

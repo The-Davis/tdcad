@@ -31,6 +31,10 @@ public static class ValkyrieBodyBuilder
     public const double CanopyRailSlope = -0.070;
     public static readonly Vec3 CanopyOpenOffset = new(0.0, CanopyRailSlope * 0.95, 0.95);
 
+    public const string NozzleGimbalSubmodelName = "valkyrie_nozzle_gimbal";
+    public static readonly Vec3 NozzleGimbalPivotLeft  = new( 0.94, 0.78, -7.96);
+    public static readonly Vec3 NozzleGimbalPivotRight = new(-0.94, 0.78, -7.96);
+
     private const double NoseBayHalfW = 0.44;
     private const double MainBayInnerX = 1.08;
     private const double MainBayOuterX = 1.95;
@@ -107,12 +111,14 @@ public static class ValkyrieBodyBuilder
         var sharedStatic = BuildStaticHullAndWingsGeometry();
         var (canopyTrisAndBoxes, _) = BuildCanopySubmodelGeometry();
         var bayDoorSubmodels = BuildGearBayDoorSubmodels();
+        var nozzleGimbal = BuildGen5NozzleGimbalSubmodelGeometry();
 
         var flightContent = SerializeBodyDocument(
             parkedMode: false,
             sharedStatic,
             canopyTrisAndBoxes,
             bayDoorSubmodels,
+            nozzleGimbal,
             out int flightElems);
 
         var parkedContent = SerializeBodyDocument(
@@ -120,6 +126,7 @@ public static class ValkyrieBodyBuilder
             sharedStatic,
             canopyTrisAndBoxes,
             bayDoorSubmodels,
+            nozzleGimbal,
             out int parkedElems);
 
         string flightPath = Path.Combine(modelDirectory, BodyFlightFileName);
@@ -141,6 +148,7 @@ public static class ValkyrieBodyBuilder
         List<GeometryElement> staticGeometry,
         List<GeometryElement> canopyGeometry,
         Dictionary<string, List<GeometryElement>> doorSubmodels,
+        List<GeometryElement> nozzleGimbalGeometry,
         out int totalCount)
     {
         var sb = new StringBuilder();
@@ -198,6 +206,12 @@ public static class ValkyrieBodyBuilder
             sb.AppendLine();
         }
 
+        sb.AppendLine($"BEGIN SUBMODEL {NozzleGimbalSubmodelName}");
+        foreach (var el in nozzleGimbalGeometry)
+            sb.AppendLine(TdcadSerializer.SerializeElement(el));
+        sb.AppendLine("END SUBMODEL");
+        sb.AppendLine();
+
         int count = 0;
         void Emit(GeometryElement el)
         {
@@ -232,6 +246,10 @@ public static class ValkyrieBodyBuilder
         Emit(new RefElement { Target = "#valkyrie_main_door_L", Position = new Vec3(MainBayOuterX, -0.16, -5.89), RotationDeg = new Vec3(0, 0, mainDoorAngL), Layer = "valkyrie_gear_bays" });
         Emit(new RefElement { Target = "#valkyrie_main_door_R", Position = new Vec3(-MainBayOuterX, -0.16, -5.89), RotationDeg = new Vec3(0, 0, mainDoorAngR), Layer = "valkyrie_gear_bays" });
 
+        // Articulated gen-5 vectoring engine nozzles
+        Emit(new RefElement { Target = $"#{NozzleGimbalSubmodelName}", Position = NozzleGimbalPivotLeft,  RotationDeg = Vec3.Zero, Layer = "valkyrie_nozzles" });
+        Emit(new RefElement { Target = $"#{NozzleGimbalSubmodelName}", Position = NozzleGimbalPivotRight, RotationDeg = Vec3.Zero, Layer = "valkyrie_nozzles" });
+
         totalCount = count;
         return sb.ToString();
     }
@@ -247,8 +265,8 @@ public static class ValkyrieBodyBuilder
         EmitRearCockpitArmorHump(g);
         EmitGullWingSide(g, side: +1.0);
         EmitGullWingSide(g, side: -1.0);
-        EmitGen5EngineNozzle(g, side: +1.0);
-        EmitGen5EngineNozzle(g, side: -1.0);
+        EmitGen5EngineShroud(g, side: +1.0);
+        EmitGen5EngineShroud(g, side: -1.0);
         EmitAftTransomAndSpineStinger(g);
 
         return g;
@@ -944,22 +962,18 @@ public static class ValkyrieBodyBuilder
     // 6. GEN-5 VARIABLE-THRUST SHAPED CLOSED-THROAT NOZZLES (MATCHING REF IMAGE)
     // =========================================================================
 
-    private static void EmitGen5EngineNozzle(List<GeometryElement> g, double side)
+    private static void EmitGen5EngineShroud(List<GeometryElement> g, double side)
     {
         const string LNoz = "valkyrie_nozzles";
         Vec3 center = new(side * 0.94, 0.78, 0.0);
         const int segs = 24;
 
-        // Outer nozzle shroud -> stepped gimbal collar -> tapered variable-thrust barrel -> sharp exit rim
+        // Static nacelle cowl enclosing gimbal ball joint (-7.32 -> -7.96)
         var profile = new (double Z, double R, string Mat)[]
         {
             (-7.32, 0.80, "vk_armor_sage"),   // 0: Outer nacelle cowl front
             (-7.92, 0.74, "vk_gunmetal"),     // 1: Armored shroud shoulder
             (-7.96, 0.70, "vk_titanium"),     // 2: Stepped gimbal collar step
-            (-8.22, 0.65, "vk_nozzle_metal"), // 3: Gimbal vectoring ring aft
-            (-8.26, 0.60, "vk_nozzle_metal"), // 4: Convergent petal root
-            (-8.625, 0.50, "vk_nozzle_metal"),// 5: Nozzle exit rim (outer)
-            (-8.625, 0.44, "vk_gunmetal"),    // 6: Sharp nozzle exit lip
         };
 
         for (int p = 0; p < profile.Length - 1; p++)
@@ -992,12 +1006,75 @@ public static class ValkyrieBodyBuilder
             }
         }
 
-        // Continuous radially-mapped glowing concave gen-5 thrust chamber (deep crimson lip -> crimson throat -> cream-white core)
+        // 4 sculpted slim swept gen-5 thrust-vectoring cowl clamps hugging outer shroud (dark gunmetal & titanium)
+        for (int k = 0; k < 4; k++)
+        {
+            double ang = k * System.Math.PI * 0.5 + System.Math.PI * 0.25;
+            Vec3 radial = new(System.Math.Cos(ang), System.Math.Sin(ang), 0);
+            g.Add(new WedgeElement
+            {
+                Material = k % 2 == 0 ? "vk_gunmetal" : "vk_titanium",
+                Layer = LNoz,
+                Position = center + radial * 0.745 + new Vec3(0, 0, -7.82),
+                Size = new Vec3(0.24, 0.08, 0.56),
+                RotationDeg = new Vec3(0, 180, ang * 180.0 / System.Math.PI + 90.0)
+            });
+        }
+    }
+
+    private static List<GeometryElement> BuildGen5NozzleGimbalSubmodelGeometry()
+    {
+        const string LNoz = "valkyrie_nozzles";
+        var g = new List<GeometryElement>();
+        const int segs = 24;
+
+        // Articulated gimbaled thrust-vectoring barrel centered at Z = -7.96 (local 0,0,0 -> aft exit at -0.665m)
+        var profile = new (double Z, double R, string Mat)[]
+        {
+            ( 0.140, 0.64, "vk_dark_steel"),   // Internal gimbal spherical shroud seal (prevents gaps at max deflection)
+            ( 0.000, 0.70, "vk_titanium"),     // Gimbal pivot collar
+            (-0.260, 0.65, "vk_nozzle_metal"), // Gimbal vectoring ring aft (-8.22)
+            (-0.300, 0.60, "vk_nozzle_metal"), // Convergent petal root (-8.26)
+            (-0.665, 0.50, "vk_nozzle_metal"), // Nozzle exit rim outer (-8.625)
+            (-0.665, 0.44, "vk_gunmetal"),     // Sharp nozzle exit lip (-8.625)
+        };
+
+        for (int p = 0; p < profile.Length - 1; p++)
+        {
+            double z0 = profile[p].Z, r0 = profile[p].R;
+            double z1 = profile[p + 1].Z, r1 = profile[p + 1].R;
+            string mat = profile[p + 1].Mat;
+
+            for (int i = 0; i < segs; i++)
+            {
+                double a0 = 2.0 * System.Math.PI * i / segs;
+                double a1 = 2.0 * System.Math.PI * (i + 1) / segs;
+                Vec3 pA0 = new(System.Math.Cos(a0) * r0, System.Math.Sin(a0) * r0, z0);
+                Vec3 pA1 = new(System.Math.Cos(a1) * r0, System.Math.Sin(a1) * r0, z0);
+                Vec3 pB0 = new(System.Math.Cos(a0) * r1, System.Math.Sin(a0) * r1, z1);
+                Vec3 pB1 = new(System.Math.Cos(a1) * r1, System.Math.Sin(a1) * r1, z1);
+
+                double aMid = (a0 + a1) * 0.5;
+                Vec3 radial = new(System.Math.Cos(aMid), System.Math.Sin(aMid), 0);
+                Vec3 outward = z1 == z0 ? -Vec3.UnitZ : radial;
+
+                EmitOrientedQuad(
+                    g, mat, LNoz,
+                    pA0, pA1, pB1, pB0,
+                    new(i / (double)segs, 1.0),
+                    new((i + 1) / (double)segs, 1.0),
+                    new((i + 1) / (double)segs, 0.0),
+                    new(i / (double)segs, 0.0),
+                    expectedOutward: outward);
+            }
+        }
+
+        // Concave glowing thrust chamber & closed core throat disk (moving with vectoring nozzle!)
         var innerBowl = new (double Z, double R, double UvRad)[]
         {
-            (-8.625, 0.44, 0.475), // Nozzle inner lip (deep crimson/charred rim of vk_nozzle_core_glow)
-            (-8.34,  0.34, 0.340), // Mid convergent thruster petal wall (intense crimson-red)
-            (-8.14,  0.22, 0.195), // Inner plasma throat ring (amber-gold transition)
+            (-0.665, 0.44, 0.475),
+            (-0.380, 0.34, 0.340),
+            (-0.180, 0.22, 0.195),
         };
         for (int b = 0; b < innerBowl.Length - 1; b++)
         {
@@ -1010,10 +1087,10 @@ public static class ValkyrieBodyBuilder
                 double c0 = System.Math.Cos(a0), s0 = System.Math.Sin(a0);
                 double c1 = System.Math.Cos(a1), s1 = System.Math.Sin(a1);
 
-                Vec3 pA0 = center + new Vec3(c0 * r0, s0 * r0, z0);
-                Vec3 pA1 = center + new Vec3(c1 * r0, s1 * r0, z0);
-                Vec3 pB0 = center + new Vec3(c0 * r1, s0 * r1, z1);
-                Vec3 pB1 = center + new Vec3(c1 * r1, s1 * r1, z1);
+                Vec3 pA0 = new(c0 * r0, s0 * r0, z0);
+                Vec3 pA1 = new(c1 * r0, s1 * r0, z0);
+                Vec3 pB0 = new(c0 * r1, s0 * r1, z1);
+                Vec3 pB1 = new(c1 * r1, s1 * r1, z1);
                 double aMid = (a0 + a1) * 0.5;
                 Vec3 outward = (-new Vec3(System.Math.Cos(aMid), System.Math.Sin(aMid), 0) * 0.78 - Vec3.UnitZ * 0.62).Normalized();
 
@@ -1028,8 +1105,7 @@ public static class ValkyrieBodyBuilder
             }
         }
 
-        // Solid closed luminous white-gold throat core disk at Z = -8.14
-        Vec3 diskCenter = center + new Vec3(0, 0, innerBowl[^1].Z);
+        Vec3 diskCenter = new(0, 0, innerBowl[^1].Z);
         double rCore = innerBowl[^1].R, urCore = innerBowl[^1].UvRad;
         for (int i = 0; i < segs; i++)
         {
@@ -1048,22 +1124,7 @@ public static class ValkyrieBodyBuilder
                 uv3: new(0.5 + urCore * c1, 0.5 + urCore * s1));
         }
 
-        // 4 sculpted slim swept gen-5 thrust-vectoring cowl clamps hugging outer shroud (dark gunmetal & titanium)
-        for (int k = 0; k < 4; k++)
-        {
-            double ang = k * System.Math.PI * 0.5 + System.Math.PI * 0.25;
-            Vec3 radial = new(System.Math.Cos(ang), System.Math.Sin(ang), 0);
-            g.Add(new WedgeElement
-            {
-                Material = k % 2 == 0 ? "vk_gunmetal" : "vk_titanium",
-                Layer = LNoz,
-                Position = center + radial * 0.745 + new Vec3(0, 0, -7.82),
-                Size = new Vec3(0.24, 0.08, 0.56),
-                RotationDeg = new Vec3(0, 180, ang * 180.0 / System.Math.PI + 90.0)
-            });
-        }
-
-        // 6 radial vectoring actuator linkage struts bridging nacelle ring to gimbal nozzle barrel
+        // 6 radial vectoring actuator linkage struts attached to gimbal barrel
         for (int k = 0; k < 6; k++)
         {
             double ang = k * System.Math.PI / 3.0;
@@ -1072,13 +1133,15 @@ public static class ValkyrieBodyBuilder
             {
                 Material = "vk_titanium",
                 Layer = LNoz,
-                Position = center + radial * 0.68 + new Vec3(0, 0, -8.12),
+                Position = radial * 0.68 + new Vec3(0, 0, -0.16),
                 Radius = 0.026,
                 Length = 0.42,
                 Segments = 8,
                 RotationDeg = new Vec3(90, 0, 0)
             });
         }
+
+        return g;
     }
 
     private static void EmitAftTransomAndSpineStinger(List<GeometryElement> g)
