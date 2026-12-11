@@ -814,7 +814,8 @@ public sealed class FilmStudioTests
         {
             ("sabutai_explosion",     FighterDestructionCraft.Sabutai,     [SabutaiFighterRig.AssetFuselageFwd, SabutaiFighterRig.AssetFuselageAft]),
             ("sparrowhawk_explosion", FighterDestructionCraft.Sparrowhawk, [SparrowhawkFighterRig.AssetBoomLeft, SparrowhawkFighterRig.AssetBoomRight, SparrowhawkFighterRig.AssetCoreFwd, SparrowhawkFighterRig.AssetCoreAft]),
-            ("piranha_explosion",     FighterDestructionCraft.Piranha,     [PiranhaFighterRig.AssetBodyFwd, PiranhaFighterRig.AssetBodyAft])
+            ("piranha_explosion",     FighterDestructionCraft.Piranha,     [PiranhaFighterRig.AssetBodyFwd, PiranhaFighterRig.AssetBodyAft]),
+            ("valkyrie_explosion",    FighterDestructionCraft.Valkyrie,    [ValkyrieFighterRig.AssetBodyFwd, ValkyrieFighterRig.AssetBodyAft, ValkyrieFighterRig.AssetWingLeft, ValkyrieFighterRig.AssetWingRight])
         };
 
         foreach (var (scenarioId, craft, splitAssets) in cases)
@@ -976,7 +977,8 @@ public sealed class FilmStudioTests
             {
                 ("sabutai_explosion",     EngineSoundProfile.SmallHeavyAssaultAG),
                 ("sparrowhawk_explosion", EngineSoundProfile.SmallInterceptorAW),
-                ("piranha_explosion",     EngineSoundProfile.SmallSuperiorityXW)
+                ("piranha_explosion",     EngineSoundProfile.SmallSuperiorityXW),
+                ("valkyrie_explosion",    EngineSoundProfile.SmallSuperiorityXW)
             })
             {
                 string craftDir = FilmStudioRegistry.ResolveModelDirectoryForScenario(id, AppContext.BaseDirectory);

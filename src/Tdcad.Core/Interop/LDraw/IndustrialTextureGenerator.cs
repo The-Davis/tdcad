@@ -3513,6 +3513,117 @@ public static class IndustrialTextureGenerator
         WriteRgbaPng(path, w, h, rgba);
     }
 
+    public static void GenerateValkyrieIntakeAndGearTextures(string texturesDirectory)
+    {
+        Directory.CreateDirectory(texturesDirectory);
+        GenerateValkyrieIntakeCowlPng(Path.Combine(texturesDirectory, "valkyrie_intake_cowl.png"), 512, 512);
+        GenerateValkyrieIntakeLinerPng(Path.Combine(texturesDirectory, "valkyrie_intake_liner.png"), 512, 512);
+        GeneratePiranhaTireTreadPng(Path.Combine(texturesDirectory, "valkyrie_tire_tread.png"), 512, 512);
+    }
+
+    private static void GenerateValkyrieIntakeCowlPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = 1.0 - y / (double)h; // 1 = forward intake lip, 0 = aft fairing tail
+            for (int x = 0; x < w; x++)
+            {
+                double uNorm = x / (double)w; // 0..1 around cowl perimeter
+                int px = x / 64;
+                int py = y / 64;
+                int lx = x % 64;
+                int ly = y % 64;
+                double delta = (Hash2(px + 41, py + 73) % 11) - 5;
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+
+                // Avenger ventral olive-drab / sage panel tone matching Valkyrie_Body belly
+                double r = 74 + delta + grain;
+                double g = 90 + delta + grain;
+                double b = 68 + delta + grain;
+
+                // Crisp panel joints & flush rivets
+                if (lx < 2 || ly < 2)
+                {
+                    r -= 22; g -= 22; b -= 20;
+                }
+                else if (lx == 2 || ly == 2)
+                {
+                    r += 7; g += 8; b += 7;
+                }
+                if ((lx == 8 || lx == 56) && (ly % 16) == 8)
+                {
+                    r -= 14; g -= 14; b -= 12;
+                }
+
+                // Subtle airflow grime streaking aft from panel seams
+                double streak = ((Hash2(x / 3, py + 19) % 100) < 18) ? -8.0 * (1.0 - ly / 64.0) : 0.0;
+                r += streak; g += streak; b += streak;
+
+                // Leading-edge ochre warning trim band right aft of titanium lip
+                if (vNorm > 0.88)
+                {
+                    r = 186 + grain; g = 136 + grain; b = 34;
+                    if (vNorm < 0.896) { r = 24; g = 26; b = 28; }
+                }
+
+                // Intake-hazard warning triangles on upper port/starboard flanks (uNorm ~ 0.16 & 0.84, vNorm 0.72..0.82)
+                if (vNorm >= 0.72 && vNorm <= 0.82)
+                {
+                    foreach (double cu in new[] { 0.16, 0.84 })
+                    {
+                        double du = System.Math.Abs(uNorm - cu);
+                        double tv = (vNorm - 0.72) / 0.10; // 0..1
+                        if (du < 0.045 * (1.0 - tv * 0.8))
+                        {
+                            r = 198 + grain; g = 42 + grain; b = 34;
+                        }
+                    }
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
+    private static void GenerateValkyrieIntakeLinerPng(string path, int w, int h)
+    {
+        byte[] rgba = new byte[w * h * 4];
+        for (int y = 0; y < h; y++)
+        {
+            double vNorm = 1.0 - y / (double)h; // 1 = bright lip entrance, 0 = dark compressor throat
+            for (int x = 0; x < w; x++)
+            {
+                double grain = (Hash2(x / 2, y / 2) % 7) - 3;
+                double shade = 0.28 + 0.72 * System.Math.Pow(vNorm, 0.85);
+                double baseVal = 158 * shade + grain;
+
+                double r = baseVal;
+                double g = baseVal + 2 * shade;
+                double b = baseVal + 6 * shade;
+
+                // Circumferential acoustic liner rib seams
+                int ly = y % 40;
+                if (ly < 3)
+                {
+                    r -= 24 * shade; g -= 24 * shade; b -= 24 * shade;
+                }
+                else if (ly == 3)
+                {
+                    r += 8 * shade; g += 8 * shade; b += 8 * shade;
+                }
+                if ((x % 64) < 2)
+                {
+                    r -= 14 * shade; g -= 14 * shade; b -= 14 * shade;
+                }
+
+                SetPixel(rgba, w, x, y, r, g, b, 255);
+            }
+        }
+        WriteRgbaPng(path, w, h, rgba);
+    }
+
     private static void GenerateAtlasFlightDeckPng(string path, int w, int h)
     {
         byte[] rgba = new byte[w * h * 4];

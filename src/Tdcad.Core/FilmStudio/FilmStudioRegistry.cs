@@ -74,6 +74,7 @@ public static class FilmStudioRegistry
         FighterDestructionDirector.SabutaiExplosionMetadata,
         FighterDestructionDirector.SparrowhawkExplosionMetadata,
         FighterDestructionDirector.PiranhaExplosionMetadata,
+        FighterDestructionDirector.ValkyrieExplosionMetadata,
         AvengerShowcaseDirector.ScenarioMetadata,
         FullDestructionReelScenario,
         PowerLossScenario,
@@ -101,6 +102,7 @@ public static class FilmStudioRegistry
             "sabutai_explosion"           => new FighterDestructionDirector(config, FighterDestructionCraft.Sabutai, cachedAssets),
             "sparrowhawk_explosion"       => new FighterDestructionDirector(config, FighterDestructionCraft.Sparrowhawk, cachedAssets),
             "piranha_explosion"           => new FighterDestructionDirector(config, FighterDestructionCraft.Piranha, cachedAssets),
+            "valkyrie_explosion"          => new FighterDestructionDirector(config, FighterDestructionCraft.Valkyrie, cachedAssets),
             "avenger_showcase"            => new AvengerShowcaseDirector(config, cachedAssets),
             "avenger_power_loss"          => new AvengerDestructionDirector(config, ShipDestructionMode.PowerLoss, PowerLossScenario, cachedAssets),
             "avenger_battle_damage"       => new AvengerDestructionDirector(config, ShipDestructionMode.BattleDamageAndFire, BattleDamageScenario, cachedAssets),
@@ -129,6 +131,8 @@ public static class FilmStudioRegistry
             return ResolveDefaultSabutaiModelDirectory(startDirectory);
         if (scenarioId.StartsWith("sparrowhawk_", StringComparison.OrdinalIgnoreCase))
             return ResolveDefaultSparrowhawkModelDirectory(startDirectory);
+        if (scenarioId.StartsWith("valkyrie_", StringComparison.OrdinalIgnoreCase))
+            return ResolveDefaultValkyrieModelDirectory(startDirectory);
         return ResolveDefaultAvengerModelDirectory(startDirectory);
     }
 
@@ -137,6 +141,9 @@ public static class FilmStudioRegistry
 
     public static string ResolveDefaultSparrowhawkModelDirectory(string? startDirectory = null) =>
         ResolveModelsSubpath(startDirectory, "Aircraft", "Sparrowhawk");
+
+    public static string ResolveDefaultValkyrieModelDirectory(string? startDirectory = null) =>
+        ResolveModelsSubpath(startDirectory, "Aircraft", "F-9 Carrier Fighter - Valkyrie");
 
     public static string ResolveDefaultWeaponsDirectory(string? startDirectory = null) =>
         ResolveModelsSubpath(startDirectory, "Weapons");
