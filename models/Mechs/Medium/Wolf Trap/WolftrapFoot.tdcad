@@ -1,0 +1,1376 @@
+﻿# Imported from LDraw: WolftrapFoot.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER wolftrapfoot
+
+# --- Sub-model / Layer: wolftrapfoot (5 joined blocks, 1360 detail faces) ---
+BOX ld_black POS 0 -0.525 -0.1875 SIZE 0.75 0.15 2.25 LAYER wolftrapfoot
+BOX ld_dark_gray POS 0 -0.375 0.75 SIZE 0.75 0.15 0.375 LAYER wolftrapfoot
+BOX ld_dark_gray POS 0 -0.3 0.9375 SIZE 0.75 0.6 0.75 LAYER wolftrapfoot
+BOX ld_dark_gray POS 0 0 -0.1875 SIZE 2.25 0.3 2.25 LAYER wolftrapfoot
+BOX ld_dark_gray POS 0 0.075 0.75 SIZE 0.75 0.15 0.375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.525 -0.3375   -0.45 -0.525 -0.4005   -0.45 -0.525 0.0255   -0.6 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.45 -0.525 0.0255   -0.4848 -0.525 0.0777   -0.537 -0.525 0.1125   -0.6 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.45 -0.525 0.0255   -0.45 -0.525 -0.4005   -0.45 -0.6 -0.4005   -0.45 -0.6 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4035 -0.6 -0.331   -0.4035 -0.6 -0.044   -0.45 -0.6 0.0255   -0.45 -0.6 -0.4005 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4035 -0.6 -0.044   -0.4035 -0.6 -0.331   -0.375 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 -0.1875   -0.4035 -0.45 -0.044   -0.4035 -0.6 -0.044   -0.375 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4035 -0.45 -0.331   -0.375 -0.45 -0.1875   -0.375 -0.6 -0.1875   -0.4035 -0.6 -0.331 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4035 -0.45 -0.044   -0.375 -0.45 -0.1875   -0.4035 -0.45 -0.331 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4035 -0.45 -0.331   -0.4035 -0.6 -0.331   -0.45 -0.6 -0.4005   -0.45 -0.525 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4035 -0.6 -0.044   -0.4035 -0.45 -0.044   -0.45 -0.525 0.0255   -0.45 -0.6 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4572 -0.45 0.0364   -0.4572 -0.45 -0.4114   -0.6375 -0.45 -0.3   -0.6375 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4572 -0.45 0.0364   -0.4035 -0.45 -0.044   -0.4035 -0.45 -0.331   -0.4572 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4572 -0.45 0.0364   -0.4848 -0.45 0.0777   -0.4848 -0.525 0.0777   -0.45 -0.525 0.0255 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4572 -0.45 0.0364   -0.45 -0.525 0.0255   -0.4035 -0.45 -0.044 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4035 -0.45 -0.331   -0.45 -0.525 -0.4005   -0.4572 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.45 -0.525 -0.4005   -0.4848 -0.525 -0.4527   -0.4848 -0.45 -0.4527   -0.4572 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.525 -0.0375   -0.537 -0.525 0.1125   -0.963 -0.525 0.1125   -0.9 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.963 -0.525 0.1125   -1.0152 -0.525 0.0777   -1.05 -0.525 0.0255   -0.9 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.963 -0.525 0.1125   -0.537 -0.525 0.1125   -0.537 -0.6 0.1125   -0.963 -0.6 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6065 -0.6 0.159   -0.8935 -0.6 0.159   -0.963 -0.6 0.1125   -0.537 -0.6 0.1125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8935 -0.6 0.159   -0.6065 -0.6 0.159   -0.75 -0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.45 0.1875   -0.8935 -0.45 0.159   -0.8935 -0.6 0.159   -0.75 -0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6065 -0.45 0.159   -0.75 -0.45 0.1875   -0.75 -0.6 0.1875   -0.6065 -0.6 0.159 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8935 -0.45 0.159   -0.75 -0.45 0.1875   -0.6065 -0.45 0.159 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6065 -0.45 0.159   -0.6065 -0.6 0.159   -0.537 -0.6 0.1125   -0.537 -0.525 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8935 -0.6 0.159   -0.8935 -0.45 0.159   -0.963 -0.525 0.1125   -0.963 -0.6 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9739 -0.45 0.1053   -0.5261 -0.45 0.1053   -0.6375 -0.45 -0.075   -0.8625 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9739 -0.45 0.1053   -0.8935 -0.45 0.159   -0.6065 -0.45 0.159   -0.5261 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9739 -0.45 0.1053   -1.0152 -0.45 0.0777   -1.0152 -0.525 0.0777   -0.963 -0.525 0.1125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.9739 -0.45 0.1053   -0.963 -0.525 0.1125   -0.8935 -0.45 0.159 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6065 -0.45 0.159   -0.537 -0.525 0.1125   -0.5261 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.537 -0.525 0.1125   -0.4848 -0.525 0.0777   -0.4848 -0.45 0.0777   -0.5261 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.525 -0.0375   -1.05 -0.525 0.0255   -1.05 -0.525 -0.4005   -0.9 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.525 -0.4005   -1.0152 -0.525 -0.4527   -0.963 -0.525 -0.4875   -0.9 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.525 -0.4005   -1.05 -0.525 0.0255   -1.05 -0.6 0.0255   -1.05 -0.6 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0965 -0.6 -0.044   -1.0965 -0.6 -0.331   -1.05 -0.6 -0.4005   -1.05 -0.6 0.0255 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0965 -0.6 -0.331   -1.0965 -0.6 -0.044   -1.125 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.1875   -1.0965 -0.45 -0.331   -1.0965 -0.6 -0.331   -1.125 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0965 -0.45 -0.044   -1.125 -0.45 -0.1875   -1.125 -0.6 -0.1875   -1.0965 -0.6 -0.044 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0965 -0.45 -0.331   -1.125 -0.45 -0.1875   -1.0965 -0.45 -0.044 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0965 -0.45 -0.044   -1.0965 -0.6 -0.044   -1.05 -0.6 0.0255   -1.05 -0.525 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0965 -0.6 -0.331   -1.0965 -0.45 -0.331   -1.05 -0.525 -0.4005   -1.05 -0.6 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0428 -0.45 -0.4114   -1.0428 -0.45 0.0364   -0.8625 -0.45 -0.075   -0.8625 -0.45 -0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0428 -0.45 -0.4114   -1.0965 -0.45 -0.331   -1.0965 -0.45 -0.044   -1.0428 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0428 -0.45 -0.4114   -1.0152 -0.45 -0.4527   -1.0152 -0.525 -0.4527   -1.05 -0.525 -0.4005 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0428 -0.45 -0.4114   -1.05 -0.525 -0.4005   -1.0965 -0.45 -0.331 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0965 -0.45 -0.044   -1.05 -0.525 0.0255   -1.0428 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.525 0.0255   -1.0152 -0.525 0.0777   -1.0152 -0.45 0.0777   -1.0428 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.525 -0.3375   -0.963 -0.525 -0.4875   -0.537 -0.525 -0.4875   -0.6 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.537 -0.525 -0.4875   -0.4848 -0.525 -0.4527   -0.45 -0.525 -0.4005   -0.6 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.537 -0.525 -0.4875   -0.963 -0.525 -0.4875   -0.963 -0.6 -0.4875   -0.537 -0.6 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8935 -0.6 -0.534   -0.6065 -0.6 -0.534   -0.537 -0.6 -0.4875   -0.963 -0.6 -0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6065 -0.6 -0.534   -0.8935 -0.6 -0.534   -0.75 -0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.45 -0.5625   -0.6065 -0.45 -0.534   -0.6065 -0.6 -0.534   -0.75 -0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8935 -0.45 -0.534   -0.75 -0.45 -0.5625   -0.75 -0.6 -0.5625   -0.8935 -0.6 -0.534 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6065 -0.45 -0.534   -0.75 -0.45 -0.5625   -0.8935 -0.45 -0.534 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8935 -0.45 -0.534   -0.8935 -0.6 -0.534   -0.963 -0.6 -0.4875   -0.963 -0.525 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6065 -0.6 -0.534   -0.6065 -0.45 -0.534   -0.537 -0.525 -0.4875   -0.537 -0.6 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5261 -0.45 -0.4803   -0.9739 -0.45 -0.4803   -0.8625 -0.45 -0.3   -0.6375 -0.45 -0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5261 -0.45 -0.4803   -0.6065 -0.45 -0.534   -0.8935 -0.45 -0.534   -0.9739 -0.45 -0.4803 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5261 -0.45 -0.4803   -0.4848 -0.45 -0.4527   -0.4848 -0.525 -0.4527   -0.537 -0.525 -0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.5261 -0.45 -0.4803   -0.537 -0.525 -0.4875   -0.6065 -0.45 -0.534 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8935 -0.45 -0.534   -0.963 -0.525 -0.4875   -0.9739 -0.45 -0.4803 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.963 -0.525 -0.4875   -1.0152 -0.525 -0.4527   -1.0152 -0.45 -0.4527   -0.9739 -0.45 -0.4803 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6114 -0.525 -0.2449   -0.6 -0.525 -0.3375   -0.6 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6439 -0.525 -0.2936   -0.6 -0.525 -0.3375   -0.6114 -0.525 -0.2449 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6926 -0.525 -0.3261   -0.6 -0.525 -0.3375   -0.6439 -0.525 -0.2936 LAYER wolftrapfoot
+TRI ld_dark_gray -0.75 -0.525 -0.3375   -0.6 -0.525 -0.3375   -0.6926 -0.525 -0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8074 -0.525 -0.3261   -0.9 -0.525 -0.3375   -0.75 -0.525 -0.3375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8561 -0.525 -0.2936   -0.9 -0.525 -0.3375   -0.8074 -0.525 -0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8886 -0.525 -0.2449   -0.9 -0.525 -0.3375   -0.8561 -0.525 -0.2936 LAYER wolftrapfoot
+TRI ld_dark_gray -0.9 -0.525 -0.1875   -0.9 -0.525 -0.3375   -0.8886 -0.525 -0.2449 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8886 -0.525 -0.1301   -0.9 -0.525 -0.0375   -0.9 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8561 -0.525 -0.0814   -0.9 -0.525 -0.0375   -0.8886 -0.525 -0.1301 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8074 -0.525 -0.0489   -0.9 -0.525 -0.0375   -0.8561 -0.525 -0.0814 LAYER wolftrapfoot
+TRI ld_dark_gray -0.75 -0.525 -0.0375   -0.9 -0.525 -0.0375   -0.8074 -0.525 -0.0489 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6926 -0.525 -0.0489   -0.6 -0.525 -0.0375   -0.75 -0.525 -0.0375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6439 -0.525 -0.0814   -0.6 -0.525 -0.0375   -0.6926 -0.525 -0.0489 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6114 -0.525 -0.1301   -0.6 -0.525 -0.0375   -0.6439 -0.525 -0.0814 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6 -0.525 -0.1875   -0.6 -0.525 -0.0375   -0.6114 -0.525 -0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6375 -0.525 -0.1875   -0.6375 -0.45 -0.1875   -0.645 -0.45 -0.225   -0.645 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.675 -0.525 -0.225   -0.645 -0.525 -0.225   -0.645 -0.45 -0.225   -0.675 -0.45 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.675 -0.525 -0.225   -0.675 -0.45 -0.225   -0.7031 -0.45 -0.2344   -0.7031 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7031 -0.525 -0.2344   -0.7031 -0.45 -0.2344   -0.7125 -0.45 -0.2625   -0.7125 -0.525 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.525 -0.2625   -0.7125 -0.45 -0.2625   -0.7125 -0.45 -0.2925   -0.7125 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.45 -0.2925   -0.75 -0.45 -0.3   -0.75 -0.525 -0.3   -0.7125 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.525 -0.3   -0.75 -0.45 -0.3   -0.7875 -0.45 -0.2925   -0.7875 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.525 -0.2625   -0.7875 -0.525 -0.2925   -0.7875 -0.45 -0.2925   -0.7875 -0.45 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.525 -0.2625   -0.7875 -0.45 -0.2625   -0.7969 -0.45 -0.2344   -0.7969 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7969 -0.525 -0.2344   -0.7969 -0.45 -0.2344   -0.825 -0.45 -0.225   -0.825 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.825 -0.525 -0.225   -0.825 -0.45 -0.225   -0.855 -0.45 -0.225   -0.855 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.855 -0.525 -0.225   -0.855 -0.45 -0.225   -0.8625 -0.45 -0.1875   -0.8625 -0.525 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8625 -0.525 -0.1875   -0.8625 -0.45 -0.1875   -0.855 -0.45 -0.15   -0.855 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.855 -0.525 -0.15   -0.855 -0.45 -0.15   -0.825 -0.45 -0.15   -0.825 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.825 -0.525 -0.15   -0.825 -0.45 -0.15   -0.7969 -0.45 -0.1406   -0.7969 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7969 -0.525 -0.1406   -0.7969 -0.45 -0.1406   -0.7875 -0.45 -0.1125   -0.7875 -0.525 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.525 -0.1125   -0.7875 -0.45 -0.1125   -0.7875 -0.45 -0.0825   -0.7875 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.45 -0.0825   -0.75 -0.45 -0.075   -0.75 -0.525 -0.075   -0.7875 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.525 -0.075   -0.75 -0.45 -0.075   -0.7125 -0.45 -0.0825   -0.7125 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.525 -0.0825   -0.7125 -0.45 -0.0825   -0.7125 -0.45 -0.1125   -0.7125 -0.525 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.525 -0.1125   -0.7125 -0.45 -0.1125   -0.7031 -0.45 -0.1406   -0.7031 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7031 -0.525 -0.1406   -0.7031 -0.45 -0.1406   -0.675 -0.45 -0.15   -0.675 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.675 -0.525 -0.15   -0.675 -0.45 -0.15   -0.645 -0.45 -0.15   -0.645 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.645 -0.525 -0.15   -0.645 -0.45 -0.15   -0.6375 -0.45 -0.1875   -0.6375 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6461 -0.45 -0.2306   -0.6704 -0.45 -0.2671   -0.7069 -0.45 -0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7931 -0.45 -0.2914   -0.8296 -0.45 -0.2671   -0.8539 -0.45 -0.2306 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.45 -0.1444   -0.8296 -0.45 -0.1079   -0.7931 -0.45 -0.0836 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.45 -0.0836   -0.6704 -0.45 -0.1079   -0.6461 -0.45 -0.1444 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6461 -0.45 -0.2306   -0.7069 -0.45 -0.2914   -0.7031 -0.45 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7031 -0.45 -0.2344   -0.675 -0.45 -0.225   -0.645 -0.45 -0.225   -0.6461 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.45 -0.2625   -0.7031 -0.45 -0.2344   -0.7069 -0.45 -0.2914   -0.7125 -0.45 -0.2925 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7969 -0.45 -0.2344   -0.7931 -0.45 -0.2914   -0.8539 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7969 -0.45 -0.2344   -0.7875 -0.45 -0.2625   -0.7875 -0.45 -0.2925   -0.7931 -0.45 -0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.855 -0.45 -0.225   -0.825 -0.45 -0.225   -0.7969 -0.45 -0.2344   -0.8539 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.825 -0.45 -0.15   -0.855 -0.45 -0.15   -0.8539 -0.45 -0.1444   -0.7969 -0.45 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.45 -0.1444   -0.7931 -0.45 -0.0836   -0.7969 -0.45 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7931 -0.45 -0.0836   -0.7875 -0.45 -0.0825   -0.7875 -0.45 -0.1125   -0.7969 -0.45 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.45 -0.0836   -0.6461 -0.45 -0.1444   -0.7031 -0.45 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.45 -0.0825   -0.7069 -0.45 -0.0836   -0.7031 -0.45 -0.1406   -0.7125 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.675 -0.45 -0.15   -0.7031 -0.45 -0.1406   -0.6461 -0.45 -0.1444   -0.645 -0.45 -0.15 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.525 -0.2914   -0.6704 -0.525 -0.2671   -0.6461 -0.525 -0.2306 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6461 -0.525 -0.1444   -0.6704 -0.525 -0.1079   -0.7069 -0.525 -0.0836 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7931 -0.525 -0.0836   -0.8296 -0.525 -0.1079   -0.8539 -0.525 -0.1444 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.525 -0.2306   -0.8296 -0.525 -0.2671   -0.7931 -0.525 -0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.525 -0.2914   -0.6461 -0.525 -0.2306   -0.7031 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7031 -0.525 -0.2344   -0.7125 -0.525 -0.2625   -0.7125 -0.525 -0.2925   -0.7069 -0.525 -0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.675 -0.525 -0.225   -0.7031 -0.525 -0.2344   -0.6461 -0.525 -0.2306   -0.645 -0.525 -0.225 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7031 -0.525 -0.1406   -0.6461 -0.525 -0.1444   -0.7069 -0.525 -0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7031 -0.525 -0.1406   -0.675 -0.525 -0.15   -0.645 -0.525 -0.15   -0.6461 -0.525 -0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.525 -0.0825   -0.7125 -0.525 -0.1125   -0.7031 -0.525 -0.1406   -0.7069 -0.525 -0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.525 -0.1125   -0.7875 -0.525 -0.0825   -0.7931 -0.525 -0.0836   -0.7969 -0.525 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7931 -0.525 -0.0836   -0.8539 -0.525 -0.1444   -0.7969 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8539 -0.525 -0.1444   -0.855 -0.525 -0.15   -0.825 -0.525 -0.15   -0.7969 -0.525 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.525 -0.2306   -0.7931 -0.525 -0.2914   -0.7969 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.855 -0.525 -0.225   -0.8539 -0.525 -0.2306   -0.7969 -0.525 -0.2344   -0.825 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7875 -0.525 -0.2625   -0.7969 -0.525 -0.2344   -0.7931 -0.525 -0.2914   -0.7875 -0.525 -0.2925 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6461 -0.45 -0.2306   -0.6375 -0.45 -0.1875   -0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6705 -0.45 -0.267   -0.6461 -0.45 -0.2306   -0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.45 -0.2914   -0.6705 -0.45 -0.267   -0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.75 -0.45 -0.3   -0.7069 -0.45 -0.2914   -0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7931 -0.45 -0.2914   -0.75 -0.45 -0.3   -0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8295 -0.45 -0.267   -0.7931 -0.45 -0.2914   -0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.45 -0.2306   -0.8295 -0.45 -0.267   -0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8625 -0.45 -0.1875   -0.8539 -0.45 -0.2306   -0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8539 -0.45 -0.1444   -0.8625 -0.45 -0.1875   -0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.8295 -0.45 -0.108   -0.8539 -0.45 -0.1444   -0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7931 -0.45 -0.0836   -0.8295 -0.45 -0.108   -0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.75 -0.45 -0.075   -0.7931 -0.45 -0.0836   -0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.7069 -0.45 -0.0836   -0.75 -0.45 -0.075   -0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6705 -0.45 -0.108   -0.7069 -0.45 -0.0836   -0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6461 -0.45 -0.1444   -0.6705 -0.45 -0.108   -0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray -0.6375 -0.45 -0.1875   -0.6461 -0.45 -0.1444   -0.6375 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.525 -0.3375   1.05 -0.525 -0.4005   1.05 -0.525 0.0255   0.9 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.525 0.0255   1.0152 -0.525 0.0777   0.963 -0.525 0.1125   0.9 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.525 0.0255   1.05 -0.525 -0.4005   1.05 -0.6 -0.4005   1.05 -0.6 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0965 -0.6 -0.331   1.0965 -0.6 -0.044   1.05 -0.6 0.0255   1.05 -0.6 -0.4005 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0965 -0.6 -0.044   1.0965 -0.6 -0.331   1.125 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 -0.1875   1.0965 -0.45 -0.044   1.0965 -0.6 -0.044   1.125 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0965 -0.45 -0.331   1.125 -0.45 -0.1875   1.125 -0.6 -0.1875   1.0965 -0.6 -0.331 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0965 -0.45 -0.044   1.125 -0.45 -0.1875   1.0965 -0.45 -0.331 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0965 -0.45 -0.331   1.0965 -0.6 -0.331   1.05 -0.6 -0.4005   1.05 -0.525 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0965 -0.6 -0.044   1.0965 -0.45 -0.044   1.05 -0.525 0.0255   1.05 -0.6 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0428 -0.45 0.0364   1.0428 -0.45 -0.4114   0.8625 -0.45 -0.3   0.8625 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0428 -0.45 0.0364   1.0965 -0.45 -0.044   1.0965 -0.45 -0.331   1.0428 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0428 -0.45 0.0364   1.0152 -0.45 0.0777   1.0152 -0.525 0.0777   1.05 -0.525 0.0255 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0428 -0.45 0.0364   1.05 -0.525 0.0255   1.0965 -0.45 -0.044 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0965 -0.45 -0.331   1.05 -0.525 -0.4005   1.0428 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.525 -0.4005   1.0152 -0.525 -0.4527   1.0152 -0.45 -0.4527   1.0428 -0.45 -0.4114 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.525 -0.0375   0.963 -0.525 0.1125   0.537 -0.525 0.1125   0.6 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.537 -0.525 0.1125   0.4848 -0.525 0.0777   0.45 -0.525 0.0255   0.6 -0.525 -0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.537 -0.525 0.1125   0.963 -0.525 0.1125   0.963 -0.6 0.1125   0.537 -0.6 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8935 -0.6 0.159   0.6065 -0.6 0.159   0.537 -0.6 0.1125   0.963 -0.6 0.1125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6065 -0.6 0.159   0.8935 -0.6 0.159   0.75 -0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.45 0.1875   0.6065 -0.45 0.159   0.6065 -0.6 0.159   0.75 -0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8935 -0.45 0.159   0.75 -0.45 0.1875   0.75 -0.6 0.1875   0.8935 -0.6 0.159 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6065 -0.45 0.159   0.75 -0.45 0.1875   0.8935 -0.45 0.159 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8935 -0.45 0.159   0.8935 -0.6 0.159   0.963 -0.6 0.1125   0.963 -0.525 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6065 -0.6 0.159   0.6065 -0.45 0.159   0.537 -0.525 0.1125   0.537 -0.6 0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5261 -0.45 0.1053   0.9739 -0.45 0.1053   0.8625 -0.45 -0.075   0.6375 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5261 -0.45 0.1053   0.6065 -0.45 0.159   0.8935 -0.45 0.159   0.9739 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5261 -0.45 0.1053   0.4848 -0.45 0.0777   0.4848 -0.525 0.0777   0.537 -0.525 0.1125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.5261 -0.45 0.1053   0.537 -0.525 0.1125   0.6065 -0.45 0.159 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8935 -0.45 0.159   0.963 -0.525 0.1125   0.9739 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.963 -0.525 0.1125   1.0152 -0.525 0.0777   1.0152 -0.45 0.0777   0.9739 -0.45 0.1053 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.525 -0.0375   0.45 -0.525 0.0255   0.45 -0.525 -0.4005   0.6 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.45 -0.525 -0.4005   0.4848 -0.525 -0.4527   0.537 -0.525 -0.4875   0.6 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.45 -0.525 -0.4005   0.45 -0.525 0.0255   0.45 -0.6 0.0255   0.45 -0.6 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4035 -0.6 -0.044   0.4035 -0.6 -0.331   0.45 -0.6 -0.4005   0.45 -0.6 0.0255 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4035 -0.6 -0.331   0.4035 -0.6 -0.044   0.375 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 -0.1875   0.4035 -0.45 -0.331   0.4035 -0.6 -0.331   0.375 -0.6 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4035 -0.45 -0.044   0.375 -0.45 -0.1875   0.375 -0.6 -0.1875   0.4035 -0.6 -0.044 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4035 -0.45 -0.331   0.375 -0.45 -0.1875   0.4035 -0.45 -0.044 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4035 -0.45 -0.044   0.4035 -0.6 -0.044   0.45 -0.6 0.0255   0.45 -0.525 0.0255 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4035 -0.6 -0.331   0.4035 -0.45 -0.331   0.45 -0.525 -0.4005   0.45 -0.6 -0.4005 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4572 -0.45 -0.4114   0.4572 -0.45 0.0364   0.6375 -0.45 -0.075   0.6375 -0.45 -0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4572 -0.45 -0.4114   0.4035 -0.45 -0.331   0.4035 -0.45 -0.044   0.4572 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4572 -0.45 -0.4114   0.4848 -0.45 -0.4527   0.4848 -0.525 -0.4527   0.45 -0.525 -0.4005 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4572 -0.45 -0.4114   0.45 -0.525 -0.4005   0.4035 -0.45 -0.331 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4035 -0.45 -0.044   0.45 -0.525 0.0255   0.4572 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.45 -0.525 0.0255   0.4848 -0.525 0.0777   0.4848 -0.45 0.0777   0.4572 -0.45 0.0364 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.525 -0.3375   0.537 -0.525 -0.4875   0.963 -0.525 -0.4875   0.9 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.963 -0.525 -0.4875   1.0152 -0.525 -0.4527   1.05 -0.525 -0.4005   0.9 -0.525 -0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.963 -0.525 -0.4875   0.537 -0.525 -0.4875   0.537 -0.6 -0.4875   0.963 -0.6 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6065 -0.6 -0.534   0.8935 -0.6 -0.534   0.963 -0.6 -0.4875   0.537 -0.6 -0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8935 -0.6 -0.534   0.6065 -0.6 -0.534   0.75 -0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.45 -0.5625   0.8935 -0.45 -0.534   0.8935 -0.6 -0.534   0.75 -0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6065 -0.45 -0.534   0.75 -0.45 -0.5625   0.75 -0.6 -0.5625   0.6065 -0.6 -0.534 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8935 -0.45 -0.534   0.75 -0.45 -0.5625   0.6065 -0.45 -0.534 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6065 -0.45 -0.534   0.6065 -0.6 -0.534   0.537 -0.6 -0.4875   0.537 -0.525 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8935 -0.6 -0.534   0.8935 -0.45 -0.534   0.963 -0.525 -0.4875   0.963 -0.6 -0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9739 -0.45 -0.4803   0.5261 -0.45 -0.4803   0.6375 -0.45 -0.3   0.8625 -0.45 -0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9739 -0.45 -0.4803   0.8935 -0.45 -0.534   0.6065 -0.45 -0.534   0.5261 -0.45 -0.4803 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9739 -0.45 -0.4803   1.0152 -0.45 -0.4527   1.0152 -0.525 -0.4527   0.963 -0.525 -0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.9739 -0.45 -0.4803   0.963 -0.525 -0.4875   0.8935 -0.45 -0.534 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6065 -0.45 -0.534   0.537 -0.525 -0.4875   0.5261 -0.45 -0.4803 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.537 -0.525 -0.4875   0.4848 -0.525 -0.4527   0.4848 -0.45 -0.4527   0.5261 -0.45 -0.4803 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8886 -0.525 -0.2449   0.9 -0.525 -0.3375   0.9 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8561 -0.525 -0.2936   0.9 -0.525 -0.3375   0.8886 -0.525 -0.2449 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8074 -0.525 -0.3261   0.9 -0.525 -0.3375   0.8561 -0.525 -0.2936 LAYER wolftrapfoot
+TRI ld_dark_gray 0.75 -0.525 -0.3375   0.9 -0.525 -0.3375   0.8074 -0.525 -0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6926 -0.525 -0.3261   0.6 -0.525 -0.3375   0.75 -0.525 -0.3375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6439 -0.525 -0.2936   0.6 -0.525 -0.3375   0.6926 -0.525 -0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6114 -0.525 -0.2449   0.6 -0.525 -0.3375   0.6439 -0.525 -0.2936 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6 -0.525 -0.1875   0.6 -0.525 -0.3375   0.6114 -0.525 -0.2449 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6114 -0.525 -0.1301   0.6 -0.525 -0.0375   0.6 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6439 -0.525 -0.0814   0.6 -0.525 -0.0375   0.6114 -0.525 -0.1301 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6926 -0.525 -0.0489   0.6 -0.525 -0.0375   0.6439 -0.525 -0.0814 LAYER wolftrapfoot
+TRI ld_dark_gray 0.75 -0.525 -0.0375   0.6 -0.525 -0.0375   0.6926 -0.525 -0.0489 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8074 -0.525 -0.0489   0.9 -0.525 -0.0375   0.75 -0.525 -0.0375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8561 -0.525 -0.0814   0.9 -0.525 -0.0375   0.8074 -0.525 -0.0489 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8886 -0.525 -0.1301   0.9 -0.525 -0.0375   0.8561 -0.525 -0.0814 LAYER wolftrapfoot
+TRI ld_dark_gray 0.9 -0.525 -0.1875   0.9 -0.525 -0.0375   0.8886 -0.525 -0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8625 -0.525 -0.1875   0.8625 -0.45 -0.1875   0.855 -0.45 -0.225   0.855 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.825 -0.525 -0.225   0.855 -0.525 -0.225   0.855 -0.45 -0.225   0.825 -0.45 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.825 -0.525 -0.225   0.825 -0.45 -0.225   0.7969 -0.45 -0.2344   0.7969 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7969 -0.525 -0.2344   0.7969 -0.45 -0.2344   0.7875 -0.45 -0.2625   0.7875 -0.525 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.525 -0.2625   0.7875 -0.45 -0.2625   0.7875 -0.45 -0.2925   0.7875 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.45 -0.2925   0.75 -0.45 -0.3   0.75 -0.525 -0.3   0.7875 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.525 -0.3   0.75 -0.45 -0.3   0.7125 -0.45 -0.2925   0.7125 -0.525 -0.2925 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.525 -0.2625   0.7125 -0.525 -0.2925   0.7125 -0.45 -0.2925   0.7125 -0.45 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.525 -0.2625   0.7125 -0.45 -0.2625   0.7031 -0.45 -0.2344   0.7031 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7031 -0.525 -0.2344   0.7031 -0.45 -0.2344   0.675 -0.45 -0.225   0.675 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.675 -0.525 -0.225   0.675 -0.45 -0.225   0.645 -0.45 -0.225   0.645 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.645 -0.525 -0.225   0.645 -0.45 -0.225   0.6375 -0.45 -0.1875   0.6375 -0.525 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6375 -0.525 -0.1875   0.6375 -0.45 -0.1875   0.645 -0.45 -0.15   0.645 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.645 -0.525 -0.15   0.645 -0.45 -0.15   0.675 -0.45 -0.15   0.675 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.675 -0.525 -0.15   0.675 -0.45 -0.15   0.7031 -0.45 -0.1406   0.7031 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7031 -0.525 -0.1406   0.7031 -0.45 -0.1406   0.7125 -0.45 -0.1125   0.7125 -0.525 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.525 -0.1125   0.7125 -0.45 -0.1125   0.7125 -0.45 -0.0825   0.7125 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.45 -0.0825   0.75 -0.45 -0.075   0.75 -0.525 -0.075   0.7125 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.525 -0.075   0.75 -0.45 -0.075   0.7875 -0.45 -0.0825   0.7875 -0.525 -0.0825 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.525 -0.0825   0.7875 -0.45 -0.0825   0.7875 -0.45 -0.1125   0.7875 -0.525 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.525 -0.1125   0.7875 -0.45 -0.1125   0.7969 -0.45 -0.1406   0.7969 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7969 -0.525 -0.1406   0.7969 -0.45 -0.1406   0.825 -0.45 -0.15   0.825 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.825 -0.525 -0.15   0.825 -0.45 -0.15   0.855 -0.45 -0.15   0.855 -0.525 -0.15 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.855 -0.525 -0.15   0.855 -0.45 -0.15   0.8625 -0.45 -0.1875   0.8625 -0.525 -0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8539 -0.45 -0.2306   0.8296 -0.45 -0.2671   0.7931 -0.45 -0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7069 -0.45 -0.2914   0.6704 -0.45 -0.2671   0.6461 -0.45 -0.2306 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.45 -0.1444   0.6704 -0.45 -0.1079   0.7069 -0.45 -0.0836 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.45 -0.0836   0.8296 -0.45 -0.1079   0.8539 -0.45 -0.1444 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8539 -0.45 -0.2306   0.7931 -0.45 -0.2914   0.7969 -0.45 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7969 -0.45 -0.2344   0.825 -0.45 -0.225   0.855 -0.45 -0.225   0.8539 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.45 -0.2625   0.7969 -0.45 -0.2344   0.7931 -0.45 -0.2914   0.7875 -0.45 -0.2925 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7031 -0.45 -0.2344   0.7069 -0.45 -0.2914   0.6461 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7031 -0.45 -0.2344   0.7125 -0.45 -0.2625   0.7125 -0.45 -0.2925   0.7069 -0.45 -0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.645 -0.45 -0.225   0.675 -0.45 -0.225   0.7031 -0.45 -0.2344   0.6461 -0.45 -0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.675 -0.45 -0.15   0.645 -0.45 -0.15   0.6461 -0.45 -0.1444   0.7031 -0.45 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.45 -0.1444   0.7069 -0.45 -0.0836   0.7031 -0.45 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7069 -0.45 -0.0836   0.7125 -0.45 -0.0825   0.7125 -0.45 -0.1125   0.7031 -0.45 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.45 -0.0836   0.8539 -0.45 -0.1444   0.7969 -0.45 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.45 -0.0825   0.7931 -0.45 -0.0836   0.7969 -0.45 -0.1406   0.7875 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.825 -0.45 -0.15   0.7969 -0.45 -0.1406   0.8539 -0.45 -0.1444   0.855 -0.45 -0.15 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.525 -0.2914   0.8296 -0.525 -0.2671   0.8539 -0.525 -0.2306 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8539 -0.525 -0.1444   0.8296 -0.525 -0.1079   0.7931 -0.525 -0.0836 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7069 -0.525 -0.0836   0.6704 -0.525 -0.1079   0.6461 -0.525 -0.1444 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.525 -0.2306   0.6704 -0.525 -0.2671   0.7069 -0.525 -0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.525 -0.2914   0.8539 -0.525 -0.2306   0.7969 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7969 -0.525 -0.2344   0.7875 -0.525 -0.2625   0.7875 -0.525 -0.2925   0.7931 -0.525 -0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.825 -0.525 -0.225   0.7969 -0.525 -0.2344   0.8539 -0.525 -0.2306   0.855 -0.525 -0.225 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7969 -0.525 -0.1406   0.8539 -0.525 -0.1444   0.7931 -0.525 -0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7969 -0.525 -0.1406   0.825 -0.525 -0.15   0.855 -0.525 -0.15   0.8539 -0.525 -0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7875 -0.525 -0.0825   0.7875 -0.525 -0.1125   0.7969 -0.525 -0.1406   0.7931 -0.525 -0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.525 -0.1125   0.7125 -0.525 -0.0825   0.7069 -0.525 -0.0836   0.7031 -0.525 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7069 -0.525 -0.0836   0.6461 -0.525 -0.1444   0.7031 -0.525 -0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6461 -0.525 -0.1444   0.645 -0.525 -0.15   0.675 -0.525 -0.15   0.7031 -0.525 -0.1406 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.525 -0.2306   0.7069 -0.525 -0.2914   0.7031 -0.525 -0.2344 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.645 -0.525 -0.225   0.6461 -0.525 -0.2306   0.7031 -0.525 -0.2344   0.675 -0.525 -0.225 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.525 -0.2625   0.7031 -0.525 -0.2344   0.7069 -0.525 -0.2914   0.7125 -0.525 -0.2925 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8539 -0.45 -0.2306   0.8625 -0.45 -0.1875   0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8295 -0.45 -0.267   0.8539 -0.45 -0.2306   0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.45 -0.2914   0.8295 -0.45 -0.267   0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.75 -0.45 -0.3   0.7931 -0.45 -0.2914   0.8625 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7069 -0.45 -0.2914   0.75 -0.45 -0.3   0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6705 -0.45 -0.267   0.7069 -0.45 -0.2914   0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.45 -0.2306   0.6705 -0.45 -0.267   0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6375 -0.45 -0.1875   0.6461 -0.45 -0.2306   0.6375 -0.45 -0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6461 -0.45 -0.1444   0.6375 -0.45 -0.1875   0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.6705 -0.45 -0.108   0.6461 -0.45 -0.1444   0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7069 -0.45 -0.0836   0.6705 -0.45 -0.108   0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.75 -0.45 -0.075   0.7069 -0.45 -0.0836   0.6375 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.7931 -0.45 -0.0836   0.75 -0.45 -0.075   0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8295 -0.45 -0.108   0.7931 -0.45 -0.0836   0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8539 -0.45 -0.1444   0.8295 -0.45 -0.108   0.8625 -0.45 -0.075 LAYER wolftrapfoot
+TRI ld_dark_gray 0.8625 -0.45 -0.1875   0.8539 -0.45 -0.1444   0.8625 -0.45 -0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.3 -1.1575   0.75 -0.3 -1.212   0.375 -0.3 -1.3125   0.9053 -0.3 -1.0928 LAYER wolftrapfoot
+TRI ld_dark_gray 0.45 -0.45 -1.2375   0.375 -0.45 -1.3125   0.5625 -0.45 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.5625 -0.45 -1.2375   0.375 -0.45 -1.3125   0.642 -0.45 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.45 -1.2375   0.375 -0.45 -1.3125   0.75 -0.45 -1.212 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.45 -1.2375   0.75 -0.45 -1.212   0.642 -0.45 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6572 -0.45 -1.1818   0.642 -0.45 -1.2045   0.75 -0.45 -1.212   0.7125 -0.45 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.45 -1.212   0.8152 -0.45 -1.1684   0.7995 -0.45 -1.146   0.7125 -0.45 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4729 -0.3 -1.3061   0.4729 -0.45 -1.3061   0.375 -0.45 -1.3125   0.375 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5691 -0.3 -1.2869   0.5691 -0.45 -1.2869   0.4729 -0.45 -1.3061   0.4729 -0.3 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.662 -0.3 -1.2554   0.662 -0.45 -1.2554   0.5691 -0.45 -1.2869   0.5691 -0.3 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.3 -1.212   0.75 -0.45 -1.212   0.662 -0.45 -1.2554   0.662 -0.3 -1.2554 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.45 -1.212   0.375 -0.45 -1.3125   0.4729 -0.45 -1.3061   0.662 -0.45 -1.2554 LAYER wolftrapfoot
+TRI ld_dark_gray 0.662 -0.45 -1.2554   0.4729 -0.45 -1.3061   0.5691 -0.45 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.375 -1.1575   0.9053 -0.375 -1.0928   0.7995 -0.375 -1.146   0.8152 -0.375 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.375 -1.0928   0.45 -0.375 -1.2375   0.642 -0.375 -1.2045   0.7995 -0.375 -1.146 LAYER wolftrapfoot
+TRI ld_dark_gray 0.45 -0.375 -1.2375   0.5625 -0.375 -1.2375   0.642 -0.375 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.3 -1.212   0.8152 -0.375 -1.1684   0.8152 -0.45 -1.1684   0.75 -0.45 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8152 -0.375 -1.1684   0.75 -0.3 -1.212   0.8316 -0.3 -1.1575   0.8316 -0.375 -1.1575 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.45 -0.375 -1.2375   0.45 -0.45 -1.2375   0.5625 -0.45 -1.2375   0.5625 -0.375 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6056 -0.45 -1.2289   0.6056 -0.375 -1.2289   0.5625 -0.375 -1.2375   0.5625 -0.45 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.642 -0.45 -1.2045   0.642 -0.375 -1.2045   0.6056 -0.375 -1.2289   0.6056 -0.45 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.45 -1.2375   0.6056 -0.45 -1.2289   0.5625 -0.45 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.45 -1.2375   0.642 -0.45 -1.2045   0.6056 -0.45 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray 0.5625 -0.375 -1.2375   0.6056 -0.375 -1.2289   0.642 -0.375 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6572 -0.45 -1.1818   0.6572 -0.375 -1.1818   0.642 -0.375 -1.2045   0.642 -0.45 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.45 -1.146   0.7125 -0.375 -1.146   0.6572 -0.375 -1.1818   0.6572 -0.45 -1.1818 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7995 -0.45 -1.146   0.7995 -0.375 -1.146   0.7125 -0.375 -1.146   0.7125 -0.45 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8152 -0.45 -1.1684   0.8152 -0.375 -1.1684   0.7995 -0.375 -1.146   0.7995 -0.45 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.3 -1.1575   0.9053 -0.3 -1.0928   0.9053 -0.375 -1.0928   0.8316 -0.375 -1.1575 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.3 -1.0191   0.9053 -0.3 -1.0928   1.125 -0.3 -0.5625   1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.6375   1.05 -0.45 -0.75   1.125 -0.45 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.75   1.05 -0.45 -0.8295   1.125 -0.45 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.8295   1.0245 -0.45 -0.9375   1.125 -0.45 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.8295   1.017 -0.45 -0.8295   1.0245 -0.45 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9943 -0.45 -0.8447   0.9585 -0.45 -0.9   1.0245 -0.45 -0.9375   1.017 -0.45 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.45 -0.9375   0.9585 -0.45 -0.9   0.9585 -0.45 -0.987   0.9809 -0.45 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.1186 -0.3 -0.6604   1.125 -0.3 -0.5625   1.125 -0.45 -0.5625   1.1186 -0.45 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0994 -0.3 -0.7566   1.1186 -0.3 -0.6604   1.1186 -0.45 -0.6604   1.0994 -0.45 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0679 -0.3 -0.8495   1.0994 -0.3 -0.7566   1.0994 -0.45 -0.7566   1.0679 -0.45 -0.8495 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.3 -0.9375   1.0679 -0.3 -0.8495   1.0679 -0.45 -0.8495   1.0245 -0.45 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.45 -0.9375   1.0679 -0.45 -0.8495   1.1186 -0.45 -0.6604   1.125 -0.45 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0679 -0.45 -0.8495   1.0994 -0.45 -0.7566   1.1186 -0.45 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.375 -1.0191   0.9809 -0.375 -1.0027   0.9585 -0.375 -0.987   0.9053 -0.375 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.375 -1.0928   0.9585 -0.375 -0.987   1.017 -0.375 -0.8295   1.05 -0.375 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.375 -0.6375   1.017 -0.375 -0.8295   1.05 -0.375 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.3 -0.9375   1.0245 -0.45 -0.9375   0.9809 -0.45 -1.0027   0.9809 -0.375 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9809 -0.375 -1.0027   0.97 -0.375 -1.0191   0.97 -0.3 -1.0191   1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.375 -0.6375   1.05 -0.375 -0.75   1.05 -0.45 -0.75   1.05 -0.45 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0414 -0.45 -0.7931   1.05 -0.45 -0.75   1.05 -0.375 -0.75   1.0414 -0.375 -0.7931 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.017 -0.45 -0.8295   1.0414 -0.45 -0.7931   1.0414 -0.375 -0.7931   1.017 -0.375 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.8295   1.05 -0.45 -0.75   1.0414 -0.45 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.45 -0.8295   1.0414 -0.45 -0.7931   1.017 -0.45 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.375 -0.75   1.017 -0.375 -0.8295   1.0414 -0.375 -0.7931 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9943 -0.45 -0.8447   1.017 -0.45 -0.8295   1.017 -0.375 -0.8295   0.9943 -0.375 -0.8447 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9585 -0.45 -0.9   0.9943 -0.45 -0.8447   0.9943 -0.375 -0.8447   0.9585 -0.375 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9585 -0.45 -0.987   0.9585 -0.45 -0.9   0.9585 -0.375 -0.9   0.9585 -0.375 -0.987 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9809 -0.45 -1.0027   0.9585 -0.45 -0.987   0.9585 -0.375 -0.987   0.9809 -0.375 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.3 -1.0191   0.97 -0.375 -1.0191   0.9053 -0.375 -1.0928   0.9053 -0.3 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 -0.2625   0.075 -0.375 -0.2625   1.05 -0.375 -0.2625   1.05 -0.45 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 -0.2625   0.075 -0.45 -1.2375   0.075 -0.375 -1.2375   0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 -1.3125   0 -0.3 -0.1875   0.9053 -0.3 -1.0928   0.375 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 -0.5625   0.9053 -0.3 -1.0928   0 -0.3 -0.1875   1.125 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 -1.3125   0.075 -0.45 -1.2375   0.075 -0.45 -0.2625   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 -0.2625   1.05 -0.45 -0.2625   1.125 -0.45 -0.1875   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 -1.3125   0.45 -0.45 -1.2375   0.075 -0.45 -1.2375   0 -0.45 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 -0.5625   1.125 -0.45 -0.1875   1.05 -0.45 -0.2625   1.05 -0.45 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 -1.3125   0 -0.3 -1.3125   0.375 -0.3 -1.3125   0.375 -0.45 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 -0.1875   1.125 -0.45 -0.5625   1.125 -0.3 -0.5625   1.125 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 -1.2375   0.45 -0.45 -1.2375   0.45 -0.375 -1.2375   0.075 -0.375 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.45 -0.2625   1.05 -0.375 -0.2625   1.05 -0.375 -0.6375   1.05 -0.45 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.375 -1.0928   1.05 -0.375 -0.6375   1.05 -0.375 -0.2625   0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.375 -1.2375   0.45 -0.375 -1.2375   0.9053 -0.375 -1.0928   0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.3 -1.0191   -1.0245 -0.3 -0.9375   -1.125 -0.3 -0.5625   -0.9053 -0.3 -1.0928 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.6375   -1.125 -0.45 -0.5625   -1.05 -0.45 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.75   -1.125 -0.45 -0.5625   -1.05 -0.45 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.8295   -1.125 -0.45 -0.5625   -1.0245 -0.45 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.8295   -1.0245 -0.45 -0.9375   -1.017 -0.45 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9943 -0.45 -0.8447   -1.017 -0.45 -0.8295   -1.0245 -0.45 -0.9375   -0.9585 -0.45 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.45 -0.9375   -0.9809 -0.45 -1.0027   -0.9585 -0.45 -0.987   -0.9585 -0.45 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.1186 -0.3 -0.6604   -1.1186 -0.45 -0.6604   -1.125 -0.45 -0.5625   -1.125 -0.3 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0994 -0.3 -0.7566   -1.0994 -0.45 -0.7566   -1.1186 -0.45 -0.6604   -1.1186 -0.3 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0679 -0.3 -0.8495   -1.0679 -0.45 -0.8495   -1.0994 -0.45 -0.7566   -1.0994 -0.3 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.3 -0.9375   -1.0245 -0.45 -0.9375   -1.0679 -0.45 -0.8495   -1.0679 -0.3 -0.8495 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.45 -0.9375   -1.125 -0.45 -0.5625   -1.1186 -0.45 -0.6604   -1.0679 -0.45 -0.8495 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0679 -0.45 -0.8495   -1.1186 -0.45 -0.6604   -1.0994 -0.45 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.375 -1.0191   -0.9053 -0.375 -1.0928   -0.9585 -0.375 -0.987   -0.9809 -0.375 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.375 -1.0928   -1.05 -0.375 -0.6375   -1.017 -0.375 -0.8295   -0.9585 -0.375 -0.987 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.375 -0.6375   -1.05 -0.375 -0.75   -1.017 -0.375 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.3 -0.9375   -0.9809 -0.375 -1.0027   -0.9809 -0.45 -1.0027   -1.0245 -0.45 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9809 -0.375 -1.0027   -1.0245 -0.3 -0.9375   -0.97 -0.3 -1.0191   -0.97 -0.375 -1.0191 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.375 -0.6375   -1.05 -0.45 -0.6375   -1.05 -0.45 -0.75   -1.05 -0.375 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0414 -0.45 -0.7931   -1.0414 -0.375 -0.7931   -1.05 -0.375 -0.75   -1.05 -0.45 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.017 -0.45 -0.8295   -1.017 -0.375 -0.8295   -1.0414 -0.375 -0.7931   -1.0414 -0.45 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.8295   -1.0414 -0.45 -0.7931   -1.05 -0.45 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.45 -0.8295   -1.017 -0.45 -0.8295   -1.0414 -0.45 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.375 -0.75   -1.0414 -0.375 -0.7931   -1.017 -0.375 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9943 -0.45 -0.8447   -0.9943 -0.375 -0.8447   -1.017 -0.375 -0.8295   -1.017 -0.45 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9585 -0.45 -0.9   -0.9585 -0.375 -0.9   -0.9943 -0.375 -0.8447   -0.9943 -0.45 -0.8447 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9585 -0.45 -0.987   -0.9585 -0.375 -0.987   -0.9585 -0.375 -0.9   -0.9585 -0.45 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9809 -0.45 -1.0027   -0.9809 -0.375 -1.0027   -0.9585 -0.375 -0.987   -0.9585 -0.45 -0.987 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.3 -1.0191   -0.9053 -0.3 -1.0928   -0.9053 -0.375 -1.0928   -0.97 -0.375 -1.0191 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.3 -1.1575   -0.9053 -0.3 -1.0928   -0.375 -0.3 -1.3125   -0.75 -0.3 -1.212 LAYER wolftrapfoot
+TRI ld_dark_gray -0.45 -0.45 -1.2375   -0.5625 -0.45 -1.2375   -0.375 -0.45 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.5625 -0.45 -1.2375   -0.642 -0.45 -1.2375   -0.375 -0.45 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.45 -1.2375   -0.75 -0.45 -1.212   -0.375 -0.45 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.45 -1.2375   -0.642 -0.45 -1.2045   -0.75 -0.45 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6572 -0.45 -1.1818   -0.7125 -0.45 -1.146   -0.75 -0.45 -1.212   -0.642 -0.45 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.45 -1.212   -0.7125 -0.45 -1.146   -0.7995 -0.45 -1.146   -0.8152 -0.45 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4729 -0.3 -1.3061   -0.375 -0.3 -1.3125   -0.375 -0.45 -1.3125   -0.4729 -0.45 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5691 -0.3 -1.2869   -0.4729 -0.3 -1.3061   -0.4729 -0.45 -1.3061   -0.5691 -0.45 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.662 -0.3 -1.2554   -0.5691 -0.3 -1.2869   -0.5691 -0.45 -1.2869   -0.662 -0.45 -1.2554 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.3 -1.212   -0.662 -0.3 -1.2554   -0.662 -0.45 -1.2554   -0.75 -0.45 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.45 -1.212   -0.662 -0.45 -1.2554   -0.4729 -0.45 -1.3061   -0.375 -0.45 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.662 -0.45 -1.2554   -0.5691 -0.45 -1.2869   -0.4729 -0.45 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.375 -1.1575   -0.8152 -0.375 -1.1684   -0.7995 -0.375 -1.146   -0.9053 -0.375 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.375 -1.0928   -0.7995 -0.375 -1.146   -0.642 -0.375 -1.2045   -0.45 -0.375 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.45 -0.375 -1.2375   -0.642 -0.375 -1.2045   -0.5625 -0.375 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.3 -1.212   -0.75 -0.45 -1.212   -0.8152 -0.45 -1.1684   -0.8152 -0.375 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8152 -0.375 -1.1684   -0.8316 -0.375 -1.1575   -0.8316 -0.3 -1.1575   -0.75 -0.3 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.45 -0.375 -1.2375   -0.5625 -0.375 -1.2375   -0.5625 -0.45 -1.2375   -0.45 -0.45 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6056 -0.45 -1.2289   -0.5625 -0.45 -1.2375   -0.5625 -0.375 -1.2375   -0.6056 -0.375 -1.2289 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.642 -0.45 -1.2045   -0.6056 -0.45 -1.2289   -0.6056 -0.375 -1.2289   -0.642 -0.375 -1.2045 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.45 -1.2375   -0.5625 -0.45 -1.2375   -0.6056 -0.45 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.45 -1.2375   -0.6056 -0.45 -1.2289   -0.642 -0.45 -1.2045 LAYER wolftrapfoot
+TRI ld_dark_gray -0.5625 -0.375 -1.2375   -0.642 -0.375 -1.2045   -0.6056 -0.375 -1.2289 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6572 -0.45 -1.1818   -0.642 -0.45 -1.2045   -0.642 -0.375 -1.2045   -0.6572 -0.375 -1.1818 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.45 -1.146   -0.6572 -0.45 -1.1818   -0.6572 -0.375 -1.1818   -0.7125 -0.375 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7995 -0.45 -1.146   -0.7125 -0.45 -1.146   -0.7125 -0.375 -1.146   -0.7995 -0.375 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8152 -0.45 -1.1684   -0.7995 -0.45 -1.146   -0.7995 -0.375 -1.146   -0.8152 -0.375 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.3 -1.1575   -0.8316 -0.375 -1.1575   -0.9053 -0.375 -1.0928   -0.9053 -0.3 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 -0.2625   -0.075 -0.375 -0.2625   -0.075 -0.375 -1.2375   -0.075 -0.45 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 -0.2625   -1.05 -0.45 -0.2625   -1.05 -0.375 -0.2625   -0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.1875   0 -0.3 -0.1875   -0.9053 -0.3 -1.0928   -1.125 -0.3 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 -1.3125   -0.9053 -0.3 -1.0928   0 -0.3 -0.1875   0 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.1875   -1.05 -0.45 -0.2625   -0.075 -0.45 -0.2625   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 -0.2625   -0.075 -0.45 -1.2375   0 -0.45 -1.3125   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.5625   -1.05 -0.45 -0.6375   -1.05 -0.45 -0.2625   -1.125 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 -1.3125   0 -0.45 -1.3125   -0.075 -0.45 -1.2375   -0.45 -0.45 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.1875   -1.125 -0.3 -0.1875   -1.125 -0.3 -0.5625   -1.125 -0.45 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 -1.3125   -0.375 -0.45 -1.3125   -0.375 -0.3 -1.3125   0 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.45 -0.2625   -1.05 -0.45 -0.6375   -1.05 -0.375 -0.6375   -1.05 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 -1.2375   -0.075 -0.375 -1.2375   -0.45 -0.375 -1.2375   -0.45 -0.45 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.375 -1.0928   -0.45 -0.375 -1.2375   -0.075 -0.375 -1.2375   -0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.375 -0.2625   -1.05 -0.375 -0.6375   -0.9053 -0.375 -1.0928   -0.075 -0.375 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 0.4656   -0.1076 -0.45 0.4547   -0.1076 -0.375 0.4547   -0.075 -0.375 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.45 0.4656   -0.075 -0.375 0.4656   -0.075 -0.375 -0.1125   -0.075 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.45 -0.1125   -0.075 -0.45 -0.1125   -0.075 -0.375 -0.1125   -1.05 -0.375 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.45 0.1406   -1.05 -0.45 -0.1125   -1.05 -0.375 -0.1125   -1.05 -0.375 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.45 0.1406   -1.05 -0.375 0.1406   -0.8994 -0.375 0.1911   -0.8994 -0.45 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 0.1875   -1.125 -0.3 -0.1875   -1.125 -0.45 -0.1875   -1.125 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.375 -0.1125   -0.075 -0.375 0.4656   -1.05 -0.375 0.1406   -1.05 -0.375 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 0.5625   -0.1277 -0.45 0.5199   -0.1076 -0.45 0.4547   -0.075 -0.45 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 0.5625   -0.075 -0.45 0.4656   -0.075 -0.45 -0.1125   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.1875   0 -0.45 -0.1875   -0.075 -0.45 -0.1125   -1.05 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 -0.1875   -1.05 -0.45 -0.1125   -1.05 -0.45 0.1406   -1.125 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   -0.1277 -0.375 0.5199   -0.1277 -0.45 0.5199   0 -0.45 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 -0.3 0.5625   -0.3223 -0.375 0.4551   -0.1277 -0.375 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   -1.125 -0.3 0.1875   -0.4556 -0.375 0.4106   -0.3223 -0.375 0.4551 LAYER wolftrapfoot
+TRI ld_dark_gray -1.125 -0.3 0.1875   -0.6941 -0.375 0.3311   -0.4556 -0.375 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 0.1875   -1.125 -0.45 0.1875   -0.6941 -0.45 0.3311   -0.6941 -0.375 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8625 -0.45 0.1875   -0.8539 -0.45 0.1444   -0.8539 -0.375 0.1444   -0.8625 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8539 -0.45 0.1444   -0.8295 -0.45 0.108   -0.8295 -0.375 0.108   -0.8539 -0.375 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8295 -0.45 0.108   -0.7931 -0.45 0.0836   -0.7931 -0.375 0.0836   -0.8295 -0.375 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7931 -0.45 0.0836   -0.75 -0.45 0.075   -0.75 -0.375 0.075   -0.7931 -0.375 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7069 -0.45 0.0836   -0.7069 -0.375 0.0836   -0.75 -0.375 0.075   -0.75 -0.45 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6705 -0.45 0.108   -0.6705 -0.375 0.108   -0.7069 -0.375 0.0836   -0.7069 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6461 -0.45 0.1444   -0.6461 -0.375 0.1444   -0.6705 -0.375 0.108   -0.6705 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6375 -0.45 0.1875   -0.6375 -0.375 0.1875   -0.6461 -0.375 0.1444   -0.6461 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6461 -0.45 0.2306   -0.6461 -0.375 0.2306   -0.6375 -0.375 0.1875   -0.6375 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6705 -0.45 0.267   -0.6705 -0.375 0.267   -0.6461 -0.375 0.2306   -0.6461 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.45 0.1875   -0.8886 -0.45 0.1301   -0.8539 -0.45 0.1444   -0.8625 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8886 -0.45 0.1301   -0.8561 -0.45 0.0814   -0.8295 -0.45 0.108   -0.8539 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8561 -0.45 0.0814   -0.8074 -0.45 0.0489   -0.7931 -0.45 0.0836   -0.8295 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8074 -0.45 0.0489   -0.75 -0.45 0.0375   -0.75 -0.45 0.075   -0.7931 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.45 0.0375   -0.6926 -0.45 0.0489   -0.7069 -0.45 0.0836   -0.75 -0.45 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.45 0.0489   -0.6439 -0.45 0.0814   -0.6705 -0.45 0.108   -0.7069 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.45 0.0814   -0.6114 -0.45 0.1301   -0.6461 -0.45 0.1444   -0.6705 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.45 0.1301   -0.6 -0.45 0.1875   -0.6375 -0.45 0.1875   -0.6461 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.45 0.1875   -0.6114 -0.45 0.2449   -0.6461 -0.45 0.2306   -0.6375 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.45 0.2449   -0.6439 -0.45 0.2936   -0.6705 -0.45 0.267   -0.6461 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.45 0.1875   -0.9 -0.375 0.1875   -0.8886 -0.375 0.1301   -0.8886 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8886 -0.45 0.1301   -0.8886 -0.375 0.1301   -0.8561 -0.375 0.0814   -0.8561 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8561 -0.45 0.0814   -0.8561 -0.375 0.0814   -0.8074 -0.375 0.0489   -0.8074 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8074 -0.45 0.0489   -0.8074 -0.375 0.0489   -0.75 -0.375 0.0375   -0.75 -0.45 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.45 0.0489   -0.75 -0.45 0.0375   -0.75 -0.375 0.0375   -0.6926 -0.375 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.45 0.0814   -0.6926 -0.45 0.0489   -0.6926 -0.375 0.0489   -0.6439 -0.375 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.45 0.1301   -0.6439 -0.45 0.0814   -0.6439 -0.375 0.0814   -0.6114 -0.375 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.45 0.1875   -0.6114 -0.45 0.1301   -0.6114 -0.375 0.1301   -0.6 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.45 0.2449   -0.6 -0.45 0.1875   -0.6 -0.375 0.1875   -0.6114 -0.375 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.45 0.2936   -0.6114 -0.45 0.2449   -0.6114 -0.375 0.2449   -0.6439 -0.375 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.075   -0.3319 -0.45 0.0836   -0.3319 -0.375 0.0836   -0.375 -0.375 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3319 -0.45 0.0836   -0.2955 -0.45 0.108   -0.2955 -0.375 0.108   -0.3319 -0.375 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2955 -0.45 0.108   -0.2711 -0.45 0.1444   -0.2711 -0.375 0.1444   -0.2955 -0.375 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2711 -0.45 0.1444   -0.2625 -0.45 0.1875   -0.2625 -0.375 0.1875   -0.2711 -0.375 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2625 -0.45 0.1875   -0.2711 -0.45 0.2306   -0.2711 -0.375 0.2306   -0.2625 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2711 -0.45 0.2306   -0.2955 -0.45 0.267   -0.2955 -0.375 0.267   -0.2711 -0.375 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2955 -0.45 0.267   -0.3319 -0.45 0.2914   -0.3319 -0.375 0.2914   -0.2955 -0.375 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3319 -0.45 0.2914   -0.375 -0.45 0.3   -0.375 -0.375 0.3   -0.3319 -0.375 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.3   -0.4181 -0.45 0.2914   -0.4181 -0.375 0.2914   -0.375 -0.375 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.45 0.2914   -0.4545 -0.45 0.267   -0.4545 -0.375 0.267   -0.4181 -0.375 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.45 0.267   -0.4789 -0.45 0.2306   -0.4789 -0.375 0.2306   -0.4545 -0.375 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.45 0.2306   -0.4875 -0.45 0.1875   -0.4875 -0.375 0.1875   -0.4789 -0.375 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4875 -0.45 0.1875   -0.4789 -0.45 0.1444   -0.4789 -0.375 0.1444   -0.4875 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.45 0.1444   -0.4545 -0.45 0.108   -0.4545 -0.375 0.108   -0.4789 -0.375 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.45 0.108   -0.4181 -0.45 0.0836   -0.4181 -0.375 0.0836   -0.4545 -0.375 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.45 0.0836   -0.375 -0.45 0.075   -0.375 -0.375 0.075   -0.4181 -0.375 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.075   -0.4181 -0.45 0.0836   -0.4324 -0.45 0.0489   -0.375 -0.45 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.45 0.0836   -0.4545 -0.45 0.108   -0.4811 -0.45 0.0814   -0.4324 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.45 0.108   -0.4789 -0.45 0.1444   -0.5136 -0.45 0.1301   -0.4811 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.45 0.1444   -0.4875 -0.45 0.1875   -0.525 -0.45 0.1875   -0.5136 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4875 -0.45 0.1875   -0.4789 -0.45 0.2306   -0.5136 -0.45 0.2449   -0.525 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.45 0.2306   -0.4545 -0.45 0.267   -0.4811 -0.45 0.2936   -0.5136 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.45 0.267   -0.4181 -0.45 0.2914   -0.4324 -0.45 0.3261   -0.4811 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.0375   -0.3176 -0.45 0.0489   -0.3319 -0.45 0.0836   -0.375 -0.45 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.45 0.0489   -0.2689 -0.45 0.0814   -0.2955 -0.45 0.108   -0.3319 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.45 0.0814   -0.2364 -0.45 0.1301   -0.2711 -0.45 0.1444   -0.2955 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.45 0.1301   -0.225 -0.45 0.1875   -0.2625 -0.45 0.1875   -0.2711 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.225 -0.45 0.1875   -0.2364 -0.45 0.2449   -0.2711 -0.45 0.2306   -0.2625 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.45 0.2449   -0.2689 -0.45 0.2936   -0.2955 -0.45 0.267   -0.2711 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.45 0.2936   -0.3176 -0.45 0.3261   -0.3319 -0.45 0.2914   -0.2955 -0.45 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.45 0.3261   -0.375 -0.45 0.3375   -0.375 -0.45 0.3   -0.3319 -0.45 0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4181 -0.45 0.3   -0.4181 -0.45 0.2914   -0.375 -0.45 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5136 -0.45 0.2449   -0.5136 -0.375 0.2449   -0.525 -0.375 0.1875   -0.525 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4811 -0.45 0.2936   -0.4811 -0.375 0.2936   -0.5136 -0.375 0.2449   -0.5136 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.45 0.3261   -0.4324 -0.375 0.3261   -0.4811 -0.375 0.2936   -0.4811 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5136 -0.45 0.1301   -0.525 -0.45 0.1875   -0.525 -0.375 0.1875   -0.5136 -0.375 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4811 -0.45 0.0814   -0.5136 -0.45 0.1301   -0.5136 -0.375 0.1301   -0.4811 -0.375 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.45 0.0489   -0.4811 -0.45 0.0814   -0.4811 -0.375 0.0814   -0.4324 -0.375 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.0375   -0.4324 -0.45 0.0489   -0.4324 -0.375 0.0489   -0.375 -0.375 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.45 0.0489   -0.375 -0.45 0.0375   -0.375 -0.375 0.0375   -0.3176 -0.375 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.45 0.0814   -0.3176 -0.45 0.0489   -0.3176 -0.375 0.0489   -0.2689 -0.375 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.45 0.1301   -0.2689 -0.45 0.0814   -0.2689 -0.375 0.0814   -0.2364 -0.375 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.225 -0.45 0.1875   -0.2364 -0.45 0.1301   -0.2364 -0.375 0.1301   -0.225 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.45 0.2449   -0.225 -0.45 0.1875   -0.225 -0.375 0.1875   -0.2364 -0.375 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.45 0.2936   -0.2364 -0.45 0.2449   -0.2364 -0.375 0.2449   -0.2689 -0.375 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.45 0.3261   -0.2689 -0.45 0.2936   -0.2689 -0.375 0.2936   -0.3176 -0.375 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.3375   -0.3176 -0.45 0.3261   -0.3176 -0.375 0.3261   -0.375 -0.375 0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1277 -0.45 0.5199   -0.1277 -0.375 0.5199   -0.1076 -0.375 0.4547   -0.1076 -0.45 0.4547 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3223 -0.45 0.4551   -0.3 -0.45 0.3906   -0.3 -0.375 0.3906   -0.3223 -0.375 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3827 -0.375 0.363   -0.3 -0.375 0.3906   -0.3 -0.45 0.3906   -0.3827 -0.45 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.45 0.3375   -0.375 -0.375 0.3375   -0.3827 -0.375 0.363   -0.3827 -0.45 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.375 0.4106   -0.4556 -0.45 0.4106   -0.3223 -0.45 0.4551   -0.3223 -0.375 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.375 0.3261   -0.4324 -0.45 0.3261   -0.4556 -0.45 0.4106   -0.4556 -0.375 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.45 0.3261   -0.6439 -0.45 0.2936   -0.6439 -0.375 0.2936   -0.6926 -0.375 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6941 -0.45 0.3311   -0.6926 -0.45 0.3261   -0.6926 -0.375 0.3261   -0.6941 -0.375 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.375 0.2042   -0.6705 -0.375 0.267   -0.6705 -0.45 0.267   -0.8592 -0.45 0.2042 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8625 -0.45 0.1875   -0.8625 -0.375 0.1875   -0.8592 -0.375 0.2042   -0.8592 -0.45 0.2042 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.45 0.1875   -0.8994 -0.45 0.1911   -0.8994 -0.375 0.1911   -0.9 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.45 0.4106   -0.3827 -0.45 0.363   -0.3 -0.45 0.3906   -0.3223 -0.45 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.45 0.4106   -0.375 -0.45 0.3   -0.375 -0.45 0.3375   -0.3827 -0.45 0.363 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4556 -0.45 0.4106   -0.4181 -0.45 0.3   -0.375 -0.45 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.45 0.4106   -0.4324 -0.45 0.3261   -0.4181 -0.45 0.2914   -0.4181 -0.45 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.45 0.2042   -0.6705 -0.45 0.267   -0.6439 -0.45 0.2936   -0.6926 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.45 0.2042   -0.6926 -0.45 0.3261   -0.6941 -0.45 0.3311   -0.8994 -0.45 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.45 0.2042   -0.8994 -0.45 0.1911   -0.9 -0.45 0.1875   -0.8625 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.45 0.1875   -1.05 -0.45 0.1406   -0.8994 -0.45 0.1911   -0.6941 -0.45 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3223 -0.375 0.4551   -0.3 -0.375 0.3906   -0.1076 -0.375 0.4547   -0.1277 -0.375 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3827 -0.375 0.363   -0.4556 -0.375 0.4106   -0.6941 -0.375 0.3311   -0.6926 -0.375 0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray -0.3827 -0.375 0.363   -0.6926 -0.375 0.3261   -0.6705 -0.375 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   0 -0.3 -0.1875   -1.125 -0.3 -0.1875   -1.125 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 0.4656   0.075 -0.375 0.4656   0.1076 -0.375 0.4547   0.1076 -0.45 0.4547 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.45 0.4656   0.075 -0.45 -0.1125   0.075 -0.375 -0.1125   0.075 -0.375 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.45 -0.1125   1.05 -0.375 -0.1125   0.075 -0.375 -0.1125   0.075 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.45 0.1406   1.05 -0.375 0.1406   1.05 -0.375 -0.1125   1.05 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.45 0.1406   0.8994 -0.45 0.1911   0.8994 -0.375 0.1911   1.05 -0.375 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 0.1875   1.125 -0.45 0.1875   1.125 -0.45 -0.1875   1.125 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.375 -0.1125   1.05 -0.375 -0.1125   1.05 -0.375 0.1406   0.075 -0.375 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 0.5625   0.075 -0.45 0.4656   0.1076 -0.45 0.4547   0.1277 -0.45 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.45 0.5625   0 -0.45 -0.1875   0.075 -0.45 -0.1125   0.075 -0.45 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 -0.1875   1.05 -0.45 -0.1125   0.075 -0.45 -0.1125   0 -0.45 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 -0.1875   1.125 -0.45 0.1875   1.05 -0.45 0.1406   1.05 -0.45 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   0 -0.45 0.5625   0.1277 -0.45 0.5199   0.1277 -0.375 0.5199 LAYER wolftrapfoot
+TRI ld_dark_gray 0 -0.3 0.5625   0.1277 -0.375 0.5199   0.3223 -0.375 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   0.3223 -0.375 0.4551   0.4556 -0.375 0.4106   1.125 -0.3 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 1.125 -0.3 0.1875   0.4556 -0.375 0.4106   0.6941 -0.375 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 0.1875   0.6941 -0.375 0.3311   0.6941 -0.45 0.3311   1.125 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8625 -0.45 0.1875   0.8625 -0.375 0.1875   0.8539 -0.375 0.1444   0.8539 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8539 -0.45 0.1444   0.8539 -0.375 0.1444   0.8295 -0.375 0.108   0.8295 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8295 -0.45 0.108   0.8295 -0.375 0.108   0.7931 -0.375 0.0836   0.7931 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7931 -0.45 0.0836   0.7931 -0.375 0.0836   0.75 -0.375 0.075   0.75 -0.45 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7069 -0.45 0.0836   0.75 -0.45 0.075   0.75 -0.375 0.075   0.7069 -0.375 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6705 -0.45 0.108   0.7069 -0.45 0.0836   0.7069 -0.375 0.0836   0.6705 -0.375 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6461 -0.45 0.1444   0.6705 -0.45 0.108   0.6705 -0.375 0.108   0.6461 -0.375 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6375 -0.45 0.1875   0.6461 -0.45 0.1444   0.6461 -0.375 0.1444   0.6375 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6461 -0.45 0.2306   0.6375 -0.45 0.1875   0.6375 -0.375 0.1875   0.6461 -0.375 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6705 -0.45 0.267   0.6461 -0.45 0.2306   0.6461 -0.375 0.2306   0.6705 -0.375 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.45 0.1875   0.8625 -0.45 0.1875   0.8539 -0.45 0.1444   0.8886 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8886 -0.45 0.1301   0.8539 -0.45 0.1444   0.8295 -0.45 0.108   0.8561 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8561 -0.45 0.0814   0.8295 -0.45 0.108   0.7931 -0.45 0.0836   0.8074 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8074 -0.45 0.0489   0.7931 -0.45 0.0836   0.75 -0.45 0.075   0.75 -0.45 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.45 0.0375   0.75 -0.45 0.075   0.7069 -0.45 0.0836   0.6926 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.45 0.0489   0.7069 -0.45 0.0836   0.6705 -0.45 0.108   0.6439 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.45 0.0814   0.6705 -0.45 0.108   0.6461 -0.45 0.1444   0.6114 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.45 0.1301   0.6461 -0.45 0.1444   0.6375 -0.45 0.1875   0.6 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.45 0.1875   0.6375 -0.45 0.1875   0.6461 -0.45 0.2306   0.6114 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.45 0.2449   0.6461 -0.45 0.2306   0.6705 -0.45 0.267   0.6439 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.45 0.1875   0.8886 -0.45 0.1301   0.8886 -0.375 0.1301   0.9 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8886 -0.45 0.1301   0.8561 -0.45 0.0814   0.8561 -0.375 0.0814   0.8886 -0.375 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8561 -0.45 0.0814   0.8074 -0.45 0.0489   0.8074 -0.375 0.0489   0.8561 -0.375 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8074 -0.45 0.0489   0.75 -0.45 0.0375   0.75 -0.375 0.0375   0.8074 -0.375 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.45 0.0489   0.6926 -0.375 0.0489   0.75 -0.375 0.0375   0.75 -0.45 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.45 0.0814   0.6439 -0.375 0.0814   0.6926 -0.375 0.0489   0.6926 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.45 0.1301   0.6114 -0.375 0.1301   0.6439 -0.375 0.0814   0.6439 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.45 0.1875   0.6 -0.375 0.1875   0.6114 -0.375 0.1301   0.6114 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.45 0.2449   0.6114 -0.375 0.2449   0.6 -0.375 0.1875   0.6 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.45 0.2936   0.6439 -0.375 0.2936   0.6114 -0.375 0.2449   0.6114 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.075   0.375 -0.375 0.075   0.3319 -0.375 0.0836   0.3319 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3319 -0.45 0.0836   0.3319 -0.375 0.0836   0.2955 -0.375 0.108   0.2955 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2955 -0.45 0.108   0.2955 -0.375 0.108   0.2711 -0.375 0.1444   0.2711 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2711 -0.45 0.1444   0.2711 -0.375 0.1444   0.2625 -0.375 0.1875   0.2625 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2625 -0.45 0.1875   0.2625 -0.375 0.1875   0.2711 -0.375 0.2306   0.2711 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2711 -0.45 0.2306   0.2711 -0.375 0.2306   0.2955 -0.375 0.267   0.2955 -0.45 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2955 -0.45 0.267   0.2955 -0.375 0.267   0.3319 -0.375 0.2914   0.3319 -0.45 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3319 -0.45 0.2914   0.3319 -0.375 0.2914   0.375 -0.375 0.3   0.375 -0.45 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.3   0.375 -0.375 0.3   0.4181 -0.375 0.2914   0.4181 -0.45 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.45 0.2914   0.4181 -0.375 0.2914   0.4545 -0.375 0.267   0.4545 -0.45 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.45 0.267   0.4545 -0.375 0.267   0.4789 -0.375 0.2306   0.4789 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.45 0.2306   0.4789 -0.375 0.2306   0.4875 -0.375 0.1875   0.4875 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4875 -0.45 0.1875   0.4875 -0.375 0.1875   0.4789 -0.375 0.1444   0.4789 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.45 0.1444   0.4789 -0.375 0.1444   0.4545 -0.375 0.108   0.4545 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.45 0.108   0.4545 -0.375 0.108   0.4181 -0.375 0.0836   0.4181 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.45 0.0836   0.4181 -0.375 0.0836   0.375 -0.375 0.075   0.375 -0.45 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.075   0.375 -0.45 0.0375   0.4324 -0.45 0.0489   0.4181 -0.45 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.45 0.0836   0.4324 -0.45 0.0489   0.4811 -0.45 0.0814   0.4545 -0.45 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.45 0.108   0.4811 -0.45 0.0814   0.5136 -0.45 0.1301   0.4789 -0.45 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.45 0.1444   0.5136 -0.45 0.1301   0.525 -0.45 0.1875   0.4875 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4875 -0.45 0.1875   0.525 -0.45 0.1875   0.5136 -0.45 0.2449   0.4789 -0.45 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.45 0.2306   0.5136 -0.45 0.2449   0.4811 -0.45 0.2936   0.4545 -0.45 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.45 0.267   0.4811 -0.45 0.2936   0.4324 -0.45 0.3261   0.4181 -0.45 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.0375   0.375 -0.45 0.075   0.3319 -0.45 0.0836   0.3176 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.45 0.0489   0.3319 -0.45 0.0836   0.2955 -0.45 0.108   0.2689 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.45 0.0814   0.2955 -0.45 0.108   0.2711 -0.45 0.1444   0.2364 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.45 0.1301   0.2711 -0.45 0.1444   0.2625 -0.45 0.1875   0.225 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.225 -0.45 0.1875   0.2625 -0.45 0.1875   0.2711 -0.45 0.2306   0.2364 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.45 0.2449   0.2711 -0.45 0.2306   0.2955 -0.45 0.267   0.2689 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.45 0.2936   0.2955 -0.45 0.267   0.3319 -0.45 0.2914   0.3176 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.45 0.3261   0.3319 -0.45 0.2914   0.375 -0.45 0.3   0.375 -0.45 0.3375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4181 -0.45 0.3   0.375 -0.45 0.3   0.4181 -0.45 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5136 -0.45 0.2449   0.525 -0.45 0.1875   0.525 -0.375 0.1875   0.5136 -0.375 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4811 -0.45 0.2936   0.5136 -0.45 0.2449   0.5136 -0.375 0.2449   0.4811 -0.375 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.45 0.3261   0.4811 -0.45 0.2936   0.4811 -0.375 0.2936   0.4324 -0.375 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5136 -0.45 0.1301   0.5136 -0.375 0.1301   0.525 -0.375 0.1875   0.525 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4811 -0.45 0.0814   0.4811 -0.375 0.0814   0.5136 -0.375 0.1301   0.5136 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.45 0.0489   0.4324 -0.375 0.0489   0.4811 -0.375 0.0814   0.4811 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.0375   0.375 -0.375 0.0375   0.4324 -0.375 0.0489   0.4324 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.45 0.0489   0.3176 -0.375 0.0489   0.375 -0.375 0.0375   0.375 -0.45 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.45 0.0814   0.2689 -0.375 0.0814   0.3176 -0.375 0.0489   0.3176 -0.45 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.45 0.1301   0.2364 -0.375 0.1301   0.2689 -0.375 0.0814   0.2689 -0.45 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.225 -0.45 0.1875   0.225 -0.375 0.1875   0.2364 -0.375 0.1301   0.2364 -0.45 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.45 0.2449   0.2364 -0.375 0.2449   0.225 -0.375 0.1875   0.225 -0.45 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.45 0.2936   0.2689 -0.375 0.2936   0.2364 -0.375 0.2449   0.2364 -0.45 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.45 0.3261   0.3176 -0.375 0.3261   0.2689 -0.375 0.2936   0.2689 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.3375   0.375 -0.375 0.3375   0.3176 -0.375 0.3261   0.3176 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1277 -0.45 0.5199   0.1076 -0.45 0.4547   0.1076 -0.375 0.4547   0.1277 -0.375 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3223 -0.45 0.4551   0.3223 -0.375 0.4551   0.3 -0.375 0.3906   0.3 -0.45 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3827 -0.375 0.363   0.3827 -0.45 0.363   0.3 -0.45 0.3906   0.3 -0.375 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.45 0.3375   0.3827 -0.45 0.363   0.3827 -0.375 0.363   0.375 -0.375 0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.375 0.4106   0.3223 -0.375 0.4551   0.3223 -0.45 0.4551   0.4556 -0.45 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.375 0.3261   0.4556 -0.375 0.4106   0.4556 -0.45 0.4106   0.4324 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.45 0.3261   0.6926 -0.375 0.3261   0.6439 -0.375 0.2936   0.6439 -0.45 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6941 -0.45 0.3311   0.6941 -0.375 0.3311   0.6926 -0.375 0.3261   0.6926 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.375 0.2042   0.8592 -0.45 0.2042   0.6705 -0.45 0.267   0.6705 -0.375 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8625 -0.45 0.1875   0.8592 -0.45 0.2042   0.8592 -0.375 0.2042   0.8625 -0.375 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.45 0.1875   0.9 -0.375 0.1875   0.8994 -0.375 0.1911   0.8994 -0.45 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.45 0.4106   0.3223 -0.45 0.4551   0.3 -0.45 0.3906   0.3827 -0.45 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.45 0.4106   0.3827 -0.45 0.363   0.375 -0.45 0.3375   0.375 -0.45 0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4556 -0.45 0.4106   0.375 -0.45 0.3   0.4181 -0.45 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.45 0.4106   0.4181 -0.45 0.3   0.4181 -0.45 0.2914   0.4324 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.45 0.2042   0.6926 -0.45 0.3261   0.6439 -0.45 0.2936   0.6705 -0.45 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.45 0.2042   0.8994 -0.45 0.1911   0.6941 -0.45 0.3311   0.6926 -0.45 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.45 0.2042   0.8625 -0.45 0.1875   0.9 -0.45 0.1875   0.8994 -0.45 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.45 0.1875   0.6941 -0.45 0.3311   0.8994 -0.45 0.1911   1.05 -0.45 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3223 -0.375 0.4551   0.1277 -0.375 0.5199   0.1076 -0.375 0.4547   0.3 -0.375 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3827 -0.375 0.363   0.6926 -0.375 0.3261   0.6941 -0.375 0.3311   0.4556 -0.375 0.4106 LAYER wolftrapfoot
+TRI ld_dark_gray 0.3827 -0.375 0.363   0.6705 -0.375 0.267   0.6926 -0.375 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   1.125 -0.3 0.1875   1.125 -0.3 -0.1875   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.15 -1.1575   0.75 -0.15 -1.212   0.375 -0.15 -1.3125   0.9053 -0.15 -1.0928 LAYER wolftrapfoot
+TRI ld_dark_gray 0.45 -0.3 -1.2375   0.375 -0.3 -1.3125   0.5625 -0.3 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.5625 -0.3 -1.2375   0.375 -0.3 -1.3125   0.642 -0.3 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.3 -1.2375   0.375 -0.3 -1.3125   0.75 -0.3 -1.212 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.3 -1.2375   0.75 -0.3 -1.212   0.642 -0.3 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6572 -0.3 -1.1818   0.642 -0.3 -1.2045   0.75 -0.3 -1.212   0.7125 -0.3 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.3 -1.212   0.8152 -0.3 -1.1684   0.7995 -0.3 -1.146   0.7125 -0.3 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4729 -0.15 -1.3061   0.4729 -0.3 -1.3061   0.375 -0.3 -1.3125   0.375 -0.15 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5691 -0.15 -1.2869   0.5691 -0.3 -1.2869   0.4729 -0.3 -1.3061   0.4729 -0.15 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.662 -0.15 -1.2554   0.662 -0.3 -1.2554   0.5691 -0.3 -1.2869   0.5691 -0.15 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.15 -1.212   0.75 -0.3 -1.212   0.662 -0.3 -1.2554   0.662 -0.15 -1.2554 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.15 -1.212   0.662 -0.15 -1.2554   0.4729 -0.15 -1.3061   0.375 -0.15 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.662 -0.15 -1.2554   0.5691 -0.15 -1.2869   0.4729 -0.15 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.225 -1.1575   0.9053 -0.225 -1.0928   0.7995 -0.225 -1.146   0.8152 -0.225 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.225 -1.0928   0.45 -0.225 -1.2375   0.642 -0.225 -1.2045   0.7995 -0.225 -1.146 LAYER wolftrapfoot
+TRI ld_dark_gray 0.45 -0.225 -1.2375   0.5625 -0.225 -1.2375   0.642 -0.225 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.15 -1.212   0.8152 -0.225 -1.1684   0.8152 -0.3 -1.1684   0.75 -0.3 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8152 -0.225 -1.1684   0.75 -0.15 -1.212   0.8316 -0.15 -1.1575   0.8316 -0.225 -1.1575 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.45 -0.225 -1.2375   0.45 -0.3 -1.2375   0.5625 -0.3 -1.2375   0.5625 -0.225 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6056 -0.3 -1.2289   0.6056 -0.225 -1.2289   0.5625 -0.225 -1.2375   0.5625 -0.3 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.642 -0.3 -1.2045   0.642 -0.225 -1.2045   0.6056 -0.225 -1.2289   0.6056 -0.3 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.3 -1.2375   0.6056 -0.3 -1.2289   0.5625 -0.3 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.642 -0.3 -1.2375   0.642 -0.3 -1.2045   0.6056 -0.3 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray 0.5625 -0.225 -1.2375   0.6056 -0.225 -1.2289   0.642 -0.225 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6572 -0.3 -1.1818   0.6572 -0.225 -1.1818   0.642 -0.225 -1.2045   0.642 -0.3 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7125 -0.3 -1.146   0.7125 -0.225 -1.146   0.6572 -0.225 -1.1818   0.6572 -0.3 -1.1818 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7995 -0.3 -1.146   0.7995 -0.225 -1.146   0.7125 -0.225 -1.146   0.7125 -0.3 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8152 -0.3 -1.1684   0.8152 -0.225 -1.1684   0.7995 -0.225 -1.146   0.7995 -0.3 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8316 -0.15 -1.1575   0.9053 -0.15 -1.0928   0.9053 -0.225 -1.0928   0.8316 -0.225 -1.1575 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.15 -1.0191   0.9053 -0.15 -1.0928   1.125 -0.15 -0.5625   1.0245 -0.15 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.6375   1.05 -0.3 -0.75   1.125 -0.3 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.75   1.05 -0.3 -0.8295   1.125 -0.3 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.8295   1.0245 -0.3 -0.9375   1.125 -0.3 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.8295   1.017 -0.3 -0.8295   1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9943 -0.3 -0.8447   0.9585 -0.3 -0.9   1.0245 -0.3 -0.9375   1.017 -0.3 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.3 -0.9375   0.9585 -0.3 -0.9   0.9585 -0.3 -0.987   0.9809 -0.3 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.1186 -0.15 -0.6604   1.125 -0.15 -0.5625   1.125 -0.3 -0.5625   1.1186 -0.3 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0994 -0.15 -0.7566   1.1186 -0.15 -0.6604   1.1186 -0.3 -0.6604   1.0994 -0.3 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0679 -0.15 -0.8495   1.0994 -0.15 -0.7566   1.0994 -0.3 -0.7566   1.0679 -0.3 -0.8495 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.15 -0.9375   1.0679 -0.15 -0.8495   1.0679 -0.3 -0.8495   1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.15 -0.9375   1.125 -0.15 -0.5625   1.1186 -0.15 -0.6604   1.0679 -0.15 -0.8495 LAYER wolftrapfoot
+TRI ld_dark_gray 1.0679 -0.15 -0.8495   1.1186 -0.15 -0.6604   1.0994 -0.15 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.225 -1.0191   0.9809 -0.225 -1.0027   0.9585 -0.225 -0.987   0.9053 -0.225 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.225 -1.0928   0.9585 -0.225 -0.987   1.017 -0.225 -0.8295   1.05 -0.225 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.225 -0.6375   1.017 -0.225 -0.8295   1.05 -0.225 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0245 -0.15 -0.9375   1.0245 -0.3 -0.9375   0.9809 -0.3 -1.0027   0.9809 -0.225 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9809 -0.225 -1.0027   0.97 -0.225 -1.0191   0.97 -0.15 -1.0191   1.0245 -0.15 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.225 -0.6375   1.05 -0.225 -0.75   1.05 -0.3 -0.75   1.05 -0.3 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.0414 -0.3 -0.7931   1.05 -0.3 -0.75   1.05 -0.225 -0.75   1.0414 -0.225 -0.7931 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.017 -0.3 -0.8295   1.0414 -0.3 -0.7931   1.0414 -0.225 -0.7931   1.017 -0.225 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.8295   1.05 -0.3 -0.75   1.0414 -0.3 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.3 -0.8295   1.0414 -0.3 -0.7931   1.017 -0.3 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray 1.05 -0.225 -0.75   1.017 -0.225 -0.8295   1.0414 -0.225 -0.7931 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9943 -0.3 -0.8447   1.017 -0.3 -0.8295   1.017 -0.225 -0.8295   0.9943 -0.225 -0.8447 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9585 -0.3 -0.9   0.9943 -0.3 -0.8447   0.9943 -0.225 -0.8447   0.9585 -0.225 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9585 -0.3 -0.987   0.9585 -0.3 -0.9   0.9585 -0.225 -0.9   0.9585 -0.225 -0.987 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9809 -0.3 -1.0027   0.9585 -0.3 -0.987   0.9585 -0.225 -0.987   0.9809 -0.225 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.97 -0.15 -1.0191   0.97 -0.225 -1.0191   0.9053 -0.225 -1.0928   0.9053 -0.15 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 -0.2625   0.075 -0.225 -0.2625   1.05 -0.225 -0.2625   1.05 -0.3 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 -0.2625   0.075 -0.3 -1.2375   0.075 -0.225 -1.2375   0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 -1.3125   0 -0.15 -0.1875   0.9053 -0.15 -1.0928   0.375 -0.15 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.15 -0.5625   0.9053 -0.15 -1.0928   0 -0.15 -0.1875   1.125 -0.15 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 -1.3125   0.075 -0.3 -1.2375   0.075 -0.3 -0.2625   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 -0.2625   1.05 -0.3 -0.2625   1.125 -0.3 -0.1875   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 -1.3125   0.45 -0.3 -1.2375   0.075 -0.3 -1.2375   0 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 -0.5625   1.125 -0.3 -0.1875   1.05 -0.3 -0.2625   1.05 -0.3 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 -1.3125   0 -0.15 -1.3125   0.375 -0.15 -1.3125   0.375 -0.3 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 -0.1875   1.125 -0.3 -0.5625   1.125 -0.15 -0.5625   1.125 -0.15 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 -1.2375   0.45 -0.3 -1.2375   0.45 -0.225 -1.2375   0.075 -0.225 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.3 -0.2625   1.05 -0.225 -0.2625   1.05 -0.225 -0.6375   1.05 -0.3 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9053 -0.225 -1.0928   1.05 -0.225 -0.6375   1.05 -0.225 -0.2625   0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.225 -1.2375   0.45 -0.225 -1.2375   0.9053 -0.225 -1.0928   0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.15 -1.0191   -1.0245 -0.15 -0.9375   -1.125 -0.15 -0.5625   -0.9053 -0.15 -1.0928 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.6375   -1.125 -0.3 -0.5625   -1.05 -0.3 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.75   -1.125 -0.3 -0.5625   -1.05 -0.3 -0.8295 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.8295   -1.125 -0.3 -0.5625   -1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.8295   -1.0245 -0.3 -0.9375   -1.017 -0.3 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9943 -0.3 -0.8447   -1.017 -0.3 -0.8295   -1.0245 -0.3 -0.9375   -0.9585 -0.3 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.3 -0.9375   -0.9809 -0.3 -1.0027   -0.9585 -0.3 -0.987   -0.9585 -0.3 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.1186 -0.15 -0.6604   -1.1186 -0.3 -0.6604   -1.125 -0.3 -0.5625   -1.125 -0.15 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0994 -0.15 -0.7566   -1.0994 -0.3 -0.7566   -1.1186 -0.3 -0.6604   -1.1186 -0.15 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0679 -0.15 -0.8495   -1.0679 -0.3 -0.8495   -1.0994 -0.3 -0.7566   -1.0994 -0.15 -0.7566 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.15 -0.9375   -1.0245 -0.3 -0.9375   -1.0679 -0.3 -0.8495   -1.0679 -0.15 -0.8495 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.15 -0.9375   -1.0679 -0.15 -0.8495   -1.1186 -0.15 -0.6604   -1.125 -0.15 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -1.0679 -0.15 -0.8495   -1.0994 -0.15 -0.7566   -1.1186 -0.15 -0.6604 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.225 -1.0191   -0.9053 -0.225 -1.0928   -0.9585 -0.225 -0.987   -0.9809 -0.225 -1.0027 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.225 -1.0928   -1.05 -0.225 -0.6375   -1.017 -0.225 -0.8295   -0.9585 -0.225 -0.987 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.225 -0.6375   -1.05 -0.225 -0.75   -1.017 -0.225 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0245 -0.15 -0.9375   -0.9809 -0.225 -1.0027   -0.9809 -0.3 -1.0027   -1.0245 -0.3 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9809 -0.225 -1.0027   -1.0245 -0.15 -0.9375   -0.97 -0.15 -1.0191   -0.97 -0.225 -1.0191 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.225 -0.6375   -1.05 -0.3 -0.6375   -1.05 -0.3 -0.75   -1.05 -0.225 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.0414 -0.3 -0.7931   -1.0414 -0.225 -0.7931   -1.05 -0.225 -0.75   -1.05 -0.3 -0.75 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.017 -0.3 -0.8295   -1.017 -0.225 -0.8295   -1.0414 -0.225 -0.7931   -1.0414 -0.3 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.8295   -1.0414 -0.3 -0.7931   -1.05 -0.3 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.3 -0.8295   -1.017 -0.3 -0.8295   -1.0414 -0.3 -0.7931 LAYER wolftrapfoot
+TRI ld_dark_gray -1.05 -0.225 -0.75   -1.0414 -0.225 -0.7931   -1.017 -0.225 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9943 -0.3 -0.8447   -0.9943 -0.225 -0.8447   -1.017 -0.225 -0.8295   -1.017 -0.3 -0.8295 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9585 -0.3 -0.9   -0.9585 -0.225 -0.9   -0.9943 -0.225 -0.8447   -0.9943 -0.3 -0.8447 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9585 -0.3 -0.987   -0.9585 -0.225 -0.987   -0.9585 -0.225 -0.9   -0.9585 -0.3 -0.9 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9809 -0.3 -1.0027   -0.9809 -0.225 -1.0027   -0.9585 -0.225 -0.987   -0.9585 -0.3 -0.987 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.97 -0.15 -1.0191   -0.9053 -0.15 -1.0928   -0.9053 -0.225 -1.0928   -0.97 -0.225 -1.0191 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.15 -1.1575   -0.9053 -0.15 -1.0928   -0.375 -0.15 -1.3125   -0.75 -0.15 -1.212 LAYER wolftrapfoot
+TRI ld_dark_gray -0.45 -0.3 -1.2375   -0.5625 -0.3 -1.2375   -0.375 -0.3 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.5625 -0.3 -1.2375   -0.642 -0.3 -1.2375   -0.375 -0.3 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.3 -1.2375   -0.75 -0.3 -1.212   -0.375 -0.3 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.3 -1.2375   -0.642 -0.3 -1.2045   -0.75 -0.3 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6572 -0.3 -1.1818   -0.7125 -0.3 -1.146   -0.75 -0.3 -1.212   -0.642 -0.3 -1.2045 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.3 -1.212   -0.7125 -0.3 -1.146   -0.7995 -0.3 -1.146   -0.8152 -0.3 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4729 -0.15 -1.3061   -0.375 -0.15 -1.3125   -0.375 -0.3 -1.3125   -0.4729 -0.3 -1.3061 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5691 -0.15 -1.2869   -0.4729 -0.15 -1.3061   -0.4729 -0.3 -1.3061   -0.5691 -0.3 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.662 -0.15 -1.2554   -0.5691 -0.15 -1.2869   -0.5691 -0.3 -1.2869   -0.662 -0.3 -1.2554 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.15 -1.212   -0.662 -0.15 -1.2554   -0.662 -0.3 -1.2554   -0.75 -0.3 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.15 -1.212   -0.375 -0.15 -1.3125   -0.4729 -0.15 -1.3061   -0.662 -0.15 -1.2554 LAYER wolftrapfoot
+TRI ld_dark_gray -0.662 -0.15 -1.2554   -0.4729 -0.15 -1.3061   -0.5691 -0.15 -1.2869 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.225 -1.1575   -0.8152 -0.225 -1.1684   -0.7995 -0.225 -1.146   -0.9053 -0.225 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.225 -1.0928   -0.7995 -0.225 -1.146   -0.642 -0.225 -1.2045   -0.45 -0.225 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.45 -0.225 -1.2375   -0.642 -0.225 -1.2045   -0.5625 -0.225 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.15 -1.212   -0.75 -0.3 -1.212   -0.8152 -0.3 -1.1684   -0.8152 -0.225 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8152 -0.225 -1.1684   -0.8316 -0.225 -1.1575   -0.8316 -0.15 -1.1575   -0.75 -0.15 -1.212 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.45 -0.225 -1.2375   -0.5625 -0.225 -1.2375   -0.5625 -0.3 -1.2375   -0.45 -0.3 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6056 -0.3 -1.2289   -0.5625 -0.3 -1.2375   -0.5625 -0.225 -1.2375   -0.6056 -0.225 -1.2289 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.642 -0.3 -1.2045   -0.6056 -0.3 -1.2289   -0.6056 -0.225 -1.2289   -0.642 -0.225 -1.2045 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.3 -1.2375   -0.5625 -0.3 -1.2375   -0.6056 -0.3 -1.2289 LAYER wolftrapfoot
+TRI ld_dark_gray -0.642 -0.3 -1.2375   -0.6056 -0.3 -1.2289   -0.642 -0.3 -1.2045 LAYER wolftrapfoot
+TRI ld_dark_gray -0.5625 -0.225 -1.2375   -0.642 -0.225 -1.2045   -0.6056 -0.225 -1.2289 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6572 -0.3 -1.1818   -0.642 -0.3 -1.2045   -0.642 -0.225 -1.2045   -0.6572 -0.225 -1.1818 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7125 -0.3 -1.146   -0.6572 -0.3 -1.1818   -0.6572 -0.225 -1.1818   -0.7125 -0.225 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7995 -0.3 -1.146   -0.7125 -0.3 -1.146   -0.7125 -0.225 -1.146   -0.7995 -0.225 -1.146 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8152 -0.3 -1.1684   -0.7995 -0.3 -1.146   -0.7995 -0.225 -1.146   -0.8152 -0.225 -1.1684 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8316 -0.15 -1.1575   -0.8316 -0.225 -1.1575   -0.9053 -0.225 -1.0928   -0.9053 -0.15 -1.0928 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 -0.2625   -0.075 -0.225 -0.2625   -0.075 -0.225 -1.2375   -0.075 -0.3 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 -0.2625   -1.05 -0.3 -0.2625   -1.05 -0.225 -0.2625   -0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.15 -0.1875   0 -0.15 -0.1875   -0.9053 -0.15 -1.0928   -1.125 -0.15 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.15 -1.3125   -0.9053 -0.15 -1.0928   0 -0.15 -0.1875   0 -0.15 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.1875   -1.05 -0.3 -0.2625   -0.075 -0.3 -0.2625   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 -0.2625   -0.075 -0.3 -1.2375   0 -0.3 -1.3125   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.5625   -1.05 -0.3 -0.6375   -1.05 -0.3 -0.2625   -1.125 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 -1.3125   0 -0.3 -1.3125   -0.075 -0.3 -1.2375   -0.45 -0.3 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.1875   -1.125 -0.15 -0.1875   -1.125 -0.15 -0.5625   -1.125 -0.3 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 -1.3125   -0.375 -0.3 -1.3125   -0.375 -0.15 -1.3125   0 -0.15 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.3 -0.2625   -1.05 -0.3 -0.6375   -1.05 -0.225 -0.6375   -1.05 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 -1.2375   -0.075 -0.225 -1.2375   -0.45 -0.225 -1.2375   -0.45 -0.3 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9053 -0.225 -1.0928   -0.45 -0.225 -1.2375   -0.075 -0.225 -1.2375   -0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.225 -0.2625   -1.05 -0.225 -0.6375   -0.9053 -0.225 -1.0928   -0.075 -0.225 -0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 0.4656   0.075 -0.225 0.4656   0.1076 -0.225 0.4547   0.1076 -0.3 0.4547 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.3 0.4656   0.075 -0.3 -0.1125   0.075 -0.225 -0.1125   0.075 -0.225 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.3 -0.1125   1.05 -0.225 -0.1125   0.075 -0.225 -0.1125   0.075 -0.3 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.3 0.1406   1.05 -0.225 0.1406   1.05 -0.225 -0.1125   1.05 -0.3 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.05 -0.3 0.1406   0.8994 -0.3 0.1911   0.8994 -0.225 0.1911   1.05 -0.225 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.15 0.1875   1.125 -0.3 0.1875   1.125 -0.3 -0.1875   1.125 -0.15 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 -0.225 -0.1125   1.05 -0.225 -0.1125   1.05 -0.225 0.1406   0.075 -0.225 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   0.075 -0.3 0.4656   0.1076 -0.3 0.4547   0.1277 -0.3 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   0 -0.3 -0.1875   0.075 -0.3 -0.1125   0.075 -0.3 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 -0.1875   1.05 -0.3 -0.1125   0.075 -0.3 -0.1125   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 -0.1875   1.125 -0.3 0.1875   1.05 -0.3 0.1406   1.05 -0.3 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   0 -0.3 0.5625   0.1277 -0.3 0.5199   0.1277 -0.225 0.5199 LAYER wolftrapfoot
+TRI ld_dark_gray 0 -0.15 0.5625   0.1277 -0.225 0.5199   0.3223 -0.225 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   0.3223 -0.225 0.4551   0.4556 -0.225 0.4106   1.125 -0.15 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 1.125 -0.15 0.1875   0.4556 -0.225 0.4106   0.6941 -0.225 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.15 0.1875   0.6941 -0.225 0.3311   0.6941 -0.3 0.3311   1.125 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8625 -0.3 0.1875   0.8625 -0.225 0.1875   0.8539 -0.225 0.1444   0.8539 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8539 -0.3 0.1444   0.8539 -0.225 0.1444   0.8295 -0.225 0.108   0.8295 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8295 -0.3 0.108   0.8295 -0.225 0.108   0.7931 -0.225 0.0836   0.7931 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7931 -0.3 0.0836   0.7931 -0.225 0.0836   0.75 -0.225 0.075   0.75 -0.3 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.7069 -0.3 0.0836   0.75 -0.3 0.075   0.75 -0.225 0.075   0.7069 -0.225 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6705 -0.3 0.108   0.7069 -0.3 0.0836   0.7069 -0.225 0.0836   0.6705 -0.225 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6461 -0.3 0.1444   0.6705 -0.3 0.108   0.6705 -0.225 0.108   0.6461 -0.225 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6375 -0.3 0.1875   0.6461 -0.3 0.1444   0.6461 -0.225 0.1444   0.6375 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6461 -0.3 0.2306   0.6375 -0.3 0.1875   0.6375 -0.225 0.1875   0.6461 -0.225 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6705 -0.3 0.267   0.6461 -0.3 0.2306   0.6461 -0.225 0.2306   0.6705 -0.225 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.3 0.1875   0.8625 -0.3 0.1875   0.8539 -0.3 0.1444   0.8886 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8886 -0.3 0.1301   0.8539 -0.3 0.1444   0.8295 -0.3 0.108   0.8561 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8561 -0.3 0.0814   0.8295 -0.3 0.108   0.7931 -0.3 0.0836   0.8074 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8074 -0.3 0.0489   0.7931 -0.3 0.0836   0.75 -0.3 0.075   0.75 -0.3 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.75 -0.3 0.0375   0.75 -0.3 0.075   0.7069 -0.3 0.0836   0.6926 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.3 0.0489   0.7069 -0.3 0.0836   0.6705 -0.3 0.108   0.6439 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.3 0.0814   0.6705 -0.3 0.108   0.6461 -0.3 0.1444   0.6114 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.3 0.1301   0.6461 -0.3 0.1444   0.6375 -0.3 0.1875   0.6 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.3 0.1875   0.6375 -0.3 0.1875   0.6461 -0.3 0.2306   0.6114 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.3 0.2449   0.6461 -0.3 0.2306   0.6705 -0.3 0.267   0.6439 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.3 0.1875   0.8886 -0.3 0.1301   0.8886 -0.225 0.1301   0.9 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8886 -0.3 0.1301   0.8561 -0.3 0.0814   0.8561 -0.225 0.0814   0.8886 -0.225 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8561 -0.3 0.0814   0.8074 -0.3 0.0489   0.8074 -0.225 0.0489   0.8561 -0.225 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8074 -0.3 0.0489   0.75 -0.3 0.0375   0.75 -0.225 0.0375   0.8074 -0.225 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.3 0.0489   0.6926 -0.225 0.0489   0.75 -0.225 0.0375   0.75 -0.3 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.3 0.0814   0.6439 -0.225 0.0814   0.6926 -0.225 0.0489   0.6926 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.3 0.1301   0.6114 -0.225 0.1301   0.6439 -0.225 0.0814   0.6439 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6 -0.3 0.1875   0.6 -0.225 0.1875   0.6114 -0.225 0.1301   0.6114 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6114 -0.3 0.2449   0.6114 -0.225 0.2449   0.6 -0.225 0.1875   0.6 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6439 -0.3 0.2936   0.6439 -0.225 0.2936   0.6114 -0.225 0.2449   0.6114 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.075   0.375 -0.225 0.075   0.3319 -0.225 0.0836   0.3319 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3319 -0.3 0.0836   0.3319 -0.225 0.0836   0.2955 -0.225 0.108   0.2955 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2955 -0.3 0.108   0.2955 -0.225 0.108   0.2711 -0.225 0.1444   0.2711 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2711 -0.3 0.1444   0.2711 -0.225 0.1444   0.2625 -0.225 0.1875   0.2625 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2625 -0.3 0.1875   0.2625 -0.225 0.1875   0.2711 -0.225 0.2306   0.2711 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2711 -0.3 0.2306   0.2711 -0.225 0.2306   0.2955 -0.225 0.267   0.2955 -0.3 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2955 -0.3 0.267   0.2955 -0.225 0.267   0.3319 -0.225 0.2914   0.3319 -0.3 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3319 -0.3 0.2914   0.3319 -0.225 0.2914   0.375 -0.225 0.3   0.375 -0.3 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.3   0.375 -0.225 0.3   0.4181 -0.225 0.2914   0.4181 -0.3 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.3 0.2914   0.4181 -0.225 0.2914   0.4545 -0.225 0.267   0.4545 -0.3 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.3 0.267   0.4545 -0.225 0.267   0.4789 -0.225 0.2306   0.4789 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.3 0.2306   0.4789 -0.225 0.2306   0.4875 -0.225 0.1875   0.4875 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4875 -0.3 0.1875   0.4875 -0.225 0.1875   0.4789 -0.225 0.1444   0.4789 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.3 0.1444   0.4789 -0.225 0.1444   0.4545 -0.225 0.108   0.4545 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.3 0.108   0.4545 -0.225 0.108   0.4181 -0.225 0.0836   0.4181 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.3 0.0836   0.4181 -0.225 0.0836   0.375 -0.225 0.075   0.375 -0.3 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.075   0.375 -0.3 0.0375   0.4324 -0.3 0.0489   0.4181 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4181 -0.3 0.0836   0.4324 -0.3 0.0489   0.4811 -0.3 0.0814   0.4545 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.3 0.108   0.4811 -0.3 0.0814   0.5136 -0.3 0.1301   0.4789 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.3 0.1444   0.5136 -0.3 0.1301   0.525 -0.3 0.1875   0.4875 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4875 -0.3 0.1875   0.525 -0.3 0.1875   0.5136 -0.3 0.2449   0.4789 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4789 -0.3 0.2306   0.5136 -0.3 0.2449   0.4811 -0.3 0.2936   0.4545 -0.3 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4545 -0.3 0.267   0.4811 -0.3 0.2936   0.4324 -0.3 0.3261   0.4181 -0.3 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.0375   0.375 -0.3 0.075   0.3319 -0.3 0.0836   0.3176 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.3 0.0489   0.3319 -0.3 0.0836   0.2955 -0.3 0.108   0.2689 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.3 0.0814   0.2955 -0.3 0.108   0.2711 -0.3 0.1444   0.2364 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.3 0.1301   0.2711 -0.3 0.1444   0.2625 -0.3 0.1875   0.225 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.225 -0.3 0.1875   0.2625 -0.3 0.1875   0.2711 -0.3 0.2306   0.2364 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.3 0.2449   0.2711 -0.3 0.2306   0.2955 -0.3 0.267   0.2689 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.3 0.2936   0.2955 -0.3 0.267   0.3319 -0.3 0.2914   0.3176 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.3 0.3261   0.3319 -0.3 0.2914   0.375 -0.3 0.3   0.375 -0.3 0.3375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4181 -0.3 0.3   0.375 -0.3 0.3   0.4181 -0.3 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5136 -0.3 0.2449   0.525 -0.3 0.1875   0.525 -0.225 0.1875   0.5136 -0.225 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4811 -0.3 0.2936   0.5136 -0.3 0.2449   0.5136 -0.225 0.2449   0.4811 -0.225 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.3 0.3261   0.4811 -0.3 0.2936   0.4811 -0.225 0.2936   0.4324 -0.225 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.5136 -0.3 0.1301   0.5136 -0.225 0.1301   0.525 -0.225 0.1875   0.525 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4811 -0.3 0.0814   0.4811 -0.225 0.0814   0.5136 -0.225 0.1301   0.5136 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.3 0.0489   0.4324 -0.225 0.0489   0.4811 -0.225 0.0814   0.4811 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.0375   0.375 -0.225 0.0375   0.4324 -0.225 0.0489   0.4324 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.3 0.0489   0.3176 -0.225 0.0489   0.375 -0.225 0.0375   0.375 -0.3 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.3 0.0814   0.2689 -0.225 0.0814   0.3176 -0.225 0.0489   0.3176 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.3 0.1301   0.2364 -0.225 0.1301   0.2689 -0.225 0.0814   0.2689 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.225 -0.3 0.1875   0.225 -0.225 0.1875   0.2364 -0.225 0.1301   0.2364 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2364 -0.3 0.2449   0.2364 -0.225 0.2449   0.225 -0.225 0.1875   0.225 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.2689 -0.3 0.2936   0.2689 -0.225 0.2936   0.2364 -0.225 0.2449   0.2364 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3176 -0.3 0.3261   0.3176 -0.225 0.3261   0.2689 -0.225 0.2936   0.2689 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.3375   0.375 -0.225 0.3375   0.3176 -0.225 0.3261   0.3176 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1277 -0.3 0.5199   0.1076 -0.3 0.4547   0.1076 -0.225 0.4547   0.1277 -0.225 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3223 -0.3 0.4551   0.3223 -0.225 0.4551   0.3 -0.225 0.3906   0.3 -0.3 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3827 -0.225 0.363   0.3827 -0.3 0.363   0.3 -0.3 0.3906   0.3 -0.225 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 -0.3 0.3375   0.3827 -0.3 0.363   0.3827 -0.225 0.363   0.375 -0.225 0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.225 0.4106   0.3223 -0.225 0.4551   0.3223 -0.3 0.4551   0.4556 -0.3 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4324 -0.225 0.3261   0.4556 -0.225 0.4106   0.4556 -0.3 0.4106   0.4324 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6926 -0.3 0.3261   0.6926 -0.225 0.3261   0.6439 -0.225 0.2936   0.6439 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.6941 -0.3 0.3311   0.6941 -0.225 0.3311   0.6926 -0.225 0.3261   0.6926 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.225 0.2042   0.8592 -0.3 0.2042   0.6705 -0.3 0.267   0.6705 -0.225 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8625 -0.3 0.1875   0.8592 -0.3 0.2042   0.8592 -0.225 0.2042   0.8625 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.9 -0.3 0.1875   0.9 -0.225 0.1875   0.8994 -0.225 0.1911   0.8994 -0.3 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.3 0.4106   0.3223 -0.3 0.4551   0.3 -0.3 0.3906   0.3827 -0.3 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.3 0.4106   0.3827 -0.3 0.363   0.375 -0.3 0.3375   0.375 -0.3 0.3 LAYER wolftrapfoot
+TRI ld_dark_gray 0.4556 -0.3 0.4106   0.375 -0.3 0.3   0.4181 -0.3 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.4556 -0.3 0.4106   0.4181 -0.3 0.3   0.4181 -0.3 0.2914   0.4324 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.3 0.2042   0.6926 -0.3 0.3261   0.6439 -0.3 0.2936   0.6705 -0.3 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.3 0.2042   0.8994 -0.3 0.1911   0.6941 -0.3 0.3311   0.6926 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.8592 -0.3 0.2042   0.8625 -0.3 0.1875   0.9 -0.3 0.1875   0.8994 -0.3 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray 1.125 -0.3 0.1875   0.6941 -0.3 0.3311   0.8994 -0.3 0.1911   1.05 -0.3 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3223 -0.225 0.4551   0.1277 -0.225 0.5199   0.1076 -0.225 0.4547   0.3 -0.225 0.3906 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3827 -0.225 0.363   0.6926 -0.225 0.3261   0.6941 -0.225 0.3311   0.4556 -0.225 0.4106 LAYER wolftrapfoot
+TRI ld_dark_gray 0.3827 -0.225 0.363   0.6705 -0.225 0.267   0.6926 -0.225 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   1.125 -0.15 0.1875   1.125 -0.15 -0.1875   0 -0.15 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 0.4656   -0.1076 -0.3 0.4547   -0.1076 -0.225 0.4547   -0.075 -0.225 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.3 0.4656   -0.075 -0.225 0.4656   -0.075 -0.225 -0.1125   -0.075 -0.3 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.3 -0.1125   -0.075 -0.3 -0.1125   -0.075 -0.225 -0.1125   -1.05 -0.225 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.3 0.1406   -1.05 -0.3 -0.1125   -1.05 -0.225 -0.1125   -1.05 -0.225 0.1406 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.05 -0.3 0.1406   -1.05 -0.225 0.1406   -0.8994 -0.225 0.1911   -0.8994 -0.3 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.15 0.1875   -1.125 -0.15 -0.1875   -1.125 -0.3 -0.1875   -1.125 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 -0.225 -0.1125   -0.075 -0.225 0.4656   -1.05 -0.225 0.1406   -1.05 -0.225 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   -0.1277 -0.3 0.5199   -0.1076 -0.3 0.4547   -0.075 -0.3 0.4656 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.3 0.5625   -0.075 -0.3 0.4656   -0.075 -0.3 -0.1125   0 -0.3 -0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.1875   0 -0.3 -0.1875   -0.075 -0.3 -0.1125   -1.05 -0.3 -0.1125 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 -0.1875   -1.05 -0.3 -0.1125   -1.05 -0.3 0.1406   -1.125 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   -0.1277 -0.225 0.5199   -0.1277 -0.3 0.5199   0 -0.3 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 -0.15 0.5625   -0.3223 -0.225 0.4551   -0.1277 -0.225 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   -1.125 -0.15 0.1875   -0.4556 -0.225 0.4106   -0.3223 -0.225 0.4551 LAYER wolftrapfoot
+TRI ld_dark_gray -1.125 -0.15 0.1875   -0.6941 -0.225 0.3311   -0.4556 -0.225 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.15 0.1875   -1.125 -0.3 0.1875   -0.6941 -0.3 0.3311   -0.6941 -0.225 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8625 -0.3 0.1875   -0.8539 -0.3 0.1444   -0.8539 -0.225 0.1444   -0.8625 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8539 -0.3 0.1444   -0.8295 -0.3 0.108   -0.8295 -0.225 0.108   -0.8539 -0.225 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8295 -0.3 0.108   -0.7931 -0.3 0.0836   -0.7931 -0.225 0.0836   -0.8295 -0.225 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7931 -0.3 0.0836   -0.75 -0.3 0.075   -0.75 -0.225 0.075   -0.7931 -0.225 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.7069 -0.3 0.0836   -0.7069 -0.225 0.0836   -0.75 -0.225 0.075   -0.75 -0.3 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6705 -0.3 0.108   -0.6705 -0.225 0.108   -0.7069 -0.225 0.0836   -0.7069 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6461 -0.3 0.1444   -0.6461 -0.225 0.1444   -0.6705 -0.225 0.108   -0.6705 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6375 -0.3 0.1875   -0.6375 -0.225 0.1875   -0.6461 -0.225 0.1444   -0.6461 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6461 -0.3 0.2306   -0.6461 -0.225 0.2306   -0.6375 -0.225 0.1875   -0.6375 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6705 -0.3 0.267   -0.6705 -0.225 0.267   -0.6461 -0.225 0.2306   -0.6461 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.3 0.1875   -0.8886 -0.3 0.1301   -0.8539 -0.3 0.1444   -0.8625 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8886 -0.3 0.1301   -0.8561 -0.3 0.0814   -0.8295 -0.3 0.108   -0.8539 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8561 -0.3 0.0814   -0.8074 -0.3 0.0489   -0.7931 -0.3 0.0836   -0.8295 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8074 -0.3 0.0489   -0.75 -0.3 0.0375   -0.75 -0.3 0.075   -0.7931 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.75 -0.3 0.0375   -0.6926 -0.3 0.0489   -0.7069 -0.3 0.0836   -0.75 -0.3 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.3 0.0489   -0.6439 -0.3 0.0814   -0.6705 -0.3 0.108   -0.7069 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.3 0.0814   -0.6114 -0.3 0.1301   -0.6461 -0.3 0.1444   -0.6705 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.3 0.1301   -0.6 -0.3 0.1875   -0.6375 -0.3 0.1875   -0.6461 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.3 0.1875   -0.6114 -0.3 0.2449   -0.6461 -0.3 0.2306   -0.6375 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.3 0.2449   -0.6439 -0.3 0.2936   -0.6705 -0.3 0.267   -0.6461 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.3 0.1875   -0.9 -0.225 0.1875   -0.8886 -0.225 0.1301   -0.8886 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8886 -0.3 0.1301   -0.8886 -0.225 0.1301   -0.8561 -0.225 0.0814   -0.8561 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8561 -0.3 0.0814   -0.8561 -0.225 0.0814   -0.8074 -0.225 0.0489   -0.8074 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8074 -0.3 0.0489   -0.8074 -0.225 0.0489   -0.75 -0.225 0.0375   -0.75 -0.3 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.3 0.0489   -0.75 -0.3 0.0375   -0.75 -0.225 0.0375   -0.6926 -0.225 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.3 0.0814   -0.6926 -0.3 0.0489   -0.6926 -0.225 0.0489   -0.6439 -0.225 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.3 0.1301   -0.6439 -0.3 0.0814   -0.6439 -0.225 0.0814   -0.6114 -0.225 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6 -0.3 0.1875   -0.6114 -0.3 0.1301   -0.6114 -0.225 0.1301   -0.6 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6114 -0.3 0.2449   -0.6 -0.3 0.1875   -0.6 -0.225 0.1875   -0.6114 -0.225 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6439 -0.3 0.2936   -0.6114 -0.3 0.2449   -0.6114 -0.225 0.2449   -0.6439 -0.225 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.075   -0.3319 -0.3 0.0836   -0.3319 -0.225 0.0836   -0.375 -0.225 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3319 -0.3 0.0836   -0.2955 -0.3 0.108   -0.2955 -0.225 0.108   -0.3319 -0.225 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2955 -0.3 0.108   -0.2711 -0.3 0.1444   -0.2711 -0.225 0.1444   -0.2955 -0.225 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2711 -0.3 0.1444   -0.2625 -0.3 0.1875   -0.2625 -0.225 0.1875   -0.2711 -0.225 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2625 -0.3 0.1875   -0.2711 -0.3 0.2306   -0.2711 -0.225 0.2306   -0.2625 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2711 -0.3 0.2306   -0.2955 -0.3 0.267   -0.2955 -0.225 0.267   -0.2711 -0.225 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2955 -0.3 0.267   -0.3319 -0.3 0.2914   -0.3319 -0.225 0.2914   -0.2955 -0.225 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3319 -0.3 0.2914   -0.375 -0.3 0.3   -0.375 -0.225 0.3   -0.3319 -0.225 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.3   -0.4181 -0.3 0.2914   -0.4181 -0.225 0.2914   -0.375 -0.225 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.3 0.2914   -0.4545 -0.3 0.267   -0.4545 -0.225 0.267   -0.4181 -0.225 0.2914 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.3 0.267   -0.4789 -0.3 0.2306   -0.4789 -0.225 0.2306   -0.4545 -0.225 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.3 0.2306   -0.4875 -0.3 0.1875   -0.4875 -0.225 0.1875   -0.4789 -0.225 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4875 -0.3 0.1875   -0.4789 -0.3 0.1444   -0.4789 -0.225 0.1444   -0.4875 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.3 0.1444   -0.4545 -0.3 0.108   -0.4545 -0.225 0.108   -0.4789 -0.225 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.3 0.108   -0.4181 -0.3 0.0836   -0.4181 -0.225 0.0836   -0.4545 -0.225 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.3 0.0836   -0.375 -0.3 0.075   -0.375 -0.225 0.075   -0.4181 -0.225 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.075   -0.4181 -0.3 0.0836   -0.4324 -0.3 0.0489   -0.375 -0.3 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4181 -0.3 0.0836   -0.4545 -0.3 0.108   -0.4811 -0.3 0.0814   -0.4324 -0.3 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.3 0.108   -0.4789 -0.3 0.1444   -0.5136 -0.3 0.1301   -0.4811 -0.3 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.3 0.1444   -0.4875 -0.3 0.1875   -0.525 -0.3 0.1875   -0.5136 -0.3 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4875 -0.3 0.1875   -0.4789 -0.3 0.2306   -0.5136 -0.3 0.2449   -0.525 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4789 -0.3 0.2306   -0.4545 -0.3 0.267   -0.4811 -0.3 0.2936   -0.5136 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4545 -0.3 0.267   -0.4181 -0.3 0.2914   -0.4324 -0.3 0.3261   -0.4811 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.0375   -0.3176 -0.3 0.0489   -0.3319 -0.3 0.0836   -0.375 -0.3 0.075 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.3 0.0489   -0.2689 -0.3 0.0814   -0.2955 -0.3 0.108   -0.3319 -0.3 0.0836 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.3 0.0814   -0.2364 -0.3 0.1301   -0.2711 -0.3 0.1444   -0.2955 -0.3 0.108 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.3 0.1301   -0.225 -0.3 0.1875   -0.2625 -0.3 0.1875   -0.2711 -0.3 0.1444 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.225 -0.3 0.1875   -0.2364 -0.3 0.2449   -0.2711 -0.3 0.2306   -0.2625 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.3 0.2449   -0.2689 -0.3 0.2936   -0.2955 -0.3 0.267   -0.2711 -0.3 0.2306 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.3 0.2936   -0.3176 -0.3 0.3261   -0.3319 -0.3 0.2914   -0.2955 -0.3 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.3 0.3261   -0.375 -0.3 0.3375   -0.375 -0.3 0.3   -0.3319 -0.3 0.2914 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4181 -0.3 0.3   -0.4181 -0.3 0.2914   -0.375 -0.3 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5136 -0.3 0.2449   -0.5136 -0.225 0.2449   -0.525 -0.225 0.1875   -0.525 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4811 -0.3 0.2936   -0.4811 -0.225 0.2936   -0.5136 -0.225 0.2449   -0.5136 -0.3 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.3 0.3261   -0.4324 -0.225 0.3261   -0.4811 -0.225 0.2936   -0.4811 -0.3 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.5136 -0.3 0.1301   -0.525 -0.3 0.1875   -0.525 -0.225 0.1875   -0.5136 -0.225 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4811 -0.3 0.0814   -0.5136 -0.3 0.1301   -0.5136 -0.225 0.1301   -0.4811 -0.225 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.3 0.0489   -0.4811 -0.3 0.0814   -0.4811 -0.225 0.0814   -0.4324 -0.225 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.0375   -0.4324 -0.3 0.0489   -0.4324 -0.225 0.0489   -0.375 -0.225 0.0375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.3 0.0489   -0.375 -0.3 0.0375   -0.375 -0.225 0.0375   -0.3176 -0.225 0.0489 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.3 0.0814   -0.3176 -0.3 0.0489   -0.3176 -0.225 0.0489   -0.2689 -0.225 0.0814 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.3 0.1301   -0.2689 -0.3 0.0814   -0.2689 -0.225 0.0814   -0.2364 -0.225 0.1301 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.225 -0.3 0.1875   -0.2364 -0.3 0.1301   -0.2364 -0.225 0.1301   -0.225 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2364 -0.3 0.2449   -0.225 -0.3 0.1875   -0.225 -0.225 0.1875   -0.2364 -0.225 0.2449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.2689 -0.3 0.2936   -0.2364 -0.3 0.2449   -0.2364 -0.225 0.2449   -0.2689 -0.225 0.2936 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3176 -0.3 0.3261   -0.2689 -0.3 0.2936   -0.2689 -0.225 0.2936   -0.3176 -0.225 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.3375   -0.3176 -0.3 0.3261   -0.3176 -0.225 0.3261   -0.375 -0.225 0.3375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1277 -0.3 0.5199   -0.1277 -0.225 0.5199   -0.1076 -0.225 0.4547   -0.1076 -0.3 0.4547 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3223 -0.3 0.4551   -0.3 -0.3 0.3906   -0.3 -0.225 0.3906   -0.3223 -0.225 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3827 -0.225 0.363   -0.3 -0.225 0.3906   -0.3 -0.3 0.3906   -0.3827 -0.3 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 -0.3 0.3375   -0.375 -0.225 0.3375   -0.3827 -0.225 0.363   -0.3827 -0.3 0.363 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.225 0.4106   -0.4556 -0.3 0.4106   -0.3223 -0.3 0.4551   -0.3223 -0.225 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4324 -0.225 0.3261   -0.4324 -0.3 0.3261   -0.4556 -0.3 0.4106   -0.4556 -0.225 0.4106 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6926 -0.3 0.3261   -0.6439 -0.3 0.2936   -0.6439 -0.225 0.2936   -0.6926 -0.225 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.6941 -0.3 0.3311   -0.6926 -0.3 0.3261   -0.6926 -0.225 0.3261   -0.6941 -0.225 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.225 0.2042   -0.6705 -0.225 0.267   -0.6705 -0.3 0.267   -0.8592 -0.3 0.2042 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8625 -0.3 0.1875   -0.8625 -0.225 0.1875   -0.8592 -0.225 0.2042   -0.8592 -0.3 0.2042 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.9 -0.3 0.1875   -0.8994 -0.3 0.1911   -0.8994 -0.225 0.1911   -0.9 -0.225 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.3 0.4106   -0.3827 -0.3 0.363   -0.3 -0.3 0.3906   -0.3223 -0.3 0.4551 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.3 0.4106   -0.375 -0.3 0.3   -0.375 -0.3 0.3375   -0.3827 -0.3 0.363 LAYER wolftrapfoot
+TRI ld_dark_gray -0.4556 -0.3 0.4106   -0.4181 -0.3 0.3   -0.375 -0.3 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.4556 -0.3 0.4106   -0.4324 -0.3 0.3261   -0.4181 -0.3 0.2914   -0.4181 -0.3 0.3 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.3 0.2042   -0.6705 -0.3 0.267   -0.6439 -0.3 0.2936   -0.6926 -0.3 0.3261 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.3 0.2042   -0.6926 -0.3 0.3261   -0.6941 -0.3 0.3311   -0.8994 -0.3 0.1911 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.8592 -0.3 0.2042   -0.8994 -0.3 0.1911   -0.9 -0.3 0.1875   -0.8625 -0.3 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -1.125 -0.3 0.1875   -1.05 -0.3 0.1406   -0.8994 -0.3 0.1911   -0.6941 -0.3 0.3311 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3223 -0.225 0.4551   -0.3 -0.225 0.3906   -0.1076 -0.225 0.4547   -0.1277 -0.225 0.5199 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3827 -0.225 0.363   -0.4556 -0.225 0.4106   -0.6941 -0.225 0.3311   -0.6926 -0.225 0.3261 LAYER wolftrapfoot
+TRI ld_dark_gray -0.3827 -0.225 0.363   -0.6926 -0.225 0.3261   -0.6705 -0.225 0.267 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 -0.15 0.5625   0 -0.15 -0.1875   -1.125 -0.15 -0.1875   -1.125 -0.15 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0 -0.9375   -0.3 0 -1.0125   0.3 0 -1.0125   0.375 0 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0 -0.9375   0.3 0 -1.0125   0.3 0 -1.2375   0.375 0 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0 -1.3125   0.3 0 -1.2375   -0.3 0 -1.2375   -0.375 0 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0 -1.3125   -0.3 0 -1.2375   -0.3 0 -1.0125   -0.375 0 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.375 0.075 -0.9375   0.375 0.075 -0.9375   0 0.45 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.375 0.075 -1.3125   0 0.45 -0.9375   0.375 0.075 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.075 -1.2375   0.3 0.075 -1.2375   0.075 0.3 -1.0125   -0.075 0.3 -1.0125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.075 -1.0125   -0.075 0.3 -1.0125   0.075 0.3 -1.0125   0.3 0.075 -1.0125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.075 -0.9375   -0.375 0.075 -0.9375   -0.375 0 -0.9375   0.375 0 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.075 -1.3125   0.375 0.075 -0.9375   0.375 0 -0.9375   0.375 0 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.075 -1.3125   0.375 0.075 -1.3125   0.375 0 -1.3125   -0.375 0 -1.3125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.075 -0.9375   -0.375 0.075 -1.3125   -0.375 0 -1.3125   -0.375 0 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.375 0.075 -0.9375   0 0.45 -0.9375   -0.375 0.075 -1.3125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.375 0.075 -0.9375   0.375 0.075 -1.3125   0 0.45 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.075 -1.0125   0.3 0 -1.0125   -0.3 0 -1.0125   -0.3 0.075 -1.0125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.075 -1.2375   0.3 0 -1.2375   0.3 0 -1.0125   0.3 0.075 -1.0125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.075 -1.2375   -0.3 0 -1.2375   0.3 0 -1.2375   0.3 0.075 -1.2375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.075 -1.0125   -0.3 0 -1.0125   -0.3 0 -1.2375   -0.3 0.075 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.3 0.075 -1.0125   -0.3 0.075 -1.2375   -0.075 0.3 -1.0125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.3 0.075 -1.0125   0.075 0.3 -1.0125   0.3 0.075 -1.2375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0576 0.1615 -1.151   -0.0469 0.1594 -1.1531   -0.0576 0.1594 -1.151 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0576 0.1615 -1.151   -0.0576 0.1594 -1.151   -0.0668 0.1594 -1.1449   -0.0668 0.1676 -1.1449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0668 0.1676 -1.1449   -0.0668 0.1594 -1.1449   -0.0729 0.1594 -1.1358   -0.0729 0.1767 -1.1358 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0729 0.1767 -1.1358   -0.0729 0.1594 -1.1358   -0.075 0.1594 -1.125   -0.075 0.1875 -1.125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 0.1875 -1.125   -0.075 0.1594 -1.125   -0.0729 0.1594 -1.1142   -0.0729 0.1983 -1.1142 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0729 0.1983 -1.1142   -0.0729 0.1594 -1.1142   -0.0668 0.1594 -1.1051   -0.0668 0.2074 -1.1051 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0668 0.2074 -1.1051   -0.0668 0.1594 -1.1051   -0.0576 0.1594 -1.099   -0.0576 0.2135 -1.099 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0576 0.2135 -1.099   -0.0576 0.1594 -1.099   -0.0469 0.1594 -1.0969   -0.0469 0.2156 -1.0969 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0576 0.1615 -1.151   0.0576 0.1594 -1.151   0.0469 0.1594 -1.1531 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0576 0.1615 -1.151   0.0668 0.1676 -1.1449   0.0668 0.1594 -1.1449   0.0576 0.1594 -1.151 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0668 0.1676 -1.1449   0.0729 0.1767 -1.1358   0.0729 0.1594 -1.1358   0.0668 0.1594 -1.1449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0729 0.1767 -1.1358   0.075 0.1875 -1.125   0.075 0.1594 -1.125   0.0729 0.1594 -1.1358 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 0.1875 -1.125   0.0729 0.1983 -1.1142   0.0729 0.1594 -1.1142   0.075 0.1594 -1.125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0729 0.1983 -1.1142   0.0668 0.2074 -1.1051   0.0668 0.1594 -1.1051   0.0729 0.1594 -1.1142 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0668 0.2074 -1.1051   0.0576 0.2135 -1.099   0.0576 0.1594 -1.099   0.0668 0.1594 -1.1051 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0576 0.2135 -1.099   0.0469 0.2156 -1.0969   0.0469 0.1594 -1.0969   0.0576 0.1594 -1.099 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0576 0.1594 -1.151   0.0576 0 -1.151   0.0469 0 -1.1531   0.0469 0.1594 -1.1531 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0668 0.1594 -1.1449   0.0668 0 -1.1449   0.0576 0 -1.151   0.0576 0.1594 -1.151 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0729 0.1594 -1.1358   0.0729 0 -1.1358   0.0668 0 -1.1449   0.0668 0.1594 -1.1449 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 0.1594 -1.125   0.075 0 -1.125   0.0729 0 -1.1358   0.0729 0.1594 -1.1358 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0729 0.1594 -1.1142   0.0729 0 -1.1142   0.075 0 -1.125   0.075 0.1594 -1.125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0668 0.1594 -1.1051   0.0668 0 -1.1051   0.0729 0 -1.1142   0.0729 0.1594 -1.1142 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0576 0.1594 -1.099   0.0576 0 -1.099   0.0668 0 -1.1051   0.0668 0.1594 -1.1051 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0469 0.1594 -1.0969   0.0469 0 -1.0969   0.0576 0 -1.099   0.0576 0.1594 -1.099 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0576 0 -1.151   0.0576 0 -1.099   0.0469 0 -1.0969   0.0469 0 -1.1531 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0668 0 -1.1449   0.0668 0 -1.1051   0.0576 0 -1.099   0.0576 0 -1.151 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0729 0 -1.1358   0.0729 0 -1.1142   0.0668 0 -1.1051   0.0668 0 -1.1449 LAYER wolftrapfoot
+TRI ld_dark_gray 0.075 0 -1.125   0.0729 0 -1.1142   0.0729 0 -1.1358 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0576 0.1594 -1.099   -0.0576 0 -1.099   -0.0469 0 -1.0969   -0.0469 0.1594 -1.0969 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0668 0.1594 -1.1051   -0.0668 0 -1.1051   -0.0576 0 -1.099   -0.0576 0.1594 -1.099 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0729 0.1594 -1.1142   -0.0729 0 -1.1142   -0.0668 0 -1.1051   -0.0668 0.1594 -1.1051 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 0.1594 -1.125   -0.075 0 -1.125   -0.0729 0 -1.1142   -0.0729 0.1594 -1.1142 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0729 0.1594 -1.1358   -0.0729 0 -1.1358   -0.075 0 -1.125   -0.075 0.1594 -1.125 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0668 0.1594 -1.1449   -0.0668 0 -1.1449   -0.0729 0 -1.1358   -0.0729 0.1594 -1.1358 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0576 0.1594 -1.151   -0.0576 0 -1.151   -0.0668 0 -1.1449   -0.0668 0.1594 -1.1449 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0469 0.1594 -1.1531   -0.0469 0 -1.1531   -0.0576 0 -1.151   -0.0576 0.1594 -1.151 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0576 0 -1.099   -0.0576 0 -1.151   -0.0469 0 -1.1531   -0.0469 0 -1.0969 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0668 0 -1.1051   -0.0668 0 -1.1449   -0.0576 0 -1.151   -0.0576 0 -1.099 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0729 0 -1.1142   -0.0729 0 -1.1358   -0.0668 0 -1.1449   -0.0668 0 -1.1051 LAYER wolftrapfoot
+TRI ld_dark_gray -0.075 0 -1.125   -0.0729 0 -1.1358   -0.0729 0 -1.1142 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0188 0.0938 -1.2188   0.0188 0.0938 -1.2188   0.0188 0.0938 -1.0125   -0.0188 0.0938 -1.0125 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0188 0.3 -1.0125   -0.0188 0.0938 -1.2188   -0.0188 0.0938 -1.0125 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0188 0.0938 -1.2188   0.0188 0.3 -1.0125   0.0188 0.0938 -1.0125 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0469 0 -1.0969   -0.0469 0 -1.0969   -0.0469 0 -1.1531   0.0469 0 -1.1531 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0469 0.2156 -1.0969   -0.0469 0 -1.0969   0.0469 0 -1.0969   0.0469 0.2156 -1.0969 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0469 0 -1.1531   -0.0469 0 -1.1531   -0.0469 0.1594 -1.1531   0.0469 0.1594 -1.1531 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 0.2625 0.375   0.0693 0.2625 0.3463   0.0693 0.2819 0.3463   0.075 0.2857 0.375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 0.3285   0.0693 0.2819 0.3463   0.0693 0.2625 0.3463 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 0.3463   0.053 0.2625 0.322   0.053 0.273 0.322   0.0574 0.2739 0.3285 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.053 0.2625 0.322   0.0287 0.2625 0.3057   0.0287 0.2682 0.3057   0.053 0.273 0.322 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0287 0.2625 0.3057   0 0.2625 0.3   0.0287 0.2682 0.3057 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.3   -0.0287 0.2625 0.3057   -0.0287 0.2682 0.3057 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0287 0.2625 0.3057   -0.053 0.2625 0.322   -0.053 0.273 0.322   -0.0287 0.2682 0.3057 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 0.3463   -0.0574 0.2739 0.3285   -0.053 0.273 0.322   -0.053 0.2625 0.322 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0693 0.2819 0.3463   -0.0574 0.2739 0.3285   -0.0693 0.2625 0.3463 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 0.3463   -0.075 0.2625 0.375   -0.075 0.2857 0.375   -0.0693 0.2819 0.3463 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 0.2625 0.375   -0.0693 0.2625 0.4037   -0.0693 0.2819 0.4037   -0.075 0.2857 0.375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 0.4215   -0.0693 0.2819 0.4037   -0.0693 0.2625 0.4037 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 0.4037   -0.053 0.2625 0.428   -0.053 0.273 0.428   -0.0574 0.2739 0.4215 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.053 0.2625 0.428   -0.0287 0.2625 0.4443   -0.0287 0.2682 0.4443   -0.053 0.273 0.428 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0287 0.2625 0.4443   0 0.2625 0.45   -0.0287 0.2682 0.4443 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.45   0.0287 0.2625 0.4443   0.0287 0.2682 0.4443 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0287 0.2625 0.4443   0.053 0.2625 0.428   0.053 0.273 0.428   0.0287 0.2682 0.4443 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 0.4037   0.0574 0.2739 0.4215   0.053 0.273 0.428   0.053 0.2625 0.428 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0693 0.2819 0.4037   0.0574 0.2739 0.4215   0.0693 0.2625 0.4037 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 0.4037   0.075 0.2625 0.375   0.075 0.2857 0.375   0.0693 0.2819 0.4037 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.525 0.4875   0.15 0.525 0.4875   0.15 0.525 0.2625   0.3 0.525 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.525 0.4875   0.3 0.525 0.2625   0.3 0.15 0.2625   0.3 0.15 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.525 0.2625   -0.15 0.525 0.2625   -0.15 0.525 0.4875   -0.3 0.525 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.525 0.2625   -0.3 0.525 0.4875   -0.3 0.15 0.4875   -0.3 0.15 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1386 0.3551 0.4875   0.1386 0.3551 0.2625   0.15 0.4125 0.2625   0.15 0.4125 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1061 0.3064 0.4875   0.1061 0.3064 0.2625   0.1386 0.3551 0.2625   0.1386 0.3551 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0574 0.2739 0.4875   0.0574 0.2739 0.2625   0.1061 0.3064 0.2625   0.1061 0.3064 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.2625 0.4875   0 0.2625 0.2625   0.0574 0.2739 0.2625   0.0574 0.2739 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0574 0.2739 0.4875   -0.0574 0.2739 0.2625   0 0.2625 0.2625   0 0.2625 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1061 0.3064 0.4875   -0.1061 0.3064 0.2625   -0.0574 0.2739 0.2625   -0.0574 0.2739 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1386 0.3551 0.4875   -0.1386 0.3551 0.2625   -0.1061 0.3064 0.2625   -0.1061 0.3064 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.4125 0.4875   -0.15 0.4125 0.2625   -0.1386 0.3551 0.2625   -0.1386 0.3551 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.15 0.4125 0.4875   0.15 0.4125 0.2625   0.15 0.525 0.2625   0.15 0.525 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.4125 0.2625   -0.15 0.4125 0.4875   -0.15 0.525 0.4875   -0.15 0.525 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 0.2625   0.15 0.2625 0.2625   0.15 0.4125 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 0.2625   0.15 0.2625 0.2625   0.1386 0.3551 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 0.2625   0.15 0.2625 0.2625   0.1061 0.3064 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.2625   0.15 0.2625 0.2625   0.0574 0.2739 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 0.2625   -0.15 0.2625 0.2625   0 0.2625 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 0.2625   -0.15 0.2625 0.2625   -0.0574 0.2739 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 0.2625   -0.15 0.2625 0.2625   -0.1061 0.3064 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 0.2625   -0.15 0.2625 0.2625   -0.1386 0.3551 0.2625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 0.4875   0.15 0.4125 0.4875   0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 0.4875   0.1386 0.3551 0.4875   0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 0.4875   0.1061 0.3064 0.4875   0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.4875   0.0574 0.2739 0.4875   0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 0.4875   0 0.2625 0.4875   -0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 0.4875   -0.0574 0.2739 0.4875   -0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 0.4875   -0.1061 0.3064 0.4875   -0.15 0.2625 0.4875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 0.4875   -0.1386 0.3551 0.4875   -0.15 0.2625 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 0.2625   0.3 0.525 0.2625   0.15 0.525 0.2625   0.15 0.2625 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 0.4875   0.15 0.2625 0.4875   0.15 0.525 0.4875   0.3 0.525 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.2625 0.2625   -0.15 0.525 0.2625   -0.3 0.525 0.2625   -0.3 0.15 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.2625 0.4875   -0.3 0.15 0.4875   -0.3 0.525 0.4875   -0.15 0.525 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 0.2625   0.15 0.2625 0.2625   -0.15 0.2625 0.2625   -0.3 0.15 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 0.4875   -0.3 0.15 0.4875   -0.15 0.2625 0.4875   0.15 0.2625 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.1875   0.3 0.15 0.2625   -0.3 0.15 0.2625   -0.375 0.15 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.5625   -0.375 0.15 0.5625   -0.3 0.15 0.4875   0.3 0.15 0.4875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.1875   0.375 0.15 0.5625   0.3 0.15 0.4875   0.3 0.15 0.2625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.3 0.15 0.2625   -0.3 0.15 0.4875   -0.375 0.15 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1125 0.4125 0.525   0.1125 0.4125 0.225   0.1039 0.3694 0.225   0.1039 0.3694 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1039 0.3694 0.525   0.1039 0.3694 0.225   0.0795 0.333 0.225   0.0795 0.333 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0795 0.333 0.525   0.0795 0.333 0.225   0.0431 0.3086 0.225   0.0431 0.3086 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0431 0.3086 0.525   0.0431 0.3086 0.225   0 0.3 0.225   0 0.3 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.3 0.525   0 0.3 0.225   -0.0431 0.3086 0.225   -0.0431 0.3086 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0431 0.3086 0.525   -0.0431 0.3086 0.225   -0.0795 0.333 0.225   -0.0795 0.333 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0795 0.333 0.525   -0.0795 0.333 0.225   -0.1039 0.3694 0.225   -0.1039 0.3694 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1039 0.3694 0.525   -0.1039 0.3694 0.225   -0.1125 0.4125 0.225   -0.1125 0.4125 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1125 0.4125 0.525   -0.1125 0.4125 0.225   -0.1039 0.4556 0.225   -0.1039 0.4556 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1039 0.4556 0.525   -0.1039 0.4556 0.225   -0.0795 0.492 0.225   -0.0795 0.492 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0795 0.492 0.525   -0.0795 0.492 0.225   -0.0431 0.5164 0.225   -0.0431 0.5164 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0431 0.5164 0.525   -0.0431 0.5164 0.225   0 0.525 0.225   0 0.525 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.525 0.525   0 0.525 0.225   0.0431 0.5164 0.225   0.0431 0.5164 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0431 0.5164 0.525   0.0431 0.5164 0.225   0.0795 0.492 0.225   0.0795 0.492 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0795 0.492 0.525   0.0795 0.492 0.225   0.1039 0.4556 0.225   0.1039 0.4556 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1039 0.4556 0.525   0.1039 0.4556 0.225   0.1125 0.4125 0.225   0.1125 0.4125 0.525 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 0.1875   -0.375 0.6 0.1875   -0.375 0.6 0.5625   0.375 0.6 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.6 0.1875   -0.375 0.15 0.1875   -0.375 0.15 0.5625   -0.375 0.6 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 0.5625   0.375 0.15 0.5625   0.375 0.15 0.1875   0.375 0.6 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 0.1875   0.15 0.4125 0.1875   0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 0.1875   0.1386 0.3551 0.1875   0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 0.1875   0.1061 0.3064 0.1875   0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.1875   0.0574 0.2739 0.1875   0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 0.1875   0 0.2625 0.1875   -0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 0.1875   -0.0574 0.2739 0.1875   -0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 0.1875   -0.1061 0.3064 0.1875   -0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 0.1875   -0.1386 0.3551 0.1875   -0.15 0.2625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.4699 0.1875   -0.15 0.4125 0.1875   -0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.5186 0.1875   -0.1386 0.4699 0.1875   -0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.5511 0.1875   -0.1061 0.5186 0.1875   -0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.5625 0.1875   -0.0574 0.5511 0.1875   -0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.5511 0.1875   0 0.5625 0.1875   0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.5186 0.1875   0.0574 0.5511 0.1875   0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.4699 0.1875   0.1061 0.5186 0.1875   0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.15 0.4125 0.1875   0.1386 0.4699 0.1875   0.15 0.5625 0.1875 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 0.5625   0.15 0.2625 0.5625   0.15 0.4125 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 0.5625   0.15 0.2625 0.5625   0.1386 0.3551 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 0.5625   0.15 0.2625 0.5625   0.1061 0.3064 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 0.5625   0.15 0.2625 0.5625   0.0574 0.2739 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 0.5625   -0.15 0.2625 0.5625   0 0.2625 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 0.5625   -0.15 0.2625 0.5625   -0.0574 0.2739 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 0.5625   -0.15 0.2625 0.5625   -0.1061 0.3064 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 0.5625   -0.15 0.2625 0.5625   -0.1386 0.3551 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.4699 0.5625   -0.15 0.5625 0.5625   -0.15 0.4125 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.5186 0.5625   -0.15 0.5625 0.5625   -0.1386 0.4699 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.5511 0.5625   -0.15 0.5625 0.5625   -0.1061 0.5186 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.5625 0.5625   -0.15 0.5625 0.5625   -0.0574 0.5511 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.5511 0.5625   0.15 0.5625 0.5625   0 0.5625 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.5186 0.5625   0.15 0.5625 0.5625   0.0574 0.5511 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.4699 0.5625   0.15 0.5625 0.5625   0.1061 0.5186 0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.15 0.4125 0.5625   0.15 0.5625 0.5625   0.1386 0.4699 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.1875   -0.375 0.15 0.1875   -0.15 0.2625 0.1875   0.15 0.2625 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.5625   0.15 0.2625 0.5625   -0.15 0.2625 0.5625   -0.375 0.15 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 0.1875   0.15 0.5625 0.1875   -0.15 0.5625 0.1875   -0.375 0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 0.5625   -0.375 0.6 0.5625   -0.15 0.5625 0.5625   0.15 0.5625 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.1875   0.15 0.2625 0.1875   0.15 0.5625 0.1875   0.375 0.6 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 0.5625   0.375 0.6 0.5625   0.15 0.5625 0.5625   0.15 0.2625 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.375 0.6 0.1875   -0.15 0.5625 0.1875   -0.15 0.2625 0.1875 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 0.5625   -0.15 0.2625 0.5625   -0.15 0.5625 0.5625   -0.375 0.6 0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.075 0.2625 -0.75   0.0693 0.2625 -0.7787   0.0693 0.2819 -0.7787   0.075 0.2857 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 -0.7965   0.0693 0.2819 -0.7787   0.0693 0.2625 -0.7787 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 -0.7787   0.053 0.2625 -0.803   0.053 0.273 -0.803   0.0574 0.2739 -0.7965 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.053 0.2625 -0.803   0.0287 0.2625 -0.8193   0.0287 0.2682 -0.8193   0.053 0.273 -0.803 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0287 0.2625 -0.8193   0 0.2625 -0.825   0.0287 0.2682 -0.8193 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.825   -0.0287 0.2625 -0.8193   -0.0287 0.2682 -0.8193 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0287 0.2625 -0.8193   -0.053 0.2625 -0.803   -0.053 0.273 -0.803   -0.0287 0.2682 -0.8193 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 -0.7787   -0.0574 0.2739 -0.7965   -0.053 0.273 -0.803   -0.053 0.2625 -0.803 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0693 0.2819 -0.7787   -0.0574 0.2739 -0.7965   -0.0693 0.2625 -0.7787 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 -0.7787   -0.075 0.2625 -0.75   -0.075 0.2857 -0.75   -0.0693 0.2819 -0.7787 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.075 0.2625 -0.75   -0.0693 0.2625 -0.7213   -0.0693 0.2819 -0.7213   -0.075 0.2857 -0.75 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 -0.7035   -0.0693 0.2819 -0.7213   -0.0693 0.2625 -0.7213 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0693 0.2625 -0.7213   -0.053 0.2625 -0.697   -0.053 0.273 -0.697   -0.0574 0.2739 -0.7035 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.053 0.2625 -0.697   -0.0287 0.2625 -0.6807   -0.0287 0.2682 -0.6807   -0.053 0.273 -0.697 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0287 0.2625 -0.6807   0 0.2625 -0.675   -0.0287 0.2682 -0.6807 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.675   0.0287 0.2625 -0.6807   0.0287 0.2682 -0.6807 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0287 0.2625 -0.6807   0.053 0.2625 -0.697   0.053 0.273 -0.697   0.0287 0.2682 -0.6807 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 -0.7213   0.0574 0.2739 -0.7035   0.053 0.273 -0.697   0.053 0.2625 -0.697 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0693 0.2819 -0.7213   0.0574 0.2739 -0.7035   0.0693 0.2625 -0.7213 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0693 0.2625 -0.7213   0.075 0.2625 -0.75   0.075 0.2857 -0.75   0.0693 0.2819 -0.7213 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.525 -0.6375   0.15 0.525 -0.6375   0.15 0.525 -0.8625   0.3 0.525 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.525 -0.6375   0.3 0.525 -0.8625   0.3 0.15 -0.8625   0.3 0.15 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.525 -0.8625   -0.15 0.525 -0.8625   -0.15 0.525 -0.6375   -0.3 0.525 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.3 0.525 -0.8625   -0.3 0.525 -0.6375   -0.3 0.15 -0.6375   -0.3 0.15 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1386 0.3551 -0.6375   0.1386 0.3551 -0.8625   0.15 0.4125 -0.8625   0.15 0.4125 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1061 0.3064 -0.6375   0.1061 0.3064 -0.8625   0.1386 0.3551 -0.8625   0.1386 0.3551 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0574 0.2739 -0.6375   0.0574 0.2739 -0.8625   0.1061 0.3064 -0.8625   0.1061 0.3064 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.2625 -0.6375   0 0.2625 -0.8625   0.0574 0.2739 -0.8625   0.0574 0.2739 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0574 0.2739 -0.6375   -0.0574 0.2739 -0.8625   0 0.2625 -0.8625   0 0.2625 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1061 0.3064 -0.6375   -0.1061 0.3064 -0.8625   -0.0574 0.2739 -0.8625   -0.0574 0.2739 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1386 0.3551 -0.6375   -0.1386 0.3551 -0.8625   -0.1061 0.3064 -0.8625   -0.1061 0.3064 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.4125 -0.6375   -0.15 0.4125 -0.8625   -0.1386 0.3551 -0.8625   -0.1386 0.3551 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.15 0.4125 -0.6375   0.15 0.4125 -0.8625   0.15 0.525 -0.8625   0.15 0.525 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.4125 -0.8625   -0.15 0.4125 -0.6375   -0.15 0.525 -0.6375   -0.15 0.525 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 -0.8625   0.15 0.2625 -0.8625   0.15 0.4125 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 -0.8625   0.15 0.2625 -0.8625   0.1386 0.3551 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 -0.8625   0.15 0.2625 -0.8625   0.1061 0.3064 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.8625   0.15 0.2625 -0.8625   0.0574 0.2739 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 -0.8625   -0.15 0.2625 -0.8625   0 0.2625 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 -0.8625   -0.15 0.2625 -0.8625   -0.0574 0.2739 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 -0.8625   -0.15 0.2625 -0.8625   -0.1061 0.3064 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 -0.8625   -0.15 0.2625 -0.8625   -0.1386 0.3551 -0.8625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 -0.6375   0.15 0.4125 -0.6375   0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 -0.6375   0.1386 0.3551 -0.6375   0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 -0.6375   0.1061 0.3064 -0.6375   0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.6375   0.0574 0.2739 -0.6375   0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 -0.6375   0 0.2625 -0.6375   -0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 -0.6375   -0.0574 0.2739 -0.6375   -0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 -0.6375   -0.1061 0.3064 -0.6375   -0.15 0.2625 -0.6375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 -0.6375   -0.1386 0.3551 -0.6375   -0.15 0.2625 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 -0.8625   0.3 0.525 -0.8625   0.15 0.525 -0.8625   0.15 0.2625 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 -0.6375   0.15 0.2625 -0.6375   0.15 0.525 -0.6375   0.3 0.525 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.2625 -0.8625   -0.15 0.525 -0.8625   -0.3 0.525 -0.8625   -0.3 0.15 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.15 0.2625 -0.6375   -0.3 0.15 -0.6375   -0.3 0.525 -0.6375   -0.15 0.525 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 -0.8625   0.15 0.2625 -0.8625   -0.15 0.2625 -0.8625   -0.3 0.15 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.3 0.15 -0.6375   -0.3 0.15 -0.6375   -0.15 0.2625 -0.6375   0.15 0.2625 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.9375   0.3 0.15 -0.8625   -0.3 0.15 -0.8625   -0.375 0.15 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.5625   -0.375 0.15 -0.5625   -0.3 0.15 -0.6375   0.3 0.15 -0.6375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.9375   0.375 0.15 -0.5625   0.3 0.15 -0.6375   0.3 0.15 -0.8625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 -0.9375   -0.3 0.15 -0.8625   -0.3 0.15 -0.6375   -0.375 0.15 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1125 0.4125 -0.6   0.1125 0.4125 -0.9   0.1039 0.3694 -0.9   0.1039 0.3694 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1039 0.3694 -0.6   0.1039 0.3694 -0.9   0.0795 0.333 -0.9   0.0795 0.333 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0795 0.333 -0.6   0.0795 0.333 -0.9   0.0431 0.3086 -0.9   0.0431 0.3086 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0431 0.3086 -0.6   0.0431 0.3086 -0.9   0 0.3 -0.9   0 0.3 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.3 -0.6   0 0.3 -0.9   -0.0431 0.3086 -0.9   -0.0431 0.3086 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0431 0.3086 -0.6   -0.0431 0.3086 -0.9   -0.0795 0.333 -0.9   -0.0795 0.333 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0795 0.333 -0.6   -0.0795 0.333 -0.9   -0.1039 0.3694 -0.9   -0.1039 0.3694 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1039 0.3694 -0.6   -0.1039 0.3694 -0.9   -0.1125 0.4125 -0.9   -0.1125 0.4125 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1125 0.4125 -0.6   -0.1125 0.4125 -0.9   -0.1039 0.4556 -0.9   -0.1039 0.4556 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.1039 0.4556 -0.6   -0.1039 0.4556 -0.9   -0.0795 0.492 -0.9   -0.0795 0.492 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0795 0.492 -0.6   -0.0795 0.492 -0.9   -0.0431 0.5164 -0.9   -0.0431 0.5164 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.0431 0.5164 -0.6   -0.0431 0.5164 -0.9   0 0.525 -0.9   0 0.525 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0 0.525 -0.6   0 0.525 -0.9   0.0431 0.5164 -0.9   0.0431 0.5164 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0431 0.5164 -0.6   0.0431 0.5164 -0.9   0.0795 0.492 -0.9   0.0795 0.492 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.0795 0.492 -0.6   0.0795 0.492 -0.9   0.1039 0.4556 -0.9   0.1039 0.4556 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.1039 0.4556 -0.6   0.1039 0.4556 -0.9   0.1125 0.4125 -0.9   0.1125 0.4125 -0.6 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 -0.9375   -0.375 0.6 -0.9375   -0.375 0.6 -0.5625   0.375 0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.6 -0.9375   -0.375 0.15 -0.9375   -0.375 0.15 -0.5625   -0.375 0.6 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 -0.5625   0.375 0.15 -0.5625   0.375 0.15 -0.9375   0.375 0.6 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 -0.9375   0.15 0.4125 -0.9375   0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 -0.9375   0.1386 0.3551 -0.9375   0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 -0.9375   0.1061 0.3064 -0.9375   0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.9375   0.0574 0.2739 -0.9375   0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 -0.9375   0 0.2625 -0.9375   -0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 -0.9375   -0.0574 0.2739 -0.9375   -0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 -0.9375   -0.1061 0.3064 -0.9375   -0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 -0.9375   -0.1386 0.3551 -0.9375   -0.15 0.2625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.4699 -0.9375   -0.15 0.4125 -0.9375   -0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.5186 -0.9375   -0.1386 0.4699 -0.9375   -0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.5511 -0.9375   -0.1061 0.5186 -0.9375   -0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.5625 -0.9375   -0.0574 0.5511 -0.9375   -0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.5511 -0.9375   0 0.5625 -0.9375   0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.5186 -0.9375   0.0574 0.5511 -0.9375   0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.4699 -0.9375   0.1061 0.5186 -0.9375   0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.15 0.4125 -0.9375   0.1386 0.4699 -0.9375   0.15 0.5625 -0.9375 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.3551 -0.5625   0.15 0.2625 -0.5625   0.15 0.4125 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.3064 -0.5625   0.15 0.2625 -0.5625   0.1386 0.3551 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.2739 -0.5625   0.15 0.2625 -0.5625   0.1061 0.3064 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.2625 -0.5625   0.15 0.2625 -0.5625   0.0574 0.2739 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.2739 -0.5625   -0.15 0.2625 -0.5625   0 0.2625 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.3064 -0.5625   -0.15 0.2625 -0.5625   -0.0574 0.2739 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.3551 -0.5625   -0.15 0.2625 -0.5625   -0.1061 0.3064 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.15 0.4125 -0.5625   -0.15 0.2625 -0.5625   -0.1386 0.3551 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1386 0.4699 -0.5625   -0.15 0.5625 -0.5625   -0.15 0.4125 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.1061 0.5186 -0.5625   -0.15 0.5625 -0.5625   -0.1386 0.4699 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray -0.0574 0.5511 -0.5625   -0.15 0.5625 -0.5625   -0.1061 0.5186 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0 0.5625 -0.5625   -0.15 0.5625 -0.5625   -0.0574 0.5511 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.0574 0.5511 -0.5625   0.15 0.5625 -0.5625   0 0.5625 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1061 0.5186 -0.5625   0.15 0.5625 -0.5625   0.0574 0.5511 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.1386 0.4699 -0.5625   0.15 0.5625 -0.5625   0.1061 0.5186 -0.5625 LAYER wolftrapfoot
+TRI ld_dark_gray 0.15 0.4125 -0.5625   0.15 0.5625 -0.5625   0.1386 0.4699 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.9375   -0.375 0.15 -0.9375   -0.15 0.2625 -0.9375   0.15 0.2625 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.5625   0.15 0.2625 -0.5625   -0.15 0.2625 -0.5625   -0.375 0.15 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 -0.9375   0.15 0.5625 -0.9375   -0.15 0.5625 -0.9375   -0.375 0.6 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.6 -0.5625   -0.375 0.6 -0.5625   -0.15 0.5625 -0.5625   0.15 0.5625 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.9375   0.15 0.2625 -0.9375   0.15 0.5625 -0.9375   0.375 0.6 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray 0.375 0.15 -0.5625   0.375 0.6 -0.5625   0.15 0.5625 -0.5625   0.15 0.2625 -0.5625 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 -0.9375   -0.375 0.6 -0.9375   -0.15 0.5625 -0.9375   -0.15 0.2625 -0.9375 LAYER wolftrapfoot
+QUAD ld_dark_gray -0.375 0.15 -0.5625   -0.15 0.2625 -0.5625   -0.15 0.5625 -0.5625   -0.375 0.6 -0.5625 LAYER wolftrapfoot
+

@@ -1,0 +1,680 @@
+﻿# Imported from LDraw: AoD-NightStalker-Cockpit.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_334 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_color_40 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dith_442200 COLOR #442200 ROUGH 0.46 METAL 0.78
+MAT ld_dith_44443b COLOR #44443B ROUGH 0.46 METAL 0.78
+
+LAYER aod_nightstalker_cockpit
+
+# --- Sub-model / Layer: aod_nightstalker_cockpit (5 joined blocks, 661 detail faces) ---
+BOX ld_color_334 POS 0 -0.225 -0.75 SIZE 1.5 0.15 0.375 LAYER aod_nightstalker_cockpit
+BOX ld_color_334 POS 0.5625 -0.075 -0.9375 SIZE 0.375 0.15 0.75 LAYER aod_nightstalker_cockpit
+BOX ld_color_334 POS -0.5625 -0.075 -0.9375 SIZE 0.375 0.15 0.75 LAYER aod_nightstalker_cockpit
+BOX ld_dith_442200 POS 0 0.075 -1.3125 SIZE 1.5 0.15 1.5 LAYER aod_nightstalker_cockpit
+BOX ld_dith_44443b POS 0 0.225 -1.6875 SIZE 0.75 0.15 0.75 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -1.7625   -0.675 -0.075 -1.7625   -0.675 -0.075 -1.9875   0.675 -0.075 -1.9875 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -1.7625   0.675 -0.15 -1.7625   -0.675 -0.15 -1.7625   -0.675 -0.075 -1.7625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -1.9875   0.675 -0.15 -1.9875   0.675 -0.15 -1.7625   0.675 -0.075 -1.7625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.075 -1.9875   -0.675 -0.15 -1.9875   0.675 -0.15 -1.9875   0.675 -0.075 -1.9875 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.075 -1.7625   -0.675 -0.15 -1.7625   -0.675 -0.15 -1.9875   -0.675 -0.075 -1.9875 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.15 -2.1375   -0.675 -0.15 -2.1375   -0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.15 -2.0625   -0.675 -0.15 -1.9875   -0.75 -0.15 -1.6875   -0.75 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.15 -1.9875   -0.675 -0.15 -1.7625   -0.75 -0.15 -1.6875 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.75 -0.15 -1.6875   -0.675 -0.15 -1.7625   0.675 -0.15 -1.7625   0.75 -0.15 -1.6875 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.15 -2.0625   0.675 -0.15 -2.1375   0.75 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.75 -0.15 -2.1375   0.75 -0.15 -1.6875   0.675 -0.15 -1.9875   0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.15 -1.6875   0.675 -0.15 -1.7625   0.675 -0.15 -1.9875 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.15 -2.0625   0.675 -0.15 -1.9875   0.4125 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.15 -2.0625   0.675 -0.15 -1.9875   0.3375 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.15 -2.0625   0.675 -0.15 -1.9875   0.0375 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.15 -2.0625   0.675 -0.15 -1.9875   -0.675 -0.15 -1.9875   -0.0375 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.15 -2.0625   -0.675 -0.15 -1.9875   -0.3375 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.15 -2.0625   -0.675 -0.15 -1.9875   -0.4125 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.15 -2.0625   -0.675 -0.15 -1.9875   -0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.75 0 -1.6875   -0.75 0 -1.6875   -0.75 -0.15 -1.6875   0.75 -0.15 -1.6875 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.75 0 -1.6875   -0.75 0 -2.1375   -0.75 -0.15 -2.1375   -0.75 -0.15 -1.6875 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.75 -0.15 -1.6875   0.75 -0.15 -2.1375   0.75 0 -2.1375   0.75 0 -1.6875 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 0 -2.0625   0.75 0 -1.6875   0.75 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 0 -2.0625   0.75 0 -1.6875   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 0 -2.0625   0.75 0 -1.6875   0.4125 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 0 -2.0625   0.75 0 -1.6875   0.3375 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.0375 0 -2.0625   -0.75 0 -1.6875   0.75 0 -1.6875   0.0375 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 0 -2.0625   -0.75 0 -1.6875   -0.0375 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 0 -2.0625   -0.75 0 -1.6875   -0.3375 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 0 -2.0625   -0.75 0 -1.6875   -0.4125 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 0 -2.0625   -0.75 0 -1.6875   -0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.75 0 -2.0625   0.75 0 -2.1375   0.675 0 -2.1375   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.75 0 -2.0625   -0.675 0 -2.0625   -0.675 0 -2.1375   -0.75 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.15 -2.1375   -0.3375 -0.15 -2.0625   -0.4125 -0.15 -2.0625   -0.4125 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 0 -2.1375   -0.3375 0 -2.0625   -0.3375 -0.15 -2.0625   -0.3375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.4125 0 -2.1375   -0.4125 0 -2.0625   -0.3375 0 -2.0625   -0.3375 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.4125 -0.15 -2.1375   -0.4125 -0.15 -2.0625   -0.4125 0 -2.0625   -0.4125 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.15 -2.1375   0.0375 -0.15 -2.0625   -0.0375 -0.15 -2.0625   -0.0375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 0 -2.1375   0.0375 0 -2.0625   0.0375 -0.15 -2.0625   0.0375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.0375 0 -2.1375   -0.0375 0 -2.0625   0.0375 0 -2.0625   0.0375 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.0375 -0.15 -2.1375   -0.0375 -0.15 -2.0625   -0.0375 0 -2.0625   -0.0375 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.15 -2.1375   0.4125 -0.15 -2.0625   0.3375 -0.15 -2.0625   0.3375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 0 -2.1375   0.4125 0 -2.0625   0.4125 -0.15 -2.0625   0.4125 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.3375 0 -2.1375   0.3375 0 -2.0625   0.4125 0 -2.0625   0.4125 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.3375 -0.15 -2.1375   0.3375 -0.15 -2.0625   0.3375 0 -2.0625   0.3375 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.075 -2.1867   0.6687 -0.0562 -2.183   0.675 -0.0499 -2.1981   0.675 -0.075 -2.2031 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0562 -2.183   0.6687 -0.0402 -2.1723   0.675 -0.0286 -2.1839   0.675 -0.0499 -2.1981 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0402 -2.1723   0.6687 -0.0295 -2.1563   0.675 -0.0144 -2.1626   0.675 -0.0286 -2.1839 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0295 -2.1563   0.6687 -0.0258 -2.1375   0.675 -0.0094 -2.1375   0.675 -0.0144 -2.1626 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0258 -2.1375   0.6687 -0.0295 -2.1187   0.675 -0.0144 -2.1124   0.675 -0.0094 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0295 -2.1187   0.6687 -0.0402 -2.1027   0.675 -0.0286 -2.0911   0.675 -0.0144 -2.1124 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0402 -2.1027   0.6687 -0.0562 -2.092   0.675 -0.0499 -2.0769   0.675 -0.0286 -2.0911 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0562 -2.092   0.6687 -0.075 -2.0883   0.675 -0.075 -2.0719   0.675 -0.0499 -2.0769 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.075 -2.0883   0.6687 -0.0938 -2.092   0.675 -0.1001 -2.0769   0.675 -0.075 -2.0719 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0938 -2.092   0.6687 -0.1098 -2.1027   0.675 -0.1214 -2.0911   0.675 -0.1001 -2.0769 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1098 -2.1027   0.6687 -0.1205 -2.1187   0.675 -0.1356 -2.1124   0.675 -0.1214 -2.0911 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1205 -2.1187   0.6687 -0.1242 -2.1375   0.675 -0.1406 -2.1375   0.675 -0.1356 -2.1124 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1242 -2.1375   0.6687 -0.1205 -2.1563   0.675 -0.1356 -2.1626   0.675 -0.1406 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1205 -2.1563   0.6687 -0.1098 -2.1723   0.675 -0.1214 -2.1839   0.675 -0.1356 -2.1626 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1098 -2.1723   0.6687 -0.0938 -2.183   0.675 -0.1001 -2.1981   0.675 -0.1214 -2.1839 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0938 -2.183   0.6687 -0.075 -2.1867   0.675 -0.075 -2.2031   0.675 -0.1001 -2.1981 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.075 -2.1867   0.6623 -0.075 -2.1621   0.6623 -0.0656 -2.1602   0.6687 -0.0562 -2.183 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0562 -2.183   0.6623 -0.0656 -2.1602   0.6623 -0.0576 -2.1549   0.6687 -0.0402 -2.1723 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0402 -2.1723   0.6623 -0.0576 -2.1549   0.6623 -0.0523 -2.1469   0.6687 -0.0295 -2.1563 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0295 -2.1563   0.6623 -0.0523 -2.1469   0.6623 -0.0504 -2.1375   0.6687 -0.0258 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0258 -2.1375   0.6623 -0.0504 -2.1375   0.6623 -0.0523 -2.1281   0.6687 -0.0295 -2.1187 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0295 -2.1187   0.6623 -0.0523 -2.1281   0.6623 -0.0576 -2.1201   0.6687 -0.0402 -2.1027 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0402 -2.1027   0.6623 -0.0576 -2.1201   0.6623 -0.0656 -2.1148   0.6687 -0.0562 -2.092 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0562 -2.092   0.6623 -0.0656 -2.1148   0.6623 -0.075 -2.1129   0.6687 -0.075 -2.0883 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.075 -2.0883   0.6623 -0.075 -2.1129   0.6623 -0.0844 -2.1148   0.6687 -0.0938 -2.092 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0938 -2.092   0.6623 -0.0844 -2.1148   0.6623 -0.0924 -2.1201   0.6687 -0.1098 -2.1027 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1098 -2.1027   0.6623 -0.0924 -2.1201   0.6623 -0.0977 -2.1281   0.6687 -0.1205 -2.1187 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1205 -2.1187   0.6623 -0.0977 -2.1281   0.6623 -0.0996 -2.1375   0.6687 -0.1242 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1242 -2.1375   0.6623 -0.0996 -2.1375   0.6623 -0.0977 -2.1469   0.6687 -0.1205 -2.1563 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1205 -2.1563   0.6623 -0.0977 -2.1469   0.6623 -0.0924 -2.1549   0.6687 -0.1098 -2.1723 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.1098 -2.1723   0.6623 -0.0924 -2.1549   0.6623 -0.0844 -2.1602   0.6687 -0.0938 -2.183 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.6687 -0.0938 -2.183   0.6623 -0.0844 -2.1602   0.6623 -0.075 -2.1621   0.6687 -0.075 -2.1867 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0656 -2.1602   0.6623 -0.075 -2.1621 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0576 -2.1549   0.6623 -0.0656 -2.1602 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0523 -2.1469   0.6623 -0.0576 -2.1549 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0504 -2.1375   0.6623 -0.0523 -2.1469 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0523 -2.1281   0.6623 -0.0504 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0576 -2.1201   0.6623 -0.0523 -2.1281 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0656 -2.1148   0.6623 -0.0576 -2.1201 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.075 -2.1129   0.6623 -0.0656 -2.1148 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0844 -2.1148   0.6623 -0.075 -2.1129 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0924 -2.1201   0.6623 -0.0844 -2.1148 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0977 -2.1281   0.6623 -0.0924 -2.1201 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0996 -2.1375   0.6623 -0.0977 -2.1281 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0977 -2.1469   0.6623 -0.0996 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0924 -2.1549   0.6623 -0.0977 -2.1469 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.0844 -2.1602   0.6623 -0.0924 -2.1549 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.6609 -0.075 -2.1375   0.6623 -0.075 -2.1621   0.6623 -0.0844 -2.1602 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0463 -2.2068   0.675 -0.075 -2.2125   0.675 -0.075 -2.2031   0.675 -0.0499 -2.1981 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.022 -2.1905   0.675 -0.0463 -2.2068   0.675 -0.0499 -2.1981   0.675 -0.0286 -2.1839 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0057 -2.1662   0.675 -0.022 -2.1905   0.675 -0.0286 -2.1839   0.675 -0.0144 -2.1626 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 0 -2.1375   0.675 -0.0057 -2.1662   0.675 -0.0144 -2.1626   0.675 -0.0094 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0057 -2.1088   0.675 0 -2.1375   0.675 -0.0094 -2.1375   0.675 -0.0144 -2.1124 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.022 -2.0845   0.675 -0.0057 -2.1088   0.675 -0.0144 -2.1124   0.675 -0.0286 -2.0911 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0463 -2.0682   0.675 -0.022 -2.0845   0.675 -0.0286 -2.0911   0.675 -0.0499 -2.0769 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -2.0625   0.675 -0.0463 -2.0682   0.675 -0.0499 -2.0769   0.675 -0.075 -2.0719 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1037 -2.0682   0.675 -0.075 -2.0625   0.675 -0.075 -2.0719   0.675 -0.1001 -2.0769 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.128 -2.0845   0.675 -0.1037 -2.0682   0.675 -0.1001 -2.0769   0.675 -0.1214 -2.0911 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1443 -2.1088   0.675 -0.128 -2.0845   0.675 -0.1214 -2.0911   0.675 -0.1356 -2.1124 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.15 -2.1375   0.675 -0.1443 -2.1088   0.675 -0.1356 -2.1124   0.675 -0.1406 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1443 -2.1662   0.675 -0.15 -2.1375   0.675 -0.1406 -2.1375   0.675 -0.1356 -2.1626 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.128 -2.1905   0.675 -0.1443 -2.1662   0.675 -0.1356 -2.1626   0.675 -0.1214 -2.1839 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1037 -2.2068   0.675 -0.128 -2.1905   0.675 -0.1214 -2.1839   0.675 -0.1001 -2.1981 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -2.2125   0.675 -0.1037 -2.2068   0.675 -0.1001 -2.1981   0.675 -0.075 -2.2031 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.1443 -2.1088   0.675 -0.15 -2.1375   0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.128 -2.0845   0.675 -0.1443 -2.1088   0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.1037 -2.0682   0.675 -0.128 -2.0845   0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.075 -2.0625   0.675 -0.1037 -2.0682   0.675 -0.15 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.0463 -2.0682   0.675 -0.075 -2.0625   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.022 -2.0845   0.675 -0.0463 -2.0682   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 -0.0057 -2.1088   0.675 -0.022 -2.0845   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.675 0 -2.1375   0.675 -0.0057 -2.1088   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.075 -2.1867   -0.675 -0.075 -2.2031   -0.675 -0.0499 -2.1981   -0.6687 -0.0562 -2.183 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0562 -2.183   -0.675 -0.0499 -2.1981   -0.675 -0.0286 -2.1839   -0.6687 -0.0402 -2.1723 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0402 -2.1723   -0.675 -0.0286 -2.1839   -0.675 -0.0144 -2.1626   -0.6687 -0.0295 -2.1563 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0295 -2.1563   -0.675 -0.0144 -2.1626   -0.675 -0.0094 -2.1375   -0.6687 -0.0258 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0258 -2.1375   -0.675 -0.0094 -2.1375   -0.675 -0.0144 -2.1124   -0.6687 -0.0295 -2.1187 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0295 -2.1187   -0.675 -0.0144 -2.1124   -0.675 -0.0286 -2.0911   -0.6687 -0.0402 -2.1027 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0402 -2.1027   -0.675 -0.0286 -2.0911   -0.675 -0.0499 -2.0769   -0.6687 -0.0562 -2.092 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0562 -2.092   -0.675 -0.0499 -2.0769   -0.675 -0.075 -2.0719   -0.6687 -0.075 -2.0883 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.075 -2.0883   -0.675 -0.075 -2.0719   -0.675 -0.1001 -2.0769   -0.6687 -0.0938 -2.092 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0938 -2.092   -0.675 -0.1001 -2.0769   -0.675 -0.1214 -2.0911   -0.6687 -0.1098 -2.1027 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1098 -2.1027   -0.675 -0.1214 -2.0911   -0.675 -0.1356 -2.1124   -0.6687 -0.1205 -2.1187 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1205 -2.1187   -0.675 -0.1356 -2.1124   -0.675 -0.1406 -2.1375   -0.6687 -0.1242 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1242 -2.1375   -0.675 -0.1406 -2.1375   -0.675 -0.1356 -2.1626   -0.6687 -0.1205 -2.1563 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1205 -2.1563   -0.675 -0.1356 -2.1626   -0.675 -0.1214 -2.1839   -0.6687 -0.1098 -2.1723 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1098 -2.1723   -0.675 -0.1214 -2.1839   -0.675 -0.1001 -2.1981   -0.6687 -0.0938 -2.183 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0938 -2.183   -0.675 -0.1001 -2.1981   -0.675 -0.075 -2.2031   -0.6687 -0.075 -2.1867 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.075 -2.1867   -0.6687 -0.0562 -2.183   -0.6623 -0.0656 -2.1602   -0.6623 -0.075 -2.1621 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0562 -2.183   -0.6687 -0.0402 -2.1723   -0.6623 -0.0576 -2.1549   -0.6623 -0.0656 -2.1602 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0402 -2.1723   -0.6687 -0.0295 -2.1563   -0.6623 -0.0523 -2.1469   -0.6623 -0.0576 -2.1549 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0295 -2.1563   -0.6687 -0.0258 -2.1375   -0.6623 -0.0504 -2.1375   -0.6623 -0.0523 -2.1469 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0258 -2.1375   -0.6687 -0.0295 -2.1187   -0.6623 -0.0523 -2.1281   -0.6623 -0.0504 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0295 -2.1187   -0.6687 -0.0402 -2.1027   -0.6623 -0.0576 -2.1201   -0.6623 -0.0523 -2.1281 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0402 -2.1027   -0.6687 -0.0562 -2.092   -0.6623 -0.0656 -2.1148   -0.6623 -0.0576 -2.1201 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0562 -2.092   -0.6687 -0.075 -2.0883   -0.6623 -0.075 -2.1129   -0.6623 -0.0656 -2.1148 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.075 -2.0883   -0.6687 -0.0938 -2.092   -0.6623 -0.0844 -2.1148   -0.6623 -0.075 -2.1129 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0938 -2.092   -0.6687 -0.1098 -2.1027   -0.6623 -0.0924 -2.1201   -0.6623 -0.0844 -2.1148 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1098 -2.1027   -0.6687 -0.1205 -2.1187   -0.6623 -0.0977 -2.1281   -0.6623 -0.0924 -2.1201 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1205 -2.1187   -0.6687 -0.1242 -2.1375   -0.6623 -0.0996 -2.1375   -0.6623 -0.0977 -2.1281 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1242 -2.1375   -0.6687 -0.1205 -2.1563   -0.6623 -0.0977 -2.1469   -0.6623 -0.0996 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1205 -2.1563   -0.6687 -0.1098 -2.1723   -0.6623 -0.0924 -2.1549   -0.6623 -0.0977 -2.1469 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.1098 -2.1723   -0.6687 -0.0938 -2.183   -0.6623 -0.0844 -2.1602   -0.6623 -0.0924 -2.1549 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.6687 -0.0938 -2.183   -0.6687 -0.075 -2.1867   -0.6623 -0.075 -2.1621   -0.6623 -0.0844 -2.1602 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.075 -2.1621   -0.6623 -0.0656 -2.1602 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0656 -2.1602   -0.6623 -0.0576 -2.1549 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0576 -2.1549   -0.6623 -0.0523 -2.1469 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0523 -2.1469   -0.6623 -0.0504 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0504 -2.1375   -0.6623 -0.0523 -2.1281 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0523 -2.1281   -0.6623 -0.0576 -2.1201 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0576 -2.1201   -0.6623 -0.0656 -2.1148 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0656 -2.1148   -0.6623 -0.075 -2.1129 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.075 -2.1129   -0.6623 -0.0844 -2.1148 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0844 -2.1148   -0.6623 -0.0924 -2.1201 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0924 -2.1201   -0.6623 -0.0977 -2.1281 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0977 -2.1281   -0.6623 -0.0996 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0996 -2.1375   -0.6623 -0.0977 -2.1469 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0977 -2.1469   -0.6623 -0.0924 -2.1549 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0924 -2.1549   -0.6623 -0.0844 -2.1602 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.6609 -0.075 -2.1375   -0.6623 -0.0844 -2.1602   -0.6623 -0.075 -2.1621 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0463 -2.2068   -0.675 -0.0499 -2.1981   -0.675 -0.075 -2.2031   -0.675 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.022 -2.1905   -0.675 -0.0286 -2.1839   -0.675 -0.0499 -2.1981   -0.675 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0057 -2.1662   -0.675 -0.0144 -2.1626   -0.675 -0.0286 -2.1839   -0.675 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 0 -2.1375   -0.675 -0.0094 -2.1375   -0.675 -0.0144 -2.1626   -0.675 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0057 -2.1088   -0.675 -0.0144 -2.1124   -0.675 -0.0094 -2.1375   -0.675 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.022 -2.0845   -0.675 -0.0286 -2.0911   -0.675 -0.0144 -2.1124   -0.675 -0.0057 -2.1088 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0463 -2.0682   -0.675 -0.0499 -2.0769   -0.675 -0.0286 -2.0911   -0.675 -0.022 -2.0845 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.075 -2.0625   -0.675 -0.075 -2.0719   -0.675 -0.0499 -2.0769   -0.675 -0.0463 -2.0682 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1037 -2.0682   -0.675 -0.1001 -2.0769   -0.675 -0.075 -2.0719   -0.675 -0.075 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.128 -2.0845   -0.675 -0.1214 -2.0911   -0.675 -0.1001 -2.0769   -0.675 -0.1037 -2.0682 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1443 -2.1088   -0.675 -0.1356 -2.1124   -0.675 -0.1214 -2.0911   -0.675 -0.128 -2.0845 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.15 -2.1375   -0.675 -0.1406 -2.1375   -0.675 -0.1356 -2.1124   -0.675 -0.1443 -2.1088 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1443 -2.1662   -0.675 -0.1356 -2.1626   -0.675 -0.1406 -2.1375   -0.675 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.128 -2.1905   -0.675 -0.1214 -2.1839   -0.675 -0.1356 -2.1626   -0.675 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1037 -2.2068   -0.675 -0.1001 -2.1981   -0.675 -0.1214 -2.1839   -0.675 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.075 -2.2125   -0.675 -0.075 -2.2031   -0.675 -0.1001 -2.1981   -0.675 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.1443 -2.1088   -0.675 -0.15 -2.0625   -0.675 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.128 -2.0845   -0.675 -0.15 -2.0625   -0.675 -0.1443 -2.1088 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.1037 -2.0682   -0.675 -0.15 -2.0625   -0.675 -0.128 -2.0845 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.075 -2.0625   -0.675 -0.15 -2.0625   -0.675 -0.1037 -2.0682 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.0463 -2.0682   -0.675 0 -2.0625   -0.675 -0.075 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.022 -2.0845   -0.675 0 -2.0625   -0.675 -0.0463 -2.0682 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 -0.0057 -2.1088   -0.675 0 -2.0625   -0.675 -0.022 -2.0845 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.675 0 -2.1375   -0.675 0 -2.0625   -0.675 -0.0057 -2.1088 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.15 -2.0625   0.4125 -0.15 -2.0625   0.4125 0 -2.0625   0.675 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.3375 -0.15 -2.0625   0.0375 -0.15 -2.0625   0.0375 0 -2.0625   0.3375 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.0375 -0.15 -2.0625   -0.3375 -0.15 -2.0625   -0.3375 0 -2.0625   -0.0375 0 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.4125 -0.15 -2.0625   -0.675 -0.15 -2.0625   -0.675 0 -2.0625   -0.4125 0 -2.0625 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.1443 -2.1662   -0.75 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.128 -2.1905   -0.75 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.1037 -2.2068   -0.75 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.075 -2.2125   -0.75 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.0463 -2.2068   -0.75 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.022 -2.1905   -0.75 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 -0.0057 -2.1662   -0.75 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.75 -0.075 -2.1375   -0.75 0 -2.1375   -0.75 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1443 -2.1662   -0.675 -0.15 -2.1375   -0.75 -0.15 -2.1375   -0.75 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.128 -2.1905   -0.675 -0.1443 -2.1662   -0.75 -0.1443 -2.1662   -0.75 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.1037 -2.2068   -0.675 -0.128 -2.1905   -0.75 -0.128 -2.1905   -0.75 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.075 -2.2125   -0.675 -0.1037 -2.2068   -0.75 -0.1037 -2.2068   -0.75 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0463 -2.2068   -0.675 -0.075 -2.2125   -0.75 -0.075 -2.2125   -0.75 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.022 -2.1905   -0.675 -0.0463 -2.2068   -0.75 -0.0463 -2.2068   -0.75 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 -0.0057 -2.1662   -0.675 -0.022 -2.1905   -0.75 -0.022 -2.1905   -0.75 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.675 0 -2.1375   -0.675 -0.0057 -2.1662   -0.75 -0.0057 -2.1662   -0.75 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.1443 -2.1662   -0.4125 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.128 -2.1905   -0.4125 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.1037 -2.2068   -0.4125 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.075 -2.2125   -0.4125 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.0463 -2.2068   -0.4125 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.022 -2.1905   -0.4125 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 -0.0057 -2.1662   -0.4125 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.4125 -0.075 -2.1375   -0.4125 0 -2.1375   -0.4125 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.1443 -2.1662   -0.3375 -0.15 -2.1375   -0.4125 -0.15 -2.1375   -0.4125 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.128 -2.1905   -0.3375 -0.1443 -2.1662   -0.4125 -0.1443 -2.1662   -0.4125 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.1037 -2.2068   -0.3375 -0.128 -2.1905   -0.4125 -0.128 -2.1905   -0.4125 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.075 -2.2125   -0.3375 -0.1037 -2.2068   -0.4125 -0.1037 -2.2068   -0.4125 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.0463 -2.2068   -0.3375 -0.075 -2.2125   -0.4125 -0.075 -2.2125   -0.4125 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.022 -2.1905   -0.3375 -0.0463 -2.2068   -0.4125 -0.0463 -2.2068   -0.4125 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 -0.0057 -2.1662   -0.3375 -0.022 -2.1905   -0.4125 -0.022 -2.1905   -0.4125 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 -0.3375 0 -2.1375   -0.3375 -0.0057 -2.1662   -0.4125 -0.0057 -2.1662   -0.4125 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.15 -2.1375   -0.3375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.1443 -2.1662   -0.3375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.128 -2.1905   -0.3375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.1037 -2.2068   -0.3375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.075 -2.2125   -0.3375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.0463 -2.2068   -0.3375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.022 -2.1905   -0.3375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.3375 -0.075 -2.1375   -0.3375 -0.0057 -2.1662   -0.3375 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.1443 -2.1662   -0.0375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.128 -2.1905   -0.0375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.1037 -2.2068   -0.0375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.075 -2.2125   -0.0375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.0463 -2.2068   -0.0375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.022 -2.1905   -0.0375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 -0.0057 -2.1662   -0.0375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 -0.0375 -0.075 -2.1375   -0.0375 0 -2.1375   -0.0375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.1443 -2.1662   0.0375 -0.15 -2.1375   -0.0375 -0.15 -2.1375   -0.0375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.128 -2.1905   0.0375 -0.1443 -2.1662   -0.0375 -0.1443 -2.1662   -0.0375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.1037 -2.2068   0.0375 -0.128 -2.1905   -0.0375 -0.128 -2.1905   -0.0375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.075 -2.2125   0.0375 -0.1037 -2.2068   -0.0375 -0.1037 -2.2068   -0.0375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.0463 -2.2068   0.0375 -0.075 -2.2125   -0.0375 -0.075 -2.2125   -0.0375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.022 -2.1905   0.0375 -0.0463 -2.2068   -0.0375 -0.0463 -2.2068   -0.0375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 -0.0057 -2.1662   0.0375 -0.022 -2.1905   -0.0375 -0.022 -2.1905   -0.0375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.0375 0 -2.1375   0.0375 -0.0057 -2.1662   -0.0375 -0.0057 -2.1662   -0.0375 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.15 -2.1375   0.0375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.1443 -2.1662   0.0375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.128 -2.1905   0.0375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.1037 -2.2068   0.0375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.075 -2.2125   0.0375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.0463 -2.2068   0.0375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.022 -2.1905   0.0375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.0375 -0.075 -2.1375   0.0375 -0.0057 -2.1662   0.0375 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.1443 -2.1662   0.3375 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.128 -2.1905   0.3375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.1037 -2.2068   0.3375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.075 -2.2125   0.3375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.0463 -2.2068   0.3375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.022 -2.1905   0.3375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 -0.0057 -2.1662   0.3375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.3375 -0.075 -2.1375   0.3375 0 -2.1375   0.3375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.1443 -2.1662   0.4125 -0.15 -2.1375   0.3375 -0.15 -2.1375   0.3375 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.128 -2.1905   0.4125 -0.1443 -2.1662   0.3375 -0.1443 -2.1662   0.3375 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.1037 -2.2068   0.4125 -0.128 -2.1905   0.3375 -0.128 -2.1905   0.3375 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.075 -2.2125   0.4125 -0.1037 -2.2068   0.3375 -0.1037 -2.2068   0.3375 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.0463 -2.2068   0.4125 -0.075 -2.2125   0.3375 -0.075 -2.2125   0.3375 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.022 -2.1905   0.4125 -0.0463 -2.2068   0.3375 -0.0463 -2.2068   0.3375 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 -0.0057 -2.1662   0.4125 -0.022 -2.1905   0.3375 -0.022 -2.1905   0.3375 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.4125 0 -2.1375   0.4125 -0.0057 -2.1662   0.3375 -0.0057 -2.1662   0.3375 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.15 -2.1375   0.4125 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.1443 -2.1662   0.4125 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.128 -2.1905   0.4125 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.1037 -2.2068   0.4125 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.075 -2.2125   0.4125 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.0463 -2.2068   0.4125 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.022 -2.1905   0.4125 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.4125 -0.075 -2.1375   0.4125 -0.0057 -2.1662   0.4125 0 -2.1375 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.15 -2.1375   0.75 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.1443 -2.1662   0.75 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.128 -2.1905   0.75 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.1037 -2.2068   0.75 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.075 -2.2125   0.75 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.0463 -2.2068   0.75 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.022 -2.1905   0.75 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+TRI ld_dith_442200 0.75 -0.075 -2.1375   0.75 -0.0057 -2.1662   0.75 0 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1443 -2.1662   0.75 -0.1443 -2.1662   0.75 -0.15 -2.1375   0.675 -0.15 -2.1375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.128 -2.1905   0.75 -0.128 -2.1905   0.75 -0.1443 -2.1662   0.675 -0.1443 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.1037 -2.2068   0.75 -0.1037 -2.2068   0.75 -0.128 -2.1905   0.675 -0.128 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.075 -2.2125   0.75 -0.075 -2.2125   0.75 -0.1037 -2.2068   0.675 -0.1037 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0463 -2.2068   0.75 -0.0463 -2.2068   0.75 -0.075 -2.2125   0.675 -0.075 -2.2125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.022 -2.1905   0.75 -0.022 -2.1905   0.75 -0.0463 -2.2068   0.675 -0.0463 -2.2068 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 -0.0057 -2.1662   0.75 -0.0057 -2.1662   0.75 -0.022 -2.1905   0.675 -0.022 -2.1905 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_442200 0.675 0 -2.1375   0.75 0 -2.1375   0.75 -0.0057 -2.1662   0.675 -0.0057 -2.1662 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -0.15 -0.9375   0.375 -0.15 -0.5625   0.3 -0.15 -0.5625   0.3 -0.15 -0.8625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -0.15 -0.9375   -0.3 -0.15 -0.8625   -0.3 -0.15 -0.5625   -0.375 -0.15 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -0.15 -0.9375   0.3 -0.15 -0.8625   -0.3 -0.15 -0.8625   -0.375 -0.15 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -0.075 -0.8625   0.3 -0.075 -0.8625   0.3 -0.075 -0.5625   -0.3 -0.075 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -0.075 -0.8625   -0.3 -0.15 -0.8625   0.3 -0.15 -0.8625   0.3 -0.075 -0.8625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -0.075 -0.5625   -0.3 -0.15 -0.5625   -0.3 -0.15 -0.8625   -0.3 -0.075 -0.8625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -0.075 -0.5625   0.3 -0.15 -0.5625   -0.3 -0.15 -0.5625   -0.3 -0.075 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -0.075 -0.8625   0.3 -0.15 -0.8625   0.3 -0.15 -0.5625   0.3 -0.075 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 0 -0.9375   -0.375 0 -0.9375   -0.375 0 -0.5625   0.375 0 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 0 -0.9375   -0.375 -0.15 -0.9375   -0.375 -0.15 -0.5625   -0.375 0 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 0 -0.5625   0.375 -0.15 -0.5625   0.375 -0.15 -0.9375   0.375 0 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 0 -0.9375   0.375 -0.15 -0.9375   -0.375 -0.15 -0.9375   -0.375 0 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 0 -0.5625   -0.75 0 -0.4875   0.75 0 -0.4875   0.375 0 -0.5625 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.75 0 -0.5625   -0.75 0 -0.4875   -0.375 0 -0.5625 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 0 -0.5625   0.75 0 -0.4875   0.75 0 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -0.15 -0.5625   0.375 0 -0.5625   0.75 0 -0.5625   0.75 -0.375 -0.5625 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3 -0.15 -0.5625   0.375 -0.15 -0.5625   0.75 -0.375 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.75 -0.375 -0.5625   -0.3 -0.15 -0.5625   0.3 -0.15 -0.5625   0.75 -0.375 -0.5625 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.75 -0.375 -0.5625   -0.375 -0.15 -0.5625   -0.3 -0.15 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.75 -0.375 -0.5625   -0.75 0 -0.5625   -0.375 0 -0.5625   -0.375 -0.15 -0.5625 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.45 -0.3 -0.4875   0.45 -0.075 -0.4875   0.45 -0.075 -0.0649 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.45 -0.075 -0.0649   0.45 -0.2282 0.1198   0.45 -0.3 0.1601   0.45 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.675 -0.3 -0.4875   0.675 -0.3 -0.093   0.675 -0.2282 -0.1333 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.675 -0.2282 -0.1333   0.675 -0.075 -0.3181   0.675 -0.075 -0.4875   0.675 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.45 -0.3 -0.4875   -0.45 -0.3 0.1601   -0.45 -0.2282 0.1198 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.45 -0.2282 0.1198   -0.45 -0.075 -0.0649   -0.45 -0.075 -0.4875   -0.45 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.675 -0.3 -0.4875   -0.675 -0.075 -0.4875   -0.675 -0.075 -0.3181 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.675 -0.075 -0.3181   -0.675 -0.2282 -0.1333   -0.675 -0.3 -0.093   -0.675 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 0 -0.4875   -0.3938 -0.0656 -0.4875   -0.45 -0.075 -0.4875   -0.675 -0.075 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 0 -0.4875   0.3938 -0.0656 -0.4875   -0.3938 -0.0656 -0.4875   -0.75 0 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 0 -0.4875   0.6844 -0.3563 -0.4875   0.675 -0.3 -0.4875   0.675 -0.075 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 -0.75 -0.4875   0.6844 -0.7419 -0.4875   0.6844 -0.3563 -0.4875   0.75 0 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 0 -0.4875   0.675 -0.075 -0.4875   0.45 -0.075 -0.4875   0.3938 -0.0656 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.7176 -0.8801 -0.4875   0.6538 -0.8642 -0.4875   0.6844 -0.7419 -0.4875   0.75 -0.75 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3938 -0.0656 -0.4875   -0.3938 -0.3563 -0.4875   -0.45 -0.3 -0.4875   -0.45 -0.075 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.6844 -0.3563 -0.4875   -0.675 -0.3 -0.4875   -0.45 -0.3 -0.4875   -0.3938 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.7176 -0.8801 -0.4875   -0.75 -0.75 -0.4875   -0.6844 -0.7419 -0.4875   -0.6538 -0.8642 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 -0.75 -0.4875   -0.75 0 -0.4875   -0.6844 -0.3563 -0.4875   -0.6844 -0.7419 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 0 -0.4875   -0.675 -0.075 -0.4875   -0.675 -0.3 -0.4875   -0.6844 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3938 -0.0656 -0.4875   0.45 -0.075 -0.4875   0.45 -0.3 -0.4875   0.3938 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.6844 -0.3563 -0.4875   0.3938 -0.3563 -0.4875   0.45 -0.3 -0.4875   0.675 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3938 -0.3563 -0.4875   0.3938 -0.3563 0.2552   0.3938 -0.2282 0.1832 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3938 -0.2282 0.1832   0.3938 -0.0656 -0.0129   0.3938 -0.0656 -0.4875   0.3938 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.6844 -0.4716 -0.0069   0.3568 -0.4716 0.3615   0.3938 -0.3563 0.2552   0.6844 -0.3563 -0.0718 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3568 -0.2282 0.2246   0.3938 -0.2282 0.1832   0.3938 -0.3563 0.2552   0.3568 -0.4716 0.3615 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3938 -0.0656 -0.4875   0.3938 -0.0656 -0.0129   0.3568 -0.0656 0.0285   -0.3568 -0.0656 0.0285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.0656 0.0285   -0.3938 -0.0656 -0.0129   -0.3938 -0.0656 -0.4875   0.3938 -0.0656 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.6844 -0.7419 -0.4875   0.6844 -0.7419 0.033   0.6844 -0.4716 -0.0069 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.6844 -0.4716 -0.0069   0.6844 -0.3563 -0.0718   0.6844 -0.3563 -0.4875   0.6844 -0.7419 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3938 -0.3563 -0.4875   -0.3938 -0.0656 -0.4875   -0.3938 -0.0656 -0.0129 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3938 -0.0656 -0.0129   -0.3938 -0.2282 0.1832   -0.3938 -0.3563 0.2552   -0.3938 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.2282 0.2246   -0.3568 -0.4716 0.3615   -0.3938 -0.3563 0.2552   -0.3938 -0.2282 0.1832 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.6844 -0.4716 -0.0069   -0.6844 -0.3563 -0.0718   -0.3938 -0.3563 0.2552   -0.3568 -0.4716 0.3615 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.6844 -0.7419 -0.4875   -0.6844 -0.3563 -0.4875   -0.6844 -0.3563 -0.0718 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.6844 -0.3563 -0.0718   -0.6844 -0.4716 -0.0069   -0.6844 -0.7419 0.033   -0.6844 -0.7419 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4502 -1.6785 -0.0831   0.4791 -1.563 -0.4125   0.4303 -1.7584 -0.4125   0.3988 -1.8844 -0.1719 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.5269 -1.3718 -0.0049   0.5704 -1.1981 -0.4125   0.5158 -1.4162 -0.4125 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6051 -1.0596 0.0324   0.6538 -0.8642 -0.4125   0.6086 -1.0449 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4502 -1.6785 -0.0831   0.5269 -1.3718 -0.0049   0.5158 -1.4162 -0.4125   0.4791 -1.563 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5158 -1.4162 -0.4125   0.5158 -1.4162 -0.4875   0.4791 -1.563 -0.4875   0.4791 -1.563 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5269 -1.3718 -0.0049   0.6051 -1.0596 0.0324   0.6086 -1.0449 -0.4125   0.5704 -1.1981 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5704 -1.1981 -0.4125   0.6086 -1.0449 -0.4125   0.6086 -1.0449 -0.4875   0.5704 -1.1981 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6844 -0.7419 -0.4875   0.6538 -0.8642 -0.4875   0.6538 -0.8642 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3988 -1.8844 -0.4875   0.3988 -1.8844 -0.1719   0.4303 -1.7584 -0.4125   0.4303 -1.7584 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6538 -0.8642 -0.4125   0.6051 -1.0596 0.0324   0.6844 -0.7419 0.033   0.6844 -0.7419 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.375 -1.8844 -0.1024   -0.3988 -1.8844 -0.4875   -0.3988 -1.8844 -0.1719 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3988 -1.8844 -0.1719   -0.375 -1.8844 -0.1024   0.3324 -1.8844 0.0023   0.375 -1.8844 -0.1024 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 -1.8844 -0.1024   0.3988 -1.8844 -0.1719   0.3988 -1.8844 -0.4875   -0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.375 -1.8844 -0.1024   -0.3324 -1.8844 0.0023   0.3324 -1.8844 0.0023 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6844 -0.7419 -0.4875   -0.6844 -0.7419 0.033   -0.6538 -0.8642 -0.4125   -0.6538 -0.8642 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.6844 -0.7419 0.033   -0.5704 -1.1981 -0.4125   -0.6086 -1.0449 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6051 -1.0596 0.0324   -0.5158 -1.4162 -0.4125   -0.5704 -1.1981 -0.4125   -0.6844 -0.7419 0.033 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4791 -1.563 -0.4125   -0.5158 -1.4162 -0.4125   -0.6051 -1.0596 0.0324   -0.5269 -1.3718 -0.0049 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.6086 -1.0449 -0.4125   -0.6538 -0.8642 -0.4125   -0.6844 -0.7419 0.033 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6086 -1.0449 -0.4125   -0.5704 -1.1981 -0.4125   -0.5704 -1.1981 -0.4875   -0.6086 -1.0449 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4791 -1.563 -0.4125   -0.4791 -1.563 -0.4875   -0.5158 -1.4162 -0.4875   -0.5158 -1.4162 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5269 -1.3718 -0.0049   -0.3988 -1.8844 -0.1719   -0.4303 -1.7584 -0.4125   -0.4791 -1.563 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3988 -1.8844 -0.4875   -0.4303 -1.7584 -0.4875   -0.4303 -1.7584 -0.4125   -0.3988 -1.8844 -0.1719 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.5269 -1.3718 -0.0049   -0.4502 -1.6785 -0.0831   -0.3988 -1.8844 -0.1719 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 -0.75 -0.4875   0.75 0 -0.4875   0.75 0 -0.3844   0.75 -0.1916 -0.1534 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 -0.1916 -0.1534   0.75 -0.4532 -0.0062   0.75 -0.75 0.0375   0.75 -0.75 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.75 0 -0.4875   -0.75 0 -0.3844   -0.375 0 0.0375   0.375 0 0.0375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 0 0.0375   0.75 0 -0.3844   0.75 0 -0.4875   -0.75 0 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 -0.75 -0.4875   -0.75 -0.75 0.0375   -0.75 -0.4532 -0.0062   -0.75 0 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 -0.4532 -0.0062   -0.75 -0.1916 -0.1534   -0.75 0 -0.3844   -0.75 0 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6709 -1.0663 0.0354   0.5796 -1.4321 -0.4125   0.6339 -1.2141 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.75 -0.75 0.0375   0.6709 -1.0663 0.0354   0.6339 -1.2141 -0.4125   0.6724 -1.0609 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6339 -1.2141 -0.4125   0.6339 -1.2141 -0.4875   0.6724 -1.0609 -0.4875   0.6724 -1.0609 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6709 -1.0663 0.0354   0.5164 -1.6847 -0.0947   0.5428 -1.5789 -0.4125   0.5796 -1.4321 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5164 -1.6847 -0.0947   0.4434 -1.9763 -0.2205   0.4939 -1.7743 -0.4125   0.5428 -1.5789 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.75 -0.75 -0.4875   0.75 -0.75 0.0375   0.7176 -0.8801 -0.4125   0.7176 -0.8801 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6709 -1.0663 0.0354   0.5925 -1.3796 -0.0088   0.5164 -1.6847 -0.0947 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5796 -1.4321 -0.4125   0.5428 -1.5789 -0.4125   0.5428 -1.5789 -0.4875   0.5796 -1.4321 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6724 -1.0609 -0.4125   0.7176 -0.8801 -0.4125   0.75 -0.75 0.0375 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -2.25 -0.4875   0.4939 -1.7743 -0.4875   0.4939 -1.7743 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4939 -1.7743 -0.4125   0.4434 -1.9763 -0.2205   0.375 -2.25 -0.3844   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5164 -1.6847 -0.0947   -0.5428 -1.5789 -0.4125   -0.4939 -1.7743 -0.4125   -0.4434 -1.9763 -0.2205 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.5925 -1.3796 -0.0088   -0.6339 -1.2141 -0.4125   -0.5796 -1.4321 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4939 -1.7743 -0.4125   -0.4939 -1.7743 -0.4875   -0.375 -2.25 -0.4875   -0.375 -2.25 -0.3844 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5164 -1.6847 -0.0947   -0.5925 -1.3796 -0.0088   -0.5796 -1.4321 -0.4125   -0.5428 -1.5789 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5796 -1.4321 -0.4125   -0.5796 -1.4321 -0.4875   -0.5428 -1.5789 -0.4875   -0.5428 -1.5789 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5925 -1.3796 -0.0088   -0.6709 -1.0663 0.0354   -0.6724 -1.0609 -0.4125   -0.6339 -1.2141 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6724 -1.0609 -0.4125   -0.6724 -1.0609 -0.4875   -0.6339 -1.2141 -0.4875   -0.6339 -1.2141 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6709 -1.0663 0.0354   -0.75 -0.75 0.0375   -0.7176 -0.8801 -0.4125   -0.6724 -1.0609 -0.4125 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -2.25 -0.3844   -0.4434 -1.9763 -0.2205   -0.4939 -1.7743 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.75 -0.75 -0.4875   -0.7176 -0.8801 -0.4875   -0.7176 -0.8801 -0.4125   -0.75 -0.75 0.0375 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -2.25 -0.4875   0.075 -2.175 -0.4875   0.1125 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -2.25 -0.4875   -0.375 -2.25 -0.4875   -0.1125 -2.175 -0.4875   -0.075 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.075 -2.175 -0.4875   0.075 -2.175 -0.4875   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1125 -2.175 -0.4875   -0.1125 -2.1469 -0.4875   -0.1031 -2.1469 -0.4875   -0.075 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3988 -1.8844 -0.4875   0.075 -1.95 -0.4875   -0.075 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -2.175 -0.4875   0.2625 -2.1469 -0.4875   0.2719 -2.1469 -0.4875   0.3 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1125 -2.175 -0.4875   0.075 -2.175 -0.4875   0.1031 -2.1469 -0.4875   0.1125 -2.1469 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -2.175 -0.4875   -0.3 -2.175 -0.4875   -0.2719 -2.1469 -0.4875   -0.2625 -2.1469 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -2.25 -0.4875   -0.3261 -2.175 -0.4875   -0.3 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3988 -1.8844 -0.4875   0.1125 -1.95 -0.4875   0.075 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -1.95 -0.4875   0.3 -1.95 -0.4875   0.2719 -1.9781 -0.4875   0.2625 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3988 -1.8844 -0.4875   0.3823 -1.95 -0.4875   0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -2.25 -0.4875   -0.2625 -2.175 -0.4875   -0.1125 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3 -2.175 -0.4875   -0.2625 -2.175 -0.4875   -0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -2.25 -0.4875   -0.4939 -1.7743 -0.4875   -0.3596 -2.04 -0.4875   -0.3488 -2.085 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1125 -1.95 -0.4875   -0.075 -1.95 -0.4875   -0.1031 -1.9781 -0.4875   -0.1125 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3988 -1.8844 -0.4875   0.2625 -1.95 -0.4875   0.1125 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.4939 -1.7743 -0.4875   0.3823 -1.95 -0.4875   0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3 -1.95 -0.4875   0.2625 -1.95 -0.4875   0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -2.25 -0.4875   0.3261 -2.175 -0.4875   0.3488 -2.085 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3 -2.175 -0.4875   0.375 -2.25 -0.4875   0.2625 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3488 -2.085 -0.4875   -0.3261 -2.175 -0.4875   -0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3988 -1.8844 -0.4875   -0.2625 -1.95 -0.4875   -0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -1.95 -0.4875   -0.2625 -1.9781 -0.4875   -0.2719 -1.9781 -0.4875   -0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.075 -1.95 -0.4875   -0.1125 -1.95 -0.4875   0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3 -2.175 -0.4875   0.3261 -2.175 -0.4875   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3 -2.04 -0.4875   -0.3 -2.085 -0.4875   -0.3488 -2.085 -0.4875   -0.3596 -2.04 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.4939 -1.7743 -0.4875   -0.3823 -1.95 -0.4875   -0.3596 -2.04 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3988 -1.8844 -0.4875   0.3988 -1.8844 -0.4875   -0.1125 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1125 -1.95 -0.4875   0.1125 -1.9781 -0.4875   0.1031 -1.9781 -0.4875   0.075 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3988 -1.8844 -0.4875   0.4303 -1.7584 -0.4875   0.4939 -1.7743 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4939 -1.7743 -0.4875   0.375 -2.25 -0.4875   0.3488 -2.085 -0.4875   0.3596 -2.04 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3 -2.04 -0.4875   0.3596 -2.04 -0.4875   0.3488 -2.085 -0.4875   0.3 -2.085 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.1125 -2.175 -0.4875   0.2625 -2.175 -0.4875   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.1125 -1.95 -0.4875   -0.2625 -1.95 -0.4875   -0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.4939 -1.7743 -0.4875   -0.4303 -1.7584 -0.4875   -0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3596 -2.04 -0.4875   0.3823 -1.95 -0.4875   0.4939 -1.7743 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3 -1.95 -0.4875   -0.3823 -1.95 -0.4875   -0.3988 -1.8844 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3988 -1.8844 -0.4875   -0.3823 -1.95 -0.4875   -0.4939 -1.7743 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3 -2.085 -0.4875   0.3488 -2.085 -0.4875   0.3488 -2.085 -0.2996 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3488 -2.085 -0.2996   0.3281 -2.085 -0.2314   0.3 -2.085 -0.2314   0.3 -2.085 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3 -2.085 -0.2314   0.2625 -2.1469 -0.3285   0.1125 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -2.085 -0.2314   0.3281 -2.085 -0.2314   0.2719 -2.1469 -0.3285   0.2625 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -2.04 -0.1648   0.3 -2.085 -0.2314   -0.1031 -2.1469 -0.3285   -0.1125 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.1125 -2.1469 -0.3285   0.1031 -2.1469 -0.3285   0.3 -2.085 -0.2314 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3261 -2.175 -0.372   0.3 -2.175 -0.372   0.2719 -2.1469 -0.3285   0.3281 -2.085 -0.2314 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -2.085 -0.2314   0.1031 -2.1469 -0.3285   -0.075 -2.175 -0.372   -0.1031 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3298 -2.0081 -0.114   0.3291 -2.04 -0.1648   0.3 -2.04 -0.1648 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3261 -2.175 -0.372   -0.3281 -2.085 -0.2314   -0.2719 -2.1469 -0.3285   -0.3 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -2.085 -0.2314   -0.2625 -2.1469 -0.3285   -0.2719 -2.1469 -0.3285   -0.3281 -2.085 -0.2314 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1125 -2.175 -0.372   -0.2625 -2.175 -0.372   -0.2625 -2.1469 -0.3285   -0.1125 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -2.04 -0.1648   -0.1125 -2.1469 -0.3285   -0.2625 -2.1469 -0.3285   0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3298 -2.0081 -0.114   -0.2625 -2.1469 -0.3285   -0.3 -2.085 -0.2314   -0.3 -2.04 -0.1648 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3298 -2.0081 -0.114   0.3298 -2.0081 -0.114   -0.3 -2.04 -0.1648 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1125 -2.175 -0.372   0.1125 -2.1469 -0.3285   0.2625 -2.1469 -0.3285   0.2625 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.1031 -2.1469 -0.3285   0.075 -2.175 -0.372   -0.075 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3 -2.04 -0.1648   -0.3291 -2.04 -0.1648   -0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3 -2.085 -0.2314   -0.3281 -2.085 -0.2314   -0.3488 -2.085 -0.2996 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3488 -2.085 -0.2996   -0.3488 -2.085 -0.4875   -0.3 -2.085 -0.4875   -0.3 -2.085 -0.2314 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3 -2.04 -0.1648   0.3291 -2.04 -0.1648   0.3596 -2.04 -0.2653 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3596 -2.04 -0.2653   0.3596 -2.04 -0.4875   0.3 -2.04 -0.4875   0.3 -2.04 -0.1648 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3823 -1.95 -0.4875   0.3596 -2.04 -0.4875   0.3596 -2.04 -0.2653 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3596 -2.04 -0.2653   0.3773 -1.9706 -0.2089   0.3823 -1.95 -0.2003   0.3823 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3 -1.95 -0.4875   0.3823 -1.95 -0.4875   0.3823 -1.95 -0.2003 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3823 -1.95 -0.2003   0.351 -1.95 -0.1086   0.3 -1.95 -0.0594   0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.351 -1.95 -0.1086   0.3309 -1.95 -0.0594   0.3 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3298 -2.0081 -0.114   -0.3298 -2.0081 -0.114   -0.1031 -1.9781 -0.0859   0.1031 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1031 -1.9781 -0.0859   -0.075 -1.95 -0.0594   0.075 -1.95 -0.0594   0.1031 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3298 -2.0081 -0.114   -0.2719 -1.9781 -0.0859   -0.2625 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3298 -2.0081 -0.114   -0.3309 -1.95 -0.0594   -0.3 -1.95 -0.0594   -0.2719 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3298 -2.0081 -0.114   0.2719 -1.9781 -0.0859   0.3 -1.95 -0.0594   0.3309 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3298 -2.0081 -0.114   0.1125 -1.9781 -0.0859   0.2625 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3298 -2.0081 -0.114   -0.1125 -1.9781 -0.0859   -0.1031 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -1.95 -0.0594   -0.1125 -1.95 -0.0594   -0.1125 -1.9781 -0.0859   -0.2625 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.2625 -1.9781 -0.0859   0.2719 -1.9781 -0.0859   0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -1.95 -0.0594   0.2625 -1.9781 -0.0859   0.1125 -1.9781 -0.0859   0.1125 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.2625 -1.9781 -0.0859   -0.1125 -1.9781 -0.0859   -0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.1031 -1.9781 -0.0859   0.1125 -1.9781 -0.0859   0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3 -2.04 -0.4875   -0.3596 -2.04 -0.4875   -0.3596 -2.04 -0.2653 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3596 -2.04 -0.2653   -0.3291 -2.04 -0.1648   -0.3 -2.04 -0.1648   -0.3 -2.04 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3823 -1.95 -0.4875   -0.3823 -1.95 -0.2003   -0.3773 -1.9706 -0.2089 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3773 -1.9706 -0.2089   -0.3596 -2.04 -0.2653   -0.3596 -2.04 -0.4875   -0.3823 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3 -1.95 -0.0594   -0.3309 -1.95 -0.0594   -0.351 -1.95 -0.1086   -0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.351 -1.95 -0.1086   -0.3823 -1.95 -0.2003   -0.3823 -1.95 -0.4875   -0.3 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3309 -1.95 -0.0594   -0.3298 -2.0081 -0.114   -0.351 -1.95 -0.1086 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3298 -2.0081 -0.114   -0.3773 -1.9706 -0.2089   -0.3823 -1.95 -0.2003   -0.351 -1.95 -0.1086 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3773 -1.9706 -0.2089   -0.3298 -2.0081 -0.114   -0.3291 -2.04 -0.1648   -0.3596 -2.04 -0.2653 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3 -1.95 -0.4875   -0.2719 -1.9781 -0.4875   -0.2719 -1.9781 -0.0859   -0.3 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.2625 -1.9781 -0.4875   -0.2625 -1.9781 -0.0859   -0.2719 -1.9781 -0.0859   -0.2719 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.2625 -1.95 -0.4875   -0.2625 -1.95 -0.0594   -0.2625 -1.9781 -0.0859   -0.2625 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.1125 -1.95 -0.4875   -0.1125 -1.95 -0.0594   -0.2625 -1.95 -0.0594   -0.2625 -1.95 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.1125 -1.95 -0.4875   -0.1125 -1.9781 -0.4875   -0.1125 -1.9781 -0.0859   -0.1125 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.1125 -1.9781 -0.4875   -0.1031 -1.9781 -0.4875   -0.1031 -1.9781 -0.0859   -0.1125 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.075 -1.95 -0.4875   -0.075 -1.95 -0.0594   -0.1031 -1.9781 -0.0859   -0.1031 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.075 -1.95 -0.4875   0.075 -1.95 -0.4875   0.075 -1.95 -0.0594   -0.075 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3 -2.04 -0.4875   -0.3 -2.04 -0.1648   -0.3 -2.085 -0.2314   -0.3 -2.085 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.075 -1.95 -0.4875   0.1031 -1.9781 -0.4875   0.1031 -1.9781 -0.0859   0.075 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.1125 -1.9781 -0.4875   0.1125 -1.9781 -0.0859   0.1031 -1.9781 -0.0859   0.1031 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.1125 -1.95 -0.4875   0.1125 -1.95 -0.0594   0.1125 -1.9781 -0.0859   0.1125 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.1125 -1.95 -0.4875   0.2625 -1.95 -0.4875   0.2625 -1.95 -0.0594   0.1125 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.2625 -1.95 -0.4875   0.2625 -1.9781 -0.4875   0.2625 -1.9781 -0.0859   0.2625 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.2625 -1.9781 -0.4875   0.2719 -1.9781 -0.4875   0.2719 -1.9781 -0.0859   0.2625 -1.9781 -0.0859 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3 -1.95 -0.4875   0.3 -1.95 -0.0594   0.2719 -1.9781 -0.0859   0.2719 -1.9781 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.351 -1.95 -0.1086   0.3298 -2.0081 -0.114   0.3309 -1.95 -0.0594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3298 -2.0081 -0.114   0.351 -1.95 -0.1086   0.3823 -1.95 -0.2003   0.3773 -1.9706 -0.2089 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3773 -1.9706 -0.2089   0.3596 -2.04 -0.2653   0.3291 -2.04 -0.1648   0.3298 -2.0081 -0.114 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3 -2.04 -0.4875   0.3 -2.085 -0.4875   0.3 -2.085 -0.2314   0.3 -2.04 -0.1648 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3261 -2.175 -0.372   -0.3488 -2.085 -0.2996   -0.3281 -2.085 -0.2314 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3488 -2.085 -0.4875   -0.3488 -2.085 -0.2996   -0.3261 -2.175 -0.372   -0.3261 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -2.175 -0.4875   -0.3261 -2.175 -0.4875   -0.3261 -2.175 -0.372   -0.3 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2719 -2.1469 -0.4875   -0.3 -2.175 -0.4875   -0.3 -2.175 -0.372   -0.2719 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -2.1469 -0.4875   -0.2719 -2.1469 -0.4875   -0.2719 -2.1469 -0.3285   -0.2625 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -2.1469 -0.4875   -0.2625 -2.1469 -0.3285   -0.2625 -2.175 -0.372   -0.2625 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.2625 -2.175 -0.4875   -0.2625 -2.175 -0.372   -0.1125 -2.175 -0.372   -0.1125 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1125 -2.1469 -0.4875   -0.1125 -2.175 -0.4875   -0.1125 -2.175 -0.372   -0.1125 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1031 -2.1469 -0.3285   -0.1031 -2.1469 -0.4875   -0.1125 -2.1469 -0.4875   -0.1125 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.1031 -2.1469 -0.4875   -0.1031 -2.1469 -0.3285   -0.075 -2.175 -0.372   -0.075 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.075 -2.175 -0.372   0.075 -2.175 -0.4875   -0.075 -2.175 -0.4875   -0.075 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1031 -2.1469 -0.4875   0.075 -2.175 -0.4875   0.075 -2.175 -0.372   0.1031 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1031 -2.1469 -0.3285   0.1125 -2.1469 -0.3285   0.1125 -2.1469 -0.4875   0.1031 -2.1469 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.1125 -2.1469 -0.4875   0.1125 -2.1469 -0.3285   0.1125 -2.175 -0.372   0.1125 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -2.175 -0.4875   0.1125 -2.175 -0.4875   0.1125 -2.175 -0.372   0.2625 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -2.1469 -0.4875   0.2625 -2.175 -0.4875   0.2625 -2.175 -0.372   0.2625 -2.1469 -0.3285 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2625 -2.1469 -0.4875   0.2625 -2.1469 -0.3285   0.2719 -2.1469 -0.3285   0.2719 -2.1469 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.2719 -2.1469 -0.4875   0.2719 -2.1469 -0.3285   0.3 -2.175 -0.372   0.3 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -2.175 -0.4875   0.3 -2.175 -0.372   0.3261 -2.175 -0.372   0.3261 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3488 -2.085 -0.4875   0.3261 -2.175 -0.4875   0.3261 -2.175 -0.372   0.3488 -2.085 -0.2996 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3281 -2.085 -0.2314   0.3488 -2.085 -0.2996   0.3261 -2.175 -0.372 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -2.25 -0.3844   -0.375 -2.25 -0.3844   -0.375 -2.25 -0.4875   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4939 -1.7743 -0.4125   -0.4303 -1.7584 -0.4125   -0.4303 -1.7584 -0.4875   -0.4939 -1.7743 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4939 -1.7743 -0.4125   -0.5428 -1.5789 -0.4125   -0.4791 -1.563 -0.4125   -0.4303 -1.7584 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5428 -1.5789 -0.4125   -0.5428 -1.5789 -0.4875   -0.4791 -1.563 -0.4875   -0.4791 -1.563 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5158 -1.4162 -0.4875   -0.4791 -1.563 -0.4875   -0.5428 -1.5789 -0.4875   -0.5796 -1.4321 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5796 -1.4321 -0.4125   -0.5158 -1.4162 -0.4125   -0.5158 -1.4162 -0.4875   -0.5796 -1.4321 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6339 -1.2141 -0.4125   -0.5704 -1.1981 -0.4125   -0.5158 -1.4162 -0.4125   -0.5796 -1.4321 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.5704 -1.1981 -0.4125   -0.6339 -1.2141 -0.4125   -0.6339 -1.2141 -0.4875   -0.5704 -1.1981 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6339 -1.2141 -0.4875   -0.6724 -1.0609 -0.4875   -0.6086 -1.0449 -0.4875   -0.5704 -1.1981 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6724 -1.0609 -0.4125   -0.6086 -1.0449 -0.4125   -0.6086 -1.0449 -0.4875   -0.6724 -1.0609 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.6724 -1.0609 -0.4125   -0.7176 -0.8801 -0.4125   -0.6538 -0.8642 -0.4125   -0.6086 -1.0449 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.7176 -0.8801 -0.4125   -0.7176 -0.8801 -0.4875   -0.6538 -0.8642 -0.4875   -0.6538 -0.8642 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4939 -1.7743 -0.4125   0.4939 -1.7743 -0.4875   0.4303 -1.7584 -0.4875   0.4303 -1.7584 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4939 -1.7743 -0.4125   0.4303 -1.7584 -0.4125   0.4791 -1.563 -0.4125   0.5428 -1.5789 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5428 -1.5789 -0.4125   0.4791 -1.563 -0.4125   0.4791 -1.563 -0.4875   0.5428 -1.5789 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5428 -1.5789 -0.4875   0.4791 -1.563 -0.4875   0.5158 -1.4162 -0.4875   0.5796 -1.4321 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5796 -1.4321 -0.4125   0.5796 -1.4321 -0.4875   0.5158 -1.4162 -0.4875   0.5158 -1.4162 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6339 -1.2141 -0.4125   0.5796 -1.4321 -0.4125   0.5158 -1.4162 -0.4125   0.5704 -1.1981 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5704 -1.1981 -0.4125   0.5704 -1.1981 -0.4875   0.6339 -1.2141 -0.4875   0.6339 -1.2141 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6339 -1.2141 -0.4875   0.5704 -1.1981 -0.4875   0.6086 -1.0449 -0.4875   0.6724 -1.0609 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6724 -1.0609 -0.4125   0.6724 -1.0609 -0.4875   0.6086 -1.0449 -0.4875   0.6086 -1.0449 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.6538 -0.8642 -0.4125   0.7176 -0.8801 -0.4125   0.6724 -1.0609 -0.4125   0.6086 -1.0449 -0.4125 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.7176 -0.8801 -0.4125   0.6538 -0.8642 -0.4125   0.6538 -0.8642 -0.4875   0.7176 -0.8801 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -2.25 -0.3844   0.375 -2.0513 -0.0776   -0.375 -2.0513 -0.0776   -0.375 -2.25 -0.3844 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -2.0513 -0.0776   -0.4434 -1.9763 -0.2205   -0.375 -2.25 -0.3844 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.4434 -1.9763 -0.2205   -0.375 -2.0513 -0.0776   -0.5164 -1.6847 -0.0947 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -1.7854 0.1725   -0.5925 -1.3796 -0.0088   -0.5164 -1.6847 -0.0947   -0.375 -2.0513 -0.0776 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -2.25 -0.3844   0.4434 -1.9763 -0.2205   0.375 -2.0513 -0.0776 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.5164 -1.6847 -0.0947   0.375 -2.0513 -0.0776   0.4434 -1.9763 -0.2205 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -1.7854 0.1725   -0.375 -1.7854 0.1725   -0.375 -2.0513 -0.0776   0.375 -2.0513 -0.0776 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -1.4672 0.3516   -0.5925 -1.3796 -0.0088   -0.375 -1.7854 0.1725 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -1.4672 0.3516   -0.6709 -1.0663 0.0354   -0.5925 -1.3796 -0.0088 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -2.0513 -0.0776   0.5164 -1.6847 -0.0947   0.5925 -1.3796 -0.0088   0.375 -1.7854 0.1725 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 -1.4672 0.3516   -0.375 -1.4672 0.3516   -0.375 -1.7854 0.1725   0.375 -1.7854 0.1725 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -1.4672 0.3516   -0.375 -1.1151 0.4491   -0.6709 -1.0663 0.0354 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -1.1151 0.4491   -0.75 -0.75 0.0375   -0.6709 -1.0663 0.0354 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -1.7854 0.1725   0.5925 -1.3796 -0.0088   0.375 -1.4672 0.3516 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.5925 -1.3796 -0.0088   0.6709 -1.0663 0.0354   0.375 -1.4672 0.3516 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 -1.1151 0.4491   -0.375 -1.1151 0.4491   -0.375 -1.4672 0.3516   0.375 -1.4672 0.3516 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.375 -1.1151 0.4491   -0.375 -0.75 0.4594   -0.75 -0.75 0.0375 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6709 -1.0663 0.0354   0.375 -1.1151 0.4491   0.375 -1.4672 0.3516 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.6709 -1.0663 0.0354   0.75 -0.75 0.0375   0.375 -1.1151 0.4491 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.375 -0.75 0.4594   -0.375 -1.1151 0.4491   0.375 -1.1151 0.4491   0.375 -0.75 0.4594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 -0.75 0.0375   -0.375 -0.75 0.4594   -0.375 -0.4532 0.4157   -0.75 -0.4532 -0.0062 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.75 -0.75 0.0375   0.375 -0.75 0.4594   0.375 -1.1151 0.4491 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 -0.4532 0.4157   -0.375 -0.4532 0.4157   -0.375 -0.75 0.4594   0.375 -0.75 0.4594 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.75 -0.4532 -0.0062   -0.375 -0.4532 0.4157   -0.375 -0.1916 0.2685   -0.75 -0.1916 -0.1534 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.375 0 0.0375   -0.75 0 -0.3844   -0.75 -0.1916 -0.1534   -0.375 -0.1916 0.2685 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.375 0 0.0375   -0.375 -0.1916 0.2685   0.375 -0.1916 0.2685   0.375 0 0.0375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.375 -0.1916 0.2685   -0.375 -0.4532 0.4157   0.375 -0.4532 0.4157   0.375 -0.1916 0.2685 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 0 0.0375   0.375 -0.1916 0.2685   0.75 -0.1916 -0.1534   0.75 0 -0.3844 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.75 -0.4532 -0.0062   0.75 -0.1916 -0.1534   0.375 -0.1916 0.2685   0.375 -0.4532 0.4157 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.375 -0.4532 0.4157   0.375 -0.75 0.4594   0.75 -0.75 0.0375   0.75 -0.4532 -0.0062 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.3988 -1.8844 -0.1719   -0.4502 -1.6785 -0.0831   -0.375 -1.8844 -0.1024 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.4502 -1.6785 -0.0831   -0.3353 -1.752 0.1268   -0.3324 -1.8844 0.0023   -0.375 -1.8844 -0.1024 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.4502 -1.6785 -0.0831   -0.5269 -1.3718 -0.0049   -0.3353 -1.752 0.1268 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3418 -1.4454 0.2991   -0.3353 -1.752 0.1268   -0.5269 -1.3718 -0.0049   -0.6051 -1.0596 0.0324 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3353 -1.752 0.1268   0.3324 -1.8844 0.0023   -0.3324 -1.8844 0.0023   -0.3353 -1.752 0.1268 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -1.8844 -0.1024   0.4502 -1.6785 -0.0831   0.3988 -1.8844 -0.1719 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.4502 -1.6785 -0.0831   0.375 -1.8844 -0.1024   0.3324 -1.8844 0.0023   0.3353 -1.752 0.1268 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.6051 -1.0596 0.0324   -0.3493 -1.1066 0.393   -0.3418 -1.4454 0.2991 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3418 -1.4454 0.2991   0.3353 -1.752 0.1268   -0.3353 -1.752 0.1268   -0.3418 -1.4454 0.2991 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3353 -1.752 0.1268   0.5269 -1.3718 -0.0049   0.4502 -1.6785 -0.0831 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.6051 -1.0596 0.0324   -0.6844 -0.7419 0.033   -0.3493 -1.1066 0.393 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.5269 -1.3718 -0.0049   0.3353 -1.752 0.1268   0.3418 -1.4454 0.2991   0.6051 -1.0596 0.0324 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3493 -1.1066 0.393   0.3418 -1.4454 0.2991   -0.3418 -1.4454 0.2991   -0.3493 -1.1066 0.393 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 -0.3493 -1.1066 0.393   -0.6844 -0.7419 0.033   -0.3568 -0.7534 0.4029 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3418 -1.4454 0.2991   0.3493 -1.1066 0.393   0.6051 -1.0596 0.0324 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.3493 -1.1066 0.393   0.6844 -0.7419 0.033   0.6051 -1.0596 0.0324 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.7534 0.4029   0.3568 -0.7534 0.4029   0.3493 -1.1066 0.393   -0.3493 -1.1066 0.393 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.4716 0.3615   -0.3568 -0.7534 0.4029   -0.6844 -0.7419 0.033   -0.6844 -0.4716 -0.0069 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3938 -0.3563 -0.4875   -0.3938 -0.3563 0.2552   -0.6844 -0.3563 -0.0718   -0.6844 -0.3563 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_40 0.3568 -0.7534 0.4029   0.6844 -0.7419 0.033   0.3493 -1.1066 0.393 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.4716 0.3615   0.3568 -0.4716 0.3615   0.3568 -0.7534 0.4029   -0.3568 -0.7534 0.4029 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.0656 0.0285   -0.3568 -0.2282 0.2246   -0.3938 -0.2282 0.1832   -0.3938 -0.0656 -0.0129 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3568 -0.2282 0.2246   0.3568 -0.4716 0.3615   -0.3568 -0.4716 0.3615   -0.3568 -0.2282 0.2246 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3568 -0.4716 0.3615   0.6844 -0.4716 -0.0069   0.6844 -0.7419 0.033   0.3568 -0.7534 0.4029 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.3568 -0.0656 0.0285   0.3568 -0.0656 0.0285   0.3568 -0.2282 0.2246   -0.3568 -0.2282 0.2246 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3938 -0.3563 -0.4875   0.6844 -0.3563 -0.4875   0.6844 -0.3563 -0.0718   0.3938 -0.3563 0.2552 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.3568 -0.0656 0.0285   0.3938 -0.0656 -0.0129   0.3938 -0.2282 0.1832   0.3568 -0.2282 0.2246 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.45 -0.3 -0.4875   -0.675 -0.3 -0.4875   -0.675 -0.3 -0.093   -0.45 -0.3 0.1601 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.675 -0.3 -0.093   -0.675 -0.2282 -0.1333   -0.45 -0.2282 0.1198   -0.45 -0.3 0.1601 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.45 -0.075 -0.0649   -0.45 -0.2282 0.1198   -0.675 -0.2282 -0.1333   -0.675 -0.075 -0.3181 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 -0.45 -0.075 -0.4875   -0.45 -0.075 -0.0649   -0.675 -0.075 -0.3181   -0.675 -0.075 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.45 -0.3 -0.4875   0.45 -0.3 0.1601   0.675 -0.3 -0.093   0.675 -0.3 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.675 -0.3 -0.093   0.45 -0.3 0.1601   0.45 -0.2282 0.1198   0.675 -0.2282 -0.1333 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.45 -0.075 -0.0649   0.675 -0.075 -0.3181   0.675 -0.2282 -0.1333   0.45 -0.2282 0.1198 LAYER aod_nightstalker_cockpit
+QUAD ld_color_40 0.45 -0.075 -0.4875   0.675 -0.075 -0.4875   0.675 -0.075 -0.3181   0.45 -0.075 -0.0649 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -1.575 -0.5625   0.3 -1.575 -0.5625   0.3 -1.8 -0.5625   -0.3 -1.8 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -1.575 -0.5625   -0.3 -1.575 -0.9375   0.3 -1.575 -0.9375   0.3 -1.575 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -1.8 -0.5625   -0.3 -1.8 -0.9375   -0.3 -1.575 -0.9375   -0.3 -1.575 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -1.8 -0.5625   0.3 -1.8 -0.9375   -0.3 -1.8 -0.9375   -0.3 -1.8 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -1.575 -0.5625   0.3 -1.575 -0.9375   0.3 -1.8 -0.9375   0.3 -1.8 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -1.575 -0.9375   -0.3 -1.575 -0.9375   -0.375 -1.5 -0.9375   0.375 -1.5 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -1.575 -0.9375   -0.3 -1.8 -0.9375   -0.375 -1.875 -0.9375   -0.375 -1.5 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3 -1.8 -0.9375   0.3 -1.8 -0.9375   0.375 -1.875 -0.9375   -0.375 -1.875 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3 -1.8 -0.9375   0.3 -1.575 -0.9375   0.375 -1.5 -0.9375   0.375 -1.875 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3375 -2.175 -0.5625   0.3375 -1.875 -0.8625   -0.3375 -1.875 -0.8625   -0.3375 -2.175 -0.5625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3375 -2.175 -0.5625   -0.3375 -2.175 -0.5625   -0.3375 -2.175 -0.4875   0.3375 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -2.25 -0.5625   0.375 -1.875 -0.9375   0.375 -1.5 -0.9375   0.375 -1.5 -0.4875 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 0.375 -2.25 -0.5625   0.375 -1.5 -0.4875   0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -1.5 -0.9375   -0.375 -1.5 -0.4875   0.375 -1.5 -0.4875   0.375 -1.5 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -2.25 -0.5625   -0.375 -1.5 -0.4875   -0.375 -1.5 -0.9375   -0.375 -1.875 -0.9375 LAYER aod_nightstalker_cockpit
+TRI ld_color_334 -0.375 -2.25 -0.5625   -0.375 -2.25 -0.4875   -0.375 -1.5 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.375 -2.25 -0.5625   0.375 -2.25 -0.5625   0.375 -2.25 -0.4875   -0.375 -2.25 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3375 -1.875 -0.4875   0.3375 -1.875 -0.8625   0.3375 -2.175 -0.5625   0.3375 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3375 -1.875 -0.4875   -0.3375 -2.175 -0.4875   -0.3375 -2.175 -0.5625   -0.3375 -1.875 -0.8625 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3375 -1.875 -0.4875   -0.3375 -1.875 -0.8625   0.3375 -1.875 -0.8625   0.3375 -1.875 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3375 -1.875 -0.4875   0.375 -1.5 -0.4875   -0.375 -1.5 -0.4875   -0.3375 -1.875 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3375 -1.875 -0.4875   -0.375 -1.5 -0.4875   -0.375 -2.25 -0.4875   -0.3375 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 -0.3375 -2.175 -0.4875   -0.375 -2.25 -0.4875   0.375 -2.25 -0.4875   0.3375 -2.175 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.3375 -2.175 -0.4875   0.375 -2.25 -0.4875   0.375 -1.5 -0.4875   0.3375 -1.875 -0.4875 LAYER aod_nightstalker_cockpit
+QUAD ld_color_334 0.375 -1.875 -0.9375   0.375 -2.25 -0.5625   -0.375 -2.25 -0.5625   -0.375 -1.875 -0.9375 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.375 0.3 -1.3125   -0.3188 0.3 -1.3875   -0.3188 0.3 -1.9875   -0.375 0.3 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b 0.375 0.3 -1.3125   0.3188 0.3 -1.3875   -0.3188 0.3 -1.3875   -0.375 0.3 -1.3125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b 0.375 0.3 -2.0625   0.3188 0.3 -1.9875   0.3188 0.3 -1.3875   0.375 0.3 -1.3125 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.375 0.3 -2.0625   -0.3188 0.3 -1.9875   0.3188 0.3 -1.9875   0.375 0.3 -2.0625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.8938   0.3188 0.3 -1.8938   0.3188 0.3 -1.95   -0.3188 0.3 -1.95 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.8   0.3188 0.3 -1.8   0.3188 0.3 -1.8563   -0.3188 0.3 -1.8563 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.7063   0.3188 0.3 -1.7063   0.3188 0.3 -1.7625   -0.3188 0.3 -1.7625 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.6125   0.3188 0.3 -1.6125   0.3188 0.3 -1.6688   -0.3188 0.3 -1.6688 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.5188   0.3188 0.3 -1.5188   0.3188 0.3 -1.575   -0.3188 0.3 -1.575 LAYER aod_nightstalker_cockpit
+QUAD ld_dith_44443b -0.3188 0.3 -1.425   0.3188 0.3 -1.425   0.3188 0.3 -1.4813   -0.3188 0.3 -1.4813 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.3875   0.3188 0.3 -1.3875   0.3188 0.3 -1.425   -0.3188 0.3 -1.425 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.4813   0.3188 0.3 -1.4813   0.3188 0.3 -1.5188   -0.3188 0.3 -1.5188 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.575   0.3188 0.3 -1.575   0.3188 0.3 -1.6125   -0.3188 0.3 -1.6125 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.6688   0.3188 0.3 -1.6688   0.3188 0.3 -1.7063   -0.3188 0.3 -1.7063 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.7625   0.3188 0.3 -1.7625   0.3188 0.3 -1.8   -0.3188 0.3 -1.8 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.8563   0.3188 0.3 -1.8563   0.3188 0.3 -1.8938   -0.3188 0.3 -1.8938 LAYER aod_nightstalker_cockpit
+QUAD ld_black -0.3188 0.3 -1.95   0.3188 0.3 -1.95   0.3188 0.3 -1.9875   -0.3188 0.3 -1.9875 LAYER aod_nightstalker_cockpit
+

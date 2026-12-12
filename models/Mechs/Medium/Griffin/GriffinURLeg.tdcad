@@ -1,0 +1,1258 @@
+﻿# Imported from LDraw: GriffinURLeg.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_color_17 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_color_2 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER griffinlrleg
+LAYER griffinurleg
+
+# --- Preserved External Sub-Model References (1) ---
+REF GriffinLRLeg.tdcad POS 0 0.45 2.25 LAYER griffinlrleg
+
+# --- Sub-model / Layer: griffinurleg (10 joined blocks, 1232 detail faces) ---
+BOX ld_color_17 POS 0.1875 -0.075 0.375 SIZE 1.125 0.45 1.5 LAYER griffinurleg
+BOX ld_light_gray POS 0.375 -0.075 -0.75 SIZE 0.75 0.15 0.75 LAYER griffinurleg
+BOX ld_light_gray POS 0.375 0.3 -0.9375 SIZE 0.75 0.3 0.375 LAYER griffinurleg
+BOX ld_color_2 POS 0.1875 0.375 0 SIZE 1.125 0.45 1.5 LAYER griffinurleg
+BOX ld_color_17 POS 0.5625 0.675 0.1875 SIZE 0.375 0.15 2.625 LAYER griffinurleg
+BOX ld_color_17 POS 0 0.675 0.375 SIZE 0.75 0.15 2.25 LAYER griffinurleg
+BOX ld_color_17 POS 0.1875 0.825 0.375 SIZE 1.125 0.15 2.25 LAYER griffinurleg
+BOX ld_color_17 POS 0 0.975 0.375 SIZE 0.75 0.15 2.25 LAYER griffinurleg
+BOX ld_color_17 POS 0.5625 0.975 0.75 SIZE 0.375 0.15 1.5 LAYER griffinurleg
+BOX ld_light_gray POS 0.5625 0.975 -0.75 SIZE 0.375 0.15 0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.375 -0.3 -1.125   0.3 -0.3 -1.05   0.075 -0.3 -1.05   0 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 -0.3 -1.125   0.075 -0.3 -1.05   0.075 -0.3 -0.45   0 -0.3 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0 -0.3 -0.375   0.075 -0.3 -0.45   0.675 -0.3 -0.45   0.75 -0.3 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.3 -0.375   0.675 -0.3 -0.45   0.675 -0.3 -0.675   0.75 -0.3 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.3 -0.75   0.675 -0.3 -0.675   0.3 -0.3 -0.675   0.375 -0.3 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.375 -0.3 -0.75   0.3 -0.3 -0.675   0.3 -0.3 -1.05   0.375 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.225 -0.45   0.075 -0.225 -0.45   0.3 -0.225 -0.675   0.675 -0.225 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.3 -0.225 -1.05   0.3 -0.225 -0.675   0.075 -0.225 -0.45   0.075 -0.225 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.15 -0.75   0.375 -0.15 -0.75   0 -0.15 -0.375   0.75 -0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.375 -0.15 -0.75   0.375 -0.15 -1.125   0 -0.15 -1.125   0 -0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.3 -0.75   0.75 -0.15 -0.75   0.75 -0.15 -0.375   0.75 -0.3 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.375 -0.3 -1.125   0 -0.3 -1.125   0 -0.15 -1.125   0.375 -0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 -0.3 -0.375   0 -0.15 -0.375   0 -0.15 -1.125   0 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 -0.3 -0.375   0.75 -0.3 -0.375   0.75 -0.15 -0.375   0 -0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.3 -0.3 -1.05   0.3 -0.3 -0.675   0.3 -0.225 -0.675   0.3 -0.225 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.3 -0.3 -1.05   0.3 -0.225 -1.05   0.075 -0.225 -1.05   0.075 -0.3 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.3 -0.675   0.675 -0.3 -0.45   0.675 -0.225 -0.45   0.675 -0.225 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.3 -0.675   0.675 -0.225 -0.675   0.3 -0.225 -0.675   0.3 -0.3 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.075 -0.3 -0.45   0.075 -0.3 -1.05   0.075 -0.225 -1.05   0.075 -0.225 -0.45 LAYER griffinurleg
+QUAD ld_light_gray 0.075 -0.3 -0.45   0.075 -0.225 -0.45   0.675 -0.225 -0.45   0.675 -0.3 -0.45 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.3 -0.825   0.675 -0.3 -1.05   0.75 -0.3 -1.125   0.75 -0.3 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.3 -0.825   0.675 -0.3 -0.825   0.75 -0.3 -0.75   0.375 -0.3 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.3 -1.05   0.45 -0.3 -0.825   0.375 -0.3 -0.75   0.375 -0.3 -1.125 LAYER griffinurleg
+TRI ld_light_gray 0.75 -0.3 -1.125   0.675 -0.3 -1.05   0.6516 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.3 -1.05   0.4734 -0.3 -1.125   0.6516 -0.3 -1.125   0.675 -0.3 -1.05 LAYER griffinurleg
+TRI ld_light_gray 0.4734 -0.3 -1.125   0.45 -0.3 -1.05   0.375 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.225 -1.05   0.675 -0.225 -1.05   0.675 -0.225 -0.825   0.45 -0.225 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.225 -1.05   0.45 -0.3 -1.05   0.675 -0.3 -1.05   0.675 -0.225 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.45 -0.225 -0.825   0.45 -0.3 -0.825   0.45 -0.3 -1.05   0.45 -0.225 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.225 -0.825   0.675 -0.3 -0.825   0.45 -0.3 -0.825   0.45 -0.225 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.675 -0.225 -1.05   0.675 -0.3 -1.05   0.675 -0.3 -0.825   0.675 -0.225 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.3 -0.75   0.75 -0.3 -1.125   0.75 -0.15 -1.125   0.75 -0.15 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.75 -0.15 -0.75   0.75 -0.15 -1.125   0.6516 -0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.75 -0.15 -0.75   0.6516 -0.15 -1.125   0.4734 -0.15 -1.125   0.375 -0.15 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.375 -0.15 -0.75   0.4734 -0.15 -1.125   0.375 -0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.15 -1.125   0.75 -0.15 -1.125   0.75 -0.3 -1.125   0.6516 -0.3 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.3 -1.1813   0.6516 -0.3 -1.125   0.4734 -0.3 -1.125   0.4734 -0.3 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.15 -1.1813   0.6516 -0.15 -1.125   0.6516 -0.3 -1.125   0.6516 -0.3 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 -0.15 -1.1813   0.4734 -0.15 -1.125   0.6516 -0.15 -1.125   0.6516 -0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 -0.3 -1.1813   0.4734 -0.3 -1.125   0.4734 -0.15 -1.125   0.4734 -0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.15 -1.1813   0.6516 -0.3 -1.1813   0.6638 -0.3 -1.2094   0.6638 -0.15 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6638 -0.15 -1.2094   0.6638 -0.3 -1.2094   0.6844 -0.3 -1.2375   0.6844 -0.15 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 -0.15 -1.2375   0.6844 -0.3 -1.2375   0.6975 -0.3 -1.2656   0.6975 -0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6975 -0.15 -1.2656   0.6975 -0.3 -1.2656   0.7047 -0.3 -1.2938   0.7047 -0.15 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.7047 -0.15 -1.3875   0.7047 -0.15 -1.2938   0.7047 -0.3 -1.2938   0.7047 -0.3 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.15 -1.3875   0.7047 -0.15 -1.3875   0.7047 -0.3 -1.3875   0.6318 -0.3 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.15 -1.3412   0.6318 -0.15 -1.3875   0.6318 -0.3 -1.3875   0.6318 -0.3 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.15 -1.3412   0.6318 -0.3 -1.3412   0.6375 -0.3 -1.3125   0.6375 -0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6375 -0.15 -1.2375   0.6516 -0.15 -1.1813   0.6638 -0.15 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 -0.15 -1.2375   0.6638 -0.15 -1.2094   0.6844 -0.15 -1.2375   0.6975 -0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 -0.15 -1.3125   0.6375 -0.15 -1.2375   0.6975 -0.15 -1.2656   0.7047 -0.15 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.15 -1.3412   0.6375 -0.15 -1.3125   0.7047 -0.15 -1.2938   0.7047 -0.15 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.7047 -0.15 -1.3875   0.6318 -0.15 -1.3875   0.6318 -0.15 -1.3412 LAYER griffinurleg
+TRI ld_light_gray 0.6375 -0.3 -1.2375   0.6638 -0.3 -1.2094   0.6516 -0.3 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 -0.3 -1.2375   0.6638 -0.3 -1.2094   0.6375 -0.3 -1.2375   0.6975 -0.3 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 -0.3 -1.3125   0.7047 -0.3 -1.2938   0.6975 -0.3 -1.2656   0.6375 -0.3 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.3 -1.3412   0.7047 -0.3 -1.3875   0.7047 -0.3 -1.2938   0.6375 -0.3 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.7047 -0.3 -1.3875   0.6318 -0.3 -1.3412   0.6318 -0.3 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 -0.3 -1.1813   0.4734 -0.15 -1.1813   0.4613 -0.15 -1.2094   0.4613 -0.3 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4613 -0.3 -1.2094   0.4613 -0.15 -1.2094   0.4406 -0.15 -1.2375   0.4406 -0.3 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 -0.3 -1.2375   0.4406 -0.15 -1.2375   0.4275 -0.15 -1.2656   0.4275 -0.3 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4275 -0.3 -1.2656   0.4275 -0.15 -1.2656   0.4203 -0.15 -1.2938   0.4203 -0.3 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4203 -0.3 -1.3875   0.4203 -0.3 -1.2938   0.4203 -0.15 -1.2938   0.4203 -0.15 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.3 -1.3875   0.4203 -0.3 -1.3875   0.4203 -0.15 -1.3875   0.4932 -0.15 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.3 -1.3412   0.4932 -0.3 -1.3875   0.4932 -0.15 -1.3875   0.4932 -0.15 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.3 -1.3412   0.4932 -0.15 -1.3412   0.4875 -0.15 -1.3125   0.4875 -0.3 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4875 -0.15 -1.2375   0.4613 -0.15 -1.2094   0.4734 -0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 -0.15 -1.2375   0.4613 -0.15 -1.2094   0.4875 -0.15 -1.2375   0.4275 -0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 -0.15 -1.3125   0.4203 -0.15 -1.2938   0.4275 -0.15 -1.2656   0.4875 -0.15 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.15 -1.3412   0.4203 -0.15 -1.3875   0.4203 -0.15 -1.2938   0.4875 -0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4203 -0.15 -1.3875   0.4932 -0.15 -1.3412   0.4932 -0.15 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4875 -0.3 -1.2375   0.4734 -0.3 -1.1813   0.4613 -0.3 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 -0.3 -1.2375   0.4613 -0.3 -1.2094   0.4406 -0.3 -1.2375   0.4275 -0.3 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 -0.3 -1.3125   0.4875 -0.3 -1.2375   0.4275 -0.3 -1.2656   0.4203 -0.3 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.3 -1.3412   0.4875 -0.3 -1.3125   0.4203 -0.3 -1.2938   0.4203 -0.3 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4203 -0.3 -1.3875   0.4932 -0.3 -1.3875   0.4932 -0.3 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 -0.3 -1.2838   0.6318 -0.15 -1.2838   0.6375 -0.15 -1.3125   0.6375 -0.3 -1.3125 LAYER griffinurleg
+QUAD ld_light_gray 0.6155 -0.3 -1.2595   0.6155 -0.15 -1.2595   0.6318 -0.15 -1.2838   0.6318 -0.3 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.5912 -0.3 -1.2432   0.5912 -0.15 -1.2432   0.6155 -0.15 -1.2595   0.6155 -0.3 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.5625 -0.3 -1.2375   0.5625 -0.15 -1.2375   0.5912 -0.15 -1.2432   0.5912 -0.3 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.5338 -0.3 -1.2432   0.5338 -0.15 -1.2432   0.5625 -0.15 -1.2375   0.5625 -0.3 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.5095 -0.3 -1.2595   0.5095 -0.15 -1.2595   0.5338 -0.15 -1.2432   0.5338 -0.3 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 -0.3 -1.2838   0.4932 -0.15 -1.2838   0.5095 -0.15 -1.2595   0.5095 -0.3 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 -0.3 -1.3125   0.4875 -0.15 -1.3125   0.4932 -0.15 -1.2838   0.4932 -0.3 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.6318 -0.15 -1.2838   0.6375 -0.15 -1.2375   0.6375 -0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6155 -0.15 -1.2595   0.6375 -0.15 -1.2375   0.6318 -0.15 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5912 -0.15 -1.2432   0.6375 -0.15 -1.2375   0.6155 -0.15 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 -0.15 -1.2375   0.6375 -0.15 -1.2375   0.5912 -0.15 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5338 -0.15 -1.2432   0.4875 -0.15 -1.2375   0.5625 -0.15 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.5095 -0.15 -1.2595   0.4875 -0.15 -1.2375   0.5338 -0.15 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.4932 -0.15 -1.2838   0.4875 -0.15 -1.2375   0.5095 -0.15 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.4875 -0.15 -1.3125   0.4875 -0.15 -1.2375   0.4932 -0.15 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.4932 -0.3 -1.2838   0.4875 -0.3 -1.2375   0.4875 -0.3 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.5095 -0.3 -1.2595   0.4875 -0.3 -1.2375   0.4932 -0.3 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5338 -0.3 -1.2432   0.4875 -0.3 -1.2375   0.5095 -0.3 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 -0.3 -1.2375   0.4875 -0.3 -1.2375   0.5338 -0.3 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5912 -0.3 -1.2432   0.6375 -0.3 -1.2375   0.5625 -0.3 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.6155 -0.3 -1.2595   0.6375 -0.3 -1.2375   0.5912 -0.3 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.6318 -0.3 -1.2838   0.6375 -0.3 -1.2375   0.6155 -0.3 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.6375 -0.3 -1.3125   0.6375 -0.3 -1.2375   0.6318 -0.3 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.15 -1.1813   0.6375 -0.15 -1.2375   0.4875 -0.15 -1.2375   0.4734 -0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 -0.3 -1.1813   0.4734 -0.3 -1.1813   0.4875 -0.3 -1.2375   0.6375 -0.3 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 -0.3 -1.125   0.375 -0.3 -1.125   0.375 -0.15 -1.125   0.4734 -0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0 -0.825   0.675 0 -1.05   0.75 0 -1.125   0.75 0 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0 -0.825   0.675 0 -0.825   0.75 0 -0.75   0.375 0 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0 -1.05   0.45 0 -0.825   0.375 0 -0.75   0.375 0 -1.125 LAYER griffinurleg
+TRI ld_light_gray 0.75 0 -1.125   0.675 0 -1.05   0.6516 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0 -1.05   0.4734 0 -1.125   0.6516 0 -1.125   0.675 0 -1.05 LAYER griffinurleg
+TRI ld_light_gray 0.4734 0 -1.125   0.45 0 -1.05   0.375 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.075 -1.05   0.675 0.075 -1.05   0.675 0.075 -0.825   0.45 0.075 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.075 -1.05   0.45 0 -1.05   0.675 0 -1.05   0.675 0.075 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.075 -0.825   0.45 0 -0.825   0.45 0 -1.05   0.45 0.075 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.075 -0.825   0.675 0 -0.825   0.45 0 -0.825   0.45 0.075 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.075 -1.05   0.675 0 -1.05   0.675 0 -0.825   0.675 0.075 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0 -0.75   0.75 0 -1.125   0.75 0.15 -1.125   0.75 0.15 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.75 0.15 -0.75   0.75 0.15 -1.125   0.6516 0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.15 -0.75   0.6516 0.15 -1.125   0.4734 0.15 -1.125   0.375 0.15 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.375 0.15 -0.75   0.4734 0.15 -1.125   0.375 0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.15 -1.125   0.75 0.15 -1.125   0.75 0 -1.125   0.6516 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0 -1.1813   0.6516 0 -1.125   0.4734 0 -1.125   0.4734 0 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.15 -1.1813   0.6516 0.15 -1.125   0.6516 0 -1.125   0.6516 0 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.15 -1.1813   0.4734 0.15 -1.125   0.6516 0.15 -1.125   0.6516 0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0 -1.1813   0.4734 0 -1.125   0.4734 0.15 -1.125   0.4734 0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.15 -1.1813   0.6516 0 -1.1813   0.6638 0 -1.2094   0.6638 0.15 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6638 0.15 -1.2094   0.6638 0 -1.2094   0.6844 0 -1.2375   0.6844 0.15 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0.15 -1.2375   0.6844 0 -1.2375   0.6975 0 -1.2656   0.6975 0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6975 0.15 -1.2656   0.6975 0 -1.2656   0.7047 0 -1.2938   0.7047 0.15 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.7047 0.15 -1.3875   0.7047 0.15 -1.2938   0.7047 0 -1.2938   0.7047 0 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.15 -1.3875   0.7047 0.15 -1.3875   0.7047 0 -1.3875   0.6318 0 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.15 -1.3412   0.6318 0.15 -1.3875   0.6318 0 -1.3875   0.6318 0 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.15 -1.3412   0.6318 0 -1.3412   0.6375 0 -1.3125   0.6375 0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.15 -1.2375   0.6516 0.15 -1.1813   0.6638 0.15 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.15 -1.2375   0.6638 0.15 -1.2094   0.6844 0.15 -1.2375   0.6975 0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.15 -1.3125   0.6375 0.15 -1.2375   0.6975 0.15 -1.2656   0.7047 0.15 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.15 -1.3412   0.6375 0.15 -1.3125   0.7047 0.15 -1.2938   0.7047 0.15 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0.15 -1.3875   0.6318 0.15 -1.3875   0.6318 0.15 -1.3412 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0 -1.2375   0.6638 0 -1.2094   0.6516 0 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0 -1.2375   0.6638 0 -1.2094   0.6375 0 -1.2375   0.6975 0 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0 -1.3125   0.7047 0 -1.2938   0.6975 0 -1.2656   0.6375 0 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0 -1.3412   0.7047 0 -1.3875   0.7047 0 -1.2938   0.6375 0 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0 -1.3875   0.6318 0 -1.3412   0.6318 0 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0 -1.1813   0.4734 0.15 -1.1813   0.4613 0.15 -1.2094   0.4613 0 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4613 0 -1.2094   0.4613 0.15 -1.2094   0.4406 0.15 -1.2375   0.4406 0 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0 -1.2375   0.4406 0.15 -1.2375   0.4275 0.15 -1.2656   0.4275 0 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4275 0 -1.2656   0.4275 0.15 -1.2656   0.4203 0.15 -1.2938   0.4203 0 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4203 0 -1.3875   0.4203 0 -1.2938   0.4203 0.15 -1.2938   0.4203 0.15 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0 -1.3875   0.4203 0 -1.3875   0.4203 0.15 -1.3875   0.4932 0.15 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0 -1.3412   0.4932 0 -1.3875   0.4932 0.15 -1.3875   0.4932 0.15 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0 -1.3412   0.4932 0.15 -1.3412   0.4875 0.15 -1.3125   0.4875 0 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.15 -1.2375   0.4613 0.15 -1.2094   0.4734 0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0.15 -1.2375   0.4613 0.15 -1.2094   0.4875 0.15 -1.2375   0.4275 0.15 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.15 -1.3125   0.4203 0.15 -1.2938   0.4275 0.15 -1.2656   0.4875 0.15 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.15 -1.3412   0.4203 0.15 -1.3875   0.4203 0.15 -1.2938   0.4875 0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0.15 -1.3875   0.4932 0.15 -1.3412   0.4932 0.15 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0 -1.2375   0.4734 0 -1.1813   0.4613 0 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0 -1.2375   0.4613 0 -1.2094   0.4406 0 -1.2375   0.4275 0 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0 -1.3125   0.4875 0 -1.2375   0.4275 0 -1.2656   0.4203 0 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0 -1.3412   0.4875 0 -1.3125   0.4203 0 -1.2938   0.4203 0 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0 -1.3875   0.4932 0 -1.3875   0.4932 0 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0 -1.2838   0.6318 0.15 -1.2838   0.6375 0.15 -1.3125   0.6375 0 -1.3125 LAYER griffinurleg
+QUAD ld_light_gray 0.6155 0 -1.2595   0.6155 0.15 -1.2595   0.6318 0.15 -1.2838   0.6318 0 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.5912 0 -1.2432   0.5912 0.15 -1.2432   0.6155 0.15 -1.2595   0.6155 0 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.5625 0 -1.2375   0.5625 0.15 -1.2375   0.5912 0.15 -1.2432   0.5912 0 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.5338 0 -1.2432   0.5338 0.15 -1.2432   0.5625 0.15 -1.2375   0.5625 0 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.5095 0 -1.2595   0.5095 0.15 -1.2595   0.5338 0.15 -1.2432   0.5338 0 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0 -1.2838   0.4932 0.15 -1.2838   0.5095 0.15 -1.2595   0.5095 0 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0 -1.3125   0.4875 0.15 -1.3125   0.4932 0.15 -1.2838   0.4932 0 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0.15 -1.2838   0.6375 0.15 -1.2375   0.6375 0.15 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0.15 -1.2595   0.6375 0.15 -1.2375   0.6318 0.15 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0.15 -1.2432   0.6375 0.15 -1.2375   0.6155 0.15 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0.15 -1.2375   0.6375 0.15 -1.2375   0.5912 0.15 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0.15 -1.2432   0.4875 0.15 -1.2375   0.5625 0.15 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0.15 -1.2595   0.4875 0.15 -1.2375   0.5338 0.15 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0.15 -1.2838   0.4875 0.15 -1.2375   0.5095 0.15 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.15 -1.3125   0.4875 0.15 -1.2375   0.4932 0.15 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0 -1.2838   0.4875 0 -1.2375   0.4875 0 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0 -1.2595   0.4875 0 -1.2375   0.4932 0 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0 -1.2432   0.4875 0 -1.2375   0.5095 0 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0 -1.2375   0.4875 0 -1.2375   0.5338 0 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0 -1.2432   0.6375 0 -1.2375   0.5625 0 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0 -1.2595   0.6375 0 -1.2375   0.5912 0 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0 -1.2838   0.6375 0 -1.2375   0.6155 0 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0 -1.3125   0.6375 0 -1.2375   0.6318 0 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.15 -1.1813   0.6375 0.15 -1.2375   0.4875 0.15 -1.2375   0.4734 0.15 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0 -1.1813   0.4734 0 -1.1813   0.4875 0 -1.2375   0.6375 0 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0 -1.125   0.375 0 -1.125   0.375 0.15 -1.125   0.4734 0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0 -1.125   0.3 0 -1.05   0.075 0 -1.05   0 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 0 -1.125   0.075 0 -1.05   0.075 0 -0.45   0 0 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0 0 -0.375   0.075 0 -0.45   0.675 0 -0.45   0.75 0 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0 -0.375   0.675 0 -0.45   0.675 0 -0.675   0.75 0 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0 -0.75   0.675 0 -0.675   0.3 0 -0.675   0.375 0 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0 -0.75   0.3 0 -0.675   0.3 0 -1.05   0.375 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.075 -0.45   0.075 0.075 -0.45   0.3 0.075 -0.675   0.675 0.075 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.3 0.075 -1.05   0.3 0.075 -0.675   0.075 0.075 -0.45   0.075 0.075 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.15 -0.75   0.375 0.15 -0.75   0 0.15 -0.375   0.75 0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0.15 -0.75   0.375 0.15 -1.125   0 0.15 -1.125   0 0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0 -0.75   0.75 0.15 -0.75   0.75 0.15 -0.375   0.75 0 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0 -1.125   0 0 -1.125   0 0.15 -1.125   0.375 0.15 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 0 -0.375   0 0.15 -0.375   0 0.15 -1.125   0 0 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0 0 -0.375   0.75 0 -0.375   0.75 0.15 -0.375   0 0.15 -0.375 LAYER griffinurleg
+QUAD ld_light_gray 0.3 0 -1.05   0.3 0 -0.675   0.3 0.075 -0.675   0.3 0.075 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.3 0 -1.05   0.3 0.075 -1.05   0.075 0.075 -1.05   0.075 0 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0 -0.675   0.675 0 -0.45   0.675 0.075 -0.45   0.675 0.075 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0 -0.675   0.675 0.075 -0.675   0.3 0.075 -0.675   0.3 0 -0.675 LAYER griffinurleg
+QUAD ld_light_gray 0.075 0 -0.45   0.075 0 -1.05   0.075 0.075 -1.05   0.075 0.075 -0.45 LAYER griffinurleg
+QUAD ld_light_gray 0.075 0 -0.45   0.075 0.075 -0.45   0.675 0.075 -0.45   0.675 0 -0.45 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.3563 1.6875   0.5063 0.3605 1.709   0.4875 0.3432 1.7162   0.4875 0.3375 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.3605 1.709   0.5063 0.3727 1.7273   0.4875 0.3595 1.7405   0.4875 0.3432 1.7162 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.3727 1.7273   0.5063 0.391 1.7395   0.4875 0.3838 1.7568   0.4875 0.3595 1.7405 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.391 1.7395   0.5063 0.4125 1.7438   0.4875 0.4125 1.7625   0.4875 0.3838 1.7568 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4125 1.7438   0.5063 0.434 1.7395   0.4875 0.4412 1.7568   0.4875 0.4125 1.7625 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.434 1.7395   0.5063 0.4523 1.7273   0.4875 0.4655 1.7405   0.4875 0.4412 1.7568 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4523 1.7273   0.5063 0.4645 1.709   0.4875 0.4818 1.7162   0.4875 0.4655 1.7405 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4645 1.709   0.5063 0.4688 1.6875   0.4875 0.4875 1.6875   0.4875 0.4818 1.7162 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4688 1.6875   0.5063 0.4645 1.666   0.4875 0.4818 1.6588   0.4875 0.4875 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4645 1.666   0.5063 0.4523 1.6477   0.4875 0.4655 1.6345   0.4875 0.4818 1.6588 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4523 1.6477   0.5063 0.434 1.6355   0.4875 0.4412 1.6182   0.4875 0.4655 1.6345 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.434 1.6355   0.5063 0.4125 1.6313   0.4875 0.4125 1.6125   0.4875 0.4412 1.6182 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.4125 1.6313   0.5063 0.391 1.6355   0.4875 0.3838 1.6182   0.4875 0.4125 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.391 1.6355   0.5063 0.3727 1.6477   0.4875 0.3595 1.6345   0.4875 0.3838 1.6182 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.3727 1.6477   0.5063 0.3605 1.666   0.4875 0.3432 1.6588   0.4875 0.3595 1.6345 LAYER griffinurleg
+QUAD ld_color_2 0.5063 0.3605 1.666   0.5063 0.3563 1.6875   0.4875 0.3375 1.6875   0.4875 0.3432 1.6588 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.3605 1.709   0.5063 0.3563 1.6875 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.3727 1.7273   0.5063 0.3605 1.709 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.391 1.7395   0.5063 0.3727 1.7273 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4125 1.7438   0.5063 0.391 1.7395 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.434 1.7395   0.5063 0.4125 1.7438 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4523 1.7273   0.5063 0.434 1.7395 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4645 1.709   0.5063 0.4523 1.7273 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4688 1.6875   0.5063 0.4645 1.709 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4645 1.666   0.5063 0.4688 1.6875 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4523 1.6477   0.5063 0.4645 1.666 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.434 1.6355   0.5063 0.4523 1.6477 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.4125 1.6313   0.5063 0.434 1.6355 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.391 1.6355   0.5063 0.4125 1.6313 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.3727 1.6477   0.5063 0.391 1.6355 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.3605 1.666   0.5063 0.3727 1.6477 LAYER griffinurleg
+TRI ld_color_2 0.5063 0.4125 1.6875   0.5063 0.3563 1.6875   0.5063 0.3605 1.666 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3 1.6463   0.4031 0.3 1.6463   0.4031 0.3 1.6125   0.4875 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.525 1.6463   0.4875 0.3 1.6463   0.4875 0.3 1.6125   0.4875 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.525 1.6463   0.4875 0.525 1.6463   0.4875 0.525 1.6125   0.4031 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3 1.6463   0.4031 0.525 1.6463   0.4031 0.525 1.6125   0.4031 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.31 1.65   0.4031 0.3169 1.6564   0.4031 0.5081 1.6564   0.4031 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3 1.6463   0.4031 0.31 1.65   0.4031 0.515 1.65   0.4031 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3178 1.6687   0.4031 0.5072 1.6687   0.4031 0.5081 1.6564   0.4031 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3178 1.7063   0.4031 0.5072 1.7063   0.4031 0.5072 1.6687   0.4031 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3322 1.7411   0.4031 0.4928 1.7411   0.4031 0.5072 1.7063   0.4031 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3589 1.7678   0.4031 0.4661 1.7678   0.4031 0.4928 1.7411   0.4031 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3937 1.7822   0.4031 0.4313 1.7822   0.4031 0.4661 1.7678   0.4031 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.31 1.65   0.4875 0.3 1.6463   0.4875 0.525 1.6463   0.4875 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.515 1.65   0.4875 0.5081 1.6564   0.4875 0.3169 1.6564   0.4875 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3178 1.6687   0.4875 0.5072 1.6687   0.4875 0.5072 1.7063   0.4875 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5072 1.6687   0.4875 0.3178 1.6687   0.4875 0.3169 1.6564   0.4875 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3322 1.7411   0.4875 0.3178 1.7063   0.4875 0.5072 1.7063   0.4875 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3589 1.7678   0.4875 0.3322 1.7411   0.4875 0.4928 1.7411   0.4875 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3937 1.7822   0.4875 0.3589 1.7678   0.4875 0.4661 1.7678   0.4875 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.515 1.65   0.4031 0.515 1.65   0.4031 0.5081 1.6564   0.4875 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5081 1.6564   0.4031 0.5081 1.6564   0.4031 0.5072 1.6687   0.4875 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.515 1.65   0.4875 0.525 1.6463   0.4031 0.525 1.6463   0.4031 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.31 1.65   0.4875 0.3169 1.6564   0.4031 0.3169 1.6564   0.4031 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3169 1.6564   0.4875 0.3178 1.6687   0.4031 0.3178 1.6687   0.4031 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.31 1.65   0.4031 0.31 1.65   0.4031 0.3 1.6463   0.4875 0.3 1.6463 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.524 1.6907   0.4031 0.525 1.6875   0.4031 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.524 1.6907   0.4031 0.524 1.6843   0.4031 0.5215 1.6829   0.4031 0.5215 1.6921 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.525 1.6875   0.4875 0.524 1.6907   0.4875 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.524 1.6907   0.4875 0.5215 1.6921   0.4875 0.5215 1.6829   0.4875 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5127 1.6954   0.4875 0.5127 1.6796   0.4875 0.5215 1.6829   0.4875 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5127 1.6796   0.4031 0.5127 1.6954   0.4031 0.5215 1.6921   0.4031 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5127 1.6954   0.4031 0.5127 1.6796   0.4031 0.5072 1.6687   0.4031 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5072 1.6687   0.4875 0.5127 1.6796   0.4875 0.5127 1.6954   0.4875 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5215 1.6829   0.4875 0.5215 1.6829   0.4875 0.5127 1.6796   0.4031 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5127 1.6796   0.4875 0.5127 1.6796   0.4875 0.5072 1.6687   0.4031 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.524 1.6907   0.4031 0.524 1.6907   0.4031 0.5215 1.6921   0.4875 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.525 1.6875   0.4031 0.525 1.6875   0.4031 0.524 1.6907   0.4875 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.524 1.6843   0.4031 0.524 1.6843   0.4031 0.525 1.6875   0.4875 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5215 1.6829   0.4031 0.5215 1.6829   0.4031 0.524 1.6843   0.4875 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5215 1.6921   0.4031 0.5127 1.6954   0.4875 0.5127 1.6954   0.4875 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5127 1.6954   0.4031 0.5072 1.7063   0.4875 0.5072 1.7063   0.4875 0.5127 1.6954 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.5143 1.7332   0.4031 0.5164 1.7306   0.4031 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5143 1.7332   0.4031 0.5167 1.7272   0.4031 0.515 1.725   0.4031 0.5115 1.7335 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.5164 1.7306   0.4875 0.5143 1.7332   0.4875 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5143 1.7332   0.4875 0.5115 1.7335   0.4875 0.515 1.725   0.4875 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5021 1.7331   0.4875 0.5081 1.7186   0.4875 0.515 1.725   0.4875 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5081 1.7186   0.4031 0.5021 1.7331   0.4031 0.5115 1.7335   0.4031 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5021 1.7331   0.4031 0.5081 1.7186   0.4031 0.5072 1.7063   0.4031 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5072 1.7063   0.4875 0.5081 1.7186   0.4875 0.5021 1.7331   0.4875 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.515 1.725   0.4875 0.515 1.725   0.4875 0.5081 1.7186   0.4031 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5081 1.7186   0.4875 0.5081 1.7186   0.4875 0.5072 1.7063   0.4031 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5143 1.7332   0.4031 0.5143 1.7332   0.4031 0.5115 1.7335   0.4875 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5164 1.7306   0.4031 0.5164 1.7306   0.4031 0.5143 1.7332   0.4875 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.5167 1.7272   0.4031 0.5167 1.7272   0.4031 0.5164 1.7306   0.4875 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.515 1.725   0.4031 0.515 1.725   0.4031 0.5167 1.7272   0.4875 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5115 1.7335   0.4031 0.5021 1.7331   0.4875 0.5021 1.7331   0.4875 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.5021 1.7331   0.4031 0.4928 1.7411   0.4875 0.4928 1.7411   0.4875 0.5021 1.7331 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.489 1.7686   0.4031 0.492 1.767   0.4031 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.489 1.7686   0.4031 0.4936 1.764   0.4031 0.4928 1.7613   0.4031 0.4863 1.7678 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.492 1.767   0.4875 0.489 1.7686   0.4875 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.489 1.7686   0.4875 0.4863 1.7678   0.4875 0.4928 1.7613   0.4875 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4778 1.7639   0.4875 0.4889 1.7528   0.4875 0.4928 1.7613   0.4875 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4889 1.7528   0.4031 0.4778 1.7639   0.4031 0.4863 1.7678   0.4031 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4778 1.7639   0.4031 0.4889 1.7528   0.4031 0.4928 1.7411   0.4031 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4928 1.7411   0.4875 0.4889 1.7528   0.4875 0.4778 1.7639   0.4875 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4928 1.7613   0.4875 0.4928 1.7613   0.4875 0.4889 1.7528   0.4031 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4889 1.7528   0.4875 0.4889 1.7528   0.4875 0.4928 1.7411   0.4031 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.489 1.7686   0.4031 0.489 1.7686   0.4031 0.4863 1.7678   0.4875 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.492 1.767   0.4031 0.492 1.767   0.4031 0.489 1.7686   0.4875 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4936 1.764   0.4031 0.4936 1.764   0.4031 0.492 1.767   0.4875 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4928 1.7613   0.4031 0.4928 1.7613   0.4031 0.4936 1.764   0.4875 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4863 1.7678   0.4031 0.4778 1.7639   0.4875 0.4778 1.7639   0.4875 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4778 1.7639   0.4031 0.4661 1.7678   0.4875 0.4661 1.7678   0.4875 0.4778 1.7639 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.4522 1.7917   0.4031 0.4556 1.7914   0.4031 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4522 1.7917   0.4031 0.4582 1.7893   0.4031 0.4585 1.7865   0.4031 0.45 1.79 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.4556 1.7914   0.4875 0.4522 1.7917   0.4875 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4522 1.7917   0.4875 0.45 1.79   0.4875 0.4585 1.7865   0.4875 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4436 1.7831   0.4875 0.4581 1.7771   0.4875 0.4585 1.7865   0.4875 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4581 1.7771   0.4031 0.4436 1.7831   0.4031 0.45 1.79   0.4031 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4436 1.7831   0.4031 0.4581 1.7771   0.4031 0.4661 1.7678   0.4031 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4661 1.7678   0.4875 0.4581 1.7771   0.4875 0.4436 1.7831   0.4875 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4585 1.7865   0.4875 0.4585 1.7865   0.4875 0.4581 1.7771   0.4031 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4581 1.7771   0.4875 0.4581 1.7771   0.4875 0.4661 1.7678   0.4031 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4522 1.7917   0.4031 0.4522 1.7917   0.4031 0.45 1.79   0.4875 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4556 1.7914   0.4031 0.4556 1.7914   0.4031 0.4522 1.7917   0.4875 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4582 1.7893   0.4031 0.4582 1.7893   0.4031 0.4556 1.7914   0.4875 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4585 1.7865   0.4031 0.4585 1.7865   0.4031 0.4582 1.7893   0.4875 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.45 1.79   0.4031 0.4436 1.7831   0.4875 0.4436 1.7831   0.4875 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4436 1.7831   0.4031 0.4313 1.7822   0.4875 0.4313 1.7822   0.4875 0.4436 1.7831 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.4093 1.799   0.4031 0.4125 1.8   0.4031 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4093 1.799   0.4031 0.4157 1.799   0.4031 0.4171 1.7965   0.4031 0.4079 1.7965 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.4125 1.8   0.4875 0.4093 1.799   0.4875 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4093 1.799   0.4875 0.4079 1.7965   0.4875 0.4171 1.7965   0.4875 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4046 1.7877   0.4875 0.4204 1.7877   0.4875 0.4171 1.7965   0.4875 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4204 1.7877   0.4031 0.4046 1.7877   0.4031 0.4079 1.7965   0.4031 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4046 1.7877   0.4031 0.4204 1.7877   0.4031 0.4313 1.7822   0.4031 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4313 1.7822   0.4875 0.4204 1.7877   0.4875 0.4046 1.7877   0.4875 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4171 1.7965   0.4875 0.4171 1.7965   0.4875 0.4204 1.7877   0.4031 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4204 1.7877   0.4875 0.4204 1.7877   0.4875 0.4313 1.7822   0.4031 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4093 1.799   0.4031 0.4093 1.799   0.4031 0.4079 1.7965   0.4875 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4125 1.8   0.4031 0.4125 1.8   0.4031 0.4093 1.799   0.4875 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4157 1.799   0.4031 0.4157 1.799   0.4031 0.4125 1.8   0.4875 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.4171 1.7965   0.4031 0.4171 1.7965   0.4031 0.4157 1.799   0.4875 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4079 1.7965   0.4031 0.4046 1.7877   0.4875 0.4046 1.7877   0.4875 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.4046 1.7877   0.4031 0.3937 1.7822   0.4875 0.3937 1.7822   0.4875 0.4046 1.7877 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.3668 1.7893   0.4031 0.3694 1.7914   0.4031 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3668 1.7893   0.4031 0.3728 1.7917   0.4031 0.375 1.79   0.4031 0.3665 1.7865 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.3694 1.7914   0.4875 0.3668 1.7893   0.4875 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3668 1.7893   0.4875 0.3665 1.7865   0.4875 0.375 1.79   0.4875 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3669 1.7771   0.4875 0.3814 1.7831   0.4875 0.375 1.79   0.4875 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3814 1.7831   0.4031 0.3669 1.7771   0.4031 0.3665 1.7865   0.4031 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3669 1.7771   0.4031 0.3814 1.7831   0.4031 0.3937 1.7822   0.4031 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3937 1.7822   0.4875 0.3814 1.7831   0.4875 0.3669 1.7771   0.4875 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.375 1.79   0.4875 0.375 1.79   0.4875 0.3814 1.7831   0.4031 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3814 1.7831   0.4875 0.3814 1.7831   0.4875 0.3937 1.7822   0.4031 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3668 1.7893   0.4031 0.3668 1.7893   0.4031 0.3665 1.7865   0.4875 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3694 1.7914   0.4031 0.3694 1.7914   0.4031 0.3668 1.7893   0.4875 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3728 1.7917   0.4031 0.3728 1.7917   0.4031 0.3694 1.7914   0.4875 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.375 1.79   0.4031 0.375 1.79   0.4031 0.3728 1.7917   0.4875 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3665 1.7865   0.4031 0.3669 1.7771   0.4875 0.3669 1.7771   0.4875 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3669 1.7771   0.4031 0.3589 1.7678   0.4875 0.3589 1.7678   0.4875 0.3669 1.7771 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.3314 1.764   0.4031 0.333 1.767   0.4031 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3314 1.764   0.4031 0.336 1.7686   0.4031 0.3387 1.7678   0.4031 0.3322 1.7613 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.333 1.767   0.4875 0.3314 1.764   0.4875 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3314 1.764   0.4875 0.3322 1.7613   0.4875 0.3387 1.7678   0.4875 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3361 1.7528   0.4875 0.3472 1.7639   0.4875 0.3387 1.7678   0.4875 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3472 1.7639   0.4031 0.3361 1.7528   0.4031 0.3322 1.7613   0.4031 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3361 1.7528   0.4031 0.3472 1.7639   0.4031 0.3589 1.7678   0.4031 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3589 1.7678   0.4875 0.3472 1.7639   0.4875 0.3361 1.7528   0.4875 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3387 1.7678   0.4875 0.3387 1.7678   0.4875 0.3472 1.7639   0.4031 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3472 1.7639   0.4875 0.3472 1.7639   0.4875 0.3589 1.7678   0.4031 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3314 1.764   0.4031 0.3314 1.764   0.4031 0.3322 1.7613   0.4875 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.333 1.767   0.4031 0.333 1.767   0.4031 0.3314 1.764   0.4875 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.336 1.7686   0.4031 0.336 1.7686   0.4031 0.333 1.767   0.4875 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3387 1.7678   0.4031 0.3387 1.7678   0.4031 0.336 1.7686   0.4875 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3322 1.7613   0.4031 0.3361 1.7528   0.4875 0.3361 1.7528   0.4875 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3361 1.7528   0.4031 0.3322 1.7411   0.4875 0.3322 1.7411   0.4875 0.3361 1.7528 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.3083 1.7272   0.4031 0.3086 1.7306   0.4031 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3083 1.7272   0.4031 0.3107 1.7332   0.4031 0.3135 1.7335   0.4031 0.31 1.725 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.3086 1.7306   0.4875 0.3083 1.7272   0.4875 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3083 1.7272   0.4875 0.31 1.725   0.4875 0.3135 1.7335   0.4875 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3169 1.7186   0.4875 0.3229 1.7331   0.4875 0.3135 1.7335   0.4875 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3229 1.7331   0.4031 0.3169 1.7186   0.4031 0.31 1.725   0.4031 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3169 1.7186   0.4031 0.3229 1.7331   0.4031 0.3322 1.7411   0.4031 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3322 1.7411   0.4875 0.3229 1.7331   0.4875 0.3169 1.7186   0.4875 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3135 1.7335   0.4875 0.3135 1.7335   0.4875 0.3229 1.7331   0.4031 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3229 1.7331   0.4875 0.3229 1.7331   0.4875 0.3322 1.7411   0.4031 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3083 1.7272   0.4031 0.3083 1.7272   0.4031 0.31 1.725   0.4875 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3086 1.7306   0.4031 0.3086 1.7306   0.4031 0.3083 1.7272   0.4875 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3107 1.7332   0.4031 0.3107 1.7332   0.4031 0.3086 1.7306   0.4875 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3135 1.7335   0.4031 0.3135 1.7335   0.4031 0.3107 1.7332   0.4875 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.31 1.725   0.4031 0.3169 1.7186   0.4875 0.3169 1.7186   0.4875 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3169 1.7186   0.4031 0.3178 1.7063   0.4875 0.3178 1.7063   0.4875 0.3169 1.7186 LAYER griffinurleg
+TRI ld_color_2 0.4031 0.301 1.6843   0.4031 0.3 1.6875   0.4031 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.301 1.6843   0.4031 0.301 1.6907   0.4031 0.3035 1.6921   0.4031 0.3035 1.6829 LAYER griffinurleg
+TRI ld_color_2 0.4875 0.3 1.6875   0.4875 0.301 1.6843   0.4875 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.301 1.6843   0.4875 0.3035 1.6829   0.4875 0.3035 1.6921   0.4875 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3123 1.6796   0.4875 0.3123 1.6954   0.4875 0.3035 1.6921   0.4875 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3123 1.6954   0.4031 0.3123 1.6796   0.4031 0.3035 1.6829   0.4031 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3123 1.6796   0.4031 0.3123 1.6954   0.4031 0.3178 1.7063   0.4031 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3178 1.7063   0.4875 0.3123 1.6954   0.4875 0.3123 1.6796   0.4875 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3035 1.6921   0.4875 0.3035 1.6921   0.4875 0.3123 1.6954   0.4031 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3123 1.6954   0.4875 0.3123 1.6954   0.4875 0.3178 1.7063   0.4031 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.301 1.6843   0.4031 0.301 1.6843   0.4031 0.3035 1.6829   0.4875 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3 1.6875   0.4031 0.3 1.6875   0.4031 0.301 1.6843   0.4875 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.301 1.6907   0.4031 0.301 1.6907   0.4031 0.3 1.6875   0.4875 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3035 1.6921   0.4031 0.3035 1.6921   0.4031 0.301 1.6907   0.4875 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3035 1.6829   0.4031 0.3123 1.6796   0.4875 0.3123 1.6796   0.4875 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3123 1.6796   0.4031 0.3178 1.6687   0.4875 0.3178 1.6687   0.4875 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.3 1.6125   0.4031 0.3 1.5   0.4875 0.3 1.5   0.4875 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4031 0.525 1.6125   0.4031 0.525 1.5   0.4031 0.3 1.5   0.4031 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.525 1.6125   0.4875 0.525 1.5   0.4031 0.525 1.5   0.4031 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.4875 0.3 1.6125   0.4875 0.3 1.5   0.4875 0.525 1.5   0.4875 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.3563 1.6875   0.6375 0.3375 1.6875   0.6375 0.3432 1.7162   0.6188 0.3605 1.709 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.3605 1.709   0.6375 0.3432 1.7162   0.6375 0.3595 1.7405   0.6188 0.3727 1.7273 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.3727 1.7273   0.6375 0.3595 1.7405   0.6375 0.3838 1.7568   0.6188 0.391 1.7395 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.391 1.7395   0.6375 0.3838 1.7568   0.6375 0.4125 1.7625   0.6188 0.4125 1.7438 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4125 1.7438   0.6375 0.4125 1.7625   0.6375 0.4412 1.7568   0.6188 0.434 1.7395 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.434 1.7395   0.6375 0.4412 1.7568   0.6375 0.4655 1.7405   0.6188 0.4523 1.7273 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4523 1.7273   0.6375 0.4655 1.7405   0.6375 0.4818 1.7162   0.6188 0.4645 1.709 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4645 1.709   0.6375 0.4818 1.7162   0.6375 0.4875 1.6875   0.6188 0.4688 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4688 1.6875   0.6375 0.4875 1.6875   0.6375 0.4818 1.6588   0.6188 0.4645 1.666 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4645 1.666   0.6375 0.4818 1.6588   0.6375 0.4655 1.6345   0.6188 0.4523 1.6477 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4523 1.6477   0.6375 0.4655 1.6345   0.6375 0.4412 1.6182   0.6188 0.434 1.6355 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.434 1.6355   0.6375 0.4412 1.6182   0.6375 0.4125 1.6125   0.6188 0.4125 1.6313 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.4125 1.6313   0.6375 0.4125 1.6125   0.6375 0.3838 1.6182   0.6188 0.391 1.6355 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.391 1.6355   0.6375 0.3838 1.6182   0.6375 0.3595 1.6345   0.6188 0.3727 1.6477 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.3727 1.6477   0.6375 0.3595 1.6345   0.6375 0.3432 1.6588   0.6188 0.3605 1.666 LAYER griffinurleg
+QUAD ld_color_2 0.6188 0.3605 1.666   0.6375 0.3432 1.6588   0.6375 0.3375 1.6875   0.6188 0.3563 1.6875 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.3563 1.6875   0.6188 0.3605 1.709 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.3605 1.709   0.6188 0.3727 1.7273 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.3727 1.7273   0.6188 0.391 1.7395 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.391 1.7395   0.6188 0.4125 1.7438 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4125 1.7438   0.6188 0.434 1.7395 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.434 1.7395   0.6188 0.4523 1.7273 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4523 1.7273   0.6188 0.4645 1.709 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4645 1.709   0.6188 0.4688 1.6875 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4688 1.6875   0.6188 0.4645 1.666 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4645 1.666   0.6188 0.4523 1.6477 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4523 1.6477   0.6188 0.434 1.6355 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.434 1.6355   0.6188 0.4125 1.6313 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.4125 1.6313   0.6188 0.391 1.6355 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.391 1.6355   0.6188 0.3727 1.6477 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.3727 1.6477   0.6188 0.3605 1.666 LAYER griffinurleg
+TRI ld_color_2 0.6188 0.4125 1.6875   0.6188 0.3605 1.666   0.6188 0.3563 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3 1.6463   0.6375 0.3 1.6125   0.7219 0.3 1.6125   0.7219 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.525 1.6463   0.6375 0.525 1.6125   0.6375 0.3 1.6125   0.6375 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.525 1.6463   0.7219 0.525 1.6125   0.6375 0.525 1.6125   0.6375 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3 1.6463   0.7219 0.3 1.6125   0.7219 0.525 1.6125   0.7219 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.31 1.65   0.7219 0.515 1.65   0.7219 0.5081 1.6564   0.7219 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3 1.6463   0.7219 0.525 1.6463   0.7219 0.515 1.65   0.7219 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3178 1.6687   0.7219 0.3169 1.6564   0.7219 0.5081 1.6564   0.7219 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3178 1.7063   0.7219 0.3178 1.6687   0.7219 0.5072 1.6687   0.7219 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3322 1.7411   0.7219 0.3178 1.7063   0.7219 0.5072 1.7063   0.7219 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3589 1.7678   0.7219 0.3322 1.7411   0.7219 0.4928 1.7411   0.7219 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3937 1.7822   0.7219 0.3589 1.7678   0.7219 0.4661 1.7678   0.7219 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.31 1.65   0.6375 0.515 1.65   0.6375 0.525 1.6463   0.6375 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.515 1.65   0.6375 0.31 1.65   0.6375 0.3169 1.6564   0.6375 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3178 1.6687   0.6375 0.3178 1.7063   0.6375 0.5072 1.7063   0.6375 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5072 1.6687   0.6375 0.5081 1.6564   0.6375 0.3169 1.6564   0.6375 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3322 1.7411   0.6375 0.4928 1.7411   0.6375 0.5072 1.7063   0.6375 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3589 1.7678   0.6375 0.4661 1.7678   0.6375 0.4928 1.7411   0.6375 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3937 1.7822   0.6375 0.4313 1.7822   0.6375 0.4661 1.7678   0.6375 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.515 1.65   0.6375 0.5081 1.6564   0.7219 0.5081 1.6564   0.7219 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5081 1.6564   0.6375 0.5072 1.6687   0.7219 0.5072 1.6687   0.7219 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.515 1.65   0.7219 0.515 1.65   0.7219 0.525 1.6463   0.6375 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.31 1.65   0.7219 0.31 1.65   0.7219 0.3169 1.6564   0.6375 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3169 1.6564   0.7219 0.3169 1.6564   0.7219 0.3178 1.6687   0.6375 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.31 1.65   0.6375 0.3 1.6463   0.7219 0.3 1.6463   0.7219 0.31 1.65 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.524 1.6907   0.7219 0.524 1.6843   0.7219 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.524 1.6907   0.7219 0.5215 1.6921   0.7219 0.5215 1.6829   0.7219 0.524 1.6843 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.525 1.6875   0.6375 0.524 1.6843   0.6375 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.524 1.6907   0.6375 0.524 1.6843   0.6375 0.5215 1.6829   0.6375 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5127 1.6954   0.6375 0.5215 1.6921   0.6375 0.5215 1.6829   0.6375 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5127 1.6796   0.7219 0.5215 1.6829   0.7219 0.5215 1.6921   0.7219 0.5127 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5127 1.6954   0.7219 0.5072 1.7063   0.7219 0.5072 1.6687   0.7219 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5072 1.6687   0.6375 0.5072 1.7063   0.6375 0.5127 1.6954   0.6375 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5215 1.6829   0.7219 0.5127 1.6796   0.6375 0.5127 1.6796   0.6375 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5127 1.6796   0.7219 0.5072 1.6687   0.6375 0.5072 1.6687   0.6375 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.524 1.6907   0.6375 0.5215 1.6921   0.7219 0.5215 1.6921   0.7219 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.525 1.6875   0.6375 0.524 1.6907   0.7219 0.524 1.6907   0.7219 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.524 1.6843   0.6375 0.525 1.6875   0.7219 0.525 1.6875   0.7219 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5215 1.6829   0.6375 0.524 1.6843   0.7219 0.524 1.6843   0.7219 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5215 1.6921   0.6375 0.5215 1.6921   0.6375 0.5127 1.6954   0.7219 0.5127 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5127 1.6954   0.6375 0.5127 1.6954   0.6375 0.5072 1.7063   0.7219 0.5072 1.7063 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.5143 1.7332   0.7219 0.5167 1.7272   0.7219 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5143 1.7332   0.7219 0.5115 1.7335   0.7219 0.515 1.725   0.7219 0.5167 1.7272 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.5164 1.7306   0.6375 0.5167 1.7272   0.6375 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5143 1.7332   0.6375 0.5167 1.7272   0.6375 0.515 1.725   0.6375 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5021 1.7331   0.6375 0.5115 1.7335   0.6375 0.515 1.725   0.6375 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5081 1.7186   0.7219 0.515 1.725   0.7219 0.5115 1.7335   0.7219 0.5021 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5021 1.7331   0.7219 0.4928 1.7411   0.7219 0.5072 1.7063   0.7219 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5072 1.7063   0.6375 0.4928 1.7411   0.6375 0.5021 1.7331   0.6375 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.515 1.725   0.7219 0.5081 1.7186   0.6375 0.5081 1.7186   0.6375 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5081 1.7186   0.7219 0.5072 1.7063   0.6375 0.5072 1.7063   0.6375 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5143 1.7332   0.6375 0.5115 1.7335   0.7219 0.5115 1.7335   0.7219 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5164 1.7306   0.6375 0.5143 1.7332   0.7219 0.5143 1.7332   0.7219 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.5167 1.7272   0.6375 0.5164 1.7306   0.7219 0.5164 1.7306   0.7219 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.515 1.725   0.6375 0.5167 1.7272   0.7219 0.5167 1.7272   0.7219 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5115 1.7335   0.6375 0.5115 1.7335   0.6375 0.5021 1.7331   0.7219 0.5021 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.5021 1.7331   0.6375 0.5021 1.7331   0.6375 0.4928 1.7411   0.7219 0.4928 1.7411 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.489 1.7686   0.7219 0.4936 1.764   0.7219 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.489 1.7686   0.7219 0.4863 1.7678   0.7219 0.4928 1.7613   0.7219 0.4936 1.764 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.492 1.767   0.6375 0.4936 1.764   0.6375 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.489 1.7686   0.6375 0.4936 1.764   0.6375 0.4928 1.7613   0.6375 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4778 1.7639   0.6375 0.4863 1.7678   0.6375 0.4928 1.7613   0.6375 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4889 1.7528   0.7219 0.4928 1.7613   0.7219 0.4863 1.7678   0.7219 0.4778 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4778 1.7639   0.7219 0.4661 1.7678   0.7219 0.4928 1.7411   0.7219 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4928 1.7411   0.6375 0.4661 1.7678   0.6375 0.4778 1.7639   0.6375 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4928 1.7613   0.7219 0.4889 1.7528   0.6375 0.4889 1.7528   0.6375 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4889 1.7528   0.7219 0.4928 1.7411   0.6375 0.4928 1.7411   0.6375 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.489 1.7686   0.6375 0.4863 1.7678   0.7219 0.4863 1.7678   0.7219 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.492 1.767   0.6375 0.489 1.7686   0.7219 0.489 1.7686   0.7219 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4936 1.764   0.6375 0.492 1.767   0.7219 0.492 1.767   0.7219 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4928 1.7613   0.6375 0.4936 1.764   0.7219 0.4936 1.764   0.7219 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4863 1.7678   0.6375 0.4863 1.7678   0.6375 0.4778 1.7639   0.7219 0.4778 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4778 1.7639   0.6375 0.4778 1.7639   0.6375 0.4661 1.7678   0.7219 0.4661 1.7678 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.4522 1.7917   0.7219 0.4582 1.7893   0.7219 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4522 1.7917   0.7219 0.45 1.79   0.7219 0.4585 1.7865   0.7219 0.4582 1.7893 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.4556 1.7914   0.6375 0.4582 1.7893   0.6375 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4522 1.7917   0.6375 0.4582 1.7893   0.6375 0.4585 1.7865   0.6375 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4436 1.7831   0.6375 0.45 1.79   0.6375 0.4585 1.7865   0.6375 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4581 1.7771   0.7219 0.4585 1.7865   0.7219 0.45 1.79   0.7219 0.4436 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4436 1.7831   0.7219 0.4313 1.7822   0.7219 0.4661 1.7678   0.7219 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4661 1.7678   0.6375 0.4313 1.7822   0.6375 0.4436 1.7831   0.6375 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4585 1.7865   0.7219 0.4581 1.7771   0.6375 0.4581 1.7771   0.6375 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4581 1.7771   0.7219 0.4661 1.7678   0.6375 0.4661 1.7678   0.6375 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4522 1.7917   0.6375 0.45 1.79   0.7219 0.45 1.79   0.7219 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4556 1.7914   0.6375 0.4522 1.7917   0.7219 0.4522 1.7917   0.7219 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4582 1.7893   0.6375 0.4556 1.7914   0.7219 0.4556 1.7914   0.7219 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4585 1.7865   0.6375 0.4582 1.7893   0.7219 0.4582 1.7893   0.7219 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.45 1.79   0.6375 0.45 1.79   0.6375 0.4436 1.7831   0.7219 0.4436 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4436 1.7831   0.6375 0.4436 1.7831   0.6375 0.4313 1.7822   0.7219 0.4313 1.7822 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.4093 1.799   0.7219 0.4157 1.799   0.7219 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4093 1.799   0.7219 0.4079 1.7965   0.7219 0.4171 1.7965   0.7219 0.4157 1.799 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.4125 1.8   0.6375 0.4157 1.799   0.6375 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4093 1.799   0.6375 0.4157 1.799   0.6375 0.4171 1.7965   0.6375 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4046 1.7877   0.6375 0.4079 1.7965   0.6375 0.4171 1.7965   0.6375 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4204 1.7877   0.7219 0.4171 1.7965   0.7219 0.4079 1.7965   0.7219 0.4046 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4046 1.7877   0.7219 0.3937 1.7822   0.7219 0.4313 1.7822   0.7219 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4313 1.7822   0.6375 0.3937 1.7822   0.6375 0.4046 1.7877   0.6375 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4171 1.7965   0.7219 0.4204 1.7877   0.6375 0.4204 1.7877   0.6375 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4204 1.7877   0.7219 0.4313 1.7822   0.6375 0.4313 1.7822   0.6375 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4093 1.799   0.6375 0.4079 1.7965   0.7219 0.4079 1.7965   0.7219 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4125 1.8   0.6375 0.4093 1.799   0.7219 0.4093 1.799   0.7219 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4157 1.799   0.6375 0.4125 1.8   0.7219 0.4125 1.8   0.7219 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.4171 1.7965   0.6375 0.4157 1.799   0.7219 0.4157 1.799   0.7219 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4079 1.7965   0.6375 0.4079 1.7965   0.6375 0.4046 1.7877   0.7219 0.4046 1.7877 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.4046 1.7877   0.6375 0.4046 1.7877   0.6375 0.3937 1.7822   0.7219 0.3937 1.7822 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.3668 1.7893   0.7219 0.3728 1.7917   0.7219 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3668 1.7893   0.7219 0.3665 1.7865   0.7219 0.375 1.79   0.7219 0.3728 1.7917 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.3694 1.7914   0.6375 0.3728 1.7917   0.6375 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3668 1.7893   0.6375 0.3728 1.7917   0.6375 0.375 1.79   0.6375 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3669 1.7771   0.6375 0.3665 1.7865   0.6375 0.375 1.79   0.6375 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3814 1.7831   0.7219 0.375 1.79   0.7219 0.3665 1.7865   0.7219 0.3669 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3669 1.7771   0.7219 0.3589 1.7678   0.7219 0.3937 1.7822   0.7219 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3937 1.7822   0.6375 0.3589 1.7678   0.6375 0.3669 1.7771   0.6375 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.375 1.79   0.7219 0.3814 1.7831   0.6375 0.3814 1.7831   0.6375 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3814 1.7831   0.7219 0.3937 1.7822   0.6375 0.3937 1.7822   0.6375 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3668 1.7893   0.6375 0.3665 1.7865   0.7219 0.3665 1.7865   0.7219 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3694 1.7914   0.6375 0.3668 1.7893   0.7219 0.3668 1.7893   0.7219 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3728 1.7917   0.6375 0.3694 1.7914   0.7219 0.3694 1.7914   0.7219 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.375 1.79   0.6375 0.3728 1.7917   0.7219 0.3728 1.7917   0.7219 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3665 1.7865   0.6375 0.3665 1.7865   0.6375 0.3669 1.7771   0.7219 0.3669 1.7771 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3669 1.7771   0.6375 0.3669 1.7771   0.6375 0.3589 1.7678   0.7219 0.3589 1.7678 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.3314 1.764   0.7219 0.336 1.7686   0.7219 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3314 1.764   0.7219 0.3322 1.7613   0.7219 0.3387 1.7678   0.7219 0.336 1.7686 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.333 1.767   0.6375 0.336 1.7686   0.6375 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3314 1.764   0.6375 0.336 1.7686   0.6375 0.3387 1.7678   0.6375 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3361 1.7528   0.6375 0.3322 1.7613   0.6375 0.3387 1.7678   0.6375 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3472 1.7639   0.7219 0.3387 1.7678   0.7219 0.3322 1.7613   0.7219 0.3361 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3361 1.7528   0.7219 0.3322 1.7411   0.7219 0.3589 1.7678   0.7219 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3589 1.7678   0.6375 0.3322 1.7411   0.6375 0.3361 1.7528   0.6375 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3387 1.7678   0.7219 0.3472 1.7639   0.6375 0.3472 1.7639   0.6375 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3472 1.7639   0.7219 0.3589 1.7678   0.6375 0.3589 1.7678   0.6375 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3314 1.764   0.6375 0.3322 1.7613   0.7219 0.3322 1.7613   0.7219 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.333 1.767   0.6375 0.3314 1.764   0.7219 0.3314 1.764   0.7219 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.336 1.7686   0.6375 0.333 1.767   0.7219 0.333 1.767   0.7219 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3387 1.7678   0.6375 0.336 1.7686   0.7219 0.336 1.7686   0.7219 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3322 1.7613   0.6375 0.3322 1.7613   0.6375 0.3361 1.7528   0.7219 0.3361 1.7528 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3361 1.7528   0.6375 0.3361 1.7528   0.6375 0.3322 1.7411   0.7219 0.3322 1.7411 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.3083 1.7272   0.7219 0.3107 1.7332   0.7219 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3083 1.7272   0.7219 0.31 1.725   0.7219 0.3135 1.7335   0.7219 0.3107 1.7332 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.3086 1.7306   0.6375 0.3107 1.7332   0.6375 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3083 1.7272   0.6375 0.3107 1.7332   0.6375 0.3135 1.7335   0.6375 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3169 1.7186   0.6375 0.31 1.725   0.6375 0.3135 1.7335   0.6375 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3229 1.7331   0.7219 0.3135 1.7335   0.7219 0.31 1.725   0.7219 0.3169 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3169 1.7186   0.7219 0.3178 1.7063   0.7219 0.3322 1.7411   0.7219 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3322 1.7411   0.6375 0.3178 1.7063   0.6375 0.3169 1.7186   0.6375 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3135 1.7335   0.7219 0.3229 1.7331   0.6375 0.3229 1.7331   0.6375 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3229 1.7331   0.7219 0.3322 1.7411   0.6375 0.3322 1.7411   0.6375 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3083 1.7272   0.6375 0.31 1.725   0.7219 0.31 1.725   0.7219 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3086 1.7306   0.6375 0.3083 1.7272   0.7219 0.3083 1.7272   0.7219 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3107 1.7332   0.6375 0.3086 1.7306   0.7219 0.3086 1.7306   0.7219 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3135 1.7335   0.6375 0.3107 1.7332   0.7219 0.3107 1.7332   0.7219 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.31 1.725   0.6375 0.31 1.725   0.6375 0.3169 1.7186   0.7219 0.3169 1.7186 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3169 1.7186   0.6375 0.3169 1.7186   0.6375 0.3178 1.7063   0.7219 0.3178 1.7063 LAYER griffinurleg
+TRI ld_color_2 0.7219 0.301 1.6843   0.7219 0.301 1.6907   0.7219 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.301 1.6843   0.7219 0.3035 1.6829   0.7219 0.3035 1.6921   0.7219 0.301 1.6907 LAYER griffinurleg
+TRI ld_color_2 0.6375 0.3 1.6875   0.6375 0.301 1.6907   0.6375 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.301 1.6843   0.6375 0.301 1.6907   0.6375 0.3035 1.6921   0.6375 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3123 1.6796   0.6375 0.3035 1.6829   0.6375 0.3035 1.6921   0.6375 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3123 1.6954   0.7219 0.3035 1.6921   0.7219 0.3035 1.6829   0.7219 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3123 1.6796   0.7219 0.3178 1.6687   0.7219 0.3178 1.7063   0.7219 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3178 1.7063   0.6375 0.3178 1.6687   0.6375 0.3123 1.6796   0.6375 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3035 1.6921   0.7219 0.3123 1.6954   0.6375 0.3123 1.6954   0.6375 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3123 1.6954   0.7219 0.3178 1.7063   0.6375 0.3178 1.7063   0.6375 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.301 1.6843   0.6375 0.3035 1.6829   0.7219 0.3035 1.6829   0.7219 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3 1.6875   0.6375 0.301 1.6843   0.7219 0.301 1.6843   0.7219 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.301 1.6907   0.6375 0.3 1.6875   0.7219 0.3 1.6875   0.7219 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3035 1.6921   0.6375 0.301 1.6907   0.7219 0.301 1.6907   0.7219 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3035 1.6829   0.6375 0.3035 1.6829   0.6375 0.3123 1.6796   0.7219 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3123 1.6796   0.6375 0.3123 1.6796   0.6375 0.3178 1.6687   0.7219 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.3 1.6125   0.6375 0.3 1.5   0.7219 0.3 1.5   0.7219 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.6375 0.525 1.6125   0.6375 0.525 1.5   0.6375 0.3 1.5   0.6375 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.525 1.6125   0.7219 0.525 1.5   0.6375 0.525 1.5   0.6375 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.7219 0.3 1.6125   0.7219 0.3 1.5   0.7219 0.525 1.5   0.7219 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 0.675 0.525 0.825   0.675 0.525 1.425   0.45 0.525 1.425   0.45 0.525 0.825 LAYER griffinurleg
+QUAD ld_color_2 0.45 0.525 0.825   0.45 0.525 1.425   0.45 0.15 1.425   0.45 0.15 0.825 LAYER griffinurleg
+QUAD ld_color_2 0.675 0.525 1.425   0.675 0.525 0.825   0.675 0.15 0.825   0.675 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.675 0.525 0.825   0.45 0.525 0.825   0.45 0.15 0.825   0.675 0.15 0.825 LAYER griffinurleg
+QUAD ld_color_2 0.375 0.15 0.75   0.45 0.15 0.825   0.45 0.15 1.425   0.375 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.75 0.15 0.75   0.675 0.15 0.825   0.45 0.15 0.825   0.375 0.15 0.75 LAYER griffinurleg
+QUAD ld_color_2 0.75 0.15 1.425   0.675 0.15 1.425   0.675 0.15 0.825   0.75 0.15 0.75 LAYER griffinurleg
+QUAD ld_color_2 0.675 0.15 1.425   0.75 0.15 1.425   0.75 0.1688 1.4438   0.675 0.1688 1.4438 LAYER griffinurleg
+QUAD ld_color_2 0.375 0.225 1.5   0.375 0.1688 1.4438   0.75 0.1688 1.4438   0.75 0.225 1.5 LAYER griffinurleg
+QUAD ld_color_2 0.375 0.15 1.425   0.45 0.15 1.425   0.45 0.1688 1.4438   0.375 0.1688 1.4438 LAYER griffinurleg
+QUAD ld_color_2 0.45 0.1688 1.4438   0.45 0.1688 1.425   0.675 0.1688 1.425   0.675 0.1688 1.4438 LAYER griffinurleg
+TRI ld_color_2 0.675 0.1688 1.425   0.675 0.15 1.425   0.675 0.1688 1.4438 LAYER griffinurleg
+TRI ld_color_2 0.45 0.1688 1.425   0.45 0.1688 1.4438   0.45 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.45 0.525 1.425   0.675 0.525 1.425   0.675 0.1688 1.425   0.45 0.1688 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.75 0.6 0.75   0.375 0.6 0.75   0.375 0.6 1.425   0.75 0.6 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.375 0.6 0.75   0.375 0.15 0.75   0.375 0.15 1.425   0.375 0.6 1.425 LAYER griffinurleg
+QUAD ld_color_2 0.75 0.6 1.425   0.75 0.15 1.425   0.75 0.15 0.75   0.75 0.6 0.75 LAYER griffinurleg
+QUAD ld_color_2 0.75 0.6 0.75   0.75 0.15 0.75   0.375 0.15 0.75   0.375 0.6 0.75 LAYER griffinurleg
+TRI ld_color_2 0.75 0.225 1.5   0.75 0.15 1.425   0.75 0.225 1.425 LAYER griffinurleg
+TRI ld_color_2 0.375 0.225 1.5   0.375 0.225 1.425   0.375 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.3563 1.6875   -0.2438 0.3605 1.709   -0.2625 0.3432 1.7162   -0.2625 0.3375 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.3605 1.709   -0.2438 0.3727 1.7273   -0.2625 0.3595 1.7405   -0.2625 0.3432 1.7162 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.3727 1.7273   -0.2438 0.391 1.7395   -0.2625 0.3838 1.7568   -0.2625 0.3595 1.7405 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.391 1.7395   -0.2438 0.4125 1.7438   -0.2625 0.4125 1.7625   -0.2625 0.3838 1.7568 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4125 1.7438   -0.2438 0.434 1.7395   -0.2625 0.4412 1.7568   -0.2625 0.4125 1.7625 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.434 1.7395   -0.2438 0.4523 1.7273   -0.2625 0.4655 1.7405   -0.2625 0.4412 1.7568 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4523 1.7273   -0.2438 0.4645 1.709   -0.2625 0.4818 1.7162   -0.2625 0.4655 1.7405 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4645 1.709   -0.2438 0.4688 1.6875   -0.2625 0.4875 1.6875   -0.2625 0.4818 1.7162 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4688 1.6875   -0.2438 0.4645 1.666   -0.2625 0.4818 1.6588   -0.2625 0.4875 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4645 1.666   -0.2438 0.4523 1.6477   -0.2625 0.4655 1.6345   -0.2625 0.4818 1.6588 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4523 1.6477   -0.2438 0.434 1.6355   -0.2625 0.4412 1.6182   -0.2625 0.4655 1.6345 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.434 1.6355   -0.2438 0.4125 1.6313   -0.2625 0.4125 1.6125   -0.2625 0.4412 1.6182 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.4125 1.6313   -0.2438 0.391 1.6355   -0.2625 0.3838 1.6182   -0.2625 0.4125 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.391 1.6355   -0.2438 0.3727 1.6477   -0.2625 0.3595 1.6345   -0.2625 0.3838 1.6182 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.3727 1.6477   -0.2438 0.3605 1.666   -0.2625 0.3432 1.6588   -0.2625 0.3595 1.6345 LAYER griffinurleg
+QUAD ld_color_2 -0.2438 0.3605 1.666   -0.2438 0.3563 1.6875   -0.2625 0.3375 1.6875   -0.2625 0.3432 1.6588 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.3605 1.709   -0.2438 0.3563 1.6875 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.3727 1.7273   -0.2438 0.3605 1.709 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.391 1.7395   -0.2438 0.3727 1.7273 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4125 1.7438   -0.2438 0.391 1.7395 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.434 1.7395   -0.2438 0.4125 1.7438 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4523 1.7273   -0.2438 0.434 1.7395 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4645 1.709   -0.2438 0.4523 1.7273 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4688 1.6875   -0.2438 0.4645 1.709 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4645 1.666   -0.2438 0.4688 1.6875 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4523 1.6477   -0.2438 0.4645 1.666 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.434 1.6355   -0.2438 0.4523 1.6477 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.4125 1.6313   -0.2438 0.434 1.6355 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.391 1.6355   -0.2438 0.4125 1.6313 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.3727 1.6477   -0.2438 0.391 1.6355 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.3605 1.666   -0.2438 0.3727 1.6477 LAYER griffinurleg
+TRI ld_color_2 -0.2438 0.4125 1.6875   -0.2438 0.3563 1.6875   -0.2438 0.3605 1.666 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3 1.6463   -0.3469 0.3 1.6463   -0.3469 0.3 1.6125   -0.2625 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.525 1.6463   -0.2625 0.3 1.6463   -0.2625 0.3 1.6125   -0.2625 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.525 1.6463   -0.2625 0.525 1.6463   -0.2625 0.525 1.6125   -0.3469 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3 1.6463   -0.3469 0.525 1.6463   -0.3469 0.525 1.6125   -0.3469 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.31 1.65   -0.3469 0.3169 1.6564   -0.3469 0.5081 1.6564   -0.3469 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3 1.6463   -0.3469 0.31 1.65   -0.3469 0.515 1.65   -0.3469 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3178 1.6687   -0.3469 0.5072 1.6687   -0.3469 0.5081 1.6564   -0.3469 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3178 1.7063   -0.3469 0.5072 1.7063   -0.3469 0.5072 1.6687   -0.3469 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3322 1.7411   -0.3469 0.4928 1.7411   -0.3469 0.5072 1.7063   -0.3469 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3589 1.7678   -0.3469 0.4661 1.7678   -0.3469 0.4928 1.7411   -0.3469 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3937 1.7822   -0.3469 0.4313 1.7822   -0.3469 0.4661 1.7678   -0.3469 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.31 1.65   -0.2625 0.3 1.6463   -0.2625 0.525 1.6463   -0.2625 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.515 1.65   -0.2625 0.5081 1.6564   -0.2625 0.3169 1.6564   -0.2625 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3178 1.6687   -0.2625 0.5072 1.6687   -0.2625 0.5072 1.7063   -0.2625 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5072 1.6687   -0.2625 0.3178 1.6687   -0.2625 0.3169 1.6564   -0.2625 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3322 1.7411   -0.2625 0.3178 1.7063   -0.2625 0.5072 1.7063   -0.2625 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3589 1.7678   -0.2625 0.3322 1.7411   -0.2625 0.4928 1.7411   -0.2625 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3937 1.7822   -0.2625 0.3589 1.7678   -0.2625 0.4661 1.7678   -0.2625 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.515 1.65   -0.3469 0.515 1.65   -0.3469 0.5081 1.6564   -0.2625 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5081 1.6564   -0.3469 0.5081 1.6564   -0.3469 0.5072 1.6687   -0.2625 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.515 1.65   -0.2625 0.525 1.6463   -0.3469 0.525 1.6463   -0.3469 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.31 1.65   -0.2625 0.3169 1.6564   -0.3469 0.3169 1.6564   -0.3469 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3169 1.6564   -0.2625 0.3178 1.6687   -0.3469 0.3178 1.6687   -0.3469 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.31 1.65   -0.3469 0.31 1.65   -0.3469 0.3 1.6463   -0.2625 0.3 1.6463 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.524 1.6907   -0.3469 0.525 1.6875   -0.3469 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.524 1.6907   -0.3469 0.524 1.6843   -0.3469 0.5215 1.6829   -0.3469 0.5215 1.6921 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.525 1.6875   -0.2625 0.524 1.6907   -0.2625 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.524 1.6907   -0.2625 0.5215 1.6921   -0.2625 0.5215 1.6829   -0.2625 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5127 1.6954   -0.2625 0.5127 1.6796   -0.2625 0.5215 1.6829   -0.2625 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5127 1.6796   -0.3469 0.5127 1.6954   -0.3469 0.5215 1.6921   -0.3469 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5127 1.6954   -0.3469 0.5127 1.6796   -0.3469 0.5072 1.6687   -0.3469 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5072 1.6687   -0.2625 0.5127 1.6796   -0.2625 0.5127 1.6954   -0.2625 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5215 1.6829   -0.2625 0.5215 1.6829   -0.2625 0.5127 1.6796   -0.3469 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5127 1.6796   -0.2625 0.5127 1.6796   -0.2625 0.5072 1.6687   -0.3469 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.524 1.6907   -0.3469 0.524 1.6907   -0.3469 0.5215 1.6921   -0.2625 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.525 1.6875   -0.3469 0.525 1.6875   -0.3469 0.524 1.6907   -0.2625 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.524 1.6843   -0.3469 0.524 1.6843   -0.3469 0.525 1.6875   -0.2625 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5215 1.6829   -0.3469 0.5215 1.6829   -0.3469 0.524 1.6843   -0.2625 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5215 1.6921   -0.3469 0.5127 1.6954   -0.2625 0.5127 1.6954   -0.2625 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5127 1.6954   -0.3469 0.5072 1.7063   -0.2625 0.5072 1.7063   -0.2625 0.5127 1.6954 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.5143 1.7332   -0.3469 0.5164 1.7306   -0.3469 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5143 1.7332   -0.3469 0.5167 1.7272   -0.3469 0.515 1.725   -0.3469 0.5115 1.7335 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.5164 1.7306   -0.2625 0.5143 1.7332   -0.2625 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5143 1.7332   -0.2625 0.5115 1.7335   -0.2625 0.515 1.725   -0.2625 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5021 1.7331   -0.2625 0.5081 1.7186   -0.2625 0.515 1.725   -0.2625 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5081 1.7186   -0.3469 0.5021 1.7331   -0.3469 0.5115 1.7335   -0.3469 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5021 1.7331   -0.3469 0.5081 1.7186   -0.3469 0.5072 1.7063   -0.3469 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5072 1.7063   -0.2625 0.5081 1.7186   -0.2625 0.5021 1.7331   -0.2625 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.515 1.725   -0.2625 0.515 1.725   -0.2625 0.5081 1.7186   -0.3469 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5081 1.7186   -0.2625 0.5081 1.7186   -0.2625 0.5072 1.7063   -0.3469 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5143 1.7332   -0.3469 0.5143 1.7332   -0.3469 0.5115 1.7335   -0.2625 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5164 1.7306   -0.3469 0.5164 1.7306   -0.3469 0.5143 1.7332   -0.2625 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.5167 1.7272   -0.3469 0.5167 1.7272   -0.3469 0.5164 1.7306   -0.2625 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.515 1.725   -0.3469 0.515 1.725   -0.3469 0.5167 1.7272   -0.2625 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5115 1.7335   -0.3469 0.5021 1.7331   -0.2625 0.5021 1.7331   -0.2625 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.5021 1.7331   -0.3469 0.4928 1.7411   -0.2625 0.4928 1.7411   -0.2625 0.5021 1.7331 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.489 1.7686   -0.3469 0.492 1.767   -0.3469 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.489 1.7686   -0.3469 0.4936 1.764   -0.3469 0.4928 1.7613   -0.3469 0.4863 1.7678 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.492 1.767   -0.2625 0.489 1.7686   -0.2625 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.489 1.7686   -0.2625 0.4863 1.7678   -0.2625 0.4928 1.7613   -0.2625 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4778 1.7639   -0.2625 0.4889 1.7528   -0.2625 0.4928 1.7613   -0.2625 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4889 1.7528   -0.3469 0.4778 1.7639   -0.3469 0.4863 1.7678   -0.3469 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4778 1.7639   -0.3469 0.4889 1.7528   -0.3469 0.4928 1.7411   -0.3469 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4928 1.7411   -0.2625 0.4889 1.7528   -0.2625 0.4778 1.7639   -0.2625 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4928 1.7613   -0.2625 0.4928 1.7613   -0.2625 0.4889 1.7528   -0.3469 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4889 1.7528   -0.2625 0.4889 1.7528   -0.2625 0.4928 1.7411   -0.3469 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.489 1.7686   -0.3469 0.489 1.7686   -0.3469 0.4863 1.7678   -0.2625 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.492 1.767   -0.3469 0.492 1.767   -0.3469 0.489 1.7686   -0.2625 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4936 1.764   -0.3469 0.4936 1.764   -0.3469 0.492 1.767   -0.2625 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4928 1.7613   -0.3469 0.4928 1.7613   -0.3469 0.4936 1.764   -0.2625 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4863 1.7678   -0.3469 0.4778 1.7639   -0.2625 0.4778 1.7639   -0.2625 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4778 1.7639   -0.3469 0.4661 1.7678   -0.2625 0.4661 1.7678   -0.2625 0.4778 1.7639 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.4522 1.7917   -0.3469 0.4556 1.7914   -0.3469 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4522 1.7917   -0.3469 0.4582 1.7893   -0.3469 0.4585 1.7865   -0.3469 0.45 1.79 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.4556 1.7914   -0.2625 0.4522 1.7917   -0.2625 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4522 1.7917   -0.2625 0.45 1.79   -0.2625 0.4585 1.7865   -0.2625 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4436 1.7831   -0.2625 0.4581 1.7771   -0.2625 0.4585 1.7865   -0.2625 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4581 1.7771   -0.3469 0.4436 1.7831   -0.3469 0.45 1.79   -0.3469 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4436 1.7831   -0.3469 0.4581 1.7771   -0.3469 0.4661 1.7678   -0.3469 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4661 1.7678   -0.2625 0.4581 1.7771   -0.2625 0.4436 1.7831   -0.2625 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4585 1.7865   -0.2625 0.4585 1.7865   -0.2625 0.4581 1.7771   -0.3469 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4581 1.7771   -0.2625 0.4581 1.7771   -0.2625 0.4661 1.7678   -0.3469 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4522 1.7917   -0.3469 0.4522 1.7917   -0.3469 0.45 1.79   -0.2625 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4556 1.7914   -0.3469 0.4556 1.7914   -0.3469 0.4522 1.7917   -0.2625 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4582 1.7893   -0.3469 0.4582 1.7893   -0.3469 0.4556 1.7914   -0.2625 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4585 1.7865   -0.3469 0.4585 1.7865   -0.3469 0.4582 1.7893   -0.2625 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.45 1.79   -0.3469 0.4436 1.7831   -0.2625 0.4436 1.7831   -0.2625 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4436 1.7831   -0.3469 0.4313 1.7822   -0.2625 0.4313 1.7822   -0.2625 0.4436 1.7831 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.4093 1.799   -0.3469 0.4125 1.8   -0.3469 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4093 1.799   -0.3469 0.4157 1.799   -0.3469 0.4171 1.7965   -0.3469 0.4079 1.7965 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.4125 1.8   -0.2625 0.4093 1.799   -0.2625 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4093 1.799   -0.2625 0.4079 1.7965   -0.2625 0.4171 1.7965   -0.2625 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4046 1.7877   -0.2625 0.4204 1.7877   -0.2625 0.4171 1.7965   -0.2625 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4204 1.7877   -0.3469 0.4046 1.7877   -0.3469 0.4079 1.7965   -0.3469 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4046 1.7877   -0.3469 0.4204 1.7877   -0.3469 0.4313 1.7822   -0.3469 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4313 1.7822   -0.2625 0.4204 1.7877   -0.2625 0.4046 1.7877   -0.2625 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4171 1.7965   -0.2625 0.4171 1.7965   -0.2625 0.4204 1.7877   -0.3469 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4204 1.7877   -0.2625 0.4204 1.7877   -0.2625 0.4313 1.7822   -0.3469 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4093 1.799   -0.3469 0.4093 1.799   -0.3469 0.4079 1.7965   -0.2625 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4125 1.8   -0.3469 0.4125 1.8   -0.3469 0.4093 1.799   -0.2625 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4157 1.799   -0.3469 0.4157 1.799   -0.3469 0.4125 1.8   -0.2625 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.4171 1.7965   -0.3469 0.4171 1.7965   -0.3469 0.4157 1.799   -0.2625 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4079 1.7965   -0.3469 0.4046 1.7877   -0.2625 0.4046 1.7877   -0.2625 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.4046 1.7877   -0.3469 0.3937 1.7822   -0.2625 0.3937 1.7822   -0.2625 0.4046 1.7877 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.3668 1.7893   -0.3469 0.3694 1.7914   -0.3469 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3668 1.7893   -0.3469 0.3728 1.7917   -0.3469 0.375 1.79   -0.3469 0.3665 1.7865 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.3694 1.7914   -0.2625 0.3668 1.7893   -0.2625 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3668 1.7893   -0.2625 0.3665 1.7865   -0.2625 0.375 1.79   -0.2625 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3669 1.7771   -0.2625 0.3814 1.7831   -0.2625 0.375 1.79   -0.2625 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3814 1.7831   -0.3469 0.3669 1.7771   -0.3469 0.3665 1.7865   -0.3469 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3669 1.7771   -0.3469 0.3814 1.7831   -0.3469 0.3937 1.7822   -0.3469 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3937 1.7822   -0.2625 0.3814 1.7831   -0.2625 0.3669 1.7771   -0.2625 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.375 1.79   -0.2625 0.375 1.79   -0.2625 0.3814 1.7831   -0.3469 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3814 1.7831   -0.2625 0.3814 1.7831   -0.2625 0.3937 1.7822   -0.3469 0.3937 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3668 1.7893   -0.3469 0.3668 1.7893   -0.3469 0.3665 1.7865   -0.2625 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3694 1.7914   -0.3469 0.3694 1.7914   -0.3469 0.3668 1.7893   -0.2625 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3728 1.7917   -0.3469 0.3728 1.7917   -0.3469 0.3694 1.7914   -0.2625 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.375 1.79   -0.3469 0.375 1.79   -0.3469 0.3728 1.7917   -0.2625 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3665 1.7865   -0.3469 0.3669 1.7771   -0.2625 0.3669 1.7771   -0.2625 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3669 1.7771   -0.3469 0.3589 1.7678   -0.2625 0.3589 1.7678   -0.2625 0.3669 1.7771 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.3314 1.764   -0.3469 0.333 1.767   -0.3469 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3314 1.764   -0.3469 0.336 1.7686   -0.3469 0.3387 1.7678   -0.3469 0.3322 1.7613 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.333 1.767   -0.2625 0.3314 1.764   -0.2625 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3314 1.764   -0.2625 0.3322 1.7613   -0.2625 0.3387 1.7678   -0.2625 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3361 1.7528   -0.2625 0.3472 1.7639   -0.2625 0.3387 1.7678   -0.2625 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3472 1.7639   -0.3469 0.3361 1.7528   -0.3469 0.3322 1.7613   -0.3469 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3361 1.7528   -0.3469 0.3472 1.7639   -0.3469 0.3589 1.7678   -0.3469 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3589 1.7678   -0.2625 0.3472 1.7639   -0.2625 0.3361 1.7528   -0.2625 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3387 1.7678   -0.2625 0.3387 1.7678   -0.2625 0.3472 1.7639   -0.3469 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3472 1.7639   -0.2625 0.3472 1.7639   -0.2625 0.3589 1.7678   -0.3469 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3314 1.764   -0.3469 0.3314 1.764   -0.3469 0.3322 1.7613   -0.2625 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.333 1.767   -0.3469 0.333 1.767   -0.3469 0.3314 1.764   -0.2625 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.336 1.7686   -0.3469 0.336 1.7686   -0.3469 0.333 1.767   -0.2625 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3387 1.7678   -0.3469 0.3387 1.7678   -0.3469 0.336 1.7686   -0.2625 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3322 1.7613   -0.3469 0.3361 1.7528   -0.2625 0.3361 1.7528   -0.2625 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3361 1.7528   -0.3469 0.3322 1.7411   -0.2625 0.3322 1.7411   -0.2625 0.3361 1.7528 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.3083 1.7272   -0.3469 0.3086 1.7306   -0.3469 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3083 1.7272   -0.3469 0.3107 1.7332   -0.3469 0.3135 1.7335   -0.3469 0.31 1.725 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.3086 1.7306   -0.2625 0.3083 1.7272   -0.2625 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3083 1.7272   -0.2625 0.31 1.725   -0.2625 0.3135 1.7335   -0.2625 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3169 1.7186   -0.2625 0.3229 1.7331   -0.2625 0.3135 1.7335   -0.2625 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3229 1.7331   -0.3469 0.3169 1.7186   -0.3469 0.31 1.725   -0.3469 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3169 1.7186   -0.3469 0.3229 1.7331   -0.3469 0.3322 1.7411   -0.3469 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3322 1.7411   -0.2625 0.3229 1.7331   -0.2625 0.3169 1.7186   -0.2625 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3135 1.7335   -0.2625 0.3135 1.7335   -0.2625 0.3229 1.7331   -0.3469 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3229 1.7331   -0.2625 0.3229 1.7331   -0.2625 0.3322 1.7411   -0.3469 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3083 1.7272   -0.3469 0.3083 1.7272   -0.3469 0.31 1.725   -0.2625 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3086 1.7306   -0.3469 0.3086 1.7306   -0.3469 0.3083 1.7272   -0.2625 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3107 1.7332   -0.3469 0.3107 1.7332   -0.3469 0.3086 1.7306   -0.2625 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3135 1.7335   -0.3469 0.3135 1.7335   -0.3469 0.3107 1.7332   -0.2625 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.31 1.725   -0.3469 0.3169 1.7186   -0.2625 0.3169 1.7186   -0.2625 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3169 1.7186   -0.3469 0.3178 1.7063   -0.2625 0.3178 1.7063   -0.2625 0.3169 1.7186 LAYER griffinurleg
+TRI ld_color_2 -0.3469 0.301 1.6843   -0.3469 0.3 1.6875   -0.3469 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.301 1.6843   -0.3469 0.301 1.6907   -0.3469 0.3035 1.6921   -0.3469 0.3035 1.6829 LAYER griffinurleg
+TRI ld_color_2 -0.2625 0.3 1.6875   -0.2625 0.301 1.6843   -0.2625 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.301 1.6843   -0.2625 0.3035 1.6829   -0.2625 0.3035 1.6921   -0.2625 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3123 1.6796   -0.2625 0.3123 1.6954   -0.2625 0.3035 1.6921   -0.2625 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3123 1.6954   -0.3469 0.3123 1.6796   -0.3469 0.3035 1.6829   -0.3469 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3123 1.6796   -0.3469 0.3123 1.6954   -0.3469 0.3178 1.7063   -0.3469 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3178 1.7063   -0.2625 0.3123 1.6954   -0.2625 0.3123 1.6796   -0.2625 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3035 1.6921   -0.2625 0.3035 1.6921   -0.2625 0.3123 1.6954   -0.3469 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3123 1.6954   -0.2625 0.3123 1.6954   -0.2625 0.3178 1.7063   -0.3469 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.301 1.6843   -0.3469 0.301 1.6843   -0.3469 0.3035 1.6829   -0.2625 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3 1.6875   -0.3469 0.3 1.6875   -0.3469 0.301 1.6843   -0.2625 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.301 1.6907   -0.3469 0.301 1.6907   -0.3469 0.3 1.6875   -0.2625 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3035 1.6921   -0.3469 0.3035 1.6921   -0.3469 0.301 1.6907   -0.2625 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3035 1.6829   -0.3469 0.3123 1.6796   -0.2625 0.3123 1.6796   -0.2625 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3123 1.6796   -0.3469 0.3178 1.6687   -0.2625 0.3178 1.6687   -0.2625 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.3 1.6125   -0.3469 0.3 1.5   -0.2625 0.3 1.5   -0.2625 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.3469 0.525 1.6125   -0.3469 0.525 1.5   -0.3469 0.3 1.5   -0.3469 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.525 1.6125   -0.2625 0.525 1.5   -0.3469 0.525 1.5   -0.3469 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.2625 0.3 1.6125   -0.2625 0.3 1.5   -0.2625 0.525 1.5   -0.2625 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.3563 1.6875   -0.1125 0.3375 1.6875   -0.1125 0.3432 1.7162   -0.1313 0.3605 1.709 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.3605 1.709   -0.1125 0.3432 1.7162   -0.1125 0.3595 1.7405   -0.1313 0.3727 1.7273 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.3727 1.7273   -0.1125 0.3595 1.7405   -0.1125 0.3838 1.7568   -0.1313 0.391 1.7395 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.391 1.7395   -0.1125 0.3838 1.7568   -0.1125 0.4125 1.7625   -0.1313 0.4125 1.7438 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4125 1.7438   -0.1125 0.4125 1.7625   -0.1125 0.4412 1.7568   -0.1313 0.434 1.7395 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.434 1.7395   -0.1125 0.4412 1.7568   -0.1125 0.4655 1.7405   -0.1313 0.4523 1.7273 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4523 1.7273   -0.1125 0.4655 1.7405   -0.1125 0.4818 1.7162   -0.1313 0.4645 1.709 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4645 1.709   -0.1125 0.4818 1.7162   -0.1125 0.4875 1.6875   -0.1313 0.4688 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4688 1.6875   -0.1125 0.4875 1.6875   -0.1125 0.4818 1.6588   -0.1313 0.4645 1.666 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4645 1.666   -0.1125 0.4818 1.6588   -0.1125 0.4655 1.6345   -0.1313 0.4523 1.6477 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4523 1.6477   -0.1125 0.4655 1.6345   -0.1125 0.4412 1.6182   -0.1313 0.434 1.6355 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.434 1.6355   -0.1125 0.4412 1.6182   -0.1125 0.4125 1.6125   -0.1313 0.4125 1.6313 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.4125 1.6313   -0.1125 0.4125 1.6125   -0.1125 0.3838 1.6182   -0.1313 0.391 1.6355 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.391 1.6355   -0.1125 0.3838 1.6182   -0.1125 0.3595 1.6345   -0.1313 0.3727 1.6477 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.3727 1.6477   -0.1125 0.3595 1.6345   -0.1125 0.3432 1.6588   -0.1313 0.3605 1.666 LAYER griffinurleg
+QUAD ld_color_2 -0.1313 0.3605 1.666   -0.1125 0.3432 1.6588   -0.1125 0.3375 1.6875   -0.1313 0.3563 1.6875 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.3563 1.6875   -0.1313 0.3605 1.709 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.3605 1.709   -0.1313 0.3727 1.7273 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.3727 1.7273   -0.1313 0.391 1.7395 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.391 1.7395   -0.1313 0.4125 1.7438 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4125 1.7438   -0.1313 0.434 1.7395 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.434 1.7395   -0.1313 0.4523 1.7273 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4523 1.7273   -0.1313 0.4645 1.709 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4645 1.709   -0.1313 0.4688 1.6875 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4688 1.6875   -0.1313 0.4645 1.666 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4645 1.666   -0.1313 0.4523 1.6477 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4523 1.6477   -0.1313 0.434 1.6355 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.434 1.6355   -0.1313 0.4125 1.6313 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.4125 1.6313   -0.1313 0.391 1.6355 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.391 1.6355   -0.1313 0.3727 1.6477 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.3727 1.6477   -0.1313 0.3605 1.666 LAYER griffinurleg
+TRI ld_color_2 -0.1313 0.4125 1.6875   -0.1313 0.3605 1.666   -0.1313 0.3563 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3 1.6463   -0.1125 0.3 1.6125   -0.0281 0.3 1.6125   -0.0281 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.525 1.6463   -0.1125 0.525 1.6125   -0.1125 0.3 1.6125   -0.1125 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.525 1.6463   -0.0281 0.525 1.6125   -0.1125 0.525 1.6125   -0.1125 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3 1.6463   -0.0281 0.3 1.6125   -0.0281 0.525 1.6125   -0.0281 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.31 1.65   -0.0281 0.515 1.65   -0.0281 0.5081 1.6564   -0.0281 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3 1.6463   -0.0281 0.525 1.6463   -0.0281 0.515 1.65   -0.0281 0.31 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3178 1.6687   -0.0281 0.3169 1.6564   -0.0281 0.5081 1.6564   -0.0281 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3178 1.7063   -0.0281 0.3178 1.6687   -0.0281 0.5072 1.6687   -0.0281 0.5072 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3322 1.7411   -0.0281 0.3178 1.7063   -0.0281 0.5072 1.7063   -0.0281 0.4928 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3589 1.7678   -0.0281 0.3322 1.7411   -0.0281 0.4928 1.7411   -0.0281 0.4661 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3937 1.7822   -0.0281 0.3589 1.7678   -0.0281 0.4661 1.7678   -0.0281 0.4313 1.7822 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.31 1.65   -0.1125 0.515 1.65   -0.1125 0.525 1.6463   -0.1125 0.3 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.515 1.65   -0.1125 0.31 1.65   -0.1125 0.3169 1.6564   -0.1125 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3178 1.6687   -0.1125 0.3178 1.7063   -0.1125 0.5072 1.7063   -0.1125 0.5072 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5072 1.6687   -0.1125 0.5081 1.6564   -0.1125 0.3169 1.6564   -0.1125 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3322 1.7411   -0.1125 0.4928 1.7411   -0.1125 0.5072 1.7063   -0.1125 0.3178 1.7063 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3589 1.7678   -0.1125 0.4661 1.7678   -0.1125 0.4928 1.7411   -0.1125 0.3322 1.7411 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3937 1.7822   -0.1125 0.4313 1.7822   -0.1125 0.4661 1.7678   -0.1125 0.3589 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.515 1.65   -0.1125 0.5081 1.6564   -0.0281 0.5081 1.6564   -0.0281 0.515 1.65 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5081 1.6564   -0.1125 0.5072 1.6687   -0.0281 0.5072 1.6687   -0.0281 0.5081 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.515 1.65   -0.0281 0.515 1.65   -0.0281 0.525 1.6463   -0.1125 0.525 1.6463 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.31 1.65   -0.0281 0.31 1.65   -0.0281 0.3169 1.6564   -0.1125 0.3169 1.6564 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3169 1.6564   -0.0281 0.3169 1.6564   -0.0281 0.3178 1.6687   -0.1125 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.31 1.65   -0.1125 0.3 1.6463   -0.0281 0.3 1.6463   -0.0281 0.31 1.65 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.524 1.6907   -0.0281 0.524 1.6843   -0.0281 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.524 1.6907   -0.0281 0.5215 1.6921   -0.0281 0.5215 1.6829   -0.0281 0.524 1.6843 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.525 1.6875   -0.1125 0.524 1.6843   -0.1125 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.524 1.6907   -0.1125 0.524 1.6843   -0.1125 0.5215 1.6829   -0.1125 0.5215 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5127 1.6954   -0.1125 0.5215 1.6921   -0.1125 0.5215 1.6829   -0.1125 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5127 1.6796   -0.0281 0.5215 1.6829   -0.0281 0.5215 1.6921   -0.0281 0.5127 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5127 1.6954   -0.0281 0.5072 1.7063   -0.0281 0.5072 1.6687   -0.0281 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5072 1.6687   -0.1125 0.5072 1.7063   -0.1125 0.5127 1.6954   -0.1125 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5215 1.6829   -0.0281 0.5127 1.6796   -0.1125 0.5127 1.6796   -0.1125 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5127 1.6796   -0.0281 0.5072 1.6687   -0.1125 0.5072 1.6687   -0.1125 0.5127 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.524 1.6907   -0.1125 0.5215 1.6921   -0.0281 0.5215 1.6921   -0.0281 0.524 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.525 1.6875   -0.1125 0.524 1.6907   -0.0281 0.524 1.6907   -0.0281 0.525 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.524 1.6843   -0.1125 0.525 1.6875   -0.0281 0.525 1.6875   -0.0281 0.524 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5215 1.6829   -0.1125 0.524 1.6843   -0.0281 0.524 1.6843   -0.0281 0.5215 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5215 1.6921   -0.1125 0.5215 1.6921   -0.1125 0.5127 1.6954   -0.0281 0.5127 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5127 1.6954   -0.1125 0.5127 1.6954   -0.1125 0.5072 1.7063   -0.0281 0.5072 1.7063 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.5143 1.7332   -0.0281 0.5167 1.7272   -0.0281 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5143 1.7332   -0.0281 0.5115 1.7335   -0.0281 0.515 1.725   -0.0281 0.5167 1.7272 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.5164 1.7306   -0.1125 0.5167 1.7272   -0.1125 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5143 1.7332   -0.1125 0.5167 1.7272   -0.1125 0.515 1.725   -0.1125 0.5115 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5021 1.7331   -0.1125 0.5115 1.7335   -0.1125 0.515 1.725   -0.1125 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5081 1.7186   -0.0281 0.515 1.725   -0.0281 0.5115 1.7335   -0.0281 0.5021 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5021 1.7331   -0.0281 0.4928 1.7411   -0.0281 0.5072 1.7063   -0.0281 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5072 1.7063   -0.1125 0.4928 1.7411   -0.1125 0.5021 1.7331   -0.1125 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.515 1.725   -0.0281 0.5081 1.7186   -0.1125 0.5081 1.7186   -0.1125 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5081 1.7186   -0.0281 0.5072 1.7063   -0.1125 0.5072 1.7063   -0.1125 0.5081 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5143 1.7332   -0.1125 0.5115 1.7335   -0.0281 0.5115 1.7335   -0.0281 0.5143 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5164 1.7306   -0.1125 0.5143 1.7332   -0.0281 0.5143 1.7332   -0.0281 0.5164 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.5167 1.7272   -0.1125 0.5164 1.7306   -0.0281 0.5164 1.7306   -0.0281 0.5167 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.515 1.725   -0.1125 0.5167 1.7272   -0.0281 0.5167 1.7272   -0.0281 0.515 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5115 1.7335   -0.1125 0.5115 1.7335   -0.1125 0.5021 1.7331   -0.0281 0.5021 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.5021 1.7331   -0.1125 0.5021 1.7331   -0.1125 0.4928 1.7411   -0.0281 0.4928 1.7411 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.489 1.7686   -0.0281 0.4936 1.764   -0.0281 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.489 1.7686   -0.0281 0.4863 1.7678   -0.0281 0.4928 1.7613   -0.0281 0.4936 1.764 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.492 1.767   -0.1125 0.4936 1.764   -0.1125 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.489 1.7686   -0.1125 0.4936 1.764   -0.1125 0.4928 1.7613   -0.1125 0.4863 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4778 1.7639   -0.1125 0.4863 1.7678   -0.1125 0.4928 1.7613   -0.1125 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4889 1.7528   -0.0281 0.4928 1.7613   -0.0281 0.4863 1.7678   -0.0281 0.4778 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4778 1.7639   -0.0281 0.4661 1.7678   -0.0281 0.4928 1.7411   -0.0281 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4928 1.7411   -0.1125 0.4661 1.7678   -0.1125 0.4778 1.7639   -0.1125 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4928 1.7613   -0.0281 0.4889 1.7528   -0.1125 0.4889 1.7528   -0.1125 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4889 1.7528   -0.0281 0.4928 1.7411   -0.1125 0.4928 1.7411   -0.1125 0.4889 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.489 1.7686   -0.1125 0.4863 1.7678   -0.0281 0.4863 1.7678   -0.0281 0.489 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.492 1.767   -0.1125 0.489 1.7686   -0.0281 0.489 1.7686   -0.0281 0.492 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4936 1.764   -0.1125 0.492 1.767   -0.0281 0.492 1.767   -0.0281 0.4936 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4928 1.7613   -0.1125 0.4936 1.764   -0.0281 0.4936 1.764   -0.0281 0.4928 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4863 1.7678   -0.1125 0.4863 1.7678   -0.1125 0.4778 1.7639   -0.0281 0.4778 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4778 1.7639   -0.1125 0.4778 1.7639   -0.1125 0.4661 1.7678   -0.0281 0.4661 1.7678 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.4522 1.7917   -0.0281 0.4582 1.7893   -0.0281 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4522 1.7917   -0.0281 0.45 1.79   -0.0281 0.4585 1.7865   -0.0281 0.4582 1.7893 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.4556 1.7914   -0.1125 0.4582 1.7893   -0.1125 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4522 1.7917   -0.1125 0.4582 1.7893   -0.1125 0.4585 1.7865   -0.1125 0.45 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4436 1.7831   -0.1125 0.45 1.79   -0.1125 0.4585 1.7865   -0.1125 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4581 1.7771   -0.0281 0.4585 1.7865   -0.0281 0.45 1.79   -0.0281 0.4436 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4436 1.7831   -0.0281 0.4313 1.7822   -0.0281 0.4661 1.7678   -0.0281 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4661 1.7678   -0.1125 0.4313 1.7822   -0.1125 0.4436 1.7831   -0.1125 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4585 1.7865   -0.0281 0.4581 1.7771   -0.1125 0.4581 1.7771   -0.1125 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4581 1.7771   -0.0281 0.4661 1.7678   -0.1125 0.4661 1.7678   -0.1125 0.4581 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4522 1.7917   -0.1125 0.45 1.79   -0.0281 0.45 1.79   -0.0281 0.4522 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4556 1.7914   -0.1125 0.4522 1.7917   -0.0281 0.4522 1.7917   -0.0281 0.4556 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4582 1.7893   -0.1125 0.4556 1.7914   -0.0281 0.4556 1.7914   -0.0281 0.4582 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4585 1.7865   -0.1125 0.4582 1.7893   -0.0281 0.4582 1.7893   -0.0281 0.4585 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.45 1.79   -0.1125 0.45 1.79   -0.1125 0.4436 1.7831   -0.0281 0.4436 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4436 1.7831   -0.1125 0.4436 1.7831   -0.1125 0.4313 1.7822   -0.0281 0.4313 1.7822 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.4093 1.799   -0.0281 0.4157 1.799   -0.0281 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4093 1.799   -0.0281 0.4079 1.7965   -0.0281 0.4171 1.7965   -0.0281 0.4157 1.799 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.4125 1.8   -0.1125 0.4157 1.799   -0.1125 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4093 1.799   -0.1125 0.4157 1.799   -0.1125 0.4171 1.7965   -0.1125 0.4079 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4046 1.7877   -0.1125 0.4079 1.7965   -0.1125 0.4171 1.7965   -0.1125 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4204 1.7877   -0.0281 0.4171 1.7965   -0.0281 0.4079 1.7965   -0.0281 0.4046 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4046 1.7877   -0.0281 0.3937 1.7822   -0.0281 0.4313 1.7822   -0.0281 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4313 1.7822   -0.1125 0.3937 1.7822   -0.1125 0.4046 1.7877   -0.1125 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4171 1.7965   -0.0281 0.4204 1.7877   -0.1125 0.4204 1.7877   -0.1125 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4204 1.7877   -0.0281 0.4313 1.7822   -0.1125 0.4313 1.7822   -0.1125 0.4204 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4093 1.799   -0.1125 0.4079 1.7965   -0.0281 0.4079 1.7965   -0.0281 0.4093 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4125 1.8   -0.1125 0.4093 1.799   -0.0281 0.4093 1.799   -0.0281 0.4125 1.8 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4157 1.799   -0.1125 0.4125 1.8   -0.0281 0.4125 1.8   -0.0281 0.4157 1.799 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.4171 1.7965   -0.1125 0.4157 1.799   -0.0281 0.4157 1.799   -0.0281 0.4171 1.7965 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4079 1.7965   -0.1125 0.4079 1.7965   -0.1125 0.4046 1.7877   -0.0281 0.4046 1.7877 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.4046 1.7877   -0.1125 0.4046 1.7877   -0.1125 0.3937 1.7822   -0.0281 0.3937 1.7822 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.3668 1.7893   -0.0281 0.3728 1.7917   -0.0281 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3668 1.7893   -0.0281 0.3665 1.7865   -0.0281 0.375 1.79   -0.0281 0.3728 1.7917 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.3694 1.7914   -0.1125 0.3728 1.7917   -0.1125 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3668 1.7893   -0.1125 0.3728 1.7917   -0.1125 0.375 1.79   -0.1125 0.3665 1.7865 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3669 1.7771   -0.1125 0.3665 1.7865   -0.1125 0.375 1.79   -0.1125 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3814 1.7831   -0.0281 0.375 1.79   -0.0281 0.3665 1.7865   -0.0281 0.3669 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3669 1.7771   -0.0281 0.3589 1.7678   -0.0281 0.3937 1.7822   -0.0281 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3937 1.7822   -0.1125 0.3589 1.7678   -0.1125 0.3669 1.7771   -0.1125 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.375 1.79   -0.0281 0.3814 1.7831   -0.1125 0.3814 1.7831   -0.1125 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3814 1.7831   -0.0281 0.3937 1.7822   -0.1125 0.3937 1.7822   -0.1125 0.3814 1.7831 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3668 1.7893   -0.1125 0.3665 1.7865   -0.0281 0.3665 1.7865   -0.0281 0.3668 1.7893 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3694 1.7914   -0.1125 0.3668 1.7893   -0.0281 0.3668 1.7893   -0.0281 0.3694 1.7914 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3728 1.7917   -0.1125 0.3694 1.7914   -0.0281 0.3694 1.7914   -0.0281 0.3728 1.7917 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.375 1.79   -0.1125 0.3728 1.7917   -0.0281 0.3728 1.7917   -0.0281 0.375 1.79 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3665 1.7865   -0.1125 0.3665 1.7865   -0.1125 0.3669 1.7771   -0.0281 0.3669 1.7771 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3669 1.7771   -0.1125 0.3669 1.7771   -0.1125 0.3589 1.7678   -0.0281 0.3589 1.7678 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.3314 1.764   -0.0281 0.336 1.7686   -0.0281 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3314 1.764   -0.0281 0.3322 1.7613   -0.0281 0.3387 1.7678   -0.0281 0.336 1.7686 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.333 1.767   -0.1125 0.336 1.7686   -0.1125 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3314 1.764   -0.1125 0.336 1.7686   -0.1125 0.3387 1.7678   -0.1125 0.3322 1.7613 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3361 1.7528   -0.1125 0.3322 1.7613   -0.1125 0.3387 1.7678   -0.1125 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3472 1.7639   -0.0281 0.3387 1.7678   -0.0281 0.3322 1.7613   -0.0281 0.3361 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3361 1.7528   -0.0281 0.3322 1.7411   -0.0281 0.3589 1.7678   -0.0281 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3589 1.7678   -0.1125 0.3322 1.7411   -0.1125 0.3361 1.7528   -0.1125 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3387 1.7678   -0.0281 0.3472 1.7639   -0.1125 0.3472 1.7639   -0.1125 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3472 1.7639   -0.0281 0.3589 1.7678   -0.1125 0.3589 1.7678   -0.1125 0.3472 1.7639 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3314 1.764   -0.1125 0.3322 1.7613   -0.0281 0.3322 1.7613   -0.0281 0.3314 1.764 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.333 1.767   -0.1125 0.3314 1.764   -0.0281 0.3314 1.764   -0.0281 0.333 1.767 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.336 1.7686   -0.1125 0.333 1.767   -0.0281 0.333 1.767   -0.0281 0.336 1.7686 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3387 1.7678   -0.1125 0.336 1.7686   -0.0281 0.336 1.7686   -0.0281 0.3387 1.7678 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3322 1.7613   -0.1125 0.3322 1.7613   -0.1125 0.3361 1.7528   -0.0281 0.3361 1.7528 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3361 1.7528   -0.1125 0.3361 1.7528   -0.1125 0.3322 1.7411   -0.0281 0.3322 1.7411 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.3083 1.7272   -0.0281 0.3107 1.7332   -0.0281 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3083 1.7272   -0.0281 0.31 1.725   -0.0281 0.3135 1.7335   -0.0281 0.3107 1.7332 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.3086 1.7306   -0.1125 0.3107 1.7332   -0.1125 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3083 1.7272   -0.1125 0.3107 1.7332   -0.1125 0.3135 1.7335   -0.1125 0.31 1.725 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3169 1.7186   -0.1125 0.31 1.725   -0.1125 0.3135 1.7335   -0.1125 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3229 1.7331   -0.0281 0.3135 1.7335   -0.0281 0.31 1.725   -0.0281 0.3169 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3169 1.7186   -0.0281 0.3178 1.7063   -0.0281 0.3322 1.7411   -0.0281 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3322 1.7411   -0.1125 0.3178 1.7063   -0.1125 0.3169 1.7186   -0.1125 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3135 1.7335   -0.0281 0.3229 1.7331   -0.1125 0.3229 1.7331   -0.1125 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3229 1.7331   -0.0281 0.3322 1.7411   -0.1125 0.3322 1.7411   -0.1125 0.3229 1.7331 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3083 1.7272   -0.1125 0.31 1.725   -0.0281 0.31 1.725   -0.0281 0.3083 1.7272 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3086 1.7306   -0.1125 0.3083 1.7272   -0.0281 0.3083 1.7272   -0.0281 0.3086 1.7306 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3107 1.7332   -0.1125 0.3086 1.7306   -0.0281 0.3086 1.7306   -0.0281 0.3107 1.7332 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3135 1.7335   -0.1125 0.3107 1.7332   -0.0281 0.3107 1.7332   -0.0281 0.3135 1.7335 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.31 1.725   -0.1125 0.31 1.725   -0.1125 0.3169 1.7186   -0.0281 0.3169 1.7186 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3169 1.7186   -0.1125 0.3169 1.7186   -0.1125 0.3178 1.7063   -0.0281 0.3178 1.7063 LAYER griffinurleg
+TRI ld_color_2 -0.0281 0.301 1.6843   -0.0281 0.301 1.6907   -0.0281 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.301 1.6843   -0.0281 0.3035 1.6829   -0.0281 0.3035 1.6921   -0.0281 0.301 1.6907 LAYER griffinurleg
+TRI ld_color_2 -0.1125 0.3 1.6875   -0.1125 0.301 1.6907   -0.1125 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.301 1.6843   -0.1125 0.301 1.6907   -0.1125 0.3035 1.6921   -0.1125 0.3035 1.6829 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3123 1.6796   -0.1125 0.3035 1.6829   -0.1125 0.3035 1.6921   -0.1125 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3123 1.6954   -0.0281 0.3035 1.6921   -0.0281 0.3035 1.6829   -0.0281 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3123 1.6796   -0.0281 0.3178 1.6687   -0.0281 0.3178 1.7063   -0.0281 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3178 1.7063   -0.1125 0.3178 1.6687   -0.1125 0.3123 1.6796   -0.1125 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3035 1.6921   -0.0281 0.3123 1.6954   -0.1125 0.3123 1.6954   -0.1125 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3123 1.6954   -0.0281 0.3178 1.7063   -0.1125 0.3178 1.7063   -0.1125 0.3123 1.6954 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.301 1.6843   -0.1125 0.3035 1.6829   -0.0281 0.3035 1.6829   -0.0281 0.301 1.6843 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3 1.6875   -0.1125 0.301 1.6843   -0.0281 0.301 1.6843   -0.0281 0.3 1.6875 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.301 1.6907   -0.1125 0.3 1.6875   -0.0281 0.3 1.6875   -0.0281 0.301 1.6907 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3035 1.6921   -0.1125 0.301 1.6907   -0.0281 0.301 1.6907   -0.0281 0.3035 1.6921 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3035 1.6829   -0.1125 0.3035 1.6829   -0.1125 0.3123 1.6796   -0.0281 0.3123 1.6796 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3123 1.6796   -0.1125 0.3123 1.6796   -0.1125 0.3178 1.6687   -0.0281 0.3178 1.6687 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.3 1.6125   -0.1125 0.3 1.5   -0.0281 0.3 1.5   -0.0281 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.1125 0.525 1.6125   -0.1125 0.525 1.5   -0.1125 0.3 1.5   -0.1125 0.3 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.525 1.6125   -0.0281 0.525 1.5   -0.1125 0.525 1.5   -0.1125 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.0281 0.3 1.6125   -0.0281 0.3 1.5   -0.0281 0.525 1.5   -0.0281 0.525 1.6125 LAYER griffinurleg
+QUAD ld_color_2 -0.075 0.525 0.825   -0.075 0.525 1.425   -0.3 0.525 1.425   -0.3 0.525 0.825 LAYER griffinurleg
+QUAD ld_color_2 -0.3 0.525 0.825   -0.3 0.525 1.425   -0.3 0.15 1.425   -0.3 0.15 0.825 LAYER griffinurleg
+QUAD ld_color_2 -0.075 0.525 1.425   -0.075 0.525 0.825   -0.075 0.15 0.825   -0.075 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 -0.075 0.525 0.825   -0.3 0.525 0.825   -0.3 0.15 0.825   -0.075 0.15 0.825 LAYER griffinurleg
+QUAD ld_color_2 -0.375 0.15 0.75   -0.3 0.15 0.825   -0.3 0.15 1.425   -0.375 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 0 0.15 0.75   -0.075 0.15 0.825   -0.3 0.15 0.825   -0.375 0.15 0.75 LAYER griffinurleg
+QUAD ld_color_2 0 0.15 1.425   -0.075 0.15 1.425   -0.075 0.15 0.825   0 0.15 0.75 LAYER griffinurleg
+QUAD ld_color_2 -0.075 0.15 1.425   0 0.15 1.425   0 0.1688 1.4438   -0.075 0.1688 1.4438 LAYER griffinurleg
+QUAD ld_color_2 -0.375 0.225 1.5   -0.375 0.1688 1.4438   0 0.1688 1.4438   0 0.225 1.5 LAYER griffinurleg
+QUAD ld_color_2 -0.375 0.15 1.425   -0.3 0.15 1.425   -0.3 0.1688 1.4438   -0.375 0.1688 1.4438 LAYER griffinurleg
+QUAD ld_color_2 -0.3 0.1688 1.4438   -0.3 0.1688 1.425   -0.075 0.1688 1.425   -0.075 0.1688 1.4438 LAYER griffinurleg
+TRI ld_color_2 -0.075 0.1688 1.425   -0.075 0.15 1.425   -0.075 0.1688 1.4438 LAYER griffinurleg
+TRI ld_color_2 -0.3 0.1688 1.425   -0.3 0.1688 1.4438   -0.3 0.15 1.425 LAYER griffinurleg
+QUAD ld_color_2 -0.3 0.525 1.425   -0.075 0.525 1.425   -0.075 0.1688 1.425   -0.3 0.1688 1.425 LAYER griffinurleg
+QUAD ld_color_2 0 0.6 0.75   -0.375 0.6 0.75   -0.375 0.6 1.425   0 0.6 1.425 LAYER griffinurleg
+QUAD ld_color_2 -0.375 0.6 0.75   -0.375 0.15 0.75   -0.375 0.15 1.425   -0.375 0.6 1.425 LAYER griffinurleg
+QUAD ld_color_2 0 0.6 1.425   0 0.15 1.425   0 0.15 0.75   0 0.6 0.75 LAYER griffinurleg
+QUAD ld_color_2 0 0.6 0.75   0 0.15 0.75   -0.375 0.15 0.75   -0.375 0.6 0.75 LAYER griffinurleg
+TRI ld_color_2 0 0.225 1.5   0 0.15 1.425   0 0.225 1.425 LAYER griffinurleg
+TRI ld_color_2 -0.375 0.225 1.5   -0.375 0.225 1.425   -0.375 0.15 1.425 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.45 -0.825   0.675 0.45 -1.05   0.75 0.45 -1.125   0.75 0.45 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.45 -0.825   0.675 0.45 -0.825   0.75 0.45 -0.75   0.375 0.45 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.45 -1.05   0.45 0.45 -0.825   0.375 0.45 -0.75   0.375 0.45 -1.125 LAYER griffinurleg
+TRI ld_light_gray 0.75 0.45 -1.125   0.675 0.45 -1.05   0.6516 0.45 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.45 -1.05   0.4734 0.45 -1.125   0.6516 0.45 -1.125   0.675 0.45 -1.05 LAYER griffinurleg
+TRI ld_light_gray 0.4734 0.45 -1.125   0.45 0.45 -1.05   0.375 0.45 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.525 -1.05   0.675 0.525 -1.05   0.675 0.525 -0.825   0.45 0.525 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.525 -1.05   0.45 0.45 -1.05   0.675 0.45 -1.05   0.675 0.525 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.525 -0.825   0.45 0.45 -0.825   0.45 0.45 -1.05   0.45 0.525 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.525 -0.825   0.675 0.45 -0.825   0.45 0.45 -0.825   0.45 0.525 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.525 -1.05   0.675 0.45 -1.05   0.675 0.45 -0.825   0.675 0.525 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.6 -0.75   0.375 0.6 -0.75   0.375 0.45 -0.75   0.75 0.45 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0.6 -0.75   0.375 0.6 -1.125   0.375 0.45 -1.125   0.375 0.45 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.45 -0.75   0.75 0.45 -1.125   0.75 0.6 -1.125   0.75 0.6 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.75 0.6 -0.75   0.75 0.6 -1.125   0.6516 0.6 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.6 -0.75   0.6516 0.6 -1.125   0.4734 0.6 -1.125   0.375 0.6 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.375 0.6 -0.75   0.4734 0.6 -1.125   0.375 0.6 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.6 -1.125   0.75 0.6 -1.125   0.75 0.45 -1.125   0.6516 0.45 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.45 -1.1813   0.6516 0.45 -1.125   0.4734 0.45 -1.125   0.4734 0.45 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.6 -1.1813   0.6516 0.6 -1.125   0.6516 0.45 -1.125   0.6516 0.45 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.6 -1.1813   0.4734 0.6 -1.125   0.6516 0.6 -1.125   0.6516 0.6 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.45 -1.1813   0.4734 0.45 -1.125   0.4734 0.6 -1.125   0.4734 0.6 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.6 -1.1813   0.6516 0.45 -1.1813   0.6638 0.45 -1.2094   0.6638 0.6 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6638 0.6 -1.2094   0.6638 0.45 -1.2094   0.6844 0.45 -1.2375   0.6844 0.6 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0.6 -1.2375   0.6844 0.45 -1.2375   0.6975 0.45 -1.2656   0.6975 0.6 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6975 0.6 -1.2656   0.6975 0.45 -1.2656   0.7047 0.45 -1.2938   0.7047 0.6 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.7047 0.6 -1.3875   0.7047 0.6 -1.2938   0.7047 0.45 -1.2938   0.7047 0.45 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.6 -1.3875   0.7047 0.6 -1.3875   0.7047 0.45 -1.3875   0.6318 0.45 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.6 -1.3412   0.6318 0.6 -1.3875   0.6318 0.45 -1.3875   0.6318 0.45 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.6 -1.3412   0.6318 0.45 -1.3412   0.6375 0.45 -1.3125   0.6375 0.6 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.6 -1.2375   0.6516 0.6 -1.1813   0.6638 0.6 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.6 -1.2375   0.6638 0.6 -1.2094   0.6844 0.6 -1.2375   0.6975 0.6 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.6 -1.3125   0.6375 0.6 -1.2375   0.6975 0.6 -1.2656   0.7047 0.6 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.6 -1.3412   0.6375 0.6 -1.3125   0.7047 0.6 -1.2938   0.7047 0.6 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0.6 -1.3875   0.6318 0.6 -1.3875   0.6318 0.6 -1.3412 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.45 -1.2375   0.6638 0.45 -1.2094   0.6516 0.45 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0.45 -1.2375   0.6638 0.45 -1.2094   0.6375 0.45 -1.2375   0.6975 0.45 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.45 -1.3125   0.7047 0.45 -1.2938   0.6975 0.45 -1.2656   0.6375 0.45 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.45 -1.3412   0.7047 0.45 -1.3875   0.7047 0.45 -1.2938   0.6375 0.45 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0.45 -1.3875   0.6318 0.45 -1.3412   0.6318 0.45 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.45 -1.1813   0.4734 0.6 -1.1813   0.4613 0.6 -1.2094   0.4613 0.45 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4613 0.45 -1.2094   0.4613 0.6 -1.2094   0.4406 0.6 -1.2375   0.4406 0.45 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0.45 -1.2375   0.4406 0.6 -1.2375   0.4275 0.6 -1.2656   0.4275 0.45 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4275 0.45 -1.2656   0.4275 0.6 -1.2656   0.4203 0.6 -1.2938   0.4203 0.45 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4203 0.45 -1.3875   0.4203 0.45 -1.2938   0.4203 0.6 -1.2938   0.4203 0.6 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.45 -1.3875   0.4203 0.45 -1.3875   0.4203 0.6 -1.3875   0.4932 0.6 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.45 -1.3412   0.4932 0.45 -1.3875   0.4932 0.6 -1.3875   0.4932 0.6 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.45 -1.3412   0.4932 0.6 -1.3412   0.4875 0.6 -1.3125   0.4875 0.45 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.6 -1.2375   0.4613 0.6 -1.2094   0.4734 0.6 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0.6 -1.2375   0.4613 0.6 -1.2094   0.4875 0.6 -1.2375   0.4275 0.6 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.6 -1.3125   0.4203 0.6 -1.2938   0.4275 0.6 -1.2656   0.4875 0.6 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.6 -1.3412   0.4203 0.6 -1.3875   0.4203 0.6 -1.2938   0.4875 0.6 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0.6 -1.3875   0.4932 0.6 -1.3412   0.4932 0.6 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.45 -1.2375   0.4734 0.45 -1.1813   0.4613 0.45 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.45 -1.2375   0.4613 0.45 -1.2094   0.4406 0.45 -1.2375   0.4275 0.45 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.45 -1.3125   0.4875 0.45 -1.2375   0.4275 0.45 -1.2656   0.4203 0.45 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.45 -1.3412   0.4875 0.45 -1.3125   0.4203 0.45 -1.2938   0.4203 0.45 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0.45 -1.3875   0.4932 0.45 -1.3875   0.4932 0.45 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.45 -1.2838   0.6318 0.6 -1.2838   0.6375 0.6 -1.3125   0.6375 0.45 -1.3125 LAYER griffinurleg
+QUAD ld_light_gray 0.6155 0.45 -1.2595   0.6155 0.6 -1.2595   0.6318 0.6 -1.2838   0.6318 0.45 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.5912 0.45 -1.2432   0.5912 0.6 -1.2432   0.6155 0.6 -1.2595   0.6155 0.45 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.5625 0.45 -1.2375   0.5625 0.6 -1.2375   0.5912 0.6 -1.2432   0.5912 0.45 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.5338 0.45 -1.2432   0.5338 0.6 -1.2432   0.5625 0.6 -1.2375   0.5625 0.45 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.5095 0.45 -1.2595   0.5095 0.6 -1.2595   0.5338 0.6 -1.2432   0.5338 0.45 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.45 -1.2838   0.4932 0.6 -1.2838   0.5095 0.6 -1.2595   0.5095 0.45 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.45 -1.3125   0.4875 0.6 -1.3125   0.4932 0.6 -1.2838   0.4932 0.45 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0.6 -1.2838   0.6375 0.6 -1.2375   0.6375 0.6 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0.6 -1.2595   0.6375 0.6 -1.2375   0.6318 0.6 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0.6 -1.2432   0.6375 0.6 -1.2375   0.6155 0.6 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0.6 -1.2375   0.6375 0.6 -1.2375   0.5912 0.6 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0.6 -1.2432   0.4875 0.6 -1.2375   0.5625 0.6 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0.6 -1.2595   0.4875 0.6 -1.2375   0.5338 0.6 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0.6 -1.2838   0.4875 0.6 -1.2375   0.5095 0.6 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.6 -1.3125   0.4875 0.6 -1.2375   0.4932 0.6 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0.45 -1.2838   0.4875 0.45 -1.2375   0.4875 0.45 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0.45 -1.2595   0.4875 0.45 -1.2375   0.4932 0.45 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0.45 -1.2432   0.4875 0.45 -1.2375   0.5095 0.45 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0.45 -1.2375   0.4875 0.45 -1.2375   0.5338 0.45 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0.45 -1.2432   0.6375 0.45 -1.2375   0.5625 0.45 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0.45 -1.2595   0.6375 0.45 -1.2375   0.5912 0.45 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0.45 -1.2838   0.6375 0.45 -1.2375   0.6155 0.45 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.45 -1.3125   0.6375 0.45 -1.2375   0.6318 0.45 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.6 -1.1813   0.6375 0.6 -1.2375   0.4875 0.6 -1.2375   0.4734 0.6 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.45 -1.1813   0.4734 0.45 -1.1813   0.4875 0.45 -1.2375   0.6375 0.45 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.45 -1.125   0.375 0.45 -1.125   0.375 0.6 -1.125   0.4734 0.6 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.75 -0.825   0.675 0.75 -1.05   0.75 0.75 -1.125   0.75 0.75 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.75 -0.825   0.675 0.75 -0.825   0.75 0.75 -0.75   0.375 0.75 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.75 -1.05   0.45 0.75 -0.825   0.375 0.75 -0.75   0.375 0.75 -1.125 LAYER griffinurleg
+TRI ld_light_gray 0.75 0.75 -1.125   0.675 0.75 -1.05   0.6516 0.75 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.75 -1.05   0.4734 0.75 -1.125   0.6516 0.75 -1.125   0.675 0.75 -1.05 LAYER griffinurleg
+TRI ld_light_gray 0.4734 0.75 -1.125   0.45 0.75 -1.05   0.375 0.75 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.825 -1.05   0.675 0.825 -1.05   0.675 0.825 -0.825   0.45 0.825 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.825 -1.05   0.45 0.75 -1.05   0.675 0.75 -1.05   0.675 0.825 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.45 0.825 -0.825   0.45 0.75 -0.825   0.45 0.75 -1.05   0.45 0.825 -1.05 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.825 -0.825   0.675 0.75 -0.825   0.45 0.75 -0.825   0.45 0.825 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.675 0.825 -1.05   0.675 0.75 -1.05   0.675 0.75 -0.825   0.675 0.825 -0.825 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.9 -0.75   0.375 0.9 -0.75   0.375 0.75 -0.75   0.75 0.75 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.375 0.9 -0.75   0.375 0.9 -1.125   0.375 0.75 -1.125   0.375 0.75 -0.75 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.75 -0.75   0.75 0.75 -1.125   0.75 0.9 -1.125   0.75 0.9 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.75 0.9 -0.75   0.75 0.9 -1.125   0.6516 0.9 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.75 0.9 -0.75   0.6516 0.9 -1.125   0.4734 0.9 -1.125   0.375 0.9 -0.75 LAYER griffinurleg
+TRI ld_light_gray 0.375 0.9 -0.75   0.4734 0.9 -1.125   0.375 0.9 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.9 -1.125   0.75 0.9 -1.125   0.75 0.75 -1.125   0.6516 0.75 -1.125 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.75 -1.1813   0.6516 0.75 -1.125   0.4734 0.75 -1.125   0.4734 0.75 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.9 -1.1813   0.6516 0.9 -1.125   0.6516 0.75 -1.125   0.6516 0.75 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.9 -1.1813   0.4734 0.9 -1.125   0.6516 0.9 -1.125   0.6516 0.9 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.75 -1.1813   0.4734 0.75 -1.125   0.4734 0.9 -1.125   0.4734 0.9 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.9 -1.1813   0.6516 0.75 -1.1813   0.6638 0.75 -1.2094   0.6638 0.9 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6638 0.9 -1.2094   0.6638 0.75 -1.2094   0.6844 0.75 -1.2375   0.6844 0.9 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0.9 -1.2375   0.6844 0.75 -1.2375   0.6975 0.75 -1.2656   0.6975 0.9 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6975 0.9 -1.2656   0.6975 0.75 -1.2656   0.7047 0.75 -1.2938   0.7047 0.9 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.7047 0.9 -1.3875   0.7047 0.9 -1.2938   0.7047 0.75 -1.2938   0.7047 0.75 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.9 -1.3875   0.7047 0.9 -1.3875   0.7047 0.75 -1.3875   0.6318 0.75 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.9 -1.3412   0.6318 0.9 -1.3875   0.6318 0.75 -1.3875   0.6318 0.75 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.9 -1.3412   0.6318 0.75 -1.3412   0.6375 0.75 -1.3125   0.6375 0.9 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.9 -1.2375   0.6516 0.9 -1.1813   0.6638 0.9 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.9 -1.2375   0.6638 0.9 -1.2094   0.6844 0.9 -1.2375   0.6975 0.9 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.9 -1.3125   0.6375 0.9 -1.2375   0.6975 0.9 -1.2656   0.7047 0.9 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.9 -1.3412   0.6375 0.9 -1.3125   0.7047 0.9 -1.2938   0.7047 0.9 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0.9 -1.3875   0.6318 0.9 -1.3875   0.6318 0.9 -1.3412 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.75 -1.2375   0.6638 0.75 -1.2094   0.6516 0.75 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6844 0.75 -1.2375   0.6638 0.75 -1.2094   0.6375 0.75 -1.2375   0.6975 0.75 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.6375 0.75 -1.3125   0.7047 0.75 -1.2938   0.6975 0.75 -1.2656   0.6375 0.75 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.75 -1.3412   0.7047 0.75 -1.3875   0.7047 0.75 -1.2938   0.6375 0.75 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.7047 0.75 -1.3875   0.6318 0.75 -1.3412   0.6318 0.75 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.75 -1.1813   0.4734 0.9 -1.1813   0.4613 0.9 -1.2094   0.4613 0.75 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4613 0.75 -1.2094   0.4613 0.9 -1.2094   0.4406 0.9 -1.2375   0.4406 0.75 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0.75 -1.2375   0.4406 0.9 -1.2375   0.4275 0.9 -1.2656   0.4275 0.75 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4275 0.75 -1.2656   0.4275 0.9 -1.2656   0.4203 0.9 -1.2938   0.4203 0.75 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4203 0.75 -1.3875   0.4203 0.75 -1.2938   0.4203 0.9 -1.2938   0.4203 0.9 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.75 -1.3875   0.4203 0.75 -1.3875   0.4203 0.9 -1.3875   0.4932 0.9 -1.3875 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.75 -1.3412   0.4932 0.75 -1.3875   0.4932 0.9 -1.3875   0.4932 0.9 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.75 -1.3412   0.4932 0.9 -1.3412   0.4875 0.9 -1.3125   0.4875 0.75 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.9 -1.2375   0.4613 0.9 -1.2094   0.4734 0.9 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.4406 0.9 -1.2375   0.4613 0.9 -1.2094   0.4875 0.9 -1.2375   0.4275 0.9 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.9 -1.3125   0.4203 0.9 -1.2938   0.4275 0.9 -1.2656   0.4875 0.9 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.9 -1.3412   0.4203 0.9 -1.3875   0.4203 0.9 -1.2938   0.4875 0.9 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0.9 -1.3875   0.4932 0.9 -1.3412   0.4932 0.9 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.75 -1.2375   0.4734 0.75 -1.1813   0.4613 0.75 -1.2094 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.75 -1.2375   0.4613 0.75 -1.2094   0.4406 0.75 -1.2375   0.4275 0.75 -1.2656 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.75 -1.3125   0.4875 0.75 -1.2375   0.4275 0.75 -1.2656   0.4203 0.75 -1.2938 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.75 -1.3412   0.4875 0.75 -1.3125   0.4203 0.75 -1.2938   0.4203 0.75 -1.3875 LAYER griffinurleg
+TRI ld_light_gray 0.4203 0.75 -1.3875   0.4932 0.75 -1.3875   0.4932 0.75 -1.3412 LAYER griffinurleg
+QUAD ld_light_gray 0.6318 0.75 -1.2838   0.6318 0.9 -1.2838   0.6375 0.9 -1.3125   0.6375 0.75 -1.3125 LAYER griffinurleg
+QUAD ld_light_gray 0.6155 0.75 -1.2595   0.6155 0.9 -1.2595   0.6318 0.9 -1.2838   0.6318 0.75 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.5912 0.75 -1.2432   0.5912 0.9 -1.2432   0.6155 0.9 -1.2595   0.6155 0.75 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.5625 0.75 -1.2375   0.5625 0.9 -1.2375   0.5912 0.9 -1.2432   0.5912 0.75 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.5338 0.75 -1.2432   0.5338 0.9 -1.2432   0.5625 0.9 -1.2375   0.5625 0.75 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.5095 0.75 -1.2595   0.5095 0.9 -1.2595   0.5338 0.9 -1.2432   0.5338 0.75 -1.2432 LAYER griffinurleg
+QUAD ld_light_gray 0.4932 0.75 -1.2838   0.4932 0.9 -1.2838   0.5095 0.9 -1.2595   0.5095 0.75 -1.2595 LAYER griffinurleg
+QUAD ld_light_gray 0.4875 0.75 -1.3125   0.4875 0.9 -1.3125   0.4932 0.9 -1.2838   0.4932 0.75 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0.9 -1.2838   0.6375 0.9 -1.2375   0.6375 0.9 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0.9 -1.2595   0.6375 0.9 -1.2375   0.6318 0.9 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0.9 -1.2432   0.6375 0.9 -1.2375   0.6155 0.9 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0.9 -1.2375   0.6375 0.9 -1.2375   0.5912 0.9 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0.9 -1.2432   0.4875 0.9 -1.2375   0.5625 0.9 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0.9 -1.2595   0.4875 0.9 -1.2375   0.5338 0.9 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0.9 -1.2838   0.4875 0.9 -1.2375   0.5095 0.9 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.4875 0.9 -1.3125   0.4875 0.9 -1.2375   0.4932 0.9 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.4932 0.75 -1.2838   0.4875 0.75 -1.2375   0.4875 0.75 -1.3125 LAYER griffinurleg
+TRI ld_light_gray 0.5095 0.75 -1.2595   0.4875 0.75 -1.2375   0.4932 0.75 -1.2838 LAYER griffinurleg
+TRI ld_light_gray 0.5338 0.75 -1.2432   0.4875 0.75 -1.2375   0.5095 0.75 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.5625 0.75 -1.2375   0.4875 0.75 -1.2375   0.5338 0.75 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.5912 0.75 -1.2432   0.6375 0.75 -1.2375   0.5625 0.75 -1.2375 LAYER griffinurleg
+TRI ld_light_gray 0.6155 0.75 -1.2595   0.6375 0.75 -1.2375   0.5912 0.75 -1.2432 LAYER griffinurleg
+TRI ld_light_gray 0.6318 0.75 -1.2838   0.6375 0.75 -1.2375   0.6155 0.75 -1.2595 LAYER griffinurleg
+TRI ld_light_gray 0.6375 0.75 -1.3125   0.6375 0.75 -1.2375   0.6318 0.75 -1.2838 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.9 -1.1813   0.6375 0.9 -1.2375   0.4875 0.9 -1.2375   0.4734 0.9 -1.1813 LAYER griffinurleg
+QUAD ld_light_gray 0.6516 0.75 -1.1813   0.4734 0.75 -1.1813   0.4875 0.75 -1.2375   0.6375 0.75 -1.2375 LAYER griffinurleg
+QUAD ld_light_gray 0.4734 0.75 -1.125   0.375 0.75 -1.125   0.375 0.9 -1.125   0.4734 0.9 -1.125 LAYER griffinurleg
+

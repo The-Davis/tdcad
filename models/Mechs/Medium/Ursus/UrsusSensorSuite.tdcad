@@ -1,0 +1,1322 @@
+﻿# Imported from LDraw: UrsusSensorSuite.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_color_36 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+
+LAYER ursussensorsuite
+
+# --- Sub-model / Layer: ursussensorsuite (5 joined blocks, 1305 detail faces) ---
+BOX ld_white POS -1.125 -0.225 -0.9375 SIZE 0.75 0.15 0.75 LAYER ursussensorsuite
+BOX ld_white POS -0.9375 -0.075 -1.125 SIZE 0.375 0.15 0.375 LAYER ursussensorsuite
+BOX ld_color_36 POS -0.9375 -0.075 -0.75 SIZE 0.375 0.15 0.375 LAYER ursussensorsuite
+BOX ld_white POS -0.75 0.075 -0.9375 SIZE 1.5 0.15 0.75 LAYER ursussensorsuite
+BOX ld_white POS -0.375 0.225 -0.9375 SIZE 0.75 0.15 0.75 LAYER ursussensorsuite
+QUAD ld_white -1.2 -0.075 -1.2375   -1.2 -0.075 -0.6375   -1.425 -0.075 -0.6375   -1.425 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -1.2 -0.075 -1.2375   -1.2 -0.15 -1.2375   -1.2 -0.15 -0.6375   -1.2 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -1.425 -0.075 -1.2375   -1.425 -0.15 -1.2375   -1.2 -0.15 -1.2375   -1.2 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -1.425 -0.075 -0.6375   -1.425 -0.15 -0.6375   -1.425 -0.15 -1.2375   -1.425 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -1.2 -0.075 -0.6375   -1.2 -0.15 -0.6375   -1.425 -0.15 -0.6375   -1.425 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -1.125 -0.15 -0.5625   -1.2 -0.15 -0.6375   -1.2 -0.15 -1.2375   -1.125 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.125 -0.15 -1.3125   -1.2 -0.15 -1.2375   -1.425 -0.15 -1.2375   -1.5 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -0.5625   -1.425 -0.15 -0.6375   -1.2 -0.15 -0.6375   -1.125 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.425 -0.15 -1.2375   -1.425 -0.15 -0.6375   -1.5 -0.15 -0.825   -1.5 -0.15 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.425 -0.15 -0.6375   -1.5 -0.15 -0.5625   -1.5 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.425 -0.15 -0.6375   -1.5 -0.15 -0.7125   -1.5 -0.15 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.425 -0.15 -1.2375   -1.5 -0.15 -1.05   -1.5 -0.15 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.425 -0.15 -1.2375   -1.5 -0.15 -1.1625   -1.5 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.5 0 -1.1625   -1.5 0 -1.3125   -1.5 -0.15 -1.3125   -1.5 -0.15 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -1.05   -1.5 -0.15 -0.825   -1.5 0 -0.825   -1.5 0 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -0.7125   -1.5 -0.15 -0.5625   -1.5 0 -0.5625   -1.5 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.125 0 -1.3125   -1.125 0 -0.5625   -1.125 -0.15 -0.5625   -1.125 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.125 0 -0.5625   -1.5 0 -0.5625   -1.5 -0.15 -0.5625   -1.125 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.125 -0.15 -1.3125   -1.5 -0.15 -1.3125   -1.5 0 -1.3125   -1.125 0 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.1125 -1.05   -1.6588 -0.1068 -1.05   -1.6588 -0.1068 -0.825   -1.6875 -0.1125 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6588 -0.1068 -1.05   -1.6345 -0.0905 -1.05   -1.6345 -0.0905 -0.825   -1.6588 -0.1068 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6345 -0.0905 -1.05   -1.6182 -0.0662 -1.05   -1.6182 -0.0662 -0.825   -1.6345 -0.0905 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0662 -1.05   -1.6125 -0.0375 -1.05   -1.6125 -0.0375 -0.825   -1.6182 -0.0662 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0375 -1.05   -1.6182 -0.0088 -1.05   -1.6182 -0.0088 -0.825   -1.6125 -0.0375 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0088 -1.05   -1.6345 0.0155 -1.05   -1.6345 0.0155 -0.825   -1.6182 -0.0088 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -1.05   -1.6588 0.0318 -1.05   -1.6588 0.0318 -0.825   -1.6345 0.0155 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -1.05   -1.6875 0.0375 -1.05   -1.6875 0.0375 -0.825   -1.6588 0.0318 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -1.05   -1.7162 0.0318 -1.05   -1.7162 0.0318 -0.825   -1.6875 0.0375 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7162 0.0318 -1.05   -1.7405 0.0155 -1.05   -1.7405 0.0155 -0.825   -1.7162 0.0318 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7405 0.0155 -1.05   -1.7568 -0.0088 -1.05   -1.7568 -0.0088 -0.825   -1.7405 0.0155 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0088 -1.05   -1.7625 -0.0375 -1.05   -1.7625 -0.0375 -0.825   -1.7568 -0.0088 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7625 -0.0375 -1.05   -1.7568 -0.0662 -1.05   -1.7568 -0.0662 -0.825   -1.7625 -0.0375 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0662 -1.05   -1.7405 -0.0905 -1.05   -1.7405 -0.0905 -0.825   -1.7568 -0.0662 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7405 -0.0905 -1.05   -1.7162 -0.1068 -1.05   -1.7162 -0.1068 -0.825   -1.7405 -0.0905 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7162 -0.1068 -1.05   -1.6875 -0.1125 -1.05   -1.6875 -0.1125 -0.825   -1.7162 -0.1068 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6588 -0.1068 -1.3125   -1.6875 -0.1125 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6345 -0.0905 -1.3125   -1.6588 -0.1068 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6182 -0.0662 -1.3125   -1.6345 -0.0905 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6125 -0.0375 -1.3125   -1.6182 -0.0662 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6182 -0.0088 -1.3125   -1.6125 -0.0375 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6345 0.0155 -1.3125   -1.6182 -0.0088 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6588 0.0318 -1.3125   -1.6345 0.0155 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6875 0.0375 -1.3125   -1.6588 0.0318 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7162 0.0318 -1.3125   -1.6875 0.0375 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7405 0.0155 -1.3125   -1.7162 0.0318 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7568 -0.0088 -1.3125   -1.7405 0.0155 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7625 -0.0375 -1.3125   -1.7568 -0.0088 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7568 -0.0662 -1.3125   -1.7625 -0.0375 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7405 -0.0905 -1.3125   -1.7568 -0.0662 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.7162 -0.1068 -1.3125   -1.7405 -0.0905 -1.3125 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -1.3125   -1.6875 -0.1125 -1.3125   -1.7162 -0.1068 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.1125 -1.1625   -1.6875 -0.1125 -1.3125   -1.6588 -0.1068 -1.3125   -1.6588 -0.1068 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6588 -0.1068 -1.1625   -1.6588 -0.1068 -1.3125   -1.6345 -0.0905 -1.3125   -1.6345 -0.0905 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6345 -0.0905 -1.1625   -1.6345 -0.0905 -1.3125   -1.6182 -0.0662 -1.3125   -1.6182 -0.0662 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0662 -1.1625   -1.6182 -0.0662 -1.3125   -1.6125 -0.0375 -1.3125   -1.6125 -0.0375 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0375 -1.1625   -1.6125 -0.0375 -1.3125   -1.6182 -0.0088 -1.3125   -1.6182 -0.0088 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0088 -1.1625   -1.6182 -0.0088 -1.3125   -1.6345 0.0155 -1.3125   -1.6345 0.0155 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -1.1625   -1.6345 0.0155 -1.3125   -1.6588 0.0318 -1.3125   -1.6588 0.0318 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -1.1625   -1.6588 0.0318 -1.3125   -1.6875 0.0375 -1.3125   -1.6875 0.0375 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -1.1625   -1.6875 0.0375 -1.3125   -1.7162 0.0318 -1.3125   -1.7162 0.0318 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7162 0.0318 -1.1625   -1.7162 0.0318 -1.3125   -1.7405 0.0155 -1.3125   -1.7405 0.0155 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7405 0.0155 -1.1625   -1.7405 0.0155 -1.3125   -1.7568 -0.0088 -1.3125   -1.7568 -0.0088 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0088 -1.1625   -1.7568 -0.0088 -1.3125   -1.7625 -0.0375 -1.3125   -1.7625 -0.0375 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7625 -0.0375 -1.1625   -1.7625 -0.0375 -1.3125   -1.7568 -0.0662 -1.3125   -1.7568 -0.0662 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0662 -1.1625   -1.7568 -0.0662 -1.3125   -1.7405 -0.0905 -1.3125   -1.7405 -0.0905 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7405 -0.0905 -1.1625   -1.7405 -0.0905 -1.3125   -1.7162 -0.1068 -1.3125   -1.7162 -0.1068 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7162 -0.1068 -1.1625   -1.7162 -0.1068 -1.3125   -1.6875 -0.1125 -1.3125   -1.6875 -0.1125 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6875 -0.1125 -0.5625   -1.6588 -0.1068 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6588 -0.1068 -0.5625   -1.6345 -0.0905 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6345 -0.0905 -0.5625   -1.6182 -0.0662 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6182 -0.0662 -0.5625   -1.6125 -0.0375 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6125 -0.0375 -0.5625   -1.6182 -0.0088 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6182 -0.0088 -0.5625   -1.6345 0.0155 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6345 0.0155 -0.5625   -1.6588 0.0318 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6588 0.0318 -0.5625   -1.6875 0.0375 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.6875 0.0375 -0.5625   -1.7162 0.0318 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7162 0.0318 -0.5625   -1.7405 0.0155 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7405 0.0155 -0.5625   -1.7568 -0.0088 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7568 -0.0088 -0.5625   -1.7625 -0.0375 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7625 -0.0375 -0.5625   -1.7568 -0.0662 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7568 -0.0662 -0.5625   -1.7405 -0.0905 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7405 -0.0905 -0.5625   -1.7162 -0.1068 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.6875 -0.0375 -0.5625   -1.7162 -0.1068 -0.5625   -1.6875 -0.1125 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.1125 -0.7125   -1.6588 -0.1068 -0.7125   -1.6588 -0.1068 -0.5625   -1.6875 -0.1125 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6588 -0.1068 -0.7125   -1.6345 -0.0905 -0.7125   -1.6345 -0.0905 -0.5625   -1.6588 -0.1068 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6345 -0.0905 -0.7125   -1.6182 -0.0662 -0.7125   -1.6182 -0.0662 -0.5625   -1.6345 -0.0905 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0662 -0.7125   -1.6125 -0.0375 -0.7125   -1.6125 -0.0375 -0.5625   -1.6182 -0.0662 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0375 -0.7125   -1.6182 -0.0088 -0.7125   -1.6182 -0.0088 -0.5625   -1.6125 -0.0375 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0088 -0.7125   -1.6345 0.0155 -0.7125   -1.6345 0.0155 -0.5625   -1.6182 -0.0088 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -0.7125   -1.6588 0.0318 -0.7125   -1.6588 0.0318 -0.5625   -1.6345 0.0155 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -0.7125   -1.6875 0.0375 -0.7125   -1.6875 0.0375 -0.5625   -1.6588 0.0318 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -0.7125   -1.7162 0.0318 -0.7125   -1.7162 0.0318 -0.5625   -1.6875 0.0375 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7162 0.0318 -0.7125   -1.7405 0.0155 -0.7125   -1.7405 0.0155 -0.5625   -1.7162 0.0318 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7405 0.0155 -0.7125   -1.7568 -0.0088 -0.7125   -1.7568 -0.0088 -0.5625   -1.7405 0.0155 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0088 -0.7125   -1.7625 -0.0375 -0.7125   -1.7625 -0.0375 -0.5625   -1.7568 -0.0088 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7625 -0.0375 -0.7125   -1.7568 -0.0662 -0.7125   -1.7568 -0.0662 -0.5625   -1.7625 -0.0375 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7568 -0.0662 -0.7125   -1.7405 -0.0905 -0.7125   -1.7405 -0.0905 -0.5625   -1.7568 -0.0662 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7405 -0.0905 -0.7125   -1.7162 -0.1068 -0.7125   -1.7162 -0.1068 -0.5625   -1.7405 -0.0905 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.7162 -0.1068 -0.7125   -1.6875 -0.1125 -0.7125   -1.6875 -0.1125 -0.5625   -1.7162 -0.1068 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.125 0 -1.3125   -1.5 0 -1.05   -1.5 0 -0.825   -1.125 0 -0.5625 LAYER ursussensorsuite
+TRI ld_white -1.125 0 -1.3125   -1.5 0 -1.3125   -1.5 0 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.125 0 -1.3125   -1.5 0 -1.1625   -1.5 0 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.125 0 -0.5625   -1.5 0 -0.825   -1.5 0 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.125 0 -0.5625   -1.5 0 -0.7125   -1.5 0 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.5 0 -1.05   -1.5 0 -1.1625   -1.5824 0 -1.1625   -1.5824 0 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5824 0 -1.1625   -1.5836 0.0056 -1.1625   -1.5836 0.0056 -1.05   -1.5824 0 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6444 0.0664 -1.05   -1.6444 0.0664 -1.1625   -1.6875 0.075 -1.1625   -1.6875 0.075 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.608 0.042 -1.05   -1.608 0.042 -1.1625   -1.6444 0.0664 -1.1625   -1.6444 0.0664 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5836 0.0056 -1.05   -1.5836 0.0056 -1.1625   -1.608 0.042 -1.1625   -1.608 0.042 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -1.05   -1.6875 0.075 -1.05   -1.6875 0.075 -1.1625   -1.7306 0.0664 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -1.05   -1.7306 0.0664 -1.05   -1.7306 0.0664 -1.1625   -1.767 0.042 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -1.05   -1.767 0.042 -1.05   -1.767 0.042 -1.1625   -1.7914 0.0056 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -1.05   -1.7914 0.0056 -1.05   -1.7914 0.0056 -1.1625   -1.8 -0.0375 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -1.05   -1.8 -0.0375 -1.05   -1.8 -0.0375 -1.1625   -1.7914 -0.0806 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -1.05   -1.7914 -0.0806 -1.05   -1.7914 -0.0806 -1.1625   -1.767 -0.117 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -1.05   -1.767 -0.117 -1.05   -1.767 -0.117 -1.1625   -1.7306 -0.1414 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -1.05   -1.7306 -0.1414 -1.05   -1.7306 -0.1414 -1.1625   -1.6875 -0.15 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -1.05   -1.6875 -0.15 -1.1625   -1.5 -0.15 -1.1625   -1.5 -0.15 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6588 -0.1068 -1.05   -1.6875 -0.1125 -1.05   -1.6125 -0.1125 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6345 -0.0905 -1.05   -1.6588 -0.1068 -1.05   -1.6125 -0.1125 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6182 -0.0662 -1.05   -1.6345 -0.0905 -1.05   -1.6125 -0.1125 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -1.05   -1.6182 -0.0662 -1.05   -1.6125 -0.1125 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -1.05   -1.6125 -0.0226 -1.05   -1.6182 -0.0088 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -1.05   -1.6875 -0.1125 -1.05   -1.7162 -0.1068 -1.05   -1.7306 -0.1414 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -1.05   -1.7162 -0.1068 -1.05   -1.7405 -0.0905 -1.05   -1.767 -0.117 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -1.05   -1.7405 -0.0905 -1.05   -1.7568 -0.0662 -1.05   -1.7914 -0.0806 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -1.05   -1.7568 -0.0662 -1.05   -1.7625 -0.0375 -1.05   -1.8 -0.0375 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -1.05   -1.7625 -0.0375 -1.05   -1.7568 -0.0088 -1.05   -1.7914 0.0056 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -1.05   -1.7568 -0.0088 -1.05   -1.7405 0.0155 -1.05   -1.767 0.042 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -1.05   -1.7405 0.0155 -1.05   -1.7162 0.0318 -1.05   -1.7306 0.0664 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -1.05   -1.7162 0.0318 -1.05   -1.6875 0.0375 -1.05   -1.6875 0.075 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -1.05   -1.6588 0.0318 -1.05   -1.6444 0.0664 -1.05   -1.6875 0.075 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -1.05   -1.6345 0.0155 -1.05   -1.608 0.042 -1.05   -1.6444 0.0664 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -1.05   -1.6182 -0.0088 -1.05   -1.5836 0.0056 -1.05   -1.608 0.042 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -1.05   -1.5 0 -1.05   -1.6125 -0.0375 -1.05   -1.6125 -0.1125 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -1.05   -1.6125 -0.1125 -1.05   -1.6875 -0.1125 -1.05   -1.6875 -0.15 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.5824 0 -1.05   -1.5836 0.0056 -1.05   -1.6182 -0.0088 -1.05   -1.6125 -0.0226 -1.05 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0226 -1.05   -1.6125 -0.0375 -1.05   -1.5 0 -1.05   -1.5824 0 -1.05 LAYER ursussensorsuite
+TRI ld_white -1.6588 -0.1068 -1.1625   -1.6125 -0.1125 -1.1625   -1.6875 -0.1125 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.6345 -0.0905 -1.1625   -1.6125 -0.1125 -1.1625   -1.6588 -0.1068 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.6182 -0.0662 -1.1625   -1.6125 -0.1125 -1.1625   -1.6345 -0.0905 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -1.1625   -1.6125 -0.1125 -1.1625   -1.6182 -0.0662 -1.1625 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -1.1625   -1.6182 -0.0088 -1.1625   -1.6125 -0.0226 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -1.1625   -1.7306 -0.1414 -1.1625   -1.7162 -0.1068 -1.1625   -1.6875 -0.1125 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -1.1625   -1.767 -0.117 -1.1625   -1.7405 -0.0905 -1.1625   -1.7162 -0.1068 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -1.1625   -1.7914 -0.0806 -1.1625   -1.7568 -0.0662 -1.1625   -1.7405 -0.0905 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -1.1625   -1.8 -0.0375 -1.1625   -1.7625 -0.0375 -1.1625   -1.7568 -0.0662 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -1.1625   -1.7914 0.0056 -1.1625   -1.7568 -0.0088 -1.1625   -1.7625 -0.0375 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -1.1625   -1.767 0.042 -1.1625   -1.7405 0.0155 -1.1625   -1.7568 -0.0088 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -1.1625   -1.7306 0.0664 -1.1625   -1.7162 0.0318 -1.1625   -1.7405 0.0155 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -1.1625   -1.6875 0.075 -1.1625   -1.6875 0.0375 -1.1625   -1.7162 0.0318 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -1.1625   -1.6875 0.075 -1.1625   -1.6444 0.0664 -1.1625   -1.6588 0.0318 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -1.1625   -1.6444 0.0664 -1.1625   -1.608 0.042 -1.1625   -1.6345 0.0155 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -1.1625   -1.608 0.042 -1.1625   -1.5836 0.0056 -1.1625   -1.6182 -0.0088 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0375 -1.1625   -1.5 0 -1.1625   -1.5 -0.15 -1.1625   -1.6125 -0.1125 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.1125 -1.1625   -1.6125 -0.1125 -1.1625   -1.5 -0.15 -1.1625   -1.6875 -0.15 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0088 -1.1625   -1.5836 0.0056 -1.1625   -1.5824 0 -1.1625   -1.6125 -0.0226 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.5 0 -1.1625   -1.6125 -0.0375 -1.1625   -1.6125 -0.0226 -1.1625   -1.5824 0 -1.1625 LAYER ursussensorsuite
+QUAD ld_white -1.5 0 -0.825   -1.5824 0 -0.825   -1.5824 0 -0.7125   -1.5 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.5824 0 -0.7125   -1.5824 0 -0.825   -1.5836 0.0056 -0.825   -1.5836 0.0056 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6444 0.0664 -0.825   -1.6875 0.075 -0.825   -1.6875 0.075 -0.7125   -1.6444 0.0664 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.608 0.042 -0.825   -1.6444 0.0664 -0.825   -1.6444 0.0664 -0.7125   -1.608 0.042 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.5836 0.0056 -0.825   -1.608 0.042 -0.825   -1.608 0.042 -0.7125   -1.5836 0.0056 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -0.825   -1.7306 0.0664 -0.7125   -1.6875 0.075 -0.7125   -1.6875 0.075 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -0.825   -1.767 0.042 -0.7125   -1.7306 0.0664 -0.7125   -1.7306 0.0664 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -0.825   -1.7914 0.0056 -0.7125   -1.767 0.042 -0.7125   -1.767 0.042 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -0.825   -1.8 -0.0375 -0.7125   -1.7914 0.0056 -0.7125   -1.7914 0.0056 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -0.825   -1.7914 -0.0806 -0.7125   -1.8 -0.0375 -0.7125   -1.8 -0.0375 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -0.825   -1.767 -0.117 -0.7125   -1.7914 -0.0806 -0.7125   -1.7914 -0.0806 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -0.825   -1.7306 -0.1414 -0.7125   -1.767 -0.117 -0.7125   -1.767 -0.117 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -0.825   -1.6875 -0.15 -0.7125   -1.7306 -0.1414 -0.7125   -1.7306 -0.1414 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -0.825   -1.5 -0.15 -0.825   -1.5 -0.15 -0.7125   -1.6875 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.6588 -0.1068 -0.825   -1.6125 -0.1125 -0.825   -1.6875 -0.1125 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6345 -0.0905 -0.825   -1.6125 -0.1125 -0.825   -1.6588 -0.1068 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6182 -0.0662 -0.825   -1.6125 -0.1125 -0.825   -1.6345 -0.0905 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -0.825   -1.6125 -0.1125 -0.825   -1.6182 -0.0662 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -0.825   -1.6182 -0.0088 -0.825   -1.6125 -0.0226 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -0.825   -1.7306 -0.1414 -0.825   -1.7162 -0.1068 -0.825   -1.6875 -0.1125 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -0.825   -1.767 -0.117 -0.825   -1.7405 -0.0905 -0.825   -1.7162 -0.1068 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -0.825   -1.7914 -0.0806 -0.825   -1.7568 -0.0662 -0.825   -1.7405 -0.0905 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -0.825   -1.8 -0.0375 -0.825   -1.7625 -0.0375 -0.825   -1.7568 -0.0662 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -0.825   -1.7914 0.0056 -0.825   -1.7568 -0.0088 -0.825   -1.7625 -0.0375 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -0.825   -1.767 0.042 -0.825   -1.7405 0.0155 -0.825   -1.7568 -0.0088 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -0.825   -1.7306 0.0664 -0.825   -1.7162 0.0318 -0.825   -1.7405 0.0155 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -0.825   -1.6875 0.075 -0.825   -1.6875 0.0375 -0.825   -1.7162 0.0318 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -0.825   -1.6875 0.075 -0.825   -1.6444 0.0664 -0.825   -1.6588 0.0318 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -0.825   -1.6444 0.0664 -0.825   -1.608 0.042 -0.825   -1.6345 0.0155 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -0.825   -1.608 0.042 -0.825   -1.5836 0.0056 -0.825   -1.6182 -0.0088 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -0.825   -1.6125 -0.1125 -0.825   -1.6125 -0.0375 -0.825   -1.5 0 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.5 -0.15 -0.825   -1.6875 -0.15 -0.825   -1.6875 -0.1125 -0.825   -1.6125 -0.1125 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.5824 0 -0.825   -1.6125 -0.0226 -0.825   -1.6182 -0.0088 -0.825   -1.5836 0.0056 -0.825 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0226 -0.825   -1.5824 0 -0.825   -1.5 0 -0.825   -1.6125 -0.0375 -0.825 LAYER ursussensorsuite
+TRI ld_white -1.6588 -0.1068 -0.7125   -1.6875 -0.1125 -0.7125   -1.6125 -0.1125 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.6345 -0.0905 -0.7125   -1.6588 -0.1068 -0.7125   -1.6125 -0.1125 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.6182 -0.0662 -0.7125   -1.6345 -0.0905 -0.7125   -1.6125 -0.1125 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -0.7125   -1.6182 -0.0662 -0.7125   -1.6125 -0.1125 -0.7125 LAYER ursussensorsuite
+TRI ld_white -1.6125 -0.0375 -0.7125   -1.6125 -0.0226 -0.7125   -1.6182 -0.0088 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.15 -0.7125   -1.6875 -0.1125 -0.7125   -1.7162 -0.1068 -0.7125   -1.7306 -0.1414 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.7306 -0.1414 -0.7125   -1.7162 -0.1068 -0.7125   -1.7405 -0.0905 -0.7125   -1.767 -0.117 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.767 -0.117 -0.7125   -1.7405 -0.0905 -0.7125   -1.7568 -0.0662 -0.7125   -1.7914 -0.0806 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.7914 -0.0806 -0.7125   -1.7568 -0.0662 -0.7125   -1.7625 -0.0375 -0.7125   -1.8 -0.0375 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.8 -0.0375 -0.7125   -1.7625 -0.0375 -0.7125   -1.7568 -0.0088 -0.7125   -1.7914 0.0056 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.7914 0.0056 -0.7125   -1.7568 -0.0088 -0.7125   -1.7405 0.0155 -0.7125   -1.767 0.042 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.767 0.042 -0.7125   -1.7405 0.0155 -0.7125   -1.7162 0.0318 -0.7125   -1.7306 0.0664 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.7306 0.0664 -0.7125   -1.7162 0.0318 -0.7125   -1.6875 0.0375 -0.7125   -1.6875 0.075 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6875 0.0375 -0.7125   -1.6588 0.0318 -0.7125   -1.6444 0.0664 -0.7125   -1.6875 0.075 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6588 0.0318 -0.7125   -1.6345 0.0155 -0.7125   -1.608 0.042 -0.7125   -1.6444 0.0664 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6345 0.0155 -0.7125   -1.6182 -0.0088 -0.7125   -1.5836 0.0056 -0.7125   -1.608 0.042 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6125 -0.0375 -0.7125   -1.6125 -0.1125 -0.7125   -1.5 -0.15 -0.7125   -1.5 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6875 -0.1125 -0.7125   -1.6875 -0.15 -0.7125   -1.5 -0.15 -0.7125   -1.6125 -0.1125 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.6182 -0.0088 -0.7125   -1.6125 -0.0226 -0.7125   -1.5824 0 -0.7125   -1.5836 0.0056 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -1.5 0 -0.7125   -1.5824 0 -0.7125   -1.6125 -0.0226 -0.7125   -1.6125 -0.0375 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -0.9375   -0.75 0 -0.9375   -0.75 0 -1.3125   -0.75 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -1.3125   -0.75 0 -1.3125   0 0 -1.3125   0 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -1.2375   -0.075 -0.075 -1.2375   -0.075 -0.075 -1.0125   -0.675 -0.075 -1.0125 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -1.2375   -0.675 -0.15 -1.2375   -0.075 -0.15 -1.2375   -0.075 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -1.0125   -0.675 -0.15 -1.0125   -0.675 -0.15 -1.2375   -0.675 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.075 -0.075 -1.0125   -0.075 -0.15 -1.0125   -0.675 -0.15 -1.0125   -0.675 -0.075 -1.0125 LAYER ursussensorsuite
+QUAD ld_white -0.075 -0.075 -1.2375   -0.075 -0.15 -1.2375   -0.075 -0.15 -1.0125   -0.075 -0.075 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0 -0.15 -1.3125   -0.075 -0.15 -1.2375   -0.675 -0.15 -1.2375   -0.75 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -1.3125   -0.675 -0.15 -1.2375   -0.675 -0.15 -1.0125   -0.75 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -0.9375   -0.675 -0.15 -1.0125   -0.075 -0.15 -1.0125   0 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0 -0.15 -0.9375   -0.075 -0.15 -1.0125   -0.075 -0.15 -1.2375   0 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.75 0 -1.3125   -0.75 0 -0.9375   0 0 -0.9375   0 0 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -1.0125   0.2162 -0.1443 -0.9375   0.1875 -0.15 -0.9375   0.1875 -0.15 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -1.0125   0.2405 -0.128 -0.9375   0.2162 -0.1443 -0.9375   0.2162 -0.1443 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -1.0125   0.2568 -0.1037 -0.9375   0.2405 -0.128 -0.9375   0.2405 -0.128 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -1.0125   0.2625 -0.075 -0.9375   0.2568 -0.1037 -0.9375   0.2568 -0.1037 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -1.0125   0.2568 -0.0463 -0.9375   0.2625 -0.075 -0.9375   0.2625 -0.075 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -1.0125   0.2405 -0.022 -0.9375   0.2568 -0.0463 -0.9375   0.2568 -0.0463 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -1.0125   0.2162 -0.0057 -0.9375   0.2405 -0.022 -0.9375   0.2405 -0.022 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.0125   0.1875 0 -0.9375   0.2162 -0.0057 -0.9375   0.2162 -0.0057 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.1443 -1.0875   0.0662 -0.1443 -1.0125   0.0375 -0.15 -1.0125   0.0375 -0.15 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.128 -1.0875   0.0905 -0.128 -1.0125   0.0662 -0.1443 -1.0125   0.0662 -0.1443 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.1037 -1.0875   0.1068 -0.1037 -1.0125   0.0905 -0.128 -1.0125   0.0905 -0.128 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -1.0875   0.1125 -0.075 -1.0125   0.1068 -0.1037 -1.0125   0.1068 -0.1037 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.0463 -1.0875   0.1068 -0.0463 -1.0125   0.1125 -0.075 -1.0125   0.1125 -0.075 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.022 -1.0875   0.0905 -0.022 -1.0125   0.1068 -0.0463 -1.0125   0.1068 -0.0463 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.0057 -1.0875   0.0662 -0.0057 -1.0125   0.0905 -0.022 -1.0125   0.0905 -0.022 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.0375 0 -1.0875   0.0375 0 -1.0125   0.0662 -0.0057 -1.0125   0.0662 -0.0057 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2162 -0.1443 -1.1625   0.1875 -0.15 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2405 -0.128 -1.1625   0.2162 -0.1443 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2568 -0.1037 -1.1625   0.2405 -0.128 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2625 -0.075 -1.1625   0.2568 -0.1037 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2568 -0.0463 -1.1625   0.2625 -0.075 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2405 -0.022 -1.1625   0.2568 -0.0463 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.2162 -0.0057 -1.1625   0.2405 -0.022 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.1625   0.1875 0 -1.1625   0.2162 -0.0057 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.1875 -0.15 -1.0875   0.2162 -0.1443 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2162 -0.1443 -1.0875   0.2405 -0.128 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2405 -0.128 -1.0875   0.2568 -0.1037 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2568 -0.1037 -1.0875   0.2625 -0.075 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2625 -0.075 -1.0875   0.2568 -0.0463 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2568 -0.0463 -1.0875   0.2405 -0.022 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2405 -0.022 -1.0875   0.2162 -0.0057 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0875   0.2162 -0.0057 -1.0875   0.1875 0 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -1.1625   0.2162 -0.1443 -1.0875   0.1875 -0.15 -1.0875   0.1875 -0.15 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -1.1625   0.2405 -0.128 -1.0875   0.2162 -0.1443 -1.0875   0.2162 -0.1443 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -1.1625   0.2568 -0.1037 -1.0875   0.2405 -0.128 -1.0875   0.2405 -0.128 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -1.1625   0.2625 -0.075 -1.0875   0.2568 -0.1037 -1.0875   0.2568 -0.1037 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -1.1625   0.2568 -0.0463 -1.0875   0.2625 -0.075 -1.0875   0.2625 -0.075 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -1.1625   0.2405 -0.022 -1.0875   0.2568 -0.0463 -1.0875   0.2568 -0.0463 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -1.1625   0.2162 -0.0057 -1.0875   0.2405 -0.022 -1.0875   0.2405 -0.022 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.1625   0.1875 0 -1.0875   0.2162 -0.0057 -1.0875   0.2162 -0.0057 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.1443 -1.2375   0.0662 -0.1443 -1.1625   0.0375 -0.15 -1.1625   0.0375 -0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.128 -1.2375   0.0905 -0.128 -1.1625   0.0662 -0.1443 -1.1625   0.0662 -0.1443 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.1037 -1.2375   0.1068 -0.1037 -1.1625   0.0905 -0.128 -1.1625   0.0905 -0.128 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -1.2375   0.1125 -0.075 -1.1625   0.1068 -0.1037 -1.1625   0.1068 -0.1037 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.0463 -1.2375   0.1068 -0.0463 -1.1625   0.1125 -0.075 -1.1625   0.1125 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.022 -1.2375   0.0905 -0.022 -1.1625   0.1068 -0.0463 -1.1625   0.1068 -0.0463 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.0057 -1.2375   0.0662 -0.0057 -1.1625   0.0905 -0.022 -1.1625   0.0905 -0.022 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.0375 0 -1.2375   0.0375 0 -1.1625   0.0662 -0.0057 -1.1625   0.0662 -0.0057 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2162 -0.1443 -1.3125   0.1875 -0.15 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2405 -0.128 -1.3125   0.2162 -0.1443 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2568 -0.1037 -1.3125   0.2405 -0.128 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2625 -0.075 -1.3125   0.2568 -0.1037 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2568 -0.0463 -1.3125   0.2625 -0.075 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2405 -0.022 -1.3125   0.2568 -0.0463 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.2162 -0.0057 -1.3125   0.2405 -0.022 -1.3125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.3125   0.1875 0 -1.3125   0.2162 -0.0057 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -1.2375   0.1875 -0.15 -1.2375   0.1875 -0.15 -1.3125   0.2162 -0.1443 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -1.2375   0.2162 -0.1443 -1.2375   0.2162 -0.1443 -1.3125   0.2405 -0.128 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -1.2375   0.2405 -0.128 -1.2375   0.2405 -0.128 -1.3125   0.2568 -0.1037 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -1.2375   0.2568 -0.1037 -1.2375   0.2568 -0.1037 -1.3125   0.2625 -0.075 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -1.2375   0.2625 -0.075 -1.2375   0.2625 -0.075 -1.3125   0.2568 -0.0463 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -1.2375   0.2568 -0.0463 -1.2375   0.2568 -0.0463 -1.3125   0.2405 -0.022 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -1.2375   0.2405 -0.022 -1.2375   0.2405 -0.022 -1.3125   0.2162 -0.0057 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.2375   0.2162 -0.0057 -1.2375   0.2162 -0.0057 -1.3125   0.1875 0 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -1.0875   0.0375 -0.15 -1.0875   0.0375 -0.15 -1.1625   0.1875 -0.15 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.1625   0.0375 0 -1.1625   0.0375 0 -1.0875   0.1875 0 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.3125   0.1875 -0.15 -1.3125   0.0375 -0.15 -1.3125   0.0375 0 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.0375 -0.15 -1.3125   0.1875 -0.15 -1.3125   0.1875 -0.15 -1.2375   0.0375 -0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.3125   0.0375 0 -1.3125   0.0375 0 -1.2375   0.1875 0 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.0375 -0.15 -0.9375   0.0375 -0.15 -1.0125   0.1875 -0.15 -1.0125   0.1875 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.9375   0.1875 0 -1.0125   0.0375 0 -1.0125   0.0375 0 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.0377 0 -1.3125   0.0377 -0.15 -1.3125   0 -0.15 -1.3125   0 0 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.0377 0 -0.9375   0.0377 0 -1.3125   0 0 -1.3125   0 0 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.0377 -0.15 -1.3125   0.0377 -0.15 -0.9375   0 -0.15 -0.9375   0 -0.15 -1.3125 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -1.0188   0.2531 -0.075 -1.0125   0.2481 -0.1001 -1.0125   0.233 -0.0938 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -1.0188   0.2481 -0.1001 -1.0125   0.2339 -0.1214 -1.0125   0.2223 -0.1098 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -1.0188   0.2339 -0.1214 -1.0125   0.2126 -0.1356 -1.0125   0.2063 -0.1205 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -1.0188   0.2126 -0.1356 -1.0125   0.1875 -0.1406 -1.0125   0.1875 -0.1242 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -1.0188   0.1875 -0.1406 -1.0125   0.1624 -0.1356 -1.0125   0.1687 -0.1205 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -1.0188   0.1624 -0.1356 -1.0125   0.1411 -0.1214 -1.0125   0.1527 -0.1098 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -1.0188   0.1411 -0.1214 -1.0125   0.1269 -0.1001 -1.0125   0.142 -0.0938 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -1.0188   0.1269 -0.1001 -1.0125   0.1219 -0.075 -1.0125   0.1383 -0.075 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -1.0188   0.1219 -0.075 -1.0125   0.1269 -0.0499 -1.0125   0.142 -0.0562 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -1.0188   0.1269 -0.0499 -1.0125   0.1411 -0.0286 -1.0125   0.1527 -0.0402 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -1.0188   0.1411 -0.0286 -1.0125   0.1624 -0.0144 -1.0125   0.1687 -0.0295 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -1.0188   0.1624 -0.0144 -1.0125   0.1875 -0.0094 -1.0125   0.1875 -0.0258 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -1.0188   0.1875 -0.0094 -1.0125   0.2126 -0.0144 -1.0125   0.2063 -0.0295 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -1.0188   0.2126 -0.0144 -1.0125   0.2339 -0.0286 -1.0125   0.2223 -0.0402 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -1.0188   0.2339 -0.0286 -1.0125   0.2481 -0.0499 -1.0125   0.233 -0.0562 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -1.0188   0.2481 -0.0499 -1.0125   0.2531 -0.075 -1.0125   0.2367 -0.075 -1.0188 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -1.0188   0.233 -0.0938 -1.0188   0.2102 -0.0844 -1.0252   0.2121 -0.075 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -1.0188   0.2223 -0.1098 -1.0188   0.2049 -0.0924 -1.0252   0.2102 -0.0844 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -1.0188   0.2063 -0.1205 -1.0188   0.1969 -0.0977 -1.0252   0.2049 -0.0924 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -1.0188   0.1875 -0.1242 -1.0188   0.1875 -0.0996 -1.0252   0.1969 -0.0977 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -1.0188   0.1687 -0.1205 -1.0188   0.1781 -0.0977 -1.0252   0.1875 -0.0996 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -1.0188   0.1527 -0.1098 -1.0188   0.1701 -0.0924 -1.0252   0.1781 -0.0977 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -1.0188   0.142 -0.0938 -1.0188   0.1648 -0.0844 -1.0252   0.1701 -0.0924 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -1.0188   0.1383 -0.075 -1.0188   0.1629 -0.075 -1.0252   0.1648 -0.0844 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -1.0188   0.142 -0.0562 -1.0188   0.1648 -0.0656 -1.0252   0.1629 -0.075 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -1.0188   0.1527 -0.0402 -1.0188   0.1701 -0.0576 -1.0252   0.1648 -0.0656 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -1.0188   0.1687 -0.0295 -1.0188   0.1781 -0.0523 -1.0252   0.1701 -0.0576 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -1.0188   0.1875 -0.0258 -1.0188   0.1875 -0.0504 -1.0252   0.1781 -0.0523 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -1.0188   0.2063 -0.0295 -1.0188   0.1969 -0.0523 -1.0252   0.1875 -0.0504 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -1.0188   0.2223 -0.0402 -1.0188   0.2049 -0.0576 -1.0252   0.1969 -0.0523 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -1.0188   0.233 -0.0562 -1.0188   0.2102 -0.0656 -1.0252   0.2049 -0.0576 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -1.0188   0.2367 -0.075 -1.0188   0.2121 -0.075 -1.0252   0.2102 -0.0656 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.2121 -0.075 -1.0252   0.2102 -0.0844 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.2102 -0.0844 -1.0252   0.2049 -0.0924 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.2049 -0.0924 -1.0252   0.1969 -0.0977 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1969 -0.0977 -1.0252   0.1875 -0.0996 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1875 -0.0996 -1.0252   0.1781 -0.0977 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1781 -0.0977 -1.0252   0.1701 -0.0924 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1701 -0.0924 -1.0252   0.1648 -0.0844 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1648 -0.0844 -1.0252   0.1629 -0.075 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1629 -0.075 -1.0252   0.1648 -0.0656 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1648 -0.0656 -1.0252   0.1701 -0.0576 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1701 -0.0576 -1.0252   0.1781 -0.0523 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1781 -0.0523 -1.0252   0.1875 -0.0504 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1875 -0.0504 -1.0252   0.1969 -0.0523 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.1969 -0.0523 -1.0252   0.2049 -0.0576 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.2049 -0.0576 -1.0252   0.2102 -0.0656 -1.0252 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.0266   0.2102 -0.0656 -1.0252   0.2121 -0.075 -1.0252 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -1.0125   0.2625 -0.075 -1.0125   0.2531 -0.075 -1.0125   0.2481 -0.0499 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -1.0125   0.2568 -0.0463 -1.0125   0.2481 -0.0499 -1.0125   0.2339 -0.0286 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -1.0125   0.2405 -0.022 -1.0125   0.2339 -0.0286 -1.0125   0.2126 -0.0144 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.0125   0.2162 -0.0057 -1.0125   0.2126 -0.0144 -1.0125   0.1875 -0.0094 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.0057 -1.0125   0.1875 0 -1.0125   0.1875 -0.0094 -1.0125   0.1624 -0.0144 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.022 -1.0125   0.1588 -0.0057 -1.0125   0.1624 -0.0144 -1.0125   0.1411 -0.0286 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.0463 -1.0125   0.1345 -0.022 -1.0125   0.1411 -0.0286 -1.0125   0.1269 -0.0499 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -1.0125   0.1182 -0.0463 -1.0125   0.1269 -0.0499 -1.0125   0.1219 -0.075 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.1037 -1.0125   0.1125 -0.075 -1.0125   0.1219 -0.075 -1.0125   0.1269 -0.1001 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.128 -1.0125   0.1182 -0.1037 -1.0125   0.1269 -0.1001 -1.0125   0.1411 -0.1214 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.1443 -1.0125   0.1345 -0.128 -1.0125   0.1411 -0.1214 -1.0125   0.1624 -0.1356 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -1.0125   0.1588 -0.1443 -1.0125   0.1624 -0.1356 -1.0125   0.1875 -0.1406 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -1.0125   0.1875 -0.15 -1.0125   0.1875 -0.1406 -1.0125   0.2126 -0.1356 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -1.0125   0.2162 -0.1443 -1.0125   0.2126 -0.1356 -1.0125   0.2339 -0.1214 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -1.0125   0.2405 -0.128 -1.0125   0.2339 -0.1214 -1.0125   0.2481 -0.1001 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -1.0125   0.2568 -0.1037 -1.0125   0.2481 -0.1001 -1.0125   0.2531 -0.075 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.0057 -1.0125   0.1125 0 -1.0125   0.1875 0 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.022 -1.0125   0.1125 0 -1.0125   0.1588 -0.0057 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.0463 -1.0125   0.1125 0 -1.0125   0.1345 -0.022 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.0125   0.1125 0 -1.0125   0.1182 -0.0463 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.1037 -1.0125   0.1125 -0.15 -1.0125   0.1125 -0.075 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.128 -1.0125   0.1125 -0.15 -1.0125   0.1182 -0.1037 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.1443 -1.0125   0.1125 -0.15 -1.0125   0.1345 -0.128 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.15 -1.0125   0.1125 -0.15 -1.0125   0.1588 -0.1443 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -1.0125   0.1125 -0.15 -1.0125   0.0375 -0.15 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -1.0125   0.1125 -0.15 -1.0125   0.0662 -0.1443 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -1.0125   0.1125 -0.15 -1.0125   0.0905 -0.128 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.0125   0.1125 -0.15 -1.0125   0.1068 -0.1037 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -1.0125   0.1125 0 -1.0125   0.1125 -0.075 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -1.0125   0.1125 0 -1.0125   0.1068 -0.0463 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -1.0125   0.1125 0 -1.0125   0.0905 -0.022 -1.0125 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -1.0125   0.1125 0 -1.0125   0.0662 -0.0057 -1.0125 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -1.2312   0.233 -0.0938 -1.2312   0.2481 -0.1001 -1.2375   0.2531 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -1.2312   0.2223 -0.1098 -1.2312   0.2339 -0.1214 -1.2375   0.2481 -0.1001 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -1.2312   0.2063 -0.1205 -1.2312   0.2126 -0.1356 -1.2375   0.2339 -0.1214 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -1.2312   0.1875 -0.1242 -1.2312   0.1875 -0.1406 -1.2375   0.2126 -0.1356 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -1.2312   0.1687 -0.1205 -1.2312   0.1624 -0.1356 -1.2375   0.1875 -0.1406 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -1.2312   0.1527 -0.1098 -1.2312   0.1411 -0.1214 -1.2375   0.1624 -0.1356 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -1.2312   0.142 -0.0938 -1.2312   0.1269 -0.1001 -1.2375   0.1411 -0.1214 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -1.2312   0.1383 -0.075 -1.2312   0.1219 -0.075 -1.2375   0.1269 -0.1001 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -1.2312   0.142 -0.0562 -1.2312   0.1269 -0.0499 -1.2375   0.1219 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -1.2312   0.1527 -0.0402 -1.2312   0.1411 -0.0286 -1.2375   0.1269 -0.0499 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -1.2312   0.1687 -0.0295 -1.2312   0.1624 -0.0144 -1.2375   0.1411 -0.0286 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -1.2312   0.1875 -0.0258 -1.2312   0.1875 -0.0094 -1.2375   0.1624 -0.0144 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -1.2312   0.2063 -0.0295 -1.2312   0.2126 -0.0144 -1.2375   0.1875 -0.0094 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -1.2312   0.2223 -0.0402 -1.2312   0.2339 -0.0286 -1.2375   0.2126 -0.0144 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -1.2312   0.233 -0.0562 -1.2312   0.2481 -0.0499 -1.2375   0.2339 -0.0286 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -1.2312   0.2367 -0.075 -1.2312   0.2531 -0.075 -1.2375   0.2481 -0.0499 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -1.2312   0.2121 -0.075 -1.2248   0.2102 -0.0844 -1.2248   0.233 -0.0938 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -1.2312   0.2102 -0.0844 -1.2248   0.2049 -0.0924 -1.2248   0.2223 -0.1098 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -1.2312   0.2049 -0.0924 -1.2248   0.1969 -0.0977 -1.2248   0.2063 -0.1205 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -1.2312   0.1969 -0.0977 -1.2248   0.1875 -0.0996 -1.2248   0.1875 -0.1242 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -1.2312   0.1875 -0.0996 -1.2248   0.1781 -0.0977 -1.2248   0.1687 -0.1205 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -1.2312   0.1781 -0.0977 -1.2248   0.1701 -0.0924 -1.2248   0.1527 -0.1098 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -1.2312   0.1701 -0.0924 -1.2248   0.1648 -0.0844 -1.2248   0.142 -0.0938 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -1.2312   0.1648 -0.0844 -1.2248   0.1629 -0.075 -1.2248   0.1383 -0.075 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -1.2312   0.1629 -0.075 -1.2248   0.1648 -0.0656 -1.2248   0.142 -0.0562 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -1.2312   0.1648 -0.0656 -1.2248   0.1701 -0.0576 -1.2248   0.1527 -0.0402 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -1.2312   0.1701 -0.0576 -1.2248   0.1781 -0.0523 -1.2248   0.1687 -0.0295 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -1.2312   0.1781 -0.0523 -1.2248   0.1875 -0.0504 -1.2248   0.1875 -0.0258 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -1.2312   0.1875 -0.0504 -1.2248   0.1969 -0.0523 -1.2248   0.2063 -0.0295 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -1.2312   0.1969 -0.0523 -1.2248   0.2049 -0.0576 -1.2248   0.2223 -0.0402 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -1.2312   0.2049 -0.0576 -1.2248   0.2102 -0.0656 -1.2248   0.233 -0.0562 -1.2312 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -1.2312   0.2102 -0.0656 -1.2248   0.2121 -0.075 -1.2248   0.2367 -0.075 -1.2312 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.2102 -0.0844 -1.2248   0.2121 -0.075 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.2049 -0.0924 -1.2248   0.2102 -0.0844 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1969 -0.0977 -1.2248   0.2049 -0.0924 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1875 -0.0996 -1.2248   0.1969 -0.0977 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1781 -0.0977 -1.2248   0.1875 -0.0996 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1701 -0.0924 -1.2248   0.1781 -0.0977 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1648 -0.0844 -1.2248   0.1701 -0.0924 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1629 -0.075 -1.2248   0.1648 -0.0844 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1648 -0.0656 -1.2248   0.1629 -0.075 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1701 -0.0576 -1.2248   0.1648 -0.0656 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1781 -0.0523 -1.2248   0.1701 -0.0576 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1875 -0.0504 -1.2248   0.1781 -0.0523 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.1969 -0.0523 -1.2248   0.1875 -0.0504 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.2049 -0.0576 -1.2248   0.1969 -0.0523 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.2102 -0.0656 -1.2248   0.2049 -0.0576 -1.2248 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -1.2234   0.2121 -0.075 -1.2248   0.2102 -0.0656 -1.2248 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -1.2375   0.2481 -0.0499 -1.2375   0.2531 -0.075 -1.2375   0.2625 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -1.2375   0.2339 -0.0286 -1.2375   0.2481 -0.0499 -1.2375   0.2568 -0.0463 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -1.2375   0.2126 -0.0144 -1.2375   0.2339 -0.0286 -1.2375   0.2405 -0.022 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -1.2375   0.1875 -0.0094 -1.2375   0.2126 -0.0144 -1.2375   0.2162 -0.0057 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.0057 -1.2375   0.1624 -0.0144 -1.2375   0.1875 -0.0094 -1.2375   0.1875 0 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.022 -1.2375   0.1411 -0.0286 -1.2375   0.1624 -0.0144 -1.2375   0.1588 -0.0057 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.0463 -1.2375   0.1269 -0.0499 -1.2375   0.1411 -0.0286 -1.2375   0.1345 -0.022 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -1.2375   0.1219 -0.075 -1.2375   0.1269 -0.0499 -1.2375   0.1182 -0.0463 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.1037 -1.2375   0.1269 -0.1001 -1.2375   0.1219 -0.075 -1.2375   0.1125 -0.075 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.128 -1.2375   0.1411 -0.1214 -1.2375   0.1269 -0.1001 -1.2375   0.1182 -0.1037 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.1443 -1.2375   0.1624 -0.1356 -1.2375   0.1411 -0.1214 -1.2375   0.1345 -0.128 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -1.2375   0.1875 -0.1406 -1.2375   0.1624 -0.1356 -1.2375   0.1588 -0.1443 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -1.2375   0.2126 -0.1356 -1.2375   0.1875 -0.1406 -1.2375   0.1875 -0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -1.2375   0.2339 -0.1214 -1.2375   0.2126 -0.1356 -1.2375   0.2162 -0.1443 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -1.2375   0.2481 -0.1001 -1.2375   0.2339 -0.1214 -1.2375   0.2405 -0.128 -1.2375 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -1.2375   0.2531 -0.075 -1.2375   0.2481 -0.1001 -1.2375   0.2568 -0.1037 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.0057 -1.2375   0.1875 0 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.022 -1.2375   0.1588 -0.0057 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.0463 -1.2375   0.1345 -0.022 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.2375   0.1182 -0.0463 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.1037 -1.2375   0.1125 -0.075 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.128 -1.2375   0.1182 -0.1037 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.1443 -1.2375   0.1345 -0.128 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.15 -1.2375   0.1588 -0.1443 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -1.2375   0.0375 -0.15 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -1.2375   0.0662 -0.1443 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -1.2375   0.0905 -0.128 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.2375   0.1068 -0.1037 -1.2375   0.1125 -0.15 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -1.2375   0.1125 -0.075 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -1.2375   0.1068 -0.0463 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -1.2375   0.0905 -0.022 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -1.2375   0.0662 -0.0057 -1.2375   0.1125 0 -1.2375 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -1.1625   0.1125 -0.15 -1.1625   0.0375 -0.15 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -1.1625   0.1125 -0.15 -1.1625   0.0662 -0.1443 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -1.1625   0.1125 -0.15 -1.1625   0.0905 -0.128 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.1625   0.1125 -0.15 -1.1625   0.1068 -0.1037 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -1.1625   0.1125 0 -1.1625   0.1125 -0.075 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -1.1625   0.1125 0 -1.1625   0.1068 -0.0463 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -1.1625   0.1125 0 -1.1625   0.0905 -0.022 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -1.1625   0.1125 0 -1.1625   0.0662 -0.0057 -1.1625 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.15 -1.1625   0.1125 0 -1.1625   0.1875 0 -1.1625   0.1875 -0.15 -1.1625 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -1.0875   0.0375 -0.15 -1.0875   0.1125 -0.15 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -1.0875   0.0662 -0.1443 -1.0875   0.1125 -0.15 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -1.0875   0.0905 -0.128 -1.0875   0.1125 -0.15 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -1.0875   0.1068 -0.1037 -1.0875   0.1125 -0.15 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -1.0875   0.1125 -0.075 -1.0875   0.1125 0 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -1.0875   0.1068 -0.0463 -1.0875   0.1125 0 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -1.0875   0.0905 -0.022 -1.0875   0.1125 0 -1.0875 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -1.0875   0.0662 -0.0057 -1.0875   0.1125 0 -1.0875 LAYER ursussensorsuite
+QUAD ld_white 0.1125 0 -1.0875   0.1125 -0.15 -1.0875   0.1875 -0.15 -1.0875   0.1875 0 -1.0875 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -0.5625   -0.75 0 -0.5625   -0.75 0 -0.9375   -0.75 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0 -0.15 -0.5625   0 0 -0.5625   -0.75 0 -0.5625   -0.75 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -0.8625   -0.075 -0.075 -0.8625   -0.075 -0.075 -0.6375   -0.675 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -0.8625   -0.675 -0.15 -0.8625   -0.075 -0.15 -0.8625   -0.075 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white -0.675 -0.075 -0.6375   -0.675 -0.15 -0.6375   -0.675 -0.15 -0.8625   -0.675 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white -0.075 -0.075 -0.6375   -0.075 -0.15 -0.6375   -0.675 -0.15 -0.6375   -0.675 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -0.075 -0.075 -0.8625   -0.075 -0.15 -0.8625   -0.075 -0.15 -0.6375   -0.075 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0 -0.15 -0.9375   -0.075 -0.15 -0.8625   -0.675 -0.15 -0.8625   -0.75 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -0.9375   -0.675 -0.15 -0.8625   -0.675 -0.15 -0.6375   -0.75 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.75 -0.15 -0.5625   -0.675 -0.15 -0.6375   -0.075 -0.15 -0.6375   0 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0 -0.15 -0.5625   -0.075 -0.15 -0.6375   -0.075 -0.15 -0.8625   0 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white -0.75 0 -0.9375   -0.75 0 -0.5625   0 0 -0.5625   0 0 -0.9375 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.1875 -0.15 -0.5625   0.2162 -0.1443 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2162 -0.1443 -0.5625   0.2405 -0.128 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2405 -0.128 -0.5625   0.2568 -0.1037 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2568 -0.1037 -0.5625   0.2625 -0.075 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2625 -0.075 -0.5625   0.2568 -0.0463 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2568 -0.0463 -0.5625   0.2405 -0.022 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2405 -0.022 -0.5625   0.2162 -0.0057 -0.5625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.5625   0.2162 -0.0057 -0.5625   0.1875 0 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -0.6375   0.2162 -0.1443 -0.5625   0.1875 -0.15 -0.5625   0.1875 -0.15 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -0.6375   0.2405 -0.128 -0.5625   0.2162 -0.1443 -0.5625   0.2162 -0.1443 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -0.6375   0.2568 -0.1037 -0.5625   0.2405 -0.128 -0.5625   0.2405 -0.128 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -0.6375   0.2625 -0.075 -0.5625   0.2568 -0.1037 -0.5625   0.2568 -0.1037 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -0.6375   0.2568 -0.0463 -0.5625   0.2625 -0.075 -0.5625   0.2625 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -0.6375   0.2405 -0.022 -0.5625   0.2568 -0.0463 -0.5625   0.2568 -0.0463 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -0.6375   0.2162 -0.0057 -0.5625   0.2405 -0.022 -0.5625   0.2405 -0.022 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.6375   0.1875 0 -0.5625   0.2162 -0.0057 -0.5625   0.2162 -0.0057 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.1443 -0.7125   0.0662 -0.1443 -0.6375   0.0375 -0.15 -0.6375   0.0375 -0.15 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.128 -0.7125   0.0905 -0.128 -0.6375   0.0662 -0.1443 -0.6375   0.0662 -0.1443 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.1037 -0.7125   0.1068 -0.1037 -0.6375   0.0905 -0.128 -0.6375   0.0905 -0.128 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -0.7125   0.1125 -0.075 -0.6375   0.1068 -0.1037 -0.6375   0.1068 -0.1037 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.0463 -0.7125   0.1068 -0.0463 -0.6375   0.1125 -0.075 -0.6375   0.1125 -0.075 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.022 -0.7125   0.0905 -0.022 -0.6375   0.1068 -0.0463 -0.6375   0.1068 -0.0463 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.0057 -0.7125   0.0662 -0.0057 -0.6375   0.0905 -0.022 -0.6375   0.0905 -0.022 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.0375 0 -0.7125   0.0375 0 -0.6375   0.0662 -0.0057 -0.6375   0.0662 -0.0057 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2162 -0.1443 -0.7875   0.1875 -0.15 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2405 -0.128 -0.7875   0.2162 -0.1443 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2568 -0.1037 -0.7875   0.2405 -0.128 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2625 -0.075 -0.7875   0.2568 -0.1037 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2568 -0.0463 -0.7875   0.2625 -0.075 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2405 -0.022 -0.7875   0.2568 -0.0463 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.2162 -0.0057 -0.7875   0.2405 -0.022 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7875   0.1875 0 -0.7875   0.2162 -0.0057 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.1875 -0.15 -0.7125   0.2162 -0.1443 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2162 -0.1443 -0.7125   0.2405 -0.128 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2405 -0.128 -0.7125   0.2568 -0.1037 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2568 -0.1037 -0.7125   0.2625 -0.075 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2625 -0.075 -0.7125   0.2568 -0.0463 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2568 -0.0463 -0.7125   0.2405 -0.022 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2405 -0.022 -0.7125   0.2162 -0.0057 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.7125   0.2162 -0.0057 -0.7125   0.1875 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -0.7875   0.2162 -0.1443 -0.7125   0.1875 -0.15 -0.7125   0.1875 -0.15 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -0.7875   0.2405 -0.128 -0.7125   0.2162 -0.1443 -0.7125   0.2162 -0.1443 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -0.7875   0.2568 -0.1037 -0.7125   0.2405 -0.128 -0.7125   0.2405 -0.128 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -0.7875   0.2625 -0.075 -0.7125   0.2568 -0.1037 -0.7125   0.2568 -0.1037 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -0.7875   0.2568 -0.0463 -0.7125   0.2625 -0.075 -0.7125   0.2625 -0.075 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -0.7875   0.2405 -0.022 -0.7125   0.2568 -0.0463 -0.7125   0.2568 -0.0463 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -0.7875   0.2162 -0.0057 -0.7125   0.2405 -0.022 -0.7125   0.2405 -0.022 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.7875   0.1875 0 -0.7125   0.2162 -0.0057 -0.7125   0.2162 -0.0057 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.1443 -0.8625   0.0662 -0.1443 -0.7875   0.0375 -0.15 -0.7875   0.0375 -0.15 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.128 -0.8625   0.0905 -0.128 -0.7875   0.0662 -0.1443 -0.7875   0.0662 -0.1443 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.1037 -0.8625   0.1068 -0.1037 -0.7875   0.0905 -0.128 -0.7875   0.0905 -0.128 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -0.8625   0.1125 -0.075 -0.7875   0.1068 -0.1037 -0.7875   0.1068 -0.1037 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1068 -0.0463 -0.8625   0.1068 -0.0463 -0.7875   0.1125 -0.075 -0.7875   0.1125 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.0905 -0.022 -0.8625   0.0905 -0.022 -0.7875   0.1068 -0.0463 -0.7875   0.1068 -0.0463 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.0662 -0.0057 -0.8625   0.0662 -0.0057 -0.7875   0.0905 -0.022 -0.7875   0.0905 -0.022 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.0375 0 -0.8625   0.0375 0 -0.7875   0.0662 -0.0057 -0.7875   0.0662 -0.0057 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -0.8625   0.1875 -0.15 -0.8625   0.1875 -0.15 -0.9375   0.2162 -0.1443 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -0.8625   0.2162 -0.1443 -0.8625   0.2162 -0.1443 -0.9375   0.2405 -0.128 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -0.8625   0.2405 -0.128 -0.8625   0.2405 -0.128 -0.9375   0.2568 -0.1037 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -0.8625   0.2568 -0.1037 -0.8625   0.2568 -0.1037 -0.9375   0.2625 -0.075 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -0.8625   0.2625 -0.075 -0.8625   0.2625 -0.075 -0.9375   0.2568 -0.0463 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -0.8625   0.2568 -0.0463 -0.8625   0.2568 -0.0463 -0.9375   0.2405 -0.022 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -0.8625   0.2405 -0.022 -0.8625   0.2405 -0.022 -0.9375   0.2162 -0.0057 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.8625   0.2162 -0.0057 -0.8625   0.2162 -0.0057 -0.9375   0.1875 0 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -0.7125   0.0375 -0.15 -0.7125   0.0375 -0.15 -0.7875   0.1875 -0.15 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.7875   0.0375 0 -0.7875   0.0375 0 -0.7125   0.1875 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.0375 -0.15 -0.9375   0.1875 -0.15 -0.9375   0.1875 -0.15 -0.8625   0.0375 -0.15 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.9375   0.0375 0 -0.9375   0.0375 0 -0.8625   0.1875 0 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.5625   0.0375 0 -0.5625   0.0375 -0.15 -0.5625   0.1875 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.0375 -0.15 -0.5625   0.0375 -0.15 -0.6375   0.1875 -0.15 -0.6375   0.1875 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.5625   0.1875 0 -0.6375   0.0375 0 -0.6375   0.0375 0 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.0377 0 -0.5625   0.0377 0 -0.9375   0 0 -0.9375   0 0 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.0377 -0.15 -0.5625   0.0377 0 -0.5625   0 0 -0.5625   0 -0.15 -0.5625 LAYER ursussensorsuite
+QUAD ld_white 0.0377 -0.15 -0.9375   0.0377 -0.15 -0.5625   0 -0.15 -0.5625   0 -0.15 -0.9375 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -0.6438   0.2531 -0.075 -0.6375   0.2481 -0.1001 -0.6375   0.233 -0.0938 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -0.6438   0.2481 -0.1001 -0.6375   0.2339 -0.1214 -0.6375   0.2223 -0.1098 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -0.6438   0.2339 -0.1214 -0.6375   0.2126 -0.1356 -0.6375   0.2063 -0.1205 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -0.6438   0.2126 -0.1356 -0.6375   0.1875 -0.1406 -0.6375   0.1875 -0.1242 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -0.6438   0.1875 -0.1406 -0.6375   0.1624 -0.1356 -0.6375   0.1687 -0.1205 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -0.6438   0.1624 -0.1356 -0.6375   0.1411 -0.1214 -0.6375   0.1527 -0.1098 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -0.6438   0.1411 -0.1214 -0.6375   0.1269 -0.1001 -0.6375   0.142 -0.0938 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -0.6438   0.1269 -0.1001 -0.6375   0.1219 -0.075 -0.6375   0.1383 -0.075 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -0.6438   0.1219 -0.075 -0.6375   0.1269 -0.0499 -0.6375   0.142 -0.0562 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -0.6438   0.1269 -0.0499 -0.6375   0.1411 -0.0286 -0.6375   0.1527 -0.0402 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -0.6438   0.1411 -0.0286 -0.6375   0.1624 -0.0144 -0.6375   0.1687 -0.0295 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -0.6438   0.1624 -0.0144 -0.6375   0.1875 -0.0094 -0.6375   0.1875 -0.0258 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -0.6438   0.1875 -0.0094 -0.6375   0.2126 -0.0144 -0.6375   0.2063 -0.0295 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -0.6438   0.2126 -0.0144 -0.6375   0.2339 -0.0286 -0.6375   0.2223 -0.0402 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -0.6438   0.2339 -0.0286 -0.6375   0.2481 -0.0499 -0.6375   0.233 -0.0562 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -0.6438   0.2481 -0.0499 -0.6375   0.2531 -0.075 -0.6375   0.2367 -0.075 -0.6438 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -0.6438   0.233 -0.0938 -0.6438   0.2102 -0.0844 -0.6502   0.2121 -0.075 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -0.6438   0.2223 -0.1098 -0.6438   0.2049 -0.0924 -0.6502   0.2102 -0.0844 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -0.6438   0.2063 -0.1205 -0.6438   0.1969 -0.0977 -0.6502   0.2049 -0.0924 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -0.6438   0.1875 -0.1242 -0.6438   0.1875 -0.0996 -0.6502   0.1969 -0.0977 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -0.6438   0.1687 -0.1205 -0.6438   0.1781 -0.0977 -0.6502   0.1875 -0.0996 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -0.6438   0.1527 -0.1098 -0.6438   0.1701 -0.0924 -0.6502   0.1781 -0.0977 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -0.6438   0.142 -0.0938 -0.6438   0.1648 -0.0844 -0.6502   0.1701 -0.0924 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -0.6438   0.1383 -0.075 -0.6438   0.1629 -0.075 -0.6502   0.1648 -0.0844 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -0.6438   0.142 -0.0562 -0.6438   0.1648 -0.0656 -0.6502   0.1629 -0.075 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -0.6438   0.1527 -0.0402 -0.6438   0.1701 -0.0576 -0.6502   0.1648 -0.0656 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -0.6438   0.1687 -0.0295 -0.6438   0.1781 -0.0523 -0.6502   0.1701 -0.0576 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -0.6438   0.1875 -0.0258 -0.6438   0.1875 -0.0504 -0.6502   0.1781 -0.0523 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -0.6438   0.2063 -0.0295 -0.6438   0.1969 -0.0523 -0.6502   0.1875 -0.0504 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -0.6438   0.2223 -0.0402 -0.6438   0.2049 -0.0576 -0.6502   0.1969 -0.0523 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -0.6438   0.233 -0.0562 -0.6438   0.2102 -0.0656 -0.6502   0.2049 -0.0576 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -0.6438   0.2367 -0.075 -0.6438   0.2121 -0.075 -0.6502   0.2102 -0.0656 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.2121 -0.075 -0.6502   0.2102 -0.0844 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.2102 -0.0844 -0.6502   0.2049 -0.0924 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.2049 -0.0924 -0.6502   0.1969 -0.0977 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1969 -0.0977 -0.6502   0.1875 -0.0996 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1875 -0.0996 -0.6502   0.1781 -0.0977 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1781 -0.0977 -0.6502   0.1701 -0.0924 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1701 -0.0924 -0.6502   0.1648 -0.0844 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1648 -0.0844 -0.6502   0.1629 -0.075 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1629 -0.075 -0.6502   0.1648 -0.0656 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1648 -0.0656 -0.6502   0.1701 -0.0576 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1701 -0.0576 -0.6502   0.1781 -0.0523 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1781 -0.0523 -0.6502   0.1875 -0.0504 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1875 -0.0504 -0.6502   0.1969 -0.0523 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.1969 -0.0523 -0.6502   0.2049 -0.0576 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.2049 -0.0576 -0.6502   0.2102 -0.0656 -0.6502 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.6516   0.2102 -0.0656 -0.6502   0.2121 -0.075 -0.6502 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -0.6375   0.2625 -0.075 -0.6375   0.2531 -0.075 -0.6375   0.2481 -0.0499 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -0.6375   0.2568 -0.0463 -0.6375   0.2481 -0.0499 -0.6375   0.2339 -0.0286 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -0.6375   0.2405 -0.022 -0.6375   0.2339 -0.0286 -0.6375   0.2126 -0.0144 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.6375   0.2162 -0.0057 -0.6375   0.2126 -0.0144 -0.6375   0.1875 -0.0094 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.0057 -0.6375   0.1875 0 -0.6375   0.1875 -0.0094 -0.6375   0.1624 -0.0144 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.022 -0.6375   0.1588 -0.0057 -0.6375   0.1624 -0.0144 -0.6375   0.1411 -0.0286 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.0463 -0.6375   0.1345 -0.022 -0.6375   0.1411 -0.0286 -0.6375   0.1269 -0.0499 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -0.6375   0.1182 -0.0463 -0.6375   0.1269 -0.0499 -0.6375   0.1219 -0.075 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.1037 -0.6375   0.1125 -0.075 -0.6375   0.1219 -0.075 -0.6375   0.1269 -0.1001 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.128 -0.6375   0.1182 -0.1037 -0.6375   0.1269 -0.1001 -0.6375   0.1411 -0.1214 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.1443 -0.6375   0.1345 -0.128 -0.6375   0.1411 -0.1214 -0.6375   0.1624 -0.1356 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -0.6375   0.1588 -0.1443 -0.6375   0.1624 -0.1356 -0.6375   0.1875 -0.1406 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -0.6375   0.1875 -0.15 -0.6375   0.1875 -0.1406 -0.6375   0.2126 -0.1356 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -0.6375   0.2162 -0.1443 -0.6375   0.2126 -0.1356 -0.6375   0.2339 -0.1214 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -0.6375   0.2405 -0.128 -0.6375   0.2339 -0.1214 -0.6375   0.2481 -0.1001 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -0.6375   0.2568 -0.1037 -0.6375   0.2481 -0.1001 -0.6375   0.2531 -0.075 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.0057 -0.6375   0.1125 0 -0.6375   0.1875 0 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.022 -0.6375   0.1125 0 -0.6375   0.1588 -0.0057 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.0463 -0.6375   0.1125 0 -0.6375   0.1345 -0.022 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.6375   0.1125 0 -0.6375   0.1182 -0.0463 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.1037 -0.6375   0.1125 -0.15 -0.6375   0.1125 -0.075 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.128 -0.6375   0.1125 -0.15 -0.6375   0.1182 -0.1037 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.1443 -0.6375   0.1125 -0.15 -0.6375   0.1345 -0.128 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.15 -0.6375   0.1125 -0.15 -0.6375   0.1588 -0.1443 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -0.6375   0.1125 -0.15 -0.6375   0.0375 -0.15 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -0.6375   0.1125 -0.15 -0.6375   0.0662 -0.1443 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -0.6375   0.1125 -0.15 -0.6375   0.0905 -0.128 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.6375   0.1125 -0.15 -0.6375   0.1068 -0.1037 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -0.6375   0.1125 0 -0.6375   0.1125 -0.075 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -0.6375   0.1125 0 -0.6375   0.1068 -0.0463 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -0.6375   0.1125 0 -0.6375   0.0905 -0.022 -0.6375 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -0.6375   0.1125 0 -0.6375   0.0662 -0.0057 -0.6375 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -0.8562   0.233 -0.0938 -0.8562   0.2481 -0.1001 -0.8625   0.2531 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -0.8562   0.2223 -0.1098 -0.8562   0.2339 -0.1214 -0.8625   0.2481 -0.1001 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -0.8562   0.2063 -0.1205 -0.8562   0.2126 -0.1356 -0.8625   0.2339 -0.1214 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -0.8562   0.1875 -0.1242 -0.8562   0.1875 -0.1406 -0.8625   0.2126 -0.1356 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -0.8562   0.1687 -0.1205 -0.8562   0.1624 -0.1356 -0.8625   0.1875 -0.1406 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -0.8562   0.1527 -0.1098 -0.8562   0.1411 -0.1214 -0.8625   0.1624 -0.1356 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -0.8562   0.142 -0.0938 -0.8562   0.1269 -0.1001 -0.8625   0.1411 -0.1214 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -0.8562   0.1383 -0.075 -0.8562   0.1219 -0.075 -0.8625   0.1269 -0.1001 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -0.8562   0.142 -0.0562 -0.8562   0.1269 -0.0499 -0.8625   0.1219 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -0.8562   0.1527 -0.0402 -0.8562   0.1411 -0.0286 -0.8625   0.1269 -0.0499 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -0.8562   0.1687 -0.0295 -0.8562   0.1624 -0.0144 -0.8625   0.1411 -0.0286 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -0.8562   0.1875 -0.0258 -0.8562   0.1875 -0.0094 -0.8625   0.1624 -0.0144 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -0.8562   0.2063 -0.0295 -0.8562   0.2126 -0.0144 -0.8625   0.1875 -0.0094 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -0.8562   0.2223 -0.0402 -0.8562   0.2339 -0.0286 -0.8625   0.2126 -0.0144 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -0.8562   0.233 -0.0562 -0.8562   0.2481 -0.0499 -0.8625   0.2339 -0.0286 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -0.8562   0.2367 -0.075 -0.8562   0.2531 -0.075 -0.8625   0.2481 -0.0499 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2367 -0.075 -0.8562   0.2121 -0.075 -0.8498   0.2102 -0.0844 -0.8498   0.233 -0.0938 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0938 -0.8562   0.2102 -0.0844 -0.8498   0.2049 -0.0924 -0.8498   0.2223 -0.1098 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.1098 -0.8562   0.2049 -0.0924 -0.8498   0.1969 -0.0977 -0.8498   0.2063 -0.1205 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.1205 -0.8562   0.1969 -0.0977 -0.8498   0.1875 -0.0996 -0.8498   0.1875 -0.1242 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.1242 -0.8562   0.1875 -0.0996 -0.8498   0.1781 -0.0977 -0.8498   0.1687 -0.1205 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.1205 -0.8562   0.1781 -0.0977 -0.8498   0.1701 -0.0924 -0.8498   0.1527 -0.1098 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.1098 -0.8562   0.1701 -0.0924 -0.8498   0.1648 -0.0844 -0.8498   0.142 -0.0938 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0938 -0.8562   0.1648 -0.0844 -0.8498   0.1629 -0.075 -0.8498   0.1383 -0.075 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1383 -0.075 -0.8562   0.1629 -0.075 -0.8498   0.1648 -0.0656 -0.8498   0.142 -0.0562 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.142 -0.0562 -0.8562   0.1648 -0.0656 -0.8498   0.1701 -0.0576 -0.8498   0.1527 -0.0402 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1527 -0.0402 -0.8562   0.1701 -0.0576 -0.8498   0.1781 -0.0523 -0.8498   0.1687 -0.0295 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1687 -0.0295 -0.8562   0.1781 -0.0523 -0.8498   0.1875 -0.0504 -0.8498   0.1875 -0.0258 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.0258 -0.8562   0.1875 -0.0504 -0.8498   0.1969 -0.0523 -0.8498   0.2063 -0.0295 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.2063 -0.0295 -0.8562   0.1969 -0.0523 -0.8498   0.2049 -0.0576 -0.8498   0.2223 -0.0402 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.2223 -0.0402 -0.8562   0.2049 -0.0576 -0.8498   0.2102 -0.0656 -0.8498   0.233 -0.0562 -0.8562 LAYER ursussensorsuite
+QUAD ld_white 0.233 -0.0562 -0.8562   0.2102 -0.0656 -0.8498   0.2121 -0.075 -0.8498   0.2367 -0.075 -0.8562 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.2102 -0.0844 -0.8498   0.2121 -0.075 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.2049 -0.0924 -0.8498   0.2102 -0.0844 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1969 -0.0977 -0.8498   0.2049 -0.0924 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1875 -0.0996 -0.8498   0.1969 -0.0977 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1781 -0.0977 -0.8498   0.1875 -0.0996 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1701 -0.0924 -0.8498   0.1781 -0.0977 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1648 -0.0844 -0.8498   0.1701 -0.0924 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1629 -0.075 -0.8498   0.1648 -0.0844 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1648 -0.0656 -0.8498   0.1629 -0.075 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1701 -0.0576 -0.8498   0.1648 -0.0656 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1781 -0.0523 -0.8498   0.1701 -0.0576 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1875 -0.0504 -0.8498   0.1781 -0.0523 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.1969 -0.0523 -0.8498   0.1875 -0.0504 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.2049 -0.0576 -0.8498   0.1969 -0.0523 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.2102 -0.0656 -0.8498   0.2049 -0.0576 -0.8498 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.075 -0.8484   0.2121 -0.075 -0.8498   0.2102 -0.0656 -0.8498 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.0463 -0.8625   0.2481 -0.0499 -0.8625   0.2531 -0.075 -0.8625   0.2625 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.022 -0.8625   0.2339 -0.0286 -0.8625   0.2481 -0.0499 -0.8625   0.2568 -0.0463 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.0057 -0.8625   0.2126 -0.0144 -0.8625   0.2339 -0.0286 -0.8625   0.2405 -0.022 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 0 -0.8625   0.1875 -0.0094 -0.8625   0.2126 -0.0144 -0.8625   0.2162 -0.0057 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.0057 -0.8625   0.1624 -0.0144 -0.8625   0.1875 -0.0094 -0.8625   0.1875 0 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.022 -0.8625   0.1411 -0.0286 -0.8625   0.1624 -0.0144 -0.8625   0.1588 -0.0057 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.0463 -0.8625   0.1269 -0.0499 -0.8625   0.1411 -0.0286 -0.8625   0.1345 -0.022 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.075 -0.8625   0.1219 -0.075 -0.8625   0.1269 -0.0499 -0.8625   0.1182 -0.0463 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1182 -0.1037 -0.8625   0.1269 -0.1001 -0.8625   0.1219 -0.075 -0.8625   0.1125 -0.075 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1345 -0.128 -0.8625   0.1411 -0.1214 -0.8625   0.1269 -0.1001 -0.8625   0.1182 -0.1037 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1588 -0.1443 -0.8625   0.1624 -0.1356 -0.8625   0.1411 -0.1214 -0.8625   0.1345 -0.128 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.1875 -0.15 -0.8625   0.1875 -0.1406 -0.8625   0.1624 -0.1356 -0.8625   0.1588 -0.1443 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2162 -0.1443 -0.8625   0.2126 -0.1356 -0.8625   0.1875 -0.1406 -0.8625   0.1875 -0.15 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2405 -0.128 -0.8625   0.2339 -0.1214 -0.8625   0.2126 -0.1356 -0.8625   0.2162 -0.1443 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2568 -0.1037 -0.8625   0.2481 -0.1001 -0.8625   0.2339 -0.1214 -0.8625   0.2405 -0.128 -0.8625 LAYER ursussensorsuite
+QUAD ld_white 0.2625 -0.075 -0.8625   0.2531 -0.075 -0.8625   0.2481 -0.1001 -0.8625   0.2568 -0.1037 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.0057 -0.8625   0.1875 0 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.022 -0.8625   0.1588 -0.0057 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.0463 -0.8625   0.1345 -0.022 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.8625   0.1182 -0.0463 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1182 -0.1037 -0.8625   0.1125 -0.075 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1345 -0.128 -0.8625   0.1182 -0.1037 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1588 -0.1443 -0.8625   0.1345 -0.128 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1875 -0.15 -0.8625   0.1588 -0.1443 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -0.8625   0.0375 -0.15 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -0.8625   0.0662 -0.1443 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -0.8625   0.0905 -0.128 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.8625   0.1068 -0.1037 -0.8625   0.1125 -0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -0.8625   0.1125 -0.075 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -0.8625   0.1068 -0.0463 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -0.8625   0.0905 -0.022 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -0.8625   0.0662 -0.0057 -0.8625   0.1125 0 -0.8625 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -0.7875   0.1125 -0.15 -0.7875   0.0375 -0.15 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -0.7875   0.1125 -0.15 -0.7875   0.0662 -0.1443 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -0.7875   0.1125 -0.15 -0.7875   0.0905 -0.128 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.7875   0.1125 -0.15 -0.7875   0.1068 -0.1037 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -0.7875   0.1125 0 -0.7875   0.1125 -0.075 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -0.7875   0.1125 0 -0.7875   0.1068 -0.0463 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -0.7875   0.1125 0 -0.7875   0.0905 -0.022 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -0.7875   0.1125 0 -0.7875   0.0662 -0.0057 -0.7875 LAYER ursussensorsuite
+QUAD ld_white 0.1125 -0.15 -0.7875   0.1125 0 -0.7875   0.1875 0 -0.7875   0.1875 -0.15 -0.7875 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.1443 -0.7125   0.0375 -0.15 -0.7125   0.1125 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.128 -0.7125   0.0662 -0.1443 -0.7125   0.1125 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.1037 -0.7125   0.0905 -0.128 -0.7125   0.1125 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1125 -0.075 -0.7125   0.1068 -0.1037 -0.7125   0.1125 -0.15 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.1068 -0.0463 -0.7125   0.1125 -0.075 -0.7125   0.1125 0 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.0905 -0.022 -0.7125   0.1068 -0.0463 -0.7125   0.1125 0 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.0662 -0.0057 -0.7125   0.0905 -0.022 -0.7125   0.1125 0 -0.7125 LAYER ursussensorsuite
+TRI ld_white 0.0375 0 -0.7125   0.0662 -0.0057 -0.7125   0.1125 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white 0.1125 0 -0.7125   0.1125 -0.15 -0.7125   0.1875 -0.15 -0.7125   0.1875 0 -0.7125 LAYER ursussensorsuite
+QUAD ld_white -0.825 0.15 -0.6375   -0.825 0.225 -0.6375   -0.825 0.225 -1.2375   -0.825 0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.825 0.15 -1.2375   -0.825 0.225 -1.2375   -1.05 0.225 -1.2375   -1.05 0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.15 -1.2375   -1.05 0.225 -1.2375   -1.05 0.225 -0.6375   -1.05 0.15 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.15 -0.6375   -1.05 0.225 -0.6375   -0.825 0.225 -0.6375   -0.825 0.15 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -0.975 0.225 -0.6375   -0.975 0.225 -1.2375   -0.9 0.225 -1.2375   -0.9 0.225 -0.6375 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9188 0.15 -0.8813   -0.9202 0.15 -0.8741 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9202 0.15 -0.8741   -0.9242 0.15 -0.868 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9242 0.15 -0.868   -0.9303 0.15 -0.8639 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9303 0.15 -0.8639   -0.9375 0.15 -0.8625 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9375 0.15 -0.8625   -0.9447 0.15 -0.8639 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9447 0.15 -0.8639   -0.9508 0.15 -0.868 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9508 0.15 -0.868   -0.9548 0.15 -0.8741 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.8813   -0.9548 0.15 -0.8741   -0.9563 0.15 -0.8813 LAYER ursussensorsuite
+QUAD ld_white -0.9188 0.15 -0.8813   -0.9563 0.15 -0.8813   -0.9563 0.15 -0.9938   -0.9188 0.15 -0.9938 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9202 0.15 -1.0009   -0.9188 0.15 -0.9938 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9242 0.15 -1.007   -0.9202 0.15 -1.0009 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9303 0.15 -1.0111   -0.9242 0.15 -1.007 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9375 0.15 -1.0125   -0.9303 0.15 -1.0111 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9447 0.15 -1.0111   -0.9375 0.15 -1.0125 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9508 0.15 -1.007   -0.9447 0.15 -1.0111 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9548 0.15 -1.0009   -0.9508 0.15 -1.007 LAYER ursussensorsuite
+TRI ld_white -0.9375 0.15 -0.9938   -0.9563 0.15 -0.9938   -0.9548 0.15 -1.0009 LAYER ursussensorsuite
+QUAD ld_white -0.9202 0.15 -0.8741   -0.9188 0.15 -0.8813   -0.9188 0.225 -0.8813   -0.9202 0.225 -0.8741 LAYER ursussensorsuite
+QUAD ld_white -0.9242 0.15 -0.868   -0.9202 0.15 -0.8741   -0.9202 0.225 -0.8741   -0.9242 0.225 -0.868 LAYER ursussensorsuite
+QUAD ld_white -0.9303 0.15 -0.8639   -0.9242 0.15 -0.868   -0.9242 0.225 -0.868   -0.9303 0.225 -0.8639 LAYER ursussensorsuite
+QUAD ld_white -0.9375 0.15 -0.8625   -0.9303 0.15 -0.8639   -0.9303 0.225 -0.8639   -0.9375 0.225 -0.8625 LAYER ursussensorsuite
+QUAD ld_white -0.9447 0.15 -0.8639   -0.9375 0.15 -0.8625   -0.9375 0.225 -0.8625   -0.9447 0.225 -0.8639 LAYER ursussensorsuite
+QUAD ld_white -0.9508 0.15 -0.868   -0.9447 0.15 -0.8639   -0.9447 0.225 -0.8639   -0.9508 0.225 -0.868 LAYER ursussensorsuite
+QUAD ld_white -0.9548 0.15 -0.8741   -0.9508 0.15 -0.868   -0.9508 0.225 -0.868   -0.9548 0.225 -0.8741 LAYER ursussensorsuite
+QUAD ld_white -0.9563 0.15 -0.8813   -0.9548 0.15 -0.8741   -0.9548 0.225 -0.8741   -0.9563 0.225 -0.8813 LAYER ursussensorsuite
+QUAD ld_white -0.9188 0.225 -0.8813   -0.9188 0.15 -0.8813   -0.9188 0.15 -0.9938   -0.9188 0.225 -0.9938 LAYER ursussensorsuite
+QUAD ld_white -0.9202 0.15 -1.0009   -0.9202 0.225 -1.0009   -0.9188 0.225 -0.9938   -0.9188 0.15 -0.9938 LAYER ursussensorsuite
+QUAD ld_white -0.9242 0.15 -1.007   -0.9242 0.225 -1.007   -0.9202 0.225 -1.0009   -0.9202 0.15 -1.0009 LAYER ursussensorsuite
+QUAD ld_white -0.9303 0.15 -1.0111   -0.9303 0.225 -1.0111   -0.9242 0.225 -1.007   -0.9242 0.15 -1.007 LAYER ursussensorsuite
+QUAD ld_white -0.9375 0.15 -1.0125   -0.9375 0.225 -1.0125   -0.9303 0.225 -1.0111   -0.9303 0.15 -1.0111 LAYER ursussensorsuite
+QUAD ld_white -0.9447 0.15 -1.0111   -0.9447 0.225 -1.0111   -0.9375 0.225 -1.0125   -0.9375 0.15 -1.0125 LAYER ursussensorsuite
+QUAD ld_white -0.9508 0.15 -1.007   -0.9508 0.225 -1.007   -0.9447 0.225 -1.0111   -0.9447 0.15 -1.0111 LAYER ursussensorsuite
+QUAD ld_white -0.9548 0.15 -1.0009   -0.9548 0.225 -1.0009   -0.9508 0.225 -1.007   -0.9508 0.15 -1.007 LAYER ursussensorsuite
+QUAD ld_white -0.9563 0.15 -0.9938   -0.9563 0.225 -0.9938   -0.9548 0.225 -1.0009   -0.9548 0.15 -1.0009 LAYER ursussensorsuite
+QUAD ld_white -0.9563 0.15 -0.8813   -0.9563 0.225 -0.8813   -0.9563 0.225 -0.9938   -0.9563 0.15 -0.9938 LAYER ursussensorsuite
+QUAD ld_white -1.1063 0.15 -0.5813   -1.1063 0.15 -1.2938   -1.05 0.15 -1.2375   -1.05 0.15 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -1.1063 0.15 -1.2938   -0.7688 0.15 -1.2938   -0.825 0.15 -1.2375   -1.05 0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.7688 0.15 -1.2938   -0.7688 0.15 -0.5813   -0.825 0.15 -0.6375   -0.825 0.15 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.7688 0.15 -0.5813   -1.1063 0.15 -0.5813   -1.05 0.15 -0.6375   -0.825 0.15 -0.6375 LAYER ursussensorsuite
+QUAD ld_white -0.7688 0.1688 -1.2938   -0.7688 0.1688 -0.5813   -0.7688 0.15 -0.5813   -0.7688 0.15 -1.2938 LAYER ursussensorsuite
+QUAD ld_white -1.1063 0.1688 -1.2938   -0.7688 0.1688 -1.2938   -0.7688 0.15 -1.2938   -1.1063 0.15 -1.2938 LAYER ursussensorsuite
+QUAD ld_white -1.1063 0.1688 -0.5813   -1.1063 0.1688 -1.2938   -1.1063 0.15 -1.2938   -1.1063 0.15 -0.5813 LAYER ursussensorsuite
+QUAD ld_white -0.7688 0.1688 -0.5813   -1.1063 0.1688 -0.5813   -1.1063 0.15 -0.5813   -0.7688 0.15 -0.5813 LAYER ursussensorsuite
+QUAD ld_white -1.125 0.1688 -0.5625   -1.125 0.1688 -1.3125   -1.1063 0.1688 -1.2938   -1.1063 0.1688 -0.5813 LAYER ursussensorsuite
+QUAD ld_white -1.125 0.1688 -1.3125   -0.75 0.1688 -1.3125   -0.7688 0.1688 -1.2938   -1.1063 0.1688 -1.2938 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.1688 -1.3125   -0.75 0.1688 -0.5625   -0.7688 0.1688 -0.5813   -0.7688 0.1688 -1.2938 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.1688 -0.5625   -1.125 0.1688 -0.5625   -1.1063 0.1688 -0.5813   -0.7688 0.1688 -0.5813 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.1688 -1.3125   -0.75 0.3 -1.3125   -0.75 0.3 -0.5625   -0.75 0.1688 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.225 -1.3125   -0.75 0.1688 -1.3125   -1.125 0.1688 -1.3125   -1.125 0.225 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.3 -1.3125   -0.75 0.225 -1.3125   -0.825 0.225 -1.3125   -0.825 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.9 0.3 -1.3125   -0.9 0.225 -1.3125   -0.975 0.225 -1.3125   -0.975 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.3 -1.3125   -1.05 0.225 -1.3125   -1.125 0.225 -1.3125   -1.125 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.125 0.1688 -1.3125   -1.125 0.1688 -0.5625   -1.125 0.3 -0.5625   -1.125 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.1688 -0.5625   -0.75 0.225 -0.5625   -1.125 0.225 -0.5625   -1.125 0.1688 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.225 -0.5625   -1.05 0.3 -0.5625   -1.125 0.3 -0.5625   -1.125 0.225 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.9 0.225 -0.5625   -0.9 0.3 -0.5625   -0.975 0.3 -0.5625   -0.975 0.225 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.225 -0.5625   -0.75 0.3 -0.5625   -0.825 0.3 -0.5625   -0.825 0.225 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.75 0.3 -0.5625   -0.75 0.3 -1.3125   -0.825 0.3 -1.3125   -0.825 0.3 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.825 0.225 -0.5625   -0.825 0.3 -0.5625   -0.825 0.3 -1.3125   -0.825 0.225 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.825 0.225 -1.3125   -0.9 0.225 -1.3125   -0.9 0.225 -1.2375   -0.825 0.225 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.825 0.225 -0.6375   -0.9 0.225 -0.6375   -0.9 0.225 -0.5625   -0.825 0.225 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.9 0.3 -0.5625   -0.9 0.225 -0.5625   -0.9 0.225 -1.3125   -0.9 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.9 0.3 -1.3125   -0.975 0.3 -1.3125   -0.975 0.3 -0.5625   -0.9 0.3 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -0.975 0.225 -0.5625   -0.975 0.3 -0.5625   -0.975 0.3 -1.3125   -0.975 0.225 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -0.975 0.225 -1.3125   -1.05 0.225 -1.3125   -1.05 0.225 -1.2375   -0.975 0.225 -1.2375 LAYER ursussensorsuite
+QUAD ld_white -0.975 0.225 -0.6375   -1.05 0.225 -0.6375   -1.05 0.225 -0.5625   -0.975 0.225 -0.5625 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.3 -0.5625   -1.05 0.225 -0.5625   -1.05 0.225 -1.3125   -1.05 0.3 -1.3125 LAYER ursussensorsuite
+QUAD ld_white -1.05 0.3 -0.5625   -1.05 0.3 -1.3125   -1.125 0.3 -1.3125   -1.125 0.3 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.75   -0.2625 0.3 -0.6188   -0.2711 0.3017 -0.6188   -0.2711 0.3017 -0.7069 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2711 0.3017 -0.6188   -0.2914 0.3056 -0.6188   -0.2914 0.3056 -0.6769   -0.2711 0.3017 -0.7069 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2914 0.3056 -0.6188   -0.2953 0.3084 -0.6188   -0.2953 0.3084 -0.6703   -0.2914 0.3056 -0.6769 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2953 0.3084 -0.6188   -0.3154 0.3221 -0.6188   -0.3154 0.3221 -0.657   -0.2953 0.3084 -0.6703 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3154 0.3221 -0.6188   -0.3319 0.3463 -0.6188   -0.3319 0.3463 -0.6461   -0.3154 0.3221 -0.657 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3319 0.3463 -0.6188   -0.3375 0.375 -0.6188   -0.3375 0.375 -0.6448   -0.3319 0.3463 -0.6461 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.75   -0.2711 0.3017 -0.7069   -0.2711 0.375 -0.7069   -0.2625 0.375 -0.75 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2711 0.3017 -0.7069   -0.2914 0.3056 -0.6769   -0.2914 0.375 -0.6769   -0.2711 0.375 -0.7069 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2914 0.3056 -0.6769   -0.2953 0.3084 -0.6703   -0.2953 0.375 -0.6703   -0.2914 0.375 -0.6769 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2953 0.3084 -0.6703   -0.3154 0.3221 -0.657   -0.3154 0.375 -0.657   -0.2953 0.375 -0.6703 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3154 0.3221 -0.657   -0.3319 0.3463 -0.6461   -0.3319 0.375 -0.6461   -0.3154 0.375 -0.657 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3319 0.3463 -0.6461   -0.3375 0.375 -0.6448   -0.3319 0.375 -0.6461 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.3 -0.8625   -0.2625 0.3 -0.75   -0.2711 0.3 -0.7931 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.3 -0.8625   -0.2711 0.3 -0.7931   -0.2954 0.3 -0.8296 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.3 -0.8625   -0.2954 0.3 -0.8296   -0.332 0.3 -0.8539 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.8625   -0.332 0.3 -0.8539   -0.3375 0.3 -0.8552   -0.3375 0.3 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.375 -0.75   -0.2711 0.375 -0.7931   -0.2711 0.3 -0.7931   -0.2625 0.3 -0.75 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2711 0.375 -0.7931   -0.2953 0.375 -0.8297   -0.2953 0.3 -0.8297   -0.2711 0.3 -0.7931 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2953 0.375 -0.8297   -0.3319 0.375 -0.8539   -0.3319 0.3 -0.8539   -0.2953 0.3 -0.8297 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3319 0.375 -0.8539   -0.3375 0.375 -0.8552   -0.3375 0.3 -0.8552   -0.3319 0.3 -0.8539 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.8625   -0.3375 0.3 -0.8625   -0.3375 0.3 -0.8552   -0.3375 0.375 -0.8552 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.75   -0.4789 0.3017 -0.7069   -0.4789 0.3017 -0.6188   -0.4875 0.3 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4789 0.3017 -0.6188   -0.4789 0.3017 -0.7069   -0.4586 0.3056 -0.6769   -0.4586 0.3056 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4586 0.3056 -0.6188   -0.4586 0.3056 -0.6769   -0.4547 0.3084 -0.6703   -0.4547 0.3084 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4547 0.3084 -0.6188   -0.4547 0.3084 -0.6703   -0.4346 0.3221 -0.657   -0.4346 0.3221 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4346 0.3221 -0.6188   -0.4346 0.3221 -0.657   -0.4181 0.3463 -0.6461   -0.4181 0.3463 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4181 0.3463 -0.6188   -0.4181 0.3463 -0.6461   -0.4125 0.375 -0.6448   -0.4125 0.375 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.75   -0.4875 0.375 -0.75   -0.4789 0.375 -0.7069   -0.4789 0.3017 -0.7069 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4789 0.3017 -0.7069   -0.4789 0.375 -0.7069   -0.4586 0.375 -0.6769   -0.4586 0.3056 -0.6769 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4586 0.3056 -0.6769   -0.4586 0.375 -0.6769   -0.4547 0.375 -0.6703   -0.4547 0.3084 -0.6703 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4547 0.3084 -0.6703   -0.4547 0.375 -0.6703   -0.4346 0.375 -0.657   -0.4346 0.3221 -0.657 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4346 0.3221 -0.657   -0.4346 0.375 -0.657   -0.4181 0.375 -0.6461   -0.4181 0.3463 -0.6461 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4181 0.3463 -0.6461   -0.4181 0.375 -0.6461   -0.4125 0.375 -0.6448 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.3 -0.8625   -0.4789 0.3 -0.7931   -0.4875 0.3 -0.75 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.3 -0.8625   -0.4546 0.3 -0.8296   -0.4789 0.3 -0.7931 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.3 -0.8625   -0.4181 0.3 -0.8539   -0.4546 0.3 -0.8296 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.8625   -0.4125 0.3 -0.8625   -0.4125 0.3 -0.8552   -0.4181 0.3 -0.8539 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.375 -0.75   -0.4875 0.3 -0.75   -0.4789 0.3 -0.7931   -0.4789 0.375 -0.7931 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4789 0.375 -0.7931   -0.4789 0.3 -0.7931   -0.4547 0.3 -0.8297   -0.4547 0.375 -0.8297 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4547 0.375 -0.8297   -0.4547 0.3 -0.8297   -0.4181 0.3 -0.8539   -0.4181 0.375 -0.8539 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4181 0.375 -0.8539   -0.4181 0.3 -0.8539   -0.4125 0.3 -0.8552   -0.4125 0.375 -0.8552 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.8625   -0.4125 0.375 -0.8552   -0.4125 0.3 -0.8552   -0.4125 0.3 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.9   -0.4875 0.45 -0.9   -0.4875 0.3 -0.9   -0.5162 0.3057 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.9   -0.5162 0.4443 -0.9   -0.5162 0.3057 -0.9   -0.5405 0.322 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.9   -0.5405 0.428 -0.9   -0.5405 0.322 -0.9   -0.5568 0.3463 -0.9 LAYER ursussensorsuite
+TRI ld_dark_gray -0.5625 0.375 -0.9   -0.5568 0.4037 -0.9   -0.5568 0.3463 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.9   -0.2625 0.3 -0.9   -0.2625 0.45 -0.9   -0.2338 0.4443 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.9   -0.2338 0.3057 -0.9   -0.2338 0.4443 -0.9   -0.2095 0.428 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.9   -0.2095 0.322 -0.9   -0.2095 0.428 -0.9   -0.1932 0.4037 -0.9 LAYER ursussensorsuite
+TRI ld_dark_gray -0.1875 0.375 -0.9   -0.1932 0.3463 -0.9   -0.1932 0.4037 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9   -0.4875 0.45 -0.9   -0.2625 0.45 -0.9   -0.2625 0.3 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.3 -0.8625   -0.3375 0.3 -0.8625   -0.2625 0.45 -0.8625   -0.4875 0.45 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9   -0.2625 0.3 -0.9   -0.2625 0.3 -0.8625   -0.4875 0.3 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.9   -0.4875 0.45 -0.8625   -0.2625 0.45 -0.8625   -0.2625 0.45 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.6188   -0.4875 0.45 -0.5625   -0.2625 0.45 -0.5625   -0.2625 0.45 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.6188   -0.2625 0.3 -0.6188   -0.2625 0.3 -0.5625   -0.4875 0.3 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.6188   -0.4875 0.45 -0.6188   -0.2625 0.45 -0.6188   -0.2625 0.3 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.5625   -0.2625 0.3 -0.5625   -0.2625 0.45 -0.5625   -0.4875 0.45 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.8625   -0.2625 0.375 -0.8625   -0.2625 0.375 -0.6375   -0.3375 0.375 -0.6375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.8625   -0.4125 0.375 -0.6375   -0.4875 0.375 -0.6375   -0.4875 0.375 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.4037 -0.8625   -0.3375 0.375 -0.8625   -0.3375 0.375 -0.6188   -0.3318 0.4037 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.428 -0.8625   -0.3318 0.4037 -0.8625   -0.3318 0.4037 -0.6188   -0.3155 0.428 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.4443 -0.8625   -0.3155 0.428 -0.8625   -0.3155 0.428 -0.6188   -0.2912 0.4443 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.45 -0.8625   -0.2912 0.4443 -0.8625   -0.2912 0.4443 -0.6188   -0.2625 0.45 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.8625   -0.2625 0.45 -0.8625   -0.2625 0.45 -0.6188   -0.2338 0.4443 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.8625   -0.2338 0.4443 -0.8625   -0.2338 0.4443 -0.6188   -0.2095 0.428 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.8625   -0.2095 0.428 -0.8625   -0.2095 0.428 -0.6188   -0.1932 0.4037 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.8625   -0.1932 0.4037 -0.8625   -0.1932 0.4037 -0.6188   -0.1875 0.375 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.8625   -0.1875 0.375 -0.8625   -0.1875 0.375 -0.6188   -0.1932 0.3463 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.8625   -0.1932 0.3463 -0.8625   -0.1932 0.3463 -0.6188   -0.2095 0.322 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.8625   -0.2095 0.322 -0.8625   -0.2095 0.322 -0.6188   -0.2338 0.3057 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.8625   -0.2338 0.3057 -0.8625   -0.2338 0.3057 -0.6188   -0.2625 0.3 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.4037 -0.8625   -0.4182 0.4037 -0.6188   -0.4125 0.375 -0.6188   -0.4125 0.375 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.428 -0.8625   -0.4345 0.428 -0.6188   -0.4182 0.4037 -0.6188   -0.4182 0.4037 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.4443 -0.8625   -0.4588 0.4443 -0.6188   -0.4345 0.428 -0.6188   -0.4345 0.428 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.8625   -0.4875 0.45 -0.6188   -0.4588 0.4443 -0.6188   -0.4588 0.4443 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.8625   -0.5162 0.4443 -0.6188   -0.4875 0.45 -0.6188   -0.4875 0.45 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.8625   -0.5405 0.428 -0.6188   -0.5162 0.4443 -0.6188   -0.5162 0.4443 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.8625   -0.5568 0.4037 -0.6188   -0.5405 0.428 -0.6188   -0.5405 0.428 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.8625   -0.5625 0.375 -0.6188   -0.5568 0.4037 -0.6188   -0.5568 0.4037 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.8625   -0.5568 0.3463 -0.6188   -0.5625 0.375 -0.6188   -0.5625 0.375 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.8625   -0.5405 0.322 -0.6188   -0.5568 0.3463 -0.6188   -0.5568 0.3463 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.8625   -0.5162 0.3057 -0.6188   -0.5405 0.322 -0.6188   -0.5405 0.322 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.8625   -0.4875 0.3 -0.6188   -0.5162 0.3057 -0.6188   -0.5162 0.3057 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.6188   -0.2625 0.45 -0.6188   -0.2625 0.45 -0.5625   -0.2338 0.4443 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.6188   -0.2338 0.4443 -0.6188   -0.2338 0.4443 -0.5625   -0.2095 0.428 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.6188   -0.2095 0.428 -0.6188   -0.2095 0.428 -0.5625   -0.1932 0.4037 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.6188   -0.1932 0.4037 -0.6188   -0.1932 0.4037 -0.5625   -0.1875 0.375 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.6188   -0.1875 0.375 -0.6188   -0.1875 0.375 -0.5625   -0.1932 0.3463 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.6188   -0.1932 0.3463 -0.6188   -0.1932 0.3463 -0.5625   -0.2095 0.322 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.6188   -0.2095 0.322 -0.6188   -0.2095 0.322 -0.5625   -0.2338 0.3057 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.6188   -0.2338 0.3057 -0.6188   -0.2338 0.3057 -0.5625   -0.2625 0.3 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.9   -0.2625 0.45 -0.9   -0.2625 0.45 -0.8625   -0.2338 0.4443 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.9   -0.2338 0.4443 -0.9   -0.2338 0.4443 -0.8625   -0.2095 0.428 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.9   -0.2095 0.428 -0.9   -0.2095 0.428 -0.8625   -0.1932 0.4037 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.9   -0.1932 0.4037 -0.9   -0.1932 0.4037 -0.8625   -0.1875 0.375 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.9   -0.1875 0.375 -0.9   -0.1875 0.375 -0.8625   -0.1932 0.3463 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.9   -0.1932 0.3463 -0.9   -0.1932 0.3463 -0.8625   -0.2095 0.322 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.9   -0.2095 0.322 -0.9   -0.2095 0.322 -0.8625   -0.2338 0.3057 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.9   -0.2338 0.3057 -0.9   -0.2338 0.3057 -0.8625   -0.2625 0.3 -0.8625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.6188   -0.5162 0.4443 -0.5625   -0.4875 0.45 -0.5625   -0.4875 0.45 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.6188   -0.5405 0.428 -0.5625   -0.5162 0.4443 -0.5625   -0.5162 0.4443 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.6188   -0.5568 0.4037 -0.5625   -0.5405 0.428 -0.5625   -0.5405 0.428 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.6188   -0.5625 0.375 -0.5625   -0.5568 0.4037 -0.5625   -0.5568 0.4037 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.6188   -0.5568 0.3463 -0.5625   -0.5625 0.375 -0.5625   -0.5625 0.375 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.6188   -0.5405 0.322 -0.5625   -0.5568 0.3463 -0.5625   -0.5568 0.3463 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.6188   -0.5162 0.3057 -0.5625   -0.5405 0.322 -0.5625   -0.5405 0.322 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.6188   -0.4875 0.3 -0.5625   -0.5162 0.3057 -0.5625   -0.5162 0.3057 -0.6188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.9   -0.5162 0.4443 -0.8625   -0.4875 0.45 -0.8625   -0.4875 0.45 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.9   -0.5405 0.428 -0.8625   -0.5162 0.4443 -0.8625   -0.5162 0.4443 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.9   -0.5568 0.4037 -0.8625   -0.5405 0.428 -0.8625   -0.5405 0.428 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.9   -0.5625 0.375 -0.8625   -0.5568 0.4037 -0.8625   -0.5568 0.4037 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.9   -0.5568 0.3463 -0.8625   -0.5625 0.375 -0.8625   -0.5625 0.375 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.9   -0.5405 0.322 -0.8625   -0.5568 0.3463 -0.8625   -0.5568 0.3463 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.9   -0.5162 0.3057 -0.8625   -0.5405 0.322 -0.8625   -0.5405 0.322 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9   -0.4875 0.3 -0.8625   -0.5162 0.3057 -0.8625   -0.5162 0.3057 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2063 0.375 -0.9188   -0.2063 0.375 -0.9   -0.2105 0.3535 -0.9   -0.2105 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2105 0.3535 -0.9188   -0.2105 0.3535 -0.9   -0.2227 0.3352 -0.9   -0.2227 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2227 0.3352 -0.9188   -0.2227 0.3352 -0.9   -0.241 0.323 -0.9   -0.241 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.241 0.323 -0.9188   -0.241 0.323 -0.9   -0.2625 0.3188 -0.9   -0.2625 0.3188 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3188 -0.9188   -0.2625 0.3188 -0.9   -0.284 0.323 -0.9   -0.284 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.284 0.323 -0.9188   -0.284 0.323 -0.9   -0.3023 0.3352 -0.9   -0.3023 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3023 0.3352 -0.9188   -0.3023 0.3352 -0.9   -0.3145 0.3535 -0.9   -0.3145 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3145 0.3535 -0.9188   -0.3145 0.3535 -0.9   -0.3188 0.375 -0.9   -0.3188 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3188 0.375 -0.9188   -0.3188 0.375 -0.9   -0.3145 0.3965 -0.9   -0.3145 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3145 0.3965 -0.9188   -0.3145 0.3965 -0.9   -0.3023 0.4148 -0.9   -0.3023 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3023 0.4148 -0.9188   -0.3023 0.4148 -0.9   -0.284 0.427 -0.9   -0.284 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.284 0.427 -0.9188   -0.284 0.427 -0.9   -0.2625 0.4313 -0.9   -0.2625 0.4313 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.4313 -0.9188   -0.2625 0.4313 -0.9   -0.241 0.427 -0.9   -0.241 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.241 0.427 -0.9188   -0.241 0.427 -0.9   -0.2227 0.4148 -0.9   -0.2227 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2227 0.4148 -0.9188   -0.2227 0.4148 -0.9   -0.2105 0.3965 -0.9   -0.2105 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2105 0.3965 -0.9188   -0.2105 0.3965 -0.9   -0.2063 0.375 -0.9   -0.2063 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4313 0.375 -0.9188   -0.4313 0.375 -0.9   -0.4355 0.3535 -0.9   -0.4355 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4355 0.3535 -0.9188   -0.4355 0.3535 -0.9   -0.4477 0.3352 -0.9   -0.4477 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4477 0.3352 -0.9188   -0.4477 0.3352 -0.9   -0.466 0.323 -0.9   -0.466 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.466 0.323 -0.9188   -0.466 0.323 -0.9   -0.4875 0.3188 -0.9   -0.4875 0.3188 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3188 -0.9188   -0.4875 0.3188 -0.9   -0.509 0.323 -0.9   -0.509 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.509 0.323 -0.9188   -0.509 0.323 -0.9   -0.5273 0.3352 -0.9   -0.5273 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5273 0.3352 -0.9188   -0.5273 0.3352 -0.9   -0.5395 0.3535 -0.9   -0.5395 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5395 0.3535 -0.9188   -0.5395 0.3535 -0.9   -0.5438 0.375 -0.9   -0.5438 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5438 0.375 -0.9188   -0.5438 0.375 -0.9   -0.5395 0.3965 -0.9   -0.5395 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5395 0.3965 -0.9188   -0.5395 0.3965 -0.9   -0.5273 0.4148 -0.9   -0.5273 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5273 0.4148 -0.9188   -0.5273 0.4148 -0.9   -0.509 0.427 -0.9   -0.509 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.509 0.427 -0.9188   -0.509 0.427 -0.9   -0.4875 0.4313 -0.9   -0.4875 0.4313 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.4313 -0.9188   -0.4875 0.4313 -0.9   -0.466 0.427 -0.9   -0.466 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.466 0.427 -0.9188   -0.466 0.427 -0.9   -0.4477 0.4148 -0.9   -0.4477 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4477 0.4148 -0.9188   -0.4477 0.4148 -0.9   -0.4355 0.3965 -0.9   -0.4355 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4355 0.3965 -0.9188   -0.4355 0.3965 -0.9   -0.4313 0.375 -0.9   -0.4313 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.9375   -0.1875 0.375 -0.9188   -0.1932 0.3463 -0.9188   -0.1932 0.3463 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.9375   -0.1932 0.3463 -0.9188   -0.2095 0.322 -0.9188   -0.2095 0.322 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.9375   -0.2095 0.322 -0.9188   -0.2338 0.3057 -0.9188   -0.2338 0.3057 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.9375   -0.2338 0.3057 -0.9188   -0.2625 0.3 -0.9188   -0.2625 0.3 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.9375   -0.2625 0.3 -0.9188   -0.2912 0.3057 -0.9188   -0.2912 0.3057 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.3057 -0.9375   -0.2912 0.3057 -0.9188   -0.3155 0.322 -0.9188   -0.3155 0.322 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.322 -0.9375   -0.3155 0.322 -0.9188   -0.3318 0.3463 -0.9188   -0.3318 0.3463 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.3463 -0.9375   -0.3318 0.3463 -0.9188   -0.3375 0.375 -0.9188   -0.3375 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.9375   -0.3375 0.375 -0.9188   -0.3318 0.4037 -0.9188   -0.3318 0.4037 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.4037 -0.9375   -0.3318 0.4037 -0.9188   -0.3155 0.428 -0.9188   -0.3155 0.428 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.428 -0.9375   -0.3155 0.428 -0.9188   -0.2912 0.4443 -0.9188   -0.2912 0.4443 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.4443 -0.9375   -0.2912 0.4443 -0.9188   -0.2625 0.45 -0.9188   -0.2625 0.45 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.45 -0.9375   -0.2625 0.45 -0.9188   -0.2338 0.4443 -0.9188   -0.2338 0.4443 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.9375   -0.2338 0.4443 -0.9188   -0.2095 0.428 -0.9188   -0.2095 0.428 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.9375   -0.2095 0.428 -0.9188   -0.1932 0.4037 -0.9188   -0.1932 0.4037 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.9375   -0.1932 0.4037 -0.9188   -0.1875 0.375 -0.9188   -0.1875 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.9375   -0.4125 0.375 -0.9188   -0.4182 0.3463 -0.9188   -0.4182 0.3463 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.3463 -0.9375   -0.4182 0.3463 -0.9188   -0.4345 0.322 -0.9188   -0.4345 0.322 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.322 -0.9375   -0.4345 0.322 -0.9188   -0.4588 0.3057 -0.9188   -0.4588 0.3057 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.3057 -0.9375   -0.4588 0.3057 -0.9188   -0.4875 0.3 -0.9188   -0.4875 0.3 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9375   -0.4875 0.3 -0.9188   -0.5162 0.3057 -0.9188   -0.5162 0.3057 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.9375   -0.5162 0.3057 -0.9188   -0.5405 0.322 -0.9188   -0.5405 0.322 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.9375   -0.5405 0.322 -0.9188   -0.5568 0.3463 -0.9188   -0.5568 0.3463 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.9375   -0.5568 0.3463 -0.9188   -0.5625 0.375 -0.9188   -0.5625 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.9375   -0.5625 0.375 -0.9188   -0.5568 0.4037 -0.9188   -0.5568 0.4037 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.9375   -0.5568 0.4037 -0.9188   -0.5405 0.428 -0.9188   -0.5405 0.428 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.9375   -0.5405 0.428 -0.9188   -0.5162 0.4443 -0.9188   -0.5162 0.4443 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.9375   -0.5162 0.4443 -0.9188   -0.4875 0.45 -0.9188   -0.4875 0.45 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.9375   -0.4875 0.45 -0.9188   -0.4588 0.4443 -0.9188   -0.4588 0.4443 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.4443 -0.9375   -0.4588 0.4443 -0.9188   -0.4345 0.428 -0.9188   -0.4345 0.428 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.428 -0.9375   -0.4345 0.428 -0.9188   -0.4182 0.4037 -0.9188   -0.4182 0.4037 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.4037 -0.9375   -0.4182 0.4037 -0.9188   -0.4125 0.375 -0.9188   -0.4125 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2156 0.375 -0.9375   -0.2192 0.3571 -0.9375   -0.2192 0.3571 -0.9   -0.2156 0.375 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2192 0.3571 -0.9375   -0.2294 0.3419 -0.9375   -0.2294 0.3419 -0.9   -0.2192 0.3571 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2294 0.3419 -0.9375   -0.2446 0.3317 -0.9375   -0.2446 0.3317 -0.9   -0.2294 0.3419 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2446 0.3317 -0.9375   -0.2625 0.3281 -0.9375   -0.2625 0.3281 -0.9   -0.2446 0.3317 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3281 -0.9375   -0.2804 0.3317 -0.9375   -0.2804 0.3317 -0.9   -0.2625 0.3281 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2804 0.3317 -0.9375   -0.2956 0.3419 -0.9375   -0.2956 0.3419 -0.9   -0.2804 0.3317 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2956 0.3419 -0.9375   -0.3058 0.3571 -0.9375   -0.3058 0.3571 -0.9   -0.2956 0.3419 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3058 0.3571 -0.9375   -0.3094 0.375 -0.9375   -0.3094 0.375 -0.9   -0.3058 0.3571 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3094 0.375 -0.9375   -0.3058 0.3929 -0.9375   -0.3058 0.3929 -0.9   -0.3094 0.375 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3058 0.3929 -0.9375   -0.2956 0.4081 -0.9375   -0.2956 0.4081 -0.9   -0.3058 0.3929 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2956 0.4081 -0.9375   -0.2804 0.4183 -0.9375   -0.2804 0.4183 -0.9   -0.2956 0.4081 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2804 0.4183 -0.9375   -0.2625 0.4219 -0.9375   -0.2625 0.4219 -0.9   -0.2804 0.4183 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.4219 -0.9375   -0.2446 0.4183 -0.9375   -0.2446 0.4183 -0.9   -0.2625 0.4219 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2446 0.4183 -0.9375   -0.2294 0.4081 -0.9375   -0.2294 0.4081 -0.9   -0.2446 0.4183 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2294 0.4081 -0.9375   -0.2192 0.3929 -0.9375   -0.2192 0.3929 -0.9   -0.2294 0.4081 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2192 0.3929 -0.9375   -0.2156 0.375 -0.9375   -0.2156 0.375 -0.9   -0.2192 0.3929 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4406 0.375 -0.9375   -0.4442 0.3571 -0.9375   -0.4442 0.3571 -0.9   -0.4406 0.375 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4442 0.3571 -0.9375   -0.4544 0.3419 -0.9375   -0.4544 0.3419 -0.9   -0.4442 0.3571 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4544 0.3419 -0.9375   -0.4696 0.3317 -0.9375   -0.4696 0.3317 -0.9   -0.4544 0.3419 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4696 0.3317 -0.9375   -0.4875 0.3281 -0.9375   -0.4875 0.3281 -0.9   -0.4696 0.3317 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3281 -0.9375   -0.5054 0.3317 -0.9375   -0.5054 0.3317 -0.9   -0.4875 0.3281 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5054 0.3317 -0.9375   -0.5206 0.3419 -0.9375   -0.5206 0.3419 -0.9   -0.5054 0.3317 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5206 0.3419 -0.9375   -0.5308 0.3571 -0.9375   -0.5308 0.3571 -0.9   -0.5206 0.3419 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5308 0.3571 -0.9375   -0.5344 0.375 -0.9375   -0.5344 0.375 -0.9   -0.5308 0.3571 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5344 0.375 -0.9375   -0.5308 0.3929 -0.9375   -0.5308 0.3929 -0.9   -0.5344 0.375 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5308 0.3929 -0.9375   -0.5206 0.4081 -0.9375   -0.5206 0.4081 -0.9   -0.5308 0.3929 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5206 0.4081 -0.9375   -0.5054 0.4183 -0.9375   -0.5054 0.4183 -0.9   -0.5206 0.4081 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5054 0.4183 -0.9375   -0.4875 0.4219 -0.9375   -0.4875 0.4219 -0.9   -0.5054 0.4183 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.4219 -0.9375   -0.4696 0.4183 -0.9375   -0.4696 0.4183 -0.9   -0.4875 0.4219 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4696 0.4183 -0.9375   -0.4544 0.4081 -0.9375   -0.4544 0.4081 -0.9   -0.4696 0.4183 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4544 0.4081 -0.9375   -0.4442 0.3929 -0.9375   -0.4442 0.3929 -0.9   -0.4544 0.4081 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4442 0.3929 -0.9375   -0.4406 0.375 -0.9375   -0.4406 0.375 -0.9   -0.4442 0.3929 -0.9 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.3057 -0.9188   -0.2625 0.3 -0.9188   -0.2625 0.3188 -0.9188   -0.284 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.322 -0.9188   -0.2912 0.3057 -0.9188   -0.284 0.323 -0.9188   -0.3023 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.3463 -0.9188   -0.3155 0.322 -0.9188   -0.3023 0.3352 -0.9188   -0.3145 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.9188   -0.3318 0.3463 -0.9188   -0.3145 0.3535 -0.9188   -0.3188 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.4037 -0.9188   -0.3375 0.375 -0.9188   -0.3188 0.375 -0.9188   -0.3145 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.428 -0.9188   -0.3318 0.4037 -0.9188   -0.3145 0.3965 -0.9188   -0.3023 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.4443 -0.9188   -0.3155 0.428 -0.9188   -0.3023 0.4148 -0.9188   -0.284 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.45 -0.9188   -0.2912 0.4443 -0.9188   -0.284 0.427 -0.9188   -0.2625 0.4313 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.9188   -0.2625 0.45 -0.9188   -0.2625 0.4313 -0.9188   -0.241 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.9188   -0.2338 0.4443 -0.9188   -0.241 0.427 -0.9188   -0.2227 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.9188   -0.2095 0.428 -0.9188   -0.2227 0.4148 -0.9188   -0.2105 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.9188   -0.1932 0.4037 -0.9188   -0.2105 0.3965 -0.9188   -0.2063 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.9188   -0.1875 0.375 -0.9188   -0.2063 0.375 -0.9188   -0.2105 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.9188   -0.1932 0.3463 -0.9188   -0.2105 0.3535 -0.9188   -0.2227 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.9188   -0.2095 0.322 -0.9188   -0.2227 0.3352 -0.9188   -0.241 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.9188   -0.2338 0.3057 -0.9188   -0.241 0.323 -0.9188   -0.2625 0.3188 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.9188   -0.4875 0.3 -0.9188   -0.4875 0.3188 -0.9188   -0.509 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.9188   -0.5162 0.3057 -0.9188   -0.509 0.323 -0.9188   -0.5273 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.9188   -0.5405 0.322 -0.9188   -0.5273 0.3352 -0.9188   -0.5395 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.9188   -0.5568 0.3463 -0.9188   -0.5395 0.3535 -0.9188   -0.5438 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.9188   -0.5625 0.375 -0.9188   -0.5438 0.375 -0.9188   -0.5395 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.9188   -0.5568 0.4037 -0.9188   -0.5395 0.3965 -0.9188   -0.5273 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.9188   -0.5405 0.428 -0.9188   -0.5273 0.4148 -0.9188   -0.509 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.9188   -0.5162 0.4443 -0.9188   -0.509 0.427 -0.9188   -0.4875 0.4313 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.4443 -0.9188   -0.4875 0.45 -0.9188   -0.4875 0.4313 -0.9188   -0.466 0.427 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.428 -0.9188   -0.4588 0.4443 -0.9188   -0.466 0.427 -0.9188   -0.4477 0.4148 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.4037 -0.9188   -0.4345 0.428 -0.9188   -0.4477 0.4148 -0.9188   -0.4355 0.3965 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.9188   -0.4182 0.4037 -0.9188   -0.4355 0.3965 -0.9188   -0.4313 0.375 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.3463 -0.9188   -0.4125 0.375 -0.9188   -0.4313 0.375 -0.9188   -0.4355 0.3535 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.322 -0.9188   -0.4182 0.3463 -0.9188   -0.4355 0.3535 -0.9188   -0.4477 0.3352 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.3057 -0.9188   -0.4345 0.322 -0.9188   -0.4477 0.3352 -0.9188   -0.466 0.323 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9188   -0.4588 0.3057 -0.9188   -0.466 0.323 -0.9188   -0.4875 0.3188 -0.9188 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.9375   -0.2625 0.3 -0.9375   -0.2625 0.3188 -0.9375   -0.241 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.9375   -0.2338 0.3057 -0.9375   -0.241 0.323 -0.9375   -0.2227 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.9375   -0.2095 0.322 -0.9375   -0.2227 0.3352 -0.9375   -0.2105 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.9375   -0.1932 0.3463 -0.9375   -0.2105 0.3535 -0.9375   -0.2063 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.9375   -0.1875 0.375 -0.9375   -0.2063 0.375 -0.9375   -0.2105 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.9375   -0.1932 0.4037 -0.9375   -0.2105 0.3965 -0.9375   -0.2227 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.9375   -0.2095 0.428 -0.9375   -0.2227 0.4148 -0.9375   -0.241 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.45 -0.9375   -0.2338 0.4443 -0.9375   -0.241 0.427 -0.9375   -0.2625 0.4313 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.4443 -0.9375   -0.2625 0.45 -0.9375   -0.2625 0.4313 -0.9375   -0.284 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.428 -0.9375   -0.2912 0.4443 -0.9375   -0.284 0.427 -0.9375   -0.3023 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.4037 -0.9375   -0.3155 0.428 -0.9375   -0.3023 0.4148 -0.9375   -0.3145 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.9375   -0.3318 0.4037 -0.9375   -0.3145 0.3965 -0.9375   -0.3188 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.3463 -0.9375   -0.3375 0.375 -0.9375   -0.3188 0.375 -0.9375   -0.3145 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.322 -0.9375   -0.3318 0.3463 -0.9375   -0.3145 0.3535 -0.9375   -0.3023 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.3057 -0.9375   -0.3155 0.322 -0.9375   -0.3023 0.3352 -0.9375   -0.284 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.9375   -0.2912 0.3057 -0.9375   -0.284 0.323 -0.9375   -0.2625 0.3188 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3188 0.375 -0.9375   -0.3094 0.375 -0.9375   -0.3058 0.3571 -0.9375   -0.3145 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3145 0.3535 -0.9375   -0.3058 0.3571 -0.9375   -0.2956 0.3419 -0.9375   -0.3023 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3023 0.3352 -0.9375   -0.2956 0.3419 -0.9375   -0.2804 0.3317 -0.9375   -0.284 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.284 0.323 -0.9375   -0.2804 0.3317 -0.9375   -0.2625 0.3281 -0.9375   -0.2625 0.3188 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3188 -0.9375   -0.2625 0.3281 -0.9375   -0.2446 0.3317 -0.9375   -0.241 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.241 0.323 -0.9375   -0.2446 0.3317 -0.9375   -0.2294 0.3419 -0.9375   -0.2227 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2227 0.3352 -0.9375   -0.2294 0.3419 -0.9375   -0.2192 0.3571 -0.9375   -0.2105 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2105 0.3535 -0.9375   -0.2192 0.3571 -0.9375   -0.2156 0.375 -0.9375   -0.2063 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2063 0.375 -0.9375   -0.2156 0.375 -0.9375   -0.2192 0.3929 -0.9375   -0.2105 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2105 0.3965 -0.9375   -0.2192 0.3929 -0.9375   -0.2294 0.4081 -0.9375   -0.2227 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2227 0.4148 -0.9375   -0.2294 0.4081 -0.9375   -0.2446 0.4183 -0.9375   -0.241 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.241 0.427 -0.9375   -0.2446 0.4183 -0.9375   -0.2625 0.4219 -0.9375   -0.2625 0.4313 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.4313 -0.9375   -0.2625 0.4219 -0.9375   -0.2804 0.4183 -0.9375   -0.284 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.284 0.427 -0.9375   -0.2804 0.4183 -0.9375   -0.2956 0.4081 -0.9375   -0.3023 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3023 0.4148 -0.9375   -0.2956 0.4081 -0.9375   -0.3058 0.3929 -0.9375   -0.3145 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3145 0.3965 -0.9375   -0.3058 0.3929 -0.9375   -0.3094 0.375 -0.9375   -0.3188 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.3057 -0.9375   -0.4875 0.3 -0.9375   -0.4875 0.3188 -0.9375   -0.466 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.322 -0.9375   -0.4588 0.3057 -0.9375   -0.466 0.323 -0.9375   -0.4477 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.3463 -0.9375   -0.4345 0.322 -0.9375   -0.4477 0.3352 -0.9375   -0.4355 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.9375   -0.4182 0.3463 -0.9375   -0.4355 0.3535 -0.9375   -0.4313 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.4037 -0.9375   -0.4125 0.375 -0.9375   -0.4313 0.375 -0.9375   -0.4355 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.428 -0.9375   -0.4182 0.4037 -0.9375   -0.4355 0.3965 -0.9375   -0.4477 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.4443 -0.9375   -0.4345 0.428 -0.9375   -0.4477 0.4148 -0.9375   -0.466 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.9375   -0.4588 0.4443 -0.9375   -0.466 0.427 -0.9375   -0.4875 0.4313 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.9375   -0.4875 0.45 -0.9375   -0.4875 0.4313 -0.9375   -0.509 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.9375   -0.5162 0.4443 -0.9375   -0.509 0.427 -0.9375   -0.5273 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.9375   -0.5405 0.428 -0.9375   -0.5273 0.4148 -0.9375   -0.5395 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.9375   -0.5568 0.4037 -0.9375   -0.5395 0.3965 -0.9375   -0.5438 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.9375   -0.5625 0.375 -0.9375   -0.5438 0.375 -0.9375   -0.5395 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.9375   -0.5568 0.3463 -0.9375   -0.5395 0.3535 -0.9375   -0.5273 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.9375   -0.5405 0.322 -0.9375   -0.5273 0.3352 -0.9375   -0.509 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.9375   -0.5162 0.3057 -0.9375   -0.509 0.323 -0.9375   -0.4875 0.3188 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5438 0.375 -0.9375   -0.5344 0.375 -0.9375   -0.5308 0.3571 -0.9375   -0.5395 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5395 0.3535 -0.9375   -0.5308 0.3571 -0.9375   -0.5206 0.3419 -0.9375   -0.5273 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5273 0.3352 -0.9375   -0.5206 0.3419 -0.9375   -0.5054 0.3317 -0.9375   -0.509 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.509 0.323 -0.9375   -0.5054 0.3317 -0.9375   -0.4875 0.3281 -0.9375   -0.4875 0.3188 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3188 -0.9375   -0.4875 0.3281 -0.9375   -0.4696 0.3317 -0.9375   -0.466 0.323 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.466 0.323 -0.9375   -0.4696 0.3317 -0.9375   -0.4544 0.3419 -0.9375   -0.4477 0.3352 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4477 0.3352 -0.9375   -0.4544 0.3419 -0.9375   -0.4442 0.3571 -0.9375   -0.4355 0.3535 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4355 0.3535 -0.9375   -0.4442 0.3571 -0.9375   -0.4406 0.375 -0.9375   -0.4313 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4313 0.375 -0.9375   -0.4406 0.375 -0.9375   -0.4442 0.3929 -0.9375   -0.4355 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4355 0.3965 -0.9375   -0.4442 0.3929 -0.9375   -0.4544 0.4081 -0.9375   -0.4477 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4477 0.4148 -0.9375   -0.4544 0.4081 -0.9375   -0.4696 0.4183 -0.9375   -0.466 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.466 0.427 -0.9375   -0.4696 0.4183 -0.9375   -0.4875 0.4219 -0.9375   -0.4875 0.4313 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.4313 -0.9375   -0.4875 0.4219 -0.9375   -0.5054 0.4183 -0.9375   -0.509 0.427 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.509 0.427 -0.9375   -0.5054 0.4183 -0.9375   -0.5206 0.4081 -0.9375   -0.5273 0.4148 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5273 0.4148 -0.9375   -0.5206 0.4081 -0.9375   -0.5308 0.3929 -0.9375   -0.5395 0.3965 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5395 0.3965 -0.9375   -0.5308 0.3929 -0.9375   -0.5344 0.375 -0.9375   -0.5438 0.375 -0.9375 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4444 0.2711 -0.5625   -0.408 0.2955 -0.5625   -0.408 0.2955 -0.4125   -0.4444 0.2711 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.2625 -0.5625   -0.4444 0.2711 -0.5625   -0.4444 0.2711 -0.4125   -0.4875 0.2625 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5306 0.2711 -0.5625   -0.4875 0.2625 -0.5625   -0.4875 0.2625 -0.4125   -0.5306 0.2711 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.567 0.2955 -0.5625   -0.5306 0.2711 -0.5625   -0.5306 0.2711 -0.4125   -0.567 0.2955 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5914 0.3319 -0.5625   -0.567 0.2955 -0.5625   -0.567 0.2955 -0.4125   -0.5914 0.3319 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.6 0.375 -0.5625   -0.5914 0.3319 -0.5625   -0.5914 0.3319 -0.4125   -0.6 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5914 0.4181 -0.5625   -0.6 0.375 -0.5625   -0.6 0.375 -0.4125   -0.5914 0.4181 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.567 0.4545 -0.5625   -0.5914 0.4181 -0.5625   -0.5914 0.4181 -0.4125   -0.567 0.4545 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5306 0.4789 -0.5625   -0.567 0.4545 -0.5625   -0.567 0.4545 -0.4125   -0.5306 0.4789 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.4875 -0.5625   -0.5306 0.4789 -0.5625   -0.5306 0.4789 -0.4125   -0.4875 0.4875 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4444 0.4789 -0.5625   -0.4875 0.4875 -0.5625   -0.4875 0.4875 -0.4125   -0.4444 0.4789 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.408 0.4545 -0.5625   -0.4444 0.4789 -0.5625   -0.4444 0.4789 -0.4125   -0.408 0.4545 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.5914 0.3319 -0.5625   -0.6 0.375 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.567 0.2955 -0.5625   -0.5914 0.3319 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.5306 0.2711 -0.5625   -0.567 0.2955 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.4875 0.2625 -0.5625   -0.5306 0.2711 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.4444 0.2711 -0.5625   -0.4875 0.2625 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.408 0.2955 -0.5625   -0.4444 0.2711 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.3836 0.3319 -0.5625   -0.408 0.2955 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.375 0.375 -0.5625   -0.3836 0.3319 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.3836 0.4181 -0.5625   -0.375 0.375 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.408 0.4545 -0.5625   -0.3836 0.4181 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.4444 0.4789 -0.5625   -0.408 0.4545 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.4875 0.4875 -0.5625   -0.4444 0.4789 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.5306 0.4789 -0.5625   -0.4875 0.4875 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.567 0.4545 -0.5625   -0.5306 0.4789 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.5914 0.4181 -0.5625   -0.567 0.4545 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.5625   -0.6 0.375 -0.5625   -0.5914 0.4181 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4182 0.3463 -0.525   -0.4125 0.375 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4345 0.322 -0.525   -0.4182 0.3463 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4588 0.3057 -0.525   -0.4345 0.322 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4875 0.3 -0.525   -0.4588 0.3057 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5162 0.3057 -0.525   -0.4875 0.3 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5405 0.322 -0.525   -0.5162 0.3057 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5568 0.3463 -0.525   -0.5405 0.322 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5625 0.375 -0.525   -0.5568 0.3463 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5568 0.4037 -0.525   -0.5625 0.375 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5405 0.428 -0.525   -0.5568 0.4037 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.5162 0.4443 -0.525   -0.5405 0.428 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4875 0.45 -0.525   -0.5162 0.4443 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4588 0.4443 -0.525   -0.4875 0.45 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4345 0.428 -0.525   -0.4588 0.4443 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4182 0.4037 -0.525   -0.4345 0.428 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.4875 0.375 -0.525   -0.4125 0.375 -0.525   -0.4182 0.4037 -0.525 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4125 0.375 -0.4125   -0.4125 0.375 -0.525   -0.4182 0.3463 -0.525   -0.4182 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.3463 -0.4125   -0.4182 0.3463 -0.525   -0.4345 0.322 -0.525   -0.4345 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.322 -0.4125   -0.4345 0.322 -0.525   -0.4588 0.3057 -0.525   -0.4588 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.3057 -0.4125   -0.4588 0.3057 -0.525   -0.4875 0.3 -0.525   -0.4875 0.3 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.3 -0.4125   -0.4875 0.3 -0.525   -0.5162 0.3057 -0.525   -0.5162 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.3057 -0.4125   -0.5162 0.3057 -0.525   -0.5405 0.322 -0.525   -0.5405 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.322 -0.4125   -0.5405 0.322 -0.525   -0.5568 0.3463 -0.525   -0.5568 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.3463 -0.4125   -0.5568 0.3463 -0.525   -0.5625 0.375 -0.525   -0.5625 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5625 0.375 -0.4125   -0.5625 0.375 -0.525   -0.5568 0.4037 -0.525   -0.5568 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5568 0.4037 -0.4125   -0.5568 0.4037 -0.525   -0.5405 0.428 -0.525   -0.5405 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5405 0.428 -0.4125   -0.5405 0.428 -0.525   -0.5162 0.4443 -0.525   -0.5162 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5162 0.4443 -0.4125   -0.5162 0.4443 -0.525   -0.4875 0.45 -0.525   -0.4875 0.45 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.45 -0.4125   -0.4875 0.45 -0.525   -0.4588 0.4443 -0.525   -0.4588 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4588 0.4443 -0.4125   -0.4588 0.4443 -0.525   -0.4345 0.428 -0.525   -0.4345 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4345 0.428 -0.4125   -0.4345 0.428 -0.525   -0.4182 0.4037 -0.525   -0.4182 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4182 0.4037 -0.4125   -0.4182 0.4037 -0.525   -0.4125 0.375 -0.525   -0.4125 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5306 0.2711 -0.4125   -0.4875 0.2625 -0.4125   -0.4875 0.3 -0.4125   -0.5162 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.567 0.2955 -0.4125   -0.5306 0.2711 -0.4125   -0.5162 0.3057 -0.4125   -0.5405 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5914 0.3319 -0.4125   -0.567 0.2955 -0.4125   -0.5405 0.322 -0.4125   -0.5568 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.6 0.375 -0.4125   -0.5914 0.3319 -0.4125   -0.5568 0.3463 -0.4125   -0.5625 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5914 0.4181 -0.4125   -0.6 0.375 -0.4125   -0.5625 0.375 -0.4125   -0.5568 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.567 0.4545 -0.4125   -0.5914 0.4181 -0.4125   -0.5568 0.4037 -0.4125   -0.5405 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.5306 0.4789 -0.4125   -0.567 0.4545 -0.4125   -0.5405 0.428 -0.4125   -0.5162 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.4875 -0.4125   -0.5306 0.4789 -0.4125   -0.5162 0.4443 -0.4125   -0.4875 0.45 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4444 0.4789 -0.4125   -0.4875 0.4875 -0.4125   -0.4875 0.45 -0.4125   -0.4588 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.408 0.4545 -0.4125   -0.4444 0.4789 -0.4125   -0.4588 0.4443 -0.4125   -0.4345 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3836 0.4181 -0.4125   -0.408 0.4545 -0.4125   -0.4345 0.428 -0.4125   -0.4182 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.375 0.375 -0.4125   -0.3836 0.4181 -0.4125   -0.4182 0.4037 -0.4125   -0.4125 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3836 0.3319 -0.4125   -0.375 0.375 -0.4125   -0.4125 0.375 -0.4125   -0.4182 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.408 0.2955 -0.4125   -0.3836 0.3319 -0.4125   -0.4182 0.3463 -0.4125   -0.4345 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4444 0.2711 -0.4125   -0.408 0.2955 -0.4125   -0.4345 0.322 -0.4125   -0.4588 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.4875 0.2625 -0.4125   -0.4444 0.2711 -0.4125   -0.4588 0.3057 -0.4125   -0.4875 0.3 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3056 0.2711 -0.5625   -0.3056 0.2711 -0.4125   -0.342 0.2955 -0.4125   -0.342 0.2955 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.2625 -0.5625   -0.2625 0.2625 -0.4125   -0.3056 0.2711 -0.4125   -0.3056 0.2711 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2194 0.2711 -0.5625   -0.2194 0.2711 -0.4125   -0.2625 0.2625 -0.4125   -0.2625 0.2625 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.183 0.2955 -0.5625   -0.183 0.2955 -0.4125   -0.2194 0.2711 -0.4125   -0.2194 0.2711 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1586 0.3319 -0.5625   -0.1586 0.3319 -0.4125   -0.183 0.2955 -0.4125   -0.183 0.2955 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.15 0.375 -0.5625   -0.15 0.375 -0.4125   -0.1586 0.3319 -0.4125   -0.1586 0.3319 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1586 0.4181 -0.5625   -0.1586 0.4181 -0.4125   -0.15 0.375 -0.4125   -0.15 0.375 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.183 0.4545 -0.5625   -0.183 0.4545 -0.4125   -0.1586 0.4181 -0.4125   -0.1586 0.4181 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2194 0.4789 -0.5625   -0.2194 0.4789 -0.4125   -0.183 0.4545 -0.4125   -0.183 0.4545 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.4875 -0.5625   -0.2625 0.4875 -0.4125   -0.2194 0.4789 -0.4125   -0.2194 0.4789 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3056 0.4789 -0.5625   -0.3056 0.4789 -0.4125   -0.2625 0.4875 -0.4125   -0.2625 0.4875 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.342 0.4545 -0.5625   -0.342 0.4545 -0.4125   -0.3056 0.4789 -0.4125   -0.3056 0.4789 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.3664 0.3319 -0.5625   -0.375 0.375 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.342 0.2955 -0.5625   -0.3664 0.3319 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.3056 0.2711 -0.5625   -0.342 0.2955 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.2625 0.2625 -0.5625   -0.3056 0.2711 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.2194 0.2711 -0.5625   -0.2625 0.2625 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.183 0.2955 -0.5625   -0.2194 0.2711 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.1586 0.3319 -0.5625   -0.183 0.2955 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.15 0.375 -0.5625   -0.1586 0.3319 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.1586 0.4181 -0.5625   -0.15 0.375 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.183 0.4545 -0.5625   -0.1586 0.4181 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.2194 0.4789 -0.5625   -0.183 0.4545 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.2625 0.4875 -0.5625   -0.2194 0.4789 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.3056 0.4789 -0.5625   -0.2625 0.4875 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.342 0.4545 -0.5625   -0.3056 0.4789 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.3664 0.4181 -0.5625   -0.342 0.4545 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.5625   -0.375 0.375 -0.5625   -0.3664 0.4181 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.1932 0.3463 -0.525   -0.1875 0.375 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2095 0.322 -0.525   -0.1932 0.3463 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2338 0.3057 -0.525   -0.2095 0.322 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2625 0.3 -0.525   -0.2338 0.3057 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2912 0.3057 -0.525   -0.2625 0.3 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.3155 0.322 -0.525   -0.2912 0.3057 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.3318 0.3463 -0.525   -0.3155 0.322 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.3375 0.375 -0.525   -0.3318 0.3463 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.3318 0.4037 -0.525   -0.3375 0.375 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.3155 0.428 -0.525   -0.3318 0.4037 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2912 0.4443 -0.525   -0.3155 0.428 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2625 0.45 -0.525   -0.2912 0.4443 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2338 0.4443 -0.525   -0.2625 0.45 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.2095 0.428 -0.525   -0.2338 0.4443 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.1932 0.4037 -0.525   -0.2095 0.428 -0.525 LAYER ursussensorsuite
+TRI ld_dark_gray -0.2625 0.375 -0.525   -0.1875 0.375 -0.525   -0.1932 0.4037 -0.525 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1875 0.375 -0.4125   -0.1875 0.375 -0.525   -0.1932 0.3463 -0.525   -0.1932 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.3463 -0.4125   -0.1932 0.3463 -0.525   -0.2095 0.322 -0.525   -0.2095 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.322 -0.4125   -0.2095 0.322 -0.525   -0.2338 0.3057 -0.525   -0.2338 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.3057 -0.4125   -0.2338 0.3057 -0.525   -0.2625 0.3 -0.525   -0.2625 0.3 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.3 -0.4125   -0.2625 0.3 -0.525   -0.2912 0.3057 -0.525   -0.2912 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.3057 -0.4125   -0.2912 0.3057 -0.525   -0.3155 0.322 -0.525   -0.3155 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.322 -0.4125   -0.3155 0.322 -0.525   -0.3318 0.3463 -0.525   -0.3318 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.3463 -0.4125   -0.3318 0.3463 -0.525   -0.3375 0.375 -0.525   -0.3375 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3375 0.375 -0.4125   -0.3375 0.375 -0.525   -0.3318 0.4037 -0.525   -0.3318 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3318 0.4037 -0.4125   -0.3318 0.4037 -0.525   -0.3155 0.428 -0.525   -0.3155 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3155 0.428 -0.4125   -0.3155 0.428 -0.525   -0.2912 0.4443 -0.525   -0.2912 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2912 0.4443 -0.4125   -0.2912 0.4443 -0.525   -0.2625 0.45 -0.525   -0.2625 0.45 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.45 -0.4125   -0.2625 0.45 -0.525   -0.2338 0.4443 -0.525   -0.2338 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2338 0.4443 -0.4125   -0.2338 0.4443 -0.525   -0.2095 0.428 -0.525   -0.2095 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2095 0.428 -0.4125   -0.2095 0.428 -0.525   -0.1932 0.4037 -0.525   -0.1932 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1932 0.4037 -0.4125   -0.1932 0.4037 -0.525   -0.1875 0.375 -0.525   -0.1875 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3056 0.2711 -0.4125   -0.2625 0.2625 -0.4125   -0.2625 0.3 -0.4125   -0.2912 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.342 0.2955 -0.4125   -0.3056 0.2711 -0.4125   -0.2912 0.3057 -0.4125   -0.3155 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3664 0.3319 -0.4125   -0.342 0.2955 -0.4125   -0.3155 0.322 -0.4125   -0.3318 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.375 0.375 -0.4125   -0.3664 0.3319 -0.4125   -0.3318 0.3463 -0.4125   -0.3375 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3664 0.4181 -0.4125   -0.375 0.375 -0.4125   -0.3375 0.375 -0.4125   -0.3318 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.342 0.4545 -0.4125   -0.3664 0.4181 -0.4125   -0.3318 0.4037 -0.4125   -0.3155 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3056 0.4789 -0.4125   -0.342 0.4545 -0.4125   -0.3155 0.428 -0.4125   -0.2912 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.4875 -0.4125   -0.3056 0.4789 -0.4125   -0.2912 0.4443 -0.4125   -0.2625 0.45 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2194 0.4789 -0.4125   -0.2625 0.4875 -0.4125   -0.2625 0.45 -0.4125   -0.2338 0.4443 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.183 0.4545 -0.4125   -0.2194 0.4789 -0.4125   -0.2338 0.4443 -0.4125   -0.2095 0.428 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1586 0.4181 -0.4125   -0.183 0.4545 -0.4125   -0.2095 0.428 -0.4125   -0.1932 0.4037 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.15 0.375 -0.4125   -0.1586 0.4181 -0.4125   -0.1932 0.4037 -0.4125   -0.1875 0.375 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.1586 0.3319 -0.4125   -0.15 0.375 -0.4125   -0.1875 0.375 -0.4125   -0.1932 0.3463 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.183 0.2955 -0.4125   -0.1586 0.3319 -0.4125   -0.1932 0.3463 -0.4125   -0.2095 0.322 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2194 0.2711 -0.4125   -0.183 0.2955 -0.4125   -0.2095 0.322 -0.4125   -0.2338 0.3057 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.2625 0.2625 -0.4125   -0.2194 0.2711 -0.4125   -0.2338 0.3057 -0.4125   -0.2625 0.3 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.342 0.4545 -0.5625   -0.3572 0.4444 -0.5625   -0.3572 0.4444 -0.4125   -0.342 0.4545 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3572 0.4444 -0.5625   -0.375 0.4409 -0.5625   -0.375 0.4409 -0.4125   -0.3572 0.4444 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.375 0.4409 -0.5625   -0.3928 0.4444 -0.5625   -0.3928 0.4444 -0.4125   -0.375 0.4409 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3928 0.4444 -0.5625   -0.408 0.4545 -0.5625   -0.408 0.4545 -0.4125   -0.3928 0.4444 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3572 0.4444 -0.4125   -0.375 0.4216 -0.4125   -0.342 0.4545 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.4409 -0.4125   -0.375 0.4216 -0.4125   -0.3572 0.4444 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3928 0.4444 -0.4125   -0.375 0.4216 -0.4125   -0.375 0.4409 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.408 0.4545 -0.4125   -0.375 0.4216 -0.4125   -0.3928 0.4444 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3928 0.4444 -0.5625   -0.375 0.4216 -0.5625   -0.408 0.4545 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.4409 -0.5625   -0.375 0.4216 -0.5625   -0.3928 0.4444 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3572 0.4444 -0.5625   -0.375 0.4216 -0.5625   -0.375 0.4409 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.342 0.4545 -0.5625   -0.375 0.4216 -0.5625   -0.3572 0.4444 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.4216 -0.4125   -0.375 0.375 -0.4125   -0.342 0.4545 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.408 0.4545 -0.4125   -0.375 0.375 -0.4125   -0.375 0.4216 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.342 0.4545 -0.5625   -0.375 0.375 -0.5625   -0.375 0.4216 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.4216 -0.5625   -0.375 0.375 -0.5625   -0.408 0.4545 -0.5625 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.408 0.2955 -0.5625   -0.3928 0.3056 -0.5625   -0.3928 0.3056 -0.4125   -0.408 0.2955 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3928 0.3056 -0.5625   -0.375 0.3091 -0.5625   -0.375 0.3091 -0.4125   -0.3928 0.3056 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.375 0.3091 -0.5625   -0.3572 0.3056 -0.5625   -0.3572 0.3056 -0.4125   -0.375 0.3091 -0.4125 LAYER ursussensorsuite
+QUAD ld_dark_gray -0.3572 0.3056 -0.5625   -0.342 0.2955 -0.5625   -0.342 0.2955 -0.4125   -0.3572 0.3056 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3928 0.3056 -0.4125   -0.375 0.3284 -0.4125   -0.408 0.2955 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.3091 -0.4125   -0.375 0.3284 -0.4125   -0.3928 0.3056 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3572 0.3056 -0.4125   -0.375 0.3284 -0.4125   -0.375 0.3091 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.342 0.2955 -0.4125   -0.375 0.3284 -0.4125   -0.3572 0.3056 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3572 0.3056 -0.5625   -0.375 0.3284 -0.5625   -0.342 0.2955 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.3091 -0.5625   -0.375 0.3284 -0.5625   -0.3572 0.3056 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.3928 0.3056 -0.5625   -0.375 0.3284 -0.5625   -0.375 0.3091 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.408 0.2955 -0.5625   -0.375 0.3284 -0.5625   -0.3928 0.3056 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.3284 -0.4125   -0.375 0.375 -0.4125   -0.408 0.2955 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.342 0.2955 -0.4125   -0.375 0.375 -0.4125   -0.375 0.3284 -0.4125 LAYER ursussensorsuite
+TRI ld_dark_gray -0.408 0.2955 -0.5625   -0.375 0.375 -0.5625   -0.375 0.3284 -0.5625 LAYER ursussensorsuite
+TRI ld_dark_gray -0.375 0.3284 -0.5625   -0.375 0.375 -0.5625   -0.342 0.2955 -0.5625 LAYER ursussensorsuite
+

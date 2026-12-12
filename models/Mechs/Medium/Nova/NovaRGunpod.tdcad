@@ -1,0 +1,1583 @@
+﻿# Imported from LDraw: NovaRGunpod.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_25 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER novargunpod
+
+# --- Sub-model / Layer: novargunpod (10 joined blocks, 1561 detail faces) ---
+BOX ld_dark_gray POS 0 -0.075 0 SIZE 0.75 0.15 2.25 LAYER novargunpod
+BOX ld_dark_gray POS -0.5625 0.225 -1.125 SIZE 0.375 0.45 0.75 LAYER novargunpod
+BOX ld_dark_gray POS 0.1875 0.225 -1.5 SIZE 1.125 0.45 1.5 LAYER novargunpod
+BOX ld_dark_gray POS 0 0.225 -2.4375 SIZE 1.5 0.45 0.375 LAYER novargunpod
+BOX ld_dark_gray POS 0 0.225 0 SIZE 1.5 0.45 1.5 LAYER novargunpod
+BOX ld_black POS -0.75 0.2625 -1.875 SIZE 0.15 0.375 0.75 LAYER novargunpod
+BOX ld_black POS -1.0739 0.2625 -1.9105 SIZE 0.0852 0.0375 0.0415 LAYER novargunpod
+BOX ld_color_25 POS 0 0.675 -0.9375 SIZE 1.5 0.45 3.375 LAYER novargunpod
+BOX ld_dark_gray POS 0 0.975 0.9375 SIZE 0.75 0.15 0.375 LAYER novargunpod
+BOX ld_dark_gray POS 0 1.275 0 SIZE 0.75 0.15 2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.0938 -0.0907 -1.875   -0.1152 -0.0907 -1.9826   -0.0285 -0.0422 -2.0185   0 -0.0422 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.1152 -0.0907 -1.9826   -0.1761 -0.0907 -2.0739   -0.1098 -0.0422 -2.1402   -0.0285 -0.0422 -2.0185 LAYER novargunpod
+QUAD ld_dark_gray -0.1761 -0.0907 -2.0739   -0.2674 -0.0907 -2.1348   -0.2315 -0.0422 -2.2215   -0.1098 -0.0422 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.2674 -0.0907 -2.1348   -0.375 -0.0907 -2.1563   -0.375 -0.0422 -2.25   -0.2315 -0.0422 -2.2215 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0907 -2.1563   -0.4826 -0.0907 -2.1348   -0.5185 -0.0422 -2.2215   -0.375 -0.0422 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.4826 -0.0907 -2.1348   -0.5739 -0.0907 -2.0739   -0.6402 -0.0422 -2.1402   -0.5185 -0.0422 -2.2215 LAYER novargunpod
+QUAD ld_dark_gray -0.5739 -0.0907 -2.0739   -0.6348 -0.0907 -1.9826   -0.7215 -0.0422 -2.0185   -0.6402 -0.0422 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.6348 -0.0907 -1.9826   -0.6563 -0.0907 -1.875   -0.75 -0.0422 -1.875   -0.7215 -0.0422 -2.0185 LAYER novargunpod
+QUAD ld_dark_gray -0.6563 -0.0907 -1.875   -0.6348 -0.0907 -1.7674   -0.7215 -0.0422 -1.7315   -0.75 -0.0422 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6348 -0.0907 -1.7674   -0.5739 -0.0907 -1.6761   -0.6402 -0.0422 -1.6098   -0.7215 -0.0422 -1.7315 LAYER novargunpod
+QUAD ld_dark_gray -0.5739 -0.0907 -1.6761   -0.4826 -0.0907 -1.6152   -0.5185 -0.0422 -1.5285   -0.6402 -0.0422 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.4826 -0.0907 -1.6152   -0.375 -0.0907 -1.5938   -0.375 -0.0422 -1.5   -0.5185 -0.0422 -1.5285 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0907 -1.5938   -0.2674 -0.0907 -1.6152   -0.2315 -0.0422 -1.5285   -0.375 -0.0422 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.2674 -0.0907 -1.6152   -0.1761 -0.0907 -1.6761   -0.1098 -0.0422 -1.6098   -0.2315 -0.0422 -1.5285 LAYER novargunpod
+QUAD ld_dark_gray -0.1761 -0.0907 -1.6761   -0.1152 -0.0907 -1.7674   -0.0285 -0.0422 -1.7315   -0.1098 -0.0422 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.1152 -0.0907 -1.7674   -0.0938 -0.0907 -1.875   0 -0.0422 -1.875   -0.0285 -0.0422 -1.7315 LAYER novargunpod
+QUAD ld_dark_gray -0.0938 -0.0907 -1.875   -0.2344 -0.1392 -1.875   -0.2451 -0.1392 -1.9288   -0.1152 -0.0907 -1.9826 LAYER novargunpod
+QUAD ld_dark_gray -0.1152 -0.0907 -1.9826   -0.2451 -0.1392 -1.9288   -0.2756 -0.1392 -1.9744   -0.1761 -0.0907 -2.0739 LAYER novargunpod
+QUAD ld_dark_gray -0.1761 -0.0907 -2.0739   -0.2756 -0.1392 -1.9744   -0.3212 -0.1392 -2.0049   -0.2674 -0.0907 -2.1348 LAYER novargunpod
+QUAD ld_dark_gray -0.2674 -0.0907 -2.1348   -0.3212 -0.1392 -2.0049   -0.375 -0.1392 -2.0156   -0.375 -0.0907 -2.1563 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0907 -2.1563   -0.375 -0.1392 -2.0156   -0.4288 -0.1392 -2.0049   -0.4826 -0.0907 -2.1348 LAYER novargunpod
+QUAD ld_dark_gray -0.4826 -0.0907 -2.1348   -0.4288 -0.1392 -2.0049   -0.4744 -0.1392 -1.9744   -0.5739 -0.0907 -2.0739 LAYER novargunpod
+QUAD ld_dark_gray -0.5739 -0.0907 -2.0739   -0.4744 -0.1392 -1.9744   -0.5049 -0.1392 -1.9288   -0.6348 -0.0907 -1.9826 LAYER novargunpod
+QUAD ld_dark_gray -0.6348 -0.0907 -1.9826   -0.5049 -0.1392 -1.9288   -0.5156 -0.1392 -1.875   -0.6563 -0.0907 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6563 -0.0907 -1.875   -0.5156 -0.1392 -1.875   -0.5049 -0.1392 -1.8212   -0.6348 -0.0907 -1.7674 LAYER novargunpod
+QUAD ld_dark_gray -0.6348 -0.0907 -1.7674   -0.5049 -0.1392 -1.8212   -0.4744 -0.1392 -1.7756   -0.5739 -0.0907 -1.6761 LAYER novargunpod
+QUAD ld_dark_gray -0.5739 -0.0907 -1.6761   -0.4744 -0.1392 -1.7756   -0.4288 -0.1392 -1.7451   -0.4826 -0.0907 -1.6152 LAYER novargunpod
+QUAD ld_dark_gray -0.4826 -0.0907 -1.6152   -0.4288 -0.1392 -1.7451   -0.375 -0.1392 -1.7344   -0.375 -0.0907 -1.5938 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0907 -1.5938   -0.375 -0.1392 -1.7344   -0.3212 -0.1392 -1.7451   -0.2674 -0.0907 -1.6152 LAYER novargunpod
+QUAD ld_dark_gray -0.2674 -0.0907 -1.6152   -0.3212 -0.1392 -1.7451   -0.2756 -0.1392 -1.7756   -0.1761 -0.0907 -1.6761 LAYER novargunpod
+QUAD ld_dark_gray -0.1761 -0.0907 -1.6761   -0.2756 -0.1392 -1.7756   -0.2451 -0.1392 -1.8212   -0.1152 -0.0907 -1.7674 LAYER novargunpod
+QUAD ld_dark_gray -0.1152 -0.0907 -1.7674   -0.2451 -0.1392 -1.8212   -0.2344 -0.1392 -1.875   -0.0938 -0.0907 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.2451 -0.1392 -1.9288   -0.2344 -0.1392 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.2756 -0.1392 -1.9745   -0.2451 -0.1392 -1.9288 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.3212 -0.1392 -2.0049   -0.2756 -0.1392 -1.9745 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.375 -0.1392 -2.0156   -0.3212 -0.1392 -2.0049 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.4288 -0.1392 -2.0049   -0.375 -0.1392 -2.0156 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.4745 -0.1392 -1.9745   -0.4288 -0.1392 -2.0049 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.5049 -0.1392 -1.9288   -0.4745 -0.1392 -1.9745 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.5156 -0.1392 -1.875   -0.5049 -0.1392 -1.9288 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.5049 -0.1392 -1.8212   -0.5156 -0.1392 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.4745 -0.1392 -1.7756   -0.5049 -0.1392 -1.8212 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.4288 -0.1392 -1.7451   -0.4745 -0.1392 -1.7756 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.375 -0.1392 -1.7344   -0.4288 -0.1392 -1.7451 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.3212 -0.1392 -1.7451   -0.375 -0.1392 -1.7344 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.2756 -0.1392 -1.7756   -0.3212 -0.1392 -1.7451 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.2451 -0.1392 -1.8212   -0.2756 -0.1392 -1.7756 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.15 -1.875   -0.2344 -0.1392 -1.875   -0.2451 -0.1392 -1.8212 LAYER novargunpod
+QUAD ld_dark_gray 0 -0.0422 -1.875   -0.0285 -0.0422 -2.0185   -0.0285 -0.0211 -2.0185   0 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0285 -0.0422 -2.0185   -0.1098 -0.0422 -2.1402   -0.1098 -0.0211 -2.1402   -0.0285 -0.0211 -2.0185 LAYER novargunpod
+QUAD ld_dark_gray -0.1098 -0.0422 -2.1402   -0.2315 -0.0422 -2.2215   -0.2315 -0.0211 -2.2215   -0.1098 -0.0211 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.2315 -0.0422 -2.2215   -0.375 -0.0422 -2.25   -0.375 -0.0211 -2.25   -0.2315 -0.0211 -2.2215 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0422 -2.25   -0.5185 -0.0422 -2.2215   -0.5185 -0.0211 -2.2215   -0.375 -0.0211 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.5185 -0.0422 -2.2215   -0.6402 -0.0422 -2.1402   -0.6402 -0.0211 -2.1402   -0.5185 -0.0211 -2.2215 LAYER novargunpod
+QUAD ld_dark_gray -0.6402 -0.0422 -2.1402   -0.7215 -0.0422 -2.0185   -0.7215 -0.0211 -2.0185   -0.6402 -0.0211 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.7215 -0.0422 -2.0185   -0.75 -0.0422 -1.875   -0.75 -0.0211 -1.875   -0.7215 -0.0211 -2.0185 LAYER novargunpod
+QUAD ld_dark_gray -0.75 -0.0422 -1.875   -0.7215 -0.0422 -1.7315   -0.7215 -0.0211 -1.7315   -0.75 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7215 -0.0422 -1.7315   -0.6402 -0.0422 -1.6098   -0.6402 -0.0211 -1.6098   -0.7215 -0.0211 -1.7315 LAYER novargunpod
+QUAD ld_dark_gray -0.6402 -0.0422 -1.6098   -0.5185 -0.0422 -1.5285   -0.5185 -0.0211 -1.5285   -0.6402 -0.0211 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.5185 -0.0422 -1.5285   -0.375 -0.0422 -1.5   -0.375 -0.0211 -1.5   -0.5185 -0.0211 -1.5285 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0422 -1.5   -0.2315 -0.0422 -1.5285   -0.2315 -0.0211 -1.5285   -0.375 -0.0211 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.2315 -0.0422 -1.5285   -0.1098 -0.0422 -1.6098   -0.1098 -0.0211 -1.6098   -0.2315 -0.0211 -1.5285 LAYER novargunpod
+QUAD ld_dark_gray -0.1098 -0.0422 -1.6098   -0.0285 -0.0422 -1.7315   -0.0285 -0.0211 -1.7315   -0.1098 -0.0211 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.0285 -0.0422 -1.7315   0 -0.0422 -1.875   0 -0.0211 -1.875   -0.0285 -0.0211 -1.7315 LAYER novargunpod
+QUAD ld_dark_gray -0.1313 -0.0577 -1.875   -0.0703 -0.0211 -1.875   -0.0935 -0.0211 -1.9916   -0.1498 -0.0577 -1.9683 LAYER novargunpod
+QUAD ld_dark_gray -0.1498 -0.0577 -1.9683   -0.0935 -0.0211 -1.9916   -0.1596 -0.0211 -2.0904   -0.2026 -0.0577 -2.0474 LAYER novargunpod
+QUAD ld_dark_gray -0.2026 -0.0577 -2.0474   -0.1596 -0.0211 -2.0904   -0.2584 -0.0211 -2.1565   -0.2817 -0.0577 -2.1002 LAYER novargunpod
+QUAD ld_dark_gray -0.2817 -0.0577 -2.1002   -0.2584 -0.0211 -2.1565   -0.375 -0.0211 -2.1797   -0.375 -0.0577 -2.1188 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0577 -2.1188   -0.375 -0.0211 -2.1797   -0.4916 -0.0211 -2.1565   -0.4683 -0.0577 -2.1002 LAYER novargunpod
+QUAD ld_dark_gray -0.4683 -0.0577 -2.1002   -0.4916 -0.0211 -2.1565   -0.5904 -0.0211 -2.0904   -0.5474 -0.0577 -2.0474 LAYER novargunpod
+QUAD ld_dark_gray -0.5474 -0.0577 -2.0474   -0.5904 -0.0211 -2.0904   -0.6565 -0.0211 -1.9916   -0.6002 -0.0577 -1.9683 LAYER novargunpod
+QUAD ld_dark_gray -0.6002 -0.0577 -1.9683   -0.6565 -0.0211 -1.9916   -0.6797 -0.0211 -1.875   -0.6188 -0.0577 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6188 -0.0577 -1.875   -0.6797 -0.0211 -1.875   -0.6565 -0.0211 -1.7584   -0.6002 -0.0577 -1.7817 LAYER novargunpod
+QUAD ld_dark_gray -0.6002 -0.0577 -1.7817   -0.6565 -0.0211 -1.7584   -0.5904 -0.0211 -1.6596   -0.5474 -0.0577 -1.7026 LAYER novargunpod
+QUAD ld_dark_gray -0.5474 -0.0577 -1.7026   -0.5904 -0.0211 -1.6596   -0.4916 -0.0211 -1.5935   -0.4683 -0.0577 -1.6498 LAYER novargunpod
+QUAD ld_dark_gray -0.4683 -0.0577 -1.6498   -0.4916 -0.0211 -1.5935   -0.375 -0.0211 -1.5703   -0.375 -0.0577 -1.6313 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0577 -1.6313   -0.375 -0.0211 -1.5703   -0.2584 -0.0211 -1.5935   -0.2817 -0.0577 -1.6498 LAYER novargunpod
+QUAD ld_dark_gray -0.2817 -0.0577 -1.6498   -0.2584 -0.0211 -1.5935   -0.1596 -0.0211 -1.6596   -0.2026 -0.0577 -1.7026 LAYER novargunpod
+QUAD ld_dark_gray -0.2026 -0.0577 -1.7026   -0.1596 -0.0211 -1.6596   -0.0935 -0.0211 -1.7584   -0.1498 -0.0577 -1.7817 LAYER novargunpod
+QUAD ld_dark_gray -0.1498 -0.0577 -1.7817   -0.0935 -0.0211 -1.7584   -0.0703 -0.0211 -1.875   -0.1313 -0.0577 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.15 -0.0694 -1.875   -0.1313 -0.0577 -1.875   -0.1498 -0.0577 -1.9683   -0.1671 -0.0694 -1.9611 LAYER novargunpod
+QUAD ld_dark_gray -0.1671 -0.0694 -1.9611   -0.1498 -0.0577 -1.9683   -0.2026 -0.0577 -2.0474   -0.2159 -0.0694 -2.0341 LAYER novargunpod
+QUAD ld_dark_gray -0.2159 -0.0694 -2.0341   -0.2026 -0.0577 -2.0474   -0.2817 -0.0577 -2.1002   -0.2889 -0.0694 -2.0829 LAYER novargunpod
+QUAD ld_dark_gray -0.2889 -0.0694 -2.0829   -0.2817 -0.0577 -2.1002   -0.375 -0.0577 -2.1188   -0.375 -0.0694 -2.1 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0694 -2.1   -0.375 -0.0577 -2.1188   -0.4683 -0.0577 -2.1002   -0.4611 -0.0694 -2.0829 LAYER novargunpod
+QUAD ld_dark_gray -0.4611 -0.0694 -2.0829   -0.4683 -0.0577 -2.1002   -0.5474 -0.0577 -2.0474   -0.5341 -0.0694 -2.0341 LAYER novargunpod
+QUAD ld_dark_gray -0.5341 -0.0694 -2.0341   -0.5474 -0.0577 -2.0474   -0.6002 -0.0577 -1.9683   -0.5829 -0.0694 -1.9611 LAYER novargunpod
+QUAD ld_dark_gray -0.5829 -0.0694 -1.9611   -0.6002 -0.0577 -1.9683   -0.6188 -0.0577 -1.875   -0.6 -0.0694 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6 -0.0694 -1.875   -0.6188 -0.0577 -1.875   -0.6002 -0.0577 -1.7817   -0.5829 -0.0694 -1.7889 LAYER novargunpod
+QUAD ld_dark_gray -0.5829 -0.0694 -1.7889   -0.6002 -0.0577 -1.7817   -0.5474 -0.0577 -1.7026   -0.5341 -0.0694 -1.7159 LAYER novargunpod
+QUAD ld_dark_gray -0.5341 -0.0694 -1.7159   -0.5474 -0.0577 -1.7026   -0.4683 -0.0577 -1.6498   -0.4611 -0.0694 -1.6671 LAYER novargunpod
+QUAD ld_dark_gray -0.4611 -0.0694 -1.6671   -0.4683 -0.0577 -1.6498   -0.375 -0.0577 -1.6313   -0.375 -0.0694 -1.65 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0694 -1.65   -0.375 -0.0577 -1.6313   -0.2817 -0.0577 -1.6498   -0.2889 -0.0694 -1.6671 LAYER novargunpod
+QUAD ld_dark_gray -0.2889 -0.0694 -1.6671   -0.2817 -0.0577 -1.6498   -0.2026 -0.0577 -1.7026   -0.2159 -0.0694 -1.7159 LAYER novargunpod
+QUAD ld_dark_gray -0.2159 -0.0694 -1.7159   -0.2026 -0.0577 -1.7026   -0.1498 -0.0577 -1.7817   -0.1671 -0.0694 -1.7889 LAYER novargunpod
+QUAD ld_dark_gray -0.1671 -0.0694 -1.7889   -0.1498 -0.0577 -1.7817   -0.1313 -0.0577 -1.875   -0.15 -0.0694 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6 -0.0694 -1.875   -0.5829 -0.0694 -1.7889   -0.4789 -0.0881 -1.8319   -0.4875 -0.0881 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.5829 -0.0694 -1.7889   -0.5341 -0.0694 -1.7159   -0.4545 -0.0881 -1.7955   -0.4789 -0.0881 -1.8319 LAYER novargunpod
+QUAD ld_dark_gray -0.5341 -0.0694 -1.7159   -0.4611 -0.0694 -1.6671   -0.4181 -0.0881 -1.7711   -0.4545 -0.0881 -1.7955 LAYER novargunpod
+QUAD ld_dark_gray -0.4611 -0.0694 -1.6671   -0.375 -0.0694 -1.65   -0.375 -0.0881 -1.7625   -0.4181 -0.0881 -1.7711 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0694 -1.65   -0.2889 -0.0694 -1.6671   -0.3319 -0.0881 -1.7711   -0.375 -0.0881 -1.7625 LAYER novargunpod
+QUAD ld_dark_gray -0.2889 -0.0694 -1.6671   -0.2159 -0.0694 -1.7159   -0.2955 -0.0881 -1.7955   -0.3319 -0.0881 -1.7711 LAYER novargunpod
+QUAD ld_dark_gray -0.2159 -0.0694 -1.7159   -0.1671 -0.0694 -1.7889   -0.2711 -0.0881 -1.8319   -0.2955 -0.0881 -1.7955 LAYER novargunpod
+QUAD ld_dark_gray -0.1671 -0.0694 -1.7889   -0.15 -0.0694 -1.875   -0.2625 -0.0881 -1.875   -0.2711 -0.0881 -1.8319 LAYER novargunpod
+QUAD ld_dark_gray -0.15 -0.0694 -1.875   -0.1671 -0.0694 -1.9611   -0.2711 -0.0881 -1.9181   -0.2625 -0.0881 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.1671 -0.0694 -1.9611   -0.2159 -0.0694 -2.0341   -0.2955 -0.0881 -1.9545   -0.2711 -0.0881 -1.9181 LAYER novargunpod
+QUAD ld_dark_gray -0.2159 -0.0694 -2.0341   -0.2889 -0.0694 -2.0829   -0.3319 -0.0881 -1.9789   -0.2955 -0.0881 -1.9545 LAYER novargunpod
+QUAD ld_dark_gray -0.2889 -0.0694 -2.0829   -0.375 -0.0694 -2.1   -0.375 -0.0881 -1.9875   -0.3319 -0.0881 -1.9789 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0694 -2.1   -0.4611 -0.0694 -2.0829   -0.4181 -0.0881 -1.9789   -0.375 -0.0881 -1.9875 LAYER novargunpod
+QUAD ld_dark_gray -0.4611 -0.0694 -2.0829   -0.5341 -0.0694 -2.0341   -0.4545 -0.0881 -1.9545   -0.4181 -0.0881 -1.9789 LAYER novargunpod
+QUAD ld_dark_gray -0.5341 -0.0694 -2.0341   -0.5829 -0.0694 -1.9611   -0.4789 -0.0881 -1.9181   -0.4545 -0.0881 -1.9545 LAYER novargunpod
+QUAD ld_dark_gray -0.5829 -0.0694 -1.9611   -0.6 -0.0694 -1.875   -0.4875 -0.0881 -1.875   -0.4789 -0.0881 -1.9181 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.2625 -0.0881 -1.875   -0.2711 -0.0881 -1.9181 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.2711 -0.0881 -1.9181   -0.2955 -0.0881 -1.9545 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.2955 -0.0881 -1.9545   -0.3319 -0.0881 -1.9789 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.3319 -0.0881 -1.9789   -0.375 -0.0881 -1.9875 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.375 -0.0881 -1.9875   -0.4181 -0.0881 -1.9789 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4181 -0.0881 -1.9789   -0.4545 -0.0881 -1.9545 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4545 -0.0881 -1.9545   -0.4789 -0.0881 -1.9181 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4789 -0.0881 -1.9181   -0.4875 -0.0881 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4875 -0.0881 -1.875   -0.4789 -0.0881 -1.8319 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4789 -0.0881 -1.8319   -0.4545 -0.0881 -1.7955 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4545 -0.0881 -1.7955   -0.4181 -0.0881 -1.7711 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.4181 -0.0881 -1.7711   -0.375 -0.0881 -1.7625 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.375 -0.0881 -1.7625   -0.3319 -0.0881 -1.7711 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.3319 -0.0881 -1.7711   -0.2955 -0.0881 -1.7955 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.2955 -0.0881 -1.7955   -0.2711 -0.0881 -1.8319 LAYER novargunpod
+TRI ld_dark_gray -0.375 -0.0881 -1.875   -0.2711 -0.0881 -1.8319   -0.2625 -0.0881 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5338 0 -2.1318   -0.5625 0 -2.1375 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5095 0 -2.1155   -0.5338 0 -2.1318 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.4932 0 -2.0912   -0.5095 0 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.4875 0 -2.0625   -0.4932 0 -2.0912 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.4932 0 -2.0338   -0.4875 0 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5095 0 -2.0095   -0.4932 0 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5338 0 -1.9932   -0.5095 0 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5625 0 -1.9875   -0.5338 0 -1.9932 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5912 0 -1.9932   -0.5625 0 -1.9875 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.6155 0 -2.0095   -0.5912 0 -1.9932 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.6318 0 -2.0338   -0.6155 0 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.6375 0 -2.0625   -0.6318 0 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.6318 0 -2.0912   -0.6375 0 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.6155 0 -2.1155   -0.6318 0 -2.0912 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5912 0 -2.1318   -0.6155 0 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -2.0625   -0.5625 0 -2.1375   -0.5912 0 -2.1318 LAYER novargunpod
+QUAD ld_dark_gray -0.2315 -0.0211 -2.2215   -0.375 -0.0211 -2.25   -0.375 -0.0211 -2.2313   -0.2387 -0.0211 -2.2041 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -2.25   -0.5185 -0.0211 -2.2215   -0.5113 -0.0211 -2.2041   -0.375 -0.0211 -2.2313 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -2.2313   -0.375 0 -2.2313   -0.2387 0 -2.2041   -0.2387 -0.0211 -2.2041 LAYER novargunpod
+QUAD ld_dark_gray -0.5113 -0.0211 -2.2041   -0.5113 0 -2.2041   -0.375 0 -2.2313   -0.375 -0.0211 -2.2313 LAYER novargunpod
+QUAD ld_dark_gray -0.5113 0 -2.2041   -0.5042 0 -2.1868   -0.375 0 -2.2125   -0.375 0 -2.2313 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -2.2313   -0.375 0 -2.2125   -0.2458 0 -2.1868   -0.2387 0 -2.2041 LAYER novargunpod
+QUAD ld_dark_gray -0.5042 0 -2.1868   -0.5006 0 -2.1781   -0.375 0 -2.2031   -0.375 0 -2.2125 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -2.2125   -0.375 0 -2.2031   -0.2494 0 -2.1781   -0.2458 0 -2.1868 LAYER novargunpod
+QUAD ld_dark_gray -0.5006 0 -2.1781   -0.4916 0 -2.1565   -0.375 0 -2.1797   -0.375 0 -2.2031 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -2.2031   -0.375 0 -2.1797   -0.2584 0 -2.1565   -0.2494 0 -2.1781 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -2.1797   -0.2584 -0.0211 -2.1565   -0.2584 0 -2.1565   -0.375 0 -2.1797 LAYER novargunpod
+QUAD ld_dark_gray -0.4916 -0.0211 -2.1565   -0.375 -0.0211 -2.1797   -0.375 0 -2.1797   -0.4916 0 -2.1565 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 -0.0211 -2.175   -0.5625 0 -2.175   -0.5567 0 -2.1738   -0.5567 -0.0211 -2.1738 LAYER novargunpod
+QUAD ld_dark_gray -0.5567 -0.0211 -2.1738   -0.5567 0 -2.1738   -0.5113 0 -2.2041   -0.5113 -0.0211 -2.2041 LAYER novargunpod
+QUAD ld_dark_gray -0.675 -0.0211 -2.0625   -0.675 0 -2.0625   -0.6678 0 -2.0989   -0.6678 -0.0211 -2.0989 LAYER novargunpod
+QUAD ld_dark_gray -0.6738 -0.0211 -2.0567   -0.7041 -0.0211 -2.0113   -0.7041 0 -2.0113   -0.6738 0 -2.0567 LAYER novargunpod
+QUAD ld_dark_gray -0.6402 -0.0211 -2.1402   -0.6402 0 -2.1402   -0.5989 0 -2.1678   -0.5988 -0.0211 -2.1678 LAYER novargunpod
+QUAD ld_dark_gray -0.6678 -0.0211 -2.0989   -0.6678 0 -2.0989   -0.6402 0 -2.1402   -0.6402 -0.0211 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 0 -2.175   -0.5625 -0.0211 -2.175   -0.5988 -0.0211 -2.1678   -0.5989 0 -2.1678 LAYER novargunpod
+QUAD ld_dark_gray -0.5194 0 -2.1664   -0.4981 0 -2.1522   -0.4916 0 -2.1565   -0.5113 0 -2.2041 LAYER novargunpod
+TRI ld_dark_gray -0.5113 0 -2.2041   -0.5567 0 -2.1738   -0.5194 0 -2.1664 LAYER novargunpod
+QUAD ld_dark_gray -0.5567 -0.0211 -2.1738   -0.5113 -0.0211 -2.2041   -0.5185 -0.0211 -2.2215   -0.5625 -0.0211 -2.175 LAYER novargunpod
+TRI ld_dark_gray -0.5185 -0.0211 -2.2215   -0.5988 -0.0211 -2.1678   -0.5625 -0.0211 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.6738 0 -2.0567   -0.675 0 -2.0625   -0.675 -0.0211 -2.0625   -0.6738 -0.0211 -2.0567 LAYER novargunpod
+QUAD ld_dark_gray -0.6565 0 -1.9916   -0.6522 0 -1.9981   -0.6664 0 -2.0194   -0.7041 0 -2.0113 LAYER novargunpod
+TRI ld_dark_gray -0.6738 0 -2.0567   -0.7041 0 -2.0113   -0.6664 0 -2.0194 LAYER novargunpod
+QUAD ld_dark_gray -0.675 -0.0211 -2.0625   -0.7215 -0.0211 -2.0185   -0.7041 -0.0211 -2.0113   -0.6738 -0.0211 -2.0567 LAYER novargunpod
+TRI ld_dark_gray -0.6678 -0.0211 -2.0989   -0.7215 -0.0211 -2.0185   -0.675 -0.0211 -2.0625 LAYER novargunpod
+QUAD ld_dark_gray -0.642 0 -1.983   -0.6522 0 -1.9981   -0.6522 -0.0211 -1.9981   -0.642 -0.0308 -1.983 LAYER novargunpod
+QUAD ld_dark_gray -0.6522 0 -1.9981   -0.6565 0 -1.9916   -0.6565 -0.0211 -1.9916   -0.6522 -0.0211 -1.9981 LAYER novargunpod
+QUAD ld_dark_gray -0.4916 0 -2.1565   -0.4981 0 -2.1522   -0.4981 -0.0211 -2.1522   -0.4916 -0.0211 -2.1565 LAYER novargunpod
+QUAD ld_dark_gray -0.4981 -0.0211 -2.1522   -0.4981 0 -2.1522   -0.483 0 -2.142   -0.483 -0.0308 -2.142 LAYER novargunpod
+QUAD ld_dark_gray -0.4586 0 -2.1056   -0.4586 -0.0556 -2.1056   -0.483 -0.0308 -2.142   -0.483 0 -2.142 LAYER novargunpod
+QUAD ld_dark_gray -0.4586 -0.0556 -2.1056   -0.4586 0 -2.1056   -0.45 0 -2.0625   -0.45 -0.0731 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.4586 -0.0556 -2.1056   -0.45 -0.0731 -2.0625   -0.4543 -0.0694 -2.0842 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -2.0625   -0.4586 0 -2.0194   -0.4586 -0.0786 -2.0194   -0.45 -0.0731 -2.0625 LAYER novargunpod
+QUAD ld_dark_gray -0.4586 0 -2.0194   -0.483 0 -1.983   -0.483 -0.0814 -1.983   -0.4586 -0.0786 -2.0194 LAYER novargunpod
+QUAD ld_dark_gray -0.483 0 -1.983   -0.5194 0 -1.9586   -0.5194 -0.0786 -1.9586   -0.483 -0.0814 -1.983 LAYER novargunpod
+QUAD ld_dark_gray -0.5194 0 -1.9586   -0.5625 0 -1.95   -0.5625 -0.0731 -1.95   -0.5194 -0.0786 -1.9586 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 0 -1.95   -0.6056 0 -1.9586   -0.6056 -0.0556 -1.9586   -0.5625 -0.0731 -1.95 LAYER novargunpod
+TRI ld_dark_gray -0.5625 -0.0731 -1.95   -0.6056 -0.0556 -1.9586   -0.5842 -0.0694 -1.9543 LAYER novargunpod
+QUAD ld_dark_gray -0.6056 0 -1.9586   -0.642 0 -1.983   -0.642 -0.0308 -1.983   -0.6056 -0.0556 -1.9586 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1182 0 -2.0338   -0.1125 0 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1345 0 -2.0095   -0.1182 0 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1588 0 -1.9932   -0.1345 0 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1875 0 -1.9875   -0.1588 0 -1.9932 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2162 0 -1.9932   -0.1875 0 -1.9875 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2405 0 -2.0095   -0.2162 0 -1.9932 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2568 0 -2.0338   -0.2405 0 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2625 0 -2.0625   -0.2568 0 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2568 0 -2.0912   -0.2625 0 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2405 0 -2.1155   -0.2568 0 -2.0912 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.2162 0 -2.1318   -0.2405 0 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1875 0 -2.1375   -0.2162 0 -2.1318 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1588 0 -2.1318   -0.1875 0 -2.1375 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1345 0 -2.1155   -0.1588 0 -2.1318 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1182 0 -2.0912   -0.1345 0 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -2.0625   -0.1125 0 -2.0625   -0.1182 0 -2.0912 LAYER novargunpod
+QUAD ld_dark_gray -0.0285 -0.0211 -1.7315   0 -0.0211 -1.875   -0.0187 -0.0211 -1.875   -0.0459 -0.0211 -1.7387 LAYER novargunpod
+QUAD ld_dark_gray 0 -0.0211 -1.875   -0.0285 -0.0211 -2.0185   -0.0459 -0.0211 -2.0113   -0.0187 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0187 -0.0211 -1.875   -0.0187 0 -1.875   -0.0459 0 -1.7387   -0.0459 -0.0211 -1.7387 LAYER novargunpod
+QUAD ld_dark_gray -0.0459 -0.0211 -2.0113   -0.0459 0 -2.0113   -0.0187 0 -1.875   -0.0187 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0459 0 -2.0113   -0.0632 0 -2.0042   -0.0375 0 -1.875   -0.0187 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0187 0 -1.875   -0.0375 0 -1.875   -0.0632 0 -1.7458   -0.0459 0 -1.7387 LAYER novargunpod
+QUAD ld_dark_gray -0.0632 0 -2.0042   -0.0719 0 -2.0006   -0.0469 0 -1.875   -0.0375 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0375 0 -1.875   -0.0469 0 -1.875   -0.0719 0 -1.7494   -0.0632 0 -1.7458 LAYER novargunpod
+QUAD ld_dark_gray -0.0719 0 -2.0006   -0.0935 0 -1.9916   -0.0703 0 -1.875   -0.0469 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0469 0 -1.875   -0.0703 0 -1.875   -0.0935 0 -1.7584   -0.0719 0 -1.7494 LAYER novargunpod
+QUAD ld_dark_gray -0.0703 -0.0211 -1.875   -0.0935 -0.0211 -1.7584   -0.0935 0 -1.7584   -0.0703 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.0935 -0.0211 -1.9916   -0.0703 -0.0211 -1.875   -0.0703 0 -1.875   -0.0935 0 -1.9916 LAYER novargunpod
+QUAD ld_dark_gray -0.075 -0.0211 -2.0625   -0.075 0 -2.0625   -0.0762 0 -2.0567   -0.0762 -0.0211 -2.0567 LAYER novargunpod
+QUAD ld_dark_gray -0.0762 -0.0211 -2.0567   -0.0762 0 -2.0567   -0.0459 0 -2.0113   -0.0459 -0.0211 -2.0113 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 -0.0211 -2.175   -0.1875 0 -2.175   -0.1511 0 -2.1678   -0.1511 -0.0211 -2.1678 LAYER novargunpod
+QUAD ld_dark_gray -0.1933 -0.0211 -2.1738   -0.2387 -0.0211 -2.2041   -0.2387 0 -2.2041   -0.1933 0 -2.1738 LAYER novargunpod
+QUAD ld_dark_gray -0.1098 -0.0211 -2.1402   -0.1098 0 -2.1402   -0.0822 0 -2.0989   -0.0822 -0.0211 -2.0988 LAYER novargunpod
+QUAD ld_dark_gray -0.1511 -0.0211 -2.1678   -0.1511 0 -2.1678   -0.1098 0 -2.1402   -0.1098 -0.0211 -2.1402 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0 -2.0625   -0.075 -0.0211 -2.0625   -0.0822 -0.0211 -2.0988   -0.0822 0 -2.0989 LAYER novargunpod
+QUAD ld_dark_gray -0.0836 0 -2.0194   -0.0978 0 -1.9981   -0.0935 0 -1.9916   -0.0459 0 -2.0113 LAYER novargunpod
+TRI ld_dark_gray -0.0459 0 -2.0113   -0.0762 0 -2.0567   -0.0836 0 -2.0194 LAYER novargunpod
+QUAD ld_dark_gray -0.0762 -0.0211 -2.0567   -0.0459 -0.0211 -2.0113   -0.0285 -0.0211 -2.0185   -0.075 -0.0211 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.0285 -0.0211 -2.0185   -0.0822 -0.0211 -2.0988   -0.075 -0.0211 -2.0625 LAYER novargunpod
+QUAD ld_dark_gray -0.1933 0 -2.1738   -0.1875 0 -2.175   -0.1875 -0.0211 -2.175   -0.1933 -0.0211 -2.1738 LAYER novargunpod
+QUAD ld_dark_gray -0.2584 0 -2.1565   -0.2519 0 -2.1522   -0.2306 0 -2.1664   -0.2387 0 -2.2041 LAYER novargunpod
+TRI ld_dark_gray -0.1933 0 -2.1738   -0.2387 0 -2.2041   -0.2306 0 -2.1664 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 -0.0211 -2.175   -0.2315 -0.0211 -2.2215   -0.2387 -0.0211 -2.2041   -0.1933 -0.0211 -2.1738 LAYER novargunpod
+TRI ld_dark_gray -0.1511 -0.0211 -2.1678   -0.2315 -0.0211 -2.2215   -0.1875 -0.0211 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.267 0 -2.142   -0.2519 0 -2.1522   -0.2519 -0.0211 -2.1522   -0.267 -0.0308 -2.142 LAYER novargunpod
+QUAD ld_dark_gray -0.2519 0 -2.1522   -0.2584 0 -2.1565   -0.2584 -0.0211 -2.1565   -0.2519 -0.0211 -2.1522 LAYER novargunpod
+QUAD ld_dark_gray -0.0935 0 -1.9916   -0.0978 0 -1.9981   -0.0978 -0.0211 -1.9981   -0.0935 -0.0211 -1.9916 LAYER novargunpod
+QUAD ld_dark_gray -0.0978 -0.0211 -1.9981   -0.0978 0 -1.9981   -0.108 0 -1.983   -0.108 -0.0308 -1.983 LAYER novargunpod
+QUAD ld_dark_gray -0.1444 0 -1.9586   -0.1444 -0.0556 -1.9586   -0.108 -0.0308 -1.983   -0.108 0 -1.983 LAYER novargunpod
+QUAD ld_dark_gray -0.1444 -0.0556 -1.9586   -0.1444 0 -1.9586   -0.1875 0 -1.95   -0.1875 -0.0731 -1.95 LAYER novargunpod
+TRI ld_dark_gray -0.1444 -0.0556 -1.9586   -0.1875 -0.0731 -1.95   -0.1658 -0.0694 -1.9543 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 0 -1.95   -0.2306 0 -1.9586   -0.2306 -0.0786 -1.9586   -0.1875 -0.0731 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.2306 0 -1.9586   -0.267 0 -1.983   -0.267 -0.0814 -1.983   -0.2306 -0.0786 -1.9586 LAYER novargunpod
+QUAD ld_dark_gray -0.267 0 -1.983   -0.2914 0 -2.0194   -0.2914 -0.0786 -2.0194   -0.267 -0.0814 -1.983 LAYER novargunpod
+QUAD ld_dark_gray -0.2914 0 -2.0194   -0.3 0 -2.0625   -0.3 -0.0731 -2.0625   -0.2914 -0.0786 -2.0194 LAYER novargunpod
+QUAD ld_dark_gray -0.3 0 -2.0625   -0.2914 0 -2.1056   -0.2914 -0.0556 -2.1056   -0.3 -0.0731 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.3 -0.0731 -2.0625   -0.2914 -0.0556 -2.1056   -0.2957 -0.0694 -2.0842 LAYER novargunpod
+QUAD ld_dark_gray -0.2914 0 -2.1056   -0.267 0 -2.142   -0.267 -0.0308 -2.142   -0.2914 -0.0556 -2.1056 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2162 0 -1.6182   -0.1875 0 -1.6125 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2405 0 -1.6345   -0.2162 0 -1.6182 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2568 0 -1.6588   -0.2405 0 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2625 0 -1.6875   -0.2568 0 -1.6588 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2568 0 -1.7162   -0.2625 0 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2405 0 -1.7405   -0.2568 0 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.2162 0 -1.7568   -0.2405 0 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1875 0 -1.7625   -0.2162 0 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1588 0 -1.7568   -0.1875 0 -1.7625 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1345 0 -1.7405   -0.1588 0 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1182 0 -1.7162   -0.1345 0 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1125 0 -1.6875   -0.1182 0 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1182 0 -1.6588   -0.1125 0 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1345 0 -1.6345   -0.1182 0 -1.6588 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1588 0 -1.6182   -0.1345 0 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.1875 0 -1.6875   -0.1875 0 -1.6125   -0.1588 0 -1.6182 LAYER novargunpod
+QUAD ld_dark_gray -0.5185 -0.0211 -1.5285   -0.375 -0.0211 -1.5   -0.375 -0.0211 -1.5187   -0.5113 -0.0211 -1.5459 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -1.5   -0.2315 -0.0211 -1.5285   -0.2387 -0.0211 -1.5459   -0.375 -0.0211 -1.5187 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -1.5187   -0.375 0 -1.5187   -0.5113 0 -1.5459   -0.5113 -0.0211 -1.5459 LAYER novargunpod
+QUAD ld_dark_gray -0.2387 -0.0211 -1.5459   -0.2387 0 -1.5459   -0.375 0 -1.5187   -0.375 -0.0211 -1.5187 LAYER novargunpod
+QUAD ld_dark_gray -0.2387 0 -1.5459   -0.2458 0 -1.5632   -0.375 0 -1.5375   -0.375 0 -1.5187 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5187   -0.375 0 -1.5375   -0.5042 0 -1.5632   -0.5113 0 -1.5459 LAYER novargunpod
+QUAD ld_dark_gray -0.2458 0 -1.5632   -0.2494 0 -1.5719   -0.375 0 -1.5469   -0.375 0 -1.5375 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5375   -0.375 0 -1.5469   -0.5006 0 -1.5719   -0.5042 0 -1.5632 LAYER novargunpod
+QUAD ld_dark_gray -0.2494 0 -1.5719   -0.2584 0 -1.5935   -0.375 0 -1.5703   -0.375 0 -1.5469 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5469   -0.375 0 -1.5703   -0.4916 0 -1.5935   -0.5006 0 -1.5719 LAYER novargunpod
+QUAD ld_dark_gray -0.375 -0.0211 -1.5703   -0.4916 -0.0211 -1.5935   -0.4916 0 -1.5935   -0.375 0 -1.5703 LAYER novargunpod
+QUAD ld_dark_gray -0.2584 -0.0211 -1.5935   -0.375 -0.0211 -1.5703   -0.375 0 -1.5703   -0.2584 0 -1.5935 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 -0.0211 -1.575   -0.1875 0 -1.575   -0.1933 0 -1.5762   -0.1933 -0.0211 -1.5762 LAYER novargunpod
+QUAD ld_dark_gray -0.1933 -0.0211 -1.5762   -0.1933 0 -1.5762   -0.2387 0 -1.5459   -0.2387 -0.0211 -1.5459 LAYER novargunpod
+QUAD ld_dark_gray -0.075 -0.0211 -1.6875   -0.075 0 -1.6875   -0.0822 0 -1.6511   -0.0822 -0.0211 -1.6511 LAYER novargunpod
+QUAD ld_dark_gray -0.0762 -0.0211 -1.6933   -0.0459 -0.0211 -1.7387   -0.0459 0 -1.7387   -0.0762 0 -1.6933 LAYER novargunpod
+QUAD ld_dark_gray -0.1098 -0.0211 -1.6098   -0.1098 0 -1.6098   -0.1511 0 -1.5822   -0.1512 -0.0211 -1.5822 LAYER novargunpod
+QUAD ld_dark_gray -0.0822 -0.0211 -1.6511   -0.0822 0 -1.6511   -0.1098 0 -1.6098   -0.1098 -0.0211 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 0 -1.575   -0.1875 -0.0211 -1.575   -0.1512 -0.0211 -1.5822   -0.1511 0 -1.5822 LAYER novargunpod
+QUAD ld_dark_gray -0.2306 0 -1.5836   -0.2519 0 -1.5978   -0.2584 0 -1.5935   -0.2387 0 -1.5459 LAYER novargunpod
+TRI ld_dark_gray -0.2387 0 -1.5459   -0.1933 0 -1.5762   -0.2306 0 -1.5836 LAYER novargunpod
+QUAD ld_dark_gray -0.1933 -0.0211 -1.5762   -0.2387 -0.0211 -1.5459   -0.2315 -0.0211 -1.5285   -0.1875 -0.0211 -1.575 LAYER novargunpod
+TRI ld_dark_gray -0.2315 -0.0211 -1.5285   -0.1512 -0.0211 -1.5822   -0.1875 -0.0211 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.0762 0 -1.6933   -0.075 0 -1.6875   -0.075 -0.0211 -1.6875   -0.0762 -0.0211 -1.6933 LAYER novargunpod
+QUAD ld_dark_gray -0.0935 0 -1.7584   -0.0978 0 -1.7519   -0.0836 0 -1.7306   -0.0459 0 -1.7387 LAYER novargunpod
+TRI ld_dark_gray -0.0762 0 -1.6933   -0.0459 0 -1.7387   -0.0836 0 -1.7306 LAYER novargunpod
+QUAD ld_dark_gray -0.075 -0.0211 -1.6875   -0.0285 -0.0211 -1.7315   -0.0459 -0.0211 -1.7387   -0.0762 -0.0211 -1.6933 LAYER novargunpod
+TRI ld_dark_gray -0.0822 -0.0211 -1.6511   -0.0285 -0.0211 -1.7315   -0.075 -0.0211 -1.6875 LAYER novargunpod
+QUAD ld_dark_gray -0.108 0 -1.767   -0.0978 0 -1.7519   -0.0978 -0.0211 -1.7519   -0.108 -0.0308 -1.767 LAYER novargunpod
+QUAD ld_dark_gray -0.0978 0 -1.7519   -0.0935 0 -1.7584   -0.0935 -0.0211 -1.7584   -0.0978 -0.0211 -1.7519 LAYER novargunpod
+QUAD ld_dark_gray -0.2584 0 -1.5935   -0.2519 0 -1.5978   -0.2519 -0.0211 -1.5978   -0.2584 -0.0211 -1.5935 LAYER novargunpod
+QUAD ld_dark_gray -0.2519 -0.0211 -1.5978   -0.2519 0 -1.5978   -0.267 0 -1.608   -0.267 -0.0308 -1.608 LAYER novargunpod
+QUAD ld_dark_gray -0.2914 0 -1.6444   -0.2914 -0.0556 -1.6444   -0.267 -0.0308 -1.608   -0.267 0 -1.608 LAYER novargunpod
+QUAD ld_dark_gray -0.2914 -0.0556 -1.6444   -0.2914 0 -1.6444   -0.3 0 -1.6875   -0.3 -0.0731 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.2914 -0.0556 -1.6444   -0.3 -0.0731 -1.6875   -0.2957 -0.0694 -1.6658 LAYER novargunpod
+QUAD ld_dark_gray -0.3 0 -1.6875   -0.2914 0 -1.7306   -0.2914 -0.0786 -1.7306   -0.3 -0.0731 -1.6875 LAYER novargunpod
+QUAD ld_dark_gray -0.2914 0 -1.7306   -0.267 0 -1.767   -0.267 -0.0814 -1.767   -0.2914 -0.0786 -1.7306 LAYER novargunpod
+QUAD ld_dark_gray -0.267 0 -1.767   -0.2306 0 -1.7914   -0.2306 -0.0786 -1.7914   -0.267 -0.0814 -1.767 LAYER novargunpod
+QUAD ld_dark_gray -0.2306 0 -1.7914   -0.1875 0 -1.8   -0.1875 -0.0731 -1.8   -0.2306 -0.0786 -1.7914 LAYER novargunpod
+QUAD ld_dark_gray -0.1875 0 -1.8   -0.1444 0 -1.7914   -0.1444 -0.0556 -1.7914   -0.1875 -0.0731 -1.8 LAYER novargunpod
+TRI ld_dark_gray -0.1875 -0.0731 -1.8   -0.1444 -0.0556 -1.7914   -0.1658 -0.0694 -1.7957 LAYER novargunpod
+QUAD ld_dark_gray -0.1444 0 -1.7914   -0.108 0 -1.767   -0.108 -0.0308 -1.767   -0.1444 -0.0556 -1.7914 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.6318 0 -1.7162   -0.6375 0 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.6155 0 -1.7405   -0.6318 0 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5912 0 -1.7568   -0.6155 0 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5625 0 -1.7625   -0.5912 0 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5338 0 -1.7568   -0.5625 0 -1.7625 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5095 0 -1.7405   -0.5338 0 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.4932 0 -1.7162   -0.5095 0 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.4875 0 -1.6875   -0.4932 0 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.4932 0 -1.6588   -0.4875 0 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5095 0 -1.6345   -0.4932 0 -1.6588 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5338 0 -1.6182   -0.5095 0 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5625 0 -1.6125   -0.5338 0 -1.6182 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.5912 0 -1.6182   -0.5625 0 -1.6125 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.6155 0 -1.6345   -0.5912 0 -1.6182 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.6318 0 -1.6588   -0.6155 0 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.5625 0 -1.6875   -0.6375 0 -1.6875   -0.6318 0 -1.6588 LAYER novargunpod
+QUAD ld_dark_gray -0.7215 -0.0211 -2.0185   -0.75 -0.0211 -1.875   -0.7313 -0.0211 -1.875   -0.7041 -0.0211 -2.0113 LAYER novargunpod
+QUAD ld_dark_gray -0.75 -0.0211 -1.875   -0.7215 -0.0211 -1.7315   -0.7041 -0.0211 -1.7387   -0.7313 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7313 -0.0211 -1.875   -0.7313 0 -1.875   -0.7041 0 -2.0113   -0.7041 -0.0211 -2.0113 LAYER novargunpod
+QUAD ld_dark_gray -0.7041 -0.0211 -1.7387   -0.7041 0 -1.7387   -0.7313 0 -1.875   -0.7313 -0.0211 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7041 0 -1.7387   -0.6868 0 -1.7458   -0.7125 0 -1.875   -0.7313 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7313 0 -1.875   -0.7125 0 -1.875   -0.6868 0 -2.0042   -0.7041 0 -2.0113 LAYER novargunpod
+QUAD ld_dark_gray -0.6868 0 -1.7458   -0.6781 0 -1.7494   -0.7031 0 -1.875   -0.7125 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7125 0 -1.875   -0.7031 0 -1.875   -0.6781 0 -2.0006   -0.6868 0 -2.0042 LAYER novargunpod
+QUAD ld_dark_gray -0.6781 0 -1.7494   -0.6565 0 -1.7584   -0.6797 0 -1.875   -0.7031 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.7031 0 -1.875   -0.6797 0 -1.875   -0.6565 0 -1.9916   -0.6781 0 -2.0006 LAYER novargunpod
+QUAD ld_dark_gray -0.6797 -0.0211 -1.875   -0.6565 -0.0211 -1.9916   -0.6565 0 -1.9916   -0.6797 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6565 -0.0211 -1.7584   -0.6797 -0.0211 -1.875   -0.6797 0 -1.875   -0.6565 0 -1.7584 LAYER novargunpod
+QUAD ld_dark_gray -0.675 -0.0211 -1.6875   -0.675 0 -1.6875   -0.6738 0 -1.6933   -0.6738 -0.0211 -1.6933 LAYER novargunpod
+QUAD ld_dark_gray -0.6738 -0.0211 -1.6933   -0.6738 0 -1.6933   -0.7041 0 -1.7387   -0.7041 -0.0211 -1.7387 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 -0.0211 -1.575   -0.5625 0 -1.575   -0.5989 0 -1.5822   -0.5989 -0.0211 -1.5822 LAYER novargunpod
+QUAD ld_dark_gray -0.5567 -0.0211 -1.5762   -0.5113 -0.0211 -1.5459   -0.5113 0 -1.5459   -0.5567 0 -1.5762 LAYER novargunpod
+QUAD ld_dark_gray -0.6402 -0.0211 -1.6098   -0.6402 0 -1.6098   -0.6678 0 -1.6511   -0.6678 -0.0211 -1.6512 LAYER novargunpod
+QUAD ld_dark_gray -0.5989 -0.0211 -1.5822   -0.5989 0 -1.5822   -0.6402 0 -1.6098   -0.6402 -0.0211 -1.6098 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0 -1.6875   -0.675 -0.0211 -1.6875   -0.6678 -0.0211 -1.6512   -0.6678 0 -1.6511 LAYER novargunpod
+QUAD ld_dark_gray -0.6664 0 -1.7306   -0.6522 0 -1.7519   -0.6565 0 -1.7584   -0.7041 0 -1.7387 LAYER novargunpod
+TRI ld_dark_gray -0.7041 0 -1.7387   -0.6738 0 -1.6933   -0.6664 0 -1.7306 LAYER novargunpod
+QUAD ld_dark_gray -0.6738 -0.0211 -1.6933   -0.7041 -0.0211 -1.7387   -0.7215 -0.0211 -1.7315   -0.675 -0.0211 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.7215 -0.0211 -1.7315   -0.6678 -0.0211 -1.6512   -0.675 -0.0211 -1.6875 LAYER novargunpod
+QUAD ld_dark_gray -0.5567 0 -1.5762   -0.5625 0 -1.575   -0.5625 -0.0211 -1.575   -0.5567 -0.0211 -1.5762 LAYER novargunpod
+QUAD ld_dark_gray -0.4916 0 -1.5935   -0.4981 0 -1.5978   -0.5194 0 -1.5836   -0.5113 0 -1.5459 LAYER novargunpod
+TRI ld_dark_gray -0.5567 0 -1.5762   -0.5113 0 -1.5459   -0.5194 0 -1.5836 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 -0.0211 -1.575   -0.5185 -0.0211 -1.5285   -0.5113 -0.0211 -1.5459   -0.5567 -0.0211 -1.5762 LAYER novargunpod
+TRI ld_dark_gray -0.5989 -0.0211 -1.5822   -0.5185 -0.0211 -1.5285   -0.5625 -0.0211 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.483 0 -1.608   -0.4981 0 -1.5978   -0.4981 -0.0211 -1.5978   -0.483 -0.0308 -1.608 LAYER novargunpod
+QUAD ld_dark_gray -0.4981 0 -1.5978   -0.4916 0 -1.5935   -0.4916 -0.0211 -1.5935   -0.4981 -0.0211 -1.5978 LAYER novargunpod
+QUAD ld_dark_gray -0.6565 0 -1.7584   -0.6522 0 -1.7519   -0.6522 -0.0211 -1.7519   -0.6565 -0.0211 -1.7584 LAYER novargunpod
+QUAD ld_dark_gray -0.6522 -0.0211 -1.7519   -0.6522 0 -1.7519   -0.642 0 -1.767   -0.642 -0.0308 -1.767 LAYER novargunpod
+QUAD ld_dark_gray -0.6056 0 -1.7914   -0.6056 -0.0556 -1.7914   -0.642 -0.0308 -1.767   -0.642 0 -1.767 LAYER novargunpod
+QUAD ld_dark_gray -0.6056 -0.0556 -1.7914   -0.6056 0 -1.7914   -0.5625 0 -1.8   -0.5625 -0.0731 -1.8 LAYER novargunpod
+TRI ld_dark_gray -0.6056 -0.0556 -1.7914   -0.5625 -0.0731 -1.8   -0.5842 -0.0694 -1.7957 LAYER novargunpod
+QUAD ld_dark_gray -0.5625 0 -1.8   -0.5194 0 -1.7914   -0.5194 -0.0786 -1.7914   -0.5625 -0.0731 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.5194 0 -1.7914   -0.483 0 -1.767   -0.483 -0.0814 -1.767   -0.5194 -0.0786 -1.7914 LAYER novargunpod
+QUAD ld_dark_gray -0.483 0 -1.767   -0.4586 0 -1.7306   -0.4586 -0.0786 -1.7306   -0.483 -0.0814 -1.767 LAYER novargunpod
+QUAD ld_dark_gray -0.4586 0 -1.7306   -0.45 0 -1.6875   -0.45 -0.0731 -1.6875   -0.4586 -0.0786 -1.7306 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.6875   -0.4586 0 -1.6444   -0.4586 -0.0556 -1.6444   -0.45 -0.0731 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.45 -0.0731 -1.6875   -0.4586 -0.0556 -1.6444   -0.4543 -0.0694 -1.6658 LAYER novargunpod
+QUAD ld_dark_gray -0.4586 0 -1.6444   -0.483 0 -1.608   -0.483 -0.0308 -1.608   -0.4586 -0.0556 -1.6444 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.875   -0.45 0 -1.95   -0.45 0 -2.175   -0.375 0 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -2.25   -0.45 0 -2.175   -0.675 0 -2.175   -0.75 0 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -2.25   -0.675 0 -2.175   -0.675 0 -1.95   -0.75 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -1.875   -0.675 0 -1.95   -0.45 0 -1.95   -0.375 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -2.25   -0.75 0.075 -2.25   -0.75 0.075 -1.875   -0.675 0.075 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.075 -1.95   -0.675 0.075 -1.95   -0.675 0.075 -2.175   -0.6 0.075 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -2.175   -0.45 0.15 -2.175   -0.45 0.15 -1.95   -0.375 0.15 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -1.95   -0.6 0.375 -1.95   -0.6 0.375 -2.175   -0.375 0.375 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.45 -2.25   -0.675 0.45 -2.25   -0.675 0.45 -1.875   -0.375 0.45 -1.875 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2912 -1.9932   -0.6 0.3375 -1.9875   -0.6 0.2625 -1.9875 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3155 -2.0095   -0.6 0.3375 -1.9875   -0.6 0.2912 -1.9932 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3318 -2.0338   -0.6 0.3375 -1.9875   -0.6 0.3155 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3375 -2.0625   -0.6 0.3375 -1.9875   -0.6 0.3318 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3318 -2.0912   -0.6 0.3375 -2.1375   -0.6 0.3375 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3155 -2.1155   -0.6 0.3375 -2.1375   -0.6 0.3318 -2.0912 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2912 -2.1318   -0.6 0.3375 -2.1375   -0.6 0.3155 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2625 -2.1375   -0.6 0.3375 -2.1375   -0.6 0.2912 -2.1318 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2338 -2.1318   -0.6 0.1875 -2.1375   -0.6 0.2625 -2.1375 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2095 -2.1155   -0.6 0.1875 -2.1375   -0.6 0.2338 -2.1318 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1932 -2.0912   -0.6 0.1875 -2.1375   -0.6 0.2095 -2.1155 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1875 -2.0625   -0.6 0.1875 -2.1375   -0.6 0.1932 -2.0912 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1932 -2.0338   -0.6 0.1875 -1.9875   -0.6 0.1875 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2095 -2.0095   -0.6 0.1875 -1.9875   -0.6 0.1932 -2.0338 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2338 -1.9932   -0.6 0.1875 -1.9875   -0.6 0.2095 -2.0095 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2625 -1.9875   -0.6 0.1875 -1.9875   -0.6 0.2338 -1.9932 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2625 -1.9875   -0.6 0.2625 -1.9875   -0.6 0.2338 -1.9932   -0.675 0.2338 -1.9932 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2338 -1.9932   -0.6 0.2338 -1.9932   -0.6 0.2095 -2.0095   -0.675 0.2095 -2.0095 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2095 -2.0095   -0.6 0.2095 -2.0095   -0.6 0.1932 -2.0338   -0.675 0.1932 -2.0338 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1932 -2.0338   -0.6 0.1932 -2.0338   -0.6 0.1875 -2.0625   -0.675 0.1875 -2.0625 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1875 -2.0625   -0.6 0.1875 -2.0625   -0.6 0.1932 -2.0912   -0.675 0.1932 -2.0912 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1932 -2.0912   -0.6 0.1932 -2.0912   -0.6 0.2095 -2.1155   -0.675 0.2095 -2.1155 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2095 -2.1155   -0.6 0.2095 -2.1155   -0.6 0.2338 -2.1318   -0.675 0.2338 -2.1318 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2338 -2.1318   -0.6 0.2338 -2.1318   -0.6 0.2625 -2.1375   -0.675 0.2625 -2.1375 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2625 -2.1375   -0.6 0.2625 -2.1375   -0.6 0.2912 -2.1318   -0.675 0.2912 -2.1318 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2912 -2.1318   -0.6 0.2912 -2.1318   -0.6 0.3155 -2.1155   -0.675 0.3155 -2.1155 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3155 -2.1155   -0.6 0.3155 -2.1155   -0.6 0.3318 -2.0912   -0.675 0.3318 -2.0912 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3318 -2.0912   -0.6 0.3318 -2.0912   -0.6 0.3375 -2.0625   -0.675 0.3375 -2.0625 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3375 -2.0625   -0.6 0.3375 -2.0625   -0.6 0.3318 -2.0338   -0.675 0.3318 -2.0338 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3318 -2.0338   -0.6 0.3318 -2.0338   -0.6 0.3155 -2.0095   -0.675 0.3155 -2.0095 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3155 -2.0095   -0.6 0.3155 -2.0095   -0.6 0.2912 -1.9932   -0.675 0.2912 -1.9932 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2912 -1.9932   -0.6 0.2912 -1.9932   -0.6 0.2625 -1.9875   -0.675 0.2625 -1.9875 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2194 -1.9586   -0.675 0.15 -1.95   -0.675 0.2625 -1.95 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.183 -1.983   -0.675 0.15 -1.95   -0.675 0.2194 -1.9586 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.1586 -2.0194   -0.675 0.15 -1.95   -0.675 0.183 -1.983 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.15 -2.0625   -0.675 0.15 -1.95   -0.675 0.1586 -2.0194 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.1586 -2.1056   -0.675 0.15 -2.175   -0.675 0.15 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.183 -2.142   -0.675 0.15 -2.175   -0.675 0.1586 -2.1056 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2194 -2.1664   -0.675 0.15 -2.175   -0.675 0.183 -2.142 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2625 -2.175   -0.675 0.15 -2.175   -0.675 0.2194 -2.1664 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3056 -2.1664   -0.675 0.375 -2.175   -0.675 0.2625 -2.175 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.342 -2.142   -0.675 0.375 -2.175   -0.675 0.3056 -2.1664 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3664 -2.1056   -0.675 0.375 -2.175   -0.675 0.342 -2.142 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.375 -2.0625   -0.675 0.375 -2.175   -0.675 0.3664 -2.1056 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3664 -2.0194   -0.675 0.375 -1.95   -0.675 0.375 -2.0625 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.342 -1.983   -0.675 0.375 -1.95   -0.675 0.3664 -2.0194 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3056 -1.9586   -0.675 0.375 -1.95   -0.675 0.342 -1.983 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2625 -1.95   -0.675 0.375 -1.95   -0.675 0.3056 -1.9586 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -2.175   -0.375 0.15 -1.95   -0.375 0 -1.875   -0.375 0 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -2.175   -0.375 0.15 -2.175   -0.375 0 -2.25   -0.375 0.45 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -1.95   -0.375 0.375 -2.175   -0.375 0.45 -2.25   -0.375 0.45 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -1.95   -0.375 0.375 -1.95   -0.375 0.45 -1.875   -0.375 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.95   -0.45 0.15 -1.95   -0.45 0.15 -2.175   -0.45 0 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.1875 -2.1375   -0.6 0.1875 -1.9875   -0.6 0.075 -1.95   -0.6 0.075 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.3375 -2.1375   -0.6 0.1875 -2.1375   -0.6 0.075 -2.175   -0.6 0.375 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.3375 -1.9875   -0.6 0.3375 -2.1375   -0.6 0.375 -2.175   -0.6 0.375 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.1875 -1.9875   -0.6 0.3375 -1.9875   -0.6 0.375 -1.95   -0.6 0.075 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.875   -0.675 0.15 -1.95   -0.675 0.15 -2.175   -0.675 0.075 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -2.25   -0.675 0.15 -2.175   -0.675 0.375 -2.175   -0.675 0.45 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.45 -2.25   -0.675 0.375 -2.175   -0.675 0.375 -1.95   -0.675 0.45 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.45 -1.875   -0.675 0.375 -1.95   -0.675 0.15 -1.95   -0.675 0.075 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -2.175   -0.675 0.075 -1.95   -0.675 0 -1.95   -0.675 0 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -1.875   -0.75 0.075 -1.875   -0.75 0.075 -2.25   -0.75 0 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.95   -0.6 0.075 -1.95   -0.45 0 -1.95   -0.675 0 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.95   -0.6 0.075 -1.95   -0.6 0.375 -1.95   -0.45 0.15 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.375 -1.95   -0.375 0.375 -1.95   -0.375 0.15 -1.95   -0.45 0.15 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -2.175   -0.6 0.075 -2.175   -0.675 0.075 -2.175   -0.675 0 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.375 -2.175   -0.6 0.075 -2.175   -0.45 0 -2.175   -0.45 0.15 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -2.175   -0.375 0.375 -2.175   -0.6 0.375 -2.175   -0.45 0.15 -2.175 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.075 -2.25   -0.675 0.075 -2.25   -0.375 0 -2.25   -0.75 0 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.45 -2.25   -0.375 0.45 -2.25   -0.375 0 -2.25   -0.675 0.075 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5   -0.45 0 -1.575   -0.45 0 -1.8   -0.375 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.875   -0.45 0 -1.8   -0.675 0 -1.8   -0.75 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -1.875   -0.675 0 -1.8   -0.675 0 -1.575   -0.75 0 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -1.5   -0.675 0 -1.575   -0.45 0 -1.575   -0.375 0 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.875   -0.75 0.075 -1.875   -0.75 0.075 -1.5   -0.675 0.075 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.075 -1.575   -0.675 0.075 -1.575   -0.675 0.075 -1.8   -0.6 0.075 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -1.8   -0.45 0.15 -1.8   -0.45 0.15 -1.575   -0.375 0.15 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -1.575   -0.6 0.375 -1.575   -0.6 0.375 -1.8   -0.375 0.375 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.45 -1.875   -0.675 0.45 -1.875   -0.675 0.45 -1.5   -0.375 0.45 -1.5 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2912 -1.6182   -0.6 0.3375 -1.6125   -0.6 0.2625 -1.6125 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3155 -1.6345   -0.6 0.3375 -1.6125   -0.6 0.2912 -1.6182 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3318 -1.6588   -0.6 0.3375 -1.6125   -0.6 0.3155 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3375 -1.6875   -0.6 0.3375 -1.6125   -0.6 0.3318 -1.6588 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3318 -1.7162   -0.6 0.3375 -1.7625   -0.6 0.3375 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.3155 -1.7405   -0.6 0.3375 -1.7625   -0.6 0.3318 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2912 -1.7568   -0.6 0.3375 -1.7625   -0.6 0.3155 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2625 -1.7625   -0.6 0.3375 -1.7625   -0.6 0.2912 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2338 -1.7568   -0.6 0.1875 -1.7625   -0.6 0.2625 -1.7625 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2095 -1.7405   -0.6 0.1875 -1.7625   -0.6 0.2338 -1.7568 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1932 -1.7162   -0.6 0.1875 -1.7625   -0.6 0.2095 -1.7405 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1875 -1.6875   -0.6 0.1875 -1.7625   -0.6 0.1932 -1.7162 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.1932 -1.6588   -0.6 0.1875 -1.6125   -0.6 0.1875 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2095 -1.6345   -0.6 0.1875 -1.6125   -0.6 0.1932 -1.6588 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2338 -1.6182   -0.6 0.1875 -1.6125   -0.6 0.2095 -1.6345 LAYER novargunpod
+TRI ld_dark_gray -0.6 0.2625 -1.6125   -0.6 0.1875 -1.6125   -0.6 0.2338 -1.6182 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2625 -1.6125   -0.6 0.2625 -1.6125   -0.6 0.2338 -1.6182   -0.675 0.2338 -1.6182 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2338 -1.6182   -0.6 0.2338 -1.6182   -0.6 0.2095 -1.6345   -0.675 0.2095 -1.6345 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2095 -1.6345   -0.6 0.2095 -1.6345   -0.6 0.1932 -1.6588   -0.675 0.1932 -1.6588 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1932 -1.6588   -0.6 0.1932 -1.6588   -0.6 0.1875 -1.6875   -0.675 0.1875 -1.6875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1875 -1.6875   -0.6 0.1875 -1.6875   -0.6 0.1932 -1.7162   -0.675 0.1932 -1.7162 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.1932 -1.7162   -0.6 0.1932 -1.7162   -0.6 0.2095 -1.7405   -0.675 0.2095 -1.7405 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2095 -1.7405   -0.6 0.2095 -1.7405   -0.6 0.2338 -1.7568   -0.675 0.2338 -1.7568 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2338 -1.7568   -0.6 0.2338 -1.7568   -0.6 0.2625 -1.7625   -0.675 0.2625 -1.7625 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2625 -1.7625   -0.6 0.2625 -1.7625   -0.6 0.2912 -1.7568   -0.675 0.2912 -1.7568 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2912 -1.7568   -0.6 0.2912 -1.7568   -0.6 0.3155 -1.7405   -0.675 0.3155 -1.7405 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3155 -1.7405   -0.6 0.3155 -1.7405   -0.6 0.3318 -1.7162   -0.675 0.3318 -1.7162 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3318 -1.7162   -0.6 0.3318 -1.7162   -0.6 0.3375 -1.6875   -0.675 0.3375 -1.6875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3375 -1.6875   -0.6 0.3375 -1.6875   -0.6 0.3318 -1.6588   -0.675 0.3318 -1.6588 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3318 -1.6588   -0.6 0.3318 -1.6588   -0.6 0.3155 -1.6345   -0.675 0.3155 -1.6345 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.3155 -1.6345   -0.6 0.3155 -1.6345   -0.6 0.2912 -1.6182   -0.675 0.2912 -1.6182 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.2912 -1.6182   -0.6 0.2912 -1.6182   -0.6 0.2625 -1.6125   -0.675 0.2625 -1.6125 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2194 -1.5836   -0.675 0.15 -1.575   -0.675 0.2625 -1.575 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.183 -1.608   -0.675 0.15 -1.575   -0.675 0.2194 -1.5836 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.1586 -1.6444   -0.675 0.15 -1.575   -0.675 0.183 -1.608 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.15 -1.6875   -0.675 0.15 -1.575   -0.675 0.1586 -1.6444 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.1586 -1.7306   -0.675 0.15 -1.8   -0.675 0.15 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.183 -1.767   -0.675 0.15 -1.8   -0.675 0.1586 -1.7306 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2194 -1.7914   -0.675 0.15 -1.8   -0.675 0.183 -1.767 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2625 -1.8   -0.675 0.15 -1.8   -0.675 0.2194 -1.7914 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3056 -1.7914   -0.675 0.375 -1.8   -0.675 0.2625 -1.8 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.342 -1.767   -0.675 0.375 -1.8   -0.675 0.3056 -1.7914 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3664 -1.7306   -0.675 0.375 -1.8   -0.675 0.342 -1.767 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.375 -1.6875   -0.675 0.375 -1.8   -0.675 0.3664 -1.7306 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3664 -1.6444   -0.675 0.375 -1.575   -0.675 0.375 -1.6875 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.342 -1.608   -0.675 0.375 -1.575   -0.675 0.3664 -1.6444 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.3056 -1.5836   -0.675 0.375 -1.575   -0.675 0.342 -1.608 LAYER novargunpod
+TRI ld_dark_gray -0.675 0.2625 -1.575   -0.675 0.375 -1.575   -0.675 0.3056 -1.5836 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -1.8   -0.375 0.15 -1.575   -0.375 0 -1.5   -0.375 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -1.8   -0.375 0.15 -1.8   -0.375 0 -1.875   -0.375 0.45 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 -1.575   -0.375 0.375 -1.8   -0.375 0.45 -1.875   -0.375 0.45 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -1.575   -0.375 0.375 -1.575   -0.375 0.45 -1.5   -0.375 0 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.575   -0.45 0.15 -1.575   -0.45 0.15 -1.8   -0.45 0 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.1875 -1.7625   -0.6 0.1875 -1.6125   -0.6 0.075 -1.575   -0.6 0.075 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.3375 -1.7625   -0.6 0.1875 -1.7625   -0.6 0.075 -1.8   -0.6 0.375 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.3375 -1.6125   -0.6 0.3375 -1.7625   -0.6 0.375 -1.8   -0.6 0.375 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.1875 -1.6125   -0.6 0.3375 -1.6125   -0.6 0.375 -1.575   -0.6 0.075 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.5   -0.675 0.15 -1.575   -0.675 0.15 -1.8   -0.675 0.075 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.875   -0.675 0.15 -1.8   -0.675 0.375 -1.8   -0.675 0.45 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.45 -1.875   -0.675 0.375 -1.8   -0.675 0.375 -1.575   -0.675 0.45 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.45 -1.5   -0.675 0.375 -1.575   -0.675 0.15 -1.575   -0.675 0.075 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.8   -0.675 0.075 -1.575   -0.675 0 -1.575   -0.675 0 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 -1.5   -0.75 0.075 -1.5   -0.75 0.075 -1.875   -0.75 0 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5   -0.675 0.075 -1.5   -0.75 0.075 -1.5   -0.75 0 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0 -1.5   -0.375 0.45 -1.5   -0.675 0.45 -1.5   -0.675 0.075 -1.5 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.075 -1.575   -0.6 0.075 -1.575   -0.45 0 -1.575   -0.675 0 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.575   -0.6 0.075 -1.575   -0.6 0.375 -1.575   -0.45 0.15 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.375 -1.575   -0.375 0.375 -1.575   -0.375 0.15 -1.575   -0.45 0.15 -1.575 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0 -1.8   -0.6 0.075 -1.8   -0.675 0.075 -1.8   -0.675 0 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.375 -1.8   -0.6 0.075 -1.8   -0.45 0 -1.8   -0.45 0.15 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 -1.8   -0.375 0.375 -1.8   -0.6 0.375 -1.8   -0.45 0.15 -1.8 LAYER novargunpod
+QUAD ld_dark_gray -0.3 0.1125 0.9375   -0.3057 0.1125 0.9088   -0.3057 0.1319 0.9088   -0.3 0.1357 0.9375 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.1239 0.891   -0.3057 0.1319 0.9088   -0.3057 0.1125 0.9088 LAYER novargunpod
+QUAD ld_dark_gray -0.3057 0.1125 0.9088   -0.322 0.1125 0.8845   -0.322 0.123 0.8845   -0.3176 0.1239 0.891 LAYER novargunpod
+QUAD ld_dark_gray -0.322 0.1125 0.8845   -0.3463 0.1125 0.8682   -0.3463 0.1182 0.8682   -0.322 0.123 0.8845 LAYER novargunpod
+TRI ld_dark_gray -0.3463 0.1125 0.8682   -0.375 0.1125 0.8625   -0.3463 0.1182 0.8682 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 0.8625   -0.4037 0.1125 0.8682   -0.4037 0.1182 0.8682 LAYER novargunpod
+QUAD ld_dark_gray -0.4037 0.1125 0.8682   -0.428 0.1125 0.8845   -0.428 0.123 0.8845   -0.4037 0.1182 0.8682 LAYER novargunpod
+QUAD ld_dark_gray -0.4443 0.1125 0.9088   -0.4324 0.1239 0.891   -0.428 0.123 0.8845   -0.428 0.1125 0.8845 LAYER novargunpod
+TRI ld_dark_gray -0.4443 0.1319 0.9088   -0.4324 0.1239 0.891   -0.4443 0.1125 0.9088 LAYER novargunpod
+QUAD ld_dark_gray -0.4443 0.1125 0.9088   -0.45 0.1125 0.9375   -0.45 0.1357 0.9375   -0.4443 0.1319 0.9088 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0.1125 0.9375   -0.4443 0.1125 0.9662   -0.4443 0.1319 0.9662   -0.45 0.1357 0.9375 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.1239 0.984   -0.4443 0.1319 0.9662   -0.4443 0.1125 0.9662 LAYER novargunpod
+QUAD ld_dark_gray -0.4443 0.1125 0.9662   -0.428 0.1125 0.9905   -0.428 0.123 0.9905   -0.4324 0.1239 0.984 LAYER novargunpod
+QUAD ld_dark_gray -0.428 0.1125 0.9905   -0.4037 0.1125 1.0068   -0.4037 0.1182 1.0068   -0.428 0.123 0.9905 LAYER novargunpod
+TRI ld_dark_gray -0.4037 0.1125 1.0068   -0.375 0.1125 1.0125   -0.4037 0.1182 1.0068 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 1.0125   -0.3463 0.1125 1.0068   -0.3463 0.1182 1.0068 LAYER novargunpod
+QUAD ld_dark_gray -0.3463 0.1125 1.0068   -0.322 0.1125 0.9905   -0.322 0.123 0.9905   -0.3463 0.1182 1.0068 LAYER novargunpod
+QUAD ld_dark_gray -0.3057 0.1125 0.9662   -0.3176 0.1239 0.984   -0.322 0.123 0.9905   -0.322 0.1125 0.9905 LAYER novargunpod
+TRI ld_dark_gray -0.3057 0.1319 0.9662   -0.3176 0.1239 0.984   -0.3057 0.1125 0.9662 LAYER novargunpod
+QUAD ld_dark_gray -0.3057 0.1125 0.9662   -0.3 0.1125 0.9375   -0.3 0.1357 0.9375   -0.3057 0.1319 0.9662 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.375 1.05   -0.225 0.375 1.05   -0.225 0.375 0.825   -0.075 0.375 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.375 1.05   -0.075 0.375 0.825   -0.075 0 0.825   -0.075 0 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.375 0.825   -0.525 0.375 0.825   -0.525 0.375 1.05   -0.675 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.375 0.825   -0.675 0.375 1.05   -0.675 0 1.05   -0.675 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.2364 0.2051 1.05   -0.2364 0.2051 0.825   -0.225 0.2625 0.825   -0.225 0.2625 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.2689 0.1564 1.05   -0.2689 0.1564 0.825   -0.2364 0.2051 0.825   -0.2364 0.2051 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.3176 0.1239 1.05   -0.3176 0.1239 0.825   -0.2689 0.1564 0.825   -0.2689 0.1564 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.1125 1.05   -0.375 0.1125 0.825   -0.3176 0.1239 0.825   -0.3176 0.1239 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.4324 0.1239 1.05   -0.4324 0.1239 0.825   -0.375 0.1125 0.825   -0.375 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.4811 0.1564 1.05   -0.4811 0.1564 0.825   -0.4324 0.1239 0.825   -0.4324 0.1239 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.5136 0.2051 1.05   -0.5136 0.2051 0.825   -0.4811 0.1564 0.825   -0.4811 0.1564 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.2625 1.05   -0.525 0.2625 0.825   -0.5136 0.2051 0.825   -0.5136 0.2051 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.225 0.2625 1.05   -0.225 0.2625 0.825   -0.225 0.375 0.825   -0.225 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.2625 0.825   -0.525 0.2625 1.05   -0.525 0.375 1.05   -0.525 0.375 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.2051 0.825   -0.225 0.1125 0.825   -0.225 0.2625 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.1564 0.825   -0.225 0.1125 0.825   -0.2364 0.2051 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.1239 0.825   -0.225 0.1125 0.825   -0.2689 0.1564 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 0.825   -0.225 0.1125 0.825   -0.3176 0.1239 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.1239 0.825   -0.525 0.1125 0.825   -0.375 0.1125 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.1564 0.825   -0.525 0.1125 0.825   -0.4324 0.1239 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.2051 0.825   -0.525 0.1125 0.825   -0.4811 0.1564 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.525 0.2625 0.825   -0.525 0.1125 0.825   -0.5136 0.2051 0.825 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.2051 1.05   -0.225 0.2625 1.05   -0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.1564 1.05   -0.2364 0.2051 1.05   -0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.1239 1.05   -0.2689 0.1564 1.05   -0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 1.05   -0.3176 0.1239 1.05   -0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.1239 1.05   -0.375 0.1125 1.05   -0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.1564 1.05   -0.4324 0.1239 1.05   -0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.2051 1.05   -0.4811 0.1564 1.05   -0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray -0.525 0.2625 1.05   -0.5136 0.2051 1.05   -0.525 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0 0.825   -0.075 0.375 0.825   -0.225 0.375 0.825   -0.225 0.1125 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0 1.05   -0.225 0.1125 1.05   -0.225 0.375 1.05   -0.075 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.1125 0.825   -0.525 0.375 0.825   -0.675 0.375 0.825   -0.675 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.1125 1.05   -0.675 0 1.05   -0.675 0.375 1.05   -0.525 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0 0.825   -0.225 0.1125 0.825   -0.525 0.1125 0.825   -0.675 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0 1.05   -0.675 0 1.05   -0.525 0.1125 1.05   -0.225 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   -0.075 0 0.825   -0.675 0 0.825   -0.75 0 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 0 1.125   -0.75 0 1.125   -0.675 0 1.05   -0.075 0 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   0 0 1.125   -0.075 0 1.05   -0.075 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 0.75   -0.675 0 0.825   -0.675 0 1.05   -0.75 0 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.2625 0.2625 1.0875   -0.2625 0.2625 0.7875   -0.2711 0.2194 0.7875   -0.2711 0.2194 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.2711 0.2194 1.0875   -0.2711 0.2194 0.7875   -0.2955 0.183 0.7875   -0.2955 0.183 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.2955 0.183 1.0875   -0.2955 0.183 0.7875   -0.3319 0.1586 0.7875   -0.3319 0.1586 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.3319 0.1586 1.0875   -0.3319 0.1586 0.7875   -0.375 0.15 0.7875   -0.375 0.15 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.15 1.0875   -0.375 0.15 0.7875   -0.4181 0.1586 0.7875   -0.4181 0.1586 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 0.1586 1.0875   -0.4181 0.1586 0.7875   -0.4545 0.183 0.7875   -0.4545 0.183 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 0.183 1.0875   -0.4545 0.183 0.7875   -0.4789 0.2194 0.7875   -0.4789 0.2194 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 0.2194 1.0875   -0.4789 0.2194 0.7875   -0.4875 0.2625 0.7875   -0.4875 0.2625 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4875 0.2625 1.0875   -0.4875 0.2625 0.7875   -0.4789 0.3056 0.7875   -0.4789 0.3056 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 0.3056 1.0875   -0.4789 0.3056 0.7875   -0.4545 0.342 0.7875   -0.4545 0.342 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 0.342 1.0875   -0.4545 0.342 0.7875   -0.4181 0.3664 0.7875   -0.4181 0.3664 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 0.3664 1.0875   -0.4181 0.3664 0.7875   -0.375 0.375 0.7875   -0.375 0.375 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.375 1.0875   -0.375 0.375 0.7875   -0.3319 0.3664 0.7875   -0.3319 0.3664 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.3319 0.3664 1.0875   -0.3319 0.3664 0.7875   -0.2955 0.342 0.7875   -0.2955 0.342 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.2955 0.342 1.0875   -0.2955 0.342 0.7875   -0.2711 0.3056 0.7875   -0.2711 0.3056 1.0875 LAYER novargunpod
+QUAD ld_dark_gray -0.2711 0.3056 1.0875   -0.2711 0.3056 0.7875   -0.2625 0.2625 0.7875   -0.2625 0.2625 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0 0.45 0.75   -0.75 0.45 0.75   -0.75 0.45 1.125   0 0.45 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.45 0.75   -0.75 0 0.75   -0.75 0 1.125   -0.75 0.45 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.2051 0.75   -0.225 0.2625 0.75   -0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.1564 0.75   -0.2364 0.2051 0.75   -0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.1239 0.75   -0.2689 0.1564 0.75   -0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 0.75   -0.3176 0.1239 0.75   -0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.1239 0.75   -0.375 0.1125 0.75   -0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.1564 0.75   -0.4324 0.1239 0.75   -0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.2051 0.75   -0.4811 0.1564 0.75   -0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.525 0.2625 0.75   -0.5136 0.2051 0.75   -0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.3199 0.75   -0.525 0.2625 0.75   -0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.3686 0.75   -0.5136 0.3199 0.75   -0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.4011 0.75   -0.4811 0.3686 0.75   -0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.4125 0.75   -0.4324 0.4011 0.75   -0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.4011 0.75   -0.375 0.4125 0.75   -0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.3686 0.75   -0.3176 0.4011 0.75   -0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.3199 0.75   -0.2689 0.3686 0.75   -0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.225 0.2625 0.75   -0.2364 0.3199 0.75   -0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.2051 1.125   -0.225 0.1125 1.125   -0.225 0.2625 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.1564 1.125   -0.225 0.1125 1.125   -0.2364 0.2051 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.1239 1.125   -0.225 0.1125 1.125   -0.2689 0.1564 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.1125 1.125   -0.225 0.1125 1.125   -0.3176 0.1239 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.1239 1.125   -0.525 0.1125 1.125   -0.375 0.1125 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.1564 1.125   -0.525 0.1125 1.125   -0.4324 0.1239 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.2051 1.125   -0.525 0.1125 1.125   -0.4811 0.1564 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.525 0.2625 1.125   -0.525 0.1125 1.125   -0.5136 0.2051 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.5136 0.3199 1.125   -0.525 0.4125 1.125   -0.525 0.2625 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.4811 0.3686 1.125   -0.525 0.4125 1.125   -0.5136 0.3199 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.4324 0.4011 1.125   -0.525 0.4125 1.125   -0.4811 0.3686 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.375 0.4125 1.125   -0.525 0.4125 1.125   -0.4324 0.4011 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.3176 0.4011 1.125   -0.225 0.4125 1.125   -0.375 0.4125 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.2689 0.3686 1.125   -0.225 0.4125 1.125   -0.3176 0.4011 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.2364 0.3199 1.125   -0.225 0.4125 1.125   -0.2689 0.3686 1.125 LAYER novargunpod
+TRI ld_dark_gray -0.225 0.2625 1.125   -0.225 0.4125 1.125   -0.2364 0.3199 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   -0.75 0 0.75   -0.525 0.1125 0.75   -0.225 0.1125 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 0 1.125   -0.225 0.1125 1.125   -0.525 0.1125 1.125   -0.75 0 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 0.45 0.75   -0.225 0.4125 0.75   -0.525 0.4125 0.75   -0.75 0.45 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 0.45 1.125   -0.75 0.45 1.125   -0.525 0.4125 1.125   -0.225 0.4125 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   -0.225 0.1125 0.75   -0.225 0.4125 0.75   0 0.45 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 0 1.125   0 0.45 1.125   -0.225 0.4125 1.125   -0.225 0.1125 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 0.75   -0.75 0.45 0.75   -0.525 0.4125 0.75   -0.525 0.1125 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0 1.125   -0.525 0.1125 1.125   -0.525 0.4125 1.125   -0.75 0.45 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.45 0.1125 0.9375   0.4443 0.1125 0.9088   0.4443 0.1319 0.9088   0.45 0.1357 0.9375 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.1239 0.891   0.4443 0.1319 0.9088   0.4443 0.1125 0.9088 LAYER novargunpod
+QUAD ld_dark_gray 0.4443 0.1125 0.9088   0.428 0.1125 0.8845   0.428 0.123 0.8845   0.4324 0.1239 0.891 LAYER novargunpod
+QUAD ld_dark_gray 0.428 0.1125 0.8845   0.4037 0.1125 0.8682   0.4037 0.1182 0.8682   0.428 0.123 0.8845 LAYER novargunpod
+TRI ld_dark_gray 0.4037 0.1125 0.8682   0.375 0.1125 0.8625   0.4037 0.1182 0.8682 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 0.8625   0.3463 0.1125 0.8682   0.3463 0.1182 0.8682 LAYER novargunpod
+QUAD ld_dark_gray 0.3463 0.1125 0.8682   0.322 0.1125 0.8845   0.322 0.123 0.8845   0.3463 0.1182 0.8682 LAYER novargunpod
+QUAD ld_dark_gray 0.3057 0.1125 0.9088   0.3176 0.1239 0.891   0.322 0.123 0.8845   0.322 0.1125 0.8845 LAYER novargunpod
+TRI ld_dark_gray 0.3057 0.1319 0.9088   0.3176 0.1239 0.891   0.3057 0.1125 0.9088 LAYER novargunpod
+QUAD ld_dark_gray 0.3057 0.1125 0.9088   0.3 0.1125 0.9375   0.3 0.1357 0.9375   0.3057 0.1319 0.9088 LAYER novargunpod
+QUAD ld_dark_gray 0.3 0.1125 0.9375   0.3057 0.1125 0.9662   0.3057 0.1319 0.9662   0.3 0.1357 0.9375 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.1239 0.984   0.3057 0.1319 0.9662   0.3057 0.1125 0.9662 LAYER novargunpod
+QUAD ld_dark_gray 0.3057 0.1125 0.9662   0.322 0.1125 0.9905   0.322 0.123 0.9905   0.3176 0.1239 0.984 LAYER novargunpod
+QUAD ld_dark_gray 0.322 0.1125 0.9905   0.3463 0.1125 1.0068   0.3463 0.1182 1.0068   0.322 0.123 0.9905 LAYER novargunpod
+TRI ld_dark_gray 0.3463 0.1125 1.0068   0.375 0.1125 1.0125   0.3463 0.1182 1.0068 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 1.0125   0.4037 0.1125 1.0068   0.4037 0.1182 1.0068 LAYER novargunpod
+QUAD ld_dark_gray 0.4037 0.1125 1.0068   0.428 0.1125 0.9905   0.428 0.123 0.9905   0.4037 0.1182 1.0068 LAYER novargunpod
+QUAD ld_dark_gray 0.4443 0.1125 0.9662   0.4324 0.1239 0.984   0.428 0.123 0.9905   0.428 0.1125 0.9905 LAYER novargunpod
+TRI ld_dark_gray 0.4443 0.1319 0.9662   0.4324 0.1239 0.984   0.4443 0.1125 0.9662 LAYER novargunpod
+QUAD ld_dark_gray 0.4443 0.1125 0.9662   0.45 0.1125 0.9375   0.45 0.1357 0.9375   0.4443 0.1319 0.9662 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.375 1.05   0.525 0.375 1.05   0.525 0.375 0.825   0.675 0.375 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.375 1.05   0.675 0.375 0.825   0.675 0 0.825   0.675 0 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.375 0.825   0.225 0.375 0.825   0.225 0.375 1.05   0.075 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.375 0.825   0.075 0.375 1.05   0.075 0 1.05   0.075 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.5136 0.2051 1.05   0.5136 0.2051 0.825   0.525 0.2625 0.825   0.525 0.2625 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.4811 0.1564 1.05   0.4811 0.1564 0.825   0.5136 0.2051 0.825   0.5136 0.2051 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.4324 0.1239 1.05   0.4324 0.1239 0.825   0.4811 0.1564 0.825   0.4811 0.1564 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.1125 1.05   0.375 0.1125 0.825   0.4324 0.1239 0.825   0.4324 0.1239 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.3176 0.1239 1.05   0.3176 0.1239 0.825   0.375 0.1125 0.825   0.375 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.2689 0.1564 1.05   0.2689 0.1564 0.825   0.3176 0.1239 0.825   0.3176 0.1239 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.2364 0.2051 1.05   0.2364 0.2051 0.825   0.2689 0.1564 0.825   0.2689 0.1564 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.225 0.2625 1.05   0.225 0.2625 0.825   0.2364 0.2051 0.825   0.2364 0.2051 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.525 0.2625 1.05   0.525 0.2625 0.825   0.525 0.375 0.825   0.525 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.225 0.2625 0.825   0.225 0.2625 1.05   0.225 0.375 1.05   0.225 0.375 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.2051 0.825   0.525 0.1125 0.825   0.525 0.2625 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.1564 0.825   0.525 0.1125 0.825   0.5136 0.2051 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.1239 0.825   0.525 0.1125 0.825   0.4811 0.1564 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 0.825   0.525 0.1125 0.825   0.4324 0.1239 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.1239 0.825   0.225 0.1125 0.825   0.375 0.1125 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.1564 0.825   0.225 0.1125 0.825   0.3176 0.1239 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.2051 0.825   0.225 0.1125 0.825   0.2689 0.1564 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.225 0.2625 0.825   0.225 0.1125 0.825   0.2364 0.2051 0.825 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.2051 1.05   0.525 0.2625 1.05   0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.1564 1.05   0.5136 0.2051 1.05   0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.1239 1.05   0.4811 0.1564 1.05   0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 1.05   0.4324 0.1239 1.05   0.525 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.1239 1.05   0.375 0.1125 1.05   0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.1564 1.05   0.3176 0.1239 1.05   0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.2051 1.05   0.2689 0.1564 1.05   0.225 0.1125 1.05 LAYER novargunpod
+TRI ld_dark_gray 0.225 0.2625 1.05   0.2364 0.2051 1.05   0.225 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0 0.825   0.675 0.375 0.825   0.525 0.375 0.825   0.525 0.1125 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0 1.05   0.525 0.1125 1.05   0.525 0.375 1.05   0.675 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.225 0.1125 0.825   0.225 0.375 0.825   0.075 0.375 0.825   0.075 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.225 0.1125 1.05   0.075 0 1.05   0.075 0.375 1.05   0.225 0.375 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0 0.825   0.525 0.1125 0.825   0.225 0.1125 0.825   0.075 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0 1.05   0.075 0 1.05   0.225 0.1125 1.05   0.525 0.1125 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 0.75   0.675 0 0.825   0.075 0 0.825   0 0 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 1.125   0 0 1.125   0.075 0 1.05   0.675 0 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 0.75   0.75 0 1.125   0.675 0 1.05   0.675 0 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   0.075 0 0.825   0.075 0 1.05   0 0 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.4875 0.2625 1.0875   0.4875 0.2625 0.7875   0.4789 0.2194 0.7875   0.4789 0.2194 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 0.2194 1.0875   0.4789 0.2194 0.7875   0.4545 0.183 0.7875   0.4545 0.183 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 0.183 1.0875   0.4545 0.183 0.7875   0.4181 0.1586 0.7875   0.4181 0.1586 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 0.1586 1.0875   0.4181 0.1586 0.7875   0.375 0.15 0.7875   0.375 0.15 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.15 1.0875   0.375 0.15 0.7875   0.3319 0.1586 0.7875   0.3319 0.1586 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.3319 0.1586 1.0875   0.3319 0.1586 0.7875   0.2955 0.183 0.7875   0.2955 0.183 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.2955 0.183 1.0875   0.2955 0.183 0.7875   0.2711 0.2194 0.7875   0.2711 0.2194 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.2711 0.2194 1.0875   0.2711 0.2194 0.7875   0.2625 0.2625 0.7875   0.2625 0.2625 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.2625 0.2625 1.0875   0.2625 0.2625 0.7875   0.2711 0.3056 0.7875   0.2711 0.3056 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.2711 0.3056 1.0875   0.2711 0.3056 0.7875   0.2955 0.342 0.7875   0.2955 0.342 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.2955 0.342 1.0875   0.2955 0.342 0.7875   0.3319 0.3664 0.7875   0.3319 0.3664 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.3319 0.3664 1.0875   0.3319 0.3664 0.7875   0.375 0.375 0.7875   0.375 0.375 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.375 1.0875   0.375 0.375 0.7875   0.4181 0.3664 0.7875   0.4181 0.3664 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 0.3664 1.0875   0.4181 0.3664 0.7875   0.4545 0.342 0.7875   0.4545 0.342 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 0.342 1.0875   0.4545 0.342 0.7875   0.4789 0.3056 0.7875   0.4789 0.3056 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 0.3056 1.0875   0.4789 0.3056 0.7875   0.4875 0.2625 0.7875   0.4875 0.2625 1.0875 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.45 0.75   0 0.45 0.75   0 0.45 1.125   0.75 0.45 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.45 1.125   0.75 0 1.125   0.75 0 0.75   0.75 0.45 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.2051 0.75   0.525 0.2625 0.75   0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.1564 0.75   0.5136 0.2051 0.75   0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.1239 0.75   0.4811 0.1564 0.75   0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 0.75   0.4324 0.1239 0.75   0.525 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.1239 0.75   0.375 0.1125 0.75   0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.1564 0.75   0.3176 0.1239 0.75   0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.2051 0.75   0.2689 0.1564 0.75   0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.225 0.2625 0.75   0.2364 0.2051 0.75   0.225 0.1125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.3199 0.75   0.225 0.2625 0.75   0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.3686 0.75   0.2364 0.3199 0.75   0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.4011 0.75   0.2689 0.3686 0.75   0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.4125 0.75   0.3176 0.4011 0.75   0.225 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.4011 0.75   0.375 0.4125 0.75   0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.3686 0.75   0.4324 0.4011 0.75   0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.3199 0.75   0.4811 0.3686 0.75   0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.525 0.2625 0.75   0.5136 0.3199 0.75   0.525 0.4125 0.75 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.2051 1.125   0.525 0.1125 1.125   0.525 0.2625 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.1564 1.125   0.525 0.1125 1.125   0.5136 0.2051 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.1239 1.125   0.525 0.1125 1.125   0.4811 0.1564 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.1125 1.125   0.525 0.1125 1.125   0.4324 0.1239 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.1239 1.125   0.225 0.1125 1.125   0.375 0.1125 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.1564 1.125   0.225 0.1125 1.125   0.3176 0.1239 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.2051 1.125   0.225 0.1125 1.125   0.2689 0.1564 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.225 0.2625 1.125   0.225 0.1125 1.125   0.2364 0.2051 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.2364 0.3199 1.125   0.225 0.4125 1.125   0.225 0.2625 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.2689 0.3686 1.125   0.225 0.4125 1.125   0.2364 0.3199 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.3176 0.4011 1.125   0.225 0.4125 1.125   0.2689 0.3686 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.375 0.4125 1.125   0.225 0.4125 1.125   0.3176 0.4011 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.4324 0.4011 1.125   0.525 0.4125 1.125   0.375 0.4125 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.4811 0.3686 1.125   0.525 0.4125 1.125   0.4324 0.4011 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.5136 0.3199 1.125   0.525 0.4125 1.125   0.4811 0.3686 1.125 LAYER novargunpod
+TRI ld_dark_gray 0.525 0.2625 1.125   0.525 0.4125 1.125   0.5136 0.3199 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 0.75   0 0 0.75   0.225 0.1125 0.75   0.525 0.1125 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 1.125   0.525 0.1125 1.125   0.225 0.1125 1.125   0 0 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.45 0.75   0.525 0.4125 0.75   0.225 0.4125 0.75   0 0.45 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.45 1.125   0 0.45 1.125   0.225 0.4125 1.125   0.525 0.4125 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 0.75   0.525 0.1125 0.75   0.525 0.4125 0.75   0.75 0.45 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0 1.125   0.75 0.45 1.125   0.525 0.4125 1.125   0.525 0.1125 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 0 0.75   0 0.45 0.75   0.225 0.4125 0.75   0.225 0.1125 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 0 1.125   0.225 0.1125 1.125   0.225 0.4125 1.125   0 0.45 1.125 LAYER novargunpod
+QUAD ld_color_25 -0.3 0.5625 0.9375   -0.3057 0.5625 0.9088   -0.3057 0.5819 0.9088   -0.3 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.5739 0.891   -0.3057 0.5819 0.9088   -0.3057 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 -0.3057 0.5625 0.9088   -0.322 0.5625 0.8845   -0.322 0.573 0.8845   -0.3176 0.5739 0.891 LAYER novargunpod
+QUAD ld_color_25 -0.322 0.5625 0.8845   -0.3463 0.5625 0.8682   -0.3463 0.5682 0.8682   -0.322 0.573 0.8845 LAYER novargunpod
+TRI ld_color_25 -0.3463 0.5625 0.8682   -0.375 0.5625 0.8625   -0.3463 0.5682 0.8682 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 0.8625   -0.4037 0.5625 0.8682   -0.4037 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 -0.4037 0.5625 0.8682   -0.428 0.5625 0.8845   -0.428 0.573 0.8845   -0.4037 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 -0.4443 0.5625 0.9088   -0.4324 0.5739 0.891   -0.428 0.573 0.8845   -0.428 0.5625 0.8845 LAYER novargunpod
+TRI ld_color_25 -0.4443 0.5819 0.9088   -0.4324 0.5739 0.891   -0.4443 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 -0.4443 0.5625 0.9088   -0.45 0.5625 0.9375   -0.45 0.5857 0.9375   -0.4443 0.5819 0.9088 LAYER novargunpod
+QUAD ld_color_25 -0.45 0.5625 0.9375   -0.4443 0.5625 0.9662   -0.4443 0.5819 0.9662   -0.45 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.5739 0.984   -0.4443 0.5819 0.9662   -0.4443 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 -0.4443 0.5625 0.9662   -0.428 0.5625 0.9905   -0.428 0.573 0.9905   -0.4324 0.5739 0.984 LAYER novargunpod
+QUAD ld_color_25 -0.428 0.5625 0.9905   -0.4037 0.5625 1.0068   -0.4037 0.5682 1.0068   -0.428 0.573 0.9905 LAYER novargunpod
+TRI ld_color_25 -0.4037 0.5625 1.0068   -0.375 0.5625 1.0125   -0.4037 0.5682 1.0068 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 1.0125   -0.3463 0.5625 1.0068   -0.3463 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 -0.3463 0.5625 1.0068   -0.322 0.5625 0.9905   -0.322 0.573 0.9905   -0.3463 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 -0.3057 0.5625 0.9662   -0.3176 0.5739 0.984   -0.322 0.573 0.9905   -0.322 0.5625 0.9905 LAYER novargunpod
+TRI ld_color_25 -0.3057 0.5819 0.9662   -0.3176 0.5739 0.984   -0.3057 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 -0.3057 0.5625 0.9662   -0.3 0.5625 0.9375   -0.3 0.5857 0.9375   -0.3057 0.5819 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.075 0.5625 0.9375   0.0693 0.5625 0.9088   0.0693 0.5819 0.9088   0.075 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 0.0574 0.5739 0.891   0.0693 0.5819 0.9088   0.0693 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 0.0693 0.5625 0.9088   0.053 0.5625 0.8845   0.053 0.573 0.8845   0.0574 0.5739 0.891 LAYER novargunpod
+QUAD ld_color_25 0.053 0.5625 0.8845   0.0287 0.5625 0.8682   0.0287 0.5682 0.8682   0.053 0.573 0.8845 LAYER novargunpod
+TRI ld_color_25 0.0287 0.5625 0.8682   0 0.5625 0.8625   0.0287 0.5682 0.8682 LAYER novargunpod
+TRI ld_color_25 0 0.5625 0.8625   -0.0287 0.5625 0.8682   -0.0287 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 -0.0287 0.5625 0.8682   -0.053 0.5625 0.8845   -0.053 0.573 0.8845   -0.0287 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 -0.0693 0.5625 0.9088   -0.0574 0.5739 0.891   -0.053 0.573 0.8845   -0.053 0.5625 0.8845 LAYER novargunpod
+TRI ld_color_25 -0.0693 0.5819 0.9088   -0.0574 0.5739 0.891   -0.0693 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 -0.0693 0.5625 0.9088   -0.075 0.5625 0.9375   -0.075 0.5857 0.9375   -0.0693 0.5819 0.9088 LAYER novargunpod
+QUAD ld_color_25 -0.075 0.5625 0.9375   -0.0693 0.5625 0.9662   -0.0693 0.5819 0.9662   -0.075 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.5739 0.984   -0.0693 0.5819 0.9662   -0.0693 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 -0.0693 0.5625 0.9662   -0.053 0.5625 0.9905   -0.053 0.573 0.9905   -0.0574 0.5739 0.984 LAYER novargunpod
+QUAD ld_color_25 -0.053 0.5625 0.9905   -0.0287 0.5625 1.0068   -0.0287 0.5682 1.0068   -0.053 0.573 0.9905 LAYER novargunpod
+TRI ld_color_25 -0.0287 0.5625 1.0068   0 0.5625 1.0125   -0.0287 0.5682 1.0068 LAYER novargunpod
+TRI ld_color_25 0 0.5625 1.0125   0.0287 0.5625 1.0068   0.0287 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 0.0287 0.5625 1.0068   0.053 0.5625 0.9905   0.053 0.573 0.9905   0.0287 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 0.0693 0.5625 0.9662   0.0574 0.5739 0.984   0.053 0.573 0.9905   0.053 0.5625 0.9905 LAYER novargunpod
+TRI ld_color_25 0.0693 0.5819 0.9662   0.0574 0.5739 0.984   0.0693 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.0693 0.5625 0.9662   0.075 0.5625 0.9375   0.075 0.5857 0.9375   0.0693 0.5819 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.45 0.5625 0.9375   0.4443 0.5625 0.9088   0.4443 0.5819 0.9088   0.45 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 0.4324 0.5739 0.891   0.4443 0.5819 0.9088   0.4443 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 0.4443 0.5625 0.9088   0.428 0.5625 0.8845   0.428 0.573 0.8845   0.4324 0.5739 0.891 LAYER novargunpod
+QUAD ld_color_25 0.428 0.5625 0.8845   0.4037 0.5625 0.8682   0.4037 0.5682 0.8682   0.428 0.573 0.8845 LAYER novargunpod
+TRI ld_color_25 0.4037 0.5625 0.8682   0.375 0.5625 0.8625   0.4037 0.5682 0.8682 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 0.8625   0.3463 0.5625 0.8682   0.3463 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 0.3463 0.5625 0.8682   0.322 0.5625 0.8845   0.322 0.573 0.8845   0.3463 0.5682 0.8682 LAYER novargunpod
+QUAD ld_color_25 0.3057 0.5625 0.9088   0.3176 0.5739 0.891   0.322 0.573 0.8845   0.322 0.5625 0.8845 LAYER novargunpod
+TRI ld_color_25 0.3057 0.5819 0.9088   0.3176 0.5739 0.891   0.3057 0.5625 0.9088 LAYER novargunpod
+QUAD ld_color_25 0.3057 0.5625 0.9088   0.3 0.5625 0.9375   0.3 0.5857 0.9375   0.3057 0.5819 0.9088 LAYER novargunpod
+QUAD ld_color_25 0.3 0.5625 0.9375   0.3057 0.5625 0.9662   0.3057 0.5819 0.9662   0.3 0.5857 0.9375 LAYER novargunpod
+TRI ld_color_25 0.3176 0.5739 0.984   0.3057 0.5819 0.9662   0.3057 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.3057 0.5625 0.9662   0.322 0.5625 0.9905   0.322 0.573 0.9905   0.3176 0.5739 0.984 LAYER novargunpod
+QUAD ld_color_25 0.322 0.5625 0.9905   0.3463 0.5625 1.0068   0.3463 0.5682 1.0068   0.322 0.573 0.9905 LAYER novargunpod
+TRI ld_color_25 0.3463 0.5625 1.0068   0.375 0.5625 1.0125   0.3463 0.5682 1.0068 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 1.0125   0.4037 0.5625 1.0068   0.4037 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 0.4037 0.5625 1.0068   0.428 0.5625 0.9905   0.428 0.573 0.9905   0.4037 0.5682 1.0068 LAYER novargunpod
+QUAD ld_color_25 0.4443 0.5625 0.9662   0.4324 0.5739 0.984   0.428 0.573 0.9905   0.428 0.5625 0.9905 LAYER novargunpod
+TRI ld_color_25 0.4443 0.5819 0.9662   0.4324 0.5739 0.984   0.4443 0.5625 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.4443 0.5625 0.9662   0.45 0.5625 0.9375   0.45 0.5857 0.9375   0.4443 0.5819 0.9662 LAYER novargunpod
+QUAD ld_color_25 0.225 0.825 0.825   0.225 0.825 1.05   0.15 0.825 1.05   0.15 0.825 0.825 LAYER novargunpod
+QUAD ld_color_25 0.15 0.825 0.825   0.15 0.825 1.05   0.15 0.7125 1.05   0.15 0.7125 0.825 LAYER novargunpod
+QUAD ld_color_25 0.225 0.825 1.05   0.225 0.825 0.825   0.225 0.7125 0.825   0.225 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 0.225 0.825 0.825   0.15 0.825 0.825   0.15 0.7125 0.825   0.225 0.7125 0.825 LAYER novargunpod
+QUAD ld_color_25 0.15 0.825 1.05   0.225 0.825 1.05   0.225 0.7125 1.05   0.15 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.825 0.825   -0.15 0.825 1.05   -0.225 0.825 1.05   -0.225 0.825 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.225 0.825 0.825   -0.225 0.825 1.05   -0.225 0.7125 1.05   -0.225 0.7125 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.825 1.05   -0.15 0.825 0.825   -0.15 0.7125 0.825   -0.15 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.825 0.825   -0.225 0.825 0.825   -0.225 0.7125 0.825   -0.15 0.7125 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.225 0.825 1.05   -0.15 0.825 1.05   -0.15 0.7125 1.05   -0.225 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 0.675 0.825 1.05   0.525 0.825 1.05   0.525 0.825 0.825   0.675 0.825 0.825 LAYER novargunpod
+QUAD ld_color_25 0.675 0.825 1.05   0.675 0.825 0.825   0.675 0.45 0.825   0.675 0.45 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.675 0.825 0.825   -0.525 0.825 0.825   -0.525 0.825 1.05   -0.675 0.825 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.675 0.825 0.825   -0.675 0.825 1.05   -0.675 0.45 1.05   -0.675 0.45 0.825 LAYER novargunpod
+QUAD ld_color_25 0.5136 0.6551 1.05   0.5136 0.6551 0.825   0.525 0.7125 0.825   0.525 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 0.4811 0.6064 1.05   0.4811 0.6064 0.825   0.5136 0.6551 0.825   0.5136 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 0.4324 0.5739 1.05   0.4324 0.5739 0.825   0.4811 0.6064 0.825   0.4811 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 0.375 0.5625 1.05   0.375 0.5625 0.825   0.4324 0.5739 0.825   0.4324 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 0.3176 0.5739 1.05   0.3176 0.5739 0.825   0.375 0.5625 0.825   0.375 0.5625 1.05 LAYER novargunpod
+QUAD ld_color_25 0.2689 0.6064 1.05   0.2689 0.6064 0.825   0.3176 0.5739 0.825   0.3176 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 0.2364 0.6551 1.05   0.2364 0.6551 0.825   0.2689 0.6064 0.825   0.2689 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 0.225 0.7125 1.05   0.225 0.7125 0.825   0.2364 0.6551 0.825   0.2364 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 0.1386 0.6551 1.05   0.1386 0.6551 0.825   0.15 0.7125 0.825   0.15 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 0.1061 0.6064 1.05   0.1061 0.6064 0.825   0.1386 0.6551 0.825   0.1386 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 0.0574 0.5739 1.05   0.0574 0.5739 0.825   0.1061 0.6064 0.825   0.1061 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 0 0.5625 1.05   0 0.5625 0.825   0.0574 0.5739 0.825   0.0574 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.0574 0.5739 1.05   -0.0574 0.5739 0.825   0 0.5625 0.825   0 0.5625 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.1061 0.6064 1.05   -0.1061 0.6064 0.825   -0.0574 0.5739 0.825   -0.0574 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.1386 0.6551 1.05   -0.1386 0.6551 0.825   -0.1061 0.6064 0.825   -0.1061 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.7125 1.05   -0.15 0.7125 0.825   -0.1386 0.6551 0.825   -0.1386 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.2364 0.6551 1.05   -0.2364 0.6551 0.825   -0.225 0.7125 0.825   -0.225 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.2689 0.6064 1.05   -0.2689 0.6064 0.825   -0.2364 0.6551 0.825   -0.2364 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.3176 0.5739 1.05   -0.3176 0.5739 0.825   -0.2689 0.6064 0.825   -0.2689 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.375 0.5625 1.05   -0.375 0.5625 0.825   -0.3176 0.5739 0.825   -0.3176 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.4324 0.5739 1.05   -0.4324 0.5739 0.825   -0.375 0.5625 0.825   -0.375 0.5625 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.4811 0.6064 1.05   -0.4811 0.6064 0.825   -0.4324 0.5739 0.825   -0.4324 0.5739 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.5136 0.6551 1.05   -0.5136 0.6551 0.825   -0.4811 0.6064 0.825   -0.4811 0.6064 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.525 0.7125 1.05   -0.525 0.7125 0.825   -0.5136 0.6551 0.825   -0.5136 0.6551 1.05 LAYER novargunpod
+QUAD ld_color_25 0.525 0.7125 1.05   0.525 0.7125 0.825   0.525 0.825 0.825   0.525 0.825 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.525 0.7125 0.825   -0.525 0.7125 1.05   -0.525 0.825 1.05   -0.525 0.825 0.825 LAYER novargunpod
+TRI ld_color_25 0.5136 0.6551 0.825   0.525 0.5625 0.825   0.525 0.7125 0.825 LAYER novargunpod
+TRI ld_color_25 0.4811 0.6064 0.825   0.525 0.5625 0.825   0.5136 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 0.4324 0.5739 0.825   0.525 0.5625 0.825   0.4811 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 0.825   0.525 0.5625 0.825   0.4324 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 0.3176 0.5739 0.825   0.225 0.5625 0.825   0.375 0.5625 0.825 LAYER novargunpod
+TRI ld_color_25 0.2689 0.6064 0.825   0.225 0.5625 0.825   0.3176 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 0.2364 0.6551 0.825   0.225 0.5625 0.825   0.2689 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 0.225 0.7125 0.825   0.225 0.5625 0.825   0.2364 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 0.5136 0.6551 1.05   0.525 0.7125 1.05   0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.4811 0.6064 1.05   0.5136 0.6551 1.05   0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.4324 0.5739 1.05   0.4811 0.6064 1.05   0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 1.05   0.4324 0.5739 1.05   0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.3176 0.5739 1.05   0.375 0.5625 1.05   0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.2689 0.6064 1.05   0.3176 0.5739 1.05   0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.2364 0.6551 1.05   0.2689 0.6064 1.05   0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.225 0.7125 1.05   0.2364 0.6551 1.05   0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.1386 0.6551 0.825   0.15 0.5625 0.825   0.15 0.7125 0.825 LAYER novargunpod
+TRI ld_color_25 0.1061 0.6064 0.825   0.15 0.5625 0.825   0.1386 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 0.0574 0.5739 0.825   0.15 0.5625 0.825   0.1061 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 0 0.5625 0.825   0.15 0.5625 0.825   0.0574 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.5739 0.825   -0.15 0.5625 0.825   0 0.5625 0.825 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.6064 0.825   -0.15 0.5625 0.825   -0.0574 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.6551 0.825   -0.15 0.5625 0.825   -0.1061 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 -0.15 0.7125 0.825   -0.15 0.5625 0.825   -0.1386 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 0.1386 0.6551 1.05   0.15 0.7125 1.05   0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.1061 0.6064 1.05   0.1386 0.6551 1.05   0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0.0574 0.5739 1.05   0.1061 0.6064 1.05   0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 0 0.5625 1.05   0.0574 0.5739 1.05   0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.5739 1.05   0 0.5625 1.05   -0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.6064 1.05   -0.0574 0.5739 1.05   -0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.6551 1.05   -0.1061 0.6064 1.05   -0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.15 0.7125 1.05   -0.1386 0.6551 1.05   -0.15 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.6551 0.825   -0.225 0.5625 0.825   -0.225 0.7125 0.825 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.6064 0.825   -0.225 0.5625 0.825   -0.2364 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.5739 0.825   -0.225 0.5625 0.825   -0.2689 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 0.825   -0.225 0.5625 0.825   -0.3176 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.5739 0.825   -0.525 0.5625 0.825   -0.375 0.5625 0.825 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.6064 0.825   -0.525 0.5625 0.825   -0.4324 0.5739 0.825 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.6551 0.825   -0.525 0.5625 0.825   -0.4811 0.6064 0.825 LAYER novargunpod
+TRI ld_color_25 -0.525 0.7125 0.825   -0.525 0.5625 0.825   -0.5136 0.6551 0.825 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.6551 1.05   -0.225 0.7125 1.05   -0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.6064 1.05   -0.2364 0.6551 1.05   -0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.5739 1.05   -0.2689 0.6064 1.05   -0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 1.05   -0.3176 0.5739 1.05   -0.225 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.5739 1.05   -0.375 0.5625 1.05   -0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.6064 1.05   -0.4324 0.5739 1.05   -0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.6551 1.05   -0.4811 0.6064 1.05   -0.525 0.5625 1.05 LAYER novargunpod
+TRI ld_color_25 -0.525 0.7125 1.05   -0.5136 0.6551 1.05   -0.525 0.5625 1.05 LAYER novargunpod
+QUAD ld_color_25 0.225 0.5625 0.825   0.225 0.7125 0.825   0.15 0.7125 0.825   0.15 0.5625 0.825 LAYER novargunpod
+QUAD ld_color_25 0.225 0.5625 1.05   0.15 0.5625 1.05   0.15 0.7125 1.05   0.225 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.5625 0.825   -0.15 0.7125 0.825   -0.225 0.7125 0.825   -0.225 0.5625 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.5625 1.05   -0.225 0.5625 1.05   -0.225 0.7125 1.05   -0.15 0.7125 1.05 LAYER novargunpod
+QUAD ld_color_25 0.675 0.45 0.825   0.675 0.825 0.825   0.525 0.825 0.825   0.525 0.5625 0.825 LAYER novargunpod
+QUAD ld_color_25 0.675 0.45 1.05   0.525 0.5625 1.05   0.525 0.825 1.05   0.675 0.825 1.05 LAYER novargunpod
+QUAD ld_color_25 -0.525 0.5625 0.825   -0.525 0.825 0.825   -0.675 0.825 0.825   -0.675 0.45 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.525 0.5625 1.05   -0.675 0.45 1.05   -0.675 0.825 1.05   -0.525 0.825 1.05 LAYER novargunpod
+QUAD ld_color_25 0.675 0.45 0.825   0.525 0.5625 0.825   -0.525 0.5625 0.825   -0.675 0.45 0.825 LAYER novargunpod
+QUAD ld_color_25 0.675 0.45 1.05   -0.675 0.45 1.05   -0.525 0.5625 1.05   0.525 0.5625 1.05 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 0.75   0.675 0.45 0.825   -0.675 0.45 0.825   -0.75 0.45 0.75 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 1.125   -0.75 0.45 1.125   -0.675 0.45 1.05   0.675 0.45 1.05 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 0.75   0.75 0.45 1.125   0.675 0.45 1.05   0.675 0.45 0.825 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.45 0.75   -0.675 0.45 0.825   -0.675 0.45 1.05   -0.75 0.45 1.125 LAYER novargunpod
+QUAD ld_color_25 0.4875 0.7125 1.0875   0.4875 0.7125 0.7875   0.4789 0.6694 0.7875   0.4789 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4789 0.6694 1.0875   0.4789 0.6694 0.7875   0.4545 0.633 0.7875   0.4545 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4545 0.633 1.0875   0.4545 0.633 0.7875   0.4181 0.6086 0.7875   0.4181 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4181 0.6086 1.0875   0.4181 0.6086 0.7875   0.375 0.6 0.7875   0.375 0.6 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.375 0.6 1.0875   0.375 0.6 0.7875   0.3319 0.6086 0.7875   0.3319 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.3319 0.6086 1.0875   0.3319 0.6086 0.7875   0.2955 0.633 0.7875   0.2955 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.2955 0.633 1.0875   0.2955 0.633 0.7875   0.2711 0.6694 0.7875   0.2711 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.2711 0.6694 1.0875   0.2711 0.6694 0.7875   0.2625 0.7125 0.7875   0.2625 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.2625 0.7125 1.0875   0.2625 0.7125 0.7875   0.2711 0.7556 0.7875   0.2711 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.2711 0.7556 1.0875   0.2711 0.7556 0.7875   0.2955 0.792 0.7875   0.2955 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.2955 0.792 1.0875   0.2955 0.792 0.7875   0.3319 0.8164 0.7875   0.3319 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.3319 0.8164 1.0875   0.3319 0.8164 0.7875   0.375 0.825 0.7875   0.375 0.825 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.375 0.825 1.0875   0.375 0.825 0.7875   0.4181 0.8164 0.7875   0.4181 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4181 0.8164 1.0875   0.4181 0.8164 0.7875   0.4545 0.792 0.7875   0.4545 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4545 0.792 1.0875   0.4545 0.792 0.7875   0.4789 0.7556 0.7875   0.4789 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.4789 0.7556 1.0875   0.4789 0.7556 0.7875   0.4875 0.7125 0.7875   0.4875 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.1125 0.7125 1.0875   0.1125 0.7125 0.7875   0.1039 0.6694 0.7875   0.1039 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.1039 0.6694 1.0875   0.1039 0.6694 0.7875   0.0795 0.633 0.7875   0.0795 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.0795 0.633 1.0875   0.0795 0.633 0.7875   0.0431 0.6086 0.7875   0.0431 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.0431 0.6086 1.0875   0.0431 0.6086 0.7875   0 0.6 0.7875   0 0.6 1.0875 LAYER novargunpod
+QUAD ld_color_25 0 0.6 1.0875   0 0.6 0.7875   -0.0431 0.6086 0.7875   -0.0431 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.0431 0.6086 1.0875   -0.0431 0.6086 0.7875   -0.0795 0.633 0.7875   -0.0795 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.0795 0.633 1.0875   -0.0795 0.633 0.7875   -0.1039 0.6694 0.7875   -0.1039 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.1039 0.6694 1.0875   -0.1039 0.6694 0.7875   -0.1125 0.7125 0.7875   -0.1125 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.1125 0.7125 1.0875   -0.1125 0.7125 0.7875   -0.1039 0.7556 0.7875   -0.1039 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.1039 0.7556 1.0875   -0.1039 0.7556 0.7875   -0.0795 0.792 0.7875   -0.0795 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.0795 0.792 1.0875   -0.0795 0.792 0.7875   -0.0431 0.8164 0.7875   -0.0431 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.0431 0.8164 1.0875   -0.0431 0.8164 0.7875   0 0.825 0.7875   0 0.825 1.0875 LAYER novargunpod
+QUAD ld_color_25 0 0.825 1.0875   0 0.825 0.7875   0.0431 0.8164 0.7875   0.0431 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.0431 0.8164 1.0875   0.0431 0.8164 0.7875   0.0795 0.792 0.7875   0.0795 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.0795 0.792 1.0875   0.0795 0.792 0.7875   0.1039 0.7556 0.7875   0.1039 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.1039 0.7556 1.0875   0.1039 0.7556 0.7875   0.1125 0.7125 0.7875   0.1125 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.2625 0.7125 1.0875   -0.2625 0.7125 0.7875   -0.2711 0.6694 0.7875   -0.2711 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.2711 0.6694 1.0875   -0.2711 0.6694 0.7875   -0.2955 0.633 0.7875   -0.2955 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.2955 0.633 1.0875   -0.2955 0.633 0.7875   -0.3319 0.6086 0.7875   -0.3319 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.3319 0.6086 1.0875   -0.3319 0.6086 0.7875   -0.375 0.6 0.7875   -0.375 0.6 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.375 0.6 1.0875   -0.375 0.6 0.7875   -0.4181 0.6086 0.7875   -0.4181 0.6086 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4181 0.6086 1.0875   -0.4181 0.6086 0.7875   -0.4545 0.633 0.7875   -0.4545 0.633 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4545 0.633 1.0875   -0.4545 0.633 0.7875   -0.4789 0.6694 0.7875   -0.4789 0.6694 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4789 0.6694 1.0875   -0.4789 0.6694 0.7875   -0.4875 0.7125 0.7875   -0.4875 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4875 0.7125 1.0875   -0.4875 0.7125 0.7875   -0.4789 0.7556 0.7875   -0.4789 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4789 0.7556 1.0875   -0.4789 0.7556 0.7875   -0.4545 0.792 0.7875   -0.4545 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4545 0.792 1.0875   -0.4545 0.792 0.7875   -0.4181 0.8164 0.7875   -0.4181 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.4181 0.8164 1.0875   -0.4181 0.8164 0.7875   -0.375 0.825 0.7875   -0.375 0.825 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.375 0.825 1.0875   -0.375 0.825 0.7875   -0.3319 0.8164 0.7875   -0.3319 0.8164 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.3319 0.8164 1.0875   -0.3319 0.8164 0.7875   -0.2955 0.792 0.7875   -0.2955 0.792 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.2955 0.792 1.0875   -0.2955 0.792 0.7875   -0.2711 0.7556 0.7875   -0.2711 0.7556 1.0875 LAYER novargunpod
+QUAD ld_color_25 -0.2711 0.7556 1.0875   -0.2711 0.7556 0.7875   -0.2625 0.7125 0.7875   -0.2625 0.7125 1.0875 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 0.75   -0.75 0.9 0.75   -0.75 0.9 1.125   0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.9 0.75   -0.75 0.45 0.75   -0.75 0.45 1.125   -0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 1.125   0.75 0.45 1.125   0.75 0.45 0.75   0.75 0.9 0.75 LAYER novargunpod
+TRI ld_color_25 0.5136 0.6551 0.75   0.525 0.7125 0.75   0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.4811 0.6064 0.75   0.5136 0.6551 0.75   0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.4324 0.5739 0.75   0.4811 0.6064 0.75   0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 0.75   0.4324 0.5739 0.75   0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.3176 0.5739 0.75   0.375 0.5625 0.75   0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.2689 0.6064 0.75   0.3176 0.5739 0.75   0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.2364 0.6551 0.75   0.2689 0.6064 0.75   0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.225 0.7125 0.75   0.2364 0.6551 0.75   0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.2364 0.7699 0.75   0.225 0.7125 0.75   0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.2689 0.8186 0.75   0.2364 0.7699 0.75   0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.3176 0.8511 0.75   0.2689 0.8186 0.75   0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.375 0.8625 0.75   0.3176 0.8511 0.75   0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.4324 0.8511 0.75   0.375 0.8625 0.75   0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.4811 0.8186 0.75   0.4324 0.8511 0.75   0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.5136 0.7699 0.75   0.4811 0.8186 0.75   0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.525 0.7125 0.75   0.5136 0.7699 0.75   0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.5136 0.6551 1.125   0.525 0.5625 1.125   0.525 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 0.4811 0.6064 1.125   0.525 0.5625 1.125   0.5136 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 0.4324 0.5739 1.125   0.525 0.5625 1.125   0.4811 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 0.375 0.5625 1.125   0.525 0.5625 1.125   0.4324 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 0.3176 0.5739 1.125   0.225 0.5625 1.125   0.375 0.5625 1.125 LAYER novargunpod
+TRI ld_color_25 0.2689 0.6064 1.125   0.225 0.5625 1.125   0.3176 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 0.2364 0.6551 1.125   0.225 0.5625 1.125   0.2689 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 0.225 0.7125 1.125   0.225 0.5625 1.125   0.2364 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 0.2364 0.7699 1.125   0.225 0.8625 1.125   0.225 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 0.2689 0.8186 1.125   0.225 0.8625 1.125   0.2364 0.7699 1.125 LAYER novargunpod
+TRI ld_color_25 0.3176 0.8511 1.125   0.225 0.8625 1.125   0.2689 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 0.375 0.8625 1.125   0.225 0.8625 1.125   0.3176 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 0.4324 0.8511 1.125   0.525 0.8625 1.125   0.375 0.8625 1.125 LAYER novargunpod
+TRI ld_color_25 0.4811 0.8186 1.125   0.525 0.8625 1.125   0.4324 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 0.5136 0.7699 1.125   0.525 0.8625 1.125   0.4811 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 0.525 0.7125 1.125   0.525 0.8625 1.125   0.5136 0.7699 1.125 LAYER novargunpod
+TRI ld_color_25 0.1386 0.6551 0.75   0.15 0.7125 0.75   0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.1061 0.6064 0.75   0.1386 0.6551 0.75   0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0.0574 0.5739 0.75   0.1061 0.6064 0.75   0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 0 0.5625 0.75   0.0574 0.5739 0.75   0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.5739 0.75   0 0.5625 0.75   -0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.6064 0.75   -0.0574 0.5739 0.75   -0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.6551 0.75   -0.1061 0.6064 0.75   -0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.15 0.7125 0.75   -0.1386 0.6551 0.75   -0.15 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.7699 0.75   -0.15 0.7125 0.75   -0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.8186 0.75   -0.1386 0.7699 0.75   -0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.8511 0.75   -0.1061 0.8186 0.75   -0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0 0.8625 0.75   -0.0574 0.8511 0.75   -0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.0574 0.8511 0.75   0 0.8625 0.75   0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.1061 0.8186 0.75   0.0574 0.8511 0.75   0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.1386 0.7699 0.75   0.1061 0.8186 0.75   0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.15 0.7125 0.75   0.1386 0.7699 0.75   0.15 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 0.1386 0.6551 1.125   0.15 0.5625 1.125   0.15 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 0.1061 0.6064 1.125   0.15 0.5625 1.125   0.1386 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 0.0574 0.5739 1.125   0.15 0.5625 1.125   0.1061 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 0 0.5625 1.125   0.15 0.5625 1.125   0.0574 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.5739 1.125   -0.15 0.5625 1.125   0 0.5625 1.125 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.6064 1.125   -0.15 0.5625 1.125   -0.0574 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.6551 1.125   -0.15 0.5625 1.125   -0.1061 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 -0.15 0.7125 1.125   -0.15 0.5625 1.125   -0.1386 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 -0.1386 0.7699 1.125   -0.15 0.8625 1.125   -0.15 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 -0.1061 0.8186 1.125   -0.15 0.8625 1.125   -0.1386 0.7699 1.125 LAYER novargunpod
+TRI ld_color_25 -0.0574 0.8511 1.125   -0.15 0.8625 1.125   -0.1061 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 0 0.8625 1.125   -0.15 0.8625 1.125   -0.0574 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 0.0574 0.8511 1.125   0.15 0.8625 1.125   0 0.8625 1.125 LAYER novargunpod
+TRI ld_color_25 0.1061 0.8186 1.125   0.15 0.8625 1.125   0.0574 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 0.1386 0.7699 1.125   0.15 0.8625 1.125   0.1061 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 0.15 0.7125 1.125   0.15 0.8625 1.125   0.1386 0.7699 1.125 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.6551 0.75   -0.225 0.7125 0.75   -0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.6064 0.75   -0.2364 0.6551 0.75   -0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.5739 0.75   -0.2689 0.6064 0.75   -0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 0.75   -0.3176 0.5739 0.75   -0.225 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.5739 0.75   -0.375 0.5625 0.75   -0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.6064 0.75   -0.4324 0.5739 0.75   -0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.6551 0.75   -0.4811 0.6064 0.75   -0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.525 0.7125 0.75   -0.5136 0.6551 0.75   -0.525 0.5625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.7699 0.75   -0.525 0.7125 0.75   -0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.8186 0.75   -0.5136 0.7699 0.75   -0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.8511 0.75   -0.4811 0.8186 0.75   -0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.375 0.8625 0.75   -0.4324 0.8511 0.75   -0.525 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.8511 0.75   -0.375 0.8625 0.75   -0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.8186 0.75   -0.3176 0.8511 0.75   -0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.7699 0.75   -0.2689 0.8186 0.75   -0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.225 0.7125 0.75   -0.2364 0.7699 0.75   -0.225 0.8625 0.75 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.6551 1.125   -0.225 0.5625 1.125   -0.225 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.6064 1.125   -0.225 0.5625 1.125   -0.2364 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.5739 1.125   -0.225 0.5625 1.125   -0.2689 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 -0.375 0.5625 1.125   -0.225 0.5625 1.125   -0.3176 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.5739 1.125   -0.525 0.5625 1.125   -0.375 0.5625 1.125 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.6064 1.125   -0.525 0.5625 1.125   -0.4324 0.5739 1.125 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.6551 1.125   -0.525 0.5625 1.125   -0.4811 0.6064 1.125 LAYER novargunpod
+TRI ld_color_25 -0.525 0.7125 1.125   -0.525 0.5625 1.125   -0.5136 0.6551 1.125 LAYER novargunpod
+TRI ld_color_25 -0.5136 0.7699 1.125   -0.525 0.8625 1.125   -0.525 0.7125 1.125 LAYER novargunpod
+TRI ld_color_25 -0.4811 0.8186 1.125   -0.525 0.8625 1.125   -0.5136 0.7699 1.125 LAYER novargunpod
+TRI ld_color_25 -0.4324 0.8511 1.125   -0.525 0.8625 1.125   -0.4811 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 -0.375 0.8625 1.125   -0.525 0.8625 1.125   -0.4324 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 -0.3176 0.8511 1.125   -0.225 0.8625 1.125   -0.375 0.8625 1.125 LAYER novargunpod
+TRI ld_color_25 -0.2689 0.8186 1.125   -0.225 0.8625 1.125   -0.3176 0.8511 1.125 LAYER novargunpod
+TRI ld_color_25 -0.2364 0.7699 1.125   -0.225 0.8625 1.125   -0.2689 0.8186 1.125 LAYER novargunpod
+TRI ld_color_25 -0.225 0.7125 1.125   -0.225 0.8625 1.125   -0.2364 0.7699 1.125 LAYER novargunpod
+QUAD ld_color_25 0.225 0.5625 0.75   0.15 0.5625 0.75   0.15 0.8625 0.75   0.225 0.8625 0.75 LAYER novargunpod
+QUAD ld_color_25 0.225 0.5625 1.125   0.225 0.8625 1.125   0.15 0.8625 1.125   0.15 0.5625 1.125 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.5625 0.75   -0.225 0.5625 0.75   -0.225 0.8625 0.75   -0.15 0.8625 0.75 LAYER novargunpod
+QUAD ld_color_25 -0.15 0.5625 1.125   -0.15 0.8625 1.125   -0.225 0.8625 1.125   -0.225 0.5625 1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 0.75   -0.75 0.45 0.75   -0.525 0.5625 0.75   0.525 0.5625 0.75 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 1.125   0.525 0.5625 1.125   -0.525 0.5625 1.125   -0.75 0.45 1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 0.75   0.525 0.8625 0.75   -0.525 0.8625 0.75   -0.75 0.9 0.75 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 1.125   -0.75 0.9 1.125   -0.525 0.8625 1.125   0.525 0.8625 1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 0.75   0.525 0.5625 0.75   0.525 0.8625 0.75   0.75 0.9 0.75 LAYER novargunpod
+QUAD ld_color_25 0.75 0.45 1.125   0.75 0.9 1.125   0.525 0.8625 1.125   0.525 0.5625 1.125 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.45 0.75   -0.75 0.9 0.75   -0.525 0.8625 0.75   -0.525 0.5625 0.75 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.45 1.125   -0.525 0.5625 1.125   -0.525 0.8625 1.125   -0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_color_25 -0.3319 1.125 -1.3961   -0.375 1.125 -1.3875   -0.375 1.275 -1.3875   -0.3319 1.275 -1.3961 LAYER novargunpod
+QUAD ld_color_25 -0.2955 1.125 -1.4205   -0.3319 1.125 -1.3961   -0.3319 1.275 -1.3961   -0.2955 1.275 -1.4205 LAYER novargunpod
+QUAD ld_color_25 -0.2711 1.125 -1.4569   -0.2955 1.125 -1.4205   -0.2955 1.275 -1.4205   -0.2711 1.275 -1.4569 LAYER novargunpod
+QUAD ld_color_25 -0.2625 1.125 -1.5   -0.2711 1.125 -1.4569   -0.2711 1.275 -1.4569   -0.2625 1.275 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.2711 1.125 -1.5431   -0.2625 1.125 -1.5   -0.2625 1.275 -1.5   -0.2711 1.275 -1.5431 LAYER novargunpod
+QUAD ld_color_25 -0.2955 1.125 -1.5795   -0.2711 1.125 -1.5431   -0.2711 1.275 -1.5431   -0.2955 1.275 -1.5795 LAYER novargunpod
+QUAD ld_color_25 -0.3319 1.125 -1.6039   -0.2955 1.125 -1.5795   -0.2955 1.275 -1.5795   -0.3319 1.275 -1.6039 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.125 -1.6125   -0.3319 1.125 -1.6039   -0.3319 1.275 -1.6039   -0.375 1.275 -1.6125 LAYER novargunpod
+QUAD ld_color_25 -0.4181 1.125 -1.3961   -0.4181 1.1625 -1.3961   -0.375 1.1625 -1.3875   -0.375 1.125 -1.3875 LAYER novargunpod
+QUAD ld_color_25 -0.4545 1.125 -1.4205   -0.4545 1.1625 -1.4205   -0.4181 1.1625 -1.3961   -0.4181 1.125 -1.3961 LAYER novargunpod
+QUAD ld_color_25 -0.4789 1.125 -1.4569   -0.4789 1.1625 -1.4569   -0.4545 1.1625 -1.4205   -0.4545 1.125 -1.4205 LAYER novargunpod
+QUAD ld_color_25 -0.4875 1.125 -1.5   -0.4875 1.1625 -1.5   -0.4789 1.1625 -1.4569   -0.4789 1.125 -1.4569 LAYER novargunpod
+QUAD ld_color_25 -0.4789 1.125 -1.5431   -0.4789 1.1625 -1.5431   -0.4875 1.1625 -1.5   -0.4875 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.4545 1.125 -1.5795   -0.4545 1.1625 -1.5795   -0.4789 1.1625 -1.5431   -0.4789 1.125 -1.5431 LAYER novargunpod
+QUAD ld_color_25 -0.4181 1.125 -1.6039   -0.4181 1.1625 -1.6039   -0.4545 1.1625 -1.5795   -0.4545 1.125 -1.5795 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.125 -1.6125   -0.375 1.1625 -1.6125   -0.4181 1.1625 -1.6039   -0.4181 1.125 -1.6039 LAYER novargunpod
+TRI ld_color_25 -0.4789 1.1711 -1.4569   -0.4789 1.1625 -1.4569   -0.4875 1.1625 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.4789 1.1711 -1.4569   -0.4545 1.1955 -1.4205   -0.4545 1.1625 -1.4205   -0.4789 1.1625 -1.4569 LAYER novargunpod
+QUAD ld_color_25 -0.4545 1.1955 -1.4205   -0.4181 1.2319 -1.3961   -0.4181 1.1625 -1.3961   -0.4545 1.1625 -1.4205 LAYER novargunpod
+QUAD ld_color_25 -0.4181 1.2319 -1.3961   -0.375 1.275 -1.3875   -0.375 1.1625 -1.3875   -0.4181 1.1625 -1.3961 LAYER novargunpod
+TRI ld_color_25 -0.4789 1.1711 -1.5431   -0.4875 1.1625 -1.5   -0.4789 1.1625 -1.5431 LAYER novargunpod
+QUAD ld_color_25 -0.4789 1.1711 -1.5431   -0.4789 1.1625 -1.5431   -0.4545 1.1625 -1.5795   -0.4545 1.1955 -1.5795 LAYER novargunpod
+QUAD ld_color_25 -0.4545 1.1955 -1.5795   -0.4545 1.1625 -1.5795   -0.4181 1.1625 -1.6039   -0.4181 1.2319 -1.6039 LAYER novargunpod
+QUAD ld_color_25 -0.4181 1.2319 -1.6039   -0.4181 1.1625 -1.6039   -0.375 1.1625 -1.6125   -0.375 1.275 -1.6125 LAYER novargunpod
+QUAD ld_color_25 -0.3176 1.125 -1.3614   -0.3176 1.275 -1.3614   -0.375 1.275 -1.35   -0.375 1.125 -1.35 LAYER novargunpod
+QUAD ld_color_25 -0.2689 1.125 -1.3939   -0.2689 1.275 -1.3939   -0.3176 1.275 -1.3614   -0.3176 1.125 -1.3614 LAYER novargunpod
+QUAD ld_color_25 -0.2364 1.125 -1.4426   -0.2364 1.275 -1.4426   -0.2689 1.275 -1.3939   -0.2689 1.125 -1.3939 LAYER novargunpod
+QUAD ld_color_25 -0.225 1.125 -1.5   -0.225 1.275 -1.5   -0.2364 1.275 -1.4426   -0.2364 1.125 -1.4426 LAYER novargunpod
+QUAD ld_color_25 -0.2364 1.125 -1.5574   -0.2364 1.275 -1.5574   -0.225 1.275 -1.5   -0.225 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.2689 1.125 -1.6061   -0.2689 1.275 -1.6061   -0.2364 1.275 -1.5574   -0.2364 1.125 -1.5574 LAYER novargunpod
+QUAD ld_color_25 -0.3176 1.125 -1.6386   -0.3176 1.275 -1.6386   -0.2689 1.275 -1.6061   -0.2689 1.125 -1.6061 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.125 -1.65   -0.375 1.275 -1.65   -0.3176 1.275 -1.6386   -0.3176 1.125 -1.6386 LAYER novargunpod
+TRI ld_color_25 -0.5136 1.1364 -1.4426   -0.525 1.125 -1.5   -0.5136 1.125 -1.4426 LAYER novargunpod
+QUAD ld_color_25 -0.5136 1.1364 -1.4426   -0.5136 1.125 -1.4426   -0.4811 1.125 -1.3939   -0.4811 1.1689 -1.3939 LAYER novargunpod
+QUAD ld_color_25 -0.4811 1.1689 -1.3939   -0.4811 1.125 -1.3939   -0.4324 1.125 -1.3614   -0.4324 1.2176 -1.3614 LAYER novargunpod
+QUAD ld_color_25 -0.4324 1.2176 -1.3614   -0.4324 1.125 -1.3614   -0.375 1.125 -1.35   -0.375 1.275 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.5136 1.1364 -1.5574   -0.5136 1.125 -1.5574   -0.525 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.5136 1.1364 -1.5574   -0.4811 1.1689 -1.6061   -0.4811 1.125 -1.6061   -0.5136 1.125 -1.5574 LAYER novargunpod
+QUAD ld_color_25 -0.4811 1.1689 -1.6061   -0.4324 1.2176 -1.6386   -0.4324 1.125 -1.6386   -0.4811 1.125 -1.6061 LAYER novargunpod
+QUAD ld_color_25 -0.4324 1.2176 -1.6386   -0.375 1.275 -1.65   -0.375 1.125 -1.65   -0.4324 1.125 -1.6386 LAYER novargunpod
+QUAD ld_color_25 -0.3319 1.275 -1.3961   -0.375 1.275 -1.3875   -0.375 1.275 -1.6125   -0.3319 1.275 -1.6039 LAYER novargunpod
+QUAD ld_color_25 -0.2955 1.275 -1.4205   -0.3319 1.275 -1.3961   -0.3319 1.275 -1.6039   -0.2955 1.275 -1.5795 LAYER novargunpod
+QUAD ld_color_25 -0.2711 1.275 -1.4569   -0.2955 1.275 -1.4205   -0.2955 1.275 -1.5795   -0.2711 1.275 -1.5431 LAYER novargunpod
+TRI ld_color_25 -0.2625 1.275 -1.5   -0.2711 1.275 -1.4569   -0.2711 1.275 -1.5431 LAYER novargunpod
+TRI ld_color_25 -0.3176 1.275 -1.3614   -0.225 1.275 -1.35   -0.375 1.275 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.2689 1.275 -1.3939   -0.225 1.275 -1.35   -0.3176 1.275 -1.3614 LAYER novargunpod
+TRI ld_color_25 -0.2364 1.275 -1.4426   -0.225 1.275 -1.35   -0.2689 1.275 -1.3939 LAYER novargunpod
+TRI ld_color_25 -0.225 1.275 -1.5   -0.225 1.275 -1.35   -0.2364 1.275 -1.4426 LAYER novargunpod
+TRI ld_color_25 -0.2364 1.275 -1.5574   -0.225 1.275 -1.65   -0.225 1.275 -1.5 LAYER novargunpod
+TRI ld_color_25 -0.2689 1.275 -1.6061   -0.225 1.275 -1.65   -0.2364 1.275 -1.5574 LAYER novargunpod
+TRI ld_color_25 -0.3176 1.275 -1.6386   -0.225 1.275 -1.65   -0.2689 1.275 -1.6061 LAYER novargunpod
+TRI ld_color_25 -0.375 1.275 -1.65   -0.225 1.275 -1.65   -0.3176 1.275 -1.6386 LAYER novargunpod
+QUAD ld_color_25 -0.4181 1.2319 -1.3961   -0.4181 1.2319 -1.6039   -0.375 1.275 -1.6125   -0.375 1.275 -1.3875 LAYER novargunpod
+QUAD ld_color_25 -0.4545 1.1955 -1.4205   -0.4545 1.1955 -1.5795   -0.4181 1.2319 -1.6039   -0.4181 1.2319 -1.3961 LAYER novargunpod
+QUAD ld_color_25 -0.4789 1.1711 -1.4569   -0.4789 1.1711 -1.5431   -0.4545 1.1955 -1.5795   -0.4545 1.1955 -1.4205 LAYER novargunpod
+TRI ld_color_25 -0.4875 1.1625 -1.5   -0.4789 1.1711 -1.5431   -0.4789 1.1711 -1.4569 LAYER novargunpod
+TRI ld_color_25 -0.4324 1.2176 -1.3614   -0.375 1.275 -1.35   -0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.4811 1.1689 -1.3939   -0.4324 1.2176 -1.3614   -0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.5136 1.1364 -1.4426   -0.4811 1.1689 -1.3939   -0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.525 1.125 -1.5   -0.5136 1.1364 -1.4426   -0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 -0.5136 1.1364 -1.5574   -0.525 1.125 -1.5   -0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 -0.4811 1.1689 -1.6061   -0.5136 1.1364 -1.5574   -0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 -0.4324 1.2176 -1.6386   -0.4811 1.1689 -1.6061   -0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 -0.375 1.275 -1.65   -0.4324 1.2176 -1.6386   -0.525 1.125 -1.65 LAYER novargunpod
+QUAD ld_color_25 -0.075 1.275 -1.8   -0.075 0.9 -1.8   -0.075 0.9 -1.2   -0.075 1.275 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.075 1.275 -1.2   -0.075 0.9 -1.2   -0.375 0.9 -1.2   -0.375 1.275 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.075 0.9 -1.8   -0.075 1.275 -1.8   -0.375 1.275 -1.8   -0.375 0.9 -1.8 LAYER novargunpod
+QUAD ld_color_25 -0.225 1.275 -1.65   -0.375 1.275 -1.65   -0.375 1.275 -1.8   -0.075 1.275 -1.8 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.275 -1.35   -0.225 1.275 -1.35   -0.075 1.275 -1.2   -0.375 1.275 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.075 1.275 -1.2   -0.225 1.275 -1.35   -0.225 1.275 -1.5   -0.075 1.275 -1.8 LAYER novargunpod
+TRI ld_color_25 -0.225 1.275 -1.65   -0.075 1.275 -1.8   -0.225 1.275 -1.5 LAYER novargunpod
+QUAD ld_color_25 -0.675 0.9 -1.2   -0.675 0.9 -1.8   -0.675 0.975 -1.8   -0.675 0.975 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.525 1.125 -1.35   -0.375 1.275 -1.35   -0.375 1.275 -1.2   -0.675 0.975 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.525 1.125 -1.5   -0.525 1.125 -1.35   -0.675 0.975 -1.2   -0.675 0.975 -1.8 LAYER novargunpod
+TRI ld_color_25 -0.525 1.125 -1.5   -0.675 0.975 -1.8   -0.525 1.125 -1.65 LAYER novargunpod
+QUAD ld_color_25 -0.675 0.975 -1.8   -0.375 1.275 -1.8   -0.375 1.275 -1.65   -0.525 1.125 -1.65 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.275 -1.2   -0.375 0.9 -1.2   -0.675 0.9 -1.2   -0.675 0.975 -1.2 LAYER novargunpod
+QUAD ld_color_25 -0.675 0.9 -1.8   -0.375 0.9 -1.8   -0.375 1.275 -1.8   -0.675 0.975 -1.8 LAYER novargunpod
+QUAD ld_color_25 0 1.35 -1.125   0 1.35 -1.875   -0.375 1.35 -1.875   -0.375 1.35 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.375 1.35 -1.125   -0.375 0.9 -1.125   0 0.9 -1.125   0 1.35 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.9 -1.875   -0.75 0.9 -1.125   -0.75 0.975 -1.125   -0.75 0.975 -1.875 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.9 -1.875   -0.675 0.9 -1.8   -0.675 0.9 -1.2   -0.75 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.9 -1.125   -0.675 0.9 -1.2   -0.375 0.9 -1.2   -0.375 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.375 0.9 -1.125   -0.375 0.9 -1.2   -0.075 0.9 -1.2   0 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.375 0.9 -1.875   -0.375 0.9 -1.8   -0.675 0.9 -1.8   -0.75 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 -0.075 0.9 -1.8   -0.375 0.9 -1.8   -0.375 0.9 -1.875   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 -0.075 0.9 -1.2   -0.075 0.9 -1.8   0 0.9 -1.875   0 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 -0.75 0.975 -1.125   -0.375 1.35 -1.125   -0.375 1.35 -1.875   -0.75 0.975 -1.875 LAYER novargunpod
+QUAD ld_color_25 0.3319 1.125 -1.6039   0.375 1.125 -1.6125   0.375 1.275 -1.6125   0.3319 1.275 -1.6039 LAYER novargunpod
+QUAD ld_color_25 0.2955 1.125 -1.5795   0.3319 1.125 -1.6039   0.3319 1.275 -1.6039   0.2955 1.275 -1.5795 LAYER novargunpod
+QUAD ld_color_25 0.2711 1.125 -1.5431   0.2955 1.125 -1.5795   0.2955 1.275 -1.5795   0.2711 1.275 -1.5431 LAYER novargunpod
+QUAD ld_color_25 0.2625 1.125 -1.5   0.2711 1.125 -1.5431   0.2711 1.275 -1.5431   0.2625 1.275 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.2711 1.125 -1.4569   0.2625 1.125 -1.5   0.2625 1.275 -1.5   0.2711 1.275 -1.4569 LAYER novargunpod
+QUAD ld_color_25 0.2955 1.125 -1.4205   0.2711 1.125 -1.4569   0.2711 1.275 -1.4569   0.2955 1.275 -1.4205 LAYER novargunpod
+QUAD ld_color_25 0.3319 1.125 -1.3961   0.2955 1.125 -1.4205   0.2955 1.275 -1.4205   0.3319 1.275 -1.3961 LAYER novargunpod
+QUAD ld_color_25 0.375 1.125 -1.3875   0.3319 1.125 -1.3961   0.3319 1.275 -1.3961   0.375 1.275 -1.3875 LAYER novargunpod
+QUAD ld_color_25 0.4181 1.125 -1.6039   0.4181 1.1625 -1.6039   0.375 1.1625 -1.6125   0.375 1.125 -1.6125 LAYER novargunpod
+QUAD ld_color_25 0.4545 1.125 -1.5795   0.4545 1.1625 -1.5795   0.4181 1.1625 -1.6039   0.4181 1.125 -1.6039 LAYER novargunpod
+QUAD ld_color_25 0.4789 1.125 -1.5431   0.4789 1.1625 -1.5431   0.4545 1.1625 -1.5795   0.4545 1.125 -1.5795 LAYER novargunpod
+QUAD ld_color_25 0.4875 1.125 -1.5   0.4875 1.1625 -1.5   0.4789 1.1625 -1.5431   0.4789 1.125 -1.5431 LAYER novargunpod
+QUAD ld_color_25 0.4789 1.125 -1.4569   0.4789 1.1625 -1.4569   0.4875 1.1625 -1.5   0.4875 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.4545 1.125 -1.4205   0.4545 1.1625 -1.4205   0.4789 1.1625 -1.4569   0.4789 1.125 -1.4569 LAYER novargunpod
+QUAD ld_color_25 0.4181 1.125 -1.3961   0.4181 1.1625 -1.3961   0.4545 1.1625 -1.4205   0.4545 1.125 -1.4205 LAYER novargunpod
+QUAD ld_color_25 0.375 1.125 -1.3875   0.375 1.1625 -1.3875   0.4181 1.1625 -1.3961   0.4181 1.125 -1.3961 LAYER novargunpod
+TRI ld_color_25 0.4789 1.1711 -1.5431   0.4789 1.1625 -1.5431   0.4875 1.1625 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.4789 1.1711 -1.5431   0.4545 1.1955 -1.5795   0.4545 1.1625 -1.5795   0.4789 1.1625 -1.5431 LAYER novargunpod
+QUAD ld_color_25 0.4545 1.1955 -1.5795   0.4181 1.2319 -1.6039   0.4181 1.1625 -1.6039   0.4545 1.1625 -1.5795 LAYER novargunpod
+QUAD ld_color_25 0.4181 1.2319 -1.6039   0.375 1.275 -1.6125   0.375 1.1625 -1.6125   0.4181 1.1625 -1.6039 LAYER novargunpod
+TRI ld_color_25 0.4789 1.1711 -1.4569   0.4875 1.1625 -1.5   0.4789 1.1625 -1.4569 LAYER novargunpod
+QUAD ld_color_25 0.4789 1.1711 -1.4569   0.4789 1.1625 -1.4569   0.4545 1.1625 -1.4205   0.4545 1.1955 -1.4205 LAYER novargunpod
+QUAD ld_color_25 0.4545 1.1955 -1.4205   0.4545 1.1625 -1.4205   0.4181 1.1625 -1.3961   0.4181 1.2319 -1.3961 LAYER novargunpod
+QUAD ld_color_25 0.4181 1.2319 -1.3961   0.4181 1.1625 -1.3961   0.375 1.1625 -1.3875   0.375 1.275 -1.3875 LAYER novargunpod
+QUAD ld_color_25 0.3176 1.125 -1.6386   0.3176 1.275 -1.6386   0.375 1.275 -1.65   0.375 1.125 -1.65 LAYER novargunpod
+QUAD ld_color_25 0.2689 1.125 -1.6061   0.2689 1.275 -1.6061   0.3176 1.275 -1.6386   0.3176 1.125 -1.6386 LAYER novargunpod
+QUAD ld_color_25 0.2364 1.125 -1.5574   0.2364 1.275 -1.5574   0.2689 1.275 -1.6061   0.2689 1.125 -1.6061 LAYER novargunpod
+QUAD ld_color_25 0.225 1.125 -1.5   0.225 1.275 -1.5   0.2364 1.275 -1.5574   0.2364 1.125 -1.5574 LAYER novargunpod
+QUAD ld_color_25 0.2364 1.125 -1.4426   0.2364 1.275 -1.4426   0.225 1.275 -1.5   0.225 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.2689 1.125 -1.3939   0.2689 1.275 -1.3939   0.2364 1.275 -1.4426   0.2364 1.125 -1.4426 LAYER novargunpod
+QUAD ld_color_25 0.3176 1.125 -1.3614   0.3176 1.275 -1.3614   0.2689 1.275 -1.3939   0.2689 1.125 -1.3939 LAYER novargunpod
+QUAD ld_color_25 0.375 1.125 -1.35   0.375 1.275 -1.35   0.3176 1.275 -1.3614   0.3176 1.125 -1.3614 LAYER novargunpod
+TRI ld_color_25 0.5136 1.1364 -1.5574   0.525 1.125 -1.5   0.5136 1.125 -1.5574 LAYER novargunpod
+QUAD ld_color_25 0.5136 1.1364 -1.5574   0.5136 1.125 -1.5574   0.4811 1.125 -1.6061   0.4811 1.1689 -1.6061 LAYER novargunpod
+QUAD ld_color_25 0.4811 1.1689 -1.6061   0.4811 1.125 -1.6061   0.4324 1.125 -1.6386   0.4324 1.2176 -1.6386 LAYER novargunpod
+QUAD ld_color_25 0.4324 1.2176 -1.6386   0.4324 1.125 -1.6386   0.375 1.125 -1.65   0.375 1.275 -1.65 LAYER novargunpod
+TRI ld_color_25 0.5136 1.1364 -1.4426   0.5136 1.125 -1.4426   0.525 1.125 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.5136 1.1364 -1.4426   0.4811 1.1689 -1.3939   0.4811 1.125 -1.3939   0.5136 1.125 -1.4426 LAYER novargunpod
+QUAD ld_color_25 0.4811 1.1689 -1.3939   0.4324 1.2176 -1.3614   0.4324 1.125 -1.3614   0.4811 1.125 -1.3939 LAYER novargunpod
+QUAD ld_color_25 0.4324 1.2176 -1.3614   0.375 1.275 -1.35   0.375 1.125 -1.35   0.4324 1.125 -1.3614 LAYER novargunpod
+QUAD ld_color_25 0.3319 1.275 -1.6039   0.375 1.275 -1.6125   0.375 1.275 -1.3875   0.3319 1.275 -1.3961 LAYER novargunpod
+QUAD ld_color_25 0.2955 1.275 -1.5795   0.3319 1.275 -1.6039   0.3319 1.275 -1.3961   0.2955 1.275 -1.4205 LAYER novargunpod
+QUAD ld_color_25 0.2711 1.275 -1.5431   0.2955 1.275 -1.5795   0.2955 1.275 -1.4205   0.2711 1.275 -1.4569 LAYER novargunpod
+TRI ld_color_25 0.2625 1.275 -1.5   0.2711 1.275 -1.5431   0.2711 1.275 -1.4569 LAYER novargunpod
+TRI ld_color_25 0.3176 1.275 -1.6386   0.225 1.275 -1.65   0.375 1.275 -1.65 LAYER novargunpod
+TRI ld_color_25 0.2689 1.275 -1.6061   0.225 1.275 -1.65   0.3176 1.275 -1.6386 LAYER novargunpod
+TRI ld_color_25 0.2364 1.275 -1.5574   0.225 1.275 -1.65   0.2689 1.275 -1.6061 LAYER novargunpod
+TRI ld_color_25 0.225 1.275 -1.5   0.225 1.275 -1.65   0.2364 1.275 -1.5574 LAYER novargunpod
+TRI ld_color_25 0.2364 1.275 -1.4426   0.225 1.275 -1.35   0.225 1.275 -1.5 LAYER novargunpod
+TRI ld_color_25 0.2689 1.275 -1.3939   0.225 1.275 -1.35   0.2364 1.275 -1.4426 LAYER novargunpod
+TRI ld_color_25 0.3176 1.275 -1.3614   0.225 1.275 -1.35   0.2689 1.275 -1.3939 LAYER novargunpod
+TRI ld_color_25 0.375 1.275 -1.35   0.225 1.275 -1.35   0.3176 1.275 -1.3614 LAYER novargunpod
+QUAD ld_color_25 0.4181 1.2319 -1.6039   0.4181 1.2319 -1.3961   0.375 1.275 -1.3875   0.375 1.275 -1.6125 LAYER novargunpod
+QUAD ld_color_25 0.4545 1.1955 -1.5795   0.4545 1.1955 -1.4205   0.4181 1.2319 -1.3961   0.4181 1.2319 -1.6039 LAYER novargunpod
+QUAD ld_color_25 0.4789 1.1711 -1.5431   0.4789 1.1711 -1.4569   0.4545 1.1955 -1.4205   0.4545 1.1955 -1.5795 LAYER novargunpod
+TRI ld_color_25 0.4875 1.1625 -1.5   0.4789 1.1711 -1.4569   0.4789 1.1711 -1.5431 LAYER novargunpod
+TRI ld_color_25 0.4324 1.2176 -1.6386   0.375 1.275 -1.65   0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 0.4811 1.1689 -1.6061   0.4324 1.2176 -1.6386   0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 0.5136 1.1364 -1.5574   0.4811 1.1689 -1.6061   0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 0.525 1.125 -1.5   0.5136 1.1364 -1.5574   0.525 1.125 -1.65 LAYER novargunpod
+TRI ld_color_25 0.5136 1.1364 -1.4426   0.525 1.125 -1.5   0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 0.4811 1.1689 -1.3939   0.5136 1.1364 -1.4426   0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 0.4324 1.2176 -1.3614   0.4811 1.1689 -1.3939   0.525 1.125 -1.35 LAYER novargunpod
+TRI ld_color_25 0.375 1.275 -1.35   0.4324 1.2176 -1.3614   0.525 1.125 -1.35 LAYER novargunpod
+QUAD ld_color_25 0.075 1.275 -1.2   0.075 0.9 -1.2   0.075 0.9 -1.8   0.075 1.275 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.075 1.275 -1.8   0.075 0.9 -1.8   0.375 0.9 -1.8   0.375 1.275 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.075 0.9 -1.2   0.075 1.275 -1.2   0.375 1.275 -1.2   0.375 0.9 -1.2 LAYER novargunpod
+QUAD ld_color_25 0.225 1.275 -1.35   0.375 1.275 -1.35   0.375 1.275 -1.2   0.075 1.275 -1.2 LAYER novargunpod
+QUAD ld_color_25 0.375 1.275 -1.65   0.225 1.275 -1.65   0.075 1.275 -1.8   0.375 1.275 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.075 1.275 -1.8   0.225 1.275 -1.65   0.225 1.275 -1.5   0.075 1.275 -1.2 LAYER novargunpod
+TRI ld_color_25 0.225 1.275 -1.35   0.075 1.275 -1.2   0.225 1.275 -1.5 LAYER novargunpod
+QUAD ld_color_25 0.675 0.9 -1.8   0.675 0.9 -1.2   0.675 0.975 -1.2   0.675 0.975 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.525 1.125 -1.65   0.375 1.275 -1.65   0.375 1.275 -1.8   0.675 0.975 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.525 1.125 -1.5   0.525 1.125 -1.65   0.675 0.975 -1.8   0.675 0.975 -1.2 LAYER novargunpod
+TRI ld_color_25 0.525 1.125 -1.5   0.675 0.975 -1.2   0.525 1.125 -1.35 LAYER novargunpod
+QUAD ld_color_25 0.675 0.975 -1.2   0.375 1.275 -1.2   0.375 1.275 -1.35   0.525 1.125 -1.35 LAYER novargunpod
+QUAD ld_color_25 0.375 1.275 -1.8   0.375 0.9 -1.8   0.675 0.9 -1.8   0.675 0.975 -1.8 LAYER novargunpod
+QUAD ld_color_25 0.675 0.9 -1.2   0.375 0.9 -1.2   0.375 1.275 -1.2   0.675 0.975 -1.2 LAYER novargunpod
+QUAD ld_color_25 0 1.35 -1.875   0 1.35 -1.125   0.375 1.35 -1.125   0.375 1.35 -1.875 LAYER novargunpod
+QUAD ld_color_25 0 1.35 -1.125   0 0.9 -1.125   0.375 0.9 -1.125   0.375 1.35 -1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 -1.125   0.75 0.9 -1.875   0.75 0.975 -1.875   0.75 0.975 -1.125 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 -1.125   0.675 0.9 -1.2   0.675 0.9 -1.8   0.75 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 0.75 0.9 -1.875   0.675 0.9 -1.8   0.375 0.9 -1.8   0.375 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 0.375 0.9 -1.875   0.375 0.9 -1.8   0.075 0.9 -1.8   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 0.375 0.9 -1.125   0.375 0.9 -1.2   0.675 0.9 -1.2   0.75 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 0.075 0.9 -1.2   0.375 0.9 -1.2   0.375 0.9 -1.125   0 0.9 -1.125 LAYER novargunpod
+QUAD ld_color_25 0.075 0.9 -1.8   0.075 0.9 -1.2   0 0.9 -1.125   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_color_25 0.75 0.975 -1.875   0.375 1.35 -1.875   0.375 1.35 -1.125   0.75 0.975 -1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.3319 1.125 -2.1461   -0.375 1.125 -2.1375   -0.375 1.275 -2.1375   -0.3319 1.275 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray -0.2955 1.125 -2.1705   -0.3319 1.125 -2.1461   -0.3319 1.275 -2.1461   -0.2955 1.275 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray -0.2711 1.125 -2.2069   -0.2955 1.125 -2.1705   -0.2955 1.275 -2.1705   -0.2711 1.275 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray -0.2625 1.125 -2.25   -0.2711 1.125 -2.2069   -0.2711 1.275 -2.2069   -0.2625 1.275 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.2711 1.125 -2.2931   -0.2625 1.125 -2.25   -0.2625 1.275 -2.25   -0.2711 1.275 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray -0.2955 1.125 -2.3295   -0.2711 1.125 -2.2931   -0.2711 1.275 -2.2931   -0.2955 1.275 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray -0.3319 1.125 -2.3539   -0.2955 1.125 -2.3295   -0.2955 1.275 -2.3295   -0.3319 1.275 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.125 -2.3625   -0.3319 1.125 -2.3539   -0.3319 1.275 -2.3539   -0.375 1.275 -2.3625 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 1.125 -2.1461   -0.4181 1.1625 -2.1461   -0.375 1.1625 -2.1375   -0.375 1.125 -2.1375 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 1.125 -2.1705   -0.4545 1.1625 -2.1705   -0.4181 1.1625 -2.1461   -0.4181 1.125 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 1.125 -2.2069   -0.4789 1.1625 -2.2069   -0.4545 1.1625 -2.1705   -0.4545 1.125 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray -0.4875 1.125 -2.25   -0.4875 1.1625 -2.25   -0.4789 1.1625 -2.2069   -0.4789 1.125 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 1.125 -2.2931   -0.4789 1.1625 -2.2931   -0.4875 1.1625 -2.25   -0.4875 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 1.125 -2.3295   -0.4545 1.1625 -2.3295   -0.4789 1.1625 -2.2931   -0.4789 1.125 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 1.125 -2.3539   -0.4181 1.1625 -2.3539   -0.4545 1.1625 -2.3295   -0.4545 1.125 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.125 -2.3625   -0.375 1.1625 -2.3625   -0.4181 1.1625 -2.3539   -0.4181 1.125 -2.3539 LAYER novargunpod
+TRI ld_dark_gray -0.4789 1.1711 -2.2069   -0.4789 1.1625 -2.2069   -0.4875 1.1625 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 1.1711 -2.2069   -0.4545 1.1955 -2.1705   -0.4545 1.1625 -2.1705   -0.4789 1.1625 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 1.1955 -2.1705   -0.4181 1.2319 -2.1461   -0.4181 1.1625 -2.1461   -0.4545 1.1625 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 1.2319 -2.1461   -0.375 1.275 -2.1375   -0.375 1.1625 -2.1375   -0.4181 1.1625 -2.1461 LAYER novargunpod
+TRI ld_dark_gray -0.4789 1.1711 -2.2931   -0.4875 1.1625 -2.25   -0.4789 1.1625 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 1.1711 -2.2931   -0.4789 1.1625 -2.2931   -0.4545 1.1625 -2.3295   -0.4545 1.1955 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 1.1955 -2.3295   -0.4545 1.1625 -2.3295   -0.4181 1.1625 -2.3539   -0.4181 1.2319 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 1.2319 -2.3539   -0.4181 1.1625 -2.3539   -0.375 1.1625 -2.3625   -0.375 1.275 -2.3625 LAYER novargunpod
+QUAD ld_dark_gray -0.3176 1.125 -2.1114   -0.3176 1.275 -2.1114   -0.375 1.275 -2.1   -0.375 1.125 -2.1 LAYER novargunpod
+QUAD ld_dark_gray -0.2689 1.125 -2.1439   -0.2689 1.275 -2.1439   -0.3176 1.275 -2.1114   -0.3176 1.125 -2.1114 LAYER novargunpod
+QUAD ld_dark_gray -0.2364 1.125 -2.1926   -0.2364 1.275 -2.1926   -0.2689 1.275 -2.1439   -0.2689 1.125 -2.1439 LAYER novargunpod
+QUAD ld_dark_gray -0.225 1.125 -2.25   -0.225 1.275 -2.25   -0.2364 1.275 -2.1926   -0.2364 1.125 -2.1926 LAYER novargunpod
+QUAD ld_dark_gray -0.2364 1.125 -2.3074   -0.2364 1.275 -2.3074   -0.225 1.275 -2.25   -0.225 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.2689 1.125 -2.3561   -0.2689 1.275 -2.3561   -0.2364 1.275 -2.3074   -0.2364 1.125 -2.3074 LAYER novargunpod
+QUAD ld_dark_gray -0.3176 1.125 -2.3886   -0.3176 1.275 -2.3886   -0.2689 1.275 -2.3561   -0.2689 1.125 -2.3561 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.125 -2.4   -0.375 1.275 -2.4   -0.3176 1.275 -2.3886   -0.3176 1.125 -2.3886 LAYER novargunpod
+TRI ld_dark_gray -0.5136 1.1364 -2.1926   -0.525 1.125 -2.25   -0.5136 1.125 -2.1926 LAYER novargunpod
+QUAD ld_dark_gray -0.5136 1.1364 -2.1926   -0.5136 1.125 -2.1926   -0.4811 1.125 -2.1439   -0.4811 1.1689 -2.1439 LAYER novargunpod
+QUAD ld_dark_gray -0.4811 1.1689 -2.1439   -0.4811 1.125 -2.1439   -0.4324 1.125 -2.1114   -0.4324 1.2176 -2.1114 LAYER novargunpod
+QUAD ld_dark_gray -0.4324 1.2176 -2.1114   -0.4324 1.125 -2.1114   -0.375 1.125 -2.1   -0.375 1.275 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.5136 1.1364 -2.3074   -0.5136 1.125 -2.3074   -0.525 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.5136 1.1364 -2.3074   -0.4811 1.1689 -2.3561   -0.4811 1.125 -2.3561   -0.5136 1.125 -2.3074 LAYER novargunpod
+QUAD ld_dark_gray -0.4811 1.1689 -2.3561   -0.4324 1.2176 -2.3886   -0.4324 1.125 -2.3886   -0.4811 1.125 -2.3561 LAYER novargunpod
+QUAD ld_dark_gray -0.4324 1.2176 -2.3886   -0.375 1.275 -2.4   -0.375 1.125 -2.4   -0.4324 1.125 -2.3886 LAYER novargunpod
+QUAD ld_dark_gray -0.3319 1.275 -2.1461   -0.375 1.275 -2.1375   -0.375 1.275 -2.3625   -0.3319 1.275 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray -0.2955 1.275 -2.1705   -0.3319 1.275 -2.1461   -0.3319 1.275 -2.3539   -0.2955 1.275 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray -0.2711 1.275 -2.2069   -0.2955 1.275 -2.1705   -0.2955 1.275 -2.3295   -0.2711 1.275 -2.2931 LAYER novargunpod
+TRI ld_dark_gray -0.2625 1.275 -2.25   -0.2711 1.275 -2.2069   -0.2711 1.275 -2.2931 LAYER novargunpod
+TRI ld_dark_gray -0.3176 1.275 -2.1114   -0.225 1.275 -2.1   -0.375 1.275 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.2689 1.275 -2.1439   -0.225 1.275 -2.1   -0.3176 1.275 -2.1114 LAYER novargunpod
+TRI ld_dark_gray -0.2364 1.275 -2.1926   -0.225 1.275 -2.1   -0.2689 1.275 -2.1439 LAYER novargunpod
+TRI ld_dark_gray -0.225 1.275 -2.25   -0.225 1.275 -2.1   -0.2364 1.275 -2.1926 LAYER novargunpod
+TRI ld_dark_gray -0.2364 1.275 -2.3074   -0.225 1.275 -2.4   -0.225 1.275 -2.25 LAYER novargunpod
+TRI ld_dark_gray -0.2689 1.275 -2.3561   -0.225 1.275 -2.4   -0.2364 1.275 -2.3074 LAYER novargunpod
+TRI ld_dark_gray -0.3176 1.275 -2.3886   -0.225 1.275 -2.4   -0.2689 1.275 -2.3561 LAYER novargunpod
+TRI ld_dark_gray -0.375 1.275 -2.4   -0.225 1.275 -2.4   -0.3176 1.275 -2.3886 LAYER novargunpod
+QUAD ld_dark_gray -0.4181 1.2319 -2.1461   -0.4181 1.2319 -2.3539   -0.375 1.275 -2.3625   -0.375 1.275 -2.1375 LAYER novargunpod
+QUAD ld_dark_gray -0.4545 1.1955 -2.1705   -0.4545 1.1955 -2.3295   -0.4181 1.2319 -2.3539   -0.4181 1.2319 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray -0.4789 1.1711 -2.2069   -0.4789 1.1711 -2.2931   -0.4545 1.1955 -2.3295   -0.4545 1.1955 -2.1705 LAYER novargunpod
+TRI ld_dark_gray -0.4875 1.1625 -2.25   -0.4789 1.1711 -2.2931   -0.4789 1.1711 -2.2069 LAYER novargunpod
+TRI ld_dark_gray -0.4324 1.2176 -2.1114   -0.375 1.275 -2.1   -0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.4811 1.1689 -2.1439   -0.4324 1.2176 -2.1114   -0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.5136 1.1364 -2.1926   -0.4811 1.1689 -2.1439   -0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.525 1.125 -2.25   -0.5136 1.1364 -2.1926   -0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray -0.5136 1.1364 -2.3074   -0.525 1.125 -2.25   -0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray -0.4811 1.1689 -2.3561   -0.5136 1.1364 -2.3074   -0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray -0.4324 1.2176 -2.3886   -0.4811 1.1689 -2.3561   -0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray -0.375 1.275 -2.4   -0.4324 1.2176 -2.3886   -0.525 1.125 -2.4 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.275 -2.55   -0.075 0.9 -2.55   -0.075 0.9 -1.95   -0.075 1.275 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.275 -1.95   -0.075 0.9 -1.95   -0.375 0.9 -1.95   -0.375 1.275 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.9 -2.55   -0.075 1.275 -2.55   -0.375 1.275 -2.55   -0.375 0.9 -2.55 LAYER novargunpod
+QUAD ld_dark_gray -0.225 1.275 -2.4   -0.375 1.275 -2.4   -0.375 1.275 -2.55   -0.075 1.275 -2.55 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.275 -2.1   -0.225 1.275 -2.1   -0.075 1.275 -1.95   -0.375 1.275 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.275 -1.95   -0.225 1.275 -2.1   -0.225 1.275 -2.25   -0.075 1.275 -2.55 LAYER novargunpod
+TRI ld_dark_gray -0.225 1.275 -2.4   -0.075 1.275 -2.55   -0.225 1.275 -2.25 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -1.95   -0.675 0.9 -2.55   -0.675 0.975 -2.55   -0.675 0.975 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.525 1.125 -2.1   -0.375 1.275 -2.1   -0.375 1.275 -1.95   -0.675 0.975 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.525 1.125 -2.25   -0.525 1.125 -2.1   -0.675 0.975 -1.95   -0.675 0.975 -2.55 LAYER novargunpod
+TRI ld_dark_gray -0.525 1.125 -2.25   -0.675 0.975 -2.55   -0.525 1.125 -2.4 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.975 -2.55   -0.375 1.275 -2.55   -0.375 1.275 -2.4   -0.525 1.125 -2.4 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.275 -1.95   -0.375 0.9 -1.95   -0.675 0.9 -1.95   -0.675 0.975 -1.95 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -2.55   -0.375 0.9 -2.55   -0.375 1.275 -2.55   -0.675 0.975 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0 1.35 -1.875   0 1.35 -2.625   -0.375 1.35 -2.625   -0.375 1.35 -1.875 LAYER novargunpod
+QUAD ld_dark_gray 0 1.35 -2.625   0 0.9 -2.625   -0.375 0.9 -2.625   -0.375 1.35 -2.625 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 -2.625   -0.75 0.9 -1.875   -0.75 0.975 -1.875   -0.75 0.975 -2.625 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.975 -2.625   -0.375 1.35 -2.625   -0.375 0.9 -2.625   -0.75 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 -2.625   -0.675 0.9 -2.55   -0.675 0.9 -1.95   -0.75 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 -1.875   -0.675 0.9 -1.95   -0.375 0.9 -1.95   -0.375 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 -1.875   -0.375 0.9 -1.95   -0.075 0.9 -1.95   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 -2.625   -0.375 0.9 -2.55   -0.675 0.9 -2.55   -0.75 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.9 -2.55   -0.375 0.9 -2.55   -0.375 0.9 -2.625   0 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.9 -1.95   -0.075 0.9 -2.55   0 0.9 -2.625   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.975 -1.875   -0.375 1.35 -1.875   -0.375 1.35 -2.625   -0.75 0.975 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.3319 1.125 -2.3539   0.375 1.125 -2.3625   0.375 1.275 -2.3625   0.3319 1.275 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray 0.2955 1.125 -2.3295   0.3319 1.125 -2.3539   0.3319 1.275 -2.3539   0.2955 1.275 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray 0.2711 1.125 -2.2931   0.2955 1.125 -2.3295   0.2955 1.275 -2.3295   0.2711 1.275 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray 0.2625 1.125 -2.25   0.2711 1.125 -2.2931   0.2711 1.275 -2.2931   0.2625 1.275 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.2711 1.125 -2.2069   0.2625 1.125 -2.25   0.2625 1.275 -2.25   0.2711 1.275 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray 0.2955 1.125 -2.1705   0.2711 1.125 -2.2069   0.2711 1.275 -2.2069   0.2955 1.275 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray 0.3319 1.125 -2.1461   0.2955 1.125 -2.1705   0.2955 1.275 -2.1705   0.3319 1.275 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.125 -2.1375   0.3319 1.125 -2.1461   0.3319 1.275 -2.1461   0.375 1.275 -2.1375 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 1.125 -2.3539   0.4181 1.1625 -2.3539   0.375 1.1625 -2.3625   0.375 1.125 -2.3625 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 1.125 -2.3295   0.4545 1.1625 -2.3295   0.4181 1.1625 -2.3539   0.4181 1.125 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 1.125 -2.2931   0.4789 1.1625 -2.2931   0.4545 1.1625 -2.3295   0.4545 1.125 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray 0.4875 1.125 -2.25   0.4875 1.1625 -2.25   0.4789 1.1625 -2.2931   0.4789 1.125 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 1.125 -2.2069   0.4789 1.1625 -2.2069   0.4875 1.1625 -2.25   0.4875 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 1.125 -2.1705   0.4545 1.1625 -2.1705   0.4789 1.1625 -2.2069   0.4789 1.125 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 1.125 -2.1461   0.4181 1.1625 -2.1461   0.4545 1.1625 -2.1705   0.4545 1.125 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.125 -2.1375   0.375 1.1625 -2.1375   0.4181 1.1625 -2.1461   0.4181 1.125 -2.1461 LAYER novargunpod
+TRI ld_dark_gray 0.4789 1.1711 -2.2931   0.4789 1.1625 -2.2931   0.4875 1.1625 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 1.1711 -2.2931   0.4545 1.1955 -2.3295   0.4545 1.1625 -2.3295   0.4789 1.1625 -2.2931 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 1.1955 -2.3295   0.4181 1.2319 -2.3539   0.4181 1.1625 -2.3539   0.4545 1.1625 -2.3295 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 1.2319 -2.3539   0.375 1.275 -2.3625   0.375 1.1625 -2.3625   0.4181 1.1625 -2.3539 LAYER novargunpod
+TRI ld_dark_gray 0.4789 1.1711 -2.2069   0.4875 1.1625 -2.25   0.4789 1.1625 -2.2069 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 1.1711 -2.2069   0.4789 1.1625 -2.2069   0.4545 1.1625 -2.1705   0.4545 1.1955 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 1.1955 -2.1705   0.4545 1.1625 -2.1705   0.4181 1.1625 -2.1461   0.4181 1.2319 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 1.2319 -2.1461   0.4181 1.1625 -2.1461   0.375 1.1625 -2.1375   0.375 1.275 -2.1375 LAYER novargunpod
+QUAD ld_dark_gray 0.3176 1.125 -2.3886   0.3176 1.275 -2.3886   0.375 1.275 -2.4   0.375 1.125 -2.4 LAYER novargunpod
+QUAD ld_dark_gray 0.2689 1.125 -2.3561   0.2689 1.275 -2.3561   0.3176 1.275 -2.3886   0.3176 1.125 -2.3886 LAYER novargunpod
+QUAD ld_dark_gray 0.2364 1.125 -2.3074   0.2364 1.275 -2.3074   0.2689 1.275 -2.3561   0.2689 1.125 -2.3561 LAYER novargunpod
+QUAD ld_dark_gray 0.225 1.125 -2.25   0.225 1.275 -2.25   0.2364 1.275 -2.3074   0.2364 1.125 -2.3074 LAYER novargunpod
+QUAD ld_dark_gray 0.2364 1.125 -2.1926   0.2364 1.275 -2.1926   0.225 1.275 -2.25   0.225 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.2689 1.125 -2.1439   0.2689 1.275 -2.1439   0.2364 1.275 -2.1926   0.2364 1.125 -2.1926 LAYER novargunpod
+QUAD ld_dark_gray 0.3176 1.125 -2.1114   0.3176 1.275 -2.1114   0.2689 1.275 -2.1439   0.2689 1.125 -2.1439 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.125 -2.1   0.375 1.275 -2.1   0.3176 1.275 -2.1114   0.3176 1.125 -2.1114 LAYER novargunpod
+TRI ld_dark_gray 0.5136 1.1364 -2.3074   0.525 1.125 -2.25   0.5136 1.125 -2.3074 LAYER novargunpod
+QUAD ld_dark_gray 0.5136 1.1364 -2.3074   0.5136 1.125 -2.3074   0.4811 1.125 -2.3561   0.4811 1.1689 -2.3561 LAYER novargunpod
+QUAD ld_dark_gray 0.4811 1.1689 -2.3561   0.4811 1.125 -2.3561   0.4324 1.125 -2.3886   0.4324 1.2176 -2.3886 LAYER novargunpod
+QUAD ld_dark_gray 0.4324 1.2176 -2.3886   0.4324 1.125 -2.3886   0.375 1.125 -2.4   0.375 1.275 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.5136 1.1364 -2.1926   0.5136 1.125 -2.1926   0.525 1.125 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.5136 1.1364 -2.1926   0.4811 1.1689 -2.1439   0.4811 1.125 -2.1439   0.5136 1.125 -2.1926 LAYER novargunpod
+QUAD ld_dark_gray 0.4811 1.1689 -2.1439   0.4324 1.2176 -2.1114   0.4324 1.125 -2.1114   0.4811 1.125 -2.1439 LAYER novargunpod
+QUAD ld_dark_gray 0.4324 1.2176 -2.1114   0.375 1.275 -2.1   0.375 1.125 -2.1   0.4324 1.125 -2.1114 LAYER novargunpod
+QUAD ld_dark_gray 0.3319 1.275 -2.3539   0.375 1.275 -2.3625   0.375 1.275 -2.1375   0.3319 1.275 -2.1461 LAYER novargunpod
+QUAD ld_dark_gray 0.2955 1.275 -2.3295   0.3319 1.275 -2.3539   0.3319 1.275 -2.1461   0.2955 1.275 -2.1705 LAYER novargunpod
+QUAD ld_dark_gray 0.2711 1.275 -2.2931   0.2955 1.275 -2.3295   0.2955 1.275 -2.1705   0.2711 1.275 -2.2069 LAYER novargunpod
+TRI ld_dark_gray 0.2625 1.275 -2.25   0.2711 1.275 -2.2931   0.2711 1.275 -2.2069 LAYER novargunpod
+TRI ld_dark_gray 0.3176 1.275 -2.3886   0.225 1.275 -2.4   0.375 1.275 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.2689 1.275 -2.3561   0.225 1.275 -2.4   0.3176 1.275 -2.3886 LAYER novargunpod
+TRI ld_dark_gray 0.2364 1.275 -2.3074   0.225 1.275 -2.4   0.2689 1.275 -2.3561 LAYER novargunpod
+TRI ld_dark_gray 0.225 1.275 -2.25   0.225 1.275 -2.4   0.2364 1.275 -2.3074 LAYER novargunpod
+TRI ld_dark_gray 0.2364 1.275 -2.1926   0.225 1.275 -2.1   0.225 1.275 -2.25 LAYER novargunpod
+TRI ld_dark_gray 0.2689 1.275 -2.1439   0.225 1.275 -2.1   0.2364 1.275 -2.1926 LAYER novargunpod
+TRI ld_dark_gray 0.3176 1.275 -2.1114   0.225 1.275 -2.1   0.2689 1.275 -2.1439 LAYER novargunpod
+TRI ld_dark_gray 0.375 1.275 -2.1   0.225 1.275 -2.1   0.3176 1.275 -2.1114 LAYER novargunpod
+QUAD ld_dark_gray 0.4181 1.2319 -2.3539   0.4181 1.2319 -2.1461   0.375 1.275 -2.1375   0.375 1.275 -2.3625 LAYER novargunpod
+QUAD ld_dark_gray 0.4545 1.1955 -2.3295   0.4545 1.1955 -2.1705   0.4181 1.2319 -2.1461   0.4181 1.2319 -2.3539 LAYER novargunpod
+QUAD ld_dark_gray 0.4789 1.1711 -2.2931   0.4789 1.1711 -2.2069   0.4545 1.1955 -2.1705   0.4545 1.1955 -2.3295 LAYER novargunpod
+TRI ld_dark_gray 0.4875 1.1625 -2.25   0.4789 1.1711 -2.2069   0.4789 1.1711 -2.2931 LAYER novargunpod
+TRI ld_dark_gray 0.4324 1.2176 -2.3886   0.375 1.275 -2.4   0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.4811 1.1689 -2.3561   0.4324 1.2176 -2.3886   0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.5136 1.1364 -2.3074   0.4811 1.1689 -2.3561   0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.525 1.125 -2.25   0.5136 1.1364 -2.3074   0.525 1.125 -2.4 LAYER novargunpod
+TRI ld_dark_gray 0.5136 1.1364 -2.1926   0.525 1.125 -2.25   0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray 0.4811 1.1689 -2.1439   0.5136 1.1364 -2.1926   0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray 0.4324 1.2176 -2.1114   0.4811 1.1689 -2.1439   0.525 1.125 -2.1 LAYER novargunpod
+TRI ld_dark_gray 0.375 1.275 -2.1   0.4324 1.2176 -2.1114   0.525 1.125 -2.1 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.275 -1.95   0.075 0.9 -1.95   0.075 0.9 -2.55   0.075 1.275 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.275 -2.55   0.075 0.9 -2.55   0.375 0.9 -2.55   0.375 1.275 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.9 -1.95   0.075 1.275 -1.95   0.375 1.275 -1.95   0.375 0.9 -1.95 LAYER novargunpod
+QUAD ld_dark_gray 0.225 1.275 -2.1   0.375 1.275 -2.1   0.375 1.275 -1.95   0.075 1.275 -1.95 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.275 -2.4   0.225 1.275 -2.4   0.075 1.275 -2.55   0.375 1.275 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.275 -2.55   0.225 1.275 -2.4   0.225 1.275 -2.25   0.075 1.275 -1.95 LAYER novargunpod
+TRI ld_dark_gray 0.225 1.275 -2.1   0.075 1.275 -1.95   0.225 1.275 -2.25 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 -2.55   0.675 0.9 -1.95   0.675 0.975 -1.95   0.675 0.975 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.525 1.125 -2.4   0.375 1.275 -2.4   0.375 1.275 -2.55   0.675 0.975 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.525 1.125 -2.25   0.525 1.125 -2.4   0.675 0.975 -2.55   0.675 0.975 -1.95 LAYER novargunpod
+TRI ld_dark_gray 0.525 1.125 -2.25   0.675 0.975 -1.95   0.525 1.125 -2.1 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.975 -1.95   0.375 1.275 -1.95   0.375 1.275 -2.1   0.525 1.125 -2.1 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.275 -2.55   0.375 0.9 -2.55   0.675 0.9 -2.55   0.675 0.975 -2.55 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 -1.95   0.375 0.9 -1.95   0.375 1.275 -1.95   0.675 0.975 -1.95 LAYER novargunpod
+QUAD ld_dark_gray 0 1.35 -2.625   0 1.35 -1.875   0.375 1.35 -1.875   0.375 1.35 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.35 -2.625   0.375 0.9 -2.625   0 0.9 -2.625   0 1.35 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 -1.875   0.75 0.9 -2.625   0.75 0.975 -2.625   0.75 0.975 -1.875 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 -2.625   0.375 1.35 -2.625   0.75 0.975 -2.625   0.75 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 -1.875   0.675 0.9 -1.95   0.675 0.9 -2.55   0.75 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 -2.625   0.675 0.9 -2.55   0.375 0.9 -2.55   0.375 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 -2.625   0.375 0.9 -2.55   0.075 0.9 -2.55   0 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 -1.875   0.375 0.9 -1.95   0.675 0.9 -1.95   0.75 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.9 -1.95   0.375 0.9 -1.95   0.375 0.9 -1.875   0 0.9 -1.875 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.9 -2.55   0.075 0.9 -1.95   0 0.9 -1.875   0 0.9 -2.625 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.975 -2.625   0.375 1.35 -2.625   0.375 1.35 -1.875   0.75 0.975 -1.875 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 1.125   -0.75 0.9 -1.125   -0.675 0.9 -1.05   -0.675 0.9 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 1.05   -0.45 0.9 1.05   -0.375 0.9 1.125   -0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0.9 1.05   -0.45 0.9 0.75   -0.375 0.9 0.75   -0.375 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 0.675   -0.075 0.9 0.675   0 0.9 0.75   -0.675 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 -1.125   -0.375 0.9 -1.125   -0.45 0.9 -1.05   -0.675 0.9 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 -1.125   -0.375 0.9 -0.75   -0.45 0.9 -0.75   -0.45 0.9 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -0.75   0 0.9 -0.75   -0.075 0.9 -0.675   -0.675 0.9 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.9 0.675   -0.075 0.9 -0.675   0 0.9 -0.75   0 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.9 0.825   -0.6 0.9 0.75   -0.525 0.9 0.75   -0.525 0.9 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.9 -0.825   -0.525 0.9 -0.75   -0.6 0.9 -0.75   -0.6 0.9 -0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.975 1.05   -0.45 1.2 1.05   -0.45 0.9 1.05   -0.675 0.9 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 1.05   -0.675 0.9 0.75   -0.675 0.975 0.75   -0.675 0.975 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.9 0.75   -0.6 1.05 0.75   -0.675 0.975 0.75   -0.675 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.6 1.05 0.75   -0.6 0.9 0.75   -0.6 0.9 0.825   -0.6 1.05 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.9 0.825   -0.525 1.125 0.825   -0.6 1.05 0.825   -0.6 0.9 0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 1.125 0.825   -0.525 0.9 0.825   -0.525 0.9 0.75   -0.525 1.125 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0.9 0.75   -0.45 1.2 0.75   -0.525 1.125 0.75   -0.525 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0.9 0.75   -0.45 0.9 1.05   -0.45 1.2 1.05   -0.45 1.2 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.975 0.75   -0.45 1.2 0.75   -0.45 1.2 1.05   -0.675 0.975 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -1.05   -0.45 0.9 -1.05   -0.45 1.2 -1.05   -0.675 0.975 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -0.75   -0.675 0.9 -1.05   -0.675 0.975 -1.05   -0.675 0.975 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.9 -0.75   -0.675 0.975 -0.75   -0.6 1.05 -0.75   -0.6 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.6 1.05 -0.825   -0.6 0.9 -0.825   -0.6 0.9 -0.75   -0.6 1.05 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.6 0.9 -0.825   -0.6 1.05 -0.825   -0.525 1.125 -0.825   -0.525 0.9 -0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 1.125 -0.75   -0.525 0.9 -0.75   -0.525 0.9 -0.825   -0.525 1.125 -0.825 LAYER novargunpod
+QUAD ld_dark_gray -0.525 0.9 -0.75   -0.525 1.125 -0.75   -0.45 1.2 -0.75   -0.45 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.45 0.9 -1.05   -0.45 0.9 -0.75   -0.45 1.2 -0.75   -0.45 1.2 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.45 1.2 -0.75   -0.675 0.975 -0.75   -0.675 0.975 -1.05   -0.45 1.2 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.975 0.675   -0.675 0.9 0.675   -0.675 0.9 -0.675   -0.675 0.975 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.9 0.675   -0.075 1.1438 0.675   -0.075 1.1438 -0.675   -0.075 0.9 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.675 0.975 0.675   -0.075 0.975 0.675   -0.075 0.9 0.675   -0.675 0.9 0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.975 0.675   -0.675 0.975 0.675   -0.5063 1.1438 0.675   -0.075 1.1438 0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.075 0.975 -0.675   -0.675 0.975 -0.675   -0.675 0.9 -0.675   -0.075 0.9 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.1438 -0.675   -0.5063 1.1438 -0.675   -0.675 0.975 -0.675   -0.075 0.975 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.5063 1.1438 0.675   -0.675 0.975 0.675   -0.675 0.975 -0.675   -0.5063 1.1438 -0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.5063 1.1438 0.675   -0.5063 1.1438 -0.675   -0.075 1.1438 -0.675   -0.075 1.1438 0.675 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 0.75   -0.375 1.05 0.75   -0.375 1.05 1.125   -0.375 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 1.05 0.75   -0.375 1.05 0.75   -0.375 0.9 0.75   0 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 1.05 1.125   -0.375 1.05 1.125   -0.375 1.05 1.05   -0.075 1.05 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 0.75   0 1.05 0.75   0 1.05 1.125   -0.075 1.05 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 1.05   -0.375 1.05 1.05   -0.375 1.1438 1.05   -0.075 1.1438 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 0.75   -0.075 1.05 1.05   -0.075 1.1438 1.05   -0.075 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.15 1.05 0.75   -0.075 1.05 0.75   -0.075 1.1438 0.75   -0.15 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 0.75   -0.225 1.05 0.75   -0.225 1.1438 0.75   -0.375 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 0.9   -0.375 1.05 0.75   -0.375 1.1438 0.75   -0.375 1.1438 0.9 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 1.05   -0.375 1.05 0.975   -0.375 1.1438 0.975   -0.375 1.1438 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.1438 0.75   -0.075 1.1438 0.75   -0.075 1.1438 1.05   -0.375 1.1438 1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 -1.125   -0.375 1.05 -0.75   -0.375 0.9 -0.75   -0.375 0.9 -1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 -0.75   -0.375 1.05 -0.75   0 1.05 -0.75   0 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 -1.05   -0.375 1.05 -1.05   -0.375 1.05 -1.125   0 1.05 -1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 -1.05   0 1.05 -1.125   0 1.05 -0.75   -0.075 1.05 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 -1.05   -0.075 1.05 -1.05   -0.075 1.1438 -1.05   -0.375 1.1438 -1.05 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.1438 -0.75   -0.075 1.1438 -1.05   -0.075 1.05 -1.05   -0.075 1.05 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.075 1.05 -0.75   -0.15 1.05 -0.75   -0.15 1.1438 -0.75   -0.075 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.225 1.05 -0.75   -0.375 1.05 -0.75   -0.375 1.1438 -0.75   -0.225 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 -0.75   -0.375 1.05 -0.9   -0.375 1.1438 -0.9   -0.375 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.05 -0.975   -0.375 1.05 -1.05   -0.375 1.1438 -1.05   -0.375 1.1438 -0.975 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.1438 -1.05   -0.075 1.1438 -1.05   -0.075 1.1438 -0.75   -0.375 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray -0.375 0.9 1.125   -0.375 1.35 1.125   -0.75 0.975 1.125   -0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 1.2 1.125   -0.375 1.2 1.125   -0.375 1.05 1.125   0 1.05 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.2 -1.125   0 1.2 -1.125   0 1.05 -1.125   -0.375 1.05 -1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.75 0.9 1.125   -0.75 0.975 1.125   -0.75 0.975 -1.125   -0.75 0.9 -1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.35 -1.125   -0.75 0.975 -1.125   -0.75 0.975 1.125   -0.375 1.35 1.125 LAYER novargunpod
+QUAD ld_dark_gray -0.375 1.2 -1.125   -0.375 1.35 -1.125   -0.375 1.35 1.125   -0.375 1.2 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 1.2 -1.125   -0.375 1.2 -1.125   -0.375 1.2 1.125   0 1.2 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 -1.125   0.75 0.9 1.125   0.675 0.9 1.05   0.675 0.9 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 -1.05   0.45 0.9 -1.05   0.375 0.9 -1.125   0.75 0.9 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.45 0.9 -1.05   0.45 0.9 -0.75   0.375 0.9 -0.75   0.375 0.9 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 -0.675   0.075 0.9 -0.675   0 0.9 -0.75   0.675 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 1.125   0.375 0.9 1.125   0.45 0.9 1.05   0.675 0.9 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 1.125   0.375 0.9 0.75   0.45 0.9 0.75   0.45 0.9 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 0.75   0 0.9 0.75   0.075 0.9 0.675   0.675 0.9 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.9 -0.675   0.075 0.9 0.675   0 0.9 0.75   0 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.6 0.9 -0.825   0.6 0.9 -0.75   0.525 0.9 -0.75   0.525 0.9 -0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.525 0.9 0.825   0.525 0.9 0.75   0.6 0.9 0.75   0.6 0.9 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.975 -1.05   0.45 1.2 -1.05   0.45 0.9 -1.05   0.675 0.9 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 -1.05   0.675 0.9 -0.75   0.675 0.975 -0.75   0.675 0.975 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.6 0.9 -0.75   0.6 1.05 -0.75   0.675 0.975 -0.75   0.675 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.6 1.05 -0.75   0.6 0.9 -0.75   0.6 0.9 -0.825   0.6 1.05 -0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.525 0.9 -0.825   0.525 1.125 -0.825   0.6 1.05 -0.825   0.6 0.9 -0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.525 1.125 -0.825   0.525 0.9 -0.825   0.525 0.9 -0.75   0.525 1.125 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.45 0.9 -0.75   0.45 1.2 -0.75   0.525 1.125 -0.75   0.525 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.45 0.9 -0.75   0.45 0.9 -1.05   0.45 1.2 -1.05   0.45 1.2 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.975 -0.75   0.45 1.2 -0.75   0.45 1.2 -1.05   0.675 0.975 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 1.05   0.45 0.9 1.05   0.45 1.2 1.05   0.675 0.975 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 0.75   0.675 0.9 1.05   0.675 0.975 1.05   0.675 0.975 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.9 0.75   0.675 0.975 0.75   0.6 1.05 0.75   0.6 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.6 1.05 0.825   0.6 0.9 0.825   0.6 0.9 0.75   0.6 1.05 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.6 0.9 0.825   0.6 1.05 0.825   0.525 1.125 0.825   0.525 0.9 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.525 1.125 0.75   0.525 0.9 0.75   0.525 0.9 0.825   0.525 1.125 0.825 LAYER novargunpod
+QUAD ld_dark_gray 0.525 0.9 0.75   0.525 1.125 0.75   0.45 1.2 0.75   0.45 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.45 0.9 1.05   0.45 0.9 0.75   0.45 1.2 0.75   0.45 1.2 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.45 1.2 0.75   0.675 0.975 0.75   0.675 0.975 1.05   0.45 1.2 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.975 -0.675   0.675 0.9 -0.675   0.675 0.9 0.675   0.675 0.975 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.9 -0.675   0.075 1.1438 -0.675   0.075 1.1438 0.675   0.075 0.9 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.675 0.975 -0.675   0.075 0.975 -0.675   0.075 0.9 -0.675   0.675 0.9 -0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.975 -0.675   0.675 0.975 -0.675   0.5063 1.1438 -0.675   0.075 1.1438 -0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.075 0.975 0.675   0.675 0.975 0.675   0.675 0.9 0.675   0.075 0.9 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.1438 0.675   0.5063 1.1438 0.675   0.675 0.975 0.675   0.075 0.975 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.5063 1.1438 -0.675   0.675 0.975 -0.675   0.675 0.975 0.675   0.5063 1.1438 0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.5063 1.1438 -0.675   0.5063 1.1438 0.675   0.075 1.1438 0.675   0.075 1.1438 -0.675 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 -0.75   0.375 1.05 -0.75   0.375 1.05 -1.125   0.375 0.9 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 1.05 -0.75   0.375 1.05 -0.75   0.375 0.9 -0.75   0 0.9 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 1.05 -1.125   0.375 1.05 -1.125   0.375 1.05 -1.05   0.075 1.05 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 -0.75   0 1.05 -0.75   0 1.05 -1.125   0.075 1.05 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 -1.05   0.375 1.05 -1.05   0.375 1.1438 -1.05   0.075 1.1438 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 -0.75   0.075 1.05 -1.05   0.075 1.1438 -1.05   0.075 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.15 1.05 -0.75   0.075 1.05 -0.75   0.075 1.1438 -0.75   0.15 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 -0.75   0.225 1.05 -0.75   0.225 1.1438 -0.75   0.375 1.1438 -0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 -0.9   0.375 1.05 -0.75   0.375 1.1438 -0.75   0.375 1.1438 -0.9 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 -1.05   0.375 1.05 -0.975   0.375 1.1438 -0.975   0.375 1.1438 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.1438 -0.75   0.075 1.1438 -0.75   0.075 1.1438 -1.05   0.375 1.1438 -1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 1.125   0.375 1.05 0.75   0.375 0.9 0.75   0.375 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.375 0.9 0.75   0.375 1.05 0.75   0 1.05 0.75   0 0.9 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 1.05   0.375 1.05 1.05   0.375 1.05 1.125   0 1.05 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 1.05   0 1.05 1.125   0 1.05 0.75   0.075 1.05 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 1.05   0.075 1.05 1.05   0.075 1.1438 1.05   0.375 1.1438 1.05 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.1438 0.75   0.075 1.1438 1.05   0.075 1.05 1.05   0.075 1.05 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.075 1.05 0.75   0.15 1.05 0.75   0.15 1.1438 0.75   0.075 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.225 1.05 0.75   0.375 1.05 0.75   0.375 1.1438 0.75   0.225 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 0.75   0.375 1.05 0.9   0.375 1.1438 0.9   0.375 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.05 0.975   0.375 1.05 1.05   0.375 1.1438 1.05   0.375 1.1438 0.975 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.1438 1.05   0.075 1.1438 1.05   0.075 1.1438 0.75   0.375 1.1438 0.75 LAYER novargunpod
+QUAD ld_dark_gray 0 1.2 -1.125   0.375 1.2 -1.125   0.375 1.05 -1.125   0 1.05 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 1.125   0.75 0.975 1.125   0.375 1.35 1.125   0.375 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.2 1.125   0 1.2 1.125   0 1.05 1.125   0.375 1.05 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.75 0.9 -1.125   0.75 0.975 -1.125   0.75 0.975 1.125   0.75 0.9 1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.35 1.125   0.75 0.975 1.125   0.75 0.975 -1.125   0.375 1.35 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0.375 1.2 1.125   0.375 1.35 1.125   0.375 1.35 -1.125   0.375 1.2 -1.125 LAYER novargunpod
+QUAD ld_dark_gray 0 1.2 1.125   0.375 1.2 1.125   0.375 1.2 -1.125   0 1.2 -1.125 LAYER novargunpod
+
