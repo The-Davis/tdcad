@@ -1,0 +1,95 @@
+﻿# ============================================================================
+# AS7-D ATLAS ASSAULT BATTLEMECH — MODERNIZED UPPER RIGHT ARM (URArm)
+# Origin (0,0,0) = Shoulder Arm Mount | Elbow Pivot = (-0.0537, -3.065, 0)
+# ============================================================================
+UNIT meters
+
+MAT aa_arm COLOR #FAF7F2 ROUGH 0.44 METAL 0.55 TEXTURE "textures/atlas_arm_armor.png"
+MAT aa_khaki COLOR #FAF7F2 ROUGH 0.44 METAL 0.54 TEXTURE "textures/atlas_armor_khaki.png"
+MAT aa_umber COLOR #F5F2ED ROUGH 0.5 METAL 0.5 TEXTURE "textures/atlas_armor_umber.png"
+MAT aa_slate COLOR #F5F7FC ROUGH 0.4 METAL 0.68 TEXTURE "textures/atlas_armor_slate.png"
+MAT aa_gear COLOR #F5F5FA ROUGH 0.34 METAL 0.84 TEXTURE "textures/atlas_mech_gear_steel.png"
+MAT aa_louver COLOR #F5F5FA ROUGH 0.42 METAL 0.72 TEXTURE "textures/atlas_shin_louver.png"
+MAT aa_steel COLOR #6B707A ROUGH 0.28 METAL 0.88
+MAT aa_iron COLOR #2E3036 ROUGH 0.46 METAL 0.8
+MAT aa_chrome COLOR #DBE0EB ROUGH 0.12 METAL 0.96
+MAT aa_bronze COLOR #A87A45 ROUGH 0.28 METAL 0.88
+MAT aa_hose COLOR #242429 ROUGH 0.72
+LAYER atlas_urarm_armor
+LAYER atlas_urarm_mech
+LAYER atlas_urarm_elbow
+BEGIN SUBMODEL atlas_elbow_rotor
+  CYL aa_gear POS 0 0 0 RAD 0.56 LEN 1.62 SEG 24 ROT 0 0 90 LAYER atlas_urarm_elbow
+  CYL aa_iron POS 0 0 0 RAD 0.46 LEN 1.72 SEG 24 ROT 0 0 90 LAYER atlas_urarm_elbow
+  CYL aa_bronze POS 0 0 0 RAD 0.34 LEN 1.82 ROT 0 0 90 LAYER atlas_urarm_elbow
+  CYL aa_steel POS 0 0 0 RAD 0.2 LEN 1.92 SEG 14 ROT 0 0 90 LAYER atlas_urarm_elbow
+  CYL aa_chrome POS 0 0 0 RAD 0.09 LEN 1.98 SEG 6 ROT 0 0 90 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 0 0.57 SIZE 0.18 0.075 0.095 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 0 0.57 SIZE 0.18 0.075 0.095 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 0.285 0.4936 SIZE 0.18 0.075 0.095 ROT 30 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 0.285 0.4936 SIZE 0.18 0.075 0.095 ROT 30 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 0.4936 0.285 SIZE 0.18 0.075 0.095 ROT 60 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 0.4936 0.285 SIZE 0.18 0.075 0.095 ROT 60 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 0.57 0 SIZE 0.18 0.075 0.095 ROT 90 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 0.57 0 SIZE 0.18 0.075 0.095 ROT 90 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 0.4936 -0.285 SIZE 0.18 0.075 0.095 ROT 120 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 0.4936 -0.285 SIZE 0.18 0.075 0.095 ROT 120 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 0.285 -0.4936 SIZE 0.18 0.075 0.095 ROT 150 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 0.285 -0.4936 SIZE 0.18 0.075 0.095 ROT 150 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 0 -0.57 SIZE 0.18 0.075 0.095 ROT 180 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 0 -0.57 SIZE 0.18 0.075 0.095 ROT 180 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 -0.285 -0.4936 SIZE 0.18 0.075 0.095 ROT 210 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 -0.285 -0.4936 SIZE 0.18 0.075 0.095 ROT 210 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 -0.4936 -0.285 SIZE 0.18 0.075 0.095 ROT 240 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 -0.4936 -0.285 SIZE 0.18 0.075 0.095 ROT 240 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 -0.57 0 SIZE 0.18 0.075 0.095 ROT 270 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 -0.57 0 SIZE 0.18 0.075 0.095 ROT 270 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS -0.72 -0.4936 0.285 SIZE 0.18 0.075 0.095 ROT 300 0 0 LAYER atlas_urarm_elbow
+  BOX aa_steel POS 0.72 -0.4936 0.285 SIZE 0.18 0.075 0.095 ROT 300 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS -0.72 -0.285 0.4936 SIZE 0.18 0.075 0.095 ROT 330 0 0 LAYER atlas_urarm_elbow
+  BOX aa_bronze POS 0.72 -0.285 0.4936 SIZE 0.18 0.075 0.095 ROT 330 0 0 LAYER atlas_urarm_elbow
+END SUBMODEL
+REF #atlas_elbow_rotor POS -0.0537 -3.065 0 LAYER atlas_urarm_elbow
+CYL aa_steel POS 0 0 0 RAD 0.34 LEN 1.18 SEG 18 ROT 90 0 0 LAYER atlas_urarm_mech
+CYL aa_bronze POS 0 0 0 RAD 0.24 LEN 1.28 SEG 16 ROT 90 0 0 LAYER atlas_urarm_mech
+BOX aa_iron POS 0 -0.22 0 SIZE 1.12 0.54 1.04 LAYER atlas_urarm_mech
+BOX aa_slate POS 0 -0.22 0 SIZE 1.22 0.22 0.86 LAYER atlas_urarm_mech
+CYL aa_gear POS 0 -0.58 0 RAD 0.68 LEN 0.24 SEG 24 LAYER atlas_urarm_mech
+CYL aa_bronze POS 0 -0.72 0 RAD 0.62 LEN 0.12 SEG 24 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0.63 -0.58 0 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0.5456 -0.58 0.315 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0.315 -0.58 0.5456 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0 -0.58 0.63 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.315 -0.58 0.5456 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.5456 -0.58 0.315 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.63 -0.58 0 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.5456 -0.58 -0.315 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.315 -0.58 -0.5456 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0 -0.58 -0.63 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0.315 -0.58 -0.5456 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+CYL aa_chrome POS 0.5456 -0.58 -0.315 RAD 0.032 LEN 0.28 SEG 6 LAYER atlas_urarm_mech
+BOX aa_iron POS -0.0269 -1.78 0 SIZE 1.14 2.08 1.18 LAYER atlas_urarm_mech
+BOX aa_steel POS -0.0269 -1.78 0 SIZE 1.24 0.22 1.28 LAYER atlas_urarm_mech
+BOX aa_arm POS -0.7469 -1.58 0 SIZE 0.32 1.66 1.46 ROT 0 0 5 LAYER atlas_urarm_armor
+BOX aa_umber POS -0.9069 -1.36 0 SIZE 0.16 1.02 1.04 ROT 0 0 5 LAYER atlas_urarm_armor
+BOX aa_louver POS -0.9869 -1.36 0 SIZE 0.06 0.74 0.76 ROT 0 0 5 LAYER atlas_urarm_mech
+BOX aa_umber POS 0.6532 -1.62 0 SIZE 0.26 1.54 1.28 ROT 0 0 -6 LAYER atlas_urarm_armor
+BOX aa_umber POS -0.0269 -1.42 -0.72 SIZE 1.28 1.26 0.24 ROT 8 0 0 LAYER atlas_urarm_armor
+BOX aa_slate POS -0.0269 -1.42 -0.85 SIZE 0.66 1.04 0.09 ROT 8 0 0 LAYER atlas_urarm_armor
+CYL aa_gear POS -0.4927 -1.3384 -0.5905 RAD 0.088 LEN 1.0455 SEG 14 ROT 172.5815 -42.8288 0 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.5386 -1.8568 -0.541 RAD 0.1038 LEN 0.09 SEG 14 ROT 172.5815 -42.8288 0 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.57 -2.2115 -0.5071 RAD 0.052 LEN 0.9954 SEG 12 ROT 172.5815 -42.8288 0 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.4469 -0.82 -0.64 RAD 0.095 LEN 0.176 SEG 10 ROT 0 0 90 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.6137 -2.705 -0.46 RAD 0.0827 LEN 0.1584 SEG 10 ROT 0 0 90 LAYER atlas_urarm_mech
+BOX aa_arm POS -0.0269 -1.42 0.72 SIZE 1.28 1.26 0.24 ROT -8 0 0 LAYER atlas_urarm_armor
+BOX aa_slate POS -0.0269 -1.42 0.85 SIZE 0.66 1.04 0.09 ROT -8 0 0 LAYER atlas_urarm_armor
+CYL aa_gear POS -0.4927 -1.3384 0.5905 RAD 0.088 LEN 1.0455 SEG 14 ROT 172.5815 -137.1712 0 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.5386 -1.8568 0.541 RAD 0.1038 LEN 0.09 SEG 14 ROT 172.5815 -137.1712 0 LAYER atlas_urarm_mech
+CYL aa_chrome POS -0.57 -2.2115 0.5071 RAD 0.052 LEN 0.9954 SEG 12 ROT 172.5815 -137.1712 0 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.4469 -0.82 0.64 RAD 0.095 LEN 0.176 SEG 10 ROT 0 0 90 LAYER atlas_urarm_mech
+CYL aa_bronze POS -0.6137 -2.705 0.46 RAD 0.0827 LEN 0.1584 SEG 10 ROT 0 0 90 LAYER atlas_urarm_mech
+BOX aa_slate POS -0.6937 -2.545 -0.02 SIZE 0.24 1.06 0.86 LAYER atlas_urarm_elbow
+BOX aa_slate POS 0.5863 -2.545 -0.02 SIZE 0.24 1.06 0.86 LAYER atlas_urarm_elbow
+BOX aa_umber POS -0.0537 -2.705 -0.68 SIZE 1.42 0.88 0.28 ROT 18 0 0 LAYER atlas_urarm_armor
+PT upper_arm_shoulder_pivot 0 0 0 LAYER atlas_urarm_mech
+PT elbow_pitch_pivot -0.0537 -3.065 0 LAYER atlas_urarm_elbow
