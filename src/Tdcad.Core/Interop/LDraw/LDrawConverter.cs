@@ -20,6 +20,8 @@ public sealed class LDrawImportOptions
     public bool KeepLayerPerSubmodel { get; set; } = true;    // Assigns each .ldr submodel to its own toggleable LAYER
     public bool PreserveSubmodelBlocks { get; set; } = false; // Packages each .ldr submodel into BEGIN SUBMODEL / END SUBMODEL
     public bool PreserveExternalSubmodelRefs { get; set; } = false; // Emits REF <child>.tdcad instead of inlining child .ldr submodels!
+    public bool HollowInterior { get; set; } = false;         // Culls completely occluded interior faces/boxes via multi-view exterior visibility
+    public int HollowResolution { get; set; } = 1024;         // Per-view orthographic z-buffer resolution for HollowInterior
     public int MaxRecursionDepth { get; set; } = 24;
     public Dictionary<string, string> PartSubstitutions { get; } = new(StringComparer.OrdinalIgnoreCase);
     public HashSet<string> ExcludedSubmodels { get; } = new(StringComparer.OrdinalIgnoreCase);
@@ -46,7 +48,8 @@ public sealed record LDrawConversionReport(
     List<string> MissingParts,
     List<string> UsedLibraryFiles,
     List<LDrawPartReferenceInfo> PartInstances,
-    BBox BoundsMeters);
+    BBox BoundsMeters,
+    int HollowedFacesRemoved = 0);
 
 public sealed record LDrawLibraryBatchReport(
     int PrimitivesConverted,
@@ -170,6 +173,7 @@ public static class LDrawConverter
         var usedLibFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var missingParts = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var usedColorCodes = new HashSet<int>();
+        var lineColorCodes = new HashSet<int>();
         var partInstances = new List<LDrawPartReferenceInfo>();
         var submodelLayers = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
@@ -535,6 +539,7 @@ public static class LDrawConverter
                 {
                     int cCode = ParseColorCode(tok[1], inheritedColor);
                     usedColorCodes.Add(cCode);
+                    lineColorCodes.Add(cCode);
                     Vec3 p1 = ToTdcad(xform.Transform(new Vec3(ParseD(tok[2]), ParseD(tok[3]), ParseD(tok[4]))), options.LduToMeters);
                     Vec3 p2 = ToTdcad(xform.Transform(new Vec3(ParseD(tok[5]), ParseD(tok[6]), ParseD(tok[7]))), options.LduToMeters);
                     emittedLines.Add(new LineElement { Material = colorTable.Resolve(cCode).Name, Layer = activeLayer, P1 = p1, P2 = p2 });
@@ -608,11 +613,46 @@ public static class LDrawConverter
             bounds = shifted;
         }
 
+        // Optional multi-view exterior visibility culling (hollows out buried interior bricks/Technic frames!)
+        int hollowedRemoved = 0;
+        if (options.HollowInterior && bounds.IsValid && (emittedFaces.Count > 0 || emittedBoxes.Count > 0))
+        {
+            (emittedFaces, emittedBoxes, hollowedRemoved) = HollowInteriorGeometry(
+                emittedFaces, emittedBoxes, bounds, colorTable, options.HollowResolution);
+
+            // Prune layers and materials that belonged exclusively to culled interior geometry
+            var activeLayers = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { rootLayer };
+            foreach (var bx in emittedBoxes) activeLayers.Add(bx.Layer);
+            foreach (var f in emittedFaces) activeLayers.Add(f.Layer);
+            foreach (var ln in emittedLines) activeLayers.Add(ln.Layer);
+            foreach (var r in emittedRefs) activeLayers.Add(r.Layer);
+            submodelLayers.IntersectWith(activeLayers);
+
+            usedColorCodes.Clear();
+            foreach (int lc in lineColorCodes) usedColorCodes.Add(lc);
+            foreach (var bx in emittedBoxes) usedColorCodes.Add(bx.ColorCode);
+            foreach (var f in emittedFaces) usedColorCodes.Add(f.ColorCode);
+
+            var updatedBounds = BBox.Empty;
+            foreach (var bx in emittedBoxes)
+            {
+                updatedBounds.Expand(bx.Min); updatedBounds.Expand(bx.Max);
+            }
+            foreach (var f in emittedFaces)
+            {
+                updatedBounds.Expand(f.P1); updatedBounds.Expand(f.P2); updatedBounds.Expand(f.P3);
+                if (f.IsQuad) updatedBounds.Expand(f.P4);
+            }
+            if (updatedBounds.IsValid)
+                bounds = updatedBounds;
+        }
+
         // Assemble clean TDCAD elements & source
         var allElements = new List<TdcadElement>();
         var sb = new StringBuilder();
         sb.AppendLine($"# Imported from LDraw: {Path.GetFileName(fullModelPath)}");
-        sb.AppendLine($"# Scale: {options.LduToMeters.ToString("0.#####", CultureInfo.InvariantCulture)} m/LDU | StripStuds={options.StripLegoStuds} | WeldInternalFaces={options.WeldInternalFaces}");
+        string hollowTag = options.HollowInterior ? $" | HollowInterior={options.HollowInterior}" : string.Empty;
+        sb.AppendLine($"# Scale: {options.LduToMeters.ToString("0.#####", CultureInfo.InvariantCulture)} m/LDU | StripStuds={options.StripLegoStuds} | WeldInternalFaces={options.WeldInternalFaces}{hollowTag}");
         if (missingParts.Count > 0)
             sb.AppendLine($"# Missing LDraw parts ({missingParts.Count}): {string.Join(", ", missingParts.OrderBy(x => x))}");
         sb.AppendLine("UNIT meters");
@@ -727,7 +767,8 @@ public static class LDrawConverter
             MissingParts: missingParts.OrderBy(x => x).ToList(),
             UsedLibraryFiles: usedLibFiles.OrderBy(x => x).ToList(),
             PartInstances: partInstances,
-            BoundsMeters: bounds);
+            BoundsMeters: bounds,
+            HollowedFacesRemoved: hollowedRemoved);
 
         return (sb.ToString(), allElements, report);
     }
@@ -846,6 +887,8 @@ public static class LDrawConverter
             KeepLayerPerSubmodel = baseOptions.KeepLayerPerSubmodel,
             PreserveSubmodelBlocks = false,
             PreserveExternalSubmodelRefs = true,
+            HollowInterior = baseOptions.HollowInterior,
+            HollowResolution = baseOptions.HollowResolution,
             MaxRecursionDepth = baseOptions.MaxRecursionDepth
         };
         foreach (var kv in baseOptions.PartSubstitutions) opts.PartSubstitutions[kv.Key] = kv.Value;
@@ -1085,6 +1128,359 @@ public static class LDrawConverter
 
     private static Vec3 ComputeFaceNormal(EmittedFace f) =>
         Vec3.Cross(f.P2 - f.P1, f.P3 - f.P1).Normalized();
+
+    // Standard LDraw transparent color codes (excludes them from depth occlusion when LDConfig.ldr is absent)
+    private static readonly HashSet<int> StandardTransparentLDrawColors =
+    [
+        33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47,
+        52, 54, 57, 231, 234, 284, 285, 293, 294, 295, 297
+    ];
+
+    private readonly struct HollowTri(
+        float x0, float y0, float z0,
+        float x1, float y1, float z1,
+        float x2, float y2, float z2,
+        int ownerIndex,
+        bool isOpaqueOccluder)
+    {
+        public readonly float X0 = x0, Y0 = y0, Z0 = z0;
+        public readonly float X1 = x1, Y1 = y1, Z1 = z1;
+        public readonly float X2 = x2, Y2 = y2, Z2 = z2;
+        public readonly int OwnerIndex = ownerIndex;
+        public readonly bool IsOpaqueOccluder = isOpaqueOccluder;
+    }
+
+    private sealed class HollowThreadScratch(int res, int ownerCount)
+    {
+        public readonly float[] ZBuffer = new float[res * res];
+        public readonly byte[] Visible = new byte[ownerCount];
+    }
+
+    /// <summary>
+    /// Hollows out completely occluded interior faces and boxes by rasterizing two-sided opaque
+    /// depth buffers from 66 uniformly distributed exterior orthographic directions and retaining
+    /// any face or box visible from at least one direction.
+    /// </summary>
+    private static (List<EmittedFace> KeptFaces, List<JoinedBox> KeptBoxes, int Removed) HollowInteriorGeometry(
+        List<EmittedFace> faces,
+        List<JoinedBox> boxes,
+        BBox bounds,
+        LDrawColorTable colorTable,
+        int resolution)
+    {
+        int faceCount = faces.Count;
+        int ownerCount = faceCount + boxes.Count;
+        if (ownerCount == 0)
+            return (faces, boxes, 0);
+
+        bool IsOpaqueOccluder(int colorCode) =>
+            !StandardTransparentLDrawColors.Contains(colorCode) &&
+            colorTable.Resolve(colorCode).Alpha >= 0.95f;
+
+        var triList = new List<HollowTri>(faceCount * 2 + boxes.Count * 12);
+
+        static void AddTri(List<HollowTri> list, Vec3 a, Vec3 b, Vec3 c, int owner, bool occluder) =>
+            list.Add(new HollowTri(
+                (float)a.X, (float)a.Y, (float)a.Z,
+                (float)b.X, (float)b.Y, (float)b.Z,
+                (float)c.X, (float)c.Y, (float)c.Z,
+                owner, occluder));
+
+        for (int i = 0; i < faceCount; i++)
+        {
+            var f = faces[i];
+            bool occ = IsOpaqueOccluder(f.ColorCode);
+            AddTri(triList, f.P1, f.P2, f.P3, i, occ);
+            if (f.IsQuad)
+                AddTri(triList, f.P1, f.P3, f.P4, i, occ);
+        }
+
+        for (int b = 0; b < boxes.Count; b++)
+        {
+            var bx = boxes[b];
+            bool occ = IsOpaqueOccluder(bx.ColorCode);
+            int owner = faceCount + b;
+            Vec3 min = bx.Min, max = bx.Max;
+            Vec3 v000 = new(min.X, min.Y, min.Z);
+            Vec3 v100 = new(max.X, min.Y, min.Z);
+            Vec3 v110 = new(max.X, max.Y, min.Z);
+            Vec3 v010 = new(min.X, max.Y, min.Z);
+            Vec3 v001 = new(min.X, min.Y, max.Z);
+            Vec3 v101 = new(max.X, min.Y, max.Z);
+            Vec3 v111 = new(max.X, max.Y, max.Z);
+            Vec3 v011 = new(min.X, max.Y, max.Z);
+
+            // -Z, +Z, -Y, +Y, -X, +X
+            AddTri(triList, v000, v010, v110, owner, occ); AddTri(triList, v000, v110, v100, owner, occ);
+            AddTri(triList, v001, v101, v111, owner, occ); AddTri(triList, v001, v111, v011, owner, occ);
+            AddTri(triList, v000, v100, v101, owner, occ); AddTri(triList, v000, v101, v001, owner, occ);
+            AddTri(triList, v010, v011, v111, owner, occ); AddTri(triList, v010, v111, v110, owner, occ);
+            AddTri(triList, v000, v001, v011, owner, occ); AddTri(triList, v000, v011, v010, owner, occ);
+            AddTri(triList, v100, v110, v111, owner, occ); AddTri(triList, v100, v111, v101, owner, occ);
+        }
+
+        var tris = triList.ToArray();
+        var viewDirs = BuildHollowViewDirections();
+        int res = System.Math.Clamp(resolution, 256, 2048);
+        float depthBias = (float)System.Math.Clamp(bounds.Size.Length * 0.0005, 0.005, 0.04);
+
+        // Precompute the 8 bounding-box corners as floats
+        Vec3 bMin = bounds.Min, bMax = bounds.Max;
+        var corners = new (float X, float Y, float Z)[8];
+        for (int c = 0; c < 8; c++)
+        {
+            corners[c] = (
+                (float)((c & 1) == 0 ? bMin.X : bMax.X),
+                (float)((c & 2) == 0 ? bMin.Y : bMax.Y),
+                (float)((c & 4) == 0 ? bMin.Z : bMax.Z));
+        }
+
+        var globalVisible = new byte[ownerCount];
+        object mergeLock = new();
+
+        Parallel.For(
+            0,
+            viewDirs.Count,
+            () => new HollowThreadScratch(res, ownerCount),
+            (vIdx, _, scratch) =>
+            {
+                Vec3 dir = viewDirs[vIdx];
+                Vec3 refUp = System.Math.Abs(dir.Y) < 0.9 ? new Vec3(0, 1, 0) : new Vec3(1, 0, 0);
+                Vec3 right = Vec3.Cross(refUp, dir).Normalized();
+                Vec3 up = Vec3.Cross(dir, right).Normalized();
+
+                float rx = (float)right.X, ry = (float)right.Y, rz = (float)right.Z;
+                float ux = (float)up.X, uy = (float)up.Y, uz = (float)up.Z;
+                float dx = (float)dir.X, dy = (float)dir.Y, dz = (float)dir.Z;
+
+                float minU = float.PositiveInfinity, maxU = float.NegativeInfinity;
+                float minV = float.PositiveInfinity, maxV = float.NegativeInfinity;
+                for (int c = 0; c < 8; c++)
+                {
+                    var (cx, cy, cz) = corners[c];
+                    float cu = cx * rx + cy * ry + cz * rz;
+                    float cv = cx * ux + cy * uy + cz * uz;
+                    if (cu < minU) minU = cu;
+                    if (cu > maxU) maxU = cu;
+                    if (cv < minV) minV = cv;
+                    if (cv > maxV) maxV = cv;
+                }
+
+                float scaleU = (res - 5f) / MathF.Max(maxU - minU, 1e-5f);
+                float scaleV = (res - 5f) / MathF.Max(maxV - minV, 1e-5f);
+
+                float[] zBuf = scratch.ZBuffer;
+                byte[] vis = scratch.Visible;
+                Array.Fill(zBuf, float.PositiveInfinity);
+
+                // Pass A: Two-sided opaque depth pre-pass
+                for (int t = 0; t < tris.Length; t++)
+                {
+                    ref readonly var tri = ref tris[t];
+                    if (!tri.IsOpaqueOccluder) continue;
+
+                    float x0 = 2f + ((tri.X0 * rx + tri.Y0 * ry + tri.Z0 * rz) - minU) * scaleU;
+                    float y0 = 2f + ((tri.X0 * ux + tri.Y0 * uy + tri.Z0 * uz) - minV) * scaleV;
+                    float z0 = -(tri.X0 * dx + tri.Y0 * dy + tri.Z0 * dz);
+
+                    float x1 = 2f + ((tri.X1 * rx + tri.Y1 * ry + tri.Z1 * rz) - minU) * scaleU;
+                    float y1 = 2f + ((tri.X1 * ux + tri.Y1 * uy + tri.Z1 * uz) - minV) * scaleV;
+                    float z1 = -(tri.X1 * dx + tri.Y1 * dy + tri.Z1 * dz);
+
+                    float x2 = 2f + ((tri.X2 * rx + tri.Y2 * ry + tri.Z2 * rz) - minU) * scaleU;
+                    float y2 = 2f + ((tri.X2 * ux + tri.Y2 * uy + tri.Z2 * uz) - minV) * scaleV;
+                    float z2 = -(tri.X2 * dx + tri.Y2 * dy + tri.Z2 * dz);
+
+                    float area = (x1 - x0) * (y2 - y0) - (y1 - y0) * (x2 - x0);
+                    if (MathF.Abs(area) < 1e-5f) continue;
+                    float invArea = 1f / area;
+
+                    float tMinX = MathF.Min(x0, MathF.Min(x1, x2));
+                    float tMaxX = MathF.Max(x0, MathF.Max(x1, x2));
+                    float tMinY = MathF.Min(y0, MathF.Min(y1, y2));
+                    float tMaxY = MathF.Max(y0, MathF.Max(y1, y2));
+
+                    int ix0 = System.Math.Clamp((int)MathF.Ceiling(tMinX - 0.5f), 0, res - 1);
+                    int ix1 = System.Math.Clamp((int)MathF.Floor(tMaxX - 0.5f), 0, res - 1);
+                    int iy0 = System.Math.Clamp((int)MathF.Ceiling(tMinY - 0.5f), 0, res - 1);
+                    int iy1 = System.Math.Clamp((int)MathF.Floor(tMaxY - 0.5f), 0, res - 1);
+
+                    for (int py = iy0; py <= iy1; py++)
+                    {
+                        float sy = py + 0.5f;
+                        int rowOffset = py * res;
+                        for (int px = ix0; px <= ix1; px++)
+                        {
+                            float sx = px + 0.5f;
+                            float w0 = ((x1 - sx) * (y2 - sy) - (y1 - sy) * (x2 - sx)) * invArea;
+                            if (w0 < -1e-4f) continue;
+                            float w1 = ((x2 - sx) * (y0 - sy) - (y2 - sy) * (x0 - sx)) * invArea;
+                            if (w1 < -1e-4f) continue;
+                            float w2 = 1f - w0 - w1;
+                            if (w2 < -1e-4f) continue;
+
+                            float z = w0 * z0 + w1 * z1 + w2 * z2;
+                            int idx = rowOffset + px;
+                            if (z < zBuf[idx]) zBuf[idx] = z;
+                        }
+                    }
+                }
+
+                // Pass B: Conservative visibility test against opaque z-buffer
+                for (int t = 0; t < tris.Length; t++)
+                {
+                    ref readonly var tri = ref tris[t];
+                    if (vis[tri.OwnerIndex] != 0) continue;
+
+                    float x0 = 2f + ((tri.X0 * rx + tri.Y0 * ry + tri.Z0 * rz) - minU) * scaleU;
+                    float y0 = 2f + ((tri.X0 * ux + tri.Y0 * uy + tri.Z0 * uz) - minV) * scaleV;
+                    float z0 = -(tri.X0 * dx + tri.Y0 * dy + tri.Z0 * dz);
+
+                    float x1 = 2f + ((tri.X1 * rx + tri.Y1 * ry + tri.Z1 * rz) - minU) * scaleU;
+                    float y1 = 2f + ((tri.X1 * ux + tri.Y1 * uy + tri.Z1 * uz) - minV) * scaleV;
+                    float z1 = -(tri.X1 * dx + tri.Y1 * dy + tri.Z1 * dz);
+
+                    float x2 = 2f + ((tri.X2 * rx + tri.Y2 * ry + tri.Z2 * rz) - minU) * scaleU;
+                    float y2 = 2f + ((tri.X2 * ux + tri.Y2 * uy + tri.Z2 * uz) - minV) * scaleV;
+                    float z2 = -(tri.X2 * dx + tri.Y2 * dy + tri.Z2 * dz);
+
+                    float area = (x1 - x0) * (y2 - y0) - (y1 - y0) * (x2 - x0);
+                    if (MathF.Abs(area) < 1e-5f) continue;
+                    float invArea = 1f / area;
+
+                    float tMinX = MathF.Min(x0, MathF.Min(x1, x2));
+                    float tMaxX = MathF.Max(x0, MathF.Max(x1, x2));
+                    float tMinY = MathF.Min(y0, MathF.Min(y1, y2));
+                    float tMaxY = MathF.Max(y0, MathF.Max(y1, y2));
+
+                    int ix0 = System.Math.Clamp((int)MathF.Ceiling(tMinX - 0.5f), 0, res - 1);
+                    int ix1 = System.Math.Clamp((int)MathF.Floor(tMaxX - 0.5f), 0, res - 1);
+                    int iy0 = System.Math.Clamp((int)MathF.Ceiling(tMinY - 0.5f), 0, res - 1);
+                    int iy1 = System.Math.Clamp((int)MathF.Floor(tMaxY - 0.5f), 0, res - 1);
+
+                    bool testedAnyPixel = false;
+                    bool isVis = false;
+
+                    for (int py = iy0; py <= iy1 && !isVis; py++)
+                    {
+                        float sy = py + 0.5f;
+                        int rowOffset = py * res;
+                        for (int px = ix0; px <= ix1; px++)
+                        {
+                            float sx = px + 0.5f;
+                            float w0 = ((x1 - sx) * (y2 - sy) - (y1 - sy) * (x2 - sx)) * invArea;
+                            if (w0 < -1e-4f) continue;
+                            float w1 = ((x2 - sx) * (y0 - sy) - (y2 - sy) * (x0 - sx)) * invArea;
+                            if (w1 < -1e-4f) continue;
+                            float w2 = 1f - w0 - w1;
+                            if (w2 < -1e-4f) continue;
+
+                            testedAnyPixel = true;
+                            float z = w0 * z0 + w1 * z1 + w2 * z2;
+                            if (z <= zBuf[rowOffset + px] + depthBias)
+                            {
+                                isVis = true;
+                                break;
+                            }
+                        }
+                    }
+
+                    // Sub-pixel triangles that fall between pixel centers: check centroid once
+                    if (!isVis && !testedAnyPixel)
+                    {
+                        float cx = (x0 + x1 + x2) / 3f;
+                        float cy = (y0 + y1 + y2) / 3f;
+                        float cz = (z0 + z1 + z2) / 3f;
+                        int cpx = System.Math.Clamp((int)cx, 0, res - 1);
+                        int cpy = System.Math.Clamp((int)cy, 0, res - 1);
+                        if (cz <= zBuf[cpy * res + cpx] + depthBias)
+                            isVis = true;
+                    }
+
+                    if (isVis)
+                        vis[tri.OwnerIndex] = 1;
+                }
+
+                return scratch;
+            },
+            scratch =>
+            {
+                lock (mergeLock)
+                {
+                    for (int i = 0; i < ownerCount; i++)
+                    {
+                        if (scratch.Visible[i] != 0)
+                            globalVisible[i] = 1;
+                    }
+                }
+            });
+
+        var keptFaces = new List<EmittedFace>();
+        for (int i = 0; i < faceCount; i++)
+        {
+            if (globalVisible[i] != 0)
+                keptFaces.Add(faces[i]);
+        }
+
+        var keptBoxes = new List<JoinedBox>();
+        for (int b = 0; b < boxes.Count; b++)
+        {
+            if (globalVisible[faceCount + b] != 0)
+                keptBoxes.Add(boxes[b]);
+        }
+
+        int removed = (faceCount - keptFaces.Count) + (boxes.Count - keptBoxes.Count) * 6;
+        return (keptFaces, keptBoxes, removed);
+    }
+
+    private static List<Vec3> BuildHollowViewDirections()
+    {
+        var dirs = new List<Vec3>(66);
+
+        void TryAdd(Vec3 v)
+        {
+            Vec3 n = v.Normalized();
+            foreach (var existing in dirs)
+            {
+                if (Vec3.Dot(existing, n) > 0.999)
+                    return;
+            }
+            dirs.Add(n);
+        }
+
+        // 6 cardinal axes
+        TryAdd(new Vec3(1, 0, 0)); TryAdd(new Vec3(-1, 0, 0));
+        TryAdd(new Vec3(0, 1, 0)); TryAdd(new Vec3(0, -1, 0));
+        TryAdd(new Vec3(0, 0, 1)); TryAdd(new Vec3(0, 0, -1));
+
+        // 12 edge diagonals
+        for (int s1 = -1; s1 <= 1; s1 += 2)
+        for (int s2 = -1; s2 <= 1; s2 += 2)
+        {
+            TryAdd(new Vec3(s1, s2, 0));
+            TryAdd(new Vec3(s1, 0, s2));
+            TryAdd(new Vec3(0, s1, s2));
+        }
+
+        // 8 cube corners
+        for (int sx = -1; sx <= 1; sx += 2)
+        for (int sy = -1; sy <= 1; sy += 2)
+        for (int sz = -1; sz <= 1; sz += 2)
+            TryAdd(new Vec3(sx, sy, sz));
+
+        // 40 Fibonacci sphere samples
+        const int fibCount = 40;
+        double goldenAngle = System.Math.PI * (3.0 - System.Math.Sqrt(5.0));
+        for (int k = 0; k < fibCount; k++)
+        {
+            double y = 1.0 - (2.0 * (k + 0.5) / fibCount);
+            double r = System.Math.Sqrt(System.Math.Max(0.0, 1.0 - y * y));
+            double theta = goldenAngle * k;
+            TryAdd(new Vec3(System.Math.Cos(theta) * r, y, System.Math.Sin(theta) * r));
+        }
+
+        return dirs;
+    }
 
     private static Dictionary<string, string[]> ParseMpdEmbeddedFiles(string path, out string[] rootLines)
     {

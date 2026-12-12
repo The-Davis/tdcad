@@ -2765,6 +2765,77 @@ public class LDrawInteropTests
         }
     }
 
+    [Fact]
+    public void LDrawConverter_HollowInterior_RemovesOccludedInnerGeometryWhilePreservingExteriorShell()
+    {
+        string tempDir = Path.Combine(Path.GetTempPath(), "tdcad_hollow_" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(tempDir);
+        try
+        {
+            string ldrPath = Path.Combine(tempDir, "hollow_test.ldr");
+            File.WriteAllText(ldrPath, """
+                0 Hollow Test Model
+                0 Outer opaque closed shell (-100..100 LDU, Light Bluish Gray 71)
+                4 71 -100 -100 -100  -100  100 -100   100  100 -100   100 -100 -100
+                4 71 -100 -100  100   100 -100  100   100  100  100  -100  100  100
+                4 71 -100 -100 -100   100 -100 -100   100 -100  100  -100 -100  100
+                4 71 -100  100 -100  -100  100  100   100  100  100   100  100 -100
+                4 71 -100 -100 -100  -100 -100  100  -100  100  100  -100  100 -100
+                4 71  100 -100 -100   100  100 -100   100  100  100   100 -100  100
+                0 Completely buried inner box (-40..40 LDU, Red 4)
+                4 4 -40 -40 -40  -40  40 -40   40  40 -40   40 -40 -40
+                4 4 -40 -40  40   40 -40  40   40  40  40  -40  40  40
+                4 4 -40 -40 -40   40 -40 -40   40 -40  40  -40 -40  40
+                4 4 -40  40 -40  -40  40  40   40  40  40   40  40 -40
+                4 4 -40 -40 -40  -40 -40  40  -40  40  40  -40  40 -40
+                4 4  40 -40 -40   40  40 -40   40  40  40   40 -40  40
+                0 External fin protruding outside shell (+100..+140 LDU, Dark Bluish Gray 72)
+                4 72 100 -20 -20  140 -20 0  140 20 0  100 20 -20
+                """);
+
+            string emptyLib = Path.Combine(tempDir, "ldraw");
+            Directory.CreateDirectory(emptyLib);
+
+            var fullOpts = new LDrawImportOptions
+            {
+                LDrawLibraryRoot = emptyLib,
+                LduToMeters = 0.01,
+                WeldInternalFaces = false,
+                HollowInterior = false
+            };
+            var (fullSrc, _, fullRep) = LDrawConverter.ConvertModelToTdcad(ldrPath, fullOpts);
+            Assert.Equal(13, fullRep.FinalFaces);
+            Assert.Contains("MAT ld_red", fullSrc);
+
+            var hollowOpts = new LDrawImportOptions
+            {
+                LDrawLibraryRoot = emptyLib,
+                LduToMeters = 0.01,
+                WeldInternalFaces = false,
+                HollowInterior = true,
+                HollowResolution = 512
+            };
+            var (hollowSrc, _, hollowRep) = LDrawConverter.ConvertModelToTdcad(ldrPath, hollowOpts);
+
+            Assert.True(hollowRep.HollowedFacesRemoved >= 6, $"Expected >= 6 hollowed faces removed, got {hollowRep.HollowedFacesRemoved}");
+            Assert.Equal(7, hollowRep.FinalFaces);
+            Assert.DoesNotContain("MAT ld_red", hollowSrc);
+            Assert.Contains("MAT ld_light_bluish_gray", hollowSrc);
+            Assert.Contains("MAT ld_dark_bluish_gray", hollowSrc);
+            Assert.InRange(hollowRep.BoundsMeters.Size.X, 2.39, 2.41);
+            Assert.InRange(hollowRep.BoundsMeters.Size.Y, 1.99, 2.01);
+            Assert.InRange(hollowRep.BoundsMeters.Size.Z, 1.99, 2.01);
+
+            var parsed = TdcadParser.Parse(hollowSrc, Path.Combine(tempDir, "hollow_test.tdcad"));
+            Assert.Empty(parsed.Diagnostics);
+        }
+        finally
+        {
+            if (Directory.Exists(tempDir))
+                Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
     private static string? FindWorkspaceRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

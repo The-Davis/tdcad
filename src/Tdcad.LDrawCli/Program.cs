@@ -43,7 +43,9 @@ var opts = new LDrawImportOptions
     PreserveSubmodelBlocks = HasFlag("--submodels"),
     PreserveExternalSubmodelRefs = HasFlag("--preserve-refs"),
     CenterModelOnOrigin = !HasFlag("--preserve-refs") && !HasFlag("--no-center"),
-    KeepLayerPerSubmodel = true
+    KeepLayerPerSubmodel = true,
+    HollowInterior = HasFlag("--hollow"),
+    HollowResolution = int.TryParse(GetArg("--hollow-res", "1024"), out int hr) ? Math.Clamp(hr, 256, 2048) : 1024
 };
 string? inlinePartsArg = GetArg("--inline-parts");
 if (!string.IsNullOrWhiteSpace(inlinePartsArg))
@@ -119,6 +121,8 @@ switch (command)
         Console.WriteLine($"  Submodels: {rep.SourceSubmodels} | Part Instances: {rep.SourcePartInstances} | Library Files Used: {rep.UsedLibraryFiles.Count}");
         Console.WriteLine($"  LEGO Studs/Cavities Stripped: {rep.StudsStripped}");
         Console.WriteLine($"  Faces: {rep.RawFacesEmitted} raw -> -{rep.InternalFacesWelded} internal welded -> {rep.FinalFaces} final");
+        if (rep.HollowedFacesRemoved > 0)
+            Console.WriteLine($"  Interior Hollowed: -{rep.HollowedFacesRemoved} occluded faces removed");
         Console.WriteLine($"  Bounds (m): {rep.BoundsMeters.Size.X:0.00} W x {rep.BoundsMeters.Size.Y:0.00} H x {rep.BoundsMeters.Size.Z:0.00} L");
         if (rep.MissingParts.Count > 0)
             Console.WriteLine($"  Missing Parts ({rep.MissingParts.Count}): {string.Join(", ", rep.MissingParts)}");
@@ -717,7 +721,7 @@ static void PrintHelp()
 
         Usage:
           dotnet run --project src/Tdcad.LDrawCli -- library [--ldraw ldraw] [--out ldraw_tdcad] [--pattern "*.dat"] [--for-model <path.ldr>] [--max N] [--scale 0.01] [--keep-studs]
-          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--preserve-refs] [--raw-materials]
+          dotnet run --project src/Tdcad.LDrawCli -- model --in <model.ldr> [--out <model.tdcad>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--submodels] [--preserve-refs] [--raw-materials] [--hollow]
           dotnet run --project src/Tdcad.LDrawCli -- folder --in <dir> [--out <dir>] [--ldraw ldraw] [--scale 0.10] [--keep-studs] [--no-weld] [--raw-materials]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-modernize [--in "Models\Starships\Avenger Class Battlecruiser\Avenger.ldr"] [--out "Models\Starships\Avenger Class Battlecruiser\Avenger_Modernized.tdcad"] [--ldraw ldraw] [--scale 0.10]
           dotnet run --project src/Tdcad.LDrawCli -- avenger-engine [--dir "Models\Starships\Avenger Class Battlecruiser"]
