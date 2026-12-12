@@ -1,0 +1,1042 @@
+﻿# Imported from LDraw: ThunderboltLRArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+
+LAYER thunderboltlargelaser
+LAYER thunderboltlrarm
+LAYER thunderboltrhand
+
+# --- Preserved External Sub-Model References (2) ---
+REF ThunderboltRHand.tdcad POS 2.4375 0.6 0.375 ROT -30 0 0 LAYER thunderboltrhand
+REF ThunderboltLargeLaser.tdcad POS 2.625 1.9875 0 ROT 0 90 0 LAYER thunderboltlargelaser
+
+# --- Sub-model / Layer: thunderboltlrarm (15 joined blocks, 1008 detail faces) ---
+BOX ld_light_gray POS 1.5 -0.225 -0.1875 SIZE 1.5 0.15 0.75 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 2.4375 -0.15 -0.1875 SIZE 0.375 0.3 0.75 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0.375 -0.225 0 SIZE 0.75 0.15 0.375 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0 0.075 0 SIZE 0.75 0.45 1.125 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 1.5 0.225 -0.75 SIZE 2.25 0.45 0.375 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 1.5 0.225 0.375 SIZE 2.25 0.45 0.375 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0 0.375 -0.1875 SIZE 0.75 0.15 1.5 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 1.125 0.6 -0.1875 SIZE 3 0.3 1.5 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0.75 0.825 -0.1875 SIZE 0.75 0.15 1.5 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0 0.825 -0.5625 SIZE 0.75 0.15 0.75 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 1.5 0.825 -0.5625 SIZE 0.75 0.15 0.75 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 0 0.825 0.375 SIZE 0.75 0.15 0.375 LAYER thunderboltlrarm
+BOX ld_dark_gray POS 1.5 0.825 0.375 SIZE 0.75 0.15 0.375 LAYER thunderboltlrarm
+BOX ld_red POS 0 0.825 0 SIZE 0.75 0.15 0.375 LAYER thunderboltlrarm
+BOX ld_red POS 1.5 0.825 0 SIZE 0.75 0.15 0.375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7125 -0.45 -0.4875   0.7875 -0.45 -0.4875   0.7875 -0.45 -0.3375   0.7125 -0.45 -0.3375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7875 -0.45 -0.4875   0.7875 -0.375 -0.4875   0.7875 -0.375 -0.3375   0.7875 -0.45 -0.3375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7125 -0.45 -0.3375   0.7125 -0.375 -0.3375   0.7125 -0.375 -0.4875   0.7125 -0.45 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7875 -0.45 0.1125   0.7125 -0.45 0.1125   0.7125 -0.45 -0.0375   0.7875 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7125 -0.45 0.1125   0.7125 -0.375 0.1125   0.7125 -0.375 -0.0375   0.7125 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.7875 -0.45 -0.0375   0.7875 -0.375 -0.0375   0.7875 -0.375 0.1125   0.7875 -0.45 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.45 -0.375 -0.4875   0.45 -0.45 -0.4875   1.05 -0.45 -0.4875   1.05 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.45 -0.375 0.1125   0.45 -0.45 0.1125   0.45 -0.45 -0.4875   0.45 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.05 -0.375 0.1125   1.05 -0.45 0.1125   0.45 -0.45 0.1125   0.45 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.05 -0.375 -0.4875   1.05 -0.45 -0.4875   1.05 -0.45 0.1125   1.05 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.45 -0.375 -0.4875   1.05 -0.375 -0.4875   1.05 -0.375 0.1125   0.45 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.45 -0.5625   1.05 -0.45 -0.4875   0.45 -0.45 -0.4875   0.375 -0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   0.45 -0.45 -0.4875   0.45 -0.45 0.1125   0.375 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.45 0.1875   0.45 -0.45 0.1125   1.05 -0.45 0.1125   1.125 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.45 0.1875   1.05 -0.45 0.1125   1.05 -0.45 -0.4875   1.125 -0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   0.375 0 -0.5625   0.375 0 -0.9375   0.375 -0.075 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.45 0.1875   0.375 -0.075 0.5625   0.375 0 0.5625   0.375 0 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 -0.9   1.0875 -0.3375 -0.6   1.0875 0 -0.6   1.0875 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 0.525   1.0875 0 0.525   1.0875 0 0.225   1.0875 -0.3375 0.225 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.4125 -0.0375 -0.9   0.4125 0 -0.9   0.4125 0 -0.6   0.4125 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.4125 -0.0375 0.525   0.4125 -0.3375 0.225   0.4125 0 0.225   0.4125 0 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.5625   0.375 -0.3 0.1875   1.125 -0.3 0.1875   1.125 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.5625   0.375 -0.45 -0.5625   0.375 -0.45 0.1875   0.375 -0.3 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.5625   1.125 -0.3 -0.5625   1.125 0 -0.5625   0.375 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 0.1875   0.375 0 0.1875   1.125 0 0.1875   1.125 -0.3 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.075 -0.9375   1.125 -0.45 -0.5625   0.375 -0.45 -0.5625   0.375 -0.075 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.075 -0.9375   0.375 -0.075 -0.9375   0.375 0 -0.9375   1.125 0 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.075 0.5625   0.375 -0.075 0.5625   0.375 -0.45 0.1875   1.125 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.075 0.5625   1.125 0 0.5625   0.375 0 0.5625   0.375 -0.075 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 -0.9   0.4125 -0.0375 -0.9   0.4125 -0.3375 -0.6   1.0875 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 -0.9   1.0875 0 -0.9   0.4125 0 -0.9   0.4125 -0.0375 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 0.525   1.0875 -0.3375 0.225   0.4125 -0.3375 0.225   0.4125 -0.0375 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.0875 -0.0375 0.525   0.4125 -0.0375 0.525   0.4125 0 0.525   1.0875 0 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.4125 0 -0.6   1.0875 0 -0.6   1.0875 -0.3375 -0.6   0.4125 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.4125 0 0.225   0.4125 -0.3375 0.225   1.0875 -0.3375 0.225   1.0875 0 0.225 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 -0.9375   0.375 0 -0.9375   0.4125 0 -0.9   1.0875 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0 -0.9375   0.375 0 -0.5625   0.4125 0 -0.6   0.4125 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0 -0.5625   1.125 0 -0.5625   1.0875 0 -0.6   0.4125 0 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 -0.5625   1.125 0 -0.9375   1.0875 0 -0.9   1.0875 0 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 0.5625   1.0875 0 0.525   0.4125 0 0.525   0.375 0 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0 0.5625   0.4125 0 0.525   0.4125 0 0.225   0.375 0 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0 0.1875   0.4125 0 0.225   1.0875 0 0.225   1.125 0 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 0.1875   1.0875 0 0.225   1.0875 0 0.525   1.125 0 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.9375   0.3 -0.3 -0.8625   0.075 -0.3 -0.8625   0 -0.3 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0 -0.3 -0.9375   0.075 -0.3 -0.8625   0.075 -0.3 -0.2625   0 -0.3 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0 -0.3 -0.1875   0.075 -0.3 -0.2625   0.675 -0.3 -0.2625   0.75 -0.3 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.75 -0.3 -0.1875   0.675 -0.3 -0.2625   0.675 -0.3 -0.4875   0.75 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.75 -0.3 -0.5625   0.675 -0.3 -0.4875   0.3 -0.3 -0.4875   0.375 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.5625   0.3 -0.3 -0.4875   0.3 -0.3 -0.8625   0.375 -0.3 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.675 -0.225 -0.2625   0.075 -0.225 -0.2625   0.3 -0.225 -0.4875   0.675 -0.225 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 -0.225 -0.8625   0.3 -0.225 -0.4875   0.075 -0.225 -0.2625   0.075 -0.225 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.75 -0.15 -0.5625   0.375 -0.15 -0.5625   0 -0.15 -0.1875   0.75 -0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.15 -0.5625   0.375 -0.15 -0.9375   0 -0.15 -0.9375   0 -0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.75 -0.3 -0.5625   0.75 -0.15 -0.5625   0.75 -0.15 -0.1875   0.75 -0.3 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.75 -0.3 -0.5625   0.375 -0.3 -0.5625   0.375 -0.15 -0.5625   0.75 -0.15 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.9375   0.375 -0.15 -0.9375   0.375 -0.15 -0.5625   0.375 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.9375   0 -0.3 -0.9375   0 -0.15 -0.9375   0.375 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0 -0.3 -0.1875   0 -0.15 -0.1875   0 -0.15 -0.9375   0 -0.3 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0 -0.3 -0.1875   0.75 -0.3 -0.1875   0.75 -0.15 -0.1875   0 -0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 -0.3 -0.8625   0.3 -0.3 -0.4875   0.3 -0.225 -0.4875   0.3 -0.225 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 -0.3 -0.8625   0.3 -0.225 -0.8625   0.075 -0.225 -0.8625   0.075 -0.3 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.675 -0.3 -0.4875   0.675 -0.3 -0.2625   0.675 -0.225 -0.2625   0.675 -0.225 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.675 -0.3 -0.4875   0.675 -0.225 -0.4875   0.3 -0.225 -0.4875   0.3 -0.3 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.075 -0.3 -0.2625   0.075 -0.3 -0.8625   0.075 -0.225 -0.8625   0.075 -0.225 -0.2625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.075 -0.3 -0.2625   0.075 -0.225 -0.2625   0.675 -0.225 -0.2625   0.675 -0.3 -0.2625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.9125 -0.45 -0.4875   1.9125 -0.45 -0.3375   1.8375 -0.45 -0.3375   1.8375 -0.45 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.8375 -0.45 -0.4875   1.8375 -0.45 -0.3375   1.8375 -0.375 -0.3375   1.8375 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.9125 -0.45 -0.3375   1.9125 -0.45 -0.4875   1.9125 -0.375 -0.4875   1.9125 -0.375 -0.3375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.9125 -0.45 0.1125   1.8375 -0.45 0.1125   1.8375 -0.45 -0.0375   1.9125 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.8375 -0.45 0.1125   1.8375 -0.375 0.1125   1.8375 -0.375 -0.0375   1.8375 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.9125 -0.45 -0.0375   1.9125 -0.375 -0.0375   1.9125 -0.375 0.1125   1.9125 -0.45 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2875 -0.45 -0.4875   2.2875 -0.45 -0.3375   2.2125 -0.45 -0.3375   2.2125 -0.45 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2125 -0.45 -0.4875   2.2125 -0.45 -0.3375   2.2125 -0.375 -0.3375   2.2125 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2875 -0.45 -0.3375   2.2875 -0.45 -0.4875   2.2875 -0.375 -0.4875   2.2875 -0.375 -0.3375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2875 -0.45 0.1125   2.2125 -0.45 0.1125   2.2125 -0.45 -0.0375   2.2875 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2125 -0.45 0.1125   2.2125 -0.375 0.1125   2.2125 -0.375 -0.0375   2.2125 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.2875 -0.45 -0.0375   2.2875 -0.375 -0.0375   2.2875 -0.375 0.1125   2.2875 -0.45 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.5375 -0.45 -0.4875   1.5375 -0.45 -0.3375   1.4625 -0.45 -0.3375   1.4625 -0.45 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.4625 -0.45 -0.4875   1.4625 -0.45 -0.3375   1.4625 -0.375 -0.3375   1.4625 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.5375 -0.45 -0.3375   1.5375 -0.45 -0.4875   1.5375 -0.375 -0.4875   1.5375 -0.375 -0.3375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.5375 -0.45 0.1125   1.4625 -0.45 0.1125   1.4625 -0.45 -0.0375   1.5375 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.4625 -0.45 0.1125   1.4625 -0.375 0.1125   1.4625 -0.375 -0.0375   1.4625 -0.45 -0.0375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.5375 -0.45 -0.0375   1.5375 -0.375 -0.0375   1.5375 -0.375 0.1125   1.5375 -0.45 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.2 -0.375 -0.4875   1.2 -0.45 -0.4875   2.55 -0.45 -0.4875   2.55 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.2 -0.375 0.1125   1.2 -0.45 0.1125   1.2 -0.45 -0.4875   1.2 -0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.55 -0.375 0.1125   2.55 -0.45 0.1125   1.2 -0.45 0.1125   1.2 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.55 -0.375 -0.4875   2.55 -0.45 -0.4875   2.55 -0.45 0.1125   2.55 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.2 -0.375 -0.4875   2.55 -0.375 -0.4875   2.55 -0.375 0.1125   1.2 -0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.45 -0.5625   2.55 -0.45 -0.4875   1.2 -0.45 -0.4875   1.125 -0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.45 -0.5625   1.2 -0.45 -0.4875   1.2 -0.45 0.1125   1.125 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.45 0.1875   1.2 -0.45 0.1125   2.55 -0.45 0.1125   2.625 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.45 0.1875   2.55 -0.45 0.1125   2.55 -0.45 -0.4875   2.625 -0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.45 -0.5625   2.625 -0.075 -0.9375   2.625 0 -0.9375   2.625 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.45 0.1875   2.625 0 0.1875   2.625 0 0.5625   2.625 -0.075 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 -0.9   2.5875 -0.3375 -0.6   2.5875 0 -0.6   2.5875 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 0.525   2.5875 0 0.525   2.5875 0 0.225   2.5875 -0.3375 0.225 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.1625 -0.0375 -0.9   1.1625 0 -0.9   1.1625 0 -0.6   1.1625 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.1625 -0.0375 0.525   1.1625 -0.3375 0.225   1.1625 0 0.225   1.1625 0 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.3 -0.5625   1.125 -0.3 0.1875   2.625 -0.3 0.1875   2.625 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.3 0.1875   2.625 -0.45 0.1875   2.625 -0.45 -0.5625   2.625 -0.3 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.3 -0.5625   2.625 -0.3 -0.5625   2.625 0 -0.5625   1.125 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 -0.3 0.1875   1.125 0 0.1875   2.625 0 0.1875   2.625 -0.3 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.075 -0.9375   2.625 -0.45 -0.5625   1.125 -0.45 -0.5625   1.125 -0.075 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.075 -0.9375   1.125 -0.075 -0.9375   1.125 0 -0.9375   2.625 0 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.075 0.5625   1.125 -0.075 0.5625   1.125 -0.45 0.1875   2.625 -0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 -0.075 0.5625   2.625 0 0.5625   1.125 0 0.5625   1.125 -0.075 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 -0.9   1.1625 -0.0375 -0.9   1.1625 -0.3375 -0.6   2.5875 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 -0.9   2.5875 0 -0.9   1.1625 0 -0.9   1.1625 -0.0375 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 0.525   2.5875 -0.3375 0.225   1.1625 -0.3375 0.225   1.1625 -0.0375 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.5875 -0.0375 0.525   1.1625 -0.0375 0.525   1.1625 0 0.525   2.5875 0 0.525 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.1625 0 -0.6   2.5875 0 -0.6   2.5875 -0.3375 -0.6   1.1625 -0.3375 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.1625 0 0.225   1.1625 -0.3375 0.225   2.5875 -0.3375 0.225   2.5875 0 0.225 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 0 -0.9375   1.125 0 -0.9375   1.1625 0 -0.9   2.5875 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 -0.9375   1.125 0 -0.5625   1.1625 0 -0.6   1.1625 0 -0.9 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 -0.5625   2.625 0 -0.5625   2.5875 0 -0.6   1.1625 0 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 0 -0.5625   2.625 0 -0.9375   2.5875 0 -0.9   2.5875 0 -0.6 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 0 0.5625   2.5875 0 0.525   1.1625 0 0.525   1.125 0 0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 0.5625   1.1625 0 0.525   1.1625 0 0.225   1.125 0 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 1.125 0 0.1875   1.1625 0 0.225   2.5875 0 0.225   2.625 0 0.1875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 2.625 0 0.1875   2.5875 0 0.225   2.5875 0 0.525   2.625 0 0.5625 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.1961 0.225 -0.8194   -0.1875 0.225 -0.8625   -0.1875 0.225 -0.75 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2205 0.225 -0.783   -0.1961 0.225 -0.8194   -0.1875 0.225 -0.75 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2569 0.225 -0.7586   -0.2205 0.225 -0.783   -0.1875 0.225 -0.75 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.3 0.225 -0.75   -0.2569 0.225 -0.7586   -0.1875 0.225 -0.75 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.1875 -0.15 -0.8625   -0.2306 -0.15 -0.8539   -0.2099 -0.15 -0.8625 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2306 -0.15 -0.8539   -0.267 -0.15 -0.8295   -0.2512 -0.15 -0.8454 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.267 -0.15 -0.8295   -0.2914 -0.15 -0.7931   -0.2829 -0.15 -0.8137 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2914 -0.15 -0.7931   -0.3 -0.15 -0.75   -0.3 -0.15 -0.7724 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.7875   -0.4324 -0.15 -0.7989   -0.4181 -0.15 -0.8336   -0.375 -0.15 -0.825 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 -0.15 -0.7989   -0.4811 -0.15 -0.8314   -0.4545 -0.15 -0.858   -0.4181 -0.15 -0.8336 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 -0.15 -0.8314   -0.5136 -0.15 -0.8801   -0.4789 -0.15 -0.8944   -0.4545 -0.15 -0.858 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 -0.15 -0.8801   -0.525 -0.15 -0.9375   -0.4875 -0.15 -0.9375   -0.4789 -0.15 -0.8944 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.525 -0.15 -0.9375   -0.5136 -0.15 -0.9949   -0.4789 -0.15 -0.9806   -0.4875 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 -0.15 -0.9949   -0.4811 -0.15 -1.0436   -0.4545 -0.15 -1.017   -0.4789 -0.15 -0.9806 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 -0.15 -1.0436   -0.4324 -0.15 -1.0761   -0.4181 -0.15 -1.0414   -0.4545 -0.15 -1.017 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 -0.15 -1.0761   -0.375 -0.15 -1.0875   -0.375 -0.15 -1.05   -0.4181 -0.15 -1.0414 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -1.0875   -0.3176 -0.15 -1.0761   -0.3319 -0.15 -1.0414   -0.375 -0.15 -1.05 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3176 -0.15 -1.0761   -0.2689 -0.15 -1.0436   -0.2955 -0.15 -1.017   -0.3319 -0.15 -1.0414 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2689 -0.15 -1.0436   -0.2364 -0.15 -0.9949   -0.2711 -0.15 -0.9806   -0.2955 -0.15 -1.017 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2364 -0.15 -0.9949   -0.225 -0.15 -0.9375   -0.2625 -0.15 -0.9375   -0.2711 -0.15 -0.9806 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2625 -0.15 -0.9375   -0.2625 -0.15 -0.9151   -0.2711 -0.15 -0.8944 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2711 -0.15 -0.8944   -0.2796 -0.15 -0.8738   -0.2955 -0.15 -0.858 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2955 -0.15 -0.858   -0.3113 -0.15 -0.8421   -0.3319 -0.15 -0.8336 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.3319 -0.15 -0.8336   -0.3526 -0.15 -0.825   -0.375 -0.15 -0.825 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3176 0.15 -0.7989   -0.3319 0.15 -0.8336   -0.375 0.15 -0.825   -0.375 0.15 -0.7875 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2689 0.15 -0.8314   -0.2955 0.15 -0.858   -0.3319 0.15 -0.8336   -0.3176 0.15 -0.7989 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2364 0.15 -0.8801   -0.2711 0.15 -0.8944   -0.2955 0.15 -0.858   -0.2689 0.15 -0.8314 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.225 0.15 -0.9375   -0.2625 0.15 -0.9375   -0.2711 0.15 -0.8944   -0.2364 0.15 -0.8801 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2364 0.15 -0.9949   -0.2711 0.15 -0.9806   -0.2625 0.15 -0.9375   -0.225 0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2689 0.15 -1.0436   -0.2955 0.15 -1.017   -0.2711 0.15 -0.9806   -0.2364 0.15 -0.9949 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3176 0.15 -1.0761   -0.3319 0.15 -1.0414   -0.2955 0.15 -1.017   -0.2689 0.15 -1.0436 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 0.15 -1.0875   -0.375 0.15 -1.05   -0.3319 0.15 -1.0414   -0.3176 0.15 -1.0761 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 0.15 -1.0761   -0.4181 0.15 -1.0414   -0.375 0.15 -1.05   -0.375 0.15 -1.0875 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 0.15 -1.0436   -0.4545 0.15 -1.017   -0.4181 0.15 -1.0414   -0.4324 0.15 -1.0761 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 0.15 -0.9949   -0.4789 0.15 -0.9806   -0.4545 0.15 -1.017   -0.4811 0.15 -1.0436 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.525 0.15 -0.9375   -0.4875 0.15 -0.9375   -0.4789 0.15 -0.9806   -0.5136 0.15 -0.9949 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 0.15 -0.8801   -0.4789 0.15 -0.8944   -0.4875 0.15 -0.9375   -0.525 0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 0.15 -0.8314   -0.4545 0.15 -0.858   -0.4789 0.15 -0.8944   -0.5136 0.15 -0.8801 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 0.15 -0.7989   -0.4181 0.15 -0.8336   -0.4545 0.15 -0.858   -0.4811 0.15 -0.8314 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 0.15 -0.7875   -0.375 0.15 -0.825   -0.4181 0.15 -0.8336   -0.4324 0.15 -0.7989 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2914 0.1125 -0.7931   -0.2306 0.1125 -0.8539   -0.1875 0.1125 -0.8625   -0.3 0.1125 -0.75 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.267 0.1125 -0.8295   -0.2306 0.1125 -0.8539   -0.2914 0.1125 -0.7931 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.1961 0.1125 -0.8194   -0.2569 0.1125 -0.7586   -0.3 0.1125 -0.75   -0.1875 0.1125 -0.8625 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2205 0.1125 -0.783   -0.2569 0.1125 -0.7586   -0.1961 0.1125 -0.8194 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.3176 0.3 -0.7989   -0.375 0.3 -0.7875   -0.225 0.3 -0.7875 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2689 0.3 -0.8314   -0.3176 0.3 -0.7989   -0.225 0.3 -0.7875 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.2364 0.3 -0.8801   -0.2689 0.3 -0.8314   -0.225 0.3 -0.7875 LAYER thunderboltlrarm
+TRI ld_dark_gray -0.225 0.3 -0.9375   -0.2364 0.3 -0.8801   -0.225 0.3 -0.7875 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.225 0.3 -0.9375   0.375 0.3 -0.9375   0.375 -0.15 -0.9375   -0.225 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.1875 -0.15 -0.8625   0.3 -0.15 -0.8625   0.3 0.225 -0.8625   -0.1875 0.225 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3 -0.15 -0.6375   -0.3 -0.15 -0.75   -0.3 0.225 -0.75   -0.3 0.225 -0.6375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.7875   -0.375 -0.15 -0.5625   -0.375 0.3 -0.5625   -0.375 0.3 -0.7875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0.3 -0.5625   -0.375 0.3 -0.5625   -0.375 -0.15 -0.5625   0.375 -0.15 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0.3 -0.5625   0.375 -0.15 -0.5625   0.375 -0.15 -0.9375   0.375 0.3 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 0.225 -0.6375   0.3 -0.15 -0.6375   -0.3 -0.15 -0.6375   -0.3 0.225 -0.6375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 0.225 -0.6375   0.3 0.225 -0.8625   0.3 -0.15 -0.8625   0.3 -0.15 -0.6375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3 -0.15 -0.75   -0.2914 -0.15 -0.7931   -0.2914 0.1125 -0.7931   -0.3 0.1125 -0.75 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2914 -0.15 -0.7931   -0.267 -0.15 -0.8295   -0.267 0.1125 -0.8295   -0.2914 0.1125 -0.7931 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.267 -0.15 -0.8295   -0.2306 -0.15 -0.8539   -0.2306 0.1125 -0.8539   -0.267 0.1125 -0.8295 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2306 -0.15 -0.8539   -0.1875 -0.15 -0.8625   -0.1875 0.1125 -0.8625   -0.2306 0.1125 -0.8539 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.1875 0.1125 -0.8625   -0.1875 0.225 -0.8625   -0.1961 0.225 -0.8194   -0.1961 0.1125 -0.8194 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.1961 0.1125 -0.8194   -0.1961 0.225 -0.8194   -0.2205 0.225 -0.783   -0.2205 0.1125 -0.783 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2205 0.1125 -0.783   -0.2205 0.225 -0.783   -0.2569 0.225 -0.7586   -0.2569 0.1125 -0.7586 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2569 0.1125 -0.7586   -0.2569 0.225 -0.7586   -0.3 0.225 -0.75   -0.3 0.1125 -0.75 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.225 0.15 -0.9375   -0.2364 0.15 -0.8801   -0.2364 0.3 -0.8801   -0.225 0.3 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2364 0.15 -0.8801   -0.2689 0.15 -0.8314   -0.2689 0.3 -0.8314   -0.2364 0.3 -0.8801 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2689 0.15 -0.8314   -0.3176 0.15 -0.7989   -0.3176 0.3 -0.7989   -0.2689 0.3 -0.8314 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3176 0.15 -0.7989   -0.375 0.15 -0.7875   -0.375 0.3 -0.7875   -0.3176 0.3 -0.7989 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4875 -0.15 -0.9375   -0.4875 0.15 -0.9375   -0.4789 0.15 -0.8944   -0.4789 -0.15 -0.8944 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4789 -0.15 -0.8944   -0.4789 0.15 -0.8944   -0.4545 0.15 -0.858   -0.4545 -0.15 -0.858 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4545 -0.15 -0.858   -0.4545 0.15 -0.858   -0.4181 0.15 -0.8336   -0.4181 -0.15 -0.8336 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4181 -0.15 -0.8336   -0.4181 0.15 -0.8336   -0.375 0.15 -0.825   -0.375 -0.15 -0.825 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.825   -0.375 0.15 -0.825   -0.3319 0.15 -0.8336   -0.3319 -0.15 -0.8336 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3319 -0.15 -0.8336   -0.3319 0.15 -0.8336   -0.2955 0.15 -0.858   -0.2955 -0.15 -0.858 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2955 -0.15 -0.858   -0.2955 0.15 -0.858   -0.2711 0.15 -0.8944   -0.2711 -0.15 -0.8944 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2711 -0.15 -0.8944   -0.2711 0.15 -0.8944   -0.2625 0.15 -0.9375   -0.2625 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2625 -0.15 -0.9375   -0.2625 0.15 -0.9375   -0.2711 0.15 -0.9806   -0.2711 -0.15 -0.9806 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2711 -0.15 -0.9806   -0.2711 0.15 -0.9806   -0.2955 0.15 -1.017   -0.2955 -0.15 -1.017 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2955 -0.15 -1.017   -0.2955 0.15 -1.017   -0.3319 0.15 -1.0414   -0.3319 -0.15 -1.0414 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3319 -0.15 -1.0414   -0.3319 0.15 -1.0414   -0.375 0.15 -1.05   -0.375 -0.15 -1.05 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -1.05   -0.375 0.15 -1.05   -0.4181 0.15 -1.0414   -0.4181 -0.15 -1.0414 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4181 -0.15 -1.0414   -0.4181 0.15 -1.0414   -0.4545 0.15 -1.017   -0.4545 -0.15 -1.017 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4545 -0.15 -1.017   -0.4545 0.15 -1.017   -0.4789 0.15 -0.9806   -0.4789 -0.15 -0.9806 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4789 -0.15 -0.9806   -0.4789 0.15 -0.9806   -0.4875 0.15 -0.9375   -0.4875 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2364 -0.15 -0.9949   -0.2364 0.15 -0.9949   -0.225 0.15 -0.9375   -0.225 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2689 -0.15 -1.0436   -0.2689 0.15 -1.0436   -0.2364 0.15 -0.9949   -0.2364 -0.15 -0.9949 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3176 -0.15 -1.0761   -0.3176 0.15 -1.0761   -0.2689 0.15 -1.0436   -0.2689 -0.15 -1.0436 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -1.0875   -0.375 0.15 -1.0875   -0.3176 0.15 -1.0761   -0.3176 -0.15 -1.0761 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 -0.15 -1.0761   -0.4324 0.15 -1.0761   -0.375 0.15 -1.0875   -0.375 -0.15 -1.0875 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 -0.15 -1.0436   -0.4811 0.15 -1.0436   -0.4324 0.15 -1.0761   -0.4324 -0.15 -1.0761 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 -0.15 -0.9949   -0.5136 0.15 -0.9949   -0.4811 0.15 -1.0436   -0.4811 -0.15 -1.0436 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.525 -0.15 -0.9375   -0.525 0.15 -0.9375   -0.5136 0.15 -0.9949   -0.5136 -0.15 -0.9949 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.5136 -0.15 -0.8801   -0.5136 0.15 -0.8801   -0.525 0.15 -0.9375   -0.525 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4811 -0.15 -0.8314   -0.4811 0.15 -0.8314   -0.5136 0.15 -0.8801   -0.5136 -0.15 -0.8801 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.4324 -0.15 -0.7989   -0.4324 0.15 -0.7989   -0.4811 0.15 -0.8314   -0.4811 -0.15 -0.8314 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.7875   -0.375 0.15 -0.7875   -0.4324 0.15 -0.7989   -0.4324 -0.15 -0.7989 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.7875   -0.3 -0.15 -0.75   -0.3 -0.15 -0.6375   -0.375 -0.15 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.5625   -0.3 -0.15 -0.6375   0.3 -0.15 -0.6375   0.375 -0.15 -0.5625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.15 -0.5625   0.3 -0.15 -0.6375   0.3 -0.15 -0.8625   0.375 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 -0.15 -0.9375   0.3 -0.15 -0.8625   -0.1875 -0.15 -0.8625   -0.225 -0.15 -0.9375 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 0.225 -0.6375   -0.1875 0.225 -0.75   -0.1875 0.225 -0.8625   0.3 0.225 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.3 0.225 -0.6375   -0.3 0.225 -0.6375   -0.3 0.225 -0.75   -0.1875 0.225 -0.75 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 0.3 -0.5625   0.375 0.3 -0.5625   -0.225 0.3 -0.7875   -0.375 0.3 -0.7875 LAYER thunderboltlrarm
+QUAD ld_dark_gray 0.375 0.3 -0.5625   0.375 0.3 -0.9375   -0.225 0.3 -0.9375   -0.225 0.3 -0.7875 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.7875   -0.375 -0.15 -0.825   -0.3 -0.15 -0.7724   -0.3 -0.15 -0.75 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.825   -0.3526 -0.15 -0.825   -0.2914 -0.15 -0.7931   -0.3 -0.15 -0.7724 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3526 -0.15 -0.825   -0.3319 -0.15 -0.8336   -0.2829 -0.15 -0.8137   -0.2914 -0.15 -0.7931 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3319 -0.15 -0.8336   -0.3113 -0.15 -0.8421   -0.267 -0.15 -0.8295   -0.2829 -0.15 -0.8137 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.3113 -0.15 -0.8421   -0.2955 -0.15 -0.858   -0.2512 -0.15 -0.8454   -0.267 -0.15 -0.8295 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2955 -0.15 -0.858   -0.2796 -0.15 -0.8738   -0.2306 -0.15 -0.8539   -0.2512 -0.15 -0.8454 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2796 -0.15 -0.8738   -0.2711 -0.15 -0.8944   -0.2099 -0.15 -0.8625   -0.2306 -0.15 -0.8539 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2711 -0.15 -0.8944   -0.2625 -0.15 -0.9151   -0.1875 -0.15 -0.8625   -0.2099 -0.15 -0.8625 LAYER thunderboltlrarm
+QUAD ld_dark_gray -0.2625 -0.15 -0.9151   -0.2625 -0.15 -0.9375   -0.225 -0.15 -0.9375   -0.1875 -0.15 -0.8625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4375 0.1125 -0.1125   2.4662 0.1125 -0.1182   2.4662 0.1319 -0.1182   2.4375 0.1357 -0.1125 LAYER thunderboltlrarm
+TRI ld_light_gray 2.484 0.1239 -0.1301   2.4662 0.1319 -0.1182   2.4662 0.1125 -0.1182 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4662 0.1125 -0.1182   2.4905 0.1125 -0.1345   2.4905 0.123 -0.1345   2.484 0.1239 -0.1301 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4905 0.1125 -0.1345   2.5068 0.1125 -0.1588   2.5068 0.1182 -0.1588   2.4905 0.123 -0.1345 LAYER thunderboltlrarm
+TRI ld_light_gray 2.5068 0.1125 -0.1588   2.5125 0.1125 -0.1875   2.5068 0.1182 -0.1588 LAYER thunderboltlrarm
+TRI ld_light_gray 2.5125 0.1125 -0.1875   2.5068 0.1125 -0.2162   2.5068 0.1182 -0.2162 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.5068 0.1125 -0.2162   2.4905 0.1125 -0.2405   2.4905 0.123 -0.2405   2.5068 0.1182 -0.2162 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4662 0.1125 -0.2568   2.484 0.1239 -0.2449   2.4905 0.123 -0.2405   2.4905 0.1125 -0.2405 LAYER thunderboltlrarm
+TRI ld_light_gray 2.4662 0.1319 -0.2568   2.484 0.1239 -0.2449   2.4662 0.1125 -0.2568 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4662 0.1125 -0.2568   2.4375 0.1125 -0.2625   2.4375 0.1357 -0.2625   2.4662 0.1319 -0.2568 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4375 0.1125 -0.2625   2.4088 0.1125 -0.2568   2.4088 0.1319 -0.2568   2.4375 0.1357 -0.2625 LAYER thunderboltlrarm
+TRI ld_light_gray 2.391 0.1239 -0.2449   2.4088 0.1319 -0.2568   2.4088 0.1125 -0.2568 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4088 0.1125 -0.2568   2.3845 0.1125 -0.2405   2.3845 0.123 -0.2405   2.391 0.1239 -0.2449 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.3845 0.1125 -0.2405   2.3682 0.1125 -0.2162   2.3682 0.1182 -0.2162   2.3845 0.123 -0.2405 LAYER thunderboltlrarm
+TRI ld_light_gray 2.3682 0.1125 -0.2162   2.3625 0.1125 -0.1875   2.3682 0.1182 -0.2162 LAYER thunderboltlrarm
+TRI ld_light_gray 2.3625 0.1125 -0.1875   2.3682 0.1125 -0.1588   2.3682 0.1182 -0.1588 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.3682 0.1125 -0.1588   2.3845 0.1125 -0.1345   2.3845 0.123 -0.1345   2.3682 0.1182 -0.1588 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4088 0.1125 -0.1182   2.391 0.1239 -0.1301   2.3845 0.123 -0.1345   2.3845 0.1125 -0.1345 LAYER thunderboltlrarm
+TRI ld_light_gray 2.4088 0.1319 -0.1182   2.391 0.1239 -0.1301   2.4088 0.1125 -0.1182 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.4088 0.1125 -0.1182   2.4375 0.1125 -0.1125   2.4375 0.1357 -0.1125   2.4088 0.1319 -0.1182 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.375 0.1125   2.325 0.375 -0.0375   2.55 0.375 -0.0375   2.55 0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.375 0.1125   2.55 0.375 0.1125   2.55 0 0.1125   2.325 0 0.1125 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0.375 -0.4875   2.55 0.375 -0.3375   2.325 0.375 -0.3375   2.325 0.375 -0.4875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0.375 -0.4875   2.325 0.375 -0.4875   2.325 0 -0.4875   2.55 0 -0.4875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.2051 -0.0489   2.55 0.2051 -0.0489   2.55 0.2625 -0.0375   2.325 0.2625 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1564 -0.0814   2.55 0.1564 -0.0814   2.55 0.2051 -0.0489   2.325 0.2051 -0.0489 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1239 -0.1301   2.55 0.1239 -0.1301   2.55 0.1564 -0.0814   2.325 0.1564 -0.0814 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1125 -0.1875   2.55 0.1125 -0.1875   2.55 0.1239 -0.1301   2.325 0.1239 -0.1301 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1239 -0.2449   2.55 0.1239 -0.2449   2.55 0.1125 -0.1875   2.325 0.1125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1564 -0.2936   2.55 0.1564 -0.2936   2.55 0.1239 -0.2449   2.325 0.1239 -0.2449 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.2051 -0.3261   2.55 0.2051 -0.3261   2.55 0.1564 -0.2936   2.325 0.1564 -0.2936 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.2625 -0.3375   2.55 0.2625 -0.3375   2.55 0.2051 -0.3261   2.325 0.2051 -0.3261 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.2625 -0.0375   2.55 0.2625 -0.0375   2.55 0.375 -0.0375   2.325 0.375 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0.2625 -0.3375   2.325 0.2625 -0.3375   2.325 0.375 -0.3375   2.55 0.375 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.2051 -0.0489   2.55 0.1125 -0.0375   2.55 0.2625 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.1564 -0.0814   2.55 0.1125 -0.0375   2.55 0.2051 -0.0489 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.1239 -0.1301   2.55 0.1125 -0.0375   2.55 0.1564 -0.0814 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.1125 -0.1875   2.55 0.1125 -0.0375   2.55 0.1239 -0.1301 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.1239 -0.2449   2.55 0.1125 -0.3375   2.55 0.1125 -0.1875 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.1564 -0.2936   2.55 0.1125 -0.3375   2.55 0.1239 -0.2449 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.2051 -0.3261   2.55 0.1125 -0.3375   2.55 0.1564 -0.2936 LAYER thunderboltlrarm
+TRI ld_light_gray 2.55 0.2625 -0.3375   2.55 0.1125 -0.3375   2.55 0.2051 -0.3261 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.2051 -0.0489   2.325 0.2625 -0.0375   2.325 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.1564 -0.0814   2.325 0.2051 -0.0489   2.325 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.1239 -0.1301   2.325 0.1564 -0.0814   2.325 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.1125 -0.1875   2.325 0.1239 -0.1301   2.325 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.1239 -0.2449   2.325 0.1125 -0.1875   2.325 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.1564 -0.2936   2.325 0.1239 -0.2449   2.325 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.2051 -0.3261   2.325 0.1564 -0.2936   2.325 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.325 0.2625 -0.3375   2.325 0.2051 -0.3261   2.325 0.1125 -0.3375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0 0.1125   2.55 0.375 0.1125   2.55 0.375 -0.0375   2.55 0.1125 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0 0.1125   2.325 0.1125 -0.0375   2.325 0.375 -0.0375   2.325 0.375 0.1125 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0.1125 -0.3375   2.55 0.375 -0.3375   2.55 0.375 -0.4875   2.55 0 -0.4875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0.1125 -0.3375   2.325 0 -0.4875   2.325 0.375 -0.4875   2.325 0.375 -0.3375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.55 0 0.1125   2.55 0.1125 -0.0375   2.55 0.1125 -0.3375   2.55 0 -0.4875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.325 0 0.1125   2.325 0 -0.4875   2.325 0.1125 -0.3375   2.325 0.1125 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 0.1875   2.55 0 0.1125   2.55 0 -0.4875   2.625 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0 0.1875   2.25 0 -0.5625   2.325 0 -0.4875   2.325 0 0.1125 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 0.1875   2.25 0 0.1875   2.325 0 0.1125   2.55 0 0.1125 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 -0.5625   2.55 0 -0.4875   2.325 0 -0.4875   2.25 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.2625 -0.075   2.5875 0.2625 -0.075   2.5875 0.2194 -0.0836   2.2875 0.2194 -0.0836 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.2194 -0.0836   2.5875 0.2194 -0.0836   2.5875 0.183 -0.108   2.2875 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.183 -0.108   2.5875 0.183 -0.108   2.5875 0.1586 -0.1444   2.2875 0.1586 -0.1444 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.1586 -0.1444   2.5875 0.1586 -0.1444   2.5875 0.15 -0.1875   2.2875 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.15 -0.1875   2.5875 0.15 -0.1875   2.5875 0.1586 -0.2306   2.2875 0.1586 -0.2306 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.1586 -0.2306   2.5875 0.1586 -0.2306   2.5875 0.183 -0.267   2.2875 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.183 -0.267   2.5875 0.183 -0.267   2.5875 0.2194 -0.2914   2.2875 0.2194 -0.2914 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.2194 -0.2914   2.5875 0.2194 -0.2914   2.5875 0.2625 -0.3   2.2875 0.2625 -0.3 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.2625 -0.3   2.5875 0.2625 -0.3   2.5875 0.3056 -0.2914   2.2875 0.3056 -0.2914 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.3056 -0.2914   2.5875 0.3056 -0.2914   2.5875 0.342 -0.267   2.2875 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.342 -0.267   2.5875 0.342 -0.267   2.5875 0.3664 -0.2306   2.2875 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.3664 -0.2306   2.5875 0.3664 -0.2306   2.5875 0.375 -0.1875   2.2875 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.375 -0.1875   2.5875 0.375 -0.1875   2.5875 0.3664 -0.1444   2.2875 0.3664 -0.1444 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.3664 -0.1444   2.5875 0.3664 -0.1444   2.5875 0.342 -0.108   2.2875 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.342 -0.108   2.5875 0.342 -0.108   2.5875 0.3056 -0.0836   2.2875 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.2875 0.3056 -0.0836   2.5875 0.3056 -0.0836   2.5875 0.2625 -0.075   2.2875 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0.45 0.1875   2.625 0.45 -0.5625   2.25 0.45 -0.5625   2.25 0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0.45 -0.5625   2.625 0 -0.5625   2.25 0 -0.5625   2.25 0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0.45 0.1875   2.25 0 0.1875   2.625 0 0.1875   2.625 0.45 0.1875 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.2051 -0.0489   2.625 0.2625 -0.0375   2.625 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.1564 -0.0814   2.625 0.2051 -0.0489   2.625 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.1239 -0.1301   2.625 0.1564 -0.0814   2.625 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.1125 -0.1875   2.625 0.1239 -0.1301   2.625 0.1125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.1239 -0.2449   2.625 0.1125 -0.1875   2.625 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.1564 -0.2936   2.625 0.1239 -0.2449   2.625 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.2051 -0.3261   2.625 0.1564 -0.2936   2.625 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.2625 -0.3375   2.625 0.2051 -0.3261   2.625 0.1125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.3199 -0.3261   2.625 0.2625 -0.3375   2.625 0.4125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.3686 -0.2936   2.625 0.3199 -0.3261   2.625 0.4125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.4011 -0.2449   2.625 0.3686 -0.2936   2.625 0.4125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.4125 -0.1875   2.625 0.4011 -0.2449   2.625 0.4125 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.4011 -0.1301   2.625 0.4125 -0.1875   2.625 0.4125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.3686 -0.0814   2.625 0.4011 -0.1301   2.625 0.4125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.3199 -0.0489   2.625 0.3686 -0.0814   2.625 0.4125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.625 0.2625 -0.0375   2.625 0.3199 -0.0489   2.625 0.4125 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.2051 -0.0489   2.25 0.1125 -0.0375   2.25 0.2625 -0.0375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.1564 -0.0814   2.25 0.1125 -0.0375   2.25 0.2051 -0.0489 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.1239 -0.1301   2.25 0.1125 -0.0375   2.25 0.1564 -0.0814 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.1125 -0.1875   2.25 0.1125 -0.0375   2.25 0.1239 -0.1301 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.1239 -0.2449   2.25 0.1125 -0.3375   2.25 0.1125 -0.1875 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.1564 -0.2936   2.25 0.1125 -0.3375   2.25 0.1239 -0.2449 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.2051 -0.3261   2.25 0.1125 -0.3375   2.25 0.1564 -0.2936 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.2625 -0.3375   2.25 0.1125 -0.3375   2.25 0.2051 -0.3261 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.3199 -0.3261   2.25 0.4125 -0.3375   2.25 0.2625 -0.3375 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.3686 -0.2936   2.25 0.4125 -0.3375   2.25 0.3199 -0.3261 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.4011 -0.2449   2.25 0.4125 -0.3375   2.25 0.3686 -0.2936 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.4125 -0.1875   2.25 0.4125 -0.3375   2.25 0.4011 -0.2449 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.4011 -0.1301   2.25 0.4125 -0.0375   2.25 0.4125 -0.1875 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.3686 -0.0814   2.25 0.4125 -0.0375   2.25 0.4011 -0.1301 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.3199 -0.0489   2.25 0.4125 -0.0375   2.25 0.3686 -0.0814 LAYER thunderboltlrarm
+TRI ld_light_gray 2.25 0.2625 -0.0375   2.25 0.4125 -0.0375   2.25 0.3199 -0.0489 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 0.1875   2.625 0 -0.5625   2.625 0.1125 -0.3375   2.625 0.1125 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0 0.1875   2.25 0.1125 -0.0375   2.25 0.1125 -0.3375   2.25 0 -0.5625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0.45 0.1875   2.625 0.4125 -0.0375   2.625 0.4125 -0.3375   2.625 0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0.45 0.1875   2.25 0.45 -0.5625   2.25 0.4125 -0.3375   2.25 0.4125 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 0.1875   2.625 0.1125 -0.0375   2.625 0.4125 -0.0375   2.625 0.45 0.1875 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0 0.1875   2.25 0.45 0.1875   2.25 0.4125 -0.0375   2.25 0.1125 -0.0375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.625 0 -0.5625   2.625 0.45 -0.5625   2.625 0.4125 -0.3375   2.625 0.1125 -0.3375 LAYER thunderboltlrarm
+QUAD ld_light_gray 2.25 0 -0.5625   2.25 0.1125 -0.3375   2.25 0.4125 -0.3375   2.25 0.45 -0.5625 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2625 -0.3375   2.625 0.2051 -0.3261   2.5875 0.2051 -0.3261   2.5875 0.2625 -0.3375 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2051 -0.3261   2.625 0.1564 -0.2936   2.5875 0.1564 -0.2936   2.5875 0.2051 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1564 -0.2936   2.625 0.1239 -0.2449   2.5875 0.1239 -0.2449   2.5875 0.1564 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1239 -0.2449   2.625 0.1125 -0.1875   2.5875 0.1125 -0.1875   2.5875 0.1239 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1125 -0.1875   2.625 0.1239 -0.1301   2.5875 0.1239 -0.1301   2.5875 0.1125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1239 -0.1301   2.625 0.1564 -0.0814   2.5875 0.1564 -0.0814   2.5875 0.1239 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1564 -0.0814   2.625 0.2051 -0.0489   2.5875 0.2051 -0.0489   2.5875 0.1564 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2051 -0.0489   2.625 0.2625 -0.0375   2.5875 0.2625 -0.0375   2.5875 0.2051 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2625 -0.0375   2.625 0.3199 -0.0489   2.5875 0.3199 -0.0489   2.5875 0.2625 -0.0375 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3199 -0.0489   2.625 0.3686 -0.0814   2.5875 0.3686 -0.0814   2.5875 0.3199 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3686 -0.0814   2.625 0.4011 -0.1301   2.5875 0.4011 -0.1301   2.5875 0.3686 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4011 -0.1301   2.625 0.4125 -0.1875   2.5875 0.4125 -0.1875   2.5875 0.4011 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4125 -0.1875   2.625 0.4011 -0.2449   2.5875 0.4011 -0.2449   2.5875 0.4125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4011 -0.2449   2.625 0.3686 -0.2936   2.5875 0.3686 -0.2936   2.5875 0.4011 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3686 -0.2936   2.625 0.3199 -0.3261   2.5875 0.3199 -0.3261   2.5875 0.3686 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3199 -0.3261   2.625 0.2625 -0.3375   2.5875 0.2625 -0.3375   2.5875 0.3199 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1239 -0.1301   2.5875 0.1586 -0.1444   2.5875 0.15 -0.1875   2.5875 0.1125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1564 -0.0814   2.5875 0.183 -0.108   2.5875 0.1586 -0.1444   2.5875 0.1239 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.2051 -0.0489   2.5875 0.2194 -0.0836   2.5875 0.183 -0.108   2.5875 0.1564 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.2625 -0.0375   2.5875 0.2625 -0.075   2.5875 0.2194 -0.0836   2.5875 0.2051 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3199 -0.0489   2.5875 0.3056 -0.0836   2.5875 0.2625 -0.075   2.5875 0.2625 -0.0375 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3686 -0.0814   2.5875 0.342 -0.108   2.5875 0.3056 -0.0836   2.5875 0.3199 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.4011 -0.1301   2.5875 0.3664 -0.1444   2.5875 0.342 -0.108   2.5875 0.3686 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.4125 -0.1875   2.5875 0.375 -0.1875   2.5875 0.3664 -0.1444   2.5875 0.4011 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.4011 -0.2449   2.5875 0.3664 -0.2306   2.5875 0.375 -0.1875   2.5875 0.4125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3686 -0.2936   2.5875 0.342 -0.267   2.5875 0.3664 -0.2306   2.5875 0.4011 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3199 -0.3261   2.5875 0.3056 -0.2914   2.5875 0.342 -0.267   2.5875 0.3686 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.2625 -0.3375   2.5875 0.2625 -0.3   2.5875 0.3056 -0.2914   2.5875 0.3199 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.2051 -0.3261   2.5875 0.2194 -0.2914   2.5875 0.2625 -0.3   2.5875 0.2625 -0.3375 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1564 -0.2936   2.5875 0.183 -0.267   2.5875 0.2194 -0.2914   2.5875 0.2051 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1239 -0.2449   2.5875 0.1586 -0.2306   2.5875 0.183 -0.267   2.5875 0.1564 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1125 -0.1875   2.5875 0.15 -0.1875   2.5875 0.1586 -0.2306   2.5875 0.1239 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.3   2.5875 0.2625 -0.3   2.5875 0.2194 -0.2914   2.4094 0.2194 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2194 -0.2914   2.5875 0.2194 -0.2914   2.5875 0.183 -0.267   2.4094 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.183 -0.267   2.5875 0.183 -0.267   2.5875 0.1586 -0.2306   2.4094 0.1586 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1586 -0.2306   2.5875 0.1586 -0.2306   2.5875 0.15 -0.1875   2.4094 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.15 -0.1875   2.5875 0.15 -0.1875   2.5875 0.1586 -0.1444   2.4094 0.1586 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1586 -0.1444   2.5875 0.1586 -0.1444   2.5875 0.183 -0.108   2.4094 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.183 -0.108   2.5875 0.183 -0.108   2.5875 0.2194 -0.0836   2.4094 0.2194 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2194 -0.0836   2.5875 0.2194 -0.0836   2.5875 0.2625 -0.075   2.4094 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.075   2.5875 0.2625 -0.075   2.5875 0.3056 -0.0836   2.4094 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3056 -0.0836   2.5875 0.3056 -0.0836   2.5875 0.342 -0.108   2.4094 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.342 -0.108   2.5875 0.342 -0.108   2.5875 0.3664 -0.1444   2.4094 0.3664 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3664 -0.1444   2.5875 0.3664 -0.1444   2.5875 0.375 -0.1875   2.4094 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.375 -0.1875   2.5875 0.375 -0.1875   2.5875 0.3664 -0.2306   2.4094 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3664 -0.2306   2.5875 0.3664 -0.2306   2.5875 0.342 -0.267   2.4094 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.342 -0.267   2.5875 0.342 -0.267   2.5875 0.3056 -0.2914   2.4094 0.3056 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3056 -0.2914   2.5875 0.3056 -0.2914   2.5875 0.2625 -0.3   2.4094 0.2625 -0.3 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2553 -0.2986   2.4094 0.2625 -0.3   2.4094 0.2438 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2492 -0.2974   2.4079 0.2553 -0.2986   2.4094 0.2438 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2452 -0.2966   2.4039 0.2492 -0.2974   2.4094 0.2438 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2438 -0.2963   2.3978 0.2452 -0.2966   2.4094 0.2438 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2195 -0.2914   2.2875 0.2195 -0.2914   2.2875 0.2438 -0.2963   2.4094 0.2438 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.183 -0.267   2.2875 0.183 -0.267   2.2875 0.2195 -0.2914   2.4094 0.2195 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1586 -0.2305   2.2875 0.1586 -0.2305   2.2875 0.183 -0.267   2.4094 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.15 -0.1875   2.2875 0.15 -0.1875   2.2875 0.1586 -0.2305   2.4094 0.1586 -0.2305 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1586 -0.1445   2.2875 0.1586 -0.1445   2.2875 0.15 -0.1875   2.4094 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.183 -0.108   2.2875 0.183 -0.108   2.2875 0.1586 -0.1445   2.4094 0.1586 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2195 -0.0836   2.2875 0.2195 -0.0836   2.2875 0.183 -0.108   2.4094 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2195 -0.0836   2.4094 0.2438 -0.0787   2.2875 0.2438 -0.0787   2.2875 0.2195 -0.0836 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2553 -0.0764   2.4094 0.2438 -0.0787   2.4094 0.2625 -0.075 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2492 -0.0776   2.4094 0.2438 -0.0787   2.4079 0.2553 -0.0764 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2452 -0.0784   2.4094 0.2438 -0.0787   2.4039 0.2492 -0.0776 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2438 -0.0787   2.4094 0.2438 -0.0787   2.3978 0.2452 -0.0784 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2697 -0.0764   2.4094 0.2625 -0.075   2.4094 0.2813 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2758 -0.0776   2.4079 0.2697 -0.0764   2.4094 0.2813 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2798 -0.0784   2.4039 0.2758 -0.0776   2.4094 0.2813 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2813 -0.0787   2.3978 0.2798 -0.0784   2.4094 0.2813 -0.0787 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3056 -0.0836   2.2875 0.3056 -0.0836   2.2875 0.2813 -0.0787   2.4094 0.2813 -0.0787 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.342 -0.108   2.2875 0.342 -0.108   2.2875 0.3056 -0.0836   2.4094 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3664 -0.1445   2.2875 0.3664 -0.1445   2.2875 0.342 -0.108   2.4094 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.375 -0.1875   2.2875 0.375 -0.1875   2.2875 0.3664 -0.1445   2.4094 0.3664 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3664 -0.2306   2.2875 0.3664 -0.2306   2.2875 0.375 -0.1875   2.4094 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.342 -0.267   2.2875 0.342 -0.267   2.2875 0.3664 -0.2306   2.4094 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3055 -0.2914   2.2875 0.3055 -0.2914   2.2875 0.342 -0.267   2.4094 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3056 -0.2914   2.4094 0.2813 -0.2963   2.2875 0.2813 -0.2963   2.2875 0.3056 -0.2914 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2697 -0.2986   2.4094 0.2813 -0.2963   2.4094 0.2625 -0.3 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2758 -0.2974   2.4094 0.2813 -0.2963   2.4079 0.2697 -0.2986 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2798 -0.2966   2.4094 0.2813 -0.2963   2.4039 0.2758 -0.2974 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2813 -0.2963   2.4094 0.2813 -0.2963   2.3978 0.2798 -0.2966 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2813 -0.3056   2.2875 0.3092 -0.3001   2.2875 0.3056 -0.2914   2.2875 0.2813 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3092 -0.3001   2.2875 0.3487 -0.2737   2.2875 0.3421 -0.2671   2.2875 0.3056 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3487 -0.2737   2.2875 0.3751 -0.2342   2.2875 0.3664 -0.2306   2.2875 0.3421 -0.2671 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3751 -0.2342   2.2875 0.3844 -0.1875   2.2875 0.375 -0.1875   2.2875 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3844 -0.1875   2.2875 0.3751 -0.1409   2.2875 0.3664 -0.1445   2.2875 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3751 -0.1409   2.2875 0.3487 -0.1013   2.2875 0.3421 -0.1079   2.2875 0.3664 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3487 -0.1013   2.2875 0.3092 -0.0749   2.2875 0.3056 -0.0836   2.2875 0.3421 -0.1079 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3092 -0.0749   2.2875 0.2813 -0.0694   2.2875 0.2813 -0.0787   2.2875 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2438 -0.0694   2.2875 0.2159 -0.0749   2.2875 0.2195 -0.0836   2.2875 0.2438 -0.0787 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2159 -0.0749   2.2875 0.1763 -0.1013   2.2875 0.1829 -0.1079   2.2875 0.2195 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1763 -0.1013   2.2875 0.1499 -0.1409   2.2875 0.1586 -0.1445   2.2875 0.1829 -0.1079 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1499 -0.1409   2.2875 0.1406 -0.1875   2.2875 0.15 -0.1875   2.2875 0.1586 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1406 -0.1875   2.2875 0.1499 -0.2342   2.2875 0.1586 -0.2306   2.2875 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1499 -0.2342   2.2875 0.1763 -0.2737   2.2875 0.1829 -0.2671   2.2875 0.1586 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1763 -0.2737   2.2875 0.2159 -0.3001   2.2875 0.2195 -0.2914   2.2875 0.1829 -0.2671 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2159 -0.3001   2.2875 0.2438 -0.3056   2.2875 0.2438 -0.2963   2.2875 0.2195 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2438 -0.3056   2.2875 0.2159 -0.3001   2.25 0.2159 -0.3001   2.25 0.2438 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1763 -0.2737   2.25 0.1763 -0.2737   2.25 0.2159 -0.3001   2.2875 0.2159 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1499 -0.2341   2.25 0.1499 -0.2341   2.25 0.1763 -0.2737   2.2875 0.1763 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1406 -0.1875   2.25 0.1406 -0.1875   2.25 0.1499 -0.2341   2.2875 0.1499 -0.2341 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1499 -0.1409   2.25 0.1499 -0.1409   2.25 0.1406 -0.1875   2.2875 0.1406 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1763 -0.1013   2.25 0.1763 -0.1013   2.25 0.1499 -0.1409   2.2875 0.1499 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2159 -0.0749   2.25 0.2159 -0.0749   2.25 0.1763 -0.1013   2.2875 0.1763 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2438 -0.0694   2.25 0.2438 -0.0694   2.25 0.2159 -0.0749   2.2875 0.2159 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2813 -0.0694   2.2875 0.3092 -0.0749   2.25 0.3092 -0.0749   2.25 0.2813 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3487 -0.1013   2.25 0.3487 -0.1013   2.25 0.3092 -0.0749   2.2875 0.3092 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3751 -0.1409   2.25 0.3751 -0.1409   2.25 0.3487 -0.1013   2.2875 0.3487 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3844 -0.1875   2.25 0.3844 -0.1875   2.25 0.3751 -0.1409   2.2875 0.3751 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3751 -0.2342   2.25 0.3751 -0.2342   2.25 0.3844 -0.1875   2.2875 0.3844 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3487 -0.2737   2.25 0.3487 -0.2737   2.25 0.3751 -0.2342   2.2875 0.3751 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3091 -0.3001   2.25 0.3091 -0.3001   2.25 0.3487 -0.2737   2.2875 0.3487 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2813 -0.3056   2.25 0.2813 -0.3056   2.25 0.3092 -0.3001   2.2875 0.3092 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.3   2.4079 0.2553 -0.2986   2.4079 0.2553 -0.2611   2.4094 0.2625 -0.2625 LAYER thunderboltlrarm
+QUAD ld_black 2.4079 0.2553 -0.2986   2.4039 0.2492 -0.2974   2.4039 0.2492 -0.2599   2.4079 0.2553 -0.2611 LAYER thunderboltlrarm
+QUAD ld_black 2.4039 0.2492 -0.2974   2.3978 0.2452 -0.2966   2.3978 0.2452 -0.2591   2.4039 0.2492 -0.2599 LAYER thunderboltlrarm
+QUAD ld_black 2.3978 0.2452 -0.2966   2.3906 0.2438 -0.2963   2.3906 0.2438 -0.2588   2.3978 0.2452 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2438 -0.2963   2.2875 0.2438 -0.2588   2.3906 0.2438 -0.2588   2.3906 0.2438 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2438 -0.2588   2.2875 0.2438 -0.2588   2.2875 0.2438 -0.3056   2.25 0.2438 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2338 -0.2568   2.25 0.2438 -0.2588   2.25 0.2438 -0.3056   2.25 0.2159 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2095 -0.2405   2.25 0.2338 -0.2568   2.25 0.2159 -0.3001   2.25 0.1763 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.1932 -0.2162   2.25 0.2095 -0.2405   2.25 0.1763 -0.2737   2.25 0.1499 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.1875 -0.1875   2.25 0.1932 -0.2162   2.25 0.1499 -0.2342   2.25 0.1406 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.1932 -0.1588   2.25 0.1875 -0.1875   2.25 0.1406 -0.1875   2.25 0.1499 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2095 -0.1345   2.25 0.1932 -0.1588   2.25 0.1499 -0.1409   2.25 0.1763 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2338 -0.1182   2.25 0.2095 -0.1345   2.25 0.1763 -0.1013   2.25 0.2159 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2438 -0.1162   2.25 0.2338 -0.1182   2.25 0.2159 -0.0749   2.25 0.2438 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2438 -0.0694   2.2875 0.2438 -0.0694   2.2875 0.2438 -0.1162   2.25 0.2438 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2438 -0.1162   2.2875 0.2438 -0.0787   2.3906 0.2438 -0.0787   2.3906 0.2438 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.1125   2.4079 0.2553 -0.1139   2.4079 0.2553 -0.0764   2.4094 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_black 2.4079 0.2553 -0.1139   2.4039 0.2492 -0.1151   2.4039 0.2492 -0.0776   2.4079 0.2553 -0.0764 LAYER thunderboltlrarm
+QUAD ld_black 2.4039 0.2492 -0.1151   2.3978 0.2452 -0.1159   2.3978 0.2452 -0.0784   2.4039 0.2492 -0.0776 LAYER thunderboltlrarm
+QUAD ld_black 2.3978 0.2452 -0.1159   2.3906 0.2438 -0.1162   2.3906 0.2438 -0.0787   2.3978 0.2452 -0.0784 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.1125   2.4094 0.2625 -0.075   2.4079 0.2697 -0.0764   2.4079 0.2697 -0.1139 LAYER thunderboltlrarm
+QUAD ld_black 2.4079 0.2697 -0.1139   2.4079 0.2697 -0.0764   2.4039 0.2758 -0.0776   2.4039 0.2758 -0.1151 LAYER thunderboltlrarm
+QUAD ld_black 2.4039 0.2758 -0.1151   2.4039 0.2758 -0.0776   2.3978 0.2798 -0.0784   2.3978 0.2798 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.3978 0.2798 -0.1159   2.3978 0.2798 -0.0784   2.3906 0.2813 -0.0787   2.3906 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2813 -0.1162   2.3906 0.2813 -0.1162   2.3906 0.2813 -0.0787   2.2875 0.2813 -0.0787 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2813 -0.0694   2.25 0.2813 -0.1162   2.2875 0.2813 -0.1162   2.2875 0.2813 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2912 -0.1182   2.25 0.2813 -0.1162   2.25 0.2813 -0.0694   2.25 0.3092 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.3155 -0.1345   2.25 0.2912 -0.1182   2.25 0.3092 -0.0749   2.25 0.3487 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.3318 -0.1588   2.25 0.3155 -0.1345   2.25 0.3487 -0.1013   2.25 0.3751 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.3375 -0.1875   2.25 0.3318 -0.1588   2.25 0.3751 -0.1409   2.25 0.3844 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.3318 -0.2162   2.25 0.3375 -0.1875   2.25 0.3844 -0.1875   2.25 0.3751 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.3155 -0.2405   2.25 0.3318 -0.2162   2.25 0.3751 -0.2342   2.25 0.3487 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2912 -0.2568   2.25 0.3155 -0.2405   2.25 0.3487 -0.2737   2.25 0.3092 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2813 -0.2588   2.25 0.2912 -0.2568   2.25 0.3092 -0.3001   2.25 0.2813 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.25 0.2813 -0.2588   2.25 0.2813 -0.3056   2.2875 0.2813 -0.3056   2.2875 0.2813 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.2813 -0.2963   2.3906 0.2813 -0.2963   2.3906 0.2813 -0.2588   2.2875 0.2813 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.3   2.4094 0.2625 -0.2625   2.4079 0.2697 -0.2611   2.4079 0.2697 -0.2986 LAYER thunderboltlrarm
+QUAD ld_black 2.4079 0.2697 -0.2986   2.4079 0.2697 -0.2611   2.4039 0.2758 -0.2599   2.4039 0.2758 -0.2974 LAYER thunderboltlrarm
+QUAD ld_black 2.4039 0.2758 -0.2974   2.4039 0.2758 -0.2599   2.3978 0.2798 -0.2591   2.3978 0.2798 -0.2966 LAYER thunderboltlrarm
+QUAD ld_black 2.3978 0.2798 -0.2966   2.3978 0.2798 -0.2591   2.3906 0.2813 -0.2588   2.3906 0.2813 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2553 -0.2611   2.4094 0.2438 -0.2588   2.4094 0.2625 -0.2625 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2492 -0.2599   2.4094 0.2438 -0.2588   2.4079 0.2553 -0.2611 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2452 -0.2591   2.4094 0.2438 -0.2588   2.4039 0.2492 -0.2599 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2438 -0.2588   2.4094 0.2438 -0.2588   2.3978 0.2452 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2338 -0.2568   2.4094 0.2438 -0.2588   2.25 0.2438 -0.2588   2.25 0.2338 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2095 -0.2405   2.4094 0.2338 -0.2568   2.25 0.2338 -0.2568   2.25 0.2095 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1932 -0.2162   2.4094 0.2095 -0.2405   2.25 0.2095 -0.2405   2.25 0.1932 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1875 -0.1875   2.4094 0.1932 -0.2162   2.25 0.1932 -0.2162   2.25 0.1875 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1932 -0.1588   2.4094 0.1875 -0.1875   2.25 0.1875 -0.1875   2.25 0.1932 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2095 -0.1345   2.4094 0.1932 -0.1588   2.25 0.1932 -0.1588   2.25 0.2095 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2338 -0.1182   2.4094 0.2095 -0.1345   2.25 0.2095 -0.1345   2.25 0.2338 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2338 -0.1182   2.25 0.2338 -0.1182   2.25 0.2438 -0.1162   2.4094 0.2438 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2553 -0.1139   2.4094 0.2625 -0.1125   2.4094 0.2438 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2492 -0.1151   2.4079 0.2553 -0.1139   2.4094 0.2438 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2452 -0.1159   2.4039 0.2492 -0.1151   2.4094 0.2438 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2438 -0.1162   2.3978 0.2452 -0.1159   2.4094 0.2438 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2697 -0.1139   2.4094 0.2813 -0.1162   2.4094 0.2625 -0.1125 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2758 -0.1151   2.4094 0.2813 -0.1162   2.4079 0.2697 -0.1139 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2798 -0.1159   2.4094 0.2813 -0.1162   2.4039 0.2758 -0.1151 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2813 -0.1162   2.4094 0.2813 -0.1162   2.3978 0.2798 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2912 -0.1182   2.4094 0.2813 -0.1162   2.25 0.2813 -0.1162   2.25 0.2912 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3155 -0.1345   2.4094 0.2912 -0.1182   2.25 0.2912 -0.1182   2.25 0.3155 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3318 -0.1588   2.4094 0.3155 -0.1345   2.25 0.3155 -0.1345   2.25 0.3318 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3375 -0.1875   2.4094 0.3318 -0.1588   2.25 0.3318 -0.1588   2.25 0.3375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3318 -0.2162   2.4094 0.3375 -0.1875   2.25 0.3375 -0.1875   2.25 0.3318 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3155 -0.2405   2.4094 0.3318 -0.2162   2.25 0.3318 -0.2162   2.25 0.3155 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2912 -0.2568   2.4094 0.3155 -0.2405   2.25 0.3155 -0.2405   2.25 0.2912 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2912 -0.2568   2.25 0.2912 -0.2568   2.25 0.2813 -0.2588   2.4094 0.2813 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.4079 0.2697 -0.2611   2.4094 0.2625 -0.2625   2.4094 0.2813 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.4039 0.2758 -0.2599   2.4079 0.2697 -0.2611   2.4094 0.2813 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.3978 0.2798 -0.2591   2.4039 0.2758 -0.2599   2.4094 0.2813 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.3906 0.2813 -0.2588   2.3978 0.2798 -0.2591   2.4094 0.2813 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.2625   2.4094 0.2338 -0.2568   2.625 0.2338 -0.2568   2.625 0.2625 -0.2625 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2338 -0.2568   2.4094 0.2095 -0.2405   2.625 0.2095 -0.2405   2.625 0.2338 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2095 -0.2405   2.4094 0.1932 -0.2162   2.625 0.1932 -0.2162   2.625 0.2095 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1932 -0.2162   2.4094 0.1875 -0.1875   2.625 0.1875 -0.1875   2.625 0.1932 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1875 -0.1875   2.4094 0.1932 -0.1588   2.625 0.1932 -0.1588   2.625 0.1875 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.1932 -0.1588   2.4094 0.2095 -0.1345   2.625 0.2095 -0.1345   2.625 0.1932 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2095 -0.1345   2.4094 0.2338 -0.1182   2.625 0.2338 -0.1182   2.625 0.2095 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2338 -0.1182   2.4094 0.2625 -0.1125   2.625 0.2625 -0.1125   2.625 0.2338 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2625 -0.1125   2.4094 0.2912 -0.1182   2.625 0.2912 -0.1182   2.625 0.2625 -0.1125 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2912 -0.1182   2.4094 0.3155 -0.1345   2.625 0.3155 -0.1345   2.625 0.2912 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3155 -0.1345   2.4094 0.3318 -0.1588   2.625 0.3318 -0.1588   2.625 0.3155 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3318 -0.1588   2.4094 0.3375 -0.1875   2.625 0.3375 -0.1875   2.625 0.3318 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3375 -0.1875   2.4094 0.3318 -0.2162   2.625 0.3318 -0.2162   2.625 0.3375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3318 -0.2162   2.4094 0.3155 -0.2405   2.625 0.3155 -0.2405   2.625 0.3318 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.3155 -0.2405   2.4094 0.2912 -0.2568   2.625 0.2912 -0.2568   2.625 0.3155 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.4094 0.2912 -0.2568   2.4094 0.2625 -0.2625   2.625 0.2625 -0.2625   2.625 0.2912 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.169 -0.2545   2.3697 0.1698 -0.2557   2.3697 0.1731 -0.2524   2.3625 0.1723 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1698 -0.2557   2.3758 0.1721 -0.2591   2.3758 0.1754 -0.2558   2.3697 0.1731 -0.2524 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.1721 -0.2591   2.3798 0.1756 -0.2643   2.3798 0.1789 -0.261   2.3758 0.1754 -0.2558 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.1756 -0.2643   2.3813 0.1796 -0.2704   2.3813 0.1829 -0.2671   2.3798 0.1789 -0.261 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.1955 -0.281   2.3625 0.1988 -0.2777   2.3697 0.1976 -0.2769   2.3697 0.1943 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1943 -0.2802   2.3697 0.1976 -0.2769   2.3758 0.1942 -0.2746   2.3758 0.1909 -0.2779 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.1909 -0.2779   2.3758 0.1942 -0.2746   2.3798 0.189 -0.2711   2.3798 0.1857 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.1857 -0.2744   2.3798 0.189 -0.2711   2.3813 0.1829 -0.2671   2.3813 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1698 -0.2557   2.3625 0.169 -0.2545   2.3813 0.1796 -0.2704   2.3798 0.1756 -0.2643 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.1721 -0.2591   2.3697 0.1698 -0.2557   2.3798 0.1756 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1943 -0.2802   2.3798 0.1857 -0.2744   2.3813 0.1796 -0.2704   2.3625 0.1955 -0.281 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.1909 -0.2779   2.3798 0.1857 -0.2744   2.3697 0.1943 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1723 -0.2512   2.2875 0.169 -0.2545   2.3625 0.169 -0.2545   2.3625 0.1723 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1988 -0.2777   2.3625 0.1988 -0.2777   2.3625 0.1955 -0.281   2.2875 0.1955 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.3813 0.1796 -0.2704   2.3625 0.169 -0.2545   2.2875 0.169 -0.2545   2.2875 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1796 -0.2704   2.2875 0.1955 -0.281   2.3625 0.1955 -0.281   2.3813 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.1955 -0.094   2.3697 0.1943 -0.0948   2.3697 0.1976 -0.0981   2.3625 0.1988 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1943 -0.0948   2.3758 0.1909 -0.0971   2.3758 0.1942 -0.1004   2.3697 0.1976 -0.0981 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.1909 -0.0971   2.3798 0.1857 -0.1006   2.3798 0.189 -0.1039   2.3758 0.1942 -0.1004 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.1857 -0.1006   2.3813 0.1796 -0.1046   2.3813 0.1829 -0.1079   2.3798 0.189 -0.1039 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.169 -0.1205   2.3625 0.1723 -0.1238   2.3697 0.1731 -0.1226   2.3697 0.1698 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1698 -0.1193   2.3697 0.1731 -0.1226   2.3758 0.1754 -0.1192   2.3758 0.1721 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.1721 -0.1159   2.3758 0.1754 -0.1192   2.3798 0.1789 -0.114   2.3798 0.1756 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.1756 -0.1107   2.3798 0.1789 -0.114   2.3813 0.1829 -0.1079   2.3813 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1943 -0.0948   2.3625 0.1955 -0.094   2.3813 0.1796 -0.1046   2.3798 0.1857 -0.1006 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.1909 -0.0971   2.3697 0.1943 -0.0948   2.3798 0.1857 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.1698 -0.1193   2.3798 0.1756 -0.1107   2.3813 0.1796 -0.1046   2.3625 0.169 -0.1205 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.1721 -0.1159   2.3798 0.1756 -0.1107   2.3697 0.1698 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1988 -0.0973   2.2875 0.1955 -0.094   2.3625 0.1955 -0.094   2.3625 0.1988 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1723 -0.1238   2.3625 0.1723 -0.1238   2.3625 0.169 -0.1205   2.2875 0.169 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.3813 0.1796 -0.1046   2.3625 0.1955 -0.094   2.2875 0.1955 -0.094   2.2875 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.1796 -0.1046   2.2875 0.169 -0.1205   2.3625 0.169 -0.1205   2.3813 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.356 -0.1205   2.3697 0.3552 -0.1193   2.3697 0.3519 -0.1226   2.3625 0.3527 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3552 -0.1193   2.3758 0.3529 -0.1159   2.3758 0.3496 -0.1192   2.3697 0.3519 -0.1226 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.3529 -0.1159   2.3798 0.3494 -0.1107   2.3798 0.3461 -0.114   2.3758 0.3496 -0.1192 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.3494 -0.1107   2.3813 0.3454 -0.1046   2.3813 0.3421 -0.1079   2.3798 0.3461 -0.114 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.3295 -0.094   2.3625 0.3262 -0.0973   2.3697 0.3274 -0.0981   2.3697 0.3307 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3307 -0.0948   2.3697 0.3274 -0.0981   2.3758 0.3308 -0.1004   2.3758 0.3341 -0.0971 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.3341 -0.0971   2.3758 0.3308 -0.1004   2.3798 0.336 -0.1039   2.3798 0.3393 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.3393 -0.1006   2.3798 0.336 -0.1039   2.3813 0.3421 -0.1079   2.3813 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3552 -0.1193   2.3625 0.356 -0.1205   2.3813 0.3454 -0.1046   2.3798 0.3494 -0.1107 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.3529 -0.1159   2.3697 0.3552 -0.1193   2.3798 0.3494 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3307 -0.0948   2.3798 0.3393 -0.1006   2.3813 0.3454 -0.1046   2.3625 0.3295 -0.094 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.3341 -0.0971   2.3798 0.3393 -0.1006   2.3697 0.3307 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3527 -0.1238   2.2875 0.356 -0.1205   2.3625 0.356 -0.1205   2.3625 0.3527 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3262 -0.0973   2.3625 0.3262 -0.0973   2.3625 0.3295 -0.094   2.2875 0.3295 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.3813 0.3454 -0.1046   2.3625 0.356 -0.1205   2.2875 0.356 -0.1205   2.2875 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3454 -0.1046   2.2875 0.3295 -0.094   2.3625 0.3295 -0.094   2.3813 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.3295 -0.281   2.3697 0.3307 -0.2802   2.3697 0.3274 -0.2769   2.3625 0.3262 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3307 -0.2802   2.3758 0.3341 -0.2779   2.3758 0.3308 -0.2746   2.3697 0.3274 -0.2769 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.3341 -0.2779   2.3798 0.3393 -0.2744   2.3798 0.336 -0.2711   2.3758 0.3308 -0.2746 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.3393 -0.2744   2.3813 0.3454 -0.2704   2.3813 0.3421 -0.2671   2.3798 0.336 -0.2711 LAYER thunderboltlrarm
+QUAD ld_black 2.3625 0.356 -0.2545   2.3625 0.3527 -0.2512   2.3697 0.3519 -0.2524   2.3697 0.3552 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3552 -0.2557   2.3697 0.3519 -0.2524   2.3758 0.3496 -0.2558   2.3758 0.3529 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.3758 0.3529 -0.2591   2.3758 0.3496 -0.2558   2.3798 0.3461 -0.261   2.3798 0.3494 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.3798 0.3494 -0.2643   2.3798 0.3461 -0.261   2.3813 0.3421 -0.2671   2.3813 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3307 -0.2802   2.3625 0.3295 -0.281   2.3813 0.3454 -0.2704   2.3798 0.3393 -0.2744 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.3341 -0.2779   2.3697 0.3307 -0.2802   2.3798 0.3393 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.3697 0.3552 -0.2557   2.3798 0.3494 -0.2643   2.3813 0.3454 -0.2704   2.3625 0.356 -0.2545 LAYER thunderboltlrarm
+TRI ld_black 2.3758 0.3529 -0.2591   2.3798 0.3494 -0.2643   2.3697 0.3552 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3262 -0.2777   2.2875 0.3295 -0.281   2.3625 0.3295 -0.281   2.3625 0.3262 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3527 -0.2512   2.3625 0.3527 -0.2512   2.3625 0.356 -0.2545   2.2875 0.356 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.3813 0.3454 -0.2704   2.3625 0.3295 -0.281   2.2875 0.3295 -0.281   2.2875 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.2875 0.3454 -0.2704   2.2875 0.356 -0.2545   2.3625 0.356 -0.2545   2.3813 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.356 -0.2545   2.5053 0.3552 -0.2557   2.5053 0.3519 -0.2524   2.5125 0.3527 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3552 -0.2557   2.4992 0.3529 -0.2591   2.4992 0.3496 -0.2558   2.5053 0.3519 -0.2524 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.3529 -0.2591   2.4952 0.3494 -0.2643   2.4952 0.3461 -0.261   2.4992 0.3496 -0.2558 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.3494 -0.2643   2.4938 0.3454 -0.2704   2.4938 0.3421 -0.2671   2.4952 0.3461 -0.261 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.3295 -0.281   2.5125 0.3262 -0.2777   2.5053 0.3274 -0.2769   2.5053 0.3307 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3307 -0.2802   2.5053 0.3274 -0.2769   2.4992 0.3308 -0.2746   2.4992 0.3341 -0.2779 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.3341 -0.2779   2.4992 0.3308 -0.2746   2.4952 0.336 -0.2711   2.4952 0.3393 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.3393 -0.2744   2.4952 0.336 -0.2711   2.4938 0.3421 -0.2671   2.4938 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3552 -0.2557   2.5125 0.356 -0.2545   2.4938 0.3454 -0.2704   2.4952 0.3494 -0.2643 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.3529 -0.2591   2.5053 0.3552 -0.2557   2.4952 0.3494 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3307 -0.2802   2.4952 0.3393 -0.2744   2.4938 0.3454 -0.2704   2.5125 0.3295 -0.281 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.3341 -0.2779   2.4952 0.3393 -0.2744   2.5053 0.3307 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3527 -0.2512   2.5875 0.356 -0.2545   2.5125 0.356 -0.2545   2.5125 0.3527 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3262 -0.2777   2.5125 0.3262 -0.2777   2.5125 0.3295 -0.281   2.5875 0.3295 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.4938 0.3454 -0.2704   2.5125 0.356 -0.2545   2.5875 0.356 -0.2545   2.5875 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3454 -0.2704   2.5875 0.3295 -0.281   2.5125 0.3295 -0.281   2.4938 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.3295 -0.094   2.5053 0.3307 -0.0948   2.5053 0.3274 -0.0981   2.5125 0.3262 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3307 -0.0948   2.4992 0.3341 -0.0971   2.4992 0.3308 -0.1004   2.5053 0.3274 -0.0981 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.3341 -0.0971   2.4952 0.3393 -0.1006   2.4952 0.336 -0.1039   2.4992 0.3308 -0.1004 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.3393 -0.1006   2.4938 0.3454 -0.1046   2.4938 0.3421 -0.1079   2.4952 0.336 -0.1039 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.356 -0.1205   2.5125 0.3527 -0.1238   2.5053 0.3519 -0.1226   2.5053 0.3552 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3552 -0.1193   2.5053 0.3519 -0.1226   2.4992 0.3496 -0.1192   2.4992 0.3529 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.3529 -0.1159   2.4992 0.3496 -0.1192   2.4952 0.3461 -0.114   2.4952 0.3494 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.3494 -0.1107   2.4952 0.3461 -0.114   2.4938 0.3421 -0.1079   2.4938 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3307 -0.0948   2.5125 0.3295 -0.094   2.4938 0.3454 -0.1046   2.4952 0.3393 -0.1006 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.3341 -0.0971   2.5053 0.3307 -0.0948   2.4952 0.3393 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.3552 -0.1193   2.4952 0.3494 -0.1107   2.4938 0.3454 -0.1046   2.5125 0.356 -0.1205 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.3529 -0.1159   2.4952 0.3494 -0.1107   2.5053 0.3552 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3262 -0.0973   2.5875 0.3295 -0.094   2.5125 0.3295 -0.094   2.5125 0.3262 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3527 -0.1238   2.5125 0.3527 -0.1238   2.5125 0.356 -0.1205   2.5875 0.356 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.4938 0.3454 -0.1046   2.5125 0.3295 -0.094   2.5875 0.3295 -0.094   2.5875 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.3454 -0.1046   2.5875 0.356 -0.1205   2.5125 0.356 -0.1205   2.4938 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.169 -0.1205   2.5053 0.1698 -0.1193   2.5053 0.1731 -0.1226   2.5125 0.1723 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1698 -0.1193   2.4992 0.1721 -0.1159   2.4992 0.1754 -0.1192   2.5053 0.1731 -0.1226 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.1721 -0.1159   2.4952 0.1756 -0.1107   2.4952 0.1789 -0.114   2.4992 0.1754 -0.1192 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.1756 -0.1107   2.4938 0.1796 -0.1046   2.4938 0.1829 -0.1079   2.4952 0.1789 -0.114 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.1955 -0.094   2.5125 0.1988 -0.0973   2.5053 0.1976 -0.0981   2.5053 0.1943 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1943 -0.0948   2.5053 0.1976 -0.0981   2.4992 0.1942 -0.1004   2.4992 0.1909 -0.0971 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.1909 -0.0971   2.4992 0.1942 -0.1004   2.4952 0.189 -0.1039   2.4952 0.1857 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.1857 -0.1006   2.4952 0.189 -0.1039   2.4938 0.1829 -0.1079   2.4938 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1698 -0.1193   2.5125 0.169 -0.1205   2.4938 0.1796 -0.1046   2.4952 0.1756 -0.1107 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.1721 -0.1159   2.5053 0.1698 -0.1193   2.4952 0.1756 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1943 -0.0948   2.4952 0.1857 -0.1006   2.4938 0.1796 -0.1046   2.5125 0.1955 -0.094 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.1909 -0.0971   2.4952 0.1857 -0.1006   2.5053 0.1943 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1723 -0.1238   2.5875 0.169 -0.1205   2.5125 0.169 -0.1205   2.5125 0.1723 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1988 -0.0973   2.5125 0.1988 -0.0973   2.5125 0.1955 -0.094   2.5875 0.1955 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.4938 0.1796 -0.1046   2.5125 0.169 -0.1205   2.5875 0.169 -0.1205   2.5875 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1796 -0.1046   2.5875 0.1955 -0.094   2.5125 0.1955 -0.094   2.4938 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.1955 -0.281   2.5053 0.1943 -0.2802   2.5053 0.1976 -0.2769   2.5125 0.1988 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1943 -0.2802   2.4992 0.1909 -0.2779   2.4992 0.1942 -0.2746   2.5053 0.1976 -0.2769 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.1909 -0.2779   2.4952 0.1857 -0.2744   2.4952 0.189 -0.2711   2.4992 0.1942 -0.2746 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.1857 -0.2744   2.4938 0.1796 -0.2704   2.4938 0.1829 -0.2671   2.4952 0.189 -0.2711 LAYER thunderboltlrarm
+QUAD ld_black 2.5125 0.169 -0.2545   2.5125 0.1723 -0.2512   2.5053 0.1731 -0.2524   2.5053 0.1698 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1698 -0.2557   2.5053 0.1731 -0.2524   2.4992 0.1754 -0.2558   2.4992 0.1721 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.4992 0.1721 -0.2591   2.4992 0.1754 -0.2558   2.4952 0.1789 -0.261   2.4952 0.1756 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.4952 0.1756 -0.2643   2.4952 0.1789 -0.261   2.4938 0.1829 -0.2671   2.4938 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1943 -0.2802   2.5125 0.1955 -0.281   2.4938 0.1796 -0.2704   2.4952 0.1857 -0.2744 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.1909 -0.2779   2.5053 0.1943 -0.2802   2.4952 0.1857 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.5053 0.1698 -0.2557   2.4952 0.1756 -0.2643   2.4938 0.1796 -0.2704   2.5125 0.169 -0.2545 LAYER thunderboltlrarm
+TRI ld_black 2.4992 0.1721 -0.2591   2.4952 0.1756 -0.2643   2.5053 0.1698 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1988 -0.2777   2.5875 0.1955 -0.281   2.5125 0.1955 -0.281   2.5125 0.1988 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1723 -0.2512   2.5125 0.1723 -0.2512   2.5125 0.169 -0.2545   2.5875 0.169 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.4938 0.1796 -0.2704   2.5125 0.1955 -0.281   2.5875 0.1955 -0.281   2.5875 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.5875 0.1796 -0.2704   2.5875 0.169 -0.2545   2.5125 0.169 -0.2545   2.4938 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2625 -0.3375   2.6625 0.2625 -0.3375   2.6625 0.2051 -0.3261   2.625 0.2051 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2051 -0.3261   2.6625 0.2051 -0.3261   2.6625 0.1564 -0.2936   2.625 0.1564 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1564 -0.2936   2.6625 0.1564 -0.2936   2.6625 0.1239 -0.2449   2.625 0.1239 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1239 -0.2449   2.6625 0.1239 -0.2449   2.6625 0.1125 -0.1875   2.625 0.1125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1125 -0.1875   2.6625 0.1125 -0.1875   2.6625 0.1239 -0.1301   2.625 0.1239 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1239 -0.1301   2.6625 0.1239 -0.1301   2.6625 0.1564 -0.0814   2.625 0.1564 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.1564 -0.0814   2.6625 0.1564 -0.0814   2.6625 0.2051 -0.0489   2.625 0.2051 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2051 -0.0489   2.6625 0.2051 -0.0489   2.6625 0.2625 -0.0375   2.625 0.2625 -0.0375 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.2625 -0.0375   2.6625 0.2625 -0.0375   2.6625 0.3199 -0.0489   2.625 0.3199 -0.0489 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3199 -0.0489   2.6625 0.3199 -0.0489   2.6625 0.3686 -0.0814   2.625 0.3686 -0.0814 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3686 -0.0814   2.6625 0.3686 -0.0814   2.6625 0.4011 -0.1301   2.625 0.4011 -0.1301 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4011 -0.1301   2.6625 0.4011 -0.1301   2.6625 0.4125 -0.1875   2.625 0.4125 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4125 -0.1875   2.6625 0.4125 -0.1875   2.6625 0.4011 -0.2449   2.625 0.4011 -0.2449 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.4011 -0.2449   2.6625 0.4011 -0.2449   2.6625 0.3686 -0.2936   2.625 0.3686 -0.2936 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3686 -0.2936   2.6625 0.3686 -0.2936   2.6625 0.3199 -0.3261   2.625 0.3199 -0.3261 LAYER thunderboltlrarm
+QUAD ld_black 2.625 0.3199 -0.3261   2.6625 0.3199 -0.3261   2.6625 0.2625 -0.3375   2.625 0.2625 -0.3375 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1239 -0.1301   2.6625 0.1125 -0.1875   2.6625 0.15 -0.1875   2.6625 0.1586 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1564 -0.0814   2.6625 0.1239 -0.1301   2.6625 0.1586 -0.1444   2.6625 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.2051 -0.0489   2.6625 0.1564 -0.0814   2.6625 0.183 -0.108   2.6625 0.2194 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.2625 -0.0375   2.6625 0.2051 -0.0489   2.6625 0.2194 -0.0836   2.6625 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3199 -0.0489   2.6625 0.2625 -0.0375   2.6625 0.2625 -0.075   2.6625 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3686 -0.0814   2.6625 0.3199 -0.0489   2.6625 0.3056 -0.0836   2.6625 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.4011 -0.1301   2.6625 0.3686 -0.0814   2.6625 0.342 -0.108   2.6625 0.3664 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.4125 -0.1875   2.6625 0.4011 -0.1301   2.6625 0.3664 -0.1444   2.6625 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.4011 -0.2449   2.6625 0.4125 -0.1875   2.6625 0.375 -0.1875   2.6625 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3686 -0.2936   2.6625 0.4011 -0.2449   2.6625 0.3664 -0.2306   2.6625 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3199 -0.3261   2.6625 0.3686 -0.2936   2.6625 0.342 -0.267   2.6625 0.3056 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.2625 -0.3375   2.6625 0.3199 -0.3261   2.6625 0.3056 -0.2914   2.6625 0.2625 -0.3 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.2051 -0.3261   2.6625 0.2625 -0.3375   2.6625 0.2625 -0.3   2.6625 0.2194 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1564 -0.2936   2.6625 0.2051 -0.3261   2.6625 0.2194 -0.2914   2.6625 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1239 -0.2449   2.6625 0.1564 -0.2936   2.6625 0.183 -0.267   2.6625 0.1586 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1125 -0.1875   2.6625 0.1239 -0.2449   2.6625 0.1586 -0.2306   2.6625 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.3   2.8406 0.2194 -0.2914   2.6625 0.2194 -0.2914   2.6625 0.2625 -0.3 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2194 -0.2914   2.8406 0.183 -0.267   2.6625 0.183 -0.267   2.6625 0.2194 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.183 -0.267   2.8406 0.1586 -0.2306   2.6625 0.1586 -0.2306   2.6625 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1586 -0.2306   2.8406 0.15 -0.1875   2.6625 0.15 -0.1875   2.6625 0.1586 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.15 -0.1875   2.8406 0.1586 -0.1444   2.6625 0.1586 -0.1444   2.6625 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1586 -0.1444   2.8406 0.183 -0.108   2.6625 0.183 -0.108   2.6625 0.1586 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.183 -0.108   2.8406 0.2194 -0.0836   2.6625 0.2194 -0.0836   2.6625 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2194 -0.0836   2.8406 0.2625 -0.075   2.6625 0.2625 -0.075   2.6625 0.2194 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.075   2.8406 0.3056 -0.0836   2.6625 0.3056 -0.0836   2.6625 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3056 -0.0836   2.8406 0.342 -0.108   2.6625 0.342 -0.108   2.6625 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.342 -0.108   2.8406 0.3664 -0.1444   2.6625 0.3664 -0.1444   2.6625 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3664 -0.1444   2.8406 0.375 -0.1875   2.6625 0.375 -0.1875   2.6625 0.3664 -0.1444 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.375 -0.1875   2.8406 0.3664 -0.2306   2.6625 0.3664 -0.2306   2.6625 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3664 -0.2306   2.8406 0.342 -0.267   2.6625 0.342 -0.267   2.6625 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.342 -0.267   2.8406 0.3056 -0.2914   2.6625 0.3056 -0.2914   2.6625 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3056 -0.2914   2.8406 0.2625 -0.3   2.6625 0.2625 -0.3   2.6625 0.3056 -0.2914 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2553 -0.2986   2.8406 0.2438 -0.2963   2.8406 0.2625 -0.3 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2492 -0.2974   2.8406 0.2438 -0.2963   2.8421 0.2553 -0.2986 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2452 -0.2966   2.8406 0.2438 -0.2963   2.8461 0.2492 -0.2974 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2438 -0.2963   2.8406 0.2438 -0.2963   2.8522 0.2452 -0.2966 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2195 -0.2914   2.8406 0.2438 -0.2963   2.9625 0.2438 -0.2963   2.9625 0.2195 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.183 -0.267   2.8406 0.2195 -0.2914   2.9625 0.2195 -0.2914   2.9625 0.183 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1586 -0.2305   2.8406 0.183 -0.267   2.9625 0.183 -0.267   2.9625 0.1586 -0.2305 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.15 -0.1875   2.8406 0.1586 -0.2305   2.9625 0.1586 -0.2305   2.9625 0.15 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1586 -0.1445   2.8406 0.15 -0.1875   2.9625 0.15 -0.1875   2.9625 0.1586 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.183 -0.108   2.8406 0.1586 -0.1445   2.9625 0.1586 -0.1445   2.9625 0.183 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2195 -0.0836   2.8406 0.183 -0.108   2.9625 0.183 -0.108   2.9625 0.2195 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2195 -0.0836   2.9625 0.2195 -0.0836   2.9625 0.2438 -0.0787   2.8406 0.2438 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2553 -0.0764   2.8406 0.2625 -0.075   2.8406 0.2438 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2492 -0.0776   2.8421 0.2553 -0.0764   2.8406 0.2438 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2452 -0.0784   2.8461 0.2492 -0.0776   2.8406 0.2438 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2438 -0.0787   2.8522 0.2452 -0.0784   2.8406 0.2438 -0.0787 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2697 -0.0764   2.8406 0.2813 -0.0787   2.8406 0.2625 -0.075 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2758 -0.0776   2.8406 0.2813 -0.0787   2.8421 0.2697 -0.0764 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2798 -0.0784   2.8406 0.2813 -0.0787   2.8461 0.2758 -0.0776 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2813 -0.0787   2.8406 0.2813 -0.0787   2.8522 0.2798 -0.0784 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3056 -0.0836   2.8406 0.2813 -0.0787   2.9625 0.2813 -0.0787   2.9625 0.3056 -0.0836 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.342 -0.108   2.8406 0.3056 -0.0836   2.9625 0.3056 -0.0836   2.9625 0.342 -0.108 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3664 -0.1445   2.8406 0.342 -0.108   2.9625 0.342 -0.108   2.9625 0.3664 -0.1445 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.375 -0.1875   2.8406 0.3664 -0.1445   2.9625 0.3664 -0.1445   2.9625 0.375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3664 -0.2306   2.8406 0.375 -0.1875   2.9625 0.375 -0.1875   2.9625 0.3664 -0.2306 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.342 -0.267   2.8406 0.3664 -0.2306   2.9625 0.3664 -0.2306   2.9625 0.342 -0.267 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3055 -0.2914   2.8406 0.342 -0.267   2.9625 0.342 -0.267   2.9625 0.3055 -0.2914 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3056 -0.2914   2.9625 0.3056 -0.2914   2.9625 0.2813 -0.2963   2.8406 0.2813 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2697 -0.2986   2.8406 0.2625 -0.3   2.8406 0.2813 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2758 -0.2974   2.8421 0.2697 -0.2986   2.8406 0.2813 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2798 -0.2966   2.8461 0.2758 -0.2974   2.8406 0.2813 -0.2963 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2813 -0.2963   2.8522 0.2798 -0.2966   2.8406 0.2813 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2813 -0.3056   2.9625 0.2813 -0.2963   2.9625 0.3056 -0.2914   2.9625 0.3092 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3092 -0.3001   2.9625 0.3056 -0.2914   2.9625 0.3421 -0.2671   2.9625 0.3487 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3487 -0.2737   2.9625 0.3421 -0.2671   2.9625 0.3664 -0.2306   2.9625 0.3751 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3751 -0.2342   2.9625 0.3664 -0.2306   2.9625 0.375 -0.1875   2.9625 0.3844 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3844 -0.1875   2.9625 0.375 -0.1875   2.9625 0.3664 -0.1445   2.9625 0.3751 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3751 -0.1409   2.9625 0.3664 -0.1445   2.9625 0.3421 -0.1079   2.9625 0.3487 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3487 -0.1013   2.9625 0.3421 -0.1079   2.9625 0.3056 -0.0836   2.9625 0.3092 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3092 -0.0749   2.9625 0.3056 -0.0836   2.9625 0.2813 -0.0787   2.9625 0.2813 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2438 -0.0694   2.9625 0.2438 -0.0787   2.9625 0.2195 -0.0836   2.9625 0.2159 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2159 -0.0749   2.9625 0.2195 -0.0836   2.9625 0.1829 -0.1079   2.9625 0.1763 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1763 -0.1013   2.9625 0.1829 -0.1079   2.9625 0.1586 -0.1445   2.9625 0.1499 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1499 -0.1409   2.9625 0.1586 -0.1445   2.9625 0.15 -0.1875   2.9625 0.1406 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1406 -0.1875   2.9625 0.15 -0.1875   2.9625 0.1586 -0.2306   2.9625 0.1499 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1499 -0.2342   2.9625 0.1586 -0.2306   2.9625 0.1829 -0.2671   2.9625 0.1763 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1763 -0.2737   2.9625 0.1829 -0.2671   2.9625 0.2195 -0.2914   2.9625 0.2159 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2159 -0.3001   2.9625 0.2195 -0.2914   2.9625 0.2438 -0.2963   2.9625 0.2438 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2438 -0.3056   3 0.2438 -0.3056   3 0.2159 -0.3001   2.9625 0.2159 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1763 -0.2737   2.9625 0.2159 -0.3001   3 0.2159 -0.3001   3 0.1763 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1499 -0.2341   2.9625 0.1763 -0.2737   3 0.1763 -0.2737   3 0.1499 -0.2341 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1406 -0.1875   2.9625 0.1499 -0.2341   3 0.1499 -0.2341   3 0.1406 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1499 -0.1409   2.9625 0.1406 -0.1875   3 0.1406 -0.1875   3 0.1499 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1763 -0.1013   2.9625 0.1499 -0.1409   3 0.1499 -0.1409   3 0.1763 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2159 -0.0749   2.9625 0.1763 -0.1013   3 0.1763 -0.1013   3 0.2159 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2438 -0.0694   2.9625 0.2159 -0.0749   3 0.2159 -0.0749   3 0.2438 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2813 -0.0694   3 0.2813 -0.0694   3 0.3092 -0.0749   2.9625 0.3092 -0.0749 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3487 -0.1013   2.9625 0.3092 -0.0749   3 0.3092 -0.0749   3 0.3487 -0.1013 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3751 -0.1409   2.9625 0.3487 -0.1013   3 0.3487 -0.1013   3 0.3751 -0.1409 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3844 -0.1875   2.9625 0.3751 -0.1409   3 0.3751 -0.1409   3 0.3844 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3751 -0.2342   2.9625 0.3844 -0.1875   3 0.3844 -0.1875   3 0.3751 -0.2342 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3487 -0.2737   2.9625 0.3751 -0.2342   3 0.3751 -0.2342   3 0.3487 -0.2737 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3091 -0.3001   2.9625 0.3487 -0.2737   3 0.3487 -0.2737   3 0.3091 -0.3001 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2813 -0.3056   2.9625 0.3092 -0.3001   3 0.3092 -0.3001   3 0.2813 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.3   2.8406 0.2625 -0.2625   2.8421 0.2553 -0.2611   2.8421 0.2553 -0.2986 LAYER thunderboltlrarm
+QUAD ld_black 2.8421 0.2553 -0.2986   2.8421 0.2553 -0.2611   2.8461 0.2492 -0.2599   2.8461 0.2492 -0.2974 LAYER thunderboltlrarm
+QUAD ld_black 2.8461 0.2492 -0.2974   2.8461 0.2492 -0.2599   2.8522 0.2452 -0.2591   2.8522 0.2452 -0.2966 LAYER thunderboltlrarm
+QUAD ld_black 2.8522 0.2452 -0.2966   2.8522 0.2452 -0.2591   2.8594 0.2438 -0.2588   2.8594 0.2438 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2438 -0.2963   2.8594 0.2438 -0.2963   2.8594 0.2438 -0.2588   2.9625 0.2438 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2438 -0.2588   3 0.2438 -0.3056   2.9625 0.2438 -0.3056   2.9625 0.2438 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2338 -0.2568   3 0.2159 -0.3001   3 0.2438 -0.3056   3 0.2438 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2095 -0.2405   3 0.1763 -0.2737   3 0.2159 -0.3001   3 0.2338 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 3 0.1932 -0.2162   3 0.1499 -0.2342   3 0.1763 -0.2737   3 0.2095 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 3 0.1875 -0.1875   3 0.1406 -0.1875   3 0.1499 -0.2342   3 0.1932 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 3 0.1932 -0.1588   3 0.1499 -0.1409   3 0.1406 -0.1875   3 0.1875 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2095 -0.1345   3 0.1763 -0.1013   3 0.1499 -0.1409   3 0.1932 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2338 -0.1182   3 0.2159 -0.0749   3 0.1763 -0.1013   3 0.2095 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2438 -0.1162   3 0.2438 -0.0694   3 0.2159 -0.0749   3 0.2338 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2438 -0.0694   3 0.2438 -0.1162   2.9625 0.2438 -0.1162   2.9625 0.2438 -0.0694 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2438 -0.1162   2.8594 0.2438 -0.1162   2.8594 0.2438 -0.0787   2.9625 0.2438 -0.0787 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.1125   2.8406 0.2625 -0.075   2.8421 0.2553 -0.0764   2.8421 0.2553 -0.1139 LAYER thunderboltlrarm
+QUAD ld_black 2.8421 0.2553 -0.1139   2.8421 0.2553 -0.0764   2.8461 0.2492 -0.0776   2.8461 0.2492 -0.1151 LAYER thunderboltlrarm
+QUAD ld_black 2.8461 0.2492 -0.1151   2.8461 0.2492 -0.0776   2.8522 0.2452 -0.0784   2.8522 0.2452 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.8522 0.2452 -0.1159   2.8522 0.2452 -0.0784   2.8594 0.2438 -0.0787   2.8594 0.2438 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.1125   2.8421 0.2697 -0.1139   2.8421 0.2697 -0.0764   2.8406 0.2625 -0.075 LAYER thunderboltlrarm
+QUAD ld_black 2.8421 0.2697 -0.1139   2.8461 0.2758 -0.1151   2.8461 0.2758 -0.0776   2.8421 0.2697 -0.0764 LAYER thunderboltlrarm
+QUAD ld_black 2.8461 0.2758 -0.1151   2.8522 0.2798 -0.1159   2.8522 0.2798 -0.0784   2.8461 0.2758 -0.0776 LAYER thunderboltlrarm
+QUAD ld_black 2.8522 0.2798 -0.1159   2.8594 0.2813 -0.1162   2.8594 0.2813 -0.0787   2.8522 0.2798 -0.0784 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2813 -0.1162   2.9625 0.2813 -0.0787   2.8594 0.2813 -0.0787   2.8594 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2813 -0.0694   2.9625 0.2813 -0.0694   2.9625 0.2813 -0.1162   3 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2912 -0.1182   3 0.3092 -0.0749   3 0.2813 -0.0694   3 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 3 0.3155 -0.1345   3 0.3487 -0.1013   3 0.3092 -0.0749   3 0.2912 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 3 0.3318 -0.1588   3 0.3751 -0.1409   3 0.3487 -0.1013   3 0.3155 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 3 0.3375 -0.1875   3 0.3844 -0.1875   3 0.3751 -0.1409   3 0.3318 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 3 0.3318 -0.2162   3 0.3751 -0.2342   3 0.3844 -0.1875   3 0.3375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 3 0.3155 -0.2405   3 0.3487 -0.2737   3 0.3751 -0.2342   3 0.3318 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2912 -0.2568   3 0.3092 -0.3001   3 0.3487 -0.2737   3 0.3155 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2813 -0.2588   3 0.2813 -0.3056   3 0.3092 -0.3001   3 0.2912 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 3 0.2813 -0.2588   2.9625 0.2813 -0.2588   2.9625 0.2813 -0.3056   3 0.2813 -0.3056 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.2813 -0.2963   2.9625 0.2813 -0.2588   2.8594 0.2813 -0.2588   2.8594 0.2813 -0.2963 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.3   2.8421 0.2697 -0.2986   2.8421 0.2697 -0.2611   2.8406 0.2625 -0.2625 LAYER thunderboltlrarm
+QUAD ld_black 2.8421 0.2697 -0.2986   2.8461 0.2758 -0.2974   2.8461 0.2758 -0.2599   2.8421 0.2697 -0.2611 LAYER thunderboltlrarm
+QUAD ld_black 2.8461 0.2758 -0.2974   2.8522 0.2798 -0.2966   2.8522 0.2798 -0.2591   2.8461 0.2758 -0.2599 LAYER thunderboltlrarm
+QUAD ld_black 2.8522 0.2798 -0.2966   2.8594 0.2813 -0.2963   2.8594 0.2813 -0.2588   2.8522 0.2798 -0.2591 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2553 -0.2611   2.8406 0.2625 -0.2625   2.8406 0.2438 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2492 -0.2599   2.8421 0.2553 -0.2611   2.8406 0.2438 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2452 -0.2591   2.8461 0.2492 -0.2599   2.8406 0.2438 -0.2588 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2438 -0.2588   2.8522 0.2452 -0.2591   2.8406 0.2438 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2338 -0.2568   3 0.2338 -0.2568   3 0.2438 -0.2588   2.8406 0.2438 -0.2588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2095 -0.2405   3 0.2095 -0.2405   3 0.2338 -0.2568   2.8406 0.2338 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1932 -0.2162   3 0.1932 -0.2162   3 0.2095 -0.2405   2.8406 0.2095 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1875 -0.1875   3 0.1875 -0.1875   3 0.1932 -0.2162   2.8406 0.1932 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1932 -0.1588   3 0.1932 -0.1588   3 0.1875 -0.1875   2.8406 0.1875 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2095 -0.1345   3 0.2095 -0.1345   3 0.1932 -0.1588   2.8406 0.1932 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2338 -0.1182   3 0.2338 -0.1182   3 0.2095 -0.1345   2.8406 0.2095 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2338 -0.1182   2.8406 0.2438 -0.1162   3 0.2438 -0.1162   3 0.2338 -0.1182 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2553 -0.1139   2.8406 0.2438 -0.1162   2.8406 0.2625 -0.1125 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2492 -0.1151   2.8406 0.2438 -0.1162   2.8421 0.2553 -0.1139 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2452 -0.1159   2.8406 0.2438 -0.1162   2.8461 0.2492 -0.1151 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2438 -0.1162   2.8406 0.2438 -0.1162   2.8522 0.2452 -0.1159 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2697 -0.1139   2.8406 0.2625 -0.1125   2.8406 0.2813 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2758 -0.1151   2.8421 0.2697 -0.1139   2.8406 0.2813 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2798 -0.1159   2.8461 0.2758 -0.1151   2.8406 0.2813 -0.1162 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2813 -0.1162   2.8522 0.2798 -0.1159   2.8406 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2912 -0.1182   3 0.2912 -0.1182   3 0.2813 -0.1162   2.8406 0.2813 -0.1162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3155 -0.1345   3 0.3155 -0.1345   3 0.2912 -0.1182   2.8406 0.2912 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3318 -0.1588   3 0.3318 -0.1588   3 0.3155 -0.1345   2.8406 0.3155 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3375 -0.1875   3 0.3375 -0.1875   3 0.3318 -0.1588   2.8406 0.3318 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3318 -0.2162   3 0.3318 -0.2162   3 0.3375 -0.1875   2.8406 0.3375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3155 -0.2405   3 0.3155 -0.2405   3 0.3318 -0.2162   2.8406 0.3318 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2912 -0.2568   3 0.2912 -0.2568   3 0.3155 -0.2405   2.8406 0.3155 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2912 -0.2568   2.8406 0.2813 -0.2588   3 0.2813 -0.2588   3 0.2912 -0.2568 LAYER thunderboltlrarm
+TRI ld_black 2.8421 0.2697 -0.2611   2.8406 0.2813 -0.2588   2.8406 0.2625 -0.2625 LAYER thunderboltlrarm
+TRI ld_black 2.8461 0.2758 -0.2599   2.8406 0.2813 -0.2588   2.8421 0.2697 -0.2611 LAYER thunderboltlrarm
+TRI ld_black 2.8522 0.2798 -0.2591   2.8406 0.2813 -0.2588   2.8461 0.2758 -0.2599 LAYER thunderboltlrarm
+TRI ld_black 2.8594 0.2813 -0.2588   2.8406 0.2813 -0.2588   2.8522 0.2798 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.2625   2.625 0.2625 -0.2625   2.625 0.2338 -0.2568   2.8406 0.2338 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2338 -0.2568   2.625 0.2338 -0.2568   2.625 0.2095 -0.2405   2.8406 0.2095 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2095 -0.2405   2.625 0.2095 -0.2405   2.625 0.1932 -0.2162   2.8406 0.1932 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1932 -0.2162   2.625 0.1932 -0.2162   2.625 0.1875 -0.1875   2.8406 0.1875 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1875 -0.1875   2.625 0.1875 -0.1875   2.625 0.1932 -0.1588   2.8406 0.1932 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.1932 -0.1588   2.625 0.1932 -0.1588   2.625 0.2095 -0.1345   2.8406 0.2095 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2095 -0.1345   2.625 0.2095 -0.1345   2.625 0.2338 -0.1182   2.8406 0.2338 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2338 -0.1182   2.625 0.2338 -0.1182   2.625 0.2625 -0.1125   2.8406 0.2625 -0.1125 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2625 -0.1125   2.625 0.2625 -0.1125   2.625 0.2912 -0.1182   2.8406 0.2912 -0.1182 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2912 -0.1182   2.625 0.2912 -0.1182   2.625 0.3155 -0.1345   2.8406 0.3155 -0.1345 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3155 -0.1345   2.625 0.3155 -0.1345   2.625 0.3318 -0.1588   2.8406 0.3318 -0.1588 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3318 -0.1588   2.625 0.3318 -0.1588   2.625 0.3375 -0.1875   2.8406 0.3375 -0.1875 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3375 -0.1875   2.625 0.3375 -0.1875   2.625 0.3318 -0.2162   2.8406 0.3318 -0.2162 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3318 -0.2162   2.625 0.3318 -0.2162   2.625 0.3155 -0.2405   2.8406 0.3155 -0.2405 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.3155 -0.2405   2.625 0.3155 -0.2405   2.625 0.2912 -0.2568   2.8406 0.2912 -0.2568 LAYER thunderboltlrarm
+QUAD ld_black 2.8406 0.2912 -0.2568   2.625 0.2912 -0.2568   2.625 0.2625 -0.2625   2.8406 0.2625 -0.2625 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.169 -0.2545   2.8875 0.1723 -0.2512   2.8803 0.1731 -0.2524   2.8803 0.1698 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1698 -0.2557   2.8803 0.1731 -0.2524   2.8742 0.1754 -0.2558   2.8742 0.1721 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.1721 -0.2591   2.8742 0.1754 -0.2558   2.8702 0.1789 -0.261   2.8702 0.1756 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.1756 -0.2643   2.8702 0.1789 -0.261   2.8688 0.1829 -0.2671   2.8688 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.1955 -0.281   2.8803 0.1943 -0.2802   2.8803 0.1976 -0.2769   2.8875 0.1988 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1943 -0.2802   2.8742 0.1909 -0.2779   2.8742 0.1942 -0.2746   2.8803 0.1976 -0.2769 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.1909 -0.2779   2.8702 0.1857 -0.2744   2.8702 0.189 -0.2711   2.8742 0.1942 -0.2746 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.1857 -0.2744   2.8688 0.1796 -0.2704   2.8688 0.1829 -0.2671   2.8702 0.189 -0.2711 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1698 -0.2557   2.8702 0.1756 -0.2643   2.8688 0.1796 -0.2704   2.8875 0.169 -0.2545 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.1721 -0.2591   2.8702 0.1756 -0.2643   2.8803 0.1698 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1943 -0.2802   2.8875 0.1955 -0.281   2.8688 0.1796 -0.2704   2.8702 0.1857 -0.2744 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.1909 -0.2779   2.8803 0.1943 -0.2802   2.8702 0.1857 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1723 -0.2512   2.8875 0.1723 -0.2512   2.8875 0.169 -0.2545   2.9625 0.169 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1988 -0.2777   2.9625 0.1955 -0.281   2.8875 0.1955 -0.281   2.8875 0.1988 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.8688 0.1796 -0.2704   2.9625 0.1796 -0.2704   2.9625 0.169 -0.2545   2.8875 0.169 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1796 -0.2704   2.8688 0.1796 -0.2704   2.8875 0.1955 -0.281   2.9625 0.1955 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.1955 -0.094   2.8875 0.1988 -0.0973   2.8803 0.1976 -0.0981   2.8803 0.1943 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1943 -0.0948   2.8803 0.1976 -0.0981   2.8742 0.1942 -0.1004   2.8742 0.1909 -0.0971 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.1909 -0.0971   2.8742 0.1942 -0.1004   2.8702 0.189 -0.1039   2.8702 0.1857 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.1857 -0.1006   2.8702 0.189 -0.1039   2.8688 0.1829 -0.1079   2.8688 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.169 -0.1205   2.8803 0.1698 -0.1193   2.8803 0.1731 -0.1226   2.8875 0.1723 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1698 -0.1193   2.8742 0.1721 -0.1159   2.8742 0.1754 -0.1192   2.8803 0.1731 -0.1226 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.1721 -0.1159   2.8702 0.1756 -0.1107   2.8702 0.1789 -0.114   2.8742 0.1754 -0.1192 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.1756 -0.1107   2.8688 0.1796 -0.1046   2.8688 0.1829 -0.1079   2.8702 0.1789 -0.114 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1943 -0.0948   2.8702 0.1857 -0.1006   2.8688 0.1796 -0.1046   2.8875 0.1955 -0.094 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.1909 -0.0971   2.8702 0.1857 -0.1006   2.8803 0.1943 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.1698 -0.1193   2.8875 0.169 -0.1205   2.8688 0.1796 -0.1046   2.8702 0.1756 -0.1107 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.1721 -0.1159   2.8803 0.1698 -0.1193   2.8702 0.1756 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1988 -0.0973   2.8875 0.1988 -0.0973   2.8875 0.1955 -0.094   2.9625 0.1955 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1723 -0.1238   2.9625 0.169 -0.1205   2.8875 0.169 -0.1205   2.8875 0.1723 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.8688 0.1796 -0.1046   2.9625 0.1796 -0.1046   2.9625 0.1955 -0.094   2.8875 0.1955 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.1796 -0.1046   2.8688 0.1796 -0.1046   2.8875 0.169 -0.1205   2.9625 0.169 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.356 -0.1205   2.8875 0.3527 -0.1238   2.8803 0.3519 -0.1226   2.8803 0.3552 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3552 -0.1193   2.8803 0.3519 -0.1226   2.8742 0.3496 -0.1192   2.8742 0.3529 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.3529 -0.1159   2.8742 0.3496 -0.1192   2.8702 0.3461 -0.114   2.8702 0.3494 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.3494 -0.1107   2.8702 0.3461 -0.114   2.8688 0.3421 -0.1079   2.8688 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.3295 -0.094   2.8803 0.3307 -0.0948   2.8803 0.3274 -0.0981   2.8875 0.3262 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3307 -0.0948   2.8742 0.3341 -0.0971   2.8742 0.3308 -0.1004   2.8803 0.3274 -0.0981 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.3341 -0.0971   2.8702 0.3393 -0.1006   2.8702 0.336 -0.1039   2.8742 0.3308 -0.1004 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.3393 -0.1006   2.8688 0.3454 -0.1046   2.8688 0.3421 -0.1079   2.8702 0.336 -0.1039 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3552 -0.1193   2.8702 0.3494 -0.1107   2.8688 0.3454 -0.1046   2.8875 0.356 -0.1205 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.3529 -0.1159   2.8702 0.3494 -0.1107   2.8803 0.3552 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3307 -0.0948   2.8875 0.3295 -0.094   2.8688 0.3454 -0.1046   2.8702 0.3393 -0.1006 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.3341 -0.0971   2.8803 0.3307 -0.0948   2.8702 0.3393 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3527 -0.1238   2.8875 0.3527 -0.1238   2.8875 0.356 -0.1205   2.9625 0.356 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3262 -0.0973   2.9625 0.3295 -0.094   2.8875 0.3295 -0.094   2.8875 0.3262 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.8688 0.3454 -0.1046   2.9625 0.3454 -0.1046   2.9625 0.356 -0.1205   2.8875 0.356 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3454 -0.1046   2.8688 0.3454 -0.1046   2.8875 0.3295 -0.094   2.9625 0.3295 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.3295 -0.281   2.8875 0.3262 -0.2777   2.8803 0.3274 -0.2769   2.8803 0.3307 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3307 -0.2802   2.8803 0.3274 -0.2769   2.8742 0.3308 -0.2746   2.8742 0.3341 -0.2779 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.3341 -0.2779   2.8742 0.3308 -0.2746   2.8702 0.336 -0.2711   2.8702 0.3393 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.3393 -0.2744   2.8702 0.336 -0.2711   2.8688 0.3421 -0.2671   2.8688 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.8875 0.356 -0.2545   2.8803 0.3552 -0.2557   2.8803 0.3519 -0.2524   2.8875 0.3527 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3552 -0.2557   2.8742 0.3529 -0.2591   2.8742 0.3496 -0.2558   2.8803 0.3519 -0.2524 LAYER thunderboltlrarm
+QUAD ld_black 2.8742 0.3529 -0.2591   2.8702 0.3494 -0.2643   2.8702 0.3461 -0.261   2.8742 0.3496 -0.2558 LAYER thunderboltlrarm
+QUAD ld_black 2.8702 0.3494 -0.2643   2.8688 0.3454 -0.2704   2.8688 0.3421 -0.2671   2.8702 0.3461 -0.261 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3307 -0.2802   2.8702 0.3393 -0.2744   2.8688 0.3454 -0.2704   2.8875 0.3295 -0.281 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.3341 -0.2779   2.8702 0.3393 -0.2744   2.8803 0.3307 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.8803 0.3552 -0.2557   2.8875 0.356 -0.2545   2.8688 0.3454 -0.2704   2.8702 0.3494 -0.2643 LAYER thunderboltlrarm
+TRI ld_black 2.8742 0.3529 -0.2591   2.8803 0.3552 -0.2557   2.8702 0.3494 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3262 -0.2777   2.8875 0.3262 -0.2777   2.8875 0.3295 -0.281   2.9625 0.3295 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3527 -0.2512   2.9625 0.356 -0.2545   2.8875 0.356 -0.2545   2.8875 0.3527 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.8688 0.3454 -0.2704   2.9625 0.3454 -0.2704   2.9625 0.3295 -0.281   2.8875 0.3295 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.9625 0.3454 -0.2704   2.8688 0.3454 -0.2704   2.8875 0.356 -0.2545   2.9625 0.356 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.356 -0.2545   2.7375 0.3527 -0.2512   2.7447 0.3519 -0.2524   2.7447 0.3552 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3552 -0.2557   2.7447 0.3519 -0.2524   2.7508 0.3496 -0.2558   2.7508 0.3529 -0.2591 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.3529 -0.2591   2.7508 0.3496 -0.2558   2.7548 0.3461 -0.261   2.7548 0.3494 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.3494 -0.2643   2.7548 0.3461 -0.261   2.7563 0.3421 -0.2671   2.7563 0.3454 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.3295 -0.281   2.7447 0.3307 -0.2802   2.7447 0.3274 -0.2769   2.7375 0.3262 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3307 -0.2802   2.7508 0.3341 -0.2779   2.7508 0.3308 -0.2746   2.7447 0.3274 -0.2769 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.3341 -0.2779   2.7548 0.3393 -0.2744   2.7548 0.336 -0.2711   2.7508 0.3308 -0.2746 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.3393 -0.2744   2.7563 0.3454 -0.2704   2.7563 0.3421 -0.2671   2.7548 0.336 -0.2711 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3552 -0.2557   2.7548 0.3494 -0.2643   2.7563 0.3454 -0.2704   2.7375 0.356 -0.2545 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.3529 -0.2591   2.7548 0.3494 -0.2643   2.7447 0.3552 -0.2557 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3307 -0.2802   2.7375 0.3295 -0.281   2.7563 0.3454 -0.2704   2.7548 0.3393 -0.2744 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.3341 -0.2779   2.7447 0.3307 -0.2802   2.7548 0.3393 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3527 -0.2512   2.7375 0.3527 -0.2512   2.7375 0.356 -0.2545   2.6625 0.356 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3262 -0.2777   2.6625 0.3295 -0.281   2.7375 0.3295 -0.281   2.7375 0.3262 -0.2777 LAYER thunderboltlrarm
+QUAD ld_black 2.7563 0.3454 -0.2704   2.6625 0.3454 -0.2704   2.6625 0.356 -0.2545   2.7375 0.356 -0.2545 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3454 -0.2704   2.7563 0.3454 -0.2704   2.7375 0.3295 -0.281   2.6625 0.3295 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.3295 -0.094   2.7375 0.3262 -0.0973   2.7447 0.3274 -0.0981   2.7447 0.3307 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3307 -0.0948   2.7447 0.3274 -0.0981   2.7508 0.3308 -0.1004   2.7508 0.3341 -0.0971 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.3341 -0.0971   2.7508 0.3308 -0.1004   2.7548 0.336 -0.1039   2.7548 0.3393 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.3393 -0.1006   2.7548 0.336 -0.1039   2.7563 0.3421 -0.1079   2.7563 0.3454 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.356 -0.1205   2.7447 0.3552 -0.1193   2.7447 0.3519 -0.1226   2.7375 0.3527 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3552 -0.1193   2.7508 0.3529 -0.1159   2.7508 0.3496 -0.1192   2.7447 0.3519 -0.1226 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.3529 -0.1159   2.7548 0.3494 -0.1107   2.7548 0.3461 -0.114   2.7508 0.3496 -0.1192 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.3494 -0.1107   2.7563 0.3454 -0.1046   2.7563 0.3421 -0.1079   2.7548 0.3461 -0.114 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3307 -0.0948   2.7548 0.3393 -0.1006   2.7563 0.3454 -0.1046   2.7375 0.3295 -0.094 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.3341 -0.0971   2.7548 0.3393 -0.1006   2.7447 0.3307 -0.0948 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.3552 -0.1193   2.7375 0.356 -0.1205   2.7563 0.3454 -0.1046   2.7548 0.3494 -0.1107 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.3529 -0.1159   2.7447 0.3552 -0.1193   2.7548 0.3494 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3262 -0.0973   2.7375 0.3262 -0.0973   2.7375 0.3295 -0.094   2.6625 0.3295 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3527 -0.1238   2.6625 0.356 -0.1205   2.7375 0.356 -0.1205   2.7375 0.3527 -0.1238 LAYER thunderboltlrarm
+QUAD ld_black 2.7563 0.3454 -0.1046   2.6625 0.3454 -0.1046   2.6625 0.3295 -0.094   2.7375 0.3295 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.3454 -0.1046   2.7563 0.3454 -0.1046   2.7375 0.356 -0.1205   2.6625 0.356 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.169 -0.1205   2.7375 0.1723 -0.1238   2.7447 0.1731 -0.1226   2.7447 0.1698 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1698 -0.1193   2.7447 0.1731 -0.1226   2.7508 0.1754 -0.1192   2.7508 0.1721 -0.1159 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.1721 -0.1159   2.7508 0.1754 -0.1192   2.7548 0.1789 -0.114   2.7548 0.1756 -0.1107 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.1756 -0.1107   2.7548 0.1789 -0.114   2.7563 0.1829 -0.1079   2.7563 0.1796 -0.1046 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.1955 -0.094   2.7447 0.1943 -0.0948   2.7447 0.1976 -0.0981   2.7375 0.1988 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1943 -0.0948   2.7508 0.1909 -0.0971   2.7508 0.1942 -0.1004   2.7447 0.1976 -0.0981 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.1909 -0.0971   2.7548 0.1857 -0.1006   2.7548 0.189 -0.1039   2.7508 0.1942 -0.1004 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.1857 -0.1006   2.7563 0.1796 -0.1046   2.7563 0.1829 -0.1079   2.7548 0.189 -0.1039 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1698 -0.1193   2.7548 0.1756 -0.1107   2.7563 0.1796 -0.1046   2.7375 0.169 -0.1205 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.1721 -0.1159   2.7548 0.1756 -0.1107   2.7447 0.1698 -0.1193 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1943 -0.0948   2.7375 0.1955 -0.094   2.7563 0.1796 -0.1046   2.7548 0.1857 -0.1006 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.1909 -0.0971   2.7447 0.1943 -0.0948   2.7548 0.1857 -0.1006 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1723 -0.1238   2.7375 0.1723 -0.1238   2.7375 0.169 -0.1205   2.6625 0.169 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1988 -0.0973   2.6625 0.1955 -0.094   2.7375 0.1955 -0.094   2.7375 0.1988 -0.0973 LAYER thunderboltlrarm
+QUAD ld_black 2.7563 0.1796 -0.1046   2.6625 0.1796 -0.1046   2.6625 0.169 -0.1205   2.7375 0.169 -0.1205 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1796 -0.1046   2.7563 0.1796 -0.1046   2.7375 0.1955 -0.094   2.6625 0.1955 -0.094 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.1955 -0.281   2.7375 0.1988 -0.2777   2.7447 0.1976 -0.2769   2.7447 0.1943 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1943 -0.2802   2.7447 0.1976 -0.2769   2.7508 0.1942 -0.2746   2.7508 0.1909 -0.2779 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.1909 -0.2779   2.7508 0.1942 -0.2746   2.7548 0.189 -0.2711   2.7548 0.1857 -0.2744 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.1857 -0.2744   2.7548 0.189 -0.2711   2.7563 0.1829 -0.2671   2.7563 0.1796 -0.2704 LAYER thunderboltlrarm
+QUAD ld_black 2.7375 0.169 -0.2545   2.7447 0.1698 -0.2557   2.7447 0.1731 -0.2524   2.7375 0.1723 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1698 -0.2557   2.7508 0.1721 -0.2591   2.7508 0.1754 -0.2558   2.7447 0.1731 -0.2524 LAYER thunderboltlrarm
+QUAD ld_black 2.7508 0.1721 -0.2591   2.7548 0.1756 -0.2643   2.7548 0.1789 -0.261   2.7508 0.1754 -0.2558 LAYER thunderboltlrarm
+QUAD ld_black 2.7548 0.1756 -0.2643   2.7563 0.1796 -0.2704   2.7563 0.1829 -0.2671   2.7548 0.1789 -0.261 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1943 -0.2802   2.7548 0.1857 -0.2744   2.7563 0.1796 -0.2704   2.7375 0.1955 -0.281 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.1909 -0.2779   2.7548 0.1857 -0.2744   2.7447 0.1943 -0.2802 LAYER thunderboltlrarm
+QUAD ld_black 2.7447 0.1698 -0.2557   2.7375 0.169 -0.2545   2.7563 0.1796 -0.2704   2.7548 0.1756 -0.2643 LAYER thunderboltlrarm
+TRI ld_black 2.7508 0.1721 -0.2591   2.7447 0.1698 -0.2557   2.7548 0.1756 -0.2643 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1988 -0.2777   2.7375 0.1988 -0.2777   2.7375 0.1955 -0.281   2.6625 0.1955 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1723 -0.2512   2.6625 0.169 -0.2545   2.7375 0.169 -0.2545   2.7375 0.1723 -0.2512 LAYER thunderboltlrarm
+QUAD ld_black 2.7563 0.1796 -0.2704   2.6625 0.1796 -0.2704   2.6625 0.1955 -0.281   2.7375 0.1955 -0.281 LAYER thunderboltlrarm
+QUAD ld_black 2.6625 0.1796 -0.2704   2.7563 0.1796 -0.2704   2.7375 0.169 -0.2545   2.6625 0.169 -0.2545 LAYER thunderboltlrarm
+

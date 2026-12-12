@@ -1,0 +1,13 @@
+﻿// Source Engine Import: models/mw5/maddog5.mdl (MDL v48, skin 0)
+// Bounds: 7.639m W x 15.966m H x 11.505m L | Bones: 62 | Verts: 28802
+// Retexture: edit PNG files in textures/ or duplicate this .tdcad and change TEXTURE paths below.
+UNIT meters
+
+MAT maddog_body_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/maddog_body_woodland_arctic.png"
+MAT maddog_glass COLOR #FFFFFF ROUGH 0.25 METAL 0.25 TEXTURE "textures/maddog_glass.png"
+MAT maddog_var_woodland_arctic COLOR #FFFFFF ROUGH 0.535 METAL 0.04 TEXTURE "textures/maddog_var_woodland_arctic.png"
+MAT maddog_weapons COLOR #FFFFFF ROUGH 0.358 METAL 0.04 TEXTURE "textures/maddog_weapons.png"
+MAT maddog_missile COLOR #FFFFFF ROUGH 0.395 METAL 0.04 TEXTURE "textures/maddog_missile.png"
+
+LAYER character_mesh
+MESH "MadDog.obj" POS 0 0 0 LAYER character_mesh

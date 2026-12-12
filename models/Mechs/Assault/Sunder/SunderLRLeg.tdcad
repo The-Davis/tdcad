@@ -1,0 +1,929 @@
+﻿# Imported from LDraw: SunderLRLeg.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+
+LAYER hvygyr_t
+LAYER sunderlrleg
+
+# --- Preserved External Sub-Model References (1) ---
+REF hvygyr_t.tdcad POS -1.275 -0.6375 -0.7313 ROT 0 45 90 LAYER hvygyr_t
+
+# --- Sub-model / Layer: sunderlrleg (23 joined blocks, 891 detail faces) ---
+BOX ld_dark_gray POS 0 -0.075 0 SIZE 1.5 0.15 1.5 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.75 0.075 0 SIZE 0.75 0.15 1.5 LAYER sunderlrleg
+BOX ld_dark_gray POS 0.5625 0.075 0 SIZE 0.375 0.15 1.5 LAYER sunderlrleg
+BOX ld_dark_gray POS 0 0.375 -0.5625 SIZE 1.5 0.45 0.375 LAYER sunderlrleg
+BOX ld_dark_gray POS 0 0.375 0.5625 SIZE 1.5 0.45 0.375 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.9375 0.375 0 SIZE 0.375 0.45 1.5 LAYER sunderlrleg
+BOX ld_dark_gray POS 0.5625 0.375 0 SIZE 0.375 0.45 0.75 LAYER sunderlrleg
+BOX ld_white POS -1.125 0.825 -0.375 SIZE 0.75 0.45 0.75 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.9375 0.825 0.375 SIZE 0.375 0.45 0.75 LAYER sunderlrleg
+BOX ld_white POS 0 0.825 0 SIZE 1.5 0.45 1.5 LAYER sunderlrleg
+BOX ld_white POS 0.375 1.125 0 SIZE 0.75 0.15 1.5 LAYER sunderlrleg
+BOX ld_white POS -0.9375 1.125 0 SIZE 0.375 0.15 1.5 LAYER sunderlrleg
+BOX ld_white POS -0.375 1.125 -0.375 SIZE 0.75 0.15 0.75 LAYER sunderlrleg
+BOX ld_dark_gray POS 0.5625 1.425 0 SIZE 0.375 0.45 1.5 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.375 1.425 0.5625 SIZE 1.5 0.45 0.375 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.375 1.425 -0.5625 SIZE 1.5 0.45 0.375 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.9375 1.425 0 SIZE 0.375 0.45 0.75 LAYER sunderlrleg
+BOX ld_dark_gray POS 0.5625 1.725 0.1875 SIZE 0.375 0.15 1.125 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.9375 1.725 0.1875 SIZE 0.375 0.15 1.125 LAYER sunderlrleg
+BOX ld_dark_gray POS -0.75 1.725 -0.5625 SIZE 0.75 0.15 0.375 LAYER sunderlrleg
+BOX ld_dark_gray POS 0.375 1.725 -0.5625 SIZE 0.75 0.15 0.375 LAYER sunderlrleg
+BOX ld_white POS -0.1875 1.725 0 SIZE 0.375 0.15 1.5 LAYER sunderlrleg
+BOX ld_white POS 0.5625 2.325 0 SIZE 0.375 0.15 0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2074 -1.0761   0.375 0.1931 -1.0414   0.375 0.15 -1.05   0.375 0.15 -1.0875 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2561 -1.0436   0.375 0.2295 -1.017   0.375 0.1931 -1.0414   0.375 0.2074 -1.0761 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2886 -0.9949   0.375 0.2539 -0.9806   0.375 0.2295 -1.017   0.375 0.2561 -1.0436 LAYER sunderlrleg
+QUAD ld_white 0.375 0.3 -0.9375   0.375 0.2625 -0.9375   0.375 0.2539 -0.9806   0.375 0.2886 -0.9949 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2886 -0.8801   0.375 0.2539 -0.8944   0.375 0.2625 -0.9375   0.375 0.3 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2561 -0.8314   0.375 0.2295 -0.858   0.375 0.2539 -0.8944   0.375 0.2886 -0.8801 LAYER sunderlrleg
+QUAD ld_white 0.375 0.2074 -0.7989   0.375 0.1931 -0.8336   0.375 0.2295 -0.858   0.375 0.2561 -0.8314 LAYER sunderlrleg
+QUAD ld_white 0.375 0.15 -0.7875   0.375 0.15 -0.825   0.375 0.1931 -0.8336   0.375 0.2074 -0.7989 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0926 -0.7989   0.375 0.1069 -0.8336   0.375 0.15 -0.825   0.375 0.15 -0.7875 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0439 -0.8314   0.375 0.0705 -0.858   0.375 0.1069 -0.8336   0.375 0.0926 -0.7989 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0114 -0.8801   0.375 0.0461 -0.8944   0.375 0.0705 -0.858   0.375 0.0439 -0.8314 LAYER sunderlrleg
+QUAD ld_white 0.375 0 -0.9375   0.375 0.0375 -0.9375   0.375 0.0461 -0.8944   0.375 0.0114 -0.8801 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0114 -0.9949   0.375 0.0461 -0.9806   0.375 0.0375 -0.9375   0.375 0 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0439 -1.0436   0.375 0.0705 -1.017   0.375 0.0461 -0.9806   0.375 0.0114 -0.9949 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0926 -1.0761   0.375 0.1069 -1.0414   0.375 0.0705 -1.017   0.375 0.0439 -1.0436 LAYER sunderlrleg
+QUAD ld_white 0.375 0.15 -1.0875   0.375 0.15 -1.05   0.375 0.1069 -1.0414   0.375 0.0926 -1.0761 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2074 -1.0761   0.1875 0.15 -1.0875   0.1875 0.15 -1.05   0.1875 0.1931 -1.0414 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2561 -1.0436   0.1875 0.2074 -1.0761   0.1875 0.1931 -1.0414   0.1875 0.2295 -1.017 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2886 -0.9949   0.1875 0.2561 -1.0436   0.1875 0.2295 -1.017   0.1875 0.2539 -0.9806 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.3 -0.9375   0.1875 0.2886 -0.9949   0.1875 0.2539 -0.9806   0.1875 0.2625 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2886 -0.8801   0.1875 0.3 -0.9375   0.1875 0.2625 -0.9375   0.1875 0.2539 -0.8944 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2561 -0.8314   0.1875 0.2886 -0.8801   0.1875 0.2539 -0.8944   0.1875 0.2295 -0.858 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2074 -0.7989   0.1875 0.2561 -0.8314   0.1875 0.2295 -0.858   0.1875 0.1931 -0.8336 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -0.7875   0.1875 0.2074 -0.7989   0.1875 0.1931 -0.8336   0.1875 0.15 -0.825 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0926 -0.7989   0.1875 0.15 -0.7875   0.1875 0.15 -0.825   0.1875 0.1069 -0.8336 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0439 -0.8314   0.1875 0.0926 -0.7989   0.1875 0.1069 -0.8336   0.1875 0.0705 -0.858 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0114 -0.8801   0.1875 0.0439 -0.8314   0.1875 0.0705 -0.858   0.1875 0.0461 -0.8944 LAYER sunderlrleg
+QUAD ld_white 0.1875 0 -0.9375   0.1875 0.0114 -0.8801   0.1875 0.0461 -0.8944   0.1875 0.0375 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0114 -0.9949   0.1875 0 -0.9375   0.1875 0.0375 -0.9375   0.1875 0.0461 -0.9806 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0439 -1.0436   0.1875 0.0114 -0.9949   0.1875 0.0461 -0.9806   0.1875 0.0705 -1.017 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0926 -1.0761   0.1875 0.0439 -1.0436   0.1875 0.0705 -1.017   0.1875 0.1069 -1.0414 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -1.0875   0.1875 0.0926 -1.0761   0.1875 0.1069 -1.0414   0.1875 0.15 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2074 -1.0761   -0.1875 0.1931 -1.0414   -0.1875 0.15 -1.05   -0.1875 0.15 -1.0875 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2561 -1.0436   -0.1875 0.2295 -1.017   -0.1875 0.1931 -1.0414   -0.1875 0.2074 -1.0761 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2886 -0.9949   -0.1875 0.2539 -0.9806   -0.1875 0.2295 -1.017   -0.1875 0.2561 -1.0436 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.3 -0.9375   -0.1875 0.2625 -0.9375   -0.1875 0.2539 -0.9806   -0.1875 0.2886 -0.9949 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2886 -0.8801   -0.1875 0.2539 -0.8944   -0.1875 0.2625 -0.9375   -0.1875 0.3 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2561 -0.8314   -0.1875 0.2295 -0.858   -0.1875 0.2539 -0.8944   -0.1875 0.2886 -0.8801 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2074 -0.7989   -0.1875 0.1931 -0.8336   -0.1875 0.2295 -0.858   -0.1875 0.2561 -0.8314 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -0.7875   -0.1875 0.15 -0.825   -0.1875 0.1931 -0.8336   -0.1875 0.2074 -0.7989 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0926 -0.7989   -0.1875 0.1069 -0.8336   -0.1875 0.15 -0.825   -0.1875 0.15 -0.7875 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0439 -0.8314   -0.1875 0.0705 -0.858   -0.1875 0.1069 -0.8336   -0.1875 0.0926 -0.7989 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0114 -0.8801   -0.1875 0.0461 -0.8944   -0.1875 0.0705 -0.858   -0.1875 0.0439 -0.8314 LAYER sunderlrleg
+QUAD ld_white -0.1875 0 -0.9375   -0.1875 0.0375 -0.9375   -0.1875 0.0461 -0.8944   -0.1875 0.0114 -0.8801 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0114 -0.9949   -0.1875 0.0461 -0.9806   -0.1875 0.0375 -0.9375   -0.1875 0 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0439 -1.0436   -0.1875 0.0705 -1.017   -0.1875 0.0461 -0.9806   -0.1875 0.0114 -0.9949 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0926 -1.0761   -0.1875 0.1069 -1.0414   -0.1875 0.0705 -1.017   -0.1875 0.0439 -1.0436 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -1.0875   -0.1875 0.15 -1.05   -0.1875 0.1069 -1.0414   -0.1875 0.0926 -1.0761 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2074 -1.0761   -0.375 0.15 -1.0875   -0.375 0.15 -1.05   -0.375 0.1931 -1.0414 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2561 -1.0436   -0.375 0.2074 -1.0761   -0.375 0.1931 -1.0414   -0.375 0.2295 -1.017 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2886 -0.9949   -0.375 0.2561 -1.0436   -0.375 0.2295 -1.017   -0.375 0.2539 -0.9806 LAYER sunderlrleg
+QUAD ld_white -0.375 0.3 -0.9375   -0.375 0.2886 -0.9949   -0.375 0.2539 -0.9806   -0.375 0.2625 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2886 -0.8801   -0.375 0.3 -0.9375   -0.375 0.2625 -0.9375   -0.375 0.2539 -0.8944 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2561 -0.8314   -0.375 0.2886 -0.8801   -0.375 0.2539 -0.8944   -0.375 0.2295 -0.858 LAYER sunderlrleg
+QUAD ld_white -0.375 0.2074 -0.7989   -0.375 0.2561 -0.8314   -0.375 0.2295 -0.858   -0.375 0.1931 -0.8336 LAYER sunderlrleg
+QUAD ld_white -0.375 0.15 -0.7875   -0.375 0.2074 -0.7989   -0.375 0.1931 -0.8336   -0.375 0.15 -0.825 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0926 -0.7989   -0.375 0.15 -0.7875   -0.375 0.15 -0.825   -0.375 0.1069 -0.8336 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0439 -0.8314   -0.375 0.0926 -0.7989   -0.375 0.1069 -0.8336   -0.375 0.0705 -0.858 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0114 -0.8801   -0.375 0.0439 -0.8314   -0.375 0.0705 -0.858   -0.375 0.0461 -0.8944 LAYER sunderlrleg
+QUAD ld_white -0.375 0 -0.9375   -0.375 0.0114 -0.8801   -0.375 0.0461 -0.8944   -0.375 0.0375 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0114 -0.9949   -0.375 0 -0.9375   -0.375 0.0375 -0.9375   -0.375 0.0461 -0.9806 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0439 -1.0436   -0.375 0.0114 -0.9949   -0.375 0.0461 -0.9806   -0.375 0.0705 -1.017 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0926 -1.0761   -0.375 0.0439 -1.0436   -0.375 0.0705 -1.017   -0.375 0.1069 -1.0414 LAYER sunderlrleg
+QUAD ld_white -0.375 0.15 -1.0875   -0.375 0.0926 -1.0761   -0.375 0.1069 -1.0414   -0.375 0.15 -1.05 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 -0.75   0.375 0.0375 -0.8411   0.375 0.1875 -0.7949   0.375 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0375 -0.8411   0.1875 0.0375 -0.75   0.1875 0.1875 -0.75   0.1875 0.1875 -0.7949 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0375 -0.75   -0.1875 0.0375 -0.8411   -0.1875 0.1875 -0.7949   -0.1875 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0375 -0.8411   -0.375 0.0375 -0.75   -0.375 0.1875 -0.75   -0.375 0.1875 -0.7949 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 -0.8411   0.375 0.0375 -0.75   0.1875 0.0375 -0.75   0.1875 0.0375 -0.8411 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0375 -0.75   -0.375 0.0375 -0.8411   -0.1875 0.0375 -0.8411   -0.1875 0.0375 -0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.1875 -0.75   0.375 0.1875 -0.7949   0.1875 0.1875 -0.7949   0.1875 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.1875 -0.75   -0.1875 0.1875 -0.7949   -0.375 0.1875 -0.7949   -0.375 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0375 -0.9375   0.375 0.0375 -0.9375   0.375 0.0461 -0.9806   0.1875 0.0461 -0.9806 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0461 -0.9806   0.375 0.0461 -0.9806   0.375 0.0705 -1.017   0.1875 0.0705 -1.017 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0705 -1.017   0.375 0.0705 -1.017   0.375 0.1069 -1.0414   0.1875 0.1069 -1.0414 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.1069 -1.0414   0.375 0.1069 -1.0414   0.375 0.15 -1.05   0.1875 0.15 -1.05 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -1.05   0.375 0.15 -1.05   0.375 0.1931 -1.0414   0.1875 0.1931 -1.0414 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.1931 -1.0414   0.375 0.1931 -1.0414   0.375 0.2295 -1.017   0.1875 0.2295 -1.017 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2295 -1.017   0.375 0.2295 -1.017   0.375 0.2539 -0.9806   0.1875 0.2539 -0.9806 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2539 -0.9806   0.375 0.2539 -0.9806   0.375 0.2625 -0.9375   0.1875 0.2625 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2625 -0.9375   0.375 0.2625 -0.9375   0.375 0.2539 -0.8944   0.1875 0.2539 -0.8944 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2539 -0.8944   0.375 0.2539 -0.8944   0.375 0.2295 -0.858   0.1875 0.2295 -0.858 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2295 -0.858   0.375 0.2295 -0.858   0.375 0.1931 -0.8336   0.1875 0.1931 -0.8336 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.1931 -0.8336   0.375 0.1931 -0.8336   0.375 0.15 -0.825   0.1875 0.15 -0.825 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -0.825   0.375 0.15 -0.825   0.375 0.1069 -0.8336   0.1875 0.1069 -0.8336 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.1069 -0.8336   0.375 0.1069 -0.8336   0.375 0.0705 -0.858   0.1875 0.0705 -0.858 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0705 -0.858   0.375 0.0705 -0.858   0.375 0.0461 -0.8944   0.1875 0.0461 -0.8944 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0461 -0.8944   0.375 0.0461 -0.8944   0.375 0.0375 -0.9375   0.1875 0.0375 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0375 -0.9375   -0.1875 0.0461 -0.9806   -0.375 0.0461 -0.9806   -0.375 0.0375 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0461 -0.9806   -0.1875 0.0705 -1.017   -0.375 0.0705 -1.017   -0.375 0.0461 -0.9806 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0705 -1.017   -0.1875 0.1069 -1.0414   -0.375 0.1069 -1.0414   -0.375 0.0705 -1.017 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.1069 -1.0414   -0.1875 0.15 -1.05   -0.375 0.15 -1.05   -0.375 0.1069 -1.0414 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -1.05   -0.1875 0.1931 -1.0414   -0.375 0.1931 -1.0414   -0.375 0.15 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.1931 -1.0414   -0.1875 0.2295 -1.017   -0.375 0.2295 -1.017   -0.375 0.1931 -1.0414 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2295 -1.017   -0.1875 0.2539 -0.9806   -0.375 0.2539 -0.9806   -0.375 0.2295 -1.017 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2539 -0.9806   -0.1875 0.2625 -0.9375   -0.375 0.2625 -0.9375   -0.375 0.2539 -0.9806 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2625 -0.9375   -0.1875 0.2539 -0.8944   -0.375 0.2539 -0.8944   -0.375 0.2625 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2539 -0.8944   -0.1875 0.2295 -0.858   -0.375 0.2295 -0.858   -0.375 0.2539 -0.8944 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2295 -0.858   -0.1875 0.1931 -0.8336   -0.375 0.1931 -0.8336   -0.375 0.2295 -0.858 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.1931 -0.8336   -0.1875 0.15 -0.825   -0.375 0.15 -0.825   -0.375 0.1931 -0.8336 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -0.825   -0.1875 0.1069 -0.8336   -0.375 0.1069 -0.8336   -0.375 0.15 -0.825 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.1069 -0.8336   -0.1875 0.0705 -0.858   -0.375 0.0705 -0.858   -0.375 0.1069 -0.8336 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0705 -0.858   -0.1875 0.0461 -0.8944   -0.375 0.0461 -0.8944   -0.375 0.0705 -0.858 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0461 -0.8944   -0.1875 0.0375 -0.9375   -0.375 0.0375 -0.9375   -0.375 0.0461 -0.8944 LAYER sunderlrleg
+QUAD ld_white 0.1875 0 -0.9375   0.1875 0.0114 -0.9949   0.375 0.0114 -0.9949   0.375 0 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0114 -0.9949   0.1875 0.0439 -1.0436   0.375 0.0439 -1.0436   0.375 0.0114 -0.9949 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0439 -1.0436   0.1875 0.0926 -1.0761   0.375 0.0926 -1.0761   0.375 0.0439 -1.0436 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0926 -1.0761   0.1875 0.15 -1.0875   0.375 0.15 -1.0875   0.375 0.0926 -1.0761 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -1.0875   0.1875 0.2074 -1.0761   0.375 0.2074 -1.0761   0.375 0.15 -1.0875 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2074 -1.0761   0.1875 0.2561 -1.0436   0.375 0.2561 -1.0436   0.375 0.2074 -1.0761 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2561 -1.0436   0.1875 0.2886 -0.9949   0.375 0.2886 -0.9949   0.375 0.2561 -1.0436 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2886 -0.9949   0.1875 0.3 -0.9375   0.375 0.3 -0.9375   0.375 0.2886 -0.9949 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.3 -0.9375   0.1875 0.2886 -0.8801   0.375 0.2886 -0.8801   0.375 0.3 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2886 -0.8801   0.1875 0.2561 -0.8314   0.375 0.2561 -0.8314   0.375 0.2886 -0.8801 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2561 -0.8314   0.1875 0.2074 -0.7989   0.375 0.2074 -0.7989   0.375 0.2561 -0.8314 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.2074 -0.7989   0.1875 0.15 -0.7875   0.375 0.15 -0.7875   0.375 0.2074 -0.7989 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.15 -0.7875   0.1875 0.0926 -0.7989   0.375 0.0926 -0.7989   0.375 0.15 -0.7875 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0926 -0.7989   0.1875 0.0439 -0.8314   0.375 0.0439 -0.8314   0.375 0.0926 -0.7989 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0439 -0.8314   0.1875 0.0114 -0.8801   0.375 0.0114 -0.8801   0.375 0.0439 -0.8314 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0114 -0.8801   0.1875 0 -0.9375   0.375 0 -0.9375   0.375 0.0114 -0.8801 LAYER sunderlrleg
+QUAD ld_white -0.1875 0 -0.9375   -0.375 0 -0.9375   -0.375 0.0114 -0.9949   -0.1875 0.0114 -0.9949 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0114 -0.9949   -0.375 0.0114 -0.9949   -0.375 0.0439 -1.0436   -0.1875 0.0439 -1.0436 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0439 -1.0436   -0.375 0.0439 -1.0436   -0.375 0.0926 -1.0761   -0.1875 0.0926 -1.0761 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0926 -1.0761   -0.375 0.0926 -1.0761   -0.375 0.15 -1.0875   -0.1875 0.15 -1.0875 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -1.0875   -0.375 0.15 -1.0875   -0.375 0.2074 -1.0761   -0.1875 0.2074 -1.0761 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2074 -1.0761   -0.375 0.2074 -1.0761   -0.375 0.2561 -1.0436   -0.1875 0.2561 -1.0436 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2561 -1.0436   -0.375 0.2561 -1.0436   -0.375 0.2886 -0.9949   -0.1875 0.2886 -0.9949 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2886 -0.9949   -0.375 0.2886 -0.9949   -0.375 0.3 -0.9375   -0.1875 0.3 -0.9375 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.3 -0.9375   -0.375 0.3 -0.9375   -0.375 0.2886 -0.8801   -0.1875 0.2886 -0.8801 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2886 -0.8801   -0.375 0.2886 -0.8801   -0.375 0.2561 -0.8314   -0.1875 0.2561 -0.8314 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2561 -0.8314   -0.375 0.2561 -0.8314   -0.375 0.2074 -0.7989   -0.1875 0.2074 -0.7989 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.2074 -0.7989   -0.375 0.2074 -0.7989   -0.375 0.15 -0.7875   -0.1875 0.15 -0.7875 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.15 -0.7875   -0.375 0.15 -0.7875   -0.375 0.0926 -0.7989   -0.1875 0.0926 -0.7989 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0926 -0.7989   -0.375 0.0926 -0.7989   -0.375 0.0439 -0.8314   -0.1875 0.0439 -0.8314 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0439 -0.8314   -0.375 0.0439 -0.8314   -0.375 0.0114 -0.8801   -0.1875 0.0114 -0.8801 LAYER sunderlrleg
+QUAD ld_white -0.1875 0.0114 -0.8801   -0.375 0.0114 -0.8801   -0.375 0 -0.9375   -0.1875 0 -0.9375 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 -0.75   0.3 0.0375 -0.675   -0.3 0.0375 -0.675   -0.375 0.0375 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0375 0.75   -0.3 0.0375 0.675   0.3 0.0375 0.675   0.375 0.0375 0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 0.75   0.3 0.0375 0.675   0.3 0.0375 -0.675   0.375 0.0375 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.0375 -0.75   -0.3 0.0375 -0.675   -0.3 0.0375 0.675   -0.375 0.0375 0.75 LAYER sunderlrleg
+QUAD ld_white -0.3 0.0375 -0.675   0.3 0.0375 -0.675   0.3 0.1125 -0.675   -0.3 0.1125 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.3 0.0375 0.675   -0.3 0.0375 -0.675   -0.3 0.1125 -0.675   -0.3 0.1125 0.675 LAYER sunderlrleg
+QUAD ld_white 0.3 0.0375 0.675   -0.3 0.0375 0.675   -0.3 0.1125 0.675   0.3 0.1125 0.675 LAYER sunderlrleg
+QUAD ld_white 0.3 0.0375 -0.675   0.3 0.0375 0.675   0.3 0.1125 0.675   0.3 0.1125 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.3 0.1125 0.675   -0.075 0.1125 -0.3   0.075 0.1125 -0.3   0.3 0.1125 0.675 LAYER sunderlrleg
+QUAD ld_white 0.3 0.1125 0.675   0.075 0.1125 -0.3   0.075 0.1125 -0.45   0.3 0.1125 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.3 0.1125 -0.675   -0.075 0.1125 -0.45   -0.075 0.1125 -0.3   -0.3 0.1125 0.675 LAYER sunderlrleg
+QUAD ld_white 0.1875 0.0375 -0.75   -0.1875 0.0375 -0.75   -0.1875 0.1875 -0.75   0.1875 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 0.75   0.375 0.1875 0.75   -0.375 0.1875 0.75   -0.375 0.0375 0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.0375 -0.75   0.375 0.1875 -0.75   0.375 0.1875 0.75   0.375 0.0375 0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.1875 -0.75   -0.375 0.0375 -0.75   -0.375 0.0375 0.75   -0.375 0.1875 0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.1875 -0.75   -0.075 0.1875 -0.45   0.075 0.1875 -0.45   0.375 0.1875 -0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.1875 0.75   0.075 0.1875 -0.3   -0.075 0.1875 -0.3   -0.375 0.1875 0.75 LAYER sunderlrleg
+QUAD ld_white 0.375 0.1875 -0.75   0.075 0.1875 -0.45   0.075 0.1875 -0.3   0.375 0.1875 0.75 LAYER sunderlrleg
+QUAD ld_white -0.375 0.1875 0.75   -0.075 0.1875 -0.3   -0.075 0.1875 -0.45   -0.375 0.1875 -0.75 LAYER sunderlrleg
+TRI ld_white 0.0693 0.1125 -0.4037   0.075 0.1125 -0.45   0.075 0.1125 -0.375 LAYER sunderlrleg
+TRI ld_white 0.053 0.1125 -0.428   0.075 0.1125 -0.45   0.0693 0.1125 -0.4037 LAYER sunderlrleg
+TRI ld_white 0.0287 0.1125 -0.4443   0.075 0.1125 -0.45   0.053 0.1125 -0.428 LAYER sunderlrleg
+TRI ld_white 0 0.1125 -0.45   0.075 0.1125 -0.45   0.0287 0.1125 -0.4443 LAYER sunderlrleg
+TRI ld_white -0.0287 0.1125 -0.4443   -0.075 0.1125 -0.45   0 0.1125 -0.45 LAYER sunderlrleg
+TRI ld_white -0.053 0.1125 -0.428   -0.075 0.1125 -0.45   -0.0287 0.1125 -0.4443 LAYER sunderlrleg
+TRI ld_white -0.0693 0.1125 -0.4037   -0.075 0.1125 -0.45   -0.053 0.1125 -0.428 LAYER sunderlrleg
+TRI ld_white -0.075 0.1125 -0.375   -0.075 0.1125 -0.45   -0.0693 0.1125 -0.4037 LAYER sunderlrleg
+TRI ld_white -0.0693 0.1125 -0.3463   -0.075 0.1125 -0.3   -0.075 0.1125 -0.375 LAYER sunderlrleg
+TRI ld_white -0.053 0.1125 -0.322   -0.075 0.1125 -0.3   -0.0693 0.1125 -0.3463 LAYER sunderlrleg
+TRI ld_white -0.0287 0.1125 -0.3057   -0.075 0.1125 -0.3   -0.053 0.1125 -0.322 LAYER sunderlrleg
+TRI ld_white 0 0.1125 -0.3   -0.075 0.1125 -0.3   -0.0287 0.1125 -0.3057 LAYER sunderlrleg
+TRI ld_white 0.0287 0.1125 -0.3057   0.075 0.1125 -0.3   0 0.1125 -0.3 LAYER sunderlrleg
+TRI ld_white 0.053 0.1125 -0.322   0.075 0.1125 -0.3   0.0287 0.1125 -0.3057 LAYER sunderlrleg
+TRI ld_white 0.0693 0.1125 -0.3463   0.075 0.1125 -0.3   0.053 0.1125 -0.322 LAYER sunderlrleg
+TRI ld_white 0.075 0.1125 -0.375   0.075 0.1125 -0.3   0.0693 0.1125 -0.3463 LAYER sunderlrleg
+TRI ld_white 0.0693 0.1875 -0.4037   0.075 0.1875 -0.375   0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white 0.053 0.1875 -0.428   0.0693 0.1875 -0.4037   0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white 0.0287 0.1875 -0.4443   0.053 0.1875 -0.428   0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white 0 0.1875 -0.45   0.0287 0.1875 -0.4443   0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white -0.0287 0.1875 -0.4443   0 0.1875 -0.45   -0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white -0.053 0.1875 -0.428   -0.0287 0.1875 -0.4443   -0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white -0.0693 0.1875 -0.4037   -0.053 0.1875 -0.428   -0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white -0.075 0.1875 -0.375   -0.0693 0.1875 -0.4037   -0.075 0.1875 -0.45 LAYER sunderlrleg
+TRI ld_white -0.0693 0.1875 -0.3463   -0.075 0.1875 -0.375   -0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white -0.053 0.1875 -0.322   -0.0693 0.1875 -0.3463   -0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white -0.0287 0.1875 -0.3057   -0.053 0.1875 -0.322   -0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white 0 0.1875 -0.3   -0.0287 0.1875 -0.3057   -0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white 0.0287 0.1875 -0.3057   0 0.1875 -0.3   0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white 0.053 0.1875 -0.322   0.0287 0.1875 -0.3057   0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white 0.0693 0.1875 -0.3463   0.053 0.1875 -0.322   0.075 0.1875 -0.3 LAYER sunderlrleg
+TRI ld_white 0.075 0.1875 -0.375   0.0693 0.1875 -0.3463   0.075 0.1875 -0.3 LAYER sunderlrleg
+QUAD ld_white 0.075 0.1125 -0.375   0.075 0.1875 -0.375   0.0693 0.1875 -0.4037   0.0693 0.1125 -0.4037 LAYER sunderlrleg
+QUAD ld_white 0.0693 0.1125 -0.4037   0.0693 0.1875 -0.4037   0.053 0.1875 -0.428   0.053 0.1125 -0.428 LAYER sunderlrleg
+QUAD ld_white 0.053 0.1125 -0.428   0.053 0.1875 -0.428   0.0287 0.1875 -0.4443   0.0287 0.1125 -0.4443 LAYER sunderlrleg
+QUAD ld_white 0.0287 0.1125 -0.4443   0.0287 0.1875 -0.4443   0 0.1875 -0.45   0 0.1125 -0.45 LAYER sunderlrleg
+QUAD ld_white 0 0.1125 -0.45   0 0.1875 -0.45   -0.0287 0.1875 -0.4443   -0.0287 0.1125 -0.4443 LAYER sunderlrleg
+QUAD ld_white -0.0287 0.1125 -0.4443   -0.0287 0.1875 -0.4443   -0.053 0.1875 -0.428   -0.053 0.1125 -0.428 LAYER sunderlrleg
+QUAD ld_white -0.053 0.1125 -0.428   -0.053 0.1875 -0.428   -0.0693 0.1875 -0.4037   -0.0693 0.1125 -0.4037 LAYER sunderlrleg
+QUAD ld_white -0.0693 0.1125 -0.4037   -0.0693 0.1875 -0.4037   -0.075 0.1875 -0.375   -0.075 0.1125 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.075 0.1125 -0.375   -0.075 0.1875 -0.375   -0.0693 0.1875 -0.3463   -0.0693 0.1125 -0.3463 LAYER sunderlrleg
+QUAD ld_white -0.0693 0.1125 -0.3463   -0.0693 0.1875 -0.3463   -0.053 0.1875 -0.322   -0.053 0.1125 -0.322 LAYER sunderlrleg
+QUAD ld_white -0.053 0.1125 -0.322   -0.053 0.1875 -0.322   -0.0287 0.1875 -0.3057   -0.0287 0.1125 -0.3057 LAYER sunderlrleg
+QUAD ld_white -0.0287 0.1125 -0.3057   -0.0287 0.1875 -0.3057   0 0.1875 -0.3   0 0.1125 -0.3 LAYER sunderlrleg
+QUAD ld_white 0 0.1125 -0.3   0 0.1875 -0.3   0.0287 0.1875 -0.3057   0.0287 0.1125 -0.3057 LAYER sunderlrleg
+QUAD ld_white 0.0287 0.1125 -0.3057   0.0287 0.1875 -0.3057   0.053 0.1875 -0.322   0.053 0.1125 -0.322 LAYER sunderlrleg
+QUAD ld_white 0.053 0.1125 -0.322   0.053 0.1875 -0.322   0.0693 0.1875 -0.3463   0.0693 0.1125 -0.3463 LAYER sunderlrleg
+QUAD ld_white 0.0693 0.1125 -0.3463   0.0693 0.1875 -0.3463   0.075 0.1875 -0.375   0.075 0.1125 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.075 0.1125 -0.45   -0.075 0.1125 -0.45   -0.3 0.1125 -0.675   0.3 0.1125 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.675 0.375 0.9   -0.075 0.375 0.9   -0.075 0.375 0.825   -0.675 0.375 0.825 LAYER sunderlrleg
+QUAD ld_white -0.675 0.975 0.9   -0.675 0.375 0.9   -0.675 0.375 0.825   -0.675 0.975 0.825 LAYER sunderlrleg
+QUAD ld_white -0.075 0.975 0.9   -0.675 0.975 0.9   -0.675 0.975 0.825   -0.075 0.975 0.825 LAYER sunderlrleg
+QUAD ld_white -0.075 0.375 0.9   -0.075 0.975 0.9   -0.075 0.975 0.825   -0.075 0.375 0.825 LAYER sunderlrleg
+QUAD ld_white -0.075 1.05 0.7875   -0.075 1.2 0.7875   -0.3 1.2 0.7875   -0.3 1.05 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.675 1.05 0.7875   -0.45 1.05 0.7875   -0.45 1.2 0.7875   -0.675 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.675 1.05 0.075   -0.075 1.05 0.075   -0.075 1.125 0.075   -0.675 1.125 0.075 LAYER sunderlrleg
+QUAD ld_white -0.75 1.05 0   -0.75 1.2 0   0 1.2 0   0 1.05 0 LAYER sunderlrleg
+QUAD ld_white 0 0.3 0.9   -0.075 0.375 0.9   -0.675 0.375 0.9   -0.75 0.3 0.9 LAYER sunderlrleg
+QUAD ld_white -0.75 0.3 0.9   -0.675 0.375 0.9   -0.675 0.975 0.9   -0.75 1.05 0.9 LAYER sunderlrleg
+QUAD ld_white -0.75 1.05 0.9   -0.675 0.975 0.9   -0.075 0.975 0.9   0 1.05 0.9 LAYER sunderlrleg
+QUAD ld_white 0 1.05 0.9   -0.075 0.975 0.9   -0.075 0.375 0.9   0 0.3 0.9 LAYER sunderlrleg
+QUAD ld_white 0 1.2 0.9   -0.075 1.2 0.9   -0.075 1.05 0.9   0 1.05 0.9 LAYER sunderlrleg
+QUAD ld_white -0.675 1.05 0.9   -0.675 1.2 0.9   -0.75 1.2 0.9   -0.75 1.05 0.9 LAYER sunderlrleg
+QUAD ld_white -0.3 1.2 0.9   -0.45 1.2 0.9   -0.45 1.05 0.9   -0.3 1.05 0.9 LAYER sunderlrleg
+TRI ld_white -0.2364 0.7324 0.825   -0.225 0.675 0.825   -0.225 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.2689 0.7811 0.825   -0.2364 0.7324 0.825   -0.225 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.3176 0.8136 0.825   -0.2689 0.7811 0.825   -0.225 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.375 0.825 0.825   -0.3176 0.8136 0.825   -0.225 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.4324 0.8136 0.825   -0.375 0.825 0.825   -0.525 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.4811 0.7811 0.825   -0.4324 0.8136 0.825   -0.525 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.5136 0.7324 0.825   -0.4811 0.7811 0.825   -0.525 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.525 0.675 0.825   -0.5136 0.7324 0.825   -0.525 0.825 0.825 LAYER sunderlrleg
+TRI ld_white -0.5136 0.6176 0.825   -0.525 0.675 0.825   -0.525 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.4811 0.5689 0.825   -0.5136 0.6176 0.825   -0.525 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.4324 0.5364 0.825   -0.4811 0.5689 0.825   -0.525 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.375 0.525 0.825   -0.4324 0.5364 0.825   -0.525 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.3176 0.5364 0.825   -0.375 0.525 0.825   -0.225 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.2689 0.5689 0.825   -0.3176 0.5364 0.825   -0.225 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.2364 0.6176 0.825   -0.2689 0.5689 0.825   -0.225 0.525 0.825 LAYER sunderlrleg
+TRI ld_white -0.225 0.675 0.825   -0.2364 0.6176 0.825   -0.225 0.525 0.825 LAYER sunderlrleg
+QUAD ld_white -0.075 0.375 0.825   -0.225 0.525 0.825   -0.525 0.525 0.825   -0.675 0.375 0.825 LAYER sunderlrleg
+QUAD ld_white -0.675 0.375 0.825   -0.525 0.525 0.825   -0.525 0.825 0.825   -0.675 0.975 0.825 LAYER sunderlrleg
+QUAD ld_white -0.675 0.975 0.825   -0.525 0.825 0.825   -0.225 0.825 0.825   -0.075 0.975 0.825 LAYER sunderlrleg
+QUAD ld_white -0.075 0.975 0.825   -0.225 0.825 0.825   -0.225 0.525 0.825   -0.075 0.375 0.825 LAYER sunderlrleg
+TRI ld_white -0.2711 0.6319 0.75   -0.2625 0.675 0.75   -0.2625 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.2955 0.5955 0.75   -0.2711 0.6319 0.75   -0.2625 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.3319 0.5711 0.75   -0.2955 0.5955 0.75   -0.2625 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.375 0.5625 0.75   -0.3319 0.5711 0.75   -0.2625 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.4181 0.5711 0.75   -0.375 0.5625 0.75   -0.4875 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.4545 0.5955 0.75   -0.4181 0.5711 0.75   -0.4875 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.4789 0.6319 0.75   -0.4545 0.5955 0.75   -0.4875 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.4875 0.675 0.75   -0.4789 0.6319 0.75   -0.4875 0.5625 0.75 LAYER sunderlrleg
+TRI ld_white -0.4789 0.7181 0.75   -0.4875 0.675 0.75   -0.4875 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.4545 0.7545 0.75   -0.4789 0.7181 0.75   -0.4875 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.4181 0.7789 0.75   -0.4545 0.7545 0.75   -0.4875 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.375 0.7875 0.75   -0.4181 0.7789 0.75   -0.4875 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.3319 0.7789 0.75   -0.375 0.7875 0.75   -0.2625 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.2955 0.7545 0.75   -0.3319 0.7789 0.75   -0.2625 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.2711 0.7181 0.75   -0.2955 0.7545 0.75   -0.2625 0.7875 0.75 LAYER sunderlrleg
+TRI ld_white -0.2625 0.675 0.75   -0.2711 0.7181 0.75   -0.2625 0.7875 0.75 LAYER sunderlrleg
+QUAD ld_white -0.75 0.3 0.75   -0.4875 0.5625 0.75   -0.2625 0.5625 0.75   0 0.3 0.75 LAYER sunderlrleg
+QUAD ld_white -0.75 1.05 0.75   -0.4875 0.7875 0.75   -0.4875 0.5625 0.75   -0.75 0.3 0.75 LAYER sunderlrleg
+QUAD ld_white 0 1.05 0.75   -0.2625 0.7875 0.75   -0.4875 0.7875 0.75   -0.75 1.05 0.75 LAYER sunderlrleg
+QUAD ld_white 0 0.3 0.75   -0.2625 0.5625 0.75   -0.2625 0.7875 0.75   0 1.05 0.75 LAYER sunderlrleg
+QUAD ld_white -0.675 1.125 0.75   -0.075 1.125 0.75   -0.075 1.05 0.75   -0.675 1.05 0.75 LAYER sunderlrleg
+TRI ld_white -0.2711 1.2 0.4181   -0.2625 1.2 0.4875   -0.2625 1.2 0.375 LAYER sunderlrleg
+TRI ld_white -0.2955 1.2 0.4545   -0.2625 1.2 0.4875   -0.2711 1.2 0.4181 LAYER sunderlrleg
+TRI ld_white -0.3319 1.2 0.4789   -0.2625 1.2 0.4875   -0.2955 1.2 0.4545 LAYER sunderlrleg
+TRI ld_white -0.375 1.2 0.4875   -0.2625 1.2 0.4875   -0.3319 1.2 0.4789 LAYER sunderlrleg
+TRI ld_white -0.4181 1.2 0.4789   -0.4875 1.2 0.4875   -0.375 1.2 0.4875 LAYER sunderlrleg
+TRI ld_white -0.4545 1.2 0.4545   -0.4875 1.2 0.4875   -0.4181 1.2 0.4789 LAYER sunderlrleg
+TRI ld_white -0.4789 1.2 0.4181   -0.4875 1.2 0.4875   -0.4545 1.2 0.4545 LAYER sunderlrleg
+TRI ld_white -0.4875 1.2 0.375   -0.4875 1.2 0.4875   -0.4789 1.2 0.4181 LAYER sunderlrleg
+TRI ld_white -0.4789 1.2 0.3319   -0.4875 1.2 0.2625   -0.4875 1.2 0.375 LAYER sunderlrleg
+TRI ld_white -0.4545 1.2 0.2955   -0.4875 1.2 0.2625   -0.4789 1.2 0.3319 LAYER sunderlrleg
+TRI ld_white -0.4181 1.2 0.2711   -0.4875 1.2 0.2625   -0.4545 1.2 0.2955 LAYER sunderlrleg
+TRI ld_white -0.375 1.2 0.2625   -0.4875 1.2 0.2625   -0.4181 1.2 0.2711 LAYER sunderlrleg
+TRI ld_white -0.3319 1.2 0.2711   -0.2625 1.2 0.2625   -0.375 1.2 0.2625 LAYER sunderlrleg
+TRI ld_white -0.2955 1.2 0.2955   -0.2625 1.2 0.2625   -0.3319 1.2 0.2711 LAYER sunderlrleg
+TRI ld_white -0.2711 1.2 0.3319   -0.2625 1.2 0.2625   -0.2955 1.2 0.2955 LAYER sunderlrleg
+TRI ld_white -0.2625 1.2 0.375   -0.2625 1.2 0.2625   -0.2711 1.2 0.3319 LAYER sunderlrleg
+QUAD ld_white 0 1.2 0.7875   -0.2625 1.2 0.4875   -0.4875 1.2 0.4875   -0.75 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.75 1.2 0.7875   -0.4875 1.2 0.4875   -0.4875 1.2 0.2625   -0.75 1.2 0 LAYER sunderlrleg
+QUAD ld_white -0.75 1.2 0   -0.4875 1.2 0.2625   -0.2625 1.2 0.2625   0 1.2 0 LAYER sunderlrleg
+QUAD ld_white 0 1.2 0   -0.2625 1.2 0.2625   -0.2625 1.2 0.4875   0 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white 0 1.2 0.7875   -0.075 1.2 0.7875   -0.075 1.2 0.9   0 1.2 0.9 LAYER sunderlrleg
+QUAD ld_white -0.75 1.2 0.9   -0.675 1.2 0.9   -0.675 1.2 0.7875   -0.75 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.45 1.2 0.7875   -0.45 1.2 0.9   -0.3 1.2 0.9   -0.3 1.2 0.7875 LAYER sunderlrleg
+TRI ld_white -0.5136 1.125 0.3176   -0.525 1.125 0.375   -0.525 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.4811 1.125 0.2689   -0.5136 1.125 0.3176   -0.525 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.4324 1.125 0.2364   -0.4811 1.125 0.2689   -0.525 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.375 1.125 0.225   -0.4324 1.125 0.2364   -0.525 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.3176 1.125 0.2364   -0.375 1.125 0.225   -0.225 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.2689 1.125 0.2689   -0.3176 1.125 0.2364   -0.225 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.2364 1.125 0.3176   -0.2689 1.125 0.2689   -0.225 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.225 1.125 0.375   -0.2364 1.125 0.3176   -0.225 1.125 0.225 LAYER sunderlrleg
+TRI ld_white -0.2364 1.125 0.4324   -0.225 1.125 0.375   -0.225 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.2689 1.125 0.4811   -0.2364 1.125 0.4324   -0.225 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.3176 1.125 0.5136   -0.2689 1.125 0.4811   -0.225 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.375 1.125 0.525   -0.3176 1.125 0.5136   -0.225 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.4324 1.125 0.5136   -0.375 1.125 0.525   -0.525 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.4811 1.125 0.4811   -0.4324 1.125 0.5136   -0.525 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.5136 1.125 0.4324   -0.4811 1.125 0.4811   -0.525 1.125 0.525 LAYER sunderlrleg
+TRI ld_white -0.525 1.125 0.375   -0.5136 1.125 0.4324   -0.525 1.125 0.525 LAYER sunderlrleg
+QUAD ld_white -0.675 1.125 0.75   -0.525 1.125 0.525   -0.225 1.125 0.525   -0.075 1.125 0.75 LAYER sunderlrleg
+QUAD ld_white -0.675 1.125 0.075   -0.525 1.125 0.225   -0.525 1.125 0.525   -0.675 1.125 0.75 LAYER sunderlrleg
+QUAD ld_white -0.075 1.125 0.075   -0.225 1.125 0.225   -0.525 1.125 0.225   -0.675 1.125 0.075 LAYER sunderlrleg
+QUAD ld_white -0.075 1.125 0.75   -0.225 1.125 0.525   -0.225 1.125 0.225   -0.075 1.125 0.075 LAYER sunderlrleg
+QUAD ld_white -0.075 1.05 0.075   0 1.05 0   0 1.05 0.75   -0.075 1.05 0.75 LAYER sunderlrleg
+QUAD ld_white -0.75 1.05 0   -0.675 1.05 0.075   -0.675 1.05 0.75   -0.75 1.05 0.75 LAYER sunderlrleg
+QUAD ld_white 0 1.05 0   -0.075 1.05 0.075   -0.675 1.05 0.075   -0.75 1.05 0 LAYER sunderlrleg
+QUAD ld_white -0.3 1.05 0.9   -0.075 1.05 0.9   -0.075 1.05 0.7875   -0.3 1.05 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.675 1.05 0.9   -0.45 1.05 0.9   -0.45 1.05 0.7875   -0.675 1.05 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.75 0.3 0.9   -0.75 0.3 0.75   0 0.3 0.75   0 0.3 0.9 LAYER sunderlrleg
+QUAD ld_white -0.3 1.2 0.7875   -0.3 1.2 0.9   -0.3 1.05 0.9   -0.3 1.05 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.45 1.05 0.7875   -0.45 1.05 0.9   -0.45 1.2 0.9   -0.45 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.075 1.05 0.7875   -0.075 1.05 0.9   -0.075 1.2 0.9   -0.075 1.2 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.675 1.2 0.7875   -0.675 1.2 0.9   -0.675 1.05 0.9   -0.675 1.05 0.7875 LAYER sunderlrleg
+QUAD ld_white -0.075 1.125 0.75   -0.075 1.125 0.075   -0.075 1.05 0.075   -0.075 1.05 0.75 LAYER sunderlrleg
+QUAD ld_white -0.675 1.05 0.75   -0.675 1.05 0.075   -0.675 1.125 0.075   -0.675 1.125 0.75 LAYER sunderlrleg
+QUAD ld_white 0 0.3 0.9   0 0.3 0.75   0 1.05 0.75   0 1.2 0.9 LAYER sunderlrleg
+QUAD ld_white -0.75 1.2 0.9   -0.75 1.05 0.75   -0.75 0.3 0.75   -0.75 0.3 0.9 LAYER sunderlrleg
+QUAD ld_white 0 1.2 0.9   0 1.05 0.75   0 1.05 0   0 1.2 0 LAYER sunderlrleg
+QUAD ld_white -0.75 1.2 0   -0.75 1.05 0   -0.75 1.05 0.75   -0.75 1.2 0.9 LAYER sunderlrleg
+TRI ld_white -0.0431 2.123 -0.4789   -0.0431 2.1188 -0.4789   0 2.1188 -0.4875 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.123 -0.4789   -0.0795 2.1352 -0.4545   -0.0795 2.1188 -0.4545   -0.0431 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.1352 -0.4545   -0.1039 2.1535 -0.4181   -0.1039 2.1188 -0.4181   -0.0795 2.1188 -0.4545 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.1535 -0.4181   -0.1125 2.175 -0.375   -0.1125 2.1188 -0.375   -0.1039 2.1188 -0.4181 LAYER sunderlrleg
+TRI ld_white 0.0431 2.123 -0.4789   0 2.1188 -0.4875   0.0431 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.123 -0.4789   0.0431 2.1188 -0.4789   0.0795 2.1188 -0.4545   0.0795 2.1352 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.1352 -0.4545   0.0795 2.1188 -0.4545   0.1039 2.1188 -0.4181   0.1039 2.1535 -0.4181 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.1535 -0.4181   0.1039 2.1188 -0.4181   0.1125 2.1188 -0.375   0.1125 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.1 -0.3319   -0.1125 2.1 -0.375   -0.1125 2.175 -0.375   -0.1039 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.1 -0.2955   -0.1039 2.1 -0.3319   -0.1039 2.175 -0.3319   -0.0795 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.1 -0.2711   -0.0795 2.1 -0.2955   -0.0795 2.175 -0.2955   -0.0431 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white 0 2.1 -0.2625   -0.0431 2.1 -0.2711   -0.0431 2.175 -0.2711   0 2.175 -0.2625 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.1 -0.2711   0 2.1 -0.2625   0 2.175 -0.2625   0.0431 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.1 -0.2955   0.0431 2.1 -0.2711   0.0431 2.175 -0.2711   0.0795 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.1 -0.3319   0.0795 2.1 -0.2955   0.0795 2.175 -0.2955   0.1039 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white 0.1125 2.1 -0.375   0.1039 2.1 -0.3319   0.1039 2.175 -0.3319   0.1125 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.1 -0.4181   -0.1039 2.1188 -0.4181   -0.1125 2.1188 -0.375   -0.1125 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.1 -0.4545   -0.0795 2.1188 -0.4545   -0.1039 2.1188 -0.4181   -0.1039 2.1 -0.4181 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.1 -0.4789   -0.0431 2.1188 -0.4789   -0.0795 2.1188 -0.4545   -0.0795 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0 2.1 -0.4875   0 2.1188 -0.4875   -0.0431 2.1188 -0.4789   -0.0431 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.1 -0.4789   0.0431 2.1188 -0.4789   0 2.1188 -0.4875   0 2.1 -0.4875 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.1 -0.4545   0.0795 2.1188 -0.4545   0.0431 2.1188 -0.4789   0.0431 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.1 -0.4181   0.1039 2.1188 -0.4181   0.0795 2.1188 -0.4545   0.0795 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.1125 2.1 -0.375   0.1125 2.1188 -0.375   0.1039 2.1188 -0.4181   0.1039 2.1 -0.4181 LAYER sunderlrleg
+TRI ld_white -0.0574 2.1057 -0.5136   0 2.1 -0.525   -0.0574 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white -0.0574 2.1057 -0.5136   -0.0574 2.1 -0.5136   -0.1061 2.1 -0.4811   -0.1061 2.122 -0.4811 LAYER sunderlrleg
+QUAD ld_white -0.1061 2.122 -0.4811   -0.1061 2.1 -0.4811   -0.1386 2.1 -0.4324   -0.1386 2.1463 -0.4324 LAYER sunderlrleg
+QUAD ld_white -0.1386 2.1463 -0.4324   -0.1386 2.1 -0.4324   -0.15 2.1 -0.375   -0.15 2.175 -0.375 LAYER sunderlrleg
+TRI ld_white 0.0574 2.1057 -0.5136   0.0574 2.1 -0.5136   0 2.1 -0.525 LAYER sunderlrleg
+QUAD ld_white 0.0574 2.1057 -0.5136   0.1061 2.122 -0.4811   0.1061 2.1 -0.4811   0.0574 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white 0.1061 2.122 -0.4811   0.1386 2.1463 -0.4324   0.1386 2.1 -0.4324   0.1061 2.1 -0.4811 LAYER sunderlrleg
+QUAD ld_white 0.1386 2.1463 -0.4324   0.15 2.175 -0.375   0.15 2.1 -0.375   0.1386 2.1 -0.4324 LAYER sunderlrleg
+QUAD ld_white -0.1386 2.1 -0.3176   -0.1386 2.175 -0.3176   -0.15 2.175 -0.375   -0.15 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.1061 2.1 -0.2689   -0.1061 2.175 -0.2689   -0.1386 2.175 -0.3176   -0.1386 2.1 -0.3176 LAYER sunderlrleg
+QUAD ld_white -0.0574 2.1 -0.2364   -0.0574 2.175 -0.2364   -0.1061 2.175 -0.2689   -0.1061 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white 0 2.1 -0.225   0 2.175 -0.225   -0.0574 2.175 -0.2364   -0.0574 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white 0.0574 2.1 -0.2364   0.0574 2.175 -0.2364   0 2.175 -0.225   0 2.1 -0.225 LAYER sunderlrleg
+QUAD ld_white 0.1061 2.1 -0.2689   0.1061 2.175 -0.2689   0.0574 2.175 -0.2364   0.0574 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white 0.1386 2.1 -0.3176   0.1386 2.175 -0.3176   0.1061 2.175 -0.2689   0.1061 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white 0.15 2.1 -0.375   0.15 2.175 -0.375   0.1386 2.175 -0.3176   0.1386 2.1 -0.3176 LAYER sunderlrleg
+TRI ld_white -0.4181 2.123 -0.4789   -0.4181 2.1188 -0.4789   -0.375 2.1188 -0.4875 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.123 -0.4789   -0.4545 2.1352 -0.4545   -0.4545 2.1188 -0.4545   -0.4181 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.1352 -0.4545   -0.4789 2.1535 -0.4181   -0.4789 2.1188 -0.4181   -0.4545 2.1188 -0.4545 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.1535 -0.4181   -0.4875 2.175 -0.375   -0.4875 2.1188 -0.375   -0.4789 2.1188 -0.4181 LAYER sunderlrleg
+TRI ld_white -0.3319 2.123 -0.4789   -0.375 2.1188 -0.4875   -0.3319 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.123 -0.4789   -0.3319 2.1188 -0.4789   -0.2955 2.1188 -0.4545   -0.2955 2.1352 -0.4545 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.1352 -0.4545   -0.2955 2.1188 -0.4545   -0.2711 2.1188 -0.4181   -0.2711 2.1535 -0.4181 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.1535 -0.4181   -0.2711 2.1188 -0.4181   -0.2625 2.1188 -0.375   -0.2625 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.1 -0.3319   -0.4875 2.1 -0.375   -0.4875 2.175 -0.375   -0.4789 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.1 -0.2955   -0.4789 2.1 -0.3319   -0.4789 2.175 -0.3319   -0.4545 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.1 -0.2711   -0.4545 2.1 -0.2955   -0.4545 2.175 -0.2955   -0.4181 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white -0.375 2.1 -0.2625   -0.4181 2.1 -0.2711   -0.4181 2.175 -0.2711   -0.375 2.175 -0.2625 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.1 -0.2711   -0.375 2.1 -0.2625   -0.375 2.175 -0.2625   -0.3319 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.1 -0.2955   -0.3319 2.1 -0.2711   -0.3319 2.175 -0.2711   -0.2955 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.1 -0.3319   -0.2955 2.1 -0.2955   -0.2955 2.175 -0.2955   -0.2711 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white -0.2625 2.1 -0.375   -0.2711 2.1 -0.3319   -0.2711 2.175 -0.3319   -0.2625 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.1 -0.4181   -0.4789 2.1188 -0.4181   -0.4875 2.1188 -0.375   -0.4875 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.1 -0.4545   -0.4545 2.1188 -0.4545   -0.4789 2.1188 -0.4181   -0.4789 2.1 -0.4181 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.1 -0.4789   -0.4181 2.1188 -0.4789   -0.4545 2.1188 -0.4545   -0.4545 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white -0.375 2.1 -0.4875   -0.375 2.1188 -0.4875   -0.4181 2.1188 -0.4789   -0.4181 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.1 -0.4789   -0.3319 2.1188 -0.4789   -0.375 2.1188 -0.4875   -0.375 2.1 -0.4875 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.1 -0.4545   -0.2955 2.1188 -0.4545   -0.3319 2.1188 -0.4789   -0.3319 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.1 -0.4181   -0.2711 2.1188 -0.4181   -0.2955 2.1188 -0.4545   -0.2955 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white -0.2625 2.1 -0.375   -0.2625 2.1188 -0.375   -0.2711 2.1188 -0.4181   -0.2711 2.1 -0.4181 LAYER sunderlrleg
+TRI ld_white -0.4324 2.1057 -0.5136   -0.375 2.1 -0.525   -0.4324 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white -0.4324 2.1057 -0.5136   -0.4324 2.1 -0.5136   -0.4811 2.1 -0.4811   -0.4811 2.122 -0.4811 LAYER sunderlrleg
+QUAD ld_white -0.4811 2.122 -0.4811   -0.4811 2.1 -0.4811   -0.5136 2.1 -0.4324   -0.5136 2.1463 -0.4324 LAYER sunderlrleg
+QUAD ld_white -0.5136 2.1463 -0.4324   -0.5136 2.1 -0.4324   -0.525 2.1 -0.375   -0.525 2.175 -0.375 LAYER sunderlrleg
+TRI ld_white -0.3176 2.1057 -0.5136   -0.3176 2.1 -0.5136   -0.375 2.1 -0.525 LAYER sunderlrleg
+QUAD ld_white -0.3176 2.1057 -0.5136   -0.2689 2.122 -0.4811   -0.2689 2.1 -0.4811   -0.3176 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white -0.2689 2.122 -0.4811   -0.2364 2.1463 -0.4324   -0.2364 2.1 -0.4324   -0.2689 2.1 -0.4811 LAYER sunderlrleg
+QUAD ld_white -0.2364 2.1463 -0.4324   -0.225 2.175 -0.375   -0.225 2.1 -0.375   -0.2364 2.1 -0.4324 LAYER sunderlrleg
+QUAD ld_white -0.5136 2.1 -0.3176   -0.5136 2.175 -0.3176   -0.525 2.175 -0.375   -0.525 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.4811 2.1 -0.2689   -0.4811 2.175 -0.2689   -0.5136 2.175 -0.3176   -0.5136 2.1 -0.3176 LAYER sunderlrleg
+QUAD ld_white -0.4324 2.1 -0.2364   -0.4324 2.175 -0.2364   -0.4811 2.175 -0.2689   -0.4811 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white -0.375 2.1 -0.225   -0.375 2.175 -0.225   -0.4324 2.175 -0.2364   -0.4324 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white -0.3176 2.1 -0.2364   -0.3176 2.175 -0.2364   -0.375 2.175 -0.225   -0.375 2.1 -0.225 LAYER sunderlrleg
+QUAD ld_white -0.2689 2.1 -0.2689   -0.2689 2.175 -0.2689   -0.3176 2.175 -0.2364   -0.3176 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white -0.2364 2.1 -0.3176   -0.2364 2.175 -0.3176   -0.2689 2.175 -0.2689   -0.2689 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white -0.225 2.1 -0.375   -0.225 2.175 -0.375   -0.2364 2.175 -0.3176   -0.2364 2.1 -0.3176 LAYER sunderlrleg
+TRI ld_white 0.3319 2.123 -0.4789   0.3319 2.1188 -0.4789   0.375 2.1188 -0.4875 LAYER sunderlrleg
+QUAD ld_white 0.3319 2.123 -0.4789   0.2955 2.1352 -0.4545   0.2955 2.1188 -0.4545   0.3319 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.2955 2.1352 -0.4545   0.2711 2.1535 -0.4181   0.2711 2.1188 -0.4181   0.2955 2.1188 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.2711 2.1535 -0.4181   0.2625 2.175 -0.375   0.2625 2.1188 -0.375   0.2711 2.1188 -0.4181 LAYER sunderlrleg
+TRI ld_white 0.4181 2.123 -0.4789   0.375 2.1188 -0.4875   0.4181 2.1188 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.4181 2.123 -0.4789   0.4181 2.1188 -0.4789   0.4545 2.1188 -0.4545   0.4545 2.1352 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.4545 2.1352 -0.4545   0.4545 2.1188 -0.4545   0.4789 2.1188 -0.4181   0.4789 2.1535 -0.4181 LAYER sunderlrleg
+QUAD ld_white 0.4789 2.1535 -0.4181   0.4789 2.1188 -0.4181   0.4875 2.1188 -0.375   0.4875 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.2711 2.1 -0.3319   0.2625 2.1 -0.375   0.2625 2.175 -0.375   0.2711 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white 0.2955 2.1 -0.2955   0.2711 2.1 -0.3319   0.2711 2.175 -0.3319   0.2955 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white 0.3319 2.1 -0.2711   0.2955 2.1 -0.2955   0.2955 2.175 -0.2955   0.3319 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white 0.375 2.1 -0.2625   0.3319 2.1 -0.2711   0.3319 2.175 -0.2711   0.375 2.175 -0.2625 LAYER sunderlrleg
+QUAD ld_white 0.4181 2.1 -0.2711   0.375 2.1 -0.2625   0.375 2.175 -0.2625   0.4181 2.175 -0.2711 LAYER sunderlrleg
+QUAD ld_white 0.4545 2.1 -0.2955   0.4181 2.1 -0.2711   0.4181 2.175 -0.2711   0.4545 2.175 -0.2955 LAYER sunderlrleg
+QUAD ld_white 0.4789 2.1 -0.3319   0.4545 2.1 -0.2955   0.4545 2.175 -0.2955   0.4789 2.175 -0.3319 LAYER sunderlrleg
+QUAD ld_white 0.4875 2.1 -0.375   0.4789 2.1 -0.3319   0.4789 2.175 -0.3319   0.4875 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.2711 2.1 -0.4181   0.2711 2.1188 -0.4181   0.2625 2.1188 -0.375   0.2625 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.2955 2.1 -0.4545   0.2955 2.1188 -0.4545   0.2711 2.1188 -0.4181   0.2711 2.1 -0.4181 LAYER sunderlrleg
+QUAD ld_white 0.3319 2.1 -0.4789   0.3319 2.1188 -0.4789   0.2955 2.1188 -0.4545   0.2955 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.375 2.1 -0.4875   0.375 2.1188 -0.4875   0.3319 2.1188 -0.4789   0.3319 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.4181 2.1 -0.4789   0.4181 2.1188 -0.4789   0.375 2.1188 -0.4875   0.375 2.1 -0.4875 LAYER sunderlrleg
+QUAD ld_white 0.4545 2.1 -0.4545   0.4545 2.1188 -0.4545   0.4181 2.1188 -0.4789   0.4181 2.1 -0.4789 LAYER sunderlrleg
+QUAD ld_white 0.4789 2.1 -0.4181   0.4789 2.1188 -0.4181   0.4545 2.1188 -0.4545   0.4545 2.1 -0.4545 LAYER sunderlrleg
+QUAD ld_white 0.4875 2.1 -0.375   0.4875 2.1188 -0.375   0.4789 2.1188 -0.4181   0.4789 2.1 -0.4181 LAYER sunderlrleg
+TRI ld_white 0.3176 2.1057 -0.5136   0.375 2.1 -0.525   0.3176 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white 0.3176 2.1057 -0.5136   0.3176 2.1 -0.5136   0.2689 2.1 -0.4811   0.2689 2.122 -0.4811 LAYER sunderlrleg
+QUAD ld_white 0.2689 2.122 -0.4811   0.2689 2.1 -0.4811   0.2364 2.1 -0.4324   0.2364 2.1463 -0.4324 LAYER sunderlrleg
+QUAD ld_white 0.2364 2.1463 -0.4324   0.2364 2.1 -0.4324   0.225 2.1 -0.375   0.225 2.175 -0.375 LAYER sunderlrleg
+TRI ld_white 0.4324 2.1057 -0.5136   0.4324 2.1 -0.5136   0.375 2.1 -0.525 LAYER sunderlrleg
+QUAD ld_white 0.4324 2.1057 -0.5136   0.4811 2.122 -0.4811   0.4811 2.1 -0.4811   0.4324 2.1 -0.5136 LAYER sunderlrleg
+QUAD ld_white 0.4811 2.122 -0.4811   0.5136 2.1463 -0.4324   0.5136 2.1 -0.4324   0.4811 2.1 -0.4811 LAYER sunderlrleg
+QUAD ld_white 0.5136 2.1463 -0.4324   0.525 2.175 -0.375   0.525 2.1 -0.375   0.5136 2.1 -0.4324 LAYER sunderlrleg
+QUAD ld_white 0.2364 2.1 -0.3176   0.2364 2.175 -0.3176   0.225 2.175 -0.375   0.225 2.1 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.2689 2.1 -0.2689   0.2689 2.175 -0.2689   0.2364 2.175 -0.3176   0.2364 2.1 -0.3176 LAYER sunderlrleg
+QUAD ld_white 0.3176 2.1 -0.2364   0.3176 2.175 -0.2364   0.2689 2.175 -0.2689   0.2689 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white 0.375 2.1 -0.225   0.375 2.175 -0.225   0.3176 2.175 -0.2364   0.3176 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white 0.4324 2.1 -0.2364   0.4324 2.175 -0.2364   0.375 2.175 -0.225   0.375 2.1 -0.225 LAYER sunderlrleg
+QUAD ld_white 0.4811 2.1 -0.2689   0.4811 2.175 -0.2689   0.4324 2.175 -0.2364   0.4324 2.1 -0.2364 LAYER sunderlrleg
+QUAD ld_white 0.5136 2.1 -0.3176   0.5136 2.175 -0.3176   0.4811 2.175 -0.2689   0.4811 2.1 -0.2689 LAYER sunderlrleg
+QUAD ld_white 0.525 2.1 -0.375   0.525 2.175 -0.375   0.5136 2.175 -0.3176   0.5136 2.1 -0.3176 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0   -0.675 1.8 -0.075   0.675 1.8 -0.075   0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 0   0.675 1.8 -0.075   0.675 1.8 -1.05   0.75 1.8 -1.125 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 -1.125   0.675 1.8 -1.05   -0.675 1.8 -1.05   -0.75 1.8 -1.125 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 -1.125   -0.675 1.8 -1.05   -0.675 1.8 -0.075   -0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white -0.675 1.875 -1.05   -0.675 1.875 -0.975   -0.675 1.8 -0.075   -0.675 1.8 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.675 1.875 -0.975   -0.675 2.175 -0.375   -0.675 2.175 -0.075   -0.675 1.8 -0.075 LAYER sunderlrleg
+QUAD ld_white 0.675 1.8 -0.075   0.675 1.875 -0.975   0.675 1.875 -1.05   0.675 1.8 -1.05 LAYER sunderlrleg
+QUAD ld_white 0.675 2.175 -0.075   0.675 2.175 -0.375   0.675 1.875 -0.975   0.675 1.8 -0.075 LAYER sunderlrleg
+QUAD ld_white 0.75 1.875 -1.125   0.75 2.25 0   0.75 1.8 0   0.75 1.8 -1.125 LAYER sunderlrleg
+TRI ld_white 0.75 1.875 -1.125   0.75 2.25 -0.375   0.75 2.25 0 LAYER sunderlrleg
+QUAD ld_white -0.675 2.175 -0.075   -0.675 2.175 -0.375   0.675 2.175 -0.375   0.675 2.175 -0.075 LAYER sunderlrleg
+QUAD ld_white -0.675 2.175 -0.075   0.675 2.175 -0.075   0.675 1.8 -0.075   -0.675 1.8 -0.075 LAYER sunderlrleg
+QUAD ld_white 0.675 1.875 -0.975   -0.675 1.875 -0.975   -0.675 1.875 -1.05   0.675 1.875 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.675 2.175 -0.375   -0.675 1.875 -0.975   0.675 1.875 -0.975   0.675 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.675 1.8 -1.05   0.675 1.875 -1.05   -0.675 1.875 -1.05   -0.675 1.8 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.75 2.25 0   0.75 2.25 0   0.75 2.25 -0.375   -0.75 2.25 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 -1.125   -0.75 1.8 -1.125   -0.75 1.875 -1.125   0.75 1.875 -1.125 LAYER sunderlrleg
+QUAD ld_white -0.75 1.875 -1.125   -0.75 2.25 -0.375   0.75 2.25 -0.375   0.75 1.875 -1.125 LAYER sunderlrleg
+QUAD ld_white -1.125 2.25 0   -0.75 2.25 0   -0.75 2.25 -0.375   -1.125 2.25 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 -1.125   -1.125 1.8 -1.125   -1.125 1.875 -1.125   -0.75 1.875 -1.125 LAYER sunderlrleg
+TRI ld_white -0.825 1.8 -0.075   -0.825 1.8 -0.3   -0.75 1.8 0 LAYER sunderlrleg
+TRI ld_white -0.75 1.8 0   -0.825 1.8 -0.3   -0.825 1.8 -0.375 LAYER sunderlrleg
+TRI ld_white -1.05 1.8 -0.3   -1.05 1.8 -0.075   -1.125 1.8 0 LAYER sunderlrleg
+TRI ld_white -1.05 1.8 -0.3   -1.125 1.8 0   -1.05 1.8 -0.375 LAYER sunderlrleg
+TRI ld_white -0.825 1.8 -0.375   -0.825 1.8 -0.3   -0.9 1.8 -0.375 LAYER sunderlrleg
+TRI ld_white -0.975 1.8 -0.375   -1.05 1.8 -0.3   -1.05 1.8 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0   -0.825 1.8 -0.375   -0.825 1.8 -1.05   -0.75 1.8 -1.125 LAYER sunderlrleg
+QUAD ld_white -1.05 1.8 -1.05   -1.05 1.8 -0.375   -1.125 1.8 0   -1.125 1.8 -1.125 LAYER sunderlrleg
+QUAD ld_white -1.05 1.8 -0.3   -0.975 1.8 -0.375   -0.9 1.8 -0.375   -0.825 1.8 -0.3 LAYER sunderlrleg
+QUAD ld_white -1.125 1.8 0   -1.05 1.8 -0.075   -0.825 1.8 -0.075   -0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 -1.125   -0.825 1.8 -1.05   -1.05 1.8 -1.05   -1.125 1.8 -1.125 LAYER sunderlrleg
+QUAD ld_white -1.05 2.175 -0.075   -1.05 2.175 -0.3   -0.825 2.175 -0.3   -0.825 2.175 -0.075 LAYER sunderlrleg
+QUAD ld_white -1.05 2.175 -0.075   -0.825 2.175 -0.075   -0.825 1.8 -0.075   -1.05 1.8 -0.075 LAYER sunderlrleg
+QUAD ld_white -1.05 2.175 -0.3   -1.05 2.175 -0.075   -1.05 1.8 -0.075   -1.05 1.8 -0.3 LAYER sunderlrleg
+QUAD ld_white -0.825 2.175 -0.3   -1.05 2.175 -0.3   -1.05 1.8 -0.3   -0.825 1.8 -0.3 LAYER sunderlrleg
+QUAD ld_white -0.825 2.175 -0.075   -0.825 2.175 -0.3   -0.825 1.8 -0.3   -0.825 1.8 -0.075 LAYER sunderlrleg
+QUAD ld_white -0.825 1.875 -1.05   -0.825 1.875 -0.975   -1.05 1.875 -0.975   -1.05 1.875 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.825 1.875 -1.05   -1.05 1.875 -1.05   -1.05 1.8 -1.05   -0.825 1.8 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.975 1.8 -0.375   -1.05 1.8 -0.375   -1.05 2.175 -0.375   -0.975 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.9 1.8 -0.375   -0.9 2.175 -0.375   -0.825 2.175 -0.375   -0.825 1.8 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.9 1.8 -0.45   -0.975 1.8 -0.45   -0.975 2.1375 -0.45   -0.9 2.1375 -0.45 LAYER sunderlrleg
+QUAD ld_white -0.975 1.8 -0.375   -0.975 1.8 -0.45   -0.9 1.8 -0.45   -0.9 1.8 -0.375 LAYER sunderlrleg
+TRI ld_white -1.05 1.875 -0.975   -1.05 1.8 -1.05   -1.05 1.875 -1.05 LAYER sunderlrleg
+TRI ld_white -0.825 1.8 -1.05   -0.825 1.875 -0.975   -0.825 1.875 -1.05 LAYER sunderlrleg
+QUAD ld_white -0.975 1.8 -0.375   -0.975 2.175 -0.375   -0.975 2.1375 -0.45   -0.975 1.8 -0.45 LAYER sunderlrleg
+QUAD ld_white -0.9 2.1375 -0.45   -0.9 2.175 -0.375   -0.9 1.8 -0.375   -0.9 1.8 -0.45 LAYER sunderlrleg
+QUAD ld_white -1.05 1.8 -1.05   -1.05 1.875 -0.975   -1.05 2.175 -0.375   -1.05 1.8 -0.375 LAYER sunderlrleg
+QUAD ld_white -0.825 1.8 -1.05   -0.825 1.8 -0.375   -0.825 2.175 -0.375   -0.825 1.875 -0.975 LAYER sunderlrleg
+QUAD ld_white -1.05 1.875 -0.975   -0.975 2.1375 -0.45   -0.975 2.175 -0.375   -1.05 2.175 -0.375 LAYER sunderlrleg
+QUAD ld_white -1.05 1.875 -0.975   -0.825 1.875 -0.975   -0.9 2.1375 -0.45   -0.975 2.1375 -0.45 LAYER sunderlrleg
+QUAD ld_white -0.825 1.875 -0.975   -0.825 2.175 -0.375   -0.9 2.175 -0.375   -0.9 2.1375 -0.45 LAYER sunderlrleg
+TRI ld_white -0.9088 1.9529 -0.8193   -0.9088 1.95 -0.8193   -0.9375 1.95 -0.825 LAYER sunderlrleg
+QUAD ld_white -0.9088 1.9529 -0.8193   -0.8845 1.961 -0.803   -0.8845 1.95 -0.803   -0.9088 1.95 -0.8193 LAYER sunderlrleg
+QUAD ld_white -0.8845 1.961 -0.803   -0.8682 1.9731 -0.7787   -0.8682 1.95 -0.7787   -0.8845 1.95 -0.803 LAYER sunderlrleg
+QUAD ld_white -0.8682 1.9731 -0.7787   -0.8625 1.9875 -0.75   -0.8625 1.95 -0.75   -0.8682 1.95 -0.7787 LAYER sunderlrleg
+QUAD ld_white -0.8625 1.9875 -0.75   -0.8682 2.0019 -0.7213   -0.8682 1.95 -0.7213   -0.8625 1.95 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.8682 2.0019 -0.7213   -0.8845 2.014 -0.697   -0.8845 1.95 -0.697   -0.8682 1.95 -0.7213 LAYER sunderlrleg
+QUAD ld_white -0.8845 2.014 -0.697   -0.9088 2.0221 -0.6807   -0.9088 1.95 -0.6807   -0.8845 1.95 -0.697 LAYER sunderlrleg
+QUAD ld_white -0.9088 2.0221 -0.6807   -0.9375 2.025 -0.675   -0.9375 1.95 -0.675   -0.9088 1.95 -0.6807 LAYER sunderlrleg
+QUAD ld_white -0.9375 2.025 -0.675   -0.9662 2.0221 -0.6807   -0.9662 1.95 -0.6807   -0.9375 1.95 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.9662 2.0221 -0.6807   -0.9905 2.014 -0.697   -0.9905 1.95 -0.697   -0.9662 1.95 -0.6807 LAYER sunderlrleg
+QUAD ld_white -0.9905 2.014 -0.697   -1.0068 2.0019 -0.7213   -1.0068 1.95 -0.7213   -0.9905 1.95 -0.697 LAYER sunderlrleg
+QUAD ld_white -1.0068 2.0019 -0.7213   -1.0125 1.9875 -0.75   -1.0125 1.95 -0.75   -1.0068 1.95 -0.7213 LAYER sunderlrleg
+QUAD ld_white -1.0125 1.9875 -0.75   -1.0068 1.9731 -0.7787   -1.0068 1.95 -0.7787   -1.0125 1.95 -0.75 LAYER sunderlrleg
+QUAD ld_white -1.0068 1.9731 -0.7787   -0.9905 1.961 -0.803   -0.9905 1.95 -0.803   -1.0068 1.95 -0.7787 LAYER sunderlrleg
+QUAD ld_white -0.9905 1.961 -0.803   -0.9662 1.9529 -0.8193   -0.9662 1.95 -0.8193   -0.9905 1.95 -0.803 LAYER sunderlrleg
+TRI ld_white -0.9662 1.95 -0.8193   -0.9662 1.9529 -0.8193   -0.9375 1.95 -0.825 LAYER sunderlrleg
+QUAD ld_white -0.9375 1.875 -0.825   -0.9375 1.95 -0.825   -0.9088 1.95 -0.8193   -0.9088 1.875 -0.8193 LAYER sunderlrleg
+QUAD ld_white -0.9088 1.875 -0.8193   -0.9088 1.95 -0.8193   -0.8845 1.95 -0.803   -0.8845 1.875 -0.803 LAYER sunderlrleg
+QUAD ld_white -0.8845 1.875 -0.803   -0.8845 1.95 -0.803   -0.8682 1.95 -0.7787   -0.8682 1.875 -0.7787 LAYER sunderlrleg
+QUAD ld_white -0.8682 1.875 -0.7787   -0.8682 1.95 -0.7787   -0.8625 1.95 -0.75   -0.8625 1.875 -0.75 LAYER sunderlrleg
+QUAD ld_white -0.8625 1.875 -0.75   -0.8625 1.95 -0.75   -0.8682 1.95 -0.7213   -0.8682 1.875 -0.7213 LAYER sunderlrleg
+QUAD ld_white -0.8682 1.875 -0.7213   -0.8682 1.95 -0.7213   -0.8845 1.95 -0.697   -0.8845 1.875 -0.697 LAYER sunderlrleg
+QUAD ld_white -0.8845 1.875 -0.697   -0.8845 1.95 -0.697   -0.9088 1.95 -0.6807   -0.9088 1.875 -0.6807 LAYER sunderlrleg
+QUAD ld_white -0.9088 1.875 -0.6807   -0.9088 1.95 -0.6807   -0.9375 1.95 -0.675   -0.9375 1.875 -0.675 LAYER sunderlrleg
+QUAD ld_white -0.9375 1.875 -0.675   -0.9375 1.95 -0.675   -0.9662 1.95 -0.6807   -0.9662 1.875 -0.6807 LAYER sunderlrleg
+QUAD ld_white -0.9662 1.875 -0.6807   -0.9662 1.95 -0.6807   -0.9905 1.95 -0.697   -0.9905 1.875 -0.697 LAYER sunderlrleg
+QUAD ld_white -0.9905 1.875 -0.697   -0.9905 1.95 -0.697   -1.0068 1.95 -0.7213   -1.0068 1.875 -0.7213 LAYER sunderlrleg
+QUAD ld_white -1.0068 1.875 -0.7213   -1.0068 1.95 -0.7213   -1.0125 1.95 -0.75   -1.0125 1.875 -0.75 LAYER sunderlrleg
+QUAD ld_white -1.0125 1.875 -0.75   -1.0125 1.95 -0.75   -1.0068 1.95 -0.7787   -1.0068 1.875 -0.7787 LAYER sunderlrleg
+QUAD ld_white -1.0068 1.875 -0.7787   -1.0068 1.95 -0.7787   -0.9905 1.95 -0.803   -0.9905 1.875 -0.803 LAYER sunderlrleg
+QUAD ld_white -0.9905 1.875 -0.803   -0.9905 1.95 -0.803   -0.9662 1.95 -0.8193   -0.9662 1.875 -0.8193 LAYER sunderlrleg
+QUAD ld_white -0.9662 1.875 -0.8193   -0.9662 1.95 -0.8193   -0.9375 1.95 -0.825   -0.9375 1.875 -0.825 LAYER sunderlrleg
+QUAD ld_white -1.125 1.875 -1.125   -1.125 2.25 -0.375   -0.75 2.25 -0.375   -0.75 1.875 -1.125 LAYER sunderlrleg
+TRI ld_white -1.125 2.25 0   -1.125 2.25 -0.375   -1.125 1.875 -1.125 LAYER sunderlrleg
+QUAD ld_white -1.125 1.8 0   -1.125 2.25 0   -1.125 1.875 -1.125   -1.125 1.8 -1.125 LAYER sunderlrleg
+TRI ld_white -0.9088 2.1057 0.4443   -0.9375 2.1 0.45   -0.9088 2.1 0.4443 LAYER sunderlrleg
+QUAD ld_white -0.9088 2.1057 0.4443   -0.9088 2.1 0.4443   -0.8845 2.1 0.428   -0.8845 2.122 0.428 LAYER sunderlrleg
+QUAD ld_white -0.8845 2.122 0.428   -0.8845 2.1 0.428   -0.8682 2.1 0.4037   -0.8682 2.1463 0.4037 LAYER sunderlrleg
+QUAD ld_white -0.8682 2.1463 0.4037   -0.8682 2.1 0.4037   -0.8625 2.1 0.375   -0.8625 2.175 0.375 LAYER sunderlrleg
+TRI ld_white -0.9662 2.1057 0.4443   -0.9662 2.1 0.4443   -0.9375 2.1 0.45 LAYER sunderlrleg
+QUAD ld_white -0.9662 2.1057 0.4443   -0.9905 2.122 0.428   -0.9905 2.1 0.428   -0.9662 2.1 0.4443 LAYER sunderlrleg
+QUAD ld_white -0.9905 2.122 0.428   -1.0068 2.1463 0.4037   -1.0068 2.1 0.4037   -0.9905 2.1 0.428 LAYER sunderlrleg
+QUAD ld_white -1.0068 2.1463 0.4037   -1.0125 2.175 0.375   -1.0125 2.1 0.375   -1.0068 2.1 0.4037 LAYER sunderlrleg
+QUAD ld_white -0.8682 1.875 0.3463   -0.8682 2.175 0.3463   -0.8625 2.175 0.375   -0.8625 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white -0.8845 1.875 0.322   -0.8845 2.175 0.322   -0.8682 2.175 0.3463   -0.8682 1.875 0.3463 LAYER sunderlrleg
+QUAD ld_white -0.9088 1.875 0.3057   -0.9088 2.175 0.3057   -0.8845 2.175 0.322   -0.8845 1.875 0.322 LAYER sunderlrleg
+QUAD ld_white -0.9375 1.875 0.3   -0.9375 2.175 0.3   -0.9088 2.175 0.3057   -0.9088 1.875 0.3057 LAYER sunderlrleg
+QUAD ld_white -0.9662 1.875 0.3057   -0.9662 2.175 0.3057   -0.9375 2.175 0.3   -0.9375 1.875 0.3 LAYER sunderlrleg
+QUAD ld_white -0.9905 1.875 0.322   -0.9905 2.175 0.322   -0.9662 2.175 0.3057   -0.9662 1.875 0.3057 LAYER sunderlrleg
+QUAD ld_white -1.0068 1.875 0.3463   -1.0068 2.175 0.3463   -0.9905 2.175 0.322   -0.9905 1.875 0.322 LAYER sunderlrleg
+QUAD ld_white -1.0125 1.875 0.375   -1.0125 2.175 0.375   -1.0068 2.175 0.3463   -1.0068 1.875 0.3463 LAYER sunderlrleg
+QUAD ld_white -0.8682 1.875 0.4037   -0.8625 1.875 0.375   -0.8625 2.1 0.375   -0.8682 2.1 0.4037 LAYER sunderlrleg
+QUAD ld_white -0.8845 1.875 0.428   -0.8682 1.875 0.4037   -0.8682 2.1 0.4037   -0.8845 2.1 0.428 LAYER sunderlrleg
+QUAD ld_white -0.9088 1.875 0.4443   -0.8845 1.875 0.428   -0.8845 2.1 0.428   -0.9088 2.1 0.4443 LAYER sunderlrleg
+QUAD ld_white -0.9375 1.875 0.45   -0.9088 1.875 0.4443   -0.9088 2.1 0.4443   -0.9375 2.1 0.45 LAYER sunderlrleg
+QUAD ld_white -0.9662 1.875 0.4443   -0.9375 1.875 0.45   -0.9375 2.1 0.45   -0.9662 2.1 0.4443 LAYER sunderlrleg
+QUAD ld_white -0.9905 1.875 0.428   -0.9662 1.875 0.4443   -0.9662 2.1 0.4443   -0.9905 2.1 0.428 LAYER sunderlrleg
+QUAD ld_white -1.0068 1.875 0.4037   -0.9905 1.875 0.428   -0.9905 2.1 0.428   -1.0068 2.1 0.4037 LAYER sunderlrleg
+QUAD ld_white -1.0125 1.875 0.375   -1.0068 1.875 0.4037   -1.0068 2.1 0.4037   -1.0125 2.1 0.375 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0   -0.825 1.8 0.075   -1.05 1.8 0.075   -1.125 1.8 0 LAYER sunderlrleg
+QUAD ld_white -1.125 1.8 0   -1.05 1.8 0.075   -1.05 1.8 0.675   -1.125 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white -1.125 1.8 0.75   -1.05 1.8 0.675   -0.825 1.8 0.675   -0.75 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0.75   -0.825 1.8 0.675   -0.825 1.8 0.075   -0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white -0.825 2.175 0.075   -0.825 2.175 0.375   -1.05 2.175 0.375   -1.05 2.175 0.075 LAYER sunderlrleg
+QUAD ld_white -0.75 2.25 0.375   -0.75 2.25 0   -1.125 2.25 0   -1.125 2.25 0.375 LAYER sunderlrleg
+QUAD ld_white -0.825 1.8 0.075   -0.825 2.175 0.075   -1.05 2.175 0.075   -1.05 1.8 0.075 LAYER sunderlrleg
+QUAD ld_white -0.825 1.875 0.675   -0.825 1.8 0.675   -1.05 1.8 0.675   -1.05 1.875 0.675 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0.75   -0.75 1.875 0.75   -1.125 1.875 0.75   -1.125 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white -0.825 1.875 0.675   -0.825 2.175 0.075   -0.825 1.8 0.075   -0.825 1.8 0.675 LAYER sunderlrleg
+TRI ld_white -0.825 1.875 0.675   -0.825 2.175 0.375   -0.825 2.175 0.075 LAYER sunderlrleg
+QUAD ld_white -1.05 1.8 0.075   -1.05 2.175 0.075   -1.05 1.875 0.675   -1.05 1.8 0.675 LAYER sunderlrleg
+TRI ld_white -1.05 2.175 0.075   -1.05 2.175 0.375   -1.05 1.875 0.675 LAYER sunderlrleg
+QUAD ld_white -1.125 1.875 0.75   -1.125 2.25 0   -1.125 1.8 0   -1.125 1.8 0.75 LAYER sunderlrleg
+TRI ld_white -1.125 1.875 0.75   -1.125 2.25 0.375   -1.125 2.25 0 LAYER sunderlrleg
+QUAD ld_white -1.05 2.175 0.375   -0.825 2.175 0.375   -0.825 1.875 0.675   -1.05 1.875 0.675 LAYER sunderlrleg
+QUAD ld_white -0.75 1.875 0.75   -0.75 2.25 0.375   -1.125 2.25 0.375   -1.125 1.875 0.75 LAYER sunderlrleg
+TRI ld_white 0.4181 2.0711 0.4789   0.4181 2.0625 0.4789   0.375 2.0625 0.4875 LAYER sunderlrleg
+QUAD ld_white 0.4181 2.0711 0.4789   0.4545 2.0955 0.4545   0.4545 2.0625 0.4545   0.4181 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white 0.4545 2.0955 0.4545   0.4789 2.1319 0.4181   0.4789 2.0625 0.4181   0.4545 2.0625 0.4545 LAYER sunderlrleg
+QUAD ld_white 0.4789 2.1319 0.4181   0.4875 2.175 0.375   0.4875 2.0625 0.375   0.4789 2.0625 0.4181 LAYER sunderlrleg
+TRI ld_white 0.3319 2.0711 0.4789   0.375 2.0625 0.4875   0.3319 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white 0.3319 2.0711 0.4789   0.3319 2.0625 0.4789   0.2955 2.0625 0.4545   0.2955 2.0955 0.4545 LAYER sunderlrleg
+QUAD ld_white 0.2955 2.0955 0.4545   0.2955 2.0625 0.4545   0.2711 2.0625 0.4181   0.2711 2.1319 0.4181 LAYER sunderlrleg
+QUAD ld_white 0.2711 2.1319 0.4181   0.2711 2.0625 0.4181   0.2625 2.0625 0.375   0.2625 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white 0.4789 1.875 0.3319   0.4875 1.875 0.375   0.4875 2.175 0.375   0.4789 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white 0.4545 1.875 0.2955   0.4789 1.875 0.3319   0.4789 2.175 0.3319   0.4545 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white 0.4181 1.875 0.2711   0.4545 1.875 0.2955   0.4545 2.175 0.2955   0.4181 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white 0.375 1.875 0.2625   0.4181 1.875 0.2711   0.4181 2.175 0.2711   0.375 2.175 0.2625 LAYER sunderlrleg
+QUAD ld_white 0.3319 1.875 0.2711   0.375 1.875 0.2625   0.375 2.175 0.2625   0.3319 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white 0.2955 1.875 0.2955   0.3319 1.875 0.2711   0.3319 2.175 0.2711   0.2955 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white 0.2711 1.875 0.3319   0.2955 1.875 0.2955   0.2955 2.175 0.2955   0.2711 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white 0.2625 1.875 0.375   0.2711 1.875 0.3319   0.2711 2.175 0.3319   0.2625 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white 0.4789 1.875 0.4181   0.4789 2.0625 0.4181   0.4875 2.0625 0.375   0.4875 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white 0.4545 1.875 0.4545   0.4545 2.0625 0.4545   0.4789 2.0625 0.4181   0.4789 1.875 0.4181 LAYER sunderlrleg
+QUAD ld_white 0.4181 1.875 0.4789   0.4181 2.0625 0.4789   0.4545 2.0625 0.4545   0.4545 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white 0.375 1.875 0.4875   0.375 2.0625 0.4875   0.4181 2.0625 0.4789   0.4181 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white 0.3319 1.875 0.4789   0.3319 2.0625 0.4789   0.375 2.0625 0.4875   0.375 1.875 0.4875 LAYER sunderlrleg
+QUAD ld_white 0.2955 1.875 0.4545   0.2955 2.0625 0.4545   0.3319 2.0625 0.4789   0.3319 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white 0.2711 1.875 0.4181   0.2711 2.0625 0.4181   0.2955 2.0625 0.4545   0.2955 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white 0.2625 1.875 0.375   0.2625 2.0625 0.375   0.2711 2.0625 0.4181   0.2711 1.875 0.4181 LAYER sunderlrleg
+TRI ld_white 0.4324 2.0364 0.5136   0.375 2.025 0.525   0.4324 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0.4324 2.0364 0.5136   0.4324 2.025 0.5136   0.4811 2.025 0.4811   0.4811 2.0689 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.4811 2.0689 0.4811   0.4811 2.025 0.4811   0.5136 2.025 0.4324   0.5136 2.1176 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.5136 2.1176 0.4324   0.5136 2.025 0.4324   0.525 2.025 0.375   0.525 2.175 0.375 LAYER sunderlrleg
+TRI ld_white 0.3176 2.0364 0.5136   0.3176 2.025 0.5136   0.375 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white 0.3176 2.0364 0.5136   0.2689 2.0689 0.4811   0.2689 2.025 0.4811   0.3176 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0.2689 2.0689 0.4811   0.2364 2.1176 0.4324   0.2364 2.025 0.4324   0.2689 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.2364 2.1176 0.4324   0.225 2.175 0.375   0.225 2.025 0.375   0.2364 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.5136 1.875 0.3176   0.5136 2.175 0.3176   0.525 2.175 0.375   0.525 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white 0.4811 1.875 0.2689   0.4811 2.175 0.2689   0.5136 2.175 0.3176   0.5136 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white 0.4324 1.875 0.2364   0.4324 2.175 0.2364   0.4811 2.175 0.2689   0.4811 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white 0.375 1.875 0.225   0.375 2.175 0.225   0.4324 2.175 0.2364   0.4324 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white 0.3176 1.875 0.2364   0.3176 2.175 0.2364   0.375 2.175 0.225   0.375 1.875 0.225 LAYER sunderlrleg
+QUAD ld_white 0.2689 1.875 0.2689   0.2689 2.175 0.2689   0.3176 2.175 0.2364   0.3176 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white 0.2364 1.875 0.3176   0.2364 2.175 0.3176   0.2689 2.175 0.2689   0.2689 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white 0.225 1.875 0.375   0.225 2.175 0.375   0.2364 2.175 0.3176   0.2364 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white 0.5136 1.875 0.4324   0.525 1.875 0.375   0.525 2.025 0.375   0.5136 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.4811 1.875 0.4811   0.5136 1.875 0.4324   0.5136 2.025 0.4324   0.4811 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.4324 1.875 0.5136   0.4811 1.875 0.4811   0.4811 2.025 0.4811   0.4324 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0.375 1.875 0.525   0.4324 1.875 0.5136   0.4324 2.025 0.5136   0.375 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white 0.3176 1.875 0.5136   0.375 1.875 0.525   0.375 2.025 0.525   0.3176 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0.2689 1.875 0.4811   0.3176 1.875 0.5136   0.3176 2.025 0.5136   0.2689 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.2364 1.875 0.4324   0.2689 1.875 0.4811   0.2689 2.025 0.4811   0.2364 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.225 1.875 0.375   0.2364 1.875 0.4324   0.2364 2.025 0.4324   0.225 2.025 0.375 LAYER sunderlrleg
+TRI ld_white -0.3319 2.0711 0.4789   -0.3319 2.0625 0.4789   -0.375 2.0625 0.4875 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.0711 0.4789   -0.2955 2.0955 0.4545   -0.2955 2.0625 0.4545   -0.3319 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.0955 0.4545   -0.2711 2.1319 0.4181   -0.2711 2.0625 0.4181   -0.2955 2.0625 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.1319 0.4181   -0.2625 2.175 0.375   -0.2625 2.0625 0.375   -0.2711 2.0625 0.4181 LAYER sunderlrleg
+TRI ld_white -0.4181 2.0711 0.4789   -0.375 2.0625 0.4875   -0.4181 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.0711 0.4789   -0.4181 2.0625 0.4789   -0.4545 2.0625 0.4545   -0.4545 2.0955 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.0955 0.4545   -0.4545 2.0625 0.4545   -0.4789 2.0625 0.4181   -0.4789 2.1319 0.4181 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.1319 0.4181   -0.4789 2.0625 0.4181   -0.4875 2.0625 0.375   -0.4875 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white -0.2711 1.875 0.3319   -0.2625 1.875 0.375   -0.2625 2.175 0.375   -0.2711 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white -0.2955 1.875 0.2955   -0.2711 1.875 0.3319   -0.2711 2.175 0.3319   -0.2955 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white -0.3319 1.875 0.2711   -0.2955 1.875 0.2955   -0.2955 2.175 0.2955   -0.3319 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white -0.375 1.875 0.2625   -0.3319 1.875 0.2711   -0.3319 2.175 0.2711   -0.375 2.175 0.2625 LAYER sunderlrleg
+QUAD ld_white -0.4181 1.875 0.2711   -0.375 1.875 0.2625   -0.375 2.175 0.2625   -0.4181 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white -0.4545 1.875 0.2955   -0.4181 1.875 0.2711   -0.4181 2.175 0.2711   -0.4545 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white -0.4789 1.875 0.3319   -0.4545 1.875 0.2955   -0.4545 2.175 0.2955   -0.4789 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white -0.4875 1.875 0.375   -0.4789 1.875 0.3319   -0.4789 2.175 0.3319   -0.4875 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white -0.2711 1.875 0.4181   -0.2711 2.0625 0.4181   -0.2625 2.0625 0.375   -0.2625 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white -0.2955 1.875 0.4545   -0.2955 2.0625 0.4545   -0.2711 2.0625 0.4181   -0.2711 1.875 0.4181 LAYER sunderlrleg
+QUAD ld_white -0.3319 1.875 0.4789   -0.3319 2.0625 0.4789   -0.2955 2.0625 0.4545   -0.2955 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.375 1.875 0.4875   -0.375 2.0625 0.4875   -0.3319 2.0625 0.4789   -0.3319 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.4181 1.875 0.4789   -0.4181 2.0625 0.4789   -0.375 2.0625 0.4875   -0.375 1.875 0.4875 LAYER sunderlrleg
+QUAD ld_white -0.4545 1.875 0.4545   -0.4545 2.0625 0.4545   -0.4181 2.0625 0.4789   -0.4181 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.4789 1.875 0.4181   -0.4789 2.0625 0.4181   -0.4545 2.0625 0.4545   -0.4545 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.4875 1.875 0.375   -0.4875 2.0625 0.375   -0.4789 2.0625 0.4181   -0.4789 1.875 0.4181 LAYER sunderlrleg
+TRI ld_white -0.3176 2.0364 0.5136   -0.375 2.025 0.525   -0.3176 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.3176 2.0364 0.5136   -0.3176 2.025 0.5136   -0.2689 2.025 0.4811   -0.2689 2.0689 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.2689 2.0689 0.4811   -0.2689 2.025 0.4811   -0.2364 2.025 0.4324   -0.2364 2.1176 0.4324 LAYER sunderlrleg
+QUAD ld_white -0.2364 2.1176 0.4324   -0.2364 2.025 0.4324   -0.225 2.025 0.375   -0.225 2.175 0.375 LAYER sunderlrleg
+TRI ld_white -0.4324 2.0364 0.5136   -0.4324 2.025 0.5136   -0.375 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white -0.4324 2.0364 0.5136   -0.4811 2.0689 0.4811   -0.4811 2.025 0.4811   -0.4324 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.4811 2.0689 0.4811   -0.5136 2.1176 0.4324   -0.5136 2.025 0.4324   -0.4811 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.5136 2.1176 0.4324   -0.525 2.175 0.375   -0.525 2.025 0.375   -0.5136 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white -0.2364 1.875 0.3176   -0.2364 2.175 0.3176   -0.225 2.175 0.375   -0.225 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white -0.2689 1.875 0.2689   -0.2689 2.175 0.2689   -0.2364 2.175 0.3176   -0.2364 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white -0.3176 1.875 0.2364   -0.3176 2.175 0.2364   -0.2689 2.175 0.2689   -0.2689 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white -0.375 1.875 0.225   -0.375 2.175 0.225   -0.3176 2.175 0.2364   -0.3176 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white -0.4324 1.875 0.2364   -0.4324 2.175 0.2364   -0.375 2.175 0.225   -0.375 1.875 0.225 LAYER sunderlrleg
+QUAD ld_white -0.4811 1.875 0.2689   -0.4811 2.175 0.2689   -0.4324 2.175 0.2364   -0.4324 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white -0.5136 1.875 0.3176   -0.5136 2.175 0.3176   -0.4811 2.175 0.2689   -0.4811 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white -0.525 1.875 0.375   -0.525 2.175 0.375   -0.5136 2.175 0.3176   -0.5136 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white -0.2364 1.875 0.4324   -0.225 1.875 0.375   -0.225 2.025 0.375   -0.2364 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white -0.2689 1.875 0.4811   -0.2364 1.875 0.4324   -0.2364 2.025 0.4324   -0.2689 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.3176 1.875 0.5136   -0.2689 1.875 0.4811   -0.2689 2.025 0.4811   -0.3176 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.375 1.875 0.525   -0.3176 1.875 0.5136   -0.3176 2.025 0.5136   -0.375 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white -0.4324 1.875 0.5136   -0.375 1.875 0.525   -0.375 2.025 0.525   -0.4324 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.4811 1.875 0.4811   -0.4324 1.875 0.5136   -0.4324 2.025 0.5136   -0.4811 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.5136 1.875 0.4324   -0.4811 1.875 0.4811   -0.4811 2.025 0.4811   -0.5136 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white -0.525 1.875 0.375   -0.5136 1.875 0.4324   -0.5136 2.025 0.4324   -0.525 2.025 0.375 LAYER sunderlrleg
+TRI ld_white 0.0431 2.0711 0.4789   0.0431 2.0625 0.4789   0 2.0625 0.4875 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.0711 0.4789   0.0795 2.0955 0.4545   0.0795 2.0625 0.4545   0.0431 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.0955 0.4545   0.1039 2.1319 0.4181   0.1039 2.0625 0.4181   0.0795 2.0625 0.4545 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.1319 0.4181   0.1125 2.175 0.375   0.1125 2.0625 0.375   0.1039 2.0625 0.4181 LAYER sunderlrleg
+TRI ld_white -0.0431 2.0711 0.4789   0 2.0625 0.4875   -0.0431 2.0625 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.0711 0.4789   -0.0431 2.0625 0.4789   -0.0795 2.0625 0.4545   -0.0795 2.0955 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.0955 0.4545   -0.0795 2.0625 0.4545   -0.1039 2.0625 0.4181   -0.1039 2.1319 0.4181 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.1319 0.4181   -0.1039 2.0625 0.4181   -0.1125 2.0625 0.375   -0.1125 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white 0.1039 1.875 0.3319   0.1125 1.875 0.375   0.1125 2.175 0.375   0.1039 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white 0.0795 1.875 0.2955   0.1039 1.875 0.3319   0.1039 2.175 0.3319   0.0795 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white 0.0431 1.875 0.2711   0.0795 1.875 0.2955   0.0795 2.175 0.2955   0.0431 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white 0 1.875 0.2625   0.0431 1.875 0.2711   0.0431 2.175 0.2711   0 2.175 0.2625 LAYER sunderlrleg
+QUAD ld_white -0.0431 1.875 0.2711   0 1.875 0.2625   0 2.175 0.2625   -0.0431 2.175 0.2711 LAYER sunderlrleg
+QUAD ld_white -0.0795 1.875 0.2955   -0.0431 1.875 0.2711   -0.0431 2.175 0.2711   -0.0795 2.175 0.2955 LAYER sunderlrleg
+QUAD ld_white -0.1039 1.875 0.3319   -0.0795 1.875 0.2955   -0.0795 2.175 0.2955   -0.1039 2.175 0.3319 LAYER sunderlrleg
+QUAD ld_white -0.1125 1.875 0.375   -0.1039 1.875 0.3319   -0.1039 2.175 0.3319   -0.1125 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white 0.1039 1.875 0.4181   0.1039 2.0625 0.4181   0.1125 2.0625 0.375   0.1125 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white 0.0795 1.875 0.4545   0.0795 2.0625 0.4545   0.1039 2.0625 0.4181   0.1039 1.875 0.4181 LAYER sunderlrleg
+QUAD ld_white 0.0431 1.875 0.4789   0.0431 2.0625 0.4789   0.0795 2.0625 0.4545   0.0795 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white 0 1.875 0.4875   0 2.0625 0.4875   0.0431 2.0625 0.4789   0.0431 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.0431 1.875 0.4789   -0.0431 2.0625 0.4789   0 2.0625 0.4875   0 1.875 0.4875 LAYER sunderlrleg
+QUAD ld_white -0.0795 1.875 0.4545   -0.0795 2.0625 0.4545   -0.0431 2.0625 0.4789   -0.0431 1.875 0.4789 LAYER sunderlrleg
+QUAD ld_white -0.1039 1.875 0.4181   -0.1039 2.0625 0.4181   -0.0795 2.0625 0.4545   -0.0795 1.875 0.4545 LAYER sunderlrleg
+QUAD ld_white -0.1125 1.875 0.375   -0.1125 2.0625 0.375   -0.1039 2.0625 0.4181   -0.1039 1.875 0.4181 LAYER sunderlrleg
+TRI ld_white 0.0574 2.0364 0.5136   0 2.025 0.525   0.0574 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0.0574 2.0364 0.5136   0.0574 2.025 0.5136   0.1061 2.025 0.4811   0.1061 2.0689 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.1061 2.0689 0.4811   0.1061 2.025 0.4811   0.1386 2.025 0.4324   0.1386 2.1176 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.1386 2.1176 0.4324   0.1386 2.025 0.4324   0.15 2.025 0.375   0.15 2.175 0.375 LAYER sunderlrleg
+TRI ld_white -0.0574 2.0364 0.5136   -0.0574 2.025 0.5136   0 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white -0.0574 2.0364 0.5136   -0.1061 2.0689 0.4811   -0.1061 2.025 0.4811   -0.0574 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.1061 2.0689 0.4811   -0.1386 2.1176 0.4324   -0.1386 2.025 0.4324   -0.1061 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.1386 2.1176 0.4324   -0.15 2.175 0.375   -0.15 2.025 0.375   -0.1386 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.1386 1.875 0.3176   0.1386 2.175 0.3176   0.15 2.175 0.375   0.15 1.875 0.375 LAYER sunderlrleg
+QUAD ld_white 0.1061 1.875 0.2689   0.1061 2.175 0.2689   0.1386 2.175 0.3176   0.1386 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white 0.0574 1.875 0.2364   0.0574 2.175 0.2364   0.1061 2.175 0.2689   0.1061 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white 0 1.875 0.225   0 2.175 0.225   0.0574 2.175 0.2364   0.0574 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white -0.0574 1.875 0.2364   -0.0574 2.175 0.2364   0 2.175 0.225   0 1.875 0.225 LAYER sunderlrleg
+QUAD ld_white -0.1061 1.875 0.2689   -0.1061 2.175 0.2689   -0.0574 2.175 0.2364   -0.0574 1.875 0.2364 LAYER sunderlrleg
+QUAD ld_white -0.1386 1.875 0.3176   -0.1386 2.175 0.3176   -0.1061 2.175 0.2689   -0.1061 1.875 0.2689 LAYER sunderlrleg
+QUAD ld_white -0.15 1.875 0.375   -0.15 2.175 0.375   -0.1386 2.175 0.3176   -0.1386 1.875 0.3176 LAYER sunderlrleg
+QUAD ld_white 0.1386 1.875 0.4324   0.15 1.875 0.375   0.15 2.025 0.375   0.1386 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white 0.1061 1.875 0.4811   0.1386 1.875 0.4324   0.1386 2.025 0.4324   0.1061 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white 0.0574 1.875 0.5136   0.1061 1.875 0.4811   0.1061 2.025 0.4811   0.0574 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white 0 1.875 0.525   0.0574 1.875 0.5136   0.0574 2.025 0.5136   0 2.025 0.525 LAYER sunderlrleg
+QUAD ld_white -0.0574 1.875 0.5136   0 1.875 0.525   0 2.025 0.525   -0.0574 2.025 0.5136 LAYER sunderlrleg
+QUAD ld_white -0.1061 1.875 0.4811   -0.0574 1.875 0.5136   -0.0574 2.025 0.5136   -0.1061 2.025 0.4811 LAYER sunderlrleg
+QUAD ld_white -0.1386 1.875 0.4324   -0.1061 1.875 0.4811   -0.1061 2.025 0.4811   -0.1386 2.025 0.4324 LAYER sunderlrleg
+QUAD ld_white -0.15 1.875 0.375   -0.1386 1.875 0.4324   -0.1386 2.025 0.4324   -0.15 2.025 0.375 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 0   0.675 1.8 0.075   -0.675 1.8 0.075   -0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0   -0.675 1.8 0.075   -0.675 1.8 0.675   -0.75 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white -0.75 1.8 0.75   -0.675 1.8 0.675   0.675 1.8 0.675   0.75 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 0.75   0.675 1.8 0.675   0.675 1.8 0.075   0.75 1.8 0 LAYER sunderlrleg
+QUAD ld_white 0.675 2.175 0.075   0.675 2.175 0.375   -0.675 2.175 0.375   -0.675 2.175 0.075 LAYER sunderlrleg
+QUAD ld_white 0.75 2.25 0   -0.75 2.25 0   -0.75 2.25 0.375   0.75 2.25 0.375 LAYER sunderlrleg
+QUAD ld_white 0.675 1.8 0.075   0.675 2.175 0.075   -0.675 2.175 0.075   -0.675 1.8 0.075 LAYER sunderlrleg
+QUAD ld_white 0.675 1.8 0.675   -0.675 1.8 0.675   -0.675 1.875 0.675   0.675 1.875 0.675 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 0.75   0.75 1.875 0.75   -0.75 1.875 0.75   -0.75 1.8 0.75 LAYER sunderlrleg
+QUAD ld_white 0.75 1.8 0   0.75 2.25 0   0.75 1.875 0.75   0.75 1.8 0.75 LAYER sunderlrleg
+TRI ld_white 0.75 2.25 0   0.75 2.25 0.375   0.75 1.875 0.75 LAYER sunderlrleg
+QUAD ld_white 0.675 1.8 0.075   0.675 1.8 0.675   0.675 1.875 0.675   0.675 2.175 0.075 LAYER sunderlrleg
+TRI ld_white 0.675 2.175 0.075   0.675 1.875 0.675   0.675 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white -0.675 1.8 0.075   -0.675 2.175 0.075   -0.675 1.875 0.675   -0.675 1.8 0.675 LAYER sunderlrleg
+TRI ld_white -0.675 2.175 0.075   -0.675 2.175 0.375   -0.675 1.875 0.675 LAYER sunderlrleg
+QUAD ld_white 0.675 1.875 0.675   -0.675 1.875 0.675   -0.675 2.175 0.375   0.675 2.175 0.375 LAYER sunderlrleg
+QUAD ld_white 0.75 1.875 0.75   0.75 2.25 0.375   -0.75 2.25 0.375   -0.75 1.875 0.75 LAYER sunderlrleg
+QUAD ld_white -1.125 2.325 0.375   -1.125 2.25 0.375   0.375 2.25 0.375   0.375 2.325 0.375 LAYER sunderlrleg
+QUAD ld_white -1.125 2.325 -0.375   -1.125 2.25 -0.375   -1.125 2.25 0.375   -1.125 2.325 0.375 LAYER sunderlrleg
+QUAD ld_white 0.375 2.325 -0.375   0.375 2.25 -0.375   -1.125 2.25 -0.375   -1.125 2.325 -0.375 LAYER sunderlrleg
+QUAD ld_white 0.375 2.325 0.375   0.375 2.25 0.375   0.375 2.25 -0.375   0.375 2.325 -0.375 LAYER sunderlrleg
+QUAD ld_white -1.05 2.325 0.3   0.3 2.325 0.3   0.3 2.25 0.3   -1.05 2.25 0.3 LAYER sunderlrleg
+QUAD ld_white -1.05 2.325 -0.3   -1.05 2.325 0.3   -1.05 2.25 0.3   -1.05 2.25 -0.3 LAYER sunderlrleg
+QUAD ld_white 0.3 2.325 -0.3   -1.05 2.325 -0.3   -1.05 2.25 -0.3   0.3 2.25 -0.3 LAYER sunderlrleg
+QUAD ld_white 0.3 2.325 0.3   0.3 2.325 -0.3   0.3 2.25 -0.3   0.3 2.25 0.3 LAYER sunderlrleg
+TRI ld_white 0.0431 2.3985 0.1039   0.0431 2.3953 0.1039   0 2.3953 0.1125 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.3985 0.1039   0.0795 2.4077 0.0795   0.0795 2.3953 0.0795   0.0431 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.4077 0.0795   0.1039 2.4214 0.0431   0.1039 2.3953 0.0431   0.0795 2.3953 0.0795 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.4214 0.0431   0.1125 2.4375 0   0.1125 2.3953 0   0.1039 2.3953 0.0431 LAYER sunderlrleg
+TRI ld_white -0.0431 2.3985 0.1039   0 2.3953 0.1125   -0.0431 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.3985 0.1039   -0.0431 2.3953 0.1039   -0.0795 2.3953 0.0795   -0.0795 2.4077 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.4077 0.0795   -0.0795 2.3953 0.0795   -0.1039 2.3953 0.0431   -0.1039 2.4214 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.4214 0.0431   -0.1039 2.3953 0.0431   -0.1125 2.3953 0   -0.1125 2.4375 0 LAYER sunderlrleg
+TRI ld_white 0.0431 2.3985 -0.1039   0 2.3953 -0.1125   0.0431 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.3985 -0.1039   0.0431 2.3953 -0.1039   0.0795 2.3953 -0.0795   0.0795 2.4077 -0.0795 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.4077 -0.0795   0.0795 2.3953 -0.0795   0.1039 2.3953 -0.0431   0.1039 2.4214 -0.0431 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.4214 -0.0431   0.1039 2.3953 -0.0431   0.1125 2.3953 0   0.1125 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.0431 2.3985 -0.1039   -0.0431 2.3953 -0.1039   0 2.3953 -0.1125 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.3985 -0.1039   -0.0795 2.4077 -0.0795   -0.0795 2.3953 -0.0795   -0.0431 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.4077 -0.0795   -0.1039 2.4214 -0.0431   -0.1039 2.3953 -0.0431   -0.0795 2.3953 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.4214 -0.0431   -0.1125 2.4375 0   -0.1125 2.3953 0   -0.1039 2.3953 -0.0431 LAYER sunderlrleg
+QUAD ld_white 0.1125 2.3813 0   0.1125 2.3953 0   0.1039 2.3953 -0.0431   0.1039 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.3813 -0.0431   0.1039 2.3953 -0.0431   0.0795 2.3953 -0.0795   0.0795 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.3813 -0.0795   0.0795 2.3953 -0.0795   0.0431 2.3953 -0.1039   0.0431 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.3813 -0.1039   0.0431 2.3953 -0.1039   0 2.3953 -0.1125   0 2.3813 -0.1125 LAYER sunderlrleg
+QUAD ld_white 0 2.3813 -0.1125   0 2.3953 -0.1125   -0.0431 2.3953 -0.1039   -0.0431 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.3813 -0.1039   -0.0431 2.3953 -0.1039   -0.0795 2.3953 -0.0795   -0.0795 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.3813 -0.0795   -0.0795 2.3953 -0.0795   -0.1039 2.3953 -0.0431   -0.1039 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.3813 -0.0431   -0.1039 2.3953 -0.0431   -0.1125 2.3953 0   -0.1125 2.3813 0 LAYER sunderlrleg
+QUAD ld_white -0.1125 2.3813 0   -0.1125 2.3953 0   -0.1039 2.3953 0.0431   -0.1039 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.1039 2.3813 0.0431   -0.1039 2.3953 0.0431   -0.0795 2.3953 0.0795   -0.0795 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.0795 2.3813 0.0795   -0.0795 2.3953 0.0795   -0.0431 2.3953 0.1039   -0.0431 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.0431 2.3813 0.1039   -0.0431 2.3953 0.1039   0 2.3953 0.1125   0 2.3813 0.1125 LAYER sunderlrleg
+QUAD ld_white 0 2.3813 0.1125   0 2.3953 0.1125   0.0431 2.3953 0.1039   0.0431 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white 0.0431 2.3813 0.1039   0.0431 2.3953 0.1039   0.0795 2.3953 0.0795   0.0795 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white 0.0795 2.3813 0.0795   0.0795 2.3953 0.0795   0.1039 2.3953 0.0431   0.1039 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white 0.1039 2.3813 0.0431   0.1039 2.3953 0.0431   0.1125 2.3953 0   0.1125 2.3813 0 LAYER sunderlrleg
+TRI ld_white 0.0574 2.3855 0.1386   0 2.3813 0.15   0.0574 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white 0.0574 2.3855 0.1386   0.0574 2.3813 0.1386   0.1061 2.3813 0.1061   0.1061 2.3977 0.1061 LAYER sunderlrleg
+QUAD ld_white 0.1061 2.3977 0.1061   0.1061 2.3813 0.1061   0.1386 2.3813 0.0574   0.1386 2.416 0.0574 LAYER sunderlrleg
+QUAD ld_white 0.1386 2.416 0.0574   0.1386 2.3813 0.0574   0.15 2.3813 0   0.15 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.0574 2.3855 0.1386   -0.0574 2.3813 0.1386   0 2.3813 0.15 LAYER sunderlrleg
+QUAD ld_white -0.0574 2.3855 0.1386   -0.1061 2.3977 0.1061   -0.1061 2.3813 0.1061   -0.0574 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white -0.1061 2.3977 0.1061   -0.1386 2.416 0.0574   -0.1386 2.3813 0.0574   -0.1061 2.3813 0.1061 LAYER sunderlrleg
+QUAD ld_white -0.1386 2.416 0.0574   -0.15 2.4375 0   -0.15 2.3813 0   -0.1386 2.3813 0.0574 LAYER sunderlrleg
+TRI ld_white 0.0574 2.3855 -0.1386   0.0574 2.3813 -0.1386   0 2.3813 -0.15 LAYER sunderlrleg
+QUAD ld_white 0.0574 2.3855 -0.1386   0.1061 2.3977 -0.1061   0.1061 2.3813 -0.1061   0.0574 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white 0.1061 2.3977 -0.1061   0.1386 2.416 -0.0574   0.1386 2.3813 -0.0574   0.1061 2.3813 -0.1061 LAYER sunderlrleg
+QUAD ld_white 0.1386 2.416 -0.0574   0.15 2.4375 0   0.15 2.3813 0   0.1386 2.3813 -0.0574 LAYER sunderlrleg
+TRI ld_white -0.0574 2.3855 -0.1386   0 2.3813 -0.15   -0.0574 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white -0.0574 2.3855 -0.1386   -0.0574 2.3813 -0.1386   -0.1061 2.3813 -0.1061   -0.1061 2.3977 -0.1061 LAYER sunderlrleg
+QUAD ld_white -0.1061 2.3977 -0.1061   -0.1061 2.3813 -0.1061   -0.1386 2.3813 -0.0574   -0.1386 2.416 -0.0574 LAYER sunderlrleg
+QUAD ld_white -0.1386 2.416 -0.0574   -0.1386 2.3813 -0.0574   -0.15 2.3813 0   -0.15 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.7069 2.3985 0.1039   -0.7069 2.3953 0.1039   -0.75 2.3953 0.1125 LAYER sunderlrleg
+QUAD ld_white -0.7069 2.3985 0.1039   -0.6705 2.4077 0.0795   -0.6705 2.3953 0.0795   -0.7069 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.6705 2.4077 0.0795   -0.6461 2.4214 0.0431   -0.6461 2.3953 0.0431   -0.6705 2.3953 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.6461 2.4214 0.0431   -0.6375 2.4375 0   -0.6375 2.3953 0   -0.6461 2.3953 0.0431 LAYER sunderlrleg
+TRI ld_white -0.7931 2.3985 0.1039   -0.75 2.3953 0.1125   -0.7931 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7931 2.3985 0.1039   -0.7931 2.3953 0.1039   -0.8295 2.3953 0.0795   -0.8295 2.4077 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.8295 2.4077 0.0795   -0.8295 2.3953 0.0795   -0.8539 2.3953 0.0431   -0.8539 2.4214 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.8539 2.4214 0.0431   -0.8539 2.3953 0.0431   -0.8625 2.3953 0   -0.8625 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.7069 2.3985 -0.1039   -0.75 2.3953 -0.1125   -0.7069 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7069 2.3985 -0.1039   -0.7069 2.3953 -0.1039   -0.6705 2.3953 -0.0795   -0.6705 2.4077 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.6705 2.4077 -0.0795   -0.6705 2.3953 -0.0795   -0.6461 2.3953 -0.0431   -0.6461 2.4214 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.6461 2.4214 -0.0431   -0.6461 2.3953 -0.0431   -0.6375 2.3953 0   -0.6375 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.7931 2.3985 -0.1039   -0.7931 2.3953 -0.1039   -0.75 2.3953 -0.1125 LAYER sunderlrleg
+QUAD ld_white -0.7931 2.3985 -0.1039   -0.8295 2.4077 -0.0795   -0.8295 2.3953 -0.0795   -0.7931 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.8295 2.4077 -0.0795   -0.8539 2.4214 -0.0431   -0.8539 2.3953 -0.0431   -0.8295 2.3953 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.8539 2.4214 -0.0431   -0.8625 2.4375 0   -0.8625 2.3953 0   -0.8539 2.3953 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.6375 2.3813 0   -0.6375 2.3953 0   -0.6461 2.3953 -0.0431   -0.6461 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.6461 2.3813 -0.0431   -0.6461 2.3953 -0.0431   -0.6705 2.3953 -0.0795   -0.6705 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.6705 2.3813 -0.0795   -0.6705 2.3953 -0.0795   -0.7069 2.3953 -0.1039   -0.7069 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7069 2.3813 -0.1039   -0.7069 2.3953 -0.1039   -0.75 2.3953 -0.1125   -0.75 2.3813 -0.1125 LAYER sunderlrleg
+QUAD ld_white -0.75 2.3813 -0.1125   -0.75 2.3953 -0.1125   -0.7931 2.3953 -0.1039   -0.7931 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7931 2.3813 -0.1039   -0.7931 2.3953 -0.1039   -0.8295 2.3953 -0.0795   -0.8295 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.8295 2.3813 -0.0795   -0.8295 2.3953 -0.0795   -0.8539 2.3953 -0.0431   -0.8539 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.8539 2.3813 -0.0431   -0.8539 2.3953 -0.0431   -0.8625 2.3953 0   -0.8625 2.3813 0 LAYER sunderlrleg
+QUAD ld_white -0.8625 2.3813 0   -0.8625 2.3953 0   -0.8539 2.3953 0.0431   -0.8539 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.8539 2.3813 0.0431   -0.8539 2.3953 0.0431   -0.8295 2.3953 0.0795   -0.8295 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.8295 2.3813 0.0795   -0.8295 2.3953 0.0795   -0.7931 2.3953 0.1039   -0.7931 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7931 2.3813 0.1039   -0.7931 2.3953 0.1039   -0.75 2.3953 0.1125   -0.75 2.3813 0.1125 LAYER sunderlrleg
+QUAD ld_white -0.75 2.3813 0.1125   -0.75 2.3953 0.1125   -0.7069 2.3953 0.1039   -0.7069 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.7069 2.3813 0.1039   -0.7069 2.3953 0.1039   -0.6705 2.3953 0.0795   -0.6705 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.6705 2.3813 0.0795   -0.6705 2.3953 0.0795   -0.6461 2.3953 0.0431   -0.6461 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.6461 2.3813 0.0431   -0.6461 2.3953 0.0431   -0.6375 2.3953 0   -0.6375 2.3813 0 LAYER sunderlrleg
+TRI ld_white -0.6926 2.3855 0.1386   -0.75 2.3813 0.15   -0.6926 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white -0.6926 2.3855 0.1386   -0.6926 2.3813 0.1386   -0.6439 2.3813 0.1061   -0.6439 2.3977 0.1061 LAYER sunderlrleg
+QUAD ld_white -0.6439 2.3977 0.1061   -0.6439 2.3813 0.1061   -0.6114 2.3813 0.0574   -0.6114 2.416 0.0574 LAYER sunderlrleg
+QUAD ld_white -0.6114 2.416 0.0574   -0.6114 2.3813 0.0574   -0.6 2.3813 0   -0.6 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.8074 2.3855 0.1386   -0.8074 2.3813 0.1386   -0.75 2.3813 0.15 LAYER sunderlrleg
+QUAD ld_white -0.8074 2.3855 0.1386   -0.8561 2.3977 0.1061   -0.8561 2.3813 0.1061   -0.8074 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white -0.8561 2.3977 0.1061   -0.8886 2.416 0.0574   -0.8886 2.3813 0.0574   -0.8561 2.3813 0.1061 LAYER sunderlrleg
+QUAD ld_white -0.8886 2.416 0.0574   -0.9 2.4375 0   -0.9 2.3813 0   -0.8886 2.3813 0.0574 LAYER sunderlrleg
+TRI ld_white -0.6926 2.3855 -0.1386   -0.6926 2.3813 -0.1386   -0.75 2.3813 -0.15 LAYER sunderlrleg
+QUAD ld_white -0.6926 2.3855 -0.1386   -0.6439 2.3977 -0.1061   -0.6439 2.3813 -0.1061   -0.6926 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white -0.6439 2.3977 -0.1061   -0.6114 2.416 -0.0574   -0.6114 2.3813 -0.0574   -0.6439 2.3813 -0.1061 LAYER sunderlrleg
+QUAD ld_white -0.6114 2.416 -0.0574   -0.6 2.4375 0   -0.6 2.3813 0   -0.6114 2.3813 -0.0574 LAYER sunderlrleg
+TRI ld_white -0.8074 2.3855 -0.1386   -0.75 2.3813 -0.15   -0.8074 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white -0.8074 2.3855 -0.1386   -0.8074 2.3813 -0.1386   -0.8561 2.3813 -0.1061   -0.8561 2.3977 -0.1061 LAYER sunderlrleg
+QUAD ld_white -0.8561 2.3977 -0.1061   -0.8561 2.3813 -0.1061   -0.8886 2.3813 -0.0574   -0.8886 2.416 -0.0574 LAYER sunderlrleg
+QUAD ld_white -0.8886 2.416 -0.0574   -0.8886 2.3813 -0.0574   -0.9 2.3813 0   -0.9 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.3319 2.3985 0.1039   -0.3319 2.3953 0.1039   -0.375 2.3953 0.1125 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.3985 0.1039   -0.2955 2.4077 0.0795   -0.2955 2.3953 0.0795   -0.3319 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.4077 0.0795   -0.2711 2.4214 0.0431   -0.2711 2.3953 0.0431   -0.2955 2.3953 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.4214 0.0431   -0.2625 2.4375 0   -0.2625 2.3953 0   -0.2711 2.3953 0.0431 LAYER sunderlrleg
+TRI ld_white -0.4181 2.3985 0.1039   -0.375 2.3953 0.1125   -0.4181 2.3953 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.3985 0.1039   -0.4181 2.3953 0.1039   -0.4545 2.3953 0.0795   -0.4545 2.4077 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.4077 0.0795   -0.4545 2.3953 0.0795   -0.4789 2.3953 0.0431   -0.4789 2.4214 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.4214 0.0431   -0.4789 2.3953 0.0431   -0.4875 2.3953 0   -0.4875 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.3319 2.3985 -0.1039   -0.375 2.3953 -0.1125   -0.3319 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.3985 -0.1039   -0.3319 2.3953 -0.1039   -0.2955 2.3953 -0.0795   -0.2955 2.4077 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.4077 -0.0795   -0.2955 2.3953 -0.0795   -0.2711 2.3953 -0.0431   -0.2711 2.4214 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.4214 -0.0431   -0.2711 2.3953 -0.0431   -0.2625 2.3953 0   -0.2625 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.4181 2.3985 -0.1039   -0.4181 2.3953 -0.1039   -0.375 2.3953 -0.1125 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.3985 -0.1039   -0.4545 2.4077 -0.0795   -0.4545 2.3953 -0.0795   -0.4181 2.3953 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.4077 -0.0795   -0.4789 2.4214 -0.0431   -0.4789 2.3953 -0.0431   -0.4545 2.3953 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.4214 -0.0431   -0.4875 2.4375 0   -0.4875 2.3953 0   -0.4789 2.3953 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.2625 2.3813 0   -0.2625 2.3953 0   -0.2711 2.3953 -0.0431   -0.2711 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.3813 -0.0431   -0.2711 2.3953 -0.0431   -0.2955 2.3953 -0.0795   -0.2955 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.3813 -0.0795   -0.2955 2.3953 -0.0795   -0.3319 2.3953 -0.1039   -0.3319 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.3813 -0.1039   -0.3319 2.3953 -0.1039   -0.375 2.3953 -0.1125   -0.375 2.3813 -0.1125 LAYER sunderlrleg
+QUAD ld_white -0.375 2.3813 -0.1125   -0.375 2.3953 -0.1125   -0.4181 2.3953 -0.1039   -0.4181 2.3813 -0.1039 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.3813 -0.1039   -0.4181 2.3953 -0.1039   -0.4545 2.3953 -0.0795   -0.4545 2.3813 -0.0795 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.3813 -0.0795   -0.4545 2.3953 -0.0795   -0.4789 2.3953 -0.0431   -0.4789 2.3813 -0.0431 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.3813 -0.0431   -0.4789 2.3953 -0.0431   -0.4875 2.3953 0   -0.4875 2.3813 0 LAYER sunderlrleg
+QUAD ld_white -0.4875 2.3813 0   -0.4875 2.3953 0   -0.4789 2.3953 0.0431   -0.4789 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.4789 2.3813 0.0431   -0.4789 2.3953 0.0431   -0.4545 2.3953 0.0795   -0.4545 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.4545 2.3813 0.0795   -0.4545 2.3953 0.0795   -0.4181 2.3953 0.1039   -0.4181 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.4181 2.3813 0.1039   -0.4181 2.3953 0.1039   -0.375 2.3953 0.1125   -0.375 2.3813 0.1125 LAYER sunderlrleg
+QUAD ld_white -0.375 2.3813 0.1125   -0.375 2.3953 0.1125   -0.3319 2.3953 0.1039   -0.3319 2.3813 0.1039 LAYER sunderlrleg
+QUAD ld_white -0.3319 2.3813 0.1039   -0.3319 2.3953 0.1039   -0.2955 2.3953 0.0795   -0.2955 2.3813 0.0795 LAYER sunderlrleg
+QUAD ld_white -0.2955 2.3813 0.0795   -0.2955 2.3953 0.0795   -0.2711 2.3953 0.0431   -0.2711 2.3813 0.0431 LAYER sunderlrleg
+QUAD ld_white -0.2711 2.3813 0.0431   -0.2711 2.3953 0.0431   -0.2625 2.3953 0   -0.2625 2.3813 0 LAYER sunderlrleg
+TRI ld_white -0.3176 2.3855 0.1386   -0.375 2.3813 0.15   -0.3176 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white -0.3176 2.3855 0.1386   -0.3176 2.3813 0.1386   -0.2689 2.3813 0.1061   -0.2689 2.3977 0.1061 LAYER sunderlrleg
+QUAD ld_white -0.2689 2.3977 0.1061   -0.2689 2.3813 0.1061   -0.2364 2.3813 0.0574   -0.2364 2.416 0.0574 LAYER sunderlrleg
+QUAD ld_white -0.2364 2.416 0.0574   -0.2364 2.3813 0.0574   -0.225 2.3813 0   -0.225 2.4375 0 LAYER sunderlrleg
+TRI ld_white -0.4324 2.3855 0.1386   -0.4324 2.3813 0.1386   -0.375 2.3813 0.15 LAYER sunderlrleg
+QUAD ld_white -0.4324 2.3855 0.1386   -0.4811 2.3977 0.1061   -0.4811 2.3813 0.1061   -0.4324 2.3813 0.1386 LAYER sunderlrleg
+QUAD ld_white -0.4811 2.3977 0.1061   -0.5136 2.416 0.0574   -0.5136 2.3813 0.0574   -0.4811 2.3813 0.1061 LAYER sunderlrleg
+QUAD ld_white -0.5136 2.416 0.0574   -0.525 2.4375 0   -0.525 2.3813 0   -0.5136 2.3813 0.0574 LAYER sunderlrleg
+TRI ld_white -0.3176 2.3855 -0.1386   -0.3176 2.3813 -0.1386   -0.375 2.3813 -0.15 LAYER sunderlrleg
+QUAD ld_white -0.3176 2.3855 -0.1386   -0.2689 2.3977 -0.1061   -0.2689 2.3813 -0.1061   -0.3176 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white -0.2689 2.3977 -0.1061   -0.2364 2.416 -0.0574   -0.2364 2.3813 -0.0574   -0.2689 2.3813 -0.1061 LAYER sunderlrleg
+QUAD ld_white -0.2364 2.416 -0.0574   -0.225 2.4375 0   -0.225 2.3813 0   -0.2364 2.3813 -0.0574 LAYER sunderlrleg
+TRI ld_white -0.4324 2.3855 -0.1386   -0.375 2.3813 -0.15   -0.4324 2.3813 -0.1386 LAYER sunderlrleg
+QUAD ld_white -0.4324 2.3855 -0.1386   -0.4324 2.3813 -0.1386   -0.4811 2.3813 -0.1061   -0.4811 2.3977 -0.1061 LAYER sunderlrleg
+QUAD ld_white -0.4811 2.3977 -0.1061   -0.4811 2.3813 -0.1061   -0.5136 2.3813 -0.0574   -0.5136 2.416 -0.0574 LAYER sunderlrleg
+QUAD ld_white -0.5136 2.416 -0.0574   -0.5136 2.3813 -0.0574   -0.525 2.3813 0   -0.525 2.4375 0 LAYER sunderlrleg
+QUAD ld_white 0.375 2.25 -0.375   0.3 2.25 -0.3   -1.05 2.25 -0.3   -1.125 2.25 -0.375 LAYER sunderlrleg
+QUAD ld_white -1.125 2.25 -0.375   -1.05 2.25 -0.3   -1.05 2.25 0.3   -1.125 2.25 0.375 LAYER sunderlrleg
+QUAD ld_white -1.125 2.25 0.375   -1.05 2.25 0.3   0.3 2.25 0.3   0.375 2.25 0.375 LAYER sunderlrleg
+QUAD ld_white 0.375 2.25 0.375   0.3 2.25 0.3   0.3 2.25 -0.3   0.375 2.25 -0.375 LAYER sunderlrleg
+TRI ld_white 0.375 2.325 -0.375   0.375 2.5125 0   0.375 2.325 0.375 LAYER sunderlrleg
+TRI ld_white 0.3 2.325 -0.3   0.3 2.325 0.3   0.3 2.4375 0 LAYER sunderlrleg
+TRI ld_white -1.05 2.325 -0.3   -1.05 2.4375 0   -1.05 2.325 0.3 LAYER sunderlrleg
+TRI ld_white -1.125 2.325 -0.375   -1.125 2.325 0.375   -1.125 2.5125 0 LAYER sunderlrleg
+QUAD ld_white 0.3 2.325 -0.3   0.3 2.4375 0   -1.05 2.4375 0   -1.05 2.325 -0.3 LAYER sunderlrleg
+QUAD ld_white 0.3 2.325 0.3   -1.05 2.325 0.3   -1.05 2.4375 0   0.3 2.4375 0 LAYER sunderlrleg
+QUAD ld_white 0.375 2.325 -0.375   -1.125 2.325 -0.375   -1.125 2.5125 0   0.375 2.5125 0 LAYER sunderlrleg
+QUAD ld_white 0.375 2.325 0.375   0.375 2.5125 0   -1.125 2.5125 0   -1.125 2.325 0.375 LAYER sunderlrleg
+

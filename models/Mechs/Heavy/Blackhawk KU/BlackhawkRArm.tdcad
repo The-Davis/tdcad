@@ -1,0 +1,631 @@
+﻿# Imported from LDraw: BlackhawkRArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_color_25 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER blackhawkrarm
+
+# --- Sub-model / Layer: blackhawkrarm (7 joined blocks, 612 detail faces) ---
+BOX ld_dark_gray POS 0 -0.075 0 SIZE 0.75 0.15 0.75 LAYER blackhawkrarm
+BOX ld_dark_gray POS 0.1875 0.075 0 SIZE 0.375 0.15 0.75 LAYER blackhawkrarm
+BOX ld_dark_gray POS 0 0.375 0 SIZE 0.75 0.45 1.5 LAYER blackhawkrarm
+BOX ld_light_gray POS 0 0.75 0 SIZE 0.75 0.3 1.5 LAYER blackhawkrarm
+BOX ld_light_gray POS 0 0.6989 -0.0355 SIZE 0.0375 0.0852 0.0415 LAYER blackhawkrarm
+BOX ld_dark_gray POS 0 1.125 -0.5625 SIZE 0.75 0.45 0.375 LAYER blackhawkrarm
+BOX ld_dark_gray POS 0 1.575 0 SIZE 0.75 0.45 1.5 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0375 -0.3 -0.3   0.0375 -0.3 -0.3   0.0375 -0.3 -0.15   -0.0375 -0.3 -0.15 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0375 -0.3 -0.3   0.0375 -0.225 -0.3   0.0375 -0.225 -0.15   0.0375 -0.3 -0.15 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0375 -0.3 -0.15   -0.0375 -0.225 -0.15   -0.0375 -0.225 -0.3   -0.0375 -0.3 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0375 -0.3 0.3   -0.0375 -0.3 0.3   -0.0375 -0.3 0.15   0.0375 -0.3 0.15 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0375 -0.3 0.3   -0.0375 -0.225 0.3   -0.0375 -0.225 0.15   -0.0375 -0.3 0.15 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0375 -0.3 0.15   0.0375 -0.225 0.15   0.0375 -0.225 0.3   0.0375 -0.3 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 -0.225 -0.3   -0.3 -0.3 -0.3   0.3 -0.3 -0.3   0.3 -0.225 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 -0.225 0.3   -0.3 -0.3 0.3   -0.3 -0.3 -0.3   -0.3 -0.225 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 -0.225 0.3   0.3 -0.3 0.3   -0.3 -0.3 0.3   -0.3 -0.225 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 -0.225 -0.3   0.3 -0.3 -0.3   0.3 -0.3 0.3   0.3 -0.225 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 -0.225 -0.3   0.3 -0.225 -0.3   0.3 -0.225 0.3   -0.3 -0.225 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.375   0.3 -0.3 -0.3   -0.3 -0.3 -0.3   -0.375 -0.3 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.3 -0.375   -0.3 -0.3 -0.3   -0.3 -0.3 0.3   -0.375 -0.3 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.3 -0.3 0.3   0.3 -0.3 0.3   0.375 -0.3 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 -0.3 0.375   0.3 -0.3 0.3   0.3 -0.3 -0.3   0.375 -0.3 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 -0.3 -0.375   0.375 0.075 -0.75   0.375 0.15 -0.75   0.375 0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 -0.3 0.375   0.375 0.15 0.375   0.375 0.15 0.75   0.375 0.075 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.3 -0.375   -0.375 0.15 -0.375   -0.375 0.15 -0.75   -0.375 0.075 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.375 0.075 0.75   -0.375 0.15 0.75   -0.375 0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 -0.7125   0.3375 -0.1875 -0.4125   0.3375 0.15 -0.4125   0.3375 0.15 -0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 0.7125   0.3375 0.15 0.7125   0.3375 0.15 0.4125   0.3375 -0.1875 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3375 0.1125 -0.7125   -0.3375 0.15 -0.7125   -0.3375 0.15 -0.4125   -0.3375 -0.1875 -0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3375 0.1125 0.7125   -0.3375 -0.1875 0.4125   -0.3375 0.15 0.4125   -0.3375 0.15 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.375   -0.375 -0.15 0.375   0.375 -0.15 0.375   0.375 -0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 -0.15 0.375   0.375 -0.3 0.375   0.375 -0.3 -0.375   0.375 -0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.375   -0.375 -0.3 -0.375   -0.375 -0.3 0.375   -0.375 -0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.15 -0.375   0.375 -0.15 -0.375   0.375 0.15 -0.375   -0.375 0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.15 0.375   -0.375 0.15 0.375   0.375 0.15 0.375   0.375 -0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.075 -0.75   0.375 -0.3 -0.375   -0.375 -0.3 -0.375   -0.375 0.075 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.075 -0.75   -0.375 0.075 -0.75   -0.375 0.15 -0.75   0.375 0.15 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.075 0.75   -0.375 0.075 0.75   -0.375 -0.3 0.375   0.375 -0.3 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.075 0.75   0.375 0.15 0.75   -0.375 0.15 0.75   -0.375 0.075 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 -0.7125   -0.3375 0.1125 -0.7125   -0.3375 -0.1875 -0.4125   0.3375 -0.1875 -0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 -0.7125   0.3375 0.15 -0.7125   -0.3375 0.15 -0.7125   -0.3375 0.1125 -0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 0.7125   0.3375 -0.1875 0.4125   -0.3375 -0.1875 0.4125   -0.3375 0.1125 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.1125 0.7125   -0.3375 0.1125 0.7125   -0.3375 0.15 0.7125   0.3375 0.15 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3375 0.15 -0.4125   0.3375 0.15 -0.4125   0.3375 -0.1875 -0.4125   -0.3375 -0.1875 -0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3375 0.15 0.4125   -0.3375 -0.1875 0.4125   0.3375 -0.1875 0.4125   0.3375 0.15 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.15 -0.75   -0.375 0.15 -0.75   -0.3375 0.15 -0.7125   0.3375 0.15 -0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 -0.75   -0.375 0.15 -0.375   -0.3375 0.15 -0.4125   -0.3375 0.15 -0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 -0.375   0.375 0.15 -0.375   0.3375 0.15 -0.4125   -0.3375 0.15 -0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.15 -0.375   0.375 0.15 -0.75   0.3375 0.15 -0.7125   0.3375 0.15 -0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.15 0.75   0.3375 0.15 0.7125   -0.3375 0.15 0.7125   -0.375 0.15 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 0.75   -0.3375 0.15 0.7125   -0.3375 0.15 0.4125   -0.375 0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 0.375   -0.3375 0.15 0.4125   0.3375 0.15 0.4125   0.375 0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.15 0.375   0.3375 0.15 0.4125   0.3375 0.15 0.7125   0.375 0.15 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0 0.375   -0.375 0 0.375   -0.375 0 0.3   -0.075 0 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0 -0.375   -0.075 0 -0.3   -0.375 0 -0.3   -0.375 0 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0 0.375   -0.075 0 0.3   -0.075 0 -0.3   0 0 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.075 0.075 -0.3   -0.075 0.075 0.3   -0.375 0.075 0.3   -0.375 0.075 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.075 0.075 -0.3   -0.075 0 -0.3   -0.075 0 0.3   -0.075 0.075 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.075 -0.3   -0.375 0 -0.3   -0.075 0 -0.3   -0.075 0.075 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.075 0.3   -0.375 0 0.3   -0.375 0 -0.3   -0.375 0.075 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.075 0.075 0.3   -0.075 0 0.3   -0.375 0 0.3   -0.375 0.075 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0.15 0.375   0 0.15 -0.375   -0.375 0.15 -0.375   -0.375 0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0.15 -0.375   0 0 -0.375   -0.375 0 -0.375   -0.375 0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 0.375   -0.375 0 0.375   0 0 0.375   0 0.15 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0.15 0.375   0 0 0.375   0 0 -0.375   0 0.15 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.15 -0.375   -0.45 0.15 -0.75   -0.45 0.15 0.75   -0.375 0.15 0.375 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 0.15 -0.75   -0.45 0.15 -0.75   -0.375 0.15 -0.375 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 0.15 0.375   -0.45 0.15 0.75   -0.375 0.15 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0 0.375   -0.375 0.15 0.375   -0.375 0.15 0.75   -0.375 -0.225 0.75 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 0 0.3   -0.375 0 0.375   -0.375 -0.225 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.225 -0.75   -0.375 0 -0.3   -0.375 0 0.3   -0.375 -0.225 0.75 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 -0.225 -0.75   -0.375 0 -0.375   -0.375 0 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 -0.225 -0.75   -0.375 0.15 -0.75   -0.375 0.15 -0.375   -0.375 0 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.275 0.675   -0.3 1.275 0.675   -0.3 1.275 0.45   0.3 1.275 0.45 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.275 0.675   0.3 0.9 0.675   -0.3 0.9 0.675   -0.3 1.275 0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.275 0.45   0.3 0.9 0.45   0.3 0.9 0.675   0.3 1.275 0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 1.275 0.45   -0.3 0.9 0.45   0.3 0.9 0.45   0.3 1.275 0.45 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 1.275 0.675   -0.3 0.9 0.675   -0.3 0.9 0.45   -0.3 1.275 0.45 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9 0.7125   -0.3 0.9 0.675   0.3 0.9 0.675   0.375 0.9 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.9 0.7125   0.3 0.9 0.675   0.3 0.9 0.45   0.375 0.9 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 0.9 0.4125   0.3 0.9 0.45   -0.3 0.9 0.45   -0.375 0.9 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9 0.4125   -0.3 0.9 0.45   -0.3 0.9 0.675   -0.375 0.9 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9 0.7125   -0.375 1.35 0.7125   -0.375 1.35 0.4125   -0.375 0.9 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.35 0.7125   0.375 0.9 0.7125   0.375 0.9 0.4125   0.375 1.35 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.35 0.7125   0.375 1.35 0.4125   -0.375 1.35 0.4125   -0.375 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9 0.4125   -0.375 0.9375 0.375   0.375 0.9375 0.375   0.375 0.9 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9375 0.375   -0.375 0.975 0.4125   0.375 0.975 0.4125   0.375 0.9375 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.975 0.4125   -0.375 1.0125 0.375   0.375 1.0125 0.375   0.375 0.975 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.0125 0.375   -0.375 1.05 0.4125   0.375 1.05 0.4125   0.375 1.0125 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.05 0.4125   -0.375 1.0875 0.375   0.375 1.0875 0.375   0.375 1.05 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.0875 0.375   -0.375 1.125 0.4125   0.375 1.125 0.4125   0.375 1.0875 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.125 0.4125   -0.375 1.1625 0.375   0.375 1.1625 0.375   0.375 1.125 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.1625 0.375   -0.375 1.2 0.4125   0.375 1.2 0.4125   0.375 1.1625 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.2 0.4125   -0.375 1.2375 0.375   0.375 1.2375 0.375   0.375 1.2 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.2375 0.375   -0.375 1.275 0.4125   0.375 1.275 0.4125   0.375 1.2375 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.275 0.4125   -0.375 1.3125 0.375   0.375 1.3125 0.375   0.375 1.275 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 1.3125 0.375   -0.375 1.35 0.4125   0.375 1.35 0.4125   0.375 1.3125 0.375 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 0.975 0.4125   -0.375 0.9375 0.375   -0.375 0.9 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.05 0.4125   -0.375 1.0125 0.375   -0.375 0.975 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.125 0.4125   -0.375 1.0875 0.375   -0.375 1.05 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.2 0.4125   -0.375 1.1625 0.375   -0.375 1.125 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.275 0.4125   -0.375 1.2375 0.375   -0.375 1.2 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.35 0.4125   -0.375 1.3125 0.375   -0.375 1.275 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 0.9 0.4125   0.375 0.9375 0.375   0.375 0.975 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 0.975 0.4125   0.375 1.0125 0.375   0.375 1.05 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.05 0.4125   0.375 1.0875 0.375   0.375 1.125 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.125 0.4125   0.375 1.1625 0.375   0.375 1.2 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.2 0.4125   0.375 1.2375 0.375   0.375 1.275 0.4125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.275 0.4125   0.375 1.3125 0.375   0.375 1.35 0.4125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 0.9 0.7125   -0.3375 0.9 0.75   -0.3375 1.35 0.75   -0.375 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3375 0.9 0.75   -0.3 0.9 0.7125   -0.3 1.35 0.7125   -0.3375 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 0.9 0.7125   -0.2625 0.9 0.75   -0.2625 1.35 0.75   -0.3 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.2625 0.9 0.75   -0.225 0.9 0.7125   -0.225 1.35 0.7125   -0.2625 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.225 0.9 0.7125   -0.1875 0.9 0.75   -0.1875 1.35 0.75   -0.225 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1875 0.9 0.75   -0.15 0.9 0.7125   -0.15 1.35 0.7125   -0.1875 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.15 0.9 0.7125   -0.1125 0.9 0.75   -0.1125 1.35 0.75   -0.15 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1125 0.9 0.75   -0.075 0.9 0.7125   -0.075 1.35 0.7125   -0.1125 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.075 0.9 0.7125   -0.0375 0.9 0.75   -0.0375 1.35 0.75   -0.075 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0375 0.9 0.75   0 0.9 0.7125   0 1.35 0.7125   -0.0375 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 0.9 0.7125   0.0375 0.9 0.75   0.0375 1.35 0.75   0 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0375 0.9 0.75   0.075 0.9 0.7125   0.075 1.35 0.7125   0.0375 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 0.9 0.7125   0.1125 0.9 0.75   0.1125 1.35 0.75   0.075 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1125 0.9 0.75   0.15 0.9 0.7125   0.15 1.35 0.7125   0.1125 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.15 0.9 0.7125   0.1875 0.9 0.75   0.1875 1.35 0.75   0.15 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1875 0.9 0.75   0.225 0.9 0.7125   0.225 1.35 0.7125   0.1875 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.225 0.9 0.7125   0.2625 0.9 0.75   0.2625 1.35 0.75   0.225 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2625 0.9 0.75   0.3 0.9 0.7125   0.3 1.35 0.7125   0.2625 1.35 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 0.9 0.7125   0.3375 0.9 0.75   0.3375 1.35 0.75   0.3 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3375 0.9 0.75   0.375 0.9 0.7125   0.375 1.35 0.7125   0.3375 1.35 0.75 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 0.9 0.7125   0.3375 0.9 0.75   0.3 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 0.9 0.7125   0.2625 0.9 0.75   0.225 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.225 0.9 0.7125   0.1875 0.9 0.75   0.15 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.15 0.9 0.7125   0.1125 0.9 0.75   0.075 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 0.9 0.7125   0.0375 0.9 0.75   0 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0 0.9 0.7125   -0.0375 0.9 0.75   -0.075 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.075 0.9 0.7125   -0.1125 0.9 0.75   -0.15 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.15 0.9 0.7125   -0.1875 0.9 0.75   -0.225 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.225 0.9 0.7125   -0.2625 0.9 0.75   -0.3 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.3 0.9 0.7125   -0.3375 0.9 0.75   -0.375 0.9 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 1.35 0.7125   -0.3375 1.35 0.75   -0.3 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.3 1.35 0.7125   -0.2625 1.35 0.75   -0.225 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.225 1.35 0.7125   -0.1875 1.35 0.75   -0.15 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.15 1.35 0.7125   -0.1125 1.35 0.75   -0.075 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray -0.075 1.35 0.7125   -0.0375 1.35 0.75   0 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.35 0.7125   0.0375 1.35 0.75   0.075 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 1.35 0.7125   0.1125 1.35 0.75   0.15 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.15 1.35 0.7125   0.1875 1.35 0.75   0.225 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.225 1.35 0.7125   0.2625 1.35 0.75   0.3 1.35 0.7125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 1.35 0.7125   0.3375 1.35 0.75   0.375 1.35 0.7125 LAYER blackhawkrarm
+QUAD ld_light_gray 0.15 0.975 0   0.1386 0.975 -0.0574   0.1386 1.275 -0.0574   0.15 1.275 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1386 0.975 -0.0574   0.1061 0.975 -0.1061   0.1061 1.275 -0.1061   0.1386 1.275 -0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1061 0.975 -0.1061   0.0574 0.975 -0.1386   0.0574 1.275 -0.1386   0.1061 1.275 -0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0574 0.975 -0.1386   0 0.975 -0.15   0 1.275 -0.15   0.0574 1.275 -0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 -0.15   -0.0574 0.975 -0.1386   -0.0574 1.275 -0.1386   0 1.275 -0.15 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0574 0.975 -0.1386   -0.1061 0.975 -0.1061   -0.1061 1.275 -0.1061   -0.0574 1.275 -0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1061 0.975 -0.1061   -0.1386 0.975 -0.0574   -0.1386 1.275 -0.0574   -0.1061 1.275 -0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1386 0.975 -0.0574   -0.15 0.975 0   -0.15 1.275 0   -0.1386 1.275 -0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray -0.15 0.975 0   -0.1386 0.975 0.0574   -0.1386 1.275 0.0574   -0.15 1.275 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1386 0.975 0.0574   -0.1061 0.975 0.1061   -0.1061 1.275 0.1061   -0.1386 1.275 0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1061 0.975 0.1061   -0.0574 0.975 0.1386   -0.0574 1.275 0.1386   -0.1061 1.275 0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0574 0.975 0.1386   0 0.975 0.15   0 1.275 0.15   -0.0574 1.275 0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 0.15   0.0574 0.975 0.1386   0.0574 1.275 0.1386   0 1.275 0.15 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0574 0.975 0.1386   0.1061 0.975 0.1061   0.1061 1.275 0.1061   0.0574 1.275 0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1061 0.975 0.1061   0.1386 0.975 0.0574   0.1386 1.275 0.0574   0.1061 1.275 0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1386 0.975 0.0574   0.15 0.975 0   0.15 1.275 0   0.1386 1.275 0.0574 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 1.35 -0.0431   0.0796 1.35 -0.0796   0.0431 1.35 -0.1039 LAYER blackhawkrarm
+TRI ld_light_gray -0.0431 1.35 -0.1039   -0.0796 1.35 -0.0796   -0.1039 1.35 -0.0431 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 1.35 0.0431   -0.0796 1.35 0.0796   -0.0431 1.35 0.1039 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 1.35 0.1039   0.0796 1.35 0.0796   0.1039 1.35 0.0431 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 1.35 -0.0431   0.0431 1.35 -0.1039   0.0469 1.35 -0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0469 1.35 -0.0469   0.075 1.35 -0.0375   0.105 1.35 -0.0375   0.1039 1.35 -0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 1.35 -0.075   0.0469 1.35 -0.0469   0.0431 1.35 -0.1039   0.0375 1.35 -0.105 LAYER blackhawkrarm
+TRI ld_light_gray -0.0469 1.35 -0.0469   -0.0431 1.35 -0.1039   -0.1039 1.35 -0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0469 1.35 -0.0469   -0.0375 1.35 -0.075   -0.0375 1.35 -0.105   -0.0431 1.35 -0.1039 LAYER blackhawkrarm
+QUAD ld_light_gray -0.105 1.35 -0.0375   -0.075 1.35 -0.0375   -0.0469 1.35 -0.0469   -0.1039 1.35 -0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray -0.075 1.35 0.0375   -0.105 1.35 0.0375   -0.1039 1.35 0.0431   -0.0469 1.35 0.0469 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 1.35 0.0431   -0.0431 1.35 0.1039   -0.0469 1.35 0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0431 1.35 0.1039   -0.0375 1.35 0.105   -0.0375 1.35 0.075   -0.0469 1.35 0.0469 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 1.35 0.1039   0.1039 1.35 0.0431   0.0469 1.35 0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 1.35 0.105   0.0431 1.35 0.1039   0.0469 1.35 0.0469   0.0375 1.35 0.075 LAYER blackhawkrarm
+QUAD ld_light_gray 0.075 1.35 0.0375   0.0469 1.35 0.0469   0.1039 1.35 0.0431   0.105 1.35 0.0375 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 0.975 0.0431   0.0796 0.975 0.0796   0.0431 0.975 0.1039 LAYER blackhawkrarm
+TRI ld_light_gray -0.0431 0.975 0.1039   -0.0796 0.975 0.0796   -0.1039 0.975 0.0431 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 0.975 -0.0431   -0.0796 0.975 -0.0796   -0.0431 0.975 -0.1039 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 0.975 -0.1039   0.0796 0.975 -0.0796   0.1039 0.975 -0.0431 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 0.975 0.0431   0.0431 0.975 0.1039   0.0469 0.975 0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0469 0.975 0.0469   0.075 0.975 0.0375   0.105 0.975 0.0375   0.1039 0.975 0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 0.975 0.075   0.0469 0.975 0.0469   0.0431 0.975 0.1039   0.0375 0.975 0.105 LAYER blackhawkrarm
+TRI ld_light_gray -0.0469 0.975 0.0469   -0.0431 0.975 0.1039   -0.1039 0.975 0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0469 0.975 0.0469   -0.0375 0.975 0.075   -0.0375 0.975 0.105   -0.0431 0.975 0.1039 LAYER blackhawkrarm
+QUAD ld_light_gray -0.105 0.975 0.0375   -0.075 0.975 0.0375   -0.0469 0.975 0.0469   -0.1039 0.975 0.0431 LAYER blackhawkrarm
+QUAD ld_light_gray -0.075 0.975 -0.0375   -0.105 0.975 -0.0375   -0.1039 0.975 -0.0431   -0.0469 0.975 -0.0469 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 0.975 -0.0431   -0.0431 0.975 -0.1039   -0.0469 0.975 -0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0431 0.975 -0.1039   -0.0375 0.975 -0.105   -0.0375 0.975 -0.075   -0.0469 0.975 -0.0469 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 0.975 -0.1039   0.1039 0.975 -0.0431   0.0469 0.975 -0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 0.975 -0.105   0.0431 0.975 -0.1039   0.0469 0.975 -0.0469   0.0375 0.975 -0.075 LAYER blackhawkrarm
+QUAD ld_light_gray 0.075 0.975 -0.0375   0.0469 0.975 -0.0469   0.1039 0.975 -0.0431   0.105 0.975 -0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1125 0.975 0   0.1125 1.35 0   0.105 1.35 -0.0375   0.105 0.975 -0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.075 0.975 -0.0375   0.105 0.975 -0.0375   0.105 1.35 -0.0375   0.075 1.35 -0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.075 0.975 -0.0375   0.075 1.35 -0.0375   0.0469 1.35 -0.0469   0.0469 0.975 -0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0469 0.975 -0.0469   0.0469 1.35 -0.0469   0.0375 1.35 -0.075   0.0375 0.975 -0.075 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 0.975 -0.075   0.0375 1.35 -0.075   0.0375 1.35 -0.105   0.0375 0.975 -0.105 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 1.35 -0.105   0 1.35 -0.1125   0 0.975 -0.1125   0.0375 0.975 -0.105 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 -0.1125   0 1.35 -0.1125   -0.0375 1.35 -0.105   -0.0375 0.975 -0.105 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0375 0.975 -0.075   -0.0375 0.975 -0.105   -0.0375 1.35 -0.105   -0.0375 1.35 -0.075 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0375 0.975 -0.075   -0.0375 1.35 -0.075   -0.0469 1.35 -0.0469   -0.0469 0.975 -0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0469 0.975 -0.0469   -0.0469 1.35 -0.0469   -0.075 1.35 -0.0375   -0.075 0.975 -0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.075 0.975 -0.0375   -0.075 1.35 -0.0375   -0.105 1.35 -0.0375   -0.105 0.975 -0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.105 0.975 -0.0375   -0.105 1.35 -0.0375   -0.1125 1.35 0   -0.1125 0.975 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1125 0.975 0   -0.1125 1.35 0   -0.105 1.35 0.0375   -0.105 0.975 0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.105 0.975 0.0375   -0.105 1.35 0.0375   -0.075 1.35 0.0375   -0.075 0.975 0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.075 0.975 0.0375   -0.075 1.35 0.0375   -0.0469 1.35 0.0469   -0.0469 0.975 0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0469 0.975 0.0469   -0.0469 1.35 0.0469   -0.0375 1.35 0.075   -0.0375 0.975 0.075 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0375 0.975 0.075   -0.0375 1.35 0.075   -0.0375 1.35 0.105   -0.0375 0.975 0.105 LAYER blackhawkrarm
+QUAD ld_light_gray -0.0375 1.35 0.105   0 1.35 0.1125   0 0.975 0.1125   -0.0375 0.975 0.105 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 0.1125   0 1.35 0.1125   0.0375 1.35 0.105   0.0375 0.975 0.105 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 0.975 0.105   0.0375 1.35 0.105   0.0375 1.35 0.075   0.0375 0.975 0.075 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0375 0.975 0.075   0.0375 1.35 0.075   0.0469 1.35 0.0469   0.0469 0.975 0.0469 LAYER blackhawkrarm
+QUAD ld_light_gray 0.0469 0.975 0.0469   0.0469 1.35 0.0469   0.075 1.35 0.0375   0.075 0.975 0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.075 0.975 0.0375   0.075 1.35 0.0375   0.105 1.35 0.0375   0.105 0.975 0.0375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.105 0.975 0.0375   0.105 1.35 0.0375   0.1125 1.35 0   0.1125 0.975 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0.375 0.9 -0   0.375 0.975 -0   0.3465 0.975 0.1435   0.3465 0.9 0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 0.9 -0.1435   0.3465 0.975 -0.1435   0.375 0.975 -0   0.375 0.9 -0 LAYER blackhawkrarm
+TRI ld_light_gray 0.3465 0.9 0.1435   0.3465 0.9 -0.1435   0.375 0.9 -0 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.9 0.375   0 0.975 0.375   -0.1435 0.975 0.3465   -0.1435 0.9 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1435 0.9 0.3465   0.1435 0.975 0.3465   0 0.975 0.375   0 0.9 0.375 LAYER blackhawkrarm
+TRI ld_light_gray -0.1435 0.9 0.3465   0.1435 0.9 0.3465   0 0.9 0.375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.375 0.9 0   -0.375 0.975 0   -0.3465 0.975 -0.1435   -0.3465 0.9 -0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 0.9 0.1435   -0.3465 0.975 0.1435   -0.375 0.975 0   -0.375 0.9 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.3465 0.9 -0.1435   -0.3465 0.9 0.1435   -0.375 0.9 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0 0.9 -0.375   -0 0.975 -0.375   0.1435 0.975 -0.3465   0.1435 0.9 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1435 0.9 -0.3465   -0.1435 0.975 -0.3465   -0 0.975 -0.375   -0 0.9 -0.375 LAYER blackhawkrarm
+TRI ld_light_gray 0.1435 0.9 -0.3465   -0.1435 0.9 -0.3465   -0 0.9 -0.375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3 0.9 -0.213   0.3 0.9 0.213   0.3 0.975 0.213   0.3 0.975 -0.213 LAYER blackhawkrarm
+QUAD ld_light_gray 0.213 0.9 0.3   -0.213 0.9 0.3   -0.213 0.975 0.3   0.213 0.975 0.3 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3 0.9 0.213   -0.3 0.9 -0.213   -0.3 0.975 -0.213   -0.3 0.975 0.213 LAYER blackhawkrarm
+QUAD ld_light_gray -0.213 0.9 -0.3   0.213 0.9 -0.3   0.213 0.975 -0.3   -0.213 0.975 -0.3 LAYER blackhawkrarm
+QUAD ld_light_gray 0.213 0.9 -0.3   -0.213 0.9 -0.3   -0.1434 0.9 -0.3465   0.1434 0.9 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3 0.9 -0.213   -0.3 0.9 0.213   -0.3465 0.9 0.1434   -0.3465 0.9 -0.1434 LAYER blackhawkrarm
+QUAD ld_light_gray -0.213 0.9 0.3   0.213 0.9 0.3   0.1434 0.9 0.3465   -0.1434 0.9 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3 0.9 0.213   0.3 0.9 -0.213   0.3465 0.9 -0.1434   0.3465 0.9 0.1434 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3 0.975 -0.213   0.3465 0.975 -0.1434   0.3465 0.9 -0.1434   0.3 0.9 -0.213 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1434 0.975 -0.3465   0.213 0.975 -0.3   0.213 0.9 -0.3   0.1434 0.9 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 0.975 -0.1434   -0.3 0.975 -0.213   -0.3 0.9 -0.213   -0.3465 0.9 -0.1434 LAYER blackhawkrarm
+QUAD ld_light_gray -0.213 0.975 -0.3   -0.1434 0.975 -0.3465   -0.1434 0.9 -0.3465   -0.213 0.9 -0.3 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 0.975 0.1434   0.3 0.975 0.213   0.3 0.9 0.213   0.3465 0.9 0.1434 LAYER blackhawkrarm
+QUAD ld_light_gray 0.213 0.975 0.3   0.1434 0.975 0.3465   0.1434 0.9 0.3465   0.213 0.9 0.3 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3 0.975 0.213   -0.3465 0.975 0.1434   -0.3465 0.9 0.1434   -0.3 0.9 0.213 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1434 0.975 0.3465   -0.213 0.975 0.3   -0.213 0.9 0.3   -0.1434 0.9 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 1.275 -0.2772   0 1.275 -0.3   0 1.275 -0.15   -0.0574 1.275 -0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2121 1.275 -0.2121   -0.1148 1.275 -0.2772   -0.0574 1.275 -0.1386   -0.1061 1.275 -0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2772 1.275 -0.1148   -0.2121 1.275 -0.2121   -0.1061 1.275 -0.1061   -0.1386 1.275 -0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3 1.275 0   -0.2772 1.275 -0.1148   -0.1386 1.275 -0.0574   -0.15 1.275 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2772 1.275 0.1148   -0.3 1.275 0   -0.15 1.275 0   -0.1386 1.275 0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2121 1.275 0.2121   -0.2772 1.275 0.1148   -0.1386 1.275 0.0574   -0.1061 1.275 0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 1.275 0.2772   -0.2121 1.275 0.2121   -0.1061 1.275 0.1061   -0.0574 1.275 0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0 1.275 0.3   -0.1148 1.275 0.2772   -0.0574 1.275 0.1386   0 1.275 0.15 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 1.275 0.2772   0 1.275 0.3   0 1.275 0.15   0.0574 1.275 0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2121 1.275 0.2121   0.1148 1.275 0.2772   0.0574 1.275 0.1386   0.1061 1.275 0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2772 1.275 0.1148   0.2121 1.275 0.2121   0.1061 1.275 0.1061   0.1386 1.275 0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3 1.275 0   0.2772 1.275 0.1148   0.1386 1.275 0.0574   0.15 1.275 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2772 1.275 -0.1148   0.3 1.275 0   0.15 1.275 0   0.1386 1.275 -0.0574 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2121 1.275 -0.2121   0.2772 1.275 -0.1148   0.1386 1.275 -0.0574   0.1061 1.275 -0.1061 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 1.275 -0.2772   0.2121 1.275 -0.2121   0.1061 1.275 -0.1061   0.0574 1.275 -0.1386 LAYER blackhawkrarm
+QUAD ld_light_gray 0 1.275 -0.3   0.1148 1.275 -0.2772   0.0574 1.275 -0.1386   0 1.275 -0.15 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3 0.975 0   0.3 1.275 0   0.2772 1.275 -0.1148   0.2772 0.975 -0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2772 0.975 -0.1148   0.2772 1.275 -0.1148   0.2121 1.275 -0.2121   0.2121 0.975 -0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2121 0.975 -0.2121   0.2121 1.275 -0.2121   0.1148 1.275 -0.2772   0.1148 0.975 -0.2772 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 0.975 -0.2772   0.1148 1.275 -0.2772   0 1.275 -0.3   0 0.975 -0.3 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 -0.3   0 1.275 -0.3   -0.1148 1.275 -0.2772   -0.1148 0.975 -0.2772 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 0.975 -0.2772   -0.1148 1.275 -0.2772   -0.2121 1.275 -0.2121   -0.2121 0.975 -0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2121 0.975 -0.2121   -0.2121 1.275 -0.2121   -0.2772 1.275 -0.1148   -0.2772 0.975 -0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2772 0.975 -0.1148   -0.2772 1.275 -0.1148   -0.3 1.275 0   -0.3 0.975 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3 0.975 0   -0.3 1.275 0   -0.2772 1.275 0.1148   -0.2772 0.975 0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2772 0.975 0.1148   -0.2772 1.275 0.1148   -0.2121 1.275 0.2121   -0.2121 0.975 0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2121 0.975 0.2121   -0.2121 1.275 0.2121   -0.1148 1.275 0.2772   -0.1148 0.975 0.2772 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 0.975 0.2772   -0.1148 1.275 0.2772   0 1.275 0.3   0 0.975 0.3 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 0.3   0 1.275 0.3   0.1148 1.275 0.2772   0.1148 0.975 0.2772 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 0.975 0.2772   0.1148 1.275 0.2772   0.2121 1.275 0.2121   0.2121 0.975 0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2121 0.975 0.2121   0.2121 1.275 0.2121   0.2772 1.275 0.1148   0.2772 0.975 0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2772 0.975 0.1148   0.2772 1.275 0.1148   0.3 1.275 0   0.3 0.975 0 LAYER blackhawkrarm
+TRI ld_light_gray 0.3 0.975 0   0.2771 0.975 -0.1148   0.3 0.975 -0.213 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2771 0.975 -0.1148   0.2121 0.975 -0.2121   0.2651 0.975 -0.2651   0.3 0.975 -0.213 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 0.975 -0.2771   0.213 0.975 -0.3   0.2651 0.975 -0.2651   0.2121 0.975 -0.2121 LAYER blackhawkrarm
+TRI ld_light_gray 0 0.975 -0.3   0.213 0.975 -0.3   0.1148 0.975 -0.2771 LAYER blackhawkrarm
+TRI ld_light_gray -0.3 0.975 0   -0.3 0.975 -0.213   -0.2771 0.975 -0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2771 0.975 -0.1148   -0.3 0.975 -0.213   -0.2651 0.975 -0.2651   -0.2121 0.975 -0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 0.975 -0.2771   -0.2121 0.975 -0.2121   -0.2651 0.975 -0.2651   -0.213 0.975 -0.3 LAYER blackhawkrarm
+TRI ld_light_gray 0 0.975 -0.3   -0.1148 0.975 -0.2771   -0.213 0.975 -0.3 LAYER blackhawkrarm
+TRI ld_light_gray 0.3 0.975 0   0.3 0.975 0.213   0.2771 0.975 0.1148 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2771 0.975 0.1148   0.3 0.975 0.213   0.2651 0.975 0.2651   0.2121 0.975 0.2121 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1148 0.975 0.2771   0.2121 0.975 0.2121   0.2651 0.975 0.2651   0.213 0.975 0.3 LAYER blackhawkrarm
+TRI ld_light_gray 0 0.975 0.3   0.1148 0.975 0.2771   0.213 0.975 0.3 LAYER blackhawkrarm
+TRI ld_light_gray -0.3 0.975 0   -0.2771 0.975 0.1148   -0.3 0.975 0.213 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2771 0.975 0.1148   -0.2121 0.975 0.2121   -0.2651 0.975 0.2651   -0.3 0.975 0.213 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1148 0.975 0.2771   -0.213 0.975 0.3   -0.2651 0.975 0.2651   -0.2121 0.975 0.2121 LAYER blackhawkrarm
+TRI ld_light_gray 0 0.975 0.3   -0.213 0.975 0.3   -0.1148 0.975 0.2771 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 1.35 -0.1039   0.0795 1.35 -0.0795   0 1.35 -0.1591 LAYER blackhawkrarm
+TRI ld_light_gray 0 1.35 -0.1125   0.0431 1.35 -0.1039   0 1.35 -0.1591 LAYER blackhawkrarm
+TRI ld_light_gray -0.0431 1.35 -0.1039   0 1.35 -0.1125   0 1.35 -0.1591 LAYER blackhawkrarm
+TRI ld_light_gray -0.0795 1.35 -0.0795   -0.0431 1.35 -0.1039   0 1.35 -0.1591 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 1.35 -0.0431   -0.0795 1.35 -0.0795   -0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.1125 1.35 0   -0.1039 1.35 -0.0431   -0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.1039 1.35 0.0431   -0.1125 1.35 0   -0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.0795 1.35 0.0795   -0.1039 1.35 0.0431   -0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.0431 1.35 0.1039   -0.0795 1.35 0.0795   0 1.35 0.1591 LAYER blackhawkrarm
+TRI ld_light_gray 0 1.35 0.1125   -0.0431 1.35 0.1039   0 1.35 0.1591 LAYER blackhawkrarm
+TRI ld_light_gray 0.0431 1.35 0.1039   0 1.35 0.1125   0 1.35 0.1591 LAYER blackhawkrarm
+TRI ld_light_gray 0.0795 1.35 0.0795   0.0431 1.35 0.1039   0 1.35 0.1591 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 1.35 0.0431   0.0795 1.35 0.0795   0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray 0.1125 1.35 0   0.1039 1.35 0.0431   0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray 0.1039 1.35 -0.0431   0.1125 1.35 0   0.1591 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray 0.0795 1.35 -0.0795   0.1039 1.35 -0.0431   0.1591 1.35 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 1.35 -0.1435   0.1435 1.35 -0.3465   0 1.35 -0.375   0.375 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray 0.2652 1.35 -0.2652   0.1435 1.35 -0.3465   0.3465 1.35 -0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 1.35 -0.1435   -0.375 1.35 0   0 1.35 -0.375   -0.1435 1.35 -0.3465 LAYER blackhawkrarm
+TRI ld_light_gray -0.2652 1.35 -0.2652   -0.3465 1.35 -0.1435   -0.1435 1.35 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 1.35 0.1435   -0.1435 1.35 0.3465   0 1.35 0.375   -0.375 1.35 0 LAYER blackhawkrarm
+TRI ld_light_gray -0.2652 1.35 0.2652   -0.1435 1.35 0.3465   -0.3465 1.35 0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 1.35 0.1435   0.375 1.35 0   0 1.35 0.375   0.1435 1.35 0.3465 LAYER blackhawkrarm
+TRI ld_light_gray 0.2652 1.35 0.2652   0.3465 1.35 0.1435   0.1435 1.35 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0 1.35 0.375   0 1.35 0.1591   -0.1591 1.35 0   -0.375 1.35 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0 1.35 -0.375   -0.375 1.35 0   -0.1591 1.35 0   0 1.35 -0.1591 LAYER blackhawkrarm
+QUAD ld_light_gray 0.375 1.35 0   0 1.35 -0.375   0 1.35 -0.1591   0.1591 1.35 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0 1.35 0.375   0.375 1.35 0   0.1591 1.35 0   0 1.35 0.1591 LAYER blackhawkrarm
+QUAD ld_light_gray 0.375 0.975 0   0.3465 0.975 -0.1435   0.3465 1.35 -0.1435   0.375 1.35 0 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 0.975 -0.1435   0.2652 0.975 -0.2652   0.2652 1.35 -0.2652   0.3465 1.35 -0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2652 0.975 -0.2652   0.1435 0.975 -0.3465   0.1435 1.35 -0.3465   0.2652 1.35 -0.2652 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1435 0.975 -0.3465   0 0.975 -0.375   0 1.35 -0.375   0.1435 1.35 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 -0.375   -0.1435 0.975 -0.3465   -0.1435 1.35 -0.3465   0 1.35 -0.375 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1435 0.975 -0.3465   -0.2652 0.975 -0.2652   -0.2652 1.35 -0.2652   -0.1435 1.35 -0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2652 0.975 -0.2652   -0.3465 0.975 -0.1435   -0.3465 1.35 -0.1435   -0.2652 1.35 -0.2652 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 0.975 -0.1435   -0.375 0.975 0   -0.375 1.35 0   -0.3465 1.35 -0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray -0.375 0.975 0   -0.3465 0.975 0.1435   -0.3465 1.35 0.1435   -0.375 1.35 0 LAYER blackhawkrarm
+QUAD ld_light_gray -0.3465 0.975 0.1435   -0.2652 0.975 0.2652   -0.2652 1.35 0.2652   -0.3465 1.35 0.1435 LAYER blackhawkrarm
+QUAD ld_light_gray -0.2652 0.975 0.2652   -0.1435 0.975 0.3465   -0.1435 1.35 0.3465   -0.2652 1.35 0.2652 LAYER blackhawkrarm
+QUAD ld_light_gray -0.1435 0.975 0.3465   0 0.975 0.375   0 1.35 0.375   -0.1435 1.35 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0 0.975 0.375   0.1435 0.975 0.3465   0.1435 1.35 0.3465   0 1.35 0.375 LAYER blackhawkrarm
+QUAD ld_light_gray 0.1435 0.975 0.3465   0.2652 0.975 0.2652   0.2652 1.35 0.2652   0.1435 1.35 0.3465 LAYER blackhawkrarm
+QUAD ld_light_gray 0.2652 0.975 0.2652   0.3465 0.975 0.1435   0.3465 1.35 0.1435   0.2652 1.35 0.2652 LAYER blackhawkrarm
+QUAD ld_light_gray 0.3465 0.975 0.1435   0.375 0.975 0   0.375 1.35 0   0.3465 1.35 0.1435 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.25 0.375   0.375 2.25 0.375   0.375 2.25 -0.375   0 2.25 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 0.375   0.375 1.8 -0.375   0.375 1.95 -0.1125   0.375 1.95 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.8 0.375   0 1.95 0.1125   0 1.95 -0.1125   0 1.8 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.25 0.375   0.375 2.175 0.1125   0.375 2.175 -0.1125   0.375 2.25 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.25 0.375   0 2.25 -0.375   0 2.175 -0.1125   0 2.175 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 0.375   0.375 1.95 0.1125   0.375 2.175 0.1125   0.375 2.25 0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.8 0.375   0 2.25 0.375   0 2.175 0.1125   0 1.95 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 -0.375   0.375 2.25 -0.375   0.375 2.175 -0.1125   0.375 1.95 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.8 -0.375   0 1.95 -0.1125   0 2.175 -0.1125   0 2.25 -0.375 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 0.1125   0 2.175 0   0 2.1664 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 0.1125   0 2.1664 0.0431   0 2.142 0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 0.1125   0 2.142 0.0795   0 2.1056 0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 -0.1125   0 2.1664 -0.0431   0 2.175 0 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 -0.1125   0 2.142 -0.0795   0 2.1664 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.175 -0.1125   0 2.1056 -0.1039   0 2.142 -0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 0.1125   0 1.9586 0.0431   0 1.95 0 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 0.1125   0 1.983 0.0795   0 1.9586 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 0.1125   0 2.0194 0.1039   0 1.983 0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 -0.1125   0 1.95 0   0 1.9586 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 -0.1125   0 1.9586 -0.0431   0 1.983 -0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.95 -0.1125   0 1.983 -0.0795   0 2.0194 -0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 0.1125   0.375 2.1664 0.0431   0.375 2.175 0 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 0.1125   0.375 2.142 0.0795   0.375 2.1664 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 0.1125   0.375 2.1056 0.1039   0.375 2.142 0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 -0.1125   0.375 2.175 0   0.375 2.1664 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 -0.1125   0.375 2.1664 -0.0431   0.375 2.142 -0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.175 -0.1125   0.375 2.142 -0.0795   0.375 2.1056 -0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 0.1125   0.375 1.95 0   0.375 1.9586 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 0.1125   0.375 1.9586 0.0431   0.375 1.983 0.0795 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 0.1125   0.375 1.983 0.0795   0.375 2.0194 0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 -0.1125   0.375 1.9586 -0.0431   0.375 1.95 0 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 -0.1125   0.375 1.983 -0.0795   0.375 1.9586 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.95 -0.1125   0.375 2.0194 -0.1039   0.375 1.983 -0.0795 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 0.375   0.3 1.8 0.3   0.3 1.8 -0.3   0.375 1.8 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.8 0.375   0 1.8 -0.375   0.075 1.8 -0.3   0.075 1.8 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 0.375   0 1.8 0.375   0.075 1.8 0.3   0.3 1.8 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.8 -0.375   0.3 1.8 -0.3   0.075 1.8 -0.3   0 1.8 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.8 -0.3   0.3 1.8 -0.3   0.3 2.175 -0.3   0.075 2.175 -0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.175 0.3   0.3 1.8 0.3   0.075 1.8 0.3   0.075 2.175 0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.1664 0.0431   0.375 2.1421 0.0796   0.375 2.1056 0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.0194 0.1039   0.375 1.9829 0.0796   0.375 1.9586 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.9586 -0.0431   0.375 1.9829 -0.0796   0.375 2.0194 -0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.1056 -0.1039   0.375 2.1421 -0.0796   0.375 2.1664 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.1664 0.0431   0.375 2.1056 0.1039   0.375 2.1094 0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.1094 0.0469   0.375 2.1375 0.0375   0.375 2.1675 0.0375   0.375 2.1664 0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.1 0.075   0.375 2.1094 0.0469   0.375 2.1056 0.1039   0.375 2.1 0.105 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.0156 0.0469   0.375 2.0194 0.1039   0.375 1.9586 0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.0156 0.0469   0.375 2.025 0.075   0.375 2.025 0.105   0.375 2.0194 0.1039 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.9575 0.0375   0.375 1.9875 0.0375   0.375 2.0156 0.0469   0.375 1.9586 0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.9875 -0.0375   0.375 1.9575 -0.0375   0.375 1.9586 -0.0431   0.375 2.0156 -0.0469 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 1.9586 -0.0431   0.375 2.0194 -0.1039   0.375 2.0156 -0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.0194 -0.1039   0.375 2.025 -0.105   0.375 2.025 -0.075   0.375 2.0156 -0.0469 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.1056 -0.1039   0.375 2.1664 -0.0431   0.375 2.1094 -0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.1 -0.105   0.375 2.1056 -0.1039   0.375 2.1094 -0.0469   0.375 2.1 -0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.1375 -0.0375   0.375 2.1094 -0.0469   0.375 2.1664 -0.0431   0.375 2.1675 -0.0375 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.1664 -0.0431   0 2.1421 -0.0796   0 2.1056 -0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.0194 -0.1039   0 1.9829 -0.0796   0 1.9586 -0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.9586 0.0431   0 1.9829 0.0796   0 2.0194 0.1039 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.1056 0.1039   0 2.1421 0.0796   0 2.1664 0.0431 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.1664 -0.0431   0 2.1056 -0.1039   0 2.1094 -0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1094 -0.0469   0 2.1375 -0.0375   0 2.1675 -0.0375   0 2.1664 -0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 -0.075   0 2.1094 -0.0469   0 2.1056 -0.1039   0 2.1 -0.105 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.0156 -0.0469   0 2.0194 -0.1039   0 1.9586 -0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.0156 -0.0469   0 2.025 -0.075   0 2.025 -0.105   0 2.0194 -0.1039 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9575 -0.0375   0 1.9875 -0.0375   0 2.0156 -0.0469   0 1.9586 -0.0431 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9875 0.0375   0 1.9575 0.0375   0 1.9586 0.0431   0 2.0156 0.0469 LAYER blackhawkrarm
+TRI ld_dark_gray 0 1.9586 0.0431   0 2.0194 0.1039   0 2.0156 0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.0194 0.1039   0 2.025 0.105   0 2.025 0.075   0 2.0156 0.0469 LAYER blackhawkrarm
+TRI ld_dark_gray 0 2.1056 0.1039   0 2.1664 0.0431   0 2.1094 0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 0.105   0 2.1056 0.1039   0 2.1094 0.0469   0 2.1 0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1375 0.0375   0 2.1094 0.0469   0 2.1664 0.0431   0 2.1675 0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1675 0.0375   0 2.175 0   0.375 2.175 0   0.375 2.1675 0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9575 0.0375   0.375 1.9575 0.0375   0.375 1.95 0   0 1.95 0 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9575 -0.0375   0 1.95 0   0.375 1.95 0   0.375 1.9575 -0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1675 -0.0375   0.375 2.1675 -0.0375   0.375 2.175 0   0 2.175 0 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1375 0.0375   0 2.1675 0.0375   0.375 2.1675 0.0375   0.375 2.1375 0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1375 0.0375   0.375 2.1375 0.0375   0.375 2.1094 0.0469   0 2.1094 0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1094 0.0469   0.375 2.1094 0.0469   0.375 2.1 0.075   0 2.1 0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 0.075   0.375 2.1 0.075   0.375 2.1 0.105   0 2.1 0.105 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 0.075   0 2.025 0.105   0.375 2.025 0.105   0.375 2.025 0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 0.075   0.375 2.025 0.075   0.375 2.0156 0.0469   0 2.0156 0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.0156 0.0469   0.375 2.0156 0.0469   0.375 1.9875 0.0375   0 1.9875 0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9875 0.0375   0.375 1.9875 0.0375   0.375 1.9575 0.0375   0 1.9575 0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9575 -0.0375   0.375 1.9575 -0.0375   0.375 1.9875 -0.0375   0 1.9875 -0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.9875 -0.0375   0.375 1.9875 -0.0375   0.375 2.0156 -0.0469   0 2.0156 -0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.0156 -0.0469   0.375 2.0156 -0.0469   0.375 2.025 -0.075   0 2.025 -0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 -0.075   0.375 2.025 -0.075   0.375 2.025 -0.105   0 2.025 -0.105 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 -0.105   0.375 2.1 -0.105   0.375 2.1 -0.075   0 2.1 -0.075 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 -0.075   0.375 2.1 -0.075   0.375 2.1094 -0.0469   0 2.1094 -0.0469 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1094 -0.0469   0.375 2.1094 -0.0469   0.375 2.1375 -0.0375   0 2.1375 -0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1375 -0.0375   0.375 2.1375 -0.0375   0.375 2.1675 -0.0375   0 2.1675 -0.0375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 0.105   0.375 2.1 0.105   0.375 2.1 0.1125   0 2.1 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 -0.1125   0.375 2.1 -0.1125   0.375 2.1 -0.105   0 2.1 -0.105 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 -0.105   0.375 2.025 -0.105   0.375 2.025 -0.1125   0 2.025 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 0.1125   0.375 2.025 0.1125   0.375 2.025 0.105   0 2.025 0.105 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 0.1125   0 2.1 0.1125   0.075 2.1 0.1125   0.075 2.025 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.025 0.1125   0.3 2.025 0.1125   0.3 2.1 0.1125   0.375 2.1 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.025 -0.1125   0.075 2.025 -0.1125   0.075 2.1 -0.1125   0 2.1 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.1 -0.1125   0.3 2.025 -0.1125   0.375 2.025 -0.1125   0.375 2.1 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.0194 0.1039   0 1.95 0.1125   0 2.025 0.1125   0 2.025 0.105 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1056 0.1039   0 2.1 0.105   0 2.1 0.1125   0 2.175 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.1 -0.105   0 2.1056 -0.1039   0 2.175 -0.1125   0 2.1 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 1.95 -0.1125   0 2.0194 -0.1039   0 2.025 -0.105   0 2.025 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.1 0.105   0.375 2.1056 0.1039   0.375 2.175 0.1125   0.375 2.1 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.175 -0.1125   0.375 2.1056 -0.1039   0.375 2.1 -0.105   0.375 2.1 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.95 -0.1125   0.375 2.025 -0.1125   0.375 2.025 -0.105   0.375 2.0194 -0.1039 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 1.95 0.1125   0.375 2.0194 0.1039   0.375 2.025 0.105   0.375 2.025 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.175 -0.1125   0.3 2.1 -0.1125   0.075 2.1 -0.1125   0.075 2.175 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 2.175 -0.3   0.3 2.175 -0.3   0.3 2.175 -0.1125   0.075 2.175 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.175 0.1125   0.075 2.175 0.1125   0.075 2.1 0.1125   0.3 2.1 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 2.175 0.3   0.075 2.175 0.1125   0.3 2.175 0.1125   0.3 2.175 0.3 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.9239 -0.0574   0.3 1.9239 -0.0574   0.3 1.9125 0   0.075 1.9125 0 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.9564 -0.1061   0.3 1.9564 -0.1061   0.3 1.9239 -0.0574   0.075 1.9239 -0.0574 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.9239 0.0574   0.075 1.9125 0   0.3 1.9125 0   0.3 1.9239 0.0574 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.9564 0.1061   0.075 1.9239 0.0574   0.3 1.9239 0.0574   0.3 1.9564 0.1061 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1022 1.9661 0.1125   0.075 1.9564 0.1061   0.3 1.9564 0.1061   0.2728 1.9661 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.025 0.1125   0.075 2.025 0.1125   0.1022 1.9661 0.1125   0.2728 1.9661 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.9564 -0.1061   0.075 1.9564 -0.1061   0.1022 1.9661 -0.1125   0.2728 1.9661 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1022 1.9661 -0.1125   0.075 2.025 -0.1125   0.3 2.025 -0.1125   0.2728 1.9661 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 2.025 0.1125   0.075 2.1 0.1125   0.075 2.175 0.3   0.075 1.8 0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 2.025 0.1125   0.075 1.8 0.3   0.075 1.8 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.175 0.3   0.3 2.1 0.1125   0.3 2.025 0.1125   0.3 1.8 0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 1.8 0.1125   0.3 1.8 0.3   0.3 2.025 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 2.175 -0.3   0.075 2.1 -0.1125   0.075 2.025 -0.1125   0.075 1.8 -0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 1.8 -0.1125   0.075 1.8 -0.3   0.075 2.025 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.025 -0.1125   0.3 2.1 -0.1125   0.3 2.175 -0.3   0.3 1.8 -0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 2.025 -0.1125   0.3 1.8 -0.3   0.3 1.8 -0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 2.175 -0.3   0.075 2.175 -0.1125   0.075 2.1 -0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 2.1 -0.1125   0.3 2.175 -0.1125   0.3 2.175 -0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.3 2.175 0.1125   0.3 2.1 0.1125   0.3 2.175 0.3 LAYER blackhawkrarm
+TRI ld_dark_gray 0.075 2.175 0.1125   0.075 2.175 0.3   0.075 2.1 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.9294 0.0656   0.3 1.9294 -0.0656   0.3 1.8 -0.0656   0.3 1.8 0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.9294 -0.0656   0.075 1.9294 0.0656   0.075 1.8 0.0656   0.075 1.8 -0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.8 0.1125   0.075 1.8 0.0656   0.1219 1.8 0.0656   0.1022 1.8 0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.1219 1.8 0.0656   0.1219 1.8 0.0928   0.1022 1.8 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1219 1.8 0.0928   0.1219 1.9476 0.0928   0.1022 1.9661 0.1125   0.1022 1.8 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1219 1.8 0.0656   0.1219 1.9294 0.0656   0.1219 1.9476 0.0928   0.1219 1.8 0.0928 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.8 0.0656   0.075 1.9294 0.0656   0.1219 1.9294 0.0656   0.1219 1.8 0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 2.025 0.1125   0.075 1.8 0.1125   0.1022 1.8 0.1125   0.1022 1.9661 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1219 1.8 -0.0656   0.075 1.8 -0.0656   0.075 1.8 -0.1125   0.1022 1.8 -0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.1219 1.8 -0.0928   0.1219 1.8 -0.0656   0.1022 1.8 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1022 1.9661 -0.1125   0.1219 1.9476 -0.0928   0.1219 1.8 -0.0928   0.1022 1.8 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1219 1.9476 -0.0928   0.1219 1.9294 -0.0656   0.1219 1.8 -0.0656   0.1219 1.8 -0.0928 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.075 1.8 -0.0656   0.1219 1.8 -0.0656   0.1219 1.9294 -0.0656   0.075 1.9294 -0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1022 1.8 -0.1125   0.075 1.8 -0.1125   0.075 2.025 -0.1125   0.1022 1.9661 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2531 1.8 0.0656   0.3 1.8 0.0656   0.3 1.8 0.1125   0.2728 1.8 0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.2531 1.8 0.0928   0.2531 1.8 0.0656   0.2728 1.8 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2728 1.9661 0.1125   0.2531 1.9476 0.0928   0.2531 1.8 0.0928   0.2728 1.8 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2531 1.9476 0.0928   0.2531 1.9294 0.0656   0.2531 1.8 0.0656   0.2531 1.8 0.0928 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.8 0.0656   0.2531 1.8 0.0656   0.2531 1.9294 0.0656   0.3 1.9294 0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2728 1.8 0.1125   0.3 1.8 0.1125   0.3 2.025 0.1125   0.2728 1.9661 0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.8 -0.1125   0.3 1.8 -0.0656   0.2531 1.8 -0.0656   0.2728 1.8 -0.1125 LAYER blackhawkrarm
+TRI ld_dark_gray 0.2531 1.8 -0.0656   0.2531 1.8 -0.0928   0.2728 1.8 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2531 1.8 -0.0928   0.2531 1.9476 -0.0928   0.2728 1.9661 -0.1125   0.2728 1.8 -0.1125 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.2531 1.8 -0.0656   0.2531 1.9294 -0.0656   0.2531 1.9476 -0.0928   0.2531 1.8 -0.0928 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 1.8 -0.0656   0.3 1.9294 -0.0656   0.2531 1.9294 -0.0656   0.2531 1.8 -0.0656 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.025 -0.1125   0.3 1.8 -0.1125   0.2728 1.8 -0.1125   0.2728 1.9661 -0.1125 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 0   -0.075 1.8 0.075   -0.3 1.8 0.075   -0.375 1.8 0 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 0   -0.3 1.8 0.075   -0.3 1.8 0.675   -0.375 1.8 0.75 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 0.75   -0.3 1.8 0.675   0.3 1.8 0.675   0.375 1.8 0.75 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 0.75   0.3 1.8 0.675   0.3 1.8 0.45   0.375 1.8 0.375 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 0.375   0.3 1.8 0.45   -0.075 1.8 0.45   0 1.8 0.375 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 0.375   -0.075 1.8 0.45   -0.075 1.8 0.075   0 1.8 0 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 2.175 0.45   0.3 2.175 0.45   0.3 2.175 0.675   -0.3 2.175 0.675 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 2.175 0.075   -0.075 2.175 0.45   -0.3 2.175 0.675   -0.3 2.175 0.075 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 2.25 0.375   0 2.25 0.375   -0.375 2.25 0.75   0.375 2.25 0.75 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 2.25 0   -0.375 2.25 0.75   0 2.25 0.375   0 2.25 0 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 0.375   0.375 2.25 0.375   0.375 2.25 0.75   0.375 1.8 0.75 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 0   0 2.25 0   0 2.25 0.375   0 1.8 0.375 LAYER blackhawkrarm
+QUAD ld_color_25 -0.1212 1.8094 0.4697   -0.0947 1.8094 0.4962   -0.0947 2.175 0.4962   -0.1212 2.175 0.4697 LAYER blackhawkrarm
+QUAD ld_color_25 -0.0947 1.8094 0.4962   -0.0485 1.8094 0.45   -0.0485 2.175 0.45   -0.0947 2.175 0.4962 LAYER blackhawkrarm
+QUAD ld_color_25 -0.1212 2.175 0.4697   -0.075 2.175 0.4235   -0.075 1.8094 0.4235   -0.1212 1.8094 0.4697 LAYER blackhawkrarm
+TRI ld_color_25 -0.0947 1.8094 0.4962   -0.1212 1.8094 0.4697   -0.075 1.8094 0.45 LAYER blackhawkrarm
+TRI ld_color_25 -0.0947 1.8094 0.4962   -0.075 1.8094 0.45   -0.0485 1.8094 0.45 LAYER blackhawkrarm
+TRI ld_color_25 -0.1212 1.8094 0.4697   -0.075 1.8094 0.4235   -0.075 1.8094 0.45 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 0.75   -0.375 2.25 0.75   -0.375 2.25 0   -0.375 1.8 0 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 0.75   0.375 1.8 0.75   0.375 2.25 0.75   -0.375 2.25 0.75 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 1.8 0.075   -0.075 1.8 0.45   -0.075 2.175 0.45   -0.075 2.175 0.075 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 1.8 0.075   -0.075 2.175 0.075   -0.3 2.175 0.075   -0.3 1.8 0.075 LAYER blackhawkrarm
+QUAD ld_color_25 0.3 1.8 0.45   0.3 1.8 0.675   0.3 2.175 0.675   0.3 2.175 0.45 LAYER blackhawkrarm
+QUAD ld_color_25 0.3 1.8 0.45   0.3 2.175 0.45   -0.075 2.175 0.45   -0.075 1.8 0.45 LAYER blackhawkrarm
+QUAD ld_color_25 -0.3 1.8 0.675   -0.3 1.8 0.075   -0.3 2.175 0.075   -0.3 2.175 0.675 LAYER blackhawkrarm
+QUAD ld_color_25 -0.3 1.8 0.675   -0.3 2.175 0.675   0.3 2.175 0.675   0.3 1.8 0.675 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 -0.375   0.3 1.8 -0.45   0.3 1.8 -0.675   0.375 1.8 -0.75 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 -0.75   0.3 1.8 -0.675   -0.3 1.8 -0.675   -0.375 1.8 -0.75 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 -0.75   -0.3 1.8 -0.675   -0.3 1.8 -0.075   -0.375 1.8 0 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 0   -0.3 1.8 -0.075   -0.075 1.8 -0.075   0 1.8 0 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 0   -0.075 1.8 -0.075   -0.075 1.8 -0.45   0 1.8 -0.375 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 -0.375   -0.075 1.8 -0.45   0.3 1.8 -0.45   0.375 1.8 -0.375 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 2.175 -0.45   -0.075 2.175 -0.075   -0.3 2.175 -0.075   -0.3 2.175 -0.675 LAYER blackhawkrarm
+QUAD ld_color_25 0.3 2.175 -0.45   -0.075 2.175 -0.45   -0.3 2.175 -0.675   0.3 2.175 -0.675 LAYER blackhawkrarm
+QUAD ld_color_25 0 2.25 0   0 2.25 -0.375   -0.375 2.25 -0.75   -0.375 2.25 0 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 2.25 -0.75   -0.375 2.25 -0.75   0 2.25 -0.375   0.375 2.25 -0.375 LAYER blackhawkrarm
+QUAD ld_color_25 0 1.8 0   0 1.8 -0.375   0 2.25 -0.375   0 2.25 0 LAYER blackhawkrarm
+QUAD ld_color_25 0.375 1.8 -0.375   0.375 1.8 -0.75   0.375 2.25 -0.75   0.375 2.25 -0.375 LAYER blackhawkrarm
+QUAD ld_color_25 -0.0947 1.8094 -0.4962   -0.1212 1.8094 -0.4697   -0.1212 2.175 -0.4697   -0.0947 2.175 -0.4962 LAYER blackhawkrarm
+QUAD ld_color_25 -0.1212 1.8094 -0.4697   -0.075 1.8094 -0.4235   -0.075 2.175 -0.4235   -0.1212 2.175 -0.4697 LAYER blackhawkrarm
+QUAD ld_color_25 -0.0947 2.175 -0.4962   -0.0485 2.175 -0.45   -0.0485 1.8094 -0.45   -0.0947 1.8094 -0.4962 LAYER blackhawkrarm
+TRI ld_color_25 -0.1212 1.8094 -0.4697   -0.0947 1.8094 -0.4962   -0.075 1.8094 -0.45 LAYER blackhawkrarm
+TRI ld_color_25 -0.1212 1.8094 -0.4697   -0.075 1.8094 -0.45   -0.075 1.8094 -0.4235 LAYER blackhawkrarm
+TRI ld_color_25 -0.0947 1.8094 -0.4962   -0.0485 1.8094 -0.45   -0.075 1.8094 -0.45 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 -0.75   -0.375 2.25 -0.75   0.375 2.25 -0.75   0.375 1.8 -0.75 LAYER blackhawkrarm
+QUAD ld_color_25 -0.375 1.8 -0.75   -0.375 1.8 0   -0.375 2.25 0   -0.375 2.25 -0.75 LAYER blackhawkrarm
+QUAD ld_color_25 0.3 1.8 -0.45   -0.075 1.8 -0.45   -0.075 2.175 -0.45   0.3 2.175 -0.45 LAYER blackhawkrarm
+QUAD ld_color_25 0.3 1.8 -0.45   0.3 2.175 -0.45   0.3 2.175 -0.675   0.3 1.8 -0.675 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 1.8 -0.075   -0.3 1.8 -0.075   -0.3 2.175 -0.075   -0.075 2.175 -0.075 LAYER blackhawkrarm
+QUAD ld_color_25 -0.075 1.8 -0.075   -0.075 2.175 -0.075   -0.075 2.175 -0.45   -0.075 1.8 -0.45 LAYER blackhawkrarm
+QUAD ld_color_25 -0.3 1.8 -0.675   0.3 1.8 -0.675   0.3 2.175 -0.675   -0.3 2.175 -0.675 LAYER blackhawkrarm
+QUAD ld_color_25 -0.3 1.8 -0.675   -0.3 2.175 -0.675   -0.3 2.175 -0.075   -0.3 1.8 -0.075 LAYER blackhawkrarm
+TRI ld_dark_gray 0.0431 2.5904 -0.2711   0.0431 2.5875 -0.2711   0 2.5875 -0.2625 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0431 2.5904 -0.2711   0.0795 2.5985 -0.2955   0.0795 2.5875 -0.2955   0.0431 2.5875 -0.2711 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0795 2.5985 -0.2955   0.1039 2.6106 -0.3319   0.1039 2.5875 -0.3319   0.0795 2.5875 -0.2955 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1039 2.6106 -0.3319   0.1125 2.625 -0.375   0.1125 2.5875 -0.375   0.1039 2.5875 -0.3319 LAYER blackhawkrarm
+TRI ld_dark_gray -0.0431 2.5904 -0.2711   0 2.5875 -0.2625   -0.0431 2.5875 -0.2711 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0431 2.5904 -0.2711   -0.0431 2.5875 -0.2711   -0.0795 2.5875 -0.2955   -0.0795 2.5985 -0.2955 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0795 2.5985 -0.2955   -0.0795 2.5875 -0.2955   -0.1039 2.5875 -0.3319   -0.1039 2.6106 -0.3319 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1039 2.6106 -0.3319   -0.1039 2.5875 -0.3319   -0.1125 2.5875 -0.375   -0.1125 2.625 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1039 2.5875 -0.4181   0.1125 2.5875 -0.375   0.1125 2.625 -0.375   0.1039 2.625 -0.4181 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0795 2.5875 -0.4545   0.1039 2.5875 -0.4181   0.1039 2.625 -0.4181   0.0795 2.625 -0.4545 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0431 2.5875 -0.4789   0.0795 2.5875 -0.4545   0.0795 2.625 -0.4545   0.0431 2.625 -0.4789 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.5875 -0.4875   0.0431 2.5875 -0.4789   0.0431 2.625 -0.4789   0 2.625 -0.4875 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0431 2.5875 -0.4789   0 2.5875 -0.4875   0 2.625 -0.4875   -0.0431 2.625 -0.4789 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0795 2.5875 -0.4545   -0.0431 2.5875 -0.4789   -0.0431 2.625 -0.4789   -0.0795 2.625 -0.4545 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1039 2.5875 -0.4181   -0.0795 2.5875 -0.4545   -0.0795 2.625 -0.4545   -0.1039 2.625 -0.4181 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1125 2.5875 -0.375   -0.1039 2.5875 -0.4181   -0.1039 2.625 -0.4181   -0.1125 2.625 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1125 2.575 -0.375   0.1125 2.5875 -0.375   0.1039 2.5875 -0.4181   0.1039 2.575 -0.4181 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1039 2.575 -0.4181   0.1039 2.5875 -0.4181   0.0795 2.5875 -0.4545   0.0795 2.575 -0.4545 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0795 2.575 -0.4545   0.0795 2.5875 -0.4545   0.0431 2.5875 -0.4789   0.0431 2.575 -0.4789 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0431 2.575 -0.4789   0.0431 2.5875 -0.4789   0 2.5875 -0.4875   0 2.575 -0.4875 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.575 -0.4875   0 2.5875 -0.4875   -0.0431 2.5875 -0.4789   -0.0431 2.575 -0.4789 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0431 2.575 -0.4789   -0.0431 2.5875 -0.4789   -0.0795 2.5875 -0.4545   -0.0795 2.575 -0.4545 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0795 2.575 -0.4545   -0.0795 2.5875 -0.4545   -0.1039 2.5875 -0.4181   -0.1039 2.575 -0.4181 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1039 2.575 -0.4181   -0.1039 2.5875 -0.4181   -0.1125 2.5875 -0.375   -0.1125 2.575 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1125 2.575 -0.375   -0.1125 2.5875 -0.375   -0.1039 2.5875 -0.3319   -0.1039 2.575 -0.3319 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1039 2.575 -0.3319   -0.1039 2.5875 -0.3319   -0.0795 2.5875 -0.2955   -0.0795 2.575 -0.2955 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0795 2.575 -0.2955   -0.0795 2.5875 -0.2955   -0.0431 2.5875 -0.2711   -0.0431 2.575 -0.2711 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0431 2.575 -0.2711   -0.0431 2.5875 -0.2711   0 2.5875 -0.2625   0 2.575 -0.2625 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.575 -0.2625   0 2.5875 -0.2625   0.0431 2.5875 -0.2711   0.0431 2.575 -0.2711 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0431 2.575 -0.2711   0.0431 2.5875 -0.2711   0.0795 2.5875 -0.2955   0.0795 2.575 -0.2955 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0795 2.575 -0.2955   0.0795 2.5875 -0.2955   0.1039 2.5875 -0.3319   0.1039 2.575 -0.3319 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1039 2.575 -0.3319   0.1039 2.5875 -0.3319   0.1125 2.5875 -0.375   0.1125 2.575 -0.375 LAYER blackhawkrarm
+TRI ld_dark_gray 0.0574 2.5788 -0.2364   0 2.575 -0.225   0.0574 2.575 -0.2364 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0574 2.5788 -0.2364   0.0574 2.575 -0.2364   0.1061 2.575 -0.2689   0.1061 2.5896 -0.2689 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1061 2.5896 -0.2689   0.1061 2.575 -0.2689   0.1386 2.575 -0.3176   0.1386 2.6059 -0.3176 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1386 2.6059 -0.3176   0.1386 2.575 -0.3176   0.15 2.575 -0.375   0.15 2.625 -0.375 LAYER blackhawkrarm
+TRI ld_dark_gray -0.0574 2.5788 -0.2364   -0.0574 2.575 -0.2364   0 2.575 -0.225 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0574 2.5788 -0.2364   -0.1061 2.5896 -0.2689   -0.1061 2.575 -0.2689   -0.0574 2.575 -0.2364 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1061 2.5896 -0.2689   -0.1386 2.6059 -0.3176   -0.1386 2.575 -0.3176   -0.1061 2.575 -0.2689 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1386 2.6059 -0.3176   -0.15 2.625 -0.375   -0.15 2.575 -0.375   -0.1386 2.575 -0.3176 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1386 2.575 -0.4324   0.1386 2.625 -0.4324   0.15 2.625 -0.375   0.15 2.575 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.1061 2.575 -0.4811   0.1061 2.625 -0.4811   0.1386 2.625 -0.4324   0.1386 2.575 -0.4324 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.0574 2.575 -0.5136   0.0574 2.625 -0.5136   0.1061 2.625 -0.4811   0.1061 2.575 -0.4811 LAYER blackhawkrarm
+QUAD ld_dark_gray 0 2.575 -0.525   0 2.625 -0.525   0.0574 2.625 -0.5136   0.0574 2.575 -0.5136 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.0574 2.575 -0.5136   -0.0574 2.625 -0.5136   0 2.625 -0.525   0 2.575 -0.525 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1061 2.575 -0.4811   -0.1061 2.625 -0.4811   -0.0574 2.625 -0.5136   -0.0574 2.575 -0.5136 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.1386 2.575 -0.4324   -0.1386 2.625 -0.4324   -0.1061 2.625 -0.4811   -0.1061 2.575 -0.4811 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.15 2.575 -0.375   -0.15 2.625 -0.375   -0.1386 2.625 -0.4324   -0.1386 2.575 -0.4324 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.25 -0.75   0.3 2.25 -0.675   -0.3 2.25 -0.675   -0.375 2.25 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 2.25 -0.75   -0.3 2.25 -0.675   -0.3 2.25 0.675   -0.375 2.25 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 2.25 0.75   -0.3 2.25 0.675   0.3 2.25 0.675   0.375 2.25 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.25 0.75   0.3 2.25 0.675   0.3 2.25 -0.675   0.375 2.25 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.7 -0.75   -0.375 2.7 -0.75   -0.375 2.7 -0.375   0.375 2.7 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.7 -0.75   0.375 2.25 -0.75   -0.375 2.25 -0.75   -0.375 2.7 -0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.625 -0.675   0.3 2.625 -0.375   -0.3 2.625 -0.375   -0.3 2.625 -0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.625 -0.675   -0.3 2.625 -0.675   -0.3 2.25 -0.675   0.3 2.25 -0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 2.25 0.75   0.375 2.25 0.75   0.375 2.325 0.75   -0.375 2.325 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.25 -0.75   0.375 2.7 -0.75   0.375 2.325 0.75   0.375 2.25 0.75 LAYER blackhawkrarm
+TRI ld_dark_gray 0.375 2.7 -0.75   0.375 2.7 -0.375   0.375 2.325 0.75 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.375 2.25 -0.75   -0.375 2.25 0.75   -0.375 2.325 0.75   -0.375 2.7 -0.75 LAYER blackhawkrarm
+TRI ld_dark_gray -0.375 2.7 -0.75   -0.375 2.325 0.75   -0.375 2.7 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.25 -0.675   0.3 2.325 0.525   0.3 2.625 -0.375   0.3 2.625 -0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.325 0.525   0.3 2.25 -0.675   0.3 2.25 0.675   0.3 2.325 0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 2.625 -0.675   -0.3 2.625 -0.375   -0.3 2.325 0.525   -0.3 2.25 -0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 2.325 0.675   -0.3 2.25 0.675   -0.3 2.25 -0.675   -0.3 2.325 0.525 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 2.25 0.675   -0.3 2.325 0.675   0.3 2.325 0.675   0.3 2.25 0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray -0.3 2.325 0.525   0.3 2.325 0.525   0.3 2.325 0.675   -0.3 2.325 0.675 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.3 2.625 -0.375   0.3 2.325 0.525   -0.3 2.325 0.525   -0.3 2.625 -0.375 LAYER blackhawkrarm
+QUAD ld_dark_gray 0.375 2.7 -0.375   -0.375 2.7 -0.375   -0.375 2.325 0.75   0.375 2.325 0.75 LAYER blackhawkrarm
+

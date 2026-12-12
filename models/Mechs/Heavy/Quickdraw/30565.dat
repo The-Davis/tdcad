@@ -1,0 +1,51 @@
+0 Plate  4 x  4 Corner Round
+0 Name: 30565.dat
+0 Author: Steve Bliss
+0 Unofficial Element
+0 CATEGORY Plate
+0 KEYWORDS quarter cylinder, quarter disc
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CW
+0 edges
+1 16 0 0 0 80 0 0 0 1 0 0 0 80 48\1-4edge.dat
+2 24 0 0 0 80 0 0
+2 24 0 0 0 0 0 80
+2 24 0 0 0 0 8 0
+2 24 0 8 0 80 8 0
+2 24 0 8 0 0 8 80
+2 24 80 0 0 80 8 0
+2 24 0 0 80 0 8 80
+2 24 4 4 4 76 4 4
+2 24 4 4 4 4 4 76
+2 24 4 4 4 4 8 4
+2 24 76 4 4 76 8 4
+2 24 4 4 76 4 8 76
+2 24 4 8 4 76 8 4
+2 24 4 8 4 76 8 4
+2 24 4 8 4 4 8 76
+0 curved surfaces
+1 16 0 0 0 80 0 0 0 1 0 0 0 80 48\1-4disc.dat
+1 16 0 4 0 76 0 0 0 -1 0 0 0 76 48\1-4disc.dat
+1 16 0 0 0 80 0 0 0 8 0 0 0 80 48\1-4cyli.dat
+0 BFC CERTIFY INVERTNEXT
+1 16 0 4 0 76 0 0 0 4 0 0 0 76 48\1-4cyli.dat
+0 straight surfaces
+4 16 80 8 0 0 8 0 0 0 0 80 0 0
+4 16 76 8 4 4 8 4 0 8 0 80 8 0
+4 16 76 4 4 4 4 4 4 8 4 76 8 4
+4 16 4 8 4 4 4 4 4 4 76 4 8 76
+4 16 0 8 0 4 8 4 4 8 76 0 8 80
+4 16 0 0 0 0 8 0 0 8 80 0 0 80
+1 16 10 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 30 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 50 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 70 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 30 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 30 0 30 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 30 0 50 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 50 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 50 0 30 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 50 0 50 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 70 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+0

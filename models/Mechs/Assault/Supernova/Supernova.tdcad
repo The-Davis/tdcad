@@ -1,0 +1,21 @@
+﻿# Imported from LDraw: Supernova.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER supernova
+LAYER supernovahips
+LAYER supernovalarm
+LAYER supernovalgun
+LAYER supernovararm
+LAYER supernovargun
+LAYER supernovatorso
+
+# --- Preserved External Sub-Model References (6) ---
+REF SupernovaHips.tdcad POS 0 -1.8 -0.5625 LAYER supernovahips
+REF SupernovaTorso.tdcad POS 0 -0.3 3.9375 LAYER supernovatorso
+REF SupernovaLArm.tdcad POS 4.2563 -0.375 -0.9375 ROT 0 0 -90 LAYER supernovalarm
+REF SupernovaRArm.tdcad POS -4.2563 -0.375 -0.9375 ROT 180 0 -90 LAYER supernovararm
+REF SupernovaLGun.tdcad POS 5.3813 -3.6375 3.45 LAYER supernovalgun
+REF SupernovaRGun.tdcad POS -4.6313 -3.6375 3.45 LAYER supernovargun
+
