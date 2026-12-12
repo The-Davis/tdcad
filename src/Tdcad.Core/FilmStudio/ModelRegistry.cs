@@ -12396,6 +12396,30 @@ public sealed class ModelRegistry
                 Metadata = new ModelMetadata { SourceFormat = "LDraw" },
                 LengthNotes = "Scaled UCS Corellian YT-1300f Light Freighter Millennium Falcon (LEGO 10179) imported with inlined submodels and interior hollowing (exterior visibility culling) at 0.01687723 m/LDU to match canonical 34.75 m overall length (1:1 meters; 1.0000x relative to F-16 Piranha). Measures 34.75 m L x 25.243 m W x 9.902 m H.",
                 Submodels = []
+            },
+            new ModelRegistryEntry
+            {
+                Id = "tribune_hoche",
+                DisplayName = "Tribune Hoche (Baseline Undergarments)",
+                Role = "Animated Character — Baseline Outfit",
+                RelativeModelPath = "Characters/Tribune Hoche/TribuneHoche.tdcad",
+                ScaleClass = ModelScaleClass.RealWorldMeters,
+                CanonicalLengthMeters = 0.368,
+                HullLengthMeters = 0.368,
+                RawLduLength = null,
+                CadImportScale = 1.0,
+                CadDimensions = new ModelDimensions3D(1.428, 1.852, 0.368),
+                ForwardAxis = "+Z",
+                Status = "Imported",
+                Metadata = new ModelMetadata
+                {
+                    HasCustomTextures = true,
+                    SourceFormat = "WavefrontOBJ"
+                },
+                LengthNotes =
+                    "Stylized 1990s-animation 3D character mesh (21,536 tris) with smooth stylized anatomy, flat-matched cel colors, and modular swappable 2D facial expression regions " +
+                    "(hoche_face_eyes, hoche_face_nose, hoche_face_mouth, plus neutral/surprised/shouting alternates) in baseline black tank-top and briefs. Stands 1.852 m tall x 1.428 m arm span x 0.368 m depth at 1:1 meters.",
+                Submodels = []
             }
         ]
     };

@@ -1,6 +1,7 @@
 using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Math;
 using Tdcad.Core.Parser;
+using Tdcad.Core.Scene;
 using Xunit;
 
 namespace Tdcad.Core.Tests;
@@ -340,7 +341,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -476,7 +477,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -652,7 +653,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -773,7 +774,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] swHoverIds =
         [
@@ -844,7 +845,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] wheeledIds =
         [
@@ -897,7 +898,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] buildingIds =
         [
@@ -953,7 +954,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         var entry = reg.GetById("christmas_train");
         Assert.NotNull(entry);
@@ -983,7 +984,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         var groups = new (string Prefix, string[] Ids)[]
         {
@@ -1095,7 +1096,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         string[] walkerIds = ["sw_at_at", "sw_at_st", "sw_at_te"];
         foreach (string id in walkerIds)
@@ -1132,7 +1133,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(476, reg.Models.Count);
+        Assert.Equal(477, reg.Models.Count);
 
         var entry = reg.GetById("x_wing");
         Assert.NotNull(entry);
@@ -1204,6 +1205,57 @@ public class ModelRegistryTests
             Assert.True(File.Exists(p), $"Missing Star Wars aerospace model {id}: {p}");
             var d = TdcadParser.Parse(File.ReadAllText(p), p);
             Assert.Empty(d.Diagnostics);
+        }
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesTribuneHoche()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(2, reg.SchemaVersion);
+        Assert.Equal(477, reg.Models.Count);
+
+        var entry = reg.GetById("tribune_hoche");
+        Assert.NotNull(entry);
+        Assert.Equal(ModelScaleClass.RealWorldMeters, entry!.ScaleClass);
+        Assert.Equal("Characters/Tribune Hoche/TribuneHoche.tdcad", entry.RelativeModelPath);
+        Assert.True(entry.Metadata.HasCustomTextures);
+        Assert.Equal("WavefrontOBJ", entry.Metadata.SourceFormat);
+        Assert.InRange(entry.CadDimensions.HeightY, 1.80, 1.90);
+
+        string absPath = reg.ResolveAbsoluteModelPath("tribune_hoche", modelsDir);
+        Assert.True(File.Exists(absPath), $"Missing character model: {absPath}");
+        var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+        Assert.Empty(doc.Diagnostics);
+
+        var scene = SceneBuilder.Build(doc);
+        Assert.True(scene.Triangles.Count > 5_000, $"Expected sculpted character mesh > 5k tris, got {scene.Triangles.Count}");
+        Assert.True(scene.Materials.ContainsKey("hoche_skin"));
+        Assert.True(scene.Materials.ContainsKey("hoche_hair"));
+        Assert.True(scene.Materials.ContainsKey("hoche_torso"));
+        Assert.True(scene.Materials.ContainsKey("hoche_face_eyes"));
+        Assert.True(scene.Materials.ContainsKey("hoche_face_nose"));
+        Assert.True(scene.Materials.ContainsKey("hoche_face_mouth"));
+
+        string texDir = Path.Combine(Path.GetDirectoryName(absPath)!, "textures");
+        foreach (string texName in new[]
+        {
+            "torso_undergarments.png",
+            "face_eyes_scowl.png",
+            "face_eyes_neutral.png",
+            "face_eyes_surprised.png",
+            "face_nose_default.png",
+            "face_mouth_frown.png",
+            "face_mouth_neutral.png",
+            "face_mouth_shouting.png"
+        })
+        {
+            Assert.True(File.Exists(Path.Combine(texDir, texName)), $"Missing character texture: {texName}");
         }
     }
 

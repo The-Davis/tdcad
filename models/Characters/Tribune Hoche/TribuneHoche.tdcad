@@ -1,0 +1,15 @@
+// Tribune Hoche — Stylized 1990s Animation Character (Baseline Undergarments)
+// Bounds: 1.428m W x 1.852m H x 0.368m L | Tris: 21536
+// Swappable 2D facial expression regions: face_eyes_{scowl|neutral|surprised}.png, face_mouth_{frown|neutral|shouting}.png
+UNIT meters
+
+MAT hoche_skin       COLOR #EEB28E ROUGH 0.90 METAL 0.00 EMISSIVE 0.14
+MAT hoche_hair       COLOR #0E0D0F ROUGH 1.00 METAL 0.00 EMISSIVE 0.02
+MAT hoche_briefs     COLOR #18181A ROUGH 0.92 METAL 0.00 EMISSIVE 0.04
+MAT hoche_torso      COLOR #FFFFFF ROUGH 0.90 METAL 0.00 EMISSIVE 0.14 TEXTURE "textures/torso_undergarments.png"
+MAT hoche_face_eyes  COLOR #FFFFFF ROUGH 0.90 METAL 0.00 EMISSIVE 0.14 TEXTURE "textures/face_eyes_scowl.png"
+MAT hoche_face_nose  COLOR #FFFFFF ROUGH 0.90 METAL 0.00 EMISSIVE 0.14 TEXTURE "textures/face_nose_default.png"
+MAT hoche_face_mouth COLOR #FFFFFF ROUGH 0.90 METAL 0.00 EMISSIVE 0.14 TEXTURE "textures/face_mouth_frown.png"
+
+LAYER character_mesh
+MESH "TribuneHoche.obj" POS 0 0 0 LAYER character_mesh
