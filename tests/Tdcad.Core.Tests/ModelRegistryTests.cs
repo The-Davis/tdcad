@@ -341,7 +341,7 @@ public class ModelRegistryTests
     {
         var reg = ModelRegistry.CreateBuiltInDefault();
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         foreach (var entry in reg.Models)
         {
@@ -477,7 +477,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] justinVehicleIds =
         [
@@ -653,7 +653,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] starshipIds =
         [
@@ -774,7 +774,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] swHoverIds =
         [
@@ -845,7 +845,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] wheeledIds =
         [
@@ -898,7 +898,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] buildingIds =
         [
@@ -954,7 +954,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         var entry = reg.GetById("christmas_train");
         Assert.NotNull(entry);
@@ -984,7 +984,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         var groups = new (string Prefix, string[] Ids)[]
         {
@@ -1096,7 +1096,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         string[] walkerIds = ["sw_at_at", "sw_at_st", "sw_at_te"];
         foreach (string id in walkerIds)
@@ -1133,7 +1133,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         var entry = reg.GetById("x_wing");
         Assert.NotNull(entry);
@@ -1218,7 +1218,7 @@ public class ModelRegistryTests
         string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
         var reg = ModelRegistry.LoadFromFile(regPath);
         Assert.Equal(2, reg.SchemaVersion);
-        Assert.Equal(477, reg.Models.Count);
+        Assert.Equal(777, reg.Models.Count);
 
         var entry = reg.GetById("tribune_hoche");
         Assert.NotNull(entry);
@@ -1257,6 +1257,65 @@ public class ModelRegistryTests
         {
             Assert.True(File.Exists(Path.Combine(texDir, texName)), $"Missing character texture: {texName}");
         }
+    }
+
+    [Fact]
+    public void WorkspaceModelRegistryJson_ValidatesBrickCommanderMechsAndWeightClasses()
+    {
+        string? root = FindWorkspaceRoot();
+        if (root is null) return;
+
+        string modelsDir = Path.Combine(root, "Models");
+        string regPath = Path.Combine(modelsDir, ModelRegistry.DefaultFileName);
+        var reg = ModelRegistry.LoadFromFile(regPath);
+        Assert.Equal(777, reg.Models.Count);
+        Assert.Equal(ModelRegistry.CreateBuiltInDefault().Models.Count, reg.Models.Count);
+
+        string[] validWeightClasses = ["Light", "Medium", "Heavy", "Assault"];
+        var mechEntries = reg.Models.Where(m => m.RelativeModelPath.StartsWith("Mechs/", StringComparison.OrdinalIgnoreCase)).ToList();
+        Assert.Equal(314, mechEntries.Count); // 15 existing + 299 BrickCommander Mechs
+
+        foreach (var entry in mechEntries)
+        {
+            string[] parts = entry.RelativeModelPath.Split('/');
+            Assert.True(parts.Length >= 4, $"Expected Mechs/<WeightClass>/<Model>/<File>.tdcad, got {entry.RelativeModelPath}");
+            string folderWc = parts[1];
+            Assert.Contains(folderWc, validWeightClasses);
+            Assert.Equal(folderWc, entry.Metadata.WeightClass);
+
+            if (!entry.Id.StartsWith("sw_", StringComparison.OrdinalIgnoreCase))
+            {
+                Assert.NotNull(entry.Metadata.MassTons);
+                double tons = entry.Metadata.MassTons!.Value;
+                Assert.True(tons > 0);
+                string expectedWc = tons <= 35 ? "Light" : tons <= 55 ? "Medium" : tons <= 75 ? "Heavy" : "Assault";
+                Assert.Equal(expectedWc, folderWc);
+            }
+        }
+
+        var bcEntries = reg.Models.Where(m => m.Id.StartsWith("bc_", StringComparison.OrdinalIgnoreCase)).ToList();
+        Assert.Equal(300, bcEntries.Count);
+
+        foreach (var entry in bcEntries)
+        {
+            Assert.True(entry.CadDimensions.WidthX > 0.01 && entry.CadDimensions.HeightY > 0.01 && entry.CadDimensions.LengthZ > 0.01,
+                $"Degenerate dimensions for {entry.Id}");
+            string absPath = reg.ResolveAbsoluteModelPath(entry.Id, modelsDir);
+            Assert.True(File.Exists(absPath), $"Missing BrickCommander model {entry.Id}: {absPath}");
+            string dir = Path.GetDirectoryName(absPath)!;
+            var doc = TdcadParser.Parse(File.ReadAllText(absPath), absPath);
+            Assert.Empty(doc.Diagnostics);
+            foreach (var r in doc.Lines.Select(l => l.Element).OfType<Tdcad.Core.Document.RefElement>().Where(r => !r.IsInlineSubmodel))
+            {
+                string refPath = Path.Combine(dir, r.Target);
+                Assert.True(File.Exists(refPath), $"Missing REF target '{r.Target}' in {entry.Id}");
+            }
+        }
+
+        var kanazuchi = reg.GetById("bc_kanazuchi_battle_armor");
+        Assert.NotNull(kanazuchi);
+        Assert.Equal("Characters/Kanazuchi Battle Armor/Kanazuchi.tdcad", kanazuchi!.RelativeModelPath);
+        Assert.Equal(2.0, kanazuchi.Metadata.MassTons);
     }
 
     private static string? FindWorkspaceRoot()

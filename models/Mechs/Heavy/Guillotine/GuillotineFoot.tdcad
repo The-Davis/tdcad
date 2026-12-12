@@ -1,0 +1,1208 @@
+﻿# Imported from LDraw: GuillotineFoot.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER guillotinefoot
+
+# --- Sub-model / Layer: guillotinefoot (10 joined blocks, 1186 detail faces) ---
+BOX ld_light_gray POS 0.75 -1.425 -2.0625 SIZE 0.75 0.15 1.125 LAYER guillotinefoot
+BOX ld_black POS 0 -1.425 -1.125 SIZE 0.75 0.15 3.75 LAYER guillotinefoot
+BOX ld_black POS 1.5 -1.425 -1.125 SIZE 0.75 0.15 3.75 LAYER guillotinefoot
+BOX ld_dark_gray POS 0.75 -1.125 -1.3125 SIZE 2.25 0.45 1.875 LAYER guillotinefoot
+BOX ld_dark_gray POS 0 -1.125 0.1875 SIZE 0.75 0.45 1.125 LAYER guillotinefoot
+BOX ld_dark_gray POS 1.5 -1.125 0.1875 SIZE 0.75 0.45 1.125 LAYER guillotinefoot
+BOX ld_light_gray POS 0.75 -0.675 -0.75 SIZE 0.75 0.45 0.75 LAYER guillotinefoot
+BOX ld_light_gray POS 0.75 -0.675 -1.5 SIZE 1.5 0.45 0.75 LAYER guillotinefoot
+BOX ld_dark_gray POS 0 -0.375 -1.5 SIZE 0.75 0.15 1.5 LAYER guillotinefoot
+BOX ld_dark_gray POS 1.5 -0.375 -1.5 SIZE 0.75 0.15 1.5 LAYER guillotinefoot
+TRI ld_dark_gray -0.0431 -1.0789 -2.7289   -0.0431 -1.0875 -2.7289   0 -1.0875 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -1.0789 -2.7289   -0.0795 -1.0545 -2.7045   -0.0795 -1.0875 -2.7045   -0.0431 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -1.0545 -2.7045   -0.1039 -1.0181 -2.6681   -0.1039 -1.0875 -2.6681   -0.0795 -1.0875 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -1.0181 -2.6681   -0.1125 -0.975 -2.625   -0.1125 -1.0875 -2.625   -0.1039 -1.0875 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 0.0431 -1.0789 -2.7289   0 -1.0875 -2.7375   0.0431 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -1.0789 -2.7289   0.0431 -1.0875 -2.7289   0.0795 -1.0875 -2.7045   0.0795 -1.0545 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -1.0545 -2.7045   0.0795 -1.0875 -2.7045   0.1039 -1.0875 -2.6681   0.1039 -1.0181 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -1.0181 -2.6681   0.1039 -1.0875 -2.6681   0.1125 -1.0875 -2.625   0.1125 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -1.275 -2.5819   -0.1125 -1.275 -2.625   -0.1125 -0.975 -2.625   -0.1039 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -1.275 -2.5455   -0.1039 -1.275 -2.5819   -0.1039 -0.975 -2.5819   -0.0795 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -1.275 -2.5211   -0.0795 -1.275 -2.5455   -0.0795 -0.975 -2.5455   -0.0431 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -1.275 -2.5125   -0.0431 -1.275 -2.5211   -0.0431 -0.975 -2.5211   0 -0.975 -2.5125 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -1.275 -2.5211   0 -1.275 -2.5125   0 -0.975 -2.5125   0.0431 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -1.275 -2.5455   0.0431 -1.275 -2.5211   0.0431 -0.975 -2.5211   0.0795 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -1.275 -2.5819   0.0795 -1.275 -2.5455   0.0795 -0.975 -2.5455   0.1039 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1125 -1.275 -2.625   0.1039 -1.275 -2.5819   0.1039 -0.975 -2.5819   0.1125 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -1.275 -2.6681   -0.1039 -1.0875 -2.6681   -0.1125 -1.0875 -2.625   -0.1125 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -1.275 -2.7045   -0.0795 -1.0875 -2.7045   -0.1039 -1.0875 -2.6681   -0.1039 -1.275 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -1.275 -2.7289   -0.0431 -1.0875 -2.7289   -0.0795 -1.0875 -2.7045   -0.0795 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -1.275 -2.7375   0 -1.0875 -2.7375   -0.0431 -1.0875 -2.7289   -0.0431 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -1.275 -2.7289   0.0431 -1.0875 -2.7289   0 -1.0875 -2.7375   0 -1.275 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -1.275 -2.7045   0.0795 -1.0875 -2.7045   0.0431 -1.0875 -2.7289   0.0431 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -1.275 -2.6681   0.1039 -1.0875 -2.6681   0.0795 -1.0875 -2.7045   0.0795 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1125 -1.275 -2.625   0.1125 -1.0875 -2.625   0.1039 -1.0875 -2.6681   0.1039 -1.275 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray -0.0574 -1.1136 -2.7636   0 -1.125 -2.775   -0.0574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -1.1136 -2.7636   -0.0574 -1.125 -2.7636   -0.1061 -1.125 -2.7311   -0.1061 -1.0811 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -1.0811 -2.7311   -0.1061 -1.125 -2.7311   -0.1386 -1.125 -2.6824   -0.1386 -1.0324 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -1.0324 -2.6824   -0.1386 -1.125 -2.6824   -0.15 -1.125 -2.625   -0.15 -0.975 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 0.0574 -1.1136 -2.7636   0.0574 -1.125 -2.7636   0 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -1.1136 -2.7636   0.1061 -1.0811 -2.7311   0.1061 -1.125 -2.7311   0.0574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -1.0811 -2.7311   0.1386 -1.0324 -2.6824   0.1386 -1.125 -2.6824   0.1061 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -1.0324 -2.6824   0.15 -0.975 -2.625   0.15 -1.125 -2.625   0.1386 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -1.275 -2.5676   -0.1386 -0.975 -2.5676   -0.15 -0.975 -2.625   -0.15 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -1.275 -2.5189   -0.1061 -0.975 -2.5189   -0.1386 -0.975 -2.5676   -0.1386 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -1.275 -2.4864   -0.0574 -0.975 -2.4864   -0.1061 -0.975 -2.5189   -0.1061 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -1.275 -2.475   0 -0.975 -2.475   -0.0574 -0.975 -2.4864   -0.0574 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -1.275 -2.4864   0.0574 -0.975 -2.4864   0 -0.975 -2.475   0 -1.275 -2.475 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -1.275 -2.5189   0.1061 -0.975 -2.5189   0.0574 -0.975 -2.4864   0.0574 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -1.275 -2.5676   0.1386 -0.975 -2.5676   0.1061 -0.975 -2.5189   0.1061 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 0.15 -1.275 -2.625   0.15 -0.975 -2.625   0.1386 -0.975 -2.5676   0.1386 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -1.275 -2.6824   -0.15 -1.275 -2.625   -0.15 -1.125 -2.625   -0.1386 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -1.275 -2.7311   -0.1386 -1.275 -2.6824   -0.1386 -1.125 -2.6824   -0.1061 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -1.275 -2.7636   -0.1061 -1.275 -2.7311   -0.1061 -1.125 -2.7311   -0.0574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -1.275 -2.775   -0.0574 -1.275 -2.7636   -0.0574 -1.125 -2.7636   0 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -1.275 -2.7636   0 -1.275 -2.775   0 -1.125 -2.775   0.0574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -1.275 -2.7311   0.0574 -1.275 -2.7636   0.0574 -1.125 -2.7636   0.1061 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -1.275 -2.6824   0.1061 -1.275 -2.7311   0.1061 -1.125 -2.7311   0.1386 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.15 -1.275 -2.625   0.1386 -1.275 -2.6824   0.1386 -1.125 -2.6824   0.15 -1.125 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 0.3319 -1.0789 -2.7289   0.3319 -1.0875 -2.7289   0.375 -1.0875 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3319 -1.0789 -2.7289   0.2955 -1.0545 -2.7045   0.2955 -1.0875 -2.7045   0.3319 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2955 -1.0545 -2.7045   0.2711 -1.0181 -2.6681   0.2711 -1.0875 -2.6681   0.2955 -1.0875 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2711 -1.0181 -2.6681   0.2625 -0.975 -2.625   0.2625 -1.0875 -2.625   0.2711 -1.0875 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 0.4181 -1.0789 -2.7289   0.375 -1.0875 -2.7375   0.4181 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4181 -1.0789 -2.7289   0.4181 -1.0875 -2.7289   0.4545 -1.0875 -2.7045   0.4545 -1.0545 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4545 -1.0545 -2.7045   0.4545 -1.0875 -2.7045   0.4789 -1.0875 -2.6681   0.4789 -1.0181 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4789 -1.0181 -2.6681   0.4789 -1.0875 -2.6681   0.4875 -1.0875 -2.625   0.4875 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2711 -1.275 -2.5819   0.2625 -1.275 -2.625   0.2625 -0.975 -2.625   0.2711 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2955 -1.275 -2.5455   0.2711 -1.275 -2.5819   0.2711 -0.975 -2.5819   0.2955 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3319 -1.275 -2.5211   0.2955 -1.275 -2.5455   0.2955 -0.975 -2.5455   0.3319 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -1.275 -2.5125   0.3319 -1.275 -2.5211   0.3319 -0.975 -2.5211   0.375 -0.975 -2.5125 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4181 -1.275 -2.5211   0.375 -1.275 -2.5125   0.375 -0.975 -2.5125   0.4181 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4545 -1.275 -2.5455   0.4181 -1.275 -2.5211   0.4181 -0.975 -2.5211   0.4545 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4789 -1.275 -2.5819   0.4545 -1.275 -2.5455   0.4545 -0.975 -2.5455   0.4789 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4875 -1.275 -2.625   0.4789 -1.275 -2.5819   0.4789 -0.975 -2.5819   0.4875 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2711 -1.275 -2.6681   0.2711 -1.0875 -2.6681   0.2625 -1.0875 -2.625   0.2625 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2955 -1.275 -2.7045   0.2955 -1.0875 -2.7045   0.2711 -1.0875 -2.6681   0.2711 -1.275 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3319 -1.275 -2.7289   0.3319 -1.0875 -2.7289   0.2955 -1.0875 -2.7045   0.2955 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -1.275 -2.7375   0.375 -1.0875 -2.7375   0.3319 -1.0875 -2.7289   0.3319 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4181 -1.275 -2.7289   0.4181 -1.0875 -2.7289   0.375 -1.0875 -2.7375   0.375 -1.275 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4545 -1.275 -2.7045   0.4545 -1.0875 -2.7045   0.4181 -1.0875 -2.7289   0.4181 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4789 -1.275 -2.6681   0.4789 -1.0875 -2.6681   0.4545 -1.0875 -2.7045   0.4545 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4875 -1.275 -2.625   0.4875 -1.0875 -2.625   0.4789 -1.0875 -2.6681   0.4789 -1.275 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 0.3176 -1.1136 -2.7636   0.375 -1.125 -2.775   0.3176 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3176 -1.1136 -2.7636   0.3176 -1.125 -2.7636   0.2689 -1.125 -2.7311   0.2689 -1.0811 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2689 -1.0811 -2.7311   0.2689 -1.125 -2.7311   0.2364 -1.125 -2.6824   0.2364 -1.0324 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2364 -1.0324 -2.6824   0.2364 -1.125 -2.6824   0.225 -1.125 -2.625   0.225 -0.975 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 0.4324 -1.1136 -2.7636   0.4324 -1.125 -2.7636   0.375 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4324 -1.1136 -2.7636   0.4811 -1.0811 -2.7311   0.4811 -1.125 -2.7311   0.4324 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4811 -1.0811 -2.7311   0.5136 -1.0324 -2.6824   0.5136 -1.125 -2.6824   0.4811 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.5136 -1.0324 -2.6824   0.525 -0.975 -2.625   0.525 -1.125 -2.625   0.5136 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2364 -1.275 -2.5676   0.2364 -0.975 -2.5676   0.225 -0.975 -2.625   0.225 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2689 -1.275 -2.5189   0.2689 -0.975 -2.5189   0.2364 -0.975 -2.5676   0.2364 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3176 -1.275 -2.4864   0.3176 -0.975 -2.4864   0.2689 -0.975 -2.5189   0.2689 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -1.275 -2.475   0.375 -0.975 -2.475   0.3176 -0.975 -2.4864   0.3176 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4324 -1.275 -2.4864   0.4324 -0.975 -2.4864   0.375 -0.975 -2.475   0.375 -1.275 -2.475 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4811 -1.275 -2.5189   0.4811 -0.975 -2.5189   0.4324 -0.975 -2.4864   0.4324 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 0.5136 -1.275 -2.5676   0.5136 -0.975 -2.5676   0.4811 -0.975 -2.5189   0.4811 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 0.525 -1.275 -2.625   0.525 -0.975 -2.625   0.5136 -0.975 -2.5676   0.5136 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2364 -1.275 -2.6824   0.225 -1.275 -2.625   0.225 -1.125 -2.625   0.2364 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.2689 -1.275 -2.7311   0.2364 -1.275 -2.6824   0.2364 -1.125 -2.6824   0.2689 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3176 -1.275 -2.7636   0.2689 -1.275 -2.7311   0.2689 -1.125 -2.7311   0.3176 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -1.275 -2.775   0.3176 -1.275 -2.7636   0.3176 -1.125 -2.7636   0.375 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4324 -1.275 -2.7636   0.375 -1.275 -2.775   0.375 -1.125 -2.775   0.4324 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 0.4811 -1.275 -2.7311   0.4324 -1.275 -2.7636   0.4324 -1.125 -2.7636   0.4811 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 0.5136 -1.275 -2.6824   0.4811 -1.275 -2.7311   0.4811 -1.125 -2.7311   0.5136 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.525 -1.275 -2.625   0.5136 -1.275 -2.6824   0.5136 -1.125 -2.6824   0.525 -1.125 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.35 -2.25   -0.3 -1.35 -2.325   0.675 -1.35 -2.325   0.75 -1.35 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -2.25   0.675 -1.35 -2.325   0.675 -1.35 -2.925   0.75 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -3   0.675 -1.35 -2.925   -0.3 -1.35 -2.925   -0.375 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.35 -3   -0.3 -1.35 -2.925   -0.3 -1.35 -2.325   -0.375 -1.35 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.975 -2.325   -0.3 -0.975 -2.625   0.675 -0.975 -2.625   0.675 -0.975 -2.325 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -2.25   0.75 -0.9 -2.25   0.75 -0.9 -2.625   -0.375 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.35 -2.25   0.75 -1.35 -2.25   0.75 -0.9 -2.25   -0.375 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -1.35 -2.325   -0.3 -0.975 -2.325   0.675 -0.975 -2.325   0.675 -1.35 -2.325 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -1.35 -2.925   0.675 -1.35 -2.925   0.675 -1.275 -2.925   -0.3 -1.275 -2.925 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.35 -3   -0.375 -1.275 -3   0.75 -1.275 -3   0.75 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.35 -2.25   -0.375 -0.9 -2.25   -0.375 -1.275 -3   -0.375 -1.35 -3 LAYER guillotinefoot
+TRI ld_dark_gray -0.375 -0.9 -2.25   -0.375 -0.9 -2.625   -0.375 -1.275 -3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -1.35 -2.325   -0.3 -1.35 -2.925   -0.3 -1.275 -2.925   -0.3 -0.975 -2.325 LAYER guillotinefoot
+TRI ld_dark_gray -0.3 -0.975 -2.325   -0.3 -1.275 -2.925   -0.3 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.675 -1.35 -2.325   0.675 -0.975 -2.325   0.675 -1.275 -2.925   0.675 -1.35 -2.925 LAYER guillotinefoot
+TRI ld_dark_gray 0.675 -0.975 -2.325   0.675 -0.975 -2.625   0.675 -1.275 -2.925 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -1.275 -2.925   0.675 -1.275 -2.925   0.675 -0.975 -2.625   -0.3 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -1.275 -3   -0.375 -0.9 -2.625   0.75 -0.9 -2.625   0.75 -1.275 -3 LAYER guillotinefoot
+TRI ld_dark_gray 1.0819 -1.0789 -2.7289   1.0819 -1.0875 -2.7289   1.125 -1.0875 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0819 -1.0789 -2.7289   1.0455 -1.0545 -2.7045   1.0455 -1.0875 -2.7045   1.0819 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0455 -1.0545 -2.7045   1.0211 -1.0181 -2.6681   1.0211 -1.0875 -2.6681   1.0455 -1.0875 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0211 -1.0181 -2.6681   1.0125 -0.975 -2.625   1.0125 -1.0875 -2.625   1.0211 -1.0875 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 1.1681 -1.0789 -2.7289   1.125 -1.0875 -2.7375   1.1681 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1681 -1.0789 -2.7289   1.1681 -1.0875 -2.7289   1.2045 -1.0875 -2.7045   1.2045 -1.0545 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2045 -1.0545 -2.7045   1.2045 -1.0875 -2.7045   1.2289 -1.0875 -2.6681   1.2289 -1.0181 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2289 -1.0181 -2.6681   1.2289 -1.0875 -2.6681   1.2375 -1.0875 -2.625   1.2375 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0211 -1.275 -2.5819   1.0125 -1.275 -2.625   1.0125 -0.975 -2.625   1.0211 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0455 -1.275 -2.5455   1.0211 -1.275 -2.5819   1.0211 -0.975 -2.5819   1.0455 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0819 -1.275 -2.5211   1.0455 -1.275 -2.5455   1.0455 -0.975 -2.5455   1.0819 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -1.275 -2.5125   1.0819 -1.275 -2.5211   1.0819 -0.975 -2.5211   1.125 -0.975 -2.5125 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1681 -1.275 -2.5211   1.125 -1.275 -2.5125   1.125 -0.975 -2.5125   1.1681 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2045 -1.275 -2.5455   1.1681 -1.275 -2.5211   1.1681 -0.975 -2.5211   1.2045 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2289 -1.275 -2.5819   1.2045 -1.275 -2.5455   1.2045 -0.975 -2.5455   1.2289 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2375 -1.275 -2.625   1.2289 -1.275 -2.5819   1.2289 -0.975 -2.5819   1.2375 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0211 -1.275 -2.6681   1.0211 -1.0875 -2.6681   1.0125 -1.0875 -2.625   1.0125 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0455 -1.275 -2.7045   1.0455 -1.0875 -2.7045   1.0211 -1.0875 -2.6681   1.0211 -1.275 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0819 -1.275 -2.7289   1.0819 -1.0875 -2.7289   1.0455 -1.0875 -2.7045   1.0455 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -1.275 -2.7375   1.125 -1.0875 -2.7375   1.0819 -1.0875 -2.7289   1.0819 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1681 -1.275 -2.7289   1.1681 -1.0875 -2.7289   1.125 -1.0875 -2.7375   1.125 -1.275 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2045 -1.275 -2.7045   1.2045 -1.0875 -2.7045   1.1681 -1.0875 -2.7289   1.1681 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2289 -1.275 -2.6681   1.2289 -1.0875 -2.6681   1.2045 -1.0875 -2.7045   1.2045 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2375 -1.275 -2.625   1.2375 -1.0875 -2.625   1.2289 -1.0875 -2.6681   1.2289 -1.275 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 1.0676 -1.1136 -2.7636   1.125 -1.125 -2.775   1.0676 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0676 -1.1136 -2.7636   1.0676 -1.125 -2.7636   1.0189 -1.125 -2.7311   1.0189 -1.0811 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0189 -1.0811 -2.7311   1.0189 -1.125 -2.7311   0.9864 -1.125 -2.6824   0.9864 -1.0324 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.9864 -1.0324 -2.6824   0.9864 -1.125 -2.6824   0.975 -1.125 -2.625   0.975 -0.975 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 1.1824 -1.1136 -2.7636   1.1824 -1.125 -2.7636   1.125 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1824 -1.1136 -2.7636   1.2311 -1.0811 -2.7311   1.2311 -1.125 -2.7311   1.1824 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2311 -1.0811 -2.7311   1.2636 -1.0324 -2.6824   1.2636 -1.125 -2.6824   1.2311 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2636 -1.0324 -2.6824   1.275 -0.975 -2.625   1.275 -1.125 -2.625   1.2636 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 0.9864 -1.275 -2.5676   0.9864 -0.975 -2.5676   0.975 -0.975 -2.625   0.975 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0189 -1.275 -2.5189   1.0189 -0.975 -2.5189   0.9864 -0.975 -2.5676   0.9864 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0676 -1.275 -2.4864   1.0676 -0.975 -2.4864   1.0189 -0.975 -2.5189   1.0189 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -1.275 -2.475   1.125 -0.975 -2.475   1.0676 -0.975 -2.4864   1.0676 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1824 -1.275 -2.4864   1.1824 -0.975 -2.4864   1.125 -0.975 -2.475   1.125 -1.275 -2.475 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2311 -1.275 -2.5189   1.2311 -0.975 -2.5189   1.1824 -0.975 -2.4864   1.1824 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2636 -1.275 -2.5676   1.2636 -0.975 -2.5676   1.2311 -0.975 -2.5189   1.2311 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 1.275 -1.275 -2.625   1.275 -0.975 -2.625   1.2636 -0.975 -2.5676   1.2636 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 0.9864 -1.275 -2.6824   0.975 -1.275 -2.625   0.975 -1.125 -2.625   0.9864 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0189 -1.275 -2.7311   0.9864 -1.275 -2.6824   0.9864 -1.125 -2.6824   1.0189 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.0676 -1.275 -2.7636   1.0189 -1.275 -2.7311   1.0189 -1.125 -2.7311   1.0676 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -1.275 -2.775   1.0676 -1.275 -2.7636   1.0676 -1.125 -2.7636   1.125 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 1.1824 -1.275 -2.7636   1.125 -1.275 -2.775   1.125 -1.125 -2.775   1.1824 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2311 -1.275 -2.7311   1.1824 -1.275 -2.7636   1.1824 -1.125 -2.7636   1.2311 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2636 -1.275 -2.6824   1.2311 -1.275 -2.7311   1.2311 -1.125 -2.7311   1.2636 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.275 -1.275 -2.625   1.2636 -1.275 -2.6824   1.2636 -1.125 -2.6824   1.275 -1.125 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 1.4569 -1.0789 -2.7289   1.4569 -1.0875 -2.7289   1.5 -1.0875 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -1.0789 -2.7289   1.4205 -1.0545 -2.7045   1.4205 -1.0875 -2.7045   1.4569 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -1.0545 -2.7045   1.3961 -1.0181 -2.6681   1.3961 -1.0875 -2.6681   1.4205 -1.0875 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -1.0181 -2.6681   1.3875 -0.975 -2.625   1.3875 -1.0875 -2.625   1.3961 -1.0875 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 1.5431 -1.0789 -2.7289   1.5 -1.0875 -2.7375   1.5431 -1.0875 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -1.0789 -2.7289   1.5431 -1.0875 -2.7289   1.5795 -1.0875 -2.7045   1.5795 -1.0545 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -1.0545 -2.7045   1.5795 -1.0875 -2.7045   1.6039 -1.0875 -2.6681   1.6039 -1.0181 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -1.0181 -2.6681   1.6039 -1.0875 -2.6681   1.6125 -1.0875 -2.625   1.6125 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -1.275 -2.5819   1.3875 -1.275 -2.625   1.3875 -0.975 -2.625   1.3961 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -1.275 -2.5455   1.3961 -1.275 -2.5819   1.3961 -0.975 -2.5819   1.4205 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -1.275 -2.5211   1.4205 -1.275 -2.5455   1.4205 -0.975 -2.5455   1.4569 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -1.275 -2.5125   1.4569 -1.275 -2.5211   1.4569 -0.975 -2.5211   1.5 -0.975 -2.5125 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -1.275 -2.5211   1.5 -1.275 -2.5125   1.5 -0.975 -2.5125   1.5431 -0.975 -2.5211 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -1.275 -2.5455   1.5431 -1.275 -2.5211   1.5431 -0.975 -2.5211   1.5795 -0.975 -2.5455 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -1.275 -2.5819   1.5795 -1.275 -2.5455   1.5795 -0.975 -2.5455   1.6039 -0.975 -2.5819 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6125 -1.275 -2.625   1.6039 -1.275 -2.5819   1.6039 -0.975 -2.5819   1.6125 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -1.275 -2.6681   1.3961 -1.0875 -2.6681   1.3875 -1.0875 -2.625   1.3875 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -1.275 -2.7045   1.4205 -1.0875 -2.7045   1.3961 -1.0875 -2.6681   1.3961 -1.275 -2.6681 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -1.275 -2.7289   1.4569 -1.0875 -2.7289   1.4205 -1.0875 -2.7045   1.4205 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -1.275 -2.7375   1.5 -1.0875 -2.7375   1.4569 -1.0875 -2.7289   1.4569 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -1.275 -2.7289   1.5431 -1.0875 -2.7289   1.5 -1.0875 -2.7375   1.5 -1.275 -2.7375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -1.275 -2.7045   1.5795 -1.0875 -2.7045   1.5431 -1.0875 -2.7289   1.5431 -1.275 -2.7289 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -1.275 -2.6681   1.6039 -1.0875 -2.6681   1.5795 -1.0875 -2.7045   1.5795 -1.275 -2.7045 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6125 -1.275 -2.625   1.6125 -1.0875 -2.625   1.6039 -1.0875 -2.6681   1.6039 -1.275 -2.6681 LAYER guillotinefoot
+TRI ld_dark_gray 1.4426 -1.1136 -2.7636   1.5 -1.125 -2.775   1.4426 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -1.1136 -2.7636   1.4426 -1.125 -2.7636   1.3939 -1.125 -2.7311   1.3939 -1.0811 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -1.0811 -2.7311   1.3939 -1.125 -2.7311   1.3614 -1.125 -2.6824   1.3614 -1.0324 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -1.0324 -2.6824   1.3614 -1.125 -2.6824   1.35 -1.125 -2.625   1.35 -0.975 -2.625 LAYER guillotinefoot
+TRI ld_dark_gray 1.5574 -1.1136 -2.7636   1.5574 -1.125 -2.7636   1.5 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -1.1136 -2.7636   1.6061 -1.0811 -2.7311   1.6061 -1.125 -2.7311   1.5574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -1.0811 -2.7311   1.6386 -1.0324 -2.6824   1.6386 -1.125 -2.6824   1.6061 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -1.0324 -2.6824   1.65 -0.975 -2.625   1.65 -1.125 -2.625   1.6386 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -1.275 -2.5676   1.3614 -0.975 -2.5676   1.35 -0.975 -2.625   1.35 -1.275 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -1.275 -2.5189   1.3939 -0.975 -2.5189   1.3614 -0.975 -2.5676   1.3614 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -1.275 -2.4864   1.4426 -0.975 -2.4864   1.3939 -0.975 -2.5189   1.3939 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -1.275 -2.475   1.5 -0.975 -2.475   1.4426 -0.975 -2.4864   1.4426 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -1.275 -2.4864   1.5574 -0.975 -2.4864   1.5 -0.975 -2.475   1.5 -1.275 -2.475 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -1.275 -2.5189   1.6061 -0.975 -2.5189   1.5574 -0.975 -2.4864   1.5574 -1.275 -2.4864 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -1.275 -2.5676   1.6386 -0.975 -2.5676   1.6061 -0.975 -2.5189   1.6061 -1.275 -2.5189 LAYER guillotinefoot
+QUAD ld_dark_gray 1.65 -1.275 -2.625   1.65 -0.975 -2.625   1.6386 -0.975 -2.5676   1.6386 -1.275 -2.5676 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -1.275 -2.6824   1.35 -1.275 -2.625   1.35 -1.125 -2.625   1.3614 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -1.275 -2.7311   1.3614 -1.275 -2.6824   1.3614 -1.125 -2.6824   1.3939 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -1.275 -2.7636   1.3939 -1.275 -2.7311   1.3939 -1.125 -2.7311   1.4426 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -1.275 -2.775   1.4426 -1.275 -2.7636   1.4426 -1.125 -2.7636   1.5 -1.125 -2.775 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -1.275 -2.7636   1.5 -1.275 -2.775   1.5 -1.125 -2.775   1.5574 -1.125 -2.7636 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -1.275 -2.7311   1.5574 -1.275 -2.7636   1.5574 -1.125 -2.7636   1.6061 -1.125 -2.7311 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -1.275 -2.6824   1.6061 -1.275 -2.7311   1.6061 -1.125 -2.7311   1.6386 -1.125 -2.6824 LAYER guillotinefoot
+QUAD ld_dark_gray 1.65 -1.275 -2.625   1.6386 -1.275 -2.6824   1.6386 -1.125 -2.6824   1.65 -1.125 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -2.25   0.825 -1.35 -2.325   1.8 -1.35 -2.325   1.875 -1.35 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -1.35 -2.25   1.8 -1.35 -2.325   1.8 -1.35 -2.925   1.875 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -1.35 -3   1.8 -1.35 -2.925   0.825 -1.35 -2.925   0.75 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -3   0.825 -1.35 -2.925   0.825 -1.35 -2.325   0.75 -1.35 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.825 -0.975 -2.325   0.825 -0.975 -2.625   1.8 -0.975 -2.625   1.8 -0.975 -2.325 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -0.9 -2.25   1.875 -0.9 -2.25   1.875 -0.9 -2.625   0.75 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -2.25   1.875 -1.35 -2.25   1.875 -0.9 -2.25   0.75 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.825 -1.35 -2.325   0.825 -0.975 -2.325   1.8 -0.975 -2.325   1.8 -1.35 -2.325 LAYER guillotinefoot
+QUAD ld_dark_gray 0.825 -1.35 -2.925   1.8 -1.35 -2.925   1.8 -1.275 -2.925   0.825 -1.275 -2.925 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.35 -3   0.75 -1.275 -3   1.875 -1.275 -3   1.875 -1.35 -3 LAYER guillotinefoot
+QUAD ld_dark_gray 0.825 -1.35 -2.325   0.825 -1.35 -2.925   0.825 -1.275 -2.925   0.825 -0.975 -2.325 LAYER guillotinefoot
+TRI ld_dark_gray 0.825 -0.975 -2.325   0.825 -1.275 -2.925   0.825 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -1.35 -2.325   1.8 -0.975 -2.325   1.8 -1.275 -2.925   1.8 -1.35 -2.925 LAYER guillotinefoot
+TRI ld_dark_gray 1.8 -0.975 -2.325   1.8 -0.975 -2.625   1.8 -1.275 -2.925 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -1.35 -2.25   1.875 -1.35 -3   1.875 -1.275 -3   1.875 -0.9 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 1.875 -0.9 -2.25   1.875 -1.275 -3   1.875 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.825 -1.275 -2.925   1.8 -1.275 -2.925   1.8 -0.975 -2.625   0.825 -0.975 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -1.275 -3   0.75 -0.9 -2.625   1.875 -0.9 -2.625   1.875 -1.275 -3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.675 -2.2069   -0.1125 -0.675 -2.25   -0.1125 -0.525 -2.25   -0.1039 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.675 -2.1705   -0.1039 -0.675 -2.2069   -0.1039 -0.525 -2.2069   -0.0795 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.675 -2.1461   -0.0795 -0.675 -2.1705   -0.0795 -0.525 -2.1705   -0.0431 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.675 -2.1375   -0.0431 -0.675 -2.1461   -0.0431 -0.525 -2.1461   0 -0.525 -2.1375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.675 -2.1461   0 -0.675 -2.1375   0 -0.525 -2.1375   0.0431 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.675 -2.1705   0.0431 -0.675 -2.1461   0.0431 -0.525 -2.1461   0.0795 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.675 -2.2069   0.0795 -0.675 -2.1705   0.0795 -0.525 -2.1705   0.1039 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1125 -0.675 -2.25   0.1039 -0.675 -2.2069   0.1039 -0.525 -2.2069   0.1125 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.675 -2.2931   -0.1039 -0.6375 -2.2931   -0.1125 -0.6375 -2.25   -0.1125 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.675 -2.3295   -0.0795 -0.6375 -2.3295   -0.1039 -0.6375 -2.2931   -0.1039 -0.675 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.675 -2.3539   -0.0431 -0.6375 -2.3539   -0.0795 -0.6375 -2.3295   -0.0795 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.675 -2.3625   0 -0.6375 -2.3625   -0.0431 -0.6375 -2.3539   -0.0431 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.675 -2.3539   0.0431 -0.6375 -2.3539   0 -0.6375 -2.3625   0 -0.675 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.675 -2.3295   0.0795 -0.6375 -2.3295   0.0431 -0.6375 -2.3539   0.0431 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.675 -2.2931   0.1039 -0.6375 -2.2931   0.0795 -0.6375 -2.3295   0.0795 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1125 -0.675 -2.25   0.1125 -0.6375 -2.25   0.1039 -0.6375 -2.2931   0.1039 -0.675 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray -0.0431 -0.6289 -2.3539   -0.0431 -0.6375 -2.3539   0 -0.6375 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.6289 -2.3539   -0.0795 -0.6045 -2.3295   -0.0795 -0.6375 -2.3295   -0.0431 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.6045 -2.3295   -0.1039 -0.5681 -2.2931   -0.1039 -0.6375 -2.2931   -0.0795 -0.6375 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.5681 -2.2931   -0.1125 -0.525 -2.25   -0.1125 -0.6375 -2.25   -0.1039 -0.6375 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray 0.0431 -0.6289 -2.3539   0 -0.6375 -2.3625   0.0431 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.6289 -2.3539   0.0431 -0.6375 -2.3539   0.0795 -0.6375 -2.3295   0.0795 -0.6045 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.6045 -2.3295   0.0795 -0.6375 -2.3295   0.1039 -0.6375 -2.2931   0.1039 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.5681 -2.2931   0.1039 -0.6375 -2.2931   0.1125 -0.6375 -2.25   0.1125 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -0.675 -2.1926   -0.1386 -0.525 -2.1926   -0.15 -0.525 -2.25   -0.15 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -0.675 -2.1439   -0.1061 -0.525 -2.1439   -0.1386 -0.525 -2.1926   -0.1386 -0.675 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -0.675 -2.1114   -0.0574 -0.525 -2.1114   -0.1061 -0.525 -2.1439   -0.1061 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.675 -2.1   0 -0.525 -2.1   -0.0574 -0.525 -2.1114   -0.0574 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -0.675 -2.1114   0.0574 -0.525 -2.1114   0 -0.525 -2.1   0 -0.675 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -0.675 -2.1439   0.1061 -0.525 -2.1439   0.0574 -0.525 -2.1114   0.0574 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -0.675 -2.1926   0.1386 -0.525 -2.1926   0.1061 -0.525 -2.1439   0.1061 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 0.15 -0.675 -2.25   0.15 -0.525 -2.25   0.1386 -0.525 -2.1926   0.1386 -0.675 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray -0.0574 -0.6636 -2.3886   0 -0.675 -2.4   -0.0574 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -0.6636 -2.3886   -0.0574 -0.675 -2.3886   -0.1061 -0.675 -2.3561   -0.1061 -0.6311 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -0.6311 -2.3561   -0.1061 -0.675 -2.3561   -0.1386 -0.675 -2.3074   -0.1386 -0.5824 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -0.5824 -2.3074   -0.1386 -0.675 -2.3074   -0.15 -0.675 -2.25   -0.15 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 0.0574 -0.6636 -2.3886   0.0574 -0.675 -2.3886   0 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -0.6636 -2.3886   0.1061 -0.6311 -2.3561   0.1061 -0.675 -2.3561   0.0574 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -0.6311 -2.3561   0.1386 -0.5824 -2.3074   0.1386 -0.675 -2.3074   0.1061 -0.675 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -0.5824 -2.3074   0.15 -0.525 -2.25   0.15 -0.675 -2.25   0.1386 -0.675 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.525 -2.2069   -0.1125 -0.525 -2.25   0.1125 -0.525 -2.25   0.1039 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.525 -2.1705   -0.1039 -0.525 -2.2069   0.1039 -0.525 -2.2069   0.0795 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.525 -2.1461   -0.0795 -0.525 -2.1705   0.0795 -0.525 -2.1705   0.0431 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray 0 -0.525 -2.1375   -0.0431 -0.525 -2.1461   0.0431 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray -0.1386 -0.525 -2.1926   -0.15 -0.525 -2.1   -0.15 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray -0.1061 -0.525 -2.1439   -0.15 -0.525 -2.1   -0.1386 -0.525 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray -0.0574 -0.525 -2.1114   -0.15 -0.525 -2.1   -0.1061 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 0 -0.525 -2.1   -0.15 -0.525 -2.1   -0.0574 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 0.0574 -0.525 -2.1114   0.15 -0.525 -2.1   0 -0.525 -2.1 LAYER guillotinefoot
+TRI ld_dark_gray 0.1061 -0.525 -2.1439   0.15 -0.525 -2.1   0.0574 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 0.1386 -0.525 -2.1926   0.15 -0.525 -2.1   0.1061 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 0.15 -0.525 -2.25   0.15 -0.525 -2.1   0.1386 -0.525 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.5681 -2.2931   0.1039 -0.5681 -2.2931   0.1125 -0.525 -2.25   -0.1125 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.6045 -2.3295   0.0795 -0.6045 -2.3295   0.1039 -0.5681 -2.2931   -0.1039 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.6289 -2.3539   0.0431 -0.6289 -2.3539   0.0795 -0.6045 -2.3295   -0.0795 -0.6045 -2.3295 LAYER guillotinefoot
+TRI ld_dark_gray 0 -0.6375 -2.3625   0.0431 -0.6289 -2.3539   -0.0431 -0.6289 -2.3539 LAYER guillotinefoot
+TRI ld_dark_gray -0.1386 -0.5824 -2.3074   -0.15 -0.525 -2.25   -0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray -0.1061 -0.6311 -2.3561   -0.1386 -0.5824 -2.3074   -0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray -0.0574 -0.6636 -2.3886   -0.1061 -0.6311 -2.3561   -0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0 -0.675 -2.4   -0.0574 -0.6636 -2.3886   -0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.0574 -0.6636 -2.3886   0 -0.675 -2.4   0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.1061 -0.6311 -2.3561   0.0574 -0.6636 -2.3886   0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.1386 -0.5824 -2.3074   0.1061 -0.6311 -2.3561   0.15 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.15 -0.525 -2.25   0.1386 -0.5824 -2.3074   0.15 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.525 -1.95   0.3 -0.9 -1.95   -0.3 -0.9 -1.95   -0.3 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.525 -1.95   -0.3 -0.9 -1.95   -0.3 -0.9 -2.25   -0.3 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.9 -1.95   0.3 -0.525 -1.95   0.3 -0.525 -2.25   0.3 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.15 -0.525 -2.1   0.15 -0.525 -2.25   0.3 -0.525 -2.25   0.3 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray -0.15 -0.525 -2.25   -0.15 -0.525 -2.1   -0.3 -0.525 -1.95   -0.3 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.525 -1.95   -0.15 -0.525 -2.1   0 -0.525 -2.1   0.3 -0.525 -1.95 LAYER guillotinefoot
+TRI ld_dark_gray 0.15 -0.525 -2.1   0.3 -0.525 -1.95   0 -0.525 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.9 -2.55   0.3 -0.9 -2.55   0.3 -0.825 -2.55   -0.3 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray -0.15 -0.675 -2.4   -0.15 -0.525 -2.25   -0.3 -0.525 -2.25   -0.3 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.675 -2.4   -0.15 -0.675 -2.4   -0.3 -0.825 -2.55   0.3 -0.825 -2.55 LAYER guillotinefoot
+TRI ld_dark_gray 0 -0.675 -2.4   0.3 -0.825 -2.55   0.15 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.825 -2.55   0.3 -0.525 -2.25   0.15 -0.525 -2.25   0.15 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.525 -2.25   -0.3 -0.9 -2.25   -0.3 -0.9 -2.55   -0.3 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.9 -2.55   0.3 -0.9 -2.25   0.3 -0.525 -2.25   0.3 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.45 -1.875   0.375 -0.45 -1.875   0.375 -0.45 -2.25   -0.375 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.45 -2.25   -0.375 -0.9 -2.25   -0.375 -0.9 -1.875   -0.375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.45 -1.875   -0.375 -0.9 -1.875   0.375 -0.9 -1.875   0.375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -2.625   -0.375 -0.9 -2.625   -0.375 -0.825 -2.625   0.375 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -2.25   -0.375 -0.45 -2.25   -0.375 -0.825 -2.625   -0.375 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -2.625   0.3 -0.9 -2.55   -0.3 -0.9 -2.55   -0.375 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -2.625   -0.3 -0.9 -2.55   -0.3 -0.9 -2.25   -0.375 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -2.25   -0.3 -0.9 -2.25   -0.3 -0.9 -1.95   -0.375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -2.25   0.3 -0.9 -2.25   0.3 -0.9 -2.55   0.375 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.9 -1.95   0.3 -0.9 -2.25   0.375 -0.9 -2.25   0.375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.9 -1.95   0.3 -0.9 -1.95   0.375 -0.9 -1.875   -0.375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.825 -2.625   -0.375 -0.45 -2.25   0.375 -0.45 -2.25   0.375 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6461 -0.675 -2.2069   0.6375 -0.675 -2.25   0.6375 -0.525 -2.25   0.6461 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6705 -0.675 -2.1705   0.6461 -0.675 -2.2069   0.6461 -0.525 -2.2069   0.6705 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7069 -0.675 -2.1461   0.6705 -0.675 -2.1705   0.6705 -0.525 -2.1705   0.7069 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -0.675 -2.1375   0.7069 -0.675 -2.1461   0.7069 -0.525 -2.1461   0.75 -0.525 -2.1375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7931 -0.675 -2.1461   0.75 -0.675 -2.1375   0.75 -0.525 -2.1375   0.7931 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8295 -0.675 -2.1705   0.7931 -0.675 -2.1461   0.7931 -0.525 -2.1461   0.8295 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8539 -0.675 -2.2069   0.8295 -0.675 -2.1705   0.8295 -0.525 -2.1705   0.8539 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8625 -0.675 -2.25   0.8539 -0.675 -2.2069   0.8539 -0.525 -2.2069   0.8625 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6461 -0.675 -2.2931   0.6461 -0.6375 -2.2931   0.6375 -0.6375 -2.25   0.6375 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6705 -0.675 -2.3295   0.6705 -0.6375 -2.3295   0.6461 -0.6375 -2.2931   0.6461 -0.675 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7069 -0.675 -2.3539   0.7069 -0.6375 -2.3539   0.6705 -0.6375 -2.3295   0.6705 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -0.675 -2.3625   0.75 -0.6375 -2.3625   0.7069 -0.6375 -2.3539   0.7069 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7931 -0.675 -2.3539   0.7931 -0.6375 -2.3539   0.75 -0.6375 -2.3625   0.75 -0.675 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8295 -0.675 -2.3295   0.8295 -0.6375 -2.3295   0.7931 -0.6375 -2.3539   0.7931 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8539 -0.675 -2.2931   0.8539 -0.6375 -2.2931   0.8295 -0.6375 -2.3295   0.8295 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8625 -0.675 -2.25   0.8625 -0.6375 -2.25   0.8539 -0.6375 -2.2931   0.8539 -0.675 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray 0.7069 -0.6289 -2.3539   0.7069 -0.6375 -2.3539   0.75 -0.6375 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7069 -0.6289 -2.3539   0.6705 -0.6045 -2.3295   0.6705 -0.6375 -2.3295   0.7069 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6705 -0.6045 -2.3295   0.6461 -0.5681 -2.2931   0.6461 -0.6375 -2.2931   0.6705 -0.6375 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6461 -0.5681 -2.2931   0.6375 -0.525 -2.25   0.6375 -0.6375 -2.25   0.6461 -0.6375 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray 0.7931 -0.6289 -2.3539   0.75 -0.6375 -2.3625   0.7931 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7931 -0.6289 -2.3539   0.7931 -0.6375 -2.3539   0.8295 -0.6375 -2.3295   0.8295 -0.6045 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8295 -0.6045 -2.3295   0.8295 -0.6375 -2.3295   0.8539 -0.6375 -2.2931   0.8539 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8539 -0.5681 -2.2931   0.8539 -0.6375 -2.2931   0.8625 -0.6375 -2.25   0.8625 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6114 -0.675 -2.1926   0.6114 -0.525 -2.1926   0.6 -0.525 -2.25   0.6 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6439 -0.675 -2.1439   0.6439 -0.525 -2.1439   0.6114 -0.525 -2.1926   0.6114 -0.675 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6926 -0.675 -2.1114   0.6926 -0.525 -2.1114   0.6439 -0.525 -2.1439   0.6439 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -0.675 -2.1   0.75 -0.525 -2.1   0.6926 -0.525 -2.1114   0.6926 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8074 -0.675 -2.1114   0.8074 -0.525 -2.1114   0.75 -0.525 -2.1   0.75 -0.675 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8561 -0.675 -2.1439   0.8561 -0.525 -2.1439   0.8074 -0.525 -2.1114   0.8074 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8886 -0.675 -2.1926   0.8886 -0.525 -2.1926   0.8561 -0.525 -2.1439   0.8561 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 0.9 -0.675 -2.25   0.9 -0.525 -2.25   0.8886 -0.525 -2.1926   0.8886 -0.675 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray 0.6926 -0.6636 -2.3886   0.75 -0.675 -2.4   0.6926 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6926 -0.6636 -2.3886   0.6926 -0.675 -2.3886   0.6439 -0.675 -2.3561   0.6439 -0.6311 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6439 -0.6311 -2.3561   0.6439 -0.675 -2.3561   0.6114 -0.675 -2.3074   0.6114 -0.5824 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6114 -0.5824 -2.3074   0.6114 -0.675 -2.3074   0.6 -0.675 -2.25   0.6 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 0.8074 -0.6636 -2.3886   0.8074 -0.675 -2.3886   0.75 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8074 -0.6636 -2.3886   0.8561 -0.6311 -2.3561   0.8561 -0.675 -2.3561   0.8074 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8561 -0.6311 -2.3561   0.8886 -0.5824 -2.3074   0.8886 -0.675 -2.3074   0.8561 -0.675 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray 0.8886 -0.5824 -2.3074   0.9 -0.525 -2.25   0.9 -0.675 -2.25   0.8886 -0.675 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6461 -0.525 -2.2069   0.6375 -0.525 -2.25   0.8625 -0.525 -2.25   0.8539 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6705 -0.525 -2.1705   0.6461 -0.525 -2.2069   0.8539 -0.525 -2.2069   0.8295 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7069 -0.525 -2.1461   0.6705 -0.525 -2.1705   0.8295 -0.525 -2.1705   0.7931 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray 0.75 -0.525 -2.1375   0.7069 -0.525 -2.1461   0.7931 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray 0.6114 -0.525 -2.1926   0.6 -0.525 -2.1   0.6 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 0.6439 -0.525 -2.1439   0.6 -0.525 -2.1   0.6114 -0.525 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray 0.6926 -0.525 -2.1114   0.6 -0.525 -2.1   0.6439 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 0.75 -0.525 -2.1   0.6 -0.525 -2.1   0.6926 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 0.8074 -0.525 -2.1114   0.9 -0.525 -2.1   0.75 -0.525 -2.1 LAYER guillotinefoot
+TRI ld_dark_gray 0.8561 -0.525 -2.1439   0.9 -0.525 -2.1   0.8074 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 0.8886 -0.525 -2.1926   0.9 -0.525 -2.1   0.8561 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 0.9 -0.525 -2.25   0.9 -0.525 -2.1   0.8886 -0.525 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6461 -0.5681 -2.2931   0.8539 -0.5681 -2.2931   0.8625 -0.525 -2.25   0.6375 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6705 -0.6045 -2.3295   0.8295 -0.6045 -2.3295   0.8539 -0.5681 -2.2931   0.6461 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.7069 -0.6289 -2.3539   0.7931 -0.6289 -2.3539   0.8295 -0.6045 -2.3295   0.6705 -0.6045 -2.3295 LAYER guillotinefoot
+TRI ld_dark_gray 0.75 -0.6375 -2.3625   0.7931 -0.6289 -2.3539   0.7069 -0.6289 -2.3539 LAYER guillotinefoot
+TRI ld_dark_gray 0.6114 -0.5824 -2.3074   0.6 -0.525 -2.25   0.6 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.6439 -0.6311 -2.3561   0.6114 -0.5824 -2.3074   0.6 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.6926 -0.6636 -2.3886   0.6439 -0.6311 -2.3561   0.6 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.75 -0.675 -2.4   0.6926 -0.6636 -2.3886   0.6 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.8074 -0.6636 -2.3886   0.75 -0.675 -2.4   0.9 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.8561 -0.6311 -2.3561   0.8074 -0.6636 -2.3886   0.9 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.8886 -0.5824 -2.3074   0.8561 -0.6311 -2.3561   0.9 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 0.9 -0.525 -2.25   0.8886 -0.5824 -2.3074   0.9 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.05 -0.525 -1.95   1.05 -0.9 -1.95   0.45 -0.9 -1.95   0.45 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray 0.45 -0.525 -1.95   0.45 -0.9 -1.95   0.45 -0.9 -2.25   0.45 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.05 -0.9 -1.95   1.05 -0.525 -1.95   1.05 -0.525 -2.25   1.05 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.9 -0.525 -2.1   0.9 -0.525 -2.25   1.05 -0.525 -2.25   1.05 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6 -0.525 -2.25   0.6 -0.525 -2.1   0.45 -0.525 -1.95   0.45 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.45 -0.525 -1.95   0.6 -0.525 -2.1   0.75 -0.525 -2.1   1.05 -0.525 -1.95 LAYER guillotinefoot
+TRI ld_dark_gray 0.9 -0.525 -2.1   1.05 -0.525 -1.95   0.75 -0.525 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray 0.45 -0.9 -2.55   1.05 -0.9 -2.55   1.05 -0.825 -2.55   0.45 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 0.6 -0.675 -2.4   0.6 -0.525 -2.25   0.45 -0.525 -2.25   0.45 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 0.75 -0.675 -2.4   0.6 -0.675 -2.4   0.45 -0.825 -2.55   1.05 -0.825 -2.55 LAYER guillotinefoot
+TRI ld_dark_gray 0.75 -0.675 -2.4   1.05 -0.825 -2.55   0.9 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.05 -0.825 -2.55   1.05 -0.525 -2.25   0.9 -0.525 -2.25   0.9 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 0.45 -0.525 -2.25   0.45 -0.9 -2.25   0.45 -0.9 -2.55   0.45 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 1.05 -0.9 -2.55   1.05 -0.9 -2.25   1.05 -0.525 -2.25   1.05 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.45 -1.875   1.125 -0.45 -1.875   1.125 -0.45 -2.25   0.375 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.45 -1.875   0.375 -0.9 -1.875   1.125 -0.9 -1.875   1.125 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -2.625   0.375 -0.9 -2.625   0.375 -0.825 -2.625   1.125 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -2.625   1.05 -0.9 -2.55   0.45 -0.9 -2.55   0.375 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -2.625   0.45 -0.9 -2.55   0.45 -0.9 -2.25   0.375 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -2.25   0.45 -0.9 -2.25   0.45 -0.9 -1.95   0.375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -2.25   1.05 -0.9 -2.25   1.05 -0.9 -2.55   1.125 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.05 -0.9 -1.95   1.05 -0.9 -2.25   1.125 -0.9 -2.25   1.125 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 0.45 -0.9 -1.95   1.05 -0.9 -1.95   1.125 -0.9 -1.875   0.375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.825 -2.625   0.375 -0.45 -2.25   1.125 -0.45 -2.25   1.125 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.675 -2.2069   1.3875 -0.675 -2.25   1.3875 -0.525 -2.25   1.3961 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.675 -2.1705   1.3961 -0.675 -2.2069   1.3961 -0.525 -2.2069   1.4205 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.675 -2.1461   1.4205 -0.675 -2.1705   1.4205 -0.525 -2.1705   1.4569 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.675 -2.1375   1.4569 -0.675 -2.1461   1.4569 -0.525 -2.1461   1.5 -0.525 -2.1375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.675 -2.1461   1.5 -0.675 -2.1375   1.5 -0.525 -2.1375   1.5431 -0.525 -2.1461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.675 -2.1705   1.5431 -0.675 -2.1461   1.5431 -0.525 -2.1461   1.5795 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.675 -2.2069   1.5795 -0.675 -2.1705   1.5795 -0.525 -2.1705   1.6039 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6125 -0.675 -2.25   1.6039 -0.675 -2.2069   1.6039 -0.525 -2.2069   1.6125 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.675 -2.2931   1.3961 -0.6375 -2.2931   1.3875 -0.6375 -2.25   1.3875 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.675 -2.3295   1.4205 -0.6375 -2.3295   1.3961 -0.6375 -2.2931   1.3961 -0.675 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.675 -2.3539   1.4569 -0.6375 -2.3539   1.4205 -0.6375 -2.3295   1.4205 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.675 -2.3625   1.5 -0.6375 -2.3625   1.4569 -0.6375 -2.3539   1.4569 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.675 -2.3539   1.5431 -0.6375 -2.3539   1.5 -0.6375 -2.3625   1.5 -0.675 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.675 -2.3295   1.5795 -0.6375 -2.3295   1.5431 -0.6375 -2.3539   1.5431 -0.675 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.675 -2.2931   1.6039 -0.6375 -2.2931   1.5795 -0.6375 -2.3295   1.5795 -0.675 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6125 -0.675 -2.25   1.6125 -0.6375 -2.25   1.6039 -0.6375 -2.2931   1.6039 -0.675 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray 1.4569 -0.6289 -2.3539   1.4569 -0.6375 -2.3539   1.5 -0.6375 -2.3625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.6289 -2.3539   1.4205 -0.6045 -2.3295   1.4205 -0.6375 -2.3295   1.4569 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.6045 -2.3295   1.3961 -0.5681 -2.2931   1.3961 -0.6375 -2.2931   1.4205 -0.6375 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.5681 -2.2931   1.3875 -0.525 -2.25   1.3875 -0.6375 -2.25   1.3961 -0.6375 -2.2931 LAYER guillotinefoot
+TRI ld_dark_gray 1.5431 -0.6289 -2.3539   1.5 -0.6375 -2.3625   1.5431 -0.6375 -2.3539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.6289 -2.3539   1.5431 -0.6375 -2.3539   1.5795 -0.6375 -2.3295   1.5795 -0.6045 -2.3295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.6045 -2.3295   1.5795 -0.6375 -2.3295   1.6039 -0.6375 -2.2931   1.6039 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.5681 -2.2931   1.6039 -0.6375 -2.2931   1.6125 -0.6375 -2.25   1.6125 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -0.675 -2.1926   1.3614 -0.525 -2.1926   1.35 -0.525 -2.25   1.35 -0.675 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -0.675 -2.1439   1.3939 -0.525 -2.1439   1.3614 -0.525 -2.1926   1.3614 -0.675 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -0.675 -2.1114   1.4426 -0.525 -2.1114   1.3939 -0.525 -2.1439   1.3939 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.675 -2.1   1.5 -0.525 -2.1   1.4426 -0.525 -2.1114   1.4426 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -0.675 -2.1114   1.5574 -0.525 -2.1114   1.5 -0.525 -2.1   1.5 -0.675 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -0.675 -2.1439   1.6061 -0.525 -2.1439   1.5574 -0.525 -2.1114   1.5574 -0.675 -2.1114 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -0.675 -2.1926   1.6386 -0.525 -2.1926   1.6061 -0.525 -2.1439   1.6061 -0.675 -2.1439 LAYER guillotinefoot
+QUAD ld_dark_gray 1.65 -0.675 -2.25   1.65 -0.525 -2.25   1.6386 -0.525 -2.1926   1.6386 -0.675 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray 1.4426 -0.6636 -2.3886   1.5 -0.675 -2.4   1.4426 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -0.6636 -2.3886   1.4426 -0.675 -2.3886   1.3939 -0.675 -2.3561   1.3939 -0.6311 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -0.6311 -2.3561   1.3939 -0.675 -2.3561   1.3614 -0.675 -2.3074   1.3614 -0.5824 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -0.5824 -2.3074   1.3614 -0.675 -2.3074   1.35 -0.675 -2.25   1.35 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 1.5574 -0.6636 -2.3886   1.5574 -0.675 -2.3886   1.5 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -0.6636 -2.3886   1.6061 -0.6311 -2.3561   1.6061 -0.675 -2.3561   1.5574 -0.675 -2.3886 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -0.6311 -2.3561   1.6386 -0.5824 -2.3074   1.6386 -0.675 -2.3074   1.6061 -0.675 -2.3561 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -0.5824 -2.3074   1.65 -0.525 -2.25   1.65 -0.675 -2.25   1.6386 -0.675 -2.3074 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.525 -2.2069   1.3875 -0.525 -2.25   1.6125 -0.525 -2.25   1.6039 -0.525 -2.2069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.525 -2.1705   1.3961 -0.525 -2.2069   1.6039 -0.525 -2.2069   1.5795 -0.525 -2.1705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.525 -2.1461   1.4205 -0.525 -2.1705   1.5795 -0.525 -2.1705   1.5431 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray 1.5 -0.525 -2.1375   1.4569 -0.525 -2.1461   1.5431 -0.525 -2.1461 LAYER guillotinefoot
+TRI ld_dark_gray 1.3614 -0.525 -2.1926   1.35 -0.525 -2.1   1.35 -0.525 -2.25 LAYER guillotinefoot
+TRI ld_dark_gray 1.3939 -0.525 -2.1439   1.35 -0.525 -2.1   1.3614 -0.525 -2.1926 LAYER guillotinefoot
+TRI ld_dark_gray 1.4426 -0.525 -2.1114   1.35 -0.525 -2.1   1.3939 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 1.5 -0.525 -2.1   1.35 -0.525 -2.1   1.4426 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 1.5574 -0.525 -2.1114   1.65 -0.525 -2.1   1.5 -0.525 -2.1 LAYER guillotinefoot
+TRI ld_dark_gray 1.6061 -0.525 -2.1439   1.65 -0.525 -2.1   1.5574 -0.525 -2.1114 LAYER guillotinefoot
+TRI ld_dark_gray 1.6386 -0.525 -2.1926   1.65 -0.525 -2.1   1.6061 -0.525 -2.1439 LAYER guillotinefoot
+TRI ld_dark_gray 1.65 -0.525 -2.25   1.65 -0.525 -2.1   1.6386 -0.525 -2.1926 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.5681 -2.2931   1.6039 -0.5681 -2.2931   1.6125 -0.525 -2.25   1.3875 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.6045 -2.3295   1.5795 -0.6045 -2.3295   1.6039 -0.5681 -2.2931   1.3961 -0.5681 -2.2931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.6289 -2.3539   1.5431 -0.6289 -2.3539   1.5795 -0.6045 -2.3295   1.4205 -0.6045 -2.3295 LAYER guillotinefoot
+TRI ld_dark_gray 1.5 -0.6375 -2.3625   1.5431 -0.6289 -2.3539   1.4569 -0.6289 -2.3539 LAYER guillotinefoot
+TRI ld_dark_gray 1.3614 -0.5824 -2.3074   1.35 -0.525 -2.25   1.35 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.3939 -0.6311 -2.3561   1.3614 -0.5824 -2.3074   1.35 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.4426 -0.6636 -2.3886   1.3939 -0.6311 -2.3561   1.35 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.5 -0.675 -2.4   1.4426 -0.6636 -2.3886   1.35 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.5574 -0.6636 -2.3886   1.5 -0.675 -2.4   1.65 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.6061 -0.6311 -2.3561   1.5574 -0.6636 -2.3886   1.65 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.6386 -0.5824 -2.3074   1.6061 -0.6311 -2.3561   1.65 -0.675 -2.4 LAYER guillotinefoot
+TRI ld_dark_gray 1.65 -0.525 -2.25   1.6386 -0.5824 -2.3074   1.65 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.525 -1.95   1.8 -0.9 -1.95   1.2 -0.9 -1.95   1.2 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.525 -1.95   1.2 -0.9 -1.95   1.2 -0.9 -2.25   1.2 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.9 -1.95   1.8 -0.525 -1.95   1.8 -0.525 -2.25   1.8 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.65 -0.525 -2.1   1.65 -0.525 -2.25   1.8 -0.525 -2.25   1.8 -0.525 -1.95 LAYER guillotinefoot
+QUAD ld_dark_gray 1.35 -0.525 -2.25   1.35 -0.525 -2.1   1.2 -0.525 -1.95   1.2 -0.525 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.525 -1.95   1.35 -0.525 -2.1   1.5 -0.525 -2.1   1.8 -0.525 -1.95 LAYER guillotinefoot
+TRI ld_dark_gray 1.65 -0.525 -2.1   1.8 -0.525 -1.95   1.5 -0.525 -2.1 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.9 -2.55   1.8 -0.9 -2.55   1.8 -0.825 -2.55   1.2 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 1.35 -0.675 -2.4   1.35 -0.525 -2.25   1.2 -0.525 -2.25   1.2 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.675 -2.4   1.35 -0.675 -2.4   1.2 -0.825 -2.55   1.8 -0.825 -2.55 LAYER guillotinefoot
+TRI ld_dark_gray 1.5 -0.675 -2.4   1.8 -0.825 -2.55   1.65 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.825 -2.55   1.8 -0.525 -2.25   1.65 -0.525 -2.25   1.65 -0.675 -2.4 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.525 -2.25   1.2 -0.9 -2.25   1.2 -0.9 -2.55   1.2 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.9 -2.55   1.8 -0.9 -2.25   1.8 -0.525 -2.25   1.8 -0.825 -2.55 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.45 -1.875   1.875 -0.45 -1.875   1.875 -0.45 -2.25   1.125 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.45 -1.875   1.875 -0.9 -1.875   1.875 -0.9 -2.25   1.875 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.45 -1.875   1.125 -0.9 -1.875   1.875 -0.9 -1.875   1.875 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 -2.625   1.125 -0.9 -2.625   1.125 -0.825 -2.625   1.875 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.825 -2.625   1.875 -0.45 -2.25   1.875 -0.9 -2.25   1.875 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 -2.625   1.8 -0.9 -2.55   1.2 -0.9 -2.55   1.125 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -2.625   1.2 -0.9 -2.55   1.2 -0.9 -2.25   1.125 -0.9 -2.25 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -2.25   1.2 -0.9 -2.25   1.2 -0.9 -1.95   1.125 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 -2.25   1.8 -0.9 -2.25   1.8 -0.9 -2.55   1.875 -0.9 -2.625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.9 -1.95   1.8 -0.9 -2.25   1.875 -0.9 -2.25   1.875 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.9 -1.95   1.8 -0.9 -1.95   1.875 -0.9 -1.875   1.125 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.825 -2.625   1.125 -0.45 -2.25   1.875 -0.45 -2.25   1.875 -0.825 -2.625 LAYER guillotinefoot
+QUAD ld_light_gray -0.3 -0.525 -1.2   -0.3 -0.525 -1.8   -0.075 -0.525 -1.8   -0.075 -0.525 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray -0.3 -0.525 -1.2   -0.3 -0.9 -1.2   -0.3 -0.9 -1.8   -0.3 -0.525 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray -0.075 -0.525 -1.2   -0.075 -0.9 -1.2   -0.3 -0.9 -1.2   -0.3 -0.525 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray -0.075 -0.525 -1.8   -0.075 -0.9 -1.8   -0.075 -0.9 -1.2   -0.075 -0.525 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray -0.3 -0.525 -1.8   -0.3 -0.9 -1.8   -0.075 -0.9 -1.8   -0.075 -0.525 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.875   -0.3 -0.9 -1.8   -0.3 -0.9 -1.2   -0.3375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.125   -0.3 -0.9 -1.2   -0.075 -0.9 -1.2   -0.0375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.9 -1.125   -0.075 -0.9 -1.2   -0.075 -0.9 -1.8   -0.0375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.9 -1.875   -0.075 -0.9 -1.8   -0.3 -0.9 -1.8   -0.3375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.875   -0.3375 -0.45 -1.875   -0.0375 -0.45 -1.875   -0.0375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.45 -1.125   -0.3375 -0.9 -1.125   -0.0375 -0.9 -1.125   -0.0375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.45 -1.125   -0.0375 -0.45 -1.125   -0.0375 -0.45 -1.875   -0.3375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.9 -1.875   0 -0.8625 -1.875   0 -0.8625 -1.125   -0.0375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.8625 -1.875   -0.0375 -0.825 -1.875   -0.0375 -0.825 -1.125   0 -0.8625 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.825 -1.875   0 -0.7875 -1.875   0 -0.7875 -1.125   -0.0375 -0.825 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.7875 -1.875   -0.0375 -0.75 -1.875   -0.0375 -0.75 -1.125   0 -0.7875 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.75 -1.875   0 -0.7125 -1.875   0 -0.7125 -1.125   -0.0375 -0.75 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.7125 -1.875   -0.0375 -0.675 -1.875   -0.0375 -0.675 -1.125   0 -0.7125 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.675 -1.875   0 -0.6375 -1.875   0 -0.6375 -1.125   -0.0375 -0.675 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.6375 -1.875   -0.0375 -0.6 -1.875   -0.0375 -0.6 -1.125   0 -0.6375 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.6 -1.875   0 -0.5625 -1.875   0 -0.5625 -1.125   -0.0375 -0.6 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.5625 -1.875   -0.0375 -0.525 -1.875   -0.0375 -0.525 -1.125   0 -0.5625 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.0375 -0.525 -1.875   0 -0.4875 -1.875   0 -0.4875 -1.125   -0.0375 -0.525 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 0 -0.4875 -1.875   -0.0375 -0.45 -1.875   -0.0375 -0.45 -1.125   0 -0.4875 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.825 -1.875   0 -0.8625 -1.875   -0.0375 -0.9 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.75 -1.875   0 -0.7875 -1.875   -0.0375 -0.825 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.675 -1.875   0 -0.7125 -1.875   -0.0375 -0.75 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.6 -1.875   0 -0.6375 -1.875   -0.0375 -0.675 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.525 -1.875   0 -0.5625 -1.875   -0.0375 -0.6 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.45 -1.875   0 -0.4875 -1.875   -0.0375 -0.525 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.9 -1.125   0 -0.8625 -1.125   -0.0375 -0.825 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.825 -1.125   0 -0.7875 -1.125   -0.0375 -0.75 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.75 -1.125   0 -0.7125 -1.125   -0.0375 -0.675 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.675 -1.125   0 -0.6375 -1.125   -0.0375 -0.6 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.6 -1.125   0 -0.5625 -1.125   -0.0375 -0.525 -1.125 LAYER guillotinefoot
+TRI ld_light_gray -0.0375 -0.525 -1.125   0 -0.4875 -1.125   -0.0375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.875   -0.375 -0.9 -1.8375   -0.375 -0.45 -1.8375   -0.3375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.8375   -0.3375 -0.9 -1.8   -0.3375 -0.45 -1.8   -0.375 -0.45 -1.8375 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.8   -0.375 -0.9 -1.7625   -0.375 -0.45 -1.7625   -0.3375 -0.45 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.7625   -0.3375 -0.9 -1.725   -0.3375 -0.45 -1.725   -0.375 -0.45 -1.7625 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.725   -0.375 -0.9 -1.6875   -0.375 -0.45 -1.6875   -0.3375 -0.45 -1.725 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.6875   -0.3375 -0.9 -1.65   -0.3375 -0.45 -1.65   -0.375 -0.45 -1.6875 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.65   -0.375 -0.9 -1.6125   -0.375 -0.45 -1.6125   -0.3375 -0.45 -1.65 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.6125   -0.3375 -0.9 -1.575   -0.3375 -0.45 -1.575   -0.375 -0.45 -1.6125 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.575   -0.375 -0.9 -1.5375   -0.375 -0.45 -1.5375   -0.3375 -0.45 -1.575 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.5375   -0.3375 -0.9 -1.5   -0.3375 -0.45 -1.5   -0.375 -0.45 -1.5375 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.5   -0.375 -0.9 -1.4625   -0.375 -0.45 -1.4625   -0.3375 -0.45 -1.5 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.4625   -0.3375 -0.9 -1.425   -0.3375 -0.45 -1.425   -0.375 -0.45 -1.4625 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.425   -0.375 -0.9 -1.3875   -0.375 -0.45 -1.3875   -0.3375 -0.45 -1.425 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.3875   -0.3375 -0.9 -1.35   -0.3375 -0.45 -1.35   -0.375 -0.45 -1.3875 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.35   -0.375 -0.9 -1.3125   -0.375 -0.45 -1.3125   -0.3375 -0.45 -1.35 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.3125   -0.3375 -0.9 -1.275   -0.3375 -0.45 -1.275   -0.375 -0.45 -1.3125 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.275   -0.375 -0.9 -1.2375   -0.375 -0.45 -1.2375   -0.3375 -0.45 -1.275 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.2375   -0.3375 -0.9 -1.2   -0.3375 -0.45 -1.2   -0.375 -0.45 -1.2375 LAYER guillotinefoot
+QUAD ld_light_gray -0.3375 -0.9 -1.2   -0.375 -0.9 -1.1625   -0.375 -0.45 -1.1625   -0.3375 -0.45 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray -0.375 -0.9 -1.1625   -0.3375 -0.9 -1.125   -0.3375 -0.45 -1.125   -0.375 -0.45 -1.1625 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.125   -0.375 -0.9 -1.1625   -0.3375 -0.9 -1.2 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.2   -0.375 -0.9 -1.2375   -0.3375 -0.9 -1.275 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.275   -0.375 -0.9 -1.3125   -0.3375 -0.9 -1.35 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.35   -0.375 -0.9 -1.3875   -0.3375 -0.9 -1.425 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.425   -0.375 -0.9 -1.4625   -0.3375 -0.9 -1.5 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.5   -0.375 -0.9 -1.5375   -0.3375 -0.9 -1.575 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.575   -0.375 -0.9 -1.6125   -0.3375 -0.9 -1.65 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.65   -0.375 -0.9 -1.6875   -0.3375 -0.9 -1.725 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.725   -0.375 -0.9 -1.7625   -0.3375 -0.9 -1.8 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.9 -1.8   -0.375 -0.9 -1.8375   -0.3375 -0.9 -1.875 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.875   -0.375 -0.45 -1.8375   -0.3375 -0.45 -1.8 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.8   -0.375 -0.45 -1.7625   -0.3375 -0.45 -1.725 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.725   -0.375 -0.45 -1.6875   -0.3375 -0.45 -1.65 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.65   -0.375 -0.45 -1.6125   -0.3375 -0.45 -1.575 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.575   -0.375 -0.45 -1.5375   -0.3375 -0.45 -1.5 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.5   -0.375 -0.45 -1.4625   -0.3375 -0.45 -1.425 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.425   -0.375 -0.45 -1.3875   -0.3375 -0.45 -1.35 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.35   -0.375 -0.45 -1.3125   -0.3375 -0.45 -1.275 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.275   -0.375 -0.45 -1.2375   -0.3375 -0.45 -1.2 LAYER guillotinefoot
+TRI ld_light_gray -0.3375 -0.45 -1.2   -0.375 -0.45 -1.1625   -0.3375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.8 -0.525 -1.8   1.8 -0.525 -1.2   1.575 -0.525 -1.2   1.575 -0.525 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray 1.8 -0.525 -1.8   1.8 -0.9 -1.8   1.8 -0.9 -1.2   1.8 -0.525 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray 1.575 -0.525 -1.8   1.575 -0.9 -1.8   1.8 -0.9 -1.8   1.8 -0.525 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray 1.575 -0.525 -1.2   1.575 -0.9 -1.2   1.575 -0.9 -1.8   1.575 -0.525 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray 1.8 -0.525 -1.2   1.8 -0.9 -1.2   1.575 -0.9 -1.2   1.575 -0.525 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.125   1.8 -0.9 -1.2   1.8 -0.9 -1.8   1.8375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.875   1.8 -0.9 -1.8   1.575 -0.9 -1.8   1.5375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.9 -1.875   1.575 -0.9 -1.8   1.575 -0.9 -1.2   1.5375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.9 -1.125   1.575 -0.9 -1.2   1.8 -0.9 -1.2   1.8375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.125   1.8375 -0.45 -1.125   1.5375 -0.45 -1.125   1.5375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.45 -1.875   1.8375 -0.9 -1.875   1.5375 -0.9 -1.875   1.5375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.45 -1.875   1.5375 -0.45 -1.875   1.5375 -0.45 -1.125   1.8375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.9 -1.125   1.5 -0.8625 -1.125   1.5 -0.8625 -1.875   1.5375 -0.9 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.8625 -1.125   1.5375 -0.825 -1.125   1.5375 -0.825 -1.875   1.5 -0.8625 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.825 -1.125   1.5 -0.7875 -1.125   1.5 -0.7875 -1.875   1.5375 -0.825 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.7875 -1.125   1.5375 -0.75 -1.125   1.5375 -0.75 -1.875   1.5 -0.7875 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.75 -1.125   1.5 -0.7125 -1.125   1.5 -0.7125 -1.875   1.5375 -0.75 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.7125 -1.125   1.5375 -0.675 -1.125   1.5375 -0.675 -1.875   1.5 -0.7125 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.675 -1.125   1.5 -0.6375 -1.125   1.5 -0.6375 -1.875   1.5375 -0.675 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.6375 -1.125   1.5375 -0.6 -1.125   1.5375 -0.6 -1.875   1.5 -0.6375 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.6 -1.125   1.5 -0.5625 -1.125   1.5 -0.5625 -1.875   1.5375 -0.6 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.5625 -1.125   1.5375 -0.525 -1.125   1.5375 -0.525 -1.875   1.5 -0.5625 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5375 -0.525 -1.125   1.5 -0.4875 -1.125   1.5 -0.4875 -1.875   1.5375 -0.525 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.5 -0.4875 -1.125   1.5375 -0.45 -1.125   1.5375 -0.45 -1.875   1.5 -0.4875 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.825 -1.125   1.5 -0.8625 -1.125   1.5375 -0.9 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.75 -1.125   1.5 -0.7875 -1.125   1.5375 -0.825 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.675 -1.125   1.5 -0.7125 -1.125   1.5375 -0.75 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.6 -1.125   1.5 -0.6375 -1.125   1.5375 -0.675 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.525 -1.125   1.5 -0.5625 -1.125   1.5375 -0.6 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.45 -1.125   1.5 -0.4875 -1.125   1.5375 -0.525 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.9 -1.875   1.5 -0.8625 -1.875   1.5375 -0.825 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.825 -1.875   1.5 -0.7875 -1.875   1.5375 -0.75 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.75 -1.875   1.5 -0.7125 -1.875   1.5375 -0.675 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.675 -1.875   1.5 -0.6375 -1.875   1.5375 -0.6 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.6 -1.875   1.5 -0.5625 -1.875   1.5375 -0.525 -1.875 LAYER guillotinefoot
+TRI ld_light_gray 1.5375 -0.525 -1.875   1.5 -0.4875 -1.875   1.5375 -0.45 -1.875 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.125   1.875 -0.9 -1.1625   1.875 -0.45 -1.1625   1.8375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.1625   1.8375 -0.9 -1.2   1.8375 -0.45 -1.2   1.875 -0.45 -1.1625 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.2   1.875 -0.9 -1.2375   1.875 -0.45 -1.2375   1.8375 -0.45 -1.2 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.2375   1.8375 -0.9 -1.275   1.8375 -0.45 -1.275   1.875 -0.45 -1.2375 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.275   1.875 -0.9 -1.3125   1.875 -0.45 -1.3125   1.8375 -0.45 -1.275 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.3125   1.8375 -0.9 -1.35   1.8375 -0.45 -1.35   1.875 -0.45 -1.3125 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.35   1.875 -0.9 -1.3875   1.875 -0.45 -1.3875   1.8375 -0.45 -1.35 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.3875   1.8375 -0.9 -1.425   1.8375 -0.45 -1.425   1.875 -0.45 -1.3875 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.425   1.875 -0.9 -1.4625   1.875 -0.45 -1.4625   1.8375 -0.45 -1.425 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.4625   1.8375 -0.9 -1.5   1.8375 -0.45 -1.5   1.875 -0.45 -1.4625 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.5   1.875 -0.9 -1.5375   1.875 -0.45 -1.5375   1.8375 -0.45 -1.5 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.5375   1.8375 -0.9 -1.575   1.8375 -0.45 -1.575   1.875 -0.45 -1.5375 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.575   1.875 -0.9 -1.6125   1.875 -0.45 -1.6125   1.8375 -0.45 -1.575 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.6125   1.8375 -0.9 -1.65   1.8375 -0.45 -1.65   1.875 -0.45 -1.6125 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.65   1.875 -0.9 -1.6875   1.875 -0.45 -1.6875   1.8375 -0.45 -1.65 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.6875   1.8375 -0.9 -1.725   1.8375 -0.45 -1.725   1.875 -0.45 -1.6875 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.725   1.875 -0.9 -1.7625   1.875 -0.45 -1.7625   1.8375 -0.45 -1.725 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.7625   1.8375 -0.9 -1.8   1.8375 -0.45 -1.8   1.875 -0.45 -1.7625 LAYER guillotinefoot
+QUAD ld_light_gray 1.8375 -0.9 -1.8   1.875 -0.9 -1.8375   1.875 -0.45 -1.8375   1.8375 -0.45 -1.8 LAYER guillotinefoot
+QUAD ld_light_gray 1.875 -0.9 -1.8375   1.8375 -0.9 -1.875   1.8375 -0.45 -1.875   1.875 -0.45 -1.8375 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.875   1.875 -0.9 -1.8375   1.8375 -0.9 -1.8 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.8   1.875 -0.9 -1.7625   1.8375 -0.9 -1.725 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.725   1.875 -0.9 -1.6875   1.8375 -0.9 -1.65 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.65   1.875 -0.9 -1.6125   1.8375 -0.9 -1.575 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.575   1.875 -0.9 -1.5375   1.8375 -0.9 -1.5 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.5   1.875 -0.9 -1.4625   1.8375 -0.9 -1.425 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.425   1.875 -0.9 -1.3875   1.8375 -0.9 -1.35 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.35   1.875 -0.9 -1.3125   1.8375 -0.9 -1.275 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.275   1.875 -0.9 -1.2375   1.8375 -0.9 -1.2 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.9 -1.2   1.875 -0.9 -1.1625   1.8375 -0.9 -1.125 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.125   1.875 -0.45 -1.1625   1.8375 -0.45 -1.2 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.2   1.875 -0.45 -1.2375   1.8375 -0.45 -1.275 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.275   1.875 -0.45 -1.3125   1.8375 -0.45 -1.35 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.35   1.875 -0.45 -1.3875   1.8375 -0.45 -1.425 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.425   1.875 -0.45 -1.4625   1.8375 -0.45 -1.5 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.5   1.875 -0.45 -1.5375   1.8375 -0.45 -1.575 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.575   1.875 -0.45 -1.6125   1.8375 -0.45 -1.65 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.65   1.875 -0.45 -1.6875   1.8375 -0.45 -1.725 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.725   1.875 -0.45 -1.7625   1.8375 -0.45 -1.8 LAYER guillotinefoot
+TRI ld_light_gray 1.8375 -0.45 -1.8   1.875 -0.45 -1.8375   1.8375 -0.45 -1.875 LAYER guillotinefoot
+TRI ld_dark_gray 0.0431 -0.5596 -0.6461   0.0431 -0.5625 -0.6461   0 -0.5625 -0.6375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.5596 -0.6461   0.0795 -0.5515 -0.6705   0.0795 -0.5625 -0.6705   0.0431 -0.5625 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.5515 -0.6705   0.1039 -0.5394 -0.7069   0.1039 -0.5625 -0.7069   0.0795 -0.5625 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.5394 -0.7069   0.1125 -0.525 -0.75   0.1125 -0.5625 -0.75   0.1039 -0.5625 -0.7069 LAYER guillotinefoot
+TRI ld_dark_gray -0.0431 -0.5596 -0.6461   0 -0.5625 -0.6375   -0.0431 -0.5625 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.5596 -0.6461   -0.0431 -0.5625 -0.6461   -0.0795 -0.5625 -0.6705   -0.0795 -0.5515 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.5515 -0.6705   -0.0795 -0.5625 -0.6705   -0.1039 -0.5625 -0.7069   -0.1039 -0.5394 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.5394 -0.7069   -0.1039 -0.5625 -0.7069   -0.1125 -0.5625 -0.75   -0.1125 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.5625 -0.7931   0.1125 -0.5625 -0.75   0.1125 -0.525 -0.75   0.1039 -0.525 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.5625 -0.8295   0.1039 -0.5625 -0.7931   0.1039 -0.525 -0.7931   0.0795 -0.525 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.5625 -0.8539   0.0795 -0.5625 -0.8295   0.0795 -0.525 -0.8295   0.0431 -0.525 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.5625 -0.8625   0.0431 -0.5625 -0.8539   0.0431 -0.525 -0.8539   0 -0.525 -0.8625 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.5625 -0.8539   0 -0.5625 -0.8625   0 -0.525 -0.8625   -0.0431 -0.525 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.5625 -0.8295   -0.0431 -0.5625 -0.8539   -0.0431 -0.525 -0.8539   -0.0795 -0.525 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.5625 -0.7931   -0.0795 -0.5625 -0.8295   -0.0795 -0.525 -0.8295   -0.1039 -0.525 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1125 -0.5625 -0.75   -0.1039 -0.5625 -0.7931   -0.1039 -0.525 -0.7931   -0.1125 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1125 -0.575 -0.75   0.1125 -0.5625 -0.75   0.1039 -0.5625 -0.7931   0.1039 -0.575 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.575 -0.7931   0.1039 -0.5625 -0.7931   0.0795 -0.5625 -0.8295   0.0795 -0.575 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.575 -0.8295   0.0795 -0.5625 -0.8295   0.0431 -0.5625 -0.8539   0.0431 -0.575 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.575 -0.8539   0.0431 -0.5625 -0.8539   0 -0.5625 -0.8625   0 -0.575 -0.8625 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.575 -0.8625   0 -0.5625 -0.8625   -0.0431 -0.5625 -0.8539   -0.0431 -0.575 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.575 -0.8539   -0.0431 -0.5625 -0.8539   -0.0795 -0.5625 -0.8295   -0.0795 -0.575 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.575 -0.8295   -0.0795 -0.5625 -0.8295   -0.1039 -0.5625 -0.7931   -0.1039 -0.575 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.575 -0.7931   -0.1039 -0.5625 -0.7931   -0.1125 -0.5625 -0.75   -0.1125 -0.575 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1125 -0.575 -0.75   -0.1125 -0.5625 -0.75   -0.1039 -0.5625 -0.7069   -0.1039 -0.575 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1039 -0.575 -0.7069   -0.1039 -0.5625 -0.7069   -0.0795 -0.5625 -0.6705   -0.0795 -0.575 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0795 -0.575 -0.6705   -0.0795 -0.5625 -0.6705   -0.0431 -0.5625 -0.6461   -0.0431 -0.575 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0431 -0.575 -0.6461   -0.0431 -0.5625 -0.6461   0 -0.5625 -0.6375   0 -0.575 -0.6375 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.575 -0.6375   0 -0.5625 -0.6375   0.0431 -0.5625 -0.6461   0.0431 -0.575 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0431 -0.575 -0.6461   0.0431 -0.5625 -0.6461   0.0795 -0.5625 -0.6705   0.0795 -0.575 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0795 -0.575 -0.6705   0.0795 -0.5625 -0.6705   0.1039 -0.5625 -0.7069   0.1039 -0.575 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1039 -0.575 -0.7069   0.1039 -0.5625 -0.7069   0.1125 -0.5625 -0.75   0.1125 -0.575 -0.75 LAYER guillotinefoot
+TRI ld_dark_gray 0.0574 -0.5712 -0.6114   0 -0.575 -0.6   0.0574 -0.575 -0.6114 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -0.5712 -0.6114   0.0574 -0.575 -0.6114   0.1061 -0.575 -0.6439   0.1061 -0.5604 -0.6439 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -0.5604 -0.6439   0.1061 -0.575 -0.6439   0.1386 -0.575 -0.6926   0.1386 -0.5441 -0.6926 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -0.5441 -0.6926   0.1386 -0.575 -0.6926   0.15 -0.575 -0.75   0.15 -0.525 -0.75 LAYER guillotinefoot
+TRI ld_dark_gray -0.0574 -0.5712 -0.6114   -0.0574 -0.575 -0.6114   0 -0.575 -0.6 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -0.5712 -0.6114   -0.1061 -0.5604 -0.6439   -0.1061 -0.575 -0.6439   -0.0574 -0.575 -0.6114 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -0.5604 -0.6439   -0.1386 -0.5441 -0.6926   -0.1386 -0.575 -0.6926   -0.1061 -0.575 -0.6439 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -0.5441 -0.6926   -0.15 -0.525 -0.75   -0.15 -0.575 -0.75   -0.1386 -0.575 -0.6926 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1386 -0.575 -0.8074   0.1386 -0.525 -0.8074   0.15 -0.525 -0.75   0.15 -0.575 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.1061 -0.575 -0.8561   0.1061 -0.525 -0.8561   0.1386 -0.525 -0.8074   0.1386 -0.575 -0.8074 LAYER guillotinefoot
+QUAD ld_dark_gray 0.0574 -0.575 -0.8886   0.0574 -0.525 -0.8886   0.1061 -0.525 -0.8561   0.1061 -0.575 -0.8561 LAYER guillotinefoot
+QUAD ld_dark_gray 0 -0.575 -0.9   0 -0.525 -0.9   0.0574 -0.525 -0.8886   0.0574 -0.575 -0.8886 LAYER guillotinefoot
+QUAD ld_dark_gray -0.0574 -0.575 -0.8886   -0.0574 -0.525 -0.8886   0 -0.525 -0.9   0 -0.575 -0.9 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1061 -0.575 -0.8561   -0.1061 -0.525 -0.8561   -0.0574 -0.525 -0.8886   -0.0574 -0.575 -0.8886 LAYER guillotinefoot
+QUAD ld_dark_gray -0.1386 -0.575 -0.8074   -0.1386 -0.525 -0.8074   -0.1061 -0.525 -0.8561   -0.1061 -0.575 -0.8561 LAYER guillotinefoot
+QUAD ld_dark_gray -0.15 -0.575 -0.75   -0.15 -0.525 -0.75   -0.1386 -0.525 -0.8074   -0.1386 -0.575 -0.8074 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -1.125   0.3 -0.9 -1.05   -0.3 -0.9 -1.05   -0.375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -1.125   -0.3 -0.9 -1.05   -0.3 -0.9 0.3   -0.375 -0.9 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 0.375   -0.3 -0.9 0.3   0.3 -0.9 0.3   0.375 -0.9 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 0.375   0.3 -0.9 0.3   0.3 -0.9 -1.05   0.375 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.45 -1.125   -0.375 -0.45 -1.125   -0.375 -0.45 -0.75   0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.45 -1.125   0.375 -0.9 -1.125   -0.375 -0.9 -1.125   -0.375 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.525 -1.05   0.3 -0.525 -0.75   -0.3 -0.525 -0.75   -0.3 -0.525 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.525 -1.05   -0.3 -0.525 -1.05   -0.3 -0.9 -1.05   0.3 -0.9 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 0.375   0.375 -0.9 0.375   0.375 -0.825 0.375   -0.375 -0.825 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.9 -1.125   0.375 -0.45 -1.125   0.375 -0.825 0.375   0.375 -0.9 0.375 LAYER guillotinefoot
+TRI ld_dark_gray 0.375 -0.45 -1.125   0.375 -0.45 -0.75   0.375 -0.825 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray -0.375 -0.9 -1.125   -0.375 -0.9 0.375   -0.375 -0.825 0.375   -0.375 -0.45 -1.125 LAYER guillotinefoot
+TRI ld_dark_gray -0.375 -0.45 -1.125   -0.375 -0.825 0.375   -0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.9 -1.05   0.3 -0.825 0.15   0.3 -0.525 -0.75   0.3 -0.525 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.825 0.15   0.3 -0.9 -1.05   0.3 -0.9 0.3   0.3 -0.825 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.525 -1.05   -0.3 -0.525 -0.75   -0.3 -0.825 0.15   -0.3 -0.9 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.825 0.3   -0.3 -0.9 0.3   -0.3 -0.9 -1.05   -0.3 -0.825 0.15 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.9 0.3   -0.3 -0.825 0.3   0.3 -0.825 0.3   0.3 -0.9 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray -0.3 -0.825 0.15   0.3 -0.825 0.15   0.3 -0.825 0.3   -0.3 -0.825 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray 0.3 -0.525 -0.75   0.3 -0.825 0.15   -0.3 -0.825 0.15   -0.3 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 0.375 -0.45 -0.75   -0.375 -0.45 -0.75   -0.375 -0.825 0.375   0.375 -0.825 0.375 LAYER guillotinefoot
+TRI ld_dark_gray 1.5431 -0.5596 -0.6461   1.5431 -0.5625 -0.6461   1.5 -0.5625 -0.6375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.5596 -0.6461   1.5795 -0.5515 -0.6705   1.5795 -0.5625 -0.6705   1.5431 -0.5625 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.5515 -0.6705   1.6039 -0.5394 -0.7069   1.6039 -0.5625 -0.7069   1.5795 -0.5625 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.5394 -0.7069   1.6125 -0.525 -0.75   1.6125 -0.5625 -0.75   1.6039 -0.5625 -0.7069 LAYER guillotinefoot
+TRI ld_dark_gray 1.4569 -0.5596 -0.6461   1.5 -0.5625 -0.6375   1.4569 -0.5625 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.5596 -0.6461   1.4569 -0.5625 -0.6461   1.4205 -0.5625 -0.6705   1.4205 -0.5515 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.5515 -0.6705   1.4205 -0.5625 -0.6705   1.3961 -0.5625 -0.7069   1.3961 -0.5394 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.5394 -0.7069   1.3961 -0.5625 -0.7069   1.3875 -0.5625 -0.75   1.3875 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.5625 -0.7931   1.6125 -0.5625 -0.75   1.6125 -0.525 -0.75   1.6039 -0.525 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.5625 -0.8295   1.6039 -0.5625 -0.7931   1.6039 -0.525 -0.7931   1.5795 -0.525 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.5625 -0.8539   1.5795 -0.5625 -0.8295   1.5795 -0.525 -0.8295   1.5431 -0.525 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.5625 -0.8625   1.5431 -0.5625 -0.8539   1.5431 -0.525 -0.8539   1.5 -0.525 -0.8625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.5625 -0.8539   1.5 -0.5625 -0.8625   1.5 -0.525 -0.8625   1.4569 -0.525 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.5625 -0.8295   1.4569 -0.5625 -0.8539   1.4569 -0.525 -0.8539   1.4205 -0.525 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.5625 -0.7931   1.4205 -0.5625 -0.8295   1.4205 -0.525 -0.8295   1.3961 -0.525 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3875 -0.5625 -0.75   1.3961 -0.5625 -0.7931   1.3961 -0.525 -0.7931   1.3875 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6125 -0.575 -0.75   1.6125 -0.5625 -0.75   1.6039 -0.5625 -0.7931   1.6039 -0.575 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.575 -0.7931   1.6039 -0.5625 -0.7931   1.5795 -0.5625 -0.8295   1.5795 -0.575 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.575 -0.8295   1.5795 -0.5625 -0.8295   1.5431 -0.5625 -0.8539   1.5431 -0.575 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.575 -0.8539   1.5431 -0.5625 -0.8539   1.5 -0.5625 -0.8625   1.5 -0.575 -0.8625 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.575 -0.8625   1.5 -0.5625 -0.8625   1.4569 -0.5625 -0.8539   1.4569 -0.575 -0.8539 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.575 -0.8539   1.4569 -0.5625 -0.8539   1.4205 -0.5625 -0.8295   1.4205 -0.575 -0.8295 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.575 -0.8295   1.4205 -0.5625 -0.8295   1.3961 -0.5625 -0.7931   1.3961 -0.575 -0.7931 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.575 -0.7931   1.3961 -0.5625 -0.7931   1.3875 -0.5625 -0.75   1.3875 -0.575 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3875 -0.575 -0.75   1.3875 -0.5625 -0.75   1.3961 -0.5625 -0.7069   1.3961 -0.575 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3961 -0.575 -0.7069   1.3961 -0.5625 -0.7069   1.4205 -0.5625 -0.6705   1.4205 -0.575 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4205 -0.575 -0.6705   1.4205 -0.5625 -0.6705   1.4569 -0.5625 -0.6461   1.4569 -0.575 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4569 -0.575 -0.6461   1.4569 -0.5625 -0.6461   1.5 -0.5625 -0.6375   1.5 -0.575 -0.6375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.575 -0.6375   1.5 -0.5625 -0.6375   1.5431 -0.5625 -0.6461   1.5431 -0.575 -0.6461 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5431 -0.575 -0.6461   1.5431 -0.5625 -0.6461   1.5795 -0.5625 -0.6705   1.5795 -0.575 -0.6705 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5795 -0.575 -0.6705   1.5795 -0.5625 -0.6705   1.6039 -0.5625 -0.7069   1.6039 -0.575 -0.7069 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6039 -0.575 -0.7069   1.6039 -0.5625 -0.7069   1.6125 -0.5625 -0.75   1.6125 -0.575 -0.75 LAYER guillotinefoot
+TRI ld_dark_gray 1.5574 -0.5712 -0.6114   1.5 -0.575 -0.6   1.5574 -0.575 -0.6114 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -0.5712 -0.6114   1.5574 -0.575 -0.6114   1.6061 -0.575 -0.6439   1.6061 -0.5604 -0.6439 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -0.5604 -0.6439   1.6061 -0.575 -0.6439   1.6386 -0.575 -0.6926   1.6386 -0.5441 -0.6926 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -0.5441 -0.6926   1.6386 -0.575 -0.6926   1.65 -0.575 -0.75   1.65 -0.525 -0.75 LAYER guillotinefoot
+TRI ld_dark_gray 1.4426 -0.5712 -0.6114   1.4426 -0.575 -0.6114   1.5 -0.575 -0.6 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -0.5712 -0.6114   1.3939 -0.5604 -0.6439   1.3939 -0.575 -0.6439   1.4426 -0.575 -0.6114 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -0.5604 -0.6439   1.3614 -0.5441 -0.6926   1.3614 -0.575 -0.6926   1.3939 -0.575 -0.6439 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -0.5441 -0.6926   1.35 -0.525 -0.75   1.35 -0.575 -0.75   1.3614 -0.575 -0.6926 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6386 -0.575 -0.8074   1.6386 -0.525 -0.8074   1.65 -0.525 -0.75   1.65 -0.575 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.6061 -0.575 -0.8561   1.6061 -0.525 -0.8561   1.6386 -0.525 -0.8074   1.6386 -0.575 -0.8074 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5574 -0.575 -0.8886   1.5574 -0.525 -0.8886   1.6061 -0.525 -0.8561   1.6061 -0.575 -0.8561 LAYER guillotinefoot
+QUAD ld_dark_gray 1.5 -0.575 -0.9   1.5 -0.525 -0.9   1.5574 -0.525 -0.8886   1.5574 -0.575 -0.8886 LAYER guillotinefoot
+QUAD ld_dark_gray 1.4426 -0.575 -0.8886   1.4426 -0.525 -0.8886   1.5 -0.525 -0.9   1.5 -0.575 -0.9 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3939 -0.575 -0.8561   1.3939 -0.525 -0.8561   1.4426 -0.525 -0.8886   1.4426 -0.575 -0.8886 LAYER guillotinefoot
+QUAD ld_dark_gray 1.3614 -0.575 -0.8074   1.3614 -0.525 -0.8074   1.3939 -0.525 -0.8561   1.3939 -0.575 -0.8561 LAYER guillotinefoot
+QUAD ld_dark_gray 1.35 -0.575 -0.75   1.35 -0.525 -0.75   1.3614 -0.525 -0.8074   1.3614 -0.575 -0.8074 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 -1.125   1.8 -0.9 -1.05   1.2 -0.9 -1.05   1.125 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -1.125   1.2 -0.9 -1.05   1.2 -0.9 0.3   1.125 -0.9 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 0.375   1.2 -0.9 0.3   1.8 -0.9 0.3   1.875 -0.9 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 0.375   1.8 -0.9 0.3   1.8 -0.9 -1.05   1.875 -0.9 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.45 -1.125   1.125 -0.45 -1.125   1.125 -0.45 -0.75   1.875 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.45 -1.125   1.875 -0.9 -1.125   1.125 -0.9 -1.125   1.125 -0.45 -1.125 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.525 -1.05   1.8 -0.525 -0.75   1.2 -0.525 -0.75   1.2 -0.525 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.525 -1.05   1.2 -0.525 -1.05   1.2 -0.9 -1.05   1.8 -0.9 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 0.375   1.875 -0.9 0.375   1.875 -0.825 0.375   1.125 -0.825 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.9 -1.125   1.875 -0.45 -1.125   1.875 -0.825 0.375   1.875 -0.9 0.375 LAYER guillotinefoot
+TRI ld_dark_gray 1.875 -0.45 -1.125   1.875 -0.45 -0.75   1.875 -0.825 0.375 LAYER guillotinefoot
+QUAD ld_dark_gray 1.125 -0.9 -1.125   1.125 -0.9 0.375   1.125 -0.825 0.375   1.125 -0.45 -1.125 LAYER guillotinefoot
+TRI ld_dark_gray 1.125 -0.45 -1.125   1.125 -0.825 0.375   1.125 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.9 -1.05   1.8 -0.825 0.15   1.8 -0.525 -0.75   1.8 -0.525 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.825 0.15   1.8 -0.9 -1.05   1.8 -0.9 0.3   1.8 -0.825 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.525 -1.05   1.2 -0.525 -0.75   1.2 -0.825 0.15   1.2 -0.9 -1.05 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.825 0.3   1.2 -0.9 0.3   1.2 -0.9 -1.05   1.2 -0.825 0.15 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.9 0.3   1.2 -0.825 0.3   1.8 -0.825 0.3   1.8 -0.9 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray 1.2 -0.825 0.15   1.8 -0.825 0.15   1.8 -0.825 0.3   1.2 -0.825 0.3 LAYER guillotinefoot
+QUAD ld_dark_gray 1.8 -0.525 -0.75   1.8 -0.825 0.15   1.2 -0.825 0.15   1.2 -0.525 -0.75 LAYER guillotinefoot
+QUAD ld_dark_gray 1.875 -0.45 -0.75   1.125 -0.45 -0.75   1.125 -0.825 0.375   1.875 -0.825 0.375 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.225 -1.9037   0.825 -0.225 -1.95   0.825 -0.225 -1.875 LAYER guillotinefoot
+TRI ld_black 0.803 -0.225 -1.928   0.825 -0.225 -1.95   0.8193 -0.225 -1.9037 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.225 -1.9443   0.825 -0.225 -1.95   0.803 -0.225 -1.928 LAYER guillotinefoot
+TRI ld_black 0.75 -0.225 -1.95   0.825 -0.225 -1.95   0.7787 -0.225 -1.9443 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.225 -1.9443   0.675 -0.225 -1.95   0.75 -0.225 -1.95 LAYER guillotinefoot
+TRI ld_black 0.697 -0.225 -1.928   0.675 -0.225 -1.95   0.7213 -0.225 -1.9443 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.225 -1.9037   0.675 -0.225 -1.95   0.697 -0.225 -1.928 LAYER guillotinefoot
+TRI ld_black 0.675 -0.225 -1.875   0.675 -0.225 -1.95   0.6807 -0.225 -1.9037 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.225 -1.8463   0.675 -0.225 -1.8   0.675 -0.225 -1.875 LAYER guillotinefoot
+TRI ld_black 0.697 -0.225 -1.822   0.675 -0.225 -1.8   0.6807 -0.225 -1.8463 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.225 -1.8057   0.675 -0.225 -1.8   0.697 -0.225 -1.822 LAYER guillotinefoot
+TRI ld_black 0.75 -0.225 -1.8   0.675 -0.225 -1.8   0.7213 -0.225 -1.8057 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.225 -1.8057   0.825 -0.225 -1.8   0.75 -0.225 -1.8 LAYER guillotinefoot
+TRI ld_black 0.803 -0.225 -1.822   0.825 -0.225 -1.8   0.7787 -0.225 -1.8057 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.225 -1.8463   0.825 -0.225 -1.8   0.803 -0.225 -1.822 LAYER guillotinefoot
+TRI ld_black 0.825 -0.225 -1.875   0.825 -0.225 -1.8   0.8193 -0.225 -1.8463 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.15 -1.9037   0.825 -0.15 -1.875   0.825 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.803 -0.15 -1.928   0.8193 -0.15 -1.9037   0.825 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.15 -1.9443   0.803 -0.15 -1.928   0.825 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.75 -0.15 -1.95   0.7787 -0.15 -1.9443   0.825 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.15 -1.9443   0.75 -0.15 -1.95   0.675 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.697 -0.15 -1.928   0.7213 -0.15 -1.9443   0.675 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.15 -1.9037   0.697 -0.15 -1.928   0.675 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.675 -0.15 -1.875   0.6807 -0.15 -1.9037   0.675 -0.15 -1.95 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.15 -1.8463   0.675 -0.15 -1.875   0.675 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.697 -0.15 -1.822   0.6807 -0.15 -1.8463   0.675 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.15 -1.8057   0.697 -0.15 -1.822   0.675 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.75 -0.15 -1.8   0.7213 -0.15 -1.8057   0.675 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.15 -1.8057   0.75 -0.15 -1.8   0.825 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.803 -0.15 -1.822   0.7787 -0.15 -1.8057   0.825 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.15 -1.8463   0.803 -0.15 -1.822   0.825 -0.15 -1.8 LAYER guillotinefoot
+TRI ld_black 0.825 -0.15 -1.875   0.8193 -0.15 -1.8463   0.825 -0.15 -1.8 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.225 -1.875   0.825 -0.15 -1.875   0.8193 -0.15 -1.9037   0.8193 -0.225 -1.9037 LAYER guillotinefoot
+QUAD ld_black 0.8193 -0.225 -1.9037   0.8193 -0.15 -1.9037   0.803 -0.15 -1.928   0.803 -0.225 -1.928 LAYER guillotinefoot
+QUAD ld_black 0.803 -0.225 -1.928   0.803 -0.15 -1.928   0.7787 -0.15 -1.9443   0.7787 -0.225 -1.9443 LAYER guillotinefoot
+QUAD ld_black 0.7787 -0.225 -1.9443   0.7787 -0.15 -1.9443   0.75 -0.15 -1.95   0.75 -0.225 -1.95 LAYER guillotinefoot
+QUAD ld_black 0.75 -0.225 -1.95   0.75 -0.15 -1.95   0.7213 -0.15 -1.9443   0.7213 -0.225 -1.9443 LAYER guillotinefoot
+QUAD ld_black 0.7213 -0.225 -1.9443   0.7213 -0.15 -1.9443   0.697 -0.15 -1.928   0.697 -0.225 -1.928 LAYER guillotinefoot
+QUAD ld_black 0.697 -0.225 -1.928   0.697 -0.15 -1.928   0.6807 -0.15 -1.9037   0.6807 -0.225 -1.9037 LAYER guillotinefoot
+QUAD ld_black 0.6807 -0.225 -1.9037   0.6807 -0.15 -1.9037   0.675 -0.15 -1.875   0.675 -0.225 -1.875 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.225 -1.875   0.675 -0.15 -1.875   0.6807 -0.15 -1.8463   0.6807 -0.225 -1.8463 LAYER guillotinefoot
+QUAD ld_black 0.6807 -0.225 -1.8463   0.6807 -0.15 -1.8463   0.697 -0.15 -1.822   0.697 -0.225 -1.822 LAYER guillotinefoot
+QUAD ld_black 0.697 -0.225 -1.822   0.697 -0.15 -1.822   0.7213 -0.15 -1.8057   0.7213 -0.225 -1.8057 LAYER guillotinefoot
+QUAD ld_black 0.7213 -0.225 -1.8057   0.7213 -0.15 -1.8057   0.75 -0.15 -1.8   0.75 -0.225 -1.8 LAYER guillotinefoot
+QUAD ld_black 0.75 -0.225 -1.8   0.75 -0.15 -1.8   0.7787 -0.15 -1.8057   0.7787 -0.225 -1.8057 LAYER guillotinefoot
+QUAD ld_black 0.7787 -0.225 -1.8057   0.7787 -0.15 -1.8057   0.803 -0.15 -1.822   0.803 -0.225 -1.822 LAYER guillotinefoot
+QUAD ld_black 0.803 -0.225 -1.822   0.803 -0.15 -1.822   0.8193 -0.15 -1.8463   0.8193 -0.225 -1.8463 LAYER guillotinefoot
+QUAD ld_black 0.8193 -0.225 -1.8463   0.8193 -0.15 -1.8463   0.825 -0.15 -1.875   0.825 -0.225 -1.875 LAYER guillotinefoot
+TRI ld_black 0.8906 -0.1875 -2.2875   0.8906 -0.1989 -2.3801   0.8906 -0.1875 -2.4375 LAYER guillotinefoot
+TRI ld_black 0.8906 -0.1875 -2.2875   0.8906 -0.2314 -2.3314   0.8906 -0.1989 -2.3801 LAYER guillotinefoot
+TRI ld_black 0.8906 -0.1875 -2.2875   0.8906 -0.2801 -2.2989   0.8906 -0.2314 -2.3314 LAYER guillotinefoot
+TRI ld_black 0.8344 -0.1875 -2.2875   0.8344 -0.1875 -2.4375   0.8344 -0.1989 -2.3801 LAYER guillotinefoot
+TRI ld_black 0.8344 -0.1875 -2.2875   0.8344 -0.1989 -2.3801   0.8344 -0.2314 -2.3314 LAYER guillotinefoot
+TRI ld_black 0.8344 -0.1875 -2.2875   0.8344 -0.2314 -2.3314   0.8344 -0.2801 -2.2989 LAYER guillotinefoot
+TRI ld_black 0.6656 -0.1875 -2.2875   0.6656 -0.1989 -2.3801   0.6656 -0.1875 -2.4375 LAYER guillotinefoot
+TRI ld_black 0.6656 -0.1875 -2.2875   0.6656 -0.2314 -2.3314   0.6656 -0.1989 -2.3801 LAYER guillotinefoot
+TRI ld_black 0.6656 -0.1875 -2.2875   0.6656 -0.2801 -2.2989   0.6656 -0.2314 -2.3314 LAYER guillotinefoot
+TRI ld_black 0.6094 -0.1875 -2.2875   0.6094 -0.1875 -2.4375   0.6094 -0.1989 -2.3801 LAYER guillotinefoot
+TRI ld_black 0.6094 -0.1875 -2.2875   0.6094 -0.1989 -2.3801   0.6094 -0.2314 -2.3314 LAYER guillotinefoot
+TRI ld_black 0.6094 -0.1875 -2.2875   0.6094 -0.2314 -2.3314   0.6094 -0.2801 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.45 -2.4375   0.9375 -0.45 -2.4375   0.9375 -0.4414 -2.4806   0.5625 -0.4414 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4414 -2.4806   0.9375 -0.4414 -2.4806   0.9375 -0.417 -2.517   0.5625 -0.417 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.417 -2.517   0.9375 -0.417 -2.517   0.9375 -0.3806 -2.5414   0.5625 -0.3806 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3806 -2.5414   0.9375 -0.3806 -2.5414   0.9375 -0.3375 -2.55   0.5625 -0.3375 -2.55 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.55   0.9375 -0.3375 -2.55   0.9375 -0.2944 -2.5414   0.5625 -0.2944 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2944 -2.5414   0.9375 -0.2944 -2.5414   0.9375 -0.258 -2.517   0.5625 -0.258 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.258 -2.517   0.9375 -0.258 -2.517   0.9375 -0.2336 -2.4806   0.5625 -0.2336 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2336 -2.4806   0.9375 -0.2336 -2.4806   0.9375 -0.225 -2.4375   0.5625 -0.225 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.225 -2.4375   0.9375 -0.225 -2.4375   0.9375 -0.2336 -2.3944   0.5625 -0.2336 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2336 -2.3944   0.9375 -0.2336 -2.3944   0.9375 -0.258 -2.358   0.5625 -0.258 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.258 -2.358   0.9375 -0.258 -2.358   0.9375 -0.2944 -2.3336   0.5625 -0.2944 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2944 -2.3336   0.9375 -0.2944 -2.3336   0.9375 -0.3375 -2.325   0.5625 -0.3375 -2.325 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.325   0.9375 -0.3375 -2.325   0.9375 -0.3806 -2.3336   0.5625 -0.3806 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3806 -2.3336   0.9375 -0.3806 -2.3336   0.9375 -0.417 -2.358   0.5625 -0.417 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.417 -2.358   0.9375 -0.417 -2.358   0.9375 -0.4414 -2.3944   0.5625 -0.4414 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4414 -2.3944   0.9375 -0.4414 -2.3944   0.9375 -0.45 -2.4375   0.5625 -0.45 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.1989 -2.4949   0.5625 -0.1875 -2.4375   0.9375 -0.1875 -2.4375   0.9375 -0.1989 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2314 -2.5436   0.5625 -0.1989 -2.4949   0.9375 -0.1989 -2.4949   0.9375 -0.2314 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2801 -2.5761   0.5625 -0.2314 -2.5436   0.9375 -0.2314 -2.5436   0.9375 -0.2801 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.5875   0.5625 -0.2801 -2.5761   0.9375 -0.2801 -2.5761   0.9375 -0.3375 -2.5875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3949 -2.5761   0.5625 -0.3375 -2.5875   0.9375 -0.3375 -2.5875   0.9375 -0.3949 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4436 -2.5436   0.5625 -0.3949 -2.5761   0.9375 -0.3949 -2.5761   0.9375 -0.4436 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4761 -2.4949   0.5625 -0.4436 -2.5436   0.9375 -0.4436 -2.5436   0.9375 -0.4761 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4875 -2.4375   0.5625 -0.4761 -2.4949   0.9375 -0.4761 -2.4949   0.9375 -0.4875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4761 -2.3801   0.5625 -0.4875 -2.4375   0.9375 -0.4875 -2.4375   0.9375 -0.4761 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4436 -2.3314   0.5625 -0.4761 -2.3801   0.9375 -0.4761 -2.3801   0.9375 -0.4436 -2.3314 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3949 -2.2989   0.5625 -0.4436 -2.3314   0.9375 -0.4436 -2.3314   0.9375 -0.3949 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.2875   0.5625 -0.3949 -2.2989   0.9375 -0.3949 -2.2989   0.9375 -0.3375 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.1989 -2.3801   0.8344 -0.1989 -2.3801   0.8344 -0.1875 -2.4375   0.6656 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.2314 -2.3314   0.8344 -0.2314 -2.3314   0.8344 -0.1989 -2.3801   0.6656 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.8906 -0.1989 -2.3801   0.9375 -0.1989 -2.3801   0.9375 -0.1875 -2.4375   0.8906 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.8906 -0.2314 -2.3314   0.9375 -0.2314 -2.3314   0.9375 -0.1989 -2.3801   0.8906 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.6094 -0.1989 -2.3801   0.6094 -0.1875 -2.4375   0.5625 -0.1875 -2.4375   0.5625 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.6094 -0.2314 -2.3314   0.6094 -0.1989 -2.3801   0.5625 -0.1989 -2.3801   0.5625 -0.2314 -2.3314 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.3 -2.2875   1.05 -0.2625 -2.2969   1.125 -0.2625 -2.2969   1.125 -0.3 -2.2875 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.2625 -2.2969   1.05 -0.3 -2.2875   0.9375 -0.3 -2.2875   0.9375 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.2344 -2.3175   1.05 -0.2344 -2.3175   1.05 -0.15 -2.3175   1.125 -0.15 -2.3175 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -2.2875   0.375 -0.2625 -2.2969   0.45 -0.2625 -2.2969   0.45 -0.3 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3 -2.2875   0.45 -0.3 -2.2875   0.45 -0.2625 -2.2969   0.5625 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.2625 -2.2969   0.375 -0.2344 -2.3175   0.45 -0.2344 -2.3175   0.45 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.2625 -2.2969   1.05 -0.2344 -2.3175   1.125 -0.2344 -2.3175   1.125 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.2344 -2.3175   0.375 -0.2344 -2.3175   0.375 -0.15 -2.3175   0.45 -0.15 -2.3175 LAYER guillotinefoot
+TRI ld_black 1.125 -0.2625 -2.2969   1.125 -0.2344 -2.3175   1.125 -0.15 -2.3175 LAYER guillotinefoot
+TRI ld_black 1.125 -0.3 -2.2875   1.125 -0.2625 -2.2969   1.125 -0.15 -2.3175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.15 -2.3175   0.45 -0.15 -2.25   0.45 -0.2625 -2.2969   0.45 -0.2344 -2.3175 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.2344 -2.3175   1.05 -0.2625 -2.2969   1.05 -0.15 -2.25   1.05 -0.15 -2.3175 LAYER guillotinefoot
+TRI ld_black 0.45 -0.2625 -2.25   0.45 -0.2625 -2.2969   0.45 -0.15 -2.25 LAYER guillotinefoot
+TRI ld_black 1.05 -0.15 -2.25   1.05 -0.2625 -2.2969   1.05 -0.2625 -2.25 LAYER guillotinefoot
+TRI ld_black 0.375 -0.15 -2.3175   0.375 -0.2344 -2.3175   0.375 -0.2625 -2.2969 LAYER guillotinefoot
+TRI ld_black 0.375 -0.3 -2.2875   0.375 -0.15 -2.3175   0.375 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 0.8906 -0.2625 -2.25   0.8906 -0.2801 -2.2989   0.8906 -0.1875 -2.2875   0.8906 -0.15 -2.25 LAYER guillotinefoot
+TRI ld_black 0.8906 -0.15 -2.25   0.8906 -0.1875 -2.2875   0.8906 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.8344 -0.15 -2.25   0.8344 -0.1875 -2.2875   0.8344 -0.2801 -2.2989   0.8344 -0.2625 -2.25 LAYER guillotinefoot
+TRI ld_black 0.8344 -0.15 -2.25   0.8344 -0.1875 -2.4375   0.8344 -0.1875 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.2625 -2.25   0.6656 -0.2801 -2.2989   0.6656 -0.1875 -2.2875   0.6656 -0.15 -2.25 LAYER guillotinefoot
+TRI ld_black 0.6656 -0.15 -2.25   0.6656 -0.1875 -2.2875   0.6656 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.6094 -0.15 -2.25   0.6094 -0.1875 -2.2875   0.6094 -0.2801 -2.2989   0.6094 -0.2625 -2.25 LAYER guillotinefoot
+TRI ld_black 0.6094 -0.15 -2.25   0.6094 -0.1875 -2.4375   0.6094 -0.1875 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.2875   0.9375 -0.3375 -2.2875   0.9375 -0.3 -2.2875   0.5625 -0.3 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.2625 -2.25   0.8344 -0.2625 -2.25   0.8344 -0.2625 -2.3109   0.6656 -0.2625 -2.3109 LAYER guillotinefoot
+QUAD ld_black 0.6094 -0.2625 -2.25   0.6094 -0.2625 -2.3109   0.5625 -0.2625 -2.3109   0.5625 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2625 -2.2969   0.9375 -0.2625 -2.3109   0.8906 -0.2625 -2.3109   0.8906 -0.2625 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2625 -2.2969   0.8906 -0.2625 -2.25   1.05 -0.2625 -2.25   1.05 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.2625 -2.2969   0.45 -0.2625 -2.25   0.6094 -0.2625 -2.25   0.5625 -0.2625 -2.2969 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -2.2875   1.05 -0.3 -2.175   0.45 -0.3 -2.175   0.375 -0.3 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -0.75   0.45 -0.3 -0.825   1.05 -0.3 -0.825   1.125 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -0.75   1.05 -0.3 -0.825   1.05 -0.3 -2.175   1.125 -0.3 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -2.2875   0.45 -0.3 -2.175   0.45 -0.3 -0.825   0.375 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.2906 -2.175   0.675 -0.225 -2.175   0.45 -0.225 -2.175   0.45 -0.3 -2.175 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.3 -2.175   1.05 -0.225 -2.175   0.825 -0.225 -2.175   0.825 -0.2906 -2.175 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.3 -2.175   0.825 -0.2906 -2.175   0.675 -0.2906 -2.175   0.45 -0.3 -2.175 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.225 -0.825   1.05 -0.3 -0.825   0.45 -0.3 -0.825   0.45 -0.225 -0.825 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.225 -0.825   0.45 -0.3 -0.825   0.45 -0.3 -2.175   0.45 -0.225 -2.175 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.3 -0.825   1.05 -0.225 -0.825   1.05 -0.225 -2.175   1.05 -0.3 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.225 -0.825   0.675 -0.225 -1.8   0.825 -0.225 -1.8   1.05 -0.225 -0.825 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.225 -1.95   0.675 -0.225 -1.9875   0.825 -0.225 -1.9875   0.825 -0.225 -1.95 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.225 -0.825   0.825 -0.225 -1.8   0.825 -0.225 -2.175   1.05 -0.225 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.225 -2.175   0.675 -0.225 -2.175   0.675 -0.225 -1.8   0.45 -0.225 -0.825 LAYER guillotinefoot
+QUAD ld_black 0.8906 -0.2625 -2.25   0.8906 -0.15 -2.25   1.05 -0.15 -2.25   1.05 -0.2625 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.15 -2.25   0.8344 -0.15 -2.25   0.8344 -0.2625 -2.25   0.6656 -0.2625 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.2625 -2.25   0.45 -0.15 -2.25   0.6094 -0.15 -2.25   0.6094 -0.2625 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.15 -0.75   0.375 -0.3 -0.75   1.125 -0.3 -0.75   1.125 -0.15 -0.75 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -2.2875   1.125 -0.15 -2.3175   1.125 -0.15 -0.75   1.125 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.15 -2.3175   0.375 -0.3 -2.2875   0.375 -0.3 -0.75   0.375 -0.15 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.8906 -0.1875 -2.4375   0.8344 -0.1875 -2.4375   0.8344 -0.15 -2.25   0.8906 -0.15 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.6656 -0.1875 -2.4375   0.6094 -0.1875 -2.4375   0.6094 -0.15 -2.25   0.6656 -0.15 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.15 -0.75   0.825 -0.15 -1.8   0.675 -0.15 -1.8   0.375 -0.15 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.2906 -2.175   0.825 -0.2906 -2.0018   0.675 -0.2906 -2.0018   0.675 -0.2906 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.225 -2.0018   0.825 -0.2906 -2.0018   0.825 -0.2906 -2.175   0.825 -0.225 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.225 -2.175   0.675 -0.2906 -2.175   0.675 -0.2906 -2.0018   0.675 -0.225 -2.0018 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2801 -2.2989   0.9375 -0.2625 -2.2969   0.9375 -0.3 -2.2875   0.9375 -0.3375 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3 -2.2875   0.5625 -0.2625 -2.2969   0.5625 -0.2801 -2.2989   0.5625 -0.3375 -2.2875 LAYER guillotinefoot
+TRI ld_black 0.5625 -0.2625 -2.2969   0.5625 -0.2625 -2.3109   0.5625 -0.2801 -2.2989 LAYER guillotinefoot
+TRI ld_black 0.9375 -0.2625 -2.3109   0.9375 -0.2625 -2.2969   0.9375 -0.2801 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.6094 -0.2625 -2.3109   0.6094 -0.2314 -2.3314   0.5625 -0.2314 -2.3314   0.5625 -0.2625 -2.3109 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2625 -2.3109   0.9375 -0.2314 -2.3314   0.8906 -0.2314 -2.3314   0.8906 -0.2625 -2.3109 LAYER guillotinefoot
+QUAD ld_black 0.8344 -0.2314 -2.3314   0.6656 -0.2314 -2.3314   0.6656 -0.2625 -2.3109   0.8344 -0.2625 -2.3109 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.15 -0.75   0.675 -0.15 -1.8   0.675 -0.15 -1.95   0.45 -0.15 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.15 -0.75   0.45 -0.15 -2.25   0.45 -0.15 -2.3175   0.375 -0.15 -2.3175 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.15 -1.95   0.825 -0.15 -1.8   1.125 -0.15 -0.75   1.05 -0.15 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.15 -2.3175   1.05 -0.15 -2.25   1.125 -0.15 -0.75   1.125 -0.15 -2.3175 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.15 -1.95   0.825 -0.15 -1.95   1.05 -0.15 -2.25   0.45 -0.15 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.2801 -2.5761   1.125 -0.2944 -2.5414   1.125 -0.3375 -2.55   1.125 -0.3375 -2.5875 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.2314 -2.5436   1.125 -0.258 -2.517   1.125 -0.2944 -2.5414   1.125 -0.2801 -2.5761 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.1989 -2.4949   1.125 -0.2336 -2.4806   1.125 -0.258 -2.517   1.125 -0.2314 -2.5436 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.1875 -2.4375   1.125 -0.225 -2.4375   1.125 -0.2336 -2.4806   1.125 -0.1989 -2.4949 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.1989 -2.3801   1.125 -0.2336 -2.3944   1.125 -0.225 -2.4375   1.125 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.2314 -2.3314   1.125 -0.258 -2.358   1.125 -0.2336 -2.3944   1.125 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.2801 -2.2989   1.125 -0.2944 -2.3336   1.125 -0.258 -2.358   1.125 -0.2314 -2.3314 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3375 -2.2875   1.125 -0.3375 -2.325   1.125 -0.2944 -2.3336   1.125 -0.2801 -2.2989 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3949 -2.2989   1.125 -0.3806 -2.3336   1.125 -0.3375 -2.325   1.125 -0.3375 -2.2875 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.4436 -2.3314   1.125 -0.417 -2.358   1.125 -0.3806 -2.3336   1.125 -0.3949 -2.2989 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.4761 -2.3801   1.125 -0.4414 -2.3944   1.125 -0.417 -2.358   1.125 -0.4436 -2.3314 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.4875 -2.4375   1.125 -0.45 -2.4375   1.125 -0.4414 -2.3944   1.125 -0.4761 -2.3801 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.4761 -2.4949   1.125 -0.4414 -2.4806   1.125 -0.45 -2.4375   1.125 -0.4875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.4436 -2.5436   1.125 -0.417 -2.517   1.125 -0.4414 -2.4806   1.125 -0.4761 -2.4949 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3949 -2.5761   1.125 -0.3806 -2.5414   1.125 -0.417 -2.517   1.125 -0.4436 -2.5436 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3375 -2.5875   1.125 -0.3375 -2.55   1.125 -0.3806 -2.5414   1.125 -0.3949 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.2801 -2.5761   0.375 -0.3375 -2.5875   0.375 -0.3375 -2.55   0.375 -0.2944 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.2314 -2.5436   0.375 -0.2801 -2.5761   0.375 -0.2944 -2.5414   0.375 -0.258 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.1989 -2.4949   0.375 -0.2314 -2.5436   0.375 -0.258 -2.517   0.375 -0.2336 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.1875 -2.4375   0.375 -0.1989 -2.4949   0.375 -0.2336 -2.4806   0.375 -0.225 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.1989 -2.3801   0.375 -0.1875 -2.4375   0.375 -0.225 -2.4375   0.375 -0.2336 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.2314 -2.3314   0.375 -0.1989 -2.3801   0.375 -0.2336 -2.3944   0.375 -0.258 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.2801 -2.2989   0.375 -0.2314 -2.3314   0.375 -0.258 -2.358   0.375 -0.2944 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3375 -2.2875   0.375 -0.2801 -2.2989   0.375 -0.2944 -2.3336   0.375 -0.3375 -2.325 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3949 -2.2989   0.375 -0.3375 -2.2875   0.375 -0.3375 -2.325   0.375 -0.3806 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.4436 -2.3314   0.375 -0.3949 -2.2989   0.375 -0.3806 -2.3336   0.375 -0.417 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.4761 -2.3801   0.375 -0.4436 -2.3314   0.375 -0.417 -2.358   0.375 -0.4414 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.4875 -2.4375   0.375 -0.4761 -2.3801   0.375 -0.4414 -2.3944   0.375 -0.45 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.4761 -2.4949   0.375 -0.4875 -2.4375   0.375 -0.45 -2.4375   0.375 -0.4414 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.4436 -2.5436   0.375 -0.4761 -2.4949   0.375 -0.4414 -2.4806   0.375 -0.417 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3949 -2.5761   0.375 -0.4436 -2.5436   0.375 -0.417 -2.517   0.375 -0.3806 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3375 -2.5875   0.375 -0.3949 -2.5761   0.375 -0.3806 -2.5414   0.375 -0.3375 -2.55 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -2.25   1.125 -0.45 -2.3411   1.125 -0.3 -2.2949   1.125 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.45 -2.3411   0.9375 -0.45 -2.25   0.9375 -0.3 -2.25   0.9375 -0.3 -2.2949 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.45 -2.25   0.5625 -0.45 -2.3411   0.5625 -0.3 -2.2949   0.5625 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.45 -2.3411   0.375 -0.45 -2.25   0.375 -0.3 -2.25   0.375 -0.3 -2.2949 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -2.3411   1.125 -0.45 -2.25   0.9375 -0.45 -2.25   0.9375 -0.45 -2.3411 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.45 -2.25   0.375 -0.45 -2.3411   0.5625 -0.45 -2.3411   0.5625 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -2.25   1.125 -0.3 -2.2949   0.9375 -0.3 -2.2949   0.9375 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3 -2.25   0.5625 -0.3 -2.2949   0.375 -0.3 -2.2949   0.375 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.45 -2.4375   1.125 -0.45 -2.4375   1.125 -0.4414 -2.4806   0.9375 -0.4414 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4414 -2.4806   1.125 -0.4414 -2.4806   1.125 -0.417 -2.517   0.9375 -0.417 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.417 -2.517   1.125 -0.417 -2.517   1.125 -0.3806 -2.5414   0.9375 -0.3806 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3806 -2.5414   1.125 -0.3806 -2.5414   1.125 -0.3375 -2.55   0.9375 -0.3375 -2.55 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3375 -2.55   1.125 -0.3375 -2.55   1.125 -0.2944 -2.5414   0.9375 -0.2944 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2944 -2.5414   1.125 -0.2944 -2.5414   1.125 -0.258 -2.517   0.9375 -0.258 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.258 -2.517   1.125 -0.258 -2.517   1.125 -0.2336 -2.4806   0.9375 -0.2336 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2336 -2.4806   1.125 -0.2336 -2.4806   1.125 -0.225 -2.4375   0.9375 -0.225 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.225 -2.4375   1.125 -0.225 -2.4375   1.125 -0.2336 -2.3944   0.9375 -0.2336 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2336 -2.3944   1.125 -0.2336 -2.3944   1.125 -0.258 -2.358   0.9375 -0.258 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.258 -2.358   1.125 -0.258 -2.358   1.125 -0.2944 -2.3336   0.9375 -0.2944 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2944 -2.3336   1.125 -0.2944 -2.3336   1.125 -0.3375 -2.325   0.9375 -0.3375 -2.325 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3375 -2.325   1.125 -0.3375 -2.325   1.125 -0.3806 -2.3336   0.9375 -0.3806 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3806 -2.3336   1.125 -0.3806 -2.3336   1.125 -0.417 -2.358   0.9375 -0.417 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.417 -2.358   1.125 -0.417 -2.358   1.125 -0.4414 -2.3944   0.9375 -0.4414 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4414 -2.3944   1.125 -0.4414 -2.3944   1.125 -0.45 -2.4375   0.9375 -0.45 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.45 -2.4375   0.5625 -0.4414 -2.4806   0.375 -0.4414 -2.4806   0.375 -0.45 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4414 -2.4806   0.5625 -0.417 -2.517   0.375 -0.417 -2.517   0.375 -0.4414 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.417 -2.517   0.5625 -0.3806 -2.5414   0.375 -0.3806 -2.5414   0.375 -0.417 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3806 -2.5414   0.5625 -0.3375 -2.55   0.375 -0.3375 -2.55   0.375 -0.3806 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.55   0.5625 -0.2944 -2.5414   0.375 -0.2944 -2.5414   0.375 -0.3375 -2.55 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2944 -2.5414   0.5625 -0.258 -2.517   0.375 -0.258 -2.517   0.375 -0.2944 -2.5414 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.258 -2.517   0.5625 -0.2336 -2.4806   0.375 -0.2336 -2.4806   0.375 -0.258 -2.517 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2336 -2.4806   0.5625 -0.225 -2.4375   0.375 -0.225 -2.4375   0.375 -0.2336 -2.4806 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.225 -2.4375   0.5625 -0.2336 -2.3944   0.375 -0.2336 -2.3944   0.375 -0.225 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2336 -2.3944   0.5625 -0.258 -2.358   0.375 -0.258 -2.358   0.375 -0.2336 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.258 -2.358   0.5625 -0.2944 -2.3336   0.375 -0.2944 -2.3336   0.375 -0.258 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2944 -2.3336   0.5625 -0.3375 -2.325   0.375 -0.3375 -2.325   0.375 -0.2944 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.325   0.5625 -0.3806 -2.3336   0.375 -0.3806 -2.3336   0.375 -0.3375 -2.325 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3806 -2.3336   0.5625 -0.417 -2.358   0.375 -0.417 -2.358   0.375 -0.3806 -2.3336 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.417 -2.358   0.5625 -0.4414 -2.3944   0.375 -0.4414 -2.3944   0.375 -0.417 -2.358 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4414 -2.3944   0.5625 -0.45 -2.4375   0.375 -0.45 -2.4375   0.375 -0.4414 -2.3944 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4875 -2.4375   0.9375 -0.4761 -2.4949   1.125 -0.4761 -2.4949   1.125 -0.4875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4761 -2.4949   0.9375 -0.4436 -2.5436   1.125 -0.4436 -2.5436   1.125 -0.4761 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4436 -2.5436   0.9375 -0.3949 -2.5761   1.125 -0.3949 -2.5761   1.125 -0.4436 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3949 -2.5761   0.9375 -0.3375 -2.5875   1.125 -0.3375 -2.5875   1.125 -0.3949 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3375 -2.5875   0.9375 -0.2801 -2.5761   1.125 -0.2801 -2.5761   1.125 -0.3375 -2.5875 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2801 -2.5761   0.9375 -0.2314 -2.5436   1.125 -0.2314 -2.5436   1.125 -0.2801 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2314 -2.5436   0.9375 -0.1989 -2.4949   1.125 -0.1989 -2.4949   1.125 -0.2314 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.1989 -2.4949   0.9375 -0.1875 -2.4375   1.125 -0.1875 -2.4375   1.125 -0.1989 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.1875 -2.4375   0.9375 -0.1989 -2.3801   1.125 -0.1989 -2.3801   1.125 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.1989 -2.3801   0.9375 -0.2314 -2.3314   1.125 -0.2314 -2.3314   1.125 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2314 -2.3314   0.9375 -0.2801 -2.2989   1.125 -0.2801 -2.2989   1.125 -0.2314 -2.3314 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.2801 -2.2989   0.9375 -0.3375 -2.2875   1.125 -0.3375 -2.2875   1.125 -0.2801 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3375 -2.2875   0.9375 -0.3949 -2.2989   1.125 -0.3949 -2.2989   1.125 -0.3375 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.3949 -2.2989   0.9375 -0.4436 -2.3314   1.125 -0.4436 -2.3314   1.125 -0.3949 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4436 -2.3314   0.9375 -0.4761 -2.3801   1.125 -0.4761 -2.3801   1.125 -0.4436 -2.3314 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.4761 -2.3801   0.9375 -0.4875 -2.4375   1.125 -0.4875 -2.4375   1.125 -0.4761 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4875 -2.4375   0.375 -0.4875 -2.4375   0.375 -0.4761 -2.4949   0.5625 -0.4761 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4761 -2.4949   0.375 -0.4761 -2.4949   0.375 -0.4436 -2.5436   0.5625 -0.4436 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4436 -2.5436   0.375 -0.4436 -2.5436   0.375 -0.3949 -2.5761   0.5625 -0.3949 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3949 -2.5761   0.375 -0.3949 -2.5761   0.375 -0.3375 -2.5875   0.5625 -0.3375 -2.5875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.5875   0.375 -0.3375 -2.5875   0.375 -0.2801 -2.5761   0.5625 -0.2801 -2.5761 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2801 -2.5761   0.375 -0.2801 -2.5761   0.375 -0.2314 -2.5436   0.5625 -0.2314 -2.5436 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2314 -2.5436   0.375 -0.2314 -2.5436   0.375 -0.1989 -2.4949   0.5625 -0.1989 -2.4949 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.1989 -2.4949   0.375 -0.1989 -2.4949   0.375 -0.1875 -2.4375   0.5625 -0.1875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.1875 -2.4375   0.375 -0.1875 -2.4375   0.375 -0.1989 -2.3801   0.5625 -0.1989 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.1989 -2.3801   0.375 -0.1989 -2.3801   0.375 -0.2314 -2.3314   0.5625 -0.2314 -2.3314 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2314 -2.3314   0.375 -0.2314 -2.3314   0.375 -0.2801 -2.2989   0.5625 -0.2801 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.2801 -2.2989   0.375 -0.2801 -2.2989   0.375 -0.3375 -2.2875   0.5625 -0.3375 -2.2875 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3375 -2.2875   0.375 -0.3375 -2.2875   0.375 -0.3949 -2.2989   0.5625 -0.3949 -2.2989 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.3949 -2.2989   0.375 -0.3949 -2.2989   0.375 -0.4436 -2.3314   0.5625 -0.4436 -2.3314 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4436 -2.3314   0.375 -0.4436 -2.3314   0.375 -0.4761 -2.3801   0.5625 -0.4761 -2.3801 LAYER guillotinefoot
+QUAD ld_black 0.5625 -0.4761 -2.3801   0.375 -0.4761 -2.3801   0.375 -0.4875 -2.4375   0.5625 -0.4875 -2.4375 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -2.25   1.05 -0.45 -2.175   0.45 -0.45 -2.175   0.375 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.45 -0.75   0.45 -0.45 -0.825   1.05 -0.45 -0.825   1.125 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -0.75   1.05 -0.45 -0.825   1.05 -0.45 -2.175   1.125 -0.45 -2.25 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.45 -2.25   0.45 -0.45 -2.175   0.45 -0.45 -0.825   0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.45 -2.175   1.05 -0.45 -2.175   1.05 -0.375 -2.175   0.45 -0.375 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.45 -0.825   0.45 -0.45 -2.175   0.45 -0.375 -2.175   0.45 -0.375 -0.825 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.45 -0.825   0.45 -0.45 -0.825   0.45 -0.375 -0.825   1.05 -0.375 -0.825 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.45 -2.175   1.05 -0.45 -0.825   1.05 -0.375 -0.825   1.05 -0.375 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.375 -0.825   0.675 -0.375 -1.8   0.825 -0.375 -1.8   1.05 -0.375 -0.825 LAYER guillotinefoot
+QUAD ld_black 1.05 -0.375 -0.825   0.825 -0.375 -1.8   0.825 -0.375 -1.95   1.05 -0.375 -2.175 LAYER guillotinefoot
+QUAD ld_black 0.45 -0.375 -2.175   0.675 -0.375 -1.95   0.675 -0.375 -1.8   0.45 -0.375 -0.825 LAYER guillotinefoot
+QUAD ld_black 0.9375 -0.45 -2.25   0.5625 -0.45 -2.25   0.5625 -0.3 -2.25   0.9375 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -0.75   1.125 -0.3 -0.75   0.375 -0.3 -0.75   0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.45 -2.25   1.125 -0.3 -2.25   1.125 -0.3 -0.75   1.125 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -2.25   0.375 -0.45 -2.25   0.375 -0.45 -0.75   0.375 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -2.25   0.675 -0.3 -1.95   0.825 -0.3 -1.95   1.125 -0.3 -2.25 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -0.75   0.825 -0.3 -1.8   0.675 -0.3 -1.8   0.375 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 1.125 -0.3 -2.25   0.825 -0.3 -1.95   0.825 -0.3 -1.8   1.125 -0.3 -0.75 LAYER guillotinefoot
+QUAD ld_black 0.375 -0.3 -0.75   0.675 -0.3 -1.8   0.675 -0.3 -1.95   0.375 -0.3 -2.25 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.375 -1.9037   0.825 -0.375 -1.95   0.825 -0.375 -1.875 LAYER guillotinefoot
+TRI ld_black 0.803 -0.375 -1.928   0.825 -0.375 -1.95   0.8193 -0.375 -1.9037 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.375 -1.9443   0.825 -0.375 -1.95   0.803 -0.375 -1.928 LAYER guillotinefoot
+TRI ld_black 0.75 -0.375 -1.95   0.825 -0.375 -1.95   0.7787 -0.375 -1.9443 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.375 -1.9443   0.675 -0.375 -1.95   0.75 -0.375 -1.95 LAYER guillotinefoot
+TRI ld_black 0.697 -0.375 -1.928   0.675 -0.375 -1.95   0.7213 -0.375 -1.9443 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.375 -1.9037   0.675 -0.375 -1.95   0.697 -0.375 -1.928 LAYER guillotinefoot
+TRI ld_black 0.675 -0.375 -1.875   0.675 -0.375 -1.95   0.6807 -0.375 -1.9037 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.375 -1.8463   0.675 -0.375 -1.8   0.675 -0.375 -1.875 LAYER guillotinefoot
+TRI ld_black 0.697 -0.375 -1.822   0.675 -0.375 -1.8   0.6807 -0.375 -1.8463 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.375 -1.8057   0.675 -0.375 -1.8   0.697 -0.375 -1.822 LAYER guillotinefoot
+TRI ld_black 0.75 -0.375 -1.8   0.675 -0.375 -1.8   0.7213 -0.375 -1.8057 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.375 -1.8057   0.825 -0.375 -1.8   0.75 -0.375 -1.8 LAYER guillotinefoot
+TRI ld_black 0.803 -0.375 -1.822   0.825 -0.375 -1.8   0.7787 -0.375 -1.8057 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.375 -1.8463   0.825 -0.375 -1.8   0.803 -0.375 -1.822 LAYER guillotinefoot
+TRI ld_black 0.825 -0.375 -1.875   0.825 -0.375 -1.8   0.8193 -0.375 -1.8463 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.3 -1.9037   0.825 -0.3 -1.875   0.825 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.803 -0.3 -1.928   0.8193 -0.3 -1.9037   0.825 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.3 -1.9443   0.803 -0.3 -1.928   0.825 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.75 -0.3 -1.95   0.7787 -0.3 -1.9443   0.825 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.3 -1.9443   0.75 -0.3 -1.95   0.675 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.697 -0.3 -1.928   0.7213 -0.3 -1.9443   0.675 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.3 -1.9037   0.697 -0.3 -1.928   0.675 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.675 -0.3 -1.875   0.6807 -0.3 -1.9037   0.675 -0.3 -1.95 LAYER guillotinefoot
+TRI ld_black 0.6807 -0.3 -1.8463   0.675 -0.3 -1.875   0.675 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.697 -0.3 -1.822   0.6807 -0.3 -1.8463   0.675 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.7213 -0.3 -1.8057   0.697 -0.3 -1.822   0.675 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.75 -0.3 -1.8   0.7213 -0.3 -1.8057   0.675 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.7787 -0.3 -1.8057   0.75 -0.3 -1.8   0.825 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.803 -0.3 -1.822   0.7787 -0.3 -1.8057   0.825 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.8193 -0.3 -1.8463   0.803 -0.3 -1.822   0.825 -0.3 -1.8 LAYER guillotinefoot
+TRI ld_black 0.825 -0.3 -1.875   0.8193 -0.3 -1.8463   0.825 -0.3 -1.8 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.375 -1.875   0.825 -0.3 -1.875   0.8193 -0.3 -1.9037   0.8193 -0.375 -1.9037 LAYER guillotinefoot
+QUAD ld_black 0.8193 -0.375 -1.9037   0.8193 -0.3 -1.9037   0.803 -0.3 -1.928   0.803 -0.375 -1.928 LAYER guillotinefoot
+QUAD ld_black 0.803 -0.375 -1.928   0.803 -0.3 -1.928   0.7787 -0.3 -1.9443   0.7787 -0.375 -1.9443 LAYER guillotinefoot
+QUAD ld_black 0.7787 -0.375 -1.9443   0.7787 -0.3 -1.9443   0.75 -0.3 -1.95   0.75 -0.375 -1.95 LAYER guillotinefoot
+QUAD ld_black 0.75 -0.375 -1.95   0.75 -0.3 -1.95   0.7213 -0.3 -1.9443   0.7213 -0.375 -1.9443 LAYER guillotinefoot
+QUAD ld_black 0.7213 -0.375 -1.9443   0.7213 -0.3 -1.9443   0.697 -0.3 -1.928   0.697 -0.375 -1.928 LAYER guillotinefoot
+QUAD ld_black 0.697 -0.375 -1.928   0.697 -0.3 -1.928   0.6807 -0.3 -1.9037   0.6807 -0.375 -1.9037 LAYER guillotinefoot
+QUAD ld_black 0.6807 -0.375 -1.9037   0.6807 -0.3 -1.9037   0.675 -0.3 -1.875   0.675 -0.375 -1.875 LAYER guillotinefoot
+QUAD ld_black 0.675 -0.375 -1.875   0.675 -0.3 -1.875   0.6807 -0.3 -1.8463   0.6807 -0.375 -1.8463 LAYER guillotinefoot
+QUAD ld_black 0.6807 -0.375 -1.8463   0.6807 -0.3 -1.8463   0.697 -0.3 -1.822   0.697 -0.375 -1.822 LAYER guillotinefoot
+QUAD ld_black 0.697 -0.375 -1.822   0.697 -0.3 -1.822   0.7213 -0.3 -1.8057   0.7213 -0.375 -1.8057 LAYER guillotinefoot
+QUAD ld_black 0.7213 -0.375 -1.8057   0.7213 -0.3 -1.8057   0.75 -0.3 -1.8   0.75 -0.375 -1.8 LAYER guillotinefoot
+QUAD ld_black 0.75 -0.375 -1.8   0.75 -0.3 -1.8   0.7787 -0.3 -1.8057   0.7787 -0.375 -1.8057 LAYER guillotinefoot
+QUAD ld_black 0.7787 -0.375 -1.8057   0.7787 -0.3 -1.8057   0.803 -0.3 -1.822   0.803 -0.375 -1.822 LAYER guillotinefoot
+QUAD ld_black 0.803 -0.375 -1.822   0.803 -0.3 -1.822   0.8193 -0.3 -1.8463   0.8193 -0.375 -1.8463 LAYER guillotinefoot
+QUAD ld_black 0.8193 -0.375 -1.8463   0.8193 -0.3 -1.8463   0.825 -0.3 -1.875   0.825 -0.375 -1.875 LAYER guillotinefoot
+QUAD ld_black 0.825 -0.375 -1.95   0.675 -0.375 -1.95   0.45 -0.375 -2.175   1.05 -0.375 -2.175 LAYER guillotinefoot
+QUAD ld_light_gray 1.125 -0.45 -0.75   1.05 -0.45 -0.675   0.45 -0.45 -0.675   0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_light_gray 0.375 -0.45 -0.75   0.45 -0.45 -0.675   0.45 -0.45 -0.45   0.375 -0.45 -0.375 LAYER guillotinefoot
+QUAD ld_light_gray 0.375 -0.45 -0.375   0.45 -0.45 -0.45   1.05 -0.45 -0.45   1.125 -0.45 -0.375 LAYER guillotinefoot
+QUAD ld_light_gray 1.125 -0.45 -0.375   1.05 -0.45 -0.45   1.05 -0.45 -0.675   1.125 -0.45 -0.75 LAYER guillotinefoot
+TRI ld_light_gray 1.125 -0.375 -0.75   0.375 -0.375 -0.75   0.75 0 -0.75 LAYER guillotinefoot
+TRI ld_light_gray 1.125 -0.375 -0.375   0.75 0 -0.75   0.375 -0.375 -0.375 LAYER guillotinefoot
+QUAD ld_light_gray 1.05 -0.375 -0.45   0.45 -0.375 -0.45   0.675 -0.15 -0.675   0.825 -0.15 -0.675 LAYER guillotinefoot
+QUAD ld_light_gray 1.05 -0.375 -0.675   0.825 -0.15 -0.675   0.675 -0.15 -0.675   0.45 -0.375 -0.675 LAYER guillotinefoot
+QUAD ld_light_gray 0.375 -0.375 -0.75   1.125 -0.375 -0.75   1.125 -0.45 -0.75   0.375 -0.45 -0.75 LAYER guillotinefoot
+QUAD ld_light_gray 0.375 -0.375 -0.375   0.375 -0.375 -0.75   0.375 -0.45 -0.75   0.375 -0.45 -0.375 LAYER guillotinefoot
+QUAD ld_light_gray 1.125 -0.375 -0.375   0.375 -0.375 -0.375   0.375 -0.45 -0.375   1.125 -0.45 -0.375 LAYER guillotinefoot
+QUAD ld_light_gray 1.125 -0.375 -0.75   1.125 -0.375 -0.375   1.125 -0.45 -0.375   1.125 -0.45 -0.75 LAYER guillotinefoot
+TRI ld_light_gray 1.125 -0.375 -0.75   0.75 0 -0.75   1.125 -0.375 -0.375 LAYER guillotinefoot
+TRI ld_light_gray 0.375 -0.375 -0.75   0.375 -0.375 -0.375   0.75 0 -0.75 LAYER guillotinefoot
+QUAD ld_light_gray 0.45 -0.375 -0.675   0.45 -0.45 -0.675   1.05 -0.45 -0.675   1.05 -0.375 -0.675 LAYER guillotinefoot
+QUAD ld_light_gray 0.45 -0.375 -0.45   0.45 -0.45 -0.45   0.45 -0.45 -0.675   0.45 -0.375 -0.675 LAYER guillotinefoot
+QUAD ld_light_gray 1.05 -0.375 -0.45   1.05 -0.45 -0.45   0.45 -0.45 -0.45   0.45 -0.375 -0.45 LAYER guillotinefoot
+QUAD ld_light_gray 1.05 -0.375 -0.675   1.05 -0.45 -0.675   1.05 -0.45 -0.45   1.05 -0.375 -0.45 LAYER guillotinefoot
+TRI ld_light_gray 1.05 -0.375 -0.675   1.05 -0.375 -0.45   0.825 -0.15 -0.675 LAYER guillotinefoot
+TRI ld_light_gray 0.45 -0.375 -0.675   0.675 -0.15 -0.675   0.45 -0.375 -0.45 LAYER guillotinefoot
+TRI ld_light_gray 0.8076 -0.2885 -0.5365   0.7969 -0.2906 -0.5344   0.8076 -0.2906 -0.5365 LAYER guillotinefoot
+QUAD ld_light_gray 0.8076 -0.2885 -0.5365   0.8076 -0.2906 -0.5365   0.8168 -0.2906 -0.5426   0.8168 -0.2824 -0.5426 LAYER guillotinefoot
+QUAD ld_light_gray 0.8168 -0.2824 -0.5426   0.8168 -0.2906 -0.5426   0.8229 -0.2906 -0.5517   0.8229 -0.2733 -0.5517 LAYER guillotinefoot
+QUAD ld_light_gray 0.8229 -0.2733 -0.5517   0.8229 -0.2906 -0.5517   0.825 -0.2906 -0.5625   0.825 -0.2625 -0.5625 LAYER guillotinefoot
+QUAD ld_light_gray 0.825 -0.2625 -0.5625   0.825 -0.2906 -0.5625   0.8229 -0.2906 -0.5733   0.8229 -0.2517 -0.5733 LAYER guillotinefoot
+QUAD ld_light_gray 0.8229 -0.2517 -0.5733   0.8229 -0.2906 -0.5733   0.8168 -0.2906 -0.5824   0.8168 -0.2426 -0.5824 LAYER guillotinefoot
+QUAD ld_light_gray 0.8168 -0.2426 -0.5824   0.8168 -0.2906 -0.5824   0.8076 -0.2906 -0.5885   0.8076 -0.2365 -0.5885 LAYER guillotinefoot
+QUAD ld_light_gray 0.8076 -0.2365 -0.5885   0.8076 -0.2906 -0.5885   0.7969 -0.2906 -0.5906   0.7969 -0.2344 -0.5906 LAYER guillotinefoot
+TRI ld_light_gray 0.6924 -0.2885 -0.5365   0.6924 -0.2906 -0.5365   0.7031 -0.2906 -0.5344 LAYER guillotinefoot
+QUAD ld_light_gray 0.6924 -0.2885 -0.5365   0.6832 -0.2824 -0.5426   0.6832 -0.2906 -0.5426   0.6924 -0.2906 -0.5365 LAYER guillotinefoot
+QUAD ld_light_gray 0.6832 -0.2824 -0.5426   0.6771 -0.2733 -0.5517   0.6771 -0.2906 -0.5517   0.6832 -0.2906 -0.5426 LAYER guillotinefoot
+QUAD ld_light_gray 0.6771 -0.2733 -0.5517   0.675 -0.2625 -0.5625   0.675 -0.2906 -0.5625   0.6771 -0.2906 -0.5517 LAYER guillotinefoot
+QUAD ld_light_gray 0.675 -0.2625 -0.5625   0.6771 -0.2517 -0.5733   0.6771 -0.2906 -0.5733   0.675 -0.2906 -0.5625 LAYER guillotinefoot
+QUAD ld_light_gray 0.6771 -0.2517 -0.5733   0.6832 -0.2426 -0.5824   0.6832 -0.2906 -0.5824   0.6771 -0.2906 -0.5733 LAYER guillotinefoot
+QUAD ld_light_gray 0.6832 -0.2426 -0.5824   0.6924 -0.2365 -0.5885   0.6924 -0.2906 -0.5885   0.6832 -0.2906 -0.5824 LAYER guillotinefoot
+QUAD ld_light_gray 0.6924 -0.2365 -0.5885   0.7031 -0.2344 -0.5906   0.7031 -0.2906 -0.5906   0.6924 -0.2906 -0.5885 LAYER guillotinefoot
+QUAD ld_light_gray 0.6924 -0.2906 -0.5365   0.6924 -0.45 -0.5365   0.7031 -0.45 -0.5344   0.7031 -0.2906 -0.5344 LAYER guillotinefoot
+QUAD ld_light_gray 0.6832 -0.2906 -0.5426   0.6832 -0.45 -0.5426   0.6924 -0.45 -0.5365   0.6924 -0.2906 -0.5365 LAYER guillotinefoot
+QUAD ld_light_gray 0.6771 -0.2906 -0.5517   0.6771 -0.45 -0.5517   0.6832 -0.45 -0.5426   0.6832 -0.2906 -0.5426 LAYER guillotinefoot
+QUAD ld_light_gray 0.675 -0.2906 -0.5625   0.675 -0.45 -0.5625   0.6771 -0.45 -0.5517   0.6771 -0.2906 -0.5517 LAYER guillotinefoot
+QUAD ld_light_gray 0.6771 -0.2906 -0.5733   0.6771 -0.45 -0.5733   0.675 -0.45 -0.5625   0.675 -0.2906 -0.5625 LAYER guillotinefoot
+QUAD ld_light_gray 0.6832 -0.2906 -0.5824   0.6832 -0.45 -0.5824   0.6771 -0.45 -0.5733   0.6771 -0.2906 -0.5733 LAYER guillotinefoot
+QUAD ld_light_gray 0.6924 -0.2906 -0.5885   0.6924 -0.45 -0.5885   0.6832 -0.45 -0.5824   0.6832 -0.2906 -0.5824 LAYER guillotinefoot
+QUAD ld_light_gray 0.7031 -0.2906 -0.5906   0.7031 -0.45 -0.5906   0.6924 -0.45 -0.5885   0.6924 -0.2906 -0.5885 LAYER guillotinefoot
+QUAD ld_light_gray 0.6924 -0.45 -0.5365   0.6924 -0.45 -0.5885   0.7031 -0.45 -0.5906   0.7031 -0.45 -0.5344 LAYER guillotinefoot
+QUAD ld_light_gray 0.6832 -0.45 -0.5426   0.6832 -0.45 -0.5824   0.6924 -0.45 -0.5885   0.6924 -0.45 -0.5365 LAYER guillotinefoot
+QUAD ld_light_gray 0.6771 -0.45 -0.5517   0.6771 -0.45 -0.5733   0.6832 -0.45 -0.5824   0.6832 -0.45 -0.5426 LAYER guillotinefoot
+TRI ld_light_gray 0.675 -0.45 -0.5625   0.6771 -0.45 -0.5733   0.6771 -0.45 -0.5517 LAYER guillotinefoot
+QUAD ld_light_gray 0.8076 -0.2906 -0.5885   0.8076 -0.45 -0.5885   0.7969 -0.45 -0.5906   0.7969 -0.2906 -0.5906 LAYER guillotinefoot
+QUAD ld_light_gray 0.8168 -0.2906 -0.5824   0.8168 -0.45 -0.5824   0.8076 -0.45 -0.5885   0.8076 -0.2906 -0.5885 LAYER guillotinefoot
+QUAD ld_light_gray 0.8229 -0.2906 -0.5733   0.8229 -0.45 -0.5733   0.8168 -0.45 -0.5824   0.8168 -0.2906 -0.5824 LAYER guillotinefoot
+QUAD ld_light_gray 0.825 -0.2906 -0.5625   0.825 -0.45 -0.5625   0.8229 -0.45 -0.5733   0.8229 -0.2906 -0.5733 LAYER guillotinefoot
+QUAD ld_light_gray 0.8229 -0.2906 -0.5517   0.8229 -0.45 -0.5517   0.825 -0.45 -0.5625   0.825 -0.2906 -0.5625 LAYER guillotinefoot
+QUAD ld_light_gray 0.8168 -0.2906 -0.5426   0.8168 -0.45 -0.5426   0.8229 -0.45 -0.5517   0.8229 -0.2906 -0.5517 LAYER guillotinefoot
+QUAD ld_light_gray 0.8076 -0.2906 -0.5365   0.8076 -0.45 -0.5365   0.8168 -0.45 -0.5426   0.8168 -0.2906 -0.5426 LAYER guillotinefoot
+QUAD ld_light_gray 0.7969 -0.2906 -0.5344   0.7969 -0.45 -0.5344   0.8076 -0.45 -0.5365   0.8076 -0.2906 -0.5365 LAYER guillotinefoot
+QUAD ld_light_gray 0.8076 -0.45 -0.5885   0.8076 -0.45 -0.5365   0.7969 -0.45 -0.5344   0.7969 -0.45 -0.5906 LAYER guillotinefoot
+QUAD ld_light_gray 0.8168 -0.45 -0.5824   0.8168 -0.45 -0.5426   0.8076 -0.45 -0.5365   0.8076 -0.45 -0.5885 LAYER guillotinefoot
+QUAD ld_light_gray 0.8229 -0.45 -0.5733   0.8229 -0.45 -0.5517   0.8168 -0.45 -0.5426   0.8168 -0.45 -0.5824 LAYER guillotinefoot
+TRI ld_light_gray 0.825 -0.45 -0.5625   0.8229 -0.45 -0.5517   0.8229 -0.45 -0.5733 LAYER guillotinefoot
+QUAD ld_light_gray 0.7688 -0.3563 -0.4688   0.7313 -0.3563 -0.4688   0.7313 -0.3563 -0.675   0.7688 -0.3563 -0.675 LAYER guillotinefoot
+TRI ld_light_gray 0.7688 -0.15 -0.675   0.7688 -0.3563 -0.4688   0.7688 -0.3563 -0.675 LAYER guillotinefoot
+TRI ld_light_gray 0.7313 -0.3563 -0.4688   0.7313 -0.15 -0.675   0.7313 -0.3563 -0.675 LAYER guillotinefoot
+QUAD ld_light_gray 0.7031 -0.45 -0.5906   0.7969 -0.45 -0.5906   0.7969 -0.45 -0.5344   0.7031 -0.45 -0.5344 LAYER guillotinefoot
+QUAD ld_light_gray 0.7969 -0.2344 -0.5906   0.7969 -0.45 -0.5906   0.7031 -0.45 -0.5906   0.7031 -0.2344 -0.5906 LAYER guillotinefoot
+QUAD ld_light_gray 0.7031 -0.45 -0.5344   0.7969 -0.45 -0.5344   0.7969 -0.2906 -0.5344   0.7031 -0.2906 -0.5344 LAYER guillotinefoot
+

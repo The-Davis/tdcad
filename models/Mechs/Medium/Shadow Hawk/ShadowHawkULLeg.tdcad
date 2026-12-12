@@ -1,0 +1,1258 @@
+﻿# Imported from LDraw: ShadowHawkULLeg.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_22 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER shadowhawkllleg
+LAYER shadowhawkulleg
+
+# --- Preserved External Sub-Model References (1) ---
+REF ShadowHawkLLLeg.tdcad POS 0 0.45 2.25 LAYER shadowhawkllleg
+
+# --- Sub-model / Layer: shadowhawkulleg (10 joined blocks, 1232 detail faces) ---
+BOX ld_color_22 POS 0.1875 -0.075 0.375 SIZE 1.125 0.45 1.5 LAYER shadowhawkulleg
+BOX ld_light_gray POS 0 -0.075 -0.75 SIZE 0.75 0.15 0.75 LAYER shadowhawkulleg
+BOX ld_light_gray POS 0 0.3 -0.9375 SIZE 0.75 0.3 0.375 LAYER shadowhawkulleg
+BOX ld_black POS 0.1875 0.375 0 SIZE 1.125 0.45 1.5 LAYER shadowhawkulleg
+BOX ld_color_22 POS -0.1875 0.675 0.1875 SIZE 0.375 0.15 2.625 LAYER shadowhawkulleg
+BOX ld_color_22 POS 0.375 0.675 0.375 SIZE 0.75 0.15 2.25 LAYER shadowhawkulleg
+BOX ld_color_22 POS 0.1875 0.825 0.375 SIZE 1.125 0.15 2.25 LAYER shadowhawkulleg
+BOX ld_color_22 POS 0.375 0.975 0.375 SIZE 0.75 0.15 2.25 LAYER shadowhawkulleg
+BOX ld_color_22 POS -0.1875 0.975 0.75 SIZE 0.375 0.15 1.5 LAYER shadowhawkulleg
+BOX ld_light_gray POS -0.1875 0.975 -0.75 SIZE 0.375 0.15 0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 -0.3 -0.75   -0.3 -0.3 -0.675   -0.3 -0.3 -0.45   -0.375 -0.3 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 -0.3 -0.375   -0.3 -0.3 -0.45   0.3 -0.3 -0.45   0.375 -0.3 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 -0.3 -0.375   0.3 -0.3 -0.45   0.3 -0.3 -1.05   0.375 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 -0.3 -1.125   0.3 -0.3 -1.05   0.075 -0.3 -1.05   0 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.3 -1.125   0.075 -0.3 -1.05   0.075 -0.3 -0.675   0 -0.3 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.3 -0.75   0.075 -0.3 -0.675   -0.3 -0.3 -0.675   -0.375 -0.3 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 -0.225 -1.05   0.3 -0.225 -0.45   0.075 -0.225 -0.675   0.075 -0.225 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.225 -0.675   0.075 -0.225 -0.675   0.3 -0.225 -0.45   -0.3 -0.225 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.15 -1.125   0 -0.15 -0.75   0.375 -0.15 -0.375   0.375 -0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.15 -0.75   -0.375 -0.15 -0.75   -0.375 -0.15 -0.375   0.375 -0.15 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.3 -1.125   0 -0.15 -1.125   0.375 -0.15 -1.125   0.375 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 -0.3 -0.75   -0.375 -0.3 -0.375   -0.375 -0.15 -0.375   -0.375 -0.15 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 -0.3 -0.375   0.375 -0.15 -0.375   -0.375 -0.15 -0.375   -0.375 -0.3 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 -0.3 -0.375   0.375 -0.3 -1.125   0.375 -0.15 -1.125   0.375 -0.15 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.3 -0.675   0.075 -0.3 -0.675   0.075 -0.225 -0.675   -0.3 -0.225 -0.675 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.3 -0.675   -0.3 -0.225 -0.675   -0.3 -0.225 -0.45   -0.3 -0.3 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.075 -0.3 -1.05   0.3 -0.3 -1.05   0.3 -0.225 -1.05   0.075 -0.225 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.075 -0.3 -1.05   0.075 -0.225 -1.05   0.075 -0.225 -0.675   0.075 -0.3 -0.675 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 -0.3 -0.45   -0.3 -0.3 -0.45   -0.3 -0.225 -0.45   0.3 -0.225 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 -0.3 -0.45   0.3 -0.225 -0.45   0.3 -0.225 -1.05   0.3 -0.3 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 -0.3 -0.825   -0.075 -0.3 -1.05   0 -0.3 -1.125   0 -0.3 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.3 -0.825   -0.075 -0.3 -0.825   0 -0.3 -0.75   -0.375 -0.3 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.3 -1.05   -0.3 -0.3 -0.825   -0.375 -0.3 -0.75   -0.375 -0.3 -1.125 LAYER shadowhawkulleg
+TRI ld_light_gray 0 -0.3 -1.125   -0.075 -0.3 -1.05   -0.0984 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.3 -1.05   -0.2766 -0.3 -1.125   -0.0984 -0.3 -1.125   -0.075 -0.3 -1.05 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2766 -0.3 -1.125   -0.3 -0.3 -1.05   -0.375 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.225 -1.05   -0.075 -0.225 -1.05   -0.075 -0.225 -0.825   -0.3 -0.225 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.225 -1.05   -0.3 -0.3 -1.05   -0.075 -0.3 -1.05   -0.075 -0.225 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 -0.225 -0.825   -0.3 -0.3 -0.825   -0.3 -0.3 -1.05   -0.3 -0.225 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 -0.225 -0.825   -0.075 -0.3 -0.825   -0.3 -0.3 -0.825   -0.3 -0.225 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 -0.225 -1.05   -0.075 -0.3 -1.05   -0.075 -0.3 -0.825   -0.075 -0.225 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 -0.15 -0.75   -0.375 -0.15 -1.125   -0.375 -0.3 -1.125   -0.375 -0.3 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray 0 -0.15 -0.75   0 -0.15 -1.125   -0.0984 -0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 -0.15 -0.75   -0.0984 -0.15 -1.125   -0.2766 -0.15 -1.125   -0.375 -0.15 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray -0.375 -0.15 -0.75   -0.2766 -0.15 -1.125   -0.375 -0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.15 -1.125   0 -0.15 -1.125   0 -0.3 -1.125   -0.0984 -0.3 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.3 -1.1813   -0.0984 -0.3 -1.125   -0.2766 -0.3 -1.125   -0.2766 -0.3 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.15 -1.1813   -0.0984 -0.15 -1.125   -0.0984 -0.3 -1.125   -0.0984 -0.3 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 -0.15 -1.1813   -0.2766 -0.15 -1.125   -0.0984 -0.15 -1.125   -0.0984 -0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 -0.3 -1.1813   -0.2766 -0.3 -1.125   -0.2766 -0.15 -1.125   -0.2766 -0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.15 -1.1813   -0.0984 -0.3 -1.1813   -0.0863 -0.3 -1.2094   -0.0863 -0.15 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0863 -0.15 -1.2094   -0.0863 -0.3 -1.2094   -0.0656 -0.3 -1.2375   -0.0656 -0.15 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 -0.15 -1.2375   -0.0656 -0.3 -1.2375   -0.0525 -0.3 -1.2656   -0.0525 -0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0525 -0.15 -1.2656   -0.0525 -0.3 -1.2656   -0.0453 -0.3 -1.2938   -0.0453 -0.15 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0453 -0.15 -1.3875   -0.0453 -0.15 -1.2938   -0.0453 -0.3 -1.2938   -0.0453 -0.3 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.15 -1.3875   -0.0453 -0.15 -1.3875   -0.0453 -0.3 -1.3875   -0.1182 -0.3 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.15 -1.3412   -0.1182 -0.15 -1.3875   -0.1182 -0.3 -1.3875   -0.1182 -0.3 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.15 -1.3412   -0.1182 -0.3 -1.3412   -0.1125 -0.3 -1.3125   -0.1125 -0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 -0.15 -1.2375   -0.0984 -0.15 -1.1813   -0.0863 -0.15 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 -0.15 -1.2375   -0.0863 -0.15 -1.2094   -0.0656 -0.15 -1.2375   -0.0525 -0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 -0.15 -1.3125   -0.1125 -0.15 -1.2375   -0.0525 -0.15 -1.2656   -0.0453 -0.15 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.15 -1.3412   -0.1125 -0.15 -1.3125   -0.0453 -0.15 -1.2938   -0.0453 -0.15 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 -0.15 -1.3875   -0.1182 -0.15 -1.3875   -0.1182 -0.15 -1.3412 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 -0.3 -1.2375   -0.0863 -0.3 -1.2094   -0.0984 -0.3 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 -0.3 -1.2375   -0.0863 -0.3 -1.2094   -0.1125 -0.3 -1.2375   -0.0525 -0.3 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 -0.3 -1.3125   -0.0453 -0.3 -1.2938   -0.0525 -0.3 -1.2656   -0.1125 -0.3 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.3 -1.3412   -0.0453 -0.3 -1.3875   -0.0453 -0.3 -1.2938   -0.1125 -0.3 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 -0.3 -1.3875   -0.1182 -0.3 -1.3412   -0.1182 -0.3 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 -0.3 -1.1813   -0.2766 -0.15 -1.1813   -0.2888 -0.15 -1.2094   -0.2888 -0.3 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2888 -0.3 -1.2094   -0.2888 -0.15 -1.2094   -0.3094 -0.15 -1.2375   -0.3094 -0.3 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 -0.3 -1.2375   -0.3094 -0.15 -1.2375   -0.3225 -0.15 -1.2656   -0.3225 -0.3 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3225 -0.3 -1.2656   -0.3225 -0.15 -1.2656   -0.3297 -0.15 -1.2938   -0.3297 -0.3 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3297 -0.3 -1.3875   -0.3297 -0.3 -1.2938   -0.3297 -0.15 -1.2938   -0.3297 -0.15 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.3 -1.3875   -0.3297 -0.3 -1.3875   -0.3297 -0.15 -1.3875   -0.2568 -0.15 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.3 -1.3412   -0.2568 -0.3 -1.3875   -0.2568 -0.15 -1.3875   -0.2568 -0.15 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.3 -1.3412   -0.2568 -0.15 -1.3412   -0.2625 -0.15 -1.3125   -0.2625 -0.3 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 -0.15 -1.2375   -0.2888 -0.15 -1.2094   -0.2766 -0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 -0.15 -1.2375   -0.2888 -0.15 -1.2094   -0.2625 -0.15 -1.2375   -0.3225 -0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 -0.15 -1.3125   -0.3297 -0.15 -1.2938   -0.3225 -0.15 -1.2656   -0.2625 -0.15 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.15 -1.3412   -0.3297 -0.15 -1.3875   -0.3297 -0.15 -1.2938   -0.2625 -0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 -0.15 -1.3875   -0.2568 -0.15 -1.3412   -0.2568 -0.15 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 -0.3 -1.2375   -0.2766 -0.3 -1.1813   -0.2888 -0.3 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 -0.3 -1.2375   -0.2888 -0.3 -1.2094   -0.3094 -0.3 -1.2375   -0.3225 -0.3 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 -0.3 -1.3125   -0.2625 -0.3 -1.2375   -0.3225 -0.3 -1.2656   -0.3297 -0.3 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.3 -1.3412   -0.2625 -0.3 -1.3125   -0.3297 -0.3 -1.2938   -0.3297 -0.3 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 -0.3 -1.3875   -0.2568 -0.3 -1.3875   -0.2568 -0.3 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 -0.3 -1.2838   -0.1182 -0.15 -1.2838   -0.1125 -0.15 -1.3125   -0.1125 -0.3 -1.3125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1345 -0.3 -1.2595   -0.1345 -0.15 -1.2595   -0.1182 -0.15 -1.2838   -0.1182 -0.3 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1588 -0.3 -1.2432   -0.1588 -0.15 -1.2432   -0.1345 -0.15 -1.2595   -0.1345 -0.3 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1875 -0.3 -1.2375   -0.1875 -0.15 -1.2375   -0.1588 -0.15 -1.2432   -0.1588 -0.3 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2162 -0.3 -1.2432   -0.2162 -0.15 -1.2432   -0.1875 -0.15 -1.2375   -0.1875 -0.3 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2405 -0.3 -1.2595   -0.2405 -0.15 -1.2595   -0.2162 -0.15 -1.2432   -0.2162 -0.3 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 -0.3 -1.2838   -0.2568 -0.15 -1.2838   -0.2405 -0.15 -1.2595   -0.2405 -0.3 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 -0.3 -1.3125   -0.2625 -0.15 -1.3125   -0.2568 -0.15 -1.2838   -0.2568 -0.3 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 -0.15 -1.2838   -0.1125 -0.15 -1.2375   -0.1125 -0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 -0.15 -1.2595   -0.1125 -0.15 -1.2375   -0.1182 -0.15 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 -0.15 -1.2432   -0.1125 -0.15 -1.2375   -0.1345 -0.15 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 -0.15 -1.2375   -0.1125 -0.15 -1.2375   -0.1588 -0.15 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 -0.15 -1.2432   -0.2625 -0.15 -1.2375   -0.1875 -0.15 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 -0.15 -1.2595   -0.2625 -0.15 -1.2375   -0.2162 -0.15 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 -0.15 -1.2838   -0.2625 -0.15 -1.2375   -0.2405 -0.15 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 -0.15 -1.3125   -0.2625 -0.15 -1.2375   -0.2568 -0.15 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 -0.3 -1.2838   -0.2625 -0.3 -1.2375   -0.2625 -0.3 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 -0.3 -1.2595   -0.2625 -0.3 -1.2375   -0.2568 -0.3 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 -0.3 -1.2432   -0.2625 -0.3 -1.2375   -0.2405 -0.3 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 -0.3 -1.2375   -0.2625 -0.3 -1.2375   -0.2162 -0.3 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 -0.3 -1.2432   -0.1125 -0.3 -1.2375   -0.1875 -0.3 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 -0.3 -1.2595   -0.1125 -0.3 -1.2375   -0.1588 -0.3 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 -0.3 -1.2838   -0.1125 -0.3 -1.2375   -0.1345 -0.3 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 -0.3 -1.3125   -0.1125 -0.3 -1.2375   -0.1182 -0.3 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.15 -1.1813   -0.1125 -0.15 -1.2375   -0.2625 -0.15 -1.2375   -0.2766 -0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 -0.3 -1.1813   -0.2766 -0.3 -1.1813   -0.2625 -0.3 -1.2375   -0.1125 -0.3 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 -0.3 -1.125   -0.375 -0.3 -1.125   -0.375 -0.15 -1.125   -0.2766 -0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0 -0.825   -0.075 0 -1.05   0 0 -1.125   0 0 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0 -0.825   -0.075 0 -0.825   0 0 -0.75   -0.375 0 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0 -1.05   -0.3 0 -0.825   -0.375 0 -0.75   -0.375 0 -1.125 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0 -1.125   -0.075 0 -1.05   -0.0984 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0 -1.05   -0.2766 0 -1.125   -0.0984 0 -1.125   -0.075 0 -1.05 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2766 0 -1.125   -0.3 0 -1.05   -0.375 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.075 -1.05   -0.075 0.075 -1.05   -0.075 0.075 -0.825   -0.3 0.075 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.075 -1.05   -0.3 0 -1.05   -0.075 0 -1.05   -0.075 0.075 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.075 -0.825   -0.3 0 -0.825   -0.3 0 -1.05   -0.3 0.075 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.075 -0.825   -0.075 0 -0.825   -0.3 0 -0.825   -0.3 0.075 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.075 -1.05   -0.075 0 -1.05   -0.075 0 -0.825   -0.075 0.075 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0.15 -0.75   -0.375 0.15 -1.125   -0.375 0 -1.125   -0.375 0 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0.15 -0.75   0 0.15 -1.125   -0.0984 0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.15 -0.75   -0.0984 0.15 -1.125   -0.2766 0.15 -1.125   -0.375 0.15 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray -0.375 0.15 -0.75   -0.2766 0.15 -1.125   -0.375 0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.15 -1.125   0 0.15 -1.125   0 0 -1.125   -0.0984 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0 -1.1813   -0.0984 0 -1.125   -0.2766 0 -1.125   -0.2766 0 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.15 -1.1813   -0.0984 0.15 -1.125   -0.0984 0 -1.125   -0.0984 0 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.15 -1.1813   -0.2766 0.15 -1.125   -0.0984 0.15 -1.125   -0.0984 0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0 -1.1813   -0.2766 0 -1.125   -0.2766 0.15 -1.125   -0.2766 0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.15 -1.1813   -0.0984 0 -1.1813   -0.0863 0 -1.2094   -0.0863 0.15 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0863 0.15 -1.2094   -0.0863 0 -1.2094   -0.0656 0 -1.2375   -0.0656 0.15 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0.15 -1.2375   -0.0656 0 -1.2375   -0.0525 0 -1.2656   -0.0525 0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0525 0.15 -1.2656   -0.0525 0 -1.2656   -0.0453 0 -1.2938   -0.0453 0.15 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0453 0.15 -1.3875   -0.0453 0.15 -1.2938   -0.0453 0 -1.2938   -0.0453 0 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.15 -1.3875   -0.0453 0.15 -1.3875   -0.0453 0 -1.3875   -0.1182 0 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.15 -1.3412   -0.1182 0.15 -1.3875   -0.1182 0 -1.3875   -0.1182 0 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.15 -1.3412   -0.1182 0 -1.3412   -0.1125 0 -1.3125   -0.1125 0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.15 -1.2375   -0.0984 0.15 -1.1813   -0.0863 0.15 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.15 -1.2375   -0.0863 0.15 -1.2094   -0.0656 0.15 -1.2375   -0.0525 0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.15 -1.3125   -0.1125 0.15 -1.2375   -0.0525 0.15 -1.2656   -0.0453 0.15 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.15 -1.3412   -0.1125 0.15 -1.3125   -0.0453 0.15 -1.2938   -0.0453 0.15 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0.15 -1.3875   -0.1182 0.15 -1.3875   -0.1182 0.15 -1.3412 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0 -1.2375   -0.0863 0 -1.2094   -0.0984 0 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0 -1.2375   -0.0863 0 -1.2094   -0.1125 0 -1.2375   -0.0525 0 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0 -1.3125   -0.0453 0 -1.2938   -0.0525 0 -1.2656   -0.1125 0 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0 -1.3412   -0.0453 0 -1.3875   -0.0453 0 -1.2938   -0.1125 0 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0 -1.3875   -0.1182 0 -1.3412   -0.1182 0 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0 -1.1813   -0.2766 0.15 -1.1813   -0.2888 0.15 -1.2094   -0.2888 0 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2888 0 -1.2094   -0.2888 0.15 -1.2094   -0.3094 0.15 -1.2375   -0.3094 0 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0 -1.2375   -0.3094 0.15 -1.2375   -0.3225 0.15 -1.2656   -0.3225 0 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3225 0 -1.2656   -0.3225 0.15 -1.2656   -0.3297 0.15 -1.2938   -0.3297 0 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3297 0 -1.3875   -0.3297 0 -1.2938   -0.3297 0.15 -1.2938   -0.3297 0.15 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0 -1.3875   -0.3297 0 -1.3875   -0.3297 0.15 -1.3875   -0.2568 0.15 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0 -1.3412   -0.2568 0 -1.3875   -0.2568 0.15 -1.3875   -0.2568 0.15 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0 -1.3412   -0.2568 0.15 -1.3412   -0.2625 0.15 -1.3125   -0.2625 0 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.15 -1.2375   -0.2888 0.15 -1.2094   -0.2766 0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0.15 -1.2375   -0.2888 0.15 -1.2094   -0.2625 0.15 -1.2375   -0.3225 0.15 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.15 -1.3125   -0.3297 0.15 -1.2938   -0.3225 0.15 -1.2656   -0.2625 0.15 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.15 -1.3412   -0.3297 0.15 -1.3875   -0.3297 0.15 -1.2938   -0.2625 0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0.15 -1.3875   -0.2568 0.15 -1.3412   -0.2568 0.15 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0 -1.2375   -0.2766 0 -1.1813   -0.2888 0 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0 -1.2375   -0.2888 0 -1.2094   -0.3094 0 -1.2375   -0.3225 0 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0 -1.3125   -0.2625 0 -1.2375   -0.3225 0 -1.2656   -0.3297 0 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0 -1.3412   -0.2625 0 -1.3125   -0.3297 0 -1.2938   -0.3297 0 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0 -1.3875   -0.2568 0 -1.3875   -0.2568 0 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0 -1.2838   -0.1182 0.15 -1.2838   -0.1125 0.15 -1.3125   -0.1125 0 -1.3125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1345 0 -1.2595   -0.1345 0.15 -1.2595   -0.1182 0.15 -1.2838   -0.1182 0 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1588 0 -1.2432   -0.1588 0.15 -1.2432   -0.1345 0.15 -1.2595   -0.1345 0 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1875 0 -1.2375   -0.1875 0.15 -1.2375   -0.1588 0.15 -1.2432   -0.1588 0 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2162 0 -1.2432   -0.2162 0.15 -1.2432   -0.1875 0.15 -1.2375   -0.1875 0 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2405 0 -1.2595   -0.2405 0.15 -1.2595   -0.2162 0.15 -1.2432   -0.2162 0 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0 -1.2838   -0.2568 0.15 -1.2838   -0.2405 0.15 -1.2595   -0.2405 0 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0 -1.3125   -0.2625 0.15 -1.3125   -0.2568 0.15 -1.2838   -0.2568 0 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0.15 -1.2838   -0.1125 0.15 -1.2375   -0.1125 0.15 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0.15 -1.2595   -0.1125 0.15 -1.2375   -0.1182 0.15 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0.15 -1.2432   -0.1125 0.15 -1.2375   -0.1345 0.15 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0.15 -1.2375   -0.1125 0.15 -1.2375   -0.1588 0.15 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0.15 -1.2432   -0.2625 0.15 -1.2375   -0.1875 0.15 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0.15 -1.2595   -0.2625 0.15 -1.2375   -0.2162 0.15 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0.15 -1.2838   -0.2625 0.15 -1.2375   -0.2405 0.15 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.15 -1.3125   -0.2625 0.15 -1.2375   -0.2568 0.15 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0 -1.2838   -0.2625 0 -1.2375   -0.2625 0 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0 -1.2595   -0.2625 0 -1.2375   -0.2568 0 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0 -1.2432   -0.2625 0 -1.2375   -0.2405 0 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0 -1.2375   -0.2625 0 -1.2375   -0.2162 0 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0 -1.2432   -0.1125 0 -1.2375   -0.1875 0 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0 -1.2595   -0.1125 0 -1.2375   -0.1588 0 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0 -1.2838   -0.1125 0 -1.2375   -0.1345 0 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0 -1.3125   -0.1125 0 -1.2375   -0.1182 0 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.15 -1.1813   -0.1125 0.15 -1.2375   -0.2625 0.15 -1.2375   -0.2766 0.15 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0 -1.1813   -0.2766 0 -1.1813   -0.2625 0 -1.2375   -0.1125 0 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0 -1.125   -0.375 0 -1.125   -0.375 0.15 -1.125   -0.2766 0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0 -0.75   -0.3 0 -0.675   -0.3 0 -0.45   -0.375 0 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0 -0.375   -0.3 0 -0.45   0.3 0 -0.45   0.375 0 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 0 -0.375   0.3 0 -0.45   0.3 0 -1.05   0.375 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 0 -1.125   0.3 0 -1.05   0.075 0 -1.05   0 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0 -1.125   0.075 0 -1.05   0.075 0 -0.675   0 0 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0 -0.75   0.075 0 -0.675   -0.3 0 -0.675   -0.375 0 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 0.075 -1.05   0.3 0.075 -0.45   0.075 0.075 -0.675   0.075 0.075 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.075 -0.675   0.075 0.075 -0.675   0.3 0.075 -0.45   -0.3 0.075 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.15 -1.125   0 0.15 -0.75   0.375 0.15 -0.375   0.375 0.15 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.15 -0.75   -0.375 0.15 -0.75   -0.375 0.15 -0.375   0.375 0.15 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0 -1.125   0 0.15 -1.125   0.375 0.15 -1.125   0.375 0 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0 -0.75   -0.375 0 -0.375   -0.375 0.15 -0.375   -0.375 0.15 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 0 -0.375   0.375 0.15 -0.375   -0.375 0.15 -0.375   -0.375 0 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.375 0 -0.375   0.375 0 -1.125   0.375 0.15 -1.125   0.375 0.15 -0.375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0 -0.675   0.075 0 -0.675   0.075 0.075 -0.675   -0.3 0.075 -0.675 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0 -0.675   -0.3 0.075 -0.675   -0.3 0.075 -0.45   -0.3 0 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.075 0 -1.05   0.3 0 -1.05   0.3 0.075 -1.05   0.075 0.075 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.075 0 -1.05   0.075 0.075 -1.05   0.075 0.075 -0.675   0.075 0 -0.675 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 0 -0.45   -0.3 0 -0.45   -0.3 0.075 -0.45   0.3 0.075 -0.45 LAYER shadowhawkulleg
+QUAD ld_light_gray 0.3 0 -0.45   0.3 0.075 -0.45   0.3 0.075 -1.05   0.3 0 -1.05 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.3563 1.6875   0.5063 0.3605 1.709   0.4875 0.3432 1.7162   0.4875 0.3375 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.3605 1.709   0.5063 0.3727 1.7273   0.4875 0.3595 1.7405   0.4875 0.3432 1.7162 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.3727 1.7273   0.5063 0.391 1.7395   0.4875 0.3838 1.7568   0.4875 0.3595 1.7405 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.391 1.7395   0.5063 0.4125 1.7438   0.4875 0.4125 1.7625   0.4875 0.3838 1.7568 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4125 1.7438   0.5063 0.434 1.7395   0.4875 0.4412 1.7568   0.4875 0.4125 1.7625 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.434 1.7395   0.5063 0.4523 1.7273   0.4875 0.4655 1.7405   0.4875 0.4412 1.7568 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4523 1.7273   0.5063 0.4645 1.709   0.4875 0.4818 1.7162   0.4875 0.4655 1.7405 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4645 1.709   0.5063 0.4688 1.6875   0.4875 0.4875 1.6875   0.4875 0.4818 1.7162 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4688 1.6875   0.5063 0.4645 1.666   0.4875 0.4818 1.6588   0.4875 0.4875 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4645 1.666   0.5063 0.4523 1.6477   0.4875 0.4655 1.6345   0.4875 0.4818 1.6588 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4523 1.6477   0.5063 0.434 1.6355   0.4875 0.4412 1.6182   0.4875 0.4655 1.6345 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.434 1.6355   0.5063 0.4125 1.6313   0.4875 0.4125 1.6125   0.4875 0.4412 1.6182 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.4125 1.6313   0.5063 0.391 1.6355   0.4875 0.3838 1.6182   0.4875 0.4125 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.391 1.6355   0.5063 0.3727 1.6477   0.4875 0.3595 1.6345   0.4875 0.3838 1.6182 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.3727 1.6477   0.5063 0.3605 1.666   0.4875 0.3432 1.6588   0.4875 0.3595 1.6345 LAYER shadowhawkulleg
+QUAD ld_black 0.5063 0.3605 1.666   0.5063 0.3563 1.6875   0.4875 0.3375 1.6875   0.4875 0.3432 1.6588 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.3605 1.709   0.5063 0.3563 1.6875 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.3727 1.7273   0.5063 0.3605 1.709 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.391 1.7395   0.5063 0.3727 1.7273 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4125 1.7438   0.5063 0.391 1.7395 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.434 1.7395   0.5063 0.4125 1.7438 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4523 1.7273   0.5063 0.434 1.7395 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4645 1.709   0.5063 0.4523 1.7273 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4688 1.6875   0.5063 0.4645 1.709 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4645 1.666   0.5063 0.4688 1.6875 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4523 1.6477   0.5063 0.4645 1.666 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.434 1.6355   0.5063 0.4523 1.6477 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.4125 1.6313   0.5063 0.434 1.6355 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.391 1.6355   0.5063 0.4125 1.6313 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.3727 1.6477   0.5063 0.391 1.6355 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.3605 1.666   0.5063 0.3727 1.6477 LAYER shadowhawkulleg
+TRI ld_black 0.5063 0.4125 1.6875   0.5063 0.3563 1.6875   0.5063 0.3605 1.666 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3 1.6463   0.4031 0.3 1.6463   0.4031 0.3 1.6125   0.4875 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.525 1.6463   0.4875 0.3 1.6463   0.4875 0.3 1.6125   0.4875 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.525 1.6463   0.4875 0.525 1.6463   0.4875 0.525 1.6125   0.4031 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3 1.6463   0.4031 0.525 1.6463   0.4031 0.525 1.6125   0.4031 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.31 1.65   0.4031 0.3169 1.6564   0.4031 0.5081 1.6564   0.4031 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3 1.6463   0.4031 0.31 1.65   0.4031 0.515 1.65   0.4031 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3178 1.6687   0.4031 0.5072 1.6687   0.4031 0.5081 1.6564   0.4031 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3178 1.7063   0.4031 0.5072 1.7063   0.4031 0.5072 1.6687   0.4031 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3322 1.7411   0.4031 0.4928 1.7411   0.4031 0.5072 1.7063   0.4031 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3589 1.7678   0.4031 0.4661 1.7678   0.4031 0.4928 1.7411   0.4031 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3937 1.7822   0.4031 0.4313 1.7822   0.4031 0.4661 1.7678   0.4031 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.31 1.65   0.4875 0.3 1.6463   0.4875 0.525 1.6463   0.4875 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.515 1.65   0.4875 0.5081 1.6564   0.4875 0.3169 1.6564   0.4875 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3178 1.6687   0.4875 0.5072 1.6687   0.4875 0.5072 1.7063   0.4875 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5072 1.6687   0.4875 0.3178 1.6687   0.4875 0.3169 1.6564   0.4875 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3322 1.7411   0.4875 0.3178 1.7063   0.4875 0.5072 1.7063   0.4875 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3589 1.7678   0.4875 0.3322 1.7411   0.4875 0.4928 1.7411   0.4875 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3937 1.7822   0.4875 0.3589 1.7678   0.4875 0.4661 1.7678   0.4875 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.515 1.65   0.4031 0.515 1.65   0.4031 0.5081 1.6564   0.4875 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5081 1.6564   0.4031 0.5081 1.6564   0.4031 0.5072 1.6687   0.4875 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.515 1.65   0.4875 0.525 1.6463   0.4031 0.525 1.6463   0.4031 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.31 1.65   0.4875 0.3169 1.6564   0.4031 0.3169 1.6564   0.4031 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3169 1.6564   0.4875 0.3178 1.6687   0.4031 0.3178 1.6687   0.4031 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.31 1.65   0.4031 0.31 1.65   0.4031 0.3 1.6463   0.4875 0.3 1.6463 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.524 1.6907   0.4031 0.525 1.6875   0.4031 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.524 1.6907   0.4031 0.524 1.6843   0.4031 0.5215 1.6829   0.4031 0.5215 1.6921 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.525 1.6875   0.4875 0.524 1.6907   0.4875 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.524 1.6907   0.4875 0.5215 1.6921   0.4875 0.5215 1.6829   0.4875 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5127 1.6954   0.4875 0.5127 1.6796   0.4875 0.5215 1.6829   0.4875 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5127 1.6796   0.4031 0.5127 1.6954   0.4031 0.5215 1.6921   0.4031 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5127 1.6954   0.4031 0.5127 1.6796   0.4031 0.5072 1.6687   0.4031 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5072 1.6687   0.4875 0.5127 1.6796   0.4875 0.5127 1.6954   0.4875 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5215 1.6829   0.4875 0.5215 1.6829   0.4875 0.5127 1.6796   0.4031 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5127 1.6796   0.4875 0.5127 1.6796   0.4875 0.5072 1.6687   0.4031 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.524 1.6907   0.4031 0.524 1.6907   0.4031 0.5215 1.6921   0.4875 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.525 1.6875   0.4031 0.525 1.6875   0.4031 0.524 1.6907   0.4875 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.524 1.6843   0.4031 0.524 1.6843   0.4031 0.525 1.6875   0.4875 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5215 1.6829   0.4031 0.5215 1.6829   0.4031 0.524 1.6843   0.4875 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5215 1.6921   0.4031 0.5127 1.6954   0.4875 0.5127 1.6954   0.4875 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5127 1.6954   0.4031 0.5072 1.7063   0.4875 0.5072 1.7063   0.4875 0.5127 1.6954 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.5143 1.7332   0.4031 0.5164 1.7306   0.4031 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5143 1.7332   0.4031 0.5167 1.7272   0.4031 0.515 1.725   0.4031 0.5115 1.7335 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.5164 1.7306   0.4875 0.5143 1.7332   0.4875 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5143 1.7332   0.4875 0.5115 1.7335   0.4875 0.515 1.725   0.4875 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5021 1.7331   0.4875 0.5081 1.7186   0.4875 0.515 1.725   0.4875 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5081 1.7186   0.4031 0.5021 1.7331   0.4031 0.5115 1.7335   0.4031 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5021 1.7331   0.4031 0.5081 1.7186   0.4031 0.5072 1.7063   0.4031 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5072 1.7063   0.4875 0.5081 1.7186   0.4875 0.5021 1.7331   0.4875 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.515 1.725   0.4875 0.515 1.725   0.4875 0.5081 1.7186   0.4031 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5081 1.7186   0.4875 0.5081 1.7186   0.4875 0.5072 1.7063   0.4031 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5143 1.7332   0.4031 0.5143 1.7332   0.4031 0.5115 1.7335   0.4875 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5164 1.7306   0.4031 0.5164 1.7306   0.4031 0.5143 1.7332   0.4875 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.5167 1.7272   0.4031 0.5167 1.7272   0.4031 0.5164 1.7306   0.4875 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.515 1.725   0.4031 0.515 1.725   0.4031 0.5167 1.7272   0.4875 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5115 1.7335   0.4031 0.5021 1.7331   0.4875 0.5021 1.7331   0.4875 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.5021 1.7331   0.4031 0.4928 1.7411   0.4875 0.4928 1.7411   0.4875 0.5021 1.7331 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.489 1.7686   0.4031 0.492 1.767   0.4031 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.489 1.7686   0.4031 0.4936 1.764   0.4031 0.4928 1.7613   0.4031 0.4863 1.7678 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.492 1.767   0.4875 0.489 1.7686   0.4875 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.489 1.7686   0.4875 0.4863 1.7678   0.4875 0.4928 1.7613   0.4875 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4778 1.7639   0.4875 0.4889 1.7528   0.4875 0.4928 1.7613   0.4875 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4889 1.7528   0.4031 0.4778 1.7639   0.4031 0.4863 1.7678   0.4031 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4778 1.7639   0.4031 0.4889 1.7528   0.4031 0.4928 1.7411   0.4031 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4928 1.7411   0.4875 0.4889 1.7528   0.4875 0.4778 1.7639   0.4875 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4928 1.7613   0.4875 0.4928 1.7613   0.4875 0.4889 1.7528   0.4031 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4889 1.7528   0.4875 0.4889 1.7528   0.4875 0.4928 1.7411   0.4031 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.489 1.7686   0.4031 0.489 1.7686   0.4031 0.4863 1.7678   0.4875 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.492 1.767   0.4031 0.492 1.767   0.4031 0.489 1.7686   0.4875 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4936 1.764   0.4031 0.4936 1.764   0.4031 0.492 1.767   0.4875 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4928 1.7613   0.4031 0.4928 1.7613   0.4031 0.4936 1.764   0.4875 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4863 1.7678   0.4031 0.4778 1.7639   0.4875 0.4778 1.7639   0.4875 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4778 1.7639   0.4031 0.4661 1.7678   0.4875 0.4661 1.7678   0.4875 0.4778 1.7639 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.4522 1.7917   0.4031 0.4556 1.7914   0.4031 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4522 1.7917   0.4031 0.4582 1.7893   0.4031 0.4585 1.7865   0.4031 0.45 1.79 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.4556 1.7914   0.4875 0.4522 1.7917   0.4875 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4522 1.7917   0.4875 0.45 1.79   0.4875 0.4585 1.7865   0.4875 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4436 1.7831   0.4875 0.4581 1.7771   0.4875 0.4585 1.7865   0.4875 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4581 1.7771   0.4031 0.4436 1.7831   0.4031 0.45 1.79   0.4031 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4436 1.7831   0.4031 0.4581 1.7771   0.4031 0.4661 1.7678   0.4031 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4661 1.7678   0.4875 0.4581 1.7771   0.4875 0.4436 1.7831   0.4875 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4585 1.7865   0.4875 0.4585 1.7865   0.4875 0.4581 1.7771   0.4031 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4581 1.7771   0.4875 0.4581 1.7771   0.4875 0.4661 1.7678   0.4031 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4522 1.7917   0.4031 0.4522 1.7917   0.4031 0.45 1.79   0.4875 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4556 1.7914   0.4031 0.4556 1.7914   0.4031 0.4522 1.7917   0.4875 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4582 1.7893   0.4031 0.4582 1.7893   0.4031 0.4556 1.7914   0.4875 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4585 1.7865   0.4031 0.4585 1.7865   0.4031 0.4582 1.7893   0.4875 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.45 1.79   0.4031 0.4436 1.7831   0.4875 0.4436 1.7831   0.4875 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4436 1.7831   0.4031 0.4313 1.7822   0.4875 0.4313 1.7822   0.4875 0.4436 1.7831 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.4093 1.799   0.4031 0.4125 1.8   0.4031 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4093 1.799   0.4031 0.4157 1.799   0.4031 0.4171 1.7965   0.4031 0.4079 1.7965 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.4125 1.8   0.4875 0.4093 1.799   0.4875 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4093 1.799   0.4875 0.4079 1.7965   0.4875 0.4171 1.7965   0.4875 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4046 1.7877   0.4875 0.4204 1.7877   0.4875 0.4171 1.7965   0.4875 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4204 1.7877   0.4031 0.4046 1.7877   0.4031 0.4079 1.7965   0.4031 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4046 1.7877   0.4031 0.4204 1.7877   0.4031 0.4313 1.7822   0.4031 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4313 1.7822   0.4875 0.4204 1.7877   0.4875 0.4046 1.7877   0.4875 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4171 1.7965   0.4875 0.4171 1.7965   0.4875 0.4204 1.7877   0.4031 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4204 1.7877   0.4875 0.4204 1.7877   0.4875 0.4313 1.7822   0.4031 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4093 1.799   0.4031 0.4093 1.799   0.4031 0.4079 1.7965   0.4875 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4125 1.8   0.4031 0.4125 1.8   0.4031 0.4093 1.799   0.4875 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4157 1.799   0.4031 0.4157 1.799   0.4031 0.4125 1.8   0.4875 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.4171 1.7965   0.4031 0.4171 1.7965   0.4031 0.4157 1.799   0.4875 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4079 1.7965   0.4031 0.4046 1.7877   0.4875 0.4046 1.7877   0.4875 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.4046 1.7877   0.4031 0.3937 1.7822   0.4875 0.3937 1.7822   0.4875 0.4046 1.7877 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.3668 1.7893   0.4031 0.3694 1.7914   0.4031 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3668 1.7893   0.4031 0.3728 1.7917   0.4031 0.375 1.79   0.4031 0.3665 1.7865 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.3694 1.7914   0.4875 0.3668 1.7893   0.4875 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3668 1.7893   0.4875 0.3665 1.7865   0.4875 0.375 1.79   0.4875 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3669 1.7771   0.4875 0.3814 1.7831   0.4875 0.375 1.79   0.4875 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3814 1.7831   0.4031 0.3669 1.7771   0.4031 0.3665 1.7865   0.4031 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3669 1.7771   0.4031 0.3814 1.7831   0.4031 0.3937 1.7822   0.4031 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3937 1.7822   0.4875 0.3814 1.7831   0.4875 0.3669 1.7771   0.4875 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.375 1.79   0.4875 0.375 1.79   0.4875 0.3814 1.7831   0.4031 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3814 1.7831   0.4875 0.3814 1.7831   0.4875 0.3937 1.7822   0.4031 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3668 1.7893   0.4031 0.3668 1.7893   0.4031 0.3665 1.7865   0.4875 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3694 1.7914   0.4031 0.3694 1.7914   0.4031 0.3668 1.7893   0.4875 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3728 1.7917   0.4031 0.3728 1.7917   0.4031 0.3694 1.7914   0.4875 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.375 1.79   0.4031 0.375 1.79   0.4031 0.3728 1.7917   0.4875 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3665 1.7865   0.4031 0.3669 1.7771   0.4875 0.3669 1.7771   0.4875 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3669 1.7771   0.4031 0.3589 1.7678   0.4875 0.3589 1.7678   0.4875 0.3669 1.7771 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.3314 1.764   0.4031 0.333 1.767   0.4031 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3314 1.764   0.4031 0.336 1.7686   0.4031 0.3387 1.7678   0.4031 0.3322 1.7613 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.333 1.767   0.4875 0.3314 1.764   0.4875 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3314 1.764   0.4875 0.3322 1.7613   0.4875 0.3387 1.7678   0.4875 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3361 1.7528   0.4875 0.3472 1.7639   0.4875 0.3387 1.7678   0.4875 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3472 1.7639   0.4031 0.3361 1.7528   0.4031 0.3322 1.7613   0.4031 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3361 1.7528   0.4031 0.3472 1.7639   0.4031 0.3589 1.7678   0.4031 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3589 1.7678   0.4875 0.3472 1.7639   0.4875 0.3361 1.7528   0.4875 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3387 1.7678   0.4875 0.3387 1.7678   0.4875 0.3472 1.7639   0.4031 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3472 1.7639   0.4875 0.3472 1.7639   0.4875 0.3589 1.7678   0.4031 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3314 1.764   0.4031 0.3314 1.764   0.4031 0.3322 1.7613   0.4875 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.333 1.767   0.4031 0.333 1.767   0.4031 0.3314 1.764   0.4875 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.336 1.7686   0.4031 0.336 1.7686   0.4031 0.333 1.767   0.4875 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3387 1.7678   0.4031 0.3387 1.7678   0.4031 0.336 1.7686   0.4875 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3322 1.7613   0.4031 0.3361 1.7528   0.4875 0.3361 1.7528   0.4875 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3361 1.7528   0.4031 0.3322 1.7411   0.4875 0.3322 1.7411   0.4875 0.3361 1.7528 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.3083 1.7272   0.4031 0.3086 1.7306   0.4031 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3083 1.7272   0.4031 0.3107 1.7332   0.4031 0.3135 1.7335   0.4031 0.31 1.725 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.3086 1.7306   0.4875 0.3083 1.7272   0.4875 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3083 1.7272   0.4875 0.31 1.725   0.4875 0.3135 1.7335   0.4875 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3169 1.7186   0.4875 0.3229 1.7331   0.4875 0.3135 1.7335   0.4875 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3229 1.7331   0.4031 0.3169 1.7186   0.4031 0.31 1.725   0.4031 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3169 1.7186   0.4031 0.3229 1.7331   0.4031 0.3322 1.7411   0.4031 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3322 1.7411   0.4875 0.3229 1.7331   0.4875 0.3169 1.7186   0.4875 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3135 1.7335   0.4875 0.3135 1.7335   0.4875 0.3229 1.7331   0.4031 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3229 1.7331   0.4875 0.3229 1.7331   0.4875 0.3322 1.7411   0.4031 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3083 1.7272   0.4031 0.3083 1.7272   0.4031 0.31 1.725   0.4875 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3086 1.7306   0.4031 0.3086 1.7306   0.4031 0.3083 1.7272   0.4875 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3107 1.7332   0.4031 0.3107 1.7332   0.4031 0.3086 1.7306   0.4875 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3135 1.7335   0.4031 0.3135 1.7335   0.4031 0.3107 1.7332   0.4875 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.31 1.725   0.4031 0.3169 1.7186   0.4875 0.3169 1.7186   0.4875 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3169 1.7186   0.4031 0.3178 1.7063   0.4875 0.3178 1.7063   0.4875 0.3169 1.7186 LAYER shadowhawkulleg
+TRI ld_black 0.4031 0.301 1.6843   0.4031 0.3 1.6875   0.4031 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.301 1.6843   0.4031 0.301 1.6907   0.4031 0.3035 1.6921   0.4031 0.3035 1.6829 LAYER shadowhawkulleg
+TRI ld_black 0.4875 0.3 1.6875   0.4875 0.301 1.6843   0.4875 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.301 1.6843   0.4875 0.3035 1.6829   0.4875 0.3035 1.6921   0.4875 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3123 1.6796   0.4875 0.3123 1.6954   0.4875 0.3035 1.6921   0.4875 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3123 1.6954   0.4031 0.3123 1.6796   0.4031 0.3035 1.6829   0.4031 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3123 1.6796   0.4031 0.3123 1.6954   0.4031 0.3178 1.7063   0.4031 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3178 1.7063   0.4875 0.3123 1.6954   0.4875 0.3123 1.6796   0.4875 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3035 1.6921   0.4875 0.3035 1.6921   0.4875 0.3123 1.6954   0.4031 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3123 1.6954   0.4875 0.3123 1.6954   0.4875 0.3178 1.7063   0.4031 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.301 1.6843   0.4031 0.301 1.6843   0.4031 0.3035 1.6829   0.4875 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3 1.6875   0.4031 0.3 1.6875   0.4031 0.301 1.6843   0.4875 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.301 1.6907   0.4031 0.301 1.6907   0.4031 0.3 1.6875   0.4875 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3035 1.6921   0.4031 0.3035 1.6921   0.4031 0.301 1.6907   0.4875 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3035 1.6829   0.4031 0.3123 1.6796   0.4875 0.3123 1.6796   0.4875 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3123 1.6796   0.4031 0.3178 1.6687   0.4875 0.3178 1.6687   0.4875 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.3 1.6125   0.4031 0.3 1.5   0.4875 0.3 1.5   0.4875 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4031 0.525 1.6125   0.4031 0.525 1.5   0.4031 0.3 1.5   0.4031 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.525 1.6125   0.4875 0.525 1.5   0.4031 0.525 1.5   0.4031 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.4875 0.3 1.6125   0.4875 0.3 1.5   0.4875 0.525 1.5   0.4875 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.3563 1.6875   0.6375 0.3375 1.6875   0.6375 0.3432 1.7162   0.6188 0.3605 1.709 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.3605 1.709   0.6375 0.3432 1.7162   0.6375 0.3595 1.7405   0.6188 0.3727 1.7273 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.3727 1.7273   0.6375 0.3595 1.7405   0.6375 0.3838 1.7568   0.6188 0.391 1.7395 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.391 1.7395   0.6375 0.3838 1.7568   0.6375 0.4125 1.7625   0.6188 0.4125 1.7438 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4125 1.7438   0.6375 0.4125 1.7625   0.6375 0.4412 1.7568   0.6188 0.434 1.7395 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.434 1.7395   0.6375 0.4412 1.7568   0.6375 0.4655 1.7405   0.6188 0.4523 1.7273 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4523 1.7273   0.6375 0.4655 1.7405   0.6375 0.4818 1.7162   0.6188 0.4645 1.709 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4645 1.709   0.6375 0.4818 1.7162   0.6375 0.4875 1.6875   0.6188 0.4688 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4688 1.6875   0.6375 0.4875 1.6875   0.6375 0.4818 1.6588   0.6188 0.4645 1.666 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4645 1.666   0.6375 0.4818 1.6588   0.6375 0.4655 1.6345   0.6188 0.4523 1.6477 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4523 1.6477   0.6375 0.4655 1.6345   0.6375 0.4412 1.6182   0.6188 0.434 1.6355 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.434 1.6355   0.6375 0.4412 1.6182   0.6375 0.4125 1.6125   0.6188 0.4125 1.6313 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.4125 1.6313   0.6375 0.4125 1.6125   0.6375 0.3838 1.6182   0.6188 0.391 1.6355 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.391 1.6355   0.6375 0.3838 1.6182   0.6375 0.3595 1.6345   0.6188 0.3727 1.6477 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.3727 1.6477   0.6375 0.3595 1.6345   0.6375 0.3432 1.6588   0.6188 0.3605 1.666 LAYER shadowhawkulleg
+QUAD ld_black 0.6188 0.3605 1.666   0.6375 0.3432 1.6588   0.6375 0.3375 1.6875   0.6188 0.3563 1.6875 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.3563 1.6875   0.6188 0.3605 1.709 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.3605 1.709   0.6188 0.3727 1.7273 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.3727 1.7273   0.6188 0.391 1.7395 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.391 1.7395   0.6188 0.4125 1.7438 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4125 1.7438   0.6188 0.434 1.7395 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.434 1.7395   0.6188 0.4523 1.7273 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4523 1.7273   0.6188 0.4645 1.709 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4645 1.709   0.6188 0.4688 1.6875 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4688 1.6875   0.6188 0.4645 1.666 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4645 1.666   0.6188 0.4523 1.6477 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4523 1.6477   0.6188 0.434 1.6355 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.434 1.6355   0.6188 0.4125 1.6313 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.4125 1.6313   0.6188 0.391 1.6355 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.391 1.6355   0.6188 0.3727 1.6477 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.3727 1.6477   0.6188 0.3605 1.666 LAYER shadowhawkulleg
+TRI ld_black 0.6188 0.4125 1.6875   0.6188 0.3605 1.666   0.6188 0.3563 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3 1.6463   0.6375 0.3 1.6125   0.7219 0.3 1.6125   0.7219 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.525 1.6463   0.6375 0.525 1.6125   0.6375 0.3 1.6125   0.6375 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.525 1.6463   0.7219 0.525 1.6125   0.6375 0.525 1.6125   0.6375 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3 1.6463   0.7219 0.3 1.6125   0.7219 0.525 1.6125   0.7219 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.31 1.65   0.7219 0.515 1.65   0.7219 0.5081 1.6564   0.7219 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3 1.6463   0.7219 0.525 1.6463   0.7219 0.515 1.65   0.7219 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3178 1.6687   0.7219 0.3169 1.6564   0.7219 0.5081 1.6564   0.7219 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3178 1.7063   0.7219 0.3178 1.6687   0.7219 0.5072 1.6687   0.7219 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3322 1.7411   0.7219 0.3178 1.7063   0.7219 0.5072 1.7063   0.7219 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3589 1.7678   0.7219 0.3322 1.7411   0.7219 0.4928 1.7411   0.7219 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3937 1.7822   0.7219 0.3589 1.7678   0.7219 0.4661 1.7678   0.7219 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.31 1.65   0.6375 0.515 1.65   0.6375 0.525 1.6463   0.6375 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.515 1.65   0.6375 0.31 1.65   0.6375 0.3169 1.6564   0.6375 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3178 1.6687   0.6375 0.3178 1.7063   0.6375 0.5072 1.7063   0.6375 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5072 1.6687   0.6375 0.5081 1.6564   0.6375 0.3169 1.6564   0.6375 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3322 1.7411   0.6375 0.4928 1.7411   0.6375 0.5072 1.7063   0.6375 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3589 1.7678   0.6375 0.4661 1.7678   0.6375 0.4928 1.7411   0.6375 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3937 1.7822   0.6375 0.4313 1.7822   0.6375 0.4661 1.7678   0.6375 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.515 1.65   0.6375 0.5081 1.6564   0.7219 0.5081 1.6564   0.7219 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5081 1.6564   0.6375 0.5072 1.6687   0.7219 0.5072 1.6687   0.7219 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.515 1.65   0.7219 0.515 1.65   0.7219 0.525 1.6463   0.6375 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.31 1.65   0.7219 0.31 1.65   0.7219 0.3169 1.6564   0.6375 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3169 1.6564   0.7219 0.3169 1.6564   0.7219 0.3178 1.6687   0.6375 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.31 1.65   0.6375 0.3 1.6463   0.7219 0.3 1.6463   0.7219 0.31 1.65 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.524 1.6907   0.7219 0.524 1.6843   0.7219 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.524 1.6907   0.7219 0.5215 1.6921   0.7219 0.5215 1.6829   0.7219 0.524 1.6843 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.525 1.6875   0.6375 0.524 1.6843   0.6375 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.524 1.6907   0.6375 0.524 1.6843   0.6375 0.5215 1.6829   0.6375 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5127 1.6954   0.6375 0.5215 1.6921   0.6375 0.5215 1.6829   0.6375 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5127 1.6796   0.7219 0.5215 1.6829   0.7219 0.5215 1.6921   0.7219 0.5127 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5127 1.6954   0.7219 0.5072 1.7063   0.7219 0.5072 1.6687   0.7219 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5072 1.6687   0.6375 0.5072 1.7063   0.6375 0.5127 1.6954   0.6375 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5215 1.6829   0.7219 0.5127 1.6796   0.6375 0.5127 1.6796   0.6375 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5127 1.6796   0.7219 0.5072 1.6687   0.6375 0.5072 1.6687   0.6375 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.524 1.6907   0.6375 0.5215 1.6921   0.7219 0.5215 1.6921   0.7219 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.525 1.6875   0.6375 0.524 1.6907   0.7219 0.524 1.6907   0.7219 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.524 1.6843   0.6375 0.525 1.6875   0.7219 0.525 1.6875   0.7219 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5215 1.6829   0.6375 0.524 1.6843   0.7219 0.524 1.6843   0.7219 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5215 1.6921   0.6375 0.5215 1.6921   0.6375 0.5127 1.6954   0.7219 0.5127 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5127 1.6954   0.6375 0.5127 1.6954   0.6375 0.5072 1.7063   0.7219 0.5072 1.7063 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.5143 1.7332   0.7219 0.5167 1.7272   0.7219 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5143 1.7332   0.7219 0.5115 1.7335   0.7219 0.515 1.725   0.7219 0.5167 1.7272 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.5164 1.7306   0.6375 0.5167 1.7272   0.6375 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5143 1.7332   0.6375 0.5167 1.7272   0.6375 0.515 1.725   0.6375 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5021 1.7331   0.6375 0.5115 1.7335   0.6375 0.515 1.725   0.6375 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5081 1.7186   0.7219 0.515 1.725   0.7219 0.5115 1.7335   0.7219 0.5021 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5021 1.7331   0.7219 0.4928 1.7411   0.7219 0.5072 1.7063   0.7219 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5072 1.7063   0.6375 0.4928 1.7411   0.6375 0.5021 1.7331   0.6375 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.515 1.725   0.7219 0.5081 1.7186   0.6375 0.5081 1.7186   0.6375 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5081 1.7186   0.7219 0.5072 1.7063   0.6375 0.5072 1.7063   0.6375 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5143 1.7332   0.6375 0.5115 1.7335   0.7219 0.5115 1.7335   0.7219 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5164 1.7306   0.6375 0.5143 1.7332   0.7219 0.5143 1.7332   0.7219 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.5167 1.7272   0.6375 0.5164 1.7306   0.7219 0.5164 1.7306   0.7219 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.515 1.725   0.6375 0.5167 1.7272   0.7219 0.5167 1.7272   0.7219 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5115 1.7335   0.6375 0.5115 1.7335   0.6375 0.5021 1.7331   0.7219 0.5021 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.5021 1.7331   0.6375 0.5021 1.7331   0.6375 0.4928 1.7411   0.7219 0.4928 1.7411 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.489 1.7686   0.7219 0.4936 1.764   0.7219 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.489 1.7686   0.7219 0.4863 1.7678   0.7219 0.4928 1.7613   0.7219 0.4936 1.764 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.492 1.767   0.6375 0.4936 1.764   0.6375 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.489 1.7686   0.6375 0.4936 1.764   0.6375 0.4928 1.7613   0.6375 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4778 1.7639   0.6375 0.4863 1.7678   0.6375 0.4928 1.7613   0.6375 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4889 1.7528   0.7219 0.4928 1.7613   0.7219 0.4863 1.7678   0.7219 0.4778 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4778 1.7639   0.7219 0.4661 1.7678   0.7219 0.4928 1.7411   0.7219 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4928 1.7411   0.6375 0.4661 1.7678   0.6375 0.4778 1.7639   0.6375 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4928 1.7613   0.7219 0.4889 1.7528   0.6375 0.4889 1.7528   0.6375 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4889 1.7528   0.7219 0.4928 1.7411   0.6375 0.4928 1.7411   0.6375 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.489 1.7686   0.6375 0.4863 1.7678   0.7219 0.4863 1.7678   0.7219 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.492 1.767   0.6375 0.489 1.7686   0.7219 0.489 1.7686   0.7219 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4936 1.764   0.6375 0.492 1.767   0.7219 0.492 1.767   0.7219 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4928 1.7613   0.6375 0.4936 1.764   0.7219 0.4936 1.764   0.7219 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4863 1.7678   0.6375 0.4863 1.7678   0.6375 0.4778 1.7639   0.7219 0.4778 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4778 1.7639   0.6375 0.4778 1.7639   0.6375 0.4661 1.7678   0.7219 0.4661 1.7678 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.4522 1.7917   0.7219 0.4582 1.7893   0.7219 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4522 1.7917   0.7219 0.45 1.79   0.7219 0.4585 1.7865   0.7219 0.4582 1.7893 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.4556 1.7914   0.6375 0.4582 1.7893   0.6375 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4522 1.7917   0.6375 0.4582 1.7893   0.6375 0.4585 1.7865   0.6375 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4436 1.7831   0.6375 0.45 1.79   0.6375 0.4585 1.7865   0.6375 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4581 1.7771   0.7219 0.4585 1.7865   0.7219 0.45 1.79   0.7219 0.4436 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4436 1.7831   0.7219 0.4313 1.7822   0.7219 0.4661 1.7678   0.7219 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4661 1.7678   0.6375 0.4313 1.7822   0.6375 0.4436 1.7831   0.6375 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4585 1.7865   0.7219 0.4581 1.7771   0.6375 0.4581 1.7771   0.6375 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4581 1.7771   0.7219 0.4661 1.7678   0.6375 0.4661 1.7678   0.6375 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4522 1.7917   0.6375 0.45 1.79   0.7219 0.45 1.79   0.7219 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4556 1.7914   0.6375 0.4522 1.7917   0.7219 0.4522 1.7917   0.7219 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4582 1.7893   0.6375 0.4556 1.7914   0.7219 0.4556 1.7914   0.7219 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4585 1.7865   0.6375 0.4582 1.7893   0.7219 0.4582 1.7893   0.7219 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.45 1.79   0.6375 0.45 1.79   0.6375 0.4436 1.7831   0.7219 0.4436 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4436 1.7831   0.6375 0.4436 1.7831   0.6375 0.4313 1.7822   0.7219 0.4313 1.7822 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.4093 1.799   0.7219 0.4157 1.799   0.7219 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4093 1.799   0.7219 0.4079 1.7965   0.7219 0.4171 1.7965   0.7219 0.4157 1.799 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.4125 1.8   0.6375 0.4157 1.799   0.6375 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4093 1.799   0.6375 0.4157 1.799   0.6375 0.4171 1.7965   0.6375 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4046 1.7877   0.6375 0.4079 1.7965   0.6375 0.4171 1.7965   0.6375 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4204 1.7877   0.7219 0.4171 1.7965   0.7219 0.4079 1.7965   0.7219 0.4046 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4046 1.7877   0.7219 0.3937 1.7822   0.7219 0.4313 1.7822   0.7219 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4313 1.7822   0.6375 0.3937 1.7822   0.6375 0.4046 1.7877   0.6375 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4171 1.7965   0.7219 0.4204 1.7877   0.6375 0.4204 1.7877   0.6375 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4204 1.7877   0.7219 0.4313 1.7822   0.6375 0.4313 1.7822   0.6375 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4093 1.799   0.6375 0.4079 1.7965   0.7219 0.4079 1.7965   0.7219 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4125 1.8   0.6375 0.4093 1.799   0.7219 0.4093 1.799   0.7219 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4157 1.799   0.6375 0.4125 1.8   0.7219 0.4125 1.8   0.7219 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.4171 1.7965   0.6375 0.4157 1.799   0.7219 0.4157 1.799   0.7219 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4079 1.7965   0.6375 0.4079 1.7965   0.6375 0.4046 1.7877   0.7219 0.4046 1.7877 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.4046 1.7877   0.6375 0.4046 1.7877   0.6375 0.3937 1.7822   0.7219 0.3937 1.7822 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.3668 1.7893   0.7219 0.3728 1.7917   0.7219 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3668 1.7893   0.7219 0.3665 1.7865   0.7219 0.375 1.79   0.7219 0.3728 1.7917 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.3694 1.7914   0.6375 0.3728 1.7917   0.6375 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3668 1.7893   0.6375 0.3728 1.7917   0.6375 0.375 1.79   0.6375 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3669 1.7771   0.6375 0.3665 1.7865   0.6375 0.375 1.79   0.6375 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3814 1.7831   0.7219 0.375 1.79   0.7219 0.3665 1.7865   0.7219 0.3669 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3669 1.7771   0.7219 0.3589 1.7678   0.7219 0.3937 1.7822   0.7219 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3937 1.7822   0.6375 0.3589 1.7678   0.6375 0.3669 1.7771   0.6375 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.375 1.79   0.7219 0.3814 1.7831   0.6375 0.3814 1.7831   0.6375 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3814 1.7831   0.7219 0.3937 1.7822   0.6375 0.3937 1.7822   0.6375 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3668 1.7893   0.6375 0.3665 1.7865   0.7219 0.3665 1.7865   0.7219 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3694 1.7914   0.6375 0.3668 1.7893   0.7219 0.3668 1.7893   0.7219 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3728 1.7917   0.6375 0.3694 1.7914   0.7219 0.3694 1.7914   0.7219 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.375 1.79   0.6375 0.3728 1.7917   0.7219 0.3728 1.7917   0.7219 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3665 1.7865   0.6375 0.3665 1.7865   0.6375 0.3669 1.7771   0.7219 0.3669 1.7771 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3669 1.7771   0.6375 0.3669 1.7771   0.6375 0.3589 1.7678   0.7219 0.3589 1.7678 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.3314 1.764   0.7219 0.336 1.7686   0.7219 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3314 1.764   0.7219 0.3322 1.7613   0.7219 0.3387 1.7678   0.7219 0.336 1.7686 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.333 1.767   0.6375 0.336 1.7686   0.6375 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3314 1.764   0.6375 0.336 1.7686   0.6375 0.3387 1.7678   0.6375 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3361 1.7528   0.6375 0.3322 1.7613   0.6375 0.3387 1.7678   0.6375 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3472 1.7639   0.7219 0.3387 1.7678   0.7219 0.3322 1.7613   0.7219 0.3361 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3361 1.7528   0.7219 0.3322 1.7411   0.7219 0.3589 1.7678   0.7219 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3589 1.7678   0.6375 0.3322 1.7411   0.6375 0.3361 1.7528   0.6375 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3387 1.7678   0.7219 0.3472 1.7639   0.6375 0.3472 1.7639   0.6375 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3472 1.7639   0.7219 0.3589 1.7678   0.6375 0.3589 1.7678   0.6375 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3314 1.764   0.6375 0.3322 1.7613   0.7219 0.3322 1.7613   0.7219 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.333 1.767   0.6375 0.3314 1.764   0.7219 0.3314 1.764   0.7219 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.336 1.7686   0.6375 0.333 1.767   0.7219 0.333 1.767   0.7219 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3387 1.7678   0.6375 0.336 1.7686   0.7219 0.336 1.7686   0.7219 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3322 1.7613   0.6375 0.3322 1.7613   0.6375 0.3361 1.7528   0.7219 0.3361 1.7528 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3361 1.7528   0.6375 0.3361 1.7528   0.6375 0.3322 1.7411   0.7219 0.3322 1.7411 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.3083 1.7272   0.7219 0.3107 1.7332   0.7219 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3083 1.7272   0.7219 0.31 1.725   0.7219 0.3135 1.7335   0.7219 0.3107 1.7332 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.3086 1.7306   0.6375 0.3107 1.7332   0.6375 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3083 1.7272   0.6375 0.3107 1.7332   0.6375 0.3135 1.7335   0.6375 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3169 1.7186   0.6375 0.31 1.725   0.6375 0.3135 1.7335   0.6375 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3229 1.7331   0.7219 0.3135 1.7335   0.7219 0.31 1.725   0.7219 0.3169 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3169 1.7186   0.7219 0.3178 1.7063   0.7219 0.3322 1.7411   0.7219 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3322 1.7411   0.6375 0.3178 1.7063   0.6375 0.3169 1.7186   0.6375 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3135 1.7335   0.7219 0.3229 1.7331   0.6375 0.3229 1.7331   0.6375 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3229 1.7331   0.7219 0.3322 1.7411   0.6375 0.3322 1.7411   0.6375 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3083 1.7272   0.6375 0.31 1.725   0.7219 0.31 1.725   0.7219 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3086 1.7306   0.6375 0.3083 1.7272   0.7219 0.3083 1.7272   0.7219 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3107 1.7332   0.6375 0.3086 1.7306   0.7219 0.3086 1.7306   0.7219 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3135 1.7335   0.6375 0.3107 1.7332   0.7219 0.3107 1.7332   0.7219 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.31 1.725   0.6375 0.31 1.725   0.6375 0.3169 1.7186   0.7219 0.3169 1.7186 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3169 1.7186   0.6375 0.3169 1.7186   0.6375 0.3178 1.7063   0.7219 0.3178 1.7063 LAYER shadowhawkulleg
+TRI ld_black 0.7219 0.301 1.6843   0.7219 0.301 1.6907   0.7219 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.301 1.6843   0.7219 0.3035 1.6829   0.7219 0.3035 1.6921   0.7219 0.301 1.6907 LAYER shadowhawkulleg
+TRI ld_black 0.6375 0.3 1.6875   0.6375 0.301 1.6907   0.6375 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.301 1.6843   0.6375 0.301 1.6907   0.6375 0.3035 1.6921   0.6375 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3123 1.6796   0.6375 0.3035 1.6829   0.6375 0.3035 1.6921   0.6375 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3123 1.6954   0.7219 0.3035 1.6921   0.7219 0.3035 1.6829   0.7219 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3123 1.6796   0.7219 0.3178 1.6687   0.7219 0.3178 1.7063   0.7219 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3178 1.7063   0.6375 0.3178 1.6687   0.6375 0.3123 1.6796   0.6375 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3035 1.6921   0.7219 0.3123 1.6954   0.6375 0.3123 1.6954   0.6375 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3123 1.6954   0.7219 0.3178 1.7063   0.6375 0.3178 1.7063   0.6375 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.301 1.6843   0.6375 0.3035 1.6829   0.7219 0.3035 1.6829   0.7219 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3 1.6875   0.6375 0.301 1.6843   0.7219 0.301 1.6843   0.7219 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.301 1.6907   0.6375 0.3 1.6875   0.7219 0.3 1.6875   0.7219 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3035 1.6921   0.6375 0.301 1.6907   0.7219 0.301 1.6907   0.7219 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3035 1.6829   0.6375 0.3035 1.6829   0.6375 0.3123 1.6796   0.7219 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3123 1.6796   0.6375 0.3123 1.6796   0.6375 0.3178 1.6687   0.7219 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.3 1.6125   0.6375 0.3 1.5   0.7219 0.3 1.5   0.7219 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.6375 0.525 1.6125   0.6375 0.525 1.5   0.6375 0.3 1.5   0.6375 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.525 1.6125   0.7219 0.525 1.5   0.6375 0.525 1.5   0.6375 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.7219 0.3 1.6125   0.7219 0.3 1.5   0.7219 0.525 1.5   0.7219 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black 0.675 0.525 0.825   0.675 0.525 1.425   0.45 0.525 1.425   0.45 0.525 0.825 LAYER shadowhawkulleg
+QUAD ld_black 0.45 0.525 0.825   0.45 0.525 1.425   0.45 0.15 1.425   0.45 0.15 0.825 LAYER shadowhawkulleg
+QUAD ld_black 0.675 0.525 1.425   0.675 0.525 0.825   0.675 0.15 0.825   0.675 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.675 0.525 0.825   0.45 0.525 0.825   0.45 0.15 0.825   0.675 0.15 0.825 LAYER shadowhawkulleg
+QUAD ld_black 0.375 0.15 0.75   0.45 0.15 0.825   0.45 0.15 1.425   0.375 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.75 0.15 0.75   0.675 0.15 0.825   0.45 0.15 0.825   0.375 0.15 0.75 LAYER shadowhawkulleg
+QUAD ld_black 0.75 0.15 1.425   0.675 0.15 1.425   0.675 0.15 0.825   0.75 0.15 0.75 LAYER shadowhawkulleg
+QUAD ld_black 0.675 0.15 1.425   0.75 0.15 1.425   0.75 0.1688 1.4438   0.675 0.1688 1.4438 LAYER shadowhawkulleg
+QUAD ld_black 0.375 0.225 1.5   0.375 0.1688 1.4438   0.75 0.1688 1.4438   0.75 0.225 1.5 LAYER shadowhawkulleg
+QUAD ld_black 0.375 0.15 1.425   0.45 0.15 1.425   0.45 0.1688 1.4438   0.375 0.1688 1.4438 LAYER shadowhawkulleg
+QUAD ld_black 0.45 0.1688 1.4438   0.45 0.1688 1.425   0.675 0.1688 1.425   0.675 0.1688 1.4438 LAYER shadowhawkulleg
+TRI ld_black 0.675 0.1688 1.425   0.675 0.15 1.425   0.675 0.1688 1.4438 LAYER shadowhawkulleg
+TRI ld_black 0.45 0.1688 1.425   0.45 0.1688 1.4438   0.45 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.45 0.525 1.425   0.675 0.525 1.425   0.675 0.1688 1.425   0.45 0.1688 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.75 0.6 0.75   0.375 0.6 0.75   0.375 0.6 1.425   0.75 0.6 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.375 0.6 0.75   0.375 0.15 0.75   0.375 0.15 1.425   0.375 0.6 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0.75 0.6 1.425   0.75 0.15 1.425   0.75 0.15 0.75   0.75 0.6 0.75 LAYER shadowhawkulleg
+QUAD ld_black 0.75 0.6 0.75   0.75 0.15 0.75   0.375 0.15 0.75   0.375 0.6 0.75 LAYER shadowhawkulleg
+TRI ld_black 0.75 0.225 1.5   0.75 0.15 1.425   0.75 0.225 1.425 LAYER shadowhawkulleg
+TRI ld_black 0.375 0.225 1.5   0.375 0.225 1.425   0.375 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.3563 1.6875   -0.2438 0.3605 1.709   -0.2625 0.3432 1.7162   -0.2625 0.3375 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.3605 1.709   -0.2438 0.3727 1.7273   -0.2625 0.3595 1.7405   -0.2625 0.3432 1.7162 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.3727 1.7273   -0.2438 0.391 1.7395   -0.2625 0.3838 1.7568   -0.2625 0.3595 1.7405 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.391 1.7395   -0.2438 0.4125 1.7438   -0.2625 0.4125 1.7625   -0.2625 0.3838 1.7568 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4125 1.7438   -0.2438 0.434 1.7395   -0.2625 0.4412 1.7568   -0.2625 0.4125 1.7625 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.434 1.7395   -0.2438 0.4523 1.7273   -0.2625 0.4655 1.7405   -0.2625 0.4412 1.7568 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4523 1.7273   -0.2438 0.4645 1.709   -0.2625 0.4818 1.7162   -0.2625 0.4655 1.7405 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4645 1.709   -0.2438 0.4688 1.6875   -0.2625 0.4875 1.6875   -0.2625 0.4818 1.7162 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4688 1.6875   -0.2438 0.4645 1.666   -0.2625 0.4818 1.6588   -0.2625 0.4875 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4645 1.666   -0.2438 0.4523 1.6477   -0.2625 0.4655 1.6345   -0.2625 0.4818 1.6588 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4523 1.6477   -0.2438 0.434 1.6355   -0.2625 0.4412 1.6182   -0.2625 0.4655 1.6345 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.434 1.6355   -0.2438 0.4125 1.6313   -0.2625 0.4125 1.6125   -0.2625 0.4412 1.6182 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.4125 1.6313   -0.2438 0.391 1.6355   -0.2625 0.3838 1.6182   -0.2625 0.4125 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.391 1.6355   -0.2438 0.3727 1.6477   -0.2625 0.3595 1.6345   -0.2625 0.3838 1.6182 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.3727 1.6477   -0.2438 0.3605 1.666   -0.2625 0.3432 1.6588   -0.2625 0.3595 1.6345 LAYER shadowhawkulleg
+QUAD ld_black -0.2438 0.3605 1.666   -0.2438 0.3563 1.6875   -0.2625 0.3375 1.6875   -0.2625 0.3432 1.6588 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.3605 1.709   -0.2438 0.3563 1.6875 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.3727 1.7273   -0.2438 0.3605 1.709 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.391 1.7395   -0.2438 0.3727 1.7273 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4125 1.7438   -0.2438 0.391 1.7395 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.434 1.7395   -0.2438 0.4125 1.7438 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4523 1.7273   -0.2438 0.434 1.7395 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4645 1.709   -0.2438 0.4523 1.7273 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4688 1.6875   -0.2438 0.4645 1.709 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4645 1.666   -0.2438 0.4688 1.6875 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4523 1.6477   -0.2438 0.4645 1.666 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.434 1.6355   -0.2438 0.4523 1.6477 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.4125 1.6313   -0.2438 0.434 1.6355 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.391 1.6355   -0.2438 0.4125 1.6313 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.3727 1.6477   -0.2438 0.391 1.6355 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.3605 1.666   -0.2438 0.3727 1.6477 LAYER shadowhawkulleg
+TRI ld_black -0.2438 0.4125 1.6875   -0.2438 0.3563 1.6875   -0.2438 0.3605 1.666 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3 1.6463   -0.3469 0.3 1.6463   -0.3469 0.3 1.6125   -0.2625 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.525 1.6463   -0.2625 0.3 1.6463   -0.2625 0.3 1.6125   -0.2625 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.525 1.6463   -0.2625 0.525 1.6463   -0.2625 0.525 1.6125   -0.3469 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3 1.6463   -0.3469 0.525 1.6463   -0.3469 0.525 1.6125   -0.3469 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.31 1.65   -0.3469 0.3169 1.6564   -0.3469 0.5081 1.6564   -0.3469 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3 1.6463   -0.3469 0.31 1.65   -0.3469 0.515 1.65   -0.3469 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3178 1.6687   -0.3469 0.5072 1.6687   -0.3469 0.5081 1.6564   -0.3469 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3178 1.7063   -0.3469 0.5072 1.7063   -0.3469 0.5072 1.6687   -0.3469 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3322 1.7411   -0.3469 0.4928 1.7411   -0.3469 0.5072 1.7063   -0.3469 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3589 1.7678   -0.3469 0.4661 1.7678   -0.3469 0.4928 1.7411   -0.3469 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3937 1.7822   -0.3469 0.4313 1.7822   -0.3469 0.4661 1.7678   -0.3469 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.31 1.65   -0.2625 0.3 1.6463   -0.2625 0.525 1.6463   -0.2625 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.515 1.65   -0.2625 0.5081 1.6564   -0.2625 0.3169 1.6564   -0.2625 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3178 1.6687   -0.2625 0.5072 1.6687   -0.2625 0.5072 1.7063   -0.2625 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5072 1.6687   -0.2625 0.3178 1.6687   -0.2625 0.3169 1.6564   -0.2625 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3322 1.7411   -0.2625 0.3178 1.7063   -0.2625 0.5072 1.7063   -0.2625 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3589 1.7678   -0.2625 0.3322 1.7411   -0.2625 0.4928 1.7411   -0.2625 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3937 1.7822   -0.2625 0.3589 1.7678   -0.2625 0.4661 1.7678   -0.2625 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.515 1.65   -0.3469 0.515 1.65   -0.3469 0.5081 1.6564   -0.2625 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5081 1.6564   -0.3469 0.5081 1.6564   -0.3469 0.5072 1.6687   -0.2625 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.515 1.65   -0.2625 0.525 1.6463   -0.3469 0.525 1.6463   -0.3469 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.31 1.65   -0.2625 0.3169 1.6564   -0.3469 0.3169 1.6564   -0.3469 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3169 1.6564   -0.2625 0.3178 1.6687   -0.3469 0.3178 1.6687   -0.3469 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.31 1.65   -0.3469 0.31 1.65   -0.3469 0.3 1.6463   -0.2625 0.3 1.6463 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.524 1.6907   -0.3469 0.525 1.6875   -0.3469 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.524 1.6907   -0.3469 0.524 1.6843   -0.3469 0.5215 1.6829   -0.3469 0.5215 1.6921 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.525 1.6875   -0.2625 0.524 1.6907   -0.2625 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.524 1.6907   -0.2625 0.5215 1.6921   -0.2625 0.5215 1.6829   -0.2625 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5127 1.6954   -0.2625 0.5127 1.6796   -0.2625 0.5215 1.6829   -0.2625 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5127 1.6796   -0.3469 0.5127 1.6954   -0.3469 0.5215 1.6921   -0.3469 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5127 1.6954   -0.3469 0.5127 1.6796   -0.3469 0.5072 1.6687   -0.3469 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5072 1.6687   -0.2625 0.5127 1.6796   -0.2625 0.5127 1.6954   -0.2625 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5215 1.6829   -0.2625 0.5215 1.6829   -0.2625 0.5127 1.6796   -0.3469 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5127 1.6796   -0.2625 0.5127 1.6796   -0.2625 0.5072 1.6687   -0.3469 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.524 1.6907   -0.3469 0.524 1.6907   -0.3469 0.5215 1.6921   -0.2625 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.525 1.6875   -0.3469 0.525 1.6875   -0.3469 0.524 1.6907   -0.2625 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.524 1.6843   -0.3469 0.524 1.6843   -0.3469 0.525 1.6875   -0.2625 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5215 1.6829   -0.3469 0.5215 1.6829   -0.3469 0.524 1.6843   -0.2625 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5215 1.6921   -0.3469 0.5127 1.6954   -0.2625 0.5127 1.6954   -0.2625 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5127 1.6954   -0.3469 0.5072 1.7063   -0.2625 0.5072 1.7063   -0.2625 0.5127 1.6954 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.5143 1.7332   -0.3469 0.5164 1.7306   -0.3469 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5143 1.7332   -0.3469 0.5167 1.7272   -0.3469 0.515 1.725   -0.3469 0.5115 1.7335 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.5164 1.7306   -0.2625 0.5143 1.7332   -0.2625 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5143 1.7332   -0.2625 0.5115 1.7335   -0.2625 0.515 1.725   -0.2625 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5021 1.7331   -0.2625 0.5081 1.7186   -0.2625 0.515 1.725   -0.2625 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5081 1.7186   -0.3469 0.5021 1.7331   -0.3469 0.5115 1.7335   -0.3469 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5021 1.7331   -0.3469 0.5081 1.7186   -0.3469 0.5072 1.7063   -0.3469 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5072 1.7063   -0.2625 0.5081 1.7186   -0.2625 0.5021 1.7331   -0.2625 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.515 1.725   -0.2625 0.515 1.725   -0.2625 0.5081 1.7186   -0.3469 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5081 1.7186   -0.2625 0.5081 1.7186   -0.2625 0.5072 1.7063   -0.3469 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5143 1.7332   -0.3469 0.5143 1.7332   -0.3469 0.5115 1.7335   -0.2625 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5164 1.7306   -0.3469 0.5164 1.7306   -0.3469 0.5143 1.7332   -0.2625 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.5167 1.7272   -0.3469 0.5167 1.7272   -0.3469 0.5164 1.7306   -0.2625 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.515 1.725   -0.3469 0.515 1.725   -0.3469 0.5167 1.7272   -0.2625 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5115 1.7335   -0.3469 0.5021 1.7331   -0.2625 0.5021 1.7331   -0.2625 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.5021 1.7331   -0.3469 0.4928 1.7411   -0.2625 0.4928 1.7411   -0.2625 0.5021 1.7331 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.489 1.7686   -0.3469 0.492 1.767   -0.3469 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.489 1.7686   -0.3469 0.4936 1.764   -0.3469 0.4928 1.7613   -0.3469 0.4863 1.7678 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.492 1.767   -0.2625 0.489 1.7686   -0.2625 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.489 1.7686   -0.2625 0.4863 1.7678   -0.2625 0.4928 1.7613   -0.2625 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4778 1.7639   -0.2625 0.4889 1.7528   -0.2625 0.4928 1.7613   -0.2625 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4889 1.7528   -0.3469 0.4778 1.7639   -0.3469 0.4863 1.7678   -0.3469 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4778 1.7639   -0.3469 0.4889 1.7528   -0.3469 0.4928 1.7411   -0.3469 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4928 1.7411   -0.2625 0.4889 1.7528   -0.2625 0.4778 1.7639   -0.2625 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4928 1.7613   -0.2625 0.4928 1.7613   -0.2625 0.4889 1.7528   -0.3469 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4889 1.7528   -0.2625 0.4889 1.7528   -0.2625 0.4928 1.7411   -0.3469 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.489 1.7686   -0.3469 0.489 1.7686   -0.3469 0.4863 1.7678   -0.2625 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.492 1.767   -0.3469 0.492 1.767   -0.3469 0.489 1.7686   -0.2625 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4936 1.764   -0.3469 0.4936 1.764   -0.3469 0.492 1.767   -0.2625 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4928 1.7613   -0.3469 0.4928 1.7613   -0.3469 0.4936 1.764   -0.2625 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4863 1.7678   -0.3469 0.4778 1.7639   -0.2625 0.4778 1.7639   -0.2625 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4778 1.7639   -0.3469 0.4661 1.7678   -0.2625 0.4661 1.7678   -0.2625 0.4778 1.7639 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.4522 1.7917   -0.3469 0.4556 1.7914   -0.3469 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4522 1.7917   -0.3469 0.4582 1.7893   -0.3469 0.4585 1.7865   -0.3469 0.45 1.79 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.4556 1.7914   -0.2625 0.4522 1.7917   -0.2625 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4522 1.7917   -0.2625 0.45 1.79   -0.2625 0.4585 1.7865   -0.2625 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4436 1.7831   -0.2625 0.4581 1.7771   -0.2625 0.4585 1.7865   -0.2625 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4581 1.7771   -0.3469 0.4436 1.7831   -0.3469 0.45 1.79   -0.3469 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4436 1.7831   -0.3469 0.4581 1.7771   -0.3469 0.4661 1.7678   -0.3469 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4661 1.7678   -0.2625 0.4581 1.7771   -0.2625 0.4436 1.7831   -0.2625 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4585 1.7865   -0.2625 0.4585 1.7865   -0.2625 0.4581 1.7771   -0.3469 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4581 1.7771   -0.2625 0.4581 1.7771   -0.2625 0.4661 1.7678   -0.3469 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4522 1.7917   -0.3469 0.4522 1.7917   -0.3469 0.45 1.79   -0.2625 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4556 1.7914   -0.3469 0.4556 1.7914   -0.3469 0.4522 1.7917   -0.2625 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4582 1.7893   -0.3469 0.4582 1.7893   -0.3469 0.4556 1.7914   -0.2625 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4585 1.7865   -0.3469 0.4585 1.7865   -0.3469 0.4582 1.7893   -0.2625 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.45 1.79   -0.3469 0.4436 1.7831   -0.2625 0.4436 1.7831   -0.2625 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4436 1.7831   -0.3469 0.4313 1.7822   -0.2625 0.4313 1.7822   -0.2625 0.4436 1.7831 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.4093 1.799   -0.3469 0.4125 1.8   -0.3469 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4093 1.799   -0.3469 0.4157 1.799   -0.3469 0.4171 1.7965   -0.3469 0.4079 1.7965 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.4125 1.8   -0.2625 0.4093 1.799   -0.2625 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4093 1.799   -0.2625 0.4079 1.7965   -0.2625 0.4171 1.7965   -0.2625 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4046 1.7877   -0.2625 0.4204 1.7877   -0.2625 0.4171 1.7965   -0.2625 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4204 1.7877   -0.3469 0.4046 1.7877   -0.3469 0.4079 1.7965   -0.3469 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4046 1.7877   -0.3469 0.4204 1.7877   -0.3469 0.4313 1.7822   -0.3469 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4313 1.7822   -0.2625 0.4204 1.7877   -0.2625 0.4046 1.7877   -0.2625 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4171 1.7965   -0.2625 0.4171 1.7965   -0.2625 0.4204 1.7877   -0.3469 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4204 1.7877   -0.2625 0.4204 1.7877   -0.2625 0.4313 1.7822   -0.3469 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4093 1.799   -0.3469 0.4093 1.799   -0.3469 0.4079 1.7965   -0.2625 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4125 1.8   -0.3469 0.4125 1.8   -0.3469 0.4093 1.799   -0.2625 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4157 1.799   -0.3469 0.4157 1.799   -0.3469 0.4125 1.8   -0.2625 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.4171 1.7965   -0.3469 0.4171 1.7965   -0.3469 0.4157 1.799   -0.2625 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4079 1.7965   -0.3469 0.4046 1.7877   -0.2625 0.4046 1.7877   -0.2625 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.4046 1.7877   -0.3469 0.3937 1.7822   -0.2625 0.3937 1.7822   -0.2625 0.4046 1.7877 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.3668 1.7893   -0.3469 0.3694 1.7914   -0.3469 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3668 1.7893   -0.3469 0.3728 1.7917   -0.3469 0.375 1.79   -0.3469 0.3665 1.7865 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.3694 1.7914   -0.2625 0.3668 1.7893   -0.2625 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3668 1.7893   -0.2625 0.3665 1.7865   -0.2625 0.375 1.79   -0.2625 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3669 1.7771   -0.2625 0.3814 1.7831   -0.2625 0.375 1.79   -0.2625 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3814 1.7831   -0.3469 0.3669 1.7771   -0.3469 0.3665 1.7865   -0.3469 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3669 1.7771   -0.3469 0.3814 1.7831   -0.3469 0.3937 1.7822   -0.3469 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3937 1.7822   -0.2625 0.3814 1.7831   -0.2625 0.3669 1.7771   -0.2625 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.375 1.79   -0.2625 0.375 1.79   -0.2625 0.3814 1.7831   -0.3469 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3814 1.7831   -0.2625 0.3814 1.7831   -0.2625 0.3937 1.7822   -0.3469 0.3937 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3668 1.7893   -0.3469 0.3668 1.7893   -0.3469 0.3665 1.7865   -0.2625 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3694 1.7914   -0.3469 0.3694 1.7914   -0.3469 0.3668 1.7893   -0.2625 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3728 1.7917   -0.3469 0.3728 1.7917   -0.3469 0.3694 1.7914   -0.2625 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.375 1.79   -0.3469 0.375 1.79   -0.3469 0.3728 1.7917   -0.2625 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3665 1.7865   -0.3469 0.3669 1.7771   -0.2625 0.3669 1.7771   -0.2625 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3669 1.7771   -0.3469 0.3589 1.7678   -0.2625 0.3589 1.7678   -0.2625 0.3669 1.7771 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.3314 1.764   -0.3469 0.333 1.767   -0.3469 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3314 1.764   -0.3469 0.336 1.7686   -0.3469 0.3387 1.7678   -0.3469 0.3322 1.7613 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.333 1.767   -0.2625 0.3314 1.764   -0.2625 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3314 1.764   -0.2625 0.3322 1.7613   -0.2625 0.3387 1.7678   -0.2625 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3361 1.7528   -0.2625 0.3472 1.7639   -0.2625 0.3387 1.7678   -0.2625 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3472 1.7639   -0.3469 0.3361 1.7528   -0.3469 0.3322 1.7613   -0.3469 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3361 1.7528   -0.3469 0.3472 1.7639   -0.3469 0.3589 1.7678   -0.3469 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3589 1.7678   -0.2625 0.3472 1.7639   -0.2625 0.3361 1.7528   -0.2625 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3387 1.7678   -0.2625 0.3387 1.7678   -0.2625 0.3472 1.7639   -0.3469 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3472 1.7639   -0.2625 0.3472 1.7639   -0.2625 0.3589 1.7678   -0.3469 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3314 1.764   -0.3469 0.3314 1.764   -0.3469 0.3322 1.7613   -0.2625 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.333 1.767   -0.3469 0.333 1.767   -0.3469 0.3314 1.764   -0.2625 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.336 1.7686   -0.3469 0.336 1.7686   -0.3469 0.333 1.767   -0.2625 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3387 1.7678   -0.3469 0.3387 1.7678   -0.3469 0.336 1.7686   -0.2625 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3322 1.7613   -0.3469 0.3361 1.7528   -0.2625 0.3361 1.7528   -0.2625 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3361 1.7528   -0.3469 0.3322 1.7411   -0.2625 0.3322 1.7411   -0.2625 0.3361 1.7528 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.3083 1.7272   -0.3469 0.3086 1.7306   -0.3469 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3083 1.7272   -0.3469 0.3107 1.7332   -0.3469 0.3135 1.7335   -0.3469 0.31 1.725 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.3086 1.7306   -0.2625 0.3083 1.7272   -0.2625 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3083 1.7272   -0.2625 0.31 1.725   -0.2625 0.3135 1.7335   -0.2625 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3169 1.7186   -0.2625 0.3229 1.7331   -0.2625 0.3135 1.7335   -0.2625 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3229 1.7331   -0.3469 0.3169 1.7186   -0.3469 0.31 1.725   -0.3469 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3169 1.7186   -0.3469 0.3229 1.7331   -0.3469 0.3322 1.7411   -0.3469 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3322 1.7411   -0.2625 0.3229 1.7331   -0.2625 0.3169 1.7186   -0.2625 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3135 1.7335   -0.2625 0.3135 1.7335   -0.2625 0.3229 1.7331   -0.3469 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3229 1.7331   -0.2625 0.3229 1.7331   -0.2625 0.3322 1.7411   -0.3469 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3083 1.7272   -0.3469 0.3083 1.7272   -0.3469 0.31 1.725   -0.2625 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3086 1.7306   -0.3469 0.3086 1.7306   -0.3469 0.3083 1.7272   -0.2625 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3107 1.7332   -0.3469 0.3107 1.7332   -0.3469 0.3086 1.7306   -0.2625 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3135 1.7335   -0.3469 0.3135 1.7335   -0.3469 0.3107 1.7332   -0.2625 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.31 1.725   -0.3469 0.3169 1.7186   -0.2625 0.3169 1.7186   -0.2625 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3169 1.7186   -0.3469 0.3178 1.7063   -0.2625 0.3178 1.7063   -0.2625 0.3169 1.7186 LAYER shadowhawkulleg
+TRI ld_black -0.3469 0.301 1.6843   -0.3469 0.3 1.6875   -0.3469 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.301 1.6843   -0.3469 0.301 1.6907   -0.3469 0.3035 1.6921   -0.3469 0.3035 1.6829 LAYER shadowhawkulleg
+TRI ld_black -0.2625 0.3 1.6875   -0.2625 0.301 1.6843   -0.2625 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.301 1.6843   -0.2625 0.3035 1.6829   -0.2625 0.3035 1.6921   -0.2625 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3123 1.6796   -0.2625 0.3123 1.6954   -0.2625 0.3035 1.6921   -0.2625 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3123 1.6954   -0.3469 0.3123 1.6796   -0.3469 0.3035 1.6829   -0.3469 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3123 1.6796   -0.3469 0.3123 1.6954   -0.3469 0.3178 1.7063   -0.3469 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3178 1.7063   -0.2625 0.3123 1.6954   -0.2625 0.3123 1.6796   -0.2625 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3035 1.6921   -0.2625 0.3035 1.6921   -0.2625 0.3123 1.6954   -0.3469 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3123 1.6954   -0.2625 0.3123 1.6954   -0.2625 0.3178 1.7063   -0.3469 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.301 1.6843   -0.3469 0.301 1.6843   -0.3469 0.3035 1.6829   -0.2625 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3 1.6875   -0.3469 0.3 1.6875   -0.3469 0.301 1.6843   -0.2625 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.301 1.6907   -0.3469 0.301 1.6907   -0.3469 0.3 1.6875   -0.2625 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3035 1.6921   -0.3469 0.3035 1.6921   -0.3469 0.301 1.6907   -0.2625 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3035 1.6829   -0.3469 0.3123 1.6796   -0.2625 0.3123 1.6796   -0.2625 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3123 1.6796   -0.3469 0.3178 1.6687   -0.2625 0.3178 1.6687   -0.2625 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.3 1.6125   -0.3469 0.3 1.5   -0.2625 0.3 1.5   -0.2625 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.3469 0.525 1.6125   -0.3469 0.525 1.5   -0.3469 0.3 1.5   -0.3469 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.525 1.6125   -0.2625 0.525 1.5   -0.3469 0.525 1.5   -0.3469 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.2625 0.3 1.6125   -0.2625 0.3 1.5   -0.2625 0.525 1.5   -0.2625 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.3563 1.6875   -0.1125 0.3375 1.6875   -0.1125 0.3432 1.7162   -0.1313 0.3605 1.709 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.3605 1.709   -0.1125 0.3432 1.7162   -0.1125 0.3595 1.7405   -0.1313 0.3727 1.7273 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.3727 1.7273   -0.1125 0.3595 1.7405   -0.1125 0.3838 1.7568   -0.1313 0.391 1.7395 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.391 1.7395   -0.1125 0.3838 1.7568   -0.1125 0.4125 1.7625   -0.1313 0.4125 1.7438 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4125 1.7438   -0.1125 0.4125 1.7625   -0.1125 0.4412 1.7568   -0.1313 0.434 1.7395 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.434 1.7395   -0.1125 0.4412 1.7568   -0.1125 0.4655 1.7405   -0.1313 0.4523 1.7273 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4523 1.7273   -0.1125 0.4655 1.7405   -0.1125 0.4818 1.7162   -0.1313 0.4645 1.709 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4645 1.709   -0.1125 0.4818 1.7162   -0.1125 0.4875 1.6875   -0.1313 0.4688 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4688 1.6875   -0.1125 0.4875 1.6875   -0.1125 0.4818 1.6588   -0.1313 0.4645 1.666 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4645 1.666   -0.1125 0.4818 1.6588   -0.1125 0.4655 1.6345   -0.1313 0.4523 1.6477 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4523 1.6477   -0.1125 0.4655 1.6345   -0.1125 0.4412 1.6182   -0.1313 0.434 1.6355 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.434 1.6355   -0.1125 0.4412 1.6182   -0.1125 0.4125 1.6125   -0.1313 0.4125 1.6313 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.4125 1.6313   -0.1125 0.4125 1.6125   -0.1125 0.3838 1.6182   -0.1313 0.391 1.6355 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.391 1.6355   -0.1125 0.3838 1.6182   -0.1125 0.3595 1.6345   -0.1313 0.3727 1.6477 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.3727 1.6477   -0.1125 0.3595 1.6345   -0.1125 0.3432 1.6588   -0.1313 0.3605 1.666 LAYER shadowhawkulleg
+QUAD ld_black -0.1313 0.3605 1.666   -0.1125 0.3432 1.6588   -0.1125 0.3375 1.6875   -0.1313 0.3563 1.6875 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.3563 1.6875   -0.1313 0.3605 1.709 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.3605 1.709   -0.1313 0.3727 1.7273 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.3727 1.7273   -0.1313 0.391 1.7395 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.391 1.7395   -0.1313 0.4125 1.7438 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4125 1.7438   -0.1313 0.434 1.7395 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.434 1.7395   -0.1313 0.4523 1.7273 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4523 1.7273   -0.1313 0.4645 1.709 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4645 1.709   -0.1313 0.4688 1.6875 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4688 1.6875   -0.1313 0.4645 1.666 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4645 1.666   -0.1313 0.4523 1.6477 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4523 1.6477   -0.1313 0.434 1.6355 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.434 1.6355   -0.1313 0.4125 1.6313 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.4125 1.6313   -0.1313 0.391 1.6355 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.391 1.6355   -0.1313 0.3727 1.6477 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.3727 1.6477   -0.1313 0.3605 1.666 LAYER shadowhawkulleg
+TRI ld_black -0.1313 0.4125 1.6875   -0.1313 0.3605 1.666   -0.1313 0.3563 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3 1.6463   -0.1125 0.3 1.6125   -0.0281 0.3 1.6125   -0.0281 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.525 1.6463   -0.1125 0.525 1.6125   -0.1125 0.3 1.6125   -0.1125 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.525 1.6463   -0.0281 0.525 1.6125   -0.1125 0.525 1.6125   -0.1125 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3 1.6463   -0.0281 0.3 1.6125   -0.0281 0.525 1.6125   -0.0281 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.31 1.65   -0.0281 0.515 1.65   -0.0281 0.5081 1.6564   -0.0281 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3 1.6463   -0.0281 0.525 1.6463   -0.0281 0.515 1.65   -0.0281 0.31 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3178 1.6687   -0.0281 0.3169 1.6564   -0.0281 0.5081 1.6564   -0.0281 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3178 1.7063   -0.0281 0.3178 1.6687   -0.0281 0.5072 1.6687   -0.0281 0.5072 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3322 1.7411   -0.0281 0.3178 1.7063   -0.0281 0.5072 1.7063   -0.0281 0.4928 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3589 1.7678   -0.0281 0.3322 1.7411   -0.0281 0.4928 1.7411   -0.0281 0.4661 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3937 1.7822   -0.0281 0.3589 1.7678   -0.0281 0.4661 1.7678   -0.0281 0.4313 1.7822 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.31 1.65   -0.1125 0.515 1.65   -0.1125 0.525 1.6463   -0.1125 0.3 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.515 1.65   -0.1125 0.31 1.65   -0.1125 0.3169 1.6564   -0.1125 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3178 1.6687   -0.1125 0.3178 1.7063   -0.1125 0.5072 1.7063   -0.1125 0.5072 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5072 1.6687   -0.1125 0.5081 1.6564   -0.1125 0.3169 1.6564   -0.1125 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3322 1.7411   -0.1125 0.4928 1.7411   -0.1125 0.5072 1.7063   -0.1125 0.3178 1.7063 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3589 1.7678   -0.1125 0.4661 1.7678   -0.1125 0.4928 1.7411   -0.1125 0.3322 1.7411 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3937 1.7822   -0.1125 0.4313 1.7822   -0.1125 0.4661 1.7678   -0.1125 0.3589 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.515 1.65   -0.1125 0.5081 1.6564   -0.0281 0.5081 1.6564   -0.0281 0.515 1.65 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5081 1.6564   -0.1125 0.5072 1.6687   -0.0281 0.5072 1.6687   -0.0281 0.5081 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.515 1.65   -0.0281 0.515 1.65   -0.0281 0.525 1.6463   -0.1125 0.525 1.6463 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.31 1.65   -0.0281 0.31 1.65   -0.0281 0.3169 1.6564   -0.1125 0.3169 1.6564 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3169 1.6564   -0.0281 0.3169 1.6564   -0.0281 0.3178 1.6687   -0.1125 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.31 1.65   -0.1125 0.3 1.6463   -0.0281 0.3 1.6463   -0.0281 0.31 1.65 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.524 1.6907   -0.0281 0.524 1.6843   -0.0281 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.524 1.6907   -0.0281 0.5215 1.6921   -0.0281 0.5215 1.6829   -0.0281 0.524 1.6843 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.525 1.6875   -0.1125 0.524 1.6843   -0.1125 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.524 1.6907   -0.1125 0.524 1.6843   -0.1125 0.5215 1.6829   -0.1125 0.5215 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5127 1.6954   -0.1125 0.5215 1.6921   -0.1125 0.5215 1.6829   -0.1125 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5127 1.6796   -0.0281 0.5215 1.6829   -0.0281 0.5215 1.6921   -0.0281 0.5127 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5127 1.6954   -0.0281 0.5072 1.7063   -0.0281 0.5072 1.6687   -0.0281 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5072 1.6687   -0.1125 0.5072 1.7063   -0.1125 0.5127 1.6954   -0.1125 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5215 1.6829   -0.0281 0.5127 1.6796   -0.1125 0.5127 1.6796   -0.1125 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5127 1.6796   -0.0281 0.5072 1.6687   -0.1125 0.5072 1.6687   -0.1125 0.5127 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.524 1.6907   -0.1125 0.5215 1.6921   -0.0281 0.5215 1.6921   -0.0281 0.524 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.525 1.6875   -0.1125 0.524 1.6907   -0.0281 0.524 1.6907   -0.0281 0.525 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.524 1.6843   -0.1125 0.525 1.6875   -0.0281 0.525 1.6875   -0.0281 0.524 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5215 1.6829   -0.1125 0.524 1.6843   -0.0281 0.524 1.6843   -0.0281 0.5215 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5215 1.6921   -0.1125 0.5215 1.6921   -0.1125 0.5127 1.6954   -0.0281 0.5127 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5127 1.6954   -0.1125 0.5127 1.6954   -0.1125 0.5072 1.7063   -0.0281 0.5072 1.7063 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.5143 1.7332   -0.0281 0.5167 1.7272   -0.0281 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5143 1.7332   -0.0281 0.5115 1.7335   -0.0281 0.515 1.725   -0.0281 0.5167 1.7272 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.5164 1.7306   -0.1125 0.5167 1.7272   -0.1125 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5143 1.7332   -0.1125 0.5167 1.7272   -0.1125 0.515 1.725   -0.1125 0.5115 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5021 1.7331   -0.1125 0.5115 1.7335   -0.1125 0.515 1.725   -0.1125 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5081 1.7186   -0.0281 0.515 1.725   -0.0281 0.5115 1.7335   -0.0281 0.5021 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5021 1.7331   -0.0281 0.4928 1.7411   -0.0281 0.5072 1.7063   -0.0281 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5072 1.7063   -0.1125 0.4928 1.7411   -0.1125 0.5021 1.7331   -0.1125 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.515 1.725   -0.0281 0.5081 1.7186   -0.1125 0.5081 1.7186   -0.1125 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5081 1.7186   -0.0281 0.5072 1.7063   -0.1125 0.5072 1.7063   -0.1125 0.5081 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5143 1.7332   -0.1125 0.5115 1.7335   -0.0281 0.5115 1.7335   -0.0281 0.5143 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5164 1.7306   -0.1125 0.5143 1.7332   -0.0281 0.5143 1.7332   -0.0281 0.5164 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.5167 1.7272   -0.1125 0.5164 1.7306   -0.0281 0.5164 1.7306   -0.0281 0.5167 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.515 1.725   -0.1125 0.5167 1.7272   -0.0281 0.5167 1.7272   -0.0281 0.515 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5115 1.7335   -0.1125 0.5115 1.7335   -0.1125 0.5021 1.7331   -0.0281 0.5021 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.5021 1.7331   -0.1125 0.5021 1.7331   -0.1125 0.4928 1.7411   -0.0281 0.4928 1.7411 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.489 1.7686   -0.0281 0.4936 1.764   -0.0281 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.489 1.7686   -0.0281 0.4863 1.7678   -0.0281 0.4928 1.7613   -0.0281 0.4936 1.764 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.492 1.767   -0.1125 0.4936 1.764   -0.1125 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.489 1.7686   -0.1125 0.4936 1.764   -0.1125 0.4928 1.7613   -0.1125 0.4863 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4778 1.7639   -0.1125 0.4863 1.7678   -0.1125 0.4928 1.7613   -0.1125 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4889 1.7528   -0.0281 0.4928 1.7613   -0.0281 0.4863 1.7678   -0.0281 0.4778 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4778 1.7639   -0.0281 0.4661 1.7678   -0.0281 0.4928 1.7411   -0.0281 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4928 1.7411   -0.1125 0.4661 1.7678   -0.1125 0.4778 1.7639   -0.1125 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4928 1.7613   -0.0281 0.4889 1.7528   -0.1125 0.4889 1.7528   -0.1125 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4889 1.7528   -0.0281 0.4928 1.7411   -0.1125 0.4928 1.7411   -0.1125 0.4889 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.489 1.7686   -0.1125 0.4863 1.7678   -0.0281 0.4863 1.7678   -0.0281 0.489 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.492 1.767   -0.1125 0.489 1.7686   -0.0281 0.489 1.7686   -0.0281 0.492 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4936 1.764   -0.1125 0.492 1.767   -0.0281 0.492 1.767   -0.0281 0.4936 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4928 1.7613   -0.1125 0.4936 1.764   -0.0281 0.4936 1.764   -0.0281 0.4928 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4863 1.7678   -0.1125 0.4863 1.7678   -0.1125 0.4778 1.7639   -0.0281 0.4778 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4778 1.7639   -0.1125 0.4778 1.7639   -0.1125 0.4661 1.7678   -0.0281 0.4661 1.7678 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.4522 1.7917   -0.0281 0.4582 1.7893   -0.0281 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4522 1.7917   -0.0281 0.45 1.79   -0.0281 0.4585 1.7865   -0.0281 0.4582 1.7893 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.4556 1.7914   -0.1125 0.4582 1.7893   -0.1125 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4522 1.7917   -0.1125 0.4582 1.7893   -0.1125 0.4585 1.7865   -0.1125 0.45 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4436 1.7831   -0.1125 0.45 1.79   -0.1125 0.4585 1.7865   -0.1125 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4581 1.7771   -0.0281 0.4585 1.7865   -0.0281 0.45 1.79   -0.0281 0.4436 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4436 1.7831   -0.0281 0.4313 1.7822   -0.0281 0.4661 1.7678   -0.0281 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4661 1.7678   -0.1125 0.4313 1.7822   -0.1125 0.4436 1.7831   -0.1125 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4585 1.7865   -0.0281 0.4581 1.7771   -0.1125 0.4581 1.7771   -0.1125 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4581 1.7771   -0.0281 0.4661 1.7678   -0.1125 0.4661 1.7678   -0.1125 0.4581 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4522 1.7917   -0.1125 0.45 1.79   -0.0281 0.45 1.79   -0.0281 0.4522 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4556 1.7914   -0.1125 0.4522 1.7917   -0.0281 0.4522 1.7917   -0.0281 0.4556 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4582 1.7893   -0.1125 0.4556 1.7914   -0.0281 0.4556 1.7914   -0.0281 0.4582 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4585 1.7865   -0.1125 0.4582 1.7893   -0.0281 0.4582 1.7893   -0.0281 0.4585 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.45 1.79   -0.1125 0.45 1.79   -0.1125 0.4436 1.7831   -0.0281 0.4436 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4436 1.7831   -0.1125 0.4436 1.7831   -0.1125 0.4313 1.7822   -0.0281 0.4313 1.7822 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.4093 1.799   -0.0281 0.4157 1.799   -0.0281 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4093 1.799   -0.0281 0.4079 1.7965   -0.0281 0.4171 1.7965   -0.0281 0.4157 1.799 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.4125 1.8   -0.1125 0.4157 1.799   -0.1125 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4093 1.799   -0.1125 0.4157 1.799   -0.1125 0.4171 1.7965   -0.1125 0.4079 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4046 1.7877   -0.1125 0.4079 1.7965   -0.1125 0.4171 1.7965   -0.1125 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4204 1.7877   -0.0281 0.4171 1.7965   -0.0281 0.4079 1.7965   -0.0281 0.4046 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4046 1.7877   -0.0281 0.3937 1.7822   -0.0281 0.4313 1.7822   -0.0281 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4313 1.7822   -0.1125 0.3937 1.7822   -0.1125 0.4046 1.7877   -0.1125 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4171 1.7965   -0.0281 0.4204 1.7877   -0.1125 0.4204 1.7877   -0.1125 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4204 1.7877   -0.0281 0.4313 1.7822   -0.1125 0.4313 1.7822   -0.1125 0.4204 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4093 1.799   -0.1125 0.4079 1.7965   -0.0281 0.4079 1.7965   -0.0281 0.4093 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4125 1.8   -0.1125 0.4093 1.799   -0.0281 0.4093 1.799   -0.0281 0.4125 1.8 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4157 1.799   -0.1125 0.4125 1.8   -0.0281 0.4125 1.8   -0.0281 0.4157 1.799 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.4171 1.7965   -0.1125 0.4157 1.799   -0.0281 0.4157 1.799   -0.0281 0.4171 1.7965 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4079 1.7965   -0.1125 0.4079 1.7965   -0.1125 0.4046 1.7877   -0.0281 0.4046 1.7877 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.4046 1.7877   -0.1125 0.4046 1.7877   -0.1125 0.3937 1.7822   -0.0281 0.3937 1.7822 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.3668 1.7893   -0.0281 0.3728 1.7917   -0.0281 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3668 1.7893   -0.0281 0.3665 1.7865   -0.0281 0.375 1.79   -0.0281 0.3728 1.7917 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.3694 1.7914   -0.1125 0.3728 1.7917   -0.1125 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3668 1.7893   -0.1125 0.3728 1.7917   -0.1125 0.375 1.79   -0.1125 0.3665 1.7865 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3669 1.7771   -0.1125 0.3665 1.7865   -0.1125 0.375 1.79   -0.1125 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3814 1.7831   -0.0281 0.375 1.79   -0.0281 0.3665 1.7865   -0.0281 0.3669 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3669 1.7771   -0.0281 0.3589 1.7678   -0.0281 0.3937 1.7822   -0.0281 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3937 1.7822   -0.1125 0.3589 1.7678   -0.1125 0.3669 1.7771   -0.1125 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.375 1.79   -0.0281 0.3814 1.7831   -0.1125 0.3814 1.7831   -0.1125 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3814 1.7831   -0.0281 0.3937 1.7822   -0.1125 0.3937 1.7822   -0.1125 0.3814 1.7831 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3668 1.7893   -0.1125 0.3665 1.7865   -0.0281 0.3665 1.7865   -0.0281 0.3668 1.7893 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3694 1.7914   -0.1125 0.3668 1.7893   -0.0281 0.3668 1.7893   -0.0281 0.3694 1.7914 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3728 1.7917   -0.1125 0.3694 1.7914   -0.0281 0.3694 1.7914   -0.0281 0.3728 1.7917 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.375 1.79   -0.1125 0.3728 1.7917   -0.0281 0.3728 1.7917   -0.0281 0.375 1.79 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3665 1.7865   -0.1125 0.3665 1.7865   -0.1125 0.3669 1.7771   -0.0281 0.3669 1.7771 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3669 1.7771   -0.1125 0.3669 1.7771   -0.1125 0.3589 1.7678   -0.0281 0.3589 1.7678 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.3314 1.764   -0.0281 0.336 1.7686   -0.0281 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3314 1.764   -0.0281 0.3322 1.7613   -0.0281 0.3387 1.7678   -0.0281 0.336 1.7686 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.333 1.767   -0.1125 0.336 1.7686   -0.1125 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3314 1.764   -0.1125 0.336 1.7686   -0.1125 0.3387 1.7678   -0.1125 0.3322 1.7613 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3361 1.7528   -0.1125 0.3322 1.7613   -0.1125 0.3387 1.7678   -0.1125 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3472 1.7639   -0.0281 0.3387 1.7678   -0.0281 0.3322 1.7613   -0.0281 0.3361 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3361 1.7528   -0.0281 0.3322 1.7411   -0.0281 0.3589 1.7678   -0.0281 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3589 1.7678   -0.1125 0.3322 1.7411   -0.1125 0.3361 1.7528   -0.1125 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3387 1.7678   -0.0281 0.3472 1.7639   -0.1125 0.3472 1.7639   -0.1125 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3472 1.7639   -0.0281 0.3589 1.7678   -0.1125 0.3589 1.7678   -0.1125 0.3472 1.7639 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3314 1.764   -0.1125 0.3322 1.7613   -0.0281 0.3322 1.7613   -0.0281 0.3314 1.764 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.333 1.767   -0.1125 0.3314 1.764   -0.0281 0.3314 1.764   -0.0281 0.333 1.767 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.336 1.7686   -0.1125 0.333 1.767   -0.0281 0.333 1.767   -0.0281 0.336 1.7686 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3387 1.7678   -0.1125 0.336 1.7686   -0.0281 0.336 1.7686   -0.0281 0.3387 1.7678 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3322 1.7613   -0.1125 0.3322 1.7613   -0.1125 0.3361 1.7528   -0.0281 0.3361 1.7528 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3361 1.7528   -0.1125 0.3361 1.7528   -0.1125 0.3322 1.7411   -0.0281 0.3322 1.7411 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.3083 1.7272   -0.0281 0.3107 1.7332   -0.0281 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3083 1.7272   -0.0281 0.31 1.725   -0.0281 0.3135 1.7335   -0.0281 0.3107 1.7332 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.3086 1.7306   -0.1125 0.3107 1.7332   -0.1125 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3083 1.7272   -0.1125 0.3107 1.7332   -0.1125 0.3135 1.7335   -0.1125 0.31 1.725 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3169 1.7186   -0.1125 0.31 1.725   -0.1125 0.3135 1.7335   -0.1125 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3229 1.7331   -0.0281 0.3135 1.7335   -0.0281 0.31 1.725   -0.0281 0.3169 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3169 1.7186   -0.0281 0.3178 1.7063   -0.0281 0.3322 1.7411   -0.0281 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3322 1.7411   -0.1125 0.3178 1.7063   -0.1125 0.3169 1.7186   -0.1125 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3135 1.7335   -0.0281 0.3229 1.7331   -0.1125 0.3229 1.7331   -0.1125 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3229 1.7331   -0.0281 0.3322 1.7411   -0.1125 0.3322 1.7411   -0.1125 0.3229 1.7331 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3083 1.7272   -0.1125 0.31 1.725   -0.0281 0.31 1.725   -0.0281 0.3083 1.7272 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3086 1.7306   -0.1125 0.3083 1.7272   -0.0281 0.3083 1.7272   -0.0281 0.3086 1.7306 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3107 1.7332   -0.1125 0.3086 1.7306   -0.0281 0.3086 1.7306   -0.0281 0.3107 1.7332 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3135 1.7335   -0.1125 0.3107 1.7332   -0.0281 0.3107 1.7332   -0.0281 0.3135 1.7335 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.31 1.725   -0.1125 0.31 1.725   -0.1125 0.3169 1.7186   -0.0281 0.3169 1.7186 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3169 1.7186   -0.1125 0.3169 1.7186   -0.1125 0.3178 1.7063   -0.0281 0.3178 1.7063 LAYER shadowhawkulleg
+TRI ld_black -0.0281 0.301 1.6843   -0.0281 0.301 1.6907   -0.0281 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.301 1.6843   -0.0281 0.3035 1.6829   -0.0281 0.3035 1.6921   -0.0281 0.301 1.6907 LAYER shadowhawkulleg
+TRI ld_black -0.1125 0.3 1.6875   -0.1125 0.301 1.6907   -0.1125 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.301 1.6843   -0.1125 0.301 1.6907   -0.1125 0.3035 1.6921   -0.1125 0.3035 1.6829 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3123 1.6796   -0.1125 0.3035 1.6829   -0.1125 0.3035 1.6921   -0.1125 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3123 1.6954   -0.0281 0.3035 1.6921   -0.0281 0.3035 1.6829   -0.0281 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3123 1.6796   -0.0281 0.3178 1.6687   -0.0281 0.3178 1.7063   -0.0281 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3178 1.7063   -0.1125 0.3178 1.6687   -0.1125 0.3123 1.6796   -0.1125 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3035 1.6921   -0.0281 0.3123 1.6954   -0.1125 0.3123 1.6954   -0.1125 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3123 1.6954   -0.0281 0.3178 1.7063   -0.1125 0.3178 1.7063   -0.1125 0.3123 1.6954 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.301 1.6843   -0.1125 0.3035 1.6829   -0.0281 0.3035 1.6829   -0.0281 0.301 1.6843 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3 1.6875   -0.1125 0.301 1.6843   -0.0281 0.301 1.6843   -0.0281 0.3 1.6875 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.301 1.6907   -0.1125 0.3 1.6875   -0.0281 0.3 1.6875   -0.0281 0.301 1.6907 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3035 1.6921   -0.1125 0.301 1.6907   -0.0281 0.301 1.6907   -0.0281 0.3035 1.6921 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3035 1.6829   -0.1125 0.3035 1.6829   -0.1125 0.3123 1.6796   -0.0281 0.3123 1.6796 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3123 1.6796   -0.1125 0.3123 1.6796   -0.1125 0.3178 1.6687   -0.0281 0.3178 1.6687 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.3 1.6125   -0.1125 0.3 1.5   -0.0281 0.3 1.5   -0.0281 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.1125 0.525 1.6125   -0.1125 0.525 1.5   -0.1125 0.3 1.5   -0.1125 0.3 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.525 1.6125   -0.0281 0.525 1.5   -0.1125 0.525 1.5   -0.1125 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.0281 0.3 1.6125   -0.0281 0.3 1.5   -0.0281 0.525 1.5   -0.0281 0.525 1.6125 LAYER shadowhawkulleg
+QUAD ld_black -0.075 0.525 0.825   -0.075 0.525 1.425   -0.3 0.525 1.425   -0.3 0.525 0.825 LAYER shadowhawkulleg
+QUAD ld_black -0.3 0.525 0.825   -0.3 0.525 1.425   -0.3 0.15 1.425   -0.3 0.15 0.825 LAYER shadowhawkulleg
+QUAD ld_black -0.075 0.525 1.425   -0.075 0.525 0.825   -0.075 0.15 0.825   -0.075 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black -0.075 0.525 0.825   -0.3 0.525 0.825   -0.3 0.15 0.825   -0.075 0.15 0.825 LAYER shadowhawkulleg
+QUAD ld_black -0.375 0.15 0.75   -0.3 0.15 0.825   -0.3 0.15 1.425   -0.375 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0 0.15 0.75   -0.075 0.15 0.825   -0.3 0.15 0.825   -0.375 0.15 0.75 LAYER shadowhawkulleg
+QUAD ld_black 0 0.15 1.425   -0.075 0.15 1.425   -0.075 0.15 0.825   0 0.15 0.75 LAYER shadowhawkulleg
+QUAD ld_black -0.075 0.15 1.425   0 0.15 1.425   0 0.1688 1.4438   -0.075 0.1688 1.4438 LAYER shadowhawkulleg
+QUAD ld_black -0.375 0.225 1.5   -0.375 0.1688 1.4438   0 0.1688 1.4438   0 0.225 1.5 LAYER shadowhawkulleg
+QUAD ld_black -0.375 0.15 1.425   -0.3 0.15 1.425   -0.3 0.1688 1.4438   -0.375 0.1688 1.4438 LAYER shadowhawkulleg
+QUAD ld_black -0.3 0.1688 1.4438   -0.3 0.1688 1.425   -0.075 0.1688 1.425   -0.075 0.1688 1.4438 LAYER shadowhawkulleg
+TRI ld_black -0.075 0.1688 1.425   -0.075 0.15 1.425   -0.075 0.1688 1.4438 LAYER shadowhawkulleg
+TRI ld_black -0.3 0.1688 1.425   -0.3 0.1688 1.4438   -0.3 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_black -0.3 0.525 1.425   -0.075 0.525 1.425   -0.075 0.1688 1.425   -0.3 0.1688 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0 0.6 0.75   -0.375 0.6 0.75   -0.375 0.6 1.425   0 0.6 1.425 LAYER shadowhawkulleg
+QUAD ld_black -0.375 0.6 0.75   -0.375 0.15 0.75   -0.375 0.15 1.425   -0.375 0.6 1.425 LAYER shadowhawkulleg
+QUAD ld_black 0 0.6 1.425   0 0.15 1.425   0 0.15 0.75   0 0.6 0.75 LAYER shadowhawkulleg
+QUAD ld_black 0 0.6 0.75   0 0.15 0.75   -0.375 0.15 0.75   -0.375 0.6 0.75 LAYER shadowhawkulleg
+TRI ld_black 0 0.225 1.5   0 0.15 1.425   0 0.225 1.425 LAYER shadowhawkulleg
+TRI ld_black -0.375 0.225 1.5   -0.375 0.225 1.425   -0.375 0.15 1.425 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.45 -0.825   -0.075 0.45 -1.05   0 0.45 -1.125   0 0.45 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.45 -0.825   -0.075 0.45 -0.825   0 0.45 -0.75   -0.375 0.45 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.45 -1.05   -0.3 0.45 -0.825   -0.375 0.45 -0.75   -0.375 0.45 -1.125 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0.45 -1.125   -0.075 0.45 -1.05   -0.0984 0.45 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.45 -1.05   -0.2766 0.45 -1.125   -0.0984 0.45 -1.125   -0.075 0.45 -1.05 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2766 0.45 -1.125   -0.3 0.45 -1.05   -0.375 0.45 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.525 -1.05   -0.075 0.525 -1.05   -0.075 0.525 -0.825   -0.3 0.525 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.525 -1.05   -0.3 0.45 -1.05   -0.075 0.45 -1.05   -0.075 0.525 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.525 -0.825   -0.3 0.45 -0.825   -0.3 0.45 -1.05   -0.3 0.525 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.525 -0.825   -0.075 0.45 -0.825   -0.3 0.45 -0.825   -0.3 0.525 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.525 -1.05   -0.075 0.45 -1.05   -0.075 0.45 -0.825   -0.075 0.525 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.6 -0.75   -0.375 0.6 -0.75   -0.375 0.45 -0.75   0 0.45 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0.6 -0.75   -0.375 0.6 -1.125   -0.375 0.45 -1.125   -0.375 0.45 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.45 -0.75   0 0.45 -1.125   0 0.6 -1.125   0 0.6 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0.6 -0.75   0 0.6 -1.125   -0.0984 0.6 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.6 -0.75   -0.0984 0.6 -1.125   -0.2766 0.6 -1.125   -0.375 0.6 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray -0.375 0.6 -0.75   -0.2766 0.6 -1.125   -0.375 0.6 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.6 -1.125   0 0.6 -1.125   0 0.45 -1.125   -0.0984 0.45 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.45 -1.1813   -0.0984 0.45 -1.125   -0.2766 0.45 -1.125   -0.2766 0.45 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.6 -1.1813   -0.0984 0.6 -1.125   -0.0984 0.45 -1.125   -0.0984 0.45 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.6 -1.1813   -0.2766 0.6 -1.125   -0.0984 0.6 -1.125   -0.0984 0.6 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.45 -1.1813   -0.2766 0.45 -1.125   -0.2766 0.6 -1.125   -0.2766 0.6 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.6 -1.1813   -0.0984 0.45 -1.1813   -0.0863 0.45 -1.2094   -0.0863 0.6 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0863 0.6 -1.2094   -0.0863 0.45 -1.2094   -0.0656 0.45 -1.2375   -0.0656 0.6 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0.6 -1.2375   -0.0656 0.45 -1.2375   -0.0525 0.45 -1.2656   -0.0525 0.6 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0525 0.6 -1.2656   -0.0525 0.45 -1.2656   -0.0453 0.45 -1.2938   -0.0453 0.6 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0453 0.6 -1.3875   -0.0453 0.6 -1.2938   -0.0453 0.45 -1.2938   -0.0453 0.45 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.6 -1.3875   -0.0453 0.6 -1.3875   -0.0453 0.45 -1.3875   -0.1182 0.45 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.6 -1.3412   -0.1182 0.6 -1.3875   -0.1182 0.45 -1.3875   -0.1182 0.45 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.6 -1.3412   -0.1182 0.45 -1.3412   -0.1125 0.45 -1.3125   -0.1125 0.6 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.6 -1.2375   -0.0984 0.6 -1.1813   -0.0863 0.6 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.6 -1.2375   -0.0863 0.6 -1.2094   -0.0656 0.6 -1.2375   -0.0525 0.6 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.6 -1.3125   -0.1125 0.6 -1.2375   -0.0525 0.6 -1.2656   -0.0453 0.6 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.6 -1.3412   -0.1125 0.6 -1.3125   -0.0453 0.6 -1.2938   -0.0453 0.6 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0.6 -1.3875   -0.1182 0.6 -1.3875   -0.1182 0.6 -1.3412 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.45 -1.2375   -0.0863 0.45 -1.2094   -0.0984 0.45 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0.45 -1.2375   -0.0863 0.45 -1.2094   -0.1125 0.45 -1.2375   -0.0525 0.45 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.45 -1.3125   -0.0453 0.45 -1.2938   -0.0525 0.45 -1.2656   -0.1125 0.45 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.45 -1.3412   -0.0453 0.45 -1.3875   -0.0453 0.45 -1.2938   -0.1125 0.45 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0.45 -1.3875   -0.1182 0.45 -1.3412   -0.1182 0.45 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.45 -1.1813   -0.2766 0.6 -1.1813   -0.2888 0.6 -1.2094   -0.2888 0.45 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2888 0.45 -1.2094   -0.2888 0.6 -1.2094   -0.3094 0.6 -1.2375   -0.3094 0.45 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0.45 -1.2375   -0.3094 0.6 -1.2375   -0.3225 0.6 -1.2656   -0.3225 0.45 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3225 0.45 -1.2656   -0.3225 0.6 -1.2656   -0.3297 0.6 -1.2938   -0.3297 0.45 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3297 0.45 -1.3875   -0.3297 0.45 -1.2938   -0.3297 0.6 -1.2938   -0.3297 0.6 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.45 -1.3875   -0.3297 0.45 -1.3875   -0.3297 0.6 -1.3875   -0.2568 0.6 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.45 -1.3412   -0.2568 0.45 -1.3875   -0.2568 0.6 -1.3875   -0.2568 0.6 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.45 -1.3412   -0.2568 0.6 -1.3412   -0.2625 0.6 -1.3125   -0.2625 0.45 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.6 -1.2375   -0.2888 0.6 -1.2094   -0.2766 0.6 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0.6 -1.2375   -0.2888 0.6 -1.2094   -0.2625 0.6 -1.2375   -0.3225 0.6 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.6 -1.3125   -0.3297 0.6 -1.2938   -0.3225 0.6 -1.2656   -0.2625 0.6 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.6 -1.3412   -0.3297 0.6 -1.3875   -0.3297 0.6 -1.2938   -0.2625 0.6 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0.6 -1.3875   -0.2568 0.6 -1.3412   -0.2568 0.6 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.45 -1.2375   -0.2766 0.45 -1.1813   -0.2888 0.45 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.45 -1.2375   -0.2888 0.45 -1.2094   -0.3094 0.45 -1.2375   -0.3225 0.45 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.45 -1.3125   -0.2625 0.45 -1.2375   -0.3225 0.45 -1.2656   -0.3297 0.45 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.45 -1.3412   -0.2625 0.45 -1.3125   -0.3297 0.45 -1.2938   -0.3297 0.45 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0.45 -1.3875   -0.2568 0.45 -1.3875   -0.2568 0.45 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.45 -1.2838   -0.1182 0.6 -1.2838   -0.1125 0.6 -1.3125   -0.1125 0.45 -1.3125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1345 0.45 -1.2595   -0.1345 0.6 -1.2595   -0.1182 0.6 -1.2838   -0.1182 0.45 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1588 0.45 -1.2432   -0.1588 0.6 -1.2432   -0.1345 0.6 -1.2595   -0.1345 0.45 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1875 0.45 -1.2375   -0.1875 0.6 -1.2375   -0.1588 0.6 -1.2432   -0.1588 0.45 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2162 0.45 -1.2432   -0.2162 0.6 -1.2432   -0.1875 0.6 -1.2375   -0.1875 0.45 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2405 0.45 -1.2595   -0.2405 0.6 -1.2595   -0.2162 0.6 -1.2432   -0.2162 0.45 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.45 -1.2838   -0.2568 0.6 -1.2838   -0.2405 0.6 -1.2595   -0.2405 0.45 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.45 -1.3125   -0.2625 0.6 -1.3125   -0.2568 0.6 -1.2838   -0.2568 0.45 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0.6 -1.2838   -0.1125 0.6 -1.2375   -0.1125 0.6 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0.6 -1.2595   -0.1125 0.6 -1.2375   -0.1182 0.6 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0.6 -1.2432   -0.1125 0.6 -1.2375   -0.1345 0.6 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0.6 -1.2375   -0.1125 0.6 -1.2375   -0.1588 0.6 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0.6 -1.2432   -0.2625 0.6 -1.2375   -0.1875 0.6 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0.6 -1.2595   -0.2625 0.6 -1.2375   -0.2162 0.6 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0.6 -1.2838   -0.2625 0.6 -1.2375   -0.2405 0.6 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.6 -1.3125   -0.2625 0.6 -1.2375   -0.2568 0.6 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0.45 -1.2838   -0.2625 0.45 -1.2375   -0.2625 0.45 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0.45 -1.2595   -0.2625 0.45 -1.2375   -0.2568 0.45 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0.45 -1.2432   -0.2625 0.45 -1.2375   -0.2405 0.45 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0.45 -1.2375   -0.2625 0.45 -1.2375   -0.2162 0.45 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0.45 -1.2432   -0.1125 0.45 -1.2375   -0.1875 0.45 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0.45 -1.2595   -0.1125 0.45 -1.2375   -0.1588 0.45 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0.45 -1.2838   -0.1125 0.45 -1.2375   -0.1345 0.45 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.45 -1.3125   -0.1125 0.45 -1.2375   -0.1182 0.45 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.6 -1.1813   -0.1125 0.6 -1.2375   -0.2625 0.6 -1.2375   -0.2766 0.6 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.45 -1.1813   -0.2766 0.45 -1.1813   -0.2625 0.45 -1.2375   -0.1125 0.45 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.45 -1.125   -0.375 0.45 -1.125   -0.375 0.6 -1.125   -0.2766 0.6 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.75 -0.825   -0.075 0.75 -1.05   0 0.75 -1.125   0 0.75 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.75 -0.825   -0.075 0.75 -0.825   0 0.75 -0.75   -0.375 0.75 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.75 -1.05   -0.3 0.75 -0.825   -0.375 0.75 -0.75   -0.375 0.75 -1.125 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0.75 -1.125   -0.075 0.75 -1.05   -0.0984 0.75 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.75 -1.05   -0.2766 0.75 -1.125   -0.0984 0.75 -1.125   -0.075 0.75 -1.05 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2766 0.75 -1.125   -0.3 0.75 -1.05   -0.375 0.75 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.825 -1.05   -0.075 0.825 -1.05   -0.075 0.825 -0.825   -0.3 0.825 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.825 -1.05   -0.3 0.75 -1.05   -0.075 0.75 -1.05   -0.075 0.825 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3 0.825 -0.825   -0.3 0.75 -0.825   -0.3 0.75 -1.05   -0.3 0.825 -1.05 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.825 -0.825   -0.075 0.75 -0.825   -0.3 0.75 -0.825   -0.3 0.825 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.075 0.825 -1.05   -0.075 0.75 -1.05   -0.075 0.75 -0.825   -0.075 0.825 -0.825 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.9 -0.75   -0.375 0.9 -0.75   -0.375 0.75 -0.75   0 0.75 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.375 0.9 -0.75   -0.375 0.9 -1.125   -0.375 0.75 -1.125   -0.375 0.75 -0.75 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.75 -0.75   0 0.75 -1.125   0 0.9 -1.125   0 0.9 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray 0 0.9 -0.75   0 0.9 -1.125   -0.0984 0.9 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray 0 0.9 -0.75   -0.0984 0.9 -1.125   -0.2766 0.9 -1.125   -0.375 0.9 -0.75 LAYER shadowhawkulleg
+TRI ld_light_gray -0.375 0.9 -0.75   -0.2766 0.9 -1.125   -0.375 0.9 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.9 -1.125   0 0.9 -1.125   0 0.75 -1.125   -0.0984 0.75 -1.125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.75 -1.1813   -0.0984 0.75 -1.125   -0.2766 0.75 -1.125   -0.2766 0.75 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.9 -1.1813   -0.0984 0.9 -1.125   -0.0984 0.75 -1.125   -0.0984 0.75 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.9 -1.1813   -0.2766 0.9 -1.125   -0.0984 0.9 -1.125   -0.0984 0.9 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.75 -1.1813   -0.2766 0.75 -1.125   -0.2766 0.9 -1.125   -0.2766 0.9 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.9 -1.1813   -0.0984 0.75 -1.1813   -0.0863 0.75 -1.2094   -0.0863 0.9 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0863 0.9 -1.2094   -0.0863 0.75 -1.2094   -0.0656 0.75 -1.2375   -0.0656 0.9 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0.9 -1.2375   -0.0656 0.75 -1.2375   -0.0525 0.75 -1.2656   -0.0525 0.9 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0525 0.9 -1.2656   -0.0525 0.75 -1.2656   -0.0453 0.75 -1.2938   -0.0453 0.9 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0453 0.9 -1.3875   -0.0453 0.9 -1.2938   -0.0453 0.75 -1.2938   -0.0453 0.75 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.9 -1.3875   -0.0453 0.9 -1.3875   -0.0453 0.75 -1.3875   -0.1182 0.75 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.9 -1.3412   -0.1182 0.9 -1.3875   -0.1182 0.75 -1.3875   -0.1182 0.75 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.9 -1.3412   -0.1182 0.75 -1.3412   -0.1125 0.75 -1.3125   -0.1125 0.9 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.9 -1.2375   -0.0984 0.9 -1.1813   -0.0863 0.9 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.9 -1.2375   -0.0863 0.9 -1.2094   -0.0656 0.9 -1.2375   -0.0525 0.9 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.9 -1.3125   -0.1125 0.9 -1.2375   -0.0525 0.9 -1.2656   -0.0453 0.9 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.9 -1.3412   -0.1125 0.9 -1.3125   -0.0453 0.9 -1.2938   -0.0453 0.9 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0.9 -1.3875   -0.1182 0.9 -1.3875   -0.1182 0.9 -1.3412 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.75 -1.2375   -0.0863 0.75 -1.2094   -0.0984 0.75 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0656 0.75 -1.2375   -0.0863 0.75 -1.2094   -0.1125 0.75 -1.2375   -0.0525 0.75 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1125 0.75 -1.3125   -0.0453 0.75 -1.2938   -0.0525 0.75 -1.2656   -0.1125 0.75 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.75 -1.3412   -0.0453 0.75 -1.3875   -0.0453 0.75 -1.2938   -0.1125 0.75 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.0453 0.75 -1.3875   -0.1182 0.75 -1.3412   -0.1182 0.75 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.75 -1.1813   -0.2766 0.9 -1.1813   -0.2888 0.9 -1.2094   -0.2888 0.75 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2888 0.75 -1.2094   -0.2888 0.9 -1.2094   -0.3094 0.9 -1.2375   -0.3094 0.75 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0.75 -1.2375   -0.3094 0.9 -1.2375   -0.3225 0.9 -1.2656   -0.3225 0.75 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3225 0.75 -1.2656   -0.3225 0.9 -1.2656   -0.3297 0.9 -1.2938   -0.3297 0.75 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3297 0.75 -1.3875   -0.3297 0.75 -1.2938   -0.3297 0.9 -1.2938   -0.3297 0.9 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.75 -1.3875   -0.3297 0.75 -1.3875   -0.3297 0.9 -1.3875   -0.2568 0.9 -1.3875 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.75 -1.3412   -0.2568 0.75 -1.3875   -0.2568 0.9 -1.3875   -0.2568 0.9 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.75 -1.3412   -0.2568 0.9 -1.3412   -0.2625 0.9 -1.3125   -0.2625 0.75 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.9 -1.2375   -0.2888 0.9 -1.2094   -0.2766 0.9 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.3094 0.9 -1.2375   -0.2888 0.9 -1.2094   -0.2625 0.9 -1.2375   -0.3225 0.9 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.9 -1.3125   -0.3297 0.9 -1.2938   -0.3225 0.9 -1.2656   -0.2625 0.9 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.9 -1.3412   -0.3297 0.9 -1.3875   -0.3297 0.9 -1.2938   -0.2625 0.9 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0.9 -1.3875   -0.2568 0.9 -1.3412   -0.2568 0.9 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.75 -1.2375   -0.2766 0.75 -1.1813   -0.2888 0.75 -1.2094 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.75 -1.2375   -0.2888 0.75 -1.2094   -0.3094 0.75 -1.2375   -0.3225 0.75 -1.2656 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.75 -1.3125   -0.2625 0.75 -1.2375   -0.3225 0.75 -1.2656   -0.3297 0.75 -1.2938 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.75 -1.3412   -0.2625 0.75 -1.3125   -0.3297 0.75 -1.2938   -0.3297 0.75 -1.3875 LAYER shadowhawkulleg
+TRI ld_light_gray -0.3297 0.75 -1.3875   -0.2568 0.75 -1.3875   -0.2568 0.75 -1.3412 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1182 0.75 -1.2838   -0.1182 0.9 -1.2838   -0.1125 0.9 -1.3125   -0.1125 0.75 -1.3125 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1345 0.75 -1.2595   -0.1345 0.9 -1.2595   -0.1182 0.9 -1.2838   -0.1182 0.75 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1588 0.75 -1.2432   -0.1588 0.9 -1.2432   -0.1345 0.9 -1.2595   -0.1345 0.75 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.1875 0.75 -1.2375   -0.1875 0.9 -1.2375   -0.1588 0.9 -1.2432   -0.1588 0.75 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2162 0.75 -1.2432   -0.2162 0.9 -1.2432   -0.1875 0.9 -1.2375   -0.1875 0.75 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2405 0.75 -1.2595   -0.2405 0.9 -1.2595   -0.2162 0.9 -1.2432   -0.2162 0.75 -1.2432 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2568 0.75 -1.2838   -0.2568 0.9 -1.2838   -0.2405 0.9 -1.2595   -0.2405 0.75 -1.2595 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2625 0.75 -1.3125   -0.2625 0.9 -1.3125   -0.2568 0.9 -1.2838   -0.2568 0.75 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0.9 -1.2838   -0.1125 0.9 -1.2375   -0.1125 0.9 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0.9 -1.2595   -0.1125 0.9 -1.2375   -0.1182 0.9 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0.9 -1.2432   -0.1125 0.9 -1.2375   -0.1345 0.9 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0.9 -1.2375   -0.1125 0.9 -1.2375   -0.1588 0.9 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0.9 -1.2432   -0.2625 0.9 -1.2375   -0.1875 0.9 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0.9 -1.2595   -0.2625 0.9 -1.2375   -0.2162 0.9 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0.9 -1.2838   -0.2625 0.9 -1.2375   -0.2405 0.9 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2625 0.9 -1.3125   -0.2625 0.9 -1.2375   -0.2568 0.9 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2568 0.75 -1.2838   -0.2625 0.75 -1.2375   -0.2625 0.75 -1.3125 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2405 0.75 -1.2595   -0.2625 0.75 -1.2375   -0.2568 0.75 -1.2838 LAYER shadowhawkulleg
+TRI ld_light_gray -0.2162 0.75 -1.2432   -0.2625 0.75 -1.2375   -0.2405 0.75 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1875 0.75 -1.2375   -0.2625 0.75 -1.2375   -0.2162 0.75 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1588 0.75 -1.2432   -0.1125 0.75 -1.2375   -0.1875 0.75 -1.2375 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1345 0.75 -1.2595   -0.1125 0.75 -1.2375   -0.1588 0.75 -1.2432 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1182 0.75 -1.2838   -0.1125 0.75 -1.2375   -0.1345 0.75 -1.2595 LAYER shadowhawkulleg
+TRI ld_light_gray -0.1125 0.75 -1.3125   -0.1125 0.75 -1.2375   -0.1182 0.75 -1.2838 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.9 -1.1813   -0.1125 0.9 -1.2375   -0.2625 0.9 -1.2375   -0.2766 0.9 -1.1813 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.0984 0.75 -1.1813   -0.2766 0.75 -1.1813   -0.2625 0.75 -1.2375   -0.1125 0.75 -1.2375 LAYER shadowhawkulleg
+QUAD ld_light_gray -0.2766 0.75 -1.125   -0.375 0.75 -1.125   -0.375 0.9 -1.125   -0.2766 0.9 -1.125 LAYER shadowhawkulleg
+

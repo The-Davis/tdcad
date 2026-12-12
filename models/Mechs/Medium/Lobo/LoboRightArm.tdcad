@@ -1,0 +1,1576 @@
+﻿# Imported from LDraw: LoboRightArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+
+LAYER loborightarm
+
+# --- Sub-model / Layer: loborightarm (3 joined blocks, 1561 detail faces) ---
+BOX ld_dark_gray POS -0.1875 -1.275 0.375 SIZE 0.75 0.45 0.375 LAYER loborightarm
+BOX ld_dark_gray POS 0.1875 -0.225 0 SIZE 0.15 0.375 0.375 LAYER loborightarm
+BOX ld_dark_gray POS -0.1875 0.15 0.2625 SIZE 0.75 0.375 0.15 LAYER loborightarm
+QUAD ld_white -0.45 -1.4438 0.5625   -0.45 -1.1063 0.5625   -0.4875 -1.1063 0.5625   -0.4875 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white -0.3563 -1.4438 0.5625   -0.3563 -1.1063 0.5625   -0.3938 -1.1063 0.5625   -0.3938 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white -0.2625 -1.4438 0.5625   -0.2625 -1.1063 0.5625   -0.3 -1.1063 0.5625   -0.3 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white -0.1688 -1.4438 0.5625   -0.1688 -1.1063 0.5625   -0.2063 -1.1063 0.5625   -0.2063 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white -0.075 -1.4438 0.5625   -0.075 -1.1063 0.5625   -0.1125 -1.1063 0.5625   -0.1125 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white 0.0188 -1.4438 0.5625   0.0188 -1.1063 0.5625   -0.0188 -1.1063 0.5625   -0.0188 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_white 0.1125 -1.4438 0.5625   0.1125 -1.1063 0.5625   0.075 -1.1063 0.5625   0.075 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -1.5 0.5625   0.1125 -1.4438 0.5625   -0.4875 -1.4438 0.5625   -0.5625 -1.5 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -1.5 0.5625   -0.4875 -1.4438 0.5625   -0.4875 -1.1063 0.5625   -0.5625 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -1.05 0.5625   -0.4875 -1.1063 0.5625   0.1125 -1.1063 0.5625   0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -1.05 0.5625   0.1125 -1.1063 0.5625   0.1125 -1.4438 0.5625   0.1875 -1.5 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.4438 0.5625   0.075 -1.1063 0.5625   0.0188 -1.1063 0.5625   0.0188 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.0188 -1.4438 0.5625   -0.0188 -1.1063 0.5625   -0.075 -1.1063 0.5625   -0.075 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -1.4438 0.5625   -0.1125 -1.1063 0.5625   -0.1688 -1.1063 0.5625   -0.1688 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.2063 -1.4438 0.5625   -0.2063 -1.1063 0.5625   -0.2625 -1.1063 0.5625   -0.2625 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.4438 0.5625   -0.3 -1.1063 0.5625   -0.3563 -1.1063 0.5625   -0.3563 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.3938 -1.4438 0.5625   -0.3938 -1.1063 0.5625   -0.45 -1.1063 0.5625   -0.45 -1.4438 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -1.05 0.4875   -0.2625 -1.05 0.2625   -0.1875 -1.05 0.1875   -0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -1.05 0.4875   -0.2625 -1.05 0.4875   -0.1875 -1.05 0.5625   -0.5625 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -1.05 0.2625   -0.4875 -1.05 0.4875   -0.5625 -1.05 0.5625   -0.5625 -1.05 0.1875 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -1.05 0.1875   -0.2625 -1.05 0.2625   -0.3 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -1.05 0.2625   -0.45 -1.05 0.1875   -0.3 -1.05 0.1875   -0.2625 -1.05 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.45 -1.05 0.1875   -0.4875 -1.05 0.2625   -0.5625 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.975 0.2625   -0.2625 -0.975 0.2625   -0.2625 -0.975 0.4875   -0.4875 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.975 0.2625   -0.4875 -1.05 0.2625   -0.2625 -1.05 0.2625   -0.2625 -0.975 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.975 0.4875   -0.4875 -1.05 0.4875   -0.4875 -1.05 0.2625   -0.4875 -0.975 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.975 0.4875   -0.2625 -1.05 0.4875   -0.4875 -1.05 0.4875   -0.4875 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.975 0.2625   -0.2625 -1.05 0.2625   -0.2625 -1.05 0.4875   -0.2625 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.9 0.5625   -0.5625 -0.9 0.5625   -0.5625 -1.05 0.5625   -0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.9 0.5625   -0.5625 -0.9 0.1875   -0.5625 -1.05 0.1875   -0.5625 -1.05 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -0.9 0.5625   -0.1875 -0.9 0.1875   -0.3 -0.9 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.9 0.5625   -0.3 -0.9 0.1875   -0.45 -0.9 0.1875   -0.5625 -0.9 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.5625 -0.9 0.5625   -0.45 -0.9 0.1875   -0.5625 -0.9 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.9 0.1875   -0.1875 -0.9 0.1875   -0.1875 -1.05 0.1875   -0.3 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.05 0.1219   -0.3 -1.05 0.1875   -0.45 -1.05 0.1875   -0.45 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.9 0.1219   -0.3 -0.9 0.1875   -0.3 -1.05 0.1875   -0.3 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.9 0.1219   -0.45 -0.9 0.1875   -0.3 -0.9 0.1875   -0.3 -0.9 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -1.05 0.1219   -0.45 -1.05 0.1875   -0.45 -0.9 0.1875   -0.45 -0.9 0.1219 LAYER loborightarm
+TRI ld_dark_gray -0.4443 -1.05 0.0287   -0.45 -1.05 0.075   -0.45 -1.05 0 LAYER loborightarm
+TRI ld_dark_gray -0.428 -1.05 0.053   -0.45 -1.05 0.075   -0.4443 -1.05 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.4037 -1.05 0.0693   -0.45 -1.05 0.075   -0.428 -1.05 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 -1.05 0.075   -0.45 -1.05 0.075   -0.4037 -1.05 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3463 -1.05 0.0693   -0.3 -1.05 0.075   -0.375 -1.05 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.322 -1.05 0.053   -0.3 -1.05 0.075   -0.3463 -1.05 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3057 -1.05 0.0287   -0.3 -1.05 0.075   -0.322 -1.05 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.3 -1.05 0   -0.3 -1.05 0.075   -0.3057 -1.05 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.45 -1.05 0.1219   -0.375 -1.05 0.075   -0.3 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.05 0.075   -0.2885 -1.05 0.0982   -0.3 -1.05 0.1219   -0.375 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -1.05 0.075   -0.45 -1.05 0.1219   -0.4615 -1.05 0.0982   -0.45 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.9 0.1219   -0.3 -1.05 0.1219   -0.2885 -1.05 0.0982   -0.2885 -0.9 0.0982 LAYER loborightarm
+TRI ld_dark_gray -0.3057 -0.9 0.0287   -0.3 -0.9 0.075   -0.3 -0.9 0 LAYER loborightarm
+TRI ld_dark_gray -0.322 -0.9 0.053   -0.3 -0.9 0.075   -0.3057 -0.9 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.3463 -0.9 0.0693   -0.3 -0.9 0.075   -0.322 -0.9 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 -0.9 0.075   -0.3 -0.9 0.075   -0.3463 -0.9 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4037 -0.9 0.0693   -0.45 -0.9 0.075   -0.375 -0.9 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.428 -0.9 0.053   -0.45 -0.9 0.075   -0.4037 -0.9 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4443 -0.9 0.0287   -0.45 -0.9 0.075   -0.428 -0.9 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.45 -0.9 0   -0.45 -0.9 0.075   -0.4443 -0.9 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.3 -0.9 0.1219   -0.375 -0.9 0.075   -0.45 -0.9 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.9 0.075   -0.4615 -0.9 0.0982   -0.45 -0.9 0.1219   -0.375 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -0.9 0.075   -0.3 -0.9 0.1219   -0.2885 -0.9 0.0982   -0.3 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -1.05 0.1219   -0.45 -0.9 0.1219   -0.4615 -0.9 0.0982   -0.4615 -1.05 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -1.05 0   -0.4443 -1.05 -0.0287   -0.4443 -0.9 -0.0287   -0.45 -0.9 0 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -1.05 0.0287   -0.45 -1.05 0   -0.45 -0.9 0   -0.4443 -0.9 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.428 -1.05 0.053   -0.4443 -1.05 0.0287   -0.4443 -0.9 0.0287   -0.428 -0.9 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.4037 -1.05 0.0693   -0.428 -1.05 0.053   -0.428 -0.9 0.053   -0.4037 -0.9 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -1.05 0.075   -0.4037 -1.05 0.0693   -0.4037 -0.9 0.0693   -0.375 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3463 -1.05 0.0693   -0.375 -1.05 0.075   -0.375 -0.9 0.075   -0.3463 -0.9 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.322 -1.05 0.053   -0.3463 -1.05 0.0693   -0.3463 -0.9 0.0693   -0.322 -0.9 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -1.05 0.0287   -0.322 -1.05 0.053   -0.322 -0.9 0.053   -0.3057 -0.9 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.05 -0   -0.3057 -1.05 0.0287   -0.3057 -0.9 0.0287   -0.3 -0.9 -0 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -1.05 -0.0287   -0.3 -1.05 -0   -0.3 -0.9 -0   -0.3057 -0.9 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.9 -0.075   -0.279 -0.9 -0.075   -0.279 -1.05 -0.075   -0.3057 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.9 -0.075   -0.3057 -1.05 -0.075   -0.3057 -1.05 -0.0287   -0.3057 -0.9 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.2885 -0.9 0.0982   -0.279 -0.9 -0.075   -0.3 -0.9 0   -0.3 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.279 -0.9 -0.075   -0.3057 -0.9 -0.075   -0.3057 -0.9 -0.0287   -0.3 -0.9 0 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.05 0.075   -0.3 -1.05 0   -0.279 -1.05 -0.075   -0.2885 -1.05 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -1.05 0   -0.3057 -1.05 -0.0287   -0.3057 -1.05 -0.075   -0.279 -1.05 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.2539 -0.9 -0.0243   -0.2578 -0.9 0.0475   -0.2519 -0.9 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -0.9 -0.0547   -0.279 -0.9 -0.075   -0.2885 -0.9 0.0982   -0.2707 -0.9 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -0.9 -0.0243   -0.2634 -0.9 -0.0547   -0.2707 -0.9 0.0779   -0.2578 -0.9 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.2539 -1.05 -0.0243   -0.2519 -1.05 0.0116   -0.2578 -1.05 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -1.05 -0.0547   -0.2707 -1.05 0.0779   -0.2885 -1.05 0.0982   -0.279 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -1.05 -0.0243   -0.2578 -1.05 0.0475   -0.2707 -1.05 0.0779   -0.2634 -1.05 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -0.9 -0.0547   -0.2634 -1.05 -0.0547   -0.279 -1.05 -0.075   -0.279 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -0.9 -0.0243   -0.2539 -1.05 -0.0243   -0.2634 -1.05 -0.0547   -0.2634 -0.9 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.2519 -0.9 0.0116   -0.2519 -1.05 0.0116   -0.2539 -1.05 -0.0243   -0.2539 -0.9 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.2578 -0.9 0.0475   -0.2578 -1.05 0.0475   -0.2519 -1.05 0.0116   -0.2519 -0.9 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.2707 -0.9 0.0779   -0.2707 -1.05 0.0779   -0.2578 -1.05 0.0475   -0.2578 -0.9 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.2885 -0.9 0.0982   -0.2885 -1.05 0.0982   -0.2707 -1.05 0.0779   -0.2707 -0.9 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -1.05 -0.075   -0.471 -1.05 -0.075   -0.471 -0.9 -0.075   -0.4443 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -1.05 -0.075   -0.4443 -0.9 -0.075   -0.4443 -0.9 -0.0287   -0.4443 -1.05 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.4615 -1.05 0.0982   -0.471 -1.05 -0.075   -0.45 -1.05 0   -0.45 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.471 -1.05 -0.075   -0.4443 -1.05 -0.075   -0.4443 -1.05 -0.0287   -0.45 -1.05 0 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.9 0.075   -0.45 -0.9 0   -0.471 -0.9 -0.075   -0.4615 -0.9 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.9 0   -0.4443 -0.9 -0.0287   -0.4443 -0.9 -0.075   -0.471 -0.9 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.4961 -1.05 -0.0243   -0.4922 -1.05 0.0475   -0.4981 -1.05 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -1.05 -0.0547   -0.471 -1.05 -0.075   -0.4615 -1.05 0.0982   -0.4793 -1.05 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -1.05 -0.0243   -0.4866 -1.05 -0.0547   -0.4793 -1.05 0.0779   -0.4922 -1.05 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.4961 -0.9 -0.0243   -0.4981 -0.9 0.0116   -0.4922 -0.9 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -0.9 -0.0547   -0.4793 -0.9 0.0779   -0.4615 -0.9 0.0982   -0.471 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -0.9 -0.0243   -0.4922 -0.9 0.0475   -0.4793 -0.9 0.0779   -0.4866 -0.9 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -1.05 -0.0547   -0.4866 -0.9 -0.0547   -0.471 -0.9 -0.075   -0.471 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -1.05 -0.0243   -0.4961 -0.9 -0.0243   -0.4866 -0.9 -0.0547   -0.4866 -1.05 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.4981 -1.05 0.0116   -0.4981 -0.9 0.0116   -0.4961 -0.9 -0.0243   -0.4961 -1.05 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.4922 -1.05 0.0475   -0.4922 -0.9 0.0475   -0.4981 -0.9 0.0116   -0.4981 -1.05 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.4793 -1.05 0.0779   -0.4793 -0.9 0.0779   -0.4922 -0.9 0.0475   -0.4922 -1.05 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.4615 -1.05 0.0982   -0.4615 -0.9 0.0982   -0.4793 -0.9 0.0779   -0.4793 -1.05 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -1.05 0.1875   -0.5625 -1.05 0.1875   -0.5625 -0.9 0.1875   -0.45 -0.9 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -1.05 0.4875   0.1125 -1.05 0.2625   0.1875 -1.05 0.1875   0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -1.05 0.4875   0.1125 -1.05 0.4875   0.1875 -1.05 0.5625   -0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -1.05 0.2625   -0.1125 -1.05 0.4875   -0.1875 -1.05 0.5625   -0.1875 -1.05 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -1.05 0.1875   0.1125 -1.05 0.2625   0.075 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -1.05 0.2625   -0.075 -1.05 0.1875   0.075 -1.05 0.1875   0.1125 -1.05 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.075 -1.05 0.1875   -0.1125 -1.05 0.2625   -0.1875 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.975 0.2625   0.1125 -0.975 0.2625   0.1125 -0.975 0.4875   -0.1125 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.975 0.2625   -0.1125 -1.05 0.2625   0.1125 -1.05 0.2625   0.1125 -0.975 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.975 0.4875   -0.1125 -1.05 0.4875   -0.1125 -1.05 0.2625   -0.1125 -0.975 0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.975 0.4875   0.1125 -1.05 0.4875   -0.1125 -1.05 0.4875   -0.1125 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.975 0.2625   0.1125 -1.05 0.2625   0.1125 -1.05 0.4875   0.1125 -0.975 0.4875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.9 0.5625   -0.1875 -0.9 0.5625   -0.1875 -1.05 0.5625   0.1875 -1.05 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -1.05 0.5625   0.1875 -1.05 0.1875   0.1875 -0.9 0.1875   0.1875 -0.9 0.5625 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.9 0.5625   0.1875 -0.9 0.1875   0.075 -0.9 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.9 0.5625   0.075 -0.9 0.1875   -0.075 -0.9 0.1875   -0.1875 -0.9 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -0.9 0.5625   -0.075 -0.9 0.1875   -0.1875 -0.9 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.9 0.1875   0.1875 -0.9 0.1875   0.1875 -1.05 0.1875   0.075 -1.05 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.05 0.1219   0.075 -1.05 0.1875   -0.075 -1.05 0.1875   -0.075 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.9 0.1219   0.075 -0.9 0.1875   0.075 -1.05 0.1875   0.075 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.9 0.1219   -0.075 -0.9 0.1875   0.075 -0.9 0.1875   0.075 -0.9 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -1.05 0.1219   -0.075 -1.05 0.1875   -0.075 -0.9 0.1875   -0.075 -0.9 0.1219 LAYER loborightarm
+TRI ld_dark_gray -0.0693 -1.05 0.0287   -0.075 -1.05 0.075   -0.075 -1.05 0 LAYER loborightarm
+TRI ld_dark_gray -0.053 -1.05 0.053   -0.075 -1.05 0.075   -0.0693 -1.05 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.0287 -1.05 0.0693   -0.075 -1.05 0.075   -0.053 -1.05 0.053 LAYER loborightarm
+TRI ld_dark_gray 0 -1.05 0.075   -0.075 -1.05 0.075   -0.0287 -1.05 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0287 -1.05 0.0693   0.075 -1.05 0.075   0 -1.05 0.075 LAYER loborightarm
+TRI ld_dark_gray 0.053 -1.05 0.053   0.075 -1.05 0.075   0.0287 -1.05 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0693 -1.05 0.0287   0.075 -1.05 0.075   0.053 -1.05 0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -1.05 0   0.075 -1.05 0.075   0.0693 -1.05 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.075 -1.05 0.1219   0 -1.05 0.075   0.075 -1.05 0.1219 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.05 0.075   0.0865 -1.05 0.0982   0.075 -1.05 0.1219   0 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 -1.05 0.075   -0.075 -1.05 0.1219   -0.0865 -1.05 0.0982   -0.075 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.9 0.1219   0.075 -1.05 0.1219   0.0865 -1.05 0.0982   0.0865 -0.9 0.0982 LAYER loborightarm
+TRI ld_dark_gray 0.0693 -0.9 0.0287   0.075 -0.9 0.075   0.075 -0.9 0 LAYER loborightarm
+TRI ld_dark_gray 0.053 -0.9 0.053   0.075 -0.9 0.075   0.0693 -0.9 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.0287 -0.9 0.0693   0.075 -0.9 0.075   0.053 -0.9 0.053 LAYER loborightarm
+TRI ld_dark_gray 0 -0.9 0.075   0.075 -0.9 0.075   0.0287 -0.9 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0287 -0.9 0.0693   -0.075 -0.9 0.075   0 -0.9 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.053 -0.9 0.053   -0.075 -0.9 0.075   -0.0287 -0.9 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0693 -0.9 0.0287   -0.075 -0.9 0.075   -0.053 -0.9 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.9 0   -0.075 -0.9 0.075   -0.0693 -0.9 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.9 0.1219   0 -0.9 0.075   -0.075 -0.9 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.9 0.075   -0.0865 -0.9 0.0982   -0.075 -0.9 0.1219   0 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.9 0.075   0.075 -0.9 0.1219   0.0865 -0.9 0.0982   0.075 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -1.05 0.1219   -0.075 -0.9 0.1219   -0.0865 -0.9 0.0982   -0.0865 -1.05 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -1.05 0   -0.0693 -1.05 -0.0287   -0.0693 -0.9 -0.0287   -0.075 -0.9 0 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -1.05 0.0287   -0.075 -1.05 0   -0.075 -0.9 0   -0.0693 -0.9 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.053 -1.05 0.053   -0.0693 -1.05 0.0287   -0.0693 -0.9 0.0287   -0.053 -0.9 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 -1.05 0.0693   -0.053 -1.05 0.053   -0.053 -0.9 0.053   -0.0287 -0.9 0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0 -1.05 0.075   -0.0287 -1.05 0.0693   -0.0287 -0.9 0.0693   0 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 -1.05 0.0693   0 -1.05 0.075   0 -0.9 0.075   0.0287 -0.9 0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0.053 -1.05 0.053   0.0287 -1.05 0.0693   0.0287 -0.9 0.0693   0.053 -0.9 0.053 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -1.05 0.0287   0.053 -1.05 0.053   0.053 -0.9 0.053   0.0693 -0.9 0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.05 -0   0.0693 -1.05 0.0287   0.0693 -0.9 0.0287   0.075 -0.9 -0 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -1.05 -0.0287   0.075 -1.05 -0   0.075 -0.9 -0   0.0693 -0.9 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.9 -0.075   0.096 -0.9 -0.075   0.096 -1.05 -0.075   0.0693 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.9 -0.075   0.0693 -1.05 -0.075   0.0693 -1.05 -0.0287   0.0693 -0.9 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0865 -0.9 0.0982   0.096 -0.9 -0.075   0.075 -0.9 0   0.075 -0.9 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.096 -0.9 -0.075   0.0693 -0.9 -0.075   0.0693 -0.9 -0.0287   0.075 -0.9 0 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.05 0.075   0.075 -1.05 0   0.096 -1.05 -0.075   0.0865 -1.05 0.0982 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -1.05 0   0.0693 -1.05 -0.0287   0.0693 -1.05 -0.075   0.096 -1.05 -0.075 LAYER loborightarm
+TRI ld_dark_gray 0.1211 -0.9 -0.0243   0.1172 -0.9 0.0475   0.1231 -0.9 0.0116 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -0.9 -0.0547   0.096 -0.9 -0.075   0.0865 -0.9 0.0982   0.1043 -0.9 0.0779 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -0.9 -0.0243   0.1116 -0.9 -0.0547   0.1043 -0.9 0.0779   0.1172 -0.9 0.0475 LAYER loborightarm
+TRI ld_dark_gray 0.1211 -1.05 -0.0243   0.1231 -1.05 0.0116   0.1172 -1.05 0.0475 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -1.05 -0.0547   0.1043 -1.05 0.0779   0.0865 -1.05 0.0982   0.096 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -1.05 -0.0243   0.1172 -1.05 0.0475   0.1043 -1.05 0.0779   0.1116 -1.05 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -0.9 -0.0547   0.1116 -1.05 -0.0547   0.096 -1.05 -0.075   0.096 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -0.9 -0.0243   0.1211 -1.05 -0.0243   0.1116 -1.05 -0.0547   0.1116 -0.9 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray 0.1231 -0.9 0.0116   0.1231 -1.05 0.0116   0.1211 -1.05 -0.0243   0.1211 -0.9 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray 0.1172 -0.9 0.0475   0.1172 -1.05 0.0475   0.1231 -1.05 0.0116   0.1231 -0.9 0.0116 LAYER loborightarm
+QUAD ld_dark_gray 0.1043 -0.9 0.0779   0.1043 -1.05 0.0779   0.1172 -1.05 0.0475   0.1172 -0.9 0.0475 LAYER loborightarm
+QUAD ld_dark_gray 0.0865 -0.9 0.0982   0.0865 -1.05 0.0982   0.1043 -1.05 0.0779   0.1043 -0.9 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -1.05 -0.075   -0.096 -1.05 -0.075   -0.096 -0.9 -0.075   -0.0693 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -1.05 -0.075   -0.0693 -0.9 -0.075   -0.0693 -0.9 -0.0287   -0.0693 -1.05 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.0865 -1.05 0.0982   -0.096 -1.05 -0.075   -0.075 -1.05 0   -0.075 -1.05 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.096 -1.05 -0.075   -0.0693 -1.05 -0.075   -0.0693 -1.05 -0.0287   -0.075 -1.05 0 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.9 0.075   -0.075 -0.9 0   -0.096 -0.9 -0.075   -0.0865 -0.9 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.9 0   -0.0693 -0.9 -0.0287   -0.0693 -0.9 -0.075   -0.096 -0.9 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.1211 -1.05 -0.0243   -0.1172 -1.05 0.0475   -0.1231 -1.05 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -1.05 -0.0547   -0.096 -1.05 -0.075   -0.0865 -1.05 0.0982   -0.1043 -1.05 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -1.05 -0.0243   -0.1116 -1.05 -0.0547   -0.1043 -1.05 0.0779   -0.1172 -1.05 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.1211 -0.9 -0.0243   -0.1231 -0.9 0.0116   -0.1172 -0.9 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -0.9 -0.0547   -0.1043 -0.9 0.0779   -0.0865 -0.9 0.0982   -0.096 -0.9 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -0.9 -0.0243   -0.1172 -0.9 0.0475   -0.1043 -0.9 0.0779   -0.1116 -0.9 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -1.05 -0.0547   -0.1116 -0.9 -0.0547   -0.096 -0.9 -0.075   -0.096 -1.05 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -1.05 -0.0243   -0.1211 -0.9 -0.0243   -0.1116 -0.9 -0.0547   -0.1116 -1.05 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.1231 -1.05 0.0116   -0.1231 -0.9 0.0116   -0.1211 -0.9 -0.0243   -0.1211 -1.05 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.1172 -1.05 0.0475   -0.1172 -0.9 0.0475   -0.1231 -0.9 0.0116   -0.1231 -1.05 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.1043 -1.05 0.0779   -0.1043 -0.9 0.0779   -0.1172 -0.9 0.0475   -0.1172 -1.05 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.0865 -1.05 0.0982   -0.0865 -0.9 0.0982   -0.1043 -0.9 0.0779   -0.1043 -1.05 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -1.05 0.1875   -0.1875 -1.05 0.1875   -0.1875 -0.9 0.1875   -0.075 -0.9 0.1875 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4875 -0.8063 0.375   -0.4789 -0.8063 0.3319 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4789 -0.8063 0.3319   -0.4545 -0.8063 0.2955 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4545 -0.8063 0.2955   -0.4181 -0.8063 0.2711 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4181 -0.8063 0.2711   -0.375 -0.8063 0.2625 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.375 -0.8063 0.2625   -0.3319 -0.8063 0.2711 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.3319 -0.8063 0.2711   -0.2955 -0.8063 0.2955 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.2955 -0.8063 0.2955   -0.2711 -0.8063 0.3319 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.2711 -0.8063 0.3319   -0.2625 -0.8063 0.375 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.2625 -0.8063 0.375   -0.2711 -0.8063 0.4181 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.2711 -0.8063 0.4181   -0.2955 -0.8063 0.4545 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.2955 -0.8063 0.4545   -0.3319 -0.8063 0.4789 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.3319 -0.8063 0.4789   -0.375 -0.8063 0.4875 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.375 -0.8063 0.4875   -0.4181 -0.8063 0.4789 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4181 -0.8063 0.4789   -0.4545 -0.8063 0.4545 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4545 -0.8063 0.4545   -0.4789 -0.8063 0.4181 LAYER loborightarm
+TRI ld_light_gray -0.375 -0.8063 0.375   -0.4789 -0.8063 0.4181   -0.4875 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.8063 0.2018   -0.3176 -0.8063 0.2364   -0.375 -0.8063 0.225   -0.375 -0.8063 0.1875 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.8063 0.2424   -0.2689 -0.8063 0.2689   -0.3176 -0.8063 0.2364   -0.3032 -0.8063 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.8063 0.3032   -0.2364 -0.8063 0.3176   -0.2689 -0.8063 0.2689   -0.2424 -0.8063 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.8063 0.375   -0.225 -0.8063 0.375   -0.2364 -0.8063 0.3176   -0.2018 -0.8063 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.8063 0.4468   -0.2364 -0.8063 0.4324   -0.225 -0.8063 0.375   -0.1875 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.8063 0.5076   -0.2689 -0.8063 0.4811   -0.2364 -0.8063 0.4324   -0.2018 -0.8063 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.8063 0.5482   -0.3176 -0.8063 0.5136   -0.2689 -0.8063 0.4811   -0.2424 -0.8063 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.8063 0.5625   -0.375 -0.8063 0.525   -0.3176 -0.8063 0.5136   -0.3032 -0.8063 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.8063 0.5482   -0.4324 -0.8063 0.5136   -0.375 -0.8063 0.525   -0.375 -0.8063 0.5625 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.8063 0.5076   -0.4811 -0.8063 0.4811   -0.4324 -0.8063 0.5136   -0.4468 -0.8063 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.8063 0.4468   -0.5136 -0.8063 0.4324   -0.4811 -0.8063 0.4811   -0.5076 -0.8063 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.5625 -0.8063 0.375   -0.525 -0.8063 0.375   -0.5136 -0.8063 0.4324   -0.5482 -0.8063 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.8063 0.3032   -0.5136 -0.8063 0.3176   -0.525 -0.8063 0.375   -0.5625 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.8063 0.2424   -0.4811 -0.8063 0.2689   -0.5136 -0.8063 0.3176   -0.5482 -0.8063 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.8063 0.2018   -0.4324 -0.8063 0.2364   -0.4811 -0.8063 0.2689   -0.5076 -0.8063 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.8063 0.1875   -0.375 -0.8063 0.225   -0.4324 -0.8063 0.2364   -0.4468 -0.8063 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.8063 0.375   -0.2018 -0.8063 0.3032   -0.2018 -0.75 0.3032   -0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.8063 0.3032   -0.2424 -0.8063 0.2424   -0.2424 -0.75 0.2424   -0.2018 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.8063 0.2424   -0.3032 -0.8063 0.2018   -0.3032 -0.75 0.2018   -0.2424 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.8063 0.2018   -0.375 -0.8063 0.1875   -0.375 -0.75 0.1875   -0.3032 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.8063 0.1875   -0.4468 -0.8063 0.2018   -0.4468 -0.75 0.2018   -0.375 -0.75 0.1875 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.8063 0.2018   -0.5076 -0.8063 0.2424   -0.5076 -0.75 0.2424   -0.4468 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.8063 0.2424   -0.5482 -0.8063 0.3032   -0.5482 -0.75 0.3032   -0.5076 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.8063 0.3032   -0.5625 -0.8063 0.375   -0.5625 -0.75 0.375   -0.5482 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.5625 -0.8063 0.375   -0.5482 -0.8063 0.4468   -0.5482 -0.75 0.4468   -0.5625 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.8063 0.4468   -0.5076 -0.8063 0.5076   -0.5076 -0.75 0.5076   -0.5482 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.8063 0.5076   -0.4468 -0.8063 0.5482   -0.4468 -0.75 0.5482   -0.5076 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.8063 0.5482   -0.375 -0.8063 0.5625   -0.375 -0.75 0.5625   -0.4468 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.8063 0.5625   -0.3032 -0.8063 0.5482   -0.3032 -0.75 0.5482   -0.375 -0.75 0.5625 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.8063 0.5482   -0.2424 -0.8063 0.5076   -0.2424 -0.75 0.5076   -0.3032 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.8063 0.5076   -0.2018 -0.8063 0.4468   -0.2018 -0.75 0.4468   -0.2424 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.8063 0.4468   -0.1875 -0.8063 0.375   -0.1875 -0.75 0.375   -0.2018 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.75 0.2018   -0.4324 -0.75 0.2364   -0.375 -0.75 0.225   -0.375 -0.75 0.1875 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.75 0.2424   -0.4811 -0.75 0.2689   -0.4324 -0.75 0.2364   -0.4468 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.75 0.3032   -0.5136 -0.75 0.3176   -0.4811 -0.75 0.2689   -0.5076 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.5625 -0.75 0.375   -0.525 -0.75 0.375   -0.5136 -0.75 0.3176   -0.5482 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.5482 -0.75 0.4468   -0.5136 -0.75 0.4324   -0.525 -0.75 0.375   -0.5625 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.5076 -0.75 0.5076   -0.4811 -0.75 0.4811   -0.5136 -0.75 0.4324   -0.5482 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.4468 -0.75 0.5482   -0.4324 -0.75 0.5136   -0.4811 -0.75 0.4811   -0.5076 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.75 0.5625   -0.375 -0.75 0.525   -0.4324 -0.75 0.5136   -0.4468 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.75 0.5482   -0.3176 -0.75 0.5136   -0.375 -0.75 0.525   -0.375 -0.75 0.5625 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.75 0.5076   -0.2689 -0.75 0.4811   -0.3176 -0.75 0.5136   -0.3032 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.75 0.4468   -0.2364 -0.75 0.4324   -0.2689 -0.75 0.4811   -0.2424 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.75 0.375   -0.225 -0.75 0.375   -0.2364 -0.75 0.4324   -0.2018 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.2018 -0.75 0.3032   -0.2364 -0.75 0.3176   -0.225 -0.75 0.375   -0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.2424 -0.75 0.2424   -0.2689 -0.75 0.2689   -0.2364 -0.75 0.3176   -0.2018 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.3032 -0.75 0.2018   -0.3176 -0.75 0.2364   -0.2689 -0.75 0.2689   -0.2424 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.75 0.1875   -0.375 -0.75 0.225   -0.3176 -0.75 0.2364   -0.3032 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -0.75 0.2364   -0.4181 -0.75 0.2711   -0.375 -0.75 0.2625   -0.375 -0.75 0.225 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -0.75 0.2689   -0.4545 -0.75 0.2955   -0.4181 -0.75 0.2711   -0.4324 -0.75 0.2364 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -0.75 0.3176   -0.4789 -0.75 0.3319   -0.4545 -0.75 0.2955   -0.4811 -0.75 0.2689 LAYER loborightarm
+QUAD ld_light_gray -0.525 -0.75 0.375   -0.4875 -0.75 0.375   -0.4789 -0.75 0.3319   -0.5136 -0.75 0.3176 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -0.75 0.4324   -0.4789 -0.75 0.4181   -0.4875 -0.75 0.375   -0.525 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -0.75 0.4811   -0.4545 -0.75 0.4545   -0.4789 -0.75 0.4181   -0.5136 -0.75 0.4324 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -0.75 0.5136   -0.4181 -0.75 0.4789   -0.4545 -0.75 0.4545   -0.4811 -0.75 0.4811 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.75 0.525   -0.375 -0.75 0.4875   -0.4181 -0.75 0.4789   -0.4324 -0.75 0.5136 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -0.75 0.5136   -0.3319 -0.75 0.4789   -0.375 -0.75 0.4875   -0.375 -0.75 0.525 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -0.75 0.4811   -0.2955 -0.75 0.4545   -0.3319 -0.75 0.4789   -0.3176 -0.75 0.5136 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -0.75 0.4324   -0.2711 -0.75 0.4181   -0.2955 -0.75 0.4545   -0.2689 -0.75 0.4811 LAYER loborightarm
+QUAD ld_light_gray -0.225 -0.75 0.375   -0.2625 -0.75 0.375   -0.2711 -0.75 0.4181   -0.2364 -0.75 0.4324 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -0.75 0.3176   -0.2711 -0.75 0.3319   -0.2625 -0.75 0.375   -0.225 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -0.75 0.2689   -0.2955 -0.75 0.2955   -0.2711 -0.75 0.3319   -0.2364 -0.75 0.3176 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -0.75 0.2364   -0.3319 -0.75 0.2711   -0.2955 -0.75 0.2955   -0.2689 -0.75 0.2689 LAYER loborightarm
+QUAD ld_light_gray -0.375 -0.75 0.225   -0.375 -0.75 0.2625   -0.3319 -0.75 0.2711   -0.3176 -0.75 0.2364 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.1125 -0.8063 0.375   -0.1039 -0.8063 0.3319 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.1039 -0.8063 0.3319   -0.0795 -0.8063 0.2955 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.0795 -0.8063 0.2955   -0.0431 -0.8063 0.2711 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.0431 -0.8063 0.2711   0 -0.8063 0.2625 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0 -0.8063 0.2625   0.0431 -0.8063 0.2711 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.0431 -0.8063 0.2711   0.0795 -0.8063 0.2955 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.0795 -0.8063 0.2955   0.1039 -0.8063 0.3319 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.1039 -0.8063 0.3319   0.1125 -0.8063 0.375 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.1125 -0.8063 0.375   0.1039 -0.8063 0.4181 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.1039 -0.8063 0.4181   0.0795 -0.8063 0.4545 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.0795 -0.8063 0.4545   0.0431 -0.8063 0.4789 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0.0431 -0.8063 0.4789   0 -0.8063 0.4875 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   0 -0.8063 0.4875   -0.0431 -0.8063 0.4789 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.0431 -0.8063 0.4789   -0.0795 -0.8063 0.4545 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.0795 -0.8063 0.4545   -0.1039 -0.8063 0.4181 LAYER loborightarm
+TRI ld_light_gray 0 -0.8063 0.375   -0.1039 -0.8063 0.4181   -0.1125 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.8063 0.2018   0.0574 -0.8063 0.2364   0 -0.8063 0.225   0 -0.8063 0.1875 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.8063 0.2424   0.1061 -0.8063 0.2689   0.0574 -0.8063 0.2364   0.0718 -0.8063 0.2018 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.8063 0.3032   0.1386 -0.8063 0.3176   0.1061 -0.8063 0.2689   0.1326 -0.8063 0.2424 LAYER loborightarm
+QUAD ld_light_gray 0.1875 -0.8063 0.375   0.15 -0.8063 0.375   0.1386 -0.8063 0.3176   0.1732 -0.8063 0.3032 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.8063 0.4468   0.1386 -0.8063 0.4324   0.15 -0.8063 0.375   0.1875 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.8063 0.5076   0.1061 -0.8063 0.4811   0.1386 -0.8063 0.4324   0.1732 -0.8063 0.4468 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.8063 0.5482   0.0574 -0.8063 0.5136   0.1061 -0.8063 0.4811   0.1326 -0.8063 0.5076 LAYER loborightarm
+QUAD ld_light_gray 0 -0.8063 0.5625   0 -0.8063 0.525   0.0574 -0.8063 0.5136   0.0718 -0.8063 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.8063 0.5482   -0.0574 -0.8063 0.5136   0 -0.8063 0.525   0 -0.8063 0.5625 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.8063 0.5076   -0.1061 -0.8063 0.4811   -0.0574 -0.8063 0.5136   -0.0718 -0.8063 0.5482 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.8063 0.4468   -0.1386 -0.8063 0.4324   -0.1061 -0.8063 0.4811   -0.1326 -0.8063 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.8063 0.375   -0.15 -0.8063 0.375   -0.1386 -0.8063 0.4324   -0.1732 -0.8063 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.8063 0.3032   -0.1386 -0.8063 0.3176   -0.15 -0.8063 0.375   -0.1875 -0.8063 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.8063 0.2424   -0.1061 -0.8063 0.2689   -0.1386 -0.8063 0.3176   -0.1732 -0.8063 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.8063 0.2018   -0.0574 -0.8063 0.2364   -0.1061 -0.8063 0.2689   -0.1326 -0.8063 0.2424 LAYER loborightarm
+QUAD ld_light_gray 0 -0.8063 0.1875   0 -0.8063 0.225   -0.0574 -0.8063 0.2364   -0.0718 -0.8063 0.2018 LAYER loborightarm
+QUAD ld_light_gray 0.1875 -0.8063 0.375   0.1732 -0.8063 0.3032   0.1732 -0.75 0.3032   0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.8063 0.3032   0.1326 -0.8063 0.2424   0.1326 -0.75 0.2424   0.1732 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.8063 0.2424   0.0718 -0.8063 0.2018   0.0718 -0.75 0.2018   0.1326 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.8063 0.2018   0 -0.8063 0.1875   0 -0.75 0.1875   0.0718 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray 0 -0.8063 0.1875   -0.0718 -0.8063 0.2018   -0.0718 -0.75 0.2018   0 -0.75 0.1875 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.8063 0.2018   -0.1326 -0.8063 0.2424   -0.1326 -0.75 0.2424   -0.0718 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.8063 0.2424   -0.1732 -0.8063 0.3032   -0.1732 -0.75 0.3032   -0.1326 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.8063 0.3032   -0.1875 -0.8063 0.375   -0.1875 -0.75 0.375   -0.1732 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.8063 0.375   -0.1732 -0.8063 0.4468   -0.1732 -0.75 0.4468   -0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.8063 0.4468   -0.1326 -0.8063 0.5076   -0.1326 -0.75 0.5076   -0.1732 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.8063 0.5076   -0.0718 -0.8063 0.5482   -0.0718 -0.75 0.5482   -0.1326 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.8063 0.5482   0 -0.8063 0.5625   0 -0.75 0.5625   -0.0718 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray 0 -0.8063 0.5625   0.0718 -0.8063 0.5482   0.0718 -0.75 0.5482   0 -0.75 0.5625 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.8063 0.5482   0.1326 -0.8063 0.5076   0.1326 -0.75 0.5076   0.0718 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.8063 0.5076   0.1732 -0.8063 0.4468   0.1732 -0.75 0.4468   0.1326 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.8063 0.4468   0.1875 -0.8063 0.375   0.1875 -0.75 0.375   0.1732 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.75 0.2018   -0.0574 -0.75 0.2364   0 -0.75 0.225   0 -0.75 0.1875 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.75 0.2424   -0.1061 -0.75 0.2689   -0.0574 -0.75 0.2364   -0.0718 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.75 0.3032   -0.1386 -0.75 0.3176   -0.1061 -0.75 0.2689   -0.1326 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray -0.1875 -0.75 0.375   -0.15 -0.75 0.375   -0.1386 -0.75 0.3176   -0.1732 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray -0.1732 -0.75 0.4468   -0.1386 -0.75 0.4324   -0.15 -0.75 0.375   -0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.1326 -0.75 0.5076   -0.1061 -0.75 0.4811   -0.1386 -0.75 0.4324   -0.1732 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray -0.0718 -0.75 0.5482   -0.0574 -0.75 0.5136   -0.1061 -0.75 0.4811   -0.1326 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray 0 -0.75 0.5625   0 -0.75 0.525   -0.0574 -0.75 0.5136   -0.0718 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.75 0.5482   0.0574 -0.75 0.5136   0 -0.75 0.525   0 -0.75 0.5625 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.75 0.5076   0.1061 -0.75 0.4811   0.0574 -0.75 0.5136   0.0718 -0.75 0.5482 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.75 0.4468   0.1386 -0.75 0.4324   0.1061 -0.75 0.4811   0.1326 -0.75 0.5076 LAYER loborightarm
+QUAD ld_light_gray 0.1875 -0.75 0.375   0.15 -0.75 0.375   0.1386 -0.75 0.4324   0.1732 -0.75 0.4468 LAYER loborightarm
+QUAD ld_light_gray 0.1732 -0.75 0.3032   0.1386 -0.75 0.3176   0.15 -0.75 0.375   0.1875 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray 0.1326 -0.75 0.2424   0.1061 -0.75 0.2689   0.1386 -0.75 0.3176   0.1732 -0.75 0.3032 LAYER loborightarm
+QUAD ld_light_gray 0.0718 -0.75 0.2018   0.0574 -0.75 0.2364   0.1061 -0.75 0.2689   0.1326 -0.75 0.2424 LAYER loborightarm
+QUAD ld_light_gray 0 -0.75 0.1875   0 -0.75 0.225   0.0574 -0.75 0.2364   0.0718 -0.75 0.2018 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -0.75 0.2364   -0.0431 -0.75 0.2711   0 -0.75 0.2625   0 -0.75 0.225 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -0.75 0.2689   -0.0795 -0.75 0.2955   -0.0431 -0.75 0.2711   -0.0574 -0.75 0.2364 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -0.75 0.3176   -0.1039 -0.75 0.3319   -0.0795 -0.75 0.2955   -0.1061 -0.75 0.2689 LAYER loborightarm
+QUAD ld_light_gray -0.15 -0.75 0.375   -0.1125 -0.75 0.375   -0.1039 -0.75 0.3319   -0.1386 -0.75 0.3176 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -0.75 0.4324   -0.1039 -0.75 0.4181   -0.1125 -0.75 0.375   -0.15 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -0.75 0.4811   -0.0795 -0.75 0.4545   -0.1039 -0.75 0.4181   -0.1386 -0.75 0.4324 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -0.75 0.5136   -0.0431 -0.75 0.4789   -0.0795 -0.75 0.4545   -0.1061 -0.75 0.4811 LAYER loborightarm
+QUAD ld_light_gray 0 -0.75 0.525   0 -0.75 0.4875   -0.0431 -0.75 0.4789   -0.0574 -0.75 0.5136 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -0.75 0.5136   0.0431 -0.75 0.4789   0 -0.75 0.4875   0 -0.75 0.525 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -0.75 0.4811   0.0795 -0.75 0.4545   0.0431 -0.75 0.4789   0.0574 -0.75 0.5136 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -0.75 0.4324   0.1039 -0.75 0.4181   0.0795 -0.75 0.4545   0.1061 -0.75 0.4811 LAYER loborightarm
+QUAD ld_light_gray 0.15 -0.75 0.375   0.1125 -0.75 0.375   0.1039 -0.75 0.4181   0.1386 -0.75 0.4324 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -0.75 0.3176   0.1039 -0.75 0.3319   0.1125 -0.75 0.375   0.15 -0.75 0.375 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -0.75 0.2689   0.0795 -0.75 0.2955   0.1039 -0.75 0.3319   0.1386 -0.75 0.3176 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -0.75 0.2364   0.0431 -0.75 0.2711   0.0795 -0.75 0.2955   0.1061 -0.75 0.2689 LAYER loborightarm
+QUAD ld_light_gray 0 -0.75 0.225   0 -0.75 0.2625   0.0431 -0.75 0.2711   0.0574 -0.75 0.2364 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.75 0.4875   -0.2625 -0.75 0.2625   -0.1875 -0.75 0.1875   -0.1875 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.75 0.4875   -0.2625 -0.75 0.4875   -0.1875 -0.75 0.5625   -0.5625 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.75 0.2625   -0.4875 -0.75 0.4875   -0.5625 -0.75 0.5625   -0.5625 -0.75 0.1875 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -0.75 0.1875   -0.2625 -0.75 0.2625   -0.3 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.75 0.2625   -0.45 -0.75 0.1875   -0.3 -0.75 0.1875   -0.2625 -0.75 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.45 -0.75 0.1875   -0.4875 -0.75 0.2625   -0.5625 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.675 0.2625   -0.2625 -0.675 0.2625   -0.2625 -0.675 0.4875   -0.4875 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.675 0.2625   -0.4875 -0.75 0.2625   -0.2625 -0.75 0.2625   -0.2625 -0.675 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.675 0.4875   -0.4875 -0.75 0.4875   -0.4875 -0.75 0.2625   -0.4875 -0.675 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.675 0.4875   -0.2625 -0.75 0.4875   -0.4875 -0.75 0.4875   -0.4875 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.675 0.2625   -0.2625 -0.75 0.2625   -0.2625 -0.75 0.4875   -0.2625 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.6 0.5625   -0.5625 -0.6 0.5625   -0.5625 -0.75 0.5625   -0.1875 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.6 0.5625   -0.5625 -0.6 0.1875   -0.5625 -0.75 0.1875   -0.5625 -0.75 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -0.6 0.5625   -0.1875 -0.6 0.1875   -0.3 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.6 0.5625   -0.3 -0.6 0.1875   -0.45 -0.6 0.1875   -0.5625 -0.6 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.5625 -0.6 0.5625   -0.45 -0.6 0.1875   -0.5625 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.6 0.1875   -0.1875 -0.6 0.1875   -0.1875 -0.75 0.1875   -0.3 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.75 0.1219   -0.3 -0.75 0.1875   -0.45 -0.75 0.1875   -0.45 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.6 0.1219   -0.3 -0.6 0.1875   -0.3 -0.75 0.1875   -0.3 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.6 0.1219   -0.45 -0.6 0.1875   -0.3 -0.6 0.1875   -0.3 -0.6 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.75 0.1219   -0.45 -0.75 0.1875   -0.45 -0.6 0.1875   -0.45 -0.6 0.1219 LAYER loborightarm
+TRI ld_dark_gray -0.4443 -0.75 0.0287   -0.45 -0.75 0.075   -0.45 -0.75 0 LAYER loborightarm
+TRI ld_dark_gray -0.428 -0.75 0.053   -0.45 -0.75 0.075   -0.4443 -0.75 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.4037 -0.75 0.0693   -0.45 -0.75 0.075   -0.428 -0.75 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 -0.75 0.075   -0.45 -0.75 0.075   -0.4037 -0.75 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3463 -0.75 0.0693   -0.3 -0.75 0.075   -0.375 -0.75 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.322 -0.75 0.053   -0.3 -0.75 0.075   -0.3463 -0.75 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3057 -0.75 0.0287   -0.3 -0.75 0.075   -0.322 -0.75 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.3 -0.75 0   -0.3 -0.75 0.075   -0.3057 -0.75 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.45 -0.75 0.1219   -0.375 -0.75 0.075   -0.3 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.75 0.075   -0.2885 -0.75 0.0982   -0.3 -0.75 0.1219   -0.375 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -0.75 0.075   -0.45 -0.75 0.1219   -0.4615 -0.75 0.0982   -0.45 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.6 0.1219   -0.3 -0.75 0.1219   -0.2885 -0.75 0.0982   -0.2885 -0.6 0.0982 LAYER loborightarm
+TRI ld_dark_gray -0.3057 -0.6 0.0287   -0.3 -0.6 0.075   -0.3 -0.6 0 LAYER loborightarm
+TRI ld_dark_gray -0.322 -0.6 0.053   -0.3 -0.6 0.075   -0.3057 -0.6 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.3463 -0.6 0.0693   -0.3 -0.6 0.075   -0.322 -0.6 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 -0.6 0.075   -0.3 -0.6 0.075   -0.3463 -0.6 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4037 -0.6 0.0693   -0.45 -0.6 0.075   -0.375 -0.6 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.428 -0.6 0.053   -0.45 -0.6 0.075   -0.4037 -0.6 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4443 -0.6 0.0287   -0.45 -0.6 0.075   -0.428 -0.6 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.45 -0.6 0   -0.45 -0.6 0.075   -0.4443 -0.6 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.3 -0.6 0.1219   -0.375 -0.6 0.075   -0.45 -0.6 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.6 0.075   -0.4615 -0.6 0.0982   -0.45 -0.6 0.1219   -0.375 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -0.6 0.075   -0.3 -0.6 0.1219   -0.2885 -0.6 0.0982   -0.3 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.75 0.1219   -0.45 -0.6 0.1219   -0.4615 -0.6 0.0982   -0.4615 -0.75 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.75 0   -0.4443 -0.75 -0.0287   -0.4443 -0.6 -0.0287   -0.45 -0.6 0 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -0.75 0.0287   -0.45 -0.75 0   -0.45 -0.6 0   -0.4443 -0.6 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.428 -0.75 0.053   -0.4443 -0.75 0.0287   -0.4443 -0.6 0.0287   -0.428 -0.6 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.4037 -0.75 0.0693   -0.428 -0.75 0.053   -0.428 -0.6 0.053   -0.4037 -0.6 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.375 -0.75 0.075   -0.4037 -0.75 0.0693   -0.4037 -0.6 0.0693   -0.375 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3463 -0.75 0.0693   -0.375 -0.75 0.075   -0.375 -0.6 0.075   -0.3463 -0.6 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.322 -0.75 0.053   -0.3463 -0.75 0.0693   -0.3463 -0.6 0.0693   -0.322 -0.6 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.75 0.0287   -0.322 -0.75 0.053   -0.322 -0.6 0.053   -0.3057 -0.6 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.75 -0   -0.3057 -0.75 0.0287   -0.3057 -0.6 0.0287   -0.3 -0.6 -0 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.75 -0.0287   -0.3 -0.75 -0   -0.3 -0.6 -0   -0.3057 -0.6 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.6 -0.075   -0.279 -0.6 -0.075   -0.279 -0.75 -0.075   -0.3057 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 -0.6 -0.075   -0.3057 -0.75 -0.075   -0.3057 -0.75 -0.0287   -0.3057 -0.6 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.2885 -0.6 0.0982   -0.279 -0.6 -0.075   -0.3 -0.6 0   -0.3 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.279 -0.6 -0.075   -0.3057 -0.6 -0.075   -0.3057 -0.6 -0.0287   -0.3 -0.6 0 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.75 0.075   -0.3 -0.75 0   -0.279 -0.75 -0.075   -0.2885 -0.75 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.3 -0.75 0   -0.3057 -0.75 -0.0287   -0.3057 -0.75 -0.075   -0.279 -0.75 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.2539 -0.6 -0.0243   -0.2578 -0.6 0.0475   -0.2519 -0.6 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -0.6 -0.0547   -0.279 -0.6 -0.075   -0.2885 -0.6 0.0982   -0.2707 -0.6 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -0.6 -0.0243   -0.2634 -0.6 -0.0547   -0.2707 -0.6 0.0779   -0.2578 -0.6 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.2539 -0.75 -0.0243   -0.2519 -0.75 0.0116   -0.2578 -0.75 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -0.75 -0.0547   -0.2707 -0.75 0.0779   -0.2885 -0.75 0.0982   -0.279 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -0.75 -0.0243   -0.2578 -0.75 0.0475   -0.2707 -0.75 0.0779   -0.2634 -0.75 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.2634 -0.6 -0.0547   -0.2634 -0.75 -0.0547   -0.279 -0.75 -0.075   -0.279 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.2539 -0.6 -0.0243   -0.2539 -0.75 -0.0243   -0.2634 -0.75 -0.0547   -0.2634 -0.6 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.2519 -0.6 0.0116   -0.2519 -0.75 0.0116   -0.2539 -0.75 -0.0243   -0.2539 -0.6 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.2578 -0.6 0.0475   -0.2578 -0.75 0.0475   -0.2519 -0.75 0.0116   -0.2519 -0.6 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.2707 -0.6 0.0779   -0.2707 -0.75 0.0779   -0.2578 -0.75 0.0475   -0.2578 -0.6 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.2885 -0.6 0.0982   -0.2885 -0.75 0.0982   -0.2707 -0.75 0.0779   -0.2707 -0.6 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -0.75 -0.075   -0.471 -0.75 -0.075   -0.471 -0.6 -0.075   -0.4443 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 -0.75 -0.075   -0.4443 -0.6 -0.075   -0.4443 -0.6 -0.0287   -0.4443 -0.75 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.4615 -0.75 0.0982   -0.471 -0.75 -0.075   -0.45 -0.75 0   -0.45 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.471 -0.75 -0.075   -0.4443 -0.75 -0.075   -0.4443 -0.75 -0.0287   -0.45 -0.75 0 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.6 0.075   -0.45 -0.6 0   -0.471 -0.6 -0.075   -0.4615 -0.6 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.6 0   -0.4443 -0.6 -0.0287   -0.4443 -0.6 -0.075   -0.471 -0.6 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.4961 -0.75 -0.0243   -0.4922 -0.75 0.0475   -0.4981 -0.75 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -0.75 -0.0547   -0.471 -0.75 -0.075   -0.4615 -0.75 0.0982   -0.4793 -0.75 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -0.75 -0.0243   -0.4866 -0.75 -0.0547   -0.4793 -0.75 0.0779   -0.4922 -0.75 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.4961 -0.6 -0.0243   -0.4981 -0.6 0.0116   -0.4922 -0.6 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -0.6 -0.0547   -0.4793 -0.6 0.0779   -0.4615 -0.6 0.0982   -0.471 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -0.6 -0.0243   -0.4922 -0.6 0.0475   -0.4793 -0.6 0.0779   -0.4866 -0.6 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.4866 -0.75 -0.0547   -0.4866 -0.6 -0.0547   -0.471 -0.6 -0.075   -0.471 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.4961 -0.75 -0.0243   -0.4961 -0.6 -0.0243   -0.4866 -0.6 -0.0547   -0.4866 -0.75 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.4981 -0.75 0.0116   -0.4981 -0.6 0.0116   -0.4961 -0.6 -0.0243   -0.4961 -0.75 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.4922 -0.75 0.0475   -0.4922 -0.6 0.0475   -0.4981 -0.6 0.0116   -0.4981 -0.75 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.4793 -0.75 0.0779   -0.4793 -0.6 0.0779   -0.4922 -0.6 0.0475   -0.4922 -0.75 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.4615 -0.75 0.0982   -0.4615 -0.6 0.0982   -0.4793 -0.6 0.0779   -0.4793 -0.75 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.45 -0.75 0.1875   -0.5625 -0.75 0.1875   -0.5625 -0.6 0.1875   -0.45 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.75 0.4875   0.1125 -0.75 0.2625   0.1875 -0.75 0.1875   0.1875 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.75 0.4875   0.1125 -0.75 0.4875   0.1875 -0.75 0.5625   -0.1875 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.75 0.2625   -0.1125 -0.75 0.4875   -0.1875 -0.75 0.5625   -0.1875 -0.75 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.75 0.1875   0.1125 -0.75 0.2625   0.075 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.75 0.2625   -0.075 -0.75 0.1875   0.075 -0.75 0.1875   0.1125 -0.75 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.75 0.1875   -0.1125 -0.75 0.2625   -0.1875 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.675 0.2625   0.1125 -0.675 0.2625   0.1125 -0.675 0.4875   -0.1125 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.675 0.2625   -0.1125 -0.75 0.2625   0.1125 -0.75 0.2625   0.1125 -0.675 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.675 0.4875   -0.1125 -0.75 0.4875   -0.1125 -0.75 0.2625   -0.1125 -0.675 0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.675 0.4875   0.1125 -0.75 0.4875   -0.1125 -0.75 0.4875   -0.1125 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.675 0.2625   0.1125 -0.75 0.2625   0.1125 -0.75 0.4875   0.1125 -0.675 0.4875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.6 0.5625   -0.1875 -0.6 0.5625   -0.1875 -0.75 0.5625   0.1875 -0.75 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.75 0.5625   0.1875 -0.75 0.1875   0.1875 -0.6 0.1875   0.1875 -0.6 0.5625 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.6 0.5625   0.1875 -0.6 0.1875   0.075 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.6 0.5625   0.075 -0.6 0.1875   -0.075 -0.6 0.1875   -0.1875 -0.6 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.1875 -0.6 0.5625   -0.075 -0.6 0.1875   -0.1875 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.6 0.1875   0.1875 -0.6 0.1875   0.1875 -0.75 0.1875   0.075 -0.75 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.75 0.1219   0.075 -0.75 0.1875   -0.075 -0.75 0.1875   -0.075 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.6 0.1219   0.075 -0.6 0.1875   0.075 -0.75 0.1875   0.075 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.6 0.1219   -0.075 -0.6 0.1875   0.075 -0.6 0.1875   0.075 -0.6 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.75 0.1219   -0.075 -0.75 0.1875   -0.075 -0.6 0.1875   -0.075 -0.6 0.1219 LAYER loborightarm
+TRI ld_dark_gray -0.0693 -0.75 0.0287   -0.075 -0.75 0.075   -0.075 -0.75 0 LAYER loborightarm
+TRI ld_dark_gray -0.053 -0.75 0.053   -0.075 -0.75 0.075   -0.0693 -0.75 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.0287 -0.75 0.0693   -0.075 -0.75 0.075   -0.053 -0.75 0.053 LAYER loborightarm
+TRI ld_dark_gray 0 -0.75 0.075   -0.075 -0.75 0.075   -0.0287 -0.75 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0287 -0.75 0.0693   0.075 -0.75 0.075   0 -0.75 0.075 LAYER loborightarm
+TRI ld_dark_gray 0.053 -0.75 0.053   0.075 -0.75 0.075   0.0287 -0.75 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0693 -0.75 0.0287   0.075 -0.75 0.075   0.053 -0.75 0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.75 0   0.075 -0.75 0.075   0.0693 -0.75 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.75 0.1219   0 -0.75 0.075   0.075 -0.75 0.1219 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.75 0.075   0.0865 -0.75 0.0982   0.075 -0.75 0.1219   0 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.75 0.075   -0.075 -0.75 0.1219   -0.0865 -0.75 0.0982   -0.075 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.6 0.1219   0.075 -0.75 0.1219   0.0865 -0.75 0.0982   0.0865 -0.6 0.0982 LAYER loborightarm
+TRI ld_dark_gray 0.0693 -0.6 0.0287   0.075 -0.6 0.075   0.075 -0.6 0 LAYER loborightarm
+TRI ld_dark_gray 0.053 -0.6 0.053   0.075 -0.6 0.075   0.0693 -0.6 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.0287 -0.6 0.0693   0.075 -0.6 0.075   0.053 -0.6 0.053 LAYER loborightarm
+TRI ld_dark_gray 0 -0.6 0.075   0.075 -0.6 0.075   0.0287 -0.6 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0287 -0.6 0.0693   -0.075 -0.6 0.075   0 -0.6 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.053 -0.6 0.053   -0.075 -0.6 0.075   -0.0287 -0.6 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0693 -0.6 0.0287   -0.075 -0.6 0.075   -0.053 -0.6 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.6 0   -0.075 -0.6 0.075   -0.0693 -0.6 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.6 0.1219   0 -0.6 0.075   -0.075 -0.6 0.1219 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.6 0.075   -0.0865 -0.6 0.0982   -0.075 -0.6 0.1219   0 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.6 0.075   0.075 -0.6 0.1219   0.0865 -0.6 0.0982   0.075 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.75 0.1219   -0.075 -0.6 0.1219   -0.0865 -0.6 0.0982   -0.0865 -0.75 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.75 0   -0.0693 -0.75 -0.0287   -0.0693 -0.6 -0.0287   -0.075 -0.6 0 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -0.75 0.0287   -0.075 -0.75 0   -0.075 -0.6 0   -0.0693 -0.6 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.053 -0.75 0.053   -0.0693 -0.75 0.0287   -0.0693 -0.6 0.0287   -0.053 -0.6 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 -0.75 0.0693   -0.053 -0.75 0.053   -0.053 -0.6 0.053   -0.0287 -0.6 0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.75 0.075   -0.0287 -0.75 0.0693   -0.0287 -0.6 0.0693   0 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 -0.75 0.0693   0 -0.75 0.075   0 -0.6 0.075   0.0287 -0.6 0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0.053 -0.75 0.053   0.0287 -0.75 0.0693   0.0287 -0.6 0.0693   0.053 -0.6 0.053 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.75 0.0287   0.053 -0.75 0.053   0.053 -0.6 0.053   0.0693 -0.6 0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.75 -0   0.0693 -0.75 0.0287   0.0693 -0.6 0.0287   0.075 -0.6 -0 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.75 -0.0287   0.075 -0.75 -0   0.075 -0.6 -0   0.0693 -0.6 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.6 -0.075   0.096 -0.6 -0.075   0.096 -0.75 -0.075   0.0693 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.6 -0.075   0.0693 -0.75 -0.075   0.0693 -0.75 -0.0287   0.0693 -0.6 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0865 -0.6 0.0982   0.096 -0.6 -0.075   0.075 -0.6 0   0.075 -0.6 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.096 -0.6 -0.075   0.0693 -0.6 -0.075   0.0693 -0.6 -0.0287   0.075 -0.6 0 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.75 0.075   0.075 -0.75 0   0.096 -0.75 -0.075   0.0865 -0.75 0.0982 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.75 0   0.0693 -0.75 -0.0287   0.0693 -0.75 -0.075   0.096 -0.75 -0.075 LAYER loborightarm
+TRI ld_dark_gray 0.1211 -0.6 -0.0243   0.1172 -0.6 0.0475   0.1231 -0.6 0.0116 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -0.6 -0.0547   0.096 -0.6 -0.075   0.0865 -0.6 0.0982   0.1043 -0.6 0.0779 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -0.6 -0.0243   0.1116 -0.6 -0.0547   0.1043 -0.6 0.0779   0.1172 -0.6 0.0475 LAYER loborightarm
+TRI ld_dark_gray 0.1211 -0.75 -0.0243   0.1231 -0.75 0.0116   0.1172 -0.75 0.0475 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -0.75 -0.0547   0.1043 -0.75 0.0779   0.0865 -0.75 0.0982   0.096 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -0.75 -0.0243   0.1172 -0.75 0.0475   0.1043 -0.75 0.0779   0.1116 -0.75 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray 0.1116 -0.6 -0.0547   0.1116 -0.75 -0.0547   0.096 -0.75 -0.075   0.096 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1211 -0.6 -0.0243   0.1211 -0.75 -0.0243   0.1116 -0.75 -0.0547   0.1116 -0.6 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray 0.1231 -0.6 0.0116   0.1231 -0.75 0.0116   0.1211 -0.75 -0.0243   0.1211 -0.6 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray 0.1172 -0.6 0.0475   0.1172 -0.75 0.0475   0.1231 -0.75 0.0116   0.1231 -0.6 0.0116 LAYER loborightarm
+QUAD ld_dark_gray 0.1043 -0.6 0.0779   0.1043 -0.75 0.0779   0.1172 -0.75 0.0475   0.1172 -0.6 0.0475 LAYER loborightarm
+QUAD ld_dark_gray 0.0865 -0.6 0.0982   0.0865 -0.75 0.0982   0.1043 -0.75 0.0779   0.1043 -0.6 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -0.75 -0.075   -0.096 -0.75 -0.075   -0.096 -0.6 -0.075   -0.0693 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 -0.75 -0.075   -0.0693 -0.6 -0.075   -0.0693 -0.6 -0.0287   -0.0693 -0.75 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.0865 -0.75 0.0982   -0.096 -0.75 -0.075   -0.075 -0.75 0   -0.075 -0.75 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.096 -0.75 -0.075   -0.0693 -0.75 -0.075   -0.0693 -0.75 -0.0287   -0.075 -0.75 0 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.6 0.075   -0.075 -0.6 0   -0.096 -0.6 -0.075   -0.0865 -0.6 0.0982 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.6 0   -0.0693 -0.6 -0.0287   -0.0693 -0.6 -0.075   -0.096 -0.6 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.1211 -0.75 -0.0243   -0.1172 -0.75 0.0475   -0.1231 -0.75 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -0.75 -0.0547   -0.096 -0.75 -0.075   -0.0865 -0.75 0.0982   -0.1043 -0.75 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -0.75 -0.0243   -0.1116 -0.75 -0.0547   -0.1043 -0.75 0.0779   -0.1172 -0.75 0.0475 LAYER loborightarm
+TRI ld_dark_gray -0.1211 -0.6 -0.0243   -0.1231 -0.6 0.0116   -0.1172 -0.6 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -0.6 -0.0547   -0.1043 -0.6 0.0779   -0.0865 -0.6 0.0982   -0.096 -0.6 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -0.6 -0.0243   -0.1172 -0.6 0.0475   -0.1043 -0.6 0.0779   -0.1116 -0.6 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.1116 -0.75 -0.0547   -0.1116 -0.6 -0.0547   -0.096 -0.6 -0.075   -0.096 -0.75 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.1211 -0.75 -0.0243   -0.1211 -0.6 -0.0243   -0.1116 -0.6 -0.0547   -0.1116 -0.75 -0.0547 LAYER loborightarm
+QUAD ld_dark_gray -0.1231 -0.75 0.0116   -0.1231 -0.6 0.0116   -0.1211 -0.6 -0.0243   -0.1211 -0.75 -0.0243 LAYER loborightarm
+QUAD ld_dark_gray -0.1172 -0.75 0.0475   -0.1172 -0.6 0.0475   -0.1231 -0.6 0.0116   -0.1231 -0.75 0.0116 LAYER loborightarm
+QUAD ld_dark_gray -0.1043 -0.75 0.0779   -0.1043 -0.6 0.0779   -0.1172 -0.6 0.0475   -0.1172 -0.75 0.0475 LAYER loborightarm
+QUAD ld_dark_gray -0.0865 -0.75 0.0982   -0.0865 -0.6 0.0982   -0.1043 -0.6 0.0779   -0.1043 -0.75 0.0779 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.75 0.1875   -0.1875 -0.75 0.1875   -0.1875 -0.6 0.1875   -0.075 -0.6 0.1875 LAYER loborightarm
+TRI ld_light_gray -0.3 0.225 0   -0.3057 0.225 -0.0287   -0.3057 0.2537 0 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.2537 0   -0.3057 0.225 -0.0287   -0.3162 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.225 -0.0287   -0.322 0.225 -0.053   -0.3162 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3162 0.2579 -0.0329   -0.322 0.225 -0.053   -0.3421 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.322 0.225 -0.053   -0.3463 0.225 -0.0693   -0.3421 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2579 -0.0588   -0.3463 0.225 -0.0693   -0.375 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.225 -0.0693   -0.375 0.225 -0.075   -0.375 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.2537 0   -0.3162 0.2579 -0.0329   -0.322 0.278 0 LAYER loborightarm
+TRI ld_light_gray -0.322 0.278 0   -0.3162 0.2579 -0.0329   -0.3421 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3162 0.2579 -0.0329   -0.3421 0.2579 -0.0588   -0.3421 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2838 -0.0329   -0.3421 0.2579 -0.0588   -0.375 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2579 -0.0588   -0.375 0.2537 -0.0693   -0.375 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.322 0.278 0   -0.3421 0.2838 -0.0329   -0.3463 0.2943 0 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.2943 0   -0.3421 0.2838 -0.0329   -0.375 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2838 -0.0329   -0.375 0.278 -0.053   -0.375 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.2943 0   -0.375 0.2943 -0.0287   -0.375 0.3 0 LAYER loborightarm
+TRI ld_light_gray -0.3 0.225 0   -0.3057 0.2537 0   -0.3057 0.225 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.2537 0   -0.3162 0.2579 0.0329   -0.3057 0.225 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.225 0.0287   -0.3162 0.2579 0.0329   -0.322 0.225 0.053 LAYER loborightarm
+TRI ld_light_gray -0.3162 0.2579 0.0329   -0.3421 0.2579 0.0588   -0.322 0.225 0.053 LAYER loborightarm
+TRI ld_light_gray -0.322 0.225 0.053   -0.3421 0.2579 0.0588   -0.3463 0.225 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2579 0.0588   -0.375 0.2537 0.0693   -0.3463 0.225 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.225 0.0693   -0.375 0.2537 0.0693   -0.375 0.225 0.075 LAYER loborightarm
+TRI ld_light_gray -0.3057 0.2537 0   -0.322 0.278 0   -0.3162 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.322 0.278 0   -0.3421 0.2838 0.0329   -0.3162 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3162 0.2579 0.0329   -0.3421 0.2838 0.0329   -0.3421 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2838 0.0329   -0.375 0.278 0.053   -0.3421 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2579 0.0588   -0.375 0.278 0.053   -0.375 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.322 0.278 0   -0.3463 0.2943 0   -0.3421 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.2943 0   -0.375 0.2943 0.0287   -0.3421 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.3421 0.2838 0.0329   -0.375 0.2943 0.0287   -0.375 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray -0.3463 0.2943 0   -0.375 0.3 0   -0.375 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.45 0.225 0   -0.4443 0.2537 0   -0.4443 0.225 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.2537 0   -0.4338 0.2579 -0.0329   -0.4443 0.225 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.225 -0.0287   -0.4338 0.2579 -0.0329   -0.428 0.225 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.4338 0.2579 -0.0329   -0.4079 0.2579 -0.0588   -0.428 0.225 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.428 0.225 -0.053   -0.4079 0.2579 -0.0588   -0.4037 0.225 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2579 -0.0588   -0.375 0.2537 -0.0693   -0.4037 0.225 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.225 -0.0693   -0.375 0.2537 -0.0693   -0.375 0.225 -0.075 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.2537 0   -0.428 0.278 0   -0.4338 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.428 0.278 0   -0.4079 0.2838 -0.0329   -0.4338 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4338 0.2579 -0.0329   -0.4079 0.2838 -0.0329   -0.4079 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2838 -0.0329   -0.375 0.278 -0.053   -0.4079 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2579 -0.0588   -0.375 0.278 -0.053   -0.375 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.428 0.278 0   -0.4037 0.2943 0   -0.4079 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.2943 0   -0.375 0.2943 -0.0287   -0.4079 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2838 -0.0329   -0.375 0.2943 -0.0287   -0.375 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.2943 0   -0.375 0.3 0   -0.375 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.45 0.225 0   -0.4443 0.225 0.0287   -0.4443 0.2537 0 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.2537 0   -0.4443 0.225 0.0287   -0.4338 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.225 0.0287   -0.428 0.225 0.053   -0.4338 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4338 0.2579 0.0329   -0.428 0.225 0.053   -0.4079 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.428 0.225 0.053   -0.4037 0.225 0.0693   -0.4079 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2579 0.0588   -0.4037 0.225 0.0693   -0.375 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.225 0.0693   -0.375 0.225 0.075   -0.375 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.4443 0.2537 0   -0.4338 0.2579 0.0329   -0.428 0.278 0 LAYER loborightarm
+TRI ld_light_gray -0.428 0.278 0   -0.4338 0.2579 0.0329   -0.4079 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4338 0.2579 0.0329   -0.4079 0.2579 0.0588   -0.4079 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2838 0.0329   -0.4079 0.2579 0.0588   -0.375 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2579 0.0588   -0.375 0.2537 0.0693   -0.375 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray -0.428 0.278 0   -0.4079 0.2838 0.0329   -0.4037 0.2943 0 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.2943 0   -0.4079 0.2838 0.0329   -0.375 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.4079 0.2838 0.0329   -0.375 0.278 0.053   -0.375 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.4037 0.2943 0   -0.375 0.2943 0.0287   -0.375 0.3 0 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.425 -0.1039   -0.375 -1.425 -0.1125   -0.375 -1.425 -0.0563   -0.3965 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.425 -0.0795   -0.4181 -1.425 -0.1039   -0.3965 -1.425 -0.052   -0.4148 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.425 -0.0431   -0.4545 -1.425 -0.0795   -0.4148 -1.425 -0.0398   -0.427 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.4875 -1.425 0   -0.4789 -1.425 -0.0431   -0.427 -1.425 -0.0215   -0.4313 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.425 0.0431   -0.4875 -1.425 0   -0.4313 -1.425 0   -0.427 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.425 0.0795   -0.4789 -1.425 0.0431   -0.427 -1.425 0.0215   -0.4148 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.425 0.1039   -0.4545 -1.425 0.0795   -0.4148 -1.425 0.0398   -0.3965 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 0.1125   -0.4181 -1.425 0.1039   -0.3965 -1.425 0.052   -0.375 -1.425 0.0563 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.425 0.1039   -0.375 -1.425 0.1125   -0.375 -1.425 0.0563   -0.3535 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.425 0.0795   -0.3319 -1.425 0.1039   -0.3535 -1.425 0.052   -0.3352 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.425 0.0431   -0.2955 -1.425 0.0795   -0.3352 -1.425 0.0398   -0.323 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.2625 -1.425 0   -0.2711 -1.425 0.0431   -0.323 -1.425 0.0215   -0.3188 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.425 -0.0431   -0.2625 -1.425 0   -0.3188 -1.425 0   -0.323 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.425 -0.0795   -0.2711 -1.425 -0.0431   -0.323 -1.425 -0.0215   -0.3352 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.425 -0.1039   -0.2955 -1.425 -0.0795   -0.3352 -1.425 -0.0398   -0.3535 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 -0.1125   -0.3319 -1.425 -0.1039   -0.3535 -1.425 -0.052   -0.375 -1.425 -0.0563 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.323 -1.35 -0.0215   -0.3188 -1.35 0 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3352 -1.35 -0.0398   -0.323 -1.35 -0.0215 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3535 -1.35 -0.052   -0.3352 -1.35 -0.0398 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.375 -1.35 -0.0563   -0.3535 -1.35 -0.052 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3965 -1.35 -0.052   -0.375 -1.35 -0.0563 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.4148 -1.35 -0.0398   -0.3965 -1.35 -0.052 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.427 -1.35 -0.0215   -0.4148 -1.35 -0.0398 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.4313 -1.35 0   -0.427 -1.35 -0.0215 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.427 -1.35 0.0215   -0.4313 -1.35 0 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.4148 -1.35 0.0398   -0.427 -1.35 0.0215 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3965 -1.35 0.052   -0.4148 -1.35 0.0398 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.375 -1.35 0.0563   -0.3965 -1.35 0.052 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3535 -1.35 0.052   -0.375 -1.35 0.0563 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3352 -1.35 0.0398   -0.3535 -1.35 0.052 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.323 -1.35 0.0215   -0.3352 -1.35 0.0398 LAYER loborightarm
+TRI ld_light_gray -0.375 -1.35 0   -0.3188 -1.35 0   -0.323 -1.35 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.3188 -1.425 0   -0.3188 -1.35 0   -0.323 -1.35 -0.0215   -0.323 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.323 -1.425 -0.0215   -0.323 -1.35 -0.0215   -0.3352 -1.35 -0.0398   -0.3352 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.3352 -1.425 -0.0398   -0.3352 -1.35 -0.0398   -0.3535 -1.35 -0.052   -0.3535 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.3535 -1.425 -0.052   -0.3535 -1.35 -0.052   -0.375 -1.35 -0.0563   -0.375 -1.425 -0.0563 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 -0.0563   -0.375 -1.35 -0.0563   -0.3965 -1.35 -0.052   -0.3965 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.3965 -1.425 -0.052   -0.3965 -1.35 -0.052   -0.4148 -1.35 -0.0398   -0.4148 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.4148 -1.425 -0.0398   -0.4148 -1.35 -0.0398   -0.427 -1.35 -0.0215   -0.427 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.427 -1.425 -0.0215   -0.427 -1.35 -0.0215   -0.4313 -1.35 0   -0.4313 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.4313 -1.425 0   -0.4313 -1.35 0   -0.427 -1.35 0.0215   -0.427 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.427 -1.425 0.0215   -0.427 -1.35 0.0215   -0.4148 -1.35 0.0398   -0.4148 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.4148 -1.425 0.0398   -0.4148 -1.35 0.0398   -0.3965 -1.35 0.052   -0.3965 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray -0.3965 -1.425 0.052   -0.3965 -1.35 0.052   -0.375 -1.35 0.0563   -0.375 -1.425 0.0563 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 0.0563   -0.375 -1.35 0.0563   -0.3535 -1.35 0.052   -0.3535 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray -0.3535 -1.425 0.052   -0.3535 -1.35 0.052   -0.3352 -1.35 0.0398   -0.3352 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.3352 -1.425 0.0398   -0.3352 -1.35 0.0398   -0.323 -1.35 0.0215   -0.323 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.323 -1.425 0.0215   -0.323 -1.35 0.0215   -0.3188 -1.35 0   -0.3188 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.225 -1.425 0   -0.2364 -1.425 -0.0574   -0.2364 -1.35 -0.0574   -0.225 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -1.425 -0.0574   -0.2689 -1.425 -0.1061   -0.2689 -1.35 -0.1061   -0.2364 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -1.425 -0.1061   -0.3176 -1.425 -0.1386   -0.3176 -1.35 -0.1386   -0.2689 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -1.425 -0.1386   -0.375 -1.425 -0.15   -0.375 -1.35 -0.15   -0.3176 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 -0.15   -0.4324 -1.425 -0.1386   -0.4324 -1.35 -0.1386   -0.375 -1.35 -0.15 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -1.425 -0.1386   -0.4811 -1.425 -0.1061   -0.4811 -1.35 -0.1061   -0.4324 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -1.425 -0.1061   -0.5136 -1.425 -0.0574   -0.5136 -1.35 -0.0574   -0.4811 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -1.425 -0.0574   -0.525 -1.425 0   -0.525 -1.35 0   -0.5136 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.525 -1.425 0   -0.5136 -1.425 0.0574   -0.5136 -1.35 0.0574   -0.525 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -1.425 0.0574   -0.4811 -1.425 0.1061   -0.4811 -1.35 0.1061   -0.5136 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -1.425 0.1061   -0.4324 -1.425 0.1386   -0.4324 -1.35 0.1386   -0.4811 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -1.425 0.1386   -0.375 -1.425 0.15   -0.375 -1.35 0.15   -0.4324 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.425 0.15   -0.3176 -1.425 0.1386   -0.3176 -1.35 0.1386   -0.375 -1.35 0.15 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -1.425 0.1386   -0.2689 -1.425 0.1061   -0.2689 -1.35 0.1061   -0.3176 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -1.425 0.1061   -0.2364 -1.425 0.0574   -0.2364 -1.35 0.0574   -0.2689 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -1.425 0.0574   -0.225 -1.425 0   -0.225 -1.35 0   -0.2364 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -1.35 -0.1386   -0.4181 -1.35 -0.1039   -0.375 -1.35 -0.1125   -0.375 -1.35 -0.15 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -1.35 -0.1061   -0.4545 -1.35 -0.0795   -0.4181 -1.35 -0.1039   -0.4324 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -1.35 -0.0574   -0.4789 -1.35 -0.0431   -0.4545 -1.35 -0.0795   -0.4811 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.525 -1.35 0   -0.4875 -1.35 0   -0.4789 -1.35 -0.0431   -0.5136 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.5136 -1.35 0.0574   -0.4789 -1.35 0.0431   -0.4875 -1.35 0   -0.525 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.4811 -1.35 0.1061   -0.4545 -1.35 0.0795   -0.4789 -1.35 0.0431   -0.5136 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.4324 -1.35 0.1386   -0.4181 -1.35 0.1039   -0.4545 -1.35 0.0795   -0.4811 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.35 0.15   -0.375 -1.35 0.1125   -0.4181 -1.35 0.1039   -0.4324 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -1.35 0.1386   -0.3319 -1.35 0.1039   -0.375 -1.35 0.1125   -0.375 -1.35 0.15 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -1.35 0.1061   -0.2955 -1.35 0.0795   -0.3319 -1.35 0.1039   -0.3176 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -1.35 0.0574   -0.2711 -1.35 0.0431   -0.2955 -1.35 0.0795   -0.2689 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.225 -1.35 0   -0.2625 -1.35 0   -0.2711 -1.35 0.0431   -0.2364 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.2364 -1.35 -0.0574   -0.2711 -1.35 -0.0431   -0.2625 -1.35 0   -0.225 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.2689 -1.35 -0.1061   -0.2955 -1.35 -0.0795   -0.2711 -1.35 -0.0431   -0.2364 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.3176 -1.35 -0.1386   -0.3319 -1.35 -0.1039   -0.2955 -1.35 -0.0795   -0.2689 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.35 -0.15   -0.375 -1.35 -0.1125   -0.3319 -1.35 -0.1039   -0.3176 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.2625 -1.35 0   -0.2711 -1.35 -0.0431   -0.2711 -1.275 -0.0431   -0.2625 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.35 -0.0431   -0.2955 -1.35 -0.0795   -0.2955 -1.275 -0.0795   -0.2711 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.35 -0.0795   -0.3319 -1.35 -0.1039   -0.3319 -1.275 -0.1039   -0.2955 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.35 -0.1039   -0.375 -1.35 -0.1125   -0.375 -1.275 -0.1125   -0.3319 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.35 -0.1125   -0.4181 -1.35 -0.1039   -0.4181 -1.275 -0.1039   -0.375 -1.275 -0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.35 -0.1039   -0.4545 -1.35 -0.0795   -0.4545 -1.275 -0.0795   -0.4181 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.35 -0.0795   -0.4789 -1.35 -0.0431   -0.4789 -1.275 -0.0431   -0.4545 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.35 -0.0431   -0.4875 -1.35 0   -0.4875 -1.275 0   -0.4789 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.4875 -1.35 0   -0.4789 -1.35 0.0431   -0.4789 -1.275 0.0431   -0.4875 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.35 0.0431   -0.4545 -1.35 0.0795   -0.4545 -1.275 0.0795   -0.4789 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.35 0.0795   -0.4181 -1.35 0.1039   -0.4181 -1.275 0.1039   -0.4545 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.35 0.1039   -0.375 -1.35 0.1125   -0.375 -1.275 0.1125   -0.4181 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.35 0.1125   -0.3319 -1.35 0.1039   -0.3319 -1.275 0.1039   -0.375 -1.275 0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.35 0.1039   -0.2955 -1.35 0.0795   -0.2955 -1.275 0.0795   -0.3319 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.35 0.0795   -0.2711 -1.35 0.0431   -0.2711 -1.275 0.0431   -0.2955 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.35 0.0431   -0.2625 -1.35 0   -0.2625 -1.275 0   -0.2711 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.275 -0.1039   -0.4037 -1.275 -0.0693   -0.375 -1.275 -0.075   -0.375 -1.275 -0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.275 -0.0795   -0.428 -1.275 -0.053   -0.4037 -1.275 -0.0693   -0.4181 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.275 -0.0431   -0.4443 -1.275 -0.0287   -0.428 -1.275 -0.053   -0.4545 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.4875 -1.275 0   -0.45 -1.275 0   -0.4443 -1.275 -0.0287   -0.4789 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.4789 -1.275 0.0431   -0.4443 -1.275 0.0287   -0.45 -1.275 0   -0.4875 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.4545 -1.275 0.0795   -0.428 -1.275 0.053   -0.4443 -1.275 0.0287   -0.4789 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.4181 -1.275 0.1039   -0.4037 -1.275 0.0693   -0.428 -1.275 0.053   -0.4545 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.275 0.1125   -0.375 -1.275 0.075   -0.4037 -1.275 0.0693   -0.4181 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.275 0.1039   -0.3463 -1.275 0.0693   -0.375 -1.275 0.075   -0.375 -1.275 0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.275 0.0795   -0.322 -1.275 0.053   -0.3463 -1.275 0.0693   -0.3319 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.275 0.0431   -0.3057 -1.275 0.0287   -0.322 -1.275 0.053   -0.2955 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.2625 -1.275 0   -0.3 -1.275 0   -0.3057 -1.275 0.0287   -0.2711 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.2711 -1.275 -0.0431   -0.3057 -1.275 -0.0287   -0.3 -1.275 0   -0.2625 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.2955 -1.275 -0.0795   -0.322 -1.275 -0.053   -0.3057 -1.275 -0.0287   -0.2711 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.3319 -1.275 -0.1039   -0.3463 -1.275 -0.0693   -0.322 -1.275 -0.053   -0.2955 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.275 -0.1125   -0.375 -1.275 -0.075   -0.3463 -1.275 -0.0693   -0.3319 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.3 -1.275 0   -0.3057 -1.275 -0.0287   -0.3057 0.225 -0.0287   -0.3 0.225 0 LAYER loborightarm
+QUAD ld_light_gray -0.3057 -1.275 -0.0287   -0.322 -1.275 -0.053   -0.322 0.225 -0.053   -0.3057 0.225 -0.0287 LAYER loborightarm
+QUAD ld_light_gray -0.322 -1.275 -0.053   -0.3463 -1.275 -0.0693   -0.3463 0.225 -0.0693   -0.322 0.225 -0.053 LAYER loborightarm
+QUAD ld_light_gray -0.3463 -1.275 -0.0693   -0.375 -1.275 -0.075   -0.375 0.225 -0.075   -0.3463 0.225 -0.0693 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.275 -0.075   -0.4037 -1.275 -0.0693   -0.4037 0.225 -0.0693   -0.375 0.225 -0.075 LAYER loborightarm
+QUAD ld_light_gray -0.4037 -1.275 -0.0693   -0.428 -1.275 -0.053   -0.428 0.225 -0.053   -0.4037 0.225 -0.0693 LAYER loborightarm
+QUAD ld_light_gray -0.428 -1.275 -0.053   -0.4443 -1.275 -0.0287   -0.4443 0.225 -0.0287   -0.428 0.225 -0.053 LAYER loborightarm
+QUAD ld_light_gray -0.4443 -1.275 -0.0287   -0.45 -1.275 0   -0.45 0.225 0   -0.4443 0.225 -0.0287 LAYER loborightarm
+QUAD ld_light_gray -0.45 -1.275 0   -0.4443 -1.275 0.0287   -0.4443 0.225 0.0287   -0.45 0.225 0 LAYER loborightarm
+QUAD ld_light_gray -0.4443 -1.275 0.0287   -0.428 -1.275 0.053   -0.428 0.225 0.053   -0.4443 0.225 0.0287 LAYER loborightarm
+QUAD ld_light_gray -0.428 -1.275 0.053   -0.4037 -1.275 0.0693   -0.4037 0.225 0.0693   -0.428 0.225 0.053 LAYER loborightarm
+QUAD ld_light_gray -0.4037 -1.275 0.0693   -0.375 -1.275 0.075   -0.375 0.225 0.075   -0.4037 0.225 0.0693 LAYER loborightarm
+QUAD ld_light_gray -0.375 -1.275 0.075   -0.3463 -1.275 0.0693   -0.3463 0.225 0.0693   -0.375 0.225 0.075 LAYER loborightarm
+QUAD ld_light_gray -0.3463 -1.275 0.0693   -0.322 -1.275 0.053   -0.322 0.225 0.053   -0.3463 0.225 0.0693 LAYER loborightarm
+QUAD ld_light_gray -0.322 -1.275 0.053   -0.3057 -1.275 0.0287   -0.3057 0.225 0.0287   -0.322 0.225 0.053 LAYER loborightarm
+QUAD ld_light_gray -0.3057 -1.275 0.0287   -0.3 -1.275 0   -0.3 0.225 0   -0.3057 0.225 0.0287 LAYER loborightarm
+TRI ld_light_gray 0.075 0.225 0   0.0693 0.225 -0.0287   0.0693 0.2537 0 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.2537 0   0.0693 0.225 -0.0287   0.0588 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.225 -0.0287   0.053 0.225 -0.053   0.0588 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0588 0.2579 -0.0329   0.053 0.225 -0.053   0.0329 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray 0.053 0.225 -0.053   0.0287 0.225 -0.0693   0.0329 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2579 -0.0588   0.0287 0.225 -0.0693   0 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.225 -0.0693   0 0.225 -0.075   0 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.2537 0   0.0588 0.2579 -0.0329   0.053 0.278 0 LAYER loborightarm
+TRI ld_light_gray 0.053 0.278 0   0.0588 0.2579 -0.0329   0.0329 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0588 0.2579 -0.0329   0.0329 0.2579 -0.0588   0.0329 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2838 -0.0329   0.0329 0.2579 -0.0588   0 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2579 -0.0588   0 0.2537 -0.0693   0 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray 0.053 0.278 0   0.0329 0.2838 -0.0329   0.0287 0.2943 0 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.2943 0   0.0329 0.2838 -0.0329   0 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2838 -0.0329   0 0.278 -0.053   0 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.2943 0   0 0.2943 -0.0287   0 0.3 0 LAYER loborightarm
+TRI ld_light_gray 0.075 0.225 0   0.0693 0.2537 0   0.0693 0.225 0.0287 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.2537 0   0.0588 0.2579 0.0329   0.0693 0.225 0.0287 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.225 0.0287   0.0588 0.2579 0.0329   0.053 0.225 0.053 LAYER loborightarm
+TRI ld_light_gray 0.0588 0.2579 0.0329   0.0329 0.2579 0.0588   0.053 0.225 0.053 LAYER loborightarm
+TRI ld_light_gray 0.053 0.225 0.053   0.0329 0.2579 0.0588   0.0287 0.225 0.0693 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2579 0.0588   0 0.2537 0.0693   0.0287 0.225 0.0693 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.225 0.0693   0 0.2537 0.0693   0 0.225 0.075 LAYER loborightarm
+TRI ld_light_gray 0.0693 0.2537 0   0.053 0.278 0   0.0588 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray 0.053 0.278 0   0.0329 0.2838 0.0329   0.0588 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0588 0.2579 0.0329   0.0329 0.2838 0.0329   0.0329 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2838 0.0329   0 0.278 0.053   0.0329 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2579 0.0588   0 0.278 0.053   0 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray 0.053 0.278 0   0.0287 0.2943 0   0.0329 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.2943 0   0 0.2943 0.0287   0.0329 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray 0.0329 0.2838 0.0329   0 0.2943 0.0287   0 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray 0.0287 0.2943 0   0 0.3 0   0 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.075 0.225 0   -0.0693 0.2537 0   -0.0693 0.225 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.2537 0   -0.0588 0.2579 -0.0329   -0.0693 0.225 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.225 -0.0287   -0.0588 0.2579 -0.0329   -0.053 0.225 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.0588 0.2579 -0.0329   -0.0329 0.2579 -0.0588   -0.053 0.225 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.053 0.225 -0.053   -0.0329 0.2579 -0.0588   -0.0287 0.225 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2579 -0.0588   0 0.2537 -0.0693   -0.0287 0.225 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.225 -0.0693   0 0.2537 -0.0693   0 0.225 -0.075 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.2537 0   -0.053 0.278 0   -0.0588 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.053 0.278 0   -0.0329 0.2838 -0.0329   -0.0588 0.2579 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0588 0.2579 -0.0329   -0.0329 0.2838 -0.0329   -0.0329 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2838 -0.0329   0 0.278 -0.053   -0.0329 0.2579 -0.0588 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2579 -0.0588   0 0.278 -0.053   0 0.2537 -0.0693 LAYER loborightarm
+TRI ld_light_gray -0.053 0.278 0   -0.0287 0.2943 0   -0.0329 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.2943 0   0 0.2943 -0.0287   -0.0329 0.2838 -0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2838 -0.0329   0 0.2943 -0.0287   0 0.278 -0.053 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.2943 0   0 0.3 0   0 0.2943 -0.0287 LAYER loborightarm
+TRI ld_light_gray -0.075 0.225 0   -0.0693 0.225 0.0287   -0.0693 0.2537 0 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.2537 0   -0.0693 0.225 0.0287   -0.0588 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.225 0.0287   -0.053 0.225 0.053   -0.0588 0.2579 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0588 0.2579 0.0329   -0.053 0.225 0.053   -0.0329 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.053 0.225 0.053   -0.0287 0.225 0.0693   -0.0329 0.2579 0.0588 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2579 0.0588   -0.0287 0.225 0.0693   0 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.225 0.0693   0 0.225 0.075   0 0.2537 0.0693 LAYER loborightarm
+TRI ld_light_gray -0.0693 0.2537 0   -0.0588 0.2579 0.0329   -0.053 0.278 0 LAYER loborightarm
+TRI ld_light_gray -0.053 0.278 0   -0.0588 0.2579 0.0329   -0.0329 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0588 0.2579 0.0329   -0.0329 0.2579 0.0588   -0.0329 0.2838 0.0329 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2838 0.0329   -0.0329 0.2579 0.0588   0 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2579 0.0588   0 0.2537 0.0693   0 0.278 0.053 LAYER loborightarm
+TRI ld_light_gray -0.053 0.278 0   -0.0329 0.2838 0.0329   -0.0287 0.2943 0 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.2943 0   -0.0329 0.2838 0.0329   0 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.0329 0.2838 0.0329   0 0.278 0.053   0 0.2943 0.0287 LAYER loborightarm
+TRI ld_light_gray -0.0287 0.2943 0   0 0.2943 0.0287   0 0.3 0 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.425 -0.1039   0 -1.425 -0.1125   0 -1.425 -0.0563   -0.0215 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.425 -0.0795   -0.0431 -1.425 -0.1039   -0.0215 -1.425 -0.052   -0.0398 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.425 -0.0431   -0.0795 -1.425 -0.0795   -0.0398 -1.425 -0.0398   -0.052 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.1125 -1.425 0   -0.1039 -1.425 -0.0431   -0.052 -1.425 -0.0215   -0.0563 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.425 0.0431   -0.1125 -1.425 0   -0.0563 -1.425 0   -0.052 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.425 0.0795   -0.1039 -1.425 0.0431   -0.052 -1.425 0.0215   -0.0398 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.425 0.1039   -0.0795 -1.425 0.0795   -0.0398 -1.425 0.0398   -0.0215 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 0.1125   -0.0431 -1.425 0.1039   -0.0215 -1.425 0.052   0 -1.425 0.0563 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.425 0.1039   0 -1.425 0.1125   0 -1.425 0.0563   0.0215 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.425 0.0795   0.0431 -1.425 0.1039   0.0215 -1.425 0.052   0.0398 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.425 0.0431   0.0795 -1.425 0.0795   0.0398 -1.425 0.0398   0.052 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray 0.1125 -1.425 0   0.1039 -1.425 0.0431   0.052 -1.425 0.0215   0.0563 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.425 -0.0431   0.1125 -1.425 0   0.0563 -1.425 0   0.052 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.425 -0.0795   0.1039 -1.425 -0.0431   0.052 -1.425 -0.0215   0.0398 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.425 -0.1039   0.0795 -1.425 -0.0795   0.0398 -1.425 -0.0398   0.0215 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 -0.1125   0.0431 -1.425 -0.1039   0.0215 -1.425 -0.052   0 -1.425 -0.0563 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.052 -1.35 -0.0215   0.0563 -1.35 0 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.0398 -1.35 -0.0398   0.052 -1.35 -0.0215 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.0215 -1.35 -0.052   0.0398 -1.35 -0.0398 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0 -1.35 -0.0563   0.0215 -1.35 -0.052 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.0215 -1.35 -0.052   0 -1.35 -0.0563 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.0398 -1.35 -0.0398   -0.0215 -1.35 -0.052 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.052 -1.35 -0.0215   -0.0398 -1.35 -0.0398 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.0563 -1.35 0   -0.052 -1.35 -0.0215 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.052 -1.35 0.0215   -0.0563 -1.35 0 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.0398 -1.35 0.0398   -0.052 -1.35 0.0215 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   -0.0215 -1.35 0.052   -0.0398 -1.35 0.0398 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0 -1.35 0.0563   -0.0215 -1.35 0.052 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.0215 -1.35 0.052   0 -1.35 0.0563 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.0398 -1.35 0.0398   0.0215 -1.35 0.052 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.052 -1.35 0.0215   0.0398 -1.35 0.0398 LAYER loborightarm
+TRI ld_light_gray 0 -1.35 0   0.0563 -1.35 0   0.052 -1.35 0.0215 LAYER loborightarm
+QUAD ld_light_gray 0.0563 -1.425 0   0.0563 -1.35 0   0.052 -1.35 -0.0215   0.052 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray 0.052 -1.425 -0.0215   0.052 -1.35 -0.0215   0.0398 -1.35 -0.0398   0.0398 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray 0.0398 -1.425 -0.0398   0.0398 -1.35 -0.0398   0.0215 -1.35 -0.052   0.0215 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray 0.0215 -1.425 -0.052   0.0215 -1.35 -0.052   0 -1.35 -0.0563   0 -1.425 -0.0563 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 -0.0563   0 -1.35 -0.0563   -0.0215 -1.35 -0.052   -0.0215 -1.425 -0.052 LAYER loborightarm
+QUAD ld_light_gray -0.0215 -1.425 -0.052   -0.0215 -1.35 -0.052   -0.0398 -1.35 -0.0398   -0.0398 -1.425 -0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.0398 -1.425 -0.0398   -0.0398 -1.35 -0.0398   -0.052 -1.35 -0.0215   -0.052 -1.425 -0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.052 -1.425 -0.0215   -0.052 -1.35 -0.0215   -0.0563 -1.35 0   -0.0563 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray -0.0563 -1.425 0   -0.0563 -1.35 0   -0.052 -1.35 0.0215   -0.052 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray -0.052 -1.425 0.0215   -0.052 -1.35 0.0215   -0.0398 -1.35 0.0398   -0.0398 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray -0.0398 -1.425 0.0398   -0.0398 -1.35 0.0398   -0.0215 -1.35 0.052   -0.0215 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray -0.0215 -1.425 0.052   -0.0215 -1.35 0.052   0 -1.35 0.0563   0 -1.425 0.0563 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 0.0563   0 -1.35 0.0563   0.0215 -1.35 0.052   0.0215 -1.425 0.052 LAYER loborightarm
+QUAD ld_light_gray 0.0215 -1.425 0.052   0.0215 -1.35 0.052   0.0398 -1.35 0.0398   0.0398 -1.425 0.0398 LAYER loborightarm
+QUAD ld_light_gray 0.0398 -1.425 0.0398   0.0398 -1.35 0.0398   0.052 -1.35 0.0215   0.052 -1.425 0.0215 LAYER loborightarm
+QUAD ld_light_gray 0.052 -1.425 0.0215   0.052 -1.35 0.0215   0.0563 -1.35 0   0.0563 -1.425 0 LAYER loborightarm
+QUAD ld_light_gray 0.15 -1.425 0   0.1386 -1.425 -0.0574   0.1386 -1.35 -0.0574   0.15 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -1.425 -0.0574   0.1061 -1.425 -0.1061   0.1061 -1.35 -0.1061   0.1386 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -1.425 -0.1061   0.0574 -1.425 -0.1386   0.0574 -1.35 -0.1386   0.1061 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -1.425 -0.1386   0 -1.425 -0.15   0 -1.35 -0.15   0.0574 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 -0.15   -0.0574 -1.425 -0.1386   -0.0574 -1.35 -0.1386   0 -1.35 -0.15 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -1.425 -0.1386   -0.1061 -1.425 -0.1061   -0.1061 -1.35 -0.1061   -0.0574 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -1.425 -0.1061   -0.1386 -1.425 -0.0574   -0.1386 -1.35 -0.0574   -0.1061 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -1.425 -0.0574   -0.15 -1.425 0   -0.15 -1.35 0   -0.1386 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.15 -1.425 0   -0.1386 -1.425 0.0574   -0.1386 -1.35 0.0574   -0.15 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -1.425 0.0574   -0.1061 -1.425 0.1061   -0.1061 -1.35 0.1061   -0.1386 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -1.425 0.1061   -0.0574 -1.425 0.1386   -0.0574 -1.35 0.1386   -0.1061 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -1.425 0.1386   0 -1.425 0.15   0 -1.35 0.15   -0.0574 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray 0 -1.425 0.15   0.0574 -1.425 0.1386   0.0574 -1.35 0.1386   0 -1.35 0.15 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -1.425 0.1386   0.1061 -1.425 0.1061   0.1061 -1.35 0.1061   0.0574 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -1.425 0.1061   0.1386 -1.425 0.0574   0.1386 -1.35 0.0574   0.1061 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -1.425 0.0574   0.15 -1.425 0   0.15 -1.35 0   0.1386 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -1.35 -0.1386   -0.0431 -1.35 -0.1039   0 -1.35 -0.1125   0 -1.35 -0.15 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -1.35 -0.1061   -0.0795 -1.35 -0.0795   -0.0431 -1.35 -0.1039   -0.0574 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -1.35 -0.0574   -0.1039 -1.35 -0.0431   -0.0795 -1.35 -0.0795   -0.1061 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray -0.15 -1.35 0   -0.1125 -1.35 0   -0.1039 -1.35 -0.0431   -0.1386 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.1386 -1.35 0.0574   -0.1039 -1.35 0.0431   -0.1125 -1.35 0   -0.15 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray -0.1061 -1.35 0.1061   -0.0795 -1.35 0.0795   -0.1039 -1.35 0.0431   -0.1386 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray -0.0574 -1.35 0.1386   -0.0431 -1.35 0.1039   -0.0795 -1.35 0.0795   -0.1061 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray 0 -1.35 0.15   0 -1.35 0.1125   -0.0431 -1.35 0.1039   -0.0574 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -1.35 0.1386   0.0431 -1.35 0.1039   0 -1.35 0.1125   0 -1.35 0.15 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -1.35 0.1061   0.0795 -1.35 0.0795   0.0431 -1.35 0.1039   0.0574 -1.35 0.1386 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -1.35 0.0574   0.1039 -1.35 0.0431   0.0795 -1.35 0.0795   0.1061 -1.35 0.1061 LAYER loborightarm
+QUAD ld_light_gray 0.15 -1.35 0   0.1125 -1.35 0   0.1039 -1.35 0.0431   0.1386 -1.35 0.0574 LAYER loborightarm
+QUAD ld_light_gray 0.1386 -1.35 -0.0574   0.1039 -1.35 -0.0431   0.1125 -1.35 0   0.15 -1.35 0 LAYER loborightarm
+QUAD ld_light_gray 0.1061 -1.35 -0.1061   0.0795 -1.35 -0.0795   0.1039 -1.35 -0.0431   0.1386 -1.35 -0.0574 LAYER loborightarm
+QUAD ld_light_gray 0.0574 -1.35 -0.1386   0.0431 -1.35 -0.1039   0.0795 -1.35 -0.0795   0.1061 -1.35 -0.1061 LAYER loborightarm
+QUAD ld_light_gray 0 -1.35 -0.15   0 -1.35 -0.1125   0.0431 -1.35 -0.1039   0.0574 -1.35 -0.1386 LAYER loborightarm
+QUAD ld_light_gray 0.1125 -1.35 0   0.1039 -1.35 -0.0431   0.1039 -1.275 -0.0431   0.1125 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.35 -0.0431   0.0795 -1.35 -0.0795   0.0795 -1.275 -0.0795   0.1039 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.35 -0.0795   0.0431 -1.35 -0.1039   0.0431 -1.275 -0.1039   0.0795 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.35 -0.1039   0 -1.35 -0.1125   0 -1.275 -0.1125   0.0431 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray 0 -1.35 -0.1125   -0.0431 -1.35 -0.1039   -0.0431 -1.275 -0.1039   0 -1.275 -0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.35 -0.1039   -0.0795 -1.35 -0.0795   -0.0795 -1.275 -0.0795   -0.0431 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.35 -0.0795   -0.1039 -1.35 -0.0431   -0.1039 -1.275 -0.0431   -0.0795 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.35 -0.0431   -0.1125 -1.35 0   -0.1125 -1.275 0   -0.1039 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.1125 -1.35 0   -0.1039 -1.35 0.0431   -0.1039 -1.275 0.0431   -0.1125 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.35 0.0431   -0.0795 -1.35 0.0795   -0.0795 -1.275 0.0795   -0.1039 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.35 0.0795   -0.0431 -1.35 0.1039   -0.0431 -1.275 0.1039   -0.0795 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.35 0.1039   0 -1.35 0.1125   0 -1.275 0.1125   -0.0431 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray 0 -1.35 0.1125   0.0431 -1.35 0.1039   0.0431 -1.275 0.1039   0 -1.275 0.1125 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.35 0.1039   0.0795 -1.35 0.0795   0.0795 -1.275 0.0795   0.0431 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.35 0.0795   0.1039 -1.35 0.0431   0.1039 -1.275 0.0431   0.0795 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.35 0.0431   0.1125 -1.35 0   0.1125 -1.275 0   0.1039 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.275 -0.1039   -0.0287 -1.275 -0.0693   0 -1.275 -0.075   0 -1.275 -0.1125 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.275 -0.0795   -0.053 -1.275 -0.053   -0.0287 -1.275 -0.0693   -0.0431 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.275 -0.0431   -0.0693 -1.275 -0.0287   -0.053 -1.275 -0.053   -0.0795 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray -0.1125 -1.275 0   -0.075 -1.275 0   -0.0693 -1.275 -0.0287   -0.1039 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.1039 -1.275 0.0431   -0.0693 -1.275 0.0287   -0.075 -1.275 0   -0.1125 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray -0.0795 -1.275 0.0795   -0.053 -1.275 0.053   -0.0693 -1.275 0.0287   -0.1039 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray -0.0431 -1.275 0.1039   -0.0287 -1.275 0.0693   -0.053 -1.275 0.053   -0.0795 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray 0 -1.275 0.1125   0 -1.275 0.075   -0.0287 -1.275 0.0693   -0.0431 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.275 0.1039   0.0287 -1.275 0.0693   0 -1.275 0.075   0 -1.275 0.1125 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.275 0.0795   0.053 -1.275 0.053   0.0287 -1.275 0.0693   0.0431 -1.275 0.1039 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.275 0.0431   0.0693 -1.275 0.0287   0.053 -1.275 0.053   0.0795 -1.275 0.0795 LAYER loborightarm
+QUAD ld_light_gray 0.1125 -1.275 0   0.075 -1.275 0   0.0693 -1.275 0.0287   0.1039 -1.275 0.0431 LAYER loborightarm
+QUAD ld_light_gray 0.1039 -1.275 -0.0431   0.0693 -1.275 -0.0287   0.075 -1.275 0   0.1125 -1.275 0 LAYER loborightarm
+QUAD ld_light_gray 0.0795 -1.275 -0.0795   0.053 -1.275 -0.053   0.0693 -1.275 -0.0287   0.1039 -1.275 -0.0431 LAYER loborightarm
+QUAD ld_light_gray 0.0431 -1.275 -0.1039   0.0287 -1.275 -0.0693   0.053 -1.275 -0.053   0.0795 -1.275 -0.0795 LAYER loborightarm
+QUAD ld_light_gray 0 -1.275 -0.1125   0 -1.275 -0.075   0.0287 -1.275 -0.0693   0.0431 -1.275 -0.1039 LAYER loborightarm
+QUAD ld_light_gray 0.075 -1.275 0   0.0693 -1.275 -0.0287   0.0693 0.225 -0.0287   0.075 0.225 0 LAYER loborightarm
+QUAD ld_light_gray 0.0693 -1.275 -0.0287   0.053 -1.275 -0.053   0.053 0.225 -0.053   0.0693 0.225 -0.0287 LAYER loborightarm
+QUAD ld_light_gray 0.053 -1.275 -0.053   0.0287 -1.275 -0.0693   0.0287 0.225 -0.0693   0.053 0.225 -0.053 LAYER loborightarm
+QUAD ld_light_gray 0.0287 -1.275 -0.0693   0 -1.275 -0.075   0 0.225 -0.075   0.0287 0.225 -0.0693 LAYER loborightarm
+QUAD ld_light_gray 0 -1.275 -0.075   -0.0287 -1.275 -0.0693   -0.0287 0.225 -0.0693   0 0.225 -0.075 LAYER loborightarm
+QUAD ld_light_gray -0.0287 -1.275 -0.0693   -0.053 -1.275 -0.053   -0.053 0.225 -0.053   -0.0287 0.225 -0.0693 LAYER loborightarm
+QUAD ld_light_gray -0.053 -1.275 -0.053   -0.0693 -1.275 -0.0287   -0.0693 0.225 -0.0287   -0.053 0.225 -0.053 LAYER loborightarm
+QUAD ld_light_gray -0.0693 -1.275 -0.0287   -0.075 -1.275 0   -0.075 0.225 0   -0.0693 0.225 -0.0287 LAYER loborightarm
+QUAD ld_light_gray -0.075 -1.275 0   -0.0693 -1.275 0.0287   -0.0693 0.225 0.0287   -0.075 0.225 0 LAYER loborightarm
+QUAD ld_light_gray -0.0693 -1.275 0.0287   -0.053 -1.275 0.053   -0.053 0.225 0.053   -0.0693 0.225 0.0287 LAYER loborightarm
+QUAD ld_light_gray -0.053 -1.275 0.053   -0.0287 -1.275 0.0693   -0.0287 0.225 0.0693   -0.053 0.225 0.053 LAYER loborightarm
+QUAD ld_light_gray -0.0287 -1.275 0.0693   0 -1.275 0.075   0 0.225 0.075   -0.0287 0.225 0.0693 LAYER loborightarm
+QUAD ld_light_gray 0 -1.275 0.075   0.0287 -1.275 0.0693   0.0287 0.225 0.0693   0 0.225 0.075 LAYER loborightarm
+QUAD ld_light_gray 0.0287 -1.275 0.0693   0.053 -1.275 0.053   0.053 0.225 0.053   0.0287 0.225 0.0693 LAYER loborightarm
+QUAD ld_light_gray 0.053 -1.275 0.053   0.0693 -1.275 0.0287   0.0693 0.225 0.0287   0.053 0.225 0.053 LAYER loborightarm
+QUAD ld_light_gray 0.0693 -1.275 0.0287   0.075 -1.275 0   0.075 0.225 0   0.0693 0.225 0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.6 0.1875   0.1125 -0.6 0.2625   -0.4875 -0.6 0.2625   -0.5625 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.6 0.1875   -0.4875 -0.6 0.2625   -0.4875 -0.6 0.4875   -0.5625 -0.6 0.5625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.6 0.5625   -0.4875 -0.6 0.4875   0.1125 -0.6 0.4875   0.1875 -0.6 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.6 0.5625   0.1125 -0.6 0.4875   0.1125 -0.6 0.2625   0.1875 -0.6 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.525 0.1875   -0.5625 -0.525 0.1875   -0.1875 -0.15 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.525 0.5625   -0.1875 -0.15 0.1875   -0.5625 -0.525 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.525 0.4875   -0.4875 -0.525 0.4875   -0.2625 -0.3 0.2625   -0.1125 -0.3 0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.525 0.2625   -0.1125 -0.3 0.2625   -0.2625 -0.3 0.2625   -0.4875 -0.525 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.525 0.1875   0.1875 -0.525 0.1875   0.1875 -0.6 0.1875   -0.5625 -0.6 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.525 0.5625   -0.5625 -0.525 0.1875   -0.5625 -0.6 0.1875   -0.5625 -0.6 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.525 0.5625   -0.5625 -0.525 0.5625   -0.5625 -0.6 0.5625   0.1875 -0.6 0.5625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.525 0.1875   0.1875 -0.525 0.5625   0.1875 -0.6 0.5625   0.1875 -0.6 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.1875 -0.525 0.1875   -0.1875 -0.15 0.1875   0.1875 -0.525 0.5625 LAYER loborightarm
+TRI ld_dark_gray -0.5625 -0.525 0.1875   -0.5625 -0.525 0.5625   -0.1875 -0.15 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.525 0.2625   -0.4875 -0.6 0.2625   0.1125 -0.6 0.2625   0.1125 -0.525 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 -0.525 0.4875   -0.4875 -0.6 0.4875   -0.4875 -0.6 0.2625   -0.4875 -0.525 0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.525 0.4875   0.1125 -0.6 0.4875   -0.4875 -0.6 0.4875   -0.4875 -0.525 0.4875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.525 0.2625   0.1125 -0.6 0.2625   0.1125 -0.6 0.4875   0.1125 -0.525 0.4875 LAYER loborightarm
+TRI ld_dark_gray 0.1125 -0.525 0.2625   0.1125 -0.525 0.4875   -0.1125 -0.3 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.4875 -0.525 0.2625   -0.2625 -0.3 0.2625   -0.4875 -0.525 0.4875 LAYER loborightarm
+TRI ld_dark_gray -0.1299 -0.4385 0.401   -0.1406 -0.4406 0.4031   -0.1299 -0.4406 0.401 LAYER loborightarm
+QUAD ld_dark_gray -0.1299 -0.4385 0.401   -0.1299 -0.4406 0.401   -0.1207 -0.4406 0.3949   -0.1207 -0.4324 0.3949 LAYER loborightarm
+QUAD ld_dark_gray -0.1207 -0.4324 0.3949   -0.1207 -0.4406 0.3949   -0.1146 -0.4406 0.3858   -0.1146 -0.4233 0.3858 LAYER loborightarm
+QUAD ld_dark_gray -0.1146 -0.4233 0.3858   -0.1146 -0.4406 0.3858   -0.1125 -0.4406 0.375   -0.1125 -0.4125 0.375 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.4125 0.375   -0.1125 -0.4406 0.375   -0.1146 -0.4406 0.3642   -0.1146 -0.4017 0.3642 LAYER loborightarm
+QUAD ld_dark_gray -0.1146 -0.4017 0.3642   -0.1146 -0.4406 0.3642   -0.1207 -0.4406 0.3551   -0.1207 -0.3926 0.3551 LAYER loborightarm
+QUAD ld_dark_gray -0.1207 -0.3926 0.3551   -0.1207 -0.4406 0.3551   -0.1299 -0.4406 0.349   -0.1299 -0.3865 0.349 LAYER loborightarm
+QUAD ld_dark_gray -0.1299 -0.3865 0.349   -0.1299 -0.4406 0.349   -0.1406 -0.4406 0.3469   -0.1406 -0.3844 0.3469 LAYER loborightarm
+TRI ld_dark_gray -0.2451 -0.4385 0.401   -0.2451 -0.4406 0.401   -0.2344 -0.4406 0.4031 LAYER loborightarm
+QUAD ld_dark_gray -0.2451 -0.4385 0.401   -0.2543 -0.4324 0.3949   -0.2543 -0.4406 0.3949   -0.2451 -0.4406 0.401 LAYER loborightarm
+QUAD ld_dark_gray -0.2543 -0.4324 0.3949   -0.2604 -0.4233 0.3858   -0.2604 -0.4406 0.3858   -0.2543 -0.4406 0.3949 LAYER loborightarm
+QUAD ld_dark_gray -0.2604 -0.4233 0.3858   -0.2625 -0.4125 0.375   -0.2625 -0.4406 0.375   -0.2604 -0.4406 0.3858 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.4125 0.375   -0.2604 -0.4017 0.3642   -0.2604 -0.4406 0.3642   -0.2625 -0.4406 0.375 LAYER loborightarm
+QUAD ld_dark_gray -0.2604 -0.4017 0.3642   -0.2543 -0.3926 0.3551   -0.2543 -0.4406 0.3551   -0.2604 -0.4406 0.3642 LAYER loborightarm
+QUAD ld_dark_gray -0.2543 -0.3926 0.3551   -0.2451 -0.3865 0.349   -0.2451 -0.4406 0.349   -0.2543 -0.4406 0.3551 LAYER loborightarm
+QUAD ld_dark_gray -0.2451 -0.3865 0.349   -0.2344 -0.3844 0.3469   -0.2344 -0.4406 0.3469   -0.2451 -0.4406 0.349 LAYER loborightarm
+QUAD ld_dark_gray -0.2451 -0.4406 0.401   -0.2451 -0.6 0.401   -0.2344 -0.6 0.4031   -0.2344 -0.4406 0.4031 LAYER loborightarm
+QUAD ld_dark_gray -0.2543 -0.4406 0.3949   -0.2543 -0.6 0.3949   -0.2451 -0.6 0.401   -0.2451 -0.4406 0.401 LAYER loborightarm
+QUAD ld_dark_gray -0.2604 -0.4406 0.3858   -0.2604 -0.6 0.3858   -0.2543 -0.6 0.3949   -0.2543 -0.4406 0.3949 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 -0.4406 0.375   -0.2625 -0.6 0.375   -0.2604 -0.6 0.3858   -0.2604 -0.4406 0.3858 LAYER loborightarm
+QUAD ld_dark_gray -0.2604 -0.4406 0.3642   -0.2604 -0.6 0.3642   -0.2625 -0.6 0.375   -0.2625 -0.4406 0.375 LAYER loborightarm
+QUAD ld_dark_gray -0.2543 -0.4406 0.3551   -0.2543 -0.6 0.3551   -0.2604 -0.6 0.3642   -0.2604 -0.4406 0.3642 LAYER loborightarm
+QUAD ld_dark_gray -0.2451 -0.4406 0.349   -0.2451 -0.6 0.349   -0.2543 -0.6 0.3551   -0.2543 -0.4406 0.3551 LAYER loborightarm
+QUAD ld_dark_gray -0.2344 -0.4406 0.3469   -0.2344 -0.6 0.3469   -0.2451 -0.6 0.349   -0.2451 -0.4406 0.349 LAYER loborightarm
+QUAD ld_dark_gray -0.2451 -0.6 0.401   -0.2451 -0.6 0.349   -0.2344 -0.6 0.3469   -0.2344 -0.6 0.4031 LAYER loborightarm
+QUAD ld_dark_gray -0.2543 -0.6 0.3949   -0.2543 -0.6 0.3551   -0.2451 -0.6 0.349   -0.2451 -0.6 0.401 LAYER loborightarm
+QUAD ld_dark_gray -0.2604 -0.6 0.3858   -0.2604 -0.6 0.3642   -0.2543 -0.6 0.3551   -0.2543 -0.6 0.3949 LAYER loborightarm
+TRI ld_dark_gray -0.2625 -0.6 0.375   -0.2604 -0.6 0.3642   -0.2604 -0.6 0.3858 LAYER loborightarm
+QUAD ld_dark_gray -0.1299 -0.4406 0.349   -0.1299 -0.6 0.349   -0.1406 -0.6 0.3469   -0.1406 -0.4406 0.3469 LAYER loborightarm
+QUAD ld_dark_gray -0.1207 -0.4406 0.3551   -0.1207 -0.6 0.3551   -0.1299 -0.6 0.349   -0.1299 -0.4406 0.349 LAYER loborightarm
+QUAD ld_dark_gray -0.1146 -0.4406 0.3642   -0.1146 -0.6 0.3642   -0.1207 -0.6 0.3551   -0.1207 -0.4406 0.3551 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 -0.4406 0.375   -0.1125 -0.6 0.375   -0.1146 -0.6 0.3642   -0.1146 -0.4406 0.3642 LAYER loborightarm
+QUAD ld_dark_gray -0.1146 -0.4406 0.3858   -0.1146 -0.6 0.3858   -0.1125 -0.6 0.375   -0.1125 -0.4406 0.375 LAYER loborightarm
+QUAD ld_dark_gray -0.1207 -0.4406 0.3949   -0.1207 -0.6 0.3949   -0.1146 -0.6 0.3858   -0.1146 -0.4406 0.3858 LAYER loborightarm
+QUAD ld_dark_gray -0.1299 -0.4406 0.401   -0.1299 -0.6 0.401   -0.1207 -0.6 0.3949   -0.1207 -0.4406 0.3949 LAYER loborightarm
+QUAD ld_dark_gray -0.1406 -0.4406 0.4031   -0.1406 -0.6 0.4031   -0.1299 -0.6 0.401   -0.1299 -0.4406 0.401 LAYER loborightarm
+QUAD ld_dark_gray -0.1299 -0.6 0.349   -0.1299 -0.6 0.401   -0.1406 -0.6 0.4031   -0.1406 -0.6 0.3469 LAYER loborightarm
+QUAD ld_dark_gray -0.1207 -0.6 0.3551   -0.1207 -0.6 0.3949   -0.1299 -0.6 0.401   -0.1299 -0.6 0.349 LAYER loborightarm
+QUAD ld_dark_gray -0.1146 -0.6 0.3642   -0.1146 -0.6 0.3858   -0.1207 -0.6 0.3949   -0.1207 -0.6 0.3551 LAYER loborightarm
+TRI ld_dark_gray -0.1125 -0.6 0.375   -0.1146 -0.6 0.3858   -0.1146 -0.6 0.3642 LAYER loborightarm
+QUAD ld_dark_gray -0.1688 -0.5063 0.4688   -0.2063 -0.5063 0.4688   -0.2063 -0.5063 0.2625   -0.1688 -0.5063 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.1688 -0.3 0.2625   -0.1688 -0.5063 0.4688   -0.1688 -0.5063 0.2625 LAYER loborightarm
+TRI ld_dark_gray -0.2063 -0.5063 0.4688   -0.2063 -0.3 0.2625   -0.2063 -0.5063 0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2344 -0.6 0.3469   -0.1406 -0.6 0.3469   -0.1406 -0.6 0.4031   -0.2344 -0.6 0.4031 LAYER loborightarm
+QUAD ld_dark_gray -0.1406 -0.3844 0.3469   -0.1406 -0.6 0.3469   -0.2344 -0.6 0.3469   -0.2344 -0.3844 0.3469 LAYER loborightarm
+QUAD ld_dark_gray -0.2344 -0.6 0.4031   -0.1406 -0.6 0.4031   -0.1406 -0.4406 0.4031   -0.2344 -0.4406 0.4031 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.15 -0.1875   0.075 -0.15 -0.075   0.075 -0.15 0.075   0.1125 -0.15 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.3 0.1875   0.075 -0.3 0.075   0.075 -0.3 -0.075   0.1125 -0.3 -0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 0.075   0.0693 -0.3 0.0287   0.075 -0.3 0 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 0.075   0.053 -0.3 0.053   0.0693 -0.3 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 0.075   0.0287 -0.3 0.0693   0.053 -0.3 0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 0.075   0 -0.3 0.075   0.0287 -0.3 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.3 0.075   -0.0287 -0.3 0.0693   0 -0.3 0.075 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 -0.075   0.075 -0.3 0   0.0693 -0.3 -0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 -0.075   0.0693 -0.3 -0.0287   0.053 -0.3 -0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 -0.075   0.053 -0.3 -0.053   0.0287 -0.3 -0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.3 -0.075   0.0287 -0.3 -0.0693   0 -0.3 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.3 -0.075   0 -0.3 -0.075   -0.0287 -0.3 -0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 0.075   0.075 -0.15 0   0.0693 -0.15 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 0.075   0.0693 -0.15 0.0287   0.053 -0.15 0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 0.075   0.053 -0.15 0.053   0.0287 -0.15 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 0.075   0.0287 -0.15 0.0693   0 -0.15 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.15 0.075   0 -0.15 0.075   -0.0287 -0.15 0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 -0.075   0.0693 -0.15 -0.0287   0.075 -0.15 0 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 -0.075   0.053 -0.15 -0.053   0.0693 -0.15 -0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 -0.075   0.0287 -0.15 -0.0693   0.053 -0.15 -0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 -0.15 -0.075   0 -0.15 -0.075   0.0287 -0.15 -0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.15 -0.075   -0.0287 -0.15 -0.0693   0 -0.15 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.3 0.0287   0.0693 -0.15 0.0287   0.075 -0.15 0   0.075 -0.3 0 LAYER loborightarm
+QUAD ld_dark_gray 0.053 -0.3 0.053   0.053 -0.15 0.053   0.0693 -0.15 0.0287   0.0693 -0.3 0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 -0.3 0.0693   0.0287 -0.15 0.0693   0.053 -0.15 0.053   0.053 -0.3 0.053 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.3 0.075   0 -0.15 0.075   0.0287 -0.15 0.0693   0.0287 -0.3 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 -0.3 0.0693   -0.0287 -0.15 0.0693   0 -0.15 0.075   0 -0.3 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 -0.3 -0.0287   0.075 -0.3 0   0.075 -0.15 0   0.0693 -0.15 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.053 -0.3 -0.053   0.0693 -0.3 -0.0287   0.0693 -0.15 -0.0287   0.053 -0.15 -0.053 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 -0.3 -0.0693   0.053 -0.3 -0.053   0.053 -0.15 -0.053   0.0287 -0.15 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0 -0.3 -0.075   0.0287 -0.3 -0.0693   0.0287 -0.15 -0.0693   0 -0.15 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 -0.3 -0.0693   0 -0.3 -0.075   0 -0.15 -0.075   -0.0287 -0.15 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.3 0.075   -0.075 -0.15 0.075   -0.0287 -0.15 0.0693   -0.0287 -0.3 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.15 -0.075   -0.075 -0.3 -0.075   -0.0287 -0.3 -0.0693   -0.0287 -0.15 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.3 -0.15   -0.075 -0.15 -0.15   0.1125 -0.15 -0.1875   0.1125 -0.3 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.15 -0.075   -0.075 -0.15 -0.15   -0.075 -0.3 -0.15   -0.075 -0.3 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.15 0.15   -0.075 -0.3 0.15   0.1125 -0.3 0.1875   0.1125 -0.15 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.075 -0.3 0.075   -0.075 -0.3 0.15   -0.075 -0.15 0.15   -0.075 -0.15 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.15 -0.1875   -0.075 -0.15 -0.15   0 -0.15 -0.075   0.075 -0.15 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.15 -0.075   0 -0.15 -0.075   -0.075 -0.15 -0.15 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.15 0.075   0 -0.15 0.075   -0.075 -0.15 0.15   0.1125 -0.15 0.1875 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.15 0.15   0 -0.15 0.075   -0.075 -0.15 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.075 -0.3 -0.075   0 -0.3 -0.075   -0.075 -0.3 -0.15   0.1125 -0.3 -0.1875 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.3 -0.15   0 -0.3 -0.075   -0.075 -0.3 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 -0.3 0.1875   -0.075 -0.3 0.15   0 -0.3 0.075   0.075 -0.3 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.075 -0.3 0.075   0 -0.3 0.075   -0.075 -0.3 0.15 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 0.3375 -0.2625   0.1125 0.2625 -0.2625   -0.1125 0.2625 -0.2625   -0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.3375 -0.2625   -0.1125 0.2625 -0.2625   -0.1125 0.0375 -0.2625   -0.1875 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.0375 -0.2625   -0.1125 0.0375 -0.2625   0.1125 0.0375 -0.2625   0.1875 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.0375 -0.2625   0.1125 0.0375 -0.2625   0.1125 0.2625 -0.2625   0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.0375 -0.1875   -0.1875 -0.0375 -0.1875   0.1875 -0.0375 -0.1875   0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.1125 -0.1875   0.1125 0.0375 -0.1875   -0.1125 0.0375 -0.1875   -0.1125 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.3375 -0.1125   -0.1125 0.2625 -0.1125   0.1125 0.2625 -0.1125   0.1125 0.3375 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.3375 0.1125   0.1125 0.1125 0.1125   -0.1125 0.1125 0.1125   -0.1125 0.3375 0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.3375 0.1875   -0.1875 0.0375 0.1875   0.1875 0.0375 0.1875   0.1875 0.3375 0.1875 LAYER loborightarm
+TRI ld_dark_gray 0.0693 0.1125 0.0287   0.075 0.1125 0.075   0.075 0.1125 0 LAYER loborightarm
+TRI ld_dark_gray 0.053 0.1125 0.053   0.075 0.1125 0.075   0.0693 0.1125 0.0287 LAYER loborightarm
+TRI ld_dark_gray 0.0287 0.1125 0.0693   0.075 0.1125 0.075   0.053 0.1125 0.053 LAYER loborightarm
+TRI ld_dark_gray 0 0.1125 0.075   0.075 0.1125 0.075   0.0287 0.1125 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0287 0.1125 0.0693   -0.075 0.1125 0.075   0 0.1125 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.053 0.1125 0.053   -0.075 0.1125 0.075   -0.0287 0.1125 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.0693 0.1125 0.0287   -0.075 0.1125 0.075   -0.053 0.1125 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.075 0.1125 0   -0.075 0.1125 0.075   -0.0693 0.1125 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.0693 0.1125 -0.0287   -0.075 0.1125 -0.075   -0.075 0.1125 0 LAYER loborightarm
+TRI ld_dark_gray -0.053 0.1125 -0.053   -0.075 0.1125 -0.075   -0.0693 0.1125 -0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.0287 0.1125 -0.0693   -0.075 0.1125 -0.075   -0.053 0.1125 -0.053 LAYER loborightarm
+TRI ld_dark_gray 0 0.1125 -0.075   -0.075 0.1125 -0.075   -0.0287 0.1125 -0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0287 0.1125 -0.0693   0.075 0.1125 -0.075   0 0.1125 -0.075 LAYER loborightarm
+TRI ld_dark_gray 0.053 0.1125 -0.053   0.075 0.1125 -0.075   0.0287 0.1125 -0.0693 LAYER loborightarm
+TRI ld_dark_gray 0.0693 0.1125 -0.0287   0.075 0.1125 -0.075   0.053 0.1125 -0.053 LAYER loborightarm
+TRI ld_dark_gray 0.075 0.1125 0   0.075 0.1125 -0.075   0.0693 0.1125 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.075 0.0375 0   0.075 0.1125 0   0.0693 0.1125 -0.0287   0.0693 0.0375 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 0.0375 -0.0287   0.0693 0.1125 -0.0287   0.053 0.1125 -0.053   0.053 0.0375 -0.053 LAYER loborightarm
+QUAD ld_dark_gray 0.053 0.0375 -0.053   0.053 0.1125 -0.053   0.0287 0.1125 -0.0693   0.0287 0.0375 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 0.0375 -0.0693   0.0287 0.1125 -0.0693   0 0.1125 -0.075   0 0.0375 -0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 0.0375 -0.075   0 0.1125 -0.075   -0.0287 0.1125 -0.0693   -0.0287 0.0375 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 0.0375 -0.0693   -0.0287 0.1125 -0.0693   -0.053 0.1125 -0.053   -0.053 0.0375 -0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.053 0.0375 -0.053   -0.053 0.1125 -0.053   -0.0693 0.1125 -0.0287   -0.0693 0.0375 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 0.0375 -0.0287   -0.0693 0.1125 -0.0287   -0.075 0.1125 0   -0.075 0.0375 0 LAYER loborightarm
+QUAD ld_dark_gray -0.075 0.0375 0   -0.075 0.1125 0   -0.0693 0.1125 0.0287   -0.0693 0.0375 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.0693 0.0375 0.0287   -0.0693 0.1125 0.0287   -0.053 0.1125 0.053   -0.053 0.0375 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.053 0.0375 0.053   -0.053 0.1125 0.053   -0.0287 0.1125 0.0693   -0.0287 0.0375 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.0287 0.0375 0.0693   -0.0287 0.1125 0.0693   0 0.1125 0.075   0 0.0375 0.075 LAYER loborightarm
+QUAD ld_dark_gray 0 0.0375 0.075   0 0.1125 0.075   0.0287 0.1125 0.0693   0.0287 0.0375 0.0693 LAYER loborightarm
+QUAD ld_dark_gray 0.0287 0.0375 0.0693   0.0287 0.1125 0.0693   0.053 0.1125 0.053   0.053 0.0375 0.053 LAYER loborightarm
+QUAD ld_dark_gray 0.053 0.0375 0.053   0.053 0.1125 0.053   0.0693 0.1125 0.0287   0.0693 0.0375 0.0287 LAYER loborightarm
+QUAD ld_dark_gray 0.0693 0.0375 0.0287   0.0693 0.1125 0.0287   0.075 0.1125 0   0.075 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray 0.1039 0.0375 -0.0431   0.1125 0.0375 -0.1125   0.1125 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray 0.0795 0.0375 -0.0795   0.1125 0.0375 -0.1125   0.1039 0.0375 -0.0431 LAYER loborightarm
+TRI ld_dark_gray 0.0431 0.0375 -0.1039   0.1125 0.0375 -0.1125   0.0795 0.0375 -0.0795 LAYER loborightarm
+TRI ld_dark_gray 0 0.0375 -0.1125   0.1125 0.0375 -0.1125   0.0431 0.0375 -0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.0431 0.0375 -0.1039   -0.1125 0.0375 -0.1125   0 0.0375 -0.1125 LAYER loborightarm
+TRI ld_dark_gray -0.0795 0.0375 -0.0795   -0.1125 0.0375 -0.1125   -0.0431 0.0375 -0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.1039 0.0375 -0.0431   -0.1125 0.0375 -0.1125   -0.0795 0.0375 -0.0795 LAYER loborightarm
+TRI ld_dark_gray -0.1125 0.0375 0   -0.1125 0.0375 -0.1125   -0.1039 0.0375 -0.0431 LAYER loborightarm
+TRI ld_dark_gray -0.1039 0.0375 0.0431   -0.1125 0.0375 0.1125   -0.1125 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray -0.0795 0.0375 0.0795   -0.1125 0.0375 0.1125   -0.1039 0.0375 0.0431 LAYER loborightarm
+TRI ld_dark_gray -0.0431 0.0375 0.1039   -0.1125 0.0375 0.1125   -0.0795 0.0375 0.0795 LAYER loborightarm
+TRI ld_dark_gray 0 0.0375 0.1125   -0.1125 0.0375 0.1125   -0.0431 0.0375 0.1039 LAYER loborightarm
+TRI ld_dark_gray 0.0431 0.0375 0.1039   0.1125 0.0375 0.1125   0 0.0375 0.1125 LAYER loborightarm
+TRI ld_dark_gray 0.0795 0.0375 0.0795   0.1125 0.0375 0.1125   0.0431 0.0375 0.1039 LAYER loborightarm
+TRI ld_dark_gray 0.1039 0.0375 0.0431   0.1125 0.0375 0.1125   0.0795 0.0375 0.0795 LAYER loborightarm
+TRI ld_dark_gray 0.1125 0.0375 0   0.1125 0.0375 0.1125   0.1039 0.0375 0.0431 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.3375 -0.1125   0.1125 0.3375 -0.1125   0.1875 0.3375 -0.2625   -0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.3375 0.1125   -0.1125 0.3375 -0.1125   -0.1875 0.3375 -0.2625   -0.1875 0.3375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.3375 0.1125   -0.1125 0.3375 0.1125   -0.1875 0.3375 0.1875   0.1875 0.3375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.3375 -0.1125   0.1125 0.3375 0.1125   0.1875 0.3375 0.1875   0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.2625 -0.2625   0.1125 0.2625 -0.1125   -0.1125 0.2625 -0.1125   -0.1125 0.2625 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.075 0.1125 -0.075   0.075 0.1125 -0.075   0.1125 0.1125 -0.1875   -0.1125 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.075 0.1125 0.075   -0.075 0.1125 -0.075   -0.1125 0.1125 -0.1875   -0.1125 0.1125 0.1125 LAYER loborightarm
+QUAD ld_dark_gray 0.075 0.1125 0.075   -0.075 0.1125 0.075   -0.1125 0.1125 0.1125   0.1125 0.1125 0.1125 LAYER loborightarm
+QUAD ld_dark_gray 0.075 0.1125 -0.075   0.075 0.1125 0.075   0.1125 0.1125 0.1125   0.1125 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 0.0375 -0.1875   0.1125 0.0375 -0.1125   -0.1125 0.0375 -0.1125   -0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.0375 -0.1875   -0.1125 0.0375 -0.1125   -0.1125 0.0375 0.1125   -0.1875 0.0375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.0375 0.1875   -0.1125 0.0375 0.1125   0.1125 0.0375 0.1125   0.1875 0.0375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 0.0375 0.1875   0.1125 0.0375 0.1125   0.1125 0.0375 -0.1125   0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.0375 -0.1875   0.1125 0.0375 -0.1875   0.1125 0.0375 -0.2625   -0.1125 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 -0.0375 -0.2625   0.1875 -0.0375 -0.1875   -0.1875 -0.0375 -0.1875   -0.1875 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 0.3375 -0.2625   0.1875 0.0375 -0.1875   0.1875 -0.0375 -0.1875   0.1875 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1875 0.3375 -0.2625   0.1875 0.3375 0.1875   0.1875 0.0375 0.1875   0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.0375 -0.1875   0.1125 0.1125 -0.1875   0.1125 0.2625 -0.2625   0.1125 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.2625 -0.2625   0.1125 0.1125 -0.1875   0.1125 0.1125 0.1125   0.1125 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray 0.1125 0.1125 0.1125   0.1125 0.3375 0.1125   0.1125 0.3375 -0.1125   0.1125 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.2625 -0.2625   -0.1125 0.1125 -0.1875   -0.1125 0.0375 -0.1875   -0.1125 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.1125 0.1125   -0.1125 0.1125 -0.1875   -0.1125 0.2625 -0.2625   -0.1125 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.1125 0.3375 -0.1125   -0.1125 0.3375 0.1125   -0.1125 0.1125 0.1125   -0.1125 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.3375 -0.2625   -0.2625 0.2625 -0.2625   -0.4875 0.2625 -0.2625   -0.5625 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.3375 -0.2625   -0.4875 0.2625 -0.2625   -0.4875 0.0375 -0.2625   -0.5625 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.0375 -0.2625   -0.4875 0.0375 -0.2625   -0.2625 0.0375 -0.2625   -0.1875 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.0375 -0.2625   -0.2625 0.0375 -0.2625   -0.2625 0.2625 -0.2625   -0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.0375 -0.1875   -0.5625 -0.0375 -0.1875   -0.1875 -0.0375 -0.1875   -0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.1125 -0.1875   -0.2625 0.0375 -0.1875   -0.4875 0.0375 -0.1875   -0.4875 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.3375 -0.1125   -0.4875 0.2625 -0.1125   -0.2625 0.2625 -0.1125   -0.2625 0.3375 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.3375 0.1125   -0.2625 0.1125 0.1125   -0.4875 0.1125 0.1125   -0.4875 0.3375 0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.3375 0.1875   -0.5625 0.0375 0.1875   -0.1875 0.0375 0.1875   -0.1875 0.3375 0.1875 LAYER loborightarm
+TRI ld_dark_gray -0.3057 0.1125 0.0287   -0.3 0.1125 0.075   -0.3 0.1125 0 LAYER loborightarm
+TRI ld_dark_gray -0.322 0.1125 0.053   -0.3 0.1125 0.075   -0.3057 0.1125 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.3463 0.1125 0.0693   -0.3 0.1125 0.075   -0.322 0.1125 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 0.1125 0.075   -0.3 0.1125 0.075   -0.3463 0.1125 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4037 0.1125 0.0693   -0.45 0.1125 0.075   -0.375 0.1125 0.075 LAYER loborightarm
+TRI ld_dark_gray -0.428 0.1125 0.053   -0.45 0.1125 0.075   -0.4037 0.1125 0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.4443 0.1125 0.0287   -0.45 0.1125 0.075   -0.428 0.1125 0.053 LAYER loborightarm
+TRI ld_dark_gray -0.45 0.1125 0   -0.45 0.1125 0.075   -0.4443 0.1125 0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.4443 0.1125 -0.0287   -0.45 0.1125 -0.075   -0.45 0.1125 0 LAYER loborightarm
+TRI ld_dark_gray -0.428 0.1125 -0.053   -0.45 0.1125 -0.075   -0.4443 0.1125 -0.0287 LAYER loborightarm
+TRI ld_dark_gray -0.4037 0.1125 -0.0693   -0.45 0.1125 -0.075   -0.428 0.1125 -0.053 LAYER loborightarm
+TRI ld_dark_gray -0.375 0.1125 -0.075   -0.45 0.1125 -0.075   -0.4037 0.1125 -0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3463 0.1125 -0.0693   -0.3 0.1125 -0.075   -0.375 0.1125 -0.075 LAYER loborightarm
+TRI ld_dark_gray -0.322 0.1125 -0.053   -0.3 0.1125 -0.075   -0.3463 0.1125 -0.0693 LAYER loborightarm
+TRI ld_dark_gray -0.3057 0.1125 -0.0287   -0.3 0.1125 -0.075   -0.322 0.1125 -0.053 LAYER loborightarm
+TRI ld_dark_gray -0.3 0.1125 0   -0.3 0.1125 -0.075   -0.3057 0.1125 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3 0.0375 0   -0.3 0.1125 0   -0.3057 0.1125 -0.0287   -0.3057 0.0375 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 0.0375 -0.0287   -0.3057 0.1125 -0.0287   -0.322 0.1125 -0.053   -0.322 0.0375 -0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.322 0.0375 -0.053   -0.322 0.1125 -0.053   -0.3463 0.1125 -0.0693   -0.3463 0.0375 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.3463 0.0375 -0.0693   -0.3463 0.1125 -0.0693   -0.375 0.1125 -0.075   -0.375 0.0375 -0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 0.0375 -0.075   -0.375 0.1125 -0.075   -0.4037 0.1125 -0.0693   -0.4037 0.0375 -0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.4037 0.0375 -0.0693   -0.4037 0.1125 -0.0693   -0.428 0.1125 -0.053   -0.428 0.0375 -0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.428 0.0375 -0.053   -0.428 0.1125 -0.053   -0.4443 0.1125 -0.0287   -0.4443 0.0375 -0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 0.0375 -0.0287   -0.4443 0.1125 -0.0287   -0.45 0.1125 0   -0.45 0.0375 0 LAYER loborightarm
+QUAD ld_dark_gray -0.45 0.0375 0   -0.45 0.1125 0   -0.4443 0.1125 0.0287   -0.4443 0.0375 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.4443 0.0375 0.0287   -0.4443 0.1125 0.0287   -0.428 0.1125 0.053   -0.428 0.0375 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.428 0.0375 0.053   -0.428 0.1125 0.053   -0.4037 0.1125 0.0693   -0.4037 0.0375 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.4037 0.0375 0.0693   -0.4037 0.1125 0.0693   -0.375 0.1125 0.075   -0.375 0.0375 0.075 LAYER loborightarm
+QUAD ld_dark_gray -0.375 0.0375 0.075   -0.375 0.1125 0.075   -0.3463 0.1125 0.0693   -0.3463 0.0375 0.0693 LAYER loborightarm
+QUAD ld_dark_gray -0.3463 0.0375 0.0693   -0.3463 0.1125 0.0693   -0.322 0.1125 0.053   -0.322 0.0375 0.053 LAYER loborightarm
+QUAD ld_dark_gray -0.322 0.0375 0.053   -0.322 0.1125 0.053   -0.3057 0.1125 0.0287   -0.3057 0.0375 0.0287 LAYER loborightarm
+QUAD ld_dark_gray -0.3057 0.0375 0.0287   -0.3057 0.1125 0.0287   -0.3 0.1125 0   -0.3 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray -0.2711 0.0375 -0.0431   -0.2625 0.0375 -0.1125   -0.2625 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray -0.2955 0.0375 -0.0795   -0.2625 0.0375 -0.1125   -0.2711 0.0375 -0.0431 LAYER loborightarm
+TRI ld_dark_gray -0.3319 0.0375 -0.1039   -0.2625 0.0375 -0.1125   -0.2955 0.0375 -0.0795 LAYER loborightarm
+TRI ld_dark_gray -0.375 0.0375 -0.1125   -0.2625 0.0375 -0.1125   -0.3319 0.0375 -0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.4181 0.0375 -0.1039   -0.4875 0.0375 -0.1125   -0.375 0.0375 -0.1125 LAYER loborightarm
+TRI ld_dark_gray -0.4545 0.0375 -0.0795   -0.4875 0.0375 -0.1125   -0.4181 0.0375 -0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.4789 0.0375 -0.0431   -0.4875 0.0375 -0.1125   -0.4545 0.0375 -0.0795 LAYER loborightarm
+TRI ld_dark_gray -0.4875 0.0375 0   -0.4875 0.0375 -0.1125   -0.4789 0.0375 -0.0431 LAYER loborightarm
+TRI ld_dark_gray -0.4789 0.0375 0.0431   -0.4875 0.0375 0.1125   -0.4875 0.0375 0 LAYER loborightarm
+TRI ld_dark_gray -0.4545 0.0375 0.0795   -0.4875 0.0375 0.1125   -0.4789 0.0375 0.0431 LAYER loborightarm
+TRI ld_dark_gray -0.4181 0.0375 0.1039   -0.4875 0.0375 0.1125   -0.4545 0.0375 0.0795 LAYER loborightarm
+TRI ld_dark_gray -0.375 0.0375 0.1125   -0.4875 0.0375 0.1125   -0.4181 0.0375 0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.3319 0.0375 0.1039   -0.2625 0.0375 0.1125   -0.375 0.0375 0.1125 LAYER loborightarm
+TRI ld_dark_gray -0.2955 0.0375 0.0795   -0.2625 0.0375 0.1125   -0.3319 0.0375 0.1039 LAYER loborightarm
+TRI ld_dark_gray -0.2711 0.0375 0.0431   -0.2625 0.0375 0.1125   -0.2955 0.0375 0.0795 LAYER loborightarm
+TRI ld_dark_gray -0.2625 0.0375 0   -0.2625 0.0375 0.1125   -0.2711 0.0375 0.0431 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.3375 -0.1125   -0.2625 0.3375 -0.1125   -0.1875 0.3375 -0.2625   -0.5625 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.3375 0.1125   -0.4875 0.3375 -0.1125   -0.5625 0.3375 -0.2625   -0.5625 0.3375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.3375 0.1125   -0.4875 0.3375 0.1125   -0.5625 0.3375 0.1875   -0.1875 0.3375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.3375 -0.1125   -0.2625 0.3375 0.1125   -0.1875 0.3375 0.1875   -0.1875 0.3375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.2625 -0.2625   -0.2625 0.2625 -0.1125   -0.4875 0.2625 -0.1125   -0.4875 0.2625 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.45 0.1125 -0.075   -0.3 0.1125 -0.075   -0.2625 0.1125 -0.1875   -0.4875 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.45 0.1125 0.075   -0.45 0.1125 -0.075   -0.4875 0.1125 -0.1875   -0.4875 0.1125 0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.3 0.1125 0.075   -0.45 0.1125 0.075   -0.4875 0.1125 0.1125   -0.2625 0.1125 0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.3 0.1125 -0.075   -0.3 0.1125 0.075   -0.2625 0.1125 0.1125   -0.2625 0.1125 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.0375 -0.1875   -0.2625 0.0375 -0.1125   -0.4875 0.0375 -0.1125   -0.5625 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.0375 -0.1875   -0.4875 0.0375 -0.1125   -0.4875 0.0375 0.1125   -0.5625 0.0375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.0375 0.1875   -0.4875 0.0375 0.1125   -0.2625 0.0375 0.1125   -0.1875 0.0375 0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 0.0375 0.1875   -0.2625 0.0375 0.1125   -0.2625 0.0375 -0.1125   -0.1875 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.0375 -0.1875   -0.2625 0.0375 -0.1875   -0.2625 0.0375 -0.2625   -0.4875 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.1875 -0.0375 -0.2625   -0.1875 -0.0375 -0.1875   -0.5625 -0.0375 -0.1875   -0.5625 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.0375 -0.1875   -0.2625 0.1125 -0.1875   -0.2625 0.2625 -0.2625   -0.2625 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.2625 -0.2625   -0.2625 0.1125 -0.1875   -0.2625 0.1125 0.1125   -0.2625 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.2625 0.1125 0.1125   -0.2625 0.3375 0.1125   -0.2625 0.3375 -0.1125   -0.2625 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.2625 -0.2625   -0.4875 0.1125 -0.1875   -0.4875 0.0375 -0.1875   -0.4875 0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.1125 0.1125   -0.4875 0.1125 -0.1875   -0.4875 0.2625 -0.2625   -0.4875 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.4875 0.3375 -0.1125   -0.4875 0.3375 0.1125   -0.4875 0.1125 0.1125   -0.4875 0.2625 -0.1125 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 -0.0375 -0.1875   -0.5625 0.0375 -0.1875   -0.5625 0.3375 -0.2625   -0.5625 -0.0375 -0.2625 LAYER loborightarm
+QUAD ld_dark_gray -0.5625 0.0375 0.1875   -0.5625 0.3375 0.1875   -0.5625 0.3375 -0.2625   -0.5625 0.0375 -0.1875 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.0748 -0.1408   0.3532 -0.1732 -0.0923   0.3047 -0.2303 -0.1667   0.3047 -0.099 -0.2314 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.1732 -0.0923   0.3532 -0.2455 -0.0098   0.3047 -0.3267 -0.0567   0.3047 -0.2303 -0.1667 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2455 -0.0098   0.3532 -0.2808 0.0941   0.3047 -0.3738 0.0819   0.3047 -0.3267 -0.0567 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2808 0.0941   0.3532 -0.2736 0.2036   0.3047 -0.3642 0.2279   0.3047 -0.3738 0.0819 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2736 0.2036   0.3532 -0.2251 0.302   0.3047 -0.2995 0.3591   0.3047 -0.3642 0.2279 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2251 0.302   0.3532 -0.1426 0.3744   0.3047 -0.1895 0.4556   0.3047 -0.2995 0.3591 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.1426 0.3744   0.3532 -0.0387 0.4097   0.3047 -0.0509 0.5026   0.3047 -0.1895 0.4556 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.0387 0.4097   0.3532 0.0708 0.4025   0.3047 0.0951 0.493   0.3047 -0.0509 0.5026 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.0708 0.4025   0.3532 0.1693 0.354   0.3047 0.2263 0.4283   0.3047 0.0951 0.493 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.1693 0.354   0.3532 0.2416 0.2714   0.3047 0.3228 0.3183   0.3047 0.2263 0.4283 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2416 0.2714   0.3532 0.2769 0.1675   0.3047 0.3698 0.1798   0.3047 0.3228 0.3183 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2769 0.1675   0.3532 0.2697 0.058   0.3047 0.3603 0.0338   0.3047 0.3698 0.1798 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2697 0.058   0.3532 0.2212 -0.0404   0.3047 0.2955 -0.0975   0.3047 0.3603 0.0338 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2212 -0.0404   0.3532 0.1387 -0.1127   0.3047 0.1855 -0.1939   0.3047 0.2955 -0.0975 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.1387 -0.1127   0.3532 0.0347 -0.148   0.3047 0.047 -0.241   0.3047 0.1855 -0.1939 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.0347 -0.148   0.3532 -0.0748 -0.1408   0.3047 -0.099 -0.2314   0.3047 0.047 -0.241 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.0748 -0.1408   0.4017 -0.0384 -0.005   0.4017 -0.0876 0.0193   0.3532 -0.1732 -0.0923 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.1732 -0.0923   0.4017 -0.0876 0.0193   0.4017 -0.1238 0.0605   0.3532 -0.2455 -0.0098 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2455 -0.0098   0.4017 -0.1238 0.0605   0.4017 -0.1414 0.1125   0.3532 -0.2808 0.0941 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2808 0.0941   0.4017 -0.1414 0.1125   0.4017 -0.1378 0.1672   0.3532 -0.2736 0.2036 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2736 0.2036   0.4017 -0.1378 0.1672   0.4017 -0.1135 0.2164   0.3532 -0.2251 0.302 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.2251 0.302   0.4017 -0.1135 0.2164   0.4017 -0.0723 0.2526   0.3532 -0.1426 0.3744 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.1426 0.3744   0.4017 -0.0723 0.2526   0.4017 -0.0203 0.2702   0.3532 -0.0387 0.4097 LAYER loborightarm
+QUAD ld_light_gray 0.3532 -0.0387 0.4097   0.4017 -0.0203 0.2702   0.4017 0.0344 0.2667   0.3532 0.0708 0.4025 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.0708 0.4025   0.4017 0.0344 0.2667   0.4017 0.0836 0.2424   0.3532 0.1693 0.354 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.1693 0.354   0.4017 0.0836 0.2424   0.4017 0.1198 0.2011   0.3532 0.2416 0.2714 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2416 0.2714   0.4017 0.1198 0.2011   0.4017 0.1375 0.1492   0.3532 0.2769 0.1675 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2769 0.1675   0.4017 0.1375 0.1492   0.4017 0.1339 0.0944   0.3532 0.2697 0.058 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2697 0.058   0.4017 0.1339 0.0944   0.4017 0.1096 0.0452   0.3532 0.2212 -0.0404 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.2212 -0.0404   0.4017 0.1096 0.0452   0.4017 0.0683 0.009   0.3532 0.1387 -0.1127 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.1387 -0.1127   0.4017 0.0683 0.009   0.4017 0.0164 -0.0086   0.3532 0.0347 -0.148 LAYER loborightarm
+QUAD ld_light_gray 0.3532 0.0347 -0.148   0.4017 0.0164 -0.0086   0.4017 -0.0384 -0.005   0.3532 -0.0748 -0.1408 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.0876 0.0193   0.4017 -0.0384 -0.005 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.1238 0.0605   0.4017 -0.0876 0.0193 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.1414 0.1125   0.4017 -0.1238 0.0605 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.1378 0.1672   0.4017 -0.1414 0.1125 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.1135 0.2164   0.4017 -0.1378 0.1672 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.0723 0.2526   0.4017 -0.1135 0.2164 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.0203 0.2702   0.4017 -0.0723 0.2526 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.0344 0.2667   0.4017 -0.0203 0.2702 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.0836 0.2424   0.4017 0.0344 0.2667 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.1198 0.2011   0.4017 0.0836 0.2424 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.1375 0.1492   0.4017 0.1198 0.2011 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.1339 0.0944   0.4017 0.1375 0.1492 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.1096 0.0452   0.4017 0.1339 0.0944 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.0684 0.009   0.4017 0.1096 0.0452 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 0.0164 -0.0086   0.4017 0.0684 0.009 LAYER loborightarm
+TRI ld_light_gray 0.4125 -0.002 0.1308   0.4017 -0.0384 -0.005   0.4017 0.0164 -0.0086 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.099 -0.2314   0.3047 -0.2303 -0.1667   0.2836 -0.2303 -0.1667   0.2836 -0.099 -0.2314 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.2303 -0.1667   0.3047 -0.3267 -0.0567   0.2836 -0.3267 -0.0567   0.2836 -0.2303 -0.1667 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.3267 -0.0567   0.3047 -0.3738 0.0819   0.2836 -0.3738 0.0819   0.2836 -0.3267 -0.0567 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.3738 0.0819   0.3047 -0.3642 0.2279   0.2836 -0.3642 0.2279   0.2836 -0.3738 0.0819 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.3642 0.2279   0.3047 -0.2995 0.3591   0.2836 -0.2995 0.3591   0.2836 -0.3642 0.2279 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.2995 0.3591   0.3047 -0.1895 0.4556   0.2836 -0.1895 0.4556   0.2836 -0.2995 0.3591 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.1895 0.4556   0.3047 -0.0509 0.5026   0.2836 -0.0509 0.5026   0.2836 -0.1895 0.4556 LAYER loborightarm
+QUAD ld_light_gray 0.3047 -0.0509 0.5026   0.3047 0.0951 0.493   0.2836 0.0951 0.493   0.2836 -0.0509 0.5026 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.0951 0.493   0.3047 0.2263 0.4283   0.2836 0.2263 0.4283   0.2836 0.0951 0.493 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.2263 0.4283   0.3047 0.3228 0.3183   0.2836 0.3228 0.3183   0.2836 0.2263 0.4283 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.3228 0.3183   0.3047 0.3698 0.1798   0.2836 0.3698 0.1798   0.2836 0.3228 0.3183 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.3698 0.1798   0.3047 0.3603 0.0338   0.2836 0.3603 0.0338   0.2836 0.3698 0.1798 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.3603 0.0338   0.3047 0.2955 -0.0975   0.2836 0.2955 -0.0975   0.2836 0.3603 0.0338 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.2955 -0.0975   0.3047 0.1855 -0.1939   0.2836 0.1855 -0.1939   0.2836 0.2955 -0.0975 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.1855 -0.1939   0.3047 0.047 -0.241   0.2836 0.047 -0.241   0.2836 0.1855 -0.1939 LAYER loborightarm
+QUAD ld_light_gray 0.3047 0.047 -0.241   0.3047 -0.099 -0.2314   0.2836 -0.099 -0.2314   0.2836 0.047 -0.241 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.0651 -0.1046   0.2836 -0.0808 -0.1635   0.2836 -0.1875 -0.1109   0.3202 -0.1504 -0.0626 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.1504 -0.0626   0.2836 -0.1875 -0.1109   0.2836 -0.2658 -0.0215   0.3202 -0.2131 0.0089 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.2131 0.0089   0.2836 -0.2658 -0.0215   0.2836 -0.3041 0.091   0.3202 -0.2436 0.099 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.2436 0.099   0.2836 -0.3041 0.091   0.2836 -0.2963 0.2097   0.3202 -0.2374 0.1939 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.2374 0.1939   0.2836 -0.2963 0.2097   0.2836 -0.2437 0.3163   0.3202 -0.1954 0.2792 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.1954 0.2792   0.2836 -0.2437 0.3163   0.2836 -0.1543 0.3947   0.3202 -0.1238 0.3419 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.1238 0.3419   0.2836 -0.1543 0.3947   0.2836 -0.0417 0.4329   0.3202 -0.0338 0.3725 LAYER loborightarm
+QUAD ld_light_gray 0.3202 -0.0338 0.3725   0.2836 -0.0417 0.4329   0.2836 0.0769 0.4251   0.3202 0.0611 0.3663 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.0611 0.3663   0.2836 0.0769 0.4251   0.2836 0.1835 0.3725   0.3202 0.1464 0.3242 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.1464 0.3242   0.2836 0.1835 0.3725   0.2836 0.2619 0.2832   0.3202 0.2091 0.2527 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.2091 0.2527   0.2836 0.2619 0.2832   0.2836 0.3001 0.1706   0.3202 0.2397 0.1626 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.2397 0.1626   0.2836 0.3001 0.1706   0.2836 0.2923 0.052   0.3202 0.2335 0.0677 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.2335 0.0677   0.2836 0.2923 0.052   0.2836 0.2398 -0.0547   0.3202 0.1914 -0.0176 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.1914 -0.0176   0.2836 0.2398 -0.0547   0.2836 0.1504 -0.133   0.3202 0.1199 -0.0803 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.1199 -0.0803   0.2836 0.1504 -0.133   0.2836 0.0378 -0.1713   0.3202 0.0298 -0.1109 LAYER loborightarm
+QUAD ld_light_gray 0.3202 0.0298 -0.1109   0.2836 0.0378 -0.1713   0.2836 -0.0808 -0.1635   0.3202 -0.0651 -0.1046 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.0602 -0.0865   0.3202 -0.0651 -0.1046   0.3202 -0.1504 -0.0626   0.3319 -0.1389 -0.0477 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1389 -0.0477   0.3202 -0.1504 -0.0626   0.3202 -0.2131 0.0089   0.3319 -0.1968 0.0183 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1968 0.0183   0.3202 -0.2131 0.0089   0.3202 -0.2436 0.099   0.3319 -0.225 0.1014 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.225 0.1014   0.3202 -0.2436 0.099   0.3202 -0.2374 0.1939   0.3319 -0.2193 0.1891 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.2193 0.1891   0.3202 -0.2374 0.1939   0.3202 -0.1954 0.2792   0.3319 -0.1805 0.2678 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1805 0.2678   0.3202 -0.1954 0.2792   0.3202 -0.1238 0.3419   0.3319 -0.1145 0.3257 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1145 0.3257   0.3202 -0.1238 0.3419   0.3202 -0.0338 0.3725   0.3319 -0.0313 0.3539 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.0313 0.3539   0.3202 -0.0338 0.3725   0.3202 0.0611 0.3663   0.3319 0.0563 0.3482 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.0563 0.3482   0.3202 0.0611 0.3663   0.3202 0.1464 0.3242   0.3319 0.135 0.3093 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.135 0.3093   0.3202 0.1464 0.3242   0.3202 0.2091 0.2527   0.3319 0.1929 0.2433 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1929 0.2433   0.3202 0.2091 0.2527   0.3202 0.2397 0.1626   0.3319 0.2211 0.1602 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.2211 0.1602   0.3202 0.2397 0.1626   0.3202 0.2335 0.0677   0.3319 0.2154 0.0726 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.2154 0.0726   0.3202 0.2335 0.0677   0.3202 0.1914 -0.0176   0.3319 0.1765 -0.0062 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1765 -0.0062   0.3202 0.1914 -0.0176   0.3202 0.1199 -0.0803   0.3319 0.1105 -0.064 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1105 -0.064   0.3202 0.1199 -0.0803   0.3202 0.0298 -0.1109   0.3319 0.0274 -0.0923 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.0274 -0.0923   0.3202 0.0298 -0.1109   0.3202 -0.0651 -0.1046   0.3319 -0.0602 -0.0865 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.0563 0.3482   0.3319 0.135 0.3093   0.3506 0.0665 0.2201   0.3506 0.0271 0.2395 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.135 0.3093   0.3319 0.1929 0.2433   0.3506 0.0955 0.1871   0.3506 0.0665 0.2201 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1929 0.2433   0.3319 0.2211 0.1602   0.3506 0.1096 0.1455   0.3506 0.0955 0.1871 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.2211 0.1602   0.3319 0.2154 0.0726   0.3506 0.1067 0.1017   0.3506 0.1096 0.1455 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.2154 0.0726   0.3319 0.1765 -0.0062   0.3506 0.0873 0.0623   0.3506 0.1067 0.1017 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1765 -0.0062   0.3319 0.1105 -0.064   0.3506 0.0543 0.0334   0.3506 0.0873 0.0623 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.1105 -0.064   0.3319 0.0274 -0.0923   0.3506 0.0127 0.0193   0.3506 0.0543 0.0334 LAYER loborightarm
+QUAD ld_light_gray 0.3319 0.0274 -0.0923   0.3319 -0.0602 -0.0865   0.3506 -0.0311 0.0222   0.3506 0.0127 0.0193 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.0602 -0.0865   0.3319 -0.1389 -0.0477   0.3506 -0.0705 0.0416   0.3506 -0.0311 0.0222 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1389 -0.0477   0.3319 -0.1968 0.0183   0.3506 -0.0994 0.0746   0.3506 -0.0705 0.0416 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1968 0.0183   0.3319 -0.225 0.1014   0.3506 -0.1135 0.1161   0.3506 -0.0994 0.0746 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.225 0.1014   0.3319 -0.2193 0.1891   0.3506 -0.1106 0.1599   0.3506 -0.1135 0.1161 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.2193 0.1891   0.3319 -0.1805 0.2678   0.3506 -0.0912 0.1993   0.3506 -0.1106 0.1599 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1805 0.2678   0.3319 -0.1145 0.3257   0.3506 -0.0582 0.2282   0.3506 -0.0912 0.1993 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.1145 0.3257   0.3319 -0.0313 0.3539   0.3506 -0.0167 0.2424   0.3506 -0.0582 0.2282 LAYER loborightarm
+QUAD ld_light_gray 0.3319 -0.0313 0.3539   0.3319 0.0563 0.3482   0.3506 0.0271 0.2395   0.3506 -0.0167 0.2424 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0311 0.0222   0.3506 -0.0705 0.0416 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0705 0.0416   0.3506 -0.0994 0.0746 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0994 0.0746   0.3506 -0.1135 0.1161 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.1135 0.1161   0.3506 -0.1106 0.1599 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.1106 0.1599   0.3506 -0.0912 0.1993 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0912 0.1993   0.3506 -0.0582 0.2282 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0582 0.2282   0.3506 -0.0167 0.2424 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 -0.0167 0.2424   0.3506 0.0271 0.2395 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0271 0.2395   0.3506 0.0665 0.2201 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0665 0.2201   0.3506 0.0955 0.1871 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0955 0.1871   0.3506 0.1096 0.1455 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.1096 0.1455   0.3506 0.1067 0.1017 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.1067 0.1017   0.3506 0.0873 0.0623 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0873 0.0623   0.3506 0.0543 0.0334 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0543 0.0334   0.3506 0.0127 0.0193 LAYER loborightarm
+TRI ld_light_gray 0.3506 -0.002 0.1308   0.3506 0.0127 0.0193   0.3506 -0.0311 0.0222 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.2089 0.3507   0.2625 -0.207 0.3799 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1995 0.323   0.2625 -0.2089 0.3507 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1802 0.301   0.2625 -0.1995 0.323 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.154 0.288   0.2625 -0.1802 0.301 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1248 0.2861   0.2625 -0.154 0.288 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.0971 0.2955   0.2625 -0.1248 0.2861 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.075 0.3148   0.2625 -0.0971 0.2955 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.0621 0.341   0.2625 -0.075 0.3148 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.0602 0.3702   0.2625 -0.0621 0.341 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.0696 0.398   0.2625 -0.0602 0.3702 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.0889 0.42   0.2625 -0.0696 0.398 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1151 0.4329   0.2625 -0.0889 0.42 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1443 0.4348   0.2625 -0.1151 0.4329 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1721 0.4254   0.2625 -0.1443 0.4348 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.1941 0.4061   0.2625 -0.1721 0.4254 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1346 0.3605   0.2625 -0.207 0.3799   0.2625 -0.1941 0.4061 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3738 0.0819   0.2836 -0.3642 0.2279   0.2836 -0.3461 0.223   0.2836 -0.3552 0.0843 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3642 0.2279   0.2836 -0.2995 0.3591   0.2836 -0.2846 0.3477   0.2836 -0.3461 0.223 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3461 0.223   0.2625 -0.3461 0.223   0.2625 -0.3552 0.0843   0.2836 -0.3552 0.0843 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2846 0.3477   0.2625 -0.2846 0.3477   0.2625 -0.3461 0.223   0.2836 -0.3461 0.223 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2846 0.3477   0.2625 -0.2697 0.3363   0.2625 -0.328 0.2182   0.2625 -0.3461 0.223 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.3461 0.223   0.2625 -0.328 0.2182   0.2625 -0.3366 0.0868   0.2625 -0.3552 0.0843 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2697 0.3363   0.2625 -0.2623 0.3306   0.2625 -0.3189 0.2157   0.2625 -0.328 0.2182 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.328 0.2182   0.2625 -0.3189 0.2157   0.2625 -0.3273 0.088   0.2625 -0.3366 0.0868 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2623 0.3306   0.2625 -0.2437 0.3163   0.2625 -0.2963 0.2097   0.2625 -0.3189 0.2157 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.3189 0.2157   0.2625 -0.2963 0.2097   0.2625 -0.304 0.091   0.2625 -0.3273 0.088 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2963 0.2097   0.2836 -0.304 0.091   0.2625 -0.304 0.091   0.2625 -0.2963 0.2097 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2437 0.3163   0.2836 -0.2963 0.2097   0.2625 -0.2963 0.2097   0.2625 -0.2437 0.3163 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2432 0.3896   0.2625 -0.2432 0.3896   0.2625 -0.2436 0.3836   0.2836 -0.2436 0.3836 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2436 0.3836   0.2625 -0.2436 0.3836   0.2625 -0.2846 0.3477   0.2836 -0.2846 0.3477 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1054 0.4691   0.2625 -0.1054 0.4691   0.2625 -0.1424 0.4716   0.2836 -0.1424 0.4716 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1001 0.4665   0.2836 -0.0485 0.484   0.2625 -0.0485 0.484   0.2625 -0.1001 0.4665 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1895 0.4556   0.2625 -0.1895 0.4556   0.2625 -0.2268 0.4228   0.2836 -0.2268 0.4228 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1424 0.4716   0.2625 -0.1424 0.4716   0.2625 -0.1895 0.4556   0.2836 -0.1895 0.4556 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2432 0.3896   0.2836 -0.2432 0.3896   0.2836 -0.2268 0.4228   0.2625 -0.2268 0.4228 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2461 0.3458   0.2625 -0.2378 0.3215   0.2625 -0.2437 0.3163   0.2625 -0.2846 0.3477 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2846 0.3477   0.2625 -0.2436 0.3836   0.2625 -0.2461 0.3458 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2436 0.3836   0.2836 -0.2846 0.3477   0.2836 -0.2995 0.3591   0.2836 -0.2432 0.3896 LAYER loborightarm
+TRI ld_light_gray 0.2836 -0.2995 0.3591   0.2836 -0.2268 0.4228   0.2836 -0.2432 0.3896 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1001 0.4665   0.2625 -0.1054 0.4691   0.2836 -0.1054 0.4691   0.2836 -0.1001 0.4665 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0417 0.4329   0.2625 -0.0491 0.4304   0.2625 -0.0661 0.4497   0.2625 -0.0485 0.484 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.1001 0.4665   0.2625 -0.0485 0.484   0.2625 -0.0661 0.4497 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1054 0.4691   0.2836 -0.0509 0.5026   0.2836 -0.0485 0.484   0.2836 -0.1001 0.4665 LAYER loborightarm
+TRI ld_light_gray 0.2836 -0.1424 0.4716   0.2836 -0.0509 0.5026   0.2836 -0.1054 0.4691 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0371 0.4167   0.2625 -0.0491 0.4304   0.2836 -0.0491 0.4304   0.2933 -0.0371 0.4167 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0491 0.4304   0.2625 -0.0417 0.4329   0.2836 -0.0417 0.4329   0.2836 -0.0491 0.4304 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2437 0.3163   0.2625 -0.2378 0.3215   0.2836 -0.2378 0.3215   0.2836 -0.2437 0.3163 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2378 0.3215   0.2625 -0.2378 0.3215   0.2625 -0.232 0.3042   0.2933 -0.232 0.3042 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.203 0.2712   0.3181 -0.203 0.2712   0.2933 -0.232 0.3042   0.2625 -0.232 0.3042 LAYER loborightarm
+QUAD ld_light_gray 0.3181 -0.203 0.2712   0.2625 -0.203 0.2712   0.2625 -0.1637 0.2518   0.3356 -0.1637 0.2518 LAYER loborightarm
+TRI ld_light_gray 0.3181 -0.203 0.2712   0.3356 -0.1637 0.2518   0.3319 -0.1835 0.2616 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1637 0.2518   0.2625 -0.1199 0.2489   0.3411 -0.1199 0.2489   0.3356 -0.1637 0.2518 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1199 0.2489   0.2625 -0.0783 0.263   0.3439 -0.0783 0.263   0.3411 -0.1199 0.2489 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0783 0.263   0.2625 -0.0453 0.292   0.3411 -0.0453 0.292   0.3439 -0.0783 0.263 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0453 0.292   0.2625 -0.0259 0.3313   0.3356 -0.0259 0.3313   0.3411 -0.0453 0.292 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0259 0.3313   0.2625 -0.023 0.3751   0.3181 -0.023 0.3751   0.3356 -0.0259 0.3313 LAYER loborightarm
+TRI ld_light_gray 0.3356 -0.0259 0.3313   0.3181 -0.023 0.3751   0.3319 -0.0244 0.3534 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.023 0.3751   0.2625 -0.0371 0.4167   0.2933 -0.0371 0.4167   0.3181 -0.023 0.3751 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2218 -0.0761   0.2625 -0.251 -0.0742 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1941 -0.0667   0.2625 -0.2218 -0.0761 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1721 -0.0474   0.2625 -0.1941 -0.0667 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1592 -0.0212   0.2625 -0.1721 -0.0474 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1572 0.008   0.2625 -0.1592 -0.0212 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1667 0.0357   0.2625 -0.1572 0.008 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.1859 0.0577   0.2625 -0.1667 0.0357 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2122 0.0707   0.2625 -0.1859 0.0577 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2414 0.0726   0.2625 -0.2122 0.0707 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2691 0.0632   0.2625 -0.2414 0.0726 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2911 0.0439   0.2625 -0.2691 0.0632 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.3041 0.0176   0.2625 -0.2911 0.0439 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.306 -0.0116   0.2625 -0.3041 0.0176 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2966 -0.0393   0.2625 -0.306 -0.0116 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.2773 -0.0613   0.2625 -0.2966 -0.0393 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2316 -0.0018   0.2625 -0.251 -0.0742   0.2625 -0.2773 -0.0613 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.047 -0.241   0.2836 -0.099 -0.2314   0.2836 -0.0942 -0.2133   0.2836 0.0445 -0.2224 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.099 -0.2314   0.2836 -0.2303 -0.1667   0.2836 -0.2188 -0.1518   0.2836 -0.0942 -0.2133 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.0942 -0.2133   0.2625 -0.0942 -0.2133   0.2625 0.0445 -0.2224   0.2836 0.0445 -0.2224 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2188 -0.1518   0.2625 -0.2188 -0.1518   0.2625 -0.0942 -0.2133   0.2836 -0.0942 -0.2133 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2188 -0.1518   0.2625 -0.2074 -0.1369   0.2625 -0.0893 -0.1952   0.2625 -0.0942 -0.2133 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0942 -0.2133   0.2625 -0.0893 -0.1952   0.2625 0.0421 -0.2038   0.2625 0.0445 -0.2224 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2074 -0.1369   0.2625 -0.2017 -0.1295   0.2625 -0.0869 -0.1861   0.2625 -0.0893 -0.1952 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0893 -0.1952   0.2625 -0.0869 -0.1861   0.2625 0.0409 -0.1945   0.2625 0.0421 -0.2038 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2017 -0.1295   0.2625 -0.1874 -0.1109   0.2625 -0.0808 -0.1635   0.2625 -0.0869 -0.1861 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.0869 -0.1861   0.2625 -0.0808 -0.1635   0.2625 0.0378 -0.1713   0.2625 0.0409 -0.1945 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.0808 -0.1635   0.2836 0.0378 -0.1713   0.2625 0.0378 -0.1713   0.2625 -0.0808 -0.1635 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1874 -0.1109   0.2836 -0.0808 -0.1635   0.2625 -0.0808 -0.1635   0.2625 -0.1874 -0.1109 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2607 -0.1104   0.2625 -0.2607 -0.1104   0.2625 -0.2548 -0.1108   0.2836 -0.2548 -0.1108 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2548 -0.1108   0.2625 -0.2548 -0.1108   0.2625 -0.2188 -0.1518   0.2836 -0.2188 -0.1518 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3403 0.0274   0.2625 -0.3403 0.0274   0.2625 -0.3427 -0.0096   0.2836 -0.3427 -0.0096 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3376 0.0327   0.2836 -0.3552 0.0843   0.2625 -0.3552 0.0843   0.2625 -0.3376 0.0327 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3267 -0.0567   0.2625 -0.3267 -0.0567   0.2625 -0.294 -0.094   0.2836 -0.294 -0.094 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3427 -0.0096   0.2625 -0.3427 -0.0096   0.2625 -0.3267 -0.0567   0.2836 -0.3267 -0.0567 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2607 -0.1104   0.2836 -0.2607 -0.1104   0.2836 -0.294 -0.094   0.2625 -0.294 -0.094 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2169 -0.1133   0.2625 -0.1926 -0.105   0.2625 -0.1875 -0.1109   0.2625 -0.2188 -0.1518 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.2188 -0.1518   0.2625 -0.2548 -0.1108   0.2625 -0.2169 -0.1133 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.2548 -0.1108   0.2836 -0.2188 -0.1518   0.2836 -0.2303 -0.1667   0.2836 -0.2607 -0.1104 LAYER loborightarm
+TRI ld_light_gray 0.2836 -0.2303 -0.1667   0.2836 -0.294 -0.094   0.2836 -0.2607 -0.1104 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.3376 0.0327   0.2625 -0.3403 0.0274   0.2836 -0.3403 0.0274   0.2836 -0.3376 0.0327 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.3041 0.091   0.2625 -0.3015 0.0837   0.2625 -0.3209 0.0667   0.2625 -0.3552 0.0843 LAYER loborightarm
+TRI ld_light_gray 0.2625 -0.3376 0.0327   0.2625 -0.3552 0.0843   0.2625 -0.3209 0.0667 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.3403 0.0274   0.2836 -0.3738 0.0819   0.2836 -0.3552 0.0843   0.2836 -0.3376 0.0327 LAYER loborightarm
+TRI ld_light_gray 0.2836 -0.3427 -0.0096   0.2836 -0.3738 0.0819   0.2836 -0.3403 0.0274 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2879 0.0957   0.2625 -0.3015 0.0837   0.2836 -0.3015 0.0837   0.2933 -0.2879 0.0957 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.3015 0.0837   0.2625 -0.3041 0.091   0.2836 -0.3041 0.091   0.2836 -0.3015 0.0837 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1875 -0.1109   0.2625 -0.1926 -0.105   0.2836 -0.1926 -0.105   0.2836 -0.1875 -0.1109 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.1926 -0.105   0.2625 -0.1926 -0.105   0.2625 -0.1754 -0.0992   0.2933 -0.1754 -0.0992 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1424 -0.0703   0.3181 -0.1424 -0.0703   0.2933 -0.1754 -0.0992   0.2625 -0.1754 -0.0992 LAYER loborightarm
+QUAD ld_light_gray 0.3181 -0.1424 -0.0703   0.2625 -0.1424 -0.0703   0.2625 -0.1229 -0.0309   0.3356 -0.1229 -0.0309 LAYER loborightarm
+TRI ld_light_gray 0.3181 -0.1424 -0.0703   0.3356 -0.1229 -0.0309   0.3319 -0.1327 -0.0508 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1229 -0.0309   0.2625 -0.1201 0.0129   0.3411 -0.1201 0.0129   0.3356 -0.1229 -0.0309 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1201 0.0129   0.2625 -0.1342 0.0545   0.3439 -0.1342 0.0545   0.3411 -0.1201 0.0129 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1342 0.0545   0.2625 -0.1631 0.0875   0.3411 -0.1631 0.0875   0.3439 -0.1342 0.0545 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.1631 0.0875   0.2625 -0.2025 0.1069   0.3356 -0.2025 0.1069   0.3411 -0.1631 0.0875 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2025 0.1069   0.2625 -0.2463 0.1098   0.3181 -0.2463 0.1098   0.3356 -0.2025 0.1069 LAYER loborightarm
+TRI ld_light_gray 0.3356 -0.2025 0.1069   0.3181 -0.2463 0.1098   0.3319 -0.2246 0.1084 LAYER loborightarm
+QUAD ld_light_gray 0.2625 -0.2463 0.1098   0.2625 -0.2879 0.0957   0.2933 -0.2879 0.0957   0.3181 -0.2463 0.1098 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.205 -0.089   0.2625 0.2031 -0.1182 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1956 -0.0613   0.2625 0.205 -0.089 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1763 -0.0393   0.2625 0.1956 -0.0613 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.15 -0.0264   0.2625 0.1763 -0.0393 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1208 -0.0245   0.2625 0.15 -0.0264 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.0931 -0.0339   0.2625 0.1208 -0.0245 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.0711 -0.0532   0.2625 0.0931 -0.0339 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.0582 -0.0794   0.2625 0.0711 -0.0532 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.0563 -0.1086   0.2625 0.0582 -0.0794 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.0657 -0.1363   0.2625 0.0563 -0.1086 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.085 -0.1583   0.2625 0.0657 -0.1363 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1112 -0.1713   0.2625 0.085 -0.1583 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1404 -0.1732   0.2625 0.1112 -0.1713 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1681 -0.1638   0.2625 0.1404 -0.1732 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.1901 -0.1445   0.2625 0.1681 -0.1638 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.1306 -0.0988   0.2625 0.2031 -0.1182   0.2625 0.1901 -0.1445 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3698 0.1798   0.2836 0.3603 0.0338   0.2836 0.3422 0.0386   0.2836 0.3512 0.1773 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3603 0.0338   0.2836 0.2955 -0.0975   0.2836 0.2807 -0.0861   0.2836 0.3422 0.0386 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3422 0.0386   0.2625 0.3422 0.0386   0.2625 0.3512 0.1773   0.2836 0.3512 0.1773 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2807 -0.0861   0.2625 0.2807 -0.0861   0.2625 0.3422 0.0386   0.2836 0.3422 0.0386 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2807 -0.0861   0.2625 0.2658 -0.0746   0.2625 0.324 0.0435   0.2625 0.3422 0.0386 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.3422 0.0386   0.2625 0.324 0.0435   0.2625 0.3326 0.1749   0.2625 0.3512 0.1773 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2658 -0.0746   0.2625 0.2584 -0.0689   0.2625 0.315 0.0459   0.2625 0.324 0.0435 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.324 0.0435   0.2625 0.315 0.0459   0.2625 0.3233 0.1736   0.2625 0.3326 0.1749 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2584 -0.0689   0.2625 0.2398 -0.0547   0.2625 0.2923 0.052   0.2625 0.315 0.0459 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.315 0.0459   0.2625 0.2923 0.052   0.2625 0.3001 0.1706   0.2625 0.3233 0.1736 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2923 0.052   0.2836 0.3001 0.1706   0.2625 0.3001 0.1706   0.2625 0.2923 0.052 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2398 -0.0547   0.2836 0.2923 0.052   0.2625 0.2923 0.052   0.2625 0.2398 -0.0547 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2393 -0.1279   0.2625 0.2393 -0.1279   0.2625 0.2397 -0.122   0.2836 0.2397 -0.122 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2397 -0.122   0.2625 0.2397 -0.122   0.2625 0.2807 -0.0861   0.2836 0.2807 -0.0861 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1015 -0.2075   0.2625 0.1015 -0.2075   0.2625 0.1385 -0.2099   0.2836 0.1385 -0.2099 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.0962 -0.2049   0.2836 0.0445 -0.2224   0.2625 0.0445 -0.2224   0.2625 0.0962 -0.2049 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1855 -0.1939   0.2625 0.1855 -0.1939   0.2625 0.2229 -0.1612   0.2836 0.2229 -0.1612 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1385 -0.2099   0.2625 0.1385 -0.2099   0.2625 0.1855 -0.1939   0.2836 0.1855 -0.1939 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2393 -0.1279   0.2836 0.2393 -0.1279   0.2836 0.2229 -0.1612   0.2625 0.2229 -0.1612 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2422 -0.0841   0.2625 0.2339 -0.0598   0.2625 0.2398 -0.0547   0.2625 0.2807 -0.086 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2807 -0.086   0.2625 0.2397 -0.122   0.2625 0.2422 -0.0841 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2397 -0.122   0.2836 0.2807 -0.086   0.2836 0.2955 -0.0975   0.2836 0.2393 -0.1279 LAYER loborightarm
+TRI ld_light_gray 0.2836 0.2955 -0.0975   0.2836 0.2229 -0.1612   0.2836 0.2393 -0.1279 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0962 -0.2049   0.2625 0.1015 -0.2075   0.2836 0.1015 -0.2075   0.2836 0.0962 -0.2049 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0378 -0.1713   0.2625 0.0452 -0.1688   0.2625 0.0621 -0.1881   0.2625 0.0445 -0.2224 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.0962 -0.2049   0.2625 0.0445 -0.2224   0.2625 0.0621 -0.1881 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1015 -0.2075   0.2836 0.047 -0.241   0.2836 0.0445 -0.2224   0.2836 0.0962 -0.2049 LAYER loborightarm
+TRI ld_light_gray 0.2836 0.1385 -0.2099   0.2836 0.047 -0.241   0.2836 0.1015 -0.2075 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0332 -0.1551   0.2625 0.0452 -0.1688   0.2836 0.0452 -0.1688   0.2933 0.0332 -0.1551 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0452 -0.1688   0.2625 0.0378 -0.1713   0.2836 0.0378 -0.1713   0.2836 0.0452 -0.1688 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2398 -0.0547   0.2625 0.2339 -0.0598   0.2836 0.2339 -0.0598   0.2836 0.2398 -0.0547 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2339 -0.0598   0.2625 0.2339 -0.0598   0.2625 0.228 -0.0426   0.2933 0.228 -0.0426 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1991 -0.0096   0.3181 0.1991 -0.0096   0.2933 0.228 -0.0426   0.2625 0.228 -0.0426 LAYER loborightarm
+QUAD ld_light_gray 0.3181 0.1991 -0.0096   0.2625 0.1991 -0.0096   0.2625 0.1597 0.0098   0.3356 0.1597 0.0098 LAYER loborightarm
+TRI ld_light_gray 0.3181 0.1991 -0.0096   0.3356 0.1597 0.0098   0.3319 0.1796 0 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1597 0.0098   0.2625 0.1159 0.0127   0.3411 0.1159 0.0127   0.3356 0.1597 0.0098 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1159 0.0127   0.2625 0.0744 -0.0014   0.3439 0.0744 -0.0014   0.3411 0.1159 0.0127 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0744 -0.0014   0.2625 0.0414 -0.0303   0.3411 0.0414 -0.0303   0.3439 0.0744 -0.0014 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0414 -0.0303   0.2625 0.0219 -0.0697   0.3356 0.0219 -0.0697   0.3411 0.0414 -0.0303 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0219 -0.0697   0.2625 0.0191 -0.1135   0.3181 0.0191 -0.1135   0.3356 0.0219 -0.0697 LAYER loborightarm
+TRI ld_light_gray 0.3356 0.0219 -0.0697   0.3181 0.0191 -0.1135   0.3319 0.0205 -0.0918 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0191 -0.1135   0.2625 0.0332 -0.1551   0.2933 0.0332 -0.1551   0.3181 0.0191 -0.1135 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2179 0.3378   0.2625 0.2471 0.3358 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.1902 0.3284   0.2625 0.2179 0.3378 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.1682 0.3091   0.2625 0.1902 0.3284 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.1552 0.2828   0.2625 0.1682 0.3091 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.1533 0.2536   0.2625 0.1552 0.2828 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.1627 0.2259   0.2625 0.1533 0.2536 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.182 0.2039   0.2625 0.1627 0.2259 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2083 0.191   0.2625 0.182 0.2039 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2375 0.189   0.2625 0.2083 0.191 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2652 0.1985   0.2625 0.2375 0.189 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2872 0.2177   0.2625 0.2652 0.1985 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.3001 0.244   0.2625 0.2872 0.2177 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.302 0.2732   0.2625 0.3001 0.244 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2926 0.3009   0.2625 0.302 0.2732 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2733 0.3229   0.2625 0.2926 0.3009 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2277 0.2634   0.2625 0.2471 0.3358   0.2625 0.2733 0.3229 LAYER loborightarm
+QUAD ld_light_gray 0.2836 -0.0509 0.5026   0.2836 0.0951 0.4931   0.2836 0.0902 0.4749   0.2836 -0.0485 0.484 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.0951 0.4931   0.2836 0.2263 0.4283   0.2836 0.2149 0.4135   0.2836 0.0902 0.4749 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.0902 0.4749   0.2625 0.0902 0.4749   0.2625 -0.0485 0.484   0.2836 -0.0485 0.484 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2149 0.4134   0.2625 0.2149 0.4134   0.2625 0.0902 0.4749   0.2836 0.0902 0.4749 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2149 0.4135   0.2625 0.2035 0.3986   0.2625 0.0854 0.4568   0.2625 0.0902 0.4749 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0902 0.4749   0.2625 0.0854 0.4568   0.2625 -0.046 0.4654   0.2625 -0.0485 0.484 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2035 0.3986   0.2625 0.1978 0.3911   0.2625 0.083 0.4478   0.2625 0.0854 0.4568 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.0854 0.4568   0.2625 0.083 0.4478   0.2625 -0.0448 0.4561   0.2625 -0.046 0.4654 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1978 0.3911   0.2625 0.1835 0.3725   0.2625 0.0769 0.4251   0.2625 0.083 0.4478 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.083 0.4478   0.2625 0.0769 0.4251   0.2625 -0.0417 0.4329   0.2625 -0.0448 0.4561 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.0769 0.4251   0.2836 -0.0417 0.4329   0.2625 -0.0417 0.4329   0.2625 0.0769 0.4251 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1835 0.3725   0.2836 0.0769 0.4251   0.2625 0.0769 0.4251   0.2625 0.1835 0.3725 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2568 0.3721   0.2625 0.2568 0.3721   0.2625 0.2509 0.3725   0.2836 0.2509 0.3725 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2509 0.3725   0.2625 0.2509 0.3725   0.2625 0.2149 0.4134   0.2836 0.2149 0.4134 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3363 0.2343   0.2625 0.3363 0.2343   0.2625 0.3388 0.2713   0.2836 0.3388 0.2713 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3337 0.229   0.2836 0.3512 0.1773   0.2625 0.3512 0.1773   0.2625 0.3337 0.229 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3228 0.3183   0.2625 0.3228 0.3183   0.2625 0.29 0.3557   0.2836 0.29 0.3557 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3388 0.2713   0.2625 0.3388 0.2713   0.2625 0.3228 0.3183   0.2836 0.3228 0.3183 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2568 0.3721   0.2836 0.2568 0.3721   0.2836 0.29 0.3557   0.2625 0.29 0.3557 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.213 0.3749   0.2625 0.1887 0.3667   0.2625 0.1835 0.3725   0.2625 0.2149 0.4134 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.2149 0.4134   0.2625 0.2509 0.3725   0.2625 0.213 0.3749 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.2509 0.3725   0.2836 0.2149 0.4134   0.2836 0.2263 0.4283   0.2836 0.2568 0.3721 LAYER loborightarm
+TRI ld_light_gray 0.2836 0.2263 0.4283   0.2836 0.29 0.3557   0.2836 0.2568 0.3721 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.3337 0.229   0.2625 0.3363 0.2343   0.2836 0.3363 0.2343   0.2836 0.3337 0.229 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.3001 0.1706   0.2625 0.2976 0.178   0.2625 0.3169 0.1949   0.2625 0.3512 0.1773 LAYER loborightarm
+TRI ld_light_gray 0.2625 0.3337 0.229   0.2625 0.3512 0.1773   0.2625 0.3169 0.1949 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.3363 0.2343   0.2836 0.3698 0.1798   0.2836 0.3512 0.1773   0.2836 0.3337 0.229 LAYER loborightarm
+TRI ld_light_gray 0.2836 0.3388 0.2713   0.2836 0.3698 0.1798   0.2836 0.3363 0.2343 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2839 0.166   0.2625 0.2976 0.178   0.2836 0.2976 0.178   0.2933 0.2839 0.166 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2976 0.178   0.2625 0.3001 0.1706   0.2836 0.3001 0.1706   0.2836 0.2976 0.178 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1835 0.3725   0.2625 0.1887 0.3667   0.2836 0.1887 0.3667   0.2836 0.1835 0.3725 LAYER loborightarm
+QUAD ld_light_gray 0.2836 0.1887 0.3667   0.2625 0.1887 0.3667   0.2625 0.1714 0.3608   0.2933 0.1714 0.3608 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1384 0.3319   0.3181 0.1384 0.3319   0.2933 0.1714 0.3608   0.2625 0.1714 0.3608 LAYER loborightarm
+QUAD ld_light_gray 0.3181 0.1384 0.3319   0.2625 0.1384 0.3319   0.2625 0.119 0.2925   0.3356 0.119 0.2925 LAYER loborightarm
+TRI ld_light_gray 0.3181 0.1384 0.3319   0.3356 0.119 0.2925   0.3319 0.1288 0.3124 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.119 0.2925   0.2625 0.1161 0.2487   0.3411 0.1161 0.2487   0.3356 0.119 0.2925 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1161 0.2487   0.2625 0.1302 0.2072   0.3439 0.1302 0.2072   0.3411 0.1161 0.2487 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1302 0.2072   0.2625 0.1592 0.1741   0.3411 0.1592 0.1741   0.3439 0.1302 0.2072 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1592 0.1741   0.2625 0.1986 0.1547   0.3356 0.1986 0.1547   0.3411 0.1592 0.1741 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.1986 0.1547   0.2625 0.2424 0.1519   0.3181 0.2424 0.1519   0.3356 0.1986 0.1547 LAYER loborightarm
+TRI ld_light_gray 0.3356 0.1986 0.1547   0.3181 0.2424 0.1519   0.3319 0.2207 0.1533 LAYER loborightarm
+QUAD ld_light_gray 0.2625 0.2424 0.1519   0.2625 0.2839 0.166   0.2933 0.2839 0.166   0.3181 0.2424 0.1519 LAYER loborightarm
+

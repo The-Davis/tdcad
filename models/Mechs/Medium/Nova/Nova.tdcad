@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: Nova.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER nova
+LAYER novalarm
+LAYER novalfoot
+LAYER novalgunpod
+LAYER novallleg
+LAYER novalrleg
+LAYER novararm
+LAYER novarfoot
+LAYER novargunpod
+LAYER novatorso
+LAYER novaupperleg
+
+# --- Preserved External Sub-Model References (11) ---
+REF NovaTorso.tdcad POS -0.5625 -1.8 1.3125 LAYER novatorso
+REF NovaUpperLeg.tdcad POS -1.875 -2.0625 -5.2875 ROT 90 0 0 LAYER novaupperleg
+REF NovaUpperLeg.tdcad POS 1.875 -2.0625 -5.2875 ROT 90 0 0 LAYER novaupperleg
+REF NovaLLLeg.tdcad POS 1.875 -5.5875 -2.775 ROT 45 0 0 LAYER novallleg
+REF NovaLRLeg.tdcad POS -1.875 -5.5875 -2.775 ROT 45 0 0 LAYER novalrleg
+REF NovaLFoot.tdcad POS 0.375 -7.95 -2.0625 LAYER novalfoot
+REF NovaRFoot.tdcad POS -3.375 -7.95 -2.0625 LAYER novarfoot
+REF NovaLArm.tdcad POS 2.85 -1.5 -1.9313 LAYER novalarm
+REF NovaRArm.tdcad POS -2.8125 -1.5 -1.9313 LAYER novararm
+REF NovaLGunpod.tdcad POS 3.3 -1.725 -0.0563 ROT 0 0 -90 LAYER novalgunpod
+REF NovaRGunpod.tdcad POS -3.2625 -1.725 -0.0563 ROT 0 0 90 LAYER novargunpod
+

@@ -1,8 +1,10 @@
 using System.Globalization;
 using System.Text;
+using Tdcad.Core.Document;
 using Tdcad.Core.FilmStudio;
 using Tdcad.Core.Interop.LDraw;
 using Tdcad.Core.Interop.SourceEngine;
+using Tdcad.Core.Parser;
 
 if (args.Length == 0 || args[0] is "-h" or "--help")
 {
@@ -392,7 +394,7 @@ switch (command)
 
     case "atlas-foot":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasFootBuilder.BuildStandaloneFoot(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Armored Foot -> {Path.GetFileName(rep.FootPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} ({rep.ToeCount} distinct armored toes, Ankle Gear: {rep.AnkleGearElements} els, Drive Pinion: {rep.PinionGearElements} els)");
@@ -402,7 +404,7 @@ switch (command)
 
     case "atlas-lowerleg":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasLowerLegBuilder.BuildStandaloneLowerLeg(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Lower Leg -> {Path.GetFileName(rep.LowerLegPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Knee Actuator Rotor: {rep.KneeRotorElements} els)");
@@ -412,7 +414,7 @@ switch (command)
 
     case "atlas-upperlegs":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasUpperLegBuilder.BuildBothUpperLegs(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper Legs (Ball-and-Socket Hip + Wide Stance) ->");
         Console.WriteLine($"  Left Upper Leg:     {Path.GetFileName(rep.LeftUpperLegPath)} ({rep.LeftTotalElements:N0} elements)");
@@ -424,7 +426,7 @@ switch (command)
 
     case "atlas-hips":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasHipsBuilder.BuildStandaloneHips(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Widened Hips, Waist & Lowered Keel -> {Path.GetFileName(rep.HipsPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Waist Turntable: {rep.WaistTurntableElements} els)");
@@ -435,7 +437,7 @@ switch (command)
 
     case "atlas-torso":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasTorsoBuilder.BuildStandaloneTorso(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Torso, Death's-Head Skull & Weapons -> {Path.GetFileName(rep.TorsoPath)}");
         Console.WriteLine($"  Elements:           {rep.TotalElements:N0} (Skull: {rep.SkullHeadElements}, Waist Gears: {rep.WaistGearElements}, LRM-10: {rep.Lrm10PodElements}, SRM-6: {rep.Srm6PodElements})");
@@ -445,7 +447,7 @@ switch (command)
 
     case "atlas-shoulders":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasShoulderBuilder.BuildBothShoulders(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Heavy Shoulder Pauldrons ->");
         Console.WriteLine($"  Left Shoulder:      {Path.GetFileName(rep.LeftShoulderPath)} ({rep.LeftTotalElements:N0} elements)");
@@ -456,7 +458,7 @@ switch (command)
 
     case "atlas-arms":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasArmBuilder.BuildAllArms(modelDir);
         Console.WriteLine($"Built High-Res Concept-Art Metallic AS7-D Atlas Upper/Lower Arms & Medium Laser ->");
         Console.WriteLine($"  Upper Arms (L/R):   {Path.GetFileName(rep.LeftUpperArmPath)} / {Path.GetFileName(rep.RightUpperArmPath)} ({rep.UpperArmElements:N0} els, Elbow Rotor: {rep.ElbowRotorElements} els)");
@@ -467,7 +469,7 @@ switch (command)
 
     case "atlas-hands-ams":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         var rep = AtlasHandsAndAmsBuilder.BuildHandsAndAms(modelDir);
         Console.WriteLine($"Built Dark-Metallic AS7-D Atlas Anti-Missile System & Articulated Battle-Fists ->");
         Console.WriteLine($"  AMS Defense Pod:    {Path.GetFileName(rep.AmsPath)} ({rep.AmsElements:N0} els, Radar Turret: {rep.AmsRadarElements} els)");
@@ -478,7 +480,7 @@ switch (command)
 
     case "atlas-pose":
     {
-        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Atlas"))!;
+        string modelDir = GetArg("--dir", Path.Combine("Models", "Mechs", "Assault", "Atlas"))!;
         string poseName = GetArg("--pose", "hero")!.ToLowerInvariant();
         var pose = poseName == "neutral" ? AtlasMechPose.NeutralStanding : AtlasMechPose.ConceptArtHero;
         string outFile = GetArg("--out", poseName == "neutral" ? "AtlasMW4_NeutralRigged.tdcad" : AtlasMechRig.HeroPoseFileName)!;
@@ -621,7 +623,70 @@ switch (command)
             return 0;
         }
 
-        Console.Error.WriteLine($"Unknown registry subcommand '{sub}'. Use: init | list | measure");
+        if (sub == "batch-measure")
+        {
+            string? input = GetArg("--in");
+            string? output = GetArg("--out");
+            if (string.IsNullOrWhiteSpace(input) || !File.Exists(input) || string.IsNullOrWhiteSpace(output))
+            {
+                Console.Error.WriteLine("Provide --in <roots.json> --out <results.json>");
+                return 2;
+            }
+            var rootPaths = System.Text.Json.JsonSerializer.Deserialize<List<string>>(File.ReadAllText(input)) ?? [];
+            var results = new List<object>(rootPaths.Count);
+            int failCount = 0;
+            foreach (string relOrAbs in rootPaths)
+            {
+                string abs = Path.GetFullPath(relOrAbs);
+                string dir = Path.GetDirectoryName(abs)!;
+                var errors = new List<string>();
+                var submodels = new List<string>();
+                double wx = 0, hy = 0, lz = 0;
+                try
+                {
+                    if (!File.Exists(abs))
+                    {
+                        errors.Add($"Missing root file: {abs}");
+                    }
+                    else
+                    {
+                        var doc = TdcadParser.Parse(File.ReadAllText(abs), abs);
+                        if (doc.Diagnostics.Count > 0)
+                            errors.Add($"Root diagnostics ({doc.Diagnostics.Count}): {doc.Diagnostics[0]}");
+                        var refs = doc.Lines.Select(l => l.Element).OfType<RefElement>().Where(r => !r.IsInlineSubmodel).ToList();
+                        foreach (string target in refs.Select(r => r.Target).Distinct(StringComparer.OrdinalIgnoreCase))
+                        {
+                            string refPath = Path.Combine(dir, target);
+                            if (!File.Exists(refPath))
+                                errors.Add($"Missing REF target: {target}");
+                            else
+                                submodels.Add(target);
+                        }
+                        foreach (string tdcadFile in Directory.GetFiles(dir, "*.tdcad"))
+                        {
+                            var sDoc = TdcadParser.Parse(File.ReadAllText(tdcadFile), tdcadFile);
+                            if (sDoc.Diagnostics.Count > 0)
+                                errors.Add($"{Path.GetFileName(tdcadFile)} diagnostics ({sDoc.Diagnostics.Count}): {sDoc.Diagnostics[0]}");
+                        }
+                        var dim = ModelRegistry.MeasureModelFile(abs);
+                        wx = dim.WidthX; hy = dim.HeightY; lz = dim.LengthZ;
+                        if (wx <= 0 || hy <= 0 || lz <= 0)
+                            errors.Add($"Degenerate bounds: {wx} x {hy} x {lz}");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    errors.Add(ex.Message);
+                }
+                if (errors.Count > 0) failCount++;
+                results.Add(new { path = relOrAbs, widthX = wx, heightY = hy, lengthZ = lz, submodels, errors });
+            }
+            File.WriteAllText(output, System.Text.Json.JsonSerializer.Serialize(results, new System.Text.Json.JsonSerializerOptions { WriteIndented = true }));
+            Console.WriteLine($"Batch-measured {results.Count} models ({failCount} with errors) -> {output}");
+            return failCount == 0 ? 0 : 1;
+        }
+
+        Console.Error.WriteLine($"Unknown registry subcommand '{sub}'. Use: init | list | measure | batch-measure | sync");
         return 2;
     }
 
@@ -744,8 +809,8 @@ static void PrintHelp()
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-missile [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-racks [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
           dotnet run --project src/Tdcad.LDrawCli -- arrow4-chassis [--dir "Models\Vehicles\Tracked\Arrow IV Assault Vehicle"]
-          dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Atlas"]
-          dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Atlas"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-foot [--dir "Models\Mechs\Assault\Atlas"]
+          dotnet run --project src/Tdcad.LDrawCli -- atlas-lowerleg [--dir "Models\Mechs\Assault\Atlas"]
           dotnet run --project src/Tdcad.LDrawCli -- atlas-carrier [--dir "Models\Starships\Atlas Class Carrier"] [--bow-open 1.0] [--wing-open 1.0]
           dotnet run --project src/Tdcad.LDrawCli -- weapons-clan [--dir "Models\Weapons"]
           dotnet run --project src/Tdcad.LDrawCli -- weapons-is [--dir "Models\Weapons"]

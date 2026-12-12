@@ -1,0 +1,252 @@
+﻿# Imported from LDraw: MercuryLArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER mercurylarm
+
+# --- Sub-model / Layer: mercurylarm (3 joined blocks, 238 detail faces) ---
+BOX ld_dark_gray POS 0 -0.375 0.375 SIZE 0.375 0.15 0.75 LAYER mercurylarm
+BOX ld_dark_gray POS 0.2625 -0.0375 0 SIZE 0.15 0.375 0.75 LAYER mercurylarm
+BOX ld_dark_gray POS 0 0.225 0.375 SIZE 0.375 0.15 0.75 LAYER mercurylarm
+QUAD ld_yellow 0 -0.1875 -0.075   -0.0287 -0.1875 -0.0693   -0.0287 -0.1681 -0.0693   0 -0.1643 -0.075 LAYER mercurylarm
+TRI ld_yellow -0.0465 -0.1761 -0.0574   -0.0287 -0.1681 -0.0693   -0.0287 -0.1875 -0.0693 LAYER mercurylarm
+QUAD ld_yellow -0.0287 -0.1875 -0.0693   -0.053 -0.1875 -0.053   -0.053 -0.177 -0.053   -0.0465 -0.1761 -0.0574 LAYER mercurylarm
+QUAD ld_yellow -0.053 -0.1875 -0.053   -0.0693 -0.1875 -0.0287   -0.0693 -0.1818 -0.0287   -0.053 -0.177 -0.053 LAYER mercurylarm
+TRI ld_yellow -0.0693 -0.1875 -0.0287   -0.075 -0.1875 0   -0.0693 -0.1818 -0.0287 LAYER mercurylarm
+TRI ld_yellow -0.075 -0.1875 0   -0.0693 -0.1875 0.0287   -0.0693 -0.1818 0.0287 LAYER mercurylarm
+QUAD ld_yellow -0.0693 -0.1875 0.0287   -0.053 -0.1875 0.053   -0.053 -0.177 0.053   -0.0693 -0.1818 0.0287 LAYER mercurylarm
+QUAD ld_yellow -0.0287 -0.1875 0.0693   -0.0465 -0.1761 0.0574   -0.053 -0.177 0.053   -0.053 -0.1875 0.053 LAYER mercurylarm
+TRI ld_yellow -0.0287 -0.1681 0.0693   -0.0465 -0.1761 0.0574   -0.0287 -0.1875 0.0693 LAYER mercurylarm
+QUAD ld_yellow -0.0287 -0.1875 0.0693   0 -0.1875 0.075   0 -0.1643 0.075   -0.0287 -0.1681 0.0693 LAYER mercurylarm
+QUAD ld_yellow 0 -0.1875 0.075   0.0287 -0.1875 0.0693   0.0287 -0.1681 0.0693   0 -0.1643 0.075 LAYER mercurylarm
+TRI ld_yellow 0.0465 -0.1761 0.0574   0.0287 -0.1681 0.0693   0.0287 -0.1875 0.0693 LAYER mercurylarm
+QUAD ld_yellow 0.0287 -0.1875 0.0693   0.053 -0.1875 0.053   0.053 -0.177 0.053   0.0465 -0.1761 0.0574 LAYER mercurylarm
+QUAD ld_yellow 0.053 -0.1875 0.053   0.0693 -0.1875 0.0287   0.0693 -0.1818 0.0287   0.053 -0.177 0.053 LAYER mercurylarm
+TRI ld_yellow 0.0693 -0.1875 0.0287   0.075 -0.1875 0   0.0693 -0.1818 0.0287 LAYER mercurylarm
+TRI ld_yellow 0.075 -0.1875 0   0.0693 -0.1875 -0.0287   0.0693 -0.1818 -0.0287 LAYER mercurylarm
+QUAD ld_yellow 0.0693 -0.1875 -0.0287   0.053 -0.1875 -0.053   0.053 -0.177 -0.053   0.0693 -0.1818 -0.0287 LAYER mercurylarm
+QUAD ld_yellow 0.0287 -0.1875 -0.0693   0.0465 -0.1761 -0.0574   0.053 -0.177 -0.053   0.053 -0.1875 -0.053 LAYER mercurylarm
+TRI ld_yellow 0.0287 -0.1681 -0.0693   0.0465 -0.1761 -0.0574   0.0287 -0.1875 -0.0693 LAYER mercurylarm
+QUAD ld_yellow 0.0287 -0.1875 -0.0693   0 -0.1875 -0.075   0 -0.1643 -0.075   0.0287 -0.1681 -0.0693 LAYER mercurylarm
+QUAD ld_yellow 0.1125 0.075 -0.3   0.1125 0.075 -0.15   -0.1125 0.075 -0.15   -0.1125 0.075 -0.3 LAYER mercurylarm
+QUAD ld_yellow 0.1125 0.075 -0.3   -0.1125 0.075 -0.3   -0.1125 -0.3 -0.3   0.1125 -0.3 -0.3 LAYER mercurylarm
+QUAD ld_yellow -0.1125 0.075 0.3   -0.1125 0.075 0.15   0.1125 0.075 0.15   0.1125 0.075 0.3 LAYER mercurylarm
+QUAD ld_yellow -0.1125 0.075 0.3   0.1125 0.075 0.3   0.1125 -0.3 0.3   -0.1125 -0.3 0.3 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.0949 -0.1386   -0.1125 -0.0949 -0.1386   -0.1125 -0.0375 -0.15   0.1125 -0.0375 -0.15 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1436 -0.1061   -0.1125 -0.1436 -0.1061   -0.1125 -0.0949 -0.1386   0.1125 -0.0949 -0.1386 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1761 -0.0574   -0.1125 -0.1761 -0.0574   -0.1125 -0.1436 -0.1061   0.1125 -0.1436 -0.1061 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1875 0   -0.1125 -0.1875 0   -0.1125 -0.1761 -0.0574   0.1125 -0.1761 -0.0574 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1761 0.0574   -0.1125 -0.1761 0.0574   -0.1125 -0.1875 0   0.1125 -0.1875 0 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1436 0.1061   -0.1125 -0.1436 0.1061   -0.1125 -0.1761 0.0574   0.1125 -0.1761 0.0574 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.0949 0.1386   -0.1125 -0.0949 0.1386   -0.1125 -0.1436 0.1061   0.1125 -0.1436 0.1061 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.0375 0.15   -0.1125 -0.0375 0.15   -0.1125 -0.0949 0.1386   0.1125 -0.0949 0.1386 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.0375 -0.15   -0.1125 -0.0375 -0.15   -0.1125 0.075 -0.15   0.1125 0.075 -0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1125 -0.0375 0.15   0.1125 -0.0375 0.15   0.1125 0.075 0.15   -0.1125 0.075 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.0949 -0.1386   -0.1125 -0.1875 -0.15   -0.1125 -0.0375 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.1436 -0.1061   -0.1125 -0.1875 -0.15   -0.1125 -0.0949 -0.1386 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.1761 -0.0574   -0.1125 -0.1875 -0.15   -0.1125 -0.1436 -0.1061 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.1875 0   -0.1125 -0.1875 -0.15   -0.1125 -0.1761 -0.0574 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.1761 0.0574   -0.1125 -0.1875 0.15   -0.1125 -0.1875 0 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.1436 0.1061   -0.1125 -0.1875 0.15   -0.1125 -0.1761 0.0574 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.0949 0.1386   -0.1125 -0.1875 0.15   -0.1125 -0.1436 0.1061 LAYER mercurylarm
+TRI ld_yellow -0.1125 -0.0375 0.15   -0.1125 -0.1875 0.15   -0.1125 -0.0949 0.1386 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.0949 -0.1386   0.1125 -0.0375 -0.15   0.1125 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.1436 -0.1061   0.1125 -0.0949 -0.1386   0.1125 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.1761 -0.0574   0.1125 -0.1436 -0.1061   0.1125 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.1875 0   0.1125 -0.1761 -0.0574   0.1125 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.1761 0.0574   0.1125 -0.1875 0   0.1125 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.1436 0.1061   0.1125 -0.1761 0.0574   0.1125 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.0949 0.1386   0.1125 -0.1436 0.1061   0.1125 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow 0.1125 -0.0375 0.15   0.1125 -0.0949 0.1386   0.1125 -0.1875 0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1125 -0.3 -0.3   -0.1125 0.075 -0.3   -0.1125 0.075 -0.15   -0.1125 -0.1875 -0.15 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.3 -0.3   0.1125 -0.1875 -0.15   0.1125 0.075 -0.15   0.1125 0.075 -0.3 LAYER mercurylarm
+QUAD ld_yellow -0.1125 -0.1875 0.15   -0.1125 0.075 0.15   -0.1125 0.075 0.3   -0.1125 -0.3 0.3 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1875 0.15   0.1125 -0.3 0.3   0.1125 0.075 0.3   0.1125 0.075 0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1125 -0.3 -0.3   -0.1125 -0.1875 -0.15   -0.1125 -0.1875 0.15   -0.1125 -0.3 0.3 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.3 -0.3   0.1125 -0.3 0.3   0.1125 -0.1875 0.15   0.1125 -0.1875 -0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 -0.375   -0.1125 -0.3 -0.3   -0.1125 -0.3 0.3   -0.1875 -0.3 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.3 -0.375   0.1875 -0.3 0.375   0.1125 -0.3 0.3   0.1125 -0.3 -0.3 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 -0.375   0.1875 -0.3 -0.375   0.1125 -0.3 -0.3   -0.1125 -0.3 -0.3 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.1125 -0.3 0.3   0.1125 -0.3 0.3   0.1875 -0.3 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.0375 -0.1125   -0.15 -0.0375 -0.1125   -0.15 -0.0806 -0.1039   0.15 -0.0806 -0.1039 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.0806 -0.1039   -0.15 -0.0806 -0.1039   -0.15 -0.117 -0.0795   0.15 -0.117 -0.0795 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.117 -0.0795   -0.15 -0.117 -0.0795   -0.15 -0.1414 -0.0431   0.15 -0.1414 -0.0431 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.1414 -0.0431   -0.15 -0.1414 -0.0431   -0.15 -0.15 0   0.15 -0.15 0 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.15 0   -0.15 -0.15 0   -0.15 -0.1414 0.0431   0.15 -0.1414 0.0431 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.1414 0.0431   -0.15 -0.1414 0.0431   -0.15 -0.117 0.0795   0.15 -0.117 0.0795 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.117 0.0795   -0.15 -0.117 0.0795   -0.15 -0.0806 0.1039   0.15 -0.0806 0.1039 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.0806 0.1039   -0.15 -0.0806 0.1039   -0.15 -0.0375 0.1125   0.15 -0.0375 0.1125 LAYER mercurylarm
+QUAD ld_yellow 0.15 -0.0375 0.1125   -0.15 -0.0375 0.1125   -0.15 0.0056 0.1039   0.15 0.0056 0.1039 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.0056 0.1039   -0.15 0.0056 0.1039   -0.15 0.042 0.0795   0.15 0.042 0.0795 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.042 0.0795   -0.15 0.042 0.0795   -0.15 0.0664 0.0431   0.15 0.0664 0.0431 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.0664 0.0431   -0.15 0.0664 0.0431   -0.15 0.075 0   0.15 0.075 0 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.075 0   -0.15 0.075 0   -0.15 0.0664 -0.0431   0.15 0.0664 -0.0431 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.0664 -0.0431   -0.15 0.0664 -0.0431   -0.15 0.042 -0.0795   0.15 0.042 -0.0795 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.042 -0.0795   -0.15 0.042 -0.0795   -0.15 0.0056 -0.1039   0.15 0.0056 -0.1039 LAYER mercurylarm
+QUAD ld_yellow 0.15 0.0056 -0.1039   -0.15 0.0056 -0.1039   -0.15 -0.0375 -0.1125   0.15 -0.0375 -0.1125 LAYER mercurylarm
+QUAD ld_yellow -0.1875 0.15 -0.375   -0.1875 0.15 0.375   0.1875 0.15 0.375   0.1875 0.15 -0.375 LAYER mercurylarm
+QUAD ld_yellow -0.1875 0.15 0.375   -0.1875 -0.3 0.375   0.1875 -0.3 0.375   0.1875 0.15 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.1875 0.15 -0.375   0.1875 -0.3 -0.375   -0.1875 -0.3 -0.375   -0.1875 0.15 -0.375 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.0949 -0.1386   -0.1875 -0.0375 -0.15   -0.1875 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.1436 -0.1061   -0.1875 -0.0949 -0.1386   -0.1875 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.1761 -0.0574   -0.1875 -0.1436 -0.1061   -0.1875 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.1875 0   -0.1875 -0.1761 -0.0574   -0.1875 -0.1875 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.1761 0.0574   -0.1875 -0.1875 0   -0.1875 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.1436 0.1061   -0.1875 -0.1761 0.0574   -0.1875 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.0949 0.1386   -0.1875 -0.1436 0.1061   -0.1875 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.0375 0.15   -0.1875 -0.0949 0.1386   -0.1875 -0.1875 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.0199 0.1386   -0.1875 -0.0375 0.15   -0.1875 0.1125 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.0686 0.1061   -0.1875 0.0199 0.1386   -0.1875 0.1125 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.1011 0.0574   -0.1875 0.0686 0.1061   -0.1875 0.1125 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.1125 0   -0.1875 0.1011 0.0574   -0.1875 0.1125 0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.1011 -0.0574   -0.1875 0.1125 0   -0.1875 0.1125 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.0686 -0.1061   -0.1875 0.1011 -0.0574   -0.1875 0.1125 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 0.0199 -0.1386   -0.1875 0.0686 -0.1061   -0.1875 0.1125 -0.15 LAYER mercurylarm
+TRI ld_yellow -0.1875 -0.0375 -0.15   -0.1875 0.0199 -0.1386   -0.1875 0.1125 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.0949 -0.1386   0.1875 -0.1875 -0.15   0.1875 -0.0375 -0.15 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1436 -0.1061   0.1875 -0.1875 -0.15   0.1875 -0.0949 -0.1386 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1761 -0.0574   0.1875 -0.1875 -0.15   0.1875 -0.1436 -0.1061 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0   0.1875 -0.1875 -0.15   0.1875 -0.1761 -0.0574 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1761 0.0574   0.1875 -0.1875 0.15   0.1875 -0.1875 0 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1436 0.1061   0.1875 -0.1875 0.15   0.1875 -0.1761 0.0574 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.0949 0.1386   0.1875 -0.1875 0.15   0.1875 -0.1436 0.1061 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.0375 0.15   0.1875 -0.1875 0.15   0.1875 -0.0949 0.1386 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.0199 0.1386   0.1875 0.1125 0.15   0.1875 -0.0375 0.15 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.0686 0.1061   0.1875 0.1125 0.15   0.1875 0.0199 0.1386 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.1011 0.0574   0.1875 0.1125 0.15   0.1875 0.0686 0.1061 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.1125 0   0.1875 0.1125 0.15   0.1875 0.1011 0.0574 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.1011 -0.0574   0.1875 0.1125 -0.15   0.1875 0.1125 0 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.0686 -0.1061   0.1875 0.1125 -0.15   0.1875 0.1011 -0.0574 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.0199 -0.1386   0.1875 0.1125 -0.15   0.1875 0.0686 -0.1061 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.0375 -0.15   0.1875 0.1125 -0.15   0.1875 0.0199 -0.1386 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 -0.375   -0.1875 -0.3 0.375   -0.1875 -0.1875 0.15   -0.1875 -0.1875 -0.15 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.3 -0.375   0.1875 -0.1875 -0.15   0.1875 -0.1875 0.15   0.1875 -0.3 0.375 LAYER mercurylarm
+QUAD ld_yellow -0.1875 0.15 -0.375   -0.1875 0.1125 -0.15   -0.1875 0.1125 0.15   -0.1875 0.15 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.1875 0.15 -0.375   0.1875 0.15 0.375   0.1875 0.1125 0.15   0.1875 0.1125 -0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 -0.375   -0.1875 -0.1875 -0.15   -0.1875 0.1125 -0.15   -0.1875 0.15 -0.375 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.3 -0.375   0.1875 0.15 -0.375   0.1875 0.1125 -0.15   0.1875 -0.1875 -0.15 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.1875 0.15 0.375   -0.1875 0.1125 0.15   -0.1875 -0.1875 0.15 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.3 0.375   0.1875 -0.1875 0.15   0.1875 0.1125 0.15   0.1875 0.15 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.2625 -0.1875 0.5625   0.2568 -0.1875 0.5338   0.2568 -0.1681 0.5338   0.2625 -0.1643 0.5625 LAYER mercurylarm
+TRI ld_yellow 0.2449 -0.1761 0.516   0.2568 -0.1681 0.5338   0.2568 -0.1875 0.5338 LAYER mercurylarm
+QUAD ld_yellow 0.2568 -0.1875 0.5338   0.2405 -0.1875 0.5095   0.2405 -0.177 0.5095   0.2449 -0.1761 0.516 LAYER mercurylarm
+QUAD ld_yellow 0.2405 -0.1875 0.5095   0.2162 -0.1875 0.4932   0.2162 -0.1818 0.4932   0.2405 -0.177 0.5095 LAYER mercurylarm
+TRI ld_yellow 0.2162 -0.1875 0.4932   0.1875 -0.1875 0.4875   0.2162 -0.1818 0.4932 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.4875   0.1588 -0.1875 0.4932   0.1588 -0.1818 0.4932 LAYER mercurylarm
+QUAD ld_yellow 0.1588 -0.1875 0.4932   0.1345 -0.1875 0.5095   0.1345 -0.177 0.5095   0.1588 -0.1818 0.4932 LAYER mercurylarm
+QUAD ld_yellow 0.1182 -0.1875 0.5338   0.1301 -0.1761 0.516   0.1345 -0.177 0.5095   0.1345 -0.1875 0.5095 LAYER mercurylarm
+TRI ld_yellow 0.1182 -0.1681 0.5338   0.1301 -0.1761 0.516   0.1182 -0.1875 0.5338 LAYER mercurylarm
+QUAD ld_yellow 0.1182 -0.1875 0.5338   0.1125 -0.1875 0.5625   0.1125 -0.1643 0.5625   0.1182 -0.1681 0.5338 LAYER mercurylarm
+QUAD ld_yellow 0.1125 -0.1875 0.5625   0.1182 -0.1875 0.5912   0.1182 -0.1681 0.5912   0.1125 -0.1643 0.5625 LAYER mercurylarm
+TRI ld_yellow 0.1301 -0.1761 0.609   0.1182 -0.1681 0.5912   0.1182 -0.1875 0.5912 LAYER mercurylarm
+QUAD ld_yellow 0.1182 -0.1875 0.5912   0.1345 -0.1875 0.6155   0.1345 -0.177 0.6155   0.1301 -0.1761 0.609 LAYER mercurylarm
+QUAD ld_yellow 0.1345 -0.1875 0.6155   0.1588 -0.1875 0.6318   0.1588 -0.1818 0.6318   0.1345 -0.177 0.6155 LAYER mercurylarm
+TRI ld_yellow 0.1588 -0.1875 0.6318   0.1875 -0.1875 0.6375   0.1588 -0.1818 0.6318 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.6375   0.2162 -0.1875 0.6318   0.2162 -0.1818 0.6318 LAYER mercurylarm
+QUAD ld_yellow 0.2162 -0.1875 0.6318   0.2405 -0.1875 0.6155   0.2405 -0.177 0.6155   0.2162 -0.1818 0.6318 LAYER mercurylarm
+QUAD ld_yellow 0.2568 -0.1875 0.5912   0.2449 -0.1761 0.609   0.2405 -0.177 0.6155   0.2405 -0.1875 0.6155 LAYER mercurylarm
+TRI ld_yellow 0.2568 -0.1681 0.5912   0.2449 -0.1761 0.609   0.2568 -0.1875 0.5912 LAYER mercurylarm
+QUAD ld_yellow 0.2568 -0.1875 0.5912   0.2625 -0.1875 0.5625   0.2625 -0.1643 0.5625   0.2568 -0.1681 0.5912 LAYER mercurylarm
+QUAD ld_yellow 0.4875 0.075 0.675   0.3375 0.075 0.675   0.3375 0.075 0.45   0.4875 0.075 0.45 LAYER mercurylarm
+QUAD ld_yellow 0.4875 0.075 0.675   0.4875 0.075 0.45   0.4875 -0.3 0.45   0.4875 -0.3 0.675 LAYER mercurylarm
+QUAD ld_yellow -0.1125 0.075 0.45   0.0375 0.075 0.45   0.0375 0.075 0.675   -0.1125 0.075 0.675 LAYER mercurylarm
+QUAD ld_yellow -0.1125 0.075 0.45   -0.1125 0.075 0.675   -0.1125 -0.3 0.675   -0.1125 -0.3 0.45 LAYER mercurylarm
+QUAD ld_yellow 0.3261 -0.0949 0.675   0.3261 -0.0949 0.45   0.3375 -0.0375 0.45   0.3375 -0.0375 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.2936 -0.1436 0.675   0.2936 -0.1436 0.45   0.3261 -0.0949 0.45   0.3261 -0.0949 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.2449 -0.1761 0.675   0.2449 -0.1761 0.45   0.2936 -0.1436 0.45   0.2936 -0.1436 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.1875 0.675   0.1875 -0.1875 0.45   0.2449 -0.1761 0.45   0.2449 -0.1761 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.1301 -0.1761 0.675   0.1301 -0.1761 0.45   0.1875 -0.1875 0.45   0.1875 -0.1875 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.0814 -0.1436 0.675   0.0814 -0.1436 0.45   0.1301 -0.1761 0.45   0.1301 -0.1761 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.0489 -0.0949 0.675   0.0489 -0.0949 0.45   0.0814 -0.1436 0.45   0.0814 -0.1436 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.0375 -0.0375 0.675   0.0375 -0.0375 0.45   0.0489 -0.0949 0.45   0.0489 -0.0949 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.3375 -0.0375 0.675   0.3375 -0.0375 0.45   0.3375 0.075 0.45   0.3375 0.075 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.0375 -0.0375 0.45   0.0375 -0.0375 0.675   0.0375 0.075 0.675   0.0375 0.075 0.45 LAYER mercurylarm
+TRI ld_yellow 0.3261 -0.0949 0.45   0.3375 -0.1875 0.45   0.3375 -0.0375 0.45 LAYER mercurylarm
+TRI ld_yellow 0.2936 -0.1436 0.45   0.3375 -0.1875 0.45   0.3261 -0.0949 0.45 LAYER mercurylarm
+TRI ld_yellow 0.2449 -0.1761 0.45   0.3375 -0.1875 0.45   0.2936 -0.1436 0.45 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.45   0.3375 -0.1875 0.45   0.2449 -0.1761 0.45 LAYER mercurylarm
+TRI ld_yellow 0.1301 -0.1761 0.45   0.0375 -0.1875 0.45   0.1875 -0.1875 0.45 LAYER mercurylarm
+TRI ld_yellow 0.0814 -0.1436 0.45   0.0375 -0.1875 0.45   0.1301 -0.1761 0.45 LAYER mercurylarm
+TRI ld_yellow 0.0489 -0.0949 0.45   0.0375 -0.1875 0.45   0.0814 -0.1436 0.45 LAYER mercurylarm
+TRI ld_yellow 0.0375 -0.0375 0.45   0.0375 -0.1875 0.45   0.0489 -0.0949 0.45 LAYER mercurylarm
+TRI ld_yellow 0.3261 -0.0949 0.675   0.3375 -0.0375 0.675   0.3375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.2936 -0.1436 0.675   0.3261 -0.0949 0.675   0.3375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.2449 -0.1761 0.675   0.2936 -0.1436 0.675   0.3375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.675   0.2449 -0.1761 0.675   0.3375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.1301 -0.1761 0.675   0.1875 -0.1875 0.675   0.0375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.0814 -0.1436 0.675   0.1301 -0.1761 0.675   0.0375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.0489 -0.0949 0.675   0.0814 -0.1436 0.675   0.0375 -0.1875 0.675 LAYER mercurylarm
+TRI ld_yellow 0.0375 -0.0375 0.675   0.0489 -0.0949 0.675   0.0375 -0.1875 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.4875 -0.3 0.45   0.4875 0.075 0.45   0.3375 0.075 0.45   0.3375 -0.1875 0.45 LAYER mercurylarm
+QUAD ld_yellow 0.4875 -0.3 0.675   0.3375 -0.1875 0.675   0.3375 0.075 0.675   0.4875 0.075 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.0375 -0.1875 0.45   0.0375 0.075 0.45   -0.1125 0.075 0.45   -0.1125 -0.3 0.45 LAYER mercurylarm
+QUAD ld_yellow 0.0375 -0.1875 0.675   -0.1125 -0.3 0.675   -0.1125 0.075 0.675   0.0375 0.075 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.4875 -0.3 0.45   0.3375 -0.1875 0.45   0.0375 -0.1875 0.45   -0.1125 -0.3 0.45 LAYER mercurylarm
+QUAD ld_yellow 0.4875 -0.3 0.675   -0.1125 -0.3 0.675   0.0375 -0.1875 0.675   0.3375 -0.1875 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.375   0.4875 -0.3 0.45   -0.1125 -0.3 0.45   -0.1875 -0.3 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.75   -0.1875 -0.3 0.75   -0.1125 -0.3 0.675   0.4875 -0.3 0.675 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.375   0.5625 -0.3 0.75   0.4875 -0.3 0.675   0.4875 -0.3 0.45 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.1125 -0.3 0.45   -0.1125 -0.3 0.675   -0.1875 -0.3 0.75 LAYER mercurylarm
+QUAD ld_yellow 0.3 -0.0375 0.7125   0.3 -0.0375 0.4125   0.2914 -0.0806 0.4125   0.2914 -0.0806 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.2914 -0.0806 0.7125   0.2914 -0.0806 0.4125   0.267 -0.117 0.4125   0.267 -0.117 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.267 -0.117 0.7125   0.267 -0.117 0.4125   0.2306 -0.1414 0.4125   0.2306 -0.1414 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.2306 -0.1414 0.7125   0.2306 -0.1414 0.4125   0.1875 -0.15 0.4125   0.1875 -0.15 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.1875 -0.15 0.7125   0.1875 -0.15 0.4125   0.1444 -0.1414 0.4125   0.1444 -0.1414 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.1444 -0.1414 0.7125   0.1444 -0.1414 0.4125   0.108 -0.117 0.4125   0.108 -0.117 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.108 -0.117 0.7125   0.108 -0.117 0.4125   0.0836 -0.0806 0.4125   0.0836 -0.0806 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.0836 -0.0806 0.7125   0.0836 -0.0806 0.4125   0.075 -0.0375 0.4125   0.075 -0.0375 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.075 -0.0375 0.7125   0.075 -0.0375 0.4125   0.0836 0.0056 0.4125   0.0836 0.0056 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.0836 0.0056 0.7125   0.0836 0.0056 0.4125   0.108 0.042 0.4125   0.108 0.042 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.108 0.042 0.7125   0.108 0.042 0.4125   0.1444 0.0664 0.4125   0.1444 0.0664 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.1444 0.0664 0.7125   0.1444 0.0664 0.4125   0.1875 0.075 0.4125   0.1875 0.075 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.1875 0.075 0.7125   0.1875 0.075 0.4125   0.2306 0.0664 0.4125   0.2306 0.0664 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.2306 0.0664 0.7125   0.2306 0.0664 0.4125   0.267 0.042 0.4125   0.267 0.042 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.267 0.042 0.7125   0.267 0.042 0.4125   0.2914 0.0056 0.4125   0.2914 0.0056 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.2914 0.0056 0.7125   0.2914 0.0056 0.4125   0.3 -0.0375 0.4125   0.3 -0.0375 0.7125 LAYER mercurylarm
+QUAD ld_yellow 0.5625 0.15 0.375   -0.1875 0.15 0.375   -0.1875 0.15 0.75   0.5625 0.15 0.75 LAYER mercurylarm
+QUAD ld_yellow -0.1875 0.15 0.375   -0.1875 -0.3 0.375   -0.1875 -0.3 0.75   -0.1875 0.15 0.75 LAYER mercurylarm
+QUAD ld_yellow 0.5625 0.15 0.75   0.5625 -0.3 0.75   0.5625 -0.3 0.375   0.5625 0.15 0.375 LAYER mercurylarm
+TRI ld_yellow 0.3261 -0.0949 0.375   0.3375 -0.0375 0.375   0.3375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.2936 -0.1436 0.375   0.3261 -0.0949 0.375   0.3375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.2449 -0.1761 0.375   0.2936 -0.1436 0.375   0.3375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.375   0.2449 -0.1761 0.375   0.3375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.1301 -0.1761 0.375   0.1875 -0.1875 0.375   0.0375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.0814 -0.1436 0.375   0.1301 -0.1761 0.375   0.0375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.0489 -0.0949 0.375   0.0814 -0.1436 0.375   0.0375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.0375 -0.0375 0.375   0.0489 -0.0949 0.375   0.0375 -0.1875 0.375 LAYER mercurylarm
+TRI ld_yellow 0.0489 0.0199 0.375   0.0375 -0.0375 0.375   0.0375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.0814 0.0686 0.375   0.0489 0.0199 0.375   0.0375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.1301 0.1011 0.375   0.0814 0.0686 0.375   0.0375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.1125 0.375   0.1301 0.1011 0.375   0.0375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.2449 0.1011 0.375   0.1875 0.1125 0.375   0.3375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.2936 0.0686 0.375   0.2449 0.1011 0.375   0.3375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.3261 0.0199 0.375   0.2936 0.0686 0.375   0.3375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.3375 -0.0375 0.375   0.3261 0.0199 0.375   0.3375 0.1125 0.375 LAYER mercurylarm
+TRI ld_yellow 0.3261 -0.0949 0.75   0.3375 -0.1875 0.75   0.3375 -0.0375 0.75 LAYER mercurylarm
+TRI ld_yellow 0.2936 -0.1436 0.75   0.3375 -0.1875 0.75   0.3261 -0.0949 0.75 LAYER mercurylarm
+TRI ld_yellow 0.2449 -0.1761 0.75   0.3375 -0.1875 0.75   0.2936 -0.1436 0.75 LAYER mercurylarm
+TRI ld_yellow 0.1875 -0.1875 0.75   0.3375 -0.1875 0.75   0.2449 -0.1761 0.75 LAYER mercurylarm
+TRI ld_yellow 0.1301 -0.1761 0.75   0.0375 -0.1875 0.75   0.1875 -0.1875 0.75 LAYER mercurylarm
+TRI ld_yellow 0.0814 -0.1436 0.75   0.0375 -0.1875 0.75   0.1301 -0.1761 0.75 LAYER mercurylarm
+TRI ld_yellow 0.0489 -0.0949 0.75   0.0375 -0.1875 0.75   0.0814 -0.1436 0.75 LAYER mercurylarm
+TRI ld_yellow 0.0375 -0.0375 0.75   0.0375 -0.1875 0.75   0.0489 -0.0949 0.75 LAYER mercurylarm
+TRI ld_yellow 0.0489 0.0199 0.75   0.0375 0.1125 0.75   0.0375 -0.0375 0.75 LAYER mercurylarm
+TRI ld_yellow 0.0814 0.0686 0.75   0.0375 0.1125 0.75   0.0489 0.0199 0.75 LAYER mercurylarm
+TRI ld_yellow 0.1301 0.1011 0.75   0.0375 0.1125 0.75   0.0814 0.0686 0.75 LAYER mercurylarm
+TRI ld_yellow 0.1875 0.1125 0.75   0.0375 0.1125 0.75   0.1301 0.1011 0.75 LAYER mercurylarm
+TRI ld_yellow 0.2449 0.1011 0.75   0.3375 0.1125 0.75   0.1875 0.1125 0.75 LAYER mercurylarm
+TRI ld_yellow 0.2936 0.0686 0.75   0.3375 0.1125 0.75   0.2449 0.1011 0.75 LAYER mercurylarm
+TRI ld_yellow 0.3261 0.0199 0.75   0.3375 0.1125 0.75   0.2936 0.0686 0.75 LAYER mercurylarm
+TRI ld_yellow 0.3375 -0.0375 0.75   0.3375 0.1125 0.75   0.3261 0.0199 0.75 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.375   -0.1875 -0.3 0.375   0.0375 -0.1875 0.375   0.3375 -0.1875 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.75   0.3375 -0.1875 0.75   0.0375 -0.1875 0.75   -0.1875 -0.3 0.75 LAYER mercurylarm
+QUAD ld_yellow 0.5625 0.15 0.375   0.3375 0.1125 0.375   0.0375 0.1125 0.375   -0.1875 0.15 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.5625 0.15 0.75   -0.1875 0.15 0.75   0.0375 0.1125 0.75   0.3375 0.1125 0.75 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.375   0.3375 -0.1875 0.375   0.3375 0.1125 0.375   0.5625 0.15 0.375 LAYER mercurylarm
+QUAD ld_yellow 0.5625 -0.3 0.75   0.5625 0.15 0.75   0.3375 0.1125 0.75   0.3375 -0.1875 0.75 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.1875 0.15 0.375   0.0375 0.1125 0.375   0.0375 -0.1875 0.375 LAYER mercurylarm
+QUAD ld_yellow -0.1875 -0.3 0.75   0.0375 -0.1875 0.75   0.0375 0.1125 0.75   -0.1875 0.15 0.75 LAYER mercurylarm
+

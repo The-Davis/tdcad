@@ -28,6 +28,8 @@ public sealed class ModelMetadata
     public string SourceFormat { get; set; } = "LDraw";
     public int? BoneCount { get; set; }
     public string? RigClass { get; set; }
+    public double? MassTons { get; set; }
+    public string? WeightClass { get; set; }
     public List<string>? AnimationFeatures { get; set; }
     public List<string>? WeaponSystems { get; set; }
     public List<string>? DestructionModes { get; set; }
@@ -38,7 +40,7 @@ public sealed class ModelMetadata
 /// <c>Models/model_registry.json</c>, enabling accurate multi-scale scene composition,
 /// renders, and Film Studio animations across ships, aircraft, and vehicles.
 /// </summary>
-public sealed class ModelRegistryEntry
+public sealed partial class ModelRegistryEntry
 {
     public string Id { get; set; } = string.Empty;
     public string DisplayName { get; set; } = string.Empty;
@@ -110,7 +112,7 @@ public sealed class ModelRegistryEntry
 /// Computes exact uniform scale multipliers so models authored at different scales (capital starships,
 /// minifig-scale aircraft, 1:1 vehicles) can be combined accurately in scenes, renders, and animations.
 /// </summary>
-public sealed class ModelRegistry
+public sealed partial class ModelRegistry
 {
     public const string DefaultFileName = "model_registry.json";
 
@@ -1219,7 +1221,7 @@ public sealed class ModelRegistry
                 Id = "atlas_mw4_mech",
                 DisplayName = "AS7-D Atlas Assault BattleMech (MW4)",
                 Role = "100-Ton Assault BattleMech",
-                RelativeModelPath = "Mechs/Atlas/AtlasMW4.tdcad",
+                RelativeModelPath = "Mechs/Assault/Atlas/AtlasMW4.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
                 CanonicalLengthMeters = 6.963,
                 HullLengthMeters = 6.963,
@@ -1238,6 +1240,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "LDraw",
                     RigClass = "AtlasMechRig",
+                    MassTons = 100,
+                    WeightClass = "Assault",
                     AnimationFeatures = ["16bone_biped_fk_ik", "locomotion_walk_cycle", "torso_twist", "articulated_arms_and_hands", "ams_turret_and_radar"],
                     WeaponSystems = ["ac20_autocannon", "twin_lrm10", "srm6", "twin_arm_medium_lasers", "ams_ciws"]
                 },
@@ -2546,7 +2550,7 @@ public sealed class ModelRegistry
                 Id = "mw5_dire_wolf",
                 DisplayName = "Dire Wolf (Daishi) OmniMech",
                 Role = "100-Ton Clan Assault OmniMech",
-                RelativeModelPath = "Mechs/Dire Wolf/DireWolf.tdcad",
+                RelativeModelPath = "Mechs/Assault/Dire Wolf/DireWolf.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 12.411,
                 HullLengthMeters = 12.411,
@@ -2561,6 +2565,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 56,
+                    MassTons = 100,
+                    WeightClass = "Assault",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MW5 100-ton Dire Wolf (Daishi) OmniMech (36,051 tris, 56 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 16.67m H x 9.43m W x 12.41m L.",
@@ -2571,7 +2577,7 @@ public sealed class ModelRegistry
                 Id = "mw5_ebon_jaguar",
                 DisplayName = "Ebon Jaguar (Cauldron-Born)",
                 Role = "65-Ton Clan Heavy OmniMech",
-                RelativeModelPath = "Mechs/Ebon Jaguar/EbonJaguar.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Ebon Jaguar/EbonJaguar.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 13.245,
                 HullLengthMeters = 13.245,
@@ -2586,6 +2592,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 58,
+                    MassTons = 65,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MW5 65-ton Ebon Jaguar OmniMech (42,090 tris, 58 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 14.82m H x 8.82m W x 13.25m L.",
@@ -2596,7 +2604,7 @@ public sealed class ModelRegistry
                 Id = "mw5_mad_dog",
                 DisplayName = "Mad Dog (Vulture) OmniMech",
                 Role = "60-Ton Clan Heavy Fire-Support Mech",
-                RelativeModelPath = "Mechs/Mad Dog/MadDog.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Mad Dog/MadDog.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 11.505,
                 HullLengthMeters = 11.505,
@@ -2611,6 +2619,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 62,
+                    MassTons = 60,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MW5 60-ton Mad Dog (Vulture) OmniMech (29,526 tris, 62 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.97m H x 7.64m W x 11.51m L.",
@@ -2621,7 +2631,7 @@ public sealed class ModelRegistry
                 Id = "mw5_summoner",
                 DisplayName = "Summoner (Thor) OmniMech",
                 Role = "70-Ton Clan Heavy Jump Mech",
-                RelativeModelPath = "Mechs/Summoner/Summoner.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Summoner/Summoner.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 11.915,
                 HullLengthMeters = 11.915,
@@ -2636,6 +2646,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 53,
+                    MassTons = 70,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MW5 70-ton Summoner (Thor) OmniMech (30,408 tris, 53 bones, 9 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 15.88m H x 8.36m W x 11.92m L.",
@@ -2646,7 +2658,7 @@ public sealed class ModelRegistry
                 Id = "mw5_stormcrow",
                 DisplayName = "Stormcrow (Ryoken) OmniMech",
                 Role = "55-Ton Clan Medium OmniMech",
-                RelativeModelPath = "Mechs/Stormcrow/Stormcrow.tdcad",
+                RelativeModelPath = "Mechs/Medium/Stormcrow/Stormcrow.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 10.148,
                 HullLengthMeters = 10.148,
@@ -2661,6 +2673,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 61,
+                    MassTons = 55,
+                    WeightClass = "Medium",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MW5 55-ton Stormcrow (Ryoken) OmniMech (35,405 tris, 61 bones, 8 PNGs) from Workshop 3851665634 at 0.0254 m/unit (1:1 meters). Stands 13.80m H x 6.66m W x 10.15m L.",
@@ -2671,7 +2685,7 @@ public sealed class ModelRegistry
                 Id = "mwo_timber_wolf",
                 DisplayName = "Timber Wolf (Mad Cat) OmniMech",
                 Role = "75-Ton Clan Heavy OmniMech",
-                RelativeModelPath = "Mechs/Timber Wolf/TimberWolf.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Timber Wolf/TimberWolf.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 8.210,
                 HullLengthMeters = 8.210,
@@ -2686,6 +2700,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 30,
+                    MassTons = 75,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 75-ton Timber Wolf (Mad Cat) OmniMech (16,990 tris, 30 bones, 6 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.66m H x 12.03m W x 8.21m L.",
@@ -2696,7 +2712,7 @@ public sealed class ModelRegistry
                 Id = "mwo_atlas",
                 DisplayName = "AS7-D Atlas (MWO Mesh)",
                 Role = "100-Ton Inner Sphere Assault Mech",
-                RelativeModelPath = "Mechs/Atlas MWO/AtlasMWO.tdcad",
+                RelativeModelPath = "Mechs/Assault/Atlas MWO/AtlasMWO.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 7.072,
                 HullLengthMeters = 7.072,
@@ -2711,6 +2727,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 52,
+                    MassTons = 100,
+                    WeightClass = "Assault",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 100-ton AS7-D Atlas mesh (47,920 tris, 52 bones, 2 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 19.58m H x 14.04m W x 7.07m L.",
@@ -2721,7 +2739,7 @@ public sealed class ModelRegistry
                 Id = "mwo_awesome",
                 DisplayName = "AWS-8Q Awesome",
                 Role = "80-Ton Inner Sphere Assault Mech",
-                RelativeModelPath = "Mechs/Awesome/Awesome.tdcad",
+                RelativeModelPath = "Mechs/Assault/Awesome/Awesome.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 6.099,
                 HullLengthMeters = 6.099,
@@ -2736,6 +2754,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 18,
+                    MassTons = 80,
+                    WeightClass = "Assault",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 80-ton AWS-8Q Awesome (16,544 tris, 18 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.12m H x 12.91m W x 6.10m L.",
@@ -2746,7 +2766,7 @@ public sealed class ModelRegistry
                 Id = "mwo_catapult",
                 DisplayName = "CPLT-C1 Catapult",
                 Role = "65-Ton Inner Sphere Missile Support Mech",
-                RelativeModelPath = "Mechs/Catapult/Catapult.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Catapult/Catapult.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 10.432,
                 HullLengthMeters = 10.432,
@@ -2761,6 +2781,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 12,
+                    MassTons = 65,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 65-ton CPLT-C1 Catapult (21,866 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 18.43m H x 12.57m W x 10.43m L.",
@@ -2771,7 +2793,7 @@ public sealed class ModelRegistry
                 Id = "mwo_dragon",
                 DisplayName = "DRG-1N Dragon",
                 Role = "60-Ton Inner Sphere Heavy Cavalry Mech",
-                RelativeModelPath = "Mechs/Dragon/Dragon.tdcad",
+                RelativeModelPath = "Mechs/Heavy/Dragon/Dragon.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 9.993,
                 HullLengthMeters = 9.993,
@@ -2786,6 +2808,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 12,
+                    MassTons = 60,
+                    WeightClass = "Heavy",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 60-ton DRG-1N Dragon (17,555 tris, 12 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 16.52m H x 15.82m W x 9.99m L.",
@@ -2796,7 +2820,7 @@ public sealed class ModelRegistry
                 Id = "mwo_raven",
                 DisplayName = "RVN-3L Raven",
                 Role = "35-Ton Inner Sphere Recon Light Mech",
-                RelativeModelPath = "Mechs/Raven/Raven.tdcad",
+                RelativeModelPath = "Mechs/Light/Raven/Raven.tdcad",
                 ScaleClass = ModelScaleClass.RealWorldMeters,
                 CanonicalLengthMeters = 8.737,
                 HullLengthMeters = 8.737,
@@ -2811,6 +2835,8 @@ public sealed class ModelRegistry
                     HasCustomTextures = true,
                     SourceFormat = "SourceEngine",
                     BoneCount = 10,
+                    MassTons = 35,
+                    WeightClass = "Light",
                     AnimationFeatures = ["skeletal_rig"]
                 },
                 LengthNotes = "MWO 35-ton RVN-3L Raven (15,954 tris, 10 bones, 4 PNGs) from Workshop 3095113517 at 0.0254 m/unit (1:1 meters). Stands 12.13m H x 6.77m W x 8.74m L.",
@@ -12240,7 +12266,7 @@ public sealed class ModelRegistry
                 Id = "sw_at_at",
                 DisplayName = "AT-AT Walker",
                 Role = "All Terrain Armored Transport",
-                RelativeModelPath = "Mechs/AT-AT/AT-AT.tdcad",
+                RelativeModelPath = "Mechs/Assault/AT-AT/AT-AT.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
                 CanonicalLengthMeters = 28.172,
                 HullLengthMeters = 28.172,
@@ -12249,7 +12275,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(12.161, 22.497, 28.172),
                 ForwardAxis = "+Z",
                 Status = "Imported",
-                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                Metadata = new ModelMetadata { SourceFormat = "LDraw", WeightClass = "Assault" },
                 LengthNotes = "Scaled Galactic Empire AT-AT Walker (LEGO 4489 MINI) imported with inlined submodels at 0.10133918 m/LDU to match canonical ~22.5 m AT-AT height (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 28.172 m L x 12.161 m W x 22.497 m H.",
                 Submodels = []
             },
@@ -12258,7 +12284,7 @@ public sealed class ModelRegistry
                 Id = "sw_at_st",
                 DisplayName = "AT-ST Walker",
                 Role = "All Terrain Scout Transport",
-                RelativeModelPath = "Mechs/AT-ST/AT-ST.tdcad",
+                RelativeModelPath = "Mechs/Light/AT-ST/AT-ST.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
                 CanonicalLengthMeters = 5.233,
                 HullLengthMeters = 5.233,
@@ -12267,7 +12293,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(5.368, 8.601, 5.233),
                 ForwardAxis = "+Z",
                 Status = "Imported",
-                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                Metadata = new ModelMetadata { SourceFormat = "LDraw", WeightClass = "Light" },
                 LengthNotes = "Scaled Galactic Empire AT-ST Walker (LEGO 30054 MINI) imported with inlined submodels at 0.04472954 m/LDU to match canonical ~8.6 m AT-ST height (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 5.233 m L x 5.368 m W x 8.601 m H.",
                 Submodels = []
             },
@@ -12276,7 +12302,7 @@ public sealed class ModelRegistry
                 Id = "sw_at_te",
                 DisplayName = "AT-TE Walker",
                 Role = "All Terrain Tactical Enforcer",
-                RelativeModelPath = "Mechs/AT-TE/AT-TE.tdcad",
+                RelativeModelPath = "Mechs/Heavy/AT-TE/AT-TE.tdcad",
                 ScaleClass = ModelScaleClass.MinifigAircraft,
                 CanonicalLengthMeters = 22.019,
                 HullLengthMeters = 22.019,
@@ -12285,7 +12311,7 @@ public sealed class ModelRegistry
                 CadDimensions = new ModelDimensions3D(13.581, 13.335, 22.019),
                 ForwardAxis = "+Z",
                 Status = "Imported",
-                Metadata = new ModelMetadata { SourceFormat = "LDraw" },
+                Metadata = new ModelMetadata { SourceFormat = "LDraw", WeightClass = "Heavy" },
                 LengthNotes = "Scaled Galactic Republic AT-TE Walker (LEGO 20009 BrickMaster MINI; 4495 duplicate discarded) imported with inlined submodels at 0.07073411 m/LDU to match canonical ~22.02 m AT-TE length (1:1 meters; 1.0000x relative to AS7-D Atlas & F-16 Piranha). Measures 22.019 m L x 13.581 m W x 13.335 m H.",
                 Submodels = []
             },
@@ -12420,7 +12446,8 @@ public sealed class ModelRegistry
                     "Stylized 1990s-animation 3D character mesh (21,536 tris) with smooth stylized anatomy, flat-matched cel colors, and modular swappable 2D facial expression regions " +
                     "(hoche_face_eyes, hoche_face_nose, hoche_face_mouth, plus neutral/surprised/shouting alternates) in baseline black tank-top and briefs. Stands 1.852 m tall x 1.428 m arm span x 0.368 m depth at 1:1 meters.",
                 Submodels = []
-            }
+            },
+            ..CreateBrickCommanderEntries()
         ]
     };
 

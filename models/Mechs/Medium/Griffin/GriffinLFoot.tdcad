@@ -1,0 +1,714 @@
+﻿# Imported from LDraw: GriffinLFoot.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_17 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+
+LAYER griffinlfoot
+
+# --- Sub-model / Layer: griffinlfoot (6 joined blocks, 696 detail faces) ---
+BOX ld_dark_gray POS 0 -0.15 0.1875 SIZE 1.5 0.3 3 LAYER griffinlfoot
+BOX ld_dark_gray POS 0 0.075 0.5625 SIZE 1.5 0.15 0.75 LAYER griffinlfoot
+BOX ld_color_17 POS 0 0.075 1.3125 SIZE 1.5 0.15 0.75 LAYER griffinlfoot
+BOX ld_black POS 0 0.375 0.75 SIZE 0.75 0.45 0.375 LAYER griffinlfoot
+BOX ld_black POS 0 0.675 0.5625 SIZE 0.75 0.15 0.75 LAYER griffinlfoot
+BOX ld_dark_gray POS 0.5625 0.3 0.1875 SIZE 0.375 0.3 1.5 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0 0.1875   0.45 0 0.1125   0.675 0 0.1125   0.75 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0 0.1875   0.675 0 0.1125   0.675 0 -0.4875   0.75 0 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0 -0.5625   0.675 0 -0.4875   0.075 0 -0.4875   0 0 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.5625   0.075 0 -0.4875   0.075 0 -0.2625   0 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.1875   0.075 0 -0.2625   0.45 0 -0.2625   0.375 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0 -0.1875   0.45 0 -0.2625   0.45 0 0.1125   0.375 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.075 0.075 -0.4875   0.675 0.075 -0.4875   0.45 0.075 -0.2625   0.075 0.075 -0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0.075 0.1125   0.45 0.075 -0.2625   0.675 0.075 -0.4875   0.675 0.075 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0.15 -0.1875   0.375 0.15 -0.1875   0.75 0.15 -0.5625   0 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.15 -0.1875   0.375 0.15 0.1875   0.75 0.15 0.1875   0.75 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.1875   0.375 0 -0.1875   0.375 0.15 -0.1875   0 0.15 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0 0.1875   0.375 0.15 0.1875   0.375 0.15 -0.1875   0.375 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0 0.1875   0.75 0 0.1875   0.75 0.15 0.1875   0.375 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0 -0.5625   0.75 0.15 -0.5625   0.75 0.15 0.1875   0.75 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0 -0.5625   0 0 -0.5625   0 0.15 -0.5625   0.75 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0 0.1125   0.45 0 -0.2625   0.45 0.075 -0.2625   0.45 0.075 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0 0.1125   0.45 0.075 0.1125   0.675 0.075 0.1125   0.675 0 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray 0.075 0 -0.2625   0.075 0 -0.4875   0.075 0.075 -0.4875   0.075 0.075 -0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.075 0 -0.2625   0.075 0.075 -0.2625   0.45 0.075 -0.2625   0.45 0 -0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0 -0.4875   0.675 0 0.1125   0.675 0.075 0.1125   0.675 0.075 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0 -0.4875   0.675 0.075 -0.4875   0.075 0.075 -0.4875   0.075 0 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.1875   -0.075 0 -0.2625   -0.075 0 -0.4875   0 0 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.5625   -0.075 0 -0.4875   -0.675 0 -0.4875   -0.75 0 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0 -0.5625   -0.675 0 -0.4875   -0.675 0 0.1125   -0.75 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0 0.1875   -0.675 0 0.1125   -0.45 0 0.1125   -0.375 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0 0.1875   -0.45 0 0.1125   -0.45 0 -0.2625   -0.375 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0 -0.1875   -0.45 0 -0.2625   -0.075 0 -0.2625   0 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.075 0.1125   -0.675 0.075 -0.4875   -0.45 0.075 -0.2625   -0.45 0.075 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray -0.075 0.075 -0.2625   -0.45 0.075 -0.2625   -0.675 0.075 -0.4875   -0.075 0.075 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.375 0.15 -0.1875   -0.75 0.15 -0.5625   -0.75 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 -0.1875   0 0.15 -0.1875   0 0.15 -0.5625   -0.75 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0 0.1875   -0.375 0.15 0.1875   -0.75 0.15 0.1875   -0.75 0 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0 0.1875   -0.375 0 -0.1875   -0.375 0.15 -0.1875   -0.375 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0 0 -0.1875   0 0.15 -0.1875   -0.375 0.15 -0.1875   -0.375 0 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0 -0.5625   -0.75 0.15 -0.5625   0 0.15 -0.5625   0 0 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0 -0.5625   -0.75 0 0.1875   -0.75 0.15 0.1875   -0.75 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.075 0 -0.2625   -0.45 0 -0.2625   -0.45 0.075 -0.2625   -0.075 0.075 -0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.075 0 -0.2625   -0.075 0.075 -0.2625   -0.075 0.075 -0.4875   -0.075 0 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0 0.1125   -0.675 0 0.1125   -0.675 0.075 0.1125   -0.45 0.075 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0 0.1125   -0.45 0.075 0.1125   -0.45 0.075 -0.2625   -0.45 0 -0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0 -0.4875   -0.075 0 -0.4875   -0.075 0.075 -0.4875   -0.675 0.075 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0 -0.4875   -0.675 0.075 -0.4875   -0.675 0.075 0.1125   -0.675 0 0.1125 LAYER griffinlfoot
+QUAD ld_black 0.075 0.2625 0.375   0.0693 0.2625 0.3463   0.0693 0.2819 0.3463   0.075 0.2857 0.375 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 0.3285   0.0693 0.2819 0.3463   0.0693 0.2625 0.3463 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 0.3463   0.053 0.2625 0.322   0.053 0.273 0.322   0.0574 0.2739 0.3285 LAYER griffinlfoot
+QUAD ld_black 0.053 0.2625 0.322   0.0287 0.2625 0.3057   0.0287 0.2682 0.3057   0.053 0.273 0.322 LAYER griffinlfoot
+TRI ld_black 0.0287 0.2625 0.3057   0 0.2625 0.3   0.0287 0.2682 0.3057 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.3   -0.0287 0.2625 0.3057   -0.0287 0.2682 0.3057 LAYER griffinlfoot
+QUAD ld_black -0.0287 0.2625 0.3057   -0.053 0.2625 0.322   -0.053 0.273 0.322   -0.0287 0.2682 0.3057 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 0.3463   -0.0574 0.2739 0.3285   -0.053 0.273 0.322   -0.053 0.2625 0.322 LAYER griffinlfoot
+TRI ld_black -0.0693 0.2819 0.3463   -0.0574 0.2739 0.3285   -0.0693 0.2625 0.3463 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 0.3463   -0.075 0.2625 0.375   -0.075 0.2857 0.375   -0.0693 0.2819 0.3463 LAYER griffinlfoot
+QUAD ld_black -0.075 0.2625 0.375   -0.0693 0.2625 0.4037   -0.0693 0.2819 0.4037   -0.075 0.2857 0.375 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 0.4215   -0.0693 0.2819 0.4037   -0.0693 0.2625 0.4037 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 0.4037   -0.053 0.2625 0.428   -0.053 0.273 0.428   -0.0574 0.2739 0.4215 LAYER griffinlfoot
+QUAD ld_black -0.053 0.2625 0.428   -0.0287 0.2625 0.4443   -0.0287 0.2682 0.4443   -0.053 0.273 0.428 LAYER griffinlfoot
+TRI ld_black -0.0287 0.2625 0.4443   0 0.2625 0.45   -0.0287 0.2682 0.4443 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.45   0.0287 0.2625 0.4443   0.0287 0.2682 0.4443 LAYER griffinlfoot
+QUAD ld_black 0.0287 0.2625 0.4443   0.053 0.2625 0.428   0.053 0.273 0.428   0.0287 0.2682 0.4443 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 0.4037   0.0574 0.2739 0.4215   0.053 0.273 0.428   0.053 0.2625 0.428 LAYER griffinlfoot
+TRI ld_black 0.0693 0.2819 0.4037   0.0574 0.2739 0.4215   0.0693 0.2625 0.4037 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 0.4037   0.075 0.2625 0.375   0.075 0.2857 0.375   0.0693 0.2819 0.4037 LAYER griffinlfoot
+QUAD ld_black 0.3 0.525 0.4875   0.15 0.525 0.4875   0.15 0.525 0.2625   0.3 0.525 0.2625 LAYER griffinlfoot
+QUAD ld_black 0.3 0.525 0.4875   0.3 0.525 0.2625   0.3 0.15 0.2625   0.3 0.15 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.3 0.525 0.2625   -0.15 0.525 0.2625   -0.15 0.525 0.4875   -0.3 0.525 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.3 0.525 0.2625   -0.3 0.525 0.4875   -0.3 0.15 0.4875   -0.3 0.15 0.2625 LAYER griffinlfoot
+QUAD ld_black 0.1386 0.3551 0.4875   0.1386 0.3551 0.2625   0.15 0.4125 0.2625   0.15 0.4125 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.1061 0.3064 0.4875   0.1061 0.3064 0.2625   0.1386 0.3551 0.2625   0.1386 0.3551 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.0574 0.2739 0.4875   0.0574 0.2739 0.2625   0.1061 0.3064 0.2625   0.1061 0.3064 0.4875 LAYER griffinlfoot
+QUAD ld_black 0 0.2625 0.4875   0 0.2625 0.2625   0.0574 0.2739 0.2625   0.0574 0.2739 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.0574 0.2739 0.4875   -0.0574 0.2739 0.2625   0 0.2625 0.2625   0 0.2625 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.1061 0.3064 0.4875   -0.1061 0.3064 0.2625   -0.0574 0.2739 0.2625   -0.0574 0.2739 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.1386 0.3551 0.4875   -0.1386 0.3551 0.2625   -0.1061 0.3064 0.2625   -0.1061 0.3064 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.15 0.4125 0.4875   -0.15 0.4125 0.2625   -0.1386 0.3551 0.2625   -0.1386 0.3551 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.15 0.4125 0.4875   0.15 0.4125 0.2625   0.15 0.525 0.2625   0.15 0.525 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.15 0.4125 0.2625   -0.15 0.4125 0.4875   -0.15 0.525 0.4875   -0.15 0.525 0.2625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 0.2625   0.15 0.2625 0.2625   0.15 0.4125 0.2625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 0.2625   0.15 0.2625 0.2625   0.1386 0.3551 0.2625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 0.2625   0.15 0.2625 0.2625   0.1061 0.3064 0.2625 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.2625   0.15 0.2625 0.2625   0.0574 0.2739 0.2625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 0.2625   -0.15 0.2625 0.2625   0 0.2625 0.2625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 0.2625   -0.15 0.2625 0.2625   -0.0574 0.2739 0.2625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 0.2625   -0.15 0.2625 0.2625   -0.1061 0.3064 0.2625 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 0.2625   -0.15 0.2625 0.2625   -0.1386 0.3551 0.2625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 0.4875   0.15 0.4125 0.4875   0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 0.4875   0.1386 0.3551 0.4875   0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 0.4875   0.1061 0.3064 0.4875   0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.4875   0.0574 0.2739 0.4875   0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 0.4875   0 0.2625 0.4875   -0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 0.4875   -0.0574 0.2739 0.4875   -0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 0.4875   -0.1061 0.3064 0.4875   -0.15 0.2625 0.4875 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 0.4875   -0.1386 0.3551 0.4875   -0.15 0.2625 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 0.2625   0.3 0.525 0.2625   0.15 0.525 0.2625   0.15 0.2625 0.2625 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 0.4875   0.15 0.2625 0.4875   0.15 0.525 0.4875   0.3 0.525 0.4875 LAYER griffinlfoot
+QUAD ld_black -0.15 0.2625 0.2625   -0.15 0.525 0.2625   -0.3 0.525 0.2625   -0.3 0.15 0.2625 LAYER griffinlfoot
+QUAD ld_black -0.15 0.2625 0.4875   -0.3 0.15 0.4875   -0.3 0.525 0.4875   -0.15 0.525 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 0.2625   0.15 0.2625 0.2625   -0.15 0.2625 0.2625   -0.3 0.15 0.2625 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 0.4875   -0.3 0.15 0.4875   -0.15 0.2625 0.4875   0.15 0.2625 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.1875   0.3 0.15 0.2625   -0.3 0.15 0.2625   -0.375 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.5625   -0.375 0.15 0.5625   -0.3 0.15 0.4875   0.3 0.15 0.4875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.1875   0.375 0.15 0.5625   0.3 0.15 0.4875   0.3 0.15 0.2625 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 0.1875   -0.3 0.15 0.2625   -0.3 0.15 0.4875   -0.375 0.15 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.1125 0.4125 0.525   0.1125 0.4125 0.225   0.1039 0.3694 0.225   0.1039 0.3694 0.525 LAYER griffinlfoot
+QUAD ld_black 0.1039 0.3694 0.525   0.1039 0.3694 0.225   0.0795 0.333 0.225   0.0795 0.333 0.525 LAYER griffinlfoot
+QUAD ld_black 0.0795 0.333 0.525   0.0795 0.333 0.225   0.0431 0.3086 0.225   0.0431 0.3086 0.525 LAYER griffinlfoot
+QUAD ld_black 0.0431 0.3086 0.525   0.0431 0.3086 0.225   0 0.3 0.225   0 0.3 0.525 LAYER griffinlfoot
+QUAD ld_black 0 0.3 0.525   0 0.3 0.225   -0.0431 0.3086 0.225   -0.0431 0.3086 0.525 LAYER griffinlfoot
+QUAD ld_black -0.0431 0.3086 0.525   -0.0431 0.3086 0.225   -0.0795 0.333 0.225   -0.0795 0.333 0.525 LAYER griffinlfoot
+QUAD ld_black -0.0795 0.333 0.525   -0.0795 0.333 0.225   -0.1039 0.3694 0.225   -0.1039 0.3694 0.525 LAYER griffinlfoot
+QUAD ld_black -0.1039 0.3694 0.525   -0.1039 0.3694 0.225   -0.1125 0.4125 0.225   -0.1125 0.4125 0.525 LAYER griffinlfoot
+QUAD ld_black -0.1125 0.4125 0.525   -0.1125 0.4125 0.225   -0.1039 0.4556 0.225   -0.1039 0.4556 0.525 LAYER griffinlfoot
+QUAD ld_black -0.1039 0.4556 0.525   -0.1039 0.4556 0.225   -0.0795 0.492 0.225   -0.0795 0.492 0.525 LAYER griffinlfoot
+QUAD ld_black -0.0795 0.492 0.525   -0.0795 0.492 0.225   -0.0431 0.5164 0.225   -0.0431 0.5164 0.525 LAYER griffinlfoot
+QUAD ld_black -0.0431 0.5164 0.525   -0.0431 0.5164 0.225   0 0.525 0.225   0 0.525 0.525 LAYER griffinlfoot
+QUAD ld_black 0 0.525 0.525   0 0.525 0.225   0.0431 0.5164 0.225   0.0431 0.5164 0.525 LAYER griffinlfoot
+QUAD ld_black 0.0431 0.5164 0.525   0.0431 0.5164 0.225   0.0795 0.492 0.225   0.0795 0.492 0.525 LAYER griffinlfoot
+QUAD ld_black 0.0795 0.492 0.525   0.0795 0.492 0.225   0.1039 0.4556 0.225   0.1039 0.4556 0.525 LAYER griffinlfoot
+QUAD ld_black 0.1039 0.4556 0.525   0.1039 0.4556 0.225   0.1125 0.4125 0.225   0.1125 0.4125 0.525 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 0.1875   -0.375 0.6 0.1875   -0.375 0.6 0.5625   0.375 0.6 0.5625 LAYER griffinlfoot
+QUAD ld_black -0.375 0.6 0.1875   -0.375 0.15 0.1875   -0.375 0.15 0.5625   -0.375 0.6 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 0.5625   0.375 0.15 0.5625   0.375 0.15 0.1875   0.375 0.6 0.1875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 0.1875   0.15 0.4125 0.1875   0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 0.1875   0.1386 0.3551 0.1875   0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 0.1875   0.1061 0.3064 0.1875   0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.1875   0.0574 0.2739 0.1875   0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 0.1875   0 0.2625 0.1875   -0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 0.1875   -0.0574 0.2739 0.1875   -0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 0.1875   -0.1061 0.3064 0.1875   -0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 0.1875   -0.1386 0.3551 0.1875   -0.15 0.2625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.4699 0.1875   -0.15 0.4125 0.1875   -0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.5186 0.1875   -0.1386 0.4699 0.1875   -0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.5511 0.1875   -0.1061 0.5186 0.1875   -0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0 0.5625 0.1875   -0.0574 0.5511 0.1875   -0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.5511 0.1875   0 0.5625 0.1875   0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.5186 0.1875   0.0574 0.5511 0.1875   0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.4699 0.1875   0.1061 0.5186 0.1875   0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.15 0.4125 0.1875   0.1386 0.4699 0.1875   0.15 0.5625 0.1875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 0.5625   0.15 0.2625 0.5625   0.15 0.4125 0.5625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 0.5625   0.15 0.2625 0.5625   0.1386 0.3551 0.5625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 0.5625   0.15 0.2625 0.5625   0.1061 0.3064 0.5625 LAYER griffinlfoot
+TRI ld_black 0 0.2625 0.5625   0.15 0.2625 0.5625   0.0574 0.2739 0.5625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 0.5625   -0.15 0.2625 0.5625   0 0.2625 0.5625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 0.5625   -0.15 0.2625 0.5625   -0.0574 0.2739 0.5625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 0.5625   -0.15 0.2625 0.5625   -0.1061 0.3064 0.5625 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 0.5625   -0.15 0.2625 0.5625   -0.1386 0.3551 0.5625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.4699 0.5625   -0.15 0.5625 0.5625   -0.15 0.4125 0.5625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.5186 0.5625   -0.15 0.5625 0.5625   -0.1386 0.4699 0.5625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.5511 0.5625   -0.15 0.5625 0.5625   -0.1061 0.5186 0.5625 LAYER griffinlfoot
+TRI ld_black 0 0.5625 0.5625   -0.15 0.5625 0.5625   -0.0574 0.5511 0.5625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.5511 0.5625   0.15 0.5625 0.5625   0 0.5625 0.5625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.5186 0.5625   0.15 0.5625 0.5625   0.0574 0.5511 0.5625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.4699 0.5625   0.15 0.5625 0.5625   0.1061 0.5186 0.5625 LAYER griffinlfoot
+TRI ld_black 0.15 0.4125 0.5625   0.15 0.5625 0.5625   0.1386 0.4699 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.1875   -0.375 0.15 0.1875   -0.15 0.2625 0.1875   0.15 0.2625 0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.5625   0.15 0.2625 0.5625   -0.15 0.2625 0.5625   -0.375 0.15 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 0.1875   0.15 0.5625 0.1875   -0.15 0.5625 0.1875   -0.375 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 0.5625   -0.375 0.6 0.5625   -0.15 0.5625 0.5625   0.15 0.5625 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.1875   0.15 0.2625 0.1875   0.15 0.5625 0.1875   0.375 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 0.5625   0.375 0.6 0.5625   0.15 0.5625 0.5625   0.15 0.2625 0.5625 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 0.1875   -0.375 0.6 0.1875   -0.15 0.5625 0.1875   -0.15 0.2625 0.1875 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 0.5625   -0.15 0.2625 0.5625   -0.15 0.5625 0.5625   -0.375 0.6 0.5625 LAYER griffinlfoot
+QUAD ld_black 0.075 0.2625 -0.375   0.0693 0.2625 -0.4037   0.0693 0.2819 -0.4037   0.075 0.2857 -0.375 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 -0.4215   0.0693 0.2819 -0.4037   0.0693 0.2625 -0.4037 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 -0.4037   0.053 0.2625 -0.428   0.053 0.273 -0.428   0.0574 0.2739 -0.4215 LAYER griffinlfoot
+QUAD ld_black 0.053 0.2625 -0.428   0.0287 0.2625 -0.4443   0.0287 0.2682 -0.4443   0.053 0.273 -0.428 LAYER griffinlfoot
+TRI ld_black 0.0287 0.2625 -0.4443   0 0.2625 -0.45   0.0287 0.2682 -0.4443 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.45   -0.0287 0.2625 -0.4443   -0.0287 0.2682 -0.4443 LAYER griffinlfoot
+QUAD ld_black -0.0287 0.2625 -0.4443   -0.053 0.2625 -0.428   -0.053 0.273 -0.428   -0.0287 0.2682 -0.4443 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 -0.4037   -0.0574 0.2739 -0.4215   -0.053 0.273 -0.428   -0.053 0.2625 -0.428 LAYER griffinlfoot
+TRI ld_black -0.0693 0.2819 -0.4037   -0.0574 0.2739 -0.4215   -0.0693 0.2625 -0.4037 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 -0.4037   -0.075 0.2625 -0.375   -0.075 0.2857 -0.375   -0.0693 0.2819 -0.4037 LAYER griffinlfoot
+QUAD ld_black -0.075 0.2625 -0.375   -0.0693 0.2625 -0.3463   -0.0693 0.2819 -0.3463   -0.075 0.2857 -0.375 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 -0.3285   -0.0693 0.2819 -0.3463   -0.0693 0.2625 -0.3463 LAYER griffinlfoot
+QUAD ld_black -0.0693 0.2625 -0.3463   -0.053 0.2625 -0.322   -0.053 0.273 -0.322   -0.0574 0.2739 -0.3285 LAYER griffinlfoot
+QUAD ld_black -0.053 0.2625 -0.322   -0.0287 0.2625 -0.3057   -0.0287 0.2682 -0.3057   -0.053 0.273 -0.322 LAYER griffinlfoot
+TRI ld_black -0.0287 0.2625 -0.3057   0 0.2625 -0.3   -0.0287 0.2682 -0.3057 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.3   0.0287 0.2625 -0.3057   0.0287 0.2682 -0.3057 LAYER griffinlfoot
+QUAD ld_black 0.0287 0.2625 -0.3057   0.053 0.2625 -0.322   0.053 0.273 -0.322   0.0287 0.2682 -0.3057 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 -0.3463   0.0574 0.2739 -0.3285   0.053 0.273 -0.322   0.053 0.2625 -0.322 LAYER griffinlfoot
+TRI ld_black 0.0693 0.2819 -0.3463   0.0574 0.2739 -0.3285   0.0693 0.2625 -0.3463 LAYER griffinlfoot
+QUAD ld_black 0.0693 0.2625 -0.3463   0.075 0.2625 -0.375   0.075 0.2857 -0.375   0.0693 0.2819 -0.3463 LAYER griffinlfoot
+QUAD ld_black 0.3 0.525 -0.2625   0.15 0.525 -0.2625   0.15 0.525 -0.4875   0.3 0.525 -0.4875 LAYER griffinlfoot
+QUAD ld_black 0.3 0.525 -0.2625   0.3 0.525 -0.4875   0.3 0.15 -0.4875   0.3 0.15 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.3 0.525 -0.4875   -0.15 0.525 -0.4875   -0.15 0.525 -0.2625   -0.3 0.525 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.3 0.525 -0.4875   -0.3 0.525 -0.2625   -0.3 0.15 -0.2625   -0.3 0.15 -0.4875 LAYER griffinlfoot
+QUAD ld_black 0.1386 0.3551 -0.2625   0.1386 0.3551 -0.4875   0.15 0.4125 -0.4875   0.15 0.4125 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.1061 0.3064 -0.2625   0.1061 0.3064 -0.4875   0.1386 0.3551 -0.4875   0.1386 0.3551 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.0574 0.2739 -0.2625   0.0574 0.2739 -0.4875   0.1061 0.3064 -0.4875   0.1061 0.3064 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0 0.2625 -0.2625   0 0.2625 -0.4875   0.0574 0.2739 -0.4875   0.0574 0.2739 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.0574 0.2739 -0.2625   -0.0574 0.2739 -0.4875   0 0.2625 -0.4875   0 0.2625 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.1061 0.3064 -0.2625   -0.1061 0.3064 -0.4875   -0.0574 0.2739 -0.4875   -0.0574 0.2739 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.1386 0.3551 -0.2625   -0.1386 0.3551 -0.4875   -0.1061 0.3064 -0.4875   -0.1061 0.3064 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.15 0.4125 -0.2625   -0.15 0.4125 -0.4875   -0.1386 0.3551 -0.4875   -0.1386 0.3551 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.15 0.4125 -0.2625   0.15 0.4125 -0.4875   0.15 0.525 -0.4875   0.15 0.525 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.15 0.4125 -0.4875   -0.15 0.4125 -0.2625   -0.15 0.525 -0.2625   -0.15 0.525 -0.4875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 -0.4875   0.15 0.2625 -0.4875   0.15 0.4125 -0.4875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 -0.4875   0.15 0.2625 -0.4875   0.1386 0.3551 -0.4875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 -0.4875   0.15 0.2625 -0.4875   0.1061 0.3064 -0.4875 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.4875   0.15 0.2625 -0.4875   0.0574 0.2739 -0.4875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 -0.4875   -0.15 0.2625 -0.4875   0 0.2625 -0.4875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 -0.4875   -0.15 0.2625 -0.4875   -0.0574 0.2739 -0.4875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 -0.4875   -0.15 0.2625 -0.4875   -0.1061 0.3064 -0.4875 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 -0.4875   -0.15 0.2625 -0.4875   -0.1386 0.3551 -0.4875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 -0.2625   0.15 0.4125 -0.2625   0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 -0.2625   0.1386 0.3551 -0.2625   0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 -0.2625   0.1061 0.3064 -0.2625   0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.2625   0.0574 0.2739 -0.2625   0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 -0.2625   0 0.2625 -0.2625   -0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 -0.2625   -0.0574 0.2739 -0.2625   -0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 -0.2625   -0.1061 0.3064 -0.2625   -0.15 0.2625 -0.2625 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 -0.2625   -0.1386 0.3551 -0.2625   -0.15 0.2625 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 -0.4875   0.3 0.525 -0.4875   0.15 0.525 -0.4875   0.15 0.2625 -0.4875 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 -0.2625   0.15 0.2625 -0.2625   0.15 0.525 -0.2625   0.3 0.525 -0.2625 LAYER griffinlfoot
+QUAD ld_black -0.15 0.2625 -0.4875   -0.15 0.525 -0.4875   -0.3 0.525 -0.4875   -0.3 0.15 -0.4875 LAYER griffinlfoot
+QUAD ld_black -0.15 0.2625 -0.2625   -0.3 0.15 -0.2625   -0.3 0.525 -0.2625   -0.15 0.525 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 -0.4875   0.15 0.2625 -0.4875   -0.15 0.2625 -0.4875   -0.3 0.15 -0.4875 LAYER griffinlfoot
+QUAD ld_black 0.3 0.15 -0.2625   -0.3 0.15 -0.2625   -0.15 0.2625 -0.2625   0.15 0.2625 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.5625   0.3 0.15 -0.4875   -0.3 0.15 -0.4875   -0.375 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.1875   -0.375 0.15 -0.1875   -0.3 0.15 -0.2625   0.3 0.15 -0.2625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.5625   0.375 0.15 -0.1875   0.3 0.15 -0.2625   0.3 0.15 -0.4875 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 -0.5625   -0.3 0.15 -0.4875   -0.3 0.15 -0.2625   -0.375 0.15 -0.1875 LAYER griffinlfoot
+QUAD ld_black 0.1125 0.4125 -0.225   0.1125 0.4125 -0.525   0.1039 0.3694 -0.525   0.1039 0.3694 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.1039 0.3694 -0.225   0.1039 0.3694 -0.525   0.0795 0.333 -0.525   0.0795 0.333 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.0795 0.333 -0.225   0.0795 0.333 -0.525   0.0431 0.3086 -0.525   0.0431 0.3086 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.0431 0.3086 -0.225   0.0431 0.3086 -0.525   0 0.3 -0.525   0 0.3 -0.225 LAYER griffinlfoot
+QUAD ld_black 0 0.3 -0.225   0 0.3 -0.525   -0.0431 0.3086 -0.525   -0.0431 0.3086 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.0431 0.3086 -0.225   -0.0431 0.3086 -0.525   -0.0795 0.333 -0.525   -0.0795 0.333 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.0795 0.333 -0.225   -0.0795 0.333 -0.525   -0.1039 0.3694 -0.525   -0.1039 0.3694 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.1039 0.3694 -0.225   -0.1039 0.3694 -0.525   -0.1125 0.4125 -0.525   -0.1125 0.4125 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.1125 0.4125 -0.225   -0.1125 0.4125 -0.525   -0.1039 0.4556 -0.525   -0.1039 0.4556 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.1039 0.4556 -0.225   -0.1039 0.4556 -0.525   -0.0795 0.492 -0.525   -0.0795 0.492 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.0795 0.492 -0.225   -0.0795 0.492 -0.525   -0.0431 0.5164 -0.525   -0.0431 0.5164 -0.225 LAYER griffinlfoot
+QUAD ld_black -0.0431 0.5164 -0.225   -0.0431 0.5164 -0.525   0 0.525 -0.525   0 0.525 -0.225 LAYER griffinlfoot
+QUAD ld_black 0 0.525 -0.225   0 0.525 -0.525   0.0431 0.5164 -0.525   0.0431 0.5164 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.0431 0.5164 -0.225   0.0431 0.5164 -0.525   0.0795 0.492 -0.525   0.0795 0.492 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.0795 0.492 -0.225   0.0795 0.492 -0.525   0.1039 0.4556 -0.525   0.1039 0.4556 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.1039 0.4556 -0.225   0.1039 0.4556 -0.525   0.1125 0.4125 -0.525   0.1125 0.4125 -0.225 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 -0.5625   -0.375 0.6 -0.5625   -0.375 0.6 -0.1875   0.375 0.6 -0.1875 LAYER griffinlfoot
+QUAD ld_black -0.375 0.6 -0.5625   -0.375 0.15 -0.5625   -0.375 0.15 -0.1875   -0.375 0.6 -0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 -0.1875   0.375 0.15 -0.1875   0.375 0.15 -0.5625   0.375 0.6 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 -0.5625   0.15 0.4125 -0.5625   0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 -0.5625   0.1386 0.3551 -0.5625   0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 -0.5625   0.1061 0.3064 -0.5625   0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.5625   0.0574 0.2739 -0.5625   0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 -0.5625   0 0.2625 -0.5625   -0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 -0.5625   -0.0574 0.2739 -0.5625   -0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 -0.5625   -0.1061 0.3064 -0.5625   -0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 -0.5625   -0.1386 0.3551 -0.5625   -0.15 0.2625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.1386 0.4699 -0.5625   -0.15 0.4125 -0.5625   -0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.1061 0.5186 -0.5625   -0.1386 0.4699 -0.5625   -0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black -0.0574 0.5511 -0.5625   -0.1061 0.5186 -0.5625   -0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0 0.5625 -0.5625   -0.0574 0.5511 -0.5625   -0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.0574 0.5511 -0.5625   0 0.5625 -0.5625   0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.1061 0.5186 -0.5625   0.0574 0.5511 -0.5625   0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.4699 -0.5625   0.1061 0.5186 -0.5625   0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.15 0.4125 -0.5625   0.1386 0.4699 -0.5625   0.15 0.5625 -0.5625 LAYER griffinlfoot
+TRI ld_black 0.1386 0.3551 -0.1875   0.15 0.2625 -0.1875   0.15 0.4125 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.3064 -0.1875   0.15 0.2625 -0.1875   0.1386 0.3551 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.2739 -0.1875   0.15 0.2625 -0.1875   0.1061 0.3064 -0.1875 LAYER griffinlfoot
+TRI ld_black 0 0.2625 -0.1875   0.15 0.2625 -0.1875   0.0574 0.2739 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.2739 -0.1875   -0.15 0.2625 -0.1875   0 0.2625 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.3064 -0.1875   -0.15 0.2625 -0.1875   -0.0574 0.2739 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.3551 -0.1875   -0.15 0.2625 -0.1875   -0.1061 0.3064 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.15 0.4125 -0.1875   -0.15 0.2625 -0.1875   -0.1386 0.3551 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.1386 0.4699 -0.1875   -0.15 0.5625 -0.1875   -0.15 0.4125 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.1061 0.5186 -0.1875   -0.15 0.5625 -0.1875   -0.1386 0.4699 -0.1875 LAYER griffinlfoot
+TRI ld_black -0.0574 0.5511 -0.1875   -0.15 0.5625 -0.1875   -0.1061 0.5186 -0.1875 LAYER griffinlfoot
+TRI ld_black 0 0.5625 -0.1875   -0.15 0.5625 -0.1875   -0.0574 0.5511 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.0574 0.5511 -0.1875   0.15 0.5625 -0.1875   0 0.5625 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.1061 0.5186 -0.1875   0.15 0.5625 -0.1875   0.0574 0.5511 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.1386 0.4699 -0.1875   0.15 0.5625 -0.1875   0.1061 0.5186 -0.1875 LAYER griffinlfoot
+TRI ld_black 0.15 0.4125 -0.1875   0.15 0.5625 -0.1875   0.1386 0.4699 -0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.5625   -0.375 0.15 -0.5625   -0.15 0.2625 -0.5625   0.15 0.2625 -0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.1875   0.15 0.2625 -0.1875   -0.15 0.2625 -0.1875   -0.375 0.15 -0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 -0.5625   0.15 0.5625 -0.5625   -0.15 0.5625 -0.5625   -0.375 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.6 -0.1875   -0.375 0.6 -0.1875   -0.15 0.5625 -0.1875   0.15 0.5625 -0.1875 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.5625   0.15 0.2625 -0.5625   0.15 0.5625 -0.5625   0.375 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_black 0.375 0.15 -0.1875   0.375 0.6 -0.1875   0.15 0.5625 -0.1875   0.15 0.2625 -0.1875 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 -0.5625   -0.375 0.6 -0.5625   -0.15 0.5625 -0.5625   -0.15 0.2625 -0.5625 LAYER griffinlfoot
+QUAD ld_black -0.375 0.15 -0.1875   -0.15 0.2625 -0.1875   -0.15 0.5625 -0.1875   -0.375 0.6 -0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 0.1125   -0.675 0.225 -0.4875   -0.45 0.225 -0.4875   -0.45 0.225 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 0.1125   -0.675 0.15 0.1125   -0.675 0.15 -0.4875   -0.675 0.225 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0.225 0.1125   -0.45 0.15 0.1125   -0.675 0.15 0.1125   -0.675 0.225 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0.225 -0.4875   -0.45 0.15 -0.4875   -0.45 0.15 0.1125   -0.45 0.225 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 -0.4875   -0.675 0.15 -0.4875   -0.45 0.15 -0.4875   -0.45 0.225 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 -0.5625   -0.675 0.15 -0.4875   -0.675 0.15 0.1125   -0.75 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.1875   -0.675 0.15 0.1125   -0.45 0.15 0.1125   -0.375 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.45 0.15 0.1125   -0.45 0.15 -0.4875   -0.375 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 -0.5625   -0.45 0.15 -0.4875   -0.675 0.15 -0.4875   -0.75 0.15 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.3 -0.5625   -0.675 0.3 -0.5625   -0.675 0.3 0.1875   -0.375 0.3 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.6 -0.5625   -0.75 0.6 -0.5625   -0.75 0.6 0.1875   -0.675 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.375 0.15 -0.5625   -0.375 0.3 -0.5625   -0.375 0.3 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 -0.5625   -0.75 0.15 -0.5625   -0.675 0.3 -0.5625   -0.375 0.3 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.3 0.1875   -0.675 0.3 -0.5625   -0.675 0.6 -0.5625   -0.675 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.3 -0.5625   -0.75 0.15 -0.5625   -0.75 0.6 -0.5625   -0.675 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 -0.5625   -0.75 0.15 0.1875   -0.75 0.6 0.1875   -0.75 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 0.8625   -0.675 0.225 0.2625   -0.45 0.225 0.2625   -0.45 0.225 0.8625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 0.8625   -0.675 0.15 0.8625   -0.675 0.15 0.2625   -0.675 0.225 0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0.225 0.8625   -0.45 0.15 0.8625   -0.675 0.15 0.8625   -0.675 0.225 0.8625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.45 0.225 0.2625   -0.45 0.15 0.2625   -0.45 0.15 0.8625   -0.45 0.225 0.8625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.225 0.2625   -0.675 0.15 0.2625   -0.45 0.15 0.2625   -0.45 0.225 0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.1875   -0.675 0.15 0.2625   -0.675 0.15 0.8625   -0.75 0.15 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.9375   -0.675 0.15 0.8625   -0.45 0.15 0.8625   -0.375 0.15 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.9375   -0.45 0.15 0.8625   -0.45 0.15 0.2625   -0.375 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.1875   -0.45 0.15 0.2625   -0.675 0.15 0.2625   -0.75 0.15 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.3 0.1875   -0.675 0.3 0.1875   -0.675 0.3 0.9375   -0.375 0.3 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.6 0.1875   -0.75 0.6 0.1875   -0.75 0.6 0.9375   -0.675 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.9375   -0.375 0.15 0.9375   -0.375 0.3 0.9375   -0.675 0.3 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.375 0.15 0.9375   -0.375 0.15 0.1875   -0.375 0.3 0.1875   -0.375 0.3 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.9375   -0.675 0.3 0.9375   -0.675 0.6 0.9375   -0.75 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.675 0.3 0.9375   -0.675 0.3 0.1875   -0.675 0.6 0.1875   -0.675 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray -0.75 0.15 0.1875   -0.75 0.15 0.9375   -0.75 0.6 0.9375   -0.75 0.6 0.1875 LAYER griffinlfoot
+TRI ld_color_17 0.4181 0.4211 1.4164   0.4181 0.4125 1.4164   0.375 0.4125 1.425 LAYER griffinlfoot
+QUAD ld_color_17 0.4181 0.4211 1.4164   0.4545 0.4455 1.392   0.4545 0.4125 1.392   0.4181 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 0.4545 0.4455 1.392   0.4789 0.4819 1.3556   0.4789 0.4125 1.3556   0.4545 0.4125 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0.4789 0.4819 1.3556   0.4875 0.525 1.3125   0.4875 0.4125 1.3125   0.4789 0.4125 1.3556 LAYER griffinlfoot
+TRI ld_color_17 0.3319 0.4211 1.4164   0.375 0.4125 1.425   0.3319 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 0.3319 0.4211 1.4164   0.3319 0.4125 1.4164   0.2955 0.4125 1.392   0.2955 0.4455 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0.2955 0.4455 1.392   0.2955 0.4125 1.392   0.2711 0.4125 1.3556   0.2711 0.4819 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 0.2711 0.4819 1.3556   0.2711 0.4125 1.3556   0.2625 0.4125 1.3125   0.2625 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.4789 0.225 1.2694   0.4875 0.225 1.3125   0.4875 0.525 1.3125   0.4789 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 0.4545 0.225 1.233   0.4789 0.225 1.2694   0.4789 0.525 1.2694   0.4545 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 0.4181 0.225 1.2086   0.4545 0.225 1.233   0.4545 0.525 1.233   0.4181 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.225 1.2   0.4181 0.225 1.2086   0.4181 0.525 1.2086   0.375 0.525 1.2 LAYER griffinlfoot
+QUAD ld_color_17 0.3319 0.225 1.2086   0.375 0.225 1.2   0.375 0.525 1.2   0.3319 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 0.2955 0.225 1.233   0.3319 0.225 1.2086   0.3319 0.525 1.2086   0.2955 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 0.2711 0.225 1.2694   0.2955 0.225 1.233   0.2955 0.525 1.233   0.2711 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 0.2625 0.225 1.3125   0.2711 0.225 1.2694   0.2711 0.525 1.2694   0.2625 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.4789 0.225 1.3556   0.4789 0.4125 1.3556   0.4875 0.4125 1.3125   0.4875 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.4545 0.225 1.392   0.4545 0.4125 1.392   0.4789 0.4125 1.3556   0.4789 0.225 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 0.4181 0.225 1.4164   0.4181 0.4125 1.4164   0.4545 0.4125 1.392   0.4545 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.225 1.425   0.375 0.4125 1.425   0.4181 0.4125 1.4164   0.4181 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 0.3319 0.225 1.4164   0.3319 0.4125 1.4164   0.375 0.4125 1.425   0.375 0.225 1.425 LAYER griffinlfoot
+QUAD ld_color_17 0.2955 0.225 1.392   0.2955 0.4125 1.392   0.3319 0.4125 1.4164   0.3319 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 0.2711 0.225 1.3556   0.2711 0.4125 1.3556   0.2955 0.4125 1.392   0.2955 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0.2625 0.225 1.3125   0.2625 0.4125 1.3125   0.2711 0.4125 1.3556   0.2711 0.225 1.3556 LAYER griffinlfoot
+TRI ld_color_17 0.4324 0.3864 1.4511   0.375 0.375 1.4625   0.4324 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0.4324 0.3864 1.4511   0.4324 0.375 1.4511   0.4811 0.375 1.4186   0.4811 0.4189 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.4811 0.4189 1.4186   0.4811 0.375 1.4186   0.5136 0.375 1.3699   0.5136 0.4676 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.5136 0.4676 1.3699   0.5136 0.375 1.3699   0.525 0.375 1.3125   0.525 0.525 1.3125 LAYER griffinlfoot
+TRI ld_color_17 0.3176 0.3864 1.4511   0.3176 0.375 1.4511   0.375 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 0.3176 0.3864 1.4511   0.2689 0.4189 1.4186   0.2689 0.375 1.4186   0.3176 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0.2689 0.4189 1.4186   0.2364 0.4676 1.3699   0.2364 0.375 1.3699   0.2689 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.2364 0.4676 1.3699   0.225 0.525 1.3125   0.225 0.375 1.3125   0.2364 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.5136 0.225 1.2551   0.5136 0.525 1.2551   0.525 0.525 1.3125   0.525 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.4811 0.225 1.2064   0.4811 0.525 1.2064   0.5136 0.525 1.2551   0.5136 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 0.4324 0.225 1.1739   0.4324 0.525 1.1739   0.4811 0.525 1.2064   0.4811 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.225 1.1625   0.375 0.525 1.1625   0.4324 0.525 1.1739   0.4324 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 0.3176 0.225 1.1739   0.3176 0.525 1.1739   0.375 0.525 1.1625   0.375 0.225 1.1625 LAYER griffinlfoot
+QUAD ld_color_17 0.2689 0.225 1.2064   0.2689 0.525 1.2064   0.3176 0.525 1.1739   0.3176 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 0.2364 0.225 1.2551   0.2364 0.525 1.2551   0.2689 0.525 1.2064   0.2689 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 0.225 0.225 1.3125   0.225 0.525 1.3125   0.2364 0.525 1.2551   0.2364 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 0.5136 0.225 1.3699   0.525 0.225 1.3125   0.525 0.375 1.3125   0.5136 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.4811 0.225 1.4186   0.5136 0.225 1.3699   0.5136 0.375 1.3699   0.4811 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.4324 0.225 1.4511   0.4811 0.225 1.4186   0.4811 0.375 1.4186   0.4324 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.225 1.4625   0.4324 0.225 1.4511   0.4324 0.375 1.4511   0.375 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 0.3176 0.225 1.4511   0.375 0.225 1.4625   0.375 0.375 1.4625   0.3176 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0.2689 0.225 1.4186   0.3176 0.225 1.4511   0.3176 0.375 1.4511   0.2689 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.2364 0.225 1.3699   0.2689 0.225 1.4186   0.2689 0.375 1.4186   0.2364 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.225 0.225 1.3125   0.2364 0.225 1.3699   0.2364 0.375 1.3699   0.225 0.375 1.3125 LAYER griffinlfoot
+TRI ld_color_17 -0.3319 0.4211 1.4164   -0.3319 0.4125 1.4164   -0.375 0.4125 1.425 LAYER griffinlfoot
+QUAD ld_color_17 -0.3319 0.4211 1.4164   -0.2955 0.4455 1.392   -0.2955 0.4125 1.392   -0.3319 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.2955 0.4455 1.392   -0.2711 0.4819 1.3556   -0.2711 0.4125 1.3556   -0.2955 0.4125 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.2711 0.4819 1.3556   -0.2625 0.525 1.3125   -0.2625 0.4125 1.3125   -0.2711 0.4125 1.3556 LAYER griffinlfoot
+TRI ld_color_17 -0.4181 0.4211 1.4164   -0.375 0.4125 1.425   -0.4181 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.4181 0.4211 1.4164   -0.4181 0.4125 1.4164   -0.4545 0.4125 1.392   -0.4545 0.4455 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.4545 0.4455 1.392   -0.4545 0.4125 1.392   -0.4789 0.4125 1.3556   -0.4789 0.4819 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 -0.4789 0.4819 1.3556   -0.4789 0.4125 1.3556   -0.4875 0.4125 1.3125   -0.4875 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.2711 0.225 1.2694   -0.2625 0.225 1.3125   -0.2625 0.525 1.3125   -0.2711 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 -0.2955 0.225 1.233   -0.2711 0.225 1.2694   -0.2711 0.525 1.2694   -0.2955 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 -0.3319 0.225 1.2086   -0.2955 0.225 1.233   -0.2955 0.525 1.233   -0.3319 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.225 1.2   -0.3319 0.225 1.2086   -0.3319 0.525 1.2086   -0.375 0.525 1.2 LAYER griffinlfoot
+QUAD ld_color_17 -0.4181 0.225 1.2086   -0.375 0.225 1.2   -0.375 0.525 1.2   -0.4181 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 -0.4545 0.225 1.233   -0.4181 0.225 1.2086   -0.4181 0.525 1.2086   -0.4545 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 -0.4789 0.225 1.2694   -0.4545 0.225 1.233   -0.4545 0.525 1.233   -0.4789 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 -0.4875 0.225 1.3125   -0.4789 0.225 1.2694   -0.4789 0.525 1.2694   -0.4875 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.2711 0.225 1.3556   -0.2711 0.4125 1.3556   -0.2625 0.4125 1.3125   -0.2625 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.2955 0.225 1.392   -0.2955 0.4125 1.392   -0.2711 0.4125 1.3556   -0.2711 0.225 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 -0.3319 0.225 1.4164   -0.3319 0.4125 1.4164   -0.2955 0.4125 1.392   -0.2955 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.225 1.425   -0.375 0.4125 1.425   -0.3319 0.4125 1.4164   -0.3319 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.4181 0.225 1.4164   -0.4181 0.4125 1.4164   -0.375 0.4125 1.425   -0.375 0.225 1.425 LAYER griffinlfoot
+QUAD ld_color_17 -0.4545 0.225 1.392   -0.4545 0.4125 1.392   -0.4181 0.4125 1.4164   -0.4181 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.4789 0.225 1.3556   -0.4789 0.4125 1.3556   -0.4545 0.4125 1.392   -0.4545 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.4875 0.225 1.3125   -0.4875 0.4125 1.3125   -0.4789 0.4125 1.3556   -0.4789 0.225 1.3556 LAYER griffinlfoot
+TRI ld_color_17 -0.3176 0.3864 1.4511   -0.375 0.375 1.4625   -0.3176 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.3176 0.3864 1.4511   -0.3176 0.375 1.4511   -0.2689 0.375 1.4186   -0.2689 0.4189 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.2689 0.4189 1.4186   -0.2689 0.375 1.4186   -0.2364 0.375 1.3699   -0.2364 0.4676 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 -0.2364 0.4676 1.3699   -0.2364 0.375 1.3699   -0.225 0.375 1.3125   -0.225 0.525 1.3125 LAYER griffinlfoot
+TRI ld_color_17 -0.4324 0.3864 1.4511   -0.4324 0.375 1.4511   -0.375 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 -0.4324 0.3864 1.4511   -0.4811 0.4189 1.4186   -0.4811 0.375 1.4186   -0.4324 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.4811 0.4189 1.4186   -0.5136 0.4676 1.3699   -0.5136 0.375 1.3699   -0.4811 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.5136 0.4676 1.3699   -0.525 0.525 1.3125   -0.525 0.375 1.3125   -0.5136 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 -0.2364 0.225 1.2551   -0.2364 0.525 1.2551   -0.225 0.525 1.3125   -0.225 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.2689 0.225 1.2064   -0.2689 0.525 1.2064   -0.2364 0.525 1.2551   -0.2364 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 -0.3176 0.225 1.1739   -0.3176 0.525 1.1739   -0.2689 0.525 1.2064   -0.2689 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.225 1.1625   -0.375 0.525 1.1625   -0.3176 0.525 1.1739   -0.3176 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 -0.4324 0.225 1.1739   -0.4324 0.525 1.1739   -0.375 0.525 1.1625   -0.375 0.225 1.1625 LAYER griffinlfoot
+QUAD ld_color_17 -0.4811 0.225 1.2064   -0.4811 0.525 1.2064   -0.4324 0.525 1.1739   -0.4324 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 -0.5136 0.225 1.2551   -0.5136 0.525 1.2551   -0.4811 0.525 1.2064   -0.4811 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 -0.525 0.225 1.3125   -0.525 0.525 1.3125   -0.5136 0.525 1.2551   -0.5136 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 -0.2364 0.225 1.3699   -0.225 0.225 1.3125   -0.225 0.375 1.3125   -0.2364 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 -0.2689 0.225 1.4186   -0.2364 0.225 1.3699   -0.2364 0.375 1.3699   -0.2689 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.3176 0.225 1.4511   -0.2689 0.225 1.4186   -0.2689 0.375 1.4186   -0.3176 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.225 1.4625   -0.3176 0.225 1.4511   -0.3176 0.375 1.4511   -0.375 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 -0.4324 0.225 1.4511   -0.375 0.225 1.4625   -0.375 0.375 1.4625   -0.4324 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.4811 0.225 1.4186   -0.4324 0.225 1.4511   -0.4324 0.375 1.4511   -0.4811 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.5136 0.225 1.3699   -0.4811 0.225 1.4186   -0.4811 0.375 1.4186   -0.5136 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 -0.525 0.225 1.3125   -0.5136 0.225 1.3699   -0.5136 0.375 1.3699   -0.525 0.375 1.3125 LAYER griffinlfoot
+TRI ld_color_17 0.0431 0.4211 1.4164   0.0431 0.4125 1.4164   0 0.4125 1.425 LAYER griffinlfoot
+QUAD ld_color_17 0.0431 0.4211 1.4164   0.0795 0.4455 1.392   0.0795 0.4125 1.392   0.0431 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 0.0795 0.4455 1.392   0.1039 0.4819 1.3556   0.1039 0.4125 1.3556   0.0795 0.4125 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0.1039 0.4819 1.3556   0.1125 0.525 1.3125   0.1125 0.4125 1.3125   0.1039 0.4125 1.3556 LAYER griffinlfoot
+TRI ld_color_17 -0.0431 0.4211 1.4164   0 0.4125 1.425   -0.0431 0.4125 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.0431 0.4211 1.4164   -0.0431 0.4125 1.4164   -0.0795 0.4125 1.392   -0.0795 0.4455 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.0795 0.4455 1.392   -0.0795 0.4125 1.392   -0.1039 0.4125 1.3556   -0.1039 0.4819 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 -0.1039 0.4819 1.3556   -0.1039 0.4125 1.3556   -0.1125 0.4125 1.3125   -0.1125 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.1039 0.225 1.2694   0.1125 0.225 1.3125   0.1125 0.525 1.3125   0.1039 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 0.0795 0.225 1.233   0.1039 0.225 1.2694   0.1039 0.525 1.2694   0.0795 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 0.0431 0.225 1.2086   0.0795 0.225 1.233   0.0795 0.525 1.233   0.0431 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 0 0.225 1.2   0.0431 0.225 1.2086   0.0431 0.525 1.2086   0 0.525 1.2 LAYER griffinlfoot
+QUAD ld_color_17 -0.0431 0.225 1.2086   0 0.225 1.2   0 0.525 1.2   -0.0431 0.525 1.2086 LAYER griffinlfoot
+QUAD ld_color_17 -0.0795 0.225 1.233   -0.0431 0.225 1.2086   -0.0431 0.525 1.2086   -0.0795 0.525 1.233 LAYER griffinlfoot
+QUAD ld_color_17 -0.1039 0.225 1.2694   -0.0795 0.225 1.233   -0.0795 0.525 1.233   -0.1039 0.525 1.2694 LAYER griffinlfoot
+QUAD ld_color_17 -0.1125 0.225 1.3125   -0.1039 0.225 1.2694   -0.1039 0.525 1.2694   -0.1125 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.1039 0.225 1.3556   0.1039 0.4125 1.3556   0.1125 0.4125 1.3125   0.1125 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.0795 0.225 1.392   0.0795 0.4125 1.392   0.1039 0.4125 1.3556   0.1039 0.225 1.3556 LAYER griffinlfoot
+QUAD ld_color_17 0.0431 0.225 1.4164   0.0431 0.4125 1.4164   0.0795 0.4125 1.392   0.0795 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 0 0.225 1.425   0 0.4125 1.425   0.0431 0.4125 1.4164   0.0431 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.0431 0.225 1.4164   -0.0431 0.4125 1.4164   0 0.4125 1.425   0 0.225 1.425 LAYER griffinlfoot
+QUAD ld_color_17 -0.0795 0.225 1.392   -0.0795 0.4125 1.392   -0.0431 0.4125 1.4164   -0.0431 0.225 1.4164 LAYER griffinlfoot
+QUAD ld_color_17 -0.1039 0.225 1.3556   -0.1039 0.4125 1.3556   -0.0795 0.4125 1.392   -0.0795 0.225 1.392 LAYER griffinlfoot
+QUAD ld_color_17 -0.1125 0.225 1.3125   -0.1125 0.4125 1.3125   -0.1039 0.4125 1.3556   -0.1039 0.225 1.3556 LAYER griffinlfoot
+TRI ld_color_17 0.0574 0.3864 1.4511   0 0.375 1.4625   0.0574 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0.0574 0.3864 1.4511   0.0574 0.375 1.4511   0.1061 0.375 1.4186   0.1061 0.4189 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.1061 0.4189 1.4186   0.1061 0.375 1.4186   0.1386 0.375 1.3699   0.1386 0.4676 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.1386 0.4676 1.3699   0.1386 0.375 1.3699   0.15 0.375 1.3125   0.15 0.525 1.3125 LAYER griffinlfoot
+TRI ld_color_17 -0.0574 0.3864 1.4511   -0.0574 0.375 1.4511   0 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 -0.0574 0.3864 1.4511   -0.1061 0.4189 1.4186   -0.1061 0.375 1.4186   -0.0574 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.1061 0.4189 1.4186   -0.1386 0.4676 1.3699   -0.1386 0.375 1.3699   -0.1061 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.1386 0.4676 1.3699   -0.15 0.525 1.3125   -0.15 0.375 1.3125   -0.1386 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.1386 0.225 1.2551   0.1386 0.525 1.2551   0.15 0.525 1.3125   0.15 0.225 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.1061 0.225 1.2064   0.1061 0.525 1.2064   0.1386 0.525 1.2551   0.1386 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 0.0574 0.225 1.1739   0.0574 0.525 1.1739   0.1061 0.525 1.2064   0.1061 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 0 0.225 1.1625   0 0.525 1.1625   0.0574 0.525 1.1739   0.0574 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 -0.0574 0.225 1.1739   -0.0574 0.525 1.1739   0 0.525 1.1625   0 0.225 1.1625 LAYER griffinlfoot
+QUAD ld_color_17 -0.1061 0.225 1.2064   -0.1061 0.525 1.2064   -0.0574 0.525 1.1739   -0.0574 0.225 1.1739 LAYER griffinlfoot
+QUAD ld_color_17 -0.1386 0.225 1.2551   -0.1386 0.525 1.2551   -0.1061 0.525 1.2064   -0.1061 0.225 1.2064 LAYER griffinlfoot
+QUAD ld_color_17 -0.15 0.225 1.3125   -0.15 0.525 1.3125   -0.1386 0.525 1.2551   -0.1386 0.225 1.2551 LAYER griffinlfoot
+QUAD ld_color_17 0.1386 0.225 1.3699   0.15 0.225 1.3125   0.15 0.375 1.3125   0.1386 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 0.1061 0.225 1.4186   0.1386 0.225 1.3699   0.1386 0.375 1.3699   0.1061 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 0.0574 0.225 1.4511   0.1061 0.225 1.4186   0.1061 0.375 1.4186   0.0574 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 0 0.225 1.4625   0.0574 0.225 1.4511   0.0574 0.375 1.4511   0 0.375 1.4625 LAYER griffinlfoot
+QUAD ld_color_17 -0.0574 0.225 1.4511   0 0.225 1.4625   0 0.375 1.4625   -0.0574 0.375 1.4511 LAYER griffinlfoot
+QUAD ld_color_17 -0.1061 0.225 1.4186   -0.0574 0.225 1.4511   -0.0574 0.375 1.4511   -0.1061 0.375 1.4186 LAYER griffinlfoot
+QUAD ld_color_17 -0.1386 0.225 1.3699   -0.1061 0.225 1.4186   -0.1061 0.375 1.4186   -0.1386 0.375 1.3699 LAYER griffinlfoot
+QUAD ld_color_17 -0.15 0.225 1.3125   -0.1386 0.225 1.3699   -0.1386 0.375 1.3699   -0.15 0.375 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.15 0.9375   0.675 0.15 1.0125   -0.675 0.15 1.0125   -0.75 0.15 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.15 0.9375   -0.675 0.15 1.0125   -0.675 0.15 1.6125   -0.75 0.15 1.6875 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.15 1.6875   -0.675 0.15 1.6125   0.675 0.15 1.6125   0.75 0.15 1.6875 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.15 1.6875   0.675 0.15 1.6125   0.675 0.15 1.0125   0.75 0.15 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.525 1.0125   0.675 0.525 1.3125   -0.675 0.525 1.3125   -0.675 0.525 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.6 0.9375   -0.75 0.6 0.9375   -0.75 0.6 1.3125   0.75 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.15 0.9375   -0.75 0.15 0.9375   -0.75 0.6 0.9375   0.75 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.15 1.0125   0.675 0.525 1.0125   -0.675 0.525 1.0125   -0.675 0.15 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.15 1.6125   -0.675 0.15 1.6125   -0.675 0.225 1.6125   0.675 0.225 1.6125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.15 1.6875   0.75 0.225 1.6875   -0.75 0.225 1.6875   -0.75 0.15 1.6875 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.15 0.9375   0.75 0.6 0.9375   0.75 0.225 1.6875   0.75 0.15 1.6875 LAYER griffinlfoot
+TRI ld_color_17 0.75 0.6 0.9375   0.75 0.6 1.3125   0.75 0.225 1.6875 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.15 1.0125   0.675 0.15 1.6125   0.675 0.225 1.6125   0.675 0.525 1.0125 LAYER griffinlfoot
+TRI ld_color_17 0.675 0.525 1.0125   0.675 0.225 1.6125   0.675 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0.15 1.0125   -0.675 0.525 1.0125   -0.675 0.225 1.6125   -0.675 0.15 1.6125 LAYER griffinlfoot
+TRI ld_color_17 -0.675 0.525 1.0125   -0.675 0.525 1.3125   -0.675 0.225 1.6125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.15 0.9375   -0.75 0.15 1.6875   -0.75 0.225 1.6875   -0.75 0.6 0.9375 LAYER griffinlfoot
+TRI ld_color_17 -0.75 0.6 0.9375   -0.75 0.225 1.6875   -0.75 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.225 1.6125   -0.675 0.225 1.6125   -0.675 0.525 1.3125   0.675 0.525 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.225 1.6875   0.75 0.6 1.3125   -0.75 0.6 1.3125   -0.75 0.225 1.6875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 0.2625   0.675 0.525 0.8625   0.45 0.525 0.8625   0.45 0.525 0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 0.2625   0.675 0.45 0.2625   0.675 0.45 0.8625   0.675 0.525 0.8625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0.525 0.2625   0.45 0.45 0.2625   0.675 0.45 0.2625   0.675 0.525 0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0.525 0.8625   0.45 0.45 0.8625   0.45 0.45 0.2625   0.45 0.525 0.2625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 0.8625   0.675 0.45 0.8625   0.45 0.45 0.8625   0.45 0.525 0.8625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 0.9375   0.675 0.45 0.8625   0.675 0.45 0.2625   0.75 0.45 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 0.1875   0.675 0.45 0.2625   0.45 0.45 0.2625   0.375 0.45 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 0.1875   0.45 0.45 0.2625   0.45 0.45 0.8625   0.375 0.45 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 0.9375   0.45 0.45 0.8625   0.675 0.45 0.8625   0.75 0.45 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.6 0.9375   0.675 0.6 0.9375   0.675 0.6 0.1875   0.375 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.9 0.9375   0.75 0.9 0.9375   0.75 0.9 0.1875   0.675 0.9 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 0.1875   0.375 0.45 0.9375   0.375 0.6 0.9375   0.375 0.6 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 0.9375   0.75 0.45 0.9375   0.675 0.6 0.9375   0.375 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.6 0.1875   0.675 0.6 0.9375   0.675 0.9 0.9375   0.675 0.9 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.6 0.9375   0.75 0.45 0.9375   0.75 0.9 0.9375   0.675 0.9 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 0.9375   0.75 0.45 0.1875   0.75 0.9 0.1875   0.75 0.9 0.9375 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 -0.4875   0.675 0.525 0.1125   0.45 0.525 0.1125   0.45 0.525 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 -0.4875   0.675 0.45 -0.4875   0.675 0.45 0.1125   0.675 0.525 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0.525 -0.4875   0.45 0.45 -0.4875   0.675 0.45 -0.4875   0.675 0.525 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.45 0.525 0.1125   0.45 0.45 0.1125   0.45 0.45 -0.4875   0.45 0.525 -0.4875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.525 0.1125   0.675 0.45 0.1125   0.45 0.45 0.1125   0.45 0.525 0.1125 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 0.1875   0.675 0.45 0.1125   0.675 0.45 -0.4875   0.75 0.45 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 -0.5625   0.675 0.45 -0.4875   0.45 0.45 -0.4875   0.375 0.45 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 -0.5625   0.45 0.45 -0.4875   0.45 0.45 0.1125   0.375 0.45 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 0.1875   0.45 0.45 0.1125   0.675 0.45 0.1125   0.75 0.45 0.1875 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.6 0.1875   0.675 0.6 0.1875   0.675 0.6 -0.5625   0.375 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.9 0.1875   0.75 0.9 0.1875   0.75 0.9 -0.5625   0.675 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 -0.5625   0.375 0.45 -0.5625   0.375 0.6 -0.5625   0.675 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.375 0.45 -0.5625   0.375 0.45 0.1875   0.375 0.6 0.1875   0.375 0.6 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 -0.5625   0.675 0.6 -0.5625   0.675 0.9 -0.5625   0.75 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.675 0.6 -0.5625   0.675 0.6 0.1875   0.675 0.9 0.1875   0.675 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_dark_gray 0.75 0.45 0.1875   0.75 0.45 -0.5625   0.75 0.9 -0.5625   0.75 0.9 0.1875 LAYER griffinlfoot
+TRI ld_color_17 -0.4443 0.9057 1.1537   -0.45 0.9 1.125   -0.4443 0.9 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 -0.4443 0.9057 1.1537   -0.4443 0.9 1.1537   -0.428 0.9 1.178   -0.428 0.922 1.178 LAYER griffinlfoot
+QUAD ld_color_17 -0.428 0.922 1.178   -0.428 0.9 1.178   -0.4037 0.9 1.1943   -0.4037 0.9463 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 -0.4037 0.9463 1.1943   -0.4037 0.9 1.1943   -0.375 0.9 1.2   -0.375 0.975 1.2 LAYER griffinlfoot
+TRI ld_color_17 -0.4443 0.9057 1.0963   -0.4443 0.9 1.0963   -0.45 0.9 1.125 LAYER griffinlfoot
+QUAD ld_color_17 -0.4443 0.9057 1.0963   -0.428 0.922 1.072   -0.428 0.9 1.072   -0.4443 0.9 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 -0.428 0.922 1.072   -0.4037 0.9463 1.0557   -0.4037 0.9 1.0557   -0.428 0.9 1.072 LAYER griffinlfoot
+QUAD ld_color_17 -0.4037 0.9463 1.0557   -0.375 0.975 1.05   -0.375 0.9 1.05   -0.4037 0.9 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 -0.3463 0.675 1.1943   -0.3463 0.975 1.1943   -0.375 0.975 1.2   -0.375 0.675 1.2 LAYER griffinlfoot
+QUAD ld_color_17 -0.322 0.675 1.178   -0.322 0.975 1.178   -0.3463 0.975 1.1943   -0.3463 0.675 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 -0.3057 0.675 1.1537   -0.3057 0.975 1.1537   -0.322 0.975 1.178   -0.322 0.675 1.178 LAYER griffinlfoot
+QUAD ld_color_17 -0.3 0.675 1.125   -0.3 0.975 1.125   -0.3057 0.975 1.1537   -0.3057 0.675 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 -0.3057 0.675 1.0963   -0.3057 0.975 1.0963   -0.3 0.975 1.125   -0.3 0.675 1.125 LAYER griffinlfoot
+QUAD ld_color_17 -0.322 0.675 1.072   -0.322 0.975 1.072   -0.3057 0.975 1.0963   -0.3057 0.675 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 -0.3463 0.675 1.0557   -0.3463 0.975 1.0557   -0.322 0.975 1.072   -0.322 0.675 1.072 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.675 1.05   -0.375 0.975 1.05   -0.3463 0.975 1.0557   -0.3463 0.675 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 -0.4037 0.675 1.1943   -0.375 0.675 1.2   -0.375 0.9 1.2   -0.4037 0.9 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 -0.428 0.675 1.178   -0.4037 0.675 1.1943   -0.4037 0.9 1.1943   -0.428 0.9 1.178 LAYER griffinlfoot
+QUAD ld_color_17 -0.4443 0.675 1.1537   -0.428 0.675 1.178   -0.428 0.9 1.178   -0.4443 0.9 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 -0.45 0.675 1.125   -0.4443 0.675 1.1537   -0.4443 0.9 1.1537   -0.45 0.9 1.125 LAYER griffinlfoot
+QUAD ld_color_17 -0.4443 0.675 1.0963   -0.45 0.675 1.125   -0.45 0.9 1.125   -0.4443 0.9 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 -0.428 0.675 1.072   -0.4443 0.675 1.0963   -0.4443 0.9 1.0963   -0.428 0.9 1.072 LAYER griffinlfoot
+QUAD ld_color_17 -0.4037 0.675 1.0557   -0.428 0.675 1.072   -0.428 0.9 1.072   -0.4037 0.9 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.675 1.05   -0.4037 0.675 1.0557   -0.4037 0.9 1.0557   -0.375 0.9 1.05 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 1.3125   -0.075 0.6 1.2375   -0.075 0.6 1.0125   0 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 0.9375   -0.075 0.6 1.0125   -0.675 0.6 1.0125   -0.75 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.6 0.9375   -0.675 0.6 1.0125   -0.675 0.6 1.2375   -0.75 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.6 1.3125   -0.675 0.6 1.2375   -0.075 0.6 1.2375   0 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0.975 1.2375   -0.375 0.975 1.2375   -0.375 0.975 1.0125   -0.075 0.975 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 1.05 1.3125   0 1.05 1.3125   0 1.05 0.9375   -0.375 1.05 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0.6 1.2375   -0.075 0.975 1.2375   -0.075 0.975 1.0125   -0.075 0.6 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0.675 1.2375   -0.675 0.6 1.2375   -0.675 0.6 1.0125   -0.675 0.675 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.6 1.3125   -0.75 0.675 1.3125   -0.75 0.675 0.9375   -0.75 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 1.3125   0 1.05 1.3125   -0.75 0.675 1.3125   -0.75 0.6 1.3125 LAYER griffinlfoot
+TRI ld_color_17 0 1.05 1.3125   -0.375 1.05 1.3125   -0.75 0.675 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0.675 1.2375   -0.075 0.975 1.2375   -0.075 0.6 1.2375   -0.675 0.6 1.2375 LAYER griffinlfoot
+TRI ld_color_17 -0.675 0.675 1.2375   -0.375 0.975 1.2375   -0.075 0.975 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0.6 1.0125   -0.075 0.975 1.0125   -0.675 0.675 1.0125   -0.675 0.6 1.0125 LAYER griffinlfoot
+TRI ld_color_17 -0.075 0.975 1.0125   -0.375 0.975 1.0125   -0.675 0.675 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.675 0.9375   0 1.05 0.9375   0 0.6 0.9375   -0.75 0.6 0.9375 LAYER griffinlfoot
+TRI ld_color_17 -0.75 0.675 0.9375   -0.375 1.05 0.9375   0 1.05 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 0.975 1.0125   -0.375 0.975 1.2375   -0.675 0.675 1.2375   -0.675 0.675 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.675 1.3125   -0.375 1.05 1.3125   -0.375 1.05 0.9375   -0.75 0.675 0.9375 LAYER griffinlfoot
+TRI ld_color_17 0.4443 0.9057 1.0963   0.45 0.9 1.125   0.4443 0.9 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 0.4443 0.9057 1.0963   0.4443 0.9 1.0963   0.428 0.9 1.072   0.428 0.922 1.072 LAYER griffinlfoot
+QUAD ld_color_17 0.428 0.922 1.072   0.428 0.9 1.072   0.4037 0.9 1.0557   0.4037 0.9463 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 0.4037 0.9463 1.0557   0.4037 0.9 1.0557   0.375 0.9 1.05   0.375 0.975 1.05 LAYER griffinlfoot
+TRI ld_color_17 0.4443 0.9057 1.1537   0.4443 0.9 1.1537   0.45 0.9 1.125 LAYER griffinlfoot
+QUAD ld_color_17 0.4443 0.9057 1.1537   0.428 0.922 1.178   0.428 0.9 1.178   0.4443 0.9 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 0.428 0.922 1.178   0.4037 0.9463 1.1943   0.4037 0.9 1.1943   0.428 0.9 1.178 LAYER griffinlfoot
+QUAD ld_color_17 0.4037 0.9463 1.1943   0.375 0.975 1.2   0.375 0.9 1.2   0.4037 0.9 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 0.3463 0.675 1.0557   0.3463 0.975 1.0557   0.375 0.975 1.05   0.375 0.675 1.05 LAYER griffinlfoot
+QUAD ld_color_17 0.322 0.675 1.072   0.322 0.975 1.072   0.3463 0.975 1.0557   0.3463 0.675 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 0.3057 0.675 1.0963   0.3057 0.975 1.0963   0.322 0.975 1.072   0.322 0.675 1.072 LAYER griffinlfoot
+QUAD ld_color_17 0.3 0.675 1.125   0.3 0.975 1.125   0.3057 0.975 1.0963   0.3057 0.675 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 0.3057 0.675 1.1537   0.3057 0.975 1.1537   0.3 0.975 1.125   0.3 0.675 1.125 LAYER griffinlfoot
+QUAD ld_color_17 0.322 0.675 1.178   0.322 0.975 1.178   0.3057 0.975 1.1537   0.3057 0.675 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 0.3463 0.675 1.1943   0.3463 0.975 1.1943   0.322 0.975 1.178   0.322 0.675 1.178 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.675 1.2   0.375 0.975 1.2   0.3463 0.975 1.1943   0.3463 0.675 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 0.4037 0.675 1.0557   0.375 0.675 1.05   0.375 0.9 1.05   0.4037 0.9 1.0557 LAYER griffinlfoot
+QUAD ld_color_17 0.428 0.675 1.072   0.4037 0.675 1.0557   0.4037 0.9 1.0557   0.428 0.9 1.072 LAYER griffinlfoot
+QUAD ld_color_17 0.4443 0.675 1.0963   0.428 0.675 1.072   0.428 0.9 1.072   0.4443 0.9 1.0963 LAYER griffinlfoot
+QUAD ld_color_17 0.45 0.675 1.125   0.4443 0.675 1.0963   0.4443 0.9 1.0963   0.45 0.9 1.125 LAYER griffinlfoot
+QUAD ld_color_17 0.4443 0.675 1.1537   0.45 0.675 1.125   0.45 0.9 1.125   0.4443 0.9 1.1537 LAYER griffinlfoot
+QUAD ld_color_17 0.428 0.675 1.178   0.4443 0.675 1.1537   0.4443 0.9 1.1537   0.428 0.9 1.178 LAYER griffinlfoot
+QUAD ld_color_17 0.4037 0.675 1.1943   0.428 0.675 1.178   0.428 0.9 1.178   0.4037 0.9 1.1943 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.675 1.2   0.4037 0.675 1.1943   0.4037 0.9 1.1943   0.375 0.9 1.2 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 0.9375   0.075 0.6 1.0125   0.075 0.6 1.2375   0 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 1.3125   0.075 0.6 1.2375   0.675 0.6 1.2375   0.75 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.6 1.3125   0.675 0.6 1.2375   0.675 0.6 1.0125   0.75 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.6 0.9375   0.675 0.6 1.0125   0.075 0.6 1.0125   0 0.6 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0.975 1.0125   0.375 0.975 1.0125   0.375 0.975 1.2375   0.075 0.975 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.375 1.05 0.9375   0 1.05 0.9375   0 1.05 1.3125   0.375 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0.6 1.0125   0.075 0.975 1.0125   0.075 0.975 1.2375   0.075 0.6 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.675 1.0125   0.675 0.6 1.0125   0.675 0.6 1.2375   0.675 0.675 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.6 0.9375   0.75 0.675 0.9375   0.75 0.675 1.3125   0.75 0.6 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0.6 0.9375   0 1.05 0.9375   0.75 0.675 0.9375   0.75 0.6 0.9375 LAYER griffinlfoot
+TRI ld_color_17 0 1.05 0.9375   0.375 1.05 0.9375   0.75 0.675 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.675 1.0125   0.075 0.975 1.0125   0.075 0.6 1.0125   0.675 0.6 1.0125 LAYER griffinlfoot
+TRI ld_color_17 0.675 0.675 1.0125   0.375 0.975 1.0125   0.075 0.975 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0.6 1.2375   0.075 0.975 1.2375   0.675 0.675 1.2375   0.675 0.6 1.2375 LAYER griffinlfoot
+TRI ld_color_17 0.075 0.975 1.2375   0.375 0.975 1.2375   0.675 0.675 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.675 1.3125   0 1.05 1.3125   0 0.6 1.3125   0.75 0.6 1.3125 LAYER griffinlfoot
+TRI ld_color_17 0.75 0.675 1.3125   0.375 1.05 1.3125   0 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.375 0.975 1.2375   0.375 0.975 1.0125   0.675 0.675 1.0125   0.675 0.675 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.675 0.9375   0.375 1.05 0.9375   0.375 1.05 1.3125   0.75 0.675 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -0.5625   0.075 0 -0.6375   0.675 0 -0.6375   0.75 0 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0 -0.5625   0.675 0 -0.6375   0.675 0 -1.2375   0.75 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0 -1.3125   0.675 0 -1.2375   0.075 0 -1.2375   0 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -1.3125   0.075 0 -1.2375   0.075 0 -0.6375   0 0 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0.825 -0.6375   0.075 0.825 -0.9   0.675 0.825 -0.9   0.675 0.825 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0.9 -0.5625   0.75 0.9 -0.9375   0 0.9 -0.9375   0 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0 -0.6375   0.075 0.825 -0.6375   0.675 0.825 -0.6375   0.675 0 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0 -1.2375   0.675 0.075 -1.2375   0.075 0.075 -1.2375   0.075 0 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -1.3125   0 0.075 -1.3125   0.75 0.075 -1.3125   0.75 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.075 0 -1.2375   0.075 0.075 -1.2375   0.075 0.825 -0.6375   0.075 0 -0.6375 LAYER griffinlfoot
+TRI ld_color_17 0.075 0.075 -1.2375   0.075 0.825 -0.9   0.075 0.825 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0 -0.6375   0.675 0.825 -0.6375   0.675 0.075 -1.2375   0.675 0 -1.2375 LAYER griffinlfoot
+TRI ld_color_17 0.675 0.825 -0.6375   0.675 0.825 -0.9   0.675 0.075 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.75 0 -1.3125   0.75 0.075 -1.3125   0.75 0.9 -0.5625   0.75 0 -0.5625 LAYER griffinlfoot
+TRI ld_color_17 0.75 0.075 -1.3125   0.75 0.9 -0.9375   0.75 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0.675 0.075 -1.2375   0.675 0.825 -0.9   0.075 0.825 -0.9   0.075 0.075 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0 0.075 -1.3125   0 0.9 -0.9375   0.75 0.9 -0.9375   0.75 0.075 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -0.5625   0.75 0 -0.5625   0.75 0.9 -0.5625   0 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0 -0.5625   -0.675 0 -0.6375   -0.075 0 -0.6375   0 0 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -0.5625   -0.075 0 -0.6375   -0.075 0 -1.2375   0 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0 0 -1.3125   -0.075 0 -1.2375   -0.675 0 -1.2375   -0.75 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0 -1.3125   -0.675 0 -1.2375   -0.675 0 -0.6375   -0.75 0 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0.825 -0.6375   -0.675 0.825 -0.9   -0.075 0.825 -0.9   -0.075 0.825 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 0 0.9 -0.5625   0 0.9 -0.9375   -0.75 0.9 -0.9375   -0.75 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0 -0.6375   -0.675 0.825 -0.6375   -0.075 0.825 -0.6375   -0.075 0 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0 -1.2375   -0.075 0.075 -1.2375   -0.675 0.075 -1.2375   -0.675 0 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0 -1.3125   -0.75 0.075 -1.3125   0 0.075 -1.3125   0 0 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0 -0.5625   -0.75 0.9 -0.5625   -0.75 0.075 -1.3125   -0.75 0 -1.3125 LAYER griffinlfoot
+TRI ld_color_17 -0.75 0.9 -0.5625   -0.75 0.9 -0.9375   -0.75 0.075 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.675 0 -1.2375   -0.675 0.075 -1.2375   -0.675 0.825 -0.6375   -0.675 0 -0.6375 LAYER griffinlfoot
+TRI ld_color_17 -0.675 0.075 -1.2375   -0.675 0.825 -0.9   -0.675 0.825 -0.6375 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0 -0.6375   -0.075 0.825 -0.6375   -0.075 0.075 -1.2375   -0.075 0 -1.2375 LAYER griffinlfoot
+TRI ld_color_17 -0.075 0.825 -0.6375   -0.075 0.825 -0.9   -0.075 0.075 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 0.075 -1.2375   -0.075 0.825 -0.9   -0.675 0.825 -0.9   -0.675 0.075 -1.2375 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0.075 -1.3125   -0.75 0.9 -0.9375   0 0.9 -0.9375   0 0.075 -1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.75 0 -0.5625   0 0 -0.5625   0 0.9 -0.5625   -0.75 0.9 -0.5625 LAYER griffinlfoot
+QUAD ld_color_17 0.375 1.05 0.9375   0.3 1.05 1.0125   -0.3 1.05 1.0125   -0.375 1.05 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 1.05 0.9375   -0.3 1.05 1.0125   -0.3 1.05 1.2375   -0.375 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 1.05 1.3125   -0.3 1.05 1.2375   0.3 1.05 1.2375   0.375 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.375 1.05 1.3125   0.3 1.05 1.2375   0.3 1.05 1.0125   0.375 1.05 0.9375 LAYER griffinlfoot
+TRI ld_color_17 0.375 1.125 0.9375   -0.375 1.125 0.9375   0 1.5 0.9375 LAYER griffinlfoot
+TRI ld_color_17 0.375 1.125 1.3125   0 1.5 0.9375   -0.375 1.125 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.3 1.125 1.2375   -0.3 1.125 1.2375   -0.075 1.35 1.0125   0.075 1.35 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 0.3 1.125 1.0125   0.075 1.35 1.0125   -0.075 1.35 1.0125   -0.3 1.125 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 1.125 0.9375   0.375 1.125 0.9375   0.375 1.05 0.9375   -0.375 1.05 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.375 1.125 1.3125   -0.375 1.125 0.9375   -0.375 1.05 0.9375   -0.375 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.375 1.125 1.3125   -0.375 1.125 1.3125   -0.375 1.05 1.3125   0.375 1.05 1.3125 LAYER griffinlfoot
+QUAD ld_color_17 0.375 1.125 0.9375   0.375 1.125 1.3125   0.375 1.05 1.3125   0.375 1.05 0.9375 LAYER griffinlfoot
+TRI ld_color_17 0.375 1.125 0.9375   0 1.5 0.9375   0.375 1.125 1.3125 LAYER griffinlfoot
+TRI ld_color_17 -0.375 1.125 0.9375   -0.375 1.125 1.3125   0 1.5 0.9375 LAYER griffinlfoot
+QUAD ld_color_17 -0.3 1.125 1.0125   -0.3 1.05 1.0125   0.3 1.05 1.0125   0.3 1.125 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.3 1.125 1.2375   -0.3 1.05 1.2375   -0.3 1.05 1.0125   -0.3 1.125 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 0.3 1.125 1.2375   0.3 1.05 1.2375   -0.3 1.05 1.2375   -0.3 1.125 1.2375 LAYER griffinlfoot
+QUAD ld_color_17 0.3 1.125 1.0125   0.3 1.05 1.0125   0.3 1.05 1.2375   0.3 1.125 1.2375 LAYER griffinlfoot
+TRI ld_color_17 0.3 1.125 1.0125   0.3 1.125 1.2375   0.075 1.35 1.0125 LAYER griffinlfoot
+TRI ld_color_17 -0.3 1.125 1.0125   -0.075 1.35 1.0125   -0.3 1.125 1.2375 LAYER griffinlfoot
+TRI ld_color_17 0.0576 1.2115 1.151   0.0469 1.2094 1.1531   0.0576 1.2094 1.151 LAYER griffinlfoot
+QUAD ld_color_17 0.0576 1.2115 1.151   0.0576 1.2094 1.151   0.0668 1.2094 1.1449   0.0668 1.2176 1.1449 LAYER griffinlfoot
+QUAD ld_color_17 0.0668 1.2176 1.1449   0.0668 1.2094 1.1449   0.0729 1.2094 1.1358   0.0729 1.2267 1.1358 LAYER griffinlfoot
+QUAD ld_color_17 0.0729 1.2267 1.1358   0.0729 1.2094 1.1358   0.075 1.2094 1.125   0.075 1.2375 1.125 LAYER griffinlfoot
+QUAD ld_color_17 0.075 1.2375 1.125   0.075 1.2094 1.125   0.0729 1.2094 1.1142   0.0729 1.2483 1.1142 LAYER griffinlfoot
+QUAD ld_color_17 0.0729 1.2483 1.1142   0.0729 1.2094 1.1142   0.0668 1.2094 1.1051   0.0668 1.2574 1.1051 LAYER griffinlfoot
+QUAD ld_color_17 0.0668 1.2574 1.1051   0.0668 1.2094 1.1051   0.0576 1.2094 1.099   0.0576 1.2635 1.099 LAYER griffinlfoot
+QUAD ld_color_17 0.0576 1.2635 1.099   0.0576 1.2094 1.099   0.0469 1.2094 1.0969   0.0469 1.2656 1.0969 LAYER griffinlfoot
+TRI ld_color_17 -0.0576 1.2115 1.151   -0.0576 1.2094 1.151   -0.0469 1.2094 1.1531 LAYER griffinlfoot
+QUAD ld_color_17 -0.0576 1.2115 1.151   -0.0668 1.2176 1.1449   -0.0668 1.2094 1.1449   -0.0576 1.2094 1.151 LAYER griffinlfoot
+QUAD ld_color_17 -0.0668 1.2176 1.1449   -0.0729 1.2267 1.1358   -0.0729 1.2094 1.1358   -0.0668 1.2094 1.1449 LAYER griffinlfoot
+QUAD ld_color_17 -0.0729 1.2267 1.1358   -0.075 1.2375 1.125   -0.075 1.2094 1.125   -0.0729 1.2094 1.1358 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 1.2375 1.125   -0.0729 1.2483 1.1142   -0.0729 1.2094 1.1142   -0.075 1.2094 1.125 LAYER griffinlfoot
+QUAD ld_color_17 -0.0729 1.2483 1.1142   -0.0668 1.2574 1.1051   -0.0668 1.2094 1.1051   -0.0729 1.2094 1.1142 LAYER griffinlfoot
+QUAD ld_color_17 -0.0668 1.2574 1.1051   -0.0576 1.2635 1.099   -0.0576 1.2094 1.099   -0.0668 1.2094 1.1051 LAYER griffinlfoot
+QUAD ld_color_17 -0.0576 1.2635 1.099   -0.0469 1.2656 1.0969   -0.0469 1.2094 1.0969   -0.0576 1.2094 1.099 LAYER griffinlfoot
+QUAD ld_color_17 -0.0576 1.2094 1.151   -0.0576 1.05 1.151   -0.0469 1.05 1.1531   -0.0469 1.2094 1.1531 LAYER griffinlfoot
+QUAD ld_color_17 -0.0668 1.2094 1.1449   -0.0668 1.05 1.1449   -0.0576 1.05 1.151   -0.0576 1.2094 1.151 LAYER griffinlfoot
+QUAD ld_color_17 -0.0729 1.2094 1.1358   -0.0729 1.05 1.1358   -0.0668 1.05 1.1449   -0.0668 1.2094 1.1449 LAYER griffinlfoot
+QUAD ld_color_17 -0.075 1.2094 1.125   -0.075 1.05 1.125   -0.0729 1.05 1.1358   -0.0729 1.2094 1.1358 LAYER griffinlfoot
+QUAD ld_color_17 -0.0729 1.2094 1.1142   -0.0729 1.05 1.1142   -0.075 1.05 1.125   -0.075 1.2094 1.125 LAYER griffinlfoot
+QUAD ld_color_17 -0.0668 1.2094 1.1051   -0.0668 1.05 1.1051   -0.0729 1.05 1.1142   -0.0729 1.2094 1.1142 LAYER griffinlfoot
+QUAD ld_color_17 -0.0576 1.2094 1.099   -0.0576 1.05 1.099   -0.0668 1.05 1.1051   -0.0668 1.2094 1.1051 LAYER griffinlfoot
+QUAD ld_color_17 -0.0469 1.2094 1.0969   -0.0469 1.05 1.0969   -0.0576 1.05 1.099   -0.0576 1.2094 1.099 LAYER griffinlfoot
+QUAD ld_color_17 -0.0576 1.05 1.151   -0.0576 1.05 1.099   -0.0469 1.05 1.0969   -0.0469 1.05 1.1531 LAYER griffinlfoot
+QUAD ld_color_17 -0.0668 1.05 1.1449   -0.0668 1.05 1.1051   -0.0576 1.05 1.099   -0.0576 1.05 1.151 LAYER griffinlfoot
+QUAD ld_color_17 -0.0729 1.05 1.1358   -0.0729 1.05 1.1142   -0.0668 1.05 1.1051   -0.0668 1.05 1.1449 LAYER griffinlfoot
+TRI ld_color_17 -0.075 1.05 1.125   -0.0729 1.05 1.1142   -0.0729 1.05 1.1358 LAYER griffinlfoot
+QUAD ld_color_17 0.0576 1.2094 1.099   0.0576 1.05 1.099   0.0469 1.05 1.0969   0.0469 1.2094 1.0969 LAYER griffinlfoot
+QUAD ld_color_17 0.0668 1.2094 1.1051   0.0668 1.05 1.1051   0.0576 1.05 1.099   0.0576 1.2094 1.099 LAYER griffinlfoot
+QUAD ld_color_17 0.0729 1.2094 1.1142   0.0729 1.05 1.1142   0.0668 1.05 1.1051   0.0668 1.2094 1.1051 LAYER griffinlfoot
+QUAD ld_color_17 0.075 1.2094 1.125   0.075 1.05 1.125   0.0729 1.05 1.1142   0.0729 1.2094 1.1142 LAYER griffinlfoot
+QUAD ld_color_17 0.0729 1.2094 1.1358   0.0729 1.05 1.1358   0.075 1.05 1.125   0.075 1.2094 1.125 LAYER griffinlfoot
+QUAD ld_color_17 0.0668 1.2094 1.1449   0.0668 1.05 1.1449   0.0729 1.05 1.1358   0.0729 1.2094 1.1358 LAYER griffinlfoot
+QUAD ld_color_17 0.0576 1.2094 1.151   0.0576 1.05 1.151   0.0668 1.05 1.1449   0.0668 1.2094 1.1449 LAYER griffinlfoot
+QUAD ld_color_17 0.0469 1.2094 1.1531   0.0469 1.05 1.1531   0.0576 1.05 1.151   0.0576 1.2094 1.151 LAYER griffinlfoot
+QUAD ld_color_17 0.0576 1.05 1.099   0.0576 1.05 1.151   0.0469 1.05 1.1531   0.0469 1.05 1.0969 LAYER griffinlfoot
+QUAD ld_color_17 0.0668 1.05 1.1051   0.0668 1.05 1.1449   0.0576 1.05 1.151   0.0576 1.05 1.099 LAYER griffinlfoot
+QUAD ld_color_17 0.0729 1.05 1.1142   0.0729 1.05 1.1358   0.0668 1.05 1.1449   0.0668 1.05 1.1051 LAYER griffinlfoot
+TRI ld_color_17 0.075 1.05 1.125   0.0729 1.05 1.1358   0.0729 1.05 1.1142 LAYER griffinlfoot
+QUAD ld_color_17 0.0188 1.1438 1.2188   -0.0188 1.1438 1.2188   -0.0188 1.1438 1.0125   0.0188 1.1438 1.0125 LAYER griffinlfoot
+TRI ld_color_17 0.0188 1.35 1.0125   0.0188 1.1438 1.2188   0.0188 1.1438 1.0125 LAYER griffinlfoot
+TRI ld_color_17 -0.0188 1.1438 1.2188   -0.0188 1.35 1.0125   -0.0188 1.1438 1.0125 LAYER griffinlfoot
+QUAD ld_color_17 -0.0469 1.05 1.0969   0.0469 1.05 1.0969   0.0469 1.05 1.1531   -0.0469 1.05 1.1531 LAYER griffinlfoot
+QUAD ld_color_17 0.0469 1.2656 1.0969   0.0469 1.05 1.0969   -0.0469 1.05 1.0969   -0.0469 1.2656 1.0969 LAYER griffinlfoot
+QUAD ld_color_17 -0.0469 1.05 1.1531   0.0469 1.05 1.1531   0.0469 1.2094 1.1531   -0.0469 1.2094 1.1531 LAYER griffinlfoot
+

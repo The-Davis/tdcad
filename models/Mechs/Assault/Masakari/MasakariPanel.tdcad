@@ -1,0 +1,976 @@
+﻿# Imported from LDraw: MasakariPanel.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_blue COLOR #1E5AA8 ROUGH 0.44 METAL 0.58
+MAT ld_color_28 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER masakaripanel
+
+# --- Sub-model / Layer: masakaripanel (5 joined blocks, 958 detail faces) ---
+BOX ld_light_gray POS 0 -0.075 0 SIZE 2.25 0.15 1.5 LAYER masakaripanel
+BOX ld_dark_gray POS 0 0.075 -0.5625 SIZE 2.25 0.15 0.375 LAYER masakaripanel
+BOX ld_light_gray POS -0.75 0.075 0.5625 SIZE 0.75 0.15 0.375 LAYER masakaripanel
+BOX ld_dark_gray POS 0 0.075 0.5625 SIZE 0.75 0.15 0.375 LAYER masakaripanel
+BOX ld_light_gray POS 0.75 0.075 0.5625 SIZE 0.75 0.15 0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 -0.375   -1.125 -0.15 -0.375   -0.75 -0.15 -0.375   -0.75 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 0.375   -1.125 -0.15 0.375   -1.125 -0.15 -0.375   -1.125 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.3 -0.375   -0.75 -0.15 -0.375   -0.75 -0.15 0.375   -0.75 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 -0.3   -0.825 -0.225 0.3   -1.05 -0.225 0.3   -1.05 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 -0.3   -0.825 -0.3 -0.3   -0.825 -0.3 0.3   -0.825 -0.225 0.3 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.225 -0.3   -1.05 -0.3 -0.3   -0.825 -0.3 -0.3   -0.825 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.225 0.3   -1.05 -0.3 0.3   -1.05 -0.3 -0.3   -1.05 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 0.3   -0.825 -0.3 0.3   -1.05 -0.3 0.3   -1.05 -0.225 0.3 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.3 0.375   -0.825 -0.3 0.3   -0.825 -0.3 -0.3   -0.75 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.3 -0.375   -0.825 -0.3 -0.3   -1.05 -0.3 -0.3   -1.125 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 -0.375   -1.05 -0.3 -0.3   -1.05 -0.3 0.3   -1.125 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 0.375   -1.05 -0.3 0.3   -0.825 -0.3 0.3   -0.75 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.15 -0.375   -1.125 -0.15 -0.375   -1.125 -0.15 0.375   -0.75 -0.15 0.375 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.3 0.5625   -1.125 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.2943 0.5912   -1.125 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.278 0.6155   -1.125 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.2537 0.6318   -1.125 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.225 0.6375   -1.125 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.1963 0.6318   -1.125 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.172 0.6155   -1.125 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue -1.125 -0.225 0.5625   -1.125 -0.1557 0.5912   -1.125 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2943 0.5912   -1.125 -0.2943 0.5912   -1.125 -0.3 0.5625   -1.05 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.278 0.6155   -1.125 -0.278 0.6155   -1.125 -0.2943 0.5912   -1.05 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2537 0.6318   -1.125 -0.2537 0.6318   -1.125 -0.278 0.6155   -1.05 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.225 0.6375   -1.125 -0.225 0.6375   -1.125 -0.2537 0.6318   -1.05 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1963 0.6318   -1.125 -0.1963 0.6318   -1.125 -0.225 0.6375   -1.05 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.172 0.6155   -1.125 -0.172 0.6155   -1.125 -0.1963 0.6318   -1.05 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1557 0.5912   -1.125 -0.1557 0.5912   -1.125 -0.172 0.6155   -1.05 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.15 0.5625   -1.125 -0.15 0.5625   -1.125 -0.1557 0.5912   -1.05 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.2943 0.4412   -1.05 -0.2943 0.4412   -1.05 -0.3 0.4125   -0.975 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.278 0.4655   -1.05 -0.278 0.4655   -1.05 -0.2943 0.4412   -0.975 -0.2943 0.4412 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.2537 0.4818   -1.05 -0.2537 0.4818   -1.05 -0.278 0.4655   -0.975 -0.278 0.4655 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.225 0.4875   -1.05 -0.225 0.4875   -1.05 -0.2537 0.4818   -0.975 -0.2537 0.4818 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.1963 0.4818   -1.05 -0.1963 0.4818   -1.05 -0.225 0.4875   -0.975 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.172 0.4655   -1.05 -0.172 0.4655   -1.05 -0.1963 0.4818   -0.975 -0.1963 0.4818 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.1557 0.4412   -1.05 -0.1557 0.4412   -1.05 -0.172 0.4655   -0.975 -0.172 0.4655 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.15 0.4125   -1.05 -0.15 0.4125   -1.05 -0.1557 0.4412   -0.975 -0.1557 0.4412 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.2943 0.5912   -0.9 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.278 0.6155   -0.9 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.2537 0.6318   -0.9 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.225 0.6375   -0.9 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.1963 0.6318   -0.9 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.172 0.6155   -0.9 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.1557 0.5912   -0.9 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.5625   -0.9 -0.15 0.5625   -0.9 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.3 0.5625   -0.975 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.2943 0.5912   -0.975 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.278 0.6155   -0.975 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.2537 0.6318   -0.975 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.225 0.6375   -0.975 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.1963 0.6318   -0.975 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.172 0.6155   -0.975 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.5625   -0.975 -0.1557 0.5912   -0.975 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.2943 0.5912   -0.975 -0.2943 0.5912   -0.975 -0.3 0.5625   -0.9 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.278 0.6155   -0.975 -0.278 0.6155   -0.975 -0.2943 0.5912   -0.9 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.2537 0.6318   -0.975 -0.2537 0.6318   -0.975 -0.278 0.6155   -0.9 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.225 0.6375   -0.975 -0.225 0.6375   -0.975 -0.2537 0.6318   -0.9 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.1963 0.6318   -0.975 -0.1963 0.6318   -0.975 -0.225 0.6375   -0.9 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.172 0.6155   -0.975 -0.172 0.6155   -0.975 -0.1963 0.6318   -0.9 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.1557 0.5912   -0.975 -0.1557 0.5912   -0.975 -0.172 0.6155   -0.9 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.15 0.5625   -0.975 -0.15 0.5625   -0.975 -0.1557 0.5912   -0.9 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2943 0.4412   -0.9 -0.2943 0.4412   -0.9 -0.3 0.4125   -0.825 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.278 0.4655   -0.9 -0.278 0.4655   -0.9 -0.2943 0.4412   -0.825 -0.2943 0.4412 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2537 0.4818   -0.9 -0.2537 0.4818   -0.9 -0.278 0.4655   -0.825 -0.278 0.4655 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 0.4875   -0.9 -0.225 0.4875   -0.9 -0.2537 0.4818   -0.825 -0.2537 0.4818 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1963 0.4818   -0.9 -0.1963 0.4818   -0.9 -0.225 0.4875   -0.825 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.172 0.4655   -0.9 -0.172 0.4655   -0.9 -0.1963 0.4818   -0.825 -0.1963 0.4818 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1557 0.4412   -0.9 -0.1557 0.4412   -0.9 -0.172 0.4655   -0.825 -0.172 0.4655 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.15 0.4125   -0.9 -0.15 0.4125   -0.9 -0.1557 0.4412   -0.825 -0.1557 0.4412 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.2943 0.5912   -0.75 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.278 0.6155   -0.75 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.2537 0.6318   -0.75 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.225 0.6375   -0.75 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.1963 0.6318   -0.75 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.172 0.6155   -0.75 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.1557 0.5912   -0.75 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue -0.75 -0.225 0.5625   -0.75 -0.15 0.5625   -0.75 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2943 0.5912   -0.825 -0.3 0.5625   -0.75 -0.3 0.5625   -0.75 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.278 0.6155   -0.825 -0.2943 0.5912   -0.75 -0.2943 0.5912   -0.75 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2537 0.6318   -0.825 -0.278 0.6155   -0.75 -0.278 0.6155   -0.75 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 0.6375   -0.825 -0.2537 0.6318   -0.75 -0.2537 0.6318   -0.75 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1963 0.6318   -0.825 -0.225 0.6375   -0.75 -0.225 0.6375   -0.75 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.172 0.6155   -0.825 -0.1963 0.6318   -0.75 -0.1963 0.6318   -0.75 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1557 0.5912   -0.825 -0.172 0.6155   -0.75 -0.172 0.6155   -0.75 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.15 0.5625   -0.825 -0.1557 0.5912   -0.75 -0.1557 0.5912   -0.75 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.3 0.5625   -0.975 -0.3 0.4125   -0.9 -0.3 0.4125   -0.9 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.15 0.5625   -0.9 -0.15 0.4125   -0.975 -0.15 0.4125   -0.975 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.15 0.5625   -0.75 -0.3 0.5625   -0.75 -0.3 0.4125   -0.75 -0.15 0.4125 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.3 0.4125   -0.75 -0.3 0.5625   -0.825 -0.3 0.5625   -0.825 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.15 0.5625   -0.75 -0.15 0.4125   -0.825 -0.15 0.4125   -0.825 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.15 0.5625   -1.125 -0.15 0.4125   -1.125 -0.3 0.4125   -1.125 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 0.4125   -1.05 -0.3 0.4125   -1.05 -0.3 0.5625   -1.125 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.15 0.5625   -1.05 -0.15 0.5625   -1.05 -0.15 0.4125   -1.125 -0.15 0.4125 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.15 0.4127   -0.75 -0.3 0.4127   -0.75 -0.3 0.375   -0.75 -0.15 0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.15 0.4127   -0.75 -0.15 0.4127   -0.75 -0.15 0.375   -1.125 -0.15 0.375 LAYER masakaripanel
+QUAD ld_blue -1.125 -0.3 0.4127   -1.125 -0.15 0.4127   -1.125 -0.15 0.375   -1.125 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue -0.75 -0.3 0.4127   -1.125 -0.3 0.4127   -1.125 -0.3 0.375   -0.75 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.225 0.6117   -1.05 -0.225 0.6281   -1.05 -0.2501 0.6231   -1.0437 -0.2438 0.608 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2438 0.608   -1.05 -0.2501 0.6231   -1.05 -0.2714 0.6089   -1.0437 -0.2598 0.5973 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2598 0.5973   -1.05 -0.2714 0.6089   -1.05 -0.2856 0.5876   -1.0437 -0.2705 0.5813 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2705 0.5813   -1.05 -0.2856 0.5876   -1.05 -0.2906 0.5625   -1.0437 -0.2742 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2742 0.5625   -1.05 -0.2906 0.5625   -1.05 -0.2856 0.5374   -1.0437 -0.2705 0.5437 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2705 0.5437   -1.05 -0.2856 0.5374   -1.05 -0.2714 0.5161   -1.0437 -0.2598 0.5277 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2598 0.5277   -1.05 -0.2714 0.5161   -1.05 -0.2501 0.5019   -1.0437 -0.2438 0.517 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2438 0.517   -1.05 -0.2501 0.5019   -1.05 -0.225 0.4969   -1.0437 -0.225 0.5133 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.225 0.5133   -1.05 -0.225 0.4969   -1.05 -0.1999 0.5019   -1.0437 -0.2062 0.517 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2062 0.517   -1.05 -0.1999 0.5019   -1.05 -0.1786 0.5161   -1.0437 -0.1902 0.5277 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1902 0.5277   -1.05 -0.1786 0.5161   -1.05 -0.1644 0.5374   -1.0437 -0.1795 0.5437 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1795 0.5437   -1.05 -0.1644 0.5374   -1.05 -0.1594 0.5625   -1.0437 -0.1758 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1758 0.5625   -1.05 -0.1594 0.5625   -1.05 -0.1644 0.5876   -1.0437 -0.1795 0.5813 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1795 0.5813   -1.05 -0.1644 0.5876   -1.05 -0.1786 0.6089   -1.0437 -0.1902 0.5973 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1902 0.5973   -1.05 -0.1786 0.6089   -1.05 -0.1999 0.6231   -1.0437 -0.2062 0.608 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2062 0.608   -1.05 -0.1999 0.6231   -1.05 -0.225 0.6281   -1.0437 -0.225 0.6117 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.225 0.6117   -1.0437 -0.2438 0.608   -1.0373 -0.2344 0.5852   -1.0373 -0.225 0.5871 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2438 0.608   -1.0437 -0.2598 0.5973   -1.0373 -0.2424 0.5799   -1.0373 -0.2344 0.5852 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2598 0.5973   -1.0437 -0.2705 0.5813   -1.0373 -0.2477 0.5719   -1.0373 -0.2424 0.5799 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2705 0.5813   -1.0437 -0.2742 0.5625   -1.0373 -0.2496 0.5625   -1.0373 -0.2477 0.5719 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2742 0.5625   -1.0437 -0.2705 0.5437   -1.0373 -0.2477 0.5531   -1.0373 -0.2496 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2705 0.5437   -1.0437 -0.2598 0.5277   -1.0373 -0.2424 0.5451   -1.0373 -0.2477 0.5531 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2598 0.5277   -1.0437 -0.2438 0.517   -1.0373 -0.2344 0.5398   -1.0373 -0.2424 0.5451 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2438 0.517   -1.0437 -0.225 0.5133   -1.0373 -0.225 0.5379   -1.0373 -0.2344 0.5398 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.225 0.5133   -1.0437 -0.2062 0.517   -1.0373 -0.2156 0.5398   -1.0373 -0.225 0.5379 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2062 0.517   -1.0437 -0.1902 0.5277   -1.0373 -0.2076 0.5451   -1.0373 -0.2156 0.5398 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1902 0.5277   -1.0437 -0.1795 0.5437   -1.0373 -0.2023 0.5531   -1.0373 -0.2076 0.5451 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1795 0.5437   -1.0437 -0.1758 0.5625   -1.0373 -0.2004 0.5625   -1.0373 -0.2023 0.5531 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1758 0.5625   -1.0437 -0.1795 0.5813   -1.0373 -0.2023 0.5719   -1.0373 -0.2004 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1795 0.5813   -1.0437 -0.1902 0.5973   -1.0373 -0.2076 0.5799   -1.0373 -0.2023 0.5719 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.1902 0.5973   -1.0437 -0.2062 0.608   -1.0373 -0.2156 0.5852   -1.0373 -0.2076 0.5799 LAYER masakaripanel
+QUAD ld_blue -1.0437 -0.2062 0.608   -1.0437 -0.225 0.6117   -1.0373 -0.225 0.5871   -1.0373 -0.2156 0.5852 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.225 0.5871   -1.0373 -0.2344 0.5852 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2344 0.5852   -1.0373 -0.2424 0.5799 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2424 0.5799   -1.0373 -0.2477 0.5719 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2477 0.5719   -1.0373 -0.2496 0.5625 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2496 0.5625   -1.0373 -0.2477 0.5531 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2477 0.5531   -1.0373 -0.2424 0.5451 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2424 0.5451   -1.0373 -0.2344 0.5398 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2344 0.5398   -1.0373 -0.225 0.5379 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.225 0.5379   -1.0373 -0.2156 0.5398 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2156 0.5398   -1.0373 -0.2076 0.5451 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2076 0.5451   -1.0373 -0.2023 0.5531 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2023 0.5531   -1.0373 -0.2004 0.5625 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2004 0.5625   -1.0373 -0.2023 0.5719 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2023 0.5719   -1.0373 -0.2076 0.5799 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2076 0.5799   -1.0373 -0.2156 0.5852 LAYER masakaripanel
+TRI ld_blue -1.0359 -0.225 0.5625   -1.0373 -0.2156 0.5852   -1.0373 -0.225 0.5871 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1963 0.6318   -1.05 -0.225 0.6375   -1.05 -0.225 0.6281   -1.05 -0.1999 0.6231 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.172 0.6155   -1.05 -0.1963 0.6318   -1.05 -0.1999 0.6231   -1.05 -0.1786 0.6089 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1557 0.5912   -1.05 -0.172 0.6155   -1.05 -0.1786 0.6089   -1.05 -0.1644 0.5876 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.15 0.5625   -1.05 -0.1557 0.5912   -1.05 -0.1644 0.5876   -1.05 -0.1594 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1557 0.5338   -1.05 -0.15 0.5625   -1.05 -0.1594 0.5625   -1.05 -0.1644 0.5374 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.172 0.5095   -1.05 -0.1557 0.5338   -1.05 -0.1644 0.5374   -1.05 -0.1786 0.5161 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.1963 0.4932   -1.05 -0.172 0.5095   -1.05 -0.1786 0.5161   -1.05 -0.1999 0.5019 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.225 0.4875   -1.05 -0.1963 0.4932   -1.05 -0.1999 0.5019   -1.05 -0.225 0.4969 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2537 0.4932   -1.05 -0.225 0.4875   -1.05 -0.225 0.4969   -1.05 -0.2501 0.5019 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.278 0.5095   -1.05 -0.2537 0.4932   -1.05 -0.2501 0.5019   -1.05 -0.2714 0.5161 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2943 0.5338   -1.05 -0.278 0.5095   -1.05 -0.2714 0.5161   -1.05 -0.2856 0.5374 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.3 0.5625   -1.05 -0.2943 0.5338   -1.05 -0.2856 0.5374   -1.05 -0.2906 0.5625 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2943 0.5912   -1.05 -0.3 0.5625   -1.05 -0.2906 0.5625   -1.05 -0.2856 0.5876 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.278 0.6155   -1.05 -0.2943 0.5912   -1.05 -0.2856 0.5876   -1.05 -0.2714 0.6089 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.2537 0.6318   -1.05 -0.278 0.6155   -1.05 -0.2714 0.6089   -1.05 -0.2501 0.6231 LAYER masakaripanel
+QUAD ld_blue -1.05 -0.225 0.6375   -1.05 -0.2537 0.6318   -1.05 -0.2501 0.6231   -1.05 -0.225 0.6281 LAYER masakaripanel
+TRI ld_blue -1.05 -0.1557 0.5338   -1.05 -0.15 0.4875   -1.05 -0.15 0.5625 LAYER masakaripanel
+TRI ld_blue -1.05 -0.172 0.5095   -1.05 -0.15 0.4875   -1.05 -0.1557 0.5338 LAYER masakaripanel
+TRI ld_blue -1.05 -0.1963 0.4932   -1.05 -0.15 0.4875   -1.05 -0.172 0.5095 LAYER masakaripanel
+TRI ld_blue -1.05 -0.225 0.4875   -1.05 -0.15 0.4875   -1.05 -0.1963 0.4932 LAYER masakaripanel
+TRI ld_blue -1.05 -0.2537 0.4932   -1.05 -0.3 0.4875   -1.05 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue -1.05 -0.278 0.5095   -1.05 -0.3 0.4875   -1.05 -0.2537 0.4932 LAYER masakaripanel
+TRI ld_blue -1.05 -0.2943 0.5338   -1.05 -0.3 0.4875   -1.05 -0.278 0.5095 LAYER masakaripanel
+TRI ld_blue -1.05 -0.3 0.5625   -1.05 -0.3 0.4875   -1.05 -0.2943 0.5338 LAYER masakaripanel
+TRI ld_blue -1.05 -0.2943 0.4412   -1.05 -0.3 0.4875   -1.05 -0.3 0.4125 LAYER masakaripanel
+TRI ld_blue -1.05 -0.278 0.4655   -1.05 -0.3 0.4875   -1.05 -0.2943 0.4412 LAYER masakaripanel
+TRI ld_blue -1.05 -0.2537 0.4818   -1.05 -0.3 0.4875   -1.05 -0.278 0.4655 LAYER masakaripanel
+TRI ld_blue -1.05 -0.225 0.4875   -1.05 -0.3 0.4875   -1.05 -0.2537 0.4818 LAYER masakaripanel
+TRI ld_blue -1.05 -0.1963 0.4818   -1.05 -0.15 0.4875   -1.05 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue -1.05 -0.172 0.4655   -1.05 -0.15 0.4875   -1.05 -0.1963 0.4818 LAYER masakaripanel
+TRI ld_blue -1.05 -0.1557 0.4412   -1.05 -0.15 0.4875   -1.05 -0.172 0.4655 LAYER masakaripanel
+TRI ld_blue -1.05 -0.15 0.4125   -1.05 -0.15 0.4875   -1.05 -0.1557 0.4412 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.225 0.6117   -0.8313 -0.2438 0.608   -0.825 -0.2501 0.6231   -0.825 -0.225 0.6281 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2438 0.608   -0.8313 -0.2598 0.5973   -0.825 -0.2714 0.6089   -0.825 -0.2501 0.6231 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2598 0.5973   -0.8313 -0.2705 0.5813   -0.825 -0.2856 0.5876   -0.825 -0.2714 0.6089 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2705 0.5813   -0.8313 -0.2742 0.5625   -0.825 -0.2906 0.5625   -0.825 -0.2856 0.5876 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2742 0.5625   -0.8313 -0.2705 0.5437   -0.825 -0.2856 0.5374   -0.825 -0.2906 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2705 0.5437   -0.8313 -0.2598 0.5277   -0.825 -0.2714 0.5161   -0.825 -0.2856 0.5374 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2598 0.5277   -0.8313 -0.2438 0.517   -0.825 -0.2501 0.5019   -0.825 -0.2714 0.5161 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2438 0.517   -0.8313 -0.225 0.5133   -0.825 -0.225 0.4969   -0.825 -0.2501 0.5019 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.225 0.5133   -0.8313 -0.2062 0.517   -0.825 -0.1999 0.5019   -0.825 -0.225 0.4969 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2062 0.517   -0.8313 -0.1902 0.5277   -0.825 -0.1786 0.5161   -0.825 -0.1999 0.5019 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1902 0.5277   -0.8313 -0.1795 0.5437   -0.825 -0.1644 0.5374   -0.825 -0.1786 0.5161 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1795 0.5437   -0.8313 -0.1758 0.5625   -0.825 -0.1594 0.5625   -0.825 -0.1644 0.5374 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1758 0.5625   -0.8313 -0.1795 0.5813   -0.825 -0.1644 0.5876   -0.825 -0.1594 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1795 0.5813   -0.8313 -0.1902 0.5973   -0.825 -0.1786 0.6089   -0.825 -0.1644 0.5876 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1902 0.5973   -0.8313 -0.2062 0.608   -0.825 -0.1999 0.6231   -0.825 -0.1786 0.6089 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2062 0.608   -0.8313 -0.225 0.6117   -0.825 -0.225 0.6281   -0.825 -0.1999 0.6231 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.225 0.6117   -0.8377 -0.225 0.5871   -0.8377 -0.2344 0.5852   -0.8313 -0.2438 0.608 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2438 0.608   -0.8377 -0.2344 0.5852   -0.8377 -0.2424 0.5799   -0.8313 -0.2598 0.5973 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2598 0.5973   -0.8377 -0.2424 0.5799   -0.8377 -0.2477 0.5719   -0.8313 -0.2705 0.5813 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2705 0.5813   -0.8377 -0.2477 0.5719   -0.8377 -0.2496 0.5625   -0.8313 -0.2742 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2742 0.5625   -0.8377 -0.2496 0.5625   -0.8377 -0.2477 0.5531   -0.8313 -0.2705 0.5437 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2705 0.5437   -0.8377 -0.2477 0.5531   -0.8377 -0.2424 0.5451   -0.8313 -0.2598 0.5277 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2598 0.5277   -0.8377 -0.2424 0.5451   -0.8377 -0.2344 0.5398   -0.8313 -0.2438 0.517 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2438 0.517   -0.8377 -0.2344 0.5398   -0.8377 -0.225 0.5379   -0.8313 -0.225 0.5133 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.225 0.5133   -0.8377 -0.225 0.5379   -0.8377 -0.2156 0.5398   -0.8313 -0.2062 0.517 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2062 0.517   -0.8377 -0.2156 0.5398   -0.8377 -0.2076 0.5451   -0.8313 -0.1902 0.5277 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1902 0.5277   -0.8377 -0.2076 0.5451   -0.8377 -0.2023 0.5531   -0.8313 -0.1795 0.5437 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1795 0.5437   -0.8377 -0.2023 0.5531   -0.8377 -0.2004 0.5625   -0.8313 -0.1758 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1758 0.5625   -0.8377 -0.2004 0.5625   -0.8377 -0.2023 0.5719   -0.8313 -0.1795 0.5813 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1795 0.5813   -0.8377 -0.2023 0.5719   -0.8377 -0.2076 0.5799   -0.8313 -0.1902 0.5973 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.1902 0.5973   -0.8377 -0.2076 0.5799   -0.8377 -0.2156 0.5852   -0.8313 -0.2062 0.608 LAYER masakaripanel
+QUAD ld_blue -0.8313 -0.2062 0.608   -0.8377 -0.2156 0.5852   -0.8377 -0.225 0.5871   -0.8313 -0.225 0.6117 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2344 0.5852   -0.8377 -0.225 0.5871 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2424 0.5799   -0.8377 -0.2344 0.5852 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2477 0.5719   -0.8377 -0.2424 0.5799 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2496 0.5625   -0.8377 -0.2477 0.5719 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2477 0.5531   -0.8377 -0.2496 0.5625 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2424 0.5451   -0.8377 -0.2477 0.5531 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2344 0.5398   -0.8377 -0.2424 0.5451 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.225 0.5379   -0.8377 -0.2344 0.5398 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2156 0.5398   -0.8377 -0.225 0.5379 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2076 0.5451   -0.8377 -0.2156 0.5398 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2023 0.5531   -0.8377 -0.2076 0.5451 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2004 0.5625   -0.8377 -0.2023 0.5531 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2023 0.5719   -0.8377 -0.2004 0.5625 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2076 0.5799   -0.8377 -0.2023 0.5719 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.2156 0.5852   -0.8377 -0.2076 0.5799 LAYER masakaripanel
+TRI ld_blue -0.8391 -0.225 0.5625   -0.8377 -0.225 0.5871   -0.8377 -0.2156 0.5852 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1963 0.6318   -0.825 -0.1999 0.6231   -0.825 -0.225 0.6281   -0.825 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.172 0.6155   -0.825 -0.1786 0.6089   -0.825 -0.1999 0.6231   -0.825 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1557 0.5912   -0.825 -0.1644 0.5876   -0.825 -0.1786 0.6089   -0.825 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.15 0.5625   -0.825 -0.1594 0.5625   -0.825 -0.1644 0.5876   -0.825 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1557 0.5338   -0.825 -0.1644 0.5374   -0.825 -0.1594 0.5625   -0.825 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.172 0.5095   -0.825 -0.1786 0.5161   -0.825 -0.1644 0.5374   -0.825 -0.1557 0.5338 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.1963 0.4932   -0.825 -0.1999 0.5019   -0.825 -0.1786 0.5161   -0.825 -0.172 0.5095 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 0.4875   -0.825 -0.225 0.4969   -0.825 -0.1999 0.5019   -0.825 -0.1963 0.4932 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2537 0.4932   -0.825 -0.2501 0.5019   -0.825 -0.225 0.4969   -0.825 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.278 0.5095   -0.825 -0.2714 0.5161   -0.825 -0.2501 0.5019   -0.825 -0.2537 0.4932 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2943 0.5338   -0.825 -0.2856 0.5374   -0.825 -0.2714 0.5161   -0.825 -0.278 0.5095 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.3 0.5625   -0.825 -0.2906 0.5625   -0.825 -0.2856 0.5374   -0.825 -0.2943 0.5338 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2943 0.5912   -0.825 -0.2856 0.5876   -0.825 -0.2906 0.5625   -0.825 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.278 0.6155   -0.825 -0.2714 0.6089   -0.825 -0.2856 0.5876   -0.825 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.2537 0.6318   -0.825 -0.2501 0.6231   -0.825 -0.2714 0.6089   -0.825 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue -0.825 -0.225 0.6375   -0.825 -0.225 0.6281   -0.825 -0.2501 0.6231   -0.825 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue -0.825 -0.1557 0.5338   -0.825 -0.15 0.5625   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.172 0.5095   -0.825 -0.1557 0.5338   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.1963 0.4932   -0.825 -0.172 0.5095   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.225 0.4875   -0.825 -0.1963 0.4932   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.2537 0.4932   -0.825 -0.225 0.4875   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.278 0.5095   -0.825 -0.2537 0.4932   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.2943 0.5338   -0.825 -0.278 0.5095   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.3 0.5625   -0.825 -0.2943 0.5338   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.2943 0.4412   -0.825 -0.3 0.4125   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.278 0.4655   -0.825 -0.2943 0.4412   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.2537 0.4818   -0.825 -0.278 0.4655   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.225 0.4875   -0.825 -0.2537 0.4818   -0.825 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.1963 0.4818   -0.825 -0.225 0.4875   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.172 0.4655   -0.825 -0.1963 0.4818   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.1557 0.4412   -0.825 -0.172 0.4655   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.825 -0.15 0.4125   -0.825 -0.1557 0.4412   -0.825 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.9 -0.2943 0.4412   -0.9 -0.3 0.4875   -0.9 -0.3 0.4125 LAYER masakaripanel
+TRI ld_blue -0.9 -0.278 0.4655   -0.9 -0.3 0.4875   -0.9 -0.2943 0.4412 LAYER masakaripanel
+TRI ld_blue -0.9 -0.2537 0.4818   -0.9 -0.3 0.4875   -0.9 -0.278 0.4655 LAYER masakaripanel
+TRI ld_blue -0.9 -0.225 0.4875   -0.9 -0.3 0.4875   -0.9 -0.2537 0.4818 LAYER masakaripanel
+TRI ld_blue -0.9 -0.1963 0.4818   -0.9 -0.15 0.4875   -0.9 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue -0.9 -0.172 0.4655   -0.9 -0.15 0.4875   -0.9 -0.1963 0.4818 LAYER masakaripanel
+TRI ld_blue -0.9 -0.1557 0.4412   -0.9 -0.15 0.4875   -0.9 -0.172 0.4655 LAYER masakaripanel
+TRI ld_blue -0.9 -0.15 0.4125   -0.9 -0.15 0.4875   -0.9 -0.1557 0.4412 LAYER masakaripanel
+QUAD ld_blue -0.9 -0.3 0.4875   -0.9 -0.15 0.4875   -0.9 -0.15 0.5625   -0.9 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue -0.975 -0.2943 0.4412   -0.975 -0.3 0.4125   -0.975 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.278 0.4655   -0.975 -0.2943 0.4412   -0.975 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.2537 0.4818   -0.975 -0.278 0.4655   -0.975 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.225 0.4875   -0.975 -0.2537 0.4818   -0.975 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.1963 0.4818   -0.975 -0.225 0.4875   -0.975 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.172 0.4655   -0.975 -0.1963 0.4818   -0.975 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.1557 0.4412   -0.975 -0.172 0.4655   -0.975 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue -0.975 -0.15 0.4125   -0.975 -0.1557 0.4412   -0.975 -0.15 0.4875 LAYER masakaripanel
+QUAD ld_blue -0.975 -0.15 0.4875   -0.975 -0.3 0.4875   -0.975 -0.3 0.5625   -0.975 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 -0.375   0.75 -0.15 -0.375   1.125 -0.15 -0.375   1.125 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 0.375   0.75 -0.15 0.375   0.75 -0.15 -0.375   0.75 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.3 -0.375   1.125 -0.15 -0.375   1.125 -0.15 0.375   1.125 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 -0.3   1.05 -0.225 0.3   0.825 -0.225 0.3   0.825 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 -0.3   1.05 -0.3 -0.3   1.05 -0.3 0.3   1.05 -0.225 0.3 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.225 -0.3   0.825 -0.3 -0.3   1.05 -0.3 -0.3   1.05 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.225 0.3   0.825 -0.3 0.3   0.825 -0.3 -0.3   0.825 -0.225 -0.3 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 0.3   1.05 -0.3 0.3   0.825 -0.3 0.3   0.825 -0.225 0.3 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.3 0.375   1.05 -0.3 0.3   1.05 -0.3 -0.3   1.125 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.3 -0.375   1.05 -0.3 -0.3   0.825 -0.3 -0.3   0.75 -0.3 -0.375 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 -0.375   0.825 -0.3 -0.3   0.825 -0.3 0.3   0.75 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 0.375   0.825 -0.3 0.3   1.05 -0.3 0.3   1.125 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.15 -0.375   0.75 -0.15 -0.375   0.75 -0.15 0.375   1.125 -0.15 0.375 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.3 0.5625   0.75 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.2943 0.5912   0.75 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.278 0.6155   0.75 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.2537 0.6318   0.75 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.225 0.6375   0.75 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.1963 0.6318   0.75 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.172 0.6155   0.75 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue 0.75 -0.225 0.5625   0.75 -0.1557 0.5912   0.75 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2943 0.5912   0.75 -0.2943 0.5912   0.75 -0.3 0.5625   0.825 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.278 0.6155   0.75 -0.278 0.6155   0.75 -0.2943 0.5912   0.825 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2537 0.6318   0.75 -0.2537 0.6318   0.75 -0.278 0.6155   0.825 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.225 0.6375   0.75 -0.225 0.6375   0.75 -0.2537 0.6318   0.825 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1963 0.6318   0.75 -0.1963 0.6318   0.75 -0.225 0.6375   0.825 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.172 0.6155   0.75 -0.172 0.6155   0.75 -0.1963 0.6318   0.825 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1557 0.5912   0.75 -0.1557 0.5912   0.75 -0.172 0.6155   0.825 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.15 0.5625   0.75 -0.15 0.5625   0.75 -0.1557 0.5912   0.825 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.2943 0.4412   0.825 -0.2943 0.4412   0.825 -0.3 0.4125   0.9 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.278 0.4655   0.825 -0.278 0.4655   0.825 -0.2943 0.4412   0.9 -0.2943 0.4412 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.2537 0.4818   0.825 -0.2537 0.4818   0.825 -0.278 0.4655   0.9 -0.278 0.4655 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.225 0.4875   0.825 -0.225 0.4875   0.825 -0.2537 0.4818   0.9 -0.2537 0.4818 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.1963 0.4818   0.825 -0.1963 0.4818   0.825 -0.225 0.4875   0.9 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.172 0.4655   0.825 -0.172 0.4655   0.825 -0.1963 0.4818   0.9 -0.1963 0.4818 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.1557 0.4412   0.825 -0.1557 0.4412   0.825 -0.172 0.4655   0.9 -0.172 0.4655 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.15 0.4125   0.825 -0.15 0.4125   0.825 -0.1557 0.4412   0.9 -0.1557 0.4412 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.2943 0.5912   0.975 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.278 0.6155   0.975 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.2537 0.6318   0.975 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.225 0.6375   0.975 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.1963 0.6318   0.975 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.172 0.6155   0.975 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.1557 0.5912   0.975 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.5625   0.975 -0.15 0.5625   0.975 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.3 0.5625   0.9 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.2943 0.5912   0.9 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.278 0.6155   0.9 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.2537 0.6318   0.9 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.225 0.6375   0.9 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.1963 0.6318   0.9 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.172 0.6155   0.9 -0.1557 0.5912 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.5625   0.9 -0.1557 0.5912   0.9 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.2943 0.5912   0.9 -0.2943 0.5912   0.9 -0.3 0.5625   0.975 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.278 0.6155   0.9 -0.278 0.6155   0.9 -0.2943 0.5912   0.975 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.2537 0.6318   0.9 -0.2537 0.6318   0.9 -0.278 0.6155   0.975 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.225 0.6375   0.9 -0.225 0.6375   0.9 -0.2537 0.6318   0.975 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.1963 0.6318   0.9 -0.1963 0.6318   0.9 -0.225 0.6375   0.975 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.172 0.6155   0.9 -0.172 0.6155   0.9 -0.1963 0.6318   0.975 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.1557 0.5912   0.9 -0.1557 0.5912   0.9 -0.172 0.6155   0.975 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.15 0.5625   0.9 -0.15 0.5625   0.9 -0.1557 0.5912   0.975 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2943 0.4412   0.975 -0.2943 0.4412   0.975 -0.3 0.4125   1.05 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.278 0.4655   0.975 -0.278 0.4655   0.975 -0.2943 0.4412   1.05 -0.2943 0.4412 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2537 0.4818   0.975 -0.2537 0.4818   0.975 -0.278 0.4655   1.05 -0.278 0.4655 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 0.4875   0.975 -0.225 0.4875   0.975 -0.2537 0.4818   1.05 -0.2537 0.4818 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1963 0.4818   0.975 -0.1963 0.4818   0.975 -0.225 0.4875   1.05 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.172 0.4655   0.975 -0.172 0.4655   0.975 -0.1963 0.4818   1.05 -0.1963 0.4818 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1557 0.4412   0.975 -0.1557 0.4412   0.975 -0.172 0.4655   1.05 -0.172 0.4655 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.15 0.4125   0.975 -0.15 0.4125   0.975 -0.1557 0.4412   1.05 -0.1557 0.4412 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.2943 0.5912   1.125 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.278 0.6155   1.125 -0.2943 0.5912 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.2537 0.6318   1.125 -0.278 0.6155 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.225 0.6375   1.125 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.1963 0.6318   1.125 -0.225 0.6375 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.172 0.6155   1.125 -0.1963 0.6318 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.1557 0.5912   1.125 -0.172 0.6155 LAYER masakaripanel
+TRI ld_blue 1.125 -0.225 0.5625   1.125 -0.15 0.5625   1.125 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2943 0.5912   1.05 -0.3 0.5625   1.125 -0.3 0.5625   1.125 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.278 0.6155   1.05 -0.2943 0.5912   1.125 -0.2943 0.5912   1.125 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2537 0.6318   1.05 -0.278 0.6155   1.125 -0.278 0.6155   1.125 -0.2537 0.6318 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 0.6375   1.05 -0.2537 0.6318   1.125 -0.2537 0.6318   1.125 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1963 0.6318   1.05 -0.225 0.6375   1.125 -0.225 0.6375   1.125 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.172 0.6155   1.05 -0.1963 0.6318   1.125 -0.1963 0.6318   1.125 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1557 0.5912   1.05 -0.172 0.6155   1.125 -0.172 0.6155   1.125 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.15 0.5625   1.05 -0.1557 0.5912   1.125 -0.1557 0.5912   1.125 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.3 0.5625   0.9 -0.3 0.4125   0.975 -0.3 0.4125   0.975 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.15 0.5625   0.975 -0.15 0.4125   0.9 -0.15 0.4125   0.9 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.15 0.5625   1.125 -0.3 0.5625   1.125 -0.3 0.4125   1.125 -0.15 0.4125 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.3 0.4125   1.125 -0.3 0.5625   1.05 -0.3 0.5625   1.05 -0.3 0.4125 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.15 0.5625   1.125 -0.15 0.4125   1.05 -0.15 0.4125   1.05 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.15 0.5625   0.75 -0.15 0.4125   0.75 -0.3 0.4125   0.75 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 0.4125   0.825 -0.3 0.4125   0.825 -0.3 0.5625   0.75 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.15 0.5625   0.825 -0.15 0.5625   0.825 -0.15 0.4125   0.75 -0.15 0.4125 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.15 0.4127   1.125 -0.3 0.4127   1.125 -0.3 0.375   1.125 -0.15 0.375 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.15 0.4127   1.125 -0.15 0.4127   1.125 -0.15 0.375   0.75 -0.15 0.375 LAYER masakaripanel
+QUAD ld_blue 0.75 -0.3 0.4127   0.75 -0.15 0.4127   0.75 -0.15 0.375   0.75 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue 1.125 -0.3 0.4127   0.75 -0.3 0.4127   0.75 -0.3 0.375   1.125 -0.3 0.375 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.225 0.6117   0.825 -0.225 0.6281   0.825 -0.2501 0.6231   0.8313 -0.2438 0.608 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2438 0.608   0.825 -0.2501 0.6231   0.825 -0.2714 0.6089   0.8313 -0.2598 0.5973 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2598 0.5973   0.825 -0.2714 0.6089   0.825 -0.2856 0.5876   0.8313 -0.2705 0.5813 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2705 0.5813   0.825 -0.2856 0.5876   0.825 -0.2906 0.5625   0.8313 -0.2742 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2742 0.5625   0.825 -0.2906 0.5625   0.825 -0.2856 0.5374   0.8313 -0.2705 0.5437 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2705 0.5437   0.825 -0.2856 0.5374   0.825 -0.2714 0.5161   0.8313 -0.2598 0.5277 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2598 0.5277   0.825 -0.2714 0.5161   0.825 -0.2501 0.5019   0.8313 -0.2438 0.517 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2438 0.517   0.825 -0.2501 0.5019   0.825 -0.225 0.4969   0.8313 -0.225 0.5133 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.225 0.5133   0.825 -0.225 0.4969   0.825 -0.1999 0.5019   0.8313 -0.2062 0.517 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2062 0.517   0.825 -0.1999 0.5019   0.825 -0.1786 0.5161   0.8313 -0.1902 0.5277 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1902 0.5277   0.825 -0.1786 0.5161   0.825 -0.1644 0.5374   0.8313 -0.1795 0.5437 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1795 0.5437   0.825 -0.1644 0.5374   0.825 -0.1594 0.5625   0.8313 -0.1758 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1758 0.5625   0.825 -0.1594 0.5625   0.825 -0.1644 0.5876   0.8313 -0.1795 0.5813 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1795 0.5813   0.825 -0.1644 0.5876   0.825 -0.1786 0.6089   0.8313 -0.1902 0.5973 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1902 0.5973   0.825 -0.1786 0.6089   0.825 -0.1999 0.6231   0.8313 -0.2062 0.608 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2062 0.608   0.825 -0.1999 0.6231   0.825 -0.225 0.6281   0.8313 -0.225 0.6117 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.225 0.6117   0.8313 -0.2438 0.608   0.8377 -0.2344 0.5852   0.8377 -0.225 0.5871 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2438 0.608   0.8313 -0.2598 0.5973   0.8377 -0.2424 0.5799   0.8377 -0.2344 0.5852 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2598 0.5973   0.8313 -0.2705 0.5813   0.8377 -0.2477 0.5719   0.8377 -0.2424 0.5799 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2705 0.5813   0.8313 -0.2742 0.5625   0.8377 -0.2496 0.5625   0.8377 -0.2477 0.5719 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2742 0.5625   0.8313 -0.2705 0.5437   0.8377 -0.2477 0.5531   0.8377 -0.2496 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2705 0.5437   0.8313 -0.2598 0.5277   0.8377 -0.2424 0.5451   0.8377 -0.2477 0.5531 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2598 0.5277   0.8313 -0.2438 0.517   0.8377 -0.2344 0.5398   0.8377 -0.2424 0.5451 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2438 0.517   0.8313 -0.225 0.5133   0.8377 -0.225 0.5379   0.8377 -0.2344 0.5398 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.225 0.5133   0.8313 -0.2062 0.517   0.8377 -0.2156 0.5398   0.8377 -0.225 0.5379 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2062 0.517   0.8313 -0.1902 0.5277   0.8377 -0.2076 0.5451   0.8377 -0.2156 0.5398 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1902 0.5277   0.8313 -0.1795 0.5437   0.8377 -0.2023 0.5531   0.8377 -0.2076 0.5451 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1795 0.5437   0.8313 -0.1758 0.5625   0.8377 -0.2004 0.5625   0.8377 -0.2023 0.5531 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1758 0.5625   0.8313 -0.1795 0.5813   0.8377 -0.2023 0.5719   0.8377 -0.2004 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1795 0.5813   0.8313 -0.1902 0.5973   0.8377 -0.2076 0.5799   0.8377 -0.2023 0.5719 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.1902 0.5973   0.8313 -0.2062 0.608   0.8377 -0.2156 0.5852   0.8377 -0.2076 0.5799 LAYER masakaripanel
+QUAD ld_blue 0.8313 -0.2062 0.608   0.8313 -0.225 0.6117   0.8377 -0.225 0.5871   0.8377 -0.2156 0.5852 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.225 0.5871   0.8377 -0.2344 0.5852 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2344 0.5852   0.8377 -0.2424 0.5799 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2424 0.5799   0.8377 -0.2477 0.5719 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2477 0.5719   0.8377 -0.2496 0.5625 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2496 0.5625   0.8377 -0.2477 0.5531 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2477 0.5531   0.8377 -0.2424 0.5451 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2424 0.5451   0.8377 -0.2344 0.5398 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2344 0.5398   0.8377 -0.225 0.5379 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.225 0.5379   0.8377 -0.2156 0.5398 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2156 0.5398   0.8377 -0.2076 0.5451 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2076 0.5451   0.8377 -0.2023 0.5531 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2023 0.5531   0.8377 -0.2004 0.5625 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2004 0.5625   0.8377 -0.2023 0.5719 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2023 0.5719   0.8377 -0.2076 0.5799 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2076 0.5799   0.8377 -0.2156 0.5852 LAYER masakaripanel
+TRI ld_blue 0.8391 -0.225 0.5625   0.8377 -0.2156 0.5852   0.8377 -0.225 0.5871 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1963 0.6318   0.825 -0.225 0.6375   0.825 -0.225 0.6281   0.825 -0.1999 0.6231 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.172 0.6155   0.825 -0.1963 0.6318   0.825 -0.1999 0.6231   0.825 -0.1786 0.6089 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1557 0.5912   0.825 -0.172 0.6155   0.825 -0.1786 0.6089   0.825 -0.1644 0.5876 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.15 0.5625   0.825 -0.1557 0.5912   0.825 -0.1644 0.5876   0.825 -0.1594 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1557 0.5338   0.825 -0.15 0.5625   0.825 -0.1594 0.5625   0.825 -0.1644 0.5374 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.172 0.5095   0.825 -0.1557 0.5338   0.825 -0.1644 0.5374   0.825 -0.1786 0.5161 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.1963 0.4932   0.825 -0.172 0.5095   0.825 -0.1786 0.5161   0.825 -0.1999 0.5019 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.225 0.4875   0.825 -0.1963 0.4932   0.825 -0.1999 0.5019   0.825 -0.225 0.4969 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2537 0.4932   0.825 -0.225 0.4875   0.825 -0.225 0.4969   0.825 -0.2501 0.5019 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.278 0.5095   0.825 -0.2537 0.4932   0.825 -0.2501 0.5019   0.825 -0.2714 0.5161 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2943 0.5338   0.825 -0.278 0.5095   0.825 -0.2714 0.5161   0.825 -0.2856 0.5374 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.3 0.5625   0.825 -0.2943 0.5338   0.825 -0.2856 0.5374   0.825 -0.2906 0.5625 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2943 0.5912   0.825 -0.3 0.5625   0.825 -0.2906 0.5625   0.825 -0.2856 0.5876 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.278 0.6155   0.825 -0.2943 0.5912   0.825 -0.2856 0.5876   0.825 -0.2714 0.6089 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.2537 0.6318   0.825 -0.278 0.6155   0.825 -0.2714 0.6089   0.825 -0.2501 0.6231 LAYER masakaripanel
+QUAD ld_blue 0.825 -0.225 0.6375   0.825 -0.2537 0.6318   0.825 -0.2501 0.6231   0.825 -0.225 0.6281 LAYER masakaripanel
+TRI ld_blue 0.825 -0.1557 0.5338   0.825 -0.15 0.4875   0.825 -0.15 0.5625 LAYER masakaripanel
+TRI ld_blue 0.825 -0.172 0.5095   0.825 -0.15 0.4875   0.825 -0.1557 0.5338 LAYER masakaripanel
+TRI ld_blue 0.825 -0.1963 0.4932   0.825 -0.15 0.4875   0.825 -0.172 0.5095 LAYER masakaripanel
+TRI ld_blue 0.825 -0.225 0.4875   0.825 -0.15 0.4875   0.825 -0.1963 0.4932 LAYER masakaripanel
+TRI ld_blue 0.825 -0.2537 0.4932   0.825 -0.3 0.4875   0.825 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue 0.825 -0.278 0.5095   0.825 -0.3 0.4875   0.825 -0.2537 0.4932 LAYER masakaripanel
+TRI ld_blue 0.825 -0.2943 0.5338   0.825 -0.3 0.4875   0.825 -0.278 0.5095 LAYER masakaripanel
+TRI ld_blue 0.825 -0.3 0.5625   0.825 -0.3 0.4875   0.825 -0.2943 0.5338 LAYER masakaripanel
+TRI ld_blue 0.825 -0.2943 0.4412   0.825 -0.3 0.4875   0.825 -0.3 0.4125 LAYER masakaripanel
+TRI ld_blue 0.825 -0.278 0.4655   0.825 -0.3 0.4875   0.825 -0.2943 0.4412 LAYER masakaripanel
+TRI ld_blue 0.825 -0.2537 0.4818   0.825 -0.3 0.4875   0.825 -0.278 0.4655 LAYER masakaripanel
+TRI ld_blue 0.825 -0.225 0.4875   0.825 -0.3 0.4875   0.825 -0.2537 0.4818 LAYER masakaripanel
+TRI ld_blue 0.825 -0.1963 0.4818   0.825 -0.15 0.4875   0.825 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue 0.825 -0.172 0.4655   0.825 -0.15 0.4875   0.825 -0.1963 0.4818 LAYER masakaripanel
+TRI ld_blue 0.825 -0.1557 0.4412   0.825 -0.15 0.4875   0.825 -0.172 0.4655 LAYER masakaripanel
+TRI ld_blue 0.825 -0.15 0.4125   0.825 -0.15 0.4875   0.825 -0.1557 0.4412 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.225 0.6117   1.0437 -0.2438 0.608   1.05 -0.2501 0.6231   1.05 -0.225 0.6281 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2438 0.608   1.0437 -0.2598 0.5973   1.05 -0.2714 0.6089   1.05 -0.2501 0.6231 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2598 0.5973   1.0437 -0.2705 0.5813   1.05 -0.2856 0.5876   1.05 -0.2714 0.6089 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2705 0.5813   1.0437 -0.2742 0.5625   1.05 -0.2906 0.5625   1.05 -0.2856 0.5876 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2742 0.5625   1.0437 -0.2705 0.5437   1.05 -0.2856 0.5374   1.05 -0.2906 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2705 0.5437   1.0437 -0.2598 0.5277   1.05 -0.2714 0.5161   1.05 -0.2856 0.5374 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2598 0.5277   1.0437 -0.2438 0.517   1.05 -0.2501 0.5019   1.05 -0.2714 0.5161 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2438 0.517   1.0437 -0.225 0.5133   1.05 -0.225 0.4969   1.05 -0.2501 0.5019 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.225 0.5133   1.0437 -0.2062 0.517   1.05 -0.1999 0.5019   1.05 -0.225 0.4969 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2062 0.517   1.0437 -0.1902 0.5277   1.05 -0.1786 0.5161   1.05 -0.1999 0.5019 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1902 0.5277   1.0437 -0.1795 0.5437   1.05 -0.1644 0.5374   1.05 -0.1786 0.5161 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1795 0.5437   1.0437 -0.1758 0.5625   1.05 -0.1594 0.5625   1.05 -0.1644 0.5374 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1758 0.5625   1.0437 -0.1795 0.5813   1.05 -0.1644 0.5876   1.05 -0.1594 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1795 0.5813   1.0437 -0.1902 0.5973   1.05 -0.1786 0.6089   1.05 -0.1644 0.5876 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1902 0.5973   1.0437 -0.2062 0.608   1.05 -0.1999 0.6231   1.05 -0.1786 0.6089 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2062 0.608   1.0437 -0.225 0.6117   1.05 -0.225 0.6281   1.05 -0.1999 0.6231 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.225 0.6117   1.0373 -0.225 0.5871   1.0373 -0.2344 0.5852   1.0437 -0.2438 0.608 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2438 0.608   1.0373 -0.2344 0.5852   1.0373 -0.2424 0.5799   1.0437 -0.2598 0.5973 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2598 0.5973   1.0373 -0.2424 0.5799   1.0373 -0.2477 0.5719   1.0437 -0.2705 0.5813 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2705 0.5813   1.0373 -0.2477 0.5719   1.0373 -0.2496 0.5625   1.0437 -0.2742 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2742 0.5625   1.0373 -0.2496 0.5625   1.0373 -0.2477 0.5531   1.0437 -0.2705 0.5437 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2705 0.5437   1.0373 -0.2477 0.5531   1.0373 -0.2424 0.5451   1.0437 -0.2598 0.5277 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2598 0.5277   1.0373 -0.2424 0.5451   1.0373 -0.2344 0.5398   1.0437 -0.2438 0.517 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2438 0.517   1.0373 -0.2344 0.5398   1.0373 -0.225 0.5379   1.0437 -0.225 0.5133 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.225 0.5133   1.0373 -0.225 0.5379   1.0373 -0.2156 0.5398   1.0437 -0.2062 0.517 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2062 0.517   1.0373 -0.2156 0.5398   1.0373 -0.2076 0.5451   1.0437 -0.1902 0.5277 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1902 0.5277   1.0373 -0.2076 0.5451   1.0373 -0.2023 0.5531   1.0437 -0.1795 0.5437 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1795 0.5437   1.0373 -0.2023 0.5531   1.0373 -0.2004 0.5625   1.0437 -0.1758 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1758 0.5625   1.0373 -0.2004 0.5625   1.0373 -0.2023 0.5719   1.0437 -0.1795 0.5813 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1795 0.5813   1.0373 -0.2023 0.5719   1.0373 -0.2076 0.5799   1.0437 -0.1902 0.5973 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.1902 0.5973   1.0373 -0.2076 0.5799   1.0373 -0.2156 0.5852   1.0437 -0.2062 0.608 LAYER masakaripanel
+QUAD ld_blue 1.0437 -0.2062 0.608   1.0373 -0.2156 0.5852   1.0373 -0.225 0.5871   1.0437 -0.225 0.6117 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2344 0.5852   1.0373 -0.225 0.5871 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2424 0.5799   1.0373 -0.2344 0.5852 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2477 0.5719   1.0373 -0.2424 0.5799 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2496 0.5625   1.0373 -0.2477 0.5719 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2477 0.5531   1.0373 -0.2496 0.5625 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2424 0.5451   1.0373 -0.2477 0.5531 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2344 0.5398   1.0373 -0.2424 0.5451 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.225 0.5379   1.0373 -0.2344 0.5398 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2156 0.5398   1.0373 -0.225 0.5379 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2076 0.5451   1.0373 -0.2156 0.5398 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2023 0.5531   1.0373 -0.2076 0.5451 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2004 0.5625   1.0373 -0.2023 0.5531 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2023 0.5719   1.0373 -0.2004 0.5625 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2076 0.5799   1.0373 -0.2023 0.5719 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.2156 0.5852   1.0373 -0.2076 0.5799 LAYER masakaripanel
+TRI ld_blue 1.0359 -0.225 0.5625   1.0373 -0.225 0.5871   1.0373 -0.2156 0.5852 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1963 0.6318   1.05 -0.1999 0.6231   1.05 -0.225 0.6281   1.05 -0.225 0.6375 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.172 0.6155   1.05 -0.1786 0.6089   1.05 -0.1999 0.6231   1.05 -0.1963 0.6318 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1557 0.5912   1.05 -0.1644 0.5876   1.05 -0.1786 0.6089   1.05 -0.172 0.6155 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.15 0.5625   1.05 -0.1594 0.5625   1.05 -0.1644 0.5876   1.05 -0.1557 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1557 0.5338   1.05 -0.1644 0.5374   1.05 -0.1594 0.5625   1.05 -0.15 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.172 0.5095   1.05 -0.1786 0.5161   1.05 -0.1644 0.5374   1.05 -0.1557 0.5338 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.1963 0.4932   1.05 -0.1999 0.5019   1.05 -0.1786 0.5161   1.05 -0.172 0.5095 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 0.4875   1.05 -0.225 0.4969   1.05 -0.1999 0.5019   1.05 -0.1963 0.4932 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2537 0.4932   1.05 -0.2501 0.5019   1.05 -0.225 0.4969   1.05 -0.225 0.4875 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.278 0.5095   1.05 -0.2714 0.5161   1.05 -0.2501 0.5019   1.05 -0.2537 0.4932 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2943 0.5338   1.05 -0.2856 0.5374   1.05 -0.2714 0.5161   1.05 -0.278 0.5095 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.3 0.5625   1.05 -0.2906 0.5625   1.05 -0.2856 0.5374   1.05 -0.2943 0.5338 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2943 0.5912   1.05 -0.2856 0.5876   1.05 -0.2906 0.5625   1.05 -0.3 0.5625 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.278 0.6155   1.05 -0.2714 0.6089   1.05 -0.2856 0.5876   1.05 -0.2943 0.5912 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.2537 0.6318   1.05 -0.2501 0.6231   1.05 -0.2714 0.6089   1.05 -0.278 0.6155 LAYER masakaripanel
+QUAD ld_blue 1.05 -0.225 0.6375   1.05 -0.225 0.6281   1.05 -0.2501 0.6231   1.05 -0.2537 0.6318 LAYER masakaripanel
+TRI ld_blue 1.05 -0.1557 0.5338   1.05 -0.15 0.5625   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.172 0.5095   1.05 -0.1557 0.5338   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.1963 0.4932   1.05 -0.172 0.5095   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.225 0.4875   1.05 -0.1963 0.4932   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.2537 0.4932   1.05 -0.225 0.4875   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.278 0.5095   1.05 -0.2537 0.4932   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.2943 0.5338   1.05 -0.278 0.5095   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.3 0.5625   1.05 -0.2943 0.5338   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.2943 0.4412   1.05 -0.3 0.4125   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.278 0.4655   1.05 -0.2943 0.4412   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.2537 0.4818   1.05 -0.278 0.4655   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.225 0.4875   1.05 -0.2537 0.4818   1.05 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.1963 0.4818   1.05 -0.225 0.4875   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.172 0.4655   1.05 -0.1963 0.4818   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.1557 0.4412   1.05 -0.172 0.4655   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 1.05 -0.15 0.4125   1.05 -0.1557 0.4412   1.05 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 0.975 -0.2943 0.4412   0.975 -0.3 0.4875   0.975 -0.3 0.4125 LAYER masakaripanel
+TRI ld_blue 0.975 -0.278 0.4655   0.975 -0.3 0.4875   0.975 -0.2943 0.4412 LAYER masakaripanel
+TRI ld_blue 0.975 -0.2537 0.4818   0.975 -0.3 0.4875   0.975 -0.278 0.4655 LAYER masakaripanel
+TRI ld_blue 0.975 -0.225 0.4875   0.975 -0.3 0.4875   0.975 -0.2537 0.4818 LAYER masakaripanel
+TRI ld_blue 0.975 -0.1963 0.4818   0.975 -0.15 0.4875   0.975 -0.225 0.4875 LAYER masakaripanel
+TRI ld_blue 0.975 -0.172 0.4655   0.975 -0.15 0.4875   0.975 -0.1963 0.4818 LAYER masakaripanel
+TRI ld_blue 0.975 -0.1557 0.4412   0.975 -0.15 0.4875   0.975 -0.172 0.4655 LAYER masakaripanel
+TRI ld_blue 0.975 -0.15 0.4125   0.975 -0.15 0.4875   0.975 -0.1557 0.4412 LAYER masakaripanel
+QUAD ld_blue 0.975 -0.3 0.4875   0.975 -0.15 0.4875   0.975 -0.15 0.5625   0.975 -0.3 0.5625 LAYER masakaripanel
+TRI ld_blue 0.9 -0.2943 0.4412   0.9 -0.3 0.4125   0.9 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.278 0.4655   0.9 -0.2943 0.4412   0.9 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.2537 0.4818   0.9 -0.278 0.4655   0.9 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.225 0.4875   0.9 -0.2537 0.4818   0.9 -0.3 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.1963 0.4818   0.9 -0.225 0.4875   0.9 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.172 0.4655   0.9 -0.1963 0.4818   0.9 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.1557 0.4412   0.9 -0.172 0.4655   0.9 -0.15 0.4875 LAYER masakaripanel
+TRI ld_blue 0.9 -0.15 0.4125   0.9 -0.1557 0.4412   0.9 -0.15 0.4875 LAYER masakaripanel
+QUAD ld_blue 0.9 -0.15 0.4875   0.9 -0.3 0.4875   0.9 -0.3 0.5625   0.9 -0.15 0.5625 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6938 0 -0.2063   -0.6866 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6866 0 -0.2048   -0.6805 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6805 0 -0.2008   -0.6764 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6764 0 -0.1947   -0.675 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.675 0 -0.1875   -0.6764 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6764 0 -0.1803   -0.6805 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6805 0 -0.1742   -0.6866 0 -0.1702 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 -0.1875   -0.6866 0 -0.1702   -0.6938 0 -0.1688 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8134 0 -0.2048   -0.8063 0 -0.2063 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8195 0 -0.2008   -0.8134 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8236 0 -0.1947   -0.8195 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.825 0 -0.1875   -0.8236 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8236 0 -0.1803   -0.825 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8195 0 -0.1742   -0.8236 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8134 0 -0.1702   -0.8195 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 -0.1875   -0.8063 0 -0.1688   -0.8134 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.6866 0 -0.2048   -0.6938 0 -0.2063   -0.6938 0.075 -0.2063   -0.6866 0.075 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.6805 0 -0.2008   -0.6866 0 -0.2048   -0.6866 0.075 -0.2048   -0.6805 0.075 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.6764 0 -0.1947   -0.6805 0 -0.2008   -0.6805 0.075 -0.2008   -0.6764 0.075 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.675 0 -0.1875   -0.6764 0 -0.1947   -0.6764 0.075 -0.1947   -0.675 0.075 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.6764 0 -0.1803   -0.675 0 -0.1875   -0.675 0.075 -0.1875   -0.6764 0.075 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.6805 0 -0.1742   -0.6764 0 -0.1803   -0.6764 0.075 -0.1803   -0.6805 0.075 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.6866 0 -0.1702   -0.6805 0 -0.1742   -0.6805 0.075 -0.1742   -0.6866 0.075 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 -0.1688   -0.6866 0 -0.1702   -0.6866 0.075 -0.1702   -0.6938 0.075 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.8134 0 -0.2048   -0.8134 0.075 -0.2048   -0.8063 0.075 -0.2063   -0.8063 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.8195 0 -0.2008   -0.8195 0.075 -0.2008   -0.8134 0.075 -0.2048   -0.8134 0 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.8236 0 -0.1947   -0.8236 0.075 -0.1947   -0.8195 0.075 -0.2008   -0.8195 0 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.825 0 -0.1875   -0.825 0.075 -0.1875   -0.8236 0.075 -0.1947   -0.8236 0 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.8236 0 -0.1803   -0.8236 0.075 -0.1803   -0.825 0.075 -0.1875   -0.825 0 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.8195 0 -0.1742   -0.8195 0.075 -0.1742   -0.8236 0.075 -0.1803   -0.8236 0 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.8134 0 -0.1702   -0.8134 0.075 -0.1702   -0.8195 0.075 -0.1742   -0.8195 0 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.8063 0 -0.1688   -0.8063 0.075 -0.1688   -0.8134 0.075 -0.1702   -0.8134 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 -0.2063   -0.6938 0 -0.1688   -0.8063 0 -0.1688   -0.8063 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.8063 0 -0.2063   -0.8063 0.075 -0.2063   -0.6938 0.075 -0.2063   -0.6938 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 -0.1688   -0.6938 0.075 -0.1688   -0.8063 0.075 -0.1688   -0.8063 0 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 -0.375   -0.375 0 -0.375   -0.375 0 -0.3   -1.125 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0   -1.125 0 0   -1.125 0 -0.075   -0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.075   -0.45 0 -0.075   -0.45 0 -0.3   -0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 -0.3   -1.05 0 -0.3   -1.05 0 -0.075   -1.125 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 0   -1.125 0.075 0   -1.125 0.075 -0.375   -1.125 0 -0.375 LAYER masakaripanel
+QUAD ld_color_28 -0.45 0 -0.075   -0.45 0.075 -0.075   -0.45 0.075 -0.3   -0.45 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.05 0 -0.3   -1.05 0.075 -0.3   -1.05 0.075 -0.075   -1.05 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 -0.3   -1.125 0.15 -0.3   -1.125 0.15 -0.375   -1.125 0.075 -0.375 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 -0.15   -1.125 0.15 -0.15   -1.125 0.15 -0.225   -1.125 0.075 -0.225 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0   -1.125 0.15 0   -1.125 0.15 -0.075   -1.125 0.075 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 -0.3   -0.45 0.075 -0.3   -0.45 0.075 -0.075   -0.375 0.075 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 -0.075   -1.05 0.075 -0.075   -1.05 0.075 -0.3   -1.125 0.075 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.05 0.075 -0.225   -0.45 0.075 -0.225   -0.45 0.075 -0.15   -1.05 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 -0.375   -1.125 0.15 -0.375   -0.375 0.15 -0.375   -0.375 0 -0.375 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.3   -0.375 0.15 -0.3   -1.125 0.15 -0.3   -1.125 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 -0.225   -1.125 0.15 -0.225   -0.375 0.15 -0.225   -0.375 0.075 -0.225 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 -0.15   -0.375 0.15 -0.15   -1.125 0.15 -0.15   -1.125 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 -0.075   -1.125 0.15 -0.075   -0.375 0.15 -0.075   -0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 -0.375   -1.125 0.15 -0.375   -1.125 0.15 -0.3   -0.375 0.15 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 -0.225   -1.125 0.15 -0.225   -1.125 0.15 -0.15   -0.375 0.15 -0.15 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 -0.075   -1.125 0.15 -0.075   -1.125 0.15 0   -0.375 0.15 0 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0563 0 -0.2063   0.0634 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0634 0 -0.2048   0.0695 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0695 0 -0.2008   0.0736 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0736 0 -0.1947   0.075 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.075 0 -0.1875   0.0736 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0736 0 -0.1803   0.0695 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0695 0 -0.1742   0.0634 0 -0.1702 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 -0.1875   0.0634 0 -0.1702   0.0563 0 -0.1688 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0634 0 -0.2048   -0.0563 0 -0.2063 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0695 0 -0.2008   -0.0634 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0736 0 -0.1947   -0.0695 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.075 0 -0.1875   -0.0736 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0736 0 -0.1803   -0.075 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0695 0 -0.1742   -0.0736 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0634 0 -0.1702   -0.0695 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 -0.1875   -0.0563 0 -0.1688   -0.0634 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.0634 0 -0.2048   0.0563 0 -0.2063   0.0563 0.075 -0.2063   0.0634 0.075 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.0695 0 -0.2008   0.0634 0 -0.2048   0.0634 0.075 -0.2048   0.0695 0.075 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.0736 0 -0.1947   0.0695 0 -0.2008   0.0695 0.075 -0.2008   0.0736 0.075 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.075 0 -0.1875   0.0736 0 -0.1947   0.0736 0.075 -0.1947   0.075 0.075 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.0736 0 -0.1803   0.075 0 -0.1875   0.075 0.075 -0.1875   0.0736 0.075 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.0695 0 -0.1742   0.0736 0 -0.1803   0.0736 0.075 -0.1803   0.0695 0.075 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.0634 0 -0.1702   0.0695 0 -0.1742   0.0695 0.075 -0.1742   0.0634 0.075 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 -0.1688   0.0634 0 -0.1702   0.0634 0.075 -0.1702   0.0563 0.075 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.0634 0 -0.2048   -0.0634 0.075 -0.2048   -0.0563 0.075 -0.2063   -0.0563 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.0695 0 -0.2008   -0.0695 0.075 -0.2008   -0.0634 0.075 -0.2048   -0.0634 0 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.0736 0 -0.1947   -0.0736 0.075 -0.1947   -0.0695 0.075 -0.2008   -0.0695 0 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.075 0 -0.1875   -0.075 0.075 -0.1875   -0.0736 0.075 -0.1947   -0.0736 0 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.0736 0 -0.1803   -0.0736 0.075 -0.1803   -0.075 0.075 -0.1875   -0.075 0 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.0695 0 -0.1742   -0.0695 0.075 -0.1742   -0.0736 0.075 -0.1803   -0.0736 0 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.0634 0 -0.1702   -0.0634 0.075 -0.1702   -0.0695 0.075 -0.1742   -0.0695 0 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.0563 0 -0.1688   -0.0563 0.075 -0.1688   -0.0634 0.075 -0.1702   -0.0634 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 -0.2063   0.0563 0 -0.1688   -0.0563 0 -0.1688   -0.0563 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.0563 0 -0.2063   -0.0563 0.075 -0.2063   0.0563 0.075 -0.2063   0.0563 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 -0.1688   0.0563 0.075 -0.1688   -0.0563 0.075 -0.1688   -0.0563 0 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.375   0.375 0 -0.375   0.375 0 -0.3   -0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0   -0.375 0 0   -0.375 0 -0.075   0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.075   0.3 0 -0.075   0.3 0 -0.3   0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.3   -0.3 0 -0.3   -0.3 0 -0.075   -0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 0.3 0 -0.075   0.3 0.075 -0.075   0.3 0.075 -0.3   0.3 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.3 0 -0.3   -0.3 0.075 -0.3   -0.3 0.075 -0.075   -0.3 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 -0.3   0.3 0.075 -0.3   0.3 0.075 -0.075   0.375 0.075 -0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 -0.075   -0.3 0.075 -0.075   -0.3 0.075 -0.3   -0.375 0.075 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.3 0.075 -0.225   0.3 0.075 -0.225   0.3 0.075 -0.15   -0.3 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.375   -0.375 0.15 -0.375   0.375 0.15 -0.375   0.375 0 -0.375 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.3   0.375 0.15 -0.3   -0.375 0.15 -0.3   -0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 -0.225   -0.375 0.15 -0.225   0.375 0.15 -0.225   0.375 0.075 -0.225 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 -0.15   0.375 0.15 -0.15   -0.375 0.15 -0.15   -0.375 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 -0.075   -0.375 0.15 -0.075   0.375 0.15 -0.075   0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 -0.375   -0.375 0.15 -0.375   -0.375 0.15 -0.3   0.375 0.15 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 -0.225   -0.375 0.15 -0.225   -0.375 0.15 -0.15   0.375 0.15 -0.15 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 -0.075   -0.375 0.15 -0.075   -0.375 0.15 0   0.375 0.15 0 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8063 0 -0.2063   0.8134 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8134 0 -0.2048   0.8195 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8195 0 -0.2008   0.8236 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8236 0 -0.1947   0.825 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.825 0 -0.1875   0.8236 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8236 0 -0.1803   0.8195 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8195 0 -0.1742   0.8134 0 -0.1702 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 -0.1875   0.8134 0 -0.1702   0.8063 0 -0.1688 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6866 0 -0.2048   0.6938 0 -0.2063 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6805 0 -0.2008   0.6866 0 -0.2048 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6764 0 -0.1947   0.6805 0 -0.2008 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.675 0 -0.1875   0.6764 0 -0.1947 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6764 0 -0.1803   0.675 0 -0.1875 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6805 0 -0.1742   0.6764 0 -0.1803 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6866 0 -0.1702   0.6805 0 -0.1742 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 -0.1875   0.6938 0 -0.1688   0.6866 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.8134 0 -0.2048   0.8063 0 -0.2063   0.8063 0.075 -0.2063   0.8134 0.075 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.8195 0 -0.2008   0.8134 0 -0.2048   0.8134 0.075 -0.2048   0.8195 0.075 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.8236 0 -0.1947   0.8195 0 -0.2008   0.8195 0.075 -0.2008   0.8236 0.075 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.825 0 -0.1875   0.8236 0 -0.1947   0.8236 0.075 -0.1947   0.825 0.075 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.8236 0 -0.1803   0.825 0 -0.1875   0.825 0.075 -0.1875   0.8236 0.075 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.8195 0 -0.1742   0.8236 0 -0.1803   0.8236 0.075 -0.1803   0.8195 0.075 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.8134 0 -0.1702   0.8195 0 -0.1742   0.8195 0.075 -0.1742   0.8134 0.075 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 -0.1688   0.8134 0 -0.1702   0.8134 0.075 -0.1702   0.8063 0.075 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.6866 0 -0.2048   0.6866 0.075 -0.2048   0.6938 0.075 -0.2063   0.6938 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.6805 0 -0.2008   0.6805 0.075 -0.2008   0.6866 0.075 -0.2048   0.6866 0 -0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.6764 0 -0.1947   0.6764 0.075 -0.1947   0.6805 0.075 -0.2008   0.6805 0 -0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.675 0 -0.1875   0.675 0.075 -0.1875   0.6764 0.075 -0.1947   0.6764 0 -0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.6764 0 -0.1803   0.6764 0.075 -0.1803   0.675 0.075 -0.1875   0.675 0 -0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.6805 0 -0.1742   0.6805 0.075 -0.1742   0.6764 0.075 -0.1803   0.6764 0 -0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.6866 0 -0.1702   0.6866 0.075 -0.1702   0.6805 0.075 -0.1742   0.6805 0 -0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.6938 0 -0.1688   0.6938 0.075 -0.1688   0.6866 0.075 -0.1702   0.6866 0 -0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 -0.2063   0.8063 0 -0.1688   0.6938 0 -0.1688   0.6938 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.6938 0 -0.2063   0.6938 0.075 -0.2063   0.8063 0.075 -0.2063   0.8063 0 -0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 -0.1688   0.8063 0.075 -0.1688   0.6938 0.075 -0.1688   0.6938 0 -0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.375   1.125 0 -0.375   1.125 0 -0.3   0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0   0.375 0 0   0.375 0 -0.075   1.125 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 -0.075   1.05 0 -0.075   1.05 0 -0.3   1.125 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.3   0.45 0 -0.3   0.45 0 -0.075   0.375 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 -0.375   1.125 0.075 -0.375   1.125 0.075 0   1.125 0 0 LAYER masakaripanel
+QUAD ld_color_28 1.05 0 -0.075   1.05 0.075 -0.075   1.05 0.075 -0.3   1.05 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.45 0 -0.3   0.45 0.075 -0.3   0.45 0.075 -0.075   0.45 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 -0.375   1.125 0.15 -0.375   1.125 0.15 -0.3   1.125 0.075 -0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 -0.225   1.125 0.15 -0.225   1.125 0.15 -0.15   1.125 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 -0.075   1.125 0.15 -0.075   1.125 0.15 0   1.125 0.075 0 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 -0.3   1.05 0.075 -0.3   1.05 0.075 -0.075   1.125 0.075 -0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 -0.075   0.45 0.075 -0.075   0.45 0.075 -0.3   0.375 0.075 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.45 0.075 -0.225   1.05 0.075 -0.225   1.05 0.075 -0.15   0.45 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.375   0.375 0.15 -0.375   1.125 0.15 -0.375   1.125 0 -0.375 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 -0.3   1.125 0.15 -0.3   0.375 0.15 -0.3   0.375 0 -0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 -0.225   0.375 0.15 -0.225   1.125 0.15 -0.225   1.125 0.075 -0.225 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 -0.15   1.125 0.15 -0.15   0.375 0.15 -0.15   0.375 0.075 -0.15 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 -0.075   0.375 0.15 -0.075   1.125 0.15 -0.075   1.125 0 -0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 -0.375   0.375 0.15 -0.375   0.375 0.15 -0.3   1.125 0.15 -0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 -0.225   0.375 0.15 -0.225   0.375 0.15 -0.15   1.125 0.15 -0.15 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 -0.075   0.375 0.15 -0.075   0.375 0.15 0   1.125 0.15 0 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6938 0 0.1688   -0.6866 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6866 0 0.1702   -0.6805 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6805 0 0.1742   -0.6764 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6764 0 0.1803   -0.675 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.675 0 0.1875   -0.6764 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6764 0 0.1947   -0.6805 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6805 0 0.2008   -0.6866 0 0.2048 LAYER masakaripanel
+TRI ld_color_28 -0.6938 0 0.1875   -0.6866 0 0.2048   -0.6938 0 0.2063 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8134 0 0.1702   -0.8063 0 0.1688 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8195 0 0.1742   -0.8134 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8236 0 0.1803   -0.8195 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.825 0 0.1875   -0.8236 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8236 0 0.1947   -0.825 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8195 0 0.2008   -0.8236 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8134 0 0.2048   -0.8195 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.8063 0 0.1875   -0.8063 0 0.2063   -0.8134 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.6866 0 0.1702   -0.6938 0 0.1688   -0.6938 0.075 0.1688   -0.6866 0.075 0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.6805 0 0.1742   -0.6866 0 0.1702   -0.6866 0.075 0.1702   -0.6805 0.075 0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.6764 0 0.1803   -0.6805 0 0.1742   -0.6805 0.075 0.1742   -0.6764 0.075 0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.675 0 0.1875   -0.6764 0 0.1803   -0.6764 0.075 0.1803   -0.675 0.075 0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.6764 0 0.1947   -0.675 0 0.1875   -0.675 0.075 0.1875   -0.6764 0.075 0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.6805 0 0.2008   -0.6764 0 0.1947   -0.6764 0.075 0.1947   -0.6805 0.075 0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.6866 0 0.2048   -0.6805 0 0.2008   -0.6805 0.075 0.2008   -0.6866 0.075 0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 0.2063   -0.6866 0 0.2048   -0.6866 0.075 0.2048   -0.6938 0.075 0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.8134 0 0.1702   -0.8134 0.075 0.1702   -0.8063 0.075 0.1688   -0.8063 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.8195 0 0.1742   -0.8195 0.075 0.1742   -0.8134 0.075 0.1702   -0.8134 0 0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.8236 0 0.1803   -0.8236 0.075 0.1803   -0.8195 0.075 0.1742   -0.8195 0 0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.825 0 0.1875   -0.825 0.075 0.1875   -0.8236 0.075 0.1803   -0.8236 0 0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.8236 0 0.1947   -0.8236 0.075 0.1947   -0.825 0.075 0.1875   -0.825 0 0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.8195 0 0.2008   -0.8195 0.075 0.2008   -0.8236 0.075 0.1947   -0.8236 0 0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.8134 0 0.2048   -0.8134 0.075 0.2048   -0.8195 0.075 0.2008   -0.8195 0 0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.8063 0 0.2063   -0.8063 0.075 0.2063   -0.8134 0.075 0.2048   -0.8134 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 0.1688   -0.6938 0 0.2063   -0.8063 0 0.2063   -0.8063 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.8063 0 0.1688   -0.8063 0.075 0.1688   -0.6938 0.075 0.1688   -0.6938 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.6938 0 0.2063   -0.6938 0.075 0.2063   -0.8063 0.075 0.2063   -0.8063 0 0.2063 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 0   -0.375 0 0   -0.375 0 0.075   -1.125 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.375   -1.125 0 0.375   -1.125 0 0.3   -0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.3   -0.45 0 0.3   -0.45 0 0.075   -0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 0.075   -1.05 0 0.075   -1.05 0 0.3   -1.125 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 0.375   -1.125 0.075 0.375   -1.125 0.075 0   -1.125 0 0 LAYER masakaripanel
+QUAD ld_color_28 -0.45 0 0.3   -0.45 0.075 0.3   -0.45 0.075 0.075   -0.45 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.05 0 0.075   -1.05 0.075 0.075   -1.05 0.075 0.3   -1.05 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0.075   -1.125 0.15 0.075   -1.125 0.15 0   -1.125 0.075 0 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0.225   -1.125 0.15 0.225   -1.125 0.15 0.15   -1.125 0.075 0.15 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0.375   -1.125 0.15 0.375   -1.125 0.15 0.3   -1.125 0.075 0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 0.075   -0.45 0.075 0.075   -0.45 0.075 0.3   -0.375 0.075 0.3 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0.3   -1.05 0.075 0.3   -1.05 0.075 0.075   -1.125 0.075 0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.05 0.075 0.15   -0.45 0.075 0.15   -0.45 0.075 0.225   -1.05 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.075   -0.375 0.15 0.075   -1.125 0.15 0.075   -1.125 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0.075 0.15   -1.125 0.15 0.15   -0.375 0.15 0.15   -0.375 0.075 0.15 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 0.225   -0.375 0.15 0.225   -1.125 0.15 0.225   -1.125 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 -1.125 0 0.3   -1.125 0.15 0.3   -0.375 0.15 0.3   -0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.375   -0.375 0.15 0.375   -1.125 0.15 0.375   -1.125 0 0.375 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 0   -1.125 0.15 0   -1.125 0.15 0.075   -0.375 0.15 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 0.15   -1.125 0.15 0.15   -1.125 0.15 0.225   -0.375 0.15 0.225 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.15 0.3   -1.125 0.15 0.3   -1.125 0.15 0.375   -0.375 0.15 0.375 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0563 0 0.1688   0.0634 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0634 0 0.1702   0.0695 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0695 0 0.1742   0.0736 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0736 0 0.1803   0.075 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.075 0 0.1875   0.0736 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0736 0 0.1947   0.0695 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0695 0 0.2008   0.0634 0 0.2048 LAYER masakaripanel
+TRI ld_color_28 0.0563 0 0.1875   0.0634 0 0.2048   0.0563 0 0.2063 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0634 0 0.1702   -0.0563 0 0.1688 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0695 0 0.1742   -0.0634 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0736 0 0.1803   -0.0695 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.075 0 0.1875   -0.0736 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0736 0 0.1947   -0.075 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0695 0 0.2008   -0.0736 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0634 0 0.2048   -0.0695 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 -0.0563 0 0.1875   -0.0563 0 0.2063   -0.0634 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.0634 0 0.1702   0.0563 0 0.1688   0.0563 0.075 0.1688   0.0634 0.075 0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.0695 0 0.1742   0.0634 0 0.1702   0.0634 0.075 0.1702   0.0695 0.075 0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.0736 0 0.1803   0.0695 0 0.1742   0.0695 0.075 0.1742   0.0736 0.075 0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.075 0 0.1875   0.0736 0 0.1803   0.0736 0.075 0.1803   0.075 0.075 0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.0736 0 0.1947   0.075 0 0.1875   0.075 0.075 0.1875   0.0736 0.075 0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.0695 0 0.2008   0.0736 0 0.1947   0.0736 0.075 0.1947   0.0695 0.075 0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.0634 0 0.2048   0.0695 0 0.2008   0.0695 0.075 0.2008   0.0634 0.075 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 0.2063   0.0634 0 0.2048   0.0634 0.075 0.2048   0.0563 0.075 0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.0634 0 0.1702   -0.0634 0.075 0.1702   -0.0563 0.075 0.1688   -0.0563 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.0695 0 0.1742   -0.0695 0.075 0.1742   -0.0634 0.075 0.1702   -0.0634 0 0.1702 LAYER masakaripanel
+QUAD ld_color_28 -0.0736 0 0.1803   -0.0736 0.075 0.1803   -0.0695 0.075 0.1742   -0.0695 0 0.1742 LAYER masakaripanel
+QUAD ld_color_28 -0.075 0 0.1875   -0.075 0.075 0.1875   -0.0736 0.075 0.1803   -0.0736 0 0.1803 LAYER masakaripanel
+QUAD ld_color_28 -0.0736 0 0.1947   -0.0736 0.075 0.1947   -0.075 0.075 0.1875   -0.075 0 0.1875 LAYER masakaripanel
+QUAD ld_color_28 -0.0695 0 0.2008   -0.0695 0.075 0.2008   -0.0736 0.075 0.1947   -0.0736 0 0.1947 LAYER masakaripanel
+QUAD ld_color_28 -0.0634 0 0.2048   -0.0634 0.075 0.2048   -0.0695 0.075 0.2008   -0.0695 0 0.2008 LAYER masakaripanel
+QUAD ld_color_28 -0.0563 0 0.2063   -0.0563 0.075 0.2063   -0.0634 0.075 0.2048   -0.0634 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 0.1688   0.0563 0 0.2063   -0.0563 0 0.2063   -0.0563 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 -0.0563 0 0.1688   -0.0563 0.075 0.1688   0.0563 0.075 0.1688   0.0563 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.0563 0 0.2063   0.0563 0.075 0.2063   -0.0563 0.075 0.2063   -0.0563 0 0.2063 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0   0.375 0 0   0.375 0 0.075   -0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.375   -0.375 0 0.375   -0.375 0 0.3   0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.3   0.3 0 0.3   0.3 0 0.075   0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.075   -0.3 0 0.075   -0.3 0 0.3   -0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 0.3 0 0.3   0.3 0.075 0.3   0.3 0.075 0.075   0.3 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.3 0 0.075   -0.3 0.075 0.075   -0.3 0.075 0.3   -0.3 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 0.075   0.3 0.075 0.075   0.3 0.075 0.3   0.375 0.075 0.3 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 0.3   -0.3 0.075 0.3   -0.3 0.075 0.075   -0.375 0.075 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.3 0.075 0.15   0.3 0.075 0.15   0.3 0.075 0.225   -0.3 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.075   0.375 0.15 0.075   -0.375 0.15 0.075   -0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0.075 0.15   -0.375 0.15 0.15   0.375 0.15 0.15   0.375 0.075 0.15 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 0.225   0.375 0.15 0.225   -0.375 0.15 0.225   -0.375 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 -0.375 0 0.3   -0.375 0.15 0.3   0.375 0.15 0.3   0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.375   0.375 0.15 0.375   -0.375 0.15 0.375   -0.375 0 0.375 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 0   -0.375 0.15 0   -0.375 0.15 0.075   0.375 0.15 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 0.15   -0.375 0.15 0.15   -0.375 0.15 0.225   0.375 0.15 0.225 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.15 0.3   -0.375 0.15 0.3   -0.375 0.15 0.375   0.375 0.15 0.375 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8063 0 0.1688   0.8134 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8134 0 0.1702   0.8195 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8195 0 0.1742   0.8236 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8236 0 0.1803   0.825 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.825 0 0.1875   0.8236 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8236 0 0.1947   0.8195 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8195 0 0.2008   0.8134 0 0.2048 LAYER masakaripanel
+TRI ld_color_28 0.8063 0 0.1875   0.8134 0 0.2048   0.8063 0 0.2063 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6866 0 0.1702   0.6938 0 0.1688 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6805 0 0.1742   0.6866 0 0.1702 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6764 0 0.1803   0.6805 0 0.1742 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.675 0 0.1875   0.6764 0 0.1803 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6764 0 0.1947   0.675 0 0.1875 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6805 0 0.2008   0.6764 0 0.1947 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6866 0 0.2048   0.6805 0 0.2008 LAYER masakaripanel
+TRI ld_color_28 0.6938 0 0.1875   0.6938 0 0.2063   0.6866 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.8134 0 0.1702   0.8063 0 0.1688   0.8063 0.075 0.1688   0.8134 0.075 0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.8195 0 0.1742   0.8134 0 0.1702   0.8134 0.075 0.1702   0.8195 0.075 0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.8236 0 0.1803   0.8195 0 0.1742   0.8195 0.075 0.1742   0.8236 0.075 0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.825 0 0.1875   0.8236 0 0.1803   0.8236 0.075 0.1803   0.825 0.075 0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.8236 0 0.1947   0.825 0 0.1875   0.825 0.075 0.1875   0.8236 0.075 0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.8195 0 0.2008   0.8236 0 0.1947   0.8236 0.075 0.1947   0.8195 0.075 0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.8134 0 0.2048   0.8195 0 0.2008   0.8195 0.075 0.2008   0.8134 0.075 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 0.2063   0.8134 0 0.2048   0.8134 0.075 0.2048   0.8063 0.075 0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.6866 0 0.1702   0.6866 0.075 0.1702   0.6938 0.075 0.1688   0.6938 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.6805 0 0.1742   0.6805 0.075 0.1742   0.6866 0.075 0.1702   0.6866 0 0.1702 LAYER masakaripanel
+QUAD ld_color_28 0.6764 0 0.1803   0.6764 0.075 0.1803   0.6805 0.075 0.1742   0.6805 0 0.1742 LAYER masakaripanel
+QUAD ld_color_28 0.675 0 0.1875   0.675 0.075 0.1875   0.6764 0.075 0.1803   0.6764 0 0.1803 LAYER masakaripanel
+QUAD ld_color_28 0.6764 0 0.1947   0.6764 0.075 0.1947   0.675 0.075 0.1875   0.675 0 0.1875 LAYER masakaripanel
+QUAD ld_color_28 0.6805 0 0.2008   0.6805 0.075 0.2008   0.6764 0.075 0.1947   0.6764 0 0.1947 LAYER masakaripanel
+QUAD ld_color_28 0.6866 0 0.2048   0.6866 0.075 0.2048   0.6805 0.075 0.2008   0.6805 0 0.2008 LAYER masakaripanel
+QUAD ld_color_28 0.6938 0 0.2063   0.6938 0.075 0.2063   0.6866 0.075 0.2048   0.6866 0 0.2048 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 0.1688   0.8063 0 0.2063   0.6938 0 0.2063   0.6938 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.6938 0 0.1688   0.6938 0.075 0.1688   0.8063 0.075 0.1688   0.8063 0 0.1688 LAYER masakaripanel
+QUAD ld_color_28 0.8063 0 0.2063   0.8063 0.075 0.2063   0.6938 0.075 0.2063   0.6938 0 0.2063 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0   1.125 0 0   1.125 0 0.075   0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0.375   0.375 0 0.375   0.375 0 0.3   1.125 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0.3   1.05 0 0.3   1.05 0 0.075   1.125 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.075   0.45 0 0.075   0.45 0 0.3   0.375 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0   1.125 0.075 0   1.125 0.075 0.375   1.125 0 0.375 LAYER masakaripanel
+QUAD ld_color_28 1.05 0 0.3   1.05 0.075 0.3   1.05 0.075 0.075   1.05 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.45 0 0.075   0.45 0.075 0.075   0.45 0.075 0.3   0.45 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 0   1.125 0.15 0   1.125 0.15 0.075   1.125 0.075 0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 0.15   1.125 0.15 0.15   1.125 0.15 0.225   1.125 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 0.3   1.125 0.15 0.3   1.125 0.15 0.375   1.125 0.075 0.375 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 0.075   1.05 0.075 0.075   1.05 0.075 0.3   1.125 0.075 0.3 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 0.3   0.45 0.075 0.3   0.45 0.075 0.075   0.375 0.075 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.45 0.075 0.15   1.05 0.075 0.15   1.05 0.075 0.225   0.45 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0.075   1.125 0.15 0.075   0.375 0.15 0.075   0.375 0 0.075 LAYER masakaripanel
+QUAD ld_color_28 0.375 0.075 0.15   0.375 0.15 0.15   1.125 0.15 0.15   1.125 0.075 0.15 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.075 0.225   1.125 0.15 0.225   0.375 0.15 0.225   0.375 0.075 0.225 LAYER masakaripanel
+QUAD ld_color_28 0.375 0 0.3   0.375 0.15 0.3   1.125 0.15 0.3   1.125 0 0.3 LAYER masakaripanel
+QUAD ld_color_28 1.125 0 0.375   1.125 0.15 0.375   0.375 0.15 0.375   0.375 0 0.375 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 0   0.375 0.15 0   0.375 0.15 0.075   1.125 0.15 0.075 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 0.15   0.375 0.15 0.15   0.375 0.15 0.225   1.125 0.15 0.225 LAYER masakaripanel
+QUAD ld_color_28 1.125 0.15 0.3   0.375 0.15 0.3   0.375 0.15 0.375   1.125 0.15 0.375 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.1125 0.2438 0.5625   -0.1039 0.2438 0.5194 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.1039 0.2438 0.5194   -0.0795 0.2438 0.483 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.0795 0.2438 0.483   -0.0431 0.2438 0.4586 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.0431 0.2438 0.4586   0 0.2438 0.45 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0 0.2438 0.45   0.0431 0.2438 0.4586 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.0431 0.2438 0.4586   0.0795 0.2438 0.483 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.0795 0.2438 0.483   0.1039 0.2438 0.5194 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.1039 0.2438 0.5194   0.1125 0.2438 0.5625 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.1125 0.2438 0.5625   0.1039 0.2438 0.6056 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.1039 0.2438 0.6056   0.0795 0.2438 0.642 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.0795 0.2438 0.642   0.0431 0.2438 0.6664 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0.0431 0.2438 0.6664   0 0.2438 0.675 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   0 0.2438 0.675   -0.0431 0.2438 0.6664 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.0431 0.2438 0.6664   -0.0795 0.2438 0.642 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.0795 0.2438 0.642   -0.1039 0.2438 0.6056 LAYER masakaripanel
+TRI ld_dark_gray 0 0.2438 0.5625   -0.1039 0.2438 0.6056   -0.1125 0.2438 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.2438 0.3893   0.0574 0.2438 0.4239   0 0.2438 0.4125   0 0.2438 0.375 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.2438 0.4299   0.1061 0.2438 0.4564   0.0574 0.2438 0.4239   0.0718 0.2438 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.2438 0.4907   0.1386 0.2438 0.5051   0.1061 0.2438 0.4564   0.1326 0.2438 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray 0.1875 0.2438 0.5625   0.15 0.2438 0.5625   0.1386 0.2438 0.5051   0.1732 0.2438 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.2438 0.6343   0.1386 0.2438 0.6199   0.15 0.2438 0.5625   0.1875 0.2438 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.2438 0.6951   0.1061 0.2438 0.6686   0.1386 0.2438 0.6199   0.1732 0.2438 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.2438 0.7357   0.0574 0.2438 0.7011   0.1061 0.2438 0.6686   0.1326 0.2438 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.2438 0.75   0 0.2438 0.7125   0.0574 0.2438 0.7011   0.0718 0.2438 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.2438 0.7357   -0.0574 0.2438 0.7011   0 0.2438 0.7125   0 0.2438 0.75 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.2438 0.6951   -0.1061 0.2438 0.6686   -0.0574 0.2438 0.7011   -0.0718 0.2438 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.2438 0.6343   -0.1386 0.2438 0.6199   -0.1061 0.2438 0.6686   -0.1326 0.2438 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray -0.1875 0.2438 0.5625   -0.15 0.2438 0.5625   -0.1386 0.2438 0.6199   -0.1732 0.2438 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.2438 0.4907   -0.1386 0.2438 0.5051   -0.15 0.2438 0.5625   -0.1875 0.2438 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.2438 0.4299   -0.1061 0.2438 0.4564   -0.1386 0.2438 0.5051   -0.1732 0.2438 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.2438 0.3893   -0.0574 0.2438 0.4239   -0.1061 0.2438 0.4564   -0.1326 0.2438 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.2438 0.375   0 0.2438 0.4125   -0.0574 0.2438 0.4239   -0.0718 0.2438 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray 0.1875 0.2438 0.5625   0.1732 0.2438 0.4907   0.1732 0.3 0.4907   0.1875 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.2438 0.4907   0.1326 0.2438 0.4299   0.1326 0.3 0.4299   0.1732 0.3 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.2438 0.4299   0.0718 0.2438 0.3893   0.0718 0.3 0.3893   0.1326 0.3 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.2438 0.3893   0 0.2438 0.375   0 0.3 0.375   0.0718 0.3 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.2438 0.375   -0.0718 0.2438 0.3893   -0.0718 0.3 0.3893   0 0.3 0.375 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.2438 0.3893   -0.1326 0.2438 0.4299   -0.1326 0.3 0.4299   -0.0718 0.3 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.2438 0.4299   -0.1732 0.2438 0.4907   -0.1732 0.3 0.4907   -0.1326 0.3 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.2438 0.4907   -0.1875 0.2438 0.5625   -0.1875 0.3 0.5625   -0.1732 0.3 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray -0.1875 0.2438 0.5625   -0.1732 0.2438 0.6343   -0.1732 0.3 0.6343   -0.1875 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.2438 0.6343   -0.1326 0.2438 0.6951   -0.1326 0.3 0.6951   -0.1732 0.3 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.2438 0.6951   -0.0718 0.2438 0.7357   -0.0718 0.3 0.7357   -0.1326 0.3 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.2438 0.7357   0 0.2438 0.75   0 0.3 0.75   -0.0718 0.3 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.2438 0.75   0.0718 0.2438 0.7357   0.0718 0.3 0.7357   0 0.3 0.75 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.2438 0.7357   0.1326 0.2438 0.6951   0.1326 0.3 0.6951   0.0718 0.3 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.2438 0.6951   0.1732 0.2438 0.6343   0.1732 0.3 0.6343   0.1326 0.3 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.2438 0.6343   0.1875 0.2438 0.5625   0.1875 0.3 0.5625   0.1732 0.3 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.3 0.3893   -0.0574 0.3 0.4239   0 0.3 0.4125   0 0.3 0.375 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.3 0.4299   -0.1061 0.3 0.4564   -0.0574 0.3 0.4239   -0.0718 0.3 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.3 0.4907   -0.1386 0.3 0.5051   -0.1061 0.3 0.4564   -0.1326 0.3 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray -0.1875 0.3 0.5625   -0.15 0.3 0.5625   -0.1386 0.3 0.5051   -0.1732 0.3 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray -0.1732 0.3 0.6343   -0.1386 0.3 0.6199   -0.15 0.3 0.5625   -0.1875 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray -0.1326 0.3 0.6951   -0.1061 0.3 0.6686   -0.1386 0.3 0.6199   -0.1732 0.3 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray -0.0718 0.3 0.7357   -0.0574 0.3 0.7011   -0.1061 0.3 0.6686   -0.1326 0.3 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.3 0.75   0 0.3 0.7125   -0.0574 0.3 0.7011   -0.0718 0.3 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.3 0.7357   0.0574 0.3 0.7011   0 0.3 0.7125   0 0.3 0.75 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.3 0.6951   0.1061 0.3 0.6686   0.0574 0.3 0.7011   0.0718 0.3 0.7357 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.3 0.6343   0.1386 0.3 0.6199   0.1061 0.3 0.6686   0.1326 0.3 0.6951 LAYER masakaripanel
+QUAD ld_dark_gray 0.1875 0.3 0.5625   0.15 0.3 0.5625   0.1386 0.3 0.6199   0.1732 0.3 0.6343 LAYER masakaripanel
+QUAD ld_dark_gray 0.1732 0.3 0.4907   0.1386 0.3 0.5051   0.15 0.3 0.5625   0.1875 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray 0.1326 0.3 0.4299   0.1061 0.3 0.4564   0.1386 0.3 0.5051   0.1732 0.3 0.4907 LAYER masakaripanel
+QUAD ld_dark_gray 0.0718 0.3 0.3893   0.0574 0.3 0.4239   0.1061 0.3 0.4564   0.1326 0.3 0.4299 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.3 0.375   0 0.3 0.4125   0.0574 0.3 0.4239   0.0718 0.3 0.3893 LAYER masakaripanel
+QUAD ld_dark_gray -0.0574 0.3 0.4239   -0.0431 0.3 0.4586   0 0.3 0.45   0 0.3 0.4125 LAYER masakaripanel
+QUAD ld_dark_gray -0.1061 0.3 0.4564   -0.0795 0.3 0.483   -0.0431 0.3 0.4586   -0.0574 0.3 0.4239 LAYER masakaripanel
+QUAD ld_dark_gray -0.1386 0.3 0.5051   -0.1039 0.3 0.5194   -0.0795 0.3 0.483   -0.1061 0.3 0.4564 LAYER masakaripanel
+QUAD ld_dark_gray -0.15 0.3 0.5625   -0.1125 0.3 0.5625   -0.1039 0.3 0.5194   -0.1386 0.3 0.5051 LAYER masakaripanel
+QUAD ld_dark_gray -0.1386 0.3 0.6199   -0.1039 0.3 0.6056   -0.1125 0.3 0.5625   -0.15 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray -0.1061 0.3 0.6686   -0.0795 0.3 0.642   -0.1039 0.3 0.6056   -0.1386 0.3 0.6199 LAYER masakaripanel
+QUAD ld_dark_gray -0.0574 0.3 0.7011   -0.0431 0.3 0.6664   -0.0795 0.3 0.642   -0.1061 0.3 0.6686 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.3 0.7125   0 0.3 0.675   -0.0431 0.3 0.6664   -0.0574 0.3 0.7011 LAYER masakaripanel
+QUAD ld_dark_gray 0.0574 0.3 0.7011   0.0431 0.3 0.6664   0 0.3 0.675   0 0.3 0.7125 LAYER masakaripanel
+QUAD ld_dark_gray 0.1061 0.3 0.6686   0.0795 0.3 0.642   0.0431 0.3 0.6664   0.0574 0.3 0.7011 LAYER masakaripanel
+QUAD ld_dark_gray 0.1386 0.3 0.6199   0.1039 0.3 0.6056   0.0795 0.3 0.642   0.1061 0.3 0.6686 LAYER masakaripanel
+QUAD ld_dark_gray 0.15 0.3 0.5625   0.1125 0.3 0.5625   0.1039 0.3 0.6056   0.1386 0.3 0.6199 LAYER masakaripanel
+QUAD ld_dark_gray 0.1386 0.3 0.5051   0.1039 0.3 0.5194   0.1125 0.3 0.5625   0.15 0.3 0.5625 LAYER masakaripanel
+QUAD ld_dark_gray 0.1061 0.3 0.4564   0.0795 0.3 0.483   0.1039 0.3 0.5194   0.1386 0.3 0.5051 LAYER masakaripanel
+QUAD ld_dark_gray 0.0574 0.3 0.4239   0.0431 0.3 0.4586   0.0795 0.3 0.483   0.1061 0.3 0.4564 LAYER masakaripanel
+QUAD ld_dark_gray 0 0.3 0.4125   0 0.3 0.45   0.0431 0.3 0.4586   0.0574 0.3 0.4239 LAYER masakaripanel
+

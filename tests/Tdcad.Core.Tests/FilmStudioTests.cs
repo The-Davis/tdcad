@@ -1619,7 +1619,7 @@ public sealed class FilmStudioTests
         var cur = new DirectoryInfo(AppContext.BaseDirectory);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string c = Path.Combine(cur.FullName, "Models", "Mechs", "Atlas");
+            string c = Path.Combine(cur.FullName, "Models", "Mechs", "Assault", "Atlas");
             if (File.Exists(Path.Combine(c, "AtlasMW4-Torso_Modernized.tdcad"))) return c;
             cur = cur.Parent;
         }

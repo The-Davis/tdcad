@@ -1,0 +1,997 @@
+﻿# Imported from LDraw: IcestormRGun.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+
+LAYER icestormrgun
+
+# --- Sub-model / Layer: icestormrgun (4 joined blocks, 980 detail faces) ---
+BOX ld_dark_gray POS 0 -0.375 0.5625 SIZE 0.375 0.15 1.5 LAYER icestormrgun
+BOX ld_white POS 0.1875 -0.075 0.5625 SIZE 0.75 0.45 0.75 LAYER icestormrgun
+BOX ld_dark_gray POS 0.1875 0.225 0.9375 SIZE 0.75 0.15 0.75 LAYER icestormrgun
+BOX ld_black POS -0.3375 0.1125 0.5625 SIZE 0.15 0.375 0.75 LAYER icestormrgun
+QUAD ld_white -0.1125 -0.225 -0.1125   0.1125 -0.225 -0.1125   0.1125 -0.225 0.1125   -0.1125 -0.225 0.1125 LAYER icestormrgun
+QUAD ld_white -0.1125 -0.225 -0.1125   -0.1125 -0.3 -0.1125   0.1125 -0.3 -0.1125   0.1125 -0.225 -0.1125 LAYER icestormrgun
+QUAD ld_white -0.1125 -0.225 0.1125   -0.1125 -0.3 0.1125   -0.1125 -0.3 -0.1125   -0.1125 -0.225 -0.1125 LAYER icestormrgun
+QUAD ld_white 0.1125 -0.225 0.1125   0.1125 -0.3 0.1125   -0.1125 -0.3 0.1125   -0.1125 -0.225 0.1125 LAYER icestormrgun
+QUAD ld_white 0.1125 -0.225 -0.1125   0.1125 -0.3 -0.1125   0.1125 -0.3 0.1125   0.1125 -0.225 0.1125 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 -0.1875   0.1125 -0.3 -0.1125   -0.1125 -0.3 -0.1125   -0.1875 -0.3 -0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 -0.1875   -0.1125 -0.3 -0.1125   -0.1125 -0.3 0.1125   -0.1875 -0.3 0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 0.1875   -0.1125 -0.3 0.1125   0.1125 -0.3 0.1125   0.1875 -0.3 0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 0.1875   0.1125 -0.3 0.1125   0.1125 -0.3 -0.1125   0.1875 -0.3 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.1125 -0.0375 -0.15   0.1039 -0.0806 -0.15   0.1039 -0.0806 0.15   0.1125 -0.0375 0.15 LAYER icestormrgun
+QUAD ld_white 0.1039 -0.0806 -0.15   0.0795 -0.117 -0.15   0.0795 -0.117 0.15   0.1039 -0.0806 0.15 LAYER icestormrgun
+QUAD ld_white 0.0795 -0.117 -0.15   0.0431 -0.1414 -0.15   0.0431 -0.1414 0.15   0.0795 -0.117 0.15 LAYER icestormrgun
+QUAD ld_white 0.0431 -0.1414 -0.15   0 -0.15 -0.15   0 -0.15 0.15   0.0431 -0.1414 0.15 LAYER icestormrgun
+QUAD ld_white 0 -0.15 -0.15   -0.0431 -0.1414 -0.15   -0.0431 -0.1414 0.15   0 -0.15 0.15 LAYER icestormrgun
+QUAD ld_white -0.0431 -0.1414 -0.15   -0.0795 -0.117 -0.15   -0.0795 -0.117 0.15   -0.0431 -0.1414 0.15 LAYER icestormrgun
+QUAD ld_white -0.0795 -0.117 -0.15   -0.1039 -0.0806 -0.15   -0.1039 -0.0806 0.15   -0.0795 -0.117 0.15 LAYER icestormrgun
+QUAD ld_white -0.1039 -0.0806 -0.15   -0.1125 -0.0375 -0.15   -0.1125 -0.0375 0.15   -0.1039 -0.0806 0.15 LAYER icestormrgun
+QUAD ld_white -0.1125 -0.0375 -0.15   -0.1039 0.0056 -0.15   -0.1039 0.0056 0.15   -0.1125 -0.0375 0.15 LAYER icestormrgun
+QUAD ld_white -0.1039 0.0056 -0.15   -0.0795 0.042 -0.15   -0.0795 0.042 0.15   -0.1039 0.0056 0.15 LAYER icestormrgun
+QUAD ld_white -0.0795 0.042 -0.15   -0.0431 0.0664 -0.15   -0.0431 0.0664 0.15   -0.0795 0.042 0.15 LAYER icestormrgun
+QUAD ld_white -0.0431 0.0664 -0.15   0 0.075 -0.15   0 0.075 0.15   -0.0431 0.0664 0.15 LAYER icestormrgun
+QUAD ld_white 0 0.075 -0.15   0.0431 0.0664 -0.15   0.0431 0.0664 0.15   0 0.075 0.15 LAYER icestormrgun
+QUAD ld_white 0.0431 0.0664 -0.15   0.0795 0.042 -0.15   0.0795 0.042 0.15   0.0431 0.0664 0.15 LAYER icestormrgun
+QUAD ld_white 0.0795 0.042 -0.15   0.1039 0.0056 -0.15   0.1039 0.0056 0.15   0.0795 0.042 0.15 LAYER icestormrgun
+QUAD ld_white 0.1039 0.0056 -0.15   0.1125 -0.0375 -0.15   0.1125 -0.0375 0.15   0.1039 0.0056 0.15 LAYER icestormrgun
+TRI ld_white 0.1386 -0.0949 -0.1875   0.15 -0.0375 -0.1875   0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white 0.1061 -0.1436 -0.1875   0.1386 -0.0949 -0.1875   0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white 0.0574 -0.1761 -0.1875   0.1061 -0.1436 -0.1875   0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white 0 -0.1875 -0.1875   0.0574 -0.1761 -0.1875   0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white -0.0574 -0.1761 -0.1875   0 -0.1875 -0.1875   -0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white -0.1061 -0.1436 -0.1875   -0.0574 -0.1761 -0.1875   -0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white -0.1386 -0.0949 -0.1875   -0.1061 -0.1436 -0.1875   -0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white -0.15 -0.0375 -0.1875   -0.1386 -0.0949 -0.1875   -0.15 -0.1875 -0.1875 LAYER icestormrgun
+TRI ld_white -0.1386 0.0199 -0.1875   -0.15 -0.0375 -0.1875   -0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white -0.1061 0.0686 -0.1875   -0.1386 0.0199 -0.1875   -0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white -0.0574 0.1011 -0.1875   -0.1061 0.0686 -0.1875   -0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0 0.1125 -0.1875   -0.0574 0.1011 -0.1875   -0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0.0574 0.1011 -0.1875   0 0.1125 -0.1875   0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0.1061 0.0686 -0.1875   0.0574 0.1011 -0.1875   0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0.1386 0.0199 -0.1875   0.1061 0.0686 -0.1875   0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0.15 -0.0375 -0.1875   0.1386 0.0199 -0.1875   0.15 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_white 0.1386 -0.0949 0.1875   0.15 -0.1875 0.1875   0.15 -0.0375 0.1875 LAYER icestormrgun
+TRI ld_white 0.1061 -0.1436 0.1875   0.15 -0.1875 0.1875   0.1386 -0.0949 0.1875 LAYER icestormrgun
+TRI ld_white 0.0574 -0.1761 0.1875   0.15 -0.1875 0.1875   0.1061 -0.1436 0.1875 LAYER icestormrgun
+TRI ld_white 0 -0.1875 0.1875   0.15 -0.1875 0.1875   0.0574 -0.1761 0.1875 LAYER icestormrgun
+TRI ld_white -0.0574 -0.1761 0.1875   -0.15 -0.1875 0.1875   0 -0.1875 0.1875 LAYER icestormrgun
+TRI ld_white -0.1061 -0.1436 0.1875   -0.15 -0.1875 0.1875   -0.0574 -0.1761 0.1875 LAYER icestormrgun
+TRI ld_white -0.1386 -0.0949 0.1875   -0.15 -0.1875 0.1875   -0.1061 -0.1436 0.1875 LAYER icestormrgun
+TRI ld_white -0.15 -0.0375 0.1875   -0.15 -0.1875 0.1875   -0.1386 -0.0949 0.1875 LAYER icestormrgun
+TRI ld_white -0.1386 0.0199 0.1875   -0.15 0.1125 0.1875   -0.15 -0.0375 0.1875 LAYER icestormrgun
+TRI ld_white -0.1061 0.0686 0.1875   -0.15 0.1125 0.1875   -0.1386 0.0199 0.1875 LAYER icestormrgun
+TRI ld_white -0.0574 0.1011 0.1875   -0.15 0.1125 0.1875   -0.1061 0.0686 0.1875 LAYER icestormrgun
+TRI ld_white 0 0.1125 0.1875   -0.15 0.1125 0.1875   -0.0574 0.1011 0.1875 LAYER icestormrgun
+TRI ld_white 0.0574 0.1011 0.1875   0.15 0.1125 0.1875   0 0.1125 0.1875 LAYER icestormrgun
+TRI ld_white 0.1061 0.0686 0.1875   0.15 0.1125 0.1875   0.0574 0.1011 0.1875 LAYER icestormrgun
+TRI ld_white 0.1386 0.0199 0.1875   0.15 0.1125 0.1875   0.1061 0.0686 0.1875 LAYER icestormrgun
+TRI ld_white 0.15 -0.0375 0.1875   0.15 0.1125 0.1875   0.1386 0.0199 0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 -0.1875   0.1875 0.15 -0.1875   0.1875 0.15 0.1875   0.1875 -0.3 0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 -0.1875   -0.1875 -0.3 0.1875   -0.1875 0.15 0.1875   -0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 -0.1875   -0.1875 -0.3 -0.1875   -0.15 -0.1875 -0.1875   0.15 -0.1875 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 0.15 -0.1875   0.15 0.1125 -0.1875   -0.15 0.1125 -0.1875   -0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 -0.1875   0.15 -0.1875 -0.1875   0.15 0.1125 -0.1875   0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 -0.1875   -0.1875 0.15 -0.1875   -0.15 0.1125 -0.1875   -0.15 -0.1875 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 0.1875   0.15 -0.1875 0.1875   -0.15 -0.1875 0.1875   -0.1875 -0.3 0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 0.15 0.1875   -0.1875 0.15 0.1875   -0.15 0.1125 0.1875   0.15 0.1125 0.1875 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.3 0.1875   0.1875 0.15 0.1875   0.15 0.1125 0.1875   0.15 -0.1875 0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 0.1875   -0.15 -0.1875 0.1875   -0.15 0.1125 0.1875   -0.1875 0.15 0.1875 LAYER icestormrgun
+QUAD ld_white -0.1875 0.15 -0.1875   -0.1875 0.15 0.1875   0.1875 0.15 0.1875   0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_white 0.2625 -0.1875 1.125   0.2568 -0.1875 1.0963   0.2568 -0.1681 1.0963   0.2625 -0.1643 1.125 LAYER icestormrgun
+TRI ld_white 0.2449 -0.1761 1.0785   0.2568 -0.1681 1.0963   0.2568 -0.1875 1.0963 LAYER icestormrgun
+QUAD ld_white 0.2568 -0.1875 1.0963   0.2405 -0.1875 1.072   0.2405 -0.177 1.072   0.2449 -0.1761 1.0785 LAYER icestormrgun
+QUAD ld_white 0.2405 -0.1875 1.072   0.2162 -0.1875 1.0557   0.2162 -0.1818 1.0557   0.2405 -0.177 1.072 LAYER icestormrgun
+TRI ld_white 0.2162 -0.1875 1.0557   0.1875 -0.1875 1.05   0.2162 -0.1818 1.0557 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 1.05   0.1588 -0.1875 1.0557   0.1588 -0.1818 1.0557 LAYER icestormrgun
+QUAD ld_white 0.1588 -0.1875 1.0557   0.1345 -0.1875 1.072   0.1345 -0.177 1.072   0.1588 -0.1818 1.0557 LAYER icestormrgun
+QUAD ld_white 0.1182 -0.1875 1.0963   0.1301 -0.1761 1.0785   0.1345 -0.177 1.072   0.1345 -0.1875 1.072 LAYER icestormrgun
+TRI ld_white 0.1182 -0.1681 1.0963   0.1301 -0.1761 1.0785   0.1182 -0.1875 1.0963 LAYER icestormrgun
+QUAD ld_white 0.1182 -0.1875 1.0963   0.1125 -0.1875 1.125   0.1125 -0.1643 1.125   0.1182 -0.1681 1.0963 LAYER icestormrgun
+QUAD ld_white 0.1125 -0.1875 1.125   0.1182 -0.1875 1.1537   0.1182 -0.1681 1.1537   0.1125 -0.1643 1.125 LAYER icestormrgun
+TRI ld_white 0.1301 -0.1761 1.1715   0.1182 -0.1681 1.1537   0.1182 -0.1875 1.1537 LAYER icestormrgun
+QUAD ld_white 0.1182 -0.1875 1.1537   0.1345 -0.1875 1.178   0.1345 -0.177 1.178   0.1301 -0.1761 1.1715 LAYER icestormrgun
+QUAD ld_white 0.1345 -0.1875 1.178   0.1588 -0.1875 1.1943   0.1588 -0.1818 1.1943   0.1345 -0.177 1.178 LAYER icestormrgun
+TRI ld_white 0.1588 -0.1875 1.1943   0.1875 -0.1875 1.2   0.1588 -0.1818 1.1943 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 1.2   0.2162 -0.1875 1.1943   0.2162 -0.1818 1.1943 LAYER icestormrgun
+QUAD ld_white 0.2162 -0.1875 1.1943   0.2405 -0.1875 1.178   0.2405 -0.177 1.178   0.2162 -0.1818 1.1943 LAYER icestormrgun
+QUAD ld_white 0.2568 -0.1875 1.1537   0.2449 -0.1761 1.1715   0.2405 -0.177 1.178   0.2405 -0.1875 1.178 LAYER icestormrgun
+TRI ld_white 0.2568 -0.1681 1.1537   0.2449 -0.1761 1.1715   0.2568 -0.1875 1.1537 LAYER icestormrgun
+QUAD ld_white 0.2568 -0.1875 1.1537   0.2625 -0.1875 1.125   0.2625 -0.1643 1.125   0.2568 -0.1681 1.1537 LAYER icestormrgun
+QUAD ld_white 0.4875 0.075 1.2375   0.3375 0.075 1.2375   0.3375 0.075 1.0125   0.4875 0.075 1.0125 LAYER icestormrgun
+QUAD ld_white 0.4875 0.075 1.2375   0.4875 0.075 1.0125   0.4875 -0.3 1.0125   0.4875 -0.3 1.2375 LAYER icestormrgun
+QUAD ld_white -0.1125 0.075 1.0125   0.0375 0.075 1.0125   0.0375 0.075 1.2375   -0.1125 0.075 1.2375 LAYER icestormrgun
+QUAD ld_white -0.1125 0.075 1.0125   -0.1125 0.075 1.2375   -0.1125 -0.3 1.2375   -0.1125 -0.3 1.0125 LAYER icestormrgun
+QUAD ld_white 0.3261 -0.0949 1.2375   0.3261 -0.0949 1.0125   0.3375 -0.0375 1.0125   0.3375 -0.0375 1.2375 LAYER icestormrgun
+QUAD ld_white 0.2936 -0.1436 1.2375   0.2936 -0.1436 1.0125   0.3261 -0.0949 1.0125   0.3261 -0.0949 1.2375 LAYER icestormrgun
+QUAD ld_white 0.2449 -0.1761 1.2375   0.2449 -0.1761 1.0125   0.2936 -0.1436 1.0125   0.2936 -0.1436 1.2375 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.1875 1.2375   0.1875 -0.1875 1.0125   0.2449 -0.1761 1.0125   0.2449 -0.1761 1.2375 LAYER icestormrgun
+QUAD ld_white 0.1301 -0.1761 1.2375   0.1301 -0.1761 1.0125   0.1875 -0.1875 1.0125   0.1875 -0.1875 1.2375 LAYER icestormrgun
+QUAD ld_white 0.0814 -0.1436 1.2375   0.0814 -0.1436 1.0125   0.1301 -0.1761 1.0125   0.1301 -0.1761 1.2375 LAYER icestormrgun
+QUAD ld_white 0.0489 -0.0949 1.2375   0.0489 -0.0949 1.0125   0.0814 -0.1436 1.0125   0.0814 -0.1436 1.2375 LAYER icestormrgun
+QUAD ld_white 0.0375 -0.0375 1.2375   0.0375 -0.0375 1.0125   0.0489 -0.0949 1.0125   0.0489 -0.0949 1.2375 LAYER icestormrgun
+QUAD ld_white 0.3375 -0.0375 1.2375   0.3375 -0.0375 1.0125   0.3375 0.075 1.0125   0.3375 0.075 1.2375 LAYER icestormrgun
+QUAD ld_white 0.0375 -0.0375 1.0125   0.0375 -0.0375 1.2375   0.0375 0.075 1.2375   0.0375 0.075 1.0125 LAYER icestormrgun
+TRI ld_white 0.3261 -0.0949 1.0125   0.3375 -0.1875 1.0125   0.3375 -0.0375 1.0125 LAYER icestormrgun
+TRI ld_white 0.2936 -0.1436 1.0125   0.3375 -0.1875 1.0125   0.3261 -0.0949 1.0125 LAYER icestormrgun
+TRI ld_white 0.2449 -0.1761 1.0125   0.3375 -0.1875 1.0125   0.2936 -0.1436 1.0125 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 1.0125   0.3375 -0.1875 1.0125   0.2449 -0.1761 1.0125 LAYER icestormrgun
+TRI ld_white 0.1301 -0.1761 1.0125   0.0375 -0.1875 1.0125   0.1875 -0.1875 1.0125 LAYER icestormrgun
+TRI ld_white 0.0814 -0.1436 1.0125   0.0375 -0.1875 1.0125   0.1301 -0.1761 1.0125 LAYER icestormrgun
+TRI ld_white 0.0489 -0.0949 1.0125   0.0375 -0.1875 1.0125   0.0814 -0.1436 1.0125 LAYER icestormrgun
+TRI ld_white 0.0375 -0.0375 1.0125   0.0375 -0.1875 1.0125   0.0489 -0.0949 1.0125 LAYER icestormrgun
+TRI ld_white 0.3261 -0.0949 1.2375   0.3375 -0.0375 1.2375   0.3375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.2936 -0.1436 1.2375   0.3261 -0.0949 1.2375   0.3375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.2449 -0.1761 1.2375   0.2936 -0.1436 1.2375   0.3375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 1.2375   0.2449 -0.1761 1.2375   0.3375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.1301 -0.1761 1.2375   0.1875 -0.1875 1.2375   0.0375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.0814 -0.1436 1.2375   0.1301 -0.1761 1.2375   0.0375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.0489 -0.0949 1.2375   0.0814 -0.1436 1.2375   0.0375 -0.1875 1.2375 LAYER icestormrgun
+TRI ld_white 0.0375 -0.0375 1.2375   0.0489 -0.0949 1.2375   0.0375 -0.1875 1.2375 LAYER icestormrgun
+QUAD ld_white 0.4875 -0.3 1.0125   0.4875 0.075 1.0125   0.3375 0.075 1.0125   0.3375 -0.1875 1.0125 LAYER icestormrgun
+QUAD ld_white 0.4875 -0.3 1.2375   0.3375 -0.1875 1.2375   0.3375 0.075 1.2375   0.4875 0.075 1.2375 LAYER icestormrgun
+QUAD ld_white 0.0375 -0.1875 1.0125   0.0375 0.075 1.0125   -0.1125 0.075 1.0125   -0.1125 -0.3 1.0125 LAYER icestormrgun
+QUAD ld_white 0.0375 -0.1875 1.2375   -0.1125 -0.3 1.2375   -0.1125 0.075 1.2375   0.0375 0.075 1.2375 LAYER icestormrgun
+QUAD ld_white 0.4875 -0.3 1.0125   0.3375 -0.1875 1.0125   0.0375 -0.1875 1.0125   -0.1125 -0.3 1.0125 LAYER icestormrgun
+QUAD ld_white 0.4875 -0.3 1.2375   -0.1125 -0.3 1.2375   0.0375 -0.1875 1.2375   0.3375 -0.1875 1.2375 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 0.9375   0.4875 -0.3 1.0125   -0.1125 -0.3 1.0125   -0.1875 -0.3 0.9375 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 1.3125   -0.1875 -0.3 1.3125   -0.1125 -0.3 1.2375   0.4875 -0.3 1.2375 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 0.9375   0.5625 -0.3 1.3125   0.4875 -0.3 1.2375   0.4875 -0.3 1.0125 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 0.9375   -0.1125 -0.3 1.0125   -0.1125 -0.3 1.2375   -0.1875 -0.3 1.3125 LAYER icestormrgun
+QUAD ld_white 0.3 -0.0375 1.275   0.3 -0.0375 0.975   0.2914 -0.0806 0.975   0.2914 -0.0806 1.275 LAYER icestormrgun
+QUAD ld_white 0.2914 -0.0806 1.275   0.2914 -0.0806 0.975   0.267 -0.117 0.975   0.267 -0.117 1.275 LAYER icestormrgun
+QUAD ld_white 0.267 -0.117 1.275   0.267 -0.117 0.975   0.2306 -0.1414 0.975   0.2306 -0.1414 1.275 LAYER icestormrgun
+QUAD ld_white 0.2306 -0.1414 1.275   0.2306 -0.1414 0.975   0.1875 -0.15 0.975   0.1875 -0.15 1.275 LAYER icestormrgun
+QUAD ld_white 0.1875 -0.15 1.275   0.1875 -0.15 0.975   0.1444 -0.1414 0.975   0.1444 -0.1414 1.275 LAYER icestormrgun
+QUAD ld_white 0.1444 -0.1414 1.275   0.1444 -0.1414 0.975   0.108 -0.117 0.975   0.108 -0.117 1.275 LAYER icestormrgun
+QUAD ld_white 0.108 -0.117 1.275   0.108 -0.117 0.975   0.0836 -0.0806 0.975   0.0836 -0.0806 1.275 LAYER icestormrgun
+QUAD ld_white 0.0836 -0.0806 1.275   0.0836 -0.0806 0.975   0.075 -0.0375 0.975   0.075 -0.0375 1.275 LAYER icestormrgun
+QUAD ld_white 0.075 -0.0375 1.275   0.075 -0.0375 0.975   0.0836 0.0056 0.975   0.0836 0.0056 1.275 LAYER icestormrgun
+QUAD ld_white 0.0836 0.0056 1.275   0.0836 0.0056 0.975   0.108 0.042 0.975   0.108 0.042 1.275 LAYER icestormrgun
+QUAD ld_white 0.108 0.042 1.275   0.108 0.042 0.975   0.1444 0.0664 0.975   0.1444 0.0664 1.275 LAYER icestormrgun
+QUAD ld_white 0.1444 0.0664 1.275   0.1444 0.0664 0.975   0.1875 0.075 0.975   0.1875 0.075 1.275 LAYER icestormrgun
+QUAD ld_white 0.1875 0.075 1.275   0.1875 0.075 0.975   0.2306 0.0664 0.975   0.2306 0.0664 1.275 LAYER icestormrgun
+QUAD ld_white 0.2306 0.0664 1.275   0.2306 0.0664 0.975   0.267 0.042 0.975   0.267 0.042 1.275 LAYER icestormrgun
+QUAD ld_white 0.267 0.042 1.275   0.267 0.042 0.975   0.2914 0.0056 0.975   0.2914 0.0056 1.275 LAYER icestormrgun
+QUAD ld_white 0.2914 0.0056 1.275   0.2914 0.0056 0.975   0.3 -0.0375 0.975   0.3 -0.0375 1.275 LAYER icestormrgun
+QUAD ld_white 0.5625 0.15 0.9375   -0.1875 0.15 0.9375   -0.1875 0.15 1.3125   0.5625 0.15 1.3125 LAYER icestormrgun
+QUAD ld_white -0.1875 0.15 0.9375   -0.1875 -0.3 0.9375   -0.1875 -0.3 1.3125   -0.1875 0.15 1.3125 LAYER icestormrgun
+QUAD ld_white 0.5625 0.15 1.3125   0.5625 -0.3 1.3125   0.5625 -0.3 0.9375   0.5625 0.15 0.9375 LAYER icestormrgun
+TRI ld_white 0.3261 -0.0949 0.9375   0.3375 -0.0375 0.9375   0.3375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.2936 -0.1436 0.9375   0.3261 -0.0949 0.9375   0.3375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.2449 -0.1761 0.9375   0.2936 -0.1436 0.9375   0.3375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 0.9375   0.2449 -0.1761 0.9375   0.3375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.1301 -0.1761 0.9375   0.1875 -0.1875 0.9375   0.0375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.0814 -0.1436 0.9375   0.1301 -0.1761 0.9375   0.0375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.0489 -0.0949 0.9375   0.0814 -0.1436 0.9375   0.0375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.0375 -0.0375 0.9375   0.0489 -0.0949 0.9375   0.0375 -0.1875 0.9375 LAYER icestormrgun
+TRI ld_white 0.0489 0.0199 0.9375   0.0375 -0.0375 0.9375   0.0375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.0814 0.0686 0.9375   0.0489 0.0199 0.9375   0.0375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.1301 0.1011 0.9375   0.0814 0.0686 0.9375   0.0375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.1875 0.1125 0.9375   0.1301 0.1011 0.9375   0.0375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.2449 0.1011 0.9375   0.1875 0.1125 0.9375   0.3375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.2936 0.0686 0.9375   0.2449 0.1011 0.9375   0.3375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.3261 0.0199 0.9375   0.2936 0.0686 0.9375   0.3375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.3375 -0.0375 0.9375   0.3261 0.0199 0.9375   0.3375 0.1125 0.9375 LAYER icestormrgun
+TRI ld_white 0.3261 -0.0949 1.3125   0.3375 -0.1875 1.3125   0.3375 -0.0375 1.3125 LAYER icestormrgun
+TRI ld_white 0.2936 -0.1436 1.3125   0.3375 -0.1875 1.3125   0.3261 -0.0949 1.3125 LAYER icestormrgun
+TRI ld_white 0.2449 -0.1761 1.3125   0.3375 -0.1875 1.3125   0.2936 -0.1436 1.3125 LAYER icestormrgun
+TRI ld_white 0.1875 -0.1875 1.3125   0.3375 -0.1875 1.3125   0.2449 -0.1761 1.3125 LAYER icestormrgun
+TRI ld_white 0.1301 -0.1761 1.3125   0.0375 -0.1875 1.3125   0.1875 -0.1875 1.3125 LAYER icestormrgun
+TRI ld_white 0.0814 -0.1436 1.3125   0.0375 -0.1875 1.3125   0.1301 -0.1761 1.3125 LAYER icestormrgun
+TRI ld_white 0.0489 -0.0949 1.3125   0.0375 -0.1875 1.3125   0.0814 -0.1436 1.3125 LAYER icestormrgun
+TRI ld_white 0.0375 -0.0375 1.3125   0.0375 -0.1875 1.3125   0.0489 -0.0949 1.3125 LAYER icestormrgun
+TRI ld_white 0.0489 0.0199 1.3125   0.0375 0.1125 1.3125   0.0375 -0.0375 1.3125 LAYER icestormrgun
+TRI ld_white 0.0814 0.0686 1.3125   0.0375 0.1125 1.3125   0.0489 0.0199 1.3125 LAYER icestormrgun
+TRI ld_white 0.1301 0.1011 1.3125   0.0375 0.1125 1.3125   0.0814 0.0686 1.3125 LAYER icestormrgun
+TRI ld_white 0.1875 0.1125 1.3125   0.0375 0.1125 1.3125   0.1301 0.1011 1.3125 LAYER icestormrgun
+TRI ld_white 0.2449 0.1011 1.3125   0.3375 0.1125 1.3125   0.1875 0.1125 1.3125 LAYER icestormrgun
+TRI ld_white 0.2936 0.0686 1.3125   0.3375 0.1125 1.3125   0.2449 0.1011 1.3125 LAYER icestormrgun
+TRI ld_white 0.3261 0.0199 1.3125   0.3375 0.1125 1.3125   0.2936 0.0686 1.3125 LAYER icestormrgun
+TRI ld_white 0.3375 -0.0375 1.3125   0.3375 0.1125 1.3125   0.3261 0.0199 1.3125 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 0.9375   -0.1875 -0.3 0.9375   0.0375 -0.1875 0.9375   0.3375 -0.1875 0.9375 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 1.3125   0.3375 -0.1875 1.3125   0.0375 -0.1875 1.3125   -0.1875 -0.3 1.3125 LAYER icestormrgun
+QUAD ld_white 0.5625 0.15 0.9375   0.3375 0.1125 0.9375   0.0375 0.1125 0.9375   -0.1875 0.15 0.9375 LAYER icestormrgun
+QUAD ld_white 0.5625 0.15 1.3125   -0.1875 0.15 1.3125   0.0375 0.1125 1.3125   0.3375 0.1125 1.3125 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 0.9375   0.3375 -0.1875 0.9375   0.3375 0.1125 0.9375   0.5625 0.15 0.9375 LAYER icestormrgun
+QUAD ld_white 0.5625 -0.3 1.3125   0.5625 0.15 1.3125   0.3375 0.1125 1.3125   0.3375 -0.1875 1.3125 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 0.9375   -0.1875 0.15 0.9375   0.0375 0.1125 0.9375   0.0375 -0.1875 0.9375 LAYER icestormrgun
+QUAD ld_white -0.1875 -0.3 1.3125   0.0375 -0.1875 1.3125   0.0375 0.1125 1.3125   -0.1875 0.15 1.3125 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.075 -0.0375 -0.15   0.0693 -0.0088 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.0693 -0.0088 -0.15   0.053 0.0155 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.053 0.0155 -0.15   0.0287 0.0318 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.0287 0.0318 -0.15   0 0.0375 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0 0.0375 -0.15   -0.0287 0.0318 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.0287 0.0318 -0.15   -0.053 0.0155 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.053 0.0155 -0.15   -0.0693 -0.0088 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.0693 -0.0088 -0.15   -0.075 -0.0375 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.075 -0.0375 -0.15   -0.0693 -0.0662 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.0693 -0.0662 -0.15   -0.053 -0.0905 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.053 -0.0905 -0.15   -0.0287 -0.1068 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   -0.0287 -0.1068 -0.15   0 -0.1125 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0 -0.1125 -0.15   0.0287 -0.1068 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.0287 -0.1068 -0.15   0.053 -0.0905 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.053 -0.0905 -0.15   0.0693 -0.0662 -0.15 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.15   0.0693 -0.0662 -0.15   0.075 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.075 -0.0375 -0.15   0.075 -0.0375 0.0281   0.0693 -0.0088 0.0281   0.0693 -0.0088 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0088 -0.15   0.0693 -0.0088 0.0281   0.053 0.0155 0.0281   0.053 0.0155 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.053 0.0155 -0.15   0.053 0.0155 0.0281   0.0287 0.0318 0.0281   0.0287 0.0318 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 0.0318 -0.15   0.0287 0.0318 0.0281   0 0.0375 0.0281   0 0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 0.0375 -0.15   0 0.0375 0.0281   -0.0287 0.0318 0.0281   -0.0287 0.0318 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 0.0318 -0.15   -0.0287 0.0318 0.0281   -0.053 0.0155 0.0281   -0.053 0.0155 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.053 0.0155 -0.15   -0.053 0.0155 0.0281   -0.0693 -0.0088 0.0281   -0.0693 -0.0088 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0088 -0.15   -0.0693 -0.0088 0.0281   -0.075 -0.0375 0.0281   -0.075 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.075 -0.0375 -0.15   -0.075 -0.0375 0.0281   -0.0693 -0.0662 0.0281   -0.0693 -0.0662 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0662 -0.15   -0.0693 -0.0662 0.0281   -0.053 -0.0905 0.0281   -0.053 -0.0905 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.053 -0.0905 -0.15   -0.053 -0.0905 0.0281   -0.0287 -0.1068 0.0281   -0.0287 -0.1068 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 -0.1068 -0.15   -0.0287 -0.1068 0.0281   0 -0.1125 0.0281   0 -0.1125 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1125 -0.15   0 -0.1125 0.0281   0.0287 -0.1068 0.0281   0.0287 -0.1068 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 -0.1068 -0.15   0.0287 -0.1068 0.0281   0.053 -0.0905 0.0281   0.053 -0.0905 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.053 -0.0905 -0.15   0.053 -0.0905 0.0281   0.0693 -0.0662 0.0281   0.0693 -0.0662 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0662 -0.15   0.0693 -0.0662 0.0281   0.075 -0.0375 0.0281   0.075 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.15 -0.0375 -0.1875   0.1386 0.0199 -0.1875   0.1386 0.0199 -0.15   0.15 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1386 0.0199 -0.1875   0.1061 0.0686 -0.1875   0.1061 0.0686 -0.15   0.1386 0.0199 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1061 0.0686 -0.1875   0.0574 0.1011 -0.1875   0.0574 0.1011 -0.15   0.1061 0.0686 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0574 0.1011 -0.1875   0 0.1125 -0.1875   0 0.1125 -0.15   0.0574 0.1011 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 0.1125 -0.1875   -0.0574 0.1011 -0.1875   -0.0574 0.1011 -0.15   0 0.1125 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0574 0.1011 -0.1875   -0.1061 0.0686 -0.1875   -0.1061 0.0686 -0.15   -0.0574 0.1011 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1061 0.0686 -0.1875   -0.1386 0.0199 -0.1875   -0.1386 0.0199 -0.15   -0.1061 0.0686 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1386 0.0199 -0.1875   -0.15 -0.0375 -0.1875   -0.15 -0.0375 -0.15   -0.1386 0.0199 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.15 -0.0375 -0.1875   -0.1386 -0.0949 -0.1875   -0.1386 -0.0949 -0.15   -0.15 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1386 -0.0949 -0.1875   -0.1061 -0.1436 -0.1875   -0.1061 -0.1436 -0.15   -0.1386 -0.0949 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1061 -0.1436 -0.1875   -0.0574 -0.1761 -0.1875   -0.0574 -0.1761 -0.15   -0.1061 -0.1436 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0574 -0.1761 -0.1875   0 -0.1875 -0.1875   0 -0.1875 -0.15   -0.0574 -0.1761 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1875 -0.1875   0.0574 -0.1761 -0.1875   0.0574 -0.1761 -0.15   0 -0.1875 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0574 -0.1761 -0.1875   0.1061 -0.1436 -0.1875   0.1061 -0.1436 -0.15   0.0574 -0.1761 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1061 -0.1436 -0.1875   0.1386 -0.0949 -0.1875   0.1386 -0.0949 -0.15   0.1061 -0.1436 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1386 -0.0949 -0.1875   0.15 -0.0375 -0.1875   0.15 -0.0375 -0.15   0.1386 -0.0949 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0574 0.1011 -0.15   -0.0431 0.0664 -0.15   0 0.075 -0.15   0 0.1125 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1061 0.0686 -0.15   -0.0795 0.042 -0.15   -0.0431 0.0664 -0.15   -0.0574 0.1011 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1386 0.0199 -0.15   -0.1039 0.0056 -0.15   -0.0795 0.042 -0.15   -0.1061 0.0686 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.15 -0.0375 -0.15   -0.1125 -0.0375 -0.15   -0.1039 0.0056 -0.15   -0.1386 0.0199 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1386 -0.0949 -0.15   -0.1039 -0.0806 -0.15   -0.1125 -0.0375 -0.15   -0.15 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1061 -0.1436 -0.15   -0.0795 -0.117 -0.15   -0.1039 -0.0806 -0.15   -0.1386 -0.0949 -0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0574 -0.1761 -0.15   -0.0431 -0.1414 -0.15   -0.0795 -0.117 -0.15   -0.1061 -0.1436 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1875 -0.15   0 -0.15 -0.15   -0.0431 -0.1414 -0.15   -0.0574 -0.1761 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0574 -0.1761 -0.15   0.0431 -0.1414 -0.15   0 -0.15 -0.15   0 -0.1875 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1061 -0.1436 -0.15   0.0795 -0.117 -0.15   0.0431 -0.1414 -0.15   0.0574 -0.1761 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1386 -0.0949 -0.15   0.1039 -0.0806 -0.15   0.0795 -0.117 -0.15   0.1061 -0.1436 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.15 -0.0375 -0.15   0.1125 -0.0375 -0.15   0.1039 -0.0806 -0.15   0.1386 -0.0949 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1386 0.0199 -0.15   0.1039 0.0056 -0.15   0.1125 -0.0375 -0.15   0.15 -0.0375 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1061 0.0686 -0.15   0.0795 0.042 -0.15   0.1039 0.0056 -0.15   0.1386 0.0199 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0574 0.1011 -0.15   0.0431 0.0664 -0.15   0.0795 0.042 -0.15   0.1061 0.0686 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 0.1125 -0.15   0 0.075 -0.15   0.0431 0.0664 -0.15   0.0574 0.1011 -0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1125 -0.0375 0.0281   0.1125 -0.0375 -0.15   0.1039 0.0056 -0.15   0.1039 0.0056 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1039 0.0056 0.0281   0.1039 0.0056 -0.15   0.0795 0.042 -0.15   0.0795 0.042 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0795 0.042 0.0281   0.0795 0.042 -0.15   0.0431 0.0664 -0.15   0.0431 0.0664 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0431 0.0664 0.0281   0.0431 0.0664 -0.15   0 0.075 -0.15   0 0.075 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0 0.075 0.0281   0 0.075 -0.15   -0.0431 0.0664 -0.15   -0.0431 0.0664 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0431 0.0664 0.0281   -0.0431 0.0664 -0.15   -0.0795 0.042 -0.15   -0.0795 0.042 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0795 0.042 0.0281   -0.0795 0.042 -0.15   -0.1039 0.0056 -0.15   -0.1039 0.0056 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1039 0.0056 0.0281   -0.1039 0.0056 -0.15   -0.1125 -0.0375 -0.15   -0.1125 -0.0375 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1125 -0.0375 0.0281   -0.1125 -0.0375 -0.15   -0.1039 -0.0806 -0.15   -0.1039 -0.0806 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1039 -0.0806 0.0281   -0.1039 -0.0806 -0.15   -0.0795 -0.117 -0.15   -0.0795 -0.117 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0795 -0.117 0.0281   -0.0795 -0.117 -0.15   -0.0431 -0.1414 -0.15   -0.0431 -0.1414 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0431 -0.1414 0.0281   -0.0431 -0.1414 -0.15   0 -0.15 -0.15   0 -0.15 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.15 0.0281   0 -0.15 -0.15   0.0431 -0.1414 -0.15   0.0431 -0.1414 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0431 -0.1414 0.0281   0.0431 -0.1414 -0.15   0.0795 -0.117 -0.15   0.0795 -0.117 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0795 -0.117 0.0281   0.0795 -0.117 -0.15   0.1039 -0.0806 -0.15   0.1039 -0.0806 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1039 -0.0806 0.0281   0.1039 -0.0806 -0.15   0.1125 -0.0375 -0.15   0.1125 -0.0375 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.1111 -0.0303 0.0296   0.1125 -0.0375 0.0281   0.1088 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.1099 -0.0242 0.0336   0.1111 -0.0303 0.0296   0.1088 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.1091 -0.0202 0.0397   0.1099 -0.0242 0.0336   0.1088 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.1088 -0.0188 0.0469   0.1091 -0.0202 0.0397   0.1088 -0.0188 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1039 0.0056 0.0281   0.1039 0.0056 0.15   0.1088 -0.0188 0.15   0.1088 -0.0188 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0795 0.042 0.0281   0.0795 0.042 0.15   0.1039 0.0056 0.15   0.1039 0.0056 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.043 0.0664 0.0281   0.043 0.0664 0.15   0.0795 0.042 0.15   0.0795 0.042 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0 0.075 0.0281   0 0.075 0.15   0.043 0.0664 0.15   0.043 0.0664 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0431 0.0664 0.0281   -0.0431 0.0664 0.15   0 0.075 0.15   0 0.075 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0795 0.042 0.0281   -0.0795 0.042 0.15   -0.0431 0.0664 0.15   -0.0431 0.0664 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1039 0.0055 0.0281   -0.1039 0.0055 0.15   -0.0795 0.042 0.15   -0.0795 0.042 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1039 0.0056 0.0281   -0.1088 -0.0188 0.0281   -0.1088 -0.0188 0.15   -0.1039 0.0056 0.15 LAYER icestormrgun
+TRI ld_light_gray -0.1111 -0.0303 0.0296   -0.1088 -0.0188 0.0281   -0.1125 -0.0375 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.1099 -0.0242 0.0336   -0.1088 -0.0188 0.0281   -0.1111 -0.0303 0.0296 LAYER icestormrgun
+TRI ld_light_gray -0.1091 -0.0202 0.0397   -0.1088 -0.0188 0.0281   -0.1099 -0.0242 0.0336 LAYER icestormrgun
+TRI ld_light_gray -0.1088 -0.0188 0.0469   -0.1088 -0.0188 0.0281   -0.1091 -0.0202 0.0397 LAYER icestormrgun
+TRI ld_light_gray -0.1111 -0.0447 0.0296   -0.1125 -0.0375 0.0281   -0.1088 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.1099 -0.0508 0.0336   -0.1111 -0.0447 0.0296   -0.1088 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.1091 -0.0548 0.0397   -0.1099 -0.0508 0.0336   -0.1088 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.1088 -0.0563 0.0469   -0.1091 -0.0548 0.0397   -0.1088 -0.0563 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.1039 -0.0806 0.0281   -0.1039 -0.0806 0.15   -0.1088 -0.0563 0.15   -0.1088 -0.0563 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0795 -0.117 0.0281   -0.0795 -0.117 0.15   -0.1039 -0.0806 0.15   -0.1039 -0.0806 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.043 -0.1414 0.0281   -0.043 -0.1414 0.15   -0.0795 -0.117 0.15   -0.0795 -0.117 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0 -0.15 0.0281   -0 -0.15 0.15   -0.043 -0.1414 0.15   -0.043 -0.1414 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0431 -0.1414 0.0281   0.0431 -0.1414 0.15   -0 -0.15 0.15   -0 -0.15 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.0795 -0.117 0.0281   0.0795 -0.117 0.15   0.0431 -0.1414 0.15   0.0431 -0.1414 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1039 -0.0805 0.0281   0.1039 -0.0805 0.15   0.0795 -0.117 0.15   0.0795 -0.117 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1039 -0.0806 0.0281   0.1088 -0.0563 0.0281   0.1088 -0.0563 0.15   0.1039 -0.0806 0.15 LAYER icestormrgun
+TRI ld_light_gray 0.1111 -0.0447 0.0296   0.1088 -0.0563 0.0281   0.1125 -0.0375 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.1099 -0.0508 0.0336   0.1088 -0.0563 0.0281   0.1111 -0.0447 0.0296 LAYER icestormrgun
+TRI ld_light_gray 0.1091 -0.0548 0.0397   0.1088 -0.0563 0.0281   0.1099 -0.0508 0.0336 LAYER icestormrgun
+TRI ld_light_gray 0.1088 -0.0563 0.0469   0.1088 -0.0563 0.0281   0.1091 -0.0548 0.0397 LAYER icestormrgun
+QUAD ld_light_gray 0.1181 -0.0563 0.15   0.1126 -0.0842 0.15   0.1039 -0.0806 0.15   0.1088 -0.0563 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1126 -0.0842 0.15   0.0862 -0.1237 0.15   0.0796 -0.1171 0.15   0.1039 -0.0806 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0862 -0.1237 0.15   0.0467 -0.1501 0.15   0.0431 -0.1414 0.15   0.0796 -0.1171 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0467 -0.1501 0.15   0 -0.1594 0.15   0 -0.15 0.15   0.0431 -0.1414 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1594 0.15   -0.0467 -0.1501 0.15   -0.0431 -0.1414 0.15   0 -0.15 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0467 -0.1501 0.15   -0.0862 -0.1237 0.15   -0.0796 -0.1171 0.15   -0.0431 -0.1414 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0862 -0.1237 0.15   -0.1126 -0.0842 0.15   -0.1039 -0.0806 0.15   -0.0796 -0.1171 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1126 -0.0842 0.15   -0.1181 -0.0563 0.15   -0.1088 -0.0563 0.15   -0.1039 -0.0806 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1181 -0.0188 0.15   -0.1126 0.0092 0.15   -0.1039 0.0056 0.15   -0.1088 -0.0188 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1126 0.0092 0.15   -0.0862 0.0487 0.15   -0.0796 0.0421 0.15   -0.1039 0.0056 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0862 0.0487 0.15   -0.0467 0.0751 0.15   -0.0431 0.0664 0.15   -0.0796 0.0421 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0467 0.0751 0.15   0 0.0844 0.15   0 0.075 0.15   -0.0431 0.0664 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 0.0844 0.15   0.0467 0.0751 0.15   0.0431 0.0664 0.15   0 0.075 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0467 0.0751 0.15   0.0862 0.0487 0.15   0.0796 0.0421 0.15   0.0431 0.0664 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0862 0.0487 0.15   0.1126 0.0092 0.15   0.1039 0.0056 0.15   0.0796 0.0421 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1126 0.0092 0.15   0.1181 -0.0188 0.15   0.1088 -0.0188 0.15   0.1039 0.0056 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1181 -0.0188 0.15   0.1126 0.0092 0.15   0.1126 0.0092 0.1875   0.1181 -0.0188 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0862 0.0487 0.15   0.0862 0.0487 0.1875   0.1126 0.0092 0.1875   0.1126 0.0092 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0466 0.0751 0.15   0.0466 0.0751 0.1875   0.0862 0.0487 0.1875   0.0862 0.0487 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0 0.0844 0.15   -0 0.0844 0.1875   0.0466 0.0751 0.1875   0.0466 0.0751 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0467 0.0751 0.15   -0.0467 0.0751 0.1875   -0 0.0844 0.1875   -0 0.0844 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0862 0.0487 0.15   -0.0862 0.0487 0.1875   -0.0467 0.0751 0.1875   -0.0467 0.0751 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1126 0.0091 0.15   -0.1126 0.0091 0.1875   -0.0862 0.0487 0.1875   -0.0862 0.0487 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1181 -0.0188 0.15   -0.1181 -0.0188 0.1875   -0.1126 0.0092 0.1875   -0.1126 0.0092 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1181 -0.0563 0.15   -0.1126 -0.0842 0.15   -0.1126 -0.0842 0.1875   -0.1181 -0.0563 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0862 -0.1237 0.15   -0.0862 -0.1237 0.1875   -0.1126 -0.0842 0.1875   -0.1126 -0.0842 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0466 -0.1501 0.15   -0.0466 -0.1501 0.1875   -0.0862 -0.1237 0.1875   -0.0862 -0.1237 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1594 0.15   0 -0.1594 0.1875   -0.0466 -0.1501 0.1875   -0.0466 -0.1501 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0467 -0.1501 0.15   0.0467 -0.1501 0.1875   0 -0.1594 0.1875   0 -0.1594 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.0862 -0.1237 0.15   0.0862 -0.1237 0.1875   0.0467 -0.1501 0.1875   0.0467 -0.1501 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1126 -0.0841 0.15   0.1126 -0.0841 0.1875   0.0862 -0.1237 0.1875   0.0862 -0.1237 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1181 -0.0563 0.15   0.1181 -0.0563 0.1875   0.1126 -0.0842 0.1875   0.1126 -0.0842 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1125 -0.0375 0.0281   0.1111 -0.0303 0.0296   0.0736 -0.0303 0.0296   0.075 -0.0375 0.0281 LAYER icestormrgun
+QUAD ld_light_gray 0.1111 -0.0303 0.0296   0.1099 -0.0242 0.0336   0.0724 -0.0242 0.0336   0.0736 -0.0303 0.0296 LAYER icestormrgun
+QUAD ld_light_gray 0.1099 -0.0242 0.0336   0.1091 -0.0202 0.0397   0.0716 -0.0202 0.0397   0.0724 -0.0242 0.0336 LAYER icestormrgun
+QUAD ld_light_gray 0.1091 -0.0202 0.0397   0.1088 -0.0188 0.0469   0.0713 -0.0188 0.0469   0.0716 -0.0202 0.0397 LAYER icestormrgun
+QUAD ld_light_gray 0.1088 -0.0188 0.15   0.0713 -0.0188 0.15   0.0713 -0.0188 0.0469   0.1088 -0.0188 0.0469 LAYER icestormrgun
+QUAD ld_light_gray 0.0713 -0.0188 0.1875   0.0713 -0.0188 0.15   0.1181 -0.0188 0.15   0.1181 -0.0188 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0088 0.1875   0.0713 -0.0188 0.1875   0.1181 -0.0188 0.1875   0.1126 0.0092 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.053 0.0155 0.1875   0.0693 -0.0088 0.1875   0.1126 0.0092 0.1875   0.0862 0.0487 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 0.0318 0.1875   0.053 0.0155 0.1875   0.0862 0.0487 0.1875   0.0467 0.0751 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0 0.0375 0.1875   0.0287 0.0318 0.1875   0.0467 0.0751 0.1875   0 0.0844 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 0.0318 0.1875   0 0.0375 0.1875   0 0.0844 0.1875   -0.0467 0.0751 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.053 0.0155 0.1875   -0.0287 0.0318 0.1875   -0.0467 0.0751 0.1875   -0.0862 0.0487 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0088 0.1875   -0.053 0.0155 0.1875   -0.0862 0.0487 0.1875   -0.1126 0.0092 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0713 -0.0188 0.1875   -0.0693 -0.0088 0.1875   -0.1126 0.0092 0.1875   -0.1181 -0.0188 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.1181 -0.0188 0.1875   -0.1181 -0.0188 0.15   -0.0713 -0.0188 0.15   -0.0713 -0.0188 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0713 -0.0188 0.15   -0.1088 -0.0188 0.15   -0.1088 -0.0188 0.0469   -0.0713 -0.0188 0.0469 LAYER icestormrgun
+QUAD ld_light_gray -0.075 -0.0375 0.0281   -0.0736 -0.0303 0.0296   -0.1111 -0.0303 0.0296   -0.1125 -0.0375 0.0281 LAYER icestormrgun
+QUAD ld_light_gray -0.0736 -0.0303 0.0296   -0.0724 -0.0242 0.0336   -0.1099 -0.0242 0.0336   -0.1111 -0.0303 0.0296 LAYER icestormrgun
+QUAD ld_light_gray -0.0724 -0.0242 0.0336   -0.0716 -0.0202 0.0397   -0.1091 -0.0202 0.0397   -0.1099 -0.0242 0.0336 LAYER icestormrgun
+QUAD ld_light_gray -0.0716 -0.0202 0.0397   -0.0713 -0.0188 0.0469   -0.1088 -0.0188 0.0469   -0.1091 -0.0202 0.0397 LAYER icestormrgun
+QUAD ld_light_gray -0.075 -0.0375 0.0281   -0.1125 -0.0375 0.0281   -0.1111 -0.0447 0.0296   -0.0736 -0.0447 0.0296 LAYER icestormrgun
+QUAD ld_light_gray -0.0736 -0.0447 0.0296   -0.1111 -0.0447 0.0296   -0.1099 -0.0508 0.0336   -0.0724 -0.0508 0.0336 LAYER icestormrgun
+QUAD ld_light_gray -0.0724 -0.0508 0.0336   -0.1099 -0.0508 0.0336   -0.1091 -0.0548 0.0397   -0.0716 -0.0548 0.0397 LAYER icestormrgun
+QUAD ld_light_gray -0.0716 -0.0548 0.0397   -0.1091 -0.0548 0.0397   -0.1088 -0.0563 0.0469   -0.0713 -0.0563 0.0469 LAYER icestormrgun
+QUAD ld_light_gray -0.0713 -0.0563 0.15   -0.0713 -0.0563 0.0469   -0.1088 -0.0563 0.0469   -0.1088 -0.0563 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.1181 -0.0563 0.1875   -0.0713 -0.0563 0.1875   -0.0713 -0.0563 0.15   -0.1181 -0.0563 0.15 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0662 0.1875   -0.0713 -0.0563 0.1875   -0.1181 -0.0563 0.1875   -0.1126 -0.0842 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.053 -0.0905 0.1875   -0.0693 -0.0662 0.1875   -0.1126 -0.0842 0.1875   -0.0862 -0.1237 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 -0.1068 0.1875   -0.053 -0.0905 0.1875   -0.0862 -0.1237 0.1875   -0.0467 -0.1501 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1125 0.1875   -0.0287 -0.1068 0.1875   -0.0467 -0.1501 0.1875   0 -0.1594 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 -0.1068 0.1875   0 -0.1125 0.1875   0 -0.1594 0.1875   0.0467 -0.1501 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.053 -0.0905 0.1875   0.0287 -0.1068 0.1875   0.0467 -0.1501 0.1875   0.0862 -0.1237 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0662 0.1875   0.053 -0.0905 0.1875   0.0862 -0.1237 0.1875   0.1126 -0.0842 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0713 -0.0563 0.1875   0.0693 -0.0662 0.1875   0.1126 -0.0842 0.1875   0.1181 -0.0563 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0713 -0.0563 0.1875   0.1181 -0.0563 0.1875   0.1181 -0.0563 0.15   0.0713 -0.0563 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1088 -0.0563 0.15   0.1088 -0.0563 0.0469   0.0713 -0.0563 0.0469   0.0713 -0.0563 0.15 LAYER icestormrgun
+QUAD ld_light_gray 0.1125 -0.0375 0.0281   0.075 -0.0375 0.0281   0.0736 -0.0447 0.0296   0.1111 -0.0447 0.0296 LAYER icestormrgun
+QUAD ld_light_gray 0.1111 -0.0447 0.0296   0.0736 -0.0447 0.0296   0.0724 -0.0508 0.0336   0.1099 -0.0508 0.0336 LAYER icestormrgun
+QUAD ld_light_gray 0.1099 -0.0508 0.0336   0.0724 -0.0508 0.0336   0.0716 -0.0548 0.0397   0.1091 -0.0548 0.0397 LAYER icestormrgun
+QUAD ld_light_gray 0.1091 -0.0548 0.0397   0.0716 -0.0548 0.0397   0.0713 -0.0563 0.0469   0.1088 -0.0563 0.0469 LAYER icestormrgun
+TRI ld_light_gray 0.0736 -0.0303 0.0296   0.0713 -0.0188 0.0281   0.075 -0.0375 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.0724 -0.0242 0.0336   0.0713 -0.0188 0.0281   0.0736 -0.0303 0.0296 LAYER icestormrgun
+TRI ld_light_gray 0.0716 -0.0202 0.0397   0.0713 -0.0188 0.0281   0.0724 -0.0242 0.0336 LAYER icestormrgun
+TRI ld_light_gray 0.0713 -0.0188 0.0469   0.0713 -0.0188 0.0281   0.0716 -0.0202 0.0397 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0088 0.0281   0.0713 -0.0188 0.0281   0.0713 -0.0188 0.1875   0.0693 -0.0088 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.053 0.0155 0.0281   0.0693 -0.0088 0.0281   0.0693 -0.0088 0.1875   0.053 0.0155 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 0.0318 0.0281   0.053 0.0155 0.0281   0.053 0.0155 0.1875   0.0287 0.0318 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0 0.0375 0.0281   0.0287 0.0318 0.0281   0.0287 0.0318 0.1875   -0 0.0375 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 0.0318 0.0281   -0 0.0375 0.0281   -0 0.0375 0.1875   -0.0287 0.0318 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.053 0.0155 0.0281   -0.0287 0.0318 0.0281   -0.0287 0.0318 0.1875   -0.053 0.0155 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0088 0.0281   -0.053 0.0155 0.0281   -0.053 0.0155 0.1875   -0.0693 -0.0088 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0088 0.0281   -0.0693 -0.0088 0.1875   -0.0713 -0.0188 0.1875   -0.0713 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0736 -0.0303 0.0296   -0.075 -0.0375 0.0281   -0.0713 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0724 -0.0242 0.0336   -0.0736 -0.0303 0.0296   -0.0713 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0716 -0.0202 0.0397   -0.0724 -0.0242 0.0336   -0.0713 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0713 -0.0188 0.0469   -0.0716 -0.0202 0.0397   -0.0713 -0.0188 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0736 -0.0447 0.0296   -0.0713 -0.0563 0.0281   -0.075 -0.0375 0.0281 LAYER icestormrgun
+TRI ld_light_gray -0.0724 -0.0508 0.0336   -0.0713 -0.0563 0.0281   -0.0736 -0.0447 0.0296 LAYER icestormrgun
+TRI ld_light_gray -0.0716 -0.0548 0.0397   -0.0713 -0.0563 0.0281   -0.0724 -0.0508 0.0336 LAYER icestormrgun
+TRI ld_light_gray -0.0713 -0.0563 0.0469   -0.0713 -0.0563 0.0281   -0.0716 -0.0548 0.0397 LAYER icestormrgun
+QUAD ld_light_gray -0.0693 -0.0662 0.0281   -0.0713 -0.0563 0.0281   -0.0713 -0.0563 0.1875   -0.0693 -0.0662 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.053 -0.0905 0.0281   -0.0693 -0.0662 0.0281   -0.0693 -0.0662 0.1875   -0.053 -0.0905 0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0287 -0.1068 0.0281   -0.053 -0.0905 0.0281   -0.053 -0.0905 0.1875   -0.0287 -0.1068 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1125 0.0281   -0.0287 -0.1068 0.0281   -0.0287 -0.1068 0.1875   0 -0.1125 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0287 -0.1068 0.0281   0 -0.1125 0.0281   0 -0.1125 0.1875   0.0287 -0.1068 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.053 -0.0905 0.0281   0.0287 -0.1068 0.0281   0.0287 -0.1068 0.1875   0.053 -0.0905 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0662 0.0281   0.053 -0.0905 0.0281   0.053 -0.0905 0.1875   0.0693 -0.0662 0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0693 -0.0662 0.0281   0.0693 -0.0662 0.1875   0.0713 -0.0563 0.1875   0.0713 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.0736 -0.0447 0.0296   0.075 -0.0375 0.0281   0.0713 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.0724 -0.0508 0.0336   0.0736 -0.0447 0.0296   0.0713 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.0716 -0.0548 0.0397   0.0724 -0.0508 0.0336   0.0713 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0.0713 -0.0563 0.0469   0.0716 -0.0548 0.0397   0.0713 -0.0563 0.0281 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0 -0.1875 -0.1875   -0.0574 -0.1761 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.0574 -0.1761 -0.1875   -0.1061 -0.1436 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.1061 -0.1436 -0.1875   -0.1386 -0.0949 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.1386 -0.0949 -0.1875   -0.15 -0.0375 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.15 -0.0375 -0.1875   -0.1386 0.0199 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.1386 0.0199 -0.1875   -0.1061 0.0686 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.1061 0.0686 -0.1875   -0.0574 0.1011 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   -0.0574 0.1011 -0.1875   0 0.1125 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0 0.1125 -0.1875   0.0574 0.1011 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.0574 0.1011 -0.1875   0.1061 0.0686 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.1061 0.0686 -0.1875   0.1386 0.0199 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.1386 0.0199 -0.1875   0.15 -0.0375 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.15 -0.0375 -0.1875   0.1386 -0.0949 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.1386 -0.0949 -0.1875   0.1061 -0.1436 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.1061 -0.1436 -0.1875   0.0574 -0.1761 -0.1875 LAYER icestormrgun
+TRI ld_light_gray 0 -0.0375 -0.1875   0.0574 -0.1761 -0.1875   0 -0.1875 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 -0.075 -0.1875   -0.105 -0.075 -0.1875   -0.105 -0.075 -0.5156   -0.0375 -0.075 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 -0.1425 -0.5156   -0.0375 -0.1425 -0.1875   -0.0375 -0.075 -0.1875   -0.0375 -0.075 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 0 -0.1875   -0.0375 0 -0.5156   -0.105 0 -0.5156   -0.105 0 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 0.0675 -0.5156   -0.0375 0 -0.5156   -0.0375 0 -0.1875   -0.0375 0.0675 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 0 -0.1875   0.105 0 -0.1875   0.105 0 -0.5156   0.0375 0 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 0.0675 -0.5156   0.0375 0.0675 -0.1875   0.0375 0 -0.1875   0.0375 0 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 -0.075 -0.1875   0.0375 -0.075 -0.5156   0.105 -0.075 -0.5156   0.105 -0.075 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 -0.1425 -0.5156   0.0375 -0.075 -0.5156   0.0375 -0.075 -0.1875   0.0375 -0.1425 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 -0.1425 -0.5156   0 -0.15 -0.5156   0 -0.15 -0.1875   -0.0375 -0.1425 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.105 -0.075 -0.5156   -0.105 -0.075 -0.1875   -0.1125 -0.0375 -0.1875   -0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray -0.105 0 -0.5156   -0.1125 -0.0375 -0.5156   -0.1125 -0.0375 -0.1875   -0.105 0 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 0.0675 -0.5156   -0.0375 0.0675 -0.1875   0 0.075 -0.1875   0 0.075 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 0.0675 -0.5156   0 0.075 -0.5156   0 0.075 -0.1875   0.0375 0.0675 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.105 -0.075 -0.5156   0.1125 -0.0375 -0.5156   0.1125 -0.0375 -0.1875   0.105 -0.075 -0.1875 LAYER icestormrgun
+QUAD ld_light_gray 0.105 0 -0.5156   0.105 0 -0.1875   0.1125 -0.0375 -0.1875   0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 -0.1425 -0.5156   0.0375 -0.1425 -0.1875   0 -0.15 -0.1875   0 -0.15 -0.5156 LAYER icestormrgun
+TRI ld_light_gray -0.0306 -0.1304 -0.5421   -0.0375 -0.1425 -0.5156   -0.0375 -0.075 -0.5156 LAYER icestormrgun
+TRI ld_light_gray -0.0306 -0.1304 -0.5421   -0.0375 -0.075 -0.5156   -0.0306 -0.0916 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0306 -0.0916 -0.5531   -0.0375 -0.075 -0.5156   -0.0348 -0.0723 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray -0.0306 -0.1304 -0.5421   -0.0306 -0.0916 -0.5531   0 -0.0978 -0.5531   0 -0.1364 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray -0.0375 -0.1425 -0.5156   -0.0306 -0.1304 -0.5421   0 -0.1364 -0.5421   0 -0.15 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.0375 -0.5531   0 -0.0978 -0.5531   -0.0306 -0.0916 -0.5531   -0.0348 -0.0723 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.105 -0.075 -0.5156   -0.0929 -0.0681 -0.5421   -0.0375 -0.075 -0.5156 LAYER icestormrgun
+TRI ld_light_gray -0.0375 -0.075 -0.5156   -0.0929 -0.0681 -0.5421   -0.0541 -0.0681 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0375 -0.075 -0.5156   -0.0541 -0.0681 -0.5531   -0.0348 -0.0723 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray -0.0603 -0.0375 -0.5531   -0.0541 -0.0681 -0.5531   -0.0929 -0.0681 -0.5421   -0.0989 -0.0375 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray -0.0989 -0.0375 -0.5421   -0.0929 -0.0681 -0.5421   -0.105 -0.075 -0.5156   -0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray -0.0541 -0.0681 -0.5531   -0.0603 -0.0375 -0.5531   0 -0.0375 -0.5531   -0.0348 -0.0723 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0929 -0.0681 -0.5421   0.105 -0.075 -0.5156   0.0375 -0.075 -0.5156 LAYER icestormrgun
+TRI ld_light_gray 0.0929 -0.0681 -0.5421   0.0375 -0.075 -0.5156   0.0541 -0.0681 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0541 -0.0681 -0.5531   0.0375 -0.075 -0.5156   0.0348 -0.0723 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray 0.0929 -0.0681 -0.5421   0.0541 -0.0681 -0.5531   0.0615 -0.0375 -0.5531   0.0989 -0.0375 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray 0.105 -0.075 -0.5156   0.0929 -0.0681 -0.5421   0.0989 -0.0375 -0.5421   0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.0375 -0.5531   0.0615 -0.0375 -0.5531   0.0541 -0.0681 -0.5531   0.0348 -0.0723 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0375 -0.1425 -0.5156   0.0306 -0.1304 -0.5421   0.0375 -0.075 -0.5156 LAYER icestormrgun
+TRI ld_light_gray 0.0375 -0.075 -0.5156   0.0306 -0.1304 -0.5421   0.0306 -0.0916 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0375 -0.075 -0.5156   0.0306 -0.0916 -0.5531   0.0348 -0.0723 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.0978 -0.5531   0.0306 -0.0916 -0.5531   0.0306 -0.1304 -0.5421   0 -0.1364 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.1364 -0.5421   0.0306 -0.1304 -0.5421   0.0375 -0.1425 -0.5156   0 -0.15 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0306 -0.0916 -0.5531   0 -0.0978 -0.5531   0 -0.0375 -0.5531   0.0348 -0.0723 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0306 0.0554 -0.5421   0.0375 0.0675 -0.5156   0.0375 0 -0.5156 LAYER icestormrgun
+TRI ld_light_gray 0.0306 0.0554 -0.5421   0.0375 0 -0.5156   0.0306 0.0166 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0306 0.0166 -0.5531   0.0375 0 -0.5156   0.0348 -0.0027 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray 0.0306 0.0554 -0.5421   0.0306 0.0166 -0.5531   0 0.0228 -0.5531   0 0.0614 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray 0.0375 0.0675 -0.5156   0.0306 0.0554 -0.5421   0 0.0614 -0.5421   0 0.075 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.0375 -0.5531   0 0.0228 -0.5531   0.0306 0.0166 -0.5531   0.0348 -0.0027 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.105 0 -0.5156   0.0929 -0.0069 -0.5421   0.0375 0 -0.5156 LAYER icestormrgun
+TRI ld_light_gray 0.0375 0 -0.5156   0.0929 -0.0069 -0.5421   0.0541 -0.0069 -0.5531 LAYER icestormrgun
+TRI ld_light_gray 0.0375 0 -0.5156   0.0541 -0.0069 -0.5531   0.0348 -0.0027 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray 0.0615 -0.0375 -0.5531   0.0541 -0.0069 -0.5531   0.0929 -0.0069 -0.5421   0.0989 -0.0375 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray 0.0989 -0.0375 -0.5421   0.0929 -0.0069 -0.5421   0.105 0 -0.5156   0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0.0541 -0.0069 -0.5531   0.0615 -0.0375 -0.5531   0 -0.0375 -0.5531   0.0348 -0.0027 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0929 -0.0069 -0.5421   -0.105 0 -0.5156   -0.0375 0 -0.5156 LAYER icestormrgun
+TRI ld_light_gray -0.0929 -0.0069 -0.5421   -0.0375 0 -0.5156   -0.0541 -0.0069 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0541 -0.0069 -0.5531   -0.0375 0 -0.5156   -0.0348 -0.0027 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray -0.0929 -0.0069 -0.5421   -0.0541 -0.0069 -0.5531   -0.0603 -0.0375 -0.5531   -0.0989 -0.0375 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray -0.105 0 -0.5156   -0.0929 -0.0069 -0.5421   -0.0989 -0.0375 -0.5421   -0.1125 -0.0375 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray 0 -0.0375 -0.5531   -0.0603 -0.0375 -0.5531   -0.0541 -0.0069 -0.5531   -0.0348 -0.0027 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0375 0.0675 -0.5156   -0.0306 0.0554 -0.5421   -0.0375 0 -0.5156 LAYER icestormrgun
+TRI ld_light_gray -0.0375 0 -0.5156   -0.0306 0.0554 -0.5421   -0.0306 0.0166 -0.5531 LAYER icestormrgun
+TRI ld_light_gray -0.0375 0 -0.5156   -0.0306 0.0166 -0.5531   -0.0348 -0.0027 -0.5531 LAYER icestormrgun
+QUAD ld_light_gray 0 0.0228 -0.5531   -0.0306 0.0166 -0.5531   -0.0306 0.0554 -0.5421   0 0.0614 -0.5421 LAYER icestormrgun
+QUAD ld_light_gray 0 0.0614 -0.5421   -0.0306 0.0554 -0.5421   -0.0375 0.0675 -0.5156   0 0.075 -0.5156 LAYER icestormrgun
+QUAD ld_light_gray -0.0306 0.0166 -0.5531   0 0.0228 -0.5531   0 -0.0375 -0.5531   -0.0348 -0.0027 -0.5531 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.15 0.5625   -0.1875 0.15 0.5625   -0.1875 0.15 0.4875   0.1125 0.15 0.4875 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.15 -0.1875   0.1125 0.15 -0.1125   -0.1875 0.15 -0.1125   -0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.15 0.5625   0.1125 0.15 0.4875   0.1125 0.15 -0.1125   0.1875 0.15 -0.1875 LAYER icestormrgun
+QUAD ld_dark_gray 0.1125 0.225 -0.1125   0.1125 0.225 0.4875   -0.1875 0.225 0.4875   -0.1875 0.225 -0.1125 LAYER icestormrgun
+QUAD ld_dark_gray 0.1125 0.225 -0.1125   0.1125 0.15 -0.1125   0.1125 0.15 0.4875   0.1125 0.225 0.4875 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 0.225 -0.1125   -0.1875 0.15 -0.1125   0.1125 0.15 -0.1125   0.1125 0.225 -0.1125 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 0.225 0.4875   -0.1875 0.15 0.4875   -0.1875 0.15 -0.1125   -0.1875 0.225 -0.1125 LAYER icestormrgun
+QUAD ld_dark_gray 0.1125 0.225 0.4875   0.1125 0.15 0.4875   -0.1875 0.15 0.4875   -0.1875 0.225 0.4875 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.3 0.5625   0.1875 0.3 -0.1875   -0.1875 0.3 -0.1875   -0.1875 0.3 0.5625 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.3 -0.1875   0.1875 0.15 -0.1875   -0.1875 0.15 -0.1875   -0.1875 0.3 -0.1875 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 0.3 0.5625   -0.1875 0.15 0.5625   0.1875 0.15 0.5625   0.1875 0.3 0.5625 LAYER icestormrgun
+QUAD ld_dark_gray 0.1875 0.3 0.5625   0.1875 0.15 0.5625   0.1875 0.15 -0.1875   0.1875 0.3 -0.1875 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 0.3 -0.1875   -0.2625 0.3 -0.5625   -0.2625 0.3 0.9375   -0.1875 0.3 0.5625 LAYER icestormrgun
+TRI ld_dark_gray -0.1875 0.3 -0.5625   -0.2625 0.3 -0.5625   -0.1875 0.3 -0.1875 LAYER icestormrgun
+TRI ld_dark_gray -0.1875 0.3 0.5625   -0.2625 0.3 0.9375   -0.1875 0.3 0.9375 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 0.15 0.5625   -0.1875 0.3 0.5625   -0.1875 0.3 0.9375   -0.1875 -0.075 0.9375 LAYER icestormrgun
+TRI ld_dark_gray -0.1875 0.15 0.4875   -0.1875 0.15 0.5625   -0.1875 -0.075 0.9375 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 -0.075 -0.5625   -0.1875 0.15 -0.1125   -0.1875 0.15 0.4875   -0.1875 -0.075 0.9375 LAYER icestormrgun
+TRI ld_dark_gray -0.1875 -0.075 -0.5625   -0.1875 0.15 -0.1875   -0.1875 0.15 -0.1125 LAYER icestormrgun
+QUAD ld_dark_gray -0.1875 -0.075 -0.5625   -0.1875 0.3 -0.5625   -0.1875 0.3 -0.1875   -0.1875 0.15 -0.1875 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2625 -0.0375 1.3688   0.2568 -0.0662 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2568 -0.0662 1.3688   0.2405 -0.0905 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2405 -0.0905 1.3688   0.2162 -0.1068 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2162 -0.1068 1.3688   0.1875 -0.1125 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1875 -0.1125 1.3688   0.1588 -0.1068 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1588 -0.1068 1.3688   0.1345 -0.0905 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1345 -0.0905 1.3688   0.1182 -0.0662 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1182 -0.0662 1.3688   0.1125 -0.0375 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1125 -0.0375 1.3688   0.1182 -0.0088 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1182 -0.0088 1.3688   0.1345 0.0155 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1345 0.0155 1.3688   0.1588 0.0318 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1588 0.0318 1.3688   0.1875 0.0375 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.1875 0.0375 1.3688   0.2162 0.0318 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2162 0.0318 1.3688   0.2405 0.0155 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2405 0.0155 1.3688   0.2568 -0.0088 1.3688 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.3688   0.2568 -0.0088 1.3688   0.2625 -0.0375 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2625 -0.0375 1.3688   0.2625 -0.0375 1.3125   0.2568 -0.0662 1.3125   0.2568 -0.0662 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0662 1.3688   0.2568 -0.0662 1.3125   0.2405 -0.0905 1.3125   0.2405 -0.0905 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2405 -0.0905 1.3688   0.2405 -0.0905 1.3125   0.2162 -0.1068 1.3125   0.2162 -0.1068 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2162 -0.1068 1.3688   0.2162 -0.1068 1.3125   0.1875 -0.1125 1.3125   0.1875 -0.1125 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1125 1.3688   0.1875 -0.1125 1.3125   0.1588 -0.1068 1.3125   0.1588 -0.1068 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1588 -0.1068 1.3688   0.1588 -0.1068 1.3125   0.1345 -0.0905 1.3125   0.1345 -0.0905 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1345 -0.0905 1.3688   0.1345 -0.0905 1.3125   0.1182 -0.0662 1.3125   0.1182 -0.0662 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0662 1.3688   0.1182 -0.0662 1.3125   0.1125 -0.0375 1.3125   0.1125 -0.0375 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1125 -0.0375 1.3688   0.1125 -0.0375 1.3125   0.1182 -0.0088 1.3125   0.1182 -0.0088 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0088 1.3688   0.1182 -0.0088 1.3125   0.1345 0.0155 1.3125   0.1345 0.0155 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1345 0.0155 1.3688   0.1345 0.0155 1.3125   0.1588 0.0318 1.3125   0.1588 0.0318 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1588 0.0318 1.3688   0.1588 0.0318 1.3125   0.1875 0.0375 1.3125   0.1875 0.0375 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0375 1.3688   0.1875 0.0375 1.3125   0.2162 0.0318 1.3125   0.2162 0.0318 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2162 0.0318 1.3688   0.2162 0.0318 1.3125   0.2405 0.0155 1.3125   0.2405 0.0155 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2405 0.0155 1.3688   0.2405 0.0155 1.3125   0.2568 -0.0088 1.3125   0.2568 -0.0088 1.3688 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0088 1.3688   0.2568 -0.0088 1.3125   0.2625 -0.0375 1.3125   0.2625 -0.0375 1.3688 LAYER icestormrgun
+QUAD ld_black 0.1301 -0.1761 1.3125   0.1444 -0.1414 1.3125   0.1875 -0.15 1.3125   0.1875 -0.1875 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0814 -0.1436 1.3125   0.108 -0.117 1.3125   0.1444 -0.1414 1.3125   0.1301 -0.1761 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0489 -0.0949 1.3125   0.0836 -0.0806 1.3125   0.108 -0.117 1.3125   0.0814 -0.1436 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0375 -0.0375 1.3125   0.075 -0.0375 1.3125   0.0836 -0.0806 1.3125   0.0489 -0.0949 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0489 0.0199 1.3125   0.0836 0.0056 1.3125   0.075 -0.0375 1.3125   0.0375 -0.0375 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0814 0.0686 1.3125   0.108 0.042 1.3125   0.0836 0.0056 1.3125   0.0489 0.0199 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1301 0.1011 1.3125   0.1444 0.0664 1.3125   0.108 0.042 1.3125   0.0814 0.0686 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1875 0.1125 1.3125   0.1875 0.075 1.3125   0.1444 0.0664 1.3125   0.1301 0.1011 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2449 0.1011 1.3125   0.2306 0.0664 1.3125   0.1875 0.075 1.3125   0.1875 0.1125 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2936 0.0686 1.3125   0.267 0.042 1.3125   0.2306 0.0664 1.3125   0.2449 0.1011 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3261 0.0199 1.3125   0.2914 0.0056 1.3125   0.267 0.042 1.3125   0.2936 0.0686 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3375 -0.0375 1.3125   0.3 -0.0375 1.3125   0.2914 0.0056 1.3125   0.3261 0.0199 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3261 -0.0949 1.3125   0.2914 -0.0806 1.3125   0.3 -0.0375 1.3125   0.3375 -0.0375 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2936 -0.1436 1.3125   0.267 -0.117 1.3125   0.2914 -0.0806 1.3125   0.3261 -0.0949 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2449 -0.1761 1.3125   0.2306 -0.1414 1.3125   0.267 -0.117 1.3125   0.2936 -0.1436 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1875 1.3125   0.1875 -0.15 1.3125   0.2306 -0.1414 1.3125   0.2449 -0.1761 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3375 -0.0375 1.3969   0.3261 -0.0949 1.3969   0.3261 -0.0949 1.3125   0.3375 -0.0375 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3261 -0.0949 1.3969   0.2936 -0.1436 1.3969   0.2936 -0.1436 1.3125   0.3261 -0.0949 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2936 -0.1436 1.3969   0.2449 -0.1761 1.3969   0.2449 -0.1761 1.3125   0.2936 -0.1436 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2449 -0.1761 1.3969   0.1875 -0.1875 1.3969   0.1875 -0.1875 1.3125   0.2449 -0.1761 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1875 1.3969   0.1301 -0.1761 1.3969   0.1301 -0.1761 1.3125   0.1875 -0.1875 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1301 -0.1761 1.3969   0.0814 -0.1436 1.3969   0.0814 -0.1436 1.3125   0.1301 -0.1761 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0814 -0.1436 1.3969   0.0489 -0.0949 1.3969   0.0489 -0.0949 1.3125   0.0814 -0.1436 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0489 -0.0949 1.3969   0.0375 -0.0375 1.3969   0.0375 -0.0375 1.3125   0.0489 -0.0949 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0375 -0.0375 1.3969   0.0489 0.0199 1.3969   0.0489 0.0199 1.3125   0.0375 -0.0375 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0489 0.0199 1.3969   0.0814 0.0686 1.3969   0.0814 0.0686 1.3125   0.0489 0.0199 1.3125 LAYER icestormrgun
+QUAD ld_black 0.0814 0.0686 1.3969   0.1301 0.1011 1.3969   0.1301 0.1011 1.3125   0.0814 0.0686 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1301 0.1011 1.3969   0.1875 0.1125 1.3969   0.1875 0.1125 1.3125   0.1301 0.1011 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1875 0.1125 1.3969   0.2449 0.1011 1.3969   0.2449 0.1011 1.3125   0.1875 0.1125 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2449 0.1011 1.3969   0.2936 0.0686 1.3969   0.2936 0.0686 1.3125   0.2449 0.1011 1.3125 LAYER icestormrgun
+QUAD ld_black 0.2936 0.0686 1.3969   0.3261 0.0199 1.3969   0.3261 0.0199 1.3125   0.2936 0.0686 1.3125 LAYER icestormrgun
+QUAD ld_black 0.3261 0.0199 1.3969   0.3375 -0.0375 1.3969   0.3375 -0.0375 1.3125   0.3261 0.0199 1.3125 LAYER icestormrgun
+QUAD ld_black 0.1301 0.1011 1.3969   0.1588 0.0318 1.3969   0.1875 0.0375 1.3969   0.1875 0.1125 1.3969 LAYER icestormrgun
+QUAD ld_black 0.0814 0.0686 1.3969   0.1345 0.0155 1.3969   0.1588 0.0318 1.3969   0.1301 0.1011 1.3969 LAYER icestormrgun
+QUAD ld_black 0.0489 0.0199 1.3969   0.1182 -0.0088 1.3969   0.1345 0.0155 1.3969   0.0814 0.0686 1.3969 LAYER icestormrgun
+QUAD ld_black 0.0375 -0.0375 1.3969   0.1125 -0.0375 1.3969   0.1182 -0.0088 1.3969   0.0489 0.0199 1.3969 LAYER icestormrgun
+QUAD ld_black 0.0489 -0.0949 1.3969   0.1182 -0.0662 1.3969   0.1125 -0.0375 1.3969   0.0375 -0.0375 1.3969 LAYER icestormrgun
+QUAD ld_black 0.0814 -0.1436 1.3969   0.1345 -0.0905 1.3969   0.1182 -0.0662 1.3969   0.0489 -0.0949 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1301 -0.1761 1.3969   0.1588 -0.1068 1.3969   0.1345 -0.0905 1.3969   0.0814 -0.1436 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1875 1.3969   0.1875 -0.1125 1.3969   0.1588 -0.1068 1.3969   0.1301 -0.1761 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2449 -0.1761 1.3969   0.2162 -0.1068 1.3969   0.1875 -0.1125 1.3969   0.1875 -0.1875 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2936 -0.1436 1.3969   0.2405 -0.0905 1.3969   0.2162 -0.1068 1.3969   0.2449 -0.1761 1.3969 LAYER icestormrgun
+QUAD ld_black 0.3261 -0.0949 1.3969   0.2568 -0.0662 1.3969   0.2405 -0.0905 1.3969   0.2936 -0.1436 1.3969 LAYER icestormrgun
+QUAD ld_black 0.3375 -0.0375 1.3969   0.2625 -0.0375 1.3969   0.2568 -0.0662 1.3969   0.3261 -0.0949 1.3969 LAYER icestormrgun
+QUAD ld_black 0.3261 0.0199 1.3969   0.2568 -0.0088 1.3969   0.2625 -0.0375 1.3969   0.3375 -0.0375 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2936 0.0686 1.3969   0.2405 0.0155 1.3969   0.2568 -0.0088 1.3969   0.3261 0.0199 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2449 0.1011 1.3969   0.2162 0.0318 1.3969   0.2405 0.0155 1.3969   0.2936 0.0686 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1875 0.1125 1.3969   0.1875 0.0375 1.3969   0.2162 0.0318 1.3969   0.2449 0.1011 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2625 -0.0375 1.4344   0.2568 -0.0662 1.4344   0.2568 -0.0662 1.3969   0.2625 -0.0375 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0662 1.4344   0.2405 -0.0905 1.4344   0.2405 -0.0905 1.3969   0.2568 -0.0662 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2405 -0.0905 1.4344   0.2162 -0.1068 1.4344   0.2162 -0.1068 1.3969   0.2405 -0.0905 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2162 -0.1068 1.4344   0.1875 -0.1125 1.4344   0.1875 -0.1125 1.3969   0.2162 -0.1068 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1125 1.4344   0.1588 -0.1068 1.4344   0.1588 -0.1068 1.3969   0.1875 -0.1125 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1588 -0.1068 1.4344   0.1345 -0.0905 1.4344   0.1345 -0.0905 1.3969   0.1588 -0.1068 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1345 -0.0905 1.4344   0.1182 -0.0662 1.4344   0.1182 -0.0662 1.3969   0.1345 -0.0905 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0662 1.4344   0.1125 -0.0375 1.4344   0.1125 -0.0375 1.3969   0.1182 -0.0662 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1125 -0.0375 1.4344   0.1182 -0.0088 1.4344   0.1182 -0.0088 1.3969   0.1125 -0.0375 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0088 1.4344   0.1345 0.0155 1.4344   0.1345 0.0155 1.3969   0.1182 -0.0088 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1345 0.0155 1.4344   0.1588 0.0318 1.4344   0.1588 0.0318 1.3969   0.1345 0.0155 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1588 0.0318 1.4344   0.1875 0.0375 1.4344   0.1875 0.0375 1.3969   0.1588 0.0318 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0375 1.4344   0.2162 0.0318 1.4344   0.2162 0.0318 1.3969   0.1875 0.0375 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2162 0.0318 1.4344   0.2405 0.0155 1.4344   0.2405 0.0155 1.3969   0.2162 0.0318 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2405 0.0155 1.4344   0.2568 -0.0088 1.4344   0.2568 -0.0088 1.3969   0.2405 0.0155 1.3969 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0088 1.4344   0.2625 -0.0375 1.4344   0.2625 -0.0375 1.3969   0.2568 -0.0088 1.3969 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.4344   0.1588 -0.1068 1.4344   0.1875 -0.1125 1.4344   0.1875 -0.1313 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.4344   0.1345 -0.0905 1.4344   0.1588 -0.1068 1.4344   0.1516 -0.1241 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.4344   0.1182 -0.0662 1.4344   0.1345 -0.0905 1.4344   0.1212 -0.1038 1.4344 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.4344   0.1125 -0.0375 1.4344   0.1182 -0.0662 1.4344   0.1009 -0.0734 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.4344   0.1182 -0.0088 1.4344   0.1125 -0.0375 1.4344   0.0938 -0.0375 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.4344   0.1345 0.0155 1.4344   0.1182 -0.0088 1.4344   0.1009 -0.0016 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.4344   0.1588 0.0318 1.4344   0.1345 0.0155 1.4344   0.1212 0.0288 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.4344   0.1875 0.0375 1.4344   0.1588 0.0318 1.4344   0.1516 0.0491 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.4344   0.2162 0.0318 1.4344   0.1875 0.0375 1.4344   0.1875 0.0563 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.4344   0.2405 0.0155 1.4344   0.2162 0.0318 1.4344   0.2234 0.0491 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.4344   0.2568 -0.0088 1.4344   0.2405 0.0155 1.4344   0.2538 0.0288 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.4344   0.2625 -0.0375 1.4344   0.2568 -0.0088 1.4344   0.2741 -0.0016 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.4344   0.2568 -0.0662 1.4344   0.2625 -0.0375 1.4344   0.2813 -0.0375 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.4344   0.2405 -0.0905 1.4344   0.2568 -0.0662 1.4344   0.2741 -0.0734 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.4344   0.2162 -0.1068 1.4344   0.2405 -0.0905 1.4344   0.2538 -0.1038 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.4344   0.1875 -0.1125 1.4344   0.2162 -0.1068 1.4344   0.2234 -0.1241 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.4719   0.2741 -0.0734 1.4719   0.2741 -0.0734 1.4344   0.2813 -0.0375 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.4719   0.2538 -0.1038 1.4719   0.2538 -0.1038 1.4344   0.2741 -0.0734 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.4719   0.2234 -0.1241 1.4719   0.2234 -0.1241 1.4344   0.2538 -0.1038 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.4719   0.1875 -0.1313 1.4719   0.1875 -0.1313 1.4344   0.2234 -0.1241 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.4719   0.1516 -0.1241 1.4719   0.1516 -0.1241 1.4344   0.1875 -0.1313 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.4719   0.1212 -0.1038 1.4719   0.1212 -0.1038 1.4344   0.1516 -0.1241 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.4719   0.1009 -0.0734 1.4719   0.1009 -0.0734 1.4344   0.1212 -0.1038 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.4719   0.0938 -0.0375 1.4719   0.0938 -0.0375 1.4344   0.1009 -0.0734 1.4344 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.4719   0.1009 -0.0016 1.4719   0.1009 -0.0016 1.4344   0.0938 -0.0375 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.4719   0.1212 0.0288 1.4719   0.1212 0.0288 1.4344   0.1009 -0.0016 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.4719   0.1516 0.0491 1.4719   0.1516 0.0491 1.4344   0.1212 0.0288 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.4719   0.1875 0.0563 1.4719   0.1875 0.0563 1.4344   0.1516 0.0491 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.4719   0.2234 0.0491 1.4719   0.2234 0.0491 1.4344   0.1875 0.0563 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.4719   0.2538 0.0288 1.4719   0.2538 0.0288 1.4344   0.2234 0.0491 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.4719   0.2741 -0.0016 1.4719   0.2741 -0.0016 1.4344   0.2538 0.0288 1.4344 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.4719   0.2813 -0.0375 1.4719   0.2813 -0.0375 1.4344   0.2741 -0.0016 1.4344 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.4719   0.1588 0.0318 1.4719   0.1875 0.0375 1.4719   0.1875 0.0563 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.4719   0.1345 0.0155 1.4719   0.1588 0.0318 1.4719   0.1516 0.0491 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.4719   0.1182 -0.0088 1.4719   0.1345 0.0155 1.4719   0.1212 0.0288 1.4719 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.4719   0.1125 -0.0375 1.4719   0.1182 -0.0088 1.4719   0.1009 -0.0016 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.4719   0.1182 -0.0662 1.4719   0.1125 -0.0375 1.4719   0.0938 -0.0375 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.4719   0.1345 -0.0905 1.4719   0.1182 -0.0662 1.4719   0.1009 -0.0734 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.4719   0.1588 -0.1068 1.4719   0.1345 -0.0905 1.4719   0.1212 -0.1038 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.4719   0.1875 -0.1125 1.4719   0.1588 -0.1068 1.4719   0.1516 -0.1241 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.4719   0.2162 -0.1068 1.4719   0.1875 -0.1125 1.4719   0.1875 -0.1313 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.4719   0.2405 -0.0905 1.4719   0.2162 -0.1068 1.4719   0.2234 -0.1241 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.4719   0.2568 -0.0662 1.4719   0.2405 -0.0905 1.4719   0.2538 -0.1038 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.4719   0.2625 -0.0375 1.4719   0.2568 -0.0662 1.4719   0.2741 -0.0734 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.4719   0.2568 -0.0088 1.4719   0.2625 -0.0375 1.4719   0.2813 -0.0375 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.4719   0.2405 0.0155 1.4719   0.2568 -0.0088 1.4719   0.2741 -0.0016 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.4719   0.2162 0.0318 1.4719   0.2405 0.0155 1.4719   0.2538 0.0288 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.4719   0.1875 0.0375 1.4719   0.2162 0.0318 1.4719   0.2234 0.0491 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2625 -0.0375 1.5094   0.2568 -0.0662 1.5094   0.2568 -0.0662 1.4719   0.2625 -0.0375 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0662 1.5094   0.2405 -0.0905 1.5094   0.2405 -0.0905 1.4719   0.2568 -0.0662 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2405 -0.0905 1.5094   0.2162 -0.1068 1.5094   0.2162 -0.1068 1.4719   0.2405 -0.0905 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2162 -0.1068 1.5094   0.1875 -0.1125 1.5094   0.1875 -0.1125 1.4719   0.2162 -0.1068 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1125 1.5094   0.1588 -0.1068 1.5094   0.1588 -0.1068 1.4719   0.1875 -0.1125 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1588 -0.1068 1.5094   0.1345 -0.0905 1.5094   0.1345 -0.0905 1.4719   0.1588 -0.1068 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1345 -0.0905 1.5094   0.1182 -0.0662 1.5094   0.1182 -0.0662 1.4719   0.1345 -0.0905 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0662 1.5094   0.1125 -0.0375 1.5094   0.1125 -0.0375 1.4719   0.1182 -0.0662 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1125 -0.0375 1.5094   0.1182 -0.0088 1.5094   0.1182 -0.0088 1.4719   0.1125 -0.0375 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0088 1.5094   0.1345 0.0155 1.5094   0.1345 0.0155 1.4719   0.1182 -0.0088 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1345 0.0155 1.5094   0.1588 0.0318 1.5094   0.1588 0.0318 1.4719   0.1345 0.0155 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1588 0.0318 1.5094   0.1875 0.0375 1.5094   0.1875 0.0375 1.4719   0.1588 0.0318 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0375 1.5094   0.2162 0.0318 1.5094   0.2162 0.0318 1.4719   0.1875 0.0375 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2162 0.0318 1.5094   0.2405 0.0155 1.5094   0.2405 0.0155 1.4719   0.2162 0.0318 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2405 0.0155 1.5094   0.2568 -0.0088 1.5094   0.2568 -0.0088 1.4719   0.2405 0.0155 1.4719 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0088 1.5094   0.2625 -0.0375 1.5094   0.2625 -0.0375 1.4719   0.2568 -0.0088 1.4719 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.5094   0.1588 -0.1068 1.5094   0.1875 -0.1125 1.5094   0.1875 -0.1313 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.5094   0.1345 -0.0905 1.5094   0.1588 -0.1068 1.5094   0.1516 -0.1241 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.5094   0.1182 -0.0662 1.5094   0.1345 -0.0905 1.5094   0.1212 -0.1038 1.5094 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.5094   0.1125 -0.0375 1.5094   0.1182 -0.0662 1.5094   0.1009 -0.0734 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.5094   0.1182 -0.0088 1.5094   0.1125 -0.0375 1.5094   0.0938 -0.0375 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.5094   0.1345 0.0155 1.5094   0.1182 -0.0088 1.5094   0.1009 -0.0016 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.5094   0.1588 0.0318 1.5094   0.1345 0.0155 1.5094   0.1212 0.0288 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.5094   0.1875 0.0375 1.5094   0.1588 0.0318 1.5094   0.1516 0.0491 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.5094   0.2162 0.0318 1.5094   0.1875 0.0375 1.5094   0.1875 0.0563 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.5094   0.2405 0.0155 1.5094   0.2162 0.0318 1.5094   0.2234 0.0491 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.5094   0.2568 -0.0088 1.5094   0.2405 0.0155 1.5094   0.2538 0.0288 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.5094   0.2625 -0.0375 1.5094   0.2568 -0.0088 1.5094   0.2741 -0.0016 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.5094   0.2568 -0.0662 1.5094   0.2625 -0.0375 1.5094   0.2813 -0.0375 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.5094   0.2405 -0.0905 1.5094   0.2568 -0.0662 1.5094   0.2741 -0.0734 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.5094   0.2162 -0.1068 1.5094   0.2405 -0.0905 1.5094   0.2538 -0.1038 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.5094   0.1875 -0.1125 1.5094   0.2162 -0.1068 1.5094   0.2234 -0.1241 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.5469   0.2741 -0.0734 1.5469   0.2741 -0.0734 1.5094   0.2813 -0.0375 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.5469   0.2538 -0.1038 1.5469   0.2538 -0.1038 1.5094   0.2741 -0.0734 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.5469   0.2234 -0.1241 1.5469   0.2234 -0.1241 1.5094   0.2538 -0.1038 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.5469   0.1875 -0.1313 1.5469   0.1875 -0.1313 1.5094   0.2234 -0.1241 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.5469   0.1516 -0.1241 1.5469   0.1516 -0.1241 1.5094   0.1875 -0.1313 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.5469   0.1212 -0.1038 1.5469   0.1212 -0.1038 1.5094   0.1516 -0.1241 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.5469   0.1009 -0.0734 1.5469   0.1009 -0.0734 1.5094   0.1212 -0.1038 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.5469   0.0938 -0.0375 1.5469   0.0938 -0.0375 1.5094   0.1009 -0.0734 1.5094 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.5469   0.1009 -0.0016 1.5469   0.1009 -0.0016 1.5094   0.0938 -0.0375 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.5469   0.1212 0.0288 1.5469   0.1212 0.0288 1.5094   0.1009 -0.0016 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.5469   0.1516 0.0491 1.5469   0.1516 0.0491 1.5094   0.1212 0.0288 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.5469   0.1875 0.0563 1.5469   0.1875 0.0563 1.5094   0.1516 0.0491 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.5469   0.2234 0.0491 1.5469   0.2234 0.0491 1.5094   0.1875 0.0563 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.5469   0.2538 0.0288 1.5469   0.2538 0.0288 1.5094   0.2234 0.0491 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.5469   0.2741 -0.0016 1.5469   0.2741 -0.0016 1.5094   0.2538 0.0288 1.5094 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.5469   0.2813 -0.0375 1.5469   0.2813 -0.0375 1.5094   0.2741 -0.0016 1.5094 LAYER icestormrgun
+QUAD ld_black 0.1516 0.0491 1.5469   0.1588 0.0318 1.5469   0.1875 0.0375 1.5469   0.1875 0.0563 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1212 0.0288 1.5469   0.1345 0.0155 1.5469   0.1588 0.0318 1.5469   0.1516 0.0491 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0016 1.5469   0.1182 -0.0088 1.5469   0.1345 0.0155 1.5469   0.1212 0.0288 1.5469 LAYER icestormrgun
+QUAD ld_black 0.0938 -0.0375 1.5469   0.1125 -0.0375 1.5469   0.1182 -0.0088 1.5469   0.1009 -0.0016 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1009 -0.0734 1.5469   0.1182 -0.0662 1.5469   0.1125 -0.0375 1.5469   0.0938 -0.0375 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1212 -0.1038 1.5469   0.1345 -0.0905 1.5469   0.1182 -0.0662 1.5469   0.1009 -0.0734 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1516 -0.1241 1.5469   0.1588 -0.1068 1.5469   0.1345 -0.0905 1.5469   0.1212 -0.1038 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1313 1.5469   0.1875 -0.1125 1.5469   0.1588 -0.1068 1.5469   0.1516 -0.1241 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2234 -0.1241 1.5469   0.2162 -0.1068 1.5469   0.1875 -0.1125 1.5469   0.1875 -0.1313 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2538 -0.1038 1.5469   0.2405 -0.0905 1.5469   0.2162 -0.1068 1.5469   0.2234 -0.1241 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0734 1.5469   0.2568 -0.0662 1.5469   0.2405 -0.0905 1.5469   0.2538 -0.1038 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2813 -0.0375 1.5469   0.2625 -0.0375 1.5469   0.2568 -0.0662 1.5469   0.2741 -0.0734 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2741 -0.0016 1.5469   0.2568 -0.0088 1.5469   0.2625 -0.0375 1.5469   0.2813 -0.0375 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2538 0.0288 1.5469   0.2405 0.0155 1.5469   0.2568 -0.0088 1.5469   0.2741 -0.0016 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2234 0.0491 1.5469   0.2162 0.0318 1.5469   0.2405 0.0155 1.5469   0.2538 0.0288 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0563 1.5469   0.1875 0.0375 1.5469   0.2162 0.0318 1.5469   0.2234 0.0491 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2625 -0.0375 1.8375   0.2568 -0.0662 1.8375   0.2568 -0.0662 1.5469   0.2625 -0.0375 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0662 1.8375   0.2405 -0.0905 1.8375   0.2405 -0.0905 1.5469   0.2568 -0.0662 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2405 -0.0905 1.8375   0.2162 -0.1068 1.8375   0.2162 -0.1068 1.5469   0.2405 -0.0905 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2162 -0.1068 1.8375   0.1875 -0.1125 1.8375   0.1875 -0.1125 1.5469   0.2162 -0.1068 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1125 1.8375   0.1588 -0.1068 1.8375   0.1588 -0.1068 1.5469   0.1875 -0.1125 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1588 -0.1068 1.8375   0.1345 -0.0905 1.8375   0.1345 -0.0905 1.5469   0.1588 -0.1068 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1345 -0.0905 1.8375   0.1182 -0.0662 1.8375   0.1182 -0.0662 1.5469   0.1345 -0.0905 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0662 1.8375   0.1125 -0.0375 1.8375   0.1125 -0.0375 1.5469   0.1182 -0.0662 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1125 -0.0375 1.8375   0.1182 -0.0088 1.8375   0.1182 -0.0088 1.5469   0.1125 -0.0375 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0088 1.8375   0.1345 0.0155 1.8375   0.1345 0.0155 1.5469   0.1182 -0.0088 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1345 0.0155 1.8375   0.1588 0.0318 1.8375   0.1588 0.0318 1.5469   0.1345 0.0155 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1588 0.0318 1.8375   0.1875 0.0375 1.8375   0.1875 0.0375 1.5469   0.1588 0.0318 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0375 1.8375   0.2162 0.0318 1.8375   0.2162 0.0318 1.5469   0.1875 0.0375 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2162 0.0318 1.8375   0.2405 0.0155 1.8375   0.2405 0.0155 1.5469   0.2162 0.0318 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2405 0.0155 1.8375   0.2568 -0.0088 1.8375   0.2568 -0.0088 1.5469   0.2405 0.0155 1.5469 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0088 1.8375   0.2625 -0.0375 1.8375   0.2625 -0.0375 1.5469   0.2568 -0.0088 1.5469 LAYER icestormrgun
+QUAD ld_black 0.1444 -0.1414 1.8375   0.1588 -0.1068 1.8375   0.1875 -0.1125 1.8375   0.1875 -0.15 1.8375 LAYER icestormrgun
+QUAD ld_black 0.108 -0.117 1.8375   0.1345 -0.0905 1.8375   0.1588 -0.1068 1.8375   0.1444 -0.1414 1.8375 LAYER icestormrgun
+QUAD ld_black 0.0836 -0.0806 1.8375   0.1182 -0.0662 1.8375   0.1345 -0.0905 1.8375   0.108 -0.117 1.8375 LAYER icestormrgun
+QUAD ld_black 0.075 -0.0375 1.8375   0.1125 -0.0375 1.8375   0.1182 -0.0662 1.8375   0.0836 -0.0806 1.8375 LAYER icestormrgun
+QUAD ld_black 0.0836 0.0056 1.8375   0.1182 -0.0088 1.8375   0.1125 -0.0375 1.8375   0.075 -0.0375 1.8375 LAYER icestormrgun
+QUAD ld_black 0.108 0.042 1.8375   0.1345 0.0155 1.8375   0.1182 -0.0088 1.8375   0.0836 0.0056 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1444 0.0664 1.8375   0.1588 0.0318 1.8375   0.1345 0.0155 1.8375   0.108 0.042 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1875 0.075 1.8375   0.1875 0.0375 1.8375   0.1588 0.0318 1.8375   0.1444 0.0664 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2306 0.0664 1.8375   0.2162 0.0318 1.8375   0.1875 0.0375 1.8375   0.1875 0.075 1.8375 LAYER icestormrgun
+QUAD ld_black 0.267 0.042 1.8375   0.2405 0.0155 1.8375   0.2162 0.0318 1.8375   0.2306 0.0664 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2914 0.0056 1.8375   0.2568 -0.0088 1.8375   0.2405 0.0155 1.8375   0.267 0.042 1.8375 LAYER icestormrgun
+QUAD ld_black 0.3 -0.0375 1.8375   0.2625 -0.0375 1.8375   0.2568 -0.0088 1.8375   0.2914 0.0056 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2914 -0.0806 1.8375   0.2568 -0.0662 1.8375   0.2625 -0.0375 1.8375   0.3 -0.0375 1.8375 LAYER icestormrgun
+QUAD ld_black 0.267 -0.117 1.8375   0.2405 -0.0905 1.8375   0.2568 -0.0662 1.8375   0.2914 -0.0806 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2306 -0.1414 1.8375   0.2162 -0.1068 1.8375   0.2405 -0.0905 1.8375   0.267 -0.117 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.15 1.8375   0.1875 -0.1125 1.8375   0.2162 -0.1068 1.8375   0.2306 -0.1414 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2625 -0.0375 1.8938   0.2625 -0.0375 1.8563   0.2568 -0.0662 1.8563   0.2568 -0.0662 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0662 1.8938   0.2568 -0.0662 1.8563   0.2405 -0.0905 1.8563   0.2405 -0.0905 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2405 -0.0905 1.8938   0.2405 -0.0905 1.8563   0.2162 -0.1068 1.8563   0.2162 -0.1068 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2162 -0.1068 1.8938   0.2162 -0.1068 1.8563   0.1875 -0.1125 1.8563   0.1875 -0.1125 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1125 1.8938   0.1875 -0.1125 1.8563   0.1588 -0.1068 1.8563   0.1588 -0.1068 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1588 -0.1068 1.8938   0.1588 -0.1068 1.8563   0.1345 -0.0905 1.8563   0.1345 -0.0905 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1345 -0.0905 1.8938   0.1345 -0.0905 1.8563   0.1182 -0.0662 1.8563   0.1182 -0.0662 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0662 1.8938   0.1182 -0.0662 1.8563   0.1125 -0.0375 1.8563   0.1125 -0.0375 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1125 -0.0375 1.8938   0.1125 -0.0375 1.8563   0.1182 -0.0088 1.8563   0.1182 -0.0088 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1182 -0.0088 1.8938   0.1182 -0.0088 1.8563   0.1345 0.0155 1.8563   0.1345 0.0155 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1345 0.0155 1.8938   0.1345 0.0155 1.8563   0.1588 0.0318 1.8563   0.1588 0.0318 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1588 0.0318 1.8938   0.1588 0.0318 1.8563   0.1875 0.0375 1.8563   0.1875 0.0375 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0375 1.8938   0.1875 0.0375 1.8563   0.2162 0.0318 1.8563   0.2162 0.0318 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2162 0.0318 1.8938   0.2162 0.0318 1.8563   0.2405 0.0155 1.8563   0.2405 0.0155 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2405 0.0155 1.8938   0.2405 0.0155 1.8563   0.2568 -0.0088 1.8563   0.2568 -0.0088 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2568 -0.0088 1.8938   0.2568 -0.0088 1.8563   0.2625 -0.0375 1.8563   0.2625 -0.0375 1.8938 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2625 -0.0375 1.8563   0.2568 -0.0088 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2568 -0.0088 1.8563   0.2405 0.0155 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2405 0.0155 1.8563   0.2162 0.0318 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2162 0.0318 1.8563   0.1875 0.0375 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1875 0.0375 1.8563   0.1588 0.0318 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1588 0.0318 1.8563   0.1345 0.0155 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1345 0.0155 1.8563   0.1182 -0.0088 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1182 -0.0088 1.8563   0.1125 -0.0375 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1125 -0.0375 1.8563   0.1182 -0.0662 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1182 -0.0662 1.8563   0.1345 -0.0905 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1345 -0.0905 1.8563   0.1588 -0.1068 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1588 -0.1068 1.8563   0.1875 -0.1125 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.1875 -0.1125 1.8563   0.2162 -0.1068 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2162 -0.1068 1.8563   0.2405 -0.0905 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2405 -0.0905 1.8563   0.2568 -0.0662 1.8563 LAYER icestormrgun
+TRI ld_black 0.1875 -0.0375 1.8563   0.2568 -0.0662 1.8563   0.2625 -0.0375 1.8563 LAYER icestormrgun
+QUAD ld_black 0.3281 -0.0703 1.8141   0.3281 -0.0047 1.8141   0.3281 -0.0047 1.8938   0.3281 -0.0703 1.8938 LAYER icestormrgun
+TRI ld_black 0.2625 -0.0375 1.8   0.2719 -0.0047 1.8   0.2719 -0.0703 1.8 LAYER icestormrgun
+TRI ld_black 0.3 -0.0375 1.8938   0.3281 -0.0703 1.8938   0.3281 -0.0047 1.8938 LAYER icestormrgun
+QUAD ld_black 0.3281 -0.0703 1.8141   0.2719 -0.0703 1.8   0.2719 -0.0047 1.8   0.3281 -0.0047 1.8141 LAYER icestormrgun
+TRI ld_black 0.2625 -0.0375 1.8   0.2719 -0.0703 1.8   0.2568 -0.0662 1.8 LAYER icestormrgun
+TRI ld_black 0.2568 -0.0662 1.8   0.2719 -0.0703 1.8   0.254 -0.0703 1.8 LAYER icestormrgun
+TRI ld_black 0.3 -0.0375 1.8938   0.2935 -0.0703 1.8938   0.3281 -0.0703 1.8938 LAYER icestormrgun
+TRI ld_black 0.3281 -0.0703 1.8938   0.2935 -0.0703 1.8938   0.2935 -0.0703 1.8844 LAYER icestormrgun
+TRI ld_black 0.3281 -0.0703 1.8141   0.2935 -0.0703 1.8375   0.2719 -0.0703 1.8 LAYER icestormrgun
+QUAD ld_black 0.3281 -0.0703 1.8938   0.2935 -0.0703 1.8844   0.2935 -0.0703 1.8375   0.3281 -0.0703 1.8141 LAYER icestormrgun
+QUAD ld_black 0.2935 -0.0703 1.8375   0.254 -0.0703 1.8375   0.254 -0.0703 1.8   0.2719 -0.0703 1.8 LAYER icestormrgun
+TRI ld_black 0.2568 -0.0088 1.8   0.2719 -0.0047 1.8   0.2625 -0.0375 1.8 LAYER icestormrgun
+TRI ld_black 0.254 -0.0047 1.8   0.2719 -0.0047 1.8   0.2568 -0.0088 1.8 LAYER icestormrgun
+TRI ld_black 0.3281 -0.0047 1.8938   0.2935 -0.0047 1.8938   0.3 -0.0375 1.8938 LAYER icestormrgun
+TRI ld_black 0.2935 -0.0047 1.8844   0.2935 -0.0047 1.8938   0.3281 -0.0047 1.8938 LAYER icestormrgun
+TRI ld_black 0.2719 -0.0047 1.8   0.2935 -0.0047 1.8375   0.3281 -0.0047 1.8141 LAYER icestormrgun
+QUAD ld_black 0.3281 -0.0047 1.8141   0.2935 -0.0047 1.8375   0.2935 -0.0047 1.8844   0.3281 -0.0047 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2719 -0.0047 1.8   0.254 -0.0047 1.8   0.254 -0.0047 1.8375   0.2935 -0.0047 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2203 0.1031 1.8141   0.1547 0.1031 1.8141   0.1547 0.1031 1.8938   0.2203 0.1031 1.8938 LAYER icestormrgun
+TRI ld_black 0.1875 0.0375 1.8   0.1547 0.0469 1.8   0.2203 0.0469 1.8 LAYER icestormrgun
+TRI ld_black 0.1875 0.075 1.8938   0.2203 0.1031 1.8938   0.1547 0.1031 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2203 0.1031 1.8141   0.2203 0.0469 1.8   0.1547 0.0469 1.8   0.1547 0.1031 1.8141 LAYER icestormrgun
+TRI ld_black 0.1875 0.0375 1.8   0.2203 0.0469 1.8   0.2162 0.0318 1.8 LAYER icestormrgun
+TRI ld_black 0.2162 0.0318 1.8   0.2203 0.0469 1.8   0.2203 0.029 1.8 LAYER icestormrgun
+TRI ld_black 0.1875 0.075 1.8938   0.2203 0.0685 1.8938   0.2203 0.1031 1.8938 LAYER icestormrgun
+TRI ld_black 0.2203 0.1031 1.8938   0.2203 0.0685 1.8938   0.2203 0.0685 1.8844 LAYER icestormrgun
+TRI ld_black 0.2203 0.1031 1.8141   0.2203 0.0685 1.8375   0.2203 0.0469 1.8 LAYER icestormrgun
+QUAD ld_black 0.2203 0.1031 1.8938   0.2203 0.0685 1.8844   0.2203 0.0685 1.8375   0.2203 0.1031 1.8141 LAYER icestormrgun
+QUAD ld_black 0.2203 0.0685 1.8375   0.2203 0.029 1.8375   0.2203 0.029 1.8   0.2203 0.0469 1.8 LAYER icestormrgun
+TRI ld_black 0.1588 0.0318 1.8   0.1547 0.0469 1.8   0.1875 0.0375 1.8 LAYER icestormrgun
+TRI ld_black 0.1547 0.029 1.8   0.1547 0.0469 1.8   0.1588 0.0318 1.8 LAYER icestormrgun
+TRI ld_black 0.1547 0.1031 1.8938   0.1547 0.0685 1.8938   0.1875 0.075 1.8938 LAYER icestormrgun
+TRI ld_black 0.1547 0.0685 1.8844   0.1547 0.0685 1.8938   0.1547 0.1031 1.8938 LAYER icestormrgun
+TRI ld_black 0.1547 0.0469 1.8   0.1547 0.0685 1.8375   0.1547 0.1031 1.8141 LAYER icestormrgun
+QUAD ld_black 0.1547 0.1031 1.8141   0.1547 0.0685 1.8375   0.1547 0.0685 1.8844   0.1547 0.1031 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1547 0.0469 1.8   0.1547 0.029 1.8   0.1547 0.029 1.8375   0.1547 0.0685 1.8375 LAYER icestormrgun
+QUAD ld_black 0.0469 -0.0047 1.8141   0.0469 -0.0703 1.8141   0.0469 -0.0703 1.8938   0.0469 -0.0047 1.8938 LAYER icestormrgun
+TRI ld_black 0.1125 -0.0375 1.8   0.1031 -0.0703 1.8   0.1031 -0.0047 1.8 LAYER icestormrgun
+TRI ld_black 0.075 -0.0375 1.8938   0.0469 -0.0047 1.8938   0.0469 -0.0703 1.8938 LAYER icestormrgun
+QUAD ld_black 0.0469 -0.0047 1.8141   0.1031 -0.0047 1.8   0.1031 -0.0703 1.8   0.0469 -0.0703 1.8141 LAYER icestormrgun
+TRI ld_black 0.1125 -0.0375 1.8   0.1031 -0.0047 1.8   0.1182 -0.0088 1.8 LAYER icestormrgun
+TRI ld_black 0.1182 -0.0088 1.8   0.1031 -0.0047 1.8   0.121 -0.0047 1.8 LAYER icestormrgun
+TRI ld_black 0.075 -0.0375 1.8938   0.0815 -0.0047 1.8938   0.0469 -0.0047 1.8938 LAYER icestormrgun
+TRI ld_black 0.0469 -0.0047 1.8938   0.0815 -0.0047 1.8938   0.0815 -0.0047 1.8844 LAYER icestormrgun
+TRI ld_black 0.0469 -0.0047 1.8141   0.0815 -0.0047 1.8375   0.1031 -0.0047 1.8 LAYER icestormrgun
+QUAD ld_black 0.0469 -0.0047 1.8938   0.0815 -0.0047 1.8844   0.0815 -0.0047 1.8375   0.0469 -0.0047 1.8141 LAYER icestormrgun
+QUAD ld_black 0.0815 -0.0047 1.8375   0.121 -0.0047 1.8375   0.121 -0.0047 1.8   0.1031 -0.0047 1.8 LAYER icestormrgun
+TRI ld_black 0.1182 -0.0662 1.8   0.1031 -0.0703 1.8   0.1125 -0.0375 1.8 LAYER icestormrgun
+TRI ld_black 0.121 -0.0703 1.8   0.1031 -0.0703 1.8   0.1182 -0.0662 1.8 LAYER icestormrgun
+TRI ld_black 0.0469 -0.0703 1.8938   0.0815 -0.0703 1.8938   0.075 -0.0375 1.8938 LAYER icestormrgun
+TRI ld_black 0.0815 -0.0703 1.8844   0.0815 -0.0703 1.8938   0.0469 -0.0703 1.8938 LAYER icestormrgun
+TRI ld_black 0.1031 -0.0703 1.8   0.0815 -0.0703 1.8375   0.0469 -0.0703 1.8141 LAYER icestormrgun
+QUAD ld_black 0.0469 -0.0703 1.8141   0.0815 -0.0703 1.8375   0.0815 -0.0703 1.8844   0.0469 -0.0703 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1031 -0.0703 1.8   0.121 -0.0703 1.8   0.121 -0.0703 1.8375   0.0815 -0.0703 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1547 -0.1781 1.8141   0.2203 -0.1781 1.8141   0.2203 -0.1781 1.8938   0.1547 -0.1781 1.8938 LAYER icestormrgun
+TRI ld_black 0.1875 -0.1125 1.8   0.2203 -0.1219 1.8   0.1547 -0.1219 1.8 LAYER icestormrgun
+TRI ld_black 0.1875 -0.15 1.8938   0.1547 -0.1781 1.8938   0.2203 -0.1781 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1547 -0.1781 1.8141   0.1547 -0.1219 1.8   0.2203 -0.1219 1.8   0.2203 -0.1781 1.8141 LAYER icestormrgun
+TRI ld_black 0.1875 -0.1125 1.8   0.1547 -0.1219 1.8   0.1588 -0.1068 1.8 LAYER icestormrgun
+TRI ld_black 0.1588 -0.1068 1.8   0.1547 -0.1219 1.8   0.1547 -0.104 1.8 LAYER icestormrgun
+TRI ld_black 0.1875 -0.15 1.8938   0.1547 -0.1435 1.8938   0.1547 -0.1781 1.8938 LAYER icestormrgun
+TRI ld_black 0.1547 -0.1781 1.8938   0.1547 -0.1435 1.8938   0.1547 -0.1435 1.8844 LAYER icestormrgun
+TRI ld_black 0.1547 -0.1781 1.8141   0.1547 -0.1435 1.8375   0.1547 -0.1219 1.8 LAYER icestormrgun
+QUAD ld_black 0.1547 -0.1781 1.8938   0.1547 -0.1435 1.8844   0.1547 -0.1435 1.8375   0.1547 -0.1781 1.8141 LAYER icestormrgun
+QUAD ld_black 0.1547 -0.1435 1.8375   0.1547 -0.104 1.8375   0.1547 -0.104 1.8   0.1547 -0.1219 1.8 LAYER icestormrgun
+TRI ld_black 0.2162 -0.1068 1.8   0.2203 -0.1219 1.8   0.1875 -0.1125 1.8 LAYER icestormrgun
+TRI ld_black 0.2203 -0.104 1.8   0.2203 -0.1219 1.8   0.2162 -0.1068 1.8 LAYER icestormrgun
+TRI ld_black 0.2203 -0.1781 1.8938   0.2203 -0.1435 1.8938   0.1875 -0.15 1.8938 LAYER icestormrgun
+TRI ld_black 0.2203 -0.1435 1.8844   0.2203 -0.1435 1.8938   0.2203 -0.1781 1.8938 LAYER icestormrgun
+TRI ld_black 0.2203 -0.1219 1.8   0.2203 -0.1435 1.8375   0.2203 -0.1781 1.8141 LAYER icestormrgun
+QUAD ld_black 0.2203 -0.1781 1.8141   0.2203 -0.1435 1.8375   0.2203 -0.1435 1.8844   0.2203 -0.1781 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2203 -0.1219 1.8   0.2203 -0.104 1.8   0.2203 -0.104 1.8375   0.2203 -0.1435 1.8375 LAYER icestormrgun
+QUAD ld_black 0.3 -0.0375 1.8844   0.2914 -0.0806 1.8844   0.2914 -0.0806 1.8375   0.3 -0.0375 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2914 -0.0806 1.8844   0.267 -0.117 1.8844   0.267 -0.117 1.8375   0.2914 -0.0806 1.8375 LAYER icestormrgun
+QUAD ld_black 0.267 -0.117 1.8844   0.2306 -0.1414 1.8844   0.2306 -0.1414 1.8375   0.267 -0.117 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2306 -0.1414 1.8844   0.1875 -0.15 1.8844   0.1875 -0.15 1.8375   0.2306 -0.1414 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.15 1.8844   0.1444 -0.1414 1.8844   0.1444 -0.1414 1.8375   0.1875 -0.15 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1444 -0.1414 1.8844   0.108 -0.117 1.8844   0.108 -0.117 1.8375   0.1444 -0.1414 1.8375 LAYER icestormrgun
+QUAD ld_black 0.108 -0.117 1.8844   0.0836 -0.0806 1.8844   0.0836 -0.0806 1.8375   0.108 -0.117 1.8375 LAYER icestormrgun
+QUAD ld_black 0.0836 -0.0806 1.8844   0.075 -0.0375 1.8844   0.075 -0.0375 1.8375   0.0836 -0.0806 1.8375 LAYER icestormrgun
+QUAD ld_black 0.075 -0.0375 1.8844   0.0836 0.0056 1.8844   0.0836 0.0056 1.8375   0.075 -0.0375 1.8375 LAYER icestormrgun
+QUAD ld_black 0.0836 0.0056 1.8844   0.108 0.042 1.8844   0.108 0.042 1.8375   0.0836 0.0056 1.8375 LAYER icestormrgun
+QUAD ld_black 0.108 0.042 1.8844   0.1444 0.0664 1.8844   0.1444 0.0664 1.8375   0.108 0.042 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1444 0.0664 1.8844   0.1875 0.075 1.8844   0.1875 0.075 1.8375   0.1444 0.0664 1.8375 LAYER icestormrgun
+QUAD ld_black 0.1875 0.075 1.8844   0.2306 0.0664 1.8844   0.2306 0.0664 1.8375   0.1875 0.075 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2306 0.0664 1.8844   0.267 0.042 1.8844   0.267 0.042 1.8375   0.2306 0.0664 1.8375 LAYER icestormrgun
+QUAD ld_black 0.267 0.042 1.8844   0.2914 0.0056 1.8844   0.2914 0.0056 1.8375   0.267 0.042 1.8375 LAYER icestormrgun
+QUAD ld_black 0.2914 0.0056 1.8844   0.3 -0.0375 1.8844   0.3 -0.0375 1.8375   0.2914 0.0056 1.8375 LAYER icestormrgun
+QUAD ld_black 0.3 -0.0375 1.8844   0.2914 0.0056 1.8844   0.288 0.0041 1.8844   0.2963 -0.0375 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2914 0.0056 1.8844   0.267 0.042 1.8844   0.2644 0.0394 1.8844   0.288 0.0041 1.8844 LAYER icestormrgun
+QUAD ld_black 0.267 0.042 1.8844   0.2306 0.0664 1.8844   0.2291 0.063 1.8844   0.2644 0.0394 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2306 0.0664 1.8844   0.1875 0.075 1.8844   0.1875 0.0713 1.8844   0.2291 0.063 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1875 0.075 1.8844   0.1444 0.0664 1.8844   0.1459 0.063 1.8844   0.1875 0.0713 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1444 0.0664 1.8844   0.108 0.042 1.8844   0.1106 0.0394 1.8844   0.1459 0.063 1.8844 LAYER icestormrgun
+QUAD ld_black 0.108 0.042 1.8844   0.0836 0.0056 1.8844   0.087 0.0041 1.8844   0.1106 0.0394 1.8844 LAYER icestormrgun
+QUAD ld_black 0.0836 0.0056 1.8844   0.075 -0.0375 1.8844   0.0788 -0.0375 1.8844   0.087 0.0041 1.8844 LAYER icestormrgun
+QUAD ld_black 0.075 -0.0375 1.8844   0.0836 -0.0806 1.8844   0.087 -0.0791 1.8844   0.0788 -0.0375 1.8844 LAYER icestormrgun
+QUAD ld_black 0.0836 -0.0806 1.8844   0.108 -0.117 1.8844   0.1106 -0.1144 1.8844   0.087 -0.0791 1.8844 LAYER icestormrgun
+QUAD ld_black 0.108 -0.117 1.8844   0.1444 -0.1414 1.8844   0.1459 -0.138 1.8844   0.1106 -0.1144 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1444 -0.1414 1.8844   0.1875 -0.15 1.8844   0.1875 -0.1463 1.8844   0.1459 -0.138 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.15 1.8844   0.2306 -0.1414 1.8844   0.2291 -0.138 1.8844   0.1875 -0.1463 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2306 -0.1414 1.8844   0.267 -0.117 1.8844   0.2644 -0.1144 1.8844   0.2291 -0.138 1.8844 LAYER icestormrgun
+QUAD ld_black 0.267 -0.117 1.8844   0.2914 -0.0806 1.8844   0.288 -0.0791 1.8844   0.2644 -0.1144 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2914 -0.0806 1.8844   0.3 -0.0375 1.8844   0.2963 -0.0375 1.8844   0.288 -0.0791 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2963 -0.0375 1.8938   0.288 -0.0791 1.8938   0.288 -0.0791 1.8844   0.2963 -0.0375 1.8844 LAYER icestormrgun
+QUAD ld_black 0.288 -0.0791 1.8938   0.2644 -0.1144 1.8938   0.2644 -0.1144 1.8844   0.288 -0.0791 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2644 -0.1144 1.8938   0.2291 -0.138 1.8938   0.2291 -0.138 1.8844   0.2644 -0.1144 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2291 -0.138 1.8938   0.1875 -0.1463 1.8938   0.1875 -0.1463 1.8844   0.2291 -0.138 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.1463 1.8938   0.1459 -0.138 1.8938   0.1459 -0.138 1.8844   0.1875 -0.1463 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1459 -0.138 1.8938   0.1106 -0.1144 1.8938   0.1106 -0.1144 1.8844   0.1459 -0.138 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1106 -0.1144 1.8938   0.087 -0.0791 1.8938   0.087 -0.0791 1.8844   0.1106 -0.1144 1.8844 LAYER icestormrgun
+QUAD ld_black 0.087 -0.0791 1.8938   0.0788 -0.0375 1.8938   0.0788 -0.0375 1.8844   0.087 -0.0791 1.8844 LAYER icestormrgun
+QUAD ld_black 0.0788 -0.0375 1.8938   0.087 0.0041 1.8938   0.087 0.0041 1.8844   0.0788 -0.0375 1.8844 LAYER icestormrgun
+QUAD ld_black 0.087 0.0041 1.8938   0.1106 0.0394 1.8938   0.1106 0.0394 1.8844   0.087 0.0041 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1106 0.0394 1.8938   0.1459 0.063 1.8938   0.1459 0.063 1.8844   0.1106 0.0394 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1459 0.063 1.8938   0.1875 0.0713 1.8938   0.1875 0.0713 1.8844   0.1459 0.063 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1875 0.0713 1.8938   0.2291 0.063 1.8938   0.2291 0.063 1.8844   0.1875 0.0713 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2291 0.063 1.8938   0.2644 0.0394 1.8938   0.2644 0.0394 1.8844   0.2291 0.063 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2644 0.0394 1.8938   0.288 0.0041 1.8938   0.288 0.0041 1.8844   0.2644 0.0394 1.8844 LAYER icestormrgun
+QUAD ld_black 0.288 0.0041 1.8938   0.2963 -0.0375 1.8938   0.2963 -0.0375 1.8844   0.288 0.0041 1.8844 LAYER icestormrgun
+QUAD ld_black 0.3 -0.0375 1.8938   0.2914 -0.0806 1.8938   0.288 -0.0791 1.8938   0.2963 -0.0375 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2914 -0.0806 1.8938   0.267 -0.117 1.8938   0.2644 -0.1144 1.8938   0.288 -0.0791 1.8938 LAYER icestormrgun
+QUAD ld_black 0.267 -0.117 1.8938   0.2306 -0.1414 1.8938   0.2291 -0.138 1.8938   0.2644 -0.1144 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2306 -0.1414 1.8938   0.1875 -0.15 1.8938   0.1875 -0.1463 1.8938   0.2291 -0.138 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1875 -0.15 1.8938   0.1444 -0.1414 1.8938   0.1459 -0.138 1.8938   0.1875 -0.1463 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1444 -0.1414 1.8938   0.108 -0.117 1.8938   0.1106 -0.1144 1.8938   0.1459 -0.138 1.8938 LAYER icestormrgun
+QUAD ld_black 0.108 -0.117 1.8938   0.0836 -0.0806 1.8938   0.087 -0.0791 1.8938   0.1106 -0.1144 1.8938 LAYER icestormrgun
+QUAD ld_black 0.0836 -0.0806 1.8938   0.075 -0.0375 1.8938   0.0788 -0.0375 1.8938   0.087 -0.0791 1.8938 LAYER icestormrgun
+QUAD ld_black 0.075 -0.0375 1.8938   0.0836 0.0056 1.8938   0.087 0.0041 1.8938   0.0788 -0.0375 1.8938 LAYER icestormrgun
+QUAD ld_black 0.0836 0.0056 1.8938   0.108 0.042 1.8938   0.1106 0.0394 1.8938   0.087 0.0041 1.8938 LAYER icestormrgun
+QUAD ld_black 0.108 0.042 1.8938   0.1444 0.0664 1.8938   0.1459 0.063 1.8938   0.1106 0.0394 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1444 0.0664 1.8938   0.1875 0.075 1.8938   0.1875 0.0713 1.8938   0.1459 0.063 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1875 0.075 1.8938   0.2306 0.0664 1.8938   0.2291 0.063 1.8938   0.1875 0.0713 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2306 0.0664 1.8938   0.267 0.042 1.8938   0.2644 0.0394 1.8938   0.2291 0.063 1.8938 LAYER icestormrgun
+QUAD ld_black 0.267 0.042 1.8938   0.2914 0.0056 1.8938   0.288 0.0041 1.8938   0.2644 0.0394 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2914 0.0056 1.8938   0.3 -0.0375 1.8938   0.2963 -0.0375 1.8938   0.288 0.0041 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2897 -0.0703 1.8844   0.2935 -0.0703 1.8844   0.2935 -0.0703 1.8938   0.2897 -0.0703 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2897 -0.0047 1.8844   0.2897 -0.0047 1.8938   0.2935 -0.0047 1.8938   0.2935 -0.0047 1.8844 LAYER icestormrgun
+QUAD ld_black 0.2203 0.0647 1.8844   0.2203 0.0685 1.8844   0.2203 0.0685 1.8938   0.2203 0.0647 1.8938 LAYER icestormrgun
+QUAD ld_black 0.1547 0.0647 1.8844   0.1547 0.0647 1.8938   0.1547 0.0685 1.8938   0.1547 0.0685 1.8844 LAYER icestormrgun
+QUAD ld_black 0.0853 -0.0047 1.8844   0.0815 -0.0047 1.8844   0.0815 -0.0047 1.8938   0.0853 -0.0047 1.8938 LAYER icestormrgun
+QUAD ld_black 0.0853 -0.0703 1.8844   0.0853 -0.0703 1.8938   0.0815 -0.0703 1.8938   0.0815 -0.0703 1.8844 LAYER icestormrgun
+QUAD ld_black 0.1547 -0.1397 1.8844   0.1547 -0.1435 1.8844   0.1547 -0.1435 1.8938   0.1547 -0.1397 1.8938 LAYER icestormrgun
+QUAD ld_black 0.2203 -0.1397 1.8844   0.2203 -0.1397 1.8938   0.2203 -0.1435 1.8938   0.2203 -0.1435 1.8844 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.0938 -0.2438   -0.2625 0.0952 -0.2509 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.0952 -0.2509   -0.2625 0.0992 -0.257 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.0992 -0.257   -0.2625 0.1053 -0.2611 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.1053 -0.2611   -0.2625 0.1125 -0.2625 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.1125 -0.2625   -0.2625 0.1197 -0.2611 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.1197 -0.2611   -0.2625 0.1258 -0.257 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.1258 -0.257   -0.2625 0.1298 -0.2509 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.2438   -0.2625 0.1298 -0.2509   -0.2625 0.1313 -0.2438 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.0952 -0.1241   -0.2625 0.0938 -0.1313 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.0992 -0.118   -0.2625 0.0952 -0.1241 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1053 -0.1139   -0.2625 0.0992 -0.118 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1125 -0.1125   -0.2625 0.1053 -0.1139 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1197 -0.1139   -0.2625 0.1125 -0.1125 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1258 -0.118   -0.2625 0.1197 -0.1139 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1298 -0.1241   -0.2625 0.1258 -0.118 LAYER icestormrgun
+TRI ld_black -0.2625 0.1125 -0.1313   -0.2625 0.1313 -0.1313   -0.2625 0.1298 -0.1241 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0952 -0.2509   -0.2625 0.0938 -0.2438   -0.3375 0.0938 -0.2438   -0.3375 0.0952 -0.2509 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0992 -0.257   -0.2625 0.0952 -0.2509   -0.3375 0.0952 -0.2509   -0.3375 0.0992 -0.257 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1053 -0.2611   -0.2625 0.0992 -0.257   -0.3375 0.0992 -0.257   -0.3375 0.1053 -0.2611 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1125 -0.2625   -0.2625 0.1053 -0.2611   -0.3375 0.1053 -0.2611   -0.3375 0.1125 -0.2625 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1197 -0.2611   -0.2625 0.1125 -0.2625   -0.3375 0.1125 -0.2625   -0.3375 0.1197 -0.2611 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1258 -0.257   -0.2625 0.1197 -0.2611   -0.3375 0.1197 -0.2611   -0.3375 0.1258 -0.257 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1298 -0.2509   -0.2625 0.1258 -0.257   -0.3375 0.1258 -0.257   -0.3375 0.1298 -0.2509 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1313 -0.2438   -0.2625 0.1298 -0.2509   -0.3375 0.1298 -0.2509   -0.3375 0.1313 -0.2438 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0952 -0.1241   -0.3375 0.0952 -0.1241   -0.3375 0.0938 -0.1313   -0.2625 0.0938 -0.1313 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0992 -0.118   -0.3375 0.0992 -0.118   -0.3375 0.0952 -0.1241   -0.2625 0.0952 -0.1241 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1053 -0.1139   -0.3375 0.1053 -0.1139   -0.3375 0.0992 -0.118   -0.2625 0.0992 -0.118 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1125 -0.1125   -0.3375 0.1125 -0.1125   -0.3375 0.1053 -0.1139   -0.2625 0.1053 -0.1139 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1197 -0.1139   -0.3375 0.1197 -0.1139   -0.3375 0.1125 -0.1125   -0.2625 0.1125 -0.1125 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1258 -0.118   -0.3375 0.1258 -0.118   -0.3375 0.1197 -0.1139   -0.2625 0.1197 -0.1139 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1298 -0.1241   -0.3375 0.1298 -0.1241   -0.3375 0.1258 -0.118   -0.2625 0.1258 -0.118 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1313 -0.1313   -0.3375 0.1313 -0.1313   -0.3375 0.1298 -0.1241   -0.2625 0.1298 -0.1241 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0938 -0.2438   -0.2625 0.1313 -0.2438   -0.2625 0.1313 -0.1313   -0.2625 0.0938 -0.1313 LAYER icestormrgun
+QUAD ld_black -0.2625 0.0938 -0.1313   -0.3375 0.0938 -0.1313   -0.3375 0.0938 -0.2438   -0.2625 0.0938 -0.2438 LAYER icestormrgun
+QUAD ld_black -0.2625 0.1313 -0.2438   -0.3375 0.1313 -0.2438   -0.3375 0.1313 -0.1313   -0.2625 0.1313 -0.1313 LAYER icestormrgun
+QUAD ld_black -0.2625 -0.075 0.1875   -0.2625 -0.075 -0.5625   -0.2625 0 -0.5625   -0.2625 0 0.1875 LAYER icestormrgun
+QUAD ld_black -0.2625 0.3 -0.5625   -0.2625 0.3 0.1875   -0.2625 0.225 0.1875   -0.2625 0.225 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.2625 0.225 -0.5625   -0.2625 0.225 -0.4875   -0.2625 0 -0.4875   -0.2625 0 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.2625 0 0.1875   -0.2625 0 0.1125   -0.2625 0.225 0.1125   -0.2625 0.225 0.1875 LAYER icestormrgun
+QUAD ld_black -0.2625 -0.075 -0.5625   -0.3375 -0.075 -0.5625   -0.3375 0.3 -0.5625   -0.2625 0.3 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.2625 0.3 0.1875   -0.3375 0.3 0.1875   -0.3375 -0.075 0.1875   -0.2625 -0.075 0.1875 LAYER icestormrgun
+QUAD ld_black -0.2625 0.225 -0.4875   -0.3375 0.225 -0.4875   -0.3375 0 -0.4875   -0.2625 0 -0.4875 LAYER icestormrgun
+QUAD ld_black -0.2625 0 0.1125   -0.3375 0 0.1125   -0.3375 0.225 0.1125   -0.2625 0.225 0.1125 LAYER icestormrgun
+QUAD ld_black -0.3375 -0.075 -0.5625   -0.4125 -0.075 -0.5625   -0.4125 0 -0.5625   -0.3375 0 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.3375 0 0.1875   -0.4125 0 0.1875   -0.4125 -0.075 0.1875   -0.3375 -0.075 0.1875 LAYER icestormrgun
+QUAD ld_black -0.3375 0.075 -0.5625   -0.4125 0.075 -0.5625   -0.4125 0.15 -0.5625   -0.3375 0.15 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.3375 0.15 0.1875   -0.4125 0.15 0.1875   -0.4125 0.075 0.1875   -0.3375 0.075 0.1875 LAYER icestormrgun
+QUAD ld_black -0.3375 0.225 -0.5625   -0.4125 0.225 -0.5625   -0.4125 0.3 -0.5625   -0.3375 0.3 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.3375 0.3 0.1875   -0.4125 0.3 0.1875   -0.4125 0.225 0.1875   -0.3375 0.225 0.1875 LAYER icestormrgun
+QUAD ld_black -0.3375 0 -0.5625   -0.3375 0 -0.4875   -0.3375 0.225 -0.4875   -0.3375 0.225 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.3375 0.225 0.1875   -0.3375 0.225 0.1125   -0.3375 0 0.1125   -0.3375 0 0.1875 LAYER icestormrgun
+QUAD ld_black -0.3375 0.075 0.1125   -0.3375 0.075 -0.4875   -0.3375 0.15 -0.4875   -0.3375 0.15 0.1125 LAYER icestormrgun
+QUAD ld_black -0.2625 -0.075 0.1875   -0.4125 -0.075 0.1875   -0.4125 -0.075 -0.5625   -0.2625 -0.075 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.2625 0 -0.5625   -0.4125 0 -0.5625   -0.4125 0 0.1875   -0.2625 0 0.1875 LAYER icestormrgun
+QUAD ld_black -0.3375 0.075 0.1875   -0.4125 0.075 0.1875   -0.4125 0.075 -0.5625   -0.3375 0.075 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.3375 0.15 -0.5625   -0.4125 0.15 -0.5625   -0.4125 0.15 0.1875   -0.3375 0.15 0.1875 LAYER icestormrgun
+QUAD ld_black -0.2625 0.225 0.1875   -0.4125 0.225 0.1875   -0.4125 0.225 -0.5625   -0.2625 0.225 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.2625 0.3 -0.5625   -0.4125 0.3 -0.5625   -0.4125 0.3 0.1875   -0.2625 0.3 0.1875 LAYER icestormrgun
+QUAD ld_black -0.4125 -0.075 -0.5625   -0.4125 -0.075 0.1875   -0.4125 0 0.1875   -0.4125 0 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.4125 0.075 -0.5625   -0.4125 0.075 0.1875   -0.4125 0.15 0.1875   -0.4125 0.15 -0.5625 LAYER icestormrgun
+QUAD ld_black -0.4125 0.225 -0.5625   -0.4125 0.225 0.1875   -0.4125 0.3 0.1875   -0.4125 0.3 -0.5625 LAYER icestormrgun
+

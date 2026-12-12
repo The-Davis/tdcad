@@ -1,0 +1,32 @@
+﻿# Imported from LDraw: Mongoose.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER mongoose
+LAYER mongoosefoot
+LAYER mongoosehead
+LAYER mongoosehips
+LAYER mongooselarm
+LAYER mongooselhand
+LAYER mongooselowerleg
+LAYER mongooserarm
+LAYER mongooserhand
+LAYER mongoosetorso
+LAYER mongooseupperleg
+
+# --- Preserved External Sub-Model References (13) ---
+REF MongooseHips.tdcad POS 0 -1.95 0.1875 LAYER mongoosehips
+REF MongooseTorso.tdcad POS -0.5625 0.45 0.375 LAYER mongoosetorso
+REF MongooseUpperLeg.tdcad POS 1.5375 -2.775 0.5813 ROT 45 0 -180 LAYER mongooseupperleg
+REF MongooseUpperLeg.tdcad POS -1.1625 -2.775 0.5813 ROT 45 0 -180 LAYER mongooseupperleg
+REF MongooseLowerLeg.tdcad POS 1.1625 -4.6688 -0.7125 ROT 60 0 0 LAYER mongooselowerleg
+REF MongooseLowerLeg.tdcad POS -1.5375 -4.6688 -0.7125 ROT 60 0 0 LAYER mongooselowerleg
+REF MongooseFoot.tdcad POS 1.35 -6.7125 -0.0188 LAYER mongoosefoot
+REF MongooseFoot.tdcad POS -1.35 -6.7125 -0.0188 LAYER mongoosefoot
+REF MongooseLArm.tdcad POS 3.1125 -1.35 -0.1875 ROT 0 0 -90 LAYER mongooselarm
+REF MongooseRArm.tdcad POS -3.1125 -1.35 0.1875 ROT 180 0 -90 LAYER mongooserarm
+REF MongooseLHand.tdcad POS 2.55 -1.8 0.4688 ROT 0 -75 105 LAYER mongooselhand
+REF MongooseRHand.tdcad POS -2.6063 -1.8 -0.3563 ROT 105 90 0 LAYER mongooserhand
+REF MongooseHead.tdcad POS 0.5212 1.2 0.1664 ROT 0 30 0 LAYER mongoosehead
+

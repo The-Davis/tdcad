@@ -1,0 +1,30 @@
+﻿# Imported from LDraw: Mauler.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER mauler
+LAYER maulerfoot
+LAYER maulergun
+LAYER maulerhip
+LAYER maulerleftarm
+LAYER maulerlowerleg
+LAYER maulerrightarm
+LAYER maulertorso
+LAYER maulerulleg
+LAYER maulerurleg
+
+# --- Preserved External Sub-Model References (12) ---
+REF MaulerTorso.tdcad POS 0 0 0 LAYER maulertorso
+REF MaulerLeftArm.tdcad POS 2.625 3.75 -0.5625 LAYER maulerleftarm
+REF MaulerRightArm.tdcad POS -2.625 3.75 -0.1875 ROT 180 0 -180 LAYER maulerrightarm
+REF MaulerGun.tdcad POS 3.75 1.35 -0.75 ROT 0 90 0 LAYER maulergun
+REF MaulerGun.tdcad POS -3.75 1.35 -0.75 ROT 0 90 0 LAYER maulergun
+REF MaulerHip.tdcad POS 0 -1.2 0 LAYER maulerhip
+REF MaulerULLeg.tdcad POS 1.6875 -3.75 0 LAYER maulerulleg
+REF MaulerURLeg.tdcad POS -2.8125 -3.75 0 LAYER maulerurleg
+REF MaulerLowerLeg.tdcad POS -1.875 -6.3 0.1875 LAYER maulerlowerleg
+REF MaulerLowerLeg.tdcad POS 2.625 -6.3 0.1875 LAYER maulerlowerleg
+REF MaulerFoot.tdcad POS 1.5 -7.35 -0.1875 LAYER maulerfoot
+REF MaulerFoot.tdcad POS -3 -7.35 -0.1875 LAYER maulerfoot
+

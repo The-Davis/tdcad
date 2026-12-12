@@ -1,0 +1,1 @@
+Put the file "41855s01.dat" into the "S" subdirectory of "parts" (path: LDraw/Parts/S). 

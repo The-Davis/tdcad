@@ -1,0 +1,1385 @@
+﻿# Imported from LDraw: Atl_ULeg.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_blue COLOR #1E5AA8 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_red COLOR #B40000 ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER atl_uleg
+
+# --- Sub-model / Layer: atl_uleg (17 joined blocks, 1354 detail faces) ---
+BOX ld_dark_gray POS -0.5625 -1.125 -0.5625 SIZE 0.375 0.45 0.375 LAYER atl_uleg
+BOX ld_dark_gray POS 0.5625 -1.125 -0.5625 SIZE 0.375 0.45 0.375 LAYER atl_uleg
+BOX ld_dark_gray POS -0.5625 -1.125 0.75 SIZE 0.375 0.45 0.75 LAYER atl_uleg
+BOX ld_dark_gray POS 0.5625 -1.125 0.75 SIZE 0.375 0.45 0.75 LAYER atl_uleg
+BOX ld_blue POS 0 -1.05 0.375 SIZE 0.75 0.3 1.5 LAYER atl_uleg
+BOX ld_dark_gray POS 0 -0.825 0.1875 SIZE 1.5 0.15 1.875 LAYER atl_uleg
+BOX ld_dark_gray POS 0.9375 -0.825 0 SIZE 0.375 0.15 0.75 LAYER atl_uleg
+BOX ld_dark_gray POS -0.9375 -0.825 0 SIZE 0.375 0.15 0.75 LAYER atl_uleg
+BOX ld_red POS 0 -0.525 0.1875 SIZE 0.75 0.45 0.375 LAYER atl_uleg
+BOX ld_dark_gray POS 0 -0.075 -0.5625 SIZE 1.5 0.45 0.375 LAYER atl_uleg
+BOX ld_yellow POS 0 -0.075 0 SIZE 0.75 0.45 0.75 LAYER atl_uleg
+BOX ld_dark_gray POS -0.5625 0.15 0.5625 SIZE 0.375 0.9 0.375 LAYER atl_uleg
+BOX ld_dark_gray POS 0.5625 0.15 0.5625 SIZE 0.375 0.9 0.375 LAYER atl_uleg
+BOX ld_red POS 0 0.375 0.1875 SIZE 0.75 0.45 0.375 LAYER atl_uleg
+BOX ld_dark_gray POS 0 0.675 0 SIZE 1.5 0.15 1.5 LAYER atl_uleg
+BOX ld_light_gray POS 0 0.975 0 SIZE 1.5 0.45 0.75 LAYER atl_uleg
+BOX ld_light_gray POS 0 1.425 -0.75 SIZE 1.5 0.45 0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.975 -0.3   -0.45 -0.975 0.3   -0.675 -0.975 0.3   -0.675 -0.975 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.975 -0.3   -0.45 -1.35 -0.3   -0.45 -1.35 0.3   -0.45 -0.975 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.975 -0.3   -0.675 -1.35 -0.3   -0.45 -1.35 -0.3   -0.45 -0.975 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.975 0.3   -0.675 -1.35 0.3   -0.675 -1.35 -0.3   -0.675 -0.975 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.975 0.3   -0.45 -1.35 0.3   -0.675 -1.35 0.3   -0.675 -0.975 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -1.35 0.3   -0.45 -1.35 -0.3   -0.375 -1.35 -0.375   -0.375 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -1.35 -0.3   -0.675 -1.35 -0.3   -0.75 -1.35 -0.375   -0.375 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -1.35 -0.3   -0.675 -1.35 0.3   -0.75 -1.35 0.375   -0.75 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -1.35 0.3   -0.45 -1.35 0.3   -0.375 -1.35 0.375   -0.75 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 -0.975 0.3375   -0.75 -1.275 0.3375   -0.75 -1.275 -0.3375   -1.05 -0.975 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 -0.975 0.3375   -1.05 -0.975 -0.3375   -1.05 -0.9 -0.3375   -1.05 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 -0.975 0.375   -0.75 -1.35 0.375   -0.375 -1.35 0.375   -0.375 -0.9 0.375 LAYER atl_uleg
+TRI ld_dark_gray -1.125 -0.975 0.375   -0.375 -0.9 0.375   -1.125 -0.9 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -1.35 -0.375   -0.375 -0.9 -0.375   -0.375 -0.9 0.375   -0.375 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 -0.975 -0.375   -0.375 -0.9 -0.375   -0.375 -1.35 -0.375   -0.75 -1.35 -0.375 LAYER atl_uleg
+TRI ld_dark_gray -1.125 -0.975 -0.375   -1.125 -0.9 -0.375   -0.375 -0.9 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 -0.975 -0.375   -1.125 -0.975 0.375   -1.125 -0.9 0.375   -1.125 -0.9 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.9 0.3375   -0.75 -1.275 0.3375   -1.05 -0.975 0.3375   -1.05 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.9 -0.3375   -1.05 -0.9 -0.3375   -1.05 -0.975 -0.3375   -0.75 -1.275 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.9 -0.3375   -0.75 -1.275 -0.3375   -0.75 -1.275 0.3375   -0.75 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.9 0.3375   -0.375 -0.9 0.375   -0.375 -0.9 -0.375   -0.75 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.9 -0.3375   -0.375 -0.9 -0.375   -1.125 -0.9 -0.375   -1.05 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 -0.9 -0.3375   -1.125 -0.9 -0.375   -1.125 -0.9 0.375   -1.05 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 -0.9 0.3375   -1.125 -0.9 0.375   -0.375 -0.9 0.375   -0.75 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -1.35 0.375   -1.125 -0.975 0.375   -1.125 -0.975 -0.375   -0.75 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -0.975 0.3   0.45 -0.975 -0.3   0.675 -0.975 -0.3   0.675 -0.975 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -0.975 0.3   0.45 -1.35 0.3   0.45 -1.35 -0.3   0.45 -0.975 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.975 0.3   0.675 -1.35 0.3   0.45 -1.35 0.3   0.45 -0.975 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.975 -0.3   0.675 -1.35 -0.3   0.675 -1.35 0.3   0.675 -0.975 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -0.975 -0.3   0.45 -1.35 -0.3   0.675 -1.35 -0.3   0.675 -0.975 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -1.35 -0.3   0.45 -1.35 0.3   0.375 -1.35 0.375   0.375 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -1.35 0.3   0.675 -1.35 0.3   0.75 -1.35 0.375   0.375 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -1.35 0.3   0.675 -1.35 -0.3   0.75 -1.35 -0.375   0.75 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -1.35 -0.3   0.45 -1.35 -0.3   0.375 -1.35 -0.375   0.75 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 -0.975 -0.3375   0.75 -1.275 -0.3375   0.75 -1.275 0.3375   1.05 -0.975 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 -0.975 -0.3375   1.05 -0.975 0.3375   1.05 -0.9 0.3375   1.05 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 -0.975 -0.375   0.75 -1.35 -0.375   0.375 -1.35 -0.375   0.375 -0.9 -0.375 LAYER atl_uleg
+TRI ld_dark_gray 1.125 -0.975 -0.375   0.375 -0.9 -0.375   1.125 -0.9 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -1.35 0.375   0.375 -0.9 0.375   0.375 -0.9 -0.375   0.375 -1.35 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 -0.975 0.375   0.375 -0.9 0.375   0.375 -1.35 0.375   0.75 -1.35 0.375 LAYER atl_uleg
+TRI ld_dark_gray 1.125 -0.975 0.375   1.125 -0.9 0.375   0.375 -0.9 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 -0.975 0.375   1.125 -0.975 -0.375   1.125 -0.9 -0.375   1.125 -0.9 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.9 -0.3375   0.75 -1.275 -0.3375   1.05 -0.975 -0.3375   1.05 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.9 0.3375   1.05 -0.9 0.3375   1.05 -0.975 0.3375   0.75 -1.275 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.9 0.3375   0.75 -1.275 0.3375   0.75 -1.275 -0.3375   0.75 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.9 -0.3375   0.375 -0.9 -0.375   0.375 -0.9 0.375   0.75 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.9 0.3375   0.375 -0.9 0.375   1.125 -0.9 0.375   1.05 -0.9 0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 -0.9 0.3375   1.125 -0.9 0.375   1.125 -0.9 -0.375   1.05 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 -0.9 -0.3375   1.125 -0.9 -0.375   0.375 -0.9 -0.375   0.75 -0.9 -0.3375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -1.35 -0.375   1.125 -0.975 -0.375   1.125 -0.975 0.375   0.75 -1.35 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 -0.375   0.675 -0.75 -0.45   0.675 -0.75 -0.675   0.75 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 -0.75   0.675 -0.75 -0.675   0.075 -0.75 -0.675   0 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 -0.75   0.075 -0.75 -0.675   0.075 -0.75 -0.075   0 -0.75 0 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 0   0.075 -0.75 -0.075   0.3 -0.75 -0.075   0.375 -0.75 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 0   0.3 -0.75 -0.075   0.3 -0.75 -0.45   0.375 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 -0.375   0.3 -0.75 -0.45   0.675 -0.75 -0.45   0.75 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 -0.375 -0.45   0.3 -0.375 -0.075   0.075 -0.375 -0.075   0.075 -0.375 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.375 -0.45   0.3 -0.375 -0.45   0.075 -0.375 -0.675   0.675 -0.375 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.3 0   0.375 -0.3 -0.375   0 -0.3 -0.75   0 -0.3 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.3 -0.75   0 -0.3 -0.75   0.375 -0.3 -0.375   0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 0   0.375 -0.3 0   0 -0.3 0   0 -0.75 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 0   0.375 -0.75 -0.375   0.375 -0.3 -0.375   0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 -0.375   0.75 -0.3 -0.375   0.375 -0.3 -0.375   0.375 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 -0.375   0.75 -0.75 -0.75   0.75 -0.3 -0.75   0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.2803 -0.7406 -0.4962   0.2538 -0.7406 -0.4697   0.2538 -0.375 -0.4697   0.2803 -0.375 -0.4962 LAYER atl_uleg
+QUAD ld_dark_gray 0.2538 -0.7406 -0.4697   0.3 -0.7406 -0.4235   0.3 -0.375 -0.4235   0.2538 -0.375 -0.4697 LAYER atl_uleg
+QUAD ld_dark_gray 0.2803 -0.375 -0.4962   0.3265 -0.375 -0.45   0.3265 -0.7406 -0.45   0.2803 -0.7406 -0.4962 LAYER atl_uleg
+TRI ld_dark_gray 0.2538 -0.7406 -0.4697   0.2803 -0.7406 -0.4962   0.3 -0.7406 -0.45 LAYER atl_uleg
+TRI ld_dark_gray 0.2538 -0.7406 -0.4697   0.3 -0.7406 -0.45   0.3 -0.7406 -0.4235 LAYER atl_uleg
+TRI ld_dark_gray 0.2803 -0.7406 -0.4962   0.3265 -0.7406 -0.45   0.3 -0.7406 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 -0.75   0 -0.3 -0.75   0.75 -0.3 -0.75   0.75 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.75 -0.45   0.3 -0.75 -0.45   0.3 -0.375 -0.45   0.675 -0.375 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.75 -0.45   0.675 -0.375 -0.45   0.675 -0.375 -0.675   0.675 -0.75 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 -0.75 -0.075   0.075 -0.75 -0.075   0.075 -0.375 -0.075   0.3 -0.375 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 -0.75 -0.075   0.3 -0.375 -0.075   0.3 -0.375 -0.45   0.3 -0.75 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.075 -0.75 -0.675   0.675 -0.75 -0.675   0.675 -0.375 -0.675   0.075 -0.375 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.075 -0.75 -0.675   0.075 -0.375 -0.675   0.075 -0.375 -0.075   0.075 -0.75 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 0   -0.3 -0.75 -0.075   -0.075 -0.75 -0.075   0 -0.75 0 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 0   -0.075 -0.75 -0.075   -0.075 -0.75 -0.675   0 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 -0.75   -0.075 -0.75 -0.675   -0.675 -0.75 -0.675   -0.75 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 -0.75   -0.675 -0.75 -0.675   -0.675 -0.75 -0.45   -0.75 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 -0.375   -0.675 -0.75 -0.45   -0.3 -0.75 -0.45   -0.375 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 -0.375   -0.3 -0.75 -0.45   -0.3 -0.75 -0.075   -0.375 -0.75 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 -0.375 -0.45   -0.675 -0.375 -0.45   -0.675 -0.375 -0.675   -0.075 -0.375 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 -0.375 -0.075   -0.3 -0.375 -0.45   -0.075 -0.375 -0.675   -0.075 -0.375 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.3 -0.375   -0.375 -0.3 -0.375   0 -0.3 -0.75   -0.75 -0.3 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.3 0   0 -0.3 -0.75   -0.375 -0.3 -0.375   -0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 -0.375   -0.75 -0.3 -0.375   -0.75 -0.3 -0.75   -0.75 -0.75 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 -0.375   -0.375 -0.75 -0.375   -0.375 -0.3 -0.375   -0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 0   -0.375 -0.3 0   -0.375 -0.3 -0.375   -0.375 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 0   0 -0.75 0   0 -0.3 0   -0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.2538 -0.7406 -0.4697   -0.2803 -0.7406 -0.4962   -0.2803 -0.375 -0.4962   -0.2538 -0.375 -0.4697 LAYER atl_uleg
+QUAD ld_dark_gray -0.2803 -0.7406 -0.4962   -0.3265 -0.7406 -0.45   -0.3265 -0.375 -0.45   -0.2803 -0.375 -0.4962 LAYER atl_uleg
+QUAD ld_dark_gray -0.2538 -0.375 -0.4697   -0.3 -0.375 -0.4235   -0.3 -0.7406 -0.4235   -0.2538 -0.7406 -0.4697 LAYER atl_uleg
+TRI ld_dark_gray -0.2803 -0.7406 -0.4962   -0.2538 -0.7406 -0.4697   -0.3 -0.7406 -0.45 LAYER atl_uleg
+TRI ld_dark_gray -0.2803 -0.7406 -0.4962   -0.3 -0.7406 -0.45   -0.3265 -0.7406 -0.45 LAYER atl_uleg
+TRI ld_dark_gray -0.2538 -0.7406 -0.4697   -0.3 -0.7406 -0.4235   -0.3 -0.7406 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0 -0.75 -0.75   -0.75 -0.75 -0.75   -0.75 -0.3 -0.75   0 -0.3 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 -0.75 -0.075   -0.3 -0.75 -0.45   -0.3 -0.375 -0.45   -0.3 -0.375 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 -0.75 -0.075   -0.3 -0.375 -0.075   -0.075 -0.375 -0.075   -0.075 -0.75 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.75 -0.45   -0.675 -0.75 -0.675   -0.675 -0.375 -0.675   -0.675 -0.375 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.75 -0.45   -0.675 -0.375 -0.45   -0.3 -0.375 -0.45   -0.3 -0.75 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.075 -0.75 -0.675   -0.075 -0.75 -0.075   -0.075 -0.375 -0.075   -0.075 -0.375 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray -0.075 -0.75 -0.675   -0.075 -0.375 -0.675   -0.675 -0.375 -0.675   -0.675 -0.75 -0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.9 -0.675 0   0.8886 -0.675 -0.0574   0.8886 -0.375 -0.0574   0.9 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray 0.8886 -0.675 -0.0574   0.8561 -0.675 -0.1061   0.8561 -0.375 -0.1061   0.8886 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.8561 -0.675 -0.1061   0.8074 -0.675 -0.1386   0.8074 -0.375 -0.1386   0.8561 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8074 -0.675 -0.1386   0.75 -0.675 -0.15   0.75 -0.375 -0.15   0.8074 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 -0.15   0.6926 -0.675 -0.1386   0.6926 -0.375 -0.1386   0.75 -0.375 -0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.6926 -0.675 -0.1386   0.6439 -0.675 -0.1061   0.6439 -0.375 -0.1061   0.6926 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.6439 -0.675 -0.1061   0.6114 -0.675 -0.0574   0.6114 -0.375 -0.0574   0.6439 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6114 -0.675 -0.0574   0.6 -0.675 0   0.6 -0.375 0   0.6114 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.6 -0.675 0   0.6114 -0.675 0.0574   0.6114 -0.375 0.0574   0.6 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray 0.6114 -0.675 0.0574   0.6439 -0.675 0.1061   0.6439 -0.375 0.1061   0.6114 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.6439 -0.675 0.1061   0.6926 -0.675 0.1386   0.6926 -0.375 0.1386   0.6439 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6926 -0.675 0.1386   0.75 -0.675 0.15   0.75 -0.375 0.15   0.6926 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 0.15   0.8074 -0.675 0.1386   0.8074 -0.375 0.1386   0.75 -0.375 0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.8074 -0.675 0.1386   0.8561 -0.675 0.1061   0.8561 -0.375 0.1061   0.8074 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.8561 -0.675 0.1061   0.8886 -0.675 0.0574   0.8886 -0.375 0.0574   0.8561 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8886 -0.675 0.0574   0.9 -0.675 0   0.9 -0.375 0   0.8886 -0.375 0.0574 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.3 -0.0431   0.8296 -0.3 -0.0796   0.7931 -0.3 -0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7069 -0.3 -0.1039   0.6704 -0.3 -0.0796   0.6461 -0.3 -0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.3 0.0431   0.6704 -0.3 0.0796   0.7069 -0.3 0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.3 0.1039   0.8296 -0.3 0.0796   0.8539 -0.3 0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.3 -0.0431   0.7931 -0.3 -0.1039   0.7969 -0.3 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.3 -0.0469   0.825 -0.3 -0.0375   0.855 -0.3 -0.0375   0.8539 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.3 -0.075   0.7969 -0.3 -0.0469   0.7931 -0.3 -0.1039   0.7875 -0.3 -0.105 LAYER atl_uleg
+TRI ld_light_gray 0.7031 -0.3 -0.0469   0.7069 -0.3 -0.1039   0.6461 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.3 -0.0469   0.7125 -0.3 -0.075   0.7125 -0.3 -0.105   0.7069 -0.3 -0.1039 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.3 -0.0375   0.675 -0.3 -0.0375   0.7031 -0.3 -0.0469   0.6461 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.3 0.0375   0.645 -0.3 0.0375   0.6461 -0.3 0.0431   0.7031 -0.3 0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.3 0.0431   0.7069 -0.3 0.1039   0.7031 -0.3 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7069 -0.3 0.1039   0.7125 -0.3 0.105   0.7125 -0.3 0.075   0.7031 -0.3 0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.3 0.1039   0.8539 -0.3 0.0431   0.7969 -0.3 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.3 0.105   0.7931 -0.3 0.1039   0.7969 -0.3 0.0469   0.7875 -0.3 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.3 0.0375   0.7969 -0.3 0.0469   0.8539 -0.3 0.0431   0.855 -0.3 0.0375 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.675 0.0431   0.8296 -0.675 0.0796   0.7931 -0.675 0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7069 -0.675 0.1039   0.6704 -0.675 0.0796   0.6461 -0.675 0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.675 -0.0431   0.6704 -0.675 -0.0796   0.7069 -0.675 -0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.675 -0.1039   0.8296 -0.675 -0.0796   0.8539 -0.675 -0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.675 0.0431   0.7931 -0.675 0.1039   0.7969 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.675 0.0469   0.825 -0.675 0.0375   0.855 -0.675 0.0375   0.8539 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.675 0.075   0.7969 -0.675 0.0469   0.7931 -0.675 0.1039   0.7875 -0.675 0.105 LAYER atl_uleg
+TRI ld_light_gray 0.7031 -0.675 0.0469   0.7069 -0.675 0.1039   0.6461 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.675 0.0469   0.7125 -0.675 0.075   0.7125 -0.675 0.105   0.7069 -0.675 0.1039 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.675 0.0375   0.675 -0.675 0.0375   0.7031 -0.675 0.0469   0.6461 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.675 -0.0375   0.645 -0.675 -0.0375   0.6461 -0.675 -0.0431   0.7031 -0.675 -0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.675 -0.0431   0.7069 -0.675 -0.1039   0.7031 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7069 -0.675 -0.1039   0.7125 -0.675 -0.105   0.7125 -0.675 -0.075   0.7031 -0.675 -0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.675 -0.1039   0.8539 -0.675 -0.0431   0.7969 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.675 -0.105   0.7931 -0.675 -0.1039   0.7969 -0.675 -0.0469   0.7875 -0.675 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.675 -0.0375   0.7969 -0.675 -0.0469   0.8539 -0.675 -0.0431   0.855 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.8625 -0.675 0   0.8625 -0.3 0   0.855 -0.3 -0.0375   0.855 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.675 -0.0375   0.855 -0.675 -0.0375   0.855 -0.3 -0.0375   0.825 -0.3 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.675 -0.0375   0.825 -0.3 -0.0375   0.7969 -0.3 -0.0469   0.7969 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.675 -0.0469   0.7969 -0.3 -0.0469   0.7875 -0.3 -0.075   0.7875 -0.675 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.675 -0.075   0.7875 -0.3 -0.075   0.7875 -0.3 -0.105   0.7875 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.3 -0.105   0.75 -0.3 -0.1125   0.75 -0.675 -0.1125   0.7875 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 -0.1125   0.75 -0.3 -0.1125   0.7125 -0.3 -0.105   0.7125 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.675 -0.075   0.7125 -0.675 -0.105   0.7125 -0.3 -0.105   0.7125 -0.3 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.675 -0.075   0.7125 -0.3 -0.075   0.7031 -0.3 -0.0469   0.7031 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.675 -0.0469   0.7031 -0.3 -0.0469   0.675 -0.3 -0.0375   0.675 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.675 -0.0375   0.675 -0.3 -0.0375   0.645 -0.3 -0.0375   0.645 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.675 -0.0375   0.645 -0.3 -0.0375   0.6375 -0.3 0   0.6375 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray 0.6375 -0.675 0   0.6375 -0.3 0   0.645 -0.3 0.0375   0.645 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.675 0.0375   0.645 -0.3 0.0375   0.675 -0.3 0.0375   0.675 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.675 0.0375   0.675 -0.3 0.0375   0.7031 -0.3 0.0469   0.7031 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.675 0.0469   0.7031 -0.3 0.0469   0.7125 -0.3 0.075   0.7125 -0.675 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.675 0.075   0.7125 -0.3 0.075   0.7125 -0.3 0.105   0.7125 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.3 0.105   0.75 -0.3 0.1125   0.75 -0.675 0.1125   0.7125 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 0.1125   0.75 -0.3 0.1125   0.7875 -0.3 0.105   0.7875 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.675 0.105   0.7875 -0.3 0.105   0.7875 -0.3 0.075   0.7875 -0.675 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.675 0.075   0.7875 -0.3 0.075   0.7969 -0.3 0.0469   0.7969 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.675 0.0469   0.7969 -0.3 0.0469   0.825 -0.3 0.0375   0.825 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.675 0.0375   0.825 -0.3 0.0375   0.855 -0.3 0.0375   0.855 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.855 -0.675 0.0375   0.855 -0.3 0.0375   0.8625 -0.3 0   0.8625 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray 1.125 -0.75 -0   1.125 -0.675 -0   1.0965 -0.675 0.1435   1.0965 -0.75 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.75 -0.1435   1.0965 -0.675 -0.1435   1.125 -0.675 -0   1.125 -0.75 -0 LAYER atl_uleg
+TRI ld_light_gray 1.0965 -0.75 0.1435   1.0965 -0.75 -0.1435   1.125 -0.75 -0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.75 0.375   0.75 -0.675 0.375   0.6065 -0.675 0.3465   0.6065 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.75 0.3465   0.8935 -0.675 0.3465   0.75 -0.675 0.375   0.75 -0.75 0.375 LAYER atl_uleg
+TRI ld_light_gray 0.6065 -0.75 0.3465   0.8935 -0.75 0.3465   0.75 -0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.375 -0.75 0   0.375 -0.675 0   0.4035 -0.675 -0.1435   0.4035 -0.75 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.75 0.1435   0.4035 -0.675 0.1435   0.375 -0.675 0   0.375 -0.75 0 LAYER atl_uleg
+TRI ld_light_gray 0.4035 -0.75 -0.1435   0.4035 -0.75 0.1435   0.375 -0.75 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.75 -0.375   0.75 -0.675 -0.375   0.8935 -0.675 -0.3465   0.8935 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.75 -0.3465   0.6065 -0.675 -0.3465   0.75 -0.675 -0.375   0.75 -0.75 -0.375 LAYER atl_uleg
+TRI ld_light_gray 0.8935 -0.75 -0.3465   0.6065 -0.75 -0.3465   0.75 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.75 -0.213   1.05 -0.75 0.213   1.05 -0.675 0.213   1.05 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.75 0.3   0.537 -0.75 0.3   0.537 -0.675 0.3   0.963 -0.675 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.75 0.213   0.45 -0.75 -0.213   0.45 -0.675 -0.213   0.45 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.75 -0.3   0.963 -0.75 -0.3   0.963 -0.675 -0.3   0.537 -0.675 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.75 -0.3   0.537 -0.75 -0.3   0.6066 -0.75 -0.3465   0.8934 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.75 -0.213   0.45 -0.75 0.213   0.4035 -0.75 0.1434   0.4035 -0.75 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.75 0.3   0.963 -0.75 0.3   0.8934 -0.75 0.3465   0.6066 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.75 0.213   1.05 -0.75 -0.213   1.0965 -0.75 -0.1434   1.0965 -0.75 0.1434 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.675 -0.213   1.0965 -0.675 -0.1434   1.0965 -0.75 -0.1434   1.05 -0.75 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.8934 -0.675 -0.3465   0.963 -0.675 -0.3   0.963 -0.75 -0.3   0.8934 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.675 -0.1434   0.45 -0.675 -0.213   0.45 -0.75 -0.213   0.4035 -0.75 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.675 -0.3   0.6066 -0.675 -0.3465   0.6066 -0.75 -0.3465   0.537 -0.75 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.675 0.1434   1.05 -0.675 0.213   1.05 -0.75 0.213   1.0965 -0.75 0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.675 0.3   0.8934 -0.675 0.3465   0.8934 -0.75 0.3465   0.963 -0.75 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.675 0.213   0.4035 -0.675 0.1434   0.4035 -0.75 0.1434   0.45 -0.75 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.6066 -0.675 0.3465   0.537 -0.675 0.3   0.537 -0.75 0.3   0.6066 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.375 -0.2772   0.75 -0.375 -0.3   0.75 -0.375 -0.15   0.6926 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.375 -0.2121   0.6352 -0.375 -0.2772   0.6926 -0.375 -0.1386   0.6439 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.375 -0.1148   0.5379 -0.375 -0.2121   0.6439 -0.375 -0.1061   0.6114 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.375 0   0.4728 -0.375 -0.1148   0.6114 -0.375 -0.0574   0.6 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.375 0.1148   0.45 -0.375 0   0.6 -0.375 0   0.6114 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.375 0.2121   0.4728 -0.375 0.1148   0.6114 -0.375 0.0574   0.6439 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.375 0.2772   0.5379 -0.375 0.2121   0.6439 -0.375 0.1061   0.6926 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.375 0.3   0.6352 -0.375 0.2772   0.6926 -0.375 0.1386   0.75 -0.375 0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.375 0.2772   0.75 -0.375 0.3   0.75 -0.375 0.15   0.8074 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.375 0.2121   0.8648 -0.375 0.2772   0.8074 -0.375 0.1386   0.8561 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.375 0.1148   0.9621 -0.375 0.2121   0.8561 -0.375 0.1061   0.8886 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.375 0   1.0272 -0.375 0.1148   0.8886 -0.375 0.0574   0.9 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.375 -0.1148   1.05 -0.375 0   0.9 -0.375 0   0.8886 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.375 -0.2121   1.0272 -0.375 -0.1148   0.8886 -0.375 -0.0574   0.8561 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.375 -0.2772   0.9621 -0.375 -0.2121   0.8561 -0.375 -0.1061   0.8074 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.375 -0.3   0.8648 -0.375 -0.2772   0.8074 -0.375 -0.1386   0.75 -0.375 -0.15 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.675 0   1.05 -0.375 0   1.0272 -0.375 -0.1148   1.0272 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.675 -0.1148   1.0272 -0.375 -0.1148   0.9621 -0.375 -0.2121   0.9621 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.675 -0.2121   0.9621 -0.375 -0.2121   0.8648 -0.375 -0.2772   0.8648 -0.675 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.675 -0.2772   0.8648 -0.375 -0.2772   0.75 -0.375 -0.3   0.75 -0.675 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 -0.3   0.75 -0.375 -0.3   0.6352 -0.375 -0.2772   0.6352 -0.675 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.675 -0.2772   0.6352 -0.375 -0.2772   0.5379 -0.375 -0.2121   0.5379 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.675 -0.2121   0.5379 -0.375 -0.2121   0.4728 -0.375 -0.1148   0.4728 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.675 -0.1148   0.4728 -0.375 -0.1148   0.45 -0.375 0   0.45 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.675 0   0.45 -0.375 0   0.4728 -0.375 0.1148   0.4728 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.675 0.1148   0.4728 -0.375 0.1148   0.5379 -0.375 0.2121   0.5379 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.675 0.2121   0.5379 -0.375 0.2121   0.6352 -0.375 0.2772   0.6352 -0.675 0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.675 0.2772   0.6352 -0.375 0.2772   0.75 -0.375 0.3   0.75 -0.675 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 0.3   0.75 -0.375 0.3   0.8648 -0.375 0.2772   0.8648 -0.675 0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.675 0.2772   0.8648 -0.375 0.2772   0.9621 -0.375 0.2121   0.9621 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.675 0.2121   0.9621 -0.375 0.2121   1.0272 -0.375 0.1148   1.0272 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.675 0.1148   1.0272 -0.375 0.1148   1.05 -0.375 0   1.05 -0.675 0 LAYER atl_uleg
+TRI ld_light_gray 1.05 -0.675 0   1.0271 -0.675 -0.1148   1.05 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 1.0271 -0.675 -0.1148   0.9621 -0.675 -0.2121   1.0151 -0.675 -0.2651   1.05 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.675 -0.2771   0.963 -0.675 -0.3   1.0151 -0.675 -0.2651   0.9621 -0.675 -0.2121 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.675 -0.3   0.963 -0.675 -0.3   0.8648 -0.675 -0.2771 LAYER atl_uleg
+TRI ld_light_gray 0.45 -0.675 0   0.45 -0.675 -0.213   0.4729 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4729 -0.675 -0.1148   0.45 -0.675 -0.213   0.4849 -0.675 -0.2651   0.5379 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.6353 -0.675 -0.2771   0.5379 -0.675 -0.2121   0.4849 -0.675 -0.2651   0.537 -0.675 -0.3 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.675 -0.3   0.6353 -0.675 -0.2771   0.537 -0.675 -0.3 LAYER atl_uleg
+TRI ld_light_gray 1.05 -0.675 0   1.05 -0.675 0.213   1.0271 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0271 -0.675 0.1148   1.05 -0.675 0.213   1.0151 -0.675 0.2651   0.9621 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.675 0.2771   0.9621 -0.675 0.2121   1.0151 -0.675 0.2651   0.963 -0.675 0.3 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.675 0.3   0.8648 -0.675 0.2771   0.963 -0.675 0.3 LAYER atl_uleg
+TRI ld_light_gray 0.45 -0.675 0   0.4729 -0.675 0.1148   0.45 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.4729 -0.675 0.1148   0.5379 -0.675 0.2121   0.4849 -0.675 0.2651   0.45 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.6353 -0.675 0.2771   0.537 -0.675 0.3   0.4849 -0.675 0.2651   0.5379 -0.675 0.2121 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.675 0.3   0.537 -0.675 0.3   0.6353 -0.675 0.2771 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.3 -0.1039   0.8295 -0.3 -0.0795   0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.3 -0.1125   0.7931 -0.3 -0.1039   0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.7069 -0.3 -0.1039   0.75 -0.3 -0.1125   0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.6705 -0.3 -0.0795   0.7069 -0.3 -0.1039   0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.3 -0.0431   0.6705 -0.3 -0.0795   0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.6375 -0.3 0   0.6461 -0.3 -0.0431   0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.3 0.0431   0.6375 -0.3 0   0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.6705 -0.3 0.0795   0.6461 -0.3 0.0431   0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.7069 -0.3 0.1039   0.6705 -0.3 0.0795   0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.3 0.1125   0.7069 -0.3 0.1039   0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.3 0.1039   0.75 -0.3 0.1125   0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.8295 -0.3 0.0795   0.7931 -0.3 0.1039   0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.3 0.0431   0.8295 -0.3 0.0795   0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.8625 -0.3 0   0.8539 -0.3 0.0431   0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.3 -0.0431   0.8625 -0.3 0   0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.8295 -0.3 -0.0795   0.8539 -0.3 -0.0431   0.9091 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.3 -0.1435   0.8935 -0.3 -0.3465   0.75 -0.3 -0.375   1.125 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 1.0152 -0.3 -0.2652   0.8935 -0.3 -0.3465   1.0965 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.3 -0.1435   0.375 -0.3 0   0.75 -0.3 -0.375   0.6065 -0.3 -0.3465 LAYER atl_uleg
+TRI ld_light_gray 0.4848 -0.3 -0.2652   0.4035 -0.3 -0.1435   0.6065 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.3 0.1435   0.6065 -0.3 0.3465   0.75 -0.3 0.375   0.375 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.4848 -0.3 0.2652   0.6065 -0.3 0.3465   0.4035 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.3 0.1435   1.125 -0.3 0   0.75 -0.3 0.375   0.8935 -0.3 0.3465 LAYER atl_uleg
+TRI ld_light_gray 1.0152 -0.3 0.2652   1.0965 -0.3 0.1435   0.8935 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.3 0.375   0.75 -0.3 0.1591   0.5909 -0.3 0   0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.3 -0.375   0.375 -0.3 0   0.5909 -0.3 0   0.75 -0.3 -0.1591 LAYER atl_uleg
+QUAD ld_light_gray 1.125 -0.3 0   0.75 -0.3 -0.375   0.75 -0.3 -0.1591   0.9091 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.3 0.375   1.125 -0.3 0   0.9091 -0.3 0   0.75 -0.3 0.1591 LAYER atl_uleg
+QUAD ld_light_gray 1.125 -0.675 0   1.0965 -0.675 -0.1435   1.0965 -0.3 -0.1435   1.125 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.675 -0.1435   1.0152 -0.675 -0.2652   1.0152 -0.3 -0.2652   1.0965 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0152 -0.675 -0.2652   0.8935 -0.675 -0.3465   0.8935 -0.3 -0.3465   1.0152 -0.3 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.675 -0.3465   0.75 -0.675 -0.375   0.75 -0.3 -0.375   0.8935 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 -0.375   0.6065 -0.675 -0.3465   0.6065 -0.3 -0.3465   0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.675 -0.3465   0.4848 -0.675 -0.2652   0.4848 -0.3 -0.2652   0.6065 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4848 -0.675 -0.2652   0.4035 -0.675 -0.1435   0.4035 -0.3 -0.1435   0.4848 -0.3 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.675 -0.1435   0.375 -0.675 0   0.375 -0.3 0   0.4035 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.375 -0.675 0   0.4035 -0.675 0.1435   0.4035 -0.3 0.1435   0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.675 0.1435   0.4848 -0.675 0.2652   0.4848 -0.3 0.2652   0.4035 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4848 -0.675 0.2652   0.6065 -0.675 0.3465   0.6065 -0.3 0.3465   0.4848 -0.3 0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.675 0.3465   0.75 -0.675 0.375   0.75 -0.3 0.375   0.6065 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.675 0.375   0.8935 -0.675 0.3465   0.8935 -0.3 0.3465   0.75 -0.3 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.675 0.3465   1.0152 -0.675 0.2652   1.0152 -0.3 0.2652   0.8935 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 1.0152 -0.675 0.2652   1.0965 -0.675 0.1435   1.0965 -0.3 0.1435   1.0152 -0.3 0.2652 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.675 0.1435   1.125 -0.675 0   1.125 -0.3 0   1.0965 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.6 -0.675 0   -0.6114 -0.675 -0.0574   -0.6114 -0.375 -0.0574   -0.6 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray -0.6114 -0.675 -0.0574   -0.6439 -0.675 -0.1061   -0.6439 -0.375 -0.1061   -0.6114 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.6439 -0.675 -0.1061   -0.6926 -0.675 -0.1386   -0.6926 -0.375 -0.1386   -0.6439 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6926 -0.675 -0.1386   -0.75 -0.675 -0.15   -0.75 -0.375 -0.15   -0.6926 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 -0.15   -0.8074 -0.675 -0.1386   -0.8074 -0.375 -0.1386   -0.75 -0.375 -0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.8074 -0.675 -0.1386   -0.8561 -0.675 -0.1061   -0.8561 -0.375 -0.1061   -0.8074 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.8561 -0.675 -0.1061   -0.8886 -0.675 -0.0574   -0.8886 -0.375 -0.0574   -0.8561 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8886 -0.675 -0.0574   -0.9 -0.675 0   -0.9 -0.375 0   -0.8886 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.9 -0.675 0   -0.8886 -0.675 0.0574   -0.8886 -0.375 0.0574   -0.9 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray -0.8886 -0.675 0.0574   -0.8561 -0.675 0.1061   -0.8561 -0.375 0.1061   -0.8886 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.8561 -0.675 0.1061   -0.8074 -0.675 0.1386   -0.8074 -0.375 0.1386   -0.8561 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8074 -0.675 0.1386   -0.75 -0.675 0.15   -0.75 -0.375 0.15   -0.8074 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 0.15   -0.6926 -0.675 0.1386   -0.6926 -0.375 0.1386   -0.75 -0.375 0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.6926 -0.675 0.1386   -0.6439 -0.675 0.1061   -0.6439 -0.375 0.1061   -0.6926 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.6439 -0.675 0.1061   -0.6114 -0.675 0.0574   -0.6114 -0.375 0.0574   -0.6439 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6114 -0.675 0.0574   -0.6 -0.675 0   -0.6 -0.375 0   -0.6114 -0.375 0.0574 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.3 -0.0431   -0.6704 -0.3 -0.0796   -0.7069 -0.3 -0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7931 -0.3 -0.1039   -0.8296 -0.3 -0.0796   -0.8539 -0.3 -0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.3 0.0431   -0.8296 -0.3 0.0796   -0.7931 -0.3 0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.3 0.1039   -0.6704 -0.3 0.0796   -0.6461 -0.3 0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.3 -0.0431   -0.7069 -0.3 -0.1039   -0.7031 -0.3 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.3 -0.0469   -0.675 -0.3 -0.0375   -0.645 -0.3 -0.0375   -0.6461 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.3 -0.075   -0.7031 -0.3 -0.0469   -0.7069 -0.3 -0.1039   -0.7125 -0.3 -0.105 LAYER atl_uleg
+TRI ld_light_gray -0.7969 -0.3 -0.0469   -0.7931 -0.3 -0.1039   -0.8539 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.3 -0.0469   -0.7875 -0.3 -0.075   -0.7875 -0.3 -0.105   -0.7931 -0.3 -0.1039 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.3 -0.0375   -0.825 -0.3 -0.0375   -0.7969 -0.3 -0.0469   -0.8539 -0.3 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.3 0.0375   -0.855 -0.3 0.0375   -0.8539 -0.3 0.0431   -0.7969 -0.3 0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.3 0.0431   -0.7931 -0.3 0.1039   -0.7969 -0.3 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7931 -0.3 0.1039   -0.7875 -0.3 0.105   -0.7875 -0.3 0.075   -0.7969 -0.3 0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.3 0.1039   -0.6461 -0.3 0.0431   -0.7031 -0.3 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.3 0.105   -0.7069 -0.3 0.1039   -0.7031 -0.3 0.0469   -0.7125 -0.3 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.3 0.0375   -0.7031 -0.3 0.0469   -0.6461 -0.3 0.0431   -0.645 -0.3 0.0375 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.675 0.0431   -0.6704 -0.675 0.0796   -0.7069 -0.675 0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7931 -0.675 0.1039   -0.8296 -0.675 0.0796   -0.8539 -0.675 0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.675 -0.0431   -0.8296 -0.675 -0.0796   -0.7931 -0.675 -0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.675 -0.1039   -0.6704 -0.675 -0.0796   -0.6461 -0.675 -0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.675 0.0431   -0.7069 -0.675 0.1039   -0.7031 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.675 0.0469   -0.675 -0.675 0.0375   -0.645 -0.675 0.0375   -0.6461 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.675 0.075   -0.7031 -0.675 0.0469   -0.7069 -0.675 0.1039   -0.7125 -0.675 0.105 LAYER atl_uleg
+TRI ld_light_gray -0.7969 -0.675 0.0469   -0.7931 -0.675 0.1039   -0.8539 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.675 0.0469   -0.7875 -0.675 0.075   -0.7875 -0.675 0.105   -0.7931 -0.675 0.1039 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.675 0.0375   -0.825 -0.675 0.0375   -0.7969 -0.675 0.0469   -0.8539 -0.675 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.675 -0.0375   -0.855 -0.675 -0.0375   -0.8539 -0.675 -0.0431   -0.7969 -0.675 -0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.675 -0.0431   -0.7931 -0.675 -0.1039   -0.7969 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7931 -0.675 -0.1039   -0.7875 -0.675 -0.105   -0.7875 -0.675 -0.075   -0.7969 -0.675 -0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.675 -0.1039   -0.6461 -0.675 -0.0431   -0.7031 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.675 -0.105   -0.7069 -0.675 -0.1039   -0.7031 -0.675 -0.0469   -0.7125 -0.675 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.675 -0.0375   -0.7031 -0.675 -0.0469   -0.6461 -0.675 -0.0431   -0.645 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.6375 -0.675 0   -0.6375 -0.3 0   -0.645 -0.3 -0.0375   -0.645 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.675 -0.0375   -0.645 -0.675 -0.0375   -0.645 -0.3 -0.0375   -0.675 -0.3 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.675 -0.0375   -0.675 -0.3 -0.0375   -0.7031 -0.3 -0.0469   -0.7031 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.675 -0.0469   -0.7031 -0.3 -0.0469   -0.7125 -0.3 -0.075   -0.7125 -0.675 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.675 -0.075   -0.7125 -0.3 -0.075   -0.7125 -0.3 -0.105   -0.7125 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.3 -0.105   -0.75 -0.3 -0.1125   -0.75 -0.675 -0.1125   -0.7125 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 -0.1125   -0.75 -0.3 -0.1125   -0.7875 -0.3 -0.105   -0.7875 -0.675 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.675 -0.075   -0.7875 -0.675 -0.105   -0.7875 -0.3 -0.105   -0.7875 -0.3 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.675 -0.075   -0.7875 -0.3 -0.075   -0.7969 -0.3 -0.0469   -0.7969 -0.675 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.675 -0.0469   -0.7969 -0.3 -0.0469   -0.825 -0.3 -0.0375   -0.825 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.675 -0.0375   -0.825 -0.3 -0.0375   -0.855 -0.3 -0.0375   -0.855 -0.675 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.675 -0.0375   -0.855 -0.3 -0.0375   -0.8625 -0.3 0   -0.8625 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray -0.8625 -0.675 0   -0.8625 -0.3 0   -0.855 -0.3 0.0375   -0.855 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.675 0.0375   -0.855 -0.3 0.0375   -0.825 -0.3 0.0375   -0.825 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.675 0.0375   -0.825 -0.3 0.0375   -0.7969 -0.3 0.0469   -0.7969 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.675 0.0469   -0.7969 -0.3 0.0469   -0.7875 -0.3 0.075   -0.7875 -0.675 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.675 0.075   -0.7875 -0.3 0.075   -0.7875 -0.3 0.105   -0.7875 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.3 0.105   -0.75 -0.3 0.1125   -0.75 -0.675 0.1125   -0.7875 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 0.1125   -0.75 -0.3 0.1125   -0.7125 -0.3 0.105   -0.7125 -0.675 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.675 0.105   -0.7125 -0.3 0.105   -0.7125 -0.3 0.075   -0.7125 -0.675 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.675 0.075   -0.7125 -0.3 0.075   -0.7031 -0.3 0.0469   -0.7031 -0.675 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.675 0.0469   -0.7031 -0.3 0.0469   -0.675 -0.3 0.0375   -0.675 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.675 0.0375   -0.675 -0.3 0.0375   -0.645 -0.3 0.0375   -0.645 -0.675 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.645 -0.675 0.0375   -0.645 -0.3 0.0375   -0.6375 -0.3 0   -0.6375 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray -0.375 -0.75 -0   -0.375 -0.675 -0   -0.4035 -0.675 0.1435   -0.4035 -0.75 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.75 -0.1435   -0.4035 -0.675 -0.1435   -0.375 -0.675 -0   -0.375 -0.75 -0 LAYER atl_uleg
+TRI ld_light_gray -0.4035 -0.75 0.1435   -0.4035 -0.75 -0.1435   -0.375 -0.75 -0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.75 0.375   -0.75 -0.675 0.375   -0.8935 -0.675 0.3465   -0.8935 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.75 0.3465   -0.6065 -0.675 0.3465   -0.75 -0.675 0.375   -0.75 -0.75 0.375 LAYER atl_uleg
+TRI ld_light_gray -0.8935 -0.75 0.3465   -0.6065 -0.75 0.3465   -0.75 -0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray -1.125 -0.75 0   -1.125 -0.675 0   -1.0965 -0.675 -0.1435   -1.0965 -0.75 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.75 0.1435   -1.0965 -0.675 0.1435   -1.125 -0.675 0   -1.125 -0.75 0 LAYER atl_uleg
+TRI ld_light_gray -1.0965 -0.75 -0.1435   -1.0965 -0.75 0.1435   -1.125 -0.75 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.75 -0.375   -0.75 -0.675 -0.375   -0.6065 -0.675 -0.3465   -0.6065 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.75 -0.3465   -0.8935 -0.675 -0.3465   -0.75 -0.675 -0.375   -0.75 -0.75 -0.375 LAYER atl_uleg
+TRI ld_light_gray -0.6065 -0.75 -0.3465   -0.8935 -0.75 -0.3465   -0.75 -0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.75 -0.213   -0.45 -0.75 0.213   -0.45 -0.675 0.213   -0.45 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.75 0.3   -0.963 -0.75 0.3   -0.963 -0.675 0.3   -0.537 -0.675 0.3 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.75 0.213   -1.05 -0.75 -0.213   -1.05 -0.675 -0.213   -1.05 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.75 -0.3   -0.537 -0.75 -0.3   -0.537 -0.675 -0.3   -0.963 -0.675 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.75 -0.3   -0.963 -0.75 -0.3   -0.8934 -0.75 -0.3465   -0.6066 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.75 -0.213   -1.05 -0.75 0.213   -1.0965 -0.75 0.1434   -1.0965 -0.75 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.75 0.3   -0.537 -0.75 0.3   -0.6066 -0.75 0.3465   -0.8934 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.75 0.213   -0.45 -0.75 -0.213   -0.4035 -0.75 -0.1434   -0.4035 -0.75 0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.675 -0.213   -0.4035 -0.675 -0.1434   -0.4035 -0.75 -0.1434   -0.45 -0.75 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.6066 -0.675 -0.3465   -0.537 -0.675 -0.3   -0.537 -0.75 -0.3   -0.6066 -0.75 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.675 -0.1434   -1.05 -0.675 -0.213   -1.05 -0.75 -0.213   -1.0965 -0.75 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.675 -0.3   -0.8934 -0.675 -0.3465   -0.8934 -0.75 -0.3465   -0.963 -0.75 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.675 0.1434   -0.45 -0.675 0.213   -0.45 -0.75 0.213   -0.4035 -0.75 0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.675 0.3   -0.6066 -0.675 0.3465   -0.6066 -0.75 0.3465   -0.537 -0.75 0.3 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.675 0.213   -1.0965 -0.675 0.1434   -1.0965 -0.75 0.1434   -1.05 -0.75 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.8934 -0.675 0.3465   -0.963 -0.675 0.3   -0.963 -0.75 0.3   -0.8934 -0.75 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.375 -0.2772   -0.75 -0.375 -0.3   -0.75 -0.375 -0.15   -0.8074 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.375 -0.2121   -0.8648 -0.375 -0.2772   -0.8074 -0.375 -0.1386   -0.8561 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.375 -0.1148   -0.9621 -0.375 -0.2121   -0.8561 -0.375 -0.1061   -0.8886 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.375 0   -1.0272 -0.375 -0.1148   -0.8886 -0.375 -0.0574   -0.9 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.375 0.1148   -1.05 -0.375 0   -0.9 -0.375 0   -0.8886 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.375 0.2121   -1.0272 -0.375 0.1148   -0.8886 -0.375 0.0574   -0.8561 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.375 0.2772   -0.9621 -0.375 0.2121   -0.8561 -0.375 0.1061   -0.8074 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.375 0.3   -0.8648 -0.375 0.2772   -0.8074 -0.375 0.1386   -0.75 -0.375 0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.375 0.2772   -0.75 -0.375 0.3   -0.75 -0.375 0.15   -0.6926 -0.375 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.375 0.2121   -0.6352 -0.375 0.2772   -0.6926 -0.375 0.1386   -0.6439 -0.375 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.375 0.1148   -0.5379 -0.375 0.2121   -0.6439 -0.375 0.1061   -0.6114 -0.375 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.375 0   -0.4728 -0.375 0.1148   -0.6114 -0.375 0.0574   -0.6 -0.375 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.375 -0.1148   -0.45 -0.375 0   -0.6 -0.375 0   -0.6114 -0.375 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.375 -0.2121   -0.4728 -0.375 -0.1148   -0.6114 -0.375 -0.0574   -0.6439 -0.375 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.375 -0.2772   -0.5379 -0.375 -0.2121   -0.6439 -0.375 -0.1061   -0.6926 -0.375 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.375 -0.3   -0.6352 -0.375 -0.2772   -0.6926 -0.375 -0.1386   -0.75 -0.375 -0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.675 0   -0.45 -0.375 0   -0.4728 -0.375 -0.1148   -0.4728 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.675 -0.1148   -0.4728 -0.375 -0.1148   -0.5379 -0.375 -0.2121   -0.5379 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.675 -0.2121   -0.5379 -0.375 -0.2121   -0.6352 -0.375 -0.2772   -0.6352 -0.675 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.675 -0.2772   -0.6352 -0.375 -0.2772   -0.75 -0.375 -0.3   -0.75 -0.675 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 -0.3   -0.75 -0.375 -0.3   -0.8648 -0.375 -0.2772   -0.8648 -0.675 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.675 -0.2772   -0.8648 -0.375 -0.2772   -0.9621 -0.375 -0.2121   -0.9621 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.675 -0.2121   -0.9621 -0.375 -0.2121   -1.0272 -0.375 -0.1148   -1.0272 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.675 -0.1148   -1.0272 -0.375 -0.1148   -1.05 -0.375 0   -1.05 -0.675 0 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.675 0   -1.05 -0.375 0   -1.0272 -0.375 0.1148   -1.0272 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.675 0.1148   -1.0272 -0.375 0.1148   -0.9621 -0.375 0.2121   -0.9621 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.675 0.2121   -0.9621 -0.375 0.2121   -0.8648 -0.375 0.2772   -0.8648 -0.675 0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.675 0.2772   -0.8648 -0.375 0.2772   -0.75 -0.375 0.3   -0.75 -0.675 0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 0.3   -0.75 -0.375 0.3   -0.6352 -0.375 0.2772   -0.6352 -0.675 0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.675 0.2772   -0.6352 -0.375 0.2772   -0.5379 -0.375 0.2121   -0.5379 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.675 0.2121   -0.5379 -0.375 0.2121   -0.4728 -0.375 0.1148   -0.4728 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.675 0.1148   -0.4728 -0.375 0.1148   -0.45 -0.375 0   -0.45 -0.675 0 LAYER atl_uleg
+TRI ld_light_gray -0.45 -0.675 0   -0.4729 -0.675 -0.1148   -0.45 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.4729 -0.675 -0.1148   -0.5379 -0.675 -0.2121   -0.4849 -0.675 -0.2651   -0.45 -0.675 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.6353 -0.675 -0.2771   -0.537 -0.675 -0.3   -0.4849 -0.675 -0.2651   -0.5379 -0.675 -0.2121 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.675 -0.3   -0.537 -0.675 -0.3   -0.6353 -0.675 -0.2771 LAYER atl_uleg
+TRI ld_light_gray -1.05 -0.675 0   -1.05 -0.675 -0.213   -1.0271 -0.675 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0271 -0.675 -0.1148   -1.05 -0.675 -0.213   -1.0151 -0.675 -0.2651   -0.9621 -0.675 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.675 -0.2771   -0.9621 -0.675 -0.2121   -1.0151 -0.675 -0.2651   -0.963 -0.675 -0.3 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.675 -0.3   -0.8648 -0.675 -0.2771   -0.963 -0.675 -0.3 LAYER atl_uleg
+TRI ld_light_gray -0.45 -0.675 0   -0.45 -0.675 0.213   -0.4729 -0.675 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4729 -0.675 0.1148   -0.45 -0.675 0.213   -0.4849 -0.675 0.2651   -0.5379 -0.675 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.6353 -0.675 0.2771   -0.5379 -0.675 0.2121   -0.4849 -0.675 0.2651   -0.537 -0.675 0.3 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.675 0.3   -0.6353 -0.675 0.2771   -0.537 -0.675 0.3 LAYER atl_uleg
+TRI ld_light_gray -1.05 -0.675 0   -1.0271 -0.675 0.1148   -1.05 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray -1.0271 -0.675 0.1148   -0.9621 -0.675 0.2121   -1.0151 -0.675 0.2651   -1.05 -0.675 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.675 0.2771   -0.963 -0.675 0.3   -1.0151 -0.675 0.2651   -0.9621 -0.675 0.2121 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.675 0.3   -0.963 -0.675 0.3   -0.8648 -0.675 0.2771 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.3 -0.1039   -0.6705 -0.3 -0.0795   -0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.3 -0.1125   -0.7069 -0.3 -0.1039   -0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.7931 -0.3 -0.1039   -0.75 -0.3 -0.1125   -0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.8295 -0.3 -0.0795   -0.7931 -0.3 -0.1039   -0.75 -0.3 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.3 -0.0431   -0.8295 -0.3 -0.0795   -0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.8625 -0.3 0   -0.8539 -0.3 -0.0431   -0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.3 0.0431   -0.8625 -0.3 0   -0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.8295 -0.3 0.0795   -0.8539 -0.3 0.0431   -0.9091 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.7931 -0.3 0.1039   -0.8295 -0.3 0.0795   -0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.3 0.1125   -0.7931 -0.3 0.1039   -0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.3 0.1039   -0.75 -0.3 0.1125   -0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.6705 -0.3 0.0795   -0.7069 -0.3 0.1039   -0.75 -0.3 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.3 0.0431   -0.6705 -0.3 0.0795   -0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.6375 -0.3 0   -0.6461 -0.3 0.0431   -0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.3 -0.0431   -0.6375 -0.3 0   -0.5909 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.6705 -0.3 -0.0795   -0.6461 -0.3 -0.0431   -0.5909 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.3 -0.1435   -0.6065 -0.3 -0.3465   -0.75 -0.3 -0.375   -0.375 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -0.4848 -0.3 -0.2652   -0.6065 -0.3 -0.3465   -0.4035 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.3 -0.1435   -1.125 -0.3 0   -0.75 -0.3 -0.375   -0.8935 -0.3 -0.3465 LAYER atl_uleg
+TRI ld_light_gray -1.0152 -0.3 -0.2652   -1.0965 -0.3 -0.1435   -0.8935 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.3 0.1435   -0.8935 -0.3 0.3465   -0.75 -0.3 0.375   -1.125 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -1.0152 -0.3 0.2652   -0.8935 -0.3 0.3465   -1.0965 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.3 0.1435   -0.375 -0.3 0   -0.75 -0.3 0.375   -0.6065 -0.3 0.3465 LAYER atl_uleg
+TRI ld_light_gray -0.4848 -0.3 0.2652   -0.4035 -0.3 0.1435   -0.6065 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.3 0.375   -0.75 -0.3 0.1591   -0.9091 -0.3 0   -1.125 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.3 -0.375   -1.125 -0.3 0   -0.9091 -0.3 0   -0.75 -0.3 -0.1591 LAYER atl_uleg
+QUAD ld_light_gray -0.375 -0.3 0   -0.75 -0.3 -0.375   -0.75 -0.3 -0.1591   -0.5909 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.3 0.375   -0.375 -0.3 0   -0.5909 -0.3 0   -0.75 -0.3 0.1591 LAYER atl_uleg
+QUAD ld_light_gray -0.375 -0.675 0   -0.4035 -0.675 -0.1435   -0.4035 -0.3 -0.1435   -0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.675 -0.1435   -0.4848 -0.675 -0.2652   -0.4848 -0.3 -0.2652   -0.4035 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4848 -0.675 -0.2652   -0.6065 -0.675 -0.3465   -0.6065 -0.3 -0.3465   -0.4848 -0.3 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.675 -0.3465   -0.75 -0.675 -0.375   -0.75 -0.3 -0.375   -0.6065 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 -0.375   -0.8935 -0.675 -0.3465   -0.8935 -0.3 -0.3465   -0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.675 -0.3465   -1.0152 -0.675 -0.2652   -1.0152 -0.3 -0.2652   -0.8935 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0152 -0.675 -0.2652   -1.0965 -0.675 -0.1435   -1.0965 -0.3 -0.1435   -1.0152 -0.3 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.675 -0.1435   -1.125 -0.675 0   -1.125 -0.3 0   -1.0965 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.125 -0.675 0   -1.0965 -0.675 0.1435   -1.0965 -0.3 0.1435   -1.125 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.675 0.1435   -1.0152 -0.675 0.2652   -1.0152 -0.3 0.2652   -1.0965 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0152 -0.675 0.2652   -0.8935 -0.675 0.3465   -0.8935 -0.3 0.3465   -1.0152 -0.3 0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.675 0.3465   -0.75 -0.675 0.375   -0.75 -0.3 0.375   -0.8935 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.675 0.375   -0.6065 -0.675 0.3465   -0.6065 -0.3 0.3465   -0.75 -0.3 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.675 0.3465   -0.4848 -0.675 0.2652   -0.4848 -0.3 0.2652   -0.6065 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.4848 -0.675 0.2652   -0.4035 -0.675 0.1435   -0.4035 -0.3 0.1435   -0.4848 -0.3 0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.675 0.1435   -0.375 -0.675 0   -0.375 -0.3 0   -0.4035 -0.3 0.1435 LAYER atl_uleg
+TRI ld_dark_gray -0.5338 -0.4443 0.8193   -0.5625 -0.45 0.825   -0.5338 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray -0.5338 -0.4443 0.8193   -0.5338 -0.45 0.8193   -0.5095 -0.45 0.803   -0.5095 -0.428 0.803 LAYER atl_uleg
+QUAD ld_dark_gray -0.5095 -0.428 0.803   -0.5095 -0.45 0.803   -0.4932 -0.45 0.7787   -0.4932 -0.4037 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray -0.4932 -0.4037 0.7787   -0.4932 -0.45 0.7787   -0.4875 -0.45 0.75   -0.4875 -0.375 0.75 LAYER atl_uleg
+TRI ld_dark_gray -0.5912 -0.4443 0.8193   -0.5912 -0.45 0.8193   -0.5625 -0.45 0.825 LAYER atl_uleg
+QUAD ld_dark_gray -0.5912 -0.4443 0.8193   -0.6155 -0.428 0.803   -0.6155 -0.45 0.803   -0.5912 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray -0.6155 -0.428 0.803   -0.6318 -0.4037 0.7787   -0.6318 -0.45 0.7787   -0.6155 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray -0.6318 -0.4037 0.7787   -0.6375 -0.375 0.75   -0.6375 -0.45 0.75   -0.6318 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray -0.4932 -0.675 0.7213   -0.4932 -0.375 0.7213   -0.4875 -0.375 0.75   -0.4875 -0.675 0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.5095 -0.675 0.697   -0.5095 -0.375 0.697   -0.4932 -0.375 0.7213   -0.4932 -0.675 0.7213 LAYER atl_uleg
+QUAD ld_dark_gray -0.5338 -0.675 0.6807   -0.5338 -0.375 0.6807   -0.5095 -0.375 0.697   -0.5095 -0.675 0.697 LAYER atl_uleg
+QUAD ld_dark_gray -0.5625 -0.675 0.675   -0.5625 -0.375 0.675   -0.5338 -0.375 0.6807   -0.5338 -0.675 0.6807 LAYER atl_uleg
+QUAD ld_dark_gray -0.5912 -0.675 0.6807   -0.5912 -0.375 0.6807   -0.5625 -0.375 0.675   -0.5625 -0.675 0.675 LAYER atl_uleg
+QUAD ld_dark_gray -0.6155 -0.675 0.697   -0.6155 -0.375 0.697   -0.5912 -0.375 0.6807   -0.5912 -0.675 0.6807 LAYER atl_uleg
+QUAD ld_dark_gray -0.6318 -0.675 0.7213   -0.6318 -0.375 0.7213   -0.6155 -0.375 0.697   -0.6155 -0.675 0.697 LAYER atl_uleg
+QUAD ld_dark_gray -0.6375 -0.675 0.75   -0.6375 -0.375 0.75   -0.6318 -0.375 0.7213   -0.6318 -0.675 0.7213 LAYER atl_uleg
+QUAD ld_dark_gray -0.4932 -0.675 0.7787   -0.4875 -0.675 0.75   -0.4875 -0.45 0.75   -0.4932 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray -0.5095 -0.675 0.803   -0.4932 -0.675 0.7787   -0.4932 -0.45 0.7787   -0.5095 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray -0.5338 -0.675 0.8193   -0.5095 -0.675 0.803   -0.5095 -0.45 0.803   -0.5338 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray -0.5625 -0.675 0.825   -0.5338 -0.675 0.8193   -0.5338 -0.45 0.8193   -0.5625 -0.45 0.825 LAYER atl_uleg
+QUAD ld_dark_gray -0.5912 -0.675 0.8193   -0.5625 -0.675 0.825   -0.5625 -0.45 0.825   -0.5912 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray -0.6155 -0.675 0.803   -0.5912 -0.675 0.8193   -0.5912 -0.45 0.8193   -0.6155 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray -0.6318 -0.675 0.7787   -0.6155 -0.675 0.803   -0.6155 -0.45 0.803   -0.6318 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray -0.6375 -0.675 0.75   -0.6318 -0.675 0.7787   -0.6318 -0.45 0.7787   -0.6375 -0.45 0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 0.375   -0.45 -0.75 0.45   -0.675 -0.75 0.45   -0.75 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 0.375   -0.675 -0.75 0.45   -0.675 -0.75 1.05   -0.75 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 1.125   -0.675 -0.75 1.05   -0.45 -0.75 1.05   -0.375 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 1.125   -0.45 -0.75 1.05   -0.45 -0.75 0.45   -0.375 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.375 0.45   -0.45 -0.375 0.75   -0.675 -0.375 0.75   -0.675 -0.375 0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.3 0.75   -0.375 -0.3 0.375   -0.75 -0.3 0.375   -0.75 -0.3 0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.75 0.375   -0.75 -0.3 0.375   -0.375 -0.3 0.375   -0.375 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.75 0.45   -0.45 -0.375 0.45   -0.675 -0.375 0.45   -0.675 -0.75 0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.675 1.05   -0.45 -0.75 1.05   -0.675 -0.75 1.05   -0.675 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 1.125   -0.375 -0.675 1.125   -0.75 -0.675 1.125   -0.75 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.75 0.375   -0.375 -0.3 0.375   -0.375 -0.675 1.125   -0.375 -0.75 1.125 LAYER atl_uleg
+TRI ld_dark_gray -0.375 -0.3 0.375   -0.375 -0.3 0.75   -0.375 -0.675 1.125 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 -0.675 1.05   -0.45 -0.375 0.45   -0.45 -0.75 0.45   -0.45 -0.75 1.05 LAYER atl_uleg
+TRI ld_dark_gray -0.45 -0.675 1.05   -0.45 -0.375 0.75   -0.45 -0.375 0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.75 0.45   -0.675 -0.375 0.45   -0.675 -0.675 1.05   -0.675 -0.75 1.05 LAYER atl_uleg
+TRI ld_dark_gray -0.675 -0.375 0.45   -0.675 -0.375 0.75   -0.675 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 -0.675 1.125   -0.75 -0.3 0.375   -0.75 -0.75 0.375   -0.75 -0.75 1.125 LAYER atl_uleg
+TRI ld_dark_gray -0.75 -0.675 1.125   -0.75 -0.3 0.75   -0.75 -0.3 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 -0.375 0.75   -0.45 -0.375 0.75   -0.45 -0.675 1.05   -0.675 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 -0.675 1.125   -0.375 -0.3 0.75   -0.75 -0.3 0.75   -0.75 -0.675 1.125 LAYER atl_uleg
+TRI ld_dark_gray 0.5912 -0.4443 0.8193   0.5625 -0.45 0.825   0.5912 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray 0.5912 -0.4443 0.8193   0.5912 -0.45 0.8193   0.6155 -0.45 0.803   0.6155 -0.428 0.803 LAYER atl_uleg
+QUAD ld_dark_gray 0.6155 -0.428 0.803   0.6155 -0.45 0.803   0.6318 -0.45 0.7787   0.6318 -0.4037 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray 0.6318 -0.4037 0.7787   0.6318 -0.45 0.7787   0.6375 -0.45 0.75   0.6375 -0.375 0.75 LAYER atl_uleg
+TRI ld_dark_gray 0.5338 -0.4443 0.8193   0.5338 -0.45 0.8193   0.5625 -0.45 0.825 LAYER atl_uleg
+QUAD ld_dark_gray 0.5338 -0.4443 0.8193   0.5095 -0.428 0.803   0.5095 -0.45 0.803   0.5338 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray 0.5095 -0.428 0.803   0.4932 -0.4037 0.7787   0.4932 -0.45 0.7787   0.5095 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray 0.4932 -0.4037 0.7787   0.4875 -0.375 0.75   0.4875 -0.45 0.75   0.4932 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray 0.6318 -0.675 0.7213   0.6318 -0.375 0.7213   0.6375 -0.375 0.75   0.6375 -0.675 0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.6155 -0.675 0.697   0.6155 -0.375 0.697   0.6318 -0.375 0.7213   0.6318 -0.675 0.7213 LAYER atl_uleg
+QUAD ld_dark_gray 0.5912 -0.675 0.6807   0.5912 -0.375 0.6807   0.6155 -0.375 0.697   0.6155 -0.675 0.697 LAYER atl_uleg
+QUAD ld_dark_gray 0.5625 -0.675 0.675   0.5625 -0.375 0.675   0.5912 -0.375 0.6807   0.5912 -0.675 0.6807 LAYER atl_uleg
+QUAD ld_dark_gray 0.5338 -0.675 0.6807   0.5338 -0.375 0.6807   0.5625 -0.375 0.675   0.5625 -0.675 0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.5095 -0.675 0.697   0.5095 -0.375 0.697   0.5338 -0.375 0.6807   0.5338 -0.675 0.6807 LAYER atl_uleg
+QUAD ld_dark_gray 0.4932 -0.675 0.7213   0.4932 -0.375 0.7213   0.5095 -0.375 0.697   0.5095 -0.675 0.697 LAYER atl_uleg
+QUAD ld_dark_gray 0.4875 -0.675 0.75   0.4875 -0.375 0.75   0.4932 -0.375 0.7213   0.4932 -0.675 0.7213 LAYER atl_uleg
+QUAD ld_dark_gray 0.6318 -0.675 0.7787   0.6375 -0.675 0.75   0.6375 -0.45 0.75   0.6318 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray 0.6155 -0.675 0.803   0.6318 -0.675 0.7787   0.6318 -0.45 0.7787   0.6155 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray 0.5912 -0.675 0.8193   0.6155 -0.675 0.803   0.6155 -0.45 0.803   0.5912 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray 0.5625 -0.675 0.825   0.5912 -0.675 0.8193   0.5912 -0.45 0.8193   0.5625 -0.45 0.825 LAYER atl_uleg
+QUAD ld_dark_gray 0.5338 -0.675 0.8193   0.5625 -0.675 0.825   0.5625 -0.45 0.825   0.5338 -0.45 0.8193 LAYER atl_uleg
+QUAD ld_dark_gray 0.5095 -0.675 0.803   0.5338 -0.675 0.8193   0.5338 -0.45 0.8193   0.5095 -0.45 0.803 LAYER atl_uleg
+QUAD ld_dark_gray 0.4932 -0.675 0.7787   0.5095 -0.675 0.803   0.5095 -0.45 0.803   0.4932 -0.45 0.7787 LAYER atl_uleg
+QUAD ld_dark_gray 0.4875 -0.675 0.75   0.4932 -0.675 0.7787   0.4932 -0.45 0.7787   0.4875 -0.45 0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 0.375   0.675 -0.75 0.45   0.45 -0.75 0.45   0.375 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 0.375   0.45 -0.75 0.45   0.45 -0.75 1.05   0.375 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 1.125   0.45 -0.75 1.05   0.675 -0.75 1.05   0.75 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 1.125   0.675 -0.75 1.05   0.675 -0.75 0.45   0.75 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.375 0.45   0.675 -0.375 0.75   0.45 -0.375 0.75   0.45 -0.375 0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.3 0.75   0.75 -0.3 0.375   0.375 -0.3 0.375   0.375 -0.3 0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.75 0.375   0.375 -0.3 0.375   0.75 -0.3 0.375   0.75 -0.75 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.75 0.45   0.675 -0.375 0.45   0.45 -0.375 0.45   0.45 -0.75 0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.675 1.05   0.675 -0.75 1.05   0.45 -0.75 1.05   0.45 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 1.125   0.75 -0.675 1.125   0.375 -0.675 1.125   0.375 -0.75 1.125 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.75 0.375   0.75 -0.3 0.375   0.75 -0.675 1.125   0.75 -0.75 1.125 LAYER atl_uleg
+TRI ld_dark_gray 0.75 -0.3 0.375   0.75 -0.3 0.75   0.75 -0.675 1.125 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 -0.675 1.05   0.675 -0.375 0.45   0.675 -0.75 0.45   0.675 -0.75 1.05 LAYER atl_uleg
+TRI ld_dark_gray 0.675 -0.675 1.05   0.675 -0.375 0.75   0.675 -0.375 0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -0.75 0.45   0.45 -0.375 0.45   0.45 -0.675 1.05   0.45 -0.75 1.05 LAYER atl_uleg
+TRI ld_dark_gray 0.45 -0.375 0.45   0.45 -0.375 0.75   0.45 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 -0.675 1.125   0.375 -0.3 0.375   0.375 -0.75 0.375   0.375 -0.75 1.125 LAYER atl_uleg
+TRI ld_dark_gray 0.375 -0.675 1.125   0.375 -0.3 0.75   0.375 -0.3 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 -0.375 0.75   0.675 -0.375 0.75   0.675 -0.675 1.05   0.45 -0.675 1.05 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 -0.675 1.125   0.75 -0.3 0.75   0.375 -0.3 0.75   0.375 -0.675 1.125 LAYER atl_uleg
+QUAD ld_light_gray 0.9 -0.225 0   0.8886 -0.225 -0.0574   0.8886 0.075 -0.0574   0.9 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray 0.8886 -0.225 -0.0574   0.8561 -0.225 -0.1061   0.8561 0.075 -0.1061   0.8886 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.8561 -0.225 -0.1061   0.8074 -0.225 -0.1386   0.8074 0.075 -0.1386   0.8561 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8074 -0.225 -0.1386   0.75 -0.225 -0.15   0.75 0.075 -0.15   0.8074 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 -0.15   0.6926 -0.225 -0.1386   0.6926 0.075 -0.1386   0.75 0.075 -0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.6926 -0.225 -0.1386   0.6439 -0.225 -0.1061   0.6439 0.075 -0.1061   0.6926 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.6439 -0.225 -0.1061   0.6114 -0.225 -0.0574   0.6114 0.075 -0.0574   0.6439 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6114 -0.225 -0.0574   0.6 -0.225 0   0.6 0.075 0   0.6114 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.6 -0.225 0   0.6114 -0.225 0.0574   0.6114 0.075 0.0574   0.6 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray 0.6114 -0.225 0.0574   0.6439 -0.225 0.1061   0.6439 0.075 0.1061   0.6114 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.6439 -0.225 0.1061   0.6926 -0.225 0.1386   0.6926 0.075 0.1386   0.6439 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6926 -0.225 0.1386   0.75 -0.225 0.15   0.75 0.075 0.15   0.6926 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 0.15   0.8074 -0.225 0.1386   0.8074 0.075 0.1386   0.75 0.075 0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.8074 -0.225 0.1386   0.8561 -0.225 0.1061   0.8561 0.075 0.1061   0.8074 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.8561 -0.225 0.1061   0.8886 -0.225 0.0574   0.8886 0.075 0.0574   0.8561 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8886 -0.225 0.0574   0.9 -0.225 0   0.9 0.075 0   0.8886 0.075 0.0574 LAYER atl_uleg
+TRI ld_light_gray 0.8539 0.15 -0.0431   0.8296 0.15 -0.0796   0.7931 0.15 -0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7069 0.15 -0.1039   0.6704 0.15 -0.0796   0.6461 0.15 -0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.6461 0.15 0.0431   0.6704 0.15 0.0796   0.7069 0.15 0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7931 0.15 0.1039   0.8296 0.15 0.0796   0.8539 0.15 0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.8539 0.15 -0.0431   0.7931 0.15 -0.1039   0.7969 0.15 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 0.15 -0.0469   0.825 0.15 -0.0375   0.855 0.15 -0.0375   0.8539 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 0.15 -0.075   0.7969 0.15 -0.0469   0.7931 0.15 -0.1039   0.7875 0.15 -0.105 LAYER atl_uleg
+TRI ld_light_gray 0.7031 0.15 -0.0469   0.7069 0.15 -0.1039   0.6461 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 0.15 -0.0469   0.7125 0.15 -0.075   0.7125 0.15 -0.105   0.7069 0.15 -0.1039 LAYER atl_uleg
+QUAD ld_light_gray 0.645 0.15 -0.0375   0.675 0.15 -0.0375   0.7031 0.15 -0.0469   0.6461 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.675 0.15 0.0375   0.645 0.15 0.0375   0.6461 0.15 0.0431   0.7031 0.15 0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.6461 0.15 0.0431   0.7069 0.15 0.1039   0.7031 0.15 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7069 0.15 0.1039   0.7125 0.15 0.105   0.7125 0.15 0.075   0.7031 0.15 0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.7931 0.15 0.1039   0.8539 0.15 0.0431   0.7969 0.15 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 0.15 0.105   0.7931 0.15 0.1039   0.7969 0.15 0.0469   0.7875 0.15 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.825 0.15 0.0375   0.7969 0.15 0.0469   0.8539 0.15 0.0431   0.855 0.15 0.0375 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.225 0.0431   0.8296 -0.225 0.0796   0.7931 -0.225 0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7069 -0.225 0.1039   0.6704 -0.225 0.0796   0.6461 -0.225 0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.225 -0.0431   0.6704 -0.225 -0.0796   0.7069 -0.225 -0.1039 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.225 -0.1039   0.8296 -0.225 -0.0796   0.8539 -0.225 -0.0431 LAYER atl_uleg
+TRI ld_light_gray 0.8539 -0.225 0.0431   0.7931 -0.225 0.1039   0.7969 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.225 0.0469   0.825 -0.225 0.0375   0.855 -0.225 0.0375   0.8539 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.225 0.075   0.7969 -0.225 0.0469   0.7931 -0.225 0.1039   0.7875 -0.225 0.105 LAYER atl_uleg
+TRI ld_light_gray 0.7031 -0.225 0.0469   0.7069 -0.225 0.1039   0.6461 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.225 0.0469   0.7125 -0.225 0.075   0.7125 -0.225 0.105   0.7069 -0.225 0.1039 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.225 0.0375   0.675 -0.225 0.0375   0.7031 -0.225 0.0469   0.6461 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.225 -0.0375   0.645 -0.225 -0.0375   0.6461 -0.225 -0.0431   0.7031 -0.225 -0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.6461 -0.225 -0.0431   0.7069 -0.225 -0.1039   0.7031 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7069 -0.225 -0.1039   0.7125 -0.225 -0.105   0.7125 -0.225 -0.075   0.7031 -0.225 -0.0469 LAYER atl_uleg
+TRI ld_light_gray 0.7931 -0.225 -0.1039   0.8539 -0.225 -0.0431   0.7969 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.225 -0.105   0.7931 -0.225 -0.1039   0.7969 -0.225 -0.0469   0.7875 -0.225 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.225 -0.0375   0.7969 -0.225 -0.0469   0.8539 -0.225 -0.0431   0.855 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.8625 -0.225 0   0.8625 0.15 0   0.855 0.15 -0.0375   0.855 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.225 -0.0375   0.855 -0.225 -0.0375   0.855 0.15 -0.0375   0.825 0.15 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.225 -0.0375   0.825 0.15 -0.0375   0.7969 0.15 -0.0469   0.7969 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.225 -0.0469   0.7969 0.15 -0.0469   0.7875 0.15 -0.075   0.7875 -0.225 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.225 -0.075   0.7875 0.15 -0.075   0.7875 0.15 -0.105   0.7875 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 0.15 -0.105   0.75 0.15 -0.1125   0.75 -0.225 -0.1125   0.7875 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 -0.1125   0.75 0.15 -0.1125   0.7125 0.15 -0.105   0.7125 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.225 -0.075   0.7125 -0.225 -0.105   0.7125 0.15 -0.105   0.7125 0.15 -0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.225 -0.075   0.7125 0.15 -0.075   0.7031 0.15 -0.0469   0.7031 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.225 -0.0469   0.7031 0.15 -0.0469   0.675 0.15 -0.0375   0.675 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.225 -0.0375   0.675 0.15 -0.0375   0.645 0.15 -0.0375   0.645 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.225 -0.0375   0.645 0.15 -0.0375   0.6375 0.15 0   0.6375 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray 0.6375 -0.225 0   0.6375 0.15 0   0.645 0.15 0.0375   0.645 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.645 -0.225 0.0375   0.645 0.15 0.0375   0.675 0.15 0.0375   0.675 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 -0.225 0.0375   0.675 0.15 0.0375   0.7031 0.15 0.0469   0.7031 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7031 -0.225 0.0469   0.7031 0.15 0.0469   0.7125 0.15 0.075   0.7125 -0.225 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 -0.225 0.075   0.7125 0.15 0.075   0.7125 0.15 0.105   0.7125 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 0.15 0.105   0.75 0.15 0.1125   0.75 -0.225 0.1125   0.7125 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 0.1125   0.75 0.15 0.1125   0.7875 0.15 0.105   0.7875 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.225 0.105   0.7875 0.15 0.105   0.7875 0.15 0.075   0.7875 -0.225 0.075 LAYER atl_uleg
+QUAD ld_light_gray 0.7875 -0.225 0.075   0.7875 0.15 0.075   0.7969 0.15 0.0469   0.7969 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray 0.7969 -0.225 0.0469   0.7969 0.15 0.0469   0.825 0.15 0.0375   0.825 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.825 -0.225 0.0375   0.825 0.15 0.0375   0.855 0.15 0.0375   0.855 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray 0.855 -0.225 0.0375   0.855 0.15 0.0375   0.8625 0.15 0   0.8625 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray 1.125 -0.3 -0   1.125 -0.225 -0   1.0965 -0.225 0.1435   1.0965 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.3 -0.1435   1.0965 -0.225 -0.1435   1.125 -0.225 -0   1.125 -0.3 -0 LAYER atl_uleg
+TRI ld_light_gray 1.0965 -0.3 0.1435   1.0965 -0.3 -0.1435   1.125 -0.3 -0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.3 0.375   0.75 -0.225 0.375   0.6065 -0.225 0.3465   0.6065 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.3 0.3465   0.8935 -0.225 0.3465   0.75 -0.225 0.375   0.75 -0.3 0.375 LAYER atl_uleg
+TRI ld_light_gray 0.6065 -0.3 0.3465   0.8935 -0.3 0.3465   0.75 -0.3 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.375 -0.3 0   0.375 -0.225 0   0.4035 -0.225 -0.1435   0.4035 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.3 0.1435   0.4035 -0.225 0.1435   0.375 -0.225 0   0.375 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray 0.4035 -0.3 -0.1435   0.4035 -0.3 0.1435   0.375 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.3 -0.375   0.75 -0.225 -0.375   0.8935 -0.225 -0.3465   0.8935 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.3 -0.3465   0.6065 -0.225 -0.3465   0.75 -0.225 -0.375   0.75 -0.3 -0.375 LAYER atl_uleg
+TRI ld_light_gray 0.8935 -0.3 -0.3465   0.6065 -0.3 -0.3465   0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.3 -0.213   1.05 -0.3 0.213   1.05 -0.225 0.213   1.05 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.3 0.3   0.537 -0.3 0.3   0.537 -0.225 0.3   0.963 -0.225 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.3 0.213   0.45 -0.3 -0.213   0.45 -0.225 -0.213   0.45 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.3 -0.3   0.963 -0.3 -0.3   0.963 -0.225 -0.3   0.537 -0.225 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.3 -0.3   0.537 -0.3 -0.3   0.6066 -0.3 -0.3465   0.8934 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.3 -0.213   0.45 -0.3 0.213   0.4035 -0.3 0.1434   0.4035 -0.3 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.3 0.3   0.963 -0.3 0.3   0.8934 -0.3 0.3465   0.6066 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.3 0.213   1.05 -0.3 -0.213   1.0965 -0.3 -0.1434   1.0965 -0.3 0.1434 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.225 -0.213   1.0965 -0.225 -0.1434   1.0965 -0.3 -0.1434   1.05 -0.3 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.8934 -0.225 -0.3465   0.963 -0.225 -0.3   0.963 -0.3 -0.3   0.8934 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.225 -0.1434   0.45 -0.225 -0.213   0.45 -0.3 -0.213   0.4035 -0.3 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.537 -0.225 -0.3   0.6066 -0.225 -0.3465   0.6066 -0.3 -0.3465   0.537 -0.3 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.225 0.1434   1.05 -0.225 0.213   1.05 -0.3 0.213   1.0965 -0.3 0.1434 LAYER atl_uleg
+QUAD ld_light_gray 0.963 -0.225 0.3   0.8934 -0.225 0.3465   0.8934 -0.3 0.3465   0.963 -0.3 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.225 0.213   0.4035 -0.225 0.1434   0.4035 -0.3 0.1434   0.45 -0.3 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.6066 -0.225 0.3465   0.537 -0.225 0.3   0.537 -0.3 0.3   0.6066 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 0.075 -0.2772   0.75 0.075 -0.3   0.75 0.075 -0.15   0.6926 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 0.075 -0.2121   0.6352 0.075 -0.2772   0.6926 0.075 -0.1386   0.6439 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 0.075 -0.1148   0.5379 0.075 -0.2121   0.6439 0.075 -0.1061   0.6114 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.45 0.075 0   0.4728 0.075 -0.1148   0.6114 0.075 -0.0574   0.6 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 0.075 0.1148   0.45 0.075 0   0.6 0.075 0   0.6114 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 0.075 0.2121   0.4728 0.075 0.1148   0.6114 0.075 0.0574   0.6439 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 0.075 0.2772   0.5379 0.075 0.2121   0.6439 0.075 0.1061   0.6926 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.075 0.3   0.6352 0.075 0.2772   0.6926 0.075 0.1386   0.75 0.075 0.15 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 0.075 0.2772   0.75 0.075 0.3   0.75 0.075 0.15   0.8074 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 0.075 0.2121   0.8648 0.075 0.2772   0.8074 0.075 0.1386   0.8561 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 0.075 0.1148   0.9621 0.075 0.2121   0.8561 0.075 0.1061   0.8886 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray 1.05 0.075 0   1.0272 0.075 0.1148   0.8886 0.075 0.0574   0.9 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 0.075 -0.1148   1.05 0.075 0   0.9 0.075 0   0.8886 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 0.075 -0.2121   1.0272 0.075 -0.1148   0.8886 0.075 -0.0574   0.8561 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 0.075 -0.2772   0.9621 0.075 -0.2121   0.8561 0.075 -0.1061   0.8074 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.075 -0.3   0.8648 0.075 -0.2772   0.8074 0.075 -0.1386   0.75 0.075 -0.15 LAYER atl_uleg
+QUAD ld_light_gray 1.05 -0.225 0   1.05 0.075 0   1.0272 0.075 -0.1148   1.0272 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.225 -0.1148   1.0272 0.075 -0.1148   0.9621 0.075 -0.2121   0.9621 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.225 -0.2121   0.9621 0.075 -0.2121   0.8648 0.075 -0.2772   0.8648 -0.225 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.225 -0.2772   0.8648 0.075 -0.2772   0.75 0.075 -0.3   0.75 -0.225 -0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 -0.3   0.75 0.075 -0.3   0.6352 0.075 -0.2772   0.6352 -0.225 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.225 -0.2772   0.6352 0.075 -0.2772   0.5379 0.075 -0.2121   0.5379 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.225 -0.2121   0.5379 0.075 -0.2121   0.4728 0.075 -0.1148   0.4728 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.225 -0.1148   0.4728 0.075 -0.1148   0.45 0.075 0   0.45 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray 0.45 -0.225 0   0.45 0.075 0   0.4728 0.075 0.1148   0.4728 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4728 -0.225 0.1148   0.4728 0.075 0.1148   0.5379 0.075 0.2121   0.5379 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.5379 -0.225 0.2121   0.5379 0.075 0.2121   0.6352 0.075 0.2772   0.6352 -0.225 0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.6352 -0.225 0.2772   0.6352 0.075 0.2772   0.75 0.075 0.3   0.75 -0.225 0.3 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 0.3   0.75 0.075 0.3   0.8648 0.075 0.2772   0.8648 -0.225 0.2772 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.225 0.2772   0.8648 0.075 0.2772   0.9621 0.075 0.2121   0.9621 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.9621 -0.225 0.2121   0.9621 0.075 0.2121   1.0272 0.075 0.1148   1.0272 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0272 -0.225 0.1148   1.0272 0.075 0.1148   1.05 0.075 0   1.05 -0.225 0 LAYER atl_uleg
+TRI ld_light_gray 1.05 -0.225 0   1.0271 -0.225 -0.1148   1.05 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 1.0271 -0.225 -0.1148   0.9621 -0.225 -0.2121   1.0151 -0.225 -0.2651   1.05 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.225 -0.2771   0.963 -0.225 -0.3   1.0151 -0.225 -0.2651   0.9621 -0.225 -0.2121 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.225 -0.3   0.963 -0.225 -0.3   0.8648 -0.225 -0.2771 LAYER atl_uleg
+TRI ld_light_gray 0.45 -0.225 0   0.45 -0.225 -0.213   0.4729 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray 0.4729 -0.225 -0.1148   0.45 -0.225 -0.213   0.4849 -0.225 -0.2651   0.5379 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.6353 -0.225 -0.2771   0.5379 -0.225 -0.2121   0.4849 -0.225 -0.2651   0.537 -0.225 -0.3 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.225 -0.3   0.6353 -0.225 -0.2771   0.537 -0.225 -0.3 LAYER atl_uleg
+TRI ld_light_gray 1.05 -0.225 0   1.05 -0.225 0.213   1.0271 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray 1.0271 -0.225 0.1148   1.05 -0.225 0.213   1.0151 -0.225 0.2651   0.9621 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray 0.8648 -0.225 0.2771   0.9621 -0.225 0.2121   1.0151 -0.225 0.2651   0.963 -0.225 0.3 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.225 0.3   0.8648 -0.225 0.2771   0.963 -0.225 0.3 LAYER atl_uleg
+TRI ld_light_gray 0.45 -0.225 0   0.4729 -0.225 0.1148   0.45 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.4729 -0.225 0.1148   0.5379 -0.225 0.2121   0.4849 -0.225 0.2651   0.45 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray 0.6353 -0.225 0.2771   0.537 -0.225 0.3   0.4849 -0.225 0.2651   0.5379 -0.225 0.2121 LAYER atl_uleg
+TRI ld_light_gray 0.75 -0.225 0.3   0.537 -0.225 0.3   0.6353 -0.225 0.2771 LAYER atl_uleg
+TRI ld_light_gray 0.7931 0.15 -0.1039   0.8295 0.15 -0.0795   0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.75 0.15 -0.1125   0.7931 0.15 -0.1039   0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.7069 0.15 -0.1039   0.75 0.15 -0.1125   0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.6705 0.15 -0.0795   0.7069 0.15 -0.1039   0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.6461 0.15 -0.0431   0.6705 0.15 -0.0795   0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.6375 0.15 0   0.6461 0.15 -0.0431   0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.6461 0.15 0.0431   0.6375 0.15 0   0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.6705 0.15 0.0795   0.6461 0.15 0.0431   0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.7069 0.15 0.1039   0.6705 0.15 0.0795   0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.75 0.15 0.1125   0.7069 0.15 0.1039   0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.7931 0.15 0.1039   0.75 0.15 0.1125   0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.8295 0.15 0.0795   0.7931 0.15 0.1039   0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray 0.8539 0.15 0.0431   0.8295 0.15 0.0795   0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.8625 0.15 0   0.8539 0.15 0.0431   0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.8539 0.15 -0.0431   0.8625 0.15 0   0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.8295 0.15 -0.0795   0.8539 0.15 -0.0431   0.9091 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 0.15 -0.1435   0.8935 0.15 -0.3465   0.75 0.15 -0.375   1.125 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 1.0152 0.15 -0.2652   0.8935 0.15 -0.3465   1.0965 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 0.15 -0.1435   0.375 0.15 0   0.75 0.15 -0.375   0.6065 0.15 -0.3465 LAYER atl_uleg
+TRI ld_light_gray 0.4848 0.15 -0.2652   0.4035 0.15 -0.1435   0.6065 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 0.15 0.1435   0.6065 0.15 0.3465   0.75 0.15 0.375   0.375 0.15 0 LAYER atl_uleg
+TRI ld_light_gray 0.4848 0.15 0.2652   0.6065 0.15 0.3465   0.4035 0.15 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 0.15 0.1435   1.125 0.15 0   0.75 0.15 0.375   0.8935 0.15 0.3465 LAYER atl_uleg
+TRI ld_light_gray 1.0152 0.15 0.2652   1.0965 0.15 0.1435   0.8935 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.15 0.375   0.75 0.15 0.1591   0.5909 0.15 0   0.375 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.15 -0.375   0.375 0.15 0   0.5909 0.15 0   0.75 0.15 -0.1591 LAYER atl_uleg
+QUAD ld_light_gray 1.125 0.15 0   0.75 0.15 -0.375   0.75 0.15 -0.1591   0.9091 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.15 0.375   1.125 0.15 0   0.9091 0.15 0   0.75 0.15 0.1591 LAYER atl_uleg
+QUAD ld_light_gray 1.125 -0.225 0   1.0965 -0.225 -0.1435   1.0965 0.15 -0.1435   1.125 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.225 -0.1435   1.0152 -0.225 -0.2652   1.0152 0.15 -0.2652   1.0965 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 1.0152 -0.225 -0.2652   0.8935 -0.225 -0.3465   0.8935 0.15 -0.3465   1.0152 0.15 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.225 -0.3465   0.75 -0.225 -0.375   0.75 0.15 -0.375   0.8935 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 -0.375   0.6065 -0.225 -0.3465   0.6065 0.15 -0.3465   0.75 0.15 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.225 -0.3465   0.4848 -0.225 -0.2652   0.4848 0.15 -0.2652   0.6065 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.4848 -0.225 -0.2652   0.4035 -0.225 -0.1435   0.4035 0.15 -0.1435   0.4848 0.15 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.225 -0.1435   0.375 -0.225 0   0.375 0.15 0   0.4035 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.375 -0.225 0   0.4035 -0.225 0.1435   0.4035 0.15 0.1435   0.375 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray 0.4035 -0.225 0.1435   0.4848 -0.225 0.2652   0.4848 0.15 0.2652   0.4035 0.15 0.1435 LAYER atl_uleg
+QUAD ld_light_gray 0.4848 -0.225 0.2652   0.6065 -0.225 0.3465   0.6065 0.15 0.3465   0.4848 0.15 0.2652 LAYER atl_uleg
+QUAD ld_light_gray 0.6065 -0.225 0.3465   0.75 -0.225 0.375   0.75 0.15 0.375   0.6065 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 0.75 -0.225 0.375   0.8935 -0.225 0.3465   0.8935 0.15 0.3465   0.75 0.15 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.8935 -0.225 0.3465   1.0152 -0.225 0.2652   1.0152 0.15 0.2652   0.8935 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray 1.0152 -0.225 0.2652   1.0965 -0.225 0.1435   1.0965 0.15 0.1435   1.0152 0.15 0.2652 LAYER atl_uleg
+QUAD ld_light_gray 1.0965 -0.225 0.1435   1.125 -0.225 0   1.125 0.15 0   1.0965 0.15 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.6 -0.225 0   -0.6114 -0.225 -0.0574   -0.6114 0.075 -0.0574   -0.6 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray -0.6114 -0.225 -0.0574   -0.6439 -0.225 -0.1061   -0.6439 0.075 -0.1061   -0.6114 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.6439 -0.225 -0.1061   -0.6926 -0.225 -0.1386   -0.6926 0.075 -0.1386   -0.6439 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6926 -0.225 -0.1386   -0.75 -0.225 -0.15   -0.75 0.075 -0.15   -0.6926 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 -0.15   -0.8074 -0.225 -0.1386   -0.8074 0.075 -0.1386   -0.75 0.075 -0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.8074 -0.225 -0.1386   -0.8561 -0.225 -0.1061   -0.8561 0.075 -0.1061   -0.8074 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.8561 -0.225 -0.1061   -0.8886 -0.225 -0.0574   -0.8886 0.075 -0.0574   -0.8561 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8886 -0.225 -0.0574   -0.9 -0.225 0   -0.9 0.075 0   -0.8886 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.9 -0.225 0   -0.8886 -0.225 0.0574   -0.8886 0.075 0.0574   -0.9 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray -0.8886 -0.225 0.0574   -0.8561 -0.225 0.1061   -0.8561 0.075 0.1061   -0.8886 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.8561 -0.225 0.1061   -0.8074 -0.225 0.1386   -0.8074 0.075 0.1386   -0.8561 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8074 -0.225 0.1386   -0.75 -0.225 0.15   -0.75 0.075 0.15   -0.8074 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 0.15   -0.6926 -0.225 0.1386   -0.6926 0.075 0.1386   -0.75 0.075 0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.6926 -0.225 0.1386   -0.6439 -0.225 0.1061   -0.6439 0.075 0.1061   -0.6926 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.6439 -0.225 0.1061   -0.6114 -0.225 0.0574   -0.6114 0.075 0.0574   -0.6439 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6114 -0.225 0.0574   -0.6 -0.225 0   -0.6 0.075 0   -0.6114 0.075 0.0574 LAYER atl_uleg
+TRI ld_light_gray -0.6461 0.15 -0.0431   -0.6704 0.15 -0.0796   -0.7069 0.15 -0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7931 0.15 -0.1039   -0.8296 0.15 -0.0796   -0.8539 0.15 -0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.8539 0.15 0.0431   -0.8296 0.15 0.0796   -0.7931 0.15 0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7069 0.15 0.1039   -0.6704 0.15 0.0796   -0.6461 0.15 0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.6461 0.15 -0.0431   -0.7069 0.15 -0.1039   -0.7031 0.15 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 0.15 -0.0469   -0.675 0.15 -0.0375   -0.645 0.15 -0.0375   -0.6461 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 0.15 -0.075   -0.7031 0.15 -0.0469   -0.7069 0.15 -0.1039   -0.7125 0.15 -0.105 LAYER atl_uleg
+TRI ld_light_gray -0.7969 0.15 -0.0469   -0.7931 0.15 -0.1039   -0.8539 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 0.15 -0.0469   -0.7875 0.15 -0.075   -0.7875 0.15 -0.105   -0.7931 0.15 -0.1039 LAYER atl_uleg
+QUAD ld_light_gray -0.855 0.15 -0.0375   -0.825 0.15 -0.0375   -0.7969 0.15 -0.0469   -0.8539 0.15 -0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.825 0.15 0.0375   -0.855 0.15 0.0375   -0.8539 0.15 0.0431   -0.7969 0.15 0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.8539 0.15 0.0431   -0.7931 0.15 0.1039   -0.7969 0.15 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7931 0.15 0.1039   -0.7875 0.15 0.105   -0.7875 0.15 0.075   -0.7969 0.15 0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.7069 0.15 0.1039   -0.6461 0.15 0.0431   -0.7031 0.15 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 0.15 0.105   -0.7069 0.15 0.1039   -0.7031 0.15 0.0469   -0.7125 0.15 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.675 0.15 0.0375   -0.7031 0.15 0.0469   -0.6461 0.15 0.0431   -0.645 0.15 0.0375 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.225 0.0431   -0.6704 -0.225 0.0796   -0.7069 -0.225 0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7931 -0.225 0.1039   -0.8296 -0.225 0.0796   -0.8539 -0.225 0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.225 -0.0431   -0.8296 -0.225 -0.0796   -0.7931 -0.225 -0.1039 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.225 -0.1039   -0.6704 -0.225 -0.0796   -0.6461 -0.225 -0.0431 LAYER atl_uleg
+TRI ld_light_gray -0.6461 -0.225 0.0431   -0.7069 -0.225 0.1039   -0.7031 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.225 0.0469   -0.675 -0.225 0.0375   -0.645 -0.225 0.0375   -0.6461 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.225 0.075   -0.7031 -0.225 0.0469   -0.7069 -0.225 0.1039   -0.7125 -0.225 0.105 LAYER atl_uleg
+TRI ld_light_gray -0.7969 -0.225 0.0469   -0.7931 -0.225 0.1039   -0.8539 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.225 0.0469   -0.7875 -0.225 0.075   -0.7875 -0.225 0.105   -0.7931 -0.225 0.1039 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.225 0.0375   -0.825 -0.225 0.0375   -0.7969 -0.225 0.0469   -0.8539 -0.225 0.0431 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.225 -0.0375   -0.855 -0.225 -0.0375   -0.8539 -0.225 -0.0431   -0.7969 -0.225 -0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.8539 -0.225 -0.0431   -0.7931 -0.225 -0.1039   -0.7969 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7931 -0.225 -0.1039   -0.7875 -0.225 -0.105   -0.7875 -0.225 -0.075   -0.7969 -0.225 -0.0469 LAYER atl_uleg
+TRI ld_light_gray -0.7069 -0.225 -0.1039   -0.6461 -0.225 -0.0431   -0.7031 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.225 -0.105   -0.7069 -0.225 -0.1039   -0.7031 -0.225 -0.0469   -0.7125 -0.225 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.225 -0.0375   -0.7031 -0.225 -0.0469   -0.6461 -0.225 -0.0431   -0.645 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.6375 -0.225 0   -0.6375 0.15 0   -0.645 0.15 -0.0375   -0.645 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.225 -0.0375   -0.645 -0.225 -0.0375   -0.645 0.15 -0.0375   -0.675 0.15 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.225 -0.0375   -0.675 0.15 -0.0375   -0.7031 0.15 -0.0469   -0.7031 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.225 -0.0469   -0.7031 0.15 -0.0469   -0.7125 0.15 -0.075   -0.7125 -0.225 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.225 -0.075   -0.7125 0.15 -0.075   -0.7125 0.15 -0.105   -0.7125 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 0.15 -0.105   -0.75 0.15 -0.1125   -0.75 -0.225 -0.1125   -0.7125 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 -0.1125   -0.75 0.15 -0.1125   -0.7875 0.15 -0.105   -0.7875 -0.225 -0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.225 -0.075   -0.7875 -0.225 -0.105   -0.7875 0.15 -0.105   -0.7875 0.15 -0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.225 -0.075   -0.7875 0.15 -0.075   -0.7969 0.15 -0.0469   -0.7969 -0.225 -0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.225 -0.0469   -0.7969 0.15 -0.0469   -0.825 0.15 -0.0375   -0.825 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.225 -0.0375   -0.825 0.15 -0.0375   -0.855 0.15 -0.0375   -0.855 -0.225 -0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.225 -0.0375   -0.855 0.15 -0.0375   -0.8625 0.15 0   -0.8625 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray -0.8625 -0.225 0   -0.8625 0.15 0   -0.855 0.15 0.0375   -0.855 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.855 -0.225 0.0375   -0.855 0.15 0.0375   -0.825 0.15 0.0375   -0.825 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.825 -0.225 0.0375   -0.825 0.15 0.0375   -0.7969 0.15 0.0469   -0.7969 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7969 -0.225 0.0469   -0.7969 0.15 0.0469   -0.7875 0.15 0.075   -0.7875 -0.225 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 -0.225 0.075   -0.7875 0.15 0.075   -0.7875 0.15 0.105   -0.7875 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7875 0.15 0.105   -0.75 0.15 0.1125   -0.75 -0.225 0.1125   -0.7875 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 0.1125   -0.75 0.15 0.1125   -0.7125 0.15 0.105   -0.7125 -0.225 0.105 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.225 0.105   -0.7125 0.15 0.105   -0.7125 0.15 0.075   -0.7125 -0.225 0.075 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 -0.225 0.075   -0.7125 0.15 0.075   -0.7031 0.15 0.0469   -0.7031 -0.225 0.0469 LAYER atl_uleg
+QUAD ld_light_gray -0.7031 -0.225 0.0469   -0.7031 0.15 0.0469   -0.675 0.15 0.0375   -0.675 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 -0.225 0.0375   -0.675 0.15 0.0375   -0.645 0.15 0.0375   -0.645 -0.225 0.0375 LAYER atl_uleg
+QUAD ld_light_gray -0.645 -0.225 0.0375   -0.645 0.15 0.0375   -0.6375 0.15 0   -0.6375 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray -0.375 -0.3 -0   -0.375 -0.225 -0   -0.4035 -0.225 0.1435   -0.4035 -0.3 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.3 -0.1435   -0.4035 -0.225 -0.1435   -0.375 -0.225 -0   -0.375 -0.3 -0 LAYER atl_uleg
+TRI ld_light_gray -0.4035 -0.3 0.1435   -0.4035 -0.3 -0.1435   -0.375 -0.3 -0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.3 0.375   -0.75 -0.225 0.375   -0.8935 -0.225 0.3465   -0.8935 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.3 0.3465   -0.6065 -0.225 0.3465   -0.75 -0.225 0.375   -0.75 -0.3 0.375 LAYER atl_uleg
+TRI ld_light_gray -0.8935 -0.3 0.3465   -0.6065 -0.3 0.3465   -0.75 -0.3 0.375 LAYER atl_uleg
+QUAD ld_light_gray -1.125 -0.3 0   -1.125 -0.225 0   -1.0965 -0.225 -0.1435   -1.0965 -0.3 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.3 0.1435   -1.0965 -0.225 0.1435   -1.125 -0.225 0   -1.125 -0.3 0 LAYER atl_uleg
+TRI ld_light_gray -1.0965 -0.3 -0.1435   -1.0965 -0.3 0.1435   -1.125 -0.3 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.3 -0.375   -0.75 -0.225 -0.375   -0.6065 -0.225 -0.3465   -0.6065 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.3 -0.3465   -0.8935 -0.225 -0.3465   -0.75 -0.225 -0.375   -0.75 -0.3 -0.375 LAYER atl_uleg
+TRI ld_light_gray -0.6065 -0.3 -0.3465   -0.8935 -0.3 -0.3465   -0.75 -0.3 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.3 -0.213   -0.45 -0.3 0.213   -0.45 -0.225 0.213   -0.45 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.3 0.3   -0.963 -0.3 0.3   -0.963 -0.225 0.3   -0.537 -0.225 0.3 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.3 0.213   -1.05 -0.3 -0.213   -1.05 -0.225 -0.213   -1.05 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.3 -0.3   -0.537 -0.3 -0.3   -0.537 -0.225 -0.3   -0.963 -0.225 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.3 -0.3   -0.963 -0.3 -0.3   -0.8934 -0.3 -0.3465   -0.6066 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.3 -0.213   -1.05 -0.3 0.213   -1.0965 -0.3 0.1434   -1.0965 -0.3 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.3 0.3   -0.537 -0.3 0.3   -0.6066 -0.3 0.3465   -0.8934 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.3 0.213   -0.45 -0.3 -0.213   -0.4035 -0.3 -0.1434   -0.4035 -0.3 0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.225 -0.213   -0.4035 -0.225 -0.1434   -0.4035 -0.3 -0.1434   -0.45 -0.3 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.6066 -0.225 -0.3465   -0.537 -0.225 -0.3   -0.537 -0.3 -0.3   -0.6066 -0.3 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.225 -0.1434   -1.05 -0.225 -0.213   -1.05 -0.3 -0.213   -1.0965 -0.3 -0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.963 -0.225 -0.3   -0.8934 -0.225 -0.3465   -0.8934 -0.3 -0.3465   -0.963 -0.3 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.225 0.1434   -0.45 -0.225 0.213   -0.45 -0.3 0.213   -0.4035 -0.3 0.1434 LAYER atl_uleg
+QUAD ld_light_gray -0.537 -0.225 0.3   -0.6066 -0.225 0.3465   -0.6066 -0.3 0.3465   -0.537 -0.3 0.3 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.225 0.213   -1.0965 -0.225 0.1434   -1.0965 -0.3 0.1434   -1.05 -0.3 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.8934 -0.225 0.3465   -0.963 -0.225 0.3   -0.963 -0.3 0.3   -0.8934 -0.3 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 0.075 -0.2772   -0.75 0.075 -0.3   -0.75 0.075 -0.15   -0.8074 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 0.075 -0.2121   -0.8648 0.075 -0.2772   -0.8074 0.075 -0.1386   -0.8561 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 0.075 -0.1148   -0.9621 0.075 -0.2121   -0.8561 0.075 -0.1061   -0.8886 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -1.05 0.075 0   -1.0272 0.075 -0.1148   -0.8886 0.075 -0.0574   -0.9 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 0.075 0.1148   -1.05 0.075 0   -0.9 0.075 0   -0.8886 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 0.075 0.2121   -1.0272 0.075 0.1148   -0.8886 0.075 0.0574   -0.8561 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 0.075 0.2772   -0.9621 0.075 0.2121   -0.8561 0.075 0.1061   -0.8074 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.075 0.3   -0.8648 0.075 0.2772   -0.8074 0.075 0.1386   -0.75 0.075 0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 0.075 0.2772   -0.75 0.075 0.3   -0.75 0.075 0.15   -0.6926 0.075 0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 0.075 0.2121   -0.6352 0.075 0.2772   -0.6926 0.075 0.1386   -0.6439 0.075 0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 0.075 0.1148   -0.5379 0.075 0.2121   -0.6439 0.075 0.1061   -0.6114 0.075 0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.45 0.075 0   -0.4728 0.075 0.1148   -0.6114 0.075 0.0574   -0.6 0.075 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 0.075 -0.1148   -0.45 0.075 0   -0.6 0.075 0   -0.6114 0.075 -0.0574 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 0.075 -0.2121   -0.4728 0.075 -0.1148   -0.6114 0.075 -0.0574   -0.6439 0.075 -0.1061 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 0.075 -0.2772   -0.5379 0.075 -0.2121   -0.6439 0.075 -0.1061   -0.6926 0.075 -0.1386 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.075 -0.3   -0.6352 0.075 -0.2772   -0.6926 0.075 -0.1386   -0.75 0.075 -0.15 LAYER atl_uleg
+QUAD ld_light_gray -0.45 -0.225 0   -0.45 0.075 0   -0.4728 0.075 -0.1148   -0.4728 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.225 -0.1148   -0.4728 0.075 -0.1148   -0.5379 0.075 -0.2121   -0.5379 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.225 -0.2121   -0.5379 0.075 -0.2121   -0.6352 0.075 -0.2772   -0.6352 -0.225 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.225 -0.2772   -0.6352 0.075 -0.2772   -0.75 0.075 -0.3   -0.75 -0.225 -0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 -0.3   -0.75 0.075 -0.3   -0.8648 0.075 -0.2772   -0.8648 -0.225 -0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.225 -0.2772   -0.8648 0.075 -0.2772   -0.9621 0.075 -0.2121   -0.9621 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.225 -0.2121   -0.9621 0.075 -0.2121   -1.0272 0.075 -0.1148   -1.0272 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.225 -0.1148   -1.0272 0.075 -0.1148   -1.05 0.075 0   -1.05 -0.225 0 LAYER atl_uleg
+QUAD ld_light_gray -1.05 -0.225 0   -1.05 0.075 0   -1.0272 0.075 0.1148   -1.0272 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0272 -0.225 0.1148   -1.0272 0.075 0.1148   -0.9621 0.075 0.2121   -0.9621 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.9621 -0.225 0.2121   -0.9621 0.075 0.2121   -0.8648 0.075 0.2772   -0.8648 -0.225 0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.225 0.2772   -0.8648 0.075 0.2772   -0.75 0.075 0.3   -0.75 -0.225 0.3 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 0.3   -0.75 0.075 0.3   -0.6352 0.075 0.2772   -0.6352 -0.225 0.2772 LAYER atl_uleg
+QUAD ld_light_gray -0.6352 -0.225 0.2772   -0.6352 0.075 0.2772   -0.5379 0.075 0.2121   -0.5379 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.5379 -0.225 0.2121   -0.5379 0.075 0.2121   -0.4728 0.075 0.1148   -0.4728 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4728 -0.225 0.1148   -0.4728 0.075 0.1148   -0.45 0.075 0   -0.45 -0.225 0 LAYER atl_uleg
+TRI ld_light_gray -0.45 -0.225 0   -0.4729 -0.225 -0.1148   -0.45 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.4729 -0.225 -0.1148   -0.5379 -0.225 -0.2121   -0.4849 -0.225 -0.2651   -0.45 -0.225 -0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.6353 -0.225 -0.2771   -0.537 -0.225 -0.3   -0.4849 -0.225 -0.2651   -0.5379 -0.225 -0.2121 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.225 -0.3   -0.537 -0.225 -0.3   -0.6353 -0.225 -0.2771 LAYER atl_uleg
+TRI ld_light_gray -1.05 -0.225 0   -1.05 -0.225 -0.213   -1.0271 -0.225 -0.1148 LAYER atl_uleg
+QUAD ld_light_gray -1.0271 -0.225 -0.1148   -1.05 -0.225 -0.213   -1.0151 -0.225 -0.2651   -0.9621 -0.225 -0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.225 -0.2771   -0.9621 -0.225 -0.2121   -1.0151 -0.225 -0.2651   -0.963 -0.225 -0.3 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.225 -0.3   -0.8648 -0.225 -0.2771   -0.963 -0.225 -0.3 LAYER atl_uleg
+TRI ld_light_gray -0.45 -0.225 0   -0.45 -0.225 0.213   -0.4729 -0.225 0.1148 LAYER atl_uleg
+QUAD ld_light_gray -0.4729 -0.225 0.1148   -0.45 -0.225 0.213   -0.4849 -0.225 0.2651   -0.5379 -0.225 0.2121 LAYER atl_uleg
+QUAD ld_light_gray -0.6353 -0.225 0.2771   -0.5379 -0.225 0.2121   -0.4849 -0.225 0.2651   -0.537 -0.225 0.3 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.225 0.3   -0.6353 -0.225 0.2771   -0.537 -0.225 0.3 LAYER atl_uleg
+TRI ld_light_gray -1.05 -0.225 0   -1.0271 -0.225 0.1148   -1.05 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray -1.0271 -0.225 0.1148   -0.9621 -0.225 0.2121   -1.0151 -0.225 0.2651   -1.05 -0.225 0.213 LAYER atl_uleg
+QUAD ld_light_gray -0.8648 -0.225 0.2771   -0.963 -0.225 0.3   -1.0151 -0.225 0.2651   -0.9621 -0.225 0.2121 LAYER atl_uleg
+TRI ld_light_gray -0.75 -0.225 0.3   -0.963 -0.225 0.3   -0.8648 -0.225 0.2771 LAYER atl_uleg
+TRI ld_light_gray -0.7069 0.15 -0.1039   -0.6705 0.15 -0.0795   -0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.75 0.15 -0.1125   -0.7069 0.15 -0.1039   -0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.7931 0.15 -0.1039   -0.75 0.15 -0.1125   -0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.8295 0.15 -0.0795   -0.7931 0.15 -0.1039   -0.75 0.15 -0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.8539 0.15 -0.0431   -0.8295 0.15 -0.0795   -0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.8625 0.15 0   -0.8539 0.15 -0.0431   -0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.8539 0.15 0.0431   -0.8625 0.15 0   -0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.8295 0.15 0.0795   -0.8539 0.15 0.0431   -0.9091 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.7931 0.15 0.1039   -0.8295 0.15 0.0795   -0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.75 0.15 0.1125   -0.7931 0.15 0.1039   -0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.7069 0.15 0.1039   -0.75 0.15 0.1125   -0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.6705 0.15 0.0795   -0.7069 0.15 0.1039   -0.75 0.15 0.1591 LAYER atl_uleg
+TRI ld_light_gray -0.6461 0.15 0.0431   -0.6705 0.15 0.0795   -0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.6375 0.15 0   -0.6461 0.15 0.0431   -0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.6461 0.15 -0.0431   -0.6375 0.15 0   -0.5909 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.6705 0.15 -0.0795   -0.6461 0.15 -0.0431   -0.5909 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 0.15 -0.1435   -0.6065 0.15 -0.3465   -0.75 0.15 -0.375   -0.375 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -0.4848 0.15 -0.2652   -0.6065 0.15 -0.3465   -0.4035 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 0.15 -0.1435   -1.125 0.15 0   -0.75 0.15 -0.375   -0.8935 0.15 -0.3465 LAYER atl_uleg
+TRI ld_light_gray -1.0152 0.15 -0.2652   -1.0965 0.15 -0.1435   -0.8935 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 0.15 0.1435   -0.8935 0.15 0.3465   -0.75 0.15 0.375   -1.125 0.15 0 LAYER atl_uleg
+TRI ld_light_gray -1.0152 0.15 0.2652   -0.8935 0.15 0.3465   -1.0965 0.15 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 0.15 0.1435   -0.375 0.15 0   -0.75 0.15 0.375   -0.6065 0.15 0.3465 LAYER atl_uleg
+TRI ld_light_gray -0.4848 0.15 0.2652   -0.4035 0.15 0.1435   -0.6065 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.15 0.375   -0.75 0.15 0.1591   -0.9091 0.15 0   -1.125 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.15 -0.375   -1.125 0.15 0   -0.9091 0.15 0   -0.75 0.15 -0.1591 LAYER atl_uleg
+QUAD ld_light_gray -0.375 0.15 0   -0.75 0.15 -0.375   -0.75 0.15 -0.1591   -0.5909 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.15 0.375   -0.375 0.15 0   -0.5909 0.15 0   -0.75 0.15 0.1591 LAYER atl_uleg
+QUAD ld_light_gray -0.375 -0.225 0   -0.4035 -0.225 -0.1435   -0.4035 0.15 -0.1435   -0.375 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.225 -0.1435   -0.4848 -0.225 -0.2652   -0.4848 0.15 -0.2652   -0.4035 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -0.4848 -0.225 -0.2652   -0.6065 -0.225 -0.3465   -0.6065 0.15 -0.3465   -0.4848 0.15 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.225 -0.3465   -0.75 -0.225 -0.375   -0.75 0.15 -0.375   -0.6065 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 -0.375   -0.8935 -0.225 -0.3465   -0.8935 0.15 -0.3465   -0.75 0.15 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.225 -0.3465   -1.0152 -0.225 -0.2652   -1.0152 0.15 -0.2652   -0.8935 0.15 -0.3465 LAYER atl_uleg
+QUAD ld_light_gray -1.0152 -0.225 -0.2652   -1.0965 -0.225 -0.1435   -1.0965 0.15 -0.1435   -1.0152 0.15 -0.2652 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.225 -0.1435   -1.125 -0.225 0   -1.125 0.15 0   -1.0965 0.15 -0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.125 -0.225 0   -1.0965 -0.225 0.1435   -1.0965 0.15 0.1435   -1.125 0.15 0 LAYER atl_uleg
+QUAD ld_light_gray -1.0965 -0.225 0.1435   -1.0152 -0.225 0.2652   -1.0152 0.15 0.2652   -1.0965 0.15 0.1435 LAYER atl_uleg
+QUAD ld_light_gray -1.0152 -0.225 0.2652   -0.8935 -0.225 0.3465   -0.8935 0.15 0.3465   -1.0152 0.15 0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.8935 -0.225 0.3465   -0.75 -0.225 0.375   -0.75 0.15 0.375   -0.8935 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.75 -0.225 0.375   -0.6065 -0.225 0.3465   -0.6065 0.15 0.3465   -0.75 0.15 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.6065 -0.225 0.3465   -0.4848 -0.225 0.2652   -0.4848 0.15 0.2652   -0.6065 0.15 0.3465 LAYER atl_uleg
+QUAD ld_light_gray -0.4848 -0.225 0.2652   -0.4035 -0.225 0.1435   -0.4035 0.15 0.1435   -0.4848 0.15 0.2652 LAYER atl_uleg
+QUAD ld_light_gray -0.4035 -0.225 0.1435   -0.375 -0.225 0   -0.375 0.15 0   -0.4035 0.15 0.1435 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 -0.375   0.675 0.15 -0.45   0.675 0.15 -0.675   0.75 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 -0.75   0.675 0.15 -0.675   0.075 0.15 -0.675   0 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 -0.75   0.075 0.15 -0.675   0.075 0.15 -0.075   0 0.15 0 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 0   0.075 0.15 -0.075   0.3 0.15 -0.075   0.375 0.15 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.15 0   0.3 0.15 -0.075   0.3 0.15 -0.45   0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.15 -0.375   0.3 0.15 -0.45   0.675 0.15 -0.45   0.75 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 0.525 -0.45   0.3 0.525 -0.075   0.075 0.525 -0.075   0.075 0.525 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 0.525 -0.45   0.3 0.525 -0.45   0.075 0.525 -0.675   0.675 0.525 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.6 0   0.375 0.6 -0.375   0 0.6 -0.75   0 0.6 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.6 -0.75   0 0.6 -0.75   0.375 0.6 -0.375   0.75 0.6 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.15 0   0.375 0.6 0   0 0.6 0   0 0.15 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.15 0   0.375 0.15 -0.375   0.375 0.6 -0.375   0.375 0.6 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 -0.375   0.75 0.15 -0.75   0.75 0.6 -0.75   0.75 0.6 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.2803 0.1594 -0.4962   0.2538 0.1594 -0.4697   0.2538 0.525 -0.4697   0.2803 0.525 -0.4962 LAYER atl_uleg
+QUAD ld_dark_gray 0.2538 0.1594 -0.4697   0.3 0.1594 -0.4235   0.3 0.525 -0.4235   0.2538 0.525 -0.4697 LAYER atl_uleg
+QUAD ld_dark_gray 0.2803 0.525 -0.4962   0.3265 0.525 -0.45   0.3265 0.1594 -0.45   0.2803 0.1594 -0.4962 LAYER atl_uleg
+TRI ld_dark_gray 0.2538 0.1594 -0.4697   0.2803 0.1594 -0.4962   0.3 0.1594 -0.45 LAYER atl_uleg
+TRI ld_dark_gray 0.2538 0.1594 -0.4697   0.3 0.1594 -0.45   0.3 0.1594 -0.4235 LAYER atl_uleg
+TRI ld_dark_gray 0.2803 0.1594 -0.4962   0.3265 0.1594 -0.45   0.3 0.1594 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 -0.75   0 0.6 -0.75   0.75 0.6 -0.75   0.75 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 0.15 -0.45   0.3 0.15 -0.45   0.3 0.525 -0.45   0.675 0.525 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.675 0.15 -0.45   0.675 0.525 -0.45   0.675 0.525 -0.675   0.675 0.15 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 0.15 -0.075   0.075 0.15 -0.075   0.075 0.525 -0.075   0.3 0.525 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray 0.3 0.15 -0.075   0.3 0.525 -0.075   0.3 0.525 -0.45   0.3 0.15 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0.075 0.15 -0.675   0.675 0.15 -0.675   0.675 0.525 -0.675   0.075 0.525 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.075 0.15 -0.675   0.075 0.525 -0.675   0.075 0.525 -0.075   0.075 0.15 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.15 0   -0.3 0.15 -0.075   -0.075 0.15 -0.075   0 0.15 0 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 0   -0.075 0.15 -0.075   -0.075 0.15 -0.675   0 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 -0.75   -0.075 0.15 -0.675   -0.675 0.15 -0.675   -0.75 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 -0.75   -0.675 0.15 -0.675   -0.675 0.15 -0.45   -0.75 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 -0.375   -0.675 0.15 -0.45   -0.3 0.15 -0.45   -0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.15 -0.375   -0.3 0.15 -0.45   -0.3 0.15 -0.075   -0.375 0.15 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 0.525 -0.45   -0.675 0.525 -0.45   -0.675 0.525 -0.675   -0.075 0.525 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 0.525 -0.075   -0.3 0.525 -0.45   -0.075 0.525 -0.675   -0.075 0.525 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.6 -0.375   -0.375 0.6 -0.375   0 0.6 -0.75   -0.75 0.6 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.6 0   0 0.6 -0.75   -0.375 0.6 -0.375   -0.375 0.6 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 -0.375   -0.75 0.6 -0.375   -0.75 0.6 -0.75   -0.75 0.15 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.15 0   -0.375 0.6 0   -0.375 0.6 -0.375   -0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.15 0   0 0.15 0   0 0.6 0   -0.375 0.6 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.2538 0.1594 -0.4697   -0.2803 0.1594 -0.4962   -0.2803 0.525 -0.4962   -0.2538 0.525 -0.4697 LAYER atl_uleg
+QUAD ld_dark_gray -0.2803 0.1594 -0.4962   -0.3265 0.1594 -0.45   -0.3265 0.525 -0.45   -0.2803 0.525 -0.4962 LAYER atl_uleg
+QUAD ld_dark_gray -0.2538 0.525 -0.4697   -0.3 0.525 -0.4235   -0.3 0.1594 -0.4235   -0.2538 0.1594 -0.4697 LAYER atl_uleg
+TRI ld_dark_gray -0.2803 0.1594 -0.4962   -0.2538 0.1594 -0.4697   -0.3 0.1594 -0.45 LAYER atl_uleg
+TRI ld_dark_gray -0.2803 0.1594 -0.4962   -0.3 0.1594 -0.45   -0.3265 0.1594 -0.45 LAYER atl_uleg
+TRI ld_dark_gray -0.2538 0.1594 -0.4697   -0.3 0.1594 -0.4235   -0.3 0.1594 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray 0 0.15 -0.75   -0.75 0.15 -0.75   -0.75 0.6 -0.75   0 0.6 -0.75 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 0.15 -0.075   -0.3 0.15 -0.45   -0.3 0.525 -0.45   -0.3 0.525 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.3 0.15 -0.075   -0.3 0.525 -0.075   -0.075 0.525 -0.075   -0.075 0.15 -0.075 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 0.15 -0.45   -0.675 0.15 -0.675   -0.675 0.525 -0.675   -0.675 0.525 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.675 0.15 -0.45   -0.675 0.525 -0.45   -0.3 0.525 -0.45   -0.3 0.15 -0.45 LAYER atl_uleg
+QUAD ld_dark_gray -0.075 0.15 -0.675   -0.075 0.15 -0.075   -0.075 0.525 -0.075   -0.075 0.525 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray -0.075 0.15 -0.675   -0.075 0.525 -0.675   -0.675 0.525 -0.675   -0.675 0.15 -0.675 LAYER atl_uleg
+QUAD ld_dark_gray 0.7069 0.375 -0.1039   0.75 0.375 -0.1125   0.75 0.525 -0.1125   0.7069 0.525 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.6705 0.375 -0.0795   0.7069 0.375 -0.1039   0.7069 0.525 -0.1039   0.6705 0.525 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.6461 0.375 -0.0431   0.6705 0.375 -0.0795   0.6705 0.525 -0.0795   0.6461 0.525 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.6375 0.375 0   0.6461 0.375 -0.0431   0.6461 0.525 -0.0431   0.6375 0.525 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.6461 0.375 0.0431   0.6375 0.375 0   0.6375 0.525 0   0.6461 0.525 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.6705 0.375 0.0795   0.6461 0.375 0.0431   0.6461 0.525 0.0431   0.6705 0.525 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.7069 0.375 0.1039   0.6705 0.375 0.0795   0.6705 0.525 0.0795   0.7069 0.525 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.375 0.1125   0.7069 0.375 0.1039   0.7069 0.525 0.1039   0.75 0.525 0.1125 LAYER atl_uleg
+QUAD ld_dark_gray 0.7931 0.375 -0.1039   0.7931 0.4125 -0.1039   0.75 0.4125 -0.1125   0.75 0.375 -0.1125 LAYER atl_uleg
+QUAD ld_dark_gray 0.8295 0.375 -0.0795   0.8295 0.4125 -0.0795   0.7931 0.4125 -0.1039   0.7931 0.375 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.8539 0.375 -0.0431   0.8539 0.4125 -0.0431   0.8295 0.4125 -0.0795   0.8295 0.375 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.8625 0.375 0   0.8625 0.4125 0   0.8539 0.4125 -0.0431   0.8539 0.375 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.8539 0.375 0.0431   0.8539 0.4125 0.0431   0.8625 0.4125 0   0.8625 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.8295 0.375 0.0795   0.8295 0.4125 0.0795   0.8539 0.4125 0.0431   0.8539 0.375 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.7931 0.375 0.1039   0.7931 0.4125 0.1039   0.8295 0.4125 0.0795   0.8295 0.375 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.375 0.1125   0.75 0.4125 0.1125   0.7931 0.4125 0.1039   0.7931 0.375 0.1039 LAYER atl_uleg
+TRI ld_dark_gray 0.8539 0.4211 -0.0431   0.8539 0.4125 -0.0431   0.8625 0.4125 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.8539 0.4211 -0.0431   0.8295 0.4455 -0.0795   0.8295 0.4125 -0.0795   0.8539 0.4125 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.8295 0.4455 -0.0795   0.7931 0.4819 -0.1039   0.7931 0.4125 -0.1039   0.8295 0.4125 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.7931 0.4819 -0.1039   0.75 0.525 -0.1125   0.75 0.4125 -0.1125   0.7931 0.4125 -0.1039 LAYER atl_uleg
+TRI ld_dark_gray 0.8539 0.4211 0.0431   0.8625 0.4125 0   0.8539 0.4125 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray 0.8539 0.4211 0.0431   0.8539 0.4125 0.0431   0.8295 0.4125 0.0795   0.8295 0.4455 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.8295 0.4455 0.0795   0.8295 0.4125 0.0795   0.7931 0.4125 0.1039   0.7931 0.4819 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.7931 0.4819 0.1039   0.7931 0.4125 0.1039   0.75 0.4125 0.1125   0.75 0.525 0.1125 LAYER atl_uleg
+QUAD ld_dark_gray 0.6926 0.375 -0.1386   0.6926 0.525 -0.1386   0.75 0.525 -0.15   0.75 0.375 -0.15 LAYER atl_uleg
+QUAD ld_dark_gray 0.6439 0.375 -0.1061   0.6439 0.525 -0.1061   0.6926 0.525 -0.1386   0.6926 0.375 -0.1386 LAYER atl_uleg
+QUAD ld_dark_gray 0.6114 0.375 -0.0574   0.6114 0.525 -0.0574   0.6439 0.525 -0.1061   0.6439 0.375 -0.1061 LAYER atl_uleg
+QUAD ld_dark_gray 0.6 0.375 0   0.6 0.525 0   0.6114 0.525 -0.0574   0.6114 0.375 -0.0574 LAYER atl_uleg
+QUAD ld_dark_gray 0.6114 0.375 0.0574   0.6114 0.525 0.0574   0.6 0.525 0   0.6 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.6439 0.375 0.1061   0.6439 0.525 0.1061   0.6114 0.525 0.0574   0.6114 0.375 0.0574 LAYER atl_uleg
+QUAD ld_dark_gray 0.6926 0.375 0.1386   0.6926 0.525 0.1386   0.6439 0.525 0.1061   0.6439 0.375 0.1061 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.375 0.15   0.75 0.525 0.15   0.6926 0.525 0.1386   0.6926 0.375 0.1386 LAYER atl_uleg
+TRI ld_dark_gray 0.8886 0.3864 -0.0574   0.9 0.375 0   0.8886 0.375 -0.0574 LAYER atl_uleg
+QUAD ld_dark_gray 0.8886 0.3864 -0.0574   0.8886 0.375 -0.0574   0.8561 0.375 -0.1061   0.8561 0.4189 -0.1061 LAYER atl_uleg
+QUAD ld_dark_gray 0.8561 0.4189 -0.1061   0.8561 0.375 -0.1061   0.8074 0.375 -0.1386   0.8074 0.4676 -0.1386 LAYER atl_uleg
+QUAD ld_dark_gray 0.8074 0.4676 -0.1386   0.8074 0.375 -0.1386   0.75 0.375 -0.15   0.75 0.525 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8886 0.3864 0.0574   0.8886 0.375 0.0574   0.9 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray 0.8886 0.3864 0.0574   0.8561 0.4189 0.1061   0.8561 0.375 0.1061   0.8886 0.375 0.0574 LAYER atl_uleg
+QUAD ld_dark_gray 0.8561 0.4189 0.1061   0.8074 0.4676 0.1386   0.8074 0.375 0.1386   0.8561 0.375 0.1061 LAYER atl_uleg
+QUAD ld_dark_gray 0.8074 0.4676 0.1386   0.75 0.525 0.15   0.75 0.375 0.15   0.8074 0.375 0.1386 LAYER atl_uleg
+QUAD ld_dark_gray 0.7069 0.525 -0.1039   0.75 0.525 -0.1125   0.75 0.525 0.1125   0.7069 0.525 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.6705 0.525 -0.0795   0.7069 0.525 -0.1039   0.7069 0.525 0.1039   0.6705 0.525 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray 0.6461 0.525 -0.0431   0.6705 0.525 -0.0795   0.6705 0.525 0.0795   0.6461 0.525 0.0431 LAYER atl_uleg
+TRI ld_dark_gray 0.6375 0.525 0   0.6461 0.525 -0.0431   0.6461 0.525 0.0431 LAYER atl_uleg
+TRI ld_dark_gray 0.6926 0.525 -0.1386   0.6 0.525 -0.15   0.75 0.525 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.6439 0.525 -0.1061   0.6 0.525 -0.15   0.6926 0.525 -0.1386 LAYER atl_uleg
+TRI ld_dark_gray 0.6114 0.525 -0.0574   0.6 0.525 -0.15   0.6439 0.525 -0.1061 LAYER atl_uleg
+TRI ld_dark_gray 0.6 0.525 0   0.6 0.525 -0.15   0.6114 0.525 -0.0574 LAYER atl_uleg
+TRI ld_dark_gray 0.6114 0.525 0.0574   0.6 0.525 0.15   0.6 0.525 0 LAYER atl_uleg
+TRI ld_dark_gray 0.6439 0.525 0.1061   0.6 0.525 0.15   0.6114 0.525 0.0574 LAYER atl_uleg
+TRI ld_dark_gray 0.6926 0.525 0.1386   0.6 0.525 0.15   0.6439 0.525 0.1061 LAYER atl_uleg
+TRI ld_dark_gray 0.75 0.525 0.15   0.6 0.525 0.15   0.6926 0.525 0.1386 LAYER atl_uleg
+QUAD ld_dark_gray 0.7931 0.4819 -0.1039   0.7931 0.4819 0.1039   0.75 0.525 0.1125   0.75 0.525 -0.1125 LAYER atl_uleg
+QUAD ld_dark_gray 0.8295 0.4455 -0.0795   0.8295 0.4455 0.0795   0.7931 0.4819 0.1039   0.7931 0.4819 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray 0.8539 0.4211 -0.0431   0.8539 0.4211 0.0431   0.8295 0.4455 0.0795   0.8295 0.4455 -0.0795 LAYER atl_uleg
+TRI ld_dark_gray 0.8625 0.4125 0   0.8539 0.4211 0.0431   0.8539 0.4211 -0.0431 LAYER atl_uleg
+TRI ld_dark_gray 0.8074 0.4676 -0.1386   0.75 0.525 -0.15   0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8561 0.4189 -0.1061   0.8074 0.4676 -0.1386   0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8886 0.3864 -0.0574   0.8561 0.4189 -0.1061   0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.9 0.375 0   0.8886 0.3864 -0.0574   0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8886 0.3864 0.0574   0.9 0.375 0   0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8561 0.4189 0.1061   0.8886 0.3864 0.0574   0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.8074 0.4676 0.1386   0.8561 0.4189 0.1061   0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray 0.75 0.525 0.15   0.8074 0.4676 0.1386   0.9 0.375 0.15 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.525 0.3   0.45 0.15 0.3   0.45 0.15 -0.3   0.45 0.525 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.525 -0.3   0.45 0.15 -0.3   0.75 0.15 -0.3   0.75 0.525 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.15 0.3   0.45 0.525 0.3   0.75 0.525 0.3   0.75 0.15 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.6 0.525 0.15   0.75 0.525 0.15   0.75 0.525 0.3   0.45 0.525 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.525 -0.15   0.6 0.525 -0.15   0.45 0.525 -0.3   0.75 0.525 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.525 -0.3   0.6 0.525 -0.15   0.6 0.525 0   0.45 0.525 0.3 LAYER atl_uleg
+TRI ld_dark_gray 0.6 0.525 0.15   0.45 0.525 0.3   0.6 0.525 0 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 0.15 -0.3   1.05 0.15 0.3   1.05 0.225 0.3   1.05 0.225 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.9 0.375 -0.15   0.75 0.525 -0.15   0.75 0.525 -0.3   1.05 0.225 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.9 0.375 0   0.9 0.375 -0.15   1.05 0.225 -0.3   1.05 0.225 0.3 LAYER atl_uleg
+TRI ld_dark_gray 0.9 0.375 0   1.05 0.225 0.3   0.9 0.375 0.15 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 0.225 0.3   0.75 0.525 0.3   0.75 0.525 0.15   0.9 0.375 0.15 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.525 -0.3   0.75 0.15 -0.3   1.05 0.15 -0.3   1.05 0.225 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray 1.05 0.15 0.3   0.75 0.15 0.3   0.75 0.525 0.3   1.05 0.225 0.3 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.6 -0.375   0.375 0.6 0.375   0.75 0.6 0.375   0.75 0.6 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.6 0.375   0.375 0.15 0.375   0.75 0.15 0.375   0.75 0.6 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.375 0.6 -0.375   0.375 0.15 -0.375   0.375 0.15 0.375   0.375 0.6 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 0.15 0.375   1.125 0.15 -0.375   1.125 0.225 -0.375   1.125 0.225 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 -0.375   0.75 0.6 -0.375   1.125 0.225 -0.375   1.125 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 0.225 0.375   0.75 0.6 0.375   0.75 0.15 0.375   1.125 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 0.15 0.375   1.05 0.15 0.3   1.05 0.15 -0.3   1.125 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 0.15 -0.375   1.05 0.15 -0.3   0.75 0.15 -0.3   0.75 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 -0.375   0.75 0.15 -0.3   0.45 0.15 -0.3   0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.75 0.15 0.375   0.75 0.15 0.3   1.05 0.15 0.3   1.125 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.15 0.3   0.75 0.15 0.3   0.75 0.15 0.375   0.375 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray 0.45 0.15 -0.3   0.45 0.15 0.3   0.375 0.15 0.375   0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray 1.125 0.225 -0.375   0.75 0.6 -0.375   0.75 0.6 0.375   1.125 0.225 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.7069 0.375 0.1039   -0.75 0.375 0.1125   -0.75 0.525 0.1125   -0.7069 0.525 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.6705 0.375 0.0795   -0.7069 0.375 0.1039   -0.7069 0.525 0.1039   -0.6705 0.525 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.6461 0.375 0.0431   -0.6705 0.375 0.0795   -0.6705 0.525 0.0795   -0.6461 0.525 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.6375 0.375 0   -0.6461 0.375 0.0431   -0.6461 0.525 0.0431   -0.6375 0.525 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.6461 0.375 -0.0431   -0.6375 0.375 0   -0.6375 0.525 0   -0.6461 0.525 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.6705 0.375 -0.0795   -0.6461 0.375 -0.0431   -0.6461 0.525 -0.0431   -0.6705 0.525 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.7069 0.375 -0.1039   -0.6705 0.375 -0.0795   -0.6705 0.525 -0.0795   -0.7069 0.525 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.375 -0.1125   -0.7069 0.375 -0.1039   -0.7069 0.525 -0.1039   -0.75 0.525 -0.1125 LAYER atl_uleg
+QUAD ld_dark_gray -0.7931 0.375 0.1039   -0.7931 0.4125 0.1039   -0.75 0.4125 0.1125   -0.75 0.375 0.1125 LAYER atl_uleg
+QUAD ld_dark_gray -0.8295 0.375 0.0795   -0.8295 0.4125 0.0795   -0.7931 0.4125 0.1039   -0.7931 0.375 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.8539 0.375 0.0431   -0.8539 0.4125 0.0431   -0.8295 0.4125 0.0795   -0.8295 0.375 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.8625 0.375 0   -0.8625 0.4125 0   -0.8539 0.4125 0.0431   -0.8539 0.375 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.8539 0.375 -0.0431   -0.8539 0.4125 -0.0431   -0.8625 0.4125 0   -0.8625 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.8295 0.375 -0.0795   -0.8295 0.4125 -0.0795   -0.8539 0.4125 -0.0431   -0.8539 0.375 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.7931 0.375 -0.1039   -0.7931 0.4125 -0.1039   -0.8295 0.4125 -0.0795   -0.8295 0.375 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.375 -0.1125   -0.75 0.4125 -0.1125   -0.7931 0.4125 -0.1039   -0.7931 0.375 -0.1039 LAYER atl_uleg
+TRI ld_dark_gray -0.8539 0.4211 0.0431   -0.8539 0.4125 0.0431   -0.8625 0.4125 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.8539 0.4211 0.0431   -0.8295 0.4455 0.0795   -0.8295 0.4125 0.0795   -0.8539 0.4125 0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.8295 0.4455 0.0795   -0.7931 0.4819 0.1039   -0.7931 0.4125 0.1039   -0.8295 0.4125 0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.7931 0.4819 0.1039   -0.75 0.525 0.1125   -0.75 0.4125 0.1125   -0.7931 0.4125 0.1039 LAYER atl_uleg
+TRI ld_dark_gray -0.8539 0.4211 -0.0431   -0.8625 0.4125 0   -0.8539 0.4125 -0.0431 LAYER atl_uleg
+QUAD ld_dark_gray -0.8539 0.4211 -0.0431   -0.8539 0.4125 -0.0431   -0.8295 0.4125 -0.0795   -0.8295 0.4455 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.8295 0.4455 -0.0795   -0.8295 0.4125 -0.0795   -0.7931 0.4125 -0.1039   -0.7931 0.4819 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.7931 0.4819 -0.1039   -0.7931 0.4125 -0.1039   -0.75 0.4125 -0.1125   -0.75 0.525 -0.1125 LAYER atl_uleg
+QUAD ld_dark_gray -0.6926 0.375 0.1386   -0.6926 0.525 0.1386   -0.75 0.525 0.15   -0.75 0.375 0.15 LAYER atl_uleg
+QUAD ld_dark_gray -0.6439 0.375 0.1061   -0.6439 0.525 0.1061   -0.6926 0.525 0.1386   -0.6926 0.375 0.1386 LAYER atl_uleg
+QUAD ld_dark_gray -0.6114 0.375 0.0574   -0.6114 0.525 0.0574   -0.6439 0.525 0.1061   -0.6439 0.375 0.1061 LAYER atl_uleg
+QUAD ld_dark_gray -0.6 0.375 0   -0.6 0.525 0   -0.6114 0.525 0.0574   -0.6114 0.375 0.0574 LAYER atl_uleg
+QUAD ld_dark_gray -0.6114 0.375 -0.0574   -0.6114 0.525 -0.0574   -0.6 0.525 0   -0.6 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.6439 0.375 -0.1061   -0.6439 0.525 -0.1061   -0.6114 0.525 -0.0574   -0.6114 0.375 -0.0574 LAYER atl_uleg
+QUAD ld_dark_gray -0.6926 0.375 -0.1386   -0.6926 0.525 -0.1386   -0.6439 0.525 -0.1061   -0.6439 0.375 -0.1061 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.375 -0.15   -0.75 0.525 -0.15   -0.6926 0.525 -0.1386   -0.6926 0.375 -0.1386 LAYER atl_uleg
+TRI ld_dark_gray -0.8886 0.3864 0.0574   -0.9 0.375 0   -0.8886 0.375 0.0574 LAYER atl_uleg
+QUAD ld_dark_gray -0.8886 0.3864 0.0574   -0.8886 0.375 0.0574   -0.8561 0.375 0.1061   -0.8561 0.4189 0.1061 LAYER atl_uleg
+QUAD ld_dark_gray -0.8561 0.4189 0.1061   -0.8561 0.375 0.1061   -0.8074 0.375 0.1386   -0.8074 0.4676 0.1386 LAYER atl_uleg
+QUAD ld_dark_gray -0.8074 0.4676 0.1386   -0.8074 0.375 0.1386   -0.75 0.375 0.15   -0.75 0.525 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8886 0.3864 -0.0574   -0.8886 0.375 -0.0574   -0.9 0.375 0 LAYER atl_uleg
+QUAD ld_dark_gray -0.8886 0.3864 -0.0574   -0.8561 0.4189 -0.1061   -0.8561 0.375 -0.1061   -0.8886 0.375 -0.0574 LAYER atl_uleg
+QUAD ld_dark_gray -0.8561 0.4189 -0.1061   -0.8074 0.4676 -0.1386   -0.8074 0.375 -0.1386   -0.8561 0.375 -0.1061 LAYER atl_uleg
+QUAD ld_dark_gray -0.8074 0.4676 -0.1386   -0.75 0.525 -0.15   -0.75 0.375 -0.15   -0.8074 0.375 -0.1386 LAYER atl_uleg
+QUAD ld_dark_gray -0.7069 0.525 0.1039   -0.75 0.525 0.1125   -0.75 0.525 -0.1125   -0.7069 0.525 -0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.6705 0.525 0.0795   -0.7069 0.525 0.1039   -0.7069 0.525 -0.1039   -0.6705 0.525 -0.0795 LAYER atl_uleg
+QUAD ld_dark_gray -0.6461 0.525 0.0431   -0.6705 0.525 0.0795   -0.6705 0.525 -0.0795   -0.6461 0.525 -0.0431 LAYER atl_uleg
+TRI ld_dark_gray -0.6375 0.525 0   -0.6461 0.525 0.0431   -0.6461 0.525 -0.0431 LAYER atl_uleg
+TRI ld_dark_gray -0.6926 0.525 0.1386   -0.6 0.525 0.15   -0.75 0.525 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.6439 0.525 0.1061   -0.6 0.525 0.15   -0.6926 0.525 0.1386 LAYER atl_uleg
+TRI ld_dark_gray -0.6114 0.525 0.0574   -0.6 0.525 0.15   -0.6439 0.525 0.1061 LAYER atl_uleg
+TRI ld_dark_gray -0.6 0.525 0   -0.6 0.525 0.15   -0.6114 0.525 0.0574 LAYER atl_uleg
+TRI ld_dark_gray -0.6114 0.525 -0.0574   -0.6 0.525 -0.15   -0.6 0.525 0 LAYER atl_uleg
+TRI ld_dark_gray -0.6439 0.525 -0.1061   -0.6 0.525 -0.15   -0.6114 0.525 -0.0574 LAYER atl_uleg
+TRI ld_dark_gray -0.6926 0.525 -0.1386   -0.6 0.525 -0.15   -0.6439 0.525 -0.1061 LAYER atl_uleg
+TRI ld_dark_gray -0.75 0.525 -0.15   -0.6 0.525 -0.15   -0.6926 0.525 -0.1386 LAYER atl_uleg
+QUAD ld_dark_gray -0.7931 0.4819 0.1039   -0.7931 0.4819 -0.1039   -0.75 0.525 -0.1125   -0.75 0.525 0.1125 LAYER atl_uleg
+QUAD ld_dark_gray -0.8295 0.4455 0.0795   -0.8295 0.4455 -0.0795   -0.7931 0.4819 -0.1039   -0.7931 0.4819 0.1039 LAYER atl_uleg
+QUAD ld_dark_gray -0.8539 0.4211 0.0431   -0.8539 0.4211 -0.0431   -0.8295 0.4455 -0.0795   -0.8295 0.4455 0.0795 LAYER atl_uleg
+TRI ld_dark_gray -0.8625 0.4125 0   -0.8539 0.4211 -0.0431   -0.8539 0.4211 0.0431 LAYER atl_uleg
+TRI ld_dark_gray -0.8074 0.4676 0.1386   -0.75 0.525 0.15   -0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8561 0.4189 0.1061   -0.8074 0.4676 0.1386   -0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8886 0.3864 0.0574   -0.8561 0.4189 0.1061   -0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.9 0.375 0   -0.8886 0.3864 0.0574   -0.9 0.375 0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8886 0.3864 -0.0574   -0.9 0.375 0   -0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8561 0.4189 -0.1061   -0.8886 0.3864 -0.0574   -0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.8074 0.4676 -0.1386   -0.8561 0.4189 -0.1061   -0.9 0.375 -0.15 LAYER atl_uleg
+TRI ld_dark_gray -0.75 0.525 -0.15   -0.8074 0.4676 -0.1386   -0.9 0.375 -0.15 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.525 -0.3   -0.45 0.15 -0.3   -0.45 0.15 0.3   -0.45 0.525 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.525 0.3   -0.45 0.15 0.3   -0.75 0.15 0.3   -0.75 0.525 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.15 -0.3   -0.45 0.525 -0.3   -0.75 0.525 -0.3   -0.75 0.15 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.6 0.525 -0.15   -0.75 0.525 -0.15   -0.75 0.525 -0.3   -0.45 0.525 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.525 0.15   -0.6 0.525 0.15   -0.45 0.525 0.3   -0.75 0.525 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.525 0.3   -0.6 0.525 0.15   -0.6 0.525 0   -0.45 0.525 -0.3 LAYER atl_uleg
+TRI ld_dark_gray -0.6 0.525 -0.15   -0.45 0.525 -0.3   -0.6 0.525 0 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 0.15 0.3   -1.05 0.15 -0.3   -1.05 0.225 -0.3   -1.05 0.225 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.9 0.375 0.15   -0.75 0.525 0.15   -0.75 0.525 0.3   -1.05 0.225 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.9 0.375 0   -0.9 0.375 0.15   -1.05 0.225 0.3   -1.05 0.225 -0.3 LAYER atl_uleg
+TRI ld_dark_gray -0.9 0.375 0   -1.05 0.225 -0.3   -0.9 0.375 -0.15 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 0.225 -0.3   -0.75 0.525 -0.3   -0.75 0.525 -0.15   -0.9 0.375 -0.15 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.525 0.3   -0.75 0.15 0.3   -1.05 0.15 0.3   -1.05 0.225 0.3 LAYER atl_uleg
+QUAD ld_dark_gray -1.05 0.15 -0.3   -0.75 0.15 -0.3   -0.75 0.525 -0.3   -1.05 0.225 -0.3 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.6 0.375   -0.375 0.6 -0.375   -0.75 0.6 -0.375   -0.75 0.6 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.6 0.375   -0.75 0.15 0.375   -0.375 0.15 0.375   -0.375 0.6 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.375 0.6 0.375   -0.375 0.15 0.375   -0.375 0.15 -0.375   -0.375 0.6 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 0.15 -0.375   -1.125 0.15 0.375   -1.125 0.225 0.375   -1.125 0.225 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 0.375   -0.75 0.6 0.375   -1.125 0.225 0.375   -1.125 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 0.225 -0.375   -0.75 0.6 -0.375   -0.75 0.15 -0.375   -1.125 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 0.15 -0.375   -1.05 0.15 -0.3   -1.05 0.15 0.3   -1.125 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 0.15 0.375   -1.05 0.15 0.3   -0.75 0.15 0.3   -0.75 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 0.375   -0.75 0.15 0.3   -0.45 0.15 0.3   -0.375 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.75 0.15 -0.375   -0.75 0.15 -0.3   -1.05 0.15 -0.3   -1.125 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.15 -0.3   -0.75 0.15 -0.3   -0.75 0.15 -0.375   -0.375 0.15 -0.375 LAYER atl_uleg
+QUAD ld_dark_gray -0.45 0.15 0.3   -0.45 0.15 -0.3   -0.375 0.15 -0.375   -0.375 0.15 0.375 LAYER atl_uleg
+QUAD ld_dark_gray -1.125 0.225 0.375   -0.75 0.6 0.375   -0.75 0.6 -0.375   -1.125 0.225 -0.375 LAYER atl_uleg
+TRI ld_blue -0.0574 -0.0913 0.8886   -0.0574 -0.1313 0.8886   0 -0.1313 0.9 LAYER atl_uleg
+QUAD ld_blue -0.0574 -0.0913 0.8886   -0.1061 0.0225 0.8561   -0.1061 -0.1313 0.8561   -0.0574 -0.1313 0.8886 LAYER atl_uleg
+QUAD ld_blue -0.1061 0.0225 0.8561   -0.1386 0.1928 0.8074   -0.1386 -0.1313 0.8074   -0.1061 -0.1313 0.8561 LAYER atl_uleg
+QUAD ld_blue -0.1386 0.1928 0.8074   -0.15 0.3938 0.75   -0.15 -0.1313 0.75   -0.1386 -0.1313 0.8074 LAYER atl_uleg
+TRI ld_blue 0.0574 -0.0913 0.8886   0 -0.1313 0.9   0.0574 -0.1313 0.8886 LAYER atl_uleg
+QUAD ld_blue 0.0574 -0.0913 0.8886   0.0574 -0.1313 0.8886   0.1061 -0.1313 0.8561   0.1061 0.0225 0.8561 LAYER atl_uleg
+QUAD ld_blue 0.1061 0.0225 0.8561   0.1061 -0.1313 0.8561   0.1386 -0.1313 0.8074   0.1386 0.1928 0.8074 LAYER atl_uleg
+QUAD ld_blue 0.1386 0.1928 0.8074   0.1386 -0.1313 0.8074   0.15 -0.1313 0.75   0.15 0.3938 0.75 LAYER atl_uleg
+TRI ld_blue -0.0431 0.03 0.8539   0 0 0.8625   -0.0431 0 0.8539 LAYER atl_uleg
+QUAD ld_blue -0.0431 0.03 0.8539   -0.0431 0 0.8539   -0.0795 0 0.8295   -0.0795 0.1153 0.8295 LAYER atl_uleg
+QUAD ld_blue -0.0795 0.1153 0.8295   -0.0795 0 0.8295   -0.1039 0 0.7931   -0.1039 0.2431 0.7931 LAYER atl_uleg
+QUAD ld_blue -0.1039 0.2431 0.7931   -0.1039 0 0.7931   -0.1125 0 0.75   -0.1125 0.3938 0.75 LAYER atl_uleg
+TRI ld_blue 0.0431 0.03 0.8539   0.0431 0 0.8539   0 0 0.8625 LAYER atl_uleg
+QUAD ld_blue 0.0431 0.03 0.8539   0.0795 0.1153 0.8295   0.0795 0 0.8295   0.0431 0 0.8539 LAYER atl_uleg
+QUAD ld_blue 0.0795 0.1153 0.8295   0.1039 0.2431 0.7931   0.1039 0 0.7931   0.0795 0 0.8295 LAYER atl_uleg
+QUAD ld_blue 0.1039 0.2431 0.7931   0.1125 0.3938 0.75   0.1125 0 0.75   0.1039 0 0.7931 LAYER atl_uleg
+QUAD ld_blue 0.1125 -0.1313 0.75   0.1039 -0.1313 0.7931   0.1039 0 0.7931   0.1125 0 0.75 LAYER atl_uleg
+QUAD ld_blue 0.1039 -0.1313 0.7931   0.0795 -0.1313 0.8295   0.0795 0 0.8295   0.1039 0 0.7931 LAYER atl_uleg
+QUAD ld_blue 0.0795 -0.1313 0.8295   0.0431 -0.1313 0.8539   0.0431 0 0.8539   0.0795 0 0.8295 LAYER atl_uleg
+QUAD ld_blue 0.0431 -0.1313 0.8539   0 -0.1313 0.8625   0 0 0.8625   0.0431 0 0.8539 LAYER atl_uleg
+QUAD ld_blue 0 -0.1313 0.8625   -0.0431 -0.1313 0.8539   -0.0431 0 0.8539   0 0 0.8625 LAYER atl_uleg
+QUAD ld_blue -0.0431 -0.1313 0.8539   -0.0795 -0.1313 0.8295   -0.0795 0 0.8295   -0.0431 0 0.8539 LAYER atl_uleg
+QUAD ld_blue -0.0795 -0.1313 0.8295   -0.1039 -0.1313 0.7931   -0.1039 0 0.7931   -0.0795 0 0.8295 LAYER atl_uleg
+QUAD ld_blue -0.1039 -0.1313 0.7931   -0.1125 -0.1313 0.75   -0.1125 0 0.75   -0.1039 0 0.7931 LAYER atl_uleg
+QUAD ld_blue -0.1125 -0.1313 0.75   -0.1039 -0.1313 0.7069   -0.1039 0 0.7069   -0.1125 0 0.75 LAYER atl_uleg
+QUAD ld_blue -0.1039 -0.1313 0.7069   -0.0795 -0.1313 0.6705   -0.0795 0 0.6705   -0.1039 0 0.7069 LAYER atl_uleg
+QUAD ld_blue -0.0795 -0.1313 0.6705   -0.0431 -0.1313 0.6461   -0.0431 0 0.6461   -0.0795 0 0.6705 LAYER atl_uleg
+QUAD ld_blue -0.0431 -0.1313 0.6461   0 -0.1313 0.6375   0 0 0.6375   -0.0431 0 0.6461 LAYER atl_uleg
+QUAD ld_blue 0 -0.1313 0.6375   0.0431 -0.1313 0.6461   0.0431 0 0.6461   0 0 0.6375 LAYER atl_uleg
+QUAD ld_blue 0.0431 -0.1313 0.6461   0.0795 -0.1313 0.6705   0.0795 0 0.6705   0.0431 0 0.6461 LAYER atl_uleg
+QUAD ld_blue 0.0795 -0.1313 0.6705   0.1039 -0.1313 0.7069   0.1039 0 0.7069   0.0795 0 0.6705 LAYER atl_uleg
+QUAD ld_blue 0.1039 -0.1313 0.7069   0.1125 -0.1313 0.75   0.1125 0 0.75   0.1039 0 0.7069 LAYER atl_uleg
+QUAD ld_blue 0.1386 -0.1313 0.6926   0.1386 0.525 0.6926   0.15 0.525 0.75   0.15 -0.1313 0.75 LAYER atl_uleg
+QUAD ld_blue 0.1061 -0.1313 0.6439   0.1061 0.525 0.6439   0.1386 0.525 0.6926   0.1386 -0.1313 0.6926 LAYER atl_uleg
+QUAD ld_blue 0.0574 -0.1313 0.6114   0.0574 0.525 0.6114   0.1061 0.525 0.6439   0.1061 -0.1313 0.6439 LAYER atl_uleg
+QUAD ld_blue 0 -0.1313 0.6   0 0.525 0.6   0.0574 0.525 0.6114   0.0574 -0.1313 0.6114 LAYER atl_uleg
+QUAD ld_blue -0.0574 -0.1313 0.6114   -0.0574 0.525 0.6114   0 0.525 0.6   0 -0.1313 0.6 LAYER atl_uleg
+QUAD ld_blue -0.1061 -0.1313 0.6439   -0.1061 0.525 0.6439   -0.0574 0.525 0.6114   -0.0574 -0.1313 0.6114 LAYER atl_uleg
+QUAD ld_blue -0.1386 -0.1313 0.6926   -0.1386 0.525 0.6926   -0.1061 0.525 0.6439   -0.1061 -0.1313 0.6439 LAYER atl_uleg
+QUAD ld_blue -0.15 -0.1313 0.75   -0.15 0.525 0.75   -0.1386 0.525 0.6926   -0.1386 -0.1313 0.6926 LAYER atl_uleg
+QUAD ld_blue 0.1039 0 0.7069   0.1125 0 0.75   0.1125 0.525 0.75   0.1039 0.525 0.7069 LAYER atl_uleg
+QUAD ld_blue 0.0795 0 0.6705   0.1039 0 0.7069   0.1039 0.525 0.7069   0.0795 0.525 0.6705 LAYER atl_uleg
+QUAD ld_blue 0.0431 0 0.6461   0.0795 0 0.6705   0.0795 0.525 0.6705   0.0431 0.525 0.6461 LAYER atl_uleg
+QUAD ld_blue 0 0 0.6375   0.0431 0 0.6461   0.0431 0.525 0.6461   0 0.525 0.6375 LAYER atl_uleg
+QUAD ld_blue -0.0431 0 0.6461   0 0 0.6375   0 0.525 0.6375   -0.0431 0.525 0.6461 LAYER atl_uleg
+QUAD ld_blue -0.0795 0 0.6705   -0.0431 0 0.6461   -0.0431 0.525 0.6461   -0.0795 0.525 0.6705 LAYER atl_uleg
+QUAD ld_blue -0.1039 0 0.7069   -0.0795 0 0.6705   -0.0795 0.525 0.6705   -0.1039 0.525 0.7069 LAYER atl_uleg
+QUAD ld_blue -0.1125 0 0.75   -0.1039 0 0.7069   -0.1039 0.525 0.7069   -0.1125 0.525 0.75 LAYER atl_uleg
+QUAD ld_blue 0.375 -0.75 0.375   0.3 -0.75 0.45   -0.3 -0.75 0.45   -0.375 -0.75 0.375 LAYER atl_uleg
+QUAD ld_blue -0.375 -0.75 1.125   -0.3 -0.75 1.05   0.3 -0.75 1.05   0.375 -0.75 1.125 LAYER atl_uleg
+QUAD ld_blue -0.3 -0.75 1.05   -0.375 -0.75 1.125   -0.375 -0.75 0.375   -0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue 0.375 -0.75 0.375   0.375 -0.75 1.125   0.3 -0.75 1.05   0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue 0.3 -0.75 0.45   0.3 0.525 0.45   -0.3 0.525 0.45   -0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue -0.3 -0.75 1.05   -0.3 -0.6563 1.05   0.3 -0.6563 1.05   0.3 -0.75 1.05 LAYER atl_uleg
+QUAD ld_blue -0.375 -0.75 1.125   0.375 -0.75 1.125   0.375 -0.675 1.125   -0.375 -0.675 1.125 LAYER atl_uleg
+QUAD ld_blue 0.375 0.6 0.75   0.375 0.6 0.375   -0.375 0.6 0.375   -0.375 0.6 0.75 LAYER atl_uleg
+QUAD ld_blue -0.3 0.525 0.7125   0.3 0.525 0.7125   0.3 -0.6563 1.05   -0.3 -0.6563 1.05 LAYER atl_uleg
+QUAD ld_blue 0.3 0.525 0.7125   -0.3 0.525 0.7125   -0.3 0.525 0.45   0.3 0.525 0.45 LAYER atl_uleg
+TRI ld_blue -0.3 0.525 0.45   -0.3 0.525 0.7125   -0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue -0.3 0.525 0.7125   -0.3 -0.6563 1.05   -0.3 -0.75 1.05   -0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue 0.3 -0.6563 1.05   0.3 0.525 0.7125   0.3 -0.75 0.45   0.3 -0.75 1.05 LAYER atl_uleg
+TRI ld_blue 0.3 0.525 0.7125   0.3 0.525 0.45   0.3 -0.75 0.45 LAYER atl_uleg
+QUAD ld_blue 0.375 -0.75 0.375   0.375 0.6 0.375   0.375 0.6 0.75   0.375 -0.675 1.125 LAYER atl_uleg
+TRI ld_blue 0.375 -0.75 1.125   0.375 -0.75 0.375   0.375 -0.675 1.125 LAYER atl_uleg
+QUAD ld_blue -0.375 0.6 0.75   -0.375 0.6 0.375   -0.375 -0.75 0.375   -0.375 -0.675 1.125 LAYER atl_uleg
+TRI ld_blue -0.375 -0.675 1.125   -0.375 -0.75 0.375   -0.375 -0.75 1.125 LAYER atl_uleg
+QUAD ld_blue 0.375 0.6 0.75   -0.375 0.6 0.75   -0.375 -0.675 1.125   0.375 -0.675 1.125 LAYER atl_uleg
+QUAD ld_blue 0.375 -0.75 0.375   -0.375 -0.75 0.375   -0.375 0.6 0.375   0.375 0.6 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 1.125 0.45   -0.075 1.125 0.45   -0.075 1.125 0.675   -0.675 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.675 1.125 0.45   -0.675 0.75 0.45   -0.075 0.75 0.45   -0.075 1.125 0.45 LAYER atl_uleg
+QUAD ld_light_gray -0.675 1.125 0.675   -0.675 0.75 0.675   -0.675 0.75 0.45   -0.675 1.125 0.45 LAYER atl_uleg
+QUAD ld_light_gray -0.075 1.125 0.675   -0.075 0.75 0.675   -0.675 0.75 0.675   -0.675 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.075 1.125 0.45   -0.075 0.75 0.45   -0.075 0.75 0.675   -0.075 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.075 0.75 0.45   -0.675 0.75 0.45   -0.75 0.75 0.375   0 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 0.75 0.45   -0.675 0.75 0.675   -0.75 0.75 0.75   -0.75 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.675 0.75 0.675   -0.075 0.75 0.675   0 0.75 0.75   -0.75 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.075 0.75 0.675   -0.075 0.75 0.45   0 0.75 0.375   0 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.125 1.05   -0.0375 0.825 0.75   -0.7125 0.825 0.75   -0.7125 1.125 1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.125 1.05   -0.7125 1.125 1.05   -0.7125 1.2 1.05   -0.0375 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.75 0.375   -0.75 1.2 0.375   0 1.2 0.375   0 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.75 1.125 1.125   -0.75 1.2 0.375   -0.75 0.75 0.375   -0.75 0.75 0.75 LAYER atl_uleg
+TRI ld_light_gray -0.75 1.125 1.125   -0.75 1.2 1.125   -0.75 1.2 0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.75 1.125 1.125   0 1.125 1.125   0 1.2 1.125   -0.75 1.2 1.125 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 0.75   -0.0375 0.825 0.75   -0.0375 1.125 1.05   -0.0375 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 0.75   -0.7125 1.2 1.05   -0.7125 1.125 1.05   -0.7125 0.825 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 0.75   -0.7125 0.825 0.75   -0.0375 0.825 0.75   -0.0375 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 0.75   0 1.2 0.375   -0.75 1.2 0.375   -0.7125 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 0.75   -0.75 1.2 0.375   -0.75 1.2 1.125   -0.7125 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 1.05   -0.75 1.2 1.125   0 1.2 1.125   -0.0375 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 1.05   0 1.2 1.125   0 1.2 0.375   -0.0375 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0 0.75 0.75   0 1.125 1.125   -0.75 1.125 1.125   -0.75 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.075 1.125 0.45   0.675 1.125 0.45   0.675 1.125 0.675   0.075 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.075 1.125 0.45   0.075 0.75 0.45   0.675 0.75 0.45   0.675 1.125 0.45 LAYER atl_uleg
+QUAD ld_light_gray 0.075 1.125 0.675   0.075 0.75 0.675   0.075 0.75 0.45   0.075 1.125 0.45 LAYER atl_uleg
+QUAD ld_light_gray 0.675 1.125 0.675   0.675 0.75 0.675   0.075 0.75 0.675   0.075 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.675 1.125 0.45   0.675 0.75 0.45   0.675 0.75 0.675   0.675 1.125 0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.675 0.75 0.45   0.075 0.75 0.45   0 0.75 0.375   0.75 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.075 0.75 0.45   0.075 0.75 0.675   0 0.75 0.75   0 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.075 0.75 0.675   0.675 0.75 0.675   0.75 0.75 0.75   0 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.675 0.75 0.675   0.675 0.75 0.45   0.75 0.75 0.375   0.75 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.125 1.05   0.7125 0.825 0.75   0.0375 0.825 0.75   0.0375 1.125 1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.125 1.05   0.0375 1.125 1.05   0.0375 1.2 1.05   0.7125 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.75 1.125 1.125   0.75 0.75 0.75   0.75 0.75 0.375   0.75 1.2 0.375 LAYER atl_uleg
+TRI ld_light_gray 0.75 1.125 1.125   0.75 1.2 0.375   0.75 1.2 1.125 LAYER atl_uleg
+QUAD ld_light_gray 0 0.75 0.375   0 1.2 0.375   0.75 1.2 0.375   0.75 0.75 0.375 LAYER atl_uleg
+QUAD ld_light_gray 0 1.125 1.125   0.75 1.125 1.125   0.75 1.2 1.125   0 1.2 1.125 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 0.75   0.7125 0.825 0.75   0.7125 1.125 1.05   0.7125 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 0.75   0.0375 1.2 1.05   0.0375 1.125 1.05   0.0375 0.825 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 0.75   0.0375 0.825 0.75   0.7125 0.825 0.75   0.7125 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 0.75   0.75 1.2 0.375   0 1.2 0.375   0.0375 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 0.75   0 1.2 0.375   0 1.2 1.125   0.0375 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 1.05   0 1.2 1.125   0.75 1.2 1.125   0.7125 1.2 1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 1.05   0.75 1.2 1.125   0.75 1.2 0.375   0.7125 1.2 0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.75 0.75   0.75 1.125 1.125   0 1.125 1.125   0 0.75 0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.075 1.125 -0.45   -0.675 1.125 -0.45   -0.675 1.125 -0.675   -0.075 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.075 1.125 -0.45   -0.075 0.75 -0.45   -0.675 0.75 -0.45   -0.675 1.125 -0.45 LAYER atl_uleg
+QUAD ld_light_gray -0.075 1.125 -0.675   -0.075 0.75 -0.675   -0.075 0.75 -0.45   -0.075 1.125 -0.45 LAYER atl_uleg
+QUAD ld_light_gray -0.675 1.125 -0.675   -0.675 0.75 -0.675   -0.075 0.75 -0.675   -0.075 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.675 1.125 -0.45   -0.675 0.75 -0.45   -0.675 0.75 -0.675   -0.675 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray -0.675 0.75 -0.45   -0.075 0.75 -0.45   0 0.75 -0.375   -0.75 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.075 0.75 -0.45   -0.075 0.75 -0.675   0 0.75 -0.75   0 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray -0.075 0.75 -0.675   -0.675 0.75 -0.675   -0.75 0.75 -0.75   0 0.75 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.675 0.75 -0.675   -0.675 0.75 -0.45   -0.75 0.75 -0.375   -0.75 0.75 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.125 -1.05   -0.7125 0.825 -0.75   -0.0375 0.825 -0.75   -0.0375 1.125 -1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.125 -1.05   -0.0375 1.125 -1.05   -0.0375 1.2 -1.05   -0.7125 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.75 1.125 -1.125   -0.75 0.75 -0.75   -0.75 0.75 -0.375   -0.75 1.2 -0.375 LAYER atl_uleg
+TRI ld_light_gray -0.75 1.125 -1.125   -0.75 1.2 -0.375   -0.75 1.2 -1.125 LAYER atl_uleg
+QUAD ld_light_gray 0 0.75 -0.375   0 1.2 -0.375   -0.75 1.2 -0.375   -0.75 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0 1.125 -1.125   -0.75 1.125 -1.125   -0.75 1.2 -1.125   0 1.2 -1.125 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 -0.75   -0.7125 0.825 -0.75   -0.7125 1.125 -1.05   -0.7125 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 -0.75   -0.0375 1.2 -1.05   -0.0375 1.125 -1.05   -0.0375 0.825 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 -0.75   -0.0375 0.825 -0.75   -0.7125 0.825 -0.75   -0.7125 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 -0.75   -0.75 1.2 -0.375   0 1.2 -0.375   -0.0375 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 -0.75   0 1.2 -0.375   0 1.2 -1.125   -0.0375 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.0375 1.2 -1.05   0 1.2 -1.125   -0.75 1.2 -1.125   -0.7125 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray -0.7125 1.2 -1.05   -0.75 1.2 -1.125   -0.75 1.2 -0.375   -0.7125 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray -0.75 0.75 -0.75   -0.75 1.125 -1.125   0 1.125 -1.125   0 0.75 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.675 1.125 -0.45   0.075 1.125 -0.45   0.075 1.125 -0.675   0.675 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.675 1.125 -0.45   0.675 0.75 -0.45   0.075 0.75 -0.45   0.075 1.125 -0.45 LAYER atl_uleg
+QUAD ld_light_gray 0.675 1.125 -0.675   0.675 0.75 -0.675   0.675 0.75 -0.45   0.675 1.125 -0.45 LAYER atl_uleg
+QUAD ld_light_gray 0.075 1.125 -0.675   0.075 0.75 -0.675   0.675 0.75 -0.675   0.675 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.075 1.125 -0.45   0.075 0.75 -0.45   0.075 0.75 -0.675   0.075 1.125 -0.675 LAYER atl_uleg
+QUAD ld_light_gray 0.075 0.75 -0.45   0.675 0.75 -0.45   0.75 0.75 -0.375   0 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 0.75 -0.45   0.675 0.75 -0.675   0.75 0.75 -0.75   0.75 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.675 0.75 -0.675   0.075 0.75 -0.675   0 0.75 -0.75   0.75 0.75 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.075 0.75 -0.675   0.075 0.75 -0.45   0 0.75 -0.375   0 0.75 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.125 -1.05   0.0375 0.825 -0.75   0.7125 0.825 -0.75   0.7125 1.125 -1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.125 -1.05   0.7125 1.125 -1.05   0.7125 1.2 -1.05   0.0375 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.75 0.75 -0.375   0.75 1.2 -0.375   0 1.2 -0.375   0 0.75 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.75 1.125 -1.125   0.75 1.2 -0.375   0.75 0.75 -0.375   0.75 0.75 -0.75 LAYER atl_uleg
+TRI ld_light_gray 0.75 1.125 -1.125   0.75 1.2 -1.125   0.75 1.2 -0.375 LAYER atl_uleg
+QUAD ld_light_gray 0.75 1.125 -1.125   0 1.125 -1.125   0 1.2 -1.125   0.75 1.2 -1.125 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 -0.75   0.0375 0.825 -0.75   0.0375 1.125 -1.05   0.0375 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 -0.75   0.7125 1.2 -1.05   0.7125 1.125 -1.05   0.7125 0.825 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 -0.75   0.7125 0.825 -0.75   0.0375 0.825 -0.75   0.0375 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 -0.75   0 1.2 -0.375   0.75 1.2 -0.375   0.7125 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 -0.75   0.75 1.2 -0.375   0.75 1.2 -1.125   0.7125 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.7125 1.2 -1.05   0.75 1.2 -1.125   0 1.2 -1.125   0.0375 1.2 -1.05 LAYER atl_uleg
+QUAD ld_light_gray 0.0375 1.2 -1.05   0 1.2 -1.125   0 1.2 -0.375   0.0375 1.2 -0.75 LAYER atl_uleg
+QUAD ld_light_gray 0 0.75 -0.75   0 1.125 -1.125   0.75 1.125 -1.125   0.75 0.75 -0.75 LAYER atl_uleg
+

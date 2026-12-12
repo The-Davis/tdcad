@@ -233,12 +233,12 @@ public static class FilmStudioRegistry
         var cur = new DirectoryInfo(dir);
         for (int i = 0; i < 8 && cur is not null; i++)
         {
-            string candidate = Path.Combine(cur.FullName, "Models", "Mechs", "Atlas");
+            string candidate = Path.Combine(cur.FullName, "Models", "Mechs", "Assault", "Atlas");
             if (Directory.Exists(candidate))
                 return candidate;
             cur = cur.Parent;
         }
-        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Mechs", "Atlas");
+        string cwdCandidate = Path.Combine(Environment.CurrentDirectory, "Models", "Mechs", "Assault", "Atlas");
         return Directory.Exists(cwdCandidate) ? cwdCandidate : Environment.CurrentDirectory;
     }
 }

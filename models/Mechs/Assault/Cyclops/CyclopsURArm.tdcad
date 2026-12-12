@@ -1,0 +1,1433 @@
+﻿# Imported from LDraw: CyclopsURArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER cyclopsrarmjoint
+LAYER cyclopsurarm
+
+# --- Preserved External Sub-Model References (1) ---
+REF CyclopsRArmjoint.tdcad POS 2.25 0 -0.75 ROT 0 90 0 LAYER cyclopsrarmjoint
+
+# --- Sub-model / Layer: cyclopsurarm (8 joined blocks, 1409 detail faces) ---
+BOX ld_dark_gray POS 0.75 -0.525 0 SIZE 1.875 0.15 0.75 LAYER cyclopsurarm
+BOX ld_dark_gray POS 0.5625 -0.375 0 SIZE 2.25 0.15 0.75 LAYER cyclopsurarm
+BOX ld_yellow POS 0.5625 -0.0793 -0.5625 SIZE 1.35 0.4415 0.225 LAYER cyclopsurarm
+BOX ld_yellow POS 0.5625 -0.0793 0.5625 SIZE 1.35 0.4415 0.225 LAYER cyclopsurarm
+BOX ld_light_gray POS 0.5625 -0.075 0 SIZE 0.75 0.45 0.75 LAYER cyclopsurarm
+BOX ld_dark_gray POS 1.3125 -0.075 0.1875 SIZE 0.75 0.45 0.375 LAYER cyclopsurarm
+BOX ld_dark_gray POS 1.125 0.225 0 SIZE 0.375 0.15 0.75 LAYER cyclopsurarm
+BOX ld_yellow POS 0.1875 0.525 0 SIZE 2.25 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.6 -0.75 -0.3   0.6 -0.75 -0.15   0.525 -0.75 -0.15   0.525 -0.75 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.525 -0.75 -0.3   0.525 -0.75 -0.15   0.525 -0.675 -0.15   0.525 -0.675 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.6 -0.75 -0.15   0.6 -0.75 -0.3   0.6 -0.675 -0.3   0.6 -0.675 -0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.6 -0.75 0.3   0.525 -0.75 0.3   0.525 -0.75 0.15   0.6 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.525 -0.75 0.3   0.525 -0.675 0.3   0.525 -0.675 0.15   0.525 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.6 -0.75 0.15   0.6 -0.675 0.15   0.6 -0.675 0.3   0.6 -0.75 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.975 -0.75 -0.3   0.975 -0.75 -0.15   0.9 -0.75 -0.15   0.9 -0.75 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9 -0.75 -0.3   0.9 -0.75 -0.15   0.9 -0.675 -0.15   0.9 -0.675 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.975 -0.75 -0.15   0.975 -0.75 -0.3   0.975 -0.675 -0.3   0.975 -0.675 -0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.975 -0.75 0.3   0.9 -0.75 0.3   0.9 -0.75 0.15   0.975 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9 -0.75 0.3   0.9 -0.675 0.3   0.9 -0.675 0.15   0.9 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.975 -0.75 0.15   0.975 -0.675 0.15   0.975 -0.675 0.3   0.975 -0.75 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.225 -0.75 -0.3   0.225 -0.75 -0.15   0.15 -0.75 -0.15   0.15 -0.75 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.15 -0.75 -0.3   0.15 -0.75 -0.15   0.15 -0.675 -0.15   0.15 -0.675 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.225 -0.75 -0.15   0.225 -0.75 -0.3   0.225 -0.675 -0.3   0.225 -0.675 -0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.225 -0.75 0.3   0.15 -0.75 0.3   0.15 -0.75 0.15   0.225 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.15 -0.75 0.3   0.15 -0.675 0.3   0.15 -0.675 0.15   0.15 -0.75 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.225 -0.75 0.15   0.225 -0.675 0.15   0.225 -0.675 0.3   0.225 -0.75 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1125 -0.675 -0.3   -0.1125 -0.75 -0.3   1.2375 -0.75 -0.3   1.2375 -0.675 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1125 -0.675 0.3   -0.1125 -0.75 0.3   -0.1125 -0.75 -0.3   -0.1125 -0.675 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 -0.675 0.3   1.2375 -0.75 0.3   -0.1125 -0.75 0.3   -0.1125 -0.675 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 -0.675 -0.3   1.2375 -0.75 -0.3   1.2375 -0.75 0.3   1.2375 -0.675 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1125 -0.675 -0.3   1.2375 -0.675 -0.3   1.2375 -0.675 0.3   -0.1125 -0.675 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.75 -0.375   1.2375 -0.75 -0.3   -0.1125 -0.75 -0.3   -0.1875 -0.75 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.75 -0.375   -0.1125 -0.75 -0.3   -0.1125 -0.75 0.3   -0.1875 -0.75 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.75 0.375   -0.1125 -0.75 0.3   1.2375 -0.75 0.3   1.3125 -0.75 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.75 0.375   1.2375 -0.75 0.3   1.2375 -0.75 -0.3   1.3125 -0.75 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.75 -0.375   1.3125 -0.375 -0.75   1.3125 -0.3 -0.75   1.3125 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.75 0.375   1.3125 -0.3 0.375   1.3125 -0.3 0.75   1.3125 -0.375 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.75 -0.375   -0.1875 -0.3 -0.375   -0.1875 -0.3 -0.75   -0.1875 -0.375 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.75 0.375   -0.1875 -0.375 0.75   -0.1875 -0.3 0.75   -0.1875 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 -0.7125   1.275 -0.6375 -0.4125   1.275 -0.3 -0.4125   1.275 -0.3 -0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 0.7125   1.275 -0.3 0.7125   1.275 -0.3 0.4125   1.275 -0.6375 0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.15 -0.3375 -0.7125   -0.15 -0.3 -0.7125   -0.15 -0.3 -0.4125   -0.15 -0.6375 -0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.15 -0.3375 0.7125   -0.15 -0.6375 0.4125   -0.15 -0.3 0.4125   -0.15 -0.3 0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.6 -0.375   -0.1875 -0.6 0.375   1.3125 -0.6 0.375   1.3125 -0.6 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.6 0.375   1.3125 -0.75 0.375   1.3125 -0.75 -0.375   1.3125 -0.6 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.6 -0.375   -0.1875 -0.75 -0.375   -0.1875 -0.75 0.375   -0.1875 -0.6 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.6 -0.375   1.3125 -0.6 -0.375   1.3125 -0.3 -0.375   -0.1875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.6 0.375   -0.1875 -0.3 0.375   1.3125 -0.3 0.375   1.3125 -0.6 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.375 -0.75   1.3125 -0.75 -0.375   -0.1875 -0.75 -0.375   -0.1875 -0.375 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.375 -0.75   -0.1875 -0.375 -0.75   -0.1875 -0.3 -0.75   1.3125 -0.3 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.375 0.75   -0.1875 -0.375 0.75   -0.1875 -0.75 0.375   1.3125 -0.75 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.375 0.75   1.3125 -0.3 0.75   -0.1875 -0.3 0.75   -0.1875 -0.375 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 -0.7125   -0.15 -0.3375 -0.7125   -0.15 -0.6375 -0.4125   1.275 -0.6375 -0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 -0.7125   1.275 -0.3 -0.7125   -0.15 -0.3 -0.7125   -0.15 -0.3375 -0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 0.7125   1.275 -0.6375 0.4125   -0.15 -0.6375 0.4125   -0.15 -0.3375 0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.275 -0.3375 0.7125   -0.15 -0.3375 0.7125   -0.15 -0.3 0.7125   1.275 -0.3 0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.15 -0.3 -0.4125   1.275 -0.3 -0.4125   1.275 -0.6375 -0.4125   -0.15 -0.6375 -0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.15 -0.3 0.4125   -0.15 -0.6375 0.4125   1.275 -0.6375 0.4125   1.275 -0.3 0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.3 -0.75   -0.1875 -0.3 -0.75   -0.15 -0.3 -0.7125   1.275 -0.3 -0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.3 -0.75   -0.1875 -0.3 -0.375   -0.15 -0.3 -0.4125   -0.15 -0.3 -0.7125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.3 -0.375   1.3125 -0.3 -0.375   1.275 -0.3 -0.4125   -0.15 -0.3 -0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.3 -0.375   1.3125 -0.3 -0.75   1.275 -0.3 -0.7125   1.275 -0.3 -0.4125 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.3 0.75   1.275 -0.3 0.7125   -0.15 -0.3 0.7125   -0.1875 -0.3 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.3 0.75   -0.15 -0.3 0.7125   -0.15 -0.3 0.4125   -0.1875 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.1875 -0.3 0.375   -0.15 -0.3 0.4125   1.275 -0.3 0.4125   1.3125 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 -0.3 0.375   1.275 -0.3 0.4125   1.275 -0.3 0.7125   1.3125 -0.3 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.0938 0.1313   -0.7715 -0.0895 0.1313   -0.7787 -0.1068 0.1125   -0.75 -0.1125 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 -0.0895 0.1313   -0.7898 -0.0773 0.1313   -0.803 -0.0905 0.1125   -0.7787 -0.1068 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 -0.0773 0.1313   -0.802 -0.059 0.1313   -0.8193 -0.0662 0.1125   -0.803 -0.0905 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.059 0.1313   -0.8063 -0.0375 0.1313   -0.825 -0.0375 0.1125   -0.8193 -0.0662 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8063 -0.0375 0.1313   -0.802 -0.016 0.1313   -0.8193 -0.0088 0.1125   -0.825 -0.0375 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.016 0.1313   -0.7898 0.0023 0.1313   -0.803 0.0155 0.1125   -0.8193 -0.0088 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 0.0023 0.1313   -0.7715 0.0145 0.1313   -0.7787 0.0318 0.1125   -0.803 0.0155 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 0.0145 0.1313   -0.75 0.0188 0.1313   -0.75 0.0375 0.1125   -0.7787 0.0318 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.0188 0.1313   -0.7285 0.0145 0.1313   -0.7213 0.0318 0.1125   -0.75 0.0375 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 0.0145 0.1313   -0.7102 0.0023 0.1313   -0.697 0.0155 0.1125   -0.7213 0.0318 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 0.0023 0.1313   -0.698 -0.016 0.1313   -0.6807 -0.0088 0.1125   -0.697 0.0155 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.016 0.1313   -0.6938 -0.0375 0.1313   -0.675 -0.0375 0.1125   -0.6807 -0.0088 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6938 -0.0375 0.1313   -0.698 -0.059 0.1313   -0.6807 -0.0662 0.1125   -0.675 -0.0375 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.059 0.1313   -0.7102 -0.0773 0.1313   -0.697 -0.0905 0.1125   -0.6807 -0.0662 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 -0.0773 0.1313   -0.7285 -0.0895 0.1313   -0.7213 -0.1068 0.1125   -0.697 -0.0905 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 -0.0895 0.1313   -0.75 -0.0938 0.1313   -0.75 -0.1125 0.1125   -0.7213 -0.1068 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7715 -0.0895 0.1313   -0.75 -0.0938 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7898 -0.0773 0.1313   -0.7715 -0.0895 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.802 -0.059 0.1313   -0.7898 -0.0773 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.8063 -0.0375 0.1313   -0.802 -0.059 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.802 -0.016 0.1313   -0.8063 -0.0375 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7898 0.0023 0.1313   -0.802 -0.016 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7715 0.0145 0.1313   -0.7898 0.0023 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.75 0.0188 0.1313   -0.7715 0.0145 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7285 0.0145 0.1313   -0.75 0.0188 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7102 0.0023 0.1313   -0.7285 0.0145 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.698 -0.016 0.1313   -0.7102 0.0023 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.6938 -0.0375 0.1313   -0.698 -0.016 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.698 -0.059 0.1313   -0.6938 -0.0375 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7102 -0.0773 0.1313   -0.698 -0.059 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.7285 -0.0895 0.1313   -0.7102 -0.0773 0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.1313   -0.75 -0.0938 0.1313   -0.7285 -0.0895 0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.1125   -0.7088 -0.15 0.0281   -0.675 -0.15 0.0281   -0.675 -0.15 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 0.1125   -0.7088 -0.15 0.1125   -0.675 -0.15 0.1125   -0.675 0.075 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 0.0281   -0.7088 0.075 0.1125   -0.675 0.075 0.1125   -0.675 0.075 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.0281   -0.7088 0.075 0.0281   -0.675 0.075 0.0281   -0.675 -0.15 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.0281   -0.7189 -0.1331 0.0281   -0.7189 0.0581 0.0281   -0.7125 0.065 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.0281   -0.7125 -0.14 0.0281   -0.7125 0.065 0.0281   -0.7088 0.075 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 0.0281   -0.7312 0.0572 0.0281   -0.7189 0.0581 0.0281   -0.7189 -0.1331 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 0.0281   -0.7688 0.0572 0.0281   -0.7312 0.0572 0.0281   -0.7312 -0.1322 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.0281   -0.8036 0.0428 0.0281   -0.7688 0.0572 0.0281   -0.7688 -0.1322 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.0281   -0.8303 0.0161 0.0281   -0.8036 0.0428 0.0281   -0.8036 -0.1178 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.0281   -0.8447 -0.0187 0.0281   -0.8303 0.0161 0.0281   -0.8303 -0.0911 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.1125   -0.7088 -0.15 0.1125   -0.7088 0.075 0.1125   -0.7125 0.065 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.1125   -0.7189 0.0581 0.1125   -0.7189 -0.1331 0.1125   -0.7125 -0.14 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 0.1125   -0.7312 0.0572 0.1125   -0.7688 0.0572 0.1125   -0.7688 -0.1322 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 0.1125   -0.7312 -0.1322 0.1125   -0.7189 -0.1331 0.1125   -0.7189 0.0581 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.1125   -0.7688 -0.1322 0.1125   -0.7688 0.0572 0.1125   -0.8036 0.0428 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.1125   -0.8036 -0.1178 0.1125   -0.8036 0.0428 0.1125   -0.8303 0.0161 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.1125   -0.8303 -0.0911 0.1125   -0.8303 0.0161 0.1125   -0.8447 -0.0187 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.1125   -0.7125 0.065 0.0281   -0.7189 0.0581 0.0281   -0.7189 0.0581 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 0.0581 0.1125   -0.7189 0.0581 0.0281   -0.7312 0.0572 0.0281   -0.7312 0.0572 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.1125   -0.7088 0.075 0.1125   -0.7088 0.075 0.0281   -0.7125 0.065 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.1125   -0.7189 -0.1331 0.1125   -0.7189 -0.1331 0.0281   -0.7125 -0.14 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 -0.1331 0.1125   -0.7312 -0.1322 0.1125   -0.7312 -0.1322 0.0281   -0.7189 -0.1331 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.1125   -0.7125 -0.14 0.0281   -0.7088 -0.15 0.0281   -0.7088 -0.15 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7532 0.074 0.0281   -0.75 0.075 0.0281   -0.7468 0.074 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.0281   -0.7468 0.074 0.0281   -0.7454 0.0715 0.0281   -0.7546 0.0715 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 0.075 0.1125   -0.7532 0.074 0.1125   -0.7468 0.074 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.1125   -0.7546 0.0715 0.1125   -0.7454 0.0715 0.1125   -0.7468 0.074 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.1125   -0.7421 0.0627 0.1125   -0.7454 0.0715 0.1125   -0.7546 0.0715 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 0.0281   -0.7579 0.0627 0.0281   -0.7546 0.0715 0.0281   -0.7454 0.0715 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.0281   -0.7421 0.0627 0.0281   -0.7312 0.0572 0.0281   -0.7688 0.0572 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 0.1125   -0.7421 0.0627 0.1125   -0.7579 0.0627 0.1125   -0.7688 0.0572 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 0.0281   -0.7454 0.0715 0.1125   -0.7421 0.0627 0.1125   -0.7421 0.0627 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 0.0281   -0.7421 0.0627 0.1125   -0.7312 0.0572 0.1125   -0.7312 0.0572 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.1125   -0.7532 0.074 0.0281   -0.7546 0.0715 0.0281   -0.7546 0.0715 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.075 0.1125   -0.75 0.075 0.0281   -0.7532 0.074 0.0281   -0.7532 0.074 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 0.074 0.1125   -0.7468 0.074 0.0281   -0.75 0.075 0.0281   -0.75 0.075 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 0.1125   -0.7454 0.0715 0.0281   -0.7468 0.074 0.0281   -0.7468 0.074 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 0.0715 0.0281   -0.7579 0.0627 0.0281   -0.7579 0.0627 0.1125   -0.7546 0.0715 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.0281   -0.7688 0.0572 0.0281   -0.7688 0.0572 0.1125   -0.7579 0.0627 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7957 0.0643 0.0281   -0.7931 0.0664 0.0281   -0.7897 0.0667 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.0281   -0.7897 0.0667 0.0281   -0.7875 0.065 0.0281   -0.796 0.0615 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 0.0664 0.1125   -0.7957 0.0643 0.1125   -0.7897 0.0667 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.1125   -0.796 0.0615 0.1125   -0.7875 0.065 0.1125   -0.7897 0.0667 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.1125   -0.7811 0.0581 0.1125   -0.7875 0.065 0.1125   -0.796 0.0615 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 0.0281   -0.7956 0.0521 0.0281   -0.796 0.0615 0.0281   -0.7875 0.065 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.0281   -0.7811 0.0581 0.0281   -0.7688 0.0572 0.0281   -0.8036 0.0428 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 0.0572 0.1125   -0.7811 0.0581 0.1125   -0.7956 0.0521 0.1125   -0.8036 0.0428 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 0.0281   -0.7875 0.065 0.1125   -0.7811 0.0581 0.1125   -0.7811 0.0581 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 0.0281   -0.7811 0.0581 0.1125   -0.7688 0.0572 0.1125   -0.7688 0.0572 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.1125   -0.7957 0.0643 0.0281   -0.796 0.0615 0.0281   -0.796 0.0615 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 0.0664 0.1125   -0.7931 0.0664 0.0281   -0.7957 0.0643 0.0281   -0.7957 0.0643 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 0.0667 0.1125   -0.7897 0.0667 0.0281   -0.7931 0.0664 0.0281   -0.7931 0.0664 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 0.1125   -0.7875 0.065 0.0281   -0.7897 0.0667 0.0281   -0.7897 0.0667 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 0.0615 0.0281   -0.7956 0.0521 0.0281   -0.7956 0.0521 0.1125   -0.796 0.0615 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.0281   -0.8036 0.0428 0.0281   -0.8036 0.0428 0.1125   -0.7956 0.0521 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8311 0.039 0.0281   -0.8295 0.042 0.0281   -0.8265 0.0436 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.0281   -0.8265 0.0436 0.0281   -0.8238 0.0428 0.0281   -0.8303 0.0363 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 0.042 0.1125   -0.8311 0.039 0.1125   -0.8265 0.0436 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.1125   -0.8303 0.0363 0.1125   -0.8238 0.0428 0.1125   -0.8265 0.0436 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.1125   -0.8153 0.0389 0.1125   -0.8238 0.0428 0.1125   -0.8303 0.0363 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 0.0281   -0.8264 0.0278 0.0281   -0.8303 0.0363 0.0281   -0.8238 0.0428 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.0281   -0.8153 0.0389 0.0281   -0.8036 0.0428 0.0281   -0.8303 0.0161 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 0.0428 0.1125   -0.8153 0.0389 0.1125   -0.8264 0.0278 0.1125   -0.8303 0.0161 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 0.0281   -0.8238 0.0428 0.1125   -0.8153 0.0389 0.1125   -0.8153 0.0389 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 0.0281   -0.8153 0.0389 0.1125   -0.8036 0.0428 0.1125   -0.8036 0.0428 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.1125   -0.8311 0.039 0.0281   -0.8303 0.0363 0.0281   -0.8303 0.0363 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 0.042 0.1125   -0.8295 0.042 0.0281   -0.8311 0.039 0.0281   -0.8311 0.039 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 0.0436 0.1125   -0.8265 0.0436 0.0281   -0.8295 0.042 0.0281   -0.8295 0.042 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 0.1125   -0.8238 0.0428 0.0281   -0.8265 0.0436 0.0281   -0.8265 0.0436 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0363 0.0281   -0.8264 0.0278 0.0281   -0.8264 0.0278 0.1125   -0.8303 0.0363 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.0281   -0.8303 0.0161 0.0281   -0.8303 0.0161 0.1125   -0.8264 0.0278 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8542 0.0022 0.0281   -0.8539 0.0056 0.0281   -0.8518 0.0082 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.0281   -0.8518 0.0082 0.0281   -0.849 0.0085 0.0281   -0.8525 -0 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 0.0056 0.1125   -0.8542 0.0022 0.1125   -0.8518 0.0082 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.1125   -0.8525 -0 0.1125   -0.849 0.0085 0.1125   -0.8518 0.0082 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.1125   -0.8396 0.0081 0.1125   -0.849 0.0085 0.1125   -0.8525 -0 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 0.0281   -0.8456 -0.0064 0.0281   -0.8525 -0 0.0281   -0.849 0.0085 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.0281   -0.8396 0.0081 0.0281   -0.8303 0.0161 0.0281   -0.8447 -0.0187 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0161 0.1125   -0.8396 0.0081 0.1125   -0.8456 -0.0064 0.1125   -0.8447 -0.0187 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 0.0281   -0.849 0.0085 0.1125   -0.8396 0.0081 0.1125   -0.8396 0.0081 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 0.0281   -0.8396 0.0081 0.1125   -0.8303 0.0161 0.1125   -0.8303 0.0161 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.1125   -0.8542 0.0022 0.0281   -0.8525 -0 0.0281   -0.8525 -0 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 0.0056 0.1125   -0.8539 0.0056 0.0281   -0.8542 0.0022 0.0281   -0.8542 0.0022 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 0.0082 0.1125   -0.8518 0.0082 0.0281   -0.8539 0.0056 0.0281   -0.8539 0.0056 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 0.1125   -0.849 0.0085 0.0281   -0.8518 0.0082 0.0281   -0.8518 0.0082 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0 0.0281   -0.8456 -0.0064 0.0281   -0.8456 -0.0064 0.1125   -0.8525 -0 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.0281   -0.8447 -0.0187 0.0281   -0.8447 -0.0187 0.1125   -0.8456 -0.0064 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8615 -0.0407 0.0281   -0.8625 -0.0375 0.0281   -0.8615 -0.0343 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.0281   -0.8615 -0.0343 0.0281   -0.859 -0.0329 0.0281   -0.859 -0.0421 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8625 -0.0375 0.1125   -0.8615 -0.0407 0.1125   -0.8615 -0.0343 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.1125   -0.859 -0.0421 0.1125   -0.859 -0.0329 0.1125   -0.8615 -0.0343 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.1125   -0.8502 -0.0296 0.1125   -0.859 -0.0329 0.1125   -0.859 -0.0421 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 0.0281   -0.8502 -0.0454 0.0281   -0.859 -0.0421 0.0281   -0.859 -0.0329 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.0281   -0.8502 -0.0296 0.0281   -0.8447 -0.0187 0.0281   -0.8447 -0.0563 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0187 0.1125   -0.8502 -0.0296 0.1125   -0.8502 -0.0454 0.1125   -0.8447 -0.0563 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 0.0281   -0.859 -0.0329 0.1125   -0.8502 -0.0296 0.1125   -0.8502 -0.0296 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 0.0281   -0.8502 -0.0296 0.1125   -0.8447 -0.0187 0.1125   -0.8447 -0.0187 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.1125   -0.8615 -0.0407 0.0281   -0.859 -0.0421 0.0281   -0.859 -0.0421 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 -0.0375 0.1125   -0.8625 -0.0375 0.0281   -0.8615 -0.0407 0.0281   -0.8615 -0.0407 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0343 0.1125   -0.8615 -0.0343 0.0281   -0.8625 -0.0375 0.0281   -0.8625 -0.0375 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 0.1125   -0.859 -0.0329 0.0281   -0.8615 -0.0343 0.0281   -0.8615 -0.0343 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0421 0.0281   -0.8502 -0.0454 0.0281   -0.8502 -0.0454 0.1125   -0.859 -0.0421 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.0281   -0.8447 -0.0563 0.0281   -0.8447 -0.0563 0.1125   -0.8502 -0.0454 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8518 -0.0832 0.0281   -0.8539 -0.0806 0.0281   -0.8542 -0.0772 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.0281   -0.8542 -0.0772 0.0281   -0.8525 -0.075 0.0281   -0.849 -0.0835 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 -0.0806 0.1125   -0.8518 -0.0832 0.1125   -0.8542 -0.0772 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.1125   -0.849 -0.0835 0.1125   -0.8525 -0.075 0.1125   -0.8542 -0.0772 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.1125   -0.8456 -0.0686 0.1125   -0.8525 -0.075 0.1125   -0.849 -0.0835 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 0.0281   -0.8396 -0.0831 0.0281   -0.849 -0.0835 0.0281   -0.8525 -0.075 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.0281   -0.8456 -0.0686 0.0281   -0.8447 -0.0563 0.0281   -0.8303 -0.0911 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.1125   -0.8456 -0.0686 0.1125   -0.8396 -0.0831 0.1125   -0.8303 -0.0911 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 0.0281   -0.8525 -0.075 0.1125   -0.8456 -0.0686 0.1125   -0.8456 -0.0686 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 0.0281   -0.8456 -0.0686 0.1125   -0.8447 -0.0563 0.1125   -0.8447 -0.0563 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.1125   -0.8518 -0.0832 0.0281   -0.849 -0.0835 0.0281   -0.849 -0.0835 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 -0.0806 0.1125   -0.8539 -0.0806 0.0281   -0.8518 -0.0832 0.0281   -0.8518 -0.0832 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 -0.0772 0.1125   -0.8542 -0.0772 0.0281   -0.8539 -0.0806 0.0281   -0.8539 -0.0806 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 0.1125   -0.8525 -0.075 0.0281   -0.8542 -0.0772 0.0281   -0.8542 -0.0772 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 -0.0835 0.0281   -0.8396 -0.0831 0.0281   -0.8396 -0.0831 0.1125   -0.849 -0.0835 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.0281   -0.8303 -0.0911 0.0281   -0.8303 -0.0911 0.1125   -0.8396 -0.0831 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8265 -0.1186 0.0281   -0.8295 -0.117 0.0281   -0.8311 -0.114 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.0281   -0.8311 -0.114 0.0281   -0.8303 -0.1113 0.0281   -0.8238 -0.1178 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 -0.117 0.1125   -0.8265 -0.1186 0.1125   -0.8311 -0.114 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.1125   -0.8238 -0.1178 0.1125   -0.8303 -0.1113 0.1125   -0.8311 -0.114 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.1125   -0.8264 -0.1028 0.1125   -0.8303 -0.1113 0.1125   -0.8238 -0.1178 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 0.0281   -0.8153 -0.1139 0.0281   -0.8238 -0.1178 0.0281   -0.8303 -0.1113 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.0281   -0.8264 -0.1028 0.0281   -0.8303 -0.0911 0.0281   -0.8036 -0.1178 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.1125   -0.8264 -0.1028 0.1125   -0.8153 -0.1139 0.1125   -0.8036 -0.1178 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 0.0281   -0.8303 -0.1113 0.1125   -0.8264 -0.1028 0.1125   -0.8264 -0.1028 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 0.0281   -0.8264 -0.1028 0.1125   -0.8303 -0.0911 0.1125   -0.8303 -0.0911 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.1125   -0.8265 -0.1186 0.0281   -0.8238 -0.1178 0.0281   -0.8238 -0.1178 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 -0.117 0.1125   -0.8295 -0.117 0.0281   -0.8265 -0.1186 0.0281   -0.8265 -0.1186 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 -0.114 0.1125   -0.8311 -0.114 0.0281   -0.8295 -0.117 0.0281   -0.8295 -0.117 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 0.1125   -0.8303 -0.1113 0.0281   -0.8311 -0.114 0.0281   -0.8311 -0.114 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 -0.1178 0.0281   -0.8153 -0.1139 0.0281   -0.8153 -0.1139 0.1125   -0.8238 -0.1178 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.0281   -0.8036 -0.1178 0.0281   -0.8036 -0.1178 0.1125   -0.8153 -0.1139 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7897 -0.1417 0.0281   -0.7931 -0.1414 0.0281   -0.7957 -0.1393 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.0281   -0.7957 -0.1393 0.0281   -0.796 -0.1365 0.0281   -0.7875 -0.14 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 -0.1414 0.1125   -0.7897 -0.1417 0.1125   -0.7957 -0.1393 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.1125   -0.7875 -0.14 0.1125   -0.796 -0.1365 0.1125   -0.7957 -0.1393 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.1125   -0.7956 -0.1271 0.1125   -0.796 -0.1365 0.1125   -0.7875 -0.14 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 0.0281   -0.7811 -0.1331 0.0281   -0.7875 -0.14 0.0281   -0.796 -0.1365 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.0281   -0.7956 -0.1271 0.0281   -0.8036 -0.1178 0.0281   -0.7688 -0.1322 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.1125   -0.7956 -0.1271 0.1125   -0.7811 -0.1331 0.1125   -0.7688 -0.1322 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 0.0281   -0.796 -0.1365 0.1125   -0.7956 -0.1271 0.1125   -0.7956 -0.1271 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 0.0281   -0.7956 -0.1271 0.1125   -0.8036 -0.1178 0.1125   -0.8036 -0.1178 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.1125   -0.7897 -0.1417 0.0281   -0.7875 -0.14 0.0281   -0.7875 -0.14 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 -0.1414 0.1125   -0.7931 -0.1414 0.0281   -0.7897 -0.1417 0.0281   -0.7897 -0.1417 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 -0.1393 0.1125   -0.7957 -0.1393 0.0281   -0.7931 -0.1414 0.0281   -0.7931 -0.1414 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 0.1125   -0.796 -0.1365 0.0281   -0.7957 -0.1393 0.0281   -0.7957 -0.1393 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 -0.14 0.0281   -0.7811 -0.1331 0.0281   -0.7811 -0.1331 0.1125   -0.7875 -0.14 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.0281   -0.7688 -0.1322 0.0281   -0.7688 -0.1322 0.1125   -0.7811 -0.1331 0.1125 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7468 -0.149 0.0281   -0.75 -0.15 0.0281   -0.7532 -0.149 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.0281   -0.7532 -0.149 0.0281   -0.7546 -0.1465 0.0281   -0.7454 -0.1465 0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.15 0.1125   -0.7468 -0.149 0.1125   -0.7532 -0.149 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.1125   -0.7454 -0.1465 0.1125   -0.7546 -0.1465 0.1125   -0.7532 -0.149 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.1125   -0.7579 -0.1377 0.1125   -0.7546 -0.1465 0.1125   -0.7454 -0.1465 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 0.0281   -0.7421 -0.1377 0.0281   -0.7454 -0.1465 0.0281   -0.7546 -0.1465 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.0281   -0.7579 -0.1377 0.0281   -0.7688 -0.1322 0.0281   -0.7312 -0.1322 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 0.1125   -0.7579 -0.1377 0.1125   -0.7421 -0.1377 0.1125   -0.7312 -0.1322 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 0.0281   -0.7546 -0.1465 0.1125   -0.7579 -0.1377 0.1125   -0.7579 -0.1377 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 0.0281   -0.7579 -0.1377 0.1125   -0.7688 -0.1322 0.1125   -0.7688 -0.1322 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.1125   -0.7468 -0.149 0.0281   -0.7454 -0.1465 0.0281   -0.7454 -0.1465 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.15 0.1125   -0.75 -0.15 0.0281   -0.7468 -0.149 0.0281   -0.7468 -0.149 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 -0.149 0.1125   -0.7532 -0.149 0.0281   -0.75 -0.15 0.0281   -0.75 -0.15 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 0.1125   -0.7546 -0.1465 0.0281   -0.7532 -0.149 0.0281   -0.7532 -0.149 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 -0.1465 0.0281   -0.7421 -0.1377 0.0281   -0.7421 -0.1377 0.1125   -0.7454 -0.1465 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.0281   -0.7312 -0.1322 0.0281   -0.7312 -0.1322 0.1125   -0.7421 -0.1377 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 0.0281   -0.5625 -0.15 0.0281   -0.5625 -0.15 0.1125   -0.675 -0.15 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 0.0281   -0.5625 0.075 0.0281   -0.5625 -0.15 0.0281   -0.675 -0.15 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 0.1125   -0.5625 0.075 0.1125   -0.5625 0.075 0.0281   -0.675 0.075 0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 0.1125   -0.5625 -0.15 0.1125   -0.5625 0.075 0.1125   -0.675 0.075 0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.0938 0.2438   -0.75 -0.1125 0.2625   -0.7787 -0.1068 0.2625   -0.7715 -0.0895 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 -0.0895 0.2438   -0.7787 -0.1068 0.2625   -0.803 -0.0905 0.2625   -0.7898 -0.0773 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 -0.0773 0.2438   -0.803 -0.0905 0.2625   -0.8193 -0.0662 0.2625   -0.802 -0.059 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.059 0.2438   -0.8193 -0.0662 0.2625   -0.825 -0.0375 0.2625   -0.8063 -0.0375 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8063 -0.0375 0.2438   -0.825 -0.0375 0.2625   -0.8193 -0.0088 0.2625   -0.802 -0.016 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.016 0.2438   -0.8193 -0.0088 0.2625   -0.803 0.0155 0.2625   -0.7898 0.0023 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 0.0023 0.2438   -0.803 0.0155 0.2625   -0.7787 0.0318 0.2625   -0.7715 0.0145 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 0.0145 0.2438   -0.7787 0.0318 0.2625   -0.75 0.0375 0.2625   -0.75 0.0188 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.0188 0.2438   -0.75 0.0375 0.2625   -0.7213 0.0318 0.2625   -0.7285 0.0145 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 0.0145 0.2438   -0.7213 0.0318 0.2625   -0.697 0.0155 0.2625   -0.7102 0.0023 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 0.0023 0.2438   -0.697 0.0155 0.2625   -0.6807 -0.0088 0.2625   -0.698 -0.016 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.016 0.2438   -0.6807 -0.0088 0.2625   -0.675 -0.0375 0.2625   -0.6938 -0.0375 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6938 -0.0375 0.2438   -0.675 -0.0375 0.2625   -0.6807 -0.0662 0.2625   -0.698 -0.059 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.059 0.2438   -0.6807 -0.0662 0.2625   -0.697 -0.0905 0.2625   -0.7102 -0.0773 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 -0.0773 0.2438   -0.697 -0.0905 0.2625   -0.7213 -0.1068 0.2625   -0.7285 -0.0895 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 -0.0895 0.2438   -0.7213 -0.1068 0.2625   -0.75 -0.1125 0.2625   -0.75 -0.0938 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.75 -0.0938 0.2438   -0.7715 -0.0895 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7715 -0.0895 0.2438   -0.7898 -0.0773 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7898 -0.0773 0.2438   -0.802 -0.059 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.802 -0.059 0.2438   -0.8063 -0.0375 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.8063 -0.0375 0.2438   -0.802 -0.016 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.802 -0.016 0.2438   -0.7898 0.0023 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7898 0.0023 0.2438   -0.7715 0.0145 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7715 0.0145 0.2438   -0.75 0.0188 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.75 0.0188 0.2438   -0.7285 0.0145 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7285 0.0145 0.2438   -0.7102 0.0023 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7102 0.0023 0.2438   -0.698 -0.016 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.698 -0.016 0.2438   -0.6938 -0.0375 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.6938 -0.0375 0.2438   -0.698 -0.059 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.698 -0.059 0.2438   -0.7102 -0.0773 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7102 -0.0773 0.2438   -0.7285 -0.0895 0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 0.2438   -0.7285 -0.0895 0.2438   -0.75 -0.0938 0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.2625   -0.675 -0.15 0.2625   -0.675 -0.15 0.3469   -0.7088 -0.15 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 0.2625   -0.675 0.075 0.2625   -0.675 -0.15 0.2625   -0.7088 -0.15 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 0.3469   -0.675 0.075 0.3469   -0.675 0.075 0.2625   -0.7088 0.075 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.3469   -0.675 -0.15 0.3469   -0.675 0.075 0.3469   -0.7088 0.075 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.3469   -0.7125 0.065 0.3469   -0.7189 0.0581 0.3469   -0.7189 -0.1331 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 0.3469   -0.7088 0.075 0.3469   -0.7125 0.065 0.3469   -0.7125 -0.14 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 0.3469   -0.7189 -0.1331 0.3469   -0.7189 0.0581 0.3469   -0.7312 0.0572 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 0.3469   -0.7312 -0.1322 0.3469   -0.7312 0.0572 0.3469   -0.7688 0.0572 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.3469   -0.7688 -0.1322 0.3469   -0.7688 0.0572 0.3469   -0.8036 0.0428 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.3469   -0.8036 -0.1178 0.3469   -0.8036 0.0428 0.3469   -0.8303 0.0161 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.3469   -0.8303 -0.0911 0.3469   -0.8303 0.0161 0.3469   -0.8447 -0.0187 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.2625   -0.7125 0.065 0.2625   -0.7088 0.075 0.2625   -0.7088 -0.15 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.2625   -0.7125 -0.14 0.2625   -0.7189 -0.1331 0.2625   -0.7189 0.0581 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 0.2625   -0.7688 -0.1322 0.2625   -0.7688 0.0572 0.2625   -0.7312 0.0572 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 0.2625   -0.7189 0.0581 0.2625   -0.7189 -0.1331 0.2625   -0.7312 -0.1322 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.2625   -0.8036 0.0428 0.2625   -0.7688 0.0572 0.2625   -0.7688 -0.1322 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.2625   -0.8303 0.0161 0.2625   -0.8036 0.0428 0.2625   -0.8036 -0.1178 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.2625   -0.8447 -0.0187 0.2625   -0.8303 0.0161 0.2625   -0.8303 -0.0911 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.2625   -0.7189 0.0581 0.2625   -0.7189 0.0581 0.3469   -0.7125 0.065 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 0.0581 0.2625   -0.7312 0.0572 0.2625   -0.7312 0.0572 0.3469   -0.7189 0.0581 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 0.2625   -0.7125 0.065 0.3469   -0.7088 0.075 0.3469   -0.7088 0.075 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.2625   -0.7125 -0.14 0.3469   -0.7189 -0.1331 0.3469   -0.7189 -0.1331 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 -0.1331 0.2625   -0.7189 -0.1331 0.3469   -0.7312 -0.1322 0.3469   -0.7312 -0.1322 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 0.2625   -0.7088 -0.15 0.2625   -0.7088 -0.15 0.3469   -0.7125 -0.14 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7532 0.074 0.3469   -0.7468 0.074 0.3469   -0.75 0.075 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.3469   -0.7546 0.0715 0.3469   -0.7454 0.0715 0.3469   -0.7468 0.074 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 0.075 0.2625   -0.7468 0.074 0.2625   -0.7532 0.074 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.2625   -0.7468 0.074 0.2625   -0.7454 0.0715 0.2625   -0.7546 0.0715 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.2625   -0.7546 0.0715 0.2625   -0.7454 0.0715 0.2625   -0.7421 0.0627 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 0.3469   -0.7454 0.0715 0.3469   -0.7546 0.0715 0.3469   -0.7579 0.0627 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.3469   -0.7688 0.0572 0.3469   -0.7312 0.0572 0.3469   -0.7421 0.0627 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 0.2625   -0.7688 0.0572 0.2625   -0.7579 0.0627 0.2625   -0.7421 0.0627 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 0.3469   -0.7421 0.0627 0.3469   -0.7421 0.0627 0.2625   -0.7454 0.0715 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 0.3469   -0.7312 0.0572 0.3469   -0.7312 0.0572 0.2625   -0.7421 0.0627 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 0.2625   -0.7546 0.0715 0.2625   -0.7546 0.0715 0.3469   -0.7532 0.074 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.075 0.2625   -0.7532 0.074 0.2625   -0.7532 0.074 0.3469   -0.75 0.075 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 0.074 0.2625   -0.75 0.075 0.2625   -0.75 0.075 0.3469   -0.7468 0.074 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 0.2625   -0.7468 0.074 0.2625   -0.7468 0.074 0.3469   -0.7454 0.0715 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 0.0715 0.3469   -0.7546 0.0715 0.2625   -0.7579 0.0627 0.2625   -0.7579 0.0627 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 0.3469   -0.7579 0.0627 0.2625   -0.7688 0.0572 0.2625   -0.7688 0.0572 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7957 0.0643 0.3469   -0.7897 0.0667 0.3469   -0.7931 0.0664 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.3469   -0.796 0.0615 0.3469   -0.7875 0.065 0.3469   -0.7897 0.0667 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 0.0664 0.2625   -0.7897 0.0667 0.2625   -0.7957 0.0643 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.2625   -0.7897 0.0667 0.2625   -0.7875 0.065 0.2625   -0.796 0.0615 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.2625   -0.796 0.0615 0.2625   -0.7875 0.065 0.2625   -0.7811 0.0581 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 0.3469   -0.7875 0.065 0.3469   -0.796 0.0615 0.3469   -0.7956 0.0521 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.3469   -0.8036 0.0428 0.3469   -0.7688 0.0572 0.3469   -0.7811 0.0581 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 0.0572 0.2625   -0.8036 0.0428 0.2625   -0.7956 0.0521 0.2625   -0.7811 0.0581 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 0.3469   -0.7811 0.0581 0.3469   -0.7811 0.0581 0.2625   -0.7875 0.065 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 0.3469   -0.7688 0.0572 0.3469   -0.7688 0.0572 0.2625   -0.7811 0.0581 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 0.2625   -0.796 0.0615 0.2625   -0.796 0.0615 0.3469   -0.7957 0.0643 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 0.0664 0.2625   -0.7957 0.0643 0.2625   -0.7957 0.0643 0.3469   -0.7931 0.0664 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 0.0667 0.2625   -0.7931 0.0664 0.2625   -0.7931 0.0664 0.3469   -0.7897 0.0667 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 0.2625   -0.7897 0.0667 0.2625   -0.7897 0.0667 0.3469   -0.7875 0.065 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 0.0615 0.3469   -0.796 0.0615 0.2625   -0.7956 0.0521 0.2625   -0.7956 0.0521 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 0.3469   -0.7956 0.0521 0.2625   -0.8036 0.0428 0.2625   -0.8036 0.0428 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8311 0.039 0.3469   -0.8265 0.0436 0.3469   -0.8295 0.042 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.3469   -0.8303 0.0363 0.3469   -0.8238 0.0428 0.3469   -0.8265 0.0436 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 0.042 0.2625   -0.8265 0.0436 0.2625   -0.8311 0.039 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.2625   -0.8265 0.0436 0.2625   -0.8238 0.0428 0.2625   -0.8303 0.0363 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.2625   -0.8303 0.0363 0.2625   -0.8238 0.0428 0.2625   -0.8153 0.0389 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 0.3469   -0.8238 0.0428 0.3469   -0.8303 0.0363 0.3469   -0.8264 0.0278 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.3469   -0.8303 0.0161 0.3469   -0.8036 0.0428 0.3469   -0.8153 0.0389 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 0.0428 0.2625   -0.8303 0.0161 0.2625   -0.8264 0.0278 0.2625   -0.8153 0.0389 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 0.3469   -0.8153 0.0389 0.3469   -0.8153 0.0389 0.2625   -0.8238 0.0428 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 0.3469   -0.8036 0.0428 0.3469   -0.8036 0.0428 0.2625   -0.8153 0.0389 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 0.2625   -0.8303 0.0363 0.2625   -0.8303 0.0363 0.3469   -0.8311 0.039 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 0.042 0.2625   -0.8311 0.039 0.2625   -0.8311 0.039 0.3469   -0.8295 0.042 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 0.0436 0.2625   -0.8295 0.042 0.2625   -0.8295 0.042 0.3469   -0.8265 0.0436 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 0.2625   -0.8265 0.0436 0.2625   -0.8265 0.0436 0.3469   -0.8238 0.0428 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0363 0.3469   -0.8303 0.0363 0.2625   -0.8264 0.0278 0.2625   -0.8264 0.0278 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 0.3469   -0.8264 0.0278 0.2625   -0.8303 0.0161 0.2625   -0.8303 0.0161 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8542 0.0022 0.3469   -0.8518 0.0082 0.3469   -0.8539 0.0056 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.3469   -0.8525 -0 0.3469   -0.849 0.0085 0.3469   -0.8518 0.0082 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 0.0056 0.2625   -0.8518 0.0082 0.2625   -0.8542 0.0022 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.2625   -0.8518 0.0082 0.2625   -0.849 0.0085 0.2625   -0.8525 -0 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.2625   -0.8525 -0 0.2625   -0.849 0.0085 0.2625   -0.8396 0.0081 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 0.3469   -0.849 0.0085 0.3469   -0.8525 -0 0.3469   -0.8456 -0.0064 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.3469   -0.8447 -0.0187 0.3469   -0.8303 0.0161 0.3469   -0.8396 0.0081 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0161 0.2625   -0.8447 -0.0187 0.2625   -0.8456 -0.0064 0.2625   -0.8396 0.0081 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 0.3469   -0.8396 0.0081 0.3469   -0.8396 0.0081 0.2625   -0.849 0.0085 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 0.3469   -0.8303 0.0161 0.3469   -0.8303 0.0161 0.2625   -0.8396 0.0081 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 0.2625   -0.8525 -0 0.2625   -0.8525 -0 0.3469   -0.8542 0.0022 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 0.0056 0.2625   -0.8542 0.0022 0.2625   -0.8542 0.0022 0.3469   -0.8539 0.0056 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 0.0082 0.2625   -0.8539 0.0056 0.2625   -0.8539 0.0056 0.3469   -0.8518 0.0082 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 0.2625   -0.8518 0.0082 0.2625   -0.8518 0.0082 0.3469   -0.849 0.0085 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0 0.3469   -0.8525 -0 0.2625   -0.8456 -0.0064 0.2625   -0.8456 -0.0064 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 0.3469   -0.8456 -0.0064 0.2625   -0.8447 -0.0187 0.2625   -0.8447 -0.0187 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8615 -0.0407 0.3469   -0.8615 -0.0343 0.3469   -0.8625 -0.0375 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.3469   -0.859 -0.0421 0.3469   -0.859 -0.0329 0.3469   -0.8615 -0.0343 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8625 -0.0375 0.2625   -0.8615 -0.0343 0.2625   -0.8615 -0.0407 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.2625   -0.8615 -0.0343 0.2625   -0.859 -0.0329 0.2625   -0.859 -0.0421 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.2625   -0.859 -0.0421 0.2625   -0.859 -0.0329 0.2625   -0.8502 -0.0296 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 0.3469   -0.859 -0.0329 0.3469   -0.859 -0.0421 0.3469   -0.8502 -0.0454 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.3469   -0.8447 -0.0563 0.3469   -0.8447 -0.0187 0.3469   -0.8502 -0.0296 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0187 0.2625   -0.8447 -0.0563 0.2625   -0.8502 -0.0454 0.2625   -0.8502 -0.0296 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 0.3469   -0.8502 -0.0296 0.3469   -0.8502 -0.0296 0.2625   -0.859 -0.0329 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 0.3469   -0.8447 -0.0187 0.3469   -0.8447 -0.0187 0.2625   -0.8502 -0.0296 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 0.2625   -0.859 -0.0421 0.2625   -0.859 -0.0421 0.3469   -0.8615 -0.0407 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 -0.0375 0.2625   -0.8615 -0.0407 0.2625   -0.8615 -0.0407 0.3469   -0.8625 -0.0375 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0343 0.2625   -0.8625 -0.0375 0.2625   -0.8625 -0.0375 0.3469   -0.8615 -0.0343 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 0.2625   -0.8615 -0.0343 0.2625   -0.8615 -0.0343 0.3469   -0.859 -0.0329 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0421 0.3469   -0.859 -0.0421 0.2625   -0.8502 -0.0454 0.2625   -0.8502 -0.0454 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 0.3469   -0.8502 -0.0454 0.2625   -0.8447 -0.0563 0.2625   -0.8447 -0.0563 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8518 -0.0832 0.3469   -0.8542 -0.0772 0.3469   -0.8539 -0.0806 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.3469   -0.849 -0.0835 0.3469   -0.8525 -0.075 0.3469   -0.8542 -0.0772 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 -0.0806 0.2625   -0.8542 -0.0772 0.2625   -0.8518 -0.0832 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.2625   -0.8542 -0.0772 0.2625   -0.8525 -0.075 0.2625   -0.849 -0.0835 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.2625   -0.849 -0.0835 0.2625   -0.8525 -0.075 0.2625   -0.8456 -0.0686 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 0.3469   -0.8525 -0.075 0.3469   -0.849 -0.0835 0.3469   -0.8396 -0.0831 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.3469   -0.8303 -0.0911 0.3469   -0.8447 -0.0563 0.3469   -0.8456 -0.0686 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 0.2625   -0.8303 -0.0911 0.2625   -0.8396 -0.0831 0.2625   -0.8456 -0.0686 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 0.3469   -0.8456 -0.0686 0.3469   -0.8456 -0.0686 0.2625   -0.8525 -0.075 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 0.3469   -0.8447 -0.0563 0.3469   -0.8447 -0.0563 0.2625   -0.8456 -0.0686 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 0.2625   -0.849 -0.0835 0.2625   -0.849 -0.0835 0.3469   -0.8518 -0.0832 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 -0.0806 0.2625   -0.8518 -0.0832 0.2625   -0.8518 -0.0832 0.3469   -0.8539 -0.0806 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 -0.0772 0.2625   -0.8539 -0.0806 0.2625   -0.8539 -0.0806 0.3469   -0.8542 -0.0772 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 0.2625   -0.8542 -0.0772 0.2625   -0.8542 -0.0772 0.3469   -0.8525 -0.075 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 -0.0835 0.3469   -0.849 -0.0835 0.2625   -0.8396 -0.0831 0.2625   -0.8396 -0.0831 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 0.3469   -0.8396 -0.0831 0.2625   -0.8303 -0.0911 0.2625   -0.8303 -0.0911 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8265 -0.1186 0.3469   -0.8311 -0.114 0.3469   -0.8295 -0.117 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.3469   -0.8238 -0.1178 0.3469   -0.8303 -0.1113 0.3469   -0.8311 -0.114 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 -0.117 0.2625   -0.8311 -0.114 0.2625   -0.8265 -0.1186 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.2625   -0.8311 -0.114 0.2625   -0.8303 -0.1113 0.2625   -0.8238 -0.1178 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.2625   -0.8238 -0.1178 0.2625   -0.8303 -0.1113 0.2625   -0.8264 -0.1028 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 0.3469   -0.8303 -0.1113 0.3469   -0.8238 -0.1178 0.3469   -0.8153 -0.1139 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.3469   -0.8036 -0.1178 0.3469   -0.8303 -0.0911 0.3469   -0.8264 -0.1028 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 0.2625   -0.8036 -0.1178 0.2625   -0.8153 -0.1139 0.2625   -0.8264 -0.1028 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 0.3469   -0.8264 -0.1028 0.3469   -0.8264 -0.1028 0.2625   -0.8303 -0.1113 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 0.3469   -0.8303 -0.0911 0.3469   -0.8303 -0.0911 0.2625   -0.8264 -0.1028 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 0.2625   -0.8238 -0.1178 0.2625   -0.8238 -0.1178 0.3469   -0.8265 -0.1186 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 -0.117 0.2625   -0.8265 -0.1186 0.2625   -0.8265 -0.1186 0.3469   -0.8295 -0.117 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 -0.114 0.2625   -0.8295 -0.117 0.2625   -0.8295 -0.117 0.3469   -0.8311 -0.114 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 0.2625   -0.8311 -0.114 0.2625   -0.8311 -0.114 0.3469   -0.8303 -0.1113 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 -0.1178 0.3469   -0.8238 -0.1178 0.2625   -0.8153 -0.1139 0.2625   -0.8153 -0.1139 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 0.3469   -0.8153 -0.1139 0.2625   -0.8036 -0.1178 0.2625   -0.8036 -0.1178 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7897 -0.1417 0.3469   -0.7957 -0.1393 0.3469   -0.7931 -0.1414 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.3469   -0.7875 -0.14 0.3469   -0.796 -0.1365 0.3469   -0.7957 -0.1393 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 -0.1414 0.2625   -0.7957 -0.1393 0.2625   -0.7897 -0.1417 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.2625   -0.7957 -0.1393 0.2625   -0.796 -0.1365 0.2625   -0.7875 -0.14 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.2625   -0.7875 -0.14 0.2625   -0.796 -0.1365 0.2625   -0.7956 -0.1271 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 0.3469   -0.796 -0.1365 0.3469   -0.7875 -0.14 0.3469   -0.7811 -0.1331 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.3469   -0.7688 -0.1322 0.3469   -0.8036 -0.1178 0.3469   -0.7956 -0.1271 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 0.2625   -0.7688 -0.1322 0.2625   -0.7811 -0.1331 0.2625   -0.7956 -0.1271 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 0.3469   -0.7956 -0.1271 0.3469   -0.7956 -0.1271 0.2625   -0.796 -0.1365 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 0.3469   -0.8036 -0.1178 0.3469   -0.8036 -0.1178 0.2625   -0.7956 -0.1271 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 0.2625   -0.7875 -0.14 0.2625   -0.7875 -0.14 0.3469   -0.7897 -0.1417 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 -0.1414 0.2625   -0.7897 -0.1417 0.2625   -0.7897 -0.1417 0.3469   -0.7931 -0.1414 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 -0.1393 0.2625   -0.7931 -0.1414 0.2625   -0.7931 -0.1414 0.3469   -0.7957 -0.1393 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 0.2625   -0.7957 -0.1393 0.2625   -0.7957 -0.1393 0.3469   -0.796 -0.1365 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 -0.14 0.3469   -0.7875 -0.14 0.2625   -0.7811 -0.1331 0.2625   -0.7811 -0.1331 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 0.3469   -0.7811 -0.1331 0.2625   -0.7688 -0.1322 0.2625   -0.7688 -0.1322 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7468 -0.149 0.3469   -0.7532 -0.149 0.3469   -0.75 -0.15 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.3469   -0.7454 -0.1465 0.3469   -0.7546 -0.1465 0.3469   -0.7532 -0.149 0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.15 0.2625   -0.7532 -0.149 0.2625   -0.7468 -0.149 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.2625   -0.7532 -0.149 0.2625   -0.7546 -0.1465 0.2625   -0.7454 -0.1465 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.2625   -0.7454 -0.1465 0.2625   -0.7546 -0.1465 0.2625   -0.7579 -0.1377 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 0.3469   -0.7546 -0.1465 0.3469   -0.7454 -0.1465 0.3469   -0.7421 -0.1377 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.3469   -0.7312 -0.1322 0.3469   -0.7688 -0.1322 0.3469   -0.7579 -0.1377 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 0.2625   -0.7312 -0.1322 0.2625   -0.7421 -0.1377 0.2625   -0.7579 -0.1377 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 0.3469   -0.7579 -0.1377 0.3469   -0.7579 -0.1377 0.2625   -0.7546 -0.1465 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 0.3469   -0.7688 -0.1322 0.3469   -0.7688 -0.1322 0.2625   -0.7579 -0.1377 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 0.2625   -0.7454 -0.1465 0.2625   -0.7454 -0.1465 0.3469   -0.7468 -0.149 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.15 0.2625   -0.7468 -0.149 0.2625   -0.7468 -0.149 0.3469   -0.75 -0.15 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 -0.149 0.2625   -0.75 -0.15 0.2625   -0.75 -0.15 0.3469   -0.7532 -0.149 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 0.2625   -0.7532 -0.149 0.2625   -0.7532 -0.149 0.3469   -0.7546 -0.1465 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 -0.1465 0.3469   -0.7454 -0.1465 0.2625   -0.7421 -0.1377 0.2625   -0.7421 -0.1377 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 0.3469   -0.7421 -0.1377 0.2625   -0.7312 -0.1322 0.2625   -0.7312 -0.1322 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 0.2625   -0.5625 -0.15 0.2625   -0.5625 -0.15 0.3469   -0.675 -0.15 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 0.2625   -0.5625 0.075 0.2625   -0.5625 -0.15 0.2625   -0.675 -0.15 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 0.3469   -0.5625 0.075 0.3469   -0.5625 0.075 0.2625   -0.675 0.075 0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 0.3469   -0.5625 -0.15 0.3469   -0.5625 0.075 0.3469   -0.675 0.075 0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 0.3   -0.4875 0.075 0.3   -0.4875 0.075 0.075   0.1125 0.075 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 0.075   -0.4875 0.075 0.075   -0.4875 -0.3 0.075   0.1125 -0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.075 0.3   0.1125 0.075 0.3   0.1125 -0.3 0.3   -0.4875 -0.3 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 0.3   0.1125 0.075 0.075   0.1125 -0.3 0.075   0.1125 -0.3 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 -0.3 0   0.1125 -0.3 0.075   -0.4875 -0.3 0.075   -0.4875 -0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 -0.3 0.375   0.1125 -0.3 0.3   0.1125 -0.3 0.075   0.1875 -0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 0.375   -0.4875 -0.3 0.3   0.1125 -0.3 0.3   0.1875 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 0.3   -0.4875 -0.3 0.375   -0.5063 -0.2813 0.375   -0.5063 -0.2813 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 -0.225 0   -0.5063 -0.2813 0   -0.5063 -0.2813 0.375   -0.5625 -0.225 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 0   -0.4875 -0.3 0.075   -0.5063 -0.2813 0.075   -0.5063 -0.2813 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5063 -0.2813 0.075   -0.4875 -0.2813 0.075   -0.4875 -0.2813 0.3   -0.5063 -0.2813 0.3 LAYER cyclopsurarm
+TRI ld_dark_gray -0.4875 -0.2813 0.3   -0.4875 -0.3 0.3   -0.5063 -0.2813 0.3 LAYER cyclopsurarm
+TRI ld_dark_gray -0.4875 -0.2813 0.075   -0.5063 -0.2813 0.075   -0.4875 -0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.075 0.075   -0.4875 0.075 0.3   -0.4875 -0.2813 0.3   -0.4875 -0.2813 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 0.15 0.375   0.1875 0.15 0   -0.4875 0.15 0   -0.4875 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.15 0.375   -0.4875 -0.3 0.375   0.1875 -0.3 0.375   0.1875 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 0.15 0.375   0.1875 -0.3 0.375   0.1875 -0.3 0   0.1875 0.15 0 LAYER cyclopsurarm
+TRI ld_dark_gray -0.5625 -0.225 0.375   -0.4875 -0.3 0.375   -0.4875 -0.225 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.0938 -0.2438   -0.7715 -0.0895 -0.2438   -0.7787 -0.1068 -0.2625   -0.75 -0.1125 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 -0.0895 -0.2438   -0.7898 -0.0773 -0.2438   -0.803 -0.0905 -0.2625   -0.7787 -0.1068 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 -0.0773 -0.2438   -0.802 -0.059 -0.2438   -0.8193 -0.0662 -0.2625   -0.803 -0.0905 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.059 -0.2438   -0.8063 -0.0375 -0.2438   -0.825 -0.0375 -0.2625   -0.8193 -0.0662 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8063 -0.0375 -0.2438   -0.802 -0.016 -0.2438   -0.8193 -0.0088 -0.2625   -0.825 -0.0375 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.016 -0.2438   -0.7898 0.0023 -0.2438   -0.803 0.0155 -0.2625   -0.8193 -0.0088 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 0.0023 -0.2438   -0.7715 0.0145 -0.2438   -0.7787 0.0318 -0.2625   -0.803 0.0155 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 0.0145 -0.2438   -0.75 0.0188 -0.2438   -0.75 0.0375 -0.2625   -0.7787 0.0318 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.0188 -0.2438   -0.7285 0.0145 -0.2438   -0.7213 0.0318 -0.2625   -0.75 0.0375 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 0.0145 -0.2438   -0.7102 0.0023 -0.2438   -0.697 0.0155 -0.2625   -0.7213 0.0318 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 0.0023 -0.2438   -0.698 -0.016 -0.2438   -0.6807 -0.0088 -0.2625   -0.697 0.0155 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.016 -0.2438   -0.6938 -0.0375 -0.2438   -0.675 -0.0375 -0.2625   -0.6807 -0.0088 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6938 -0.0375 -0.2438   -0.698 -0.059 -0.2438   -0.6807 -0.0662 -0.2625   -0.675 -0.0375 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.059 -0.2438   -0.7102 -0.0773 -0.2438   -0.697 -0.0905 -0.2625   -0.6807 -0.0662 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 -0.0773 -0.2438   -0.7285 -0.0895 -0.2438   -0.7213 -0.1068 -0.2625   -0.697 -0.0905 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 -0.0895 -0.2438   -0.75 -0.0938 -0.2438   -0.75 -0.1125 -0.2625   -0.7213 -0.1068 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7715 -0.0895 -0.2438   -0.75 -0.0938 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7898 -0.0773 -0.2438   -0.7715 -0.0895 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.802 -0.059 -0.2438   -0.7898 -0.0773 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.8063 -0.0375 -0.2438   -0.802 -0.059 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.802 -0.016 -0.2438   -0.8063 -0.0375 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7898 0.0023 -0.2438   -0.802 -0.016 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7715 0.0145 -0.2438   -0.7898 0.0023 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.75 0.0188 -0.2438   -0.7715 0.0145 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7285 0.0145 -0.2438   -0.75 0.0188 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7102 0.0023 -0.2438   -0.7285 0.0145 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.698 -0.016 -0.2438   -0.7102 0.0023 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.6938 -0.0375 -0.2438   -0.698 -0.016 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.698 -0.059 -0.2438   -0.6938 -0.0375 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7102 -0.0773 -0.2438   -0.698 -0.059 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.7285 -0.0895 -0.2438   -0.7102 -0.0773 -0.2438 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.2438   -0.75 -0.0938 -0.2438   -0.7285 -0.0895 -0.2438 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.2625   -0.7088 -0.15 -0.3469   -0.675 -0.15 -0.3469   -0.675 -0.15 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 -0.2625   -0.7088 -0.15 -0.2625   -0.675 -0.15 -0.2625   -0.675 0.075 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 -0.3469   -0.7088 0.075 -0.2625   -0.675 0.075 -0.2625   -0.675 0.075 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.3469   -0.7088 0.075 -0.3469   -0.675 0.075 -0.3469   -0.675 -0.15 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.3469   -0.7189 -0.1331 -0.3469   -0.7189 0.0581 -0.3469   -0.7125 0.065 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.3469   -0.7125 -0.14 -0.3469   -0.7125 0.065 -0.3469   -0.7088 0.075 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 -0.3469   -0.7312 0.0572 -0.3469   -0.7189 0.0581 -0.3469   -0.7189 -0.1331 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 -0.3469   -0.7688 0.0572 -0.3469   -0.7312 0.0572 -0.3469   -0.7312 -0.1322 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.3469   -0.8036 0.0428 -0.3469   -0.7688 0.0572 -0.3469   -0.7688 -0.1322 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.3469   -0.8303 0.0161 -0.3469   -0.8036 0.0428 -0.3469   -0.8036 -0.1178 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.3469   -0.8447 -0.0187 -0.3469   -0.8303 0.0161 -0.3469   -0.8303 -0.0911 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.2625   -0.7088 -0.15 -0.2625   -0.7088 0.075 -0.2625   -0.7125 0.065 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.2625   -0.7189 0.0581 -0.2625   -0.7189 -0.1331 -0.2625   -0.7125 -0.14 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 -0.2625   -0.7312 0.0572 -0.2625   -0.7688 0.0572 -0.2625   -0.7688 -0.1322 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 -0.2625   -0.7312 -0.1322 -0.2625   -0.7189 -0.1331 -0.2625   -0.7189 0.0581 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.2625   -0.7688 -0.1322 -0.2625   -0.7688 0.0572 -0.2625   -0.8036 0.0428 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.2625   -0.8036 -0.1178 -0.2625   -0.8036 0.0428 -0.2625   -0.8303 0.0161 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.2625   -0.8303 -0.0911 -0.2625   -0.8303 0.0161 -0.2625   -0.8447 -0.0187 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.2625   -0.7125 0.065 -0.3469   -0.7189 0.0581 -0.3469   -0.7189 0.0581 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 0.0581 -0.2625   -0.7189 0.0581 -0.3469   -0.7312 0.0572 -0.3469   -0.7312 0.0572 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.2625   -0.7088 0.075 -0.2625   -0.7088 0.075 -0.3469   -0.7125 0.065 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.2625   -0.7189 -0.1331 -0.2625   -0.7189 -0.1331 -0.3469   -0.7125 -0.14 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 -0.1331 -0.2625   -0.7312 -0.1322 -0.2625   -0.7312 -0.1322 -0.3469   -0.7189 -0.1331 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.2625   -0.7125 -0.14 -0.3469   -0.7088 -0.15 -0.3469   -0.7088 -0.15 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7532 0.074 -0.3469   -0.75 0.075 -0.3469   -0.7468 0.074 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.3469   -0.7468 0.074 -0.3469   -0.7454 0.0715 -0.3469   -0.7546 0.0715 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 0.075 -0.2625   -0.7532 0.074 -0.2625   -0.7468 0.074 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.2625   -0.7546 0.0715 -0.2625   -0.7454 0.0715 -0.2625   -0.7468 0.074 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.2625   -0.7421 0.0627 -0.2625   -0.7454 0.0715 -0.2625   -0.7546 0.0715 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 -0.3469   -0.7579 0.0627 -0.3469   -0.7546 0.0715 -0.3469   -0.7454 0.0715 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.3469   -0.7421 0.0627 -0.3469   -0.7312 0.0572 -0.3469   -0.7688 0.0572 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 -0.2625   -0.7421 0.0627 -0.2625   -0.7579 0.0627 -0.2625   -0.7688 0.0572 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 -0.3469   -0.7454 0.0715 -0.2625   -0.7421 0.0627 -0.2625   -0.7421 0.0627 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 -0.3469   -0.7421 0.0627 -0.2625   -0.7312 0.0572 -0.2625   -0.7312 0.0572 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.2625   -0.7532 0.074 -0.3469   -0.7546 0.0715 -0.3469   -0.7546 0.0715 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.075 -0.2625   -0.75 0.075 -0.3469   -0.7532 0.074 -0.3469   -0.7532 0.074 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 0.074 -0.2625   -0.7468 0.074 -0.3469   -0.75 0.075 -0.3469   -0.75 0.075 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 -0.2625   -0.7454 0.0715 -0.3469   -0.7468 0.074 -0.3469   -0.7468 0.074 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 0.0715 -0.3469   -0.7579 0.0627 -0.3469   -0.7579 0.0627 -0.2625   -0.7546 0.0715 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.3469   -0.7688 0.0572 -0.3469   -0.7688 0.0572 -0.2625   -0.7579 0.0627 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7957 0.0643 -0.3469   -0.7931 0.0664 -0.3469   -0.7897 0.0667 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.3469   -0.7897 0.0667 -0.3469   -0.7875 0.065 -0.3469   -0.796 0.0615 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 0.0664 -0.2625   -0.7957 0.0643 -0.2625   -0.7897 0.0667 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.2625   -0.796 0.0615 -0.2625   -0.7875 0.065 -0.2625   -0.7897 0.0667 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.2625   -0.7811 0.0581 -0.2625   -0.7875 0.065 -0.2625   -0.796 0.0615 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 -0.3469   -0.7956 0.0521 -0.3469   -0.796 0.0615 -0.3469   -0.7875 0.065 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.3469   -0.7811 0.0581 -0.3469   -0.7688 0.0572 -0.3469   -0.8036 0.0428 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 0.0572 -0.2625   -0.7811 0.0581 -0.2625   -0.7956 0.0521 -0.2625   -0.8036 0.0428 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 -0.3469   -0.7875 0.065 -0.2625   -0.7811 0.0581 -0.2625   -0.7811 0.0581 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 -0.3469   -0.7811 0.0581 -0.2625   -0.7688 0.0572 -0.2625   -0.7688 0.0572 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.2625   -0.7957 0.0643 -0.3469   -0.796 0.0615 -0.3469   -0.796 0.0615 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 0.0664 -0.2625   -0.7931 0.0664 -0.3469   -0.7957 0.0643 -0.3469   -0.7957 0.0643 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 0.0667 -0.2625   -0.7897 0.0667 -0.3469   -0.7931 0.0664 -0.3469   -0.7931 0.0664 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 -0.2625   -0.7875 0.065 -0.3469   -0.7897 0.0667 -0.3469   -0.7897 0.0667 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 0.0615 -0.3469   -0.7956 0.0521 -0.3469   -0.7956 0.0521 -0.2625   -0.796 0.0615 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.3469   -0.8036 0.0428 -0.3469   -0.8036 0.0428 -0.2625   -0.7956 0.0521 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8311 0.039 -0.3469   -0.8295 0.042 -0.3469   -0.8265 0.0436 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.3469   -0.8265 0.0436 -0.3469   -0.8238 0.0428 -0.3469   -0.8303 0.0363 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 0.042 -0.2625   -0.8311 0.039 -0.2625   -0.8265 0.0436 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.2625   -0.8303 0.0363 -0.2625   -0.8238 0.0428 -0.2625   -0.8265 0.0436 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.2625   -0.8153 0.0389 -0.2625   -0.8238 0.0428 -0.2625   -0.8303 0.0363 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 -0.3469   -0.8264 0.0278 -0.3469   -0.8303 0.0363 -0.3469   -0.8238 0.0428 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.3469   -0.8153 0.0389 -0.3469   -0.8036 0.0428 -0.3469   -0.8303 0.0161 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 0.0428 -0.2625   -0.8153 0.0389 -0.2625   -0.8264 0.0278 -0.2625   -0.8303 0.0161 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 -0.3469   -0.8238 0.0428 -0.2625   -0.8153 0.0389 -0.2625   -0.8153 0.0389 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 -0.3469   -0.8153 0.0389 -0.2625   -0.8036 0.0428 -0.2625   -0.8036 0.0428 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.2625   -0.8311 0.039 -0.3469   -0.8303 0.0363 -0.3469   -0.8303 0.0363 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 0.042 -0.2625   -0.8295 0.042 -0.3469   -0.8311 0.039 -0.3469   -0.8311 0.039 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 0.0436 -0.2625   -0.8265 0.0436 -0.3469   -0.8295 0.042 -0.3469   -0.8295 0.042 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 -0.2625   -0.8238 0.0428 -0.3469   -0.8265 0.0436 -0.3469   -0.8265 0.0436 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0363 -0.3469   -0.8264 0.0278 -0.3469   -0.8264 0.0278 -0.2625   -0.8303 0.0363 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.3469   -0.8303 0.0161 -0.3469   -0.8303 0.0161 -0.2625   -0.8264 0.0278 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8542 0.0022 -0.3469   -0.8539 0.0056 -0.3469   -0.8518 0.0082 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.3469   -0.8518 0.0082 -0.3469   -0.849 0.0085 -0.3469   -0.8525 -0 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 0.0056 -0.2625   -0.8542 0.0022 -0.2625   -0.8518 0.0082 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.2625   -0.8525 -0 -0.2625   -0.849 0.0085 -0.2625   -0.8518 0.0082 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.2625   -0.8396 0.0081 -0.2625   -0.849 0.0085 -0.2625   -0.8525 -0 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 -0.3469   -0.8456 -0.0064 -0.3469   -0.8525 -0 -0.3469   -0.849 0.0085 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.3469   -0.8396 0.0081 -0.3469   -0.8303 0.0161 -0.3469   -0.8447 -0.0187 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0161 -0.2625   -0.8396 0.0081 -0.2625   -0.8456 -0.0064 -0.2625   -0.8447 -0.0187 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 -0.3469   -0.849 0.0085 -0.2625   -0.8396 0.0081 -0.2625   -0.8396 0.0081 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 -0.3469   -0.8396 0.0081 -0.2625   -0.8303 0.0161 -0.2625   -0.8303 0.0161 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.2625   -0.8542 0.0022 -0.3469   -0.8525 -0 -0.3469   -0.8525 -0 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 0.0056 -0.2625   -0.8539 0.0056 -0.3469   -0.8542 0.0022 -0.3469   -0.8542 0.0022 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 0.0082 -0.2625   -0.8518 0.0082 -0.3469   -0.8539 0.0056 -0.3469   -0.8539 0.0056 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 -0.2625   -0.849 0.0085 -0.3469   -0.8518 0.0082 -0.3469   -0.8518 0.0082 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0 -0.3469   -0.8456 -0.0064 -0.3469   -0.8456 -0.0064 -0.2625   -0.8525 -0 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.3469   -0.8447 -0.0187 -0.3469   -0.8447 -0.0187 -0.2625   -0.8456 -0.0064 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8615 -0.0407 -0.3469   -0.8625 -0.0375 -0.3469   -0.8615 -0.0343 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.3469   -0.8615 -0.0343 -0.3469   -0.859 -0.0329 -0.3469   -0.859 -0.0421 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8625 -0.0375 -0.2625   -0.8615 -0.0407 -0.2625   -0.8615 -0.0343 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.2625   -0.859 -0.0421 -0.2625   -0.859 -0.0329 -0.2625   -0.8615 -0.0343 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.2625   -0.8502 -0.0296 -0.2625   -0.859 -0.0329 -0.2625   -0.859 -0.0421 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 -0.3469   -0.8502 -0.0454 -0.3469   -0.859 -0.0421 -0.3469   -0.859 -0.0329 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.3469   -0.8502 -0.0296 -0.3469   -0.8447 -0.0187 -0.3469   -0.8447 -0.0563 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0187 -0.2625   -0.8502 -0.0296 -0.2625   -0.8502 -0.0454 -0.2625   -0.8447 -0.0563 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 -0.3469   -0.859 -0.0329 -0.2625   -0.8502 -0.0296 -0.2625   -0.8502 -0.0296 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 -0.3469   -0.8502 -0.0296 -0.2625   -0.8447 -0.0187 -0.2625   -0.8447 -0.0187 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.2625   -0.8615 -0.0407 -0.3469   -0.859 -0.0421 -0.3469   -0.859 -0.0421 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 -0.0375 -0.2625   -0.8625 -0.0375 -0.3469   -0.8615 -0.0407 -0.3469   -0.8615 -0.0407 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0343 -0.2625   -0.8615 -0.0343 -0.3469   -0.8625 -0.0375 -0.3469   -0.8625 -0.0375 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 -0.2625   -0.859 -0.0329 -0.3469   -0.8615 -0.0343 -0.3469   -0.8615 -0.0343 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0421 -0.3469   -0.8502 -0.0454 -0.3469   -0.8502 -0.0454 -0.2625   -0.859 -0.0421 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.3469   -0.8447 -0.0563 -0.3469   -0.8447 -0.0563 -0.2625   -0.8502 -0.0454 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8518 -0.0832 -0.3469   -0.8539 -0.0806 -0.3469   -0.8542 -0.0772 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.3469   -0.8542 -0.0772 -0.3469   -0.8525 -0.075 -0.3469   -0.849 -0.0835 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 -0.0806 -0.2625   -0.8518 -0.0832 -0.2625   -0.8542 -0.0772 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.2625   -0.849 -0.0835 -0.2625   -0.8525 -0.075 -0.2625   -0.8542 -0.0772 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.2625   -0.8456 -0.0686 -0.2625   -0.8525 -0.075 -0.2625   -0.849 -0.0835 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 -0.3469   -0.8396 -0.0831 -0.3469   -0.849 -0.0835 -0.3469   -0.8525 -0.075 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.3469   -0.8456 -0.0686 -0.3469   -0.8447 -0.0563 -0.3469   -0.8303 -0.0911 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.2625   -0.8456 -0.0686 -0.2625   -0.8396 -0.0831 -0.2625   -0.8303 -0.0911 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 -0.3469   -0.8525 -0.075 -0.2625   -0.8456 -0.0686 -0.2625   -0.8456 -0.0686 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 -0.3469   -0.8456 -0.0686 -0.2625   -0.8447 -0.0563 -0.2625   -0.8447 -0.0563 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.2625   -0.8518 -0.0832 -0.3469   -0.849 -0.0835 -0.3469   -0.849 -0.0835 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 -0.0806 -0.2625   -0.8539 -0.0806 -0.3469   -0.8518 -0.0832 -0.3469   -0.8518 -0.0832 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 -0.0772 -0.2625   -0.8542 -0.0772 -0.3469   -0.8539 -0.0806 -0.3469   -0.8539 -0.0806 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 -0.2625   -0.8525 -0.075 -0.3469   -0.8542 -0.0772 -0.3469   -0.8542 -0.0772 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 -0.0835 -0.3469   -0.8396 -0.0831 -0.3469   -0.8396 -0.0831 -0.2625   -0.849 -0.0835 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.3469   -0.8303 -0.0911 -0.3469   -0.8303 -0.0911 -0.2625   -0.8396 -0.0831 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8265 -0.1186 -0.3469   -0.8295 -0.117 -0.3469   -0.8311 -0.114 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.3469   -0.8311 -0.114 -0.3469   -0.8303 -0.1113 -0.3469   -0.8238 -0.1178 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 -0.117 -0.2625   -0.8265 -0.1186 -0.2625   -0.8311 -0.114 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.2625   -0.8238 -0.1178 -0.2625   -0.8303 -0.1113 -0.2625   -0.8311 -0.114 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.2625   -0.8264 -0.1028 -0.2625   -0.8303 -0.1113 -0.2625   -0.8238 -0.1178 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 -0.3469   -0.8153 -0.1139 -0.3469   -0.8238 -0.1178 -0.3469   -0.8303 -0.1113 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.3469   -0.8264 -0.1028 -0.3469   -0.8303 -0.0911 -0.3469   -0.8036 -0.1178 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.2625   -0.8264 -0.1028 -0.2625   -0.8153 -0.1139 -0.2625   -0.8036 -0.1178 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 -0.3469   -0.8303 -0.1113 -0.2625   -0.8264 -0.1028 -0.2625   -0.8264 -0.1028 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 -0.3469   -0.8264 -0.1028 -0.2625   -0.8303 -0.0911 -0.2625   -0.8303 -0.0911 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.2625   -0.8265 -0.1186 -0.3469   -0.8238 -0.1178 -0.3469   -0.8238 -0.1178 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 -0.117 -0.2625   -0.8295 -0.117 -0.3469   -0.8265 -0.1186 -0.3469   -0.8265 -0.1186 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 -0.114 -0.2625   -0.8311 -0.114 -0.3469   -0.8295 -0.117 -0.3469   -0.8295 -0.117 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 -0.2625   -0.8303 -0.1113 -0.3469   -0.8311 -0.114 -0.3469   -0.8311 -0.114 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 -0.1178 -0.3469   -0.8153 -0.1139 -0.3469   -0.8153 -0.1139 -0.2625   -0.8238 -0.1178 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.3469   -0.8036 -0.1178 -0.3469   -0.8036 -0.1178 -0.2625   -0.8153 -0.1139 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7897 -0.1417 -0.3469   -0.7931 -0.1414 -0.3469   -0.7957 -0.1393 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.3469   -0.7957 -0.1393 -0.3469   -0.796 -0.1365 -0.3469   -0.7875 -0.14 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 -0.1414 -0.2625   -0.7897 -0.1417 -0.2625   -0.7957 -0.1393 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.2625   -0.7875 -0.14 -0.2625   -0.796 -0.1365 -0.2625   -0.7957 -0.1393 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.2625   -0.7956 -0.1271 -0.2625   -0.796 -0.1365 -0.2625   -0.7875 -0.14 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 -0.3469   -0.7811 -0.1331 -0.3469   -0.7875 -0.14 -0.3469   -0.796 -0.1365 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.3469   -0.7956 -0.1271 -0.3469   -0.8036 -0.1178 -0.3469   -0.7688 -0.1322 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.2625   -0.7956 -0.1271 -0.2625   -0.7811 -0.1331 -0.2625   -0.7688 -0.1322 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 -0.3469   -0.796 -0.1365 -0.2625   -0.7956 -0.1271 -0.2625   -0.7956 -0.1271 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 -0.3469   -0.7956 -0.1271 -0.2625   -0.8036 -0.1178 -0.2625   -0.8036 -0.1178 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.2625   -0.7897 -0.1417 -0.3469   -0.7875 -0.14 -0.3469   -0.7875 -0.14 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 -0.1414 -0.2625   -0.7931 -0.1414 -0.3469   -0.7897 -0.1417 -0.3469   -0.7897 -0.1417 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 -0.1393 -0.2625   -0.7957 -0.1393 -0.3469   -0.7931 -0.1414 -0.3469   -0.7931 -0.1414 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 -0.2625   -0.796 -0.1365 -0.3469   -0.7957 -0.1393 -0.3469   -0.7957 -0.1393 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 -0.14 -0.3469   -0.7811 -0.1331 -0.3469   -0.7811 -0.1331 -0.2625   -0.7875 -0.14 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.3469   -0.7688 -0.1322 -0.3469   -0.7688 -0.1322 -0.2625   -0.7811 -0.1331 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7468 -0.149 -0.3469   -0.75 -0.15 -0.3469   -0.7532 -0.149 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.3469   -0.7532 -0.149 -0.3469   -0.7546 -0.1465 -0.3469   -0.7454 -0.1465 -0.3469 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.15 -0.2625   -0.7468 -0.149 -0.2625   -0.7532 -0.149 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.2625   -0.7454 -0.1465 -0.2625   -0.7546 -0.1465 -0.2625   -0.7532 -0.149 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.2625   -0.7579 -0.1377 -0.2625   -0.7546 -0.1465 -0.2625   -0.7454 -0.1465 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 -0.3469   -0.7421 -0.1377 -0.3469   -0.7454 -0.1465 -0.3469   -0.7546 -0.1465 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.3469   -0.7579 -0.1377 -0.3469   -0.7688 -0.1322 -0.3469   -0.7312 -0.1322 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 -0.2625   -0.7579 -0.1377 -0.2625   -0.7421 -0.1377 -0.2625   -0.7312 -0.1322 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 -0.3469   -0.7546 -0.1465 -0.2625   -0.7579 -0.1377 -0.2625   -0.7579 -0.1377 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 -0.3469   -0.7579 -0.1377 -0.2625   -0.7688 -0.1322 -0.2625   -0.7688 -0.1322 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.2625   -0.7468 -0.149 -0.3469   -0.7454 -0.1465 -0.3469   -0.7454 -0.1465 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.15 -0.2625   -0.75 -0.15 -0.3469   -0.7468 -0.149 -0.3469   -0.7468 -0.149 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 -0.149 -0.2625   -0.7532 -0.149 -0.3469   -0.75 -0.15 -0.3469   -0.75 -0.15 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 -0.2625   -0.7546 -0.1465 -0.3469   -0.7532 -0.149 -0.3469   -0.7532 -0.149 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 -0.1465 -0.3469   -0.7421 -0.1377 -0.3469   -0.7421 -0.1377 -0.2625   -0.7454 -0.1465 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.3469   -0.7312 -0.1322 -0.3469   -0.7312 -0.1322 -0.2625   -0.7421 -0.1377 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 -0.3469   -0.5625 -0.15 -0.3469   -0.5625 -0.15 -0.2625   -0.675 -0.15 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 -0.3469   -0.5625 0.075 -0.3469   -0.5625 -0.15 -0.3469   -0.675 -0.15 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 -0.2625   -0.5625 0.075 -0.2625   -0.5625 0.075 -0.3469   -0.675 0.075 -0.3469 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 -0.2625   -0.5625 -0.15 -0.2625   -0.5625 0.075 -0.2625   -0.675 0.075 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.0938 -0.1313   -0.75 -0.1125 -0.1125   -0.7787 -0.1068 -0.1125   -0.7715 -0.0895 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 -0.0895 -0.1313   -0.7787 -0.1068 -0.1125   -0.803 -0.0905 -0.1125   -0.7898 -0.0773 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 -0.0773 -0.1313   -0.803 -0.0905 -0.1125   -0.8193 -0.0662 -0.1125   -0.802 -0.059 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.059 -0.1313   -0.8193 -0.0662 -0.1125   -0.825 -0.0375 -0.1125   -0.8063 -0.0375 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8063 -0.0375 -0.1313   -0.825 -0.0375 -0.1125   -0.8193 -0.0088 -0.1125   -0.802 -0.016 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.802 -0.016 -0.1313   -0.8193 -0.0088 -0.1125   -0.803 0.0155 -0.1125   -0.7898 0.0023 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7898 0.0023 -0.1313   -0.803 0.0155 -0.1125   -0.7787 0.0318 -0.1125   -0.7715 0.0145 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7715 0.0145 -0.1313   -0.7787 0.0318 -0.1125   -0.75 0.0375 -0.1125   -0.75 0.0188 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.0188 -0.1313   -0.75 0.0375 -0.1125   -0.7213 0.0318 -0.1125   -0.7285 0.0145 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 0.0145 -0.1313   -0.7213 0.0318 -0.1125   -0.697 0.0155 -0.1125   -0.7102 0.0023 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 0.0023 -0.1313   -0.697 0.0155 -0.1125   -0.6807 -0.0088 -0.1125   -0.698 -0.016 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.016 -0.1313   -0.6807 -0.0088 -0.1125   -0.675 -0.0375 -0.1125   -0.6938 -0.0375 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6938 -0.0375 -0.1313   -0.675 -0.0375 -0.1125   -0.6807 -0.0662 -0.1125   -0.698 -0.059 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.698 -0.059 -0.1313   -0.6807 -0.0662 -0.1125   -0.697 -0.0905 -0.1125   -0.7102 -0.0773 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7102 -0.0773 -0.1313   -0.697 -0.0905 -0.1125   -0.7213 -0.1068 -0.1125   -0.7285 -0.0895 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7285 -0.0895 -0.1313   -0.7213 -0.1068 -0.1125   -0.75 -0.1125 -0.1125   -0.75 -0.0938 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.75 -0.0938 -0.1313   -0.7715 -0.0895 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7715 -0.0895 -0.1313   -0.7898 -0.0773 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7898 -0.0773 -0.1313   -0.802 -0.059 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.802 -0.059 -0.1313   -0.8063 -0.0375 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.8063 -0.0375 -0.1313   -0.802 -0.016 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.802 -0.016 -0.1313   -0.7898 0.0023 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7898 0.0023 -0.1313   -0.7715 0.0145 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7715 0.0145 -0.1313   -0.75 0.0188 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.75 0.0188 -0.1313   -0.7285 0.0145 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7285 0.0145 -0.1313   -0.7102 0.0023 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7102 0.0023 -0.1313   -0.698 -0.016 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.698 -0.016 -0.1313   -0.6938 -0.0375 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.6938 -0.0375 -0.1313   -0.698 -0.059 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.698 -0.059 -0.1313   -0.7102 -0.0773 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7102 -0.0773 -0.1313   -0.7285 -0.0895 -0.1313 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.0375 -0.1313   -0.7285 -0.0895 -0.1313   -0.75 -0.0938 -0.1313 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.1125   -0.675 -0.15 -0.1125   -0.675 -0.15 -0.0281   -0.7088 -0.15 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 -0.1125   -0.675 0.075 -0.1125   -0.675 -0.15 -0.1125   -0.7088 -0.15 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 0.075 -0.0281   -0.675 0.075 -0.0281   -0.675 0.075 -0.1125   -0.7088 0.075 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.0281   -0.675 -0.15 -0.0281   -0.675 0.075 -0.0281   -0.7088 0.075 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.0281   -0.7125 0.065 -0.0281   -0.7189 0.0581 -0.0281   -0.7189 -0.1331 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7088 -0.15 -0.0281   -0.7088 0.075 -0.0281   -0.7125 0.065 -0.0281   -0.7125 -0.14 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 -0.0281   -0.7189 -0.1331 -0.0281   -0.7189 0.0581 -0.0281   -0.7312 0.0572 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 -0.0281   -0.7312 -0.1322 -0.0281   -0.7312 0.0572 -0.0281   -0.7688 0.0572 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.0281   -0.7688 -0.1322 -0.0281   -0.7688 0.0572 -0.0281   -0.8036 0.0428 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.0281   -0.8036 -0.1178 -0.0281   -0.8036 0.0428 -0.0281   -0.8303 0.0161 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.0281   -0.8303 -0.0911 -0.0281   -0.8303 0.0161 -0.0281   -0.8447 -0.0187 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.1125   -0.7125 0.065 -0.1125   -0.7088 0.075 -0.1125   -0.7088 -0.15 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.1125   -0.7125 -0.14 -0.1125   -0.7189 -0.1331 -0.1125   -0.7189 0.0581 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 -0.1322 -0.1125   -0.7688 -0.1322 -0.1125   -0.7688 0.0572 -0.1125   -0.7312 0.0572 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 -0.1125   -0.7189 0.0581 -0.1125   -0.7189 -0.1331 -0.1125   -0.7312 -0.1322 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.1125   -0.8036 0.0428 -0.1125   -0.7688 0.0572 -0.1125   -0.7688 -0.1322 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.1125   -0.8303 0.0161 -0.1125   -0.8036 0.0428 -0.1125   -0.8036 -0.1178 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.1125   -0.8447 -0.0187 -0.1125   -0.8303 0.0161 -0.1125   -0.8303 -0.0911 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.1125   -0.7189 0.0581 -0.1125   -0.7189 0.0581 -0.0281   -0.7125 0.065 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 0.0581 -0.1125   -0.7312 0.0572 -0.1125   -0.7312 0.0572 -0.0281   -0.7189 0.0581 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.065 -0.1125   -0.7125 0.065 -0.0281   -0.7088 0.075 -0.0281   -0.7088 0.075 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.1125   -0.7125 -0.14 -0.0281   -0.7189 -0.1331 -0.0281   -0.7189 -0.1331 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7189 -0.1331 -0.1125   -0.7189 -0.1331 -0.0281   -0.7312 -0.1322 -0.0281   -0.7312 -0.1322 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 -0.14 -0.1125   -0.7088 -0.15 -0.1125   -0.7088 -0.15 -0.0281   -0.7125 -0.14 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7532 0.074 -0.0281   -0.7468 0.074 -0.0281   -0.75 0.075 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.0281   -0.7546 0.0715 -0.0281   -0.7454 0.0715 -0.0281   -0.7468 0.074 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 0.075 -0.1125   -0.7468 0.074 -0.1125   -0.7532 0.074 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.1125   -0.7468 0.074 -0.1125   -0.7454 0.0715 -0.1125   -0.7546 0.0715 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.1125   -0.7546 0.0715 -0.1125   -0.7454 0.0715 -0.1125   -0.7421 0.0627 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 -0.0281   -0.7454 0.0715 -0.0281   -0.7546 0.0715 -0.0281   -0.7579 0.0627 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.0281   -0.7688 0.0572 -0.0281   -0.7312 0.0572 -0.0281   -0.7421 0.0627 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7312 0.0572 -0.1125   -0.7688 0.0572 -0.1125   -0.7579 0.0627 -0.1125   -0.7421 0.0627 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 -0.0281   -0.7421 0.0627 -0.0281   -0.7421 0.0627 -0.1125   -0.7454 0.0715 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 0.0627 -0.0281   -0.7312 0.0572 -0.0281   -0.7312 0.0572 -0.1125   -0.7421 0.0627 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 0.074 -0.1125   -0.7546 0.0715 -0.1125   -0.7546 0.0715 -0.0281   -0.7532 0.074 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 0.075 -0.1125   -0.7532 0.074 -0.1125   -0.7532 0.074 -0.0281   -0.75 0.075 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 0.074 -0.1125   -0.75 0.075 -0.1125   -0.75 0.075 -0.0281   -0.7468 0.074 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 0.0715 -0.1125   -0.7468 0.074 -0.1125   -0.7468 0.074 -0.0281   -0.7454 0.0715 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 0.0715 -0.0281   -0.7546 0.0715 -0.1125   -0.7579 0.0627 -0.1125   -0.7579 0.0627 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 0.0627 -0.0281   -0.7579 0.0627 -0.1125   -0.7688 0.0572 -0.1125   -0.7688 0.0572 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7957 0.0643 -0.0281   -0.7897 0.0667 -0.0281   -0.7931 0.0664 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.0281   -0.796 0.0615 -0.0281   -0.7875 0.065 -0.0281   -0.7897 0.0667 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 0.0664 -0.1125   -0.7897 0.0667 -0.1125   -0.7957 0.0643 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.1125   -0.7897 0.0667 -0.1125   -0.7875 0.065 -0.1125   -0.796 0.0615 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.1125   -0.796 0.0615 -0.1125   -0.7875 0.065 -0.1125   -0.7811 0.0581 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 -0.0281   -0.7875 0.065 -0.0281   -0.796 0.0615 -0.0281   -0.7956 0.0521 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.0281   -0.8036 0.0428 -0.0281   -0.7688 0.0572 -0.0281   -0.7811 0.0581 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 0.0572 -0.1125   -0.8036 0.0428 -0.1125   -0.7956 0.0521 -0.1125   -0.7811 0.0581 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 -0.0281   -0.7811 0.0581 -0.0281   -0.7811 0.0581 -0.1125   -0.7875 0.065 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 0.0581 -0.0281   -0.7688 0.0572 -0.0281   -0.7688 0.0572 -0.1125   -0.7811 0.0581 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 0.0643 -0.1125   -0.796 0.0615 -0.1125   -0.796 0.0615 -0.0281   -0.7957 0.0643 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 0.0664 -0.1125   -0.7957 0.0643 -0.1125   -0.7957 0.0643 -0.0281   -0.7931 0.0664 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 0.0667 -0.1125   -0.7931 0.0664 -0.1125   -0.7931 0.0664 -0.0281   -0.7897 0.0667 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.065 -0.1125   -0.7897 0.0667 -0.1125   -0.7897 0.0667 -0.0281   -0.7875 0.065 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 0.0615 -0.0281   -0.796 0.0615 -0.1125   -0.7956 0.0521 -0.1125   -0.7956 0.0521 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 0.0521 -0.0281   -0.7956 0.0521 -0.1125   -0.8036 0.0428 -0.1125   -0.8036 0.0428 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8311 0.039 -0.0281   -0.8265 0.0436 -0.0281   -0.8295 0.042 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.0281   -0.8303 0.0363 -0.0281   -0.8238 0.0428 -0.0281   -0.8265 0.0436 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 0.042 -0.1125   -0.8265 0.0436 -0.1125   -0.8311 0.039 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.1125   -0.8265 0.0436 -0.1125   -0.8238 0.0428 -0.1125   -0.8303 0.0363 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.1125   -0.8303 0.0363 -0.1125   -0.8238 0.0428 -0.1125   -0.8153 0.0389 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 -0.0281   -0.8238 0.0428 -0.0281   -0.8303 0.0363 -0.0281   -0.8264 0.0278 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.0281   -0.8303 0.0161 -0.0281   -0.8036 0.0428 -0.0281   -0.8153 0.0389 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 0.0428 -0.1125   -0.8303 0.0161 -0.1125   -0.8264 0.0278 -0.1125   -0.8153 0.0389 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 -0.0281   -0.8153 0.0389 -0.0281   -0.8153 0.0389 -0.1125   -0.8238 0.0428 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 0.0389 -0.0281   -0.8036 0.0428 -0.0281   -0.8036 0.0428 -0.1125   -0.8153 0.0389 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 0.039 -0.1125   -0.8303 0.0363 -0.1125   -0.8303 0.0363 -0.0281   -0.8311 0.039 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 0.042 -0.1125   -0.8311 0.039 -0.1125   -0.8311 0.039 -0.0281   -0.8295 0.042 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 0.0436 -0.1125   -0.8295 0.042 -0.1125   -0.8295 0.042 -0.0281   -0.8265 0.0436 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 0.0428 -0.1125   -0.8265 0.0436 -0.1125   -0.8265 0.0436 -0.0281   -0.8238 0.0428 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0363 -0.0281   -0.8303 0.0363 -0.1125   -0.8264 0.0278 -0.1125   -0.8264 0.0278 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 0.0278 -0.0281   -0.8264 0.0278 -0.1125   -0.8303 0.0161 -0.1125   -0.8303 0.0161 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8542 0.0022 -0.0281   -0.8518 0.0082 -0.0281   -0.8539 0.0056 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.0281   -0.8525 -0 -0.0281   -0.849 0.0085 -0.0281   -0.8518 0.0082 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 0.0056 -0.1125   -0.8518 0.0082 -0.1125   -0.8542 0.0022 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.1125   -0.8518 0.0082 -0.1125   -0.849 0.0085 -0.1125   -0.8525 -0 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.1125   -0.8525 -0 -0.1125   -0.849 0.0085 -0.1125   -0.8396 0.0081 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 -0.0281   -0.849 0.0085 -0.0281   -0.8525 -0 -0.0281   -0.8456 -0.0064 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.0281   -0.8447 -0.0187 -0.0281   -0.8303 0.0161 -0.0281   -0.8396 0.0081 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 0.0161 -0.1125   -0.8447 -0.0187 -0.1125   -0.8456 -0.0064 -0.1125   -0.8396 0.0081 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 -0.0281   -0.8396 0.0081 -0.0281   -0.8396 0.0081 -0.1125   -0.849 0.0085 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 0.0081 -0.0281   -0.8303 0.0161 -0.0281   -0.8303 0.0161 -0.1125   -0.8396 0.0081 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 0.0022 -0.1125   -0.8525 -0 -0.1125   -0.8525 -0 -0.0281   -0.8542 0.0022 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 0.0056 -0.1125   -0.8542 0.0022 -0.1125   -0.8542 0.0022 -0.0281   -0.8539 0.0056 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 0.0082 -0.1125   -0.8539 0.0056 -0.1125   -0.8539 0.0056 -0.0281   -0.8518 0.0082 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 0.0085 -0.1125   -0.8518 0.0082 -0.1125   -0.8518 0.0082 -0.0281   -0.849 0.0085 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0 -0.0281   -0.8525 -0 -0.1125   -0.8456 -0.0064 -0.1125   -0.8456 -0.0064 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0064 -0.0281   -0.8456 -0.0064 -0.1125   -0.8447 -0.0187 -0.1125   -0.8447 -0.0187 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8615 -0.0407 -0.0281   -0.8615 -0.0343 -0.0281   -0.8625 -0.0375 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.0281   -0.859 -0.0421 -0.0281   -0.859 -0.0329 -0.0281   -0.8615 -0.0343 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8625 -0.0375 -0.1125   -0.8615 -0.0343 -0.1125   -0.8615 -0.0407 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.1125   -0.8615 -0.0343 -0.1125   -0.859 -0.0329 -0.1125   -0.859 -0.0421 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.1125   -0.859 -0.0421 -0.1125   -0.859 -0.0329 -0.1125   -0.8502 -0.0296 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 -0.0281   -0.859 -0.0329 -0.0281   -0.859 -0.0421 -0.0281   -0.8502 -0.0454 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.0281   -0.8447 -0.0563 -0.0281   -0.8447 -0.0187 -0.0281   -0.8502 -0.0296 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0187 -0.1125   -0.8447 -0.0563 -0.1125   -0.8502 -0.0454 -0.1125   -0.8502 -0.0296 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 -0.0281   -0.8502 -0.0296 -0.0281   -0.8502 -0.0296 -0.1125   -0.859 -0.0329 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0296 -0.0281   -0.8447 -0.0187 -0.0281   -0.8447 -0.0187 -0.1125   -0.8502 -0.0296 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0407 -0.1125   -0.859 -0.0421 -0.1125   -0.859 -0.0421 -0.0281   -0.8615 -0.0407 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 -0.0375 -0.1125   -0.8615 -0.0407 -0.1125   -0.8615 -0.0407 -0.0281   -0.8625 -0.0375 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8615 -0.0343 -0.1125   -0.8625 -0.0375 -0.1125   -0.8625 -0.0375 -0.0281   -0.8615 -0.0343 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0329 -0.1125   -0.8615 -0.0343 -0.1125   -0.8615 -0.0343 -0.0281   -0.859 -0.0329 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.859 -0.0421 -0.0281   -0.859 -0.0421 -0.1125   -0.8502 -0.0454 -0.1125   -0.8502 -0.0454 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8502 -0.0454 -0.0281   -0.8502 -0.0454 -0.1125   -0.8447 -0.0563 -0.1125   -0.8447 -0.0563 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8518 -0.0832 -0.0281   -0.8542 -0.0772 -0.0281   -0.8539 -0.0806 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.0281   -0.849 -0.0835 -0.0281   -0.8525 -0.075 -0.0281   -0.8542 -0.0772 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8539 -0.0806 -0.1125   -0.8542 -0.0772 -0.1125   -0.8518 -0.0832 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.1125   -0.8542 -0.0772 -0.1125   -0.8525 -0.075 -0.1125   -0.849 -0.0835 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.1125   -0.849 -0.0835 -0.1125   -0.8525 -0.075 -0.1125   -0.8456 -0.0686 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 -0.0281   -0.8525 -0.075 -0.0281   -0.849 -0.0835 -0.0281   -0.8396 -0.0831 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.0281   -0.8303 -0.0911 -0.0281   -0.8447 -0.0563 -0.0281   -0.8456 -0.0686 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8447 -0.0563 -0.1125   -0.8303 -0.0911 -0.1125   -0.8396 -0.0831 -0.1125   -0.8456 -0.0686 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 -0.0281   -0.8456 -0.0686 -0.0281   -0.8456 -0.0686 -0.1125   -0.8525 -0.075 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8456 -0.0686 -0.0281   -0.8447 -0.0563 -0.0281   -0.8447 -0.0563 -0.1125   -0.8456 -0.0686 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8518 -0.0832 -0.1125   -0.849 -0.0835 -0.1125   -0.849 -0.0835 -0.0281   -0.8518 -0.0832 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8539 -0.0806 -0.1125   -0.8518 -0.0832 -0.1125   -0.8518 -0.0832 -0.0281   -0.8539 -0.0806 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8542 -0.0772 -0.1125   -0.8539 -0.0806 -0.1125   -0.8539 -0.0806 -0.0281   -0.8542 -0.0772 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8525 -0.075 -0.1125   -0.8542 -0.0772 -0.1125   -0.8542 -0.0772 -0.0281   -0.8525 -0.075 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.849 -0.0835 -0.0281   -0.849 -0.0835 -0.1125   -0.8396 -0.0831 -0.1125   -0.8396 -0.0831 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8396 -0.0831 -0.0281   -0.8396 -0.0831 -0.1125   -0.8303 -0.0911 -0.1125   -0.8303 -0.0911 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8265 -0.1186 -0.0281   -0.8311 -0.114 -0.0281   -0.8295 -0.117 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.0281   -0.8238 -0.1178 -0.0281   -0.8303 -0.1113 -0.0281   -0.8311 -0.114 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.8295 -0.117 -0.1125   -0.8311 -0.114 -0.1125   -0.8265 -0.1186 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.1125   -0.8311 -0.114 -0.1125   -0.8303 -0.1113 -0.1125   -0.8238 -0.1178 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.1125   -0.8238 -0.1178 -0.1125   -0.8303 -0.1113 -0.1125   -0.8264 -0.1028 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 -0.0281   -0.8303 -0.1113 -0.0281   -0.8238 -0.1178 -0.0281   -0.8153 -0.1139 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.0281   -0.8036 -0.1178 -0.0281   -0.8303 -0.0911 -0.0281   -0.8264 -0.1028 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.0911 -0.1125   -0.8036 -0.1178 -0.1125   -0.8153 -0.1139 -0.1125   -0.8264 -0.1028 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 -0.0281   -0.8264 -0.1028 -0.0281   -0.8264 -0.1028 -0.1125   -0.8303 -0.1113 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8264 -0.1028 -0.0281   -0.8303 -0.0911 -0.0281   -0.8303 -0.0911 -0.1125   -0.8264 -0.1028 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8265 -0.1186 -0.1125   -0.8238 -0.1178 -0.1125   -0.8238 -0.1178 -0.0281   -0.8265 -0.1186 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8295 -0.117 -0.1125   -0.8265 -0.1186 -0.1125   -0.8265 -0.1186 -0.0281   -0.8295 -0.117 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8311 -0.114 -0.1125   -0.8295 -0.117 -0.1125   -0.8295 -0.117 -0.0281   -0.8311 -0.114 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8303 -0.1113 -0.1125   -0.8311 -0.114 -0.1125   -0.8311 -0.114 -0.0281   -0.8303 -0.1113 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8238 -0.1178 -0.0281   -0.8238 -0.1178 -0.1125   -0.8153 -0.1139 -0.1125   -0.8153 -0.1139 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8153 -0.1139 -0.0281   -0.8153 -0.1139 -0.1125   -0.8036 -0.1178 -0.1125   -0.8036 -0.1178 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7897 -0.1417 -0.0281   -0.7957 -0.1393 -0.0281   -0.7931 -0.1414 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.0281   -0.7875 -0.14 -0.0281   -0.796 -0.1365 -0.0281   -0.7957 -0.1393 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7931 -0.1414 -0.1125   -0.7957 -0.1393 -0.1125   -0.7897 -0.1417 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.1125   -0.7957 -0.1393 -0.1125   -0.796 -0.1365 -0.1125   -0.7875 -0.14 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.1125   -0.7875 -0.14 -0.1125   -0.796 -0.1365 -0.1125   -0.7956 -0.1271 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 -0.0281   -0.796 -0.1365 -0.0281   -0.7875 -0.14 -0.0281   -0.7811 -0.1331 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.0281   -0.7688 -0.1322 -0.0281   -0.8036 -0.1178 -0.0281   -0.7956 -0.1271 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8036 -0.1178 -0.1125   -0.7688 -0.1322 -0.1125   -0.7811 -0.1331 -0.1125   -0.7956 -0.1271 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 -0.0281   -0.7956 -0.1271 -0.0281   -0.7956 -0.1271 -0.1125   -0.796 -0.1365 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7956 -0.1271 -0.0281   -0.8036 -0.1178 -0.0281   -0.8036 -0.1178 -0.1125   -0.7956 -0.1271 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7897 -0.1417 -0.1125   -0.7875 -0.14 -0.1125   -0.7875 -0.14 -0.0281   -0.7897 -0.1417 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7931 -0.1414 -0.1125   -0.7897 -0.1417 -0.1125   -0.7897 -0.1417 -0.0281   -0.7931 -0.1414 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7957 -0.1393 -0.1125   -0.7931 -0.1414 -0.1125   -0.7931 -0.1414 -0.0281   -0.7957 -0.1393 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.796 -0.1365 -0.1125   -0.7957 -0.1393 -0.1125   -0.7957 -0.1393 -0.0281   -0.796 -0.1365 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 -0.14 -0.0281   -0.7875 -0.14 -0.1125   -0.7811 -0.1331 -0.1125   -0.7811 -0.1331 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7811 -0.1331 -0.0281   -0.7811 -0.1331 -0.1125   -0.7688 -0.1322 -0.1125   -0.7688 -0.1322 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.7468 -0.149 -0.0281   -0.7532 -0.149 -0.0281   -0.75 -0.15 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.0281   -0.7454 -0.1465 -0.0281   -0.7546 -0.1465 -0.0281   -0.7532 -0.149 -0.0281 LAYER cyclopsurarm
+TRI ld_dark_gray -0.75 -0.15 -0.1125   -0.7532 -0.149 -0.1125   -0.7468 -0.149 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.1125   -0.7532 -0.149 -0.1125   -0.7546 -0.1465 -0.1125   -0.7454 -0.1465 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.1125   -0.7454 -0.1465 -0.1125   -0.7546 -0.1465 -0.1125   -0.7579 -0.1377 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 -0.0281   -0.7546 -0.1465 -0.0281   -0.7454 -0.1465 -0.0281   -0.7421 -0.1377 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.0281   -0.7312 -0.1322 -0.0281   -0.7688 -0.1322 -0.0281   -0.7579 -0.1377 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7688 -0.1322 -0.1125   -0.7312 -0.1322 -0.1125   -0.7421 -0.1377 -0.1125   -0.7579 -0.1377 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 -0.0281   -0.7579 -0.1377 -0.0281   -0.7579 -0.1377 -0.1125   -0.7546 -0.1465 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7579 -0.1377 -0.0281   -0.7688 -0.1322 -0.0281   -0.7688 -0.1322 -0.1125   -0.7579 -0.1377 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7468 -0.149 -0.1125   -0.7454 -0.1465 -0.1125   -0.7454 -0.1465 -0.0281   -0.7468 -0.149 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.75 -0.15 -0.1125   -0.7468 -0.149 -0.1125   -0.7468 -0.149 -0.0281   -0.75 -0.15 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7532 -0.149 -0.1125   -0.75 -0.15 -0.1125   -0.75 -0.15 -0.0281   -0.7532 -0.149 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7546 -0.1465 -0.1125   -0.7532 -0.149 -0.1125   -0.7532 -0.149 -0.0281   -0.7546 -0.1465 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7454 -0.1465 -0.0281   -0.7454 -0.1465 -0.1125   -0.7421 -0.1377 -0.1125   -0.7421 -0.1377 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7421 -0.1377 -0.0281   -0.7421 -0.1377 -0.1125   -0.7312 -0.1322 -0.1125   -0.7312 -0.1322 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 -0.1125   -0.5625 -0.15 -0.1125   -0.5625 -0.15 -0.0281   -0.675 -0.15 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 -0.1125   -0.5625 0.075 -0.1125   -0.5625 -0.15 -0.1125   -0.675 -0.15 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 0.075 -0.0281   -0.5625 0.075 -0.0281   -0.5625 0.075 -0.1125   -0.675 0.075 -0.1125 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.675 -0.15 -0.0281   -0.5625 -0.15 -0.0281   -0.5625 0.075 -0.0281   -0.675 0.075 -0.0281 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 -0.075   -0.4875 0.075 -0.075   -0.4875 0.075 -0.3   0.1125 0.075 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 -0.3   -0.4875 0.075 -0.3   -0.4875 -0.3 -0.3   0.1125 -0.3 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.075 -0.075   0.1125 0.075 -0.075   0.1125 -0.3 -0.075   -0.4875 -0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1125 0.075 -0.075   0.1125 0.075 -0.3   0.1125 -0.3 -0.3   0.1125 -0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 -0.3 -0.375   0.1125 -0.3 -0.3   -0.4875 -0.3 -0.3   -0.4875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 -0.3 0   0.1125 -0.3 -0.075   0.1125 -0.3 -0.3   0.1875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 0   -0.4875 -0.3 -0.075   0.1125 -0.3 -0.075   0.1875 -0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 -0.075   -0.4875 -0.3 0   -0.5063 -0.2813 0   -0.5063 -0.2813 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 -0.225 -0.375   -0.5063 -0.2813 -0.375   -0.5063 -0.2813 0   -0.5625 -0.225 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 -0.3 -0.375   -0.4875 -0.3 -0.3   -0.5063 -0.2813 -0.3   -0.5063 -0.2813 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5063 -0.2813 -0.3   -0.4875 -0.2813 -0.3   -0.4875 -0.2813 -0.075   -0.5063 -0.2813 -0.075 LAYER cyclopsurarm
+TRI ld_dark_gray -0.4875 -0.2813 -0.075   -0.4875 -0.3 -0.075   -0.5063 -0.2813 -0.075 LAYER cyclopsurarm
+TRI ld_dark_gray -0.4875 -0.2813 -0.3   -0.5063 -0.2813 -0.3   -0.4875 -0.3 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.075 -0.3   -0.4875 0.075 -0.075   -0.4875 -0.2813 -0.075   -0.4875 -0.2813 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 0.15 0   0.1875 0.15 -0.375   -0.4875 0.15 -0.375   -0.4875 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 0.15 -0.375   0.1875 -0.3 -0.375   -0.4875 -0.3 -0.375   -0.4875 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.1875 0.15 0   0.1875 -0.3 0   0.1875 -0.3 -0.375   0.1875 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray -0.5625 -0.225 -0.375   -0.4875 -0.225 -0.375   -0.4875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5607 -0.3 -0.3   1.5489 -0.3 -0.3176   1.5489 0 -0.3176   1.5607 0 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6301 -0.3 -0.2364   1.6125 -0.3 -0.2482   1.6125 0 -0.2482   1.6301 0 -0.2364 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6301 0 -0.2364   1.6875 0 -0.225   1.6875 -0.3 -0.225   1.6301 -0.3 -0.2364 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5375 0 -0.375   1.5489 0 -0.3176   1.5489 -0.3 -0.3176   1.5375 -0.3 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.0125 -0.3 -0.3   1.5489 -0.3 -0.3176   1.5607 -0.3 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 -0.3 0   1.6125 -0.3 -0.075   1.6301 -0.3 -0.2364   1.6875 -0.3 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6125 -0.3 -0.2482   1.6301 -0.3 -0.2364   1.6125 -0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 -0.3 0   1.0125 -0.3 -0.075   1.6125 -0.3 -0.075   1.6875 -0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 -0.3 -0.375   1.0125 -0.3 -0.3   1.0125 -0.3 -0.075   0.9375 -0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5375 -0.3 -0.375   1.5489 -0.3 -0.3176   1.0125 -0.3 -0.3   0.9375 -0.3 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.5489 0 -0.3176   1.5375 0 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.5814 0 -0.2689   1.5489 0 -0.3176 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.6301 0 -0.2364   1.5814 0 -0.2689 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.6875 0 -0.225   1.6301 0 -0.2364 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.7449 0 -0.2364   1.6875 0 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.7936 0 -0.2689   1.7449 0 -0.2364 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.8261 0 -0.3176   1.7936 0 -0.2689 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.8375 0 -0.375   1.8261 0 -0.3176 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.8261 0 -0.4324   1.8375 0 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.7936 0 -0.4811   1.8261 0 -0.4324 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.7449 0 -0.5136   1.7936 0 -0.4811 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.6875 0 -0.525   1.7449 0 -0.5136 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.6301 0 -0.5136   1.6875 0 -0.525 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.5814 0 -0.4811   1.6301 0 -0.5136 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.5489 0 -0.4324   1.5814 0 -0.4811 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0 -0.375   1.5375 0 -0.375   1.5489 0 -0.4324 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.075 -0.3   1.6125 0.075 -0.3   1.6125 0.075 -0.075   1.0125 0.075 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 0   1.6875 0.15 0   1.6875 0.15 -0.225   1.5375 0.15 -0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.375   0.9375 0.15 0   1.5375 0.15 -0.225   1.5375 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.5375 0.15 -0.375   1.5489 0.15 -0.3176 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.5489 0.15 -0.3176   1.5814 0.15 -0.2689 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.5814 0.15 -0.2689   1.6301 0.15 -0.2364 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.6301 0.15 -0.2364   1.6875 0.15 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.6875 0.15 -0.225   1.7449 0.15 -0.2364 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.7449 0.15 -0.2364   1.7936 0.15 -0.2689 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.7936 0.15 -0.2689   1.8261 0.15 -0.3176 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.8261 0.15 -0.3176   1.8375 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.8375 0.15 -0.375   1.8261 0.15 -0.4324 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.8261 0.15 -0.4324   1.7936 0.15 -0.4811 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.7936 0.15 -0.4811   1.7449 0.15 -0.5136 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.7449 0.15 -0.5136   1.6875 0.15 -0.525 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.6875 0.15 -0.525   1.6301 0.15 -0.5136 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.6301 0.15 -0.5136   1.5814 0.15 -0.4811 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.5814 0.15 -0.4811   1.5489 0.15 -0.4324 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.375   1.5489 0.15 -0.4324   1.5375 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.5489 0.15 -0.3176   1.5375 0.15 -0.375   1.5375 0.15 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.5814 0.15 -0.2689   1.5489 0.15 -0.3176   1.5375 0.15 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6301 0.15 -0.2364   1.5814 0.15 -0.2689   1.5375 0.15 -0.225 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.15 -0.225   1.6301 0.15 -0.2364   1.5375 0.15 -0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5607 -0.3 -0.3   1.5607 0.075 -0.3   1.0125 0.075 -0.3   1.0125 -0.3 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 -0.3 -0.075   1.6125 0.075 -0.075   1.6125 0.075 -0.2482   1.6125 -0.3 -0.2482 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7449 0 -0.2364   1.7449 0.15 -0.2364   1.6875 0.15 -0.225   1.6875 0 -0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7936 0 -0.2689   1.7936 0.15 -0.2689   1.7449 0.15 -0.2364   1.7449 0 -0.2364 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8261 0 -0.3176   1.8261 0.15 -0.3176   1.7936 0.15 -0.2689   1.7936 0 -0.2689 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8375 0 -0.375   1.8375 0.15 -0.375   1.8261 0.15 -0.3176   1.8261 0 -0.3176 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8261 0 -0.4324   1.8261 0.15 -0.4324   1.8375 0.15 -0.375   1.8375 0 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7936 0 -0.4811   1.7936 0.15 -0.4811   1.8261 0.15 -0.4324   1.8261 0 -0.4324 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7449 0 -0.5136   1.7449 0.15 -0.5136   1.7936 0.15 -0.4811   1.7936 0 -0.4811 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0 -0.525   1.6875 0.15 -0.525   1.7449 0.15 -0.5136   1.7449 0 -0.5136 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6301 0 -0.5136   1.6301 0.15 -0.5136   1.6875 0.15 -0.525   1.6875 0 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5814 0 -0.4811   1.5814 0.15 -0.4811   1.6301 0.15 -0.5136   1.6301 0 -0.5136 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5489 0 -0.4324   1.5489 0.15 -0.4324   1.5814 0.15 -0.4811   1.5814 0 -0.4811 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5375 0 -0.375   1.5375 0.15 -0.375   1.5489 0.15 -0.4324   1.5489 0 -0.4324 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5814 0 -0.2689   1.5814 0.075 -0.2689   1.5489 0.075 -0.3176   1.5489 0 -0.3176 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6301 0 -0.2364   1.6301 0.075 -0.2364   1.5814 0.075 -0.2689   1.5814 0 -0.2689 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.1725 -0.2662   1.6445 -0.1725 -0.2711   1.6445 -0.27 -0.2711   1.6688 -0.27 -0.2662 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6445 -0.1725 -0.4789   1.6688 -0.1725 -0.4838   1.6688 -0.27 -0.4838   1.6445 -0.27 -0.4789 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.1725 -0.4838   1.7306 -0.1725 -0.4789   1.7306 -0.27 -0.4789   1.7063 -0.27 -0.4838 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 -0.1725 -0.2711   1.7063 -0.1725 -0.2662   1.7063 -0.27 -0.2662   1.7306 -0.27 -0.2711 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.27 -0.2662   1.6445 -0.27 -0.2711   1.6409 -0.27 -0.2624   1.6688 -0.27 -0.2569 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6445 -0.27 -0.4789   1.6688 -0.27 -0.4838   1.6688 -0.27 -0.4931   1.6409 -0.27 -0.4876 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.27 -0.4838   1.7306 -0.27 -0.4789   1.7342 -0.27 -0.4876   1.7063 -0.27 -0.4931 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 -0.27 -0.2711   1.7063 -0.27 -0.2662   1.7063 -0.27 -0.2569   1.7342 -0.27 -0.2624 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.27 -0.2569   1.6409 -0.27 -0.2624   1.6409 -0.3 -0.2624   1.6688 -0.3 -0.2569 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6409 -0.27 -0.4876   1.6688 -0.27 -0.4931   1.6688 -0.3 -0.4931   1.6409 -0.3 -0.4876 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.27 -0.4931   1.7342 -0.27 -0.4876   1.7342 -0.3 -0.4876   1.7063 -0.3 -0.4931 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7342 -0.27 -0.2624   1.7063 -0.27 -0.2569   1.7063 -0.3 -0.2569   1.7342 -0.3 -0.2624 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.1875 -0.2662   1.6688 -0.27 -0.2662   1.6688 -0.27 -0.3037   1.6688 -0.1875 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.27 -0.3037   1.6688 -0.27 -0.2569   1.6688 -0.3 -0.2569   1.6688 -0.3 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.3 -0.2569   1.6409 -0.3 -0.2624   1.6588 -0.3 -0.3057   1.6688 -0.3 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6409 -0.3 -0.4876   1.6688 -0.3 -0.4931   1.6688 -0.3 -0.4463   1.6588 -0.3 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.3 -0.4463   1.6688 -0.3 -0.4931   1.6688 -0.27 -0.4931   1.6688 -0.27 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.27 -0.4463   1.6688 -0.27 -0.4838   1.6688 -0.1875 -0.4838   1.6688 -0.1875 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.1875 -0.4838   1.7063 -0.27 -0.4838   1.7063 -0.27 -0.4463   1.7063 -0.1875 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.27 -0.4931   1.7063 -0.3 -0.4931   1.7063 -0.3 -0.4463   1.7063 -0.27 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.3 -0.4931   1.7342 -0.3 -0.4876   1.7162 -0.3 -0.4443   1.7063 -0.3 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7342 -0.3 -0.2624   1.7063 -0.3 -0.2569   1.7063 -0.3 -0.3037   1.7162 -0.3 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.3 -0.2569   1.7063 -0.27 -0.2569   1.7063 -0.27 -0.3037   1.7063 -0.3 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.27 -0.3037   1.7063 -0.27 -0.2662   1.7063 -0.1875 -0.2662   1.7063 -0.1875 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6688 -0.3 -0.3037   1.6588 -0.3 -0.3057   1.6588 -0.1725 -0.3057   1.6688 -0.1725 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6588 -0.3 -0.4443   1.6688 -0.3 -0.4463   1.6688 -0.1725 -0.4463   1.6588 -0.1725 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7063 -0.3 -0.4463   1.7162 -0.3 -0.4443   1.7162 -0.1725 -0.4443   1.7063 -0.1725 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7162 -0.3 -0.3057   1.7063 -0.3 -0.3037   1.7063 -0.1725 -0.3037   1.7162 -0.1725 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0 -0.2625   1.6444 0 -0.2711   1.6444 -0.1725 -0.2711   1.6875 -0.1725 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6444 0 -0.2711   1.608 0 -0.2955   1.608 -0.1725 -0.2955   1.6444 -0.1725 -0.2711 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.608 0 -0.2955   1.5836 0 -0.3319   1.5836 -0.1725 -0.3319   1.608 -0.1725 -0.2955 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 0 -0.3319   1.575 0 -0.375   1.575 -0.1725 -0.375   1.5836 -0.1725 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.575 0 -0.375   1.5836 0 -0.4181   1.5836 -0.1725 -0.4181   1.575 -0.1725 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 0 -0.4181   1.608 0 -0.4545   1.608 -0.1725 -0.4545   1.5836 -0.1725 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.608 0 -0.4545   1.6444 0 -0.4789   1.6444 -0.1725 -0.4789   1.608 -0.1725 -0.4545 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6444 0 -0.4789   1.6875 0 -0.4875   1.6875 -0.1725 -0.4875   1.6444 -0.1725 -0.4789 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0 -0.4875   1.7306 0 -0.4789   1.7306 -0.1725 -0.4789   1.6875 -0.1725 -0.4875 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 0 -0.4789   1.767 0 -0.4545   1.767 -0.1725 -0.4545   1.7306 -0.1725 -0.4789 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.767 0 -0.4545   1.7914 0 -0.4181   1.7914 -0.1725 -0.4181   1.767 -0.1725 -0.4545 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 0 -0.4181   1.8 0 -0.375   1.8 -0.1725 -0.375   1.7914 -0.1725 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8 0 -0.375   1.7914 0 -0.3319   1.7914 -0.1725 -0.3319   1.8 -0.1725 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 0 -0.3319   1.767 0 -0.2955   1.767 -0.1725 -0.2955   1.7914 -0.1725 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.767 0 -0.2955   1.7306 0 -0.2711   1.7306 -0.1725 -0.2711   1.767 -0.1725 -0.2955 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 0 -0.2711   1.6875 0 -0.2625   1.6875 -0.1725 -0.2625   1.7306 -0.1725 -0.2711 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7671 -0.1725 -0.4546   1.7671 -0.27 -0.4546   1.7306 -0.27 -0.4789   1.7306 -0.1725 -0.4789 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 -0.1725 -0.4181   1.7914 -0.27 -0.4181   1.7671 -0.27 -0.4546   1.7671 -0.1725 -0.4546 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8 -0.1725 -0.375   1.8 -0.27 -0.375   1.7914 -0.27 -0.4181   1.7914 -0.1725 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 -0.1725 -0.3319   1.7914 -0.27 -0.3319   1.8 -0.27 -0.375   1.8 -0.1725 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7671 -0.1725 -0.2954   1.7671 -0.27 -0.2954   1.7914 -0.27 -0.3319   1.7914 -0.1725 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 -0.1725 -0.2711   1.7306 -0.27 -0.2711   1.7671 -0.27 -0.2954   1.7671 -0.1725 -0.2954 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6079 -0.1725 -0.2954   1.6079 -0.27 -0.2954   1.6444 -0.27 -0.2711   1.6444 -0.1725 -0.2711 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 -0.1725 -0.3319   1.5836 -0.27 -0.3319   1.6079 -0.27 -0.2954   1.6079 -0.1725 -0.2954 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.575 -0.1725 -0.375   1.575 -0.27 -0.375   1.5836 -0.27 -0.3319   1.5836 -0.1725 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 -0.1725 -0.4181   1.5836 -0.27 -0.4181   1.575 -0.27 -0.375   1.575 -0.1725 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6079 -0.1725 -0.4546   1.6079 -0.27 -0.4546   1.5836 -0.27 -0.4181   1.5836 -0.1725 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6444 -0.1725 -0.4789   1.6444 -0.27 -0.4789   1.6079 -0.27 -0.4546   1.6079 -0.1725 -0.4546 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.27 -0.2888   1.6013 -0.3 -0.2888   1.6409 -0.3 -0.2624   1.6409 -0.27 -0.2624 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.27 -0.3284   1.5749 -0.3 -0.3284   1.6013 -0.3 -0.2888   1.6013 -0.27 -0.2888 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5656 -0.27 -0.375   1.5656 -0.3 -0.375   1.5749 -0.3 -0.3284   1.5749 -0.27 -0.3284 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.27 -0.4216   1.5749 -0.3 -0.4216   1.5656 -0.3 -0.375   1.5656 -0.27 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.27 -0.4612   1.6013 -0.3 -0.4612   1.5749 -0.3 -0.4216   1.5749 -0.27 -0.4216 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6409 -0.27 -0.4876   1.6409 -0.3 -0.4876   1.6013 -0.3 -0.4612   1.6013 -0.27 -0.4612 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.27 -0.4612   1.7737 -0.3 -0.4612   1.7341 -0.3 -0.4876   1.7341 -0.27 -0.4876 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.27 -0.4216   1.8001 -0.3 -0.4216   1.7737 -0.3 -0.4612   1.7737 -0.27 -0.4612 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8094 -0.27 -0.375   1.8094 -0.3 -0.375   1.8001 -0.3 -0.4216   1.8001 -0.27 -0.4216 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.27 -0.3284   1.8001 -0.3 -0.3284   1.8094 -0.3 -0.375   1.8094 -0.27 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.27 -0.2888   1.7737 -0.3 -0.2888   1.8001 -0.3 -0.3284   1.8001 -0.27 -0.3284 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7341 -0.27 -0.2624   1.7341 -0.3 -0.2624   1.7737 -0.3 -0.2888   1.7737 -0.27 -0.2888 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0 -0.3   1.6875 -0.1725 -0.3   1.6588 -0.1725 -0.3057   1.6588 0 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6588 0 -0.3057   1.6588 -0.1725 -0.3057   1.6345 -0.1725 -0.322   1.6345 0 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6345 0 -0.322   1.6345 -0.1725 -0.322   1.6182 -0.1725 -0.3463   1.6182 0 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6182 0 -0.3463   1.6182 -0.1725 -0.3463   1.6125 -0.1725 -0.375   1.6125 0 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 0 -0.375   1.6125 -0.1725 -0.375   1.6182 -0.1725 -0.4037   1.6182 0 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6182 0 -0.4037   1.6182 -0.1725 -0.4037   1.6345 -0.1725 -0.428   1.6345 0 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6345 0 -0.428   1.6345 -0.1725 -0.428   1.6588 -0.1725 -0.4443   1.6588 0 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6588 0 -0.4443   1.6588 -0.1725 -0.4443   1.6875 -0.1725 -0.45   1.6875 0 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0 -0.45   1.6875 -0.1725 -0.45   1.7162 -0.1725 -0.4443   1.7162 0 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7162 0 -0.4443   1.7162 -0.1725 -0.4443   1.7405 -0.1725 -0.428   1.7405 0 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7405 0 -0.428   1.7405 -0.1725 -0.428   1.7568 -0.1725 -0.4037   1.7568 0 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7568 0 -0.4037   1.7568 -0.1725 -0.4037   1.7625 -0.1725 -0.375   1.7625 0 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7625 0 -0.375   1.7625 -0.1725 -0.375   1.7568 -0.1725 -0.3463   1.7568 0 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7568 0 -0.3463   1.7568 -0.1725 -0.3463   1.7405 -0.1725 -0.322   1.7405 0 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7405 0 -0.322   1.7405 -0.1725 -0.322   1.7162 -0.1725 -0.3057   1.7162 0 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7162 0 -0.3057   1.7162 -0.1725 -0.3057   1.6875 -0.1725 -0.3   1.6875 0 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6345 -0.1725 -0.322   1.6588 -0.1725 -0.3057   1.6588 -0.3 -0.3057   1.6345 -0.3 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6182 -0.1725 -0.3463   1.6345 -0.1725 -0.322   1.6345 -0.3 -0.322   1.6182 -0.3 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 -0.1725 -0.375   1.6182 -0.1725 -0.3463   1.6182 -0.3 -0.3463   1.6125 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6182 -0.1725 -0.4037   1.6125 -0.1725 -0.375   1.6125 -0.3 -0.375   1.6182 -0.3 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6345 -0.1725 -0.428   1.6182 -0.1725 -0.4037   1.6182 -0.3 -0.4037   1.6345 -0.3 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6588 -0.1725 -0.4443   1.6345 -0.1725 -0.428   1.6345 -0.3 -0.428   1.6588 -0.3 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7405 -0.1725 -0.428   1.7162 -0.1725 -0.4443   1.7162 -0.3 -0.4443   1.7405 -0.3 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7568 -0.1725 -0.4037   1.7405 -0.1725 -0.428   1.7405 -0.3 -0.428   1.7568 -0.3 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7625 -0.1725 -0.375   1.7568 -0.1725 -0.4037   1.7568 -0.3 -0.4037   1.7625 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7568 -0.1725 -0.3463   1.7625 -0.1725 -0.375   1.7625 -0.3 -0.375   1.7568 -0.3 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7405 -0.1725 -0.322   1.7568 -0.1725 -0.3463   1.7568 -0.3 -0.3463   1.7405 -0.3 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7162 -0.1725 -0.3057   1.7405 -0.1725 -0.322   1.7405 -0.3 -0.322   1.7162 -0.3 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6444 -0.3 -0.2711   1.6079 -0.3 -0.2954   1.6345 -0.3 -0.322   1.6588 -0.3 -0.3057 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6079 -0.3 -0.2954   1.5836 -0.3 -0.3319   1.6182 -0.3 -0.3463   1.6345 -0.3 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 -0.3 -0.3319   1.575 -0.3 -0.375   1.6125 -0.3 -0.375   1.6182 -0.3 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.575 -0.3 -0.375   1.5836 -0.3 -0.4181   1.6182 -0.3 -0.4037   1.6125 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5836 -0.3 -0.4181   1.6079 -0.3 -0.4546   1.6345 -0.3 -0.428   1.6182 -0.3 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6079 -0.3 -0.4546   1.6444 -0.3 -0.4789   1.6588 -0.3 -0.4443   1.6345 -0.3 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7306 -0.3 -0.4789   1.7671 -0.3 -0.4546   1.7405 -0.3 -0.428   1.7162 -0.3 -0.4443 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7671 -0.3 -0.4546   1.7914 -0.3 -0.4181   1.7568 -0.3 -0.4037   1.7405 -0.3 -0.428 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 -0.3 -0.4181   1.8 -0.3 -0.375   1.7625 -0.3 -0.375   1.7568 -0.3 -0.4037 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8 -0.3 -0.375   1.7914 -0.3 -0.3319   1.7568 -0.3 -0.3463   1.7625 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7914 -0.3 -0.3319   1.7671 -0.3 -0.2954   1.7405 -0.3 -0.322   1.7568 -0.3 -0.3463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7671 -0.3 -0.2954   1.7306 -0.3 -0.2711   1.7162 -0.3 -0.3057   1.7405 -0.3 -0.322 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6409 -0.27 -0.2624   1.6444 -0.27 -0.2711   1.6079 -0.27 -0.2954   1.6013 -0.27 -0.2888 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.27 -0.2888   1.6079 -0.27 -0.2954   1.5836 -0.27 -0.3319   1.5749 -0.27 -0.3284 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.27 -0.3284   1.5836 -0.27 -0.3319   1.575 -0.27 -0.375   1.5656 -0.27 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5656 -0.27 -0.375   1.575 -0.27 -0.375   1.5836 -0.27 -0.4181   1.5749 -0.27 -0.4216 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.27 -0.4216   1.5836 -0.27 -0.4181   1.6079 -0.27 -0.4546   1.6013 -0.27 -0.4612 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.27 -0.4612   1.6079 -0.27 -0.4546   1.6444 -0.27 -0.4789   1.6409 -0.27 -0.4876 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7341 -0.27 -0.4876   1.7306 -0.27 -0.4789   1.7671 -0.27 -0.4546   1.7737 -0.27 -0.4612 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.27 -0.4612   1.7671 -0.27 -0.4546   1.7914 -0.27 -0.4181   1.8001 -0.27 -0.4216 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.27 -0.4216   1.7914 -0.27 -0.4181   1.8 -0.27 -0.375   1.8094 -0.27 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8094 -0.27 -0.375   1.8 -0.27 -0.375   1.7914 -0.27 -0.3319   1.8001 -0.27 -0.3284 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.27 -0.3284   1.7914 -0.27 -0.3319   1.7671 -0.27 -0.2954   1.7737 -0.27 -0.2888 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.27 -0.2888   1.7671 -0.27 -0.2954   1.7306 -0.27 -0.2711   1.7341 -0.27 -0.2624 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6409 -0.3 -0.2624   1.6013 -0.3 -0.2888   1.6079 -0.3 -0.2954   1.6444 -0.3 -0.2711 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.3 -0.2888   1.5749 -0.3 -0.3284   1.5836 -0.3 -0.3319   1.6079 -0.3 -0.2954 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.3 -0.3284   1.5656 -0.3 -0.375   1.575 -0.3 -0.375   1.5836 -0.3 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5656 -0.3 -0.375   1.5749 -0.3 -0.4216   1.5836 -0.3 -0.4181   1.575 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5749 -0.3 -0.4216   1.6013 -0.3 -0.4612   1.6079 -0.3 -0.4546   1.5836 -0.3 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6013 -0.3 -0.4612   1.6409 -0.3 -0.4876   1.6444 -0.3 -0.4789   1.6079 -0.3 -0.4546 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7341 -0.3 -0.4876   1.7737 -0.3 -0.4612   1.7671 -0.3 -0.4546   1.7306 -0.3 -0.4789 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.3 -0.4612   1.8001 -0.3 -0.4216   1.7914 -0.3 -0.4181   1.7671 -0.3 -0.4546 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.3 -0.4216   1.8094 -0.3 -0.375   1.8 -0.3 -0.375   1.7914 -0.3 -0.4181 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8094 -0.3 -0.375   1.8001 -0.3 -0.3284   1.7914 -0.3 -0.3319   1.8 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.8001 -0.3 -0.3284   1.7737 -0.3 -0.2888   1.7671 -0.3 -0.2954   1.7914 -0.3 -0.3319 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7737 -0.3 -0.2888   1.7341 -0.3 -0.2624   1.7306 -0.3 -0.2711   1.7671 -0.3 -0.2954 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6803 -0.1736 -0.4861   1.6688 -0.1725 -0.4838   1.6875 -0.1725 -0.4875 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6742 -0.1769 -0.4849   1.6688 -0.1725 -0.4838   1.6803 -0.1736 -0.4861 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6702 -0.1818 -0.4841   1.6688 -0.1725 -0.4838   1.6742 -0.1769 -0.4849 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6688 -0.1875 -0.4838   1.6688 -0.1725 -0.4838   1.6702 -0.1818 -0.4841 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6947 -0.1736 -0.4861   1.6875 -0.1725 -0.4875   1.7063 -0.1725 -0.4838 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7008 -0.1769 -0.4849   1.6947 -0.1736 -0.4861   1.7063 -0.1725 -0.4838 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7048 -0.1818 -0.4841   1.7008 -0.1769 -0.4849   1.7063 -0.1725 -0.4838 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7063 -0.1875 -0.4838   1.7048 -0.1818 -0.4841   1.7063 -0.1725 -0.4838 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6947 -0.1736 -0.2639   1.7063 -0.1725 -0.2662   1.6875 -0.1725 -0.2625 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7008 -0.1769 -0.2651   1.7063 -0.1725 -0.2662   1.6947 -0.1736 -0.2639 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7048 -0.1818 -0.2659   1.7063 -0.1725 -0.2662   1.7008 -0.1769 -0.2651 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7063 -0.1875 -0.2662   1.7063 -0.1725 -0.2662   1.7048 -0.1818 -0.2659 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6803 -0.1736 -0.2639   1.6875 -0.1725 -0.2625   1.6688 -0.1725 -0.2662 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6742 -0.1769 -0.2651   1.6803 -0.1736 -0.2639   1.6688 -0.1725 -0.2662 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6702 -0.1818 -0.2659   1.6742 -0.1769 -0.2651   1.6688 -0.1725 -0.2662 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6688 -0.1875 -0.2662   1.6702 -0.1818 -0.2659   1.6688 -0.1725 -0.2662 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6803 -0.1736 -0.4486   1.6875 -0.1725 -0.45   1.6688 -0.1725 -0.4463 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6742 -0.1769 -0.4474   1.6803 -0.1736 -0.4486   1.6688 -0.1725 -0.4463 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6702 -0.1818 -0.4466   1.6742 -0.1769 -0.4474   1.6688 -0.1725 -0.4463 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6688 -0.1875 -0.4463   1.6702 -0.1818 -0.4466   1.6688 -0.1725 -0.4463 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6947 -0.1736 -0.4486   1.7063 -0.1725 -0.4463   1.6875 -0.1725 -0.45 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7008 -0.1769 -0.4474   1.7063 -0.1725 -0.4463   1.6947 -0.1736 -0.4486 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7048 -0.1818 -0.4466   1.7063 -0.1725 -0.4463   1.7008 -0.1769 -0.4474 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7063 -0.1875 -0.4463   1.7063 -0.1725 -0.4463   1.7048 -0.1818 -0.4466 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6947 -0.1736 -0.3014   1.6875 -0.1725 -0.3   1.7063 -0.1725 -0.3037 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7008 -0.1769 -0.3026   1.6947 -0.1736 -0.3014   1.7063 -0.1725 -0.3037 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7048 -0.1818 -0.3034   1.7008 -0.1769 -0.3026   1.7063 -0.1725 -0.3037 LAYER cyclopsurarm
+TRI ld_dark_gray 1.7063 -0.1875 -0.3037   1.7048 -0.1818 -0.3034   1.7063 -0.1725 -0.3037 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6803 -0.1736 -0.3014   1.6688 -0.1725 -0.3037   1.6875 -0.1725 -0.3 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6742 -0.1769 -0.3026   1.6688 -0.1725 -0.3037   1.6803 -0.1736 -0.3014 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6702 -0.1818 -0.3034   1.6688 -0.1725 -0.3037   1.6742 -0.1769 -0.3026 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6688 -0.1875 -0.3037   1.6688 -0.1725 -0.3037   1.6702 -0.1818 -0.3034 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 -0.1725 -0.45   1.6803 -0.1736 -0.4486   1.6803 -0.1736 -0.4861   1.6875 -0.1725 -0.4875 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6803 -0.1736 -0.4486   1.6742 -0.1769 -0.4474   1.6742 -0.1769 -0.4849   1.6803 -0.1736 -0.4861 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6742 -0.1769 -0.4474   1.6702 -0.1818 -0.4466   1.6702 -0.1818 -0.4841   1.6742 -0.1769 -0.4849 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6702 -0.1818 -0.4466   1.6688 -0.1875 -0.4463   1.6688 -0.1875 -0.4838   1.6702 -0.1818 -0.4841 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 -0.1725 -0.45   1.6875 -0.1725 -0.4875   1.6947 -0.1736 -0.4861   1.6947 -0.1736 -0.4486 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6947 -0.1736 -0.4486   1.6947 -0.1736 -0.4861   1.7008 -0.1769 -0.4849   1.7008 -0.1769 -0.4474 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7008 -0.1769 -0.4474   1.7008 -0.1769 -0.4849   1.7048 -0.1818 -0.4841   1.7048 -0.1818 -0.4466 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7048 -0.1818 -0.4466   1.7048 -0.1818 -0.4841   1.7063 -0.1875 -0.4838   1.7063 -0.1875 -0.4463 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 -0.1725 -0.3   1.6947 -0.1736 -0.3014   1.6947 -0.1736 -0.2639   1.6875 -0.1725 -0.2625 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6947 -0.1736 -0.3014   1.7008 -0.1769 -0.3026   1.7008 -0.1769 -0.2651   1.6947 -0.1736 -0.2639 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7008 -0.1769 -0.3026   1.7048 -0.1818 -0.3034   1.7048 -0.1818 -0.2659   1.7008 -0.1769 -0.2651 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.7048 -0.1818 -0.3034   1.7063 -0.1875 -0.3037   1.7063 -0.1875 -0.2662   1.7048 -0.1818 -0.2659 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 -0.1725 -0.3   1.6875 -0.1725 -0.2625   1.6803 -0.1736 -0.2639   1.6803 -0.1736 -0.3014 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6803 -0.1736 -0.3014   1.6803 -0.1736 -0.2639   1.6742 -0.1769 -0.2651   1.6742 -0.1769 -0.3026 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6742 -0.1769 -0.3026   1.6742 -0.1769 -0.2651   1.6702 -0.1818 -0.2659   1.6702 -0.1818 -0.3034 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6702 -0.1818 -0.3034   1.6702 -0.1818 -0.2659   1.6688 -0.1875 -0.2662   1.6688 -0.1875 -0.3037 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 -0.3 0   1.6875 -0.3 0   1.6875 0.15 0   0.9375 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 -0.3 0   0.9375 0.15 0   0.9375 0.15 -0.375   0.9375 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5375 -0.3 -0.375   0.9375 -0.3 -0.375   0.9375 0.15 -0.375   1.5375 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0.15 -0.225   1.6875 0.15 0   1.6875 -0.3 0   1.6875 -0.3 -0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 -0.3 -0.075   1.0125 0.075 -0.075   1.6125 0.075 -0.075   1.6125 -0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 -0.3 -0.075   1.0125 -0.3 -0.3   1.0125 0.075 -0.3   1.0125 0.075 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 -0.375   1.3875 0.15 -0.3   1.3875 0.15 0.3   1.3125 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 0.375   1.3875 0.15 0.3   1.6125 0.15 0.3   1.6875 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0.15 0.375   1.6125 0.15 0.3   1.6125 0.15 -0.3   1.6875 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0.15 -0.375   1.6125 0.15 -0.3   1.3875 0.15 -0.3   1.3125 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3125 0.225 -0.375   1.3125 0.225 0.375   1.3125 0.6 0 LAYER cyclopsurarm
+TRI ld_dark_gray 1.6875 0.225 -0.375   1.3125 0.6 0   1.6875 0.225 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 0.225 -0.3   1.6125 0.225 0.3   1.3875 0.45 0.075   1.3875 0.45 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3875 0.225 -0.3   1.3875 0.45 -0.075   1.3875 0.45 0.075   1.3875 0.225 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.225 0.375   1.3125 0.225 -0.375   1.3125 0.15 -0.375   1.3125 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0.225 0.375   1.3125 0.225 0.375   1.3125 0.15 0.375   1.6875 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6875 0.225 -0.375   1.6875 0.225 0.375   1.6875 0.15 0.375   1.6875 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.225 -0.375   1.6875 0.225 -0.375   1.6875 0.15 -0.375   1.3125 0.15 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3125 0.225 -0.375   1.3125 0.6 0   1.6875 0.225 -0.375 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3125 0.225 0.375   1.6875 0.225 0.375   1.3125 0.6 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3875 0.225 0.3   1.3875 0.15 0.3   1.3875 0.15 -0.3   1.3875 0.225 -0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 0.225 0.3   1.6125 0.15 0.3   1.3875 0.15 0.3   1.3875 0.225 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.6125 0.225 -0.3   1.6125 0.15 -0.3   1.6125 0.15 0.3   1.6125 0.225 0.3 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3875 0.225 -0.3   1.3875 0.15 -0.3   1.6125 0.15 -0.3   1.6125 0.225 -0.3 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3875 0.225 -0.3   1.6125 0.225 -0.3   1.3875 0.45 -0.075 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3875 0.225 0.3   1.3875 0.45 0.075   1.6125 0.225 0.3 LAYER cyclopsurarm
+TRI ld_dark_gray 1.526 0.3115 -0.0576   1.5281 0.3094 -0.0469   1.526 0.3094 -0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.526 0.3115 -0.0576   1.526 0.3094 -0.0576   1.5199 0.3094 -0.0668   1.5199 0.3176 -0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5199 0.3176 -0.0668   1.5199 0.3094 -0.0668   1.5108 0.3094 -0.0729   1.5108 0.3267 -0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5108 0.3267 -0.0729   1.5108 0.3094 -0.0729   1.5 0.3094 -0.075   1.5 0.3375 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5 0.3375 -0.075   1.5 0.3094 -0.075   1.4892 0.3094 -0.0729   1.4892 0.3483 -0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4892 0.3483 -0.0729   1.4892 0.3094 -0.0729   1.4801 0.3094 -0.0668   1.4801 0.3574 -0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4801 0.3574 -0.0668   1.4801 0.3094 -0.0668   1.474 0.3094 -0.0576   1.474 0.3635 -0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.474 0.3635 -0.0576   1.474 0.3094 -0.0576   1.4719 0.3094 -0.0469   1.4719 0.3656 -0.0469 LAYER cyclopsurarm
+TRI ld_dark_gray 1.526 0.3115 0.0576   1.526 0.3094 0.0576   1.5281 0.3094 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.526 0.3115 0.0576   1.5199 0.3176 0.0668   1.5199 0.3094 0.0668   1.526 0.3094 0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5199 0.3176 0.0668   1.5108 0.3267 0.0729   1.5108 0.3094 0.0729   1.5199 0.3094 0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5108 0.3267 0.0729   1.5 0.3375 0.075   1.5 0.3094 0.075   1.5108 0.3094 0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5 0.3375 0.075   1.4892 0.3483 0.0729   1.4892 0.3094 0.0729   1.5 0.3094 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4892 0.3483 0.0729   1.4801 0.3574 0.0668   1.4801 0.3094 0.0668   1.4892 0.3094 0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4801 0.3574 0.0668   1.474 0.3635 0.0576   1.474 0.3094 0.0576   1.4801 0.3094 0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.474 0.3635 0.0576   1.4719 0.3656 0.0469   1.4719 0.3094 0.0469   1.474 0.3094 0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.526 0.3094 0.0576   1.526 0.15 0.0576   1.5281 0.15 0.0469   1.5281 0.3094 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5199 0.3094 0.0668   1.5199 0.15 0.0668   1.526 0.15 0.0576   1.526 0.3094 0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5108 0.3094 0.0729   1.5108 0.15 0.0729   1.5199 0.15 0.0668   1.5199 0.3094 0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5 0.3094 0.075   1.5 0.15 0.075   1.5108 0.15 0.0729   1.5108 0.3094 0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4892 0.3094 0.0729   1.4892 0.15 0.0729   1.5 0.15 0.075   1.5 0.3094 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4801 0.3094 0.0668   1.4801 0.15 0.0668   1.4892 0.15 0.0729   1.4892 0.3094 0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.474 0.3094 0.0576   1.474 0.15 0.0576   1.4801 0.15 0.0668   1.4801 0.3094 0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4719 0.3094 0.0469   1.4719 0.15 0.0469   1.474 0.15 0.0576   1.474 0.3094 0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.526 0.15 0.0576   1.474 0.15 0.0576   1.4719 0.15 0.0469   1.5281 0.15 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5199 0.15 0.0668   1.4801 0.15 0.0668   1.474 0.15 0.0576   1.526 0.15 0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5108 0.15 0.0729   1.4892 0.15 0.0729   1.4801 0.15 0.0668   1.5199 0.15 0.0668 LAYER cyclopsurarm
+TRI ld_dark_gray 1.5 0.15 0.075   1.4892 0.15 0.0729   1.5108 0.15 0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.474 0.3094 -0.0576   1.474 0.15 -0.0576   1.4719 0.15 -0.0469   1.4719 0.3094 -0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4801 0.3094 -0.0668   1.4801 0.15 -0.0668   1.474 0.15 -0.0576   1.474 0.3094 -0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4892 0.3094 -0.0729   1.4892 0.15 -0.0729   1.4801 0.15 -0.0668   1.4801 0.3094 -0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5 0.3094 -0.075   1.5 0.15 -0.075   1.4892 0.15 -0.0729   1.4892 0.3094 -0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5108 0.3094 -0.0729   1.5108 0.15 -0.0729   1.5 0.15 -0.075   1.5 0.3094 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5199 0.3094 -0.0668   1.5199 0.15 -0.0668   1.5108 0.15 -0.0729   1.5108 0.3094 -0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.526 0.3094 -0.0576   1.526 0.15 -0.0576   1.5199 0.15 -0.0668   1.5199 0.3094 -0.0668 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5281 0.3094 -0.0469   1.5281 0.15 -0.0469   1.526 0.15 -0.0576   1.526 0.3094 -0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.474 0.15 -0.0576   1.526 0.15 -0.0576   1.5281 0.15 -0.0469   1.4719 0.15 -0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4801 0.15 -0.0668   1.5199 0.15 -0.0668   1.526 0.15 -0.0576   1.474 0.15 -0.0576 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4892 0.15 -0.0729   1.5108 0.15 -0.0729   1.5199 0.15 -0.0668   1.4801 0.15 -0.0668 LAYER cyclopsurarm
+TRI ld_dark_gray 1.5 0.15 -0.075   1.5108 0.15 -0.0729   1.4892 0.15 -0.0729 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5938 0.2438 -0.0188   1.5938 0.2438 0.0188   1.3875 0.2438 0.0188   1.3875 0.2438 -0.0188 LAYER cyclopsurarm
+TRI ld_dark_gray 1.3875 0.45 -0.0188   1.5938 0.2438 -0.0188   1.3875 0.2438 -0.0188 LAYER cyclopsurarm
+TRI ld_dark_gray 1.5938 0.2438 0.0188   1.3875 0.45 0.0188   1.3875 0.2438 0.0188 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4719 0.15 0.0469   1.4719 0.15 -0.0469   1.5281 0.15 -0.0469   1.5281 0.15 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.4719 0.3656 -0.0469   1.4719 0.15 -0.0469   1.4719 0.15 0.0469   1.4719 0.3656 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.5281 0.15 0.0469   1.5281 0.15 -0.0469   1.5281 0.3094 -0.0469   1.5281 0.3094 0.0469 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 0.75   -0.9375 0.15 0.75   -0.8625 0.15 0.675   1.2375 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.15 0.675   1.2375 0.15 0.45   1.3125 0.15 0.375   1.3125 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.15 0.45   0.9375 0.15 0.45   0.9375 0.15 0.375   1.3125 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.15 0.675   0.8625 0.15 0.075   0.9375 0.15 0   0.9375 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 0.75   -0.9375 0.15 0.375   -0.8625 0.15 0.45   -0.8625 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 0.375   -0.5625 0.15 0.375   -0.5625 0.15 0.45   -0.8625 0.15 0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 0.675   -0.5625 0.15 0   -0.4875 0.15 0.075   -0.4875 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.15 0.075   -0.4875 0.15 0.075   -0.5625 0.15 0   0.9375 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.15 0.6   0.9375 0.15 0.6   0.9375 0.15 0.525   1.0125 0.15 0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.15 0.525   -0.5625 0.15 0.525   -0.5625 0.15 0.6   -0.6375 0.15 0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.225 0.675   1.2375 0.45 0.45   1.2375 0.15 0.45   1.2375 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.15 0.675   0.9375 0.15 0.675   0.9375 0.225 0.675   1.2375 0.225 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 0.6   0.9375 0.3 0.6   0.9375 0.225 0.675   0.9375 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0.6   0.9375 0.15 0.6   1.0125 0.15 0.6   1.0125 0.3 0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.15 0.525   1.0125 0.375 0.525   1.0125 0.3 0.6   1.0125 0.15 0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.375 0.525   1.0125 0.15 0.525   0.9375 0.15 0.525   0.9375 0.375 0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 0.45   0.9375 0.45 0.45   0.9375 0.375 0.525   0.9375 0.15 0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 0.45   1.2375 0.15 0.45   1.2375 0.45 0.45   0.9375 0.45 0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.225 0.675   0.9375 0.45 0.45   1.2375 0.45 0.45   1.2375 0.225 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.15 0.675   -0.8625 0.15 0.45   -0.8625 0.45 0.45   -0.8625 0.225 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 0.675   -0.8625 0.15 0.675   -0.8625 0.225 0.675   -0.5625 0.225 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 0.675   -0.5625 0.225 0.675   -0.5625 0.3 0.6   -0.5625 0.15 0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.3 0.6   -0.6375 0.15 0.6   -0.5625 0.15 0.6   -0.5625 0.3 0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.15 0.6   -0.6375 0.3 0.6   -0.6375 0.375 0.525   -0.6375 0.15 0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.375 0.525   -0.5625 0.15 0.525   -0.6375 0.15 0.525   -0.6375 0.375 0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 0.525   -0.5625 0.375 0.525   -0.5625 0.45 0.45   -0.5625 0.15 0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.15 0.45   -0.5625 0.15 0.45   -0.5625 0.45 0.45   -0.8625 0.45 0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.45 0.45   -0.5625 0.225 0.675   -0.8625 0.225 0.675   -0.8625 0.45 0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.225 0.675   0.8625 0.15 0.675   -0.4875 0.15 0.675   -0.4875 0.225 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.15 0.075   0.8625 0.3938 0.075   -0.4875 0.3938 0.075   -0.4875 0.15 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.225 0.675   0.8625 0.225 0.075   0.8625 0.15 0.075   0.8625 0.15 0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.225 0.075   0.8625 0.225 0.675   0.8625 0.3938 0.5063   0.8625 0.3938 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.225 0.075   -0.4875 0.225 0.675   -0.4875 0.15 0.675   -0.4875 0.15 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.3938 0.075   -0.4875 0.3938 0.5063   -0.4875 0.225 0.675   -0.4875 0.225 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.3938 0.5063   0.8625 0.225 0.675   -0.4875 0.225 0.675   -0.4875 0.3938 0.5063 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.3938 0.5063   -0.4875 0.3938 0.5063   -0.4875 0.3938 0.075   0.8625 0.3938 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 0.375   0.9375 0.3 0.375   1.3125 0.3 0.375   1.3125 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0   0.9375 0.3 0.375   0.9375 0.15 0.375   0.9375 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.3 0   1.3125 0.3 0.375   1.2375 0.3 0.375   1.2375 0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0.075   0.9375 0.3 0   1.3125 0.3 0   1.2375 0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3 0.075   1.2375 0.3 0.375   1.2375 0.3938 0.375   1.2375 0.3938 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0.075   1.2375 0.3 0.075   1.2375 0.3938 0.075   0.9375 0.3938 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0.15   0.9375 0.3 0.075   0.9375 0.3938 0.075   0.9375 0.3938 0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 0.375   0.9375 0.3 0.225   0.9375 0.3938 0.225   0.9375 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0875 0.3 0.375   0.9375 0.3 0.375   0.9375 0.3938 0.375   1.0875 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3 0.375   1.1625 0.3 0.375   1.1625 0.3938 0.375   1.2375 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3938 0.375   0.9375 0.3938 0.075   1.2375 0.3938 0.075   1.2375 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.3 0.375   -0.5625 0.3 0.375   -0.5625 0.15 0.375   -0.9375 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 0.375   -0.5625 0.3 0.375   -0.5625 0.3 0   -0.5625 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3 0.075   -0.8625 0.3 0.375   -0.9375 0.3 0.375   -0.9375 0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3 0.075   -0.9375 0.3 0   -0.5625 0.3 0   -0.5625 0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3 0.375   -0.8625 0.3 0.075   -0.8625 0.3938 0.075   -0.8625 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3938 0.075   -0.8625 0.3938 0.075   -0.8625 0.3 0.075   -0.5625 0.3 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 0.075   -0.5625 0.3 0.15   -0.5625 0.3938 0.15   -0.5625 0.3938 0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 0.225   -0.5625 0.3 0.375   -0.5625 0.3938 0.375   -0.5625 0.3938 0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 0.375   -0.7125 0.3 0.375   -0.7125 0.3938 0.375   -0.5625 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7875 0.3 0.375   -0.8625 0.3 0.375   -0.8625 0.3938 0.375   -0.7875 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3938 0.375   -0.8625 0.3938 0.075   -0.5625 0.3938 0.075   -0.5625 0.3938 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 0.375   1.3125 0.6 0.375   1.3125 0.225 0.75   1.3125 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.45 0   1.3125 0.45 0.375   1.3125 0.3 0.375   1.3125 0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 0.75   -0.9375 0.225 0.75   -0.9375 0.6 0.375   -0.9375 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.45 0.375   -0.9375 0.45 0   -0.9375 0.3 0   -0.9375 0.3 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 0.75   1.3125 0.225 0.75   -0.9375 0.225 0.75   -0.9375 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.6 0.375   -0.9375 0.225 0.75   1.3125 0.225 0.75   1.3125 0.6 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.45 0.375   -0.9375 0.6 0.375   1.3125 0.6 0.375   1.3125 0.45 0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.45 0   -0.9375 0.45 0.375   1.3125 0.45 0.375   1.3125 0.45 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 -0.75   1.3125 0.15 -0.75   1.2375 0.15 -0.675   -0.8625 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.15 -0.675   -0.8625 0.15 -0.45   -0.9375 0.15 -0.375   -0.9375 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.15 -0.45   -0.5625 0.15 -0.45   -0.5625 0.15 -0.375   -0.9375 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.15 -0.675   -0.4875 0.15 -0.075   -0.5625 0.15 0   -0.5625 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 -0.75   1.3125 0.15 -0.375   1.2375 0.15 -0.45   1.2375 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 -0.375   0.9375 0.15 -0.375   0.9375 0.15 -0.45   1.2375 0.15 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.675   0.9375 0.15 0   0.8625 0.15 -0.075   0.8625 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.15 -0.075   0.8625 0.15 -0.075   0.9375 0.15 0   -0.5625 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.15 -0.6   -0.5625 0.15 -0.6   -0.5625 0.15 -0.525   -0.6375 0.15 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.15 -0.525   0.9375 0.15 -0.525   0.9375 0.15 -0.6   1.0125 0.15 -0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.225 -0.675   -0.8625 0.45 -0.45   -0.8625 0.15 -0.45   -0.8625 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.15 -0.675   -0.5625 0.15 -0.675   -0.5625 0.225 -0.675   -0.8625 0.225 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 -0.6   -0.5625 0.3 -0.6   -0.5625 0.225 -0.675   -0.5625 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 -0.6   -0.5625 0.15 -0.6   -0.6375 0.15 -0.6   -0.6375 0.3 -0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.15 -0.525   -0.6375 0.375 -0.525   -0.6375 0.3 -0.6   -0.6375 0.15 -0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.6375 0.375 -0.525   -0.6375 0.15 -0.525   -0.5625 0.15 -0.525   -0.5625 0.375 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 -0.45   -0.5625 0.45 -0.45   -0.5625 0.375 -0.525   -0.5625 0.15 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 -0.45   -0.8625 0.15 -0.45   -0.8625 0.45 -0.45   -0.5625 0.45 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.225 -0.675   -0.5625 0.45 -0.45   -0.8625 0.45 -0.45   -0.8625 0.225 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.15 -0.675   1.2375 0.15 -0.45   1.2375 0.45 -0.45   1.2375 0.225 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.675   1.2375 0.15 -0.675   1.2375 0.225 -0.675   0.9375 0.225 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.675   0.9375 0.225 -0.675   0.9375 0.3 -0.6   0.9375 0.15 -0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.3 -0.6   1.0125 0.15 -0.6   0.9375 0.15 -0.6   0.9375 0.3 -0.6 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.0125 0.15 -0.6   1.0125 0.3 -0.6   1.0125 0.375 -0.525   1.0125 0.15 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.375 -0.525   0.9375 0.15 -0.525   1.0125 0.15 -0.525   1.0125 0.375 -0.525 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.525   0.9375 0.375 -0.525   0.9375 0.45 -0.45   0.9375 0.15 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.15 -0.45   0.9375 0.15 -0.45   0.9375 0.45 -0.45   1.2375 0.45 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.45 -0.45   0.9375 0.225 -0.675   1.2375 0.225 -0.675   1.2375 0.45 -0.45 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.225 -0.675   -0.4875 0.15 -0.675   0.8625 0.15 -0.675   0.8625 0.225 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.15 -0.075   -0.4875 0.3938 -0.075   0.8625 0.3938 -0.075   0.8625 0.15 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.225 -0.675   -0.4875 0.225 -0.075   -0.4875 0.15 -0.075   -0.4875 0.15 -0.675 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.225 -0.075   -0.4875 0.225 -0.675   -0.4875 0.3938 -0.5063   -0.4875 0.3938 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.225 -0.075   0.8625 0.225 -0.675   0.8625 0.15 -0.675   0.8625 0.15 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.8625 0.3938 -0.075   0.8625 0.3938 -0.5063   0.8625 0.225 -0.675   0.8625 0.225 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.3938 -0.5063   -0.4875 0.225 -0.675   0.8625 0.225 -0.675   0.8625 0.3938 -0.5063 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.4875 0.3938 -0.5063   0.8625 0.3938 -0.5063   0.8625 0.3938 -0.075   -0.4875 0.3938 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.15 -0.375   -0.5625 0.3 -0.375   -0.9375 0.3 -0.375   -0.9375 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 0   -0.5625 0.3 -0.375   -0.5625 0.15 -0.375   -0.5625 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.3 0   -0.9375 0.3 -0.375   -0.8625 0.3 -0.375   -0.8625 0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 -0.075   -0.5625 0.3 0   -0.9375 0.3 0   -0.8625 0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3 -0.075   -0.8625 0.3 -0.375   -0.8625 0.3938 -0.375   -0.8625 0.3938 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 -0.075   -0.8625 0.3 -0.075   -0.8625 0.3938 -0.075   -0.5625 0.3938 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 -0.15   -0.5625 0.3 -0.075   -0.5625 0.3938 -0.075   -0.5625 0.3938 -0.15 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3 -0.375   -0.5625 0.3 -0.225   -0.5625 0.3938 -0.225   -0.5625 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.7125 0.3 -0.375   -0.5625 0.3 -0.375   -0.5625 0.3938 -0.375   -0.7125 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.8625 0.3 -0.375   -0.7875 0.3 -0.375   -0.7875 0.3938 -0.375   -0.8625 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.5625 0.3938 -0.375   -0.5625 0.3938 -0.075   -0.8625 0.3938 -0.075   -0.8625 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.3 -0.375   0.9375 0.3 -0.375   0.9375 0.15 -0.375   1.3125 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.15 -0.375   0.9375 0.3 -0.375   0.9375 0.3 0   0.9375 0.15 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3 -0.075   1.2375 0.3 -0.375   1.3125 0.3 -0.375   1.3125 0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3 -0.075   1.3125 0.3 0   0.9375 0.3 0   0.9375 0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3 -0.375   1.2375 0.3 -0.075   1.2375 0.3938 -0.075   1.2375 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3938 -0.075   1.2375 0.3938 -0.075   1.2375 0.3 -0.075   0.9375 0.3 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 -0.075   0.9375 0.3 -0.15   0.9375 0.3938 -0.15   0.9375 0.3938 -0.075 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 -0.225   0.9375 0.3 -0.375   0.9375 0.3938 -0.375   0.9375 0.3938 -0.225 LAYER cyclopsurarm
+QUAD ld_dark_gray 0.9375 0.3 -0.375   1.0875 0.3 -0.375   1.0875 0.3938 -0.375   0.9375 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.1625 0.3 -0.375   1.2375 0.3 -0.375   1.2375 0.3938 -0.375   1.1625 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.2375 0.3938 -0.375   1.2375 0.3938 -0.075   0.9375 0.3938 -0.075   0.9375 0.3938 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 -0.375   -0.9375 0.6 -0.375   -0.9375 0.225 -0.75   -0.9375 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.45 0   -0.9375 0.45 -0.375   -0.9375 0.3 -0.375   -0.9375 0.3 0 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.15 -0.75   1.3125 0.225 -0.75   1.3125 0.6 -0.375   1.3125 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.45 -0.375   1.3125 0.45 0   1.3125 0.3 0   1.3125 0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray -0.9375 0.15 -0.75   -0.9375 0.225 -0.75   1.3125 0.225 -0.75   1.3125 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.6 -0.375   1.3125 0.225 -0.75   -0.9375 0.225 -0.75   -0.9375 0.6 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.45 -0.375   1.3125 0.6 -0.375   -0.9375 0.6 -0.375   -0.9375 0.45 -0.375 LAYER cyclopsurarm
+QUAD ld_dark_gray 1.3125 0.45 0   1.3125 0.45 -0.375   -0.9375 0.45 -0.375   -0.9375 0.45 0 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 0.45   -0.2625 0.075 0.675   -0.4875 0.075 0.675   -0.4875 0.075 0.45 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 0.45   -0.2625 -0.3 0.45   -0.2625 -0.3 0.675   -0.2625 0.075 0.675 LAYER cyclopsurarm
+QUAD ld_yellow -0.4875 0.075 0.45   -0.4875 -0.3 0.45   -0.2625 -0.3 0.45   -0.2625 0.075 0.45 LAYER cyclopsurarm
+QUAD ld_yellow -0.4875 0.075 0.675   -0.4875 -0.3 0.675   -0.4875 -0.3 0.45   -0.4875 0.075 0.45 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 0.675   -0.2625 -0.3 0.675   -0.4875 -0.3 0.675   -0.4875 0.075 0.675 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 0.75   -0.2625 -0.3 0.675   -0.2625 -0.3 0.45   -0.1875 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.2625 -0.3 0.45   -0.4875 -0.3 0.45   -0.5625 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 0.375   -0.4875 -0.3 0.45   -0.4875 -0.3 0.675   -0.5625 -0.3 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 0.75   -0.4875 -0.3 0.675   -0.2625 -0.3 0.675   -0.1875 -0.3 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.075 0.7125   -0.5625 -0.225 0.7125   -0.5625 -0.225 0.4125   -0.8625 0.075 0.4125 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.075 0.7125   -0.8625 0.075 0.4125   -0.8625 0.15 0.4125   -0.8625 0.15 0.7125 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 0.15 0.75   -0.9375 0.075 0.75   -0.5625 -0.3 0.75   -0.1875 -0.3 0.75 LAYER cyclopsurarm
+TRI ld_yellow -0.9375 0.15 0.75   -0.9375 0.075 0.75   -0.1875 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 0.375   -0.1875 0.15 0.375   -0.1875 0.15 0.75   -0.1875 -0.3 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 0.375   -0.9375 0.075 0.375   -0.1875 0.15 0.375   -0.1875 -0.3 0.375 LAYER cyclopsurarm
+TRI ld_yellow -0.1875 0.15 0.375   -0.9375 0.075 0.375   -0.9375 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.9375 0.075 0.375   -0.9375 0.075 0.75   -0.9375 0.15 0.75   -0.9375 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 0.7125   -0.5625 0.15 0.7125   -0.5625 -0.225 0.7125   -0.8625 0.075 0.7125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.225 0.4125   -0.5625 0.15 0.4125   -0.8625 0.15 0.4125   -0.8625 0.075 0.4125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 0.4125   -0.5625 -0.225 0.4125   -0.5625 -0.225 0.7125   -0.5625 0.15 0.7125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 0.4125   -0.5625 0.15 0.7125   -0.1875 0.15 0.75   -0.1875 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 0.4125   -0.5625 0.15 0.4125   -0.1875 0.15 0.375   -0.9375 0.15 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 0.7125   -0.8625 0.15 0.4125   -0.9375 0.15 0.375   -0.9375 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 0.7125   -0.8625 0.15 0.7125   -0.9375 0.15 0.75   -0.1875 0.15 0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 0.75   -0.9375 0.075 0.75   -0.9375 0.075 0.375   -0.5625 -0.3 0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 -0.675   -0.2625 0.075 -0.45   -0.4875 0.075 -0.45   -0.4875 0.075 -0.675 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 -0.675   -0.2625 -0.3 -0.675   -0.2625 -0.3 -0.45   -0.2625 0.075 -0.45 LAYER cyclopsurarm
+QUAD ld_yellow -0.4875 0.075 -0.675   -0.4875 -0.3 -0.675   -0.2625 -0.3 -0.675   -0.2625 0.075 -0.675 LAYER cyclopsurarm
+QUAD ld_yellow -0.4875 0.075 -0.45   -0.4875 -0.3 -0.45   -0.4875 -0.3 -0.675   -0.4875 0.075 -0.675 LAYER cyclopsurarm
+QUAD ld_yellow -0.2625 0.075 -0.45   -0.2625 -0.3 -0.45   -0.4875 -0.3 -0.45   -0.4875 0.075 -0.45 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 -0.375   -0.2625 -0.3 -0.45   -0.2625 -0.3 -0.675   -0.1875 -0.3 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 -0.75   -0.2625 -0.3 -0.675   -0.4875 -0.3 -0.675   -0.5625 -0.3 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 -0.75   -0.4875 -0.3 -0.675   -0.4875 -0.3 -0.45   -0.5625 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 -0.375   -0.4875 -0.3 -0.45   -0.2625 -0.3 -0.45   -0.1875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.075 -0.4125   -0.5625 -0.225 -0.4125   -0.5625 -0.225 -0.7125   -0.8625 0.075 -0.7125 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.075 -0.4125   -0.8625 0.075 -0.7125   -0.8625 0.15 -0.7125   -0.8625 0.15 -0.4125 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 0.15 -0.375   -0.9375 0.075 -0.375   -0.5625 -0.3 -0.375   -0.1875 -0.3 -0.375 LAYER cyclopsurarm
+TRI ld_yellow -0.9375 0.15 -0.375   -0.9375 0.075 -0.375   -0.1875 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.1875 -0.3 -0.75   -0.1875 0.15 -0.75   -0.1875 0.15 -0.375   -0.1875 -0.3 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 -0.75   -0.9375 0.075 -0.75   -0.1875 0.15 -0.75   -0.1875 -0.3 -0.75 LAYER cyclopsurarm
+TRI ld_yellow -0.1875 0.15 -0.75   -0.9375 0.075 -0.75   -0.9375 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.9375 0.075 -0.75   -0.9375 0.075 -0.375   -0.9375 0.15 -0.375   -0.9375 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 -0.4125   -0.5625 0.15 -0.4125   -0.5625 -0.225 -0.4125   -0.8625 0.075 -0.4125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.225 -0.7125   -0.5625 0.15 -0.7125   -0.8625 0.15 -0.7125   -0.8625 0.075 -0.7125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 -0.7125   -0.5625 -0.225 -0.7125   -0.5625 -0.225 -0.4125   -0.5625 0.15 -0.4125 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 -0.7125   -0.5625 0.15 -0.4125   -0.1875 0.15 -0.375   -0.1875 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 -0.7125   -0.5625 0.15 -0.7125   -0.1875 0.15 -0.75   -0.9375 0.15 -0.75 LAYER cyclopsurarm
+QUAD ld_yellow -0.8625 0.15 -0.4125   -0.8625 0.15 -0.7125   -0.9375 0.15 -0.75   -0.9375 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 0.15 -0.4125   -0.8625 0.15 -0.4125   -0.9375 0.15 -0.375   -0.1875 0.15 -0.375 LAYER cyclopsurarm
+QUAD ld_yellow -0.5625 -0.3 -0.375   -0.9375 0.075 -0.375   -0.9375 0.075 -0.75   -0.5625 -0.3 -0.75 LAYER cyclopsurarm
+

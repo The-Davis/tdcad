@@ -1,0 +1,1316 @@
+﻿# Imported from LDraw: AgroMechModSaw.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER agromechmodsaw
+LAYER agromechmodsawblade
+
+# --- Preserved External Sub-Model References (1) ---
+REF AgroMechModSawblade.tdcad POS 0 -0.375 1.875 ROT 0 0 -90 LAYER agromechmodsawblade
+
+# --- Sub-model / Layer: agromechmodsaw (13 joined blocks, 1287 detail faces) ---
+BOX ld_dark_gray POS -0.5625 -0.825 0.9375 SIZE 0.375 0.45 0.75 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.5625 -0.825 0.9375 SIZE 0.375 0.45 0.75 LAYER agromechmodsaw
+BOX ld_dark_gray POS -0.5625 -0.525 0.9375 SIZE 0.375 0.15 1.5 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.5625 -0.525 0.9375 SIZE 0.375 0.15 1.5 LAYER agromechmodsaw
+BOX ld_dark_gray POS -0.5625 -0.225 0.375 SIZE 0.375 0.45 1.875 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.5625 -0.225 0.375 SIZE 0.375 0.45 1.875 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0 0.075 -0.375 SIZE 1.5 0.15 0.375 LAYER agromechmodsaw
+BOX ld_dark_gray POS -0.5625 0.075 0.75 SIZE 0.375 0.15 1.875 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.5625 0.075 0.75 SIZE 0.375 0.15 1.875 LAYER agromechmodsaw
+BOX ld_dark_gray POS -0.5625 0.675 1.3125 SIZE 0.375 0.15 0.75 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.5625 0.675 1.3125 SIZE 0.375 0.15 0.75 LAYER agromechmodsaw
+BOX ld_dark_gray POS 0.75 -0.1875 1.5 SIZE 0.15 0.375 0.375 LAYER agromechmodsaw
+BOX ld_dark_gray POS -0.75 -0.1875 1.5 SIZE 0.15 0.375 0.375 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6516 0.4875   -0.45 -1.05 0.4875   -0.675 -1.05 0.4875   -0.675 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6516 0.4875   -0.45 -0.6516 0.2484   -0.45 -1.05 0.2484   -0.45 -1.05 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6516 0.2484   -0.5391 -0.6516 0.2484   -0.5391 -1.05 0.2484   -0.45 -1.05 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5859 -1.05 0.2625   -0.5391 -1.05 0.2625   -0.5391 -0.6516 0.2625   -0.5859 -0.6516 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5391 -1.05 0.2625   -0.5391 -1.05 0.2484   -0.5391 -0.6516 0.2484   -0.5391 -0.6516 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5859 -0.6516 0.2625   -0.5859 -0.6516 0.2484   -0.5859 -1.05 0.2484   -0.5859 -1.05 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5859 -1.05 0.2625   -0.5859 -1.05 0.2484   -0.5391 -1.05 0.2484   -0.5391 -1.05 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -1.05 0.2484   -0.5859 -1.05 0.2484   -0.5859 -0.6516 0.2484   -0.675 -0.6516 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -1.05 0.4875   -0.675 -1.05 0.2484   -0.675 -0.6516 0.2484   -0.675 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6516 0.4875   -0.5391 -0.6516 0.2625   -0.5391 -0.6516 0.2484   -0.45 -0.6516 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5859 -0.6516 0.2625   -0.5391 -0.6516 0.2625   -0.45 -0.6516 0.4875   -0.675 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.6516 0.2484   -0.5859 -0.6516 0.2484   -0.5859 -0.6516 0.2625   -0.675 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 0.5625   -0.675 -1.05 0.4875   -0.45 -1.05 0.4875   -0.375 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 0.5625   -0.45 -1.05 0.4875   -0.45 -1.05 0.2484   -0.375 -1.05 0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.45 -1.05 0.2484   -0.5391 -1.05 0.2484   -0.375 -1.05 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 0.1875   -0.5391 -1.05 0.2484   -0.5859 -1.05 0.2484   -0.75 -1.05 0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.5859 -1.05 0.2484   -0.675 -1.05 0.2484   -0.75 -1.05 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 0.1875   -0.675 -1.05 0.2484   -0.675 -1.05 0.4875   -0.75 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4125 -0.6 0.1875   -0.4125 -0.975 0.1875   -0.7125 -0.975 0.1875   -0.7125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4125 -0.975 0.1875   -0.4125 -0.6375 -0.4875   -0.7125 -0.6375 -0.4875   -0.7125 -0.975 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.7125 -0.6 -0.4875   -0.7125 -0.6375 -0.4875   -0.4125 -0.6375 -0.4875   -0.4125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4125 -0.975 0.1875   -0.4125 -0.6 0.1875   -0.4125 -0.6 -0.4875   -0.4125 -0.6375 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.7125 -0.975 0.1875   -0.7125 -0.6375 -0.4875   -0.7125 -0.6 -0.4875   -0.7125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 0.5625   -0.375 -0.6 0.5625   -0.4125 -0.6 0.1875   -0.7125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 0.5625   -0.375 -0.6 -0.5625   -0.4125 -0.6 -0.4875   -0.4125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 -0.5625   -0.75 -0.6 -0.5625   -0.7125 -0.6 -0.4875   -0.4125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 -0.5625   -0.75 -0.6 0.5625   -0.7125 -0.6 0.1875   -0.7125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 0.5625   -0.75 -1.05 0.5625   -0.375 -1.05 0.5625   -0.375 -0.6 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 0.1875   -0.375 -0.675 -0.5625   -0.375 -0.6 0.5625   -0.375 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 0.1875   -0.75 -1.05 0.5625   -0.75 -0.6 0.5625   -0.75 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -0.6 -0.5625   -0.375 -0.6 0.5625   -0.375 -0.675 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.675 -0.5625   -0.75 -0.6 -0.5625   -0.375 -0.6 -0.5625   -0.375 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -0.6 -0.5625   -0.75 -0.675 -0.5625   -0.75 -0.6 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 0.1875   -0.75 -1.05 0.1875   -0.5625 -1.0125 0.1125   -0.5194 -1.0082 0.1039 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -1.05 0.1875   -0.5194 -1.0082 0.1039   -0.483 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -1.05 0.1875   -0.483 -0.996 0.0795   -0.4586 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -1.05 0.1875   -0.4586 -0.9778 0.0431   -0.4575 -0.975 0.0375 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -1.05 0.1875   -0.6056 -1.0082 0.1039   -0.5625 -1.0125 0.1125 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -1.05 0.1875   -0.642 -0.996 0.0795   -0.6056 -1.0082 0.1039 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -1.05 0.1875   -0.6664 -0.9778 0.0431   -0.642 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -1.05 0.1875   -0.6675 -0.975 0.0375   -0.6664 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4586 -0.9778 0.0431   -0.4586 -0.975 0.0431   -0.4575 -0.975 0.0375 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.483 -0.996 0.0795   -0.483 -0.975 0.0795   -0.4586 -0.975 0.0431   -0.4586 -0.9778 0.0431 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5194 -1.0082 0.1039   -0.5194 -0.975 0.1039   -0.483 -0.975 0.0795   -0.483 -0.996 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5625 -1.0125 0.1125   -0.5625 -0.975 0.1125   -0.5194 -0.975 0.1039   -0.5194 -1.0082 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6056 -1.0082 0.1039   -0.6056 -0.975 0.1039   -0.5625 -0.975 0.1125   -0.5625 -1.0125 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.642 -0.996 0.0795   -0.642 -0.975 0.0795   -0.6056 -0.975 0.1039   -0.6056 -1.0082 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6664 -0.9778 0.0431   -0.6664 -0.975 0.0431   -0.642 -0.975 0.0795   -0.642 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6675 -0.975 0.0375   -0.6664 -0.975 0.0431   -0.6664 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.5625 -0.975 0.1125   -0.6056 -0.975 0.1039   -0.5194 -0.975 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.483 -0.975 0.0795   -0.5194 -0.975 0.1039   -0.6056 -0.975 0.1039   -0.642 -0.975 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6664 -0.975 0.0431   -0.4586 -0.975 0.0431   -0.483 -0.975 0.0795   -0.642 -0.975 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6675 -0.975 0.0375   -0.4575 -0.975 0.0375   -0.4586 -0.975 0.0431   -0.6664 -0.975 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -1.05 0.1875   -0.4575 -0.975 0.0375   -0.375 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -1.05 0.1875   -0.75 -0.675 -0.5625   -0.6675 -0.975 0.0375 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4575 -0.975 0.0375   -0.6675 -0.975 0.0375   -0.75 -0.675 -0.5625   -0.375 -0.675 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6516 0.4875   0.675 -1.05 0.4875   0.45 -1.05 0.4875   0.45 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6516 0.4875   0.675 -0.6516 0.2484   0.675 -1.05 0.2484   0.675 -1.05 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6516 0.2484   0.5859 -0.6516 0.2484   0.5859 -1.05 0.2484   0.675 -1.05 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5391 -1.05 0.2625   0.5859 -1.05 0.2625   0.5859 -0.6516 0.2625   0.5391 -0.6516 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5859 -1.05 0.2625   0.5859 -1.05 0.2484   0.5859 -0.6516 0.2484   0.5859 -0.6516 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5391 -0.6516 0.2625   0.5391 -0.6516 0.2484   0.5391 -1.05 0.2484   0.5391 -1.05 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5391 -1.05 0.2625   0.5391 -1.05 0.2484   0.5859 -1.05 0.2484   0.5859 -1.05 0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -1.05 0.2484   0.5391 -1.05 0.2484   0.5391 -0.6516 0.2484   0.45 -0.6516 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -1.05 0.4875   0.45 -1.05 0.2484   0.45 -0.6516 0.2484   0.45 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6516 0.4875   0.5859 -0.6516 0.2625   0.5859 -0.6516 0.2484   0.675 -0.6516 0.2484 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5391 -0.6516 0.2625   0.5859 -0.6516 0.2625   0.675 -0.6516 0.4875   0.45 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.6516 0.2484   0.5391 -0.6516 0.2484   0.5391 -0.6516 0.2625   0.45 -0.6516 0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 0.5625   0.45 -1.05 0.4875   0.675 -1.05 0.4875   0.75 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 0.5625   0.675 -1.05 0.4875   0.675 -1.05 0.2484   0.75 -1.05 0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -1.05 0.2484   0.5859 -1.05 0.2484   0.75 -1.05 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 0.1875   0.5859 -1.05 0.2484   0.5391 -1.05 0.2484   0.375 -1.05 0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.5391 -1.05 0.2484   0.45 -1.05 0.2484   0.375 -1.05 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 0.1875   0.45 -1.05 0.2484   0.45 -1.05 0.4875   0.375 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.7125 -0.6 0.1875   0.7125 -0.975 0.1875   0.4125 -0.975 0.1875   0.4125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.7125 -0.975 0.1875   0.7125 -0.6375 -0.4875   0.4125 -0.6375 -0.4875   0.4125 -0.975 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4125 -0.6 -0.4875   0.4125 -0.6375 -0.4875   0.7125 -0.6375 -0.4875   0.7125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.7125 -0.975 0.1875   0.7125 -0.6 0.1875   0.7125 -0.6 -0.4875   0.7125 -0.6375 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4125 -0.975 0.1875   0.4125 -0.6375 -0.4875   0.4125 -0.6 -0.4875   0.4125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 0.5625   0.75 -0.6 0.5625   0.7125 -0.6 0.1875   0.4125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 0.5625   0.75 -0.6 -0.5625   0.7125 -0.6 -0.4875   0.7125 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 -0.5625   0.375 -0.6 -0.5625   0.4125 -0.6 -0.4875   0.7125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 -0.5625   0.375 -0.6 0.5625   0.4125 -0.6 0.1875   0.4125 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 0.5625   0.375 -1.05 0.5625   0.75 -1.05 0.5625   0.75 -0.6 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 0.1875   0.75 -0.675 -0.5625   0.75 -0.6 0.5625   0.75 -1.05 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 0.1875   0.375 -1.05 0.5625   0.375 -0.6 0.5625   0.375 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -0.6 -0.5625   0.75 -0.6 0.5625   0.75 -0.675 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.675 -0.5625   0.375 -0.6 -0.5625   0.75 -0.6 -0.5625   0.75 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -0.6 -0.5625   0.375 -0.675 -0.5625   0.375 -0.6 0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 0.1875   0.375 -1.05 0.1875   0.5625 -1.0125 0.1125   0.6056 -1.0082 0.1039 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -1.05 0.1875   0.6056 -1.0082 0.1039   0.642 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -1.05 0.1875   0.642 -0.996 0.0795   0.6664 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -1.05 0.1875   0.6664 -0.9778 0.0431   0.6675 -0.975 0.0375 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -1.05 0.1875   0.5194 -1.0082 0.1039   0.5625 -1.0125 0.1125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -1.05 0.1875   0.483 -0.996 0.0795   0.5194 -1.0082 0.1039 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -1.05 0.1875   0.4586 -0.9778 0.0431   0.483 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -1.05 0.1875   0.4575 -0.975 0.0375   0.4586 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6664 -0.9778 0.0431   0.6664 -0.975 0.0431   0.6675 -0.975 0.0375 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.642 -0.996 0.0795   0.642 -0.975 0.0795   0.6664 -0.975 0.0431   0.6664 -0.9778 0.0431 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6056 -1.0082 0.1039   0.6056 -0.975 0.1039   0.642 -0.975 0.0795   0.642 -0.996 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5625 -1.0125 0.1125   0.5625 -0.975 0.1125   0.6056 -0.975 0.1039   0.6056 -1.0082 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5194 -1.0082 0.1039   0.5194 -0.975 0.1039   0.5625 -0.975 0.1125   0.5625 -1.0125 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.483 -0.996 0.0795   0.483 -0.975 0.0795   0.5194 -0.975 0.1039   0.5194 -1.0082 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4586 -0.9778 0.0431   0.4586 -0.975 0.0431   0.483 -0.975 0.0795   0.483 -0.996 0.0795 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4575 -0.975 0.0375   0.4586 -0.975 0.0431   0.4586 -0.9778 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.5625 -0.975 0.1125   0.5194 -0.975 0.1039   0.6056 -0.975 0.1039 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.642 -0.975 0.0795   0.6056 -0.975 0.1039   0.5194 -0.975 0.1039   0.483 -0.975 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4586 -0.975 0.0431   0.6664 -0.975 0.0431   0.642 -0.975 0.0795   0.483 -0.975 0.0795 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4575 -0.975 0.0375   0.6675 -0.975 0.0375   0.6664 -0.975 0.0431   0.4586 -0.975 0.0431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -1.05 0.1875   0.6675 -0.975 0.0375   0.75 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -1.05 0.1875   0.375 -0.675 -0.5625   0.4575 -0.975 0.0375 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6675 -0.975 0.0375   0.4575 -0.975 0.0375   0.375 -0.675 -0.5625   0.75 -0.675 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.5338 -0.7443 1.7568   -0.5625 -0.75 1.7625   -0.5338 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5338 -0.7443 1.7568   -0.5338 -0.75 1.7568   -0.5095 -0.75 1.7405   -0.5095 -0.728 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5095 -0.728 1.7405   -0.5095 -0.75 1.7405   -0.4932 -0.75 1.7162   -0.4932 -0.7037 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4932 -0.7037 1.7162   -0.4932 -0.75 1.7162   -0.4875 -0.75 1.6875   -0.4875 -0.675 1.6875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.5912 -0.7443 1.7568   -0.5912 -0.75 1.7568   -0.5625 -0.75 1.7625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5912 -0.7443 1.7568   -0.6155 -0.728 1.7405   -0.6155 -0.75 1.7405   -0.5912 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6155 -0.728 1.7405   -0.6318 -0.7037 1.7162   -0.6318 -0.75 1.7162   -0.6155 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6318 -0.7037 1.7162   -0.6375 -0.675 1.6875   -0.6375 -0.75 1.6875   -0.6318 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4932 -0.975 1.6588   -0.4932 -0.675 1.6588   -0.4875 -0.675 1.6875   -0.4875 -0.975 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5095 -0.975 1.6345   -0.5095 -0.675 1.6345   -0.4932 -0.675 1.6588   -0.4932 -0.975 1.6588 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5338 -0.975 1.6182   -0.5338 -0.675 1.6182   -0.5095 -0.675 1.6345   -0.5095 -0.975 1.6345 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5625 -0.975 1.6125   -0.5625 -0.675 1.6125   -0.5338 -0.675 1.6182   -0.5338 -0.975 1.6182 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5912 -0.975 1.6182   -0.5912 -0.675 1.6182   -0.5625 -0.675 1.6125   -0.5625 -0.975 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6155 -0.975 1.6345   -0.6155 -0.675 1.6345   -0.5912 -0.675 1.6182   -0.5912 -0.975 1.6182 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6318 -0.975 1.6588   -0.6318 -0.675 1.6588   -0.6155 -0.675 1.6345   -0.6155 -0.975 1.6345 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6375 -0.975 1.6875   -0.6375 -0.675 1.6875   -0.6318 -0.675 1.6588   -0.6318 -0.975 1.6588 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4932 -0.975 1.7162   -0.4875 -0.975 1.6875   -0.4875 -0.75 1.6875   -0.4932 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5095 -0.975 1.7405   -0.4932 -0.975 1.7162   -0.4932 -0.75 1.7162   -0.5095 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5338 -0.975 1.7568   -0.5095 -0.975 1.7405   -0.5095 -0.75 1.7405   -0.5338 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5625 -0.975 1.7625   -0.5338 -0.975 1.7568   -0.5338 -0.75 1.7568   -0.5625 -0.75 1.7625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.5912 -0.975 1.7568   -0.5625 -0.975 1.7625   -0.5625 -0.75 1.7625   -0.5912 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6155 -0.975 1.7405   -0.5912 -0.975 1.7568   -0.5912 -0.75 1.7568   -0.6155 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6318 -0.975 1.7162   -0.6155 -0.975 1.7405   -0.6155 -0.75 1.7405   -0.6318 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6375 -0.975 1.6875   -0.6318 -0.975 1.7162   -0.6318 -0.75 1.7162   -0.6375 -0.75 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 1.3125   -0.45 -1.05 1.3875   -0.675 -1.05 1.3875   -0.75 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 1.3125   -0.675 -1.05 1.3875   -0.675 -1.05 1.9875   -0.75 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 2.0625   -0.675 -1.05 1.9875   -0.45 -1.05 1.9875   -0.375 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 2.0625   -0.45 -1.05 1.9875   -0.45 -1.05 1.3875   -0.375 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.675 1.3875   -0.45 -0.675 1.6875   -0.675 -0.675 1.6875   -0.675 -0.675 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 1.6875   -0.375 -0.6 1.3125   -0.75 -0.6 1.3125   -0.75 -0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -1.05 1.3125   -0.75 -0.6 1.3125   -0.375 -0.6 1.3125   -0.375 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -1.05 1.3875   -0.45 -0.675 1.3875   -0.675 -0.675 1.3875   -0.675 -1.05 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.975 1.9875   -0.45 -1.05 1.9875   -0.675 -1.05 1.9875   -0.675 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 2.0625   -0.375 -0.975 2.0625   -0.75 -0.975 2.0625   -0.75 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -1.05 1.3125   -0.375 -0.6 1.3125   -0.375 -0.975 2.0625   -0.375 -1.05 2.0625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 -0.6 1.3125   -0.375 -0.6 1.6875   -0.375 -0.975 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.975 1.9875   -0.45 -0.675 1.3875   -0.45 -1.05 1.3875   -0.45 -1.05 1.9875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.45 -0.975 1.9875   -0.45 -0.675 1.6875   -0.45 -0.675 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -1.05 1.3875   -0.675 -0.675 1.3875   -0.675 -0.975 1.9875   -0.675 -1.05 1.9875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.675 1.3875   -0.675 -0.675 1.6875   -0.675 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.975 2.0625   -0.75 -0.6 1.3125   -0.75 -1.05 1.3125   -0.75 -1.05 2.0625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 -0.975 2.0625   -0.75 -0.6 1.6875   -0.75 -0.6 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.675 1.6875   -0.45 -0.675 1.6875   -0.45 -0.975 1.9875   -0.675 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.975 2.0625   -0.375 -0.6 1.6875   -0.75 -0.6 1.6875   -0.75 -0.975 2.0625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.5912 -0.7443 1.7568   0.5625 -0.75 1.7625   0.5912 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5912 -0.7443 1.7568   0.5912 -0.75 1.7568   0.6155 -0.75 1.7405   0.6155 -0.728 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6155 -0.728 1.7405   0.6155 -0.75 1.7405   0.6318 -0.75 1.7162   0.6318 -0.7037 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6318 -0.7037 1.7162   0.6318 -0.75 1.7162   0.6375 -0.75 1.6875   0.6375 -0.675 1.6875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.5338 -0.7443 1.7568   0.5338 -0.75 1.7568   0.5625 -0.75 1.7625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5338 -0.7443 1.7568   0.5095 -0.728 1.7405   0.5095 -0.75 1.7405   0.5338 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5095 -0.728 1.7405   0.4932 -0.7037 1.7162   0.4932 -0.75 1.7162   0.5095 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4932 -0.7037 1.7162   0.4875 -0.675 1.6875   0.4875 -0.75 1.6875   0.4932 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6318 -0.975 1.6588   0.6318 -0.675 1.6588   0.6375 -0.675 1.6875   0.6375 -0.975 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6155 -0.975 1.6345   0.6155 -0.675 1.6345   0.6318 -0.675 1.6588   0.6318 -0.975 1.6588 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5912 -0.975 1.6182   0.5912 -0.675 1.6182   0.6155 -0.675 1.6345   0.6155 -0.975 1.6345 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5625 -0.975 1.6125   0.5625 -0.675 1.6125   0.5912 -0.675 1.6182   0.5912 -0.975 1.6182 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5338 -0.975 1.6182   0.5338 -0.675 1.6182   0.5625 -0.675 1.6125   0.5625 -0.975 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5095 -0.975 1.6345   0.5095 -0.675 1.6345   0.5338 -0.675 1.6182   0.5338 -0.975 1.6182 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4932 -0.975 1.6588   0.4932 -0.675 1.6588   0.5095 -0.675 1.6345   0.5095 -0.975 1.6345 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4875 -0.975 1.6875   0.4875 -0.675 1.6875   0.4932 -0.675 1.6588   0.4932 -0.975 1.6588 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6318 -0.975 1.7162   0.6375 -0.975 1.6875   0.6375 -0.75 1.6875   0.6318 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6155 -0.975 1.7405   0.6318 -0.975 1.7162   0.6318 -0.75 1.7162   0.6155 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5912 -0.975 1.7568   0.6155 -0.975 1.7405   0.6155 -0.75 1.7405   0.5912 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5625 -0.975 1.7625   0.5912 -0.975 1.7568   0.5912 -0.75 1.7568   0.5625 -0.75 1.7625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5338 -0.975 1.7568   0.5625 -0.975 1.7625   0.5625 -0.75 1.7625   0.5338 -0.75 1.7568 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.5095 -0.975 1.7405   0.5338 -0.975 1.7568   0.5338 -0.75 1.7568   0.5095 -0.75 1.7405 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4932 -0.975 1.7162   0.5095 -0.975 1.7405   0.5095 -0.75 1.7405   0.4932 -0.75 1.7162 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4875 -0.975 1.6875   0.4932 -0.975 1.7162   0.4932 -0.75 1.7162   0.4875 -0.75 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 1.3125   0.675 -1.05 1.3875   0.45 -1.05 1.3875   0.375 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 1.3125   0.45 -1.05 1.3875   0.45 -1.05 1.9875   0.375 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 2.0625   0.45 -1.05 1.9875   0.675 -1.05 1.9875   0.75 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 2.0625   0.675 -1.05 1.9875   0.675 -1.05 1.3875   0.75 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.675 1.3875   0.675 -0.675 1.6875   0.45 -0.675 1.6875   0.45 -0.675 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 1.6875   0.75 -0.6 1.3125   0.375 -0.6 1.3125   0.375 -0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -1.05 1.3125   0.375 -0.6 1.3125   0.75 -0.6 1.3125   0.75 -1.05 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -1.05 1.3875   0.675 -0.675 1.3875   0.45 -0.675 1.3875   0.45 -1.05 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.975 1.9875   0.675 -1.05 1.9875   0.45 -1.05 1.9875   0.45 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 2.0625   0.75 -0.975 2.0625   0.375 -0.975 2.0625   0.375 -1.05 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -1.05 1.3125   0.75 -0.6 1.3125   0.75 -0.975 2.0625   0.75 -1.05 2.0625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 -0.6 1.3125   0.75 -0.6 1.6875   0.75 -0.975 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.975 1.9875   0.675 -0.675 1.3875   0.675 -1.05 1.3875   0.675 -1.05 1.9875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.975 1.9875   0.675 -0.675 1.6875   0.675 -0.675 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -1.05 1.3875   0.45 -0.675 1.3875   0.45 -0.975 1.9875   0.45 -1.05 1.9875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.45 -0.675 1.3875   0.45 -0.675 1.6875   0.45 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.975 2.0625   0.375 -0.6 1.3125   0.375 -1.05 1.3125   0.375 -1.05 2.0625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 -0.975 2.0625   0.375 -0.6 1.6875   0.375 -0.6 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.675 1.6875   0.675 -0.675 1.6875   0.675 -0.975 1.9875   0.45 -0.975 1.9875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.975 2.0625   0.75 -0.6 1.6875   0.375 -0.6 1.6875   0.375 -0.975 2.0625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.1875   -0.075 -0.6 -0.2625   -0.075 -0.6 -0.4875   0 -0.6 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.5625   -0.075 -0.6 -0.4875   -0.675 -0.6 -0.4875   -0.75 -0.6 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 -0.5625   -0.675 -0.6 -0.4875   -0.675 -0.6 0.1125   -0.75 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 0.1875   -0.675 -0.6 0.1125   -0.45 -0.6 0.1125   -0.375 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 0.1875   -0.45 -0.6 0.1125   -0.45 -0.6 -0.2625   -0.375 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 -0.1875   -0.45 -0.6 -0.2625   -0.075 -0.6 -0.2625   0 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.525 0.1125   -0.675 -0.525 -0.4875   -0.45 -0.525 -0.2625   -0.45 -0.525 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.075 -0.525 -0.2625   -0.45 -0.525 -0.2625   -0.675 -0.525 -0.4875   -0.075 -0.525 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 0.1875   -0.375 -0.45 -0.1875   -0.75 -0.45 -0.5625   -0.75 -0.45 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 -0.1875   0 -0.45 -0.1875   0 -0.45 -0.5625   -0.75 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 0.1875   -0.375 -0.45 0.1875   -0.75 -0.45 0.1875   -0.75 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.6 0.1875   -0.375 -0.6 -0.1875   -0.375 -0.45 -0.1875   -0.375 -0.45 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.1875   0 -0.45 -0.1875   -0.375 -0.45 -0.1875   -0.375 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 -0.5625   -0.75 -0.45 -0.5625   0 -0.45 -0.5625   0 -0.6 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.6 -0.5625   -0.75 -0.6 0.1875   -0.75 -0.45 0.1875   -0.75 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.075 -0.6 -0.2625   -0.45 -0.6 -0.2625   -0.45 -0.525 -0.2625   -0.075 -0.525 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.075 -0.6 -0.2625   -0.075 -0.525 -0.2625   -0.075 -0.525 -0.4875   -0.075 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6 0.1125   -0.675 -0.6 0.1125   -0.675 -0.525 0.1125   -0.45 -0.525 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.6 0.1125   -0.45 -0.525 0.1125   -0.45 -0.525 -0.2625   -0.45 -0.6 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.6 -0.4875   -0.075 -0.6 -0.4875   -0.075 -0.525 -0.4875   -0.675 -0.525 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.6 -0.4875   -0.675 -0.525 -0.4875   -0.675 -0.525 0.1125   -0.675 -0.6 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 0.1875   0.45 -0.6 0.1125   0.675 -0.6 0.1125   0.75 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 0.1875   0.675 -0.6 0.1125   0.675 -0.6 -0.4875   0.75 -0.6 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 -0.5625   0.675 -0.6 -0.4875   0.075 -0.6 -0.4875   0 -0.6 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.5625   0.075 -0.6 -0.4875   0.075 -0.6 -0.2625   0 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.1875   0.075 -0.6 -0.2625   0.45 -0.6 -0.2625   0.375 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 -0.1875   0.45 -0.6 -0.2625   0.45 -0.6 0.1125   0.375 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.075 -0.525 -0.4875   0.675 -0.525 -0.4875   0.45 -0.525 -0.2625   0.075 -0.525 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.525 0.1125   0.45 -0.525 -0.2625   0.675 -0.525 -0.4875   0.675 -0.525 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.45 -0.1875   0.375 -0.45 -0.1875   0.75 -0.45 -0.5625   0 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.1875   0.375 -0.45 0.1875   0.75 -0.45 0.1875   0.75 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.6 -0.1875   0.375 -0.6 -0.1875   0.375 -0.45 -0.1875   0 -0.45 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 0.1875   0.375 -0.45 0.1875   0.375 -0.45 -0.1875   0.375 -0.6 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.6 0.1875   0.75 -0.6 0.1875   0.75 -0.45 0.1875   0.375 -0.45 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 -0.5625   0.75 -0.45 -0.5625   0.75 -0.45 0.1875   0.75 -0.6 0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.6 -0.5625   0 -0.6 -0.5625   0 -0.45 -0.5625   0.75 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.6 0.1125   0.45 -0.6 -0.2625   0.45 -0.525 -0.2625   0.45 -0.525 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.6 0.1125   0.45 -0.525 0.1125   0.675 -0.525 0.1125   0.675 -0.6 0.1125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.075 -0.6 -0.2625   0.075 -0.6 -0.4875   0.075 -0.525 -0.4875   0.075 -0.525 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.075 -0.6 -0.2625   0.075 -0.525 -0.2625   0.45 -0.525 -0.2625   0.45 -0.6 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6 -0.4875   0.675 -0.6 0.1125   0.675 -0.525 0.1125   0.675 -0.525 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.6 -0.4875   0.675 -0.525 -0.4875   0.075 -0.525 -0.4875   0.075 -0.6 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.075 -0.3375 -0.375   0.0693 -0.3375 -0.4037   0.0693 -0.3181 -0.4037   0.075 -0.3143 -0.375 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.3261 -0.4215   0.0693 -0.3181 -0.4037   0.0693 -0.3375 -0.4037 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0693 -0.3375 -0.4037   0.053 -0.3375 -0.428   0.053 -0.327 -0.428   0.0574 -0.3261 -0.4215 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.053 -0.3375 -0.428   0.0287 -0.3375 -0.4443   0.0287 -0.3318 -0.4443   0.053 -0.327 -0.428 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0287 -0.3375 -0.4443   0 -0.3375 -0.45   0.0287 -0.3318 -0.4443 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.45   -0.0287 -0.3375 -0.4443   -0.0287 -0.3318 -0.4443 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0287 -0.3375 -0.4443   -0.053 -0.3375 -0.428   -0.053 -0.327 -0.428   -0.0287 -0.3318 -0.4443 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0693 -0.3375 -0.4037   -0.0574 -0.3261 -0.4215   -0.053 -0.327 -0.428   -0.053 -0.3375 -0.428 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0693 -0.3181 -0.4037   -0.0574 -0.3261 -0.4215   -0.0693 -0.3375 -0.4037 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0693 -0.3375 -0.4037   -0.075 -0.3375 -0.375   -0.075 -0.3143 -0.375   -0.0693 -0.3181 -0.4037 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.075 -0.3375 -0.375   -0.0693 -0.3375 -0.3463   -0.0693 -0.3181 -0.3463   -0.075 -0.3143 -0.375 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.3261 -0.3285   -0.0693 -0.3181 -0.3463   -0.0693 -0.3375 -0.3463 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0693 -0.3375 -0.3463   -0.053 -0.3375 -0.322   -0.053 -0.327 -0.322   -0.0574 -0.3261 -0.3285 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.053 -0.3375 -0.322   -0.0287 -0.3375 -0.3057   -0.0287 -0.3318 -0.3057   -0.053 -0.327 -0.322 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0287 -0.3375 -0.3057   0 -0.3375 -0.3   -0.0287 -0.3318 -0.3057 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.3   0.0287 -0.3375 -0.3057   0.0287 -0.3318 -0.3057 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0287 -0.3375 -0.3057   0.053 -0.3375 -0.322   0.053 -0.327 -0.322   0.0287 -0.3318 -0.3057 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0693 -0.3375 -0.3463   0.0574 -0.3261 -0.3285   0.053 -0.327 -0.322   0.053 -0.3375 -0.322 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0693 -0.3181 -0.3463   0.0574 -0.3261 -0.3285   0.0693 -0.3375 -0.3463 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0693 -0.3375 -0.3463   0.075 -0.3375 -0.375   0.075 -0.3143 -0.375   0.0693 -0.3181 -0.3463 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.075 -0.2625   0.15 -0.075 -0.2625   0.15 -0.075 -0.4875   0.3 -0.075 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.075 -0.2625   0.3 -0.075 -0.4875   0.3 -0.45 -0.4875   0.3 -0.45 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.3 -0.075 -0.4875   -0.15 -0.075 -0.4875   -0.15 -0.075 -0.2625   -0.3 -0.075 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.3 -0.075 -0.4875   -0.3 -0.075 -0.2625   -0.3 -0.45 -0.2625   -0.3 -0.45 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.1386 -0.2449 -0.2625   0.1386 -0.2449 -0.4875   0.15 -0.1875 -0.4875   0.15 -0.1875 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.1061 -0.2936 -0.2625   0.1061 -0.2936 -0.4875   0.1386 -0.2449 -0.4875   0.1386 -0.2449 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0574 -0.3261 -0.2625   0.0574 -0.3261 -0.4875   0.1061 -0.2936 -0.4875   0.1061 -0.2936 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.3375 -0.2625   0 -0.3375 -0.4875   0.0574 -0.3261 -0.4875   0.0574 -0.3261 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0574 -0.3261 -0.2625   -0.0574 -0.3261 -0.4875   0 -0.3375 -0.4875   0 -0.3375 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.1061 -0.2936 -0.2625   -0.1061 -0.2936 -0.4875   -0.0574 -0.3261 -0.4875   -0.0574 -0.3261 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.1386 -0.2449 -0.2625   -0.1386 -0.2449 -0.4875   -0.1061 -0.2936 -0.4875   -0.1061 -0.2936 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.15 -0.1875 -0.2625   -0.15 -0.1875 -0.4875   -0.1386 -0.2449 -0.4875   -0.1386 -0.2449 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.15 -0.1875 -0.2625   0.15 -0.1875 -0.4875   0.15 -0.075 -0.4875   0.15 -0.075 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.15 -0.1875 -0.4875   -0.15 -0.1875 -0.2625   -0.15 -0.075 -0.2625   -0.15 -0.075 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.2449 -0.4875   0.15 -0.3375 -0.4875   0.15 -0.1875 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.2936 -0.4875   0.15 -0.3375 -0.4875   0.1386 -0.2449 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.3261 -0.4875   0.15 -0.3375 -0.4875   0.1061 -0.2936 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.4875   0.15 -0.3375 -0.4875   0.0574 -0.3261 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.3261 -0.4875   -0.15 -0.3375 -0.4875   0 -0.3375 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.2936 -0.4875   -0.15 -0.3375 -0.4875   -0.0574 -0.3261 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.2449 -0.4875   -0.15 -0.3375 -0.4875   -0.1061 -0.2936 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.15 -0.1875 -0.4875   -0.15 -0.3375 -0.4875   -0.1386 -0.2449 -0.4875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.2449 -0.2625   0.15 -0.1875 -0.2625   0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.2936 -0.2625   0.1386 -0.2449 -0.2625   0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.3261 -0.2625   0.1061 -0.2936 -0.2625   0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.2625   0.0574 -0.3261 -0.2625   0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.3261 -0.2625   0 -0.3375 -0.2625   -0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.2936 -0.2625   -0.0574 -0.3261 -0.2625   -0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.2449 -0.2625   -0.1061 -0.2936 -0.2625   -0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.15 -0.1875 -0.2625   -0.1386 -0.2449 -0.2625   -0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.45 -0.4875   0.3 -0.075 -0.4875   0.15 -0.075 -0.4875   0.15 -0.3375 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.45 -0.2625   0.15 -0.3375 -0.2625   0.15 -0.075 -0.2625   0.3 -0.075 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.15 -0.3375 -0.4875   -0.15 -0.075 -0.4875   -0.3 -0.075 -0.4875   -0.3 -0.45 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.15 -0.3375 -0.2625   -0.3 -0.45 -0.2625   -0.3 -0.075 -0.2625   -0.15 -0.075 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.45 -0.4875   0.15 -0.3375 -0.4875   -0.15 -0.3375 -0.4875   -0.3 -0.45 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.3 -0.45 -0.2625   -0.3 -0.45 -0.2625   -0.15 -0.3375 -0.2625   0.15 -0.3375 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   0.3 -0.45 -0.4875   -0.3 -0.45 -0.4875   -0.375 -0.45 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.1875   -0.375 -0.45 -0.1875   -0.3 -0.45 -0.2625   0.3 -0.45 -0.2625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   0.375 -0.45 -0.1875   0.3 -0.45 -0.2625   0.3 -0.45 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 -0.5625   -0.3 -0.45 -0.4875   -0.3 -0.45 -0.2625   -0.375 -0.45 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.1125 -0.1875 -0.225   0.1125 -0.1875 -0.525   0.1039 -0.2306 -0.525   0.1039 -0.2306 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.1039 -0.2306 -0.225   0.1039 -0.2306 -0.525   0.0795 -0.267 -0.525   0.0795 -0.267 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0795 -0.267 -0.225   0.0795 -0.267 -0.525   0.0431 -0.2914 -0.525   0.0431 -0.2914 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0431 -0.2914 -0.225   0.0431 -0.2914 -0.525   0 -0.3 -0.525   0 -0.3 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.3 -0.225   0 -0.3 -0.525   -0.0431 -0.2914 -0.525   -0.0431 -0.2914 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0431 -0.2914 -0.225   -0.0431 -0.2914 -0.525   -0.0795 -0.267 -0.525   -0.0795 -0.267 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0795 -0.267 -0.225   -0.0795 -0.267 -0.525   -0.1039 -0.2306 -0.525   -0.1039 -0.2306 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.1039 -0.2306 -0.225   -0.1039 -0.2306 -0.525   -0.1125 -0.1875 -0.525   -0.1125 -0.1875 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.1125 -0.1875 -0.225   -0.1125 -0.1875 -0.525   -0.1039 -0.1444 -0.525   -0.1039 -0.1444 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.1039 -0.1444 -0.225   -0.1039 -0.1444 -0.525   -0.0795 -0.108 -0.525   -0.0795 -0.108 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0795 -0.108 -0.225   -0.0795 -0.108 -0.525   -0.0431 -0.0836 -0.525   -0.0431 -0.0836 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.0431 -0.0836 -0.225   -0.0431 -0.0836 -0.525   0 -0.075 -0.525   0 -0.075 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0 -0.075 -0.225   0 -0.075 -0.525   0.0431 -0.0836 -0.525   0.0431 -0.0836 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0431 -0.0836 -0.225   0.0431 -0.0836 -0.525   0.0795 -0.108 -0.525   0.0795 -0.108 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.0795 -0.108 -0.225   0.0795 -0.108 -0.525   0.1039 -0.1444 -0.525   0.1039 -0.1444 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.1039 -0.1444 -0.225   0.1039 -0.1444 -0.525   0.1125 -0.1875 -0.525   0.1125 -0.1875 -0.225 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0 -0.5625   -0.375 0 -0.5625   -0.375 0 -0.1875   0.375 0 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0 -0.5625   -0.375 -0.45 -0.5625   -0.375 -0.45 -0.1875   -0.375 0 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0 -0.1875   0.375 -0.45 -0.1875   0.375 -0.45 -0.5625   0.375 0 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.2449 -0.5625   0.15 -0.1875 -0.5625   0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.2936 -0.5625   0.1386 -0.2449 -0.5625   0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.3261 -0.5625   0.1061 -0.2936 -0.5625   0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.5625   0.0574 -0.3261 -0.5625   0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.3261 -0.5625   0 -0.3375 -0.5625   -0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.2936 -0.5625   -0.0574 -0.3261 -0.5625   -0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.2449 -0.5625   -0.1061 -0.2936 -0.5625   -0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.15 -0.1875 -0.5625   -0.1386 -0.2449 -0.5625   -0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.1301 -0.5625   -0.15 -0.1875 -0.5625   -0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.0814 -0.5625   -0.1386 -0.1301 -0.5625   -0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.0489 -0.5625   -0.1061 -0.0814 -0.5625   -0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.0375 -0.5625   -0.0574 -0.0489 -0.5625   -0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.0489 -0.5625   0 -0.0375 -0.5625   0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.0814 -0.5625   0.0574 -0.0489 -0.5625   0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.1301 -0.5625   0.1061 -0.0814 -0.5625   0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.15 -0.1875 -0.5625   0.1386 -0.1301 -0.5625   0.15 -0.0375 -0.5625 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.2449 -0.1875   0.15 -0.3375 -0.1875   0.15 -0.1875 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.2936 -0.1875   0.15 -0.3375 -0.1875   0.1386 -0.2449 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.3261 -0.1875   0.15 -0.3375 -0.1875   0.1061 -0.2936 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.3375 -0.1875   0.15 -0.3375 -0.1875   0.0574 -0.3261 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.3261 -0.1875   -0.15 -0.3375 -0.1875   0 -0.3375 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.2936 -0.1875   -0.15 -0.3375 -0.1875   -0.0574 -0.3261 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.2449 -0.1875   -0.15 -0.3375 -0.1875   -0.1061 -0.2936 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.15 -0.1875 -0.1875   -0.15 -0.3375 -0.1875   -0.1386 -0.2449 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1386 -0.1301 -0.1875   -0.15 -0.0375 -0.1875   -0.15 -0.1875 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.1061 -0.0814 -0.1875   -0.15 -0.0375 -0.1875   -0.1386 -0.1301 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.0574 -0.0489 -0.1875   -0.15 -0.0375 -0.1875   -0.1061 -0.0814 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0 -0.0375 -0.1875   -0.15 -0.0375 -0.1875   -0.0574 -0.0489 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.0574 -0.0489 -0.1875   0.15 -0.0375 -0.1875   0 -0.0375 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1061 -0.0814 -0.1875   0.15 -0.0375 -0.1875   0.0574 -0.0489 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.1386 -0.1301 -0.1875   0.15 -0.0375 -0.1875   0.1061 -0.0814 -0.1875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.15 -0.1875 -0.1875   0.15 -0.0375 -0.1875   0.1386 -0.1301 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   -0.375 -0.45 -0.5625   -0.15 -0.3375 -0.5625   0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.1875   0.15 -0.3375 -0.1875   -0.15 -0.3375 -0.1875   -0.375 -0.45 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0 -0.5625   0.15 -0.0375 -0.5625   -0.15 -0.0375 -0.5625   -0.375 0 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0 -0.1875   -0.375 0 -0.1875   -0.15 -0.0375 -0.1875   0.15 -0.0375 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.5625   0.15 -0.3375 -0.5625   0.15 -0.0375 -0.5625   0.375 0 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 -0.1875   0.375 0 -0.1875   0.15 -0.0375 -0.1875   0.15 -0.3375 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 -0.5625   -0.375 0 -0.5625   -0.15 -0.0375 -0.5625   -0.15 -0.3375 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 -0.1875   -0.15 -0.3375 -0.1875   -0.15 -0.0375 -0.1875   -0.375 0 -0.1875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 1.6875   -0.45 -0.45 1.6125   -0.45 -0.45 1.3875   -0.375 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 1.3125   -0.45 -0.45 1.3875   -0.675 -0.45 1.3875   -0.75 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.45 1.3125   -0.675 -0.45 1.3875   -0.675 -0.45 1.6125   -0.75 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.45 1.6875   -0.675 -0.45 1.6125   -0.45 -0.45 1.6125   -0.375 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.375 1.3125   -0.75 -0.375 1.3125   -0.75 -0.375 1.6875   -0.675 -0.375 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.375 1.6125   -0.675 -0.375 1.6125   -0.675 -0.375 1.3875   -0.6 -0.375 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.3 1.3875   -0.45 -0.3 1.3875   -0.45 -0.3 1.6125   -0.375 -0.3 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.075 1.6125   -0.6 -0.075 1.6125   -0.6 -0.075 1.3875   -0.375 -0.075 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0 1.3125   -0.675 0 1.3125   -0.675 0 1.6875   -0.375 0 1.6875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1588 1.5693   -0.6 -0.1125 1.575   -0.6 -0.1875 1.575 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1345 1.553   -0.6 -0.1125 1.575   -0.6 -0.1588 1.5693 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1182 1.5287   -0.6 -0.1125 1.575   -0.6 -0.1345 1.553 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1125 1.5   -0.6 -0.1125 1.575   -0.6 -0.1182 1.5287 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1182 1.4713   -0.6 -0.1125 1.425   -0.6 -0.1125 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1345 1.447   -0.6 -0.1125 1.425   -0.6 -0.1182 1.4713 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1588 1.4307   -0.6 -0.1125 1.425   -0.6 -0.1345 1.447 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1875 1.425   -0.6 -0.1125 1.425   -0.6 -0.1588 1.4307 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2162 1.4307   -0.6 -0.2625 1.425   -0.6 -0.1875 1.425 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2405 1.447   -0.6 -0.2625 1.425   -0.6 -0.2162 1.4307 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2568 1.4713   -0.6 -0.2625 1.425   -0.6 -0.2405 1.447 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2625 1.5   -0.6 -0.2625 1.425   -0.6 -0.2568 1.4713 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2568 1.5287   -0.6 -0.2625 1.575   -0.6 -0.2625 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2405 1.553   -0.6 -0.2625 1.575   -0.6 -0.2568 1.5287 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.2162 1.5693   -0.6 -0.2625 1.575   -0.6 -0.2405 1.553 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6 -0.1875 1.575   -0.6 -0.2625 1.575   -0.6 -0.2162 1.5693 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1875 1.575   -0.6 -0.1875 1.575   -0.6 -0.2162 1.5693   -0.675 -0.2162 1.5693 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2162 1.5693   -0.6 -0.2162 1.5693   -0.6 -0.2405 1.553   -0.675 -0.2405 1.553 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2405 1.553   -0.6 -0.2405 1.553   -0.6 -0.2568 1.5287   -0.675 -0.2568 1.5287 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2568 1.5287   -0.6 -0.2568 1.5287   -0.6 -0.2625 1.5   -0.675 -0.2625 1.5 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2625 1.5   -0.6 -0.2625 1.5   -0.6 -0.2568 1.4713   -0.675 -0.2568 1.4713 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2568 1.4713   -0.6 -0.2568 1.4713   -0.6 -0.2405 1.447   -0.675 -0.2405 1.447 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2405 1.447   -0.6 -0.2405 1.447   -0.6 -0.2162 1.4307   -0.675 -0.2162 1.4307 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.2162 1.4307   -0.6 -0.2162 1.4307   -0.6 -0.1875 1.425   -0.675 -0.1875 1.425 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1875 1.425   -0.6 -0.1875 1.425   -0.6 -0.1588 1.4307   -0.675 -0.1588 1.4307 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1588 1.4307   -0.6 -0.1588 1.4307   -0.6 -0.1345 1.447   -0.675 -0.1345 1.447 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1345 1.447   -0.6 -0.1345 1.447   -0.6 -0.1182 1.4713   -0.675 -0.1182 1.4713 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1182 1.4713   -0.6 -0.1182 1.4713   -0.6 -0.1125 1.5   -0.675 -0.1125 1.5 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1125 1.5   -0.6 -0.1125 1.5   -0.6 -0.1182 1.5287   -0.675 -0.1182 1.5287 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1182 1.5287   -0.6 -0.1182 1.5287   -0.6 -0.1345 1.553   -0.675 -0.1345 1.553 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1345 1.553   -0.6 -0.1345 1.553   -0.6 -0.1588 1.5693   -0.675 -0.1588 1.5693 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.1588 1.5693   -0.6 -0.1588 1.5693   -0.6 -0.1875 1.575   -0.675 -0.1875 1.575 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.2306 1.6039   -0.675 -0.3 1.6125   -0.675 -0.1875 1.6125 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.267 1.5795   -0.675 -0.3 1.6125   -0.675 -0.2306 1.6039 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.2914 1.5431   -0.675 -0.3 1.6125   -0.675 -0.267 1.5795 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.3 1.5   -0.675 -0.3 1.6125   -0.675 -0.2914 1.5431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.2914 1.4569   -0.675 -0.3 1.3875   -0.675 -0.3 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.267 1.4205   -0.675 -0.3 1.3875   -0.675 -0.2914 1.4569 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.2306 1.3961   -0.675 -0.3 1.3875   -0.675 -0.267 1.4205 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.1875 1.3875   -0.675 -0.3 1.3875   -0.675 -0.2306 1.3961 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.1444 1.3961   -0.675 -0.075 1.3875   -0.675 -0.1875 1.3875 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.108 1.4205   -0.675 -0.075 1.3875   -0.675 -0.1444 1.3961 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.0836 1.4569   -0.675 -0.075 1.3875   -0.675 -0.108 1.4205 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.075 1.5   -0.675 -0.075 1.3875   -0.675 -0.0836 1.4569 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.0836 1.5431   -0.675 -0.075 1.6125   -0.675 -0.075 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.108 1.5795   -0.675 -0.075 1.6125   -0.675 -0.0836 1.5431 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.1444 1.6039   -0.675 -0.075 1.6125   -0.675 -0.108 1.5795 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 -0.1875 1.6125   -0.675 -0.075 1.6125   -0.675 -0.1444 1.6039 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.3 1.3875   -0.375 -0.3 1.6125   -0.375 -0.45 1.6875   -0.375 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.075 1.3875   -0.375 -0.3 1.3875   -0.375 -0.45 1.3125   -0.375 0 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.075 1.6125   -0.375 -0.075 1.3875   -0.375 0 1.3125   -0.375 0 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.3 1.6125   -0.375 -0.075 1.6125   -0.375 0 1.6875   -0.375 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.45 1.6125   -0.45 -0.3 1.6125   -0.45 -0.3 1.3875   -0.45 -0.45 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.2625 1.425   -0.6 -0.2625 1.575   -0.6 -0.375 1.6125   -0.6 -0.375 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.1125 1.425   -0.6 -0.2625 1.425   -0.6 -0.375 1.3875   -0.6 -0.075 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.1125 1.575   -0.6 -0.1125 1.425   -0.6 -0.075 1.3875   -0.6 -0.075 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.2625 1.575   -0.6 -0.1125 1.575   -0.6 -0.075 1.6125   -0.6 -0.375 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.375 1.6875   -0.675 -0.3 1.6125   -0.675 -0.3 1.3875   -0.675 -0.375 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.375 1.3125   -0.675 -0.3 1.3875   -0.675 -0.075 1.3875   -0.675 0 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0 1.3125   -0.675 -0.075 1.3875   -0.675 -0.075 1.6125   -0.675 0 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0 1.6875   -0.675 -0.075 1.6125   -0.675 -0.3 1.6125   -0.675 -0.375 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.375 1.3875   -0.675 -0.375 1.6125   -0.675 -0.45 1.6125   -0.675 -0.45 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.45 1.6875   -0.75 -0.375 1.6875   -0.75 -0.375 1.3125   -0.75 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 1.6875   -0.675 -0.375 1.6875   -0.75 -0.375 1.6875   -0.75 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.45 1.6875   -0.375 0 1.6875   -0.675 0 1.6875   -0.675 -0.375 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 -0.375 1.6125   -0.6 -0.375 1.6125   -0.45 -0.45 1.6125   -0.675 -0.45 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.45 1.6125   -0.6 -0.375 1.6125   -0.6 -0.075 1.6125   -0.45 -0.3 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.075 1.6125   -0.375 -0.075 1.6125   -0.375 -0.3 1.6125   -0.45 -0.3 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 -0.45 1.3875   -0.6 -0.375 1.3875   -0.675 -0.375 1.3875   -0.675 -0.45 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6 -0.075 1.3875   -0.6 -0.375 1.3875   -0.45 -0.45 1.3875   -0.45 -0.3 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 -0.3 1.3875   -0.375 -0.075 1.3875   -0.6 -0.075 1.3875   -0.45 -0.3 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 -0.375 1.3125   -0.675 -0.375 1.3125   -0.375 -0.45 1.3125   -0.75 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0 1.3125   -0.375 0 1.3125   -0.375 -0.45 1.3125   -0.675 -0.375 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 1.3125   0.45 -0.45 1.3875   0.45 -0.45 1.6125   0.375 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 1.6875   0.45 -0.45 1.6125   0.675 -0.45 1.6125   0.75 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.45 1.6875   0.675 -0.45 1.6125   0.675 -0.45 1.3875   0.75 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.45 1.3125   0.675 -0.45 1.3875   0.45 -0.45 1.3875   0.375 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.375 1.6875   0.75 -0.375 1.6875   0.75 -0.375 1.3125   0.675 -0.375 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.375 1.3875   0.675 -0.375 1.3875   0.675 -0.375 1.6125   0.6 -0.375 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.3 1.6125   0.45 -0.3 1.6125   0.45 -0.3 1.3875   0.375 -0.3 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.075 1.3875   0.6 -0.075 1.3875   0.6 -0.075 1.6125   0.375 -0.075 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0 1.6875   0.675 0 1.6875   0.675 0 1.3125   0.375 0 1.3125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1588 1.4307   0.6 -0.1125 1.425   0.6 -0.1875 1.425 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1345 1.447   0.6 -0.1125 1.425   0.6 -0.1588 1.4307 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1182 1.4713   0.6 -0.1125 1.425   0.6 -0.1345 1.447 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1125 1.5   0.6 -0.1125 1.425   0.6 -0.1182 1.4713 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1182 1.5287   0.6 -0.1125 1.575   0.6 -0.1125 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1345 1.553   0.6 -0.1125 1.575   0.6 -0.1182 1.5287 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1588 1.5693   0.6 -0.1125 1.575   0.6 -0.1345 1.553 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1875 1.575   0.6 -0.1125 1.575   0.6 -0.1588 1.5693 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2162 1.5693   0.6 -0.2625 1.575   0.6 -0.1875 1.575 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2405 1.553   0.6 -0.2625 1.575   0.6 -0.2162 1.5693 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2568 1.5287   0.6 -0.2625 1.575   0.6 -0.2405 1.553 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2625 1.5   0.6 -0.2625 1.575   0.6 -0.2568 1.5287 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2568 1.4713   0.6 -0.2625 1.425   0.6 -0.2625 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2405 1.447   0.6 -0.2625 1.425   0.6 -0.2568 1.4713 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.2162 1.4307   0.6 -0.2625 1.425   0.6 -0.2405 1.447 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6 -0.1875 1.425   0.6 -0.2625 1.425   0.6 -0.2162 1.4307 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1875 1.425   0.6 -0.1875 1.425   0.6 -0.2162 1.4307   0.675 -0.2162 1.4307 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2162 1.4307   0.6 -0.2162 1.4307   0.6 -0.2405 1.447   0.675 -0.2405 1.447 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2405 1.447   0.6 -0.2405 1.447   0.6 -0.2568 1.4713   0.675 -0.2568 1.4713 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2568 1.4713   0.6 -0.2568 1.4713   0.6 -0.2625 1.5   0.675 -0.2625 1.5 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2625 1.5   0.6 -0.2625 1.5   0.6 -0.2568 1.5287   0.675 -0.2568 1.5287 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2568 1.5287   0.6 -0.2568 1.5287   0.6 -0.2405 1.553   0.675 -0.2405 1.553 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2405 1.553   0.6 -0.2405 1.553   0.6 -0.2162 1.5693   0.675 -0.2162 1.5693 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.2162 1.5693   0.6 -0.2162 1.5693   0.6 -0.1875 1.575   0.675 -0.1875 1.575 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1875 1.575   0.6 -0.1875 1.575   0.6 -0.1588 1.5693   0.675 -0.1588 1.5693 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1588 1.5693   0.6 -0.1588 1.5693   0.6 -0.1345 1.553   0.675 -0.1345 1.553 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1345 1.553   0.6 -0.1345 1.553   0.6 -0.1182 1.5287   0.675 -0.1182 1.5287 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1182 1.5287   0.6 -0.1182 1.5287   0.6 -0.1125 1.5   0.675 -0.1125 1.5 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1125 1.5   0.6 -0.1125 1.5   0.6 -0.1182 1.4713   0.675 -0.1182 1.4713 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1182 1.4713   0.6 -0.1182 1.4713   0.6 -0.1345 1.447   0.675 -0.1345 1.447 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1345 1.447   0.6 -0.1345 1.447   0.6 -0.1588 1.4307   0.675 -0.1588 1.4307 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.1588 1.4307   0.6 -0.1588 1.4307   0.6 -0.1875 1.425   0.675 -0.1875 1.425 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.2306 1.3961   0.675 -0.3 1.3875   0.675 -0.1875 1.3875 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.267 1.4205   0.675 -0.3 1.3875   0.675 -0.2306 1.3961 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.2914 1.4569   0.675 -0.3 1.3875   0.675 -0.267 1.4205 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.3 1.5   0.675 -0.3 1.3875   0.675 -0.2914 1.4569 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.2914 1.5431   0.675 -0.3 1.6125   0.675 -0.3 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.267 1.5795   0.675 -0.3 1.6125   0.675 -0.2914 1.5431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.2306 1.6039   0.675 -0.3 1.6125   0.675 -0.267 1.5795 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.1875 1.6125   0.675 -0.3 1.6125   0.675 -0.2306 1.6039 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.1444 1.6039   0.675 -0.075 1.6125   0.675 -0.1875 1.6125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.108 1.5795   0.675 -0.075 1.6125   0.675 -0.1444 1.6039 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.0836 1.5431   0.675 -0.075 1.6125   0.675 -0.108 1.5795 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.075 1.5   0.675 -0.075 1.6125   0.675 -0.0836 1.5431 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.0836 1.4569   0.675 -0.075 1.3875   0.675 -0.075 1.5 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.108 1.4205   0.675 -0.075 1.3875   0.675 -0.0836 1.4569 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.1444 1.3961   0.675 -0.075 1.3875   0.675 -0.108 1.4205 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 -0.1875 1.3875   0.675 -0.075 1.3875   0.675 -0.1444 1.3961 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.3 1.6125   0.375 -0.3 1.3875   0.375 -0.45 1.3125   0.375 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.075 1.6125   0.375 -0.3 1.6125   0.375 -0.45 1.6875   0.375 0 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.075 1.3875   0.375 -0.075 1.6125   0.375 0 1.6875   0.375 0 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.3 1.3875   0.375 -0.075 1.3875   0.375 0 1.3125   0.375 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.45 1.3875   0.45 -0.3 1.3875   0.45 -0.3 1.6125   0.45 -0.45 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.2625 1.575   0.6 -0.2625 1.425   0.6 -0.375 1.3875   0.6 -0.375 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.1125 1.575   0.6 -0.2625 1.575   0.6 -0.375 1.6125   0.6 -0.075 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.1125 1.425   0.6 -0.1125 1.575   0.6 -0.075 1.6125   0.6 -0.075 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.2625 1.425   0.6 -0.1125 1.425   0.6 -0.075 1.3875   0.6 -0.375 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.375 1.3125   0.675 -0.3 1.3875   0.675 -0.3 1.6125   0.675 -0.375 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.375 1.6875   0.675 -0.3 1.6125   0.675 -0.075 1.6125   0.675 0 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0 1.6875   0.675 -0.075 1.6125   0.675 -0.075 1.3875   0.675 0 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0 1.3125   0.675 -0.075 1.3875   0.675 -0.3 1.3875   0.675 -0.375 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.375 1.6125   0.675 -0.375 1.3875   0.675 -0.45 1.3875   0.675 -0.45 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.45 1.3125   0.75 -0.375 1.3125   0.75 -0.375 1.6875   0.75 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 1.3125   0.675 -0.375 1.3125   0.75 -0.375 1.3125   0.75 -0.45 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.45 1.3125   0.375 0 1.3125   0.675 0 1.3125   0.675 -0.375 1.3125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 -0.375 1.3875   0.6 -0.375 1.3875   0.45 -0.45 1.3875   0.675 -0.45 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.45 1.3875   0.6 -0.375 1.3875   0.6 -0.075 1.3875   0.45 -0.3 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.075 1.3875   0.375 -0.075 1.3875   0.375 -0.3 1.3875   0.45 -0.3 1.3875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 -0.45 1.6125   0.6 -0.375 1.6125   0.675 -0.375 1.6125   0.675 -0.45 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6 -0.075 1.6125   0.6 -0.375 1.6125   0.45 -0.45 1.6125   0.45 -0.3 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 -0.3 1.6125   0.375 -0.075 1.6125   0.6 -0.075 1.6125   0.45 -0.3 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 -0.375 1.6875   0.675 -0.375 1.6875   0.375 -0.45 1.6875   0.75 -0.45 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0 1.6875   0.375 0 1.6875   0.375 -0.45 1.6875   0.675 -0.375 1.6875 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.2804 1.4694   0.5156 -0.2925 1.4625   0.5156 -0.225 1.4625 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.2804 1.4694   0.5156 -0.225 1.4625   0.5531 -0.2416 1.4694 LAYER agromechmodsaw
+TRI ld_black 0.5531 -0.2416 1.4694   0.5156 -0.225 1.4625   0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.2804 1.4694   0.5531 -0.2416 1.4694   0.5531 -0.2478 1.5   0.5421 -0.2864 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.2925 1.4625   0.5421 -0.2804 1.4694   0.5421 -0.2864 1.5   0.5156 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.5   0.5531 -0.2478 1.5   0.5531 -0.2416 1.4694   0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.225 1.395   0.5421 -0.2181 1.4071   0.5156 -0.225 1.4625 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.225 1.4625   0.5421 -0.2181 1.4071   0.5531 -0.2181 1.4459 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.225 1.4625   0.5531 -0.2181 1.4459   0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.4397   0.5531 -0.2181 1.4459   0.5421 -0.2181 1.4071   0.5421 -0.1875 1.4011 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.1875 1.4011   0.5421 -0.2181 1.4071   0.5156 -0.225 1.395   0.5156 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.2181 1.4459   0.5531 -0.1875 1.4397   0.5531 -0.1875 1.5   0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.2181 1.5929   0.5156 -0.225 1.605   0.5156 -0.225 1.5375 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.2181 1.5929   0.5156 -0.225 1.5375   0.5531 -0.2181 1.5541 LAYER agromechmodsaw
+TRI ld_black 0.5531 -0.2181 1.5541   0.5156 -0.225 1.5375   0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.2181 1.5929   0.5531 -0.2181 1.5541   0.5531 -0.1875 1.5615   0.5421 -0.1875 1.5989 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.225 1.605   0.5421 -0.2181 1.5929   0.5421 -0.1875 1.5989   0.5156 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.5   0.5531 -0.1875 1.5615   0.5531 -0.2181 1.5541   0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.2925 1.5375   0.5421 -0.2804 1.5306   0.5156 -0.225 1.5375 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.225 1.5375   0.5421 -0.2804 1.5306   0.5531 -0.2416 1.5306 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.225 1.5375   0.5531 -0.2416 1.5306   0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.2478 1.5   0.5531 -0.2416 1.5306   0.5421 -0.2804 1.5306   0.5421 -0.2864 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.2864 1.5   0.5421 -0.2804 1.5306   0.5156 -0.2925 1.5375   0.5156 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.2416 1.5306   0.5531 -0.2478 1.5   0.5531 -0.1875 1.5   0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.0946 1.5306   0.5156 -0.0825 1.5375   0.5156 -0.15 1.5375 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.0946 1.5306   0.5156 -0.15 1.5375   0.5531 -0.1334 1.5306 LAYER agromechmodsaw
+TRI ld_black 0.5531 -0.1334 1.5306   0.5156 -0.15 1.5375   0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.0946 1.5306   0.5531 -0.1334 1.5306   0.5531 -0.1272 1.5   0.5421 -0.0886 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.0825 1.5375   0.5421 -0.0946 1.5306   0.5421 -0.0886 1.5   0.5156 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.5   0.5531 -0.1272 1.5   0.5531 -0.1334 1.5306   0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.15 1.605   0.5421 -0.1569 1.5929   0.5156 -0.15 1.5375 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.15 1.5375   0.5421 -0.1569 1.5929   0.5531 -0.1569 1.5541 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.15 1.5375   0.5531 -0.1569 1.5541   0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.5615   0.5531 -0.1569 1.5541   0.5421 -0.1569 1.5929   0.5421 -0.1875 1.5989 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.1875 1.5989   0.5421 -0.1569 1.5929   0.5156 -0.15 1.605   0.5156 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1569 1.5541   0.5531 -0.1875 1.5615   0.5531 -0.1875 1.5   0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.1569 1.4071   0.5156 -0.15 1.395   0.5156 -0.15 1.4625 LAYER agromechmodsaw
+TRI ld_black 0.5421 -0.1569 1.4071   0.5156 -0.15 1.4625   0.5531 -0.1569 1.4459 LAYER agromechmodsaw
+TRI ld_black 0.5531 -0.1569 1.4459   0.5156 -0.15 1.4625   0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.1569 1.4071   0.5531 -0.1569 1.4459   0.5531 -0.1875 1.4397   0.5421 -0.1875 1.4011 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.15 1.395   0.5421 -0.1569 1.4071   0.5421 -0.1875 1.4011   0.5156 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1875 1.5   0.5531 -0.1875 1.4397   0.5531 -0.1569 1.4459   0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.0825 1.4625   0.5421 -0.0946 1.4694   0.5156 -0.15 1.4625 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.15 1.4625   0.5421 -0.0946 1.4694   0.5531 -0.1334 1.4694 LAYER agromechmodsaw
+TRI ld_black 0.5156 -0.15 1.4625   0.5531 -0.1334 1.4694   0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1272 1.5   0.5531 -0.1334 1.4694   0.5421 -0.0946 1.4694   0.5421 -0.0886 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5421 -0.0886 1.5   0.5421 -0.0946 1.4694   0.5156 -0.0825 1.4625   0.5156 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_black 0.5531 -0.1334 1.4694   0.5531 -0.1272 1.5   0.5531 -0.1875 1.5   0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.2804 1.5306   -0.5156 -0.2925 1.5375   -0.5156 -0.225 1.5375 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.2804 1.5306   -0.5156 -0.225 1.5375   -0.5531 -0.2416 1.5306 LAYER agromechmodsaw
+TRI ld_black -0.5531 -0.2416 1.5306   -0.5156 -0.225 1.5375   -0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.2804 1.5306   -0.5531 -0.2416 1.5306   -0.5531 -0.2478 1.5   -0.5421 -0.2864 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.2925 1.5375   -0.5421 -0.2804 1.5306   -0.5421 -0.2864 1.5   -0.5156 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.5   -0.5531 -0.2478 1.5   -0.5531 -0.2416 1.5306   -0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.225 1.605   -0.5421 -0.2181 1.5929   -0.5156 -0.225 1.5375 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.225 1.5375   -0.5421 -0.2181 1.5929   -0.5531 -0.2181 1.5541 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.225 1.5375   -0.5531 -0.2181 1.5541   -0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.5603   -0.5531 -0.2181 1.5541   -0.5421 -0.2181 1.5929   -0.5421 -0.1875 1.5989 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.1875 1.5989   -0.5421 -0.2181 1.5929   -0.5156 -0.225 1.605   -0.5156 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.2181 1.5541   -0.5531 -0.1875 1.5603   -0.5531 -0.1875 1.5   -0.5531 -0.2223 1.5348 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.2181 1.4071   -0.5156 -0.225 1.395   -0.5156 -0.225 1.4625 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.2181 1.4071   -0.5156 -0.225 1.4625   -0.5531 -0.2181 1.4459 LAYER agromechmodsaw
+TRI ld_black -0.5531 -0.2181 1.4459   -0.5156 -0.225 1.4625   -0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.2181 1.4071   -0.5531 -0.2181 1.4459   -0.5531 -0.1875 1.4385   -0.5421 -0.1875 1.4011 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.225 1.395   -0.5421 -0.2181 1.4071   -0.5421 -0.1875 1.4011   -0.5156 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.5   -0.5531 -0.1875 1.4385   -0.5531 -0.2181 1.4459   -0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.2925 1.4625   -0.5421 -0.2804 1.4694   -0.5156 -0.225 1.4625 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.225 1.4625   -0.5421 -0.2804 1.4694   -0.5531 -0.2416 1.4694 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.225 1.4625   -0.5531 -0.2416 1.4694   -0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.2478 1.5   -0.5531 -0.2416 1.4694   -0.5421 -0.2804 1.4694   -0.5421 -0.2864 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.2864 1.5   -0.5421 -0.2804 1.4694   -0.5156 -0.2925 1.4625   -0.5156 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.2416 1.4694   -0.5531 -0.2478 1.5   -0.5531 -0.1875 1.5   -0.5531 -0.2223 1.4652 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.0946 1.4694   -0.5156 -0.0825 1.4625   -0.5156 -0.15 1.4625 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.0946 1.4694   -0.5156 -0.15 1.4625   -0.5531 -0.1334 1.4694 LAYER agromechmodsaw
+TRI ld_black -0.5531 -0.1334 1.4694   -0.5156 -0.15 1.4625   -0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.0946 1.4694   -0.5531 -0.1334 1.4694   -0.5531 -0.1272 1.5   -0.5421 -0.0886 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.0825 1.4625   -0.5421 -0.0946 1.4694   -0.5421 -0.0886 1.5   -0.5156 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.5   -0.5531 -0.1272 1.5   -0.5531 -0.1334 1.4694   -0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.15 1.395   -0.5421 -0.1569 1.4071   -0.5156 -0.15 1.4625 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.15 1.4625   -0.5421 -0.1569 1.4071   -0.5531 -0.1569 1.4459 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.15 1.4625   -0.5531 -0.1569 1.4459   -0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.4385   -0.5531 -0.1569 1.4459   -0.5421 -0.1569 1.4071   -0.5421 -0.1875 1.4011 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.1875 1.4011   -0.5421 -0.1569 1.4071   -0.5156 -0.15 1.395   -0.5156 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1569 1.4459   -0.5531 -0.1875 1.4385   -0.5531 -0.1875 1.5   -0.5531 -0.1527 1.4652 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.1569 1.5929   -0.5156 -0.15 1.605   -0.5156 -0.15 1.5375 LAYER agromechmodsaw
+TRI ld_black -0.5421 -0.1569 1.5929   -0.5156 -0.15 1.5375   -0.5531 -0.1569 1.5541 LAYER agromechmodsaw
+TRI ld_black -0.5531 -0.1569 1.5541   -0.5156 -0.15 1.5375   -0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.1569 1.5929   -0.5531 -0.1569 1.5541   -0.5531 -0.1875 1.5603   -0.5421 -0.1875 1.5989 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.15 1.605   -0.5421 -0.1569 1.5929   -0.5421 -0.1875 1.5989   -0.5156 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1875 1.5   -0.5531 -0.1875 1.5603   -0.5531 -0.1569 1.5541   -0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.0825 1.5375   -0.5421 -0.0946 1.5306   -0.5156 -0.15 1.5375 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.15 1.5375   -0.5421 -0.0946 1.5306   -0.5531 -0.1334 1.5306 LAYER agromechmodsaw
+TRI ld_black -0.5156 -0.15 1.5375   -0.5531 -0.1334 1.5306   -0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1272 1.5   -0.5531 -0.1334 1.5306   -0.5421 -0.0946 1.5306   -0.5421 -0.0886 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5421 -0.0886 1.5   -0.5421 -0.0946 1.5306   -0.5156 -0.0825 1.5375   -0.5156 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5531 -0.1334 1.5306   -0.5531 -0.1272 1.5   -0.5531 -0.1875 1.5   -0.5531 -0.1527 1.5348 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.225 1.4625   -0.5156 -0.225 1.4625   -0.5156 -0.225 1.395   0.5156 -0.225 1.395 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.2925 1.4625   -0.5156 -0.225 1.4625   0.5156 -0.225 1.4625   0.5156 -0.2925 1.4625 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.15 1.4625   0.5156 -0.15 1.395   -0.5156 -0.15 1.395   -0.5156 -0.15 1.4625 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.0825 1.4625   0.5156 -0.0825 1.4625   0.5156 -0.15 1.4625   -0.5156 -0.15 1.4625 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.15 1.5375   -0.5156 -0.15 1.5375   -0.5156 -0.15 1.605   0.5156 -0.15 1.605 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.0825 1.5375   -0.5156 -0.15 1.5375   0.5156 -0.15 1.5375   0.5156 -0.0825 1.5375 LAYER agromechmodsaw
+QUAD ld_black 0.5156 -0.225 1.5375   0.5156 -0.225 1.605   -0.5156 -0.225 1.605   -0.5156 -0.225 1.5375 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.2925 1.5375   0.5156 -0.2925 1.5375   0.5156 -0.225 1.5375   -0.5156 -0.225 1.5375 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.2925 1.4625   0.5156 -0.2925 1.4625   0.5156 -0.3 1.5   -0.5156 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.225 1.395   -0.5156 -0.1875 1.3875   0.5156 -0.1875 1.3875   0.5156 -0.225 1.395 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.15 1.395   0.5156 -0.15 1.395   0.5156 -0.1875 1.3875   -0.5156 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.0825 1.4625   -0.5156 -0.075 1.5   0.5156 -0.075 1.5   0.5156 -0.0825 1.4625 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.0825 1.5375   0.5156 -0.0825 1.5375   0.5156 -0.075 1.5   -0.5156 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.225 1.605   0.5156 -0.225 1.605   0.5156 -0.1875 1.6125   -0.5156 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.15 1.605   -0.5156 -0.1875 1.6125   0.5156 -0.1875 1.6125   0.5156 -0.15 1.605 LAYER agromechmodsaw
+QUAD ld_black -0.5156 -0.2925 1.5375   -0.5156 -0.3 1.5   0.5156 -0.3 1.5   0.5156 -0.2925 1.5375 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.3875   0.15 -0.225 1.395   0.3375 -0.225 1.395   0.3375 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.225 1.425   0.3375 -0.225 1.425   0.3375 -0.225 1.395   0.15 -0.225 1.395 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.225 1.425   0.15 -0.225 1.425   0.15 -0.2344 1.4531   0.3375 -0.2344 1.4531 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2625 1.4625   0.3375 -0.2344 1.4531   0.15 -0.2344 1.4531   0.15 -0.2625 1.4625 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2925 1.4625   0.3375 -0.2625 1.4625   0.15 -0.2625 1.4625   0.15 -0.2925 1.4625 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2925 1.4625   0.15 -0.2925 1.4625   0.15 -0.3 1.5   0.3375 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3 1.5   0.15 -0.2914 1.5431   0.3375 -0.2914 1.5431   0.3375 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2914 1.5431   0.15 -0.2762 1.5658   0.3375 -0.2762 1.5658   0.3375 -0.2914 1.5431 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2762 1.5658   0.15 -0.2762 1.5658   0.15 -0.2442 1.5436   0.3375 -0.2442 1.5436 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2344 1.5469   0.3375 -0.2442 1.5436   0.15 -0.2442 1.5436   0.15 -0.2344 1.5469 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2344 1.5469   0.15 -0.2311 1.5567   0.3375 -0.2311 1.5567   0.3375 -0.2344 1.5469 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2533 1.5887   0.3375 -0.2533 1.5887   0.3375 -0.2311 1.5567   0.15 -0.2311 1.5567 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2533 1.5887   0.15 -0.2306 1.6039   0.3375 -0.2306 1.6039   0.3375 -0.2533 1.5887 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2306 1.6039   0.15 -0.1875 1.6125   0.3375 -0.1875 1.6125   0.3375 -0.2306 1.6039 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.6125   0.15 -0.15 1.605   0.3375 -0.15 1.605   0.3375 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.15 1.575   0.3375 -0.15 1.575   0.3375 -0.15 1.605   0.15 -0.15 1.605 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.15 1.575   0.15 -0.15 1.575   0.15 -0.1406 1.5469   0.3375 -0.1406 1.5469 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1125 1.5375   0.3375 -0.1406 1.5469   0.15 -0.1406 1.5469   0.15 -0.1125 1.5375 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0825 1.5375   0.3375 -0.1125 1.5375   0.15 -0.1125 1.5375   0.15 -0.0825 1.5375 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0825 1.5375   0.15 -0.0825 1.5375   0.15 -0.075 1.5   0.3375 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.075 1.5   0.15 -0.0836 1.4569   0.3375 -0.0836 1.4569   0.3375 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0836 1.4569   0.15 -0.0988 1.4342   0.3375 -0.0988 1.4342   0.3375 -0.0836 1.4569 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0988 1.4342   0.15 -0.0988 1.4342   0.15 -0.1308 1.4564   0.3375 -0.1308 1.4564 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1406 1.4531   0.3375 -0.1308 1.4564   0.15 -0.1308 1.4564   0.15 -0.1406 1.4531 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1406 1.4531   0.15 -0.1439 1.4433   0.3375 -0.1439 1.4433   0.3375 -0.1406 1.4531 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1217 1.4113   0.3375 -0.1217 1.4113   0.3375 -0.1439 1.4433   0.15 -0.1439 1.4433 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1217 1.4113   0.15 -0.1444 1.3961   0.3375 -0.1444 1.3961   0.3375 -0.1217 1.4113 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1444 1.3961   0.15 -0.1875 1.3875   0.3375 -0.1875 1.3875   0.3375 -0.1444 1.3961 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2344 1.4531   0.3375 -0.2914 1.4569   0.3375 -0.2671 1.4204   0.3375 -0.2306 1.3961 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2344 1.4531   0.3375 -0.2306 1.3961   0.3375 -0.225 1.395   0.3375 -0.225 1.425 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2625 1.4625   0.3375 -0.2925 1.4625   0.3375 -0.2914 1.4569   0.3375 -0.2344 1.4531 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2533 1.5887   0.3375 -0.2671 1.5796   0.3375 -0.2344 1.5469   0.3375 -0.2311 1.5567 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2442 1.5436   0.3375 -0.2344 1.5469   0.3375 -0.267 1.5795   0.3375 -0.2762 1.5658 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1406 1.5469   0.3375 -0.0836 1.5431   0.3375 -0.1079 1.5796   0.3375 -0.1444 1.6039 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1406 1.5469   0.3375 -0.1444 1.6039   0.3375 -0.15 1.605   0.3375 -0.15 1.575 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1125 1.5375   0.3375 -0.0825 1.5375   0.3375 -0.0836 1.5431   0.3375 -0.1406 1.5469 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1217 1.4113   0.3375 -0.108 1.4205   0.3375 -0.1406 1.4531   0.3375 -0.1439 1.4433 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1308 1.4564   0.3375 -0.1406 1.4531   0.3375 -0.108 1.4205   0.3375 -0.0988 1.4342 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2344 1.4531   0.15 -0.2306 1.3961   0.15 -0.2671 1.4204   0.15 -0.2914 1.4569 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2344 1.4531   0.15 -0.2914 1.4569   0.15 -0.2925 1.4625   0.15 -0.2625 1.4625 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.225 1.425   0.15 -0.225 1.395   0.15 -0.2306 1.3961   0.15 -0.2344 1.4531 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0988 1.4342   0.15 -0.1079 1.4204   0.15 -0.1406 1.4531   0.15 -0.1308 1.4564 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1439 1.4433   0.15 -0.1406 1.4531   0.15 -0.108 1.4205   0.15 -0.1217 1.4113 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1406 1.5469   0.15 -0.1444 1.6039   0.15 -0.1079 1.5796   0.15 -0.0836 1.5431 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1406 1.5469   0.15 -0.0836 1.5431   0.15 -0.0825 1.5375   0.15 -0.1125 1.5375 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.15 1.575   0.15 -0.15 1.605   0.15 -0.1444 1.6039   0.15 -0.1406 1.5469 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2762 1.5658   0.15 -0.267 1.5795   0.15 -0.2344 1.5469   0.15 -0.2442 1.5436 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2311 1.5567   0.15 -0.2344 1.5469   0.15 -0.267 1.5795   0.15 -0.2533 1.5887 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.1875 1.3313   0.3375 -0.1875 1.3313   0.3375 -0.2521 1.3441   0.2906 -0.2521 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.2521 1.3441   0.3375 -0.2521 1.3441   0.3375 -0.3068 1.3807   0.2906 -0.3068 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.3068 1.3807   0.3375 -0.3068 1.3807   0.3375 -0.3434 1.4354   0.2906 -0.3434 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.3434 1.4354   0.3375 -0.3434 1.4354   0.3375 -0.3563 1.5   0.2906 -0.3563 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.3563 1.5   0.3375 -0.3563 1.5   0.3375 -0.3434 1.5646   0.2906 -0.3434 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.3434 1.5646   0.3375 -0.3434 1.5646   0.3375 -0.3068 1.6193   0.2906 -0.3068 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.3068 1.6193   0.3375 -0.3068 1.6193   0.3375 -0.2521 1.6559   0.2906 -0.2521 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.2521 1.6559   0.3375 -0.2521 1.6559   0.3375 -0.1875 1.6688   0.2906 -0.1875 1.6688 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.1875 1.6688   0.3375 -0.1875 1.6688   0.3375 -0.1229 1.6559   0.2906 -0.1229 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.1229 1.6559   0.3375 -0.1229 1.6559   0.3375 -0.0682 1.6193   0.2906 -0.0682 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.0682 1.6193   0.3375 -0.0682 1.6193   0.3375 -0.0316 1.5646   0.2906 -0.0316 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.0316 1.5646   0.3375 -0.0316 1.5646   0.3375 -0.0188 1.5   0.2906 -0.0188 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.0188 1.5   0.3375 -0.0188 1.5   0.3375 -0.0316 1.4354   0.2906 -0.0316 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.0316 1.4354   0.3375 -0.0316 1.4354   0.3375 -0.0682 1.3807   0.2906 -0.0682 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.0682 1.3807   0.3375 -0.0682 1.3807   0.3375 -0.1229 1.3441   0.2906 -0.1229 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2906 -0.1229 1.3441   0.3375 -0.1229 1.3441   0.3375 -0.1875 1.3313   0.2906 -0.1875 1.3313 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.3313   0.1969 -0.1875 1.3313   0.1969 -0.2521 1.3441   0.15 -0.2521 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2521 1.3441   0.1969 -0.2521 1.3441   0.1969 -0.3068 1.3807   0.15 -0.3068 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3068 1.3807   0.1969 -0.3068 1.3807   0.1969 -0.3434 1.4354   0.15 -0.3434 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3434 1.4354   0.1969 -0.3434 1.4354   0.1969 -0.3563 1.5   0.15 -0.3563 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3563 1.5   0.1969 -0.3563 1.5   0.1969 -0.3434 1.5646   0.15 -0.3434 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3434 1.5646   0.1969 -0.3434 1.5646   0.1969 -0.3068 1.6193   0.15 -0.3068 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3068 1.6193   0.1969 -0.3068 1.6193   0.1969 -0.2521 1.6559   0.15 -0.2521 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2521 1.6559   0.1969 -0.2521 1.6559   0.1969 -0.1875 1.6688   0.15 -0.1875 1.6688 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.6688   0.1969 -0.1875 1.6688   0.1969 -0.1229 1.6559   0.15 -0.1229 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1229 1.6559   0.1969 -0.1229 1.6559   0.1969 -0.0682 1.6193   0.15 -0.0682 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0682 1.6193   0.1969 -0.0682 1.6193   0.1969 -0.0316 1.5646   0.15 -0.0316 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0316 1.5646   0.1969 -0.0316 1.5646   0.1969 -0.0188 1.5   0.15 -0.0188 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0188 1.5   0.1969 -0.0188 1.5   0.1969 -0.0316 1.4354   0.15 -0.0316 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0316 1.4354   0.1969 -0.0316 1.4354   0.1969 -0.0682 1.3807   0.15 -0.0682 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0682 1.3807   0.1969 -0.0682 1.3807   0.1969 -0.1229 1.3441   0.15 -0.1229 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1229 1.3441   0.1969 -0.1229 1.3441   0.1969 -0.1875 1.3313   0.15 -0.1875 1.3313 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.3434 1.5646   0.3375 -0.3563 1.5   0.3375 -0.3 1.5   0.3375 -0.2914 1.5431 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.3068 1.6193   0.3375 -0.3434 1.5646   0.3375 -0.2914 1.5431   0.3375 -0.267 1.5795 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2521 1.6559   0.3375 -0.3068 1.6193   0.3375 -0.267 1.5795   0.3375 -0.2306 1.6039 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1875 1.6688   0.3375 -0.2521 1.6559   0.3375 -0.2306 1.6039   0.3375 -0.1875 1.6125 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1229 1.6559   0.3375 -0.1875 1.6688   0.3375 -0.1875 1.6125   0.3375 -0.1444 1.6039 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0682 1.6193   0.3375 -0.1229 1.6559   0.3375 -0.1444 1.6039   0.3375 -0.108 1.5795 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0316 1.5646   0.3375 -0.0682 1.6193   0.3375 -0.108 1.5795   0.3375 -0.0836 1.5431 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0188 1.5   0.3375 -0.0316 1.5646   0.3375 -0.0836 1.5431   0.3375 -0.075 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0316 1.4354   0.3375 -0.0188 1.5   0.3375 -0.075 1.5   0.3375 -0.0836 1.4569 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.0682 1.3807   0.3375 -0.0316 1.4354   0.3375 -0.0836 1.4569   0.3375 -0.108 1.4205 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1229 1.3441   0.3375 -0.0682 1.3807   0.3375 -0.108 1.4205   0.3375 -0.1444 1.3961 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.1875 1.3313   0.3375 -0.1229 1.3441   0.3375 -0.1444 1.3961   0.3375 -0.1875 1.3875 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.2521 1.3441   0.3375 -0.1875 1.3313   0.3375 -0.1875 1.3875   0.3375 -0.2306 1.3961 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.3068 1.3807   0.3375 -0.2521 1.3441   0.3375 -0.2306 1.3961   0.3375 -0.267 1.4205 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.3434 1.4354   0.3375 -0.3068 1.3807   0.3375 -0.267 1.4205   0.3375 -0.2914 1.4569 LAYER agromechmodsaw
+QUAD ld_light_gray 0.3375 -0.3563 1.5   0.3375 -0.3434 1.4354   0.3375 -0.2914 1.4569   0.3375 -0.3 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3434 1.5646   0.15 -0.2914 1.5431   0.15 -0.3 1.5   0.15 -0.3563 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3068 1.6193   0.15 -0.267 1.5795   0.15 -0.2914 1.5431   0.15 -0.3434 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2521 1.6559   0.15 -0.2306 1.6039   0.15 -0.267 1.5795   0.15 -0.3068 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.6688   0.15 -0.1875 1.6125   0.15 -0.2306 1.6039   0.15 -0.2521 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1229 1.6559   0.15 -0.1444 1.6039   0.15 -0.1875 1.6125   0.15 -0.1875 1.6688 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0682 1.6193   0.15 -0.108 1.5795   0.15 -0.1444 1.6039   0.15 -0.1229 1.6559 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0316 1.5646   0.15 -0.0836 1.5431   0.15 -0.108 1.5795   0.15 -0.0682 1.6193 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0188 1.5   0.15 -0.075 1.5   0.15 -0.0836 1.5431   0.15 -0.0316 1.5646 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0316 1.4354   0.15 -0.0836 1.4569   0.15 -0.075 1.5   0.15 -0.0188 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.0682 1.3807   0.15 -0.108 1.4205   0.15 -0.0836 1.4569   0.15 -0.0316 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1229 1.3441   0.15 -0.1444 1.3961   0.15 -0.108 1.4205   0.15 -0.0682 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.1875 1.3313   0.15 -0.1875 1.3875   0.15 -0.1444 1.3961   0.15 -0.1229 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.2521 1.3441   0.15 -0.2306 1.3961   0.15 -0.1875 1.3875   0.15 -0.1875 1.3313 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3068 1.3807   0.15 -0.267 1.4205   0.15 -0.2306 1.3961   0.15 -0.2521 1.3441 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3434 1.4354   0.15 -0.2914 1.4569   0.15 -0.267 1.4205   0.15 -0.3068 1.3807 LAYER agromechmodsaw
+QUAD ld_light_gray 0.15 -0.3563 1.5   0.15 -0.3 1.5   0.15 -0.2914 1.4569   0.15 -0.3434 1.4354 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1875 1.3734   0.2258 -0.1875 1.3702   0.2258 -0.1378 1.3801   0.2438 -0.1391 1.3831 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.1875 1.3702   0.2106 -0.1875 1.3611   0.2106 -0.1343 1.3716   0.2258 -0.1378 1.3801 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.1875 1.3611   0.2004 -0.1875 1.3474   0.2004 -0.1291 1.359   0.2106 -0.1343 1.3716 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.1875 1.3474   0.1969 -0.1875 1.3313   0.1969 -0.1229 1.3441   0.2004 -0.1291 1.359 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1391 1.3831   0.2258 -0.1378 1.3801   0.2258 -0.0957 1.4082   0.2438 -0.098 1.4105 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.1378 1.3801   0.2106 -0.1343 1.3716   0.2106 -0.0893 1.4018   0.2258 -0.0957 1.4082 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.1343 1.3716   0.2004 -0.1291 1.359   0.2004 -0.0796 1.3921   0.2106 -0.0893 1.4018 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.1291 1.359   0.1969 -0.1229 1.3441   0.1969 -0.0682 1.3807   0.2004 -0.0796 1.3921 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.098 1.4105   0.2258 -0.0957 1.4082   0.2258 -0.0676 1.4503   0.2438 -0.0706 1.4516 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.0957 1.4082   0.2106 -0.0893 1.4018   0.2106 -0.0591 1.4468   0.2258 -0.0676 1.4503 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.0893 1.4018   0.2004 -0.0796 1.3921   0.2004 -0.0465 1.4416   0.2106 -0.0591 1.4468 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.0796 1.3921   0.1969 -0.0682 1.3807   0.1969 -0.0316 1.4354   0.2004 -0.0465 1.4416 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0706 1.4516   0.2258 -0.0676 1.4503   0.2258 -0.0577 1.5   0.2438 -0.0609 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.0676 1.4503   0.2106 -0.0591 1.4468   0.2106 -0.0486 1.5   0.2258 -0.0577 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.0591 1.4468   0.2004 -0.0465 1.4416   0.2004 -0.0349 1.5   0.2106 -0.0486 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.0465 1.4416   0.1969 -0.0316 1.4354   0.1969 -0.0188 1.5   0.2004 -0.0349 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0609 1.5   0.2258 -0.0577 1.5   0.2258 -0.0676 1.5497   0.2438 -0.0706 1.5484 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.0577 1.5   0.2106 -0.0486 1.5   0.2106 -0.0591 1.5532   0.2258 -0.0676 1.5497 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.0486 1.5   0.2004 -0.0349 1.5   0.2004 -0.0465 1.5584   0.2106 -0.0591 1.5532 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.0349 1.5   0.1969 -0.0188 1.5   0.1969 -0.0316 1.5646   0.2004 -0.0465 1.5584 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0706 1.5484   0.2258 -0.0676 1.5497   0.2258 -0.0957 1.5918   0.2438 -0.098 1.5895 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.0676 1.5497   0.2106 -0.0591 1.5532   0.2106 -0.0893 1.5982   0.2258 -0.0957 1.5918 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.0591 1.5532   0.2004 -0.0465 1.5584   0.2004 -0.0796 1.6079   0.2106 -0.0893 1.5982 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.0465 1.5584   0.1969 -0.0316 1.5646   0.1969 -0.0682 1.6193   0.2004 -0.0796 1.6079 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.098 1.5895   0.2258 -0.0957 1.5918   0.2258 -0.1378 1.6199   0.2438 -0.1391 1.6169 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.0957 1.5918   0.2106 -0.0893 1.5982   0.2106 -0.1343 1.6284   0.2258 -0.1378 1.6199 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.0893 1.5982   0.2004 -0.0796 1.6079   0.2004 -0.1291 1.641   0.2106 -0.1343 1.6284 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.0796 1.6079   0.1969 -0.0682 1.6193   0.1969 -0.1229 1.6559   0.2004 -0.1291 1.641 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1391 1.6169   0.2258 -0.1378 1.6199   0.2258 -0.1875 1.6298   0.2438 -0.1875 1.6266 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.1378 1.6199   0.2106 -0.1343 1.6284   0.2106 -0.1875 1.6389   0.2258 -0.1875 1.6298 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.1343 1.6284   0.2004 -0.1291 1.641   0.2004 -0.1875 1.6526   0.2106 -0.1875 1.6389 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.1291 1.641   0.1969 -0.1229 1.6559   0.1969 -0.1875 1.6688   0.2004 -0.1875 1.6526 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1875 1.6266   0.2258 -0.1875 1.6298   0.2258 -0.2372 1.6199   0.2438 -0.2359 1.6169 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.1875 1.6298   0.2106 -0.1875 1.6389   0.2106 -0.2407 1.6284   0.2258 -0.2372 1.6199 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.1875 1.6389   0.2004 -0.1875 1.6526   0.2004 -0.2459 1.641   0.2106 -0.2407 1.6284 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.1875 1.6526   0.1969 -0.1875 1.6688   0.1969 -0.2521 1.6559   0.2004 -0.2459 1.641 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.2359 1.6169   0.2258 -0.2372 1.6199   0.2258 -0.2793 1.5918   0.2438 -0.277 1.5895 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.2372 1.6199   0.2106 -0.2407 1.6284   0.2106 -0.2857 1.5982   0.2258 -0.2793 1.5918 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.2407 1.6284   0.2004 -0.2459 1.641   0.2004 -0.2954 1.6079   0.2106 -0.2857 1.5982 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.2459 1.641   0.1969 -0.2521 1.6559   0.1969 -0.3068 1.6193   0.2004 -0.2954 1.6079 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.277 1.5895   0.2258 -0.2793 1.5918   0.2258 -0.3074 1.5497   0.2438 -0.3044 1.5484 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.2793 1.5918   0.2106 -0.2857 1.5982   0.2106 -0.3159 1.5532   0.2258 -0.3074 1.5497 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.2857 1.5982   0.2004 -0.2954 1.6079   0.2004 -0.3285 1.5584   0.2106 -0.3159 1.5532 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.2954 1.6079   0.1969 -0.3068 1.6193   0.1969 -0.3434 1.5646   0.2004 -0.3285 1.5584 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3044 1.5484   0.2258 -0.3074 1.5497   0.2258 -0.3173 1.5   0.2438 -0.3141 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.3074 1.5497   0.2106 -0.3159 1.5532   0.2106 -0.3264 1.5   0.2258 -0.3173 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.3159 1.5532   0.2004 -0.3285 1.5584   0.2004 -0.3401 1.5   0.2106 -0.3264 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.3285 1.5584   0.1969 -0.3434 1.5646   0.1969 -0.3563 1.5   0.2004 -0.3401 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3141 1.5   0.2258 -0.3173 1.5   0.2258 -0.3074 1.4503   0.2438 -0.3044 1.4516 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.3173 1.5   0.2106 -0.3264 1.5   0.2106 -0.3159 1.4468   0.2258 -0.3074 1.4503 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.3264 1.5   0.2004 -0.3401 1.5   0.2004 -0.3285 1.4416   0.2106 -0.3159 1.4468 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.3401 1.5   0.1969 -0.3563 1.5   0.1969 -0.3434 1.4354   0.2004 -0.3285 1.4416 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3044 1.4516   0.2258 -0.3074 1.4503   0.2258 -0.2793 1.4082   0.2438 -0.277 1.4105 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.3074 1.4503   0.2106 -0.3159 1.4468   0.2106 -0.2857 1.4018   0.2258 -0.2793 1.4082 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.3159 1.4468   0.2004 -0.3285 1.4416   0.2004 -0.2954 1.3921   0.2106 -0.2857 1.4018 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.3285 1.4416   0.1969 -0.3434 1.4354   0.1969 -0.3068 1.3807   0.2004 -0.2954 1.3921 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.277 1.4105   0.2258 -0.2793 1.4082   0.2258 -0.2372 1.3801   0.2438 -0.2359 1.3831 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.2793 1.4082   0.2106 -0.2857 1.4018   0.2106 -0.2407 1.3716   0.2258 -0.2372 1.3801 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.2857 1.4018   0.2004 -0.2954 1.3921   0.2004 -0.2459 1.359   0.2106 -0.2407 1.3716 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.2954 1.3921   0.1969 -0.3068 1.3807   0.1969 -0.2521 1.3441   0.2004 -0.2459 1.359 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.2359 1.3831   0.2258 -0.2372 1.3801   0.2258 -0.1875 1.3702   0.2438 -0.1875 1.3734 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2258 -0.2372 1.3801   0.2106 -0.2407 1.3716   0.2106 -0.1875 1.3611   0.2258 -0.1875 1.3702 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2106 -0.2407 1.3716   0.2004 -0.2459 1.359   0.2004 -0.1875 1.3474   0.2106 -0.1875 1.3611 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2004 -0.2459 1.359   0.1969 -0.2521 1.3441   0.1969 -0.1875 1.3313   0.2004 -0.1875 1.3474 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1875 1.6266   0.2617 -0.1875 1.6298   0.2617 -0.1378 1.6199   0.2438 -0.1391 1.6169 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.1875 1.6298   0.2769 -0.1875 1.6389   0.2769 -0.1343 1.6284   0.2617 -0.1378 1.6199 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.1875 1.6389   0.2871 -0.1875 1.6526   0.2871 -0.1291 1.641   0.2769 -0.1343 1.6284 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.1875 1.6526   0.2906 -0.1875 1.6688   0.2906 -0.1229 1.6559   0.2871 -0.1291 1.641 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1391 1.6169   0.2617 -0.1378 1.6199   0.2617 -0.0957 1.5918   0.2438 -0.098 1.5895 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.1378 1.6199   0.2769 -0.1343 1.6284   0.2769 -0.0893 1.5982   0.2617 -0.0957 1.5918 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.1343 1.6284   0.2871 -0.1291 1.641   0.2871 -0.0796 1.6079   0.2769 -0.0893 1.5982 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.1291 1.641   0.2906 -0.1229 1.6559   0.2906 -0.0682 1.6193   0.2871 -0.0796 1.6079 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.098 1.5895   0.2617 -0.0957 1.5918   0.2617 -0.0676 1.5497   0.2438 -0.0706 1.5484 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.0957 1.5918   0.2769 -0.0893 1.5982   0.2769 -0.0591 1.5532   0.2617 -0.0676 1.5497 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.0893 1.5982   0.2871 -0.0796 1.6079   0.2871 -0.0465 1.5584   0.2769 -0.0591 1.5532 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.0796 1.6079   0.2906 -0.0682 1.6193   0.2906 -0.0316 1.5646   0.2871 -0.0465 1.5584 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0706 1.5484   0.2617 -0.0676 1.5497   0.2617 -0.0577 1.5   0.2438 -0.0609 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.0676 1.5497   0.2769 -0.0591 1.5532   0.2769 -0.0486 1.5   0.2617 -0.0577 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.0591 1.5532   0.2871 -0.0465 1.5584   0.2871 -0.0349 1.5   0.2769 -0.0486 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.0465 1.5584   0.2906 -0.0316 1.5646   0.2906 -0.0188 1.5   0.2871 -0.0349 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0609 1.5   0.2617 -0.0577 1.5   0.2617 -0.0676 1.4503   0.2438 -0.0706 1.4516 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.0577 1.5   0.2769 -0.0486 1.5   0.2769 -0.0591 1.4468   0.2617 -0.0676 1.4503 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.0486 1.5   0.2871 -0.0349 1.5   0.2871 -0.0465 1.4416   0.2769 -0.0591 1.4468 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.0349 1.5   0.2906 -0.0188 1.5   0.2906 -0.0316 1.4354   0.2871 -0.0465 1.4416 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.0706 1.4516   0.2617 -0.0676 1.4503   0.2617 -0.0957 1.4082   0.2438 -0.098 1.4105 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.0676 1.4503   0.2769 -0.0591 1.4468   0.2769 -0.0893 1.4018   0.2617 -0.0957 1.4082 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.0591 1.4468   0.2871 -0.0465 1.4416   0.2871 -0.0796 1.3921   0.2769 -0.0893 1.4018 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.0465 1.4416   0.2906 -0.0316 1.4354   0.2906 -0.0682 1.3807   0.2871 -0.0796 1.3921 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.098 1.4105   0.2617 -0.0957 1.4082   0.2617 -0.1378 1.3801   0.2438 -0.1391 1.3831 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.0957 1.4082   0.2769 -0.0893 1.4018   0.2769 -0.1343 1.3716   0.2617 -0.1378 1.3801 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.0893 1.4018   0.2871 -0.0796 1.3921   0.2871 -0.1291 1.359   0.2769 -0.1343 1.3716 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.0796 1.3921   0.2906 -0.0682 1.3807   0.2906 -0.1229 1.3441   0.2871 -0.1291 1.359 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1391 1.3831   0.2617 -0.1378 1.3801   0.2617 -0.1875 1.3702   0.2438 -0.1875 1.3734 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.1378 1.3801   0.2769 -0.1343 1.3716   0.2769 -0.1875 1.3611   0.2617 -0.1875 1.3702 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.1343 1.3716   0.2871 -0.1291 1.359   0.2871 -0.1875 1.3474   0.2769 -0.1875 1.3611 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.1291 1.359   0.2906 -0.1229 1.3441   0.2906 -0.1875 1.3313   0.2871 -0.1875 1.3474 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.1875 1.3734   0.2617 -0.1875 1.3702   0.2617 -0.2372 1.3801   0.2438 -0.2359 1.3831 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.1875 1.3702   0.2769 -0.1875 1.3611   0.2769 -0.2407 1.3716   0.2617 -0.2372 1.3801 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.1875 1.3611   0.2871 -0.1875 1.3474   0.2871 -0.2459 1.359   0.2769 -0.2407 1.3716 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.1875 1.3474   0.2906 -0.1875 1.3313   0.2906 -0.2521 1.3441   0.2871 -0.2459 1.359 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.2359 1.3831   0.2617 -0.2372 1.3801   0.2617 -0.2793 1.4082   0.2438 -0.277 1.4105 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.2372 1.3801   0.2769 -0.2407 1.3716   0.2769 -0.2857 1.4018   0.2617 -0.2793 1.4082 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.2407 1.3716   0.2871 -0.2459 1.359   0.2871 -0.2954 1.3921   0.2769 -0.2857 1.4018 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.2459 1.359   0.2906 -0.2521 1.3441   0.2906 -0.3068 1.3807   0.2871 -0.2954 1.3921 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.277 1.4105   0.2617 -0.2793 1.4082   0.2617 -0.3074 1.4503   0.2438 -0.3044 1.4516 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.2793 1.4082   0.2769 -0.2857 1.4018   0.2769 -0.3159 1.4468   0.2617 -0.3074 1.4503 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.2857 1.4018   0.2871 -0.2954 1.3921   0.2871 -0.3285 1.4416   0.2769 -0.3159 1.4468 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.2954 1.3921   0.2906 -0.3068 1.3807   0.2906 -0.3434 1.4354   0.2871 -0.3285 1.4416 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3044 1.4516   0.2617 -0.3074 1.4503   0.2617 -0.3173 1.5   0.2438 -0.3141 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.3074 1.4503   0.2769 -0.3159 1.4468   0.2769 -0.3264 1.5   0.2617 -0.3173 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.3159 1.4468   0.2871 -0.3285 1.4416   0.2871 -0.3401 1.5   0.2769 -0.3264 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.3285 1.4416   0.2906 -0.3434 1.4354   0.2906 -0.3563 1.5   0.2871 -0.3401 1.5 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3141 1.5   0.2617 -0.3173 1.5   0.2617 -0.3074 1.5497   0.2438 -0.3044 1.5484 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.3173 1.5   0.2769 -0.3264 1.5   0.2769 -0.3159 1.5532   0.2617 -0.3074 1.5497 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.3264 1.5   0.2871 -0.3401 1.5   0.2871 -0.3285 1.5584   0.2769 -0.3159 1.5532 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.3401 1.5   0.2906 -0.3563 1.5   0.2906 -0.3434 1.5646   0.2871 -0.3285 1.5584 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.3044 1.5484   0.2617 -0.3074 1.5497   0.2617 -0.2793 1.5918   0.2438 -0.277 1.5895 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.3074 1.5497   0.2769 -0.3159 1.5532   0.2769 -0.2857 1.5982   0.2617 -0.2793 1.5918 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.3159 1.5532   0.2871 -0.3285 1.5584   0.2871 -0.2954 1.6079   0.2769 -0.2857 1.5982 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.3285 1.5584   0.2906 -0.3434 1.5646   0.2906 -0.3068 1.6193   0.2871 -0.2954 1.6079 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.277 1.5895   0.2617 -0.2793 1.5918   0.2617 -0.2372 1.6199   0.2438 -0.2359 1.6169 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.2793 1.5918   0.2769 -0.2857 1.5982   0.2769 -0.2407 1.6284   0.2617 -0.2372 1.6199 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.2857 1.5982   0.2871 -0.2954 1.6079   0.2871 -0.2459 1.641   0.2769 -0.2407 1.6284 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.2954 1.6079   0.2906 -0.3068 1.6193   0.2906 -0.2521 1.6559   0.2871 -0.2459 1.641 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2438 -0.2359 1.6169   0.2617 -0.2372 1.6199   0.2617 -0.1875 1.6298   0.2438 -0.1875 1.6266 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2617 -0.2372 1.6199   0.2769 -0.2407 1.6284   0.2769 -0.1875 1.6389   0.2617 -0.1875 1.6298 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2769 -0.2407 1.6284   0.2871 -0.2459 1.641   0.2871 -0.1875 1.6526   0.2769 -0.1875 1.6389 LAYER agromechmodsaw
+QUAD ld_light_gray 0.2871 -0.2459 1.641   0.2906 -0.2521 1.6559   0.2906 -0.1875 1.6688   0.2871 -0.1875 1.6526 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.6 1.6875   -0.375 0.6 0.9375   -0.75 0.6 0.9375   -0.75 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.15 1.6875   -0.375 0.15 1.6875   -0.375 0.6 1.6875   -0.75 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.225 -0.5625   -0.375 0.15 -0.5625   -0.75 0.15 -0.5625   -0.75 0.225 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.225 -0.5624   -0.375 0.387 -0.2105   -0.375 0.5759 0.546   -0.375 0.6 0.9375 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 0.387 -0.2105   -0.375 0.5046 0.1611   -0.375 0.5759 0.546 LAYER agromechmodsaw
+TRI ld_dark_gray -0.375 0.15 1.6875   -0.375 0.6 0.9375   -0.375 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.15 1.6875   -0.375 0.15 -0.5625   -0.375 0.225 -0.5625   -0.375 0.6 0.9375 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.225 -0.5624   -0.75 0.6 0.9375   -0.75 0.5759 0.546   -0.75 0.387 -0.2105 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 0.387 -0.2105   -0.75 0.5759 0.546   -0.75 0.5046 0.1611 LAYER agromechmodsaw
+TRI ld_dark_gray -0.75 0.15 1.6875   -0.75 0.6 1.6875   -0.75 0.6 0.9375 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.6 0.9375   -0.75 0.225 -0.5625   -0.75 0.15 -0.5625   -0.75 0.15 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.15 1.6875   -0.675 0.15 1.6125   -0.45 0.15 1.6125   -0.375 0.15 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.15 -0.5625   -0.375 0.15 1.6875   -0.45 0.15 1.6125   -0.45 0.15 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.15 1.6875   -0.75 0.15 -0.5625   -0.675 0.15 -0.4875   -0.675 0.15 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.375 0.15 -0.5625   -0.45 0.15 -0.4875   -0.675 0.15 -0.4875   -0.75 0.15 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.525 1.6125   -0.675 0.525 0.9563   -0.45 0.525 0.9563   -0.45 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.525 1.6125   -0.45 0.525 1.6125   -0.45 0.15 1.6125   -0.675 0.15 1.6125 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 0.225 0.1688   -0.675 0.15 -0.4875   -0.675 0.225 -0.4125 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 0.225 -0.4125   -0.675 0.15 -0.4875   -0.675 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.15 1.6125   -0.675 0.225 0.9563   -0.675 0.525 0.9563   -0.675 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.225 0.9563   -0.675 0.15 1.6125   -0.675 0.15 -0.4875   -0.675 0.225 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray -0.45 0.15 -0.4875   -0.45 0.225 0.1688   -0.45 0.225 -0.4125 LAYER agromechmodsaw
+TRI ld_dark_gray -0.45 0.15 -0.4875   -0.45 0.225 -0.4125   -0.45 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.525 0.9563   -0.45 0.225 0.9563   -0.45 0.15 1.6125   -0.45 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.15 -0.4875   -0.45 0.15 1.6125   -0.45 0.225 0.9563   -0.45 0.225 0.1688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.525 0.9563   -0.675 0.525 0.9563   -0.675 0.225 0.9563   -0.45 0.225 0.9563 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.225 0.9563   -0.675 0.225 0.9563   -0.675 0.225 0.9188   -0.45 0.225 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.225 0.9188   -0.675 0.225 0.9188   -0.675 0.525 0.9188   -0.45 0.525 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.4125 0.2063   -0.45 0.225 0.2063   -0.45 0.225 0.9188   -0.45 0.525 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.525 0.9188   -0.675 0.225 0.9188   -0.675 0.225 0.2063   -0.675 0.4125 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.525 0.9188   -0.675 0.525 0.9188   -0.675 0.4125 0.2063   -0.45 0.4125 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.4125 0.2063   -0.675 0.4125 0.2063   -0.675 0.225 0.2063   -0.45 0.225 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.225 0.2063   -0.675 0.225 0.2063   -0.675 0.225 0.1688   -0.45 0.225 0.1688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.225 0.1688   -0.675 0.225 0.1688   -0.675 0.4125 0.1688   -0.45 0.4125 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray -0.45 0.225 -0.4125   -0.45 0.225 0.1688   -0.45 0.4125 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray -0.675 0.4125 0.1688   -0.675 0.225 0.1688   -0.675 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.4125 0.1688   -0.675 0.4125 0.1688   -0.675 0.225 -0.4125   -0.45 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.225 -0.4875   -0.675 0.15 -0.4875   -0.45 0.15 -0.4875   -0.45 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.225 -0.4875   -0.45 0.225 -0.4875   -0.45 0.225 -0.4125   -0.675 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.3781   -0.6563 0.1519 1.3781   -0.6563 0.1519 1.4344   -0.675 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.4344   -0.6563 0.1519 1.4344   -0.6563 0.525 1.4344   -0.675 0.525 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 1.3781   -0.675 0.1519 1.3781   -0.675 0.525 1.3781   -0.6563 0.525 1.3781 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 1.3781   -0.6281 0.1519 1.4063   -0.6563 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.4063   -0.6563 0.1519 1.3781   -0.6563 0.525 1.3781   -0.6281 0.525 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.4063   -0.6281 0.525 1.4063   -0.6563 0.525 1.4344   -0.6563 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.1906   -0.6563 0.1519 1.1906   -0.6563 0.1519 1.2469   -0.675 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.2469   -0.6563 0.1519 1.2469   -0.6563 0.525 1.2469   -0.675 0.525 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 1.1906   -0.675 0.1519 1.1906   -0.675 0.525 1.1906   -0.6563 0.525 1.1906 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 1.1906   -0.6281 0.1519 1.2188   -0.6563 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.2188   -0.6563 0.1519 1.1906   -0.6563 0.525 1.1906   -0.6281 0.525 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.2188   -0.6281 0.525 1.2188   -0.6563 0.525 1.2469   -0.6563 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.0031   -0.6563 0.1519 1.0031   -0.6563 0.1519 1.0594   -0.675 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 1.0594   -0.6563 0.1519 1.0594   -0.6563 0.525 1.0594   -0.675 0.525 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 1.0031   -0.675 0.1519 1.0031   -0.675 0.525 1.0031   -0.6563 0.525 1.0031 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 1.0031   -0.6281 0.1519 1.0313   -0.6563 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.0313   -0.6563 0.1519 1.0031   -0.6563 0.525 1.0031   -0.6281 0.525 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 1.0313   -0.6281 0.525 1.0313   -0.6563 0.525 1.0594   -0.6563 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.3781   -0.45 0.1519 1.4344   -0.4688 0.1519 1.4344   -0.4688 0.1519 1.3781 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.4344   -0.45 0.525 1.4344   -0.4688 0.525 1.4344   -0.4688 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 1.3781   -0.4688 0.525 1.3781   -0.45 0.525 1.3781   -0.45 0.1519 1.3781 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 1.3781   -0.4688 0.1519 1.4344   -0.4969 0.1519 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.4063   -0.4969 0.525 1.4063   -0.4688 0.525 1.3781   -0.4688 0.1519 1.3781 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.4063   -0.4688 0.1519 1.4344   -0.4688 0.525 1.4344   -0.4969 0.525 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.1906   -0.45 0.1519 1.2469   -0.4688 0.1519 1.2469   -0.4688 0.1519 1.1906 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.2469   -0.45 0.525 1.2469   -0.4688 0.525 1.2469   -0.4688 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 1.1906   -0.4688 0.525 1.1906   -0.45 0.525 1.1906   -0.45 0.1519 1.1906 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 1.1906   -0.4688 0.1519 1.2469   -0.4969 0.1519 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.2188   -0.4969 0.525 1.2188   -0.4688 0.525 1.1906   -0.4688 0.1519 1.1906 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.2188   -0.4688 0.1519 1.2469   -0.4688 0.525 1.2469   -0.4969 0.525 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.0031   -0.45 0.1519 1.0594   -0.4688 0.1519 1.0594   -0.4688 0.1519 1.0031 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 1.0594   -0.45 0.525 1.0594   -0.4688 0.525 1.0594   -0.4688 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 1.0031   -0.4688 0.525 1.0031   -0.45 0.525 1.0031   -0.45 0.1519 1.0031 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 1.0031   -0.4688 0.1519 1.0594   -0.4969 0.1519 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.0313   -0.4969 0.525 1.0313   -0.4688 0.525 1.0031   -0.4688 0.1519 1.0031 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 1.0313   -0.4688 0.1519 1.0594   -0.4688 0.525 1.0594   -0.4969 0.525 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.5087 0.8719   -0.6563 0.5176 0.8719   -0.675 0.5176 0.8719   -0.675 0.5087 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.5132 0.8438   -0.6563 0.5176 0.8719   -0.6563 0.5087 0.8719   -0.6281 0.5087 0.8438 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.5132 0.8438   -0.6281 0.5087 0.8438   -0.6563 0.5087 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.8156   -0.6563 0.1519 0.8156   -0.6563 0.1519 0.8719   -0.675 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 0.8719   -0.6563 0.5087 0.8719   -0.675 0.5087 0.8719   -0.675 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.8156   -0.675 0.5087 0.8156   -0.6563 0.5087 0.8156   -0.6563 0.1519 0.8156 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 0.8156   -0.6281 0.1519 0.8438   -0.6563 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.8438   -0.6563 0.1519 0.8156   -0.6563 0.5087 0.8156   -0.6281 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.8438   -0.6281 0.5087 0.8438   -0.6563 0.5087 0.8719   -0.6563 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.4791 0.6844   -0.6563 0.488 0.6844   -0.675 0.488 0.6844   -0.675 0.4791 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.4836 0.6563   -0.6563 0.488 0.6844   -0.6563 0.4791 0.6844   -0.6281 0.4791 0.6563 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.4836 0.6563   -0.6281 0.4791 0.6563   -0.6563 0.4791 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.6281   -0.6563 0.1519 0.6281   -0.6563 0.1519 0.6844   -0.675 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 0.6844   -0.6563 0.4791 0.6844   -0.675 0.4791 0.6844   -0.675 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.6281   -0.675 0.4791 0.6281   -0.6563 0.4791 0.6281   -0.6563 0.1519 0.6281 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 0.6281   -0.6281 0.1519 0.6563   -0.6563 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.6563   -0.6563 0.1519 0.6281   -0.6563 0.4791 0.6281   -0.6281 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.6563   -0.6281 0.4791 0.6563   -0.6563 0.4791 0.6844   -0.6563 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.4495 0.4969   -0.6563 0.4584 0.4969   -0.675 0.4584 0.4969   -0.675 0.4495 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.4539 0.4688   -0.6563 0.4584 0.4969   -0.6563 0.4495 0.4969   -0.6281 0.4495 0.4688 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.4539 0.4688   -0.6281 0.4495 0.4688   -0.6563 0.4495 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.4406   -0.6563 0.1519 0.4406   -0.6563 0.1519 0.4969   -0.675 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 0.4969   -0.6563 0.4495 0.4969   -0.675 0.4495 0.4969   -0.675 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.4406   -0.675 0.4495 0.4406   -0.6563 0.4495 0.4406   -0.6563 0.1519 0.4406 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 0.4406   -0.6281 0.1519 0.4688   -0.6563 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.4688   -0.6563 0.1519 0.4406   -0.6563 0.4495 0.4406   -0.6281 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.4688   -0.6281 0.4495 0.4688   -0.6563 0.4495 0.4969   -0.6563 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.4199 0.3094   -0.6563 0.4288 0.3094   -0.675 0.4288 0.3094   -0.675 0.4199 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.4243 0.2813   -0.6563 0.4288 0.3094   -0.6563 0.4199 0.3094   -0.6281 0.4199 0.2813 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.4243 0.2813   -0.6281 0.4199 0.2813   -0.6563 0.4199 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.2531   -0.6563 0.1519 0.2531   -0.6563 0.1519 0.3094   -0.675 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 0.3094   -0.6563 0.4199 0.3094   -0.675 0.4199 0.3094   -0.675 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.2531   -0.675 0.4199 0.2531   -0.6563 0.4199 0.2531   -0.6563 0.1519 0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 0.2531   -0.6281 0.1519 0.2813   -0.6563 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.2813   -0.6563 0.1519 0.2531   -0.6563 0.4199 0.2531   -0.6281 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.2813   -0.6281 0.4199 0.2813   -0.6563 0.4199 0.3094   -0.6563 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.5087 0.8719   -0.45 0.5087 0.8719   -0.45 0.5176 0.8719   -0.4688 0.5176 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.5132 0.8438   -0.4969 0.5087 0.8438   -0.4688 0.5087 0.8719   -0.4688 0.5176 0.8719 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.5132 0.8438   -0.4688 0.5087 0.8156   -0.4969 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.8156   -0.45 0.1519 0.8719   -0.4688 0.1519 0.8719   -0.4688 0.1519 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 0.8719   -0.45 0.1519 0.8719   -0.45 0.5087 0.8719   -0.4688 0.5087 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.8156   -0.4688 0.1519 0.8156   -0.4688 0.5087 0.8156   -0.45 0.5087 0.8156 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 0.8156   -0.4688 0.1519 0.8719   -0.4969 0.1519 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.8438   -0.4969 0.5087 0.8438   -0.4688 0.5087 0.8156   -0.4688 0.1519 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.8438   -0.4688 0.1519 0.8719   -0.4688 0.5087 0.8719   -0.4969 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.4791 0.6844   -0.45 0.4791 0.6844   -0.45 0.488 0.6844   -0.4688 0.488 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.4836 0.6563   -0.4969 0.4791 0.6563   -0.4688 0.4791 0.6844   -0.4688 0.488 0.6844 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.4836 0.6563   -0.4688 0.4791 0.6281   -0.4969 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.6281   -0.45 0.1519 0.6844   -0.4688 0.1519 0.6844   -0.4688 0.1519 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 0.6844   -0.45 0.1519 0.6844   -0.45 0.4791 0.6844   -0.4688 0.4791 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.6281   -0.4688 0.1519 0.6281   -0.4688 0.4791 0.6281   -0.45 0.4791 0.6281 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 0.6281   -0.4688 0.1519 0.6844   -0.4969 0.1519 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.6563   -0.4969 0.4791 0.6563   -0.4688 0.4791 0.6281   -0.4688 0.1519 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.6563   -0.4688 0.1519 0.6844   -0.4688 0.4791 0.6844   -0.4969 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.4495 0.4969   -0.45 0.4495 0.4969   -0.45 0.4584 0.4969   -0.4688 0.4584 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.4539 0.4688   -0.4969 0.4495 0.4688   -0.4688 0.4495 0.4969   -0.4688 0.4584 0.4969 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.4539 0.4688   -0.4688 0.4495 0.4406   -0.4969 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.4406   -0.45 0.1519 0.4969   -0.4688 0.1519 0.4969   -0.4688 0.1519 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 0.4969   -0.45 0.1519 0.4969   -0.45 0.4495 0.4969   -0.4688 0.4495 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.4406   -0.4688 0.1519 0.4406   -0.4688 0.4495 0.4406   -0.45 0.4495 0.4406 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 0.4406   -0.4688 0.1519 0.4969   -0.4969 0.1519 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.4688   -0.4969 0.4495 0.4688   -0.4688 0.4495 0.4406   -0.4688 0.1519 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.4688   -0.4688 0.1519 0.4969   -0.4688 0.4495 0.4969   -0.4969 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.4199 0.3094   -0.45 0.4199 0.3094   -0.45 0.4288 0.3094   -0.4688 0.4288 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.4243 0.2813   -0.4969 0.4199 0.2813   -0.4688 0.4199 0.3094   -0.4688 0.4288 0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.4243 0.2813   -0.4688 0.4199 0.2531   -0.4969 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.2531   -0.45 0.1519 0.3094   -0.4688 0.1519 0.3094   -0.4688 0.1519 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 0.3094   -0.45 0.1519 0.3094   -0.45 0.4199 0.3094   -0.4688 0.4199 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.2531   -0.4688 0.1519 0.2531   -0.4688 0.4199 0.2531   -0.45 0.4199 0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 0.2531   -0.4688 0.1519 0.3094   -0.4969 0.1519 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.2813   -0.4969 0.4199 0.2813   -0.4688 0.4199 0.2531   -0.4688 0.1519 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.2813   -0.4688 0.1519 0.3094   -0.4688 0.4199 0.3094   -0.4969 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.3792 0.1219   -0.6563 0.3974 0.1219   -0.675 0.3974 0.1219   -0.675 0.3792 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.3883 0.0938   -0.6563 0.3974 0.1219   -0.6563 0.3792 0.1219   -0.6281 0.3792 0.0938 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.3883 0.0938   -0.6281 0.3792 0.0938   -0.6563 0.3792 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.0656   -0.6563 0.1519 0.0656   -0.6563 0.1519 0.1219   -0.675 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 0.1219   -0.6563 0.3792 0.1219   -0.675 0.3792 0.1219   -0.675 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 0.0656   -0.675 0.3792 0.0656   -0.6563 0.3792 0.0656   -0.6563 0.1519 0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 0.0656   -0.6281 0.1519 0.0938   -0.6563 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.0938   -0.6563 0.1519 0.0656   -0.6563 0.3792 0.0656   -0.6281 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 0.0938   -0.6281 0.3792 0.0938   -0.6563 0.3792 0.1219   -0.6563 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.3188 -0.0656   -0.6563 0.3369 -0.0656   -0.675 0.3369 -0.0656   -0.675 0.3188 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.3278 -0.0938   -0.6563 0.3369 -0.0656   -0.6563 0.3188 -0.0656   -0.6281 0.3188 -0.0938 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.3278 -0.0938   -0.6281 0.3188 -0.0938   -0.6563 0.3188 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 -0.1219   -0.6563 0.1519 -0.1219   -0.6563 0.1519 -0.0656   -0.675 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 -0.0656   -0.6563 0.3188 -0.0656   -0.675 0.3188 -0.0656   -0.675 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 -0.1219   -0.675 0.3188 -0.1219   -0.6563 0.3188 -0.1219   -0.6563 0.1519 -0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 -0.1219   -0.6281 0.1519 -0.0938   -0.6563 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 -0.0938   -0.6563 0.1519 -0.1219   -0.6563 0.3188 -0.1219   -0.6281 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 -0.0938   -0.6281 0.3188 -0.0938   -0.6563 0.3188 -0.0656   -0.6563 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.2583 -0.2531   -0.6563 0.2764 -0.2531   -0.675 0.2764 -0.2531   -0.675 0.2583 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.2673 -0.2813   -0.6563 0.2764 -0.2531   -0.6563 0.2583 -0.2531   -0.6281 0.2583 -0.2813 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6281 0.2673 -0.2813   -0.6281 0.2583 -0.2813   -0.6563 0.2583 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 -0.3094   -0.6563 0.1519 -0.3094   -0.6563 0.1519 -0.2531   -0.675 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6563 0.1519 -0.2531   -0.6563 0.2583 -0.2531   -0.675 0.2583 -0.2531   -0.675 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.675 0.1519 -0.3094   -0.675 0.2583 -0.3094   -0.6563 0.2583 -0.3094   -0.6563 0.1519 -0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray -0.6563 0.1519 -0.3094   -0.6281 0.1519 -0.2813   -0.6563 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 -0.2813   -0.6563 0.1519 -0.3094   -0.6563 0.2583 -0.3094   -0.6281 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.6281 0.1519 -0.2813   -0.6281 0.2583 -0.2813   -0.6563 0.2583 -0.2531   -0.6563 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.3792 0.1219   -0.45 0.3792 0.1219   -0.45 0.3974 0.1219   -0.4688 0.3974 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.3883 0.0938   -0.4969 0.3792 0.0938   -0.4688 0.3792 0.1219   -0.4688 0.3974 0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.3883 0.0938   -0.4688 0.3792 0.0656   -0.4969 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.0656   -0.45 0.1519 0.1219   -0.4688 0.1519 0.1219   -0.4688 0.1519 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 0.1219   -0.45 0.1519 0.1219   -0.45 0.3792 0.1219   -0.4688 0.3792 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 0.0656   -0.4688 0.1519 0.0656   -0.4688 0.3792 0.0656   -0.45 0.3792 0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 0.0656   -0.4688 0.1519 0.1219   -0.4969 0.1519 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.0938   -0.4969 0.3792 0.0938   -0.4688 0.3792 0.0656   -0.4688 0.1519 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 0.0938   -0.4688 0.1519 0.1219   -0.4688 0.3792 0.1219   -0.4969 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.3188 -0.0656   -0.45 0.3188 -0.0656   -0.45 0.3369 -0.0656   -0.4688 0.3369 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.3278 -0.0938   -0.4969 0.3188 -0.0938   -0.4688 0.3188 -0.0656   -0.4688 0.3369 -0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.3278 -0.0938   -0.4688 0.3188 -0.1219   -0.4969 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 -0.1219   -0.45 0.1519 -0.0656   -0.4688 0.1519 -0.0656   -0.4688 0.1519 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 -0.0656   -0.45 0.1519 -0.0656   -0.45 0.3188 -0.0656   -0.4688 0.3188 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 -0.1219   -0.4688 0.1519 -0.1219   -0.4688 0.3188 -0.1219   -0.45 0.3188 -0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 -0.1219   -0.4688 0.1519 -0.0656   -0.4969 0.1519 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 -0.0938   -0.4969 0.3188 -0.0938   -0.4688 0.3188 -0.1219   -0.4688 0.1519 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 -0.0938   -0.4688 0.1519 -0.0656   -0.4688 0.3188 -0.0656   -0.4969 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.2583 -0.2531   -0.45 0.2583 -0.2531   -0.45 0.2764 -0.2531   -0.4688 0.2764 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.2673 -0.2813   -0.4969 0.2583 -0.2813   -0.4688 0.2583 -0.2531   -0.4688 0.2764 -0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4969 0.2673 -0.2813   -0.4688 0.2583 -0.3094   -0.4969 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 -0.3094   -0.45 0.1519 -0.2531   -0.4688 0.1519 -0.2531   -0.4688 0.1519 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4688 0.1519 -0.2531   -0.45 0.1519 -0.2531   -0.45 0.2583 -0.2531   -0.4688 0.2583 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.45 0.1519 -0.3094   -0.4688 0.1519 -0.3094   -0.4688 0.2583 -0.3094   -0.45 0.2583 -0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray -0.4688 0.1519 -0.3094   -0.4688 0.1519 -0.2531   -0.4969 0.1519 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 -0.2813   -0.4969 0.2583 -0.2813   -0.4688 0.2583 -0.3094   -0.4688 0.1519 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.4969 0.1519 -0.2813   -0.4688 0.1519 -0.2531   -0.4688 0.2583 -0.2531   -0.4969 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.5759 0.546   -0.75 0.6 0.9375   -0.375 0.6 0.9375   -0.375 0.5759 0.546 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.5046 0.1611   -0.75 0.5759 0.546   -0.375 0.5759 0.546   -0.375 0.5046 0.1611 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.387 -0.2105   -0.75 0.5046 0.1611   -0.375 0.5046 0.1611   -0.375 0.387 -0.2105 LAYER agromechmodsaw
+QUAD ld_dark_gray -0.75 0.225 -0.5624   -0.75 0.387 -0.2105   -0.375 0.387 -0.2105   -0.375 0.225 -0.5624 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.6 1.6875   0.75 0.6 0.9375   0.375 0.6 0.9375   0.375 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.15 1.6875   0.75 0.15 1.6875   0.75 0.6 1.6875   0.375 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.225 -0.5625   0.75 0.15 -0.5625   0.375 0.15 -0.5625   0.375 0.225 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.225 -0.5624   0.75 0.387 -0.2105   0.75 0.5759 0.546   0.75 0.6 0.9375 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 0.387 -0.2105   0.75 0.5046 0.1611   0.75 0.5759 0.546 LAYER agromechmodsaw
+TRI ld_dark_gray 0.75 0.15 1.6875   0.75 0.6 0.9375   0.75 0.6 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.15 1.6875   0.75 0.15 -0.5625   0.75 0.225 -0.5625   0.75 0.6 0.9375 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.225 -0.5624   0.375 0.6 0.9375   0.375 0.5759 0.546   0.375 0.387 -0.2105 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 0.387 -0.2105   0.375 0.5759 0.546   0.375 0.5046 0.1611 LAYER agromechmodsaw
+TRI ld_dark_gray 0.375 0.15 1.6875   0.375 0.6 1.6875   0.375 0.6 0.9375 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.6 0.9375   0.375 0.225 -0.5625   0.375 0.15 -0.5625   0.375 0.15 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.15 1.6875   0.45 0.15 1.6125   0.675 0.15 1.6125   0.75 0.15 1.6875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.15 -0.5625   0.75 0.15 1.6875   0.675 0.15 1.6125   0.675 0.15 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.15 1.6875   0.375 0.15 -0.5625   0.45 0.15 -0.4875   0.45 0.15 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.75 0.15 -0.5625   0.675 0.15 -0.4875   0.45 0.15 -0.4875   0.375 0.15 -0.5625 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.525 1.6125   0.45 0.525 0.9563   0.675 0.525 0.9563   0.675 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.525 1.6125   0.675 0.525 1.6125   0.675 0.15 1.6125   0.45 0.15 1.6125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.45 0.225 0.1688   0.45 0.15 -0.4875   0.45 0.225 -0.4125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.45 0.225 -0.4125   0.45 0.15 -0.4875   0.45 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.15 1.6125   0.45 0.225 0.9563   0.45 0.525 0.9563   0.45 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.225 0.9563   0.45 0.15 1.6125   0.45 0.15 -0.4875   0.45 0.225 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 0.15 -0.4875   0.675 0.225 0.1688   0.675 0.225 -0.4125 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 0.15 -0.4875   0.675 0.225 -0.4125   0.675 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.525 0.9563   0.675 0.225 0.9563   0.675 0.15 1.6125   0.675 0.525 1.6125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.15 -0.4875   0.675 0.15 1.6125   0.675 0.225 0.9563   0.675 0.225 0.1688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.525 0.9563   0.45 0.525 0.9563   0.45 0.225 0.9563   0.675 0.225 0.9563 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.225 0.9563   0.45 0.225 0.9563   0.45 0.225 0.9188   0.675 0.225 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.225 0.9188   0.45 0.225 0.9188   0.45 0.525 0.9188   0.675 0.525 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.4125 0.2063   0.675 0.225 0.2063   0.675 0.225 0.9188   0.675 0.525 0.9188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.525 0.9188   0.45 0.225 0.9188   0.45 0.225 0.2063   0.45 0.4125 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.525 0.9188   0.45 0.525 0.9188   0.45 0.4125 0.2063   0.675 0.4125 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.4125 0.2063   0.45 0.4125 0.2063   0.45 0.225 0.2063   0.675 0.225 0.2063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.225 0.2063   0.45 0.225 0.2063   0.45 0.225 0.1688   0.675 0.225 0.1688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.225 0.1688   0.45 0.225 0.1688   0.45 0.4125 0.1688   0.675 0.4125 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray 0.675 0.225 -0.4125   0.675 0.225 0.1688   0.675 0.4125 0.1688 LAYER agromechmodsaw
+TRI ld_dark_gray 0.45 0.4125 0.1688   0.45 0.225 0.1688   0.45 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.4125 0.1688   0.45 0.4125 0.1688   0.45 0.225 -0.4125   0.675 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.225 -0.4875   0.45 0.15 -0.4875   0.675 0.15 -0.4875   0.675 0.225 -0.4875 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.225 -0.4875   0.675 0.225 -0.4875   0.675 0.225 -0.4125   0.45 0.225 -0.4125 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.3781   0.4688 0.1519 1.3781   0.4688 0.1519 1.4344   0.45 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.4344   0.4688 0.1519 1.4344   0.4688 0.525 1.4344   0.45 0.525 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 1.3781   0.45 0.1519 1.3781   0.45 0.525 1.3781   0.4688 0.525 1.3781 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 1.3781   0.4969 0.1519 1.4063   0.4688 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.4063   0.4688 0.1519 1.3781   0.4688 0.525 1.3781   0.4969 0.525 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.4063   0.4969 0.525 1.4063   0.4688 0.525 1.4344   0.4688 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.1906   0.4688 0.1519 1.1906   0.4688 0.1519 1.2469   0.45 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.2469   0.4688 0.1519 1.2469   0.4688 0.525 1.2469   0.45 0.525 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 1.1906   0.45 0.1519 1.1906   0.45 0.525 1.1906   0.4688 0.525 1.1906 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 1.1906   0.4969 0.1519 1.2188   0.4688 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.2188   0.4688 0.1519 1.1906   0.4688 0.525 1.1906   0.4969 0.525 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.2188   0.4969 0.525 1.2188   0.4688 0.525 1.2469   0.4688 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.0031   0.4688 0.1519 1.0031   0.4688 0.1519 1.0594   0.45 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 1.0594   0.4688 0.1519 1.0594   0.4688 0.525 1.0594   0.45 0.525 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 1.0031   0.45 0.1519 1.0031   0.45 0.525 1.0031   0.4688 0.525 1.0031 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 1.0031   0.4969 0.1519 1.0313   0.4688 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.0313   0.4688 0.1519 1.0031   0.4688 0.525 1.0031   0.4969 0.525 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 1.0313   0.4969 0.525 1.0313   0.4688 0.525 1.0594   0.4688 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.3781   0.675 0.1519 1.4344   0.6563 0.1519 1.4344   0.6563 0.1519 1.3781 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.4344   0.675 0.525 1.4344   0.6563 0.525 1.4344   0.6563 0.1519 1.4344 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 1.3781   0.6563 0.525 1.3781   0.675 0.525 1.3781   0.675 0.1519 1.3781 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 1.3781   0.6563 0.1519 1.4344   0.6281 0.1519 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.4063   0.6281 0.525 1.4063   0.6563 0.525 1.3781   0.6563 0.1519 1.3781 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.4063   0.6563 0.1519 1.4344   0.6563 0.525 1.4344   0.6281 0.525 1.4063 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.1906   0.675 0.1519 1.2469   0.6563 0.1519 1.2469   0.6563 0.1519 1.1906 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.2469   0.675 0.525 1.2469   0.6563 0.525 1.2469   0.6563 0.1519 1.2469 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 1.1906   0.6563 0.525 1.1906   0.675 0.525 1.1906   0.675 0.1519 1.1906 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 1.1906   0.6563 0.1519 1.2469   0.6281 0.1519 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.2188   0.6281 0.525 1.2188   0.6563 0.525 1.1906   0.6563 0.1519 1.1906 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.2188   0.6563 0.1519 1.2469   0.6563 0.525 1.2469   0.6281 0.525 1.2188 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.0031   0.675 0.1519 1.0594   0.6563 0.1519 1.0594   0.6563 0.1519 1.0031 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 1.0594   0.675 0.525 1.0594   0.6563 0.525 1.0594   0.6563 0.1519 1.0594 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 1.0031   0.6563 0.525 1.0031   0.675 0.525 1.0031   0.675 0.1519 1.0031 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 1.0031   0.6563 0.1519 1.0594   0.6281 0.1519 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.0313   0.6281 0.525 1.0313   0.6563 0.525 1.0031   0.6563 0.1519 1.0031 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 1.0313   0.6563 0.1519 1.0594   0.6563 0.525 1.0594   0.6281 0.525 1.0313 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.5087 0.8719   0.4688 0.5176 0.8719   0.45 0.5176 0.8719   0.45 0.5087 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.5132 0.8438   0.4688 0.5176 0.8719   0.4688 0.5087 0.8719   0.4969 0.5087 0.8438 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.5132 0.8438   0.4969 0.5087 0.8438   0.4688 0.5087 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.8156   0.4688 0.1519 0.8156   0.4688 0.1519 0.8719   0.45 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 0.8719   0.4688 0.5087 0.8719   0.45 0.5087 0.8719   0.45 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.8156   0.45 0.5087 0.8156   0.4688 0.5087 0.8156   0.4688 0.1519 0.8156 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 0.8156   0.4969 0.1519 0.8438   0.4688 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.8438   0.4688 0.1519 0.8156   0.4688 0.5087 0.8156   0.4969 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.8438   0.4969 0.5087 0.8438   0.4688 0.5087 0.8719   0.4688 0.1519 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.4791 0.6844   0.4688 0.488 0.6844   0.45 0.488 0.6844   0.45 0.4791 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.4836 0.6563   0.4688 0.488 0.6844   0.4688 0.4791 0.6844   0.4969 0.4791 0.6563 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.4836 0.6563   0.4969 0.4791 0.6563   0.4688 0.4791 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.6281   0.4688 0.1519 0.6281   0.4688 0.1519 0.6844   0.45 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 0.6844   0.4688 0.4791 0.6844   0.45 0.4791 0.6844   0.45 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.6281   0.45 0.4791 0.6281   0.4688 0.4791 0.6281   0.4688 0.1519 0.6281 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 0.6281   0.4969 0.1519 0.6563   0.4688 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.6563   0.4688 0.1519 0.6281   0.4688 0.4791 0.6281   0.4969 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.6563   0.4969 0.4791 0.6563   0.4688 0.4791 0.6844   0.4688 0.1519 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.4495 0.4969   0.4688 0.4584 0.4969   0.45 0.4584 0.4969   0.45 0.4495 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.4539 0.4688   0.4688 0.4584 0.4969   0.4688 0.4495 0.4969   0.4969 0.4495 0.4688 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.4539 0.4688   0.4969 0.4495 0.4688   0.4688 0.4495 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.4406   0.4688 0.1519 0.4406   0.4688 0.1519 0.4969   0.45 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 0.4969   0.4688 0.4495 0.4969   0.45 0.4495 0.4969   0.45 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.4406   0.45 0.4495 0.4406   0.4688 0.4495 0.4406   0.4688 0.1519 0.4406 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 0.4406   0.4969 0.1519 0.4688   0.4688 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.4688   0.4688 0.1519 0.4406   0.4688 0.4495 0.4406   0.4969 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.4688   0.4969 0.4495 0.4688   0.4688 0.4495 0.4969   0.4688 0.1519 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.4199 0.3094   0.4688 0.4288 0.3094   0.45 0.4288 0.3094   0.45 0.4199 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.4243 0.2813   0.4688 0.4288 0.3094   0.4688 0.4199 0.3094   0.4969 0.4199 0.2813 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.4243 0.2813   0.4969 0.4199 0.2813   0.4688 0.4199 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.2531   0.4688 0.1519 0.2531   0.4688 0.1519 0.3094   0.45 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 0.3094   0.4688 0.4199 0.3094   0.45 0.4199 0.3094   0.45 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.2531   0.45 0.4199 0.2531   0.4688 0.4199 0.2531   0.4688 0.1519 0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 0.2531   0.4969 0.1519 0.2813   0.4688 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.2813   0.4688 0.1519 0.2531   0.4688 0.4199 0.2531   0.4969 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.2813   0.4969 0.4199 0.2813   0.4688 0.4199 0.3094   0.4688 0.1519 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.5087 0.8719   0.675 0.5087 0.8719   0.675 0.5176 0.8719   0.6563 0.5176 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.5132 0.8438   0.6281 0.5087 0.8438   0.6563 0.5087 0.8719   0.6563 0.5176 0.8719 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.5132 0.8438   0.6563 0.5087 0.8156   0.6281 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.8156   0.675 0.1519 0.8719   0.6563 0.1519 0.8719   0.6563 0.1519 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 0.8719   0.675 0.1519 0.8719   0.675 0.5087 0.8719   0.6563 0.5087 0.8719 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.8156   0.6563 0.1519 0.8156   0.6563 0.5087 0.8156   0.675 0.5087 0.8156 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 0.8156   0.6563 0.1519 0.8719   0.6281 0.1519 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.8438   0.6281 0.5087 0.8438   0.6563 0.5087 0.8156   0.6563 0.1519 0.8156 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.8438   0.6563 0.1519 0.8719   0.6563 0.5087 0.8719   0.6281 0.5087 0.8438 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.4791 0.6844   0.675 0.4791 0.6844   0.675 0.488 0.6844   0.6563 0.488 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.4836 0.6563   0.6281 0.4791 0.6563   0.6563 0.4791 0.6844   0.6563 0.488 0.6844 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.4836 0.6563   0.6563 0.4791 0.6281   0.6281 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.6281   0.675 0.1519 0.6844   0.6563 0.1519 0.6844   0.6563 0.1519 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 0.6844   0.675 0.1519 0.6844   0.675 0.4791 0.6844   0.6563 0.4791 0.6844 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.6281   0.6563 0.1519 0.6281   0.6563 0.4791 0.6281   0.675 0.4791 0.6281 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 0.6281   0.6563 0.1519 0.6844   0.6281 0.1519 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.6563   0.6281 0.4791 0.6563   0.6563 0.4791 0.6281   0.6563 0.1519 0.6281 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.6563   0.6563 0.1519 0.6844   0.6563 0.4791 0.6844   0.6281 0.4791 0.6563 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.4495 0.4969   0.675 0.4495 0.4969   0.675 0.4584 0.4969   0.6563 0.4584 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.4539 0.4688   0.6281 0.4495 0.4688   0.6563 0.4495 0.4969   0.6563 0.4584 0.4969 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.4539 0.4688   0.6563 0.4495 0.4406   0.6281 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.4406   0.675 0.1519 0.4969   0.6563 0.1519 0.4969   0.6563 0.1519 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 0.4969   0.675 0.1519 0.4969   0.675 0.4495 0.4969   0.6563 0.4495 0.4969 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.4406   0.6563 0.1519 0.4406   0.6563 0.4495 0.4406   0.675 0.4495 0.4406 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 0.4406   0.6563 0.1519 0.4969   0.6281 0.1519 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.4688   0.6281 0.4495 0.4688   0.6563 0.4495 0.4406   0.6563 0.1519 0.4406 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.4688   0.6563 0.1519 0.4969   0.6563 0.4495 0.4969   0.6281 0.4495 0.4688 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.4199 0.3094   0.675 0.4199 0.3094   0.675 0.4288 0.3094   0.6563 0.4288 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.4243 0.2813   0.6281 0.4199 0.2813   0.6563 0.4199 0.3094   0.6563 0.4288 0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.4243 0.2813   0.6563 0.4199 0.2531   0.6281 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.2531   0.675 0.1519 0.3094   0.6563 0.1519 0.3094   0.6563 0.1519 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 0.3094   0.675 0.1519 0.3094   0.675 0.4199 0.3094   0.6563 0.4199 0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.2531   0.6563 0.1519 0.2531   0.6563 0.4199 0.2531   0.675 0.4199 0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 0.2531   0.6563 0.1519 0.3094   0.6281 0.1519 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.2813   0.6281 0.4199 0.2813   0.6563 0.4199 0.2531   0.6563 0.1519 0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.2813   0.6563 0.1519 0.3094   0.6563 0.4199 0.3094   0.6281 0.4199 0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.3792 0.1219   0.4688 0.3974 0.1219   0.45 0.3974 0.1219   0.45 0.3792 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.3883 0.0938   0.4688 0.3974 0.1219   0.4688 0.3792 0.1219   0.4969 0.3792 0.0938 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.3883 0.0938   0.4969 0.3792 0.0938   0.4688 0.3792 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.0656   0.4688 0.1519 0.0656   0.4688 0.1519 0.1219   0.45 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 0.1219   0.4688 0.3792 0.1219   0.45 0.3792 0.1219   0.45 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 0.0656   0.45 0.3792 0.0656   0.4688 0.3792 0.0656   0.4688 0.1519 0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 0.0656   0.4969 0.1519 0.0938   0.4688 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.0938   0.4688 0.1519 0.0656   0.4688 0.3792 0.0656   0.4969 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 0.0938   0.4969 0.3792 0.0938   0.4688 0.3792 0.1219   0.4688 0.1519 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.3188 -0.0656   0.4688 0.3369 -0.0656   0.45 0.3369 -0.0656   0.45 0.3188 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.3278 -0.0938   0.4688 0.3369 -0.0656   0.4688 0.3188 -0.0656   0.4969 0.3188 -0.0938 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.3278 -0.0938   0.4969 0.3188 -0.0938   0.4688 0.3188 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 -0.1219   0.4688 0.1519 -0.1219   0.4688 0.1519 -0.0656   0.45 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 -0.0656   0.4688 0.3188 -0.0656   0.45 0.3188 -0.0656   0.45 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 -0.1219   0.45 0.3188 -0.1219   0.4688 0.3188 -0.1219   0.4688 0.1519 -0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 -0.1219   0.4969 0.1519 -0.0938   0.4688 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 -0.0938   0.4688 0.1519 -0.1219   0.4688 0.3188 -0.1219   0.4969 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 -0.0938   0.4969 0.3188 -0.0938   0.4688 0.3188 -0.0656   0.4688 0.1519 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.2583 -0.2531   0.4688 0.2764 -0.2531   0.45 0.2764 -0.2531   0.45 0.2583 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.2673 -0.2813   0.4688 0.2764 -0.2531   0.4688 0.2583 -0.2531   0.4969 0.2583 -0.2813 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4969 0.2673 -0.2813   0.4969 0.2583 -0.2813   0.4688 0.2583 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 -0.3094   0.4688 0.1519 -0.3094   0.4688 0.1519 -0.2531   0.45 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4688 0.1519 -0.2531   0.4688 0.2583 -0.2531   0.45 0.2583 -0.2531   0.45 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.45 0.1519 -0.3094   0.45 0.2583 -0.3094   0.4688 0.2583 -0.3094   0.4688 0.1519 -0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray 0.4688 0.1519 -0.3094   0.4969 0.1519 -0.2813   0.4688 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 -0.2813   0.4688 0.1519 -0.3094   0.4688 0.2583 -0.3094   0.4969 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.4969 0.1519 -0.2813   0.4969 0.2583 -0.2813   0.4688 0.2583 -0.2531   0.4688 0.1519 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.3792 0.1219   0.675 0.3792 0.1219   0.675 0.3974 0.1219   0.6563 0.3974 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.3883 0.0938   0.6281 0.3792 0.0938   0.6563 0.3792 0.1219   0.6563 0.3974 0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.3883 0.0938   0.6563 0.3792 0.0656   0.6281 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.0656   0.675 0.1519 0.1219   0.6563 0.1519 0.1219   0.6563 0.1519 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 0.1219   0.675 0.1519 0.1219   0.675 0.3792 0.1219   0.6563 0.3792 0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 0.0656   0.6563 0.1519 0.0656   0.6563 0.3792 0.0656   0.675 0.3792 0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 0.0656   0.6563 0.1519 0.1219   0.6281 0.1519 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.0938   0.6281 0.3792 0.0938   0.6563 0.3792 0.0656   0.6563 0.1519 0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 0.0938   0.6563 0.1519 0.1219   0.6563 0.3792 0.1219   0.6281 0.3792 0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.3188 -0.0656   0.675 0.3188 -0.0656   0.675 0.3369 -0.0656   0.6563 0.3369 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.3278 -0.0938   0.6281 0.3188 -0.0938   0.6563 0.3188 -0.0656   0.6563 0.3369 -0.0656 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.3278 -0.0938   0.6563 0.3188 -0.1219   0.6281 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 -0.1219   0.675 0.1519 -0.0656   0.6563 0.1519 -0.0656   0.6563 0.1519 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 -0.0656   0.675 0.1519 -0.0656   0.675 0.3188 -0.0656   0.6563 0.3188 -0.0656 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 -0.1219   0.6563 0.1519 -0.1219   0.6563 0.3188 -0.1219   0.675 0.3188 -0.1219 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 -0.1219   0.6563 0.1519 -0.0656   0.6281 0.1519 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 -0.0938   0.6281 0.3188 -0.0938   0.6563 0.3188 -0.1219   0.6563 0.1519 -0.1219 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 -0.0938   0.6563 0.1519 -0.0656   0.6563 0.3188 -0.0656   0.6281 0.3188 -0.0938 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.2583 -0.2531   0.675 0.2583 -0.2531   0.675 0.2764 -0.2531   0.6563 0.2764 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.2673 -0.2813   0.6281 0.2583 -0.2813   0.6563 0.2583 -0.2531   0.6563 0.2764 -0.2531 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6281 0.2673 -0.2813   0.6563 0.2583 -0.3094   0.6281 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 -0.3094   0.675 0.1519 -0.2531   0.6563 0.1519 -0.2531   0.6563 0.1519 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6563 0.1519 -0.2531   0.675 0.1519 -0.2531   0.675 0.2583 -0.2531   0.6563 0.2583 -0.2531 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.675 0.1519 -0.3094   0.6563 0.1519 -0.3094   0.6563 0.2583 -0.3094   0.675 0.2583 -0.3094 LAYER agromechmodsaw
+TRI ld_dark_gray 0.6563 0.1519 -0.3094   0.6563 0.1519 -0.2531   0.6281 0.1519 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 -0.2813   0.6281 0.2583 -0.2813   0.6563 0.2583 -0.3094   0.6563 0.1519 -0.3094 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.6281 0.1519 -0.2813   0.6563 0.1519 -0.2531   0.6563 0.2583 -0.2531   0.6281 0.2583 -0.2813 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.5759 0.546   0.375 0.6 0.9375   0.75 0.6 0.9375   0.75 0.5759 0.546 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.5046 0.1611   0.375 0.5759 0.546   0.75 0.5759 0.546   0.75 0.5046 0.1611 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.387 -0.2105   0.375 0.5046 0.1611   0.75 0.5046 0.1611   0.75 0.387 -0.2105 LAYER agromechmodsaw
+QUAD ld_dark_gray 0.375 0.225 -0.5624   0.375 0.387 -0.2105   0.75 0.387 -0.2105   0.75 0.225 -0.5624 LAYER agromechmodsaw
+

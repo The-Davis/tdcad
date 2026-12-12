@@ -1,0 +1,775 @@
+﻿# Imported from LDraw: ChimeraHead.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_color_19 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_color_28 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_color_40 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER chimerahead
+
+# --- Sub-model / Layer: chimerahead (6 joined blocks, 755 detail faces) ---
+BOX ld_dark_gray POS 0.1875 0.375 1.3125 SIZE 1.125 0.15 0.375 LAYER chimerahead
+BOX ld_color_19 POS -0.5625 1.5 0.1875 SIZE 0.375 0.6 1.125 LAYER chimerahead
+BOX ld_color_28 POS -0.1875 1.575 -0.5625 SIZE 1.125 0.45 0.375 LAYER chimerahead
+BOX ld_color_28 POS 0 1.125 -0.5625 SIZE 1.5 0.45 0.375 LAYER chimerahead
+BOX ld_color_28 POS 0.5625 1.575 0 SIZE 0.375 0.45 1.5 LAYER chimerahead
+BOX ld_yellow POS 0 2.325 0 SIZE 0.75 0.15 0.75 LAYER chimerahead
+QUAD ld_dark_gray -0.675 0.825 1.2   -0.075 0.825 1.2   -0.075 0.825 1.425   -0.675 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray -0.675 0.825 1.2   -0.675 0.45 1.2   -0.075 0.45 1.2   -0.075 0.825 1.2 LAYER chimerahead
+QUAD ld_dark_gray -0.675 0.825 1.425   -0.675 0.45 1.425   -0.675 0.45 1.2   -0.675 0.825 1.2 LAYER chimerahead
+QUAD ld_dark_gray -0.075 0.825 1.425   -0.075 0.45 1.425   -0.675 0.45 1.425   -0.675 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray -0.075 0.825 1.2   -0.075 0.45 1.2   -0.075 0.45 1.425   -0.075 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.1625   -0.075 0.45 1.2   -0.675 0.45 1.2   -0.75 0.45 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.75 0.45 1.1625   -0.675 0.45 1.2   -0.675 0.45 1.425   -0.75 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray -0.75 0.45 1.4625   -0.675 0.45 1.425   -0.075 0.45 1.425   0 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.4625   -0.075 0.45 1.425   -0.075 0.45 1.2   0 0.45 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.75 0.9 1.1625   -0.75 0.45 1.1625   -0.75 0.45 1.4625   -0.75 0.9 1.4625 LAYER chimerahead
+QUAD ld_dark_gray -0.75 0.9 1.1625   -0.75 0.9 1.4625   0 0.9 1.4625   0 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.4625   0 0.4875 1.5   -0.75 0.4875 1.5   -0.75 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.4875 1.5   0 0.525 1.4625   -0.75 0.525 1.4625   -0.75 0.4875 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0 0.525 1.4625   0 0.5625 1.5   -0.75 0.5625 1.5   -0.75 0.525 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.5625 1.5   0 0.6 1.4625   -0.75 0.6 1.4625   -0.75 0.5625 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0 0.6 1.4625   0 0.6375 1.5   -0.75 0.6375 1.5   -0.75 0.6 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.6375 1.5   0 0.675 1.4625   -0.75 0.675 1.4625   -0.75 0.6375 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0 0.675 1.4625   0 0.7125 1.5   -0.75 0.7125 1.5   -0.75 0.675 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.7125 1.5   0 0.75 1.4625   -0.75 0.75 1.4625   -0.75 0.7125 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0 0.75 1.4625   0 0.7875 1.5   -0.75 0.7875 1.5   -0.75 0.75 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.7875 1.5   0 0.825 1.4625   -0.75 0.825 1.4625   -0.75 0.7875 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0 0.825 1.4625   0 0.8625 1.5   -0.75 0.8625 1.5   -0.75 0.825 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.8625 1.5   0 0.9 1.4625   -0.75 0.9 1.4625   -0.75 0.8625 1.5 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.45 1.4625   -0.75 0.4875 1.5   -0.75 0.525 1.4625 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.525 1.4625   -0.75 0.5625 1.5   -0.75 0.6 1.4625 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.6 1.4625   -0.75 0.6375 1.5   -0.75 0.675 1.4625 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.675 1.4625   -0.75 0.7125 1.5   -0.75 0.75 1.4625 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.75 1.4625   -0.75 0.7875 1.5   -0.75 0.825 1.4625 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.825 1.4625   -0.75 0.8625 1.5   -0.75 0.9 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.1625   -0.0375 0.45 1.125   -0.0375 0.9 1.125   0 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.0375 0.45 1.125   -0.075 0.45 1.1625   -0.075 0.9 1.1625   -0.0375 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.075 0.45 1.1625   -0.1125 0.45 1.125   -0.1125 0.9 1.125   -0.075 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.1125 0.45 1.125   -0.15 0.45 1.1625   -0.15 0.9 1.1625   -0.1125 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.15 0.45 1.1625   -0.1875 0.45 1.125   -0.1875 0.9 1.125   -0.15 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.1875 0.45 1.125   -0.225 0.45 1.1625   -0.225 0.9 1.1625   -0.1875 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.225 0.45 1.1625   -0.2625 0.45 1.125   -0.2625 0.9 1.125   -0.225 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.2625 0.45 1.125   -0.3 0.45 1.1625   -0.3 0.9 1.1625   -0.2625 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.3 0.45 1.1625   -0.3375 0.45 1.125   -0.3375 0.9 1.125   -0.3 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.3375 0.45 1.125   -0.375 0.45 1.1625   -0.375 0.9 1.1625   -0.3375 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.375 0.45 1.1625   -0.4125 0.45 1.125   -0.4125 0.9 1.125   -0.375 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.4125 0.45 1.125   -0.45 0.45 1.1625   -0.45 0.9 1.1625   -0.4125 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.45 0.45 1.1625   -0.4875 0.45 1.125   -0.4875 0.9 1.125   -0.45 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.4875 0.45 1.125   -0.525 0.45 1.1625   -0.525 0.9 1.1625   -0.4875 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.525 0.45 1.1625   -0.5625 0.45 1.125   -0.5625 0.9 1.125   -0.525 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.5625 0.45 1.125   -0.6 0.45 1.1625   -0.6 0.9 1.1625   -0.5625 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.6 0.45 1.1625   -0.6375 0.45 1.125   -0.6375 0.9 1.125   -0.6 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.6375 0.45 1.125   -0.675 0.45 1.1625   -0.675 0.9 1.1625   -0.6375 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray -0.675 0.45 1.1625   -0.7125 0.45 1.125   -0.7125 0.9 1.125   -0.675 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray -0.7125 0.45 1.125   -0.75 0.45 1.1625   -0.75 0.9 1.1625   -0.7125 0.9 1.125 LAYER chimerahead
+TRI ld_dark_gray -0.75 0.45 1.1625   -0.7125 0.45 1.125   -0.675 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.675 0.45 1.1625   -0.6375 0.45 1.125   -0.6 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.6 0.45 1.1625   -0.5625 0.45 1.125   -0.525 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.525 0.45 1.1625   -0.4875 0.45 1.125   -0.45 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.45 0.45 1.1625   -0.4125 0.45 1.125   -0.375 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.375 0.45 1.1625   -0.3375 0.45 1.125   -0.3 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.3 0.45 1.1625   -0.2625 0.45 1.125   -0.225 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.225 0.45 1.1625   -0.1875 0.45 1.125   -0.15 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.15 0.45 1.1625   -0.1125 0.45 1.125   -0.075 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.075 0.45 1.1625   -0.0375 0.45 1.125   0 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0 0.9 1.1625   -0.0375 0.9 1.125   -0.075 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.075 0.9 1.1625   -0.1125 0.9 1.125   -0.15 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.15 0.9 1.1625   -0.1875 0.9 1.125   -0.225 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.225 0.9 1.1625   -0.2625 0.9 1.125   -0.3 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.3 0.9 1.1625   -0.3375 0.9 1.125   -0.375 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.375 0.9 1.1625   -0.4125 0.9 1.125   -0.45 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.45 0.9 1.1625   -0.4875 0.9 1.125   -0.525 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.525 0.9 1.1625   -0.5625 0.9 1.125   -0.6 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.6 0.9 1.1625   -0.6375 0.9 1.125   -0.675 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray -0.675 0.9 1.1625   -0.7125 0.9 1.125   -0.75 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.075 0.825 1.2   0.675 0.825 1.2   0.675 0.825 1.425   0.075 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray 0.075 0.825 1.2   0.075 0.45 1.2   0.675 0.45 1.2   0.675 0.825 1.2 LAYER chimerahead
+QUAD ld_dark_gray 0.075 0.825 1.425   0.075 0.45 1.425   0.075 0.45 1.2   0.075 0.825 1.2 LAYER chimerahead
+QUAD ld_dark_gray 0.675 0.825 1.425   0.675 0.45 1.425   0.075 0.45 1.425   0.075 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray 0.675 0.825 1.2   0.675 0.45 1.2   0.675 0.45 1.425   0.675 0.825 1.425 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.45 1.1625   0.675 0.45 1.2   0.075 0.45 1.2   0 0.45 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.1625   0.075 0.45 1.2   0.075 0.45 1.425   0 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.45 1.4625   0.075 0.45 1.425   0.675 0.45 1.425   0.75 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.45 1.4625   0.675 0.45 1.425   0.675 0.45 1.2   0.75 0.45 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.45 1.1625   0.75 0.9 1.1625   0.75 0.9 1.4625   0.75 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0 0.9 1.1625   0 0.9 1.4625   0.75 0.9 1.4625   0.75 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.45 1.4625   0.75 0.4875 1.5   0 0.4875 1.5   0 0.45 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.4875 1.5   0.75 0.525 1.4625   0 0.525 1.4625   0 0.4875 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.525 1.4625   0.75 0.5625 1.5   0 0.5625 1.5   0 0.525 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.5625 1.5   0.75 0.6 1.4625   0 0.6 1.4625   0 0.5625 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.6 1.4625   0.75 0.6375 1.5   0 0.6375 1.5   0 0.6 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.6375 1.5   0.75 0.675 1.4625   0 0.675 1.4625   0 0.6375 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.675 1.4625   0.75 0.7125 1.5   0 0.7125 1.5   0 0.675 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.7125 1.5   0.75 0.75 1.4625   0 0.75 1.4625   0 0.7125 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.75 1.4625   0.75 0.7875 1.5   0 0.7875 1.5   0 0.75 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.7875 1.5   0.75 0.825 1.4625   0 0.825 1.4625   0 0.7875 1.5 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.825 1.4625   0.75 0.8625 1.5   0 0.8625 1.5   0 0.825 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.8625 1.5   0.75 0.9 1.4625   0 0.9 1.4625   0 0.8625 1.5 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.525 1.4625   0.75 0.4875 1.5   0.75 0.45 1.4625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.6 1.4625   0.75 0.5625 1.5   0.75 0.525 1.4625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.675 1.4625   0.75 0.6375 1.5   0.75 0.6 1.4625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.75 1.4625   0.75 0.7125 1.5   0.75 0.675 1.4625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.825 1.4625   0.75 0.7875 1.5   0.75 0.75 1.4625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.9 1.4625   0.75 0.8625 1.5   0.75 0.825 1.4625 LAYER chimerahead
+QUAD ld_dark_gray 0.75 0.45 1.1625   0.7125 0.45 1.125   0.7125 0.9 1.125   0.75 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.7125 0.45 1.125   0.675 0.45 1.1625   0.675 0.9 1.1625   0.7125 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.675 0.45 1.1625   0.6375 0.45 1.125   0.6375 0.9 1.125   0.675 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.6375 0.45 1.125   0.6 0.45 1.1625   0.6 0.9 1.1625   0.6375 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.6 0.45 1.1625   0.5625 0.45 1.125   0.5625 0.9 1.125   0.6 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.5625 0.45 1.125   0.525 0.45 1.1625   0.525 0.9 1.1625   0.5625 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.525 0.45 1.1625   0.4875 0.45 1.125   0.4875 0.9 1.125   0.525 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.4875 0.45 1.125   0.45 0.45 1.1625   0.45 0.9 1.1625   0.4875 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.45 0.45 1.1625   0.4125 0.45 1.125   0.4125 0.9 1.125   0.45 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.4125 0.45 1.125   0.375 0.45 1.1625   0.375 0.9 1.1625   0.4125 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.375 0.45 1.1625   0.3375 0.45 1.125   0.3375 0.9 1.125   0.375 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.3375 0.45 1.125   0.3 0.45 1.1625   0.3 0.9 1.1625   0.3375 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.3 0.45 1.1625   0.2625 0.45 1.125   0.2625 0.9 1.125   0.3 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.2625 0.45 1.125   0.225 0.45 1.1625   0.225 0.9 1.1625   0.2625 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.225 0.45 1.1625   0.1875 0.45 1.125   0.1875 0.9 1.125   0.225 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.1875 0.45 1.125   0.15 0.45 1.1625   0.15 0.9 1.1625   0.1875 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.15 0.45 1.1625   0.1125 0.45 1.125   0.1125 0.9 1.125   0.15 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.1125 0.45 1.125   0.075 0.45 1.1625   0.075 0.9 1.1625   0.1125 0.9 1.125 LAYER chimerahead
+QUAD ld_dark_gray 0.075 0.45 1.1625   0.0375 0.45 1.125   0.0375 0.9 1.125   0.075 0.9 1.1625 LAYER chimerahead
+QUAD ld_dark_gray 0.0375 0.45 1.125   0 0.45 1.1625   0 0.9 1.1625   0.0375 0.9 1.125 LAYER chimerahead
+TRI ld_dark_gray 0 0.45 1.1625   0.0375 0.45 1.125   0.075 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.075 0.45 1.1625   0.1125 0.45 1.125   0.15 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.15 0.45 1.1625   0.1875 0.45 1.125   0.225 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.225 0.45 1.1625   0.2625 0.45 1.125   0.3 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.3 0.45 1.1625   0.3375 0.45 1.125   0.375 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.375 0.45 1.1625   0.4125 0.45 1.125   0.45 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.45 0.45 1.1625   0.4875 0.45 1.125   0.525 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.525 0.45 1.1625   0.5625 0.45 1.125   0.6 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.6 0.45 1.1625   0.6375 0.45 1.125   0.675 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.675 0.45 1.1625   0.7125 0.45 1.125   0.75 0.45 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.75 0.9 1.1625   0.7125 0.9 1.125   0.675 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.675 0.9 1.1625   0.6375 0.9 1.125   0.6 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.6 0.9 1.1625   0.5625 0.9 1.125   0.525 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.525 0.9 1.1625   0.4875 0.9 1.125   0.45 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.45 0.9 1.1625   0.4125 0.9 1.125   0.375 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.375 0.9 1.1625   0.3375 0.9 1.125   0.3 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.3 0.9 1.1625   0.2625 0.9 1.125   0.225 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.225 0.9 1.1625   0.1875 0.9 1.125   0.15 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.15 0.9 1.1625   0.1125 0.9 1.125   0.075 0.9 1.1625 LAYER chimerahead
+TRI ld_dark_gray 0.075 0.9 1.1625   0.0375 0.9 1.125   0 0.9 1.1625 LAYER chimerahead
+QUAD ld_color_40 0.5625 0.9 0.825   0.5625 0.975 0.825   0.5625 0.975 0.75   0.5625 0.9 0.75 LAYER chimerahead
+QUAD ld_color_40 0.675 0.9 0.825   0.675 0.975 0.825   0.5625 0.975 0.825   0.5625 0.9 0.825 LAYER chimerahead
+QUAD ld_color_40 0.675 0.9 1.3125   0.675 0.975 1.3125   0.675 0.975 0.825   0.675 0.9 0.825 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 1.425   -0.5625 0.975 1.425   0.5625 0.975 1.425   0.5625 0.9 1.425 LAYER chimerahead
+QUAD ld_color_40 -0.675 0.9 0.825   -0.675 0.975 0.825   -0.675 0.975 1.3125   -0.675 0.9 1.3125 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 0.825   -0.5625 0.975 0.825   -0.675 0.975 0.825   -0.675 0.9 0.825 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 0.75   -0.5625 0.975 0.75   -0.5625 0.975 0.825   -0.5625 0.9 0.825 LAYER chimerahead
+QUAD ld_color_40 -0.45 0.9 0.9375   -0.45 0.975 0.9375   -0.375 0.975 0.9375   -0.375 0.9 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.45 0.9 1.2   -0.45 0.975 1.2   -0.45 0.975 0.9375   -0.45 0.9 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.45 0.9 1.2   0.45 0.975 1.2   -0.45 0.975 1.2   -0.45 0.9 1.2 LAYER chimerahead
+QUAD ld_color_40 0.45 0.9 0.9375   0.45 0.975 0.9375   0.45 0.975 1.2   0.45 0.9 1.2 LAYER chimerahead
+QUAD ld_color_40 0.375 0.9 0.9375   0.375 0.975 0.9375   0.45 0.975 0.9375   0.45 0.9 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.5625 0.975 0.75   0.5482 0.975 0.8218   0.5482 1.05 0.8218   0.5625 1.05 0.75 LAYER chimerahead
+QUAD ld_color_40 0.5482 0.975 0.8218   0.5076 0.975 0.8826   0.5076 1.05 0.8826   0.5482 1.05 0.8218 LAYER chimerahead
+QUAD ld_color_40 0.5076 0.975 0.8826   0.4468 0.975 0.9232   0.4468 1.05 0.9232   0.5076 1.05 0.8826 LAYER chimerahead
+QUAD ld_color_40 0.4468 0.975 0.9232   0.375 0.975 0.9375   0.375 1.05 0.9375   0.4468 1.05 0.9232 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.975 0.75   -0.5625 1.05 0.75   -0.5482 1.05 0.8218   -0.5482 0.975 0.8218 LAYER chimerahead
+QUAD ld_color_40 -0.5482 0.975 0.8218   -0.5482 1.05 0.8218   -0.5076 1.05 0.8826   -0.5076 0.975 0.8826 LAYER chimerahead
+QUAD ld_color_40 -0.5076 0.975 0.8826   -0.5076 1.05 0.8826   -0.4468 1.05 0.9232   -0.4468 0.975 0.9232 LAYER chimerahead
+QUAD ld_color_40 -0.4468 0.975 0.9232   -0.4468 1.05 0.9232   -0.375 1.05 0.9375   -0.375 0.975 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.75 0.9 1.3125   0.75 1.05 1.3125   0.7357 1.05 1.3843   0.7357 0.9 1.3843 LAYER chimerahead
+QUAD ld_color_40 0.7357 0.9 1.3843   0.7357 1.05 1.3843   0.6951 1.05 1.4451   0.6951 0.9 1.4451 LAYER chimerahead
+QUAD ld_color_40 0.6951 0.9 1.4451   0.6951 1.05 1.4451   0.6343 1.05 1.4857   0.6343 0.9 1.4857 LAYER chimerahead
+QUAD ld_color_40 0.6343 0.9 1.4857   0.6343 1.05 1.4857   0.5625 1.05 1.5   0.5625 0.9 1.5 LAYER chimerahead
+QUAD ld_color_40 -0.75 0.9 1.3125   -0.7357 0.9 1.3843   -0.7357 1.05 1.3843   -0.75 1.05 1.3125 LAYER chimerahead
+QUAD ld_color_40 -0.7357 0.9 1.3843   -0.6951 0.9 1.4451   -0.6951 1.05 1.4451   -0.7357 1.05 1.3843 LAYER chimerahead
+QUAD ld_color_40 -0.6951 0.9 1.4451   -0.6343 0.9 1.4857   -0.6343 1.05 1.4857   -0.6951 1.05 1.4451 LAYER chimerahead
+QUAD ld_color_40 -0.6343 0.9 1.4857   -0.5625 0.9 1.5   -0.5625 1.05 1.5   -0.6343 1.05 1.4857 LAYER chimerahead
+QUAD ld_color_40 0.675 0.9 1.3125   0.6664 0.9 1.3556   0.6664 0.975 1.3556   0.675 0.975 1.3125 LAYER chimerahead
+QUAD ld_color_40 0.6664 0.9 1.3556   0.642 0.9 1.392   0.642 0.975 1.392   0.6664 0.975 1.3556 LAYER chimerahead
+QUAD ld_color_40 0.642 0.9 1.392   0.6056 0.9 1.4164   0.6056 0.975 1.4164   0.642 0.975 1.392 LAYER chimerahead
+QUAD ld_color_40 0.6056 0.9 1.4164   0.5625 0.9 1.425   0.5625 0.975 1.425   0.6056 0.975 1.4164 LAYER chimerahead
+QUAD ld_color_40 -0.675 0.9 1.3125   -0.675 0.975 1.3125   -0.6664 0.975 1.3556   -0.6664 0.9 1.3556 LAYER chimerahead
+QUAD ld_color_40 -0.6664 0.9 1.3556   -0.6664 0.975 1.3556   -0.642 0.975 1.392   -0.642 0.9 1.392 LAYER chimerahead
+QUAD ld_color_40 -0.642 0.9 1.392   -0.642 0.975 1.392   -0.6056 0.975 1.4164   -0.6056 0.9 1.4164 LAYER chimerahead
+QUAD ld_color_40 -0.6056 0.9 1.4164   -0.6056 0.975 1.4164   -0.5625 0.975 1.425   -0.5625 0.9 1.425 LAYER chimerahead
+QUAD ld_color_40 0.75 0.9 0.75   0.5625 0.9 0.75   0.5625 1.05 0.75   0.75 1.05 0.75 LAYER chimerahead
+QUAD ld_color_40 0.375 0.9 0.9375   0.375 0.9 1.125   0.375 1.05 1.125   0.375 1.05 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.375 0.9 1.125   -0.375 0.9 1.125   -0.375 1.05 1.125   0.375 1.05 1.125 LAYER chimerahead
+QUAD ld_color_40 -0.375 0.9 1.125   -0.375 0.9 0.9375   -0.375 1.05 0.9375   -0.375 1.05 1.125 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 0.75   -0.75 0.9 0.75   -0.75 1.05 0.75   -0.5625 1.05 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.75 0.9 0.75   -0.75 0.9 1.3125   -0.75 1.05 1.3125   -0.75 1.05 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 1.5   0.5625 0.9 1.5   0.5625 1.05 1.5   -0.5625 1.05 1.5 LAYER chimerahead
+QUAD ld_color_40 0.75 0.9 1.3125   0.75 0.9 0.75   0.75 1.05 0.75   0.75 1.05 1.3125 LAYER chimerahead
+QUAD ld_color_40 0.675 1.05 1.3125   0.6664 1.05 1.3556   0.6664 1.725 1.0181   0.675 1.725 0.975 LAYER chimerahead
+QUAD ld_color_40 0.6664 1.05 1.3556   0.642 1.05 1.392   0.642 1.725 1.0545   0.6664 1.725 1.0181 LAYER chimerahead
+QUAD ld_color_40 0.642 1.05 1.392   0.6056 1.05 1.4164   0.6056 1.725 1.0789   0.642 1.725 1.0545 LAYER chimerahead
+QUAD ld_color_40 0.6056 1.05 1.4164   0.5625 1.05 1.425   0.5625 1.725 1.0875   0.6056 1.725 1.0789 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.05 1.3125   -0.675 1.725 0.975   -0.6664 1.725 1.0181   -0.6664 1.05 1.3556 LAYER chimerahead
+QUAD ld_color_40 -0.6664 1.05 1.3556   -0.6664 1.725 1.0181   -0.642 1.725 1.0545   -0.642 1.05 1.392 LAYER chimerahead
+QUAD ld_color_40 -0.642 1.05 1.392   -0.642 1.725 1.0545   -0.6056 1.725 1.0789   -0.6056 1.05 1.4164 LAYER chimerahead
+QUAD ld_color_40 -0.6056 1.05 1.4164   -0.6056 1.725 1.0789   -0.5625 1.725 1.0875   -0.5625 1.05 1.425 LAYER chimerahead
+QUAD ld_color_40 0.75 1.05 1.3125   0.75 1.8 0.9375   0.7357 1.8 1.0093   0.7357 1.05 1.3843 LAYER chimerahead
+QUAD ld_color_40 0.7357 1.05 1.3843   0.7357 1.8 1.0093   0.6951 1.8 1.0701   0.6951 1.05 1.4451 LAYER chimerahead
+QUAD ld_color_40 0.6951 1.05 1.4451   0.6951 1.8 1.0701   0.6343 1.8 1.1107   0.6343 1.05 1.4857 LAYER chimerahead
+QUAD ld_color_40 0.6343 1.05 1.4857   0.6343 1.8 1.1107   0.5625 1.8 1.125   0.5625 1.05 1.5 LAYER chimerahead
+QUAD ld_color_40 -0.75 1.05 1.3125   -0.7357 1.05 1.3843   -0.7357 1.8 1.0093   -0.75 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.7357 1.05 1.3843   -0.6951 1.05 1.4451   -0.6951 1.8 1.0701   -0.7357 1.8 1.0093 LAYER chimerahead
+QUAD ld_color_40 -0.6951 1.05 1.4451   -0.6343 1.05 1.4857   -0.6343 1.8 1.1107   -0.6951 1.8 1.0701 LAYER chimerahead
+QUAD ld_color_40 -0.6343 1.05 1.4857   -0.5625 1.05 1.5   -0.5625 1.8 1.125   -0.6343 1.8 1.1107 LAYER chimerahead
+QUAD ld_color_40 0.75 1.05 0.75   0.675 1.05 0.75   0.675 1.725 0.75   0.75 1.8 0.75 LAYER chimerahead
+QUAD ld_color_40 0.675 1.05 0.75   0.675 1.05 1.3125   0.675 1.725 0.975   0.675 1.725 0.75 LAYER chimerahead
+QUAD ld_color_40 0.5625 1.05 1.425   -0.5625 1.05 1.425   -0.5625 1.725 1.0875   0.5625 1.725 1.0875 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.05 1.3125   -0.675 1.05 0.75   -0.675 1.725 0.75   -0.675 1.725 0.975 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.05 0.75   -0.75 1.05 0.75   -0.75 1.8 0.75   -0.675 1.725 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.75 1.05 0.75   -0.75 1.05 1.3125   -0.75 1.8 0.9375   -0.75 1.8 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.5625 1.05 1.5   0.5625 1.05 1.5   0.5625 1.8 1.125   -0.5625 1.8 1.125 LAYER chimerahead
+QUAD ld_color_40 0.75 1.05 1.3125   0.75 1.05 0.75   0.75 1.8 0.75   0.75 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.375 1.725 0.9375   0.375 1.8 0.9375   0.3893 1.8 0.8657   0.3893 1.725 0.8657 LAYER chimerahead
+QUAD ld_color_40 0.3893 1.725 0.8657   0.3893 1.8 0.8657   0.4299 1.8 0.8049   0.4299 1.725 0.8049 LAYER chimerahead
+QUAD ld_color_40 0.4299 1.725 0.8049   0.4299 1.8 0.8049   0.4907 1.8 0.7643   0.4907 1.725 0.7643 LAYER chimerahead
+QUAD ld_color_40 0.4907 1.725 0.7643   0.4907 1.8 0.7643   0.5625 1.8 0.75   0.5625 1.725 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.375 1.725 0.9375   -0.3893 1.725 0.8657   -0.3893 1.8 0.8657   -0.375 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.3893 1.725 0.8657   -0.4299 1.725 0.8049   -0.4299 1.8 0.8049   -0.3893 1.8 0.8657 LAYER chimerahead
+QUAD ld_color_40 -0.4299 1.725 0.8049   -0.4907 1.725 0.7643   -0.4907 1.8 0.7643   -0.4299 1.8 0.8049 LAYER chimerahead
+QUAD ld_color_40 -0.4907 1.725 0.7643   -0.5625 1.725 0.75   -0.5625 1.8 0.75   -0.4907 1.8 0.7643 LAYER chimerahead
+QUAD ld_color_40 0.675 1.725 0.75   0.5625 1.725 0.75   0.5625 1.8 0.75   0.75 1.8 0.75 LAYER chimerahead
+QUAD ld_color_40 0.375 1.725 0.9375   0.375 1.725 1.0875   0.375 1.8 1.05   0.375 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.75 1.8 0.75   -0.5625 1.8 0.75   -0.5625 1.725 0.75   -0.675 1.725 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.375 1.8 0.9375   -0.375 1.8 1.05   -0.375 1.725 1.0875   -0.375 1.725 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.375 1.725 1.0875   -0.375 1.8 1.05   0.375 1.8 1.05   0.375 1.725 1.0875 LAYER chimerahead
+QUAD ld_color_40 -0.675 0.9 1.3125   -0.6664 0.9 1.3556   -0.7358 0.9 1.3843   -0.75 0.9 1.3125 LAYER chimerahead
+QUAD ld_color_40 -0.6664 0.9 1.3556   -0.642 0.9 1.392   -0.6951 0.9 1.4451   -0.7358 0.9 1.3843 LAYER chimerahead
+QUAD ld_color_40 -0.642 0.9 1.392   -0.6056 0.9 1.4164   -0.6343 0.9 1.4858   -0.6951 0.9 1.4451 LAYER chimerahead
+QUAD ld_color_40 -0.6056 0.9 1.4164   -0.5625 0.9 1.425   -0.5625 0.9 1.5   -0.6343 0.9 1.4858 LAYER chimerahead
+QUAD ld_color_40 0.5625 0.9 1.425   0.6056 0.9 1.4164   0.6343 0.9 1.4858   0.5625 0.9 1.5 LAYER chimerahead
+QUAD ld_color_40 0.6056 0.9 1.4164   0.642 0.9 1.392   0.6951 0.9 1.4451   0.6343 0.9 1.4858 LAYER chimerahead
+QUAD ld_color_40 0.642 0.9 1.392   0.6664 0.9 1.3556   0.7358 0.9 1.3843   0.6951 0.9 1.4451 LAYER chimerahead
+QUAD ld_color_40 0.6664 0.9 1.3556   0.675 0.9 1.3125   0.75 0.9 1.3125   0.7358 0.9 1.3843 LAYER chimerahead
+QUAD ld_color_40 0.75 0.9 0.75   0.675 0.9 0.825   0.5625 0.9 0.825   0.5625 0.9 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 0.75   -0.5625 0.9 0.825   -0.675 0.9 0.825   -0.75 0.9 0.75 LAYER chimerahead
+QUAD ld_color_40 0.75 0.9 1.3125   0.675 0.9 1.3125   0.675 0.9 0.825   0.75 0.9 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.75 0.9 0.75   -0.675 0.9 0.825   -0.675 0.9 1.3125   -0.75 0.9 1.3125 LAYER chimerahead
+QUAD ld_color_40 -0.5625 0.9 1.5   -0.5625 0.9 1.425   0.5625 0.9 1.425   0.5625 0.9 1.5 LAYER chimerahead
+QUAD ld_color_40 0.375 0.9 0.9375   0.45 0.9 0.9375   0.45 0.9 1.2   0.375 0.9 1.125 LAYER chimerahead
+QUAD ld_color_40 -0.375 0.9 1.125   -0.45 0.9 1.2   -0.45 0.9 0.9375   -0.375 0.9 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.375 0.9 1.125   0.45 0.9 1.2   -0.45 0.9 1.2   -0.375 0.9 1.125 LAYER chimerahead
+TRI ld_color_40 0.5482 0.975 0.8218   0.5625 0.975 0.75   0.5625 0.975 0.9375 LAYER chimerahead
+TRI ld_color_40 0.5076 0.975 0.8826   0.5482 0.975 0.8218   0.5625 0.975 0.9375 LAYER chimerahead
+TRI ld_color_40 0.4468 0.975 0.9232   0.5076 0.975 0.8826   0.5625 0.975 0.9375 LAYER chimerahead
+TRI ld_color_40 0.375 0.975 0.9375   0.4468 0.975 0.9232   0.5625 0.975 0.9375 LAYER chimerahead
+TRI ld_color_40 -0.5482 0.975 0.8218   -0.5625 0.975 0.9375   -0.5625 0.975 0.75 LAYER chimerahead
+TRI ld_color_40 -0.5076 0.975 0.8826   -0.5625 0.975 0.9375   -0.5482 0.975 0.8218 LAYER chimerahead
+TRI ld_color_40 -0.4468 0.975 0.9232   -0.5625 0.975 0.9375   -0.5076 0.975 0.8826 LAYER chimerahead
+TRI ld_color_40 -0.375 0.975 0.9375   -0.5625 0.975 0.9375   -0.4468 0.975 0.9232 LAYER chimerahead
+TRI ld_color_40 0.5625 0.975 1.3125   0.675 0.975 1.3125   0.6664 0.975 1.3556 LAYER chimerahead
+TRI ld_color_40 0.5625 0.975 1.3125   0.6664 0.975 1.3556   0.642 0.975 1.392 LAYER chimerahead
+TRI ld_color_40 0.5625 0.975 1.3125   0.642 0.975 1.392   0.6056 0.975 1.4164 LAYER chimerahead
+TRI ld_color_40 0.5625 0.975 1.3125   0.6056 0.975 1.4164   0.5625 0.975 1.425 LAYER chimerahead
+TRI ld_color_40 -0.5625 0.975 1.3125   -0.6664 0.975 1.3556   -0.675 0.975 1.3125 LAYER chimerahead
+TRI ld_color_40 -0.5625 0.975 1.3125   -0.642 0.975 1.392   -0.6664 0.975 1.3556 LAYER chimerahead
+TRI ld_color_40 -0.5625 0.975 1.3125   -0.6056 0.975 1.4164   -0.642 0.975 1.392 LAYER chimerahead
+TRI ld_color_40 -0.5625 0.975 1.3125   -0.5625 0.975 1.425   -0.6056 0.975 1.4164 LAYER chimerahead
+QUAD ld_color_40 0.675 0.975 0.9375   0.5625 0.975 0.9375   0.5625 0.975 0.825   0.675 0.975 0.825 LAYER chimerahead
+QUAD ld_color_40 -0.675 0.975 0.825   -0.5625 0.975 0.825   -0.5625 0.975 0.9375   -0.675 0.975 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.675 0.975 1.2   0.45 0.975 1.2   0.45 0.975 0.9375   0.675 0.975 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.675 0.975 0.9375   -0.45 0.975 0.9375   -0.45 0.975 1.2   -0.675 0.975 1.2 LAYER chimerahead
+QUAD ld_color_40 0.675 0.975 1.3125   -0.675 0.975 1.3125   -0.675 0.975 1.2   0.675 0.975 1.2 LAYER chimerahead
+QUAD ld_color_40 0.5625 0.975 1.425   -0.5625 0.975 1.425   -0.5625 0.975 1.3125   0.5625 0.975 1.3125 LAYER chimerahead
+TRI ld_color_40 0.5482 1.05 0.8218   0.5625 1.05 0.9375   0.5625 1.05 0.75 LAYER chimerahead
+TRI ld_color_40 0.5076 1.05 0.8826   0.5625 1.05 0.9375   0.5482 1.05 0.8218 LAYER chimerahead
+TRI ld_color_40 0.4468 1.05 0.9232   0.5625 1.05 0.9375   0.5076 1.05 0.8826 LAYER chimerahead
+TRI ld_color_40 0.375 1.05 0.9375   0.5625 1.05 0.9375   0.4468 1.05 0.9232 LAYER chimerahead
+TRI ld_color_40 -0.5482 1.05 0.8218   -0.5625 1.05 0.75   -0.5625 1.05 0.9375 LAYER chimerahead
+TRI ld_color_40 -0.5076 1.05 0.8826   -0.5482 1.05 0.8218   -0.5625 1.05 0.9375 LAYER chimerahead
+TRI ld_color_40 -0.4468 1.05 0.9232   -0.5076 1.05 0.8826   -0.5625 1.05 0.9375 LAYER chimerahead
+TRI ld_color_40 -0.375 1.05 0.9375   -0.4468 1.05 0.9232   -0.5625 1.05 0.9375 LAYER chimerahead
+TRI ld_color_40 0.5625 1.05 1.3125   0.6664 1.05 1.3556   0.675 1.05 1.3125 LAYER chimerahead
+TRI ld_color_40 0.5625 1.05 1.3125   0.642 1.05 1.392   0.6664 1.05 1.3556 LAYER chimerahead
+TRI ld_color_40 0.5625 1.05 1.3125   0.6056 1.05 1.4164   0.642 1.05 1.392 LAYER chimerahead
+TRI ld_color_40 0.5625 1.05 1.3125   0.5625 1.05 1.425   0.6056 1.05 1.4164 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.05 1.3125   -0.675 1.05 1.3125   -0.6664 1.05 1.3556 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.05 1.3125   -0.6664 1.05 1.3556   -0.642 1.05 1.392 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.05 1.3125   -0.642 1.05 1.392   -0.6056 1.05 1.4164 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.05 1.3125   -0.6056 1.05 1.4164   -0.5625 1.05 1.425 LAYER chimerahead
+QUAD ld_color_40 0.675 1.05 0.75   0.5625 1.05 0.75   0.5625 1.05 0.9375   0.675 1.05 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.05 0.9375   -0.5625 1.05 0.9375   -0.5625 1.05 0.75   -0.675 1.05 0.75 LAYER chimerahead
+QUAD ld_color_40 0.675 1.05 0.9375   0.375 1.05 0.9375   0.375 1.05 1.125   0.675 1.05 1.125 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.05 1.125   -0.375 1.05 1.125   -0.375 1.05 0.9375   -0.675 1.05 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.675 1.05 1.125   -0.675 1.05 1.125   -0.675 1.05 1.3125   0.675 1.05 1.3125 LAYER chimerahead
+QUAD ld_color_40 0.5625 1.05 1.3125   -0.5625 1.05 1.3125   -0.5625 1.05 1.425   0.5625 1.05 1.425 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.9375   0.375 1.725 0.9375   0.3893 1.725 0.8657 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.9375   0.3893 1.725 0.8657   0.4299 1.725 0.8049 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.9375   0.4299 1.725 0.8049   0.4907 1.725 0.7643 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.9375   0.4907 1.725 0.7643   0.5625 1.725 0.75 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.9375   -0.3893 1.725 0.8657   -0.375 1.725 0.9375 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.9375   -0.4299 1.725 0.8049   -0.3893 1.725 0.8657 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.9375   -0.4907 1.725 0.7643   -0.4299 1.725 0.8049 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.9375   -0.5625 1.725 0.75   -0.4907 1.725 0.7643 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.975   0.675 1.725 0.975   0.6664 1.725 1.0181 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.975   0.6664 1.725 1.0181   0.642 1.725 1.0545 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.975   0.642 1.725 1.0545   0.6056 1.725 1.0789 LAYER chimerahead
+TRI ld_color_40 0.5625 1.725 0.975   0.6056 1.725 1.0789   0.5625 1.725 1.0875 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.975   -0.6664 1.725 1.0181   -0.675 1.725 0.975 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.975   -0.642 1.725 1.0545   -0.6664 1.725 1.0181 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.975   -0.6056 1.725 1.0789   -0.642 1.725 1.0545 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.725 0.975   -0.5625 1.725 1.0875   -0.6056 1.725 1.0789 LAYER chimerahead
+QUAD ld_color_40 0.675 1.725 0.9375   0.5625 1.725 0.9375   0.5625 1.725 0.75   0.675 1.725 0.75 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.725 0.75   -0.5625 1.725 0.75   -0.5625 1.725 0.9375   -0.675 1.725 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.675 1.725 0.975   0.375 1.725 0.975   0.375 1.725 0.9375   0.675 1.725 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.675 1.725 0.9375   -0.375 1.725 0.9375   -0.375 1.725 0.975   -0.675 1.725 0.975 LAYER chimerahead
+QUAD ld_color_40 0.5625 1.725 1.0875   0.375 1.725 1.0875   0.375 1.725 0.975   0.5625 1.725 0.975 LAYER chimerahead
+QUAD ld_color_40 -0.5625 1.725 0.975   -0.375 1.725 0.975   -0.375 1.725 1.0875   -0.5625 1.725 1.0875 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.3893 1.8 0.8657   0.375 1.8 0.9375 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.4299 1.8 0.8049   0.3893 1.8 0.8657 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.4907 1.8 0.7643   0.4299 1.8 0.8049 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.5625 1.8 0.75   0.4907 1.8 0.7643 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.375 1.8 0.9375   -0.3893 1.8 0.8657 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.3893 1.8 0.8657   -0.4299 1.8 0.8049 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.4299 1.8 0.8049   -0.4907 1.8 0.7643 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.4907 1.8 0.7643   -0.5625 1.8 0.75 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.7357 1.8 1.0093   0.75 1.8 0.9375 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.6951 1.8 1.0701   0.7357 1.8 1.0093 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.6343 1.8 1.1107   0.6951 1.8 1.0701 LAYER chimerahead
+TRI ld_color_40 0.5625 1.8 0.9375   0.5625 1.8 1.125   0.6343 1.8 1.1107 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.75 1.8 0.9375   -0.7357 1.8 1.0093 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.7357 1.8 1.0093   -0.6951 1.8 1.0701 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.6951 1.8 1.0701   -0.6343 1.8 1.1107 LAYER chimerahead
+TRI ld_color_40 -0.5625 1.8 0.9375   -0.6343 1.8 1.1107   -0.5625 1.8 1.125 LAYER chimerahead
+QUAD ld_color_40 0.75 1.8 0.75   0.5625 1.8 0.75   0.5625 1.8 0.9375   0.75 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 -0.75 1.8 0.9375   -0.5625 1.8 0.9375   -0.5625 1.8 0.75   -0.75 1.8 0.75 LAYER chimerahead
+QUAD ld_color_40 0.5625 1.8 0.9375   0.375 1.8 0.9375   0.375 1.8 1.125   0.5625 1.8 1.125 LAYER chimerahead
+QUAD ld_color_40 -0.5625 1.8 1.125   -0.375 1.8 1.125   -0.375 1.8 0.9375   -0.5625 1.8 0.9375 LAYER chimerahead
+QUAD ld_color_40 0.375 1.8 1.05   -0.375 1.8 1.05   -0.375 1.8 1.125   0.375 1.8 1.125 LAYER chimerahead
+TRI ld_color_28 0.0431 2.123 0.4789   0.0431 2.1188 0.4789   0 2.1188 0.4875 LAYER chimerahead
+QUAD ld_color_28 0.0431 2.123 0.4789   0.0795 2.1352 0.4545   0.0795 2.1188 0.4545   0.0431 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 0.0795 2.1352 0.4545   0.1039 2.1535 0.4181   0.1039 2.1188 0.4181   0.0795 2.1188 0.4545 LAYER chimerahead
+QUAD ld_color_28 0.1039 2.1535 0.4181   0.1125 2.175 0.375   0.1125 2.1188 0.375   0.1039 2.1188 0.4181 LAYER chimerahead
+TRI ld_color_28 -0.0431 2.123 0.4789   0 2.1188 0.4875   -0.0431 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.0431 2.123 0.4789   -0.0431 2.1188 0.4789   -0.0795 2.1188 0.4545   -0.0795 2.1352 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.0795 2.1352 0.4545   -0.0795 2.1188 0.4545   -0.1039 2.1188 0.4181   -0.1039 2.1535 0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.1039 2.1535 0.4181   -0.1039 2.1188 0.4181   -0.1125 2.1188 0.375   -0.1125 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 0.1039 2.1 0.3319   0.1125 2.1 0.375   0.1125 2.175 0.375   0.1039 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 0.0795 2.1 0.2955   0.1039 2.1 0.3319   0.1039 2.175 0.3319   0.0795 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 0.0431 2.1 0.2711   0.0795 2.1 0.2955   0.0795 2.175 0.2955   0.0431 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 0 2.1 0.2625   0.0431 2.1 0.2711   0.0431 2.175 0.2711   0 2.175 0.2625 LAYER chimerahead
+QUAD ld_color_28 -0.0431 2.1 0.2711   0 2.1 0.2625   0 2.175 0.2625   -0.0431 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 -0.0795 2.1 0.2955   -0.0431 2.1 0.2711   -0.0431 2.175 0.2711   -0.0795 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.1039 2.1 0.3319   -0.0795 2.1 0.2955   -0.0795 2.175 0.2955   -0.1039 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.1125 2.1 0.375   -0.1039 2.1 0.3319   -0.1039 2.175 0.3319   -0.1125 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 0.1039 2.1 0.4181   0.1039 2.1188 0.4181   0.1125 2.1188 0.375   0.1125 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 0.0795 2.1 0.4545   0.0795 2.1188 0.4545   0.1039 2.1188 0.4181   0.1039 2.1 0.4181 LAYER chimerahead
+QUAD ld_color_28 0.0431 2.1 0.4789   0.0431 2.1188 0.4789   0.0795 2.1188 0.4545   0.0795 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 0 2.1 0.4875   0 2.1188 0.4875   0.0431 2.1188 0.4789   0.0431 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.0431 2.1 0.4789   -0.0431 2.1188 0.4789   0 2.1188 0.4875   0 2.1 0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.0795 2.1 0.4545   -0.0795 2.1188 0.4545   -0.0431 2.1188 0.4789   -0.0431 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.1039 2.1 0.4181   -0.1039 2.1188 0.4181   -0.0795 2.1188 0.4545   -0.0795 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.1125 2.1 0.375   -0.1125 2.1188 0.375   -0.1039 2.1188 0.4181   -0.1039 2.1 0.4181 LAYER chimerahead
+TRI ld_color_28 0.0574 2.1057 0.5136   0 2.1 0.525   0.0574 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 0.0574 2.1057 0.5136   0.0574 2.1 0.5136   0.1061 2.1 0.4811   0.1061 2.122 0.4811 LAYER chimerahead
+QUAD ld_color_28 0.1061 2.122 0.4811   0.1061 2.1 0.4811   0.1386 2.1 0.4324   0.1386 2.1463 0.4324 LAYER chimerahead
+QUAD ld_color_28 0.1386 2.1463 0.4324   0.1386 2.1 0.4324   0.15 2.1 0.375   0.15 2.175 0.375 LAYER chimerahead
+TRI ld_color_28 -0.0574 2.1057 0.5136   -0.0574 2.1 0.5136   0 2.1 0.525 LAYER chimerahead
+QUAD ld_color_28 -0.0574 2.1057 0.5136   -0.1061 2.122 0.4811   -0.1061 2.1 0.4811   -0.0574 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.1061 2.122 0.4811   -0.1386 2.1463 0.4324   -0.1386 2.1 0.4324   -0.1061 2.1 0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.1386 2.1463 0.4324   -0.15 2.175 0.375   -0.15 2.1 0.375   -0.1386 2.1 0.4324 LAYER chimerahead
+QUAD ld_color_28 0.1386 2.1 0.3176   0.1386 2.175 0.3176   0.15 2.175 0.375   0.15 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 0.1061 2.1 0.2689   0.1061 2.175 0.2689   0.1386 2.175 0.3176   0.1386 2.1 0.3176 LAYER chimerahead
+QUAD ld_color_28 0.0574 2.1 0.2364   0.0574 2.175 0.2364   0.1061 2.175 0.2689   0.1061 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 0 2.1 0.225   0 2.175 0.225   0.0574 2.175 0.2364   0.0574 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.0574 2.1 0.2364   -0.0574 2.175 0.2364   0 2.175 0.225   0 2.1 0.225 LAYER chimerahead
+QUAD ld_color_28 -0.1061 2.1 0.2689   -0.1061 2.175 0.2689   -0.0574 2.175 0.2364   -0.0574 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.1386 2.1 0.3176   -0.1386 2.175 0.3176   -0.1061 2.175 0.2689   -0.1061 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 -0.15 2.1 0.375   -0.15 2.175 0.375   -0.1386 2.175 0.3176   -0.1386 2.1 0.3176 LAYER chimerahead
+TRI ld_color_28 0.4181 2.123 0.4789   0.4181 2.1188 0.4789   0.375 2.1188 0.4875 LAYER chimerahead
+QUAD ld_color_28 0.4181 2.123 0.4789   0.4545 2.1352 0.4545   0.4545 2.1188 0.4545   0.4181 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 0.4545 2.1352 0.4545   0.4789 2.1535 0.4181   0.4789 2.1188 0.4181   0.4545 2.1188 0.4545 LAYER chimerahead
+QUAD ld_color_28 0.4789 2.1535 0.4181   0.4875 2.175 0.375   0.4875 2.1188 0.375   0.4789 2.1188 0.4181 LAYER chimerahead
+TRI ld_color_28 0.3319 2.123 0.4789   0.375 2.1188 0.4875   0.3319 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 0.3319 2.123 0.4789   0.3319 2.1188 0.4789   0.2955 2.1188 0.4545   0.2955 2.1352 0.4545 LAYER chimerahead
+QUAD ld_color_28 0.2955 2.1352 0.4545   0.2955 2.1188 0.4545   0.2711 2.1188 0.4181   0.2711 2.1535 0.4181 LAYER chimerahead
+QUAD ld_color_28 0.2711 2.1535 0.4181   0.2711 2.1188 0.4181   0.2625 2.1188 0.375   0.2625 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 0.4789 2.1 0.3319   0.4875 2.1 0.375   0.4875 2.175 0.375   0.4789 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 0.4545 2.1 0.2955   0.4789 2.1 0.3319   0.4789 2.175 0.3319   0.4545 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 0.4181 2.1 0.2711   0.4545 2.1 0.2955   0.4545 2.175 0.2955   0.4181 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 0.375 2.1 0.2625   0.4181 2.1 0.2711   0.4181 2.175 0.2711   0.375 2.175 0.2625 LAYER chimerahead
+QUAD ld_color_28 0.3319 2.1 0.2711   0.375 2.1 0.2625   0.375 2.175 0.2625   0.3319 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 0.2955 2.1 0.2955   0.3319 2.1 0.2711   0.3319 2.175 0.2711   0.2955 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 0.2711 2.1 0.3319   0.2955 2.1 0.2955   0.2955 2.175 0.2955   0.2711 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 0.2625 2.1 0.375   0.2711 2.1 0.3319   0.2711 2.175 0.3319   0.2625 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 0.4789 2.1 0.4181   0.4789 2.1188 0.4181   0.4875 2.1188 0.375   0.4875 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 0.4545 2.1 0.4545   0.4545 2.1188 0.4545   0.4789 2.1188 0.4181   0.4789 2.1 0.4181 LAYER chimerahead
+QUAD ld_color_28 0.4181 2.1 0.4789   0.4181 2.1188 0.4789   0.4545 2.1188 0.4545   0.4545 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 0.375 2.1 0.4875   0.375 2.1188 0.4875   0.4181 2.1188 0.4789   0.4181 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 0.3319 2.1 0.4789   0.3319 2.1188 0.4789   0.375 2.1188 0.4875   0.375 2.1 0.4875 LAYER chimerahead
+QUAD ld_color_28 0.2955 2.1 0.4545   0.2955 2.1188 0.4545   0.3319 2.1188 0.4789   0.3319 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 0.2711 2.1 0.4181   0.2711 2.1188 0.4181   0.2955 2.1188 0.4545   0.2955 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 0.2625 2.1 0.375   0.2625 2.1188 0.375   0.2711 2.1188 0.4181   0.2711 2.1 0.4181 LAYER chimerahead
+TRI ld_color_28 0.4324 2.1057 0.5136   0.375 2.1 0.525   0.4324 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 0.4324 2.1057 0.5136   0.4324 2.1 0.5136   0.4811 2.1 0.4811   0.4811 2.122 0.4811 LAYER chimerahead
+QUAD ld_color_28 0.4811 2.122 0.4811   0.4811 2.1 0.4811   0.5136 2.1 0.4324   0.5136 2.1463 0.4324 LAYER chimerahead
+QUAD ld_color_28 0.5136 2.1463 0.4324   0.5136 2.1 0.4324   0.525 2.1 0.375   0.525 2.175 0.375 LAYER chimerahead
+TRI ld_color_28 0.3176 2.1057 0.5136   0.3176 2.1 0.5136   0.375 2.1 0.525 LAYER chimerahead
+QUAD ld_color_28 0.3176 2.1057 0.5136   0.2689 2.122 0.4811   0.2689 2.1 0.4811   0.3176 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 0.2689 2.122 0.4811   0.2364 2.1463 0.4324   0.2364 2.1 0.4324   0.2689 2.1 0.4811 LAYER chimerahead
+QUAD ld_color_28 0.2364 2.1463 0.4324   0.225 2.175 0.375   0.225 2.1 0.375   0.2364 2.1 0.4324 LAYER chimerahead
+QUAD ld_color_28 0.5136 2.1 0.3176   0.5136 2.175 0.3176   0.525 2.175 0.375   0.525 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 0.4811 2.1 0.2689   0.4811 2.175 0.2689   0.5136 2.175 0.3176   0.5136 2.1 0.3176 LAYER chimerahead
+QUAD ld_color_28 0.4324 2.1 0.2364   0.4324 2.175 0.2364   0.4811 2.175 0.2689   0.4811 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 0.375 2.1 0.225   0.375 2.175 0.225   0.4324 2.175 0.2364   0.4324 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 0.3176 2.1 0.2364   0.3176 2.175 0.2364   0.375 2.175 0.225   0.375 2.1 0.225 LAYER chimerahead
+QUAD ld_color_28 0.2689 2.1 0.2689   0.2689 2.175 0.2689   0.3176 2.175 0.2364   0.3176 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 0.2364 2.1 0.3176   0.2364 2.175 0.3176   0.2689 2.175 0.2689   0.2689 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 0.225 2.1 0.375   0.225 2.175 0.375   0.2364 2.175 0.3176   0.2364 2.1 0.3176 LAYER chimerahead
+TRI ld_color_28 -0.3319 2.123 0.4789   -0.3319 2.1188 0.4789   -0.375 2.1188 0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.3319 2.123 0.4789   -0.2955 2.1352 0.4545   -0.2955 2.1188 0.4545   -0.3319 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.2955 2.1352 0.4545   -0.2711 2.1535 0.4181   -0.2711 2.1188 0.4181   -0.2955 2.1188 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.2711 2.1535 0.4181   -0.2625 2.175 0.375   -0.2625 2.1188 0.375   -0.2711 2.1188 0.4181 LAYER chimerahead
+TRI ld_color_28 -0.4181 2.123 0.4789   -0.375 2.1188 0.4875   -0.4181 2.1188 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.4181 2.123 0.4789   -0.4181 2.1188 0.4789   -0.4545 2.1188 0.4545   -0.4545 2.1352 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.4545 2.1352 0.4545   -0.4545 2.1188 0.4545   -0.4789 2.1188 0.4181   -0.4789 2.1535 0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.4789 2.1535 0.4181   -0.4789 2.1188 0.4181   -0.4875 2.1188 0.375   -0.4875 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.2711 2.1 0.3319   -0.2625 2.1 0.375   -0.2625 2.175 0.375   -0.2711 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.2955 2.1 0.2955   -0.2711 2.1 0.3319   -0.2711 2.175 0.3319   -0.2955 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.3319 2.1 0.2711   -0.2955 2.1 0.2955   -0.2955 2.175 0.2955   -0.3319 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 -0.375 2.1 0.2625   -0.3319 2.1 0.2711   -0.3319 2.175 0.2711   -0.375 2.175 0.2625 LAYER chimerahead
+QUAD ld_color_28 -0.4181 2.1 0.2711   -0.375 2.1 0.2625   -0.375 2.175 0.2625   -0.4181 2.175 0.2711 LAYER chimerahead
+QUAD ld_color_28 -0.4545 2.1 0.2955   -0.4181 2.1 0.2711   -0.4181 2.175 0.2711   -0.4545 2.175 0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.4789 2.1 0.3319   -0.4545 2.1 0.2955   -0.4545 2.175 0.2955   -0.4789 2.175 0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.4875 2.1 0.375   -0.4789 2.1 0.3319   -0.4789 2.175 0.3319   -0.4875 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.2711 2.1 0.4181   -0.2711 2.1188 0.4181   -0.2625 2.1188 0.375   -0.2625 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.2955 2.1 0.4545   -0.2955 2.1188 0.4545   -0.2711 2.1188 0.4181   -0.2711 2.1 0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.3319 2.1 0.4789   -0.3319 2.1188 0.4789   -0.2955 2.1188 0.4545   -0.2955 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.375 2.1 0.4875   -0.375 2.1188 0.4875   -0.3319 2.1188 0.4789   -0.3319 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.4181 2.1 0.4789   -0.4181 2.1188 0.4789   -0.375 2.1188 0.4875   -0.375 2.1 0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.4545 2.1 0.4545   -0.4545 2.1188 0.4545   -0.4181 2.1188 0.4789   -0.4181 2.1 0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.4789 2.1 0.4181   -0.4789 2.1188 0.4181   -0.4545 2.1188 0.4545   -0.4545 2.1 0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.4875 2.1 0.375   -0.4875 2.1188 0.375   -0.4789 2.1188 0.4181   -0.4789 2.1 0.4181 LAYER chimerahead
+TRI ld_color_28 -0.3176 2.1057 0.5136   -0.375 2.1 0.525   -0.3176 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.3176 2.1057 0.5136   -0.3176 2.1 0.5136   -0.2689 2.1 0.4811   -0.2689 2.122 0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.2689 2.122 0.4811   -0.2689 2.1 0.4811   -0.2364 2.1 0.4324   -0.2364 2.1463 0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.2364 2.1463 0.4324   -0.2364 2.1 0.4324   -0.225 2.1 0.375   -0.225 2.175 0.375 LAYER chimerahead
+TRI ld_color_28 -0.4324 2.1057 0.5136   -0.4324 2.1 0.5136   -0.375 2.1 0.525 LAYER chimerahead
+QUAD ld_color_28 -0.4324 2.1057 0.5136   -0.4811 2.122 0.4811   -0.4811 2.1 0.4811   -0.4324 2.1 0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.4811 2.122 0.4811   -0.5136 2.1463 0.4324   -0.5136 2.1 0.4324   -0.4811 2.1 0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.5136 2.1463 0.4324   -0.525 2.175 0.375   -0.525 2.1 0.375   -0.5136 2.1 0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.2364 2.1 0.3176   -0.2364 2.175 0.3176   -0.225 2.175 0.375   -0.225 2.1 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.2689 2.1 0.2689   -0.2689 2.175 0.2689   -0.2364 2.175 0.3176   -0.2364 2.1 0.3176 LAYER chimerahead
+QUAD ld_color_28 -0.3176 2.1 0.2364   -0.3176 2.175 0.2364   -0.2689 2.175 0.2689   -0.2689 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 -0.375 2.1 0.225   -0.375 2.175 0.225   -0.3176 2.175 0.2364   -0.3176 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.4324 2.1 0.2364   -0.4324 2.175 0.2364   -0.375 2.175 0.225   -0.375 2.1 0.225 LAYER chimerahead
+QUAD ld_color_28 -0.4811 2.1 0.2689   -0.4811 2.175 0.2689   -0.4324 2.175 0.2364   -0.4324 2.1 0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.5136 2.1 0.3176   -0.5136 2.175 0.3176   -0.4811 2.175 0.2689   -0.4811 2.1 0.2689 LAYER chimerahead
+QUAD ld_color_28 -0.525 2.1 0.375   -0.525 2.175 0.375   -0.5136 2.175 0.3176   -0.5136 2.1 0.3176 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 0   0.675 1.8 0.075   -0.675 1.8 0.075   -0.75 1.8 0 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 0   -0.675 1.8 0.075   -0.675 1.8 1.05   -0.75 1.8 1.125 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 1.125   -0.675 1.8 1.05   0.675 1.8 1.05   0.75 1.8 1.125 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 1.125   0.675 1.8 1.05   0.675 1.8 0.075   0.75 1.8 0 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 0   0.75 2.25 0   0.75 1.875 1.125   0.75 1.8 1.125 LAYER chimerahead
+TRI ld_color_28 0.75 2.25 0   0.75 2.25 0.375   0.75 1.875 1.125 LAYER chimerahead
+QUAD ld_color_28 0.675 1.875 1.05   0.675 1.875 0.975   0.675 1.8 0.075   0.675 1.8 1.05 LAYER chimerahead
+QUAD ld_color_28 0.675 1.875 0.975   0.675 2.175 0.375   0.675 2.175 0.075   0.675 1.8 0.075 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.8 0.075   -0.675 1.875 0.975   -0.675 1.875 1.05   -0.675 1.8 1.05 LAYER chimerahead
+QUAD ld_color_28 -0.675 2.175 0.075   -0.675 2.175 0.375   -0.675 1.875 0.975   -0.675 1.8 0.075 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.875 1.125   -0.75 2.25 0   -0.75 1.8 0   -0.75 1.8 1.125 LAYER chimerahead
+TRI ld_color_28 -0.75 1.875 1.125   -0.75 2.25 0.375   -0.75 2.25 0 LAYER chimerahead
+QUAD ld_color_28 0.675 2.175 0.075   0.675 2.175 0.375   -0.675 2.175 0.375   -0.675 2.175 0.075 LAYER chimerahead
+QUAD ld_color_28 0.675 2.175 0.075   -0.675 2.175 0.075   -0.675 1.8 0.075   0.675 1.8 0.075 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.875 0.975   0.675 1.875 0.975   0.675 1.875 1.05   -0.675 1.875 1.05 LAYER chimerahead
+QUAD ld_color_28 0.675 2.175 0.375   0.675 1.875 0.975   -0.675 1.875 0.975   -0.675 2.175 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.8 1.05   -0.675 1.875 1.05   0.675 1.875 1.05   0.675 1.8 1.05 LAYER chimerahead
+QUAD ld_color_28 0.75 2.25 0   -0.75 2.25 0   -0.75 2.25 0.375   0.75 2.25 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 1.125   0.75 1.8 1.125   0.75 1.875 1.125   -0.75 1.875 1.125 LAYER chimerahead
+QUAD ld_color_28 0.5625 1.875 1.125   0.75 1.875 1.125   0.75 2.25 0.375   0.675 2.25 0.375 LAYER chimerahead
+QUAD ld_color_28 0.1875 1.875 1.125   0.5625 1.875 1.125   0.45 2.25 0.375   0.3 2.25 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.1875 1.875 1.125   0.1875 1.875 1.125   0.075 2.25 0.375   -0.075 2.25 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.5625 1.875 1.125   -0.1875 1.875 1.125   -0.3 2.25 0.375   -0.45 2.25 0.375 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.875 1.125   -0.5625 1.875 1.125   -0.675 2.25 0.375   -0.75 2.25 0.375 LAYER chimerahead
+TRI ld_yellow 0.45 2.25 0.375   0.5625 1.875 1.125   0.675 2.25 0.375 LAYER chimerahead
+TRI ld_yellow 0.075 2.25 0.375   0.1875 1.875 1.125   0.3 2.25 0.375 LAYER chimerahead
+TRI ld_yellow -0.3 2.25 0.375   -0.1875 1.875 1.125   -0.075 2.25 0.375 LAYER chimerahead
+TRI ld_yellow -0.675 2.25 0.375   -0.5625 1.875 1.125   -0.45 2.25 0.375 LAYER chimerahead
+TRI ld_color_28 -0.4181 2.0711 -0.4789   -0.4181 2.0625 -0.4789   -0.375 2.0625 -0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.4181 2.0711 -0.4789   -0.4545 2.0955 -0.4545   -0.4545 2.0625 -0.4545   -0.4181 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.4545 2.0955 -0.4545   -0.4789 2.1319 -0.4181   -0.4789 2.0625 -0.4181   -0.4545 2.0625 -0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.4789 2.1319 -0.4181   -0.4875 2.175 -0.375   -0.4875 2.0625 -0.375   -0.4789 2.0625 -0.4181 LAYER chimerahead
+TRI ld_color_28 -0.3319 2.0711 -0.4789   -0.375 2.0625 -0.4875   -0.3319 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.3319 2.0711 -0.4789   -0.3319 2.0625 -0.4789   -0.2955 2.0625 -0.4545   -0.2955 2.0955 -0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.2955 2.0955 -0.4545   -0.2955 2.0625 -0.4545   -0.2711 2.0625 -0.4181   -0.2711 2.1319 -0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.2711 2.1319 -0.4181   -0.2711 2.0625 -0.4181   -0.2625 2.0625 -0.375   -0.2625 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.4789 1.875 -0.3319   -0.4875 1.875 -0.375   -0.4875 2.175 -0.375   -0.4789 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.4545 1.875 -0.2955   -0.4789 1.875 -0.3319   -0.4789 2.175 -0.3319   -0.4545 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.4181 1.875 -0.2711   -0.4545 1.875 -0.2955   -0.4545 2.175 -0.2955   -0.4181 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 -0.375 1.875 -0.2625   -0.4181 1.875 -0.2711   -0.4181 2.175 -0.2711   -0.375 2.175 -0.2625 LAYER chimerahead
+QUAD ld_color_28 -0.3319 1.875 -0.2711   -0.375 1.875 -0.2625   -0.375 2.175 -0.2625   -0.3319 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 -0.2955 1.875 -0.2955   -0.3319 1.875 -0.2711   -0.3319 2.175 -0.2711   -0.2955 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.2711 1.875 -0.3319   -0.2955 1.875 -0.2955   -0.2955 2.175 -0.2955   -0.2711 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.2625 1.875 -0.375   -0.2711 1.875 -0.3319   -0.2711 2.175 -0.3319   -0.2625 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.4789 1.875 -0.4181   -0.4789 2.0625 -0.4181   -0.4875 2.0625 -0.375   -0.4875 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.4545 1.875 -0.4545   -0.4545 2.0625 -0.4545   -0.4789 2.0625 -0.4181   -0.4789 1.875 -0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.4181 1.875 -0.4789   -0.4181 2.0625 -0.4789   -0.4545 2.0625 -0.4545   -0.4545 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.375 1.875 -0.4875   -0.375 2.0625 -0.4875   -0.4181 2.0625 -0.4789   -0.4181 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.3319 1.875 -0.4789   -0.3319 2.0625 -0.4789   -0.375 2.0625 -0.4875   -0.375 1.875 -0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.2955 1.875 -0.4545   -0.2955 2.0625 -0.4545   -0.3319 2.0625 -0.4789   -0.3319 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.2711 1.875 -0.4181   -0.2711 2.0625 -0.4181   -0.2955 2.0625 -0.4545   -0.2955 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.2625 1.875 -0.375   -0.2625 2.0625 -0.375   -0.2711 2.0625 -0.4181   -0.2711 1.875 -0.4181 LAYER chimerahead
+TRI ld_color_28 -0.4324 2.0364 -0.5136   -0.375 2.025 -0.525   -0.4324 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.4324 2.0364 -0.5136   -0.4324 2.025 -0.5136   -0.4811 2.025 -0.4811   -0.4811 2.0689 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.4811 2.0689 -0.4811   -0.4811 2.025 -0.4811   -0.5136 2.025 -0.4324   -0.5136 2.1176 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.5136 2.1176 -0.4324   -0.5136 2.025 -0.4324   -0.525 2.025 -0.375   -0.525 2.175 -0.375 LAYER chimerahead
+TRI ld_color_28 -0.3176 2.0364 -0.5136   -0.3176 2.025 -0.5136   -0.375 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 -0.3176 2.0364 -0.5136   -0.2689 2.0689 -0.4811   -0.2689 2.025 -0.4811   -0.3176 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.2689 2.0689 -0.4811   -0.2364 2.1176 -0.4324   -0.2364 2.025 -0.4324   -0.2689 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.2364 2.1176 -0.4324   -0.225 2.175 -0.375   -0.225 2.025 -0.375   -0.2364 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.5136 1.875 -0.3176   -0.5136 2.175 -0.3176   -0.525 2.175 -0.375   -0.525 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.4811 1.875 -0.2689   -0.4811 2.175 -0.2689   -0.5136 2.175 -0.3176   -0.5136 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 -0.4324 1.875 -0.2364   -0.4324 2.175 -0.2364   -0.4811 2.175 -0.2689   -0.4811 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 -0.375 1.875 -0.225   -0.375 2.175 -0.225   -0.4324 2.175 -0.2364   -0.4324 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.3176 1.875 -0.2364   -0.3176 2.175 -0.2364   -0.375 2.175 -0.225   -0.375 1.875 -0.225 LAYER chimerahead
+QUAD ld_color_28 -0.2689 1.875 -0.2689   -0.2689 2.175 -0.2689   -0.3176 2.175 -0.2364   -0.3176 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 -0.2364 1.875 -0.3176   -0.2364 2.175 -0.3176   -0.2689 2.175 -0.2689   -0.2689 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 -0.225 1.875 -0.375   -0.225 2.175 -0.375   -0.2364 2.175 -0.3176   -0.2364 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 -0.5136 1.875 -0.4324   -0.525 1.875 -0.375   -0.525 2.025 -0.375   -0.5136 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.4811 1.875 -0.4811   -0.5136 1.875 -0.4324   -0.5136 2.025 -0.4324   -0.4811 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.4324 1.875 -0.5136   -0.4811 1.875 -0.4811   -0.4811 2.025 -0.4811   -0.4324 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.375 1.875 -0.525   -0.4324 1.875 -0.5136   -0.4324 2.025 -0.5136   -0.375 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 -0.3176 1.875 -0.5136   -0.375 1.875 -0.525   -0.375 2.025 -0.525   -0.3176 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.2689 1.875 -0.4811   -0.3176 1.875 -0.5136   -0.3176 2.025 -0.5136   -0.2689 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.2364 1.875 -0.4324   -0.2689 1.875 -0.4811   -0.2689 2.025 -0.4811   -0.2364 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.225 1.875 -0.375   -0.2364 1.875 -0.4324   -0.2364 2.025 -0.4324   -0.225 2.025 -0.375 LAYER chimerahead
+TRI ld_color_28 0.3319 2.0711 -0.4789   0.3319 2.0625 -0.4789   0.375 2.0625 -0.4875 LAYER chimerahead
+QUAD ld_color_28 0.3319 2.0711 -0.4789   0.2955 2.0955 -0.4545   0.2955 2.0625 -0.4545   0.3319 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.2955 2.0955 -0.4545   0.2711 2.1319 -0.4181   0.2711 2.0625 -0.4181   0.2955 2.0625 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.2711 2.1319 -0.4181   0.2625 2.175 -0.375   0.2625 2.0625 -0.375   0.2711 2.0625 -0.4181 LAYER chimerahead
+TRI ld_color_28 0.4181 2.0711 -0.4789   0.375 2.0625 -0.4875   0.4181 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.4181 2.0711 -0.4789   0.4181 2.0625 -0.4789   0.4545 2.0625 -0.4545   0.4545 2.0955 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.4545 2.0955 -0.4545   0.4545 2.0625 -0.4545   0.4789 2.0625 -0.4181   0.4789 2.1319 -0.4181 LAYER chimerahead
+QUAD ld_color_28 0.4789 2.1319 -0.4181   0.4789 2.0625 -0.4181   0.4875 2.0625 -0.375   0.4875 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 0.2711 1.875 -0.3319   0.2625 1.875 -0.375   0.2625 2.175 -0.375   0.2711 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 0.2955 1.875 -0.2955   0.2711 1.875 -0.3319   0.2711 2.175 -0.3319   0.2955 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 0.3319 1.875 -0.2711   0.2955 1.875 -0.2955   0.2955 2.175 -0.2955   0.3319 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 0.375 1.875 -0.2625   0.3319 1.875 -0.2711   0.3319 2.175 -0.2711   0.375 2.175 -0.2625 LAYER chimerahead
+QUAD ld_color_28 0.4181 1.875 -0.2711   0.375 1.875 -0.2625   0.375 2.175 -0.2625   0.4181 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 0.4545 1.875 -0.2955   0.4181 1.875 -0.2711   0.4181 2.175 -0.2711   0.4545 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 0.4789 1.875 -0.3319   0.4545 1.875 -0.2955   0.4545 2.175 -0.2955   0.4789 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 0.4875 1.875 -0.375   0.4789 1.875 -0.3319   0.4789 2.175 -0.3319   0.4875 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 0.2711 1.875 -0.4181   0.2711 2.0625 -0.4181   0.2625 2.0625 -0.375   0.2625 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 0.2955 1.875 -0.4545   0.2955 2.0625 -0.4545   0.2711 2.0625 -0.4181   0.2711 1.875 -0.4181 LAYER chimerahead
+QUAD ld_color_28 0.3319 1.875 -0.4789   0.3319 2.0625 -0.4789   0.2955 2.0625 -0.4545   0.2955 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.375 1.875 -0.4875   0.375 2.0625 -0.4875   0.3319 2.0625 -0.4789   0.3319 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.4181 1.875 -0.4789   0.4181 2.0625 -0.4789   0.375 2.0625 -0.4875   0.375 1.875 -0.4875 LAYER chimerahead
+QUAD ld_color_28 0.4545 1.875 -0.4545   0.4545 2.0625 -0.4545   0.4181 2.0625 -0.4789   0.4181 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.4789 1.875 -0.4181   0.4789 2.0625 -0.4181   0.4545 2.0625 -0.4545   0.4545 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.4875 1.875 -0.375   0.4875 2.0625 -0.375   0.4789 2.0625 -0.4181   0.4789 1.875 -0.4181 LAYER chimerahead
+TRI ld_color_28 0.3176 2.0364 -0.5136   0.375 2.025 -0.525   0.3176 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.3176 2.0364 -0.5136   0.3176 2.025 -0.5136   0.2689 2.025 -0.4811   0.2689 2.0689 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.2689 2.0689 -0.4811   0.2689 2.025 -0.4811   0.2364 2.025 -0.4324   0.2364 2.1176 -0.4324 LAYER chimerahead
+QUAD ld_color_28 0.2364 2.1176 -0.4324   0.2364 2.025 -0.4324   0.225 2.025 -0.375   0.225 2.175 -0.375 LAYER chimerahead
+TRI ld_color_28 0.4324 2.0364 -0.5136   0.4324 2.025 -0.5136   0.375 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 0.4324 2.0364 -0.5136   0.4811 2.0689 -0.4811   0.4811 2.025 -0.4811   0.4324 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.4811 2.0689 -0.4811   0.5136 2.1176 -0.4324   0.5136 2.025 -0.4324   0.4811 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.5136 2.1176 -0.4324   0.525 2.175 -0.375   0.525 2.025 -0.375   0.5136 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 0.2364 1.875 -0.3176   0.2364 2.175 -0.3176   0.225 2.175 -0.375   0.225 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 0.2689 1.875 -0.2689   0.2689 2.175 -0.2689   0.2364 2.175 -0.3176   0.2364 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 0.3176 1.875 -0.2364   0.3176 2.175 -0.2364   0.2689 2.175 -0.2689   0.2689 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 0.375 1.875 -0.225   0.375 2.175 -0.225   0.3176 2.175 -0.2364   0.3176 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 0.4324 1.875 -0.2364   0.4324 2.175 -0.2364   0.375 2.175 -0.225   0.375 1.875 -0.225 LAYER chimerahead
+QUAD ld_color_28 0.4811 1.875 -0.2689   0.4811 2.175 -0.2689   0.4324 2.175 -0.2364   0.4324 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 0.5136 1.875 -0.3176   0.5136 2.175 -0.3176   0.4811 2.175 -0.2689   0.4811 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 0.525 1.875 -0.375   0.525 2.175 -0.375   0.5136 2.175 -0.3176   0.5136 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 0.2364 1.875 -0.4324   0.225 1.875 -0.375   0.225 2.025 -0.375   0.2364 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 0.2689 1.875 -0.4811   0.2364 1.875 -0.4324   0.2364 2.025 -0.4324   0.2689 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.3176 1.875 -0.5136   0.2689 1.875 -0.4811   0.2689 2.025 -0.4811   0.3176 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.375 1.875 -0.525   0.3176 1.875 -0.5136   0.3176 2.025 -0.5136   0.375 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 0.4324 1.875 -0.5136   0.375 1.875 -0.525   0.375 2.025 -0.525   0.4324 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.4811 1.875 -0.4811   0.4324 1.875 -0.5136   0.4324 2.025 -0.5136   0.4811 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.5136 1.875 -0.4324   0.4811 1.875 -0.4811   0.4811 2.025 -0.4811   0.5136 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 0.525 1.875 -0.375   0.5136 1.875 -0.4324   0.5136 2.025 -0.4324   0.525 2.025 -0.375 LAYER chimerahead
+TRI ld_color_28 -0.0431 2.0711 -0.4789   -0.0431 2.0625 -0.4789   0 2.0625 -0.4875 LAYER chimerahead
+QUAD ld_color_28 -0.0431 2.0711 -0.4789   -0.0795 2.0955 -0.4545   -0.0795 2.0625 -0.4545   -0.0431 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 -0.0795 2.0955 -0.4545   -0.1039 2.1319 -0.4181   -0.1039 2.0625 -0.4181   -0.0795 2.0625 -0.4545 LAYER chimerahead
+QUAD ld_color_28 -0.1039 2.1319 -0.4181   -0.1125 2.175 -0.375   -0.1125 2.0625 -0.375   -0.1039 2.0625 -0.4181 LAYER chimerahead
+TRI ld_color_28 0.0431 2.0711 -0.4789   0 2.0625 -0.4875   0.0431 2.0625 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.0431 2.0711 -0.4789   0.0431 2.0625 -0.4789   0.0795 2.0625 -0.4545   0.0795 2.0955 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.0795 2.0955 -0.4545   0.0795 2.0625 -0.4545   0.1039 2.0625 -0.4181   0.1039 2.1319 -0.4181 LAYER chimerahead
+QUAD ld_color_28 0.1039 2.1319 -0.4181   0.1039 2.0625 -0.4181   0.1125 2.0625 -0.375   0.1125 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.1039 1.875 -0.3319   -0.1125 1.875 -0.375   -0.1125 2.175 -0.375   -0.1039 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 -0.0795 1.875 -0.2955   -0.1039 1.875 -0.3319   -0.1039 2.175 -0.3319   -0.0795 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 -0.0431 1.875 -0.2711   -0.0795 1.875 -0.2955   -0.0795 2.175 -0.2955   -0.0431 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 0 1.875 -0.2625   -0.0431 1.875 -0.2711   -0.0431 2.175 -0.2711   0 2.175 -0.2625 LAYER chimerahead
+QUAD ld_color_28 0.0431 1.875 -0.2711   0 1.875 -0.2625   0 2.175 -0.2625   0.0431 2.175 -0.2711 LAYER chimerahead
+QUAD ld_color_28 0.0795 1.875 -0.2955   0.0431 1.875 -0.2711   0.0431 2.175 -0.2711   0.0795 2.175 -0.2955 LAYER chimerahead
+QUAD ld_color_28 0.1039 1.875 -0.3319   0.0795 1.875 -0.2955   0.0795 2.175 -0.2955   0.1039 2.175 -0.3319 LAYER chimerahead
+QUAD ld_color_28 0.1125 1.875 -0.375   0.1039 1.875 -0.3319   0.1039 2.175 -0.3319   0.1125 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.1039 1.875 -0.4181   -0.1039 2.0625 -0.4181   -0.1125 2.0625 -0.375   -0.1125 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.0795 1.875 -0.4545   -0.0795 2.0625 -0.4545   -0.1039 2.0625 -0.4181   -0.1039 1.875 -0.4181 LAYER chimerahead
+QUAD ld_color_28 -0.0431 1.875 -0.4789   -0.0431 2.0625 -0.4789   -0.0795 2.0625 -0.4545   -0.0795 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0 1.875 -0.4875   0 2.0625 -0.4875   -0.0431 2.0625 -0.4789   -0.0431 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.0431 1.875 -0.4789   0.0431 2.0625 -0.4789   0 2.0625 -0.4875   0 1.875 -0.4875 LAYER chimerahead
+QUAD ld_color_28 0.0795 1.875 -0.4545   0.0795 2.0625 -0.4545   0.0431 2.0625 -0.4789   0.0431 1.875 -0.4789 LAYER chimerahead
+QUAD ld_color_28 0.1039 1.875 -0.4181   0.1039 2.0625 -0.4181   0.0795 2.0625 -0.4545   0.0795 1.875 -0.4545 LAYER chimerahead
+QUAD ld_color_28 0.1125 1.875 -0.375   0.1125 2.0625 -0.375   0.1039 2.0625 -0.4181   0.1039 1.875 -0.4181 LAYER chimerahead
+TRI ld_color_28 -0.0574 2.0364 -0.5136   0 2.025 -0.525   -0.0574 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 -0.0574 2.0364 -0.5136   -0.0574 2.025 -0.5136   -0.1061 2.025 -0.4811   -0.1061 2.0689 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.1061 2.0689 -0.4811   -0.1061 2.025 -0.4811   -0.1386 2.025 -0.4324   -0.1386 2.1176 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.1386 2.1176 -0.4324   -0.1386 2.025 -0.4324   -0.15 2.025 -0.375   -0.15 2.175 -0.375 LAYER chimerahead
+TRI ld_color_28 0.0574 2.0364 -0.5136   0.0574 2.025 -0.5136   0 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 0.0574 2.0364 -0.5136   0.1061 2.0689 -0.4811   0.1061 2.025 -0.4811   0.0574 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.1061 2.0689 -0.4811   0.1386 2.1176 -0.4324   0.1386 2.025 -0.4324   0.1061 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.1386 2.1176 -0.4324   0.15 2.175 -0.375   0.15 2.025 -0.375   0.1386 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.1386 1.875 -0.3176   -0.1386 2.175 -0.3176   -0.15 2.175 -0.375   -0.15 1.875 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.1061 1.875 -0.2689   -0.1061 2.175 -0.2689   -0.1386 2.175 -0.3176   -0.1386 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 -0.0574 1.875 -0.2364   -0.0574 2.175 -0.2364   -0.1061 2.175 -0.2689   -0.1061 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 0 1.875 -0.225   0 2.175 -0.225   -0.0574 2.175 -0.2364   -0.0574 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 0.0574 1.875 -0.2364   0.0574 2.175 -0.2364   0 2.175 -0.225   0 1.875 -0.225 LAYER chimerahead
+QUAD ld_color_28 0.1061 1.875 -0.2689   0.1061 2.175 -0.2689   0.0574 2.175 -0.2364   0.0574 1.875 -0.2364 LAYER chimerahead
+QUAD ld_color_28 0.1386 1.875 -0.3176   0.1386 2.175 -0.3176   0.1061 2.175 -0.2689   0.1061 1.875 -0.2689 LAYER chimerahead
+QUAD ld_color_28 0.15 1.875 -0.375   0.15 2.175 -0.375   0.1386 2.175 -0.3176   0.1386 1.875 -0.3176 LAYER chimerahead
+QUAD ld_color_28 -0.1386 1.875 -0.4324   -0.15 1.875 -0.375   -0.15 2.025 -0.375   -0.1386 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 -0.1061 1.875 -0.4811   -0.1386 1.875 -0.4324   -0.1386 2.025 -0.4324   -0.1061 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 -0.0574 1.875 -0.5136   -0.1061 1.875 -0.4811   -0.1061 2.025 -0.4811   -0.0574 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0 1.875 -0.525   -0.0574 1.875 -0.5136   -0.0574 2.025 -0.5136   0 2.025 -0.525 LAYER chimerahead
+QUAD ld_color_28 0.0574 1.875 -0.5136   0 1.875 -0.525   0 2.025 -0.525   0.0574 2.025 -0.5136 LAYER chimerahead
+QUAD ld_color_28 0.1061 1.875 -0.4811   0.0574 1.875 -0.5136   0.0574 2.025 -0.5136   0.1061 2.025 -0.4811 LAYER chimerahead
+QUAD ld_color_28 0.1386 1.875 -0.4324   0.1061 1.875 -0.4811   0.1061 2.025 -0.4811   0.1386 2.025 -0.4324 LAYER chimerahead
+QUAD ld_color_28 0.15 1.875 -0.375   0.1386 1.875 -0.4324   0.1386 2.025 -0.4324   0.15 2.025 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 0   -0.675 1.8 -0.075   0.675 1.8 -0.075   0.75 1.8 0 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 0   0.675 1.8 -0.075   0.675 1.8 -0.675   0.75 1.8 -0.75 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 -0.75   0.675 1.8 -0.675   -0.675 1.8 -0.675   -0.75 1.8 -0.75 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 -0.75   -0.675 1.8 -0.675   -0.675 1.8 -0.075   -0.75 1.8 0 LAYER chimerahead
+QUAD ld_color_28 -0.675 2.175 -0.075   -0.675 2.175 -0.375   0.675 2.175 -0.375   0.675 2.175 -0.075 LAYER chimerahead
+QUAD ld_color_28 -0.75 2.25 0   0.75 2.25 0   0.75 2.25 -0.375   -0.75 2.25 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.8 -0.075   -0.675 2.175 -0.075   0.675 2.175 -0.075   0.675 1.8 -0.075 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.8 -0.675   0.675 1.8 -0.675   0.675 1.875 -0.675   -0.675 1.875 -0.675 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 -0.75   -0.75 1.875 -0.75   0.75 1.875 -0.75   0.75 1.8 -0.75 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.8 0   -0.75 2.25 0   -0.75 1.875 -0.75   -0.75 1.8 -0.75 LAYER chimerahead
+TRI ld_color_28 -0.75 2.25 0   -0.75 2.25 -0.375   -0.75 1.875 -0.75 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.8 -0.075   -0.675 1.8 -0.675   -0.675 1.875 -0.675   -0.675 2.175 -0.075 LAYER chimerahead
+TRI ld_color_28 -0.675 2.175 -0.075   -0.675 1.875 -0.675   -0.675 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 0.675 1.8 -0.075   0.675 2.175 -0.075   0.675 1.875 -0.675   0.675 1.8 -0.675 LAYER chimerahead
+TRI ld_color_28 0.675 2.175 -0.075   0.675 2.175 -0.375   0.675 1.875 -0.675 LAYER chimerahead
+QUAD ld_color_28 0.75 1.8 0   0.75 1.8 -0.75   0.75 1.875 -0.75   0.75 2.25 0 LAYER chimerahead
+TRI ld_color_28 0.75 2.25 0   0.75 1.875 -0.75   0.75 2.25 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.675 1.875 -0.675   0.675 1.875 -0.675   0.675 2.175 -0.375   -0.675 2.175 -0.375 LAYER chimerahead
+QUAD ld_color_28 -0.75 1.875 -0.75   -0.75 2.25 -0.375   0.75 2.25 -0.375   0.75 1.875 -0.75 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5438 2.25 0.0563   -0.5452 2.25 0.0634 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5452 2.25 0.0634   -0.5492 2.25 0.0695 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5492 2.25 0.0695   -0.5553 2.25 0.0736 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5553 2.25 0.0736   -0.5625 2.25 0.075 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5625 2.25 0.075   -0.5697 2.25 0.0736 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5697 2.25 0.0736   -0.5758 2.25 0.0695 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5758 2.25 0.0695   -0.5798 2.25 0.0634 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 0.0563   -0.5798 2.25 0.0634   -0.5813 2.25 0.0562 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5452 2.25 -0.0634   -0.5438 2.25 -0.0562 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5492 2.25 -0.0695   -0.5452 2.25 -0.0634 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5553 2.25 -0.0736   -0.5492 2.25 -0.0695 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5625 2.25 -0.075   -0.5553 2.25 -0.0736 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5697 2.25 -0.0736   -0.5625 2.25 -0.075 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5758 2.25 -0.0695   -0.5697 2.25 -0.0736 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5798 2.25 -0.0634   -0.5758 2.25 -0.0695 LAYER chimerahead
+TRI ld_yellow -0.5625 2.25 -0.0563   -0.5813 2.25 -0.0563   -0.5798 2.25 -0.0634 LAYER chimerahead
+QUAD ld_yellow -0.5452 2.25 0.0634   -0.5438 2.25 0.0563   -0.5438 2.325 0.0563   -0.5452 2.325 0.0634 LAYER chimerahead
+QUAD ld_yellow -0.5492 2.25 0.0695   -0.5452 2.25 0.0634   -0.5452 2.325 0.0634   -0.5492 2.325 0.0695 LAYER chimerahead
+QUAD ld_yellow -0.5553 2.25 0.0736   -0.5492 2.25 0.0695   -0.5492 2.325 0.0695   -0.5553 2.325 0.0736 LAYER chimerahead
+QUAD ld_yellow -0.5625 2.25 0.075   -0.5553 2.25 0.0736   -0.5553 2.325 0.0736   -0.5625 2.325 0.075 LAYER chimerahead
+QUAD ld_yellow -0.5697 2.25 0.0736   -0.5625 2.25 0.075   -0.5625 2.325 0.075   -0.5697 2.325 0.0736 LAYER chimerahead
+QUAD ld_yellow -0.5758 2.25 0.0695   -0.5697 2.25 0.0736   -0.5697 2.325 0.0736   -0.5758 2.325 0.0695 LAYER chimerahead
+QUAD ld_yellow -0.5798 2.25 0.0634   -0.5758 2.25 0.0695   -0.5758 2.325 0.0695   -0.5798 2.325 0.0634 LAYER chimerahead
+QUAD ld_yellow -0.5813 2.25 0.0562   -0.5798 2.25 0.0634   -0.5798 2.325 0.0634   -0.5813 2.325 0.0562 LAYER chimerahead
+QUAD ld_yellow -0.5452 2.25 -0.0634   -0.5452 2.325 -0.0634   -0.5438 2.325 -0.0562   -0.5438 2.25 -0.0562 LAYER chimerahead
+QUAD ld_yellow -0.5492 2.25 -0.0695   -0.5492 2.325 -0.0695   -0.5452 2.325 -0.0634   -0.5452 2.25 -0.0634 LAYER chimerahead
+QUAD ld_yellow -0.5553 2.25 -0.0736   -0.5553 2.325 -0.0736   -0.5492 2.325 -0.0695   -0.5492 2.25 -0.0695 LAYER chimerahead
+QUAD ld_yellow -0.5625 2.25 -0.075   -0.5625 2.325 -0.075   -0.5553 2.325 -0.0736   -0.5553 2.25 -0.0736 LAYER chimerahead
+QUAD ld_yellow -0.5697 2.25 -0.0736   -0.5697 2.325 -0.0736   -0.5625 2.325 -0.075   -0.5625 2.25 -0.075 LAYER chimerahead
+QUAD ld_yellow -0.5758 2.25 -0.0695   -0.5758 2.325 -0.0695   -0.5697 2.325 -0.0736   -0.5697 2.25 -0.0736 LAYER chimerahead
+QUAD ld_yellow -0.5798 2.25 -0.0634   -0.5798 2.325 -0.0634   -0.5758 2.325 -0.0695   -0.5758 2.25 -0.0695 LAYER chimerahead
+QUAD ld_yellow -0.5813 2.25 -0.0563   -0.5813 2.325 -0.0563   -0.5798 2.325 -0.0634   -0.5798 2.25 -0.0634 LAYER chimerahead
+QUAD ld_yellow -0.5438 2.25 0.0563   -0.5813 2.25 0.0562   -0.5813 2.25 -0.0563   -0.5438 2.25 -0.0562 LAYER chimerahead
+QUAD ld_yellow -0.5438 2.25 -0.0562   -0.5438 2.325 -0.0562   -0.5438 2.325 0.0563   -0.5438 2.25 0.0563 LAYER chimerahead
+QUAD ld_yellow -0.5813 2.25 0.0562   -0.5813 2.325 0.0562   -0.5813 2.325 -0.0563   -0.5813 2.25 -0.0563 LAYER chimerahead
+QUAD ld_yellow -0.375 2.25 -0.375   -0.375 2.25 0.375   -0.45 2.25 0.375   -0.45 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.75 2.25 0.375   -0.75 2.25 -0.375   -0.675 2.25 -0.375   -0.675 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.25 0.375   -0.675 2.25 0.3   -0.45 2.25 0.3   -0.45 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow -0.45 2.25 -0.375   -0.45 2.25 -0.3   -0.675 2.25 -0.3   -0.675 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.375 2.25 0.375   -0.375 2.325 0.375   -0.75 2.325 0.375   -0.75 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow -0.75 2.25 -0.375   -0.75 2.325 -0.375   -0.375 2.325 -0.375   -0.375 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.25 0.3   -0.675 2.325 0.3   -0.45 2.325 0.3   -0.45 2.25 0.3 LAYER chimerahead
+QUAD ld_yellow -0.45 2.25 -0.3   -0.45 2.325 -0.3   -0.675 2.325 -0.3   -0.675 2.25 -0.3 LAYER chimerahead
+QUAD ld_yellow -0.375 2.325 0.375   -0.375 2.4 0.375   -0.45 2.4 0.375   -0.45 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow -0.45 2.325 -0.375   -0.45 2.4 -0.375   -0.375 2.4 -0.375   -0.375 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.525 2.325 0.375   -0.525 2.4 0.375   -0.6 2.4 0.375   -0.6 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow -0.6 2.325 -0.375   -0.6 2.4 -0.375   -0.525 2.4 -0.375   -0.525 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.325 0.375   -0.675 2.4 0.375   -0.75 2.4 0.375   -0.75 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow -0.75 2.325 -0.375   -0.75 2.4 -0.375   -0.675 2.4 -0.375   -0.675 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.45 2.325 0.375   -0.45 2.325 0.3   -0.675 2.325 0.3   -0.675 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.325 -0.375   -0.675 2.325 -0.3   -0.45 2.325 -0.3   -0.45 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.525 2.325 -0.3   -0.525 2.325 0.3   -0.6 2.325 0.3   -0.6 2.325 -0.3 LAYER chimerahead
+QUAD ld_yellow -0.375 2.25 -0.375   -0.375 2.4 -0.375   -0.375 2.4 0.375   -0.375 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow -0.45 2.25 0.375   -0.45 2.4 0.375   -0.45 2.4 -0.375   -0.45 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.525 2.325 -0.375   -0.525 2.4 -0.375   -0.525 2.4 0.375   -0.525 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow -0.6 2.325 0.375   -0.6 2.4 0.375   -0.6 2.4 -0.375   -0.6 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.25 -0.375   -0.675 2.4 -0.375   -0.675 2.4 0.375   -0.675 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow -0.75 2.25 0.375   -0.75 2.4 0.375   -0.75 2.4 -0.375   -0.75 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow -0.375 2.4 0.375   -0.375 2.4 -0.375   -0.45 2.4 -0.375   -0.45 2.4 0.375 LAYER chimerahead
+QUAD ld_yellow -0.525 2.4 0.375   -0.525 2.4 -0.375   -0.6 2.4 -0.375   -0.6 2.4 0.375 LAYER chimerahead
+QUAD ld_yellow -0.675 2.4 0.375   -0.675 2.4 -0.375   -0.75 2.4 -0.375   -0.75 2.4 0.375 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5438 2.25 -0.0562   0.5452 2.25 -0.0634 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5452 2.25 -0.0634   0.5492 2.25 -0.0695 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5492 2.25 -0.0695   0.5553 2.25 -0.0736 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5553 2.25 -0.0736   0.5625 2.25 -0.075 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5625 2.25 -0.075   0.5697 2.25 -0.0736 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5697 2.25 -0.0736   0.5758 2.25 -0.0695 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5758 2.25 -0.0695   0.5798 2.25 -0.0634 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 -0.0563   0.5798 2.25 -0.0634   0.5813 2.25 -0.0563 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5452 2.25 0.0634   0.5438 2.25 0.0563 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5492 2.25 0.0695   0.5452 2.25 0.0634 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5553 2.25 0.0736   0.5492 2.25 0.0695 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5625 2.25 0.075   0.5553 2.25 0.0736 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5697 2.25 0.0736   0.5625 2.25 0.075 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5758 2.25 0.0695   0.5697 2.25 0.0736 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5798 2.25 0.0634   0.5758 2.25 0.0695 LAYER chimerahead
+TRI ld_yellow 0.5625 2.25 0.0563   0.5813 2.25 0.0562   0.5798 2.25 0.0634 LAYER chimerahead
+QUAD ld_yellow 0.5452 2.25 -0.0634   0.5438 2.25 -0.0562   0.5438 2.325 -0.0562   0.5452 2.325 -0.0634 LAYER chimerahead
+QUAD ld_yellow 0.5492 2.25 -0.0695   0.5452 2.25 -0.0634   0.5452 2.325 -0.0634   0.5492 2.325 -0.0695 LAYER chimerahead
+QUAD ld_yellow 0.5553 2.25 -0.0736   0.5492 2.25 -0.0695   0.5492 2.325 -0.0695   0.5553 2.325 -0.0736 LAYER chimerahead
+QUAD ld_yellow 0.5625 2.25 -0.075   0.5553 2.25 -0.0736   0.5553 2.325 -0.0736   0.5625 2.325 -0.075 LAYER chimerahead
+QUAD ld_yellow 0.5697 2.25 -0.0736   0.5625 2.25 -0.075   0.5625 2.325 -0.075   0.5697 2.325 -0.0736 LAYER chimerahead
+QUAD ld_yellow 0.5758 2.25 -0.0695   0.5697 2.25 -0.0736   0.5697 2.325 -0.0736   0.5758 2.325 -0.0695 LAYER chimerahead
+QUAD ld_yellow 0.5798 2.25 -0.0634   0.5758 2.25 -0.0695   0.5758 2.325 -0.0695   0.5798 2.325 -0.0634 LAYER chimerahead
+QUAD ld_yellow 0.5813 2.25 -0.0563   0.5798 2.25 -0.0634   0.5798 2.325 -0.0634   0.5813 2.325 -0.0563 LAYER chimerahead
+QUAD ld_yellow 0.5452 2.25 0.0634   0.5452 2.325 0.0634   0.5438 2.325 0.0563   0.5438 2.25 0.0563 LAYER chimerahead
+QUAD ld_yellow 0.5492 2.25 0.0695   0.5492 2.325 0.0695   0.5452 2.325 0.0634   0.5452 2.25 0.0634 LAYER chimerahead
+QUAD ld_yellow 0.5553 2.25 0.0736   0.5553 2.325 0.0736   0.5492 2.325 0.0695   0.5492 2.25 0.0695 LAYER chimerahead
+QUAD ld_yellow 0.5625 2.25 0.075   0.5625 2.325 0.075   0.5553 2.325 0.0736   0.5553 2.25 0.0736 LAYER chimerahead
+QUAD ld_yellow 0.5697 2.25 0.0736   0.5697 2.325 0.0736   0.5625 2.325 0.075   0.5625 2.25 0.075 LAYER chimerahead
+QUAD ld_yellow 0.5758 2.25 0.0695   0.5758 2.325 0.0695   0.5697 2.325 0.0736   0.5697 2.25 0.0736 LAYER chimerahead
+QUAD ld_yellow 0.5798 2.25 0.0634   0.5798 2.325 0.0634   0.5758 2.325 0.0695   0.5758 2.25 0.0695 LAYER chimerahead
+QUAD ld_yellow 0.5813 2.25 0.0562   0.5813 2.325 0.0562   0.5798 2.325 0.0634   0.5798 2.25 0.0634 LAYER chimerahead
+QUAD ld_yellow 0.5438 2.25 -0.0562   0.5813 2.25 -0.0563   0.5813 2.25 0.0562   0.5438 2.25 0.0563 LAYER chimerahead
+QUAD ld_yellow 0.5438 2.25 0.0563   0.5438 2.325 0.0563   0.5438 2.325 -0.0562   0.5438 2.25 -0.0562 LAYER chimerahead
+QUAD ld_yellow 0.5813 2.25 -0.0563   0.5813 2.325 -0.0563   0.5813 2.325 0.0562   0.5813 2.25 0.0562 LAYER chimerahead
+QUAD ld_yellow 0.375 2.25 0.375   0.375 2.25 -0.375   0.45 2.25 -0.375   0.45 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow 0.75 2.25 -0.375   0.75 2.25 0.375   0.675 2.25 0.375   0.675 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.25 -0.375   0.675 2.25 -0.3   0.45 2.25 -0.3   0.45 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.45 2.25 0.375   0.45 2.25 0.3   0.675 2.25 0.3   0.675 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow 0.375 2.25 -0.375   0.375 2.325 -0.375   0.75 2.325 -0.375   0.75 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.75 2.25 0.375   0.75 2.325 0.375   0.375 2.325 0.375   0.375 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.25 -0.3   0.675 2.325 -0.3   0.45 2.325 -0.3   0.45 2.25 -0.3 LAYER chimerahead
+QUAD ld_yellow 0.45 2.25 0.3   0.45 2.325 0.3   0.675 2.325 0.3   0.675 2.25 0.3 LAYER chimerahead
+QUAD ld_yellow 0.375 2.325 -0.375   0.375 2.4 -0.375   0.45 2.4 -0.375   0.45 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.45 2.325 0.375   0.45 2.4 0.375   0.375 2.4 0.375   0.375 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow 0.525 2.325 -0.375   0.525 2.4 -0.375   0.6 2.4 -0.375   0.6 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.6 2.325 0.375   0.6 2.4 0.375   0.525 2.4 0.375   0.525 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.325 -0.375   0.675 2.4 -0.375   0.75 2.4 -0.375   0.75 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.75 2.325 0.375   0.75 2.4 0.375   0.675 2.4 0.375   0.675 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow 0.45 2.325 -0.375   0.45 2.325 -0.3   0.675 2.325 -0.3   0.675 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.325 0.375   0.675 2.325 0.3   0.45 2.325 0.3   0.45 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow 0.525 2.325 0.3   0.525 2.325 -0.3   0.6 2.325 -0.3   0.6 2.325 0.3 LAYER chimerahead
+QUAD ld_yellow 0.375 2.25 0.375   0.375 2.4 0.375   0.375 2.4 -0.375   0.375 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.45 2.25 -0.375   0.45 2.4 -0.375   0.45 2.4 0.375   0.45 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow 0.525 2.325 0.375   0.525 2.4 0.375   0.525 2.4 -0.375   0.525 2.325 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.6 2.325 -0.375   0.6 2.4 -0.375   0.6 2.4 0.375   0.6 2.325 0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.25 0.375   0.675 2.4 0.375   0.675 2.4 -0.375   0.675 2.25 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.75 2.25 -0.375   0.75 2.4 -0.375   0.75 2.4 0.375   0.75 2.25 0.375 LAYER chimerahead
+QUAD ld_yellow 0.375 2.4 -0.375   0.375 2.4 0.375   0.45 2.4 0.375   0.45 2.4 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.525 2.4 -0.375   0.525 2.4 0.375   0.6 2.4 0.375   0.6 2.4 -0.375 LAYER chimerahead
+QUAD ld_yellow 0.675 2.4 -0.375   0.675 2.4 0.375   0.75 2.4 0.375   0.75 2.4 -0.375 LAYER chimerahead
+

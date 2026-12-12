@@ -1,0 +1,1 @@
+Put the three files from the "Subparts" folder into the "S" subdirectory of "parts" (path: LDraw/Parts/S). 

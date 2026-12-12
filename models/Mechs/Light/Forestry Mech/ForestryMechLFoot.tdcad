@@ -1,0 +1,954 @@
+﻿# Imported from LDraw: ForestryMechLFoot.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_6 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER forestrymechlfoot
+
+# --- Sub-model / Layer: forestrymechlfoot (4 joined blocks, 937 detail faces) ---
+BOX ld_black POS 0 -0.675 -1.125 SIZE 1.5 0.15 1.875 LAYER forestrymechlfoot
+BOX ld_yellow POS 0 -0.375 -1.3125 SIZE 0.75 0.45 1.5 LAYER forestrymechlfoot
+BOX ld_yellow POS 0 -0.075 -0.375 SIZE 1.5 0.15 0.375 LAYER forestrymechlfoot
+BOX ld_yellow POS 0 -0.075 -1.5 SIZE 1.5 0.15 0.375 LAYER forestrymechlfoot
+QUAD ld_black -0.375 -0.75 0.5625   -0.3 -0.75 0.4875   -0.075 -0.75 0.4875   0 -0.75 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 0.5625   -0.075 -0.75 0.4875   -0.075 -0.75 -0.1125   0 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 -0.1875   -0.075 -0.75 -0.1125   -0.675 -0.75 -0.1125   -0.75 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.75 -0.75 -0.1875   -0.675 -0.75 -0.1125   -0.675 -0.75 0.1125   -0.75 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.75 -0.75 0.1875   -0.675 -0.75 0.1125   -0.3 -0.75 0.1125   -0.375 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.375 -0.75 0.1875   -0.3 -0.75 0.1125   -0.3 -0.75 0.4875   -0.375 -0.75 0.5625 LAYER forestrymechlfoot
+QUAD ld_black -0.675 -0.675 -0.1125   -0.075 -0.675 -0.1125   -0.3 -0.675 0.1125   -0.675 -0.675 0.1125 LAYER forestrymechlfoot
+QUAD ld_black -0.3 -0.675 0.4875   -0.3 -0.675 0.1125   -0.075 -0.675 -0.1125   -0.075 -0.675 0.4875 LAYER forestrymechlfoot
+QUAD ld_black -0.75 -0.6 0.1875   -0.375 -0.6 0.1875   0 -0.6 -0.1875   -0.75 -0.6 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.375 -0.6 0.1875   -0.375 -0.6 0.5625   0 -0.6 0.5625   0 -0.6 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.75 -0.75 0.1875   -0.75 -0.6 0.1875   -0.75 -0.6 -0.1875   -0.75 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.75 -0.75 0.1875   -0.375 -0.75 0.1875   -0.375 -0.6 0.1875   -0.75 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.375 -0.75 0.5625   -0.375 -0.6 0.5625   -0.375 -0.6 0.1875   -0.375 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.375 -0.75 0.5625   0 -0.75 0.5625   0 -0.6 0.5625   -0.375 -0.6 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 -0.1875   -0.75 -0.75 -0.1875   -0.75 -0.6 -0.1875   0 -0.6 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black -0.3 -0.75 0.4875   -0.3 -0.75 0.1125   -0.3 -0.675 0.1125   -0.3 -0.675 0.4875 LAYER forestrymechlfoot
+QUAD ld_black -0.3 -0.75 0.4875   -0.3 -0.675 0.4875   -0.075 -0.675 0.4875   -0.075 -0.75 0.4875 LAYER forestrymechlfoot
+QUAD ld_black -0.675 -0.75 0.1125   -0.675 -0.75 -0.1125   -0.675 -0.675 -0.1125   -0.675 -0.675 0.1125 LAYER forestrymechlfoot
+QUAD ld_black -0.675 -0.75 0.1125   -0.675 -0.675 0.1125   -0.3 -0.675 0.1125   -0.3 -0.75 0.1125 LAYER forestrymechlfoot
+QUAD ld_black -0.075 -0.75 -0.1125   -0.075 -0.75 0.4875   -0.075 -0.675 0.4875   -0.075 -0.675 -0.1125 LAYER forestrymechlfoot
+QUAD ld_black -0.075 -0.75 -0.1125   -0.075 -0.675 -0.1125   -0.675 -0.675 -0.1125   -0.675 -0.75 -0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.75 -0.75 0.1875   0.675 -0.75 0.1125   0.675 -0.75 -0.1125   0.75 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.75 -0.75 -0.1875   0.675 -0.75 -0.1125   0.075 -0.75 -0.1125   0 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 -0.1875   0.075 -0.75 -0.1125   0.075 -0.75 0.4875   0 -0.75 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 0.5625   0.075 -0.75 0.4875   0.3 -0.75 0.4875   0.375 -0.75 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.75 0.5625   0.3 -0.75 0.4875   0.3 -0.75 0.1125   0.375 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.75 0.1875   0.3 -0.75 0.1125   0.675 -0.75 0.1125   0.75 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.075 -0.675 0.4875   0.075 -0.675 -0.1125   0.3 -0.675 0.1125   0.3 -0.675 0.4875 LAYER forestrymechlfoot
+QUAD ld_black 0.675 -0.675 0.1125   0.3 -0.675 0.1125   0.075 -0.675 -0.1125   0.675 -0.675 -0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.6 0.5625   0.375 -0.6 0.1875   0 -0.6 -0.1875   0 -0.6 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.6 0.1875   0.75 -0.6 0.1875   0.75 -0.6 -0.1875   0 -0.6 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.75 0.5625   0.375 -0.6 0.5625   0 -0.6 0.5625   0 -0.75 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0.375 -0.75 0.5625   0.375 -0.75 0.1875   0.375 -0.6 0.1875   0.375 -0.6 0.5625 LAYER forestrymechlfoot
+QUAD ld_black 0.75 -0.75 0.1875   0.75 -0.6 0.1875   0.375 -0.6 0.1875   0.375 -0.75 0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.75 -0.75 0.1875   0.75 -0.75 -0.1875   0.75 -0.6 -0.1875   0.75 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0 -0.75 -0.1875   0 -0.6 -0.1875   0.75 -0.6 -0.1875   0.75 -0.75 -0.1875 LAYER forestrymechlfoot
+QUAD ld_black 0.675 -0.75 0.1125   0.3 -0.75 0.1125   0.3 -0.675 0.1125   0.675 -0.675 0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.675 -0.75 0.1125   0.675 -0.675 0.1125   0.675 -0.675 -0.1125   0.675 -0.75 -0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.3 -0.75 0.4875   0.075 -0.75 0.4875   0.075 -0.675 0.4875   0.3 -0.675 0.4875 LAYER forestrymechlfoot
+QUAD ld_black 0.3 -0.75 0.4875   0.3 -0.675 0.4875   0.3 -0.675 0.1125   0.3 -0.75 0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.075 -0.75 -0.1125   0.675 -0.75 -0.1125   0.675 -0.675 -0.1125   0.075 -0.675 -0.1125 LAYER forestrymechlfoot
+QUAD ld_black 0.075 -0.75 -0.1125   0.075 -0.675 -0.1125   0.075 -0.675 0.4875   0.075 -0.75 0.4875 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.525 -1.2375   -0.45 -0.525 -0.6375   -0.675 -0.525 -0.6375   -0.675 -0.525 -1.2375 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.525 -1.2375   -0.45 -0.6 -1.2375   -0.45 -0.6 -0.6375   -0.45 -0.525 -0.6375 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.675 -0.525 -1.2375   -0.675 -0.6 -1.2375   -0.45 -0.6 -1.2375   -0.45 -0.525 -1.2375 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.675 -0.525 -0.6375   -0.675 -0.6 -0.6375   -0.675 -0.6 -1.2375   -0.675 -0.525 -1.2375 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.525 -0.6375   -0.45 -0.6 -0.6375   -0.675 -0.6 -0.6375   -0.675 -0.525 -0.6375 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.375 -0.6 -0.5625   -0.45 -0.6 -0.6375   -0.45 -0.6 -1.2375   -0.375 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.375 -0.6 -1.3125   -0.45 -0.6 -1.2375   -0.675 -0.6 -1.2375   -0.75 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.75 -0.6 -1.3125   -0.675 -0.6 -1.2375   -0.675 -0.6 -0.6375   -0.75 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.75 -0.6 -0.5625   -0.675 -0.6 -0.6375   -0.45 -0.6 -0.6375   -0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.75 -0.45 -0.5625   -0.45 -0.45 -0.5625   -0.45 -0.45 -1.3125   -0.75 -0.45 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.15 -0.5625   -0.375 -0.15 -0.5625   -0.375 -0.15 -1.3125   -0.45 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.375 -0.6 -1.3125   -0.75 -0.6 -1.3125   -0.75 -0.45 -1.3125   -0.45 -0.45 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.75 -0.6 -1.3125   -0.75 -0.6 -0.5625   -0.75 -0.45 -0.5625   -0.75 -0.45 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.75 -0.6 -0.5625   -0.375 -0.6 -0.5625   -0.45 -0.45 -0.5625   -0.75 -0.45 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.375 -0.6 -1.3125   -0.45 -0.45 -1.3125   -0.45 -0.15 -1.3125   -0.375 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.45 -1.3125   -0.45 -0.45 -0.5625   -0.45 -0.15 -0.5625   -0.45 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.45 -0.45 -0.5625   -0.375 -0.6 -0.5625   -0.375 -0.15 -0.5625   -0.45 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 -0.375 -0.6 -0.5625   -0.375 -0.6 -1.3125   -0.375 -0.15 -1.3125   -0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.525 -0.6375   0.45 -0.525 -1.2375   0.675 -0.525 -1.2375   0.675 -0.525 -0.6375 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.525 -0.6375   0.45 -0.6 -0.6375   0.45 -0.6 -1.2375   0.45 -0.525 -1.2375 LAYER forestrymechlfoot
+QUAD ld_color_6 0.675 -0.525 -0.6375   0.675 -0.6 -0.6375   0.45 -0.6 -0.6375   0.45 -0.525 -0.6375 LAYER forestrymechlfoot
+QUAD ld_color_6 0.675 -0.525 -1.2375   0.675 -0.6 -1.2375   0.675 -0.6 -0.6375   0.675 -0.525 -0.6375 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.525 -1.2375   0.45 -0.6 -1.2375   0.675 -0.6 -1.2375   0.675 -0.525 -1.2375 LAYER forestrymechlfoot
+QUAD ld_color_6 0.375 -0.6 -1.3125   0.45 -0.6 -1.2375   0.45 -0.6 -0.6375   0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.375 -0.6 -0.5625   0.45 -0.6 -0.6375   0.675 -0.6 -0.6375   0.75 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.75 -0.6 -0.5625   0.675 -0.6 -0.6375   0.675 -0.6 -1.2375   0.75 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 0.75 -0.6 -1.3125   0.675 -0.6 -1.2375   0.45 -0.6 -1.2375   0.375 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 0.75 -0.45 -1.3125   0.45 -0.45 -1.3125   0.45 -0.45 -0.5625   0.75 -0.45 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.15 -1.3125   0.375 -0.15 -1.3125   0.375 -0.15 -0.5625   0.45 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.375 -0.6 -0.5625   0.75 -0.6 -0.5625   0.75 -0.45 -0.5625   0.45 -0.45 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.75 -0.6 -0.5625   0.75 -0.6 -1.3125   0.75 -0.45 -1.3125   0.75 -0.45 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.75 -0.6 -1.3125   0.375 -0.6 -1.3125   0.45 -0.45 -1.3125   0.75 -0.45 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 0.375 -0.6 -0.5625   0.45 -0.45 -0.5625   0.45 -0.15 -0.5625   0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.45 -0.5625   0.45 -0.45 -1.3125   0.45 -0.15 -1.3125   0.45 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_color_6 0.45 -0.45 -1.3125   0.375 -0.6 -1.3125   0.375 -0.15 -1.3125   0.45 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_color_6 0.375 -0.6 -1.3125   0.375 -0.6 -0.5625   0.375 -0.15 -0.5625   0.375 -0.15 -1.3125 LAYER forestrymechlfoot
+TRI ld_yellow -0.5912 -0.2943 -1.7568   -0.5625 -0.3 -1.7625   -0.5912 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.2943 -1.7568   -0.5912 -0.3 -1.7568   -0.6155 -0.3 -1.7405   -0.6155 -0.278 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.278 -1.7405   -0.6155 -0.3 -1.7405   -0.6318 -0.3 -1.7162   -0.6318 -0.2537 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.2537 -1.7162   -0.6318 -0.3 -1.7162   -0.6375 -0.3 -1.6875   -0.6375 -0.225 -1.6875 LAYER forestrymechlfoot
+TRI ld_yellow -0.5338 -0.2943 -1.7568   -0.5338 -0.3 -1.7568   -0.5625 -0.3 -1.7625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.2943 -1.7568   -0.5095 -0.278 -1.7405   -0.5095 -0.3 -1.7405   -0.5338 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.278 -1.7405   -0.4932 -0.2537 -1.7162   -0.4932 -0.3 -1.7162   -0.5095 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.2537 -1.7162   -0.4875 -0.225 -1.6875   -0.4875 -0.3 -1.6875   -0.4932 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.525 -1.6588   -0.6318 -0.225 -1.6588   -0.6375 -0.225 -1.6875   -0.6375 -0.525 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.525 -1.6345   -0.6155 -0.225 -1.6345   -0.6318 -0.225 -1.6588   -0.6318 -0.525 -1.6588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.525 -1.6182   -0.5912 -0.225 -1.6182   -0.6155 -0.225 -1.6345   -0.6155 -0.525 -1.6345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5625 -0.525 -1.6125   -0.5625 -0.225 -1.6125   -0.5912 -0.225 -1.6182   -0.5912 -0.525 -1.6182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.525 -1.6182   -0.5338 -0.225 -1.6182   -0.5625 -0.225 -1.6125   -0.5625 -0.525 -1.6125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.525 -1.6345   -0.5095 -0.225 -1.6345   -0.5338 -0.225 -1.6182   -0.5338 -0.525 -1.6182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.525 -1.6588   -0.4932 -0.225 -1.6588   -0.5095 -0.225 -1.6345   -0.5095 -0.525 -1.6345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4875 -0.525 -1.6875   -0.4875 -0.225 -1.6875   -0.4932 -0.225 -1.6588   -0.4932 -0.525 -1.6588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.525 -1.7162   -0.6375 -0.525 -1.6875   -0.6375 -0.3 -1.6875   -0.6318 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.525 -1.7405   -0.6318 -0.525 -1.7162   -0.6318 -0.3 -1.7162   -0.6155 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.525 -1.7568   -0.6155 -0.525 -1.7405   -0.6155 -0.3 -1.7405   -0.5912 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5625 -0.525 -1.7625   -0.5912 -0.525 -1.7568   -0.5912 -0.3 -1.7568   -0.5625 -0.3 -1.7625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.525 -1.7568   -0.5625 -0.525 -1.7625   -0.5625 -0.3 -1.7625   -0.5338 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.525 -1.7405   -0.5338 -0.525 -1.7568   -0.5338 -0.3 -1.7568   -0.5095 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.525 -1.7162   -0.5095 -0.525 -1.7405   -0.5095 -0.3 -1.7405   -0.4932 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4875 -0.525 -1.6875   -0.4932 -0.525 -1.7162   -0.4932 -0.3 -1.7162   -0.4875 -0.3 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -1.3125   -0.675 -0.6 -1.3875   -0.45 -0.6 -1.3875   -0.375 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -1.3125   -0.45 -0.6 -1.3875   -0.45 -0.6 -1.9875   -0.375 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -2.0625   -0.45 -0.6 -1.9875   -0.675 -0.6 -1.9875   -0.75 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -2.0625   -0.675 -0.6 -1.9875   -0.675 -0.6 -1.3875   -0.75 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.225 -1.3875   -0.675 -0.225 -1.6875   -0.45 -0.225 -1.6875   -0.45 -0.225 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.15 -1.6875   -0.75 -0.15 -1.3125   -0.375 -0.15 -1.3125   -0.375 -0.15 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -1.3125   -0.375 -0.15 -1.3125   -0.75 -0.15 -1.3125   -0.75 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.6 -1.3875   -0.675 -0.225 -1.3875   -0.45 -0.225 -1.3875   -0.45 -0.6 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.525 -1.9875   -0.675 -0.6 -1.9875   -0.45 -0.6 -1.9875   -0.45 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -2.0625   -0.75 -0.525 -2.0625   -0.375 -0.525 -2.0625   -0.375 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -1.3125   -0.75 -0.15 -1.3125   -0.75 -0.525 -2.0625   -0.75 -0.6 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow -0.75 -0.15 -1.3125   -0.75 -0.15 -1.6875   -0.75 -0.525 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.525 -1.9875   -0.675 -0.225 -1.3875   -0.675 -0.6 -1.3875   -0.675 -0.6 -1.9875 LAYER forestrymechlfoot
+TRI ld_yellow -0.675 -0.525 -1.9875   -0.675 -0.225 -1.6875   -0.675 -0.225 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.6 -1.3875   -0.45 -0.225 -1.3875   -0.45 -0.525 -1.9875   -0.45 -0.6 -1.9875 LAYER forestrymechlfoot
+TRI ld_yellow -0.45 -0.225 -1.3875   -0.45 -0.225 -1.6875   -0.45 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.525 -2.0625   -0.375 -0.15 -1.3125   -0.375 -0.6 -1.3125   -0.375 -0.6 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow -0.375 -0.525 -2.0625   -0.375 -0.15 -1.6875   -0.375 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.225 -1.6875   -0.675 -0.225 -1.6875   -0.675 -0.525 -1.9875   -0.45 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.525 -2.0625   -0.75 -0.15 -1.6875   -0.375 -0.15 -1.6875   -0.375 -0.525 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow 0.5338 -0.2943 -1.7568   0.5625 -0.3 -1.7625   0.5338 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.2943 -1.7568   0.5338 -0.3 -1.7568   0.5095 -0.3 -1.7405   0.5095 -0.278 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.278 -1.7405   0.5095 -0.3 -1.7405   0.4932 -0.3 -1.7162   0.4932 -0.2537 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.2537 -1.7162   0.4932 -0.3 -1.7162   0.4875 -0.3 -1.6875   0.4875 -0.225 -1.6875 LAYER forestrymechlfoot
+TRI ld_yellow 0.5912 -0.2943 -1.7568   0.5912 -0.3 -1.7568   0.5625 -0.3 -1.7625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.2943 -1.7568   0.6155 -0.278 -1.7405   0.6155 -0.3 -1.7405   0.5912 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.278 -1.7405   0.6318 -0.2537 -1.7162   0.6318 -0.3 -1.7162   0.6155 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.2537 -1.7162   0.6375 -0.225 -1.6875   0.6375 -0.3 -1.6875   0.6318 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.525 -1.6588   0.4932 -0.225 -1.6588   0.4875 -0.225 -1.6875   0.4875 -0.525 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.525 -1.6345   0.5095 -0.225 -1.6345   0.4932 -0.225 -1.6588   0.4932 -0.525 -1.6588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.525 -1.6182   0.5338 -0.225 -1.6182   0.5095 -0.225 -1.6345   0.5095 -0.525 -1.6345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5625 -0.525 -1.6125   0.5625 -0.225 -1.6125   0.5338 -0.225 -1.6182   0.5338 -0.525 -1.6182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.525 -1.6182   0.5912 -0.225 -1.6182   0.5625 -0.225 -1.6125   0.5625 -0.525 -1.6125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.525 -1.6345   0.6155 -0.225 -1.6345   0.5912 -0.225 -1.6182   0.5912 -0.525 -1.6182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.525 -1.6588   0.6318 -0.225 -1.6588   0.6155 -0.225 -1.6345   0.6155 -0.525 -1.6345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6375 -0.525 -1.6875   0.6375 -0.225 -1.6875   0.6318 -0.225 -1.6588   0.6318 -0.525 -1.6588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.525 -1.7162   0.4875 -0.525 -1.6875   0.4875 -0.3 -1.6875   0.4932 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.525 -1.7405   0.4932 -0.525 -1.7162   0.4932 -0.3 -1.7162   0.5095 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.525 -1.7568   0.5095 -0.525 -1.7405   0.5095 -0.3 -1.7405   0.5338 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5625 -0.525 -1.7625   0.5338 -0.525 -1.7568   0.5338 -0.3 -1.7568   0.5625 -0.3 -1.7625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.525 -1.7568   0.5625 -0.525 -1.7625   0.5625 -0.3 -1.7625   0.5912 -0.3 -1.7568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.525 -1.7405   0.5912 -0.525 -1.7568   0.5912 -0.3 -1.7568   0.6155 -0.3 -1.7405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.525 -1.7162   0.6155 -0.525 -1.7405   0.6155 -0.3 -1.7405   0.6318 -0.3 -1.7162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6375 -0.525 -1.6875   0.6318 -0.525 -1.7162   0.6318 -0.3 -1.7162   0.6375 -0.3 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -1.3125   0.45 -0.6 -1.3875   0.675 -0.6 -1.3875   0.75 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 -1.3125   0.675 -0.6 -1.3875   0.675 -0.6 -1.9875   0.75 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 -2.0625   0.675 -0.6 -1.9875   0.45 -0.6 -1.9875   0.375 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -2.0625   0.45 -0.6 -1.9875   0.45 -0.6 -1.3875   0.375 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.225 -1.3875   0.45 -0.225 -1.6875   0.675 -0.225 -1.6875   0.675 -0.225 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.15 -1.6875   0.375 -0.15 -1.3125   0.75 -0.15 -1.3125   0.75 -0.15 -1.6875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 -1.3125   0.75 -0.15 -1.3125   0.375 -0.15 -1.3125   0.375 -0.6 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.6 -1.3875   0.45 -0.225 -1.3875   0.675 -0.225 -1.3875   0.675 -0.6 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.525 -1.9875   0.45 -0.6 -1.9875   0.675 -0.6 -1.9875   0.675 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -2.0625   0.375 -0.525 -2.0625   0.75 -0.525 -2.0625   0.75 -0.6 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -1.3125   0.375 -0.15 -1.3125   0.375 -0.525 -2.0625   0.375 -0.6 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow 0.375 -0.15 -1.3125   0.375 -0.15 -1.6875   0.375 -0.525 -2.0625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.525 -1.9875   0.45 -0.225 -1.3875   0.45 -0.6 -1.3875   0.45 -0.6 -1.9875 LAYER forestrymechlfoot
+TRI ld_yellow 0.45 -0.525 -1.9875   0.45 -0.225 -1.6875   0.45 -0.225 -1.3875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.6 -1.3875   0.675 -0.225 -1.3875   0.675 -0.525 -1.9875   0.675 -0.6 -1.9875 LAYER forestrymechlfoot
+TRI ld_yellow 0.675 -0.225 -1.3875   0.675 -0.225 -1.6875   0.675 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.525 -2.0625   0.75 -0.15 -1.3125   0.75 -0.6 -1.3125   0.75 -0.6 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow 0.75 -0.525 -2.0625   0.75 -0.15 -1.6875   0.75 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.225 -1.6875   0.45 -0.225 -1.6875   0.45 -0.525 -1.9875   0.675 -0.525 -1.9875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.525 -2.0625   0.375 -0.15 -1.6875   0.75 -0.15 -1.6875   0.75 -0.525 -2.0625 LAYER forestrymechlfoot
+TRI ld_yellow -0.5338 -0.2943 -0.1182   -0.5625 -0.3 -0.1125   -0.5338 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.2943 -0.1182   -0.5338 -0.3 -0.1182   -0.5095 -0.3 -0.1345   -0.5095 -0.278 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.278 -0.1345   -0.5095 -0.3 -0.1345   -0.4932 -0.3 -0.1588   -0.4932 -0.2537 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.2537 -0.1588   -0.4932 -0.3 -0.1588   -0.4875 -0.3 -0.1875   -0.4875 -0.225 -0.1875 LAYER forestrymechlfoot
+TRI ld_yellow -0.5912 -0.2943 -0.1182   -0.5912 -0.3 -0.1182   -0.5625 -0.3 -0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.2943 -0.1182   -0.6155 -0.278 -0.1345   -0.6155 -0.3 -0.1345   -0.5912 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.278 -0.1345   -0.6318 -0.2537 -0.1588   -0.6318 -0.3 -0.1588   -0.6155 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.2537 -0.1588   -0.6375 -0.225 -0.1875   -0.6375 -0.3 -0.1875   -0.6318 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.525 -0.2162   -0.4932 -0.225 -0.2162   -0.4875 -0.225 -0.1875   -0.4875 -0.525 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.525 -0.2405   -0.5095 -0.225 -0.2405   -0.4932 -0.225 -0.2162   -0.4932 -0.525 -0.2162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.525 -0.2568   -0.5338 -0.225 -0.2568   -0.5095 -0.225 -0.2405   -0.5095 -0.525 -0.2405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5625 -0.525 -0.2625   -0.5625 -0.225 -0.2625   -0.5338 -0.225 -0.2568   -0.5338 -0.525 -0.2568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.525 -0.2568   -0.5912 -0.225 -0.2568   -0.5625 -0.225 -0.2625   -0.5625 -0.525 -0.2625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.525 -0.2405   -0.6155 -0.225 -0.2405   -0.5912 -0.225 -0.2568   -0.5912 -0.525 -0.2568 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.525 -0.2162   -0.6318 -0.225 -0.2162   -0.6155 -0.225 -0.2405   -0.6155 -0.525 -0.2405 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6375 -0.525 -0.1875   -0.6375 -0.225 -0.1875   -0.6318 -0.225 -0.2162   -0.6318 -0.525 -0.2162 LAYER forestrymechlfoot
+QUAD ld_yellow -0.4932 -0.525 -0.1588   -0.4875 -0.525 -0.1875   -0.4875 -0.3 -0.1875   -0.4932 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5095 -0.525 -0.1345   -0.4932 -0.525 -0.1588   -0.4932 -0.3 -0.1588   -0.5095 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5338 -0.525 -0.1182   -0.5095 -0.525 -0.1345   -0.5095 -0.3 -0.1345   -0.5338 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5625 -0.525 -0.1125   -0.5338 -0.525 -0.1182   -0.5338 -0.3 -0.1182   -0.5625 -0.3 -0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.5912 -0.525 -0.1182   -0.5625 -0.525 -0.1125   -0.5625 -0.3 -0.1125   -0.5912 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6155 -0.525 -0.1345   -0.5912 -0.525 -0.1182   -0.5912 -0.3 -0.1182   -0.6155 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6318 -0.525 -0.1588   -0.6155 -0.525 -0.1345   -0.6155 -0.3 -0.1345   -0.6318 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow -0.6375 -0.525 -0.1875   -0.6318 -0.525 -0.1588   -0.6318 -0.3 -0.1588   -0.6375 -0.3 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -0.5625   -0.45 -0.6 -0.4875   -0.675 -0.6 -0.4875   -0.75 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -0.5625   -0.675 -0.6 -0.4875   -0.675 -0.6 0.1125   -0.75 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 0.1875   -0.675 -0.6 0.1125   -0.45 -0.6 0.1125   -0.375 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 0.1875   -0.45 -0.6 0.1125   -0.45 -0.6 -0.4875   -0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.225 -0.4875   -0.45 -0.225 -0.1875   -0.675 -0.225 -0.1875   -0.675 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.15 -0.1875   -0.375 -0.15 -0.5625   -0.75 -0.15 -0.5625   -0.75 -0.15 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.6 -0.5625   -0.75 -0.15 -0.5625   -0.375 -0.15 -0.5625   -0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.6 -0.4875   -0.45 -0.225 -0.4875   -0.675 -0.225 -0.4875   -0.675 -0.6 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.525 0.1125   -0.45 -0.6 0.1125   -0.675 -0.6 0.1125   -0.675 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 0.1875   -0.375 -0.525 0.1875   -0.75 -0.525 0.1875   -0.75 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -0.5625   -0.375 -0.15 -0.5625   -0.375 -0.525 0.1875   -0.375 -0.6 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow -0.375 -0.15 -0.5625   -0.375 -0.15 -0.1875   -0.375 -0.525 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.45 -0.525 0.1125   -0.45 -0.225 -0.4875   -0.45 -0.6 -0.4875   -0.45 -0.6 0.1125 LAYER forestrymechlfoot
+TRI ld_yellow -0.45 -0.525 0.1125   -0.45 -0.225 -0.1875   -0.45 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.6 -0.4875   -0.675 -0.225 -0.4875   -0.675 -0.525 0.1125   -0.675 -0.6 0.1125 LAYER forestrymechlfoot
+TRI ld_yellow -0.675 -0.225 -0.4875   -0.675 -0.225 -0.1875   -0.675 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.75 -0.525 0.1875   -0.75 -0.15 -0.5625   -0.75 -0.6 -0.5625   -0.75 -0.6 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow -0.75 -0.525 0.1875   -0.75 -0.15 -0.1875   -0.75 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.675 -0.225 -0.1875   -0.45 -0.225 -0.1875   -0.45 -0.525 0.1125   -0.675 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.525 0.1875   -0.375 -0.15 -0.1875   -0.75 -0.15 -0.1875   -0.75 -0.525 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow 0.5912 -0.2943 -0.1182   0.5625 -0.3 -0.1125   0.5912 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.2943 -0.1182   0.5912 -0.3 -0.1182   0.6155 -0.3 -0.1345   0.6155 -0.278 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.278 -0.1345   0.6155 -0.3 -0.1345   0.6318 -0.3 -0.1588   0.6318 -0.2537 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.2537 -0.1588   0.6318 -0.3 -0.1588   0.6375 -0.3 -0.1875   0.6375 -0.225 -0.1875 LAYER forestrymechlfoot
+TRI ld_yellow 0.5338 -0.2943 -0.1182   0.5338 -0.3 -0.1182   0.5625 -0.3 -0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.2943 -0.1182   0.5095 -0.278 -0.1345   0.5095 -0.3 -0.1345   0.5338 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.278 -0.1345   0.4932 -0.2537 -0.1588   0.4932 -0.3 -0.1588   0.5095 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.2537 -0.1588   0.4875 -0.225 -0.1875   0.4875 -0.3 -0.1875   0.4932 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.525 -0.2162   0.6318 -0.225 -0.2162   0.6375 -0.225 -0.1875   0.6375 -0.525 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.525 -0.2405   0.6155 -0.225 -0.2405   0.6318 -0.225 -0.2162   0.6318 -0.525 -0.2162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.525 -0.2568   0.5912 -0.225 -0.2568   0.6155 -0.225 -0.2405   0.6155 -0.525 -0.2405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5625 -0.525 -0.2625   0.5625 -0.225 -0.2625   0.5912 -0.225 -0.2568   0.5912 -0.525 -0.2568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.525 -0.2568   0.5338 -0.225 -0.2568   0.5625 -0.225 -0.2625   0.5625 -0.525 -0.2625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.525 -0.2405   0.5095 -0.225 -0.2405   0.5338 -0.225 -0.2568   0.5338 -0.525 -0.2568 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.525 -0.2162   0.4932 -0.225 -0.2162   0.5095 -0.225 -0.2405   0.5095 -0.525 -0.2405 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4875 -0.525 -0.1875   0.4875 -0.225 -0.1875   0.4932 -0.225 -0.2162   0.4932 -0.525 -0.2162 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6318 -0.525 -0.1588   0.6375 -0.525 -0.1875   0.6375 -0.3 -0.1875   0.6318 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.6155 -0.525 -0.1345   0.6318 -0.525 -0.1588   0.6318 -0.3 -0.1588   0.6155 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5912 -0.525 -0.1182   0.6155 -0.525 -0.1345   0.6155 -0.3 -0.1345   0.5912 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5625 -0.525 -0.1125   0.5912 -0.525 -0.1182   0.5912 -0.3 -0.1182   0.5625 -0.3 -0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5338 -0.525 -0.1182   0.5625 -0.525 -0.1125   0.5625 -0.3 -0.1125   0.5338 -0.3 -0.1182 LAYER forestrymechlfoot
+QUAD ld_yellow 0.5095 -0.525 -0.1345   0.5338 -0.525 -0.1182   0.5338 -0.3 -0.1182   0.5095 -0.3 -0.1345 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4932 -0.525 -0.1588   0.5095 -0.525 -0.1345   0.5095 -0.3 -0.1345   0.4932 -0.3 -0.1588 LAYER forestrymechlfoot
+QUAD ld_yellow 0.4875 -0.525 -0.1875   0.4932 -0.525 -0.1588   0.4932 -0.3 -0.1588   0.4875 -0.3 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 -0.5625   0.675 -0.6 -0.4875   0.45 -0.6 -0.4875   0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -0.5625   0.45 -0.6 -0.4875   0.45 -0.6 0.1125   0.375 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 0.1875   0.45 -0.6 0.1125   0.675 -0.6 0.1125   0.75 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 0.1875   0.675 -0.6 0.1125   0.675 -0.6 -0.4875   0.75 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.225 -0.4875   0.675 -0.225 -0.1875   0.45 -0.225 -0.1875   0.45 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.15 -0.1875   0.75 -0.15 -0.5625   0.375 -0.15 -0.5625   0.375 -0.15 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -0.5625   0.375 -0.15 -0.5625   0.75 -0.15 -0.5625   0.75 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.6 -0.4875   0.675 -0.225 -0.4875   0.45 -0.225 -0.4875   0.45 -0.6 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.525 0.1125   0.675 -0.6 0.1125   0.45 -0.6 0.1125   0.45 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 0.1875   0.75 -0.525 0.1875   0.375 -0.525 0.1875   0.375 -0.6 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.6 -0.5625   0.75 -0.15 -0.5625   0.75 -0.525 0.1875   0.75 -0.6 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow 0.75 -0.15 -0.5625   0.75 -0.15 -0.1875   0.75 -0.525 0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.675 -0.525 0.1125   0.675 -0.225 -0.4875   0.675 -0.6 -0.4875   0.675 -0.6 0.1125 LAYER forestrymechlfoot
+TRI ld_yellow 0.675 -0.525 0.1125   0.675 -0.225 -0.1875   0.675 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.6 -0.4875   0.45 -0.225 -0.4875   0.45 -0.525 0.1125   0.45 -0.6 0.1125 LAYER forestrymechlfoot
+TRI ld_yellow 0.45 -0.225 -0.4875   0.45 -0.225 -0.1875   0.45 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.525 0.1875   0.375 -0.15 -0.5625   0.375 -0.6 -0.5625   0.375 -0.6 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow 0.375 -0.525 0.1875   0.375 -0.15 -0.1875   0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.45 -0.225 -0.1875   0.675 -0.225 -0.1875   0.675 -0.525 0.1125   0.45 -0.525 0.1125 LAYER forestrymechlfoot
+QUAD ld_yellow 0.75 -0.525 0.1875   0.75 -0.15 -0.1875   0.375 -0.15 -0.1875   0.375 -0.525 0.1875 LAYER forestrymechlfoot
+TRI ld_yellow 0.0574 -0.2943 -0.0489   0 -0.3 -0.0375   0.0574 -0.3 -0.0489 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0574 -0.2943 -0.0489   0.0574 -0.3 -0.0489   0.1061 -0.3 -0.0814   0.1061 -0.278 -0.0814 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1061 -0.278 -0.0814   0.1061 -0.3 -0.0814   0.1386 -0.3 -0.1301   0.1386 -0.2537 -0.1301 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1386 -0.2537 -0.1301   0.1386 -0.3 -0.1301   0.15 -0.3 -0.1875   0.15 -0.225 -0.1875 LAYER forestrymechlfoot
+TRI ld_yellow -0.0574 -0.2943 -0.0489   -0.0574 -0.3 -0.0489   0 -0.3 -0.0375 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0574 -0.2943 -0.0489   -0.1061 -0.278 -0.0814   -0.1061 -0.3 -0.0814   -0.0574 -0.3 -0.0489 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1061 -0.278 -0.0814   -0.1386 -0.2537 -0.1301   -0.1386 -0.3 -0.1301   -0.1061 -0.3 -0.0814 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1386 -0.2537 -0.1301   -0.15 -0.225 -0.1875   -0.15 -0.3 -0.1875   -0.1386 -0.3 -0.1301 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1386 -0.3 -0.2449   0.1386 -0.225 -0.2449   0.15 -0.225 -0.1875   0.15 -0.3 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1061 -0.3 -0.2936   0.1061 -0.225 -0.2936   0.1386 -0.225 -0.2449   0.1386 -0.3 -0.2449 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0574 -0.3 -0.3261   0.0574 -0.225 -0.3261   0.1061 -0.225 -0.2936   0.1061 -0.3 -0.2936 LAYER forestrymechlfoot
+QUAD ld_yellow 0 -0.3 -0.3375   0 -0.225 -0.3375   0.0574 -0.225 -0.3261   0.0574 -0.3 -0.3261 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0574 -0.3 -0.3261   -0.0574 -0.225 -0.3261   0 -0.225 -0.3375   0 -0.3 -0.3375 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1061 -0.3 -0.2936   -0.1061 -0.225 -0.2936   -0.0574 -0.225 -0.3261   -0.0574 -0.3 -0.3261 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1386 -0.3 -0.2449   -0.1386 -0.225 -0.2449   -0.1061 -0.225 -0.2936   -0.1061 -0.3 -0.2936 LAYER forestrymechlfoot
+QUAD ld_yellow -0.15 -0.3 -0.1875   -0.15 -0.225 -0.1875   -0.1386 -0.225 -0.2449   -0.1386 -0.3 -0.2449 LAYER forestrymechlfoot
+TRI ld_yellow 0.0431 -0.277 -0.0836   0.0431 -0.2813 -0.0836   0 -0.2813 -0.075 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0431 -0.277 -0.0836   0.0795 -0.2648 -0.108   0.0795 -0.2813 -0.108   0.0431 -0.2813 -0.0836 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0795 -0.2648 -0.108   0.1039 -0.2465 -0.1444   0.1039 -0.2813 -0.1444   0.0795 -0.2813 -0.108 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1039 -0.2465 -0.1444   0.1125 -0.225 -0.1875   0.1125 -0.2813 -0.1875   0.1039 -0.2813 -0.1444 LAYER forestrymechlfoot
+TRI ld_yellow -0.0431 -0.277 -0.0836   0 -0.2813 -0.075   -0.0431 -0.2813 -0.0836 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0431 -0.277 -0.0836   -0.0431 -0.2813 -0.0836   -0.0795 -0.2813 -0.108   -0.0795 -0.2648 -0.108 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0795 -0.2648 -0.108   -0.0795 -0.2813 -0.108   -0.1039 -0.2813 -0.1444   -0.1039 -0.2465 -0.1444 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1039 -0.2465 -0.1444   -0.1039 -0.2813 -0.1444   -0.1125 -0.2813 -0.1875   -0.1125 -0.225 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1039 -0.2813 -0.2306   0.1125 -0.2813 -0.1875   0.1125 -0.225 -0.1875   0.1039 -0.225 -0.2306 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0795 -0.2813 -0.267   0.1039 -0.2813 -0.2306   0.1039 -0.225 -0.2306   0.0795 -0.225 -0.267 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0431 -0.2813 -0.2914   0.0795 -0.2813 -0.267   0.0795 -0.225 -0.267   0.0431 -0.225 -0.2914 LAYER forestrymechlfoot
+QUAD ld_yellow 0 -0.2813 -0.3   0.0431 -0.2813 -0.2914   0.0431 -0.225 -0.2914   0 -0.225 -0.3 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0431 -0.2813 -0.2914   0 -0.2813 -0.3   0 -0.225 -0.3   -0.0431 -0.225 -0.2914 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0795 -0.2813 -0.267   -0.0431 -0.2813 -0.2914   -0.0431 -0.225 -0.2914   -0.0795 -0.225 -0.267 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1039 -0.2813 -0.2306   -0.0795 -0.2813 -0.267   -0.0795 -0.225 -0.267   -0.1039 -0.225 -0.2306 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1125 -0.2813 -0.1875   -0.1039 -0.2813 -0.2306   -0.1039 -0.225 -0.2306   -0.1125 -0.225 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1125 -0.3 -0.1875   0.1125 -0.2813 -0.1875   0.1039 -0.2813 -0.2306   0.1039 -0.3 -0.2306 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1039 -0.3 -0.2306   0.1039 -0.2813 -0.2306   0.0795 -0.2813 -0.267   0.0795 -0.3 -0.267 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0795 -0.3 -0.267   0.0795 -0.2813 -0.267   0.0431 -0.2813 -0.2914   0.0431 -0.3 -0.2914 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0431 -0.3 -0.2914   0.0431 -0.2813 -0.2914   0 -0.2813 -0.3   0 -0.3 -0.3 LAYER forestrymechlfoot
+QUAD ld_yellow 0 -0.3 -0.3   0 -0.2813 -0.3   -0.0431 -0.2813 -0.2914   -0.0431 -0.3 -0.2914 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0431 -0.3 -0.2914   -0.0431 -0.2813 -0.2914   -0.0795 -0.2813 -0.267   -0.0795 -0.3 -0.267 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0795 -0.3 -0.267   -0.0795 -0.2813 -0.267   -0.1039 -0.2813 -0.2306   -0.1039 -0.3 -0.2306 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1039 -0.3 -0.2306   -0.1039 -0.2813 -0.2306   -0.1125 -0.2813 -0.1875   -0.1125 -0.3 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1125 -0.3 -0.1875   -0.1125 -0.2813 -0.1875   -0.1039 -0.2813 -0.1444   -0.1039 -0.3 -0.1444 LAYER forestrymechlfoot
+QUAD ld_yellow -0.1039 -0.3 -0.1444   -0.1039 -0.2813 -0.1444   -0.0795 -0.2813 -0.108   -0.0795 -0.3 -0.108 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0795 -0.3 -0.108   -0.0795 -0.2813 -0.108   -0.0431 -0.2813 -0.0836   -0.0431 -0.3 -0.0836 LAYER forestrymechlfoot
+QUAD ld_yellow -0.0431 -0.3 -0.0836   -0.0431 -0.2813 -0.0836   0 -0.2813 -0.075   0 -0.3 -0.075 LAYER forestrymechlfoot
+QUAD ld_yellow 0 -0.3 -0.075   0 -0.2813 -0.075   0.0431 -0.2813 -0.0836   0.0431 -0.3 -0.0836 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0431 -0.3 -0.0836   0.0431 -0.2813 -0.0836   0.0795 -0.2813 -0.108   0.0795 -0.3 -0.108 LAYER forestrymechlfoot
+QUAD ld_yellow 0.0795 -0.3 -0.108   0.0795 -0.2813 -0.108   0.1039 -0.2813 -0.1444   0.1039 -0.3 -0.1444 LAYER forestrymechlfoot
+QUAD ld_yellow 0.1039 -0.3 -0.1444   0.1039 -0.2813 -0.1444   0.1125 -0.2813 -0.1875   0.1125 -0.3 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.3 -0.225 -0.4875   0.3 -0.225 -0.1875   -0.3 -0.225 -0.1875   -0.3 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.3 -0.225 -0.4875   -0.3 -0.225 -0.4875   -0.3 -0.6 -0.4875   0.3 -0.6 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.3 -0.525 0.4125   0.3 -0.525 0.4125   0.3 -0.525 0.4875   -0.3 -0.525 0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.3 -0.225 -0.1875   0.3 -0.525 0.4125   -0.3 -0.525 0.4125   -0.3 -0.225 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.3 -0.6 0.4875   -0.3 -0.525 0.4875   0.3 -0.525 0.4875   0.3 -0.6 0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.15 -0.5625   -0.375 -0.15 -0.5625   -0.375 -0.15 -0.1875   0.375 -0.15 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.15 -0.5625   0.375 -0.6 -0.5625   -0.375 -0.6 -0.5625   -0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 0.5625   0.375 -0.6 0.5625   0.375 -0.525 0.5625   -0.375 -0.525 0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -0.5625   0.3 -0.6 -0.4875   -0.3 -0.6 -0.4875   -0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 -0.5625   -0.3 -0.6 -0.4875   -0.3 -0.6 0.4875   -0.375 -0.6 0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 0.5625   -0.3 -0.6 0.4875   0.3 -0.6 0.4875   0.375 -0.6 0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 0.5625   0.3 -0.6 0.4875   0.3 -0.6 -0.4875   0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.6 -0.5625   0.375 -0.15 -0.5625   0.375 -0.525 0.5625   0.375 -0.6 0.5625 LAYER forestrymechlfoot
+TRI ld_yellow 0.375 -0.15 -0.5625   0.375 -0.15 -0.1875   0.375 -0.525 0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.3 -0.6 0.4875   0.3 -0.525 0.4875   0.3 -0.525 0.4125   0.3 -0.6 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow 0.3 -0.6 -0.4875   0.3 -0.525 0.4125   0.3 -0.225 -0.1875   0.3 -0.225 -0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.3 -0.6 -0.4875   -0.3 -0.525 0.4125   -0.3 -0.525 0.4875   -0.3 -0.6 0.4875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.3 -0.525 0.4125   -0.3 -0.6 -0.4875   -0.3 -0.225 -0.4875   -0.3 -0.225 -0.1875 LAYER forestrymechlfoot
+QUAD ld_yellow -0.375 -0.6 0.5625   -0.375 -0.525 0.5625   -0.375 -0.15 -0.5625   -0.375 -0.6 -0.5625 LAYER forestrymechlfoot
+TRI ld_yellow -0.375 -0.525 0.5625   -0.375 -0.15 -0.1875   -0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_yellow 0.375 -0.525 0.5625   0.375 -0.15 -0.1875   -0.375 -0.15 -0.1875   -0.375 -0.525 0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -1.2375   0.3 -0.075 -1.2375   0.3 -0.075 -1.0125   -0.3 -0.075 -1.0125 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -1.2375   -0.3 -0.15 -1.2375   0.3 -0.15 -1.2375   0.3 -0.075 -1.2375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -1.0125   -0.3 -0.15 -1.0125   -0.3 -0.15 -1.2375   -0.3 -0.075 -1.2375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 -0.075 -1.0125   0.3 -0.15 -1.0125   -0.3 -0.15 -1.0125   -0.3 -0.075 -1.0125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 -0.075 -1.2375   0.3 -0.15 -1.2375   0.3 -0.15 -1.0125   0.3 -0.075 -1.0125 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 0 -1.3125   -0.375 0 -0.9375   0 0 -0.9375   0 0 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0 0 -1.3125   0 -0.15 -1.3125   -0.375 -0.15 -1.3125   -0.375 0 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 0 -1.3125   -0.375 -0.15 -1.3125   -0.375 -0.15 -0.9375   -0.375 0 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0 0 -0.9375   0 -0.0188 -0.9375   0 -0.0188 -1.3125   0 0 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.0188 -0.9375   0.375 -0.0188 -1.3125   0 -0.0188 -1.3125   0 -0.0188 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.0188 -1.3125   0.375 -0.15 -1.3125   0 -0.15 -1.3125   0 -0.0188 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.0188 -0.9375   0.375 -0.15 -0.9375   0.375 -0.15 -1.3125   0.375 -0.0188 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.15 -1.3125   0.3 -0.15 -1.2375   -0.3 -0.15 -1.2375   -0.375 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.15 -0.9375   0.3 -0.15 -1.0125   0.3 -0.15 -1.2375   0.375 -0.15 -1.3125 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 -0.15 -0.9375   -0.3 -0.15 -1.0125   0.3 -0.15 -1.0125   0.375 -0.15 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 -0.15 -1.3125   -0.3 -0.15 -1.2375   -0.3 -0.15 -1.0125   -0.375 -0.15 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.9563   0.2253 0.01 -0.9563   0.2253 0.01 -1.05   0.2189 0.0169 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2066 0.0178 -0.9563   0.2189 0.0169 -0.9563   0.2189 0.0169 -1.05   0.2066 0.0178 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1955 0.0122 -0.9563   0.2066 0.0178 -0.9563   0.2066 0.0178 -1.05   0.1955 0.0122 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9563   0.1955 0.0122 -0.9563   0.1955 0.0122 -1.05   0.1922 0.0034 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2189 0.0169 -0.9563   0.2066 0.0178 -0.9563   0.1955 0.0122 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.9563   0.1955 0.0122 -0.9563   0.1922 0.0034 -0.9563   0.2253 0.01 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1908 -0.0174 -0.9563   0.1922 -0.0141 -0.9563   0.1922 -0.0141 -1.05   0.1908 -0.0174 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.9563   0.1908 -0.0174 -0.9563   0.1908 -0.0174 -1.05   0.1875 -0.0188 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9563   0.1922 -0.0141 -0.9563   0.1908 -0.0174 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9563   0.1908 -0.0174 -0.9563   0.1875 -0.0188 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2344 -0.0187 -1.05   0.2253 0.01 -1.05   0.2253 0.01 -0.9563   0.2344 -0.0187 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9563   0.1922 0.0034 -1.05   0.1922 -0.0141 -1.05   0.1922 -0.0141 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9563   0.2344 -0.0187 -0.9563   0.1922 -0.0141 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9563   0.1922 -0.0141 -0.9563   0.2344 -0.0187 -0.9563   0.2253 0.01 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1875 0.0703 -1.0875   0.2036 0.0735 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2036 0.0735 -1.0875   0.2173 0.0827 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2173 0.0827 -1.0875   0.2265 0.0964 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2265 0.0964 -1.0875   0.2297 0.1125 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2297 0.1125 -1.0875   0.2265 0.1286 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2265 0.1286 -1.0875   0.2173 0.1423 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2173 0.1423 -1.0875   0.2036 0.1515 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.2036 0.1515 -1.0875   0.1875 0.1547 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -1.0828   0.2036 0.0735 -1.0875   0.1875 0.0703 -1.0875   0.1875 0.0703 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -1.0828   0.2173 0.0827 -1.0875   0.2036 0.0735 -1.0875   0.2036 0.0735 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -1.0828   0.2265 0.0964 -1.0875   0.2173 0.0827 -1.0875   0.2173 0.0827 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -1.0828   0.2297 0.1125 -1.0875   0.2265 0.0964 -1.0875   0.2265 0.0964 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -1.0828   0.2265 0.1286 -1.0875   0.2297 0.1125 -1.0875   0.2297 0.1125 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -1.0828   0.2173 0.1423 -1.0875   0.2265 0.1286 -1.0875   0.2265 0.1286 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -1.0828   0.2036 0.1515 -1.0875   0.2173 0.1423 -1.0875   0.2173 0.1423 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -1.0828   0.1875 0.1547 -1.0875   0.2036 0.1515 -1.0875   0.2036 0.1515 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -1.0828   0.1875 0.0563 -1.0688   0.209 0.0605 -1.0688   0.2036 0.0735 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -1.0828   0.209 0.0605 -1.0688   0.2273 0.0727 -1.0688   0.2173 0.0827 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -1.0828   0.2273 0.0727 -1.0688   0.2395 0.091 -1.0688   0.2265 0.0964 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -1.0828   0.2395 0.091 -1.0688   0.2438 0.1125 -1.0688   0.2297 0.1125 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -1.0828   0.2438 0.1125 -1.0688   0.2395 0.134 -1.0688   0.2265 0.1286 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -1.0828   0.2395 0.134 -1.0688   0.2273 0.1523 -1.0688   0.2173 0.1423 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -1.0828   0.2273 0.1523 -1.0688   0.209 0.1645 -1.0688   0.2036 0.1515 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -1.0828   0.209 0.1645 -1.0688   0.1875 0.1688 -1.0688   0.1875 0.1547 -1.0828 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -1.0688   0.2395 0.091 -1.0688   0.2568 0.0838 -1.05   0.2625 0.1125 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.091 -1.0688   0.2273 0.0727 -1.0688   0.2405 0.0595 -1.05   0.2568 0.0838 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2273 0.0727 -1.0688   0.209 0.0605 -1.0688   0.2162 0.0432 -1.05   0.2405 0.0595 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.209 0.0605 -1.0688   0.1875 0.0563 -1.0688   0.1875 0.0375 -1.05   0.2162 0.0432 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -1.0688   0.2625 0.1125 -1.05   0.2568 0.1412 -1.05   0.2395 0.134 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.134 -1.0688   0.2568 0.1412 -1.05   0.2405 0.1655 -1.05   0.2273 0.1523 -1.0688 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2568 0.0838 -1.05   0.2625 0.0375 -1.05   0.2625 0.1125 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.0595 -1.05   0.2625 0.0375 -1.05   0.2568 0.0838 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2162 0.0432 -1.05   0.2625 0.0375 -1.05   0.2405 0.0595 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -1.05   0.2625 0.0375 -1.05   0.2162 0.0432 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -1.05   0.2568 0.1412 -1.05   0.2625 0.1125 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -1.05   0.2405 0.1655 -1.05   0.2568 0.1412 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1995 -1.05   0.2625 0.2064 -1.0529   0.2625 0.2093 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -1.0562   0.1875 0.1688 -1.0688   0.209 0.1645 -1.0688   0.2146 0.1772 -1.0547 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2146 0.1772 -1.0547   0.209 0.1645 -1.0688   0.2273 0.1523 -1.0688   0.2405 0.1655 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -1.0562   0.2146 0.1772 -1.0547   0.2299 0.2128 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2405 0.1655 -1.05   0.2625 0.2093 -1.0673   0.2299 0.2128 -1.0688   0.2146 0.1772 -1.0547 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.1655 -1.05   0.2625 0.1655 -1.05   0.2625 0.2093 -1.0673 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -1.0673   0.2625 0.1655 -1.05   0.2625 0.1995 -1.05   0.2625 0.2093 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.9563   0.1561 0.0169 -1.05   0.1497 0.01 -1.05   0.1497 0.01 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1685 0.0178 -0.9563   0.1685 0.0178 -1.05   0.1561 0.0169 -1.05   0.1561 0.0169 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1795 0.0122 -0.9563   0.1795 0.0122 -1.05   0.1685 0.0178 -1.05   0.1685 0.0178 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9563   0.1828 0.0034 -1.05   0.1795 0.0122 -1.05   0.1795 0.0122 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1561 0.0169 -0.9563   0.1795 0.0122 -0.9563   0.1685 0.0178 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.9563   0.1497 0.01 -0.9563   0.1828 0.0034 -0.9563   0.1795 0.0122 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1842 -0.0174 -0.9563   0.1842 -0.0174 -1.05   0.1828 -0.0141 -1.05   0.1828 -0.0141 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.9563   0.1875 -0.0188 -1.05   0.1842 -0.0174 -1.05   0.1842 -0.0174 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9563   0.1842 -0.0174 -0.9563   0.1828 -0.0141 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9563   0.1875 -0.0188 -0.9563   0.1842 -0.0174 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1406 -0.0187 -1.05   0.1406 -0.0187 -0.9563   0.1497 0.01 -0.9563   0.1497 0.01 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9563   0.1828 -0.0141 -0.9563   0.1828 -0.0141 -1.05   0.1828 0.0034 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9563   0.1828 -0.0141 -0.9563   0.1406 -0.0187 -0.9563 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9563   0.1497 0.01 -0.9563   0.1406 -0.0187 -0.9563   0.1828 -0.0141 -0.9563 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1714 0.0735 -1.0875   0.1875 0.0703 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1577 0.0827 -1.0875   0.1714 0.0735 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1485 0.0964 -1.0875   0.1577 0.0827 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1453 0.1125 -1.0875   0.1485 0.0964 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1485 0.1286 -1.0875   0.1453 0.1125 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1577 0.1423 -1.0875   0.1485 0.1286 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1714 0.1515 -1.0875   0.1577 0.1423 -1.0875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.0875   0.1875 0.1547 -1.0875   0.1714 0.1515 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -1.0828   0.1875 0.0703 -1.0828   0.1875 0.0703 -1.0875   0.1714 0.0735 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -1.0828   0.1714 0.0735 -1.0828   0.1714 0.0735 -1.0875   0.1577 0.0827 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -1.0828   0.1577 0.0827 -1.0828   0.1577 0.0827 -1.0875   0.1485 0.0964 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -1.0828   0.1485 0.0964 -1.0828   0.1485 0.0964 -1.0875   0.1453 0.1125 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -1.0828   0.1453 0.1125 -1.0828   0.1453 0.1125 -1.0875   0.1485 0.1286 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -1.0828   0.1485 0.1286 -1.0828   0.1485 0.1286 -1.0875   0.1577 0.1423 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -1.0828   0.1577 0.1423 -1.0828   0.1577 0.1423 -1.0875   0.1714 0.1515 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -1.0828   0.1714 0.1515 -1.0828   0.1714 0.1515 -1.0875   0.1875 0.1547 -1.0875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -1.0828   0.1714 0.0735 -1.0828   0.166 0.0605 -1.0688   0.1875 0.0563 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -1.0828   0.1577 0.0827 -1.0828   0.1477 0.0727 -1.0688   0.166 0.0605 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -1.0828   0.1485 0.0964 -1.0828   0.1355 0.091 -1.0688   0.1477 0.0727 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -1.0828   0.1453 0.1125 -1.0828   0.1313 0.1125 -1.0688   0.1355 0.091 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -1.0828   0.1485 0.1286 -1.0828   0.1355 0.134 -1.0688   0.1313 0.1125 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -1.0828   0.1577 0.1423 -1.0828   0.1477 0.1523 -1.0688   0.1355 0.134 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -1.0828   0.1714 0.1515 -1.0828   0.166 0.1645 -1.0688   0.1477 0.1523 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -1.0828   0.1875 0.1547 -1.0828   0.1875 0.1688 -1.0688   0.166 0.1645 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -1.0688   0.1125 0.1125 -1.05   0.1182 0.0838 -1.05   0.1355 0.091 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.091 -1.0688   0.1182 0.0838 -1.05   0.1345 0.0595 -1.05   0.1477 0.0727 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1477 0.0727 -1.0688   0.1345 0.0595 -1.05   0.1588 0.0432 -1.05   0.166 0.0605 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.166 0.0605 -1.0688   0.1588 0.0432 -1.05   0.1875 0.0375 -1.05   0.1875 0.0563 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -1.0688   0.1355 0.134 -1.0688   0.1182 0.1412 -1.05   0.1125 0.1125 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.134 -1.0688   0.1477 0.1523 -1.0688   0.1345 0.1655 -1.05   0.1182 0.1412 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1182 0.0838 -1.05   0.1125 0.1125 -1.05   0.1125 0.0375 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.0595 -1.05   0.1182 0.0838 -1.05   0.1125 0.0375 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1588 0.0432 -1.05   0.1345 0.0595 -1.05   0.1125 0.0375 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -1.05   0.1588 0.0432 -1.05   0.1125 0.0375 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -1.05   0.1125 0.1125 -1.05   0.1182 0.1412 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -1.05   0.1182 0.1412 -1.05   0.1345 0.1655 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1995 -1.05   0.1125 0.2093 -1.0598   0.1125 0.2064 -1.0529 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -1.0562   0.1604 0.1772 -1.0547   0.166 0.1645 -1.0688   0.1875 0.1688 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1604 0.1772 -1.0547   0.1345 0.1655 -1.05   0.1477 0.1523 -1.0688   0.166 0.1645 -1.0688 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -1.0562   0.1451 0.2128 -1.0688   0.1604 0.1772 -1.0547 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1345 0.1655 -1.05   0.1604 0.1772 -1.0547   0.1451 0.2128 -1.0688   0.1125 0.2093 -1.0673 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.1655 -1.05   0.1125 0.2093 -1.0673   0.1125 0.1655 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -1.0673   0.1125 0.2093 -1.0598   0.1125 0.1995 -1.05   0.1125 0.1655 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -1.2938   0.1497 0.01 -1.2938   0.1497 0.01 -1.2   0.1561 0.0169 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1685 0.0178 -1.2938   0.1561 0.0169 -1.2938   0.1561 0.0169 -1.2   0.1685 0.0178 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1795 0.0122 -1.2938   0.1685 0.0178 -1.2938   0.1685 0.0178 -1.2   0.1795 0.0122 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -1.2938   0.1795 0.0122 -1.2938   0.1795 0.0122 -1.2   0.1828 0.0034 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1561 0.0169 -1.2938   0.1685 0.0178 -1.2938   0.1795 0.0122 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -1.2938   0.1795 0.0122 -1.2938   0.1828 0.0034 -1.2938   0.1497 0.01 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1842 -0.0174 -1.2938   0.1828 -0.0141 -1.2938   0.1828 -0.0141 -1.2   0.1842 -0.0174 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -1.2938   0.1842 -0.0174 -1.2938   0.1842 -0.0174 -1.2   0.1875 -0.0188 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -1.2938   0.1828 -0.0141 -1.2938   0.1842 -0.0174 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -1.2938   0.1842 -0.0174 -1.2938   0.1875 -0.0188 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1406 -0.0187 -1.2   0.1497 0.01 -1.2   0.1497 0.01 -1.2938   0.1406 -0.0187 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -1.2938   0.1828 0.0034 -1.2   0.1828 -0.0141 -1.2   0.1828 -0.0141 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -1.2938   0.1406 -0.0187 -1.2938   0.1828 -0.0141 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -1.2938   0.1828 -0.0141 -1.2938   0.1406 -0.0187 -1.2938   0.1497 0.01 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1875 0.0703 -1.1625   0.1714 0.0735 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1714 0.0735 -1.1625   0.1577 0.0827 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1577 0.0827 -1.1625   0.1485 0.0964 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1485 0.0964 -1.1625   0.1453 0.1125 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1453 0.1125 -1.1625   0.1485 0.1286 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1485 0.1286 -1.1625   0.1577 0.1423 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1577 0.1423 -1.1625   0.1714 0.1515 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1714 0.1515 -1.1625   0.1875 0.1547 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -1.1672   0.1714 0.0735 -1.1625   0.1875 0.0703 -1.1625   0.1875 0.0703 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -1.1672   0.1577 0.0827 -1.1625   0.1714 0.0735 -1.1625   0.1714 0.0735 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -1.1672   0.1485 0.0964 -1.1625   0.1577 0.0827 -1.1625   0.1577 0.0827 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -1.1672   0.1453 0.1125 -1.1625   0.1485 0.0964 -1.1625   0.1485 0.0964 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -1.1672   0.1485 0.1286 -1.1625   0.1453 0.1125 -1.1625   0.1453 0.1125 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -1.1672   0.1577 0.1423 -1.1625   0.1485 0.1286 -1.1625   0.1485 0.1286 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -1.1672   0.1714 0.1515 -1.1625   0.1577 0.1423 -1.1625   0.1577 0.1423 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -1.1672   0.1875 0.1547 -1.1625   0.1714 0.1515 -1.1625   0.1714 0.1515 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -1.1672   0.1875 0.0563 -1.1813   0.166 0.0605 -1.1813   0.1714 0.0735 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -1.1672   0.166 0.0605 -1.1813   0.1477 0.0727 -1.1813   0.1577 0.0827 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -1.1672   0.1477 0.0727 -1.1813   0.1355 0.091 -1.1813   0.1485 0.0964 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -1.1672   0.1355 0.091 -1.1813   0.1313 0.1125 -1.1813   0.1453 0.1125 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -1.1672   0.1313 0.1125 -1.1813   0.1355 0.134 -1.1813   0.1485 0.1286 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -1.1672   0.1355 0.134 -1.1813   0.1477 0.1523 -1.1813   0.1577 0.1423 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -1.1672   0.1477 0.1523 -1.1813   0.166 0.1645 -1.1813   0.1714 0.1515 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -1.1672   0.166 0.1645 -1.1813   0.1875 0.1688 -1.1813   0.1875 0.1547 -1.1672 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -1.1813   0.1355 0.091 -1.1813   0.1182 0.0838 -1.2   0.1125 0.1125 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.091 -1.1813   0.1477 0.0727 -1.1813   0.1345 0.0595 -1.2   0.1182 0.0838 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1477 0.0727 -1.1813   0.166 0.0605 -1.1813   0.1588 0.0432 -1.2   0.1345 0.0595 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.166 0.0605 -1.1813   0.1875 0.0563 -1.1813   0.1875 0.0375 -1.2   0.1588 0.0432 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -1.1813   0.1125 0.1125 -1.2   0.1182 0.1412 -1.2   0.1355 0.134 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.134 -1.1813   0.1182 0.1412 -1.2   0.1345 0.1655 -1.2   0.1477 0.1523 -1.1813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1182 0.0838 -1.2   0.1125 0.0375 -1.2   0.1125 0.1125 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.0595 -1.2   0.1125 0.0375 -1.2   0.1182 0.0838 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1588 0.0432 -1.2   0.1125 0.0375 -1.2   0.1345 0.0595 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -1.2   0.1125 0.0375 -1.2   0.1588 0.0432 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -1.2   0.1182 0.1412 -1.2   0.1125 0.1125 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -1.2   0.1345 0.1655 -1.2   0.1182 0.1412 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1995 -1.2   0.1125 0.2064 -1.1971   0.1125 0.2093 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -1.1938   0.1875 0.1688 -1.1813   0.166 0.1645 -1.1813   0.1604 0.1772 -1.1954 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1604 0.1772 -1.1954   0.166 0.1645 -1.1813   0.1477 0.1523 -1.1813   0.1345 0.1655 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -1.1938   0.1604 0.1772 -1.1954   0.1451 0.2128 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1345 0.1655 -1.2   0.1125 0.2093 -1.1827   0.1451 0.2128 -1.1813   0.1604 0.1772 -1.1954 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.1655 -1.2   0.1125 0.1655 -1.2   0.1125 0.2093 -1.1827 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -1.1827   0.1125 0.1655 -1.2   0.1125 0.1995 -1.2   0.1125 0.2093 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -1.2938   0.2189 0.0169 -1.2   0.2253 0.01 -1.2   0.2253 0.01 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2066 0.0178 -1.2938   0.2066 0.0178 -1.2   0.2189 0.0169 -1.2   0.2189 0.0169 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1955 0.0122 -1.2938   0.1955 0.0122 -1.2   0.2066 0.0178 -1.2   0.2066 0.0178 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -1.2938   0.1922 0.0034 -1.2   0.1955 0.0122 -1.2   0.1955 0.0122 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2189 0.0169 -1.2938   0.1955 0.0122 -1.2938   0.2066 0.0178 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -1.2938   0.2253 0.01 -1.2938   0.1922 0.0034 -1.2938   0.1955 0.0122 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1908 -0.0174 -1.2938   0.1908 -0.0174 -1.2   0.1922 -0.0141 -1.2   0.1922 -0.0141 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -1.2938   0.1875 -0.0188 -1.2   0.1908 -0.0174 -1.2   0.1908 -0.0174 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -1.2938   0.1908 -0.0174 -1.2938   0.1922 -0.0141 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -1.2938   0.1875 -0.0188 -1.2938   0.1908 -0.0174 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2344 -0.0187 -1.2   0.2344 -0.0187 -1.2938   0.2253 0.01 -1.2938   0.2253 0.01 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -1.2938   0.1922 -0.0141 -1.2938   0.1922 -0.0141 -1.2   0.1922 0.0034 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -1.2938   0.1922 -0.0141 -1.2938   0.2344 -0.0187 -1.2938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -1.2938   0.2253 0.01 -1.2938   0.2344 -0.0187 -1.2938   0.1922 -0.0141 -1.2938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2036 0.0735 -1.1625   0.1875 0.0703 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2173 0.0827 -1.1625   0.2036 0.0735 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2265 0.0964 -1.1625   0.2173 0.0827 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2297 0.1125 -1.1625   0.2265 0.0964 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2265 0.1286 -1.1625   0.2297 0.1125 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2173 0.1423 -1.1625   0.2265 0.1286 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.2036 0.1515 -1.1625   0.2173 0.1423 -1.1625 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -1.1625   0.1875 0.1547 -1.1625   0.2036 0.1515 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -1.1672   0.1875 0.0703 -1.1672   0.1875 0.0703 -1.1625   0.2036 0.0735 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -1.1672   0.2036 0.0735 -1.1672   0.2036 0.0735 -1.1625   0.2173 0.0827 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -1.1672   0.2173 0.0827 -1.1672   0.2173 0.0827 -1.1625   0.2265 0.0964 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -1.1672   0.2265 0.0964 -1.1672   0.2265 0.0964 -1.1625   0.2297 0.1125 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -1.1672   0.2297 0.1125 -1.1672   0.2297 0.1125 -1.1625   0.2265 0.1286 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -1.1672   0.2265 0.1286 -1.1672   0.2265 0.1286 -1.1625   0.2173 0.1423 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -1.1672   0.2173 0.1423 -1.1672   0.2173 0.1423 -1.1625   0.2036 0.1515 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -1.1672   0.2036 0.1515 -1.1672   0.2036 0.1515 -1.1625   0.1875 0.1547 -1.1625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -1.1672   0.2036 0.0735 -1.1672   0.209 0.0605 -1.1813   0.1875 0.0563 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -1.1672   0.2173 0.0827 -1.1672   0.2273 0.0727 -1.1813   0.209 0.0605 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -1.1672   0.2265 0.0964 -1.1672   0.2395 0.091 -1.1813   0.2273 0.0727 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -1.1672   0.2297 0.1125 -1.1672   0.2438 0.1125 -1.1813   0.2395 0.091 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -1.1672   0.2265 0.1286 -1.1672   0.2395 0.134 -1.1813   0.2438 0.1125 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -1.1672   0.2173 0.1423 -1.1672   0.2273 0.1523 -1.1813   0.2395 0.134 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -1.1672   0.2036 0.1515 -1.1672   0.209 0.1645 -1.1813   0.2273 0.1523 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -1.1672   0.1875 0.1547 -1.1672   0.1875 0.1688 -1.1813   0.209 0.1645 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -1.1813   0.2625 0.1125 -1.2   0.2568 0.0838 -1.2   0.2395 0.091 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.091 -1.1813   0.2568 0.0838 -1.2   0.2405 0.0595 -1.2   0.2273 0.0727 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2273 0.0727 -1.1813   0.2405 0.0595 -1.2   0.2162 0.0432 -1.2   0.209 0.0605 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.209 0.0605 -1.1813   0.2162 0.0432 -1.2   0.1875 0.0375 -1.2   0.1875 0.0563 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -1.1813   0.2395 0.134 -1.1813   0.2568 0.1412 -1.2   0.2625 0.1125 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.134 -1.1813   0.2273 0.1523 -1.1813   0.2405 0.1655 -1.2   0.2568 0.1412 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2568 0.0838 -1.2   0.2625 0.1125 -1.2   0.2625 0.0375 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.0595 -1.2   0.2568 0.0838 -1.2   0.2625 0.0375 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2162 0.0432 -1.2   0.2405 0.0595 -1.2   0.2625 0.0375 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -1.2   0.2162 0.0432 -1.2   0.2625 0.0375 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -1.2   0.2625 0.1125 -1.2   0.2568 0.1412 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -1.2   0.2568 0.1412 -1.2   0.2405 0.1655 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1995 -1.2   0.2625 0.2093 -1.1903   0.2625 0.2064 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -1.1938   0.2146 0.1772 -1.1954   0.209 0.1645 -1.1813   0.1875 0.1688 -1.1813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2146 0.1772 -1.1954   0.2405 0.1655 -1.2   0.2273 0.1523 -1.1813   0.209 0.1645 -1.1813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -1.1938   0.2299 0.2128 -1.1813   0.2146 0.1772 -1.1954 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2405 0.1655 -1.2   0.2146 0.1772 -1.1954   0.2299 0.2128 -1.1813   0.2625 0.2093 -1.1827 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.1655 -1.2   0.2625 0.2093 -1.1827   0.2625 0.1655 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -1.1827   0.2625 0.2093 -1.1903   0.2625 0.1995 -1.2   0.2625 0.1655 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.075 0.1965 -1.0598   0.075 0.1965 -1.1903   0.0424 -0.0188 -1.1903   0.0424 -0.0188 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0452 -0.0188 -1.0529   0.0521 -0.0188 -1.05   0.0848 0.1965 -1.05   0.0779 0.1965 -1.0529 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0424 -0.0188 -1.0598   0.0452 -0.0188 -1.0529   0.0779 0.1965 -1.0529   0.075 0.1965 -1.0598 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -1.05   0.0848 0.2034 -1.0529   0.0779 0.1965 -1.0529 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0779 0.2034 -1.0598   0.075 0.1965 -1.0598   0.0779 0.1965 -1.0529 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2034 -1.0529   0.0779 0.2034 -1.0598   0.0779 0.1965 -1.0529 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -1.0598   0.0779 0.2034 -1.0598   0.0848 0.2034 -1.0529 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0779 0.2034 -1.0598   0.0848 0.2063 -1.0598   0.0848 0.2063 -1.1903   0.0779 0.2034 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.075 0.1965 -1.0598   0.0779 0.2034 -1.0598   0.0779 0.2034 -1.1903   0.075 0.1965 -1.1903 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -1.2   0.0779 0.1965 -1.1971   0.0848 0.2034 -1.1971 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0779 0.2034 -1.1903   0.0779 0.1965 -1.1971   0.075 0.1965 -1.1903 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2034 -1.1971   0.0779 0.1965 -1.1971   0.0779 0.2034 -1.1903 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -1.1903   0.0848 0.2034 -1.1971   0.0779 0.2034 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0452 -0.0188 -1.1971   0.0779 0.1965 -1.1971   0.0848 0.1965 -1.2   0.0521 -0.0188 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0424 -0.0188 -1.1903   0.075 0.1965 -1.1903   0.0779 0.1965 -1.1971   0.0452 -0.0188 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 0.1965 -1.1903   0.3 0.1965 -1.0598   0.3326 -0.0188 -1.0598   0.3326 -0.0188 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3298 -0.0188 -1.0529   0.2971 0.1965 -1.0529   0.2903 0.1965 -1.05   0.3229 -0.0188 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3326 -0.0188 -1.0598   0.3 0.1965 -1.0598   0.2971 0.1965 -1.0529   0.3298 -0.0188 -1.0529 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -1.05   0.2971 0.1965 -1.0529   0.2903 0.2034 -1.0529 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2971 0.2034 -1.0598   0.2971 0.1965 -1.0529   0.3 0.1965 -1.0598 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2034 -1.0529   0.2971 0.1965 -1.0529   0.2971 0.2034 -1.0598 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -1.0598   0.2903 0.2034 -1.0529   0.2971 0.2034 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2971 0.2034 -1.0598   0.2971 0.2034 -1.1903   0.2903 0.2063 -1.1903   0.2903 0.2063 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 0.1965 -1.0598   0.3 0.1965 -1.1903   0.2971 0.2034 -1.1903   0.2971 0.2034 -1.0598 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -1.2   0.2903 0.2034 -1.1971   0.2971 0.1965 -1.1971 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2971 0.2034 -1.1903   0.3 0.1965 -1.1903   0.2971 0.1965 -1.1971 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2034 -1.1971   0.2971 0.2034 -1.1903   0.2971 0.1965 -1.1971 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -1.1903   0.2971 0.2034 -1.1903   0.2903 0.2034 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3298 -0.0188 -1.1971   0.3229 -0.0188 -1.2   0.2903 0.1965 -1.2   0.2971 0.1965 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3326 -0.0188 -1.1903   0.3298 -0.0188 -1.1971   0.2971 0.1965 -1.1971   0.3 0.1965 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2034 -1.0529   0.2625 0.2064 -1.0529   0.2625 0.1995 -1.05   0.2903 0.1965 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -1.0598   0.2625 0.2093 -1.0598   0.2625 0.2064 -1.0529   0.2903 0.2034 -1.0529 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2034 -1.0529   0.0848 0.1965 -1.05   0.1125 0.1995 -1.05   0.1125 0.2064 -1.0529 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -1.0598   0.0848 0.2034 -1.0529   0.1125 0.2064 -1.0529   0.1125 0.2093 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2034 -1.1971   0.1125 0.2064 -1.1971   0.1125 0.1995 -1.2   0.0848 0.1965 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -1.1903   0.1125 0.2093 -1.1903   0.1125 0.2064 -1.1971   0.0848 0.2034 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2034 -1.1971   0.2903 0.1965 -1.2   0.2625 0.1995 -1.2   0.2625 0.2064 -1.1971 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -1.1903   0.2903 0.2034 -1.1971   0.2625 0.2064 -1.1971   0.2625 0.2093 -1.1903 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.2093 -1.0673   0.2625 0.2093 -1.0598   0.2903 0.2063 -1.0598 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -1.0598   0.2903 0.2063 -1.1903   0.2625 0.2093 -1.1827   0.2625 0.2093 -1.0673 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -1.1903   0.2625 0.2093 -1.1903   0.2625 0.2093 -1.1827 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -1.1827   0.2299 0.2128 -1.1813   0.2299 0.2128 -1.0688   0.2625 0.2093 -1.0673 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2299 0.2128 -1.1813   0.1451 0.2128 -1.1813   0.1451 0.2128 -1.0688   0.2299 0.2128 -1.0688 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -1.0673   0.1451 0.2128 -1.0688   0.1451 0.2128 -1.1813   0.1125 0.2093 -1.1827 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.2093 -1.1827   0.1125 0.2093 -1.1903   0.0848 0.2063 -1.1903 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -1.1903   0.0848 0.2063 -1.0598   0.1125 0.2093 -1.0673   0.1125 0.2093 -1.1827 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -1.0598   0.1125 0.2093 -1.0598   0.1125 0.2093 -1.0673 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -1.05   0.2903 0.1965 -1.05   0.2625 0.1995 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.1965 -1.05   0.2625 0.1655 -1.05   0.2625 0.1125 -1.05   0.3229 -0.0188 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.3229 -0.0188 -1.05   0.2625 0.1125 -1.05   0.2625 0.0375 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.0375 -1.05   0.0521 -0.0188 -1.05   0.3229 -0.0188 -1.05   0.2625 0.0375 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0521 -0.0188 -1.05   0.1125 0.0375 -1.05   0.1125 0.1125 -1.05 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.1655 -1.05   0.0848 0.1965 -1.05   0.0521 -0.0188 -1.05   0.1125 0.1125 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -1.05   0.1125 0.1655 -1.05   0.1125 0.1995 -1.05 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -1.0562   0.2299 0.2128 -1.0688   0.1451 0.2128 -1.0688 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2299 0.2128 -1.1813   0.1875 0.1811 -1.1938   0.1451 0.2128 -1.1813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -1.2   0.0848 0.1965 -1.2   0.1125 0.1995 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.1965 -1.2   0.1125 0.1655 -1.2   0.1125 0.1125 -1.2   0.0521 -0.0188 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0521 -0.0188 -1.2   0.1125 0.1125 -1.2   0.1125 0.0375 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.0375 -1.2   0.3229 -0.0188 -1.2   0.0521 -0.0188 -1.2   0.1125 0.0375 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.3229 -0.0188 -1.2   0.2625 0.0375 -1.2   0.2625 0.1125 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.1655 -1.2   0.2903 0.1965 -1.2   0.3229 -0.0188 -1.2   0.2625 0.1125 -1.2 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -1.2   0.2625 0.1655 -1.2   0.2625 0.1995 -1.2 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -0.8625   0.3 -0.075 -0.8625   0.3 -0.075 -0.6375   -0.3 -0.075 -0.6375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -0.8625   -0.3 -0.15 -0.8625   0.3 -0.15 -0.8625   0.3 -0.075 -0.8625 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.3 -0.075 -0.6375   -0.3 -0.15 -0.6375   -0.3 -0.15 -0.8625   -0.3 -0.075 -0.8625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 -0.075 -0.6375   0.3 -0.15 -0.6375   -0.3 -0.15 -0.6375   -0.3 -0.075 -0.6375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 -0.075 -0.8625   0.3 -0.15 -0.8625   0.3 -0.15 -0.6375   0.3 -0.075 -0.6375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 0 -0.9375   -0.375 0 -0.5625   0 0 -0.5625   0 0 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 0 -0.5625   -0.375 -0.15 -0.5625   0 -0.15 -0.5625   0 0 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 0 -0.9375   -0.375 -0.15 -0.9375   -0.375 -0.15 -0.5625   -0.375 0 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0 0 -0.5625   0 -0.0188 -0.5625   0 -0.0188 -0.9375   0 0 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.0188 -0.5625   0.375 -0.0188 -0.9375   0 -0.0188 -0.9375   0 -0.0188 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0 -0.0188 -0.5625   0 -0.15 -0.5625   0.375 -0.15 -0.5625   0.375 -0.0188 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.0188 -0.5625   0.375 -0.15 -0.5625   0.375 -0.15 -0.9375   0.375 -0.0188 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.15 -0.9375   0.3 -0.15 -0.8625   -0.3 -0.15 -0.8625   -0.375 -0.15 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.375 -0.15 -0.5625   0.3 -0.15 -0.6375   0.3 -0.15 -0.8625   0.375 -0.15 -0.9375 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 -0.15 -0.5625   -0.3 -0.15 -0.6375   0.3 -0.15 -0.6375   0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray -0.375 -0.15 -0.9375   -0.3 -0.15 -0.8625   -0.3 -0.15 -0.6375   -0.375 -0.15 -0.5625 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.5813   0.2253 0.01 -0.5813   0.2253 0.01 -0.675   0.2189 0.0169 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2066 0.0178 -0.5813   0.2189 0.0169 -0.5813   0.2189 0.0169 -0.675   0.2066 0.0178 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1955 0.0122 -0.5813   0.2066 0.0178 -0.5813   0.2066 0.0178 -0.675   0.1955 0.0122 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.5813   0.1955 0.0122 -0.5813   0.1955 0.0122 -0.675   0.1922 0.0034 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2189 0.0169 -0.5813   0.2066 0.0178 -0.5813   0.1955 0.0122 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.5813   0.1955 0.0122 -0.5813   0.1922 0.0034 -0.5813   0.2253 0.01 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1908 -0.0174 -0.5813   0.1922 -0.0141 -0.5813   0.1922 -0.0141 -0.675   0.1908 -0.0174 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.5813   0.1908 -0.0174 -0.5813   0.1908 -0.0174 -0.675   0.1875 -0.0188 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.5813   0.1922 -0.0141 -0.5813   0.1908 -0.0174 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.5813   0.1908 -0.0174 -0.5813   0.1875 -0.0188 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2344 -0.0187 -0.675   0.2253 0.01 -0.675   0.2253 0.01 -0.5813   0.2344 -0.0187 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.5813   0.1922 0.0034 -0.675   0.1922 -0.0141 -0.675   0.1922 -0.0141 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.5813   0.2344 -0.0187 -0.5813   0.1922 -0.0141 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.5813   0.1922 -0.0141 -0.5813   0.2344 -0.0187 -0.5813   0.2253 0.01 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1875 0.0703 -0.7125   0.2036 0.0735 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2036 0.0735 -0.7125   0.2173 0.0827 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2173 0.0827 -0.7125   0.2265 0.0964 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2265 0.0964 -0.7125   0.2297 0.1125 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2297 0.1125 -0.7125   0.2265 0.1286 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2265 0.1286 -0.7125   0.2173 0.1423 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2173 0.1423 -0.7125   0.2036 0.1515 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.2036 0.1515 -0.7125   0.1875 0.1547 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -0.7078   0.2036 0.0735 -0.7125   0.1875 0.0703 -0.7125   0.1875 0.0703 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -0.7078   0.2173 0.0827 -0.7125   0.2036 0.0735 -0.7125   0.2036 0.0735 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -0.7078   0.2265 0.0964 -0.7125   0.2173 0.0827 -0.7125   0.2173 0.0827 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -0.7078   0.2297 0.1125 -0.7125   0.2265 0.0964 -0.7125   0.2265 0.0964 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -0.7078   0.2265 0.1286 -0.7125   0.2297 0.1125 -0.7125   0.2297 0.1125 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -0.7078   0.2173 0.1423 -0.7125   0.2265 0.1286 -0.7125   0.2265 0.1286 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -0.7078   0.2036 0.1515 -0.7125   0.2173 0.1423 -0.7125   0.2173 0.1423 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -0.7078   0.1875 0.1547 -0.7125   0.2036 0.1515 -0.7125   0.2036 0.1515 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -0.7078   0.1875 0.0563 -0.6938   0.209 0.0605 -0.6938   0.2036 0.0735 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -0.7078   0.209 0.0605 -0.6938   0.2273 0.0727 -0.6938   0.2173 0.0827 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -0.7078   0.2273 0.0727 -0.6938   0.2395 0.091 -0.6938   0.2265 0.0964 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -0.7078   0.2395 0.091 -0.6938   0.2438 0.1125 -0.6938   0.2297 0.1125 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -0.7078   0.2438 0.1125 -0.6938   0.2395 0.134 -0.6938   0.2265 0.1286 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -0.7078   0.2395 0.134 -0.6938   0.2273 0.1523 -0.6938   0.2173 0.1423 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -0.7078   0.2273 0.1523 -0.6938   0.209 0.1645 -0.6938   0.2036 0.1515 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -0.7078   0.209 0.1645 -0.6938   0.1875 0.1688 -0.6938   0.1875 0.1547 -0.7078 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -0.6938   0.2395 0.091 -0.6938   0.2568 0.0838 -0.675   0.2625 0.1125 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.091 -0.6938   0.2273 0.0727 -0.6938   0.2405 0.0595 -0.675   0.2568 0.0838 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2273 0.0727 -0.6938   0.209 0.0605 -0.6938   0.2162 0.0432 -0.675   0.2405 0.0595 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.209 0.0605 -0.6938   0.1875 0.0563 -0.6938   0.1875 0.0375 -0.675   0.2162 0.0432 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -0.6938   0.2625 0.1125 -0.675   0.2568 0.1412 -0.675   0.2395 0.134 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.134 -0.6938   0.2568 0.1412 -0.675   0.2405 0.1655 -0.675   0.2273 0.1523 -0.6938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2568 0.0838 -0.675   0.2625 0.0375 -0.675   0.2625 0.1125 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.0595 -0.675   0.2625 0.0375 -0.675   0.2568 0.0838 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2162 0.0432 -0.675   0.2625 0.0375 -0.675   0.2405 0.0595 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -0.675   0.2625 0.0375 -0.675   0.2162 0.0432 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -0.675   0.2568 0.1412 -0.675   0.2625 0.1125 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -0.675   0.2405 0.1655 -0.675   0.2568 0.1412 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1995 -0.675   0.2625 0.2064 -0.6779   0.2625 0.2093 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -0.6812   0.1875 0.1688 -0.6938   0.209 0.1645 -0.6938   0.2146 0.1772 -0.6797 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2146 0.1772 -0.6797   0.209 0.1645 -0.6938   0.2273 0.1523 -0.6938   0.2405 0.1655 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -0.6812   0.2146 0.1772 -0.6797   0.2299 0.2128 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2405 0.1655 -0.675   0.2625 0.2093 -0.6923   0.2299 0.2128 -0.6938   0.2146 0.1772 -0.6797 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.1655 -0.675   0.2625 0.1655 -0.675   0.2625 0.2093 -0.6923 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -0.6923   0.2625 0.1655 -0.675   0.2625 0.1995 -0.675   0.2625 0.2093 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.5813   0.1561 0.0169 -0.675   0.1497 0.01 -0.675   0.1497 0.01 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1685 0.0178 -0.5813   0.1685 0.0178 -0.675   0.1561 0.0169 -0.675   0.1561 0.0169 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1795 0.0122 -0.5813   0.1795 0.0122 -0.675   0.1685 0.0178 -0.675   0.1685 0.0178 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.5813   0.1828 0.0034 -0.675   0.1795 0.0122 -0.675   0.1795 0.0122 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1561 0.0169 -0.5813   0.1795 0.0122 -0.5813   0.1685 0.0178 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.5813   0.1497 0.01 -0.5813   0.1828 0.0034 -0.5813   0.1795 0.0122 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1842 -0.0174 -0.5813   0.1842 -0.0174 -0.675   0.1828 -0.0141 -0.675   0.1828 -0.0141 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.5813   0.1875 -0.0188 -0.675   0.1842 -0.0174 -0.675   0.1842 -0.0174 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.5813   0.1842 -0.0174 -0.5813   0.1828 -0.0141 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.5813   0.1875 -0.0188 -0.5813   0.1842 -0.0174 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1406 -0.0187 -0.675   0.1406 -0.0187 -0.5813   0.1497 0.01 -0.5813   0.1497 0.01 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.5813   0.1828 -0.0141 -0.5813   0.1828 -0.0141 -0.675   0.1828 0.0034 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.5813   0.1828 -0.0141 -0.5813   0.1406 -0.0187 -0.5813 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.5813   0.1497 0.01 -0.5813   0.1406 -0.0187 -0.5813   0.1828 -0.0141 -0.5813 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1714 0.0735 -0.7125   0.1875 0.0703 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1577 0.0827 -0.7125   0.1714 0.0735 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1485 0.0964 -0.7125   0.1577 0.0827 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1453 0.1125 -0.7125   0.1485 0.0964 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1485 0.1286 -0.7125   0.1453 0.1125 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1577 0.1423 -0.7125   0.1485 0.1286 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1714 0.1515 -0.7125   0.1577 0.1423 -0.7125 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7125   0.1875 0.1547 -0.7125   0.1714 0.1515 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -0.7078   0.1875 0.0703 -0.7078   0.1875 0.0703 -0.7125   0.1714 0.0735 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -0.7078   0.1714 0.0735 -0.7078   0.1714 0.0735 -0.7125   0.1577 0.0827 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -0.7078   0.1577 0.0827 -0.7078   0.1577 0.0827 -0.7125   0.1485 0.0964 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -0.7078   0.1485 0.0964 -0.7078   0.1485 0.0964 -0.7125   0.1453 0.1125 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -0.7078   0.1453 0.1125 -0.7078   0.1453 0.1125 -0.7125   0.1485 0.1286 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -0.7078   0.1485 0.1286 -0.7078   0.1485 0.1286 -0.7125   0.1577 0.1423 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -0.7078   0.1577 0.1423 -0.7078   0.1577 0.1423 -0.7125   0.1714 0.1515 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -0.7078   0.1714 0.1515 -0.7078   0.1714 0.1515 -0.7125   0.1875 0.1547 -0.7125 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -0.7078   0.1714 0.0735 -0.7078   0.166 0.0605 -0.6938   0.1875 0.0563 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -0.7078   0.1577 0.0827 -0.7078   0.1477 0.0727 -0.6938   0.166 0.0605 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -0.7078   0.1485 0.0964 -0.7078   0.1355 0.091 -0.6938   0.1477 0.0727 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -0.7078   0.1453 0.1125 -0.7078   0.1313 0.1125 -0.6938   0.1355 0.091 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -0.7078   0.1485 0.1286 -0.7078   0.1355 0.134 -0.6938   0.1313 0.1125 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -0.7078   0.1577 0.1423 -0.7078   0.1477 0.1523 -0.6938   0.1355 0.134 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -0.7078   0.1714 0.1515 -0.7078   0.166 0.1645 -0.6938   0.1477 0.1523 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -0.7078   0.1875 0.1547 -0.7078   0.1875 0.1688 -0.6938   0.166 0.1645 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -0.6938   0.1125 0.1125 -0.675   0.1182 0.0838 -0.675   0.1355 0.091 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.091 -0.6938   0.1182 0.0838 -0.675   0.1345 0.0595 -0.675   0.1477 0.0727 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1477 0.0727 -0.6938   0.1345 0.0595 -0.675   0.1588 0.0432 -0.675   0.166 0.0605 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.166 0.0605 -0.6938   0.1588 0.0432 -0.675   0.1875 0.0375 -0.675   0.1875 0.0563 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -0.6938   0.1355 0.134 -0.6938   0.1182 0.1412 -0.675   0.1125 0.1125 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.134 -0.6938   0.1477 0.1523 -0.6938   0.1345 0.1655 -0.675   0.1182 0.1412 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1182 0.0838 -0.675   0.1125 0.1125 -0.675   0.1125 0.0375 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.0595 -0.675   0.1182 0.0838 -0.675   0.1125 0.0375 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1588 0.0432 -0.675   0.1345 0.0595 -0.675   0.1125 0.0375 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -0.675   0.1588 0.0432 -0.675   0.1125 0.0375 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -0.675   0.1125 0.1125 -0.675   0.1182 0.1412 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -0.675   0.1182 0.1412 -0.675   0.1345 0.1655 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1995 -0.675   0.1125 0.2093 -0.6848   0.1125 0.2064 -0.6779 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -0.6812   0.1604 0.1772 -0.6797   0.166 0.1645 -0.6938   0.1875 0.1688 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1604 0.1772 -0.6797   0.1345 0.1655 -0.675   0.1477 0.1523 -0.6938   0.166 0.1645 -0.6938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -0.6812   0.1451 0.2128 -0.6938   0.1604 0.1772 -0.6797 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1345 0.1655 -0.675   0.1604 0.1772 -0.6797   0.1451 0.2128 -0.6938   0.1125 0.2093 -0.6923 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.1655 -0.675   0.1125 0.2093 -0.6923   0.1125 0.1655 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -0.6923   0.1125 0.2093 -0.6848   0.1125 0.1995 -0.675   0.1125 0.1655 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.9188   0.1497 0.01 -0.9188   0.1497 0.01 -0.825   0.1561 0.0169 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1685 0.0178 -0.9188   0.1561 0.0169 -0.9188   0.1561 0.0169 -0.825   0.1685 0.0178 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1795 0.0122 -0.9188   0.1685 0.0178 -0.9188   0.1685 0.0178 -0.825   0.1795 0.0122 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9188   0.1795 0.0122 -0.9188   0.1795 0.0122 -0.825   0.1828 0.0034 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1561 0.0169 -0.9188   0.1685 0.0178 -0.9188   0.1795 0.0122 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1561 0.0169 -0.9188   0.1795 0.0122 -0.9188   0.1828 0.0034 -0.9188   0.1497 0.01 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1842 -0.0174 -0.9188   0.1828 -0.0141 -0.9188   0.1828 -0.0141 -0.825   0.1842 -0.0174 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.9188   0.1842 -0.0174 -0.9188   0.1842 -0.0174 -0.825   0.1875 -0.0188 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9188   0.1828 -0.0141 -0.9188   0.1842 -0.0174 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9188   0.1842 -0.0174 -0.9188   0.1875 -0.0188 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1406 -0.0187 -0.825   0.1497 0.01 -0.825   0.1497 0.01 -0.9188   0.1406 -0.0187 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9188   0.1828 0.0034 -0.825   0.1828 -0.0141 -0.825   0.1828 -0.0141 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1828 -0.0188 -0.9188   0.1406 -0.0187 -0.9188   0.1828 -0.0141 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1828 0.0034 -0.9188   0.1828 -0.0141 -0.9188   0.1406 -0.0187 -0.9188   0.1497 0.01 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1875 0.0703 -0.7875   0.1714 0.0735 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1714 0.0735 -0.7875   0.1577 0.0827 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1577 0.0827 -0.7875   0.1485 0.0964 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1485 0.0964 -0.7875   0.1453 0.1125 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1453 0.1125 -0.7875   0.1485 0.1286 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1485 0.1286 -0.7875   0.1577 0.1423 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1577 0.1423 -0.7875   0.1714 0.1515 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1714 0.1515 -0.7875   0.1875 0.1547 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -0.7922   0.1714 0.0735 -0.7875   0.1875 0.0703 -0.7875   0.1875 0.0703 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -0.7922   0.1577 0.0827 -0.7875   0.1714 0.0735 -0.7875   0.1714 0.0735 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -0.7922   0.1485 0.0964 -0.7875   0.1577 0.0827 -0.7875   0.1577 0.0827 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -0.7922   0.1453 0.1125 -0.7875   0.1485 0.0964 -0.7875   0.1485 0.0964 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -0.7922   0.1485 0.1286 -0.7875   0.1453 0.1125 -0.7875   0.1453 0.1125 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -0.7922   0.1577 0.1423 -0.7875   0.1485 0.1286 -0.7875   0.1485 0.1286 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -0.7922   0.1714 0.1515 -0.7875   0.1577 0.1423 -0.7875   0.1577 0.1423 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -0.7922   0.1875 0.1547 -0.7875   0.1714 0.1515 -0.7875   0.1714 0.1515 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -0.7922   0.1875 0.0563 -0.8063   0.166 0.0605 -0.8063   0.1714 0.0735 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.0735 -0.7922   0.166 0.0605 -0.8063   0.1477 0.0727 -0.8063   0.1577 0.0827 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.0827 -0.7922   0.1477 0.0727 -0.8063   0.1355 0.091 -0.8063   0.1485 0.0964 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.0964 -0.7922   0.1355 0.091 -0.8063   0.1313 0.1125 -0.8063   0.1453 0.1125 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1453 0.1125 -0.7922   0.1313 0.1125 -0.8063   0.1355 0.134 -0.8063   0.1485 0.1286 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1485 0.1286 -0.7922   0.1355 0.134 -0.8063   0.1477 0.1523 -0.8063   0.1577 0.1423 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1577 0.1423 -0.7922   0.1477 0.1523 -0.8063   0.166 0.1645 -0.8063   0.1714 0.1515 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1714 0.1515 -0.7922   0.166 0.1645 -0.8063   0.1875 0.1688 -0.8063   0.1875 0.1547 -0.7922 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -0.8063   0.1355 0.091 -0.8063   0.1182 0.0838 -0.825   0.1125 0.1125 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.091 -0.8063   0.1477 0.0727 -0.8063   0.1345 0.0595 -0.825   0.1182 0.0838 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1477 0.0727 -0.8063   0.166 0.0605 -0.8063   0.1588 0.0432 -0.825   0.1345 0.0595 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.166 0.0605 -0.8063   0.1875 0.0563 -0.8063   0.1875 0.0375 -0.825   0.1588 0.0432 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1313 0.1125 -0.8063   0.1125 0.1125 -0.825   0.1182 0.1412 -0.825   0.1355 0.134 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1355 0.134 -0.8063   0.1182 0.1412 -0.825   0.1345 0.1655 -0.825   0.1477 0.1523 -0.8063 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1182 0.0838 -0.825   0.1125 0.0375 -0.825   0.1125 0.1125 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.0595 -0.825   0.1125 0.0375 -0.825   0.1182 0.0838 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1588 0.0432 -0.825   0.1125 0.0375 -0.825   0.1345 0.0595 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -0.825   0.1125 0.0375 -0.825   0.1588 0.0432 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -0.825   0.1182 0.1412 -0.825   0.1125 0.1125 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -0.825   0.1345 0.1655 -0.825   0.1182 0.1412 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1995 -0.825   0.1125 0.2064 -0.8221   0.1125 0.2093 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -0.8188   0.1875 0.1688 -0.8063   0.166 0.1645 -0.8063   0.1604 0.1772 -0.8204 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1604 0.1772 -0.8204   0.166 0.1645 -0.8063   0.1477 0.1523 -0.8063   0.1345 0.1655 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -0.8188   0.1604 0.1772 -0.8204   0.1451 0.2128 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1345 0.1655 -0.825   0.1125 0.2093 -0.8077   0.1451 0.2128 -0.8063   0.1604 0.1772 -0.8204 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1345 0.1655 -0.825   0.1125 0.1655 -0.825   0.1125 0.2093 -0.8077 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -0.8077   0.1125 0.1655 -0.825   0.1125 0.1995 -0.825   0.1125 0.2093 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.9188   0.2189 0.0169 -0.825   0.2253 0.01 -0.825   0.2253 0.01 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2066 0.0178 -0.9188   0.2066 0.0178 -0.825   0.2189 0.0169 -0.825   0.2189 0.0169 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1955 0.0122 -0.9188   0.1955 0.0122 -0.825   0.2066 0.0178 -0.825   0.2066 0.0178 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9188   0.1922 0.0034 -0.825   0.1955 0.0122 -0.825   0.1955 0.0122 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2189 0.0169 -0.9188   0.1955 0.0122 -0.9188   0.2066 0.0178 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2189 0.0169 -0.9188   0.2253 0.01 -0.9188   0.1922 0.0034 -0.9188   0.1955 0.0122 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1908 -0.0174 -0.9188   0.1908 -0.0174 -0.825   0.1922 -0.0141 -0.825   0.1922 -0.0141 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 -0.0188 -0.9188   0.1875 -0.0188 -0.825   0.1908 -0.0174 -0.825   0.1908 -0.0174 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9188   0.1908 -0.0174 -0.9188   0.1922 -0.0141 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9188   0.1875 -0.0188 -0.9188   0.1908 -0.0174 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2344 -0.0187 -0.825   0.2344 -0.0187 -0.9188   0.2253 0.01 -0.9188   0.2253 0.01 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9188   0.1922 -0.0141 -0.9188   0.1922 -0.0141 -0.825   0.1922 0.0034 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1922 -0.0188 -0.9188   0.1922 -0.0141 -0.9188   0.2344 -0.0187 -0.9188 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1922 0.0034 -0.9188   0.2253 0.01 -0.9188   0.2344 -0.0187 -0.9188   0.1922 -0.0141 -0.9188 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2036 0.0735 -0.7875   0.1875 0.0703 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2173 0.0827 -0.7875   0.2036 0.0735 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2265 0.0964 -0.7875   0.2173 0.0827 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2297 0.1125 -0.7875   0.2265 0.0964 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2265 0.1286 -0.7875   0.2297 0.1125 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2173 0.1423 -0.7875   0.2265 0.1286 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.2036 0.1515 -0.7875   0.2173 0.1423 -0.7875 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1125 -0.7875   0.1875 0.1547 -0.7875   0.2036 0.1515 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -0.7922   0.1875 0.0703 -0.7922   0.1875 0.0703 -0.7875   0.2036 0.0735 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -0.7922   0.2036 0.0735 -0.7922   0.2036 0.0735 -0.7875   0.2173 0.0827 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -0.7922   0.2173 0.0827 -0.7922   0.2173 0.0827 -0.7875   0.2265 0.0964 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -0.7922   0.2265 0.0964 -0.7922   0.2265 0.0964 -0.7875   0.2297 0.1125 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -0.7922   0.2297 0.1125 -0.7922   0.2297 0.1125 -0.7875   0.2265 0.1286 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -0.7922   0.2265 0.1286 -0.7922   0.2265 0.1286 -0.7875   0.2173 0.1423 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -0.7922   0.2173 0.1423 -0.7922   0.2173 0.1423 -0.7875   0.2036 0.1515 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1547 -0.7922   0.2036 0.1515 -0.7922   0.2036 0.1515 -0.7875   0.1875 0.1547 -0.7875 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.0703 -0.7922   0.2036 0.0735 -0.7922   0.209 0.0605 -0.8063   0.1875 0.0563 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.0735 -0.7922   0.2173 0.0827 -0.7922   0.2273 0.0727 -0.8063   0.209 0.0605 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.0827 -0.7922   0.2265 0.0964 -0.7922   0.2395 0.091 -0.8063   0.2273 0.0727 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.0964 -0.7922   0.2297 0.1125 -0.7922   0.2438 0.1125 -0.8063   0.2395 0.091 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2297 0.1125 -0.7922   0.2265 0.1286 -0.7922   0.2395 0.134 -0.8063   0.2438 0.1125 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2265 0.1286 -0.7922   0.2173 0.1423 -0.7922   0.2273 0.1523 -0.8063   0.2395 0.134 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2173 0.1423 -0.7922   0.2036 0.1515 -0.7922   0.209 0.1645 -0.8063   0.2273 0.1523 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2036 0.1515 -0.7922   0.1875 0.1547 -0.7922   0.1875 0.1688 -0.8063   0.209 0.1645 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -0.8063   0.2625 0.1125 -0.825   0.2568 0.0838 -0.825   0.2395 0.091 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.091 -0.8063   0.2568 0.0838 -0.825   0.2405 0.0595 -0.825   0.2273 0.0727 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2273 0.0727 -0.8063   0.2405 0.0595 -0.825   0.2162 0.0432 -0.825   0.209 0.0605 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.209 0.0605 -0.8063   0.2162 0.0432 -0.825   0.1875 0.0375 -0.825   0.1875 0.0563 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2438 0.1125 -0.8063   0.2395 0.134 -0.8063   0.2568 0.1412 -0.825   0.2625 0.1125 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2395 0.134 -0.8063   0.2273 0.1523 -0.8063   0.2405 0.1655 -0.825   0.2568 0.1412 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2568 0.0838 -0.825   0.2625 0.1125 -0.825   0.2625 0.0375 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.0595 -0.825   0.2568 0.0838 -0.825   0.2625 0.0375 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2162 0.0432 -0.825   0.2405 0.0595 -0.825   0.2625 0.0375 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.0375 -0.825   0.2162 0.0432 -0.825   0.2625 0.0375 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -0.825   0.2625 0.1125 -0.825   0.2568 0.1412 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -0.825   0.2568 0.1412 -0.825   0.2405 0.1655 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1995 -0.825   0.2625 0.2093 -0.8153   0.2625 0.2064 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1875 0.1811 -0.8188   0.2146 0.1772 -0.8204   0.209 0.1645 -0.8063   0.1875 0.1688 -0.8063 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2146 0.1772 -0.8204   0.2405 0.1655 -0.825   0.2273 0.1523 -0.8063   0.209 0.1645 -0.8063 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -0.8188   0.2299 0.2128 -0.8063   0.2146 0.1772 -0.8204 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2405 0.1655 -0.825   0.2146 0.1772 -0.8204   0.2299 0.2128 -0.8063   0.2625 0.2093 -0.8077 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2405 0.1655 -0.825   0.2625 0.2093 -0.8077   0.2625 0.1655 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -0.8077   0.2625 0.2093 -0.8153   0.2625 0.1995 -0.825   0.2625 0.1655 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.075 0.1965 -0.6848   0.075 0.1965 -0.8153   0.0424 -0.0188 -0.8153   0.0424 -0.0188 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0452 -0.0188 -0.6779   0.0521 -0.0188 -0.675   0.0848 0.1965 -0.675   0.0779 0.1965 -0.6779 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0424 -0.0188 -0.6848   0.0452 -0.0188 -0.6779   0.0779 0.1965 -0.6779   0.075 0.1965 -0.6848 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -0.675   0.0848 0.2034 -0.6779   0.0779 0.1965 -0.6779 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0779 0.2034 -0.6848   0.075 0.1965 -0.6848   0.0779 0.1965 -0.6779 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2034 -0.6779   0.0779 0.2034 -0.6848   0.0779 0.1965 -0.6779 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -0.6848   0.0779 0.2034 -0.6848   0.0848 0.2034 -0.6779 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0779 0.2034 -0.6848   0.0848 0.2063 -0.6848   0.0848 0.2063 -0.8153   0.0779 0.2034 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.075 0.1965 -0.6848   0.0779 0.2034 -0.6848   0.0779 0.2034 -0.8153   0.075 0.1965 -0.8153 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -0.825   0.0779 0.1965 -0.8221   0.0848 0.2034 -0.8221 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0779 0.2034 -0.8153   0.0779 0.1965 -0.8221   0.075 0.1965 -0.8153 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2034 -0.8221   0.0779 0.1965 -0.8221   0.0779 0.2034 -0.8153 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -0.8153   0.0848 0.2034 -0.8221   0.0779 0.2034 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0452 -0.0188 -0.8221   0.0779 0.1965 -0.8221   0.0848 0.1965 -0.825   0.0521 -0.0188 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0424 -0.0188 -0.8153   0.075 0.1965 -0.8153   0.0779 0.1965 -0.8221   0.0452 -0.0188 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 0.1965 -0.8153   0.3 0.1965 -0.6848   0.3326 -0.0188 -0.6848   0.3326 -0.0188 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3298 -0.0188 -0.6779   0.2971 0.1965 -0.6779   0.2903 0.1965 -0.675   0.3229 -0.0188 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3326 -0.0188 -0.6848   0.3 0.1965 -0.6848   0.2971 0.1965 -0.6779   0.3298 -0.0188 -0.6779 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -0.675   0.2971 0.1965 -0.6779   0.2903 0.2034 -0.6779 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2971 0.2034 -0.6848   0.2971 0.1965 -0.6779   0.3 0.1965 -0.6848 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2034 -0.6779   0.2971 0.1965 -0.6779   0.2971 0.2034 -0.6848 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -0.6848   0.2903 0.2034 -0.6779   0.2971 0.2034 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2971 0.2034 -0.6848   0.2971 0.2034 -0.8153   0.2903 0.2063 -0.8153   0.2903 0.2063 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3 0.1965 -0.6848   0.3 0.1965 -0.8153   0.2971 0.2034 -0.8153   0.2971 0.2034 -0.6848 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -0.825   0.2903 0.2034 -0.8221   0.2971 0.1965 -0.8221 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2971 0.2034 -0.8153   0.3 0.1965 -0.8153   0.2971 0.1965 -0.8221 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2034 -0.8221   0.2971 0.2034 -0.8153   0.2971 0.1965 -0.8221 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -0.8153   0.2971 0.2034 -0.8153   0.2903 0.2034 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3298 -0.0188 -0.8221   0.3229 -0.0188 -0.825   0.2903 0.1965 -0.825   0.2971 0.1965 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.3326 -0.0188 -0.8153   0.3298 -0.0188 -0.8221   0.2971 0.1965 -0.8221   0.3 0.1965 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2034 -0.6779   0.2625 0.2064 -0.6779   0.2625 0.1995 -0.675   0.2903 0.1965 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -0.6848   0.2625 0.2093 -0.6848   0.2625 0.2064 -0.6779   0.2903 0.2034 -0.6779 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2034 -0.6779   0.0848 0.1965 -0.675   0.1125 0.1995 -0.675   0.1125 0.2064 -0.6779 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -0.6848   0.0848 0.2034 -0.6779   0.1125 0.2064 -0.6779   0.1125 0.2093 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2034 -0.8221   0.1125 0.2064 -0.8221   0.1125 0.1995 -0.825   0.0848 0.1965 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -0.8153   0.1125 0.2093 -0.8153   0.1125 0.2064 -0.8221   0.0848 0.2034 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2034 -0.8221   0.2903 0.1965 -0.825   0.2625 0.1995 -0.825   0.2625 0.2064 -0.8221 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -0.8153   0.2903 0.2034 -0.8221   0.2625 0.2064 -0.8221   0.2625 0.2093 -0.8153 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.2093 -0.6923   0.2625 0.2093 -0.6848   0.2903 0.2063 -0.6848 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.2063 -0.6848   0.2903 0.2063 -0.8153   0.2625 0.2093 -0.8077   0.2625 0.2093 -0.6923 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.2063 -0.8153   0.2625 0.2093 -0.8153   0.2625 0.2093 -0.8077 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.2093 -0.8077   0.2299 0.2128 -0.8063   0.2299 0.2128 -0.6938   0.2625 0.2093 -0.6923 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2299 0.2128 -0.8063   0.1451 0.2128 -0.8063   0.1451 0.2128 -0.6938   0.2299 0.2128 -0.6938 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.2093 -0.6923   0.1451 0.2128 -0.6938   0.1451 0.2128 -0.8063   0.1125 0.2093 -0.8077 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.2093 -0.8077   0.1125 0.2093 -0.8153   0.0848 0.2063 -0.8153 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.2063 -0.8153   0.0848 0.2063 -0.6848   0.1125 0.2093 -0.6923   0.1125 0.2093 -0.8077 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.2063 -0.6848   0.1125 0.2093 -0.6848   0.1125 0.2093 -0.6923 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2625 0.1655 -0.675   0.2903 0.1965 -0.675   0.2625 0.1995 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2903 0.1965 -0.675   0.2625 0.1655 -0.675   0.2625 0.1125 -0.675   0.3229 -0.0188 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.3229 -0.0188 -0.675   0.2625 0.1125 -0.675   0.2625 0.0375 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.0375 -0.675   0.0521 -0.0188 -0.675   0.3229 -0.0188 -0.675   0.2625 0.0375 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0521 -0.0188 -0.675   0.1125 0.0375 -0.675   0.1125 0.1125 -0.675 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.1125 0.1655 -0.675   0.0848 0.1965 -0.675   0.0521 -0.0188 -0.675   0.1125 0.1125 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0848 0.1965 -0.675   0.1125 0.1655 -0.675   0.1125 0.1995 -0.675 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1875 0.1811 -0.6812   0.2299 0.2128 -0.6938   0.1451 0.2128 -0.6938 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2299 0.2128 -0.8063   0.1875 0.1811 -0.8188   0.1451 0.2128 -0.8063 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.1125 0.1655 -0.825   0.0848 0.1965 -0.825   0.1125 0.1995 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.0848 0.1965 -0.825   0.1125 0.1655 -0.825   0.1125 0.1125 -0.825   0.0521 -0.0188 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.0521 -0.0188 -0.825   0.1125 0.1125 -0.825   0.1125 0.0375 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.0375 -0.825   0.3229 -0.0188 -0.825   0.0521 -0.0188 -0.825   0.1125 0.0375 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.3229 -0.0188 -0.825   0.2625 0.0375 -0.825   0.2625 0.1125 -0.825 LAYER forestrymechlfoot
+QUAD ld_dark_gray 0.2625 0.1655 -0.825   0.2903 0.1965 -0.825   0.3229 -0.0188 -0.825   0.2625 0.1125 -0.825 LAYER forestrymechlfoot
+TRI ld_dark_gray 0.2903 0.1965 -0.825   0.2625 0.1655 -0.825   0.2625 0.1995 -0.825 LAYER forestrymechlfoot
+

@@ -1,0 +1,29 @@
+﻿# Imported from LDraw: Toyama.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER toyama
+LAYER toyamahips
+LAYER toyamalfoot
+LAYER toyamalgun
+LAYER toyamallleg
+LAYER toyamalrleg
+LAYER toyamarfoot
+LAYER toyamargun
+LAYER toyamatorso
+LAYER toyamaulleg
+LAYER toyamaurleg
+
+# --- Preserved External Sub-Model References (10) ---
+REF ToyamaHips.tdcad POS -0.5625 -0.9 0 LAYER toyamahips
+REF ToyamaULLeg.tdcad POS 1.0313 -2.4375 -0.7875 ROT 0 0 -75 LAYER toyamaulleg
+REF ToyamaURLeg.tdcad POS -1.8 -3.8813 -0.7875 ROT 0 0 75 LAYER toyamaurleg
+REF ToyamaLLLeg.tdcad POS 3.0188 -4.05 -0.0375 ROT 75 90 0 LAYER toyamallleg
+REF ToyamaLRLeg.tdcad POS -3.3563 -4.05 -0.7875 ROT 75 -90 0 LAYER toyamalrleg
+REF ToyamaLFoot.tdcad POS 2.4938 -8.0813 1.65 LAYER toyamalfoot
+REF ToyamaRFoot.tdcad POS -2.8125 -8.0813 1.65 LAYER toyamarfoot
+REF ToyamaTorso.tdcad POS 0.375 1.575 1.0875 ROT 90 0 0 LAYER toyamatorso
+REF ToyamaRGun.tdcad POS -4.8375 1.7813 1.1438 ROT 0 -30 90 LAYER toyamargun
+REF ToyamaLGun.tdcad POS 4.4625 1.0688 0.2438 ROT 0 75 -90 LAYER toyamalgun
+

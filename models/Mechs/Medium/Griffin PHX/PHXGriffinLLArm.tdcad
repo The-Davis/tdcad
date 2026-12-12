@@ -1,0 +1,1297 @@
+﻿# Imported from LDraw: PHXGriffinLLArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_3 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER phxgriffinlhand
+LAYER phxgriffinllarm
+
+# --- Preserved External Sub-Model References (1) ---
+REF PHXGriffinLHand.tdcad POS -0.2303 -0.2057 1.3125 ROT 15 -90 0 LAYER phxgriffinlhand
+
+# --- Sub-model / Layer: phxgriffinllarm (7 joined blocks, 1272 detail faces) ---
+BOX ld_dark_gray POS 0 -0.525 0.5625 SIZE 0.75 0.15 1.125 LAYER phxgriffinllarm
+BOX ld_black POS -0.1875 -0.225 0.1875 SIZE 0.375 0.45 0.375 LAYER phxgriffinllarm
+BOX ld_dark_gray POS 0 -0.075 0.9375 SIZE 0.75 0.15 1.125 LAYER phxgriffinllarm
+BOX ld_dark_gray POS 0 0.075 0.75 SIZE 0.75 0.15 1.5 LAYER phxgriffinllarm
+BOX ld_dark_gray POS 0.525 -0.3 0.75 SIZE 0.15 0.75 1.5 LAYER phxgriffinllarm
+BOX ld_dark_gray POS -0.525 -0.3 0.75 SIZE 0.15 0.75 1.5 LAYER phxgriffinllarm
+BOX ld_color_3 POS 0 0.675 1.125 SIZE 0.375 0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.45 -0.375   0.1631 -0.45 -0.3281   0.1631 -0.375 -0.3281   0.21 -0.375 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.1913 -0.45 -0.3   0.1913 -0.375 -0.3   0.1631 -0.375 -0.3281   0.1631 -0.45 -0.3281 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.45 -0.1838   0.0469 -0.45 -0.2119   0.0469 -0.375 -0.2119   0.075 -0.375 -0.1838 LAYER phxgriffinllarm
+QUAD ld_black 0.0469 -0.45 -0.2119   0 -0.45 -0.165   0 -0.375 -0.165   0.0469 -0.375 -0.2119 LAYER phxgriffinllarm
+TRI ld_black 0.21 -0.45 -0.375   0.1913 -0.45 -0.3   0.1631 -0.45 -0.3281 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.45 -0.375   0.375 -0.45 -0.375   0.3 -0.45 -0.3   0.1913 -0.45 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.45 0.375   0.3 -0.45 0.3   0.3 -0.45 -0.3   0.375 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.45 0.375   0.075 -0.45 0.3   0.3 -0.45 0.3   0.375 -0.45 0.375 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.45 0.375   0 -0.45 -0.165   0.075 -0.45 -0.1838   0.075 -0.45 0.3 LAYER phxgriffinllarm
+TRI ld_black 0.075 -0.45 -0.1838   0 -0.45 -0.165   0.0469 -0.45 -0.2119 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.375 0.3   0.075 -0.375 -0.3   0.3 -0.375 -0.3   0.3 -0.375 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.375 -0.165   0 -0.375 -0.165   0 -0.375 -0.375   0.21 -0.375 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0 -0.375 -0.225   -0.0574 -0.375 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.0574 -0.375 -0.2364   -0.1061 -0.375 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.1061 -0.375 -0.2689   -0.1386 -0.375 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.1386 -0.375 -0.3176   -0.15 -0.375 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.15 -0.375 -0.375   -0.1386 -0.375 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.1386 -0.375 -0.4324   -0.1061 -0.375 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.1061 -0.375 -0.4811   -0.0574 -0.375 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   -0.0574 -0.375 -0.5136   0 -0.375 -0.525 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0 -0.375 -0.525   0.0574 -0.375 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.0574 -0.375 -0.5136   0.1061 -0.375 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.1061 -0.375 -0.4811   0.1386 -0.375 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.1386 -0.375 -0.4324   0.15 -0.375 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.15 -0.375 -0.375   0.1386 -0.375 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.1386 -0.375 -0.3176   0.1061 -0.375 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.1061 -0.375 -0.2689   0.0574 -0.375 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.375 -0.375   0.0574 -0.375 -0.2364   0 -0.375 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.3 0.375   0.375 -0.3 -0.375   0 -0.3 -0.375   0 -0.3 0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0 -0.3 -0.225   0.0574 -0.3 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.0574 -0.3 -0.2364   0.1061 -0.3 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.1061 -0.3 -0.2689   0.1386 -0.3 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.1386 -0.3 -0.3176   0.15 -0.3 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.15 -0.3 -0.375   0.1386 -0.3 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.1386 -0.3 -0.4324   0.1061 -0.3 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.1061 -0.3 -0.4811   0.0574 -0.3 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0.0574 -0.3 -0.5136   0 -0.3 -0.525 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   0 -0.3 -0.525   -0.0574 -0.3 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.0574 -0.3 -0.5136   -0.1061 -0.3 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.1061 -0.3 -0.4811   -0.1386 -0.3 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.1386 -0.3 -0.4324   -0.15 -0.3 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.15 -0.3 -0.375   -0.1386 -0.3 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.1386 -0.3 -0.3176   -0.1061 -0.3 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.1061 -0.3 -0.2689   -0.0574 -0.3 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.3 -0.375   -0.0574 -0.3 -0.2364   0 -0.3 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.45 -0.375   0.375 -0.3 -0.375   0.375 -0.3 0.375   0.375 -0.45 0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.45 0.3   0.3 -0.375 0.3   0.3 -0.375 -0.3   0.3 -0.45 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.45 -0.1838   0.075 -0.375 -0.1838   0.075 -0.375 0.3   0.075 -0.45 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.45 0.375   0 -0.3 0.375   0 -0.3 -0.165   0 -0.45 -0.165 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.225   0 -0.375 -0.165   0 -0.3 -0.165   0 -0.3 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.45 0.3   0.075 -0.45 0.3   0.075 -0.375 0.3   0.3 -0.375 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.375 -0.3   0.1913 -0.375 -0.3   0.1913 -0.45 -0.3   0.3 -0.45 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.45 -0.375   0.21 -0.45 -0.375   0.21 -0.3 -0.375   0.375 -0.3 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.15 -0.375 -0.375   0.15 -0.3 -0.375   0.21 -0.3 -0.375   0.21 -0.375 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0574 -0.375 -0.2364   0 -0.375 -0.225   0 -0.3 -0.225   -0.0574 -0.3 -0.2364 LAYER phxgriffinllarm
+QUAD ld_black -0.1061 -0.375 -0.2689   -0.0574 -0.375 -0.2364   -0.0574 -0.3 -0.2364   -0.1061 -0.3 -0.2689 LAYER phxgriffinllarm
+QUAD ld_black -0.1386 -0.375 -0.3176   -0.1061 -0.375 -0.2689   -0.1061 -0.3 -0.2689   -0.1386 -0.3 -0.3176 LAYER phxgriffinllarm
+QUAD ld_black -0.15 -0.375 -0.375   -0.1386 -0.375 -0.3176   -0.1386 -0.3 -0.3176   -0.15 -0.3 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.1386 -0.375 -0.4324   -0.15 -0.375 -0.375   -0.15 -0.3 -0.375   -0.1386 -0.3 -0.4324 LAYER phxgriffinllarm
+QUAD ld_black -0.1061 -0.375 -0.4811   -0.1386 -0.375 -0.4324   -0.1386 -0.3 -0.4324   -0.1061 -0.3 -0.4811 LAYER phxgriffinllarm
+QUAD ld_black -0.0574 -0.375 -0.5136   -0.1061 -0.375 -0.4811   -0.1061 -0.3 -0.4811   -0.0574 -0.3 -0.5136 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.525   -0.0574 -0.375 -0.5136   -0.0574 -0.3 -0.5136   0 -0.3 -0.525 LAYER phxgriffinllarm
+QUAD ld_black 0.0574 -0.375 -0.5136   0 -0.375 -0.525   0 -0.3 -0.525   0.0574 -0.3 -0.5136 LAYER phxgriffinllarm
+QUAD ld_black 0.1061 -0.375 -0.4811   0.0574 -0.375 -0.5136   0.0574 -0.3 -0.5136   0.1061 -0.3 -0.4811 LAYER phxgriffinllarm
+QUAD ld_black 0.1386 -0.375 -0.4324   0.1061 -0.375 -0.4811   0.1061 -0.3 -0.4811   0.1386 -0.3 -0.4324 LAYER phxgriffinllarm
+QUAD ld_black 0.15 -0.375 -0.375   0.1386 -0.375 -0.4324   0.1386 -0.3 -0.4324   0.15 -0.3 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.4181 -0.4164   0.0676 -0.4181 -0.403   0.0676 -0.4425 -0.403   0.0587 -0.4425 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.4181 -0.3074   -0.0414 -0.4181 -0.3163   -0.0414 -0.4425 -0.3163   -0.028 -0.4425 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.4181 -0.3336   -0.0676 -0.4181 -0.347   -0.0676 -0.4425 -0.347   -0.0587 -0.4425 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.4181 -0.4426   0.0414 -0.4181 -0.4337   0.0414 -0.4425 -0.4337   0.028 -0.4425 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.4425 -0.4164   0.0676 -0.4425 -0.403   0.0733 -0.4425 -0.4053   0.063 -0.4425 -0.4207 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.4425 -0.3074   -0.0414 -0.4425 -0.3163   -0.0457 -0.4425 -0.312   -0.0303 -0.4425 -0.3017 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.4425 -0.3336   -0.0676 -0.4425 -0.347   -0.0733 -0.4425 -0.3447   -0.063 -0.4425 -0.3293 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.4425 -0.4426   0.0414 -0.4425 -0.4337   0.0457 -0.4425 -0.438   0.0303 -0.4425 -0.4483 LAYER phxgriffinllarm
+QUAD ld_black 0.063 -0.4425 -0.4207   0.0733 -0.4425 -0.4053   0.0733 -0.45 -0.4053   0.063 -0.45 -0.4207 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.4425 -0.3017   -0.0457 -0.4425 -0.312   -0.0457 -0.45 -0.312   -0.0303 -0.45 -0.3017 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.4425 -0.3293   -0.0733 -0.4425 -0.3447   -0.0733 -0.45 -0.3447   -0.063 -0.45 -0.3293 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.4425 -0.4483   0.0457 -0.4425 -0.438   0.0457 -0.45 -0.438   0.0303 -0.45 -0.4483 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.4219 -0.4164   0.0587 -0.4425 -0.4164   0.0414 -0.4425 -0.3992   0.0414 -0.4219 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black 0.0414 -0.4425 -0.3992   0.063 -0.4425 -0.4207   0.063 -0.45 -0.4207   0.0414 -0.45 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black 0.063 -0.45 -0.4207   0.0733 -0.45 -0.4053   0.0451 -0.45 -0.3937   0.0414 -0.45 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.45 -0.3017   -0.0457 -0.45 -0.312   -0.0242 -0.45 -0.3336   -0.0187 -0.45 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0242 -0.45 -0.3336   -0.0457 -0.45 -0.312   -0.0457 -0.4425 -0.312   -0.0242 -0.4425 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black -0.0242 -0.4425 -0.3336   -0.0414 -0.4425 -0.3163   -0.0414 -0.4219 -0.3163   -0.0242 -0.4219 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.4219 -0.3336   -0.0587 -0.4425 -0.3336   -0.0414 -0.4425 -0.3508   -0.0414 -0.4219 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.4425 -0.3293   -0.063 -0.45 -0.3293   -0.0414 -0.45 -0.3508   -0.0414 -0.4425 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.45 -0.3293   -0.0733 -0.45 -0.3447   -0.0451 -0.45 -0.3563   -0.0414 -0.45 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.45 -0.4483   0.0457 -0.45 -0.438   0.0242 -0.45 -0.4164   0.0187 -0.45 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0457 -0.45 -0.438   0.0457 -0.4425 -0.438   0.0242 -0.4425 -0.4164   0.0242 -0.45 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black 0.0242 -0.4425 -0.4164   0.0414 -0.4425 -0.4337   0.0414 -0.4219 -0.4337   0.0242 -0.4219 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black 0.0414 -0.45 -0.3992   0.0451 -0.45 -0.3937   0.0451 -0.4181 -0.3937   0.0414 -0.4181 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.45 -0.3299   -0.0242 -0.45 -0.3336   -0.0242 -0.4181 -0.3336   -0.0187 -0.4181 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0414 -0.45 -0.3508   -0.0451 -0.45 -0.3563   -0.0451 -0.4181 -0.3563   -0.0414 -0.4181 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.45 -0.4201   0.0242 -0.45 -0.4164   0.0242 -0.4181 -0.4164   0.0187 -0.4181 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.375 -0.4268   0.0676 -0.375 -0.403   0.0676 -0.4181 -0.403   0.0518 -0.4181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.375 -0.403   0.0732 -0.375 -0.375   0.0732 -0.4181 -0.375   0.0676 -0.4181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.375 -0.375   0.0676 -0.375 -0.347   0.0676 -0.4181 -0.347   0.0732 -0.4181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.375 -0.347   0.0518 -0.375 -0.3233   0.0518 -0.4181 -0.3233   0.0676 -0.4181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.375 -0.3233   0.028 -0.375 -0.3074   0.028 -0.4181 -0.3074   0.0518 -0.4181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.375 -0.3074   0 -0.375 -0.3018   0 -0.4181 -0.3018   0.028 -0.4181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.3018   -0.028 -0.375 -0.3074   -0.028 -0.4181 -0.3074   0 -0.4181 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.375 -0.3074   -0.0518 -0.375 -0.3233   -0.0518 -0.4181 -0.3233   -0.028 -0.4181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.375 -0.3233   -0.0676 -0.375 -0.347   -0.0676 -0.4181 -0.347   -0.0518 -0.4181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.375 -0.347   -0.0732 -0.375 -0.375   -0.0732 -0.4181 -0.375   -0.0676 -0.4181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.375 -0.375   -0.0676 -0.375 -0.403   -0.0676 -0.4181 -0.403   -0.0732 -0.4181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.375 -0.403   -0.0518 -0.375 -0.4268   -0.0518 -0.4181 -0.4268   -0.0676 -0.4181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.375 -0.4268   -0.028 -0.375 -0.4426   -0.028 -0.4181 -0.4426   -0.0518 -0.4181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.375 -0.4426   0 -0.375 -0.4482   0 -0.4181 -0.4482   -0.028 -0.4181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.4482   0.028 -0.375 -0.4426   0.028 -0.4181 -0.4426   0 -0.4181 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.375 -0.4426   0.0518 -0.375 -0.4268   0.0518 -0.4181 -0.4268   0.028 -0.4181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.4181 -0.375   -0.0732 -0.4425 -0.375   -0.0676 -0.4425 -0.347   -0.0676 -0.4181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.4181 -0.403   -0.0676 -0.4425 -0.403   -0.0732 -0.4425 -0.375   -0.0732 -0.4181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.4181 -0.4268   -0.0518 -0.4425 -0.4268   -0.0676 -0.4425 -0.403   -0.0676 -0.4181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.4181 -0.4426   -0.028 -0.4425 -0.4426   -0.0518 -0.4425 -0.4268   -0.0518 -0.4181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.4181 -0.4482   0 -0.4425 -0.4482   -0.028 -0.4425 -0.4426   -0.028 -0.4181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.4181 -0.4426   0.028 -0.4425 -0.4426   0 -0.4425 -0.4482   0 -0.4181 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.4181 -0.375   0.0732 -0.4425 -0.375   0.0676 -0.4425 -0.403   0.0676 -0.4181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.4181 -0.347   0.0676 -0.4425 -0.347   0.0732 -0.4425 -0.375   0.0732 -0.4181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.4181 -0.3232   0.0518 -0.4425 -0.3232   0.0676 -0.4425 -0.347   0.0676 -0.4181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.4181 -0.3074   0.028 -0.4425 -0.3074   0.0518 -0.4425 -0.3232   0.0518 -0.4181 -0.3232 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.4181 -0.3018   -0 -0.4425 -0.3018   0.028 -0.4425 -0.3074   0.028 -0.4181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.4181 -0.3074   -0.028 -0.4425 -0.3074   -0 -0.4425 -0.3018   -0 -0.4181 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.4425 -0.375   0.0793 -0.45 -0.375   0.0732 -0.45 -0.4053   0.0732 -0.4425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.4425 -0.3447   0.0732 -0.45 -0.3447   0.0793 -0.45 -0.375   0.0793 -0.4425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.4425 -0.3189   0.0561 -0.45 -0.3189   0.0732 -0.45 -0.3447   0.0732 -0.4425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.4425 -0.3018   0.0303 -0.45 -0.3018   0.0561 -0.45 -0.3189   0.0561 -0.4425 -0.3189 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.4425 -0.2957   -0 -0.45 -0.2957   0.0303 -0.45 -0.3018   0.0303 -0.4425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.4425 -0.3018   -0.0303 -0.45 -0.3018   -0 -0.45 -0.2957   -0 -0.4425 -0.2957 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.4425 -0.375   -0.0793 -0.45 -0.375   -0.0732 -0.45 -0.3447   -0.0732 -0.4425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.4425 -0.4053   -0.0732 -0.45 -0.4053   -0.0793 -0.45 -0.375   -0.0793 -0.4425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.4425 -0.4311   -0.0561 -0.45 -0.4311   -0.0732 -0.45 -0.4053   -0.0732 -0.4425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.4425 -0.4482   -0.0303 -0.45 -0.4482   -0.0561 -0.45 -0.4311   -0.0561 -0.4425 -0.4311 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.4425 -0.4543   0 -0.45 -0.4543   -0.0303 -0.45 -0.4482   -0.0303 -0.4425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.4425 -0.4482   0.0303 -0.45 -0.4482   0 -0.45 -0.4543   0 -0.4425 -0.4543 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.375 -0.4095   0.0345 -0.4181 -0.4095   0.0451 -0.4181 -0.3937   0.0451 -0.375 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.375 -0.3937   0.0451 -0.4181 -0.3937   0.0488 -0.4181 -0.375   0.0488 -0.375 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0488 -0.375 -0.375   0.0488 -0.4181 -0.375   0.0451 -0.4181 -0.3563   0.0451 -0.375 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.375 -0.3563   0.0451 -0.4181 -0.3563   0.0345 -0.4181 -0.3405   0.0345 -0.375 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.375 -0.3405   0.0345 -0.4181 -0.3405   0.0187 -0.4181 -0.3299   0.0187 -0.375 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.375 -0.3299   0.0187 -0.4181 -0.3299   0 -0.4181 -0.3262   0 -0.375 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.3262   0 -0.4181 -0.3262   -0.0187 -0.4181 -0.3299   -0.0187 -0.375 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.375 -0.3299   -0.0187 -0.4181 -0.3299   -0.0345 -0.4181 -0.3405   -0.0345 -0.375 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.375 -0.3405   -0.0345 -0.4181 -0.3405   -0.0451 -0.4181 -0.3563   -0.0451 -0.375 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.375 -0.3563   -0.0451 -0.4181 -0.3563   -0.0488 -0.4181 -0.375   -0.0488 -0.375 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0488 -0.375 -0.375   -0.0488 -0.4181 -0.375   -0.0451 -0.4181 -0.3937   -0.0451 -0.375 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.375 -0.3937   -0.0451 -0.4181 -0.3937   -0.0345 -0.4181 -0.4095   -0.0345 -0.375 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.375 -0.4095   -0.0345 -0.4181 -0.4095   -0.0187 -0.4181 -0.4201   -0.0187 -0.375 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.375 -0.4201   -0.0187 -0.4181 -0.4201   0 -0.4181 -0.4238   0 -0.375 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.375 -0.4238   0 -0.4181 -0.4238   0.0187 -0.4181 -0.4201   0.0187 -0.375 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.375 -0.4201   0.0187 -0.4181 -0.4201   0.0345 -0.4181 -0.4095   0.0345 -0.375 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black 0.0488 -0.4181 -0.375   0.0451 -0.4181 -0.3937   0.0451 -0.45 -0.3937   0.0488 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.4181 -0.3563   0.0488 -0.4181 -0.375   0.0488 -0.45 -0.375   0.0451 -0.45 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.4181 -0.3405   0.0451 -0.4181 -0.3563   0.0451 -0.45 -0.3563   0.0345 -0.45 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.4181 -0.3299   0.0345 -0.4181 -0.3405   0.0345 -0.45 -0.3405   0.0187 -0.45 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.4181 -0.3262   0.0187 -0.4181 -0.3299   0.0187 -0.45 -0.3299   -0 -0.45 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.4181 -0.3299   -0 -0.4181 -0.3262   -0 -0.45 -0.3262   -0.0187 -0.45 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0488 -0.4181 -0.375   -0.0451 -0.4181 -0.3563   -0.0451 -0.45 -0.3563   -0.0488 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.4181 -0.3937   -0.0488 -0.4181 -0.375   -0.0488 -0.45 -0.375   -0.0451 -0.45 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.4181 -0.4095   -0.0451 -0.4181 -0.3937   -0.0451 -0.45 -0.3937   -0.0345 -0.45 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.4181 -0.4201   -0.0345 -0.4181 -0.4095   -0.0345 -0.45 -0.4095   -0.0187 -0.45 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.4181 -0.4238   -0.0187 -0.4181 -0.4201   -0.0187 -0.45 -0.4201   0 -0.45 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.4181 -0.4201   0 -0.4181 -0.4238   0 -0.45 -0.4238   0.0187 -0.45 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.45 -0.403   0.0732 -0.45 -0.375   0.0488 -0.45 -0.375   0.0451 -0.45 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.45 -0.375   0.0676 -0.45 -0.347   0.0451 -0.45 -0.3563   0.0488 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.45 -0.347   0.0518 -0.45 -0.3232   0.0345 -0.45 -0.3405   0.0451 -0.45 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.45 -0.3232   0.028 -0.45 -0.3074   0.0187 -0.45 -0.3299   0.0345 -0.45 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.45 -0.3074   -0 -0.45 -0.3018   -0 -0.45 -0.3262   0.0187 -0.45 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.45 -0.3018   -0.028 -0.45 -0.3074   -0.0187 -0.45 -0.3299   -0 -0.45 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.45 -0.347   -0.0732 -0.45 -0.375   -0.0488 -0.45 -0.375   -0.0451 -0.45 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.45 -0.375   -0.0676 -0.45 -0.403   -0.0451 -0.45 -0.3937   -0.0488 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.45 -0.403   -0.0518 -0.45 -0.4268   -0.0345 -0.45 -0.4095   -0.0451 -0.45 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.45 -0.4268   -0.028 -0.45 -0.4426   -0.0187 -0.45 -0.4201   -0.0345 -0.45 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.45 -0.4426   0 -0.45 -0.4482   0 -0.45 -0.4238   -0.0187 -0.45 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.45 -0.4482   0.028 -0.45 -0.4426   0.0187 -0.45 -0.4201   0 -0.45 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.4425 -0.4053   0.0676 -0.4425 -0.403   0.0732 -0.4425 -0.375   0.0793 -0.4425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.4425 -0.375   0.0732 -0.4425 -0.375   0.0676 -0.4425 -0.347   0.0732 -0.4425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.4425 -0.3447   0.0676 -0.4425 -0.347   0.0518 -0.4425 -0.3232   0.0561 -0.4425 -0.3189 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.4425 -0.3189   0.0518 -0.4425 -0.3232   0.028 -0.4425 -0.3074   0.0303 -0.4425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.4425 -0.3018   0.028 -0.4425 -0.3074   -0 -0.4425 -0.3018   -0 -0.4425 -0.2957 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.4425 -0.2957   -0 -0.4425 -0.3018   -0.028 -0.4425 -0.3074   -0.0303 -0.4425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.4425 -0.3447   -0.0676 -0.4425 -0.347   -0.0732 -0.4425 -0.375   -0.0793 -0.4425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.4425 -0.375   -0.0732 -0.4425 -0.375   -0.0676 -0.4425 -0.403   -0.0732 -0.4425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.4425 -0.4053   -0.0676 -0.4425 -0.403   -0.0518 -0.4425 -0.4268   -0.0561 -0.4425 -0.4311 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.4425 -0.4311   -0.0518 -0.4425 -0.4268   -0.028 -0.4425 -0.4426   -0.0303 -0.4425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.4425 -0.4482   -0.028 -0.4425 -0.4426   0 -0.4425 -0.4482   0 -0.4425 -0.4543 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.4425 -0.4543   0 -0.4425 -0.4482   0.028 -0.4425 -0.4426   0.0303 -0.4425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.45 -0.4053   0.0793 -0.45 -0.375   0.0732 -0.45 -0.375   0.0676 -0.45 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.45 -0.375   0.0732 -0.45 -0.3447   0.0676 -0.45 -0.347   0.0732 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.45 -0.3447   0.0561 -0.45 -0.3189   0.0518 -0.45 -0.3232   0.0676 -0.45 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.45 -0.3189   0.0303 -0.45 -0.3018   0.028 -0.45 -0.3074   0.0518 -0.45 -0.3232 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.45 -0.3018   -0 -0.45 -0.2957   -0 -0.45 -0.3018   0.028 -0.45 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.45 -0.2957   -0.0303 -0.45 -0.3018   -0.028 -0.45 -0.3074   -0 -0.45 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.45 -0.3447   -0.0793 -0.45 -0.375   -0.0732 -0.45 -0.375   -0.0676 -0.45 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.45 -0.375   -0.0732 -0.45 -0.4053   -0.0676 -0.45 -0.403   -0.0732 -0.45 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.45 -0.4053   -0.0561 -0.45 -0.4311   -0.0518 -0.45 -0.4268   -0.0676 -0.45 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.45 -0.4311   -0.0303 -0.45 -0.4482   -0.028 -0.45 -0.4426   -0.0518 -0.45 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.45 -0.4482   0 -0.45 -0.4543   0 -0.45 -0.4482   -0.028 -0.45 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.45 -0.4543   0.0303 -0.45 -0.4482   0.028 -0.45 -0.4426   0 -0.45 -0.4482 LAYER phxgriffinllarm
+TRI ld_black -0.0478 -0.4184 -0.3206   -0.0414 -0.4181 -0.3163   -0.0518 -0.4181 -0.3233 LAYER phxgriffinllarm
+TRI ld_black -0.0444 -0.4192 -0.3184   -0.0414 -0.4181 -0.3163   -0.0478 -0.4184 -0.3206 LAYER phxgriffinllarm
+TRI ld_black -0.0422 -0.4204 -0.3169   -0.0414 -0.4181 -0.3163   -0.0444 -0.4192 -0.3184 LAYER phxgriffinllarm
+TRI ld_black -0.0414 -0.4219 -0.3163   -0.0414 -0.4181 -0.3163   -0.0422 -0.4204 -0.3169 LAYER phxgriffinllarm
+TRI ld_black -0.0544 -0.4184 -0.3272   -0.0518 -0.4181 -0.3233   -0.0587 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0566 -0.4192 -0.3306   -0.0544 -0.4184 -0.3272   -0.0587 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0581 -0.4204 -0.3328   -0.0566 -0.4192 -0.3306   -0.0587 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0587 -0.4219 -0.3336   -0.0581 -0.4204 -0.3328   -0.0587 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black 0.0478 -0.4184 -0.4294   0.0414 -0.4181 -0.4337   0.0518 -0.4181 -0.4268 LAYER phxgriffinllarm
+TRI ld_black 0.0444 -0.4192 -0.4316   0.0414 -0.4181 -0.4337   0.0478 -0.4184 -0.4294 LAYER phxgriffinllarm
+TRI ld_black 0.0422 -0.4204 -0.4331   0.0414 -0.4181 -0.4337   0.0444 -0.4192 -0.4316 LAYER phxgriffinllarm
+TRI ld_black 0.0414 -0.4219 -0.4337   0.0414 -0.4181 -0.4337   0.0422 -0.4204 -0.4331 LAYER phxgriffinllarm
+TRI ld_black 0.0544 -0.4184 -0.4228   0.0518 -0.4181 -0.4268   0.0587 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0566 -0.4192 -0.4194   0.0544 -0.4184 -0.4228   0.0587 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0581 -0.4204 -0.4172   0.0566 -0.4192 -0.4194   0.0587 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0587 -0.4219 -0.4164   0.0581 -0.4204 -0.4172   0.0587 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black -0.0305 -0.4184 -0.3379   -0.0345 -0.4181 -0.3405   -0.0242 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0272 -0.4192 -0.3356   -0.0305 -0.4184 -0.3379   -0.0242 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0249 -0.4204 -0.3341   -0.0272 -0.4192 -0.3356   -0.0242 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0242 -0.4219 -0.3336   -0.0249 -0.4204 -0.3341   -0.0242 -0.4181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0371 -0.4184 -0.3445   -0.0414 -0.4181 -0.3508   -0.0345 -0.4181 -0.3405 LAYER phxgriffinllarm
+TRI ld_black -0.0394 -0.4192 -0.3478   -0.0414 -0.4181 -0.3508   -0.0371 -0.4184 -0.3445 LAYER phxgriffinllarm
+TRI ld_black -0.0409 -0.4204 -0.3501   -0.0414 -0.4181 -0.3508   -0.0394 -0.4192 -0.3478 LAYER phxgriffinllarm
+TRI ld_black -0.0414 -0.4219 -0.3508   -0.0414 -0.4181 -0.3508   -0.0409 -0.4204 -0.3501 LAYER phxgriffinllarm
+TRI ld_black 0.0305 -0.4184 -0.4121   0.0345 -0.4181 -0.4095   0.0242 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0272 -0.4192 -0.4144   0.0305 -0.4184 -0.4121   0.0242 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0249 -0.4204 -0.4159   0.0272 -0.4192 -0.4144   0.0242 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0242 -0.4219 -0.4164   0.0249 -0.4204 -0.4159   0.0242 -0.4181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0371 -0.4184 -0.4055   0.0414 -0.4181 -0.3992   0.0345 -0.4181 -0.4095 LAYER phxgriffinllarm
+TRI ld_black 0.0394 -0.4192 -0.4022   0.0414 -0.4181 -0.3992   0.0371 -0.4184 -0.4055 LAYER phxgriffinllarm
+TRI ld_black 0.0409 -0.4204 -0.3999   0.0414 -0.4181 -0.3992   0.0394 -0.4192 -0.4022 LAYER phxgriffinllarm
+TRI ld_black 0.0414 -0.4219 -0.3992   0.0414 -0.4181 -0.3992   0.0409 -0.4204 -0.3999 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.4181 -0.3405   -0.0305 -0.4184 -0.3379   -0.0478 -0.4184 -0.3206   -0.0518 -0.4181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black -0.0305 -0.4184 -0.3379   -0.0272 -0.4192 -0.3356   -0.0444 -0.4192 -0.3184   -0.0478 -0.4184 -0.3206 LAYER phxgriffinllarm
+QUAD ld_black -0.0272 -0.4192 -0.3356   -0.0249 -0.4204 -0.3341   -0.0422 -0.4204 -0.3169   -0.0444 -0.4192 -0.3184 LAYER phxgriffinllarm
+QUAD ld_black -0.0249 -0.4204 -0.3341   -0.0242 -0.4219 -0.3336   -0.0414 -0.4219 -0.3163   -0.0422 -0.4204 -0.3169 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.4181 -0.3405   -0.0518 -0.4181 -0.3233   -0.0544 -0.4184 -0.3272   -0.0371 -0.4184 -0.3445 LAYER phxgriffinllarm
+QUAD ld_black -0.0371 -0.4184 -0.3445   -0.0544 -0.4184 -0.3272   -0.0566 -0.4192 -0.3306   -0.0394 -0.4192 -0.3478 LAYER phxgriffinllarm
+QUAD ld_black -0.0394 -0.4192 -0.3478   -0.0566 -0.4192 -0.3306   -0.0581 -0.4204 -0.3328   -0.0409 -0.4204 -0.3501 LAYER phxgriffinllarm
+QUAD ld_black -0.0409 -0.4204 -0.3501   -0.0581 -0.4204 -0.3328   -0.0587 -0.4219 -0.3336   -0.0414 -0.4219 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.4181 -0.4095   0.0305 -0.4184 -0.4121   0.0478 -0.4184 -0.4294   0.0518 -0.4181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0.0305 -0.4184 -0.4121   0.0272 -0.4192 -0.4144   0.0444 -0.4192 -0.4316   0.0478 -0.4184 -0.4294 LAYER phxgriffinllarm
+QUAD ld_black 0.0272 -0.4192 -0.4144   0.0249 -0.4204 -0.4159   0.0422 -0.4204 -0.4331   0.0444 -0.4192 -0.4316 LAYER phxgriffinllarm
+QUAD ld_black 0.0249 -0.4204 -0.4159   0.0242 -0.4219 -0.4164   0.0414 -0.4219 -0.4337   0.0422 -0.4204 -0.4331 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.4181 -0.4095   0.0518 -0.4181 -0.4268   0.0544 -0.4184 -0.4228   0.0371 -0.4184 -0.4055 LAYER phxgriffinllarm
+QUAD ld_black 0.0371 -0.4184 -0.4055   0.0544 -0.4184 -0.4228   0.0566 -0.4192 -0.4194   0.0394 -0.4192 -0.4022 LAYER phxgriffinllarm
+QUAD ld_black 0.0394 -0.4192 -0.4022   0.0566 -0.4192 -0.4194   0.0581 -0.4204 -0.4172   0.0409 -0.4204 -0.3999 LAYER phxgriffinllarm
+QUAD ld_black 0.0409 -0.4204 -0.3999   0.0581 -0.4204 -0.4172   0.0587 -0.4219 -0.4164   0.0414 -0.4219 -0.3992 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 0.375   0.375 -0.45 0.375   0.375 -0.45 0.45   0.075 -0.45 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 1.125   0.075 -0.45 1.05   0.375 -0.45 1.05   0.375 -0.45 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 0.375   0.075 -0.45 0.45   0.075 -0.45 1.05   0 -0.45 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.075 -0.375 1.05   0.075 -0.375 0.45   0.375 -0.375 0.45   0.375 -0.375 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.075 -0.375 1.05   0.075 -0.45 1.05   0.075 -0.45 0.45   0.075 -0.375 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.375 1.05   0.375 -0.45 1.05   0.075 -0.45 1.05   0.075 -0.375 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.375 0.45   0.375 -0.45 0.45   0.375 -0.45 1.05   0.375 -0.375 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.075 -0.375 0.45   0.075 -0.45 0.45   0.375 -0.45 0.45   0.375 -0.375 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0.375   0 -0.3 1.125   0.375 -0.3 1.125   0.375 -0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 1.125   0 -0.45 1.125   0.375 -0.45 1.125   0.375 -0.3 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 1.125   0.45 -0.3 1.5   0.45 -0.3 0   0.375 -0.3 0.375 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.375 -0.3 1.5   0.45 -0.3 1.5   0.375 -0.3 1.125 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.375 -0.3 0.375   0.45 -0.3 0   0.375 -0.3 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.45 0.375   0.375 -0.3 0.375   0.375 -0.3 0   0.375 -0.675 0 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.375 -0.45 0.45   0.375 -0.45 0.375   0.375 -0.675 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.675 1.5   0.375 -0.45 1.05   0.375 -0.45 0.45   0.375 -0.675 0 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.375 -0.675 1.5   0.375 -0.45 1.125   0.375 -0.45 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.675 1.5   0.375 -0.3 1.5   0.375 -0.3 1.125   0.375 -0.45 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 1.125   -0.375 -0.45 1.125   -0.375 -0.45 1.05   -0.075 -0.45 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 0.375   -0.075 -0.45 0.45   -0.375 -0.45 0.45   -0.375 -0.45 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 1.125   -0.075 -0.45 1.05   -0.075 -0.45 0.45   0 -0.45 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.075 -0.375 0.45   -0.075 -0.375 1.05   -0.375 -0.375 1.05   -0.375 -0.375 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.075 -0.375 0.45   -0.075 -0.45 0.45   -0.075 -0.45 1.05   -0.075 -0.375 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.375 0.45   -0.375 -0.45 0.45   -0.075 -0.45 0.45   -0.075 -0.375 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.375 1.05   -0.375 -0.45 1.05   -0.375 -0.45 0.45   -0.375 -0.375 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.075 -0.375 1.05   -0.075 -0.45 1.05   -0.375 -0.45 1.05   -0.375 -0.375 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 1.125   0 -0.3 0.375   -0.375 -0.3 0.375   -0.375 -0.3 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0.375   0 -0.45 0.375   -0.375 -0.45 0.375   -0.375 -0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 1.125   -0.375 -0.45 1.125   0 -0.45 1.125   0 -0.3 1.125 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.45 -0.3 0   -0.45 -0.3 1.5   -0.375 -0.3 1.125 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.3 0   -0.45 -0.3 0   -0.375 -0.3 0.375 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.3 1.125   -0.45 -0.3 1.5   -0.375 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.45 1.125   -0.375 -0.3 1.125   -0.375 -0.3 1.5   -0.375 -0.675 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.45 1.05   -0.375 -0.45 1.125   -0.375 -0.675 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.675 0   -0.375 -0.45 0.45   -0.375 -0.45 1.05   -0.375 -0.675 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.675 0   -0.375 -0.45 0.375   -0.375 -0.45 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.675 0   -0.375 -0.3 0   -0.375 -0.3 0.375   -0.375 -0.45 0.375 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.075 -0.2063 -0.1875   0.0836 -0.2063 -0.2306 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.0836 -0.2063 -0.2306   0.108 -0.2063 -0.267 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.108 -0.2063 -0.267   0.1444 -0.2063 -0.2914 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.1444 -0.2063 -0.2914   0.1875 -0.2063 -0.3 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.1875 -0.2063 -0.3   0.2306 -0.2063 -0.2914 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.2306 -0.2063 -0.2914   0.267 -0.2063 -0.267 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.267 -0.2063 -0.267   0.2914 -0.2063 -0.2306 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.2914 -0.2063 -0.2306   0.3 -0.2063 -0.1875 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.3 -0.2063 -0.1875   0.2914 -0.2063 -0.1444 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.2914 -0.2063 -0.1444   0.267 -0.2063 -0.108 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.267 -0.2063 -0.108   0.2306 -0.2063 -0.0836 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.2306 -0.2063 -0.0836   0.1875 -0.2063 -0.075 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.1875 -0.2063 -0.075   0.1444 -0.2063 -0.0836 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.1444 -0.2063 -0.0836   0.108 -0.2063 -0.108 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.108 -0.2063 -0.108   0.0836 -0.2063 -0.1444 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1875 -0.2063 -0.1875   0.0836 -0.2063 -0.1444   0.075 -0.2063 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.2063 -0.3607   0.2449 -0.2063 -0.3261   0.1875 -0.2063 -0.3375   0.1875 -0.2063 -0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.2063 -0.3201   0.2936 -0.2063 -0.2936   0.2449 -0.2063 -0.3261   0.2593 -0.2063 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.2063 -0.2593   0.3261 -0.2063 -0.2449   0.2936 -0.2063 -0.2936   0.3201 -0.2063 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.2063 -0.1875   0.3375 -0.2063 -0.1875   0.3261 -0.2063 -0.2449   0.3607 -0.2063 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.2063 -0.1157   0.3261 -0.2063 -0.1301   0.3375 -0.2063 -0.1875   0.375 -0.2063 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.2063 -0.0549   0.2936 -0.2063 -0.0814   0.3261 -0.2063 -0.1301   0.3607 -0.2063 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.2063 -0.0143   0.2449 -0.2063 -0.0489   0.2936 -0.2063 -0.0814   0.3201 -0.2063 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.2063 0   0.1875 -0.2063 -0.0375   0.2449 -0.2063 -0.0489   0.2593 -0.2063 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.2063 -0.0143   0.1301 -0.2063 -0.0489   0.1875 -0.2063 -0.0375   0.1875 -0.2063 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.2063 -0.0549   0.0814 -0.2063 -0.0814   0.1301 -0.2063 -0.0489   0.1157 -0.2063 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.2063 -0.1157   0.0489 -0.2063 -0.1301   0.0814 -0.2063 -0.0814   0.0549 -0.2063 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.2063 -0.1875   0.0375 -0.2063 -0.1875   0.0489 -0.2063 -0.1301   0.0143 -0.2063 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.2063 -0.2593   0.0489 -0.2063 -0.2449   0.0375 -0.2063 -0.1875   0 -0.2063 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.2063 -0.3201   0.0814 -0.2063 -0.2936   0.0489 -0.2063 -0.2449   0.0143 -0.2063 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.2063 -0.3607   0.1301 -0.2063 -0.3261   0.0814 -0.2063 -0.2936   0.0549 -0.2063 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.2063 -0.375   0.1875 -0.2063 -0.3375   0.1301 -0.2063 -0.3261   0.1157 -0.2063 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.2063 -0.1875   0.3607 -0.2063 -0.2593   0.3607 -0.15 -0.2593   0.375 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.2063 -0.2593   0.3201 -0.2063 -0.3201   0.3201 -0.15 -0.3201   0.3607 -0.15 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.2063 -0.3201   0.2593 -0.2063 -0.3607   0.2593 -0.15 -0.3607   0.3201 -0.15 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.2063 -0.3607   0.1875 -0.2063 -0.375   0.1875 -0.15 -0.375   0.2593 -0.15 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.2063 -0.375   0.1157 -0.2063 -0.3607   0.1157 -0.15 -0.3607   0.1875 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.2063 -0.3607   0.0549 -0.2063 -0.3201   0.0549 -0.15 -0.3201   0.1157 -0.15 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.2063 -0.3201   0.0143 -0.2063 -0.2593   0.0143 -0.15 -0.2593   0.0549 -0.15 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.2063 -0.2593   0 -0.2063 -0.1875   0 -0.15 -0.1875   0.0143 -0.15 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.2063 -0.1875   0.0143 -0.2063 -0.1157   0.0143 -0.15 -0.1157   0 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.2063 -0.1157   0.0549 -0.2063 -0.0549   0.0549 -0.15 -0.0549   0.0143 -0.15 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.2063 -0.0549   0.1157 -0.2063 -0.0143   0.1157 -0.15 -0.0143   0.0549 -0.15 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.2063 -0.0143   0.1875 -0.2063 0   0.1875 -0.15 0   0.1157 -0.15 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.2063 0   0.2593 -0.2063 -0.0143   0.2593 -0.15 -0.0143   0.1875 -0.15 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.2063 -0.0143   0.3201 -0.2063 -0.0549   0.3201 -0.15 -0.0549   0.2593 -0.15 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.2063 -0.0549   0.3607 -0.2063 -0.1157   0.3607 -0.15 -0.1157   0.3201 -0.15 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.2063 -0.1157   0.375 -0.2063 -0.1875   0.375 -0.15 -0.1875   0.3607 -0.15 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.15 -0.3607   0.1301 -0.15 -0.3261   0.1875 -0.15 -0.3375   0.1875 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.15 -0.3201   0.0814 -0.15 -0.2936   0.1301 -0.15 -0.3261   0.1157 -0.15 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.15 -0.2593   0.0489 -0.15 -0.2449   0.0814 -0.15 -0.2936   0.0549 -0.15 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.15 -0.1875   0.0375 -0.15 -0.1875   0.0489 -0.15 -0.2449   0.0143 -0.15 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0143 -0.15 -0.1157   0.0489 -0.15 -0.1301   0.0375 -0.15 -0.1875   0 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0549 -0.15 -0.0549   0.0814 -0.15 -0.0814   0.0489 -0.15 -0.1301   0.0143 -0.15 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1157 -0.15 -0.0143   0.1301 -0.15 -0.0489   0.0814 -0.15 -0.0814   0.0549 -0.15 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.15 0   0.1875 -0.15 -0.0375   0.1301 -0.15 -0.0489   0.1157 -0.15 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.15 -0.0143   0.2449 -0.15 -0.0489   0.1875 -0.15 -0.0375   0.1875 -0.15 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.15 -0.0549   0.2936 -0.15 -0.0814   0.2449 -0.15 -0.0489   0.2593 -0.15 -0.0143 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.15 -0.1157   0.3261 -0.15 -0.1301   0.2936 -0.15 -0.0814   0.3201 -0.15 -0.0549 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.15 -0.1875   0.3375 -0.15 -0.1875   0.3261 -0.15 -0.1301   0.3607 -0.15 -0.1157 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3607 -0.15 -0.2593   0.3261 -0.15 -0.2449   0.3375 -0.15 -0.1875   0.375 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3201 -0.15 -0.3201   0.2936 -0.15 -0.2936   0.3261 -0.15 -0.2449   0.3607 -0.15 -0.2593 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2593 -0.15 -0.3607   0.2449 -0.15 -0.3261   0.2936 -0.15 -0.2936   0.3201 -0.15 -0.3201 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.15 -0.375   0.1875 -0.15 -0.3375   0.2449 -0.15 -0.3261   0.2593 -0.15 -0.3607 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1301 -0.15 -0.3261   0.1444 -0.15 -0.2914   0.1875 -0.15 -0.3   0.1875 -0.15 -0.3375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0814 -0.15 -0.2936   0.108 -0.15 -0.267   0.1444 -0.15 -0.2914   0.1301 -0.15 -0.3261 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0489 -0.15 -0.2449   0.0836 -0.15 -0.2306   0.108 -0.15 -0.267   0.0814 -0.15 -0.2936 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0375 -0.15 -0.1875   0.075 -0.15 -0.1875   0.0836 -0.15 -0.2306   0.0489 -0.15 -0.2449 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0489 -0.15 -0.1301   0.0836 -0.15 -0.1444   0.075 -0.15 -0.1875   0.0375 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0814 -0.15 -0.0814   0.108 -0.15 -0.108   0.0836 -0.15 -0.1444   0.0489 -0.15 -0.1301 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1301 -0.15 -0.0489   0.1444 -0.15 -0.0836   0.108 -0.15 -0.108   0.0814 -0.15 -0.0814 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.15 -0.0375   0.1875 -0.15 -0.075   0.1444 -0.15 -0.0836   0.1301 -0.15 -0.0489 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2449 -0.15 -0.0489   0.2306 -0.15 -0.0836   0.1875 -0.15 -0.075   0.1875 -0.15 -0.0375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2936 -0.15 -0.0814   0.267 -0.15 -0.108   0.2306 -0.15 -0.0836   0.2449 -0.15 -0.0489 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3261 -0.15 -0.1301   0.2914 -0.15 -0.1444   0.267 -0.15 -0.108   0.2936 -0.15 -0.0814 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3375 -0.15 -0.1875   0.3 -0.15 -0.1875   0.2914 -0.15 -0.1444   0.3261 -0.15 -0.1301 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3261 -0.15 -0.2449   0.2914 -0.15 -0.2306   0.3 -0.15 -0.1875   0.3375 -0.15 -0.1875 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2936 -0.15 -0.2936   0.267 -0.15 -0.267   0.2914 -0.15 -0.2306   0.3261 -0.15 -0.2449 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.2449 -0.15 -0.3261   0.2306 -0.15 -0.2914   0.267 -0.15 -0.267   0.2936 -0.15 -0.2936 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1875 -0.15 -0.3375   0.1875 -0.15 -0.3   0.2306 -0.15 -0.2914   0.2449 -0.15 -0.3261 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.2063 0.825   -0.3 -0.3 0.825   0.3 -0.3 0.825   0.3 -0.2063 0.825 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.2063 0.825   0.3 -0.3 0.825   0.3 -0.3 1.05   0.3 -0.2063 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 0.825   -0.3 -0.2063 0.825   -0.3 -0.2063 1.05   -0.3 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 1.425   0.3 -0.2063 1.425   0.3 -0.2063 1.1063   0.3 -0.3 1.1063 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 1.425   0.1688 -0.3 1.425   0.1688 -0.2063 1.425   0.3 -0.2063 1.425 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 1.425   -0.3 -0.3 1.1063   -0.3 -0.2063 1.1063   -0.3 -0.2063 1.425 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 1.425   -0.3 -0.2063 1.425   -0.1688 -0.2063 1.425   -0.1688 -0.3 1.425 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1688 -0.3375 1.5   0.1688 -0.3 1.5   0.15 -0.1875 1.5   0.15 -0.3375 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1688 -0.3375 1.5   -0.15 -0.3375 1.5   -0.15 -0.1875 1.5   -0.1688 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 1.5   0.375 -0.15 1.5   0.15 -0.1875 1.5   0.1688 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 1.5   -0.1688 -0.3 1.5   -0.15 -0.1875 1.5   -0.375 -0.15 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.15 1.5   -0.15 -0.1875 1.5   0 -0.1875 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.15 1.5   0 -0.1875 1.5   0.15 -0.1875 1.5   0.375 -0.15 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1386 -0.2801 1.5   0.15 -0.3375 1.5   0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1061 -0.2314 1.5   0.1386 -0.2801 1.5   0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.0574 -0.1989 1.5   0.1061 -0.2314 1.5   0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray 0 -0.1875 1.5   0.0574 -0.1989 1.5   0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.0574 -0.1989 1.5   0 -0.1875 1.5   -0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1061 -0.2314 1.5   -0.0574 -0.1989 1.5   -0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1386 -0.2801 1.5   -0.1061 -0.2314 1.5   -0.15 -0.1875 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.15 -0.3375 1.5   -0.1386 -0.2801 1.5   -0.15 -0.1875 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1688 -0.3 1.5   0.1688 -0.3 1.425   0.3 -0.3 1.425   0.375 -0.3 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.375 -0.3 1.5   0.3 -0.3 1.425   0.3 -0.3 1.1063 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 1.5   0.3 -0.3 1.1063   0.3 -0.3 1.05   0.375 -0.3 0.75 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.3 -0.3 1.05   0.3 -0.3 0.825   0.375 -0.3 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 0.75   0.3 -0.3 0.825   -0.3 -0.3 0.825   -0.375 -0.3 0.75 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.3 -0.3 1.1063   -0.3 -0.3 1.425   -0.375 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.75   -0.3 -0.3 1.05   -0.3 -0.3 1.1063   -0.375 -0.3 1.5 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.375 -0.3 0.75   -0.3 -0.3 0.825   -0.3 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 1.5   -0.3 -0.3 1.425   -0.1688 -0.3 1.425   -0.1688 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1125 -0.3375 1.4625   -0.1125 -0.3375 1.1625   -0.1039 -0.2944 1.1625   -0.1039 -0.2944 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1039 -0.2944 1.4625   -0.1039 -0.2944 1.1625   -0.0795 -0.258 1.1625   -0.0795 -0.258 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0795 -0.258 1.4625   -0.0795 -0.258 1.1625   -0.0431 -0.2336 1.1625   -0.0431 -0.2336 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0431 -0.2336 1.4625   -0.0431 -0.2336 1.1625   0 -0.225 1.1625   0 -0.225 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.225 1.4625   0 -0.225 1.1625   0.0431 -0.2336 1.1625   0.0431 -0.2336 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0431 -0.2336 1.4625   0.0431 -0.2336 1.1625   0.0795 -0.258 1.1625   0.0795 -0.258 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0795 -0.258 1.4625   0.0795 -0.258 1.1625   0.1039 -0.2944 1.1625   0.1039 -0.2944 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1039 -0.2944 1.4625   0.1039 -0.2944 1.1625   0.1125 -0.3375 1.1625   0.1125 -0.3375 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1125 -0.3375 1.4625   0.1125 -0.3375 1.1625   0.1039 -0.3806 1.1625   0.1039 -0.3806 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1039 -0.3806 1.4625   0.1039 -0.3806 1.1625   0.0795 -0.417 1.1625   0.0795 -0.417 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0795 -0.417 1.4625   0.0795 -0.417 1.1625   0.0431 -0.4414 1.1625   0.0431 -0.4414 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0431 -0.4414 1.4625   0.0431 -0.4414 1.1625   0 -0.45 1.1625   0 -0.45 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.45 1.4625   0 -0.45 1.1625   -0.0431 -0.4414 1.1625   -0.0431 -0.4414 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0431 -0.4414 1.4625   -0.0431 -0.4414 1.1625   -0.0795 -0.417 1.1625   -0.0795 -0.417 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0795 -0.417 1.4625   -0.0795 -0.417 1.1625   -0.1039 -0.3806 1.1625   -0.1039 -0.3806 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1039 -0.3806 1.4625   -0.1039 -0.3806 1.1625   -0.1125 -0.3375 1.1625   -0.1125 -0.3375 1.4625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1688 -0.3375 1.5   0.15 -0.3375 1.5   0.1386 -0.3949 1.5   0.1559 -0.4021 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1559 -0.4021 1.5   0.1386 -0.3949 1.5   0.1061 -0.4436 1.5   0.1193 -0.4568 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1193 -0.4568 1.5   0.1061 -0.4436 1.5   0.0574 -0.4761 1.5   0.0646 -0.4934 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0646 -0.4934 1.5   0.0574 -0.4761 1.5   0 -0.4875 1.5   0 -0.5063 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.5063 1.5   0 -0.4875 1.5   -0.0574 -0.4761 1.5   -0.0646 -0.4934 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0646 -0.4934 1.5   -0.0574 -0.4761 1.5   -0.1061 -0.4436 1.5   -0.1193 -0.4568 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1193 -0.4568 1.5   -0.1061 -0.4436 1.5   -0.1386 -0.3949 1.5   -0.1559 -0.4021 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1559 -0.4021 1.5   -0.1386 -0.3949 1.5   -0.15 -0.3375 1.5   -0.1688 -0.3375 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1559 -0.4021 1.1625   0.1688 -0.3375 1.1625   0.1688 -0.3375 1.5   0.1559 -0.4021 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1193 -0.4568 1.1625   0.1559 -0.4021 1.1625   0.1559 -0.4021 1.5   0.1193 -0.4568 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0646 -0.4934 1.1625   0.1193 -0.4568 1.1625   0.1193 -0.4568 1.5   0.0646 -0.4934 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.5063 1.1625   0.0646 -0.4934 1.1625   0.0646 -0.4934 1.5   0 -0.5063 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0646 -0.4934 1.1625   0 -0.5063 1.1625   0 -0.5063 1.5   -0.0646 -0.4934 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1193 -0.4568 1.1625   -0.0646 -0.4934 1.1625   -0.0646 -0.4934 1.5   -0.1193 -0.4568 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1559 -0.4021 1.1625   -0.1193 -0.4568 1.1625   -0.1193 -0.4568 1.5   -0.1559 -0.4021 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1688 -0.3375 1.1625   -0.1559 -0.4021 1.1625   -0.1559 -0.4021 1.5   -0.1688 -0.3375 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1688 -0.3375 1.5   0.1688 -0.3375 1.1625   0.1688 -0.3 1.425   0.1688 -0.3 1.5 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1688 -0.3 1.425   0.1688 -0.3375 1.1625   0.1688 -0.2063 1.1625   0.1688 -0.2063 1.425 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1688 -0.3375 1.5   -0.1688 -0.3 1.5   -0.1688 -0.3 1.425   -0.1688 -0.3375 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1688 -0.3 1.425   -0.1688 -0.2063 1.425   -0.1688 -0.2063 1.1625   -0.1688 -0.3375 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 1.05   0.3 -0.3 1.1063   0.1313 -0.3 1.1063   0.1313 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1313 -0.3 1.1063   0.3 -0.3 1.1063   0.3 -0.2063 1.1063   0.1313 -0.2063 1.1063 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 1.05   0.1313 -0.3 1.05   0.1313 -0.2063 1.05   0.3 -0.2063 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1313 -0.3 1.05   -0.1313 -0.3 1.1063   -0.3 -0.3 1.1063   -0.3 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 1.1063   -0.1313 -0.3 1.1063   -0.1313 -0.2063 1.1063   -0.3 -0.2063 1.1063 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1313 -0.3 1.05   -0.3 -0.3 1.05   -0.3 -0.2063 1.05   -0.1313 -0.2063 1.05 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1313 -0.3 1.1063   0.1205 -0.3 1.1041 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1205 -0.3 1.1041   0.1114 -0.3 1.098 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1114 -0.3 1.098   0.1053 -0.3 1.0889 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1053 -0.3 1.0889   0.1031 -0.3 1.0781 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1031 -0.3 1.0781   0.1053 -0.3 1.0674 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1053 -0.3 1.0674   0.1114 -0.3 1.0582 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1114 -0.3 1.0582   0.1205 -0.3 1.0521 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1313 -0.3 1.0781   0.1205 -0.3 1.0521   0.1313 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1205 -0.2063 1.1041   0.1205 -0.3 1.1041   0.1313 -0.3 1.1063   0.1313 -0.2063 1.1063 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1114 -0.2063 1.098   0.1114 -0.3 1.098   0.1205 -0.3 1.1041   0.1205 -0.2063 1.1041 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1053 -0.2063 1.0889   0.1053 -0.3 1.0889   0.1114 -0.3 1.098   0.1114 -0.2063 1.098 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1031 -0.2063 1.0781   0.1031 -0.3 1.0781   0.1053 -0.3 1.0889   0.1053 -0.2063 1.0889 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1053 -0.2063 1.0674   0.1053 -0.3 1.0674   0.1031 -0.3 1.0781   0.1031 -0.2063 1.0781 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1114 -0.2063 1.0582   0.1114 -0.3 1.0582   0.1053 -0.3 1.0674   0.1053 -0.2063 1.0674 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1205 -0.2063 1.0521   0.1205 -0.3 1.0521   0.1114 -0.3 1.0582   0.1114 -0.2063 1.0582 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1313 -0.2063 1.05   0.1313 -0.3 1.05   0.1205 -0.3 1.0521   0.1205 -0.2063 1.0521 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1205 -0.3 1.1041   -0.1313 -0.3 1.1063 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1114 -0.3 1.098   -0.1205 -0.3 1.1041 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1053 -0.3 1.0889   -0.1114 -0.3 1.098 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1031 -0.3 1.0781   -0.1053 -0.3 1.0889 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1053 -0.3 1.0674   -0.1031 -0.3 1.0781 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1114 -0.3 1.0582   -0.1053 -0.3 1.0674 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1205 -0.3 1.0521   -0.1114 -0.3 1.0582 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1313 -0.3 1.0781   -0.1313 -0.3 1.05   -0.1205 -0.3 1.0521 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1205 -0.2063 1.1041   -0.1313 -0.2063 1.1063   -0.1313 -0.3 1.1063   -0.1205 -0.3 1.1041 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1114 -0.2063 1.098   -0.1205 -0.2063 1.1041   -0.1205 -0.3 1.1041   -0.1114 -0.3 1.098 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1053 -0.2063 1.0889   -0.1114 -0.2063 1.098   -0.1114 -0.3 1.098   -0.1053 -0.3 1.0889 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1031 -0.2063 1.0781   -0.1053 -0.2063 1.0889   -0.1053 -0.3 1.0889   -0.1031 -0.3 1.0781 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1053 -0.2063 1.0674   -0.1031 -0.2063 1.0781   -0.1031 -0.3 1.0781   -0.1053 -0.3 1.0674 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1114 -0.2063 1.0582   -0.1053 -0.2063 1.0674   -0.1053 -0.3 1.0674   -0.1114 -0.3 1.0582 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1205 -0.2063 1.0521   -0.1114 -0.2063 1.0582   -0.1114 -0.3 1.0582   -0.1205 -0.3 1.0521 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1313 -0.2063 1.05   -0.1205 -0.2063 1.0521   -0.1205 -0.3 1.0521   -0.1313 -0.3 1.05 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1688 -0.3375 1.1625   -0.1125 -0.3375 1.1625   -0.1039 -0.3806 1.1625   -0.1559 -0.4021 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1559 -0.4021 1.1625   -0.1039 -0.3806 1.1625   -0.0795 -0.417 1.1625   -0.1193 -0.4568 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1193 -0.4568 1.1625   -0.0795 -0.417 1.1625   -0.0431 -0.4414 1.1625   -0.0646 -0.4934 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.0646 -0.4934 1.1625   -0.0431 -0.4414 1.1625   0 -0.45 1.1625   0 -0.5063 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.5063 1.1625   0 -0.45 1.1625   0.0431 -0.4414 1.1625   0.0646 -0.4934 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.0646 -0.4934 1.1625   0.0431 -0.4414 1.1625   0.0795 -0.417 1.1625   0.1193 -0.4568 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1193 -0.4568 1.1625   0.0795 -0.417 1.1625   0.1039 -0.3806 1.1625   0.1559 -0.4021 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1559 -0.4021 1.1625   0.1039 -0.3806 1.1625   0.1125 -0.3375 1.1625   0.1688 -0.3375 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.1039 -0.2944 1.1625   0.1125 -0.225 1.1625   0.1125 -0.3375 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.0795 -0.258 1.1625   0.1125 -0.225 1.1625   0.1039 -0.2944 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray 0.0431 -0.2336 1.1625   0.1125 -0.225 1.1625   0.0795 -0.258 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray 0 -0.225 1.1625   0.1125 -0.225 1.1625   0.0431 -0.2336 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.0431 -0.2336 1.1625   -0.1125 -0.225 1.1625   0 -0.225 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.0795 -0.258 1.1625   -0.1125 -0.225 1.1625   -0.0431 -0.2336 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1039 -0.2944 1.1625   -0.1125 -0.225 1.1625   -0.0795 -0.258 1.1625 LAYER phxgriffinllarm
+TRI ld_dark_gray -0.1125 -0.3375 1.1625   -0.1125 -0.225 1.1625   -0.1039 -0.2944 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1125 -0.3375 1.1625   0.1125 -0.225 1.1625   0.1688 -0.2063 1.1625   0.1688 -0.3375 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.1125 -0.3375 1.1625   -0.1688 -0.3375 1.1625   -0.1688 -0.2063 1.1625   -0.1125 -0.225 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.1125 -0.225 1.1625   -0.1125 -0.225 1.1625   -0.1688 -0.2063 1.1625   0.1688 -0.2063 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.2063 0.825   -0.1688 -0.2063 1.1625   -0.1688 -0.2063 1.425   -0.3 -0.2063 1.425 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.2063 0.825   0.3 -0.2063 0.825   0.1688 -0.2063 1.1625   -0.1688 -0.2063 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.2063 0.825   0.3 -0.2063 1.425   0.1688 -0.2063 1.425   0.1688 -0.2063 1.1625 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.3 -0.3 0.45   -0.3 -0.3 0.675   -0.375 -0.3 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.75   -0.3 -0.3 0.675   0.3 -0.3 0.675   0.375 -0.3 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 0.75   0.3 -0.3 0.675   0.3 -0.3 0.075   0.375 -0.3 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 0   0.3 -0.3 0.075   0.075 -0.3 0.075   0 -0.3 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0   0.075 -0.3 0.075   0.075 -0.3 0.45   0 -0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0.375   0.075 -0.3 0.45   -0.3 -0.3 0.45   -0.375 -0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.225 0.075   0.3 -0.225 0.675   0.075 -0.225 0.45   0.075 -0.225 0.075 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.225 0.45   0.075 -0.225 0.45   0.3 -0.225 0.675   -0.3 -0.225 0.675 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.15 0   0 -0.15 0.375   0.375 -0.15 0.75   0.375 -0.15 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.15 0.375   -0.375 -0.15 0.375   -0.375 -0.15 0.75   0.375 -0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0   0 -0.15 0   0.375 -0.15 0   0.375 -0.3 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0 -0.3 0   0 -0.3 0.375   0 -0.15 0.375   0 -0.15 0 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.375 -0.15 0.375   0 -0.15 0.375   0 -0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.375 -0.3 0.375   -0.375 -0.3 0.75   -0.375 -0.15 0.75   -0.375 -0.15 0.375 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 0.75   0.375 -0.15 0.75   -0.375 -0.15 0.75   -0.375 -0.3 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.375 -0.3 0.75   0.375 -0.3 0   0.375 -0.15 0   0.375 -0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 0.45   0.075 -0.3 0.45   0.075 -0.225 0.45   -0.3 -0.225 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray -0.3 -0.3 0.45   -0.3 -0.225 0.45   -0.3 -0.225 0.675   -0.3 -0.3 0.675 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.075 -0.3 0.075   0.3 -0.3 0.075   0.3 -0.225 0.075   0.075 -0.225 0.075 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.075 -0.3 0.075   0.075 -0.225 0.075   0.075 -0.225 0.45   0.075 -0.3 0.45 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 0.675   -0.3 -0.3 0.675   -0.3 -0.225 0.675   0.3 -0.225 0.675 LAYER phxgriffinllarm
+QUAD ld_dark_gray 0.3 -0.3 0.675   0.3 -0.225 0.675   0.3 -0.225 0.075   0.3 -0.3 0.075 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.15 -0.375   0.1631 -0.15 -0.3281   0.1631 -0.075 -0.3281   0.21 -0.075 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.1913 -0.15 -0.3   0.1913 -0.075 -0.3   0.1631 -0.075 -0.3281   0.1631 -0.15 -0.3281 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.15 -0.1838   0.0469 -0.15 -0.2119   0.0469 -0.075 -0.2119   0.075 -0.075 -0.1838 LAYER phxgriffinllarm
+QUAD ld_black 0.0469 -0.15 -0.2119   0 -0.15 -0.165   0 -0.075 -0.165   0.0469 -0.075 -0.2119 LAYER phxgriffinllarm
+TRI ld_black 0.21 -0.15 -0.375   0.1913 -0.15 -0.3   0.1631 -0.15 -0.3281 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.15 -0.375   0.375 -0.15 -0.375   0.3 -0.15 -0.3   0.1913 -0.15 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.15 0.375   0.3 -0.15 0.3   0.3 -0.15 -0.3   0.375 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 0.375   0.075 -0.15 0.3   0.3 -0.15 0.3   0.375 -0.15 0.375 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 0.375   0 -0.15 -0.165   0.075 -0.15 -0.1838   0.075 -0.15 0.3 LAYER phxgriffinllarm
+TRI ld_black 0.075 -0.15 -0.1838   0 -0.15 -0.165   0.0469 -0.15 -0.2119 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.075 0.3   0.075 -0.075 -0.3   0.3 -0.075 -0.3   0.3 -0.075 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.21 -0.075 -0.165   0 -0.075 -0.165   0 -0.075 -0.375   0.21 -0.075 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0 -0.075 -0.225   -0.0574 -0.075 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.0574 -0.075 -0.2364   -0.1061 -0.075 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.1061 -0.075 -0.2689   -0.1386 -0.075 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.1386 -0.075 -0.3176   -0.15 -0.075 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.15 -0.075 -0.375   -0.1386 -0.075 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.1386 -0.075 -0.4324   -0.1061 -0.075 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.1061 -0.075 -0.4811   -0.0574 -0.075 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   -0.0574 -0.075 -0.5136   0 -0.075 -0.525 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0 -0.075 -0.525   0.0574 -0.075 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.0574 -0.075 -0.5136   0.1061 -0.075 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.1061 -0.075 -0.4811   0.1386 -0.075 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.1386 -0.075 -0.4324   0.15 -0.075 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.15 -0.075 -0.375   0.1386 -0.075 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.1386 -0.075 -0.3176   0.1061 -0.075 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.1061 -0.075 -0.2689   0.0574 -0.075 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 -0.075 -0.375   0.0574 -0.075 -0.2364   0 -0.075 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0.375 0 0.375   0.375 0 -0.375   0 0 -0.375   0 0 0.375 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0 0 -0.225   0.0574 0 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.0574 0 -0.2364   0.1061 0 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.1061 0 -0.2689   0.1386 0 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.1386 0 -0.3176   0.15 0 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.15 0 -0.375   0.1386 0 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.1386 0 -0.4324   0.1061 0 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.1061 0 -0.4811   0.0574 0 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0.0574 0 -0.5136   0 0 -0.525 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   0 0 -0.525   -0.0574 0 -0.5136 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.0574 0 -0.5136   -0.1061 0 -0.4811 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.1061 0 -0.4811   -0.1386 0 -0.4324 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.1386 0 -0.4324   -0.15 0 -0.375 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.15 0 -0.375   -0.1386 0 -0.3176 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.1386 0 -0.3176   -0.1061 0 -0.2689 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.1061 0 -0.2689   -0.0574 0 -0.2364 LAYER phxgriffinllarm
+TRI ld_black 0 0 -0.375   -0.0574 0 -0.2364   0 0 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.15 -0.375   0.375 0 -0.375   0.375 0 0.375   0.375 -0.15 0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.15 0.3   0.3 -0.075 0.3   0.3 -0.075 -0.3   0.3 -0.15 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.075 -0.15 -0.1838   0.075 -0.075 -0.1838   0.075 -0.075 0.3   0.075 -0.15 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 0.375   0 0 0.375   0 0 -0.165   0 -0.15 -0.165 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.225   0 -0.075 -0.165   0 0 -0.165   0 0 -0.225 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 0.375   0.375 -0.15 0.375   0.375 0 0.375   0 0 0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.15 0.3   0.075 -0.15 0.3   0.075 -0.075 0.3   0.3 -0.075 0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.3 -0.075 -0.3   0.1913 -0.075 -0.3   0.1913 -0.15 -0.3   0.3 -0.15 -0.3 LAYER phxgriffinllarm
+QUAD ld_black 0.375 -0.15 -0.375   0.21 -0.15 -0.375   0.21 0 -0.375   0.375 0 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.15 -0.075 -0.375   0.15 0 -0.375   0.21 0 -0.375   0.21 -0.075 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0574 -0.075 -0.2364   0 -0.075 -0.225   0 0 -0.225   -0.0574 0 -0.2364 LAYER phxgriffinllarm
+QUAD ld_black -0.1061 -0.075 -0.2689   -0.0574 -0.075 -0.2364   -0.0574 0 -0.2364   -0.1061 0 -0.2689 LAYER phxgriffinllarm
+QUAD ld_black -0.1386 -0.075 -0.3176   -0.1061 -0.075 -0.2689   -0.1061 0 -0.2689   -0.1386 0 -0.3176 LAYER phxgriffinllarm
+QUAD ld_black -0.15 -0.075 -0.375   -0.1386 -0.075 -0.3176   -0.1386 0 -0.3176   -0.15 0 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.1386 -0.075 -0.4324   -0.15 -0.075 -0.375   -0.15 0 -0.375   -0.1386 0 -0.4324 LAYER phxgriffinllarm
+QUAD ld_black -0.1061 -0.075 -0.4811   -0.1386 -0.075 -0.4324   -0.1386 0 -0.4324   -0.1061 0 -0.4811 LAYER phxgriffinllarm
+QUAD ld_black -0.0574 -0.075 -0.5136   -0.1061 -0.075 -0.4811   -0.1061 0 -0.4811   -0.0574 0 -0.5136 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.525   -0.0574 -0.075 -0.5136   -0.0574 0 -0.5136   0 0 -0.525 LAYER phxgriffinllarm
+QUAD ld_black 0.0574 -0.075 -0.5136   0 -0.075 -0.525   0 0 -0.525   0.0574 0 -0.5136 LAYER phxgriffinllarm
+QUAD ld_black 0.1061 -0.075 -0.4811   0.0574 -0.075 -0.5136   0.0574 0 -0.5136   0.1061 0 -0.4811 LAYER phxgriffinllarm
+QUAD ld_black 0.1386 -0.075 -0.4324   0.1061 -0.075 -0.4811   0.1061 0 -0.4811   0.1386 0 -0.4324 LAYER phxgriffinllarm
+QUAD ld_black 0.15 -0.075 -0.375   0.1386 -0.075 -0.4324   0.1386 0 -0.4324   0.15 0 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.1181 -0.4164   0.0676 -0.1181 -0.403   0.0676 -0.1425 -0.403   0.0587 -0.1425 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.1181 -0.3074   -0.0414 -0.1181 -0.3163   -0.0414 -0.1425 -0.3163   -0.028 -0.1425 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.1181 -0.3336   -0.0676 -0.1181 -0.347   -0.0676 -0.1425 -0.347   -0.0587 -0.1425 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.1181 -0.4426   0.0414 -0.1181 -0.4337   0.0414 -0.1425 -0.4337   0.028 -0.1425 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.1425 -0.4164   0.0676 -0.1425 -0.403   0.0733 -0.1425 -0.4053   0.063 -0.1425 -0.4207 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.1425 -0.3074   -0.0414 -0.1425 -0.3163   -0.0457 -0.1425 -0.312   -0.0303 -0.1425 -0.3017 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.1425 -0.3336   -0.0676 -0.1425 -0.347   -0.0733 -0.1425 -0.3447   -0.063 -0.1425 -0.3293 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.1425 -0.4426   0.0414 -0.1425 -0.4337   0.0457 -0.1425 -0.438   0.0303 -0.1425 -0.4483 LAYER phxgriffinllarm
+QUAD ld_black 0.063 -0.1425 -0.4207   0.0733 -0.1425 -0.4053   0.0733 -0.15 -0.4053   0.063 -0.15 -0.4207 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.1425 -0.3017   -0.0457 -0.1425 -0.312   -0.0457 -0.15 -0.312   -0.0303 -0.15 -0.3017 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.1425 -0.3293   -0.0733 -0.1425 -0.3447   -0.0733 -0.15 -0.3447   -0.063 -0.15 -0.3293 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.1425 -0.4483   0.0457 -0.1425 -0.438   0.0457 -0.15 -0.438   0.0303 -0.15 -0.4483 LAYER phxgriffinllarm
+QUAD ld_black 0.0587 -0.1219 -0.4164   0.0587 -0.1425 -0.4164   0.0414 -0.1425 -0.3992   0.0414 -0.1219 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black 0.0414 -0.1425 -0.3992   0.063 -0.1425 -0.4207   0.063 -0.15 -0.4207   0.0414 -0.15 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black 0.063 -0.15 -0.4207   0.0733 -0.15 -0.4053   0.0451 -0.15 -0.3937   0.0414 -0.15 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.15 -0.3017   -0.0457 -0.15 -0.312   -0.0242 -0.15 -0.3336   -0.0187 -0.15 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0242 -0.15 -0.3336   -0.0457 -0.15 -0.312   -0.0457 -0.1425 -0.312   -0.0242 -0.1425 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black -0.0242 -0.1425 -0.3336   -0.0414 -0.1425 -0.3163   -0.0414 -0.1219 -0.3163   -0.0242 -0.1219 -0.3336 LAYER phxgriffinllarm
+QUAD ld_black -0.0587 -0.1219 -0.3336   -0.0587 -0.1425 -0.3336   -0.0414 -0.1425 -0.3508   -0.0414 -0.1219 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.1425 -0.3293   -0.063 -0.15 -0.3293   -0.0414 -0.15 -0.3508   -0.0414 -0.1425 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black -0.063 -0.15 -0.3293   -0.0733 -0.15 -0.3447   -0.0451 -0.15 -0.3563   -0.0414 -0.15 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.15 -0.4483   0.0457 -0.15 -0.438   0.0242 -0.15 -0.4164   0.0187 -0.15 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0457 -0.15 -0.438   0.0457 -0.1425 -0.438   0.0242 -0.1425 -0.4164   0.0242 -0.15 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black 0.0242 -0.1425 -0.4164   0.0414 -0.1425 -0.4337   0.0414 -0.1219 -0.4337   0.0242 -0.1219 -0.4164 LAYER phxgriffinllarm
+QUAD ld_black 0.0414 -0.15 -0.3992   0.0451 -0.15 -0.3937   0.0451 -0.1181 -0.3937   0.0414 -0.1181 -0.3992 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.15 -0.3299   -0.0242 -0.15 -0.3336   -0.0242 -0.1181 -0.3336   -0.0187 -0.1181 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0414 -0.15 -0.3508   -0.0451 -0.15 -0.3563   -0.0451 -0.1181 -0.3563   -0.0414 -0.1181 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.15 -0.4201   0.0242 -0.15 -0.4164   0.0242 -0.1181 -0.4164   0.0187 -0.1181 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.075 -0.4268   0.0676 -0.075 -0.403   0.0676 -0.1181 -0.403   0.0518 -0.1181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.075 -0.403   0.0732 -0.075 -0.375   0.0732 -0.1181 -0.375   0.0676 -0.1181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.075 -0.375   0.0676 -0.075 -0.347   0.0676 -0.1181 -0.347   0.0732 -0.1181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.075 -0.347   0.0518 -0.075 -0.3233   0.0518 -0.1181 -0.3233   0.0676 -0.1181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.075 -0.3233   0.028 -0.075 -0.3074   0.028 -0.1181 -0.3074   0.0518 -0.1181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.075 -0.3074   0 -0.075 -0.3018   0 -0.1181 -0.3018   0.028 -0.1181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.3018   -0.028 -0.075 -0.3074   -0.028 -0.1181 -0.3074   0 -0.1181 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.075 -0.3074   -0.0518 -0.075 -0.3233   -0.0518 -0.1181 -0.3233   -0.028 -0.1181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.075 -0.3233   -0.0676 -0.075 -0.347   -0.0676 -0.1181 -0.347   -0.0518 -0.1181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.075 -0.347   -0.0732 -0.075 -0.375   -0.0732 -0.1181 -0.375   -0.0676 -0.1181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.075 -0.375   -0.0676 -0.075 -0.403   -0.0676 -0.1181 -0.403   -0.0732 -0.1181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.075 -0.403   -0.0518 -0.075 -0.4268   -0.0518 -0.1181 -0.4268   -0.0676 -0.1181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.075 -0.4268   -0.028 -0.075 -0.4426   -0.028 -0.1181 -0.4426   -0.0518 -0.1181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.075 -0.4426   0 -0.075 -0.4482   0 -0.1181 -0.4482   -0.028 -0.1181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.4482   0.028 -0.075 -0.4426   0.028 -0.1181 -0.4426   0 -0.1181 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.075 -0.4426   0.0518 -0.075 -0.4268   0.0518 -0.1181 -0.4268   0.028 -0.1181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.1181 -0.375   -0.0732 -0.1425 -0.375   -0.0676 -0.1425 -0.347   -0.0676 -0.1181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.1181 -0.403   -0.0676 -0.1425 -0.403   -0.0732 -0.1425 -0.375   -0.0732 -0.1181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.1181 -0.4268   -0.0518 -0.1425 -0.4268   -0.0676 -0.1425 -0.403   -0.0676 -0.1181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.1181 -0.4426   -0.028 -0.1425 -0.4426   -0.0518 -0.1425 -0.4268   -0.0518 -0.1181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.1181 -0.4482   0 -0.1425 -0.4482   -0.028 -0.1425 -0.4426   -0.028 -0.1181 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.1181 -0.4426   0.028 -0.1425 -0.4426   0 -0.1425 -0.4482   0 -0.1181 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.1181 -0.375   0.0732 -0.1425 -0.375   0.0676 -0.1425 -0.403   0.0676 -0.1181 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.1181 -0.347   0.0676 -0.1425 -0.347   0.0732 -0.1425 -0.375   0.0732 -0.1181 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.1181 -0.3232   0.0518 -0.1425 -0.3232   0.0676 -0.1425 -0.347   0.0676 -0.1181 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.1181 -0.3074   0.028 -0.1425 -0.3074   0.0518 -0.1425 -0.3232   0.0518 -0.1181 -0.3232 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.1181 -0.3018   -0 -0.1425 -0.3018   0.028 -0.1425 -0.3074   0.028 -0.1181 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.1181 -0.3074   -0.028 -0.1425 -0.3074   -0 -0.1425 -0.3018   -0 -0.1181 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.1425 -0.375   0.0793 -0.15 -0.375   0.0732 -0.15 -0.4053   0.0732 -0.1425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.1425 -0.3447   0.0732 -0.15 -0.3447   0.0793 -0.15 -0.375   0.0793 -0.1425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.1425 -0.3189   0.0561 -0.15 -0.3189   0.0732 -0.15 -0.3447   0.0732 -0.1425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.1425 -0.3018   0.0303 -0.15 -0.3018   0.0561 -0.15 -0.3189   0.0561 -0.1425 -0.3189 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.1425 -0.2957   -0 -0.15 -0.2957   0.0303 -0.15 -0.3018   0.0303 -0.1425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.1425 -0.3018   -0.0303 -0.15 -0.3018   -0 -0.15 -0.2957   -0 -0.1425 -0.2957 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.1425 -0.375   -0.0793 -0.15 -0.375   -0.0732 -0.15 -0.3447   -0.0732 -0.1425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.1425 -0.4053   -0.0732 -0.15 -0.4053   -0.0793 -0.15 -0.375   -0.0793 -0.1425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.1425 -0.4311   -0.0561 -0.15 -0.4311   -0.0732 -0.15 -0.4053   -0.0732 -0.1425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.1425 -0.4482   -0.0303 -0.15 -0.4482   -0.0561 -0.15 -0.4311   -0.0561 -0.1425 -0.4311 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.1425 -0.4543   0 -0.15 -0.4543   -0.0303 -0.15 -0.4482   -0.0303 -0.1425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.1425 -0.4482   0.0303 -0.15 -0.4482   0 -0.15 -0.4543   0 -0.1425 -0.4543 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.075 -0.4095   0.0345 -0.1181 -0.4095   0.0451 -0.1181 -0.3937   0.0451 -0.075 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.075 -0.3937   0.0451 -0.1181 -0.3937   0.0488 -0.1181 -0.375   0.0488 -0.075 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0488 -0.075 -0.375   0.0488 -0.1181 -0.375   0.0451 -0.1181 -0.3563   0.0451 -0.075 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.075 -0.3563   0.0451 -0.1181 -0.3563   0.0345 -0.1181 -0.3405   0.0345 -0.075 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.075 -0.3405   0.0345 -0.1181 -0.3405   0.0187 -0.1181 -0.3299   0.0187 -0.075 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.075 -0.3299   0.0187 -0.1181 -0.3299   0 -0.1181 -0.3262   0 -0.075 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.3262   0 -0.1181 -0.3262   -0.0187 -0.1181 -0.3299   -0.0187 -0.075 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.075 -0.3299   -0.0187 -0.1181 -0.3299   -0.0345 -0.1181 -0.3405   -0.0345 -0.075 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.075 -0.3405   -0.0345 -0.1181 -0.3405   -0.0451 -0.1181 -0.3563   -0.0451 -0.075 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.075 -0.3563   -0.0451 -0.1181 -0.3563   -0.0488 -0.1181 -0.375   -0.0488 -0.075 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0488 -0.075 -0.375   -0.0488 -0.1181 -0.375   -0.0451 -0.1181 -0.3937   -0.0451 -0.075 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.075 -0.3937   -0.0451 -0.1181 -0.3937   -0.0345 -0.1181 -0.4095   -0.0345 -0.075 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.075 -0.4095   -0.0345 -0.1181 -0.4095   -0.0187 -0.1181 -0.4201   -0.0187 -0.075 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.075 -0.4201   -0.0187 -0.1181 -0.4201   0 -0.1181 -0.4238   0 -0.075 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.075 -0.4238   0 -0.1181 -0.4238   0.0187 -0.1181 -0.4201   0.0187 -0.075 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.075 -0.4201   0.0187 -0.1181 -0.4201   0.0345 -0.1181 -0.4095   0.0345 -0.075 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black 0.0488 -0.1181 -0.375   0.0451 -0.1181 -0.3937   0.0451 -0.15 -0.3937   0.0488 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0451 -0.1181 -0.3563   0.0488 -0.1181 -0.375   0.0488 -0.15 -0.375   0.0451 -0.15 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.1181 -0.3405   0.0451 -0.1181 -0.3563   0.0451 -0.15 -0.3563   0.0345 -0.15 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.1181 -0.3299   0.0345 -0.1181 -0.3405   0.0345 -0.15 -0.3405   0.0187 -0.15 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.1181 -0.3262   0.0187 -0.1181 -0.3299   0.0187 -0.15 -0.3299   -0 -0.15 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.1181 -0.3299   -0 -0.1181 -0.3262   -0 -0.15 -0.3262   -0.0187 -0.15 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0.0488 -0.1181 -0.375   -0.0451 -0.1181 -0.3563   -0.0451 -0.15 -0.3563   -0.0488 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0451 -0.1181 -0.3937   -0.0488 -0.1181 -0.375   -0.0488 -0.15 -0.375   -0.0451 -0.15 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.1181 -0.4095   -0.0451 -0.1181 -0.3937   -0.0451 -0.15 -0.3937   -0.0345 -0.15 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.0187 -0.1181 -0.4201   -0.0345 -0.1181 -0.4095   -0.0345 -0.15 -0.4095   -0.0187 -0.15 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.1181 -0.4238   -0.0187 -0.1181 -0.4201   -0.0187 -0.15 -0.4201   0 -0.15 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0.0187 -0.1181 -0.4201   0 -0.1181 -0.4238   0 -0.15 -0.4238   0.0187 -0.15 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.15 -0.403   0.0732 -0.15 -0.375   0.0488 -0.15 -0.375   0.0451 -0.15 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.15 -0.375   0.0676 -0.15 -0.347   0.0451 -0.15 -0.3563   0.0488 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0676 -0.15 -0.347   0.0518 -0.15 -0.3232   0.0345 -0.15 -0.3405   0.0451 -0.15 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black 0.0518 -0.15 -0.3232   0.028 -0.15 -0.3074   0.0187 -0.15 -0.3299   0.0345 -0.15 -0.3405 LAYER phxgriffinllarm
+QUAD ld_black 0.028 -0.15 -0.3074   -0 -0.15 -0.3018   -0 -0.15 -0.3262   0.0187 -0.15 -0.3299 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.15 -0.3018   -0.028 -0.15 -0.3074   -0.0187 -0.15 -0.3299   -0 -0.15 -0.3262 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.15 -0.347   -0.0732 -0.15 -0.375   -0.0488 -0.15 -0.375   -0.0451 -0.15 -0.3563 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.15 -0.375   -0.0676 -0.15 -0.403   -0.0451 -0.15 -0.3937   -0.0488 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0676 -0.15 -0.403   -0.0518 -0.15 -0.4268   -0.0345 -0.15 -0.4095   -0.0451 -0.15 -0.3937 LAYER phxgriffinllarm
+QUAD ld_black -0.0518 -0.15 -0.4268   -0.028 -0.15 -0.4426   -0.0187 -0.15 -0.4201   -0.0345 -0.15 -0.4095 LAYER phxgriffinllarm
+QUAD ld_black -0.028 -0.15 -0.4426   0 -0.15 -0.4482   0 -0.15 -0.4238   -0.0187 -0.15 -0.4201 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 -0.4482   0.028 -0.15 -0.4426   0.0187 -0.15 -0.4201   0 -0.15 -0.4238 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.1425 -0.4053   0.0676 -0.1425 -0.403   0.0732 -0.1425 -0.375   0.0793 -0.1425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.1425 -0.375   0.0732 -0.1425 -0.375   0.0676 -0.1425 -0.347   0.0732 -0.1425 -0.3447 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.1425 -0.3447   0.0676 -0.1425 -0.347   0.0518 -0.1425 -0.3232   0.0561 -0.1425 -0.3189 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.1425 -0.3189   0.0518 -0.1425 -0.3232   0.028 -0.1425 -0.3074   0.0303 -0.1425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.1425 -0.3018   0.028 -0.1425 -0.3074   -0 -0.1425 -0.3018   -0 -0.1425 -0.2957 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.1425 -0.2957   -0 -0.1425 -0.3018   -0.028 -0.1425 -0.3074   -0.0303 -0.1425 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.1425 -0.3447   -0.0676 -0.1425 -0.347   -0.0732 -0.1425 -0.375   -0.0793 -0.1425 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.1425 -0.375   -0.0732 -0.1425 -0.375   -0.0676 -0.1425 -0.403   -0.0732 -0.1425 -0.4053 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.1425 -0.4053   -0.0676 -0.1425 -0.403   -0.0518 -0.1425 -0.4268   -0.0561 -0.1425 -0.4311 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.1425 -0.4311   -0.0518 -0.1425 -0.4268   -0.028 -0.1425 -0.4426   -0.0303 -0.1425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.1425 -0.4482   -0.028 -0.1425 -0.4426   0 -0.1425 -0.4482   0 -0.1425 -0.4543 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.1425 -0.4543   0 -0.1425 -0.4482   0.028 -0.1425 -0.4426   0.0303 -0.1425 -0.4482 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.15 -0.4053   0.0793 -0.15 -0.375   0.0732 -0.15 -0.375   0.0676 -0.15 -0.403 LAYER phxgriffinllarm
+QUAD ld_black 0.0793 -0.15 -0.375   0.0732 -0.15 -0.3447   0.0676 -0.15 -0.347   0.0732 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black 0.0732 -0.15 -0.3447   0.0561 -0.15 -0.3189   0.0518 -0.15 -0.3232   0.0676 -0.15 -0.347 LAYER phxgriffinllarm
+QUAD ld_black 0.0561 -0.15 -0.3189   0.0303 -0.15 -0.3018   0.028 -0.15 -0.3074   0.0518 -0.15 -0.3232 LAYER phxgriffinllarm
+QUAD ld_black 0.0303 -0.15 -0.3018   -0 -0.15 -0.2957   -0 -0.15 -0.3018   0.028 -0.15 -0.3074 LAYER phxgriffinllarm
+QUAD ld_black -0 -0.15 -0.2957   -0.0303 -0.15 -0.3018   -0.028 -0.15 -0.3074   -0 -0.15 -0.3018 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.15 -0.3447   -0.0793 -0.15 -0.375   -0.0732 -0.15 -0.375   -0.0676 -0.15 -0.347 LAYER phxgriffinllarm
+QUAD ld_black -0.0793 -0.15 -0.375   -0.0732 -0.15 -0.4053   -0.0676 -0.15 -0.403   -0.0732 -0.15 -0.375 LAYER phxgriffinllarm
+QUAD ld_black -0.0732 -0.15 -0.4053   -0.0561 -0.15 -0.4311   -0.0518 -0.15 -0.4268   -0.0676 -0.15 -0.403 LAYER phxgriffinllarm
+QUAD ld_black -0.0561 -0.15 -0.4311   -0.0303 -0.15 -0.4482   -0.028 -0.15 -0.4426   -0.0518 -0.15 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black -0.0303 -0.15 -0.4482   0 -0.15 -0.4543   0 -0.15 -0.4482   -0.028 -0.15 -0.4426 LAYER phxgriffinllarm
+QUAD ld_black 0 -0.15 -0.4543   0.0303 -0.15 -0.4482   0.028 -0.15 -0.4426   0 -0.15 -0.4482 LAYER phxgriffinllarm
+TRI ld_black -0.0478 -0.1184 -0.3206   -0.0414 -0.1181 -0.3163   -0.0518 -0.1181 -0.3233 LAYER phxgriffinllarm
+TRI ld_black -0.0444 -0.1192 -0.3184   -0.0414 -0.1181 -0.3163   -0.0478 -0.1184 -0.3206 LAYER phxgriffinllarm
+TRI ld_black -0.0422 -0.1204 -0.3169   -0.0414 -0.1181 -0.3163   -0.0444 -0.1192 -0.3184 LAYER phxgriffinllarm
+TRI ld_black -0.0414 -0.1219 -0.3163   -0.0414 -0.1181 -0.3163   -0.0422 -0.1204 -0.3169 LAYER phxgriffinllarm
+TRI ld_black -0.0544 -0.1184 -0.3272   -0.0518 -0.1181 -0.3233   -0.0587 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0566 -0.1192 -0.3306   -0.0544 -0.1184 -0.3272   -0.0587 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0581 -0.1204 -0.3328   -0.0566 -0.1192 -0.3306   -0.0587 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0587 -0.1219 -0.3336   -0.0581 -0.1204 -0.3328   -0.0587 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black 0.0478 -0.1184 -0.4294   0.0414 -0.1181 -0.4337   0.0518 -0.1181 -0.4268 LAYER phxgriffinllarm
+TRI ld_black 0.0444 -0.1192 -0.4316   0.0414 -0.1181 -0.4337   0.0478 -0.1184 -0.4294 LAYER phxgriffinllarm
+TRI ld_black 0.0422 -0.1204 -0.4331   0.0414 -0.1181 -0.4337   0.0444 -0.1192 -0.4316 LAYER phxgriffinllarm
+TRI ld_black 0.0414 -0.1219 -0.4337   0.0414 -0.1181 -0.4337   0.0422 -0.1204 -0.4331 LAYER phxgriffinllarm
+TRI ld_black 0.0544 -0.1184 -0.4228   0.0518 -0.1181 -0.4268   0.0587 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0566 -0.1192 -0.4194   0.0544 -0.1184 -0.4228   0.0587 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0581 -0.1204 -0.4172   0.0566 -0.1192 -0.4194   0.0587 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0587 -0.1219 -0.4164   0.0581 -0.1204 -0.4172   0.0587 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black -0.0305 -0.1184 -0.3379   -0.0345 -0.1181 -0.3405   -0.0242 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0272 -0.1192 -0.3356   -0.0305 -0.1184 -0.3379   -0.0242 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0249 -0.1204 -0.3341   -0.0272 -0.1192 -0.3356   -0.0242 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0242 -0.1219 -0.3336   -0.0249 -0.1204 -0.3341   -0.0242 -0.1181 -0.3336 LAYER phxgriffinllarm
+TRI ld_black -0.0371 -0.1184 -0.3445   -0.0414 -0.1181 -0.3508   -0.0345 -0.1181 -0.3405 LAYER phxgriffinllarm
+TRI ld_black -0.0394 -0.1192 -0.3478   -0.0414 -0.1181 -0.3508   -0.0371 -0.1184 -0.3445 LAYER phxgriffinllarm
+TRI ld_black -0.0409 -0.1204 -0.3501   -0.0414 -0.1181 -0.3508   -0.0394 -0.1192 -0.3478 LAYER phxgriffinllarm
+TRI ld_black -0.0414 -0.1219 -0.3508   -0.0414 -0.1181 -0.3508   -0.0409 -0.1204 -0.3501 LAYER phxgriffinllarm
+TRI ld_black 0.0305 -0.1184 -0.4121   0.0345 -0.1181 -0.4095   0.0242 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0272 -0.1192 -0.4144   0.0305 -0.1184 -0.4121   0.0242 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0249 -0.1204 -0.4159   0.0272 -0.1192 -0.4144   0.0242 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0242 -0.1219 -0.4164   0.0249 -0.1204 -0.4159   0.0242 -0.1181 -0.4164 LAYER phxgriffinllarm
+TRI ld_black 0.0371 -0.1184 -0.4055   0.0414 -0.1181 -0.3992   0.0345 -0.1181 -0.4095 LAYER phxgriffinllarm
+TRI ld_black 0.0394 -0.1192 -0.4022   0.0414 -0.1181 -0.3992   0.0371 -0.1184 -0.4055 LAYER phxgriffinllarm
+TRI ld_black 0.0409 -0.1204 -0.3999   0.0414 -0.1181 -0.3992   0.0394 -0.1192 -0.4022 LAYER phxgriffinllarm
+TRI ld_black 0.0414 -0.1219 -0.3992   0.0414 -0.1181 -0.3992   0.0409 -0.1204 -0.3999 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.1181 -0.3405   -0.0305 -0.1184 -0.3379   -0.0478 -0.1184 -0.3206   -0.0518 -0.1181 -0.3233 LAYER phxgriffinllarm
+QUAD ld_black -0.0305 -0.1184 -0.3379   -0.0272 -0.1192 -0.3356   -0.0444 -0.1192 -0.3184   -0.0478 -0.1184 -0.3206 LAYER phxgriffinllarm
+QUAD ld_black -0.0272 -0.1192 -0.3356   -0.0249 -0.1204 -0.3341   -0.0422 -0.1204 -0.3169   -0.0444 -0.1192 -0.3184 LAYER phxgriffinllarm
+QUAD ld_black -0.0249 -0.1204 -0.3341   -0.0242 -0.1219 -0.3336   -0.0414 -0.1219 -0.3163   -0.0422 -0.1204 -0.3169 LAYER phxgriffinllarm
+QUAD ld_black -0.0345 -0.1181 -0.3405   -0.0518 -0.1181 -0.3233   -0.0544 -0.1184 -0.3272   -0.0371 -0.1184 -0.3445 LAYER phxgriffinllarm
+QUAD ld_black -0.0371 -0.1184 -0.3445   -0.0544 -0.1184 -0.3272   -0.0566 -0.1192 -0.3306   -0.0394 -0.1192 -0.3478 LAYER phxgriffinllarm
+QUAD ld_black -0.0394 -0.1192 -0.3478   -0.0566 -0.1192 -0.3306   -0.0581 -0.1204 -0.3328   -0.0409 -0.1204 -0.3501 LAYER phxgriffinllarm
+QUAD ld_black -0.0409 -0.1204 -0.3501   -0.0581 -0.1204 -0.3328   -0.0587 -0.1219 -0.3336   -0.0414 -0.1219 -0.3508 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.1181 -0.4095   0.0305 -0.1184 -0.4121   0.0478 -0.1184 -0.4294   0.0518 -0.1181 -0.4268 LAYER phxgriffinllarm
+QUAD ld_black 0.0305 -0.1184 -0.4121   0.0272 -0.1192 -0.4144   0.0444 -0.1192 -0.4316   0.0478 -0.1184 -0.4294 LAYER phxgriffinllarm
+QUAD ld_black 0.0272 -0.1192 -0.4144   0.0249 -0.1204 -0.4159   0.0422 -0.1204 -0.4331   0.0444 -0.1192 -0.4316 LAYER phxgriffinllarm
+QUAD ld_black 0.0249 -0.1204 -0.4159   0.0242 -0.1219 -0.4164   0.0414 -0.1219 -0.4337   0.0422 -0.1204 -0.4331 LAYER phxgriffinllarm
+QUAD ld_black 0.0345 -0.1181 -0.4095   0.0518 -0.1181 -0.4268   0.0544 -0.1184 -0.4228   0.0371 -0.1184 -0.4055 LAYER phxgriffinllarm
+QUAD ld_black 0.0371 -0.1184 -0.4055   0.0544 -0.1184 -0.4228   0.0566 -0.1192 -0.4194   0.0394 -0.1192 -0.4022 LAYER phxgriffinllarm
+QUAD ld_black 0.0394 -0.1192 -0.4022   0.0566 -0.1192 -0.4194   0.0581 -0.1204 -0.4172   0.0409 -0.1204 -0.3999 LAYER phxgriffinllarm
+QUAD ld_black 0.0409 -0.1204 -0.3999   0.0581 -0.1204 -0.4172   0.0587 -0.1219 -0.4164   0.0414 -0.1219 -0.3992 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.6 1.125   0.1875 0.6 1.125   0.1875 0.6 0.75   -0.1875 0.6 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.6 1.125   -0.1875 0.15 1.125   0.1875 0.15 1.125   0.1875 0.6 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 0   -0.1875 0.15 0   -0.1875 0.225 0   0.1875 0.225 0 LAYER phxgriffinllarm
+TRI ld_color_3 0.1125 0.15 1.05   0.1125 0.15 0.825   0.1875 0.15 1.125 LAYER phxgriffinllarm
+TRI ld_color_3 0.1875 0.15 1.125   0.1125 0.15 0.825   0.1125 0.15 0.75 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1125 0.15 0.825   -0.1125 0.15 1.05   -0.1875 0.15 1.125 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1125 0.15 0.825   -0.1875 0.15 1.125   -0.1125 0.15 0.75 LAYER phxgriffinllarm
+TRI ld_color_3 0.1125 0.15 0.75   0.1125 0.15 0.825   0.0375 0.15 0.75 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0375 0.15 0.75   -0.1125 0.15 0.825   -0.1125 0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.125   0.1125 0.15 0.75   0.1125 0.15 0.075   0.1875 0.15 0 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.15 0.075   -0.1125 0.15 0.75   -0.1875 0.15 1.125   -0.1875 0.15 0 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.15 0.825   -0.0375 0.15 0.75   0.0375 0.15 0.75   0.1125 0.15 0.825 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.125   -0.1125 0.15 1.05   0.1125 0.15 1.05   0.1875 0.15 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 0   0.1125 0.15 0.075   -0.1125 0.15 0.075   -0.1875 0.15 0 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.525 1.05   -0.1125 0.525 0.825   0.1125 0.525 0.825   0.1125 0.525 1.05 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.525 1.05   0.1125 0.525 1.05   0.1125 0.15 1.05   -0.1125 0.15 1.05 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.525 0.825   -0.1125 0.525 1.05   -0.1125 0.15 1.05   -0.1125 0.15 0.825 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.525 0.825   -0.1125 0.525 0.825   -0.1125 0.15 0.825   0.1125 0.15 0.825 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.525 1.05   0.1125 0.525 0.825   0.1125 0.15 0.825   0.1125 0.15 1.05 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.225 0.075   0.1125 0.225 0.15   -0.1125 0.225 0.15   -0.1125 0.225 0.075 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.225 0.075   -0.1125 0.225 0.075   -0.1125 0.15 0.075   0.1125 0.15 0.075 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0375 0.15 0.75   -0.1125 0.15 0.75   -0.1125 0.525 0.75   -0.0375 0.525 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0375 0.15 0.75   0.0375 0.525 0.75   0.1125 0.525 0.75   0.1125 0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0375 0.15 0.675   -0.0375 0.15 0.675   -0.0375 0.4875 0.675   0.0375 0.4875 0.675 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0375 0.15 0.75   -0.0375 0.15 0.675   0.0375 0.15 0.675   0.0375 0.15 0.75 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1125 0.225 0.15   -0.1125 0.15 0.075   -0.1125 0.225 0.075 LAYER phxgriffinllarm
+TRI ld_color_3 0.1125 0.15 0.075   0.1125 0.225 0.15   0.1125 0.225 0.075 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0375 0.15 0.75   -0.0375 0.525 0.75   -0.0375 0.4875 0.675   -0.0375 0.15 0.675 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0375 0.4875 0.675   0.0375 0.525 0.75   0.0375 0.15 0.75   0.0375 0.15 0.675 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.15 0.075   -0.1125 0.225 0.15   -0.1125 0.525 0.75   -0.1125 0.15 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.15 0.075   0.1125 0.15 0.75   0.1125 0.525 0.75   0.1125 0.225 0.15 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.225 0.15   -0.0375 0.4875 0.675   -0.0375 0.525 0.75   -0.1125 0.525 0.75 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.225 0.15   0.1125 0.225 0.15   0.0375 0.4875 0.675   -0.0375 0.4875 0.675 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.225 0.15   0.1125 0.525 0.75   0.0375 0.525 0.75   0.0375 0.4875 0.675 LAYER phxgriffinllarm
+TRI ld_color_3 0.0287 0.3029 0.3057   0.0287 0.3 0.3057   0 0.3 0.3 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.3029 0.3057   0.053 0.311 0.322   0.053 0.3 0.322   0.0287 0.3 0.3057 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.311 0.322   0.0693 0.3231 0.3463   0.0693 0.3 0.3463   0.053 0.3 0.322 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.3231 0.3463   0.075 0.3375 0.375   0.075 0.3 0.375   0.0693 0.3 0.3463 LAYER phxgriffinllarm
+QUAD ld_color_3 0.075 0.3375 0.375   0.0693 0.3519 0.4037   0.0693 0.3 0.4037   0.075 0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.3519 0.4037   0.053 0.364 0.428   0.053 0.3 0.428   0.0693 0.3 0.4037 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.364 0.428   0.0287 0.3721 0.4443   0.0287 0.3 0.4443   0.053 0.3 0.428 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.3721 0.4443   0 0.375 0.45   0 0.3 0.45   0.0287 0.3 0.4443 LAYER phxgriffinllarm
+QUAD ld_color_3 0 0.375 0.45   -0.0287 0.3721 0.4443   -0.0287 0.3 0.4443   0 0.3 0.45 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0287 0.3721 0.4443   -0.053 0.364 0.428   -0.053 0.3 0.428   -0.0287 0.3 0.4443 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.364 0.428   -0.0693 0.3519 0.4037   -0.0693 0.3 0.4037   -0.053 0.3 0.428 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.3519 0.4037   -0.075 0.3375 0.375   -0.075 0.3 0.375   -0.0693 0.3 0.4037 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.075 0.3375 0.375   -0.0693 0.3231 0.3463   -0.0693 0.3 0.3463   -0.075 0.3 0.375 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.3231 0.3463   -0.053 0.311 0.322   -0.053 0.3 0.322   -0.0693 0.3 0.3463 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.311 0.322   -0.0287 0.3029 0.3057   -0.0287 0.3 0.3057   -0.053 0.3 0.322 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0287 0.3 0.3057   -0.0287 0.3029 0.3057   0 0.3 0.3 LAYER phxgriffinllarm
+QUAD ld_color_3 0 0.225 0.3   0 0.3 0.3   0.0287 0.3 0.3057   0.0287 0.225 0.3057 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.225 0.3057   0.0287 0.3 0.3057   0.053 0.3 0.322   0.053 0.225 0.322 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.225 0.322   0.053 0.3 0.322   0.0693 0.3 0.3463   0.0693 0.225 0.3463 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.225 0.3463   0.0693 0.3 0.3463   0.075 0.3 0.375   0.075 0.225 0.375 LAYER phxgriffinllarm
+QUAD ld_color_3 0.075 0.225 0.375   0.075 0.3 0.375   0.0693 0.3 0.4037   0.0693 0.225 0.4037 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.225 0.4037   0.0693 0.3 0.4037   0.053 0.3 0.428   0.053 0.225 0.428 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.225 0.428   0.053 0.3 0.428   0.0287 0.3 0.4443   0.0287 0.225 0.4443 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.225 0.4443   0.0287 0.3 0.4443   0 0.3 0.45   0 0.225 0.45 LAYER phxgriffinllarm
+QUAD ld_color_3 0 0.225 0.45   0 0.3 0.45   -0.0287 0.3 0.4443   -0.0287 0.225 0.4443 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0287 0.225 0.4443   -0.0287 0.3 0.4443   -0.053 0.3 0.428   -0.053 0.225 0.428 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.225 0.428   -0.053 0.3 0.428   -0.0693 0.3 0.4037   -0.0693 0.225 0.4037 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.225 0.4037   -0.0693 0.3 0.4037   -0.075 0.3 0.375   -0.075 0.225 0.375 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.075 0.225 0.375   -0.075 0.3 0.375   -0.0693 0.3 0.3463   -0.0693 0.225 0.3463 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.225 0.3463   -0.0693 0.3 0.3463   -0.053 0.3 0.322   -0.053 0.225 0.322 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.225 0.322   -0.053 0.3 0.322   -0.0287 0.3 0.3057   -0.0287 0.225 0.3057 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0287 0.225 0.3057   -0.0287 0.3 0.3057   0 0.3 0.3   0 0.225 0.3 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.225 0   -0.1875 0.6 0.75   0.1875 0.6 0.75   0.1875 0.225 0 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1875 0.6 1.125   -0.1875 0.6 0.75   -0.1875 0.225 0 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.125   -0.1875 0.6 1.125   -0.1875 0.225 0   -0.1875 0.15 0 LAYER phxgriffinllarm
+TRI ld_color_3 0.1875 0.225 0   0.1875 0.6 0.75   0.1875 0.6 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.225 0   0.1875 0.6 1.125   0.1875 0.15 1.125   0.1875 0.15 0 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.125   0.1125 0.15 1.2   -0.1125 0.15 1.2   -0.1875 0.15 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.125   -0.1125 0.15 1.2   -0.1125 0.15 1.425   -0.1875 0.15 1.5 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.5   -0.1125 0.15 1.425   0.1125 0.15 1.425   0.1875 0.15 1.5 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.5   0.1125 0.15 1.425   0.1125 0.15 1.2   0.1875 0.15 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.225 1.425   -0.1875 0.225 1.5   0.1875 0.225 1.5   0.1875 0.225 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.225 1.35   -0.1125 0.225 1.425   0.1125 0.225 1.425   0.1125 0.225 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.3 1.125   -0.1125 0.3 1.2   0.1125 0.3 1.2   0.1125 0.3 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.525 1.125   -0.1125 0.525 1.35   0.1125 0.525 1.35   0.1125 0.525 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.6 1.125   -0.1875 0.6 1.425   0.1875 0.6 1.425   0.1875 0.6 1.125 LAYER phxgriffinllarm
+TRI ld_color_3 0.0693 0.3838 1.35   0.075 0.4125 1.35   0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.053 0.3595 1.35   0.0693 0.3838 1.35   0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.0287 0.3432 1.35   0.053 0.3595 1.35   0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0 0.3375 1.35   0.0287 0.3432 1.35   0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0287 0.3432 1.35   0 0.3375 1.35   -0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.053 0.3595 1.35   -0.0287 0.3432 1.35   -0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0693 0.3838 1.35   -0.053 0.3595 1.35   -0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.075 0.4125 1.35   -0.0693 0.3838 1.35   -0.075 0.3375 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0693 0.4412 1.35   -0.075 0.4125 1.35   -0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.053 0.4655 1.35   -0.0693 0.4412 1.35   -0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0287 0.4818 1.35   -0.053 0.4655 1.35   -0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0 0.4875 1.35   -0.0287 0.4818 1.35   -0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.0287 0.4818 1.35   0 0.4875 1.35   0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.053 0.4655 1.35   0.0287 0.4818 1.35   0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.0693 0.4412 1.35   0.053 0.4655 1.35   0.075 0.4875 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.075 0.4125 1.35   0.0693 0.4412 1.35   0.075 0.4875 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.075 0.4125 1.425   0.0693 0.3838 1.425   0.0693 0.3838 1.35   0.075 0.4125 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.3838 1.425   0.053 0.3595 1.425   0.053 0.3595 1.35   0.0693 0.3838 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.3595 1.425   0.0287 0.3432 1.425   0.0287 0.3432 1.35   0.053 0.3595 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.3432 1.425   0 0.3375 1.425   0 0.3375 1.35   0.0287 0.3432 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0 0.3375 1.425   -0.0287 0.3432 1.425   -0.0287 0.3432 1.35   0 0.3375 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0287 0.3432 1.425   -0.053 0.3595 1.425   -0.053 0.3595 1.35   -0.0287 0.3432 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.3595 1.425   -0.0693 0.3838 1.425   -0.0693 0.3838 1.35   -0.053 0.3595 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.3838 1.425   -0.075 0.4125 1.425   -0.075 0.4125 1.35   -0.0693 0.3838 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.075 0.4125 1.425   -0.0693 0.4412 1.425   -0.0693 0.4412 1.35   -0.075 0.4125 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0693 0.4412 1.425   -0.053 0.4655 1.425   -0.053 0.4655 1.35   -0.0693 0.4412 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.053 0.4655 1.425   -0.0287 0.4818 1.425   -0.0287 0.4818 1.35   -0.053 0.4655 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.0287 0.4818 1.425   0 0.4875 1.425   0 0.4875 1.35   -0.0287 0.4818 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0 0.4875 1.425   0.0287 0.4818 1.425   0.0287 0.4818 1.35   0 0.4875 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0287 0.4818 1.425   0.053 0.4655 1.425   0.053 0.4655 1.35   0.0287 0.4818 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.053 0.4655 1.425   0.0693 0.4412 1.425   0.0693 0.4412 1.35   0.053 0.4655 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.0693 0.4412 1.425   0.075 0.4125 1.425   0.075 0.4125 1.35   0.0693 0.4412 1.35 LAYER phxgriffinllarm
+TRI ld_color_3 0.1039 0.3694 1.425   0.1125 0.4125 1.425   0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.0795 0.333 1.425   0.1039 0.3694 1.425   0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.0431 0.3086 1.425   0.0795 0.333 1.425   0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0 0.3 1.425   0.0431 0.3086 1.425   0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0431 0.3086 1.425   0 0.3 1.425   -0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0795 0.333 1.425   -0.0431 0.3086 1.425   -0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1039 0.3694 1.425   -0.0795 0.333 1.425   -0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1125 0.4125 1.425   -0.1039 0.3694 1.425   -0.1125 0.3 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.1039 0.4556 1.425   -0.1125 0.4125 1.425   -0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0795 0.492 1.425   -0.1039 0.4556 1.425   -0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 -0.0431 0.5164 1.425   -0.0795 0.492 1.425   -0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0 0.525 1.425   -0.0431 0.5164 1.425   -0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.0431 0.5164 1.425   0 0.525 1.425   0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.0795 0.492 1.425   0.0431 0.5164 1.425   0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.1039 0.4556 1.425   0.0795 0.492 1.425   0.1125 0.525 1.425 LAYER phxgriffinllarm
+TRI ld_color_3 0.1125 0.4125 1.425   0.1039 0.4556 1.425   0.1125 0.525 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.125   0.1125 0.3 1.125   -0.1125 0.3 1.125   -0.1875 0.15 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.125   -0.1125 0.3 1.125   -0.1125 0.525 1.125   -0.1875 0.6 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.6 1.125   -0.1125 0.525 1.125   0.1125 0.525 1.125   0.1875 0.6 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.6 1.125   0.1125 0.525 1.125   0.1125 0.3 1.125   0.1875 0.15 1.125 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.15 1.2   0.1125 0.3 1.2   -0.1125 0.3 1.2   -0.1125 0.15 1.2 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.225 1.35   0.075 0.3375 1.35   -0.075 0.3375 1.35   -0.1125 0.225 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.225 1.35   -0.075 0.3375 1.35   -0.075 0.4875 1.35   -0.1125 0.525 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.525 1.35   -0.075 0.4875 1.35   0.075 0.4875 1.35   0.1125 0.525 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.525 1.35   0.075 0.4875 1.35   0.075 0.3375 1.35   0.1125 0.225 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.225 1.425   0.1125 0.3 1.425   -0.1125 0.3 1.425   -0.1875 0.225 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.225 1.425   -0.1125 0.3 1.425   -0.1125 0.525 1.425   -0.1875 0.6 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.6 1.425   -0.1125 0.525 1.425   0.1125 0.525 1.425   0.1875 0.6 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.6 1.425   0.1125 0.525 1.425   0.1125 0.3 1.425   0.1875 0.225 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.15 1.425   0.1125 0.225 1.425   -0.1125 0.225 1.425   -0.1125 0.15 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.5   0.1875 0.225 1.5   -0.1875 0.225 1.5   -0.1875 0.15 1.5 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.425   0.1875 0.225 1.425   0.1875 0.225 1.5   0.1875 0.15 1.5 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1875 0.15 1.125   0.1875 0.6 1.125   0.1875 0.6 1.425   0.1875 0.15 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.15 1.2   0.1125 0.225 1.2   0.1125 0.225 1.425   0.1125 0.15 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 0.1125 0.225 1.125   0.1125 0.525 1.125   0.1125 0.525 1.35   0.1125 0.225 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.15 1.2   -0.1125 0.225 1.2   -0.1125 0.225 1.425   -0.1125 0.15 1.425 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1125 0.225 1.125   -0.1125 0.525 1.125   -0.1125 0.525 1.35   -0.1125 0.225 1.35 LAYER phxgriffinllarm
+QUAD ld_color_3 -0.1875 0.15 1.425   -0.1875 0.225 1.425   -0.1875 0.225 1.5   -0.1875 0.15 1.5 LAYER phxgriffinllarm
+TRI ld_black -0.1875 0.6 1.3125   -0.1875 0.6 1.425   -0.1875 0.4875 1.425 LAYER phxgriffinllarm
+TRI ld_black -0.1875 0.5625 1.125   -0.1875 0.6 1.125   -0.1875 0.6 1.2 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.5625 1.125   -0.1875 0.6 1.2   -0.1875 0.375 1.425   -0.1875 0.2625 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.3375 1.125   -0.1875 0.45 1.125   -0.1875 0.15 1.425   -0.1875 0.15 1.3125 LAYER phxgriffinllarm
+TRI ld_black -0.1875 0.15 1.125   -0.1875 0.225 1.125   -0.1875 0.15 1.2 LAYER phxgriffinllarm
+QUAD ld_yellow -0.1875 0.6 1.2   -0.1875 0.6 1.3125   -0.1875 0.4875 1.425   -0.1875 0.375 1.425 LAYER phxgriffinllarm
+QUAD ld_yellow -0.1875 0.45 1.125   -0.1875 0.5625 1.125   -0.1875 0.2625 1.425   -0.1875 0.15 1.425 LAYER phxgriffinllarm
+QUAD ld_yellow -0.1875 0.225 1.125   -0.1875 0.3375 1.125   -0.1875 0.15 1.3125   -0.1875 0.15 1.2 LAYER phxgriffinllarm
+QUAD ld_black 0 0.3 1.7625   0 0.3 1.4625   -0.0431 0.3086 1.4625   -0.0431 0.3086 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.0431 0.3086 1.7625   -0.0431 0.3086 1.4625   -0.0795 0.333 1.4625   -0.0795 0.333 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.0795 0.333 1.7625   -0.0795 0.333 1.4625   -0.1039 0.3694 1.4625   -0.1039 0.3694 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.1039 0.3694 1.7625   -0.1039 0.3694 1.4625   -0.1125 0.4125 1.4625   -0.1125 0.4125 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.1125 0.4125 1.7625   -0.1125 0.4125 1.4625   -0.1039 0.4556 1.4625   -0.1039 0.4556 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.1039 0.4556 1.7625   -0.1039 0.4556 1.4625   -0.0795 0.492 1.4625   -0.0795 0.492 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.0795 0.492 1.7625   -0.0795 0.492 1.4625   -0.0431 0.5164 1.4625   -0.0431 0.5164 1.7625 LAYER phxgriffinllarm
+QUAD ld_black -0.0431 0.5164 1.7625   -0.0431 0.5164 1.4625   0 0.525 1.4625   0 0.525 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0 0.525 1.7625   0 0.525 1.4625   0.0431 0.5164 1.4625   0.0431 0.5164 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.0431 0.5164 1.7625   0.0431 0.5164 1.4625   0.0795 0.492 1.4625   0.0795 0.492 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.0795 0.492 1.7625   0.0795 0.492 1.4625   0.1039 0.4556 1.4625   0.1039 0.4556 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.1039 0.4556 1.7625   0.1039 0.4556 1.4625   0.1125 0.4125 1.4625   0.1125 0.4125 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.1125 0.4125 1.7625   0.1125 0.4125 1.4625   0.1039 0.3694 1.4625   0.1039 0.3694 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.1039 0.3694 1.7625   0.1039 0.3694 1.4625   0.0795 0.333 1.4625   0.0795 0.333 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.0795 0.333 1.7625   0.0795 0.333 1.4625   0.0431 0.3086 1.4625   0.0431 0.3086 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0.0431 0.3086 1.7625   0.0431 0.3086 1.4625   0 0.3 1.4625   0 0.3 1.7625 LAYER phxgriffinllarm
+QUAD ld_black 0 0.3 1.8375   -0.0431 0.3086 1.8375   -0.0431 0.3086 2.1375   0 0.3 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.0431 0.3086 1.8375   -0.0795 0.333 1.8375   -0.0795 0.333 2.1375   -0.0431 0.3086 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.0795 0.333 1.8375   -0.1039 0.3694 1.8375   -0.1039 0.3694 2.1375   -0.0795 0.333 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.1039 0.3694 1.8375   -0.1125 0.4125 1.8375   -0.1125 0.4125 2.1375   -0.1039 0.3694 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.1125 0.4125 1.8375   -0.1039 0.4556 1.8375   -0.1039 0.4556 2.1375   -0.1125 0.4125 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.1039 0.4556 1.8375   -0.0795 0.492 1.8375   -0.0795 0.492 2.1375   -0.1039 0.4556 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.0795 0.492 1.8375   -0.0431 0.5164 1.8375   -0.0431 0.5164 2.1375   -0.0795 0.492 2.1375 LAYER phxgriffinllarm
+QUAD ld_black -0.0431 0.5164 1.8375   0 0.525 1.8375   0 0.525 2.1375   -0.0431 0.5164 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0 0.525 1.8375   0.0431 0.5164 1.8375   0.0431 0.5164 2.1375   0 0.525 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.0431 0.5164 1.8375   0.0795 0.492 1.8375   0.0795 0.492 2.1375   0.0431 0.5164 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.0795 0.492 1.8375   0.1039 0.4556 1.8375   0.1039 0.4556 2.1375   0.0795 0.492 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.1039 0.4556 1.8375   0.1125 0.4125 1.8375   0.1125 0.4125 2.1375   0.1039 0.4556 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.1125 0.4125 1.8375   0.1039 0.3694 1.8375   0.1039 0.3694 2.1375   0.1125 0.4125 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.1039 0.3694 1.8375   0.0795 0.333 1.8375   0.0795 0.333 2.1375   0.1039 0.3694 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.0795 0.333 1.8375   0.0431 0.3086 1.8375   0.0431 0.3086 2.1375   0.0795 0.333 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0.0431 0.3086 1.8375   0 0.3 1.8375   0 0.3 2.1375   0.0431 0.3086 2.1375 LAYER phxgriffinllarm
+QUAD ld_black 0 0.225 2.175   -0.0718 0.2393 2.175   -0.0718 0.2393 1.5047   0 0.225 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.2393 2.175   -0.1326 0.2799 2.175   -0.1326 0.2799 1.5047   -0.0718 0.2393 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.2799 2.175   -0.1732 0.3407 2.175   -0.1732 0.3407 1.5047   -0.1326 0.2799 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.3407 2.175   -0.1875 0.4125 2.175   -0.1875 0.4125 1.5047   -0.1732 0.3407 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.4125 2.175   -0.1732 0.4843 2.175   -0.1732 0.4843 1.5047   -0.1875 0.4125 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.4843 2.175   -0.1326 0.5451 2.175   -0.1326 0.5451 1.5047   -0.1732 0.4843 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.5451 2.175   -0.0718 0.5857 2.175   -0.0718 0.5857 1.5047   -0.1326 0.5451 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.5857 2.175   0 0.6 2.175   0 0.6 1.5047   -0.0718 0.5857 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0 0.6 2.175   0.0718 0.5857 2.175   0.0718 0.5857 1.5047   0 0.6 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.5857 2.175   0.1326 0.5451 2.175   0.1326 0.5451 1.5047   0.0718 0.5857 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.5451 2.175   0.1732 0.4843 2.175   0.1732 0.4843 1.5047   0.1326 0.5451 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.4843 2.175   0.1875 0.4125 2.175   0.1875 0.4125 1.5047   0.1732 0.4843 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1875 0.4125 2.175   0.1732 0.3407 2.175   0.1732 0.3407 1.5047   0.1875 0.4125 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.3407 2.175   0.1326 0.2799 2.175   0.1326 0.2799 1.5047   0.1732 0.3407 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.2799 2.175   0.0718 0.2393 2.175   0.0718 0.2393 1.5047   0.1326 0.2799 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.2393 2.175   0 0.225 2.175   0 0.225 1.5047   0.0718 0.2393 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0 0.225 1.4953   -0.0718 0.2393 1.4953   -0.0718 0.2393 1.425   0 0.225 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.2393 1.4953   -0.1326 0.2799 1.4953   -0.1326 0.2799 1.425   -0.0718 0.2393 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.2799 1.4953   -0.1732 0.3407 1.4953   -0.1732 0.3407 1.425   -0.1326 0.2799 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.3407 1.4953   -0.1875 0.4125 1.4953   -0.1875 0.4125 1.425   -0.1732 0.3407 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.4125 1.4953   -0.1732 0.4843 1.4953   -0.1732 0.4843 1.425   -0.1875 0.4125 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.4843 1.4953   -0.1326 0.5451 1.4953   -0.1326 0.5451 1.425   -0.1732 0.4843 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.5451 1.4953   -0.0718 0.5857 1.4953   -0.0718 0.5857 1.425   -0.1326 0.5451 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.5857 1.4953   0 0.6 1.4953   0 0.6 1.425   -0.0718 0.5857 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0 0.6 1.4953   0.0718 0.5857 1.4953   0.0718 0.5857 1.425   0 0.6 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.5857 1.4953   0.1326 0.5451 1.4953   0.1326 0.5451 1.425   0.0718 0.5857 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.5451 1.4953   0.1732 0.4843 1.4953   0.1732 0.4843 1.425   0.1326 0.5451 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.4843 1.4953   0.1875 0.4125 1.4953   0.1875 0.4125 1.425   0.1732 0.4843 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1875 0.4125 1.4953   0.1732 0.3407 1.4953   0.1732 0.3407 1.425   0.1875 0.4125 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.3407 1.4953   0.1326 0.2799 1.4953   0.1326 0.2799 1.425   0.1732 0.3407 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.2799 1.4953   0.0718 0.2393 1.4953   0.0718 0.2393 1.425   0.1326 0.2799 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.2393 1.4953   0 0.225 1.4953   0 0.225 1.425   0.0718 0.2393 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0 0.2344 1.5   -0.0682 0.2479 1.5   -0.0718 0.2393 1.4953   0 0.225 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.0682 0.2479 1.5   -0.126 0.2865 1.5   -0.1326 0.2799 1.4953   -0.0718 0.2393 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.126 0.2865 1.5   -0.1646 0.3443 1.5   -0.1732 0.3407 1.4953   -0.1326 0.2799 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.1646 0.3443 1.5   -0.1781 0.4125 1.5   -0.1875 0.4125 1.4953   -0.1732 0.3407 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.1781 0.4125 1.5   -0.1646 0.4807 1.5   -0.1732 0.4843 1.4953   -0.1875 0.4125 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.1646 0.4807 1.5   -0.126 0.5385 1.5   -0.1326 0.5451 1.4953   -0.1732 0.4843 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.126 0.5385 1.5   -0.0682 0.5771 1.5   -0.0718 0.5857 1.4953   -0.1326 0.5451 1.4953 LAYER phxgriffinllarm
+QUAD ld_black -0.0682 0.5771 1.5   0 0.5906 1.5   0 0.6 1.4953   -0.0718 0.5857 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0 0.5906 1.5   0.0682 0.5771 1.5   0.0718 0.5857 1.4953   0 0.6 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.0682 0.5771 1.5   0.126 0.5385 1.5   0.1326 0.5451 1.4953   0.0718 0.5857 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.126 0.5385 1.5   0.1646 0.4807 1.5   0.1732 0.4843 1.4953   0.1326 0.5451 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.1646 0.4807 1.5   0.1781 0.4125 1.5   0.1875 0.4125 1.4953   0.1732 0.4843 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.1781 0.4125 1.5   0.1646 0.3443 1.5   0.1732 0.3407 1.4953   0.1875 0.4125 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.1646 0.3443 1.5   0.126 0.2865 1.5   0.1326 0.2799 1.4953   0.1732 0.3407 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.126 0.2865 1.5   0.0682 0.2479 1.5   0.0718 0.2393 1.4953   0.1326 0.2799 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0.0682 0.2479 1.5   0 0.2344 1.5   0 0.225 1.4953   0.0718 0.2393 1.4953 LAYER phxgriffinllarm
+QUAD ld_black 0 0.2344 1.5   0.0682 0.2479 1.5   0.0718 0.2393 1.5047   0 0.225 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.0682 0.2479 1.5   0.126 0.2865 1.5   0.1326 0.2799 1.5047   0.0718 0.2393 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.126 0.2865 1.5   0.1646 0.3443 1.5   0.1732 0.3407 1.5047   0.1326 0.2799 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1646 0.3443 1.5   0.1781 0.4125 1.5   0.1875 0.4125 1.5047   0.1732 0.3407 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1781 0.4125 1.5   0.1646 0.4807 1.5   0.1732 0.4843 1.5047   0.1875 0.4125 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1646 0.4807 1.5   0.126 0.5385 1.5   0.1326 0.5451 1.5047   0.1732 0.4843 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.126 0.5385 1.5   0.0682 0.5771 1.5   0.0718 0.5857 1.5047   0.1326 0.5451 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.0682 0.5771 1.5   0 0.5906 1.5   0 0.6 1.5047   0.0718 0.5857 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0 0.5906 1.5   -0.0682 0.5771 1.5   -0.0718 0.5857 1.5047   0 0.6 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.0682 0.5771 1.5   -0.126 0.5385 1.5   -0.1326 0.5451 1.5047   -0.0718 0.5857 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.126 0.5385 1.5   -0.1646 0.4807 1.5   -0.1732 0.4843 1.5047   -0.1326 0.5451 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1646 0.4807 1.5   -0.1781 0.4125 1.5   -0.1875 0.4125 1.5047   -0.1732 0.4843 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1781 0.4125 1.5   -0.1646 0.3443 1.5   -0.1732 0.3407 1.5047   -0.1875 0.4125 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.1646 0.3443 1.5   -0.126 0.2865 1.5   -0.1326 0.2799 1.5047   -0.1732 0.3407 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.126 0.2865 1.5   -0.0682 0.2479 1.5   -0.0718 0.2393 1.5047   -0.1326 0.2799 1.5047 LAYER phxgriffinllarm
+QUAD ld_black -0.0682 0.2479 1.5   0 0.2344 1.5   0 0.225 1.5047   -0.0718 0.2393 1.5047 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.4843 1.425   0.1875 0.4125 1.425   0.15 0.4125 1.425   0.1386 0.4699 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.5451 1.425   0.1732 0.4843 1.425   0.1386 0.4699 1.425   0.1061 0.5186 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.5857 1.425   0.1326 0.5451 1.425   0.1061 0.5186 1.425   0.0574 0.5511 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0 0.6 1.425   0.0718 0.5857 1.425   0.0574 0.5511 1.425   0 0.5625 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.5857 1.425   0 0.6 1.425   0 0.5625 1.425   -0.0574 0.5511 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.5451 1.425   -0.0718 0.5857 1.425   -0.0574 0.5511 1.425   -0.1061 0.5186 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.4843 1.425   -0.1326 0.5451 1.425   -0.1061 0.5186 1.425   -0.1386 0.4699 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.4125 1.425   -0.1732 0.4843 1.425   -0.1386 0.4699 1.425   -0.15 0.4125 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.3407 1.425   -0.1875 0.4125 1.425   -0.15 0.4125 1.425   -0.1386 0.3551 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.2799 1.425   -0.1732 0.3407 1.425   -0.1386 0.3551 1.425   -0.1061 0.3064 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.2393 1.425   -0.1326 0.2799 1.425   -0.1061 0.3064 1.425   -0.0574 0.2739 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0 0.225 1.425   -0.0718 0.2393 1.425   -0.0574 0.2739 1.425   0 0.2625 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.2393 1.425   0 0.225 1.425   0 0.2625 1.425   0.0574 0.2739 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.2799 1.425   0.0718 0.2393 1.425   0.0574 0.2739 1.425   0.1061 0.3064 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.3407 1.425   0.1326 0.2799 1.425   0.1061 0.3064 1.425   0.1386 0.3551 1.425 LAYER phxgriffinllarm
+QUAD ld_black 0.1875 0.4125 1.425   0.1732 0.3407 1.425   0.1386 0.3551 1.425   0.15 0.4125 1.425 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.4843 2.175   -0.1875 0.4125 2.175   -0.15 0.4125 2.175   -0.1386 0.4699 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.5451 2.175   -0.1732 0.4843 2.175   -0.1386 0.4699 2.175   -0.1061 0.5186 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.5857 2.175   -0.1326 0.5451 2.175   -0.1061 0.5186 2.175   -0.0574 0.5511 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0 0.6 2.175   -0.0718 0.5857 2.175   -0.0574 0.5511 2.175   0 0.5625 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.5857 2.175   0 0.6 2.175   0 0.5625 2.175   0.0574 0.5511 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.5451 2.175   0.0718 0.5857 2.175   0.0574 0.5511 2.175   0.1061 0.5186 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.4843 2.175   0.1326 0.5451 2.175   0.1061 0.5186 2.175   0.1386 0.4699 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.1875 0.4125 2.175   0.1732 0.4843 2.175   0.1386 0.4699 2.175   0.15 0.4125 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.1732 0.3407 2.175   0.1875 0.4125 2.175   0.15 0.4125 2.175   0.1386 0.3551 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.1326 0.2799 2.175   0.1732 0.3407 2.175   0.1386 0.3551 2.175   0.1061 0.3064 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0.0718 0.2393 2.175   0.1326 0.2799 2.175   0.1061 0.3064 2.175   0.0574 0.2739 2.175 LAYER phxgriffinllarm
+QUAD ld_black 0 0.225 2.175   0.0718 0.2393 2.175   0.0574 0.2739 2.175   0 0.2625 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.0718 0.2393 2.175   0 0.225 2.175   0 0.2625 2.175   -0.0574 0.2739 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.1326 0.2799 2.175   -0.0718 0.2393 2.175   -0.0574 0.2739 2.175   -0.1061 0.3064 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.1732 0.3407 2.175   -0.1326 0.2799 2.175   -0.1061 0.3064 2.175   -0.1386 0.3551 2.175 LAYER phxgriffinllarm
+QUAD ld_black -0.1875 0.4125 2.175   -0.1732 0.3407 2.175   -0.1386 0.3551 2.175   -0.15 0.4125 2.175 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1115 0.3938 1.9754   0.1067 0.3695 1.9754   0.1067 0.3695 1.8535   0.1115 0.3938 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.3695 1.9754   -0.1061 0.3938 1.9754   -0.1061 0.3938 1.8535   -0.1012 0.3695 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1061 0.4313 1.9754   -0.1012 0.4556 1.9754   -0.1012 0.4556 1.8535   -0.1061 0.4313 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.4556 1.9754   0.1115 0.4313 1.9754   0.1115 0.4313 1.8535   0.1067 0.4556 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1115 0.3938 1.8535   0.1067 0.3695 1.8535   0.1153 0.3659 1.8535   0.1209 0.3938 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.3695 1.8535   -0.1061 0.3938 1.8535   -0.1154 0.3938 1.8535   -0.1099 0.3659 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1061 0.4313 1.8535   -0.1012 0.4556 1.8535   -0.1099 0.4592 1.8535   -0.1154 0.4313 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.4556 1.8535   0.1115 0.4313 1.8535   0.1209 0.4313 1.8535   0.1153 0.4592 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1209 0.3938 1.8535   0.1153 0.3659 1.8535   0.1153 0.3659 1.816   0.1209 0.3938 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1099 0.3659 1.8535   -0.1154 0.3938 1.8535   -0.1154 0.3938 1.816   -0.1099 0.3659 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1154 0.4313 1.8535   -0.1099 0.4592 1.8535   -0.1099 0.4592 1.816   -0.1154 0.4313 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1153 0.4592 1.8535   0.1209 0.4313 1.8535   0.1209 0.4313 1.816   0.1153 0.4592 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1115 0.3938 1.9567   0.1115 0.3938 1.8535   0.074 0.3938 1.8535   0.074 0.3938 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.074 0.3938 1.8535   0.1209 0.3938 1.8535   0.1209 0.3938 1.816   0.074 0.3938 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1209 0.3938 1.816   0.1153 0.3659 1.816   0.072 0.3838 1.816   0.074 0.3938 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1099 0.3659 1.816   -0.1154 0.3938 1.816   -0.0686 0.3938 1.816   -0.0666 0.3838 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0686 0.3938 1.816   -0.1154 0.3938 1.816   -0.1154 0.3938 1.8535   -0.0686 0.3938 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0686 0.3938 1.8535   -0.1061 0.3938 1.8535   -0.1061 0.3938 1.9567   -0.0686 0.3938 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1061 0.4313 1.9567   -0.1061 0.4313 1.8535   -0.0686 0.4313 1.8535   -0.0686 0.4313 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1154 0.4313 1.8535   -0.1154 0.4313 1.816   -0.0686 0.4313 1.816   -0.0686 0.4313 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1154 0.4313 1.816   -0.1099 0.4592 1.816   -0.0666 0.4412 1.816   -0.0686 0.4313 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1153 0.4592 1.816   0.1209 0.4313 1.816   0.074 0.4313 1.816   0.072 0.4412 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1209 0.4313 1.816   0.1209 0.4313 1.8535   0.074 0.4313 1.8535   0.074 0.4313 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.074 0.4313 1.8535   0.1115 0.4313 1.8535   0.1115 0.4313 1.9567   0.074 0.4313 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.074 0.3938 1.816   0.072 0.3838 1.816   0.072 0.3838 1.9754   0.074 0.3938 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0666 0.3838 1.816   -0.0686 0.3938 1.816   -0.0686 0.3938 1.9754   -0.0666 0.3838 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0686 0.4313 1.816   -0.0666 0.4412 1.816   -0.0666 0.4412 1.9754   -0.0686 0.4313 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.072 0.4412 1.816   0.074 0.4313 1.816   0.074 0.4313 1.9754   0.072 0.4412 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1152 0.4125 2.1535   0.1067 0.3694 2.1535   0.1067 0.3694 1.9754   0.1152 0.4125 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.3694 2.1535   0.0823 0.333 2.1535   0.0823 0.333 1.9754   0.1067 0.3694 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.333 2.1535   0.0458 0.3086 2.1535   0.0458 0.3086 1.9754   0.0823 0.333 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.3086 2.1535   0.0027 0.3 2.1535   0.0027 0.3 1.9754   0.0458 0.3086 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.3 2.1535   -0.0403 0.3086 2.1535   -0.0403 0.3086 1.9754   0.0027 0.3 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.3086 2.1535   -0.0768 0.333 2.1535   -0.0768 0.333 1.9754   -0.0403 0.3086 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.333 2.1535   -0.1012 0.3694 2.1535   -0.1012 0.3694 1.9754   -0.0768 0.333 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.3694 2.1535   -0.1098 0.4125 2.1535   -0.1098 0.4125 1.9754   -0.1012 0.3694 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1098 0.4125 2.1535   -0.1012 0.4556 2.1535   -0.1012 0.4556 1.9754   -0.1098 0.4125 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.4556 2.1535   -0.0768 0.492 2.1535   -0.0768 0.492 1.9754   -0.1012 0.4556 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.492 2.1535   -0.0403 0.5164 2.1535   -0.0403 0.5164 1.9754   -0.0768 0.492 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.5164 2.1535   0.0027 0.525 2.1535   0.0027 0.525 1.9754   -0.0403 0.5164 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.525 2.1535   0.0458 0.5164 2.1535   0.0458 0.5164 1.9754   0.0027 0.525 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.5164 2.1535   0.0823 0.492 2.1535   0.0823 0.492 1.9754   0.0458 0.5164 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.492 2.1535   0.1067 0.4556 2.1535   0.1067 0.4556 1.9754   0.0823 0.492 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.4556 2.1535   0.1152 0.4125 2.1535   0.1152 0.4125 1.9754   0.1067 0.4556 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.4921 1.9754   -0.0768 0.4921 1.8535   -0.1012 0.4556 1.8535   -0.1012 0.4556 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.5164 1.9754   -0.0403 0.5164 1.8535   -0.0768 0.4921 1.8535   -0.0768 0.4921 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.525 1.9754   0.0027 0.525 1.8535   -0.0403 0.5164 1.8535   -0.0403 0.5164 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.5164 1.9754   0.0458 0.5164 1.8535   0.0027 0.525 1.8535   0.0027 0.525 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.4921 1.9754   0.0823 0.4921 1.8535   0.0458 0.5164 1.8535   0.0458 0.5164 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.4556 1.9754   0.1067 0.4556 1.8535   0.0823 0.4921 1.8535   0.0823 0.4921 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.3329 1.9754   0.0823 0.3329 1.8535   0.1067 0.3694 1.8535   0.1067 0.3694 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.3086 1.9754   0.0458 0.3086 1.8535   0.0823 0.3329 1.8535   0.0823 0.3329 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.3 1.9754   0.0027 0.3 1.8535   0.0458 0.3086 1.8535   0.0458 0.3086 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.3086 1.9754   -0.0403 0.3086 1.8535   0.0027 0.3 1.8535   0.0027 0.3 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.3329 1.9754   -0.0768 0.3329 1.8535   -0.0403 0.3086 1.8535   -0.0403 0.3086 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.3694 1.9754   -0.1012 0.3694 1.8535   -0.0768 0.3329 1.8535   -0.0768 0.3329 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.3263 1.8535   0.0889 0.3263 1.816   0.1153 0.3659 1.816   0.1153 0.3659 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.2999 1.8535   0.0494 0.2999 1.816   0.0889 0.3263 1.816   0.0889 0.3263 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2906 1.8535   0.0027 0.2906 1.816   0.0494 0.2999 1.816   0.0494 0.2999 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.2999 1.8535   -0.0439 0.2999 1.816   0.0027 0.2906 1.816   0.0027 0.2906 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.3263 1.8535   -0.0835 0.3263 1.816   -0.0439 0.2999 1.816   -0.0439 0.2999 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1099 0.3659 1.8535   -0.1099 0.3659 1.816   -0.0835 0.3263 1.816   -0.0835 0.3263 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.4987 1.8535   -0.0835 0.4987 1.816   -0.1099 0.4591 1.816   -0.1099 0.4591 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.5251 1.8535   -0.0439 0.5251 1.816   -0.0835 0.4987 1.816   -0.0835 0.4987 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5344 1.8535   0.0027 0.5344 1.816   -0.0439 0.5251 1.816   -0.0439 0.5251 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.5251 1.8535   0.0494 0.5251 1.816   0.0027 0.5344 1.816   0.0027 0.5344 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.4987 1.8535   0.0889 0.4987 1.816   0.0494 0.5251 1.816   0.0494 0.5251 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1153 0.4591 1.8535   0.1153 0.4591 1.816   0.0889 0.4987 1.816   0.0889 0.4987 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1527 0.4125 2.191   0.1413 0.3551 2.191   0.1413 0.3551 2.1535   0.1527 0.4125 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.3551 2.191   0.1088 0.3064 2.191   0.1088 0.3064 2.1535   0.1413 0.3551 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.3064 2.191   0.0601 0.2739 2.191   0.0601 0.2739 2.1535   0.1088 0.3064 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.2739 2.191   0.0027 0.2625 2.191   0.0027 0.2625 2.1535   0.0601 0.2739 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2625 2.191   -0.0547 0.2739 2.191   -0.0547 0.2739 2.1535   0.0027 0.2625 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.2739 2.191   -0.1033 0.3064 2.191   -0.1033 0.3064 2.1535   -0.0547 0.2739 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.3064 2.191   -0.1359 0.3551 2.191   -0.1359 0.3551 2.1535   -0.1033 0.3064 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.3551 2.191   -0.1473 0.4125 2.191   -0.1473 0.4125 2.1535   -0.1359 0.3551 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1473 0.4125 2.191   -0.1359 0.4699 2.191   -0.1359 0.4699 2.1535   -0.1473 0.4125 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.4699 2.191   -0.1033 0.5186 2.191   -0.1033 0.5186 2.1535   -0.1359 0.4699 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.5186 2.191   -0.0547 0.5511 2.191   -0.0547 0.5511 2.1535   -0.1033 0.5186 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.5511 2.191   0.0027 0.5625 2.191   0.0027 0.5625 2.1535   -0.0547 0.5511 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5625 2.191   0.0601 0.5511 2.191   0.0601 0.5511 2.1535   0.0027 0.5625 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.5511 2.191   0.1088 0.5186 2.191   0.1088 0.5186 2.1535   0.0601 0.5511 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.5186 2.191   0.1413 0.4699 2.191   0.1413 0.4699 2.1535   0.1088 0.5186 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.4699 2.191   0.1527 0.4125 2.191   0.1527 0.4125 2.1535   0.1413 0.4699 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0777 0.4125 2.191   0.0777 0.4125 1.9754   0.072 0.3838 1.9754   0.072 0.3838 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.072 0.3838 2.191   0.072 0.3838 1.9754   0.0558 0.3595 1.9754   0.0558 0.3595 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0558 0.3595 2.191   0.0558 0.3595 1.9754   0.0314 0.3432 1.9754   0.0314 0.3432 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0314 0.3432 2.191   0.0314 0.3432 1.9754   0.0027 0.3375 1.9754   0.0027 0.3375 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.3375 2.191   0.0027 0.3375 1.9754   -0.026 0.3432 1.9754   -0.026 0.3432 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.026 0.3432 2.191   -0.026 0.3432 1.9754   -0.0503 0.3595 1.9754   -0.0503 0.3595 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0503 0.3595 2.191   -0.0503 0.3595 1.9754   -0.0666 0.3838 1.9754   -0.0666 0.3838 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0666 0.3838 2.191   -0.0666 0.3838 1.9754   -0.0723 0.4125 1.9754   -0.0723 0.4125 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0723 0.4125 2.191   -0.0723 0.4125 1.9754   -0.0666 0.4412 1.9754   -0.0666 0.4412 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0666 0.4412 2.191   -0.0666 0.4412 1.9754   -0.0503 0.4655 1.9754   -0.0503 0.4655 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0503 0.4655 2.191   -0.0503 0.4655 1.9754   -0.026 0.4818 1.9754   -0.026 0.4818 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.026 0.4818 2.191   -0.026 0.4818 1.9754   0.0027 0.4875 1.9754   0.0027 0.4875 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.4875 2.191   0.0027 0.4875 1.9754   0.0314 0.4818 1.9754   0.0314 0.4818 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0314 0.4818 2.191   0.0314 0.4818 1.9754   0.0558 0.4655 1.9754   0.0558 0.4655 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0558 0.4655 2.191   0.0558 0.4655 1.9754   0.072 0.4412 1.9754   0.072 0.4412 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.072 0.4412 2.191   0.072 0.4412 1.9754   0.0777 0.4125 1.9754   0.0777 0.4125 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0558 0.3595 1.9754   0.072 0.3838 1.9754   0.072 0.3838 1.816   0.0558 0.3595 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0314 0.3432 1.9754   0.0558 0.3595 1.9754   0.0558 0.3595 1.816   0.0314 0.3432 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.3375 1.9754   0.0314 0.3432 1.9754   0.0314 0.3432 1.816   0.0027 0.3375 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.026 0.3432 1.9754   0.0027 0.3375 1.9754   0.0027 0.3375 1.816   -0.026 0.3432 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0503 0.3595 1.9754   -0.026 0.3432 1.9754   -0.026 0.3432 1.816   -0.0503 0.3595 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0666 0.3838 1.9754   -0.0503 0.3595 1.9754   -0.0503 0.3595 1.816   -0.0666 0.3838 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0503 0.4655 1.9754   -0.0666 0.4412 1.9754   -0.0666 0.4412 1.816   -0.0503 0.4655 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.026 0.4818 1.9754   -0.0503 0.4655 1.9754   -0.0503 0.4655 1.816   -0.026 0.4818 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.4875 1.9754   -0.026 0.4818 1.9754   -0.026 0.4818 1.816   0.0027 0.4875 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0314 0.4818 1.9754   0.0027 0.4875 1.9754   0.0027 0.4875 1.816   0.0314 0.4818 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0558 0.4655 1.9754   0.0314 0.4818 1.9754   0.0314 0.4818 1.816   0.0558 0.4655 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.072 0.4412 1.9754   0.0558 0.4655 1.9754   0.0558 0.4655 1.816   0.072 0.4412 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.2739 2.1535   -0.0403 0.3086 2.1535   0.0027 0.3 2.1535   0.0027 0.2625 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.3064 2.1535   -0.0768 0.333 2.1535   -0.0403 0.3086 2.1535   -0.0547 0.2739 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.3551 2.1535   -0.1012 0.3694 2.1535   -0.0768 0.333 2.1535   -0.1033 0.3064 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1473 0.4125 2.1535   -0.1098 0.4125 2.1535   -0.1012 0.3694 2.1535   -0.1359 0.3551 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.4699 2.1535   -0.1012 0.4556 2.1535   -0.1098 0.4125 2.1535   -0.1473 0.4125 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.5186 2.1535   -0.0768 0.492 2.1535   -0.1012 0.4556 2.1535   -0.1359 0.4699 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.5511 2.1535   -0.0403 0.5164 2.1535   -0.0768 0.492 2.1535   -0.1033 0.5186 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5625 2.1535   0.0027 0.525 2.1535   -0.0403 0.5164 2.1535   -0.0547 0.5511 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.5511 2.1535   0.0458 0.5164 2.1535   0.0027 0.525 2.1535   0.0027 0.5625 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.5186 2.1535   0.0823 0.492 2.1535   0.0458 0.5164 2.1535   0.0601 0.5511 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.4699 2.1535   0.1067 0.4556 2.1535   0.0823 0.492 2.1535   0.1088 0.5186 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1527 0.4125 2.1535   0.1152 0.4125 2.1535   0.1067 0.4556 2.1535   0.1413 0.4699 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.3551 2.1535   0.1067 0.3694 2.1535   0.1152 0.4125 2.1535   0.1527 0.4125 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.3064 2.1535   0.0823 0.333 2.1535   0.1067 0.3694 2.1535   0.1413 0.3551 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.2739 2.1535   0.0458 0.3086 2.1535   0.0823 0.333 2.1535   0.1088 0.3064 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2625 2.1535   0.0027 0.3 2.1535   0.0458 0.3086 2.1535   0.0601 0.2739 2.1535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1067 0.3694 1.816   0.0823 0.3329 1.816   0.0558 0.3595 1.816   0.072 0.3838 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.3329 1.816   0.0458 0.3086 1.816   0.0314 0.3432 1.816   0.0558 0.3595 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.3086 1.816   0.0027 0.3 1.816   0.0027 0.3375 1.816   0.0314 0.3432 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.3 1.816   -0.0403 0.3086 1.816   -0.026 0.3432 1.816   0.0027 0.3375 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.3086 1.816   -0.0768 0.3329 1.816   -0.0503 0.3595 1.816   -0.026 0.3432 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.3329 1.816   -0.1012 0.3694 1.816   -0.0666 0.3838 1.816   -0.0503 0.3595 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1012 0.4556 1.816   -0.0768 0.4921 1.816   -0.0503 0.4655 1.816   -0.0666 0.4412 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0768 0.4921 1.816   -0.0403 0.5164 1.816   -0.026 0.4818 1.816   -0.0503 0.4655 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0403 0.5164 1.816   0.0027 0.525 1.816   0.0027 0.4875 1.816   -0.026 0.4818 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.525 1.816   0.0458 0.5164 1.816   0.0314 0.4818 1.816   0.0027 0.4875 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0458 0.5164 1.816   0.0823 0.4921 1.816   0.0558 0.4655 1.816   0.0314 0.4818 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0823 0.4921 1.816   0.1067 0.4556 1.816   0.072 0.4412 1.816   0.0558 0.4655 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1153 0.3659 1.8535   0.1067 0.3694 1.8535   0.0823 0.3329 1.8535   0.0889 0.3263 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.3263 1.8535   0.0823 0.3329 1.8535   0.0458 0.3086 1.8535   0.0494 0.2999 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.2999 1.8535   0.0458 0.3086 1.8535   0.0027 0.3 1.8535   0.0027 0.2906 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2906 1.8535   0.0027 0.3 1.8535   -0.0403 0.3086 1.8535   -0.0439 0.2999 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.2999 1.8535   -0.0403 0.3086 1.8535   -0.0768 0.3329 1.8535   -0.0835 0.3263 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.3263 1.8535   -0.0768 0.3329 1.8535   -0.1012 0.3694 1.8535   -0.1099 0.3659 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1099 0.4591 1.8535   -0.1012 0.4556 1.8535   -0.0768 0.4921 1.8535   -0.0835 0.4987 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.4987 1.8535   -0.0768 0.4921 1.8535   -0.0403 0.5164 1.8535   -0.0439 0.5251 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.5251 1.8535   -0.0403 0.5164 1.8535   0.0027 0.525 1.8535   0.0027 0.5344 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5344 1.8535   0.0027 0.525 1.8535   0.0458 0.5164 1.8535   0.0494 0.5251 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.5251 1.8535   0.0458 0.5164 1.8535   0.0823 0.4921 1.8535   0.0889 0.4987 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.4987 1.8535   0.0823 0.4921 1.8535   0.1067 0.4556 1.8535   0.1153 0.4591 1.8535 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1153 0.3659 1.816   0.0889 0.3263 1.816   0.0823 0.3329 1.816   0.1067 0.3694 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.3263 1.816   0.0494 0.2999 1.816   0.0458 0.3086 1.816   0.0823 0.3329 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.2999 1.816   0.0027 0.2906 1.816   0.0027 0.3 1.816   0.0458 0.3086 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2906 1.816   -0.0439 0.2999 1.816   -0.0403 0.3086 1.816   0.0027 0.3 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.2999 1.816   -0.0835 0.3263 1.816   -0.0768 0.3329 1.816   -0.0403 0.3086 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.3263 1.816   -0.1099 0.3659 1.816   -0.1012 0.3694 1.816   -0.0768 0.3329 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1099 0.4591 1.816   -0.0835 0.4987 1.816   -0.0768 0.4921 1.816   -0.1012 0.4556 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0835 0.4987 1.816   -0.0439 0.5251 1.816   -0.0403 0.5164 1.816   -0.0768 0.4921 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0439 0.5251 1.816   0.0027 0.5344 1.816   0.0027 0.525 1.816   -0.0403 0.5164 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5344 1.816   0.0494 0.5251 1.816   0.0458 0.5164 1.816   0.0027 0.525 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0494 0.5251 1.816   0.0889 0.4987 1.816   0.0823 0.4921 1.816   0.0458 0.5164 1.816 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0889 0.4987 1.816   0.1153 0.4591 1.816   0.1067 0.4556 1.816   0.0823 0.4921 1.816 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1084 0.4053 1.974   -0.1061 0.3938 1.9754   -0.1098 0.4125 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1071 0.3992 1.9699   -0.1061 0.3938 1.9754   -0.1084 0.4053 1.974 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1063 0.3952 1.9638   -0.1061 0.3938 1.9754   -0.1071 0.3992 1.9699 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1061 0.3938 1.9567   -0.1061 0.3938 1.9754   -0.1063 0.3952 1.9638 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1084 0.4197 1.974   -0.1098 0.4125 1.9754   -0.1061 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1071 0.4258 1.9699   -0.1084 0.4197 1.974   -0.1061 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1063 0.4298 1.9638   -0.1071 0.4258 1.9699   -0.1061 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.1061 0.4313 1.9567   -0.1063 0.4298 1.9638   -0.1061 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1138 0.4197 1.974   0.1115 0.4313 1.9754   0.1152 0.4125 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1126 0.4258 1.9699   0.1115 0.4313 1.9754   0.1138 0.4197 1.974 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1118 0.4298 1.9638   0.1115 0.4313 1.9754   0.1126 0.4258 1.9699 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1115 0.4313 1.9567   0.1115 0.4313 1.9754   0.1118 0.4298 1.9638 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1138 0.4053 1.974   0.1152 0.4125 1.9754   0.1115 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1126 0.3992 1.9699   0.1138 0.4053 1.974   0.1115 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1118 0.3952 1.9638   0.1126 0.3992 1.9699   0.1115 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.1115 0.3938 1.9567   0.1118 0.3952 1.9638   0.1115 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0709 0.4053 1.974   -0.0723 0.4125 1.9754   -0.0686 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0696 0.3992 1.9699   -0.0709 0.4053 1.974   -0.0686 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0688 0.3952 1.9638   -0.0696 0.3992 1.9699   -0.0686 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0686 0.3938 1.9567   -0.0688 0.3952 1.9638   -0.0686 0.3938 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0709 0.4197 1.974   -0.0686 0.4313 1.9754   -0.0723 0.4125 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0696 0.4258 1.9699   -0.0686 0.4313 1.9754   -0.0709 0.4197 1.974 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0688 0.4298 1.9638   -0.0686 0.4313 1.9754   -0.0696 0.4258 1.9699 LAYER phxgriffinllarm
+TRI ld_light_gray -0.0686 0.4313 1.9567   -0.0686 0.4313 1.9754   -0.0688 0.4298 1.9638 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0763 0.4197 1.974   0.0777 0.4125 1.9754   0.074 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0751 0.4258 1.9699   0.0763 0.4197 1.974   0.074 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0743 0.4298 1.9638   0.0751 0.4258 1.9699   0.074 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.074 0.4313 1.9567   0.0743 0.4298 1.9638   0.074 0.4313 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0763 0.4053 1.974   0.074 0.3938 1.9754   0.0777 0.4125 1.9754 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0751 0.3992 1.9699   0.074 0.3938 1.9754   0.0763 0.4053 1.974 LAYER phxgriffinllarm
+TRI ld_light_gray 0.0743 0.3952 1.9638   0.074 0.3938 1.9754   0.0751 0.3992 1.9699 LAYER phxgriffinllarm
+TRI ld_light_gray 0.074 0.3938 1.9567   0.074 0.3938 1.9754   0.0743 0.3952 1.9638 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0723 0.4125 1.9754   -0.0709 0.4053 1.974   -0.1084 0.4053 1.974   -0.1098 0.4125 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0709 0.4053 1.974   -0.0696 0.3992 1.9699   -0.1071 0.3992 1.9699   -0.1084 0.4053 1.974 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0696 0.3992 1.9699   -0.0688 0.3952 1.9638   -0.1063 0.3952 1.9638   -0.1071 0.3992 1.9699 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0688 0.3952 1.9638   -0.0686 0.3938 1.9567   -0.1061 0.3938 1.9567   -0.1063 0.3952 1.9638 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0723 0.4125 1.9754   -0.1098 0.4125 1.9754   -0.1084 0.4197 1.974   -0.0709 0.4197 1.974 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0709 0.4197 1.974   -0.1084 0.4197 1.974   -0.1071 0.4258 1.9699   -0.0696 0.4258 1.9699 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0696 0.4258 1.9699   -0.1071 0.4258 1.9699   -0.1063 0.4298 1.9638   -0.0688 0.4298 1.9638 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0688 0.4298 1.9638   -0.1063 0.4298 1.9638   -0.1061 0.4313 1.9567   -0.0686 0.4313 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0777 0.4125 1.9754   0.0763 0.4197 1.974   0.1138 0.4197 1.974   0.1152 0.4125 1.9754 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0763 0.4197 1.974   0.0751 0.4258 1.9699   0.1126 0.4258 1.9699   0.1138 0.4197 1.974 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0751 0.4258 1.9699   0.0743 0.4298 1.9638   0.1118 0.4298 1.9638   0.1126 0.4258 1.9699 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0743 0.4298 1.9638   0.074 0.4313 1.9567   0.1115 0.4313 1.9567   0.1118 0.4298 1.9638 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0777 0.4125 1.9754   0.1152 0.4125 1.9754   0.1138 0.4053 1.974   0.0763 0.4053 1.974 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0763 0.4053 1.974   0.1138 0.4053 1.974   0.1126 0.3992 1.9699   0.0751 0.3992 1.9699 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0751 0.3992 1.9699   0.1126 0.3992 1.9699   0.1118 0.3952 1.9638   0.0743 0.3952 1.9638 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0743 0.3952 1.9638   0.1118 0.3952 1.9638   0.1115 0.3938 1.9567   0.074 0.3938 1.9567 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.2739 2.191   0.0027 0.2625 2.191   0.0027 0.3 2.191   -0.0403 0.3086 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.3064 2.191   -0.0547 0.2739 2.191   -0.0403 0.3086 2.191   -0.0768 0.333 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.3551 2.191   -0.1033 0.3064 2.191   -0.0768 0.333 2.191   -0.1012 0.3694 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1473 0.4125 2.191   -0.1359 0.3551 2.191   -0.1012 0.3694 2.191   -0.1098 0.4125 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1359 0.4699 2.191   -0.1473 0.4125 2.191   -0.1098 0.4125 2.191   -0.1012 0.4556 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.1033 0.5186 2.191   -0.1359 0.4699 2.191   -0.1012 0.4556 2.191   -0.0768 0.492 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray -0.0547 0.5511 2.191   -0.1033 0.5186 2.191   -0.0768 0.492 2.191   -0.0403 0.5164 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.5625 2.191   -0.0547 0.5511 2.191   -0.0403 0.5164 2.191   0.0027 0.525 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.5511 2.191   0.0027 0.5625 2.191   0.0027 0.525 2.191   0.0458 0.5164 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.5186 2.191   0.0601 0.5511 2.191   0.0458 0.5164 2.191   0.0823 0.492 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.4699 2.191   0.1088 0.5186 2.191   0.0823 0.492 2.191   0.1067 0.4556 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1527 0.4125 2.191   0.1413 0.4699 2.191   0.1067 0.4556 2.191   0.1152 0.4125 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1413 0.3551 2.191   0.1527 0.4125 2.191   0.1152 0.4125 2.191   0.1067 0.3694 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.1088 0.3064 2.191   0.1413 0.3551 2.191   0.1067 0.3694 2.191   0.0823 0.333 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0601 0.2739 2.191   0.1088 0.3064 2.191   0.0823 0.333 2.191   0.0458 0.3086 2.191 LAYER phxgriffinllarm
+QUAD ld_light_gray 0.0027 0.2625 2.191   0.0601 0.2739 2.191   0.0458 0.3086 2.191   0.0027 0.3 2.191 LAYER phxgriffinllarm
+
