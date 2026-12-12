@@ -1,0 +1,31 @@
+﻿# Imported from LDraw: Cougar.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER comguarddriver
+LAYER cougar
+LAYER cougarlarm
+LAYER cougarlfoot
+LAYER cougarllleg
+LAYER cougarlrleg
+LAYER cougarpelvis
+LAYER cougarrarm
+LAYER cougarrfoot
+LAYER cougartorso
+LAYER cougarulleg
+LAYER cougarurleg
+
+# --- Preserved External Sub-Model References (11) ---
+REF CougarPelvis.tdcad POS 0 -0.75 0 LAYER cougarpelvis
+REF CougarURLeg.tdcad POS -1.5 -1.5 -0.3375 ROT -45.4063 0 0 SCALE 1 0.997 0.997 LAYER cougarurleg
+REF CougarULLeg.tdcad POS 1.5 -1.5 -0.3375 ROT -45.4063 0 0 SCALE 1 0.997 0.997 LAYER cougarulleg
+REF CougarLRLeg.tdcad POS -1.5 -2.9813 -0.6 ROT -135.4063 0 0 SCALE 1 0.997 0.997 LAYER cougarlrleg
+REF CougarLLLeg.tdcad POS 1.5 -2.9813 -0.6 ROT -135.4063 0 0 SCALE 1 0.997 0.997 LAYER cougarllleg
+REF CougarRFoot.tdcad POS -0.9375 -5.85 0.5813 LAYER cougarrfoot
+REF CougarLFoot.tdcad POS 2.0625 -5.85 0.5813 LAYER cougarlfoot
+REF CougarTorso.tdcad POS 0 0.15 0 ROT 0 15 0 LAYER cougartorso
+REF CougarLArm.tdcad POS 3.825 2.0625 -0.2438 ROT -15 0 -90 LAYER cougarlarm
+REF CougarRArm.tdcad POS -3.4313 -0.1875 1.6875 ROT 15 0 90 LAYER cougarrarm
+REF ComGuardDriver.tdcad POS 0.3188 1.1625 1.2188 ROT 0 15 0 LAYER comguarddriver
+

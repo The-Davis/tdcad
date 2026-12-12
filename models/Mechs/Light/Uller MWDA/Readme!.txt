@@ -1,0 +1,1 @@
+Put the sub-parts "x480s02.dat"and "x481s01.dat" into the "S" subdirectory of "parts" (path: LDraw/Parts/S). You also can put other unofficial parts into Ldraw's "models" directory for later usage. By having them in the "models"-directory you keep your official partslist "clean".

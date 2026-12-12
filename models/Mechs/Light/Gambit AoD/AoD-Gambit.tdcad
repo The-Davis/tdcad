@@ -1,0 +1,33 @@
+﻿# Imported from LDraw: AoD-Gambit.ldr
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+
+LAYER aod_gambit
+LAYER aod_gambit_hips
+LAYER aod_gambit_larm
+LAYER aod_gambit_lgun
+LAYER aod_gambit_rarm
+LAYER aod_gambit_rgun
+LAYER aod_gambit_torso
+LAYER aod_gambitlfoot
+LAYER aod_gambitllleg
+LAYER aod_gambitlrleg
+LAYER aod_gambitrfoot
+LAYER aod_gambitulleg
+LAYER aod_gambiturleg
+
+# --- Preserved External Sub-Model References (12) ---
+REF AoD-GambitRFoot.tdcad POS -2.325 -7.4063 -1.2375 LAYER aod_gambitrfoot
+REF AoD-GambitLFoot.tdcad POS 0.825 -7.4063 -1.2375 LAYER aod_gambitlfoot
+REF AoD-GambitLRLeg.tdcad POS -1.7625 -6.7951 -1.1067 ROT 105 0 0 LAYER aod_gambitlrleg
+REF AoD-GambitLLLeg.tdcad POS 1.3875 -6.7915 -1.1107 ROT 105 0 0 LAYER aod_gambitllleg
+REF AoD-GambitULLeg.tdcad POS 1.3875 -3.863 -0.0035 ROT 75 0 0 LAYER aod_gambitulleg
+REF AoD-GambitURLeg.tdcad POS -1.7625 -3.863 -0.0035 ROT 75 0 0 LAYER aod_gambiturleg
+REF AoD-Gambit-hips.tdcad POS 0 -1.95 0.375 LAYER aod_gambit_hips
+REF AoD-Gambit-torso.tdcad POS -0.257 1.05 0.1348 ROT 0 15 0 LAYER aod_gambit_torso
+REF AoD-Gambit-LArm.tdcad POS 3.1681 -1.985 -1.0547 ROT 92.1356 14.8506 8.2783 LAYER aod_gambit_larm
+REF AoD-Gambit-RArm.tdcad POS -2.3724 -2.0336 0.4299 ROT 87.8644 14.8506 -8.2783 LAYER aod_gambit_rarm
+REF AoD-Gambit-LGun.tdcad POS 3.2521 -2.6475 -0.2231 ROT 2.1356 14.8506 8.2783 LAYER aod_gambit_lgun
+REF AoD-Gambit-RGun.tdcad POS -2.4598 -2.6336 1.3074 ROT -2.1356 14.8506 -8.2783 LAYER aod_gambit_rgun
+

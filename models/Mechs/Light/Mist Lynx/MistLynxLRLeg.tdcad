@@ -1,0 +1,1165 @@
+﻿# Imported from LDraw: MistLynxLRLeg.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_color_11 COLOR #9EA8B2 ROUGH 0.44 METAL 0.58
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_white COLOR #F4F4F4 ROUGH 0.44 METAL 0.58
+
+LAYER mistlynxlrleg
+
+# --- Sub-model / Layer: mistlynxlrleg (4 joined blocks, 1148 detail faces) ---
+BOX ld_white POS 0 0.075 -0.1875 SIZE 0.75 0.15 0.375 LAYER mistlynxlrleg
+BOX ld_white POS 0 0.225 0.75 SIZE 0.75 0.15 1.5 LAYER mistlynxlrleg
+BOX ld_white POS 0 0.825 0.375 SIZE 0.75 0.15 0.75 LAYER mistlynxlrleg
+BOX ld_color_11 POS 0 0.825 1.125 SIZE 0.75 0.15 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2813 -0.0907 0   0.2598 -0.0907 -0.1076   0.3465 -0.0422 -0.1435   0.375 -0.0422 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2598 -0.0907 -0.1076   0.1989 -0.0907 -0.1989   0.2652 -0.0422 -0.2652   0.3465 -0.0422 -0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1989 -0.0907 -0.1989   0.1076 -0.0907 -0.2598   0.1435 -0.0422 -0.3465   0.2652 -0.0422 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1076 -0.0907 -0.2598   0 -0.0907 -0.2813   0 -0.0422 -0.375   0.1435 -0.0422 -0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0907 -0.2813   -0.1076 -0.0907 -0.2598   -0.1435 -0.0422 -0.3465   0 -0.0422 -0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1076 -0.0907 -0.2598   -0.1989 -0.0907 -0.1989   -0.2652 -0.0422 -0.2652   -0.1435 -0.0422 -0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1989 -0.0907 -0.1989   -0.2598 -0.0907 -0.1076   -0.3465 -0.0422 -0.1435   -0.2652 -0.0422 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2598 -0.0907 -0.1076   -0.2813 -0.0907 0   -0.375 -0.0422 0   -0.3465 -0.0422 -0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2813 -0.0907 0   -0.2598 -0.0907 0.1076   -0.3465 -0.0422 0.1435   -0.375 -0.0422 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2598 -0.0907 0.1076   -0.1989 -0.0907 0.1989   -0.2652 -0.0422 0.2652   -0.3465 -0.0422 0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1989 -0.0907 0.1989   -0.1076 -0.0907 0.2598   -0.1435 -0.0422 0.3465   -0.2652 -0.0422 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1076 -0.0907 0.2598   0 -0.0907 0.2813   0 -0.0422 0.375   -0.1435 -0.0422 0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0907 0.2813   0.1076 -0.0907 0.2598   0.1435 -0.0422 0.3465   0 -0.0422 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1076 -0.0907 0.2598   0.1989 -0.0907 0.1989   0.2652 -0.0422 0.2652   0.1435 -0.0422 0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1989 -0.0907 0.1989   0.2598 -0.0907 0.1076   0.3465 -0.0422 0.1435   0.2652 -0.0422 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2598 -0.0907 0.1076   0.2813 -0.0907 0   0.375 -0.0422 0   0.3465 -0.0422 0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2813 -0.0907 0   0.1406 -0.1392 0   0.1299 -0.1392 -0.0538   0.2598 -0.0907 -0.1076 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2598 -0.0907 -0.1076   0.1299 -0.1392 -0.0538   0.0994 -0.1392 -0.0994   0.1989 -0.0907 -0.1989 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1989 -0.0907 -0.1989   0.0994 -0.1392 -0.0994   0.0538 -0.1392 -0.1299   0.1076 -0.0907 -0.2598 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1076 -0.0907 -0.2598   0.0538 -0.1392 -0.1299   0 -0.1392 -0.1406   0 -0.0907 -0.2813 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0907 -0.2813   0 -0.1392 -0.1406   -0.0538 -0.1392 -0.1299   -0.1076 -0.0907 -0.2598 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1076 -0.0907 -0.2598   -0.0538 -0.1392 -0.1299   -0.0994 -0.1392 -0.0994   -0.1989 -0.0907 -0.1989 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1989 -0.0907 -0.1989   -0.0994 -0.1392 -0.0994   -0.1299 -0.1392 -0.0538   -0.2598 -0.0907 -0.1076 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2598 -0.0907 -0.1076   -0.1299 -0.1392 -0.0538   -0.1406 -0.1392 0   -0.2813 -0.0907 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2813 -0.0907 0   -0.1406 -0.1392 0   -0.1299 -0.1392 0.0538   -0.2598 -0.0907 0.1076 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2598 -0.0907 0.1076   -0.1299 -0.1392 0.0538   -0.0994 -0.1392 0.0994   -0.1989 -0.0907 0.1989 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1989 -0.0907 0.1989   -0.0994 -0.1392 0.0994   -0.0538 -0.1392 0.1299   -0.1076 -0.0907 0.2598 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1076 -0.0907 0.2598   -0.0538 -0.1392 0.1299   0 -0.1392 0.1406   0 -0.0907 0.2813 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0907 0.2813   0 -0.1392 0.1406   0.0538 -0.1392 0.1299   0.1076 -0.0907 0.2598 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1076 -0.0907 0.2598   0.0538 -0.1392 0.1299   0.0994 -0.1392 0.0994   0.1989 -0.0907 0.1989 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1989 -0.0907 0.1989   0.0994 -0.1392 0.0994   0.1299 -0.1392 0.0538   0.2598 -0.0907 0.1076 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2598 -0.0907 0.1076   0.1299 -0.1392 0.0538   0.1406 -0.1392 0   0.2813 -0.0907 0 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.1299 -0.1392 -0.0538   0.1406 -0.1392 0 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.0995 -0.1392 -0.0995   0.1299 -0.1392 -0.0538 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.0538 -0.1392 -0.1299   0.0995 -0.1392 -0.0995 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0 -0.1392 -0.1406   0.0538 -0.1392 -0.1299 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.0538 -0.1392 -0.1299   0 -0.1392 -0.1406 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.0995 -0.1392 -0.0995   -0.0538 -0.1392 -0.1299 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.1299 -0.1392 -0.0538   -0.0995 -0.1392 -0.0995 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.1406 -0.1392 0   -0.1299 -0.1392 -0.0538 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.1299 -0.1392 0.0538   -0.1406 -0.1392 0 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.0995 -0.1392 0.0995   -0.1299 -0.1392 0.0538 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   -0.0538 -0.1392 0.1299   -0.0995 -0.1392 0.0995 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0 -0.1392 0.1406   -0.0538 -0.1392 0.1299 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.0538 -0.1392 0.1299   0 -0.1392 0.1406 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.0995 -0.1392 0.0995   0.0538 -0.1392 0.1299 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.1299 -0.1392 0.0538   0.0995 -0.1392 0.0995 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.15 0   0.1406 -0.1392 0   0.1299 -0.1392 0.0538 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 -0.0422 0   0.3465 -0.0422 -0.1435   0.3465 -0.0211 -0.1435   0.375 -0.0211 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3465 -0.0422 -0.1435   0.2652 -0.0422 -0.2652   0.2652 -0.0211 -0.2652   0.3465 -0.0211 -0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2652 -0.0422 -0.2652   0.1435 -0.0422 -0.3465   0.1435 -0.0211 -0.3465   0.2652 -0.0211 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1435 -0.0422 -0.3465   0 -0.0422 -0.375   0 -0.0211 -0.375   0.1435 -0.0211 -0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0422 -0.375   -0.1435 -0.0422 -0.3465   -0.1435 -0.0211 -0.3465   0 -0.0211 -0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1435 -0.0422 -0.3465   -0.2652 -0.0422 -0.2652   -0.2652 -0.0211 -0.2652   -0.1435 -0.0211 -0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2652 -0.0422 -0.2652   -0.3465 -0.0422 -0.1435   -0.3465 -0.0211 -0.1435   -0.2652 -0.0211 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3465 -0.0422 -0.1435   -0.375 -0.0422 0   -0.375 -0.0211 0   -0.3465 -0.0211 -0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 -0.0422 0   -0.3465 -0.0422 0.1435   -0.3465 -0.0211 0.1435   -0.375 -0.0211 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3465 -0.0422 0.1435   -0.2652 -0.0422 0.2652   -0.2652 -0.0211 0.2652   -0.3465 -0.0211 0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2652 -0.0422 0.2652   -0.1435 -0.0422 0.3465   -0.1435 -0.0211 0.3465   -0.2652 -0.0211 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1435 -0.0422 0.3465   0 -0.0422 0.375   0 -0.0211 0.375   -0.1435 -0.0211 0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0422 0.375   0.1435 -0.0422 0.3465   0.1435 -0.0211 0.3465   0 -0.0211 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1435 -0.0422 0.3465   0.2652 -0.0422 0.2652   0.2652 -0.0211 0.2652   0.1435 -0.0211 0.3465 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2652 -0.0422 0.2652   0.3465 -0.0422 0.1435   0.3465 -0.0211 0.1435   0.2652 -0.0211 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3465 -0.0422 0.1435   0.375 -0.0422 0   0.375 -0.0211 0   0.3465 -0.0211 0.1435 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2438 -0.0577 0   0.3047 -0.0211 0   0.2815 -0.0211 -0.1166   0.2252 -0.0577 -0.0933 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2252 -0.0577 -0.0933   0.2815 -0.0211 -0.1166   0.2154 -0.0211 -0.2154   0.1724 -0.0577 -0.1724 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1724 -0.0577 -0.1724   0.2154 -0.0211 -0.2154   0.1166 -0.0211 -0.2815   0.0933 -0.0577 -0.2252 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0933 -0.0577 -0.2252   0.1166 -0.0211 -0.2815   0 -0.0211 -0.3047   0 -0.0577 -0.2438 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0577 -0.2438   0 -0.0211 -0.3047   -0.1166 -0.0211 -0.2815   -0.0933 -0.0577 -0.2252 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0933 -0.0577 -0.2252   -0.1166 -0.0211 -0.2815   -0.2154 -0.0211 -0.2154   -0.1724 -0.0577 -0.1724 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1724 -0.0577 -0.1724   -0.2154 -0.0211 -0.2154   -0.2815 -0.0211 -0.1166   -0.2252 -0.0577 -0.0933 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2252 -0.0577 -0.0933   -0.2815 -0.0211 -0.1166   -0.3047 -0.0211 0   -0.2438 -0.0577 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2438 -0.0577 0   -0.3047 -0.0211 0   -0.2815 -0.0211 0.1166   -0.2252 -0.0577 0.0933 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2252 -0.0577 0.0933   -0.2815 -0.0211 0.1166   -0.2154 -0.0211 0.2154   -0.1724 -0.0577 0.1724 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1724 -0.0577 0.1724   -0.2154 -0.0211 0.2154   -0.1166 -0.0211 0.2815   -0.0933 -0.0577 0.2252 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0933 -0.0577 0.2252   -0.1166 -0.0211 0.2815   0 -0.0211 0.3047   0 -0.0577 0.2438 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0577 0.2438   0 -0.0211 0.3047   0.1166 -0.0211 0.2815   0.0933 -0.0577 0.2252 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0933 -0.0577 0.2252   0.1166 -0.0211 0.2815   0.2154 -0.0211 0.2154   0.1724 -0.0577 0.1724 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1724 -0.0577 0.1724   0.2154 -0.0211 0.2154   0.2815 -0.0211 0.1166   0.2252 -0.0577 0.0933 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2252 -0.0577 0.0933   0.2815 -0.0211 0.1166   0.3047 -0.0211 0   0.2438 -0.0577 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.225 -0.0694 0   0.2438 -0.0577 0   0.2252 -0.0577 -0.0933   0.2079 -0.0694 -0.0861 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2079 -0.0694 -0.0861   0.2252 -0.0577 -0.0933   0.1724 -0.0577 -0.1724   0.1591 -0.0694 -0.1591 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1591 -0.0694 -0.1591   0.1724 -0.0577 -0.1724   0.0933 -0.0577 -0.2252   0.0861 -0.0694 -0.2079 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0861 -0.0694 -0.2079   0.0933 -0.0577 -0.2252   0 -0.0577 -0.2438   0 -0.0694 -0.225 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0694 -0.225   0 -0.0577 -0.2438   -0.0933 -0.0577 -0.2252   -0.0861 -0.0694 -0.2079 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0861 -0.0694 -0.2079   -0.0933 -0.0577 -0.2252   -0.1724 -0.0577 -0.1724   -0.1591 -0.0694 -0.1591 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1591 -0.0694 -0.1591   -0.1724 -0.0577 -0.1724   -0.2252 -0.0577 -0.0933   -0.2079 -0.0694 -0.0861 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2079 -0.0694 -0.0861   -0.2252 -0.0577 -0.0933   -0.2438 -0.0577 0   -0.225 -0.0694 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.225 -0.0694 0   -0.2438 -0.0577 0   -0.2252 -0.0577 0.0933   -0.2079 -0.0694 0.0861 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2079 -0.0694 0.0861   -0.2252 -0.0577 0.0933   -0.1724 -0.0577 0.1724   -0.1591 -0.0694 0.1591 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1591 -0.0694 0.1591   -0.1724 -0.0577 0.1724   -0.0933 -0.0577 0.2252   -0.0861 -0.0694 0.2079 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0861 -0.0694 0.2079   -0.0933 -0.0577 0.2252   0 -0.0577 0.2438   0 -0.0694 0.225 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0694 0.225   0 -0.0577 0.2438   0.0933 -0.0577 0.2252   0.0861 -0.0694 0.2079 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0861 -0.0694 0.2079   0.0933 -0.0577 0.2252   0.1724 -0.0577 0.1724   0.1591 -0.0694 0.1591 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1591 -0.0694 0.1591   0.1724 -0.0577 0.1724   0.2252 -0.0577 0.0933   0.2079 -0.0694 0.0861 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2079 -0.0694 0.0861   0.2252 -0.0577 0.0933   0.2438 -0.0577 0   0.225 -0.0694 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.225 -0.0694 0   -0.2079 -0.0694 0.0861   -0.1039 -0.0881 0.0431   -0.1125 -0.0881 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2079 -0.0694 0.0861   -0.1591 -0.0694 0.1591   -0.0795 -0.0881 0.0795   -0.1039 -0.0881 0.0431 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1591 -0.0694 0.1591   -0.0861 -0.0694 0.2079   -0.0431 -0.0881 0.1039   -0.0795 -0.0881 0.0795 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0861 -0.0694 0.2079   0 -0.0694 0.225   0 -0.0881 0.1125   -0.0431 -0.0881 0.1039 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0694 0.225   0.0861 -0.0694 0.2079   0.0431 -0.0881 0.1039   0 -0.0881 0.1125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0861 -0.0694 0.2079   0.1591 -0.0694 0.1591   0.0795 -0.0881 0.0795   0.0431 -0.0881 0.1039 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1591 -0.0694 0.1591   0.2079 -0.0694 0.0861   0.1039 -0.0881 0.0431   0.0795 -0.0881 0.0795 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2079 -0.0694 0.0861   0.225 -0.0694 0   0.1125 -0.0881 0   0.1039 -0.0881 0.0431 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.225 -0.0694 0   0.2079 -0.0694 -0.0861   0.1039 -0.0881 -0.0431   0.1125 -0.0881 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2079 -0.0694 -0.0861   0.1591 -0.0694 -0.1591   0.0795 -0.0881 -0.0795   0.1039 -0.0881 -0.0431 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1591 -0.0694 -0.1591   0.0861 -0.0694 -0.2079   0.0431 -0.0881 -0.1039   0.0795 -0.0881 -0.0795 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0861 -0.0694 -0.2079   0 -0.0694 -0.225   0 -0.0881 -0.1125   0.0431 -0.0881 -0.1039 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0694 -0.225   -0.0861 -0.0694 -0.2079   -0.0431 -0.0881 -0.1039   0 -0.0881 -0.1125 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0861 -0.0694 -0.2079   -0.1591 -0.0694 -0.1591   -0.0795 -0.0881 -0.0795   -0.0431 -0.0881 -0.1039 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1591 -0.0694 -0.1591   -0.2079 -0.0694 -0.0861   -0.1039 -0.0881 -0.0431   -0.0795 -0.0881 -0.0795 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2079 -0.0694 -0.0861   -0.225 -0.0694 0   -0.1125 -0.0881 0   -0.1039 -0.0881 -0.0431 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.1125 -0.0881 0   0.1039 -0.0881 -0.0431 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.1039 -0.0881 -0.0431   0.0795 -0.0881 -0.0795 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.0795 -0.0881 -0.0795   0.0431 -0.0881 -0.1039 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.0431 -0.0881 -0.1039   0 -0.0881 -0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0 -0.0881 -0.1125   -0.0431 -0.0881 -0.1039 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.0431 -0.0881 -0.1039   -0.0795 -0.0881 -0.0795 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.0795 -0.0881 -0.0795   -0.1039 -0.0881 -0.0431 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.1039 -0.0881 -0.0431   -0.1125 -0.0881 0 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.1125 -0.0881 0   -0.1039 -0.0881 0.0431 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.1039 -0.0881 0.0431   -0.0795 -0.0881 0.0795 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.0795 -0.0881 0.0795   -0.0431 -0.0881 0.1039 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   -0.0431 -0.0881 0.1039   0 -0.0881 0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0 -0.0881 0.1125   0.0431 -0.0881 0.1039 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.0431 -0.0881 0.1039   0.0795 -0.0881 0.0795 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.0795 -0.0881 0.0795   0.1039 -0.0881 0.0431 LAYER mistlynxlrleg
+TRI ld_dark_gray 0 -0.0881 0   0.1039 -0.0881 0.0431   0.1125 -0.0881 0 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1588 0 -0.2568   -0.1875 0 -0.2625 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1345 0 -0.2405   -0.1588 0 -0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1182 0 -0.2162   -0.1345 0 -0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1125 0 -0.1875   -0.1182 0 -0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1182 0 -0.1588   -0.1125 0 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1345 0 -0.1345   -0.1182 0 -0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1588 0 -0.1182   -0.1345 0 -0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1875 0 -0.1125   -0.1588 0 -0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2162 0 -0.1182   -0.1875 0 -0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2405 0 -0.1345   -0.2162 0 -0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2568 0 -0.1588   -0.2405 0 -0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2625 0 -0.1875   -0.2568 0 -0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2568 0 -0.2162   -0.2625 0 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2405 0 -0.2405   -0.2568 0 -0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.2162 0 -0.2568   -0.2405 0 -0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 -0.1875   -0.1875 0 -0.2625   -0.2162 0 -0.2568 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1435 -0.0211 -0.3465   0 -0.0211 -0.375   0 -0.0211 -0.3563   0.1363 -0.0211 -0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0211 -0.375   -0.1435 -0.0211 -0.3465   -0.1363 -0.0211 -0.3291   0 -0.0211 -0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0 -0.0211 -0.3563   -0 0 -0.3563   0.1363 0 -0.3291   0.1363 -0.0211 -0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1363 -0.0211 -0.3291   -0.1363 0 -0.3291   -0 0 -0.3563   -0 -0.0211 -0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1363 0 -0.3291   -0.1292 0 -0.3118   0 0 -0.3375   0 0 -0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 0 -0.3563   0 0 -0.3375   0.1292 0 -0.3118   0.1363 0 -0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1292 0 -0.3118   -0.1256 0 -0.3031   0 0 -0.3281   0 0 -0.3375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 0 -0.3375   0 0 -0.3281   0.1256 0 -0.3031   0.1292 0 -0.3118 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1256 0 -0.3031   -0.1166 0 -0.2815   0 0 -0.3047   0 0 -0.3281 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 0 -0.3281   0 0 -0.3047   0.1166 0 -0.2815   0.1256 0 -0.3031 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0 -0.0211 -0.3047   0.1166 -0.0211 -0.2815   0.1166 0 -0.2815   -0 0 -0.3047 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1166 -0.0211 -0.2815   -0 -0.0211 -0.3047   -0 0 -0.3047   -0.1166 0 -0.2815 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 -0.0211 -0.3   -0.1875 0 -0.3   -0.1817 0 -0.2988   -0.1817 -0.0211 -0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1817 -0.0211 -0.2988   -0.1817 0 -0.2988   -0.1363 0 -0.3291   -0.1363 -0.0211 -0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 -0.0211 -0.1875   -0.3 0 -0.1875   -0.2928 0 -0.2239   -0.2928 -0.0211 -0.2239 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2988 -0.0211 -0.1817   -0.3291 -0.0211 -0.1363   -0.3291 0 -0.1363   -0.2988 0 -0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2652 -0.0211 -0.2652   -0.2652 0 -0.2652   -0.2239 0 -0.2928   -0.2238 -0.0211 -0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2928 -0.0211 -0.2239   -0.2928 0 -0.2239   -0.2652 0 -0.2652   -0.2652 -0.0211 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 0 -0.3   -0.1875 -0.0211 -0.3   -0.2238 -0.0211 -0.2928   -0.2239 0 -0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1444 0 -0.2914   -0.1231 0 -0.2772   -0.1166 0 -0.2815   -0.1363 0 -0.3291 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1363 0 -0.3291   -0.1817 0 -0.2988   -0.1444 0 -0.2914 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1817 -0.0211 -0.2988   -0.1363 -0.0211 -0.3291   -0.1435 -0.0211 -0.3465   -0.1875 -0.0211 -0.3 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1435 -0.0211 -0.3465   -0.2238 -0.0211 -0.2928   -0.1875 -0.0211 -0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2988 0 -0.1817   -0.3 0 -0.1875   -0.3 -0.0211 -0.1875   -0.2988 -0.0211 -0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2815 0 -0.1166   -0.2772 0 -0.1231   -0.2914 0 -0.1444   -0.3291 0 -0.1363 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.2988 0 -0.1817   -0.3291 0 -0.1363   -0.2914 0 -0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 -0.0211 -0.1875   -0.3465 -0.0211 -0.1435   -0.3291 -0.0211 -0.1363   -0.2988 -0.0211 -0.1817 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.2928 -0.0211 -0.2239   -0.3465 -0.0211 -0.1435   -0.3 -0.0211 -0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.267 0 -0.108   -0.2772 0 -0.1231   -0.2772 -0.0211 -0.1231   -0.267 -0.0308 -0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2772 0 -0.1231   -0.2815 0 -0.1166   -0.2815 -0.0211 -0.1166   -0.2772 -0.0211 -0.1231 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1166 0 -0.2815   -0.1231 0 -0.2772   -0.1231 -0.0211 -0.2772   -0.1166 -0.0211 -0.2815 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1231 -0.0211 -0.2772   -0.1231 0 -0.2772   -0.108 0 -0.267   -0.108 -0.0308 -0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0836 0 -0.2306   -0.0836 -0.0556 -0.2306   -0.108 -0.0308 -0.267   -0.108 0 -0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0836 -0.0556 -0.2306   -0.0836 0 -0.2306   -0.075 0 -0.1875   -0.075 -0.0731 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.0836 -0.0556 -0.2306   -0.075 -0.0731 -0.1875   -0.0793 -0.0694 -0.2092 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.075 0 -0.1875   -0.0836 0 -0.1444   -0.0836 -0.0786 -0.1444   -0.075 -0.0731 -0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0836 0 -0.1444   -0.108 0 -0.108   -0.108 -0.0814 -0.108   -0.0836 -0.0786 -0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.108 0 -0.108   -0.1444 0 -0.0836   -0.1444 -0.0786 -0.0836   -0.108 -0.0814 -0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1444 0 -0.0836   -0.1875 0 -0.075   -0.1875 -0.0731 -0.075   -0.1444 -0.0786 -0.0836 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 0 -0.075   -0.2306 0 -0.0836   -0.2306 -0.0556 -0.0836   -0.1875 -0.0731 -0.075 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 -0.0731 -0.075   -0.2306 -0.0556 -0.0836   -0.2092 -0.0694 -0.0793 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2306 0 -0.0836   -0.267 0 -0.108   -0.267 -0.0308 -0.108   -0.2306 -0.0556 -0.0836 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2568 0 -0.1588   0.2625 0 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2405 0 -0.1345   0.2568 0 -0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2162 0 -0.1182   0.2405 0 -0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1875 0 -0.1125   0.2162 0 -0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1588 0 -0.1182   0.1875 0 -0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1345 0 -0.1345   0.1588 0 -0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1182 0 -0.1588   0.1345 0 -0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1125 0 -0.1875   0.1182 0 -0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1182 0 -0.2162   0.1125 0 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1345 0 -0.2405   0.1182 0 -0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1588 0 -0.2568   0.1345 0 -0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.1875 0 -0.2625   0.1588 0 -0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2162 0 -0.2568   0.1875 0 -0.2625 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2405 0 -0.2405   0.2162 0 -0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2568 0 -0.2162   0.2405 0 -0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 -0.1875   0.2625 0 -0.1875   0.2568 0 -0.2162 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3465 -0.0211 0.1435   0.375 -0.0211 0   0.3563 -0.0211 0   0.3291 -0.0211 0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 -0.0211 0   0.3465 -0.0211 -0.1435   0.3291 -0.0211 -0.1363   0.3563 -0.0211 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3563 -0.0211 -0   0.3563 0 -0   0.3291 0 0.1363   0.3291 -0.0211 0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3291 -0.0211 -0.1363   0.3291 0 -0.1363   0.3563 0 -0   0.3563 -0.0211 -0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3291 0 -0.1363   0.3118 0 -0.1292   0.3375 0 0   0.3563 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3563 0 0   0.3375 0 0   0.3118 0 0.1292   0.3291 0 0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3118 0 -0.1292   0.3031 0 -0.1256   0.3281 0 0   0.3375 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3375 0 0   0.3281 0 0   0.3031 0 0.1256   0.3118 0 0.1292 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3031 0 -0.1256   0.2815 0 -0.1166   0.3047 0 0   0.3281 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3281 0 0   0.3047 0 0   0.2815 0 0.1166   0.3031 0 0.1256 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3047 -0.0211 -0   0.2815 -0.0211 0.1166   0.2815 0 0.1166   0.3047 0 -0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2815 -0.0211 -0.1166   0.3047 -0.0211 -0   0.3047 0 -0   0.2815 0 -0.1166 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 -0.0211 -0.1875   0.3 0 -0.1875   0.2988 0 -0.1817   0.2988 -0.0211 -0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2988 -0.0211 -0.1817   0.2988 0 -0.1817   0.3291 0 -0.1363   0.3291 -0.0211 -0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 -0.0211 -0.3   0.1875 0 -0.3   0.2239 0 -0.2928   0.2239 -0.0211 -0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1817 -0.0211 -0.2988   0.1363 -0.0211 -0.3291   0.1363 0 -0.3291   0.1817 0 -0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2652 -0.0211 -0.2652   0.2652 0 -0.2652   0.2928 0 -0.2239   0.2928 -0.0211 -0.2238 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2239 -0.0211 -0.2928   0.2239 0 -0.2928   0.2652 0 -0.2652   0.2652 -0.0211 -0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 0 -0.1875   0.3 -0.0211 -0.1875   0.2928 -0.0211 -0.2238   0.2928 0 -0.2239 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2914 0 -0.1444   0.2772 0 -0.1231   0.2815 0 -0.1166   0.3291 0 -0.1363 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.3291 0 -0.1363   0.2988 0 -0.1817   0.2914 0 -0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2988 -0.0211 -0.1817   0.3291 -0.0211 -0.1363   0.3465 -0.0211 -0.1435   0.3 -0.0211 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.3465 -0.0211 -0.1435   0.2928 -0.0211 -0.2238   0.3 -0.0211 -0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1817 0 -0.2988   0.1875 0 -0.3   0.1875 -0.0211 -0.3   0.1817 -0.0211 -0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1166 0 -0.2815   0.1231 0 -0.2772   0.1444 0 -0.2914   0.1363 0 -0.3291 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1817 0 -0.2988   0.1363 0 -0.3291   0.1444 0 -0.2914 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 -0.0211 -0.3   0.1435 -0.0211 -0.3465   0.1363 -0.0211 -0.3291   0.1817 -0.0211 -0.2988 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.2239 -0.0211 -0.2928   0.1435 -0.0211 -0.3465   0.1875 -0.0211 -0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.108 0 -0.267   0.1231 0 -0.2772   0.1231 -0.0211 -0.2772   0.108 -0.0308 -0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1231 0 -0.2772   0.1166 0 -0.2815   0.1166 -0.0211 -0.2815   0.1231 -0.0211 -0.2772 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2815 0 -0.1166   0.2772 0 -0.1231   0.2772 -0.0211 -0.1231   0.2815 -0.0211 -0.1166 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2772 -0.0211 -0.1231   0.2772 0 -0.1231   0.267 0 -0.108   0.267 -0.0308 -0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2306 0 -0.0836   0.2306 -0.0556 -0.0836   0.267 -0.0308 -0.108   0.267 0 -0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2306 -0.0556 -0.0836   0.2306 0 -0.0836   0.1875 0 -0.075   0.1875 -0.0731 -0.075 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.2306 -0.0556 -0.0836   0.1875 -0.0731 -0.075   0.2092 -0.0694 -0.0793 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 0 -0.075   0.1444 0 -0.0836   0.1444 -0.0786 -0.0836   0.1875 -0.0731 -0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1444 0 -0.0836   0.108 0 -0.108   0.108 -0.0814 -0.108   0.1444 -0.0786 -0.0836 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.108 0 -0.108   0.0836 0 -0.1444   0.0836 -0.0786 -0.1444   0.108 -0.0814 -0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0836 0 -0.1444   0.075 0 -0.1875   0.075 -0.0731 -0.1875   0.0836 -0.0786 -0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.075 0 -0.1875   0.0836 0 -0.2306   0.0836 -0.0556 -0.2306   0.075 -0.0731 -0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.075 -0.0731 -0.1875   0.0836 -0.0556 -0.2306   0.0793 -0.0694 -0.2092 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0836 0 -0.2306   0.108 0 -0.267   0.108 -0.0308 -0.267   0.0836 -0.0556 -0.2306 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1588 0 0.2568   0.1875 0 0.2625 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1345 0 0.2405   0.1588 0 0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1182 0 0.2162   0.1345 0 0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1125 0 0.1875   0.1182 0 0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1182 0 0.1588   0.1125 0 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1345 0 0.1345   0.1182 0 0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1588 0 0.1182   0.1345 0 0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1875 0 0.1125   0.1588 0 0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2162 0 0.1182   0.1875 0 0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2405 0 0.1345   0.2162 0 0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2568 0 0.1588   0.2405 0 0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2625 0 0.1875   0.2568 0 0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2568 0 0.2162   0.2625 0 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2405 0 0.2405   0.2568 0 0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.2162 0 0.2568   0.2405 0 0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 0 0.1875   0.1875 0 0.2625   0.2162 0 0.2568 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1435 -0.0211 0.3465   0 -0.0211 0.375   0 -0.0211 0.3563   -0.1363 -0.0211 0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0211 0.375   0.1435 -0.0211 0.3465   0.1363 -0.0211 0.3291   0 -0.0211 0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0211 0.3563   0 0 0.3563   -0.1363 0 0.3291   -0.1363 -0.0211 0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1363 -0.0211 0.3291   0.1363 0 0.3291   0 0 0.3563   0 -0.0211 0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1363 0 0.3291   0.1292 0 0.3118   -0 0 0.3375   -0 0 0.3563 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0 0 0.3563   -0 0 0.3375   -0.1292 0 0.3118   -0.1363 0 0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1292 0 0.3118   0.1256 0 0.3031   -0 0 0.3281   -0 0 0.3375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0 0 0.3375   -0 0 0.3281   -0.1256 0 0.3031   -0.1292 0 0.3118 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1256 0 0.3031   0.1166 0 0.2815   -0 0 0.3047   -0 0 0.3281 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0 0 0.3281   -0 0 0.3047   -0.1166 0 0.2815   -0.1256 0 0.3031 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0 -0.0211 0.3047   -0.1166 -0.0211 0.2815   -0.1166 0 0.2815   0 0 0.3047 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1166 -0.0211 0.2815   0 -0.0211 0.3047   0 0 0.3047   0.1166 0 0.2815 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 -0.0211 0.3   0.1875 0 0.3   0.1817 0 0.2988   0.1817 -0.0211 0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1817 -0.0211 0.2988   0.1817 0 0.2988   0.1363 0 0.3291   0.1363 -0.0211 0.3291 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 -0.0211 0.1875   0.3 0 0.1875   0.2928 0 0.2239   0.2928 -0.0211 0.2239 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2988 -0.0211 0.1817   0.3291 -0.0211 0.1363   0.3291 0 0.1363   0.2988 0 0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2652 -0.0211 0.2652   0.2652 0 0.2652   0.2239 0 0.2928   0.2238 -0.0211 0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2928 -0.0211 0.2239   0.2928 0 0.2239   0.2652 0 0.2652   0.2652 -0.0211 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 0 0.3   0.1875 -0.0211 0.3   0.2238 -0.0211 0.2928   0.2239 0 0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1444 0 0.2914   0.1231 0 0.2772   0.1166 0 0.2815   0.1363 0 0.3291 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1363 0 0.3291   0.1817 0 0.2988   0.1444 0 0.2914 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1817 -0.0211 0.2988   0.1363 -0.0211 0.3291   0.1435 -0.0211 0.3465   0.1875 -0.0211 0.3 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1435 -0.0211 0.3465   0.2238 -0.0211 0.2928   0.1875 -0.0211 0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2988 0 0.1817   0.3 0 0.1875   0.3 -0.0211 0.1875   0.2988 -0.0211 0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2815 0 0.1166   0.2772 0 0.1231   0.2914 0 0.1444   0.3291 0 0.1363 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.2988 0 0.1817   0.3291 0 0.1363   0.2914 0 0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 -0.0211 0.1875   0.3465 -0.0211 0.1435   0.3291 -0.0211 0.1363   0.2988 -0.0211 0.1817 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.2928 -0.0211 0.2239   0.3465 -0.0211 0.1435   0.3 -0.0211 0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.267 0 0.108   0.2772 0 0.1231   0.2772 -0.0211 0.1231   0.267 -0.0308 0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2772 0 0.1231   0.2815 0 0.1166   0.2815 -0.0211 0.1166   0.2772 -0.0211 0.1231 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1166 0 0.2815   0.1231 0 0.2772   0.1231 -0.0211 0.2772   0.1166 -0.0211 0.2815 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1231 -0.0211 0.2772   0.1231 0 0.2772   0.108 0 0.267   0.108 -0.0308 0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0836 0 0.2306   0.0836 -0.0556 0.2306   0.108 -0.0308 0.267   0.108 0 0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0836 -0.0556 0.2306   0.0836 0 0.2306   0.075 0 0.1875   0.075 -0.0731 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.0836 -0.0556 0.2306   0.075 -0.0731 0.1875   0.0793 -0.0694 0.2092 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.075 0 0.1875   0.0836 0 0.1444   0.0836 -0.0786 0.1444   0.075 -0.0731 0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.0836 0 0.1444   0.108 0 0.108   0.108 -0.0814 0.108   0.0836 -0.0786 0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.108 0 0.108   0.1444 0 0.0836   0.1444 -0.0786 0.0836   0.108 -0.0814 0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1444 0 0.0836   0.1875 0 0.075   0.1875 -0.0731 0.075   0.1444 -0.0786 0.0836 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.1875 0 0.075   0.2306 0 0.0836   0.2306 -0.0556 0.0836   0.1875 -0.0731 0.075 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.1875 -0.0731 0.075   0.2306 -0.0556 0.0836   0.2092 -0.0694 0.0793 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.2306 0 0.0836   0.267 0 0.108   0.267 -0.0308 0.108   0.2306 -0.0556 0.0836 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2568 0 0.1588   -0.2625 0 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2405 0 0.1345   -0.2568 0 0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2162 0 0.1182   -0.2405 0 0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1875 0 0.1125   -0.2162 0 0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1588 0 0.1182   -0.1875 0 0.1125 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1345 0 0.1345   -0.1588 0 0.1182 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1182 0 0.1588   -0.1345 0 0.1345 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1125 0 0.1875   -0.1182 0 0.1588 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1182 0 0.2162   -0.1125 0 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1345 0 0.2405   -0.1182 0 0.2162 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1588 0 0.2568   -0.1345 0 0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.1875 0 0.2625   -0.1588 0 0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2162 0 0.2568   -0.1875 0 0.2625 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2405 0 0.2405   -0.2162 0 0.2568 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2568 0 0.2162   -0.2405 0 0.2405 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1875 0 0.1875   -0.2625 0 0.1875   -0.2568 0 0.2162 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3465 -0.0211 -0.1435   -0.375 -0.0211 0   -0.3563 -0.0211 0   -0.3291 -0.0211 -0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 -0.0211 0   -0.3465 -0.0211 0.1435   -0.3291 -0.0211 0.1363   -0.3563 -0.0211 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3563 -0.0211 0   -0.3563 0 0   -0.3291 0 -0.1363   -0.3291 -0.0211 -0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3291 -0.0211 0.1363   -0.3291 0 0.1363   -0.3563 0 0   -0.3563 -0.0211 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3291 0 0.1363   -0.3118 0 0.1292   -0.3375 0 -0   -0.3563 0 -0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3563 0 -0   -0.3375 0 -0   -0.3118 0 -0.1292   -0.3291 0 -0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3118 0 0.1292   -0.3031 0 0.1256   -0.3281 0 -0   -0.3375 0 -0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3375 0 -0   -0.3281 0 -0   -0.3031 0 -0.1256   -0.3118 0 -0.1292 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3031 0 0.1256   -0.2815 0 0.1166   -0.3047 0 -0   -0.3281 0 -0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3281 0 -0   -0.3047 0 -0   -0.2815 0 -0.1166   -0.3031 0 -0.1256 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3047 -0.0211 0   -0.2815 -0.0211 -0.1166   -0.2815 0 -0.1166   -0.3047 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2815 -0.0211 0.1166   -0.3047 -0.0211 0   -0.3047 0 0   -0.2815 0 0.1166 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 -0.0211 0.1875   -0.3 0 0.1875   -0.2988 0 0.1817   -0.2988 -0.0211 0.1817 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2988 -0.0211 0.1817   -0.2988 0 0.1817   -0.3291 0 0.1363   -0.3291 -0.0211 0.1363 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 -0.0211 0.3   -0.1875 0 0.3   -0.2239 0 0.2928   -0.2239 -0.0211 0.2928 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1817 -0.0211 0.2988   -0.1363 -0.0211 0.3291   -0.1363 0 0.3291   -0.1817 0 0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2652 -0.0211 0.2652   -0.2652 0 0.2652   -0.2928 0 0.2239   -0.2928 -0.0211 0.2238 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2239 -0.0211 0.2928   -0.2239 0 0.2928   -0.2652 0 0.2652   -0.2652 -0.0211 0.2652 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0 0.1875   -0.3 -0.0211 0.1875   -0.2928 -0.0211 0.2238   -0.2928 0 0.2239 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2914 0 0.1444   -0.2772 0 0.1231   -0.2815 0 0.1166   -0.3291 0 0.1363 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.3291 0 0.1363   -0.2988 0 0.1817   -0.2914 0 0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2988 -0.0211 0.1817   -0.3291 -0.0211 0.1363   -0.3465 -0.0211 0.1435   -0.3 -0.0211 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.3465 -0.0211 0.1435   -0.2928 -0.0211 0.2238   -0.3 -0.0211 0.1875 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1817 0 0.2988   -0.1875 0 0.3   -0.1875 -0.0211 0.3   -0.1817 -0.0211 0.2988 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1166 0 0.2815   -0.1231 0 0.2772   -0.1444 0 0.2914   -0.1363 0 0.3291 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.1817 0 0.2988   -0.1363 0 0.3291   -0.1444 0 0.2914 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 -0.0211 0.3   -0.1435 -0.0211 0.3465   -0.1363 -0.0211 0.3291   -0.1817 -0.0211 0.2988 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.2239 -0.0211 0.2928   -0.1435 -0.0211 0.3465   -0.1875 -0.0211 0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.108 0 0.267   -0.1231 0 0.2772   -0.1231 -0.0211 0.2772   -0.108 -0.0308 0.267 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1231 0 0.2772   -0.1166 0 0.2815   -0.1166 -0.0211 0.2815   -0.1231 -0.0211 0.2772 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2815 0 0.1166   -0.2772 0 0.1231   -0.2772 -0.0211 0.1231   -0.2815 -0.0211 0.1166 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2772 -0.0211 0.1231   -0.2772 0 0.1231   -0.267 0 0.108   -0.267 -0.0308 0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2306 0 0.0836   -0.2306 -0.0556 0.0836   -0.267 -0.0308 0.108   -0.267 0 0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.2306 -0.0556 0.0836   -0.2306 0 0.0836   -0.1875 0 0.075   -0.1875 -0.0731 0.075 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.2306 -0.0556 0.0836   -0.1875 -0.0731 0.075   -0.2092 -0.0694 0.0793 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1875 0 0.075   -0.1444 0 0.0836   -0.1444 -0.0786 0.0836   -0.1875 -0.0731 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.1444 0 0.0836   -0.108 0 0.108   -0.108 -0.0814 0.108   -0.1444 -0.0786 0.0836 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.108 0 0.108   -0.0836 0 0.1444   -0.0836 -0.0786 0.1444   -0.108 -0.0814 0.108 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0836 0 0.1444   -0.075 0 0.1875   -0.075 -0.0731 0.1875   -0.0836 -0.0786 0.1444 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.075 0 0.1875   -0.0836 0 0.2306   -0.0836 -0.0556 0.2306   -0.075 -0.0731 0.1875 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.075 -0.0731 0.1875   -0.0836 -0.0556 0.2306   -0.0793 -0.0694 0.2092 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.0836 0 0.2306   -0.108 0 0.267   -0.108 -0.0308 0.267   -0.0836 -0.0556 0.2306 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0 0.4125   -0.3 0 0.3375   -0.15 0 0.3375   -0.15 0 0.4125 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0 0.3375   -0.3 0.075 0.3375   -0.15 0.075 0.3375   -0.15 0 0.3375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.15 0 0.4125   -0.15 0.075 0.4125   -0.3 0.075 0.4125   -0.3 0 0.4125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 0 0.3375   0.3 0 0.4125   0.15 0 0.4125   0.15 0 0.3375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 0 0.4125   0.3 0.075 0.4125   0.15 0.075 0.4125   0.15 0 0.4125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.15 0 0.3375   0.15 0.075 0.3375   0.3 0.075 0.3375   0.3 0 0.3375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0.075 0.675   -0.3 0 0.675   -0.3 0 0.075   -0.3 0.075 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 0.075 0.675   0.3 0 0.675   -0.3 0 0.675   -0.3 0.075 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.3 0.075 0.075   0.3 0 0.075   0.3 0 0.675   0.3 0.075 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0.075 0.075   -0.3 0 0.075   0.3 0 0.075   0.3 0.075 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.3 0.075 0.675   -0.3 0.075 0.075   0.3 0.075 0.075   0.3 0.075 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0 0   -0.3 0 0.075   -0.3 0 0.675   -0.375 0 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0 0.75   -0.3 0 0.675   0.3 0 0.675   0.375 0 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0 0.75   0.3 0 0.675   0.3 0 0.075   0.375 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0 0   0.3 0 0.075   -0.3 0 0.075   -0.375 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0 0   -0.75 0.375 0   -0.75 0.45 0   -0.375 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0 0   0.375 0.45 0   0.75 0.45 0   0.75 0.375 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0 0.75   -0.375 0.45 0.75   -0.75 0.45 0.75   -0.75 0.375 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0 0.75   0.75 0.375 0.75   0.75 0.45 0.75   0.375 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.7125 0.4125 0.0375   -0.4125 0.1125 0.0375   -0.4125 0.45 0.0375   -0.7125 0.45 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.7125 0.4125 0.0375   0.7125 0.45 0.0375   0.4125 0.45 0.0375   0.4125 0.1125 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.7125 0.4125 0.7125   -0.7125 0.45 0.7125   -0.4125 0.45 0.7125   -0.4125 0.1125 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.7125 0.4125 0.7125   0.4125 0.1125 0.7125   0.4125 0.45 0.7125   0.7125 0.45 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.15 0.75   0.375 0.15 0.75   0.375 0.15 0   -0.375 0.15 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.15 0   0.375 0 0   -0.375 0 0   -0.375 0.15 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.15 0.75   -0.375 0 0.75   0.375 0 0.75   0.375 0.15 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.15 0.75   -0.375 0.15 0   -0.375 0.45 0   -0.375 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.15 0.75   0.375 0.45 0.75   0.375 0.45 0   0.375 0.15 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.375 0   -0.375 0 0   -0.375 0 0.75   -0.75 0.375 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.375 0   -0.75 0.375 0.75   -0.75 0.45 0.75   -0.75 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.375 0   0.75 0.375 0.75   0.375 0 0.75   0.375 0 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.375 0   0.75 0.45 0   0.75 0.45 0.75   0.75 0.375 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.7125 0.4125 0.0375   -0.7125 0.4125 0.7125   -0.4125 0.1125 0.7125   -0.4125 0.1125 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.7125 0.4125 0.0375   -0.7125 0.45 0.0375   -0.7125 0.45 0.7125   -0.7125 0.4125 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.7125 0.4125 0.0375   0.4125 0.1125 0.0375   0.4125 0.1125 0.7125   0.7125 0.4125 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.7125 0.4125 0.0375   0.7125 0.4125 0.7125   0.7125 0.45 0.7125   0.7125 0.45 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.4125 0.45 0.7125   -0.4125 0.45 0.0375   -0.4125 0.1125 0.0375   -0.4125 0.1125 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4125 0.45 0.7125   0.4125 0.1125 0.7125   0.4125 0.1125 0.0375   0.4125 0.45 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.45 0   -0.75 0.45 0.75   -0.7125 0.45 0.7125   -0.7125 0.45 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.45 0.75   -0.375 0.45 0.75   -0.4125 0.45 0.7125   -0.7125 0.45 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0.75   -0.375 0.45 0   -0.4125 0.45 0.0375   -0.4125 0.45 0.7125 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0   -0.75 0.45 0   -0.7125 0.45 0.0375   -0.4125 0.45 0.0375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.45 0   0.7125 0.45 0.0375   0.7125 0.45 0.7125   0.75 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.45 0.75   0.7125 0.45 0.7125   0.4125 0.45 0.7125   0.375 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.45 0.75   0.4125 0.45 0.7125   0.4125 0.45 0.0375   0.375 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.45 0   0.4125 0.45 0.0375   0.7125 0.45 0.0375   0.75 0.45 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.375   0.375 0.75 0   -0.375 0.75 0   -0.375 0.75 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.75 0.375   -0.375 0.75 0   -0.375 0.3 0   -0.375 0.3 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0   0.375 0.75 0.375   0.375 0.3 0.375   0.375 0.3 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0   -0.375 0.3 0   -0.1125 0.45 0   0.1125 0.45 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   0.1125 0.45 0.375   -0.1125 0.45 0.375   -0.375 0.3 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0   0.1125 0.675 0   -0.1125 0.675 0   -0.375 0.75 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.375   -0.375 0.75 0.375   -0.1125 0.675 0.375   0.1125 0.675 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0   0.1125 0.45 0   0.1125 0.675 0   0.375 0.75 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   0.375 0.75 0.375   0.1125 0.675 0.375   0.1125 0.45 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0   -0.375 0.75 0   -0.1125 0.675 0   -0.1125 0.45 0 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0.375   -0.1125 0.45 0.375   -0.1125 0.675 0.375   -0.375 0.75 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0.375   0 0.675 0.375   0.0431 0.6664 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0.375   0.0431 0.6664 0.375   0.0795 0.642 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0.375   0.0795 0.642 0.375   0.1039 0.6056 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0.375   -0.0431 0.6664 0.375   0 0.675 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0.375   -0.0795 0.642 0.375   -0.0431 0.6664 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0.375   -0.1039 0.6056 0.375   -0.0795 0.642 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0.375   0.0431 0.4586 0.375   0 0.45 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0.375   0.0795 0.483 0.375   0.0431 0.4586 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0.375   0.1039 0.5194 0.375   0.0795 0.483 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0.375   0 0.45 0.375   -0.0431 0.4586 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0.375   -0.0431 0.4586 0.375   -0.0795 0.483 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0.375   -0.0795 0.483 0.375   -0.1039 0.5194 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0   0.0431 0.6664 0   0 0.675 0 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0   0.0795 0.642 0   0.0431 0.6664 0 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0   0.1039 0.6056 0   0.0795 0.642 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0   0 0.675 0   -0.0431 0.6664 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0   -0.0431 0.6664 0   -0.0795 0.642 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.675 0   -0.0795 0.642 0   -0.1039 0.6056 0 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0   0 0.45 0   0.0431 0.4586 0 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0   0.0431 0.4586 0   0.0795 0.483 0 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.45 0   0.0795 0.483 0   0.1039 0.5194 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0   -0.0431 0.4586 0   0 0.45 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0   -0.0795 0.483 0   -0.0431 0.4586 0 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.45 0   -0.1039 0.5194 0   -0.0795 0.483 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0   0.3 0.3 0.075   -0.3 0.3 0.075   -0.375 0.3 0 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   -0.375 0.3 0.375   -0.3 0.3 0.3   0.3 0.3 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0   0.375 0.3 0.375   0.3 0.3 0.3   0.3 0.3 0.075 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0   -0.3 0.3 0.075   -0.3 0.3 0.3   -0.375 0.3 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.3 0.3   -0.3 0.3 0.075   -0.3 0.675 0.075   -0.3 0.675 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.675 0.075   0.3 0.3 0.075   0.3 0.3 0.3   0.3 0.675 0.3 LAYER mistlynxlrleg
+TRI ld_white 0.0431 0.6664 0   0.0796 0.6421 0   0.1039 0.6056 0 LAYER mistlynxlrleg
+TRI ld_white 0.1039 0.5194 0   0.0796 0.4829 0   0.0431 0.4586 0 LAYER mistlynxlrleg
+TRI ld_white -0.0431 0.4586 0   -0.0796 0.4829 0   -0.1039 0.5194 0 LAYER mistlynxlrleg
+TRI ld_white -0.1039 0.6056 0   -0.0796 0.6421 0   -0.0431 0.6664 0 LAYER mistlynxlrleg
+TRI ld_white 0.0431 0.6664 0   0.1039 0.6056 0   0.0469 0.6094 0 LAYER mistlynxlrleg
+QUAD ld_white 0.0469 0.6094 0   0.0375 0.6375 0   0.0375 0.6675 0   0.0431 0.6664 0 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.6 0   0.0469 0.6094 0   0.1039 0.6056 0   0.105 0.6 0 LAYER mistlynxlrleg
+TRI ld_white 0.0469 0.5156 0   0.1039 0.5194 0   0.0431 0.4586 0 LAYER mistlynxlrleg
+QUAD ld_white 0.0469 0.5156 0   0.075 0.525 0   0.105 0.525 0   0.1039 0.5194 0 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.4575 0   0.0375 0.4875 0   0.0469 0.5156 0   0.0431 0.4586 0 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.4875 0   -0.0375 0.4575 0   -0.0431 0.4586 0   -0.0469 0.5156 0 LAYER mistlynxlrleg
+TRI ld_white -0.0431 0.4586 0   -0.1039 0.5194 0   -0.0469 0.5156 0 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 0.5194 0   -0.105 0.525 0   -0.075 0.525 0   -0.0469 0.5156 0 LAYER mistlynxlrleg
+TRI ld_white -0.1039 0.6056 0   -0.0431 0.6664 0   -0.0469 0.6094 0 LAYER mistlynxlrleg
+QUAD ld_white -0.105 0.6 0   -0.1039 0.6056 0   -0.0469 0.6094 0   -0.075 0.6 0 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.6375 0   -0.0469 0.6094 0   -0.0431 0.6664 0   -0.0375 0.6675 0 LAYER mistlynxlrleg
+TRI ld_white -0.0431 0.6664 0.375   -0.0796 0.6421 0.375   -0.1039 0.6056 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1039 0.5194 0.375   -0.0796 0.4829 0.375   -0.0431 0.4586 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.0431 0.4586 0.375   0.0796 0.4829 0.375   0.1039 0.5194 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1039 0.6056 0.375   0.0796 0.6421 0.375   0.0431 0.6664 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.0431 0.6664 0.375   -0.1039 0.6056 0.375   -0.0469 0.6094 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0469 0.6094 0.375   -0.0375 0.6375 0.375   -0.0375 0.6675 0.375   -0.0431 0.6664 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.075 0.6 0.375   -0.0469 0.6094 0.375   -0.1039 0.6056 0.375   -0.105 0.6 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.0469 0.5156 0.375   -0.1039 0.5194 0.375   -0.0431 0.4586 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0469 0.5156 0.375   -0.075 0.525 0.375   -0.105 0.525 0.375   -0.1039 0.5194 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.4575 0.375   -0.0375 0.4875 0.375   -0.0469 0.5156 0.375   -0.0431 0.4586 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.4875 0.375   0.0375 0.4575 0.375   0.0431 0.4586 0.375   0.0469 0.5156 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.0431 0.4586 0.375   0.1039 0.5194 0.375   0.0469 0.5156 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 0.5194 0.375   0.105 0.525 0.375   0.075 0.525 0.375   0.0469 0.5156 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1039 0.6056 0.375   0.0431 0.6664 0.375   0.0469 0.6094 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.105 0.6 0.375   0.1039 0.6056 0.375   0.0469 0.6094 0.375   0.075 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.6375 0.375   0.0469 0.6094 0.375   0.0431 0.6664 0.375   0.0375 0.6675 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.6675 0.375   0 0.675 0.375   0 0.675 0   0.0375 0.6675 0 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.4575 0.375   0.0375 0.4575 0   0 0.45 0   0 0.45 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.4575 0.375   0 0.45 0.375   0 0.45 0   -0.0375 0.4575 0 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.6675 0.375   -0.0375 0.6675 0   0 0.675 0   0 0.675 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.6375 0.375   0.0375 0.6675 0.375   0.0375 0.6675 0   0.0375 0.6375 0 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.6375 0.375   0.0375 0.6375 0   0.0469 0.6094 0   0.0469 0.6094 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0469 0.6094 0.375   0.0469 0.6094 0   0.075 0.6 0   0.075 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.6 0.375   0.075 0.6 0   0.105 0.6 0   0.105 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.525 0.375   0.105 0.525 0.375   0.105 0.525 0   0.075 0.525 0 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.525 0.375   0.075 0.525 0   0.0469 0.5156 0   0.0469 0.5156 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0469 0.5156 0.375   0.0469 0.5156 0   0.0375 0.4875 0   0.0375 0.4875 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.0375 0.4875 0.375   0.0375 0.4875 0   0.0375 0.4575 0   0.0375 0.4575 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.4575 0.375   -0.0375 0.4575 0   -0.0375 0.4875 0   -0.0375 0.4875 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.4875 0.375   -0.0375 0.4875 0   -0.0469 0.5156 0   -0.0469 0.5156 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0469 0.5156 0.375   -0.0469 0.5156 0   -0.075 0.525 0   -0.075 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.075 0.525 0.375   -0.075 0.525 0   -0.105 0.525 0   -0.105 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.105 0.6 0.375   -0.105 0.6 0   -0.075 0.6 0   -0.075 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.075 0.6 0.375   -0.075 0.6 0   -0.0469 0.6094 0   -0.0469 0.6094 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0469 0.6094 0.375   -0.0469 0.6094 0   -0.0375 0.6375 0   -0.0375 0.6375 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.0375 0.6375 0.375   -0.0375 0.6375 0   -0.0375 0.6675 0   -0.0375 0.6675 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.105 0.6 0.375   0.105 0.6 0   0.1125 0.6 0   0.1125 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.6 0.375   -0.1125 0.6 0   -0.105 0.6 0   -0.105 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.105 0.525 0.375   -0.105 0.525 0   -0.1125 0.525 0   -0.1125 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0.375   0.1125 0.525 0   0.105 0.525 0   0.105 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0.375   0.1125 0.6 0.375   0.1125 0.6 0.3   0.1125 0.525 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0   0.1125 0.525 0.075   0.1125 0.6 0.075   0.1125 0.6 0 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.525 0.375   -0.1125 0.525 0.3   -0.1125 0.6 0.3   -0.1125 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.6 0.075   -0.1125 0.525 0.075   -0.1125 0.525 0   -0.1125 0.6 0 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 0.5194 0.375   0.1125 0.45 0.375   0.1125 0.525 0.375   0.105 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 0.6056 0.375   0.105 0.6 0.375   0.1125 0.6 0.375   0.1125 0.675 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.105 0.6 0.375   -0.1039 0.6056 0.375   -0.1125 0.675 0.375   -0.1125 0.6 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.45 0.375   -0.1039 0.5194 0.375   -0.105 0.525 0.375   -0.1125 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.105 0.6 0   0.1039 0.6056 0   0.1125 0.675 0   0.1125 0.6 0 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.675 0   -0.1039 0.6056 0   -0.105 0.6 0   -0.1125 0.6 0 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.45 0   -0.1125 0.525 0   -0.105 0.525 0   -0.1039 0.5194 0 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.45 0   0.1039 0.5194 0   0.105 0.525 0   0.1125 0.525 0 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.675 0.075   -0.1125 0.6 0.075   -0.1125 0.6 0.3   -0.1125 0.675 0.3 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.675 0.3   -0.3 0.675 0.075   -0.1125 0.675 0.075   -0.1125 0.675 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.675 0.075   0.1125 0.675 0.3   0.1125 0.6 0.3   0.1125 0.6 0.075 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.675 0.3   0.1125 0.675 0.3   0.1125 0.675 0.075   0.3 0.675 0.075 LAYER mistlynxlrleg
+QUAD ld_white -0.0574 0.4239 0.3   -0.0574 0.4239 0.075   0 0.4125 0.075   0 0.4125 0.3 LAYER mistlynxlrleg
+QUAD ld_white -0.1061 0.4564 0.3   -0.1061 0.4564 0.075   -0.0574 0.4239 0.075   -0.0574 0.4239 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.0574 0.4239 0.3   0 0.4125 0.3   0 0.4125 0.075   0.0574 0.4239 0.075 LAYER mistlynxlrleg
+QUAD ld_white 0.1061 0.4564 0.3   0.0574 0.4239 0.3   0.0574 0.4239 0.075   0.1061 0.4564 0.075 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.4661 0.2728   0.1061 0.4564 0.3   0.1061 0.4564 0.075   0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0.075   0.1125 0.525 0.3   0.1125 0.4661 0.2728   0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white -0.1061 0.4564 0.075   -0.1061 0.4564 0.3   -0.1125 0.4661 0.2728   -0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.4661 0.2728   -0.1125 0.525 0.3   -0.1125 0.525 0.075   -0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0.3   0.1125 0.6 0.3   0.3 0.675 0.3   0.3 0.3 0.3 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.525 0.3   0.3 0.3 0.3   0.1125 0.3 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.675 0.075   0.1125 0.6 0.075   0.1125 0.525 0.075   0.3 0.3 0.075 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.3 0.075   0.3 0.3 0.075   0.1125 0.525 0.075 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.675 0.3   -0.1125 0.6 0.3   -0.1125 0.525 0.3   -0.3 0.3 0.3 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.3 0.3   -0.3 0.3 0.3   -0.1125 0.525 0.3 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.525 0.075   -0.1125 0.6 0.075   -0.3 0.675 0.075   -0.3 0.3 0.075 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.525 0.075   -0.3 0.3 0.075   -0.1125 0.3 0.075 LAYER mistlynxlrleg
+TRI ld_white -0.3 0.675 0.3   -0.1125 0.675 0.3   -0.1125 0.6 0.3 LAYER mistlynxlrleg
+TRI ld_white -0.1125 0.6 0.075   -0.1125 0.675 0.075   -0.3 0.675 0.075 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0.075   0.1125 0.6 0.075   0.3 0.675 0.075 LAYER mistlynxlrleg
+TRI ld_white 0.1125 0.675 0.3   0.3 0.675 0.3   0.1125 0.6 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.0656 0.4294 0.075   -0.0656 0.4294 0.075   -0.0656 0.3 0.075   0.0656 0.3 0.075 LAYER mistlynxlrleg
+QUAD ld_white -0.0656 0.4294 0.3   0.0656 0.4294 0.3   0.0656 0.3 0.3   -0.0656 0.3 0.3 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.3 0.3   0.0656 0.3 0.3   0.0656 0.3 0.2531   0.1125 0.3 0.2728 LAYER mistlynxlrleg
+TRI ld_white 0.0656 0.3 0.2531   0.0928 0.3 0.2531   0.1125 0.3 0.2728 LAYER mistlynxlrleg
+QUAD ld_white 0.0928 0.3 0.2531   0.0928 0.4476 0.2531   0.1125 0.4661 0.2728   0.1125 0.3 0.2728 LAYER mistlynxlrleg
+QUAD ld_white 0.0656 0.3 0.2531   0.0656 0.4294 0.2531   0.0928 0.4476 0.2531   0.0928 0.3 0.2531 LAYER mistlynxlrleg
+QUAD ld_white 0.0656 0.3 0.3   0.0656 0.4294 0.3   0.0656 0.4294 0.2531   0.0656 0.3 0.2531 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.525 0.3   0.1125 0.3 0.3   0.1125 0.3 0.2728   0.1125 0.4661 0.2728 LAYER mistlynxlrleg
+QUAD ld_white -0.0656 0.3 0.2531   -0.0656 0.3 0.3   -0.1125 0.3 0.3   -0.1125 0.3 0.2728 LAYER mistlynxlrleg
+TRI ld_white -0.0928 0.3 0.2531   -0.0656 0.3 0.2531   -0.1125 0.3 0.2728 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.4661 0.2728   -0.0928 0.4476 0.2531   -0.0928 0.3 0.2531   -0.1125 0.3 0.2728 LAYER mistlynxlrleg
+QUAD ld_white -0.0928 0.4476 0.2531   -0.0656 0.4294 0.2531   -0.0656 0.3 0.2531   -0.0928 0.3 0.2531 LAYER mistlynxlrleg
+QUAD ld_white -0.0656 0.3 0.3   -0.0656 0.3 0.2531   -0.0656 0.4294 0.2531   -0.0656 0.4294 0.3 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.3 0.2728   -0.1125 0.3 0.3   -0.1125 0.525 0.3   -0.1125 0.4661 0.2728 LAYER mistlynxlrleg
+QUAD ld_white 0.0656 0.3 0.1219   0.0656 0.3 0.075   0.1125 0.3 0.075   0.1125 0.3 0.1022 LAYER mistlynxlrleg
+TRI ld_white 0.0928 0.3 0.1219   0.0656 0.3 0.1219   0.1125 0.3 0.1022 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.4661 0.1022   0.0928 0.4476 0.1219   0.0928 0.3 0.1219   0.1125 0.3 0.1022 LAYER mistlynxlrleg
+QUAD ld_white 0.0928 0.4476 0.1219   0.0656 0.4294 0.1219   0.0656 0.3 0.1219   0.0928 0.3 0.1219 LAYER mistlynxlrleg
+QUAD ld_white 0.0656 0.3 0.075   0.0656 0.3 0.1219   0.0656 0.4294 0.1219   0.0656 0.4294 0.075 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.3 0.1022   0.1125 0.3 0.075   0.1125 0.525 0.075   0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.3 0.075   -0.0656 0.3 0.075   -0.0656 0.3 0.1219   -0.1125 0.3 0.1022 LAYER mistlynxlrleg
+TRI ld_white -0.0656 0.3 0.1219   -0.0928 0.3 0.1219   -0.1125 0.3 0.1022 LAYER mistlynxlrleg
+QUAD ld_white -0.0928 0.3 0.1219   -0.0928 0.4476 0.1219   -0.1125 0.4661 0.1022   -0.1125 0.3 0.1022 LAYER mistlynxlrleg
+QUAD ld_white -0.0656 0.3 0.1219   -0.0656 0.4294 0.1219   -0.0928 0.4476 0.1219   -0.0928 0.3 0.1219 LAYER mistlynxlrleg
+QUAD ld_white -0.0656 0.3 0.075   -0.0656 0.4294 0.075   -0.0656 0.4294 0.1219   -0.0656 0.3 0.1219 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.525 0.075   -0.1125 0.3 0.075   -0.1125 0.3 0.1022   -0.1125 0.4661 0.1022 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.4125 0.5625   0.0693 0.4125 0.5338   0.0693 0.4319 0.5338   0.075 0.4357 0.5625 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.4239 0.516   0.0693 0.4319 0.5338   0.0693 0.4125 0.5338 LAYER mistlynxlrleg
+QUAD ld_white 0.0693 0.4125 0.5338   0.053 0.4125 0.5095   0.053 0.423 0.5095   0.0574 0.4239 0.516 LAYER mistlynxlrleg
+QUAD ld_white 0.053 0.4125 0.5095   0.0287 0.4125 0.4932   0.0287 0.4182 0.4932   0.053 0.423 0.5095 LAYER mistlynxlrleg
+TRI ld_white 0.0287 0.4125 0.4932   0 0.4125 0.4875   0.0287 0.4182 0.4932 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.4875   -0.0287 0.4125 0.4932   -0.0287 0.4182 0.4932 LAYER mistlynxlrleg
+QUAD ld_white -0.0287 0.4125 0.4932   -0.053 0.4125 0.5095   -0.053 0.423 0.5095   -0.0287 0.4182 0.4932 LAYER mistlynxlrleg
+QUAD ld_white -0.0693 0.4125 0.5338   -0.0574 0.4239 0.516   -0.053 0.423 0.5095   -0.053 0.4125 0.5095 LAYER mistlynxlrleg
+TRI ld_white -0.0693 0.4319 0.5338   -0.0574 0.4239 0.516   -0.0693 0.4125 0.5338 LAYER mistlynxlrleg
+QUAD ld_white -0.0693 0.4125 0.5338   -0.075 0.4125 0.5625   -0.075 0.4357 0.5625   -0.0693 0.4319 0.5338 LAYER mistlynxlrleg
+QUAD ld_white -0.075 0.4125 0.5625   -0.0693 0.4125 0.5912   -0.0693 0.4319 0.5912   -0.075 0.4357 0.5625 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.4239 0.609   -0.0693 0.4319 0.5912   -0.0693 0.4125 0.5912 LAYER mistlynxlrleg
+QUAD ld_white -0.0693 0.4125 0.5912   -0.053 0.4125 0.6155   -0.053 0.423 0.6155   -0.0574 0.4239 0.609 LAYER mistlynxlrleg
+QUAD ld_white -0.053 0.4125 0.6155   -0.0287 0.4125 0.6318   -0.0287 0.4182 0.6318   -0.053 0.423 0.6155 LAYER mistlynxlrleg
+TRI ld_white -0.0287 0.4125 0.6318   0 0.4125 0.6375   -0.0287 0.4182 0.6318 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.6375   0.0287 0.4125 0.6318   0.0287 0.4182 0.6318 LAYER mistlynxlrleg
+QUAD ld_white 0.0287 0.4125 0.6318   0.053 0.4125 0.6155   0.053 0.423 0.6155   0.0287 0.4182 0.6318 LAYER mistlynxlrleg
+QUAD ld_white 0.0693 0.4125 0.5912   0.0574 0.4239 0.609   0.053 0.423 0.6155   0.053 0.4125 0.6155 LAYER mistlynxlrleg
+TRI ld_white 0.0693 0.4319 0.5912   0.0574 0.4239 0.609   0.0693 0.4125 0.5912 LAYER mistlynxlrleg
+QUAD ld_white 0.0693 0.4125 0.5912   0.075 0.4125 0.5625   0.075 0.4357 0.5625   0.0693 0.4319 0.5912 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.675 0.675   0.15 0.675 0.675   0.15 0.675 0.45   0.3 0.675 0.45 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.675 0.675   0.3 0.675 0.45   0.3 0.3 0.45   0.3 0.3 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.675 0.45   -0.15 0.675 0.45   -0.15 0.675 0.675   -0.3 0.675 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.675 0.45   -0.3 0.675 0.675   -0.3 0.3 0.675   -0.3 0.3 0.45 LAYER mistlynxlrleg
+QUAD ld_white 0.1386 0.5051 0.675   0.1386 0.5051 0.45   0.15 0.5625 0.45   0.15 0.5625 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.1061 0.4564 0.675   0.1061 0.4564 0.45   0.1386 0.5051 0.45   0.1386 0.5051 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.0574 0.4239 0.675   0.0574 0.4239 0.45   0.1061 0.4564 0.45   0.1061 0.4564 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0 0.4125 0.675   0 0.4125 0.45   0.0574 0.4239 0.45   0.0574 0.4239 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.0574 0.4239 0.675   -0.0574 0.4239 0.45   0 0.4125 0.45   0 0.4125 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.1061 0.4564 0.675   -0.1061 0.4564 0.45   -0.0574 0.4239 0.45   -0.0574 0.4239 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.1386 0.5051 0.675   -0.1386 0.5051 0.45   -0.1061 0.4564 0.45   -0.1061 0.4564 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.15 0.5625 0.675   -0.15 0.5625 0.45   -0.1386 0.5051 0.45   -0.1386 0.5051 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.15 0.5625 0.675   0.15 0.5625 0.45   0.15 0.675 0.45   0.15 0.675 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.15 0.5625 0.45   -0.15 0.5625 0.675   -0.15 0.675 0.675   -0.15 0.675 0.45 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.5051 0.45   0.15 0.4125 0.45   0.15 0.5625 0.45 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.4564 0.45   0.15 0.4125 0.45   0.1386 0.5051 0.45 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.4239 0.45   0.15 0.4125 0.45   0.1061 0.4564 0.45 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.45   0.15 0.4125 0.45   0.0574 0.4239 0.45 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.4239 0.45   -0.15 0.4125 0.45   0 0.4125 0.45 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.4564 0.45   -0.15 0.4125 0.45   -0.0574 0.4239 0.45 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.5051 0.45   -0.15 0.4125 0.45   -0.1061 0.4564 0.45 LAYER mistlynxlrleg
+TRI ld_white -0.15 0.5625 0.45   -0.15 0.4125 0.45   -0.1386 0.5051 0.45 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.5051 0.675   0.15 0.5625 0.675   0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.4564 0.675   0.1386 0.5051 0.675   0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.4239 0.675   0.1061 0.4564 0.675   0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.675   0.0574 0.4239 0.675   0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.4239 0.675   0 0.4125 0.675   -0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.4564 0.675   -0.0574 0.4239 0.675   -0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.5051 0.675   -0.1061 0.4564 0.675   -0.15 0.4125 0.675 LAYER mistlynxlrleg
+TRI ld_white -0.15 0.5625 0.675   -0.1386 0.5051 0.675   -0.15 0.4125 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.45   0.3 0.675 0.45   0.15 0.675 0.45   0.15 0.4125 0.45 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.675   0.15 0.4125 0.675   0.15 0.675 0.675   0.3 0.675 0.675 LAYER mistlynxlrleg
+QUAD ld_white -0.15 0.4125 0.45   -0.15 0.675 0.45   -0.3 0.675 0.45   -0.3 0.3 0.45 LAYER mistlynxlrleg
+QUAD ld_white -0.15 0.4125 0.675   -0.3 0.3 0.675   -0.3 0.675 0.675   -0.15 0.675 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.45   0.15 0.4125 0.45   -0.15 0.4125 0.45   -0.3 0.3 0.45 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.675   -0.3 0.3 0.675   -0.15 0.4125 0.675   0.15 0.4125 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   0.3 0.3 0.45   -0.3 0.3 0.45   -0.375 0.3 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   -0.375 0.3 0.75   -0.3 0.3 0.675   0.3 0.3 0.675 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   0.375 0.3 0.75   0.3 0.3 0.675   0.3 0.3 0.45 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0.375   -0.3 0.3 0.45   -0.3 0.3 0.675   -0.375 0.3 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 0.5625 0.7125   0.1125 0.5625 0.4125   0.1039 0.5194 0.4125   0.1039 0.5194 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 0.5194 0.7125   0.1039 0.5194 0.4125   0.0795 0.483 0.4125   0.0795 0.483 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 0.483 0.7125   0.0795 0.483 0.4125   0.0431 0.4586 0.4125   0.0431 0.4586 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 0.4586 0.7125   0.0431 0.4586 0.4125   0 0.45 0.4125   0 0.45 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 0.7125   0 0.45 0.4125   -0.0431 0.4586 0.4125   -0.0431 0.4586 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 0.4586 0.7125   -0.0431 0.4586 0.4125   -0.0795 0.483 0.4125   -0.0795 0.483 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 0.483 0.7125   -0.0795 0.483 0.4125   -0.1039 0.5194 0.4125   -0.1039 0.5194 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 0.5194 0.7125   -0.1039 0.5194 0.4125   -0.1125 0.5625 0.4125   -0.1125 0.5625 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 0.5625 0.7125   -0.1125 0.5625 0.4125   -0.1039 0.6056 0.4125   -0.1039 0.6056 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 0.6056 0.7125   -0.1039 0.6056 0.4125   -0.0795 0.642 0.4125   -0.0795 0.642 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 0.642 0.7125   -0.0795 0.642 0.4125   -0.0431 0.6664 0.4125   -0.0431 0.6664 0.7125 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 0.6664 0.7125   -0.0431 0.6664 0.4125   0 0.675 0.4125   0 0.675 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0 0.675 0.7125   0 0.675 0.4125   0.0431 0.6664 0.4125   0.0431 0.6664 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 0.6664 0.7125   0.0431 0.6664 0.4125   0.0795 0.642 0.4125   0.0795 0.642 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 0.642 0.7125   0.0795 0.642 0.4125   0.1039 0.6056 0.4125   0.1039 0.6056 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 0.6056 0.7125   0.1039 0.6056 0.4125   0.1125 0.5625 0.4125   0.1125 0.5625 0.7125 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.375   -0.375 0.75 0.375   -0.375 0.75 0.75   0.375 0.75 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.75 0.375   -0.375 0.3 0.375   -0.375 0.3 0.75   -0.375 0.75 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.75   0.375 0.3 0.75   0.375 0.3 0.375   0.375 0.75 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.5051 0.375   0.15 0.5625 0.375   0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.4564 0.375   0.1386 0.5051 0.375   0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.4239 0.375   0.1061 0.4564 0.375   0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.375   0.0574 0.4239 0.375   0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.4239 0.375   0 0.4125 0.375   -0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.4564 0.375   -0.0574 0.4239 0.375   -0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.5051 0.375   -0.1061 0.4564 0.375   -0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.15 0.5625 0.375   -0.1386 0.5051 0.375   -0.15 0.4125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.6199 0.375   -0.15 0.5625 0.375   -0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.6686 0.375   -0.1386 0.6199 0.375   -0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.7011 0.375   -0.1061 0.6686 0.375   -0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0 0.7125 0.375   -0.0574 0.7011 0.375   -0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.7011 0.375   0 0.7125 0.375   0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.6686 0.375   0.0574 0.7011 0.375   0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.6199 0.375   0.1061 0.6686 0.375   0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.15 0.5625 0.375   0.1386 0.6199 0.375   0.15 0.7125 0.375 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.5051 0.75   0.15 0.4125 0.75   0.15 0.5625 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.4564 0.75   0.15 0.4125 0.75   0.1386 0.5051 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.4239 0.75   0.15 0.4125 0.75   0.1061 0.4564 0.75 LAYER mistlynxlrleg
+TRI ld_white 0 0.4125 0.75   0.15 0.4125 0.75   0.0574 0.4239 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.4239 0.75   -0.15 0.4125 0.75   0 0.4125 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.4564 0.75   -0.15 0.4125 0.75   -0.0574 0.4239 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.5051 0.75   -0.15 0.4125 0.75   -0.1061 0.4564 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.15 0.5625 0.75   -0.15 0.4125 0.75   -0.1386 0.5051 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.1386 0.6199 0.75   -0.15 0.7125 0.75   -0.15 0.5625 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.1061 0.6686 0.75   -0.15 0.7125 0.75   -0.1386 0.6199 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.0574 0.7011 0.75   -0.15 0.7125 0.75   -0.1061 0.6686 0.75 LAYER mistlynxlrleg
+TRI ld_white 0 0.7125 0.75   -0.15 0.7125 0.75   -0.0574 0.7011 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.0574 0.7011 0.75   0.15 0.7125 0.75   0 0.7125 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.1061 0.6686 0.75   0.15 0.7125 0.75   0.0574 0.7011 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.1386 0.6199 0.75   0.15 0.7125 0.75   0.1061 0.6686 0.75 LAYER mistlynxlrleg
+TRI ld_white 0.15 0.5625 0.75   0.15 0.7125 0.75   0.1386 0.6199 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   -0.375 0.3 0.375   -0.15 0.4125 0.375   0.15 0.4125 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   0.15 0.4125 0.75   -0.15 0.4125 0.75   -0.375 0.3 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.375   0.15 0.7125 0.375   -0.15 0.7125 0.375   -0.375 0.75 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 0.75   -0.375 0.75 0.75   -0.15 0.7125 0.75   0.15 0.7125 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.375   0.15 0.4125 0.375   0.15 0.7125 0.375   0.375 0.75 0.375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   0.375 0.75 0.75   0.15 0.7125 0.75   0.15 0.4125 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0.375   -0.375 0.75 0.375   -0.15 0.7125 0.375   -0.15 0.4125 0.375 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0.75   -0.15 0.4125 0.75   -0.15 0.7125 0.75   -0.375 0.75 0.75 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.3 1.2   -0.3 0.3 1.425   -0.375 0.3 1.5   -0.375 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.3 1.2   -0.3 0.3 1.2   -0.375 0.3 1.125   0 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.3 1.425   -0.075 0.3 1.2   0 0.3 1.125   0 0.3 1.5 LAYER mistlynxlrleg
+TRI ld_black -0.375 0.3 1.5   -0.3 0.3 1.425   -0.2766 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.3 1.425   -0.0984 0.3 1.5   -0.2766 0.3 1.5   -0.3 0.3 1.425 LAYER mistlynxlrleg
+TRI ld_black -0.0984 0.3 1.5   -0.075 0.3 1.425   0 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.375 1.425   -0.3 0.375 1.425   -0.3 0.375 1.2   -0.075 0.375 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.375 1.425   -0.075 0.3 1.425   -0.3 0.3 1.425   -0.3 0.375 1.425 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.375 1.2   -0.075 0.3 1.2   -0.075 0.3 1.425   -0.075 0.375 1.425 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.375 1.2   -0.3 0.3 1.2   -0.075 0.3 1.2   -0.075 0.375 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.375 1.425   -0.3 0.3 1.425   -0.3 0.3 1.2   -0.3 0.375 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.45 1.125   0 0.45 1.125   0 0.3 1.125   -0.375 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_black 0 0.45 1.125   0 0.45 1.5   0 0.3 1.5   0 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.3 1.125   -0.375 0.3 1.5   -0.375 0.45 1.5   -0.375 0.45 1.125 LAYER mistlynxlrleg
+TRI ld_black -0.375 0.45 1.125   -0.375 0.45 1.5   -0.2766 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.45 1.125   -0.2766 0.45 1.5   -0.0984 0.45 1.5   0 0.45 1.125 LAYER mistlynxlrleg
+TRI ld_black 0 0.45 1.125   -0.0984 0.45 1.5   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.45 1.5   -0.375 0.45 1.5   -0.375 0.3 1.5   -0.2766 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.3 1.5563   -0.2766 0.3 1.5   -0.0984 0.3 1.5   -0.0984 0.3 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.45 1.5563   -0.2766 0.45 1.5   -0.2766 0.3 1.5   -0.2766 0.3 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.3 1.5563   -0.0984 0.3 1.5   -0.0984 0.45 1.5   -0.0984 0.45 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.45 1.5563   -0.2766 0.3 1.5563   -0.2888 0.3 1.5844   -0.2888 0.45 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.2888 0.45 1.5844   -0.2888 0.3 1.5844   -0.3094 0.3 1.6125   -0.3094 0.45 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.3094 0.45 1.6125   -0.3094 0.3 1.6125   -0.3225 0.3 1.6406   -0.3225 0.45 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.3225 0.45 1.6406   -0.3225 0.3 1.6406   -0.3297 0.3 1.6688   -0.3297 0.45 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.3297 0.45 1.7625   -0.3297 0.45 1.6688   -0.3297 0.3 1.6688   -0.3297 0.3 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.45 1.7625   -0.3297 0.45 1.7625   -0.3297 0.3 1.7625   -0.2568 0.3 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.45 1.7162   -0.2568 0.45 1.7625   -0.2568 0.3 1.7625   -0.2568 0.3 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.45 1.7162   -0.2568 0.3 1.7162   -0.2625 0.3 1.6875   -0.2625 0.45 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.2625 0.3 1.6125   -0.2888 0.3 1.5844   -0.2766 0.3 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.3094 0.3 1.6125   -0.2888 0.3 1.5844   -0.2625 0.3 1.6125   -0.3225 0.3 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.2625 0.3 1.6875   -0.3297 0.3 1.6688   -0.3225 0.3 1.6406   -0.2625 0.3 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.3 1.7162   -0.3297 0.3 1.7625   -0.3297 0.3 1.6688   -0.2625 0.3 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.3297 0.3 1.7625   -0.2568 0.3 1.7162   -0.2568 0.3 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.3 1.5563   -0.0984 0.45 1.5563   -0.0863 0.45 1.5844   -0.0863 0.3 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.0863 0.3 1.5844   -0.0863 0.45 1.5844   -0.0656 0.45 1.6125   -0.0656 0.3 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.0656 0.3 1.6125   -0.0656 0.45 1.6125   -0.0525 0.45 1.6406   -0.0525 0.3 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.0525 0.3 1.6406   -0.0525 0.45 1.6406   -0.0453 0.45 1.6688   -0.0453 0.3 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.0453 0.3 1.7625   -0.0453 0.3 1.6688   -0.0453 0.45 1.6688   -0.0453 0.45 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.3 1.7625   -0.0453 0.3 1.7625   -0.0453 0.45 1.7625   -0.1182 0.45 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.3 1.7162   -0.1182 0.3 1.7625   -0.1182 0.45 1.7625   -0.1182 0.45 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.3 1.7162   -0.1182 0.45 1.7162   -0.1125 0.45 1.6875   -0.1125 0.3 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.1125 0.3 1.6125   -0.0984 0.3 1.5563   -0.0863 0.3 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.1125 0.3 1.6125   -0.0863 0.3 1.5844   -0.0656 0.3 1.6125   -0.0525 0.3 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.1125 0.3 1.6875   -0.1125 0.3 1.6125   -0.0525 0.3 1.6406   -0.0453 0.3 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.3 1.7162   -0.1125 0.3 1.6875   -0.0453 0.3 1.6688   -0.0453 0.3 1.7625 LAYER mistlynxlrleg
+TRI ld_black -0.0453 0.3 1.7625   -0.1182 0.3 1.7625   -0.1182 0.3 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.3 1.6588   -0.2568 0.45 1.6588   -0.2625 0.45 1.6875   -0.2625 0.3 1.6875 LAYER mistlynxlrleg
+QUAD ld_black -0.2405 0.3 1.6345   -0.2405 0.45 1.6345   -0.2568 0.45 1.6588   -0.2568 0.3 1.6588 LAYER mistlynxlrleg
+QUAD ld_black -0.2162 0.3 1.6182   -0.2162 0.45 1.6182   -0.2405 0.45 1.6345   -0.2405 0.3 1.6345 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.3 1.6125   -0.1875 0.45 1.6125   -0.2162 0.45 1.6182   -0.2162 0.3 1.6182 LAYER mistlynxlrleg
+QUAD ld_black -0.1588 0.3 1.6182   -0.1588 0.45 1.6182   -0.1875 0.45 1.6125   -0.1875 0.3 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.1345 0.3 1.6345   -0.1345 0.45 1.6345   -0.1588 0.45 1.6182   -0.1588 0.3 1.6182 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.3 1.6588   -0.1182 0.45 1.6588   -0.1345 0.45 1.6345   -0.1345 0.3 1.6345 LAYER mistlynxlrleg
+QUAD ld_black -0.1125 0.3 1.6875   -0.1125 0.45 1.6875   -0.1182 0.45 1.6588   -0.1182 0.3 1.6588 LAYER mistlynxlrleg
+TRI ld_black -0.1182 0.3 1.6588   -0.1125 0.3 1.6125   -0.1125 0.3 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.1345 0.3 1.6345   -0.1125 0.3 1.6125   -0.1182 0.3 1.6588 LAYER mistlynxlrleg
+TRI ld_black -0.1588 0.3 1.6182   -0.1125 0.3 1.6125   -0.1345 0.3 1.6345 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.3 1.6125   -0.1125 0.3 1.6125   -0.1588 0.3 1.6182 LAYER mistlynxlrleg
+TRI ld_black -0.2162 0.3 1.6182   -0.2625 0.3 1.6125   -0.1875 0.3 1.6125 LAYER mistlynxlrleg
+TRI ld_black -0.2405 0.3 1.6345   -0.2625 0.3 1.6125   -0.2162 0.3 1.6182 LAYER mistlynxlrleg
+TRI ld_black -0.2568 0.3 1.6588   -0.2625 0.3 1.6125   -0.2405 0.3 1.6345 LAYER mistlynxlrleg
+TRI ld_black -0.2625 0.3 1.6875   -0.2625 0.3 1.6125   -0.2568 0.3 1.6588 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.3 1.5563   -0.0984 0.3 1.5563   -0.1125 0.3 1.6125   -0.2625 0.3 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.3 1.5   0 0.3 1.5   0 0.45 1.5   -0.0984 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.45 1.2   -0.3 0.45 1.425   -0.375 0.45 1.5   -0.375 0.45 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.45 1.2   -0.3 0.45 1.2   -0.375 0.45 1.125   0 0.45 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.45 1.425   -0.075 0.45 1.2   0 0.45 1.125   0 0.45 1.5 LAYER mistlynxlrleg
+TRI ld_black -0.375 0.45 1.5   -0.3 0.45 1.425   -0.2766 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.45 1.425   -0.0984 0.45 1.5   -0.2766 0.45 1.5   -0.3 0.45 1.425 LAYER mistlynxlrleg
+TRI ld_black -0.0984 0.45 1.5   -0.075 0.45 1.425   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.525 1.425   -0.3 0.525 1.425   -0.3 0.525 1.2   -0.075 0.525 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.525 1.425   -0.075 0.45 1.425   -0.3 0.45 1.425   -0.3 0.525 1.425 LAYER mistlynxlrleg
+QUAD ld_black -0.075 0.525 1.2   -0.075 0.45 1.2   -0.075 0.45 1.425   -0.075 0.525 1.425 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.525 1.2   -0.3 0.45 1.2   -0.075 0.45 1.2   -0.075 0.525 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.3 0.525 1.425   -0.3 0.45 1.425   -0.3 0.45 1.2   -0.3 0.525 1.2 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.6 1.125   0 0.6 1.125   0 0.45 1.125   -0.375 0.45 1.125 LAYER mistlynxlrleg
+QUAD ld_black 0 0.6 1.125   0 0.6 1.5   0 0.45 1.5   0 0.45 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.45 1.125   -0.375 0.45 1.5   -0.375 0.6 1.5   -0.375 0.6 1.125 LAYER mistlynxlrleg
+TRI ld_black -0.375 0.6 1.125   -0.375 0.6 1.5   -0.2766 0.6 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.6 1.125   -0.2766 0.6 1.5   -0.0984 0.6 1.5   0 0.6 1.125 LAYER mistlynxlrleg
+TRI ld_black 0 0.6 1.125   -0.0984 0.6 1.5   0 0.6 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.6 1.5   -0.375 0.6 1.5   -0.375 0.45 1.5   -0.2766 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.6 1.5563   -0.2766 0.6 1.5   -0.2766 0.45 1.5   -0.2766 0.45 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.6 1.5563   -0.0984 0.6 1.5   -0.2766 0.6 1.5   -0.2766 0.6 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.45 1.5563   -0.0984 0.45 1.5   -0.0984 0.6 1.5   -0.0984 0.6 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.6 1.5563   -0.2766 0.45 1.5563   -0.2888 0.45 1.5844   -0.2888 0.6 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.2888 0.6 1.5844   -0.2888 0.45 1.5844   -0.3094 0.45 1.6125   -0.3094 0.6 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.3094 0.6 1.6125   -0.3094 0.45 1.6125   -0.3225 0.45 1.6406   -0.3225 0.6 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.3225 0.6 1.6406   -0.3225 0.45 1.6406   -0.3297 0.45 1.6688   -0.3297 0.6 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.3297 0.6 1.7625   -0.3297 0.6 1.6688   -0.3297 0.45 1.6688   -0.3297 0.45 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.6 1.7625   -0.3297 0.6 1.7625   -0.3297 0.45 1.7625   -0.2568 0.45 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.6 1.7162   -0.2568 0.6 1.7625   -0.2568 0.45 1.7625   -0.2568 0.45 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.6 1.7162   -0.2568 0.45 1.7162   -0.2625 0.45 1.6875   -0.2625 0.6 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.2625 0.6 1.6125   -0.2766 0.6 1.5563   -0.2888 0.6 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.2625 0.6 1.6125   -0.2888 0.6 1.5844   -0.3094 0.6 1.6125   -0.3225 0.6 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.2625 0.6 1.6875   -0.2625 0.6 1.6125   -0.3225 0.6 1.6406   -0.3297 0.6 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.6 1.7162   -0.2625 0.6 1.6875   -0.3297 0.6 1.6688   -0.3297 0.6 1.7625 LAYER mistlynxlrleg
+TRI ld_black -0.3297 0.6 1.7625   -0.2568 0.6 1.7625   -0.2568 0.6 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.45 1.5563   -0.0984 0.6 1.5563   -0.0863 0.6 1.5844   -0.0863 0.45 1.5844 LAYER mistlynxlrleg
+QUAD ld_black -0.0863 0.45 1.5844   -0.0863 0.6 1.5844   -0.0656 0.6 1.6125   -0.0656 0.45 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.0656 0.45 1.6125   -0.0656 0.6 1.6125   -0.0525 0.6 1.6406   -0.0525 0.45 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.0525 0.45 1.6406   -0.0525 0.6 1.6406   -0.0453 0.6 1.6688   -0.0453 0.45 1.6688 LAYER mistlynxlrleg
+QUAD ld_black -0.0453 0.45 1.7625   -0.0453 0.45 1.6688   -0.0453 0.6 1.6688   -0.0453 0.6 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.45 1.7625   -0.0453 0.45 1.7625   -0.0453 0.6 1.7625   -0.1182 0.6 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.45 1.7162   -0.1182 0.45 1.7625   -0.1182 0.6 1.7625   -0.1182 0.6 1.7162 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.45 1.7162   -0.1182 0.6 1.7162   -0.1125 0.6 1.6875   -0.1125 0.45 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.1125 0.6 1.6125   -0.0863 0.6 1.5844   -0.0984 0.6 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.0656 0.6 1.6125   -0.0863 0.6 1.5844   -0.1125 0.6 1.6125   -0.0525 0.6 1.6406 LAYER mistlynxlrleg
+QUAD ld_black -0.1125 0.6 1.6875   -0.0453 0.6 1.6688   -0.0525 0.6 1.6406   -0.1125 0.6 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.6 1.7162   -0.0453 0.6 1.7625   -0.0453 0.6 1.6688   -0.1125 0.6 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.0453 0.6 1.7625   -0.1182 0.6 1.7162   -0.1182 0.6 1.7625 LAYER mistlynxlrleg
+QUAD ld_black -0.2568 0.45 1.6588   -0.2568 0.6 1.6588   -0.2625 0.6 1.6875   -0.2625 0.45 1.6875 LAYER mistlynxlrleg
+QUAD ld_black -0.2405 0.45 1.6345   -0.2405 0.6 1.6345   -0.2568 0.6 1.6588   -0.2568 0.45 1.6588 LAYER mistlynxlrleg
+QUAD ld_black -0.2162 0.45 1.6182   -0.2162 0.6 1.6182   -0.2405 0.6 1.6345   -0.2405 0.45 1.6345 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.45 1.6125   -0.1875 0.6 1.6125   -0.2162 0.6 1.6182   -0.2162 0.45 1.6182 LAYER mistlynxlrleg
+QUAD ld_black -0.1588 0.45 1.6182   -0.1588 0.6 1.6182   -0.1875 0.6 1.6125   -0.1875 0.45 1.6125 LAYER mistlynxlrleg
+QUAD ld_black -0.1345 0.45 1.6345   -0.1345 0.6 1.6345   -0.1588 0.6 1.6182   -0.1588 0.45 1.6182 LAYER mistlynxlrleg
+QUAD ld_black -0.1182 0.45 1.6588   -0.1182 0.6 1.6588   -0.1345 0.6 1.6345   -0.1345 0.45 1.6345 LAYER mistlynxlrleg
+QUAD ld_black -0.1125 0.45 1.6875   -0.1125 0.6 1.6875   -0.1182 0.6 1.6588   -0.1182 0.45 1.6588 LAYER mistlynxlrleg
+TRI ld_black -0.2568 0.6 1.6588   -0.2625 0.6 1.6125   -0.2625 0.6 1.6875 LAYER mistlynxlrleg
+TRI ld_black -0.2405 0.6 1.6345   -0.2625 0.6 1.6125   -0.2568 0.6 1.6588 LAYER mistlynxlrleg
+TRI ld_black -0.2162 0.6 1.6182   -0.2625 0.6 1.6125   -0.2405 0.6 1.6345 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6 1.6125   -0.2625 0.6 1.6125   -0.2162 0.6 1.6182 LAYER mistlynxlrleg
+TRI ld_black -0.1588 0.6 1.6182   -0.1125 0.6 1.6125   -0.1875 0.6 1.6125 LAYER mistlynxlrleg
+TRI ld_black -0.1345 0.6 1.6345   -0.1125 0.6 1.6125   -0.1588 0.6 1.6182 LAYER mistlynxlrleg
+TRI ld_black -0.1182 0.6 1.6588   -0.1125 0.6 1.6125   -0.1345 0.6 1.6345 LAYER mistlynxlrleg
+TRI ld_black -0.1125 0.6 1.6875   -0.1125 0.6 1.6125   -0.1182 0.6 1.6588 LAYER mistlynxlrleg
+QUAD ld_black -0.2766 0.6 1.5563   -0.2625 0.6 1.6125   -0.1125 0.6 1.6125   -0.0984 0.6 1.5563 LAYER mistlynxlrleg
+QUAD ld_black -0.0984 0.45 1.5   0 0.45 1.5   0 0.6 1.5   -0.0984 0.6 1.5 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.3 0.6938 1.3125   -0.2914 0.6938 1.2694 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.2914 0.6938 1.2694   -0.267 0.6938 1.233 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.267 0.6938 1.233   -0.2306 0.6938 1.2086 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.2306 0.6938 1.2086   -0.1875 0.6938 1.2 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.1875 0.6938 1.2   -0.1444 0.6938 1.2086 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.1444 0.6938 1.2086   -0.108 0.6938 1.233 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.108 0.6938 1.233   -0.0836 0.6938 1.2694 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.0836 0.6938 1.2694   -0.075 0.6938 1.3125 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.075 0.6938 1.3125   -0.0836 0.6938 1.3556 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.0836 0.6938 1.3556   -0.108 0.6938 1.392 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.108 0.6938 1.392   -0.1444 0.6938 1.4164 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.1444 0.6938 1.4164   -0.1875 0.6938 1.425 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.1875 0.6938 1.425   -0.2306 0.6938 1.4164 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.2306 0.6938 1.4164   -0.267 0.6938 1.392 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.267 0.6938 1.392   -0.2914 0.6938 1.3556 LAYER mistlynxlrleg
+TRI ld_black -0.1875 0.6938 1.3125   -0.2914 0.6938 1.3556   -0.3 0.6938 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.6938 1.1393   -0.1301 0.6938 1.1739   -0.1875 0.6938 1.1625   -0.1875 0.6938 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.6938 1.1799   -0.0814 0.6938 1.2064   -0.1301 0.6938 1.1739   -0.1157 0.6938 1.1393 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.6938 1.2407   -0.0489 0.6938 1.2551   -0.0814 0.6938 1.2064   -0.0549 0.6938 1.1799 LAYER mistlynxlrleg
+QUAD ld_black 0 0.6938 1.3125   -0.0375 0.6938 1.3125   -0.0489 0.6938 1.2551   -0.0143 0.6938 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.6938 1.3843   -0.0489 0.6938 1.3699   -0.0375 0.6938 1.3125   0 0.6938 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.6938 1.4451   -0.0814 0.6938 1.4186   -0.0489 0.6938 1.3699   -0.0143 0.6938 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.6938 1.4857   -0.1301 0.6938 1.4511   -0.0814 0.6938 1.4186   -0.0549 0.6938 1.4451 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.6938 1.5   -0.1875 0.6938 1.4625   -0.1301 0.6938 1.4511   -0.1157 0.6938 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.6938 1.4857   -0.2449 0.6938 1.4511   -0.1875 0.6938 1.4625   -0.1875 0.6938 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.6938 1.4451   -0.2936 0.6938 1.4186   -0.2449 0.6938 1.4511   -0.2593 0.6938 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.6938 1.3843   -0.3261 0.6938 1.3699   -0.2936 0.6938 1.4186   -0.3201 0.6938 1.4451 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.6938 1.3125   -0.3375 0.6938 1.3125   -0.3261 0.6938 1.3699   -0.3607 0.6938 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.6938 1.2407   -0.3261 0.6938 1.2551   -0.3375 0.6938 1.3125   -0.375 0.6938 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.6938 1.1799   -0.2936 0.6938 1.2064   -0.3261 0.6938 1.2551   -0.3607 0.6938 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.6938 1.1393   -0.2449 0.6938 1.1739   -0.2936 0.6938 1.2064   -0.3201 0.6938 1.1799 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.6938 1.125   -0.1875 0.6938 1.1625   -0.2449 0.6938 1.1739   -0.2593 0.6938 1.1393 LAYER mistlynxlrleg
+QUAD ld_black 0 0.6938 1.3125   -0.0143 0.6938 1.2407   -0.0143 0.75 1.2407   0 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.6938 1.2407   -0.0549 0.6938 1.1799   -0.0549 0.75 1.1799   -0.0143 0.75 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.6938 1.1799   -0.1157 0.6938 1.1393   -0.1157 0.75 1.1393   -0.0549 0.75 1.1799 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.6938 1.1393   -0.1875 0.6938 1.125   -0.1875 0.75 1.125   -0.1157 0.75 1.1393 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.6938 1.125   -0.2593 0.6938 1.1393   -0.2593 0.75 1.1393   -0.1875 0.75 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.6938 1.1393   -0.3201 0.6938 1.1799   -0.3201 0.75 1.1799   -0.2593 0.75 1.1393 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.6938 1.1799   -0.3607 0.6938 1.2407   -0.3607 0.75 1.2407   -0.3201 0.75 1.1799 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.6938 1.2407   -0.375 0.6938 1.3125   -0.375 0.75 1.3125   -0.3607 0.75 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.6938 1.3125   -0.3607 0.6938 1.3843   -0.3607 0.75 1.3843   -0.375 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.6938 1.3843   -0.3201 0.6938 1.4451   -0.3201 0.75 1.4451   -0.3607 0.75 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.6938 1.4451   -0.2593 0.6938 1.4857   -0.2593 0.75 1.4857   -0.3201 0.75 1.4451 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.6938 1.4857   -0.1875 0.6938 1.5   -0.1875 0.75 1.5   -0.2593 0.75 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.6938 1.5   -0.1157 0.6938 1.4857   -0.1157 0.75 1.4857   -0.1875 0.75 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.6938 1.4857   -0.0549 0.6938 1.4451   -0.0549 0.75 1.4451   -0.1157 0.75 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.6938 1.4451   -0.0143 0.6938 1.3843   -0.0143 0.75 1.3843   -0.0549 0.75 1.4451 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.6938 1.3843   0 0.6938 1.3125   0 0.75 1.3125   -0.0143 0.75 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.75 1.1393   -0.2449 0.75 1.1739   -0.1875 0.75 1.1625   -0.1875 0.75 1.125 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.75 1.1799   -0.2936 0.75 1.2064   -0.2449 0.75 1.1739   -0.2593 0.75 1.1393 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.75 1.2407   -0.3261 0.75 1.2551   -0.2936 0.75 1.2064   -0.3201 0.75 1.1799 LAYER mistlynxlrleg
+QUAD ld_black -0.375 0.75 1.3125   -0.3375 0.75 1.3125   -0.3261 0.75 1.2551   -0.3607 0.75 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.3607 0.75 1.3843   -0.3261 0.75 1.3699   -0.3375 0.75 1.3125   -0.375 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.3201 0.75 1.4451   -0.2936 0.75 1.4186   -0.3261 0.75 1.3699   -0.3607 0.75 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.2593 0.75 1.4857   -0.2449 0.75 1.4511   -0.2936 0.75 1.4186   -0.3201 0.75 1.4451 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.75 1.5   -0.1875 0.75 1.4625   -0.2449 0.75 1.4511   -0.2593 0.75 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.75 1.4857   -0.1301 0.75 1.4511   -0.1875 0.75 1.4625   -0.1875 0.75 1.5 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.75 1.4451   -0.0814 0.75 1.4186   -0.1301 0.75 1.4511   -0.1157 0.75 1.4857 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.75 1.3843   -0.0489 0.75 1.3699   -0.0814 0.75 1.4186   -0.0549 0.75 1.4451 LAYER mistlynxlrleg
+QUAD ld_black 0 0.75 1.3125   -0.0375 0.75 1.3125   -0.0489 0.75 1.3699   -0.0143 0.75 1.3843 LAYER mistlynxlrleg
+QUAD ld_black -0.0143 0.75 1.2407   -0.0489 0.75 1.2551   -0.0375 0.75 1.3125   0 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.0549 0.75 1.1799   -0.0814 0.75 1.2064   -0.0489 0.75 1.2551   -0.0143 0.75 1.2407 LAYER mistlynxlrleg
+QUAD ld_black -0.1157 0.75 1.1393   -0.1301 0.75 1.1739   -0.0814 0.75 1.2064   -0.0549 0.75 1.1799 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.75 1.125   -0.1875 0.75 1.1625   -0.1301 0.75 1.1739   -0.1157 0.75 1.1393 LAYER mistlynxlrleg
+QUAD ld_black -0.2449 0.75 1.1739   -0.2306 0.75 1.2086   -0.1875 0.75 1.2   -0.1875 0.75 1.1625 LAYER mistlynxlrleg
+QUAD ld_black -0.2936 0.75 1.2064   -0.267 0.75 1.233   -0.2306 0.75 1.2086   -0.2449 0.75 1.1739 LAYER mistlynxlrleg
+QUAD ld_black -0.3261 0.75 1.2551   -0.2914 0.75 1.2694   -0.267 0.75 1.233   -0.2936 0.75 1.2064 LAYER mistlynxlrleg
+QUAD ld_black -0.3375 0.75 1.3125   -0.3 0.75 1.3125   -0.2914 0.75 1.2694   -0.3261 0.75 1.2551 LAYER mistlynxlrleg
+QUAD ld_black -0.3261 0.75 1.3699   -0.2914 0.75 1.3556   -0.3 0.75 1.3125   -0.3375 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.2936 0.75 1.4186   -0.267 0.75 1.392   -0.2914 0.75 1.3556   -0.3261 0.75 1.3699 LAYER mistlynxlrleg
+QUAD ld_black -0.2449 0.75 1.4511   -0.2306 0.75 1.4164   -0.267 0.75 1.392   -0.2936 0.75 1.4186 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.75 1.4625   -0.1875 0.75 1.425   -0.2306 0.75 1.4164   -0.2449 0.75 1.4511 LAYER mistlynxlrleg
+QUAD ld_black -0.1301 0.75 1.4511   -0.1444 0.75 1.4164   -0.1875 0.75 1.425   -0.1875 0.75 1.4625 LAYER mistlynxlrleg
+QUAD ld_black -0.0814 0.75 1.4186   -0.108 0.75 1.392   -0.1444 0.75 1.4164   -0.1301 0.75 1.4511 LAYER mistlynxlrleg
+QUAD ld_black -0.0489 0.75 1.3699   -0.0836 0.75 1.3556   -0.108 0.75 1.392   -0.0814 0.75 1.4186 LAYER mistlynxlrleg
+QUAD ld_black -0.0375 0.75 1.3125   -0.075 0.75 1.3125   -0.0836 0.75 1.3556   -0.0489 0.75 1.3699 LAYER mistlynxlrleg
+QUAD ld_black -0.0489 0.75 1.2551   -0.0836 0.75 1.2694   -0.075 0.75 1.3125   -0.0375 0.75 1.3125 LAYER mistlynxlrleg
+QUAD ld_black -0.0814 0.75 1.2064   -0.108 0.75 1.233   -0.0836 0.75 1.2694   -0.0489 0.75 1.2551 LAYER mistlynxlrleg
+QUAD ld_black -0.1301 0.75 1.1739   -0.1444 0.75 1.2086   -0.108 0.75 1.233   -0.0814 0.75 1.2064 LAYER mistlynxlrleg
+QUAD ld_black -0.1875 0.75 1.1625   -0.1875 0.75 1.2   -0.1444 0.75 1.2086   -0.1301 0.75 1.1739 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.5338 0.7557 0.4443   -0.5625 0.75 0.45   -0.5338 0.75 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5338 0.7557 0.4443   -0.5338 0.75 0.4443   -0.5095 0.75 0.428   -0.5095 0.772 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5095 0.772 0.428   -0.5095 0.75 0.428   -0.4932 0.75 0.4037   -0.4932 0.7963 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.4932 0.7963 0.4037   -0.4932 0.75 0.4037   -0.4875 0.75 0.375   -0.4875 0.825 0.375 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.5912 0.7557 0.4443   -0.5912 0.75 0.4443   -0.5625 0.75 0.45 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5912 0.7557 0.4443   -0.6155 0.772 0.428   -0.6155 0.75 0.428   -0.5912 0.75 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6155 0.772 0.428   -0.6318 0.7963 0.4037   -0.6318 0.75 0.4037   -0.6155 0.75 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6318 0.7963 0.4037   -0.6375 0.825 0.375   -0.6375 0.75 0.375   -0.6318 0.75 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.4932 0.525 0.3463   -0.4932 0.825 0.3463   -0.4875 0.825 0.375   -0.4875 0.525 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5095 0.525 0.322   -0.5095 0.825 0.322   -0.4932 0.825 0.3463   -0.4932 0.525 0.3463 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5338 0.525 0.3057   -0.5338 0.825 0.3057   -0.5095 0.825 0.322   -0.5095 0.525 0.322 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5625 0.525 0.3   -0.5625 0.825 0.3   -0.5338 0.825 0.3057   -0.5338 0.525 0.3057 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5912 0.525 0.3057   -0.5912 0.825 0.3057   -0.5625 0.825 0.3   -0.5625 0.525 0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6155 0.525 0.322   -0.6155 0.825 0.322   -0.5912 0.825 0.3057   -0.5912 0.525 0.3057 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6318 0.525 0.3463   -0.6318 0.825 0.3463   -0.6155 0.825 0.322   -0.6155 0.525 0.322 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6375 0.525 0.375   -0.6375 0.825 0.375   -0.6318 0.825 0.3463   -0.6318 0.525 0.3463 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.4932 0.525 0.4037   -0.4875 0.525 0.375   -0.4875 0.75 0.375   -0.4932 0.75 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5095 0.525 0.428   -0.4932 0.525 0.4037   -0.4932 0.75 0.4037   -0.5095 0.75 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5338 0.525 0.4443   -0.5095 0.525 0.428   -0.5095 0.75 0.428   -0.5338 0.75 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5625 0.525 0.45   -0.5338 0.525 0.4443   -0.5338 0.75 0.4443   -0.5625 0.75 0.45 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.5912 0.525 0.4443   -0.5625 0.525 0.45   -0.5625 0.75 0.45   -0.5912 0.75 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6155 0.525 0.428   -0.5912 0.525 0.4443   -0.5912 0.75 0.4443   -0.6155 0.75 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6318 0.525 0.4037   -0.6155 0.525 0.428   -0.6155 0.75 0.428   -0.6318 0.75 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.6375 0.525 0.375   -0.6318 0.525 0.4037   -0.6318 0.75 0.4037   -0.6375 0.75 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0   -0.45 0.45 0.075   -0.675 0.45 0.075   -0.75 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.45 0   -0.675 0.45 0.075   -0.675 0.45 0.675   -0.75 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.45 0.75   -0.675 0.45 0.675   -0.45 0.45 0.675   -0.375 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0.75   -0.45 0.45 0.675   -0.45 0.45 0.075   -0.375 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.45 0.825 0.075   -0.45 0.825 0.375   -0.675 0.825 0.375   -0.675 0.825 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.9 0.375   -0.375 0.9 0   -0.75 0.9 0   -0.75 0.9 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.45 0   -0.75 0.9 0   -0.375 0.9 0   -0.375 0.45 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.45 0.45 0.075   -0.45 0.825 0.075   -0.675 0.825 0.075   -0.675 0.45 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.45 0.525 0.675   -0.45 0.45 0.675   -0.675 0.45 0.675   -0.675 0.525 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0.75   -0.375 0.525 0.75   -0.75 0.525 0.75   -0.75 0.45 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.45 0   -0.375 0.9 0   -0.375 0.525 0.75   -0.375 0.45 0.75 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.375 0.9 0   -0.375 0.9 0.375   -0.375 0.525 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.45 0.525 0.675   -0.45 0.825 0.075   -0.45 0.45 0.075   -0.45 0.45 0.675 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.45 0.525 0.675   -0.45 0.825 0.375   -0.45 0.825 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.675 0.45 0.075   -0.675 0.825 0.075   -0.675 0.525 0.675   -0.675 0.45 0.675 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.675 0.825 0.075   -0.675 0.825 0.375   -0.675 0.525 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.75 0.525 0.75   -0.75 0.9 0   -0.75 0.45 0   -0.75 0.45 0.75 LAYER mistlynxlrleg
+TRI ld_dark_gray -0.75 0.525 0.75   -0.75 0.9 0.375   -0.75 0.9 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.675 0.825 0.375   -0.45 0.825 0.375   -0.45 0.525 0.675   -0.675 0.525 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray -0.375 0.525 0.75   -0.375 0.9 0.375   -0.75 0.9 0.375   -0.75 0.525 0.75 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.5912 0.737 0.4443   0.5625 0.7313 0.45   0.5912 0.7313 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5912 0.737 0.4443   0.5912 0.7313 0.4443   0.6155 0.7313 0.428   0.6155 0.7532 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6155 0.7532 0.428   0.6155 0.7313 0.428   0.6318 0.7313 0.4037   0.6318 0.7775 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6318 0.7775 0.4037   0.6318 0.7313 0.4037   0.6375 0.7313 0.375   0.6375 0.8063 0.375 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.5338 0.737 0.4443   0.5338 0.7313 0.4443   0.5625 0.7313 0.45 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5338 0.737 0.4443   0.5095 0.7532 0.428   0.5095 0.7313 0.428   0.5338 0.7313 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5095 0.7532 0.428   0.4932 0.7775 0.4037   0.4932 0.7313 0.4037   0.5095 0.7313 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4932 0.7775 0.4037   0.4875 0.8063 0.375   0.4875 0.7313 0.375   0.4932 0.7313 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6318 0.5063 0.3463   0.6318 0.8063 0.3463   0.6375 0.8063 0.375   0.6375 0.5063 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6155 0.5063 0.322   0.6155 0.8063 0.322   0.6318 0.8063 0.3463   0.6318 0.5063 0.3463 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5912 0.5063 0.3057   0.5912 0.8063 0.3057   0.6155 0.8063 0.322   0.6155 0.5063 0.322 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5625 0.5063 0.3   0.5625 0.8063 0.3   0.5912 0.8063 0.3057   0.5912 0.5063 0.3057 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5338 0.5063 0.3057   0.5338 0.8063 0.3057   0.5625 0.8063 0.3   0.5625 0.5063 0.3 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5095 0.5063 0.322   0.5095 0.8063 0.322   0.5338 0.8063 0.3057   0.5338 0.5063 0.3057 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4932 0.5063 0.3463   0.4932 0.8063 0.3463   0.5095 0.8063 0.322   0.5095 0.5063 0.322 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4875 0.5063 0.375   0.4875 0.8063 0.375   0.4932 0.8063 0.3463   0.4932 0.5063 0.3463 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6318 0.5063 0.4037   0.6375 0.5063 0.375   0.6375 0.7313 0.375   0.6318 0.7313 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.6155 0.5063 0.428   0.6318 0.5063 0.4037   0.6318 0.7313 0.4037   0.6155 0.7313 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5912 0.5063 0.4443   0.6155 0.5063 0.428   0.6155 0.7313 0.428   0.5912 0.7313 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5625 0.5063 0.45   0.5912 0.5063 0.4443   0.5912 0.7313 0.4443   0.5625 0.7313 0.45 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5338 0.5063 0.4443   0.5625 0.5063 0.45   0.5625 0.7313 0.45   0.5338 0.7313 0.4443 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.5095 0.5063 0.428   0.5338 0.5063 0.4443   0.5338 0.7313 0.4443   0.5095 0.7313 0.428 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4932 0.5063 0.4037   0.5095 0.5063 0.428   0.5095 0.7313 0.428   0.4932 0.7313 0.4037 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.4875 0.5063 0.375   0.4932 0.5063 0.4037   0.4932 0.7313 0.4037   0.4875 0.7313 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.4313 0   0.675 0.4313 0.075   0.45 0.4313 0.075   0.375 0.4313 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.4313 0   0.45 0.4313 0.075   0.45 0.4313 0.675   0.375 0.4313 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.4313 0.75   0.45 0.4313 0.675   0.675 0.4313 0.675   0.75 0.4313 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.4313 0.75   0.675 0.4313 0.675   0.675 0.4313 0.075   0.75 0.4313 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.675 0.8063 0.075   0.675 0.8063 0.375   0.45 0.8063 0.375   0.45 0.8063 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.8813 0.375   0.75 0.8813 0   0.375 0.8813 0   0.375 0.8813 0.375 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.4313 0   0.375 0.8813 0   0.75 0.8813 0   0.75 0.4313 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.675 0.4313 0.075   0.675 0.8063 0.075   0.45 0.8063 0.075   0.45 0.4313 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.675 0.5063 0.675   0.675 0.4313 0.675   0.45 0.4313 0.675   0.45 0.5063 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.4313 0.75   0.75 0.5063 0.75   0.375 0.5063 0.75   0.375 0.4313 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.4313 0   0.75 0.8813 0   0.75 0.5063 0.75   0.75 0.4313 0.75 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.75 0.8813 0   0.75 0.8813 0.375   0.75 0.5063 0.75 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.675 0.5063 0.675   0.675 0.8063 0.075   0.675 0.4313 0.075   0.675 0.4313 0.675 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.675 0.5063 0.675   0.675 0.8063 0.375   0.675 0.8063 0.075 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.45 0.4313 0.075   0.45 0.8063 0.075   0.45 0.5063 0.675   0.45 0.4313 0.675 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.45 0.8063 0.075   0.45 0.8063 0.375   0.45 0.5063 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.375 0.5063 0.75   0.375 0.8813 0   0.375 0.4313 0   0.375 0.4313 0.75 LAYER mistlynxlrleg
+TRI ld_dark_gray 0.375 0.5063 0.75   0.375 0.8813 0.375   0.375 0.8813 0 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.45 0.8063 0.375   0.675 0.8063 0.375   0.675 0.5063 0.675   0.45 0.5063 0.675 LAYER mistlynxlrleg
+QUAD ld_dark_gray 0.75 0.5063 0.75   0.75 0.8813 0.375   0.375 0.8813 0.375   0.375 0.5063 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0 0.3 1.5   0.075 0.3 1.425   0.3 0.3 1.425   0.375 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 1.5   0.3 0.3 1.425   0.3 0.3 0.825   0.375 0.3 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   0.3 0.3 0.825   -0.3 0.3 0.825   -0.375 0.3 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 0.75   -0.3 0.3 0.825   -0.3 0.3 1.05   -0.375 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 1.125   -0.3 0.3 1.05   0.075 0.3 1.05   0 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_white 0 0.3 1.125   0.075 0.3 1.05   0.075 0.3 1.425   0 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.675 1.05   -0.3 0.675 1.05   -0.3 0.675 0.825   0.3 0.675 0.825 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.675 1.425   0.075 0.675 1.05   0.3 0.675 0.825   0.3 0.675 1.425 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.75 1.125   0 0.75 1.125   0.375 0.75 0.75   -0.375 0.75 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.75 1.5   0.375 0.75 0.75   0 0.75 1.125   0 0.75 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 1.125   -0.375 0.75 1.125   -0.375 0.75 0.75   -0.375 0.3 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.3 1.125   0 0.3 1.125   0 0.75 1.125   -0.375 0.75 1.125 LAYER mistlynxlrleg
+QUAD ld_white 0 0.3 1.5   0 0.75 1.5   0 0.75 1.125   0 0.3 1.125 LAYER mistlynxlrleg
+QUAD ld_white 0 0.3 1.5   0.375 0.3 1.5   0.375 0.75 1.5   0 0.75 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.1212 0.3094 1.0303   0.0947 0.3094 1.0038   0.0947 0.675 1.0038   0.1212 0.675 1.0303 LAYER mistlynxlrleg
+QUAD ld_white 0.0947 0.3094 1.0038   0.0485 0.3094 1.05   0.0485 0.675 1.05   0.0947 0.675 1.0038 LAYER mistlynxlrleg
+QUAD ld_white 0.1212 0.675 1.0303   0.075 0.675 1.0765   0.075 0.3094 1.0765   0.1212 0.3094 1.0303 LAYER mistlynxlrleg
+TRI ld_white 0.0947 0.3094 1.0038   0.1212 0.3094 1.0303   0.075 0.3094 1.05 LAYER mistlynxlrleg
+TRI ld_white 0.0947 0.3094 1.0038   0.075 0.3094 1.05   0.0485 0.3094 1.05 LAYER mistlynxlrleg
+TRI ld_white 0.1212 0.3094 1.0303   0.075 0.3094 1.0765   0.075 0.3094 1.05 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   0.375 0.75 0.75   0.375 0.75 1.5   0.375 0.3 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.3 0.75   -0.375 0.3 0.75   -0.375 0.75 0.75   0.375 0.75 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.3 1.425   0.075 0.3 1.05   0.075 0.675 1.05   0.075 0.675 1.425 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.3 1.425   0.075 0.675 1.425   0.3 0.675 1.425   0.3 0.3 1.425 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.3 1.05   -0.3 0.3 0.825   -0.3 0.675 0.825   -0.3 0.675 1.05 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.3 1.05   -0.3 0.675 1.05   0.075 0.675 1.05   0.075 0.3 1.05 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.825   0.3 0.3 1.425   0.3 0.675 1.425   0.3 0.675 0.825 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.3 0.825   0.3 0.675 0.825   -0.3 0.675 0.825   -0.3 0.3 0.825 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.375 1.8   0.075 0.375 1.575   0.3 0.375 1.575   0.3 0.375 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.375 1.8   0.075 0 1.8   0.075 0 1.575   0.075 0.375 1.575 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.375 1.8   0.3 0 1.8   0.075 0 1.8   0.075 0.375 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.375 1.575   0.3 0 1.575   0.3 0 1.8   0.3 0.375 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.375 1.575   0.075 0 1.575   0.3 0 1.575   0.3 0.375 1.575 LAYER mistlynxlrleg
+QUAD ld_white 0 0 1.5   0.075 0 1.575   0.075 0 1.8   0 0 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0 0 1.875   0.075 0 1.8   0.3 0 1.8   0.375 0 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0 1.875   0.3 0 1.8   0.3 0 1.575   0.375 0 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0 1.5   0.3 0 1.575   0.075 0 1.575   0 0 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.375 1.5375   0.375 0.075 1.5375   0.375 0.075 1.8375   0.675 0.375 1.8375 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.375 1.5375   0.675 0.375 1.8375   0.675 0.45 1.8375   0.675 0.45 1.5375 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 1.5   0.75 0.375 1.5   0.375 0 1.5   0 0 1.5 LAYER mistlynxlrleg
+TRI ld_white 0.75 0.45 1.5   0.75 0.375 1.5   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0 0 1.875   0 0.45 1.875   0 0.45 1.5   0 0 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0 1.875   0.75 0.375 1.875   0 0.45 1.875   0 0 1.875 LAYER mistlynxlrleg
+TRI ld_white 0 0.45 1.875   0.75 0.375 1.875   0.75 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.375 1.875   0.75 0.375 1.5   0.75 0.45 1.5   0.75 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.45 1.5375   0.375 0.45 1.5375   0.375 0.075 1.5375   0.675 0.375 1.5375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.075 1.8375   0.375 0.45 1.8375   0.675 0.45 1.8375   0.675 0.375 1.8375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.45 1.8375   0.375 0.075 1.8375   0.375 0.075 1.5375   0.375 0.45 1.5375 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.45 1.8375   0.375 0.45 1.5375   0 0.45 1.5   0 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.45 1.8375   0.375 0.45 1.8375   0 0.45 1.875   0.75 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.45 1.5375   0.675 0.45 1.8375   0.75 0.45 1.875   0.75 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.45 1.5375   0.675 0.45 1.5375   0.75 0.45 1.5   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0 1.5   0.75 0.375 1.5   0.75 0.375 1.875   0.375 0 1.875 LAYER mistlynxlrleg
+TRI ld_white 0.4443 0.7557 1.6588   0.45 0.75 1.6875   0.4443 0.75 1.6588 LAYER mistlynxlrleg
+QUAD ld_white 0.4443 0.7557 1.6588   0.4443 0.75 1.6588   0.428 0.75 1.6345   0.428 0.772 1.6345 LAYER mistlynxlrleg
+QUAD ld_white 0.428 0.772 1.6345   0.428 0.75 1.6345   0.4037 0.75 1.6182   0.4037 0.7963 1.6182 LAYER mistlynxlrleg
+QUAD ld_white 0.4037 0.7963 1.6182   0.4037 0.75 1.6182   0.375 0.75 1.6125   0.375 0.825 1.6125 LAYER mistlynxlrleg
+TRI ld_white 0.4443 0.7557 1.7162   0.4443 0.75 1.7162   0.45 0.75 1.6875 LAYER mistlynxlrleg
+QUAD ld_white 0.4443 0.7557 1.7162   0.428 0.772 1.7405   0.428 0.75 1.7405   0.4443 0.75 1.7162 LAYER mistlynxlrleg
+QUAD ld_white 0.428 0.772 1.7405   0.4037 0.7963 1.7568   0.4037 0.75 1.7568   0.428 0.75 1.7405 LAYER mistlynxlrleg
+QUAD ld_white 0.4037 0.7963 1.7568   0.375 0.825 1.7625   0.375 0.75 1.7625   0.4037 0.75 1.7568 LAYER mistlynxlrleg
+QUAD ld_white 0.3463 0.525 1.6182   0.3463 0.825 1.6182   0.375 0.825 1.6125   0.375 0.525 1.6125 LAYER mistlynxlrleg
+QUAD ld_white 0.322 0.525 1.6345   0.322 0.825 1.6345   0.3463 0.825 1.6182   0.3463 0.525 1.6182 LAYER mistlynxlrleg
+QUAD ld_white 0.3057 0.525 1.6588   0.3057 0.825 1.6588   0.322 0.825 1.6345   0.322 0.525 1.6345 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.525 1.6875   0.3 0.825 1.6875   0.3057 0.825 1.6588   0.3057 0.525 1.6588 LAYER mistlynxlrleg
+QUAD ld_white 0.3057 0.525 1.7162   0.3057 0.825 1.7162   0.3 0.825 1.6875   0.3 0.525 1.6875 LAYER mistlynxlrleg
+QUAD ld_white 0.322 0.525 1.7405   0.322 0.825 1.7405   0.3057 0.825 1.7162   0.3057 0.525 1.7162 LAYER mistlynxlrleg
+QUAD ld_white 0.3463 0.525 1.7568   0.3463 0.825 1.7568   0.322 0.825 1.7405   0.322 0.525 1.7405 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.525 1.7625   0.375 0.825 1.7625   0.3463 0.825 1.7568   0.3463 0.525 1.7568 LAYER mistlynxlrleg
+QUAD ld_white 0.4037 0.525 1.6182   0.375 0.525 1.6125   0.375 0.75 1.6125   0.4037 0.75 1.6182 LAYER mistlynxlrleg
+QUAD ld_white 0.428 0.525 1.6345   0.4037 0.525 1.6182   0.4037 0.75 1.6182   0.428 0.75 1.6345 LAYER mistlynxlrleg
+QUAD ld_white 0.4443 0.525 1.6588   0.428 0.525 1.6345   0.428 0.75 1.6345   0.4443 0.75 1.6588 LAYER mistlynxlrleg
+QUAD ld_white 0.45 0.525 1.6875   0.4443 0.525 1.6588   0.4443 0.75 1.6588   0.45 0.75 1.6875 LAYER mistlynxlrleg
+QUAD ld_white 0.4443 0.525 1.7162   0.45 0.525 1.6875   0.45 0.75 1.6875   0.4443 0.75 1.7162 LAYER mistlynxlrleg
+QUAD ld_white 0.428 0.525 1.7405   0.4443 0.525 1.7162   0.4443 0.75 1.7162   0.428 0.75 1.7405 LAYER mistlynxlrleg
+QUAD ld_white 0.4037 0.525 1.7568   0.428 0.525 1.7405   0.428 0.75 1.7405   0.4037 0.75 1.7568 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.525 1.7625   0.4037 0.525 1.7568   0.4037 0.75 1.7568   0.375 0.75 1.7625 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 1.5   0.075 0.45 1.575   0.075 0.45 1.8   0 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 1.875   0.075 0.45 1.8   0.675 0.45 1.8   0.75 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.45 1.875   0.675 0.45 1.8   0.675 0.45 1.575   0.75 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.45 1.5   0.675 0.45 1.575   0.075 0.45 1.575   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.825 1.575   0.375 0.825 1.575   0.375 0.825 1.8   0.075 0.825 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.9 1.5   0 0.9 1.5   0 0.9 1.875   0.375 0.9 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 1.875   0 0.9 1.875   0 0.9 1.5   0 0.45 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.45 1.575   0.075 0.825 1.575   0.075 0.825 1.8   0.075 0.45 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.525 1.575   0.675 0.45 1.575   0.675 0.45 1.8   0.675 0.525 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.45 1.5   0.75 0.525 1.5   0.75 0.525 1.875   0.75 0.45 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0 0.45 1.5   0 0.9 1.5   0.75 0.525 1.5   0.75 0.45 1.5 LAYER mistlynxlrleg
+TRI ld_white 0 0.9 1.5   0.375 0.9 1.5   0.75 0.525 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.675 0.525 1.575   0.075 0.825 1.575   0.075 0.45 1.575   0.675 0.45 1.575 LAYER mistlynxlrleg
+TRI ld_white 0.675 0.525 1.575   0.375 0.825 1.575   0.075 0.825 1.575 LAYER mistlynxlrleg
+QUAD ld_white 0.075 0.45 1.8   0.075 0.825 1.8   0.675 0.525 1.8   0.675 0.45 1.8 LAYER mistlynxlrleg
+TRI ld_white 0.075 0.825 1.8   0.375 0.825 1.8   0.675 0.525 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.525 1.875   0 0.9 1.875   0 0.45 1.875   0.75 0.45 1.875 LAYER mistlynxlrleg
+TRI ld_white 0.75 0.525 1.875   0.375 0.9 1.875   0 0.9 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.825 1.8   0.375 0.825 1.575   0.675 0.525 1.575   0.675 0.525 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.75 0.525 1.5   0.375 0.9 1.5   0.375 0.9 1.875   0.75 0.525 1.875 LAYER mistlynxlrleg
+TRI ld_white -0.0574 1.2057 1.3614   0 1.2 1.35   -0.0574 1.2 1.3614 LAYER mistlynxlrleg
+QUAD ld_white -0.0574 1.2057 1.3614   -0.0574 1.2 1.3614   -0.1061 1.2 1.3939   -0.1061 1.222 1.3939 LAYER mistlynxlrleg
+QUAD ld_white -0.1061 1.222 1.3939   -0.1061 1.2 1.3939   -0.1386 1.2 1.4426   -0.1386 1.2463 1.4426 LAYER mistlynxlrleg
+QUAD ld_white -0.1386 1.2463 1.4426   -0.1386 1.2 1.4426   -0.15 1.2 1.5   -0.15 1.275 1.5 LAYER mistlynxlrleg
+TRI ld_white 0.0574 1.2057 1.3614   0.0574 1.2 1.3614   0 1.2 1.35 LAYER mistlynxlrleg
+QUAD ld_white 0.0574 1.2057 1.3614   0.1061 1.222 1.3939   0.1061 1.2 1.3939   0.0574 1.2 1.3614 LAYER mistlynxlrleg
+QUAD ld_white 0.1061 1.222 1.3939   0.1386 1.2463 1.4426   0.1386 1.2 1.4426   0.1061 1.2 1.3939 LAYER mistlynxlrleg
+QUAD ld_white 0.1386 1.2463 1.4426   0.15 1.275 1.5   0.15 1.2 1.5   0.1386 1.2 1.4426 LAYER mistlynxlrleg
+QUAD ld_white -0.1386 1.2 1.5574   -0.1386 1.275 1.5574   -0.15 1.275 1.5   -0.15 1.2 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.1061 1.2 1.6061   -0.1061 1.275 1.6061   -0.1386 1.275 1.5574   -0.1386 1.2 1.5574 LAYER mistlynxlrleg
+QUAD ld_white -0.0574 1.2 1.6386   -0.0574 1.275 1.6386   -0.1061 1.275 1.6061   -0.1061 1.2 1.6061 LAYER mistlynxlrleg
+QUAD ld_white 0 1.2 1.65   0 1.275 1.65   -0.0574 1.275 1.6386   -0.0574 1.2 1.6386 LAYER mistlynxlrleg
+QUAD ld_white 0.0574 1.2 1.6386   0.0574 1.275 1.6386   0 1.275 1.65   0 1.2 1.65 LAYER mistlynxlrleg
+QUAD ld_white 0.1061 1.2 1.6061   0.1061 1.275 1.6061   0.0574 1.275 1.6386   0.0574 1.2 1.6386 LAYER mistlynxlrleg
+QUAD ld_white 0.1386 1.2 1.5574   0.1386 1.275 1.5574   0.1061 1.275 1.6061   0.1061 1.2 1.6061 LAYER mistlynxlrleg
+QUAD ld_white 0.15 1.2 1.5   0.15 1.275 1.5   0.1386 1.275 1.5574   0.1386 1.2 1.5574 LAYER mistlynxlrleg
+TRI ld_white -0.0431 1.223 1.3961   -0.0431 1.2188 1.3961   0 1.2188 1.3875 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 1.223 1.3961   -0.0795 1.2352 1.4205   -0.0795 1.2188 1.4205   -0.0431 1.2188 1.3961 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 1.2352 1.4205   -0.1039 1.2535 1.4569   -0.1039 1.2188 1.4569   -0.0795 1.2188 1.4205 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 1.2535 1.4569   -0.1125 1.275 1.5   -0.1125 1.2188 1.5   -0.1039 1.2188 1.4569 LAYER mistlynxlrleg
+TRI ld_white 0.0431 1.223 1.3961   0 1.2188 1.3875   0.0431 1.2188 1.3961 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 1.223 1.3961   0.0431 1.2188 1.3961   0.0795 1.2188 1.4205   0.0795 1.2352 1.4205 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 1.2352 1.4205   0.0795 1.2188 1.4205   0.1039 1.2188 1.4569   0.1039 1.2535 1.4569 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 1.2535 1.4569   0.1039 1.2188 1.4569   0.1125 1.2188 1.5   0.1125 1.275 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 1.2188 1.5431   -0.1125 1.2188 1.5   -0.1125 1.275 1.5   -0.1039 1.275 1.5431 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 1.2188 1.5795   -0.1039 1.2188 1.5431   -0.1039 1.275 1.5431   -0.0795 1.275 1.5795 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 1.2188 1.6039   -0.0795 1.2188 1.5795   -0.0795 1.275 1.5795   -0.0431 1.275 1.6039 LAYER mistlynxlrleg
+QUAD ld_white 0 1.2188 1.6125   -0.0431 1.2188 1.6039   -0.0431 1.275 1.6039   0 1.275 1.6125 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 1.2188 1.6039   0 1.2188 1.6125   0 1.275 1.6125   0.0431 1.275 1.6039 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 1.2188 1.5795   0.0431 1.2188 1.6039   0.0431 1.275 1.6039   0.0795 1.275 1.5795 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 1.2188 1.5431   0.0795 1.2188 1.5795   0.0795 1.275 1.5795   0.1039 1.275 1.5431 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 1.2188 1.5   0.1039 1.2188 1.5431   0.1039 1.275 1.5431   0.1125 1.275 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.1125 1.2 1.5   -0.1125 1.2188 1.5   -0.1039 1.2188 1.5431   -0.1039 1.2 1.5431 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 1.2 1.5431   -0.1039 1.2188 1.5431   -0.0795 1.2188 1.5795   -0.0795 1.2 1.5795 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 1.2 1.5795   -0.0795 1.2188 1.5795   -0.0431 1.2188 1.6039   -0.0431 1.2 1.6039 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 1.2 1.6039   -0.0431 1.2188 1.6039   0 1.2188 1.6125   0 1.2 1.6125 LAYER mistlynxlrleg
+QUAD ld_white 0 1.2 1.6125   0 1.2188 1.6125   0.0431 1.2188 1.6039   0.0431 1.2 1.6039 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 1.2 1.6039   0.0431 1.2188 1.6039   0.0795 1.2188 1.5795   0.0795 1.2 1.5795 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 1.2 1.5795   0.0795 1.2188 1.5795   0.1039 1.2188 1.5431   0.1039 1.2 1.5431 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 1.2 1.5431   0.1039 1.2188 1.5431   0.1125 1.2188 1.5   0.1125 1.2 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.1125 1.2 1.5   0.1125 1.2188 1.5   0.1039 1.2188 1.4569   0.1039 1.2 1.4569 LAYER mistlynxlrleg
+QUAD ld_white 0.1039 1.2 1.4569   0.1039 1.2188 1.4569   0.0795 1.2188 1.4205   0.0795 1.2 1.4205 LAYER mistlynxlrleg
+QUAD ld_white 0.0795 1.2 1.4205   0.0795 1.2188 1.4205   0.0431 1.2188 1.3961   0.0431 1.2 1.3961 LAYER mistlynxlrleg
+QUAD ld_white 0.0431 1.2 1.3961   0.0431 1.2188 1.3961   0 1.2188 1.3875   0 1.2 1.3875 LAYER mistlynxlrleg
+QUAD ld_white 0 1.2 1.3875   0 1.2188 1.3875   -0.0431 1.2188 1.3961   -0.0431 1.2 1.3961 LAYER mistlynxlrleg
+QUAD ld_white -0.0431 1.2 1.3961   -0.0431 1.2188 1.3961   -0.0795 1.2188 1.4205   -0.0795 1.2 1.4205 LAYER mistlynxlrleg
+QUAD ld_white -0.0795 1.2 1.4205   -0.0795 1.2188 1.4205   -0.1039 1.2188 1.4569   -0.1039 1.2 1.4569 LAYER mistlynxlrleg
+QUAD ld_white -0.1039 1.2 1.4569   -0.1039 1.2188 1.4569   -0.1125 1.2188 1.5   -0.1125 1.2 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.3 1.275 1.8   -0.3 1.275 1.5   0.3 1.275 1.5   0.3 1.275 1.8 LAYER mistlynxlrleg
+QUAD ld_white -0.3 1.275 1.8   0.3 1.275 1.8   0.3 0.9 1.8   -0.3 0.9 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.975 0.9   -0.3 0.975 0.9   -0.3 0.975 0.825   0.3 0.975 0.825 LAYER mistlynxlrleg
+QUAD ld_white -0.3 1.275 1.5   -0.3 0.975 0.9   0.3 0.975 0.9   0.3 1.275 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.9 0.825   0.3 0.975 0.825   -0.3 0.975 0.825   -0.3 0.9 0.825 LAYER mistlynxlrleg
+QUAD ld_white -0.375 1.35 1.875   0.375 1.35 1.875   0.375 1.35 1.5   -0.375 1.35 1.5 LAYER mistlynxlrleg
+QUAD ld_white -0.375 1.35 1.875   -0.375 0.9 1.875   0.375 0.9 1.875   0.375 1.35 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.9 0.75   -0.375 0.9 0.75   -0.375 0.975 0.75   0.375 0.975 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.9 1.875   -0.3 0.9 1.8   0.3 0.9 1.8   0.375 0.9 1.875 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.9 1.875   0.3 0.9 1.8   0.3 0.9 0.825   0.375 0.9 0.75 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.9 0.75   0.3 0.9 0.825   -0.3 0.9 0.825   -0.375 0.9 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.9 0.75   -0.3 0.9 0.825   -0.3 0.9 1.8   -0.375 0.9 1.875 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.9 1.875   -0.375 1.35 1.875   -0.375 0.975 0.75   -0.375 0.9 0.75 LAYER mistlynxlrleg
+TRI ld_white -0.375 1.35 1.875   -0.375 1.35 1.5   -0.375 0.975 0.75 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.9 0.825   -0.3 0.975 0.825   -0.3 0.975 0.9   -0.3 0.9 1.8 LAYER mistlynxlrleg
+QUAD ld_white -0.3 0.9 1.8   -0.3 0.975 0.9   -0.3 1.275 1.5   -0.3 1.275 1.8 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.9 1.8   0.3 0.975 0.9   0.3 0.975 0.825   0.3 0.9 0.825 LAYER mistlynxlrleg
+QUAD ld_white 0.3 0.975 0.9   0.3 0.9 1.8   0.3 1.275 1.8   0.3 1.275 1.5 LAYER mistlynxlrleg
+QUAD ld_white 0.375 0.9 0.75   0.375 0.975 0.75   0.375 1.35 1.875   0.375 0.9 1.875 LAYER mistlynxlrleg
+TRI ld_white 0.375 0.975 0.75   0.375 1.35 1.5   0.375 1.35 1.875 LAYER mistlynxlrleg
+QUAD ld_white -0.375 0.975 0.75   -0.375 1.35 1.5   0.375 1.35 1.5   0.375 0.975 0.75 LAYER mistlynxlrleg
+

@@ -1,0 +1,916 @@
+﻿# Imported from LDraw: JennerIIC-Foot.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_light_gray COLOR #9BA19D ROUGH 0.44 METAL 0.58
+
+LAYER jenneriic_foot
+
+# --- Sub-model / Layer: jenneriic_foot (4 joined blocks, 901 detail faces) ---
+BOX ld_light_gray POS 0.375 0.3989 -1.348 SIZE 0.0375 0.0852 0.0415 LAYER jenneriic_foot
+BOX ld_light_gray POS -0.375 0.3989 -1.348 SIZE 0.0375 0.0852 0.0415 LAYER jenneriic_foot
+BOX ld_dark_gray POS 0 0.15 -0.75 SIZE 0.75 0.3 0.375 LAYER jenneriic_foot
+BOX ld_light_gray POS 0 0.075 0.9375 SIZE 0.75 0.15 1.5 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6693 -0.15 -0.3088   -0.675 -0.15 -0.2625   -0.675 -0.15 -0.3375 LAYER jenneriic_foot
+TRI ld_dark_gray -0.653 -0.15 -0.2845   -0.675 -0.15 -0.2625   -0.6693 -0.15 -0.3088 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6287 -0.15 -0.2682   -0.675 -0.15 -0.2625   -0.653 -0.15 -0.2845 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6 -0.15 -0.2625   -0.675 -0.15 -0.2625   -0.6287 -0.15 -0.2682 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6693 -0.15 -0.3088   0.675 -0.15 -0.3375   0.675 -0.15 -0.2625 LAYER jenneriic_foot
+TRI ld_dark_gray 0.653 -0.15 -0.2845   0.6693 -0.15 -0.3088   0.675 -0.15 -0.2625 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6287 -0.15 -0.2682   0.653 -0.15 -0.2845   0.675 -0.15 -0.2625 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6 -0.15 -0.2625   0.6287 -0.15 -0.2682   0.675 -0.15 -0.2625 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6655 -0.15 -0.1412   0.675 -0.15 -0.1875   0.6688 -0.15 -0.1125 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6512 -0.15 -0.1655   0.675 -0.15 -0.1875   0.6655 -0.15 -0.1412 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6282 -0.15 -0.1818   0.675 -0.15 -0.1875   0.6512 -0.15 -0.1655 LAYER jenneriic_foot
+TRI ld_dark_gray 0.6 -0.15 -0.1875   0.675 -0.15 -0.1875   0.6282 -0.15 -0.1818 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6655 -0.15 -0.1412   -0.6688 -0.15 -0.1125   -0.675 -0.15 -0.1875 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6512 -0.15 -0.1655   -0.6655 -0.15 -0.1412   -0.675 -0.15 -0.1875 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6282 -0.15 -0.1818   -0.6512 -0.15 -0.1655   -0.675 -0.15 -0.1875 LAYER jenneriic_foot
+TRI ld_dark_gray -0.6 -0.15 -0.1875   -0.6282 -0.15 -0.1818   -0.675 -0.15 -0.1875 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 -0.15 1.6125   -0.5606 -0.15 1.6412   -0.5687 -0.15 1.6125 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 -0.15 1.6125   -0.5423 -0.15 1.6655   -0.5606 -0.15 1.6412 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 -0.15 1.6125   -0.5167 -0.15 1.6818   -0.5423 -0.15 1.6655 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 -0.15 1.6125   -0.4875 -0.15 1.6875   -0.5167 -0.15 1.6818 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 -0.15 1.6125   0.5687 -0.15 1.6125   0.5606 -0.15 1.6412 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 -0.15 1.6125   0.5606 -0.15 1.6412   0.5423 -0.15 1.6655 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 -0.15 1.6125   0.5423 -0.15 1.6655   0.5167 -0.15 1.6818 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 -0.15 1.6125   0.5167 -0.15 1.6818   0.4875 -0.15 1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.75 -0.15 -1.6875   0.675 -0.15 -1.6125   -0.675 -0.15 -1.6125   -0.75 -0.15 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.75 -0.15 -0.5625   0.675 -0.15 -0.1875   0.675 -0.15 -1.6125   0.75 -0.15 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 -0.15 -1.6875   -0.675 -0.15 -1.6125   -0.675 -0.15 -0.1875   -0.75 -0.15 -0.5625 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5687 -0.15 1.6125   0.525 -0.15 1.6125   0.675 -0.15 -0.1875   0.75 -0.15 -0.5625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 -0.15 -0.5625   -0.675 -0.15 -0.1875   -0.525 -0.15 1.6125   -0.5687 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.4937 -0.15 1.6125   0.4875 -0.15 1.6875   -0.4875 -0.15 1.6875   -0.4937 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.675 -0.15 -0.2625   -0.6 -0.15 -0.2625   -0.6 -0.15 -0.1875   -0.675 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.675 -0.15 -0.1875   0.6 -0.15 -0.1875   0.6 -0.15 -0.2625   0.675 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 -0.1875   -0.6 -0.15 -0.1875   -0.6 -0.15 -0.2625   -0.375 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6 -0.15 -0.2625   -0.6 -0.075 -0.2625   -0.375 -0.075 -0.2625   -0.375 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 -0.1875   -0.375 -0.075 -0.1875   -0.6 -0.075 -0.1875   -0.6 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6 -0.15 -0.1875   0.375 -0.15 -0.1875   0.375 -0.15 -0.2625   0.6 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.375 -0.15 -0.2625   0.375 -0.075 -0.2625   0.6 -0.075 -0.2625   0.6 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6 -0.15 -0.1875   0.6 -0.075 -0.1875   0.375 -0.075 -0.1875   0.375 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 -0.1875   -0.3199 -0.15 -0.2426   -0.3 -0.15 -0.2227   -0.3 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 -0.2625   -0.3398 -0.15 -0.2625   -0.3199 -0.15 -0.2426   -0.375 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.3 -0.15 -0.1875   0.3 -0.15 -0.2227   0.3199 -0.15 -0.2426   0.375 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.375 -0.15 -0.1875   0.3199 -0.15 -0.2426   0.3398 -0.15 -0.2625   0.375 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.3 -0.15 -0.1875   -0.3 -0.15 1.6125   -0.375 -0.15 1.6125   -0.375 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 1.6125   -0.375 -0.075 1.6125   -0.375 -0.075 -0.1875   -0.375 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.3 -0.15 -0.1875   -0.3 -0.075 -0.1875   -0.3 -0.075 1.6125   -0.3 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.375 -0.15 -0.1875   0.375 -0.15 1.6125   0.3 -0.15 1.6125   0.3 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.3 -0.15 1.6125   0.3 -0.075 1.6125   0.3 -0.075 -0.1875   0.3 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.375 -0.15 -0.1875   0.375 -0.075 -0.1875   0.375 -0.075 1.6125   0.375 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.675 -0.075 -1.6125   0.675 -0.075 -0.2625   -0.675 -0.075 -0.2625   -0.675 -0.075 -1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.3 -0.075 1.6125   -0.3 -0.075 1.6125   -0.3 -0.075 -0.2625   0.3 -0.075 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.525 -0.075 1.6125   0.375 -0.075 1.6125   0.375 -0.075 -0.1875   0.675 -0.075 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.675 -0.075 -0.1875   -0.375 -0.075 -0.1875   -0.375 -0.075 1.6125   -0.525 -0.075 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 0 -1.6875   -0.75 0 -0.5625   0.75 0 -0.5625   0.75 0 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5687 0 1.6125   0.75 0 -0.5625   -0.75 0 -0.5625   -0.5687 0 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.4937 0 1.6125   -0.4875 0 1.6875   0.4875 0 1.6875   0.4937 0 1.6125 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 0 1.6125   -0.5687 0 1.6125   -0.5606 0 1.6412 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 0 1.6125   -0.5606 0 1.6412   -0.5423 0 1.6655 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 0 1.6125   -0.5423 0 1.6655   -0.5167 0 1.6818 LAYER jenneriic_foot
+TRI ld_dark_gray -0.4937 0 1.6125   -0.5167 0 1.6818   -0.4875 0 1.6875 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 0 1.6125   0.5606 0 1.6412   0.5687 0 1.6125 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 0 1.6125   0.5423 0 1.6655   0.5606 0 1.6412 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 0 1.6125   0.5167 0 1.6818   0.5423 0 1.6655 LAYER jenneriic_foot
+TRI ld_dark_gray 0.4937 0 1.6125   0.4875 0 1.6875   0.5167 0 1.6818 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.675 -0.075 -1.6125   -0.675 -0.15 -1.6125   0.675 -0.15 -1.6125   0.675 -0.075 -1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.675 -0.075 -1.6125   0.675 -0.15 -1.6125   0.675 -0.15 -0.3375   0.675 -0.075 -0.3375 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.675 -0.15 -1.6125   -0.675 -0.075 -1.6125   -0.675 -0.075 -0.3375   -0.675 -0.15 -0.3375 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.675 -0.15 -0.3375   -0.675 -0.075 -0.3375   -0.6693 -0.075 -0.3088   -0.6693 -0.15 -0.3088 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6693 -0.15 -0.3088   -0.6693 -0.075 -0.3088   -0.653 -0.075 -0.2845   -0.653 -0.15 -0.2845 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.653 -0.15 -0.2845   -0.653 -0.075 -0.2845   -0.6287 -0.075 -0.2682   -0.6287 -0.15 -0.2682 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6287 -0.15 -0.2682   -0.6287 -0.075 -0.2682   -0.6 -0.075 -0.2625   -0.6 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.3 -0.15 -0.2227   -0.3 -0.075 -0.2227   -0.3 -0.075 -0.1875   -0.3 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 -0.2625   -0.375 -0.075 -0.2625   -0.3398 -0.075 -0.2625   -0.3398 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.247 -0.1499 -0.2758   -0.2867 -0.1499 -0.3155   -0.2867 -0.0751 -0.3155   -0.247 -0.0751 -0.2758 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.2867 -0.1499 -0.3155   -0.3398 -0.1499 -0.2625   -0.3398 -0.0751 -0.2625   -0.2867 -0.0751 -0.3155 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.247 -0.0751 -0.2758   -0.3 -0.0751 -0.2227   -0.3 -0.1499 -0.2227   -0.247 -0.1499 -0.2758 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.247 -0.1499 -0.2758   -0.3 -0.1499 -0.2227   -0.3398 -0.1499 -0.2625   -0.2867 -0.1499 -0.3155 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.3 -0.15 -0.2227   0.3 -0.15 -0.1875   0.3 -0.075 -0.1875   0.3 -0.075 -0.2227 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.3398 -0.15 -0.2625   0.3398 -0.075 -0.2625   0.375 -0.075 -0.2625   0.375 -0.15 -0.2625 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.2867 -0.1499 -0.3155   0.247 -0.1499 -0.2758   0.247 -0.0751 -0.2758   0.2867 -0.0751 -0.3155 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.247 -0.1499 -0.2758   0.3 -0.1499 -0.2227   0.3 -0.0751 -0.2227   0.247 -0.0751 -0.2758 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.2867 -0.0751 -0.3155   0.3398 -0.0751 -0.2625   0.3398 -0.1499 -0.2625   0.2867 -0.1499 -0.3155 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.2867 -0.1499 -0.3155   0.3398 -0.1499 -0.2625   0.3 -0.1499 -0.2227   0.247 -0.1499 -0.2758 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.3 -0.075 1.6125   0.3 -0.075 1.6125   0.3 -0.15 1.6125   -0.3 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.675 -0.15 -0.3375   0.6693 -0.15 -0.3088   0.6693 -0.075 -0.3088   0.675 -0.075 -0.3375 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6693 -0.15 -0.3088   0.653 -0.15 -0.2845   0.653 -0.075 -0.2845   0.6693 -0.075 -0.3088 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.653 -0.15 -0.2845   0.6287 -0.15 -0.2682   0.6287 -0.075 -0.2682   0.653 -0.075 -0.2845 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6287 -0.15 -0.2682   0.6 -0.15 -0.2625   0.6 -0.075 -0.2625   0.6287 -0.075 -0.2682 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6688 -0.15 -0.1125   0.6688 -0.075 -0.1125   0.6655 -0.075 -0.1412   0.6655 -0.15 -0.1412 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6655 -0.15 -0.1412   0.6655 -0.075 -0.1412   0.6512 -0.075 -0.1655   0.6512 -0.15 -0.1655 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6512 -0.15 -0.1655   0.6512 -0.075 -0.1655   0.6282 -0.075 -0.1818   0.6282 -0.15 -0.1818 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.6282 -0.15 -0.1818   0.6282 -0.075 -0.1818   0.6 -0.075 -0.1875   0.6 -0.15 -0.1875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.375 -0.075 1.6125   0.525 -0.075 1.6125   0.525 -0.15 1.6125   0.375 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.525 -0.075 1.6125   0.6688 -0.075 -0.1125   0.6688 -0.15 -0.1125   0.525 -0.15 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6688 -0.15 -0.1125   -0.6655 -0.15 -0.1412   -0.6655 -0.075 -0.1412   -0.6688 -0.075 -0.1125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6655 -0.15 -0.1412   -0.6512 -0.15 -0.1655   -0.6512 -0.075 -0.1655   -0.6655 -0.075 -0.1412 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6512 -0.15 -0.1655   -0.6282 -0.15 -0.1818   -0.6282 -0.075 -0.1818   -0.6512 -0.075 -0.1655 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.6282 -0.15 -0.1818   -0.6 -0.15 -0.1875   -0.6 -0.075 -0.1875   -0.6282 -0.075 -0.1818 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.375 -0.15 1.6125   -0.525 -0.15 1.6125   -0.525 -0.075 1.6125   -0.375 -0.075 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.525 -0.15 1.6125   -0.6688 -0.15 -0.1125   -0.6688 -0.075 -0.1125   -0.525 -0.075 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 0 -1.6875   0.75 0 -1.6875   0.75 -0.15 -1.6875   -0.75 -0.15 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.75 0 -1.6875   0.75 0 -0.5625   0.75 -0.15 -0.5625   0.75 -0.15 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 -0.15 -1.6875   -0.75 -0.15 -0.5625   -0.75 0 -0.5625   -0.75 0 -1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.75 -0.15 -0.5625   -0.5687 -0.15 1.6125   -0.5687 0 1.6125   -0.75 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.5687 -0.15 1.6125   -0.5606 -0.15 1.6412   -0.5606 0 1.6412   -0.5687 0 1.6125 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.5606 -0.15 1.6412   -0.5423 -0.15 1.6655   -0.5423 0 1.6655   -0.5606 0 1.6412 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.5423 -0.15 1.6655   -0.5167 -0.15 1.6818   -0.5167 0 1.6818   -0.5423 0 1.6655 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.5167 -0.15 1.6818   -0.4875 -0.15 1.6875   -0.4875 0 1.6875   -0.5167 0 1.6818 LAYER jenneriic_foot
+QUAD ld_dark_gray -0.4875 -0.15 1.6875   0.4875 -0.15 1.6875   0.4875 0 1.6875   -0.4875 0 1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5687 -0.15 1.6125   0.5687 0 1.6125   0.5606 0 1.6412   0.5606 -0.15 1.6412 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5606 -0.15 1.6412   0.5606 0 1.6412   0.5423 0 1.6655   0.5423 -0.15 1.6655 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5423 -0.15 1.6655   0.5423 0 1.6655   0.5167 0 1.6818   0.5167 -0.15 1.6818 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5167 -0.15 1.6818   0.5167 0 1.6818   0.4875 0 1.6875   0.4875 -0.15 1.6875 LAYER jenneriic_foot
+QUAD ld_dark_gray 0.5687 -0.15 1.6125   0.75 -0.15 -0.5625   0.75 0 -0.5625   0.5687 0 1.6125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.5438 0 -0.6375   0.5813 0 -0.6375   0.5813 0 -0.5625   0.5438 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.5438 0 -0.6375   0.5438 0.375 -0.6375   0.5813 0.375 -0.6375   0.5813 0 -0.6375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.5438 0 -0.5625   0.5438 0.375 -0.5625   0.5438 0.375 -0.6375   0.5438 0 -0.6375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.5813 0 -0.5625   0.5813 0.375 -0.5625   0.5438 0.375 -0.5625   0.5438 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.5813 0 -0.6375   0.5813 0.375 -0.6375   0.5813 0.375 -0.5625   0.5813 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.5813 0 -0.6375   -0.5438 0 -0.6375   -0.5438 0 -0.5625   -0.5813 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.5813 0 -0.6375   -0.5813 0.375 -0.6375   -0.5438 0.375 -0.6375   -0.5438 0 -0.6375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.5813 0 -0.5625   -0.5813 0.375 -0.5625   -0.5813 0.375 -0.6375   -0.5813 0 -0.6375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.5438 0 -0.5625   -0.5438 0.375 -0.5625   -0.5813 0.375 -0.5625   -0.5813 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.5438 0 -0.6375   -0.5438 0.375 -0.6375   -0.5438 0.375 -0.5625   -0.5438 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 -0.3938   0.375 0 -0.3938   0.375 0 -0.3563   0.3 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 -0.3938   0.3 0.225 -0.3938   0.375 0.225 -0.3938   0.375 0 -0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 -0.3563   0.3 0.225 -0.3563   0.3 0.225 -0.3938   0.3 0 -0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 -0.3563   0.375 0.225 -0.3563   0.3 0.225 -0.3563   0.3 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 -0.3938   0.375 0.225 -0.3938   0.375 0.225 -0.3563   0.375 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.3938   -0.3 0 -0.3938   -0.3 0 -0.3563   -0.375 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.3938   -0.375 0.225 -0.3938   -0.3 0.225 -0.3938   -0.3 0 -0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.3563   -0.375 0.225 -0.3563   -0.375 0.225 -0.3938   -0.375 0 -0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0 -0.3563   -0.3 0.225 -0.3563   -0.375 0.225 -0.3563   -0.375 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0 -0.3938   -0.3 0.225 -0.3938   -0.3 0.225 -0.3563   -0.3 0 -0.3563 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 -0.0188   0.375 0 -0.0188   0.375 0 0.0188   0.3 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 -0.0188   0.3 0.225 -0.0188   0.375 0.225 -0.0188   0.375 0 -0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0 0.0188   0.3 0.225 0.0188   0.3 0.225 -0.0188   0.3 0 -0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 0.0188   0.375 0.225 0.0188   0.3 0.225 0.0188   0.3 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 -0.0188   0.375 0.225 -0.0188   0.375 0.225 0.0188   0.375 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.0188   -0.3 0 -0.0188   -0.3 0 0.0188   -0.375 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.0188   -0.375 0.225 -0.0188   -0.3 0.225 -0.0188   -0.3 0 -0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 0.0188   -0.375 0.225 0.0188   -0.375 0.225 -0.0188   -0.375 0 -0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0 0.0188   -0.3 0.225 0.0188   -0.375 0.225 0.0188   -0.375 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0 -0.0188   -0.3 0.225 -0.0188   -0.3 0.225 0.0188   -0.3 0 0.0188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.225 -0.4875   0.375 0.225 -0.4875   0.375 0.225 0.1125   -0.375 0.225 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.225 -0.4875   -0.375 0 -0.4875   0.375 0 -0.4875   0.375 0.225 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.225 0.1125   -0.375 0 0.1125   -0.375 0 -0.4875   -0.375 0.225 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.225 0.1125   0.375 0 0.1125   -0.375 0 0.1125   -0.375 0.225 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.225 -0.4875   0.375 0 -0.4875   0.375 0 0.1125   0.375 0.225 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.45 0.375 -0.8625   0.675 0.375 -0.8625   0.675 0.375 -0.5625   0.45 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.45 0.375 -0.8625   0.45 0 -0.8625   0.675 0 -0.8625   0.675 0.375 -0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.45 0.375 -0.5625   0.45 0 -0.5625   0.45 0 -0.8625   0.45 0.375 -0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.675 0.375 -0.5625   0.675 0 -0.5625   0.45 0 -0.5625   0.45 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.675 0.375 -0.8625   0.675 0 -0.8625   0.675 0 -0.5625   0.675 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.675 0.375 -0.8625   -0.45 0.375 -0.8625   -0.45 0.375 -0.5625   -0.675 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.675 0.375 -0.8625   -0.675 0 -0.8625   -0.45 0 -0.8625   -0.45 0.375 -0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.675 0.375 -0.5625   -0.675 0 -0.5625   -0.675 0 -0.8625   -0.675 0.375 -0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.45 0.375 -0.5625   -0.45 0 -0.5625   -0.675 0 -0.5625   -0.675 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.45 0.375 -0.8625   -0.45 0 -0.8625   -0.45 0 -0.5625   -0.45 0.375 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.3 -0.5625   -0.375 0.3 0.1875   0.375 0.3 0.1875   0.375 0.3 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0 -0.9375   0.675 0 -0.8625   0.45 0 -0.8625   0.375 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.9375   -0.45 0 -0.8625   -0.675 0 -0.8625   -0.75 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0 -0.5625   0.675 0 -0.5625   0.675 0 -0.8625   0.75 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0 -0.5625   -0.75 0 -0.9375   -0.675 0 -0.8625   -0.675 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 -0.5625   0.375 0 -0.9375   0.45 0 -0.8625   0.45 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.5625   -0.45 0 -0.5625   -0.45 0 -0.8625   -0.375 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0 -0.5625   0.6686 0 -0.4875   -0.6686 0 -0.4875   -0.75 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0 -0.5625   0.4313 0 0.3938   0.4313 0 0.225   0.6686 0 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0 -0.5625   -0.6686 0 -0.4875   -0.4313 0 0.225   -0.4313 0 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.4313 0 -0.4875   0.4313 0 0.3938   0.375 0 0.3938   0.375 0 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.4313 0 -0.4875   -0.375 0 -0.4875   -0.375 0 0.3938   -0.4313 0 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 0.1875   -0.375 0 0.1125   0.375 0 0.1125   0.375 0 0.1875 LAYER jenneriic_foot
+TRI ld_light_gray 0.6686 0.375 -0.4875   0.4313 0.375 0.225   0.4313 0.375 -0.4875 LAYER jenneriic_foot
+TRI ld_light_gray -0.6686 0.375 -0.4875   -0.4313 0.375 -0.4875   -0.4313 0.375 0.225 LAYER jenneriic_foot
+TRI ld_light_gray 0.75 0.45 -0.5625   0.375 0.45 0.3938   0.4313 0.45 0.3938 LAYER jenneriic_foot
+TRI ld_light_gray -0.75 0.45 -0.5625   -0.4313 0.45 0.3938   -0.375 0.45 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0.45 -0.9375   0.375 0.45 -0.9375   0.375 0.45 0.3938   0.75 0.45 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0.45 -0.9375   -0.75 0.45 -0.5625   -0.375 0.45 0.3938   -0.375 0.45 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.6686 0 -0.4875   0.4313 0 0.225   0.4313 0.375 0.225   0.6686 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.4313 0 0.225   0.4313 0 -0.4875   0.4313 0.375 -0.4875   0.4313 0.375 0.225 LAYER jenneriic_foot
+QUAD ld_light_gray 0.4313 0 -0.4875   0.6686 0 -0.4875   0.6686 0.375 -0.4875   0.4313 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.6686 0 -0.4875   -0.6686 0.375 -0.4875   -0.4313 0.375 0.225   -0.4313 0 0.225 LAYER jenneriic_foot
+QUAD ld_light_gray -0.4313 0 -0.4875   -0.4313 0 0.225   -0.4313 0.375 0.225   -0.4313 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.6686 0 -0.4875   -0.4313 0 -0.4875   -0.4313 0.375 -0.4875   -0.6686 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0 -0.5625   -0.375 0.3 -0.5625   0.375 0.3 -0.5625   0.375 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0 0.1875   0.375 0.3 0.1875   -0.375 0.3 0.1875   -0.375 0 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0.45 -0.9375   0.75 0.45 -0.5625   0.75 0 -0.5625   0.75 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.75 0.45 -0.5625   0.4313 0.45 0.3938   0.4313 0 0.3938   0.75 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.4313 0.45 0.3938   0.375 0.45 0.3938   0.375 0 0.3938   0.4313 0 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.45 0.3938   0.375 0.45 -0.9375   0.375 0 -0.9375   0.375 0 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.45 -0.9375   0.75 0.45 -0.9375   0.75 0 -0.9375   0.375 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0.45 -0.5625   -0.75 0.45 -0.9375   -0.75 0 -0.9375   -0.75 0 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0.45 -0.5625   -0.75 0 -0.5625   -0.4313 0 0.3938   -0.4313 0.45 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.45 0.3938   -0.4313 0.45 0.3938   -0.4313 0 0.3938   -0.375 0 0.3938 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.45 -0.9375   -0.375 0.45 0.3938   -0.375 0 0.3938   -0.375 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.75 0.45 -0.9375   -0.375 0.45 -0.9375   -0.375 0 -0.9375   -0.75 0 -0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1039 0.375 0.5194   0.1125 0.375 0.5625   0.1125 0.525 0.5625   0.1039 0.525 0.5194 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0795 0.375 0.483   0.1039 0.375 0.5194   0.1039 0.525 0.5194   0.0795 0.525 0.483 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0431 0.375 0.4586   0.0795 0.375 0.483   0.0795 0.525 0.483   0.0431 0.525 0.4586 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.375 0.45   0.0431 0.375 0.4586   0.0431 0.525 0.4586   0 0.525 0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0431 0.375 0.4586   0 0.375 0.45   0 0.525 0.45   -0.0431 0.525 0.4586 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0795 0.375 0.483   -0.0431 0.375 0.4586   -0.0431 0.525 0.4586   -0.0795 0.525 0.483 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1039 0.375 0.5194   -0.0795 0.375 0.483   -0.0795 0.525 0.483   -0.1039 0.525 0.5194 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.375 0.5625   -0.1039 0.375 0.5194   -0.1039 0.525 0.5194   -0.1125 0.525 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1039 0.375 0.6056   0.1039 0.4125 0.6056   0.1125 0.4125 0.5625   0.1125 0.375 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0795 0.375 0.642   0.0795 0.4125 0.642   0.1039 0.4125 0.6056   0.1039 0.375 0.6056 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0431 0.375 0.6664   0.0431 0.4125 0.6664   0.0795 0.4125 0.642   0.0795 0.375 0.642 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.375 0.675   0 0.4125 0.675   0.0431 0.4125 0.6664   0.0431 0.375 0.6664 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0431 0.375 0.6664   -0.0431 0.4125 0.6664   0 0.4125 0.675   0 0.375 0.675 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0795 0.375 0.642   -0.0795 0.4125 0.642   -0.0431 0.4125 0.6664   -0.0431 0.375 0.6664 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1039 0.375 0.6056   -0.1039 0.4125 0.6056   -0.0795 0.4125 0.642   -0.0795 0.375 0.642 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.375 0.5625   -0.1125 0.4125 0.5625   -0.1039 0.4125 0.6056   -0.1039 0.375 0.6056 LAYER jenneriic_foot
+TRI ld_light_gray 0.0431 0.4211 0.6664   0.0431 0.4125 0.6664   0 0.4125 0.675 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0431 0.4211 0.6664   0.0795 0.4455 0.642   0.0795 0.4125 0.642   0.0431 0.4125 0.6664 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0795 0.4455 0.642   0.1039 0.4819 0.6056   0.1039 0.4125 0.6056   0.0795 0.4125 0.642 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1039 0.4819 0.6056   0.1125 0.525 0.5625   0.1125 0.4125 0.5625   0.1039 0.4125 0.6056 LAYER jenneriic_foot
+TRI ld_light_gray -0.0431 0.4211 0.6664   0 0.4125 0.675   -0.0431 0.4125 0.6664 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0431 0.4211 0.6664   -0.0431 0.4125 0.6664   -0.0795 0.4125 0.642   -0.0795 0.4455 0.642 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0795 0.4455 0.642   -0.0795 0.4125 0.642   -0.1039 0.4125 0.6056   -0.1039 0.4819 0.6056 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1039 0.4819 0.6056   -0.1039 0.4125 0.6056   -0.1125 0.4125 0.5625   -0.1125 0.525 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1386 0.375 0.5051   0.1386 0.525 0.5051   0.15 0.525 0.5625   0.15 0.375 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1061 0.375 0.4564   0.1061 0.525 0.4564   0.1386 0.525 0.5051   0.1386 0.375 0.5051 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0574 0.375 0.4239   0.0574 0.525 0.4239   0.1061 0.525 0.4564   0.1061 0.375 0.4564 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.375 0.4125   0 0.525 0.4125   0.0574 0.525 0.4239   0.0574 0.375 0.4239 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0574 0.375 0.4239   -0.0574 0.525 0.4239   0 0.525 0.4125   0 0.375 0.4125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1061 0.375 0.4564   -0.1061 0.525 0.4564   -0.0574 0.525 0.4239   -0.0574 0.375 0.4239 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1386 0.375 0.5051   -0.1386 0.525 0.5051   -0.1061 0.525 0.4564   -0.1061 0.375 0.4564 LAYER jenneriic_foot
+QUAD ld_light_gray -0.15 0.375 0.5625   -0.15 0.525 0.5625   -0.1386 0.525 0.5051   -0.1386 0.375 0.5051 LAYER jenneriic_foot
+TRI ld_light_gray 0.0574 0.3864 0.7011   0 0.375 0.7125   0.0574 0.375 0.7011 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0574 0.3864 0.7011   0.0574 0.375 0.7011   0.1061 0.375 0.6686   0.1061 0.4189 0.6686 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1061 0.4189 0.6686   0.1061 0.375 0.6686   0.1386 0.375 0.6199   0.1386 0.4676 0.6199 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1386 0.4676 0.6199   0.1386 0.375 0.6199   0.15 0.375 0.5625   0.15 0.525 0.5625 LAYER jenneriic_foot
+TRI ld_light_gray -0.0574 0.3864 0.7011   -0.0574 0.375 0.7011   0 0.375 0.7125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0574 0.3864 0.7011   -0.1061 0.4189 0.6686   -0.1061 0.375 0.6686   -0.0574 0.375 0.7011 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1061 0.4189 0.6686   -0.1386 0.4676 0.6199   -0.1386 0.375 0.6199   -0.1061 0.375 0.6686 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1386 0.4676 0.6199   -0.15 0.525 0.5625   -0.15 0.375 0.5625   -0.1386 0.375 0.6199 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1039 0.525 0.5194   0.1125 0.525 0.5625   -0.1125 0.525 0.5625   -0.1039 0.525 0.5194 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0795 0.525 0.483   0.1039 0.525 0.5194   -0.1039 0.525 0.5194   -0.0795 0.525 0.483 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0431 0.525 0.4586   0.0795 0.525 0.483   -0.0795 0.525 0.483   -0.0431 0.525 0.4586 LAYER jenneriic_foot
+TRI ld_light_gray 0 0.525 0.45   0.0431 0.525 0.4586   -0.0431 0.525 0.4586 LAYER jenneriic_foot
+TRI ld_light_gray 0.1386 0.525 0.5051   0.15 0.525 0.4125   0.15 0.525 0.5625 LAYER jenneriic_foot
+TRI ld_light_gray 0.1061 0.525 0.4564   0.15 0.525 0.4125   0.1386 0.525 0.5051 LAYER jenneriic_foot
+TRI ld_light_gray 0.0574 0.525 0.4239   0.15 0.525 0.4125   0.1061 0.525 0.4564 LAYER jenneriic_foot
+TRI ld_light_gray 0 0.525 0.4125   0.15 0.525 0.4125   0.0574 0.525 0.4239 LAYER jenneriic_foot
+TRI ld_light_gray -0.0574 0.525 0.4239   -0.15 0.525 0.4125   0 0.525 0.4125 LAYER jenneriic_foot
+TRI ld_light_gray -0.1061 0.525 0.4564   -0.15 0.525 0.4125   -0.0574 0.525 0.4239 LAYER jenneriic_foot
+TRI ld_light_gray -0.1386 0.525 0.5051   -0.15 0.525 0.4125   -0.1061 0.525 0.4564 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.525 0.5625   -0.15 0.525 0.4125   -0.1386 0.525 0.5051 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1039 0.4819 0.6056   -0.1039 0.4819 0.6056   -0.1125 0.525 0.5625   0.1125 0.525 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0795 0.4455 0.642   -0.0795 0.4455 0.642   -0.1039 0.4819 0.6056   0.1039 0.4819 0.6056 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0431 0.4211 0.6664   -0.0431 0.4211 0.6664   -0.0795 0.4455 0.642   0.0795 0.4455 0.642 LAYER jenneriic_foot
+TRI ld_light_gray 0 0.4125 0.675   -0.0431 0.4211 0.6664   0.0431 0.4211 0.6664 LAYER jenneriic_foot
+TRI ld_light_gray 0.1386 0.4676 0.6199   0.15 0.525 0.5625   0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray 0.1061 0.4189 0.6686   0.1386 0.4676 0.6199   0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray 0.0574 0.3864 0.7011   0.1061 0.4189 0.6686   0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray 0 0.375 0.7125   0.0574 0.3864 0.7011   0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray -0.0574 0.3864 0.7011   0 0.375 0.7125   -0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray -0.1061 0.4189 0.6686   -0.0574 0.3864 0.7011   -0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray -0.1386 0.4676 0.6199   -0.1061 0.4189 0.6686   -0.15 0.375 0.7125 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.525 0.5625   -0.1386 0.4676 0.6199   -0.15 0.375 0.7125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.525 0.2625   -0.3 0.15 0.2625   0.3 0.15 0.2625   0.3 0.525 0.2625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.525 0.2625   0.3 0.15 0.2625   0.3 0.15 0.5625   0.3 0.525 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.15 0.2625   -0.3 0.525 0.2625   -0.3 0.525 0.5625   -0.3 0.15 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.15 0.525 0.4125   -0.15 0.525 0.5625   -0.3 0.525 0.5625   -0.3 0.525 0.2625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.15 0.525 0.5625   0.15 0.525 0.4125   0.3 0.525 0.2625   0.3 0.525 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.525 0.2625   0.15 0.525 0.4125   0 0.525 0.4125   -0.3 0.525 0.2625 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.525 0.4125   -0.3 0.525 0.2625   0 0.525 0.4125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.15 0.8625   -0.3 0.15 0.8625   -0.3 0.225 0.8625   0.3 0.225 0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.15 0.375 0.7125   0.15 0.525 0.5625   0.3 0.525 0.5625   0.3 0.225 0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.375 0.7125   0.15 0.375 0.7125   0.3 0.225 0.8625   -0.3 0.225 0.8625 LAYER jenneriic_foot
+TRI ld_light_gray 0 0.375 0.7125   -0.3 0.225 0.8625   -0.15 0.375 0.7125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.225 0.8625   -0.3 0.525 0.5625   -0.15 0.525 0.5625   -0.15 0.375 0.7125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.525 0.5625   0.3 0.15 0.5625   0.3 0.15 0.8625   0.3 0.225 0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.15 0.8625   -0.3 0.15 0.5625   -0.3 0.525 0.5625   -0.3 0.225 0.8625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.6 0.1875   -0.375 0.6 0.1875   -0.375 0.6 0.5625   0.375 0.6 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.6 0.1875   -0.375 0.15 0.1875   -0.375 0.15 0.5625   -0.375 0.6 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.6 0.5625   0.375 0.15 0.5625   0.375 0.15 0.1875   0.375 0.6 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.6 0.1875   0.375 0.15 0.1875   -0.375 0.15 0.1875   -0.375 0.6 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.15 0.9375   0.375 0.15 0.9375   0.375 0.225 0.9375   -0.375 0.225 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.15 0.5625   0.375 0.6 0.5625   0.375 0.225 0.9375   0.375 0.15 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.225 0.9375   -0.375 0.6 0.5625   -0.375 0.15 0.5625   -0.375 0.15 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.15 0.9375   -0.3 0.15 0.8625   0.3 0.15 0.8625   0.375 0.15 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.15 0.9375   0.3 0.15 0.8625   0.3 0.15 0.5625   0.375 0.15 0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.15 0.5625   0.3 0.15 0.5625   0.3 0.15 0.2625   0.375 0.15 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.15 0.5625   -0.3 0.15 0.5625   -0.3 0.15 0.8625   -0.375 0.15 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.15 0.2625   -0.3 0.15 0.5625   -0.375 0.15 0.5625   -0.375 0.15 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.15 0.2625   -0.3 0.15 0.2625   -0.375 0.15 0.1875   0.375 0.15 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.225 0.9375   0.375 0.6 0.5625   -0.375 0.6 0.5625   -0.375 0.225 0.9375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.375 0.1125   -0.3 0.375 -0.4875   -0.075 0.375 -0.4875   -0.075 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.375 0.1125   -0.3 0.3 0.1125   -0.3 0.3 -0.4875   -0.3 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.075 0.375 0.1125   -0.075 0.3 0.1125   -0.3 0.3 0.1125   -0.3 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.075 0.375 -0.4875   -0.075 0.3 -0.4875   -0.075 0.3 0.1125   -0.075 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3 0.375 -0.4875   -0.3 0.3 -0.4875   -0.075 0.3 -0.4875   -0.075 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.45 0.1875   0 0.45 0.1875   0 0.45 -0.1875   -0.375 0.45 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.45 -0.1875   -0.375 0.3 -0.1875   -0.375 0.3 0.1875   -0.375 0.45 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.45 0.1875   -0.375 0.3 0.1875   0 0.3 0.1875   0 0.45 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.45 -0.1875   0 0.4313 -0.1875   -0.375 0.4313 -0.1875   -0.375 0.45 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.4313 -0.5625   -0.375 0.4313 -0.5625   -0.375 0.4313 -0.1875   0 0.4313 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.4313 -0.5625   -0.375 0.3 -0.5625   -0.375 0.3 -0.1875   -0.375 0.4313 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.4313 -0.5625   0 0.3 -0.5625   -0.375 0.3 -0.5625   -0.375 0.4313 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.3 -0.5625   -0.3 0.3 -0.4875   -0.3 0.3 0.1125   -0.375 0.3 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.3 -0.5625   -0.075 0.3 -0.4875   -0.3 0.3 -0.4875   -0.375 0.3 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.3 0.1875   -0.075 0.3 0.1125   -0.075 0.3 -0.4875   0 0.3 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray -0.375 0.3 0.1875   -0.3 0.3 0.1125   -0.075 0.3 0.1125   0 0.3 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4669 -0.4064   -0.0188 0.46 -0.4128   -0.1125 0.46 -0.4128   -0.1125 0.4669 -0.4064 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4678 -0.3941   -0.0188 0.4669 -0.4064   -0.1125 0.4669 -0.4064   -0.1125 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4622 -0.383   -0.0188 0.4678 -0.3941   -0.1125 0.4678 -0.3941   -0.1125 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3797   -0.0188 0.4622 -0.383   -0.1125 0.4622 -0.383   -0.1125 0.4534 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4669 -0.4064   -0.0188 0.4678 -0.3941   -0.0188 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4669 -0.4064   -0.0188 0.4622 -0.383   -0.0188 0.4534 -0.3797   -0.0188 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4326 -0.3783   -0.0188 0.4359 -0.3797   -0.1125 0.4359 -0.3797   -0.1125 0.4326 -0.3783 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4313 -0.375   -0.0188 0.4326 -0.3783   -0.1125 0.4326 -0.3783   -0.1125 0.4313 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3797   -0.0188 0.4359 -0.3797   -0.0188 0.4326 -0.3783 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3797   -0.0188 0.4326 -0.3783   -0.0188 0.4313 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.4313 -0.4219   -0.1125 0.46 -0.4128   -0.0188 0.46 -0.4128   -0.0188 0.4313 -0.4219 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3797   -0.1125 0.4534 -0.3797   -0.1125 0.4359 -0.3797   -0.0188 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3797   -0.0188 0.4313 -0.4219   -0.0188 0.4359 -0.3797 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3797   -0.0188 0.4359 -0.3797   -0.0188 0.4313 -0.4219   -0.0188 0.46 -0.4128 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5203 -0.375   -0.15 0.5235 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5235 -0.3911   -0.15 0.5327 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5327 -0.4048   -0.15 0.5464 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5464 -0.414   -0.15 0.5625 -0.4172 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5625 -0.4172   -0.15 0.5786 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5786 -0.414   -0.15 0.5923 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5923 -0.4048   -0.15 0.6015 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.6015 -0.3911   -0.15 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5235 -0.3911   -0.15 0.5235 -0.3911   -0.15 0.5203 -0.375   -0.1453 0.5203 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5327 -0.4048   -0.15 0.5327 -0.4048   -0.15 0.5235 -0.3911   -0.1453 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5464 -0.414   -0.15 0.5464 -0.414   -0.15 0.5327 -0.4048   -0.1453 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5625 -0.4172   -0.15 0.5625 -0.4172   -0.15 0.5464 -0.414   -0.1453 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5786 -0.414   -0.15 0.5786 -0.414   -0.15 0.5625 -0.4172   -0.1453 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5923 -0.4048   -0.15 0.5923 -0.4048   -0.15 0.5786 -0.414   -0.1453 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6015 -0.3911   -0.15 0.6015 -0.3911   -0.15 0.5923 -0.4048   -0.1453 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6047 -0.375   -0.15 0.6047 -0.375   -0.15 0.6015 -0.3911   -0.1453 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5203 -0.375   -0.1313 0.5063 -0.375   -0.1313 0.5105 -0.3965   -0.1453 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5235 -0.3911   -0.1313 0.5105 -0.3965   -0.1313 0.5227 -0.4148   -0.1453 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5327 -0.4048   -0.1313 0.5227 -0.4148   -0.1313 0.541 -0.427   -0.1453 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5464 -0.414   -0.1313 0.541 -0.427   -0.1313 0.5625 -0.4313   -0.1453 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5625 -0.4172   -0.1313 0.5625 -0.4313   -0.1313 0.584 -0.427   -0.1453 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5786 -0.414   -0.1313 0.584 -0.427   -0.1313 0.6023 -0.4148   -0.1453 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5923 -0.4048   -0.1313 0.6023 -0.4148   -0.1313 0.6145 -0.3965   -0.1453 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6015 -0.3911   -0.1313 0.6145 -0.3965   -0.1313 0.6188 -0.375   -0.1453 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5625 -0.4313   -0.1313 0.541 -0.427   -0.1125 0.5338 -0.4443   -0.1125 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.541 -0.427   -0.1313 0.5227 -0.4148   -0.1125 0.5095 -0.428   -0.1125 0.5338 -0.4443 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5227 -0.4148   -0.1313 0.5105 -0.3965   -0.1125 0.4932 -0.4037   -0.1125 0.5095 -0.428 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5105 -0.3965   -0.1313 0.5063 -0.375   -0.1125 0.4875 -0.375   -0.1125 0.4932 -0.4037 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5625 -0.4313   -0.1125 0.5625 -0.45   -0.1125 0.5912 -0.4443   -0.1313 0.584 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.584 -0.427   -0.1125 0.5912 -0.4443   -0.1125 0.6155 -0.428   -0.1313 0.6023 -0.4148 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.5338 -0.4443   -0.1125 0.4875 -0.45   -0.1125 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.5095 -0.428   -0.1125 0.4875 -0.45   -0.1125 0.5338 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4932 -0.4037   -0.1125 0.4875 -0.45   -0.1125 0.5095 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4875 -0.375   -0.1125 0.4875 -0.45   -0.1125 0.4932 -0.4037 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.45   -0.1125 0.5912 -0.4443   -0.1125 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.45   -0.1125 0.6155 -0.428   -0.1125 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6495 -0.45   -0.1154 0.6564 -0.45   -0.1223 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1187 0.6311 -0.375   -0.1313 0.6188 -0.375   -0.1313 0.6145 -0.3965   -0.1172 0.6272 -0.4021 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1172 0.6272 -0.4021   -0.1313 0.6145 -0.3965   -0.1313 0.6023 -0.4148   -0.1125 0.6155 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray -0.1187 0.6311 -0.375   -0.1172 0.6272 -0.4021   -0.1313 0.6628 -0.4174 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.6155 -0.428   -0.1298 0.6593 -0.45   -0.1313 0.6628 -0.4174   -0.1172 0.6272 -0.4021 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.428   -0.1125 0.6155 -0.45   -0.1298 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1298 0.6593 -0.45   -0.1125 0.6155 -0.45   -0.1125 0.6495 -0.45   -0.1223 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4669 -0.3436   -0.1125 0.4669 -0.3436   -0.1125 0.46 -0.3372   -0.0188 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4678 -0.356   -0.1125 0.4678 -0.356   -0.1125 0.4669 -0.3436   -0.0188 0.4669 -0.3436 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4622 -0.367   -0.1125 0.4622 -0.367   -0.1125 0.4678 -0.356   -0.0188 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3703   -0.1125 0.4534 -0.3703   -0.1125 0.4622 -0.367   -0.0188 0.4622 -0.367 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4669 -0.3436   -0.0188 0.4622 -0.367   -0.0188 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4669 -0.3436   -0.0188 0.46 -0.3372   -0.0188 0.4534 -0.3703   -0.0188 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4326 -0.3717   -0.1125 0.4326 -0.3717   -0.1125 0.4359 -0.3703   -0.0188 0.4359 -0.3703 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4313 -0.375   -0.1125 0.4313 -0.375   -0.1125 0.4326 -0.3717   -0.0188 0.4326 -0.3717 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3703   -0.0188 0.4326 -0.3717   -0.0188 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3703   -0.0188 0.4313 -0.375   -0.0188 0.4326 -0.3717 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.4313 -0.3281   -0.0188 0.4313 -0.3281   -0.0188 0.46 -0.3372   -0.1125 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3703   -0.0188 0.4359 -0.3703   -0.1125 0.4359 -0.3703   -0.1125 0.4534 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray -0.0188 0.4313 -0.3703   -0.0188 0.4359 -0.3703   -0.0188 0.4313 -0.3281 LAYER jenneriic_foot
+QUAD ld_light_gray -0.0188 0.4534 -0.3703   -0.0188 0.46 -0.3372   -0.0188 0.4313 -0.3281   -0.0188 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5235 -0.3589   -0.15 0.5203 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5327 -0.3452   -0.15 0.5235 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5464 -0.336   -0.15 0.5327 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5625 -0.3328   -0.15 0.5464 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5786 -0.336   -0.15 0.5625 -0.3328 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.5923 -0.3452   -0.15 0.5786 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.6015 -0.3589   -0.15 0.5923 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray -0.15 0.5625 -0.375   -0.15 0.6047 -0.375   -0.15 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5235 -0.3589   -0.1453 0.5203 -0.375   -0.15 0.5203 -0.375   -0.15 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5327 -0.3452   -0.1453 0.5235 -0.3589   -0.15 0.5235 -0.3589   -0.15 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5464 -0.336   -0.1453 0.5327 -0.3452   -0.15 0.5327 -0.3452   -0.15 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5625 -0.3328   -0.1453 0.5464 -0.336   -0.15 0.5464 -0.336   -0.15 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5786 -0.336   -0.1453 0.5625 -0.3328   -0.15 0.5625 -0.3328   -0.15 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5923 -0.3452   -0.1453 0.5786 -0.336   -0.15 0.5786 -0.336   -0.15 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6015 -0.3589   -0.1453 0.5923 -0.3452   -0.15 0.5923 -0.3452   -0.15 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6047 -0.375   -0.1453 0.6015 -0.3589   -0.15 0.6015 -0.3589   -0.15 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5203 -0.375   -0.1453 0.5235 -0.3589   -0.1313 0.5105 -0.3535   -0.1313 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5235 -0.3589   -0.1453 0.5327 -0.3452   -0.1313 0.5227 -0.3352   -0.1313 0.5105 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5327 -0.3452   -0.1453 0.5464 -0.336   -0.1313 0.541 -0.323   -0.1313 0.5227 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5464 -0.336   -0.1453 0.5625 -0.3328   -0.1313 0.5625 -0.3188   -0.1313 0.541 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5625 -0.3328   -0.1453 0.5786 -0.336   -0.1313 0.584 -0.323   -0.1313 0.5625 -0.3188 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5786 -0.336   -0.1453 0.5923 -0.3452   -0.1313 0.6023 -0.3352   -0.1313 0.584 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.5923 -0.3452   -0.1453 0.6015 -0.3589   -0.1313 0.6145 -0.3535   -0.1313 0.6023 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1453 0.6015 -0.3589   -0.1453 0.6047 -0.375   -0.1313 0.6188 -0.375   -0.1313 0.6145 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5625 -0.3188   -0.1125 0.5625 -0.3   -0.1125 0.5338 -0.3057   -0.1313 0.541 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.541 -0.323   -0.1125 0.5338 -0.3057   -0.1125 0.5095 -0.322   -0.1313 0.5227 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5227 -0.3352   -0.1125 0.5095 -0.322   -0.1125 0.4932 -0.3463   -0.1313 0.5105 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5105 -0.3535   -0.1125 0.4932 -0.3463   -0.1125 0.4875 -0.375   -0.1313 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.5625 -0.3188   -0.1313 0.584 -0.323   -0.1125 0.5912 -0.3057   -0.1125 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1313 0.584 -0.323   -0.1313 0.6023 -0.3352   -0.1125 0.6155 -0.322   -0.1125 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.5338 -0.3057   -0.1125 0.5625 -0.3   -0.1125 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.5095 -0.322   -0.1125 0.5338 -0.3057   -0.1125 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4932 -0.3463   -0.1125 0.5095 -0.322   -0.1125 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4875 -0.375   -0.1125 0.4932 -0.3463   -0.1125 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.3   -0.1125 0.5625 -0.3   -0.1125 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.3   -0.1125 0.5912 -0.3057   -0.1125 0.6155 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6495 -0.3   -0.1223 0.6593 -0.3   -0.1154 0.6564 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1187 0.6311 -0.375   -0.1172 0.6272 -0.3479   -0.1313 0.6145 -0.3535   -0.1313 0.6188 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1172 0.6272 -0.3479   -0.1125 0.6155 -0.322   -0.1313 0.6023 -0.3352   -0.1313 0.6145 -0.3535 LAYER jenneriic_foot
+TRI ld_light_gray -0.1187 0.6311 -0.375   -0.1313 0.6628 -0.3326   -0.1172 0.6272 -0.3479 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.6155 -0.322   -0.1172 0.6272 -0.3479   -0.1313 0.6628 -0.3326   -0.1298 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.322   -0.1298 0.6593 -0.3   -0.1125 0.6155 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1298 0.6593 -0.3   -0.1223 0.6593 -0.3   -0.1125 0.6495 -0.3   -0.1125 0.6155 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4669 -0.3436   -0.3563 0.46 -0.3372   -0.2625 0.46 -0.3372   -0.2625 0.4669 -0.3436 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4678 -0.356   -0.3563 0.4669 -0.3436   -0.2625 0.4669 -0.3436   -0.2625 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4622 -0.367   -0.3563 0.4678 -0.356   -0.2625 0.4678 -0.356   -0.2625 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3703   -0.3563 0.4622 -0.367   -0.2625 0.4622 -0.367   -0.2625 0.4534 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4669 -0.3436   -0.3563 0.4678 -0.356   -0.3563 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4669 -0.3436   -0.3563 0.4622 -0.367   -0.3563 0.4534 -0.3703   -0.3563 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4326 -0.3717   -0.3563 0.4359 -0.3703   -0.2625 0.4359 -0.3703   -0.2625 0.4326 -0.3717 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4313 -0.375   -0.3563 0.4326 -0.3717   -0.2625 0.4326 -0.3717   -0.2625 0.4313 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3703   -0.3563 0.4359 -0.3703   -0.3563 0.4326 -0.3717 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3703   -0.3563 0.4326 -0.3717   -0.3563 0.4313 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.4313 -0.3281   -0.2625 0.46 -0.3372   -0.3563 0.46 -0.3372   -0.3563 0.4313 -0.3281 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3703   -0.2625 0.4534 -0.3703   -0.2625 0.4359 -0.3703   -0.3563 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3703   -0.3563 0.4313 -0.3281   -0.3563 0.4359 -0.3703 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3703   -0.3563 0.4359 -0.3703   -0.3563 0.4313 -0.3281   -0.3563 0.46 -0.3372 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5203 -0.375   -0.225 0.5235 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5235 -0.3589   -0.225 0.5327 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5327 -0.3452   -0.225 0.5464 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5464 -0.336   -0.225 0.5625 -0.3328 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5625 -0.3328   -0.225 0.5786 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5786 -0.336   -0.225 0.5923 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5923 -0.3452   -0.225 0.6015 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.6015 -0.3589   -0.225 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5235 -0.3589   -0.225 0.5235 -0.3589   -0.225 0.5203 -0.375   -0.2297 0.5203 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5327 -0.3452   -0.225 0.5327 -0.3452   -0.225 0.5235 -0.3589   -0.2297 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5464 -0.336   -0.225 0.5464 -0.336   -0.225 0.5327 -0.3452   -0.2297 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5625 -0.3328   -0.225 0.5625 -0.3328   -0.225 0.5464 -0.336   -0.2297 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5786 -0.336   -0.225 0.5786 -0.336   -0.225 0.5625 -0.3328   -0.2297 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5923 -0.3452   -0.225 0.5923 -0.3452   -0.225 0.5786 -0.336   -0.2297 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6015 -0.3589   -0.225 0.6015 -0.3589   -0.225 0.5923 -0.3452   -0.2297 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6047 -0.375   -0.225 0.6047 -0.375   -0.225 0.6015 -0.3589   -0.2297 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5203 -0.375   -0.2438 0.5063 -0.375   -0.2438 0.5105 -0.3535   -0.2297 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5235 -0.3589   -0.2438 0.5105 -0.3535   -0.2438 0.5227 -0.3352   -0.2297 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5327 -0.3452   -0.2438 0.5227 -0.3352   -0.2438 0.541 -0.323   -0.2297 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5464 -0.336   -0.2438 0.541 -0.323   -0.2438 0.5625 -0.3188   -0.2297 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5625 -0.3328   -0.2438 0.5625 -0.3188   -0.2438 0.584 -0.323   -0.2297 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5786 -0.336   -0.2438 0.584 -0.323   -0.2438 0.6023 -0.3352   -0.2297 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5923 -0.3452   -0.2438 0.6023 -0.3352   -0.2438 0.6145 -0.3535   -0.2297 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6015 -0.3589   -0.2438 0.6145 -0.3535   -0.2438 0.6188 -0.375   -0.2297 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5625 -0.3188   -0.2438 0.541 -0.323   -0.2625 0.5338 -0.3057   -0.2625 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.541 -0.323   -0.2438 0.5227 -0.3352   -0.2625 0.5095 -0.322   -0.2625 0.5338 -0.3057 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5227 -0.3352   -0.2438 0.5105 -0.3535   -0.2625 0.4932 -0.3463   -0.2625 0.5095 -0.322 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5105 -0.3535   -0.2438 0.5063 -0.375   -0.2625 0.4875 -0.375   -0.2625 0.4932 -0.3463 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5625 -0.3188   -0.2625 0.5625 -0.3   -0.2625 0.5912 -0.3057   -0.2438 0.584 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.584 -0.323   -0.2625 0.5912 -0.3057   -0.2625 0.6155 -0.322   -0.2438 0.6023 -0.3352 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.5338 -0.3057   -0.2625 0.4875 -0.3   -0.2625 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.5095 -0.322   -0.2625 0.4875 -0.3   -0.2625 0.5338 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4932 -0.3463   -0.2625 0.4875 -0.3   -0.2625 0.5095 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4875 -0.375   -0.2625 0.4875 -0.3   -0.2625 0.4932 -0.3463 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.3   -0.2625 0.5912 -0.3057   -0.2625 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.3   -0.2625 0.6155 -0.322   -0.2625 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6495 -0.3   -0.2596 0.6564 -0.3   -0.2528 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2563 0.6311 -0.375   -0.2438 0.6188 -0.375   -0.2438 0.6145 -0.3535   -0.2579 0.6272 -0.3479 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2579 0.6272 -0.3479   -0.2438 0.6145 -0.3535   -0.2438 0.6023 -0.3352   -0.2625 0.6155 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray -0.2563 0.6311 -0.375   -0.2579 0.6272 -0.3479   -0.2438 0.6628 -0.3326 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.6155 -0.322   -0.2452 0.6593 -0.3   -0.2438 0.6628 -0.3326   -0.2579 0.6272 -0.3479 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.322   -0.2625 0.6155 -0.3   -0.2452 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2452 0.6593 -0.3   -0.2625 0.6155 -0.3   -0.2625 0.6495 -0.3   -0.2528 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4669 -0.4064   -0.2625 0.4669 -0.4064   -0.2625 0.46 -0.4128   -0.3563 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4678 -0.3941   -0.2625 0.4678 -0.3941   -0.2625 0.4669 -0.4064   -0.3563 0.4669 -0.4064 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4622 -0.383   -0.2625 0.4622 -0.383   -0.2625 0.4678 -0.3941   -0.3563 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3797   -0.2625 0.4534 -0.3797   -0.2625 0.4622 -0.383   -0.3563 0.4622 -0.383 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4669 -0.4064   -0.3563 0.4622 -0.383   -0.3563 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4669 -0.4064   -0.3563 0.46 -0.4128   -0.3563 0.4534 -0.3797   -0.3563 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4326 -0.3783   -0.2625 0.4326 -0.3783   -0.2625 0.4359 -0.3797   -0.3563 0.4359 -0.3797 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4313 -0.375   -0.2625 0.4313 -0.375   -0.2625 0.4326 -0.3783   -0.3563 0.4326 -0.3783 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3797   -0.3563 0.4326 -0.3783   -0.3563 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3797   -0.3563 0.4313 -0.375   -0.3563 0.4326 -0.3783 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.4313 -0.4219   -0.3563 0.4313 -0.4219   -0.3563 0.46 -0.4128   -0.2625 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3797   -0.3563 0.4359 -0.3797   -0.2625 0.4359 -0.3797   -0.2625 0.4534 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray -0.3563 0.4313 -0.3797   -0.3563 0.4359 -0.3797   -0.3563 0.4313 -0.4219 LAYER jenneriic_foot
+QUAD ld_light_gray -0.3563 0.4534 -0.3797   -0.3563 0.46 -0.4128   -0.3563 0.4313 -0.4219   -0.3563 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5235 -0.3911   -0.225 0.5203 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5327 -0.4048   -0.225 0.5235 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5464 -0.414   -0.225 0.5327 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5625 -0.4172   -0.225 0.5464 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5786 -0.414   -0.225 0.5625 -0.4172 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.5923 -0.4048   -0.225 0.5786 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.6015 -0.3911   -0.225 0.5923 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray -0.225 0.5625 -0.375   -0.225 0.6047 -0.375   -0.225 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5235 -0.3911   -0.2297 0.5203 -0.375   -0.225 0.5203 -0.375   -0.225 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5327 -0.4048   -0.2297 0.5235 -0.3911   -0.225 0.5235 -0.3911   -0.225 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5464 -0.414   -0.2297 0.5327 -0.4048   -0.225 0.5327 -0.4048   -0.225 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5625 -0.4172   -0.2297 0.5464 -0.414   -0.225 0.5464 -0.414   -0.225 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5786 -0.414   -0.2297 0.5625 -0.4172   -0.225 0.5625 -0.4172   -0.225 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5923 -0.4048   -0.2297 0.5786 -0.414   -0.225 0.5786 -0.414   -0.225 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6015 -0.3911   -0.2297 0.5923 -0.4048   -0.225 0.5923 -0.4048   -0.225 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6047 -0.375   -0.2297 0.6015 -0.3911   -0.225 0.6015 -0.3911   -0.225 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5203 -0.375   -0.2297 0.5235 -0.3911   -0.2438 0.5105 -0.3965   -0.2438 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5235 -0.3911   -0.2297 0.5327 -0.4048   -0.2438 0.5227 -0.4148   -0.2438 0.5105 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5327 -0.4048   -0.2297 0.5464 -0.414   -0.2438 0.541 -0.427   -0.2438 0.5227 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5464 -0.414   -0.2297 0.5625 -0.4172   -0.2438 0.5625 -0.4313   -0.2438 0.541 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5625 -0.4172   -0.2297 0.5786 -0.414   -0.2438 0.584 -0.427   -0.2438 0.5625 -0.4313 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5786 -0.414   -0.2297 0.5923 -0.4048   -0.2438 0.6023 -0.4148   -0.2438 0.584 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.5923 -0.4048   -0.2297 0.6015 -0.3911   -0.2438 0.6145 -0.3965   -0.2438 0.6023 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2297 0.6015 -0.3911   -0.2297 0.6047 -0.375   -0.2438 0.6188 -0.375   -0.2438 0.6145 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5625 -0.4313   -0.2625 0.5625 -0.45   -0.2625 0.5338 -0.4443   -0.2438 0.541 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.541 -0.427   -0.2625 0.5338 -0.4443   -0.2625 0.5095 -0.428   -0.2438 0.5227 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5227 -0.4148   -0.2625 0.5095 -0.428   -0.2625 0.4932 -0.4037   -0.2438 0.5105 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5105 -0.3965   -0.2625 0.4932 -0.4037   -0.2625 0.4875 -0.375   -0.2438 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.5625 -0.4313   -0.2438 0.584 -0.427   -0.2625 0.5912 -0.4443   -0.2625 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.584 -0.427   -0.2438 0.6023 -0.4148   -0.2625 0.6155 -0.428   -0.2625 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.5338 -0.4443   -0.2625 0.5625 -0.45   -0.2625 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.5095 -0.428   -0.2625 0.5338 -0.4443   -0.2625 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4932 -0.4037   -0.2625 0.5095 -0.428   -0.2625 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4875 -0.375   -0.2625 0.4932 -0.4037   -0.2625 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.45   -0.2625 0.5625 -0.45   -0.2625 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.45   -0.2625 0.5912 -0.4443   -0.2625 0.6155 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6495 -0.45   -0.2528 0.6593 -0.45   -0.2596 0.6564 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2563 0.6311 -0.375   -0.2579 0.6272 -0.4021   -0.2438 0.6145 -0.3965   -0.2438 0.6188 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2579 0.6272 -0.4021   -0.2625 0.6155 -0.428   -0.2438 0.6023 -0.4148   -0.2438 0.6145 -0.3965 LAYER jenneriic_foot
+TRI ld_light_gray -0.2563 0.6311 -0.375   -0.2438 0.6628 -0.4174   -0.2579 0.6272 -0.4021 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.6155 -0.428   -0.2579 0.6272 -0.4021   -0.2438 0.6628 -0.4174   -0.2452 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.428   -0.2452 0.6593 -0.45   -0.2625 0.6155 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2452 0.6593 -0.45   -0.2528 0.6593 -0.45   -0.2625 0.6495 -0.45   -0.2625 0.6155 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6465 -0.2625   -0.2528 0.6465 -0.2625   -0.2528 0.4313 -0.2299   -0.1223 0.4313 -0.2299 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1154 0.4313 -0.2327   -0.1125 0.4313 -0.2396   -0.1125 0.6465 -0.2723   -0.1154 0.6465 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.4313 -0.2299   -0.1154 0.4313 -0.2327   -0.1154 0.6465 -0.2654   -0.1223 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6465 -0.2723   -0.1154 0.6534 -0.2723   -0.1154 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray -0.1223 0.6534 -0.2654   -0.1223 0.6465 -0.2625   -0.1154 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray -0.1154 0.6534 -0.2723   -0.1223 0.6534 -0.2654   -0.1154 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray -0.1223 0.6563 -0.2723   -0.1223 0.6534 -0.2654   -0.1154 0.6534 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6534 -0.2654   -0.1223 0.6563 -0.2723   -0.2528 0.6563 -0.2723   -0.2528 0.6534 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6465 -0.2625   -0.1223 0.6534 -0.2654   -0.2528 0.6534 -0.2654   -0.2528 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6465 -0.2723   -0.2596 0.6465 -0.2654   -0.2596 0.6534 -0.2723 LAYER jenneriic_foot
+TRI ld_light_gray -0.2528 0.6534 -0.2654   -0.2596 0.6465 -0.2654   -0.2528 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray -0.2596 0.6534 -0.2723   -0.2596 0.6465 -0.2654   -0.2528 0.6534 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray -0.2528 0.6563 -0.2723   -0.2596 0.6534 -0.2723   -0.2528 0.6534 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2596 0.4313 -0.2327   -0.2596 0.6465 -0.2654   -0.2625 0.6465 -0.2723   -0.2625 0.4313 -0.2396 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.4313 -0.2299   -0.2528 0.6465 -0.2625   -0.2596 0.6465 -0.2654   -0.2596 0.4313 -0.2327 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.6465 -0.4875   -0.1223 0.6465 -0.4875   -0.1223 0.4313 -0.5201   -0.2528 0.4313 -0.5201 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1154 0.4313 -0.5173   -0.1154 0.6465 -0.4846   -0.1125 0.6465 -0.4778   -0.1125 0.4313 -0.5104 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.4313 -0.5201   -0.1223 0.6465 -0.4875   -0.1154 0.6465 -0.4846   -0.1154 0.4313 -0.5173 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6465 -0.4778   -0.1154 0.6465 -0.4846   -0.1154 0.6534 -0.4778 LAYER jenneriic_foot
+TRI ld_light_gray -0.1223 0.6534 -0.4846   -0.1154 0.6465 -0.4846   -0.1223 0.6465 -0.4875 LAYER jenneriic_foot
+TRI ld_light_gray -0.1154 0.6534 -0.4778   -0.1154 0.6465 -0.4846   -0.1223 0.6534 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray -0.1223 0.6563 -0.4778   -0.1154 0.6534 -0.4778   -0.1223 0.6534 -0.4846 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6534 -0.4846   -0.2528 0.6534 -0.4846   -0.2528 0.6563 -0.4778   -0.1223 0.6563 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6465 -0.4875   -0.2528 0.6465 -0.4875   -0.2528 0.6534 -0.4846   -0.1223 0.6534 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6465 -0.4778   -0.2596 0.6534 -0.4778   -0.2596 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray -0.2528 0.6534 -0.4846   -0.2528 0.6465 -0.4875   -0.2596 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray -0.2596 0.6534 -0.4778   -0.2528 0.6534 -0.4846   -0.2596 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray -0.2528 0.6563 -0.4778   -0.2528 0.6534 -0.4846   -0.2596 0.6534 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2596 0.4313 -0.5173   -0.2625 0.4313 -0.5104   -0.2625 0.6465 -0.4778   -0.2596 0.6465 -0.4846 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.4313 -0.5201   -0.2596 0.4313 -0.5173   -0.2596 0.6465 -0.4846   -0.2528 0.6465 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1154 0.6534 -0.4778   -0.1154 0.6564 -0.45   -0.1125 0.6495 -0.45   -0.1125 0.6465 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6563 -0.4778   -0.1223 0.6593 -0.45   -0.1154 0.6564 -0.45   -0.1154 0.6534 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1154 0.6534 -0.2723   -0.1125 0.6465 -0.2723   -0.1125 0.6495 -0.3   -0.1154 0.6564 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6563 -0.2723   -0.1154 0.6534 -0.2723   -0.1154 0.6564 -0.3   -0.1223 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2596 0.6534 -0.2723   -0.2596 0.6564 -0.3   -0.2625 0.6495 -0.3   -0.2625 0.6465 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.6563 -0.2723   -0.2528 0.6593 -0.3   -0.2596 0.6564 -0.3   -0.2596 0.6534 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2596 0.6534 -0.4778   -0.2625 0.6465 -0.4778   -0.2625 0.6495 -0.45   -0.2596 0.6564 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.6563 -0.4778   -0.2596 0.6534 -0.4778   -0.2596 0.6564 -0.45   -0.2528 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.1298 0.6593 -0.45   -0.1223 0.6593 -0.45   -0.1223 0.6563 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1223 0.6563 -0.4778   -0.2528 0.6563 -0.4778   -0.2452 0.6593 -0.45   -0.1298 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2528 0.6563 -0.4778   -0.2528 0.6593 -0.45   -0.2452 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2452 0.6593 -0.45   -0.2438 0.6628 -0.4174   -0.1313 0.6628 -0.4174   -0.1298 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2438 0.6628 -0.4174   -0.2438 0.6628 -0.3326   -0.1313 0.6628 -0.3326   -0.1313 0.6628 -0.4174 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1298 0.6593 -0.3   -0.1313 0.6628 -0.3326   -0.2438 0.6628 -0.3326   -0.2452 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.2452 0.6593 -0.3   -0.2528 0.6593 -0.3   -0.2528 0.6563 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2528 0.6563 -0.2723   -0.1223 0.6563 -0.2723   -0.1298 0.6593 -0.3   -0.2452 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1223 0.6563 -0.2723   -0.1223 0.6593 -0.3   -0.1298 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6155 -0.45   -0.1125 0.6465 -0.4778   -0.1125 0.6495 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.6465 -0.4778   -0.1125 0.6155 -0.45   -0.1125 0.5625 -0.45   -0.1125 0.4313 -0.5104 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4313 -0.5104   -0.1125 0.5625 -0.45   -0.1125 0.4875 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.4875 -0.3   -0.1125 0.4313 -0.2396   -0.1125 0.4313 -0.5104   -0.1125 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.4313 -0.2396   -0.1125 0.4875 -0.3   -0.1125 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.1125 0.6155 -0.3   -0.1125 0.6465 -0.2723   -0.1125 0.4313 -0.2396   -0.1125 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1125 0.6465 -0.2723   -0.1125 0.6155 -0.3   -0.1125 0.6495 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.1187 0.6311 -0.375   -0.1313 0.6628 -0.4174   -0.1313 0.6628 -0.3326 LAYER jenneriic_foot
+TRI ld_light_gray -0.2438 0.6628 -0.4174   -0.2563 0.6311 -0.375   -0.2438 0.6628 -0.3326 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6155 -0.3   -0.2625 0.6465 -0.2723   -0.2625 0.6495 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.6465 -0.2723   -0.2625 0.6155 -0.3   -0.2625 0.5625 -0.3   -0.2625 0.4313 -0.2396 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4313 -0.2396   -0.2625 0.5625 -0.3   -0.2625 0.4875 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.4875 -0.45   -0.2625 0.4313 -0.5104   -0.2625 0.4313 -0.2396   -0.2625 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.4313 -0.5104   -0.2625 0.4875 -0.45   -0.2625 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray -0.2625 0.6155 -0.45   -0.2625 0.6465 -0.4778   -0.2625 0.4313 -0.5104   -0.2625 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray -0.2625 0.6465 -0.4778   -0.2625 0.6155 -0.45   -0.2625 0.6495 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.075 0.375 0.1125   0.075 0.375 -0.4875   0.3 0.375 -0.4875   0.3 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.075 0.375 0.1125   0.075 0.3 0.1125   0.075 0.3 -0.4875   0.075 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.375 0.1125   0.3 0.3 0.1125   0.075 0.3 0.1125   0.075 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3 0.375 -0.4875   0.3 0.3 -0.4875   0.3 0.3 0.1125   0.3 0.375 0.1125 LAYER jenneriic_foot
+QUAD ld_light_gray 0.075 0.375 -0.4875   0.075 0.3 -0.4875   0.3 0.3 -0.4875   0.3 0.375 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.45 0.1875   0.375 0.45 0.1875   0.375 0.45 -0.1875   0 0.45 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.45 0.1875   0.375 0.3 0.1875   0.375 0.3 -0.1875   0.375 0.45 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.45 0.1875   0 0.3 0.1875   0.375 0.3 0.1875   0.375 0.45 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.45 -0.1875   0.375 0.4313 -0.1875   0 0.4313 -0.1875   0 0.45 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.4313 -0.5625   0 0.4313 -0.5625   0 0.4313 -0.1875   0.375 0.4313 -0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.4313 -0.1875   0.375 0.3 -0.1875   0.375 0.3 -0.5625   0.375 0.4313 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.4313 -0.5625   0.375 0.3 -0.5625   0 0.3 -0.5625   0 0.4313 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.3 -0.5625   0.075 0.3 -0.4875   0.075 0.3 0.1125   0 0.3 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.3 -0.5625   0.3 0.3 -0.4875   0.075 0.3 -0.4875   0 0.3 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0.375 0.3 0.1875   0.3 0.3 0.1125   0.3 0.3 -0.4875   0.375 0.3 -0.5625 LAYER jenneriic_foot
+QUAD ld_light_gray 0 0.3 0.1875   0.075 0.3 0.1125   0.3 0.3 0.1125   0.375 0.3 0.1875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4669 -0.4064   0.3563 0.46 -0.4128   0.2625 0.46 -0.4128   0.2625 0.4669 -0.4064 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4678 -0.3941   0.3563 0.4669 -0.4064   0.2625 0.4669 -0.4064   0.2625 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4622 -0.383   0.3563 0.4678 -0.3941   0.2625 0.4678 -0.3941   0.2625 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3797   0.3563 0.4622 -0.383   0.2625 0.4622 -0.383   0.2625 0.4534 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4669 -0.4064   0.3563 0.4678 -0.3941   0.3563 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4669 -0.4064   0.3563 0.4622 -0.383   0.3563 0.4534 -0.3797   0.3563 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4326 -0.3783   0.3563 0.4359 -0.3797   0.2625 0.4359 -0.3797   0.2625 0.4326 -0.3783 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4313 -0.375   0.3563 0.4326 -0.3783   0.2625 0.4326 -0.3783   0.2625 0.4313 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3797   0.3563 0.4359 -0.3797   0.3563 0.4326 -0.3783 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3797   0.3563 0.4326 -0.3783   0.3563 0.4313 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.4313 -0.4219   0.2625 0.46 -0.4128   0.3563 0.46 -0.4128   0.3563 0.4313 -0.4219 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3797   0.2625 0.4534 -0.3797   0.2625 0.4359 -0.3797   0.3563 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3797   0.3563 0.4313 -0.4219   0.3563 0.4359 -0.3797 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3797   0.3563 0.4359 -0.3797   0.3563 0.4313 -0.4219   0.3563 0.46 -0.4128 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5203 -0.375   0.225 0.5235 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5235 -0.3911   0.225 0.5327 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5327 -0.4048   0.225 0.5464 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5464 -0.414   0.225 0.5625 -0.4172 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5625 -0.4172   0.225 0.5786 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5786 -0.414   0.225 0.5923 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5923 -0.4048   0.225 0.6015 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.6015 -0.3911   0.225 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5235 -0.3911   0.225 0.5235 -0.3911   0.225 0.5203 -0.375   0.2297 0.5203 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5327 -0.4048   0.225 0.5327 -0.4048   0.225 0.5235 -0.3911   0.2297 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5464 -0.414   0.225 0.5464 -0.414   0.225 0.5327 -0.4048   0.2297 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5625 -0.4172   0.225 0.5625 -0.4172   0.225 0.5464 -0.414   0.2297 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5786 -0.414   0.225 0.5786 -0.414   0.225 0.5625 -0.4172   0.2297 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5923 -0.4048   0.225 0.5923 -0.4048   0.225 0.5786 -0.414   0.2297 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6015 -0.3911   0.225 0.6015 -0.3911   0.225 0.5923 -0.4048   0.2297 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6047 -0.375   0.225 0.6047 -0.375   0.225 0.6015 -0.3911   0.2297 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5203 -0.375   0.2438 0.5063 -0.375   0.2438 0.5105 -0.3965   0.2297 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5235 -0.3911   0.2438 0.5105 -0.3965   0.2438 0.5227 -0.4148   0.2297 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5327 -0.4048   0.2438 0.5227 -0.4148   0.2438 0.541 -0.427   0.2297 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5464 -0.414   0.2438 0.541 -0.427   0.2438 0.5625 -0.4313   0.2297 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5625 -0.4172   0.2438 0.5625 -0.4313   0.2438 0.584 -0.427   0.2297 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5786 -0.414   0.2438 0.584 -0.427   0.2438 0.6023 -0.4148   0.2297 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5923 -0.4048   0.2438 0.6023 -0.4148   0.2438 0.6145 -0.3965   0.2297 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6015 -0.3911   0.2438 0.6145 -0.3965   0.2438 0.6188 -0.375   0.2297 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5625 -0.4313   0.2438 0.541 -0.427   0.2625 0.5338 -0.4443   0.2625 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.541 -0.427   0.2438 0.5227 -0.4148   0.2625 0.5095 -0.428   0.2625 0.5338 -0.4443 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5227 -0.4148   0.2438 0.5105 -0.3965   0.2625 0.4932 -0.4037   0.2625 0.5095 -0.428 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5105 -0.3965   0.2438 0.5063 -0.375   0.2625 0.4875 -0.375   0.2625 0.4932 -0.4037 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5625 -0.4313   0.2625 0.5625 -0.45   0.2625 0.5912 -0.4443   0.2438 0.584 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.584 -0.427   0.2625 0.5912 -0.4443   0.2625 0.6155 -0.428   0.2438 0.6023 -0.4148 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.5338 -0.4443   0.2625 0.4875 -0.45   0.2625 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.5095 -0.428   0.2625 0.4875 -0.45   0.2625 0.5338 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4932 -0.4037   0.2625 0.4875 -0.45   0.2625 0.5095 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4875 -0.375   0.2625 0.4875 -0.45   0.2625 0.4932 -0.4037 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.45   0.2625 0.5912 -0.4443   0.2625 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.45   0.2625 0.6155 -0.428   0.2625 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6495 -0.45   0.2596 0.6564 -0.45   0.2528 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2563 0.6311 -0.375   0.2438 0.6188 -0.375   0.2438 0.6145 -0.3965   0.2579 0.6272 -0.4021 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2579 0.6272 -0.4021   0.2438 0.6145 -0.3965   0.2438 0.6023 -0.4148   0.2625 0.6155 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray 0.2563 0.6311 -0.375   0.2579 0.6272 -0.4021   0.2438 0.6628 -0.4174 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.6155 -0.428   0.2452 0.6593 -0.45   0.2438 0.6628 -0.4174   0.2579 0.6272 -0.4021 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.428   0.2625 0.6155 -0.45   0.2452 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2452 0.6593 -0.45   0.2625 0.6155 -0.45   0.2625 0.6495 -0.45   0.2528 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4669 -0.3436   0.2625 0.4669 -0.3436   0.2625 0.46 -0.3372   0.3563 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4678 -0.356   0.2625 0.4678 -0.356   0.2625 0.4669 -0.3436   0.3563 0.4669 -0.3436 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4622 -0.367   0.2625 0.4622 -0.367   0.2625 0.4678 -0.356   0.3563 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3703   0.2625 0.4534 -0.3703   0.2625 0.4622 -0.367   0.3563 0.4622 -0.367 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4669 -0.3436   0.3563 0.4622 -0.367   0.3563 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4669 -0.3436   0.3563 0.46 -0.3372   0.3563 0.4534 -0.3703   0.3563 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4326 -0.3717   0.2625 0.4326 -0.3717   0.2625 0.4359 -0.3703   0.3563 0.4359 -0.3703 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4313 -0.375   0.2625 0.4313 -0.375   0.2625 0.4326 -0.3717   0.3563 0.4326 -0.3717 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3703   0.3563 0.4326 -0.3717   0.3563 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3703   0.3563 0.4313 -0.375   0.3563 0.4326 -0.3717 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.4313 -0.3281   0.3563 0.4313 -0.3281   0.3563 0.46 -0.3372   0.2625 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3703   0.3563 0.4359 -0.3703   0.2625 0.4359 -0.3703   0.2625 0.4534 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray 0.3563 0.4313 -0.3703   0.3563 0.4359 -0.3703   0.3563 0.4313 -0.3281 LAYER jenneriic_foot
+QUAD ld_light_gray 0.3563 0.4534 -0.3703   0.3563 0.46 -0.3372   0.3563 0.4313 -0.3281   0.3563 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5235 -0.3589   0.225 0.5203 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5327 -0.3452   0.225 0.5235 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5464 -0.336   0.225 0.5327 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5625 -0.3328   0.225 0.5464 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5786 -0.336   0.225 0.5625 -0.3328 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.5923 -0.3452   0.225 0.5786 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.6015 -0.3589   0.225 0.5923 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray 0.225 0.5625 -0.375   0.225 0.6047 -0.375   0.225 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5235 -0.3589   0.2297 0.5203 -0.375   0.225 0.5203 -0.375   0.225 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5327 -0.3452   0.2297 0.5235 -0.3589   0.225 0.5235 -0.3589   0.225 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5464 -0.336   0.2297 0.5327 -0.3452   0.225 0.5327 -0.3452   0.225 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5625 -0.3328   0.2297 0.5464 -0.336   0.225 0.5464 -0.336   0.225 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5786 -0.336   0.2297 0.5625 -0.3328   0.225 0.5625 -0.3328   0.225 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5923 -0.3452   0.2297 0.5786 -0.336   0.225 0.5786 -0.336   0.225 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6015 -0.3589   0.2297 0.5923 -0.3452   0.225 0.5923 -0.3452   0.225 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6047 -0.375   0.2297 0.6015 -0.3589   0.225 0.6015 -0.3589   0.225 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5203 -0.375   0.2297 0.5235 -0.3589   0.2438 0.5105 -0.3535   0.2438 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5235 -0.3589   0.2297 0.5327 -0.3452   0.2438 0.5227 -0.3352   0.2438 0.5105 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5327 -0.3452   0.2297 0.5464 -0.336   0.2438 0.541 -0.323   0.2438 0.5227 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5464 -0.336   0.2297 0.5625 -0.3328   0.2438 0.5625 -0.3188   0.2438 0.541 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5625 -0.3328   0.2297 0.5786 -0.336   0.2438 0.584 -0.323   0.2438 0.5625 -0.3188 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5786 -0.336   0.2297 0.5923 -0.3452   0.2438 0.6023 -0.3352   0.2438 0.584 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.5923 -0.3452   0.2297 0.6015 -0.3589   0.2438 0.6145 -0.3535   0.2438 0.6023 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2297 0.6015 -0.3589   0.2297 0.6047 -0.375   0.2438 0.6188 -0.375   0.2438 0.6145 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5625 -0.3188   0.2625 0.5625 -0.3   0.2625 0.5338 -0.3057   0.2438 0.541 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.541 -0.323   0.2625 0.5338 -0.3057   0.2625 0.5095 -0.322   0.2438 0.5227 -0.3352 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5227 -0.3352   0.2625 0.5095 -0.322   0.2625 0.4932 -0.3463   0.2438 0.5105 -0.3535 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5105 -0.3535   0.2625 0.4932 -0.3463   0.2625 0.4875 -0.375   0.2438 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.5625 -0.3188   0.2438 0.584 -0.323   0.2625 0.5912 -0.3057   0.2625 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2438 0.584 -0.323   0.2438 0.6023 -0.3352   0.2625 0.6155 -0.322   0.2625 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.5338 -0.3057   0.2625 0.5625 -0.3   0.2625 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.5095 -0.322   0.2625 0.5338 -0.3057   0.2625 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4932 -0.3463   0.2625 0.5095 -0.322   0.2625 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4875 -0.375   0.2625 0.4932 -0.3463   0.2625 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.3   0.2625 0.5625 -0.3   0.2625 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.3   0.2625 0.5912 -0.3057   0.2625 0.6155 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6495 -0.3   0.2528 0.6593 -0.3   0.2596 0.6564 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2563 0.6311 -0.375   0.2579 0.6272 -0.3479   0.2438 0.6145 -0.3535   0.2438 0.6188 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2579 0.6272 -0.3479   0.2625 0.6155 -0.322   0.2438 0.6023 -0.3352   0.2438 0.6145 -0.3535 LAYER jenneriic_foot
+TRI ld_light_gray 0.2563 0.6311 -0.375   0.2438 0.6628 -0.3326   0.2579 0.6272 -0.3479 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.6155 -0.322   0.2579 0.6272 -0.3479   0.2438 0.6628 -0.3326   0.2452 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.322   0.2452 0.6593 -0.3   0.2625 0.6155 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2452 0.6593 -0.3   0.2528 0.6593 -0.3   0.2625 0.6495 -0.3   0.2625 0.6155 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4669 -0.3436   0.0188 0.46 -0.3372   0.1125 0.46 -0.3372   0.1125 0.4669 -0.3436 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4678 -0.356   0.0188 0.4669 -0.3436   0.1125 0.4669 -0.3436   0.1125 0.4678 -0.356 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4622 -0.367   0.0188 0.4678 -0.356   0.1125 0.4678 -0.356   0.1125 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3703   0.0188 0.4622 -0.367   0.1125 0.4622 -0.367   0.1125 0.4534 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4669 -0.3436   0.0188 0.4678 -0.356   0.0188 0.4622 -0.367 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4669 -0.3436   0.0188 0.4622 -0.367   0.0188 0.4534 -0.3703   0.0188 0.46 -0.3372 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4326 -0.3717   0.0188 0.4359 -0.3703   0.1125 0.4359 -0.3703   0.1125 0.4326 -0.3717 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4313 -0.375   0.0188 0.4326 -0.3717   0.1125 0.4326 -0.3717   0.1125 0.4313 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3703   0.0188 0.4359 -0.3703   0.0188 0.4326 -0.3717 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3703   0.0188 0.4326 -0.3717   0.0188 0.4313 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.4313 -0.3281   0.1125 0.46 -0.3372   0.0188 0.46 -0.3372   0.0188 0.4313 -0.3281 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3703   0.1125 0.4534 -0.3703   0.1125 0.4359 -0.3703   0.0188 0.4359 -0.3703 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3703   0.0188 0.4313 -0.3281   0.0188 0.4359 -0.3703 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3703   0.0188 0.4359 -0.3703   0.0188 0.4313 -0.3281   0.0188 0.46 -0.3372 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5203 -0.375   0.15 0.5235 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5235 -0.3589   0.15 0.5327 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5327 -0.3452   0.15 0.5464 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5464 -0.336   0.15 0.5625 -0.3328 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5625 -0.3328   0.15 0.5786 -0.336 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5786 -0.336   0.15 0.5923 -0.3452 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5923 -0.3452   0.15 0.6015 -0.3589 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.6015 -0.3589   0.15 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5235 -0.3589   0.15 0.5235 -0.3589   0.15 0.5203 -0.375   0.1453 0.5203 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5327 -0.3452   0.15 0.5327 -0.3452   0.15 0.5235 -0.3589   0.1453 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5464 -0.336   0.15 0.5464 -0.336   0.15 0.5327 -0.3452   0.1453 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5625 -0.3328   0.15 0.5625 -0.3328   0.15 0.5464 -0.336   0.1453 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5786 -0.336   0.15 0.5786 -0.336   0.15 0.5625 -0.3328   0.1453 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5923 -0.3452   0.15 0.5923 -0.3452   0.15 0.5786 -0.336   0.1453 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6015 -0.3589   0.15 0.6015 -0.3589   0.15 0.5923 -0.3452   0.1453 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6047 -0.375   0.15 0.6047 -0.375   0.15 0.6015 -0.3589   0.1453 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5203 -0.375   0.1313 0.5063 -0.375   0.1313 0.5105 -0.3535   0.1453 0.5235 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5235 -0.3589   0.1313 0.5105 -0.3535   0.1313 0.5227 -0.3352   0.1453 0.5327 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5327 -0.3452   0.1313 0.5227 -0.3352   0.1313 0.541 -0.323   0.1453 0.5464 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5464 -0.336   0.1313 0.541 -0.323   0.1313 0.5625 -0.3188   0.1453 0.5625 -0.3328 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5625 -0.3328   0.1313 0.5625 -0.3188   0.1313 0.584 -0.323   0.1453 0.5786 -0.336 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5786 -0.336   0.1313 0.584 -0.323   0.1313 0.6023 -0.3352   0.1453 0.5923 -0.3452 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5923 -0.3452   0.1313 0.6023 -0.3352   0.1313 0.6145 -0.3535   0.1453 0.6015 -0.3589 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6015 -0.3589   0.1313 0.6145 -0.3535   0.1313 0.6188 -0.375   0.1453 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5625 -0.3188   0.1313 0.541 -0.323   0.1125 0.5338 -0.3057   0.1125 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.541 -0.323   0.1313 0.5227 -0.3352   0.1125 0.5095 -0.322   0.1125 0.5338 -0.3057 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5227 -0.3352   0.1313 0.5105 -0.3535   0.1125 0.4932 -0.3463   0.1125 0.5095 -0.322 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5105 -0.3535   0.1313 0.5063 -0.375   0.1125 0.4875 -0.375   0.1125 0.4932 -0.3463 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5625 -0.3188   0.1125 0.5625 -0.3   0.1125 0.5912 -0.3057   0.1313 0.584 -0.323 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.584 -0.323   0.1125 0.5912 -0.3057   0.1125 0.6155 -0.322   0.1313 0.6023 -0.3352 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.5338 -0.3057   0.1125 0.4875 -0.3   0.1125 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.5095 -0.322   0.1125 0.4875 -0.3   0.1125 0.5338 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4932 -0.3463   0.1125 0.4875 -0.3   0.1125 0.5095 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4875 -0.375   0.1125 0.4875 -0.3   0.1125 0.4932 -0.3463 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.3   0.1125 0.5912 -0.3057   0.1125 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.3   0.1125 0.6155 -0.322   0.1125 0.5912 -0.3057 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6495 -0.3   0.1154 0.6564 -0.3   0.1223 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1187 0.6311 -0.375   0.1313 0.6188 -0.375   0.1313 0.6145 -0.3535   0.1172 0.6272 -0.3479 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1172 0.6272 -0.3479   0.1313 0.6145 -0.3535   0.1313 0.6023 -0.3352   0.1125 0.6155 -0.322 LAYER jenneriic_foot
+TRI ld_light_gray 0.1187 0.6311 -0.375   0.1172 0.6272 -0.3479   0.1313 0.6628 -0.3326 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.6155 -0.322   0.1298 0.6593 -0.3   0.1313 0.6628 -0.3326   0.1172 0.6272 -0.3479 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.322   0.1125 0.6155 -0.3   0.1298 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1298 0.6593 -0.3   0.1125 0.6155 -0.3   0.1125 0.6495 -0.3   0.1223 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4669 -0.4064   0.1125 0.4669 -0.4064   0.1125 0.46 -0.4128   0.0188 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4678 -0.3941   0.1125 0.4678 -0.3941   0.1125 0.4669 -0.4064   0.0188 0.4669 -0.4064 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4622 -0.383   0.1125 0.4622 -0.383   0.1125 0.4678 -0.3941   0.0188 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3797   0.1125 0.4534 -0.3797   0.1125 0.4622 -0.383   0.0188 0.4622 -0.383 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4669 -0.4064   0.0188 0.4622 -0.383   0.0188 0.4678 -0.3941 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4669 -0.4064   0.0188 0.46 -0.4128   0.0188 0.4534 -0.3797   0.0188 0.4622 -0.383 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4326 -0.3783   0.1125 0.4326 -0.3783   0.1125 0.4359 -0.3797   0.0188 0.4359 -0.3797 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4313 -0.375   0.1125 0.4313 -0.375   0.1125 0.4326 -0.3783   0.0188 0.4326 -0.3783 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3797   0.0188 0.4326 -0.3783   0.0188 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3797   0.0188 0.4313 -0.375   0.0188 0.4326 -0.3783 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.4313 -0.4219   0.0188 0.4313 -0.4219   0.0188 0.46 -0.4128   0.1125 0.46 -0.4128 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3797   0.0188 0.4359 -0.3797   0.1125 0.4359 -0.3797   0.1125 0.4534 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray 0.0188 0.4313 -0.3797   0.0188 0.4359 -0.3797   0.0188 0.4313 -0.4219 LAYER jenneriic_foot
+QUAD ld_light_gray 0.0188 0.4534 -0.3797   0.0188 0.46 -0.4128   0.0188 0.4313 -0.4219   0.0188 0.4359 -0.3797 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5235 -0.3911   0.15 0.5203 -0.375 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5327 -0.4048   0.15 0.5235 -0.3911 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5464 -0.414   0.15 0.5327 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5625 -0.4172   0.15 0.5464 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5786 -0.414   0.15 0.5625 -0.4172 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.5923 -0.4048   0.15 0.5786 -0.414 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.6015 -0.3911   0.15 0.5923 -0.4048 LAYER jenneriic_foot
+TRI ld_light_gray 0.15 0.5625 -0.375   0.15 0.6047 -0.375   0.15 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5235 -0.3911   0.1453 0.5203 -0.375   0.15 0.5203 -0.375   0.15 0.5235 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5327 -0.4048   0.1453 0.5235 -0.3911   0.15 0.5235 -0.3911   0.15 0.5327 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5464 -0.414   0.1453 0.5327 -0.4048   0.15 0.5327 -0.4048   0.15 0.5464 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5625 -0.4172   0.1453 0.5464 -0.414   0.15 0.5464 -0.414   0.15 0.5625 -0.4172 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5786 -0.414   0.1453 0.5625 -0.4172   0.15 0.5625 -0.4172   0.15 0.5786 -0.414 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5923 -0.4048   0.1453 0.5786 -0.414   0.15 0.5786 -0.414   0.15 0.5923 -0.4048 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6015 -0.3911   0.1453 0.5923 -0.4048   0.15 0.5923 -0.4048   0.15 0.6015 -0.3911 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6047 -0.375   0.1453 0.6015 -0.3911   0.15 0.6015 -0.3911   0.15 0.6047 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5203 -0.375   0.1453 0.5235 -0.3911   0.1313 0.5105 -0.3965   0.1313 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5235 -0.3911   0.1453 0.5327 -0.4048   0.1313 0.5227 -0.4148   0.1313 0.5105 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5327 -0.4048   0.1453 0.5464 -0.414   0.1313 0.541 -0.427   0.1313 0.5227 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5464 -0.414   0.1453 0.5625 -0.4172   0.1313 0.5625 -0.4313   0.1313 0.541 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5625 -0.4172   0.1453 0.5786 -0.414   0.1313 0.584 -0.427   0.1313 0.5625 -0.4313 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5786 -0.414   0.1453 0.5923 -0.4048   0.1313 0.6023 -0.4148   0.1313 0.584 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.5923 -0.4048   0.1453 0.6015 -0.3911   0.1313 0.6145 -0.3965   0.1313 0.6023 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1453 0.6015 -0.3911   0.1453 0.6047 -0.375   0.1313 0.6188 -0.375   0.1313 0.6145 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5625 -0.4313   0.1125 0.5625 -0.45   0.1125 0.5338 -0.4443   0.1313 0.541 -0.427 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.541 -0.427   0.1125 0.5338 -0.4443   0.1125 0.5095 -0.428   0.1313 0.5227 -0.4148 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5227 -0.4148   0.1125 0.5095 -0.428   0.1125 0.4932 -0.4037   0.1313 0.5105 -0.3965 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5105 -0.3965   0.1125 0.4932 -0.4037   0.1125 0.4875 -0.375   0.1313 0.5063 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.5625 -0.4313   0.1313 0.584 -0.427   0.1125 0.5912 -0.4443   0.1125 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.584 -0.427   0.1313 0.6023 -0.4148   0.1125 0.6155 -0.428   0.1125 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.5338 -0.4443   0.1125 0.5625 -0.45   0.1125 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.5095 -0.428   0.1125 0.5338 -0.4443   0.1125 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4932 -0.4037   0.1125 0.5095 -0.428   0.1125 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4875 -0.375   0.1125 0.4932 -0.4037   0.1125 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.45   0.1125 0.5625 -0.45   0.1125 0.5912 -0.4443 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.45   0.1125 0.5912 -0.4443   0.1125 0.6155 -0.428 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6495 -0.45   0.1223 0.6593 -0.45   0.1154 0.6564 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1187 0.6311 -0.375   0.1172 0.6272 -0.4021   0.1313 0.6145 -0.3965   0.1313 0.6188 -0.375 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1172 0.6272 -0.4021   0.1125 0.6155 -0.428   0.1313 0.6023 -0.4148   0.1313 0.6145 -0.3965 LAYER jenneriic_foot
+TRI ld_light_gray 0.1187 0.6311 -0.375   0.1313 0.6628 -0.4174   0.1172 0.6272 -0.4021 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.6155 -0.428   0.1172 0.6272 -0.4021   0.1313 0.6628 -0.4174   0.1298 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.428   0.1298 0.6593 -0.45   0.1125 0.6155 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1298 0.6593 -0.45   0.1223 0.6593 -0.45   0.1125 0.6495 -0.45   0.1125 0.6155 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6465 -0.2625   0.1223 0.6465 -0.2625   0.1223 0.4313 -0.2299   0.2528 0.4313 -0.2299 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2596 0.4313 -0.2327   0.2625 0.4313 -0.2396   0.2625 0.6465 -0.2723   0.2596 0.6465 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.4313 -0.2299   0.2596 0.4313 -0.2327   0.2596 0.6465 -0.2654   0.2528 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6465 -0.2723   0.2596 0.6534 -0.2723   0.2596 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray 0.2528 0.6534 -0.2654   0.2528 0.6465 -0.2625   0.2596 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray 0.2596 0.6534 -0.2723   0.2528 0.6534 -0.2654   0.2596 0.6465 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray 0.2528 0.6563 -0.2723   0.2528 0.6534 -0.2654   0.2596 0.6534 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6534 -0.2654   0.2528 0.6563 -0.2723   0.1223 0.6563 -0.2723   0.1223 0.6534 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6465 -0.2625   0.2528 0.6534 -0.2654   0.1223 0.6534 -0.2654   0.1223 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6465 -0.2723   0.1154 0.6465 -0.2654   0.1154 0.6534 -0.2723 LAYER jenneriic_foot
+TRI ld_light_gray 0.1223 0.6534 -0.2654   0.1154 0.6465 -0.2654   0.1223 0.6465 -0.2625 LAYER jenneriic_foot
+TRI ld_light_gray 0.1154 0.6534 -0.2723   0.1154 0.6465 -0.2654   0.1223 0.6534 -0.2654 LAYER jenneriic_foot
+TRI ld_light_gray 0.1223 0.6563 -0.2723   0.1154 0.6534 -0.2723   0.1223 0.6534 -0.2654 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1154 0.4313 -0.2327   0.1154 0.6465 -0.2654   0.1125 0.6465 -0.2723   0.1125 0.4313 -0.2396 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.4313 -0.2299   0.1223 0.6465 -0.2625   0.1154 0.6465 -0.2654   0.1154 0.4313 -0.2327 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.6465 -0.4875   0.2528 0.6465 -0.4875   0.2528 0.4313 -0.5201   0.1223 0.4313 -0.5201 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2596 0.4313 -0.5173   0.2596 0.6465 -0.4846   0.2625 0.6465 -0.4778   0.2625 0.4313 -0.5104 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.4313 -0.5201   0.2528 0.6465 -0.4875   0.2596 0.6465 -0.4846   0.2596 0.4313 -0.5173 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6465 -0.4778   0.2596 0.6465 -0.4846   0.2596 0.6534 -0.4778 LAYER jenneriic_foot
+TRI ld_light_gray 0.2528 0.6534 -0.4846   0.2596 0.6465 -0.4846   0.2528 0.6465 -0.4875 LAYER jenneriic_foot
+TRI ld_light_gray 0.2596 0.6534 -0.4778   0.2596 0.6465 -0.4846   0.2528 0.6534 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray 0.2528 0.6563 -0.4778   0.2596 0.6534 -0.4778   0.2528 0.6534 -0.4846 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6534 -0.4846   0.1223 0.6534 -0.4846   0.1223 0.6563 -0.4778   0.2528 0.6563 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6465 -0.4875   0.1223 0.6465 -0.4875   0.1223 0.6534 -0.4846   0.2528 0.6534 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6465 -0.4778   0.1154 0.6534 -0.4778   0.1154 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray 0.1223 0.6534 -0.4846   0.1223 0.6465 -0.4875   0.1154 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray 0.1154 0.6534 -0.4778   0.1223 0.6534 -0.4846   0.1154 0.6465 -0.4846 LAYER jenneriic_foot
+TRI ld_light_gray 0.1223 0.6563 -0.4778   0.1223 0.6534 -0.4846   0.1154 0.6534 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1154 0.4313 -0.5173   0.1125 0.4313 -0.5104   0.1125 0.6465 -0.4778   0.1154 0.6465 -0.4846 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.4313 -0.5201   0.1154 0.4313 -0.5173   0.1154 0.6465 -0.4846   0.1223 0.6465 -0.4875 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2596 0.6534 -0.4778   0.2596 0.6564 -0.45   0.2625 0.6495 -0.45   0.2625 0.6465 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6563 -0.4778   0.2528 0.6593 -0.45   0.2596 0.6564 -0.45   0.2596 0.6534 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2596 0.6534 -0.2723   0.2625 0.6465 -0.2723   0.2625 0.6495 -0.3   0.2596 0.6564 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6563 -0.2723   0.2596 0.6534 -0.2723   0.2596 0.6564 -0.3   0.2528 0.6593 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1154 0.6534 -0.2723   0.1154 0.6564 -0.3   0.1125 0.6495 -0.3   0.1125 0.6465 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.6563 -0.2723   0.1223 0.6593 -0.3   0.1154 0.6564 -0.3   0.1154 0.6534 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1154 0.6534 -0.4778   0.1125 0.6465 -0.4778   0.1125 0.6495 -0.45   0.1154 0.6564 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.6563 -0.4778   0.1154 0.6534 -0.4778   0.1154 0.6564 -0.45   0.1223 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.2452 0.6593 -0.45   0.2528 0.6593 -0.45   0.2528 0.6563 -0.4778 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2528 0.6563 -0.4778   0.1223 0.6563 -0.4778   0.1298 0.6593 -0.45   0.2452 0.6593 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1223 0.6563 -0.4778   0.1223 0.6593 -0.45   0.1298 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1298 0.6593 -0.45   0.1313 0.6628 -0.4174   0.2438 0.6628 -0.4174   0.2452 0.6593 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1313 0.6628 -0.4174   0.1313 0.6628 -0.3326   0.2438 0.6628 -0.3326   0.2438 0.6628 -0.4174 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2452 0.6593 -0.3   0.2438 0.6628 -0.3326   0.1313 0.6628 -0.3326   0.1298 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.1298 0.6593 -0.3   0.1223 0.6593 -0.3   0.1223 0.6563 -0.2723 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1223 0.6563 -0.2723   0.2528 0.6563 -0.2723   0.2452 0.6593 -0.3   0.1298 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2528 0.6563 -0.2723   0.2528 0.6593 -0.3   0.2452 0.6593 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6155 -0.45   0.2625 0.6465 -0.4778   0.2625 0.6495 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.6465 -0.4778   0.2625 0.6155 -0.45   0.2625 0.5625 -0.45   0.2625 0.4313 -0.5104 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4313 -0.5104   0.2625 0.5625 -0.45   0.2625 0.4875 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.4875 -0.3   0.2625 0.4313 -0.2396   0.2625 0.4313 -0.5104   0.2625 0.4875 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.4313 -0.2396   0.2625 0.4875 -0.3   0.2625 0.5625 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.2625 0.6155 -0.3   0.2625 0.6465 -0.2723   0.2625 0.4313 -0.2396   0.2625 0.5625 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2625 0.6465 -0.2723   0.2625 0.6155 -0.3   0.2625 0.6495 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.2563 0.6311 -0.375   0.2438 0.6628 -0.4174   0.2438 0.6628 -0.3326 LAYER jenneriic_foot
+TRI ld_light_gray 0.1313 0.6628 -0.4174   0.1187 0.6311 -0.375   0.1313 0.6628 -0.3326 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6155 -0.3   0.1125 0.6465 -0.2723   0.1125 0.6495 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.6465 -0.2723   0.1125 0.6155 -0.3   0.1125 0.5625 -0.3   0.1125 0.4313 -0.2396 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4313 -0.2396   0.1125 0.5625 -0.3   0.1125 0.4875 -0.3 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.4875 -0.45   0.1125 0.4313 -0.5104   0.1125 0.4313 -0.2396   0.1125 0.4875 -0.3 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.4313 -0.5104   0.1125 0.4875 -0.45   0.1125 0.5625 -0.45 LAYER jenneriic_foot
+QUAD ld_light_gray 0.1125 0.6155 -0.45   0.1125 0.6465 -0.4778   0.1125 0.4313 -0.5104   0.1125 0.5625 -0.45 LAYER jenneriic_foot
+TRI ld_light_gray 0.1125 0.6465 -0.4778   0.1125 0.6155 -0.45   0.1125 0.6495 -0.45 LAYER jenneriic_foot
+

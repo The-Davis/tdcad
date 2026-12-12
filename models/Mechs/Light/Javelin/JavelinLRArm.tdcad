@@ -1,0 +1,1534 @@
+﻿# Imported from LDraw: JavelinLRArm.dat
+# Scale: 0.01875 m/LDU | StripStuds=True | WeldInternalFaces=True
+UNIT meters
+
+MAT ld_black COLOR #1B2A34 ROUGH 0.46 METAL 0.78
+MAT ld_dark_gray COLOR #6D6E5C ROUGH 0.44 METAL 0.58
+MAT ld_yellow COLOR #FAC80A ROUGH 0.44 METAL 0.58
+
+LAYER javelinlrarm
+
+# --- Sub-model / Layer: javelinlrarm (8 joined blocks, 1514 detail faces) ---
+BOX ld_dark_gray POS 0.5625 -0.225 0 SIZE 0.75 0.15 1.5 LAYER javelinlrarm
+BOX ld_black POS 0.2906 0 0.375 SIZE 0.5438 0.3 0.75 LAYER javelinlrarm
+BOX ld_dark_gray POS 0.375 -0.075 -0.375 SIZE 0.375 0.15 0.75 LAYER javelinlrarm
+BOX ld_yellow POS 0.75 -0.075 0.375 SIZE 0.375 0.15 0.75 LAYER javelinlrarm
+BOX ld_dark_gray POS 0.75 0.075 0.375 SIZE 0.375 0.15 0.75 LAYER javelinlrarm
+BOX ld_dark_gray POS 0.5625 0.225 0.75 SIZE 0.75 0.15 0.75 LAYER javelinlrarm
+BOX ld_dark_gray POS 0.5625 0.225 -0.5625 SIZE 0.75 0.15 0.375 LAYER javelinlrarm
+BOX ld_dark_gray POS 0.375 0.225 0 SIZE 0.375 0.15 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8438 -0.3907 0.75   0.8223 -0.3907 0.6424   0.909 -0.3422 0.6065   0.9375 -0.3422 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8223 -0.3907 0.6424   0.7614 -0.3907 0.5511   0.8277 -0.3422 0.4848   0.909 -0.3422 0.6065 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7614 -0.3907 0.5511   0.6701 -0.3907 0.4902   0.706 -0.3422 0.4035   0.8277 -0.3422 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6701 -0.3907 0.4902   0.5625 -0.3907 0.4688   0.5625 -0.3422 0.375   0.706 -0.3422 0.4035 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3907 0.4688   0.4549 -0.3907 0.4902   0.419 -0.3422 0.4035   0.5625 -0.3422 0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4549 -0.3907 0.4902   0.3636 -0.3907 0.5511   0.2973 -0.3422 0.4848   0.419 -0.3422 0.4035 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3636 -0.3907 0.5511   0.3027 -0.3907 0.6424   0.216 -0.3422 0.6065   0.2973 -0.3422 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3027 -0.3907 0.6424   0.2813 -0.3907 0.75   0.1875 -0.3422 0.75   0.216 -0.3422 0.6065 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2813 -0.3907 0.75   0.3027 -0.3907 0.8576   0.216 -0.3422 0.8935   0.1875 -0.3422 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3027 -0.3907 0.8576   0.3636 -0.3907 0.9489   0.2973 -0.3422 1.0152   0.216 -0.3422 0.8935 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3636 -0.3907 0.9489   0.4549 -0.3907 1.0098   0.419 -0.3422 1.0965   0.2973 -0.3422 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4549 -0.3907 1.0098   0.5625 -0.3907 1.0313   0.5625 -0.3422 1.125   0.419 -0.3422 1.0965 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3907 1.0313   0.6701 -0.3907 1.0098   0.706 -0.3422 1.0965   0.5625 -0.3422 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6701 -0.3907 1.0098   0.7614 -0.3907 0.9489   0.8277 -0.3422 1.0152   0.706 -0.3422 1.0965 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7614 -0.3907 0.9489   0.8223 -0.3907 0.8576   0.909 -0.3422 0.8935   0.8277 -0.3422 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8223 -0.3907 0.8576   0.8438 -0.3907 0.75   0.9375 -0.3422 0.75   0.909 -0.3422 0.8935 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8438 -0.3907 0.75   0.7031 -0.4392 0.75   0.6924 -0.4392 0.6962   0.8223 -0.3907 0.6424 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8223 -0.3907 0.6424   0.6924 -0.4392 0.6962   0.6619 -0.4392 0.6506   0.7614 -0.3907 0.5511 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7614 -0.3907 0.5511   0.6619 -0.4392 0.6506   0.6163 -0.4392 0.6201   0.6701 -0.3907 0.4902 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6701 -0.3907 0.4902   0.6163 -0.4392 0.6201   0.5625 -0.4392 0.6094   0.5625 -0.3907 0.4688 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3907 0.4688   0.5625 -0.4392 0.6094   0.5087 -0.4392 0.6201   0.4549 -0.3907 0.4902 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4549 -0.3907 0.4902   0.5087 -0.4392 0.6201   0.4631 -0.4392 0.6506   0.3636 -0.3907 0.5511 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3636 -0.3907 0.5511   0.4631 -0.4392 0.6506   0.4326 -0.4392 0.6962   0.3027 -0.3907 0.6424 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3027 -0.3907 0.6424   0.4326 -0.4392 0.6962   0.4219 -0.4392 0.75   0.2813 -0.3907 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2813 -0.3907 0.75   0.4219 -0.4392 0.75   0.4326 -0.4392 0.8038   0.3027 -0.3907 0.8576 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3027 -0.3907 0.8576   0.4326 -0.4392 0.8038   0.4631 -0.4392 0.8494   0.3636 -0.3907 0.9489 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3636 -0.3907 0.9489   0.4631 -0.4392 0.8494   0.5087 -0.4392 0.8799   0.4549 -0.3907 1.0098 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4549 -0.3907 1.0098   0.5087 -0.4392 0.8799   0.5625 -0.4392 0.8906   0.5625 -0.3907 1.0313 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3907 1.0313   0.5625 -0.4392 0.8906   0.6163 -0.4392 0.8799   0.6701 -0.3907 1.0098 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6701 -0.3907 1.0098   0.6163 -0.4392 0.8799   0.6619 -0.4392 0.8494   0.7614 -0.3907 0.9489 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7614 -0.3907 0.9489   0.6619 -0.4392 0.8494   0.6924 -0.4392 0.8038   0.8223 -0.3907 0.8576 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8223 -0.3907 0.8576   0.6924 -0.4392 0.8038   0.7031 -0.4392 0.75   0.8438 -0.3907 0.75 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.6924 -0.4392 0.6962   0.7031 -0.4392 0.75 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.662 -0.4392 0.6506   0.6924 -0.4392 0.6962 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.6163 -0.4392 0.6201   0.662 -0.4392 0.6506 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.5625 -0.4392 0.6094   0.6163 -0.4392 0.6201 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.5087 -0.4392 0.6201   0.5625 -0.4392 0.6094 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.4631 -0.4392 0.6506   0.5087 -0.4392 0.6201 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.4326 -0.4392 0.6962   0.4631 -0.4392 0.6506 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.4219 -0.4392 0.75   0.4326 -0.4392 0.6962 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.4326 -0.4392 0.8038   0.4219 -0.4392 0.75 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.4631 -0.4392 0.8495   0.4326 -0.4392 0.8038 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.5087 -0.4392 0.8799   0.4631 -0.4392 0.8495 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.5625 -0.4392 0.8906   0.5087 -0.4392 0.8799 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.6163 -0.4392 0.8799   0.5625 -0.4392 0.8906 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.662 -0.4392 0.8495   0.6163 -0.4392 0.8799 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.6924 -0.4392 0.8038   0.662 -0.4392 0.8495 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.45 0.75   0.7031 -0.4392 0.75   0.6924 -0.4392 0.8038 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.3422 0.75   0.909 -0.3422 0.6065   0.909 -0.3211 0.6065   0.9375 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 -0.3422 0.6065   0.8277 -0.3422 0.4848   0.8277 -0.3211 0.4848   0.909 -0.3211 0.6065 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8277 -0.3422 0.4848   0.706 -0.3422 0.4035   0.706 -0.3211 0.4035   0.8277 -0.3211 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 -0.3422 0.4035   0.5625 -0.3422 0.375   0.5625 -0.3211 0.375   0.706 -0.3211 0.4035 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3422 0.375   0.419 -0.3422 0.4035   0.419 -0.3211 0.4035   0.5625 -0.3211 0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 -0.3422 0.4035   0.2973 -0.3422 0.4848   0.2973 -0.3211 0.4848   0.419 -0.3211 0.4035 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2973 -0.3422 0.4848   0.216 -0.3422 0.6065   0.216 -0.3211 0.6065   0.2973 -0.3211 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 -0.3422 0.6065   0.1875 -0.3422 0.75   0.1875 -0.3211 0.75   0.216 -0.3211 0.6065 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3422 0.75   0.216 -0.3422 0.8935   0.216 -0.3211 0.8935   0.1875 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 -0.3422 0.8935   0.2973 -0.3422 1.0152   0.2973 -0.3211 1.0152   0.216 -0.3211 0.8935 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2973 -0.3422 1.0152   0.419 -0.3422 1.0965   0.419 -0.3211 1.0965   0.2973 -0.3211 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 -0.3422 1.0965   0.5625 -0.3422 1.125   0.5625 -0.3211 1.125   0.419 -0.3211 1.0965 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3422 1.125   0.706 -0.3422 1.0965   0.706 -0.3211 1.0965   0.5625 -0.3211 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 -0.3422 1.0965   0.8277 -0.3422 1.0152   0.8277 -0.3211 1.0152   0.706 -0.3211 1.0965 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8277 -0.3422 1.0152   0.909 -0.3422 0.8935   0.909 -0.3211 0.8935   0.8277 -0.3211 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 -0.3422 0.8935   0.9375 -0.3422 0.75   0.9375 -0.3211 0.75   0.909 -0.3211 0.8935 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8063 -0.3577 0.75   0.8672 -0.3211 0.75   0.844 -0.3211 0.6334   0.7877 -0.3577 0.6567 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7877 -0.3577 0.6567   0.844 -0.3211 0.6334   0.7779 -0.3211 0.5346   0.7349 -0.3577 0.5776 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7349 -0.3577 0.5776   0.7779 -0.3211 0.5346   0.6791 -0.3211 0.4685   0.6558 -0.3577 0.5248 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6558 -0.3577 0.5248   0.6791 -0.3211 0.4685   0.5625 -0.3211 0.4453   0.5625 -0.3577 0.5063 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3577 0.5063   0.5625 -0.3211 0.4453   0.4459 -0.3211 0.4685   0.4692 -0.3577 0.5248 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4692 -0.3577 0.5248   0.4459 -0.3211 0.4685   0.3471 -0.3211 0.5346   0.3901 -0.3577 0.5776 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3901 -0.3577 0.5776   0.3471 -0.3211 0.5346   0.281 -0.3211 0.6334   0.3373 -0.3577 0.6567 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3373 -0.3577 0.6567   0.281 -0.3211 0.6334   0.2578 -0.3211 0.75   0.3188 -0.3577 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3188 -0.3577 0.75   0.2578 -0.3211 0.75   0.281 -0.3211 0.8666   0.3373 -0.3577 0.8433 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3373 -0.3577 0.8433   0.281 -0.3211 0.8666   0.3471 -0.3211 0.9654   0.3901 -0.3577 0.9224 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3901 -0.3577 0.9224   0.3471 -0.3211 0.9654   0.4459 -0.3211 1.0315   0.4692 -0.3577 0.9752 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4692 -0.3577 0.9752   0.4459 -0.3211 1.0315   0.5625 -0.3211 1.0547   0.5625 -0.3577 0.9938 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3577 0.9938   0.5625 -0.3211 1.0547   0.6791 -0.3211 1.0315   0.6558 -0.3577 0.9752 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6558 -0.3577 0.9752   0.6791 -0.3211 1.0315   0.7779 -0.3211 0.9654   0.7349 -0.3577 0.9224 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7349 -0.3577 0.9224   0.7779 -0.3211 0.9654   0.844 -0.3211 0.8666   0.7877 -0.3577 0.8433 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7877 -0.3577 0.8433   0.844 -0.3211 0.8666   0.8672 -0.3211 0.75   0.8063 -0.3577 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.3694 0.75   0.8063 -0.3577 0.75   0.7877 -0.3577 0.6567   0.7704 -0.3694 0.6639 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7704 -0.3694 0.6639   0.7877 -0.3577 0.6567   0.7349 -0.3577 0.5776   0.7216 -0.3694 0.5909 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7216 -0.3694 0.5909   0.7349 -0.3577 0.5776   0.6558 -0.3577 0.5248   0.6486 -0.3694 0.5421 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6486 -0.3694 0.5421   0.6558 -0.3577 0.5248   0.5625 -0.3577 0.5063   0.5625 -0.3694 0.525 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3694 0.525   0.5625 -0.3577 0.5063   0.4692 -0.3577 0.5248   0.4764 -0.3694 0.5421 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4764 -0.3694 0.5421   0.4692 -0.3577 0.5248   0.3901 -0.3577 0.5776   0.4034 -0.3694 0.5909 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4034 -0.3694 0.5909   0.3901 -0.3577 0.5776   0.3373 -0.3577 0.6567   0.3546 -0.3694 0.6639 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3546 -0.3694 0.6639   0.3373 -0.3577 0.6567   0.3188 -0.3577 0.75   0.3375 -0.3694 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3375 -0.3694 0.75   0.3188 -0.3577 0.75   0.3373 -0.3577 0.8433   0.3546 -0.3694 0.8361 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3546 -0.3694 0.8361   0.3373 -0.3577 0.8433   0.3901 -0.3577 0.9224   0.4034 -0.3694 0.9091 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4034 -0.3694 0.9091   0.3901 -0.3577 0.9224   0.4692 -0.3577 0.9752   0.4764 -0.3694 0.9579 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4764 -0.3694 0.9579   0.4692 -0.3577 0.9752   0.5625 -0.3577 0.9938   0.5625 -0.3694 0.975 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3694 0.975   0.5625 -0.3577 0.9938   0.6558 -0.3577 0.9752   0.6486 -0.3694 0.9579 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6486 -0.3694 0.9579   0.6558 -0.3577 0.9752   0.7349 -0.3577 0.9224   0.7216 -0.3694 0.9091 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7216 -0.3694 0.9091   0.7349 -0.3577 0.9224   0.7877 -0.3577 0.8433   0.7704 -0.3694 0.8361 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7704 -0.3694 0.8361   0.7877 -0.3577 0.8433   0.8063 -0.3577 0.75   0.7875 -0.3694 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3375 -0.3694 0.75   0.3546 -0.3694 0.8361   0.4586 -0.3881 0.7931   0.45 -0.3881 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3546 -0.3694 0.8361   0.4034 -0.3694 0.9091   0.483 -0.3881 0.8295   0.4586 -0.3881 0.7931 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4034 -0.3694 0.9091   0.4764 -0.3694 0.9579   0.5194 -0.3881 0.8539   0.483 -0.3881 0.8295 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4764 -0.3694 0.9579   0.5625 -0.3694 0.975   0.5625 -0.3881 0.8625   0.5194 -0.3881 0.8539 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3694 0.975   0.6486 -0.3694 0.9579   0.6056 -0.3881 0.8539   0.5625 -0.3881 0.8625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6486 -0.3694 0.9579   0.7216 -0.3694 0.9091   0.642 -0.3881 0.8295   0.6056 -0.3881 0.8539 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7216 -0.3694 0.9091   0.7704 -0.3694 0.8361   0.6664 -0.3881 0.7931   0.642 -0.3881 0.8295 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7704 -0.3694 0.8361   0.7875 -0.3694 0.75   0.675 -0.3881 0.75   0.6664 -0.3881 0.7931 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.3694 0.75   0.7704 -0.3694 0.6639   0.6664 -0.3881 0.7069   0.675 -0.3881 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7704 -0.3694 0.6639   0.7216 -0.3694 0.5909   0.642 -0.3881 0.6705   0.6664 -0.3881 0.7069 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7216 -0.3694 0.5909   0.6486 -0.3694 0.5421   0.6056 -0.3881 0.6461   0.642 -0.3881 0.6705 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6486 -0.3694 0.5421   0.5625 -0.3694 0.525   0.5625 -0.3881 0.6375   0.6056 -0.3881 0.6461 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3694 0.525   0.4764 -0.3694 0.5421   0.5194 -0.3881 0.6461   0.5625 -0.3881 0.6375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4764 -0.3694 0.5421   0.4034 -0.3694 0.5909   0.483 -0.3881 0.6705   0.5194 -0.3881 0.6461 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4034 -0.3694 0.5909   0.3546 -0.3694 0.6639   0.4586 -0.3881 0.7069   0.483 -0.3881 0.6705 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3546 -0.3694 0.6639   0.3375 -0.3694 0.75   0.45 -0.3881 0.75   0.4586 -0.3881 0.7069 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.675 -0.3881 0.75   0.6664 -0.3881 0.7069 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.6664 -0.3881 0.7069   0.642 -0.3881 0.6705 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.642 -0.3881 0.6705   0.6056 -0.3881 0.6461 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.6056 -0.3881 0.6461   0.5625 -0.3881 0.6375 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.5625 -0.3881 0.6375   0.5194 -0.3881 0.6461 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.5194 -0.3881 0.6461   0.483 -0.3881 0.6705 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.483 -0.3881 0.6705   0.4586 -0.3881 0.7069 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.4586 -0.3881 0.7069   0.45 -0.3881 0.75 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.45 -0.3881 0.75   0.4586 -0.3881 0.7931 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.4586 -0.3881 0.7931   0.483 -0.3881 0.8295 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.483 -0.3881 0.8295   0.5194 -0.3881 0.8539 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.5194 -0.3881 0.8539   0.5625 -0.3881 0.8625 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.5625 -0.3881 0.8625   0.6056 -0.3881 0.8539 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.6056 -0.3881 0.8539   0.642 -0.3881 0.8295 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.642 -0.3881 0.8295   0.6664 -0.3881 0.7931 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 -0.3881 0.75   0.6664 -0.3881 0.7931   0.675 -0.3881 0.75 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.4037 -0.3 0.4932   0.375 -0.3 0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.428 -0.3 0.5095   0.4037 -0.3 0.4932 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.4443 -0.3 0.5338   0.428 -0.3 0.5095 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.45 -0.3 0.5625   0.4443 -0.3 0.5338 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.4443 -0.3 0.5912   0.45 -0.3 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.428 -0.3 0.6155   0.4443 -0.3 0.5912 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.4037 -0.3 0.6318   0.428 -0.3 0.6155 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.375 -0.3 0.6375   0.4037 -0.3 0.6318 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.3463 -0.3 0.6318   0.375 -0.3 0.6375 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.322 -0.3 0.6155   0.3463 -0.3 0.6318 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.3057 -0.3 0.5912   0.322 -0.3 0.6155 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.3 -0.3 0.5625   0.3057 -0.3 0.5912 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.3057 -0.3 0.5338   0.3 -0.3 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.322 -0.3 0.5095   0.3057 -0.3 0.5338 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.3463 -0.3 0.4932   0.322 -0.3 0.5095 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.5625   0.375 -0.3 0.4875   0.3463 -0.3 0.4932 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 -0.3211 0.4035   0.5625 -0.3211 0.375   0.5625 -0.3211 0.3937   0.6988 -0.3211 0.4209 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 0.375   0.419 -0.3211 0.4035   0.4262 -0.3211 0.4209   0.5625 -0.3211 0.3937 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 0.3937   0.5625 -0.3 0.3937   0.6988 -0.3 0.4209   0.6988 -0.3211 0.4209 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4262 -0.3211 0.4209   0.4262 -0.3 0.4209   0.5625 -0.3 0.3937   0.5625 -0.3211 0.3937 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4262 -0.3 0.4209   0.4333 -0.3 0.4382   0.5625 -0.3 0.4125   0.5625 -0.3 0.3937 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.3937   0.5625 -0.3 0.4125   0.6917 -0.3 0.4382   0.6988 -0.3 0.4209 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4333 -0.3 0.4382   0.4369 -0.3 0.4469   0.5625 -0.3 0.4219   0.5625 -0.3 0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.4125   0.5625 -0.3 0.4219   0.6881 -0.3 0.4469   0.6917 -0.3 0.4382 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4369 -0.3 0.4469   0.4459 -0.3 0.4685   0.5625 -0.3 0.4453   0.5625 -0.3 0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.4219   0.5625 -0.3 0.4453   0.6791 -0.3 0.4685   0.6881 -0.3 0.4469 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 0.4453   0.6791 -0.3211 0.4685   0.6791 -0.3 0.4685   0.5625 -0.3 0.4453 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4459 -0.3211 0.4685   0.5625 -0.3211 0.4453   0.5625 -0.3 0.4453   0.4459 -0.3 0.4685 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3211 0.45   0.375 -0.3 0.45   0.3808 -0.3 0.4512   0.3808 -0.3211 0.4512 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3808 -0.3211 0.4512   0.3808 -0.3 0.4512   0.4262 -0.3 0.4209   0.4262 -0.3211 0.4209 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3211 0.5625   0.2625 -0.3 0.5625   0.2697 -0.3 0.5261   0.2697 -0.3211 0.5261 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2637 -0.3211 0.5683   0.2334 -0.3211 0.6137   0.2334 -0.3 0.6137   0.2637 -0.3 0.5683 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2973 -0.3211 0.4848   0.2973 -0.3 0.4848   0.3386 -0.3 0.4572   0.3387 -0.3211 0.4572 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2697 -0.3211 0.5261   0.2697 -0.3 0.5261   0.2973 -0.3 0.4848   0.2973 -0.3211 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3 0.45   0.375 -0.3211 0.45   0.3387 -0.3211 0.4572   0.3386 -0.3 0.4572 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4181 -0.3 0.4586   0.4394 -0.3 0.4728   0.4459 -0.3 0.4685   0.4262 -0.3 0.4209 LAYER javelinlrarm
+TRI ld_dark_gray 0.4262 -0.3 0.4209   0.3808 -0.3 0.4512   0.4181 -0.3 0.4586 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3808 -0.3211 0.4512   0.4262 -0.3211 0.4209   0.419 -0.3211 0.4035   0.375 -0.3211 0.45 LAYER javelinlrarm
+TRI ld_dark_gray 0.419 -0.3211 0.4035   0.3387 -0.3211 0.4572   0.375 -0.3211 0.45 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2637 -0.3 0.5683   0.2625 -0.3 0.5625   0.2625 -0.3211 0.5625   0.2637 -0.3211 0.5683 LAYER javelinlrarm
+QUAD ld_dark_gray 0.281 -0.3 0.6334   0.2853 -0.3 0.6269   0.2711 -0.3 0.6056   0.2334 -0.3 0.6137 LAYER javelinlrarm
+TRI ld_dark_gray 0.2637 -0.3 0.5683   0.2334 -0.3 0.6137   0.2711 -0.3 0.6056 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3211 0.5625   0.216 -0.3211 0.6065   0.2334 -0.3211 0.6137   0.2637 -0.3211 0.5683 LAYER javelinlrarm
+TRI ld_dark_gray 0.2697 -0.3211 0.5261   0.216 -0.3211 0.6065   0.2625 -0.3211 0.5625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2955 -0.3 0.642   0.2853 -0.3 0.6269   0.2853 -0.3211 0.6269   0.2955 -0.3308 0.642 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2853 -0.3 0.6269   0.281 -0.3 0.6334   0.281 -0.3211 0.6334   0.2853 -0.3211 0.6269 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4459 -0.3 0.4685   0.4394 -0.3 0.4728   0.4394 -0.3211 0.4728   0.4459 -0.3211 0.4685 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4394 -0.3211 0.4728   0.4394 -0.3 0.4728   0.4545 -0.3 0.483   0.4545 -0.3308 0.483 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4789 -0.3 0.5194   0.4789 -0.3556 0.5194   0.4545 -0.3308 0.483   0.4545 -0.3 0.483 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4789 -0.3556 0.5194   0.4789 -0.3 0.5194   0.4875 -0.3 0.5625   0.4875 -0.3731 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.4789 -0.3556 0.5194   0.4875 -0.3731 0.5625   0.4832 -0.3694 0.5408 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.3 0.5625   0.4789 -0.3 0.6056   0.4789 -0.3786 0.6056   0.4875 -0.3731 0.5625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4789 -0.3 0.6056   0.4545 -0.3 0.642   0.4545 -0.3814 0.642   0.4789 -0.3786 0.6056 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4545 -0.3 0.642   0.4181 -0.3 0.6664   0.4181 -0.3786 0.6664   0.4545 -0.3814 0.642 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4181 -0.3 0.6664   0.375 -0.3 0.675   0.375 -0.3731 0.675   0.4181 -0.3786 0.6664 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3 0.675   0.3319 -0.3 0.6664   0.3319 -0.3556 0.6664   0.375 -0.3731 0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3731 0.675   0.3319 -0.3556 0.6664   0.3533 -0.3694 0.6707 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3319 -0.3 0.6664   0.2955 -0.3 0.642   0.2955 -0.3308 0.642   0.3319 -0.3556 0.6664 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.8193 -0.3 0.5912   0.825 -0.3 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.803 -0.3 0.6155   0.8193 -0.3 0.5912 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.7787 -0.3 0.6318   0.803 -0.3 0.6155 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.75 -0.3 0.6375   0.7787 -0.3 0.6318 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.7213 -0.3 0.6318   0.75 -0.3 0.6375 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.697 -0.3 0.6155   0.7213 -0.3 0.6318 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.6807 -0.3 0.5912   0.697 -0.3 0.6155 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.675 -0.3 0.5625   0.6807 -0.3 0.5912 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.6807 -0.3 0.5338   0.675 -0.3 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.697 -0.3 0.5095   0.6807 -0.3 0.5338 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.7213 -0.3 0.4932   0.697 -0.3 0.5095 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.75 -0.3 0.4875   0.7213 -0.3 0.4932 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.7787 -0.3 0.4932   0.75 -0.3 0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.803 -0.3 0.5095   0.7787 -0.3 0.4932 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.8193 -0.3 0.5338   0.803 -0.3 0.5095 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.5625   0.825 -0.3 0.5625   0.8193 -0.3 0.5338 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 -0.3211 0.8935   0.9375 -0.3211 0.75   0.9188 -0.3211 0.75   0.8916 -0.3211 0.8863 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.3211 0.75   0.909 -0.3211 0.6065   0.8916 -0.3211 0.6137   0.9188 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9188 -0.3211 0.75   0.9188 -0.3 0.75   0.8916 -0.3 0.8863   0.8916 -0.3211 0.8863 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8916 -0.3211 0.6137   0.8916 -0.3 0.6137   0.9188 -0.3 0.75   0.9188 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8916 -0.3 0.6137   0.8743 -0.3 0.6208   0.9 -0.3 0.75   0.9188 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9188 -0.3 0.75   0.9 -0.3 0.75   0.8743 -0.3 0.8792   0.8916 -0.3 0.8863 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8743 -0.3 0.6208   0.8656 -0.3 0.6244   0.8906 -0.3 0.75   0.9 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9 -0.3 0.75   0.8906 -0.3 0.75   0.8656 -0.3 0.8756   0.8743 -0.3 0.8792 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8656 -0.3 0.6244   0.844 -0.3 0.6334   0.8672 -0.3 0.75   0.8906 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8906 -0.3 0.75   0.8672 -0.3 0.75   0.844 -0.3 0.8666   0.8656 -0.3 0.8756 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8672 -0.3211 0.75   0.844 -0.3211 0.8666   0.844 -0.3 0.8666   0.8672 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.844 -0.3211 0.6334   0.8672 -0.3211 0.75   0.8672 -0.3 0.75   0.844 -0.3 0.6334 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.3211 0.5625   0.8625 -0.3 0.5625   0.8613 -0.3 0.5683   0.8613 -0.3211 0.5683 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8613 -0.3211 0.5683   0.8613 -0.3 0.5683   0.8916 -0.3 0.6137   0.8916 -0.3211 0.6137 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3211 0.45   0.75 -0.3 0.45   0.7864 -0.3 0.4572   0.7864 -0.3211 0.4572 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7442 -0.3211 0.4512   0.6988 -0.3211 0.4209   0.6988 -0.3 0.4209   0.7442 -0.3 0.4512 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8277 -0.3211 0.4848   0.8277 -0.3 0.4848   0.8553 -0.3 0.5261   0.8553 -0.3211 0.5262 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7864 -0.3211 0.4572   0.7864 -0.3 0.4572   0.8277 -0.3 0.4848   0.8277 -0.3211 0.4848 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.3 0.5625   0.8625 -0.3211 0.5625   0.8553 -0.3211 0.5262   0.8553 -0.3 0.5261 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8539 -0.3 0.6056   0.8397 -0.3 0.6269   0.844 -0.3 0.6334   0.8916 -0.3 0.6137 LAYER javelinlrarm
+TRI ld_dark_gray 0.8916 -0.3 0.6137   0.8613 -0.3 0.5683   0.8539 -0.3 0.6056 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8613 -0.3211 0.5683   0.8916 -0.3211 0.6137   0.909 -0.3211 0.6065   0.8625 -0.3211 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.909 -0.3211 0.6065   0.8553 -0.3211 0.5262   0.8625 -0.3211 0.5625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7442 -0.3 0.4512   0.75 -0.3 0.45   0.75 -0.3211 0.45   0.7442 -0.3211 0.4512 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6791 -0.3 0.4685   0.6856 -0.3 0.4728   0.7069 -0.3 0.4586   0.6988 -0.3 0.4209 LAYER javelinlrarm
+TRI ld_dark_gray 0.7442 -0.3 0.4512   0.6988 -0.3 0.4209   0.7069 -0.3 0.4586 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3211 0.45   0.706 -0.3211 0.4035   0.6988 -0.3211 0.4209   0.7442 -0.3211 0.4512 LAYER javelinlrarm
+TRI ld_dark_gray 0.7864 -0.3211 0.4572   0.706 -0.3211 0.4035   0.75 -0.3211 0.45 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6705 -0.3 0.483   0.6856 -0.3 0.4728   0.6856 -0.3211 0.4728   0.6705 -0.3308 0.483 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6856 -0.3 0.4728   0.6791 -0.3 0.4685   0.6791 -0.3211 0.4685   0.6856 -0.3211 0.4728 LAYER javelinlrarm
+QUAD ld_dark_gray 0.844 -0.3 0.6334   0.8397 -0.3 0.6269   0.8397 -0.3211 0.6269   0.844 -0.3211 0.6334 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8397 -0.3211 0.6269   0.8397 -0.3 0.6269   0.8295 -0.3 0.642   0.8295 -0.3308 0.642 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7931 -0.3 0.6664   0.7931 -0.3556 0.6664   0.8295 -0.3308 0.642   0.8295 -0.3 0.642 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7931 -0.3556 0.6664   0.7931 -0.3 0.6664   0.75 -0.3 0.675   0.75 -0.3731 0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.7931 -0.3556 0.6664   0.75 -0.3731 0.675   0.7717 -0.3694 0.6707 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3 0.675   0.7069 -0.3 0.6664   0.7069 -0.3786 0.6664   0.75 -0.3731 0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7069 -0.3 0.6664   0.6705 -0.3 0.642   0.6705 -0.3814 0.642   0.7069 -0.3786 0.6664 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6705 -0.3 0.642   0.6461 -0.3 0.6056   0.6461 -0.3786 0.6056   0.6705 -0.3814 0.642 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6461 -0.3 0.6056   0.6375 -0.3 0.5625   0.6375 -0.3731 0.5625   0.6461 -0.3786 0.6056 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.3 0.5625   0.6461 -0.3 0.5194   0.6461 -0.3556 0.5194   0.6375 -0.3731 0.5625 LAYER javelinlrarm
+TRI ld_dark_gray 0.6375 -0.3731 0.5625   0.6461 -0.3556 0.5194   0.6418 -0.3694 0.5408 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6461 -0.3 0.5194   0.6705 -0.3 0.483   0.6705 -0.3308 0.483   0.6461 -0.3556 0.5194 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.7213 -0.3 1.0068   0.75 -0.3 1.0125 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.697 -0.3 0.9905   0.7213 -0.3 1.0068 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.6807 -0.3 0.9662   0.697 -0.3 0.9905 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.675 -0.3 0.9375   0.6807 -0.3 0.9662 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.6807 -0.3 0.9088   0.675 -0.3 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.697 -0.3 0.8845   0.6807 -0.3 0.9088 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.7213 -0.3 0.8682   0.697 -0.3 0.8845 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.75 -0.3 0.8625   0.7213 -0.3 0.8682 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.7787 -0.3 0.8682   0.75 -0.3 0.8625 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.803 -0.3 0.8845   0.7787 -0.3 0.8682 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.8193 -0.3 0.9088   0.803 -0.3 0.8845 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.825 -0.3 0.9375   0.8193 -0.3 0.9088 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.8193 -0.3 0.9662   0.825 -0.3 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.803 -0.3 0.9905   0.8193 -0.3 0.9662 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.7787 -0.3 1.0068   0.803 -0.3 0.9905 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3 0.9375   0.75 -0.3 1.0125   0.7787 -0.3 1.0068 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 -0.3211 1.0965   0.5625 -0.3211 1.125   0.5625 -0.3211 1.1063   0.4262 -0.3211 1.0791 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 1.125   0.706 -0.3211 1.0965   0.6988 -0.3211 1.0791   0.5625 -0.3211 1.1063 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 1.1063   0.5625 -0.3 1.1063   0.4262 -0.3 1.0791   0.4262 -0.3211 1.0791 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6988 -0.3211 1.0791   0.6988 -0.3 1.0791   0.5625 -0.3 1.1063   0.5625 -0.3211 1.1063 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6988 -0.3 1.0791   0.6917 -0.3 1.0618   0.5625 -0.3 1.0875   0.5625 -0.3 1.1063 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 1.1063   0.5625 -0.3 1.0875   0.4333 -0.3 1.0618   0.4262 -0.3 1.0791 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6917 -0.3 1.0618   0.6881 -0.3 1.0531   0.5625 -0.3 1.0781   0.5625 -0.3 1.0875 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 1.0875   0.5625 -0.3 1.0781   0.4369 -0.3 1.0531   0.4333 -0.3 1.0618 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6881 -0.3 1.0531   0.6791 -0.3 1.0315   0.5625 -0.3 1.0547   0.5625 -0.3 1.0781 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 1.0781   0.5625 -0.3 1.0547   0.4459 -0.3 1.0315   0.4369 -0.3 1.0531 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3211 1.0547   0.4459 -0.3211 1.0315   0.4459 -0.3 1.0315   0.5625 -0.3 1.0547 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6791 -0.3211 1.0315   0.5625 -0.3211 1.0547   0.5625 -0.3 1.0547   0.6791 -0.3 1.0315 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3211 1.05   0.75 -0.3 1.05   0.7442 -0.3 1.0488   0.7442 -0.3211 1.0488 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7442 -0.3211 1.0488   0.7442 -0.3 1.0488   0.6988 -0.3 1.0791   0.6988 -0.3211 1.0791 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.3211 0.9375   0.8625 -0.3 0.9375   0.8553 -0.3 0.9739   0.8553 -0.3211 0.9739 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8613 -0.3211 0.9317   0.8916 -0.3211 0.8863   0.8916 -0.3 0.8863   0.8613 -0.3 0.9317 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8277 -0.3211 1.0152   0.8277 -0.3 1.0152   0.7864 -0.3 1.0428   0.7863 -0.3211 1.0428 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8553 -0.3211 0.9739   0.8553 -0.3 0.9739   0.8277 -0.3 1.0152   0.8277 -0.3211 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3 1.05   0.75 -0.3211 1.05   0.7863 -0.3211 1.0428   0.7864 -0.3 1.0428 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7069 -0.3 1.0414   0.6856 -0.3 1.0272   0.6791 -0.3 1.0315   0.6988 -0.3 1.0791 LAYER javelinlrarm
+TRI ld_dark_gray 0.6988 -0.3 1.0791   0.7442 -0.3 1.0488   0.7069 -0.3 1.0414 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7442 -0.3211 1.0488   0.6988 -0.3211 1.0791   0.706 -0.3211 1.0965   0.75 -0.3211 1.05 LAYER javelinlrarm
+TRI ld_dark_gray 0.706 -0.3211 1.0965   0.7863 -0.3211 1.0428   0.75 -0.3211 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8613 -0.3 0.9317   0.8625 -0.3 0.9375   0.8625 -0.3211 0.9375   0.8613 -0.3211 0.9317 LAYER javelinlrarm
+QUAD ld_dark_gray 0.844 -0.3 0.8666   0.8397 -0.3 0.8731   0.8539 -0.3 0.8944   0.8916 -0.3 0.8863 LAYER javelinlrarm
+TRI ld_dark_gray 0.8613 -0.3 0.9317   0.8916 -0.3 0.8863   0.8539 -0.3 0.8944 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.3211 0.9375   0.909 -0.3211 0.8935   0.8916 -0.3211 0.8863   0.8613 -0.3211 0.9317 LAYER javelinlrarm
+TRI ld_dark_gray 0.8553 -0.3211 0.9739   0.909 -0.3211 0.8935   0.8625 -0.3211 0.9375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8295 -0.3 0.858   0.8397 -0.3 0.8731   0.8397 -0.3211 0.8731   0.8295 -0.3308 0.858 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8397 -0.3 0.8731   0.844 -0.3 0.8666   0.844 -0.3211 0.8666   0.8397 -0.3211 0.8731 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6791 -0.3 1.0315   0.6856 -0.3 1.0272   0.6856 -0.3211 1.0272   0.6791 -0.3211 1.0315 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6856 -0.3211 1.0272   0.6856 -0.3 1.0272   0.6705 -0.3 1.017   0.6705 -0.3308 1.017 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6461 -0.3 0.9806   0.6461 -0.3556 0.9806   0.6705 -0.3308 1.017   0.6705 -0.3 1.017 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6461 -0.3556 0.9806   0.6461 -0.3 0.9806   0.6375 -0.3 0.9375   0.6375 -0.3731 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.6461 -0.3556 0.9806   0.6375 -0.3731 0.9375   0.6418 -0.3694 0.9592 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.3 0.9375   0.6461 -0.3 0.8944   0.6461 -0.3786 0.8944   0.6375 -0.3731 0.9375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6461 -0.3 0.8944   0.6705 -0.3 0.858   0.6705 -0.3814 0.858   0.6461 -0.3786 0.8944 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6705 -0.3 0.858   0.7069 -0.3 0.8336   0.7069 -0.3786 0.8336   0.6705 -0.3814 0.858 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7069 -0.3 0.8336   0.75 -0.3 0.825   0.75 -0.3731 0.825   0.7069 -0.3786 0.8336 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.3 0.825   0.7931 -0.3 0.8336   0.7931 -0.3556 0.8336   0.75 -0.3731 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.3731 0.825   0.7931 -0.3556 0.8336   0.7717 -0.3694 0.8293 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7931 -0.3 0.8336   0.8295 -0.3 0.858   0.8295 -0.3308 0.858   0.7931 -0.3556 0.8336 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.3057 -0.3 0.9088   0.3 -0.3 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.322 -0.3 0.8845   0.3057 -0.3 0.9088 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.3463 -0.3 0.8682   0.322 -0.3 0.8845 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.375 -0.3 0.8625   0.3463 -0.3 0.8682 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.4037 -0.3 0.8682   0.375 -0.3 0.8625 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.428 -0.3 0.8845   0.4037 -0.3 0.8682 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.4443 -0.3 0.9088   0.428 -0.3 0.8845 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.45 -0.3 0.9375   0.4443 -0.3 0.9088 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.4443 -0.3 0.9662   0.45 -0.3 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.428 -0.3 0.9905   0.4443 -0.3 0.9662 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.4037 -0.3 1.0068   0.428 -0.3 0.9905 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.375 -0.3 1.0125   0.4037 -0.3 1.0068 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.3463 -0.3 1.0068   0.375 -0.3 1.0125 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.322 -0.3 0.9905   0.3463 -0.3 1.0068 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.3057 -0.3 0.9662   0.322 -0.3 0.9905 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.3 0.9375   0.3 -0.3 0.9375   0.3057 -0.3 0.9662 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 -0.3211 0.6065   0.1875 -0.3211 0.75   0.2062 -0.3211 0.75   0.2334 -0.3211 0.6137 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3211 0.75   0.216 -0.3211 0.8935   0.2334 -0.3211 0.8863   0.2062 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2062 -0.3211 0.75   0.2062 -0.3 0.75   0.2334 -0.3 0.6137   0.2334 -0.3211 0.6137 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2334 -0.3211 0.8863   0.2334 -0.3 0.8863   0.2062 -0.3 0.75   0.2062 -0.3211 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2334 -0.3 0.8863   0.2507 -0.3 0.8792   0.225 -0.3 0.75   0.2062 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2062 -0.3 0.75   0.225 -0.3 0.75   0.2507 -0.3 0.6208   0.2334 -0.3 0.6137 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2507 -0.3 0.8792   0.2594 -0.3 0.8756   0.2344 -0.3 0.75   0.225 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.225 -0.3 0.75   0.2344 -0.3 0.75   0.2594 -0.3 0.6244   0.2507 -0.3 0.6208 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2594 -0.3 0.8756   0.281 -0.3 0.8666   0.2578 -0.3 0.75   0.2344 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2344 -0.3 0.75   0.2578 -0.3 0.75   0.281 -0.3 0.6334   0.2594 -0.3 0.6244 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2578 -0.3211 0.75   0.281 -0.3211 0.6334   0.281 -0.3 0.6334   0.2578 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.281 -0.3211 0.8666   0.2578 -0.3211 0.75   0.2578 -0.3 0.75   0.281 -0.3 0.8666 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3211 0.9375   0.2625 -0.3 0.9375   0.2637 -0.3 0.9317   0.2637 -0.3211 0.9317 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2637 -0.3211 0.9317   0.2637 -0.3 0.9317   0.2334 -0.3 0.8863   0.2334 -0.3211 0.8863 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3211 1.05   0.375 -0.3 1.05   0.3386 -0.3 1.0428   0.3386 -0.3211 1.0428 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3808 -0.3211 1.0488   0.4262 -0.3211 1.0791   0.4262 -0.3 1.0791   0.3808 -0.3 1.0488 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2973 -0.3211 1.0152   0.2973 -0.3 1.0152   0.2697 -0.3 0.9739   0.2697 -0.3211 0.9738 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3386 -0.3211 1.0428   0.3386 -0.3 1.0428   0.2973 -0.3 1.0152   0.2973 -0.3211 1.0152 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3 0.9375   0.2625 -0.3211 0.9375   0.2697 -0.3211 0.9738   0.2697 -0.3 0.9739 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2711 -0.3 0.8944   0.2853 -0.3 0.8731   0.281 -0.3 0.8666   0.2334 -0.3 0.8863 LAYER javelinlrarm
+TRI ld_dark_gray 0.2334 -0.3 0.8863   0.2637 -0.3 0.9317   0.2711 -0.3 0.8944 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2637 -0.3211 0.9317   0.2334 -0.3211 0.8863   0.216 -0.3211 0.8935   0.2625 -0.3211 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.216 -0.3211 0.8935   0.2697 -0.3211 0.9738   0.2625 -0.3211 0.9375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3808 -0.3 1.0488   0.375 -0.3 1.05   0.375 -0.3211 1.05   0.3808 -0.3211 1.0488 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4459 -0.3 1.0315   0.4394 -0.3 1.0272   0.4181 -0.3 1.0414   0.4262 -0.3 1.0791 LAYER javelinlrarm
+TRI ld_dark_gray 0.3808 -0.3 1.0488   0.4262 -0.3 1.0791   0.4181 -0.3 1.0414 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3211 1.05   0.419 -0.3211 1.0965   0.4262 -0.3211 1.0791   0.3808 -0.3211 1.0488 LAYER javelinlrarm
+TRI ld_dark_gray 0.3386 -0.3211 1.0428   0.419 -0.3211 1.0965   0.375 -0.3211 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4545 -0.3 1.017   0.4394 -0.3 1.0272   0.4394 -0.3211 1.0272   0.4545 -0.3308 1.017 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4394 -0.3 1.0272   0.4459 -0.3 1.0315   0.4459 -0.3211 1.0315   0.4394 -0.3211 1.0272 LAYER javelinlrarm
+QUAD ld_dark_gray 0.281 -0.3 0.8666   0.2853 -0.3 0.8731   0.2853 -0.3211 0.8731   0.281 -0.3211 0.8666 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2853 -0.3211 0.8731   0.2853 -0.3 0.8731   0.2955 -0.3 0.858   0.2955 -0.3308 0.858 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3319 -0.3 0.8336   0.3319 -0.3556 0.8336   0.2955 -0.3308 0.858   0.2955 -0.3 0.858 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3319 -0.3556 0.8336   0.3319 -0.3 0.8336   0.375 -0.3 0.825   0.375 -0.3731 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.3319 -0.3556 0.8336   0.375 -0.3731 0.825   0.3533 -0.3694 0.8293 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.3 0.825   0.4181 -0.3 0.8336   0.4181 -0.3786 0.8336   0.375 -0.3731 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4181 -0.3 0.8336   0.4545 -0.3 0.858   0.4545 -0.3814 0.858   0.4181 -0.3786 0.8336 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4545 -0.3 0.858   0.4789 -0.3 0.8944   0.4789 -0.3786 0.8944   0.4545 -0.3814 0.858 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4789 -0.3 0.8944   0.4875 -0.3 0.9375   0.4875 -0.3731 0.9375   0.4789 -0.3786 0.8944 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.3 0.9375   0.4789 -0.3 0.9806   0.4789 -0.3556 0.9806   0.4875 -0.3731 0.9375 LAYER javelinlrarm
+TRI ld_dark_gray 0.4875 -0.3731 0.9375   0.4789 -0.3556 0.9806   0.4832 -0.3694 0.9592 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4789 -0.3 0.9806   0.4545 -0.3 1.017   0.4545 -0.3308 1.017   0.4789 -0.3556 0.9806 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3 1.125   0.2625 -0.3 1.05   0.4875 -0.3 1.05   0.5625 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 1.125   0.4875 -0.3 1.05   0.4875 -0.3 0.825   0.5625 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.75   0.4875 -0.3 0.825   0.2625 -0.3 0.825   0.1875 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3 0.75   0.2625 -0.3 0.825   0.2625 -0.3 1.05   0.1875 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.225 0.825   0.5625 -0.225 0.75   0.1875 -0.225 0.75   0.1875 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.225 0.9   0.2625 -0.225 0.825   0.4875 -0.225 0.825   0.4875 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.15 1.125   0.4875 -0.15 1.05   0.2625 -0.15 1.05   0.2625 -0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 1.125   0.2625 0.075 0.9   0.4875 0.075 0.9   0.4875 0.075 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.15 1.125   0.5625 0.15 0.825   0.1875 0.15 0.825   0.1875 0.15 1.125 LAYER javelinlrarm
+TRI ld_dark_gray 0.3057 -0.0088 0.9   0.3 0.0375 0.9   0.3 -0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.322 0.0155 0.9   0.3 0.0375 0.9   0.3057 -0.0088 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.3463 0.0318 0.9   0.3 0.0375 0.9   0.322 0.0155 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 0.0375 0.9   0.3 0.0375 0.9   0.3463 0.0318 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.4037 0.0318 0.9   0.45 0.0375 0.9   0.375 0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.428 0.0155 0.9   0.45 0.0375 0.9   0.4037 0.0318 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.4443 -0.0088 0.9   0.45 0.0375 0.9   0.428 0.0155 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.45 -0.0375 0.9   0.45 0.0375 0.9   0.4443 -0.0088 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.4443 -0.0662 0.9   0.45 -0.1125 0.9   0.45 -0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.428 -0.0905 0.9   0.45 -0.1125 0.9   0.4443 -0.0662 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.4037 -0.1068 0.9   0.45 -0.1125 0.9   0.428 -0.0905 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.1125 0.9   0.45 -0.1125 0.9   0.4037 -0.1068 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.3463 -0.1068 0.9   0.3 -0.1125 0.9   0.375 -0.1125 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.322 -0.0905 0.9   0.3 -0.1125 0.9   0.3463 -0.1068 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.3057 -0.0662 0.9   0.3 -0.1125 0.9   0.322 -0.0905 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.3 -0.0375 0.9   0.3 -0.1125 0.9   0.3057 -0.0662 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3 -0.0375 0.825   0.3 -0.0375 0.9   0.3057 -0.0662 0.9   0.3057 -0.0662 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3057 -0.0662 0.825   0.3057 -0.0662 0.9   0.322 -0.0905 0.9   0.322 -0.0905 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.322 -0.0905 0.825   0.322 -0.0905 0.9   0.3463 -0.1068 0.9   0.3463 -0.1068 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3463 -0.1068 0.825   0.3463 -0.1068 0.9   0.375 -0.1125 0.9   0.375 -0.1125 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 -0.1125 0.825   0.375 -0.1125 0.9   0.4037 -0.1068 0.9   0.4037 -0.1068 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4037 -0.1068 0.825   0.4037 -0.1068 0.9   0.428 -0.0905 0.9   0.428 -0.0905 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.428 -0.0905 0.825   0.428 -0.0905 0.9   0.4443 -0.0662 0.9   0.4443 -0.0662 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4443 -0.0662 0.825   0.4443 -0.0662 0.9   0.45 -0.0375 0.9   0.45 -0.0375 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.45 -0.0375 0.825   0.45 -0.0375 0.9   0.4443 -0.0088 0.9   0.4443 -0.0088 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4443 -0.0088 0.825   0.4443 -0.0088 0.9   0.428 0.0155 0.9   0.428 0.0155 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.428 0.0155 0.825   0.428 0.0155 0.9   0.4037 0.0318 0.9   0.4037 0.0318 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4037 0.0318 0.825   0.4037 0.0318 0.9   0.375 0.0375 0.9   0.375 0.0375 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.375 0.0375 0.825   0.375 0.0375 0.9   0.3463 0.0318 0.9   0.3463 0.0318 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3463 0.0318 0.825   0.3463 0.0318 0.9   0.322 0.0155 0.9   0.322 0.0155 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.322 0.0155 0.825   0.322 0.0155 0.9   0.3057 -0.0088 0.9   0.3057 -0.0088 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3057 -0.0088 0.825   0.3057 -0.0088 0.9   0.3 -0.0375 0.9   0.3 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.2711 -0.0806 0.825   0.2625 -0.15 0.825   0.2625 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.2955 -0.117 0.825   0.2625 -0.15 0.825   0.2711 -0.0806 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.3319 -0.1414 0.825   0.2625 -0.15 0.825   0.2955 -0.117 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 -0.15 0.825   0.2625 -0.15 0.825   0.3319 -0.1414 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4181 -0.1414 0.825   0.4875 -0.15 0.825   0.375 -0.15 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4545 -0.117 0.825   0.4875 -0.15 0.825   0.4181 -0.1414 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4789 -0.0806 0.825   0.4875 -0.15 0.825   0.4545 -0.117 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4875 -0.0375 0.825   0.4875 -0.15 0.825   0.4789 -0.0806 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4789 0.0056 0.825   0.4875 0.075 0.825   0.4875 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4545 0.042 0.825   0.4875 0.075 0.825   0.4789 0.0056 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.4181 0.0664 0.825   0.4875 0.075 0.825   0.4545 0.042 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.375 0.075 0.825   0.4875 0.075 0.825   0.4181 0.0664 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.3319 0.0664 0.825   0.2625 0.075 0.825   0.375 0.075 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.2955 0.042 0.825   0.2625 0.075 0.825   0.3319 0.0664 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.2711 0.0056 0.825   0.2625 0.075 0.825   0.2955 0.042 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.2625 -0.0375 0.825   0.2625 0.075 0.825   0.2711 0.0056 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.15 1.125   0.2625 -0.15 1.125   0.1875 -0.3 1.125   0.5625 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 0.075 1.125   0.4875 -0.15 1.125   0.5625 -0.3 1.125   0.5625 0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 1.125   0.4875 0.075 1.125   0.5625 0.15 1.125   0.1875 0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.15 1.125   0.2625 0.075 1.125   0.1875 0.15 1.125   0.1875 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3 1.05   0.2625 -0.15 1.05   0.4875 -0.15 1.05   0.4875 -0.3 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.45 -0.1125 0.9   0.3 -0.1125 0.9   0.2625 -0.225 0.9   0.4875 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.45 0.0375 0.9   0.45 -0.1125 0.9   0.4875 -0.225 0.9   0.4875 0.075 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3 0.0375 0.9   0.45 0.0375 0.9   0.4875 0.075 0.9   0.2625 0.075 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3 -0.1125 0.9   0.3 0.0375 0.9   0.2625 0.075 0.9   0.2625 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.225 0.825   0.2625 -0.15 0.825   0.4875 -0.15 0.825   0.5625 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.225 0.825   0.4875 -0.15 0.825   0.4875 0.075 0.825   0.5625 0.15 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.15 0.825   0.4875 0.075 0.825   0.2625 0.075 0.825   0.1875 0.15 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 0.15 0.825   0.2625 0.075 0.825   0.2625 -0.15 0.825   0.1875 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.225 0.825   0.2625 -0.225 0.825   0.2625 -0.3 0.825   0.4875 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3 0.75   0.1875 -0.225 0.75   0.5625 -0.225 0.75   0.5625 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3 1.125   0.1875 -0.225 0.825   0.1875 -0.225 0.75   0.1875 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 -0.3 1.125   0.1875 0.15 1.125   0.1875 0.15 0.825   0.1875 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.225 0.825   0.2625 -0.225 0.9   0.2625 -0.3 1.05   0.2625 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 -0.3 1.05   0.2625 -0.225 0.9   0.2625 0.075 0.9   0.2625 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 0.9   0.2625 0.075 1.125   0.2625 -0.15 1.125   0.2625 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.3 1.05   0.4875 -0.225 0.9   0.4875 -0.225 0.825   0.4875 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 0.075 0.9   0.4875 -0.225 0.9   0.4875 -0.3 1.05   0.4875 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 -0.15 1.125   0.4875 0.075 1.125   0.4875 0.075 0.9   0.4875 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 1.125   0.6375 -0.3 1.05   0.8625 -0.3 1.05   0.9375 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.3 1.125   0.8625 -0.3 1.05   0.8625 -0.3 0.825   0.9375 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.3 0.75   0.8625 -0.3 0.825   0.6375 -0.3 0.825   0.5625 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.75   0.6375 -0.3 0.825   0.6375 -0.3 1.05   0.5625 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.225 0.825   0.9375 -0.225 0.75   0.5625 -0.225 0.75   0.5625 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.225 0.9   0.6375 -0.225 0.825   0.8625 -0.225 0.825   0.8625 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 1.125   0.8625 -0.15 1.05   0.6375 -0.15 1.05   0.6375 -0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 1.125   0.6375 0.075 0.9   0.8625 0.075 0.9   0.8625 0.075 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0.15 1.125   0.9375 0.15 0.825   0.5625 0.15 0.825   0.5625 0.15 1.125 LAYER javelinlrarm
+TRI ld_dark_gray 0.6807 -0.0088 0.9   0.675 0.0375 0.9   0.675 -0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.697 0.0155 0.9   0.675 0.0375 0.9   0.6807 -0.0088 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.7213 0.0318 0.9   0.675 0.0375 0.9   0.697 0.0155 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 0.0375 0.9   0.675 0.0375 0.9   0.7213 0.0318 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.7787 0.0318 0.9   0.825 0.0375 0.9   0.75 0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.803 0.0155 0.9   0.825 0.0375 0.9   0.7787 0.0318 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.8193 -0.0088 0.9   0.825 0.0375 0.9   0.803 0.0155 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.825 -0.0375 0.9   0.825 0.0375 0.9   0.8193 -0.0088 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.8193 -0.0662 0.9   0.825 -0.1125 0.9   0.825 -0.0375 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.803 -0.0905 0.9   0.825 -0.1125 0.9   0.8193 -0.0662 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.7787 -0.1068 0.9   0.825 -0.1125 0.9   0.803 -0.0905 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.1125 0.9   0.825 -0.1125 0.9   0.7787 -0.1068 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.7213 -0.1068 0.9   0.675 -0.1125 0.9   0.75 -0.1125 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.697 -0.0905 0.9   0.675 -0.1125 0.9   0.7213 -0.1068 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.6807 -0.0662 0.9   0.675 -0.1125 0.9   0.697 -0.0905 0.9 LAYER javelinlrarm
+TRI ld_dark_gray 0.675 -0.0375 0.9   0.675 -0.1125 0.9   0.6807 -0.0662 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.675 -0.0375 0.825   0.675 -0.0375 0.9   0.6807 -0.0662 0.9   0.6807 -0.0662 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6807 -0.0662 0.825   0.6807 -0.0662 0.9   0.697 -0.0905 0.9   0.697 -0.0905 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.697 -0.0905 0.825   0.697 -0.0905 0.9   0.7213 -0.1068 0.9   0.7213 -0.1068 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7213 -0.1068 0.825   0.7213 -0.1068 0.9   0.75 -0.1125 0.9   0.75 -0.1125 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 -0.1125 0.825   0.75 -0.1125 0.9   0.7787 -0.1068 0.9   0.7787 -0.1068 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7787 -0.1068 0.825   0.7787 -0.1068 0.9   0.803 -0.0905 0.9   0.803 -0.0905 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.803 -0.0905 0.825   0.803 -0.0905 0.9   0.8193 -0.0662 0.9   0.8193 -0.0662 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8193 -0.0662 0.825   0.8193 -0.0662 0.9   0.825 -0.0375 0.9   0.825 -0.0375 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.825 -0.0375 0.825   0.825 -0.0375 0.9   0.8193 -0.0088 0.9   0.8193 -0.0088 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8193 -0.0088 0.825   0.8193 -0.0088 0.9   0.803 0.0155 0.9   0.803 0.0155 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.803 0.0155 0.825   0.803 0.0155 0.9   0.7787 0.0318 0.9   0.7787 0.0318 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7787 0.0318 0.825   0.7787 0.0318 0.9   0.75 0.0375 0.9   0.75 0.0375 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.75 0.0375 0.825   0.75 0.0375 0.9   0.7213 0.0318 0.9   0.7213 0.0318 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7213 0.0318 0.825   0.7213 0.0318 0.9   0.697 0.0155 0.9   0.697 0.0155 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.697 0.0155 0.825   0.697 0.0155 0.9   0.6807 -0.0088 0.9   0.6807 -0.0088 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6807 -0.0088 0.825   0.6807 -0.0088 0.9   0.675 -0.0375 0.9   0.675 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.6461 -0.0806 0.825   0.6375 -0.15 0.825   0.6375 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.6705 -0.117 0.825   0.6375 -0.15 0.825   0.6461 -0.0806 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.7069 -0.1414 0.825   0.6375 -0.15 0.825   0.6705 -0.117 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 -0.15 0.825   0.6375 -0.15 0.825   0.7069 -0.1414 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.7931 -0.1414 0.825   0.8625 -0.15 0.825   0.75 -0.15 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.8295 -0.117 0.825   0.8625 -0.15 0.825   0.7931 -0.1414 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.8539 -0.0806 0.825   0.8625 -0.15 0.825   0.8295 -0.117 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.8625 -0.0375 0.825   0.8625 -0.15 0.825   0.8539 -0.0806 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.8539 0.0056 0.825   0.8625 0.075 0.825   0.8625 -0.0375 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.8295 0.042 0.825   0.8625 0.075 0.825   0.8539 0.0056 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.7931 0.0664 0.825   0.8625 0.075 0.825   0.8295 0.042 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.75 0.075 0.825   0.8625 0.075 0.825   0.7931 0.0664 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.7069 0.0664 0.825   0.6375 0.075 0.825   0.75 0.075 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.6705 0.042 0.825   0.6375 0.075 0.825   0.7069 0.0664 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.6461 0.0056 0.825   0.6375 0.075 0.825   0.6705 0.042 0.825 LAYER javelinlrarm
+TRI ld_dark_gray 0.6375 -0.0375 0.825   0.6375 0.075 0.825   0.6461 0.0056 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 1.125   0.6375 -0.15 1.125   0.5625 -0.3 1.125   0.9375 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 0.075 1.125   0.8625 -0.15 1.125   0.9375 -0.3 1.125   0.9375 0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 1.125   0.8625 0.075 1.125   0.9375 0.15 1.125   0.5625 0.15 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.15 1.125   0.6375 0.075 1.125   0.5625 0.15 1.125   0.5625 -0.3 1.125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.3 1.05   0.6375 -0.15 1.05   0.8625 -0.15 1.05   0.8625 -0.3 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.825 -0.1125 0.9   0.675 -0.1125 0.9   0.6375 -0.225 0.9   0.8625 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.825 0.0375 0.9   0.825 -0.1125 0.9   0.8625 -0.225 0.9   0.8625 0.075 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.675 0.0375 0.9   0.825 0.0375 0.9   0.8625 0.075 0.9   0.6375 0.075 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.675 -0.1125 0.9   0.675 0.0375 0.9   0.6375 0.075 0.9   0.6375 -0.225 0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.225 0.825   0.6375 -0.15 0.825   0.8625 -0.15 0.825   0.9375 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.225 0.825   0.8625 -0.15 0.825   0.8625 0.075 0.825   0.9375 0.15 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0.15 0.825   0.8625 0.075 0.825   0.6375 0.075 0.825   0.5625 0.15 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.15 0.825   0.6375 0.075 0.825   0.6375 -0.15 0.825   0.5625 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.225 0.825   0.6375 -0.225 0.825   0.6375 -0.3 0.825   0.8625 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.3 0.75   0.5625 -0.225 0.75   0.9375 -0.225 0.75   0.9375 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.225 0.825   0.6375 -0.225 0.9   0.6375 -0.3 1.05   0.6375 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.3 1.05   0.6375 -0.225 0.9   0.6375 0.075 0.9   0.6375 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 0.9   0.6375 0.075 1.125   0.6375 -0.15 1.125   0.6375 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.3 1.05   0.8625 -0.225 0.9   0.8625 -0.225 0.825   0.8625 -0.3 0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 0.075 0.9   0.8625 -0.225 0.9   0.8625 -0.3 1.05   0.8625 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 1.125   0.8625 0.075 1.125   0.8625 0.075 0.9   0.8625 -0.15 1.05 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.225 0.75   0.9375 -0.225 0.825   0.9375 -0.3 1.125   0.9375 -0.3 0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0.15 0.825   0.9375 0.15 1.125   0.9375 -0.3 1.125   0.9375 -0.225 0.825 LAYER javelinlrarm
+QUAD ld_black 0.6375 -0.3198 1.6004   0.6461 -0.3614 1.6115   0.6461 -0.3808 1.5391   0.6375 -0.3392 1.5279 LAYER javelinlrarm
+QUAD ld_black 0.6461 -0.3614 1.6115   0.6705 -0.3967 1.6209   0.6705 -0.4161 1.5485   0.6461 -0.3808 1.5391 LAYER javelinlrarm
+QUAD ld_black 0.6705 -0.3967 1.6209   0.7069 -0.4202 1.6273   0.7069 -0.4396 1.5548   0.6705 -0.4161 1.5485 LAYER javelinlrarm
+QUAD ld_black 0.7069 -0.4202 1.6273   0.75 -0.4285 1.6295   0.75 -0.4479 1.557   0.7069 -0.4396 1.5548 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.4285 1.6295   0.7931 -0.4202 1.6273   0.7931 -0.4396 1.5548   0.75 -0.4479 1.557 LAYER javelinlrarm
+QUAD ld_black 0.7931 -0.4202 1.6273   0.8295 -0.3967 1.6209   0.8295 -0.4161 1.5485   0.7931 -0.4396 1.5548 LAYER javelinlrarm
+QUAD ld_black 0.8295 -0.3967 1.6209   0.8539 -0.3614 1.6115   0.8539 -0.3808 1.5391   0.8295 -0.4161 1.5485 LAYER javelinlrarm
+QUAD ld_black 0.8539 -0.3614 1.6115   0.8625 -0.3198 1.6004   0.8625 -0.3392 1.5279   0.8539 -0.3808 1.5391 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.3198 1.6004   0.8539 -0.2782 1.5892   0.8539 -0.2976 1.5168   0.8625 -0.3392 1.5279 LAYER javelinlrarm
+QUAD ld_black 0.8539 -0.2782 1.5892   0.8295 -0.243 1.5798   0.8295 -0.2624 1.5073   0.8539 -0.2976 1.5168 LAYER javelinlrarm
+QUAD ld_black 0.8295 -0.243 1.5798   0.7931 -0.2194 1.5735   0.7931 -0.2388 1.501   0.8295 -0.2624 1.5073 LAYER javelinlrarm
+QUAD ld_black 0.7931 -0.2194 1.5735   0.75 -0.2112 1.5712   0.75 -0.2306 1.4988   0.7931 -0.2388 1.501 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.2112 1.5712   0.7069 -0.2194 1.5735   0.7069 -0.2388 1.501   0.75 -0.2306 1.4988 LAYER javelinlrarm
+QUAD ld_black 0.7069 -0.2194 1.5735   0.6705 -0.243 1.5798   0.6705 -0.2624 1.5073   0.7069 -0.2388 1.501 LAYER javelinlrarm
+QUAD ld_black 0.6705 -0.243 1.5798   0.6461 -0.2782 1.5892   0.6461 -0.2976 1.5168   0.6705 -0.2624 1.5073 LAYER javelinlrarm
+QUAD ld_black 0.6461 -0.2782 1.5892   0.6375 -0.3198 1.6004   0.6375 -0.3392 1.5279   0.6461 -0.2976 1.5168 LAYER javelinlrarm
+TRI ld_black 0.6461 -0.3808 1.5391   0.6375 -0.4479 1.557   0.6375 -0.3392 1.5279 LAYER javelinlrarm
+TRI ld_black 0.6705 -0.4161 1.5485   0.6375 -0.4479 1.557   0.6461 -0.3808 1.5391 LAYER javelinlrarm
+TRI ld_black 0.7069 -0.4396 1.5548   0.6375 -0.4479 1.557   0.6705 -0.4161 1.5485 LAYER javelinlrarm
+TRI ld_black 0.75 -0.4479 1.557   0.6375 -0.4479 1.557   0.7069 -0.4396 1.5548 LAYER javelinlrarm
+TRI ld_black 0.7931 -0.4396 1.5548   0.8625 -0.4479 1.557   0.75 -0.4479 1.557 LAYER javelinlrarm
+TRI ld_black 0.8295 -0.4161 1.5485   0.8625 -0.4479 1.557   0.7931 -0.4396 1.5548 LAYER javelinlrarm
+TRI ld_black 0.8539 -0.3808 1.5391   0.8625 -0.4479 1.557   0.8295 -0.4161 1.5485 LAYER javelinlrarm
+TRI ld_black 0.8625 -0.3392 1.5279   0.8625 -0.4479 1.557   0.8539 -0.3808 1.5391 LAYER javelinlrarm
+TRI ld_black 0.8539 -0.2976 1.5168   0.8625 -0.2306 1.4988   0.8625 -0.3392 1.5279 LAYER javelinlrarm
+TRI ld_black 0.8295 -0.2624 1.5073   0.8625 -0.2306 1.4988   0.8539 -0.2976 1.5168 LAYER javelinlrarm
+TRI ld_black 0.7931 -0.2388 1.501   0.8625 -0.2306 1.4988   0.8295 -0.2624 1.5073 LAYER javelinlrarm
+TRI ld_black 0.75 -0.2306 1.4988   0.8625 -0.2306 1.4988   0.7931 -0.2388 1.501 LAYER javelinlrarm
+TRI ld_black 0.7069 -0.2388 1.501   0.6375 -0.2306 1.4988   0.75 -0.2306 1.4988 LAYER javelinlrarm
+TRI ld_black 0.6705 -0.2624 1.5073   0.6375 -0.2306 1.4988   0.7069 -0.2388 1.501 LAYER javelinlrarm
+TRI ld_black 0.6461 -0.2976 1.5168   0.6375 -0.2306 1.4988   0.6705 -0.2624 1.5073 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.3392 1.5279   0.6375 -0.2306 1.4988   0.6461 -0.2976 1.5168 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.4479 1.557   0.8625 -0.4479 1.557   0.8625 -0.5203 1.5764   0.6375 -0.5203 1.5764 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.4479 1.557   0.75 -0.4479 1.557   0.6375 -0.5203 1.5764 LAYER javelinlrarm
+QUAD ld_black 0.6375 -0.1581 1.4794   0.8625 -0.1581 1.4794   0.8625 -0.2306 1.4988   0.75 -0.2306 1.4988 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.1581 1.4794   0.75 -0.2306 1.4988   0.6375 -0.2306 1.4988 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.1969 1.3345   0.6375 -0.1969 1.3345   0.6375 -0.4867 1.4121   0.8625 -0.4867 1.4121 LAYER javelinlrarm
+QUAD ld_black 0.6375 -0.1969 1.3345   0.6375 -0.1581 1.4794   0.6375 -0.4479 1.557   0.6375 -0.4867 1.4121 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.4867 1.4121   0.8625 -0.4479 1.557   0.8625 -0.1581 1.4794   0.8625 -0.1969 1.3345 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.1969 1.3345   0.8625 -0.1581 1.4794   0.6375 -0.1581 1.4794   0.6375 -0.1969 1.3345 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.5786 1.3591   0.8625 -0.5203 1.5764   0.8625 -0.4479 1.557   0.8625 -0.4867 1.4121 LAYER javelinlrarm
+TRI ld_black 0.8625 -0.4867 1.4121   0.8625 -0.5061 1.3397   0.8625 -0.5786 1.3591 LAYER javelinlrarm
+QUAD ld_black 0.6375 -0.4867 1.4121   0.6375 -0.4479 1.557   0.6375 -0.5203 1.5764   0.6375 -0.5786 1.3591 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.5786 1.3591   0.6375 -0.5061 1.3397   0.6375 -0.4867 1.4121 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.5061 1.3397   0.6375 -0.5061 1.3397   0.6375 -0.5786 1.3591   0.8625 -0.5786 1.3591 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.5061 1.3397   0.8625 -0.4867 1.4121   0.6375 -0.4867 1.4121   0.6375 -0.5061 1.3397 LAYER javelinlrarm
+QUAD ld_black 0.9281 -0.598 1.2867   0.9281 -0.5009 1.6489   0.8625 -0.5203 1.5764   0.8625 -0.5786 1.3591 LAYER javelinlrarm
+QUAD ld_black 0.9281 -0.5009 1.6489   0.5906 -0.5009 1.6489   0.6375 -0.5203 1.5764   0.8625 -0.5203 1.5764 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.5009 1.6489   0.5906 -0.598 1.2867   0.6375 -0.5786 1.3591   0.6375 -0.5203 1.5764 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.598 1.2867   0.9281 -0.598 1.2867   0.8625 -0.5786 1.3591   0.6375 -0.5786 1.3591 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.598 1.2867   0.5906 -0.5009 1.6489   0.5906 -0.4288 1.3384   0.5906 -0.4531 1.2478 LAYER javelinlrarm
+TRI ld_black 0.5906 -0.4288 1.3384   0.5906 -0.2226 1.3258   0.5906 -0.2061 1.2787 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.4288 1.3384   0.5906 -0.5009 1.6489   0.5906 -0.2186 1.3985   0.5906 -0.2226 1.3258 LAYER javelinlrarm
+TRI ld_black 0.5906 -0.5009 1.6489   0.5906 -0.1857 1.4635   0.5906 -0.2186 1.3985 LAYER javelinlrarm
+TRI ld_black 0.5906 -0.5009 1.6489   0.5906 -0.1303 1.5107   0.5906 -0.1857 1.4635 LAYER javelinlrarm
+TRI ld_black 0.5906 -0.5009 1.6489   0.5906 -0.0681 1.5329   0.5906 -0.1303 1.5107 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.2061 1.2787   0.5906 -0.2226 1.3258   0.6 -0.2226 1.3258   0.6 -0.2061 1.2787 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.2226 1.3258   0.5906 -0.2186 1.3985   0.6 -0.2186 1.3985   0.6 -0.2226 1.3258 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.2186 1.3985   0.5906 -0.1857 1.4635   0.6 -0.1857 1.4635   0.6 -0.2186 1.3985 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.1857 1.4635   0.5906 -0.1303 1.5107   0.6 -0.1303 1.5107   0.6 -0.1857 1.4635 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.1303 1.5107   0.5906 -0.0681 1.5329   0.6 -0.0681 1.5329   0.6 -0.1303 1.5107 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0918 1.3646   0.6 -0.0821 1.3842   0.7073 -0.0821 1.3842   0.7073 -0.0918 1.3646 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0821 1.3842   0.6 -0.0656 1.3987   0.7073 -0.0656 1.3987   0.7073 -0.0821 1.3842 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0656 1.3987   0.6 -0.0448 1.4058   0.7073 -0.0448 1.4058   0.7073 -0.0656 1.3987 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0448 1.4058   0.6 -0.0229 1.4043   0.7073 -0.0229 1.4043   0.7073 -0.0448 1.4058 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0229 1.4043   0.6 -0.0033 1.3946   0.7073 -0.0033 1.3946   0.7073 -0.0229 1.4043 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0033 1.3946   0.6 0.0112 1.3781   0.7073 0.0112 1.3781   0.7073 -0.0033 1.3946 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0112 1.3781   0.6 0.0183 1.3573   0.7073 0.0183 1.3573   0.7073 0.0112 1.3781 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0183 1.3573   0.6 0.0168 1.3354   0.7073 0.0168 1.3354   0.7073 0.0183 1.3573 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0168 1.3354   0.6 0.0071 1.3158   0.7073 0.0071 1.3158   0.7073 0.0168 1.3354 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0071 1.3158   0.6 -0.0094 1.3013   0.7073 -0.0094 1.3013   0.7073 0.0071 1.3158 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0094 1.3013   0.6 -0.0302 1.2942   0.7073 -0.0302 1.2942   0.7073 -0.0094 1.3013 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0302 1.2942   0.6 -0.0521 1.2957   0.7073 -0.0521 1.2957   0.7073 -0.0302 1.2942 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0521 1.2957   0.6 -0.0717 1.3054   0.7073 -0.0717 1.3054   0.7073 -0.0521 1.2957 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0717 1.3054   0.6 -0.0862 1.3219   0.7073 -0.0862 1.3219   0.7073 -0.0717 1.3054 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0862 1.3219   0.6 -0.0933 1.3427   0.7073 -0.0933 1.3427   0.7073 -0.0862 1.3219 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0933 1.3427   0.6 -0.0918 1.3646   0.7073 -0.0918 1.3646   0.7073 -0.0933 1.3427 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0448 1.4058   0.6 -0.0656 1.3987   0.6 -0.0681 1.5329   0.6 0.0062 1.513 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0229 1.4043   0.6 -0.0448 1.4058   0.6 0.0062 1.513   0.6 0.0646 1.4834 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0033 1.3946   0.6 -0.0229 1.4043   0.6 0.0646 1.4834   0.6 0.1072 1.4335 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0112 1.3781   0.6 -0.0033 1.3946   0.6 0.1072 1.4335   0.6 0.1291 1.3718 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0183 1.3573   0.6 0.0112 1.3781   0.6 0.1291 1.3718   0.6 0.1255 1.3063 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0168 1.3354   0.6 0.0183 1.3573   0.6 0.1255 1.3063   0.6 0.0959 1.2479 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0071 1.3158   0.6 0.0168 1.3354   0.6 0.0959 1.2479   0.6 0.046 1.2053 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0094 1.3013   0.6 0.0071 1.3158   0.6 0.046 1.2053   0.6 -0.0157 1.1834 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0302 1.2942   0.6 -0.0094 1.3013   0.6 -0.0157 1.1834   0.6 -0.0812 1.187 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0521 1.2957   0.6 -0.0302 1.2942   0.6 -0.0812 1.187   0.6 -0.1396 1.2166 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0717 1.3054   0.6 -0.0521 1.2957   0.6 -0.1396 1.2166   0.6 -0.1887 1.274 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0862 1.3219   0.6 -0.0717 1.3054   0.6 -0.1887 1.274   0.6 -0.2061 1.2787 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0933 1.3427   0.6 -0.0862 1.3219   0.6 -0.2061 1.2787   0.6 -0.2226 1.3258 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0918 1.3646   0.6 -0.0933 1.3427   0.6 -0.2226 1.3258   0.6 -0.2186 1.3985 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0821 1.3842   0.6 -0.0918 1.3646   0.6 -0.2186 1.3985   0.6 -0.1857 1.4635 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0656 1.3987   0.6 -0.0821 1.3842   0.6 -0.1857 1.4635   0.6 -0.1303 1.5107 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0681 1.5329   0.6 -0.0656 1.3987   0.6 -0.1303 1.5107 LAYER javelinlrarm
+TRI ld_black 0.8314 -0.0375 1.35   0.8314 0.0712 1.3209   0.8314 0.0518 1.2815 LAYER javelinlrarm
+TRI ld_black 0.8314 -0.0375 1.35   0.8314 0.0518 1.2815   0.8314 0.0187 1.2526 LAYER javelinlrarm
+TRI ld_black 0.8314 -0.0375 1.35   0.8314 0.0187 1.2526   0.8314 -0.0228 1.2385 LAYER javelinlrarm
+TRI ld_black 0.8314 -0.0375 1.35   0.8314 -0.0228 1.2385   0.8314 -0.0666 1.2413 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0712 1.3209   0.7073 0.0518 1.2815   0.8314 0.0518 1.2815   0.8314 0.0712 1.3209 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0518 1.2815   0.7073 0.0187 1.2526   0.8314 0.0187 1.2526   0.8314 0.0518 1.2815 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0187 1.2526   0.7073 -0.0228 1.2385   0.8314 -0.0228 1.2385   0.8314 0.0187 1.2526 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0228 1.2385   0.7073 -0.0666 1.2413   0.8314 -0.0666 1.2413   0.8314 -0.0228 1.2385 LAYER javelinlrarm
+QUAD ld_black 0.8314 0.0954 1.4114   0.7073 0.0954 1.4114   0.7073 0.0712 1.3209   0.8314 0.0712 1.3209 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0666 1.2413   0.7073 -0.106 1.2608   0.8314 -0.1026 1.2591   0.8314 -0.0666 1.2413 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.106 1.2608   0.8295 -0.105 1.2604   0.8314 -0.1026 1.2591 LAYER javelinlrarm
+TRI ld_black 0.7931 -0.1245 1.2819   0.8295 -0.105 1.2604   0.7073 -0.106 1.2608 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.1313 1.2897   0.7931 -0.1245 1.2819   0.7073 -0.106 1.2608   0.7073 -0.1247 1.2819 LAYER javelinlrarm
+QUAD ld_black 0.8314 -0.0513 1.4507   0.8314 0.0954 1.4114   0.8314 0.0712 1.3209   0.8314 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.8314 -0.0666 1.2413   0.8314 -0.1026 1.2591   0.8314 -0.0513 1.4507   0.8314 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0712 1.3209   0.7073 0.0168 1.3354   0.7073 0.0071 1.3158   0.7073 0.0518 1.2815 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0518 1.2815   0.7073 0.0071 1.3158   0.7073 -0.0094 1.3013   0.7073 0.0187 1.2526 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0187 1.2526   0.7073 -0.0094 1.3013   0.7073 -0.0302 1.2942   0.7073 -0.0228 1.2385 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0228 1.2385   0.7073 -0.0302 1.2942   0.7073 -0.0521 1.2957   0.7073 -0.0666 1.2413 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0717 1.3054   0.7073 -0.1064 1.3102   0.7073 -0.0521 1.2957 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0862 1.3219   0.7073 -0.1064 1.3102   0.7073 -0.0717 1.3054 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0933 1.3427   0.7073 -0.1064 1.3102   0.7073 -0.0862 1.3219 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0918 1.3646   0.7073 -0.1064 1.3102   0.7073 -0.0933 1.3427 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0821 1.3842   0.7073 -0.0773 1.4189   0.7073 -0.0918 1.3646 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0656 1.3987   0.7073 -0.0773 1.4189   0.7073 -0.0821 1.3842 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0448 1.4058   0.7073 -0.0773 1.4189   0.7073 -0.0656 1.3987 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0229 1.4043   0.7073 -0.0773 1.4189   0.7073 -0.0448 1.4058 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0033 1.3946   0.7073 0.0314 1.3898   0.7073 -0.0229 1.4043 LAYER javelinlrarm
+TRI ld_black 0.7073 0.0112 1.3781   0.7073 0.0314 1.3898   0.7073 -0.0033 1.3946 LAYER javelinlrarm
+TRI ld_black 0.7073 0.0183 1.3573   0.7073 0.0314 1.3898   0.7073 0.0112 1.3781 LAYER javelinlrarm
+TRI ld_black 0.7073 0.0168 1.3354   0.7073 0.0314 1.3898   0.7073 0.0183 1.3573 LAYER javelinlrarm
+QUAD ld_black 0.7073 0.0954 1.4114   0.7073 0.0314 1.3898   0.7073 0.0168 1.3354   0.7073 0.0712 1.3209 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0229 1.4043   0.7073 0.0954 1.4114   0.7073 -0.0775 1.4578   0.7073 -0.0773 1.4189 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0918 1.3646   0.7073 -0.0775 1.4578   0.7073 -0.1247 1.2819   0.7073 -0.1064 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0521 1.2957   0.7073 -0.1064 1.3102   0.7073 -0.106 1.2608   0.7073 -0.0666 1.2413 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.106 1.2608   0.7073 -0.1064 1.3102   0.7073 -0.1247 1.2819 LAYER javelinlrarm
+QUAD ld_black 0.8625 0.023 1.4308   0.8314 0.0954 1.4114   0.8314 -0.0513 1.4507   0.8539 -0.0186 1.442 LAYER javelinlrarm
+QUAD ld_black 0.8295 0.0998 1.4103   0.8314 0.0954 1.4114   0.8625 0.023 1.4308   0.8539 0.0646 1.4197 LAYER javelinlrarm
+QUAD ld_black 0.75 0.1317 1.4017   0.8314 0.0954 1.4114   0.8029 0.1171 1.4056   0.7931 0.1234 1.4039 LAYER javelinlrarm
+QUAD ld_black 0.7069 0.1234 1.4039   0.7073 0.0954 1.4114   0.8314 0.0954 1.4114   0.75 0.1317 1.4017 LAYER javelinlrarm
+QUAD ld_black 0.6461 0.0646 1.4197   0.7073 0.0954 1.4114   0.7069 0.1234 1.4039   0.6971 0.1171 1.4056 LAYER javelinlrarm
+QUAD ld_black 0.6461 -0.0186 1.442   0.7073 0.0954 1.4114   0.6461 0.0646 1.4197   0.6375 0.023 1.4308 LAYER javelinlrarm
+QUAD ld_black 0.7073 -0.0775 1.4578   0.7073 0.0954 1.4114   0.6461 -0.0186 1.442   0.6705 -0.0539 1.4514 LAYER javelinlrarm
+QUAD ld_black 0.7931 -0.1245 1.2819   0.75 -0.1313 1.2897   0.75 -0.0663 1.5324   0.7931 -0.058 1.5302 LAYER javelinlrarm
+QUAD ld_black 0.8295 -0.105 1.2604   0.7931 -0.1245 1.2819   0.7931 -0.058 1.5302   0.8295 -0.0344 1.5239 LAYER javelinlrarm
+QUAD ld_black 0.8314 -0.0513 1.4507   0.8314 -0.1026 1.2591   0.8295 -0.105 1.2604   0.8295 -0.0344 1.5239 LAYER javelinlrarm
+QUAD ld_black 0.8295 -0.0344 1.5239   0.8539 0.0008 1.5144   0.8539 -0.0186 1.442   0.8314 -0.0513 1.4507 LAYER javelinlrarm
+TRI ld_black 0.8539 -0.0186 1.442   0.8539 0.0008 1.5144   0.855 0.0062 1.513 LAYER javelinlrarm
+QUAD ld_black 0.8625 0.023 1.4308   0.8539 -0.0186 1.442   0.855 0.0062 1.513   0.8625 0.0404 1.4957 LAYER javelinlrarm
+QUAD ld_black 0.8539 0.0646 1.4197   0.8625 0.023 1.4308   0.8625 0.0404 1.4957   0.8572 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.8539 0.0646 1.4197   0.8572 0.0646 1.4834   0.8539 0.0776 1.4682 LAYER javelinlrarm
+QUAD ld_black 0.8295 0.0998 1.4103   0.8539 0.0646 1.4197   0.8539 0.0776 1.4682   0.8295 0.1063 1.4345 LAYER javelinlrarm
+QUAD ld_black 0.8029 0.1171 1.4056   0.8295 0.0998 1.4103   0.8295 0.1063 1.4345   0.8279 0.1072 1.4335 LAYER javelinlrarm
+TRI ld_black 0.7931 0.1234 1.4039   0.8029 0.1171 1.4056   0.7931 0.1209 1.3947 LAYER javelinlrarm
+QUAD ld_black 0.7931 0.1209 1.3947   0.75 0.126 1.3805   0.75 0.1317 1.4017   0.7931 0.1234 1.4039 LAYER javelinlrarm
+QUAD ld_black 0.75 0.126 1.3805   0.7069 0.1209 1.3947   0.7069 0.1234 1.4039   0.75 0.1317 1.4017 LAYER javelinlrarm
+TRI ld_black 0.7069 0.1234 1.4039   0.7069 0.1209 1.3947   0.6971 0.1171 1.4056 LAYER javelinlrarm
+QUAD ld_black 0.6705 0.1063 1.4345   0.6705 0.0998 1.4103   0.6971 0.1171 1.4056   0.6721 0.1072 1.4335 LAYER javelinlrarm
+QUAD ld_black 0.6461 0.0646 1.4197   0.6705 0.0998 1.4103   0.6705 0.1063 1.4345   0.6461 0.0776 1.4682 LAYER javelinlrarm
+QUAD ld_black 0.6375 0.023 1.4308   0.6461 0.0646 1.4197   0.6461 0.0776 1.4682   0.6428 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.6375 0.023 1.4308   0.6428 0.0646 1.4834   0.6375 0.0404 1.4957 LAYER javelinlrarm
+QUAD ld_black 0.645 0.0062 1.513   0.6461 -0.0186 1.442   0.6375 0.023 1.4308   0.6375 0.0404 1.4957 LAYER javelinlrarm
+TRI ld_black 0.6461 -0.0186 1.442   0.645 0.0062 1.513   0.6461 0.0008 1.5144 LAYER javelinlrarm
+QUAD ld_black 0.6705 -0.0344 1.5239   0.6705 -0.0539 1.4514   0.6461 -0.0186 1.442   0.6461 0.0008 1.5144 LAYER javelinlrarm
+QUAD ld_black 0.7069 -0.058 1.5302   0.7073 -0.0775 1.4578   0.6705 -0.0539 1.4514   0.6705 -0.0344 1.5239 LAYER javelinlrarm
+TRI ld_black 0.75 -0.0663 1.5324   0.7073 -0.0775 1.4578   0.7069 -0.058 1.5302 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.0663 1.5324   0.75 -0.1313 1.2897   0.7073 -0.1247 1.2819   0.7073 -0.0775 1.4578 LAYER javelinlrarm
+TRI ld_black 0.9006 0.1291 1.3718   0.6 0.1291 1.3718   0.75 0.126 1.3805 LAYER javelinlrarm
+TRI ld_black 0.75 0.126 1.3805   0.7931 0.1209 1.3947   0.9006 0.1291 1.3718 LAYER javelinlrarm
+TRI ld_black 0.7069 0.1209 1.3947   0.75 0.126 1.3805   0.6 0.1291 1.3718 LAYER javelinlrarm
+TRI ld_black 0.6971 0.1171 1.4056   0.7069 0.1209 1.3947   0.6 0.1291 1.3718 LAYER javelinlrarm
+TRI ld_black 0.7931 0.1209 1.3947   0.8029 0.1171 1.4056   0.9006 0.1291 1.3718 LAYER javelinlrarm
+QUAD ld_black 0.9006 0.1291 1.3718   0.8029 0.1171 1.4056   0.8279 0.1072 1.4335   0.9021 0.1072 1.4335 LAYER javelinlrarm
+QUAD ld_black 0.6 0.1291 1.3718   0.6 0.1072 1.4335   0.6721 0.1072 1.4335   0.6971 0.1171 1.4056 LAYER javelinlrarm
+QUAD ld_black 0.9006 0.1291 1.3718   0.9 0.1255 1.3063   0.6 0.1255 1.3063   0.6 0.1291 1.3718 LAYER javelinlrarm
+QUAD ld_black 0.9 0.1255 1.3063   0.9006 0.0959 1.2479   0.6 0.0959 1.2479   0.6 0.1255 1.3063 LAYER javelinlrarm
+QUAD ld_black 0.9006 0.0959 1.2479   0.9021 0.046 1.2053   0.6 0.046 1.2053   0.6 0.0959 1.2479 LAYER javelinlrarm
+QUAD ld_black 0.9043 0.0646 1.4834   0.8625 0.0404 1.4957   0.855 0.0062 1.513   0.9068 0.0062 1.513 LAYER javelinlrarm
+TRI ld_black 0.8625 0.0404 1.4957   0.9043 0.0646 1.4834   0.8572 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.8572 0.0646 1.4834   0.9043 0.0646 1.4834   0.8539 0.0776 1.4682 LAYER javelinlrarm
+QUAD ld_black 0.9021 0.1072 1.4335   0.8295 0.1063 1.4345   0.8539 0.0776 1.4682   0.9043 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.8295 0.1063 1.4345   0.9021 0.1072 1.4335   0.8279 0.1072 1.4335 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0062 1.513   0.645 0.0062 1.513   0.6375 0.0404 1.4957   0.6 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.6 0.0646 1.4834   0.6375 0.0404 1.4957   0.6428 0.0646 1.4834 LAYER javelinlrarm
+TRI ld_black 0.6 0.0646 1.4834   0.6428 0.0646 1.4834   0.6461 0.0776 1.4682 LAYER javelinlrarm
+QUAD ld_black 0.6 0.0646 1.4834   0.6461 0.0776 1.4682   0.6705 0.1063 1.4345   0.6 0.1072 1.4335 LAYER javelinlrarm
+TRI ld_black 0.6 0.1072 1.4335   0.6705 0.1063 1.4345   0.6721 0.1072 1.4335 LAYER javelinlrarm
+TRI ld_black 0.6461 -0.3614 1.6115   0.6375 -0.3198 1.6004   0.6375 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.6705 -0.3967 1.6209   0.6461 -0.3614 1.6115   0.6375 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.7069 -0.4202 1.6273   0.6705 -0.3967 1.6209   0.6375 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.75 -0.4285 1.6295   0.7069 -0.4202 1.6273   0.6375 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.7931 -0.4202 1.6273   0.75 -0.4285 1.6295   0.8625 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.8295 -0.3967 1.6209   0.7931 -0.4202 1.6273   0.8625 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.8539 -0.3614 1.6115   0.8295 -0.3967 1.6209   0.8625 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.8625 -0.3198 1.6004   0.8539 -0.3614 1.6115   0.8625 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.8539 -0.2782 1.5892   0.8625 -0.3198 1.6004   0.8625 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.8295 -0.243 1.5798   0.8539 -0.2782 1.5892   0.8625 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.7931 -0.2194 1.5735   0.8295 -0.243 1.5798   0.8625 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.75 -0.2112 1.5712   0.7931 -0.2194 1.5735   0.8625 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.7069 -0.2194 1.5735   0.75 -0.2112 1.5712   0.6375 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.6705 -0.243 1.5798   0.7069 -0.2194 1.5735   0.6375 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.6461 -0.2782 1.5892   0.6705 -0.243 1.5798   0.6375 -0.2112 1.5712 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.3198 1.6004   0.6461 -0.2782 1.5892   0.6375 -0.2112 1.5712 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.2112 1.5712   0.75 -0.0663 1.5324   0.7069 -0.058 1.5302   0.6 -0.0681 1.5329 LAYER javelinlrarm
+QUAD ld_black 0.6 -0.0681 1.5329   0.7069 -0.058 1.5302   0.6705 -0.0344 1.5239   0.6 0.0062 1.513 LAYER javelinlrarm
+TRI ld_black 0.6 0.0062 1.513   0.6705 -0.0344 1.5239   0.6461 0.0008 1.5144 LAYER javelinlrarm
+TRI ld_black 0.6 0.0062 1.513   0.6461 0.0008 1.5144   0.645 0.0062 1.513 LAYER javelinlrarm
+TRI ld_black 0.855 0.0062 1.513   0.8539 0.0008 1.5144   0.9068 0.0062 1.513 LAYER javelinlrarm
+TRI ld_black 0.8539 0.0008 1.5144   0.8295 -0.0344 1.5239   0.9068 0.0062 1.513 LAYER javelinlrarm
+QUAD ld_black 0.9068 0.0062 1.513   0.8295 -0.0344 1.5239   0.7931 -0.058 1.5302   0.8625 -0.2112 1.5712 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.2112 1.5712   0.8625 -0.2112 1.5712   0.7931 -0.058 1.5302   0.75 -0.0663 1.5324 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.5009 1.6489   0.9281 -0.5009 1.6489   0.8625 -0.4285 1.6295   0.75 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.4285 1.6295   0.5906 -0.5009 1.6489   0.75 -0.4285 1.6295 LAYER javelinlrarm
+TRI ld_black 0.6375 -0.4285 1.6295   0.6375 -0.3198 1.6004   0.5906 -0.5009 1.6489 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.5009 1.6489   0.6375 -0.3198 1.6004   0.6375 -0.2112 1.5712   0.5906 -0.0681 1.5329 LAYER javelinlrarm
+QUAD ld_black 0.5906 -0.0681 1.5329   0.6375 -0.2112 1.5712   0.75 -0.2112 1.5712   0.6 -0.0681 1.5329 LAYER javelinlrarm
+QUAD ld_black 0.9281 -0.5009 1.6489   0.9068 0.0062 1.513   0.8625 -0.2112 1.5712   0.8625 -0.3198 1.6004 LAYER javelinlrarm
+TRI ld_black 0.8625 -0.4285 1.6295   0.9281 -0.5009 1.6489   0.8625 -0.3198 1.6004 LAYER javelinlrarm
+TRI ld_black 0.8314 0.0954 1.4114   0.8295 0.0998 1.4103   0.8029 0.1171 1.4056 LAYER javelinlrarm
+TRI ld_black 0.6461 0.0646 1.4197   0.6971 0.1171 1.4056   0.6705 0.0998 1.4103 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0229 1.4043   0.7073 0.0314 1.3898   0.7073 0.0954 1.4114 LAYER javelinlrarm
+TRI ld_black 0.7073 -0.0918 1.3646   0.7073 -0.0773 1.4189   0.7073 -0.0775 1.4578 LAYER javelinlrarm
+QUAD ld_black 0.9221 -0.4531 1.2478   0.9221 -0.4288 1.3384   0.9281 -0.5009 1.6489   0.9281 -0.598 1.2867 LAYER javelinlrarm
+QUAD ld_black 0.912 -0.1887 1.274   0.9068 0.0062 1.513   0.9281 -0.5009 1.6489   0.9221 -0.4288 1.3384 LAYER javelinlrarm
+TRI ld_black 0.912 -0.1887 1.274   0.9068 -0.0375 1.35   0.9068 0.0062 1.513 LAYER javelinlrarm
+QUAD ld_black 0.9021 0.1072 1.4335   0.9043 0.0646 1.4834   0.9068 0.0062 1.513   0.9068 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.9 0.1255 1.3063   0.9006 0.1291 1.3718   0.9021 0.1072 1.4335   0.9068 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.9021 0.046 1.2053   0.9006 0.0959 1.2479   0.9 0.1255 1.3063   0.9068 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.9068 -0.0812 1.187   0.9043 -0.0157 1.1834   0.9021 0.046 1.2053   0.9068 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.912 -0.1887 1.274   0.9094 -0.1396 1.2166   0.9068 -0.0812 1.187   0.9068 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.9221 -0.4288 1.3384   0.9221 -0.4531 1.2478   0.5906 -0.4531 1.2478   0.5906 -0.4288 1.3384 LAYER javelinlrarm
+QUAD ld_black 0.9221 -0.4531 1.2478   0.9281 -0.598 1.2867   0.5906 -0.598 1.2867   0.5906 -0.4531 1.2478 LAYER javelinlrarm
+QUAD ld_black 0.9221 -0.4288 1.3384   0.5906 -0.4288 1.3384   0.5906 -0.2061 1.2787   0.9128 -0.2061 1.2787 LAYER javelinlrarm
+QUAD ld_black 0.9128 -0.2061 1.2787   0.6 -0.2061 1.2787   0.6 -0.1887 1.274   0.912 -0.1887 1.274 LAYER javelinlrarm
+QUAD ld_black 0.9094 -0.1396 1.2166   0.912 -0.1887 1.274   0.6 -0.1887 1.274   0.6 -0.1396 1.2166 LAYER javelinlrarm
+QUAD ld_black 0.9068 -0.0812 1.187   0.9094 -0.1396 1.2166   0.6 -0.1396 1.2166   0.6 -0.0812 1.187 LAYER javelinlrarm
+QUAD ld_black 0.9068 -0.0812 1.187   0.6 -0.0812 1.187   0.6 -0.0157 1.1834   0.9043 -0.0157 1.1834 LAYER javelinlrarm
+QUAD ld_black 0.9021 0.046 1.2053   0.9043 -0.0157 1.1834   0.6 -0.0157 1.1834   0.6 0.046 1.2053 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.375 1.5188   0.4875 -0.375 1.4438   0.4789 -0.4181 1.4438   0.4789 -0.4181 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4789 -0.4181 1.5188   0.4789 -0.4181 1.4438   0.4545 -0.4545 1.4438   0.4545 -0.4545 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4545 -0.4545 1.5188   0.4545 -0.4545 1.4438   0.4181 -0.4789 1.4438   0.4181 -0.4789 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4181 -0.4789 1.5188   0.4181 -0.4789 1.4438   0.375 -0.4875 1.4438   0.375 -0.4875 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.4875 1.5188   0.375 -0.4875 1.4438   0.3319 -0.4789 1.4438   0.3319 -0.4789 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.3319 -0.4789 1.5188   0.3319 -0.4789 1.4438   0.2955 -0.4545 1.4438   0.2955 -0.4545 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2955 -0.4545 1.5188   0.2955 -0.4545 1.4438   0.2711 -0.4181 1.4438   0.2711 -0.4181 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2711 -0.4181 1.5188   0.2711 -0.4181 1.4438   0.2625 -0.375 1.4438   0.2625 -0.375 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.375 1.5188   0.2625 -0.375 1.4438   0.2711 -0.3319 1.4438   0.2711 -0.3319 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2711 -0.3319 1.5188   0.2711 -0.3319 1.4438   0.2955 -0.2955 1.4438   0.2955 -0.2955 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2955 -0.2955 1.5188   0.2955 -0.2955 1.4438   0.3319 -0.2711 1.4438   0.3319 -0.2711 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.3319 -0.2711 1.5188   0.3319 -0.2711 1.4438   0.375 -0.2625 1.4438   0.375 -0.2625 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.2625 1.5188   0.375 -0.2625 1.4438   0.4181 -0.2711 1.4438   0.4181 -0.2711 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4181 -0.2711 1.5188   0.4181 -0.2711 1.4438   0.4545 -0.2955 1.4438   0.4545 -0.2955 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4545 -0.2955 1.5188   0.4545 -0.2955 1.4438   0.4789 -0.3319 1.4438   0.4789 -0.3319 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4789 -0.3319 1.5188   0.4789 -0.3319 1.4438   0.4875 -0.375 1.4438   0.4875 -0.375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4789 -0.4181 1.4438   0.4875 -0.375 1.4438   0.4875 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4545 -0.4545 1.4438   0.4789 -0.4181 1.4438   0.4875 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4181 -0.4789 1.4438   0.4545 -0.4545 1.4438   0.4875 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.375 -0.4875 1.4438   0.4181 -0.4789 1.4438   0.4875 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.3319 -0.4789 1.4438   0.375 -0.4875 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2955 -0.4545 1.4438   0.3319 -0.4789 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.4181 1.4438   0.2955 -0.4545 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2625 -0.375 1.4438   0.2711 -0.4181 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.3319 1.4438   0.2625 -0.375 1.4438   0.2625 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2955 -0.2955 1.4438   0.2711 -0.3319 1.4438   0.2625 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.3319 -0.2711 1.4438   0.2955 -0.2955 1.4438   0.2625 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.375 -0.2625 1.4438   0.3319 -0.2711 1.4438   0.2625 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4181 -0.2711 1.4438   0.375 -0.2625 1.4438   0.4875 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4545 -0.2955 1.4438   0.4181 -0.2711 1.4438   0.4875 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4789 -0.3319 1.4438   0.4545 -0.2955 1.4438   0.4875 -0.2625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.375 1.4438   0.4789 -0.3319 1.4438   0.4875 -0.2625 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.4875 1.4438   0.4875 -0.5625 1.4438   0.2625 -0.5625 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.4875 1.4438   0.4875 -0.5625 1.4438   0.375 -0.4875 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.1875 1.4438   0.375 -0.2625 1.4438   0.2625 -0.2625 1.4438   0.2625 -0.1875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.1875 1.4438   0.4875 -0.2625 1.4438   0.375 -0.2625 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.1875 1.2938   0.2625 -0.4875 1.2938   0.4875 -0.4875 1.2938   0.4875 -0.1875 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.1875 1.2938   0.4875 -0.4875 1.2938   0.4875 -0.4875 1.4438   0.4875 -0.1875 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.4875 1.2938   0.2625 -0.1875 1.2938   0.2625 -0.1875 1.4438   0.2625 -0.4875 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.1875 1.2938   0.4875 -0.1875 1.2938   0.4875 -0.1875 1.4438   0.2625 -0.1875 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.5625 1.2188   0.2625 -0.4875 1.2938   0.2625 -0.4875 1.4438   0.2625 -0.5625 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2625 -0.4875 1.2938   0.2625 -0.5625 1.2188   0.2625 -0.4875 1.2188 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.4875 1.2938   0.4875 -0.5625 1.2188   0.4875 -0.5625 1.4438   0.4875 -0.4875 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.5625 1.2188   0.4875 -0.4875 1.2938   0.4875 -0.4875 1.2188 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.4875 1.2188   0.2625 -0.5625 1.2188   0.4875 -0.5625 1.2188   0.4875 -0.4875 1.2188 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.4875 1.2188   0.4875 -0.4875 1.2188   0.4875 -0.4875 1.2938   0.2625 -0.4875 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.1969 -0.5625 1.1438   0.2625 -0.5625 1.2188   0.2625 -0.5625 1.4438   0.1969 -0.5625 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.1969 -0.5625 1.5188   0.2625 -0.5625 1.4438   0.4875 -0.5625 1.4438   0.5344 -0.5625 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.5625 1.5188   0.4875 -0.5625 1.4438   0.4875 -0.5625 1.2188   0.5344 -0.5625 1.1438 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.5625 1.1438   0.4875 -0.5625 1.2188   0.2625 -0.5625 1.2188   0.1969 -0.5625 1.1438 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.5625 1.1438   0.5344 -0.4125 1.1438   0.5344 -0.4125 1.2375   0.5344 -0.5625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.5344 -0.4125 1.2375   0.5344 -0.1819 1.2375   0.5344 -0.21 1.2788 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.4125 1.2375   0.5344 -0.21 1.2788   0.5344 -0.225 1.35   0.5344 -0.5625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.5344 -0.5625 1.5188   0.5344 -0.225 1.35   0.5344 -0.21 1.4213 LAYER javelinlrarm
+TRI ld_black 0.5344 -0.5625 1.5188   0.5344 -0.21 1.4213   0.5344 -0.1688 1.4813 LAYER javelinlrarm
+TRI ld_black 0.5344 -0.5625 1.5188   0.5344 -0.1688 1.4813   0.5344 -0.1144 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.1819 1.2375   0.525 -0.1819 1.2375   0.525 -0.21 1.2788   0.5344 -0.21 1.2788 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.21 1.2788   0.525 -0.21 1.2788   0.525 -0.225 1.35   0.5344 -0.225 1.35 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.225 1.35   0.525 -0.225 1.35   0.525 -0.21 1.4213   0.5344 -0.21 1.4213 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.21 1.4213   0.525 -0.21 1.4213   0.525 -0.1688 1.4813   0.5344 -0.1688 1.4813 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.1688 1.4813   0.525 -0.1688 1.4813   0.525 -0.1144 1.5188   0.5344 -0.1144 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0938 1.35   0.4178 -0.0938 1.35   0.4178 -0.0895 1.3715   0.525 -0.0895 1.3715 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0895 1.3715   0.4178 -0.0895 1.3715   0.4178 -0.0773 1.3898   0.525 -0.0773 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0773 1.3898   0.4178 -0.0773 1.3898   0.4178 -0.059 1.402   0.525 -0.059 1.402 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.059 1.402   0.4178 -0.059 1.402   0.4178 -0.0375 1.4063   0.525 -0.0375 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.4063   0.4178 -0.0375 1.4063   0.4178 -0.016 1.402   0.525 -0.016 1.402 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.016 1.402   0.4178 -0.016 1.402   0.4178 0.0023 1.3898   0.525 0.0023 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0023 1.3898   0.4178 0.0023 1.3898   0.4178 0.0145 1.3715   0.525 0.0145 1.3715 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0145 1.3715   0.4178 0.0145 1.3715   0.4178 0.0188 1.35   0.525 0.0188 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0188 1.35   0.4178 0.0188 1.35   0.4178 0.0145 1.3285   0.525 0.0145 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0145 1.3285   0.4178 0.0145 1.3285   0.4178 0.0023 1.3102   0.525 0.0023 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0023 1.3102   0.4178 0.0023 1.3102   0.4178 -0.016 1.298   0.525 -0.016 1.298 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.016 1.298   0.4178 -0.016 1.298   0.4178 -0.0375 1.2938   0.525 -0.0375 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.2938   0.4178 -0.0375 1.2938   0.4178 -0.059 1.298   0.525 -0.059 1.298 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.059 1.298   0.4178 -0.059 1.298   0.4178 -0.0773 1.3102   0.525 -0.0773 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0773 1.3102   0.4178 -0.0773 1.3102   0.4178 -0.0895 1.3285   0.525 -0.0895 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0895 1.3285   0.4178 -0.0895 1.3285   0.4178 -0.0938 1.35   0.525 -0.0938 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.059 1.402   0.525 -0.0375 1.5188   0.525 -0.1144 1.5188   0.525 -0.0773 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.4063   0.525 0.0266 1.5053   0.525 -0.0375 1.5188   0.525 -0.059 1.402 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.016 1.402   0.525 0.0806 1.4681   0.525 0.0266 1.5053   0.525 -0.0375 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0023 1.3898   0.525 0.1178 1.4141   0.525 0.0806 1.4681   0.525 -0.016 1.402 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0145 1.3715   0.525 0.1313 1.35   0.525 0.1178 1.4141   0.525 0.0023 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0188 1.35   0.525 0.1178 1.2859   0.525 0.1313 1.35   0.525 0.0145 1.3715 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0145 1.3285   0.525 0.0806 1.2319   0.525 0.1178 1.2859   0.525 0.0188 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0023 1.3102   0.525 0.0266 1.1948   0.525 0.0806 1.2319   0.525 0.0145 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.016 1.298   0.525 -0.0375 1.1813   0.525 0.0266 1.1948   0.525 0.0023 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.2938   0.525 -0.1016 1.1948   0.525 -0.0375 1.1813   0.525 -0.016 1.298 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.059 1.298   0.525 -0.1639 1.2375   0.525 -0.1016 1.1948   0.525 -0.0375 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0773 1.3102   0.525 -0.1819 1.2375   0.525 -0.1639 1.2375   0.525 -0.059 1.298 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0895 1.3285   0.525 -0.21 1.2788   0.525 -0.1819 1.2375   0.525 -0.0773 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0938 1.35   0.525 -0.225 1.35   0.525 -0.21 1.2788   0.525 -0.0895 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0895 1.3715   0.525 -0.21 1.4213   0.525 -0.225 1.35   0.525 -0.0938 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0773 1.3898   0.525 -0.1688 1.4813   0.525 -0.21 1.4213   0.525 -0.0895 1.3715 LAYER javelinlrarm
+TRI ld_black 0.525 -0.1144 1.5188   0.525 -0.1688 1.4813   0.525 -0.0773 1.3898 LAYER javelinlrarm
+TRI ld_black 0.2936 -0.0375 1.35   0.2936 0.0664 1.3069   0.2936 0.075 1.35 LAYER javelinlrarm
+TRI ld_black 0.2936 -0.0375 1.35   0.2936 0.042 1.2705   0.2936 0.0664 1.3069 LAYER javelinlrarm
+TRI ld_black 0.2936 -0.0375 1.35   0.2936 0.0056 1.2461   0.2936 0.042 1.2705 LAYER javelinlrarm
+TRI ld_black 0.2936 -0.0375 1.35   0.2936 -0.0375 1.2375   0.2936 0.0056 1.2461 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.075 1.35   0.2936 0.075 1.35   0.2936 0.0664 1.3069   0.4178 0.0664 1.3069 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.0664 1.3069   0.2936 0.0664 1.3069   0.2936 0.042 1.2705   0.4178 0.042 1.2705 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.042 1.2705   0.2936 0.042 1.2705   0.2936 0.0056 1.2461   0.4178 0.0056 1.2461 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.0056 1.2461   0.2936 0.0056 1.2461   0.2936 -0.0375 1.2375   0.4178 -0.0375 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.2936 0.075 1.4438   0.2936 0.075 1.35   0.4178 0.075 1.35   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4178 -0.0375 1.2375   0.2936 -0.0375 1.2375   0.2936 -0.0769 1.2454   0.4178 -0.0806 1.2461 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0806 1.2461   0.2936 -0.0769 1.2454   0.2955 -0.0795 1.2459 LAYER javelinlrarm
+TRI ld_black 0.3319 -0.1039 1.2617   0.4178 -0.0806 1.2461   0.2955 -0.0795 1.2459 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.1125 1.2675   0.4178 -0.1041 1.2617   0.4178 -0.0806 1.2461   0.3319 -0.1039 1.2617 LAYER javelinlrarm
+QUAD ld_black 0.2936 -0.0769 1.4438   0.2936 -0.0375 1.35   0.2936 0.075 1.35   0.2936 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2936 -0.0375 1.2375   0.2936 -0.0375 1.35   0.2936 -0.0769 1.4438   0.2936 -0.0769 1.2454 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.075 1.35   0.4178 0.0664 1.3069   0.4178 0.0145 1.3285   0.4178 0.0188 1.35 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.0664 1.3069   0.4178 0.042 1.2705   0.4178 0.0023 1.3102   0.4178 0.0145 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.042 1.2705   0.4178 0.0056 1.2461   0.4178 -0.016 1.298   0.4178 0.0023 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.0056 1.2461   0.4178 -0.0375 1.2375   0.4178 -0.0375 1.2938   0.4178 -0.016 1.298 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.059 1.298   0.4178 -0.0375 1.2938   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0773 1.3102   0.4178 -0.059 1.298   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0895 1.3285   0.4178 -0.0773 1.3102   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0938 1.35   0.4178 -0.0895 1.3285   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0895 1.3715   0.4178 -0.0938 1.35   0.4178 -0.0938 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0773 1.3898   0.4178 -0.0895 1.3715   0.4178 -0.0938 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.059 1.402   0.4178 -0.0773 1.3898   0.4178 -0.0938 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0375 1.4063   0.4178 -0.059 1.402   0.4178 -0.0938 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.016 1.402   0.4178 -0.0375 1.4063   0.4178 0.0188 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 0.0023 1.3898   0.4178 -0.016 1.402   0.4178 0.0188 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 0.0145 1.3715   0.4178 0.0023 1.3898   0.4178 0.0188 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 0.0188 1.35   0.4178 0.0145 1.3715   0.4178 0.0188 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.4178 0.075 1.4438   0.4178 0.075 1.35   0.4178 0.0188 1.35   0.4178 0.0188 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.4178 -0.0375 1.4063   0.4178 -0.0938 1.4063   0.4178 -0.1041 1.4438   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4178 -0.0938 1.35   0.4178 -0.0938 1.2938   0.4178 -0.1041 1.2617   0.4178 -0.1041 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4178 -0.0375 1.2938   0.4178 -0.0375 1.2375   0.4178 -0.0806 1.2461   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0806 1.2461   0.4178 -0.1041 1.2617   0.4178 -0.0938 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.2625 0 1.4438   0.2711 -0.0431 1.4438   0.2936 -0.0769 1.4438   0.2936 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2955 0.0795 1.4438   0.2711 0.0431 1.4438   0.2625 0 1.4438   0.2936 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.375 0.1125 1.4438   0.3319 0.1039 1.4438   0.3221 0.0974 1.4438   0.2936 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4181 0.1039 1.4438   0.375 0.1125 1.4438   0.2936 0.075 1.4438   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4789 0.0431 1.4438   0.4279 0.0974 1.4438   0.4181 0.1039 1.4438   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4789 -0.0431 1.4438   0.4875 0 1.4438   0.4789 0.0431 1.4438   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4178 -0.1041 1.4438   0.4545 -0.0795 1.4438   0.4789 -0.0431 1.4438   0.4178 0.075 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.3319 -0.1039 1.2617   0.3319 -0.1039 1.5188   0.375 -0.1125 1.5188   0.375 -0.1125 1.2675 LAYER javelinlrarm
+QUAD ld_black 0.2955 -0.0795 1.2459   0.2955 -0.0795 1.5188   0.3319 -0.1039 1.5188   0.3319 -0.1039 1.2617 LAYER javelinlrarm
+QUAD ld_black 0.2936 -0.0769 1.4438   0.2955 -0.0795 1.5188   0.2955 -0.0795 1.2459   0.2936 -0.0769 1.2454 LAYER javelinlrarm
+QUAD ld_black 0.2955 -0.0795 1.5188   0.2936 -0.0769 1.4438   0.2711 -0.0431 1.4438   0.2711 -0.0431 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.0431 1.4438   0.27 -0.0375 1.5188   0.2711 -0.0431 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2625 0 1.4438   0.2625 0 1.5109   0.27 -0.0375 1.5188   0.2711 -0.0431 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2711 0.0431 1.4438   0.2678 0.0266 1.5053   0.2625 0 1.5109   0.2625 0 1.4438 LAYER javelinlrarm
+TRI ld_black 0.2711 0.0431 1.4438   0.2711 0.0431 1.494   0.2678 0.0266 1.5053 LAYER javelinlrarm
+QUAD ld_black 0.2955 0.0795 1.4438   0.2955 0.0795 1.4689   0.2711 0.0431 1.494   0.2711 0.0431 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.3221 0.0974 1.4438   0.2971 0.0806 1.4681   0.2955 0.0795 1.4689   0.2955 0.0795 1.4438 LAYER javelinlrarm
+TRI ld_black 0.3319 0.1039 1.4438   0.3319 0.1039 1.4342   0.3221 0.0974 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.3319 0.1039 1.4342   0.3319 0.1039 1.4438   0.375 0.1125 1.4438   0.375 0.1125 1.4218 LAYER javelinlrarm
+QUAD ld_black 0.375 0.1125 1.4218   0.375 0.1125 1.4438   0.4181 0.1039 1.4438   0.4181 0.1039 1.4342 LAYER javelinlrarm
+TRI ld_black 0.4181 0.1039 1.4438   0.4279 0.0974 1.4438   0.4181 0.1039 1.4342 LAYER javelinlrarm
+QUAD ld_black 0.4545 0.0795 1.4689   0.4529 0.0806 1.4681   0.4279 0.0974 1.4438   0.4545 0.0795 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4789 0.0431 1.4438   0.4789 0.0431 1.494   0.4545 0.0795 1.4689   0.4545 0.0795 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4875 0 1.4438   0.4822 0.0266 1.5053   0.4789 0.0431 1.494   0.4789 0.0431 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4875 0 1.4438   0.4875 0 1.5109   0.4822 0.0266 1.5053 LAYER javelinlrarm
+QUAD ld_black 0.48 -0.0375 1.5188   0.4875 0 1.5109   0.4875 0 1.4438   0.4789 -0.0431 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4789 -0.0431 1.4438   0.4789 -0.0431 1.5188   0.48 -0.0375 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.4545 -0.0795 1.5188   0.4789 -0.0431 1.5188   0.4789 -0.0431 1.4438   0.4545 -0.0795 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.4181 -0.1039 1.5188   0.4545 -0.0795 1.5188   0.4545 -0.0795 1.4438   0.4178 -0.1041 1.4438 LAYER javelinlrarm
+TRI ld_black 0.375 -0.1125 1.5188   0.4181 -0.1039 1.5188   0.4178 -0.1041 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.1125 1.5188   0.4178 -0.1041 1.4438   0.4178 -0.1041 1.2617   0.375 -0.1125 1.2675 LAYER javelinlrarm
+TRI ld_black 0.2244 0.1178 1.4141   0.375 0.1125 1.4218   0.525 0.1178 1.4141 LAYER javelinlrarm
+TRI ld_black 0.375 0.1125 1.4218   0.2244 0.1178 1.4141   0.3319 0.1039 1.4342 LAYER javelinlrarm
+TRI ld_black 0.4181 0.1039 1.4342   0.525 0.1178 1.4141   0.375 0.1125 1.4218 LAYER javelinlrarm
+TRI ld_black 0.4279 0.0974 1.4438   0.525 0.1178 1.4141   0.4181 0.1039 1.4342 LAYER javelinlrarm
+TRI ld_black 0.3319 0.1039 1.4342   0.2244 0.1178 1.4141   0.3221 0.0974 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.2244 0.1178 1.4141   0.2229 0.0806 1.4681   0.2971 0.0806 1.4681   0.3221 0.0974 1.4438 LAYER javelinlrarm
+QUAD ld_black 0.525 0.1178 1.4141   0.4279 0.0974 1.4438   0.4529 0.0806 1.4681   0.525 0.0806 1.4681 LAYER javelinlrarm
+QUAD ld_black 0.2244 0.1178 1.4141   0.525 0.1178 1.4141   0.525 0.1313 1.35   0.225 0.1313 1.35 LAYER javelinlrarm
+QUAD ld_black 0.225 0.1313 1.35   0.525 0.1313 1.35   0.525 0.1178 1.2859   0.2244 0.1178 1.2859 LAYER javelinlrarm
+QUAD ld_black 0.2244 0.1178 1.2859   0.525 0.1178 1.2859   0.525 0.0806 1.2319   0.2229 0.0806 1.2319 LAYER javelinlrarm
+QUAD ld_black 0.2207 0.0266 1.5053   0.2183 -0.0375 1.5188   0.27 -0.0375 1.5188   0.2625 0 1.5109 LAYER javelinlrarm
+TRI ld_black 0.2625 0 1.5109   0.2678 0.0266 1.5053   0.2207 0.0266 1.5053 LAYER javelinlrarm
+TRI ld_black 0.2678 0.0266 1.5053   0.2711 0.0431 1.494   0.2207 0.0266 1.5053 LAYER javelinlrarm
+QUAD ld_black 0.2229 0.0806 1.4681   0.2207 0.0266 1.5053   0.2711 0.0431 1.494   0.2955 0.0795 1.4689 LAYER javelinlrarm
+TRI ld_black 0.2955 0.0795 1.4689   0.2971 0.0806 1.4681   0.2229 0.0806 1.4681 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.5188   0.525 0.0266 1.5053   0.4875 0 1.5109   0.48 -0.0375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.525 0.0266 1.5053   0.4822 0.0266 1.5053   0.4875 0 1.5109 LAYER javelinlrarm
+TRI ld_black 0.525 0.0266 1.5053   0.4789 0.0431 1.494   0.4822 0.0266 1.5053 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0266 1.5053   0.525 0.0806 1.4681   0.4545 0.0795 1.4689   0.4789 0.0431 1.494 LAYER javelinlrarm
+TRI ld_black 0.525 0.0806 1.4681   0.4529 0.0806 1.4681   0.4545 0.0795 1.4689 LAYER javelinlrarm
+TRI ld_black 0.4789 -0.4181 1.5188   0.4875 -0.4875 1.5188   0.4875 -0.375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4545 -0.4545 1.5188   0.4875 -0.4875 1.5188   0.4789 -0.4181 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4181 -0.4789 1.5188   0.4875 -0.4875 1.5188   0.4545 -0.4545 1.5188 LAYER javelinlrarm
+TRI ld_black 0.375 -0.4875 1.5188   0.4875 -0.4875 1.5188   0.4181 -0.4789 1.5188 LAYER javelinlrarm
+TRI ld_black 0.3319 -0.4789 1.5188   0.2625 -0.4875 1.5188   0.375 -0.4875 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2955 -0.4545 1.5188   0.2625 -0.4875 1.5188   0.3319 -0.4789 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.4181 1.5188   0.2625 -0.4875 1.5188   0.2955 -0.4545 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2625 -0.375 1.5188   0.2625 -0.4875 1.5188   0.2711 -0.4181 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.3319 1.5188   0.2625 -0.2625 1.5188   0.2625 -0.375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2955 -0.2955 1.5188   0.2625 -0.2625 1.5188   0.2711 -0.3319 1.5188 LAYER javelinlrarm
+TRI ld_black 0.3319 -0.2711 1.5188   0.2625 -0.2625 1.5188   0.2955 -0.2955 1.5188 LAYER javelinlrarm
+TRI ld_black 0.375 -0.2625 1.5188   0.2625 -0.2625 1.5188   0.3319 -0.2711 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4181 -0.2711 1.5188   0.4875 -0.2625 1.5188   0.375 -0.2625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4545 -0.2955 1.5188   0.4875 -0.2625 1.5188   0.4181 -0.2711 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4789 -0.3319 1.5188   0.4875 -0.2625 1.5188   0.4545 -0.2955 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.375 1.5188   0.4875 -0.2625 1.5188   0.4789 -0.3319 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.2625 1.5188   0.525 -0.1144 1.5188   0.4181 -0.1039 1.5188   0.375 -0.1125 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1144 1.5188   0.525 -0.0375 1.5188   0.4545 -0.0795 1.5188   0.4181 -0.1039 1.5188 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.5188   0.4789 -0.0431 1.5188   0.4545 -0.0795 1.5188 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.5188   0.48 -0.0375 1.5188   0.4789 -0.0431 1.5188 LAYER javelinlrarm
+TRI ld_black 0.27 -0.0375 1.5188   0.2183 -0.0375 1.5188   0.2711 -0.0431 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2711 -0.0431 1.5188   0.2183 -0.0375 1.5188   0.2955 -0.0795 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.2183 -0.0375 1.5188   0.2625 -0.2625 1.5188   0.3319 -0.1039 1.5188   0.2955 -0.0795 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.2625 1.5188   0.375 -0.1125 1.5188   0.3319 -0.1039 1.5188   0.2625 -0.2625 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.5625 1.5188   0.375 -0.4875 1.5188   0.2625 -0.4875 1.5188   0.1969 -0.5625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.4875 1.5188   0.375 -0.4875 1.5188   0.5344 -0.5625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.4875 1.5188   0.5344 -0.5625 1.5188   0.4875 -0.375 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.5625 1.5188   0.5344 -0.1144 1.5188   0.4875 -0.2625 1.5188   0.4875 -0.375 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.1144 1.5188   0.525 -0.1144 1.5188   0.375 -0.2625 1.5188   0.4875 -0.2625 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.1969 -0.5625 1.5188   0.2625 -0.375 1.5188   0.2625 -0.2625 1.5188   0.2183 -0.0375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2625 -0.4875 1.5188   0.2625 -0.375 1.5188   0.1969 -0.5625 1.5188 LAYER javelinlrarm
+TRI ld_black 0.2936 0.075 1.4438   0.3221 0.0974 1.4438   0.2955 0.0795 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4789 0.0431 1.4438   0.4545 0.0795 1.4438   0.4279 0.0974 1.4438 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0375 1.4063   0.4178 0.075 1.4438   0.4178 0.0188 1.4063 LAYER javelinlrarm
+TRI ld_black 0.4178 -0.0938 1.35   0.4178 -0.1041 1.4438   0.4178 -0.0938 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.2029 -0.4125 1.1438   0.1969 -0.5625 1.1438   0.1969 -0.5625 1.5188   0.2029 -0.4125 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.213 -0.1639 1.2375   0.2029 -0.4125 1.2375   0.1969 -0.5625 1.5188   0.2183 -0.0375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.213 -0.1639 1.2375   0.2183 -0.0375 1.5188   0.2183 -0.0375 1.35 LAYER javelinlrarm
+QUAD ld_black 0.2229 0.0806 1.4681   0.2183 -0.0375 1.35   0.2183 -0.0375 1.5188   0.2207 0.0266 1.5053 LAYER javelinlrarm
+QUAD ld_black 0.225 0.1313 1.35   0.2183 -0.0375 1.35   0.2229 0.0806 1.4681   0.2244 0.1178 1.4141 LAYER javelinlrarm
+QUAD ld_black 0.2229 0.0806 1.2319   0.2183 -0.0375 1.35   0.225 0.1313 1.35   0.2244 0.1178 1.2859 LAYER javelinlrarm
+QUAD ld_black 0.2183 -0.0375 1.1813   0.2183 -0.0375 1.35   0.2229 0.0806 1.2319   0.2207 0.0266 1.1948 LAYER javelinlrarm
+QUAD ld_black 0.213 -0.1639 1.2375   0.2183 -0.0375 1.35   0.2183 -0.0375 1.1813   0.2156 -0.1016 1.1948 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.4125 1.2375   0.5344 -0.4125 1.1438   0.2029 -0.4125 1.1438   0.2029 -0.4125 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.5344 -0.4125 1.1438   0.5344 -0.5625 1.1438   0.1969 -0.5625 1.1438   0.2029 -0.4125 1.1438 LAYER javelinlrarm
+QUAD ld_black 0.2123 -0.1819 1.2375   0.5344 -0.1819 1.2375   0.5344 -0.4125 1.2375   0.2029 -0.4125 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.213 -0.1639 1.2375   0.525 -0.1639 1.2375   0.525 -0.1819 1.2375   0.2123 -0.1819 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1016 1.1948   0.525 -0.1639 1.2375   0.213 -0.1639 1.2375   0.2156 -0.1016 1.1948 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.1813   0.525 -0.1016 1.1948   0.2156 -0.1016 1.1948   0.2183 -0.0375 1.1813 LAYER javelinlrarm
+QUAD ld_black 0.2207 0.0266 1.1948   0.525 0.0266 1.1948   0.525 -0.0375 1.1813   0.2183 -0.0375 1.1813 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0806 1.2319   0.525 0.0266 1.1948   0.2207 0.0266 1.1948   0.2229 0.0806 1.2319 LAYER javelinlrarm
+QUAD ld_black 0.225 0.15 1.125   0.225 0.15 1.2375   0.9 0.15 1.2375   0.9 0.15 1.125 LAYER javelinlrarm
+QUAD ld_black 0.525 0.1184 1.2854   0.6 0.1184 1.2854   0.6 0.0818 1.2307   0.525 0.0818 1.2307 LAYER javelinlrarm
+QUAD ld_black 0.525 0.1312 1.35   0.6 0.1312 1.35   0.6 0.1184 1.2854   0.525 0.1184 1.2854 LAYER javelinlrarm
+QUAD ld_black 0.525 0.1184 1.4146   0.6 0.1184 1.4146   0.6 0.1312 1.35   0.525 0.1312 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0818 1.4693   0.6 0.0818 1.4693   0.6 0.1184 1.4146   0.525 0.1184 1.4146 LAYER javelinlrarm
+QUAD ld_black 0.525 0.0271 1.5059   0.6 0.0271 1.5059   0.6 0.0818 1.4693   0.525 0.0818 1.4693 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.225 1.125   0.225 -0.225 1.125   0.225 0.15 1.125   0.9 0.15 1.125 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.225 1.125   0.9 -0.225 1.2375   0.225 -0.225 1.2375   0.225 -0.225 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6851 -0.15 1.125   0.6851 -0.15 0.9188   0.8149 -0.15 0.9188   0.8149 -0.15 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6375 0.0274 1.125   0.6375 0.0274 0.9188   0.6375 -0.1024 0.9188   0.6375 -0.1024 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6851 0.075 0.9188   0.6851 0.075 1.125   0.8149 0.075 1.125   0.8149 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.1024 1.125   0.8625 -0.1024 1.05   0.8625 0.0274 1.05   0.8625 0.0274 1.125 LAYER javelinlrarm
+QUAD ld_black 0.8025 0.015 1.125   0.8025 0.015 0.9188   0.8025 -0.09 0.9188   0.8025 -0.09 1.125 LAYER javelinlrarm
+QUAD ld_black 0.8149 0.075 0.9188   0.8149 0.075 1.125   0.834 0.0465 1.125   0.834 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.666 0.0465 0.9188   0.666 0.0465 1.125   0.6851 0.075 1.125   0.6851 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.6375 0.0274 0.9188   0.6375 0.0274 1.125   0.666 0.0465 1.125   0.666 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.666 -0.1215 0.9188   0.666 -0.1215 1.125   0.6375 -0.1024 1.125   0.6375 -0.1024 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.6851 -0.15 0.9188   0.6851 -0.15 1.125   0.666 -0.1215 1.125   0.666 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.834 -0.1215 0.9188   0.834 -0.1215 1.125   0.8149 -0.15 1.125   0.8149 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.8625 -0.1024 1.05   0.8625 -0.1024 1.125   0.834 -0.1215 1.125   0.834 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.8625 0.0274 1.05   0.8625 -0.1024 1.05   0.834 -0.1215 0.9188   0.834 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.834 0.0465 0.9188   0.834 0.0465 1.125   0.8625 0.0274 1.125   0.8625 0.0274 1.05 LAYER javelinlrarm
+QUAD ld_black 0.8025 -0.09 0.9188   0.8025 0.015 0.9188   0.834 0.0465 0.9188   0.834 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.8149 -0.15 0.9188   0.75 -0.1425 0.9188   0.8025 -0.09 0.9188   0.834 -0.1215 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6851 -0.15 0.9188   0.75 -0.1425 0.9188   0.8149 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.666 -0.1215 0.9188   0.6975 -0.09 0.9188   0.75 -0.1425 0.9188   0.6851 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.6375 -0.1024 0.9188   0.645 -0.0375 0.9188   0.6975 -0.09 0.9188   0.666 -0.1215 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6375 0.0274 0.9188   0.645 -0.0375 0.9188   0.6375 -0.1024 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.666 0.0465 0.9188   0.6975 0.015 0.9188   0.645 -0.0375 0.9188   0.6375 0.0274 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.6851 0.075 0.9188   0.75 0.0675 0.9188   0.6975 0.015 0.9188   0.666 0.0465 0.9188 LAYER javelinlrarm
+TRI ld_black 0.8149 0.075 0.9188   0.75 0.0675 0.9188   0.6851 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.834 0.0465 0.9188   0.8025 0.015 0.9188   0.75 0.0675 0.9188   0.8149 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.7784 0.0311 1.125   0.7784 0.0311 0.9188   0.8025 0.015 0.9188   0.8025 0.015 1.125 LAYER javelinlrarm
+QUAD ld_black 0.75 0.0367 1.125   0.75 0.0367 0.9188   0.7784 0.0311 0.9188   0.7784 0.0311 1.125 LAYER javelinlrarm
+QUAD ld_black 0.7216 0.0311 1.125   0.7216 0.0311 0.9188   0.75 0.0367 0.9188   0.75 0.0367 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6975 0.015 1.125   0.6975 0.015 0.9188   0.7216 0.0311 0.9188   0.7216 0.0311 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6814 -0.0091 1.125   0.6814 -0.0091 0.9188   0.6975 0.015 0.9188   0.6975 0.015 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6758 -0.0375 1.125   0.6758 -0.0375 0.9188   0.6814 -0.0091 0.9188   0.6814 -0.0091 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6814 -0.0659 1.125   0.6814 -0.0659 0.9188   0.6758 -0.0375 0.9188   0.6758 -0.0375 1.125 LAYER javelinlrarm
+QUAD ld_black 0.6975 -0.09 1.125   0.6975 -0.09 0.9188   0.6814 -0.0659 0.9188   0.6814 -0.0659 1.125 LAYER javelinlrarm
+QUAD ld_black 0.7216 -0.1061 1.125   0.7216 -0.1061 0.9188   0.6975 -0.09 0.9188   0.6975 -0.09 1.125 LAYER javelinlrarm
+QUAD ld_black 0.75 -0.1117 1.125   0.75 -0.1117 0.9188   0.7216 -0.1061 0.9188   0.7216 -0.1061 1.125 LAYER javelinlrarm
+QUAD ld_black 0.7784 -0.1061 1.125   0.7784 -0.1061 0.9188   0.75 -0.1117 0.9188   0.75 -0.1117 1.125 LAYER javelinlrarm
+QUAD ld_black 0.8025 -0.09 1.125   0.8025 -0.09 0.9188   0.7784 -0.1061 0.9188   0.7784 -0.1061 1.125 LAYER javelinlrarm
+TRI ld_black 0.7784 0.0311 0.9188   0.75 0.0675 0.9188   0.8025 0.015 0.9188 LAYER javelinlrarm
+TRI ld_black 0.75 0.0367 0.9188   0.75 0.0675 0.9188   0.7784 0.0311 0.9188 LAYER javelinlrarm
+TRI ld_black 0.7216 0.0311 0.9188   0.75 0.0675 0.9188   0.75 0.0367 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6975 0.015 0.9188   0.75 0.0675 0.9188   0.7216 0.0311 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6814 -0.0091 0.9188   0.645 -0.0375 0.9188   0.6975 0.015 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6758 -0.0375 0.9188   0.645 -0.0375 0.9188   0.6814 -0.0091 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6814 -0.0659 0.9188   0.645 -0.0375 0.9188   0.6758 -0.0375 0.9188 LAYER javelinlrarm
+TRI ld_black 0.6975 -0.09 0.9188   0.645 -0.0375 0.9188   0.6814 -0.0659 0.9188 LAYER javelinlrarm
+TRI ld_black 0.7216 -0.1061 0.9188   0.75 -0.1425 0.9188   0.6975 -0.09 0.9188 LAYER javelinlrarm
+TRI ld_black 0.75 -0.1117 0.9188   0.75 -0.1425 0.9188   0.7216 -0.1061 0.9188 LAYER javelinlrarm
+TRI ld_black 0.7784 -0.1061 0.9188   0.75 -0.1425 0.9188   0.75 -0.1117 0.9188 LAYER javelinlrarm
+TRI ld_black 0.8025 -0.09 0.9188   0.75 -0.1425 0.9188   0.7784 -0.1061 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.4399 0.075 1.125   0.4399 0.075 0.9188   0.3101 0.075 0.9188   0.3101 0.075 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.1024 1.125   0.4875 -0.1024 0.9188   0.4875 0.0274 0.9188   0.4875 0.0274 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4399 -0.15 0.9188   0.4399 -0.15 1.125   0.3101 -0.15 1.125   0.3101 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.2625 0.0274 1.125   0.2625 0.0274 1.05   0.2625 -0.1024 1.05   0.2625 -0.1024 1.125 LAYER javelinlrarm
+QUAD ld_black 0.3225 -0.09 1.125   0.3225 -0.09 0.9188   0.3225 0.015 0.9188   0.3225 0.015 1.125 LAYER javelinlrarm
+QUAD ld_black 0.3101 -0.15 0.9188   0.3101 -0.15 1.125   0.291 -0.1215 1.125   0.291 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.459 -0.1215 0.9188   0.459 -0.1215 1.125   0.4399 -0.15 1.125   0.4399 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.4875 -0.1024 0.9188   0.4875 -0.1024 1.125   0.459 -0.1215 1.125   0.459 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.459 0.0465 0.9188   0.459 0.0465 1.125   0.4875 0.0274 1.125   0.4875 0.0274 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.4399 0.075 0.9188   0.4399 0.075 1.125   0.459 0.0465 1.125   0.459 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.291 0.0465 0.9188   0.291 0.0465 1.125   0.3101 0.075 1.125   0.3101 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.2625 0.0274 1.05   0.2625 0.0274 1.125   0.291 0.0465 1.125   0.291 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.2625 -0.1024 1.05   0.2625 0.0274 1.05   0.291 0.0465 0.9188   0.291 -0.1215 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.291 -0.1215 0.9188   0.291 -0.1215 1.125   0.2625 -0.1024 1.125   0.2625 -0.1024 1.05 LAYER javelinlrarm
+QUAD ld_black 0.3225 0.015 0.9188   0.3225 -0.09 0.9188   0.291 -0.1215 0.9188   0.291 0.0465 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.3101 0.075 0.9188   0.375 0.0675 0.9188   0.3225 0.015 0.9188   0.291 0.0465 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4399 0.075 0.9188   0.375 0.0675 0.9188   0.3101 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.459 0.0465 0.9188   0.4275 0.015 0.9188   0.375 0.0675 0.9188   0.4399 0.075 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.4875 0.0274 0.9188   0.48 -0.0375 0.9188   0.4275 0.015 0.9188   0.459 0.0465 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4875 -0.1024 0.9188   0.48 -0.0375 0.9188   0.4875 0.0274 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.459 -0.1215 0.9188   0.4275 -0.09 0.9188   0.48 -0.0375 0.9188   0.4875 -0.1024 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.4399 -0.15 0.9188   0.375 -0.1425 0.9188   0.4275 -0.09 0.9188   0.459 -0.1215 0.9188 LAYER javelinlrarm
+TRI ld_black 0.3101 -0.15 0.9188   0.375 -0.1425 0.9188   0.4399 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.291 -0.1215 0.9188   0.3225 -0.09 0.9188   0.375 -0.1425 0.9188   0.3101 -0.15 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.3466 -0.1061 1.125   0.3466 -0.1061 0.9188   0.3225 -0.09 0.9188   0.3225 -0.09 1.125 LAYER javelinlrarm
+QUAD ld_black 0.375 -0.1117 1.125   0.375 -0.1117 0.9188   0.3466 -0.1061 0.9188   0.3466 -0.1061 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4034 -0.1061 1.125   0.4034 -0.1061 0.9188   0.375 -0.1117 0.9188   0.375 -0.1117 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4275 -0.09 1.125   0.4275 -0.09 0.9188   0.4034 -0.1061 0.9188   0.4034 -0.1061 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4436 -0.0659 1.125   0.4436 -0.0659 0.9188   0.4275 -0.09 0.9188   0.4275 -0.09 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4492 -0.0375 1.125   0.4492 -0.0375 0.9188   0.4436 -0.0659 0.9188   0.4436 -0.0659 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4436 -0.0091 1.125   0.4436 -0.0091 0.9188   0.4492 -0.0375 0.9188   0.4492 -0.0375 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4275 0.015 1.125   0.4275 0.015 0.9188   0.4436 -0.0091 0.9188   0.4436 -0.0091 1.125 LAYER javelinlrarm
+QUAD ld_black 0.4034 0.0311 1.125   0.4034 0.0311 0.9188   0.4275 0.015 0.9188   0.4275 0.015 1.125 LAYER javelinlrarm
+QUAD ld_black 0.375 0.0367 1.125   0.375 0.0367 0.9188   0.4034 0.0311 0.9188   0.4034 0.0311 1.125 LAYER javelinlrarm
+QUAD ld_black 0.3466 0.0311 1.125   0.3466 0.0311 0.9188   0.375 0.0367 0.9188   0.375 0.0367 1.125 LAYER javelinlrarm
+QUAD ld_black 0.3225 0.015 1.125   0.3225 0.015 0.9188   0.3466 0.0311 0.9188   0.3466 0.0311 1.125 LAYER javelinlrarm
+TRI ld_black 0.3466 -0.1061 0.9188   0.375 -0.1425 0.9188   0.3225 -0.09 0.9188 LAYER javelinlrarm
+TRI ld_black 0.375 -0.1117 0.9188   0.375 -0.1425 0.9188   0.3466 -0.1061 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4034 -0.1061 0.9188   0.375 -0.1425 0.9188   0.375 -0.1117 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4275 -0.09 0.9188   0.375 -0.1425 0.9188   0.4034 -0.1061 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4436 -0.0659 0.9188   0.48 -0.0375 0.9188   0.4275 -0.09 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4492 -0.0375 0.9188   0.48 -0.0375 0.9188   0.4436 -0.0659 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4436 -0.0091 0.9188   0.48 -0.0375 0.9188   0.4492 -0.0375 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4275 0.015 0.9188   0.48 -0.0375 0.9188   0.4436 -0.0091 0.9188 LAYER javelinlrarm
+TRI ld_black 0.4034 0.0311 0.9188   0.375 0.0675 0.9188   0.4275 0.015 0.9188 LAYER javelinlrarm
+TRI ld_black 0.375 0.0367 0.9188   0.375 0.0675 0.9188   0.4034 0.0311 0.9188 LAYER javelinlrarm
+TRI ld_black 0.3466 0.0311 0.9188   0.375 0.0675 0.9188   0.375 0.0367 0.9188 LAYER javelinlrarm
+TRI ld_black 0.3225 0.015 0.9188   0.375 0.0675 0.9188   0.3466 0.0311 0.9188 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.0375 1.5188   0.6 -0.0375 1.5188   0.6 0.0271 1.5059   0.525 0.0271 1.5059 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1021 1.5059   0.6 -0.1021 1.5059   0.6 -0.0375 1.5188   0.525 -0.0375 1.5188 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1568 1.4693   0.6 -0.1568 1.4693   0.6 -0.1021 1.5059   0.525 -0.1021 1.5059 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1934 1.4146   0.6 -0.1934 1.4146   0.6 -0.1568 1.4693   0.525 -0.1568 1.4693 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.2063 1.35   0.6 -0.2063 1.35   0.6 -0.1934 1.4146   0.525 -0.1934 1.4146 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1934 1.2854   0.6 -0.1934 1.2854   0.6 -0.2063 1.35   0.525 -0.2063 1.35 LAYER javelinlrarm
+QUAD ld_black 0.525 -0.1568 1.2307   0.6 -0.1568 1.2307   0.6 -0.1934 1.2854   0.525 -0.1934 1.2854 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.1568 1.2307   0.9 -0.1021 1.1941   0.225 -0.1021 1.1941   0.225 -0.1568 1.2307 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.1021 1.1941   0.9 -0.0375 1.1813   0.225 -0.0375 1.1813   0.225 -0.1021 1.1941 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.0375 1.1813   0.9 0.0271 1.1941   0.225 0.0271 1.1941   0.225 -0.0375 1.1813 LAYER javelinlrarm
+QUAD ld_black 0.9 0.0271 1.1941   0.9 0.0818 1.2307   0.225 0.0818 1.2307   0.225 0.0271 1.1941 LAYER javelinlrarm
+TRI ld_black 0.225 0.0271 1.1941   0.225 0.1313 1.1813   0.225 -0.0375 1.1813 LAYER javelinlrarm
+TRI ld_black 0.225 0.0818 1.2307   0.225 0.1313 1.1813   0.225 0.0271 1.1941 LAYER javelinlrarm
+TRI ld_black 0.225 -0.1021 1.1941   0.225 -0.0375 1.1813   0.225 -0.2063 1.1813 LAYER javelinlrarm
+TRI ld_black 0.225 -0.1568 1.2307   0.225 -0.1021 1.1941   0.225 -0.2063 1.1813 LAYER javelinlrarm
+TRI ld_black 0.9 0.0271 1.1941   0.9 -0.0375 1.1813   0.9 0.1313 1.1813 LAYER javelinlrarm
+TRI ld_black 0.9 0.0818 1.2307   0.9 0.0271 1.1941   0.9 0.1313 1.1813 LAYER javelinlrarm
+TRI ld_black 0.9 -0.1021 1.1941   0.9 -0.2063 1.1813   0.9 -0.0375 1.1813 LAYER javelinlrarm
+TRI ld_black 0.9 -0.1568 1.2307   0.9 -0.2063 1.1813   0.9 -0.1021 1.1941 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.0375 1.5188   0.525 0.0271 1.5059 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.0271 1.5059   0.525 0.0818 1.4693 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.0818 1.4693   0.525 0.1184 1.4146 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.1184 1.4146   0.525 0.1313 1.35 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.1313 1.35   0.525 0.1184 1.2854 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.1184 1.2854   0.525 0.0818 1.2307 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.0818 1.2307   0.525 0.0271 1.1941 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 0.0271 1.1941   0.525 -0.0375 1.1813 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.0375 1.1813   0.525 -0.1021 1.1941 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1021 1.1941   0.525 -0.1568 1.2307 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1568 1.2307   0.525 -0.1934 1.2854 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1934 1.2854   0.525 -0.2063 1.35 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.2063 1.35   0.525 -0.1934 1.4146 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1934 1.4146   0.525 -0.1568 1.4693 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1568 1.4693   0.525 -0.1021 1.5059 LAYER javelinlrarm
+TRI ld_black 0.525 -0.0375 1.35   0.525 -0.1021 1.5059   0.525 -0.0375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.0375 1.5188   0.6 -0.1021 1.5059 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1021 1.5059   0.6 -0.1568 1.4693 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1568 1.4693   0.6 -0.1934 1.4146 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1934 1.4146   0.6 -0.2063 1.35 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.2063 1.35   0.6 -0.1934 1.2854 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1934 1.2854   0.6 -0.1568 1.2307 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1568 1.2307   0.6 -0.1021 1.1941 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.1021 1.1941   0.6 -0.0375 1.1813 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 -0.0375 1.1813   0.6 0.0271 1.1941 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.0271 1.1941   0.6 0.0818 1.2307 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.0818 1.2307   0.6 0.1184 1.2854 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.1184 1.2854   0.6 0.1313 1.35 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.1313 1.35   0.6 0.1184 1.4146 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.1184 1.4146   0.6 0.0818 1.4693 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.0818 1.4693   0.6 0.0271 1.5059 LAYER javelinlrarm
+TRI ld_black 0.6 -0.0375 1.35   0.6 0.0271 1.5059   0.6 -0.0375 1.5188 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.059 1.402   0.3765 -0.0375 1.4063 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0773 1.3898   0.3765 -0.059 1.402 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0895 1.3715   0.3765 -0.0773 1.3898 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0938 1.35   0.3765 -0.0895 1.3715 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0895 1.3285   0.3765 -0.0938 1.35 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0773 1.3102   0.3765 -0.0895 1.3285 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.059 1.298   0.3765 -0.0773 1.3102 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0375 1.2938   0.3765 -0.059 1.298 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.016 1.298   0.3765 -0.0375 1.2938 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 0.0023 1.3102   0.3765 -0.016 1.298 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 0.0145 1.3285   0.3765 0.0023 1.3102 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 0.0188 1.35   0.3765 0.0145 1.3285 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 0.0145 1.3715   0.3765 0.0188 1.35 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 0.0023 1.3898   0.3765 0.0145 1.3715 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.016 1.402   0.3765 0.0023 1.3898 LAYER javelinlrarm
+TRI ld_black 0.3765 -0.0375 1.35   0.3765 -0.0375 1.4063   0.3765 -0.016 1.402 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0375 1.4063   0.3765 -0.0375 1.4063   0.3765 -0.059 1.402   0.7485 -0.059 1.402 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.059 1.402   0.3765 -0.059 1.402   0.3765 -0.0773 1.3898   0.7485 -0.0773 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0773 1.3898   0.3765 -0.0773 1.3898   0.3765 -0.0895 1.3715   0.7485 -0.0895 1.3715 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0895 1.3715   0.3765 -0.0895 1.3715   0.3765 -0.0938 1.35   0.7485 -0.0938 1.35 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0938 1.35   0.3765 -0.0938 1.35   0.3765 -0.0895 1.3285   0.7485 -0.0895 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0895 1.3285   0.3765 -0.0895 1.3285   0.3765 -0.0773 1.3102   0.7485 -0.0773 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0773 1.3102   0.3765 -0.0773 1.3102   0.3765 -0.059 1.298   0.7485 -0.059 1.298 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.059 1.298   0.3765 -0.059 1.298   0.3765 -0.0375 1.2938   0.7485 -0.0375 1.2938 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.0375 1.2938   0.3765 -0.0375 1.2938   0.3765 -0.016 1.298   0.7485 -0.016 1.298 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.016 1.298   0.3765 -0.016 1.298   0.3765 0.0023 1.3102   0.7485 0.0023 1.3102 LAYER javelinlrarm
+QUAD ld_black 0.7485 0.0023 1.3102   0.3765 0.0023 1.3102   0.3765 0.0145 1.3285   0.7485 0.0145 1.3285 LAYER javelinlrarm
+QUAD ld_black 0.7485 0.0145 1.3285   0.3765 0.0145 1.3285   0.3765 0.0188 1.35   0.7485 0.0188 1.35 LAYER javelinlrarm
+QUAD ld_black 0.7485 0.0188 1.35   0.3765 0.0188 1.35   0.3765 0.0145 1.3715   0.7485 0.0145 1.3715 LAYER javelinlrarm
+QUAD ld_black 0.7485 0.0145 1.3715   0.3765 0.0145 1.3715   0.3765 0.0023 1.3898   0.7485 0.0023 1.3898 LAYER javelinlrarm
+QUAD ld_black 0.7485 0.0023 1.3898   0.3765 0.0023 1.3898   0.3765 -0.016 1.402   0.7485 -0.016 1.402 LAYER javelinlrarm
+QUAD ld_black 0.7485 -0.016 1.402   0.3765 -0.016 1.402   0.3765 -0.0375 1.4063   0.7485 -0.0375 1.4063 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0375 1.4063   0.7485 -0.059 1.402 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.059 1.402   0.7485 -0.0773 1.3898 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0773 1.3898   0.7485 -0.0895 1.3715 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0895 1.3715   0.7485 -0.0938 1.35 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0938 1.35   0.7485 -0.0895 1.3285 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0895 1.3285   0.7485 -0.0773 1.3102 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0773 1.3102   0.7485 -0.059 1.298 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.059 1.298   0.7485 -0.0375 1.2938 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.0375 1.2938   0.7485 -0.016 1.298 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.016 1.298   0.7485 0.0023 1.3102 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 0.0023 1.3102   0.7485 0.0145 1.3285 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 0.0145 1.3285   0.7485 0.0188 1.35 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 0.0188 1.35   0.7485 0.0145 1.3715 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 0.0145 1.3715   0.7485 0.0023 1.3898 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 0.0023 1.3898   0.7485 -0.016 1.402 LAYER javelinlrarm
+TRI ld_black 0.7485 -0.0375 1.35   0.7485 -0.016 1.402   0.7485 -0.0375 1.4063 LAYER javelinlrarm
+QUAD ld_black 0.9 0.15 1.2375   0.225 0.15 1.2375   0.225 0.0864 1.2375   0.9 0.0864 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.9 0.0864 1.2375   0.225 0.0864 1.2375   0.225 0.0818 1.2307   0.9 0.0818 1.2307 LAYER javelinlrarm
+QUAD ld_black 0.225 -0.1614 1.2375   0.225 -0.225 1.2375   0.9 -0.225 1.2375   0.9 -0.1614 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.225 -0.1614 1.2375   0.9 -0.1614 1.2375   0.9 -0.1568 1.2307   0.225 -0.1568 1.2307 LAYER javelinlrarm
+QUAD ld_black 0.9 0.1313 1.1813   0.9 0.15 1.2375   0.9 0.0864 1.2375   0.9 0.0818 1.2307 LAYER javelinlrarm
+TRI ld_black 0.9 0.15 1.125   0.9 0.15 1.2375   0.9 0.1313 1.1813 LAYER javelinlrarm
+TRI ld_black 0.9 0.15 1.125   0.9 0.1313 1.1813   0.9 -0.0375 1.1813 LAYER javelinlrarm
+QUAD ld_black 0.9 0.15 1.125   0.9 -0.0375 1.1813   0.9 -0.2063 1.1813   0.9 -0.225 1.125 LAYER javelinlrarm
+TRI ld_black 0.9 -0.225 1.125   0.9 -0.2063 1.1813   0.9 -0.225 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.9 -0.2063 1.1813   0.9 -0.1568 1.2307   0.9 -0.1614 1.2375   0.9 -0.225 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.225 -0.2063 1.1813   0.225 -0.225 1.2375   0.225 -0.1614 1.2375   0.225 -0.1568 1.2307 LAYER javelinlrarm
+TRI ld_black 0.225 -0.225 1.125   0.225 -0.225 1.2375   0.225 -0.2063 1.1813 LAYER javelinlrarm
+TRI ld_black 0.225 -0.225 1.125   0.225 -0.2063 1.1813   0.225 -0.0375 1.1813 LAYER javelinlrarm
+QUAD ld_black 0.225 -0.225 1.125   0.225 -0.0375 1.1813   0.225 0.1313 1.1813   0.225 0.15 1.125 LAYER javelinlrarm
+TRI ld_black 0.225 0.15 1.125   0.225 0.1313 1.1813   0.225 0.15 1.2375 LAYER javelinlrarm
+QUAD ld_black 0.225 0.0864 1.2375   0.225 0.15 1.2375   0.225 0.1313 1.1813   0.225 0.0818 1.2307 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.15 -0.75   0.7989 -0.15 -0.8074   0.8682 -0.15 -0.7787   0.8625 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7989 -0.15 -0.8074   0.8314 -0.15 -0.8561   0.8845 -0.15 -0.803   0.8682 -0.15 -0.7787 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.15 -0.8561   0.8801 -0.15 -0.8886   0.9088 -0.15 -0.8193   0.8845 -0.15 -0.803 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8801 -0.15 -0.8886   0.9375 -0.15 -0.9   0.9375 -0.15 -0.825   0.9088 -0.15 -0.8193 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 -0.9   0.9949 -0.15 -0.8886   0.9662 -0.15 -0.8193   0.9375 -0.15 -0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.15 -0.8886   1.0436 -0.15 -0.8561   0.9905 -0.15 -0.803   0.9662 -0.15 -0.8193 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.15 -0.8561   1.0761 -0.15 -0.8074   1.0068 -0.15 -0.7787   0.9905 -0.15 -0.803 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.15 -0.8074   1.0875 -0.15 -0.75   1.0125 -0.15 -0.75   1.0068 -0.15 -0.7787 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0875 -0.15 -0.75   1.0761 -0.15 -0.6926   1.0068 -0.15 -0.7213   1.0125 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.15 -0.6926   1.0436 -0.15 -0.6439   0.9905 -0.15 -0.697   1.0068 -0.15 -0.7213 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.15 -0.6439   0.9949 -0.15 -0.6114   0.9662 -0.15 -0.6807   0.9905 -0.15 -0.697 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.15 -0.6114   0.9375 -0.15 -0.6   0.9375 -0.15 -0.675   0.9662 -0.15 -0.6807 LAYER javelinlrarm
+TRI ld_dark_gray 0.9375 -0.15 -0.675   0.9226 -0.15 -0.675   0.9088 -0.15 -0.6807 LAYER javelinlrarm
+TRI ld_dark_gray 0.9088 -0.15 -0.6807   0.895 -0.15 -0.6864   0.8845 -0.15 -0.697 LAYER javelinlrarm
+TRI ld_dark_gray 0.8845 -0.15 -0.697   0.8739 -0.15 -0.7075   0.8682 -0.15 -0.7213 LAYER javelinlrarm
+TRI ld_dark_gray 0.8682 -0.15 -0.7213   0.8625 -0.15 -0.7351   0.8625 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 -0.825   0.9375 -0.075 -0.825   0.9088 -0.075 -0.8193   0.9088 -0.15 -0.8193 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9088 -0.15 -0.8193   0.9088 -0.075 -0.8193   0.8845 -0.075 -0.803   0.8845 -0.15 -0.803 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8845 -0.15 -0.803   0.8845 -0.075 -0.803   0.8682 -0.075 -0.7787   0.8682 -0.15 -0.7787 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8682 -0.15 -0.7787   0.8682 -0.075 -0.7787   0.8625 -0.075 -0.75   0.8625 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 -0.75   0.8625 -0.075 -0.75   0.8682 -0.075 -0.7213   0.8682 -0.15 -0.7213 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8682 -0.15 -0.7213   0.8682 -0.075 -0.7213   0.8845 -0.075 -0.697   0.8845 -0.15 -0.697 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8845 -0.15 -0.697   0.8845 -0.075 -0.697   0.9088 -0.075 -0.6807   0.9088 -0.15 -0.6807 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9088 -0.15 -0.6807   0.9088 -0.075 -0.6807   0.9375 -0.075 -0.675   0.9375 -0.15 -0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 -0.675   0.9375 -0.075 -0.675   0.9662 -0.075 -0.6807   0.9662 -0.15 -0.6807 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9662 -0.15 -0.6807   0.9662 -0.075 -0.6807   0.9905 -0.075 -0.697   0.9905 -0.15 -0.697 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9905 -0.15 -0.697   0.9905 -0.075 -0.697   1.0068 -0.075 -0.7213   1.0068 -0.15 -0.7213 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0068 -0.15 -0.7213   1.0068 -0.075 -0.7213   1.0125 -0.075 -0.75   1.0125 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0125 -0.15 -0.75   1.0125 -0.075 -0.75   1.0068 -0.075 -0.7787   1.0068 -0.15 -0.7787 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0068 -0.15 -0.7787   1.0068 -0.075 -0.7787   0.9905 -0.075 -0.803   0.9905 -0.15 -0.803 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9905 -0.15 -0.803   0.9905 -0.075 -0.803   0.9662 -0.075 -0.8193   0.9662 -0.15 -0.8193 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9662 -0.15 -0.8193   0.9662 -0.075 -0.8193   0.9375 -0.075 -0.825   0.9375 -0.15 -0.825 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7989 -0.075 -0.6926   0.8682 -0.075 -0.7213   0.8625 -0.075 -0.75   0.7875 -0.075 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.075 -0.6439   0.8845 -0.075 -0.697   0.8682 -0.075 -0.7213   0.7989 -0.075 -0.6926 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8801 -0.075 -0.6114   0.9088 -0.075 -0.6807   0.8845 -0.075 -0.697   0.8314 -0.075 -0.6439 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.075 -0.6   0.9375 -0.075 -0.675   0.9088 -0.075 -0.6807   0.8801 -0.075 -0.6114 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.075 -0.6114   0.9662 -0.075 -0.6807   0.9375 -0.075 -0.675   0.9375 -0.075 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.075 -0.6439   0.9905 -0.075 -0.697   0.9662 -0.075 -0.6807   0.9949 -0.075 -0.6114 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.075 -0.6926   1.0068 -0.075 -0.7213   0.9905 -0.075 -0.697   1.0436 -0.075 -0.6439 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0875 -0.075 -0.75   1.0125 -0.075 -0.75   1.0068 -0.075 -0.7213   1.0761 -0.075 -0.6926 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.075 -0.8074   1.0068 -0.075 -0.7787   1.0125 -0.075 -0.75   1.0875 -0.075 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.075 -0.8561   0.9905 -0.075 -0.803   1.0068 -0.075 -0.7787   1.0761 -0.075 -0.8074 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.075 -0.8886   0.9662 -0.075 -0.8193   0.9905 -0.075 -0.803   1.0436 -0.075 -0.8561 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.075 -0.9   0.9375 -0.075 -0.825   0.9662 -0.075 -0.8193   0.9949 -0.075 -0.8886 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8801 -0.075 -0.8886   0.9088 -0.075 -0.8193   0.9375 -0.075 -0.825   0.9375 -0.075 -0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.075 -0.8561   0.8845 -0.075 -0.803   0.9088 -0.075 -0.8193   0.8801 -0.075 -0.8886 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7989 -0.075 -0.8074   0.8682 -0.075 -0.7787   0.8845 -0.075 -0.803   0.8314 -0.075 -0.8561 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.075 -0.75   0.8625 -0.075 -0.75   0.8682 -0.075 -0.7787   0.7989 -0.075 -0.8074 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.15 -0.6114   0.9949 -0.075 -0.6114   0.9375 -0.075 -0.6   0.9375 -0.15 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.15 -0.6439   1.0436 -0.075 -0.6439   0.9949 -0.075 -0.6114   0.9949 -0.15 -0.6114 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.15 -0.6926   1.0761 -0.075 -0.6926   1.0436 -0.075 -0.6439   1.0436 -0.15 -0.6439 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0875 -0.15 -0.75   1.0875 -0.075 -0.75   1.0761 -0.075 -0.6926   1.0761 -0.15 -0.6926 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0761 -0.15 -0.8074   1.0761 -0.075 -0.8074   1.0875 -0.075 -0.75   1.0875 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 1.0436 -0.15 -0.8561   1.0436 -0.075 -0.8561   1.0761 -0.075 -0.8074   1.0761 -0.15 -0.8074 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9949 -0.15 -0.8886   0.9949 -0.075 -0.8886   1.0436 -0.075 -0.8561   1.0436 -0.15 -0.8561 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 -0.9   0.9375 -0.075 -0.9   0.9949 -0.075 -0.8886   0.9949 -0.15 -0.8886 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8801 -0.15 -0.8886   0.8801 -0.075 -0.8886   0.9375 -0.075 -0.9   0.9375 -0.15 -0.9 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.15 -0.8561   0.8314 -0.075 -0.8561   0.8801 -0.075 -0.8886   0.8801 -0.15 -0.8886 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7989 -0.15 -0.8074   0.7989 -0.075 -0.8074   0.8314 -0.075 -0.8561   0.8314 -0.15 -0.8561 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.15 -0.75   0.7875 -0.075 -0.75   0.7989 -0.075 -0.8074   0.7989 -0.15 -0.8074 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8185 -0.075 -0.6587   0.8076 -0.075 -0.675   0.8076 -0.15 -0.675   0.8185 -0.15 -0.6587 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.075 -0.6439   0.8185 -0.075 -0.6587   0.8185 -0.15 -0.6587   0.8314 -0.15 -0.6439 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8462 -0.075 -0.631   0.8314 -0.075 -0.6439   0.8314 -0.15 -0.6439   0.8462 -0.15 -0.631 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.075 -0.6201   0.8462 -0.075 -0.631   0.8462 -0.15 -0.631   0.8625 -0.15 -0.6201 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 -0.6201   0.8462 -0.15 -0.631   0.8185 -0.15 -0.6587   0.8076 -0.15 -0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.8462 -0.15 -0.631   0.8314 -0.15 -0.6439   0.8185 -0.15 -0.6587 LAYER javelinlrarm
+TRI ld_dark_gray 0.8801 0 -0.6114   0.7875 0 -0.6   0.9375 0 -0.6 LAYER javelinlrarm
+TRI ld_dark_gray 0.8314 0 -0.6439   0.7875 0 -0.6   0.8801 0 -0.6114 LAYER javelinlrarm
+TRI ld_dark_gray 0.7989 0 -0.6926   0.7875 0 -0.6   0.8314 0 -0.6439 LAYER javelinlrarm
+TRI ld_dark_gray 0.7875 0 -0.75   0.7875 0 -0.6   0.7989 0 -0.6926 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.075 -0.6   0.8801 -0.075 -0.6114   0.8801 0 -0.6114   0.9375 0 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8801 -0.075 -0.6114   0.8314 -0.075 -0.6439   0.8314 0 -0.6439   0.8801 0 -0.6114 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.075 -0.6439   0.7989 -0.075 -0.6926   0.7989 0 -0.6926   0.8314 0 -0.6439 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7989 -0.075 -0.6926   0.7875 -0.075 -0.75   0.7875 0 -0.75   0.7989 0 -0.6926 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.15 -0.075   0.6375 -0.075 -0.075   0.8625 -0.075 -0.075   0.8625 -0.15 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.15 -0.075   0.6375 -0.15 -0.675   0.6375 -0.075 -0.675   0.6375 -0.075 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 -0.6201   0.8625 -0.15 -0.075   0.8625 -0.075 -0.075   0.8625 -0.075 -0.6201 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8076 -0.075 -0.675   0.6375 -0.075 -0.675   0.6375 -0.15 -0.675   0.8076 -0.15 -0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.15 0   0.9375 -0.15 0   0.9375 0 0   0.5625 0 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.15 0   0.5625 0 0   0.5625 0 -0.75   0.5625 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0 -0.6   0.9375 0 0   0.9375 -0.15 0   0.9375 -0.15 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 0 -0.75   0.7875 -0.15 -0.75   0.5625 -0.15 -0.75   0.5625 0 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 -0.15 -0.75   0.8076 -0.15 -0.675   0.6375 -0.15 -0.675   0.5625 -0.15 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.15 -0.75   0.6375 -0.15 -0.675   0.6375 -0.15 -0.075   0.5625 -0.15 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 -0.15 0   0.6375 -0.15 -0.075   0.8625 -0.15 -0.075   0.9375 -0.15 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 0   0.8625 -0.15 -0.075   0.8625 -0.15 -0.6201   0.9375 -0.15 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8314 -0.075 -0.6439   0.8625 -0.075 -0.6201   0.8625 -0.075 -0.075   0.6375 -0.075 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 -0.075 -0.675   0.8076 -0.075 -0.675   0.8314 -0.075 -0.6439   0.6375 -0.075 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7875 0 -0.6   0.7875 0 -0.75   0.5625 0 -0.75   0.5625 0 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0 -0.6   0.7875 0 -0.6   0.5625 0 0   0.9375 0 0 LAYER javelinlrarm
+TRI ld_dark_gray 0.7875 -0.15 -0.75   0.8625 -0.15 -0.75   0.8625 -0.15 -0.7351 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8682 -0.15 -0.7213   0.8076 -0.15 -0.675   0.7875 -0.15 -0.75   0.8625 -0.15 -0.7351 LAYER javelinlrarm
+TRI ld_dark_gray 0.8076 -0.15 -0.675   0.8682 -0.15 -0.7213   0.8739 -0.15 -0.7075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 -0.15 -0.6201   0.8076 -0.15 -0.675   0.8739 -0.15 -0.7075   0.8845 -0.15 -0.697 LAYER javelinlrarm
+TRI ld_dark_gray 0.8845 -0.15 -0.697   0.895 -0.15 -0.6864   0.8625 -0.15 -0.6201 LAYER javelinlrarm
+TRI ld_dark_gray 0.895 -0.15 -0.6864   0.9088 -0.15 -0.6807   0.8625 -0.15 -0.6201 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 -0.15 -0.6   0.8625 -0.15 -0.6201   0.9088 -0.15 -0.6807   0.9226 -0.15 -0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.9226 -0.15 -0.675   0.9375 -0.15 -0.675   0.9375 -0.15 -0.6 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7125 0.075 -0.525   0.8625 0.075 -0.588   0.8625 0.075 -0.162   0.7125 0.075 -0.225 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 0.075 -0.162   0.8277 0.075 -0.1098   0.7755 0.075 -0.075   0.7125 0.075 -0.225 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 0.075 -0.162   0.8625 0.075 -0.588   0.8625 0 -0.588   0.8625 0 -0.162 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 0 -0.5185   0.909 0 -0.2315   0.8625 0 -0.162   0.8625 0 -0.588 LAYER javelinlrarm
+TRI ld_dark_gray 0.909 0 -0.2315   0.909 0 -0.5185   0.9375 0 -0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.9375 0.15 -0.375   0.909 0.15 -0.2315   0.909 0 -0.2315   0.9375 0 -0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 0.15 -0.5185   0.9375 0.15 -0.375   0.9375 0 -0.375   0.909 0 -0.5185 LAYER javelinlrarm
+TRI ld_dark_gray 0.909 0.15 -0.2315   0.9375 0.15 -0.375   0.909 0.15 -0.5185 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 0.15 -0.5185   0.909 0 -0.5185   0.8625 0 -0.588   0.8625 0.075 -0.588 LAYER javelinlrarm
+QUAD ld_dark_gray 0.909 0 -0.2315   0.909 0.15 -0.2315   0.8625 0.075 -0.162   0.8625 0 -0.162 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8553 0.15 -0.1511   0.8553 0.15 -0.5989   0.675 0.15 -0.4875   0.675 0.15 -0.2625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8553 0.15 -0.1511   0.909 0.15 -0.2315   0.909 0.15 -0.5185   0.8553 0.15 -0.5989 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8553 0.15 -0.1511   0.8277 0.15 -0.1098   0.8277 0.075 -0.1098   0.8625 0.075 -0.162 LAYER javelinlrarm
+TRI ld_dark_gray 0.8553 0.15 -0.1511   0.8625 0.075 -0.162   0.909 0.15 -0.2315 LAYER javelinlrarm
+TRI ld_dark_gray 0.909 0.15 -0.5185   0.8625 0.075 -0.588   0.8553 0.15 -0.5989 LAYER javelinlrarm
+QUAD ld_dark_gray 0.8625 0.075 -0.588   0.8277 0.075 -0.6402   0.8277 0.15 -0.6402   0.8553 0.15 -0.5989 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7125 0.075 -0.225   0.7755 0.075 -0.075   0.3495 0.075 -0.075   0.4125 0.075 -0.225 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3495 0.075 -0.075   0.2973 0.075 -0.1098   0.2625 0.075 -0.162   0.4125 0.075 -0.225 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3495 0.075 -0.075   0.7755 0.075 -0.075   0.7755 0 -0.075   0.3495 0 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 0 -0.0285   0.419 0 -0.0285   0.3495 0 -0.075   0.7755 0 -0.075 LAYER javelinlrarm
+TRI ld_dark_gray 0.419 0 -0.0285   0.706 0 -0.0285   0.5625 0 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.15 0   0.419 0.15 -0.0285   0.419 0 -0.0285   0.5625 0 0 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 0.15 -0.0285   0.5625 0.15 0   0.5625 0 0   0.706 0 -0.0285 LAYER javelinlrarm
+TRI ld_dark_gray 0.419 0.15 -0.0285   0.5625 0.15 0   0.706 0.15 -0.0285 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 0.15 -0.0285   0.706 0 -0.0285   0.7755 0 -0.075   0.7755 0.075 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 0 -0.0285   0.419 0.15 -0.0285   0.3495 0.075 -0.075   0.3495 0 -0.075 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3386 0.15 -0.0822   0.7864 0.15 -0.0822   0.675 0.15 -0.2625   0.45 0.15 -0.2625 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3386 0.15 -0.0822   0.419 0.15 -0.0285   0.706 0.15 -0.0285   0.7864 0.15 -0.0822 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3386 0.15 -0.0822   0.2973 0.15 -0.1098   0.2973 0.075 -0.1098   0.3495 0.075 -0.075 LAYER javelinlrarm
+TRI ld_dark_gray 0.3386 0.15 -0.0822   0.3495 0.075 -0.075   0.419 0.15 -0.0285 LAYER javelinlrarm
+TRI ld_dark_gray 0.706 0.15 -0.0285   0.7755 0.075 -0.075   0.7864 0.15 -0.0822 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7755 0.075 -0.075   0.8277 0.075 -0.1098   0.8277 0.15 -0.1098   0.7864 0.15 -0.0822 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4125 0.075 -0.225   0.2625 0.075 -0.162   0.2625 0.075 -0.588   0.4125 0.075 -0.525 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 -0.588   0.2973 0.075 -0.6402   0.3495 0.075 -0.675   0.4125 0.075 -0.525 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 -0.588   0.2625 0.075 -0.162   0.2625 0 -0.162   0.2625 0 -0.588 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 0 -0.2315   0.216 0 -0.5185   0.2625 0 -0.588   0.2625 0 -0.162 LAYER javelinlrarm
+TRI ld_dark_gray 0.216 0 -0.5185   0.216 0 -0.2315   0.1875 0 -0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.1875 0.15 -0.375   0.216 0.15 -0.5185   0.216 0 -0.5185   0.1875 0 -0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 0.15 -0.2315   0.1875 0.15 -0.375   0.1875 0 -0.375   0.216 0 -0.2315 LAYER javelinlrarm
+TRI ld_dark_gray 0.216 0.15 -0.5185   0.1875 0.15 -0.375   0.216 0.15 -0.2315 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 0.15 -0.2315   0.216 0 -0.2315   0.2625 0 -0.162   0.2625 0.075 -0.162 LAYER javelinlrarm
+QUAD ld_dark_gray 0.216 0 -0.5185   0.216 0.15 -0.5185   0.2625 0.075 -0.588   0.2625 0 -0.588 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2697 0.15 -0.5989   0.2697 0.15 -0.1511   0.45 0.15 -0.2625   0.45 0.15 -0.4875 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2697 0.15 -0.5989   0.216 0.15 -0.5185   0.216 0.15 -0.2315   0.2697 0.15 -0.1511 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2697 0.15 -0.5989   0.2973 0.15 -0.6402   0.2973 0.075 -0.6402   0.2625 0.075 -0.588 LAYER javelinlrarm
+TRI ld_dark_gray 0.2697 0.15 -0.5989   0.2625 0.075 -0.588   0.216 0.15 -0.5185 LAYER javelinlrarm
+TRI ld_dark_gray 0.216 0.15 -0.2315   0.2625 0.075 -0.162   0.2697 0.15 -0.1511 LAYER javelinlrarm
+QUAD ld_dark_gray 0.2625 0.075 -0.162   0.2973 0.075 -0.1098   0.2973 0.15 -0.1098   0.2697 0.15 -0.1511 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4125 0.075 -0.525   0.3495 0.075 -0.675   0.7755 0.075 -0.675   0.7125 0.075 -0.525 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7755 0.075 -0.675   0.8277 0.075 -0.6402   0.8625 0.075 -0.588   0.7125 0.075 -0.525 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7755 0.075 -0.675   0.3495 0.075 -0.675   0.3495 0 -0.675   0.7755 0 -0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 0 -0.7215   0.706 0 -0.7215   0.7755 0 -0.675   0.3495 0 -0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.706 0 -0.7215   0.419 0 -0.7215   0.5625 0 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.15 -0.75   0.706 0.15 -0.7215   0.706 0 -0.7215   0.5625 0 -0.75 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 0.15 -0.7215   0.5625 0.15 -0.75   0.5625 0 -0.75   0.419 0 -0.7215 LAYER javelinlrarm
+TRI ld_dark_gray 0.706 0.15 -0.7215   0.5625 0.15 -0.75   0.419 0.15 -0.7215 LAYER javelinlrarm
+QUAD ld_dark_gray 0.419 0.15 -0.7215   0.419 0 -0.7215   0.3495 0 -0.675   0.3495 0.075 -0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.706 0 -0.7215   0.706 0.15 -0.7215   0.7755 0.075 -0.675   0.7755 0 -0.675 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7864 0.15 -0.6678   0.3386 0.15 -0.6678   0.45 0.15 -0.4875   0.675 0.15 -0.4875 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7864 0.15 -0.6678   0.706 0.15 -0.7215   0.419 0.15 -0.7215   0.3386 0.15 -0.6678 LAYER javelinlrarm
+QUAD ld_dark_gray 0.7864 0.15 -0.6678   0.8277 0.15 -0.6402   0.8277 0.075 -0.6402   0.7755 0.075 -0.675 LAYER javelinlrarm
+TRI ld_dark_gray 0.7864 0.15 -0.6678   0.7755 0.075 -0.675   0.706 0.15 -0.7215 LAYER javelinlrarm
+TRI ld_dark_gray 0.419 0.15 -0.7215   0.3495 0.075 -0.675   0.3386 0.15 -0.6678 LAYER javelinlrarm
+QUAD ld_dark_gray 0.3495 0.075 -0.675   0.2973 0.075 -0.6402   0.2973 0.15 -0.6402   0.3386 0.15 -0.6678 LAYER javelinlrarm
+TRI ld_dark_gray 0.7011 0.075 -0.4324   0.7125 0.075 -0.525   0.7125 0.075 -0.375 LAYER javelinlrarm
+TRI ld_dark_gray 0.6686 0.075 -0.4811   0.7125 0.075 -0.525   0.7011 0.075 -0.4324 LAYER javelinlrarm
+TRI ld_dark_gray 0.6199 0.075 -0.5136   0.7125 0.075 -0.525   0.6686 0.075 -0.4811 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 0.075 -0.525   0.7125 0.075 -0.525   0.6199 0.075 -0.5136 LAYER javelinlrarm
+TRI ld_dark_gray 0.5051 0.075 -0.5136   0.4125 0.075 -0.525   0.5625 0.075 -0.525 LAYER javelinlrarm
+TRI ld_dark_gray 0.4564 0.075 -0.4811   0.4125 0.075 -0.525   0.5051 0.075 -0.5136 LAYER javelinlrarm
+TRI ld_dark_gray 0.4239 0.075 -0.4324   0.4125 0.075 -0.525   0.4564 0.075 -0.4811 LAYER javelinlrarm
+TRI ld_dark_gray 0.4125 0.075 -0.375   0.4125 0.075 -0.525   0.4239 0.075 -0.4324 LAYER javelinlrarm
+TRI ld_dark_gray 0.4239 0.075 -0.3176   0.4125 0.075 -0.225   0.4125 0.075 -0.375 LAYER javelinlrarm
+TRI ld_dark_gray 0.4564 0.075 -0.2689   0.4125 0.075 -0.225   0.4239 0.075 -0.3176 LAYER javelinlrarm
+TRI ld_dark_gray 0.5051 0.075 -0.2364   0.4125 0.075 -0.225   0.4564 0.075 -0.2689 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 0.075 -0.225   0.4125 0.075 -0.225   0.5051 0.075 -0.2364 LAYER javelinlrarm
+TRI ld_dark_gray 0.6199 0.075 -0.2364   0.7125 0.075 -0.225   0.5625 0.075 -0.225 LAYER javelinlrarm
+TRI ld_dark_gray 0.6686 0.075 -0.2689   0.7125 0.075 -0.225   0.6199 0.075 -0.2364 LAYER javelinlrarm
+TRI ld_dark_gray 0.7011 0.075 -0.3176   0.7125 0.075 -0.225   0.6686 0.075 -0.2689 LAYER javelinlrarm
+TRI ld_dark_gray 0.7125 0.075 -0.375   0.7125 0.075 -0.225   0.7011 0.075 -0.3176 LAYER javelinlrarm
+QUAD ld_dark_gray 0.675 0.075 -0.375   0.675 0.15 -0.375   0.6675 0.15 -0.4125   0.6675 0.075 -0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 -0.4125   0.6675 0.075 -0.4125   0.6675 0.15 -0.4125   0.6375 0.15 -0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 -0.4125   0.6375 0.15 -0.4125   0.6094 0.15 -0.4219   0.6094 0.075 -0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6094 0.075 -0.4219   0.6094 0.15 -0.4219   0.6 0.15 -0.45   0.6 0.075 -0.45 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.075 -0.45   0.6 0.15 -0.45   0.6 0.15 -0.48   0.6 0.075 -0.48 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.15 -0.48   0.5625 0.15 -0.4875   0.5625 0.075 -0.4875   0.6 0.075 -0.48 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.075 -0.4875   0.5625 0.15 -0.4875   0.525 0.15 -0.48   0.525 0.075 -0.48 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.075 -0.45   0.525 0.075 -0.48   0.525 0.15 -0.48   0.525 0.15 -0.45 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.075 -0.45   0.525 0.15 -0.45   0.5156 0.15 -0.4219   0.5156 0.075 -0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5156 0.075 -0.4219   0.5156 0.15 -0.4219   0.4875 0.15 -0.4125   0.4875 0.075 -0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 0.075 -0.4125   0.4875 0.15 -0.4125   0.4575 0.15 -0.4125   0.4575 0.075 -0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4575 0.075 -0.4125   0.4575 0.15 -0.4125   0.45 0.15 -0.375   0.45 0.075 -0.375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.45 0.075 -0.375   0.45 0.15 -0.375   0.4575 0.15 -0.3375   0.4575 0.075 -0.3375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4575 0.075 -0.3375   0.4575 0.15 -0.3375   0.4875 0.15 -0.3375   0.4875 0.075 -0.3375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 0.075 -0.3375   0.4875 0.15 -0.3375   0.5156 0.15 -0.3281   0.5156 0.075 -0.3281 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5156 0.075 -0.3281   0.5156 0.15 -0.3281   0.525 0.15 -0.3   0.525 0.075 -0.3 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.075 -0.3   0.525 0.15 -0.3   0.525 0.15 -0.27   0.525 0.075 -0.27 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.15 -0.27   0.5625 0.15 -0.2625   0.5625 0.075 -0.2625   0.525 0.075 -0.27 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5625 0.075 -0.2625   0.5625 0.15 -0.2625   0.6 0.15 -0.27   0.6 0.075 -0.27 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.075 -0.27   0.6 0.15 -0.27   0.6 0.15 -0.3   0.6 0.075 -0.3 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.075 -0.3   0.6 0.15 -0.3   0.6094 0.15 -0.3281   0.6094 0.075 -0.3281 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6094 0.075 -0.3281   0.6094 0.15 -0.3281   0.6375 0.15 -0.3375   0.6375 0.075 -0.3375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 -0.3375   0.6375 0.15 -0.3375   0.6675 0.15 -0.3375   0.6675 0.075 -0.3375 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6675 0.075 -0.3375   0.6675 0.15 -0.3375   0.675 0.15 -0.375   0.675 0.075 -0.375 LAYER javelinlrarm
+TRI ld_dark_gray 0.6664 0.15 -0.4181   0.6421 0.15 -0.4546   0.6056 0.15 -0.4789 LAYER javelinlrarm
+TRI ld_dark_gray 0.5194 0.15 -0.4789   0.4829 0.15 -0.4546   0.4586 0.15 -0.4181 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.15 -0.3319   0.4829 0.15 -0.2954   0.5194 0.15 -0.2711 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.15 -0.2711   0.6421 0.15 -0.2954   0.6664 0.15 -0.3319 LAYER javelinlrarm
+TRI ld_dark_gray 0.6664 0.15 -0.4181   0.6056 0.15 -0.4789   0.6094 0.15 -0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6094 0.15 -0.4219   0.6375 0.15 -0.4125   0.6675 0.15 -0.4125   0.6664 0.15 -0.4181 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.15 -0.45   0.6094 0.15 -0.4219   0.6056 0.15 -0.4789   0.6 0.15 -0.48 LAYER javelinlrarm
+TRI ld_dark_gray 0.5156 0.15 -0.4219   0.5194 0.15 -0.4789   0.4586 0.15 -0.4181 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5156 0.15 -0.4219   0.525 0.15 -0.45   0.525 0.15 -0.48   0.5194 0.15 -0.4789 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4575 0.15 -0.4125   0.4875 0.15 -0.4125   0.5156 0.15 -0.4219   0.4586 0.15 -0.4181 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4875 0.15 -0.3375   0.4575 0.15 -0.3375   0.4586 0.15 -0.3319   0.5156 0.15 -0.3281 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.15 -0.3319   0.5194 0.15 -0.2711   0.5156 0.15 -0.3281 LAYER javelinlrarm
+QUAD ld_dark_gray 0.5194 0.15 -0.2711   0.525 0.15 -0.27   0.525 0.15 -0.3   0.5156 0.15 -0.3281 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.15 -0.2711   0.6664 0.15 -0.3319   0.6094 0.15 -0.3281 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.15 -0.27   0.6056 0.15 -0.2711   0.6094 0.15 -0.3281   0.6 0.15 -0.3 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.15 -0.3375   0.6094 0.15 -0.3281   0.6664 0.15 -0.3319   0.6675 0.15 -0.3375 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.075 -0.4789   0.6421 0.075 -0.4546   0.6664 0.075 -0.4181 LAYER javelinlrarm
+TRI ld_dark_gray 0.6664 0.075 -0.3319   0.6421 0.075 -0.2954   0.6056 0.075 -0.2711 LAYER javelinlrarm
+TRI ld_dark_gray 0.5194 0.075 -0.2711   0.4829 0.075 -0.2954   0.4586 0.075 -0.3319 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.075 -0.4181   0.4829 0.075 -0.4546   0.5194 0.075 -0.4789 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.075 -0.4789   0.6664 0.075 -0.4181   0.6094 0.075 -0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6094 0.075 -0.4219   0.6 0.075 -0.45   0.6 0.075 -0.48   0.6056 0.075 -0.4789 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6375 0.075 -0.4125   0.6094 0.075 -0.4219   0.6664 0.075 -0.4181   0.6675 0.075 -0.4125 LAYER javelinlrarm
+TRI ld_dark_gray 0.6094 0.075 -0.3281   0.6664 0.075 -0.3319   0.6056 0.075 -0.2711 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6094 0.075 -0.3281   0.6375 0.075 -0.3375   0.6675 0.075 -0.3375   0.6664 0.075 -0.3319 LAYER javelinlrarm
+QUAD ld_dark_gray 0.6 0.075 -0.27   0.6 0.075 -0.3   0.6094 0.075 -0.3281   0.6056 0.075 -0.2711 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.075 -0.3   0.525 0.075 -0.27   0.5194 0.075 -0.2711   0.5156 0.075 -0.3281 LAYER javelinlrarm
+TRI ld_dark_gray 0.5194 0.075 -0.2711   0.4586 0.075 -0.3319   0.5156 0.075 -0.3281 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4586 0.075 -0.3319   0.4575 0.075 -0.3375   0.4875 0.075 -0.3375   0.5156 0.075 -0.3281 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.075 -0.4181   0.5194 0.075 -0.4789   0.5156 0.075 -0.4219 LAYER javelinlrarm
+QUAD ld_dark_gray 0.4575 0.075 -0.4125   0.4586 0.075 -0.4181   0.5156 0.075 -0.4219   0.4875 0.075 -0.4125 LAYER javelinlrarm
+QUAD ld_dark_gray 0.525 0.075 -0.45   0.5156 0.075 -0.4219   0.5194 0.075 -0.4789   0.525 0.075 -0.48 LAYER javelinlrarm
+TRI ld_dark_gray 0.6664 0.15 -0.4181   0.675 0.15 -0.375   0.675 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.642 0.15 -0.4545   0.6664 0.15 -0.4181   0.675 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.15 -0.4789   0.642 0.15 -0.4545   0.675 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 0.15 -0.4875   0.6056 0.15 -0.4789   0.675 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.5194 0.15 -0.4789   0.5625 0.15 -0.4875   0.45 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.483 0.15 -0.4545   0.5194 0.15 -0.4789   0.45 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.15 -0.4181   0.483 0.15 -0.4545   0.45 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.45 0.15 -0.375   0.4586 0.15 -0.4181   0.45 0.15 -0.4875 LAYER javelinlrarm
+TRI ld_dark_gray 0.4586 0.15 -0.3319   0.45 0.15 -0.375   0.45 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.483 0.15 -0.2955   0.4586 0.15 -0.3319   0.45 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.5194 0.15 -0.2711   0.483 0.15 -0.2955   0.45 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.5625 0.15 -0.2625   0.5194 0.15 -0.2711   0.45 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.6056 0.15 -0.2711   0.5625 0.15 -0.2625   0.675 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.642 0.15 -0.2955   0.6056 0.15 -0.2711   0.675 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.6664 0.15 -0.3319   0.642 0.15 -0.2955   0.675 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_dark_gray 0.675 0.15 -0.375   0.6664 0.15 -0.3319   0.675 0.15 -0.2625 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7688 0.15 0.0563   0.7673 0.15 0.0634 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7673 0.15 0.0634   0.7633 0.15 0.0695 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7633 0.15 0.0695   0.7572 0.15 0.0736 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7572 0.15 0.0736   0.75 0.15 0.075 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.75 0.15 0.075   0.7428 0.15 0.0736 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7428 0.15 0.0736   0.7367 0.15 0.0695 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7367 0.15 0.0695   0.7327 0.15 0.0634 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 0.0563   0.7327 0.15 0.0634   0.7313 0.15 0.0563 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7673 0.15 -0.0634   0.7688 0.15 -0.0563 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7633 0.15 -0.0695   0.7673 0.15 -0.0634 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7572 0.15 -0.0736   0.7633 0.15 -0.0695 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.75 0.15 -0.075   0.7572 0.15 -0.0736 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7428 0.15 -0.0736   0.75 0.15 -0.075 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7367 0.15 -0.0695   0.7428 0.15 -0.0736 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7327 0.15 -0.0634   0.7367 0.15 -0.0695 LAYER javelinlrarm
+TRI ld_yellow 0.75 0.15 -0.0563   0.7313 0.15 -0.0563   0.7327 0.15 -0.0634 LAYER javelinlrarm
+QUAD ld_yellow 0.7673 0.15 0.0634   0.7688 0.15 0.0563   0.7688 0.225 0.0563   0.7673 0.225 0.0634 LAYER javelinlrarm
+QUAD ld_yellow 0.7633 0.15 0.0695   0.7673 0.15 0.0634   0.7673 0.225 0.0634   0.7633 0.225 0.0695 LAYER javelinlrarm
+QUAD ld_yellow 0.7572 0.15 0.0736   0.7633 0.15 0.0695   0.7633 0.225 0.0695   0.7572 0.225 0.0736 LAYER javelinlrarm
+QUAD ld_yellow 0.75 0.15 0.075   0.7572 0.15 0.0736   0.7572 0.225 0.0736   0.75 0.225 0.075 LAYER javelinlrarm
+QUAD ld_yellow 0.7428 0.15 0.0736   0.75 0.15 0.075   0.75 0.225 0.075   0.7428 0.225 0.0736 LAYER javelinlrarm
+QUAD ld_yellow 0.7367 0.15 0.0695   0.7428 0.15 0.0736   0.7428 0.225 0.0736   0.7367 0.225 0.0695 LAYER javelinlrarm
+QUAD ld_yellow 0.7327 0.15 0.0634   0.7367 0.15 0.0695   0.7367 0.225 0.0695   0.7327 0.225 0.0634 LAYER javelinlrarm
+QUAD ld_yellow 0.7313 0.15 0.0563   0.7327 0.15 0.0634   0.7327 0.225 0.0634   0.7313 0.225 0.0563 LAYER javelinlrarm
+QUAD ld_yellow 0.7673 0.15 -0.0634   0.7673 0.225 -0.0634   0.7688 0.225 -0.0563   0.7688 0.15 -0.0563 LAYER javelinlrarm
+QUAD ld_yellow 0.7633 0.15 -0.0695   0.7633 0.225 -0.0695   0.7673 0.225 -0.0634   0.7673 0.15 -0.0634 LAYER javelinlrarm
+QUAD ld_yellow 0.7572 0.15 -0.0736   0.7572 0.225 -0.0736   0.7633 0.225 -0.0695   0.7633 0.15 -0.0695 LAYER javelinlrarm
+QUAD ld_yellow 0.75 0.15 -0.075   0.75 0.225 -0.075   0.7572 0.225 -0.0736   0.7572 0.15 -0.0736 LAYER javelinlrarm
+QUAD ld_yellow 0.7428 0.15 -0.0736   0.7428 0.225 -0.0736   0.75 0.225 -0.075   0.75 0.15 -0.075 LAYER javelinlrarm
+QUAD ld_yellow 0.7367 0.15 -0.0695   0.7367 0.225 -0.0695   0.7428 0.225 -0.0736   0.7428 0.15 -0.0736 LAYER javelinlrarm
+QUAD ld_yellow 0.7327 0.15 -0.0634   0.7327 0.225 -0.0634   0.7367 0.225 -0.0695   0.7367 0.15 -0.0695 LAYER javelinlrarm
+QUAD ld_yellow 0.7313 0.15 -0.0563   0.7313 0.225 -0.0563   0.7327 0.225 -0.0634   0.7327 0.15 -0.0634 LAYER javelinlrarm
+QUAD ld_yellow 0.7688 0.15 0.0563   0.7313 0.15 0.0563   0.7313 0.15 -0.0563   0.7688 0.15 -0.0563 LAYER javelinlrarm
+QUAD ld_yellow 0.7688 0.15 -0.0563   0.7688 0.225 -0.0563   0.7688 0.225 0.0563   0.7688 0.15 0.0563 LAYER javelinlrarm
+QUAD ld_yellow 0.7313 0.15 0.0563   0.7313 0.225 0.0563   0.7313 0.225 -0.0563   0.7313 0.15 -0.0563 LAYER javelinlrarm
+QUAD ld_yellow 0.9375 0.15 -0.375   0.9375 0.15 0.375   0.8625 0.15 0.375   0.8625 0.15 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.5625 0.15 0.375   0.5625 0.15 -0.375   0.6375 0.15 -0.375   0.6375 0.15 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.15 0.375   0.6375 0.15 0.3   0.8625 0.15 0.3   0.8625 0.15 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.8625 0.15 -0.375   0.8625 0.15 -0.3   0.6375 0.15 -0.3   0.6375 0.15 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.9375 0.15 0.375   0.9375 0.225 0.375   0.5625 0.225 0.375   0.5625 0.15 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.5625 0.15 -0.375   0.5625 0.225 -0.375   0.9375 0.225 -0.375   0.9375 0.15 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.15 0.3   0.6375 0.225 0.3   0.8625 0.225 0.3   0.8625 0.15 0.3 LAYER javelinlrarm
+QUAD ld_yellow 0.8625 0.15 -0.3   0.8625 0.225 -0.3   0.6375 0.225 -0.3   0.6375 0.15 -0.3 LAYER javelinlrarm
+QUAD ld_yellow 0.9375 0.225 0.375   0.9375 0.3 0.375   0.8625 0.3 0.375   0.8625 0.225 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.8625 0.225 -0.375   0.8625 0.3 -0.375   0.9375 0.3 -0.375   0.9375 0.225 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7875 0.225 0.375   0.7875 0.3 0.375   0.7125 0.3 0.375   0.7125 0.225 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7125 0.225 -0.375   0.7125 0.3 -0.375   0.7875 0.3 -0.375   0.7875 0.225 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.225 0.375   0.6375 0.3 0.375   0.5625 0.3 0.375   0.5625 0.225 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.5625 0.225 -0.375   0.5625 0.3 -0.375   0.6375 0.3 -0.375   0.6375 0.225 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.8625 0.225 0.375   0.8625 0.225 0.3   0.6375 0.225 0.3   0.6375 0.225 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.225 -0.375   0.6375 0.225 -0.3   0.8625 0.225 -0.3   0.8625 0.225 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7875 0.225 -0.3   0.7875 0.225 0.3   0.7125 0.225 0.3   0.7125 0.225 -0.3 LAYER javelinlrarm
+QUAD ld_yellow 0.9375 0.15 -0.375   0.9375 0.3 -0.375   0.9375 0.3 0.375   0.9375 0.15 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.8625 0.15 0.375   0.8625 0.3 0.375   0.8625 0.3 -0.375   0.8625 0.15 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7875 0.225 -0.375   0.7875 0.3 -0.375   0.7875 0.3 0.375   0.7875 0.225 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7125 0.225 0.375   0.7125 0.3 0.375   0.7125 0.3 -0.375   0.7125 0.225 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.15 -0.375   0.6375 0.3 -0.375   0.6375 0.3 0.375   0.6375 0.15 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.5625 0.15 0.375   0.5625 0.3 0.375   0.5625 0.3 -0.375   0.5625 0.15 -0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.9375 0.3 0.375   0.9375 0.3 -0.375   0.8625 0.3 -0.375   0.8625 0.3 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.7875 0.3 0.375   0.7875 0.3 -0.375   0.7125 0.3 -0.375   0.7125 0.3 0.375 LAYER javelinlrarm
+QUAD ld_yellow 0.6375 0.3 0.375   0.6375 0.3 -0.375   0.5625 0.3 -0.375   0.5625 0.3 0.375 LAYER javelinlrarm
+
